@@ -100,3 +100,5 @@ Joining costs nothing; the one fee in the terms is covered in [is Rakuten free](
 
 - [Rakuten: Office Depot and OfficeMax store page](https://www.rakuten.com/officedepot.com)
 - [Rakuten: Why didn't I earn cash back?](https://www.rakuten.com/help/article/why-didnt-i-earn-cash-back-360036367393)
+
+Rate read from Rakuten on 2026-11-28: 2%. It showed the same headline rate on all 5 days we read it since Nov 24. Stores at their highest rate today: https://itsworththefee.com/rakuten-stores-at-highest-rate-today/

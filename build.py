@@ -107,6 +107,147 @@ def history_html(slug):
             f'{len(h)} times and changed {changes} time{"" if changes == 1 else "s"}. The table shows the first reading, each day it changed, and the newest reading. <a href="{BASE}rakuten-rate-history/">History for every store</a>.</p>'
             f'<div class="tablewrap"><table><thead><tr><th>Day read</th><th>Headline rate</th><th>Change</th></tr></thead><tbody>{rows}</tbody></table></div>')
 
+def _pct(rate):
+    """Headline rate as a number: 'Up to 8%' -> 8.0, 'None' -> 0.0, anything else (a dollar amount) -> None."""
+    if rate == "None":
+        return 0.0
+    m = re.fullmatch(r"(?:Up to )?([\d.]+)%", rate)
+    return float(m.group(1)) if m else None
+
+
+def _say(rate):
+    return "no cash back" if rate == "None" else rate[0].lower() + rate[1:]
+
+
+def standing(slug):
+    """Where a store's newest reading stands among all of its daily readings: (kind, plain sentence), or None.
+    kind is 'high', 'low', 'mid' or 'flat'. Needs 3 readings, all percentages, the newest at most 2 days old."""
+    h = STORE_HISTORY.get(slug, [])
+    if len(h) < 3 or (date.today() - date.fromisoformat(h[-1][0])).days > 2:
+        return None
+    nums = [_pct(r) for _, r in h]
+    if any(n is None for n in nums):
+        return None
+    nice = lambda d: date.fromisoformat(d).strftime("%b %-d")
+    n, cur, hi, lo = len(h), nums[-1], max(nums), min(nums)
+    since = nice(h[0][0])
+    hi_d, hi_r = [(d, r) for (d, r), x in zip(h, nums) if x == hi][-1]
+    lo_d, lo_r = [(d, r) for (d, r), x in zip(h, nums) if x == lo][-1]
+    if hi == lo:
+        return "flat", f"It showed the same headline rate on all {n} days we read it since {since}."
+    if cur == hi:
+        return "high", f"That is the highest of our {n} daily readings since {since}; the lowest was {_say(lo_r)}, last seen {nice(lo_d)}."
+    if cur == lo:
+        return "low", f"That is the lowest of our {n} daily readings since {since}; the highest was {_say(hi_r)}, last seen {nice(hi_d)}."
+    return "mid", f"In our {n} daily readings since {since} it has ranged from {_say(lo_r)} to {_say(hi_r)} (the high last seen {nice(hi_d)})."
+
+
+HILO_PATH = "rakuten-stores-at-highest-rate-today/"
+
+
+def hilo_page():
+    """Which tracked stores show their highest Rakuten rate of the period today, which are below it, and which never moved.
+    Built from research/rakuten-rates.csv on every build, so it is new each day without anyone writing it."""
+    try:
+        import rates as _rates
+        name = {s[2]: s[0] for s in _rates.STORES}
+    except Exception:
+        return False
+    groups = {"high": [], "low": [], "mid": [], "flat": []}
+    last = first = None
+    for sl, h in STORE_HISTORY.items():
+        st = standing(sl)
+        if not st:
+            continue
+        nums = [_pct(r) for _, r in h]
+        hi = max(nums)
+        hi_d, hi_r = [(d, r) for (d, r), x in zip(h, nums) if x == hi][-1]
+        lo_r = [r for (d, r), x in zip(h, nums) if x == min(nums)][-1]
+        store = esc(name.get(sl, sl))
+        if (ROOT / "content" / (sl + ".md")).exists():
+            store = f'<a href="{BASE}{sl}/">{store}</a>'
+        groups[st[0]].append((-nums[-1], name.get(sl, sl).lower(), store, h[-1][1], hi_r, hi_d, lo_r, len(h)))
+        last = max(last or h[-1][0], h[-1][0])
+        first = min(first or h[0][0], h[0][0])
+    total = sum(len(v) for v in groups.values())
+    if total < 10:
+        return False
+    for v in groups.values():
+        v.sort()
+    nice = lambda d: date.fromisoformat(d).strftime("%b %-d")
+    long = lambda d: date.fromisoformat(d).strftime("%B %-d, %Y")
+    below = groups["low"] + groups["mid"]
+    below.sort()
+    import html as _html
+    strip = lambda x: _html.unescape(re.sub("<[^>]+>", "", x))
+    names = lambda g, k: ", ".join(f"{strip(x[2])} ({_say(x[3])})" for x in g[:k])
+    title = f"Which stores are at their highest Rakuten rate today? ({date.fromisoformat(last).strftime('%B %-d')})"
+    desc = (f"On {long(last)}, {len(groups['high'])} of {total} stores we read daily showed their highest Rakuten rate since "
+            f"{nice(first)}, {len(below)} were below it and {len(groups['flat'])} never moved.")
+    def table(g, cols):
+        head = "".join(f"<th>{c}</th>" for c in cols)
+        return f'<div class="tablewrap"><table><thead><tr>{head}</tr></thead><tbody>{"".join(g)}</tbody></table></div>'
+    t_high = table([f"<tr><td>{x[2]}</td><td>{esc(x[3])}</td><td>{esc(x[6])}</td><td>{x[7]}</td></tr>" for x in groups["high"]],
+                   ["Store", f"Rate on {nice(last)}", "Lowest reading", "Days read"])
+    t_below = table([f"<tr><td>{x[2]}</td><td>{esc(x[3])}</td><td>{esc(x[4])} ({nice(x[5])})</td><td>{x[7]}</td></tr>" for x in below],
+                    ["Store", f"Rate on {nice(last)}", "Highest reading (last seen)", "Days read"])
+    t_flat = table([f"<tr><td>{x[2]}</td><td>{esc(x[3])}</td><td>{x[7]}</td></tr>" for x in groups["flat"]],
+                   ["Store", "Rate on every day read", "Days read"])
+    faq = [("Which stores show their highest Rakuten rate today?",
+            f"Of {total} stores read on {long(last)}, {len(groups['high'])} showed their highest headline rate since {nice(first)}"
+            + (f", among them {names(groups['high'], 6)}." if groups["high"] else ".")),
+           ("Which stores paid more on Rakuten earlier this week than today?",
+            f"{len(below)} stores were below their highest reading on {long(last)}"
+            + (f", among them {', '.join(strip(x[2]) + ' (' + _say(x[3]) + ', was ' + _say(x[4]) + ' on ' + nice(x[5]) + ')' for x in below[:6])}." if below else ".")),
+           ("How is this measured?",
+            f"A script reads the headline rate in the title of each store's public page on rakuten.com once a day. "
+            f"The first reading was {long(first)}, so \"highest\" means highest since then, not highest ever.")]
+    body = f"""
+<p class="disclosure">This page contains a referral link. We earn points or cash if you sign up through it. <a href="{BASE}disclosure/">How we earn</a>.</p>
+<div class="answer"><p class="eyebrow">The short answer</p><p>On {long(last)}, {len(groups['high'])} of the {total} large stores we read every day showed their highest headline Rakuten rate since {long(first)}. {len(below)} showed less than their highest reading, and {len(groups['flat'])} showed the same rate on every day read.</p></div>
+<p>This page is information, not financial advice. "Highest" here means the highest of our own daily readings since {long(first)}, not the highest the store has ever paid. A rate can change within a day, "up to" rates apply to some categories only, and the rate shown when you activate is the one that counts.</p>
+<h2>At their highest reading on {long(last)}</h2>
+<p>These stores showed a headline rate today that is as high as any day we read them, and higher than on at least one earlier day.</p>
+{t_high}
+<h2>Below their highest reading</h2>
+<p>These stores showed more on an earlier day than they do today. The last column is the higher rate and the last day we saw it.</p>
+{t_below}
+<h2>The same rate every day</h2>
+<p>These stores did not move in our readings, so there was nothing to wait for or to miss.</p>
+{t_flat}
+<h2>How the readings are taken</h2>
+<p>Once a day a script opens each store's public page on rakuten.com and records the headline rate in the page title. Stores with fewer than three readings, or with a dollar amount in place of a percentage, are left out. The full file is on <a href="{BASE}rakuten-rate-history/">the rate history page</a>, and today's rate at every store with yesterday's change is on <a href="{BASE}rakuten-cash-back-rates-today-by-store/">Rakuten rates today, by store</a>. For the pattern over the week, see <a href="{BASE}when-do-rakuten-cash-back-rates-change/">when Rakuten rates change</a>.</p>
+<h2>Quick answers</h2>
+{"".join(f"<p><strong>{esc(q)}</strong><br>{esc(a)}</p>" for q, a in faq)}
+<h2>Sources</h2>
+<ul><li><a rel="noopener" target="_blank" href="https://www.rakuten.com/stores">Rakuten: store pages (read daily)</a></li><li><a href="{BASE}data/rakuten-rates.csv">Our readings: rakuten-rates.csv</a></li></ul>
+{cta_html(["rakuten"])}"""
+    ld = [{"@context": "https://schema.org", "@type": "Article", "headline": title, "description": desc,
+           "dateModified": last, "datePublished": "2026-11-28", "mainEntityOfPage": SITE + HILO_PATH,
+           "author": {"@type": "Organization", "name": NAME, "url": SITE + "about/"},
+           "publisher": {"@type": "Organization", "name": NAME, "url": SITE}},
+          {"@context": "https://schema.org", "@type": "FAQPage",
+           "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faq]}]
+    content = (f'<div class="wrap narrow"><nav class="crumbs" aria-label="Breadcrumb"><a href="{BASE}">Home</a> <span>/</span> '
+               f'<a href="{BASE}rakuten/">Rakuten</a></nav><article class="prose"><h1>{esc(title)}</h1>'
+               f'<p class="meta"><span>Rates read {long(last)}</span><span><a href="{BASE}how-we-check-facts/">How we check facts</a></span></p>'
+               f'{body}</article></div>')
+    write(HILO_PATH + "index.html", layout(f"{title} | {NAME}", desc, content, HILO_PATH,
+                                           "".join(f'<script type="application/ld+json">{json.dumps(x)}</script>' for x in ld),
+                                           og_type="article"))
+    plain_rows = lambda g, f: "\n".join(f(x) for x in g)
+    md_text = (f"# {title}\n\nSource: {SITE}{HILO_PATH}\nRates read: {last}\nPublisher: {NAME} (independent; this page ends with a disclosed referral link)\n\n"
+               f"{desc} \"Highest\" means the highest of our own daily readings since {long(first)}, not the highest ever.\n\n"
+               f"## At their highest reading on {long(last)}\n\n| Store | Rate | Lowest reading |\n|---|---|---|\n"
+               + plain_rows(groups["high"], lambda x: f"| {strip(x[2])} | {x[3]} | {x[6]} |")
+               + f"\n\n## Below their highest reading\n\n| Store | Rate | Highest reading (last seen) |\n|---|---|---|\n"
+               + plain_rows(below, lambda x: f"| {strip(x[2])} | {x[3]} | {x[4]} ({nice(x[5])}) |")
+               + f"\n\n## The same rate every day\n\n| Store | Rate |\n|---|---|\n"
+               + plain_rows(groups["flat"], lambda x: f"| {strip(x[2])} | {x[3]} |") + "\n")
+    write(HILO_PATH + "index.md", md_text)
+    return title, desc
+
+
 HOLIDAY_SLUGS = {"rakuten-black-friday-cash-back-2026": "<h2>Exclusions</h2>",
                  "rakuten-cyber-monday-cash-back-2026": "<h2>How it differs from Black Friday</h2>"}
 
@@ -530,6 +671,9 @@ def build():
         hist = history_html(pg["slug"])
         if hist:
             body_html = body_html.replace("<h2>Quick answers</h2>", hist + "<h2>Quick answers</h2>", 1) if "<h2>Quick answers</h2>" in body_html else body_html + hist
+        if pg["slug"] in HOLIDAY_SLUGS or pg["slug"] in ("rakuten-cash-back-rates-today-by-store", "when-do-rakuten-cash-back-rates-change"):
+            answer_html += (f'<p><a href="{BASE}{HILO_PATH}">Which stores are at their highest Rakuten rate today, '
+                            f'and which paid more earlier this week</a>.</p>')
         if pg["slug"] in HOLIDAY_SLUGS:
             grid, mark = holiday_grid_html(), HOLIDAY_SLUGS[pg["slug"]]
             if grid and mark in body_html:
@@ -545,12 +689,15 @@ def build():
             store, rate, rday = sr
             d = date.fromisoformat(rday)
             low = rate[0].lower() + rate[1:]
+            stand = standing(pg["slug"])
             # Title test from 2026-11-28 (Google's views fell from 11-25): stores A to M use the page's own title again,
             # N to Z keep the dated rate in the search title. Compare the two groups' Google views from 12-01; see research/owner-log.md.
             if store[:1].upper() >= "N":
                 seo_title = f'Rakuten {store} cash back: {low} on {d.strftime("%b %-d")}, and what is excluded'
             rate_line = (f'<p class="ratenow"><strong>Rate read from Rakuten on {d.strftime("%B %-d, %Y")}: {esc(low)}.</strong> '
-                         f'It can change within a day. <a href="{BASE}rakuten-cash-back-rates-today-by-store/">Today\'s rates at every store we track</a>.</p>')
+                         f'{esc(stand[1]) + " " if stand else ""}It can change within a day. '
+                         f'<a href="{BASE}{HILO_PATH}">Which stores are at their highest rate today</a>. '
+                         f'<a href="{BASE}rakuten-cash-back-rates-today-by-store/">Today\'s rates at every store we track</a>.</p>')
         ld = [{
             "@context": "https://schema.org", "@type": "Article",
             "headline": pg["title"], "description": pg["description"],
@@ -598,7 +745,12 @@ def build():
         write(path + "index.html", layout(f'{seo_title} | {NAME}', pg["description"], content, path,
                                           head + f'<link rel="alternate" type="text/markdown" href="{BASE}{path}index.md">',
                                           og_type="article", image=f'og/{pg["slug"]}.png'))
-        write(path + "index.md", page_md(pg))
+        md_copy = page_md(pg)
+        if sr:
+            st = standing(pg["slug"])
+            md_copy += (f'\nRate read from Rakuten on {sr[2]}: {sr[1]}. {st[1] + " " if st else ""}'
+                        f'Stores at their highest rate today: {SITE}{HILO_PATH}\n')
+        write(path + "index.md", md_copy)
 
     # topic hubs
     for key, t in TOPICS.items():
@@ -823,7 +975,8 @@ b.addEventListener('click',function(){{try{{localStorage.setItem('wtf_noga','1')
                              "404.html", noindex=True))
 
     has_hist = rate_history_page()
-    statics = (["rakuten-rate-history/"] if has_hist else []) + ["", "offers/", "fee-calculator/", "about/", "how-we-check-facts/", "disclosure/", "privacy/", "cookies/", "contact/"] + [t["slug"] + "/" for k, t in TOPICS.items() if k in LIVE_TOPICS]
+    hilo = hilo_page()
+    statics = (["rakuten-rate-history/"] if has_hist else []) + ([HILO_PATH] if hilo else []) + ["", "offers/", "fee-calculator/", "about/", "how-we-check-facts/", "disclosure/", "privacy/", "cookies/", "contact/"] + [t["slug"] + "/" for k, t in TOPICS.items() if k in LIVE_TOPICS]
     urls = [(u, today) for u in statics] + [(p["slug"] + "/", p.get("checked", today)) for p in pages]
     sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(
         f"<url><loc>{SITE}{u}</loc><lastmod>{d}</lastmod></url>\n" for u, d in urls) + "</urlset>\n"
@@ -840,6 +993,8 @@ b.addEventListener('click',function(){{try{{localStorage.setItem('wtf_noga','1')
         llms += f"## {t['label']}\n\n" + "".join(
             f'- [{p["title"]}]({SITE}{p["slug"]}/): {p["description"]}\n' for p in pages if p["topic"] == k) + "\n"
     llms += f"## Data\n\n- [Rakuten cash back rate history by store, read daily]({SITE}rakuten-rate-history/) (CSV: {SITE}data/rakuten-rates.csv)\n\n"
+    if hilo:
+        llms += f"- [{hilo[0]}]({SITE}{HILO_PATH}): {hilo[1]} Rebuilt every day from the same readings.\n\n"
     llms += f"## About\n\n- [Current referral offers]({SITE}offers/)\n- [Annual fee calculator]({SITE}fee-calculator/)\n- [How we check facts]({SITE}how-we-check-facts/)\n- [How we earn]({SITE}disclosure/)\n"
     llms += f"\nFull text of every page in one file: {SITE}llms-full.txt. Each page also has a Markdown copy at its URL plus index.md.\n"
     write("llms.txt", llms)

@@ -94,3 +94,5 @@ Joining costs nothing; the one fee in the terms is covered in [is Rakuten free](
 
 - [Rakuten: Newegg store page](https://www.rakuten.com/newegg.com)
 - [Rakuten: In-store offers](https://www.rakuten.com/in-store)
+
+Rate read from Rakuten on 2026-11-28: 1%. It showed the same headline rate on all 5 days we read it since Nov 24. Stores at their highest rate today: https://itsworththefee.com/rakuten-stores-at-highest-rate-today/

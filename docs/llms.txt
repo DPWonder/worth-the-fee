@@ -266,6 +266,8 @@
 
 - [Rakuten cash back rate history by store, read daily](https://itsworththefee.com/rakuten-rate-history/) (CSV: https://itsworththefee.com/data/rakuten-rates.csv)
 
+- [Which stores are at their highest Rakuten rate today? (November 28)](https://itsworththefee.com/rakuten-stores-at-highest-rate-today/): On November 28, 2026, 21 of 72 stores we read daily showed their highest Rakuten rate since Nov 24, 27 were below it and 24 never moved. Rebuilt every day from the same readings.
+
 ## About
 
 - [Current referral offers](https://itsworththefee.com/offers/)

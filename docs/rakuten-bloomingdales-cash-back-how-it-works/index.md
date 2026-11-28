@@ -97,3 +97,5 @@ Joining costs nothing; the one fee in the terms is covered in [is Rakuten free](
 
 - [Rakuten: Bloomingdale's store page](https://www.rakuten.com/bloomingdales.com)
 - [Rakuten: Why didn't I earn cash back?](https://www.rakuten.com/help/article/why-didnt-i-earn-cash-back-360036367393)
+
+Rate read from Rakuten on 2026-11-28: 15%. That is the highest of our 5 daily readings since Nov 24; the lowest was 2%, last seen Nov 24. Stores at their highest rate today: https://itsworththefee.com/rakuten-stores-at-highest-rate-today/
