@@ -59,7 +59,7 @@ STORES = [
     ("Uber", "uber.com", "rakuten-uber-cash-back-how-it-works"), ("Banana Republic", "bananarepublic.com", "rakuten-banana-republic-cash-back-how-it-works"),
     ("J.Crew", "jcrew.com", "rakuten-j-crew-cash-back-how-it-works"), ("Anthropologie", "anthropologie.com", "rakuten-anthropologie-cash-back-how-it-works"),
     ("Bath & Body Works", "bathandbodyworks.com", "rakuten-bath-and-body-works-cash-back-how-it-works"), ("Victoria's Secret", "victoriassecret.com", "rakuten-victorias-secret-cash-back-how-it-works"),
-    ("Williams Sonoma", "williams-sonoma.com", ""), ("Pottery Barn", "potterybarn.com", ""),
+    ("Williams Sonoma", "williams-sonoma.com", "rakuten-williams-sonoma-cash-back-how-it-works"), ("Pottery Barn", "potterybarn.com", "rakuten-pottery-barn-cash-back-how-it-works"),
     ("Ace Hardware", "acehardware.com", "rakuten-ace-hardware-cash-back-how-it-works"), ("Office Depot", "officedepot.com", "rakuten-office-depot-cash-back-how-it-works"),
     ("GameStop", "gamestop.com", "rakuten-gamestop-cash-back-how-it-works"), ("Newegg", "newegg.com", "rakuten-newegg-cash-back-how-it-works"),
     ("Zappos", "zappos.com", "rakuten-zappos-cash-back-how-it-works"), ("DSW", "dsw.com", "rakuten-dsw-cash-back-how-it-works"), ("Foot Locker", "footlocker.com", "rakuten-foot-locker-cash-back-how-it-works"),
@@ -68,7 +68,7 @@ STORES = [
     ("Ray-Ban", "ray-ban.com", "rakuten-ray-ban-cash-back-how-it-works"), ("Sonos", "sonos.com", "rakuten-sonos-cash-back-how-it-works"), ("Bose", "bose.com", "rakuten-bose-cash-back-how-it-works"),
     ("Tractor Supply", "shop/tractorsupplycompany", "rakuten-tractor-supply-cash-back-how-it-works"), ("Michaels", "michaels.com", "rakuten-michaels-cash-back-how-it-works"),
     ("JOANN", "joann.com", ""), ("Hilton", "hilton.com", "rakuten-hilton-cash-back-how-it-works"), ("Marriott", "shop/marriotthotelsandresorts", "rakuten-marriott-cash-back-how-it-works"),
-    ("IHG", "ihg.com", "rakuten-ihg-cash-back-how-it-works"), ("Hertz", "hertz.com", ""), ("Avis", "avis.com", "rakuten-avis-cash-back-how-it-works"),
+    ("IHG", "ihg.com", "rakuten-ihg-cash-back-how-it-works"), ("Hertz", "hertz.com", "rakuten-hertz-cash-back-how-it-works"), ("Avis", "avis.com", "rakuten-avis-cash-back-how-it-works"),
     ("TurboTax", "turbotax.com", "rakuten-turbotax-cash-back-how-it-works"), ("Verizon", "verizon.com", "rakuten-verizon-cash-back-how-it-works"), ("AT&T", "att.com", "rakuten-att-cash-back-how-it-works"),
 ]
 

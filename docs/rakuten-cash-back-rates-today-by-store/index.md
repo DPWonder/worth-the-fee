@@ -1,75 +1,75 @@
-# Rakuten cash back rates today, by store (November 27)
+# Rakuten cash back rates today, by store (November 28)
 
 Source: https://itsworththefee.com/rakuten-cash-back-rates-today-by-store/
-Facts checked: 2026-11-27
+Facts checked: 2026-11-28
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On November 27, 2026, the highest headline Rakuten rates among 77 large stores read were Petco (25%), Ray-Ban (up to 25%), PetSmart (20%), Bloomingdale's (15%), Carter's (15%). The table below lists every store read, the rate shown on its Rakuten page that day, and whether it moved since the last reading.
+On November 28, 2026, the highest headline Rakuten rates among 81 large stores read were Petco (25%), Adidas (up to 15%), Bloomingdale's (15%), Neiman Marcus (up to 15%), PetSmart (15%). The table below lists every store read, the rate shown on its Rakuten page that day, and whether it moved since the last reading.
 
 This page is information, not financial advice. Rates change daily, and sometimes within a day, so the rate on Rakuten at the moment you activate is the one that counts.
 
-## Rates read on November 27, 2026
+## Rates read on November 28, 2026
 
 "Up to" means the top rate applies to some categories or brands only; most items usually earn less. "None" means the store has a Rakuten page but it showed no cash back that day.
 
 | Store | Headline rate | Since last reading |
 |---|---|---|
-| [Petco](/rakuten-petco-cash-back-how-it-works/) | 25% | Was 20% |
-| [Ray-Ban](/rakuten-ray-ban-cash-back-how-it-works/) | Up to 25% | Was up to 12% |
-| [PetSmart](/rakuten-petsmart-cash-back-how-it-works/) | 20% | Was 15% |
+| [Petco](/rakuten-petco-cash-back-how-it-works/) | 25% | Same |
+| [Adidas](/rakuten-adidas-cash-back-how-it-works/) | Up to 15% | Was up to 12% |
 | [Bloomingdale's](/rakuten-bloomingdales-cash-back-how-it-works/) | 15% | Same |
-| [Carter's](/rakuten-carters-cash-back-how-it-works/) | 15% | Same |
-| [Columbia](/rakuten-columbia-cash-back-how-it-works/) | 15% | Was 12% |
-| [Dyson](/rakuten-dyson-cash-back-how-it-works/) | 15% | Same |
-| [Macy's](/rakuten-macys-cash-back-how-it-works/) | 15% | Was 12% |
 | [Neiman Marcus](/rakuten-neiman-marcus-cash-back-how-it-works/) | Up to 15% | Same |
+| [PetSmart](/rakuten-petsmart-cash-back-how-it-works/) | 15% | Was 20% |
 | [Saks Fifth Avenue](/rakuten-saks-fifth-avenue-cash-back-how-it-works/) | 15% | Same |
-| [Skechers](/rakuten-skechers-cash-back-how-it-works/) | 15% | Was 12% |
-| [Under Armour](/rakuten-under-armour-cash-back-how-it-works/) | 15% | Same |
-| [Walgreens](/rakuten-walgreens-cash-back-how-it-works/) | 15% | Was 12% |
 | [Academy Sports](/rakuten-academy-sports-cash-back-how-it-works/) | 12% | Same |
-| [Ace Hardware](/rakuten-ace-hardware-cash-back-how-it-works/) | 12% | Same |
-| [Adidas](/rakuten-adidas-cash-back-how-it-works/) | Up to 12% | Same |
-| [Banana Republic](/rakuten-banana-republic-cash-back-how-it-works/) | 12% | Same |
+| [Carter's](/rakuten-carters-cash-back-how-it-works/) | 12% | Was 15% |
+| [Chewy](/rakuten-chewy-cash-back-how-it-works/) | 12% | Was 8% |
+| [Columbia](/rakuten-columbia-cash-back-how-it-works/) | 12% | Was 15% |
 | [Crocs](/rakuten-crocs-cash-back-how-it-works/) | 12% | Same |
 | [CVS](/rakuten-cvs-cash-back-how-it-works/) | 12% | Same |
-| [Dick's Sporting Goods](/rakuten-dicks-sporting-goods-cash-back-how-it-works/) | 12% | Was 2% |
 | [DSW](/rakuten-dsw-cash-back-how-it-works/) | 12% | Same |
-| [Expedia](/rakuten-expedia-booking-com-cash-back/) | Up to 12% | Same |
+| [Dyson](/rakuten-dyson-cash-back-how-it-works/) | 12% | Was 15% |
 | [Foot Locker](/rakuten-foot-locker-cash-back-how-it-works/) | 12% | Same |
 | [Gap](/rakuten-gap-cash-back-how-it-works/) | 12% | Same |
-| [Hotels.com](/rakuten-hotels-com-cash-back-how-it-works/) | Up to 12% | Same |
-| [IHG](/rakuten-ihg-cash-back-how-it-works/) | 12% | Same |
-| [Lenovo](/rakuten-laptop-cash-back-dell-hp-lenovo/) | 12% | Same |
 | [Levi's](/rakuten-levis-cash-back-how-it-works/) | 12% | Same |
+| [Macy's](/rakuten-macys-cash-back-how-it-works/) | 12% | Was 15% |
 | [New Balance](/rakuten-new-balance-cash-back-how-it-works/) | 12% | Same |
 | [Old Navy](/rakuten-old-navy-cash-back-how-it-works/) | 12% | Same |
+| [Ray-Ban](/rakuten-ray-ban-cash-back-how-it-works/) | Up to 12% | Was up to 25% |
 | [Sam's Club](/rakuten-sams-club-cash-back-how-it-works/) | Up to 12% | Same |
 | [Shein](/rakuten-shein-cash-back-how-it-works/) | 12% | Same |
+| [Skechers](/rakuten-skechers-cash-back-how-it-works/) | 12% | Was 15% |
 | [Sonos](/rakuten-sonos-cash-back-how-it-works/) | 12% | Same |
-| [Staples](/rakuten-staples-cash-back-how-it-works/) | Up to 12% | Same |
 | [The North Face](/rakuten-the-north-face-cash-back-how-it-works/) | 12% | Same |
 | [Ulta](/rakuten-ulta-cash-back-how-it-works/) | 12% | Same |
-| [Viator](/rakuten-viator-cash-back-how-it-works/) | 12% | Same |
-| [Vrbo](/rakuten-vrbo-cash-back-how-it-works/) | Up to 12% | Same |
-| [Zappos](/rakuten-zappos-cash-back-how-it-works/) | 12% | Same |
-| [Nike](/rakuten-nike-cash-back-how-it-works/) | 10% | Was 6% |
-| [Priceline](/rakuten-priceline-cash-back-how-it-works/) | Up to 10% | Was up to 4% |
-| [Booking.com](/rakuten-expedia-booking-com-cash-back/) | Up to 8% | Was up to 6% |
-| [Chewy](/rakuten-chewy-cash-back-how-it-works/) | 8% | Was 2% |
-| [Lowe's](/rakuten-lowes-cash-back-how-it-works/) | Up to 8% | Same |
-| [Sephora](/rakuten-sephora-cash-back-how-it-works/) | 8% | Was 2% |
+| [Under Armour](/rakuten-under-armour-cash-back-how-it-works/) | 12% | Was 15% |
+| [Walgreens](/rakuten-walgreens-cash-back-how-it-works/) | 12% | Was 15% |
+| [Viator](/rakuten-viator-cash-back-how-it-works/) | 11% | Was 12% |
+| [Lenovo](/rakuten-laptop-cash-back-dell-hp-lenovo/) | 10% | Was 12% |
+| [Zappos](/rakuten-zappos-cash-back-how-it-works/) | 10% | Was 12% |
+| [Booking.com](/rakuten-expedia-booking-com-cash-back/) | Up to 8% | Same |
+| [Priceline](/rakuten-priceline-cash-back-how-it-works/) | Up to 8% | Was up to 10% |
 | [Best Buy](/rakuten-best-buy-cash-back-how-it-works/) | Up to 6% | Same |
-| [H&M](/rakuten-hm-cash-back-how-it-works/) | 6% | Was 2% |
+| [H&M](/rakuten-hm-cash-back-how-it-works/) | 6% | Same |
+| [Lowe's](/rakuten-lowes-cash-back-how-it-works/) | Up to 6% | Was up to 8% |
 | [Samsung](/rakuten-samsung-cash-back-how-it-works/) | Up to 6% | Same |
+| [Sephora](/rakuten-sephora-cash-back-how-it-works/) | 6% | Was 8% |
+| [IHG](/rakuten-ihg-cash-back-how-it-works/) | Up to 5% | Was 12% |
 | [TurboTax](/rakuten-turbotax-cash-back-how-it-works/) | 5% | Same |
+| [Expedia](/rakuten-expedia-booking-com-cash-back/) | Up to 3% | Was up to 12% |
+| [Hotels.com](/rakuten-hotels-com-cash-back-how-it-works/) | Up to 3% | Was up to 12% |
 | [HP](/rakuten-laptop-cash-back-dell-hp-lenovo/) | Up to 3% | Same |
 | [Marriott](/rakuten-marriott-cash-back-how-it-works/) | 3% | Same |
+| [Vrbo](/rakuten-vrbo-cash-back-how-it-works/) | 3% | Was up to 12% |
 | [Avis](/rakuten-avis-cash-back-how-it-works/) | 2.5% | Same |
+| [Ace Hardware](/rakuten-ace-hardware-cash-back-how-it-works/) | Up to 2% | Was 12% |
 | [Apple](/rakuten-apple-cash-back-how-it-works/) | 2% | Same |
+| [Banana Republic](/rakuten-banana-republic-cash-back-how-it-works/) | 2% | Was 12% |
+| [Dick's Sporting Goods](/rakuten-dicks-sporting-goods-cash-back-how-it-works/) | 2% | Was 12% |
 | [J.Crew](/rakuten-j-crew-cash-back-how-it-works/) | 2% | Same |
 | [Kohl's](/rakuten-kohls-cash-back-how-it-works/) | 2% | Same |
+| [Nike](/rakuten-nike-cash-back-how-it-works/) | 2% | Was 10% |
 | [Office Depot](/rakuten-office-depot-cash-back-how-it-works/) | 2% | Same |
+| [Staples](/rakuten-staples-cash-back-how-it-works/) | 2% | Was up to 12% |
 | [StubHub](/rakuten-stubhub-cash-back-how-it-works/) | 2% | Same |
 | [Temu](/rakuten-temu-cash-back-how-it-works/) | 2% | Same |
 | [Victoria's Secret](/rakuten-victorias-secret-cash-back-how-it-works/) | 2% | Same |
@@ -80,10 +80,14 @@ This page is information, not financial advice. Rates change daily, and sometime
 | [Target](/rakuten-target-cash-back-how-it-works/) | 1% | Same |
 | [Tractor Supply](/rakuten-tractor-supply-cash-back-how-it-works/) | 1% | Same |
 | [AT&T](/rakuten-att-cash-back-how-it-works/) | Up to $150 | Same |
+| [Bath & Body Works](/rakuten-bath-and-body-works-cash-back-how-it-works/) | None | First reading |
+| [Costco](/rakuten-costco-cash-back-how-it-works/) | None | First reading |
 | [DoorDash](/rakuten-doordash-cash-back-how-it-works/) | None | Same |
+| [GameStop](/rakuten-gamestop-cash-back-how-it-works/) | None | First reading |
 | Hertz | None | Same |
 | [Hilton](/rakuten-hilton-cash-back-how-it-works/) | None | Same |
 | [Home Depot](/rakuten-home-depot-cash-back-how-it-works/) | None | Same |
+| [JCPenney](/rakuten-jcpenney-cash-back-how-it-works/) | None | First reading |
 | [Lululemon](/rakuten-lululemon-cash-back-how-it-works/) | None | Same |
 | [Nordstrom](/rakuten-nordstrom-cash-back-how-it-works/) | None | Same |
 | Pottery Barn | None | Same |
@@ -94,26 +98,38 @@ This page is information, not financial advice. Rates change daily, and sometime
 
 ## What changed since the last reading
 
-- **Petco:** 20% on 11/26, 25% today.
-- **Ray-Ban:** up to 12% on 11/26, up to 25% today.
-- **PetSmart:** 15% on 11/26, 20% today.
-- **Columbia:** 12% on 11/26, 15% today.
-- **Macy's:** 12% on 11/26, 15% today.
-- **Skechers:** 12% on 11/26, 15% today.
-- **Walgreens:** 12% on 11/26, 15% today.
-- **Dick's Sporting Goods:** 2% on 11/26, 12% today.
-- **Nike:** 6% on 11/26, 10% today.
-- **Priceline:** up to 4% on 11/26, up to 10% today.
-- **Booking.com:** up to 6% on 11/26, up to 8% today.
-- **Chewy:** 2% on 11/26, 8% today.
-- **Sephora:** 2% on 11/26, 8% today.
-- **H&M:** 2% on 11/26, 6% today.
+- **Adidas:** up to 12% on 11/27, up to 15% today.
+- **PetSmart:** 20% on 11/27, 15% today.
+- **Carter's:** 15% on 11/27, 12% today.
+- **Chewy:** 8% on 11/27, 12% today.
+- **Columbia:** 15% on 11/27, 12% today.
+- **Dyson:** 15% on 11/27, 12% today.
+- **Macy's:** 15% on 11/27, 12% today.
+- **Ray-Ban:** up to 25% on 11/27, up to 12% today.
+- **Skechers:** 15% on 11/27, 12% today.
+- **Under Armour:** 15% on 11/27, 12% today.
+- **Walgreens:** 15% on 11/27, 12% today.
+- **Viator:** 12% on 11/27, 11% today.
+- **Lenovo:** 12% on 11/27, 10% today.
+- **Zappos:** 12% on 11/27, 10% today.
+- **Priceline:** up to 10% on 11/27, up to 8% today.
+- **Lowe's:** up to 8% on 11/27, up to 6% today.
+- **Sephora:** 8% on 11/27, 6% today.
+- **IHG:** 12% on 11/27, up to 5% today.
+- **Expedia:** up to 12% on 11/27, up to 3% today.
+- **Hotels.com:** up to 12% on 11/27, up to 3% today.
+- **Vrbo:** up to 12% on 11/27, 3% today.
+- **Ace Hardware:** 12% on 11/27, up to 2% today.
+- **Banana Republic:** 12% on 11/27, 2% today.
+- **Dick's Sporting Goods:** 12% on 11/27, 2% today.
+- **Nike:** 10% on 11/27, 2% today.
+- **Staples:** up to 12% on 11/27, 2% today.
 
 Readings on this page started on 11/24/2026. Each reading is the headline rate in the title of the store's own page on Rakuten, taken once in the morning, Pacific time.
 
 ## Stores showing no cash back today
 
-DoorDash, Hertz, Hilton, Home Depot, Lululemon, Nordstrom, Pottery Barn, Walmart, Wayfair, Williams Sonoma.
+Bath & Body Works, Costco, DoorDash, GameStop, Hertz, Hilton, Home Depot, JCPenney, Lululemon, Nordstrom, Pottery Barn, Walmart, Wayfair, Williams Sonoma.
 
 A store can drop to no cash back for a day or a season and come back later. A store that is missing from the table either has no page on Rakuten or its page could not be read today; that is not confirmed either way.
 
@@ -143,13 +159,13 @@ A purchase usually shows as pending within days, then is confirmed after the sto
 ## Quick answers
 
 **Which store has the highest Rakuten rate today?**
-Among the stores read on November 27, 2026, the highest headline rates were Petco (25%), Ray-Ban (up to 25%), PetSmart (20%), Bloomingdale's (15%), Carter's (15%). These are ceilings; most items earn less.
+Among the stores read on November 28, 2026, the highest headline rates were Petco (25%), Adidas (up to 15%), Bloomingdale's (15%), Neiman Marcus (up to 15%), PetSmart (15%). These are ceilings; most items earn less.
 
 **How often do Rakuten rates change?**
 Daily, and sometimes during the day. This page is read once each morning, so check the store's Rakuten page before buying.
 
 **Why does a store show no cash back?**
-Stores set their own rates and can pause them. Today these showed none: DoorDash, Hertz, Hilton, Home Depot, Lululemon, Nordstrom, Pottery Barn, Walmart, Wayfair, Williams Sonoma.
+Stores set their own rates and can pause them. Today these showed none: Bath & Body Works, Costco, DoorDash, GameStop, Hertz, Hilton, Home Depot, JCPenney, Lululemon, Nordstrom, Pottery Barn, Walmart, Wayfair, Williams Sonoma.
 
 ## Sources
 

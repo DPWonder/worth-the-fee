@@ -545,7 +545,10 @@ def build():
             store, rate, rday = sr
             d = date.fromisoformat(rday)
             low = rate[0].lower() + rate[1:]
-            seo_title = f'Rakuten {store} cash back: {low} on {d.strftime("%b %-d")}, and what is excluded'
+            # Title test from 2026-11-28 (Google's views fell from 11-25): stores A to M use the page's own title again,
+            # N to Z keep the dated rate in the search title. Compare the two groups' Google views from 12-01; see research/owner-log.md.
+            if store[:1].upper() >= "N":
+                seo_title = f'Rakuten {store} cash back: {low} on {d.strftime("%b %-d")}, and what is excluded'
             rate_line = (f'<p class="ratenow"><strong>Rate read from Rakuten on {d.strftime("%B %-d, %Y")}: {esc(low)}.</strong> '
                          f'It can change within a day. <a href="{BASE}rakuten-cash-back-rates-today-by-store/">Today\'s rates at every store we track</a>.</p>')
         ld = [{
