@@ -128,8 +128,11 @@ def pct(rate):
 def main():
     today = datetime.date.today()
     with ThreadPoolExecutor(8) as ex:
-        got = [g for g in ex.map(fetch, STORES) if g]
-    if len(got) < 20:
+        res = list(ex.map(fetch, STORES))
+    # One slower second try for any store that did not answer, so a busy moment does not leave a gap in the history.
+    res = [g or fetch(s) for g, s in zip(res, STORES)]
+    got = [g for g in res if g]
+    if len(got) < 0.8 * len(STORES):
         raise SystemExit(f"only {len(got)} stores read; page left as it was")
 
     hist = []

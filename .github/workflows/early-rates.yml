@@ -22,6 +22,17 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install -q Markdown pillow
+      - name: Test only (manual runs) - how many stores can this machine read?
+        if: github.event_name == 'workflow_dispatch'
+        run: |
+          python - <<'PY'
+          import rates
+          from concurrent.futures import ThreadPoolExecutor
+          with ThreadPoolExecutor(8) as ex:
+              res = list(ex.map(rates.fetch, rates.STORES))
+          print("stores read:", sum(1 for r in res if r), "of", len(rates.STORES))
+          print("not read:", [s[0] for r, s in zip(res, rates.STORES) if not r])
+          PY
       - name: Read today's rates, rebuild and publish
         run: |
           today=$(date +%F)
