@@ -102,4 +102,4 @@ Joining costs nothing; the one fee in the terms is covered in [is Rakuten free](
 - [Rakuten: Target store page](https://www.rakuten.com/target.com)
 - [Rakuten: Checking the status of your cash back](https://www.rakuten.com/help/article/tracking-your-cash-back-360002117107)
 
-Rate read from Rakuten on 2026-11-28: 2%. It showed the same headline rate on all 5 days we read it since Nov 24. Stores at their highest rate today: https://itsworththefee.com/rakuten-stores-at-highest-rate-today/
+Rate read from Rakuten on 2026-11-29: 2%. It showed the same headline rate on all 6 days we read it since Nov 24. Stores at their highest rate today: https://itsworththefee.com/rakuten-stores-at-highest-rate-today/

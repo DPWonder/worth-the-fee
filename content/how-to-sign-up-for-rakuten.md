@@ -1,15 +1,15 @@
 ---
-title: How do you sign up for Rakuten, and what does it ask for?
+title: How to sign up for Rakuten, and what the sign-up asks for
 slug: how-to-sign-up-for-rakuten
-description: Rakuten asks for an email and password, or a Facebook, Google or Apple sign-in. No card or bank account is needed to join; an address is needed to be paid.
+description: How to sign up for Rakuten, read November 29, 2026: an email and password, or a Facebook, Google or Apple sign-in. No card is needed to join.
 topic: rakuten
 cta: rakuten
-checked: 2026-11-26
+checked: 2026-11-29
 ---
 
-To sign up for Rakuten you give an email address and a password, or you join with a Facebook, Google or Apple account. No payment card or bank account is needed to join; a mailing address and a payment choice are needed later, before Rakuten will pay you.
+To sign up for Rakuten you give an email address and a password, or you join with a Facebook, Google or Apple account, as Rakuten's join article read on November 29, 2026. No payment card or bank account is needed to join; a mailing address and a payment choice are needed later, before Rakuten will pay you.
 
-This page is information, not financial advice. It covers only the joining step, as read on Rakuten's own pages on November 26, 2026. What happens after that is on [how Rakuten works, step by step](/how-does-rakuten-work-step-by-step/), and the costs are on [is Rakuten free](/is-rakuten-free/).
+This page is information, not financial advice. It covers only the joining step, as re-read on Rakuten's own pages on November 29, 2026; no step or number had changed since the last reading. Rakuten's help page says the account can be created at Rakuten.com or in its mobile app. What happens after that is on [how Rakuten works, step by step](/how-does-rakuten-work-step-by-step/), and the costs are on [is Rakuten free](/is-rakuten-free/).
 
 ## What the sign-up asks for
 
@@ -37,7 +37,7 @@ Rakuten's terms set three limits:
 
 Rakuten gives a new member one joining bonus, tied to how the account was opened. Join from Rakuten's own pages and the welcome bonus shown there applies. Join through a member's link, or pick "Did someone refer you?" at the bottom of the join form and enter that member's Rakuten email, and the referral bonus applies instead. The join article describes the referral choice only on the join form; adding a referrer after the account exists is not confirmed.
 
-Bonus amounts vary and change, and the two cannot be combined. The comparison is on [welcome bonus or referral bonus](/rakuten-welcome-bonus-vs-referral-bonus/).
+On November 29, 2026, signed out, Rakuten's store pages showed a $10 welcome bonus, its home page an extra 10% cash back for new members, and its referral page $50 after $50 of purchases. Bonus amounts vary and change, and the two cannot be combined. The comparison is on [welcome bonus or referral bonus](/rakuten-welcome-bonus-vs-referral-bonus/).
 
 ## What has to happen after you join
 
@@ -47,7 +47,7 @@ Opening the account does not pay a bonus by itself. Rakuten's new member FAQ lis
 2. Shop through Rakuten and make a qualifying purchase of at least $25 within 90 days of becoming a member.
 3. Choose how you want to be paid in Account Settings, with a mailing address on file.
 
-That $25 figure is the welcome bonus requirement as read on November 26, 2026. A referral offer sets its own spending requirement, and either can change. The rules on what counts as a qualifying purchase, and what makes a bonus fail, are on [how the sign-up and referral bonuses work](/rakuten-50-bonus-how-it-works/).
+That $25 figure is the welcome bonus requirement as read on November 29, 2026. A referral offer sets its own spending requirement, and either can change. Rakuten's join article says you can shop and earn once you sign up, so a purchase on the first day can count; see [joining today and earning the same day](/join-rakuten-today-earn-cash-back-same-day/). The rules on what counts as a qualifying purchase, and what makes a bonus fail, are on [how the sign-up and referral bonuses work](/rakuten-50-bonus-how-it-works/).
 
 ## Choosing cash or Amex points
 
@@ -87,3 +87,7 @@ Yes. Rakuten's join article lists Facebook, Google and Apple as ways to join.
 - [Rakuten: Choosing how you get paid](https://www.rakuten.com/help/article/choosing-how-you-get-paid-360002100828)
 - [Rakuten: American Express Membership Rewards points FAQ](https://www.rakuten.com/help/article/american-express-membership-rewards-points-faq-360017609253)
 - [Rakuten: Referral program terms](https://www.rakuten.com/help/article/referral-program-terms-360002101348)
+- [Rakuten: How does Rakuten work?](https://www.rakuten.com/help/article/how-does-rakuten-work-360002117047)
+- [Rakuten: Refer-a-friend page](https://www.rakuten.com/referral)
+- [Rakuten: home page](https://www.rakuten.com/)
+- [Rakuten: Best Buy store page](https://www.rakuten.com/bestbuy.com)

@@ -1,12 +1,12 @@
 # Is Rakuten free? Yes, free to join and use, with one fee that can apply
 
 Source: https://itsworththefee.com/is-rakuten-free/
-Facts checked: 2026-11-26
+Facts checked: 2026-11-29
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-Yes, Rakuten is free to join and free to use: there is no membership fee and no charge for shopping through it. The catch is not a price but a trade, because Rakuten collects data on your shopping, pays only four times a year, and holds any balance under about $5.
+Yes, Rakuten is free to join and free to use: its own pages, read on November 29, 2026, list no membership fee and no charge for shopping through it. The catch is not a price but a trade, because Rakuten collects data on your shopping, pays only four times a year, and holds any balance under about $5.
 
-This page is information, not financial advice. Every figure was re-read on Rakuten's own pages on November 26, 2026; its terms carry the date October 23, 2026. For what happens after you join, see [how Rakuten works, step by step](/how-does-rakuten-work-step-by-step/).
+This page is information, not financial advice. Every figure was re-read on Rakuten's own pages on November 29, 2026, and none had changed since the last reading; its terms carry the date October 23, 2026. For the joining step, see [how to sign up for Rakuten](/how-to-sign-up-for-rakuten/); for what happens after, see [how Rakuten works, step by step](/how-does-rakuten-work-step-by-step/).
 
 ## What it costs in money
 
@@ -51,7 +51,7 @@ Stores pay Rakuten a commission when it sends them a shopper who buys. Rakuten k
 
 ## Is the joining bonus free too
 
-The bonus for new members costs nothing, but it is not paid for joining alone. As read on November 26, 2026, the welcome bonus terms ask for at least $25 of purchases that earn cash back within 90 days, and the referral offer asks for $50. Amounts vary and change; see [how the sign-up and referral bonuses work](/rakuten-50-bonus-how-it-works/) and [welcome bonus or referral bonus](/rakuten-welcome-bonus-vs-referral-bonus/).
+The bonus for new members costs nothing, but it is not paid for joining alone. As read on November 29, 2026, the welcome bonus terms ask for at least $25 of purchases that earn cash back within 90 days, and the referral offer asks for $50. That day, signed out, Rakuten's store pages showed a $10 welcome bonus, its home page an extra 10% cash back for new members, and its referral page $50 after $50 of purchases. Amounts vary and change. An order placed the day you join can count; see [joining today and earning the same day](/join-rakuten-today-earn-cash-back-same-day/). See also [how the sign-up and referral bonuses work](/rakuten-50-bonus-how-it-works/) and [welcome bonus or referral bonus](/rakuten-welcome-bonus-vs-referral-bonus/).
 
 ## Who should skip it
 
@@ -82,3 +82,4 @@ About $5 in confirmed cash back. The help page says $5; the terms say $5.01. Les
 - [Rakuten: Rakuten+ FAQ](https://www.rakuten.com/help/category/rakuten-33139494773011)
 - [Rakuten: Welcome bonus terms](https://www.rakuten.com/help/article/welcome-bonus-terms)
 - [Rakuten: Refer-a-friend page](https://www.rakuten.com/referral)
+- [Rakuten: Best Buy store page](https://www.rakuten.com/bestbuy.com)

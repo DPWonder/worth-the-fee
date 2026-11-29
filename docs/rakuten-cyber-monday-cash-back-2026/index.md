@@ -1,14 +1,14 @@
-# Rakuten Cyber Monday cash back 2026: what Rakuten shows two days before, and how it differs from Black Friday
+# Rakuten Cyber Monday cash back 2026: what Rakuten shows the day before, and how it differs from Black Friday
 
 Source: https://itsworththefee.com/rakuten-cyber-monday-cash-back-2026/
-Facts checked: 2026-11-28
+Facts checked: 2026-11-29
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-Two days before Cyber Monday (November 30, 2026), Rakuten's Cyber Monday page still showed raised rates at many stores, such as 12% at Levi's and The North Face and 15% at kate spade new york. But the Black Friday rates did not all carry over: on November 28, 24 of the 77 stores this site reads each morning paid less than the day before. No Rakuten page promises any store's rate for Monday; that is not confirmed.
+The day before Cyber Monday (November 30, 2026), Rakuten's Cyber Monday page showed raised rates at most of its featured stores: 12% at Macy's, Levi's and The North Face, and 20% at kate spade new york. Rates were steady over the weekend: on November 29, 77 of the 81 stores this site reads each morning showed the same rate as on Saturday, and Nike was back at 10% after a day at 2%. No Rakuten page promises any store's rate for Monday; that is not confirmed.
 
 This page is information, not financial advice. Rates change daily, so the rate on the store's Rakuten page when you buy is the one that counts. The table lower on this page shows each tracked store's rate day by day, and [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/) has this morning's readings. New to Rakuten? See [is Rakuten free](/is-rakuten-free/), [how to sign up](/how-to-sign-up-for-rakuten/) and [what the sign-up bonus asks you to spend](/rakuten-50-bonus-how-it-works/).
 
-## What Rakuten's pages say on November 28, 2026
+## What Rakuten's pages say on November 29, 2026
 
 - The date: Monday, November 30, 2026.
 - Earning on the day works the same as on any other day.
@@ -16,30 +16,30 @@ This page is information, not financial advice. Rates change daily, so the rate 
 - Some stores extend their sales to a whole Cyber Week. Asked whether deals are extended through Cyber Week, the page answers "Often, yes."
 - Limited-time offers can end, and items can sell out.
 
-**Not confirmed:** any store's rate for November 30, whether the 12% rate still shown at more than 200 stores on November 28 continues through Monday or Cyber Week, and an end date for the event. None of these is stated on Rakuten's Cyber Monday page or Black Friday page.
+**Not confirmed:** any store's rate for November 30, whether the 12% rate still shown at more than 200 stores on November 29 continues through Monday or Cyber Week, and an end date for the event. None of these is stated on Rakuten's Cyber Monday page or Black Friday page.
 
-## Rates on the Cyber Monday page two days ahead
+## Rates on the Cyber Monday page the day before
 
-Read on Rakuten's Cyber Monday page on November 28, 2026, signed out. "Was" is Rakuten's label for the usual rate.
+Read on Rakuten's Cyber Monday page on November 29, 2026, signed out. "Was" is Rakuten's label for the usual rate.
 
-- 37 stores were featured, and 17 of them showed 12%.
-- Examples: Levi's 12% (was 2%), The North Face 12% (was 2%), New Balance 12% (was 3%), JBL 12% (was 2%), Samsonite 12% (was 2.5%), kate spade new york 15% (was 2%), Saks Fifth Avenue 15% (was 2%), Stuart Weitzman 20% (was 2%).
-- Not every featured store was raised. Dell Technologies showed 2% with no "was" label; on November 27 the same page listed it at 12% (was 2%). ALO and Design Within Reach also showed 2%.
-- Lowe's showed up to 6% (was 1%) and Samsung up to 6% (was 2%).
-- Several sale banners on the page carried labels saying they end today or tomorrow. Those labels belong to the store's sale, and the page does not say whether the cash back rate ends with it.
+- 45 stores were featured, and 20 of them showed 12%. On November 28 the page featured 37 stores, 17 of them at 12%.
+- Examples: Macy's 12% (was 2%), Levi's 12% (was 2%), The North Face 12% (was 2%), New Balance 12% (was 3%), Chewy 12% (was 2%), Dyson 12% (was 1%), Clinique 15% (was 2%), adidas up to 15% (was 2%), Stuart Weitzman 20% (was 2%).
+- Raised since Saturday: kate spade new york showed 20% (was 2%); on November 28 it showed 15%. Nike showed 10% (was 2%); on November 28 its page read 2%.
+- Not every featured store was raised. Kohl's, ALO and Clarins showed 2% with no "was" label.
+- Rakuten's Black Friday page, read the same morning, carried a countdown labeled "Ends In" with about eight hours left at 9:05 AM Pacific time. What ends is not stated; that is not confirmed.
 
-How the headline rate moved at six stores, from this page's readings and this site's morning tracker:
+How the headline rate moved at six stores, from this site's morning tracker:
 
-| Store | November 23 | Black Friday, November 27 | November 28 |
+| Store | Black Friday, November 27 | November 28 | November 29 |
 |---|---|---|---|
-| Macy's | 10% | 15% | 12% |
-| Dyson | 10% | 15% | 12% |
-| Lenovo | 10% | 12% | 10% |
-| Nike | 10% | 10% | 2% |
-| kate spade new york | 15% | 15% | 15% |
+| Macy's | 15% | 12% | 12% |
+| Dyson | 15% | 12% | 12% |
+| Lenovo | 12% | 10% | 10% |
+| Nike | 10% | 2% | 10% |
+| Petco | 25% | 25% | 15% |
 | Kohl's | 2% | 2% | 2% |
 
-These are snapshots, not a forecast. Between the mornings of November 27 and 28, 24 tracked stores fell, 2 rose (Chewy from 8% to 12%, Adidas from up to 12% to up to 15%) and 51 stayed the same. Travel fell most: Expedia and Hotels.com went from up to 12% to up to 3%. A rate that dropped on Saturday may or may not return on Monday; Nike showed 6% from November 24 to 26, 10% on November 27 and 2% on November 28.
+These are snapshots, not a forecast. Between the mornings of November 28 and 29, 2 tracked stores rose (Nike, and Under Armour from 12% to 15%), 2 fell (Petco, and Bloomingdale's from 15% to 12%) and 77 stayed the same. A rate that dropped may or may not return: Nike's did within a day, and Expedia's had not by November 29. See [which stores are at their highest rate today](/rakuten-stores-at-highest-rate-today/), [pet store rates this week](/rakuten-pet-store-rates-chewy-petco-petsmart-this-week/) and [travel site rates over Thanksgiving week](/rakuten-travel-site-rates-thanksgiving-week-2026/).
 
 ## How it differs from Black Friday
 
@@ -64,7 +64,7 @@ These are dated reports, not a guide to 2026.
 | 2023 | 15% cash back billed for Cyber Monday at stores including LEGO, Samsung, Nike and Macy's | 9to5Toys, November 23, 2023 |
 | 2025 | Black Friday rates of 12% to 20% at several stores; rates expected to move into Cyber Monday | The Points Guy, November 28, 2025 |
 
-The 2023 report came out four days before Cyber Monday, so the offer was not limited to the Monday. No dated report of Rakuten's rates on Cyber Monday itself in 2024 or 2025 was found; those are not confirmed.
+No dated report of Rakuten's rates on Cyber Monday itself in 2024 or 2025 was found; those are not confirmed.
 
 ## When a November 30 order is paid
 
@@ -80,7 +80,7 @@ These dates are worked out from Rakuten's typical range. Rakuten's terms give 90
 ## Who should skip it
 
 - The item costs less at a store Rakuten does not cover. A lower price now is worth more than a rebate paid in February or May.
-- You are waiting for Monday only because of a rate. No Monday rate has been published, some rates fell on November 28, and the item may sell out first.
+- You are waiting for Monday only because of a rate. No Monday rate has been published, some rates fell after Black Friday, and the item may sell out first.
 - You have a coupon code from another site worth more than the cash back. Codes not listed on Rakuten can void it.
 - You would add to the order because the rate looks high. Twelve percent back still leaves 88% spent.
 
@@ -90,7 +90,7 @@ These dates are worked out from Rakuten's typical range. Rakuten's terms give 90
 Monday, November 30, 2026, three days after Black Friday on November 27.
 
 **Are Rakuten rates higher on Cyber Monday than on Black Friday?**
-Not confirmed. As of November 28, Rakuten has not published Monday's rates, and 24 of 77 tracked stores fell the day after Black Friday.
+Not confirmed. As of November 29, Rakuten has not published Monday's rates. 24 of 77 tracked stores fell the day after Black Friday, and 77 of 81 were unchanged the day after that.
 
 **Do Cyber Monday rates last all week?**
 Often, by Rakuten's account: some stores extend sales through Cyber Week and some deals last one day. It varies by store.

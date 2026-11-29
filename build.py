@@ -69,12 +69,15 @@ STORE_RATES = _store_rates()
 
 
 def _store_history():
-    """slug -> [(day, rate), ...] oldest first: every reading of that store in research/rakuten-rates.csv."""
+    """key -> [(day, rate), ...] oldest first: every reading of that store in research/rakuten-rates.csv.
+    The key is the store's page slug; when several stores share one page (Expedia and Booking.com; Dell, HP and
+    Lenovo) it is "slug#Store", so their readings are never mixed and the shared page gets no single-store history."""
     out = {}
     try:
         import csv as _csv
         import rates as _rates
-        slug = {s[0]: s[2] for s in _rates.STORES}
+        shared = {s[2] for s in _rates.STORES if sum(1 for x in _rates.STORES if x[2] == s[2]) > 1}
+        slug = {s[0]: (s[2] + "#" + s[0] if s[2] in shared else s[2]) for s in _rates.STORES}
         for r in _csv.DictReader(open(ROOT / "research" / "rakuten-rates.csv")):
             if r["store"] in slug:
                 out.setdefault(slug[r["store"]], []).append((r["date"], r["rate"]))
@@ -155,10 +158,13 @@ def hilo_page():
         return False
     groups = {"high": [], "low": [], "mid": [], "flat": []}
     last = first = None
-    for sl, h in STORE_HISTORY.items():
-        st = standing(sl)
+    for key, h in STORE_HISTORY.items():
+        st = standing(key)
         if not st:
             continue
+        sl = key.split("#")[0]
+        if "#" in key:
+            name[sl] = key.split("#")[1]
         nums = [_pct(r) for _, r in h]
         hi = max(nums)
         hi_d, hi_r = [(d, r) for (d, r), x in zip(h, nums) if x == hi][-1]
@@ -279,9 +285,12 @@ def holiday_grid_html():
     last = days[-1]
     up = down = same = none = 0
     rows = []
-    for sl, v in by.items():
+    for key, v in by.items():
         if last not in v:
             continue
+        sl = key.split("#")[0]
+        if "#" in key:
+            name[sl] = key.split("#")[1]
         ds = sorted(v)
         a, b = num(v[ds[0]]), num(v[last])
         if v[last] == "None":

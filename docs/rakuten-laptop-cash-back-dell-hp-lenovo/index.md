@@ -95,4 +95,4 @@ Not at Dell or Lenovo. Both exclude warranties; HP's terms do not mention them.
 - [Rakuten: Lenovo store page](https://www.rakuten.com/lenovo.com)
 - [Rakuten: Terms and conditions](https://www.rakuten.com/help/article/terms-conditions)
 
-Rate read from Rakuten on 2026-11-28: 10%. In our 10 daily readings since Nov 24 it has ranged from 2% to 12% (the high last seen Nov 27). Stores at their highest rate today: https://itsworththefee.com/rakuten-stores-at-highest-rate-today/
+Rate read from Rakuten on 2026-11-29: 10%. Stores at their highest rate today: https://itsworththefee.com/rakuten-stores-at-highest-rate-today/
