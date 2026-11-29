@@ -58,7 +58,7 @@ def _store_rates():
             return out
         slug = {s[0]: s[2] for s in _rates.STORES}
         for r in rows:
-            if r["date"] == last and r["store"] in slug and "%" in r["rate"]:
+            if r["date"] == last and slug.get(r["store"]) and "%" in r["rate"]:
                 out[slug[r["store"]]] = (r["store"], r["rate"], last)
     except Exception:
         pass
@@ -66,6 +66,20 @@ def _store_rates():
 
 
 STORE_RATES = _store_rates()
+
+
+def _tracked():
+    """How many stores the newest reading in research/rakuten-rates.csv covers."""
+    try:
+        import csv as _csv
+        rows = list(_csv.DictReader(open(ROOT / "research" / "rakuten-rates.csv")))
+        last = max(r["date"] for r in rows)
+        return sum(1 for r in rows if r["date"] == last)
+    except Exception:
+        return 80
+
+
+TRACKED = _tracked()
 
 
 def _store_history():
@@ -363,6 +377,8 @@ def holiday_grid_html():
             store = f'<a href="{BASE}{sl}/">{store}</a>'
         cells = "".join(f"<td>{esc(v.get(d, '-'))}</td>" for d in days)
         rows.append((-(b if b is not None else -1), name.get(sl, sl).lower(), f"<tr><td>{store}</td>{cells}<td>{note}</td></tr>"))
+    n_first = sum(1 for r in rows if r[2].endswith("<td>first reading</td></tr>"))
+    firsts = f" {n_first} were added to the list that day, so they have one reading and nothing to compare yet." if n_first else ""
     rows.sort()
     nice = lambda d: date.fromisoformat(d).strftime("%b %-d")
     long = lambda d: date.fromisoformat(d).strftime("%B %-d, %Y")
@@ -371,7 +387,7 @@ def holiday_grid_html():
     return (f'<h2>Every store we track, day by day from November 24</h2>'
             f'<p>We read the headline rate on each store\'s Rakuten page once a day. Of the {len(rows)} stores read on {long(last)}, '
             f'{up} showed a higher headline rate than on their first reading this week, {down} a lower one and {same} the same. '
-            f'{none} showed no cash back. A new column is added each day through Cyber Monday, November 30. '
+            f'{none} showed no cash back.{firsts} A new column is added each day through Cyber Monday, November 30. '
             f'"Up to" rates apply to some categories only; each store\'s page lists them. '
             f'<a href="{BASE}rakuten-rate-history/">Full history and download</a>.</p>'
             f'<div class="tablewrap"><table><thead><tr><th>Store</th>{head}<th>Against first reading</th></tr></thead>'
@@ -855,7 +871,7 @@ def build():
 <p class="eyebrow">Independent. Sourced. Dated.</p>
 <h1>Is it worth the fee?</h1>
 <p class="lede">Travel cards and programs sell a big number. We work out what it is worth for the way <em>you</em> travel, and we say so when the answer is no.</p>
-<p class="herocta"><a class="btn" href="{BASE}fee-calculator/">Try the annual fee calculator</a> <a class="btn" href="{BASE}rakuten-cash-back-rates-today-by-store/">Today's Rakuten rates at 70 stores</a></p>
+<p class="herocta"><a class="btn" href="{BASE}fee-calculator/">Try the annual fee calculator</a> <a class="btn" href="{BASE}rakuten-cash-back-rates-today-by-store/">Today's Rakuten rates at {TRACKED} stores</a></p>
 <div class="tgrid">{tcards}</div>
 </div></section>
 {home_rates_html()}

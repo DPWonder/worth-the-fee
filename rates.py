@@ -70,6 +70,30 @@ STORES = [
     ("JOANN", "joann.com", ""), ("Hilton", "hilton.com", "rakuten-hilton-cash-back-how-it-works"), ("Marriott", "shop/marriotthotelsandresorts", "rakuten-marriott-cash-back-how-it-works"),
     ("IHG", "ihg.com", "rakuten-ihg-cash-back-how-it-works"), ("Hertz", "hertz.com", "rakuten-hertz-cash-back-how-it-works"), ("Avis", "avis.com", "rakuten-avis-cash-back-how-it-works"),
     ("TurboTax", "turbotax.com", "rakuten-turbotax-cash-back-how-it-works"), ("Verizon", "verizon.com", "rakuten-verizon-cash-back-how-it-works"), ("AT&T", "att.com", "rakuten-att-cash-back-how-it-works"),
+    # Added 2026-11-29: read daily for the rates-today page and the history file; no page of their own yet.
+    ("Hollister", "shop/hollisterco", ""), ("Madewell", "shop/madewell", ""), ("Coach", "shop/coach", ""), ("Coach Outlet", "shop/coachoutlet", ""),
+    ("Kate Spade", "shop/katespade", ""), ("Michael Kors", "shop/michaelkors", ""), ("Tory Burch", "shop/toryburch", ""), ("Ralph Lauren", "shop/ralphlauren", ""),
+    ("Calvin Klein", "shop/calvinklein", ""), ("Puma", "shop/puma", ""), ("Reebok", "shop/reebok", ""), ("Vans", "shop/vans", ""),
+    ("Converse", "shop/converse", ""), ("UGG", "shop/ugg", ""), ("Timberland", "shop/timberland", ""), ("REI", "shop/rei", ""),
+    ("Backcountry", "shop/backcountry", ""), ("Fanatics", "shop/fanatics", ""), ("Finish Line", "shop/finishline", ""), ("JD Sports", "shop/jdsports", ""),
+    ("Champs Sports", "shop/champssports", ""), ("Nordstrom Rack", "shop/nordstromrack", ""), ("Saks Off 5th", "shop/saksoff5th", ""), ("Athleta", "shop/athleta", ""),
+    ("Express", "shop/express", ""), ("Loft", "shop/loft", ""), ("Ann Taylor", "shop/anntaylor", ""), ("Torrid", "shop/torrid", ""),
+    ("Lane Bryant", "shop/lanebryant", ""), ("ASOS", "shop/asos", ""), ("Lands' End", "shop/landsend", ""), ("L.L.Bean", "shop/llbean", ""),
+    ("Eddie Bauer", "shop/eddiebauer", ""), ("Belk", "shop/belk", ""), ("Dillard's", "shop/dillards", ""), ("QVC", "shop/qvc", ""),
+    ("HSN", "shop/hsn", ""), ("Crate & Barrel", "shop/crateandbarrel", ""), ("Ashley", "shop/ashleyfurniture", ""), ("World Market", "shop/worldmarket", ""),
+    ("Logitech", "shop/logitech", ""), ("Garmin", "shop/garmin", ""), ("Clinique", "shop/clinique", ""), ("Estee Lauder", "shop/esteelauder", ""),
+    ("MAC Cosmetics", "shop/maccosmetics", ""), ("Kiehl's", "shop/kiehls", ""), ("Dermstore", "shop/dermstore", ""), ("Bluemercury", "shop/bluemercury", ""),
+    ("Tarte", "shop/tartecosmetics", ""), ("iHerb", "shop/iherb", ""), ("GNC", "shop/gnc", ""), ("The Vitamin Shoppe", "shop/vitaminshoppe", ""),
+    ("Shutterfly", "shop/shutterfly", ""), ("Vistaprint", "shop/vistaprint", ""), ("1-800-Flowers", "shop/1800flowers", ""), ("LEGO", "shop/lego", ""),
+    ("Disney Store", "shop/shopdisney", ""), ("Hanna Andersson", "shop/hannaandersson", ""), ("Journeys", "shop/journeys", ""), ("Famous Footwear", "shop/famousfootwear", ""),
+    ("Cole Haan", "shop/colehaan", ""), ("Steve Madden", "shop/stevemadden", ""), ("Sunglass Hut", "shop/sunglasshut", ""), ("LensCrafters", "shop/lenscrafters", ""),
+    ("1-800 Contacts", "shop/1800contacts", ""), ("Advance Auto Parts", "shop/advanceautoparts", ""), ("AutoZone", "shop/autozone", ""), ("Cabela's", "shop/cabelas", ""),
+    ("Travelocity", "shop/travelocity", ""), ("Orbitz", "shop/orbitz", ""), ("Hotwire", "shop/hotwire", ""), ("Tripadvisor", "shop/tripadvisor", ""),
+    ("Budget", "shop/budget", ""), ("Wyndham", "shop/wyndhamhotels", ""), ("Best Western", "shop/bestwestern", ""), ("Groupon", "shop/groupon", ""),
+    ("Ticketmaster", "shop/ticketmaster", ""), ("Vivid Seats", "shop/vividseats", ""), ("Acer", "shop/acer", ""), ("Overstock", "shop/overstock", ""),
+    ("Bed Bath & Beyond", "shop/bedbathandbeyond", ""), ("Patagonia", "shop/patagonia", ""), ("Glossier", "shop/glossier", ""), ("Zales", "shop/zales", ""),
+    ("Brooks Brothers", "shop/brooksbrothers", ""), ("Men's Wearhouse", "shop/menswearhouse", ""), ("Oakley", "shop/oakley", ""), ("Hoka", "shop/hoka", ""),
+    ("Guitar Center", "shop/guitarcenter", ""),
 ]
 
 
@@ -178,7 +202,7 @@ This page is information, not financial advice. Rates change daily, and sometime
 
 {change_block}
 
-Readings on this page started on {first_day[5:].replace('-', '/')}/{first_day[:4]}. Each reading is the headline rate in the title of the store's own page on Rakuten, taken once in the morning, Pacific time.
+Readings on this page started on {first_day[5:].replace('-', '/')}/{first_day[:4]}. Each reading is the headline rate in the title of the store's own page on Rakuten, taken once a day, usually early in the morning, Pacific time. A store marked "First reading" was added to the list that day.
 
 ## Stores showing no cash back today
 
