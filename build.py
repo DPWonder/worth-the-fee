@@ -145,6 +145,61 @@ def standing(slug):
     return "mid", f"In our {n} daily readings since {since} it has ranged from {_say(lo_r)} to {_say(hi_r)} (the high last seen {nice(hi_d)})."
 
 
+def _first_published():
+    """slug -> the day its content file first entered the repository (so datePublished stays put)."""
+    out = {}
+    try:
+        import subprocess
+        log = subprocess.run(["git", "log", "--diff-filter=A", "--format=@%as", "--name-only", "--", "content/"],
+                             cwd=ROOT, capture_output=True, text=True, timeout=30).stdout
+        day = None
+        for line in log.splitlines():
+            if line.startswith("@"):
+                day = line[1:]
+            elif line.endswith(".md") and day:
+                slug = line.split("/")[-1][:-3]
+                out[slug] = min(out.get(slug, day), day)
+    except Exception:
+        pass
+    return out
+
+
+FIRST_PUBLISHED = _first_published()
+
+
+def home_rates_html():
+    """Home page block: the ten highest Rakuten rates in today's reading, with where each stands, and the join button."""
+    if not STORE_RATES:
+        return ""
+    rows = [(n, slug, store, rate) for slug, (store, rate, _) in STORE_RATES.items() if (n := _pct(rate))]
+    seen, top = set(), []
+    for n, slug, store, rate in sorted(rows, key=lambda r: (-r[0], r[2])):
+        if store in seen:
+            continue
+        seen.add(store)
+        top.append((slug, store, rate))
+        if len(top) == 10:
+            break
+    if len(top) < 5:
+        return ""
+    d = date.fromisoformat(next(iter(STORE_RATES.values()))[2])
+    word = {"high": "Highest we have read", "low": "Lowest we have read", "mid": "Below its high", "flat": "Unchanged"}
+    def stand(slug):
+        st = standing(slug)
+        return word[st[0]] if st else "New reading"
+    trs = "".join(f'<tr><td><a href="{BASE}{slug}/">{esc(store)}</a></td><td>{esc(rate)}</td><td>{stand(slug)}</td></tr>'
+                  for slug, store, rate in top)
+    return (f'<section class="all homerates"><div class="wrap"><h2>Highest Rakuten cash back rates today</h2>'
+            f'<p>Read from Rakuten\'s own store pages on {d.strftime("%B %-d, %Y")}. The ten highest headline rates among the '
+            f'stores we read every day. "Up to" means the top category; most items earn less, and a rate can change within a day.</p>'
+            f'<div class="tablewrap"><table><thead><tr><th>Store</th><th>Rate on {d.strftime("%b %-d")}</th><th>Against our daily readings</th></tr></thead><tbody>{trs}</tbody></table></div>'
+            f'<p><a href="{BASE}rakuten-cash-back-rates-today-by-store/">Today\'s rate at every store</a> &middot; '
+            f'<a href="{BASE}{HILO_PATH}">Stores at their highest rate today</a> &middot; '
+            f'<a href="{BASE}rakuten-rate-history/">Every reading since November 24</a> &middot; '
+            f'<a href="{BASE}how-does-rakuten-work-step-by-step/">How Rakuten works, before you join</a></p>'
+            f'{mini_cta(["rakuten"])}</div></section>')
+
+
 HILO_PATH = "rakuten-stores-at-highest-rate-today/"
 
 
@@ -710,7 +765,7 @@ def build():
         ld = [{
             "@context": "https://schema.org", "@type": "Article",
             "headline": pg["title"], "description": pg["description"],
-            "dateModified": checked, "datePublished": checked, "image": SITE + "og/" + pg["slug"] + ".png",
+            "dateModified": checked, "datePublished": min(FIRST_PUBLISHED.get(pg["slug"], checked), checked), "image": SITE + "og/" + pg["slug"] + ".png",
             "mainEntityOfPage": SITE + path,
             "author": {"@type": "Organization", "name": NAME, "url": SITE + "about/"},
             "publisher": {"@type": "Organization", "name": NAME, "url": SITE},
@@ -803,6 +858,7 @@ def build():
 <p class="herocta"><a class="btn" href="{BASE}fee-calculator/">Try the annual fee calculator</a> <a class="btn" href="{BASE}rakuten-cash-back-rates-today-by-store/">Today's Rakuten rates at 70 stores</a></p>
 <div class="tgrid">{tcards}</div>
 </div></section>
+{home_rates_html()}
 <section class="how"><div class="wrap">
 <h2>How every page works</h2>
 <div class="feats">

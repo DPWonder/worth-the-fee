@@ -1,0 +1,48 @@
+# Early reading. Runs each day at about 5 AM Pacific (8 AM Eastern), before the Mac's 9 AM job,
+# so the dated rate on every store page, the home page and the rates pages is today's by the time
+# people on the East Coast start asking. It only reads Rakuten's rates, rebuilds and publishes;
+# it writes no pages. The Mac's job later the same morning sees today's reading and does not repeat it.
+name: Early rates reading
+on:
+  schedule:
+    - cron: "5 13 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+env:
+  TZ: America/Los_Angeles
+jobs:
+  rates:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q Markdown pillow
+      - name: Read today's rates, rebuild and publish
+        run: |
+          today=$(date +%F)
+          if grep -q "^$today," research/rakuten-rates.csv; then echo "Today's reading is already there."; exit 0; fi
+          python rates.py || { echo "Rates could not be read from here."; exit 0; }
+          grep -q "^$today," research/rakuten-rates.csv || { echo "No reading written."; exit 0; }
+          python check.py
+          python build.py
+          git config user.name "worth-the-fee-backup"
+          git config user.email "team@itsworththefee.com"
+          git add -A
+          git commit -q -m "Rates $today (early cloud reading)" || { echo "Nothing new."; exit 0; }
+          git pull -q --rebase origin main
+          git push -q
+          python - <<'PY'
+          import json, urllib.request
+          urls = [l.strip() for l in open("urls.txt") if l.strip()]
+          key = "7c1e5b0a9d4f4e3aa6b2c8d91f0e4a57"
+          body = json.dumps({"host": "itsworththefee.com", "key": key,
+                             "keyLocation": f"https://itsworththefee.com/{key}.txt", "urlList": urls}).encode()
+          req = urllib.request.Request("https://api.indexnow.org/indexnow", data=body,
+                                       headers={"Content-Type": "application/json; charset=utf-8"})
+          print("Search engines notified:", urllib.request.urlopen(req).status, f"({len(urls)} pages)")
+          PY

@@ -172,3 +172,5 @@ section.newest { padding-bottom: 0; }
 .pinimg figcaption{font-size:.85rem;color:#5b6577;margin-top:.5rem}
 
 .ratenow { font-size: 16px; margin: 0 0 16px !important; padding: 10px 14px; border-left: 3px solid currentColor; }
+.homerates { padding-top: 8px; }
+.homerates .minicta { margin-top: 18px; }
