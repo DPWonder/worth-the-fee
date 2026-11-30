@@ -1,12 +1,12 @@
 # How does Rakuten work, step by step?
 
 Source: https://itsworththefee.com/how-does-rakuten-work-step-by-step/
-Facts checked: 2026-11-27
+Facts checked: 2026-11-30
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-Rakuten works in six steps: you create a free account, click through Rakuten to a store, and buy as usual; the store pays Rakuten a commission, Rakuten passes part of it to you as cash back, and confirmed cash back is paid four times a year once you have about $5. Every step below was re-read on Rakuten's help pages on November 27, 2026.
+Rakuten works in six steps: you create a free account, click through Rakuten to a store, and buy as usual; the store pays Rakuten a commission, Rakuten passes part of it to you as cash back, and confirmed cash back is paid four times a year once you have about $5. Every step below was re-read on Rakuten's help pages on November 30, 2026 (Cyber Monday), and none had changed since November 27.
 
-This page is information, not financial advice. Still deciding? See [is Rakuten free](/is-rakuten-free/) and [is Rakuten legit, and how it makes money](/is-rakuten-legit-how-it-makes-money/). What each bonus asks you to spend is on [how the sign-up and referral bonuses work](/rakuten-50-bonus-how-it-works/).
+This page is information, not financial advice. Still deciding? See [is Rakuten free](/is-rakuten-free/) and [is Rakuten legit, and how it makes money](/is-rakuten-legit-how-it-makes-money/). What each bonus asks you to spend is on [how the sign-up and referral bonuses work](/rakuten-50-bonus-how-it-works/). Shop only a few times a year? See [is Rakuten worth it if you rarely shop online](/is-rakuten-worth-it-if-you-rarely-shop-online/).
 
 ## Step 1: Create an account
 
@@ -61,7 +61,7 @@ Other kinds of purchase run on their own clocks. Rakuten's payment page says din
 
 Rakuten pays on February 15, May 15, August 15 and November 15. Each payment covers the cash back confirmed before that date. Bonuses are confirmed together with the purchase that earned them.
 
-The minimum is about $5. Rakuten's help page says $5 or more; its terms say $5.01. A smaller balance carries over to the next date.
+The minimum is about $5. Rakuten's help page says $5 or more; its terms say $5.01. A smaller balance carries over to the next date. What that means for someone with one or two orders a year is worked out on [is Rakuten worth it if you rarely shop online](/is-rakuten-worth-it-if-you-rarely-shop-online/).
 
 Rakuten's payment page lists PayPal, check, Bilt points and Samsung Cash. Its home page lists PayPal, Bilt points and check. Eligible American Express card members can take Membership Rewards points instead. A check or PayPal payment needs a mailing address on the account. The payment page also offers a faster route: a confirmed balance of at least $5 can be redeemed for a gift card, within limits. Worked dates are in [when Rakuten pays](/rakuten-when-do-you-get-paid/).
 

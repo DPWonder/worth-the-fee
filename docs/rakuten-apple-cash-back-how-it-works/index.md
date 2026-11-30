@@ -1,10 +1,10 @@
 # Rakuten Apple cash back: is Apple on Rakuten, and what is excluded?
 
 Source: https://itsworththefee.com/rakuten-apple-cash-back-how-it-works/
-Facts checked: 2026-11-28
+Facts checked: 2026-11-30
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-Yes, Apple is on Rakuten: 2% cash back on November 28, 2026, the day after Black Friday, and only for accessories, Apple Refurbished products, AppleCare+ and Beats. A new iPhone, Mac, iPad, Apple Watch or AirPods earns nothing.
+Yes, Apple is on Rakuten: 2% cash back on Cyber Monday, November 30, 2026, the same as on every morning this site has read it, and only for accessories, Apple Refurbished products, AppleCare+ and Beats. A new iPhone, Mac, iPad, Apple Watch or AirPods earns nothing, even on a day when 77 other tracked stores raised their rates.
 
 This page is information, not financial advice. Rates change daily, so check Apple's page on Rakuten on the day you buy. For this morning's headline rate here and at other stores, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
@@ -34,8 +34,10 @@ Also excluded: Apple displays (Pro Display XDR and Studio Display), Apple Vision
 | November 26, 2026 | 2% |
 | November 27, 2026 (Black Friday) | 2% |
 | November 28, 2026 | 2% |
+| November 29, 2026 | 2% |
+| November 30, 2026 (Cyber Monday) | 2% |
 
-All eight categories listed on the page showed the same 2% on November 28, and no "was" rate was shown, so 2% looked like the ordinary rate, not a raised one. It did not move on Black Friday, when many other stores on Rakuten showed raised rates. Rakuten's Black Friday and Cyber Monday pages both name Apple, and the exclusions above still apply. Whether the rate changes on Cyber Monday, November 30, is not confirmed; see [Rakuten on Black Friday](/rakuten-black-friday-cash-back-2026/) and [Rakuten on Cyber Monday](/rakuten-cyber-monday-cash-back-2026/).
+All eight categories listed on the page showed the same 2% on November 28, and no "was" rate was shown, so 2% looked like the ordinary rate, not a raised one. It did not move on Black Friday, when many other stores on Rakuten showed raised rates. Rakuten's Black Friday and Cyber Monday pages both name Apple, and the exclusions above still apply. It did not move on Cyber Monday either: on November 30 the page still showed 2% with no "was" label, while Rakuten's Cyber Monday page showed 15% at 600+ stores. See [which rates went up on Cyber Monday](/rakuten-rates-that-rose-on-cyber-monday-2026/), [Rakuten on Black Friday](/rakuten-black-friday-cash-back-2026/) and [Rakuten on Cyber Monday](/rakuten-cyber-monday-cash-back-2026/).
 
 The one deal listed on the page that day was a link to Apple refurbished products with a one-year warranty, not a code. The page showed no in-store offer for Apple; how linked-card offers work elsewhere is in [in-store cash back](/rakuten-in-store-cash-back-how-it-works/).
 

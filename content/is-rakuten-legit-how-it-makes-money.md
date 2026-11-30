@@ -4,18 +4,18 @@ slug: is-rakuten-legit-how-it-makes-money
 description: Is Rakuten legit? Yes. Stores pay Rakuten a commission for sending shoppers, and it shares part with you. The trade is your shopping data.
 topic: rakuten
 cta: rakuten
-checked: 2026-11-27
+checked: 2026-11-30
 ---
 
 Yes, Rakuten is legit: it is a real company, owned by Rakuten Group of Tokyo, whose members have earned cash back since 1999. Stores pay it a commission for each shopper it sends, and it passes part of that commission to you; in return it collects data about what you browse and buy.
 
-This page is information, not financial advice. Rakuten's own pages were re-read on November 27, 2026. For what it costs to use, see [is Rakuten free](/is-rakuten-free/); for the joining step, [how to sign up for Rakuten](/how-to-sign-up-for-rakuten/).
+This page is information, not financial advice. Rakuten's own pages were re-read on November 30, 2026. For what it costs to use, see [is Rakuten free](/is-rakuten-free/); for the joining step, [how to sign up for Rakuten](/how-to-sign-up-for-rakuten/).
 
 ## How the money flows
 
 Rakuten's help center puts it in one line: "Stores pay Rakuten a commission for referring shoppers to them." Rakuten keeps a portion and gives the rest to the member as cash back. What portion it keeps is not confirmed; Rakuten does not publish it.
 
-This is affiliate marketing. The store pays only when a sale happens, so it is willing to share part of the sale price. The cash back does not come from a membership fee. Rakuten says joining is free. Confirmed cash back is paid four times a year; see [when Rakuten pays](/rakuten-when-do-you-get-paid/) and [how Rakuten works, step by step](/how-does-rakuten-work-step-by-step/).
+This is affiliate marketing. The store pays only when a sale happens, so it is willing to share part of the sale price. The rate a store shows changes often: on Cyber Monday, November 30, 2026, 77 of the 170 stores this site tracks raised their rate overnight, while Apple stayed at 2% and Wayfair showed none (see [which rates went up on Cyber Monday](/rakuten-rates-that-rose-on-cyber-monday-2026/)). The cash back does not come from a membership fee. Rakuten says joining is free. Confirmed cash back is paid four times a year; see [when Rakuten pays](/rakuten-when-do-you-get-paid/) and [how Rakuten works, step by step](/how-does-rakuten-work-step-by-step/).
 
 Rakuten's terms list other income too: marketing funds, cost-per-click fees and commissions on gift card redemptions. They say this compensation may play a part in which stores and products appear on the site, where they are placed and how they are promoted. So the order of stores on a page is not a neutral ranking. The terms also say Rakuten funds some offers from its own money. New-member bonuses are one kind of offer; the conditions are on [how the sign-up and referral bonuses work](/rakuten-50-bonus-how-it-works/).
 
@@ -34,7 +34,7 @@ Sources differ slightly on the founding year. One encyclopedia entry says Ebates
 
 ## The numbers Rakuten states
 
-These are Rakuten's own figures, read on its pages on November 27, 2026. None was checked against an outside audit.
+These are Rakuten's own figures, read on its pages on November 30, 2026, unchanged from November 27. None was checked against an outside audit.
 
 | Figure | What Rakuten's pages say |
 |---|---|
@@ -43,7 +43,7 @@ These are Rakuten's own figures, read on its pages on November 27, 2026. None wa
 | Stores | 3,500+ |
 | Trustpilot | 4.6 from about 37,000 reviews, as shown on Rakuten's home page |
 
-The Trustpilot rating could not be re-read on Trustpilot's own site on November 27, so it is Rakuten's statement of it, not confirmed at the source. A Better Business Bureau rating is not confirmed either; that page could not be read.
+The Trustpilot rating could not be re-read on Trustpilot's own site, so it is Rakuten's statement of it, not confirmed at the source. A Better Business Bureau rating is not confirmed either; that page could not be read.
 
 ## What data it collects
 
@@ -76,7 +76,7 @@ The policy also says offers and cash back rates may be personalized based on you
 ## Who should skip it
 
 - You do not want a company recording which sites you visit. The extension and app do that by design.
-- You rarely shop online. With one or two small orders a year, the balance may sit unused and the inactivity fee can reduce it.
+- You rarely shop online. With one or two small orders a year, the balance may sit unused and the inactivity fee can reduce it. The sums are on [is Rakuten worth it if you rarely shop online](/is-rakuten-worth-it-if-you-rarely-shop-online/).
 - You always check out with coupon codes from other sites. Codes not listed on Rakuten can void the cash back.
 
 ## Quick answers

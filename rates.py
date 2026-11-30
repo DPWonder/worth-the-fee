@@ -72,7 +72,7 @@ STORES = [
     ("TurboTax", "turbotax.com", "rakuten-turbotax-cash-back-how-it-works"), ("Verizon", "verizon.com", "rakuten-verizon-cash-back-how-it-works"), ("AT&T", "att.com", "rakuten-att-cash-back-how-it-works"),
     # Added 2026-11-29: read daily for the rates-today page and the history file; no page of their own yet.
     ("Hollister", "shop/hollisterco", ""), ("Madewell", "shop/madewell", ""), ("Coach", "shop/coach", ""), ("Coach Outlet", "shop/coachoutlet", ""),
-    ("Kate Spade", "shop/katespade", ""), ("Michael Kors", "shop/michaelkors", ""), ("Tory Burch", "shop/toryburch", ""), ("Ralph Lauren", "shop/ralphlauren", ""),
+    ("Kate Spade", "shop/katespade", "rakuten-kate-spade-cash-back-how-it-works"), ("Michael Kors", "shop/michaelkors", ""), ("Tory Burch", "shop/toryburch", ""), ("Ralph Lauren", "shop/ralphlauren", ""),
     ("Calvin Klein", "shop/calvinklein", ""), ("Puma", "shop/puma", ""), ("Reebok", "shop/reebok", ""), ("Vans", "shop/vans", ""),
     ("Converse", "shop/converse", ""), ("UGG", "shop/ugg", ""), ("Timberland", "shop/timberland", ""), ("REI", "shop/rei", ""),
     ("Backcountry", "shop/backcountry", ""), ("Fanatics", "shop/fanatics", ""), ("Finish Line", "shop/finishline", ""), ("JD Sports", "shop/jdsports", ""),

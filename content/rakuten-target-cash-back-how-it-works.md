@@ -1,13 +1,13 @@
 ---
 title: Rakuten Target cash back: does it work, and what is excluded?
 slug: rakuten-target-cash-back-how-it-works
-description: Rakuten at Target: 1% cash back on Black Friday, November 27, 2026, in listed categories only. Grocery, electronics, toys and Drive Up earn nothing.
+description: Rakuten at Target: 1% cash back on Cyber Monday, November 30, 2026, in listed categories only. Grocery, electronics, toys and Drive Up earn nothing.
 topic: rakuten
 cta: rakuten
-checked: 2026-11-27
+checked: 2026-11-30
 ---
 
-Yes, Rakuten pays cash back at Target, but only on some departments. On Black Friday, November 27, 2026, Rakuten's Target page showed 1% cash back, the same as on every check since November 24, limited to categories such as apparel, home, furniture, kitchen and beauty. Grocery, electronics, toys, gift cards and Drive Up orders are excluded.
+Yes, Rakuten pays cash back at Target, but only on some departments. On Cyber Monday, November 30, 2026, Rakuten's Target page showed 1% cash back, the same as on every check since November 24 including Black Friday, limited to categories such as apparel, home, furniture, kitchen and beauty. Grocery, electronics, toys, gift cards and Drive Up orders are excluded.
 
 This page is information, not financial advice. Rates change daily, so check the store page on Rakuten on the day you buy. For this morning's headline rate here and at other stores, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
@@ -19,8 +19,10 @@ This page is information, not financial advice. Rates change daily, so check the
 | November 25, 2026 | 1% |
 | November 26, 2026 | 1% |
 | November 27, 2026 (Black Friday) | 1% |
+| November 29, 2026 | 1% |
+| November 30, 2026 (Cyber Monday) | 1% |
 
-The rate was not raised for Black Friday. The page showed no "was" label, which Rakuten adds when a rate has been raised, so 1% looks like the standard rate. Rakuten's terms say rates can vary by member, product category and where the offer is shown. Whether the rate changes for Cyber Monday, November 30, is not confirmed; see [Rakuten on Black Friday](/rakuten-black-friday-cash-back-2026/) and [Rakuten on Cyber Monday](/rakuten-cyber-monday-cash-back-2026/).
+The rate was not raised for Black Friday or for Cyber Monday. The page showed no "was" label, which Rakuten adds when a rate has been raised, so 1% looks like the standard rate. Rakuten's terms say rates can vary by member, product category and where the offer is shown. On November 30 the page still listed the 7.5% offer on select Procter & Gamble products and said cash back is added to the account the same day. Many other stores were raised that morning; see [which rates went up on Cyber Monday](/rakuten-rates-that-rose-on-cyber-monday-2026/), [Rakuten on Black Friday](/rakuten-black-friday-cash-back-2026/) and [Rakuten on Cyber Monday](/rakuten-cyber-monday-cash-back-2026/).
 
 ## What earns and what does not
 

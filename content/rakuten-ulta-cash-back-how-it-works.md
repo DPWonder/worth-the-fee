@@ -1,13 +1,13 @@
 ---
 title: Rakuten Ulta cash back: does Rakuten work at Ulta, and what is excluded?
 slug: rakuten-ulta-cash-back-how-it-works
-description: Yes, Rakuten works at Ulta: 12% on November 28, 2026 (usual 2%). Dior, Marketplace items, gift cards and the part paid with Ulta rewards earn nothing.
+description: Yes, Rakuten works at Ulta: 15% on Cyber Monday, November 30, 2026 (usual 2%). Dior, Marketplace items, gift cards and Ulta rewards spent earn nothing.
 topic: rakuten
 cta: rakuten
-checked: 2026-11-28
+checked: 2026-11-30
 ---
 
-Yes, Rakuten works at Ulta Beauty: 12% cash back on November 28, 2026, the day after Black Friday, raised from a usual 2%. Dior products, Marketplace items, gift cards and the part of an order paid with Ulta rewards earn nothing.
+Yes, Rakuten works at Ulta Beauty: 15% cash back on Cyber Monday, November 30, 2026, up from 12% the day before and from a usual 2%. Dior products, Marketplace items, gift cards and the part of an order paid with Ulta rewards earn nothing.
 
 This page is information, not financial advice. Rates change daily, so check Ulta's page on Rakuten on the day you shop. For this morning's headline rate here and at other stores, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
@@ -20,14 +20,16 @@ This page is information, not financial advice. Rates change daily, so check Ult
 | November 26, 2026 | 12% (was 2%) |
 | November 27, 2026 (Black Friday) | 12% |
 | November 28, 2026 | 12% (was 2%) |
+| November 29, 2026 | 12% |
+| November 30, 2026 (Cyber Monday) | 15% (was 2%) |
 
-Ulta showed one rate across the store, with no category rates. "Was" is Rakuten's own label for the usual rate. On November 28 several of the Ulta deals listed on the page were labeled Black Friday and "ends today". Those labels are on the store's sales; the page gave no end date for the 12% rate itself. A raised rate can end without notice, and what the rate will be on Cyber Monday, November 30, is not confirmed; see [Black Friday on Rakuten](/rakuten-black-friday-cash-back-2026/) and [Cyber Monday on Rakuten](/rakuten-cyber-monday-cash-back-2026/).
+Ulta showed one rate across the store, with no category rates. "Was" is Rakuten's own label for the usual rate. On November 28 several of the Ulta deals listed on the page were labeled Black Friday and "ends today". Those labels are on the store's sales; the page gave no end date for the 12% rate itself. On Cyber Monday the rate rose to 15%, and some Ulta deals on the page were labeled "ends tomorrow"; again those dates are for the deals, and how long the 15% lasts is not confirmed. Other beauty stores that morning: Dermstore and Bluemercury 20%, Walgreens and Clinique 15%. See [which rates went up on Cyber Monday](/rakuten-rates-that-rose-on-cyber-monday-2026/), [Black Friday on Rakuten](/rakuten-black-friday-cash-back-2026/) and [Cyber Monday on Rakuten](/rakuten-cyber-monday-cash-back-2026/).
 
-| Order | At the usual 2% | At 12% |
-|---|---|---|
-| $40 | $0.80 | $4.80 |
-| $75 | $1.50 | $9.00 |
-| $150 | $3.00 | $18.00 |
+| Order | At the usual 2% | At 12% | At 15% (Nov 30) |
+|---|---|---|---|
+| $40 | $0.80 | $4.80 | $6.00 |
+| $75 | $1.50 | $9.00 | $11.25 |
+| $150 | $3.00 | $18.00 | $22.50 |
 
 The other large beauty listing, shown at 6% (was 2%) the same day, is covered in [Rakuten at Sephora](/rakuten-sephora-cash-back-how-it-works/), and Sephora shops inside another chain in [Rakuten at Kohl's](/rakuten-kohls-cash-back-how-it-works/).
 
@@ -35,7 +37,7 @@ The listing says cash back is added to the Rakuten account in a few days.
 
 ## What is excluded
 
-Rakuten's terms for Ulta, as read on November 28, 2026:
+Rakuten's terms for Ulta, as read on November 30, 2026 (unchanged from November 28):
 
 | Excluded | What it means in practice |
 |---|---|

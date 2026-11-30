@@ -1,10 +1,10 @@
 # Rakuten Wayfair cash back: is Wayfair on Rakuten, and what works instead?
 
 Source: https://itsworththefee.com/rakuten-wayfair-cash-back-how-it-works/
-Facts checked: 2026-11-28
+Facts checked: 2026-11-30
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-No. Wayfair has a page on Rakuten, but on November 28, 2026, the day after Black Friday, that page showed "No Cash Back", with no rate, no "was" rate and no terms or exclusions. It showed the same on every day it was read since November 22, so a purchase started from it earned nothing.
+No. Wayfair has a page on Rakuten, but on Cyber Monday, November 30, 2026, that page showed "No Cash Back" in its title, with no rate and no "was" rate, while Rakuten's Cyber Monday page showed 15% at 600+ other stores. It has shown the same on every day read since November 22, so a purchase started from it earned nothing.
 
 This page is information, not financial advice. Rates change daily, so check the store page on Rakuten on the day you buy. For this morning's headline rate here and at other stores, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
@@ -18,6 +18,8 @@ This page is information, not financial advice. Rates change daily, so check the
 | November 26, 2026 | No cash back |
 | November 27, 2026 (Black Friday) | No cash back |
 | November 28, 2026 | No cash back |
+| November 29, 2026 | No cash back |
+| November 30, 2026 (Cyber Monday) | No cash back |
 
 Other points read on November 28, 2026:
 
@@ -37,7 +39,7 @@ The page describes the store, its main categories and its sale pages for Black F
 
 - **Every purchase earns nothing.** With no offer, there are no exclusions to read. Furniture, rugs, sale items, gift cards and app orders are all in the same position.
 - **Earlier rates.** Whether Wayfair paid a rate through Rakuten earlier in 2026 is not confirmed. A customer review on the page mentions cash back, but it carries no date.
-- **Black Friday and Cyber Monday.** The page showed no cash back on Black Friday, November 27, 2026, and again the day after. Whether that changes on Cyber Monday, November 30, is not confirmed; nothing on the page promises it. See [Black Friday on Rakuten](/rakuten-black-friday-cash-back-2026/) and [Cyber Monday on Rakuten](/rakuten-cyber-monday-cash-back-2026/).
+- **Black Friday and Cyber Monday.** The page showed no cash back on Black Friday, November 27, 2026, and again the day after. It still showed none on Cyber Monday, November 30. Walmart, Home Depot and Costco also showed none that morning; see [which rates went up on Cyber Monday](/rakuten-rates-that-rose-on-cyber-monday-2026/), [Black Friday on Rakuten](/rakuten-black-friday-cash-back-2026/) and [Cyber Monday on Rakuten](/rakuten-cyber-monday-cash-back-2026/).
 - **The sign-up bonus.** A Wayfair order does not count toward a new member's bonus, because a qualifying purchase has to earn cash back; see [how the bonuses work](/rakuten-50-bonus-how-it-works/).
 
 ## What works instead: home stores that showed a rate
