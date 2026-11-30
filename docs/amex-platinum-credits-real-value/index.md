@@ -31,7 +31,7 @@ All amounts are "up to". Pieces you do not use in a month, quarter or half-year 
 Three notes on this list:
 
 - The Saks Fifth Avenue credit ended. Its last day was June 30, 2026.
-- From January 1, 2027, Fine Hotels + Resorts bookings need a two-night minimum to earn the hotel credit. The Hotel Collection and Airbnb Luxe already need two nights.
+- From January 1, 2027, Fine Hotels + Resorts bookings need a two-night minimum to earn the hotel credit. The Hotel Collection and Airbnb Luxe already need two nights. See [how the hotel credit works](/amex-platinum-hotel-credit-how-it-works/).
 - The airline credit covers fees such as checked bags on one airline you choose. It does not cover tickets.
 
 Review sites quote different totals, from about $3,324 to $3,574, because they count different credits. The first 11 rows above sum to $2,994.
@@ -70,7 +70,7 @@ Reader A is ahead before any lounge visit. Reader B pays $245 a year for lounges
 
 - People who dislike tracking. Six of these credits come in monthly, quarterly or half-year pieces.
 - People who rarely stay in higher-end hotels. The hotel credit only works at hotels in Amex's two programs.
-- People who would shop at lululemon, join Equinox or buy an Oura ring only because of the credit.
+- People who would shop at lululemon, join Equinox or buy an Oura ring only because of the credit. See [how the lululemon credit works](/amex-platinum-lululemon-credit-how-it-works/), including online orders.
 - Authorized users expecting their own credits. An additional Platinum card costs $195 a year and has no second set of credits.
 
 ## Quick answers

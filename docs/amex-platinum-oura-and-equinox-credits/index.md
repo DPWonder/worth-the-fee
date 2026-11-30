@@ -84,7 +84,7 @@ Leave both credits out of your sums if:
 - You do not live near an Equinox club and have a workout routine you like.
 - You would buy either one mainly because a credit exists.
 
-Together these two credits make up $500 of the card's advertised yearly total. To see how that changes the sums, see [what the credits are worth](/amex-platinum-credits-real-value/).
+Together these two credits make up $500 of the card's advertised yearly total. To see how that changes the sums, see [what the credits are worth](/amex-platinum-credits-real-value/). For the card's other shopping credit, see [how the lululemon credit works](/amex-platinum-lululemon-credit-how-it-works/).
 
 ## Quick answers
 

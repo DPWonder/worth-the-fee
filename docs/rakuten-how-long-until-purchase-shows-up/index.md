@@ -1,7 +1,7 @@
-# How long does a Rakuten purchase take to show up in your account?
+# How long does Rakuten take to show pending cash back after a purchase?
 
 Source: https://itsworththefee.com/rakuten-how-long-until-purchase-shows-up/
-Facts checked: 2026-11-23
+Facts checked: 2026-11-30
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
 Rakuten says a new order is typically "processing" for 24 to 48 hours and then shows as pending cash back in your account. Travel bookings can take until after the trip, and Rakuten's terms give you 90 days from the purchase to report cash back that never appeared.
@@ -48,7 +48,7 @@ These were read on November 20, 2026 and can change. More in [cash back on hotel
 
 ## Showing up is not the same as being paid
 
-Once the order shows, it is pending, not payable. Rakuten says pending cash back is typically confirmed in 3 to 14 weeks for online and in-store shopping and 6 to 17 weeks after a trip ends for travel. Confirmed cash back is then paid on the next of four dates a year. See [when Rakuten pays](/rakuten-when-do-you-get-paid/).
+Once the order shows, it is pending, not payable. Rakuten says pending cash back is typically confirmed in 3 to 14 weeks for online and in-store shopping and 6 to 17 weeks after a trip ends for travel. Its status page gives one wider range, "typically 3–17 weeks." Confirmed cash back is then paid on the next of four dates a year. See [when Rakuten pays](/rakuten-when-do-you-get-paid/).
 
 ## When to file a missing cash back request
 
@@ -71,7 +71,7 @@ Rakuten's help articles state no deadline; the 90 days is in its terms. How soon
 
 ## Quick answers
 
-**How long before a Rakuten order appears?**
+**How long does Rakuten take to show pending cash back?**
 Typically 24 to 48 hours, Rakuten says. Another of its pages says a few hours to several days.
 
 **Why is my hotel booking not showing?**

@@ -10,7 +10,7 @@ This page is information, not financial advice.
 
 ## The credit both programs share
 
-The Platinum Card gives up to $300 back each half-year, $600 per calendar year, on a prepaid booking made through Amex Travel and paid with the card. Both programs qualify. A booking must use the prepaid, pay-today rate; a pay-at-the-hotel rate earns no credit. Prepaid bookings also earn 5 points per dollar.
+The Platinum Card gives up to $300 back each half-year, $600 per calendar year, on a prepaid booking made through Amex Travel and paid with the card. Both programs qualify. A booking must use the prepaid, pay-today rate; a pay-at-the-hotel rate earns no credit. Prepaid bookings also earn 5 points per dollar. For the steps, see [how the hotel credit works](/amex-platinum-hotel-credit-how-it-works/).
 
 One trip in one half of the year can use one $300 piece, not both.
 

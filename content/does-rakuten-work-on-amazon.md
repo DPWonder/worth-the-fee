@@ -1,17 +1,17 @@
 ---
-title: Does Rakuten give cash back on Amazon?
+title: Rakuten Amazon cash back: does Rakuten work on Amazon?
 slug: does-rakuten-work-on-amazon
-description: Not as a regular percentage. On November 21, 2026 Rakuten listed only $5 on each of a new member's first three Amazon orders.
+description: Rakuten pays no percentage at Amazon. On November 30, 2026 it listed $5 on each of a new member's first 3 Amazon orders, within 60 days of joining.
 topic: rakuten
 cta: rakuten
-checked: 2026-11-21
+checked: 2026-11-30
 ---
 
-Not in the usual way. On November 21, 2026 Rakuten listed Amazon with no percentage rate, only a flat $5 on each of the first three eligible Amazon orders for members in their first 60 days. Longer-standing members saw no ongoing Amazon rate on that page.
+Not in the usual way. On November 30, 2026 Rakuten listed Amazon with no percentage rate, only a flat $5 on each of the first three eligible Amazon orders for members in their first 60 days. Longer-standing members saw no ongoing Amazon rate on that page.
 
 This page is information, not financial advice. Offers change daily, so read the Amazon page on Rakuten on the day you shop.
 
-## What was listed on November 21, 2026
+## What was listed on November 30, 2026
 
 | Item | What Rakuten's Amazon page said |
 |---|---|
@@ -22,13 +22,13 @@ This page is information, not financial advice. Offers change daily, so read the
 | How to shop | Rakuten browser extension, Rakuten app or Samsung Wallet Perks |
 | Counts toward the welcome or referral bonus | No |
 
-The page also says the offer can be changed at any time.
+The page also says the offer can be changed at any time. It read the same on November 21 and November 30, 2026.
 
 One thing stands out in the terms: "Amazon is not a partner of Rakuten." Rakuten says the offer comes from Rakuten alone and that it is not affiliated with, sponsored by or endorsed by Amazon. At most stores, the store pays Rakuten a commission and Rakuten shares it. Here the wording says the reward is Rakuten's own.
 
 ## Where sources differ
 
-- **Minimum order.** A search summary of Rakuten's Amazon page says each order must be $25 or more, and that the 60-day rule applies to sign-ups on or after January 23, 2026. The page as read on November 21 showed neither. Treat the $25 minimum as possible and check the terms shown to your account.
+- **Minimum order.** A search summary of Rakuten's Amazon page says each order must be $25 or more, and that the 60-day rule applies to sign-ups on or after January 23, 2026. The page as read on November 21 and again on November 30 showed neither. Treat the $25 minimum as possible and check the terms shown to your account.
 - **The Rakuten website.** The terms name the extension, the app and Samsung Wallet Perks. They do not name a click from rakuten.com. Whether that route counts is not confirmed.
 - **Older statements.** A search summary of an older Rakuten help article said cash back at Amazon ended in March 2020. That article no longer loads. Earlier Amazon offers reported by Frequent Miler were targeted and have expired.
 
@@ -78,7 +78,7 @@ Amazon-brand devices sold by other stores may also be excluded there. Kohl's lis
 ## Quick answers
 
 **Does Rakuten pay a percentage back at Amazon?**
-No percentage was listed on November 21, 2026. The listing was a flat $5 on each of a new member's first three eligible orders.
+No percentage was listed on November 30, 2026. The listing was a flat $5 on each of a new member's first three eligible orders.
 
 **Can a long-time member earn at Amazon?**
 Not from the Amazon listing seen that day. It was limited to members in their first 60 days.

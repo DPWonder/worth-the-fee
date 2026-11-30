@@ -33,7 +33,7 @@ A new member gets one of these, not both, and which welcome version a given pers
 
 The terms define a qualifying purchase as one that earns cash back or points through Rakuten.com, the app or the extension. Nothing in them excludes the first day. What does not count:
 
-- Purchases on Amazon.com (music.amazon.com is the one exception named).
+- Purchases on Amazon.com (music.amazon.com is the one exception named). See [what Rakuten pays at Amazon](/does-rakuten-work-on-amazon/).
 - An order at a store that shows no cash back.
 - An order that is canceled or returned. The referral offer also names exchanges.
 

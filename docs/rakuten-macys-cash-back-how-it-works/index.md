@@ -1,10 +1,10 @@
 # Rakuten Macy's cash back: does it work, and what is excluded?
 
 Source: https://itsworththefee.com/rakuten-macys-cash-back-how-it-works/
-Facts checked: 2026-11-26
+Facts checked: 2026-11-30
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-Yes, Rakuten pays cash back at Macy's: 12% on November 26, 2026, the day before Black Friday, raised from a usual 2%. Furniture, mattresses, electronics and marketplace seller items earn 1.5%, and gift cards and a list of brands earn nothing.
+Yes, Rakuten pays cash back at Macy's: 15% on November 30, 2026, Cyber Monday, raised from a usual 2%. Furniture, mattresses, electronics and marketplace seller items earn 1.5%, and gift cards and a list of brands earn nothing.
 
 This page is information, not financial advice. Rates change daily, so check the store page on Rakuten on the day you buy. For this morning's headline rate here and at other stores, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
@@ -16,8 +16,9 @@ This page is information, not financial advice. Rates change daily, so check the
 | November 24, 2026 | 10% (was 2%) |
 | November 25, 2026 | 10% (was 2%) |
 | November 26, 2026 | 12% (was 2%) |
+| November 30, 2026 (Cyber Monday) | 15% (was 2%) |
 
-"Was" is Rakuten's own label for the store's usual rate. On November 26 the page carried a banner tying the 12% rate to Black Friday. The raised rate has moved twice since November 21, and a raised rate can end without notice. How long 12% lasts, and what the rate will be on Black Friday itself or on Cyber Monday, is not confirmed. See [Rakuten on Black Friday](/rakuten-black-friday-cash-back-2026/) and [Rakuten on Cyber Monday](/rakuten-cyber-monday-cash-back-2026/).
+"Was" is Rakuten's own label for the store's usual rate. On November 26 the page carried a banner tying the 12% rate to Black Friday. On November 30 the banner tied 15% to Cyber Monday. A raised rate can end without notice, and how long 15% lasts is not confirmed. The rate for each day read is in the history further down this page. See [Rakuten on Black Friday](/rakuten-black-friday-cash-back-2026/) and [Rakuten on Cyber Monday](/rakuten-cyber-monday-cash-back-2026/).
 
 ## Rates seen on November 26, 2026
 
@@ -95,7 +96,7 @@ The listing says cash back is added to the Rakuten account the same day. Online 
 ## Quick answers
 
 **What is the Rakuten Macy's cash back rate today?**
-12% on most categories on November 26, 2026, against a usual 2%. It was 10% the day before. Rates change daily.
+15% on most categories on November 30, 2026, Cyber Monday, against a usual 2%. It was 12% on November 26. Rates change daily.
 
 **Does furniture earn the same rate?**
 No. Furniture, mattresses, electronics and marketplace seller items showed 1.5%.

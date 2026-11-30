@@ -1,13 +1,13 @@
 ---
 title: Rakuten eBay cash back: does it work, and what is excluded?
 slug: rakuten-ebay-cash-back-how-it-works
-description: Yes: 1% on November 21, 2026, in select departments only, capped at $50 a purchase. Electronics and accepted-offer buys earn nothing.
+description: Rakuten eBay cash back was 1% on November 30, 2026, in select departments, capped at $50 a purchase. Electronics and best-offer buys earn nothing.
 topic: rakuten
 cta: rakuten
-checked: 2026-11-21
+checked: 2026-11-30
 ---
 
-Yes, in select departments. On November 21, 2026, Rakuten's eBay page showed 1% cash back, capped at $50 on any single purchase. Electronics, phones, computers, video games, gift cards and purchases made by sending the seller an offer are excluded.
+Yes, in select departments. On November 30, 2026, Rakuten's eBay page showed 1% cash back, capped at $50 on any single purchase. Electronics, phones, computers, video games, gift cards and purchases made by sending the seller an offer are excluded.
 
 This page is information, not financial advice. Rates change daily, so check the store page on Rakuten on the day you buy. For this morning's headline rate here and at other stores, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
@@ -59,7 +59,7 @@ On a negotiable listing, the choice is between making an offer and earning cash 
 
 ## How the rate moves
 
-The page showed no usual-rate label on November 21, 2026, which Rakuten adds when a rate has been raised. That suggests 1% was the standard rate that day. Rates change daily, and Rakuten's terms say they can vary by member and category.
+The page showed no usual-rate label on November 21 or November 30, 2026, which Rakuten adds when a rate has been raised. That suggests 1% is the standard rate; it was 1% on both days. Rates change daily, and Rakuten's terms say they can vary by member and category.
 
 The page also showed an offer for holders of Rakuten's own credit card: an extra 4% when paying with that card through PayPal. That is a card benefit, separate from the store rate, and its terms were not read for this page.
 
@@ -85,7 +85,7 @@ Online purchases typically take 3 to 14 weeks to be confirmed, then are paid on 
 ## Quick answers
 
 **What rate does Rakuten pay at eBay?**
-1% in select departments on November 21, 2026. Rates change daily.
+1% in select departments on November 30, 2026, the same as on November 21. Rates change daily.
 
 **Do electronics earn cash back?**
 No. Electronics, cell phones, computers, cameras and video games are on the excluded list.

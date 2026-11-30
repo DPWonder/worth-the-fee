@@ -1316,7 +1316,7 @@ All amounts are "up to". Pieces you do not use in a month, quarter or half-year 
 Three notes on this list:
 
 - The Saks Fifth Avenue credit ended. Its last day was June 30, 2026.
-- From January 1, 2027, Fine Hotels + Resorts bookings need a two-night minimum to earn the hotel credit. The Hotel Collection and Airbnb Luxe already need two nights.
+- From January 1, 2027, Fine Hotels + Resorts bookings need a two-night minimum to earn the hotel credit. The Hotel Collection and Airbnb Luxe already need two nights. See [how the hotel credit works](/amex-platinum-hotel-credit-how-it-works/).
 - The airline credit covers fees such as checked bags on one airline you choose. It does not cover tickets.
 
 Review sites quote different totals, from about $3,324 to $3,574, because they count different credits. The first 11 rows above sum to $2,994.
@@ -1355,7 +1355,7 @@ Reader A is ahead before any lounge visit. Reader B pays $245 a year for lounges
 
 - People who dislike tracking. Six of these credits come in monthly, quarterly or half-year pieces.
 - People who rarely stay in higher-end hotels. The hotel credit only works at hotels in Amex's two programs.
-- People who would shop at lululemon, join Equinox or buy an Oura ring only because of the credit.
+- People who would shop at lululemon, join Equinox or buy an Oura ring only because of the credit. See [how the lululemon credit works](/amex-platinum-lululemon-credit-how-it-works/), including online orders.
 - Authorized users expecting their own credits. An additional Platinum card costs $195 a year and has no second set of credits.
 
 ## Quick answers
@@ -2083,68 +2083,72 @@ No lounge access was found at either airport for Platinum holders.
 
 ---
 
-# How does the Amex Platinum hotel credit work?
+# Amex Platinum hotel credit: $600 a year and how to use it
 
 Source: https://itsworththefee.com/amex-platinum-hotel-credit-how-it-works/
-Facts checked: 2026-11-21
+Facts checked: 2026-11-30
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-The Platinum Card gives up to $300 back in each half of the year, $600 per calendar year, on prepaid bookings made through American Express Travel at Fine Hotels + Resorts or The Hotel Collection, or on Airbnb Luxe stays. Any other hotel booking earns nothing, and an unused half does not carry over.
+The Amex Platinum hotel credit gives up to $300 back in each half of the year, $600 per calendar year. To use it, book a prepaid stay through American Express Travel at Fine Hotels + Resorts or The Hotel Collection, or an Airbnb Luxe stay, and pay with the Platinum Card. Other hotel bookings earn nothing, and an unused half does not carry over.
 
 This page is information, not financial advice.
 
 ## The amounts
 
-| Period | Credit | What happens to an unused amount |
+| Period | Credit | Unused amount |
 |---|---|---|
 | January to June | Up to $300 | Lost on July 1 |
 | July to December | Up to $300 | Lost on January 1 |
 | Calendar year | Up to $600 | Nothing carries over |
 
-If a booking costs less than $300, you get back only what you paid. Several smaller bookings in the same half can add up to the $300, according to One Mile at a Time.
+If a booking costs less than $300, you get back only what you paid. One Mile at a Time says several bookings in the same half can count toward the $300.
 
-## Which bookings count
+## How to use it, step by step
 
-Amex's own page lists three kinds of booking. All must be paid with the Platinum Card.
+1. Sign in to Amex Travel on the website or in the app, or call the number on the back of the card.
+2. Search for a hotel and filter the results to Fine Hotels + Resorts or The Hotel Collection.
+3. Check the minimum stay in the table below.
+4. Pick the prepaid, pay-now rate. A rate paid later at the hotel earns no credit.
+5. Pay with the Platinum Card.
+6. Watch for the statement credit. Amex says it can take up to 90 days; The Points Guy reports about three days on average.
 
-| Booking type | Where to book | Minimum stay |
+Prepaid is not the same as non-refundable. One Mile at a Time notes that many prepaid rates can still be canceled under the hotel's own policy.
+
+## Which bookings count, and the minimum stay
+
+| Booking type | Minimum stay in 2026 | From January 1, 2027 |
 |---|---|---|
-| Fine Hotels + Resorts | Amex Travel site, app or by phone | None in 2026; two nights from January 1, 2027 |
-| The Hotel Collection | Amex Travel site, app or by phone | Two nights |
-| Airbnb Luxe | Amextravel.com or the Amex Travel app | Two nights |
+| Fine Hotels + Resorts | None | Two nights |
+| The Hotel Collection | Two nights | Two nights |
+| Airbnb Luxe (Amextravel.com or the Amex Travel app) | Two nights | Two nights |
 
-The booking must be prepaid. Amex Travel shows two ways to pay for these hotels, and only the pay-now choice counts. Bookings paid later at the hotel do not.
-
-Prepaid is not the same as non-refundable. One Mile at a Time notes that many prepaid rates can still be canceled under the hotel's own policy. Check the cancellation terms on the rate before paying.
-
-Airbnb Luxe is on Amex's page, but the guides from The Points Guy and One Mile at a Time do not mention it, so details beyond the two-night minimum are not confirmed.
+The Fine Hotels + Resorts change is on Amex's own pages and in four other guides. A one-night Fine Hotels + Resorts booking made by December 31, 2026 still counts.
 
 For how the two hotel programs differ, see [Fine Hotels + Resorts vs. The Hotel Collection](/fine-hotels-resorts-vs-hotel-collection/).
+
+## Points on prepaid hotels
+
+The Platinum Card earns 5 Membership Rewards points per dollar on prepaid hotels booked through Amex Travel. Amex's card page, The Points Guy and Upgraded Points all give that rate. Other purchases earn 1 point per dollar.
+
+So the same prepaid booking can earn the credit and the higher rate. AwardWallet notes that the pay-now rate is needed for both. Whether points are earned on the part of the bill that the credit covers is not confirmed.
 
 ## Which half-year a booking falls in
 
 The date you book and pay decides the half-year, not the date you stay. One Mile at a Time says the timeline is "based on when you make your booking and not when you stay." The Points Guy agrees that a stay does not need to be finished by June 30 to use the first-half credit.
 
-So a booking paid in May for a September stay uses the January to June credit. That leaves the July to December credit free for another booking.
-
 ## Small rules that matter
 
-- **Enrollment.** The Points Guy says no registration is needed. One Mile at a Time says in one place that enrollment is required and in another that it is not. Sources disagree, so check the benefits page in your account before booking.
-- **Posting time.** Amex says the credit can take up to 90 days. The Points Guy reports about three days on average.
+- **Enrollment.** The Points Guy says no registration is needed. One Mile at a Time says in one place that enrollment is required and in another that it is not. Upgraded Points and Frequent Miler list no enrollment for this credit. Sources disagree, so check the benefits page in your account before booking.
 - **Cancellations and changes.** The Points Guy warns that the credit may be reversed if a booking is canceled or changed, and a new credit may not arrive until the next half-year.
 - **Additional cardholders.** They can make a booking that earns the credit, but the account gets one $600 a year in total.
-- **Taxes and resort fees.** Whether taxes and fees inside the prepaid total count toward the $300 is not confirmed.
-- **Points.** Whether a booking paid partly with points earns the credit is not confirmed.
+- **Taxes and resort fees.** Whether these count toward the $300 is not confirmed.
+- **Paying with points.** Whether a booking paid partly with points earns the credit is not confirmed.
 
 ## What it is really worth
 
-The credit is worth $600 only to someone who would have paid for two such stays anyway. Two things reduce it for everyone else.
+The credit is worth $600 only to someone who would have paid for two such stays anyway. The card's annual fee is $895.
 
-First, the credit is a part payment. As an example, a $300 credit against a $700 booking still leaves $400 to pay.
-
-Second, AwardWallet notes that Amex Travel prices can differ from the hotel's own price. Compare the two before booking. A $300 credit on a rate that is $120 higher than the direct rate is worth $180.
-
-From 2027 the sums change for short stays. A one-night Fine Hotels + Resorts booking counts today. From January 1, 2027, it will need two nights.
+AwardWallet notes that Amex Travel prices can differ from the hotel's own price. Compare the two before booking. A $300 credit on a rate that is $120 higher than the direct rate is worth $180.
 
 ## Who should skip it
 
@@ -2159,20 +2163,24 @@ To see this credit next to the others, see [what the credits are worth](/amex-pl
 
 ## Quick answers
 
-**Is the Amex Platinum hotel credit $600 at once or split?**
-Split. It is up to $300 for January to June and up to $300 for July to December.
+**How much is the Amex Platinum hotel credit?**
+Up to $600 per calendar year, split into up to $300 for January to June and up to $300 for July to December.
+
+**How do you use the Amex Platinum hotel credit?**
+Book a prepaid Fine Hotels + Resorts or Hotel Collection stay through Amex Travel and pay with the Platinum Card. The credit then posts to the statement.
 
 **Does a one-night stay count for the hotel credit?**
 At Fine Hotels + Resorts, yes, until the end of 2026. The Hotel Collection and Airbnb Luxe need two nights, and Fine Hotels + Resorts will too from January 1, 2027.
 
-**Does the stay have to happen in the same half-year as the booking?**
-No. Two sources say the half-year is set by when you book and prepay, not when you stay.
-
 ## Sources
 
 - [American Express: $600 hotel credit](https://www.americanexpress.com/en-us/travel/get-inspired/Platinum-Card-600-Dollar-Hotel-Credit)
+- [American Express: Platinum Card benefits](https://www.americanexpress.com/us/credit-cards/card/platinum/)
 - [The Points Guy: Amex Platinum hotel credit guide](https://thepointsguy.com/credit-cards/american-express/amex-platinum-hotel-credit/)
+- [The Points Guy: Amex Platinum review](https://thepointsguy.com/credit-cards/reviews/amex-platinum-review/)
 - [One Mile at a Time: Amex Platinum hotel credit](https://onemileatatime.com/reviews/credit-cards/american-express/amex-platinum-card-hotel-credit/)
+- [Upgraded Points: Amex Platinum benefits](https://upgradedpoints.com/credit-cards/reviews/american-express-platinum-card/benefits/)
+- [Frequent Miler: Amex Platinum guide](https://frequentmiler.com/amex-platinum-complete-guide/)
 - [AwardWallet: Fine Hotels + Resorts guide](https://awardwallet.com/credit-cards/amex-membership-rewards/amex-fine-hotels-and-resorts)
 
 ---
@@ -2268,19 +2276,37 @@ No. You enroll once for each program in your Amex account, and it stays while th
 
 ---
 
-# How does the Amex Platinum Lululemon credit work, and what counts?
+# Does the Amex Platinum Lululemon credit work online? Yes: $75 a quarter
 
 Source: https://itsworththefee.com/amex-platinum-lululemon-credit-how-it-works/
-Facts checked: 2026-11-21
+Facts checked: 2026-11-30
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-The Platinum Card gives up to $75 back each calendar quarter, $300 a year, on purchases at US lululemon stores and on lululemon.com, once the card is enrolled. Outlet stores, gift cards and orders shipped outside the US are excluded, and an unused quarter is lost.
+Yes, the Amex Platinum lululemon credit works online. Purchases on lululemon.com and in US lululemon stores both count, for up to $75 back each calendar quarter, $300 a year, once the card is enrolled. Outlet stores, gift cards and orders shipped outside the US do not count, and an unused quarter is lost.
 
 This page is information, not financial advice.
 
-## The amounts
+## Online, in store or in the app
 
-The credit was added to the card in September 2025. It comes in four pieces.
+| Where you buy | Counts? |
+|---|---|
+| lululemon.com, shipped in the US | Yes |
+| US lululemon retail stores | Yes |
+| The lululemon app | Yes under the terms quoted by one source; see below |
+| lululemon outlet stores | No |
+| Stores outside the US, or orders shipped outside the US | No |
+
+Amex's card page, The Points Guy, Upgraded Points and AwardWallet all name both US stores and lululemon.com. Travel Update reports a lululemon.com order of $73.27 placed on February 8, 2026 that was credited on February 12.
+
+The app is named only in the benefit terms quoted by Travel Update, which list the US website and the lululemon app. The other guides do not mention the app.
+
+Paying in a store with Apple Pay works, according to Doctor of Credit.
+
+## Does the credit still exist?
+
+Yes, as of November 30, 2026. The credit was added in September 2025. Amex's card page still lists it, and the Upgraded Points guide, updated November 30, 2026, describes it as a current benefit. No source read gives an end date.
+
+## The amounts
 
 | Quarter | Credit | Unused amount |
 |---|---|---|
@@ -2289,46 +2315,36 @@ The credit was added to the card in September 2025. It comes in four pieces.
 | July to September | Up to $75 | Lost on October 1 |
 | October to December | Up to $75 | Lost on January 1 |
 
-The quarters cannot be pooled. A $300 jacket bought in one visit earns $75, not $300. A $40 purchase earns $40, and the other $35 of that quarter can still be used on a later purchase before the quarter ends.
+The quarters cannot be pooled. A $300 jacket bought in one visit earns $75, not $300. A $40 purchase earns $40, and the other $35 can still be used before the quarter ends.
 
-## How to turn it on
+Enrollment is required, and it is done once by the basic cardmember in the benefits section of the Amex account. Purchases on any card on the account count, but the account gets one $300 a year in total. Enroll before buying.
 
-Enrollment is required, and it is done once. The basic cardmember enrolls in the benefits section of the Amex account. After that, a purchase on any card on the account can earn the credit, but the account gets one $300 a year in total. Additional cardholders do not get their own.
+## What is excluded
 
-Purchases made before enrolling do not count.
+The terms quoted by Travel Update exclude:
 
-## What counts and what does not
+- Outlet stores, warehouse and event locations, and showrooms
+- lululemon Studio and Like New (the resale program)
+- Wholesale transactions
+- Gift cards
+- Orders shipped outside the US
 
-| Purchase | Counts? |
-|---|---|
-| Clothing and gear at a US lululemon retail store | Yes |
-| Orders on lululemon.com shipped in the US | Yes |
-| Sale items on lululemon.com | No rule against them was found |
-| lululemon outlet stores | No |
-| Stores outside the US | No |
-| Orders shipped outside the US | No |
-| Gift cards | No, under the terms |
-| lululemon products sold by another retailer | Not listed as eligible |
-
-The terms, as quoted by AwardWallet, say the credit is "Not valid on purchases shipped outside the U.S. or gift card purchases."
+The terms, as quoted by AwardWallet, say the credit is "Not valid on purchases shipped outside the U.S. or gift card purchases." lululemon products sold by another retailer are not listed as eligible, because the purchase must be made with lululemon itself.
 
 ### Where sources disagree: gift cards
 
-The terms exclude gift cards. Doctor of Credit reported that physical gift cards bought in a store had still been earning the credit for some people. Its update of October 13, 2026 says gift card purchases no longer work. Electronic gift cards bought online never did. Do not plan on a gift card earning the credit.
+The terms exclude gift cards. Doctor of Credit's readers reported for a time that physical gift cards bought in a store still earned the credit. Its update of October 13, 2026 says gift card purchases no longer work. Online gift cards never worked. Do not plan on a gift card earning the credit.
 
 ### Not confirmed
 
-- Whether purchases in the lululemon app count.
-- What happens to the credit when an item is returned.
-- Whether the Business Platinum Card has this credit. No source lists it there.
+- Whether sale items are treated differently. No rule against them was found.
+- Exactly what happens after a return. The Points Guy warns that a return could reverse the credit and suggests an exchange.
 
 ## Timing
 
 Amex's terms allow up to 8 weeks for the credit to appear. AwardWallet says most post within a few days.
 
-Online orders carry one risk near the end of a quarter. Doctor of Credit notes that an online charge may not be completed until the order ships. An order placed on the last day of March could be charged in April and use the next quarter's credit. A purchase in a store is charged the same day.
-
-Apple Pay in a store works, according to the same source.
+Online orders carry one risk near the end of a quarter. Doctor of Credit and The Points Guy both note that an online charge may not be completed right away. An order placed on the last day of March could be charged in April and use the next quarter's credit. A purchase in a store is charged the same day.
 
 ## What it is really worth
 
@@ -2338,17 +2354,14 @@ The credit is worth its full amount only on money you would have spent anyway. O
 |---|---|
 | You already spend $75 or more a quarter at lululemon | $300 |
 | You buy there once or twice a year | $75 to $150 |
-| You would buy something small each quarter that you need anyway (socks, a headband) | Less than $300; count what you would have paid elsewhere |
+| You would buy something small each quarter that you need anyway | Count what you would have paid elsewhere |
 | You never shop there | $0 |
-
-Take the third row as an example. If a $28 item bought with the credit replaces a $10 one you would have bought elsewhere, the credit saved you $10, not $28.
 
 ## Who should skip it
 
 Leave this credit out of your sums if:
 
-- No lululemon retail store is near you and you do not want to order clothes online.
-- The only store near you is an outlet.
+- The only store near you is an outlet and you do not want to order clothes online.
 - You live outside the US for most of the year.
 - You would not remember to use a credit four times a year.
 
@@ -2356,21 +2369,24 @@ To see this credit next to the others on the card, see [what the credits are wor
 
 ## Quick answers
 
-**Does the lululemon credit roll over if a quarter is missed?**
-No. Each quarter's $75 is lost when the quarter ends.
+**Does the Amex lululemon credit work online?**
+Yes. Orders on lululemon.com shipped in the US count, the same as purchases in US lululemon stores. Enroll the card first.
 
-**Do lululemon outlet stores count?**
-No. The credit covers US lululemon retail stores and lululemon.com, and outlets are excluded.
+**How much is the Amex Platinum lululemon credit?**
+Up to $75 each calendar quarter, $300 a year. Unused amounts do not roll over.
 
-**Do gift cards earn the lululemon credit?**
-The terms exclude gift cards. Reports that store-bought gift cards worked have been followed by a report that they no longer do.
+**Do lululemon outlets or gift cards count?**
+No. Outlet stores and gift cards are excluded under the terms, and so are orders shipped outside the US.
 
 ## Sources
 
+- [American Express: Platinum Card benefits](https://www.americanexpress.com/us/credit-cards/card/platinum/)
 - [Upgraded Points: Amex Platinum lululemon credit](https://upgradedpoints.com/credit-cards/reviews/american-express-platinum-card/lululemon-credit/)
 - [AwardWallet: Amex Platinum lululemon credit](https://awardwallet.com/credit-cards/amex-membership-rewards/amex-platinum-lululemon-credit/)
 - [Doctor of Credit: lululemon credit data points](https://www.doctorofcredit.com/maximizing-the-lululmen-300-credit-on-american-express-platinum/)
-- [The Points Guy: authorized users on the Amex Platinum](https://thepointsguy.com/guide/why-add-authorized-users-amex-platinum/)
+- [Travel Update: how soon the lululemon credit posts](https://travelupdate.com/amex-platinum-card-how-soon-does-the-lululemon-credit-post-in-2026/)
+- [The Points Guy: items to buy with the lululemon credit](https://thepointsguy.com/credit-cards/top-items-to-buy-amex-platinum-lululemon-credit/)
+- [The Points Guy: Amex Platinum review](https://thepointsguy.com/credit-cards/reviews/amex-platinum-review/)
 
 ---
 
@@ -2460,7 +2476,7 @@ Leave both credits out of your sums if:
 - You do not live near an Equinox club and have a workout routine you like.
 - You would buy either one mainly because a credit exists.
 
-Together these two credits make up $500 of the card's advertised yearly total. To see how that changes the sums, see [what the credits are worth](/amex-platinum-credits-real-value/).
+Together these two credits make up $500 of the card's advertised yearly total. To see how that changes the sums, see [what the credits are worth](/amex-platinum-credits-real-value/). For the card's other shopping credit, see [how the lululemon credit works](/amex-platinum-lululemon-credit-how-it-works/).
 
 ## Quick answers
 
@@ -9444,17 +9460,17 @@ Rakuten's terms and privacy policy mention no credit check for membership. Anyth
 
 ---
 
-# Does Rakuten give cash back on Amazon?
+# Rakuten Amazon cash back: does Rakuten work on Amazon?
 
 Source: https://itsworththefee.com/does-rakuten-work-on-amazon/
-Facts checked: 2026-11-21
+Facts checked: 2026-11-30
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-Not in the usual way. On November 21, 2026 Rakuten listed Amazon with no percentage rate, only a flat $5 on each of the first three eligible Amazon orders for members in their first 60 days. Longer-standing members saw no ongoing Amazon rate on that page.
+Not in the usual way. On November 30, 2026 Rakuten listed Amazon with no percentage rate, only a flat $5 on each of the first three eligible Amazon orders for members in their first 60 days. Longer-standing members saw no ongoing Amazon rate on that page.
 
 This page is information, not financial advice. Offers change daily, so read the Amazon page on Rakuten on the day you shop.
 
-## What was listed on November 21, 2026
+## What was listed on November 30, 2026
 
 | Item | What Rakuten's Amazon page said |
 |---|---|
@@ -9465,13 +9481,13 @@ This page is information, not financial advice. Offers change daily, so read the
 | How to shop | Rakuten browser extension, Rakuten app or Samsung Wallet Perks |
 | Counts toward the welcome or referral bonus | No |
 
-The page also says the offer can be changed at any time.
+The page also says the offer can be changed at any time. It read the same on November 21 and November 30, 2026.
 
 One thing stands out in the terms: "Amazon is not a partner of Rakuten." Rakuten says the offer comes from Rakuten alone and that it is not affiliated with, sponsored by or endorsed by Amazon. At most stores, the store pays Rakuten a commission and Rakuten shares it. Here the wording says the reward is Rakuten's own.
 
 ## Where sources differ
 
-- **Minimum order.** A search summary of Rakuten's Amazon page says each order must be $25 or more, and that the 60-day rule applies to sign-ups on or after January 23, 2026. The page as read on November 21 showed neither. Treat the $25 minimum as possible and check the terms shown to your account.
+- **Minimum order.** A search summary of Rakuten's Amazon page says each order must be $25 or more, and that the 60-day rule applies to sign-ups on or after January 23, 2026. The page as read on November 21 and again on November 30 showed neither. Treat the $25 minimum as possible and check the terms shown to your account.
 - **The Rakuten website.** The terms name the extension, the app and Samsung Wallet Perks. They do not name a click from rakuten.com. Whether that route counts is not confirmed.
 - **Older statements.** A search summary of an older Rakuten help article said cash back at Amazon ended in March 2020. That article no longer loads. Earlier Amazon offers reported by Frequent Miler were targeted and have expired.
 
@@ -9521,7 +9537,7 @@ Amazon-brand devices sold by other stores may also be excluded there. Kohl's lis
 ## Quick answers
 
 **Does Rakuten pay a percentage back at Amazon?**
-No percentage was listed on November 21, 2026. The listing was a flat $5 on each of a new member's first three eligible orders.
+No percentage was listed on November 30, 2026. The listing was a flat $5 on each of a new member's first three eligible orders.
 
 **Can a long-time member earn at Amazon?**
 Not from the Amazon listing seen that day. It was limited to members in their first 60 days.
@@ -9641,7 +9657,7 @@ This page is information, not financial advice.
 
 ## The credit both programs share
 
-The Platinum Card gives up to $300 back each half-year, $600 per calendar year, on a prepaid booking made through Amex Travel and paid with the card. Both programs qualify. A booking must use the prepaid, pay-today rate; a pay-at-the-hotel rate earns no credit. Prepaid bookings also earn 5 points per dollar.
+The Platinum Card gives up to $300 back each half-year, $600 per calendar year, on a prepaid booking made through Amex Travel and paid with the card. Both programs qualify. A booking must use the prepaid, pay-today rate; a pay-at-the-hotel rate earns no credit. Prepaid bookings also earn 5 points per dollar. For the steps, see [how the hotel credit works](/amex-platinum-hotel-credit-how-it-works/).
 
 One trip in one half of the year can use one $300 piece, not both.
 
@@ -11389,7 +11405,7 @@ A new member gets one of these, not both, and which welcome version a given pers
 
 The terms define a qualifying purchase as one that earns cash back or points through Rakuten.com, the app or the extension. Nothing in them excludes the first day. What does not count:
 
-- Purchases on Amazon.com (music.amazon.com is the one exception named).
+- Purchases on Amazon.com (music.amazon.com is the one exception named). See [what Rakuten pays at Amazon](/does-rakuten-work-on-amazon/).
 - An order at a store that shows no cash back.
 - An order that is canceled or returned. The referral offer also names exchanges.
 
@@ -13147,10 +13163,10 @@ Joining costs nothing; the one fee in the terms is covered in [is Rakuten free](
 # Rakuten Best Buy cash back: does it work, and what is excluded?
 
 Source: https://itsworththefee.com/rakuten-best-buy-cash-back-how-it-works/
-Facts checked: 2026-11-29
+Facts checked: 2026-11-30
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-Yes, Rakuten pays cash back at Best Buy: up to 6% on November 29, 2026, the day before Cyber Monday, set by category and brand, with many general categories at 1%. The headline has been up to 6% on every day read since November 25. Apple products, video game consoles, gift cards, services and warranties are excluded.
+Yes, Rakuten pays cash back at Best Buy: up to 6% on November 30, 2026, Cyber Monday, set by category and brand, with many general categories at 1%. The headline has been up to 6% on every day read since November 25. Apple products, video game consoles, gift cards, services and warranties are excluded.
 
 This page is information, not financial advice. Rates change daily, so check the store page on Rakuten on the day you buy. For this morning's headline rate here and at other stores, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
@@ -13164,8 +13180,9 @@ This page is information, not financial advice. Rates change daily, so check the
 | November 27, 2026 (Black Friday) | Up to 6% |
 | November 28, 2026 | Up to 6% |
 | November 29, 2026 | Up to 6% |
+| November 30, 2026 | Up to 6% |
 
-No "was" label was shown on November 29, so Rakuten was not presenting it as a raised rate. Brand tiers moved, as set out below. Whether the list changes on Cyber Monday, November 30, is not confirmed; see [Rakuten on Cyber Monday](/rakuten-cyber-monday-cash-back-2026/) and [which stores are at their highest rate today](/rakuten-stores-at-highest-rate-today/).
+No "was" label was shown on November 29, so Rakuten was not presenting it as a raised rate. Brand tiers moved, as set out below. On Cyber Monday, November 30, the headline and exclusions were unchanged; the brand tiers below were read on November 29. See [Rakuten on Cyber Monday](/rakuten-cyber-monday-cash-back-2026/) and [which stores are at their highest rate today](/rakuten-stores-at-highest-rate-today/).
 
 ## Rates seen on November 29, 2026
 
@@ -13257,7 +13274,7 @@ The listing says cash back is added to the Rakuten account the same day. Online 
 ## Quick answers
 
 **What is the Rakuten Best Buy cash back rate today?**
-Up to 6% on November 29, 2026, with many general categories at 1%. Rates change daily.
+Up to 6% on November 30, 2026, with many general categories at 1%. Rates change daily.
 
 **Do Apple products earn cash back?**
 No. Apple products are on the excluded list, as are Beats headphones.
@@ -15276,10 +15293,10 @@ Joining costs nothing; the one fee in the terms is covered in [is Rakuten free](
 # Rakuten eBay cash back: does it work, and what is excluded?
 
 Source: https://itsworththefee.com/rakuten-ebay-cash-back-how-it-works/
-Facts checked: 2026-11-21
+Facts checked: 2026-11-30
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-Yes, in select departments. On November 21, 2026, Rakuten's eBay page showed 1% cash back, capped at $50 on any single purchase. Electronics, phones, computers, video games, gift cards and purchases made by sending the seller an offer are excluded.
+Yes, in select departments. On November 30, 2026, Rakuten's eBay page showed 1% cash back, capped at $50 on any single purchase. Electronics, phones, computers, video games, gift cards and purchases made by sending the seller an offer are excluded.
 
 This page is information, not financial advice. Rates change daily, so check the store page on Rakuten on the day you buy. For this morning's headline rate here and at other stores, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
@@ -15331,7 +15348,7 @@ On a negotiable listing, the choice is between making an offer and earning cash 
 
 ## How the rate moves
 
-The page showed no usual-rate label on November 21, 2026, which Rakuten adds when a rate has been raised. That suggests 1% was the standard rate that day. Rates change daily, and Rakuten's terms say they can vary by member and category.
+The page showed no usual-rate label on November 21 or November 30, 2026, which Rakuten adds when a rate has been raised. That suggests 1% is the standard rate; it was 1% on both days. Rates change daily, and Rakuten's terms say they can vary by member and category.
 
 The page also showed an offer for holders of Rakuten's own credit card: an extra 4% when paying with that card through PayPal. That is a card benefit, separate from the store rate, and its terms were not read for this page.
 
@@ -15357,7 +15374,7 @@ Online purchases typically take 3 to 14 weeks to be confirmed, then are paid on 
 ## Quick answers
 
 **What rate does Rakuten pay at eBay?**
-1% in select departments on November 21, 2026. Rates change daily.
+1% in select departments on November 30, 2026, the same as on November 21. Rates change daily.
 
 **Do electronics earn cash back?**
 No. Electronics, cell phones, computers, cameras and video games are on the excluded list.
@@ -16832,10 +16849,10 @@ Usually not when you book a chain hotel through a third-party site.
 
 ---
 
-# How long does a Rakuten purchase take to show up in your account?
+# How long does Rakuten take to show pending cash back after a purchase?
 
 Source: https://itsworththefee.com/rakuten-how-long-until-purchase-shows-up/
-Facts checked: 2026-11-23
+Facts checked: 2026-11-30
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
 Rakuten says a new order is typically "processing" for 24 to 48 hours and then shows as pending cash back in your account. Travel bookings can take until after the trip, and Rakuten's terms give you 90 days from the purchase to report cash back that never appeared.
@@ -16882,7 +16899,7 @@ These were read on November 20, 2026 and can change. More in [cash back on hotel
 
 ## Showing up is not the same as being paid
 
-Once the order shows, it is pending, not payable. Rakuten says pending cash back is typically confirmed in 3 to 14 weeks for online and in-store shopping and 6 to 17 weeks after a trip ends for travel. Confirmed cash back is then paid on the next of four dates a year. See [when Rakuten pays](/rakuten-when-do-you-get-paid/).
+Once the order shows, it is pending, not payable. Rakuten says pending cash back is typically confirmed in 3 to 14 weeks for online and in-store shopping and 6 to 17 weeks after a trip ends for travel. Its status page gives one wider range, "typically 3–17 weeks." Confirmed cash back is then paid on the next of four dates a year. See [when Rakuten pays](/rakuten-when-do-you-get-paid/).
 
 ## When to file a missing cash back request
 
@@ -16905,7 +16922,7 @@ Rakuten's help articles state no deadline; the 90 days is in its terms. How soon
 
 ## Quick answers
 
-**How long before a Rakuten order appears?**
+**How long does Rakuten take to show pending cash back?**
 Typically 24 to 48 hours, Rakuten says. Another of its pages says a few hours to several days.
 
 **Why is my hotel booking not showing?**
@@ -18240,10 +18257,10 @@ Joining costs nothing; the one fee in the terms is covered in [is Rakuten free](
 # Rakuten Macy's cash back: does it work, and what is excluded?
 
 Source: https://itsworththefee.com/rakuten-macys-cash-back-how-it-works/
-Facts checked: 2026-11-26
+Facts checked: 2026-11-30
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-Yes, Rakuten pays cash back at Macy's: 12% on November 26, 2026, the day before Black Friday, raised from a usual 2%. Furniture, mattresses, electronics and marketplace seller items earn 1.5%, and gift cards and a list of brands earn nothing.
+Yes, Rakuten pays cash back at Macy's: 15% on November 30, 2026, Cyber Monday, raised from a usual 2%. Furniture, mattresses, electronics and marketplace seller items earn 1.5%, and gift cards and a list of brands earn nothing.
 
 This page is information, not financial advice. Rates change daily, so check the store page on Rakuten on the day you buy. For this morning's headline rate here and at other stores, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
@@ -18255,8 +18272,9 @@ This page is information, not financial advice. Rates change daily, so check the
 | November 24, 2026 | 10% (was 2%) |
 | November 25, 2026 | 10% (was 2%) |
 | November 26, 2026 | 12% (was 2%) |
+| November 30, 2026 (Cyber Monday) | 15% (was 2%) |
 
-"Was" is Rakuten's own label for the store's usual rate. On November 26 the page carried a banner tying the 12% rate to Black Friday. The raised rate has moved twice since November 21, and a raised rate can end without notice. How long 12% lasts, and what the rate will be on Black Friday itself or on Cyber Monday, is not confirmed. See [Rakuten on Black Friday](/rakuten-black-friday-cash-back-2026/) and [Rakuten on Cyber Monday](/rakuten-cyber-monday-cash-back-2026/).
+"Was" is Rakuten's own label for the store's usual rate. On November 26 the page carried a banner tying the 12% rate to Black Friday. On November 30 the banner tied 15% to Cyber Monday. A raised rate can end without notice, and how long 15% lasts is not confirmed. The rate for each day read is in the history further down this page. See [Rakuten on Black Friday](/rakuten-black-friday-cash-back-2026/) and [Rakuten on Cyber Monday](/rakuten-cyber-monday-cash-back-2026/).
 
 ## Rates seen on November 26, 2026
 
@@ -18334,7 +18352,7 @@ The listing says cash back is added to the Rakuten account the same day. Online 
 ## Quick answers
 
 **What is the Rakuten Macy's cash back rate today?**
-12% on most categories on November 26, 2026, against a usual 2%. It was 10% the day before. Rates change daily.
+15% on most categories on November 30, 2026, Cyber Monday, against a usual 2%. It was 12% on November 26. Rates change daily.
 
 **Does furniture earn the same rate?**
 No. Furniture, mattresses, electronics and marketplace seller items showed 1.5%.
@@ -23674,7 +23692,7 @@ Whether a member who joined from Rakuten's own site can add a friend's email aft
 ## Who should skip it
 
 - You would be buying $50 of things you do not need to reach the larger bonus. The welcome bonus asks for $25.
-- Your first purchases will be on Amazon.com. They count toward neither bonus.
+- Your first purchases will be on Amazon.com. They count toward neither bonus; see [Rakuten at Amazon](/does-rakuten-work-on-amazon/).
 - You already have a Rakuten account. Neither bonus applies.
 - You live outside the 50 states and D.C.
 

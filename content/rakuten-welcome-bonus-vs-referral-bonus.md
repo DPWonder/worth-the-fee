@@ -51,7 +51,7 @@ Whether a member who joined from Rakuten's own site can add a friend's email aft
 ## Who should skip it
 
 - You would be buying $50 of things you do not need to reach the larger bonus. The welcome bonus asks for $25.
-- Your first purchases will be on Amazon.com. They count toward neither bonus.
+- Your first purchases will be on Amazon.com. They count toward neither bonus; see [Rakuten at Amazon](/does-rakuten-work-on-amazon/).
 - You already have a Rakuten account. Neither bonus applies.
 - You live outside the 50 states and D.C.
 

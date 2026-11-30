@@ -1,13 +1,13 @@
 ---
 title: Rakuten Best Buy cash back: does it work, and what is excluded?
 slug: rakuten-best-buy-cash-back-how-it-works
-description: Rakuten at Best Buy: up to 6% cash back on November 29, 2026; many general categories earn 1%. Apple products, consoles and gift cards earn nothing.
+description: Rakuten Best Buy cash back was up to 6% on November 30, 2026, set by brand; many categories earn 1%. Apple products, consoles and gift cards earn nothing.
 topic: rakuten
 cta: rakuten
-checked: 2026-11-29
+checked: 2026-11-30
 ---
 
-Yes, Rakuten pays cash back at Best Buy: up to 6% on November 29, 2026, the day before Cyber Monday, set by category and brand, with many general categories at 1%. The headline has been up to 6% on every day read since November 25. Apple products, video game consoles, gift cards, services and warranties are excluded.
+Yes, Rakuten pays cash back at Best Buy: up to 6% on November 30, 2026, Cyber Monday, set by category and brand, with many general categories at 1%. The headline has been up to 6% on every day read since November 25. Apple products, video game consoles, gift cards, services and warranties are excluded.
 
 This page is information, not financial advice. Rates change daily, so check the store page on Rakuten on the day you buy. For this morning's headline rate here and at other stores, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
@@ -21,8 +21,9 @@ This page is information, not financial advice. Rates change daily, so check the
 | November 27, 2026 (Black Friday) | Up to 6% |
 | November 28, 2026 | Up to 6% |
 | November 29, 2026 | Up to 6% |
+| November 30, 2026 | Up to 6% |
 
-No "was" label was shown on November 29, so Rakuten was not presenting it as a raised rate. Brand tiers moved, as set out below. Whether the list changes on Cyber Monday, November 30, is not confirmed; see [Rakuten on Cyber Monday](/rakuten-cyber-monday-cash-back-2026/) and [which stores are at their highest rate today](/rakuten-stores-at-highest-rate-today/).
+No "was" label was shown on November 29, so Rakuten was not presenting it as a raised rate. Brand tiers moved, as set out below. On Cyber Monday, November 30, the headline and exclusions were unchanged; the brand tiers below were read on November 29. See [Rakuten on Cyber Monday](/rakuten-cyber-monday-cash-back-2026/) and [which stores are at their highest rate today](/rakuten-stores-at-highest-rate-today/).
 
 ## Rates seen on November 29, 2026
 
@@ -114,7 +115,7 @@ The listing says cash back is added to the Rakuten account the same day. Online 
 ## Quick answers
 
 **What is the Rakuten Best Buy cash back rate today?**
-Up to 6% on November 29, 2026, with many general categories at 1%. Rates change daily.
+Up to 6% on November 30, 2026, with many general categories at 1%. Rates change daily.
 
 **Do Apple products earn cash back?**
 No. Apple products are on the excluded list, as are Beats headphones.
