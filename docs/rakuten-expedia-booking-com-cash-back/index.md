@@ -101,4 +101,4 @@ After the trip. Expedia adds it within a week of travel, Booking.com within thre
 - [Rakuten: When will I get paid?](https://www.rakuten.com/help/article/when-will-i-get-paid-360002117667)
 - [The Points Guy: Expedia rewards guide](https://thepointsguy.com/guide/expedia-rewards-loyalty-programme)
 
-Rate read from Rakuten on 2026-11-29: Up to 8%. Stores at their highest rate today: https://itsworththefee.com/rakuten-stores-at-highest-rate-today/
+Rate read from Rakuten on 2026-11-30: Up to 8%. Stores at their highest rate today: https://itsworththefee.com/rakuten-stores-at-highest-rate-today/

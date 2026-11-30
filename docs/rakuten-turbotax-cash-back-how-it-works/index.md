@@ -104,4 +104,4 @@ Joining costs nothing; the one fee in the terms is covered in [is Rakuten free](
 - [Rakuten: TurboTax store page](https://www.rakuten.com/turbotax.com)
 - [Rakuten: In-store offers](https://www.rakuten.com/in-store)
 
-Rate read from Rakuten on 2026-11-29: 5%. It showed the same headline rate on all 6 days we read it since Nov 24. Stores at their highest rate today: https://itsworththefee.com/rakuten-stores-at-highest-rate-today/
+Rate read from Rakuten on 2026-11-30: 5%. It showed the same headline rate on all 7 days we read it since Nov 24. Stores at their highest rate today: https://itsworththefee.com/rakuten-stores-at-highest-rate-today/

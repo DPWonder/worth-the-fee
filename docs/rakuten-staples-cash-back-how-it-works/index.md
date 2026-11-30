@@ -95,4 +95,4 @@ Joining costs nothing; the one fee in the terms is covered in [is Rakuten free](
 - [Rakuten: Staples store page](https://www.rakuten.com/staples.com)
 - [Rakuten: In-store offers](https://www.rakuten.com/in-store)
 
-Rate read from Rakuten on 2026-11-29: 2%. That is the lowest of our 6 daily readings since Nov 24; the highest was up to 12%, last seen Nov 27. Stores at their highest rate today: https://itsworththefee.com/rakuten-stores-at-highest-rate-today/
+Rate read from Rakuten on 2026-11-30: Up to 15%. That is the highest of our 7 daily readings since Nov 24; the lowest was 2%, last seen Nov 29. Stores at their highest rate today: https://itsworththefee.com/rakuten-stores-at-highest-rate-today/
