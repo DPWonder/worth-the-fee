@@ -652,12 +652,13 @@ def rate_history_page():
 <h2>How the readings are taken</h2>
 <p>Once a day a script opens each store's public page on rakuten.com and records the headline rate in the page title, such as "Up to 8%" or "2%". "None" means the page said the store offers no cash back that day. A store is missing for a day when its page could not be read. Category rates and exclusions are not in this file; each store's own page here lists them as read on its checked date.</p>
 <h2>Use the data</h2>
-<p>The full history is one plain file: <a href="{BASE}data/rakuten-rates.csv">rakuten-rates.csv</a> (columns: date, store, rate). You may quote or chart it; please link to this page as the source. For today's rates with what changed since yesterday, see <a href="{BASE}rakuten-cash-back-rates-today-by-store/">Rakuten rates today, by store</a>.</p>
+<p>The full history is one plain file: <a href="{BASE}data/rakuten-rates.csv">rakuten-rates.csv</a> (columns: date, store, rate), also kept on <a rel="noopener" href="https://github.com/DPWonder/rakuten-cash-back-rates">GitHub</a> and updated there every morning. You may quote or chart it (CC BY 4.0); please link to this page as the source. For today's rates with what changed since yesterday, see <a href="{BASE}rakuten-cash-back-rates-today-by-store/">Rakuten rates today, by store</a>.</p>
 <p class="disclosure">Worth the Fee earns from referral links on its site. <a href="{BASE}disclosure/">How we earn</a>.</p>"""
     ld = {"@context": "https://schema.org", "@type": "Dataset", "name": title, "description": desc,
           "url": SITE + "rakuten-rate-history/", "temporalCoverage": f"{days[0]}/{days[-1]}",
           "creator": {"@type": "Organization", "name": NAME, "url": SITE}, "isAccessibleForFree": True,
-          "distribution": [{"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": SITE + "data/rakuten-rates.csv"}]}
+          "distribution": [{"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": SITE + "data/rakuten-rates.csv"}],
+          "license": "https://creativecommons.org/licenses/by/4.0/", "sameAs": "https://github.com/DPWonder/rakuten-cash-back-rates"}
     content = f'<div class="wrap narrow"><article class="prose"><h1>{esc(title)}</h1>{body}</article></div>'
     write("rakuten-rate-history/index.html", layout(f"{title} | {NAME}", desc, content, "rakuten-rate-history/",
                                                     f'<script type="application/ld+json">{json.dumps(ld)}</script>'))
@@ -1073,7 +1074,7 @@ b.addEventListener('click',function(){{try{{localStorage.setItem('wtf_noga','1')
             continue
         llms += f"## {t['label']}\n\n" + "".join(
             f'- [{p["title"]}]({SITE}{p["slug"]}/): {p["description"]}\n' for p in pages if p["topic"] == k) + "\n"
-    llms += f"## Data\n\n- [Rakuten cash back rate history by store, read daily]({SITE}rakuten-rate-history/) (CSV: {SITE}data/rakuten-rates.csv)\n\n"
+    llms += f"## Data\n\n- [Rakuten cash back rate history by store, read daily]({SITE}rakuten-rate-history/) (CSV: {SITE}data/rakuten-rates.csv; GitHub: https://github.com/DPWonder/rakuten-cash-back-rates)\n\n"
     if hilo:
         llms += f"- [{hilo[0]}]({SITE}{HILO_PATH}): {hilo[1]} Rebuilt every day from the same readings.\n\n"
     llms += f"## About\n\n- [Current referral offers]({SITE}offers/)\n- [Annual fee calculator]({SITE}fee-calculator/)\n- [How we check facts]({SITE}how-we-check-facts/)\n- [How we earn]({SITE}disclosure/)\n"
