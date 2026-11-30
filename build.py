@@ -256,7 +256,7 @@ def hilo_page():
     import html as _html
     strip = lambda x: _html.unescape(re.sub("<[^>]+>", "", x))
     names = lambda g, k: ", ".join(f"{strip(x[2])} ({_say(x[3])})" for x in g[:k])
-    title = f"Which stores are at their highest Rakuten rate today? ({date.fromisoformat(last).strftime('%B %-d')})"
+    title = "Which stores are at their highest Rakuten rate today? Read every morning"
     desc = (f"On {long(last)}, {len(groups['high'])} of {total} stores we read daily showed their highest Rakuten rate since "
             f"{nice(first)}, {len(below)} were below it and {len(groups['flat'])} never moved.")
     def table(g, cols):

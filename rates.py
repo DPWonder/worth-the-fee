@@ -181,7 +181,7 @@ def main():
     none_txt = (", ".join(none) + ".") if none else "None of the stores on this list."
 
     PAGE.write_text(f"""---
-title: Rakuten cash back rates today, by store ({short_date})
+title: Rakuten cash back rates today, by store: {n} stores, read every morning
 slug: rakuten-cash-back-rates-today-by-store
 description: The headline Rakuten cash back rate at {n} large stores, read from Rakuten's store pages on {long_date}, with what changed since the last reading.
 topic: rakuten

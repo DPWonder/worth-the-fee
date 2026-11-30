@@ -1,4 +1,4 @@
-# Rakuten cash back rates today, by store (November 30)
+# Rakuten cash back rates today, by store: 170 stores, read every morning
 
 Source: https://itsworththefee.com/rakuten-cash-back-rates-today-by-store/
 Facts checked: 2026-11-30

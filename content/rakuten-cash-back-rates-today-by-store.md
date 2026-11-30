@@ -1,5 +1,5 @@
 ---
-title: Rakuten cash back rates today, by store (November 30)
+title: Rakuten cash back rates today, by store: 170 stores, read every morning
 slug: rakuten-cash-back-rates-today-by-store
 description: The headline Rakuten cash back rate at 170 large stores, read from Rakuten's store pages on November 30, 2026, with what changed since the last reading.
 topic: rakuten
