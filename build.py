@@ -209,6 +209,7 @@ def home_rates_html():
             f'<div class="tablewrap"><table><thead><tr><th>Store</th><th>Rate on {d.strftime("%b %-d")}</th><th>Against our daily readings</th></tr></thead><tbody>{trs}</tbody></table></div>'
             f'<p><a href="{BASE}rakuten-cash-back-rates-today-by-store/">Today\'s rate at every store</a> &middot; '
             f'<a href="{BASE}{HILO_PATH}">Stores at their highest rate today</a> &middot; '
+            f'<a href="{BASE}{AFTER_PATH}">Rates after Cyber Monday</a> &middot; '
             f'<a href="{BASE}rakuten-rate-history/">Every reading since November 24</a> &middot; '
             f'<a href="{BASE}how-does-rakuten-work-step-by-step/">How Rakuten works, before you join</a></p>'
             f'{mini_cta(["rakuten"])}</div></section>')
@@ -320,6 +321,150 @@ def hilo_page():
                + f"\n\n## The same rate every day\n\n| Store | Rate |\n|---|---|\n"
                + plain_rows(groups["flat"], lambda x: f"| {strip(x[2])} | {x[3]} |") + "\n")
     write(HILO_PATH + "index.md", md_text)
+    return title, desc
+
+
+AFTER_PATH = "rakuten-rates-after-cyber-monday-2026/"
+AFTER_TITLE = "Rakuten cash back after Cyber Monday 2026: which stores kept the rate, read every morning"
+
+
+def after_page():
+    """Each tracked store's newest Rakuten reading against its Cyber Monday (Nov 30, 2026) reading: kept, lower or higher.
+    Built from research/rakuten-rates.csv on every build. On Cyber Monday itself, before any later reading exists,
+    it shows Cyber Monday against Black Friday and says when the first later reading is taken."""
+    CM, BF = "2026-11-30", "2026-11-27"
+    try:
+        import rates as _rates
+        name = {s[2]: s[0] for s in _rates.STORES}
+    except Exception:
+        return False
+    nice = lambda d: date.fromisoformat(d).strftime("%b %-d")
+    long = lambda d: date.fromisoformat(d).strftime("%B %-d, %Y")
+    rows, last = [], CM
+    for key, h in STORE_HISTORY.items():
+        v = dict(h)
+        if CM not in v:
+            continue
+        sl = key.split("#")[0]
+        nm = key.split("#")[1] if "#" in key else name.get(sl, sl)
+        label = esc(nm)
+        if sl and (ROOT / "content" / (sl + ".md")).exists():
+            label = f'<a href="{BASE}{sl}/">{label}</a>'
+        rows.append((nm, label, v))
+        last = max(last, h[-1][0])
+    if len(rows) < 10:
+        return False
+
+    def cmp(a, b):
+        """b against a: 'same', 'lower', 'higher' or 'changed' (a dollar amount that cannot be ranked)."""
+        if a == b:
+            return "same"
+        x, y = _pct(a), _pct(b)
+        if x is None or y is None:
+            return "changed"
+        return "lower" if y < x else "higher"
+
+    def table(trs, cols):
+        return (f'<div class="tablewrap"><table><thead><tr>{"".join(f"<th>{c}</th>" for c in cols)}</tr></thead>'
+                f'<tbody>{"".join(trs)}</tbody></table></div>')
+
+    key_rate = lambda r: -(_pct(r) if _pct(r) is not None else -1)
+    faq_how = ("How is this measured?",
+               "A script reads the headline rate in the title of each store's public page on rakuten.com once a day, at about "
+               "5 AM Pacific. \"Up to\" rates apply to some categories only, and a rate can change within a day.")
+    if last == CM:
+        both = [(nm, lb, v[BF], v[CM]) for nm, lb, v in rows if BF in v]
+        c = {k: sum(1 for x in both if cmp(x[2], x[3]) == k) for k in ("same", "lower", "higher", "changed")}
+        nonzero = sum(1 for _, _, v in rows if v[CM] != "None")
+        desc = (f"Read on Cyber Monday, {long(CM)}: {nonzero} of {len(rows)} stores showed Rakuten cash back. "
+                f"From December 1 this page shows which kept the rate and which dropped.")
+        answer = (f"On Cyber Monday, {long(CM)}, {nonzero} of the {len(rows)} stores we read every morning showed cash back on Rakuten. "
+                  f"Of the {len(both)} also read on Black Friday, {c['higher']} showed more on Cyber Monday, {c['same']} the same and {c['lower']} less. "
+                  f"Whether the rates hold after Monday is not stated by Rakuten. The first reading after Cyber Monday is taken at about 5 AM Pacific on December 1, "
+                  f"and from then this page shows, store by store, which kept the rate, which dropped and which rose.")
+        rows.sort(key=lambda r: (key_rate(r[2][CM]), r[0].lower()))
+        main = (f'<h2>The Cyber Monday rates the later readings will be measured against</h2>'
+                f'<p>Headline rate on each store\'s Rakuten page on the morning of {long(CM)}, with the Black Friday reading where we have one. '
+                f'A dash means the store was added to the list after Black Friday.</p>'
+                + table([f"<tr><td>{lb}</td><td>{esc(v.get(BF, '-'))}</td><td>{esc(v[CM])}</td></tr>" for nm, lb, v in rows],
+                        [f"Store", "Nov 27 (Black Friday)", "Nov 30 (Cyber Monday)"]))
+        faq = [("Do Rakuten's Cyber Monday rates last after Monday?",
+                f"Rakuten's pages do not state an end date; that is not confirmed. This page compares each store's rate each morning from December 1 "
+                f"with its Cyber Monday reading of {long(CM)}, so the answer is shown store by store once the first later reading exists."),
+               ("Were Rakuten rates higher on Cyber Monday or Black Friday?",
+                f"Of {len(both)} stores read on both mornings, {c['higher']} showed a higher headline rate on Cyber Monday, {c['same']} the same and {c['lower']} a lower one."),
+               faq_how]
+        md_rows = "\n".join(f"| {nm} | {v.get(BF, '-')} | {v[CM]} |" for nm, lb, v in rows)
+        md_table = f"| Store | Nov 27 (Black Friday) | Nov 30 (Cyber Monday) |\n|---|---|---|\n{md_rows}\n"
+    else:
+        cur = []
+        for nm, lb, v in rows:
+            if last not in v:
+                continue
+            after = sorted(d for d in v if d > CM)
+            moved = next((d for d in after if v[d] != v[CM]), None)
+            cur.append((nm, lb, v[CM], v[last], cmp(v[CM], v[last]), moved))
+        g = {k: sorted((x for x in cur if x[4] == k), key=lambda x: (key_rate(x[3]), x[0].lower())) for k in ("same", "lower", "higher", "changed")}
+        kept_paying = [x for x in g["same"] if x[3] != "None"]
+        days = (date.fromisoformat(last) - date.fromisoformat(CM)).days
+        ago = "the morning after Cyber Monday" if days == 1 else f"{days} days after Cyber Monday"
+        names = lambda xs, k: ", ".join(f"{x[0]} ({_say(x[3])})" for x in xs[:k])
+        desc = (f"On {long(last)}, {len(kept_paying)} of {len(cur)} stores still showed their Cyber Monday Rakuten rate, "
+                f"{len(g['lower'])} showed less and {len(g['higher'])} more. Store by store.")
+        answer = (f"On {long(last)}, {ago}, {len(kept_paying)} of the {len(cur)} stores we read every morning still showed the same Rakuten cash back rate as on Cyber Monday, {long(CM)}. "
+                  f"{len(g['lower'])} showed a lower rate and {len(g['higher'])} a higher one"
+                  + (f"; {len(g['same']) - len(kept_paying)} showed no cash back on both days." if len(g['same']) > len(kept_paying) else "."))
+        tr3 = lambda x: f"<tr><td>{x[1]}</td><td>{esc(x[2])}</td><td>{esc(x[3])}</td><td>{nice(x[5]) if x[5] else ''}</td></tr>"
+        cols3 = ["Store", "Nov 30 (Cyber Monday)", f"{nice(last)}", "First day it differed"]
+        main = ""
+        if g["lower"] or g["changed"]:
+            main += (f'<h2>Lower than on Cyber Monday</h2><p>These stores showed a lower headline rate on {long(last)} than on Cyber Monday morning.</p>'
+                     + table([tr3(x) for x in g["lower"] + g["changed"]], cols3))
+        if kept_paying:
+            main += (f'<h2>Still at the Cyber Monday rate</h2><p>These stores showed the same headline rate on {long(last)} as on Cyber Monday morning.</p>'
+                     + table([f"<tr><td>{x[1]}</td><td>{esc(x[3])}</td></tr>" for x in kept_paying], ["Store", f"Rate on Nov 30 and on {nice(last)}"]))
+        if g["higher"]:
+            main += (f'<h2>Higher than on Cyber Monday</h2><p>These stores showed more on {long(last)} than on Cyber Monday morning.</p>'
+                     + table([tr3(x) for x in g["higher"]], cols3))
+        faq = [("Do Rakuten's Cyber Monday rates last after Monday?",
+                f"For some stores. On {long(last)}, {len(kept_paying)} of {len(cur)} stores read still showed their Cyber Monday rate and {len(g['lower'])} showed less"
+                + (f", among them {', '.join(x[0] + ' (' + _say(x[3]) + ', was ' + _say(x[2]) + ')' for x in g['lower'][:6])}." if g["lower"] else ".")),
+               ("Which stores still pay their Cyber Monday rate on Rakuten?",
+                (f"On {long(last)}: {names(kept_paying, 8)}" + (f", and {len(kept_paying) - 8} more in the table." if len(kept_paying) > 8 else ".")) if kept_paying
+                else f"None of the {len(cur)} stores read on {long(last)} showed its Cyber Monday rate."),
+               faq_how]
+        md_rows = "\n".join(f"| {x[0]} | {x[2]} | {x[3]} | {x[4] if x[4] != 'same' else 'same'} |" for k in ("lower", "changed", "same", "higher") for x in g[k])
+        md_table = f"| Store | Nov 30 (Cyber Monday) | {nice(last)} | Against Cyber Monday |\n|---|---|---|---|\n{md_rows}\n"
+    title = AFTER_TITLE
+    body = f"""
+<p class="disclosure">This page contains a referral link. We earn points or cash if you sign up through it. <a href="{BASE}disclosure/">How we earn</a>.</p>
+<div class="answer"><p class="eyebrow">The short answer</p><p>{esc(answer)}</p></div>
+<p>This page is information, not financial advice. The rates are our own once-a-day readings of the headline rate on each store's public Rakuten page. "Up to" rates apply to some categories only, a rate can change within a day, and the rate shown when you activate is the one that counts.</p>
+{main}
+<h2>How the readings are taken</h2>
+<p>Once a day, at about 5 AM Pacific, a script opens each store's public page on rakuten.com and records the headline rate in the page title. This page compares the newest reading with the one taken on the morning of Cyber Monday, {long(CM)}, and is rebuilt after every reading. The full file is on <a href="{BASE}rakuten-rate-history/">the rate history page</a>. Today's rate at every store is on <a href="{BASE}rakuten-cash-back-rates-today-by-store/">Rakuten rates today, by store</a>, the day itself is on <a href="{BASE}rakuten-cyber-monday-cash-back-2026/">Rakuten on Cyber Monday 2026</a>, and <a href="{BASE}{HILO_PATH}">stores at their highest rate today</a> shows where each store stands against all of our readings.</p>
+<h2>Quick answers</h2>
+{"".join(f"<p><strong>{esc(q)}</strong><br>{esc(a)}</p>" for q, a in faq)}
+<h2>Sources</h2>
+<ul><li><a rel="noopener" target="_blank" href="https://www.rakuten.com/stores">Rakuten: store pages (read daily)</a></li><li><a href="{BASE}data/rakuten-rates.csv">Our readings: rakuten-rates.csv</a></li></ul>
+{cta_html(["rakuten"])}"""
+    ld = [{"@context": "https://schema.org", "@type": "Article", "headline": title, "description": desc,
+           "dateModified": last, "datePublished": CM, "mainEntityOfPage": SITE + AFTER_PATH,
+           "author": {"@type": "Organization", "name": NAME, "url": SITE + "about/"},
+           "publisher": {"@type": "Organization", "name": NAME, "url": SITE}},
+          {"@context": "https://schema.org", "@type": "FAQPage",
+           "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faq]}]
+    content = (f'<div class="wrap narrow"><nav class="crumbs" aria-label="Breadcrumb"><a href="{BASE}">Home</a> <span>/</span> '
+               f'<a href="{BASE}rakuten/">Rakuten</a></nav><article class="prose"><h1>{esc(title)}</h1>'
+               f'<p class="meta"><span>Rates read {long(last)}</span><span><a href="{BASE}how-we-check-facts/">How we check facts</a></span></p>'
+               f'{body}</article></div>')
+    write(AFTER_PATH + "index.html", layout(f"{title} | {NAME}", desc, content, AFTER_PATH,
+                                            "".join(f'<script type="application/ld+json">{json.dumps(x)}</script>' for x in ld)
+                                            + f'<link rel="alternate" type="text/markdown" href="{BASE}{AFTER_PATH}index.md">',
+                                            og_type="article"))
+    write(AFTER_PATH + "index.md",
+          f"# {title}\n\nSource: {SITE}{AFTER_PATH}\nRates read: {last}\nPublisher: {NAME} (independent; this page ends with a disclosed referral link)\n\n"
+          f"{answer}\n\n{md_table}\n" + "".join(f"**{q}**\n{a}\n\n" for q, a in faq))
     return title, desc
 
 
@@ -755,6 +900,9 @@ def build():
         if pg["slug"] in HOLIDAY_SLUGS or pg["slug"] in ("rakuten-cash-back-rates-today-by-store", "when-do-rakuten-cash-back-rates-change"):
             answer_html += (f'<p><a href="{BASE}{HILO_PATH}">Which stores are at their highest Rakuten rate today, '
                             f'and which paid more earlier this week</a>.</p>')
+        if pg["slug"] in HOLIDAY_SLUGS or pg["slug"] in ("rakuten-cash-back-rates-today-by-store", "rakuten-rates-that-rose-on-cyber-monday-2026"):
+            answer_html += (f'<p><a href="{BASE}{AFTER_PATH}">After Cyber Monday: which stores kept the rate and which dropped, '
+                            f'read every morning from December 1</a>.</p>')
         if pg["slug"] in HOLIDAY_SLUGS:
             grid, mark = holiday_grid_html(), HOLIDAY_SLUGS[pg["slug"]]
             if grid and mark in body_html:
@@ -1058,7 +1206,8 @@ b.addEventListener('click',function(){{try{{localStorage.setItem('wtf_noga','1')
 
     has_hist = rate_history_page()
     hilo = hilo_page()
-    statics = (["rakuten-rate-history/"] if has_hist else []) + ([HILO_PATH] if hilo else []) + ["", "offers/", "fee-calculator/", "about/", "how-we-check-facts/", "disclosure/", "privacy/", "cookies/", "contact/"] + [t["slug"] + "/" for k, t in TOPICS.items() if k in LIVE_TOPICS]
+    after = after_page()
+    statics = (["rakuten-rate-history/"] if has_hist else []) + ([HILO_PATH] if hilo else []) + ([AFTER_PATH] if after else []) + ["", "offers/", "fee-calculator/", "about/", "how-we-check-facts/", "disclosure/", "privacy/", "cookies/", "contact/"] + [t["slug"] + "/" for k, t in TOPICS.items() if k in LIVE_TOPICS]
     urls = [(u, today) for u in statics] + [(p["slug"] + "/", p.get("checked", today)) for p in pages]
     sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(
         f"<url><loc>{SITE}{u}</loc><lastmod>{d}</lastmod></url>\n" for u, d in urls) + "</urlset>\n"
@@ -1077,6 +1226,8 @@ b.addEventListener('click',function(){{try{{localStorage.setItem('wtf_noga','1')
     llms += f"## Data\n\n- [Rakuten cash back rate history by store, read daily]({SITE}rakuten-rate-history/) (CSV: {SITE}data/rakuten-rates.csv; GitHub: https://github.com/DPWonder/rakuten-cash-back-rates)\n\n"
     if hilo:
         llms += f"- [{hilo[0]}]({SITE}{HILO_PATH}): {hilo[1]} Rebuilt every day from the same readings.\n\n"
+    if after:
+        llms += f"- [{after[0]}]({SITE}{AFTER_PATH}): {after[1]} Rebuilt every day from the same readings.\n\n"
     llms += f"## About\n\n- [Current referral offers]({SITE}offers/)\n- [Annual fee calculator]({SITE}fee-calculator/)\n- [How we check facts]({SITE}how-we-check-facts/)\n- [How we earn]({SITE}disclosure/)\n"
     llms += f"\nFull text of every page in one file: {SITE}llms-full.txt. Each page also has a Markdown copy at its URL plus index.md.\n"
     write("llms.txt", llms)
