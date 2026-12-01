@@ -295,9 +295,8 @@ def category_pages():
         desc = s1 + f" {num(len(highs))} of {n} {'are' if len(highs) > 1 else 'is'} at the highest reading since {nice(first)}."
 
         def name_html(s):
-            if s[1] and (ROOT / "content" / (s[1] + ".md")).exists():
-                return f'<a href="{BASE}{s[1]}/">{esc(s[0])}</a>'
-            return esc(s[0])
+            sl = page_slug(s[0])
+            return f'<a href="{BASE}{sl}/">{esc(s[0])}</a>' if sl else esc(s[0])
 
         def stand(s):
             return st[s[0]][1].replace("That is the", "The").replace("It showed", "Showed") if st[s[0]] else "Fewer than three daily readings so far."
@@ -347,6 +346,7 @@ def category_pages():
                "publisher": {"@type": "Organization", "name": NAME, "url": SITE}},
               {"@context": "https://schema.org", "@type": "FAQPage",
                "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faq]}]
+        ld = gen_ld(ld, "rakuten")
         content = (f'<div class="wrap narrow"><nav class="crumbs" aria-label="Breadcrumb"><a href="{BASE}">Home</a> <span>/</span> '
                    f'<a href="{BASE}rakuten/">Rakuten</a></nav><article class="prose"><h1>{esc(title)}</h1>'
                    f'<p class="meta"><span>Rates read {long(last)}</span><span><a href="{BASE}how-we-check-facts/">How we check facts</a></span></p>'
@@ -759,12 +759,14 @@ def hilo_page():
            "publisher": {"@type": "Organization", "name": NAME, "url": SITE}},
           {"@context": "https://schema.org", "@type": "FAQPage",
            "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faq]}]
+    ld = gen_ld(ld, "rakuten")
     content = (f'<div class="wrap narrow"><nav class="crumbs" aria-label="Breadcrumb"><a href="{BASE}">Home</a> <span>/</span> '
                f'<a href="{BASE}rakuten/">Rakuten</a></nav><article class="prose"><h1>{esc(title)}</h1>'
                f'<p class="meta"><span>Rates read {long(last)}</span><span><a href="{BASE}how-we-check-facts/">How we check facts</a></span></p>'
                f'{mini_cta(["rakuten"])}{body}</article></div>')
     write(HILO_PATH + "index.html", layout(f"{title} | {NAME}", desc, content, HILO_PATH,
-                                           "".join(f'<script type="application/ld+json">{json.dumps(x)}</script>' for x in ld),
+                                           "".join(f'<script type="application/ld+json">{json.dumps(x)}</script>' for x in ld)
+                                           + f'<link rel="alternate" type="text/markdown" href="{BASE}{HILO_PATH}index.md">',
                                            og_type="article"))
     plain_rows = lambda g, f: "\n".join(f(x) for x in g)
     md_text = (f"# {title}\n\nSource: {SITE}{HILO_PATH}\nRates read: {last}\nPublisher: {NAME} (independent; this page ends with a disclosed referral link)\n\n"
@@ -836,8 +838,8 @@ def changes_page():
     total = len(rose) + len(fell) + held
     move = lambda x: f"{x[1]}, from {_say(x[2])} to {_say(x[3])}"
     def link(store):
-        s = slug.get(store)
-        return f'<a href="{BASE}{s}/">{esc(store)}</a>' if s and (ROOT / "content" / (s + ".md")).exists() else esc(store)
+        s = page_slug(store)
+        return f'<a href="{BASE}{s}/">{esc(store)}</a>' if s else esc(store)
     title = CHANGES_TITLE
     if rose or fell:
         counts = (f"On {long(last)}, {_stores(len(rose))} showed a higher Rakuten cash back rate than on {long(prev)}, "
@@ -907,6 +909,7 @@ def changes_page():
            "publisher": {"@type": "Organization", "name": NAME, "url": SITE}},
           {"@context": "https://schema.org", "@type": "FAQPage",
            "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faq]}]
+    ld = gen_ld(ld, "rakuten")
     content = (f'<div class="wrap narrow"><nav class="crumbs" aria-label="Breadcrumb"><a href="{BASE}">Home</a> <span>/</span> '
                f'<a href="{BASE}rakuten/">Rakuten</a></nav><article class="prose"><h1>{esc(title)}</h1>'
                f'<p class="meta"><span>Rates read {long(last)}</span><span><a href="{BASE}how-we-check-facts/">How we check facts</a></span></p>'
@@ -1090,6 +1093,7 @@ def after_page():
            "publisher": {"@type": "Organization", "name": NAME, "url": SITE}},
           {"@context": "https://schema.org", "@type": "FAQPage",
            "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faq]}]
+    ld = gen_ld(ld, "rakuten")
     content = (f'<div class="wrap narrow"><nav class="crumbs" aria-label="Breadcrumb"><a href="{BASE}">Home</a> <span>/</span> '
                f'<a href="{BASE}rakuten/">Rakuten</a></nav><article class="prose"><h1>{esc(title)}</h1>'
                f'<p class="meta"><span>Rates read {long(last)}</span><span><a href="{BASE}how-we-check-facts/">How we check facts</a></span></p>'
@@ -1527,6 +1531,8 @@ def card_offer_page():
            "publisher": {"@type": "Organization", "name": NAME, "url": SITE}},
           {"@context": "https://schema.org", "@type": "FAQPage",
            "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faq]}]
+    ld = gen_ld(ld, "chase") + [dataset_ld("Chase Sapphire welcome offers, read daily", desc, CARD_PATH, "card-offers.csv", first, last)]
+    body = body.replace("<h2>Sources</h2>", data_note_html("card-offers.csv", "date, card, source, points, spend, months") + "<h2>Sources</h2>", 1)
     content = (f'<div class="wrap narrow"><nav class="crumbs" aria-label="Breadcrumb"><a href="{BASE}">Home</a> <span>/</span> '
                f'<a href="{BASE}chase-sapphire/">Chase Sapphire</a></nav><article class="prose"><h1>{esc(title)}</h1>'
                f'<p class="meta"><span>Offers read {long(last)}</span><span><a href="{BASE}how-we-check-facts/">How we check facts</a></span></p>'
@@ -1640,6 +1646,7 @@ def store_page(slug):
               {"@type": "ListItem", "position": 3, "name": title, "item": SITE + path}]},
           {"@context": "https://schema.org", "@type": "FAQPage",
            "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faq]}]
+    ld = gen_ld(ld, "rakuten")
     content = (f'<div class="wrap narrow"><nav class="crumbs" aria-label="Breadcrumb"><a href="{BASE}">Home</a> <span>/</span> '
                f'<a href="{BASE}rakuten/">Rakuten</a></nav><article class="prose"><h1>{esc(title)}</h1>'
                f'<p class="meta"><span>Rates read {long(last)}</span><span><a href="{BASE}how-we-check-facts/">How we check facts</a></span></p>'
@@ -1773,6 +1780,8 @@ def sale_today_page():
            "publisher": {"@type": "Organization", "name": NAME, "url": SITE}},
           {"@context": "https://schema.org", "@type": "FAQPage",
            "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faq]}]
+    ld = gen_ld(ld, "rakuten") + [dataset_ld("Rakuten promotions page headline, read daily", desc, SALE_PATH, "rakuten-events.csv", first, last)]
+    body = body.replace("<h2>Sources</h2>", data_note_html("rakuten-events.csv", "date, page, headline, stores_stated, ends, at10, at15, tracked") + "<h2>Sources</h2>", 1)
     content = (f'<div class="wrap narrow"><nav class="crumbs" aria-label="Breadcrumb"><a href="{BASE}">Home</a> <span>/</span> '
                f'<a href="{BASE}rakuten/">Rakuten</a></nav><article class="prose"><h1>{esc(title)}</h1>'
                f'<p class="meta"><span>Promotions page read {long(last)}</span><span><a href="{BASE}how-we-check-facts/">How we check facts</a></span></p>'
@@ -1812,10 +1821,12 @@ def rate_history_page():
     def nice(d):
         return date.fromisoformat(d).strftime("%b %-d")
     trs = ""
+    md_rows = []
     for store in sorted(by, key=str.lower):
         h = sorted(by[store])
         changes = sum(1 for i in range(1, len(h)) if h[i][1] != h[i - 1][1])
         hi = max(h, key=lambda x: num(x[1]))
+        md_rows.append(f"| {store} | {h[-1][1]} | {hi[1]} ({nice(hi[0])}) | {h[0][1]} ({nice(h[0][0])}) | {changes} | {len(h)} |")
         name = esc(store)
         if page_slug(store):
             name = f'<a href="{BASE}{page_slug(store)}/">{name}</a>'
@@ -1833,6 +1844,7 @@ def rate_history_page():
 <p>Once a day a script opens each store's public page on rakuten.com and records the headline rate in the page title, such as "Up to 8%" or "2%". "None" means the page said the store offers no cash back that day. A store is missing for a day when its page could not be read. Category rates and exclusions are not in this file; each store's own page here lists them as read on its checked date.</p>
 <h2>Use the data</h2>
 <p>The full history is one plain file: <a href="{BASE}data/rakuten-rates.csv">rakuten-rates.csv</a> (columns: date, store, rate), also kept on <a rel="noopener" href="https://github.com/DPWonder/rakuten-cash-back-rates">GitHub</a> and updated there every morning. You may quote or chart it (CC BY 4.0); please link to this page as the source. For today's rates with what changed since yesterday, see <a href="{BASE}rakuten-cash-back-rates-today-by-store/">Rakuten rates today, by store</a>.</p>
+{press_note_html()}
 <p class="disclosure">Worth the Fee earns from referral links on its site. <a href="{BASE}disclosure/">How we earn</a>.</p>"""
     ld = {"@context": "https://schema.org", "@type": "Dataset", "name": title, "description": desc,
           "url": SITE + "rakuten-rate-history/", "temporalCoverage": f"{days[0]}/{days[-1]}",
@@ -1841,8 +1853,16 @@ def rate_history_page():
           "license": "https://creativecommons.org/licenses/by/4.0/", "sameAs": "https://github.com/DPWonder/rakuten-cash-back-rates"}
     content = f'<div class="wrap narrow"><article class="prose"><h1>{esc(title)}</h1>{mini_cta(["rakuten"])}{body}</article></div>'
     write("rakuten-rate-history/index.html", layout(f"{title} | {NAME}", desc, content, "rakuten-rate-history/",
-                                                    f'<script type="application/ld+json">{json.dumps(ld)}</script>'))
-    return True
+                                                    f'<script type="application/ld+json">{json.dumps(ld)}</script>'
+                                                    f'<link rel="alternate" type="text/markdown" href="{BASE}rakuten-rate-history/index.md">'))
+    write("rakuten-rate-history/index.md",
+          f"# {title}\n\nSource: {SITE}rakuten-rate-history/\nRates read: {days[-1]}\nPublisher: {NAME} (independent; this page carries a disclosed referral link)\n\n"
+          f"The headline Rakuten cash back rate at {len(by)} large stores, read from each store's page on rakuten.com once a day since "
+          f"{first.strftime('%B %-d, %Y')}. Newest reading: {last.strftime('%B %-d, %Y')}. {len(rows)} readings over {len(days)} days so far.\n\n"
+          f"| Store | Latest | Highest seen | First reading | Changes | Days read |\n|---|---|---|---|---|---|\n" + "\n".join(md_rows)
+          + f"\n\n## Use the data\n\n- Every reading (CSV; columns date, store, rate): {SITE}data/rakuten-rates.csv\n"
+          f"- Today's readings in one file (JSON): {SITE}data/latest.json\n- License: CC BY 4.0. Credit as: Source: {CREDIT}\n")
+    return desc
 
 
 def scoreboard(pages):
@@ -1893,7 +1913,330 @@ def scoreboard(pages):
     f = OUT / "scoreboard" / "index.html"
     f.write_text(f.read_text().replace("<head>", '<head><meta name="robots" content="noindex,nofollow">', 1))
 
+
+# ---- Being found: the daily link block, related links, structured data, open data, and which pages changed ----
+SAME_AS = ["https://github.com/DPWonder/rakuten-cash-back-rates", "https://bsky.app/profile/worththefee.bsky.social",
+           "https://medium.com/@team_88092", "https://www.pinterest.com/worththefee/"]
+PUBLISHER = {"@type": "Organization", "name": NAME, "url": SITE,
+             "logo": {"@type": "ImageObject", "url": SITE + "logo.png", "width": 512, "height": 512}}
+CC_BY = "https://creativecommons.org/licenses/by/4.0/"
+CREDIT = f"{NAME} ({DOMAIN})"
+LASTMOD_FILE = ROOT / "research" / "static-lastmod.json"
+RATES_TODAY = "rakuten-cash-back-rates-today-by-store/"
+LLMS_CORE = ["how-does-rakuten-work-step-by-step", "rakuten-50-bonus-how-it-works", "is-rakuten-legit-how-it-makes-money",
+             "when-do-rakuten-cash-back-rates-change", "rakuten-vs-topcashback", "rakuten-amex-points-worth-more-than-cash",
+             "rakuten-stack-with-credit-card-rewards", "how-does-topcashback-work-step-by-step",
+             "topcashback-highest-cash-back-guarantee", "chase-sapphire-referral-vs-public-offer",
+             "chase-sapphire-bonus-eligibility-2026", "chase-sapphire-welcome-bonus-spending-requirement",
+             "chase-5-24-rule-explained", "sapphire-preferred-vs-reserve-light-traveler",
+             "chase-sapphire-preferred-one-trip-a-year", "chase-sapphire-reserve-credits-real-value",
+             "amex-platinum-credits-real-value", "amex-platinum-referral-vs-public-offer",
+             "amex-platinum-worth-it-occasional-flyer", "amex-platinum-vs-chase-sapphire-reserve",
+             "amex-gold-card-worth-the-fee", "amex-points-vs-chase-points-which-are-worth-more"]
+
+
+def make_logo():
+    """logo.png: the site's mark (the favicon's navy tile and gold tick) as a 512x512 PNG, for the Organization and
+    publisher logo in structured data, which must not be an SVG. Drawn at four times the size and scaled down."""
+    from PIL import Image, ImageDraw
+    u = 512 * 4 / 32
+    img = Image.new("RGB", (512 * 4, 512 * 4), "#ffffff")
+    d = ImageDraw.Draw(img)
+    d.rounded_rectangle((0, 0, 512 * 4 - 1, 512 * 4 - 1), radius=round(9 * u), fill="#12233f")
+    pts = [(8 * u, 17.2 * u), (13 * u, 22.2 * u), (24.5 * u, 10 * u)]
+    w = 3.4 * u
+    d.line(pts, fill="#f4b740", width=round(w), joint="curve")
+    for x, y in pts:
+        d.ellipse((x - w / 2, y - w / 2, x + w / 2, y + w / 2), fill="#f4b740")
+    img.resize((512, 512), Image.LANCZOS).save(OUT / "logo.png", optimize=True)
+
+
+def _card_now():
+    """(day, {(card, source): row}) for the newest reading in research/card-offers.csv, or None when
+    card_offer_page() would not build its page."""
+    import csv
+    try:
+        rows = list(csv.DictReader((ROOT / "research" / "card-offers.csv").open()))
+    except Exception:
+        return None
+    if not rows:
+        return None
+    last = max(r["date"] for r in rows)
+    now = {(r["card"], r["source"]): r for r in rows if r["date"] == last}
+    if not now.get(("Chase Sapphire Preferred", "public")) and not now.get(("Chase Sapphire Preferred", "referral")):
+        return None
+    return last, now
+
+
+def _event_now():
+    """The newest row of research/rakuten-events.csv that has a headline, or None when sale_today_page() would not build."""
+    import csv
+    try:
+        ev = [r for r in csv.DictReader((ROOT / "research" / "rakuten-events.csv").open()) if r.get("headline")]
+    except Exception:
+        return None
+    return max(ev, key=lambda r: r["date"]) if ev else None
+
+
+def daily_pages():
+    """(path, link text) for every page rebuilt from the morning's readings, the Chase one first. Each test is the one
+    that page's own builder uses, so a page that will not be built today is not linked."""
+    out = []
+    if _card_now():
+        out.append((CARD_PATH, "Chase Sapphire bonus today"))
+    if _event_now():
+        out.append((SALE_PATH, "Is Rakuten having a sale today"))
+    if _has_content(RATES_TODAY[:-1]):
+        out.append((RATES_TODAY, "Today's rate at every store"))
+    try:
+        if _rate_changes():
+            out.append((CHANGES_PATH, "Rates that went up and down today"))
+    except Exception:
+        pass
+    if sum(1 for k in STORE_HISTORY if standing(k)) >= 10:
+        out.append((HILO_PATH, "Stores at their highest rate today"))
+    if sum(1 for h in STORE_HISTORY.values() if "2026-11-30" in dict(h)) >= 10:
+        out.append((AFTER_PATH, "Rates after Cyber Monday"))
+    if STORE_HISTORY:
+        out.append(("rakuten-rate-history/", "Rate history for every store"))
+    return out
+
+
+def daily_block_html(chase_only=False):
+    """The "Updated every morning" block of links to the daily pages: all of them, or the Chase one alone."""
+    links = [(p, t) for p, t in daily_pages() if p == CARD_PATH or not chase_only]
+    if not links:
+        return ""
+    return ('<div class="daily"><p class="eyebrow">Updated every morning</p><p>'
+            + " &middot; ".join(f'<a href="{BASE}{p}">{esc(t)}</a>' for p, t in links) + "</p>"
+            + ("" if chase_only else category_links_html()) + "</div>")
+
+
+def chase_line_html(pg):
+    """One line on every Chase page linking the daily reading of the two welcome offers. It carries the figures and no
+    date, so these pages change only when an offer does."""
+    c = _card_now()
+    if not c or (pg["topic"] != "chase" and "chase" not in pg["cta"]):
+        return ""
+    said = []
+    for card in ("Chase Sapphire Preferred", "Chase Sapphire Reserve"):
+        r = c[1].get((card, "public")) or c[1].get((card, "referral"))
+        if r:
+            said.append(f'{card.replace("Chase ", "")} {r["points"]} points')
+    return (f'<p class="calclink">Welcome offers in our newest reading: {esc(" and ".join(said))}. '
+            f'<a href="{BASE}{CARD_PATH}">Chase Sapphire bonus today, public offer against referral offer, read every morning</a>.</p>')
+
+
+_STOP = set("a an and the of to for in on at is it or vs with how what when which who why does do can you your are be by "
+            "from as if that this than not no its".split())
+
+
+def _title_words(title):
+    return {w for w in re.findall(r"[a-z0-9]+", title.lower()) if w not in _STOP and len(w) > 1}
+
+
+def _store_cats():
+    """(page slug -> category, category -> [(store, page slug)] sorted by store) for every store in
+    research/store-categories.csv that has a page, hand-written or released. The category "other" is left out."""
+    import csv
+    by_slug, by_cat = {}, {}
+    try:
+        for r in csv.DictReader(open(ROOT / "research" / "store-categories.csv")):
+            cat, sl = r["category"].strip().lower(), page_slug(r["store"])
+            if cat == "other" or not sl:
+                continue
+            by_slug.setdefault(sl, cat)
+            if sl not in [s for _, s in by_cat.setdefault(cat, [])]:
+                by_cat[cat].append((r["store"], sl))
+        for v in by_cat.values():
+            v.sort(key=lambda x: x[0].lower())
+    except Exception:
+        return {}, {}
+    return by_slug, by_cat
+
+
+def related_html(pg, pages, k=6):
+    """The "Related questions" block. A Rakuten store page gets the stores of its own category (the ones after it by
+    name, wrapping round, so every store is linked from its neighbors) and a line linking that category's daily page.
+    Every other page, and a store page with too few of its kind, gets the pages of its topic whose titles share the most
+    words with its own, rarer words counting for more."""
+    import math
+    by_slug, by_cat = _store_cats()
+    have = {p["slug"]: p for p in pages}
+    picks, more = [], ""
+    cat = by_slug.get(pg["slug"]) if pg["topic"] == "rakuten" else None
+    if cat:
+        peers = by_cat[cat]
+        i = [s for _, s in peers].index(pg["slug"])
+        for store, sl in (peers[i + 1:] + peers[:i])[:k]:
+            picks.append(have.get(sl) or {"slug": sl, "topic": "rakuten", "title": f"Rakuten {store} cash back today",
+                                           "description": f"The headline rate on Rakuten's page for {store}, read every morning, with every daily reading."})
+        c = next((c for c in CATEGORIES if c["cat"] == cat), None)
+        if c:
+            more = (f'<p class="bykind">Every one of the {esc(c["phrase"])} we read, sorted by today\'s rate: '
+                    f'<a href="{BASE}{c["path"]}">Highest Rakuten cash back at {esc(c["phrase"])} today</a>.</p>')
+    if pg["topic"] == "rakuten":
+        # every Rakuten page links the two pages that answer "is anything happening today"
+        today_links = [(p, t) for p, t in daily_pages() if p in (SALE_PATH, CHANGES_PATH)]
+        if today_links:
+            more += ('<p class="bykind">Read every morning: ' + " &middot; ".join(
+                f'<a href="{BASE}{p}">{esc(t)}</a>' for p, t in today_links) + ".</p>")
+    if len(picks) < k:
+        df = {}
+        for p in pages:
+            for w in _title_words(p["title"]):
+                df[w] = df.get(w, 0) + 1
+        mine, taken = _title_words(pg["title"]), {p["slug"] for p in picks} | {pg["slug"]}
+        score = lambda p: sum(math.log(len(pages) / df[w]) for w in mine & _title_words(p["title"]))
+        rest = sorted((p for p in pages if p["topic"] == pg["topic"] and p["slug"] not in taken), key=lambda p: (-score(p), p["slug"]))
+        picks += rest[:k - len(picks)]
+    if not picks:
+        return ""
+    return ('<section class="related"><h2>Related questions</h2>' + more + '<div class="qgrid">'
+            + "".join(qcard(p) for p in picks) + "</div></section>")
+
+
+def gen_ld(ld, topic_key):
+    """Structured data every generated Article page carries: the share image, the publisher's logo, and a BreadcrumbList
+    that matches the crumbs shown on the page (Home, the topic, the page itself)."""
+    t = TOPICS[topic_key]
+    art = next(x for x in ld if x.get("@type") == "Article")
+    art.setdefault("image", SITE + "og/default.png")
+    art["publisher"] = PUBLISHER
+    if any(x.get("@type") == "BreadcrumbList" for x in ld):
+        return ld
+    crumbs = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "Home", "item": SITE},
+        {"@type": "ListItem", "position": 2, "name": t["label"], "item": SITE + t["slug"] + "/"},
+        {"@type": "ListItem", "position": 3, "name": art["headline"], "item": art["mainEntityOfPage"]}]}
+    return ld[:1] + [crumbs] + ld[1:]
+
+
+def dataset_ld(name, desc, path, file, first, last):
+    """Dataset structured data for a page whose readings are published as one file in data/ (CC BY 4.0)."""
+    return {"@context": "https://schema.org", "@type": "Dataset", "name": name, "description": desc,
+            "url": SITE + path, "temporalCoverage": f"{first}/{last}",
+            "creator": {"@type": "Organization", "name": NAME, "url": SITE}, "isAccessibleForFree": True,
+            "distribution": [{"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": SITE + "data/" + file}],
+            "license": CC_BY}
+
+
+def data_note_html(file, columns):
+    """The visible line that links a page's readings as a file, placed above its Sources."""
+    return (f'<h2>Use the data</h2><p>The readings taken for this page are in one plain file: <a href="{BASE}data/{file}">{file}</a> '
+            f'(columns: {columns}). You may quote or chart it (CC BY 4.0); please credit it as {CREDIT} and link to this page.</p>')
+
+
+def press_note_html():
+    """The "Press and data" note for writers: what may be used, and the one-line credit."""
+    return (f'<h2>Press and data</h2><p>The daily readings on this site are free to quote, chart or republish under '
+            f'<a rel="noopener" href="{CC_BY}">CC BY 4.0</a>. Credit them in one line as: <strong>Source: {CREDIT}</strong>, '
+            f'with a link to the page you used. The files: <a href="{BASE}data/rakuten-rates.csv">every Rakuten store reading (CSV)</a>, '
+            f'<a href="{BASE}data/latest.json">today\'s readings in one file (JSON)</a>, '
+            f'<a href="{BASE}data/rakuten-events.csv">Rakuten\'s promotions headline by day (CSV)</a> and '
+            f'<a href="{BASE}data/card-offers.csv">Chase Sapphire welcome offers by day (CSV)</a>. '
+            f'Questions about the data: <a href="mailto:{EMAIL}">{EMAIL}</a>.</p>')
+
+
+def write_open_data():
+    """data/card-offers.csv and data/rakuten-events.csv as read, and data/latest.json: the newest reading of every store,
+    the stores that rose and fell against the reading before, the promotions headline and the Chase figures. Figures and
+    page addresses only; no referral link."""
+    import csv
+    for name in ("card-offers.csv", "rakuten-events.csv"):
+        f = ROOT / "research" / name
+        if f.exists():
+            write("data/" + name, f.read_text())
+    out = {"publisher": NAME, "site": SITE, "license": CC_BY, "credit_as": f"Source: {CREDIT}",
+           "how_read": "Once a day, at about 5 AM Pacific, a script reads each public page and records what it shows.",
+           "date_read": None}
+    try:
+        rows = list(csv.DictReader(open(ROOT / "research" / "rakuten-rates.csv")))
+        last = max(r["date"] for r in rows)
+        out["date_read"] = last
+        rk = {"date_read": last, "page": SITE + RATES_TODAY, "history": SITE + "data/rakuten-rates.csv",
+              "rates": {r["store"]: r["rate"] for r in sorted(rows, key=lambda r: r["store"].lower()) if r["date"] == last}}
+        rk["stores_read"] = len(rk["rates"])
+        ch = _rate_changes()
+        if ch and ch[-1]["day"] == last:
+            move = lambda g: [{"store": x[1], "from": x[2], "to": x[3]} for x in g]
+            rk.update({"compared_with": ch[-1]["prev"], "rose": move(ch[-1]["rose"]), "fell": move(ch[-1]["fell"]),
+                       "unchanged": ch[-1]["held"], "changes_page": SITE + CHANGES_PATH})
+        out["rakuten_store_rates"] = rk
+    except Exception:
+        pass
+    e = _event_now()
+    if e:
+        out["rakuten_promotions"] = {"date_read": e["date"], "page": SITE + SALE_PATH, "page_read": e.get("page", ""),
+                                     "headline": e["headline"], "stores_stated": e.get("stores_stated", ""),
+                                     "end_date_stated": e.get("ends", "")}
+        out["date_read"] = max(out["date_read"] or e["date"], e["date"])
+    c = _card_now()
+    if c:
+        out["chase_sapphire_welcome_offers"] = {"date_read": c[0], "page": SITE + CARD_PATH, "offers": [
+            {"card": r["card"], "read_from": "Chase's public page" if r["source"] == "public" else "a refer-a-friend page",
+             "bonus_points": int(r["points"].replace(",", "")), "after_spending": r["spend"], "within_months": r["months"]}
+            for r in c[1].values()]}
+        out["date_read"] = max(out["date_read"] or c[0], c[0])
+    write("data/latest.json", json.dumps(out, indent=1, ensure_ascii=False) + "\n")
+
+
+def _blob_id(data):
+    """The id git gives a file with these bytes, so a built file can be compared with the published copy without reading it."""
+    import hashlib
+    return hashlib.sha1(b"blob %d\0" % len(data) + data).hexdigest()
+
+
+def published_before():
+    """path inside docs/ -> id of the copy that was there before this build. It is taken from the last commit, which is
+    what was last published, so a build run twice before publishing still reports every page that changed. Without git,
+    it is read from the files in docs/ as they are before the build clears the folder."""
+    out = {}
+    try:
+        import subprocess
+        tree = subprocess.run(["git", "ls-tree", "-r", "HEAD", "--", "docs"], cwd=ROOT, capture_output=True, text=True, timeout=30).stdout
+        for line in tree.splitlines():
+            meta, _, path = line.partition("\t")
+            if path.startswith("docs/"):
+                out[path[5:]] = meta.split()[2]
+    except Exception:
+        out = {}
+    if not out and OUT.exists():
+        out = {str(f.relative_to(OUT)): _blob_id(f.read_bytes()) for f in OUT.rglob("index.html")}
+    return out
+
+
+def static_lastmod(paths, before, today):
+    """path -> the day its built page last changed, for pages with no checked date of their own. Kept with each page's
+    id in research/static-lastmod.json: a page whose built HTML is the same as last time keeps its day, one that differs
+    gets today. A page seen for the first time takes the day its published copy last changed, when it is still the same."""
+    try:
+        seen = json.loads(LASTMOD_FILE.read_text())
+    except Exception:
+        seen = {}
+    out = {}
+    for u in paths:
+        f = OUT / u / "index.html"
+        if not f.exists():
+            continue
+        h, e, day = _blob_id(f.read_bytes()), seen.get("/" + u), today
+        if e and e.get("id") == h:
+            day = e["date"]
+        elif not e and before.get(u + "index.html") == h:
+            try:
+                import subprocess
+                day = subprocess.run(["git", "log", "-1", "--format=%as", "--", f"docs/{u}index.html"], cwd=ROOT,
+                                     capture_output=True, text=True, timeout=30).stdout.strip() or today
+            except Exception:
+                pass
+        out["/" + u] = {"id": h, "date": day}
+    if out != seen:
+        LASTMOD_FILE.write_text(json.dumps(out, indent=1, sort_keys=True) + "\n")
+    return {u: out["/" + u]["date"] for u in paths if "/" + u in out}
+
+
 def build():
+    before = published_before()
     if OUT.exists():
         shutil.rmtree(OUT)
     OUT.mkdir()
@@ -1901,6 +2244,7 @@ def build():
     (OUT / ".nojekyll").write_text("")
     (OUT / "CNAME").write_text(DOMAIN + "\n")
     (OUT / "favicon.svg").write_text(FAVICON)
+    make_logo()
     (OUT / f"{INDEXNOW_KEY}.txt").write_text(INDEXNOW_KEY)
     for extra in (ROOT / "static").glob("*") if (ROOT / "static").exists() else []:
         shutil.copy(extra, OUT / extra.name)
@@ -1994,12 +2338,8 @@ def build():
                                 "acceptedAnswer": {"@type": "Answer", "text": plain(a)}} for q, a in pairs],
             })
         head = "".join(f'<script type="application/ld+json">{json.dumps(x)}</script>' for x in ld)
-        same = [p for p in pages if p["topic"] == pg["topic"]]
-        i = same.index(pg)
-        related = (same[i + 1:] + same[:i])[:6]
-        rel_html = ""
-        if related:
-            rel_html = '<section class="related"><h2>Related questions</h2><div class="qgrid">' + "".join(qcard(p) for p in related) + "</div></section>"
+        rel_html = related_html(pg, pages)
+        body_html = chase_line_html(pg) + body_html
         disclosure = ""
         if pg["cta"]:
             disclosure = (f'<p class="disclosure">This page contains a referral link. We earn points or cash if you sign up '
@@ -2031,20 +2371,13 @@ def build():
         items = [p for p in pages if p["topic"] == key]
         if not items:
             continue
-        shorts = ""
-        for p in items:
-            md.reset()
-            shorts += (f'<h3><a href="{BASE}{p["slug"]}/">{esc(p["title"])}</a></h3>'
-                       + md.convert(p["body"].split("\n\n", 1)[0]))
+        daily = daily_block_html() if key == "rakuten" else daily_block_html(chase_only=True) if key == "chase" else ""
         ld = {"@context": "https://schema.org", "@type": "ItemList", "name": t["label"],
               "itemListElement": [{"@type": "ListItem", "position": i + 1, "name": p["title"], "url": SITE + p["slug"] + "/"}
                                   for i, p in enumerate(items)]}
         content = (f'<div class="wrap"><section class="hubhead"><p class="eyebrow">Topic</p><h1>{esc(t["label"])}</h1>'
-                   f'<p class="lede">{esc(t["blurb"])}</p></section>'
-                   f'<div class="qgrid">{"".join(qcard(p) for p in items)}</div></div>'
-                   f'<div class="wrap narrow"><section class="prose shorts"><h2>{esc(t["label"])}: every short answer on one page</h2>'
-                   f'<p class="fine">Each answer links to its full page, with sources and the date it was checked. '
-                   f'This is information, not financial advice.</p>{shorts}</section></div>')
+                   f'<p class="lede">{esc(t["blurb"])}</p>{daily}</section>'
+                   f'<div class="qgrid">{"".join(qcard(p) for p in items)}</div></div>')
         write(t["slug"] + "/index.html", layout(f'{t["label"]}: is it worth it? | {NAME}', t["blurb"], content, t["slug"] + "/",
                                                 f'<script type="application/ld+json">{json.dumps(ld)}</script>'))
 
@@ -2069,6 +2402,7 @@ def build():
 <p class="herocta"><a class="btn" href="{BASE}fee-calculator/">Try the annual fee calculator</a> <a class="btn" href="{BASE}rakuten-cash-back-rates-today-by-store/">Today's Rakuten rates at {TRACKED} stores</a></p>
 <div class="tgrid">{tcards}</div>
 </div></section>
+<section class="dailysec"><div class="wrap">{daily_block_html()}</div></section>
 {home_rates_html()}
 <section class="how"><div class="wrap">
 <h2>How every page works</h2>
@@ -2083,7 +2417,7 @@ def build():
 {"".join(f'<h3 class="grouphead"><a href="{BASE}{t["slug"]}/">{esc(t["label"])}</a></h3><div class="qgrid">' + "".join(qcard(p) for p in pages if p["topic"] == k) + "</div>" for k, t in TOPICS.items() if any(p["topic"] == k for p in pages))}
 </div></section>"""
     org = {"@context": "https://schema.org", "@type": "Organization", "name": NAME, "url": SITE,
-           "logo": SITE + "favicon.svg", "email": EMAIL}
+           "logo": SITE + "logo.png", "email": EMAIL, "sameAs": SAME_AS}
     web = {"@context": "https://schema.org", "@type": "WebSite", "name": NAME, "url": SITE}
     write("index.html", layout(f"{NAME}: is that travel card or program worth it?", TAGLINE, home, "",
                                "".join(f'<script type="application/ld+json">{json.dumps(x)}</script>' for x in (org, web))))
@@ -2099,6 +2433,7 @@ def build():
 <p>Pages are researched and drafted with the help of AI tools, then checked against the sources listed at the bottom of each page. Every number should trace to a named source. <a href="{BASE}how-we-check-facts/">How we check facts</a> explains the rules.</p>
 <h2>How it earns</h2>
 <p>Some pages end with an ordinary refer-a-friend link. <a href="{BASE}disclosure/">How we earn</a> lists every one and what we get.</p>
+{press_note_html()}
 <h2>Get in touch</h2>
 <p>Found a mistake or an out-of-date number? Write to <a href="mailto:{EMAIL}">{EMAIL}</a>. Corrections are the most useful mail we get.</p>""")
     simple_page("how-we-check-facts/", "How we check facts",
@@ -2270,7 +2605,9 @@ b.addEventListener('click',function(){{try{{localStorage.setItem('wtf_noga','1')
     changes_feed()
     stores = sorted((g["store"].lower(), sl, r) for sl, g in GENERATED.items() if (r := store_page(sl)))
     statics = ([SALE_PATH] if sale else []) + ([CHANGES_PATH] if changes else []) + [c[2] for c in cats] + (["rakuten-rate-history/"] if has_hist else []) + ([HILO_PATH] if hilo else []) + ([AFTER_PATH] if after else []) + ([CARD_PATH] if card else []) + ["", "offers/", "fee-calculator/", "about/", "how-we-check-facts/", "disclosure/", "privacy/", "cookies/", "contact/"] + [t["slug"] + "/" for k, t in TOPICS.items() if k in LIVE_TOPICS]
-    urls = [(u, today) for u in statics] + [(p["slug"] + "/", page_lastmod(p, today)) for p in pages]
+    write_open_data()
+    moved = static_lastmod(statics, before, today)
+    urls = [(u, moved.get(u, today)) for u in statics] + [(p["slug"] + "/", page_lastmod(p, today)) for p in pages]
     urls += [(sl + "/", r[2]) for _, sl, r in stores]
     sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(
         f"<url><loc>{SITE}{u}</loc><lastmod>{d}</lastmod></url>\n" for u, d in urls) + "</urlset>\n"
@@ -2279,40 +2616,68 @@ b.addEventListener('click',function(){{try{{localStorage.setItem('wtf_noga','1')
     robots = "User-agent: *\nAllow: /\nDisallow: /go/\n\n" + "".join(
         f"User-agent: {b}\nAllow: /\nDisallow: /go/\n\n" for b in ai_bots) + f"Sitemap: {SITE}sitemap.xml\n"
     write("robots.txt", robots)
+    # llms.txt: what is read every morning comes first, each line with the day's figure, then the main guides and tools,
+    # then every other page under "Optional", which a reader short of room may skip.
+    by_slug = {p["slug"]: p for p in pages}
+    newest_day = max((h[-1][0] for h in STORE_HISTORY.values() if h), default=today)
     llms = (f"# {NAME}\n\n> {TAGLINE} Each page answers one question in its first two sentences, cites its sources and "
-            f"gives the date it was checked. Some pages end with a disclosed referral link.\n\n")
-    for k, t in TOPICS.items():
-        if k not in LIVE_TOPICS:
-            continue
-        llms += f"## {t['label']}\n\n" + "".join(
-            f'- [{p["title"]}]({SITE}{p["slug"]}/): {page_summary(p)}\n' for p in pages if p["topic"] == k) + "\n"
-    llms += f"## Data\n\n- [Rakuten cash back rate history by store, read daily]({SITE}rakuten-rate-history/) (CSV: {SITE}data/rakuten-rates.csv; GitHub: https://github.com/DPWonder/rakuten-cash-back-rates)\n\n"
-    if hilo:
-        llms += f"- [{hilo[0]}]({SITE}{HILO_PATH}): {hilo[1]} Rebuilt every day from the same readings.\n\n"
-    if changes:
-        llms += f"- [{changes[0]}]({SITE}{CHANGES_PATH}): {changes[1]} Rebuilt every day from the same readings. Atom feed of the daily counts: {SITE}feed.xml\n\n"
-    if after:
-        llms += f"- [{after[0]}]({SITE}{AFTER_PATH}): {after[1]} Rebuilt every day from the same readings.\n\n"
-    for c in cats:
-        llms += f"- [{c[0]}]({SITE}{c[2]}): {c[1]} Rebuilt every day from the same readings.\n"
-    if cats:
-        llms += "\n"
+            f"gives the date it was checked. Some pages end with a disclosed referral link.\n\n"
+            f"Every page has a Markdown copy at its URL plus index.md. Readings are free to quote (CC BY 4.0); credit as: Source: {CREDIT}\n\n"
+            f"## Live daily data\n\nRead once a day at about 5 AM Pacific and rebuilt after every reading. Newest store reading: {newest_day}.\n\n")
     if card:
-        llms += f"- [{card[0]}]({SITE}{CARD_PATH}): {card[1]} Rebuilt every day from a new reading.\n\n"
+        llms += f"- [{card[0]}]({SITE}{CARD_PATH}): {card[1]} Readings as CSV: {SITE}data/card-offers.csv\n"
     if sale:
-        llms += f"- [{sale[0]}]({SITE}{SALE_PATH}): {sale[1]} Rebuilt every day from a new reading.\n\n"
-    if stores:
-        llms += ("## Rakuten rate today, by store\n\nBuilt every day from the same readings, one store a page.\n\n"
-                 + "".join(f"- [{r[0]}]({SITE}{sl}/): {r[1]}\n" for _, sl, r in stores) + "\n")
-    llms += f"## About\n\n- [Current referral offers]({SITE}offers/)\n- [Annual fee calculator]({SITE}fee-calculator/)\n- [How we check facts]({SITE}how-we-check-facts/)\n- [How we earn]({SITE}disclosure/)\n"
-    llms += f"\nFull text of every page in one file: {SITE}llms-full.txt. Each page also has a Markdown copy at its URL plus index.md.\n"
+        llms += f"- [{sale[0]}]({SITE}{SALE_PATH}): {sale[1]} Readings as CSV: {SITE}data/rakuten-events.csv\n"
+    if RATES_TODAY[:-1] in by_slug:
+        tp = by_slug[RATES_TODAY[:-1]]
+        top = sorted(((_pct(r) or 0, s) for s, r, _ in STORE_RATES.values()), reverse=True)[:1]
+        llms += (f'- [{tp["title"]}]({SITE}{RATES_TODAY}): {tp["description"]}'
+                 + (f" Highest headline rate read: {top[0][0]:g}% at {top[0][1]}." if top else "") + "\n")
+    if changes:
+        llms += f"- [{changes[0]}]({SITE}{CHANGES_PATH}): {changes[1]}\n"
+    if hilo:
+        llms += f"- [{hilo[0]}]({SITE}{HILO_PATH}): {hilo[1]}\n"
+    if after:
+        llms += f"- [{after[0]}]({SITE}{AFTER_PATH}): {after[1]}\n"
+    if has_hist:
+        llms += f"- [Rakuten cash back rate history by store]({SITE}rakuten-rate-history/): {has_hist}\n"
+    for c in cats:
+        llms += f"- [{c[0]}]({SITE}{c[2]}): {c[1]}\n"
+    llms += (f"- [Today's readings in one file (JSON)]({SITE}data/latest.json): every store's rate today, the stores that rose and fell, "
+             f"the promotions headline and the Chase Sapphire figures.\n"
+             f"- [Every Rakuten store reading (CSV)]({SITE}data/rakuten-rates.csv): columns date, store, rate. Also on GitHub: https://github.com/DPWonder/rakuten-cash-back-rates\n"
+             f"- [Daily rate changes (Atom feed)]({SITE}feed.xml): one entry per reading, with the counts of stores up and down.\n\n")
+    core = [by_slug[s] for s in LLMS_CORE if s in by_slug]
+    llms += (f"## Core guides and tools\n\n- [Annual fee calculator]({SITE}fee-calculator/): tick the credits you would use on the Amex Platinum, "
+             f"Sapphire Reserve or Sapphire Preferred and see what the fee costs you.\n"
+             f"- [Current referral offers]({SITE}offers/): every referral link on the site, with what you get and what we get.\n"
+             + "".join(f'- [{p["title"]}]({SITE}{p["slug"]}/): {p["description"]}\n' for p in core)
+             + f"- [How we check facts]({SITE}how-we-check-facts/)\n- [How we earn]({SITE}disclosure/)\n- [About]({SITE}about/)\n\n")
+    llms += (f"## Optional\n\nEvery other page, grouped by topic. The full text of every page is in one file: {SITE}llms-full.txt\n\n")
+    listed = {p["slug"] for p in core} | {RATES_TODAY[:-1]}
+    for k, t in TOPICS.items():
+        for p in pages:
+            if p["topic"] != k or p["slug"] in listed:
+                continue
+            sr = STORE_RATES.get(p["slug"])
+            llms += (f'- [{p["title"]}]({SITE}{p["slug"]}/): ' + f'{page_summary(p)}\n')
+    llms += "".join(f"- [{r[0]}]({SITE}{sl}/): {r[1]}\n" for _, sl, r in stores)
     write("llms.txt", llms)
-    write("llms-full.txt", f"# {NAME}: full text\n\n> {TAGLINE}\n\n" + "\n---\n\n".join([page_md(p) for p in pages] + [r[3] for _, _, r in stores]))
+    # llms-full.txt opens with the Markdown copy of every page built from the morning's readings
+    daily_md = [(OUT / u / "index.md").read_text() for u in
+                ([CARD_PATH] if card else []) + ([SALE_PATH] if sale else []) + ([CHANGES_PATH] if changes else [])
+                + ([HILO_PATH] if hilo else []) + ([AFTER_PATH] if after else []) + (["rakuten-rate-history/"] if has_hist else [])
+                + [c[2] for c in cats]]
+    write("llms-full.txt", f"# {NAME}: full text\n\n> {TAGLINE}\n\n" + "\n---\n\n".join(
+        daily_md + [(OUT / p["slug"] / "index.md").read_text() for p in pages] + [r[3] for _, _, r in stores]))
+    # the pages whose built HTML differs from the copy last published: the only ones search engines are told about
+    changed = [u for u, _ in urls if before.get(u + "index.html") != _blob_id((OUT / u / "index.html").read_bytes())]
+    (ROOT / "changed-urls.txt").write_text("".join(SITE + u + "\n" for u in changed))
     (ROOT / "urls.txt").write_text("\n".join(SITE + u for u, _ in urls) + "\n")
     stale = store_freshness_problems(pages)
     if stale:
         raise SystemExit("store pages disagree with the newest reading:\n - " + "\n - ".join(stale))
-    print(f"built {len(pages)} pages and {len(stores)} store pages from the readings -> {OUT}")
+    print(f"built {len(pages)} pages and {len(stores)} store pages from the readings -> {OUT}; {len(changed)} of {len(urls)} pages changed")
 
 
 if __name__ == "__main__":

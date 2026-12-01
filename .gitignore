@@ -1,6 +1,7 @@
 .venv/
 __pycache__/
 .DS_Store
+changed-urls.txt
 links.paused.json
 .claude/
 outside-review/
