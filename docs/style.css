@@ -227,3 +227,12 @@ a.pubcompare { font-size: 13px; font-weight: 400; color: var(--muted); margin-le
   .tbadge { display: block; width: max-content; margin: 3px 0 0; }
   a.pubcompare { display: inline-block; margin: 8px 0 0; white-space: normal; }
 }
+
+/* rate history chart on store pages (extras_data.py chart_html): an inline SVG that takes its colors from the variables
+   above, so it follows dark mode; the line is the link color, the labels and rules are the muted and line colors */
+.ratechart { margin: 0 0 18px; color: var(--muted); }
+.ratechart svg { display: block; width: 100%; max-width: 560px; height: auto; }
+.ratechart .ln { stroke: var(--link); stroke-width: 2; stroke-linejoin: round; }
+.ratechart .ax { stroke: var(--line); stroke-width: 1; stroke-dasharray: 3 3; }
+.ratechart .lb { stroke: none; fill: currentColor; font-size: 11px; }
+.ratechart figcaption { font-size: 14px; margin-top: 6px; }

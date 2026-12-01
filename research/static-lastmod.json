@@ -7,6 +7,10 @@
   "date": "2026-12-01",
   "id": "ddaaff750ce7407d82ebca4e21afe0a689993358"
  },
+ "/ai-facts/": {
+  "date": "2026-12-01",
+  "id": "effc1a5c3aca6b08b98fbb41de1a3a05e9937fb7"
+ },
  "/amex-cards/": {
   "date": "2026-12-01",
   "id": "bfe31f33d30010b6c0e85e8820b39a714725df17"
@@ -34,6 +38,10 @@
  "/cookies/": {
   "date": "2026-12-01",
   "id": "4869b530a1ccde6aec37d0aba1b92f501d48e594"
+ },
+ "/data/": {
+  "date": "2026-12-01",
+  "id": "32fac9417342dc9396162155ebdb86f113f4cc98"
  },
  "/disclosure/": {
   "date": "2026-12-01",

@@ -1,0 +1,17 @@
+# Data files
+
+Source: https://itsworththefee.com/data/
+Publisher: Worth the Fee
+License: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Credit as: Source: Worth the Fee (itsworththefee.com)
+
+Updated: each morning, after the reading at about 5 AM Pacific.
+
+| File | What it holds | Columns or fields | Newest reading |
+|---|---|---|---|
+| https://itsworththefee.com/data/befrugal-rates.csv | Every daily reading of BeFrugal's headline rate at the stores it lists. | date, store, rate | 2026-12-01 |
+| https://itsworththefee.com/data/card-offers.csv | Chase Sapphire welcome offers, by day. | date, card, source, points, spend, months | 2026-12-01 |
+| https://itsworththefee.com/data/highs.json | Stores whose Rakuten rate today equals the highest recorded for them (at least 5 readings, and the rate has varied). | store, rate, days_read, first_seen, at_this_rate_since, page | 2026-12-01 |
+| https://itsworththefee.com/data/latest.json | The newest reading of everything in one file. | rakuten_store_rates, rakuten_promotions, chase_sapphire_welcome_offers, befrugal_store_rates | 2026-12-01 |
+| https://itsworththefee.com/data/movers.json | Stores whose Rakuten rate today differs from the reading before it. | store, from, to, direction, previous_reading, page | 2026-12-01 |
+| https://itsworththefee.com/data/rakuten-events.csv | The headline on Rakuten's promotions page, by day. | date, page, headline, stores_stated, ends, at10, at15, tracked | 2026-12-01 |
+| https://itsworththefee.com/data/rakuten-rates.csv | Every daily reading of Rakuten's headline rate at every store. | date, store, rate | 2026-12-01 |

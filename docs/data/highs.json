@@ -1,0 +1,47 @@
+{
+ "publisher": "Worth the Fee",
+ "site": "https://itsworththefee.com/",
+ "generated": "2026-12-01",
+ "source": "The headline cash back rate on each store's public page on rakuten.com, as recorded in https://itsworththefee.com/data/rakuten-rates.csv",
+ "license": "CC BY 4.0",
+ "license_url": "https://creativecommons.org/licenses/by/4.0/",
+ "credit_as": "Source: Worth the Fee (itsworththefee.com)",
+ "how_read": "Once a day, at about 5 AM Pacific, a script reads each public page and records what it shows.",
+ "date_read": "2026-12-01",
+ "what": "Stores whose Rakuten headline rate on 2026-12-01 equals the highest recorded for them, among stores read on at least 5 days whose rate has varied. \"None\" (no cash back) counts as 0%; stores that have shown a dollar amount are left out.",
+ "stores": 4,
+ "highs": [
+  {
+   "store": "Under Armour",
+   "rate": "15%",
+   "days_read": 8,
+   "first_seen": "2026-11-26",
+   "at_this_rate_since": "2026-11-29",
+   "page": "https://itsworththefee.com/rakuten-under-armour-cash-back-how-it-works/"
+  },
+  {
+   "store": "Nike",
+   "rate": "10%",
+   "days_read": 8,
+   "first_seen": "2026-11-27",
+   "at_this_rate_since": "2026-11-29",
+   "page": "https://itsworththefee.com/rakuten-nike-cash-back-how-it-works/"
+  },
+  {
+   "store": "Priceline",
+   "rate": "Up to 10%",
+   "days_read": 8,
+   "first_seen": "2026-11-27",
+   "at_this_rate_since": "2026-11-30",
+   "page": "https://itsworththefee.com/rakuten-priceline-cash-back-how-it-works/"
+  },
+  {
+   "store": "Booking.com",
+   "rate": "Up to 8%",
+   "days_read": 8,
+   "first_seen": "2026-11-27",
+   "at_this_rate_since": "2026-11-27",
+   "page": "https://itsworththefee.com/rakuten-expedia-booking-com-cash-back/"
+  }
+ ]
+}

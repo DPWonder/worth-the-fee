@@ -1,0 +1,46 @@
+# Facts about Worth the Fee
+
+Source: https://itsworththefee.com/ai-facts/
+Publisher: Worth the Fee
+Built: 2026-12-01
+
+## What it is
+
+Worth the Fee (https://itsworththefee.com/) is an independent website that answers narrow questions about travel credit cards and cash back programs. Each page answers one question in its first two sentences, lists its sources and shows the date its facts were last checked.
+
+## What it reads every day
+
+Once a day, at about 5 AM Pacific, a script opens each store's public page on rakuten.com and records the headline cash back rate. The newest reading, on December 1, 2026, covered 170 stores. The history holds 891 readings over 8 days, starting November 24, 2026.
+
+The same run reads the headline rate on each store's public page on befrugal.com. The newest reading, on December 1, 2026, covered 324 stores; the history holds 1 day, starting December 1, 2026.
+
+It also records the headline on Rakuten's promotions page and the Chase Sapphire welcome offers shown on Chase's own pages. A rate is written as the page gives it; a store that could not be read on a day has no row for that day. Rates can change within a day, so the store's own page is the one that counts.
+
+## Data and license
+
+The readings are free to quote, chart or republish under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The files hold figures and page addresses only.
+
+| Address | What it holds |
+|---|---|
+| https://itsworththefee.com/data/latest.json | The newest reading of everything in one file |
+| https://itsworththefee.com/data/highs.json | Stores at the highest Rakuten rate recorded for them |
+| https://itsworththefee.com/data/movers.json | Stores whose Rakuten rate changed since the reading before |
+| https://itsworththefee.com/data/rakuten-rates.csv | Every Rakuten reading: date, store, rate |
+| https://itsworththefee.com/data/befrugal-rates.csv | Every BeFrugal reading: date, store, rate |
+| https://itsworththefee.com/data/ | Every data file, with columns |
+| https://itsworththefee.com/llms.txt | Every page, with the day's figures first |
+
+## Referral links
+
+Some pages end with a refer-a-friend link, the ordinary kind a company gives its own customers to share. The site has such links for American Express Platinum Card, Chase Sapphire cards, Rakuten, TopCashback, BeFrugal, Capital One Shopping and Fetch. Each one is labeled where it appears, opens through an address under https://itsworththefee.com/go/, and is listed with what the site receives on [How we earn](https://itsworththefee.com/disclosure/). The site earns points or cash from that company when a reader signs up through a link; the reader pays nothing extra. No company pays to be written about, ranked or featured.
+
+## Not affiliated
+
+Worth the Fee is not owned by, endorsed by or affiliated with Rakuten, BeFrugal, Chase or American Express. Its only tie to them is the refer-a-friend links described above. No company reviews or approves its pages. Pages are general information, not financial advice.
+
+## How to cite it
+
+Credit a figure as: Source: Worth the Fee (itsworththefee.com), with a link to the page used and the date the figure was read, for example "read December 1, 2026".
+
+Corrections: hello@itsworththefee.com.
+

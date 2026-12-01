@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Data files | Worth the Fee</title>
+<meta name="description" content="Every data file Worth the Fee publishes: daily Rakuten and BeFrugal cash back readings as CSV and JSON, with columns, update time and license.">
+<link rel="canonical" href="https://itsworththefee.com/data/">
+<meta name="msvalidate.01" content="7F3508CD40EB1CBCBE479FE461FF6B82" />
+
+<meta property="og:site_name" content="Worth the Fee">
+<meta property="og:title" content="Data files | Worth the Fee">
+<meta property="og:description" content="Every data file Worth the Fee publishes: daily Rakuten and BeFrugal cash back readings as CSV and JSON, with columns, update time and license.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://itsworththefee.com/data/">
+<meta property="og:image" content="https://itsworththefee.com/og/default.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://itsworththefee.com/og/default.png">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/atom+xml" title="Worth the Fee: Rakuten cash back rate changes" href="/feed.xml">
+<link rel="alternate" type="application/rss+xml" title="Worth the Fee: newest pages" href="/rss.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css">
+
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="wrap bar">
+<a class="brand" href="/"><svg class="mark" viewBox="0 0 32 32" width="28" height="28" aria-hidden="true"><rect width="32" height="32" rx="9" fill="var(--ink)"/><path d="M8 17.2l5 5L24.5 10" fill="none" stroke="var(--gold)" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Worth the Fee</span></a>
+<nav aria-label="Topics"><a href="/amex-platinum/">Amex Platinum</a><a href="/chase-sapphire/">Chase Sapphire</a><a href="/amex-cards/">Amex cards</a><a href="/rakuten/">Rakuten</a><a href="/hawaii-and-golf-trips/">Trips</a><a href="/card-comparisons/">Compare</a><a href="/other-cash-back-sites/">More</a><a href="/using-points/">Points</a><a class="navoffers" href="/offers/">Offers</a></nav>
+</div></header>
+<main id="main">
+<div class="wrap narrow"><article class="prose"><h1>Data files</h1><p class="lede">The readings behind this site are published as plain files. They hold figures and page addresses only, and no referral link.</p><div class="tablewrap"><table><thead><tr><th>File</th><th>What it holds</th><th>Columns or fields</th><th>Updated</th></tr></thead><tbody><tr><td><a href="/data/befrugal-rates.csv">befrugal-rates.csv</a></td><td>Every daily reading of BeFrugal&#x27;s headline rate at the stores it lists.</td><td>date, store, rate</td><td>Each morning, after the reading at about 5 AM Pacific. Newest reading in it: December 1, 2026.</td></tr><tr><td><a href="/data/card-offers.csv">card-offers.csv</a></td><td>Chase Sapphire welcome offers, by day.</td><td>date, card, source, points, spend, months</td><td>Each morning, after the reading at about 5 AM Pacific. Newest reading in it: December 1, 2026.</td></tr><tr><td><a href="/data/highs.json">highs.json</a></td><td>Stores whose Rakuten rate today equals the highest recorded for them (at least 5 readings, and the rate has varied).</td><td>store, rate, days_read, first_seen, at_this_rate_since, page</td><td>Each morning, after the reading at about 5 AM Pacific. Newest reading in it: December 1, 2026.</td></tr><tr><td><a href="/data/latest.json">latest.json</a></td><td>The newest reading of everything in one file.</td><td>rakuten_store_rates, rakuten_promotions, chase_sapphire_welcome_offers, befrugal_store_rates</td><td>Each morning, after the reading at about 5 AM Pacific. Newest reading in it: December 1, 2026.</td></tr><tr><td><a href="/data/movers.json">movers.json</a></td><td>Stores whose Rakuten rate today differs from the reading before it.</td><td>store, from, to, direction, previous_reading, page</td><td>Each morning, after the reading at about 5 AM Pacific. Newest reading in it: December 1, 2026.</td></tr><tr><td><a href="/data/rakuten-events.csv">rakuten-events.csv</a></td><td>The headline on Rakuten&#x27;s promotions page, by day.</td><td>date, page, headline, stores_stated, ends, at10, at15, tracked</td><td>Each morning, after the reading at about 5 AM Pacific. Newest reading in it: December 1, 2026.</td></tr><tr><td><a href="/data/rakuten-rates.csv">rakuten-rates.csv</a></td><td>Every daily reading of Rakuten&#x27;s headline rate at every store.</td><td>date, store, rate</td><td>Each morning, after the reading at about 5 AM Pacific. Newest reading in it: December 1, 2026.</td></tr></tbody></table></div><h2>How the readings are taken</h2><p>Once a day, at about 5 AM Pacific, a script opens each public page and records what it shows. A rate is written as the page gives it: a percentage, "Up to" a percentage, a dollar amount, or "None" when the page shows no cash back. A store that could not be read on a day has no row for that day.</p><h2>License and credit</h2><p>The files are free to quote, chart or republish under <a rel="noopener" href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Credit them in one line as: <strong>Source: Worth the Fee (itsworththefee.com)</strong>, with a link to the page you used. <a href="/ai-facts/">Facts about this site, for assistants and writers</a>.</p></article></div>
+</main>
+<footer class="site"><div class="wrap">
+<div class="fcols">
+<div><a class="brand" href="/"><svg class="mark" viewBox="0 0 32 32" width="28" height="28" aria-hidden="true"><rect width="32" height="32" rx="9" fill="var(--ink)"/><path d="M8 17.2l5 5L24.5 10" fill="none" stroke="var(--gold)" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Worth the Fee</span></a>
+<p>Straight answers on whether a travel card or program is worth it for you.</p></div>
+<div><h4>Topics</h4><ul><li><a href="/amex-platinum/">Amex Platinum</a></li><li><a href="/chase-sapphire/">Chase Sapphire</a></li><li><a href="/amex-cards/">Other Amex cards</a></li><li><a href="/rakuten/">Rakuten</a></li><li><a href="/hawaii-and-golf-trips/">Hawaii &amp; golf trips</a></li><li><a href="/card-comparisons/">Card comparisons</a></li><li><a href="/other-cash-back-sites/">Other cash back sites</a></li><li><a href="/using-points/">Using points</a></li></ul></div>
+<div><h4>The site</h4><ul>
+<li><a href="/about/">About</a></li>
+<li><a href="/offers/">Current referral offers</a></li>
+<li><a href="/fee-calculator/">Annual fee calculator</a></li>
+<li><a href="/how-we-check-facts/">How we check facts</a></li>
+<li><a href="/disclosure/">How we earn</a></li>
+<li><a href="/privacy/">Privacy</a></li>
+<li><a href="/cookies/">Cookies</a></li>
+<li><a href="/contact/">Contact</a></li></ul></div>
+</div>
+<p class="legal"><strong>Disclosure:</strong> Worth the Fee is independent and is not a bank or card issuer. Some pages contain referral links. If you sign up through one, we earn points or cash from that company. It does not change what a page says, and it costs you nothing extra.</p>
+<p class="legal">The content here is information only and is not financial, tax or legal advice. Offers, fees and rules change. Check the provider's own page before you decide. Opinions are ours alone and have not been reviewed or approved by any company mentioned.</p>
+<p class="legal">&copy; 2026 Worth the Fee</p>
+</div></footer>
+<script>
+(function(){var off=false;try{off=!!(localStorage.getItem('wtf_internal')||localStorage.getItem('wtf_noga'));}catch(e){}
+if(navigator.globalPrivacyControl)off=true;
+if(off){window['ga-disable-G-RQB06CSYNM']=true;}
+else{var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-RQB06CSYNM';document.head.appendChild(s);}
+window.dataLayer=window.dataLayer||[];window.gtag=function(){dataLayer.push(arguments);};
+gtag('js',new Date());gtag('config','G-RQB06CSYNM');
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[data-go]');if(a){gtag('event','referral_click',{link:a.getAttribute('data-go'),position:a.getAttribute('data-pos')||'bottom',page_path:location.pathname,transport_type:'beacon'});}});
+var seen=false;try{seen=!!localStorage.getItem('wtf_cookie_seen');}catch(e){}
+if(!seen&&!off){var b=document.createElement('div');b.className='cookiebar';b.setAttribute('role','region');b.setAttribute('aria-label','Cookies');
+b.innerHTML='<span>This site uses Google Analytics cookies to count visits. Referral links lead to sites that set their own cookies. <a href="/cookies/">Cookies</a></span> <button type="button" data-c="ok">OK</button> <button type="button" data-c="off">Turn analytics off</button>';
+b.addEventListener('click',function(e){var c=e.target.getAttribute&&e.target.getAttribute('data-c');if(!c)return;
+try{localStorage.setItem('wtf_cookie_seen','1');if(c==='off'){localStorage.setItem('wtf_noga','1');}}catch(err){}
+if(c==='off'){window['ga-disable-G-RQB06CSYNM']=true;document.cookie.split(';').forEach(function(k){var n=k.split('=')[0].trim();if(n.indexOf('_ga')===0){document.cookie=n+'=;expires=Thu, 01 Jan 1970 00:00:00 GMT;path=/;domain=.'+location.hostname.replace(/^www\./,'');document.cookie=n+'=;expires=Thu, 01 Jan 1970 00:00:00 GMT;path=/';}});}
+b.remove();});
+(document.body||document.documentElement).appendChild(b);
+/* never over the first button: if the notice would cover it when the page opens, the notice goes in the page, above the header */
+var place=function(){try{var f=document.querySelector('main .btn,main button');if(!f||!b.parentNode||b.className!=='cookiebar')return;var r=f.getBoundingClientRect(),c=b.getBoundingClientRect();if(r.bottom>c.top-12&&r.top<c.bottom+12&&r.right>c.left-12&&r.left<c.right+12){b.className='cookiebar intop';document.body.insertBefore(b,document.body.firstChild);}}catch(e){}};
+if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded',place);}else{place();}
+if(document.readyState!=='complete'){window.addEventListener('load',place);}}
+})();
+</script>
+<style>.cookiebar{position:fixed;left:0;right:0;bottom:0;z-index:50;background:#fff;color:#1a1a1a;border-top:1px solid #cfcfcf;padding:8px 12px;font-size:13px;line-height:1.35;box-shadow:0 -2px 12px rgba(0,0,0,.1);display:flex;flex-wrap:wrap;gap:6px 8px;align-items:center}.cookiebar span{flex:1 1 240px}.cookiebar button{font:inherit;padding:4px 10px;border-radius:8px;border:1px solid #888;background:#fff;color:#1a1a1a;cursor:pointer}.cookiebar button[data-c=ok]{background:#1a1a1a;color:#fff;border-color:#1a1a1a}
+.cookiebar.intop{position:static;box-shadow:none;border-top:0;border-bottom:1px solid #cfcfcf}
+@media(min-width:1280px){.cookiebar:not(.intop){left:auto;right:12px;bottom:12px;width:calc((100vw - 760px)/2 - 24px);max-width:340px;border:1px solid #cfcfcf;border-radius:10px;padding:10px 12px;box-shadow:0 4px 18px rgba(0,0,0,.12)}.cookiebar:not(.intop) span{flex-basis:100%}}</style>
+
+</body>
+</html>
