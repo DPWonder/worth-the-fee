@@ -1,0 +1,71 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Worth the Fee//Rakuten payout dates//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Rakuten payout dates
+BEGIN:VEVENT
+UID:rakuten-payout-02-15@itsworththefee.com
+DTSTAMP:20261123T000000Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+RRULE:FREQ=YEARLY
+SUMMARY:Rakuten payout date
+DESCRIPTION:Rakuten sends cash back payments on February 15. Rakuten pays a
+ s long as you have about $5 in confirmed cash back. Rakuten's help page sa
+ ys each payment includes the cash back confirmed before that date. Dates a
+ re as read on November 23\, 2026 on https://itsworththefee.com/rakuten-whe
+ n-do-you-get-paid/ and can change. Source and details: https://itsworththe
+ fee.com/rakuten-when-do-you-get-paid/
+URL:https://itsworththefee.com/rakuten-when-do-you-get-paid/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rakuten-payout-05-15@itsworththefee.com
+DTSTAMP:20261123T000000Z
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20270516
+RRULE:FREQ=YEARLY
+SUMMARY:Rakuten payout date
+DESCRIPTION:Rakuten sends cash back payments on May 15. Rakuten pays as lon
+ g as you have about $5 in confirmed cash back. Rakuten's help page says ea
+ ch payment includes the cash back confirmed before that date. Dates are as
+  read on November 23\, 2026 on https://itsworththefee.com/rakuten-when-do-
+ you-get-paid/ and can change. Source and details: https://itsworththefee.c
+ om/rakuten-when-do-you-get-paid/
+URL:https://itsworththefee.com/rakuten-when-do-you-get-paid/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rakuten-payout-08-15@itsworththefee.com
+DTSTAMP:20261123T000000Z
+DTSTART;VALUE=DATE:20270815
+DTEND;VALUE=DATE:20270816
+RRULE:FREQ=YEARLY
+SUMMARY:Rakuten payout date
+DESCRIPTION:Rakuten sends cash back payments on August 15. Rakuten pays as 
+ long as you have about $5 in confirmed cash back. Rakuten's help page says
+  each payment includes the cash back confirmed before that date. Dates are
+  as read on November 23\, 2026 on https://itsworththefee.com/rakuten-when-
+ do-you-get-paid/ and can change. Source and details: https://itsworththefe
+ e.com/rakuten-when-do-you-get-paid/
+URL:https://itsworththefee.com/rakuten-when-do-you-get-paid/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rakuten-payout-11-15@itsworththefee.com
+DTSTAMP:20261123T000000Z
+DTSTART;VALUE=DATE:20271115
+DTEND;VALUE=DATE:20271116
+RRULE:FREQ=YEARLY
+SUMMARY:Rakuten payout date
+DESCRIPTION:Rakuten sends cash back payments on November 15. Rakuten pays a
+ s long as you have about $5 in confirmed cash back. Rakuten's help page sa
+ ys each payment includes the cash back confirmed before that date. Dates a
+ re as read on November 23\, 2026 on https://itsworththefee.com/rakuten-whe
+ n-do-you-get-paid/ and can change. Source and details: https://itsworththe
+ fee.com/rakuten-when-do-you-get-paid/
+URL:https://itsworththefee.com/rakuten-when-do-you-get-paid/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
