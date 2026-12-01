@@ -2427,7 +2427,7 @@ CC_BY = "https://creativecommons.org/licenses/by/4.0/"
 CREDIT = f"{NAME} ({DOMAIN})"
 LASTMOD_FILE = ROOT / "research" / "static-lastmod.json"
 RATES_TODAY = "rakuten-cash-back-rates-today-by-store/"
-LLMS_CORE = ["how-does-rakuten-work-step-by-step", "rakuten-50-bonus-how-it-works", "is-rakuten-legit-how-it-makes-money",
+LLMS_CORE = ["cash-back-sign-up-bonuses-compared", "how-does-rakuten-work-step-by-step", "rakuten-50-bonus-how-it-works", "is-rakuten-legit-how-it-makes-money",
              "when-do-rakuten-cash-back-rates-change", "rakuten-vs-topcashback", "rakuten-amex-points-worth-more-than-cash",
              "rakuten-stack-with-credit-card-rewards", "how-does-topcashback-work-step-by-step",
              "topcashback-highest-cash-back-guarantee", "chase-sapphire-referral-vs-public-offer",
