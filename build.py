@@ -11,6 +11,7 @@ import markdown
 
 import extras_data
 import extras_search
+import extras_tools
 import og
 
 ROOT = Path(__file__).parent
@@ -3106,6 +3107,7 @@ b.addEventListener('click',function(){{try{{localStorage.setItem('wtf_noga','1')
     changes_feed()
     extras_search.write_pages()
     stores = sorted((g["store"].lower(), sl, r) for sl, g in GENERATED.items() if (r := store_page(sl)))
+    extras_tools.write_pages()   # the order calculator on store pages, tools.js and the payout dates calendar file (extras_tools.py)
     statics = ([SALE_PATH] if sale else []) + ([CHANGES_PATH] if changes else []) + ([BF_PATH] if bfpage else []) + [c[2] for c in cats] + (["rakuten-rate-history/"] if has_hist else []) + ([HILO_PATH] if hilo else []) + ([AFTER_PATH] if after else []) + ([CARD_PATH] if card else []) + ["", "offers/", "fee-calculator/", "about/", "how-we-check-facts/", "disclosure/", "privacy/", "cookies/", "contact/"] + [t["slug"] + "/" for k, t in TOPICS.items() if k in LIVE_TOPICS]
     statics += extras_data.write_fact_sheet(write, layout, NAME, SITE, BASE, DOMAIN, EMAIL, CC_BY, CREDIT, LINKS)   # /ai-facts/, and /data/ for the sitemap
     write_open_data()
