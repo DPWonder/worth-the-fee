@@ -3,7 +3,7 @@ title: Does Rakuten work at Home Depot? No cash back, and what pays instead
 slug: rakuten-home-depot-cash-back-how-it-works
 description: No. On December 1, 2026, Rakuten's Home Depot page showed No Cash Back, as on every day read since November 21. BeFrugal showed up to 10.1% that day.
 topic: rakuten
-cta: rakuten
+cta: rakuten, befrugal, capitaloneshopping
 checked: 2026-12-01
 ---
 

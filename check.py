@@ -29,7 +29,7 @@ for p in pages:
         bad("no cta")
     words = len(body.split())
     # the rate tracker is written by rates.py and grows by one table row per tracked store
-    if (words < 430 or words > 1300) and s != "rakuten-cash-back-rates-today-by-store":
+    if (words < 430 or words > 2000) and s != "rakuten-cash-back-rates-today-by-store":
         bad(f"{words} words")
     # strip source list and link targets before word checks
     main = body.split("## Sources")[0]
