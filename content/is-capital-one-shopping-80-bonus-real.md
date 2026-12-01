@@ -2,7 +2,7 @@
 title: Is the Capital One Shopping $80 referral bonus real?
 slug: is-capital-one-shopping-80-bonus-real
 description: Read December 1, 2026: yes, with conditions. $80 in rewards for a new user by referral link, paid as e-gift cards, not cash, after steps with deadlines.
-topic: rakuten
+topic: more
 cta: capitaloneshopping
 checked: 2026-12-01
 ---

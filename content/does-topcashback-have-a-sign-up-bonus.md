@@ -2,7 +2,7 @@
 title: Does TopCashback have a sign-up bonus? December 2026
 slug: does-topcashback-have-a-sign-up-bonus
 description: Read December 1, 2026: yes, on some TopCashback pages. Two partner join pages showed $25 after $10 of cash back in 180 days; a member's link stated none.
-topic: rakuten
+topic: more
 cta: rakuten, capitaloneshopping
 checked: 2026-12-01
 ---

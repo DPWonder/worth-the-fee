@@ -11,6 +11,7 @@ import markdown
 
 import extras_befrugal
 import extras_data
+import extras_offers
 import extras_search
 import extras_tools
 import og
@@ -1673,7 +1674,7 @@ def mini_cta(keys, store=None):
     """store is optional: (store name, newest headline rate, day read as YYYY-MM-DD) on a Rakuten store page."""
     if not keys:
         return ""
-    others = [k for k in ("topcashback", "befrugal", "capitaloneshopping") if k in LINKS]
+    others = [k for k in ("befrugal", "capitaloneshopping") if k in LINKS]   # TopCashback left out: its own join pages give a bonus our link does not
     bft = bf_top(keys, store)
     if bft and bft[0] == "nopay":
         rest = [k for k in others if k != "befrugal"]
@@ -1715,10 +1716,9 @@ def mini_cta(keys, store=None):
     member = ""
     if list(keys) == ["rakuten"] and "topcashback" in LINKS and "befrugal" in LINKS and "capitaloneshopping" in LINKS:
         # Most people who land on a rate page already have Rakuten, and its bonus is for new members only.
-        member = (f'<p class="fine member">Already a Rakuten member? Its bonus is for new members only. TopCashback, BeFrugal and Capital One Shopping are separate '
+        member = (f'<p class="fine member">Already a Rakuten member? Its bonus is for new members only. BeFrugal and Capital One Shopping are separate '
                   f'cash back sites you can still join and compare before you buy: '
-                  f'<a rel="sponsored nofollow" data-go="topcashback" data-pos="member" href="{BASE}go/topcashback/">'
-                  f'{esc(LINKS["topcashback"]["button"])}</a> or <a rel="sponsored nofollow" data-go="befrugal" data-pos="member" href="{BASE}go/befrugal/">{esc(LINKS["befrugal"]["button"])}</a> or <a rel="sponsored nofollow" data-go="capitaloneshopping" data-pos="member" href="{BASE}go/capitaloneshopping/">{esc(LINKS["capitaloneshopping"]["button"])}</a>. Those are our referral links too; we earn if you join and earn cash back. Have an American Express card that earns Membership Rewards? Rakuten can pay you in points in place of cash: <a href="{BASE}rakuten-amex-points-worth-more-than-cash/">are the points worth more than the cash</a>.</p>')
+                  f'<a rel="sponsored nofollow" data-go="befrugal" data-pos="member" href="{BASE}go/befrugal/">{esc(LINKS["befrugal"]["button"])}</a> or <a rel="sponsored nofollow" data-go="capitaloneshopping" data-pos="member" href="{BASE}go/capitaloneshopping/">{esc(LINKS["capitaloneshopping"]["button"])}</a>. Those are our referral links too; we earn if you join and earn cash back. Have an American Express card that earns Membership Rewards? Rakuten can pay you in points in place of cash: <a href="{BASE}rakuten-amex-points-worth-more-than-cash/">are the points worth more than the cash</a>.</p>')
     return (f'<p class="minicta{" nopay" if bft else ""}"><span>Referral link{"s" if len(keys) > 1 or bft else ""}: we earn if you sign up. '
             f'{lead}</span> {links}</p>{"".join(pair_note(k) for k in keys)}{member}')
 
@@ -3167,6 +3167,7 @@ b.addEventListener('click',function(){{try{{localStorage.setItem('wtf_noga','1')
     statics = ([SALE_PATH] if sale else []) + ([CHANGES_PATH] if changes else []) + ([BF_PATH] if bfpage else []) + [c[2] for c in cats] + (["rakuten-rate-history/"] if has_hist else []) + ([HILO_PATH] if hilo else []) + ([AFTER_PATH] if after else []) + ([CARD_PATH] if card else []) + ["", "offers/", "fee-calculator/", "about/", "how-we-check-facts/", "disclosure/", "privacy/", "cookies/", "contact/"] + [t["slug"] + "/" for k, t in TOPICS.items() if k in LIVE_TOPICS]
     bfstores = extras_befrugal.write_pages()   # BeFrugal's rate at every store today (extras_befrugal.py)
     statics += [extras_befrugal.PATH] + extras_befrugal.STORE_PATHS if bfstores else []
+    extras_offers.write_pages()   # the day's program readings on the bonus comparison page and the Chase page (extras_offers.py)
     statics += extras_data.write_fact_sheet(write, layout, NAME, SITE, BASE, DOMAIN, EMAIL, CC_BY, CREDIT, LINKS)   # /ai-facts/, and /data/ for the sitemap
     write_open_data()
     moved = static_lastmod(statics, before, today)
@@ -3190,6 +3191,7 @@ b.addEventListener('click',function(){{try{{localStorage.setItem('wtf_noga','1')
             f"## Live daily data\n\nRead once a day at about 5 AM Pacific and rebuilt after every reading. Newest store reading: {newest_day}.\n\n")
     if card:
         llms += f"- [{card[0]}]({SITE}{CARD_PATH}): {card[1]} Readings as CSV: {SITE}data/card-offers.csv\n"
+    llms += extras_offers.llms_line(SITE)
     if sale:
         llms += f"- [{sale[0]}]({SITE}{SALE_PATH}): {sale[1]} Readings as CSV: {SITE}data/rakuten-events.csv\n"
     if RATES_TODAY[:-1] in by_slug:

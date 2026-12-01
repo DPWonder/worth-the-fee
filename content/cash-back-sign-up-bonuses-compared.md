@@ -1,17 +1,19 @@
 ---
 title: Which cash back site has the biggest sign-up bonus? December 2026
 slug: cash-back-sign-up-bonuses-compared
-description: Read December 1, 2026: referral bonuses were $80 at Capital One Shopping, $50 at Rakuten, $10 at BeFrugal, 2,000 points at Fetch, none at TopCashback.
+description: Read December 1, 2026: $80 at Capital One Shopping, $50 at Rakuten, $25 at TopCashback's partner pages, $10 at BeFrugal, 2,000 points at Fetch.
 topic: more
 cta: capitaloneshopping, rakuten, befrugal, fetch
 checked: 2026-12-01
 ---
 
-As read on December 1, 2026, the sign-up bonus for a new member who joins through a referral link was $80 in rewards at Capital One Shopping, $50 at Rakuten, $10 at BeFrugal and typically 2,000 points at Fetch; TopCashback's refer-a-friend page stated no bonus for the new member when it was read on November 24, 2026. The largest number is not the easiest to get: each bonus has its own steps, deadline and form of payment, set out in the table below.
+As read on December 1, 2026, the sign-up bonus for a new member who joins through a referral link was $80 in rewards at Capital One Shopping, $50 at Rakuten, $10 at BeFrugal and typically 2,000 points at Fetch; TopCashback's refer-a-friend page stated no bonus for a person who joins through a member's link, while two of its own partner join pages showed $25. The largest number is not the easiest to get: each bonus has its own steps, deadline and form of payment, set out in the table below.
 
 This page is information, not financial advice. The buttons on this page are this site's own referral links; what each pays the person who runs this site is stated beside the button.
 
 ## The five bonuses side by side
+
+More on the largest: [the Capital One Shopping sign-up bonus and its steps](/capital-one-shopping-sign-up-bonus/) and [whether the $80 is real](/is-capital-one-shopping-80-bonus-real/).
 
 | Program | Bonus for the new member | What you have to do | Deadline | Paid as |
 |---|---|---|---|---|
@@ -19,7 +21,7 @@ This page is information, not financial advice. The buttons on this page are thi
 | Rakuten | $50 | Join through a member's link and spend $50 on qualifying purchases | 90 days from joining; December 31, 2026 is the last day to join on this offer | Cash (check or PayPal), or Amex or Bilt points |
 | BeFrugal | $10 | Join through a link and earn $10 in cash back (the general join form says $20) | 365 days from joining | Cash back in your BeFrugal balance |
 | Fetch | Typically 2,000 points | Enter a member's code before your first receipt, then snap one receipt | Before the first receipt | Points redeemed for gift cards |
-| TopCashback | None stated | Nothing to do | No deadline | No bonus |
+| TopCashback | None through a member's link; $25 on two of its own partner join pages | For the $25: join from a TopCashback page that shows it and earn $10 in cash back | 180 days from joining; the pages gave December 31, 2026 as the offer's end | Cash back in your TopCashback balance |
 
 Every figure is the program's own statement on the day it was read. Offers change, and each program says it can change or end its offer, so read the page you join from.
 
@@ -31,7 +33,7 @@ The spending needed differs more than the bonus does.
 - **Rakuten:** $50 of qualifying purchases within 90 days. Rakuten's terms list purchases that do not count: [what counts as a qualifying purchase](/rakuten-bonus-qualifying-purchase-what-counts/).
 - **BeFrugal:** the test is cash back earned, not money spent. Earning $10 in cash back at a 5% store takes $200 of purchases; at a 10% store it takes $100. BeFrugal lists stores that do not count toward the bonus.
 - **Fetch:** one receipt from any store. No spending target.
-- **TopCashback:** no bonus, so nothing to meet. Its case is its rates and that it pays on request.
+- **TopCashback:** the $25 on its partner pages is earned by cash back, not by spending a set amount: $10 in cash back within 180 days. A member's refer-a-friend link states no bonus for the new member. More: [does TopCashback have a sign-up bonus?](/does-topcashback-have-a-sign-up-bonus/)
 
 ## Can you take more than one?
 

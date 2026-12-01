@@ -2,7 +2,7 @@
 title: Capital One Shopping sign-up bonus, December 2026: $80 and the steps
 slug: capital-one-shopping-sign-up-bonus
 description: Read December 1, 2026: $80 in rewards for a new user who joins by referral link, installs the extension within 7 days and spends $10 within 30 days.
-topic: rakuten
+topic: more
 cta: capitaloneshopping
 checked: 2026-12-01
 ---
