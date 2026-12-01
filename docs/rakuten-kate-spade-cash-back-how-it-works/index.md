@@ -83,4 +83,4 @@ No. It has its own page and its own rate, and the terms above are for kate spade
 - [Rakuten: Black Friday](https://www.rakuten.com/black-friday)
 - [Worth the Fee: Rakuten rate readings (CSV)](https://itsworththefee.com/data/rakuten-rates.csv)
 
-Rate read from Rakuten on 2026-11-30: 20%. Stores at their highest rate today: https://itsworththefee.com/rakuten-stores-at-highest-rate-today/
+Rate read from Rakuten on 2026-12-01: 20%. It showed the same headline rate on all 3 days we read it since Nov 29. Stores at their highest rate today: https://itsworththefee.com/rakuten-stores-at-highest-rate-today/

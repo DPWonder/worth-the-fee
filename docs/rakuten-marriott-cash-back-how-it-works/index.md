@@ -98,4 +98,4 @@ Joining costs nothing; the one fee in the terms is covered in [is Rakuten free](
 - [Rakuten: Westin store page](https://www.rakuten.com/shop/westin)
 - [Rakuten: Redeeming cash back for gift cards FAQ](https://www.rakuten.com/help/article/redeeming-cash-back-for-gift-cards-faq-35415901080851)
 
-Rate read from Rakuten on 2026-11-30: 3%. It showed the same headline rate on all 5 days we read it since Nov 26. Stores at their highest rate today: https://itsworththefee.com/rakuten-stores-at-highest-rate-today/
+Rate read from Rakuten on 2026-12-01: 3%. It showed the same headline rate on all 6 days we read it since Nov 26. Stores at their highest rate today: https://itsworththefee.com/rakuten-stores-at-highest-rate-today/

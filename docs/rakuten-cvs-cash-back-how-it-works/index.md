@@ -94,4 +94,4 @@ Joining costs nothing; the one fee in the terms is covered in [is Rakuten free](
 - [Rakuten: CVS store page](https://www.rakuten.com/cvs.com)
 - [Rakuten: In-store offers](https://www.rakuten.com/in-store)
 
-Rate read from Rakuten on 2026-11-30: 3%. That is the lowest of our 7 daily readings since Nov 24; the highest was 12%, last seen Nov 29. Stores at their highest rate today: https://itsworththefee.com/rakuten-stores-at-highest-rate-today/
+Rate read from Rakuten on 2026-12-01: 10%. In our 8 daily readings since Nov 24 it has ranged from 3% to 12% (the high last seen Nov 29). Stores at their highest rate today: https://itsworththefee.com/rakuten-stores-at-highest-rate-today/

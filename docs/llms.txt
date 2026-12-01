@@ -121,7 +121,7 @@
 - [Rakuten and Bose: how the cash back works and what is excluded](https://itsworththefee.com/rakuten-bose-cash-back-how-it-works/): No rate at Bose.com on November 27, 2026: Rakuten's Bose store page did not load. Bose gear at other stores showed 1% to 15%.
 - [Rakuten extension data collection: what data does it collect, and is it safe?](https://itsworththefee.com/rakuten-browser-extension-safe-privacy/): The Rakuten extension collects data on the pages you visit: URLs, searches, cart items and order totals, even when idle. Uninstalling it stops that.
 - [Rakuten Carter's cash back: does it work, and what is excluded?](https://itsworththefee.com/rakuten-carters-cash-back-how-it-works/): 8% on November 25, 2026, marked as raised from 2%. Gift cards earn nothing, US site only, and codes not listed on Rakuten void cash back.
-- [Rakuten cash back rates today, by store: 170 stores, read every morning](https://itsworththefee.com/rakuten-cash-back-rates-today-by-store/): The headline Rakuten cash back rate at 170 large stores, read from Rakuten's store pages on November 30, 2026, with what changed since the last reading.
+- [Rakuten cash back rates today, by store: 170 stores, read every morning](https://itsworththefee.com/rakuten-cash-back-rates-today-by-store/): The headline Rakuten cash back rate at 170 large stores, read from Rakuten's store pages on December 1, 2026, with what changed since the last reading.
 - [Rakuten Chewy cash back: does it work, and what is excluded?](https://itsworththefee.com/rakuten-chewy-cash-back-how-it-works/): Yes: 4% on November 22, 2026 (usual rate 2%). Prescriptions, flea and tick products, gift cards and repeat Autoship orders are excluded.
 - [Rakuten Columbia cash back: does it work, and what is excluded?](https://itsworththefee.com/rakuten-columbia-cash-back-how-it-works/): 2% on November 25, 2026, with no raised rate. Gift cards, pro and employee discount orders and the Star Wars Collection earn nothing.
 - [Rakuten Costco cash back: does it work, and what works instead?](https://itsworththefee.com/rakuten-costco-cash-back-how-it-works/): No. On November 24, 2026, Rakuten's Costco page showed coupons only, with no cash back. Costco's own 2% Reward and card rewards still apply.
@@ -276,9 +276,9 @@
 
 - [Rakuten cash back rate history by store, read daily](https://itsworththefee.com/rakuten-rate-history/) (CSV: https://itsworththefee.com/data/rakuten-rates.csv; GitHub: https://github.com/DPWonder/rakuten-cash-back-rates)
 
-- [Which stores are at their highest Rakuten rate today? Read every morning](https://itsworththefee.com/rakuten-stores-at-highest-rate-today/): On November 30, 2026, 42 of 78 stores we read daily showed their highest Rakuten rate since Nov 24, 8 were below it and 28 never moved. Rebuilt every day from the same readings.
+- [Which stores are at their highest Rakuten rate today? Read every morning](https://itsworththefee.com/rakuten-stores-at-highest-rate-today/): On December 1, 2026, 7 of 167 stores we read daily showed their highest Rakuten rate since Nov 24, 91 were below it and 69 never moved. Rebuilt every day from the same readings.
 
-- [Rakuten cash back after Cyber Monday 2026: which stores kept the rate, read every morning](https://itsworththefee.com/rakuten-rates-after-cyber-monday-2026/): Read on Cyber Monday, November 30, 2026: 145 of 170 stores showed Rakuten cash back. From December 1 this page shows which kept the rate and which dropped. Rebuilt every day from the same readings.
+- [Rakuten cash back after Cyber Monday 2026: which stores kept the rate, read every morning](https://itsworththefee.com/rakuten-rates-after-cyber-monday-2026/): On December 1, 2026, 55 of 170 stores still showed their Cyber Monday Rakuten rate, 84 showed less and 4 more. Store by store. Rebuilt every day from the same readings.
 
 ## About
 

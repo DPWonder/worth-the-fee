@@ -89,4 +89,4 @@ Joining costs nothing; the one fee in the terms is covered in [is Rakuten free](
 - [Rakuten: Why didn't I earn cash back?](https://www.rakuten.com/help/article/why-didnt-i-earn-cash-back-360036367393)
 - [Rakuten: When will I get paid?](https://www.rakuten.com/help/article/when-will-i-get-paid-360002117667)
 
-Rate read from Rakuten on 2026-11-30: 15%. That is the highest of our 7 daily readings since Nov 24; the lowest was 11%, last seen Nov 29. Stores at their highest rate today: https://itsworththefee.com/rakuten-stores-at-highest-rate-today/
+Rate read from Rakuten on 2026-12-01: 11%. That is the lowest of our 8 daily readings since Nov 24; the highest was 15%, last seen Nov 30. Stores at their highest rate today: https://itsworththefee.com/rakuten-stores-at-highest-rate-today/
