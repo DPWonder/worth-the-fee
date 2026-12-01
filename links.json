@@ -4,7 +4,8 @@
     "url": "https://americanexpress.com/en-us/referral/platinum-card?ref=DOMINAULXa&xl=cp01",
     "button": "See your Amex offer",
     "offer": "Amex shows you your own welcome offer before you apply. The referral page says \"as high as 175,000\" Membership Rewards points; yours may be lower. From the same page you can choose a different Amex card.",
-    "we_get": "If you are approved, the person who runs this site earns Membership Rewards points from Amex."
+    "we_get": "If you are approved, the person who runs this site earns Membership Rewards points from Amex.",
+    "top": "Amex shows you your own welcome offer before you apply. This referral page says \"as high as 175,000\" Membership Rewards points; yours may be lower."
   },
   "chase": {
     "name": "Chase Sapphire cards",
@@ -26,20 +27,24 @@
     "url": "https://www.topcashback.com/ref/member1146406689838",
     "button": "Join TopCashback",
     "offer": "TopCashback is free to join. When checked on November 24, 2026, its refer-a-friend page stated no joining bonus for the new member through this link. Offers change, so read the page.",
-    "we_get": "This is our refer-a-friend link. If you join through it and earn $10 in cash back within 180 days, the person who runs this site gets a bonus from TopCashback."
+    "we_get": "This is our refer-a-friend link. If you join through it and earn $10 in cash back within 180 days, the person who runs this site gets a bonus from TopCashback.",
+    "top": "TopCashback is free to join. When checked on November 24, 2026, its refer-a-friend page stated no joining bonus for the new member through this link.",
+    "top_link": {"href": "topcashback-highest-cash-back-guarantee/", "text": "How its Highest Cash Back Guarantee works, and what a claim takes"}
   },
   "befrugal": {
     "name": "BeFrugal",
     "url": "https://www.befrugal.com/rs/GUKTISH/",
     "button": "Join BeFrugal",
     "offer": "BeFrugal is free to join. When checked on December 1, 2026, its refer-a-friend page said a new member referred through a link gets a $10 sign-up bonus once they earn $10 in cash back. Offers change, so read the page.",
-    "we_get": "This is our refer-a-friend link. If you join through it and earn $10 in cash back within 365 days, the person who runs this site gets a $45 bonus from BeFrugal."
+    "we_get": "This is our refer-a-friend link. If you join through it and earn $10 in cash back within 365 days, the person who runs this site gets a $45 bonus from BeFrugal.",
+    "top": "BeFrugal is free to join. When checked on December 1, 2026, its refer-a-friend page said a new member referred through a link gets a $10 sign-up bonus once they earn $10 in cash back."
   },
   "capitaloneshopping": {
     "name": "Capital One Shopping",
     "url": "https://capitaloneshopping.com/r/ec36eae0-0dac-4791-9d30-7c97c92e6d44",
     "button": "Join Capital One Shopping",
     "offer": "Capital One Shopping is free and does not need a Capital One card. When checked on December 1, 2026, its referral offer was $80 in rewards for a new user who joins through a link, installs the browser extension within 7 days and spends at least $10 within 30 days. Offers change, so read the page.",
-    "we_get": "This is our referral link. If you qualify, the person who runs this site also gets $80 in Capital One Shopping rewards."
+    "we_get": "This is our referral link. If you qualify, the person who runs this site also gets $80 in Capital One Shopping rewards.",
+    "top": "Capital One Shopping is free and does not need a Capital One card. When checked on December 1, 2026, its referral offer was $80 in rewards for a new user who joins through a link, installs the browser extension within 7 days and spends at least $10 within 30 days."
   }
 }
