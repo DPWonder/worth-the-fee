@@ -1,0 +1,325 @@
+date,store,rate
+2026-12-01,Adidas,4.0%
+2026-12-01,Apple,None
+2026-12-01,Best Buy,Up to 12.0%
+2026-12-01,Chewy,6.0%
+2026-12-01,Dick's Sporting Goods,Up to 4.0%
+2026-12-01,eBay,None
+2026-12-01,Home Depot,Up to 10.1%
+2026-12-01,Kohl's,5.0%
+2026-12-01,Lowe's,Up to 7.0%
+2026-12-01,Macy's,7.5%
+2026-12-01,Nike,10.0%
+2026-12-01,Nordstrom,None
+2026-12-01,Old Navy,9.0%
+2026-12-01,Samsung,7.0%
+2026-12-01,Sephora,7.5%
+2026-12-01,Target,0.1%
+2026-12-01,Ulta,7.0%
+2026-12-01,Walmart,Up to 18.0%
+2026-12-01,Wayfair,None
+2026-12-01,Expedia,Up to 11.0%
+2026-12-01,Booking.com,Up to 10.0%
+2026-12-01,HP,Up to 5.0%
+2026-12-01,Lenovo,9.0%
+2026-12-01,Gap,9.0%
+2026-12-01,Lululemon,None
+2026-12-01,Etsy,None
+2026-12-01,Temu,Up to 45.0%
+2026-12-01,Shein,Up to 20.0%
+2026-12-01,Petco,7.0%
+2026-12-01,PetSmart,7.0%
+2026-12-01,Staples,9.0%
+2026-12-01,Priceline,Up to 12.0%
+2026-12-01,Hotels.com,Up to 9.0%
+2026-12-01,Vrbo,7.0%
+2026-12-01,Viator,16.0%
+2026-12-01,CVS,10.0%
+2026-12-01,Walgreens,12.0%
+2026-12-01,JCPenney,3.0%
+2026-12-01,Bloomingdale's,11.0%
+2026-12-01,Saks Fifth Avenue,11.0%
+2026-12-01,Neiman Marcus,7.0%
+2026-12-01,Dyson,7.0%
+2026-12-01,Crocs,7.0%
+2026-12-01,Under Armour,16.0%
+2026-12-01,The North Face,None
+2026-12-01,Columbia,6.0%
+2026-12-01,Academy Sports,7.0%
+2026-12-01,StubHub,9.0%
+2026-12-01,Sam's Club,Up to 8.0%
+2026-12-01,Costco,None
+2026-12-01,Instacart,$5.00
+2026-12-01,DoorDash,$3.00
+2026-12-01,Uber,$5.00
+2026-12-01,Banana Republic,9.0%
+2026-12-01,J.Crew,5.0%
+2026-12-01,Anthropologie,6.0%
+2026-12-01,Bath & Body Works,None
+2026-12-01,Victoria's Secret,None
+2026-12-01,Williams Sonoma,None
+2026-12-01,Pottery Barn,None
+2026-12-01,Ace Hardware,Up to 9.0%
+2026-12-01,Office Depot,Up to 10.0%
+2026-12-01,GameStop,6.0%
+2026-12-01,Newegg,2.5%
+2026-12-01,Zappos,4.0%
+2026-12-01,DSW,Up to 7.0%
+2026-12-01,Foot Locker,9.0%
+2026-12-01,New Balance,7.0%
+2026-12-01,Skechers,7.0%
+2026-12-01,Carter's,7.0%
+2026-12-01,H&M,None
+2026-12-01,Levi's,7.0%
+2026-12-01,Ray-Ban,Up to 21.0%
+2026-12-01,Sonos,None
+2026-12-01,Bose,None
+2026-12-01,Tractor Supply,2.0%
+2026-12-01,Michaels,7.0%
+2026-12-01,Marriott,8.0%
+2026-12-01,IHG,Up to 9.0%
+2026-12-01,Hertz,6.0%
+2026-12-01,Avis,7.0%
+2026-12-01,TurboTax,15.0%
+2026-12-01,Verizon,Up to $150.00
+2026-12-01,Hollister,None
+2026-12-01,Madewell,6.5%
+2026-12-01,Coach,None
+2026-12-01,Kate Spade,25.0%
+2026-12-01,Michael Kors,9.0%
+2026-12-01,Tory Burch,6.0%
+2026-12-01,Calvin Klein,5.0%
+2026-12-01,Puma,Up to 18.0%
+2026-12-01,Reebok,15.0%
+2026-12-01,Vans,7.0%
+2026-12-01,UGG,11.0%
+2026-12-01,Timberland,6.0%
+2026-12-01,REI,None
+2026-12-01,Backcountry,Up to 9.0%
+2026-12-01,Fanatics,8.0%
+2026-12-01,Finish Line,11.0%
+2026-12-01,JD Sports,10.0%
+2026-12-01,Champs Sports,9.0%
+2026-12-01,Nordstrom Rack,None
+2026-12-01,Saks Off 5th,None
+2026-12-01,Athleta,9.0%
+2026-12-01,Express,6.0%
+2026-12-01,Loft,5.5%
+2026-12-01,Ann Taylor,6.0%
+2026-12-01,Torrid,8.0%
+2026-12-01,Lane Bryant,4.0%
+2026-12-01,ASOS,Up to 8.0%
+2026-12-01,Lands' End,9.0%
+2026-12-01,L.L.Bean,5.0%
+2026-12-01,Eddie Bauer,12.0%
+2026-12-01,Belk,9.0%
+2026-12-01,Dillard's,None
+2026-12-01,QVC,13.0%
+2026-12-01,HSN,11.0%
+2026-12-01,Crate & Barrel,None
+2026-12-01,Ashley,6.0%
+2026-12-01,World Market,None
+2026-12-01,Logitech,9.0%
+2026-12-01,Garmin,None
+2026-12-01,Clinique,7.0%
+2026-12-01,Estee Lauder,13.5%
+2026-12-01,MAC Cosmetics,12.0%
+2026-12-01,Kiehl's,21.0%
+2026-12-01,Dermstore,Up to 9.0%
+2026-12-01,Bluemercury,16.0%
+2026-12-01,Tarte,Up to 11.0%
+2026-12-01,iHerb,Up to 15.0%
+2026-12-01,GNC,6.0%
+2026-12-01,The Vitamin Shoppe,None
+2026-12-01,Shutterfly,Up to 8.0%
+2026-12-01,Vistaprint,7.0%
+2026-12-01,1-800-Flowers,13.0%
+2026-12-01,LEGO,4.0%
+2026-12-01,Disney Store,7.0%
+2026-12-01,Hanna Andersson,7.0%
+2026-12-01,Journeys,5.0%
+2026-12-01,Famous Footwear,6.0%
+2026-12-01,Cole Haan,9.0%
+2026-12-01,Steve Madden,9.0%
+2026-12-01,Sunglass Hut,Up to 16.0%
+2026-12-01,LensCrafters,Up to 13.0%
+2026-12-01,1-800 Contacts,Up to 11.0%
+2026-12-01,Advance Auto Parts,9.0%
+2026-12-01,AutoZone,None
+2026-12-01,Cabela's,8.0%
+2026-12-01,Travelocity,Up to 5.0%
+2026-12-01,Orbitz,Up to 10.0%
+2026-12-01,Hotwire,None
+2026-12-01,Tripadvisor,None
+2026-12-01,Budget,None
+2026-12-01,Wyndham,None
+2026-12-01,Best Western,5.0%
+2026-12-01,Groupon,Up to 11.0%
+2026-12-01,Ticketmaster,None
+2026-12-01,Vivid Seats,Up to 9.0%
+2026-12-01,Acer,9.0%
+2026-12-01,Overstock,8.0%
+2026-12-01,Bed Bath & Beyond,6.0%
+2026-12-01,Zales,7.0%
+2026-12-01,Brooks Brothers,7.0%
+2026-12-01,Men's Wearhouse,17.5%
+2026-12-01,Oakley,Up to 16.0%
+2026-12-01,Hoka,8.0%
+2026-12-01,Abercrombie & Fitch,None
+2026-12-01,American Eagle,9.0%
+2026-12-01,Aerie,2.5%
+2026-12-01,Uniqlo,None
+2026-12-01,J.Crew Factory,11.0%
+2026-12-01,Gap Factory,9.0%
+2026-12-01,Chico's,9.0%
+2026-12-01,White House Black Market,9.0%
+2026-12-01,Soma,9.0%
+2026-12-01,Talbots,4.0%
+2026-12-01,J.Jill,7.0%
+2026-12-01,Tommy Hilfiger,4.0%
+2026-12-01,Tommy Bahama,9.0%
+2026-12-01,Guess,9.0%
+2026-12-01,Lucky Brand,9.0%
+2026-12-01,PacSun,6.0%
+2026-12-01,Zumiez,None
+2026-12-01,Revolve,None
+2026-12-01,Shopbop,4.0%
+2026-12-01,Farfetch,6.0%
+2026-12-01,Vineyard Vines,7.0%
+2026-12-01,Bonobos,6.0%
+2026-12-01,Carhartt,7.0%
+2026-12-01,Dickies,9.0%
+2026-12-01,Wrangler,7.0%
+2026-12-01,Alo Yoga,8.0%
+2026-12-01,Maurices,10.5%
+2026-12-01,Jos. A. Bank,8.0%
+2026-12-01,Tillys,9.0%
+2026-12-01,Bombas,11.0%
+2026-12-01,Clarks,None
+2026-12-01,Merrell,7.0%
+2026-12-01,Sperry,10.0%
+2026-12-01,Saucony,8.0%
+2026-12-01,Brooks Running,None
+2026-12-01,Asics,8.0%
+2026-12-01,Sam Edelman,12.0%
+2026-12-01,Aldo,11.0%
+2026-12-01,Rothy's,9.0%
+2026-12-01,Hey Dude,9.0%
+2026-12-01,Lancome,14.0%
+2026-12-01,NARS,6.0%
+2026-12-01,Bobbi Brown,9.0%
+2026-12-01,Origins,6.0%
+2026-12-01,Benefit Cosmetics,9.0%
+2026-12-01,Fenty Beauty,11.0%
+2026-12-01,Charlotte Tilbury,10.0%
+2026-12-01,Sally Beauty,7.0%
+2026-12-01,e.l.f. Cosmetics,10.0%
+2026-12-01,L'Occitane,7.5%
+2026-12-01,The Body Shop,8.0%
+2026-12-01,IT Cosmetics,None
+2026-12-01,Yankee Candle,6.0%
+2026-12-01,NYX Cosmetics,16.0%
+2026-12-01,Adorama,6.0%
+2026-12-01,JBL,6.0%
+2026-12-01,Sony,8.0%
+2026-12-01,LG,11.0%
+2026-12-01,Canon,Up to 7.5%
+2026-12-01,OtterBox,15.0%
+2026-12-01,T-Mobile,None
+2026-12-01,Mint Mobile,$5.00
+2026-12-01,Visible,$2.00
+2026-12-01,NordVPN,45.0%
+2026-12-01,Norton,25.0%
+2026-12-01,McAfee,Up to 50.0%
+2026-12-01,H&R Block,None
+2026-12-01,Adobe,None
+2026-12-01,Disney+,Up to $15.00
+2026-12-01,Paramount+,None
+2026-12-01,West Elm,None
+2026-12-01,CB2,6.0%
+2026-12-01,Kirkland's,None
+2026-12-01,Sur La Table,9.0%
+2026-12-01,The Container Store,7.0%
+2026-12-01,La-Z-Boy,9.0%
+2026-12-01,At Home,8.0%
+2026-12-01,Harbor Freight,None
+2026-12-01,iRobot,Up to 13.0%
+2026-12-01,SharkNinja,6.0%
+2026-12-01,KitchenAid,7.0%
+2026-12-01,Vitamix,10.0%
+2026-12-01,Keurig,5.0%
+2026-12-01,Casper,Up to 20.0%
+2026-12-01,Purple,None
+2026-12-01,Tempur-Pedic,3.0%
+2026-12-01,Saatva,8.0%
+2026-12-01,Nectar,Up to 17.0%
+2026-12-01,Mattress Firm,8.0%
+2026-12-01,1-800-PetMeds,20.0%
+2026-12-01,Quill,6.0%
+2026-12-01,Snapfish,Up to 9.0%
+2026-12-01,Zazzle,8.0%
+2026-12-01,Minted,6.0%
+2026-12-01,Mixbook,Up to 13.0%
+2026-12-01,Shipt,9.0%
+2026-12-01,Thrive Market,Up to $10.00
+2026-12-01,HelloFresh,$10.00
+2026-12-01,Blue Apron,Up to 10.0%
+2026-12-01,Grubhub,None
+2026-12-01,Omaha Steaks,8.0%
+2026-12-01,Harry & David,7.0%
+2026-12-01,Edible Arrangements,8.0%
+2026-12-01,Shari's Berries,8.0%
+2026-12-01,Godiva,7.0%
+2026-12-01,Agoda,11.0%
+2026-12-01,Trip.com,Up to 12.0%
+2026-12-01,CheapOair,Up to $35.00
+2026-12-01,Enterprise,7.0%
+2026-12-01,National Car Rental,7.0%
+2026-12-01,Alamo,8.0%
+2026-12-01,Sixt,None
+2026-12-01,Southwest Airlines,None
+2026-12-01,JetBlue Vacations,None
+2026-12-01,GetYourGuide,12.0%
+2026-12-01,Samsonite,10.0%
+2026-12-01,Tumi,1.0%
+2026-12-01,SeaWorld,5.0%
+2026-12-01,Airbnb,None
+2026-12-01,FTD,10.0%
+2026-12-01,ProFlowers,10.0%
+2026-12-01,Teleflora,Up to 14.0%
+2026-12-01,The Bouqs,9.0%
+2026-12-01,Warby Parker,7.0%
+2026-12-01,GlassesUSA,7.5%
+2026-12-01,EyeBuyDirect,Up to 17.0%
+2026-12-01,Kay Jewelers,6.0%
+2026-12-01,Jared,5.5%
+2026-12-01,Blue Nile,None
+2026-12-01,Pandora,None
+2026-12-01,Swarovski,9.0%
+2026-12-01,Kendra Scott,6.0%
+2026-12-01,The Children's Place,None
+2026-12-01,Janie and Jack,6.0%
+2026-12-01,Build-A-Bear,None
+2026-12-01,Callaway Golf,6.0%
+2026-12-01,Golf Galaxy,9.0%
+2026-12-01,PGA Tour Superstore,Up to 7.0%
+2026-12-01,Sierra,None
+2026-12-01,Hydro Flask,7.0%
+2026-12-01,Stanley,None
+2026-12-01,NFL Shop,9.0%
+2026-12-01,NBA Store,8.0%
+2026-12-01,Lids,7.0%
+2026-12-01,Books-A-Million,8.0%
+2026-12-01,ThriftBooks,None
+2026-12-01,Udemy,15.0%
+2026-12-01,Rosetta Stone,12.0%
+2026-12-01,Spirit Halloween,7.0%
+2026-12-01,Oriental Trading,9.0%
+2026-12-01,Hobby Lobby,7.0%
+2026-12-01,Cricut,9.0%
+2026-12-01,Hallmark,None
+2026-12-01,Sweetwater,None
+2026-12-01,Tire Rack,8.0%
+2026-12-01,AliExpress,Up to 11.0%
+2026-12-01,Stitch Fix,$25.00
+2026-12-01,Harry's,Up to 12.0%

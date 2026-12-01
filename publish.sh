@@ -8,6 +8,8 @@ git pull -q --rebase --autostash origin main 2>/dev/null || echo "Could not pull
 grep -q "^$(date +%F)," research/rakuten-rates.csv 2>/dev/null || .venv/bin/python rates.py >/dev/null 2>&1 || echo "Rate tracker not refreshed today."
 grep -q "^$(date +%F)," research/card-offers.csv 2>/dev/null || .venv/bin/python offers.py >/dev/null 2>&1 || echo "Card offers not refreshed today."
 grep -q "^$(date +%F)," research/rakuten-events.csv 2>/dev/null || .venv/bin/python events.py >/dev/null 2>&1 || echo "Rakuten promotions page not read today."
+# BeFrugal's store pages, one at a time (about 8 minutes, once a day); the publish goes on without them if they cannot be read.
+grep -q "^$(date +%F)," research/befrugal-rates.csv 2>/dev/null || .venv/bin/python befrugal_rates.py >/dev/null 2>&1 || echo "BeFrugal rates not read today."
 .venv/bin/python check.py
 .venv/bin/python build.py
 git add -A
