@@ -762,6 +762,91 @@ def simple_page(path, title, description, body_html):
 
 
 
+CARD_PATH = "chase-sapphire-bonus-today/"
+
+
+def card_offer_page():
+    """Chase Sapphire welcome offers as read today by offers.py, public page against this site's referral page, with every
+    earlier reading. Built from research/card-offers.csv on every build, so the date and the figures are new each day."""
+    import csv
+    f = ROOT / "research" / "card-offers.csv"
+    if not f.exists():
+        return False
+    rows = list(csv.DictReader(f.open()))
+    if not rows:
+        return False
+    long = lambda d: date.fromisoformat(d).strftime("%B %-d, %Y")
+    last = max(r["date"] for r in rows)
+    first = min(r["date"] for r in rows)
+    now = {(r["card"], r["source"]): r for r in rows if r["date"] == last}
+    def say(r):
+        if not r:
+            return "not read"
+        t = f'{r["points"]} points'
+        if r["spend"]:
+            t += f' after {r["spend"]} of purchases in the first {r["months"]} months'
+        return t
+    cards = ["Chase Sapphire Preferred", "Chase Sapphire Reserve"]
+    pp, pr = now.get((cards[0], "public")), now.get((cards[0], "referral"))
+    if not pp and not pr:
+        return False
+    def verdict(card):
+        a, b = now.get((card, "public")), now.get((card, "referral"))
+        if not a or not b:
+            return "Only one of the two pages could be read today."
+        x, y = int(a["points"].replace(",", "")), int(b["points"].replace(",", ""))
+        return "The same on both pages." if x == y else (f"The referral page showed {y - x:,} more points." if y > x else f"The public page showed {x - y:,} more points.")
+    title = "Chase Sapphire Preferred and Reserve bonus today: public offer against referral offer, read every morning"
+    lead = pp or pr
+    desc = (f"Read {long(last)}: Chase Sapphire Preferred showed {say(lead)}. Public page against a referral page, both cards, with every earlier reading.")
+    answer = (f"On {long(last)}, Chase's public page for the Sapphire Preferred showed {say(pp)}, and a refer-a-friend page showed {say(pr)}. "
+              f"{verdict(cards[0])} For the Sapphire Reserve the public page showed {say(now.get((cards[1], 'public')))} and the referral page showed {say(now.get((cards[1], 'referral')))}.")
+    table = "".join(f"<tr><td>{esc(c)}</td><td>{esc(say(now.get((c, 'public'))))}</td><td>{esc(say(now.get((c, 'referral'))))}</td><td>{esc(verdict(c))}</td></tr>" for c in cards)
+    days = sorted({r["date"] for r in rows}, reverse=True)
+    by = {(r["date"], r["card"], r["source"]): r["points"] for r in rows}
+    hist = "".join(f"<tr><td>{long(d)}</td>" + "".join(f"<td>{esc(by.get((d, c, s), 'not read'))}</td>" for c in cards for s in ("public", "referral")) + "</tr>" for d in days[:60])
+    changed = [d for i, d in enumerate(days[:-1]) if any(by.get((d, c, s)) != by.get((days[i + 1], c, s)) for c in cards for s in ("public", "referral"))]
+    change_line = (f"The figures last changed on {long(changed[0])}." if changed else
+                   f"No figure has changed since the first reading on {long(first)}.")
+    faq = [("What is the Chase Sapphire Preferred welcome bonus today?", f"On {long(last)}, Chase's public page showed {say(pp)}."),
+           ("Is the Chase Sapphire referral bonus higher than the public offer?", f"On {long(last)}: {verdict(cards[0]).lower()} Public: {say(pp)}. Referral: {say(pr)}."),
+           ("What is the Chase Sapphire Reserve welcome bonus today?", f"On {long(last)}, Chase's public page showed {say(now.get((cards[1], 'public')))}.")]
+    body = f"""
+<div class="answer"><p class="eyebrow">The short answer</p><p>{esc(answer)}</p></div>
+{mini_cta(["chase"])}
+<p>This page is information, not financial advice. Chase can show a different offer to different people, in a branch or after you sign in; the page you apply on is the one that counts. The button is this site's refer-a-friend link, and the person who runs this site earns Chase points if you are approved through it.</p>
+<h2>Both cards, read {long(last)}</h2>
+<div class="tablewrap"><table><thead><tr><th>Card</th><th>Chase's public page</th><th>Refer-a-friend page</th><th>Difference</th></tr></thead><tbody>{table}</tbody></table></div>
+<p>{esc(change_line)}</p>
+<h2>Every reading</h2>
+<div class="tablewrap"><table><thead><tr><th>Read on</th><th>Preferred, public</th><th>Preferred, referral</th><th>Reserve, public</th><th>Reserve, referral</th></tr></thead><tbody>{hist}</tbody></table></div>
+<p>Figures are bonus points. A day is missing when a page could not be read.</p>
+<h2>How this is read</h2>
+<p>Once a day a script opens Chase's public pages for the two cards and the refer-a-friend page this site links to, and records the welcome offer sentence from each. Nothing is typed in or estimated. Annual fees, eligibility and what counts as spending are on these pages: <a href="{BASE}chase-sapphire-referral-vs-public-offer/">referral against public offer</a>, <a href="{BASE}chase-sapphire-bonus-eligibility-2026/">who can get the bonus</a>, <a href="{BASE}chase-sapphire-welcome-bonus-spending-requirement/">the spending requirement</a>.</p>
+<h2>Questions</h2>
+{"".join(f"<h3>{esc(q)}</h3><p>{esc(a)}</p>" for q, a in faq)}
+<h2>Sources</h2>
+<ul><li><a rel="nofollow" href="https://creditcards.chase.com/rewards-credit-cards/sapphire/preferred">Chase: Sapphire Preferred</a></li><li><a rel="nofollow" href="https://creditcards.chase.com/rewards-credit-cards/sapphire/reserve">Chase: Sapphire Reserve</a></li><li>Chase refer-a-friend page (the button above)</li></ul>
+{cta_html(["chase"])}"""
+    ld = [{"@context": "https://schema.org", "@type": "Article", "headline": title, "description": desc,
+           "dateModified": last, "datePublished": first, "mainEntityOfPage": SITE + CARD_PATH,
+           "author": {"@type": "Organization", "name": NAME, "url": SITE + "about/"},
+           "publisher": {"@type": "Organization", "name": NAME, "url": SITE}},
+          {"@context": "https://schema.org", "@type": "FAQPage",
+           "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faq]}]
+    content = (f'<div class="wrap narrow"><nav class="crumbs" aria-label="Breadcrumb"><a href="{BASE}">Home</a> <span>/</span> '
+               f'<a href="{BASE}chase-sapphire/">Chase Sapphire</a></nav><article class="prose"><h1>{esc(title)}</h1>'
+               f'<p class="meta"><span>Offers read {long(last)}</span><span><a href="{BASE}how-we-check-facts/">How we check facts</a></span></p>'
+               f'{body}</article></div>')
+    write(CARD_PATH + "index.html", layout(f"{title} | {NAME}", desc, content, CARD_PATH,
+                                           "".join(f'<script type="application/ld+json">{json.dumps(x)}</script>' for x in ld)
+                                           + f'<link rel="alternate" type="text/markdown" href="{BASE}{CARD_PATH}index.md">', og_type="article"))
+    write(CARD_PATH + "index.md",
+          f"# {title}\n\nSource: {SITE}{CARD_PATH}\nOffers read: {last}\nPublisher: {NAME} (independent; this page carries a disclosed referral link)\n\n"
+          f"{answer}\n\n{change_line}\n\n" + "\n".join(f"- {c}: public {say(now.get((c, 'public')))}; referral {say(now.get((c, 'referral')))}. {verdict(c)}" for c in cards) + "\n")
+    return title, desc
+
+
 def rate_history_page():
     """One page with every store's readings, plus the raw file, so the history can be cited and linked."""
     import csv
@@ -1214,7 +1299,8 @@ b.addEventListener('click',function(){{try{{localStorage.setItem('wtf_noga','1')
     has_hist = rate_history_page()
     hilo = hilo_page()
     after = after_page()
-    statics = (["rakuten-rate-history/"] if has_hist else []) + ([HILO_PATH] if hilo else []) + ([AFTER_PATH] if after else []) + ["", "offers/", "fee-calculator/", "about/", "how-we-check-facts/", "disclosure/", "privacy/", "cookies/", "contact/"] + [t["slug"] + "/" for k, t in TOPICS.items() if k in LIVE_TOPICS]
+    card = card_offer_page()
+    statics = (["rakuten-rate-history/"] if has_hist else []) + ([HILO_PATH] if hilo else []) + ([AFTER_PATH] if after else []) + ([CARD_PATH] if card else []) + ["", "offers/", "fee-calculator/", "about/", "how-we-check-facts/", "disclosure/", "privacy/", "cookies/", "contact/"] + [t["slug"] + "/" for k, t in TOPICS.items() if k in LIVE_TOPICS]
     urls = [(u, today) for u in statics] + [(p["slug"] + "/", p.get("checked", today)) for p in pages]
     sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(
         f"<url><loc>{SITE}{u}</loc><lastmod>{d}</lastmod></url>\n" for u, d in urls) + "</urlset>\n"
@@ -1235,6 +1321,8 @@ b.addEventListener('click',function(){{try{{localStorage.setItem('wtf_noga','1')
         llms += f"- [{hilo[0]}]({SITE}{HILO_PATH}): {hilo[1]} Rebuilt every day from the same readings.\n\n"
     if after:
         llms += f"- [{after[0]}]({SITE}{AFTER_PATH}): {after[1]} Rebuilt every day from the same readings.\n\n"
+    if card:
+        llms += f"- [{card[0]}]({SITE}{CARD_PATH}): {card[1]} Rebuilt every day from a new reading.\n\n"
     llms += f"## About\n\n- [Current referral offers]({SITE}offers/)\n- [Annual fee calculator]({SITE}fee-calculator/)\n- [How we check facts]({SITE}how-we-check-facts/)\n- [How we earn]({SITE}disclosure/)\n"
     llms += f"\nFull text of every page in one file: {SITE}llms-full.txt. Each page also has a Markdown copy at its URL plus index.md.\n"
     write("llms.txt", llms)

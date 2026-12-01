@@ -1,0 +1,12 @@
+# Chase Sapphire Preferred and Reserve bonus today: public offer against referral offer, read every morning
+
+Source: https://itsworththefee.com/chase-sapphire-bonus-today/
+Offers read: 2026-12-01
+Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
+
+On December 1, 2026, Chase's public page for the Sapphire Preferred showed 75,000 points after $5,000 of purchases in the first 3 months, and a refer-a-friend page showed 75,000 points after $5,000 of purchases in the first 3 months. The same on both pages. For the Sapphire Reserve the public page showed 100,000 points after $6,000 of purchases in the first 3 months and the referral page showed 100,000 points.
+
+No figure has changed since the first reading on December 1, 2026.
+
+- Chase Sapphire Preferred: public 75,000 points after $5,000 of purchases in the first 3 months; referral 75,000 points after $5,000 of purchases in the first 3 months. The same on both pages.
+- Chase Sapphire Reserve: public 100,000 points after $6,000 of purchases in the first 3 months; referral 100,000 points. The same on both pages.

@@ -6,6 +6,8 @@ Publisher: Worth the Fee (independent; some pages end with a disclosed referral 
 
 Often, but not always. On November 20, 2026 the Sapphire Preferred referral page and Chase's public page showed the same bonus, 75,000 points after $5,000 of purchases in three months. The two have differed for days or weeks in the past, and no current in-branch offer could be confirmed.
 
+Both offers are read again every morning and kept with every earlier reading on [Chase Sapphire bonus today](/chase-sapphire-bonus-today/).
+
 This page is information, not financial advice.
 
 ## The three routes on November 20, 2026

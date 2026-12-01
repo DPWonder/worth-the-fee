@@ -6,6 +6,7 @@ cd "$(dirname "$0")"
 git pull -q --rebase --autostash origin main 2>/dev/null || echo "Could not pull first; continuing."
 # Once a day, read today's Rakuten store rates into the tracker page (skipped quietly if Rakuten cannot be read).
 grep -q "^$(date +%F)," research/rakuten-rates.csv 2>/dev/null || .venv/bin/python rates.py >/dev/null 2>&1 || echo "Rate tracker not refreshed today."
+grep -q "^$(date +%F)," research/card-offers.csv 2>/dev/null || .venv/bin/python offers.py >/dev/null 2>&1 || echo "Card offers not refreshed today."
 .venv/bin/python check.py
 .venv/bin/python build.py
 git add -A
