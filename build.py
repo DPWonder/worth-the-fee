@@ -641,6 +641,16 @@ def store_freshness_problems(pages):
     return out
 
 
+def read_time(day):
+    """' at about 5:21 AM Pacific time' for a day whose reading time was recorded (research/read-times.json), else ''."""
+    try:
+        t = json.loads((ROOT / "research" / "read-times.json").read_text()).get(day)
+        h, m = map(int, t.split(":"))
+    except Exception:
+        return ""
+    return f" at about {h % 12 or 12}:{m:02d} {'AM' if h < 12 else 'PM'} Pacific time"
+
+
 def home_rates_html():
     """Home page block: the ten highest Rakuten rates in today's reading, with where each stands, and the join button."""
     if not STORE_RATES:
@@ -670,7 +680,7 @@ def home_rates_html():
     trs = "".join(f'<tr><td><a href="{BASE}{slug}/">{esc(store)}</a></td><td>{go_rate("rakuten", rate)}{rate_badges(hkey(slug), day)}</td><td>{stand(slug)}</td></tr>'
                   for slug, store, rate in top)
     return (f'<section class="all homerates"><div class="wrap"><h2>Highest Rakuten cash back rates today</h2>'
-            f'<p>Read from Rakuten\'s own store pages on {d.strftime("%B %-d, %Y")}. The ten highest headline rates among the '
+            f'<p>Read from Rakuten\'s own store pages on {d.strftime("%B %-d, %Y")}{read_time(d.isoformat())}. The ten highest headline rates among the '
             f'stores we read every day. "Up to" means the top category; most items earn less, and a rate can change within a day.</p>{TABLE_NOTE}'
             f'<div class="tablewrap"><table><thead><tr><th>Store</th><th>Rate on {d.strftime("%b %-d")}</th><th>Against our daily readings</th></tr></thead><tbody>{trs}</tbody></table></div>'
             f'<p><a href="{BASE}rakuten-cash-back-rates-today-by-store/">Today\'s rate at every store</a> &middot; '

@@ -5,6 +5,7 @@ content/rakuten-cash-back-rates-today-by-store.md. Run once a day before build.p
 import csv
 import datetime
 import html
+import json
 import re
 import urllib.request
 from concurrent.futures import ThreadPoolExecutor
@@ -12,6 +13,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).parent
 HIST = ROOT / "research" / "rakuten-rates.csv"
+TIMES = ROOT / "research" / "read-times.json"
 PAGE = ROOT / "content" / "rakuten-cash-back-rates-today-by-store.md"
 UA = ("Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 "
       "(KHTML, like Gecko) Chrome/130.0 Safari/537.36")
@@ -194,6 +196,12 @@ def main():
         w = csv.DictWriter(f, fieldnames=["date", "store", "rate"])
         w.writeheader()
         w.writerows(hist)
+    # The clock time of each day's reading (Pacific), so pages can say when the rates were read, not only the day.
+    times = json.loads(TIMES.read_text()) if TIMES.exists() else {}
+    now = datetime.datetime.now()
+    times[today.isoformat()] = now.strftime("%H:%M")
+    clock = now.strftime("%-I:%M %p")
+    TIMES.write_text(json.dumps(times, indent=0, sort_keys=True) + "\n")
 
     days = sorted({h["date"] for h in hist})
     prev_day = days[-2] if len(days) > 1 else None
@@ -237,7 +245,7 @@ cta: rakuten
 checked: {today.isoformat()}
 ---
 
-On {long_date}, the highest headline Rakuten rates among {n} large stores read were {top_txt}. The table below lists every store read, the rate shown on its Rakuten page that day, and whether it moved since the last reading.
+On {long_date}, the highest headline Rakuten rates among {n} large stores read were {top_txt}. The table below lists every store read, the rate shown on its Rakuten page that day, and whether it moved since the last reading. The reading was taken at about {clock} Pacific time.
 
 This page is information, not financial advice. Rates change daily, and sometimes within a day, so the rate on Rakuten at the moment you activate is the one that counts.
 

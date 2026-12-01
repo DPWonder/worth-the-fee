@@ -25,6 +25,7 @@ JS_FILE = ROOT / "extras_tools.js"
 JS_OUT = "tools.js"
 PAYOUT_SLUG = "rakuten-when-do-you-get-paid"
 ICS_OUT = "rakuten-payout-dates.ics"
+ICS_PRESS = """ onclick="try{gtag('event','calendar_add',{page_path:location.pathname})}catch(e){}\""""
 ICS_LINK = "Add Rakuten's payout dates to your calendar (.ics)"
 QUICK = (50, 100, 250, 500)
 MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November",
@@ -238,7 +239,7 @@ def _calendar(b):
     with open(b.OUT / ICS_OUT, "w", newline="") as out:   # the line ends are written as they are: CRLF
         out.write(ics_text(dates, checked, b.SITE + PAYOUT_SLUG + "/", b.DOMAIN, b.NAME, note))
     if ICS_OUT not in page:
-        link = f'<p class="icslink"><a href="{b.BASE}{ICS_OUT}">{html.escape(ICS_LINK, quote=False)}</a></p>'
+        link = f'<p class="icslink"><a href="{b.BASE}{ICS_OUT}"{ICS_PRESS}>{html.escape(ICS_LINK, quote=False)}</a></p>'
         f.write_text(page[:m.end()] + "\n" + link + page[m.end():])
     return len(dates)
 
