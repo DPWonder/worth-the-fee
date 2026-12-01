@@ -1755,6 +1755,28 @@ def sale_today_page():
         peak_line = ""
     next_line = (f"Rakuten's promotions page gave no date for a coming event on {long(last)}, and this page does not forecast one. "
                  + (peak_line or head_line))
+    # sale events Rakuten's own blog names with dates, each row read on the day in its "read" column; rendered as stated
+    named, named_html, named_md = [], "", ""
+    try:
+        named = sorted((r for r in csv.DictReader((ROOT / "research" / "rakuten-named-events.csv").open())
+                        if r.get("event") and r.get("source") and all(re.fullmatch(r"\d{4}-\d\d-\d\d", r.get(k) or "") for k in ("starts", "ends", "read")) and r["ends"] < last),
+                       key=lambda r: r["starts"])
+    except Exception:
+        named = []
+    if named:
+        yr = sorted({r["starts"][:4] for r in named})[-1]
+        named = [r for r in named if r["starts"][:4] == yr]
+        named_html = (f'<h2>Named Rakuten sale events in {yr}, as stated by Rakuten</h2><p>These are the events that Rakuten\'s own blog names with '
+                      f'dates in {yr} and that had ended by {long(last)}. The dates and the cash back wording are Rakuten\'s, from the post linked in each '
+                      'row; this site did not read store rates on those days unless the day is in the table above. Nothing here is a forecast '
+                      'of a coming event.</p><div class="tablewrap"><table><thead><tr><th>Event name</th><th>Dates stated</th>'
+                      '<th>What Rakuten stated</th><th>Source</th><th>Read on</th></tr></thead><tbody>'
+                      + "".join(f"<tr><td>{esc(r['event'])}</td><td>{long(r['starts'])} to {long(r['ends'])}</td><td>{esc(r.get('stated', ''))}</td>"
+                                f'<td><a rel="nofollow" href="{esc(r["source"])}">Rakuten blog post</a></td><td>{long(r["read"])}</td></tr>' for r in named)
+                      + "</tbody></table></div>")
+        named_md = (f"## Named Rakuten sale events in {yr}, as stated by Rakuten\n\n"
+                    + "\n".join(f"- {r['event']}: {r['starts']} to {r['ends']}. {r.get('stated', '')} Source: {r['source']} (read {r['read']})." for r in named)
+                    + "\n\n")
     faq = [("Is Rakuten having a double cash back or 15% cash back sale today?", f"{s1} {count_line}"),
            ("How many stores are at 10% cash back or more on Rakuten today?", s2 if today else count_line),
            ("When is the next Rakuten Big Give Week or double cash back sale?", next_line)]
@@ -1767,6 +1789,7 @@ def sale_today_page():
 <h2>Every day read</h2>
 <div class="tablewrap"><table><thead><tr><th>Day read</th><th>Promotions page headline</th><th>Stores stated</th><th>End date stated</th><th>Our stores at 10% or more</th><th>Our stores at 15% or more</th></tr></thead><tbody>{hist}</tbody></table></div>
 <p>"Not read" means that source was not read that day; the promotions page has been read since {long(first)}. "None stated" means the page was read and gave no such figure. A rate counts toward 10% or 15% on its headline, including "up to" rates, where most items earn less.</p>
+{named_html}
 <h2>How this is read</h2>
 <p>Once a day a script opens Rakuten's public promotions page and records the heading of its first section word for word, the store count shown beside it and an end date if one is given. It also counts, in that morning's reading of each store's own Rakuten page, how many stores show 10% or more and 15% or more. Nothing is typed in, estimated or forecast: an event name, a date or a count that the page does not state is left blank. See <a href="{BASE}rakuten-cash-back-rates-today-by-store/">today's rate at every store read</a> and the <a href="{BASE}rakuten-rate-history/">rate history for every store</a>.</p>
 <h2>Questions</h2>
@@ -1794,7 +1817,7 @@ def sale_today_page():
         f"stores at 10% or more {cell(d, 0)}; at 15% or more {cell(d, 1)}." for d in days[:90])
     write(SALE_PATH + "index.md",
           f"# {title}\n\nSource: {SITE}{SALE_PATH}\nPromotions page read: {last}\nPublisher: {NAME} (independent; this page carries a disclosed referral link)\n\n"
-          f"{answer}\n\n{head_line} {peak_line}\n\n## Every day read\n\n{md_rows}\n\n## Questions\n\n"
+          f"{answer}\n\n{head_line} {peak_line}\n\n## Every day read\n\n{md_rows}\n\n{named_md}## Questions\n\n"
           + "\n\n".join(f"**{q}**\n{a}" for q, a in faq) + "\n")
     return title, desc
 
@@ -1833,17 +1856,82 @@ def rate_history_page():
         trs += (f"<tr><td>{name}</td><td>{esc(h[-1][1])}</td><td>{esc(hi[1])} ({nice(hi[0])})</td>"
                 f"<td>{esc(h[0][1])} ({nice(h[0][0])})</td><td>{changes}</td><td>{len(h)}</td></tr>")
     first, last = date.fromisoformat(days[0]), date.fromisoformat(days[-1])
+    # the short answer, the widest swings and the questions: all computed from the file on every build
+    full = lambda d: date.fromisoformat(d).strftime("%B %-d, %Y")
+    span = (last - first).days + 1
+    every = "every morning" if len(days) == span else f"on {len(days)} of the {span} mornings since"
+    newest_n = sum(1 for r in rows if r["date"] == days[-1])
+    first_n = sum(1 for r in rows if r["date"] == days[0])
+    swings = []
+    for store, h in by.items():
+        h = sorted(h)
+        # only stores whose every reading is a percentage or "None" (no cash back, counted as 0%); dollar readings are left out
+        if any(num(r) < 0 and r != "None" for _, r in h):
+            continue
+        val = lambda x: max(num(x[1]), 0.0)
+        lo, hi = min(h, key=val), max(h, key=val)
+        if val(hi) > val(lo):
+            swings.append((val(hi) - val(lo), store, lo, hi))
+    swings.sort(key=lambda x: (-x[0], x[1].lower()))
+    pts = lambda v: f"{v:g} percentage point{'' if v == 1 else 's'}"
+    changed = sum(1 for h in by.values() if len({r for _, r in h}) > 1)
+    total_changes = sum(sum(1 for i in range(1, len(h)) if h[i][1] != h[i - 1][1]) for h in (sorted(v) for v in by.values()))
+    a1 = (f"Since {full(days[0])}, this page has recorded Rakuten's headline cash back rate {every}: {len(rows)} readings of "
+          f"{len(by)} stores over {len(days)} days, the newest on {full(days[-1])}, when {newest_n} stores were read "
+          f"({first_n} on the first day).")
+    if swings:
+        w = swings[0]
+        a2 = (f" The widest swing recorded so far is at {w[1]}: a low of {w[2][1]} (first read {full(w[2][0])}) and a high of {w[3][1]} "
+              f"(first read {full(w[3][0])}), {pts(w[0])} apart.")
+        swing_answer = (f"In these readings, {w[1]}: its lowest headline rate was {w[2][1]} (first read {full(w[2][0])}) and its highest was "
+                        f"{w[3][1]} (first read {full(w[3][0])}), a gap of {pts(w[0])}. Readings began on {full(days[0])}, so earlier rates are not covered.")
+    else:
+        a2 = " No store's headline rate has differed between readings so far."
+        swing_answer = f"No store's headline rate has differed between readings since {full(days[0])}."
+    a3 = (f" {changed} of the {len(by)} stores showed more than one headline rate in that time; the other {len(by) - changed} read the same "
+          f"every day they were read.")
+    answer = a1 + a2 + a3
+    def srow(x):
+        name = esc(x[1])
+        if page_slug(x[1]):
+            name = f'<a href="{BASE}{page_slug(x[1])}/">{name}</a>'
+        return (f"<tr><td>{name}</td><td>{esc(x[2][1])}</td><td>{full(x[2][0])}</td><td>{esc(x[3][1])}</td><td>{full(x[3][0])}</td>"
+                f"<td>{x[0]:g}</td></tr>")
+    swing_html = ""
+    swing_md = ""
+    if swings:
+        swing_html = (f'<h2>Biggest swings recorded so far</h2><p>The {min(10, len(swings))} stores with the widest gap between their lowest and highest '
+                      f'headline rate in the readings from {full(days[0])} to {full(days[-1])}. Each date is the first day that rate was read.</p>'
+                      '<div class="tablewrap"><table><thead><tr><th>Store</th><th>Lowest reading</th><th>First read</th><th>Highest reading</th>'
+                      f'<th>First read</th><th>Gap (points)</th></tr></thead><tbody>{"".join(srow(x) for x in swings[:10])}</tbody></table></div>'
+                      '<p>The gap compares headline numbers only: "Up to" rates count at their stated maximum, where most items earn less, and "None" '
+                      'counts as 0%. Stores with a dollar reading on any day are left out of this table. It covers only the days read, so a rate '
+                      'that rose and fell between two readings is not in it.</p>')
+        swing_md = ("## Biggest swings recorded so far\n\n| Store | Lowest reading | First read | Highest reading | First read | Gap (points) |\n|---|---|---|---|---|---|\n"
+                    + "\n".join(f"| {x[1]} | {x[2][1]} | {x[2][0]} | {x[3][1]} | {x[3][0]} | {x[0]:g} |" for x in swings[:10]) + "\n\n")
+    faq = [("How far back does this Rakuten cash back rate history go?",
+            f"The first reading was taken on {full(days[0])} and the newest on {full(days[-1])}: {len(rows)} readings of {len(by)} stores over "
+            f"{len(days)} days. Rates before {full(days[0])} are not in this file."),
+           ("Which store's Rakuten cash back rate has changed the most?", swing_answer),
+           ("How often do Rakuten cash back rates change?",
+            f"Between {full(days[0])} and {full(days[-1])}, {changed} of the {len(by)} stores read showed more than one headline rate, and "
+            f"{len(by) - changed} showed the same rate on every reading. Across all stores the headline rate differed from the previous reading "
+            f"{total_changes} time{'' if total_changes == 1 else 's'}. Rates are read once a day, so a change within a day is not counted.")]
     title = "Rakuten cash back rate history by store"
     desc = (f"Daily readings of Rakuten's headline cash back rate at {len(by)} stores since {first.strftime('%B %-d, %Y')}: "
             f"latest, highest seen and how often each changed. Free to download.")
     body = f"""
 <p class="lede">The headline Rakuten cash back rate at {len(by)} large stores, read from each store's page on rakuten.com once a day since {first.strftime('%B %-d, %Y')}. Newest reading: {last.strftime('%B %-d, %Y')}. {len(rows)} readings over {len(days)} days so far.</p>
 <p>This page is information, not financial advice. A rate can change within a day, and Rakuten's terms say rates may differ between members, so the rate shown when you activate is the one that counts.</p>
+{swing_html}
+<h2>Every store read</h2>
 <div class="tablewrap"><table><thead><tr><th>Store</th><th>Latest</th><th>Highest seen</th><th>First reading</th><th>Changes</th><th>Days read</th></tr></thead><tbody>{trs}</tbody></table></div>
 <h2>How the readings are taken</h2>
 <p>Once a day a script opens each store's public page on rakuten.com and records the headline rate in the page title, such as "Up to 8%" or "2%". "None" means the page said the store offers no cash back that day. A store is missing for a day when its page could not be read. Category rates and exclusions are not in this file; each store's own page here lists them as read on its checked date.</p>
 <h2>Use the data</h2>
 <p>The full history is one plain file: <a href="{BASE}data/rakuten-rates.csv">rakuten-rates.csv</a> (columns: date, store, rate), also kept on <a rel="noopener" href="https://github.com/DPWonder/rakuten-cash-back-rates">GitHub</a> and updated there every morning. You may quote or chart it (CC BY 4.0); please link to this page as the source. For today's rates with what changed since yesterday, see <a href="{BASE}rakuten-cash-back-rates-today-by-store/">Rakuten rates today, by store</a>.</p>
+<h2>Questions</h2>
+{"".join(f"<h3>{esc(q)}</h3><p>{esc(a)}</p>" for q, a in faq)}
 {press_note_html()}
 <p class="disclosure">Worth the Fee earns from referral links on its site. <a href="{BASE}disclosure/">How we earn</a>.</p>"""
     ld = {"@context": "https://schema.org", "@type": "Dataset", "name": title, "description": desc,
@@ -1851,17 +1939,30 @@ def rate_history_page():
           "creator": {"@type": "Organization", "name": NAME, "url": SITE}, "isAccessibleForFree": True,
           "distribution": [{"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": SITE + "data/rakuten-rates.csv"}],
           "license": "https://creativecommons.org/licenses/by/4.0/", "sameAs": "https://github.com/DPWonder/rakuten-cash-back-rates"}
-    content = f'<div class="wrap narrow"><article class="prose"><h1>{esc(title)}</h1>{mini_cta(["rakuten"])}{body}</article></div>'
+    art = [{"@context": "https://schema.org", "@type": "Article", "headline": title, "description": desc,
+            "dateModified": days[-1], "datePublished": days[0], "mainEntityOfPage": SITE + "rakuten-rate-history/",
+            "author": {"@type": "Organization", "name": NAME, "url": SITE + "about/"},
+            "publisher": {"@type": "Organization", "name": NAME, "url": SITE}},
+           {"@context": "https://schema.org", "@type": "FAQPage",
+            "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faq]}]
+    art = gen_ld(art, "rakuten")
+    content = (f'<div class="wrap narrow"><nav class="crumbs" aria-label="Breadcrumb"><a href="{BASE}">Home</a> <span>/</span> '
+               f'<a href="{BASE}rakuten/">Rakuten</a></nav><article class="prose"><h1>{esc(title)}</h1>'
+               f'<div class="answer"><p class="eyebrow">The short answer</p><p>{esc(answer)}</p></div>'
+               f'{mini_cta(["rakuten"])}{body}</article></div>')
     write("rakuten-rate-history/index.html", layout(f"{title} | {NAME}", desc, content, "rakuten-rate-history/",
-                                                    f'<script type="application/ld+json">{json.dumps(ld)}</script>'
+                                                    "".join(f'<script type="application/ld+json">{json.dumps(x)}</script>' for x in art)
+                                                    + f'<script type="application/ld+json">{json.dumps(ld)}</script>'
                                                     f'<link rel="alternate" type="text/markdown" href="{BASE}rakuten-rate-history/index.md">'))
     write("rakuten-rate-history/index.md",
           f"# {title}\n\nSource: {SITE}rakuten-rate-history/\nRates read: {days[-1]}\nPublisher: {NAME} (independent; this page carries a disclosed referral link)\n\n"
           f"The headline Rakuten cash back rate at {len(by)} large stores, read from each store's page on rakuten.com once a day since "
           f"{first.strftime('%B %-d, %Y')}. Newest reading: {last.strftime('%B %-d, %Y')}. {len(rows)} readings over {len(days)} days so far.\n\n"
+          f"{answer}\n\n{swing_md}## Every store read\n\n"
           f"| Store | Latest | Highest seen | First reading | Changes | Days read |\n|---|---|---|---|---|---|\n" + "\n".join(md_rows)
           + f"\n\n## Use the data\n\n- Every reading (CSV; columns date, store, rate): {SITE}data/rakuten-rates.csv\n"
-          f"- Today's readings in one file (JSON): {SITE}data/latest.json\n- License: CC BY 4.0. Credit as: Source: {CREDIT}\n")
+          f"- Today's readings in one file (JSON): {SITE}data/latest.json\n- License: CC BY 4.0. Credit as: Source: {CREDIT}\n"
+          + "\n## Questions\n\n" + "\n\n".join(f"**{q}**\n{a}" for q, a in faq) + "\n")
     return desc
 
 
