@@ -847,6 +847,137 @@ def card_offer_page():
     return title, desc
 
 
+SALE_PATH = "is-rakuten-having-a-sale-today/"
+
+
+def sale_today_page():
+    """Whether Rakuten states a sitewide event today, as read by events.py from Rakuten's public promotions page, with how
+    many tracked stores are at 10% and 15% or more against the previous readings. Built from research/rakuten-events.csv
+    and research/rakuten-rates.csv on every build. Only what the readings show; no forecast."""
+    import csv
+    f = ROOT / "research" / "rakuten-events.csv"
+    if not f.exists():
+        return False
+    ev = {r["date"]: r for r in csv.DictReader(f.open()) if r.get("headline")}
+    if not ev:
+        return False
+    long = lambda d: date.fromisoformat(d).strftime("%B %-d, %Y")
+    # tracked stores at 10% or more and at 15% or more, for every day in the rates file
+    per = {}
+    try:
+        for r in csv.DictReader(open(ROOT / "research" / "rakuten-rates.csv")):
+            c = per.setdefault(r["date"], [0, 0, 0])
+            p = _pct(r["rate"]) or 0.0
+            c[0] += p >= 10
+            c[1] += p >= 15
+            c[2] += 1
+    except Exception:
+        pass
+    last, first = max(ev), min(ev)
+    e = ev[last]
+    head, stores, ends = e["headline"], e.get("stores_stated", ""), e.get("ends", "")
+    share = lambda k, n: f"{round(100 * k / n)}%"
+    rate_named = re.search(r"\d+(?:\.\d+)?%|\b(?:double|triple)\b", head, re.I)
+    if rate_named:
+        s1 = (f'Yes: on {long(last)}, Rakuten\'s own promotions page is headed "{head}"'
+              + (f' and counts "{stores}"' if stores else "")
+              + (f", with an end date of {long(ends)}." if ends else ", with no end date stated."))
+    else:
+        s1 = (f'On {long(last)}, Rakuten\'s own promotions page names no cash back rate in its first heading, which reads "{head}"'
+              + (f", with an end date of {long(ends)}." if ends else "."))
+    today = per.get(last)
+    before = [d for d in sorted(per) if d < last][-7:]
+    if today:
+        n10, n15, n = today
+        s2 = (f"Of the {n} stores this site read that morning, {n10} ({share(n10, n)}) showed 10% cash back or more "
+              f"and {n15} ({share(n15, n)}) showed 15% or more")
+        if before:
+            a10 = sum(per[d][0] / per[d][2] for d in before) / len(before)
+            a15 = sum(per[d][1] / per[d][2] for d in before) / len(before)
+            k = len(before)
+            s2 += (f", against an average of {round(100 * a10)}% and {round(100 * a15)}% of stores read over the previous "
+                   f"{k} reading{'' if k == 1 else 's'}.")
+        else:
+            s2 += "; there is no earlier reading to compare yet."
+        count_line = f"{n10} of {n} stores read showed 10% or more and {n15} showed 15% or more."
+    else:
+        s2 = "Store rates were not read that morning, so there is no count of stores at 10% or 15% for the day."
+        count_line = "Store rates were not read that morning."
+    answer = s1 + " " + s2
+    title = "Is Rakuten having a double cash back sale today? Read every morning"
+    desc = f'Read {long(last)}: Rakuten\'s promotions page is headed "{head}". {count_line}'
+    # every day read, newest first
+    days = sorted(set(per) | set(ev), reverse=True)
+    def cell(d, i):
+        return f"{per[d][i]} of {per[d][2]}" if d in per else "not read"
+    hist = "".join(
+        f"<tr><td>{long(d)}</td><td>{esc(ev[d]['headline']) if d in ev else 'not read'}</td>"
+        f"<td>{esc(ev[d].get('stores_stated') or 'none stated') if d in ev else 'not read'}</td>"
+        f"<td>{esc(long(ev[d]['ends']) if ev[d].get('ends') else 'none stated') if d in ev else 'not read'}</td>"
+        f"<td>{cell(d, 0)}</td><td>{cell(d, 1)}</td></tr>" for d in days[:90])
+    # what the readings show so far: the days with the largest share of stores at each level, and headline changes
+    def peak(i):
+        d = max(per, key=lambda x: (per[x][i] / per[x][2], x))
+        return f"{long(d)} ({per[d][i]} of {per[d][2]} stores read)"
+    evdays = sorted(ev)
+    changes = [d for a, d in zip(evdays, evdays[1:]) if ev[d]["headline"] != ev[a]["headline"]]
+    if changes:
+        head_line = (f"The promotions page headline last changed on {long(changes[-1])}, "
+                     f'from "{ev[evdays[evdays.index(changes[-1]) - 1]]["headline"]}" to "{ev[changes[-1]]["headline"]}".')
+    elif len(evdays) > 1:
+        head_line = f'The promotions page headline has read "{head}" on every reading since {long(first)}.'
+    else:
+        head_line = f"The promotions page was first read on {long(first)}, so there is no earlier headline to compare yet."
+    if per:
+        rfirst = min(per)
+        peak_line = (f"In store readings going back to {long(rfirst)}, the day with the largest share of stores at 15% or more was "
+                     f"{peak(1)}, and at 10% or more it was {peak(0)}.")
+    else:
+        peak_line = ""
+    next_line = (f"Rakuten's promotions page gave no date for a coming event on {long(last)}, and this page does not forecast one. "
+                 + (peak_line or head_line))
+    faq = [("Is Rakuten having a double cash back or 15% cash back sale today?", f"{s1} {count_line}"),
+           ("How many stores are at 10% cash back or more on Rakuten today?", s2 if today else count_line),
+           ("When is the next Rakuten Big Give Week or double cash back sale?", next_line)]
+    body = f"""
+<div class="answer"><p class="eyebrow">The short answer</p><p>{esc(answer)}</p></div>
+{mini_cta(["rakuten"])}
+<p>This page is information, not financial advice. The headline is quoted as Rakuten states it; the store counts cover only the stores this site reads each morning, not every store on Rakuten. Rates can change during the day, so the rate on the store's Rakuten page when you activate is the one that counts.</p>
+<h2>What the readings show so far</h2>
+<p>{esc(head_line)} {esc(peak_line)}</p>
+<h2>Every day read</h2>
+<div class="tablewrap"><table><thead><tr><th>Day read</th><th>Promotions page headline</th><th>Stores stated</th><th>End date stated</th><th>Our stores at 10% or more</th><th>Our stores at 15% or more</th></tr></thead><tbody>{hist}</tbody></table></div>
+<p>"Not read" means that source was not read that day; the promotions page has been read since {long(first)}. "None stated" means the page was read and gave no such figure. A rate counts toward 10% or 15% on its headline, including "up to" rates, where most items earn less.</p>
+<h2>How this is read</h2>
+<p>Once a day a script opens Rakuten's public promotions page and records the heading of its first section word for word, the store count shown beside it and an end date if one is given. It also counts, in that morning's reading of each store's own Rakuten page, how many stores show 10% or more and 15% or more. Nothing is typed in, estimated or forecast: an event name, a date or a count that the page does not state is left blank. See <a href="{BASE}rakuten-cash-back-rates-today-by-store/">today's rate at every store read</a> and the <a href="{BASE}rakuten-rate-history/">rate history for every store</a>.</p>
+<h2>Questions</h2>
+{"".join(f"<h3>{esc(q)}</h3><p>{esc(a)}</p>" for q, a in faq)}
+<h2>Sources</h2>
+<ul><li><a rel="nofollow" href="{esc(e.get('page') or 'https://www.rakuten.com/f/promotion')}">Rakuten: latest cash back deals and promotions</a></li><li><a rel="nofollow" href="https://www.rakuten.com/stores/all">Rakuten: all stores</a></li><li><a href="{BASE}rakuten-rate-history/">This site's daily store readings</a></li></ul>
+{cta_html(["rakuten"])}"""
+    ld = [{"@context": "https://schema.org", "@type": "Article", "headline": title, "description": desc,
+           "dateModified": last, "datePublished": first, "mainEntityOfPage": SITE + SALE_PATH,
+           "author": {"@type": "Organization", "name": NAME, "url": SITE + "about/"},
+           "publisher": {"@type": "Organization", "name": NAME, "url": SITE}},
+          {"@context": "https://schema.org", "@type": "FAQPage",
+           "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faq]}]
+    content = (f'<div class="wrap narrow"><nav class="crumbs" aria-label="Breadcrumb"><a href="{BASE}">Home</a> <span>/</span> '
+               f'<a href="{BASE}rakuten/">Rakuten</a></nav><article class="prose"><h1>{esc(title)}</h1>'
+               f'<p class="meta"><span>Promotions page read {long(last)}</span><span><a href="{BASE}how-we-check-facts/">How we check facts</a></span></p>'
+               f'{body}</article></div>')
+    write(SALE_PATH + "index.html", layout(f"{title} | {NAME}", desc, content, SALE_PATH,
+                                           "".join(f'<script type="application/ld+json">{json.dumps(x)}</script>' for x in ld)
+                                           + f'<link rel="alternate" type="text/markdown" href="{BASE}{SALE_PATH}index.md">', og_type="article"))
+    md_rows = "\n".join(
+        f"- {d}: headline {chr(34) + ev[d]['headline'] + chr(34) if d in ev else 'not read'}; "
+        f"stores at 10% or more {cell(d, 0)}; at 15% or more {cell(d, 1)}." for d in days[:90])
+    write(SALE_PATH + "index.md",
+          f"# {title}\n\nSource: {SITE}{SALE_PATH}\nPromotions page read: {last}\nPublisher: {NAME} (independent; this page carries a disclosed referral link)\n\n"
+          f"{answer}\n\n{head_line} {peak_line}\n\n## Every day read\n\n{md_rows}\n\n## Questions\n\n"
+          + "\n\n".join(f"**{q}**\n{a}" for q, a in faq) + "\n")
+    return title, desc
+
+
 def rate_history_page():
     """One page with every store's readings, plus the raw file, so the history can be cited and linked."""
     import csv
@@ -1300,7 +1431,8 @@ b.addEventListener('click',function(){{try{{localStorage.setItem('wtf_noga','1')
     hilo = hilo_page()
     after = after_page()
     card = card_offer_page()
-    statics = (["rakuten-rate-history/"] if has_hist else []) + ([HILO_PATH] if hilo else []) + ([AFTER_PATH] if after else []) + ([CARD_PATH] if card else []) + ["", "offers/", "fee-calculator/", "about/", "how-we-check-facts/", "disclosure/", "privacy/", "cookies/", "contact/"] + [t["slug"] + "/" for k, t in TOPICS.items() if k in LIVE_TOPICS]
+    sale = sale_today_page()
+    statics = (["rakuten-rate-history/"] if has_hist else []) + ([HILO_PATH] if hilo else []) + ([AFTER_PATH] if after else []) + ([CARD_PATH] if card else []) + ([SALE_PATH] if sale else []) + ["", "offers/", "fee-calculator/", "about/", "how-we-check-facts/", "disclosure/", "privacy/", "cookies/", "contact/"] + [t["slug"] + "/" for k, t in TOPICS.items() if k in LIVE_TOPICS]
     urls = [(u, today) for u in statics] + [(p["slug"] + "/", p.get("checked", today)) for p in pages]
     sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(
         f"<url><loc>{SITE}{u}</loc><lastmod>{d}</lastmod></url>\n" for u, d in urls) + "</urlset>\n"
@@ -1323,6 +1455,8 @@ b.addEventListener('click',function(){{try{{localStorage.setItem('wtf_noga','1')
         llms += f"- [{after[0]}]({SITE}{AFTER_PATH}): {after[1]} Rebuilt every day from the same readings.\n\n"
     if card:
         llms += f"- [{card[0]}]({SITE}{CARD_PATH}): {card[1]} Rebuilt every day from a new reading.\n\n"
+    if sale:
+        llms += f"- [{sale[0]}]({SITE}{SALE_PATH}): {sale[1]} Rebuilt every day from a new reading.\n\n"
     llms += f"## About\n\n- [Current referral offers]({SITE}offers/)\n- [Annual fee calculator]({SITE}fee-calculator/)\n- [How we check facts]({SITE}how-we-check-facts/)\n- [How we earn]({SITE}disclosure/)\n"
     llms += f"\nFull text of every page in one file: {SITE}llms-full.txt. Each page also has a Markdown copy at its URL plus index.md.\n"
     write("llms.txt", llms)
