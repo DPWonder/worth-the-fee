@@ -1,0 +1,97 @@
+# What counts as a qualifying purchase for the Rakuten $50 bonus?
+
+Source: https://itsworththefee.com/rakuten-bonus-qualifying-purchase-what-counts/
+Facts checked: 2026-12-01
+Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
+
+A qualifying purchase is a purchase that earns cash back through Rakuten.com, the Rakuten app or the Rakuten browser extension, as Rakuten's referral terms read on December 1, 2026. For the $50 referral bonus a new member needs qualifying purchases totaling at least $50 within 90 days of joining, and Amazon.com orders, returned orders and purchases that earn no cash back do not count.
+
+This page is information, not financial advice. The button on this page is this site's own refer-a-friend link; if you join through it and qualify, the person who runs this site also gets a $50 bonus from Rakuten. The rules below apply to new members only, because the bonus is not open to anyone who already has an account.
+
+## The test in one table
+
+| Purchase | Counts toward the $50? | Where Rakuten says so |
+|---|---|---|
+| An order started at Rakuten's site, app or extension that earns cash back | Yes | Referral program terms |
+| Several smaller orders adding up to $50 | Yes | The referral FAQ says "a purchase (or a few)" |
+| Amazon.com | No | Referral program terms; music.amazon.com is the one exception |
+| A store listed at no cash back that day | No | The purchase must earn cash back |
+| An item or category the store excludes | No | Help page on missing cash back |
+| Most gift cards | No | Help page: most are excluded, select ones earn |
+| An order placed by phone, chat or customer service | No | Help page on missing cash back |
+| An order later canceled, returned or exchanged | No | Offer terms on the refer-a-friend page |
+| An order someone else pays for | No | Referral program terms |
+| An order made after the 90 days | No | Offer terms |
+| In-store purchases with a linked card | Not confirmed | The terms name the site, app and extension only |
+
+## How the $50 is measured
+
+Rakuten's offer terms ask for qualifying purchases totaling at least $50 and do not spell out how the total is counted. Its help page says taxes and shipping fees are never eligible for cash back. Whether the $50 is counted before tax and shipping is therefore not confirmed; an order whose items alone come to $50 or more avoids the question.
+
+A part of an order that falls in an excluded category earns nothing, so it is safer not to rely on it for the total. Each store's exclusions are behind the terms and exclusions link on the page Rakuten shows before it sends you to the store.
+
+## An example of a first purchase
+
+On December 1, 2026 the title of Rakuten's Best Buy page read "Up to 6% Cash Back". "Up to" means the top category; many items earn less. A new member who joined by referral and bought a $50 item there in a category that earns cash back would have:
+
+| Item | Amount |
+|---|---|
+| Qualifying purchases so far | $50 of the $50 needed |
+| Cash back on the order | At most $3.00, less in lower categories |
+| Referral bonus, once the store confirms the order | $50 |
+
+Rates change, sometimes within a day; today's readings are on [Rakuten cash back rates by store](/rakuten-cash-back-rates-today-by-store/). A store that shows no cash back on the day you buy does not move you toward the bonus at all.
+
+## Making sure the purchase is tracked
+
+A purchase that should count can still fail if Rakuten never learns of it. Rakuten's troubleshooting checklist, read on December 1, 2026, asks:
+
+1. Did you activate cash back through Rakuten before adding items to your cart?
+2. Did you check out in the same browser tab that opened from Rakuten?
+3. Did you use only coupon codes listed on Rakuten?
+4. Did you accept cookies on the store's site?
+5. Were ad blockers, VPNs and cookie blockers turned off or set up correctly?
+6. Was the item eligible, and not in an excluded category?
+7. Did you keep the order without canceling or returning it?
+
+The same page says other shopping-reward or coupon extensions can override Rakuten, and that a session left idle too long can lose its tracking. If an order does not appear, see [how long until a purchase shows up](/rakuten-how-long-until-purchase-shows-up/) and [what to do about missing cash back](/rakuten-missing-cash-back-what-to-do/).
+
+## The 90 days
+
+The referral page says the qualifying purchases must be made within 90 days of joining. The store's confirmation comes later: typically 3 to 14 weeks for online orders, and 45 to 120 days after the booking for travel. The offer terms tie the 90 days to making the purchases; whether an order made inside the 90 days but confirmed after them still counts is not stated in so many words, so it is not confirmed here.
+
+For an account opened on December 1, 2026, 90 days runs to about March 1, 2027.
+
+## The welcome bonus uses a different number
+
+A person who joins from Rakuten's own pages, with no referral, gets the welcome bonus terms instead: qualifying purchases totaling at least $25 within 90 days, with the same Amazon.com exclusion. On December 1, 2026 Rakuten's Best Buy store page showed that bonus as $10. The two cannot be combined; see [welcome bonus or referral bonus](/rakuten-welcome-bonus-vs-referral-bonus/).
+
+## Who should skip it
+
+- Anyone who already has a Rakuten account. No purchase qualifies an existing member for a new-member bonus.
+- Anyone whose next $50 of shopping will be at Amazon.com or on gift cards.
+- Anyone who would have to buy something unneeded to reach $50.
+- Anyone who is likely to return the order.
+
+How to join so the referral is recorded is on [the Rakuten referral link in December 2026](/rakuten-referral-link-december-2026/), and the wider rules are on [how the sign-up and referral bonuses work](/rakuten-50-bonus-how-it-works/).
+
+## Quick answers
+
+**What is a qualifying purchase on Rakuten?**
+A purchase that earns cash back through Rakuten.com, the Rakuten app or the browser extension. Amazon.com orders are excluded by the terms.
+
+**Does the $50 have to be one purchase?**
+No. Rakuten's referral FAQ says a purchase or a few, and the offer terms speak of purchases totaling at least $50.
+
+**Do gift cards count toward the Rakuten bonus?**
+Mostly no. Rakuten's help page says most gift cards are excluded from cash back, and a purchase must earn cash back to qualify.
+
+## Sources
+
+- [Rakuten: Refer-a-friend page and current offer terms](https://www.rakuten.com/referral)
+- [Rakuten: Referral program terms](https://www.rakuten.com/help/article/referral-program-terms-360002101348)
+- [Rakuten: Refer-a-friend program FAQ](https://www.rakuten.com/help/article/referafriend-program-faq-360002117087)
+- [Rakuten: Why didn't I earn cash back?](https://www.rakuten.com/help/article/why-didnt-i-earn-cash-back-360036367393)
+- [Rakuten: Welcome bonus terms](https://www.rakuten.com/help/article/welcome-bonus-terms)
+- [Rakuten: When will I get paid?](https://www.rakuten.com/help/article/when-will-i-get-paid-360002117667)
+- [Rakuten: Best Buy store page](https://www.rakuten.com/bestbuy.com)

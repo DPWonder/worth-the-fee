@@ -307,7 +307,7 @@ def hilo_page():
     content = (f'<div class="wrap narrow"><nav class="crumbs" aria-label="Breadcrumb"><a href="{BASE}">Home</a> <span>/</span> '
                f'<a href="{BASE}rakuten/">Rakuten</a></nav><article class="prose"><h1>{esc(title)}</h1>'
                f'<p class="meta"><span>Rates read {long(last)}</span><span><a href="{BASE}how-we-check-facts/">How we check facts</a></span></p>'
-               f'{body}</article></div>')
+               f'{mini_cta(["rakuten"])}{body}</article></div>')
     write(HILO_PATH + "index.html", layout(f"{title} | {NAME}", desc, content, HILO_PATH,
                                            "".join(f'<script type="application/ld+json">{json.dumps(x)}</script>' for x in ld),
                                            og_type="article"))
@@ -457,7 +457,7 @@ def after_page():
     content = (f'<div class="wrap narrow"><nav class="crumbs" aria-label="Breadcrumb"><a href="{BASE}">Home</a> <span>/</span> '
                f'<a href="{BASE}rakuten/">Rakuten</a></nav><article class="prose"><h1>{esc(title)}</h1>'
                f'<p class="meta"><span>Rates read {long(last)}</span><span><a href="{BASE}how-we-check-facts/">How we check facts</a></span></p>'
-               f'{body}</article></div>')
+               f'{mini_cta(["rakuten"])}{body}</article></div>')
     write(AFTER_PATH + "index.html", layout(f"{title} | {NAME}", desc, content, AFTER_PATH,
                                             "".join(f'<script type="application/ld+json">{json.dumps(x)}</script>' for x in ld)
                                             + f'<link rel="alternate" type="text/markdown" href="{BASE}{AFTER_PATH}index.md">',
@@ -652,8 +652,15 @@ def mini_cta(keys):
     # An optional "top" line in links.json states the dated offer next to the first button.
     tops = " ".join(esc(LINKS[k]["top"]) for k in keys if LINKS[k].get("top"))
     lead = tops or "Read the page first."
+    member = ""
+    if list(keys) == ["rakuten"] and "topcashback" in LINKS:
+        # Most people who land on a rate page already have Rakuten, and its bonus is for new members only.
+        member = (f'<p class="fine member">Already a Rakuten member? Its bonus is for new members only. TopCashback is a separate '
+                  f'cash back site you can still join and compare before you buy: '
+                  f'<a rel="sponsored nofollow" data-go="topcashback" data-pos="member" href="{BASE}go/topcashback/">'
+                  f'{esc(LINKS["topcashback"]["button"])}</a>. That is our referral link too; we earn if you join and earn cash back.</p>')
     return (f'<p class="minicta"><span>Referral link{"s" if len(keys) > 1 else ""}: we earn if you sign up. '
-            f'{lead}</span> {links}</p>')
+            f'{lead}</span> {links}</p>{member}')
 
 
 def calc_link(pg):
@@ -804,7 +811,7 @@ def rate_history_page():
           "creator": {"@type": "Organization", "name": NAME, "url": SITE}, "isAccessibleForFree": True,
           "distribution": [{"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": SITE + "data/rakuten-rates.csv"}],
           "license": "https://creativecommons.org/licenses/by/4.0/", "sameAs": "https://github.com/DPWonder/rakuten-cash-back-rates"}
-    content = f'<div class="wrap narrow"><article class="prose"><h1>{esc(title)}</h1>{body}</article></div>'
+    content = f'<div class="wrap narrow"><article class="prose"><h1>{esc(title)}</h1>{mini_cta(["rakuten"])}{body}</article></div>'
     write("rakuten-rate-history/index.html", layout(f"{title} | {NAME}", desc, content, "rakuten-rate-history/",
                                                     f'<script type="application/ld+json">{json.dumps(ld)}</script>'))
     return True
