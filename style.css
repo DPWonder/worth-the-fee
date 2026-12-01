@@ -302,3 +302,34 @@ header .find.open .findopen { visibility: hidden; }
 .mystores #mylist .fine { margin: 0; padding: 10px 14px; }
 .myup { display: inline-block; margin-left: 8px; padding: 1px 9px; border-radius: 999px; background: #e2f3e6; color: #14602a; font-size: 12.5px; font-weight: 600; white-space: nowrap; }
 @media (prefers-color-scheme: dark) { .myup { background: #173a22; color: #a5e2b5; } }
+
+/* ---- Home page, footer and fee calculator (phone-first pass, 2026-12-01). Keep this block last. ---- */
+/* home: the question cards and the line under them */
+section.homeq { padding: 40px 0; }
+.homeall { color: var(--muted); font-size: 15px; margin: 18px 0 0; }
+@media (max-width: 720px) {
+  /* topic cards: two short columns, name and count only, so the rates table is a thumb away */
+  .hero .tgrid { grid-template-columns: 1fr 1fr; gap: 10px; }
+  .hero .tcard { padding: 12px 14px; gap: 2px; min-width: 0; }
+  .hero .tcard strong { font-size: 16px; }
+  .hero .tcard span { display: none; }
+  .hero .tcard span.more { display: block; font-size: 13px; }
+  .hero .lede { margin-bottom: 22px; }
+  .herocta .btn { display: block; text-align: center; margin: 0 0 10px; }
+  /* question cards: title and topic only */
+  section.homeq { padding: 28px 0; }
+  .homeq .qcard { padding: 14px 16px; }
+  .homeq .qcard .desc { display: none; }
+}
+/* footer: a fourth column on wide screens; on a phone the link lists run two across and long labels wrap */
+@media (min-width: 721px) { .fcols.fcols4 { grid-template-columns: 2fr 1fr 1fr 1fr; } }
+.fcols > div { min-width: 0; }
+.fcols a { overflow-wrap: anywhere; }
+@media (max-width: 720px) {
+  .fcols ul { columns: 2; column-gap: 20px; }
+  .fcols li { break-inside: avoid; }
+}
+/* fee calculator: the quiet text link shown before a credit is scored and when the result is below zero */
+a.calcquiet { font-size: 14px; font-weight: 400; color: var(--muted); text-decoration: underline; }
+.calcout[data-state="start"] #calcsum { font-weight: 600; }
+.calcout[data-state="start"] #calccta, .calcout[data-state="costs"] #calccta { font-size: 14px; color: var(--muted); }
