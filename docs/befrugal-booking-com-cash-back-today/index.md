@@ -1,0 +1,37 @@
+# What is BeFrugal's cash back rate at Booking.com today?
+
+Source: https://itsworththefee.com/befrugal-booking-com-cash-back-today/
+Rates read: 2026-12-01
+Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
+
+On December 1, 2026, BeFrugal's Booking.com page showed a headline rate of up to 10%; Rakuten's showed up to 8% the same morning. An "up to" rate is a ceiling: it applies to some items or categories only, and most earn less.
+
+## BeFrugal and Rakuten at Booking.com on December 1, 2026
+
+| Site | Rate on Dec 1 |
+|---|---|
+| BeFrugal | Up to 10% |
+| Rakuten | Up to 8% |
+
+BeFrugal's headline rate was the higher of the two that morning, by 2 percentage points. A gap between headline rates is not the gap on a given item.
+
+BeFrugal's rate at every store: https://itsworththefee.com/befrugal-cash-back-rates-today-by-store/
+Every store read at both sites: https://itsworththefee.com/rakuten-vs-befrugal-rates-today/
+Rakuten at Booking.com: https://itsworththefee.com/rakuten-expedia-booking-com-cash-back/
+How BeFrugal's sign-up bonus works: https://itsworththefee.com/befrugal-sign-up-bonus-how-it-works/
+
+## Quick answers
+
+**How much cash back does BeFrugal show at Booking.com today?**
+On December 1, 2026, BeFrugal's Booking.com page showed a headline rate of up to 10%; Rakuten's showed up to 8% the same morning. An "up to" rate is a ceiling: it applies to some items or categories only, and most earn less. A rate can change within a day, so the rate BeFrugal shows when you activate is the one that counts.
+
+**Does BeFrugal or Rakuten show more cash back at Booking.com today?**
+On December 1, 2026, BeFrugal's Booking.com page showed up to 10% and Rakuten's showed up to 8%. BeFrugal's headline rate was the higher of the two that morning, by 2 percentage points. A gap between headline rates is not the gap on a given item.
+
+**Has BeFrugal's rate at Booking.com changed since the reading before?**
+One BeFrugal reading is on file for Booking.com, from December 1, 2026, so there is no earlier day to compare it with.
+
+## Sources
+
+- BeFrugal's Booking.com store page: https://www.befrugal.com/store/booking/
+- Our readings: https://itsworththefee.com/data/befrugal-rates.csv and https://itsworththefee.com/data/rakuten-rates.csv
