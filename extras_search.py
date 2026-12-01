@@ -136,7 +136,7 @@ def _my_page(b):
     body = f"""
 <p class="lede">Keep a short list of the stores you shop at and see today's Rakuten and BeFrugal cash back rates for all of them in one place.</p>
 <p class="mynote"><strong>This list is kept only in your own browser.</strong> Nothing is sent to us: there is no account, and we cannot see which stores you saved. Clearing your browser's site data removes the list.</p>
-{box_html("find-b", "Add a store", "Type a store name, for example Nike", big=True, add=True)}
+{box_html("find-b", "Add a store", "Store name, e.g. Nike", big=True, add=True)}
 <div id="myempty" hidden><p>You have no stores saved yet. Type a store name in the box above and pick it to add it, or press "Watch this store" on any store page.</p></div>
 <div id="mylist" class="tablewrap" hidden></div>
 <noscript><p>This page needs JavaScript to show your list. Every store's rate today is on <a href="{b.BASE}{b.RATES_TODAY}">Rakuten rates today, by store</a>.</p></noscript>
@@ -162,7 +162,7 @@ def _home_box(b):
     page = f.read_text()
     if 'id="find-b"' in page:
         return
-    box = box_html("find-b", "Look up a store's cash back rate today", "Type a store name, for example Nike", big=True)
+    box = box_html("find-b", "Look up a store's cash back rate today", "Store name, e.g. Nike", big=True)
     for mark, wrap in (('<p class="herocta">', "{}"), ('<main id="main">\n', '<div class="wrap homefind">{}</div>')):
         if mark in page:
             at = page.index(mark) + (0 if mark.startswith("<p") else len(mark))
