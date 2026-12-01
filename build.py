@@ -1759,17 +1759,30 @@ def sale_today_page():
     named, named_html, named_md = [], "", ""
     try:
         named = sorted((r for r in csv.DictReader((ROOT / "research" / "rakuten-named-events.csv").open())
-                        if r.get("event") and r.get("source") and all(re.fullmatch(r"\d{4}-\d\d-\d\d", r.get(k) or "") for k in ("starts", "ends", "read")) and r["ends"] < last),
+                        if r.get("event") and r.get("source") and all(re.fullmatch(r"\d{4}-\d\d-\d\d", r.get(k) or "") for k in ("starts", "ends", "read"))),
                        key=lambda r: r["starts"])
     except Exception:
         named = []
+    # an event Rakuten's blog has announced that is running now or starts within 7 days: stated, with its source, not forecast
+    announced = ""
+    try:
+        from datetime import timedelta as _td
+        _lim = (date.fromisoformat(last) + _td(days=7)).isoformat()
+        _cur = [r for r in named if r["ends"] >= last and r["starts"] <= _lim]
+        if _cur:
+            r = _cur[0]
+            announced = (f'<p class="announced"><strong>Announced by Rakuten:</strong> its blog, read {long(r["read"])}, names '
+                         f'"{esc(r["event"])}" for {long(r["starts"])} to {long(r["ends"])}. {esc(r.get("stated", ""))} '
+                         f'<a rel="nofollow" href="{esc(r["source"])}">Rakuten blog post</a>. The dates and wording are Rakuten\'s.</p>')
+    except Exception:
+        announced = ""
     if named:
         yr = sorted({r["starts"][:4] for r in named})[-1]
         named = [r for r in named if r["starts"][:4] == yr]
         named_html = (f'<h2>Named Rakuten sale events in {yr}, as stated by Rakuten</h2><p>These are the events that Rakuten\'s own blog names with '
-                      f'dates in {yr} and that had ended by {long(last)}. The dates and the cash back wording are Rakuten\'s, from the post linked in each '
-                      'row; this site did not read store rates on those days unless the day is in the table above. Nothing here is a forecast '
-                      'of a coming event.</p><div class="tablewrap"><table><thead><tr><th>Event name</th><th>Dates stated</th>'
+                      f'dates in {yr} as read on the day shown in each row. The dates and the cash back wording are Rakuten\'s, from the post linked in each '
+                      'row; this site did not read store rates on those days unless the day is in the table above. A coming event appears only when Rakuten has announced it; nothing here is a forecast '
+                      'by this site.</p><div class="tablewrap"><table><thead><tr><th>Event name</th><th>Dates stated</th>'
                       '<th>What Rakuten stated</th><th>Source</th><th>Read on</th></tr></thead><tbody>'
                       + "".join(f"<tr><td>{esc(r['event'])}</td><td>{long(r['starts'])} to {long(r['ends'])}</td><td>{esc(r.get('stated', ''))}</td>"
                                 f'<td><a rel="nofollow" href="{esc(r["source"])}">Rakuten blog post</a></td><td>{long(r["read"])}</td></tr>' for r in named)
@@ -1782,6 +1795,7 @@ def sale_today_page():
            ("When is the next Rakuten Big Give Week or double cash back sale?", next_line)]
     body = f"""
 <div class="answer"><p class="eyebrow">The short answer</p><p>{esc(answer)}</p></div>
+{announced}
 {mini_cta(["rakuten"])}
 <p>This page is information, not financial advice. The headline is quoted as Rakuten states it; the store counts cover only the stores this site reads each morning, not every store on Rakuten. Rates can change during the day, so the rate on the store's Rakuten page when you activate is the one that counts.</p>
 <h2>What the readings show so far</h2>
