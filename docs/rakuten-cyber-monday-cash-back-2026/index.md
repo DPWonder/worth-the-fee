@@ -1,4 +1,4 @@
-# Rakuten Cyber Monday cash back 2026: the rates on the day, and how they compare with Black Friday
+# Rakuten Cyber Monday cash back 2026: the rates on the day
 
 Source: https://itsworththefee.com/rakuten-cyber-monday-cash-back-2026/
 Facts checked: 2026-11-30

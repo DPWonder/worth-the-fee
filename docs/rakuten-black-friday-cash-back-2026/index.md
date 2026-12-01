@@ -1,4 +1,4 @@
-# Rakuten Black Friday cash back 2026: the rates on Black Friday and through the weekend, and how the deals work
+# Rakuten Black Friday cash back 2026: the rates day by day
 
 Source: https://itsworththefee.com/rakuten-black-friday-cash-back-2026/
 Facts checked: 2026-11-30

@@ -1,4 +1,4 @@
-# Can you use Rakuten in store? Yes, with a linked card: how in-store cash back works
+# Can you use Rakuten in store? Yes, with a linked card
 
 Source: https://itsworththefee.com/rakuten-in-store-cash-back-how-it-works/
 Facts checked: 2026-11-29
