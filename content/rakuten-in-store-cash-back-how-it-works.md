@@ -1,5 +1,5 @@
 ---
-title: Can you use Rakuten in store? Yes, with a linked card: how in-store cash back works
+title: Can you use Rakuten in store? Yes, with a linked card
 slug: rakuten-in-store-cash-back-how-it-works
 description: Can you use Rakuten in store? Yes. Link a Visa, Mastercard or Amex card, add the store's offer first, then pay with that card. No receipt upload.
 topic: rakuten

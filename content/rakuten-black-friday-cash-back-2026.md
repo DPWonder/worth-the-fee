@@ -1,5 +1,5 @@
 ---
-title: Rakuten Black Friday cash back 2026: the rates on Black Friday and through the weekend, and how the deals work
+title: Rakuten Black Friday cash back 2026: the rates day by day
 slug: rakuten-black-friday-cash-back-2026
 description: Rakuten Black Friday cash back, read November 30, 2026: the page now shows 15% at 600+ stores for Cyber Monday. Macy's back to 15%, Petco 20%.
 topic: rakuten

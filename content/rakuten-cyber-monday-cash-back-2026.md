@@ -1,5 +1,5 @@
 ---
-title: Rakuten Cyber Monday cash back 2026: the rates on the day, and how they compare with Black Friday
+title: Rakuten Cyber Monday cash back 2026: the rates on the day
 slug: rakuten-cyber-monday-cash-back-2026
 description: Rakuten Cyber Monday cash back, read November 30, 2026: 15% at 600+ stores; 77 of 170 tracked stores rose overnight, 2 fell. Macy's 15%.
 topic: rakuten
