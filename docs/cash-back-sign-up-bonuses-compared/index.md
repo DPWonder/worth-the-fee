@@ -1,4 +1,4 @@
-# Cash back sign-up bonuses compared, December 2026
+# Which cash back site has the biggest sign-up bonus? December 2026
 
 Source: https://itsworththefee.com/cash-back-sign-up-bonuses-compared/
 Facts checked: 2026-12-01
