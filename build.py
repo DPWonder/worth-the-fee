@@ -2958,7 +2958,7 @@ var h=location.hash.replace('#','');draw(D[h]?h:'amex');
 <p>Questions: <a href="mailto:{EMAIL}">{EMAIL}</a>. See also <a href="{BASE}privacy/">Privacy</a>.</p>
 <script>(function(){{var b=document.getElementById('gaoff'),t=document.getElementById('gastate');function st(){{var o=false;try{{o=!!localStorage.getItem('wtf_noga');}}catch(e){{}}if(o||navigator.globalPrivacyControl){{t.textContent='Analytics is off on this device.';b.disabled=true;}}}}
 b.addEventListener('click',function(){{try{{localStorage.setItem('wtf_noga','1');localStorage.setItem('wtf_cookie_seen','1');}}catch(e){{}}window['ga-disable-G-RQB06CSYNM']=true;st();}});st();}})();</script>""")
-    scoreboard(pages)
+    # scoreboard(pages) is off: its numbers are the owner's and now live in the private repository.
     simple_page("contact/", "Contact",
                 "How to reach Worth the Fee about a correction or a question.", f"""
 <p class="lede">Write to <a href="mailto:{EMAIL}">{EMAIL}</a>.</p>

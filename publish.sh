@@ -15,6 +15,7 @@ grep -q "^$(date +%F)," research/befrugal-rates.csv 2>/dev/null || .venv/bin/pyt
 git add -A
 git commit -q -m "${1:-Update site}" || echo "Nothing new to commit."
 git push -q origin main
+./private-sync.sh "${1:-Update site}" || true
 .venv/bin/python - <<'PY'
 import json, os, urllib.request
 # Only the pages whose built HTML changed (build.py writes the list); every page if the list is missing.

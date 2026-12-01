@@ -5,3 +5,15 @@ changed-urls.txt
 links.paused.json
 .claude/
 outside-review/
+# Owner logs and numbers: kept in the private repository (see private-sync.sh)
+.private.git/
+RESUME.md
+outreach/
+posts/
+research/owner-log.md
+research/numbers.csv
+research/bing*.csv
+research/rakuten-referrals.csv
+research/daily-*.md
+research/tune-up-*.md
+research/join-pages-*.md
