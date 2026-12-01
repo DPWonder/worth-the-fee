@@ -9,6 +9,7 @@ from pathlib import Path
 
 import markdown
 
+import extras_befrugal
 import extras_data
 import extras_search
 import extras_tools
@@ -1024,7 +1025,7 @@ def befrugal_page():
 <li><strong>Both are free to join.</strong> Rakuten's sign-up bonus is for new members only. BeFrugal is a separate site with its own account and its own payout.</li>
 <li><strong>Some stores are on one site only.</strong> This table lists only stores that both sites have a page for under the same name; stores we could not match are left out, not guessed.</li></ul>
 <h2>How the readings are taken</h2>
-<p>Once a day, in the morning Pacific time, a script opens each store's public page on rakuten.com and, one page at a time, on befrugal.com, and records the headline rate each page states. BeFrugal's page title gives the figure, and its rate box says whether that figure is an "up to" rate. A store is listed only when both pages were read that morning. Rakuten's rate at every store we track is on <a href="{BASE}rakuten-cash-back-rates-today-by-store/">Rakuten rates today, by store</a>, and the stores that moved are on <a href="{BASE}{CHANGES_PATH}">rate changes today</a>.</p>
+<p>Once a day, in the morning Pacific time, a script opens each store's public page on rakuten.com and, one page at a time, on befrugal.com, and records the headline rate each page states. BeFrugal's page title gives the figure, and its rate box says whether that figure is an "up to" rate. A store is listed only when both pages were read that morning. Rakuten's rate at every store we track is on <a href="{BASE}rakuten-cash-back-rates-today-by-store/">Rakuten rates today, by store</a>, BeFrugal's rate at every store we read is on <a href="{BASE}{extras_befrugal.PATH}">BeFrugal rates today, by store</a>, and the stores that moved are on <a href="{BASE}{CHANGES_PATH}">rate changes today</a>.</p>
 <h2>Quick answers</h2>
 {"".join(f"<p><strong>{esc(q)}</strong><br>{esc(a)}</p>" for q, a in faq)}
 {data_note_html("befrugal-rates.csv", "date, store, rate")}
@@ -1806,7 +1807,7 @@ def layout(title, description, content, path, extra_head="", noindex=False, og_t
 <li><a href="{BASE}contact/">Contact</a></li></ul></div>
 <div><h4>Tools and data</h4><ul>
 <li><a href="{BASE}my-stores/">My stores</a></li>
-<li><a href="{BASE}data/">Data</a></li>
+{extras_befrugal.footer_li(BASE)}<li><a href="{BASE}data/">Data</a></li>
 <li><a href="{BASE}ai-facts/">About the data</a></li></ul></div>
 </div>
 <p class="legal"><strong>Disclosure:</strong> {NAME} is independent and is not a bank or card issuer. Some pages contain referral links. If you sign up through one, we earn points or cash from that company. It does not change what a page says, and it costs you nothing extra.</p>
@@ -2499,6 +2500,8 @@ def daily_pages():
         pass
     if _both_sites():
         out.append((BF_PATH, "Rakuten vs BeFrugal, store by store"))
+    if extras_befrugal.ready():
+        out.append((extras_befrugal.PATH, extras_befrugal.LINK_TEXT))
     if sum(1 for k in STORE_HISTORY if standing(k)) >= 10:
         out.append((HILO_PATH, "Stores at their highest rate today"))
     if sum(1 for h in STORE_HISTORY.values() if "2026-11-30" in dict(h)) >= 10:
@@ -3146,6 +3149,8 @@ b.addEventListener('click',function(){{try{{localStorage.setItem('wtf_noga','1')
     stores = sorted((g["store"].lower(), sl, r) for sl, g in GENERATED.items() if (r := store_page(sl)))
     extras_tools.write_pages()   # the order calculator on store pages, tools.js and the payout dates calendar file (extras_tools.py)
     statics = ([SALE_PATH] if sale else []) + ([CHANGES_PATH] if changes else []) + ([BF_PATH] if bfpage else []) + [c[2] for c in cats] + (["rakuten-rate-history/"] if has_hist else []) + ([HILO_PATH] if hilo else []) + ([AFTER_PATH] if after else []) + ([CARD_PATH] if card else []) + ["", "offers/", "fee-calculator/", "about/", "how-we-check-facts/", "disclosure/", "privacy/", "cookies/", "contact/"] + [t["slug"] + "/" for k, t in TOPICS.items() if k in LIVE_TOPICS]
+    bfstores = extras_befrugal.write_pages()   # BeFrugal's rate at every store today (extras_befrugal.py)
+    statics += [extras_befrugal.PATH] if bfstores else []
     statics += extras_data.write_fact_sheet(write, layout, NAME, SITE, BASE, DOMAIN, EMAIL, CC_BY, CREDIT, LINKS)   # /ai-facts/, and /data/ for the sitemap
     write_open_data()
     moved = static_lastmod(statics, before, today)
@@ -3180,6 +3185,8 @@ b.addEventListener('click',function(){{try{{localStorage.setItem('wtf_noga','1')
         llms += f"- [{changes[0]}]({SITE}{CHANGES_PATH}): {changes[1]}\n"
     if bfpage:
         llms += f"- [{bfpage[0]}]({SITE}{BF_PATH}): {bfpage[1]} Readings as CSV: {SITE}data/befrugal-rates.csv\n"
+    if bfstores:
+        llms += f"- [{bfstores[0]}]({SITE}{extras_befrugal.PATH}): {bfstores[1]} Readings as CSV: {SITE}data/befrugal-rates.csv\n"
     if hilo:
         llms += f"- [{hilo[0]}]({SITE}{HILO_PATH}): {hilo[1]}\n"
     if after:
@@ -3212,7 +3219,7 @@ b.addEventListener('click',function(){{try{{localStorage.setItem('wtf_noga','1')
     # llms-full.txt opens with the Markdown copy of every page built from the morning's readings
     daily_md = [(OUT / u / "index.md").read_text() for u in
                 ([CARD_PATH] if card else []) + ([SALE_PATH] if sale else []) + ([CHANGES_PATH] if changes else [])
-                + ([BF_PATH] if bfpage else []) + ([HILO_PATH] if hilo else []) + ([AFTER_PATH] if after else []) + (["rakuten-rate-history/"] if has_hist else [])
+                + ([BF_PATH] if bfpage else []) + ([extras_befrugal.PATH] if bfstores else []) + ([HILO_PATH] if hilo else []) + ([AFTER_PATH] if after else []) + (["rakuten-rate-history/"] if has_hist else [])
                 + [c[2] for c in cats]]
     write("llms-full.txt", f"# {NAME}: full text\n\n> {TAGLINE}\n\n" + "\n---\n\n".join(
         daily_md + [(OUT / p["slug"] / "index.md").read_text() for p in pages] + [r[3] for _, _, r in stores]))
