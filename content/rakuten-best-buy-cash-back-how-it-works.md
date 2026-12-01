@@ -1,63 +1,51 @@
 ---
 title: Rakuten Best Buy cash back: does it work, and what is excluded?
 slug: rakuten-best-buy-cash-back-how-it-works
-description: Rakuten Best Buy cash back was up to 6% on November 30, 2026, set by brand; many categories earn 1%. Apple products, consoles and gift cards earn nothing.
+description: Rakuten Best Buy cash back was up to 6% on December 1, 2026, the same as Cyber Monday; many categories earn 1%. Apple and consoles earn nothing.
 topic: rakuten
 cta: rakuten
-checked: 2026-11-30
+checked: 2026-12-01
 ---
 
-Yes, Rakuten pays cash back at Best Buy: up to 6% on November 30, 2026, Cyber Monday, set by category and brand, with many general categories at 1%. The headline has been up to 6% on every day read since November 25. Apple products, video game consoles, gift cards, services and warranties are excluded.
+On December 1, 2026, the morning after Cyber Monday, Rakuten showed up to 6% cash back at Best Buy, the same headline as on Cyber Monday and on every morning since November 25. The rate is set by category and brand, and many general categories earn 1%. Apple products, video game consoles, gift cards, services and warranties are excluded.
 
 This page is information, not financial advice. Rates change daily, so check the store page on Rakuten on the day you buy. For this morning's headline rate here and at other stores, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
-## The headline rate, by date
+## The morning after Cyber Monday: what changed
 
-| Date read | Headline rate on Rakuten's Best Buy page |
-|---|---|
-| November 24, 2026 | Up to 8% |
-| November 25, 2026 | Up to 6% |
-| November 26, 2026 | Up to 6% |
-| November 27, 2026 (Black Friday) | Up to 6% |
-| November 28, 2026 | Up to 6% |
-| November 29, 2026 | Up to 6% |
-| November 30, 2026 | Up to 6% |
+This site reads Rakuten's Best Buy page every morning. The headline did not move: it showed up to 8% on November 24 and up to 6% on each of the seven mornings from November 25 to December 1, with no rise on Black Friday or Cyber Monday. No "was" label was shown on December 1, so 6% was not presented as a raised rate.
 
-No "was" label was shown on November 29, so Rakuten was not presenting it as a raised rate. Brand tiers moved, as set out below. On Cyber Monday, November 30, the headline and exclusions were unchanged; the brand tiers below were read on November 29. See [Rakuten on Cyber Monday](/rakuten-cyber-monday-cash-back-2026/) and [which stores are at their highest rate today](/rakuten-stores-at-highest-rate-today/).
+The brand tiers under the headline did move. The full list was read on November 29 and again on December 1; on Cyber Monday only the headline and exclusions were read, so the tiers for that day are not confirmed. What a $200 item earns on each list:
 
-## Rates seen on November 29, 2026
+| $200 item | November 29 | December 1 |
+|---|---|---|
+| Blink home security | 2%, $4.00 | 6%, $12.00 |
+| Sony sound bar | 2%, $4.00 | 5%, $10.00 |
+| TCL TV | 2%, $4.00 | 4%, $8.00 |
+| Laptop under "All Other Laptops" | 3%, $6.00 | 1%, $2.00 |
+
+Three of those lines paid more on December 1 than on November 29, the day before Cyber Monday. Which item is in the cart matters more than the date. How every tracked store compares with its Cyber Monday reading is in [Rakuten rates after Cyber Monday](/rakuten-rates-after-cyber-monday-2026/), and the stores at their top reading are in [which stores are at their highest rate today](/rakuten-stores-at-highest-rate-today/).
+
+## Rates read on December 1, 2026
 
 A sample of the list:
 
 | Rate | Examples from Rakuten's list |
 |---|---|
-| 6% | GE and GE Profile appliances, Frigidaire and Electrolux appliances, HP printers, Ring home security, Sonos headphones, Dell and Alienware gaming laptops, Amazon tablets |
-| 5% | LG home audio, Epson EcoTank printers, Skullcandy headphones |
-| 4% | LG appliances, Meta virtual reality products, Sony digital cameras, Chromebooks |
-| 3% | Dyson, Ninja and Shark appliances, Insignia products, computer accessories, monitors, Lenovo tablets, "All Other Laptops" |
+| 6% | GE and GE Profile appliances, Frigidaire and Electrolux appliances, HP printers, Ring and Blink home security, Sonos headphones, Dell and Alienware gaming laptops, Amazon tablets, Asus routers |
+| 5% | Sony sound bars, LG home audio, Epson EcoTank printers, Skullcandy headphones |
+| 4% | TCL TVs, LG appliances, Meta virtual reality products, Sony digital cameras, Chromebooks |
+| 3% | Dyson, Ninja and Shark appliances, Insignia products, computer accessories and monitors, Lenovo tablets, Lenovo gaming laptops, Sonos home audio |
 | 2.5% | Amazon video hardware and voice assistants |
-| 2% | LG TVs, TCL TVs, Roku brand TVs, Sony headphones, Sony sound bars, Blink home security, Meta glasses |
+| 2% | LG TVs, Roku brand TVs, Sony headphones, LG laptops, Meta glasses |
 | 1.5% | Sony TVs, Acer laptops, HP inkjet printers |
-| 1% | Samsung TVs, Hisense TVs, Dell laptops, appliances, audio, smart home, "Black Friday Deals", all other items not excluded |
+| 1% | Samsung TVs, Hisense TVs, Dell laptops, "All Other Laptops", appliances, audio, smart home, "Black Friday Deals", all other items not excluded |
 
-"Black Friday Deals" was still its own category at 1%. No Cyber Monday category was on the list.
-
-Tiers move between checks. Against the list read on Black Friday, November 27:
-
-| Line | November 27 | November 29 |
-|---|---|---|
-| Frigidaire and Electrolux appliances | 4% | 6% |
-| Sonos headphones | 5% | 6% |
-| Meta virtual reality products | 6% | 4% |
-| Ninja and Shark appliances | 4% | 3% |
-| Lenovo tablets | 5% | 3% |
-| Blink home security | 5% | 2% |
-
-Sony headphones were named again, at 2%. Bose headphones were not named; whether they fall under the 1% audio line is not confirmed. Only the headline was read on November 28.
+"Black Friday Deals" was still its own category at 1%, and no Cyber Monday category was listed. Bose headphones were not named; whether they fall under the 1% audio line is not confirmed.
 
 ## What is excluded
 
-Rakuten's terms say cash back is only on select categories. The list was unchanged on November 29. Listed as earning nothing:
+Rakuten's terms say cash back is only on select categories. The list read the same on December 1, 2026. Listed as earning nothing:
 
 - Apple products and Beats headphones (what earns at Apple's own store is in [Rakuten at Apple](/rakuten-apple-cash-back-how-it-works/))
 - Video game consoles, including the PS5 Pro, and digital download games
@@ -72,34 +60,26 @@ Rakuten's terms say cash back is only on select categories. The list was unchang
 - Items shipped from or through a Texas distribution center (how a shopper can tell is not confirmed)
 - From marketplace sellers: Apple, flat screen TVs, "Blue Label" laptops, point and shoot cameras, game consoles
 
-The US site only. Phone orders do not qualify under Rakuten's general rules.
+The US site only.
 
 ## Where the page disagrees with itself
 
-The exclusions list names laptops and desktops, MacBooks, Wi-Fi and networking, and security. The rate list gives rates for several laptop lines, from 1% to 6%, for "Macbooks" at 1%, for Asus routers at 6% and for Ring home security at 6%. Which rule wins for a given item is not confirmed. Rates at the makers' own stores are in [laptop cash back at Dell, HP and Lenovo](/rakuten-laptop-cash-back-dell-hp-lenovo/).
+The exclusions list names laptops and desktops, MacBooks, Wi-Fi and networking, and security. On December 1 the rate list gave rates for several laptop lines, from 1% to 6%, for "Macbooks" at 1%, for Asus routers at 6% and for Ring and Blink home security at 6%. Which rule wins for a given item is not confirmed. Rates at the makers' own stores are in [laptop cash back at Dell, HP and Lenovo](/rakuten-laptop-cash-back-dell-hp-lenovo/).
 
 ## Pickup, stores, app and coupon codes
 
-- **Store pickup.** The terms do not exclude it. Rakuten's page says an order must be picked up within five days of the ready-for-pickup email or it is canceled and refunded, which ends the cash back.
-- **In stores.** The page showed an online rate only on November 29, with no in-store offer for this retailer. How linked-card offers work elsewhere is in [in-store cash back](/rakuten-in-store-cash-back-how-it-works/).
-- **App.** The terms say nothing about the store's app. A purchase earns only if it starts from Rakuten.
-- **Coupon codes.** No store-specific rule appears. Rakuten's general page says codes not listed on Rakuten may void cash back. The deals listed on November 29 were sale links, not codes.
+- **Store pickup.** The terms do not exclude it. Rakuten's page says an order not picked up within five days of the ready-for-pickup email is canceled and refunded.
+- **In stores.** The page showed an online rate only on December 1. How linked-card offers work elsewhere is in [in-store cash back](/rakuten-in-store-cash-back-how-it-works/).
+- **App.** The terms do not mention the store's app. A purchase earns only if it starts from Rakuten.
+- **Coupon codes.** No store-specific rule appears. Rakuten's general page says codes not listed on Rakuten may void cash back. The deals listed on December 1 were Cyber Week sale links, not codes.
 
 ## A shorter claim window
 
-Rakuten's general terms allow 90 days to report missing rewards. The terms for this store say missing cash back must be reported within 30 days of the order date. See [what to do when cash back did not track](/rakuten-missing-cash-back-what-to-do/).
+Rakuten's general terms allow 90 days. The terms for this store, read on December 1, say missing cash back must be reported within 30 days of the order date. See [what to do when cash back did not track](/rakuten-missing-cash-back-what-to-do/).
 
 ## What it comes to
 
-| Purchase | Price | Rate seen November 29 | Cash back |
-|---|---|---|---|
-| Samsung TV | $900 | 1% | $9.00 |
-| LG TV | $900 | 2% | $18.00 |
-| LG appliance | $1,000 | 4% | $40.00 |
-| [Dyson](/rakuten-dyson-cash-back-how-it-works/) appliance | $500 | 3% | $15.00 |
-| Game console | $500 | Excluded | $0 |
-
-Taxes, delivery and protection plans do not count.
+At the rates read on December 1, a $900 Samsung TV earns $9.00 at 1%, a $900 LG TV earns $18.00 at 2%, a $1,000 LG appliance earns $40.00 at 4%, a $500 [Dyson](/rakuten-dyson-cash-back-how-it-works/) appliance earns $15.00 at 3%, and a $500 game console earns nothing. Taxes, delivery and protection plans do not count.
 
 ## When you get the money
 
@@ -115,7 +95,7 @@ The listing says cash back is added to the Rakuten account the same day. Online 
 ## Quick answers
 
 **What is the Rakuten Best Buy cash back rate today?**
-Up to 6% on November 30, 2026, with many general categories at 1%. Rates change daily.
+Up to 6% on December 1, 2026, the same as on Cyber Monday, with many general categories at 1%. Rates change daily.
 
 **Do Apple products earn cash back?**
 No. Apple products are on the excluded list, as are Beats headphones.

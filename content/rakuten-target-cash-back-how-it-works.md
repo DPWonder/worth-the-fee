@@ -1,77 +1,82 @@
 ---
 title: Rakuten Target cash back: does it work, and what is excluded?
 slug: rakuten-target-cash-back-how-it-works
-description: Rakuten at Target: 1% cash back on Cyber Monday, November 30, 2026, in listed categories only. Grocery, electronics, toys and Drive Up earn nothing.
+description: Rakuten Target cash back was 1% on December 1, 2026, the same as on Cyber Monday. Grocery, electronics, toys and Drive Up orders earn nothing.
 topic: rakuten
 cta: rakuten
-checked: 2026-11-30
+checked: 2026-12-01
 ---
 
-Yes, Rakuten pays cash back at Target, but only on some departments. On Cyber Monday, November 30, 2026, Rakuten's Target page showed 1% cash back, the same as on every check since November 24 including Black Friday, limited to categories such as apparel, home, furniture, kitchen and beauty. Grocery, electronics, toys, gift cards and Drive Up orders are excluded.
+On December 1, 2026, the morning after Cyber Monday, Rakuten showed 1% cash back at Target, the same rate as on Cyber Monday, on Black Friday and on every morning since November 24. The 1% applies only to listed departments such as apparel, home, furniture, kitchen and beauty. Grocery, electronics, toys, gift cards and Drive Up orders earn nothing.
 
 This page is information, not financial advice. Rates change daily, so check the store page on Rakuten on the day you buy. For this morning's headline rate here and at other stores, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
-## The rate, by date
+## The morning after Cyber Monday: what a Target order earns
 
-| Date read | Rate on Rakuten's Target page |
-|---|---|
-| November 24, 2026 | 1% |
-| November 25, 2026 | 1% |
-| November 26, 2026 | 1% |
-| November 27, 2026 (Black Friday) | 1% |
-| November 29, 2026 | 1% |
-| November 30, 2026 (Cyber Monday) | 1% |
+This site reads Rakuten's Target page every morning. All eight readings from November 24 to December 1, 2026, were 1%. The rate was not raised for Black Friday or Cyber Monday, so it did not fall back afterward either. The page showed no "was" label, which Rakuten adds when a rate has been raised, so 1% looks like the standard rate.
 
-The rate was not raised for Black Friday or for Cyber Monday. The page showed no "was" label, which Rakuten adds when a rate has been raised, so 1% looks like the standard rate. Rakuten's terms say rates can vary by member, product category and where the offer is shown. On November 30 the page still listed the 7.5% offer on select Procter & Gamble products and said cash back is added to the account the same day. Many other stores were raised that morning; see [which rates went up on Cyber Monday](/rakuten-rates-that-rose-on-cyber-monday-2026/), [Rakuten on Black Friday](/rakuten-black-friday-cash-back-2026/) and [Rakuten on Cyber Monday](/rakuten-cyber-monday-cash-back-2026/).
+On December 1 the page listed the same 1% for each group it names: Apparel & Accessories, Baby Gear & Furniture, Beauty & Personal Care, Home & Outdoor Living, and Other Categories.
+
+| $200 of apparel and kitchen items, ordered on | Rate read that morning | Cash back |
+|---|---|---|
+| November 24 | 1% | $2.00 |
+| November 27 (Black Friday) | 1% | $2.00 |
+| November 30 (Cyber Monday) | 1% | $2.00 |
+| December 1 | 1% | $2.00 |
+
+For someone deciding whether to wait: across this holiday week, the day of the order made no difference to the Rakuten side. The store's own sale price is the part that moves. Rakuten's terms say rates can vary by member, product category and where the offer is shown, and a later change is not confirmed either way.
+
+One thing did change. On November 30 the page still listed a 7.5% offer on select Procter & Gamble products. On December 1 the Procter & Gamble products shown, including diapers and floor-cleaning kits, were listed at 1%. A $30 floor-cleaning kit earns $0.30 at 1%, against $2.25 at 7.5%.
+
+Other general stores in the same morning's readings, from this site's tracker:
+
+| Store | November 30 (Cyber Monday) | December 1 | $200 eligible order on December 1 |
+|---|---|---|---|
+| Target | 1% | 1% | $2.00 |
+| [Kohl's](/rakuten-kohls-cash-back-how-it-works/) | 2% | 2% | $4.00 |
+| [Macy's](/rakuten-macys-cash-back-how-it-works/) | 15% | 10% | $20.00 |
+| [Walmart](/rakuten-walmart-cash-back-how-it-works/) | None shown | None shown | $0 |
+| [Costco](/rakuten-costco-cash-back-how-it-works/) | None shown | None shown | $0 |
+
+Each store has its own exclusions, so the same cart may not be eligible everywhere. Every tracked store's newest reading against its Cyber Monday reading is in [Rakuten rates after Cyber Monday](/rakuten-rates-after-cyber-monday-2026/), and the stores at their highest tracked rate are in [stores at their highest rate today](/rakuten-stores-at-highest-rate-today/).
 
 ## What earns and what does not
 
 Rakuten's terms for Target work as an allow list. Only the named categories earn.
 
-| Earns the 1% (as listed November 27, 2026) | Earns nothing |
+| Earns the 1% (read on December 1, 2026) | Earns nothing |
 |---|---|
-| Apparel, jewelry and accessories | Grocery and household essentials |
-| Baby gear | Diapers, wipes, baby food and formula |
+| Apparel, jewelry and accessories | Grocery, household commodities and essentials |
+| Baby gear | Diapers, wipes, baby food, formula and baby toiletries |
 | Furniture | Home electronics and Apple products |
 | Kitchen and home decor | Small appliances |
 | Beauty, personal care and bath | Toys, bicycles, sports and outdoors |
 | Outdoor furniture and decor | Pets, music, books, movies, video games and consoles |
 | | Pharmacy and over-the-counter items, optical, photo, cafe |
 | | Prepaid cards and gift cards |
-| | Target Circle 360, contract mobile |
-| | Drive Up orders |
+| | Target Circle 360, contract mobile, SweetJOJO |
+| | Drive Up items and orders |
 
-The terms carry one limited-time exception: select Procter & Gamble products in otherwise excluded categories are eligible, including certain diaper, razor and floor-cleaning brands. On November 27 the page showed a 7.5% offer on a handful of these products, such as two diaper brands and floor-cleaning kits. It showed the same 7.5% on November 21 and no separate rate on November 24, so the offer comes and goes. How long it lasts is not confirmed.
+The terms carry one limited-time exception: select Procter & Gamble products in otherwise excluded categories are eligible. The products named on December 1 were two diaper brands, Venus, Gillette, Braun and Swiffer. How long the exception lasts is not confirmed.
 
 ## Other terms on the page
 
-- **Coupon codes.** The terms say using a code not listed on Rakuten will void the cash back. The deals listed on November 27 were sale links, not codes.
+All read on December 1, 2026.
+
+- **Coupon codes.** The terms say using a code not listed on Rakuten will void the cash back. The Target deals listed that day were sale links, not codes.
 - **Free gift card promotions.** If an order comes with a free Target gift card, the amount that earns is reduced by the value of that card.
 - **Resale.** Orders Target judges to be for reselling do not earn.
 - **US site only.** Orders placed through Target sites for other countries void the cash back.
 - **Pickup.** Drive Up orders are excluded. The terms do not mention in-store Order Pickup, so that is not confirmed.
 - **App.** The terms do not mention the Target app. Rakuten's general rule is that a purchase only earns if it starts from a Rakuten link, in the Rakuten app or with the extension.
 - **Target Circle earnings.** These appear on the excluded list. Whether that means the part of an order paid with them is not confirmed. Paying with the store's own card is a separate question; see [Rakuten and the Target Circle Card](/rakuten-target-circle-card-stack/).
+- **Shipping.** The page says Target ships free on orders of $35 or more.
 
-## What it comes to
-
-| Eligible spend | At 1% |
-|---|---|
-| $50 | $0.50 |
-| $200 | $2.00 |
-| $600 (a sofa) | $6.00 |
-
-Taxes and shipping never count, according to Rakuten. A mixed cart earns only on the eligible items.
-
-A store coupon code worth more than 1% saves more than the cash back it voids. On a $200 order, a 5% code is $10 against $2.
-
-## Other big-box stores
-
-Groceries and household goods are most of what many shoppers buy here, and they earn nothing. The other large chains are each handled differently on Rakuten: see [Walmart](/rakuten-walmart-cash-back-how-it-works/) and [Costco](/rakuten-costco-cash-back-how-it-works/).
+Taxes and shipping never count toward cash back, according to Rakuten. A mixed cart earns only on the eligible items. A store coupon code worth more than 1% saves more than the cash back it voids: on a $200 order, a 5% code is $10 against $2.
 
 ## In stores
 
-The store's page on Rakuten showed an online rate only on November 27, 2026, with no in-store offer beside it. Rakuten's full in-store offer list was not re-read that day, so an in-store Target offer is not confirmed. See [how in-store cash back works](/rakuten-in-store-cash-back-how-it-works/).
+The store's page on Rakuten showed an online rate only on December 1, 2026, with no in-store offer beside it. Rakuten's full in-store offer list was not re-read that day, so an in-store Target offer is not confirmed. See [how in-store cash back works](/rakuten-in-store-cash-back-how-it-works/).
 
 ## When you get the money
 
@@ -82,16 +87,16 @@ The listing says cash back is added to the Rakuten account the same day. Online 
 - Your Target orders are mostly groceries, household goods, toys or electronics. None of those earn.
 - You use Drive Up. Those orders are excluded.
 - You have a coupon code that is not on Rakuten and it is worth more than 1%.
-- You pay mainly with Target gift cards from promotions. The earning amount is reduced.
+- Your order comes with a free Target gift card from a promotion. The earning amount is reduced.
 - Your eligible spend is small. A Rakuten payment needs about $5 confirmed across all stores.
 
 ## Quick answers
 
 **What rate does Rakuten pay at Target?**
-1% on listed categories on Black Friday, November 27, 2026, the same as earlier in the week. Rates change daily.
+1% on listed categories on December 1, 2026, the same as on Cyber Monday, Black Friday and November 24. Rates change daily.
 
-**Do Target groceries earn cash back?**
-No. Grocery and household essentials are on the excluded list.
+**Did Rakuten raise the Target rate for Black Friday or Cyber Monday?**
+No. Every morning reading from November 24 to December 1, 2026, was 1%.
 
 **Do Drive Up orders count?**
 No. Rakuten's terms for Target exclude Drive Up orders. In-store Order Pickup is not mentioned.

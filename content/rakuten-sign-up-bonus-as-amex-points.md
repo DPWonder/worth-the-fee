@@ -1,15 +1,15 @@
 ---
 title: Can you take the Rakuten sign-up bonus as Amex points instead of cash?
 slug: rakuten-sign-up-bonus-as-amex-points
-description: Read November 28, 2026: Rakuten says its welcome bonus can be paid as Membership Rewards points. For a friend's-link bonus, travel sites disagree.
+description: Read December 1, 2026: Rakuten's Amex page shows a 5,000-point welcome bonus after $25 of purchases. For a friend's-link bonus, sources disagree.
 topic: rakuten
 cta: rakuten, amex
-checked: 2026-11-28
+checked: 2026-12-01
 ---
 
-Rakuten's own pages, read on November 28, 2026, say yes for its standard welcome bonus: it is added to your next cash back payment or points transfer, and Rakuten's American Express page states the bonus in points. For the bonus that comes with a friend's referral link, Rakuten's referral pages do not mention points and travel sites disagree, so that part is not confirmed.
+Rakuten's own pages, read on December 1, 2026, say yes for its standard welcome bonus: it is added to your next cash back payment or points transfer, and Rakuten's American Express page showed it as 5,000 points after $25 of purchases within 90 days. For the bonus that comes with a friend's referral link, Rakuten's referral pages do not mention points and travel sites disagree, so that part is not confirmed.
 
-This page is information, not financial advice. Bonus offers change, and the amount shown on the day you join is the one that applies to you.
+This page is information, not financial advice. Offers change; the amount shown the day you join applies.
 
 ## Two different bonuses
 
@@ -19,7 +19,7 @@ Rakuten has two new-member bonuses, and its terms say they cannot be combined.
 |---|---|---|
 | Purchases needed | At least $25 | At least $50 |
 | Time limit | 90 days from joining | 90 days from joining |
-| Amount shown on November 28, 2026 | 5,000 points on the American Express page | $50 on the referral page |
+| Amount shown on December 1, 2026 | 5,000 points on the American Express page | $50 on the referral page |
 | Paid as points, per Rakuten | Yes: terms say "Cash Back payment or points transfer" | Not stated on the referral pages |
 | Paid as points, per travel sites | Not addressed separately | Two say yes, two say no |
 
@@ -28,9 +28,8 @@ How both bonuses work in cash is covered in [how the sign-up and referral bonuse
 ## What Rakuten says
 
 - The welcome bonus terms say the bonus is added to the next cash back payment or points transfer, and that a qualifying purchase is one that earns cash back or points. Amazon.com purchases do not count.
-- Rakuten's American Express page showed a welcome bonus of 5,000 points for new members who spend at least $25, before taxes, on purchases eligible for points within 90 days. The page said the offer ends soon and gave no end date. That figure is what the page showed that day, not a fixed amount.
+- Rakuten's American Express page showed a welcome bonus of 5,000 points for new members who spend at least $25, before taxes, on purchases eligible for points within 90 days. The page said the offer ends soon.
 - The Membership Rewards FAQ says confirmed points earned on purchases, bonuses and other rewards are transferred to Amex, and that bonuses are confirmed at the same time as the points on the order they depend on.
-- The Membership Rewards program terms say cash back accrued but not yet paid before the accounts are linked is converted into points.
 - The referral page, the referral offer terms and the referral program terms do not mention points at all. They state the new member's bonus only as a dollar amount.
 
 ## What travel sites say about a friend's link
@@ -42,11 +41,24 @@ How both bonuses work in cash is covered in [how the sign-up and referral bonuse
 | One Mile at a Time | No; says the setting cannot be changed retroactively | November 22, 2026 |
 | The Points Guy | No; the enrollment bonus stays cash | Published August 2025, modified April 2026 |
 
-All four pages were re-read on November 28, 2026. The sources disagree, and Rakuten's referral pages do not settle it. Treat points on a friend's-link bonus as possible but not confirmed.
+The four travel-site pages were last re-read on November 28, 2026; Rakuten's own pages were re-read on December 1, 2026. The sources disagree, and Rakuten's referral pages do not settle it. Treat points on a friend's-link bonus as possible but not confirmed.
 
 ## The ratio
 
-Rakuten pays 1 Membership Rewards point per cent of cash back. Its example is 10% cash back becoming 10 points per dollar. On that basis $1 of bonus is 100 points, which matches the 5,000-point welcome bonus beside a $50 referral bonus. Rakuten does not print a separate ratio for bonuses.
+Rakuten pays 1 Membership Rewards point per cent of cash back. Its example is 10% cash back becoming 10 points per dollar. On that basis $1 of bonus is 100 points.
+
+## What the points come to at rates read on December 1, 2026
+
+The sums below use headline rates this site read on Rakuten's store pages on the morning of December 1, 2026, on a $100 order before tax, with the 5,000-point welcome bonus shown that day.
+
+| Store | Rate read December 1 | Points on a $100 order | With the 5,000-point bonus |
+|---|---|---|---|
+| Kate Spade | 20% | 2,000 | 7,000 |
+| Macy's, Nike, Ulta | 10% | 1,000 | 6,000 |
+| Apple, Kohl's | 2% | 200 | 5,200 |
+| Target, eBay | 1% | 100 | 5,100 |
+
+Any one of these orders passes the $25 test, if the item is in a category that earns. A store showing no cash back that morning, as Home Depot, Walmart and Costco did, earns no points and does not count. Rates move from day to day; see [the stores at their highest rate today](/rakuten-stores-at-highest-rate-today/).
 
 Whether points are worth more to you than the cash is a separate sum. See [whether the points are worth more than the cash](/rakuten-amex-points-worth-more-than-cash/).
 
@@ -58,7 +70,7 @@ Rakuten gives no deadline. What its pages say:
 - An existing member changes the payment method in Account Settings.
 - Confirmed cash back earned before the switch is converted to points and sent by the next transfer date.
 
-Two travel sites say otherwise: the setting applies only to purchases made after the switch. Given that disagreement, the order with the fewest open questions is to link Membership Rewards at sign-up, or before the first purchase. Whether a bonus earned first and switched later still becomes points is not confirmed. The steps are in [how to switch to Amex points](/rakuten-how-to-switch-to-amex-points/), and the shopping steps in [how Rakuten works, step by step](/how-does-rakuten-work-step-by-step/).
+Two travel sites say the setting applies only to purchases made after the switch. Linking Membership Rewards at sign-up, or before the first purchase, leaves the fewest open questions; whether a bonus earned first and switched later becomes points is not confirmed. The steps are in [how to switch to Amex points](/rakuten-how-to-switch-to-amex-points/), and the shopping steps in [how Rakuten works, step by step](/how-does-rakuten-work-step-by-step/).
 
 ## When the points arrive
 
@@ -68,9 +80,8 @@ Two travel sites say otherwise: the setting applies only to purchases made after
 | Bonus confirmed | At the same time as the points on the qualifying order |
 | Transfer dates | February 15, May 15, August 15 and November 15 |
 | Minimum to transfer | 501 confirmed points; 500 or fewer carry over to the next date |
-| Where they show at Amex | Under points activity as "Rakuten Additional MR Points" |
 
-A late November purchase confirmed in three weeks would transfer on February 15, 2027.
+A purchase made in the first week of December and confirmed in three weeks would transfer on February 15, 2027; one confirmed in 14 weeks would wait for May 15, 2027.
 
 ## Which Amex cards qualify
 
@@ -81,14 +92,13 @@ A late November purchase confirmed in three weeks would transfer on February 15,
 | Rakuten American Express Card | No |
 | Amex cards that earn cash back or an airline's or hotel's points | No; they are outside Membership Rewards |
 
-The card must be open and not past due, and the program terms say it must stay open and in good standing until the points arrive. You do not have to pay with it; it only decides where the reward goes. More in [Amex points instead of cash](/rakuten-amex-points-instead-of-cash/).
+The card must be open and in good standing until the points arrive. You do not have to pay with it. More in [Amex points instead of cash](/rakuten-amex-points-instead-of-cash/).
 
 ## Who should skip it
 
 - You redeem Amex points for statement credits or gift cards. That is 1 cent a point or less, so the cash bonus is equal or more.
 - You have no Membership Rewards card open. The link cannot be made without one.
 - You want certainty about a friend's-link bonus. Cash is the form every source agrees on.
-- You use promotions tied to other card issuers on Rakuten. Its terms say those are not available while you are set to Amex points.
 
 ## Quick answers
 

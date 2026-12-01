@@ -1,33 +1,38 @@
 ---
 title: Rakuten Macy's cash back: does it work, and what is excluded?
 slug: rakuten-macys-cash-back-how-it-works
-description: Rakuten Macy's cash back was 15% on Cyber Monday, November 30, 2026 (usual 2%). Furniture, electronics and marketplace items earn 1.5%.
+description: Rakuten Macy's cash back was 10% on December 1, 2026, down from 15% on Cyber Monday (usual 2%). Furniture, electronics and marketplace items earn 1.5%.
 topic: rakuten
 cta: rakuten
-checked: 2026-11-30
+checked: 2026-12-01
 ---
 
-Yes, Rakuten pays cash back at Macy's: 15% on November 30, 2026, Cyber Monday, raised from a usual 2%. Furniture, mattresses, electronics and marketplace seller items earn 1.5%, and gift cards and a list of brands earn nothing.
+On December 1, 2026, the morning after Cyber Monday, Rakuten showed 10% cash back at Macy's, down from 15% on Cyber Monday and still above the usual 2%. Furniture, mattresses, electronics and marketplace seller items earn 1.5%, and gift cards and a list of brands earn nothing.
 
 This page is information, not financial advice. Rates change daily, so check the store page on Rakuten on the day you buy. For this morning's headline rate here and at other stores, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
-## The rate, by date
+## The morning after Cyber Monday: 15% became 10%
 
-| Date read | Rate shown for most categories |
-|---|---|
-| November 21, 2026 | 13% |
-| November 24, 2026 | 10% (was 2%) |
-| November 25, 2026 | 10% (was 2%) |
-| November 26, 2026 | 12% (was 2%) |
-| November 30, 2026 (Cyber Monday) | 15% (was 2%) |
+This site reads Rakuten's Macy's page every morning. Over the sale week the rate for most categories read 10% on November 24 and 25, 12% on November 26, 15% on Black Friday, 12% on the two days after, 15% again on Cyber Monday, and 10% on December 1. The 15% rate was shown on two mornings only, the two named sale days. It was 13% on November 21, before the daily readings began.
 
-"Was" is Rakuten's own label for the store's usual rate. On November 26 the page carried a banner tying the 12% rate to Black Friday. On November 30 the banner tied 15% to Cyber Monday. A raised rate can end without notice, and how long 15% lasts is not confirmed. The rate for each day read is in the history further down this page. See [Rakuten on Black Friday](/rakuten-black-friday-cash-back-2026/) and [Rakuten on Cyber Monday](/rakuten-cyber-monday-cash-back-2026/).
+On December 1 the page still marked 10% as raised: "was 2%" is Rakuten's own label for the store's usual rate. No banner tied the rate to an event that morning, and how long 10% lasts is not confirmed.
 
-## Rates seen on November 26, 2026
+What the same order earns at each rate:
+
+| Order, goods only | Usual 2% | December 1, 10% | Cyber Monday, 15% |
+|---|---|---|---|
+| $200 coat | $4.00 | $20.00 | $30.00 |
+| $350 cookware set | $7.00 | $35.00 | $52.50 |
+
+Taxes and shipping do not count; cash back is figured on what you pay for the goods after discounts. Waiting one day past Cyber Monday cost $10 on the $200 coat. Buying on December 1 still earned $16 more than the usual rate would. Items in the 1.5% group earn the same on all three days: a $1,200 mattress comes to $18.00 and a $100 marketplace seller item to $1.50, so the sale-day rate never reached them.
+
+Each tracked store's newest reading against its Cyber Monday reading is in [Rakuten rates after Cyber Monday](/rakuten-rates-after-cyber-monday-2026/), and stores at their top reading are in [which stores are at their highest rate today](/rakuten-stores-at-highest-rate-today/). The sale days are in [Rakuten on Black Friday](/rakuten-black-friday-cash-back-2026/) and [Rakuten on Cyber Monday](/rakuten-cyber-monday-cash-back-2026/).
+
+## Rates read on December 1, 2026
 
 | Category | Rate shown |
 |---|---|
-| All other categories | 12% (was 2%) |
+| All other categories | 10% (was 2%) |
 | Furniture and mattresses | 1.5% |
 | Electronics | 1.5% |
 | Items sold and shipped by marketplace (third-party) sellers | 1.5% |
@@ -35,7 +40,7 @@ This page is information, not financial advice. Rates change daily, so check the
 
 ## What is excluded
 
-Rakuten's terms for Macy's list these as earning nothing:
+Rakuten's terms for Macy's, read on December 1, 2026, list these as earning nothing:
 
 - Gift cards, gift certificates and corporate gift cards
 - Brands: Apple, Birkenstock, BCBG, Motherhood Maternity, Hugo Boss, Mango, Pandora, Marc Jacobs
@@ -50,35 +55,23 @@ Leased brand items are not listed by name on the page. Which other brands fall u
 
 ## Coupon codes, pickup and app
 
-- **Coupon codes.** The page's FAQ says one store promo code per order can be used with Rakuten cash back. Rakuten's general page says codes not listed on Rakuten may void cash back, so the two statements pull in different directions. A code shown on Rakuten's own page is the safer choice. The deals listed on November 26 were sale links, such as up to 70% off Black Friday deals and 50% off select Levi's denim, not codes.
+- **Coupon codes.** The page's FAQ says one store promo code per order can be used with Rakuten cash back. Rakuten's general page says codes not listed on Rakuten may void cash back, so the two statements pull in different directions. A code shown on Rakuten's own page is the safer choice. The deals listed on December 1 were codes shown on Rakuten's page, such as a Friends and Family Sale offer of 10% to 30% off.
 - **Pickup.** The page describes free in-store and curbside pickup as ways to shop, but the terms do not say whether a pickup order earns. Not confirmed.
 - **App.** The terms do not mention the store's app. A purchase earns only if it starts from a Rakuten link, the Rakuten app or the extension.
 - **Adjustments.** These are excluded. The page does not define the term.
 
-## What it comes to
-
-| Purchase | Price | At 2% | At 12% | At 1.5% |
-|---|---|---|---|---|
-| Coat | $200 | $4.00 | $24.00 | n/a |
-| Cookware set | $350 | $7.00 | $42.00 | n/a |
-| Mattress | $1,200 | n/a | n/a | $18.00 |
-| Marketplace seller item | $100 | n/a | n/a | $1.50 |
-
-Taxes and shipping do not count. Cash back is figured on what you pay for the goods after discounts.
-
-Whether an item is sold by a marketplace seller moves the rate from 12% to 1.5% at the rates seen that day.
-
 ## In stores
 
-On November 26, 2026 the page showed an in-store offer next to the online rate: $10 cash back on a purchase of at least $100, valid through December 13, 2026. The in-store terms on the page:
+On December 1, 2026 the page showed an in-store offer next to the online rate: $10 cash back on a purchase of at least $100, valid through December 13, 2026. The in-store terms on the page:
 
-- US stores only, not US territories, and not for online purchases
-- Cannot be combined with other offers, and not valid on gift cards
+- US stores only, not Macy's Backstage, and not for online purchases
+- Cannot be combined with other offers
+- Not for the store's own American Express cards, layaway or installment plans, or furniture and other items ordered in a store that need shipping
 - A debit card must be run as credit, with no PIN
 - Once added, the offer covers qualifying purchases for one hour, then has to be added again
 - An added offer that is not used expires after 45 days, or when the offer ends if that is sooner
 
-The offer is a flat $10, not a percentage, so a $100 purchase and a $400 purchase earn the same. Rakuten's in-store FAQ lists the Macy's American Express card as not eligible for linking. Whether the online exclusions, such as brands, also apply in a store is not confirmed. See [how in-store cash back works](/rakuten-in-store-cash-back-how-it-works/).
+The offer is a flat $10, not a percentage, so a $100 purchase and a $400 purchase earn the same. Whether the online exclusions, such as brands and gift cards, also apply in a store is not confirmed. See [how in-store cash back works](/rakuten-in-store-cash-back-how-it-works/).
 
 ## Other department stores
 
@@ -99,13 +92,13 @@ The listing says cash back is added to the Rakuten account the same day. Online 
 ## Quick answers
 
 **What is the Rakuten Macy's cash back rate today?**
-15% on most categories on November 30, 2026, Cyber Monday, against a usual 2%. It was 12% on November 26. Rates change daily.
+10% on most categories on December 1, 2026, against a usual 2%. It was 15% on Cyber Monday, November 30. Rates change daily.
 
 **Does furniture earn the same rate?**
 No. Furniture, mattresses, electronics and marketplace seller items showed 1.5%.
 
 **Do gift cards earn cash back?**
-No. Gift cards, gift certificates and corporate gift cards are excluded, online and in stores.
+No. Gift cards, gift certificates and corporate gift cards are on the online excluded list.
 
 ## Not a Rakuten member yet
 

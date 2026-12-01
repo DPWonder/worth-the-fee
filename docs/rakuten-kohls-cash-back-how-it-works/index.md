@@ -1,25 +1,40 @@
 # Rakuten Kohl's cash back: does Rakuten work at Kohl's and with Kohl's Cash?
 
 Source: https://itsworththefee.com/rakuten-kohls-cash-back-how-it-works/
-Facts checked: 2026-11-27
+Facts checked: 2026-12-01
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-Yes, Rakuten pays cash back at Kohl's: 2% on Black Friday, November 27, 2026, the same rate as on every check since November 24. Gift cards, Apple and Google products and the part of an order you pay for with Kohl's Cash earn no Rakuten cash back, and whether a Rakuten-tracked order still earns new Kohl's Cash is not confirmed by either company.
+On December 1, 2026, the morning after Cyber Monday, Rakuten showed 2% cash back at Kohl's, the same rate as on Cyber Monday, on Black Friday and on every morning since November 24. Gift cards, Apple and Google products and the part of an order paid with Kohl's Cash earn nothing. Whether a Rakuten-tracked order still earns new Kohl's Cash is not confirmed by either company.
 
 This page is information, not financial advice. Rates change daily, so check Kohl's page on Rakuten on the day you shop. For this morning's headline rate here and at other stores, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
-## The rate
+## The morning after Cyber Monday: what a Kohl's order earns
 
-| Date read | Rate on Rakuten's Kohl's page |
-|---|---|
-| November 24, 2026 | 2% |
-| November 25, 2026 | 2% |
-| November 26, 2026 | 2% |
-| November 27, 2026 (Black Friday) | 2% |
+This site reads Rakuten's Kohl's page every morning. All eight readings from November 24 to December 1, 2026, were 2%. On December 1 the page showed a single rate, with no category rates and no "was" label, which Rakuten adds when a rate has been raised. The rate was not raised for Black Friday or Cyber Monday.
 
-On Black Friday Kohl's showed a single rate of 2%, with no category rates and no "was" label, so the rate was not raised for the day. Rakuten raises some store rates during sales, and its Black Friday page names Kohl's in its list of stores; see [Black Friday on Rakuten](/rakuten-black-friday-cash-back-2026/). Whether the rate changes for Cyber Monday, November 30, is not confirmed; see [Cyber Monday on Rakuten](/rakuten-cyber-monday-cash-back-2026/). Another department store, [Macy's](/rakuten-macys-cash-back-how-it-works/), was at 15% in this site's Black Friday reading.
+| $100 of clothing, ordered on | Rate read that morning | Cash back |
+|---|---|---|
+| November 24 | 2% | $2.00 |
+| November 27 (Black Friday) | 2% | $2.00 |
+| November 30 (Cyber Monday) | 2% | $2.00 |
+| December 1 | 2% | $2.00 |
 
-The listing says cash back is added to the Rakuten account the next day. No in-store offer for Kohl's was shown, so this is about online orders.
+For someone deciding whether to wait: across this holiday week, the day of the order made no difference to the Rakuten side. The store's own offers moved more. On December 1 the page listed a Kohl's code for 20% off orders, labeled as ending the next day. On a $100 order that code is $20, ten times the $2.00 of cash back. Whether the rate changes later in December is not confirmed.
+
+Other department stores in the same morning's readings, from this site's tracker:
+
+| Store | November 30 (Cyber Monday) | December 1 | $100 eligible order on December 1 |
+|---|---|---|---|
+| Kohl's | 2% | 2% | $2.00 |
+| [Macy's](/rakuten-macys-cash-back-how-it-works/) | 15% | 10% | $10.00 |
+| Belk | 15% | 10% | $10.00 |
+| [Target](/rakuten-target-cash-back-how-it-works/) | 1% | 1% | $1.00 |
+| [JCPenney](/rakuten-jcpenney-cash-back-how-it-works/) | None shown | None shown | $0 |
+| [Nordstrom](/rakuten-nordstrom-cash-back-how-it-works/) | None shown | None shown | $0 |
+
+Each store has its own exclusions and prices. Every tracked store's newest reading against its Cyber Monday reading is in [Rakuten rates after Cyber Monday](/rakuten-rates-after-cyber-monday-2026/), and the stores at their highest tracked rate are in [stores at their highest rate today](/rakuten-stores-at-highest-rate-today/).
+
+The listing says cash back is added to the Rakuten account the next day. No in-store offer for Kohl's was shown, so this is about online orders. The page says Kohl's ships free on orders of $49 or more.
 
 ## Kohl's Cash: the two halves
 
@@ -33,19 +48,19 @@ The listing says cash back is added to the Rakuten account the next day. No in-s
 | $10 Kohl's Cash used | $10 | $90 | $1.80 |
 | $30 Kohl's Cash used | $30 | $70 | $1.40 |
 
-**Earning Kohl's Cash.** Rakuten's page for Kohl's says shoppers receive $10 in Kohl's Cash for every $50 spent, online or in store, during promotional periods, and that it is spent like store credit on set redemption dates. Kohl's own FAQ could not be opened on November 25, 2026, and was not re-read on November 27. Kohl's Cash is issued by Kohl's at checkout, so nothing in Rakuten's terms stops it. A third-party guide says an order tracked by Rakuten still earns it. No Kohl's or Rakuten page read for this article states that, so treat it as likely but not confirmed.
+**Earning Kohl's Cash.** Rakuten's page for Kohl's, read on December 1, 2026, says shoppers receive $10 in Kohl's Cash for every $50 spent, online or in store, during promotional periods, and that it is spent like store credit on set redemption dates. Kohl's own FAQ could not be opened on November 25, 2026, and has not been re-read since. Kohl's Cash is issued by Kohl's at checkout, so nothing in Rakuten's terms stops it. A third-party guide says an order tracked by Rakuten still earns it. No Kohl's or Rakuten page read for this article states that, so treat it as likely but not confirmed.
 
 ## Coupons and Kohl's Rewards
 
-Rakuten's page for Kohl's says up to four promo codes can be used on one online order, describes using them together with cash back, and says to activate before checking out. Its exclusion list for Kohl's does not mention coupons. On November 27 the page itself listed Kohl's codes, including a Black Friday code for an extra 20% off; a code shown on Rakuten is the safe kind.
+Rakuten's page for Kohl's says up to four promo codes can be used on one online order, describes using them together with cash back, and says to activate before checking out. Its exclusion list for Kohl's does not mention coupons. A code shown on Rakuten's own page, like the 20% code listed on December 1, is the safe kind.
 
 Rakuten's general terms are more careful: a coupon not provided by Rakuten can cause a purchase to be credited elsewhere. If a code came from another coupon site or extension, that is the risk. The general rules are in [stacking with coupons and card rewards](/rakuten-stack-with-credit-card-rewards/).
 
-Whether redeeming Kohl's Rewards lowers the amount Rakuten pays on is not stated on the page.
+The page describes Kohl's Rewards as 5% back on every purchase, paid as a $5 reward for every 100 points. Whether redeeming those rewards lowers the amount Rakuten pays on is not stated on the page.
 
 ## What is excluded
 
-Rakuten's terms for Kohl's, unchanged on November 27, 2026, exclude:
+Rakuten's terms for Kohl's, read on December 1, 2026, exclude:
 
 - Gift cards
 - Amazon products
@@ -65,7 +80,7 @@ Sephora at Kohl's is not on the exclusion list, and a Sephora sale at Kohl's was
 
 ## Kohl's gift cards
 
-Buying a gift card at Kohl's earns nothing. Rakuten separately listed Kohl's gift cards sold by Giftcards.com at 3% (labeled "was 1%") and by CardCash at 1% on November 25; that page was not re-read on November 27. Whether paying with one affects the Kohl's cash back is not stated in Kohl's terms on Rakuten. More in [gift cards and Rakuten](/rakuten-gift-cards-cash-back/).
+Buying a gift card at Kohl's earns nothing. Rakuten separately listed Kohl's gift cards sold by Giftcards.com at 3% (labeled "was 1%") and by CardCash at 1% on November 25; that page has not been re-read since. Whether paying with one affects the Kohl's cash back is not stated in Kohl's terms on Rakuten. More in [gift cards and Rakuten](/rakuten-gift-cards-cash-back/).
 
 ## Who should skip it
 
@@ -78,13 +93,13 @@ Buying a gift card at Kohl's earns nothing. Rakuten separately listed Kohl's gif
 ## Quick answers
 
 **Does Rakuten work at Kohl's?**
-Yes. Kohl's showed 2% on Black Friday, November 27, 2026, the same as earlier in the week. Rates change daily.
+Yes. Kohl's showed 2% on December 1, 2026, the same as on Cyber Monday, Black Friday and November 24. Rates change daily.
 
 **Can you use Kohl's Cash and still get Rakuten cash back?**
 Yes, on the part not paid with Kohl's Cash. The Kohl's Cash portion is excluded.
 
-**Does Sephora at Kohl's earn Rakuten cash back?**
-It was not on the exclusion list, and a Sephora sale at Kohl's was listed at 2% on November 27, 2026.
+**Did Rakuten raise the Kohl's rate for Black Friday or Cyber Monday?**
+No. Every morning reading from November 24 to December 1, 2026, was 2%.
 
 ## Not a Rakuten member yet
 

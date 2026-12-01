@@ -11975,14 +11975,14 @@ With the Amex Platinum, yes. With the Sapphire Reserve, enrollment has been auto
 # Rakuten sign-up bonus: how the welcome and referral bonuses work, what to spend, and what makes one fail
 
 Source: https://itsworththefee.com/rakuten-50-bonus-how-it-works/
-Facts checked: 2026-11-28
+Facts checked: 2026-12-01
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-A new Rakuten member gets one sign-up bonus, not two: the referral bonus for joining through a member's link, or the welcome bonus for joining from Rakuten's own pages. As read on November 28, 2026, the referral offer asks for purchases that earn cash back totaling at least $50 within 90 days of signing up, and the welcome bonus asks for $25. Neither is paid for joining alone, and amounts and terms vary and change.
+A new Rakuten member gets one sign-up bonus, not two: the referral bonus for joining through a member's link, or the welcome bonus for joining from Rakuten's own pages. As read on December 1, 2026, the referral offer was $50 after purchases that earn cash back totaling at least $50 within 90 days of signing up, and the welcome bonus asks for $25. Neither is paid for joining alone, and offers change.
 
-This page is information, not financial advice. The referral offer shown runs from October 1 to December 31, 2026, and its terms say it may be modified or canceled at any time. See also [welcome bonus or referral bonus](/rakuten-welcome-bonus-vs-referral-bonus/), [how to sign up](/how-to-sign-up-for-rakuten/) and [is Rakuten free](/is-rakuten-free/).
+This page is information, not financial advice. The referral offer shown runs from October 1 to December 31, 2026, and may be changed. See also [welcome bonus or referral bonus](/rakuten-welcome-bonus-vs-referral-bonus/), [how to sign up](/how-to-sign-up-for-rakuten/) and [is Rakuten free](/is-rakuten-free/).
 
-## The two bonuses as read on November 28, 2026
+## The two bonuses as read on December 1, 2026
 
 | | Referral sign-up bonus | Welcome bonus |
 |---|---|---|
@@ -11996,7 +11996,7 @@ This page is information, not financial advice. The referral offer shown runs fr
 
 Rakuten's pages show more than one amount on the same day; which one a given new member is offered is not confirmed. Rakuten's referral FAQ says the new member gets "the bonus that was available on day of sign up."
 
-The 10% version is a separate offer, the Boost Bonus. Its terms limit it to stores where a boost is advertised, for the period named in the offer, up to $50.00 in total. The length of that period is not confirmed.
+The 10% version is a separate offer, the Boost Bonus, capped at $50.00 in total; the length of its period is not confirmed.
 
 ## The steps
 
@@ -12005,65 +12005,66 @@ The 10% version is a separate offer, the Boost Bonus. Its terms limit it to stor
 3. Choose how you want to be paid in Account Settings. A check or PayPal needs a mailing address on file; Rakuten says Membership Rewards points and Bilt Points do not.
 4. Wait for the store to confirm the purchase. The bonus is paid with your next cash back payment.
 
-Adding a referrer after an account already exists is not confirmed.
-
 ## The numbers
 
 | Rule | Detail |
 |---|---|
 | Purchase confirmed by the store | Typically 3 to 14 weeks on the payment page; 3 to 17 weeks on the status page |
-| Travel | 45 to 120 days after the booking on the payment page; 6 to 17 weeks after the trip on the American Express page |
 | When a bonus is confirmed | At the same time as the cash back on the qualifying order |
 | Payment dates | February 15, May 15, August 15, November 15 |
 | Minimum balance to be paid | $5 on the help page; $5.01 in the terms |
-| Paid by | PayPal, check, Bilt Points or Samsung Cash; Membership Rewards points for eligible American Express Card Members |
 
 See also [the sign-up bonus as Amex points](/rakuten-sign-up-bonus-as-amex-points/).
 
 ## When the money really arrives
 
-The bonus goes out on the next payment date after the store confirms your purchase. A late November purchase confirmed in three weeks is paid on February 15, 2027; one confirmed in 14 weeks is paid on May 15, 2027. More in [when Rakuten pays](/rakuten-when-do-you-get-paid/).
+The bonus goes out on the next payment date after the store confirms your purchase. A purchase made in the first week of December and confirmed in three weeks is paid on February 15, 2027; one confirmed in 14 weeks misses that date and is paid on May 15, 2027. More in [when Rakuten pays](/rakuten-when-do-you-get-paid/).
 
-Rakuten's store pages also say a first payment can come as soon as 15 days after a first purchase. Whether a referral sign-up bonus is paid ahead of the quarterly dates is not confirmed; the referral terms say only the next cash back payment.
+## What a $50 purchase earns on December 1, 2026
+
+The $50 of purchases has to earn cash back, so the store matters. This site reads the headline rate on 170 Rakuten store pages every morning. On December 1, 2026, the morning after Cyber Monday, 144 of the 170 showed cash back and 26 showed none. The sums use that morning's headline rates on a $50 order before tax and shipping.
+
+| Store | Rate read December 1 | Cash back on $50 | Counts toward the $50? |
+|---|---|---|---|
+| Kate Spade | 20% | $10.00 | Yes |
+| Under Armour | 15% | $7.50 | Yes |
+| Macy's, Nike, Ulta | 10% | $5.00 | Yes |
+| Kohl's | 2% | $1.00 | Yes |
+| Target, eBay | 1% | $0.50 | Yes, in the categories that earn |
+| Home Depot, Walmart, Wayfair, Nordstrom, Costco | No cash back | $0.00 | No |
+
+A headline rate is the store's highest rate; some categories earn less or nothing, and an item in an excluded category does not count. Rates fell at 84 of the 170 stores between Cyber Monday and December 1; see [which stores kept their Cyber Monday rate](/rakuten-rates-after-cyber-monday-2026/) and [the stores at their highest rate today](/rakuten-stores-at-highest-rate-today/).
+
+Two dates follow from the terms. A member who joins on December 1, 2026 has until about March 1, 2027 to reach the $50. The offer's last day to join is December 31, 2026, which puts the end of the 90 days at about March 31, 2027.
 
 ## What counts as a qualifying purchase
 
 A purchase qualifies only if it earns cash back through Rakuten.com, the app or the extension. These do not count:
 
 - Purchases on Amazon.com (music.amazon.com is the one exception in the terms).
-- Stores listed with no cash back, as Home Depot and Wayfair were on November 28, 2026.
 - Most gift-card purchases.
 - Tax and shipping.
 - Items or categories the store excludes.
-- Orders placed by phone, chat or customer service.
 
 ## What makes it fail
 
 **Problems with the account**
 
 - You already had a Rakuten account. Both bonuses are for new members, and the terms allow one account per person.
-- You joined without the member's link or email.
 - You referred yourself, or the two accounts share a name, address or email.
-- You live outside the 50 states or D.C. The program terms also list Canada; the current offer terms do not.
-- Someone else paid for the purchase.
+- You live outside the 50 states or D.C.
 
 **Problems with the purchase**
 
-- You returned, exchanged or canceled it.
-- You spent under the total, or bought after the 90 days.
+- You returned, exchanged or canceled it, spent under the total, or bought after the 90 days.
 - You used a coupon code not listed on Rakuten.
-- An ad blocker, VPN, declined cookies or another coupon extension stopped the tracking.
-- You filled the cart before activating Rakuten, left the tab idle, or checked out in a different tab.
+- An ad blocker, VPN, declined cookies or another coupon extension stopped the tracking, or you filled the cart before activating Rakuten.
 
 **Problems with payment**
 
 - No payment method chosen, or no mailing address on file for a check or PayPal.
 
-If a purchase does not show up after 48 hours, see [what to do about missing cash back](/rakuten-missing-cash-back-what-to-do/).
-
-## For the member who refers
-
-The referral page's terms give the referring member $50 for each new member who joins between October 1 and December 31, 2026 and meets the purchase test, with no limit on referrals. On timing, Rakuten's pages differ: the referral page says generally within 60 days of the qualifying purchase, and the help FAQ says once the new member's cash back is confirmed.
+If a purchase does not show up, see [missing cash back](/rakuten-missing-cash-back-what-to-do/).
 
 ## Who should skip it
 
@@ -12074,7 +12075,7 @@ The referral page's terms give the referring member $50 for each new member who 
 ## Quick answers
 
 **How much do I need to spend for the Rakuten referral bonus?**
-At least $50 in purchases that earn cash back, within 90 days of joining, under the offer read on November 28, 2026.
+At least $50 in purchases that earn cash back, within 90 days of joining, under the offer read on December 1, 2026.
 
 **Can I get the welcome bonus and the referral bonus?**
 No. The welcome bonus terms say it cannot be combined with the Referral Sign Up Bonus.
@@ -13267,60 +13268,48 @@ Joining costs nothing; the one fee in the terms is covered in [is Rakuten free](
 # Rakuten Best Buy cash back: does it work, and what is excluded?
 
 Source: https://itsworththefee.com/rakuten-best-buy-cash-back-how-it-works/
-Facts checked: 2026-11-30
+Facts checked: 2026-12-01
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-Yes, Rakuten pays cash back at Best Buy: up to 6% on November 30, 2026, Cyber Monday, set by category and brand, with many general categories at 1%. The headline has been up to 6% on every day read since November 25. Apple products, video game consoles, gift cards, services and warranties are excluded.
+On December 1, 2026, the morning after Cyber Monday, Rakuten showed up to 6% cash back at Best Buy, the same headline as on Cyber Monday and on every morning since November 25. The rate is set by category and brand, and many general categories earn 1%. Apple products, video game consoles, gift cards, services and warranties are excluded.
 
 This page is information, not financial advice. Rates change daily, so check the store page on Rakuten on the day you buy. For this morning's headline rate here and at other stores, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
-## The headline rate, by date
+## The morning after Cyber Monday: what changed
 
-| Date read | Headline rate on Rakuten's Best Buy page |
-|---|---|
-| November 24, 2026 | Up to 8% |
-| November 25, 2026 | Up to 6% |
-| November 26, 2026 | Up to 6% |
-| November 27, 2026 (Black Friday) | Up to 6% |
-| November 28, 2026 | Up to 6% |
-| November 29, 2026 | Up to 6% |
-| November 30, 2026 | Up to 6% |
+This site reads Rakuten's Best Buy page every morning. The headline did not move: it showed up to 8% on November 24 and up to 6% on each of the seven mornings from November 25 to December 1, with no rise on Black Friday or Cyber Monday. No "was" label was shown on December 1, so 6% was not presented as a raised rate.
 
-No "was" label was shown on November 29, so Rakuten was not presenting it as a raised rate. Brand tiers moved, as set out below. On Cyber Monday, November 30, the headline and exclusions were unchanged; the brand tiers below were read on November 29. See [Rakuten on Cyber Monday](/rakuten-cyber-monday-cash-back-2026/) and [which stores are at their highest rate today](/rakuten-stores-at-highest-rate-today/).
+The brand tiers under the headline did move. The full list was read on November 29 and again on December 1; on Cyber Monday only the headline and exclusions were read, so the tiers for that day are not confirmed. What a $200 item earns on each list:
 
-## Rates seen on November 29, 2026
+| $200 item | November 29 | December 1 |
+|---|---|---|
+| Blink home security | 2%, $4.00 | 6%, $12.00 |
+| Sony sound bar | 2%, $4.00 | 5%, $10.00 |
+| TCL TV | 2%, $4.00 | 4%, $8.00 |
+| Laptop under "All Other Laptops" | 3%, $6.00 | 1%, $2.00 |
+
+Three of those lines paid more on December 1 than on November 29, the day before Cyber Monday. Which item is in the cart matters more than the date. How every tracked store compares with its Cyber Monday reading is in [Rakuten rates after Cyber Monday](/rakuten-rates-after-cyber-monday-2026/), and the stores at their top reading are in [which stores are at their highest rate today](/rakuten-stores-at-highest-rate-today/).
+
+## Rates read on December 1, 2026
 
 A sample of the list:
 
 | Rate | Examples from Rakuten's list |
 |---|---|
-| 6% | GE and GE Profile appliances, Frigidaire and Electrolux appliances, HP printers, Ring home security, Sonos headphones, Dell and Alienware gaming laptops, Amazon tablets |
-| 5% | LG home audio, Epson EcoTank printers, Skullcandy headphones |
-| 4% | LG appliances, Meta virtual reality products, Sony digital cameras, Chromebooks |
-| 3% | Dyson, Ninja and Shark appliances, Insignia products, computer accessories, monitors, Lenovo tablets, "All Other Laptops" |
+| 6% | GE and GE Profile appliances, Frigidaire and Electrolux appliances, HP printers, Ring and Blink home security, Sonos headphones, Dell and Alienware gaming laptops, Amazon tablets, Asus routers |
+| 5% | Sony sound bars, LG home audio, Epson EcoTank printers, Skullcandy headphones |
+| 4% | TCL TVs, LG appliances, Meta virtual reality products, Sony digital cameras, Chromebooks |
+| 3% | Dyson, Ninja and Shark appliances, Insignia products, computer accessories and monitors, Lenovo tablets, Lenovo gaming laptops, Sonos home audio |
 | 2.5% | Amazon video hardware and voice assistants |
-| 2% | LG TVs, TCL TVs, Roku brand TVs, Sony headphones, Sony sound bars, Blink home security, Meta glasses |
+| 2% | LG TVs, Roku brand TVs, Sony headphones, LG laptops, Meta glasses |
 | 1.5% | Sony TVs, Acer laptops, HP inkjet printers |
-| 1% | Samsung TVs, Hisense TVs, Dell laptops, appliances, audio, smart home, "Black Friday Deals", all other items not excluded |
+| 1% | Samsung TVs, Hisense TVs, Dell laptops, "All Other Laptops", appliances, audio, smart home, "Black Friday Deals", all other items not excluded |
 
-"Black Friday Deals" was still its own category at 1%. No Cyber Monday category was on the list.
-
-Tiers move between checks. Against the list read on Black Friday, November 27:
-
-| Line | November 27 | November 29 |
-|---|---|---|
-| Frigidaire and Electrolux appliances | 4% | 6% |
-| Sonos headphones | 5% | 6% |
-| Meta virtual reality products | 6% | 4% |
-| Ninja and Shark appliances | 4% | 3% |
-| Lenovo tablets | 5% | 3% |
-| Blink home security | 5% | 2% |
-
-Sony headphones were named again, at 2%. Bose headphones were not named; whether they fall under the 1% audio line is not confirmed. Only the headline was read on November 28.
+"Black Friday Deals" was still its own category at 1%, and no Cyber Monday category was listed. Bose headphones were not named; whether they fall under the 1% audio line is not confirmed.
 
 ## What is excluded
 
-Rakuten's terms say cash back is only on select categories. The list was unchanged on November 29. Listed as earning nothing:
+Rakuten's terms say cash back is only on select categories. The list read the same on December 1, 2026. Listed as earning nothing:
 
 - Apple products and Beats headphones (what earns at Apple's own store is in [Rakuten at Apple](/rakuten-apple-cash-back-how-it-works/))
 - Video game consoles, including the PS5 Pro, and digital download games
@@ -13335,34 +13324,26 @@ Rakuten's terms say cash back is only on select categories. The list was unchang
 - Items shipped from or through a Texas distribution center (how a shopper can tell is not confirmed)
 - From marketplace sellers: Apple, flat screen TVs, "Blue Label" laptops, point and shoot cameras, game consoles
 
-The US site only. Phone orders do not qualify under Rakuten's general rules.
+The US site only.
 
 ## Where the page disagrees with itself
 
-The exclusions list names laptops and desktops, MacBooks, Wi-Fi and networking, and security. The rate list gives rates for several laptop lines, from 1% to 6%, for "Macbooks" at 1%, for Asus routers at 6% and for Ring home security at 6%. Which rule wins for a given item is not confirmed. Rates at the makers' own stores are in [laptop cash back at Dell, HP and Lenovo](/rakuten-laptop-cash-back-dell-hp-lenovo/).
+The exclusions list names laptops and desktops, MacBooks, Wi-Fi and networking, and security. On December 1 the rate list gave rates for several laptop lines, from 1% to 6%, for "Macbooks" at 1%, for Asus routers at 6% and for Ring and Blink home security at 6%. Which rule wins for a given item is not confirmed. Rates at the makers' own stores are in [laptop cash back at Dell, HP and Lenovo](/rakuten-laptop-cash-back-dell-hp-lenovo/).
 
 ## Pickup, stores, app and coupon codes
 
-- **Store pickup.** The terms do not exclude it. Rakuten's page says an order must be picked up within five days of the ready-for-pickup email or it is canceled and refunded, which ends the cash back.
-- **In stores.** The page showed an online rate only on November 29, with no in-store offer for this retailer. How linked-card offers work elsewhere is in [in-store cash back](/rakuten-in-store-cash-back-how-it-works/).
-- **App.** The terms say nothing about the store's app. A purchase earns only if it starts from Rakuten.
-- **Coupon codes.** No store-specific rule appears. Rakuten's general page says codes not listed on Rakuten may void cash back. The deals listed on November 29 were sale links, not codes.
+- **Store pickup.** The terms do not exclude it. Rakuten's page says an order not picked up within five days of the ready-for-pickup email is canceled and refunded.
+- **In stores.** The page showed an online rate only on December 1. How linked-card offers work elsewhere is in [in-store cash back](/rakuten-in-store-cash-back-how-it-works/).
+- **App.** The terms do not mention the store's app. A purchase earns only if it starts from Rakuten.
+- **Coupon codes.** No store-specific rule appears. Rakuten's general page says codes not listed on Rakuten may void cash back. The deals listed on December 1 were Cyber Week sale links, not codes.
 
 ## A shorter claim window
 
-Rakuten's general terms allow 90 days to report missing rewards. The terms for this store say missing cash back must be reported within 30 days of the order date. See [what to do when cash back did not track](/rakuten-missing-cash-back-what-to-do/).
+Rakuten's general terms allow 90 days. The terms for this store, read on December 1, say missing cash back must be reported within 30 days of the order date. See [what to do when cash back did not track](/rakuten-missing-cash-back-what-to-do/).
 
 ## What it comes to
 
-| Purchase | Price | Rate seen November 29 | Cash back |
-|---|---|---|---|
-| Samsung TV | $900 | 1% | $9.00 |
-| LG TV | $900 | 2% | $18.00 |
-| LG appliance | $1,000 | 4% | $40.00 |
-| [Dyson](/rakuten-dyson-cash-back-how-it-works/) appliance | $500 | 3% | $15.00 |
-| Game console | $500 | Excluded | $0 |
-
-Taxes, delivery and protection plans do not count.
+At the rates read on December 1, a $900 Samsung TV earns $9.00 at 1%, a $900 LG TV earns $18.00 at 2%, a $1,000 LG appliance earns $40.00 at 4%, a $500 [Dyson](/rakuten-dyson-cash-back-how-it-works/) appliance earns $15.00 at 3%, and a $500 game console earns nothing. Taxes, delivery and protection plans do not count.
 
 ## When you get the money
 
@@ -13378,7 +13359,7 @@ The listing says cash back is added to the Rakuten account the same day. Online 
 ## Quick answers
 
 **What is the Rakuten Best Buy cash back rate today?**
-Up to 6% on November 30, 2026, with many general categories at 1%. Rates change daily.
+Up to 6% on December 1, 2026, the same as on Cyber Monday, with many general categories at 1%. Rates change daily.
 
 **Do Apple products earn cash back?**
 No. Apple products are on the excluded list, as are Beats headphones.
@@ -17843,25 +17824,40 @@ No. It has its own page and its own rate, and the terms above are for kate spade
 # Rakuten Kohl's cash back: does Rakuten work at Kohl's and with Kohl's Cash?
 
 Source: https://itsworththefee.com/rakuten-kohls-cash-back-how-it-works/
-Facts checked: 2026-11-27
+Facts checked: 2026-12-01
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-Yes, Rakuten pays cash back at Kohl's: 2% on Black Friday, November 27, 2026, the same rate as on every check since November 24. Gift cards, Apple and Google products and the part of an order you pay for with Kohl's Cash earn no Rakuten cash back, and whether a Rakuten-tracked order still earns new Kohl's Cash is not confirmed by either company.
+On December 1, 2026, the morning after Cyber Monday, Rakuten showed 2% cash back at Kohl's, the same rate as on Cyber Monday, on Black Friday and on every morning since November 24. Gift cards, Apple and Google products and the part of an order paid with Kohl's Cash earn nothing. Whether a Rakuten-tracked order still earns new Kohl's Cash is not confirmed by either company.
 
 This page is information, not financial advice. Rates change daily, so check Kohl's page on Rakuten on the day you shop. For this morning's headline rate here and at other stores, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
-## The rate
+## The morning after Cyber Monday: what a Kohl's order earns
 
-| Date read | Rate on Rakuten's Kohl's page |
-|---|---|
-| November 24, 2026 | 2% |
-| November 25, 2026 | 2% |
-| November 26, 2026 | 2% |
-| November 27, 2026 (Black Friday) | 2% |
+This site reads Rakuten's Kohl's page every morning. All eight readings from November 24 to December 1, 2026, were 2%. On December 1 the page showed a single rate, with no category rates and no "was" label, which Rakuten adds when a rate has been raised. The rate was not raised for Black Friday or Cyber Monday.
 
-On Black Friday Kohl's showed a single rate of 2%, with no category rates and no "was" label, so the rate was not raised for the day. Rakuten raises some store rates during sales, and its Black Friday page names Kohl's in its list of stores; see [Black Friday on Rakuten](/rakuten-black-friday-cash-back-2026/). Whether the rate changes for Cyber Monday, November 30, is not confirmed; see [Cyber Monday on Rakuten](/rakuten-cyber-monday-cash-back-2026/). Another department store, [Macy's](/rakuten-macys-cash-back-how-it-works/), was at 15% in this site's Black Friday reading.
+| $100 of clothing, ordered on | Rate read that morning | Cash back |
+|---|---|---|
+| November 24 | 2% | $2.00 |
+| November 27 (Black Friday) | 2% | $2.00 |
+| November 30 (Cyber Monday) | 2% | $2.00 |
+| December 1 | 2% | $2.00 |
 
-The listing says cash back is added to the Rakuten account the next day. No in-store offer for Kohl's was shown, so this is about online orders.
+For someone deciding whether to wait: across this holiday week, the day of the order made no difference to the Rakuten side. The store's own offers moved more. On December 1 the page listed a Kohl's code for 20% off orders, labeled as ending the next day. On a $100 order that code is $20, ten times the $2.00 of cash back. Whether the rate changes later in December is not confirmed.
+
+Other department stores in the same morning's readings, from this site's tracker:
+
+| Store | November 30 (Cyber Monday) | December 1 | $100 eligible order on December 1 |
+|---|---|---|---|
+| Kohl's | 2% | 2% | $2.00 |
+| [Macy's](/rakuten-macys-cash-back-how-it-works/) | 15% | 10% | $10.00 |
+| Belk | 15% | 10% | $10.00 |
+| [Target](/rakuten-target-cash-back-how-it-works/) | 1% | 1% | $1.00 |
+| [JCPenney](/rakuten-jcpenney-cash-back-how-it-works/) | None shown | None shown | $0 |
+| [Nordstrom](/rakuten-nordstrom-cash-back-how-it-works/) | None shown | None shown | $0 |
+
+Each store has its own exclusions and prices. Every tracked store's newest reading against its Cyber Monday reading is in [Rakuten rates after Cyber Monday](/rakuten-rates-after-cyber-monday-2026/), and the stores at their highest tracked rate are in [stores at their highest rate today](/rakuten-stores-at-highest-rate-today/).
+
+The listing says cash back is added to the Rakuten account the next day. No in-store offer for Kohl's was shown, so this is about online orders. The page says Kohl's ships free on orders of $49 or more.
 
 ## Kohl's Cash: the two halves
 
@@ -17875,19 +17871,19 @@ The listing says cash back is added to the Rakuten account the next day. No in-s
 | $10 Kohl's Cash used | $10 | $90 | $1.80 |
 | $30 Kohl's Cash used | $30 | $70 | $1.40 |
 
-**Earning Kohl's Cash.** Rakuten's page for Kohl's says shoppers receive $10 in Kohl's Cash for every $50 spent, online or in store, during promotional periods, and that it is spent like store credit on set redemption dates. Kohl's own FAQ could not be opened on November 25, 2026, and was not re-read on November 27. Kohl's Cash is issued by Kohl's at checkout, so nothing in Rakuten's terms stops it. A third-party guide says an order tracked by Rakuten still earns it. No Kohl's or Rakuten page read for this article states that, so treat it as likely but not confirmed.
+**Earning Kohl's Cash.** Rakuten's page for Kohl's, read on December 1, 2026, says shoppers receive $10 in Kohl's Cash for every $50 spent, online or in store, during promotional periods, and that it is spent like store credit on set redemption dates. Kohl's own FAQ could not be opened on November 25, 2026, and has not been re-read since. Kohl's Cash is issued by Kohl's at checkout, so nothing in Rakuten's terms stops it. A third-party guide says an order tracked by Rakuten still earns it. No Kohl's or Rakuten page read for this article states that, so treat it as likely but not confirmed.
 
 ## Coupons and Kohl's Rewards
 
-Rakuten's page for Kohl's says up to four promo codes can be used on one online order, describes using them together with cash back, and says to activate before checking out. Its exclusion list for Kohl's does not mention coupons. On November 27 the page itself listed Kohl's codes, including a Black Friday code for an extra 20% off; a code shown on Rakuten is the safe kind.
+Rakuten's page for Kohl's says up to four promo codes can be used on one online order, describes using them together with cash back, and says to activate before checking out. Its exclusion list for Kohl's does not mention coupons. A code shown on Rakuten's own page, like the 20% code listed on December 1, is the safe kind.
 
 Rakuten's general terms are more careful: a coupon not provided by Rakuten can cause a purchase to be credited elsewhere. If a code came from another coupon site or extension, that is the risk. The general rules are in [stacking with coupons and card rewards](/rakuten-stack-with-credit-card-rewards/).
 
-Whether redeeming Kohl's Rewards lowers the amount Rakuten pays on is not stated on the page.
+The page describes Kohl's Rewards as 5% back on every purchase, paid as a $5 reward for every 100 points. Whether redeeming those rewards lowers the amount Rakuten pays on is not stated on the page.
 
 ## What is excluded
 
-Rakuten's terms for Kohl's, unchanged on November 27, 2026, exclude:
+Rakuten's terms for Kohl's, read on December 1, 2026, exclude:
 
 - Gift cards
 - Amazon products
@@ -17907,7 +17903,7 @@ Sephora at Kohl's is not on the exclusion list, and a Sephora sale at Kohl's was
 
 ## Kohl's gift cards
 
-Buying a gift card at Kohl's earns nothing. Rakuten separately listed Kohl's gift cards sold by Giftcards.com at 3% (labeled "was 1%") and by CardCash at 1% on November 25; that page was not re-read on November 27. Whether paying with one affects the Kohl's cash back is not stated in Kohl's terms on Rakuten. More in [gift cards and Rakuten](/rakuten-gift-cards-cash-back/).
+Buying a gift card at Kohl's earns nothing. Rakuten separately listed Kohl's gift cards sold by Giftcards.com at 3% (labeled "was 1%") and by CardCash at 1% on November 25; that page has not been re-read since. Whether paying with one affects the Kohl's cash back is not stated in Kohl's terms on Rakuten. More in [gift cards and Rakuten](/rakuten-gift-cards-cash-back/).
 
 ## Who should skip it
 
@@ -17920,13 +17916,13 @@ Buying a gift card at Kohl's earns nothing. Rakuten separately listed Kohl's gif
 ## Quick answers
 
 **Does Rakuten work at Kohl's?**
-Yes. Kohl's showed 2% on Black Friday, November 27, 2026, the same as earlier in the week. Rates change daily.
+Yes. Kohl's showed 2% on December 1, 2026, the same as on Cyber Monday, Black Friday and November 24. Rates change daily.
 
 **Can you use Kohl's Cash and still get Rakuten cash back?**
 Yes, on the part not paid with Kohl's Cash. The Kohl's Cash portion is excluded.
 
-**Does Sephora at Kohl's earn Rakuten cash back?**
-It was not on the exclusion list, and a Sephora sale at Kohl's was listed at 2% on November 27, 2026.
+**Did Rakuten raise the Kohl's rate for Black Friday or Cyber Monday?**
+No. Every morning reading from November 24 to December 1, 2026, was 2%.
 
 ## Not a Rakuten member yet
 
@@ -18472,30 +18468,35 @@ Joining costs nothing; the one fee in the terms is covered in [is Rakuten free](
 # Rakuten Macy's cash back: does it work, and what is excluded?
 
 Source: https://itsworththefee.com/rakuten-macys-cash-back-how-it-works/
-Facts checked: 2026-11-30
+Facts checked: 2026-12-01
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-Yes, Rakuten pays cash back at Macy's: 15% on November 30, 2026, Cyber Monday, raised from a usual 2%. Furniture, mattresses, electronics and marketplace seller items earn 1.5%, and gift cards and a list of brands earn nothing.
+On December 1, 2026, the morning after Cyber Monday, Rakuten showed 10% cash back at Macy's, down from 15% on Cyber Monday and still above the usual 2%. Furniture, mattresses, electronics and marketplace seller items earn 1.5%, and gift cards and a list of brands earn nothing.
 
 This page is information, not financial advice. Rates change daily, so check the store page on Rakuten on the day you buy. For this morning's headline rate here and at other stores, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
-## The rate, by date
+## The morning after Cyber Monday: 15% became 10%
 
-| Date read | Rate shown for most categories |
-|---|---|
-| November 21, 2026 | 13% |
-| November 24, 2026 | 10% (was 2%) |
-| November 25, 2026 | 10% (was 2%) |
-| November 26, 2026 | 12% (was 2%) |
-| November 30, 2026 (Cyber Monday) | 15% (was 2%) |
+This site reads Rakuten's Macy's page every morning. Over the sale week the rate for most categories read 10% on November 24 and 25, 12% on November 26, 15% on Black Friday, 12% on the two days after, 15% again on Cyber Monday, and 10% on December 1. The 15% rate was shown on two mornings only, the two named sale days. It was 13% on November 21, before the daily readings began.
 
-"Was" is Rakuten's own label for the store's usual rate. On November 26 the page carried a banner tying the 12% rate to Black Friday. On November 30 the banner tied 15% to Cyber Monday. A raised rate can end without notice, and how long 15% lasts is not confirmed. The rate for each day read is in the history further down this page. See [Rakuten on Black Friday](/rakuten-black-friday-cash-back-2026/) and [Rakuten on Cyber Monday](/rakuten-cyber-monday-cash-back-2026/).
+On December 1 the page still marked 10% as raised: "was 2%" is Rakuten's own label for the store's usual rate. No banner tied the rate to an event that morning, and how long 10% lasts is not confirmed.
 
-## Rates seen on November 26, 2026
+What the same order earns at each rate:
+
+| Order, goods only | Usual 2% | December 1, 10% | Cyber Monday, 15% |
+|---|---|---|---|
+| $200 coat | $4.00 | $20.00 | $30.00 |
+| $350 cookware set | $7.00 | $35.00 | $52.50 |
+
+Taxes and shipping do not count; cash back is figured on what you pay for the goods after discounts. Waiting one day past Cyber Monday cost $10 on the $200 coat. Buying on December 1 still earned $16 more than the usual rate would. Items in the 1.5% group earn the same on all three days: a $1,200 mattress comes to $18.00 and a $100 marketplace seller item to $1.50, so the sale-day rate never reached them.
+
+Each tracked store's newest reading against its Cyber Monday reading is in [Rakuten rates after Cyber Monday](/rakuten-rates-after-cyber-monday-2026/), and stores at their top reading are in [which stores are at their highest rate today](/rakuten-stores-at-highest-rate-today/). The sale days are in [Rakuten on Black Friday](/rakuten-black-friday-cash-back-2026/) and [Rakuten on Cyber Monday](/rakuten-cyber-monday-cash-back-2026/).
+
+## Rates read on December 1, 2026
 
 | Category | Rate shown |
 |---|---|
-| All other categories | 12% (was 2%) |
+| All other categories | 10% (was 2%) |
 | Furniture and mattresses | 1.5% |
 | Electronics | 1.5% |
 | Items sold and shipped by marketplace (third-party) sellers | 1.5% |
@@ -18503,7 +18504,7 @@ This page is information, not financial advice. Rates change daily, so check the
 
 ## What is excluded
 
-Rakuten's terms for Macy's list these as earning nothing:
+Rakuten's terms for Macy's, read on December 1, 2026, list these as earning nothing:
 
 - Gift cards, gift certificates and corporate gift cards
 - Brands: Apple, Birkenstock, BCBG, Motherhood Maternity, Hugo Boss, Mango, Pandora, Marc Jacobs
@@ -18518,35 +18519,23 @@ Leased brand items are not listed by name on the page. Which other brands fall u
 
 ## Coupon codes, pickup and app
 
-- **Coupon codes.** The page's FAQ says one store promo code per order can be used with Rakuten cash back. Rakuten's general page says codes not listed on Rakuten may void cash back, so the two statements pull in different directions. A code shown on Rakuten's own page is the safer choice. The deals listed on November 26 were sale links, such as up to 70% off Black Friday deals and 50% off select Levi's denim, not codes.
+- **Coupon codes.** The page's FAQ says one store promo code per order can be used with Rakuten cash back. Rakuten's general page says codes not listed on Rakuten may void cash back, so the two statements pull in different directions. A code shown on Rakuten's own page is the safer choice. The deals listed on December 1 were codes shown on Rakuten's page, such as a Friends and Family Sale offer of 10% to 30% off.
 - **Pickup.** The page describes free in-store and curbside pickup as ways to shop, but the terms do not say whether a pickup order earns. Not confirmed.
 - **App.** The terms do not mention the store's app. A purchase earns only if it starts from a Rakuten link, the Rakuten app or the extension.
 - **Adjustments.** These are excluded. The page does not define the term.
 
-## What it comes to
-
-| Purchase | Price | At 2% | At 12% | At 1.5% |
-|---|---|---|---|---|
-| Coat | $200 | $4.00 | $24.00 | n/a |
-| Cookware set | $350 | $7.00 | $42.00 | n/a |
-| Mattress | $1,200 | n/a | n/a | $18.00 |
-| Marketplace seller item | $100 | n/a | n/a | $1.50 |
-
-Taxes and shipping do not count. Cash back is figured on what you pay for the goods after discounts.
-
-Whether an item is sold by a marketplace seller moves the rate from 12% to 1.5% at the rates seen that day.
-
 ## In stores
 
-On November 26, 2026 the page showed an in-store offer next to the online rate: $10 cash back on a purchase of at least $100, valid through December 13, 2026. The in-store terms on the page:
+On December 1, 2026 the page showed an in-store offer next to the online rate: $10 cash back on a purchase of at least $100, valid through December 13, 2026. The in-store terms on the page:
 
-- US stores only, not US territories, and not for online purchases
-- Cannot be combined with other offers, and not valid on gift cards
+- US stores only, not Macy's Backstage, and not for online purchases
+- Cannot be combined with other offers
+- Not for the store's own American Express cards, layaway or installment plans, or furniture and other items ordered in a store that need shipping
 - A debit card must be run as credit, with no PIN
 - Once added, the offer covers qualifying purchases for one hour, then has to be added again
 - An added offer that is not used expires after 45 days, or when the offer ends if that is sooner
 
-The offer is a flat $10, not a percentage, so a $100 purchase and a $400 purchase earn the same. Rakuten's in-store FAQ lists the Macy's American Express card as not eligible for linking. Whether the online exclusions, such as brands, also apply in a store is not confirmed. See [how in-store cash back works](/rakuten-in-store-cash-back-how-it-works/).
+The offer is a flat $10, not a percentage, so a $100 purchase and a $400 purchase earn the same. Whether the online exclusions, such as brands and gift cards, also apply in a store is not confirmed. See [how in-store cash back works](/rakuten-in-store-cash-back-how-it-works/).
 
 ## Other department stores
 
@@ -18567,13 +18556,13 @@ The listing says cash back is added to the Rakuten account the same day. Online 
 ## Quick answers
 
 **What is the Rakuten Macy's cash back rate today?**
-15% on most categories on November 30, 2026, Cyber Monday, against a usual 2%. It was 12% on November 26. Rates change daily.
+10% on most categories on December 1, 2026, against a usual 2%. It was 15% on Cyber Monday, November 30. Rates change daily.
 
 **Does furniture earn the same rate?**
 No. Furniture, mattresses, electronics and marketplace seller items showed 1.5%.
 
 **Do gift cards earn cash back?**
-No. Gift cards, gift certificates and corporate gift cards are excluded, online and in stores.
+No. Gift cards, gift certificates and corporate gift cards are on the online excluded list.
 
 ## Not a Rakuten member yet
 
@@ -21196,12 +21185,12 @@ Yes. Sixteen of the 22 tracked shoe stores were higher on November 30 than on No
 # Can you take the Rakuten sign-up bonus as Amex points instead of cash?
 
 Source: https://itsworththefee.com/rakuten-sign-up-bonus-as-amex-points/
-Facts checked: 2026-11-28
+Facts checked: 2026-12-01
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-Rakuten's own pages, read on November 28, 2026, say yes for its standard welcome bonus: it is added to your next cash back payment or points transfer, and Rakuten's American Express page states the bonus in points. For the bonus that comes with a friend's referral link, Rakuten's referral pages do not mention points and travel sites disagree, so that part is not confirmed.
+Rakuten's own pages, read on December 1, 2026, say yes for its standard welcome bonus: it is added to your next cash back payment or points transfer, and Rakuten's American Express page showed it as 5,000 points after $25 of purchases within 90 days. For the bonus that comes with a friend's referral link, Rakuten's referral pages do not mention points and travel sites disagree, so that part is not confirmed.
 
-This page is information, not financial advice. Bonus offers change, and the amount shown on the day you join is the one that applies to you.
+This page is information, not financial advice. Offers change; the amount shown the day you join applies.
 
 ## Two different bonuses
 
@@ -21211,7 +21200,7 @@ Rakuten has two new-member bonuses, and its terms say they cannot be combined.
 |---|---|---|
 | Purchases needed | At least $25 | At least $50 |
 | Time limit | 90 days from joining | 90 days from joining |
-| Amount shown on November 28, 2026 | 5,000 points on the American Express page | $50 on the referral page |
+| Amount shown on December 1, 2026 | 5,000 points on the American Express page | $50 on the referral page |
 | Paid as points, per Rakuten | Yes: terms say "Cash Back payment or points transfer" | Not stated on the referral pages |
 | Paid as points, per travel sites | Not addressed separately | Two say yes, two say no |
 
@@ -21220,9 +21209,8 @@ How both bonuses work in cash is covered in [how the sign-up and referral bonuse
 ## What Rakuten says
 
 - The welcome bonus terms say the bonus is added to the next cash back payment or points transfer, and that a qualifying purchase is one that earns cash back or points. Amazon.com purchases do not count.
-- Rakuten's American Express page showed a welcome bonus of 5,000 points for new members who spend at least $25, before taxes, on purchases eligible for points within 90 days. The page said the offer ends soon and gave no end date. That figure is what the page showed that day, not a fixed amount.
+- Rakuten's American Express page showed a welcome bonus of 5,000 points for new members who spend at least $25, before taxes, on purchases eligible for points within 90 days. The page said the offer ends soon.
 - The Membership Rewards FAQ says confirmed points earned on purchases, bonuses and other rewards are transferred to Amex, and that bonuses are confirmed at the same time as the points on the order they depend on.
-- The Membership Rewards program terms say cash back accrued but not yet paid before the accounts are linked is converted into points.
 - The referral page, the referral offer terms and the referral program terms do not mention points at all. They state the new member's bonus only as a dollar amount.
 
 ## What travel sites say about a friend's link
@@ -21234,11 +21222,24 @@ How both bonuses work in cash is covered in [how the sign-up and referral bonuse
 | One Mile at a Time | No; says the setting cannot be changed retroactively | November 22, 2026 |
 | The Points Guy | No; the enrollment bonus stays cash | Published August 2025, modified April 2026 |
 
-All four pages were re-read on November 28, 2026. The sources disagree, and Rakuten's referral pages do not settle it. Treat points on a friend's-link bonus as possible but not confirmed.
+The four travel-site pages were last re-read on November 28, 2026; Rakuten's own pages were re-read on December 1, 2026. The sources disagree, and Rakuten's referral pages do not settle it. Treat points on a friend's-link bonus as possible but not confirmed.
 
 ## The ratio
 
-Rakuten pays 1 Membership Rewards point per cent of cash back. Its example is 10% cash back becoming 10 points per dollar. On that basis $1 of bonus is 100 points, which matches the 5,000-point welcome bonus beside a $50 referral bonus. Rakuten does not print a separate ratio for bonuses.
+Rakuten pays 1 Membership Rewards point per cent of cash back. Its example is 10% cash back becoming 10 points per dollar. On that basis $1 of bonus is 100 points.
+
+## What the points come to at rates read on December 1, 2026
+
+The sums below use headline rates this site read on Rakuten's store pages on the morning of December 1, 2026, on a $100 order before tax, with the 5,000-point welcome bonus shown that day.
+
+| Store | Rate read December 1 | Points on a $100 order | With the 5,000-point bonus |
+|---|---|---|---|
+| Kate Spade | 20% | 2,000 | 7,000 |
+| Macy's, Nike, Ulta | 10% | 1,000 | 6,000 |
+| Apple, Kohl's | 2% | 200 | 5,200 |
+| Target, eBay | 1% | 100 | 5,100 |
+
+Any one of these orders passes the $25 test, if the item is in a category that earns. A store showing no cash back that morning, as Home Depot, Walmart and Costco did, earns no points and does not count. Rates move from day to day; see [the stores at their highest rate today](/rakuten-stores-at-highest-rate-today/).
 
 Whether points are worth more to you than the cash is a separate sum. See [whether the points are worth more than the cash](/rakuten-amex-points-worth-more-than-cash/).
 
@@ -21250,7 +21251,7 @@ Rakuten gives no deadline. What its pages say:
 - An existing member changes the payment method in Account Settings.
 - Confirmed cash back earned before the switch is converted to points and sent by the next transfer date.
 
-Two travel sites say otherwise: the setting applies only to purchases made after the switch. Given that disagreement, the order with the fewest open questions is to link Membership Rewards at sign-up, or before the first purchase. Whether a bonus earned first and switched later still becomes points is not confirmed. The steps are in [how to switch to Amex points](/rakuten-how-to-switch-to-amex-points/), and the shopping steps in [how Rakuten works, step by step](/how-does-rakuten-work-step-by-step/).
+Two travel sites say the setting applies only to purchases made after the switch. Linking Membership Rewards at sign-up, or before the first purchase, leaves the fewest open questions; whether a bonus earned first and switched later becomes points is not confirmed. The steps are in [how to switch to Amex points](/rakuten-how-to-switch-to-amex-points/), and the shopping steps in [how Rakuten works, step by step](/how-does-rakuten-work-step-by-step/).
 
 ## When the points arrive
 
@@ -21260,9 +21261,8 @@ Two travel sites say otherwise: the setting applies only to purchases made after
 | Bonus confirmed | At the same time as the points on the qualifying order |
 | Transfer dates | February 15, May 15, August 15 and November 15 |
 | Minimum to transfer | 501 confirmed points; 500 or fewer carry over to the next date |
-| Where they show at Amex | Under points activity as "Rakuten Additional MR Points" |
 
-A late November purchase confirmed in three weeks would transfer on February 15, 2027.
+A purchase made in the first week of December and confirmed in three weeks would transfer on February 15, 2027; one confirmed in 14 weeks would wait for May 15, 2027.
 
 ## Which Amex cards qualify
 
@@ -21273,14 +21273,13 @@ A late November purchase confirmed in three weeks would transfer on February 15,
 | Rakuten American Express Card | No |
 | Amex cards that earn cash back or an airline's or hotel's points | No; they are outside Membership Rewards |
 
-The card must be open and not past due, and the program terms say it must stay open and in good standing until the points arrive. You do not have to pay with it; it only decides where the reward goes. More in [Amex points instead of cash](/rakuten-amex-points-instead-of-cash/).
+The card must be open and in good standing until the points arrive. You do not have to pay with it. More in [Amex points instead of cash](/rakuten-amex-points-instead-of-cash/).
 
 ## Who should skip it
 
 - You redeem Amex points for statement credits or gift cards. That is 1 cent a point or less, so the cash bonus is equal or more.
 - You have no Membership Rewards card open. The link cannot be made without one.
 - You want certainty about a friend's-link bonus. Cash is the form every source agrees on.
-- You use promotions tied to other card issuers on Rakuten. Its terms say those are not available while you are set to Amex points.
 
 ## Quick answers
 
@@ -21820,74 +21819,79 @@ Joining costs nothing; the one fee in the terms is covered in [is Rakuten free](
 # Rakuten Target cash back: does it work, and what is excluded?
 
 Source: https://itsworththefee.com/rakuten-target-cash-back-how-it-works/
-Facts checked: 2026-11-30
+Facts checked: 2026-12-01
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-Yes, Rakuten pays cash back at Target, but only on some departments. On Cyber Monday, November 30, 2026, Rakuten's Target page showed 1% cash back, the same as on every check since November 24 including Black Friday, limited to categories such as apparel, home, furniture, kitchen and beauty. Grocery, electronics, toys, gift cards and Drive Up orders are excluded.
+On December 1, 2026, the morning after Cyber Monday, Rakuten showed 1% cash back at Target, the same rate as on Cyber Monday, on Black Friday and on every morning since November 24. The 1% applies only to listed departments such as apparel, home, furniture, kitchen and beauty. Grocery, electronics, toys, gift cards and Drive Up orders earn nothing.
 
 This page is information, not financial advice. Rates change daily, so check the store page on Rakuten on the day you buy. For this morning's headline rate here and at other stores, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
-## The rate, by date
+## The morning after Cyber Monday: what a Target order earns
 
-| Date read | Rate on Rakuten's Target page |
-|---|---|
-| November 24, 2026 | 1% |
-| November 25, 2026 | 1% |
-| November 26, 2026 | 1% |
-| November 27, 2026 (Black Friday) | 1% |
-| November 29, 2026 | 1% |
-| November 30, 2026 (Cyber Monday) | 1% |
+This site reads Rakuten's Target page every morning. All eight readings from November 24 to December 1, 2026, were 1%. The rate was not raised for Black Friday or Cyber Monday, so it did not fall back afterward either. The page showed no "was" label, which Rakuten adds when a rate has been raised, so 1% looks like the standard rate.
 
-The rate was not raised for Black Friday or for Cyber Monday. The page showed no "was" label, which Rakuten adds when a rate has been raised, so 1% looks like the standard rate. Rakuten's terms say rates can vary by member, product category and where the offer is shown. On November 30 the page still listed the 7.5% offer on select Procter & Gamble products and said cash back is added to the account the same day. Many other stores were raised that morning; see [which rates went up on Cyber Monday](/rakuten-rates-that-rose-on-cyber-monday-2026/), [Rakuten on Black Friday](/rakuten-black-friday-cash-back-2026/) and [Rakuten on Cyber Monday](/rakuten-cyber-monday-cash-back-2026/).
+On December 1 the page listed the same 1% for each group it names: Apparel & Accessories, Baby Gear & Furniture, Beauty & Personal Care, Home & Outdoor Living, and Other Categories.
+
+| $200 of apparel and kitchen items, ordered on | Rate read that morning | Cash back |
+|---|---|---|
+| November 24 | 1% | $2.00 |
+| November 27 (Black Friday) | 1% | $2.00 |
+| November 30 (Cyber Monday) | 1% | $2.00 |
+| December 1 | 1% | $2.00 |
+
+For someone deciding whether to wait: across this holiday week, the day of the order made no difference to the Rakuten side. The store's own sale price is the part that moves. Rakuten's terms say rates can vary by member, product category and where the offer is shown, and a later change is not confirmed either way.
+
+One thing did change. On November 30 the page still listed a 7.5% offer on select Procter & Gamble products. On December 1 the Procter & Gamble products shown, including diapers and floor-cleaning kits, were listed at 1%. A $30 floor-cleaning kit earns $0.30 at 1%, against $2.25 at 7.5%.
+
+Other general stores in the same morning's readings, from this site's tracker:
+
+| Store | November 30 (Cyber Monday) | December 1 | $200 eligible order on December 1 |
+|---|---|---|---|
+| Target | 1% | 1% | $2.00 |
+| [Kohl's](/rakuten-kohls-cash-back-how-it-works/) | 2% | 2% | $4.00 |
+| [Macy's](/rakuten-macys-cash-back-how-it-works/) | 15% | 10% | $20.00 |
+| [Walmart](/rakuten-walmart-cash-back-how-it-works/) | None shown | None shown | $0 |
+| [Costco](/rakuten-costco-cash-back-how-it-works/) | None shown | None shown | $0 |
+
+Each store has its own exclusions, so the same cart may not be eligible everywhere. Every tracked store's newest reading against its Cyber Monday reading is in [Rakuten rates after Cyber Monday](/rakuten-rates-after-cyber-monday-2026/), and the stores at their highest tracked rate are in [stores at their highest rate today](/rakuten-stores-at-highest-rate-today/).
 
 ## What earns and what does not
 
 Rakuten's terms for Target work as an allow list. Only the named categories earn.
 
-| Earns the 1% (as listed November 27, 2026) | Earns nothing |
+| Earns the 1% (read on December 1, 2026) | Earns nothing |
 |---|---|
-| Apparel, jewelry and accessories | Grocery and household essentials |
-| Baby gear | Diapers, wipes, baby food and formula |
+| Apparel, jewelry and accessories | Grocery, household commodities and essentials |
+| Baby gear | Diapers, wipes, baby food, formula and baby toiletries |
 | Furniture | Home electronics and Apple products |
 | Kitchen and home decor | Small appliances |
 | Beauty, personal care and bath | Toys, bicycles, sports and outdoors |
 | Outdoor furniture and decor | Pets, music, books, movies, video games and consoles |
 | | Pharmacy and over-the-counter items, optical, photo, cafe |
 | | Prepaid cards and gift cards |
-| | Target Circle 360, contract mobile |
-| | Drive Up orders |
+| | Target Circle 360, contract mobile, SweetJOJO |
+| | Drive Up items and orders |
 
-The terms carry one limited-time exception: select Procter & Gamble products in otherwise excluded categories are eligible, including certain diaper, razor and floor-cleaning brands. On November 27 the page showed a 7.5% offer on a handful of these products, such as two diaper brands and floor-cleaning kits. It showed the same 7.5% on November 21 and no separate rate on November 24, so the offer comes and goes. How long it lasts is not confirmed.
+The terms carry one limited-time exception: select Procter & Gamble products in otherwise excluded categories are eligible. The products named on December 1 were two diaper brands, Venus, Gillette, Braun and Swiffer. How long the exception lasts is not confirmed.
 
 ## Other terms on the page
 
-- **Coupon codes.** The terms say using a code not listed on Rakuten will void the cash back. The deals listed on November 27 were sale links, not codes.
+All read on December 1, 2026.
+
+- **Coupon codes.** The terms say using a code not listed on Rakuten will void the cash back. The Target deals listed that day were sale links, not codes.
 - **Free gift card promotions.** If an order comes with a free Target gift card, the amount that earns is reduced by the value of that card.
 - **Resale.** Orders Target judges to be for reselling do not earn.
 - **US site only.** Orders placed through Target sites for other countries void the cash back.
 - **Pickup.** Drive Up orders are excluded. The terms do not mention in-store Order Pickup, so that is not confirmed.
 - **App.** The terms do not mention the Target app. Rakuten's general rule is that a purchase only earns if it starts from a Rakuten link, in the Rakuten app or with the extension.
 - **Target Circle earnings.** These appear on the excluded list. Whether that means the part of an order paid with them is not confirmed. Paying with the store's own card is a separate question; see [Rakuten and the Target Circle Card](/rakuten-target-circle-card-stack/).
+- **Shipping.** The page says Target ships free on orders of $35 or more.
 
-## What it comes to
-
-| Eligible spend | At 1% |
-|---|---|
-| $50 | $0.50 |
-| $200 | $2.00 |
-| $600 (a sofa) | $6.00 |
-
-Taxes and shipping never count, according to Rakuten. A mixed cart earns only on the eligible items.
-
-A store coupon code worth more than 1% saves more than the cash back it voids. On a $200 order, a 5% code is $10 against $2.
-
-## Other big-box stores
-
-Groceries and household goods are most of what many shoppers buy here, and they earn nothing. The other large chains are each handled differently on Rakuten: see [Walmart](/rakuten-walmart-cash-back-how-it-works/) and [Costco](/rakuten-costco-cash-back-how-it-works/).
+Taxes and shipping never count toward cash back, according to Rakuten. A mixed cart earns only on the eligible items. A store coupon code worth more than 1% saves more than the cash back it voids: on a $200 order, a 5% code is $10 against $2.
 
 ## In stores
 
-The store's page on Rakuten showed an online rate only on November 27, 2026, with no in-store offer beside it. Rakuten's full in-store offer list was not re-read that day, so an in-store Target offer is not confirmed. See [how in-store cash back works](/rakuten-in-store-cash-back-how-it-works/).
+The store's page on Rakuten showed an online rate only on December 1, 2026, with no in-store offer beside it. Rakuten's full in-store offer list was not re-read that day, so an in-store Target offer is not confirmed. See [how in-store cash back works](/rakuten-in-store-cash-back-how-it-works/).
 
 ## When you get the money
 
@@ -21898,16 +21902,16 @@ The listing says cash back is added to the Rakuten account the same day. Online 
 - Your Target orders are mostly groceries, household goods, toys or electronics. None of those earn.
 - You use Drive Up. Those orders are excluded.
 - You have a coupon code that is not on Rakuten and it is worth more than 1%.
-- You pay mainly with Target gift cards from promotions. The earning amount is reduced.
+- Your order comes with a free Target gift card from a promotion. The earning amount is reduced.
 - Your eligible spend is small. A Rakuten payment needs about $5 confirmed across all stores.
 
 ## Quick answers
 
 **What rate does Rakuten pay at Target?**
-1% on listed categories on Black Friday, November 27, 2026, the same as earlier in the week. Rates change daily.
+1% on listed categories on December 1, 2026, the same as on Cyber Monday, Black Friday and November 24. Rates change daily.
 
-**Do Target groceries earn cash back?**
-No. Grocery and household essentials are on the excluded list.
+**Did Rakuten raise the Target rate for Black Friday or Cyber Monday?**
+No. Every morning reading from November 24 to December 1, 2026, was 1%.
 
 **Do Drive Up orders count?**
 No. Rakuten's terms for Target exclude Drive Up orders. In-store Order Pickup is not mentioned.
@@ -22656,40 +22660,43 @@ Joining costs nothing; the one fee in the terms is covered in [is Rakuten free](
 # Rakuten Ulta cash back: does Rakuten work at Ulta, and what is excluded?
 
 Source: https://itsworththefee.com/rakuten-ulta-cash-back-how-it-works/
-Facts checked: 2026-11-30
+Facts checked: 2026-12-01
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-Yes, Rakuten works at Ulta Beauty: 15% cash back on Cyber Monday, November 30, 2026, up from 12% the day before and from a usual 2%. Dior products, Marketplace items, gift cards and the part of an order paid with Ulta rewards earn nothing.
+On December 1, 2026, the morning after Cyber Monday, Rakuten showed 10% cash back at Ulta Beauty, down from 15% on Cyber Monday and still above the usual 2%. Dior products, Marketplace items, gift cards and the part of an order paid with Ulta rewards earn nothing.
 
 This page is information, not financial advice. Rates change daily, so check Ulta's page on Rakuten on the day you shop. For this morning's headline rate here and at other stores, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
-## The rate
+## The morning after Cyber Monday: what an Ulta order earns
 
-| Date read | Rate shown on Rakuten's Ulta page |
-|---|---|
-| November 24, 2026 | 2% |
-| November 25, 2026 | 2% |
-| November 26, 2026 | 12% (was 2%) |
-| November 27, 2026 (Black Friday) | 12% |
-| November 28, 2026 | 12% (was 2%) |
-| November 29, 2026 | 12% |
-| November 30, 2026 (Cyber Monday) | 15% (was 2%) |
+This site reads Rakuten's Ulta page every morning. The readings were 2% on November 24 and 25, 12% from November 26 through November 29, including Black Friday, 15% on Cyber Monday, November 30, and 10% on December 1. On December 1 the page showed one rate across the store, labeled "was 2%". "Was" is Rakuten's own label for the usual rate, so the raised rate had been cut by a third but had not ended.
 
-Ulta showed one rate across the store, with no category rates. "Was" is Rakuten's own label for the usual rate. On November 28 several of the Ulta deals listed on the page were labeled Black Friday and "ends today". Those labels are on the store's sales; the page gave no end date for the 12% rate itself. On Cyber Monday the rate rose to 15%, and some Ulta deals on the page were labeled "ends tomorrow"; again those dates are for the deals, and how long the 15% lasts is not confirmed. Other beauty stores that morning: Dermstore and Bluemercury 20%, Walgreens and Clinique 15%. See [which rates went up on Cyber Monday](/rakuten-rates-that-rose-on-cyber-monday-2026/), [Black Friday on Rakuten](/rakuten-black-friday-cash-back-2026/) and [Cyber Monday on Rakuten](/rakuten-cyber-monday-cash-back-2026/).
+| Eligible skincare order | November 24 (2%) | Black Friday (12%) | Cyber Monday (15%) | December 1 (10%) |
+|---|---|---|---|---|
+| $50 | $1.00 | $6.00 | $7.50 | $5.00 |
+| $100 | $2.00 | $12.00 | $15.00 | $10.00 |
+| $200 | $4.00 | $24.00 | $30.00 | $20.00 |
 
-| Order | At the usual 2% | At 12% | At 15% (Nov 30) |
+A $100 order placed on December 1 earns $5 less than the same order on Cyber Monday and $8 more than on November 24. For someone deciding whether to wait: the page gave no end date for the 10%, and the "was 2%" label says where the rate goes when the raise ends. When that happens is not confirmed.
+
+Other beauty stores in the same morning's readings, from this site's tracker:
+
+| Store | November 30 (Cyber Monday) | December 1 | $100 eligible order on December 1 |
 |---|---|---|---|
-| $40 | $0.80 | $4.80 | $6.00 |
-| $75 | $1.50 | $9.00 | $11.25 |
-| $150 | $3.00 | $18.00 | $22.50 |
+| Ulta | 15% | 10% | $10.00 |
+| [Sephora](/rakuten-sephora-cash-back-how-it-works/) | 8% | 2% | $2.00 |
+| Dermstore | 20% | 10% | $10.00 |
+| Bluemercury | 15% | 10% | $10.00 |
+| Clinique | 15% | 10% | $10.00 |
+| [Walgreens](/rakuten-walgreens-cash-back-how-it-works/) | 15% | 10% | $10.00 |
 
-The other large beauty listing, shown at 6% (was 2%) the same day, is covered in [Rakuten at Sephora](/rakuten-sephora-cash-back-how-it-works/), and Sephora shops inside another chain in [Rakuten at Kohl's](/rakuten-kohls-cash-back-how-it-works/).
+Each store has its own exclusions and prices. Every tracked store's newest reading against its Cyber Monday reading is in [Rakuten rates after Cyber Monday](/rakuten-rates-after-cyber-monday-2026/), and the stores at their highest tracked rate are in [stores at their highest rate today](/rakuten-stores-at-highest-rate-today/). Sephora shops inside another chain are covered in [Rakuten at Kohl's](/rakuten-kohls-cash-back-how-it-works/).
 
 The listing says cash back is added to the Rakuten account in a few days.
 
 ## What is excluded
 
-Rakuten's terms for Ulta, as read on November 30, 2026 (unchanged from November 28):
+Rakuten's terms for Ulta, read on December 1, 2026:
 
 | Excluded | What it means in practice |
 |---|---|
@@ -22701,31 +22708,31 @@ Rakuten's terms for Ulta, as read on November 30, 2026 (unchanged from November 
 
 The gift card line is firm. Rakuten's terms say: "Purchases of any gift card including e-gift cards are not eligible for Cash Back."
 
-Salon and other services are not mentioned in the terms read. Services are booked and paid in the store. The page showed no in-store Ulta offer on November 28, and Ulta was not in the part of Rakuten's in-store list that loaded that day, so cash back on purchases at the counter is not confirmed. How linked-card offers work at other stores is in [in-store cash back](/rakuten-in-store-cash-back-how-it-works/).
+Salon and other services are not mentioned in the terms read. Services are booked and paid in the store. The store page showed no in-store Ulta offer on December 1. Ulta was not in the part of Rakuten's in-store list that loaded on November 28, and that list has not been re-read since, so cash back on purchases at the counter is not confirmed. How linked-card offers work at other stores is in [in-store cash back](/rakuten-in-store-cash-back-how-it-works/).
 
 ## Paying with Ulta points
 
 Redeeming Ulta rewards does not cancel the cash back. It shrinks the base.
 
-| $100 order | Paid with Ulta rewards | Earns Rakuten on | At 2% | At 12% |
+| $100 order | Paid with Ulta rewards | Earns Rakuten on | At 2% | At 10% |
 |---|---|---|---|---|
-| No rewards used | $0 | $100 | $2.00 | $12.00 |
-| $17.50 in rewards used | $17.50 | $82.50 | $1.65 | $9.90 |
+| No rewards used | $0 | $100 | $2.00 | $10.00 |
+| $17.50 in rewards used | $17.50 | $82.50 | $1.65 | $8.25 |
 
-Rakuten's page describes Ulta's program as one point for every $1 spent, with Platinum status at $450 and Diamond at $1,200 in a calendar year. Whether an order tracked by Rakuten still earns those points is not stated there. Ulta issues the points itself, so nothing in Rakuten's terms prevents it. It is not confirmed.
+Rakuten's page, read on December 1, describes Ulta's program as one point for every $1 spent, with Platinum status at $450 and Diamond at $1,200 in a calendar year. Whether an order tracked by Rakuten still earns those points is not stated there. Ulta issues the points itself, so nothing in Rakuten's terms prevents it. It is not confirmed.
 
 ## Coupons
 
-Ulta's terms on Rakuten say codes not listed on Rakuten may void the cash back, and Rakuten's advice is to use the codes it provides. The page's FAQ adds that Ulta allows one store coupon per order, and that this one coupon can be combined with manufacturer coupons on eligible items, cash back, sale prices and redeemed points. The deals listed on November 28 were brand sales, such as 25% off Sol de Janeiro, 30% off Kate Somerville skincare and 50% off select Origins skincare, not codes. The page also says Ulta ships free on orders of $35 or more.
+Ulta's terms on Rakuten say codes not listed on Rakuten may void the cash back, and Rakuten's advice is to use the codes it provides. The page's FAQ adds that Ulta allows one store coupon per order, and that this one coupon can be combined with manufacturer coupons on eligible items, cash back, sale prices and redeemed points. The deals listed on December 1 were brand sales, such as 30% off Bumble and Bumble and 50% off select Iconic London makeup, not codes. The page also says Ulta ships free on orders of $35 or more.
 
-So there is a choice to weigh, and the raised rate changes the sums:
+So there is a choice to weigh, and the rate of the day changes the sums:
 
-| $60 order | Saving at the usual 2% | Saving at 12% |
+| $60 order | Saving at the usual 2% | Saving at 10% |
 |---|---|---|
 | Outside coupon for $10 off, cash back at risk | $10.00 | $10.00 |
-| No outside coupon, cash back kept | $1.20 | $7.20 |
+| No outside coupon, cash back kept | $1.20 | $6.00 |
 
-At 2% the $10 coupon is worth far more. At 12% the gap is smaller, and on a $90 order the cash back, $10.80, passes the coupon.
+At 2% the $10 coupon is worth far more. At 10% the two are level on a $100 order, and above $100 the cash back is the larger sum.
 
 ## How to keep the order eligible
 
@@ -22750,10 +22757,10 @@ Cash back also comes on top of what your credit card earns; see [stacking with c
 ## Quick answers
 
 **Does Rakuten work at Ulta?**
-Yes. Ulta showed 12% on November 28, 2026, against a usual 2%. Rates change daily.
+Yes. Ulta showed 10% on December 1, 2026, down from 15% on Cyber Monday, against a usual 2%. Rates change daily.
 
 **Which brands are excluded at Ulta?**
-Dior was the only brand named in the terms read on November 28, 2026. Marketplace items are also excluded.
+Dior was the only brand named in the terms read on December 1, 2026. Marketplace items are also excluded.
 
 **Do Ulta gift cards earn cash back?**
 No. The terms exclude any gift card, including e-gift cards.
@@ -22767,7 +22774,6 @@ Joining costs nothing; the one fee in the terms is covered in [is Rakuten free](
 - [Rakuten: Ulta Beauty store page](https://www.rakuten.com/ulta.com)
 - [Rakuten: Why didn't I earn cash back?](https://www.rakuten.com/help/article/why-didnt-i-earn-cash-back-360036367393)
 - [Rakuten: In-store offers](https://www.rakuten.com/in-store)
-- [Rakuten: Black Friday page](https://www.rakuten.com/black-friday)
 
 ---
 
@@ -23729,23 +23735,33 @@ Joining costs nothing; the one fee in the terms is covered in [is Rakuten free](
 # Rakuten Walmart cash back: does it work, and what is excluded?
 
 Source: https://itsworththefee.com/rakuten-walmart-cash-back-how-it-works/
-Facts checked: 2026-11-27
+Facts checked: 2026-12-01
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-Sometimes, and not today. On Black Friday, November 27, 2026, Rakuten's Walmart page showed no cash back, as it did on November 25 and 26. On November 24 the same page showed a flat $5 cash back on each of up to three eligible orders of $25 or more, not a percentage of the order. Under that offer, groceries, pharmacy items and orders placed in the Walmart app were excluded.
+On December 1, 2026, the morning after Cyber Monday, Rakuten showed no cash back at Walmart, as it has on every morning since November 25, Black Friday and Cyber Monday included. On November 24 the same page showed a flat $5 on each of up to three eligible orders of $25 or more, not a percentage of the order. Under that offer, groceries, pharmacy items and orders placed in the Walmart app were excluded.
 
 This page is information, not financial advice. Rates change daily, so check the store page on Rakuten on the day you buy. For this morning's headline rate here and at other stores, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
-## What the page showed, by date
+## The morning after Cyber Monday: still nothing
 
-| Date read | Rakuten's Walmart page |
+This site reads Rakuten's Walmart page every morning. It showed $5 on November 24 and no cash back on each of the seven mornings from November 25 to December 1. On December 1 the page had no rate list, no terms or exclusions section and no in-store offer, and its page title said no cash back for December 2026.
+
+What that means for a $200 Walmart order:
+
+| Order placed | Cash back on $200 |
 |---|---|
-| November 24, 2026 | $5 per eligible order, up to three orders |
-| November 25, 2026 | No cash back |
-| November 26, 2026 | No cash back |
-| November 27, 2026 (Black Friday) | No cash back |
+| November 24, if eligible for the $5 offer | $5.00 |
+| Cyber Monday, November 30 | $0 |
+| December 1 | $0 |
 
-On Black Friday the page carried no terms or exclusions section and no in-store offer. Whether an offer returns for Cyber Monday, November 30, is not confirmed. Rates at other stores that day are in [Rakuten on Black Friday](/rakuten-black-friday-cash-back-2026/) and [Rakuten on Cyber Monday](/rakuten-cyber-monday-cash-back-2026/).
+What a shopper can still do:
+
+- **Look at the header, not the FAQ.** The header is the rate for the day; the two disagreed on December 1, as set out under "Where sources differ".
+- **Count card rewards alone.** They do not depend on Rakuten.
+- **Compare a store that is paying.** This site's tracker read 1% at [Target](/rakuten-target-cash-back-how-it-works/) on December 1, which is $2.00 on a $200 order of eligible items.
+- **Wait, if the purchase can wait.** Whether or when an offer returns is not confirmed.
+
+Each tracked store's newest reading against its Cyber Monday reading is in [Rakuten rates after Cyber Monday](/rakuten-rates-after-cyber-monday-2026/). Stores at their top reading are in [which stores are at their highest rate today](/rakuten-stores-at-highest-rate-today/).
 
 ## How the Walmart offer differs from other stores
 
@@ -23763,7 +23779,7 @@ Most stores on Rakuten pay a percentage and fund it with a commission. Walmart i
 
 The terms name the extension, the Rakuten app and Samsung Wallet Perks. A click from the Rakuten website is not named, so whether that route counts is not confirmed.
 
-Rakuten said the offer was for eligible members and could be changed or ended at any time. The dated window for longer-standing members closed at 11:59 PM Pacific Time on November 25, 2026, and no new window was shown on November 27. Whether a member in the first 60 days can still earn the $5 while the page shows no cash back is not confirmed.
+Rakuten said the offer was for eligible members and could be changed or ended at any time. The dated window for longer-standing members closed at 11:59 PM Pacific Time on November 25, 2026, and no new window was shown on December 1. Whether a member in the first 60 days can still earn the $5 while the page shows no cash back is not confirmed.
 
 ## What is excluded
 
@@ -23779,26 +23795,17 @@ Rakuten's page listed these on November 24 as earning nothing:
 - Express checkout, Reorder and Buy it again purchases
 - Purchases made directly in the Walmart app
 
-The page did not address gift cards, pickup orders or marketplace seller items. Those are not confirmed either way. Rakuten's general rule is that most gift card purchases earn nothing.
+The page did not address gift cards, pickup orders or marketplace seller items. Those are not confirmed. Rakuten's general rule is that most gift card purchases earn nothing.
 
-On coupon codes, the page's FAQ still said on November 27 that cash back generally stacks with Walmart promo codes and sales.
+On coupon codes, the page's FAQ still said on December 1 that cash back generally stacks with Walmart promo codes and sales.
 
 ## What $5 comes to
 
-Because the amount is flat, the return shrinks as the order grows.
-
-| Order size | Cash back | As a share of the order |
-|---|---|---|
-| $25 | $5 | 20% |
-| $50 | $5 | 10% |
-| $100 | $5 | 5% |
-| $400 | $5 | 1.25% |
-
-Three small eligible orders earn more than one large one: $15 against $5.
+Because the amount was flat, the return shrank as the order grew: $5 is 20% of a $25 order, 5% of a $100 order and 1.25% of a $400 order. Three small eligible orders earned more than one large one: $15 against $5.
 
 ## Other big-box and club stores
 
-The flat-dollar setup is particular to this store. The warehouse clubs and the other big-box chain are each handled differently on Rakuten: see [Sam's Club](/rakuten-sams-club-cash-back-how-it-works/), [Costco](/rakuten-costco-cash-back-how-it-works/) and [Target](/rakuten-target-cash-back-how-it-works/).
+The flat-dollar setup is particular to this store. On December 1 the tracker read up to 10% at Sam's Club, 1% at Target and none at Costco: see [Sam's Club](/rakuten-sams-club-cash-back-how-it-works/), [Costco](/rakuten-costco-cash-back-how-it-works/) and [Target](/rakuten-target-cash-back-how-it-works/).
 
 ## What does not carry over
 
@@ -23806,8 +23813,8 @@ Walmart orders do not count toward other Rakuten bonuses. The terms read on Nove
 
 ## Where sources differ
 
-- On November 27 the page's header showed no cash back, while its FAQ still said $5 on each of the first three Walmart purchases, $15 in all, with no minimum. The header is the rate that applies on the day.
-- The terms read on November 24 said the next three eligible orders of $25 or more through the named channels, and excluded groceries. General text on the page on November 27 mentioned groceries as earning and described Walmart as a store Rakuten partners with. Neither matches the November 24 terms, which were more specific.
+- On December 1 the page's header showed no cash back, while its FAQ still said $5 on each of the first three Walmart purchases, $15 in all, and named no minimum. The header is the rate that applies on the day.
+- The terms read on November 24 said the next three eligible orders of $25 or more through the named channels, and excluded groceries. General text on the page on December 1 mentioned groceries as earning and described Walmart as a store Rakuten partners with. Neither matches the November 24 terms, which were more specific.
 
 ## When you get the money
 
@@ -23817,14 +23824,14 @@ Online purchases typically take 3 to 14 weeks to be confirmed, then are paid on 
 
 - You mainly buy groceries or pharmacy items at Walmart. Neither earns.
 - You order in the Walmart app or use Buy it again. Both are excluded.
-- You are shopping on a day the page shows no cash back, as on Black Friday 2026, or you have already used the three orders.
+- You are shopping on a day the page shows no cash back, as on every morning from November 25 to December 1, 2026, or you have already used the three orders.
 - You are counting on a Walmart order to trigger a welcome or referral bonus. It will not.
 - You do not want the browser extension. See [what the extension collects](/rakuten-browser-extension-safe-privacy/).
 
 ## Quick answers
 
 **Does Rakuten pay a percentage at Walmart?**
-No. On Black Friday, November 27, 2026, the page showed no cash back; on November 24 it was a flat $5 on each of up to three orders of $25 or more.
+No. On December 1, 2026, the page showed no cash back, as on Cyber Monday; on November 24 it was a flat $5 on each of up to three orders of $25 or more.
 
 **Do Walmart groceries earn Rakuten cash back?**
 No. Groceries were on the excluded list of the $5 offer, along with pharmacy, optical and Walmart+ memberships.

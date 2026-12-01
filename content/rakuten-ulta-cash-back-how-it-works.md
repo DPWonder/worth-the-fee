@@ -1,43 +1,46 @@
 ---
 title: Rakuten Ulta cash back: does Rakuten work at Ulta, and what is excluded?
 slug: rakuten-ulta-cash-back-how-it-works
-description: Yes, Rakuten works at Ulta: 15% on Cyber Monday, November 30, 2026 (usual 2%). Dior, Marketplace items, gift cards and Ulta rewards spent earn nothing.
+description: Rakuten Ulta cash back was 10% on December 1, 2026, down from 15% on Cyber Monday (usual 2%). Dior, Marketplace items and gift cards earn nothing.
 topic: rakuten
 cta: rakuten
-checked: 2026-11-30
+checked: 2026-12-01
 ---
 
-Yes, Rakuten works at Ulta Beauty: 15% cash back on Cyber Monday, November 30, 2026, up from 12% the day before and from a usual 2%. Dior products, Marketplace items, gift cards and the part of an order paid with Ulta rewards earn nothing.
+On December 1, 2026, the morning after Cyber Monday, Rakuten showed 10% cash back at Ulta Beauty, down from 15% on Cyber Monday and still above the usual 2%. Dior products, Marketplace items, gift cards and the part of an order paid with Ulta rewards earn nothing.
 
 This page is information, not financial advice. Rates change daily, so check Ulta's page on Rakuten on the day you shop. For this morning's headline rate here and at other stores, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
-## The rate
+## The morning after Cyber Monday: what an Ulta order earns
 
-| Date read | Rate shown on Rakuten's Ulta page |
-|---|---|
-| November 24, 2026 | 2% |
-| November 25, 2026 | 2% |
-| November 26, 2026 | 12% (was 2%) |
-| November 27, 2026 (Black Friday) | 12% |
-| November 28, 2026 | 12% (was 2%) |
-| November 29, 2026 | 12% |
-| November 30, 2026 (Cyber Monday) | 15% (was 2%) |
+This site reads Rakuten's Ulta page every morning. The readings were 2% on November 24 and 25, 12% from November 26 through November 29, including Black Friday, 15% on Cyber Monday, November 30, and 10% on December 1. On December 1 the page showed one rate across the store, labeled "was 2%". "Was" is Rakuten's own label for the usual rate, so the raised rate had been cut by a third but had not ended.
 
-Ulta showed one rate across the store, with no category rates. "Was" is Rakuten's own label for the usual rate. On November 28 several of the Ulta deals listed on the page were labeled Black Friday and "ends today". Those labels are on the store's sales; the page gave no end date for the 12% rate itself. On Cyber Monday the rate rose to 15%, and some Ulta deals on the page were labeled "ends tomorrow"; again those dates are for the deals, and how long the 15% lasts is not confirmed. Other beauty stores that morning: Dermstore and Bluemercury 20%, Walgreens and Clinique 15%. See [which rates went up on Cyber Monday](/rakuten-rates-that-rose-on-cyber-monday-2026/), [Black Friday on Rakuten](/rakuten-black-friday-cash-back-2026/) and [Cyber Monday on Rakuten](/rakuten-cyber-monday-cash-back-2026/).
+| Eligible skincare order | November 24 (2%) | Black Friday (12%) | Cyber Monday (15%) | December 1 (10%) |
+|---|---|---|---|---|
+| $50 | $1.00 | $6.00 | $7.50 | $5.00 |
+| $100 | $2.00 | $12.00 | $15.00 | $10.00 |
+| $200 | $4.00 | $24.00 | $30.00 | $20.00 |
 
-| Order | At the usual 2% | At 12% | At 15% (Nov 30) |
+A $100 order placed on December 1 earns $5 less than the same order on Cyber Monday and $8 more than on November 24. For someone deciding whether to wait: the page gave no end date for the 10%, and the "was 2%" label says where the rate goes when the raise ends. When that happens is not confirmed.
+
+Other beauty stores in the same morning's readings, from this site's tracker:
+
+| Store | November 30 (Cyber Monday) | December 1 | $100 eligible order on December 1 |
 |---|---|---|---|
-| $40 | $0.80 | $4.80 | $6.00 |
-| $75 | $1.50 | $9.00 | $11.25 |
-| $150 | $3.00 | $18.00 | $22.50 |
+| Ulta | 15% | 10% | $10.00 |
+| [Sephora](/rakuten-sephora-cash-back-how-it-works/) | 8% | 2% | $2.00 |
+| Dermstore | 20% | 10% | $10.00 |
+| Bluemercury | 15% | 10% | $10.00 |
+| Clinique | 15% | 10% | $10.00 |
+| [Walgreens](/rakuten-walgreens-cash-back-how-it-works/) | 15% | 10% | $10.00 |
 
-The other large beauty listing, shown at 6% (was 2%) the same day, is covered in [Rakuten at Sephora](/rakuten-sephora-cash-back-how-it-works/), and Sephora shops inside another chain in [Rakuten at Kohl's](/rakuten-kohls-cash-back-how-it-works/).
+Each store has its own exclusions and prices. Every tracked store's newest reading against its Cyber Monday reading is in [Rakuten rates after Cyber Monday](/rakuten-rates-after-cyber-monday-2026/), and the stores at their highest tracked rate are in [stores at their highest rate today](/rakuten-stores-at-highest-rate-today/). Sephora shops inside another chain are covered in [Rakuten at Kohl's](/rakuten-kohls-cash-back-how-it-works/).
 
 The listing says cash back is added to the Rakuten account in a few days.
 
 ## What is excluded
 
-Rakuten's terms for Ulta, as read on November 30, 2026 (unchanged from November 28):
+Rakuten's terms for Ulta, read on December 1, 2026:
 
 | Excluded | What it means in practice |
 |---|---|
@@ -49,31 +52,31 @@ Rakuten's terms for Ulta, as read on November 30, 2026 (unchanged from November 
 
 The gift card line is firm. Rakuten's terms say: "Purchases of any gift card including e-gift cards are not eligible for Cash Back."
 
-Salon and other services are not mentioned in the terms read. Services are booked and paid in the store. The page showed no in-store Ulta offer on November 28, and Ulta was not in the part of Rakuten's in-store list that loaded that day, so cash back on purchases at the counter is not confirmed. How linked-card offers work at other stores is in [in-store cash back](/rakuten-in-store-cash-back-how-it-works/).
+Salon and other services are not mentioned in the terms read. Services are booked and paid in the store. The store page showed no in-store Ulta offer on December 1. Ulta was not in the part of Rakuten's in-store list that loaded on November 28, and that list has not been re-read since, so cash back on purchases at the counter is not confirmed. How linked-card offers work at other stores is in [in-store cash back](/rakuten-in-store-cash-back-how-it-works/).
 
 ## Paying with Ulta points
 
 Redeeming Ulta rewards does not cancel the cash back. It shrinks the base.
 
-| $100 order | Paid with Ulta rewards | Earns Rakuten on | At 2% | At 12% |
+| $100 order | Paid with Ulta rewards | Earns Rakuten on | At 2% | At 10% |
 |---|---|---|---|---|
-| No rewards used | $0 | $100 | $2.00 | $12.00 |
-| $17.50 in rewards used | $17.50 | $82.50 | $1.65 | $9.90 |
+| No rewards used | $0 | $100 | $2.00 | $10.00 |
+| $17.50 in rewards used | $17.50 | $82.50 | $1.65 | $8.25 |
 
-Rakuten's page describes Ulta's program as one point for every $1 spent, with Platinum status at $450 and Diamond at $1,200 in a calendar year. Whether an order tracked by Rakuten still earns those points is not stated there. Ulta issues the points itself, so nothing in Rakuten's terms prevents it. It is not confirmed.
+Rakuten's page, read on December 1, describes Ulta's program as one point for every $1 spent, with Platinum status at $450 and Diamond at $1,200 in a calendar year. Whether an order tracked by Rakuten still earns those points is not stated there. Ulta issues the points itself, so nothing in Rakuten's terms prevents it. It is not confirmed.
 
 ## Coupons
 
-Ulta's terms on Rakuten say codes not listed on Rakuten may void the cash back, and Rakuten's advice is to use the codes it provides. The page's FAQ adds that Ulta allows one store coupon per order, and that this one coupon can be combined with manufacturer coupons on eligible items, cash back, sale prices and redeemed points. The deals listed on November 28 were brand sales, such as 25% off Sol de Janeiro, 30% off Kate Somerville skincare and 50% off select Origins skincare, not codes. The page also says Ulta ships free on orders of $35 or more.
+Ulta's terms on Rakuten say codes not listed on Rakuten may void the cash back, and Rakuten's advice is to use the codes it provides. The page's FAQ adds that Ulta allows one store coupon per order, and that this one coupon can be combined with manufacturer coupons on eligible items, cash back, sale prices and redeemed points. The deals listed on December 1 were brand sales, such as 30% off Bumble and Bumble and 50% off select Iconic London makeup, not codes. The page also says Ulta ships free on orders of $35 or more.
 
-So there is a choice to weigh, and the raised rate changes the sums:
+So there is a choice to weigh, and the rate of the day changes the sums:
 
-| $60 order | Saving at the usual 2% | Saving at 12% |
+| $60 order | Saving at the usual 2% | Saving at 10% |
 |---|---|---|
 | Outside coupon for $10 off, cash back at risk | $10.00 | $10.00 |
-| No outside coupon, cash back kept | $1.20 | $7.20 |
+| No outside coupon, cash back kept | $1.20 | $6.00 |
 
-At 2% the $10 coupon is worth far more. At 12% the gap is smaller, and on a $90 order the cash back, $10.80, passes the coupon.
+At 2% the $10 coupon is worth far more. At 10% the two are level on a $100 order, and above $100 the cash back is the larger sum.
 
 ## How to keep the order eligible
 
@@ -98,10 +101,10 @@ Cash back also comes on top of what your credit card earns; see [stacking with c
 ## Quick answers
 
 **Does Rakuten work at Ulta?**
-Yes. Ulta showed 12% on November 28, 2026, against a usual 2%. Rates change daily.
+Yes. Ulta showed 10% on December 1, 2026, down from 15% on Cyber Monday, against a usual 2%. Rates change daily.
 
 **Which brands are excluded at Ulta?**
-Dior was the only brand named in the terms read on November 28, 2026. Marketplace items are also excluded.
+Dior was the only brand named in the terms read on December 1, 2026. Marketplace items are also excluded.
 
 **Do Ulta gift cards earn cash back?**
 No. The terms exclude any gift card, including e-gift cards.
@@ -115,4 +118,3 @@ Joining costs nothing; the one fee in the terms is covered in [is Rakuten free](
 - [Rakuten: Ulta Beauty store page](https://www.rakuten.com/ulta.com)
 - [Rakuten: Why didn't I earn cash back?](https://www.rakuten.com/help/article/why-didnt-i-earn-cash-back-360036367393)
 - [Rakuten: In-store offers](https://www.rakuten.com/in-store)
-- [Rakuten: Black Friday page](https://www.rakuten.com/black-friday)
