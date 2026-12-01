@@ -3166,7 +3166,7 @@ b.addEventListener('click',function(){{try{{localStorage.setItem('wtf_noga','1')
     extras_tools.write_pages()   # the order calculator on store pages, tools.js and the payout dates calendar file (extras_tools.py)
     statics = ([SALE_PATH] if sale else []) + ([CHANGES_PATH] if changes else []) + ([BF_PATH] if bfpage else []) + [c[2] for c in cats] + (["rakuten-rate-history/"] if has_hist else []) + ([HILO_PATH] if hilo else []) + ([AFTER_PATH] if after else []) + ([CARD_PATH] if card else []) + ["", "offers/", "fee-calculator/", "about/", "how-we-check-facts/", "disclosure/", "privacy/", "cookies/", "contact/"] + [t["slug"] + "/" for k, t in TOPICS.items() if k in LIVE_TOPICS]
     bfstores = extras_befrugal.write_pages()   # BeFrugal's rate at every store today (extras_befrugal.py)
-    statics += [extras_befrugal.PATH] if bfstores else []
+    statics += [extras_befrugal.PATH] + extras_befrugal.STORE_PATHS if bfstores else []
     statics += extras_data.write_fact_sheet(write, layout, NAME, SITE, BASE, DOMAIN, EMAIL, CC_BY, CREDIT, LINKS)   # /ai-facts/, and /data/ for the sitemap
     write_open_data()
     moved = static_lastmod(statics, before, today)
@@ -3203,6 +3203,7 @@ b.addEventListener('click',function(){{try{{localStorage.setItem('wtf_noga','1')
         llms += f"- [{bfpage[0]}]({SITE}{BF_PATH}): {bfpage[1]} Readings as CSV: {SITE}data/befrugal-rates.csv\n"
     if bfstores:
         llms += f"- [{bfstores[0]}]({SITE}{extras_befrugal.PATH}): {bfstores[1]} Readings as CSV: {SITE}data/befrugal-rates.csv\n"
+        llms += extras_befrugal.llms_line(SITE)
     if hilo:
         llms += f"- [{hilo[0]}]({SITE}{HILO_PATH}): {hilo[1]}\n"
     if after:
