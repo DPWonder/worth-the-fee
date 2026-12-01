@@ -1,77 +1,93 @@
 ---
-title: Rakuten or Capital One Shopping: how do they differ, and can you use both?
+title: Rakuten vs Capital One Shopping: what differs, and can you use both?
 slug: rakuten-vs-capital-one-shopping
-description: Rakuten pays cash or points four times a year; Capital One Shopping pays rewards you redeem for gift cards. Only one can track a given order.
+description: Read December 1, 2026: Rakuten's referral bonus is $50 in cash after $50 spent; Capital One Shopping's is $80 in rewards redeemed for e-gift cards.
 topic: rakuten
 cta: rakuten, capitaloneshopping
-checked: 2026-11-20
+checked: 2026-12-01
 ---
 
-Rakuten pays cash back by check or PayPal (or as points) four times a year, while Capital One Shopping pays Shopping Rewards that you redeem for e-gift cards. You can hold both accounts, but only one of them can track a given purchase, and both companies say to turn off other rewards extensions.
+As read on December 1, 2026, a new member referred to Rakuten gets $50 after $50 of qualifying purchases within 90 days, paid as cash or points, and a new user referred to Capital One Shopping gets $80 in Shopping Rewards after installing its browser extension within 7 days and spending at least $10 within 30 days. Rakuten pays by check or PayPal four times a year; Capital One Shopping's rewards have no cash value and are redeemed for e-gift cards from a $5.00 balance. Only one of the two can track a given order.
 
-This page is information, not financial advice.
+This page is information, not financial advice. The buttons on this page are this site's own referral links; what each pays the person who runs this site is stated beside the button.
+
+## What a new member gets through a referral
+
+| | Rakuten | Capital One Shopping |
+|---|---|---|
+| Bonus | $50 | $80 in Shopping Rewards |
+| Paid as | Cash (check or PayPal), or Amex or Bilt points | Rewards redeemed for e-gift cards |
+| What you must do | Qualifying purchases totaling at least $50 | Install the browser extension and spend at least $10 |
+| Time limit | 90 days from joining | Extension within 7 days of joining; $10 within 30 days |
+| Who qualifies | New members only | New users only |
+| Last day to join on this offer | December 31, 2026 | Not stated |
+| What does not count | Amazon.com orders; returns; orders that earn no cash back | Taxes, shipping and items the store excludes, per the help center's bonus rules |
+
+Rakuten's column is from its refer-a-friend page and Capital One Shopping's from its referral offer terms, both read by this site on December 1, 2026.
+
+Capital One Shopping's public help center, read the same day, describes the referral steps differently. It lists signing up for the first time through the link, installing the desktop extension or the Safari iOS extension with full permissions, verifying a unique email address, and regularly using the extension for 90 days, with bonuses applied within 30 days after that. Which wording governs a given referral is not confirmed; the offer page shown when you join is the one to read. The help center also says a unique phone number must be verified to receive a referral bonus, and that the program is for United States residents aged 18 or over.
 
 ## The main differences
 
 | | Rakuten | Capital One Shopping |
 |---|---|---|
 | Cost to join | Free | Free |
-| Card or bank account needed | No | No; a Capital One account may be asked for to verify a redemption |
+| Card or bank account needed | No | No; linking a card or bank account may be asked for as verification |
 | What you earn | Cash back, or Amex or Bilt points | Shopping Rewards, which have no cash value |
 | How you are paid | Check, PayPal or points on four set dates | E-gift cards from select stores, on request |
-| Minimum | About $5 confirmed | Not confirmed |
-| Typical wait | 3 to 14 weeks to confirm, then the next payment date | 30 to 90 days to post, by two travel sites' accounts |
-| Extra tools | Coupons, in-store offers | Coupon search, price comparison, price-drop alerts |
+| Minimum | $5 on the help page; $5.01 in the terms | $5.00 of rewards, per its terms of service |
+| Wait | Typically 3 to 14 weeks to confirm, then the next payment date | A few days to show as pending; 60 to 90 days after travel for travel sites; other waits not stated |
+| Idle balance | $5.00 a month fee after more than 12 idle months | Unused rewards on a valid account do not expire |
 
 Capital One Shopping's rewards are separate from any Capital One card rewards.
+
+## What each needs installed
+
+| | Rakuten | Capital One Shopping |
+|---|---|---|
+| To earn on an order | Start at its site, its app or its browser extension | Press Activate in its browser extension or buy in its mobile app |
+| For the referral bonus | No install is named in the offer; purchases through the site, app or extension count | The browser extension, within 7 days |
+| Browsers listed for the extension | See [app or extension](/rakuten-app-vs-browser-extension/) | Chrome, Firefox, Edge, Safari |
+
+Whether a Capital One Shopping order started from its website alone, with no extension or app, earns rewards is not confirmed; its help page describes activation through the extension and the app.
 
 ## How each one pays
 
 Rakuten sends confirmed cash back on February 15, May 15, August 15 and November 15. See [when Rakuten pays](/rakuten-when-do-you-get-paid/). Members with an eligible American Express card can take Membership Rewards points in place of cash; see [Amex points instead of cash](/rakuten-amex-points-instead-of-cash/).
 
-Capital One Shopping's help page describes its rewards this way: they are "not equivalent to money and do not have a cash value." You spend them on e-gift cards on its redemption page. The cards arrive by email within 24 to 72 business hours and cannot be refunded or exchanged. The help page lists no PayPal or bank payout. AwardWallet reports that the rewards do not expire while the account is open and in good standing.
+Capital One Shopping's help page says its rewards are "not equivalent to money and do not have a cash value." You spend them on e-gift cards on its redemption page. The cards arrive by email within 24 to 72 business hours and cannot be refunded or exchanged. No PayPal or bank payout is listed. Its terms require an account in good standing, a $5.00 balance and identity checks before a first redemption.
 
-So the question is partly what form of payment is useful to you. A gift card to a store you already use is close to cash. A gift card to a store you do not use is not.
+So $80 and $50 are not the same kind of money. A gift card to a store you already use is close to cash. A gift card to a store you do not use is not.
 
 ## Which pays more?
 
-Neither does at every store. Rates at both change often, and both personalize them. Rakuten's terms say the rate one member sees may differ from another's. AwardWallet's writer saw one store listed at up to 1% on Capital One Shopping when logged out and up to 8% in a logged-in promotion.
-
-The only reliable method is to compare the two on the day you buy, for the exact store.
+Neither does at every store, and rates at both change. One example read on December 1, 2026: Capital One Shopping's Home Depot page showed 1% back, with gift cards and installation services excluded, while Rakuten's Home Depot page showed no cash back. Rakuten's terms say the rate one member sees may differ from another's. Compare the two on the day you buy, for the exact store; Rakuten's daily readings are on [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
 ## Can you use both?
 
 You can have both accounts. You cannot be credited by both for one order.
 
-- Rakuten's help center says that clicking a link from another coupon or rewards site after you activate Rakuten will disable its cash back. It asks members to disable or uninstall competing extensions.
-- Capital One Shopping's help page says to disable other shopping extensions before activating. It adds that if another program interferes, it cannot confirm the purchase or adjust rewards afterward.
+- Rakuten's help center says that clicking a link from another coupon or rewards site after you activate Rakuten will disable its cash back.
+- Capital One Shopping's help page says to disable other rewards extensions before activating, and that if another program interferes, it cannot confirm the purchase or adjust rewards afterward. Its terms say using another cash back site or extension can also cost a new user a bonus.
 
-In affiliate tracking a store generally credits one referrer per order. Exactly which of these two extensions wins when both are active is not confirmed, so running both at checkout risks earning from neither.
-
-A practical way to hold both:
-
-1. Compare the two rates before you shop.
-2. Activate only the one you chose, before adding items to the cart.
-3. Leave the other switched off in your browser until the order is placed.
+Which of the two wins when both are active is not confirmed. Compare the two rates, activate only the one you chose before adding items to the cart, and leave the other switched off until the order is placed.
 
 ## Data
 
-Both extensions watch your shopping activity. Capital One Shopping says its extension monitors products you view and buy and promo codes that worked, and shares price updates and working codes with other users. For Rakuten, see [what its extension collects](/rakuten-browser-extension-safe-privacy/).
+Capital One Shopping says its extension monitors products you view and buy and promo codes that worked. For Rakuten, see [what its extension collects](/rakuten-browser-extension-safe-privacy/).
 
 ## Who should skip it
 
 - Skip Capital One Shopping if you want money in a bank account. Its rewards are redeemed as gift cards.
 - Skip Rakuten if you want to redeem a small balance right away. It pays on four fixed dates.
-- Skip running both extensions together. One order, one tracker.
-- Skip both if you do not want a browser extension recording which products you look at.
 
 ## Quick answers
 
 **Does Capital One Shopping pay cash?**
-No. Its help page says rewards have no cash value and are redeemed for e-gift cards.
+No. Its help page says rewards have no cash value and are redeemed for e-gift cards, and its terms set a $5.00 minimum.
 
 **Do you need a Capital One card to use Capital One Shopping?**
-No. Its help page says no Capital One bank account or card is needed.
+No. Its help page, read December 1, 2026, says no Capital One bank or card account is needed.
 
 **Can one purchase earn from both Rakuten and Capital One Shopping?**
 No. Both companies say another rewards extension can stop their tracking.
@@ -79,8 +95,10 @@ No. Both companies say another rewards extension can stop their tracking.
 ## Sources
 
 - [Capital One Shopping: Help center](https://capitaloneshopping.com/help)
+- [Capital One Shopping: Terms of service](https://capitaloneshopping.com/our-terms/terms-of-service)
+- [Capital One Shopping: Home Depot page](https://capitaloneshopping.com/s/homedepot.com/coupon)
+- [Rakuten: Refer-a-friend page and current offer terms](https://www.rakuten.com/referral)
+- [Rakuten: Home Depot store page](https://www.rakuten.com/homedepot.com)
 - [Rakuten: Using the extension with other similar browser extensions](https://rakuten.com/help/article/using-the-cash-back-button-with-other-similar-browser-extensions-360001446948)
 - [Rakuten: When will I get paid?](https://www.rakuten.com/help/article/when-will-i-get-paid-360002117667)
 - [Rakuten: Terms and conditions](https://www.rakuten.com/help/article/terms-conditions)
-- [The Points Guy: Capital One Shopping guide](https://thepointsguy.com/loyalty-programs/capital-one-shopping/)
-- [AwardWallet: Capital One Shopping](https://awardwallet.com/credit-cards/capital-one-rewards/capital-one-shopping/)

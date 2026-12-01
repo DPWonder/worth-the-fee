@@ -9,6 +9,8 @@ checked: 2026-11-30
 
 Of the 170 stores this site read on Rakuten on both the morning of November 29 and the morning of November 30, 2026 (Cyber Monday), 77 showed a higher rate on Cyber Monday, 2 showed a lower one (Sonos, 12% to 2%, and CVS, 12% to 3%), and 91 were unchanged. By the morning of November 30, 81 of the 170 showed 15% or more.
 
+These are the readings of November 30, 2026. For today's rises and falls, see [Rakuten cash back rate changes today](/rakuten-cash-back-rate-changes-today/).
+
 This page is information, not financial advice. Rates change during the day and can differ by member; the rate on the store's Rakuten page when you start the trip is the one that counts. All 170 readings are on [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
 ## How the readings were taken
