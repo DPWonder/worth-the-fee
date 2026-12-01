@@ -1,0 +1,72 @@
+# Cash back sign-up bonuses compared, December 2026
+
+Source: https://itsworththefee.com/cash-back-sign-up-bonuses-compared/
+Facts checked: 2026-12-01
+Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
+
+As read on December 1, 2026, the sign-up bonus for a new member who joins through a referral link was $80 in rewards at Capital One Shopping, $50 at Rakuten, $10 at BeFrugal and typically 2,000 points at Fetch; TopCashback's refer-a-friend page stated no bonus for the new member when it was read on November 24, 2026. The largest number is not the easiest to get: each bonus has its own steps, deadline and form of payment, set out in the table below.
+
+This page is information, not financial advice. The buttons on this page are this site's own referral links; what each pays the person who runs this site is stated beside the button.
+
+## The five bonuses side by side
+
+| Program | Bonus for the new member | What you have to do | Deadline | Paid as |
+|---|---|---|---|---|
+| Capital One Shopping | $80 in Shopping Rewards | Join through a link, install the browser extension, spend at least $10. Its help center also lists a verified email and regular use of the extension for 90 days | Extension within 7 days; $10 spent within 30 days | Rewards redeemed for e-gift cards |
+| Rakuten | $50 | Join through a member's link and spend $50 on qualifying purchases | 90 days from joining; December 31, 2026 is the last day to join on this offer | Cash (check or PayPal), or Amex or Bilt points |
+| BeFrugal | $10 | Join through a link and earn $10 in cash back (the general join form says $20) | 365 days from joining | Cash back in your BeFrugal balance |
+| Fetch | Typically 2,000 points | Enter a member's code before your first receipt, then snap one receipt | Before the first receipt | Points redeemed for gift cards |
+| TopCashback | None stated | Nothing to do | No deadline | No bonus |
+
+Every figure is the program's own statement on the day it was read. Offers change, and each program says it can change or end its offer, so read the page you join from.
+
+## What each bonus costs you in spending
+
+The spending needed differs more than the bonus does.
+
+- **Capital One Shopping:** $10 of purchases through it within 30 days, plus keeping the extension installed. A Capital One card is not needed.
+- **Rakuten:** $50 of qualifying purchases within 90 days. Rakuten's terms list purchases that do not count: [what counts as a qualifying purchase](/rakuten-bonus-qualifying-purchase-what-counts/).
+- **BeFrugal:** the test is cash back earned, not money spent. Earning $10 in cash back at a 5% store takes $200 of purchases; at a 10% store it takes $100. BeFrugal lists stores that do not count toward the bonus.
+- **Fetch:** one receipt from any store. No spending target.
+- **TopCashback:** no bonus, so nothing to meet. Its case is its rates and that it pays on request.
+
+## Can you take more than one?
+
+Yes. These are separate programs with separate accounts, and nothing in the terms read for this page stops a person from joining several. What you cannot do is earn cash back from two cash back sites on the same order: the store pays one of them. Fetch is the exception, because it works from the receipt after the purchase.
+
+A practical order: take each bonus on a purchase you were already going to make, one program per order, and check which site shows the higher rate for that store on the day. This site reads Rakuten's and BeFrugal's rates at the same stores every morning: [Rakuten vs BeFrugal rates today](/rakuten-vs-befrugal-rates-today/).
+
+## You get one bonus per program, not two
+
+Rakuten shows a smaller welcome bonus on its own pages ($10 on its store pages when read on December 1, 2026) and a larger one through a member's link. A new member gets whichever was on the page they joined from, never both. The same holds at BeFrugal, where the join form and the refer-a-friend page state different earning targets for the same $10.
+
+More on each: [Rakuten's welcome bonus against the referral bonus](/rakuten-welcome-bonus-vs-referral-bonus/), [how BeFrugal's $10 bonus works](/befrugal-sign-up-bonus-how-it-works/), [Rakuten against Capital One Shopping](/rakuten-vs-capital-one-shopping/), [how a Fetch referral code works](/fetch-referral-code-how-it-works/), [Rakuten against TopCashback](/rakuten-vs-topcashback/).
+
+## Who should skip which
+
+- Skip Capital One Shopping's bonus if you do not want a browser extension installed for 90 days, or if e-gift cards are no use to you.
+- Skip Rakuten's if you will not spend $50 through it within 90 days.
+- Skip BeFrugal's if you rarely shop online; $10 in cash back can take a few hundred dollars of orders.
+- Skip Fetch if you do not want to photograph receipts. The dollar value of 2,000 points has not been confirmed by this site.
+
+## Quick answers
+
+**Which cash back site has the biggest sign-up bonus?**
+As read on December 1, 2026, Capital One Shopping's referral offer was the largest at $80 in rewards, paid as e-gift cards. Rakuten's $50 was the largest paid as cash.
+
+**Which sign-up bonus is easiest to get?**
+Fetch asks for one receipt. Among the cash back sites, Capital One Shopping asks for $10 of spending within 30 days plus the extension, and Rakuten asks for $50 of spending within 90 days.
+
+**Can you get the Rakuten and Capital One Shopping bonuses both?**
+Yes, they are separate programs. Use them on different orders, because a store pays cash back to only one site per order.
+
+## Sources
+
+- [Capital One Shopping: Help center](https://capitaloneshopping.com/help)
+- [Capital One Shopping: Terms of service](https://capitaloneshopping.com/our-terms/terms-of-service)
+- [Rakuten: Refer-a-friend page and current offer terms](https://www.rakuten.com/referral)
+- [Rakuten: Welcome bonus terms](https://www.rakuten.com/help/article/welcome-bonus-terms)
+- [BeFrugal: Refer-a-Friend program and terms](https://www.befrugal.com/refer-a-friend/)
+- [BeFrugal: Sign-up bonus retailer exclusions](https://www.befrugal.com/bonus-exclusions/)
+- [Fetch: The ultimate Fetch referral guide](https://fetch.com/the-ultimate-fetch-referral-guide)
+- [TopCashback: How do I receive my Cash Back?](https://www.topcashback.com/help/receive-cash-back/)
