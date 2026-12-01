@@ -1,15 +1,27 @@
 ---
-title: Rakuten or TopCashback: which pays more, and how do payouts differ?
+title: Rakuten vs TopCashback, December 2026: bonuses, rates and payouts
 slug: rakuten-vs-topcashback
-description: Neither pays more at every store. Rakuten pays on four set dates from about $5; TopCashback lets you cash out when cash back is available.
+description: Read December 1, 2026: Rakuten's referral bonus was $50 after $50 spent; TopCashback partner pages showed $25. Rakuten pays on 4 dates, TopCashback on request.
 topic: rakuten
 cta: rakuten, topcashback
-checked: 2026-11-20
+checked: 2026-12-01
 ---
 
-Neither site pays more at every store; rates on both change often, so the higher one depends on the store and the day. The clearer difference is the payout: Rakuten pays on four fixed dates once you have about $5 confirmed, while TopCashback lets you cash out on request once cash back is marked available.
+As read on December 1, 2026, Rakuten vs TopCashback comes down to this: Rakuten's referral bonus for a new member was $50 after $50 of qualifying purchases within 90 days, TopCashback's partner join pages showed a $25 sign-up bonus after $10 of cash back earned within 180 days, and neither site pays a higher rate at every store. The clearer difference is the payout: Rakuten pays on four fixed dates once you have about $5 confirmed, while TopCashback lets you cash out on request once cash back is marked available.
 
-This page is information, not financial advice.
+This page is information, not financial advice. The buttons on this page are this site's own referral links; what each pays the person who runs this site is stated beside the button. The TopCashback button is a member's refer-a-friend link, and it does not carry the $25: TopCashback's refer-a-friend page and terms state no bonus for a person who joins through a member's link. A reader who wants the $25 should join from a TopCashback page that shows it, not from the button here.
+
+## Sign-up bonuses side by side
+
+| | Rakuten | TopCashback |
+|---|---|---|
+| Bonus read December 1, 2026 | $50 through a member's referral link | $25 on its partner join pages; none stated on its home page or through a member's link |
+| What you must do | Qualifying purchases totaling at least $50 | Earn $10 in cash back |
+| Time limit | 90 days from joining | 180 days from signing up |
+| Offer end date on the page | December 31, 2026 | December 31, 2026 |
+| Paid as | Cash (check or PayPal), or points | Not stated in the bonus terms |
+
+Rakuten's target is money spent and TopCashback's is cash back earned, so they are not the same size of task: $10 of cash back at a store paying 5% takes $200 of purchases. Which TopCashback pages carry the $25, and what a member's link gives, is set out on [does TopCashback have a sign-up bonus](/does-topcashback-have-a-sign-up-bonus/). More programs are on [cash back sign-up bonuses compared](/cash-back-sign-up-bonuses-compared/).
 
 ## Payouts side by side
 
@@ -19,10 +31,10 @@ This page is information, not financial advice.
 | When you are paid | February 15, May 15, August 15, November 15 | Any time, once cash back is "available" |
 | Minimum | About $5 confirmed ($5 on one Rakuten page, $5.01 in its terms) | None, per The Points Guy; some gift cards may have one |
 | Cash methods | Check, PayPal | Bank transfer, Venmo, PayPal |
-| Other methods | Amex Membership Rewards points, Bilt points, Samsung Cash, gift cards | Gift cards; prepaid cards |
+| Other methods | Amex Membership Rewards points, Bilt points, Samsung Cash | Gift cards; prepaid cards |
 | Wait before money is yours | Typically 3 to 14 weeks to confirm, then the next date | Set by each store; up to 90 days, per The Points Guy |
 
-TopCashback's own help page says each store has a different period before cash back becomes available. Travel becomes available only after the stay is complete.
+TopCashback's own help page, read December 1, 2026, says each store has a different period before cash back becomes available, and that the Earnings page shows an estimate for each purchase. Travel becomes available only after the stay is complete.
 
 How many days a TopCashback transfer takes after you request it is not confirmed; its help pages do not give a figure.
 
@@ -32,17 +44,17 @@ For Rakuten's schedule in detail, see [when Rakuten pays](/rakuten-when-do-you-g
 
 There is no fixed answer. Three things are known:
 
-- NerdWallet's comparison says TopCashback's rates are often higher than Rakuten's.
-- One personal finance blog tracked 15 stores during 2025. It found TopCashback higher at 10, Rakuten higher at 4, and one tie. That is one writer's unverified test.
+- NerdWallet's comparison says TopCashback's rates are often higher than Rakuten's. That is as read on November 20, 2026; the article could not be opened on December 1.
+- One personal finance blog, in an article dated January 30, 2026, tracked 15 stores over six months of 2025. It found TopCashback higher at 10, Rakuten higher at 4, and one tie. That is one writer's unverified test.
 - Rakuten often raises a store's rate for a short time. In early November 2026 it ran ten one-day offers at rates from 12% to 30%, according to Upgraded Points.
 
-Rakuten's terms also say rates are personalized and may differ between members. The practical step is to look at both sites on the day you buy.
+Rakuten's terms, updated October 23, 2026, also say rates are personalized and may differ between members. The practical step is to look at both sites on the day you buy.
 
 ## TopCashback's rate guarantee
 
-TopCashback has a Highest Cash Back Guarantee. Its help page describes the steps: buy through TopCashback, file a claim once the cash back has tracked, and it will beat the other offer after approving the claim.
+TopCashback has a Highest Cash Back Guarantee. Its help page, read December 1, 2026, describes the steps: buy through TopCashback, file a claim once the cash back has tracked, and it will beat the other offer after approving the claim.
 
-The Points Guy lists the conditions, as of its November 2025 article:
+The Points Guy lists the conditions, in a guide dated November 24, 2025:
 
 - It covers higher rates from eight named competitors, Rakuten among them.
 - The higher rate must have been on offer the same day as your purchase.
@@ -53,7 +65,7 @@ The full terms sit behind a sign-in and were not read for this page.
 
 ## Where Rakuten differs
 
-Rakuten can pay in American Express Membership Rewards points at 1 point per cent, if you hold an eligible card. A reader who gets more than 1 cent of value from a point comes out ahead of the same rate paid in cash. TopCashback's guarantee does not match points. See [whether Amex points are worth more than cash](/rakuten-amex-points-worth-more-than-cash/).
+Rakuten can pay in American Express Membership Rewards points in place of cash, if you hold an eligible card; this site's Amex page gives the rate as 1 point per cent. A reader who gets more than 1 cent of value from a point comes out ahead of the same rate paid in cash. TopCashback's guarantee does not match points. See [whether Amex points are worth more than cash](/rakuten-amex-points-worth-more-than-cash/).
 
 ## Where TopCashback differs
 
@@ -63,11 +75,11 @@ Rakuten can pay in American Express Membership Rewards points at 1 point per cen
 
 ## Can you use both?
 
-You can hold both accounts. One order can be tracked by only one of them. Rakuten's help center says a click from another rewards site disables its cash back, and it asks members to turn off competing extensions. Pick one before you add items to the cart.
+You can hold both accounts. One order can be tracked by only one of them. Rakuten's help center, read December 1, 2026, says a click from another coupon or rewards site can switch off its cash back, and it asks members to disable or uninstall competing extensions. Pick one before you add items to the cart.
 
 ## Where sources disagree
 
-- **Payout methods.** TopCashback's help page lists bank, Venmo, PayPal and gift cards. One blog also lists a paper check, which TopCashback's page does not mention.
+- **Payout methods.** TopCashback's help page lists bank, Venmo, PayPal and gift cards. One blog also lists a check, which TopCashback's page does not mention.
 - **Minimums.** The Points Guy says TopCashback has none. Other summaries say some gift card options start at a few dollars.
 
 ## Who should skip it
@@ -77,19 +89,22 @@ You can hold both accounts. One order can be tracked by only one of them. Rakute
 
 ## Quick answers
 
-**Does TopCashback have a minimum payout?**
-The Points Guy says no. Some gift card options may have their own minimum.
+**Does Rakuten or TopCashback pay out faster?**
+TopCashback pays on request once cash back is marked available, and The Points Guy says it has no minimum. Rakuten pays four times a year: February 15, May 15, August 15 and November 15.
 
-**How often does Rakuten pay?**
-Four times a year: February 15, May 15, August 15 and November 15.
+**Is Rakuten or TopCashback better for a sign-up bonus in December 2026?**
+As read on December 1, 2026, Rakuten's referral bonus was $50 after $50 spent in 90 days. TopCashback's partner join pages showed $25 after $10 of cash back earned in 180 days.
 
-**Can I get cash back from both on one order?**
+**Can you get cash back from both Rakuten and TopCashback on one order?**
 No. Only one site can track a purchase. Choose one before you shop.
 
 More on TopCashback: [how its 110% rate match works](/topcashback-highest-cash-back-guarantee/), [how and when it pays](/topcashback-how-to-cash-out-and-when/), and [how it makes money](/is-topcashback-legit-how-it-makes-money/).
 
 ## Sources
 
+- [TopCashback: Join page for readers of The Points Guy ($25 sign-up bonus)](https://www.topcashback.com/join-us/the-points-guy/)
+- [TopCashback: Refer a Friend terms and conditions](https://www.topcashback.com/referrals/terms/)
+- [Rakuten: Refer-a-friend page and current offer terms](https://www.rakuten.com/referral)
 - [TopCashback: How do I receive my Cash Back?](https://www.topcashback.com/help/receive-cash-back/)
 - [TopCashback: Why isn't my Cash Back available to pay out yet?](https://www.topcashback.com/help/cash-back-not-payable/)
 - [TopCashback: Price matching and the Highest Cash Back Guarantee](https://www.topcashback.com/help/price-matching)
