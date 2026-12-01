@@ -49,6 +49,7 @@ jobs:
           grep -q "^$today," research/rakuten-rates.csv || { echo "No reading written."; exit 0; }
           python offers.py || echo "Card offers not read from here."
           python events.py || echo "Rakuten promotions page not read from here."
+          python program_offers.py || echo "Program offers not read from here."
           grep -q "^$today," research/befrugal-rates.csv 2>/dev/null || python befrugal_rates.py || echo "BeFrugal rates not read from here."
           python check.py
           python build.py

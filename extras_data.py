@@ -229,6 +229,7 @@ DATA_FILES = {
     "befrugal-rates.csv": ("Every daily reading of BeFrugal's headline rate at the stores it lists.", "date, store, rate"),
     "rakuten-events.csv": ("The headline on Rakuten's promotions page, by day.", None),
     "card-offers.csv": ("Chase Sapphire welcome offers, by day.", None),
+    "program-offers.csv": ("Sign-up and referral bonuses as each program's own public page states them, by day.", None),
     "latest.json": ("The newest reading of everything in one file.",
                     "rakuten_store_rates, rakuten_promotions, chase_sapphire_welcome_offers, befrugal_store_rates"),
     "highs.json": (f"Stores whose Rakuten rate today equals the highest recorded for them (at least {CHART_MIN} readings, and the rate has varied).",
