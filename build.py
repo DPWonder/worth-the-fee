@@ -24,6 +24,41 @@ ANALYTICS = (ROOT / "analytics.html").read_text() if (ROOT / "analytics.html").e
 VERIFY = (ROOT / "verify.html").read_text() if (ROOT / "verify.html").exists() else ""
 
 LINKS = json.loads((ROOT / "links.json").read_text())
+
+
+def _chase_offer():
+    """The Chase "top" line and "offer" sentence, from the newest referral-page rows of research/card-offers.csv, so the
+    date and the figures are the newest reading on every build. Returns None (links.json text stays) when there is no reading."""
+    try:
+        import csv
+        rows = list(csv.DictReader((ROOT / "research" / "card-offers.csv").open()))
+        pref = [r for r in rows if r["card"] == "Chase Sapphire Preferred" and r["source"] == "referral" and r["points"]]
+        if not pref:
+            return None
+        day = max(r["date"] for r in pref)
+        now = {(r["card"], r["source"]): r for r in rows if r["date"] == day and r["points"]}
+
+        def say(r, unit):
+            t = f'{r["points"]}{unit}'
+            if r["spend"]:
+                t += f' after {r["spend"]} of purchases in the first {r["months"]} months'
+            return t
+        p, res = now[("Chase Sapphire Preferred", "referral")], now.get(("Chase Sapphire Reserve", "referral"))
+        text = (f'When checked on {date.fromisoformat(day).strftime("%B %-d, %Y")}, this referral page showed '
+                f'{say(p, " bonus points on Sapphire Preferred")}')
+        text += f', and {say(res, " on Sapphire Reserve")}.' if res else "."
+        same = [c for c in ("Chase Sapphire Preferred", "Chase Sapphire Reserve")
+                if (c, "referral") in now and (c, "public") in now and now[(c, "referral")]["points"] == now[(c, "public")]["points"]]
+        if len(same) == (2 if res else 1):
+            text += f" Chase's public page showed the same {'point figure' if len(same) == 1 else 'point figures'} that day."
+        return text
+    except Exception:
+        return None
+
+
+if "chase" in LINKS and _chase_offer():
+    LINKS["chase"]["top"] = _chase_offer()
+    LINKS["chase"]["offer"] = _chase_offer() + " Offers change, so read the page."
 TOPICS = {
     "amex": {"slug": "amex-platinum", "label": "Amex Platinum",
              "blurb": "The $895 card: who gets their money back, and who does not."},
@@ -35,7 +70,7 @@ TOPICS = {
                 "blurb": "Cash back or Amex points, and how the sign-up bonus really works."},
     "trips": {"slug": "hawaii-and-golf-trips", "label": "Hawaii & golf trips", "nav": "Trips",
               "blurb": "Points, lounges, hotel credits and bag fees for a Hawaii week or a golf trip."},
-    "compare": {"slug": "card-comparisons", "label": "Card comparisons", "nav": "Comparisons",
+    "compare": {"slug": "card-comparisons", "label": "Card comparisons", "nav": "Compare",
                 "blurb": "Two cards side by side, with the sums for the way you spend and travel."},
     "more": {"slug": "other-cash-back-sites", "label": "Other cash back sites", "nav": "More",
              "blurb": "Cash back sites besides Rakuten: how they pay, what it takes, and the catch."},
@@ -252,7 +287,11 @@ def category_pages():
         num = lambda k: "None" if k == 0 else str(k)
         s2 = (f"{num(len(highs))} of the {n} {'are' if len(highs) > 1 else 'is'} at the highest rate of our own daily readings since "
               f"{long(first)}, and {num(len(flats)).lower()} {'have' if len(flats) > 1 else 'has'} shown the same rate on every day read.")
-        title = f"Highest Rakuten cash back at {phrase} today, read every morning"
+        title = f"Rakuten cash back at {phrase} today"
+        if len(title) > 49:
+            title = f"Rakuten rates at {phrase} today"
+        if len(title) > 49:
+            title = f"Rakuten rates at {phrase}"
         desc = s1 + f" {num(len(highs))} of {n} {'are' if len(highs) > 1 else 'is'} at the highest reading since {nice(first)}."
 
         def name_html(s):
@@ -673,7 +712,7 @@ def hilo_page():
     import html as _html
     strip = lambda x: _html.unescape(re.sub("<[^>]+>", "", x))
     names = lambda g, k: ", ".join(f"{strip(x[2])} ({_say(x[3])})" for x in g[:k])
-    title = "Which stores are at their highest Rakuten rate today? Read every morning"
+    title = "Stores at their highest Rakuten rate today"
     desc = (f"On {long(last)}, {len(groups['high'])} of {total} stores we read daily showed their highest Rakuten rate since "
             f"{nice(first)}, {len(below)} were below it and {len(groups['flat'])} never moved.")
     def table(g, cols):
@@ -741,7 +780,7 @@ def hilo_page():
 
 
 CHANGES_PATH = "rakuten-cash-back-rate-changes-today/"
-CHANGES_TITLE = "Rakuten cash back rate changes today: which stores went up and down, read every morning"
+CHANGES_TITLE = "Rakuten cash back rate changes today, by store"
 
 
 def _rate_changes():
@@ -922,7 +961,7 @@ def changes_feed():
 
 
 AFTER_PATH = "rakuten-rates-after-cyber-monday-2026/"
-AFTER_TITLE = "Rakuten cash back after Cyber Monday 2026: which stores kept the rate, read every morning"
+AFTER_TITLE = "Rakuten rates after Cyber Monday 2026, by store"
 
 
 def after_page():
@@ -1138,7 +1177,8 @@ def holiday_grid_html():
 
 # Fee calculator data: (credit, dollars per year at face value, note). Sources: the credit pages in content/.
 CALC = {
-    "amex": {"card": "Amex Platinum", "fee": 895, "more": "amex-platinum-credits-real-value", "credits": [
+    "amex": {"card": "Amex Platinum", "fee": 895, "more": "amex-platinum-credits-real-value",
+             "extras": "lounges, hotel status, travel protections and points", "credits": [
         ("Hotel credit (prepaid Fine Hotels + Resorts, The Hotel Collection or Airbnb Luxe via Amex Travel)", 600, "$300 each half-year"),
         ("Resy restaurants", 400, "$100 per quarter"),
         ("Digital entertainment (streaming)", 300, "$25 per month"),
@@ -1152,7 +1192,8 @@ CALC = {
         ("Uber One membership", 120, "yearly"),
         ("Global Entry or TSA PreCheck", 30, "$120 once every 4 years"),
     ]},
-    "reserve": {"card": "Chase Sapphire Reserve", "fee": 795, "cta": "chase", "more": "chase-sapphire-reserve-credits-real-value", "credits": [
+    "reserve": {"card": "Chase Sapphire Reserve", "fee": 795, "cta": "chase", "more": "chase-sapphire-reserve-credits-real-value",
+                "extras": "airport lounge access, the higher earning rates and points", "credits": [
         ("Travel credit", 300, "any travel purchase, each account year"),
         ("The Edit hotels", 500, "$250 per prepaid stay of two nights or more"),
         ("Dining (Exclusive Tables restaurants on OpenTable)", 300, "$150 each half-year"),
@@ -1164,7 +1205,8 @@ CALC = {
         ("Apple TV and Apple Music", 324, "Chase's stated value"),
         ("Global Entry, TSA PreCheck or NEXUS", 30, "$120 once every 4 years"),
     ]},
-    "preferred": {"card": "Chase Sapphire Preferred", "fee": 95, "cta": "chase", "more": "chase-sapphire-preferred-one-trip-a-year", "credits": [
+    "preferred": {"card": "Chase Sapphire Preferred", "fee": 95, "cta": "chase", "more": "chase-sapphire-preferred-one-trip-a-year",
+                  "extras": "trip and rental car cover, transfers to airline and hotel programs, and the points you earn", "credits": [
         ("Hotel credit (hotel stays bought through Chase Travel)", 100, "each account year"),
         ("DashPass membership", 120, "only if you would pay for it"),
     ]},
@@ -1240,14 +1282,47 @@ def cta_html(keys):
     return '<section class="ctas" aria-label="Referral links">' + "".join(boxes) + "</section>"
 
 
-def mini_cta(keys):
+def newest_reading(slug):
+    """(store, rate, day) for a store page's newest reading, "None" included (STORE_RATES holds percentage rates only).
+    None when the page is not one store's page or the reading is over 2 days old."""
+    h = STORE_HISTORY.get(slug)
+    try:
+        import rates as _rates
+        names = [s[0] for s in _rates.STORES if s[2] == slug]
+        if not h or len(names) != 1 or (date.today() - date.fromisoformat(h[-1][0])).days > 2:
+            return None
+        return (names[0], h[-1][1], h[-1][0])
+    except Exception:
+        return None
+
+
+def mini_cta(keys, store=None):
+    """store is optional: (store name, newest headline rate, day read as YYYY-MM-DD) on a Rakuten store page."""
     if not keys:
         return ""
+    others = [k for k in ("topcashback", "befrugal", "capitaloneshopping") if k in LINKS]
+    if store and store[1] == "None" and list(keys) == ["rakuten"] and others:
+        # Rakuten showed no cash back at this store, so the top line does not lead with joining Rakuten.
+        day = date.fromisoformat(store[2]).strftime("%B %-d, %Y")
+        names = [LINKS[k]["name"] for k in others]
+        btns = " ".join(
+            f'<a class="btn small" rel="sponsored nofollow" data-go="{k}" data-pos="top" href="{BASE}go/{k}/">{esc(LINKS[k]["button"])}</a>'
+            for k in others)
+        btns += (f' <a class="btn small minor" rel="sponsored nofollow" data-go="rakuten" data-pos="top" href="{BASE}go/rakuten/">'
+                 f'{esc(LINKS["rakuten"]["button"])}</a>')
+        return (f'<p class="minicta nopay"><span>Rakuten\'s page for {esc(store[0])} showed no cash back on {day}, so a purchase there earns '
+                f'nothing through Rakuten and does not count toward its sign-up bonus. '
+                f'{esc(", ".join(names[:-1]) + " and " + names[-1] if len(names) > 1 else names[0])} '
+                f'{"are separate cash back sites" if len(names) > 1 else "is a separate cash back site"} you can join and check before you buy; '
+                f'we have not read their rates for this store. Referral links: we earn if you sign up.</span> {btns}</p>')
     links = " ".join(
         f'<a class="btn small" rel="sponsored nofollow" data-go="{k}" data-pos="top" href="{BASE}go/{k}/">{esc(LINKS[k]["button"])}</a>'
         for k in keys)
     # An optional "top" line in links.json states the dated offer next to the first button.
-    tops = " ".join(esc(LINKS[k]["top"]) for k in keys if LINKS[k].get("top"))
+    tops = " ".join(
+        esc(LINKS[k]["top"]) + (f' <a href="{BASE}{LINKS[k]["top_link"]["href"]}">{esc(LINKS[k]["top_link"]["text"])}</a>.'
+                                if LINKS[k].get("top_link") else "")
+        for k in keys if LINKS[k].get("top"))
     lead = tops or "Read the page first."
     member = ""
     if list(keys) == ["rakuten"] and "topcashback" in LINKS and "befrugal" in LINKS and "capitaloneshopping" in LINKS:
@@ -1260,6 +1335,18 @@ def mini_cta(keys):
             f'{lead}</span> {links}</p>{member}')
 
 
+# /offers/ related reading: the words that name each product in a slug or title, and pages that always come first
+# (a title is given only for a page built from readings, which has no entry in content/).
+OFFER_WORDS = {"amex": ["amexplatinum"], "chase": ["chasesapphire", "sapphirepreferred", "sapphirereserve"]}
+OFFER_FIRST = {"amex": [("amex-platinum-referral-vs-public-offer", None), ("highest-amex-platinum-welcome-offer-how-to-check", None),
+                        ("amex-platinum-credits-real-value", None)],
+               "chase": [("chase-sapphire-bonus-today", "Chase Sapphire bonus today: public offer against referral offer"),
+                         ("chase-sapphire-referral-vs-public-offer", None), ("chase-sapphire-bonus-eligibility-2026", None)],
+               "rakuten": [("rakuten-50-bonus-how-it-works", None), ("how-does-rakuten-work-step-by-step", None),
+                           ("rakuten-cash-back-rates-today-by-store", None), ("rakuten-amex-points-worth-more-than-cash", None)],
+               "topcashback": [("how-does-topcashback-work-step-by-step", None), ("rakuten-vs-topcashback", None)]}
+
+
 def calc_link(pg):
     if not ({"amex", "chase"} & set(pg["cta"])):
         return ""
@@ -1270,6 +1357,11 @@ def calc_link(pg):
 
 def layout(title, description, content, path, extra_head="", noindex=False, og_type="website", image="og/default.png"):
     canonical = SITE + path
+    if len(description) > 160:
+        # pages built from readings: keep the search description to 160 characters, ending on a whole sentence when one fits
+        cut = description[:160]
+        end = max(cut.rfind(". "), cut.rfind('." '))
+        description = cut[:end + 1] if end >= 70 else cut[:157].rsplit(" ", 1)[0].rstrip(",;:") + "..."
     robots = '<meta name="robots" content="noindex">' if noindex else ""
     live = [t for k, t in TOPICS.items() if k in LIVE_TOPICS]
     topic_nav = "".join(f'<a href="{BASE}{t["slug"]}/">{esc(t.get("nav", t["label"]))}</a>' for t in live)
@@ -1394,8 +1486,11 @@ def card_offer_page():
             return "Only one of the two pages could be read today."
         x, y = int(a["points"].replace(",", "")), int(b["points"].replace(",", ""))
         return "The same on both pages." if x == y else (f"The referral page showed {y - x:,} more points." if y > x else f"The public page showed {x - y:,} more points.")
-    title = "Chase Sapphire Preferred and Reserve bonus today: public offer against referral offer, read every morning"
     lead = pp or pr
+    res = now.get((cards[1], "public")) or now.get((cards[1], "referral"))
+    # today's figures in the title: Preferred, then Reserve
+    title = (f'Chase Sapphire bonus today: {lead["points"]} / {res["points"]} points' if res
+             else f'Chase Sapphire Preferred bonus today: {lead["points"]} points')
     desc = (f"Read {long(last)}: Chase Sapphire Preferred showed {say(lead)}. Public page against a referral page, both cards, with every earlier reading.")
     answer = (f"On {long(last)}, Chase's public page for the Sapphire Preferred showed {say(pp)}, and a refer-a-friend page showed {say(pr)}. "
               f"{verdict(cards[0])} For the Sapphire Reserve the public page showed {say(now.get((cards[1], 'public')))} and the referral page showed {say(now.get((cards[1], 'referral')))}.")
@@ -1479,7 +1574,7 @@ def store_page(slug):
         run -= 1
     changes = sum(1 for i in range(1, n) if h[i][1] != h[i - 1][1])
     nums = [_pct(r) for _, r in h]
-    title = f"Rakuten {store} cash back today: {low}, read every morning"
+    title = f"Rakuten {store} cash back today: {low}"
     desc = (f"Rakuten's page for {store} showed {shown(rate)} on {long(last)}. Every daily reading since {nice(first)}, "
             f"with the highest and the lowest.")
     answer = f"On {long(last)}, Rakuten's page for {store} showed {shown(rate)}. {stand}"
@@ -1523,7 +1618,7 @@ def store_page(slug):
     body = f"""
 <p class="disclosure">This page contains a referral link. We earn points or cash if you sign up through it. <a href="{BASE}disclosure/">How we earn</a>.</p>
 <div class="answer"><p class="eyebrow">The short answer</p><p>{esc(answer)}</p></div>
-{mini_cta(["rakuten"])}
+{mini_cta(["rakuten"], store=(store, rate, last))}
 <p>This page is information, not financial advice. It is built from our own daily readings of the headline rate on Rakuten's page for {esc(store)} and says nothing else about the store. "Highest" and "lowest" mean among those readings, the first of which was {long(first)}.</p>
 <h2>Every reading of {esc(store)}</h2>
 <div class="tablewrap"><table><thead><tr><th>Day read</th><th>Headline rate</th><th>Change</th></tr></thead><tbody>{trs}</tbody></table></div>
@@ -1621,7 +1716,7 @@ def sale_today_page():
         s2 = "Store rates were not read that morning, so there is no count of stores at 10% or 15% for the day."
         count_line = "Store rates were not read that morning."
     answer = s1 + " " + s2
-    title = "Is Rakuten having a double cash back sale today? Read every morning"
+    title = "Is Rakuten having a double cash back sale today?"
     desc = f'Read {long(last)}: Rakuten\'s promotions page is headed "{head}". {count_line}'
     # every day read, newest first
     days = sorted(set(per) | set(ev), reverse=True)
@@ -1915,7 +2010,7 @@ def build():
             f'<article class="prose"><h1>{esc(pg["title"])}</h1>'
             f'<p class="meta"><span>Facts checked {nice}</span><span>{pg["minutes"]} min read</span>'
             f'<span><a href="{BASE}how-we-check-facts/">How we check facts</a></span></p>'
-            f'{disclosure}<div class="answer"><p class="eyebrow">The short answer</p>{answer_html}</div>{rate_line}{mini_cta(pg["cta"])}{calc_link(pg)}'
+            f'{disclosure}<div class="answer"><p class="eyebrow">The short answer</p>{answer_html}</div>{rate_line}{mini_cta(pg["cta"], store=sr or newest_reading(pg["slug"]))}{calc_link(pg)}'
             f'{body_html}{cta_html(pg["cta"])}'
             f'<figure class="pinimg"><img src="{BASE}pin/{pg["slug"]}.png" width="1000" height="1500" loading="lazy" '
             f'alt="{esc(pg["title"])}" data-pin-description="{esc(pg["description"])} We earn from referral links on our site.">'
@@ -2036,10 +2131,20 @@ def build():
 <li>A referral link never decides what a page says. Several pages tell most readers not to sign up.</li></ul>
 <h2>What we do not do</h2>
 <p>We are not paid by any company to write about it, and no company reviews or approves our pages. We do not sell placement, rankings or ratings.</p>""")
-    offer_boxes = "".join(
-        cta_html([k]) + '<p class="fine">Related reading: ' + ", ".join(
-            f'<a href="{BASE}{p["slug"]}/">{esc(p["title"])}</a>' for p in [p for p in pages if k in p["cta"]][:4]) + "</p>"
-        for k in LINKS)
+    def offer_related(k):
+        """Up to 4 pages about the product in the box: its own words in the slug or title, never just the first by name."""
+        words = OFFER_WORDS.get(k, [re.sub(r"[^a-z0-9]+", "", LINKS[k]["name"].lower())])
+        flat = lambda t: re.sub(r"[^a-z0-9]+", "", t.lower())
+        by_slug = {p["slug"]: p["title"] for p in pages}
+        hits = [p for p in pages if any(w in flat(p["slug"]) or w in flat(p["title"]) for w in words)]
+        # pages that carry this link come first, then the ones whose slug starts with the product, comparisons last
+        hits.sort(key=lambda p: (k not in p["cta"], not any(flat(p["slug"]).startswith(w) for w in words), "-vs-" in p["slug"], p["slug"]))
+        out = [(s, t or by_slug.get(s)) for s, t in OFFER_FIRST.get(k, []) if t or s in by_slug]
+        out += [(p["slug"], p["title"]) for p in hits if p["slug"] not in {s for s, _ in out}]
+        if not out:
+            return ""
+        return '<p class="fine">Related reading: ' + ", ".join(f'<a href="{BASE}{s}/">{esc(t)}</a>' for s, t in out[:4]) + "</p>"
+    offer_boxes = "".join(cta_html([k]) + offer_related(k) for k in LINKS)
     simple_page("offers/", "Current referral offers",
                 "Every referral link on Worth the Fee in one place, with what you get and what we get.", f"""
 <p class="lede">Every refer-a-friend link on this site, in one place. Each box says what the offer was when we last checked and what we receive.</p>
@@ -2050,7 +2155,7 @@ def build():
 <li>Read the page for that card or program first. Several tell most readers to skip it.</li>
 <li>Do not apply for a card to earn a bonus you would have to overspend to reach.</li></ul>""")
     calc_js = json.dumps({k: {"card": v["card"], "fee": v["fee"], "cta": v.get("cta", k),
-                              "button": LINKS[v.get("cta", k)]["button"], "more": BASE + v["more"] + "/",
+                              "button": LINKS[v.get("cta", k)]["button"], "more": BASE + v["more"] + "/", "extras": v["extras"],
                               "credits": v["credits"]} for k, v in CALC.items()})
     simple_page("fee-calculator/", "Annual fee calculator: is the card worth it for you?",
                 "Tick the credits you would really use on the Amex Platinum, Sapphire Reserve or Sapphire Preferred and see what the fee costs you.", f"""
@@ -2068,7 +2173,7 @@ def build():
 <li><strong>Half:</strong> you would use it sometimes, or would pay less for it yourself.</li>
 <li><strong>None:</strong> you would not buy this without the credit.</li></ul>
 <h2>What it leaves out</h2>
-<p>Lounges, hotel status, travel insurance, points earned and any welcome offer are not counted, because their value depends on how you travel. If the result is below zero, the gap is what you would pay each year for those. This page is information, not financial advice.</p>
+<p>Lounges and hotel status (on the cards that have them), travel insurance, points earned and any welcome offer are not counted, because their value depends on how you travel. If the result is below zero, the gap is what you would pay each year for those. This page is information, not financial advice.</p>
 <script>
 (function(){{
 var D={calc_js},cur=null,state={{}};
@@ -2086,7 +2191,7 @@ function sum(){{var c=D[cur],tot=0;c.credits.forEach(function(r,i){{tot+=r[1]*st
  document.getElementById('calcsum').innerHTML='Credits you would use: <strong>'+money(tot)+'</strong> a year. Annual fee: <strong>'+money(c.fee)+'</strong>. Net: <strong>'+money(net)+'</strong>.';
  document.getElementById('calcverdict').textContent=net>=0?
   'On your numbers the credits alone cover the fee. Check each one again against what you really spent last year before you rely on it.':
-  'On your numbers the '+c.card+' costs you '+money(-net)+' a year after credits. It is worth it only if lounges, status, insurance and points are worth that much to you.';
+  'On your numbers the '+c.card+' costs you '+money(-net)+' a year after credits. It is worth it only if '+c.extras+' are worth that much to you.';
  document.getElementById('calccta').innerHTML='<a class="btn" rel="sponsored nofollow" data-go="'+c.cta+'" data-pos="calculator" href="{BASE}go/'+c.cta+'/">'+c.button+'</a>';
  document.getElementById('calcmore').innerHTML='Referral link: we earn if you are approved. <a href="'+c.more+'">How these credits work and who should skip the card</a>.';}}
 rows.addEventListener('click',function(e){{var b=e.target.closest('button[data-v]');if(!b)return;var s=b.parentNode;

@@ -73,4 +73,10 @@ if "--built" in sys.argv:
 print(f"{len(pages)} pages checked, {len(problems)} problems")
 for x in problems:
     print(" -", x)
+# a warning, not a failure: search results cut a long title, and " | Worth the Fee" is added to each
+long_titles = sorted(((len(p["title"]), p["slug"]) for p in pages if len(p.get("title", "")) > 70), reverse=True)
+if long_titles:
+    print(f"warning: {len(long_titles)} content titles are over 70 characters")
+    for n, s in long_titles:
+        print(f" ~ {n} chars: {s}")
 sys.exit(1 if problems else 0)
