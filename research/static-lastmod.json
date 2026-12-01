@@ -1,154 +1,158 @@
 {
  "/": {
   "date": "2026-12-01",
-  "id": "f4fa9b7ccf1461fb163f7d43e2529b7515fb43d4"
+  "id": "06111beefb46b0c297078f5a9c557ceefaebc098"
  },
  "/about/": {
   "date": "2026-12-01",
-  "id": "ba8436c99d85a9e74e26d333fd43bc739152e26d"
+  "id": "e4687db7d11607c961abb199b559ea80e0ebea4f"
  },
  "/ai-facts/": {
   "date": "2026-12-01",
-  "id": "8fba7eb422c6faf920f594ef6ccdb88528a54896"
+  "id": "041188fab23b92dedd4f4c8513f2ce066b9e71bd"
  },
  "/amex-cards/": {
   "date": "2026-12-01",
-  "id": "13a2d1c65633cc2f43e560bfb8ff000398959c3d"
+  "id": "eabb1a3831d24acfa5bf68b667b8cb86ef49bf96"
  },
  "/amex-platinum/": {
   "date": "2026-12-01",
-  "id": "83d87adff9dcaa93bb07510fe5dc9d63e2a1b077"
+  "id": "85a2a999fdd5637258887c23a810cfb2b844b9d9"
+ },
+ "/befrugal-cash-back-rates-today-by-store/": {
+  "date": "2026-12-01",
+  "id": "2587be67a398e39ee0f169e891c6c4fd1f0f19a0"
  },
  "/card-comparisons/": {
   "date": "2026-12-01",
-  "id": "00890cc2b53ee2bb59a06dac1a6c49e60351f643"
+  "id": "e3e9a488e29d9c7d26422c8f0273f2fc3fe6d805"
  },
  "/chase-sapphire-bonus-today/": {
   "date": "2026-12-01",
-  "id": "f811452e277e8cf1dff5dc31f59c4b5b3e6ae56f"
+  "id": "485eb7b2ba4374f37f70974b1cfafe1c22ca323f"
  },
  "/chase-sapphire/": {
   "date": "2026-12-01",
-  "id": "58b7b4daf1126e875db7e6b51c919f81cc0f9080"
+  "id": "35351ae301d93c33642896c2e40f85b77f64c671"
  },
  "/contact/": {
   "date": "2026-12-01",
-  "id": "6c05a9bdcfaade75f87c80ca41e8def49d4fc175"
+  "id": "7d5296f7181ebefefc53d68f0bacce6bc5b62f42"
  },
  "/cookies/": {
   "date": "2026-12-01",
-  "id": "a86af275cf9a80bd4f04fbf594e46bace9d06ad6"
+  "id": "44d54fcc71034cca352d02999db649dc33864075"
  },
  "/data/": {
   "date": "2026-12-01",
-  "id": "b0fab5db10e5bc46e1ff7a9b654777835d653826"
+  "id": "b460b4c91b78541dec0e299140bb7ed427896c50"
  },
  "/disclosure/": {
   "date": "2026-12-01",
-  "id": "77f2646ac8d53f9e4a30b1b502775d120edff5ef"
+  "id": "8ca57abceed21fb813739bc9e665d364b1084151"
  },
  "/fee-calculator/": {
   "date": "2026-12-01",
-  "id": "a8a1bbff96665be43debf28caeae8494cdd54bd1"
+  "id": "4104ca2da2571b79004ff5301a5510e270dd1644"
  },
  "/hawaii-and-golf-trips/": {
   "date": "2026-12-01",
-  "id": "3ffa2775004b13465fcd7bfcca1dbdf26d827588"
+  "id": "1707cb20613c8617c25a50e582aa8a711294d2fa"
  },
  "/how-we-check-facts/": {
   "date": "2026-12-01",
-  "id": "b0917b44fa5d2c9580382d97b54212c6bc4c7abf"
+  "id": "06bf726e849111c3223003d5d60d01d01f3d6cce"
  },
  "/is-rakuten-having-a-sale-today/": {
   "date": "2026-12-01",
-  "id": "2d2e5914c0b39ee76f77a9e3a162de6397b46eb0"
+  "id": "1c952677161a9fe4556c4c67968829ed49e79ce0"
  },
  "/offers/": {
   "date": "2026-12-01",
-  "id": "6879e56569a38303f6fb66c3c98cc3bd09df2b24"
+  "id": "6a20df3c3e58061be58d4d4cb4bf6668d4a238e5"
  },
  "/other-cash-back-sites/": {
   "date": "2026-12-01",
-  "id": "4a914c9dc06023059fcc00d8ece64df293d0a0e5"
+  "id": "4c21ea15ce4ee3d272722784eb219090319c9ed3"
  },
  "/privacy/": {
   "date": "2026-12-01",
-  "id": "f757b5f7f712569c364ccec9b42964fc75487c63"
+  "id": "6b4ab6cdfc06f23fd6ef969e34f5d500a26cceeb"
  },
  "/rakuten-beauty-cash-back-today/": {
   "date": "2026-12-01",
-  "id": "9195e1c47c5b95fa3bba9887d4c5bb99976e763a"
+  "id": "be8ff1b71cd11f55e7f1e8be32e42b7511cc2c86"
  },
  "/rakuten-cash-back-rate-changes-today/": {
   "date": "2026-12-01",
-  "id": "696cc0eea4420939cc8837d228672714b78e24b6"
+  "id": "5fd98ffe0301592564ba9b074342f4c3dc738a95"
  },
  "/rakuten-clothing-cash-back-today/": {
   "date": "2026-12-01",
-  "id": "11f640249013f366528cf2b45bbf4244f610df16"
+  "id": "c7a1700eb2abe10e1345ba2950c398667179cb99"
  },
  "/rakuten-department-stores-cash-back-today/": {
   "date": "2026-12-01",
-  "id": "915ef245b2c38476384cf9ba74169955dcdd2a8f"
+  "id": "6aae5c453dd5dc60c99a132152e667c6f7073883"
  },
  "/rakuten-electronics-cash-back-today/": {
   "date": "2026-12-01",
-  "id": "0ad9c53cf9508e9a3df8ada810ff559650360226"
+  "id": "3818444ea6e4de01a0fd8530e47409d545aedf51"
  },
  "/rakuten-handbags-and-accessories-cash-back-today/": {
   "date": "2026-12-01",
-  "id": "e5fb83a673a2e8e1f955bab4264d5a319e5752af"
+  "id": "2c4595991c033ade1d7fc0a6f41861c31c313558"
  },
  "/rakuten-health-and-vitamins-cash-back-today/": {
   "date": "2026-12-01",
-  "id": "8aeef32eba42c9864f50153139cdbd1be03f8fd8"
+  "id": "edb764c97e09dee94179f152af931a59d044b4fe"
  },
  "/rakuten-home-and-furniture-cash-back-today/": {
   "date": "2026-12-01",
-  "id": "a78089c22f1faaf05aab85b1b3b8a204a46eb1d0"
+  "id": "37e57cb721b52313e5fc09d4d4024c6b06b11b59"
  },
  "/rakuten-kids-and-toys-cash-back-today/": {
   "date": "2026-12-01",
-  "id": "76f3542809b456b28d909e35d3318dcce2c68291"
+  "id": "509f662863515811ad16d9bcd0edfc0fad89e84e"
  },
  "/rakuten-pets-cash-back-today/": {
   "date": "2026-12-01",
-  "id": "7ff79dee4e65525f6f0a8f784eb9e25a5afba029"
+  "id": "e66de98fb5e5327848b4122c60b6bc1a84ccc01b"
  },
  "/rakuten-rate-history/": {
   "date": "2026-12-01",
-  "id": "43782531d19e9e23aebfe4b4ea1f47ba2f129e2a"
+  "id": "befab325fd0e728ba5d4a2656e02b59b27750cf8"
  },
  "/rakuten-rates-after-cyber-monday-2026/": {
   "date": "2026-12-01",
-  "id": "65544f82a27e15e3f7caf451f26943ebc7f8ffc8"
+  "id": "0c67db971015aabb4b41eb92092f116313dece40"
  },
  "/rakuten-shoes-cash-back-today/": {
   "date": "2026-12-01",
-  "id": "0bf85a27ee422d0d5d07517105b82e4c6e742b5c"
+  "id": "2c7f26b97783a745e91be8994d13c0f1f6d65001"
  },
  "/rakuten-sporting-goods-and-outdoors-cash-back-today/": {
   "date": "2026-12-01",
-  "id": "18fa93119bdaa19ddd8b6ed9102d5024e8ea6875"
+  "id": "a24b7df782fca412b7a58b541228191e5dae4c25"
  },
  "/rakuten-stores-at-highest-rate-today/": {
   "date": "2026-12-01",
-  "id": "06f132afdafeb481af9f773e97af3e209ee04b66"
+  "id": "b68c178d4a558f9b88e5bf8fcf6959979a138146"
  },
  "/rakuten-travel-cash-back-today/": {
   "date": "2026-12-01",
-  "id": "8170694f780a7e2db17821dfc7bb07beb65908ed"
+  "id": "8b593df2e00f1ff3372dec1e640375656749ffd8"
  },
  "/rakuten-vs-befrugal-rates-today/": {
   "date": "2026-12-01",
-  "id": "27d74f47559fb690de0856936ce502f97f271c1d"
+  "id": "ff79d1ea45061431365d23ea70e1a71e3a5f3628"
  },
  "/rakuten/": {
   "date": "2026-12-01",
-  "id": "9c468b8ce9da2125dcffea342c8015d2a231c4e7"
+  "id": "f72126962b014ad844b89f1da444d81298ad89c4"
  },
  "/using-points/": {
   "date": "2026-12-01",
-  "id": "3ca94986e5e11ad7e4bf88cb5c59cdb5f5780a95"
+  "id": "0c2813de6834d6ff015028754dbd8c3d6a01068d"
  }
 }
