@@ -3013,6 +3013,7 @@ def build():
                 "Every referral link on Worth the Fee in one place, with what you get and what we get.", f"""
 <p class="lede">Every refer-a-friend link on this site, in one place. Each box says what the offer was when we last checked and what we receive.</p>
 <p class="disclosure">These are referral links. We earn points or cash if you sign up through one. Compare with the company's public offer first; it can be higher. <a href="{BASE}disclosure/">How we earn</a>.</p>
+<p>Joining one of the cash back programs for the first time? <a href="{BASE}cash-back-sign-up-bonuses-compared/">The five sign-up bonuses side by side</a>, with what each asks you to do.</p>
 {offer_boxes}
 <h2>Before you use one</h2>
 <ul><li>Offers vary by applicant and change without notice. The company's page is the final word.</li>

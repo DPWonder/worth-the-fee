@@ -223,7 +223,7 @@ def write_pages(build=None):
     ld = b.gen_ld(ld, "rakuten")
     content = (f'<div class="wrap narrow"><nav class="crumbs" aria-label="Breadcrumb"><a href="{BASE}">Home</a> <span>/</span> '
                f'<a href="{BASE}rakuten/">Rakuten</a></nav><article class="prose"><h1>{esc(TITLE)}</h1>'
-               f'<p class="meta"><span>Rates read {long}{b.read_time(day)}</span><span><a href="{BASE}how-we-check-facts/">How we check facts</a></span></p>'
+               f'<p class="meta"><span>Rates read {long}</span><span><a href="{BASE}how-we-check-facts/">How we check facts</a></span></p>'
                f'{body}</article></div>')
     b.write(PATH + "index.html", b.layout(f"{TITLE} | {NAME}", desc, content, PATH,
                                           "".join(f'<script type="application/ld+json">{json.dumps(x)}</script>' for x in ld)
