@@ -1,8 +1,8 @@
 ---
-title: Cash back sign-up bonuses compared, December 2026
+title: Which cash back site has the biggest sign-up bonus? December 2026
 slug: cash-back-sign-up-bonuses-compared
 description: Read December 1, 2026: referral bonuses were $80 at Capital One Shopping, $50 at Rakuten, $10 at BeFrugal, 2,000 points at Fetch, none at TopCashback.
-topic: rakuten
+topic: more
 cta: capitaloneshopping, rakuten, befrugal, fetch
 checked: 2026-12-01
 ---

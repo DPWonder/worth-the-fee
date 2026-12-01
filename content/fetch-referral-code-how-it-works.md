@@ -2,7 +2,7 @@
 title: How does a Fetch referral code work, and when do you have to enter it?
 slug: fetch-referral-code-how-it-works
 description: Read December 1, 2026: a Fetch referral code must be entered before your first receipt. Fetch's guide says both people typically get 2,000 points.
-topic: rakuten
+topic: more
 cta: fetch
 checked: 2026-12-01
 ---

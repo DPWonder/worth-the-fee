@@ -2,7 +2,7 @@
 title: BeFrugal vs Rakuten: which pays more, and how do payouts differ?
 slug: befrugal-vs-rakuten
 description: Read December 1, 2026 at 11 stores: BeFrugal showed the higher rate at 7, Rakuten at 3, one tie. BeFrugal pays on request; Rakuten on four dates.
-topic: rakuten
+topic: more
 cta: rakuten, befrugal
 checked: 2026-12-01
 ---

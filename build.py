@@ -689,7 +689,8 @@ def home_rates_html():
             f'<a href="{BASE}{CHANGES_PATH}">Which rates went up and down today</a> &middot; '
             f'<a href="{BASE}{AFTER_PATH}">Rates after Cyber Monday</a> &middot; '
             f'<a href="{BASE}rakuten-rate-history/">Every reading since November 24</a> &middot; '
-            f'<a href="{BASE}how-does-rakuten-work-step-by-step/">How Rakuten works, before you join</a></p>'
+            f'<a href="{BASE}how-does-rakuten-work-step-by-step/">How Rakuten works, before you join</a> &middot; '
+            f'<a href="{BASE}cash-back-sign-up-bonuses-compared/">Sign-up bonuses at five cash back programs, side by side</a></p>'
             f'{category_links_html()}{mini_cta(["rakuten"])}</div></section>')
 
 
@@ -1820,9 +1821,23 @@ def layout(title, description, content, path, extra_head="", noindex=False, og_t
 """
 
 
+_ANSWER_RE = re.compile(r'(<p class="meta">.*?</p>)(.*?)(<div class="answer">(?:(?!<div).)*?</div>)', re.S)
+
+
+def answer_first(text):
+    """Puts the short answer straight after the date line, ahead of the disclosure line and any referral box, so the
+    first thing a reader or a crawler meets is the dated fact. The disclosure still comes before the first link."""
+    m = _ANSWER_RE.search(text)
+    if not m or not m.group(2).strip() or len(m.group(2)) > 6000 or "<h2" in m.group(2) or "<table" in m.group(2):
+        return text
+    return text[:m.start()] + m.group(1) + m.group(3) + m.group(2) + text[m.end():]
+
+
 def write(path, text):
     p = OUT / path
     p.parent.mkdir(parents=True, exist_ok=True)
+    if path.endswith(".html"):
+        text = answer_first(text)
     p.write_text(text)
 
 
@@ -3169,7 +3184,7 @@ b.addEventListener('click',function(){{try{{localStorage.setItem('wtf_noga','1')
     by_slug = {p["slug"]: p for p in pages}
     newest_day = max((h[-1][0] for h in STORE_HISTORY.values() if h), default=today)
     llms = (f"# {NAME}\n\n> {TAGLINE} Each page answers one question in its first two sentences, cites its sources and "
-            f"gives the date it was checked. Some pages end with a disclosed referral link.\n\n"
+            f"gives the date it was checked. Referral links are disclosed: buttons, and on some pages the rates in a table, are this site's own refer-a-friend links, marked sponsored.\n\n"
             f"Every page has a Markdown copy at its URL plus index.md. Readings are free to quote (CC BY 4.0); credit as: Source: {CREDIT}\n\n"
             + extras_data.llms_facts_line(SITE, NAME) +
             f"## Live daily data\n\nRead once a day at about 5 AM Pacific and rebuilt after every reading. Newest store reading: {newest_day}.\n\n")

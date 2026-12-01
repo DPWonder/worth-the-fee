@@ -2,7 +2,7 @@
 title: How does the BeFrugal $10 sign-up bonus work, and what counts?
 slug: befrugal-sign-up-bonus-how-it-works
 description: Read December 1, 2026: BeFrugal's sign-up bonus is $10, paid after you earn $10 in cash back (referred) or $20 (join form) within a year. 112 stores excluded.
-topic: rakuten
+topic: more
 cta: befrugal
 checked: 2026-12-01
 ---
