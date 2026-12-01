@@ -33,7 +33,7 @@ Read once a day at about 5 AM Pacific and rebuilt after every reading. Newest st
 - [Today's readings in one file (JSON)](https://itsworththefee.com/data/latest.json): every store's rate today, the stores that rose and fell, the promotions headline and the Chase Sapphire figures.
 - [Stores at their highest recorded Rakuten rate today (JSON)](https://itsworththefee.com/data/highs.json): store, rate, days_read, first_seen, page. Stores with at least 5 readings whose rate has varied.
 - [Stores whose Rakuten rate changed since the reading before (JSON)](https://itsworththefee.com/data/movers.json): store, from, to, direction, page.
-- [Every data file, with columns and license](https://itsworththefee.com/data/): 7 CSV and JSON files, CC BY 4.0.
+- [Every data file, with columns and license](https://itsworththefee.com/data/): 8 CSV and JSON files, CC BY 4.0.
 - [Every Rakuten store reading (CSV)](https://itsworththefee.com/data/rakuten-rates.csv): columns date, store, rate. Also on GitHub: https://github.com/DPWonder/rakuten-cash-back-rates
 - [Daily rate changes (Atom feed)](https://itsworththefee.com/feed.xml): one entry per reading, with the counts of stores up and down.
 

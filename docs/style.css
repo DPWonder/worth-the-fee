@@ -236,3 +236,69 @@ a.pubcompare { font-size: 13px; font-weight: 400; color: var(--muted); margin-le
 .ratechart .ax { stroke: var(--line); stroke-width: 1; stroke-dasharray: 3 3; }
 .ratechart .lb { stroke: none; fill: currentColor; font-size: 11px; }
 .ratechart figcaption { font-size: 14px; margin-top: 6px; }
+/* ==== Store search and My stores (extras_search.py and find.js; added 2026-12-01). Everything below belongs to them. ==== */
+.vh { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+/* header: a round search button after the topics; pressing it opens the box over the header row, so the row never grows */
+.findwrap { flex: none; display: flex; align-items: center; gap: 6px; position: relative; }
+.find { position: relative; }
+.find:not(.on) { visibility: hidden; }
+header .find { position: static; }
+.findopen { width: 36px; height: 36px; padding: 0; display: grid; place-items: center; border-radius: 999px; border: 1px solid var(--line); background: var(--bg); color: var(--text); cursor: pointer; }
+.findopen:hover { background: var(--fog); }
+header .findbox { display: none; }
+header .find.open .findbox { display: block; position: absolute; right: 0; top: 50%; transform: translateY(-50%); width: min(340px, calc(100vw - 40px)); z-index: 6; }
+.find input { display: block; width: 100%; margin: 0; font: inherit; font-size: 16px; line-height: 1.3; padding: 8px 16px; border: 1px solid var(--line); border-radius: 999px; background: var(--bg); color: var(--text); }
+.find input:focus { outline: 2px solid var(--link); outline-offset: 1px; }
+.findpanel { position: absolute; left: 0; right: 0; top: calc(100% + 6px); z-index: 6; background: var(--card); border: 1px solid var(--line); border-radius: 14px; box-shadow: 0 10px 30px rgba(0, 0, 0, .2); overflow: hidden; text-align: left; }
+.findpanel[hidden], .mylink[hidden], .watch a[hidden] { display: none; }
+.find .findpanel ul { list-style: none; margin: 0; padding: 4px; }
+.find .findpanel li { display: flex; justify-content: space-between; align-items: baseline; gap: 4px 12px; flex-wrap: wrap; margin: 0; padding: 8px 10px; border-radius: 9px; cursor: pointer; font-size: 15px; line-height: 1.3; color: var(--text); }
+.find .findpanel li[aria-selected="true"], .find .findpanel li:hover { background: var(--tint); }
+.fn { font-weight: 600; }
+.fr { color: var(--muted); font-size: 13px; }
+.find .findmsg { margin: 0; padding: 7px 14px 9px; font-size: 12.5px; line-height: 1.35; color: var(--muted); }
+.mylink { display: inline-flex; align-items: center; height: 36px; padding: 0 11px; border-radius: 999px; border: 1px solid var(--line); color: var(--text); text-decoration: none; font-size: 14px; font-weight: 600; white-space: nowrap; }
+.mylink:hover { background: var(--fog); }
+.mylink .myt { display: none; }
+@media (max-width: 720px) {
+  .findwrap { order: 1; margin-left: auto; }
+  nav[aria-label="Topics"] { order: 2; }
+  /* the buttons are taller than the name beside them; the negative margin keeps the row at the name's height */
+  .findopen, .mylink { width: 32px; height: 32px; padding: 0; justify-content: center; margin: -4px 0; }
+  .mystores #mylist th, .mystores #mylist td { padding-left: 8px; padding-right: 8px; }
+  .mystores #mylist .myrm { padding: 3px 8px; }
+  header .find.open .findbox { top: -3px; transform: none; }
+}
+@media (min-width: 721px) and (max-width: 880px) {
+  .findwrap { gap: 4px; }
+  .findopen, .mylink { width: 30px; height: 30px; padding: 0; justify-content: center; }
+}
+header .find.open .findopen { visibility: hidden; }
+.findopen { -webkit-tap-highlight-color: transparent; }
+/* the star link to My stores (shown once a store is saved) never takes room from the topics: on a phone it sits beside the
+   search button, on a wide window it sits in the margin right of the header row, and in between it is left out (the link
+   is also in every search list and beside every "Watching" button) */
+@media (min-width: 721px) { .mylink { display: none; } }
+@media (min-width: 1240px) { .mylink { display: inline-flex; position: absolute; left: calc(100% + 6px); } }
+@media (min-width: 1420px) { .mylink .myt { display: inline; white-space: pre; } }
+.find .findmy { display: block; padding: 0 14px 9px; font-size: 13px; font-weight: 600; }
+/* the large box: top of the home page and of My stores */
+.find.big { max-width: 560px; margin: 0 0 28px; }
+.find.big input { font-size: 18px; padding: 14px 22px; border-width: 2px; }
+.findlabel { display: block; margin: 0 0 8px; font-size: 15px; font-weight: 600; }
+.hero .findlabel { color: var(--hero-text); }
+.hero .find.big { margin-bottom: 40px; }
+.hero .find.big input { background: #fff; color: #12233f; border-color: #fff; }
+.hero .find.big input:focus { outline-color: var(--gold); }
+.homefind { padding-top: 20px; }
+/* store pages: the "Watch this store" button at the end of the line under the title */
+.watch { display: inline-flex; align-items: center; gap: 10px; }
+.watch button, .myrm { font: inherit; font-size: 13px; font-weight: 600; line-height: 1.3; padding: 3px 11px; border-radius: 999px; border: 1px solid var(--line); background: var(--bg); color: var(--text); cursor: pointer; }
+.watch button:hover, .myrm:hover { background: var(--fog); }
+.watch button[aria-pressed="true"] { background: var(--tint); border-color: var(--tint); }
+/* the My stores page */
+.mynote { background: var(--fog); border: 1px solid var(--line); border-radius: 12px; padding: 12px 16px; font-size: 15px; }
+.mystores #mylist table { width: 100%; margin: 0; }
+.mystores #mylist .fine { margin: 0; padding: 10px 14px; }
+.myup { display: inline-block; margin-left: 8px; padding: 1px 9px; border-radius: 999px; background: #e2f3e6; color: #14602a; font-size: 12.5px; font-weight: 600; white-space: nowrap; }
+@media (prefers-color-scheme: dark) { .myup { background: #173a22; color: #a5e2b5; } }

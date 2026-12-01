@@ -15,3 +15,4 @@ Updated: each morning, after the reading at about 5 AM Pacific.
 | https://itsworththefee.com/data/movers.json | Stores whose Rakuten rate today differs from the reading before it. | store, from, to, direction, previous_reading, page | 2026-12-01 |
 | https://itsworththefee.com/data/rakuten-events.csv | The headline on Rakuten's promotions page, by day. | date, page, headline, stores_stated, ends, at10, at15, tracked | 2026-12-01 |
 | https://itsworththefee.com/data/rakuten-rates.csv | Every daily reading of Rakuten's headline rate at every store. | date, store, rate | 2026-12-01 |
+| https://itsworththefee.com/data/search.json |  | day, read, stores |  |
