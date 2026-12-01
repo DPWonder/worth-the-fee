@@ -166,11 +166,16 @@ b.addEventListener('click',function(e){var c=e.target.getAttribute&&e.target.get
 try{localStorage.setItem('wtf_cookie_seen','1');if(c==='off'){localStorage.setItem('wtf_noga','1');}}catch(err){}
 if(c==='off'){window['ga-disable-G-RQB06CSYNM']=true;document.cookie.split(';').forEach(function(k){var n=k.split('=')[0].trim();if(n.indexOf('_ga')===0){document.cookie=n+'=;expires=Thu, 01 Jan 1970 00:00:00 GMT;path=/;domain=.'+location.hostname.replace(/^www\./,'');document.cookie=n+'=;expires=Thu, 01 Jan 1970 00:00:00 GMT;path=/';}});}
 b.remove();});
-(document.body||document.documentElement).appendChild(b);}
+(document.body||document.documentElement).appendChild(b);
+/* never over the first button: if the notice would cover it when the page opens, the notice goes in the page, above the header */
+var place=function(){try{var f=document.querySelector('main .btn,main button');if(!f||!b.parentNode||b.className!=='cookiebar')return;var r=f.getBoundingClientRect(),c=b.getBoundingClientRect();if(r.bottom>c.top-12&&r.top<c.bottom+12&&r.right>c.left-12&&r.left<c.right+12){b.className='cookiebar intop';document.body.insertBefore(b,document.body.firstChild);}}catch(e){}};
+if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded',place);}else{place();}
+if(document.readyState!=='complete'){window.addEventListener('load',place);}}
 })();
 </script>
 <style>.cookiebar{position:fixed;left:0;right:0;bottom:0;z-index:50;background:#fff;color:#1a1a1a;border-top:1px solid #cfcfcf;padding:8px 12px;font-size:13px;line-height:1.35;box-shadow:0 -2px 12px rgba(0,0,0,.1);display:flex;flex-wrap:wrap;gap:6px 8px;align-items:center}.cookiebar span{flex:1 1 240px}.cookiebar button{font:inherit;padding:4px 10px;border-radius:8px;border:1px solid #888;background:#fff;color:#1a1a1a;cursor:pointer}.cookiebar button[data-c=ok]{background:#1a1a1a;color:#fff;border-color:#1a1a1a}
-@media(min-width:1080px){.cookiebar{left:auto;right:12px;bottom:12px;width:calc((100vw - 760px)/2 - 24px);max-width:340px;border:1px solid #cfcfcf;border-radius:10px;padding:10px 12px;box-shadow:0 4px 18px rgba(0,0,0,.12)}.cookiebar span{flex-basis:100%}}</style>
+.cookiebar.intop{position:static;box-shadow:none;border-top:0;border-bottom:1px solid #cfcfcf}
+@media(min-width:1280px){.cookiebar:not(.intop){left:auto;right:12px;bottom:12px;width:calc((100vw - 760px)/2 - 24px);max-width:340px;border:1px solid #cfcfcf;border-radius:10px;padding:10px 12px;box-shadow:0 4px 18px rgba(0,0,0,.12)}.cookiebar:not(.intop) span{flex-basis:100%}}</style>
 
 </body>
 </html>

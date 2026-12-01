@@ -6,6 +6,25 @@ Publisher: Worth the Fee (independent; this page carries a disclosed referral li
 
 The headline Rakuten cash back rate at 170 large stores, read from each store's page on rakuten.com once a day since November 24, 2026. Newest reading: December 1, 2026. 891 readings over 8 days so far.
 
+Since November 24, 2026, this page has recorded Rakuten's headline cash back rate every morning: 891 readings of 170 stores over 8 days, the newest on December 1, 2026, when 170 stores were read (70 on the first day). The widest swing recorded so far is at Petco: a low of 2% (first read November 24, 2026) and a high of 25% (first read November 27, 2026), 23 percentage points apart. 101 of the 170 stores showed more than one headline rate in that time; the other 69 read the same every day they were read.
+
+## Biggest swings recorded so far
+
+| Store | Lowest reading | First read | Highest reading | First read | Gap (points) |
+|---|---|---|---|---|---|
+| Petco | 2% | 2026-11-24 | 25% | 2026-11-27 | 23 |
+| Skechers | 3% | 2026-11-24 | 20% | 2026-11-30 | 17 |
+| LensCrafters | None | 2026-12-01 | 15% | 2026-11-30 | 15 |
+| Oakley | Up to 10% | 2026-12-01 | Up to 25% | 2026-11-30 | 15 |
+| Ray-Ban | Up to 10% | 2026-12-01 | Up to 25% | 2026-11-27 | 15 |
+| Academy Sports | 2% | 2026-11-25 | 15% | 2026-11-30 | 13 |
+| Ace Hardware | Up to 2% | 2026-11-28 | 15% | 2026-11-30 | 13 |
+| Bloomingdale's | 2% | 2026-11-24 | 15% | 2026-11-26 | 13 |
+| Brooks Brothers | 2% | 2026-11-29 | 15% | 2026-11-30 | 13 |
+| Chewy | 2% | 2026-11-26 | 15% | 2026-11-30 | 13 |
+
+## Every store read
+
 | Store | Latest | Highest seen | First reading | Changes | Days read |
 |---|---|---|---|---|---|
 | 1-800 Contacts | 4% | 4% (Nov 29) | 4% (Nov 29) | 0 | 3 |
@@ -184,3 +203,14 @@ The headline Rakuten cash back rate at 170 large stores, read from each store's 
 - Every reading (CSV; columns date, store, rate): https://itsworththefee.com/data/rakuten-rates.csv
 - Today's readings in one file (JSON): https://itsworththefee.com/data/latest.json
 - License: CC BY 4.0. Credit as: Source: Worth the Fee (itsworththefee.com)
+
+## Questions
+
+**How far back does this Rakuten cash back rate history go?**
+The first reading was taken on November 24, 2026 and the newest on December 1, 2026: 891 readings of 170 stores over 8 days. Rates before November 24, 2026 are not in this file.
+
+**Which store's Rakuten cash back rate has changed the most?**
+In these readings, Petco: its lowest headline rate was 2% (first read November 24, 2026) and its highest was 25% (first read November 27, 2026), a gap of 23 percentage points. Readings began on November 24, 2026, so earlier rates are not covered.
+
+**How often do Rakuten cash back rates change?**
+Between November 24, 2026 and December 1, 2026, 101 of the 170 stores read showed more than one headline rate, and 69 showed the same rate on every reading. Across all stores the headline rate differed from the previous reading 262 times. Rates are read once a day, so a change within a day is not counted.

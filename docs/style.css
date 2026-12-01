@@ -186,3 +186,30 @@ section.newest { padding-bottom: 0; }
 .minicta.nopay span { flex-basis: 100%; }
 /* header: one row of topics on a laptop-width window (it wrapped under the name at about 1110px) */
 @media (min-width: 901px) and (max-width: 1240px) { nav[aria-label="Topics"] a { padding: 7px 9px; font-size: 14px; } }
+
+/* header on phones and small laptops (2026-12-01): the name and the topics stay on one row down to 721px, and the topics
+   scroll sideways when they do not fit; on a phone the topics are one sideways-scrolling row under the name */
+.bar { flex-wrap: nowrap; }
+.brand { flex: none; }
+nav[aria-label="Topics"] { flex-wrap: nowrap; min-width: 0; overflow-x: auto; scrollbar-width: none; -webkit-overflow-scrolling: touch; }
+nav[aria-label="Topics"]::-webkit-scrollbar { display: none; }
+nav[aria-label="Topics"] a { flex: none; white-space: nowrap; }
+@media (min-width: 721px) and (max-width: 1100px) {
+  .bar { gap: 12px; }
+  .brand { font-size: 17px; gap: 8px; }
+  nav[aria-label="Topics"] { gap: 0; }
+  nav[aria-label="Topics"] a { padding: 6px 7px; font-size: 13.5px; }
+}
+@media (min-width: 721px) and (max-width: 880px) {
+  .bar { gap: 6px; }
+  .brand { font-size: 16px; gap: 6px; }
+  nav[aria-label="Topics"] a { padding: 6px 3px; font-size: 13px; letter-spacing: -0.01em; }
+  nav[aria-label="Topics"] a.navoffers { padding: 6px 8px; margin-left: 3px; }
+}
+@media (max-width: 720px) {
+  .bar { flex-wrap: wrap; min-height: 0; gap: 2px; padding-top: 4px; padding-bottom: 2px; }
+  .brand { font-size: 17px; gap: 8px; line-height: 24px; }
+  .brand .mark { width: 24px; height: 24px; }
+  nav[aria-label="Topics"] { flex: 0 0 auto; width: calc(100% + 40px); margin: 0 -20px; padding: 0 14px; gap: 0; }
+  nav[aria-label="Topics"] a { padding: 4px 9px; font-size: 14px; line-height: 20px; }
+}
