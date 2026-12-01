@@ -1781,7 +1781,7 @@ def layout(title, description, content, path, extra_head="", noindex=False, og_t
 {content}
 </main>
 <footer class="site"><div class="wrap">
-<div class="fcols">
+<div class="fcols fcols4">
 <div><a class="brand" href="{BASE}">{LOGO}<span>{NAME}</span></a>
 <p>{TAGLINE}</p></div>
 <div><h4>Topics</h4><ul>{topic_foot}</ul></div>
@@ -1794,6 +1794,10 @@ def layout(title, description, content, path, extra_head="", noindex=False, og_t
 <li><a href="{BASE}privacy/">Privacy</a></li>
 <li><a href="{BASE}cookies/">Cookies</a></li>
 <li><a href="{BASE}contact/">Contact</a></li></ul></div>
+<div><h4>Tools and data</h4><ul>
+<li><a href="{BASE}my-stores/">My stores</a></li>
+<li><a href="{BASE}data/">Data</a></li>
+<li><a href="{BASE}ai-facts/">About the data</a></li></ul></div>
 </div>
 <p class="legal"><strong>Disclosure:</strong> {NAME} is independent and is not a bank or card issuer. Some pages contain referral links. If you sign up through one, we earn points or cash from that company. It does not change what a page says, and it costs you nothing extra.</p>
 <p class="legal">The content here is information only and is not financial, tax or legal advice. Offers, fees and rules change. Check the provider's own page before you decide. Opinions are ours alone and have not been reviewed or approved by any company mentioned.</p>
@@ -2894,8 +2898,21 @@ def build():
                       f"<link>{SITE}</link><description>{esc(TAGLINE)}</description>\n{items}</channel></rss>\n")
     tcards = "".join(
         f'<a class="tcard" href="{BASE}{t["slug"]}/"><strong>{esc(t["label"])}</strong><span>{esc(t["blurb"])}</span>'
-        f'<span class="more">{sum(1 for p in pages if p["topic"] == k)} questions &rarr;</span></a>'
+        f'<span class="more">All {sum(1 for p in pages if p["topic"] == k)} {esc(t["label"])} questions &rarr;</span></a>'
         for k, t in TOPICS.items() if any(p["topic"] == k for p in pages))
+    # Home question cards, picked by a rule and never by hand: the most recently checked pages (ties go to the page
+    # published last, then to the slug), at most HOME_PER_TOPIC from one topic, HOME_CARDS in all. Every other page is
+    # one press away on its topic page, which the topic cards above link with their count.
+    HOME_CARDS, HOME_PER_TOPIC = 8, 2
+    picked, per_topic = [], {}
+    for p in sorted(pages, key=lambda p: (p.get("checked", ""), FIRST_PUBLISHED.get(p["slug"], ""), p["slug"]), reverse=True):
+        if per_topic.get(p["topic"], 0) < HOME_PER_TOPIC:
+            per_topic[p["topic"]] = per_topic.get(p["topic"], 0) + 1
+            picked.append(p)
+        if len(picked) == HOME_CARDS:
+            break
+    # the "by kind of store" row is printed once on this page, under the rates table, not twice
+    home_daily = daily_block_html().replace(category_links_html(), "") if category_links_html() else daily_block_html()
     home = f"""<section class="hero"><div class="wrap">
 <p class="eyebrow">Independent. Sourced. Dated.</p>
 <h1>Is it worth the fee?</h1>
@@ -2903,20 +2920,18 @@ def build():
 <p class="herocta"><a class="btn" href="{BASE}fee-calculator/">Try the annual fee calculator</a> <a class="btn" href="{BASE}rakuten-cash-back-rates-today-by-store/">Today's Rakuten rates at {TRACKED} stores</a></p>
 <div class="tgrid">{tcards}</div>
 </div></section>
-<section class="dailysec"><div class="wrap">{daily_block_html()}</div></section>
+<section class="dailysec"><div class="wrap">{home_daily}</div></section>
 {home_rates_html()}
+<section class="all homeq"><div class="wrap"><h2>Recently checked answers</h2>
+<div class="qgrid">{"".join(qcard(p) for p in picked)}</div>
+<p class="homeall">{len(pages)} questions answered so far. Pick a topic at the top of this page to see every one.</p></div></section>
 <section class="how"><div class="wrap">
 <h2>How every page works</h2>
 <div class="feats">
 <div><span class="num">1</span><h3>One question per page</h3><p>Each page answers a single, narrow question in its first two sentences.</p></div>
 <div><span class="num">2</span><h3>Every number has a source</h3><p>Fees, credits and rules link to where we found them, with the date we checked.</p></div>
 <div><span class="num">3</span><h3>"No" is an answer</h3><p>Every page says who should skip the card or program. Most people are not the target customer.</p></div>
-</div></div></section>
-<section class="all newest"><div class="wrap"><h2>Newest answers</h2>
-<div class="qgrid">{"".join(qcard(p) for p in newest[:6])}</div></div></section>
-<section class="all"><div class="wrap"><h2>All questions</h2>
-{"".join(f'<h3 class="grouphead"><a href="{BASE}{t["slug"]}/">{esc(t["label"])}</a></h3><div class="qgrid">' + "".join(qcard(p) for p in pages if p["topic"] == k) + "</div>" for k, t in TOPICS.items() if any(p["topic"] == k for p in pages))}
-</div></section>"""
+</div></div></section>"""
     org = {"@context": "https://schema.org", "@type": "Organization", "name": NAME, "url": SITE,
            "logo": SITE + "logo.png", "email": EMAIL, "sameAs": SAME_AS}
     web = {"@context": "https://schema.org", "@type": "WebSite", "name": NAME, "url": SITE}
@@ -2991,7 +3006,9 @@ def build():
 <li>Read the page for that card or program first. Several tell most readers to skip it.</li>
 <li>Do not apply for a card to earn a bonus you would have to overspend to reach.</li></ul>""")
     calc_js = json.dumps({k: {"card": v["card"], "fee": v["fee"], "cta": v.get("cta", k),
-                              "button": LINKS[v.get("cta", k)]["button"], "more": BASE + v["more"] + "/", "extras": v["extras"],
+                              "button": LINKS[v.get("cta", k)]["button"],
+                              # the plain link to the bank's own page, only where that page is about this same card
+                              "pub": "" if k == "reserve" else public_link(v.get("cta", k)), "more": BASE + v["more"] + "/", "extras": v["extras"],
                               "credits": v["credits"]} for k, v in CALC.items()})
     simple_page("fee-calculator/", "Annual fee calculator: is the card worth it for you?",
                 "Tick the credits you would really use on the Amex Platinum, Sapphire Reserve or Sapphire Preferred and see what the fee costs you.", f"""
@@ -3000,7 +3017,7 @@ def build():
 <div class="calc" id="calc">
 <div class="calctabs" role="tablist">{"".join(f'<button type="button" data-card="{k}">{esc(v["card"])}</button>' for k, v in CALC.items())}</div>
 <div id="calcrows"></div>
-<div class="calcout" aria-live="polite"><p class="eyebrow">Your number</p><p id="calcsum"></p><p id="calcverdict"></p>
+<div class="calcout" id="calcout" aria-live="polite"><p class="eyebrow">Your number</p><p id="calcsum"></p><p id="calcverdict"></p>
 <p id="calccta"></p><p class="fine" id="calcmore"></p></div>
 </div>
 <noscript><p>The calculator needs JavaScript. The same sums are on <a href="{BASE}amex-platinum-credits-real-value/">the Amex Platinum credits page</a> and <a href="{BASE}chase-sapphire-reserve-credits-real-value/">the Sapphire Reserve credits page</a>.</p></noscript>
@@ -3012,10 +3029,10 @@ def build():
 <p>Lounges and hotel status (on the cards that have them), travel insurance, points earned and any welcome offer are not counted, because their value depends on how you travel. If the result is below zero, the gap is what you would pay each year for those. This page is information, not financial advice.</p>
 <script>
 (function(){{
-var D={calc_js},cur=null,state={{}};
+var D={calc_js},cur=null,state={{}},used=false;
 var rows=document.getElementById('calcrows');
 function money(n){{return (n<0?'-':'')+'$'+Math.abs(Math.round(n)).toLocaleString('en-US');}}
-function draw(k){{cur=k;state={{}};var c=D[k],h='';
+function draw(k){{cur=k;state={{}};used=false;var c=D[k],h='';
  c.credits.forEach(function(r,i){{state[i]=0;
   h+='<div class="calcrow"><div><strong>'+r[0]+'</strong><span>Up to $'+r[1]+' a year. '+r[2]+'</span></div><div class="seg" data-i="'+i+'">'+
    '<button type="button" data-v="0" class="on">None</button><button type="button" data-v="0.5">Half</button><button type="button" data-v="1">All</button></div></div>';}});
@@ -3023,13 +3040,23 @@ function draw(k){{cur=k;state={{}};var c=D[k],h='';
  document.querySelectorAll('.calctabs button').forEach(function(b){{b.classList.toggle('on',b.getAttribute('data-card')===k);}});
  sum();}}
 function sum(){{var c=D[cur],tot=0;c.credits.forEach(function(r,i){{tot+=r[1]*state[i];}});
- var net=tot-c.fee;
+ if(tot>0)used=true;
+ var net=tot-c.fee,box=document.getElementById('calcout');
+ var go=function(cls,pos){{return '<a class="'+cls+'" rel="sponsored nofollow" data-go="'+c.cta+'" data-pos="'+pos+'" href="{BASE}go/'+c.cta+'/">'+c.button+'</a>';}};
+ var more='Referral link: we earn if you are approved. <a href="'+c.more+'">How these credits work and who should skip the card</a>.';
+ box.setAttribute('data-state',!used?'start':net>=0?'covers':'costs');
+ if(!used){{
+  document.getElementById('calcsum').innerHTML='Tick the credits you would use anyway.';
+  document.getElementById('calcverdict').textContent='The '+c.card+' has an annual fee of '+money(c.fee)+'. Your own number shows here as soon as you score a credit.';
+  document.getElementById('calccta').innerHTML=go('calcquiet','calculator-start');
+  document.getElementById('calcmore').innerHTML=more;return;}}
  document.getElementById('calcsum').innerHTML='Credits you would use: <strong>'+money(tot)+'</strong> a year. Annual fee: <strong>'+money(c.fee)+'</strong>. Net: <strong>'+money(net)+'</strong>.';
  document.getElementById('calcverdict').textContent=net>=0?
   'On your numbers the credits alone cover the fee. Check each one again against what you really spent last year before you rely on it.':
   'On your numbers the '+c.card+' costs you '+money(-net)+' a year after credits. It is worth it only if '+c.extras+' are worth that much to you.';
- document.getElementById('calccta').innerHTML='<a class="btn" rel="sponsored nofollow" data-go="'+c.cta+'" data-pos="calculator" href="{BASE}go/'+c.cta+'/">'+c.button+'</a>';
- document.getElementById('calcmore').innerHTML='Referral link: we earn if you are approved. <a href="'+c.more+'">How these credits work and who should skip the card</a>.';}}
+ document.getElementById('calccta').innerHTML=net>=0?go('btn','calculator')+c.pub:
+  'On these numbers the card costs more than it returns. If you still want to read the offer: '+go('calcquiet','calculator-negative');
+ document.getElementById('calcmore').innerHTML=more;}}
 rows.addEventListener('click',function(e){{var b=e.target.closest('button[data-v]');if(!b)return;var s=b.parentNode;
  state[s.getAttribute('data-i')]=parseFloat(b.getAttribute('data-v'));
  s.querySelectorAll('button').forEach(function(x){{x.classList.toggle('on',x===b);}});sum();
