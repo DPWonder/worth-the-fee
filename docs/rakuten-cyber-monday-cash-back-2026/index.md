@@ -6,6 +6,8 @@ Publisher: Worth the Fee (independent; some pages end with a disclosed referral 
 
 On the morning of Cyber Monday, November 30, 2026, Rakuten's Cyber Monday page showed 15% cash back at 600+ stores, up from 12% at 200+ the day before. Macy's, Old Navy, Gap, Levi's, Ulta and Walgreens showed 15%, and Dermstore, Bluemercury, Dyson, Petco and PetSmart 20%. Of the 170 stores this site reads each morning, 77 rose overnight, 2 fell and 91 held. How long the rates last is not stated on Rakuten's pages; that is not confirmed.
 
+These are the readings of November 30, 2026; today: [is Rakuten having a sale today](/is-rakuten-having-a-sale-today/).
+
 This page is information, not financial advice. Rates change daily, so the rate on the store's Rakuten page when you buy is the one that counts. The table lower on this page shows each tracked store's rate day by day, and [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/) has this morning's readings. New to Rakuten? See [is Rakuten free](/is-rakuten-free/), [how to sign up](/how-to-sign-up-for-rakuten/) and [what the sign-up bonus asks you to spend](/rakuten-50-bonus-how-it-works/).
 
 ## What Rakuten's pages say on November 29, 2026

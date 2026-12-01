@@ -5952,6 +5952,230 @@ The IRS instructions set it at $2,000 for tax years beginning after 2025. It was
 
 ---
 
+# How does the BeFrugal $10 sign-up bonus work, and what counts?
+
+Source: https://itsworththefee.com/befrugal-sign-up-bonus-how-it-works/
+Facts checked: 2026-12-01
+Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
+
+BeFrugal's sign-up bonus is $10, and it is earned by cash back, not by joining: as read on December 1, 2026, its refer-a-friend page says a referred new member gets the $10 once they earn $10 in cash back, and the bonus terms on its general join form say $20 in cash back within one year. Cash back from 112 listed stores, from its Gift Card Mall and from BeFrugal Rewards does not count toward either figure.
+
+This page is information, not financial advice. The button on this page is this site's own refer-a-friend link; if you join through it and earn $10 in cash back within 365 days, the person who runs this site gets a $45 bonus from BeFrugal.
+
+## The bonus as read on December 1, 2026
+
+| Point | Joining through a member's link | Joining from BeFrugal's own pages |
+|---|---|---|
+| Bonus | $10 | $10 |
+| What BeFrugal's page says you must do | Earn $10 in cash back | Earn $20 in cash back |
+| Where that is stated | Refer-a-friend page: "They get a $10 sign-up bonus once they earn $10 in Cash Back" | "$10 Bonus Terms" on the join form |
+| Time limit | 365 days from the join date, per the terms | "Within one year of becoming a BeFrugal member" |
+| When it can be withdrawn | Not stated on the refer-a-friend page | When you have $20 in Payable cash back |
+| Bonuses per member | One | One |
+
+Which threshold a given new member's account shows is not confirmed. BeFrugal's terms say each member's own sign-up bonus terms are in the Bonus Activity section of the account, so that is the place to read yours on the day you join.
+
+The terms add three limits:
+
+- A sign-up bonus exists only for someone who joins during a promotional period, or through a link or page where the bonus is being promoted.
+- A member who takes a Restaurant Bonus cannot also earn a sign-up bonus, and the reverse.
+- A new member who joins through an "Exclusive New Member Sign Up Offer" (spend an amount, get an amount) is typically not eligible for the sign-up bonus.
+
+## It counts cash back earned, not dollars spent
+
+The requirement is a cash back total, so the spending needed depends on the store's rate. BeFrugal's terms work out cash back on the net sale amount: the total adjusted for taxes, shipping and other fees, multiplied by the store's rate.
+
+The rates below are the headline rates on BeFrugal's public store pages, read at about 10:40 AM Pacific on December 1, 2026. The sums are this site's arithmetic.
+
+| Store | Rate read December 1 | Spend to earn $10 | Spend to earn $20 |
+|---|---|---|---|
+| Nike | 10% | $100 | $200 |
+| Old Navy | 9% | About $111 | About $222 |
+| Sephora | 7.5% | About $133 | About $267 |
+| Ulta | 7% | About $143 | About $286 |
+| Kohl's | 5% | $200 | $400 |
+| Target | 0.1% | $10,000 | $20,000 |
+
+Rates change daily. A store shown as "up to" a rate pays less in some categories: on the same morning Home Depot showed up to 10.1%, with 10.1% on home decor categories and 1.26% on appliances, tools and building materials. How BeFrugal's rates compared with Rakuten's that morning is on [BeFrugal vs Rakuten](/befrugal-vs-rakuten/).
+
+## What does not count
+
+| Does not count toward the bonus | Where BeFrugal says so |
+|---|---|
+| Cash back from the 112 stores on its exclusions list, effective December 1, 2026 | Bonus exclusions page |
+| Earnings from the BeFrugal Gift Card Mall | Bonus exclusions page and terms |
+| Earnings from BeFrugal Rewards | Bonus exclusions page |
+| Bonuses and earnings from non-purchase activity | Refer-a-friend terms, in the rule for the referrer's $45; for the new member's $10, not confirmed |
+| An order that is returned, exchanged or changed after it is placed | Cash Back FAQ: this "may void" the cash back |
+| An order paid with a gift card, at most stores | Cash Back FAQ |
+| An order using a coupon not posted on BeFrugal | Cash Back FAQ: cash back is not guaranteed |
+
+The excluded stores are mostly subscriptions and services. The list read on December 1, 2026 included Instacart, DoorDash, Uber Eats, HelloFresh, Factor, AT&T Wireless, Xfinity Mobile, Visible, DIRECTV, NordVPN, ExpressVPN, Norton, Grammarly, QuickBooks, Stitch Fix, Thrive Market, WeightWatchers and Western Union. Large store chains such as those in the table above were not on it that day.
+
+## The steps
+
+1. Join BeFrugal as a new member. The terms ask for age 18 or over, a working email address and one account per person.
+2. Log in, find the store on BeFrugal, press Shop Now with an empty cart, and finish the order on the store's site.
+3. Watch the account. The help page says most stores report within 24 to 48 hours and some take up to 7 days.
+4. Wait for "Verified" cash back to turn "Payable": 30 to 90 days, depending on the store.
+5. Request a payout. The minimum is $0.01 by PayPal, direct deposit, Venmo or Zelle and $25 by check.
+
+## When the $10 arrives
+
+BeFrugal's terms say the bonus becomes payable within 30 to 90 days after the purchase date. The join form's wording ties it to having $20 in Payable cash back. An order placed on December 1, 2026 would on that range become payable between about December 31, 2026 and March 1, 2027. Most payouts are sent the next business day after a request, per the payouts help page.
+
+## What can stop the cash back from tracking
+
+BeFrugal's Cash Back FAQ, read December 1, 2026, names another coupon or cash back extension or an ad blocker left on, third-party cookies turned off, Safari on an iPhone handing the visit to the store's app, items in the cart before the click, and contacting the store to change the order. A missing-cash-back inquiry must be sent within 60 days of the purchase.
+
+## How it compares with Rakuten's bonus
+
+Rakuten's referral offer, read December 1, 2026, is $50 after qualifying purchases totaling $50 within 90 days. Rakuten counts spending; BeFrugal counts cash back earned. See [what counts as a qualifying purchase at Rakuten](/rakuten-bonus-qualifying-purchase-what-counts/).
+
+## Who should skip it
+
+- Anyone who already has a BeFrugal account. The terms say existing members are not eligible as new referrals.
+- Anyone whose planned shopping is mainly at the excluded services, such as grocery delivery or a phone plan.
+- Anyone who would spend $100 to $400 on things they do not need in order to collect $10.
+
+## Quick answers
+
+**How much is the BeFrugal sign-up bonus?**
+$10, as shown on BeFrugal's home page, store pages and refer-a-friend page on December 1, 2026.
+
+**Do you get the BeFrugal bonus just for joining?**
+No. The refer-a-friend page asks a referred member to earn $10 in cash back first, and the join form's bonus terms ask for $20 within one year.
+
+**Which stores do not count toward the BeFrugal bonus?**
+The 112 on its bonus exclusions list dated December 1, 2026, including Instacart, DoorDash and Uber Eats, plus its Gift Card Mall and BeFrugal Rewards.
+
+## Sources
+
+- [BeFrugal: Refer-a-Friend program and terms](https://www.befrugal.com/refer-a-friend/)
+- [BeFrugal: Sign-up bonus retailer exclusions](https://www.befrugal.com/bonus-exclusions/)
+- [BeFrugal: Terms and conditions (Bonuses, Payout Terms, Eligibility)](https://www.befrugal.com/help/termsandconditions/)
+- [BeFrugal: Cash Back FAQ](https://www.befrugal.com/help/cashback/)
+- [BeFrugal: Payouts FAQ](https://www.befrugal.com/help/payments/)
+- [BeFrugal: home page, with the $10 bonus terms on the join form](https://www.befrugal.com/)
+- [BeFrugal: Home Depot store page](https://www.befrugal.com/store/homedepot/)
+
+---
+
+# BeFrugal vs Rakuten: which pays more, and how do payouts differ?
+
+Source: https://itsworththefee.com/befrugal-vs-rakuten/
+Facts checked: 2026-12-01
+Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
+
+On December 1, 2026, across 11 well-known stores read on both sites while signed out, BeFrugal showed the higher headline cash back rate at 7, Rakuten at 3, and Nike was a tie at 10%. The steadier difference is the payout: BeFrugal pays on request from $0.01 by PayPal, direct deposit, Venmo or Zelle, while Rakuten pays on four fixed dates a year once about $5 is confirmed.
+
+This page is information, not financial advice. Rates on both sites change daily. The buttons on this page are this site's own refer-a-friend links; what each pays the person who runs this site is stated beside the button.
+
+## The rates read on December 1, 2026
+
+Each rate is the headline figure on the site's public store page, read between 10:40 and 10:43 AM Pacific. "Up to" means the top category; other categories earn less.
+
+| Store | Rakuten | BeFrugal | Higher that morning |
+|---|---|---|---|
+| Best Buy | Up to 6% | Up to 12% | BeFrugal |
+| Home Depot | No cash back | Up to 10.1% | BeFrugal |
+| Kohl's | 2% | 5% | BeFrugal |
+| Lowe's | Up to 6% | Up to 7% | BeFrugal |
+| Macy's | 10% | 7.5% | Rakuten |
+| Nike | 10% | 10% | Tie |
+| Old Navy | 2% | 9% | BeFrugal |
+| Sephora | 2% | 7.5% | BeFrugal |
+| Target | 1% | 0.1% | Rakuten |
+| Ulta | 10% | 7% | Rakuten |
+| Walmart | No cash back | Up to 18% | BeFrugal |
+
+The "up to" figures need reading before an order. BeFrugal's category lists that morning showed:
+
+| Store on BeFrugal | Top rate applies to | Lower rates |
+|---|---|---|
+| Walmart | 18% on Flash Deals and Extra Savings Deals | 4.5% on most listed categories, 1.5% on media, gaming and electronics, 0% on other |
+| Home Depot | 10.1% on home decor, bedding, furniture, rugs, housewares | 1.26% on appliances, power tools, building materials, paint, other |
+| Best Buy | 12% on a few named brand lines | 10% down to 1% on other lines |
+| Lowe's | 7% on decor, lawn and garden, tools and hardware | 3.5% on other |
+
+Rakuten's terms say rates are personalized, and BeFrugal's terms mention rates offered only to individual members, so a signed-in member may see something else. Rakuten's daily readings for 170 stores are on [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
+
+## How each one pays
+
+| | Rakuten | BeFrugal |
+|---|---|---|
+| Cost to join | Free | Free |
+| When you are paid | February 15, May 15, August 15, November 15 | On request; most payouts sent the next business day |
+| Minimum | $5 on the help page; $5.01 in the terms | $0.01 for PayPal, direct deposit, Venmo, Zelle; $25 for a check |
+| Cash methods | Check, PayPal | Check, PayPal, direct deposit, Venmo, Zelle |
+| Other methods | Amex Membership Rewards points, Bilt Points | eGift cards, with a bonus amount shown beside each card |
+| Wait before money is yours | Typically 3 to 14 weeks to confirm, then the next date | 30 to 90 days as "Verified" before it is "Payable" |
+| How often you can ask | Not applicable | Once every 15 days above $25, once every 30 days otherwise |
+| Idle account fee | $5.00 a month after more than 12 idle months | $2.00 a month after more than 365 idle days |
+
+BeFrugal's figures are from its payouts help page and terms, read December 1, 2026. Rakuten's are from this site's pages on [when Rakuten pays](/rakuten-when-do-you-get-paid/) and [whether Rakuten is free](/is-rakuten-free/). Neither idle fee can take a balance below zero, by each site's terms.
+
+## BeFrugal's 125% rate guarantee
+
+BeFrugal's terms carry a Highest Cash Back Guarantee: if you buy through BeFrugal and find a higher rate on another cash back site, it will match 125% of the higher rate. The conditions in the terms:
+
+- The purchase must have been made through BeFrugal and be eligible for cash back.
+- The claim must be sent within 24 hours of the purchase, with the receipt, the store name, the other site's rate and a link to it.
+- One claim per store per member, and at most $25 of credit per transaction.
+- Rates from paid-membership sites and card rewards programs are not matched.
+- Rates offered only to individual members, to a fixed number of members, or for one use are not matched.
+
+Whether a Rakuten rate shown as Amex points is matched is not confirmed; the terms do not mention points.
+
+## What a new member gets
+
+| | Rakuten, through a member's link | BeFrugal, through a member's link |
+|---|---|---|
+| Bonus | $50 | $10 |
+| What you must do | Qualifying purchases totaling $50 | Earn $10 in cash back |
+| Time limit | 90 days from joining | 365 days from joining |
+| Last day to join on this offer | December 31, 2026 | None stated |
+
+The two conditions are not alike. Rakuten counts what you spend; BeFrugal counts what you earn. At a 5% rate, $10 of cash back takes $200 of purchases. BeFrugal's refer-a-friend page states the $10 figure; the bonus terms on its general join form say $20 in cash back, and which one a referred member's account shows is not confirmed. Details: [how the Rakuten bonus works](/rakuten-50-bonus-how-it-works/) and [how the BeFrugal sign-up bonus works](/befrugal-sign-up-bonus-how-it-works/).
+
+## Can you use both?
+
+You can hold both accounts, but one order can be tracked by only one of them. BeFrugal's help page says other coupon or cash back add-ons "can redirect your Cash Back credit to another shopping portal" and asks members to disable them. Rakuten's help center says a click from another rewards site disables its cash back. Compare the two rates, then start the order from one site with an empty cart.
+
+## Who should skip it
+
+- Skip BeFrugal for an order if you collect Amex or Bilt points; its payout list has no points option.
+- Skip Rakuten for an order if the store shows no cash back there that day, as Walmart and Home Depot did on December 1.
+- Skip an "up to" rate as a reason to switch until you have read the category list for what you are buying.
+- Skip counting on BeFrugal's rate if you pay with a gift card; its help page says most stores pay nothing on orders paid that way.
+
+## Quick answers
+
+**Does BeFrugal pay more than Rakuten?**
+Not at every store. On December 1, 2026 BeFrugal's headline rate was higher at 7 of 11 stores read, Rakuten's at 3, and one was equal.
+
+**What is BeFrugal's minimum payout?**
+$0.01 by PayPal, direct deposit, Venmo or Zelle, and $25 by check, per its payouts help page read December 1, 2026.
+
+**Can one order earn cash back from both BeFrugal and Rakuten?**
+No. Only one site can track a purchase, and each tells members to switch off other cash back extensions.
+
+## Sources
+
+- [BeFrugal: Payouts FAQ](https://www.befrugal.com/help/payments/)
+- [BeFrugal: Cash Back FAQ](https://www.befrugal.com/help/cashback/)
+- [BeFrugal: Terms and conditions, including the Highest Cash Back Guarantee](https://www.befrugal.com/help/termsandconditions/)
+- [BeFrugal: Refer-a-Friend program terms](https://www.befrugal.com/refer-a-friend/)
+- [BeFrugal: Walmart store page](https://www.befrugal.com/store/walmart/)
+- [BeFrugal: Home Depot store page](https://www.befrugal.com/store/homedepot/)
+- [Rakuten: Best Buy store page](https://www.rakuten.com/bestbuy.com)
+- [Rakuten: When will I get paid?](https://www.rakuten.com/help/article/when-will-i-get-paid-360002117667)
+- [Rakuten: Terms and conditions](https://www.rakuten.com/help/article/terms-conditions)
+- [Rakuten: Using the extension with other similar browser extensions](https://rakuten.com/help/article/using-the-cash-back-button-with-other-similar-browser-extensions-360001446948)
+- [Rakuten: Refer-a-friend page and current offer terms](https://www.rakuten.com/referral)
+
+---
+
 # Can two people in the same household each have a Rakuten account, and can one refer the other?
 
 Source: https://itsworththefee.com/can-two-people-in-one-household-have-rakuten-accounts/
@@ -13191,6 +13415,17 @@ Publisher: Worth the Fee (independent; some pages end with a disclosed referral 
 
 A new Rakuten member gets one sign-up bonus, not two: the referral bonus for joining through a member's link, or the welcome bonus for joining from Rakuten's own pages. As read on December 1, 2026, the referral offer was $50 after purchases that earn cash back totaling at least $50 within 90 days of signing up, and the welcome bonus asks for $25. Neither is paid for joining alone, and offers change.
 
+| Counts | Does not count |
+|---|---|
+| Orders started at Rakuten.com, the Rakuten app or the extension that earn cash back | Amazon.com orders, except music.amazon.com |
+| Several orders that total at least $50 within 90 days of joining | Orders returned, canceled or exchanged |
+| Orders the new member pays for | Orders someone else pays for |
+| Tax and shipping toward the $50: not confirmed | Orders that earn no cash back, such as a store showing none that day |
+| | Most gift cards |
+| | Orders made after the 90 days |
+
+Each row is explained on [what counts as a qualifying purchase for the bonus](/rakuten-bonus-qualifying-purchase-what-counts/).
+
 This page is information, not financial advice. The referral offer shown runs from October 1 to December 31, 2026, and may be changed. See also [welcome bonus or referral bonus](/rakuten-welcome-bonus-vs-referral-bonus/), [how to sign up](/how-to-sign-up-for-rakuten/) and [is Rakuten free](/is-rakuten-free/).
 
 ## The two bonuses as read on December 1, 2026
@@ -13229,7 +13464,7 @@ See also [the sign-up bonus as Amex points](/rakuten-sign-up-bonus-as-amex-point
 
 ## When the money really arrives
 
-The bonus goes out on the next payment date after the store confirms your purchase. A purchase made in the first week of December and confirmed in three weeks is paid on February 15, 2027; one confirmed in 14 weeks misses that date and is paid on May 15, 2027. More in [when Rakuten pays](/rakuten-when-do-you-get-paid/).
+A purchase made in the first week of December and confirmed in three weeks is paid on February 15, 2027; one confirmed in 14 weeks misses that date and is paid on May 15, 2027. More in [when Rakuten pays](/rakuten-when-do-you-get-paid/).
 
 ## What a $50 purchase earns on December 1, 2026
 
@@ -13244,18 +13479,9 @@ The $50 of purchases has to earn cash back, so the store matters. This site read
 | Target, eBay | 1% | $0.50 | Yes, in the categories that earn |
 | Home Depot, Walmart, Wayfair, Nordstrom, Costco | No cash back | $0.00 | No |
 
-A headline rate is the store's highest rate; some categories earn less or nothing, and an item in an excluded category does not count. Rates fell at 84 of the 170 stores between Cyber Monday and December 1; see [which stores kept their Cyber Monday rate](/rakuten-rates-after-cyber-monday-2026/) and [the stores at their highest rate today](/rakuten-stores-at-highest-rate-today/).
+A headline rate is the store's highest; some categories earn less or nothing. Rates fell at 84 of the 170 stores between Cyber Monday and December 1; see [which stores kept their Cyber Monday rate](/rakuten-rates-after-cyber-monday-2026/) and [the stores at their highest rate today](/rakuten-stores-at-highest-rate-today/).
 
-Two dates follow from the terms. A member who joins on December 1, 2026 has until about March 1, 2027 to reach the $50. The offer's last day to join is December 31, 2026, which puts the end of the 90 days at about March 31, 2027.
-
-## What counts as a qualifying purchase
-
-A purchase qualifies only if it earns cash back through Rakuten.com, the app or the extension. These do not count:
-
-- Purchases on Amazon.com (music.amazon.com is the one exception in the terms).
-- Most gift-card purchases.
-- Tax and shipping.
-- Items or categories the store excludes.
+A member who joins on December 1, 2026 has until about March 1, 2027 to reach the $50; one who joins on the offer's last day, December 31, 2026, has until about March 31, 2027.
 
 ## What makes it fail
 
@@ -13267,21 +13493,16 @@ A purchase qualifies only if it earns cash back through Rakuten.com, the app or 
 
 **Problems with the purchase**
 
-- You returned, exchanged or canceled it, spent under the total, or bought after the 90 days.
+- You returned it, spent under the total, or bought after the 90 days.
 - You used a coupon code not listed on Rakuten.
 - An ad blocker, VPN, declined cookies or another coupon extension stopped the tracking, or you filled the cart before activating Rakuten.
-
-**Problems with payment**
-
-- No payment method chosen, or no mailing address on file for a check or PayPal.
 
 If a purchase does not show up, see [missing cash back](/rakuten-missing-cash-back-what-to-do/).
 
 ## Who should skip it
 
 - You would be buying $50 of something you do not need.
-- You plan to make the purchases at Amazon.com or on gift cards.
-- You already have a Rakuten account.
+- Your next $50 of shopping will be at Amazon.com or on gift cards.
 
 ## Quick answers
 
@@ -14736,6 +14957,8 @@ Publisher: Worth the Fee (independent; some pages end with a disclosed referral 
 
 Yes, and three days later Rakuten's raised rates were higher, not lower. On the morning of Monday, November 30, 2026 (Cyber Monday), Rakuten's Black Friday page carried the Cyber Monday offer: 15% cash back at 600+ stores, up from 12% at 200+ on November 29. Macy's was back at its Black Friday 15%, and of 75 stores this site read on both mornings, 27 paid more on Cyber Monday than on Black Friday, 43 the same and 5 less.
 
+These are the readings of November 30, 2026; today: [is Rakuten having a sale today](/is-rakuten-having-a-sale-today/).
+
 This page is information, not financial advice. The table lower on this page shows each tracked store's rate day by day, and [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/) has this morning's readings. Not a member yet? Read [is Rakuten free](/is-rakuten-free/), [how to sign up](/how-to-sign-up-for-rakuten/) and [what the sign-up bonus asks you to spend](/rakuten-50-bonus-how-it-works/) before a first order.
 
 ## The dates
@@ -14968,6 +15191,17 @@ Facts checked: 2026-12-01
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
 A qualifying purchase is a purchase that earns cash back through Rakuten.com, the Rakuten app or the Rakuten browser extension, as Rakuten's referral terms read on December 1, 2026. For the $50 referral bonus a new member needs qualifying purchases totaling at least $50 within 90 days of joining, and Amazon.com orders, returned orders and purchases that earn no cash back do not count.
+
+| Counts | Does not count |
+|---|---|
+| Orders started at Rakuten.com, the Rakuten app or the extension that earn cash back | Amazon.com orders, except music.amazon.com |
+| Several orders that total at least $50 within 90 days of joining | Orders returned, canceled or exchanged |
+| Orders the new member pays for | Orders someone else pays for |
+| Items in a category the store pays cash back on | Orders that earn no cash back, such as a store showing none that day |
+| Tax and shipping toward the $50: not confirmed | Most gift cards |
+| | Orders made after the 90 days |
+
+Rakuten's help page says taxes and shipping fees never earn cash back; whether they count toward the $50 total is not confirmed.
 
 This page is information, not financial advice. The button on this page is this site's own refer-a-friend link; if you join through it and qualify, the person who runs this site also gets a $50 bonus from Rakuten. The rules below apply to new members only, because the bonus is not open to anyone who already has an account.
 
@@ -16271,6 +16505,8 @@ Facts checked: 2026-11-30
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
 On the morning of Cyber Monday, November 30, 2026, Rakuten's Cyber Monday page showed 15% cash back at 600+ stores, up from 12% at 200+ the day before. Macy's, Old Navy, Gap, Levi's, Ulta and Walgreens showed 15%, and Dermstore, Bluemercury, Dyson, Petco and PetSmart 20%. Of the 170 stores this site reads each morning, 77 rose overnight, 2 fell and 91 held. How long the rates last is not stated on Rakuten's pages; that is not confirmed.
+
+These are the readings of November 30, 2026; today: [is Rakuten having a sale today](/is-rakuten-having-a-sale-today/).
 
 This page is information, not financial advice. Rates change daily, so the rate on the store's Rakuten page when you buy is the one that counts. The table lower on this page shows each tracked store's rate day by day, and [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/) has this morning's readings. New to Rakuten? See [is Rakuten free](/is-rakuten-free/), [how to sign up](/how-to-sign-up-for-rakuten/) and [what the sign-up bonus asks you to spend](/rakuten-50-bonus-how-it-works/).
 
@@ -18104,18 +18340,18 @@ Stores at their highest rate today: https://itsworththefee.com/rakuten-stores-at
 
 ---
 
-# Rakuten Home Depot cash back: is Home Depot on Rakuten, and what works instead?
+# Does Rakuten work at Home Depot? No cash back, and what pays instead
 
 Source: https://itsworththefee.com/rakuten-home-depot-cash-back-how-it-works/
 Rate read from Rakuten: 2026-12-01
-Facts checked: 2026-11-29
+Facts checked: 2026-12-01
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
 On December 1, 2026, Rakuten's page for Home Depot showed no cash back (the same on all 8 days we read it since Nov 24).
 
-No. The Home Depot has a page on Rakuten, but on November 29, 2026, the day before Cyber Monday, that page showed "No Cash Back" and listed coupons only. It showed the same on every day it was read since November 21, so an order started there earned nothing, in any category.
+No. The Home Depot has a page on Rakuten, but on December 1, 2026 that page showed "No Cash Back" and listed coupons only, as it did on all 9 days this site read it from November 21 to December 1, 2026, Black Friday and Cyber Monday included. An order started there earned nothing, in any category; on the same day BeFrugal's Home Depot page showed up to 10.1% and Capital One Shopping's showed 1%.
 
-This page is information, not financial advice. Rates change daily, so check the store page on Rakuten on the day you buy. For this morning's headline rate here and at other stores, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
+This page is information, not financial advice. Rates change daily, so check the store page on the day you buy. For this morning's headline rate here and at other stores, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
 ## What Rakuten's page shows, by date
 
@@ -18128,65 +18364,72 @@ This page is information, not financial advice. Rates change daily, so check the
 | November 27, 2026 (Black Friday) | No cash back |
 | November 28, 2026 | No cash back |
 | November 29, 2026 | No cash back |
+| November 30, 2026 (Cyber Monday) | No cash back |
+| December 1, 2026 | No cash back |
 
-The page's own title on November 29 described it as coupons, promo codes and no cash back for November 2026. Other points read that day:
+The readings from November 24 on are in this site's daily file of Rakuten store rates. The sale days did not change the answer: Rakuten's sitewide offers on Black Friday and Cyber Monday raised rates at many stores, and this store stayed at none.
 
-| Point | Seen on November 29, 2026 |
+On December 1, 2026 the page's own title described it as coupons, promo codes and no cash back for December 2026. Other points read that day:
+
+| Point | Seen on December 1, 2026 |
 |---|---|
+| Headline | No Cash Back |
 | "Was" rate (Rakuten's label for a usual rate) | None shown |
 | Category rates | None |
-| Terms and exclusions | None listed |
-| Page last edited | November 18, 2026 |
+| Page last edited, by its own note | November 18, 2026 |
 
-The page gives no reason. Rakuten's help pages say stores pay Rakuten a commission and Rakuten shares part of it as cash back. A store that shows no cash back is one where that arrangement is not in place on the day. Whether this store paid cash back through Rakuten in the past, and whether it will on Cyber Monday (November 30) or later, is not confirmed.
+The page gives no reason. Rakuten's help pages say stores pay Rakuten a commission and Rakuten shares part of it as cash back. A store that shows no cash back is one where that arrangement is not in place on the day. Whether this store paid cash back through Rakuten in the past, and whether it will later, is not confirmed.
 
-## Since nothing is paid, nothing is excluded
+## What other portals showed for Home Depot on December 1, 2026
 
-| Question | Answer on November 29, 2026 |
+Each row is what that portal's public Home Depot page showed, signed out, at about 10:40 AM Pacific on December 1, 2026.
+
+| Portal | Shown for Home Depot | Notes from the same page |
+|---|---|---|
+| Rakuten | No cash back | Coupons only |
+| BeFrugal | Up to 10.1% cash back | 10.1% on housewares, luggage, tabletop, bedding, wallpaper, interior furniture, mattresses, area rugs and home decor; 1.26% on appliances, power tools, hardware, building materials, flooring, paint, lighting, bath, kitchen, storage, patio and grills, lawn and garden, and other |
+| Capital One Shopping | 1% back in Shopping Rewards | Not eligible: installation services, custom products, delivery fees, protection plans, special orders requiring installation, gift cards |
+| TopCashback | Could not be read | Its page returned an access-denied response to this site's reader |
+
+Two cautions. BeFrugal's top rate covers decor and furnishings; a drill or a refrigerator was in the 1.26% group. Capital One Shopping's rewards are not cash; its help page says they have no cash value and are redeemed for e-gift cards. See [BeFrugal vs Rakuten](/befrugal-vs-rakuten/), [Rakuten vs Capital One Shopping](/rakuten-vs-capital-one-shopping/) and [Rakuten compared with TopCashback](/rakuten-vs-topcashback/).
+
+On a $1,000 appliance, 1.26% is $12.60 and 1% is $10. On $300 of rugs or bedding, 10.1% is $30.30.
+
+## Since Rakuten pays nothing, nothing is excluded
+
+| Question | Answer on December 1, 2026 |
 |---|---|
 | Appliances, tools, lumber | No cash back |
 | Gift cards | No cash back |
 | Pickup orders and orders in the store's app | No cash back |
 | Orders with coupon codes | No cash back |
-| In-store purchases with a linked card | The store was not in the part of Rakuten's in-store list that loaded; not confirmed |
+| In-store purchases with a linked card | Not confirmed |
 
 The Rakuten extension may still appear on the store's site to show coupons. That is not the same as activating cash back. How linked-card offers work at stores that have them is in [in-store cash back](/rakuten-in-store-cash-back-how-it-works/).
 
-## What is on the page instead
+## What is on Rakuten's page instead
 
-The page lists the store's own ways to save. It describes a 10% discount for active military, veterans and their spouses (up to $400 a year), a rebate center for manufacturer rebates, 5% off subscription deliveries, price matching, promo codes sent by text, and a $5 coupon on an in-store purchase of $50 or more for creating a store account. None of that is Rakuten cash back, and each has the store's own conditions.
+The page lists the store's own ways to save. On December 1, 2026 it described a 10% discount for active military, veterans and their spouses (up to $400 a year), a rebate center for manufacturer rebates, deliveries on a subscription basis, and price matching. None of that is Rakuten cash back, and each has the store's own conditions.
 
-## What works instead on a day like this
+## Home and hardware stores that did pay on Rakuten
 
-Rakuten's Home Depot page lists other home improvement and appliance stores with their rates. These were shown there on November 29, 2026, the same as the day before:
+These are this site's readings of Rakuten's own store pages on the morning of December 1, 2026, with the two sale days beside them.
 
-| Store | Rate shown | "Was" label |
-|---|---|---|
-| Lowe's | Up to 6% | 1% |
-| Ace Hardware | Up to 2% | None shown |
-| Tractor Supply | 1% | None shown |
-| Zoro | 4% | 2% |
-| GE Appliances | 4% | 3% |
-| Whirlpool | 12% | 3% |
-| Maytag | 12% | 3% |
-| KitchenAid countertop appliances | 12% | 3% |
-| SharkNinja | 12% | 2% |
-| Dyson | 12% | 1% |
-| IKEA | 12% | 2% |
+| Store | Nov 27 (Black Friday) | Nov 30 (Cyber Monday) | Dec 1 |
+|---|---|---|---|
+| Home Depot | None | None | None |
+| Lowe's | Up to 8% | Up to 8% | Up to 6% |
+| Ace Hardware | 12% | 15% | 10% |
+| Tractor Supply | 1% | 1% | 1% |
+| Dyson | 15% | 20% | 10% |
 
-An up-to rate means some categories earn less, and each store has its own exclusions. Only the Lowe's page was read for this article. On November 29 it showed 3% on appliances and 6% on all other items not excluded, and its terms excluded lumber, decking, installation purchases and gift cards; see [Rakuten at Lowe's](/rakuten-lowes-cash-back-how-it-works/). The other two hardware chains are covered in [Rakuten at Ace Hardware](/rakuten-ace-hardware-cash-back-how-it-works/) and [Rakuten at Tractor Supply](/rakuten-tractor-supply-cash-back-how-it-works/).
+An up-to rate means some categories earn less, and each store has its own exclusions; see [Rakuten at Lowe's](/rakuten-lowes-cash-back-how-it-works/), [Rakuten at Ace Hardware](/rakuten-ace-hardware-cash-back-how-it-works/) and [Rakuten at Tractor Supply](/rakuten-tractor-supply-cash-back-how-it-works/). A rate at another store is worth something only if that store's price is as low.
 
-A rate at another store is worth something only if that store's price is as low. On a $1,000 appliance at Lowe's, 3% is $30. On $1,000 of tools there, 6% is $60. A price gap larger than that wipes it out.
-
-Other ways to earn on a Home Depot order:
-
-- **Card rewards.** These are separate from Rakuten and apply wherever the card is used. See [stacking with card rewards](/rakuten-stack-with-credit-card-rewards/).
-- **Other shopping portals.** Another portal may list this store with a rate. None was checked for this store on November 29, 2026. See [Rakuten compared with TopCashback](/rakuten-vs-topcashback/).
-- **The store's own offers.** The discounts and rebates listed above.
+Card rewards are separate from any portal and apply wherever the card is used; see [stacking with card rewards](/rakuten-stack-with-credit-card-rewards/).
 
 ## How this could change
 
-Stores join and leave Rakuten, and rates move most during sale weeks; see [Cyber Monday on Rakuten](/rakuten-cyber-monday-cash-back-2026/). If the store page shows a percentage on the day you buy, the terms beside it will list what is excluded.
+Stores join and leave Rakuten. If the store page shows a percentage on the day you buy, the terms beside it will list what is excluded. This page's first line carries the date of the latest reading.
 
 ## Who should skip it
 
@@ -18197,14 +18440,14 @@ Skip the Rakuten step for this store while the page shows no cash back. It adds 
 
 ## Quick answers
 
-**Is Home Depot on Rakuten?**
-It has a page, but the page showed "No Cash Back" on November 29, 2026, and on every day read since November 21.
+**Does Rakuten work at Home Depot?**
+No. Its Home Depot page showed "No Cash Back" on December 1, 2026, and on every day read since November 21, including Black Friday and Cyber Monday.
 
-**Does any category earn, such as appliances?**
-No. No category rates and no terms were listed on November 29, 2026.
+**Did Home Depot pay Rakuten cash back on Cyber Monday 2026?**
+No. This site's reading on the morning of November 30, 2026 was no cash back, the same as Black Friday.
 
-**Does Lowe's earn Rakuten cash back?**
-Rakuten showed Lowe's at up to 6% (was 1%) on November 29, 2026, with appliances at 3%. Rates change daily; see [Rakuten at Lowe's](/rakuten-lowes-cash-back-how-it-works/).
+**Does any cash back site pay at Home Depot?**
+On December 1, 2026 BeFrugal's page showed up to 10.1% (1.26% on tools and appliances) and Capital One Shopping's showed 1% in rewards. Rates change daily.
 
 ## Not a Rakuten member yet
 
@@ -18214,9 +18457,12 @@ Joining costs nothing; the one fee in the terms is covered in [is Rakuten free](
 
 - [Rakuten: The Home Depot store page](https://www.rakuten.com/homedepot.com)
 - [Rakuten: The Home Depot store page, second address](https://www.rakuten.com/shop/homedepot)
+- [BeFrugal: Home Depot store page](https://www.befrugal.com/store/homedepot/)
+- [Capital One Shopping: Home Depot page](https://capitaloneshopping.com/s/homedepot.com/coupon)
+- [Capital One Shopping: Help center](https://capitaloneshopping.com/help)
+- [TopCashback: Home Depot page (could not be read)](https://www.topcashback.com/home-depot/)
 - [Rakuten: Lowe's store page](https://www.rakuten.com/lowes.com)
 - [Rakuten: How does Rakuten work?](https://www.rakuten.com/help/article/how-does-rakuten-work-360002117047)
-- [Rakuten: In-store offers](https://www.rakuten.com/in-store)
 
 Stores at their highest rate today: https://itsworththefee.com/rakuten-stores-at-highest-rate-today/
 
@@ -21659,6 +21905,8 @@ Publisher: Worth the Fee (independent; some pages end with a disclosed referral 
 
 Of the 170 stores this site read on Rakuten on both the morning of November 29 and the morning of November 30, 2026 (Cyber Monday), 77 showed a higher rate on Cyber Monday, 2 showed a lower one (Sonos, 12% to 2%, and CVS, 12% to 3%), and 91 were unchanged. By the morning of November 30, 81 of the 170 showed 15% or more.
 
+These are the readings of November 30, 2026. For today's rises and falls, see [Rakuten cash back rate changes today](/rakuten-cash-back-rate-changes-today/).
+
 This page is information, not financial advice. Rates change during the day and can differ by member; the rate on the store's Rakuten page when you start the trip is the one that counts. All 170 readings are on [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
 ## How the readings were taken
@@ -22588,6 +22836,8 @@ Facts checked: 2026-11-30
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
 On the morning of November 30, 2026 (Cyber Monday), Skechers paid the most of the 22 shoe stores this site tracks on Rakuten, at 20%. Fifteen more showed 15%, including Foot Locker, DSW, New Balance, HOKA, UGG and adidas. Nike showed 10%, Zappos 12%, and Vans and Famous Footwear 2%; Converse showed no cash back.
+
+These are the readings of November 30, 2026. For today's rates, see [Rakuten shoe store cash back today](/rakuten-shoes-cash-back-today/).
 
 This page is information, not financial advice. Rates change daily and the rate on the store's Rakuten page when you start the trip is the one that counts. Every tracked store, not only shoes, is on [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
@@ -24842,77 +25092,93 @@ Stores at their highest rate today: https://itsworththefee.com/rakuten-stores-at
 
 ---
 
-# Rakuten or Capital One Shopping: how do they differ, and can you use both?
+# Rakuten vs Capital One Shopping: what differs, and can you use both?
 
 Source: https://itsworththefee.com/rakuten-vs-capital-one-shopping/
-Facts checked: 2026-11-20
+Facts checked: 2026-12-01
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-Rakuten pays cash back by check or PayPal (or as points) four times a year, while Capital One Shopping pays Shopping Rewards that you redeem for e-gift cards. You can hold both accounts, but only one of them can track a given purchase, and both companies say to turn off other rewards extensions.
+As read on December 1, 2026, a new member referred to Rakuten gets $50 after $50 of qualifying purchases within 90 days, paid as cash or points, and a new user referred to Capital One Shopping gets $80 in Shopping Rewards after installing its browser extension within 7 days and spending at least $10 within 30 days. Rakuten pays by check or PayPal four times a year; Capital One Shopping's rewards have no cash value and are redeemed for e-gift cards from a $5.00 balance. Only one of the two can track a given order.
 
-This page is information, not financial advice.
+This page is information, not financial advice. The buttons on this page are this site's own referral links; what each pays the person who runs this site is stated beside the button.
+
+## What a new member gets through a referral
+
+| | Rakuten | Capital One Shopping |
+|---|---|---|
+| Bonus | $50 | $80 in Shopping Rewards |
+| Paid as | Cash (check or PayPal), or Amex or Bilt points | Rewards redeemed for e-gift cards |
+| What you must do | Qualifying purchases totaling at least $50 | Install the browser extension and spend at least $10 |
+| Time limit | 90 days from joining | Extension within 7 days of joining; $10 within 30 days |
+| Who qualifies | New members only | New users only |
+| Last day to join on this offer | December 31, 2026 | Not stated |
+| What does not count | Amazon.com orders; returns; orders that earn no cash back | Taxes, shipping and items the store excludes, per the help center's bonus rules |
+
+Rakuten's column is from its refer-a-friend page and Capital One Shopping's from its referral offer terms, both read by this site on December 1, 2026.
+
+Capital One Shopping's public help center, read the same day, describes the referral steps differently. It lists signing up for the first time through the link, installing the desktop extension or the Safari iOS extension with full permissions, verifying a unique email address, and regularly using the extension for 90 days, with bonuses applied within 30 days after that. Which wording governs a given referral is not confirmed; the offer page shown when you join is the one to read. The help center also says a unique phone number must be verified to receive a referral bonus, and that the program is for United States residents aged 18 or over.
 
 ## The main differences
 
 | | Rakuten | Capital One Shopping |
 |---|---|---|
 | Cost to join | Free | Free |
-| Card or bank account needed | No | No; a Capital One account may be asked for to verify a redemption |
+| Card or bank account needed | No | No; linking a card or bank account may be asked for as verification |
 | What you earn | Cash back, or Amex or Bilt points | Shopping Rewards, which have no cash value |
 | How you are paid | Check, PayPal or points on four set dates | E-gift cards from select stores, on request |
-| Minimum | About $5 confirmed | Not confirmed |
-| Typical wait | 3 to 14 weeks to confirm, then the next payment date | 30 to 90 days to post, by two travel sites' accounts |
-| Extra tools | Coupons, in-store offers | Coupon search, price comparison, price-drop alerts |
+| Minimum | $5 on the help page; $5.01 in the terms | $5.00 of rewards, per its terms of service |
+| Wait | Typically 3 to 14 weeks to confirm, then the next payment date | A few days to show as pending; 60 to 90 days after travel for travel sites; other waits not stated |
+| Idle balance | $5.00 a month fee after more than 12 idle months | Unused rewards on a valid account do not expire |
 
 Capital One Shopping's rewards are separate from any Capital One card rewards.
+
+## What each needs installed
+
+| | Rakuten | Capital One Shopping |
+|---|---|---|
+| To earn on an order | Start at its site, its app or its browser extension | Press Activate in its browser extension or buy in its mobile app |
+| For the referral bonus | No install is named in the offer; purchases through the site, app or extension count | The browser extension, within 7 days |
+| Browsers listed for the extension | See [app or extension](/rakuten-app-vs-browser-extension/) | Chrome, Firefox, Edge, Safari |
+
+Whether a Capital One Shopping order started from its website alone, with no extension or app, earns rewards is not confirmed; its help page describes activation through the extension and the app.
 
 ## How each one pays
 
 Rakuten sends confirmed cash back on February 15, May 15, August 15 and November 15. See [when Rakuten pays](/rakuten-when-do-you-get-paid/). Members with an eligible American Express card can take Membership Rewards points in place of cash; see [Amex points instead of cash](/rakuten-amex-points-instead-of-cash/).
 
-Capital One Shopping's help page describes its rewards this way: they are "not equivalent to money and do not have a cash value." You spend them on e-gift cards on its redemption page. The cards arrive by email within 24 to 72 business hours and cannot be refunded or exchanged. The help page lists no PayPal or bank payout. AwardWallet reports that the rewards do not expire while the account is open and in good standing.
+Capital One Shopping's help page says its rewards are "not equivalent to money and do not have a cash value." You spend them on e-gift cards on its redemption page. The cards arrive by email within 24 to 72 business hours and cannot be refunded or exchanged. No PayPal or bank payout is listed. Its terms require an account in good standing, a $5.00 balance and identity checks before a first redemption.
 
-So the question is partly what form of payment is useful to you. A gift card to a store you already use is close to cash. A gift card to a store you do not use is not.
+So $80 and $50 are not the same kind of money. A gift card to a store you already use is close to cash. A gift card to a store you do not use is not.
 
 ## Which pays more?
 
-Neither does at every store. Rates at both change often, and both personalize them. Rakuten's terms say the rate one member sees may differ from another's. AwardWallet's writer saw one store listed at up to 1% on Capital One Shopping when logged out and up to 8% in a logged-in promotion.
-
-The only reliable method is to compare the two on the day you buy, for the exact store.
+Neither does at every store, and rates at both change. One example read on December 1, 2026: Capital One Shopping's Home Depot page showed 1% back, with gift cards and installation services excluded, while Rakuten's Home Depot page showed no cash back. Rakuten's terms say the rate one member sees may differ from another's. Compare the two on the day you buy, for the exact store; Rakuten's daily readings are on [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
 ## Can you use both?
 
 You can have both accounts. You cannot be credited by both for one order.
 
-- Rakuten's help center says that clicking a link from another coupon or rewards site after you activate Rakuten will disable its cash back. It asks members to disable or uninstall competing extensions.
-- Capital One Shopping's help page says to disable other shopping extensions before activating. It adds that if another program interferes, it cannot confirm the purchase or adjust rewards afterward.
+- Rakuten's help center says that clicking a link from another coupon or rewards site after you activate Rakuten will disable its cash back.
+- Capital One Shopping's help page says to disable other rewards extensions before activating, and that if another program interferes, it cannot confirm the purchase or adjust rewards afterward. Its terms say using another cash back site or extension can also cost a new user a bonus.
 
-In affiliate tracking a store generally credits one referrer per order. Exactly which of these two extensions wins when both are active is not confirmed, so running both at checkout risks earning from neither.
-
-A practical way to hold both:
-
-1. Compare the two rates before you shop.
-2. Activate only the one you chose, before adding items to the cart.
-3. Leave the other switched off in your browser until the order is placed.
+Which of the two wins when both are active is not confirmed. Compare the two rates, activate only the one you chose before adding items to the cart, and leave the other switched off until the order is placed.
 
 ## Data
 
-Both extensions watch your shopping activity. Capital One Shopping says its extension monitors products you view and buy and promo codes that worked, and shares price updates and working codes with other users. For Rakuten, see [what its extension collects](/rakuten-browser-extension-safe-privacy/).
+Capital One Shopping says its extension monitors products you view and buy and promo codes that worked. For Rakuten, see [what its extension collects](/rakuten-browser-extension-safe-privacy/).
 
 ## Who should skip it
 
 - Skip Capital One Shopping if you want money in a bank account. Its rewards are redeemed as gift cards.
 - Skip Rakuten if you want to redeem a small balance right away. It pays on four fixed dates.
-- Skip running both extensions together. One order, one tracker.
-- Skip both if you do not want a browser extension recording which products you look at.
 
 ## Quick answers
 
 **Does Capital One Shopping pay cash?**
-No. Its help page says rewards have no cash value and are redeemed for e-gift cards.
+No. Its help page says rewards have no cash value and are redeemed for e-gift cards, and its terms set a $5.00 minimum.
 
 **Do you need a Capital One card to use Capital One Shopping?**
-No. Its help page says no Capital One bank account or card is needed.
+No. Its help page, read December 1, 2026, says no Capital One bank or card account is needed.
 
 **Can one purchase earn from both Rakuten and Capital One Shopping?**
 No. Both companies say another rewards extension can stop their tracking.
@@ -24920,11 +25186,13 @@ No. Both companies say another rewards extension can stop their tracking.
 ## Sources
 
 - [Capital One Shopping: Help center](https://capitaloneshopping.com/help)
+- [Capital One Shopping: Terms of service](https://capitaloneshopping.com/our-terms/terms-of-service)
+- [Capital One Shopping: Home Depot page](https://capitaloneshopping.com/s/homedepot.com/coupon)
+- [Rakuten: Refer-a-friend page and current offer terms](https://www.rakuten.com/referral)
+- [Rakuten: Home Depot store page](https://www.rakuten.com/homedepot.com)
 - [Rakuten: Using the extension with other similar browser extensions](https://rakuten.com/help/article/using-the-cash-back-button-with-other-similar-browser-extensions-360001446948)
 - [Rakuten: When will I get paid?](https://www.rakuten.com/help/article/when-will-i-get-paid-360002117667)
 - [Rakuten: Terms and conditions](https://www.rakuten.com/help/article/terms-conditions)
-- [The Points Guy: Capital One Shopping guide](https://thepointsguy.com/loyalty-programs/capital-one-shopping/)
-- [AwardWallet: Capital One Shopping](https://awardwallet.com/credit-cards/capital-one-rewards/capital-one-shopping/)
 
 ---
 

@@ -6,6 +6,17 @@ Publisher: Worth the Fee (independent; some pages end with a disclosed referral 
 
 A new Rakuten member gets one sign-up bonus, not two: the referral bonus for joining through a member's link, or the welcome bonus for joining from Rakuten's own pages. As read on December 1, 2026, the referral offer was $50 after purchases that earn cash back totaling at least $50 within 90 days of signing up, and the welcome bonus asks for $25. Neither is paid for joining alone, and offers change.
 
+| Counts | Does not count |
+|---|---|
+| Orders started at Rakuten.com, the Rakuten app or the extension that earn cash back | Amazon.com orders, except music.amazon.com |
+| Several orders that total at least $50 within 90 days of joining | Orders returned, canceled or exchanged |
+| Orders the new member pays for | Orders someone else pays for |
+| Tax and shipping toward the $50: not confirmed | Orders that earn no cash back, such as a store showing none that day |
+| | Most gift cards |
+| | Orders made after the 90 days |
+
+Each row is explained on [what counts as a qualifying purchase for the bonus](/rakuten-bonus-qualifying-purchase-what-counts/).
+
 This page is information, not financial advice. The referral offer shown runs from October 1 to December 31, 2026, and may be changed. See also [welcome bonus or referral bonus](/rakuten-welcome-bonus-vs-referral-bonus/), [how to sign up](/how-to-sign-up-for-rakuten/) and [is Rakuten free](/is-rakuten-free/).
 
 ## The two bonuses as read on December 1, 2026
@@ -44,7 +55,7 @@ See also [the sign-up bonus as Amex points](/rakuten-sign-up-bonus-as-amex-point
 
 ## When the money really arrives
 
-The bonus goes out on the next payment date after the store confirms your purchase. A purchase made in the first week of December and confirmed in three weeks is paid on February 15, 2027; one confirmed in 14 weeks misses that date and is paid on May 15, 2027. More in [when Rakuten pays](/rakuten-when-do-you-get-paid/).
+A purchase made in the first week of December and confirmed in three weeks is paid on February 15, 2027; one confirmed in 14 weeks misses that date and is paid on May 15, 2027. More in [when Rakuten pays](/rakuten-when-do-you-get-paid/).
 
 ## What a $50 purchase earns on December 1, 2026
 
@@ -59,18 +70,9 @@ The $50 of purchases has to earn cash back, so the store matters. This site read
 | Target, eBay | 1% | $0.50 | Yes, in the categories that earn |
 | Home Depot, Walmart, Wayfair, Nordstrom, Costco | No cash back | $0.00 | No |
 
-A headline rate is the store's highest rate; some categories earn less or nothing, and an item in an excluded category does not count. Rates fell at 84 of the 170 stores between Cyber Monday and December 1; see [which stores kept their Cyber Monday rate](/rakuten-rates-after-cyber-monday-2026/) and [the stores at their highest rate today](/rakuten-stores-at-highest-rate-today/).
+A headline rate is the store's highest; some categories earn less or nothing. Rates fell at 84 of the 170 stores between Cyber Monday and December 1; see [which stores kept their Cyber Monday rate](/rakuten-rates-after-cyber-monday-2026/) and [the stores at their highest rate today](/rakuten-stores-at-highest-rate-today/).
 
-Two dates follow from the terms. A member who joins on December 1, 2026 has until about March 1, 2027 to reach the $50. The offer's last day to join is December 31, 2026, which puts the end of the 90 days at about March 31, 2027.
-
-## What counts as a qualifying purchase
-
-A purchase qualifies only if it earns cash back through Rakuten.com, the app or the extension. These do not count:
-
-- Purchases on Amazon.com (music.amazon.com is the one exception in the terms).
-- Most gift-card purchases.
-- Tax and shipping.
-- Items or categories the store excludes.
+A member who joins on December 1, 2026 has until about March 1, 2027 to reach the $50; one who joins on the offer's last day, December 31, 2026, has until about March 31, 2027.
 
 ## What makes it fail
 
@@ -82,21 +84,16 @@ A purchase qualifies only if it earns cash back through Rakuten.com, the app or 
 
 **Problems with the purchase**
 
-- You returned, exchanged or canceled it, spent under the total, or bought after the 90 days.
+- You returned it, spent under the total, or bought after the 90 days.
 - You used a coupon code not listed on Rakuten.
 - An ad blocker, VPN, declined cookies or another coupon extension stopped the tracking, or you filled the cart before activating Rakuten.
-
-**Problems with payment**
-
-- No payment method chosen, or no mailing address on file for a check or PayPal.
 
 If a purchase does not show up, see [missing cash back](/rakuten-missing-cash-back-what-to-do/).
 
 ## Who should skip it
 
 - You would be buying $50 of something you do not need.
-- You plan to make the purchases at Amazon.com or on gift cards.
-- You already have a Rakuten account.
+- Your next $50 of shopping will be at Amazon.com or on gift cards.
 
 ## Quick answers
 

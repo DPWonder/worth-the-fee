@@ -6,6 +6,17 @@ Publisher: Worth the Fee (independent; some pages end with a disclosed referral 
 
 A qualifying purchase is a purchase that earns cash back through Rakuten.com, the Rakuten app or the Rakuten browser extension, as Rakuten's referral terms read on December 1, 2026. For the $50 referral bonus a new member needs qualifying purchases totaling at least $50 within 90 days of joining, and Amazon.com orders, returned orders and purchases that earn no cash back do not count.
 
+| Counts | Does not count |
+|---|---|
+| Orders started at Rakuten.com, the Rakuten app or the extension that earn cash back | Amazon.com orders, except music.amazon.com |
+| Several orders that total at least $50 within 90 days of joining | Orders returned, canceled or exchanged |
+| Orders the new member pays for | Orders someone else pays for |
+| Items in a category the store pays cash back on | Orders that earn no cash back, such as a store showing none that day |
+| Tax and shipping toward the $50: not confirmed | Most gift cards |
+| | Orders made after the 90 days |
+
+Rakuten's help page says taxes and shipping fees never earn cash back; whether they count toward the $50 total is not confirmed.
+
 This page is information, not financial advice. The button on this page is this site's own refer-a-friend link; if you join through it and qualify, the person who runs this site also gets a $50 bonus from Rakuten. The rules below apply to new members only, because the bonus is not open to anyone who already has an account.
 
 ## The test in one table
