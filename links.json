@@ -5,7 +5,8 @@
     "button": "See your Amex offer",
     "offer": "Amex shows you your own welcome offer before you apply. The referral page says \"as high as 175,000\" Membership Rewards points; yours may be lower. From the same page you can choose a different Amex card.",
     "we_get": "If you are approved, the person who runs this site earns Membership Rewards points from Amex.",
-    "top": "Amex shows you your own welcome offer before you apply. This referral page says \"as high as 175,000\" Membership Rewards points; yours may be lower."
+    "top": "Amex shows you your own welcome offer before you apply. This referral page says \"as high as 175,000\" Membership Rewards points; yours may be lower.",
+    "public_url": "https://www.americanexpress.com/us/credit-cards/card/platinum/"
   },
   "chase": {
     "name": "Chase Sapphire cards",
@@ -26,9 +27,9 @@
     "name": "TopCashback",
     "url": "https://www.topcashback.com/ref/member1146406689838",
     "button": "Join TopCashback",
-    "offer": "TopCashback is free to join. When checked on November 24, 2026, its refer-a-friend page stated no joining bonus for the new member through this link. Offers change, so read the page.",
+    "offer": "TopCashback is free to join and pays on request: once cash back is marked available, you can send it to a bank account, Venmo or PayPal, or take a gift card. This link adds no joining bonus for you: when checked on November 24, 2026, TopCashback's refer-a-friend page stated none for the new member. Offers change, so read the page.",
     "we_get": "This is our refer-a-friend link. If you join through it and earn $10 in cash back within 180 days, the person who runs this site gets a bonus from TopCashback.",
-    "top": "TopCashback is free to join. When checked on November 24, 2026, its refer-a-friend page stated no joining bonus for the new member through this link.",
+    "top": "TopCashback is free to join and pays on request: once cash back is marked available, you can send it to a bank account, Venmo or PayPal, or take a gift card. This link adds no joining bonus for you: when checked on November 24, 2026, TopCashback's refer-a-friend page stated none for the new member.",
     "top_link": {
       "href": "topcashback-highest-cash-back-guarantee/",
       "text": "How its Highest Cash Back Guarantee works, and what a claim takes"
