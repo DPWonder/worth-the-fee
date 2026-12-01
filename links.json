@@ -49,5 +49,13 @@
     "offer": "Capital One Shopping is free and does not need a Capital One card. When checked on December 1, 2026, its referral offer terms said $80 in rewards for a new user who joins through a link, installs the browser extension within 7 days and spends at least $10 within 30 days. Its help center also lists a verified email and regular use of the extension for 90 days. Read the terms on the page before you count on it.",
     "we_get": "This is our referral link. If you qualify, the person who runs this site also gets $80 in Capital One Shopping rewards.",
     "top": "Capital One Shopping is free and does not need a Capital One card. When checked on December 1, 2026, its referral terms said $80 in rewards for a new user who joins through a link, installs the browser extension within 7 days and spends at least $10 within 30 days; its help center also lists regular use of the extension for 90 days."
+  },
+  "fetch": {
+    "name": "Fetch",
+    "url": "https://referral.fetch.com/vvv3/referraltext?code=QMPXUT",
+    "button": "Get Fetch, then enter code QMPXUT",
+    "offer": "Fetch is a free phone app that gives points for photos of receipts. When checked on December 1, 2026, Fetch's own referral guide said a new user who enters a member's code and snaps a first receipt typically gets 2,000 points, sometimes more during promotions. The code must be entered before your first receipt: in the app, type QMPXUT when it asks for a referral code. The app shows the amount on the day you join.",
+    "we_get": "QMPXUT is this site's own referral code. If you enter it and snap your first receipt, the person who runs this site also gets points from Fetch (typically 2,000).",
+    "top": "Fetch is a free receipt app. When checked on December 1, 2026, its referral guide said a new user who enters a member's code (ours is QMPXUT) before a first receipt typically gets 2,000 points."
   }
 }
