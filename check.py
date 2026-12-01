@@ -56,7 +56,7 @@ for p in pages:
         bad("no advice disclaimer")
     for target in re.findall(r"\]\((/[^)#]*)\)", body):
         t = target.strip("/")
-        if t not in slugs and t not in {x["slug"] for x in TOPICS.values()} | {"about", "disclosure", "how-we-check-facts", "offers", "rakuten-stores-at-highest-rate-today", "rakuten-rate-history", "rakuten-rates-after-cyber-monday-2026", "chase-sapphire-bonus-today", "is-rakuten-having-a-sale-today", "rakuten-cash-back-rate-changes-today", "rakuten-vs-befrugal-rates-today"} | {x["path"].strip("/") for x in CATEGORIES} | set(GENERATED):
+        if t not in slugs and t not in {x["slug"] for x in TOPICS.values()} | {"about", "disclosure", "how-we-check-facts", "offers", "ai-facts", "data", "rakuten-stores-at-highest-rate-today", "rakuten-rate-history", "rakuten-rates-after-cyber-monday-2026", "chase-sapphire-bonus-today", "is-rakuten-having-a-sale-today", "rakuten-cash-back-rate-changes-today", "rakuten-vs-befrugal-rates-today"} | {x["path"].strip("/") for x in CATEGORIES} | set(GENERATED):
             bad(f"broken internal link {target}")
     first = body.split("\n\n", 1)[0]
     if first.startswith("#") or len(first.split()) < 12:
@@ -79,4 +79,12 @@ if long_titles:
     print(f"warning: {len(long_titles)} content titles are over 70 characters")
     for n, s in long_titles:
         print(f" ~ {n} chars: {s}")
+# a warning, not a failure: pages that carry a card or cash back offer and were last checked more than 14 days ago, oldest
+# first, so the daily job can refresh them
+from extras_data import STALE_DAYS, stale_offer_pages
+old = stale_offer_pages(pages)
+if old:
+    print(f"warning: {len(old)} offer pages were last checked more than {STALE_DAYS} days ago")
+    for age, checked, s, keys in old:
+        print(f" ~ {age} days (checked {checked}): {s} [{', '.join(keys)}]")
 sys.exit(1 if problems else 0)

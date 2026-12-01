@@ -9,6 +9,7 @@ from pathlib import Path
 
 import markdown
 
+import extras_data
 import og
 
 ROOT = Path(__file__).parent
@@ -157,6 +158,7 @@ def history_html(slug):
     first = date.fromisoformat(h[0][0]).strftime("%B %-d, %Y")
     return (f'<h2>Rate history</h2><p>We read the headline rate on this store\'s Rakuten page once a day. Since {first} it has been read '
             f'{len(h)} times and changed {changes} time{"" if changes == 1 else "s"}. The table shows the first reading, each day it changed, and the newest reading. <a href="{BASE}rakuten-rate-history/">History for every store</a>.</p>'
+            f'{extras_data.chart_html(h)}'
             f'<div class="tablewrap"><table><thead><tr><th>Day read</th><th>Headline rate</th><th>Change</th></tr></thead><tbody>{rows}</tbody></table></div>')
 
 def _pct(rate):
@@ -2563,6 +2565,9 @@ def write_open_data():
     if bfl:
         out["befrugal_store_rates"] = bfl
     write("data/latest.json", json.dumps(out, indent=1, ensure_ascii=False) + "\n")
+    # data/highs.json, data/movers.json and the page /data/ that lists every file (extras_data.py)
+    extras_data.write_feeds(write, NAME, SITE, CC_BY, CREDIT, lambda store: (SITE + page_slug(store) + "/") if page_slug(store) else None)
+    extras_data.write_data_index(write, layout, OUT, NAME, SITE, BASE, CC_BY, CREDIT)
 
 
 def _blob_id(data):
@@ -2993,6 +2998,7 @@ b.addEventListener('click',function(){{try{{localStorage.setItem('wtf_noga','1')
     changes_feed()
     stores = sorted((g["store"].lower(), sl, r) for sl, g in GENERATED.items() if (r := store_page(sl)))
     statics = ([SALE_PATH] if sale else []) + ([CHANGES_PATH] if changes else []) + ([BF_PATH] if bfpage else []) + [c[2] for c in cats] + (["rakuten-rate-history/"] if has_hist else []) + ([HILO_PATH] if hilo else []) + ([AFTER_PATH] if after else []) + ([CARD_PATH] if card else []) + ["", "offers/", "fee-calculator/", "about/", "how-we-check-facts/", "disclosure/", "privacy/", "cookies/", "contact/"] + [t["slug"] + "/" for k, t in TOPICS.items() if k in LIVE_TOPICS]
+    statics += extras_data.write_fact_sheet(write, layout, NAME, SITE, BASE, DOMAIN, EMAIL, CC_BY, CREDIT, LINKS)   # /ai-facts/, and /data/ for the sitemap
     write_open_data()
     moved = static_lastmod(statics, before, today)
     urls = [(u, moved.get(u, today)) for u in statics] + [(p["slug"] + "/", page_lastmod(p, today)) for p in pages]
@@ -3011,6 +3017,7 @@ b.addEventListener('click',function(){{try{{localStorage.setItem('wtf_noga','1')
     llms = (f"# {NAME}\n\n> {TAGLINE} Each page answers one question in its first two sentences, cites its sources and "
             f"gives the date it was checked. Some pages end with a disclosed referral link.\n\n"
             f"Every page has a Markdown copy at its URL plus index.md. Readings are free to quote (CC BY 4.0); credit as: Source: {CREDIT}\n\n"
+            + extras_data.llms_facts_line(SITE, NAME) +
             f"## Live daily data\n\nRead once a day at about 5 AM Pacific and rebuilt after every reading. Newest store reading: {newest_day}.\n\n")
     if card:
         llms += f"- [{card[0]}]({SITE}{CARD_PATH}): {card[1]} Readings as CSV: {SITE}data/card-offers.csv\n"
@@ -3035,6 +3042,7 @@ b.addEventListener('click',function(){{try{{localStorage.setItem('wtf_noga','1')
         llms += f"- [{c[0]}]({SITE}{c[2]}): {c[1]}\n"
     llms += (f"- [Today's readings in one file (JSON)]({SITE}data/latest.json): every store's rate today, the stores that rose and fell, "
              f"the promotions headline and the Chase Sapphire figures.\n"
+             + extras_data.llms_data_lines(OUT, SITE) +
              f"- [Every Rakuten store reading (CSV)]({SITE}data/rakuten-rates.csv): columns date, store, rate. Also on GitHub: https://github.com/DPWonder/rakuten-cash-back-rates\n"
              f"- [Daily rate changes (Atom feed)]({SITE}feed.xml): one entry per reading, with the counts of stores up and down.\n\n")
     core = [by_slug[s] for s in LLMS_CORE if s in by_slug]

@@ -213,3 +213,12 @@ nav[aria-label="Topics"] a { flex: none; white-space: nowrap; }
   nav[aria-label="Topics"] { flex: 0 0 auto; width: calc(100% + 40px); margin: 0 -20px; padding: 0 14px; gap: 0; }
   nav[aria-label="Topics"] a { padding: 4px 9px; font-size: 14px; line-height: 20px; }
 }
+
+/* rate history chart on store pages (extras_data.py chart_html): an inline SVG that takes its colors from the variables
+   above, so it follows dark mode; the line is the link color, the labels and rules are the muted and line colors */
+.ratechart { margin: 0 0 18px; color: var(--muted); }
+.ratechart svg { display: block; width: 100%; max-width: 560px; height: auto; }
+.ratechart .ln { stroke: var(--link); stroke-width: 2; stroke-linejoin: round; }
+.ratechart .ax { stroke: var(--line); stroke-width: 1; stroke-dasharray: 3 3; }
+.ratechart .lb { stroke: none; fill: currentColor; font-size: 11px; }
+.ratechart figcaption { font-size: 14px; margin-top: 6px; }
