@@ -1100,7 +1100,7 @@ def mini_cta(keys):
         member = (f'<p class="fine member">Already a Rakuten member? Its bonus is for new members only. TopCashback is a separate '
                   f'cash back site you can still join and compare before you buy: '
                   f'<a rel="sponsored nofollow" data-go="topcashback" data-pos="member" href="{BASE}go/topcashback/">'
-                  f'{esc(LINKS["topcashback"]["button"])}</a>. That is our referral link too; we earn if you join and earn cash back.</p>')
+                  f'{esc(LINKS["topcashback"]["button"])}</a>. That is our referral link too; we earn if you join and earn cash back. Have an American Express card that earns Membership Rewards? Rakuten can pay you in points in place of cash: <a href="{BASE}rakuten-amex-points-worth-more-than-cash/">are the points worth more than the cash</a>.</p>')
     return (f'<p class="minicta"><span>Referral link{"s" if len(keys) > 1 else ""}: we earn if you sign up. '
             f'{lead}</span> {links}</p>{member}')
 
