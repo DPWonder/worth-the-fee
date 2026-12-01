@@ -40,6 +40,7 @@ jobs:
           python rates.py || { echo "Rates could not be read from here."; exit 0; }
           grep -q "^$today," research/rakuten-rates.csv || { echo "No reading written."; exit 0; }
           python offers.py || echo "Card offers not read from here."
+          python events.py || echo "Rakuten promotions page not read from here."
           python check.py
           python build.py
           git config user.name "worth-the-fee-backup"

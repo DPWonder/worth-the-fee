@@ -1,0 +1,31 @@
+# Is Rakuten having a double cash back sale today? Read every morning
+
+Source: https://itsworththefee.com/is-rakuten-having-a-sale-today/
+Promotions page read: 2026-12-01
+Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
+
+On December 1, 2026, Rakuten's own promotions page is headed "10% Cash Back stores" and counts "600+ Stores", with no end date stated. The heading does not use the words double cash back. Of the 170 stores this site read that morning, 82 (48%) showed 10% cash back or more and 7 (4%) showed 15% or more, against an average of 37% and 13% of stores read over the previous 7 readings.
+
+The promotions page was first read on December 1, 2026, so there is no earlier headline to compare yet. In store readings going back to November 24, 2026, the day with the largest share of stores at 15% or more was November 30, 2026 (81 of 170 stores read), and at 10% or more it was November 27, 2026 (41 of 77 stores read).
+
+## Every day read
+
+- 2026-12-01: headline "10% Cash Back stores"; stores at 10% or more 82 of 170; at 15% or more 7 of 170.
+- 2026-11-30: headline not read; stores at 10% or more 84 of 170; at 15% or more 81 of 170.
+- 2026-11-29: headline not read; stores at 10% or more 67 of 170; at 15% or more 12 of 170.
+- 2026-11-28: headline not read; stores at 10% or more 32 of 81; at 15% or more 6 of 81.
+- 2026-11-27: headline not read; stores at 10% or more 41 of 77; at 15% or more 13 of 77.
+- 2026-11-26: headline not read; stores at 10% or more 38 of 77; at 15% or more 8 of 77.
+- 2026-11-25: headline not read; stores at 10% or more 10 of 76; at 15% or more 1 of 76.
+- 2026-11-24: headline not read; stores at 10% or more 9 of 70; at 15% or more 0 of 70.
+
+## Questions
+
+**Is Rakuten having a double cash back or 15% cash back sale today?**
+On December 1, 2026, Rakuten's own promotions page is headed "10% Cash Back stores" and counts "600+ Stores", with no end date stated. The heading does not use the words double cash back. 82 of 170 stores read showed 10% or more and 7 showed 15% or more.
+
+**How many stores are at 10% cash back or more on Rakuten today?**
+Of the 170 stores this site read that morning, 82 (48%) showed 10% cash back or more and 7 (4%) showed 15% or more, against an average of 37% and 13% of stores read over the previous 7 readings.
+
+**When is the next Rakuten Big Give Week or double cash back sale?**
+Rakuten's promotions page gave no date for a coming event on December 1, 2026, and this page does not forecast one. In store readings going back to November 24, 2026, the day with the largest share of stores at 15% or more was November 30, 2026 (81 of 170 stores read), and at 10% or more it was November 27, 2026 (41 of 77 stores read).
