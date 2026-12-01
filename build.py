@@ -1095,12 +1095,12 @@ def mini_cta(keys):
     tops = " ".join(esc(LINKS[k]["top"]) for k in keys if LINKS[k].get("top"))
     lead = tops or "Read the page first."
     member = ""
-    if list(keys) == ["rakuten"] and "topcashback" in LINKS and "befrugal" in LINKS:
+    if list(keys) == ["rakuten"] and "topcashback" in LINKS and "befrugal" in LINKS and "capitaloneshopping" in LINKS:
         # Most people who land on a rate page already have Rakuten, and its bonus is for new members only.
-        member = (f'<p class="fine member">Already a Rakuten member? Its bonus is for new members only. TopCashback and BeFrugal are separate '
+        member = (f'<p class="fine member">Already a Rakuten member? Its bonus is for new members only. TopCashback, BeFrugal and Capital One Shopping are separate '
                   f'cash back sites you can still join and compare before you buy: '
                   f'<a rel="sponsored nofollow" data-go="topcashback" data-pos="member" href="{BASE}go/topcashback/">'
-                  f'{esc(LINKS["topcashback"]["button"])}</a> or <a rel="sponsored nofollow" data-go="befrugal" data-pos="member" href="{BASE}go/befrugal/">{esc(LINKS["befrugal"]["button"])}</a>. Those are our referral links too; we earn if you join and earn cash back. Have an American Express card that earns Membership Rewards? Rakuten can pay you in points in place of cash: <a href="{BASE}rakuten-amex-points-worth-more-than-cash/">are the points worth more than the cash</a>.</p>')
+                  f'{esc(LINKS["topcashback"]["button"])}</a> or <a rel="sponsored nofollow" data-go="befrugal" data-pos="member" href="{BASE}go/befrugal/">{esc(LINKS["befrugal"]["button"])}</a> or <a rel="sponsored nofollow" data-go="capitaloneshopping" data-pos="member" href="{BASE}go/capitaloneshopping/">{esc(LINKS["capitaloneshopping"]["button"])}</a>. Those are our referral links too; we earn if you join and earn cash back. Have an American Express card that earns Membership Rewards? Rakuten can pay you in points in place of cash: <a href="{BASE}rakuten-amex-points-worth-more-than-cash/">are the points worth more than the cash</a>.</p>')
     return (f'<p class="minicta"><span>Referral link{"s" if len(keys) > 1 else ""}: we earn if you sign up. '
             f'{lead}</span> {links}</p>{member}')
 

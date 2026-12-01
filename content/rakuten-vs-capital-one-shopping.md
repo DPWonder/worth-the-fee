@@ -3,7 +3,7 @@ title: Rakuten or Capital One Shopping: how do they differ, and can you use both
 slug: rakuten-vs-capital-one-shopping
 description: Rakuten pays cash or points four times a year; Capital One Shopping pays rewards you redeem for gift cards. Only one can track a given order.
 topic: rakuten
-cta: rakuten
+cta: rakuten, capitaloneshopping
 checked: 2026-11-20
 ---
 

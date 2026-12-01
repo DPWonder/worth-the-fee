@@ -34,5 +34,12 @@
     "button": "Join BeFrugal",
     "offer": "BeFrugal is free to join. When checked on December 1, 2026, its refer-a-friend page said a new member referred through a link gets a $10 sign-up bonus once they earn $10 in cash back. Offers change, so read the page.",
     "we_get": "This is our refer-a-friend link. If you join through it and earn $10 in cash back within 365 days, the person who runs this site gets a $45 bonus from BeFrugal."
+  },
+  "capitaloneshopping": {
+    "name": "Capital One Shopping",
+    "url": "https://capitaloneshopping.com/r/ec36eae0-0dac-4791-9d30-7c97c92e6d44",
+    "button": "Join Capital One Shopping",
+    "offer": "Capital One Shopping is free and does not need a Capital One card. When checked on December 1, 2026, its referral offer was $80 in rewards for a new user who joins through a link, installs the browser extension within 7 days and spends at least $10 within 30 days. Offers change, so read the page.",
+    "we_get": "This is our referral link. If you qualify, the person who runs this site also gets $80 in Capital One Shopping rewards."
   }
 }
