@@ -209,6 +209,7 @@ def home_rates_html():
             f'<div class="tablewrap"><table><thead><tr><th>Store</th><th>Rate on {d.strftime("%b %-d")}</th><th>Against our daily readings</th></tr></thead><tbody>{trs}</tbody></table></div>'
             f'<p><a href="{BASE}rakuten-cash-back-rates-today-by-store/">Today\'s rate at every store</a> &middot; '
             f'<a href="{BASE}{HILO_PATH}">Stores at their highest rate today</a> &middot; '
+            f'<a href="{BASE}{CHANGES_PATH}">Which rates went up and down today</a> &middot; '
             f'<a href="{BASE}{AFTER_PATH}">Rates after Cyber Monday</a> &middot; '
             f'<a href="{BASE}rakuten-rate-history/">Every reading since November 24</a> &middot; '
             f'<a href="{BASE}how-does-rakuten-work-step-by-step/">How Rakuten works, before you join</a></p>'
@@ -322,6 +323,187 @@ def hilo_page():
                + plain_rows(groups["flat"], lambda x: f"| {strip(x[2])} | {x[3]} |") + "\n")
     write(HILO_PATH + "index.md", md_text)
     return title, desc
+
+
+CHANGES_PATH = "rakuten-cash-back-rate-changes-today/"
+CHANGES_TITLE = "Rakuten cash back rate changes today: which stores went up and down, read every morning"
+
+
+def _rate_changes():
+    """One dict per reading that has an earlier reading to compare with, oldest first, from research/rakuten-rates.csv:
+    day, prev (the reading before it), rose / fell (lists of (points moved, store, rate before, rate now), biggest first),
+    held (a count) and left_out (stores not compared: read on one of the two days only, or showing a dollar amount)."""
+    import csv
+    f = ROOT / "research" / "rakuten-rates.csv"
+    if not f.exists():
+        return []
+    by = {}
+    for r in csv.DictReader(f.open()):
+        by.setdefault(r["date"], {})[r["store"]] = r["rate"]
+    days = sorted(by)
+    out = []
+    for prev, day in zip(days, days[1:]):
+        rose, fell, held, left_out = [], [], 0, 0
+        for store, now in by[day].items():
+            a, b = _pct(by[prev].get(store, "")), _pct(now)
+            if a is None or b is None:
+                left_out += 1
+            elif b > a:
+                rose.append((b - a, store, by[prev][store], now))
+            elif b < a:
+                fell.append((a - b, store, by[prev][store], now))
+            else:
+                held += 1
+        key = lambda x: (-x[0], x[1].lower())
+        out.append({"day": day, "prev": prev, "rose": sorted(rose, key=key), "fell": sorted(fell, key=key),
+                    "held": held, "left_out": left_out})
+    return out
+
+
+def _stores(n):
+    return f"{n} store{'' if n == 1 else 's'}"
+
+
+def changes_page():
+    """Which stores' Rakuten rate went up or down between the two newest readings, and the count for each of the last
+    seven. Built from research/rakuten-rates.csv on every build, so it is new each morning without anyone writing it."""
+    ch = _rate_changes()
+    if not ch:
+        return False
+    try:
+        import rates as _rates
+        slug = {s[0]: s[2] for s in _rates.STORES}
+    except Exception:
+        slug = {}
+    nice = lambda d: date.fromisoformat(d).strftime("%b %-d")
+    long = lambda d: date.fromisoformat(d).strftime("%B %-d, %Y")
+    t = ch[-1]
+    last, prev, rose, fell, held = t["day"], t["prev"], t["rose"], t["fell"], t["held"]
+    total = len(rose) + len(fell) + held
+    move = lambda x: f"{x[1]}, from {_say(x[2])} to {_say(x[3])}"
+    def link(store):
+        s = slug.get(store)
+        return f'<a href="{BASE}{s}/">{esc(store)}</a>' if s and (ROOT / "content" / (s + ".md")).exists() else esc(store)
+    title = CHANGES_TITLE
+    if rose or fell:
+        counts = (f"On {long(last)}, {_stores(len(rose))} showed a higher Rakuten cash back rate than on {long(prev)}, "
+                  f"{len(fell)} showed a lower one and {held} showed the same, of {total} read on both days.")
+        big = (f"The biggest rise was {move(rose[0])}." if rose else f"No store rose; the biggest fall was {move(fell[0])}.")
+        desc = (f"Read {long(last)}: {len(rose)} Rakuten rates up, {len(fell)} down, {held} unchanged since {nice(prev)}. "
+                + (f"Biggest rise: {move(rose[0])}." if rose else f"Biggest fall: {move(fell[0])}."))
+    else:
+        counts = (f"On {long(last)}, no Rakuten cash back rate changed: all {_stores(total)} read on both days showed the same "
+                  f"headline rate as on {long(prev)}.")
+        big = "Nothing rose and nothing fell."
+        desc = f"Read {long(last)}: no Rakuten cash back rate changed since {nice(prev)}. All {_stores(total)} read on both days showed the same rate."
+    def table(g):
+        trs = "".join(f"<tr><td>{link(x[1])}</td><td>{esc(x[2])}</td><td>{esc(x[3])}</td></tr>" for x in g)
+        return (f'<div class="tablewrap"><table><thead><tr><th>Store</th><th>Rate on {nice(prev)}</th><th>Rate on {nice(last)}</th></tr></thead>'
+                f'<tbody>{trs}</tbody></table></div>')
+    week = ch[-7:][::-1]
+    def biggest(c):
+        both = [(x[0], "up", x) for x in c["rose"][:1]] + [(x[0], "down", x) for x in c["fell"][:1]]
+        if not both:
+            return "No change"
+        _, way, x = max(both, key=lambda b: b[0])
+        return f"{x[1]} {way}, from {_say(x[2])} to {_say(x[3])}"
+    wk = "".join(f"<tr><td>{nice(c['day'])}</td><td>{len(c['rose'])}</td><td>{len(c['fell'])}</td><td>{c['held']}</td><td>{esc(biggest(c))}</td></tr>" for c in week)
+    w_up, w_down = sum(len(c["rose"]) for c in week), sum(len(c["fell"]) for c in week)
+    span = f"the {len(week)} readings from {long(week[-1]['day'])} to {long(last)}" if len(week) > 1 else f"the reading on {long(last)}"
+    busiest = max(week, key=lambda c: (len(c["rose"]), c["day"]))
+    names = lambda g: ", ".join(f"{x[1]} ({_say(x[2])} to {_say(x[3])})" for x in g[:8]) + (f" and {len(g) - 8} more" if len(g) > 8 else "")
+    faq = [("Did Rakuten cash back rates change today?",
+            (f"Yes. On {long(last)}, {len(rose)} of {total} stores showed a higher headline rate than on {long(prev)}, {len(fell)} showed a lower one and {held} did not move."
+             if rose or fell else
+             f"No. On {long(last)}, all {_stores(total)} read on both days showed the same headline rate as on {long(prev)}.")),
+           ("Which Rakuten stores went up today?",
+            (f"{_stores(len(rose)).capitalize()} rose between {long(prev)} and {long(last)}: {names(rose)}." if rose else
+             f"None. No store showed a higher headline rate on {long(last)} than on {long(prev)}.")),
+           ("How many Rakuten rates went up this week?",
+            f"Across {span}, we counted {w_up} rise{'' if w_up == 1 else 's'} and {w_down} fall{'' if w_down == 1 else 's'} against the reading before each. "
+            + (f"The day with the most rises was {long(busiest['day'])}, with {len(busiest['rose'])}." if w_up else "No day had a rise."))]
+    one = t["left_out"] == 1
+    left = (f" {_stores(t['left_out']).capitalize()} {'was' if one else 'were'} left out because {'it was' if one else 'they were'} "
+            f"read on only one of the two days or showed a dollar amount in place of a percentage." if t["left_out"] else "")
+    rose_html = (f"<p>These stores showed a higher headline rate on {long(last)} than on {long(prev)}, biggest rise first.</p>{table(rose)}"
+                 if rose else f"<p>No store showed a higher headline rate on {long(last)} than on {long(prev)}.</p>")
+    fell_html = (f"<p>These stores showed a lower headline rate on {long(last)} than on {long(prev)}, biggest fall first.</p>{table(fell)}"
+                 if fell else f"<p>No store showed a lower headline rate on {long(last)} than on {long(prev)}.</p>")
+    body = f"""
+<div class="answer"><p class="eyebrow">The short answer</p><p>{esc(counts)} {esc(big)}</p></div>
+{mini_cta(["rakuten"])}
+<p>This page is information, not financial advice. It compares the headline rate in our reading on {long(last)} with the reading before it.{esc(left)} A rate can change within a day, "up to" rates apply to some categories only, and the rate shown when you activate is the one that counts.</p>
+<h2>Stores that went up</h2>
+{rose_html}
+<h2>Stores that went down</h2>
+{fell_html}
+<h2>The last {len(week)} reading{'' if len(week) == 1 else 's'}, day by day</h2>
+<p>Each row compares that morning's reading with the one before it. Only stores read on both days are counted, so the totals grow when stores are added to the list.</p>
+<div class="tablewrap"><table><thead><tr><th>Read on</th><th>Went up</th><th>Went down</th><th>Same</th><th>Biggest move</th></tr></thead><tbody>{wk}</tbody></table></div>
+<h2>How the readings are taken</h2>
+<p>Once a day, at about 5 AM Pacific, a script opens each store's public page on rakuten.com and records the headline rate in the page title. This page is rebuilt after every reading. Today's rate at every store is on <a href="{BASE}rakuten-cash-back-rates-today-by-store/">Rakuten rates today, by store</a>, where each store stands against all of our readings is on <a href="{BASE}{HILO_PATH}">stores at their highest rate today</a>, and the full file is on <a href="{BASE}rakuten-rate-history/">the rate history page</a>. The same daily counts are in <a href="{BASE}feed.xml">a feed</a>.</p>
+<h2>Quick answers</h2>
+{"".join(f"<p><strong>{esc(q)}</strong><br>{esc(a)}</p>" for q, a in faq)}
+<h2>Sources</h2>
+<ul><li><a rel="noopener" target="_blank" href="https://www.rakuten.com/stores">Rakuten: store pages (read daily)</a></li><li><a href="{BASE}data/rakuten-rates.csv">Our readings: rakuten-rates.csv</a></li></ul>
+{cta_html(["rakuten"])}"""
+    ld = [{"@context": "https://schema.org", "@type": "Article", "headline": title, "description": desc,
+           "dateModified": last, "datePublished": "2026-12-01", "mainEntityOfPage": SITE + CHANGES_PATH,
+           "author": {"@type": "Organization", "name": NAME, "url": SITE + "about/"},
+           "publisher": {"@type": "Organization", "name": NAME, "url": SITE}},
+          {"@context": "https://schema.org", "@type": "FAQPage",
+           "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faq]}]
+    content = (f'<div class="wrap narrow"><nav class="crumbs" aria-label="Breadcrumb"><a href="{BASE}">Home</a> <span>/</span> '
+               f'<a href="{BASE}rakuten/">Rakuten</a></nav><article class="prose"><h1>{esc(title)}</h1>'
+               f'<p class="meta"><span>Rates read {long(last)}</span><span><a href="{BASE}how-we-check-facts/">How we check facts</a></span></p>'
+               f'{body}</article></div>')
+    write(CHANGES_PATH + "index.html", layout(f"{title} | {NAME}", desc, content, CHANGES_PATH,
+                                              "".join(f'<script type="application/ld+json">{json.dumps(x)}</script>' for x in ld)
+                                              + f'<link rel="alternate" type="text/markdown" href="{BASE}{CHANGES_PATH}index.md">', og_type="article"))
+    md_rows = lambda g: "\n".join(f"| {x[1]} | {x[2]} | {x[3]} |" for x in g)
+    md_head = f"| Store | Rate on {nice(prev)} | Rate on {nice(last)} |\n|---|---|---|\n"
+    write(CHANGES_PATH + "index.md",
+          f"# {title}\n\nSource: {SITE}{CHANGES_PATH}\nRates read: {last}\nPublisher: {NAME} (independent; this page carries a disclosed referral link)\n\n"
+          f"{counts} {big}\n\n## Stores that went up\n\n" + (md_head + md_rows(rose) if rose else "None.")
+          + "\n\n## Stores that went down\n\n" + (md_head + md_rows(fell) if fell else "None.")
+          + "\n\n## Day by day\n\n| Read on | Went up | Went down | Same | Biggest move |\n|---|---|---|---|---|\n"
+          + "\n".join(f"| {c['day']} | {len(c['rose'])} | {len(c['fell'])} | {c['held']} | {biggest(c)} |" for c in week)
+          + "\n\n## Quick answers\n\n" + "\n\n".join(f"**{q}**\n{a}" for q, a in faq) + "\n")
+    return title, desc
+
+
+def changes_feed():
+    """feed.xml: an Atom feed with one entry per reading for the last 14, each linking to the changes page. No referral link."""
+    ch = _rate_changes()[-14:][::-1]
+    if not ch:
+        return False
+    # the reading is taken at about 5 AM Pacific, which is 13:00 UTC
+    stamp = lambda d: f"{d}T13:00:00Z"
+    long = lambda d: date.fromisoformat(d).strftime("%B %-d, %Y")
+    pairs = lambda g: ", ".join(f"{x[1]} ({_say(x[2])} to {_say(x[3])})" for x in g[:10])
+    entries = ""
+    for c in ch:
+        up, down = c["rose"], c["fell"]
+        head = f"Rakuten rate changes, {long(c['day'])}: {len(up)} up, {len(down)} down"
+        if up:
+            head += f"; biggest rise {up[0][1]}, from {_say(up[0][2])} to {_say(up[0][3])}"
+        elif down:
+            head += f"; biggest fall {down[0][1]}, from {_say(down[0][2])} to {_say(down[0][3])}"
+        else:
+            head += "; no change"
+        summary = (f"Against the reading on {long(c['prev'])}: {len(up)} stores showed a higher headline rate, {len(down)} a lower one and {c['held']} the same."
+                   + (f" Up: {pairs(up)}." if up else "") + (f" Down: {pairs(down)}." if down else ""))
+        entries += (f'<entry><title>{esc(head)}</title><link rel="alternate" type="text/html" href="{SITE}{CHANGES_PATH}"/>'
+                    f"<id>tag:{DOMAIN},2026:rakuten-rate-changes/{c['day']}</id><published>{stamp(c['day'])}</published>"
+                    f"<updated>{stamp(c['day'])}</updated><summary>{esc(summary)}</summary></entry>\n")
+    write("feed.xml", f'<?xml version="1.0" encoding="UTF-8"?>\n<feed xmlns="http://www.w3.org/2005/Atom">'
+                      f"<title>{NAME}: Rakuten cash back rate changes</title>"
+                      f"<subtitle>Which stores went up and down on Rakuten, read every morning.</subtitle>"
+                      f'<link rel="self" type="application/atom+xml" href="{SITE}feed.xml"/>'
+                      f'<link rel="alternate" type="text/html" href="{SITE}{CHANGES_PATH}"/>'
+                      f"<id>{SITE}feed.xml</id><updated>{stamp(ch[0]['day'])}</updated>"
+                      f"<author><name>{NAME}</name><uri>{SITE}</uri></author>\n{entries}</feed>\n")
+    return True
 
 
 AFTER_PATH = "rakuten-rates-after-cyber-monday-2026/"
@@ -697,7 +879,8 @@ def layout(title, description, content, path, extra_head="", noindex=False, og_t
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="{SITE}{image}">
 <link rel="icon" href="{BASE}favicon.svg" type="image/svg+xml">
-<link rel="alternate" type="application/rss+xml" title="{NAME}" href="{BASE}feed.xml">
+<link rel="alternate" type="application/atom+xml" title="{NAME}: Rakuten cash back rate changes" href="{BASE}feed.xml">
+<link rel="alternate" type="application/rss+xml" title="{NAME}: newest pages" href="{BASE}rss.xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -1102,7 +1285,8 @@ def build():
         f"<description>{esc(p['description'])}</description>"
         f"<pubDate>{date.fromisoformat(p.get('checked', today)).strftime('%a, %d %b %Y')} 00:00:00 GMT</pubDate></item>\n"
         for p in newest[:30])
-    write("feed.xml", f'<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0"><channel><title>{NAME}</title>'
+    # the newest-pages RSS feed lives at rss.xml; feed.xml is the Atom feed of daily rate changes (changes_feed)
+    write("rss.xml", f'<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0"><channel><title>{NAME}</title>'
                       f"<link>{SITE}</link><description>{esc(TAGLINE)}</description>\n{items}</channel></rss>\n")
     tcards = "".join(
         f'<a class="tcard" href="{BASE}{t["slug"]}/"><strong>{esc(t["label"])}</strong><span>{esc(t["blurb"])}</span>'
@@ -1300,7 +1484,9 @@ b.addEventListener('click',function(){{try{{localStorage.setItem('wtf_noga','1')
     hilo = hilo_page()
     after = after_page()
     card = card_offer_page()
-    statics = (["rakuten-rate-history/"] if has_hist else []) + ([HILO_PATH] if hilo else []) + ([AFTER_PATH] if after else []) + ([CARD_PATH] if card else []) + ["", "offers/", "fee-calculator/", "about/", "how-we-check-facts/", "disclosure/", "privacy/", "cookies/", "contact/"] + [t["slug"] + "/" for k, t in TOPICS.items() if k in LIVE_TOPICS]
+    changes = changes_page()
+    changes_feed()
+    statics = (["rakuten-rate-history/"] if has_hist else []) + ([HILO_PATH] if hilo else []) + ([CHANGES_PATH] if changes else []) + ([AFTER_PATH] if after else []) + ([CARD_PATH] if card else []) + ["", "offers/", "fee-calculator/", "about/", "how-we-check-facts/", "disclosure/", "privacy/", "cookies/", "contact/"] + [t["slug"] + "/" for k, t in TOPICS.items() if k in LIVE_TOPICS]
     urls = [(u, today) for u in statics] + [(p["slug"] + "/", p.get("checked", today)) for p in pages]
     sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(
         f"<url><loc>{SITE}{u}</loc><lastmod>{d}</lastmod></url>\n" for u, d in urls) + "</urlset>\n"
@@ -1319,6 +1505,8 @@ b.addEventListener('click',function(){{try{{localStorage.setItem('wtf_noga','1')
     llms += f"## Data\n\n- [Rakuten cash back rate history by store, read daily]({SITE}rakuten-rate-history/) (CSV: {SITE}data/rakuten-rates.csv; GitHub: https://github.com/DPWonder/rakuten-cash-back-rates)\n\n"
     if hilo:
         llms += f"- [{hilo[0]}]({SITE}{HILO_PATH}): {hilo[1]} Rebuilt every day from the same readings.\n\n"
+    if changes:
+        llms += f"- [{changes[0]}]({SITE}{CHANGES_PATH}): {changes[1]} Rebuilt every day from the same readings. Atom feed of the daily counts: {SITE}feed.xml\n\n"
     if after:
         llms += f"- [{after[0]}]({SITE}{AFTER_PATH}): {after[1]} Rebuilt every day from the same readings.\n\n"
     if card:
