@@ -1,12 +1,20 @@
-# Rakuten missing cash back or cash back not showing up: causes and how to submit a claim
+# Rakuten missing cash back: why it happens and how to claim it
 
 Source: https://itsworththefee.com/rakuten-missing-cash-back-what-to-do/
-Facts checked: 2026-11-25
+Facts checked: 2026-12-01
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-Rakuten cash back usually goes missing because the click from Rakuten to the store was lost, or because the item or order was excluded. If it is still not showing up after 48 hours and the store's terms say you should have earned it, submit Rakuten's Missing Cash Back form; Rakuten's terms say to report it within 90 days of the purchase.
+If your Rakuten cash back is missing, wait 48 hours, check the store's exclusions, then file Rakuten's Missing Cash Back form: Rakuten's terms give you 90 days from the purchase, and Best Buy's listing gives only 30. It usually goes missing for one of two reasons: the click from Rakuten to the store was lost, or the item or order was excluded.
 
-This page is information, not financial advice. Every figure here was re-read on Rakuten's pages on November 25, 2026.
+| Question | Answer, as read on Rakuten's pages on December 1, 2026 |
+|---|---|
+| How long before it should show? | 24 to 48 hours as "processing"; travel can wait until the trip is over |
+| How long do you have to report it? | 90 days from the purchase (terms, section 10.4); 30 days from the order at Best Buy |
+| Where do you report it? | The Missing Cash Back form at rakuten.com/help/missing-cash-back, signed in |
+| Most common causes Rakuten lists | An excluded item, a coupon code not listed on Rakuten, an ad blocker or VPN, checkout in a different tab |
+| Is a claim guaranteed? | No. Rakuten checks the order with the store and decides |
+
+This page is information, not financial advice. The wait, the 90-day and 30-day windows and the list of causes were re-read on Rakuten's pages on December 1, 2026; the rest on November 25, 2026.
 
 ## First, give it two days
 
@@ -52,7 +60,7 @@ Rakuten separates two cases.
 
 A preorder earns when the item ships, not when it is ordered, and an order that ships in parts may show as separate amounts, according to Rakuten's blog.
 
-Taxes and shipping never earn cash back, and a category may pay less than the headline "up to" rate, so a smaller amount is not always an error.
+Taxes and shipping never earn cash back, and a category may pay less than the headline "up to" rate, so a smaller amount is not always an error. The rate can also have changed since you looked: our [rate history](/rakuten-rate-history/) keeps each store's morning reading since late November 2026, so you can compare the rate on the day you ordered with [today's rates](/rakuten-cash-back-rates-today-by-store/) before you claim.
 
 ## How to submit a claim, step by step
 

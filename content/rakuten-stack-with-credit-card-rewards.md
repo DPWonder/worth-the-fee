@@ -1,13 +1,13 @@
 ---
-title: Can you stack Rakuten cash back with credit card points and store coupons?
+title: "Can you stack Rakuten with credit card rewards and coupons?"
 slug: rakuten-stack-with-credit-card-rewards
-description: Yes, you can stack Rakuten with credit card rewards; they are separate. Coupons often work, but a code not listed on Rakuten can void cash back.
+description: "Yes, they stack. On December 1, 2026 a $200 Macy's order showed $20 from Rakuten plus your card's rewards. A code not listed on Rakuten can void it."
 topic: rakuten
 cta: rakuten
-checked: 2026-11-24
+checked: 2026-12-01
 ---
 
-Yes, you can stack Rakuten cash back with credit card rewards. The two come from different companies, so one purchase can earn both. Store coupons often work as well, but Rakuten says a code it did not list can void the cash back, and a second cash back site cannot be added on top.
+Yes, you can stack Rakuten cash back with credit card rewards. The two come from different companies, so one purchase can earn both: at the rates we read on Rakuten on December 1, 2026, a $200 order at Macy's (10%) earns $20 from Rakuten, plus whatever the card you pay with earns. Store coupons often work as well, but Rakuten says a code it did not list can void the cash back, and a second cash back site cannot be added on top.
 
 This page is information, not financial advice.
 
@@ -28,16 +28,19 @@ Rakuten is paid by the store for sending you there, and shares part of that with
 | A second cash back site or extension | No | Rakuten says a click from another rewards site disables its cash back |
 | Paying with a store gift card | Depends on the store | Some stores exclude purchases made with gift cards |
 
-## A worked example
+## Worked examples at today's rates
 
-The rates below are made up to show the arithmetic. Real rates change daily and differ by store.
+The Rakuten rates below are the ones its store pages showed when we read them on the morning of December 1, 2026. They change, sometimes daily; the live figures are on [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/), and each store's past readings are in the [rate history](/rakuten-rate-history/). The card rate is an assumed 2%, to show the arithmetic; use your own card's rate.
 
-| Step | Amount |
-|---|---|
-| Order after the store's sale price and a coupon listed on Rakuten | $200.00 |
-| Rakuten at an assumed 5% | $10.00 |
-| Credit card at an assumed 2% | $4.00 |
-| Total back | $14.00, or 7% |
+| Store | Rakuten rate read December 1 | Rakuten on a $200 order | Card at an assumed 2% | Total back |
+|---|---|---|---|---|
+| [Macy's](/rakuten-macys-cash-back-how-it-works/) | 10% | $20.00 | $4.00 | $24.00, or 12% |
+| [Ulta](/rakuten-ulta-cash-back-how-it-works/) | 10% | $20.00 | $4.00 | $24.00, or 12% |
+| [Nike](/rakuten-nike-cash-back-how-it-works/) | 10% | $20.00 | $4.00 | $24.00, or 12% |
+| [Kohl's](/rakuten-kohls-cash-back-how-it-works/) | 2% | $4.00 | $4.00 | $8.00, or 4% |
+| [Target](/rakuten-target-cash-back-how-it-works/) | 1% | $2.00 | $4.00 | $6.00, or 3% |
+
+The $200 is the order after the store's sale price and any coupon listed on Rakuten. At a low Rakuten rate the card is the larger layer, so the stack is worth the extra click mainly when the store's rate is up; [which stores are at their highest tracked rate today](/rakuten-stores-at-highest-rate-today/) and [whether Rakuten is running a sale today](/is-rakuten-having-a-sale-today/) are rebuilt every morning from the same readings.
 
 Rakuten does not pay on tax or shipping, and its part arrives months later, on one of four payment dates; see [when Rakuten pays](/rakuten-when-do-you-get-paid/).
 
@@ -45,7 +48,7 @@ Rakuten does not pay on tax or shipping, and its part arrives months later, on o
 
 This is the part most likely to go wrong. Rakuten's terms say that if you use coupons it did not provide, the purchase might be associated with another service, and you might not earn. Many store pages on Rakuten carry a line that codes not found on Rakuten may void cash back.
 
-Each store's rules are behind "See all Terms & Exclusions" on its Rakuten page, and they differ. As read on November 24, 2026:
+Each store's rules are behind "See all Terms & Exclusions" on its Rakuten page, and they differ. The terms line above was re-read on December 1, 2026; the store rules below were read on November 24, 2026:
 
 | Store | What its Rakuten page says |
 |---|---|
