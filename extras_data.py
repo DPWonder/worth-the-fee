@@ -228,7 +228,7 @@ DATA_FILES = {
     "rakuten-rates.csv": ("Every daily reading of Rakuten's headline rate at every store.", "date, store, rate"),
     "befrugal-rates.csv": ("Every daily reading of BeFrugal's headline rate at the stores it lists.", "date, store, rate"),
     "rakuten-events.csv": ("The headline on Rakuten's promotions page, by day.", None),
-    "card-offers.csv": ("Chase Sapphire welcome offers as read from Chase's pages, by day.", None),
+    "card-offers.csv": ("Chase Sapphire welcome offers, by day.", None),
     "latest.json": ("The newest reading of everything in one file.",
                     "rakuten_store_rates, rakuten_promotions, chase_sapphire_welcome_offers, befrugal_store_rates"),
     "highs.json": (f"Stores whose Rakuten rate today equals the highest recorded for them (at least {CHART_MIN} readings, and the rate has varied).",
@@ -288,7 +288,7 @@ def write_data_index(write, layout, out_dir, name, site, base, cc_by, credit):
     content = f'<div class="wrap narrow"><article class="prose"><h1>{title}</h1>{body}</article></div>'
     write(DATA_PATH + "index.html", layout(f"{title} | {name}", desc, content, DATA_PATH))
     md = (f"# {title}\n\nSource: {site}{DATA_PATH}\nPublisher: {name}\nLicense: CC BY 4.0 ({cc_by}). Credit as: Source: {credit}\n\n"
-          f"Updated: {when.lower()}.\n\n| File | What it holds | Columns or fields | Newest reading |\n|---|---|---|---|\n"
+          f"Updated: each morning, after the reading at {READ_AT}.\n\n| File | What it holds | Columns or fields | Newest reading |\n|---|---|---|---|\n"
           + "".join(f"| {site}data/{n} | {what} | {cols} | {newest} |\n" for n, what, cols, newest in files))
     write(DATA_PATH + "index.md", md)
     return DATA_PATH
