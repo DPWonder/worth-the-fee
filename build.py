@@ -302,7 +302,7 @@ def category_pages():
             return st[s[0]][1].replace("That is the", "The").replace("It showed", "Showed") if st[s[0]] else "Fewer than three daily readings so far."
 
         yday = lambda s: s[3] if s[3] else "Not read"
-        trs = "".join(f"<tr><td>{name_html(s)}</td><td>{esc(s[2])}</td><td>{esc(yday(s))}</td><td>{esc(stand(s))}</td></tr>" for s in stores)
+        trs = "".join(f"<tr><td>{name_html(s)}</td><td>{go_rate('rakuten', s[2])}{rate_badges(s[4], last)}</td><td>{esc(yday(s))}</td><td>{esc(stand(s))}</td></tr>" for s in stores)
         both = [s for s in stores if s[3] and _pct(s[2]) is not None and _pct(s[3]) is not None]
         ups = [s for s in both if _pct(s[2]) > _pct(s[3])]
         downs = [s for s in both if _pct(s[2]) < _pct(s[3])]
@@ -331,6 +331,7 @@ def category_pages():
 <p>This page is information, not financial advice. "Highest" here means the highest of our own daily readings, not the highest the store has ever paid. A rate can change within a day, "up to" rates apply to some categories only, and the rate shown when you activate is the one that counts.</p>
 <h2>Every {one} we read, by rate on {long(last)}</h2>
 <p>Sorted by today's headline rate, highest first. "None" means the store's Rakuten page showed no cash back that day.</p>
+{TABLE_NOTE}
 <div class="tablewrap"><table><thead><tr><th>Store</th><th>Rate on {nice(last)}</th><th>{'Rate on ' + nice(prev) if prev else 'Day before'}</th><th>Against our daily readings</th></tr></thead><tbody>{trs}</tbody></table></div>
 <h2>How the readings are taken</h2>
 <p>Once a day a script opens each store's public page on rakuten.com and records the headline rate in the page title. The full file is on <a href="{BASE}rakuten-rate-history/">the rate history page</a>, today's rate at every store is on <a href="{BASE}rakuten-cash-back-rates-today-by-store/">Rakuten rates today, by store</a>, and <a href="{BASE}{HILO_PATH}">stores at their highest rate today</a> covers every kind of store at once.</p>
@@ -661,11 +662,12 @@ def home_rates_html():
     def stand(slug):
         st = standing(GENERATED[slug]["key"] if slug in GENERATED else slug)
         return word[st[0]] if st else "New reading"
-    trs = "".join(f'<tr><td><a href="{BASE}{slug}/">{esc(store)}</a></td><td>{esc(rate)}</td><td>{stand(slug)}</td></tr>'
+    hkey = lambda slug: GENERATED[slug]["key"] if slug in GENERATED else slug
+    trs = "".join(f'<tr><td><a href="{BASE}{slug}/">{esc(store)}</a></td><td>{go_rate("rakuten", rate)}{rate_badges(hkey(slug), day)}</td><td>{stand(slug)}</td></tr>'
                   for slug, store, rate in top)
     return (f'<section class="all homerates"><div class="wrap"><h2>Highest Rakuten cash back rates today</h2>'
             f'<p>Read from Rakuten\'s own store pages on {d.strftime("%B %-d, %Y")}. The ten highest headline rates among the '
-            f'stores we read every day. "Up to" means the top category; most items earn less, and a rate can change within a day.</p>'
+            f'stores we read every day. "Up to" means the top category; most items earn less, and a rate can change within a day.</p>{TABLE_NOTE}'
             f'<div class="tablewrap"><table><thead><tr><th>Store</th><th>Rate on {d.strftime("%b %-d")}</th><th>Against our daily readings</th></tr></thead><tbody>{trs}</tbody></table></div>'
             f'<p><a href="{BASE}rakuten-cash-back-rates-today-by-store/">Today\'s rate at every store</a> &middot; '
             f'<a href="{BASE}{HILO_PATH}">Stores at their highest rate today</a> &middot; '
@@ -703,7 +705,7 @@ def hilo_page():
         store = esc(name.get(sl, sl))
         if key_slug(key):
             store = f'<a href="{BASE}{key_slug(key)}/">{store}</a>'
-        groups[st[0]].append((-nums[-1], name.get(sl, sl).lower(), store, h[-1][1], hi_r, hi_d, lo_r, len(h)))
+        groups[st[0]].append((-nums[-1], name.get(sl, sl).lower(), store, h[-1][1], hi_r, hi_d, lo_r, len(h), key))
         last = max(last or h[-1][0], h[-1][0])
         first = min(first or h[0][0], h[0][0])
     total = sum(len(v) for v in groups.values())
@@ -723,12 +725,13 @@ def hilo_page():
             f"{nice(first)}, {len(below)} were below it and {len(groups['flat'])} never moved.")
     def table(g, cols):
         head = "".join(f"<th>{c}</th>" for c in cols)
-        return f'<div class="tablewrap"><table><thead><tr>{head}</tr></thead><tbody>{"".join(g)}</tbody></table></div>'
-    t_high = table([f"<tr><td>{x[2]}</td><td>{esc(x[3])}</td><td>{esc(x[6])}</td><td>{x[7]}</td></tr>" for x in groups["high"]],
+        return f'{TABLE_NOTE}<div class="tablewrap"><table><thead><tr>{head}</tr></thead><tbody>{"".join(g)}</tbody></table></div>'
+    now = lambda x: go_rate("rakuten", x[3]) + rate_badges(x[8])
+    t_high = table([f"<tr><td>{x[2]}</td><td>{now(x)}</td><td>{esc(x[6])}</td><td>{x[7]}</td></tr>" for x in groups["high"]],
                    ["Store", f"Rate on {nice(last)}", "Lowest reading", "Days read"])
-    t_below = table([f"<tr><td>{x[2]}</td><td>{esc(x[3])}</td><td>{esc(x[4])} ({nice(x[5])})</td><td>{x[7]}</td></tr>" for x in below],
+    t_below = table([f"<tr><td>{x[2]}</td><td>{now(x)}</td><td>{esc(x[4])} ({nice(x[5])})</td><td>{x[7]}</td></tr>" for x in below],
                     ["Store", f"Rate on {nice(last)}", "Highest reading (last seen)", "Days read"])
-    t_flat = table([f"<tr><td>{x[2]}</td><td>{esc(x[3])}</td><td>{x[7]}</td></tr>" for x in groups["flat"]],
+    t_flat = table([f"<tr><td>{x[2]}</td><td>{now(x)}</td><td>{x[7]}</td></tr>" for x in groups["flat"]],
                    ["Store", "Rate on every day read", "Days read"])
     faq = [("Which stores show their highest Rakuten rate today?",
             f"Of {total} stores read on {long(last)}, {len(groups['high'])} showed their highest headline rate since {nice(first)}"
@@ -849,9 +852,14 @@ def bf_table_html(store, rk, day):
     if not bf:
         return ""
     long = date.fromisoformat(day).strftime("%B %-d, %Y")
-    return (f'<h2>Rakuten and BeFrugal at {esc(store)}</h2>'
+    # the higher headline rate is the link; both when they tie or are not compared; never a site that showed no rate
+    who = bf_higher(rk, bf)
+    rk_cell = (go_rate("rakuten", rk) if who != "befrugal" else esc(rk)) + rate_badges(STORE_INDEX.get(store, ("", ""))[1], day)
+    bf_cell = go_rate("befrugal", bf) if who != "rakuten" else esc(bf)
+    note = TABLE_NOTE if "data-go" in rk_cell + bf_cell else ""
+    return (f'<h2>Rakuten and BeFrugal at {esc(store)}</h2>{note}'
             f'<div class="tablewrap"><table class="twosites"><thead><tr><th>Read {long}</th><th>Headline rate</th></tr></thead><tbody>'
-            f'<tr><td>Rakuten</td><td>{esc(rk)}</td></tr><tr><td>BeFrugal</td><td>{esc(bf)}</td></tr></tbody></table></div>'
+            f'<tr><td>Rakuten</td><td>{rk_cell}</td></tr><tr><td>BeFrugal</td><td>{bf_cell}</td></tr></tbody></table></div>'
             f'<p>Each figure is the headline rate on that site\'s own public page for {esc(store)}, read once that morning. '
             f'"Up to" means the top rate applies to some items only and most earn less; "None" means the page showed no cash back. '
             f'Both can change within a day, so look at each site before you buy. BeFrugal is a separate cash back site, and the '
@@ -967,7 +975,10 @@ def befrugal_page():
         s = page_slug(store)
         return f'<a href="{BASE}{s}/">{esc(store)}</a>' if s else esc(store)
 
-    trs = "".join(f"<tr><td>{link(r[0])}</td><td>{esc(r[1])}</td><td>{esc(r[2])}</td><td>{label[r[3]]}</td></tr>" for r in rows)
+    # the higher headline rate is the link; both when they tie or are not compared; never a site that showed no rate
+    rk_cell = lambda r: (go_rate("rakuten", r[1]) if r[3] != "befrugal" else esc(r[1])) + rate_badges(STORE_INDEX.get(r[0], ("", ""))[1], day)
+    bf_cell = lambda r: go_rate("befrugal", r[2]) if r[3] != "rakuten" else esc(r[2])
+    trs = "".join(f"<tr><td>{link(r[0])}</td><td>{rk_cell(r)}</td><td>{bf_cell(r)}</td><td>{label[r[3]]}</td></tr>" for r in rows)
     pair = lambda r: f"{r[0]} (BeFrugal {r[2].lower()}, Rakuten {r[1].lower()})"
     names = lambda g, k=8: ", ".join(pair(r) for r in g[:k]) + (f" and {len(g) - k} more" if len(g) > k else "")
     a1 = (f"By headline rate on {long}, BeFrugal's page showed more at {len(bfw)} of the {_stores(n)} we read at both sites, "
@@ -991,6 +1002,7 @@ def befrugal_page():
 <p>This page is information, not financial advice. It sets two headline rates side by side and says nothing about which site tracks purchases more reliably or pays sooner. A rate can change within a day, and the rate each site shows when you activate is the one that counts.</p>
 <h2>Every store read at both sites on {long}</h2>
 <p>Sorted by the gap between the two headline rates, widest first. "Up to" means the top rate applies to some items or categories only; most earn less. "None" means the store's page on that site showed no cash back. "Not compared" means a site showed a dollar amount, which is not ranked against a percentage.</p>
+{TABLE_NOTE}
 <div class="tablewrap"><table class="twosites"><thead><tr><th>Store</th><th>Rakuten on {nice}</th><th>BeFrugal on {nice}</th><th>Higher headline</th></tr></thead><tbody>{trs}</tbody></table></div>
 <h2>How to read the table</h2>
 <ul><li><strong>The headline is a ceiling when it says "up to".</strong> Each site lists a rate for each category on its own store page, and the one for your item can be far below the headline. Open both store pages and compare the category you are buying.</li>
@@ -1519,6 +1531,97 @@ def plain(md_text):
     return re.sub(r"[*_`]", "", t)
 
 
+# ---- Referral links inside the rate tables, row badges, and the public-page link beside a card button (2026-12-01) ----
+# A rate in a table links to our own redirect page (/go/<key>/) with data-pos="table", so a press in a table is counted
+# apart from the buttons ("top", "member", "bottom"). TABLE_NOTE goes directly above every table that carries such links.
+TABLE_NOTE = ('<p class="fine tablenote">The linked rates in this table are this site\'s own refer-a-friend links. '
+              'The person who runs this site gets a bonus if you join through one and qualify.</p>')
+PUBLIC_OWNER = {"chase": "Chase", "amex": "Amex"}
+
+
+def go_rate(key, rate):
+    """A table cell's rate as a link to our redirect page for that site. Plain text when the site showed no rate."""
+    if key not in LINKS or not rate or rate == "None":
+        return esc(rate or "")
+    return (f'<a class="tgo" rel="sponsored nofollow" data-go="{key}" data-pos="table" href="{BASE}go/{key}/" '
+            f'title="{esc(LINKS[key]["name"])}: this site\'s referral link">{esc(rate)}</a>')
+
+
+def rate_badges(key, day=None):
+    """Small text badges for a store's newest Rakuten reading, from our own daily readings only; '' when unsure.
+    "Highest tracked": at least 5 daily readings, all percentages, not all the same, and the newest equals the highest.
+    "Up today": the newest reading is a higher percentage than the reading before it.
+    day: the day the row shows; no badge unless the newest reading is from that day. No badge on a reading over 2 days old."""
+    h = STORE_HISTORY.get(key or "", [])
+    if len(h) < 2 or (day and h[-1][0] != day) or (date.today() - date.fromisoformat(h[-1][0])).days > 2:
+        return ""
+    nums = [_pct(r) for _, r in h]
+    out = []
+    if len(h) >= 5 and all(n is not None for n in nums) and nums[-1] == max(nums) and max(nums) > min(nums):
+        out.append("Highest tracked")
+    if nums[-1] is not None and nums[-2] is not None and nums[-1] > nums[-2]:
+        out.append("Up today")
+    return "".join(f' <span class="tbadge">{b}</span>' for b in out)
+
+
+def public_url(k):
+    """The issuer's own public page for a card key: "public_url" in links.json, or for Chase the Sapphire Preferred
+    page offers.py reads the public offer from. '' when there is none."""
+    if k not in PUBLIC_OWNER:
+        return ""
+    u = LINKS.get(k, {}).get("public_url", "")
+    if not u and k == "chase":
+        try:
+            import offers as _offers
+            u = _offers.PUBLIC.get("Chase Sapphire Preferred", "")
+        except Exception:
+            u = ""
+    return u
+
+
+def public_link(k):
+    """The quiet text link that sits next to our referral button for a card: a plain link, not a referral link."""
+    u = public_url(k)
+    return (f' <a class="pubcompare" rel="nofollow noopener" target="_blank" href="{esc(u)}">'
+            f'Compare on {PUBLIC_OWNER[k]}\'s public page</a>') if u else ""
+
+
+def pair_note(k):
+    """The one line under a card's pair of links. Chase: what the newest day in research/card-offers.csv shows for the
+    referral page against the public page, with that day; nothing when no card was read on both pages that day.
+    Amex: that each applicant is shown their own offer (the words our links.json entry already states)."""
+    if not public_url(k):
+        return ""
+    text = ""
+    if k == "amex":
+        text = "Amex shows each applicant their own welcome offer, so this site does not state one figure for either page."
+    elif k == "chase":
+        try:
+            import csv
+            rows = [r for r in csv.DictReader((ROOT / "research" / "card-offers.csv").open()) if r["points"]]
+            day = max(r["date"] for r in rows)
+            now = {(r["card"], r["source"]): r["points"] for r in rows if r["date"] == day}
+            same, diff = [], []
+            for card in ("Chase Sapphire Preferred", "Chase Sapphire Reserve"):
+                a, b = now.get((card, "referral")), now.get((card, "public"))
+                short = card.replace("Chase ", "")
+                if a and b and a == b:
+                    same.append(f"{short} ({a})")
+                elif a and b:
+                    diff.append(f"{short} ({a} on the referral page, {b} on the public page)")
+            parts = []
+            if same:
+                parts.append("showed the same bonus points for " + " and ".join(same))
+            if diff:
+                parts.append("showed different bonus points for " + " and ".join(diff))
+            if parts:
+                text = (f'In our reading on {date.fromisoformat(day).strftime("%B %-d, %Y")}, this referral page and Chase\'s public pages '
+                        + ", and ".join(parts) + ". Offers change, so read both.")
+        except Exception:
+            text = ""
+    return f'<p class="fine pairnote">{esc(text)}</p>' if text else ""
+
+
 def cta_html(keys):
     if not keys:
         return ""
@@ -1528,7 +1631,8 @@ def cta_html(keys):
         boxes.append(
             f'<div class="cta"><p class="eyebrow">Referral link</p><h3>{esc(link["name"])}</h3>'
             f'<p>{esc(link["offer"])}</p>'
-            f'<p><a class="btn" rel="sponsored nofollow" data-go="{k}" href="{BASE}go/{k}/">{esc(link["button"])}</a></p>'
+            f'<p><a class="btn" rel="sponsored nofollow" data-go="{k}" href="{BASE}go/{k}/">{esc(link["button"])}</a>{public_link(k)}</p>'
+            f'{pair_note(k)}'
             f'<p class="fine">{esc(link["we_get"])} It costs you nothing extra. '
             f'<a href="{BASE}disclosure/">How we earn</a>.</p></div>'
         )
@@ -1580,7 +1684,7 @@ def mini_cta(keys, store=None):
                 f'we have not read their rates for this store. Referral links: we earn if you sign up.</span> {btns}</p>')
     links = " ".join(
         f'<a class="btn small" rel="sponsored nofollow" data-go="{k}" data-pos="top" href="{BASE}go/{k}/">{esc(LINKS[k]["button"])}</a>'
-        for k in keys)
+        + public_link(k) for k in keys)
     # An optional "top" line in links.json states the dated offer next to the first button.
     tops = " ".join(
         esc(LINKS[k]["top"]) + (f' <a href="{BASE}{LINKS[k]["top_link"]["href"]}">{esc(LINKS[k]["top_link"]["text"])}</a>.'
@@ -1600,7 +1704,7 @@ def mini_cta(keys, store=None):
                   f'<a rel="sponsored nofollow" data-go="topcashback" data-pos="member" href="{BASE}go/topcashback/">'
                   f'{esc(LINKS["topcashback"]["button"])}</a> or <a rel="sponsored nofollow" data-go="befrugal" data-pos="member" href="{BASE}go/befrugal/">{esc(LINKS["befrugal"]["button"])}</a> or <a rel="sponsored nofollow" data-go="capitaloneshopping" data-pos="member" href="{BASE}go/capitaloneshopping/">{esc(LINKS["capitaloneshopping"]["button"])}</a>. Those are our referral links too; we earn if you join and earn cash back. Have an American Express card that earns Membership Rewards? Rakuten can pay you in points in place of cash: <a href="{BASE}rakuten-amex-points-worth-more-than-cash/">are the points worth more than the cash</a>.</p>')
     return (f'<p class="minicta{" nopay" if bft else ""}"><span>Referral link{"s" if len(keys) > 1 or bft else ""}: we earn if you sign up. '
-            f'{lead}</span> {links}</p>{member}')
+            f'{lead}</span> {links}</p>{"".join(pair_note(k) for k in keys)}{member}')
 
 
 # /offers/ related reading: the words that name each product in a slug or title, and pages that always come first
