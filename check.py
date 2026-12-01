@@ -62,6 +62,14 @@ for p in pages:
     if first.startswith("#") or len(first.split()) < 12:
         bad("first paragraph is not a standalone answer")
 
+# Freshness of the built store pages: `check.py --built`, run after build.py. publish.sh runs check.py before the build,
+# when docs/ still holds yesterday's pages, so this is not on by default; build.py raises on the same list every build.
+if "--built" in sys.argv:
+    from build import store_freshness_problems, store_reading
+    stale = store_freshness_problems(pages)
+    problems += stale
+    print(f"{sum(1 for p in pages if store_reading(p['slug']))} built store pages compared with the newest reading, {len(stale)} stale")
+
 print(f"{len(pages)} pages checked, {len(problems)} problems")
 for x in problems:
     print(" -", x)

@@ -40,6 +40,21 @@ def first_offer(t, near=None):
     return (m.group(1), "$" + m.group(2), m.group(3)) if m else None
 
 
+def reserve_terms(t, points):
+    """Spend and months for the Sapphire Reserve on the referral page: ("$6,000", "3"), or ("", "") when not found.
+    Taken only from a full offer sentence that states the same points as the Reserve headline, has "Sapphire Reserve"
+    as the nearest card name in the 250 characters before it, and is not the sentence already read for the Preferred."""
+    marks = [i for i in (t.find("You’ve been referred!"), t.find("You've been referred!")) if i >= 0]
+    pref = OFFER.search(t, min(marks)) if marks else None
+    for m in OFFER.finditer(t):
+        if m.group(1) != points or (pref and m.start() == pref.start()):
+            continue
+        before = t[max(0, m.start() - 250):m.start()]
+        if before.rfind("Sapphire Reserve") > before.rfind("Sapphire Preferred"):
+            return "$" + m.group(2), m.group(3)
+    return "", ""
+
+
 def read():
     rows, today = [], date.today().isoformat()
     for card, url in PUBLIC.items():
@@ -54,7 +69,7 @@ def read():
             rows.append([today, "Chase Sapphire Preferred", "referral", *o])
         m = re.search(r"Chase Sapphire Reserve\s+([\d]{2,3},000)\s+bonus points", t)
         if m:
-            rows.append([today, "Chase Sapphire Reserve", "referral", m.group(1), "", ""])
+            rows.append([today, "Chase Sapphire Reserve", "referral", m.group(1), *reserve_terms(t, m.group(1))])
     return rows
 
 

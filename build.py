@@ -58,7 +58,7 @@ def _store_rates():
             return out
         slug = {s[0]: s[2] for s in _rates.STORES}
         for r in rows:
-            if r["date"] == last and slug.get(r["store"]) and "%" in r["rate"]:
+            if r["date"] == last and slug.get(r["store"]):   # "None" and dollar readings too (2026-12-01)
                 out[slug[r["store"]]] = (r["store"], r["rate"], last)
     except Exception:
         pass
@@ -434,6 +434,161 @@ def _first_published():
 
 
 FIRST_PUBLISHED = _first_published()
+
+
+# ---- Hand-written store pages: every machine-read place is built from the newest reading (2026-12-01) ----
+
+def store_reading(slug):
+    """(store, rate, day) for a hand-written page about ONE tracked store, when that store was read on the newest day in
+    research/rakuten-rates.csv and that day is at most 2 days old; else None. "None" and dollar readings count too.
+    Pages shared by several stores (their history keys are "slug#Store") never match, so no single rate is put on them."""
+    h = STORE_HISTORY.get(slug)
+    if not h or not _has_content(slug):
+        return None
+    newest = max(v[-1][0] for v in STORE_HISTORY.values() if v)
+    if h[-1][0] != newest or (date.today() - date.fromisoformat(newest)).days > 2:
+        return None
+    store = next((name for name, (_, key, _a) in STORE_INDEX.items() if key == slug), None)
+    return (store, h[-1][1], newest) if store else None
+
+
+def _shown(rate):
+    """A reading as it is said in a sentence: 'None' -> 'no cash back', 'Up to $75' -> 'up to $75 cash back'."""
+    return "no cash back" if rate == "None" else _say(rate) + " cash back"
+
+
+def standing_short(slug):
+    """Where the newest reading stands among this store's readings, short enough for brackets. Works for every kind of
+    reading; a dollar amount is never ranked against a percentage, so those say how long the reading has been shown."""
+    h = STORE_HISTORY.get(slug, [])
+    n = len(h)
+    if n < 2:
+        return "our first reading of this store" if n == 1 else ""
+    nice = lambda d: date.fromisoformat(d).strftime("%b %-d")
+    since, rate = nice(h[0][0]), h[-1][1]
+    if len({r for _, r in h}) == 1:
+        return f"the same on all {n} days we read it since {since}"
+    nums = [_pct(r) for _, r in h]
+    if all(x is not None for x in nums):
+        if nums[-1] == max(nums):
+            return f"the highest of our {n} daily readings since {since}"
+        if nums[-1] == min(nums):
+            return f"the lowest of our {n} daily readings since {since}"
+        hi_r = [r for (_, r), x in zip(h, nums) if x == max(nums)][-1]
+        lo_r = [r for (_, r), x in zip(h, nums) if x == min(nums)][-1]
+        return f"our {n} daily readings since {since} range from {_say(lo_r)} to {_say(hi_r)}"
+    run = n - 1
+    while run > 0 and h[run - 1][1] == rate:
+        run -= 1
+    if run == n - 1:
+        return f"it was {_say(h[run - 1][1])} on {nice(h[run - 1][0])}"
+    return f"the same since {nice(h[run][0])}; before that, {_say(h[run - 1][1])}"
+
+
+def store_today(pg):
+    """What a hand-written store page says from the newest reading, or None when it has none: the first sentence of the
+    short answer, the description, and the day the page counts as modified. One source for the HTML, the JSON-LD, the
+    sitemap, llms.txt and the Markdown copy, so they cannot disagree."""
+    rd = store_reading(pg["slug"])
+    if not rd:
+        return None
+    store, rate, day = rd
+    long = date.fromisoformat(day).strftime("%B %-d, %Y")
+    short = standing_short(pg["slug"])
+    bare = f"On {long}, Rakuten's page for {store} showed {_shown(rate)}"
+    sentence = bare + (f" ({short})." if short else ".")
+    checked = pg.get("checked") or day
+    tail = f" The rest of the page was checked {date.fromisoformat(checked).strftime('%b %-d')}."
+    desc = next((c for c in (sentence + tail, sentence, bare + ".") if len(c) <= 160), bare + ".")
+    return {"store": store, "rate": rate, "day": day, "sentence": sentence, "description": desc,
+            "modified": max(checked, day)}
+
+
+RATE_QUESTION = re.compile(r"^(What rate does Rakuten pay|How much does Rakuten pay|What is (the )?Rakuten.*\brate today)", re.I)
+
+
+def store_faq(pairs, t):
+    """The FAQPage pairs for a hand-written store page: the question about the rate comes first and is answered from the
+    newest reading. If the page asks no such question, one is added. The other answers are the page's own."""
+    out = [(plain(q), plain(a)) for q, a in pairs]
+    for i, (q, _) in enumerate(out):
+        if RATE_QUESTION.search(q):
+            return [(q, t["sentence"])] + out[:i] + out[i + 1:]
+    return [(f'What is the Rakuten cash back rate at {t["store"]} today?', t["sentence"])] + out
+
+
+def store_page_md(pg, t):
+    """The Markdown copy of a hand-written store page with the newest reading at the top, before the page's own text."""
+    return (f'# {pg["title"]}\n\nSource: {SITE}{pg["slug"]}/\nRate read from Rakuten: {t["day"]}\n'
+            f'Facts checked: {pg.get("checked", "")}\n'
+            f'Publisher: {NAME} (independent; some pages end with a disclosed referral link)\n\n'
+            f'{t["sentence"]}\n\n{pg["body"]}\n\nStores at their highest rate today: {SITE}{HILO_PATH}\n')
+
+
+def page_lastmod(pg, today):
+    t = store_today(pg)
+    return t["modified"] if t else pg.get("checked", today)
+
+
+def page_summary(pg):
+    t = store_today(pg)
+    return t["description"] if t else pg["description"]
+
+
+def store_freshness_problems(pages):
+    """Reads the built pages back from docs/ and lists every hand-written store page whose first answer sentence,
+    description, dateModified, first FAQ answer, Markdown copy, sitemap date or llms.txt line does not carry the newest
+    reading in research/rakuten-rates.csv. The date and the rate are looked for as plain text, not compared with what
+    this build meant to write."""
+    out = []
+    sm = (OUT / "sitemap.xml").read_text() if (OUT / "sitemap.xml").exists() else ""
+    llms = (OUT / "llms.txt").read_text() if (OUT / "llms.txt").exists() else ""
+    for pg in pages:
+        rd = store_reading(pg["slug"])
+        if not rd:
+            continue
+        store, rate, day = rd
+        long, shown, s = date.fromisoformat(day).strftime("%B %-d, %Y"), _shown(rate), pg["slug"]
+        f = OUT / s / "index.html"
+        if not f.exists():
+            out.append(f"{s}: not built")
+            continue
+        page = f.read_text()
+        has = lambda text: long in text and f"showed {shown}" in text and store in text
+        m = re.search(r'<div class="answer"><p class="eyebrow">[^<]*</p>\s*<p>(.*?)</p>', page, re.S)
+        if not m or not has(html.unescape(m.group(1))):
+            out.append(f"{s}: first answer sentence does not state {rate} read {day}")
+        m = re.search(r'<meta name="description" content="([^"]*)"', page)
+        if not m or not has(html.unescape(m.group(1))):
+            out.append(f"{s}: description does not state {rate} read {day}")
+        if len(html.unescape(m.group(1))) > 160 if m else False:
+            out.append(f"{s}: built description over 160 characters")
+        m = re.search(r'"dateModified": "([^"]*)"', page)
+        if not m or m.group(1) < day:
+            out.append(f"{s}: dateModified {m.group(1) if m else 'missing'} is older than the reading of {day}")
+        faq = None
+        for block in re.findall(r'<script type="application/ld\+json">(.*?)</script>', page, re.S):
+            try:
+                j = json.loads(block)
+            except Exception:
+                continue
+            if j.get("@type") == "FAQPage":
+                faq = j
+        if not faq or not has(faq["mainEntity"][0]["acceptedAnswer"]["text"]):
+            out.append(f"{s}: first FAQPage answer does not state {rate} read {day}")
+        m = re.search(r"<title>(.*?)</title>", page, re.S)
+        if not m or html.unescape(m.group(1)) != f'{pg["title"]} | {NAME}':
+            out.append(f"{s}: <title> is not the page's own title")
+        mdf = OUT / s / "index.md"
+        if not mdf.exists() or not has(mdf.read_text()[:700]):
+            out.append(f"{s}: index.md does not open with {rate} read {day}")
+        m = re.search(rf"<loc>{re.escape(SITE + s)}/</loc><lastmod>([^<]*)</lastmod>", sm)
+        if not m or m.group(1) < day:
+            out.append(f"{s}: sitemap lastmod is older than the reading of {day}")
+        line = next((l for l in llms.splitlines() if f"({SITE}{s}/)" in l), "")
+        if not has(line):
+            out.append(f"{s}: llms.txt line does not state {rate} read {day}")
+    return out
 
 
 def home_rates_html():
@@ -1290,6 +1445,10 @@ def card_offer_page():
     return title, desc
 
 
+# Generated store pages only: Google is asked not to index them; Bing and every other reader still do.
+GOOGLE_NOINDEX = '<meta name="googlebot" content="noindex">'
+
+
 def store_page(slug):
     """One released store's page, from its readings in research/rakuten-rates.csv and nothing else: today's rate, where it
     stands among our readings, every reading, and three answers worked out from them. Rebuilt on every build."""
@@ -1392,7 +1551,8 @@ def store_page(slug):
                f'{body}</article></div>')
     write(path + "index.html", layout(f"{title} | {NAME}", desc, content, path,
                                       "".join(f'<script type="application/ld+json">{json.dumps(x)}</script>' for x in ld)
-                                      + f'<link rel="alternate" type="text/markdown" href="{BASE}{path}index.md">', og_type="article"))
+                                      + f'<link rel="alternate" type="text/markdown" href="{BASE}{path}index.md">'
+                                      + GOOGLE_NOINDEX, og_type="article"))
     md_text = (f"# {title}\n\nSource: {SITE}{path}\nRates read: {last}\nPublisher: {NAME} (independent; this page carries a disclosed referral link)\n\n"
                f"{answer}\n\n## Every reading of {store}\n\n| Day read | Headline rate |\n|---|---|\n"
                + "\n".join(f"| {d} | {r} |" for d, r in reversed(h))
@@ -1703,20 +1863,22 @@ def build():
         if sr:
             store, rate, rday = sr
             d = date.fromisoformat(rday)
-            low = rate[0].lower() + rate[1:]
+            low = _say(rate)
             stand = standing(pg["slug"])
-            # Title test from 2026-11-28 (Google's views fell from 11-25): stores A to M use the page's own title again,
-            # N to Z keep the dated rate in the search title. Compare the two groups' Google views from 12-01; see research/owner-log.md.
-            if store[:1].upper() >= "N":
-                seo_title = f'Rakuten {store} cash back: {low} on {d.strftime("%b %-d")}, and what is excluded'
+            # The title test of 2026-11-28 (a dated rate in the search title for stores N to Z) ended 2026-12-01:
+            # every hand-written page keeps its own title, the same as its <h1> and its Article headline.
             rate_line = (f'<p class="ratenow"><strong>Rate read from Rakuten on {d.strftime("%B %-d, %Y")}: {esc(low)}.</strong> '
                          f'{esc(stand[1]) + " " if stand else ""}It can change within a day. '
                          f'<a href="{BASE}{HILO_PATH}">Which stores are at their highest rate today</a>. '
                          f'<a href="{BASE}rakuten-cash-back-rates-today-by-store/">Today\'s rates at every store we track</a>.</p>')
+        td = store_today(pg)
+        page_desc, modified = (td["description"], td["modified"]) if td else (pg["description"], checked)
+        if td:
+            answer_html = f'<p>{esc(td["sentence"])}</p>' + answer_html
         ld = [{
             "@context": "https://schema.org", "@type": "Article",
-            "headline": pg["title"], "description": pg["description"],
-            "dateModified": checked, "datePublished": min(FIRST_PUBLISHED.get(pg["slug"], checked), checked), "image": SITE + "og/" + pg["slug"] + ".png",
+            "headline": pg["title"], "description": page_desc,
+            "dateModified": modified, "datePublished": min(FIRST_PUBLISHED.get(pg["slug"], checked), checked), "image": SITE + "og/" + pg["slug"] + ".png",
             "mainEntityOfPage": SITE + path,
             "author": {"@type": "Organization", "name": NAME, "url": SITE + "about/"},
             "publisher": {"@type": "Organization", "name": NAME, "url": SITE},
@@ -1728,6 +1890,8 @@ def build():
                 {"@type": "ListItem", "position": 3, "name": pg["title"], "item": SITE + path},
             ]}]
         pairs = faq_pairs(pg["body"])
+        if td:
+            pairs = store_faq(pairs, td)
         if pairs:
             ld.append({
                 "@context": "https://schema.org", "@type": "FAQPage",
@@ -1757,11 +1921,11 @@ def build():
             f'alt="{esc(pg["title"])}" data-pin-description="{esc(pg["description"])} We earn from referral links on our site.">'
             f'<figcaption>Save this answer for later</figcaption></figure></article>{rel_html}</div>'
         )
-        write(path + "index.html", layout(f'{seo_title} | {NAME}', pg["description"], content, path,
+        write(path + "index.html", layout(f'{seo_title} | {NAME}', page_desc, content, path,
                                           head + f'<link rel="alternate" type="text/markdown" href="{BASE}{path}index.md">',
                                           og_type="article", image=f'og/{pg["slug"]}.png'))
-        md_copy = page_md(pg)
-        if sr:
+        md_copy = store_page_md(pg, td) if td else page_md(pg)
+        if sr and not td:
             st = standing(pg["slug"])
             md_copy += (f'\nRate read from Rakuten on {sr[2]}: {sr[1]}. {st[1] + " " if st else ""}'
                         f'Stores at their highest rate today: {SITE}{HILO_PATH}\n')
@@ -2001,7 +2165,7 @@ b.addEventListener('click',function(){{try{{localStorage.setItem('wtf_noga','1')
     changes_feed()
     stores = sorted((g["store"].lower(), sl, r) for sl, g in GENERATED.items() if (r := store_page(sl)))
     statics = ([SALE_PATH] if sale else []) + ([CHANGES_PATH] if changes else []) + [c[2] for c in cats] + (["rakuten-rate-history/"] if has_hist else []) + ([HILO_PATH] if hilo else []) + ([AFTER_PATH] if after else []) + ([CARD_PATH] if card else []) + ["", "offers/", "fee-calculator/", "about/", "how-we-check-facts/", "disclosure/", "privacy/", "cookies/", "contact/"] + [t["slug"] + "/" for k, t in TOPICS.items() if k in LIVE_TOPICS]
-    urls = [(u, today) for u in statics] + [(p["slug"] + "/", p.get("checked", today)) for p in pages]
+    urls = [(u, today) for u in statics] + [(p["slug"] + "/", page_lastmod(p, today)) for p in pages]
     urls += [(sl + "/", r[2]) for _, sl, r in stores]
     sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(
         f"<url><loc>{SITE}{u}</loc><lastmod>{d}</lastmod></url>\n" for u, d in urls) + "</urlset>\n"
@@ -2016,7 +2180,7 @@ b.addEventListener('click',function(){{try{{localStorage.setItem('wtf_noga','1')
         if k not in LIVE_TOPICS:
             continue
         llms += f"## {t['label']}\n\n" + "".join(
-            f'- [{p["title"]}]({SITE}{p["slug"]}/): {p["description"]}\n' for p in pages if p["topic"] == k) + "\n"
+            f'- [{p["title"]}]({SITE}{p["slug"]}/): {page_summary(p)}\n' for p in pages if p["topic"] == k) + "\n"
     llms += f"## Data\n\n- [Rakuten cash back rate history by store, read daily]({SITE}rakuten-rate-history/) (CSV: {SITE}data/rakuten-rates.csv; GitHub: https://github.com/DPWonder/rakuten-cash-back-rates)\n\n"
     if hilo:
         llms += f"- [{hilo[0]}]({SITE}{HILO_PATH}): {hilo[1]} Rebuilt every day from the same readings.\n\n"
@@ -2040,6 +2204,9 @@ b.addEventListener('click',function(){{try{{localStorage.setItem('wtf_noga','1')
     write("llms.txt", llms)
     write("llms-full.txt", f"# {NAME}: full text\n\n> {TAGLINE}\n\n" + "\n---\n\n".join([page_md(p) for p in pages] + [r[3] for _, _, r in stores]))
     (ROOT / "urls.txt").write_text("\n".join(SITE + u for u, _ in urls) + "\n")
+    stale = store_freshness_problems(pages)
+    if stale:
+        raise SystemExit("store pages disagree with the newest reading:\n - " + "\n - ".join(stale))
     print(f"built {len(pages)} pages and {len(stores)} store pages from the readings -> {OUT}")
 
 
