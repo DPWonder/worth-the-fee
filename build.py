@@ -159,6 +159,172 @@ def standing(slug):
     return "mid", f"In our {n} daily readings since {since} it has ranged from {_say(lo_r)} to {_say(hi_r)} (the high last seen {nice(hi_d)})."
 
 
+# How each category in research/store-categories.csv reads in a sentence ("at shoe stores"). Any other category
+# reads as "<category> stores". The category "other" gets no page.
+CAT_PHRASE = {"shoes": "shoe stores", "pets": "pet stores", "travel": "travel sites",
+              "sporting goods and outdoors": "sporting goods and outdoor stores",
+              "health and vitamins": "health and vitamin stores", "kids and toys": "kids and toy stores",
+              "handbags and accessories": "handbag and accessory stores"}
+CAT_PUBLISHED = "2026-12-01"
+
+
+def _categories():
+    """One entry per category page: {cat, path, phrase, last, prev, stores}. stores is a list of
+    (store, page slug, today's rate, yesterday's rate or None, history key) for every store of the category read on
+    the newest day. Read from research/store-categories.csv and the readings; empty when the readings are over
+    2 days old. A category needs 3 stores read today, and a path no content page already uses."""
+    out = []
+    try:
+        import csv as _csv
+        import rates as _rates
+        shared = {s[2] for s in _rates.STORES if sum(1 for x in _rates.STORES if x[2] == s[2]) > 1}
+        info = {s[0]: (s[2], s[2] + "#" + s[0] if s[2] in shared else s[2]) for s in _rates.STORES}
+        days = sorted({d for h in STORE_HISTORY.values() for d, _ in h})
+        if not days or (date.today() - date.fromisoformat(days[-1])).days > 2:
+            return out
+        last, prev = days[-1], (days[-2] if len(days) > 1 else None)
+        cats = {}
+        for r in _csv.DictReader(open(ROOT / "research" / "store-categories.csv")):
+            cat, store = r["category"].strip().lower(), r["store"]
+            if cat == "other" or store not in info:
+                continue
+            sl, key = info[store]
+            h = dict(STORE_HISTORY.get(key, []))
+            if last in h:
+                cats.setdefault(cat, []).append((store, sl, h[last], h.get(prev), key))
+        for cat, stores in cats.items():
+            path = f"rakuten-{re.sub(r'[^a-z0-9]+', '-', cat).strip('-')}-cash-back-today/"
+            if len(stores) < 3 or (ROOT / "content" / (path[:-1] + ".md")).exists():
+                continue
+            # highest rate first; a dollar amount (no percentage) goes last
+            stores.sort(key=lambda x: (_pct(x[2]) is None, -(_pct(x[2]) or 0), x[0].lower()))
+            out.append({"cat": cat, "path": path, "phrase": CAT_PHRASE.get(cat, cat if cat.endswith("stores") else cat + " stores"),
+                        "last": last, "prev": prev, "stores": stores})
+    except Exception:
+        return []
+    return out
+
+
+CATEGORIES = _categories()
+
+
+def category_links_html():
+    """The "By kind of store" row of links to every category page."""
+    if not CATEGORIES:
+        return ""
+    return ('<p class="bykind"><strong>By kind of store:</strong> ' + " &middot; ".join(
+        f'<a href="{BASE}{c["path"]}">{esc(c["cat"].capitalize())}</a>' for c in CATEGORIES) + "</p>")
+
+
+def category_pages():
+    """One page per category of store: every tracked store of that kind, sorted by today's Rakuten rate, with
+    yesterday's rate and where today stands against all of our readings. Built from research/rakuten-rates.csv and
+    research/store-categories.csv on every build, so each is new every day without anyone writing it."""
+    nice = lambda d: date.fromisoformat(d).strftime("%b %-d")
+    long = lambda d: date.fromisoformat(d).strftime("%B %-d, %Y")
+    word = {"high": "Highest we have read", "low": "Lowest we have read", "mid": "Below its high", "flat": "Unchanged"}
+
+    def listing(items):
+        items = list(items)
+        return items[0] if len(items) == 1 else ", ".join(items[:-1]) + " and " + items[-1]
+
+    built = []
+    for c in CATEGORIES:
+        cat, path, phrase, last, prev, stores = c["cat"], c["path"], c["phrase"], c["last"], c["prev"], c["stores"]
+        n = len(stores)
+        ranked = [s for s in stores if _pct(s[2])]
+        st = {s[0]: standing(s[4]) for s in stores}
+        highs = [s for s in stores if st[s[0]] and st[s[0]][0] == "high"]
+        flats = [s for s in stores if st[s[0]] and st[s[0]][0] == "flat"]
+        judged = [s for s in stores if st[s[0]]]
+        if ranked:
+            top = [s for s in ranked if _pct(s[2]) == _pct(ranked[0][2])]
+            if len(top) == 1:
+                lead = f"{top[0][0]} shows the highest headline Rakuten rate among the {n} {phrase} we read, {_say(top[0][2])}"
+            else:
+                shown = [s[0] for s in top[:4]] + ([f"{len(top) - 4} more"] if len(top) > 4 else [])
+                lead = (f"{listing(shown)} share the highest headline Rakuten rate among the {n} {phrase} we read, "
+                        + (_say(top[0][2]) if len({s[2] for s in top}) == 1 else f"{_pct(top[0][2]):g}% (for some of them an \"up to\" rate)"))
+        else:
+            lead = f"None of the {n} {phrase} we read shows a percentage rate on Rakuten"
+        s1 = f"On {long(last)}, {lead[0].lower() + lead[1:] if lead.startswith('None') else lead}."
+        first = min(STORE_HISTORY[s[4]][0][0] for s in stores)
+        num = lambda k: "None" if k == 0 else str(k)
+        s2 = (f"{num(len(highs))} of the {n} {'are' if len(highs) > 1 else 'is'} at the highest rate of our own daily readings since "
+              f"{long(first)}, and {num(len(flats)).lower()} {'have' if len(flats) > 1 else 'has'} shown the same rate on every day read.")
+        title = f"Highest Rakuten cash back at {phrase} today, read every morning"
+        desc = s1 + f" {num(len(highs))} of {n} {'are' if len(highs) > 1 else 'is'} at the highest reading since {nice(first)}."
+
+        def name_html(s):
+            if s[1] and (ROOT / "content" / (s[1] + ".md")).exists():
+                return f'<a href="{BASE}{s[1]}/">{esc(s[0])}</a>'
+            return esc(s[0])
+
+        def stand(s):
+            return st[s[0]][1].replace("That is the", "The").replace("It showed", "Showed") if st[s[0]] else "Fewer than three daily readings so far."
+
+        yday = lambda s: s[3] if s[3] else "Not read"
+        trs = "".join(f"<tr><td>{name_html(s)}</td><td>{esc(s[2])}</td><td>{esc(yday(s))}</td><td>{esc(stand(s))}</td></tr>" for s in stores)
+        both = [s for s in stores if s[3] and _pct(s[2]) is not None and _pct(s[3]) is not None]
+        ups = [s for s in both if _pct(s[2]) > _pct(s[3])]
+        downs = [s for s in both if _pct(s[2]) < _pct(s[3])]
+        moved = lambda g: listing(f"{s[0]} ({_say(s[3])} to {_say(s[2])})" for s in g)
+        if not prev or not both:
+            a3 = f"There is no reading from the day before {long(last)} to compare with."
+        elif not ups and not downs:
+            a3 = f"No. All {len(both)} of these stores read on both {nice(prev)} and {nice(last)} showed the same headline rate on both days."
+        else:
+            a3 = (f"Yes. Between {nice(prev)} and {nice(last)}, "
+                  + "; ".join(([f"{len(ups)} went up: {moved(ups)}"] if ups else []) + ([f"{len(downs)} went down: {moved(downs)}"] if downs else []))
+                  + (f". The other {len(both) - len(ups) - len(downs)} read on both days did not change." if len(both) > len(ups) + len(downs)
+                     else ". None of the stores read on both days kept its rate."))
+        one = phrase[:-1]
+        faq = [(f"Which {one} has the highest Rakuten cash back today?", s1 + " \"Up to\" means the top category at that store; most items earn less."),
+               (f"Which {phrase} are at their highest Rakuten rate today?",
+                (f"On {long(last)}, {len(highs)} of the {len(judged)} {phrase} with at least three daily readings showed the highest rate of our daily readings, which began {long(first)}: "
+                 f"{listing(f'{s[0]} ({_say(s[2])})' for s in highs)}." if highs else
+                 f"On {long(last)}, none of the {len(judged)} {phrase} with at least three daily readings was above its earlier readings.")
+                + f" {num(len(flats))} showed the same rate on every day read."),
+               (f"Did Rakuten rates at {phrase} change since yesterday?", a3)]
+        others = " &middot; ".join(f'<a href="{BASE}{o["path"]}">{esc(o["cat"].capitalize())}</a>' for o in CATEGORIES if o is not c)
+        body = f"""
+<p class="disclosure">This page contains a referral link. We earn points or cash if you sign up through it. <a href="{BASE}disclosure/">How we earn</a>.</p>
+<div class="answer"><p class="eyebrow">The short answer</p><p>{esc(s1)} {esc(s2)}</p></div>
+<p>This page is information, not financial advice. "Highest" here means the highest of our own daily readings, not the highest the store has ever paid. A rate can change within a day, "up to" rates apply to some categories only, and the rate shown when you activate is the one that counts.</p>
+<h2>Every {one} we read, by rate on {long(last)}</h2>
+<p>Sorted by today's headline rate, highest first. "None" means the store's Rakuten page showed no cash back that day.</p>
+<div class="tablewrap"><table><thead><tr><th>Store</th><th>Rate on {nice(last)}</th><th>{'Rate on ' + nice(prev) if prev else 'Day before'}</th><th>Against our daily readings</th></tr></thead><tbody>{trs}</tbody></table></div>
+<h2>How the readings are taken</h2>
+<p>Once a day a script opens each store's public page on rakuten.com and records the headline rate in the page title. The full file is on <a href="{BASE}rakuten-rate-history/">the rate history page</a>, today's rate at every store is on <a href="{BASE}rakuten-cash-back-rates-today-by-store/">Rakuten rates today, by store</a>, and <a href="{BASE}{HILO_PATH}">stores at their highest rate today</a> covers every kind of store at once.</p>
+<p>Other kinds of store: {others}</p>
+<h2>Quick answers</h2>
+{"".join(f"<p><strong>{esc(q)}</strong><br>{esc(a)}</p>" for q, a in faq)}
+<h2>Sources</h2>
+<ul><li><a rel="noopener" target="_blank" href="https://www.rakuten.com/stores">Rakuten: store pages (read daily)</a></li><li><a href="{BASE}data/rakuten-rates.csv">Our readings: rakuten-rates.csv</a></li></ul>
+{cta_html(["rakuten"])}"""
+        ld = [{"@context": "https://schema.org", "@type": "Article", "headline": title, "description": desc,
+               "dateModified": last, "datePublished": CAT_PUBLISHED, "mainEntityOfPage": SITE + path,
+               "author": {"@type": "Organization", "name": NAME, "url": SITE + "about/"},
+               "publisher": {"@type": "Organization", "name": NAME, "url": SITE}},
+              {"@context": "https://schema.org", "@type": "FAQPage",
+               "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faq]}]
+        content = (f'<div class="wrap narrow"><nav class="crumbs" aria-label="Breadcrumb"><a href="{BASE}">Home</a> <span>/</span> '
+                   f'<a href="{BASE}rakuten/">Rakuten</a></nav><article class="prose"><h1>{esc(title)}</h1>'
+                   f'<p class="meta"><span>Rates read {long(last)}</span><span><a href="{BASE}how-we-check-facts/">How we check facts</a></span></p>'
+                   f'{mini_cta(["rakuten"])}{body}</article></div>')
+        write(path + "index.html", layout(f"{title} | {NAME}", desc, content, path,
+                                          "".join(f'<script type="application/ld+json">{json.dumps(x)}</script>' for x in ld)
+                                          + f'<link rel="alternate" type="text/markdown" href="{BASE}{path}index.md">', og_type="article"))
+        write(path + "index.md",
+              f"# {title}\n\nSource: {SITE}{path}\nRates read: {last}\nPublisher: {NAME} (independent; this page ends with a disclosed referral link)\n\n"
+              f"{s1} {s2}\n\n## Every {one} we read, by rate on {long(last)}\n\n"
+              f"| Store | Rate on {nice(last)} | {'Rate on ' + nice(prev) if prev else 'Day before'} | Against our daily readings |\n|---|---|---|---|\n"
+              + "\n".join(f"| {s[0]} | {s[2]} | {yday(s)} | {stand(s)} |" for s in stores)
+              + "\n\n## Quick answers\n\n" + "\n\n".join(f"**{q}**\n{a}" for q, a in faq) + "\n")
+        built.append((title, desc, path))
+    return built
+
+
 def _first_published():
     """slug -> the day its content file first entered the repository (so datePublished stays put)."""
     out = {}
@@ -212,7 +378,7 @@ def home_rates_html():
             f'<a href="{BASE}{AFTER_PATH}">Rates after Cyber Monday</a> &middot; '
             f'<a href="{BASE}rakuten-rate-history/">Every reading since November 24</a> &middot; '
             f'<a href="{BASE}how-does-rakuten-work-step-by-step/">How Rakuten works, before you join</a></p>'
-            f'{mini_cta(["rakuten"])}</div></section>')
+            f'{category_links_html()}{mini_cta(["rakuten"])}</div></section>')
 
 
 HILO_PATH = "rakuten-stores-at-highest-rate-today/"
@@ -1300,7 +1466,8 @@ b.addEventListener('click',function(){{try{{localStorage.setItem('wtf_noga','1')
     hilo = hilo_page()
     after = after_page()
     card = card_offer_page()
-    statics = (["rakuten-rate-history/"] if has_hist else []) + ([HILO_PATH] if hilo else []) + ([AFTER_PATH] if after else []) + ([CARD_PATH] if card else []) + ["", "offers/", "fee-calculator/", "about/", "how-we-check-facts/", "disclosure/", "privacy/", "cookies/", "contact/"] + [t["slug"] + "/" for k, t in TOPICS.items() if k in LIVE_TOPICS]
+    cats = category_pages()
+    statics = [c[2] for c in cats] + (["rakuten-rate-history/"] if has_hist else []) + ([HILO_PATH] if hilo else []) + ([AFTER_PATH] if after else []) + ([CARD_PATH] if card else []) + ["", "offers/", "fee-calculator/", "about/", "how-we-check-facts/", "disclosure/", "privacy/", "cookies/", "contact/"] + [t["slug"] + "/" for k, t in TOPICS.items() if k in LIVE_TOPICS]
     urls = [(u, today) for u in statics] + [(p["slug"] + "/", p.get("checked", today)) for p in pages]
     sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(
         f"<url><loc>{SITE}{u}</loc><lastmod>{d}</lastmod></url>\n" for u, d in urls) + "</urlset>\n"
@@ -1321,6 +1488,10 @@ b.addEventListener('click',function(){{try{{localStorage.setItem('wtf_noga','1')
         llms += f"- [{hilo[0]}]({SITE}{HILO_PATH}): {hilo[1]} Rebuilt every day from the same readings.\n\n"
     if after:
         llms += f"- [{after[0]}]({SITE}{AFTER_PATH}): {after[1]} Rebuilt every day from the same readings.\n\n"
+    for c in cats:
+        llms += f"- [{c[0]}]({SITE}{c[2]}): {c[1]} Rebuilt every day from the same readings.\n"
+    if cats:
+        llms += "\n"
     if card:
         llms += f"- [{card[0]}]({SITE}{CARD_PATH}): {card[1]} Rebuilt every day from a new reading.\n\n"
     llms += f"## About\n\n- [Current referral offers]({SITE}offers/)\n- [Annual fee calculator]({SITE}fee-calculator/)\n- [How we check facts]({SITE}how-we-check-facts/)\n- [How we earn]({SITE}disclosure/)\n"
