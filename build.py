@@ -9,6 +9,7 @@ from pathlib import Path
 
 import markdown
 
+import extras_search
 import og
 
 ROOT = Path(__file__).parent
@@ -1667,6 +1668,7 @@ def layout(title, description, content, path, extra_head="", noindex=False, og_t
 <header class="site"><div class="wrap bar">
 <a class="brand" href="{BASE}">{LOGO}<span>{NAME}</span></a>
 <nav aria-label="Topics">{topic_nav}<a class="navoffers" href="{BASE}offers/">Offers</a></nav>
+{extras_search.header_html(path)}
 </div></header>
 <main id="main">
 {content}
@@ -1915,6 +1917,7 @@ def store_page(slug):
                f'<a href="{BASE}rakuten/">Rakuten</a></nav><article class="prose"><h1>{esc(title)}</h1>'
                f'<p class="meta"><span>Rates read {long(last)}</span><span><a href="{BASE}how-we-check-facts/">How we check facts</a></span></p>'
                f'{body}</article></div>')
+    content = extras_search.watch_hook(content)
     write(path + "index.html", layout(f"{title} | {NAME}", desc, content, path,
                                       "".join(f'<script type="application/ld+json">{json.dumps(x)}</script>' for x in ld)
                                       + f'<link rel="alternate" type="text/markdown" href="{BASE}{path}index.md">'
@@ -2991,6 +2994,7 @@ b.addEventListener('click',function(){{try{{localStorage.setItem('wtf_noga','1')
     changes = changes_page()
     bfpage = befrugal_page()
     changes_feed()
+    extras_search.write_pages()
     stores = sorted((g["store"].lower(), sl, r) for sl, g in GENERATED.items() if (r := store_page(sl)))
     statics = ([SALE_PATH] if sale else []) + ([CHANGES_PATH] if changes else []) + ([BF_PATH] if bfpage else []) + [c[2] for c in cats] + (["rakuten-rate-history/"] if has_hist else []) + ([HILO_PATH] if hilo else []) + ([AFTER_PATH] if after else []) + ([CARD_PATH] if card else []) + ["", "offers/", "fee-calculator/", "about/", "how-we-check-facts/", "disclosure/", "privacy/", "cookies/", "contact/"] + [t["slug"] + "/" for k, t in TOPICS.items() if k in LIVE_TOPICS]
     write_open_data()
