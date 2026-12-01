@@ -27,5 +27,12 @@
     "button": "Join TopCashback",
     "offer": "TopCashback is free to join. When checked on November 24, 2026, its refer-a-friend page stated no joining bonus for the new member through this link. Offers change, so read the page.",
     "we_get": "This is our refer-a-friend link. If you join through it and earn $10 in cash back within 180 days, the person who runs this site gets a bonus from TopCashback."
+  },
+  "befrugal": {
+    "name": "BeFrugal",
+    "url": "https://www.befrugal.com/rs/GUKTISH/",
+    "button": "Join BeFrugal",
+    "offer": "BeFrugal is free to join. When checked on December 1, 2026, its refer-a-friend page said a new member referred through a link gets a $10 sign-up bonus once they earn $10 in cash back. Offers change, so read the page.",
+    "we_get": "This is our refer-a-friend link. If you join through it and earn $10 in cash back within 365 days, the person who runs this site gets a $45 bonus from BeFrugal."
   }
 }
