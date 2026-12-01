@@ -325,6 +325,95 @@ def category_pages():
     return built
 
 
+# Store pages built from the readings alone, for tracked stores that have no hand-written page in content/.
+# They are released a few a day, highest rate first, and a released page is never taken back.
+STORE_PAGES_PER_DAY = 12
+RELEASE_FILE = ROOT / "research" / "store-page-release.json"
+
+
+def _gen_slug(name):
+    """The page slug for a store that has none in rates.STORES, in the same form as the hand-written ones."""
+    t = name.lower().replace(" & ", " and ").replace("&", "").replace("'", "")
+    return "rakuten-" + re.sub(r"[^a-z0-9]+", "-", t).strip("-") + "-cash-back-how-it-works"
+
+
+def _store_index():
+    """store name -> (page slug, key in STORE_HISTORY, Rakuten store address) for every store in rates.STORES."""
+    out = {}
+    try:
+        import rates as _rates
+        shared = {s[2] for s in _rates.STORES if sum(1 for x in _rates.STORES if x[2] == s[2]) > 1}
+        for name, addr, sl in _rates.STORES:
+            out[name] = (sl or _gen_slug(name), sl + "#" + name if sl in shared else sl, addr)
+    except Exception:
+        pass
+    return out
+
+
+STORE_INDEX = _store_index()
+
+
+def _has_content(slug):
+    return bool(slug) and (ROOT / "content" / (slug + ".md")).exists()
+
+
+def _released():
+    """slug -> {store, addr, key, released} for each generated store page released so far (research/store-page-release.json).
+    A store that has since been given a hand-written page is left out: the hand-written page takes the address."""
+    try:
+        days = json.loads(RELEASE_FILE.read_text())
+    except Exception:
+        days = {}
+    out = {}
+    for name, (sl, key, addr) in STORE_INDEX.items():
+        if sl in days and not _has_content(sl):
+            out[sl] = {"store": name, "addr": addr, "key": key, "released": days[sl]}
+    return out
+
+
+GENERATED = _released()
+
+
+def release_store_pages():
+    """Releases more generated store pages, up to STORE_PAGES_PER_DAY for today, the highest rate in the newest reading
+    first. Writes research/store-page-release.json only when something was added. Returns the slugs released now."""
+    today = str(date.today())
+    try:
+        days = json.loads(RELEASE_FILE.read_text())
+    except Exception:
+        days = {}
+    room = STORE_PAGES_PER_DAY - sum(1 for d in days.values() if d == today)
+    newest = max((h[-1][0] for h in STORE_HISTORY.values() if h), default=None)
+    wait = []
+    for name, (sl, key, addr) in STORE_INDEX.items():
+        h = STORE_HISTORY.get(key, [])
+        if sl in days or _has_content(sl) or not h or h[-1][0] != newest:
+            continue
+        n = _pct(h[-1][1])
+        wait.append((-(0.5 if n is None else n), name.lower(), sl))   # a dollar amount ranks under every percentage
+    new = [sl for _, _, sl in sorted(wait)[:max(0, room)]]
+    if new:
+        days.update({sl: today for sl in new})
+        RELEASE_FILE.write_text(json.dumps(dict(sorted(days.items(), key=lambda kv: (kv[1], kv[0]))), indent=1) + "\n")
+        GENERATED.clear()
+        GENERATED.update(_released())
+    return new
+
+
+def page_slug(store):
+    """The slug of the page a store name should link to (hand-written, or a released generated one), or ''."""
+    sl = STORE_INDEX.get(store, ("",))[0]
+    return sl if _has_content(sl) or sl in GENERATED else ""
+
+
+def key_slug(key):
+    """The same for a key of STORE_HISTORY."""
+    sl = key.split("#")[0]
+    if _has_content(sl):
+        return sl
+    return page_slug(key.split("#")[1]) if "#" in key else ""
+
+
 def _first_published():
     """slug -> the day its content file first entered the repository (so datePublished stays put)."""
     out = {}
@@ -351,7 +440,12 @@ def home_rates_html():
     """Home page block: the ten highest Rakuten rates in today's reading, with where each stands, and the join button."""
     if not STORE_RATES:
         return ""
-    rows = [(n, slug, store, rate) for slug, (store, rate, _) in STORE_RATES.items() if (n := _pct(rate))]
+    rows = [(n, slug, store, rate) for slug, (store, rate, _) in STORE_RATES.items() if slug and (n := _pct(rate))]
+    day = next(iter(STORE_RATES.values()))[2]
+    for slug, g in GENERATED.items():
+        h = STORE_HISTORY.get(g["key"], [])
+        if h and h[-1][0] == day and (n := _pct(h[-1][1])):
+            rows.append((n, slug, g["store"], h[-1][1]))
     seen, top = set(), []
     for n, slug, store, rate in sorted(rows, key=lambda r: (-r[0], r[2])):
         if store in seen:
@@ -365,7 +459,7 @@ def home_rates_html():
     d = date.fromisoformat(next(iter(STORE_RATES.values()))[2])
     word = {"high": "Highest we have read", "low": "Lowest we have read", "mid": "Below its high", "flat": "Unchanged"}
     def stand(slug):
-        st = standing(slug)
+        st = standing(GENERATED[slug]["key"] if slug in GENERATED else slug)
         return word[st[0]] if st else "New reading"
     trs = "".join(f'<tr><td><a href="{BASE}{slug}/">{esc(store)}</a></td><td>{esc(rate)}</td><td>{stand(slug)}</td></tr>'
                   for slug, store, rate in top)
@@ -407,8 +501,8 @@ def hilo_page():
         hi_d, hi_r = [(d, r) for (d, r), x in zip(h, nums) if x == hi][-1]
         lo_r = [r for (d, r), x in zip(h, nums) if x == min(nums)][-1]
         store = esc(name.get(sl, sl))
-        if (ROOT / "content" / (sl + ".md")).exists():
-            store = f'<a href="{BASE}{sl}/">{store}</a>'
+        if key_slug(key):
+            store = f'<a href="{BASE}{key_slug(key)}/">{store}</a>'
         groups[st[0]].append((-nums[-1], name.get(sl, sl).lower(), store, h[-1][1], hi_r, hi_d, lo_r, len(h)))
         last = max(last or h[-1][0], h[-1][0])
         first = min(first or h[0][0], h[0][0])
@@ -696,8 +790,8 @@ def after_page():
         sl = key.split("#")[0]
         nm = key.split("#")[1] if "#" in key else name.get(sl, sl)
         label = esc(nm)
-        if sl and (ROOT / "content" / (sl + ".md")).exists():
-            label = f'<a href="{BASE}{sl}/">{label}</a>'
+        if key_slug(key):
+            label = f'<a href="{BASE}{key_slug(key)}/">{label}</a>'
         rows.append((nm, label, v))
         last = max(last, h[-1][0])
     if len(rows) < 10:
@@ -866,8 +960,8 @@ def holiday_grid_html():
         else:
             same += 1; note = "same"
         store = esc(name.get(sl, sl))
-        if (ROOT / "content" / (sl + ".md")).exists():
-            store = f'<a href="{BASE}{sl}/">{store}</a>'
+        if key_slug(key):
+            store = f'<a href="{BASE}{key_slug(key)}/">{store}</a>'
         cells = "".join(f"<td>{esc(v.get(d, '-'))}</td>" for d in days)
         rows.append((-(b if b is not None else -1), name.get(sl, sl).lower(), f"<tr><td>{store}</td>{cells}<td>{note}</td></tr>"))
     n_first = sum(1 for r in rows if r[2].endswith("<td>first reading</td></tr>"))
@@ -1196,6 +1290,118 @@ def card_offer_page():
     return title, desc
 
 
+def store_page(slug):
+    """One released store's page, from its readings in research/rakuten-rates.csv and nothing else: today's rate, where it
+    stands among our readings, every reading, and three answers worked out from them. Rebuilt on every build."""
+    g = GENERATED[slug]
+    store, h = g["store"], STORE_HISTORY.get(g["key"], [])
+    if not h:
+        return False
+    path = slug + "/"
+    nice = lambda d: date.fromisoformat(d).strftime("%b %-d")
+    long = lambda d: date.fromisoformat(d).strftime("%B %-d, %Y")
+    shown = lambda r: "no cash back" if r == "None" else _say(r) + " cash back"
+    (first, _), (last, rate), n = h[0], h[-1], len(h)
+    low = "none" if rate == "None" else _say(rate)
+    rates_seen = {r for _, r in h}
+    st = standing(g["key"])
+    if n == 1:
+        stand = "That is our first reading of this store."
+    elif rates_seen == {"None"}:
+        stand = f"It showed no cash back on all {n} days we read it since {nice(first)}."
+    elif len(rates_seen) == 1:
+        stand = f"It showed the same headline rate on all {n} days we read it since {nice(first)}."
+    elif st:
+        stand = st[1]
+    else:
+        stand = f"Our {n} daily readings since {nice(first)} are in the table below."
+    run = n - 1
+    while run > 0 and h[run - 1][1] == rate:
+        run -= 1
+    changes = sum(1 for i in range(1, n) if h[i][1] != h[i - 1][1])
+    nums = [_pct(r) for _, r in h]
+    title = f"Rakuten {store} cash back today: {low}, read every morning"
+    desc = (f"Rakuten's page for {store} showed {shown(rate)} on {long(last)}. Every daily reading since {nice(first)}, "
+            f"with the highest and the lowest.")
+    answer = f"On {long(last)}, Rakuten's page for {store} showed {shown(rate)}. {stand}"
+    trs = ""
+    for i in range(n - 1, -1, -1):
+        d, r = h[i]
+        note = "first reading" if i == 0 else ("same as the day before" if r == h[i - 1][1] else f"was {'none' if h[i - 1][1] == 'None' else _say(h[i - 1][1])}")
+        trs += f"<tr><td>{long(d)}</td><td>{esc(r)}</td><td>{esc(note)}</td></tr>"
+    if len(rates_seen) == 1:
+        a_high = (f"{'Our one reading, on ' + long(first) + ',' if n == 1 else f'Every one of our {n} daily readings since {long(first)}'} "
+                  f"showed {shown(rate)}, so there is no higher or lower reading to compare.")
+    elif all(x is not None for x in nums):
+        hi_d, hi_r = [(d, r) for (d, r), x in zip(h, nums) if x == max(nums)][-1]
+        lo_d, lo_r = [(d, r) for (d, r), x in zip(h, nums) if x == min(nums)][-1]
+        a_high = (f"The highest of our {n} daily reading{'' if n == 1 else 's'} since {long(first)} is {shown(hi_r)}, last seen {long(hi_d)}. "
+                  + (f"The lowest is {shown(lo_r)}, last seen {long(lo_d)}." if max(nums) != min(nums) else "It showed nothing lower in that time."))
+    else:
+        seen = []
+        for _, r in h:
+            if r not in seen:
+                seen.append(r)
+        a_high = (f"Our {n} daily reading{'' if n == 1 else 's'} since {long(first)} showed {', then '.join(shown(r) for r in seen)}. "
+                  f"A dollar amount and a percentage cannot be ranked against each other, so no highest is given.")
+    a_change = (f"In {n} daily reading{'' if n == 1 else 's'} since {long(first)}, the headline changed {changes} time{'' if changes == 1 else 's'}. "
+                + (f"It has shown {shown(rate)} on every reading." if run == 0 else f"It has shown {shown(rate)} since {long(h[run][0])}."))
+    faq = [(f"What is the Rakuten cash back rate at {store} today?", answer),
+           (f"What is the highest Rakuten rate {store} has shown?", a_high),
+           (f"How often does the Rakuten rate at {store} change?", a_change)]
+    src = f"https://www.rakuten.com/{g['addr']}"
+    if rate == "None":
+        how = (f"<p>While Rakuten's page for {esc(store)} shows no cash back, there is nothing to activate there. If a rate appears, it will be in the "
+               f"table above after the next morning reading. The store's page on Rakuten is the one that counts, so look at it before you buy.</p>")
+    else:
+        cat = ('The headline says "up to", so it is the top rate and some categories earn less.' if rate.startswith("Up to")
+               else "The headline is a single figure, but Rakuten can list a different rate for some categories.")
+        how = (f"<ul><li><strong>Activate first.</strong> Start from {esc(store)}'s page on Rakuten before you buy, then check out in the same visit. "
+               f'The steps are on <a href="{BASE}how-does-rakuten-work-step-by-step/">how Rakuten works, step by step</a>.</li>'
+               f"<li><strong>The rate can differ by category.</strong> {cat} We record the headline only.</li>"
+               f"<li><strong>The store's page on Rakuten is the one that counts.</strong> We read it once a day and a rate can change within a day, "
+               f"so the rate shown there when you activate is the one that applies.</li></ul>")
+    body = f"""
+<p class="disclosure">This page contains a referral link. We earn points or cash if you sign up through it. <a href="{BASE}disclosure/">How we earn</a>.</p>
+<div class="answer"><p class="eyebrow">The short answer</p><p>{esc(answer)}</p></div>
+{mini_cta(["rakuten"])}
+<p>This page is information, not financial advice. It is built from our own daily readings of the headline rate on Rakuten's page for {esc(store)} and says nothing else about the store. "Highest" and "lowest" mean among those readings, the first of which was {long(first)}.</p>
+<h2>Every reading of {esc(store)}</h2>
+<div class="tablewrap"><table><thead><tr><th>Day read</th><th>Headline rate</th><th>Change</th></tr></thead><tbody>{trs}</tbody></table></div>
+<p>"None" means the page showed no cash back that day. A day is missing when the page could not be read. Today's rate at every store is on <a href="{BASE}rakuten-cash-back-rates-today-by-store/">Rakuten rates today, by store</a>, and <a href="{BASE}{HILO_PATH}">stores at their highest rate today</a> shows where each one stands. The full file is on <a href="{BASE}rakuten-rate-history/">the rate history page</a>.</p>
+<h2>How to get it</h2>
+{how}
+<h2>Quick answers</h2>
+{"".join(f"<p><strong>{esc(q)}</strong><br>{esc(a)}</p>" for q, a in faq)}
+<h2>Sources</h2>
+<ul><li><a rel="noopener" target="_blank" href="{src}">Rakuten: {esc(store)} store page (read daily)</a></li><li><a href="{BASE}data/rakuten-rates.csv">Our readings: rakuten-rates.csv</a></li></ul>
+{cta_html(["rakuten"])}"""
+    ld = [{"@context": "https://schema.org", "@type": "Article", "headline": title, "description": desc,
+           "dateModified": last, "datePublished": min(g["released"], last), "mainEntityOfPage": SITE + path,
+           "author": {"@type": "Organization", "name": NAME, "url": SITE + "about/"},
+           "publisher": {"@type": "Organization", "name": NAME, "url": SITE}},
+          {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
+              {"@type": "ListItem", "position": 1, "name": "Home", "item": SITE},
+              {"@type": "ListItem", "position": 2, "name": TOPICS["rakuten"]["label"], "item": SITE + TOPICS["rakuten"]["slug"] + "/"},
+              {"@type": "ListItem", "position": 3, "name": title, "item": SITE + path}]},
+          {"@context": "https://schema.org", "@type": "FAQPage",
+           "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faq]}]
+    content = (f'<div class="wrap narrow"><nav class="crumbs" aria-label="Breadcrumb"><a href="{BASE}">Home</a> <span>/</span> '
+               f'<a href="{BASE}rakuten/">Rakuten</a></nav><article class="prose"><h1>{esc(title)}</h1>'
+               f'<p class="meta"><span>Rates read {long(last)}</span><span><a href="{BASE}how-we-check-facts/">How we check facts</a></span></p>'
+               f'{body}</article></div>')
+    write(path + "index.html", layout(f"{title} | {NAME}", desc, content, path,
+                                      "".join(f'<script type="application/ld+json">{json.dumps(x)}</script>' for x in ld)
+                                      + f'<link rel="alternate" type="text/markdown" href="{BASE}{path}index.md">', og_type="article"))
+    md_text = (f"# {title}\n\nSource: {SITE}{path}\nRates read: {last}\nPublisher: {NAME} (independent; this page carries a disclosed referral link)\n\n"
+               f"{answer}\n\n## Every reading of {store}\n\n| Day read | Headline rate |\n|---|---|\n"
+               + "\n".join(f"| {d} | {r} |" for d, r in reversed(h))
+               + "\n\n## Quick answers\n\n" + "\n\n".join(f"**{q}**\n{a}" for q, a in faq)
+               + f"\n\n## Sources\n\n- Rakuten: {store} store page (read daily): {src}\n- Our readings: {SITE}data/rakuten-rates.csv\n")
+    write(path + "index.md", md_text)
+    return title, desc, last, md_text
+
+
 def rate_history_page():
     """One page with every store's readings, plus the raw file, so the history can be cited and linked."""
     import csv
@@ -1223,8 +1429,8 @@ def rate_history_page():
         changes = sum(1 for i in range(1, len(h)) if h[i][1] != h[i - 1][1])
         hi = max(h, key=lambda x: num(x[1]))
         name = esc(store)
-        if slug.get(store) and (ROOT / "content" / (slug[store] + ".md")).exists():
-            name = f'<a href="{BASE}{slug[store]}/">{name}</a>'
+        if page_slug(store):
+            name = f'<a href="{BASE}{page_slug(store)}/">{name}</a>'
         trs += (f"<tr><td>{name}</td><td>{esc(h[-1][1])}</td><td>{esc(hi[1])} ({nice(hi[0])})</td>"
                 f"<td>{esc(h[0][1])} ({nice(h[0][0])})</td><td>{changes}</td><td>{len(h)}</td></tr>")
     first, last = date.fromisoformat(days[0]), date.fromisoformat(days[-1])
@@ -1312,6 +1518,12 @@ def build():
         shutil.copy(extra, OUT / extra.name)
 
     pages = [parse(p) for p in sorted((ROOT / "content").glob("*.md"))]
+    release_store_pages()
+    for p in pages:
+        # rates.py writes this table and links only stores that have a slug of their own; link the released generated pages too
+        if p["slug"] == "rakuten-cash-back-rates-today-by-store":
+            for sl, g in GENERATED.items():
+                p["body"] = p["body"].replace(f'\n| {g["store"]} | ', f'\n| [{g["store"]}](/{sl}/) | ', 1)
     (OUT / "og").mkdir()
     (OUT / "pin").mkdir()
     shutil.copy(og.make("default", "Is that travel card or program worth the fee?", "Independent. Sourced. Dated."), OUT / "og" / "default.png")
@@ -1653,8 +1865,10 @@ b.addEventListener('click',function(){{try{{localStorage.setItem('wtf_noga','1')
     cats = category_pages()
     changes = changes_page()
     changes_feed()
+    stores = sorted((g["store"].lower(), sl, r) for sl, g in GENERATED.items() if (r := store_page(sl)))
     statics = ([CHANGES_PATH] if changes else []) + [c[2] for c in cats] + (["rakuten-rate-history/"] if has_hist else []) + ([HILO_PATH] if hilo else []) + ([AFTER_PATH] if after else []) + ([CARD_PATH] if card else []) + ["", "offers/", "fee-calculator/", "about/", "how-we-check-facts/", "disclosure/", "privacy/", "cookies/", "contact/"] + [t["slug"] + "/" for k, t in TOPICS.items() if k in LIVE_TOPICS]
     urls = [(u, today) for u in statics] + [(p["slug"] + "/", p.get("checked", today)) for p in pages]
+    urls += [(sl + "/", r[2]) for _, sl, r in stores]
     sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(
         f"<url><loc>{SITE}{u}</loc><lastmod>{d}</lastmod></url>\n" for u, d in urls) + "</urlset>\n"
     write("sitemap.xml", sm)
@@ -1682,12 +1896,15 @@ b.addEventListener('click',function(){{try{{localStorage.setItem('wtf_noga','1')
         llms += "\n"
     if card:
         llms += f"- [{card[0]}]({SITE}{CARD_PATH}): {card[1]} Rebuilt every day from a new reading.\n\n"
+    if stores:
+        llms += ("## Rakuten rate today, by store\n\nBuilt every day from the same readings, one store a page.\n\n"
+                 + "".join(f"- [{r[0]}]({SITE}{sl}/): {r[1]}\n" for _, sl, r in stores) + "\n")
     llms += f"## About\n\n- [Current referral offers]({SITE}offers/)\n- [Annual fee calculator]({SITE}fee-calculator/)\n- [How we check facts]({SITE}how-we-check-facts/)\n- [How we earn]({SITE}disclosure/)\n"
     llms += f"\nFull text of every page in one file: {SITE}llms-full.txt. Each page also has a Markdown copy at its URL plus index.md.\n"
     write("llms.txt", llms)
-    write("llms-full.txt", f"# {NAME}: full text\n\n> {TAGLINE}\n\n" + "\n---\n\n".join(page_md(p) for p in pages))
+    write("llms-full.txt", f"# {NAME}: full text\n\n> {TAGLINE}\n\n" + "\n---\n\n".join([page_md(p) for p in pages] + [r[3] for _, _, r in stores]))
     (ROOT / "urls.txt").write_text("\n".join(SITE + u for u, _ in urls) + "\n")
-    print(f"built {len(pages)} pages -> {OUT}")
+    print(f"built {len(pages)} pages and {len(stores)} store pages from the readings -> {OUT}")
 
 
 if __name__ == "__main__":

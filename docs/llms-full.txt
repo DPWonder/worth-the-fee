@@ -14143,31 +14143,31 @@ This page is information, not financial advice. Rates change daily, and sometime
 | Store | Headline rate | Since last reading |
 |---|---|---|
 | [Kate Spade](/rakuten-kate-spade-cash-back-how-it-works/) | 20% | Same |
-| Men's Wearhouse | 17% | Was 20% |
+| [Men's Wearhouse](/rakuten-mens-wearhouse-cash-back-how-it-works/) | 17% | Was 20% |
 | [Carter's](/rakuten-carters-cash-back-how-it-works/) | 15% | Was 20% |
 | [Neiman Marcus](/rakuten-neiman-marcus-cash-back-how-it-works/) | Up to 15% | Was up to 20% |
 | [PetSmart](/rakuten-petsmart-cash-back-how-it-works/) | 15% | Was 20% |
 | [Skechers](/rakuten-skechers-cash-back-how-it-works/) | 15% | Was 20% |
 | [Under Armour](/rakuten-under-armour-cash-back-how-it-works/) | 15% | Same |
-| Tory Burch | 12% | Was 15% |
+| [Tory Burch](/rakuten-tory-burch-cash-back-how-it-works/) | 12% | Was 15% |
 | [Viator](/rakuten-viator-cash-back-how-it-works/) | 11% | Was 15% |
 | [Academy Sports](/rakuten-academy-sports-cash-back-how-it-works/) | 10% | Was 15% |
 | [Ace Hardware](/rakuten-ace-hardware-cash-back-how-it-works/) | 10% | Was 15% |
 | [Adidas](/rakuten-adidas-cash-back-how-it-works/) | Up to 10% | Was up to 15% |
-| Backcountry | 10% | Was 15% |
-| Belk | 10% | Was 15% |
+| [Backcountry](/rakuten-backcountry-cash-back-how-it-works/) | 10% | Was 15% |
+| [Belk](/rakuten-belk-cash-back-how-it-works/) | 10% | Was 15% |
 | [Bloomingdale's](/rakuten-bloomingdales-cash-back-how-it-works/) | 10% | Was 15% |
-| Bluemercury | 10% | Was 15% |
-| Brooks Brothers | 10% | Was 15% |
-| Cabela's | 10% | Was 3% |
-| Champs Sports | 10% | Was 15% |
+| [Bluemercury](/rakuten-bluemercury-cash-back-how-it-works/) | 10% | Was 15% |
+| [Brooks Brothers](/rakuten-brooks-brothers-cash-back-how-it-works/) | 10% | Was 15% |
+| [Cabela's](/rakuten-cabelas-cash-back-how-it-works/) | 10% | Was 3% |
+| [Champs Sports](/rakuten-champs-sports-cash-back-how-it-works/) | 10% | Was 15% |
 | [Chewy](/rakuten-chewy-cash-back-how-it-works/) | 10% | Was 15% |
-| Clinique | 10% | Was 15% |
-| Cole Haan | 10% | Was 15% |
-| Crate & Barrel | Up to 10% | Was up to 15% |
+| [Clinique](/rakuten-clinique-cash-back-how-it-works/) | 10% | Was 15% |
+| [Cole Haan](/rakuten-cole-haan-cash-back-how-it-works/) | 10% | Was 15% |
+| [Crate & Barrel](/rakuten-crate-and-barrel-cash-back-how-it-works/) | Up to 10% | Was up to 15% |
 | [Crocs](/rakuten-crocs-cash-back-how-it-works/) | 10% | Was 15% |
 | [CVS](/rakuten-cvs-cash-back-how-it-works/) | 10% | Was 3% |
-| Dermstore | 10% | Was 20% |
+| [Dermstore](/rakuten-dermstore-cash-back-how-it-works/) | 10% | Was 20% |
 | Disney Store | 10% | Was 15% |
 | [DSW](/rakuten-dsw-cash-back-how-it-works/) | 10% | Was 15% |
 | [Dyson](/rakuten-dyson-cash-back-how-it-works/) | 10% | Was 20% |
@@ -24965,3 +24965,411 @@ Rakuten says it is the base percentage set when the store joined, not necessaril
 - [Rakuten: Terms and conditions](https://www.rakuten.com/help/article/terms-conditions)
 - [Rakuten: Why didn't I earn cash back?](https://www.rakuten.com/help/article/why-didnt-i-earn-cash-back-360036367393)
 - [Worth the Fee: Rakuten rate readings (CSV)](https://itsworththefee.com/data/rakuten-rates.csv)
+
+---
+
+# Rakuten Backcountry cash back today: 10%, read every morning
+
+Source: https://itsworththefee.com/rakuten-backcountry-cash-back-how-it-works/
+Rates read: 2026-12-01
+Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
+
+On December 1, 2026, Rakuten's page for Backcountry showed 10% cash back. That is the lowest of our 3 daily readings since Nov 29; the highest was 15%, last seen Nov 30.
+
+## Every reading of Backcountry
+
+| Day read | Headline rate |
+|---|---|
+| 2026-12-01 | 10% |
+| 2026-11-30 | 15% |
+| 2026-11-29 | 12% |
+
+## Quick answers
+
+**What is the Rakuten cash back rate at Backcountry today?**
+On December 1, 2026, Rakuten's page for Backcountry showed 10% cash back. That is the lowest of our 3 daily readings since Nov 29; the highest was 15%, last seen Nov 30.
+
+**What is the highest Rakuten rate Backcountry has shown?**
+The highest of our 3 daily readings since November 29, 2026 is 15% cash back, last seen November 30, 2026. The lowest is 10% cash back, last seen December 1, 2026.
+
+**How often does the Rakuten rate at Backcountry change?**
+In 3 daily readings since November 29, 2026, the headline changed 2 times. It has shown 10% cash back since December 1, 2026.
+
+## Sources
+
+- Rakuten: Backcountry store page (read daily): https://www.rakuten.com/shop/backcountry
+- Our readings: https://itsworththefee.com/data/rakuten-rates.csv
+
+---
+
+# Rakuten Belk cash back today: 10%, read every morning
+
+Source: https://itsworththefee.com/rakuten-belk-cash-back-how-it-works/
+Rates read: 2026-12-01
+Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
+
+On December 1, 2026, Rakuten's page for Belk showed 10% cash back. That is the lowest of our 3 daily readings since Nov 29; the highest was 15%, last seen Nov 30.
+
+## Every reading of Belk
+
+| Day read | Headline rate |
+|---|---|
+| 2026-12-01 | 10% |
+| 2026-11-30 | 15% |
+| 2026-11-29 | 13% |
+
+## Quick answers
+
+**What is the Rakuten cash back rate at Belk today?**
+On December 1, 2026, Rakuten's page for Belk showed 10% cash back. That is the lowest of our 3 daily readings since Nov 29; the highest was 15%, last seen Nov 30.
+
+**What is the highest Rakuten rate Belk has shown?**
+The highest of our 3 daily readings since November 29, 2026 is 15% cash back, last seen November 30, 2026. The lowest is 10% cash back, last seen December 1, 2026.
+
+**How often does the Rakuten rate at Belk change?**
+In 3 daily readings since November 29, 2026, the headline changed 2 times. It has shown 10% cash back since December 1, 2026.
+
+## Sources
+
+- Rakuten: Belk store page (read daily): https://www.rakuten.com/shop/belk
+- Our readings: https://itsworththefee.com/data/rakuten-rates.csv
+
+---
+
+# Rakuten Bluemercury cash back today: 10%, read every morning
+
+Source: https://itsworththefee.com/rakuten-bluemercury-cash-back-how-it-works/
+Rates read: 2026-12-01
+Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
+
+On December 1, 2026, Rakuten's page for Bluemercury showed 10% cash back. That is the lowest of our 3 daily readings since Nov 29; the highest was 15%, last seen Nov 30.
+
+## Every reading of Bluemercury
+
+| Day read | Headline rate |
+|---|---|
+| 2026-12-01 | 10% |
+| 2026-11-30 | 15% |
+| 2026-11-29 | 15% |
+
+## Quick answers
+
+**What is the Rakuten cash back rate at Bluemercury today?**
+On December 1, 2026, Rakuten's page for Bluemercury showed 10% cash back. That is the lowest of our 3 daily readings since Nov 29; the highest was 15%, last seen Nov 30.
+
+**What is the highest Rakuten rate Bluemercury has shown?**
+The highest of our 3 daily readings since November 29, 2026 is 15% cash back, last seen November 30, 2026. The lowest is 10% cash back, last seen December 1, 2026.
+
+**How often does the Rakuten rate at Bluemercury change?**
+In 3 daily readings since November 29, 2026, the headline changed 1 time. It has shown 10% cash back since December 1, 2026.
+
+## Sources
+
+- Rakuten: Bluemercury store page (read daily): https://www.rakuten.com/shop/bluemercury
+- Our readings: https://itsworththefee.com/data/rakuten-rates.csv
+
+---
+
+# Rakuten Brooks Brothers cash back today: 10%, read every morning
+
+Source: https://itsworththefee.com/rakuten-brooks-brothers-cash-back-how-it-works/
+Rates read: 2026-12-01
+Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
+
+On December 1, 2026, Rakuten's page for Brooks Brothers showed 10% cash back. In our 3 daily readings since Nov 29 it has ranged from 2% to 15% (the high last seen Nov 30).
+
+## Every reading of Brooks Brothers
+
+| Day read | Headline rate |
+|---|---|
+| 2026-12-01 | 10% |
+| 2026-11-30 | 15% |
+| 2026-11-29 | 2% |
+
+## Quick answers
+
+**What is the Rakuten cash back rate at Brooks Brothers today?**
+On December 1, 2026, Rakuten's page for Brooks Brothers showed 10% cash back. In our 3 daily readings since Nov 29 it has ranged from 2% to 15% (the high last seen Nov 30).
+
+**What is the highest Rakuten rate Brooks Brothers has shown?**
+The highest of our 3 daily readings since November 29, 2026 is 15% cash back, last seen November 30, 2026. The lowest is 2% cash back, last seen November 29, 2026.
+
+**How often does the Rakuten rate at Brooks Brothers change?**
+In 3 daily readings since November 29, 2026, the headline changed 2 times. It has shown 10% cash back since December 1, 2026.
+
+## Sources
+
+- Rakuten: Brooks Brothers store page (read daily): https://www.rakuten.com/shop/brooksbrothers
+- Our readings: https://itsworththefee.com/data/rakuten-rates.csv
+
+---
+
+# Rakuten Cabela's cash back today: 10%, read every morning
+
+Source: https://itsworththefee.com/rakuten-cabelas-cash-back-how-it-works/
+Rates read: 2026-12-01
+Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
+
+On December 1, 2026, Rakuten's page for Cabela's showed 10% cash back. That is the highest of our 3 daily readings since Nov 29; the lowest was 3%, last seen Nov 30.
+
+## Every reading of Cabela's
+
+| Day read | Headline rate |
+|---|---|
+| 2026-12-01 | 10% |
+| 2026-11-30 | 3% |
+| 2026-11-29 | 3% |
+
+## Quick answers
+
+**What is the Rakuten cash back rate at Cabela's today?**
+On December 1, 2026, Rakuten's page for Cabela's showed 10% cash back. That is the highest of our 3 daily readings since Nov 29; the lowest was 3%, last seen Nov 30.
+
+**What is the highest Rakuten rate Cabela's has shown?**
+The highest of our 3 daily readings since November 29, 2026 is 10% cash back, last seen December 1, 2026. The lowest is 3% cash back, last seen November 30, 2026.
+
+**How often does the Rakuten rate at Cabela's change?**
+In 3 daily readings since November 29, 2026, the headline changed 1 time. It has shown 10% cash back since December 1, 2026.
+
+## Sources
+
+- Rakuten: Cabela's store page (read daily): https://www.rakuten.com/shop/cabelas
+- Our readings: https://itsworththefee.com/data/rakuten-rates.csv
+
+---
+
+# Rakuten Champs Sports cash back today: 10%, read every morning
+
+Source: https://itsworththefee.com/rakuten-champs-sports-cash-back-how-it-works/
+Rates read: 2026-12-01
+Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
+
+On December 1, 2026, Rakuten's page for Champs Sports showed 10% cash back. That is the lowest of our 3 daily readings since Nov 29; the highest was 15%, last seen Nov 30.
+
+## Every reading of Champs Sports
+
+| Day read | Headline rate |
+|---|---|
+| 2026-12-01 | 10% |
+| 2026-11-30 | 15% |
+| 2026-11-29 | 12% |
+
+## Quick answers
+
+**What is the Rakuten cash back rate at Champs Sports today?**
+On December 1, 2026, Rakuten's page for Champs Sports showed 10% cash back. That is the lowest of our 3 daily readings since Nov 29; the highest was 15%, last seen Nov 30.
+
+**What is the highest Rakuten rate Champs Sports has shown?**
+The highest of our 3 daily readings since November 29, 2026 is 15% cash back, last seen November 30, 2026. The lowest is 10% cash back, last seen December 1, 2026.
+
+**How often does the Rakuten rate at Champs Sports change?**
+In 3 daily readings since November 29, 2026, the headline changed 2 times. It has shown 10% cash back since December 1, 2026.
+
+## Sources
+
+- Rakuten: Champs Sports store page (read daily): https://www.rakuten.com/shop/champssports
+- Our readings: https://itsworththefee.com/data/rakuten-rates.csv
+
+---
+
+# Rakuten Clinique cash back today: 10%, read every morning
+
+Source: https://itsworththefee.com/rakuten-clinique-cash-back-how-it-works/
+Rates read: 2026-12-01
+Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
+
+On December 1, 2026, Rakuten's page for Clinique showed 10% cash back. That is the lowest of our 3 daily readings since Nov 29; the highest was 15%, last seen Nov 30.
+
+## Every reading of Clinique
+
+| Day read | Headline rate |
+|---|---|
+| 2026-12-01 | 10% |
+| 2026-11-30 | 15% |
+| 2026-11-29 | 15% |
+
+## Quick answers
+
+**What is the Rakuten cash back rate at Clinique today?**
+On December 1, 2026, Rakuten's page for Clinique showed 10% cash back. That is the lowest of our 3 daily readings since Nov 29; the highest was 15%, last seen Nov 30.
+
+**What is the highest Rakuten rate Clinique has shown?**
+The highest of our 3 daily readings since November 29, 2026 is 15% cash back, last seen November 30, 2026. The lowest is 10% cash back, last seen December 1, 2026.
+
+**How often does the Rakuten rate at Clinique change?**
+In 3 daily readings since November 29, 2026, the headline changed 1 time. It has shown 10% cash back since December 1, 2026.
+
+## Sources
+
+- Rakuten: Clinique store page (read daily): https://www.rakuten.com/shop/clinique
+- Our readings: https://itsworththefee.com/data/rakuten-rates.csv
+
+---
+
+# Rakuten Cole Haan cash back today: 10%, read every morning
+
+Source: https://itsworththefee.com/rakuten-cole-haan-cash-back-how-it-works/
+Rates read: 2026-12-01
+Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
+
+On December 1, 2026, Rakuten's page for Cole Haan showed 10% cash back. That is the lowest of our 3 daily readings since Nov 29; the highest was 15%, last seen Nov 30.
+
+## Every reading of Cole Haan
+
+| Day read | Headline rate |
+|---|---|
+| 2026-12-01 | 10% |
+| 2026-11-30 | 15% |
+| 2026-11-29 | 12% |
+
+## Quick answers
+
+**What is the Rakuten cash back rate at Cole Haan today?**
+On December 1, 2026, Rakuten's page for Cole Haan showed 10% cash back. That is the lowest of our 3 daily readings since Nov 29; the highest was 15%, last seen Nov 30.
+
+**What is the highest Rakuten rate Cole Haan has shown?**
+The highest of our 3 daily readings since November 29, 2026 is 15% cash back, last seen November 30, 2026. The lowest is 10% cash back, last seen December 1, 2026.
+
+**How often does the Rakuten rate at Cole Haan change?**
+In 3 daily readings since November 29, 2026, the headline changed 2 times. It has shown 10% cash back since December 1, 2026.
+
+## Sources
+
+- Rakuten: Cole Haan store page (read daily): https://www.rakuten.com/shop/colehaan
+- Our readings: https://itsworththefee.com/data/rakuten-rates.csv
+
+---
+
+# Rakuten Crate & Barrel cash back today: up to 10%, read every morning
+
+Source: https://itsworththefee.com/rakuten-crate-and-barrel-cash-back-how-it-works/
+Rates read: 2026-12-01
+Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
+
+On December 1, 2026, Rakuten's page for Crate & Barrel showed up to 10% cash back. In our 3 daily readings since Nov 29 it has ranged from up to 4% to up to 15% (the high last seen Nov 30).
+
+## Every reading of Crate & Barrel
+
+| Day read | Headline rate |
+|---|---|
+| 2026-12-01 | Up to 10% |
+| 2026-11-30 | Up to 15% |
+| 2026-11-29 | Up to 4% |
+
+## Quick answers
+
+**What is the Rakuten cash back rate at Crate & Barrel today?**
+On December 1, 2026, Rakuten's page for Crate & Barrel showed up to 10% cash back. In our 3 daily readings since Nov 29 it has ranged from up to 4% to up to 15% (the high last seen Nov 30).
+
+**What is the highest Rakuten rate Crate & Barrel has shown?**
+The highest of our 3 daily readings since November 29, 2026 is up to 15% cash back, last seen November 30, 2026. The lowest is up to 4% cash back, last seen November 29, 2026.
+
+**How often does the Rakuten rate at Crate & Barrel change?**
+In 3 daily readings since November 29, 2026, the headline changed 2 times. It has shown up to 10% cash back since December 1, 2026.
+
+## Sources
+
+- Rakuten: Crate & Barrel store page (read daily): https://www.rakuten.com/shop/crateandbarrel
+- Our readings: https://itsworththefee.com/data/rakuten-rates.csv
+
+---
+
+# Rakuten Dermstore cash back today: 10%, read every morning
+
+Source: https://itsworththefee.com/rakuten-dermstore-cash-back-how-it-works/
+Rates read: 2026-12-01
+Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
+
+On December 1, 2026, Rakuten's page for Dermstore showed 10% cash back. That is the lowest of our 3 daily readings since Nov 29; the highest was 20%, last seen Nov 30.
+
+## Every reading of Dermstore
+
+| Day read | Headline rate |
+|---|---|
+| 2026-12-01 | 10% |
+| 2026-11-30 | 20% |
+| 2026-11-29 | 12% |
+
+## Quick answers
+
+**What is the Rakuten cash back rate at Dermstore today?**
+On December 1, 2026, Rakuten's page for Dermstore showed 10% cash back. That is the lowest of our 3 daily readings since Nov 29; the highest was 20%, last seen Nov 30.
+
+**What is the highest Rakuten rate Dermstore has shown?**
+The highest of our 3 daily readings since November 29, 2026 is 20% cash back, last seen November 30, 2026. The lowest is 10% cash back, last seen December 1, 2026.
+
+**How often does the Rakuten rate at Dermstore change?**
+In 3 daily readings since November 29, 2026, the headline changed 2 times. It has shown 10% cash back since December 1, 2026.
+
+## Sources
+
+- Rakuten: Dermstore store page (read daily): https://www.rakuten.com/shop/dermstore
+- Our readings: https://itsworththefee.com/data/rakuten-rates.csv
+
+---
+
+# Rakuten Men's Wearhouse cash back today: 17%, read every morning
+
+Source: https://itsworththefee.com/rakuten-mens-wearhouse-cash-back-how-it-works/
+Rates read: 2026-12-01
+Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
+
+On December 1, 2026, Rakuten's page for Men's Wearhouse showed 17% cash back. In our 3 daily readings since Nov 29 it has ranged from 10% to 20% (the high last seen Nov 30).
+
+## Every reading of Men's Wearhouse
+
+| Day read | Headline rate |
+|---|---|
+| 2026-12-01 | 17% |
+| 2026-11-30 | 20% |
+| 2026-11-29 | 10% |
+
+## Quick answers
+
+**What is the Rakuten cash back rate at Men's Wearhouse today?**
+On December 1, 2026, Rakuten's page for Men's Wearhouse showed 17% cash back. In our 3 daily readings since Nov 29 it has ranged from 10% to 20% (the high last seen Nov 30).
+
+**What is the highest Rakuten rate Men's Wearhouse has shown?**
+The highest of our 3 daily readings since November 29, 2026 is 20% cash back, last seen November 30, 2026. The lowest is 10% cash back, last seen November 29, 2026.
+
+**How often does the Rakuten rate at Men's Wearhouse change?**
+In 3 daily readings since November 29, 2026, the headline changed 2 times. It has shown 17% cash back since December 1, 2026.
+
+## Sources
+
+- Rakuten: Men's Wearhouse store page (read daily): https://www.rakuten.com/shop/menswearhouse
+- Our readings: https://itsworththefee.com/data/rakuten-rates.csv
+
+---
+
+# Rakuten Tory Burch cash back today: 12%, read every morning
+
+Source: https://itsworththefee.com/rakuten-tory-burch-cash-back-how-it-works/
+Rates read: 2026-12-01
+Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
+
+On December 1, 2026, Rakuten's page for Tory Burch showed 12% cash back. That is the lowest of our 3 daily readings since Nov 29; the highest was 15%, last seen Nov 30.
+
+## Every reading of Tory Burch
+
+| Day read | Headline rate |
+|---|---|
+| 2026-12-01 | 12% |
+| 2026-11-30 | 15% |
+| 2026-11-29 | 12% |
+
+## Quick answers
+
+**What is the Rakuten cash back rate at Tory Burch today?**
+On December 1, 2026, Rakuten's page for Tory Burch showed 12% cash back. That is the lowest of our 3 daily readings since Nov 29; the highest was 15%, last seen Nov 30.
+
+**What is the highest Rakuten rate Tory Burch has shown?**
+The highest of our 3 daily readings since November 29, 2026 is 15% cash back, last seen November 30, 2026. The lowest is 12% cash back, last seen December 1, 2026.
+
+**How often does the Rakuten rate at Tory Burch change?**
+In 3 daily readings since November 29, 2026, the headline changed 2 times. It has shown 12% cash back since December 1, 2026.
+
+## Sources
+
+- Rakuten: Tory Burch store page (read daily): https://www.rakuten.com/shop/toryburch
+- Our readings: https://itsworththefee.com/data/rakuten-rates.csv

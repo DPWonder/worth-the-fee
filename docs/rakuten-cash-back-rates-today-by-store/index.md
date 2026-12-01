@@ -15,31 +15,31 @@ This page is information, not financial advice. Rates change daily, and sometime
 | Store | Headline rate | Since last reading |
 |---|---|---|
 | [Kate Spade](/rakuten-kate-spade-cash-back-how-it-works/) | 20% | Same |
-| Men's Wearhouse | 17% | Was 20% |
+| [Men's Wearhouse](/rakuten-mens-wearhouse-cash-back-how-it-works/) | 17% | Was 20% |
 | [Carter's](/rakuten-carters-cash-back-how-it-works/) | 15% | Was 20% |
 | [Neiman Marcus](/rakuten-neiman-marcus-cash-back-how-it-works/) | Up to 15% | Was up to 20% |
 | [PetSmart](/rakuten-petsmart-cash-back-how-it-works/) | 15% | Was 20% |
 | [Skechers](/rakuten-skechers-cash-back-how-it-works/) | 15% | Was 20% |
 | [Under Armour](/rakuten-under-armour-cash-back-how-it-works/) | 15% | Same |
-| Tory Burch | 12% | Was 15% |
+| [Tory Burch](/rakuten-tory-burch-cash-back-how-it-works/) | 12% | Was 15% |
 | [Viator](/rakuten-viator-cash-back-how-it-works/) | 11% | Was 15% |
 | [Academy Sports](/rakuten-academy-sports-cash-back-how-it-works/) | 10% | Was 15% |
 | [Ace Hardware](/rakuten-ace-hardware-cash-back-how-it-works/) | 10% | Was 15% |
 | [Adidas](/rakuten-adidas-cash-back-how-it-works/) | Up to 10% | Was up to 15% |
-| Backcountry | 10% | Was 15% |
-| Belk | 10% | Was 15% |
+| [Backcountry](/rakuten-backcountry-cash-back-how-it-works/) | 10% | Was 15% |
+| [Belk](/rakuten-belk-cash-back-how-it-works/) | 10% | Was 15% |
 | [Bloomingdale's](/rakuten-bloomingdales-cash-back-how-it-works/) | 10% | Was 15% |
-| Bluemercury | 10% | Was 15% |
-| Brooks Brothers | 10% | Was 15% |
-| Cabela's | 10% | Was 3% |
-| Champs Sports | 10% | Was 15% |
+| [Bluemercury](/rakuten-bluemercury-cash-back-how-it-works/) | 10% | Was 15% |
+| [Brooks Brothers](/rakuten-brooks-brothers-cash-back-how-it-works/) | 10% | Was 15% |
+| [Cabela's](/rakuten-cabelas-cash-back-how-it-works/) | 10% | Was 3% |
+| [Champs Sports](/rakuten-champs-sports-cash-back-how-it-works/) | 10% | Was 15% |
 | [Chewy](/rakuten-chewy-cash-back-how-it-works/) | 10% | Was 15% |
-| Clinique | 10% | Was 15% |
-| Cole Haan | 10% | Was 15% |
-| Crate & Barrel | Up to 10% | Was up to 15% |
+| [Clinique](/rakuten-clinique-cash-back-how-it-works/) | 10% | Was 15% |
+| [Cole Haan](/rakuten-cole-haan-cash-back-how-it-works/) | 10% | Was 15% |
+| [Crate & Barrel](/rakuten-crate-and-barrel-cash-back-how-it-works/) | Up to 10% | Was up to 15% |
 | [Crocs](/rakuten-crocs-cash-back-how-it-works/) | 10% | Was 15% |
 | [CVS](/rakuten-cvs-cash-back-how-it-works/) | 10% | Was 3% |
-| Dermstore | 10% | Was 20% |
+| [Dermstore](/rakuten-dermstore-cash-back-how-it-works/) | 10% | Was 20% |
 | Disney Store | 10% | Was 15% |
 | [DSW](/rakuten-dsw-cash-back-how-it-works/) | 10% | Was 15% |
 | [Dyson](/rakuten-dyson-cash-back-how-it-works/) | 10% | Was 20% |
