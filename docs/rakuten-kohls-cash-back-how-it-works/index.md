@@ -1,8 +1,11 @@
 # Rakuten Kohl's cash back: does Rakuten work at Kohl's and with Kohl's Cash?
 
 Source: https://itsworththefee.com/rakuten-kohls-cash-back-how-it-works/
+Rate read from Rakuten: 2026-12-01
 Facts checked: 2026-12-01
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
+
+On December 1, 2026, Rakuten's page for Kohl's showed 2% cash back (the same on all 8 days we read it since Nov 24).
 
 On December 1, 2026, the morning after Cyber Monday, Rakuten showed 2% cash back at Kohl's, the same rate as on Cyber Monday, on Black Friday and on every morning since November 24. Gift cards, Apple and Google products and the part of an order paid with Kohl's Cash earn nothing. Whether a Rakuten-tracked order still earns new Kohl's Cash is not confirmed by either company.
 
@@ -112,4 +115,4 @@ Joining costs nothing; the one fee in the terms is covered in [is Rakuten free](
 - [Rakuten: Terms and conditions](https://www.rakuten.com/help/article/terms-conditions)
 - [Gerald: Rakuten and Kohl's guide](https://joingerald.com/learn/saving--investing/rakuten-kohls)
 
-Rate read from Rakuten on 2026-12-01: 2%. It showed the same headline rate on all 8 days we read it since Nov 24. Stores at their highest rate today: https://itsworththefee.com/rakuten-stores-at-highest-rate-today/
+Stores at their highest rate today: https://itsworththefee.com/rakuten-stores-at-highest-rate-today/

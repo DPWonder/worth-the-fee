@@ -1,8 +1,11 @@
 # Rakuten Hilton cash back: does it work, and what is excluded?
 
 Source: https://itsworththefee.com/rakuten-hilton-cash-back-how-it-works/
+Rate read from Rakuten: 2026-12-01
 Facts checked: 2026-11-26
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
+
+On December 1, 2026, Rakuten's page for Hilton showed no cash back (the same on all 8 days we read it since Nov 24).
 
 No (as of November 26, 2026), and here is what works instead. Rakuten's Hilton page read "No Cash Back" that day, with no rate list, no terms and no posting time. A separate listing pays 1.25% on buying Hilton points, and the Marriott and IHG pages on Rakuten paid cash back on room bookings the same day.
 
@@ -84,3 +87,5 @@ Joining costs nothing; the one fee in the terms is covered in [is Rakuten free](
 - [Rakuten: Hilton – Points store page](https://www.rakuten.com/shop/hiltonpoints)
 - [Rakuten: Hilton Grand Vacations store page](https://www.rakuten.com/shop/hilton-grand-vacations)
 - [Rakuten: Marriott.com store page](https://www.rakuten.com/shop/marriotthotelsandresorts)
+
+Stores at their highest rate today: https://itsworththefee.com/rakuten-stores-at-highest-rate-today/

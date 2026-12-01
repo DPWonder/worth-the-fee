@@ -1,8 +1,11 @@
 # Rakuten StubHub cash back: does it work, and what is excluded?
 
 Source: https://itsworththefee.com/rakuten-stubhub-cash-back-how-it-works/
+Rate read from Rakuten: 2026-12-01
 Facts checked: 2026-11-25
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
+
+On December 1, 2026, Rakuten's page for StubHub showed 2% cash back (the lowest of our 8 daily readings since Nov 24).
 
 Yes, Rakuten pays cash back at StubHub. On November 25, 2026, Rakuten's StubHub page showed 7% cash back, marked "was 2%". Buying or redeeming gift cards and orders completed by ticket brokers earn nothing, and the terms say a coupon code not listed on Rakuten will void cash back.
 
@@ -99,4 +102,4 @@ Joining costs nothing; the one fee in the terms is covered in [is Rakuten free](
 - [Rakuten: Why didn't I earn cash back?](https://www.rakuten.com/help/article/why-didnt-i-earn-cash-back-360036367393)
 - [Rakuten: In-store offers](https://www.rakuten.com/in-store)
 
-Rate read from Rakuten on 2026-12-01: 2%. That is the lowest of our 8 daily readings since Nov 24; the highest was 7%, last seen Nov 25. Stores at their highest rate today: https://itsworththefee.com/rakuten-stores-at-highest-rate-today/
+Stores at their highest rate today: https://itsworththefee.com/rakuten-stores-at-highest-rate-today/

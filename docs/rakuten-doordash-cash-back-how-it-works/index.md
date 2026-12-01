@@ -1,8 +1,11 @@
 # Rakuten DoorDash cash back: does it work, and what is excluded?
 
 Source: https://itsworththefee.com/rakuten-doordash-cash-back-how-it-works/
+Rate read from Rakuten: 2026-12-01
 Facts checked: 2026-11-26
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
+
+On December 1, 2026, Rakuten's page for DoorDash showed no cash back (the same on all 8 days we read it since Nov 24).
 
 No, not as of November 26, 2026. Rakuten's DoorDash page carries the label "No Cash Back", with no rate, no terms and no button to start a shopping trip. Food and grocery orders on DoorDash earn $0 through Rakuten; what does work is Rakuten's listings for Grubhub and Instacart, and the DoorDash benefits attached to some credit cards.
 
@@ -94,3 +97,5 @@ Joining costs nothing; the one fee in the terms is covered in [is Rakuten free](
 - [Rakuten: Postmates store page](https://www.rakuten.com/shop/postmates)
 - [Rakuten Dining](https://www.rakuten.com/dining)
 - [Chase: DashPass terms for Sapphire and Sapphire Preferred](https://chase.com/digital/resources/terms-of-use/sapphire-doordash)
+
+Stores at their highest rate today: https://itsworththefee.com/rakuten-stores-at-highest-rate-today/

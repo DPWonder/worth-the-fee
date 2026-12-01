@@ -1,8 +1,11 @@
 # Rakuten The North Face cash back: does it work, and what is excluded?
 
 Source: https://itsworththefee.com/rakuten-the-north-face-cash-back-how-it-works/
+Rate read from Rakuten: 2026-12-01
 Facts checked: 2026-11-25
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
+
+On December 1, 2026, Rakuten's page for The North Face showed 10% cash back (our 8 daily readings since Nov 24 range from 2% to 15%).
 
 Yes, Rakuten pays cash back at The North Face, but several of the brand's most recognized products are left out. On November 25, 2026, Rakuten's page showed 2% cash back with no raised rate. "Icon & Core" products such as the Nuptse, Denali and Basecamp Duffel earn nothing, and neither does any order that uses a coupon code.
 
@@ -98,4 +101,4 @@ Joining costs nothing; the one fee in the terms is covered in [is Rakuten free](
 - [Rakuten: The North Face store page](https://www.rakuten.com/thenorthface.com)
 - [Rakuten: Why didn't I earn cash back?](https://www.rakuten.com/help/article/why-didnt-i-earn-cash-back-360036367393)
 
-Rate read from Rakuten on 2026-12-01: 10%. In our 8 daily readings since Nov 24 it has ranged from 2% to 15% (the high last seen Nov 30). Stores at their highest rate today: https://itsworththefee.com/rakuten-stores-at-highest-rate-today/
+Stores at their highest rate today: https://itsworththefee.com/rakuten-stores-at-highest-rate-today/

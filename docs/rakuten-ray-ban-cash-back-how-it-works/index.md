@@ -1,8 +1,11 @@
 # Rakuten Ray-Ban cash back: does it work, and what is excluded?
 
 Source: https://itsworththefee.com/rakuten-ray-ban-cash-back-how-it-works/
+Rate read from Rakuten: 2026-12-01
 Facts checked: 2026-11-25
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
+
+On December 1, 2026, Rakuten's page for Ray-Ban showed up to 10% cash back (the lowest of our 8 daily readings since Nov 24).
 
 Yes. On November 25, 2026, Rakuten's Ray-Ban page showed up to 12% cash back, with a "was 4%" label: 12% on most items and 4% on Meta glasses. The one exclusion in the terms is gift cards, which earn nothing.
 
@@ -87,4 +90,4 @@ Joining costs nothing; the one fee in the terms is covered in [is Rakuten free](
 - [Rakuten: In-store offers](https://www.rakuten.com/in-store)
 - [Rakuten: When will I get paid?](https://www.rakuten.com/help/article/when-will-i-get-paid-360002117667)
 
-Rate read from Rakuten on 2026-12-01: Up to 10%. That is the lowest of our 8 daily readings since Nov 24; the highest was up to 25%, last seen Nov 30. Stores at their highest rate today: https://itsworththefee.com/rakuten-stores-at-highest-rate-today/
+Stores at their highest rate today: https://itsworththefee.com/rakuten-stores-at-highest-rate-today/

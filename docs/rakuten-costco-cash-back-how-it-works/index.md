@@ -1,8 +1,11 @@
 # Rakuten Costco cash back: does it work, and what works instead?
 
 Source: https://itsworththefee.com/rakuten-costco-cash-back-how-it-works/
+Rate read from Rakuten: 2026-12-01
 Facts checked: 2026-11-24
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
+
+On December 1, 2026, Rakuten's page for Costco showed no cash back (the same on all 4 days we read it since Nov 28).
 
 No. On November 24, 2026, Rakuten's Costco page was labeled "Coupons Only" and showed no cash back rate. What still pays at Costco is Costco's own annual 2% Reward for Executive Members and the rewards on the card you pay with.
 
@@ -106,3 +109,5 @@ Joining costs nothing; the one fee in the terms is covered in [is Rakuten free](
 - [Rakuten: In-store offers](https://www.rakuten.com/in-store)
 - [Costco: Executive Rewards](https://www.costco.com/executive-rewards.html)
 - [Citi: Costco Anywhere Visa Card by Citi](https://www.citi.com/credit-cards/citi-costco-anywhere-visa-credit-card)
+
+Stores at their highest rate today: https://itsworththefee.com/rakuten-stores-at-highest-rate-today/

@@ -1,8 +1,11 @@
 # Rakuten Home Depot cash back: is Home Depot on Rakuten, and what works instead?
 
 Source: https://itsworththefee.com/rakuten-home-depot-cash-back-how-it-works/
+Rate read from Rakuten: 2026-12-01
 Facts checked: 2026-11-29
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
+
+On December 1, 2026, Rakuten's page for Home Depot showed no cash back (the same on all 8 days we read it since Nov 24).
 
 No. The Home Depot has a page on Rakuten, but on November 29, 2026, the day before Cyber Monday, that page showed "No Cash Back" and listed coupons only. It showed the same on every day it was read since November 21, so an order started there earned nothing, in any category.
 
@@ -108,3 +111,5 @@ Joining costs nothing; the one fee in the terms is covered in [is Rakuten free](
 - [Rakuten: Lowe's store page](https://www.rakuten.com/lowes.com)
 - [Rakuten: How does Rakuten work?](https://www.rakuten.com/help/article/how-does-rakuten-work-360002117047)
 - [Rakuten: In-store offers](https://www.rakuten.com/in-store)
+
+Stores at their highest rate today: https://itsworththefee.com/rakuten-stores-at-highest-rate-today/

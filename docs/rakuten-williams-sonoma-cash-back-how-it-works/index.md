@@ -1,8 +1,11 @@
 # Rakuten Williams Sonoma cash back: does it work, and what works instead?
 
 Source: https://itsworththefee.com/rakuten-williams-sonoma-cash-back-how-it-works/
+Rate read from Rakuten: 2026-12-01
 Facts checked: 2026-11-28
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
+
+On December 1, 2026, Rakuten's page for Williams Sonoma showed no cash back (the same on all 8 days we read it since Nov 24).
 
 No, not as of November 28, 2026. Rakuten has a Williams Sonoma page, but its label reads "No Cash Back" and it lists no rate, no terms and no coupons. An order started from Rakuten earns $0 there; what does work is cash back at other kitchen stores, a discounted gift card, and Williams Sonoma's own rewards program.
 
@@ -106,3 +109,5 @@ Joining costs nothing; the one fee in the terms is covered in [is Rakuten free](
 - [Capital One: Key Rewards Visa](https://www.capitalone.com/credit-cards/westelm/)
 - [CashbackMonitor: Williams-Sonoma](https://www.cashbackmonitor.com/cashback-store/williams-sonoma/)
 - [TopCashback: Sur La Table page](https://www.topcashback.com/sur-la-table/)
+
+Stores at their highest rate today: https://itsworththefee.com/rakuten-stores-at-highest-rate-today/

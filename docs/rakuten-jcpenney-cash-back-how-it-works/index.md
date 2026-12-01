@@ -1,8 +1,11 @@
 # Rakuten JCPenney cash back: does it work, and what is excluded?
 
 Source: https://itsworththefee.com/rakuten-jcpenney-cash-back-how-it-works/
+Rate read from Rakuten: 2026-12-01
 Facts checked: 2026-11-26
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
+
+On December 1, 2026, Rakuten's page for JCPenney showed no cash back (the same on all 4 days we read it since Nov 28).
 
 No, not as of November 26, 2026. Rakuten still has a JCPenney page, but it is labeled "Coupons Only" and states that JCPenney does not offer cash back on Rakuten. A JCPenney order started from Rakuten earns $0; what does work is cash back at other department stores and the rewards on the card you pay with.
 
@@ -88,3 +91,5 @@ Joining costs nothing; the one fee in the terms is covered in [is Rakuten free](
 - [Rakuten: Belk store page](https://www.rakuten.com/shop/belk)
 - [Rakuten: In-store offers](https://www.rakuten.com/in-store)
 - [Rakuten: Referral program terms](https://www.rakuten.com/help/article/referral-program-terms-360002101348)
+
+Stores at their highest rate today: https://itsworththefee.com/rakuten-stores-at-highest-rate-today/

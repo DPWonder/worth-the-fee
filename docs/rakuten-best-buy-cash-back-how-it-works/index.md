@@ -1,8 +1,11 @@
 # Rakuten Best Buy cash back: does it work, and what is excluded?
 
 Source: https://itsworththefee.com/rakuten-best-buy-cash-back-how-it-works/
+Rate read from Rakuten: 2026-12-01
 Facts checked: 2026-12-01
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
+
+On December 1, 2026, Rakuten's page for Best Buy showed up to 6% cash back (the lowest of our 8 daily readings since Nov 24).
 
 On December 1, 2026, the morning after Cyber Monday, Rakuten showed up to 6% cash back at Best Buy, the same headline as on Cyber Monday and on every morning since November 25. The rate is set by category and brand, and many general categories earn 1%. Apple products, video game consoles, gift cards, services and warranties are excluded.
 
@@ -111,4 +114,4 @@ Joining costs nothing; the one fee in the terms is covered in [is Rakuten free](
 - [Rakuten: Terms and conditions](https://www.rakuten.com/help/article/terms-conditions)
 - [Rakuten: When will I get paid?](https://www.rakuten.com/help/article/when-will-i-get-paid-360002117667)
 
-Rate read from Rakuten on 2026-12-01: Up to 6%. That is the lowest of our 8 daily readings since Nov 24; the highest was up to 8%, last seen Nov 24. Stores at their highest rate today: https://itsworththefee.com/rakuten-stores-at-highest-rate-today/
+Stores at their highest rate today: https://itsworththefee.com/rakuten-stores-at-highest-rate-today/

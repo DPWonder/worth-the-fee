@@ -1,8 +1,11 @@
 # Rakuten Apple cash back: is Apple on Rakuten, and what is excluded?
 
 Source: https://itsworththefee.com/rakuten-apple-cash-back-how-it-works/
+Rate read from Rakuten: 2026-12-01
 Facts checked: 2026-11-30
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
+
+On December 1, 2026, Rakuten's page for Apple showed 2% cash back (the same on all 8 days we read it since Nov 24).
 
 Yes, Apple is on Rakuten: 2% cash back on Cyber Monday, November 30, 2026, the same as on every morning this site has read it, and only for accessories, Apple Refurbished products, AppleCare+ and Beats. A new iPhone, Mac, iPad, Apple Watch or AirPods earns nothing, even on a day when 77 other tracked stores raised their rates.
 
@@ -104,4 +107,4 @@ Joining costs nothing; the one fee in the terms is covered in [is Rakuten free](
 - [Rakuten: Target store page](https://www.rakuten.com/target.com)
 - [Rakuten: Checking the status of your cash back](https://www.rakuten.com/help/article/tracking-your-cash-back-360002117107)
 
-Rate read from Rakuten on 2026-12-01: 2%. It showed the same headline rate on all 8 days we read it since Nov 24. Stores at their highest rate today: https://itsworththefee.com/rakuten-stores-at-highest-rate-today/
+Stores at their highest rate today: https://itsworththefee.com/rakuten-stores-at-highest-rate-today/

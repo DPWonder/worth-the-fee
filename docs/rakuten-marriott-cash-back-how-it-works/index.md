@@ -1,8 +1,11 @@
 # Rakuten Marriott cash back: does it work, and what is excluded?
 
 Source: https://itsworththefee.com/rakuten-marriott-cash-back-how-it-works/
+Rate read from Rakuten: 2026-12-01
 Facts checked: 2026-11-26
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
+
+On December 1, 2026, Rakuten's page for Marriott showed 3% cash back (the same on all 6 days we read it since Nov 26).
 
 Yes. On November 26, 2026, Rakuten's Marriott.com page showed 3% cash back on bookings, with no "was" label, paid on the room rate of a completed stay and capped at $100 per order. Rooms paid with points, member-only and negotiated rates, and hotels in Asia or Australia earn nothing.
 
@@ -98,4 +101,4 @@ Joining costs nothing; the one fee in the terms is covered in [is Rakuten free](
 - [Rakuten: Westin store page](https://www.rakuten.com/shop/westin)
 - [Rakuten: Redeeming cash back for gift cards FAQ](https://www.rakuten.com/help/article/redeeming-cash-back-for-gift-cards-faq-35415901080851)
 
-Rate read from Rakuten on 2026-12-01: 3%. It showed the same headline rate on all 6 days we read it since Nov 26. Stores at their highest rate today: https://itsworththefee.com/rakuten-stores-at-highest-rate-today/
+Stores at their highest rate today: https://itsworththefee.com/rakuten-stores-at-highest-rate-today/

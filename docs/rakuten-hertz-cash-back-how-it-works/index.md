@@ -1,8 +1,11 @@
 # Rakuten Hertz cash back: does it work, and what works instead?
 
 Source: https://itsworththefee.com/rakuten-hertz-cash-back-how-it-works/
+Rate read from Rakuten: 2026-12-01
 Facts checked: 2026-11-28
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
+
+On December 1, 2026, Rakuten's page for Hertz showed no cash back (the same on all 8 days we read it since Nov 24).
 
 No, not as of November 28, 2026. Rakuten's Hertz page is labeled "No Cash Back", and the two Hertz deals Rakuten lists carry the same label. A Hertz rental booked from Rakuten earns $0; what does work is cash back at other rental companies and travel sites, and Hertz's own free points program.
 
@@ -114,3 +117,5 @@ Joining costs nothing; the one fee in the terms is covered in [is Rakuten free](
 - [Hertz: Gold+ explained](https://www.hertz.com/us/en/gold-plus-rewards/gold-plus-rewards-explained)
 - [TopCashback: Hertz](https://www.topcashback.com/hertz/)
 - [CashbackMonitor: Hertz](https://www.cashbackmonitor.com/cashback-store/hertz/)
+
+Stores at their highest rate today: https://itsworththefee.com/rakuten-stores-at-highest-rate-today/

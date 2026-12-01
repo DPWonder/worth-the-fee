@@ -1,8 +1,11 @@
 # Rakuten and Bath & Body Works: how the cash back works and what is excluded
 
 Source: https://itsworththefee.com/rakuten-bath-and-body-works-cash-back-how-it-works/
+Rate read from Rakuten: 2026-12-01
 Facts checked: 2026-11-27
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
+
+On December 1, 2026, Rakuten's page for Bath & Body Works showed no cash back (the same on all 4 days we read it since Nov 28).
 
 No. On November 27, 2026 (Black Friday), Rakuten's Bath & Body Works page carried the label Coupons Only and no cash back rate, with no "was" label. With no rate, nothing at the store earns: candles, soaps, body care, sale items and gift cards alike.
 
@@ -101,3 +104,5 @@ Joining costs nothing; the one fee in the terms is covered in [is Rakuten free](
 - [Rakuten: Yankee Candle store page](https://www.rakuten.com/shop/yankeecandle)
 - [Rakuten: Ulta store page](https://www.rakuten.com/ulta.com)
 - [Rakuten: In-store offers](https://www.rakuten.com/in-store)
+
+Stores at their highest rate today: https://itsworththefee.com/rakuten-stores-at-highest-rate-today/

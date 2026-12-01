@@ -1,8 +1,11 @@
 # Rakuten Zappos cash back: does it work, and what is excluded?
 
 Source: https://itsworththefee.com/rakuten-zappos-cash-back-how-it-works/
+Rate read from Rakuten: 2026-12-01
 Facts checked: 2026-11-25
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
+
+On December 1, 2026, Rakuten's page for Zappos showed 10% cash back (our 8 daily readings since Nov 24 range from 2% to 12%).
 
 Yes, Rakuten pays cash back at Zappos. On November 25, 2026, Rakuten's Zappos page showed 2% cash back, with no raised rate. Birkenstock and VRSNL purchases, gift cards, orders where a gift card is used to pay and Final Sale items more than 50% off earn nothing.
 
@@ -93,4 +96,4 @@ Joining costs nothing; the one fee in the terms is covered in [is Rakuten free](
 - [Rakuten: Why didn't I earn cash back?](https://www.rakuten.com/help/article/why-didnt-i-earn-cash-back-360036367393)
 - [Rakuten: In-store offers](https://www.rakuten.com/in-store)
 
-Rate read from Rakuten on 2026-12-01: 10%. In our 8 daily readings since Nov 24 it has ranged from 2% to 12% (the high last seen Nov 30). Stores at their highest rate today: https://itsworththefee.com/rakuten-stores-at-highest-rate-today/
+Stores at their highest rate today: https://itsworththefee.com/rakuten-stores-at-highest-rate-today/

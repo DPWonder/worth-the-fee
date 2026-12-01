@@ -1,8 +1,11 @@
 # Rakuten and SHEIN: how the cash back works and what is excluded
 
 Source: https://itsworththefee.com/rakuten-shein-cash-back-how-it-works/
+Rate read from Rakuten: 2026-12-01
 Facts checked: 2026-11-25
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
+
+On December 1, 2026, Rakuten's page for Shein showed 10% cash back (our 7 daily readings since Nov 25 range from 6% to 15%).
 
 Yes. On November 25, 2026, Rakuten's SHEIN page showed 6% cash back, raised from a usual 2%. Buying or redeeming gift cards, subscriptions and the redemption of SHEIN reward points earn nothing, and a coupon code not listed on Rakuten may void the cash back.
 
@@ -104,4 +107,4 @@ Joining costs nothing; the one fee in the terms is covered in [is Rakuten free](
 - [Rakuten: shein.com address](https://www.rakuten.com/shein.com)
 - [Rakuten: Why didn't I earn cash back?](https://www.rakuten.com/help/article/why-didnt-i-earn-cash-back-360036367393)
 
-Rate read from Rakuten on 2026-12-01: 10%. In our 7 daily readings since Nov 25 it has ranged from 6% to 15% (the high last seen Nov 30). Stores at their highest rate today: https://itsworththefee.com/rakuten-stores-at-highest-rate-today/
+Stores at their highest rate today: https://itsworththefee.com/rakuten-stores-at-highest-rate-today/

@@ -1,8 +1,11 @@
 # Rakuten PetSmart cash back: does it work, and what is excluded?
 
 Source: https://itsworththefee.com/rakuten-petsmart-cash-back-how-it-works/
+Rate read from Rakuten: 2026-12-01
 Facts checked: 2026-11-24
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
+
+On December 1, 2026, Rakuten's page for PetSmart showed 15% cash back (our 8 daily readings since Nov 24 range from 10% to 20%).
 
 Yes. On November 24, 2026, Rakuten's PetSmart page showed 10% cash back, raised from a usual 2%. Pharmacy items, veterinary care, adoption services, gift cards and every Autoship order after the first earn nothing.
 
@@ -114,4 +117,4 @@ Joining costs nothing; the one fee in the terms is covered in [is Rakuten free](
 - [Rakuten: When will I get paid?](https://www.rakuten.com/help/article/when-will-i-get-paid-360002117667)
 - [The Points Guy: Black Friday and Cyber Monday cash back bonuses (2025)](https://thepointsguy.com/deals/huge-online-cash-back-bonuses-black-friday-cyber-monday)
 
-Rate read from Rakuten on 2026-12-01: 15%. In our 8 daily readings since Nov 24 it has ranged from 10% to 20% (the high last seen Nov 30). Stores at their highest rate today: https://itsworththefee.com/rakuten-stores-at-highest-rate-today/
+Stores at their highest rate today: https://itsworththefee.com/rakuten-stores-at-highest-rate-today/

@@ -1,8 +1,11 @@
 # Rakuten Under Armour cash back: does it work, and what is excluded?
 
 Source: https://itsworththefee.com/rakuten-under-armour-cash-back-how-it-works/
+Rate read from Rakuten: 2026-12-01
 Facts checked: 2026-11-25
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
+
+On December 1, 2026, Rakuten's page for Under Armour showed 15% cash back (the highest of our 8 daily readings since Nov 24).
 
 Yes. On November 25, 2026, Rakuten's Under Armour page showed 10% cash back, raised from a base of 2%. The biggest exclusion is coupon codes: an order using any code not listed on Rakuten earns nothing, and gift cards and orders shipped outside the United States are excluded too.
 
@@ -90,4 +93,4 @@ Joining costs nothing; the one fee in the terms is covered in [is Rakuten free](
 - [Rakuten: When will I get paid?](https://www.rakuten.com/help/article/when-will-i-get-paid-360002117667)
 - [Rakuten: In-store offers](https://www.rakuten.com/in-store)
 
-Rate read from Rakuten on 2026-12-01: 15%. That is the highest of our 8 daily readings since Nov 24; the lowest was 10%, last seen Nov 25. Stores at their highest rate today: https://itsworththefee.com/rakuten-stores-at-highest-rate-today/
+Stores at their highest rate today: https://itsworththefee.com/rakuten-stores-at-highest-rate-today/

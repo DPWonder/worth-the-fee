@@ -1,8 +1,11 @@
 # Rakuten Sephora cash back: does it work, and what is excluded?
 
 Source: https://itsworththefee.com/rakuten-sephora-cash-back-how-it-works/
+Rate read from Rakuten: 2026-12-01
 Facts checked: 2026-11-21
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
+
+On December 1, 2026, Rakuten's page for Sephora showed 2% cash back (the lowest of our 8 daily readings since Nov 24).
 
 Yes. On November 21, 2026, Rakuten's Sephora page showed 4% cash back, raised from a usual 2%. Gift cards, auto-ship subscription orders and the part of an order paid with rewards are excluded, and a coupon code not listed on Rakuten may void it.
 
@@ -96,4 +99,4 @@ Joining costs nothing; the one fee in the terms is covered in [is Rakuten free](
 - [Rakuten: In-store offers](https://www.rakuten.com/in-store)
 - [Rakuten: When will I get paid?](https://www.rakuten.com/help/article/when-will-i-get-paid-360002117667)
 
-Rate read from Rakuten on 2026-12-01: 2%. That is the lowest of our 8 daily readings since Nov 24; the highest was 8%, last seen Nov 30. Stores at their highest rate today: https://itsworththefee.com/rakuten-stores-at-highest-rate-today/
+Stores at their highest rate today: https://itsworththefee.com/rakuten-stores-at-highest-rate-today/

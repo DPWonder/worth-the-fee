@@ -1,8 +1,11 @@
 # Rakuten and GameStop: how the cash back works and what is excluded
 
 Source: https://itsworththefee.com/rakuten-gamestop-cash-back-how-it-works/
+Rate read from Rakuten: 2026-12-01
 Facts checked: 2026-11-27
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
+
+On December 1, 2026, Rakuten's page for GameStop showed no cash back (the same on all 4 days we read it since Nov 28).
 
 No. On November 27, 2026 (Black Friday), Rakuten's GameStop page carried the label Coupons Only and no cash back rate, with no "was" label. Games, consoles, pre-owned items, collectibles and trade-ins earn nothing; the one related listing with a rate was GameStop gift cards from a separate seller, at 1%.
 
@@ -104,3 +107,5 @@ Joining costs nothing; the one fee in the terms is covered in [is Rakuten free](
 - [Rakuten: search results for GameStop](https://www.rakuten.com/search?term=gamestop)
 - [Rakuten: Best Buy store page](https://www.rakuten.com/shop/bestbuy)
 - [Rakuten: In-store offers](https://www.rakuten.com/in-store)
+
+Stores at their highest rate today: https://itsworththefee.com/rakuten-stores-at-highest-rate-today/
