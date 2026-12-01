@@ -5,7 +5,7 @@ Rate read from Rakuten: 2026-12-01
 Facts checked: 2026-11-26
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On December 1, 2026, Rakuten's page for DoorDash showed no cash back (the same on all 8 days we read it since Nov 24).
+On December 1, 2026, Rakuten's page for DoorDash showed no cash back (the same on all 8 days we read it since Nov 24). BeFrugal's page for DoorDash showed $3 cash back the same morning.
 
 No, not as of November 26, 2026. Rakuten's DoorDash page carries the label "No Cash Back", with no rate, no terms and no button to start a shopping trip. Food and grocery orders on DoorDash earn $0 through Rakuten; what does work is Rakuten's listings for Grubhub and Instacart, and the DoorDash benefits attached to some credit cards.
 

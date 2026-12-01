@@ -5,7 +5,7 @@ Rate read from Rakuten: 2026-12-01
 Facts checked: 2026-11-25
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On December 1, 2026, Rakuten's page for Priceline showed up to 10% cash back (the highest of our 8 daily readings since Nov 24).
+On December 1, 2026, Rakuten's page for Priceline showed up to 10% cash back (up to 10 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the highest of our 8 daily readings since Nov 24). BeFrugal's page for Priceline showed up to 12% cash back the same morning.
 
 Yes, Rakuten pays cash back at Priceline. On November 25, 2026, Rakuten's Priceline page showed up to 8% cash back, marked "was 4%", with 8% on hotels and a flat $2 on flights. The biggest exclusion is coupon codes: the terms say an order placed with any coupon or promotional code earns nothing.
 

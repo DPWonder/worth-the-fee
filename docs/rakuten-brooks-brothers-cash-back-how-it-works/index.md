@@ -4,7 +4,7 @@ Source: https://itsworththefee.com/rakuten-brooks-brothers-cash-back-how-it-work
 Rates read: 2026-12-01
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On December 1, 2026, Rakuten's page for Brooks Brothers showed 10% cash back. In our 3 daily readings since Nov 29 it has ranged from 2% to 15% (the high last seen Nov 30).
+On December 1, 2026, Rakuten's page for Brooks Brothers showed 10% cash back. In our 3 daily readings since Nov 29 it has ranged from 2% to 15% (the high last seen Nov 30). BeFrugal's page for Brooks Brothers showed 7% cash back the same morning.
 
 ## Every reading of Brooks Brothers
 
@@ -17,7 +17,7 @@ On December 1, 2026, Rakuten's page for Brooks Brothers showed 10% cash back. In
 ## Quick answers
 
 **What is the Rakuten cash back rate at Brooks Brothers today?**
-On December 1, 2026, Rakuten's page for Brooks Brothers showed 10% cash back. In our 3 daily readings since Nov 29 it has ranged from 2% to 15% (the high last seen Nov 30).
+On December 1, 2026, Rakuten's page for Brooks Brothers showed 10% cash back. In our 3 daily readings since Nov 29 it has ranged from 2% to 15% (the high last seen Nov 30). BeFrugal's page for Brooks Brothers showed 7% cash back the same morning.
 
 **What is the highest Rakuten rate Brooks Brothers has shown?**
 The highest of our 3 daily readings since November 29, 2026 is 15% cash back, last seen November 30, 2026. The lowest is 2% cash back, last seen November 29, 2026.

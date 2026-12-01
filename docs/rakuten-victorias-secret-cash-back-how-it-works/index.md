@@ -5,7 +5,7 @@ Rate read from Rakuten: 2026-12-01
 Facts checked: 2026-11-25
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On December 1, 2026, Rakuten's page for Victoria's Secret showed 2% cash back (the same on all 8 days we read it since Nov 24).
+On December 1, 2026, Rakuten's page for Victoria's Secret showed 2% cash back (2 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the same on all 8 days we read it since Nov 24). BeFrugal's page for Victoria's Secret showed no cash back the same morning.
 
 Yes. On November 25, 2026, Rakuten's Victoria's Secret page showed 2% cash back, with no raised rate two days before Black Friday. Gift cards, products sold by third parties, orders judged to be for reselling and orders placed outside the US site earn nothing.
 

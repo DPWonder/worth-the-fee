@@ -5,7 +5,7 @@ Rate read from Rakuten: 2026-12-01
 Facts checked: 2026-11-25
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On December 1, 2026, Rakuten's page for Saks Fifth Avenue showed 10% cash back (the lowest of our 8 daily readings since Nov 24).
+On December 1, 2026, Rakuten's page for Saks Fifth Avenue showed 10% cash back (10 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the lowest of our 8 daily readings since Nov 24). BeFrugal's page for Saks Fifth Avenue showed 11% cash back the same morning.
 
 Yes. On November 25, 2026, Rakuten's Saks Fifth Avenue page showed 12% cash back, with a "was 2%" label. Jewelry is the main exclusion: it earns nothing, and neither do gift cards or orders placed with a Saks associate discount.
 

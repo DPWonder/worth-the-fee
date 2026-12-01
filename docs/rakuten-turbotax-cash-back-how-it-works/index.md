@@ -5,7 +5,7 @@ Rate read from Rakuten: 2026-12-01
 Facts checked: 2026-11-25
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On December 1, 2026, Rakuten's page for TurboTax showed 5% cash back (the same on all 8 days we read it since Nov 24).
+On December 1, 2026, Rakuten's page for TurboTax showed 5% cash back (5 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the same on all 8 days we read it since Nov 24). BeFrugal's page for TurboTax showed 15% cash back the same morning.
 
 Yes, but only on paid online federal filings. On November 25, 2026, Rakuten's TurboTax page showed 5% cash back on three kinds of online federal filing. State filings, free filings and downloadable or CD software earn nothing, and the return must be filed within 7 days of the click.
 

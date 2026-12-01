@@ -5,7 +5,7 @@ Rate read from Rakuten: 2026-12-01
 Facts checked: 2026-11-25
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On December 1, 2026, Rakuten's page for New Balance showed 10% cash back (our 8 daily readings since Nov 24 range from 9% to 15%).
+On December 1, 2026, Rakuten's page for New Balance showed 10% cash back (10 Membership Rewards points per dollar if your Rakuten account is set to Amex points; our 8 daily readings since Nov 24 range from 9% to 15%). BeFrugal's page for New Balance showed 7% cash back the same morning.
 
 Yes. On November 25, 2026, Rakuten's New Balance page showed 9% cash back, with a "was 3%" label. Limited releases and collaborations earn nothing, and neither do gift card purchases, gift card redemptions or orders judged to be for reselling.
 

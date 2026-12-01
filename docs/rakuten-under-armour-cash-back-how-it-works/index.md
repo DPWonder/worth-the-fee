@@ -5,7 +5,7 @@ Rate read from Rakuten: 2026-12-01
 Facts checked: 2026-11-25
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On December 1, 2026, Rakuten's page for Under Armour showed 15% cash back (the highest of our 8 daily readings since Nov 24).
+On December 1, 2026, Rakuten's page for Under Armour showed 15% cash back (15 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the highest of our 8 daily readings since Nov 24). BeFrugal's page for Under Armour showed 16% cash back the same morning.
 
 Yes. On November 25, 2026, Rakuten's Under Armour page showed 10% cash back, raised from a base of 2%. The biggest exclusion is coupon codes: an order using any code not listed on Rakuten earns nothing, and gift cards and orders shipped outside the United States are excluded too.
 

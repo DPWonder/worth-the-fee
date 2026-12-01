@@ -5,7 +5,7 @@ Rate read from Rakuten: 2026-12-01
 Facts checked: 2026-11-25
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On December 1, 2026, Rakuten's page for Verizon showed up to $75 cash back (it was up to $150 on Nov 30).
+On December 1, 2026, Rakuten's page for Verizon showed up to $75 cash back (it was up to $150 on Nov 30). BeFrugal's page for Verizon showed up to $150 cash back the same morning.
 
 Yes, but only for certain orders. On November 25, 2026, Rakuten's Verizon page showed up to $150 cash back, marked "was $75", paid as a flat amount per order for new phone service. Upgrades, bring-your-own-device orders, prepaid service, accessories and orders placed by phone or chat earn nothing.
 

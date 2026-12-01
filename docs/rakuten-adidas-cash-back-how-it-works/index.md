@@ -5,7 +5,7 @@ Rate read from Rakuten: 2026-12-01
 Facts checked: 2026-11-21
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On December 1, 2026, Rakuten's page for Adidas showed up to 10% cash back (our 8 daily readings since Nov 24 range from up to 8% to up to 15%).
+On December 1, 2026, Rakuten's page for Adidas showed up to 10% cash back (up to 10 Membership Rewards points per dollar if your Rakuten account is set to Amex points; our 8 daily readings since Nov 24 range from up to 8% to up to 15%). BeFrugal's page for Adidas showed 4% cash back the same morning.
 
 Yes. On November 21, 2026, Rakuten's Adidas page showed up to 6% cash back, raised from a usual 2%. Samba, Gazelle, Spezial and EVO SL shoes earn 2%, and named collaborations, gift cards and purchases in the Confirmed app earn nothing.
 

@@ -1,7 +1,7 @@
 {
  "/": {
   "date": "2026-12-01",
-  "id": "177811134fccefe35ecd87b256f727ae8b82b271"
+  "id": "677788b51225b65185cc1f72cb30f4d38be1eb31"
  },
  "/about/": {
   "date": "2026-12-01",
@@ -131,9 +131,13 @@
   "date": "2026-12-01",
   "id": "8bc31cf865d96a8afea810c4e5b44ce605ecd5e6"
  },
+ "/rakuten-vs-befrugal-rates-today/": {
+  "date": "2026-12-01",
+  "id": "afb6ee1fd610ea330f329fa035f36fe9f24fc360"
+ },
  "/rakuten/": {
   "date": "2026-12-01",
-  "id": "cadf11c169dc464693aa824b6c54cff604f0549a"
+  "id": "7e8a85bd42e3082e9b00f6358a0e85dff519f7bd"
  },
  "/using-points/": {
   "date": "2026-12-01",

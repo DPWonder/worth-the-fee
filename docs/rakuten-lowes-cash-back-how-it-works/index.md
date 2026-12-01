@@ -5,7 +5,7 @@ Rate read from Rakuten: 2026-12-01
 Facts checked: 2026-11-21
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On December 1, 2026, Rakuten's page for Lowe's showed up to 6% cash back (the lowest of our 8 daily readings since Nov 24).
+On December 1, 2026, Rakuten's page for Lowe's showed up to 6% cash back (up to 6 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the lowest of our 8 daily readings since Nov 24). BeFrugal's page for Lowe's showed up to 7% cash back the same morning.
 
 Yes. On November 21, 2026, Rakuten's Lowe's page showed up to 2% cash back, raised from a usual 1%. Appliances earn 1%, and lumber, decking, installation orders and gift cards earn nothing.
 

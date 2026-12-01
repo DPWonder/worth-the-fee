@@ -5,7 +5,7 @@ Rate read from Rakuten: 2026-12-01
 Facts checked: 2026-11-30
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On December 1, 2026, Rakuten's page for Apple showed 2% cash back (the same on all 8 days we read it since Nov 24).
+On December 1, 2026, Rakuten's page for Apple showed 2% cash back (2 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the same on all 8 days we read it since Nov 24). BeFrugal's page for Apple showed no cash back the same morning.
 
 Yes, Apple is on Rakuten: 2% cash back on Cyber Monday, November 30, 2026, the same as on every morning this site has read it, and only for accessories, Apple Refurbished products, AppleCare+ and Beats. A new iPhone, Mac, iPad, Apple Watch or AirPods earns nothing, even on a day when 77 other tracked stores raised their rates.
 

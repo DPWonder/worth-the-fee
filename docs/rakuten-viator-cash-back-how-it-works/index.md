@@ -5,7 +5,7 @@ Rate read from Rakuten: 2026-12-01
 Facts checked: 2026-11-25
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On December 1, 2026, Rakuten's page for Viator showed 11% cash back (the lowest of our 8 daily readings since Nov 24).
+On December 1, 2026, Rakuten's page for Viator showed 11% cash back (11 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the lowest of our 8 daily readings since Nov 24). BeFrugal's page for Viator showed 16% cash back the same morning.
 
 Yes. On November 25, 2026, Rakuten's Viator page showed 11% cash back, with a "was 2%" label. Cash back is paid on completed tours only, and theme park purchases, virtual tours, gift vouchers and bookings made with a discount code or card-linked offer earn nothing.
 

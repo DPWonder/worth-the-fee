@@ -5,7 +5,7 @@ Rate read from Rakuten: 2026-12-01
 Facts checked: 2026-11-24
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On December 1, 2026, Rakuten's page for PetSmart showed 15% cash back (our 8 daily readings since Nov 24 range from 10% to 20%).
+On December 1, 2026, Rakuten's page for PetSmart showed 15% cash back (15 Membership Rewards points per dollar if your Rakuten account is set to Amex points; our 8 daily readings since Nov 24 range from 10% to 20%). BeFrugal's page for PetSmart showed 7% cash back the same morning.
 
 Yes. On November 24, 2026, Rakuten's PetSmart page showed 10% cash back, raised from a usual 2%. Pharmacy items, veterinary care, adoption services, gift cards and every Autoship order after the first earn nothing.
 

@@ -4,7 +4,7 @@ Source: https://itsworththefee.com/rakuten-cabelas-cash-back-how-it-works/
 Rates read: 2026-12-01
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On December 1, 2026, Rakuten's page for Cabela's showed 10% cash back. That is the highest of our 3 daily readings since Nov 29; the lowest was 3%, last seen Nov 30.
+On December 1, 2026, Rakuten's page for Cabela's showed 10% cash back. That is the highest of our 3 daily readings since Nov 29; the lowest was 3%, last seen Nov 30. BeFrugal's page for Cabela's showed 8% cash back the same morning.
 
 ## Every reading of Cabela's
 
@@ -17,7 +17,7 @@ On December 1, 2026, Rakuten's page for Cabela's showed 10% cash back. That is t
 ## Quick answers
 
 **What is the Rakuten cash back rate at Cabela's today?**
-On December 1, 2026, Rakuten's page for Cabela's showed 10% cash back. That is the highest of our 3 daily readings since Nov 29; the lowest was 3%, last seen Nov 30.
+On December 1, 2026, Rakuten's page for Cabela's showed 10% cash back. That is the highest of our 3 daily readings since Nov 29; the lowest was 3%, last seen Nov 30. BeFrugal's page for Cabela's showed 8% cash back the same morning.
 
 **What is the highest Rakuten rate Cabela's has shown?**
 The highest of our 3 daily readings since November 29, 2026 is 10% cash back, last seen December 1, 2026. The lowest is 3% cash back, last seen November 30, 2026.
