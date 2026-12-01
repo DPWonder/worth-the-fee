@@ -1,4 +1,4 @@
-# Highest Rakuten cash back at beauty stores today, read every morning
+# Rakuten cash back at beauty stores today
 
 Source: https://itsworththefee.com/rakuten-beauty-cash-back-today/
 Rates read: 2026-12-01

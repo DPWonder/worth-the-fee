@@ -1,4 +1,4 @@
-# Rakuten Belk cash back today: 10%, read every morning
+# Rakuten Belk cash back today: 10%
 
 Source: https://itsworththefee.com/rakuten-belk-cash-back-how-it-works/
 Rates read: 2026-12-01

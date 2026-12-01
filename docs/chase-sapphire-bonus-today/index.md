@@ -1,4 +1,4 @@
-# Chase Sapphire Preferred and Reserve bonus today: public offer against referral offer, read every morning
+# Chase Sapphire bonus today: 75,000 / 100,000 points
 
 Source: https://itsworththefee.com/chase-sapphire-bonus-today/
 Offers read: 2026-12-01

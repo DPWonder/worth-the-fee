@@ -1,4 +1,4 @@
-# Highest Rakuten cash back at sporting goods and outdoor stores today, read every morning
+# Rakuten rates at sporting goods and outdoor stores
 
 Source: https://itsworththefee.com/rakuten-sporting-goods-and-outdoors-cash-back-today/
 Rates read: 2026-12-01

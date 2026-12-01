@@ -1,4 +1,4 @@
-# Rakuten Men's Wearhouse cash back today: 17%, read every morning
+# Rakuten Men's Wearhouse cash back today: 17%
 
 Source: https://itsworththefee.com/rakuten-mens-wearhouse-cash-back-how-it-works/
 Rates read: 2026-12-01

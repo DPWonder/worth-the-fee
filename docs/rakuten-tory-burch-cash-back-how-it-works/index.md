@@ -1,4 +1,4 @@
-# Rakuten Tory Burch cash back today: 12%, read every morning
+# Rakuten Tory Burch cash back today: 12%
 
 Source: https://itsworththefee.com/rakuten-tory-burch-cash-back-how-it-works/
 Rates read: 2026-12-01

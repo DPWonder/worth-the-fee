@@ -1,4 +1,4 @@
-# Highest Rakuten cash back at home and furniture stores today, read every morning
+# Rakuten rates at home and furniture stores today
 
 Source: https://itsworththefee.com/rakuten-home-and-furniture-cash-back-today/
 Rates read: 2026-12-01

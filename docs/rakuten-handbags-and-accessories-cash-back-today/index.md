@@ -1,4 +1,4 @@
-# Highest Rakuten cash back at handbag and accessory stores today, read every morning
+# Rakuten rates at handbag and accessory stores
 
 Source: https://itsworththefee.com/rakuten-handbags-and-accessories-cash-back-today/
 Rates read: 2026-12-01

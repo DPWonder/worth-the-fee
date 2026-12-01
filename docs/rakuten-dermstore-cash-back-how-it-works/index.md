@@ -1,4 +1,4 @@
-# Rakuten Dermstore cash back today: 10%, read every morning
+# Rakuten Dermstore cash back today: 10%
 
 Source: https://itsworththefee.com/rakuten-dermstore-cash-back-how-it-works/
 Rates read: 2026-12-01

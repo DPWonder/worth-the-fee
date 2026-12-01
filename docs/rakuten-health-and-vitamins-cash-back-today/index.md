@@ -1,4 +1,4 @@
-# Highest Rakuten cash back at health and vitamin stores today, read every morning
+# Rakuten rates at health and vitamin stores today
 
 Source: https://itsworththefee.com/rakuten-health-and-vitamins-cash-back-today/
 Rates read: 2026-12-01

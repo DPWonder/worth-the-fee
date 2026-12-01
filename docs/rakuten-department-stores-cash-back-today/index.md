@@ -1,4 +1,4 @@
-# Highest Rakuten cash back at department stores today, read every morning
+# Rakuten cash back at department stores today
 
 Source: https://itsworththefee.com/rakuten-department-stores-cash-back-today/
 Rates read: 2026-12-01

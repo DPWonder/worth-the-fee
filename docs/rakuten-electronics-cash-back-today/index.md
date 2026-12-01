@@ -1,4 +1,4 @@
-# Highest Rakuten cash back at electronics stores today, read every morning
+# Rakuten cash back at electronics stores today
 
 Source: https://itsworththefee.com/rakuten-electronics-cash-back-today/
 Rates read: 2026-12-01

@@ -1,4 +1,4 @@
-# Rakuten Champs Sports cash back today: 10%, read every morning
+# Rakuten Champs Sports cash back today: 10%
 
 Source: https://itsworththefee.com/rakuten-champs-sports-cash-back-how-it-works/
 Rates read: 2026-12-01

@@ -1,4 +1,4 @@
-# Rakuten cash back rate changes today: which stores went up and down, read every morning
+# Rakuten cash back rate changes today, by store
 
 Source: https://itsworththefee.com/rakuten-cash-back-rate-changes-today/
 Rates read: 2026-12-01

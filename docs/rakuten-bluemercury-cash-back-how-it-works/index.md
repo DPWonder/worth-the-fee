@@ -1,4 +1,4 @@
-# Rakuten Bluemercury cash back today: 10%, read every morning
+# Rakuten Bluemercury cash back today: 10%
 
 Source: https://itsworththefee.com/rakuten-bluemercury-cash-back-how-it-works/
 Rates read: 2026-12-01

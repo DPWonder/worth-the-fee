@@ -1,4 +1,4 @@
-# Rakuten cash back after Cyber Monday 2026: which stores kept the rate, read every morning
+# Rakuten rates after Cyber Monday 2026, by store
 
 Source: https://itsworththefee.com/rakuten-rates-after-cyber-monday-2026/
 Rates read: 2026-12-01

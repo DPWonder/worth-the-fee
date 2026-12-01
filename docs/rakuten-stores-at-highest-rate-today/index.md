@@ -1,4 +1,4 @@
-# Which stores are at their highest Rakuten rate today? Read every morning
+# Stores at their highest Rakuten rate today
 
 Source: https://itsworththefee.com/rakuten-stores-at-highest-rate-today/
 Rates read: 2026-12-01

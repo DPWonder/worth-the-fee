@@ -1,4 +1,4 @@
-# Highest Rakuten cash back at shoe stores today, read every morning
+# Rakuten cash back at shoe stores today
 
 Source: https://itsworththefee.com/rakuten-shoes-cash-back-today/
 Rates read: 2026-12-01

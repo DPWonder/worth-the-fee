@@ -1,4 +1,4 @@
-# Highest Rakuten cash back at travel sites today, read every morning
+# Rakuten cash back at travel sites today
 
 Source: https://itsworththefee.com/rakuten-travel-cash-back-today/
 Rates read: 2026-12-01

@@ -1,4 +1,4 @@
-# Rakuten Crate & Barrel cash back today: up to 10%, read every morning
+# Rakuten Crate & Barrel cash back today: up to 10%
 
 Source: https://itsworththefee.com/rakuten-crate-and-barrel-cash-back-how-it-works/
 Rates read: 2026-12-01

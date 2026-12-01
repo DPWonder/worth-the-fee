@@ -174,3 +174,11 @@ section.newest { padding-bottom: 0; }
 .ratenow { font-size: 16px; margin: 0 0 16px !important; padding: 10px 14px; border-left: 3px solid currentColor; }
 .homerates { padding-top: 8px; }
 .homerates .minicta { margin-top: 18px; }
+
+/* store pages: the line for people who already have Rakuten is normal text in a light box, and the Rakuten button is the
+   quiet one where Rakuten showed no cash back */
+.fine.member { background: var(--fog); border: 1px solid var(--line); border-radius: 12px; padding: 12px 16px; color: var(--text); font-size: inherit; margin: 0 0 24px !important; }
+.btn.small.minor { background: transparent; color: var(--muted); border: 1px solid var(--line); font-weight: 600; padding: 6px 12px; font-size: 13px; }
+.minicta.nopay span { flex-basis: 100%; }
+/* header: one row of topics on a laptop-width window (it wrapped under the name at about 1110px) */
+@media (min-width: 901px) and (max-width: 1240px) { nav[aria-label="Topics"] a { padding: 7px 9px; font-size: 14px; } }

@@ -1,4 +1,4 @@
-# Is Rakuten having a double cash back sale today? Read every morning
+# Is Rakuten having a double cash back sale today?
 
 Source: https://itsworththefee.com/is-rakuten-having-a-sale-today/
 Promotions page read: 2026-12-01
