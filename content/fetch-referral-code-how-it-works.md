@@ -47,7 +47,18 @@ This site has not confirmed a dollar value from Fetch's own pages. Points are tr
 
 Fetch pays points on receipts after you shop anywhere. A portal such as Rakuten pays a percentage when you start an online order from its site, and its new-member bonus is larger: see [how the Rakuten $50 bonus works](/is-the-rakuten-50-bonus-real/). The two can be used on the same purchase, because one tracks the click and the other reads the receipt.
 
+## Quick answers
+
+**When do you have to enter a Fetch referral code?**
+Before your first receipt is snapped. Fetch's referral guide, read December 1, 2026, says the code no longer works after that.
+
+**How many points is a Fetch referral code worth?**
+Fetch's guide says the new user and the member who shared the code each typically get 2,000 points, with more during promotions. The app shows the amount on the day you join.
+
+**Can an existing Fetch user enter a referral code?**
+No. Fetch's terms of service say a referral must be a new user; current users and inactive former users do not qualify.
+
 ## Sources
 
-- Fetch, "The ultimate Fetch referral guide": https://fetch.com/the-ultimate-fetch-referral-guide (read December 1, 2026)
-- Fetch, Terms of Service, sections 12, 13 and 27: https://fetch.com/terms-of-service (read December 1, 2026)
+- [Fetch: The ultimate Fetch referral guide](https://fetch.com/the-ultimate-fetch-referral-guide)
+- [Fetch: Terms of Service, sections 12, 13 and 27](https://fetch.com/terms-of-service)
