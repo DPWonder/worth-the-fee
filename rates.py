@@ -141,6 +141,7 @@ STORES = [
     ("Oriental Trading", "shop/orientaltradingcompany", ""), ("Hobby Lobby", "shop/hobbylobby", ""), ("Cricut", "shop/cricut", ""), ("Hallmark", "shop/hallmark", ""),
     ("Sweetwater", "shop/sweetwater", ""), ("Tire Rack", "shop/tirerack", ""), ("AliExpress", "shop/aliexpress", ""), ("Stitch Fix", "shop/stitchfix", ""),
     ("Dollar Shave Club", "shop/dollarshaveclub", ""), ("Harry's", "shop/harrys", ""),
+    ("Lovevery", "shop/lovevery", ""),
 ]
 
 
