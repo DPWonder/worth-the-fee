@@ -709,7 +709,9 @@ def home_rates_html():
             f'<a href="{BASE}{AFTER_PATH}">Rates after Cyber Monday</a> &middot; '
             f'<a href="{BASE}rakuten-rate-history/">Every reading since November 24</a> &middot; '
             f'<a href="{BASE}how-does-rakuten-work-step-by-step/">How Rakuten works, before you join</a> &middot; '
-            f'<a href="{BASE}cash-back-sign-up-bonuses-compared/">Sign-up bonuses at five cash back programs, side by side</a></p>'
+            f'<a href="{BASE}cash-back-sign-up-bonuses-compared/">Sign-up bonuses at five cash back programs, side by side</a> &middot; '
+            f'<a href="{BASE}rakuten-referral-link-december-2026/">Rakuten referral link, December 2026</a> &middot; '
+            f'<a href="{BASE}rakuten-sign-up-bonus-december-2026/">Rakuten sign-up bonus, December 2026</a></p>'
             f'{category_links_html()}{mini_cta(["rakuten"])}</div></section>')
 
 
@@ -1011,9 +1013,12 @@ def befrugal_page():
         return f'<a href="{BASE}{s}/">{esc(store)}</a>' if s else esc(store)
 
     # the higher headline rate is the link; both when they tie or are not compared; never a site that showed no rate
-    rk_cell = lambda r: (go_rate("rakuten", r[1]) if r[3] != "befrugal" else esc(r[1])) + rate_badges(STORE_INDEX.get(r[0], ("", ""))[1], day)
-    bf_cell = lambda r: go_rate("befrugal", r[2]) if r[3] != "rakuten" else esc(r[2])
-    trs = "".join(f"<tr><td>{link(r[0])}</td><td>{rk_cell(r)}</td><td>{bf_cell(r)}</td><td>{label[r[3]]}</td></tr>" for r in rows)
+    # only the first BF_LINK_ROWS rows carry referral links; the rest of a long table is plain text
+    BF_LINK_ROWS = 20
+    go = lambda key, rate, i: go_rate(key, rate) if i < BF_LINK_ROWS else esc(rate if rate and rate != "None" else "")
+    rk_cell = lambda r, i: (go("rakuten", r[1], i) if r[3] != "befrugal" else esc(r[1])) + rate_badges(STORE_INDEX.get(r[0], ("", ""))[1], day)
+    bf_cell = lambda r, i: go("befrugal", r[2], i) if r[3] != "rakuten" else esc(r[2])
+    trs = "".join(f"<tr><td>{link(r[0])}</td><td>{rk_cell(r, i)}</td><td>{bf_cell(r, i)}</td><td>{label[r[3]]}</td></tr>" for i, r in enumerate(rows))
     pair = lambda r: f"{r[0]} (BeFrugal {r[2].lower()}, Rakuten {r[1].lower()})"
     names = lambda g, k=8: ", ".join(pair(r) for r in g[:k]) + (f" and {len(g) - k} more" if len(g) > k else "")
     a1 = (f"By headline rate on {long}, BeFrugal's page showed more at {len(bfw)} of the {_stores(n)} we read at both sites, "
@@ -1570,7 +1575,8 @@ def plain(md_text):
 # A rate in a table links to our own redirect page (/go/<key>/) with data-pos="table", so a press in a table is counted
 # apart from the buttons ("top", "member", "bottom"). TABLE_NOTE goes directly above every table that carries such links.
 TABLE_NOTE = ('<p class="fine tablenote">The linked rates in this table are this site\'s own refer-a-friend links. '
-              'The person who runs this site gets a bonus if you join through one and qualify.</p>')
+              'The person who runs this site gets a bonus if you join through one and qualify. A headline rate can carry conditions, '
+              'such as new customers only or certain plans or items; Rakuten\'s store page states them, so read it before you buy.</p>')
 PUBLIC_OWNER = {"chase": "Chase", "amex": "Amex"}
 
 
@@ -3053,6 +3059,7 @@ def build():
 <p class="lede">Every refer-a-friend link on this site, in one place. Each box says what the offer was when we last checked and what we receive.</p>
 <p class="disclosure">These are referral links. We earn points or cash if you sign up through one. Compare with the company's public offer first; it can be higher. <a href="{BASE}disclosure/">How we earn</a>.</p>
 <p>Joining one of the cash back programs for the first time? <a href="{BASE}cash-back-sign-up-bonuses-compared/">The five sign-up bonuses side by side</a>, with what each asks you to do.</p>
+<p>Each referral link or code, with the offer as read this month: <a href="{BASE}rakuten-referral-link-december-2026/">Rakuten</a> &middot; <a href="{BASE}capital-one-shopping-referral-link-december-2026/">Capital One Shopping</a> &middot; <a href="{BASE}amex-platinum-referral-link-december-2026/">Amex Platinum</a> &middot; <a href="{BASE}chase-sapphire-preferred-referral-link-december-2026/">Chase Sapphire Preferred</a> &middot; <a href="{BASE}chase-sapphire-reserve-referral-link-december-2026/">Chase Sapphire Reserve</a> &middot; <a href="{BASE}befrugal-referral-link-december-2026/">BeFrugal</a> &middot; <a href="{BASE}fetch-referral-code-december-2026/">Fetch</a></p>
 {offer_boxes}
 <h2>Before you use one</h2>
 <ul><li>Offers vary by applicant and change without notice. The company's page is the final word.</li>
@@ -3202,7 +3209,7 @@ b.addEventListener('click',function(){{try{{localStorage.setItem('wtf_noga','1')
     sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(
         f"<url><loc>{SITE}{u}</loc><lastmod>{d}</lastmod></url>\n" for u, d in urls) + "</urlset>\n"
     write("sitemap.xml", sm)
-    ai_bots = ['GPTBot', 'OAI-SearchBot', 'ChatGPT-User', 'ClaudeBot', 'Claude-SearchBot', 'Claude-User', 'PerplexityBot', 'Perplexity-User', 'Google-Extended', 'Applebot-Extended', 'bingbot', 'CCBot']
+    ai_bots = ['GPTBot', 'OAI-SearchBot', 'ChatGPT-User', 'ClaudeBot', 'Claude-SearchBot', 'Claude-User', 'PerplexityBot', 'Perplexity-User', 'Google-Extended', 'Applebot-Extended', 'bingbot', 'CCBot', 'meta-webindexer', 'meta-externalfetcher', 'DuckAssistBot', 'YouBot', 'Applebot']
     robots = "User-agent: *\nAllow: /\nDisallow: /go/\n\n" + "".join(
         f"User-agent: {b}\nAllow: /\nDisallow: /go/\n\n" for b in ai_bots) + f"Sitemap: {SITE}sitemap.xml\n"
     write("robots.txt", robots)

@@ -13,7 +13,7 @@ This page is information, not financial advice. Rates change daily, so check the
 
 ## The rate
 
-The page showed 2% with no "was" label and no rate by category. A "was" label appears when a rate has been raised above the store's usual rate, so 2% is the plain rate. Every Black Friday offer on the page carried the same 2%. Nothing on the page promises a higher rate on Black Friday (November 27, 2026) or Cyber Monday (November 30, 2026). Rakuten lists the store as "Columbia Sportswear".
+The page showed 2% with no "was" label and no rate by category. A "was" label appears when a rate has been raised above the store's usual rate, so 2% is the plain rate. Every Black Friday offer on the page carried the same 2% that day, and nothing on the page then promised a higher rate for Black Friday (November 27, 2026) or Cyber Monday (November 30, 2026). The readings since are in the table of daily readings on this page. Rakuten lists the store as "Columbia Sportswear".
 
 ## What is excluded
 

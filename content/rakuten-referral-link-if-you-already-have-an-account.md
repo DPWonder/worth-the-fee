@@ -3,13 +3,13 @@ title: Can you use a Rakuten referral link if you already have an account?
 slug: rakuten-referral-link-if-you-already-have-an-account
 description: No. Rakuten's terms, read December 1, 2026, give the $50 referral bonus to new members only and allow one account per person, old accounts included.
 topic: rakuten
-cta: rakuten
+cta: capitaloneshopping, befrugal
 checked: 2026-12-01
 ---
 
 No: a Rakuten referral link does nothing for a person who already has a Rakuten account, because the $50 bonus read on December 1, 2026 is for new members only and Rakuten's terms allow one account per person. That includes an account opened years ago and an old Ebates account.
 
-This page is information, not financial advice. The button on this page is this site's own refer-a-friend link. If a person without an account joins through it and qualifies, the person who runs this site also gets a $50 bonus from Rakuten. The offer is for people who do not have a Rakuten account yet, so an existing member has no use for the button.
+This page is information, not financial advice. A Rakuten referral link does nothing for an existing member, so this page carries no Rakuten button. The buttons on this page are this site's own referral links for two other cash back programs, Capital One Shopping and BeFrugal, which a Rakuten member can still join as a new member; what each pays the person who runs this site is stated beside the button.
 
 ## What the terms say
 
