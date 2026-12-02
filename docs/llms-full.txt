@@ -971,7 +971,7 @@ Once a day, in the morning Pacific time. A script opens each store's public page
 
 ---
 
-# Stores at their highest Rakuten rate today
+# Stores at their highest Rakuten rate today, December 2026
 
 Source: https://itsworththefee.com/rakuten-stores-at-highest-rate-today/
 Rates read: 2026-12-02
@@ -1163,7 +1163,7 @@ On December 2, 2026, 3 of 167 stores we read daily showed their highest Rakuten 
 
 ---
 
-# Rakuten rates after Cyber Monday 2026, by store
+# Which Rakuten stores dropped after Cyber Monday 2026? By store
 
 Source: https://itsworththefee.com/rakuten-rates-after-cyber-monday-2026/
 Rates read: 2026-12-02

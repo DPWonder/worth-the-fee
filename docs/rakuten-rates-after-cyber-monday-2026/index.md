@@ -1,4 +1,4 @@
-# Rakuten rates after Cyber Monday 2026, by store
+# Which Rakuten stores dropped after Cyber Monday 2026? By store
 
 Source: https://itsworththefee.com/rakuten-rates-after-cyber-monday-2026/
 Rates read: 2026-12-02
