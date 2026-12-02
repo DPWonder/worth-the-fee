@@ -58,6 +58,10 @@ User-agent: meta-externalfetcher
 Allow: /
 Disallow: /go/
 
+User-agent: Bravebot
+Allow: /
+Disallow: /go/
+
 User-agent: DuckAssistBot
 Allow: /
 Disallow: /go/

@@ -422,6 +422,21 @@ def _released():
 GENERATED = _released()
 
 
+def _store_terms():
+    """store -> (day read, one-line summary, [items]) from research/store-terms.csv: what Rakuten's own page for the store
+    says does not earn cash back, restated in this site's words on the day given. Only stores someone has read."""
+    import csv
+    p = ROOT / "research" / "store-terms.csv"
+    if not p.exists():
+        return {}
+    with open(p, newline="", encoding="utf-8") as f:
+        return {r["store"]: (r["read"], r["short"].strip(), [x.strip() for x in r["items"].split("|") if x.strip()])
+                for r in csv.DictReader(f)}
+
+
+STORE_TERMS = _store_terms()
+
+
 def release_store_pages():
     """Releases more generated store pages, up to STORE_PAGES_PER_DAY for today, the highest rate in the newest reading
     first. Writes research/store-page-release.json only when something was added. Returns the slugs released now."""
@@ -436,6 +451,10 @@ def release_store_pages():
     for name, (sl, key, addr) in STORE_INDEX.items():
         h = STORE_HISTORY.get(key, [])
         if sl in days or _has_content(sl) or not h or h[-1][0] != newest:
+            continue
+        if name not in STORE_TERMS:
+            # Since 2026-12-02 (owner's instruction after outside review 5) a store gets a page only once Rakuten's own
+            # exclusions for it have been read into research/store-terms.csv, so no new page is a rate and nothing else.
             continue
         n = _pct(h[-1][1])
         wait.append((-(0.5 if n is None else n), name.lower(), sl))   # a dollar amount ranks under every percentage
@@ -1017,7 +1036,7 @@ def befrugal_page():
 
     # the higher headline rate is the link; both when they tie or are not compared; never a site that showed no rate
     # only the first BF_LINK_ROWS rows carry referral links; the rest of a long table is plain text
-    BF_LINK_ROWS = 20
+    BF_LINK_ROWS = 0   # owner's instruction 2026-12-02: no referral links in the rows; the page's labeled buttons carry them
     go = lambda key, rate, i: go_rate(key, rate) if i < BF_LINK_ROWS else esc(rate if rate and rate != "None" else "")
     rk_cell = lambda r, i: (go("rakuten", r[1], i) if r[3] != "befrugal" else esc(r[1])) + rate_badges(STORE_INDEX.get(r[0], ("", ""))[1], day)
     bf_cell = lambda r, i: go("befrugal", r[2], i) if r[3] != "rakuten" else esc(r[2])
@@ -1045,7 +1064,7 @@ def befrugal_page():
 <p>This page is information, not financial advice. It sets two headline rates side by side and says nothing about which site tracks purchases more reliably or pays sooner. A rate can change within a day, and the rate each site shows when you activate is the one that counts.</p>
 <h2>Every store read at both sites on {long}</h2>
 <p>Sorted by the gap between the two headline rates, widest first. "Up to" means the top rate applies to some items or categories only; most earn less. "None" means the store's page on that site showed no cash back. "Not compared" means a site showed a dollar amount, which is not ranked against a percentage.</p>
-{TABLE_NOTE}
+<p class="fine tablenote">The rates in this table are plain text, not links. A headline rate can carry conditions, such as new customers only or certain plans or items; each site's store page states them, so read it before you buy.</p>
 <div class="tablewrap"><table class="twosites"><thead><tr><th>Store</th><th>Rakuten on {nice}</th><th>BeFrugal on {nice}</th><th>Higher headline</th></tr></thead><tbody>{trs}</tbody></table></div>
 <h2>How to read the table</h2>
 <ul><li><strong>The headline is a ceiling when it says "up to".</strong> Each site lists a rate for each category on its own store page, and the one for your item can be far below the headline. Open both store pages and compare the category you are buying.</li>
@@ -1980,21 +1999,6 @@ def card_offer_page():
 
 # Generated store pages only: Google is asked not to index them; Bing and every other reader still do.
 GOOGLE_NOINDEX = '<meta name="googlebot" content="noindex">'
-
-
-def _store_terms():
-    """store -> (day read, one-line summary, [items]) from research/store-terms.csv: what Rakuten's own page for the store
-    says does not earn cash back, restated in this site's words on the day given. Only stores someone has read."""
-    import csv
-    p = ROOT / "research" / "store-terms.csv"
-    if not p.exists():
-        return {}
-    with open(p, newline="", encoding="utf-8") as f:
-        return {r["store"]: (r["read"], r["short"].strip(), [x.strip() for x in r["items"].split("|") if x.strip()])
-                for r in csv.DictReader(f)}
-
-
-STORE_TERMS = _store_terms()
 
 
 def store_page(slug):
@@ -3249,7 +3253,7 @@ b.addEventListener('click',function(){{try{{localStorage.setItem('wtf_noga','1')
     sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(
         f"<url><loc>{SITE}{u}</loc><lastmod>{d}</lastmod></url>\n" for u, d in urls) + "</urlset>\n"
     write("sitemap.xml", sm)
-    ai_bots = ['GPTBot', 'OAI-SearchBot', 'ChatGPT-User', 'ClaudeBot', 'Claude-SearchBot', 'Claude-User', 'PerplexityBot', 'Perplexity-User', 'Google-Extended', 'Applebot-Extended', 'bingbot', 'CCBot', 'meta-webindexer', 'meta-externalfetcher', 'DuckAssistBot', 'YouBot', 'Applebot']
+    ai_bots = ['GPTBot', 'OAI-SearchBot', 'ChatGPT-User', 'ClaudeBot', 'Claude-SearchBot', 'Claude-User', 'PerplexityBot', 'Perplexity-User', 'Google-Extended', 'Applebot-Extended', 'bingbot', 'CCBot', 'meta-webindexer', 'meta-externalfetcher', 'Bravebot', 'DuckAssistBot', 'YouBot', 'Applebot']
     robots = "User-agent: *\nAllow: /\nDisallow: /go/\n\n" + "".join(
         f"User-agent: {b}\nAllow: /\nDisallow: /go/\n\n" for b in ai_bots) + f"Sitemap: {SITE}sitemap.xml\n"
     write("robots.txt", robots)
