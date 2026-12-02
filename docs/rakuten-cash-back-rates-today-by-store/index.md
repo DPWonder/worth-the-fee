@@ -40,55 +40,55 @@ This page is information, not financial advice. Rates change daily, and sometime
 | [Crocs](/rakuten-crocs-cash-back-how-it-works/) | 10% | Was 15% |
 | [CVS](/rakuten-cvs-cash-back-how-it-works/) | 10% | Was 3% |
 | [Dermstore](/rakuten-dermstore-cash-back-how-it-works/) | 10% | Was 20% |
-| Disney Store | 10% | Was 15% |
+| [Disney Store](/rakuten-disney-store-cash-back-how-it-works/) | 10% | Was 15% |
 | [DSW](/rakuten-dsw-cash-back-how-it-works/) | 10% | Was 15% |
 | [Dyson](/rakuten-dyson-cash-back-how-it-works/) | 10% | Was 20% |
-| Eddie Bauer | 10% | Was 15% |
-| Estee Lauder | 10% | Was 15% |
+| [Eddie Bauer](/rakuten-eddie-bauer-cash-back-how-it-works/) | 10% | Was 15% |
+| [Estee Lauder](/rakuten-estee-lauder-cash-back-how-it-works/) | 10% | Was 15% |
 | [Expedia](/rakuten-expedia-booking-com-cash-back/) | Up to 10% | Was up to 15% |
-| Finish Line | 10% | Was 15% |
+| [Finish Line](/rakuten-finish-line-cash-back-how-it-works/) | 10% | Was 15% |
 | [Foot Locker](/rakuten-foot-locker-cash-back-how-it-works/) | 10% | Was 15% |
 | [Gap](/rakuten-gap-cash-back-how-it-works/) | 10% | Was 15% |
-| Glossier | 10% | Was 15% |
-| GNC | 10% | Was 15% |
-| Groupon | 10% | Was 15% |
-| Hoka | 10% | Was 15% |
-| Hollister | 10% | Was 15% |
+| [Glossier](/rakuten-glossier-cash-back-how-it-works/) | 10% | Was 15% |
+| [GNC](/rakuten-gnc-cash-back-how-it-works/) | 10% | Was 15% |
+| [Groupon](/rakuten-groupon-cash-back-how-it-works/) | 10% | Was 15% |
+| [Hoka](/rakuten-hoka-cash-back-how-it-works/) | 10% | Was 15% |
+| [Hollister](/rakuten-hollister-cash-back-how-it-works/) | 10% | Was 15% |
 | [Hotels.com](/rakuten-hotels-com-cash-back-how-it-works/) | Up to 10% | Was up to 15% |
-| HSN | 10% | Was 15% |
-| iHerb | 10% | Was 15% |
+| [HSN](/rakuten-hsn-cash-back-how-it-works/) | 10% | Was 15% |
+| [iHerb](/rakuten-iherb-cash-back-how-it-works/) | 10% | Was 15% |
 | [IHG](/rakuten-ihg-cash-back-how-it-works/) | 10% | Was 15% |
-| JD Sports | 10% | Was 15% |
-| Journeys | 10% | Was 15% |
-| L.L.Bean | 10% | Was 15% |
-| Lands' End | 10% | Was 15% |
-| Lane Bryant | 10% | Was 15% |
-| LEGO | Up to 10% | Was up to 15% |
+| [JD Sports](/rakuten-jd-sports-cash-back-how-it-works/) | 10% | Was 15% |
+| [Journeys](/rakuten-journeys-cash-back-how-it-works/) | 10% | Was 15% |
+| [L.L.Bean](/rakuten-l-l-bean-cash-back-how-it-works/) | 10% | Was 15% |
+| [Lands' End](/rakuten-lands-end-cash-back-how-it-works/) | 10% | Was 15% |
+| [Lane Bryant](/rakuten-lane-bryant-cash-back-how-it-works/) | 10% | Was 15% |
+| [LEGO](/rakuten-lego-cash-back-how-it-works/) | Up to 10% | Was up to 15% |
 | [Lenovo](/rakuten-laptop-cash-back-dell-hp-lenovo/) | 10% | Was 15% |
 | [Levi's](/rakuten-levis-cash-back-how-it-works/) | 10% | Was 15% |
-| Loft | 10% | Was 15% |
-| MAC Cosmetics | 10% | Was 15% |
+| [Loft](/rakuten-loft-cash-back-how-it-works/) | 10% | Was 15% |
+| [MAC Cosmetics](/rakuten-mac-cosmetics-cash-back-how-it-works/) | 10% | Was 15% |
 | [Macy's](/rakuten-macys-cash-back-how-it-works/) | 10% | Was 15% |
-| Michael Kors | 10% | Was 15% |
+| [Michael Kors](/rakuten-michael-kors-cash-back-how-it-works/) | 10% | Was 15% |
 | [New Balance](/rakuten-new-balance-cash-back-how-it-works/) | 10% | Was 15% |
 | [Nike](/rakuten-nike-cash-back-how-it-works/) | 10% | Same |
-| Oakley | Up to 10% | Was up to 25% |
+| [Oakley](/rakuten-oakley-cash-back-how-it-works/) | Up to 10% | Was up to 25% |
 | [Office Depot](/rakuten-office-depot-cash-back-how-it-works/) | Up to 10% | Was up to 15% |
 | [Petco](/rakuten-petco-cash-back-how-it-works/) | 10% | Was 20% |
 | [Priceline](/rakuten-priceline-cash-back-how-it-works/) | Up to 10% | Same |
-| Puma | 10% | Was 15% |
+| [Puma](/rakuten-puma-cash-back-how-it-works/) | 10% | Was 15% |
 | [Ray-Ban](/rakuten-ray-ban-cash-back-how-it-works/) | Up to 10% | Was up to 25% |
 | [Saks Fifth Avenue](/rakuten-saks-fifth-avenue-cash-back-how-it-works/) | 10% | Was 15% |
 | [Sam's Club](/rakuten-sams-club-cash-back-how-it-works/) | Up to 10% | Was up to 15% |
 | [Shein](/rakuten-shein-cash-back-how-it-works/) | 10% | Was 15% |
 | [Staples](/rakuten-staples-cash-back-how-it-works/) | Up to 10% | Was up to 15% |
-| Steve Madden | 10% | Was 15% |
-| Sunglass Hut | Up to 10% | Was up to 15% |
-| Tarte | 10% | Was 15% |
+| [Steve Madden](/rakuten-steve-madden-cash-back-how-it-works/) | 10% | Was 15% |
+| [Sunglass Hut](/rakuten-sunglass-hut-cash-back-how-it-works/) | Up to 10% | Was up to 15% |
+| [Tarte](/rakuten-tarte-cash-back-how-it-works/) | 10% | Was 15% |
 | [The North Face](/rakuten-the-north-face-cash-back-how-it-works/) | 10% | Was 15% |
-| Timberland | 10% | Was 15% |
-| Torrid | 10% | Was 15% |
-| UGG | 10% | Was 15% |
+| [Timberland](/rakuten-timberland-cash-back-how-it-works/) | 10% | Was 15% |
+| [Torrid](/rakuten-torrid-cash-back-how-it-works/) | 10% | Was 15% |
+| [UGG](/rakuten-ugg-cash-back-how-it-works/) | 10% | Was 15% |
 | [Ulta](/rakuten-ulta-cash-back-how-it-works/) | 10% | Was 15% |
 | Vistaprint | 10% | Was 15% |
 | Vivid Seats | 10% | Was 2% |

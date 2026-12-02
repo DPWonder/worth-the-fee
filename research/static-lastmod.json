@@ -123,6 +123,10 @@
   "date": "2026-12-01",
   "id": "2bac18f3f53470abfc26dcbc58535413c45c1d01"
  },
+ "/befrugal-sign-up-bonus-today/": {
+  "date": "2026-12-01",
+  "id": "e66ef510d0b002e07796728b41d33fa3e1ee25a9"
+ },
  "/befrugal-target-cash-back-today/": {
   "date": "2026-12-01",
   "id": "4f8b6216f9b7285f1f5813184af596414cb6b046"
@@ -149,11 +153,19 @@
  },
  "/chase-sapphire-bonus-today/": {
   "date": "2026-12-01",
-  "id": "485eb7b2ba4374f37f70974b1cfafe1c22ca323f"
+  "id": "44e5f4682c603c982e2591abd35ce33e677d338e"
+ },
+ "/chase-sapphire-preferred-bonus-today/": {
+  "date": "2026-12-01",
+  "id": "19d30f40be96aedeaffafb29f3d9ec627a21acb8"
+ },
+ "/chase-sapphire-reserve-bonus-today/": {
+  "date": "2026-12-01",
+  "id": "523cb6f8225f40bc5765e004a0e4966636af408c"
  },
  "/chase-sapphire/": {
   "date": "2026-12-01",
-  "id": "35351ae301d93c33642896c2e40f85b77f64c671"
+  "id": "b8646daadfdd9e46e6ef0d518a2c7cf66299dd94"
  },
  "/contact/": {
   "date": "2026-12-01",
@@ -175,6 +187,10 @@
   "date": "2026-12-01",
   "id": "4104ca2da2571b79004ff5301a5510e270dd1644"
  },
+ "/fetch-referral-bonus-today/": {
+  "date": "2026-12-01",
+  "id": "3f7647167b977be7b9d5a5299029323b3c90b5fb"
+ },
  "/hawaii-and-golf-trips/": {
   "date": "2026-12-01",
   "id": "1707cb20613c8617c25a50e582aa8a711294d2fa"
@@ -193,7 +209,7 @@
  },
  "/other-cash-back-sites/": {
   "date": "2026-12-01",
-  "id": "b9484cd997f51c41496dec1c762156ced2bdbe27"
+  "id": "a36786d7f47cac6053dbe62717f7674d27640352"
  },
  "/privacy/": {
   "date": "2026-12-01",

@@ -10,3 +10,6 @@ No figure has changed since the first reading on December 1, 2026.
 
 - Chase Sapphire Preferred: public 75,000 points after $5,000 of purchases in the first 3 months; referral 75,000 points after $5,000 of purchases in the first 3 months. The same on both pages.
 - Chase Sapphire Reserve: public 100,000 points after $6,000 of purchases in the first 3 months; referral 100,000 points. The same on both pages.
+
+Chase Sapphire Preferred alone, every reading: https://itsworththefee.com/chase-sapphire-preferred-bonus-today/
+Chase Sapphire Reserve alone, every reading: https://itsworththefee.com/chase-sapphire-reserve-bonus-today/

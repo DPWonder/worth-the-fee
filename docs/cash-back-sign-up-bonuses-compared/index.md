@@ -8,7 +8,7 @@ As read on December 1, 2026, the sign-up bonus for a new member who joins throug
 
 This page is information, not financial advice. The buttons on this page are this site's own referral links; what each pays the person who runs this site is stated beside the button.
 
-## The five bonuses side by side
+## Cash back site and app sign-up bonuses right now, largest first
 
 More on the largest: [the Capital One Shopping sign-up bonus and its steps](/capital-one-shopping-sign-up-bonus/) and [whether the $80 is real](/is-capital-one-shopping-80-bonus-real/).
 
