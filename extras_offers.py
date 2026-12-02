@@ -11,9 +11,17 @@ build.py calls two things here and nothing else:
 3. On the Chase Sapphire page, one sentence under the short answer once research/card-offers.csv holds two or more
    days of the public Sapphire Preferred offer: the highest and the lowest read, or that it has not changed.
 
-Every figure is a string from one of the two files. No referral link is added by any of it."""
+4. One page per program in BONUS_PAGES (Fetch, BeFrugal): the bonus as that program's public page stated it on the
+   newest day it was read, every day's reading in a table, and three questions. A page is written only when the
+   program's newest line holds a bonus figure; PAGE_PATHS then holds its path for build.py's sitemap, and the page is
+   linked from the comparison page, from the program's "how it works" page and from the "Other cash back sites" hub.
+
+Every figure is a string from one of the two files. The standing rules on the program pages are the ones the
+fact-checked page in content/ named in BONUS_PAGES already states, dated with that page's own "checked" day. The only
+referral links are the ones build.py's mini_cta() and cta_html() make from links.json."""
 import csv
 import html
+import json
 import re
 import sys
 from datetime import date
@@ -27,6 +35,22 @@ COMPARE_SLUG = "cash-back-sign-up-bonuses-compared"
 CARD = "Chase Sapphire Preferred"
 MIN_PROGRAMS = 2
 ANSWER = re.compile(r'<div class="answer">.*?</div>', re.S)
+MAX_ROWS = 60
+HUB_SLUG = "other-cash-back-sites"
+PAGE_PATHS = []   # filled by write_pages(): the path of every program page built this time
+BONUS_PAGES = [
+    {"program": "Fetch", "key": "fetch", "path": "fetch-referral-bonus-today/", "published": "2026-12-01",
+     "title": "Fetch referral code bonus today: how many points you get",
+     "link": "Fetch referral code bonus today", "page": "referral page", "what": "bonus for a referral code",
+     "to": " to the member who shares the code", "how": "fetch-referral-code-how-it-works",
+     "how_text": "How a Fetch referral code works, and when it has to be entered"},
+    {"program": "BeFrugal", "key": "befrugal", "path": "befrugal-sign-up-bonus-today/", "published": "2026-12-01",
+     "title": "BeFrugal sign-up bonus today: the amount and how to earn it",
+     "link": "BeFrugal sign-up bonus today", "page": "refer-a-friend page",
+     "what": "sign-up bonus for a new member who joins through a member's link",
+     "to": "", "how": "befrugal-sign-up-bonus-how-it-works",
+     "how_text": "How BeFrugal's sign-up bonus works, and what counts"},
+]
 
 
 def _b():
@@ -81,9 +105,12 @@ def read_today_html(rows=None, today=None):
             f'Every reading: <a href="{_b().BASE}data/{DATA_NAME}">{DATA_NAME}</a>.</p></div>')
 
 
-def _compare(b):
+def _compare(b, built=()):
     f = b.OUT / COMPARE_SLUG / "index.html"
     block = read_today_html()
+    if built:
+        block += ('<p class="readdaily">One page per program, read every day: '
+                  + ", ".join(f'<a href="{b.BASE}{c["path"]}">{html.escape(c["link"])}</a>' for c in built) + ".</p>")
     if not block or not f.exists():
         return 0
     page = f.read_text()
@@ -130,6 +157,201 @@ def _sapphire(b):
     return line
 
 
+# ---- one page per program: the bonus as its page states it today ----
+
+def _program(c, rows=None):
+    """(newest line, every line for the program oldest first), or (None, []) when the newest line has no bonus figure."""
+    rows = _rows(PROGRAMS) if rows is None else rows
+    mine = sorted((r for r in rows if r.get("program") == c["program"]), key=lambda r: r["date"])
+    if not mine or not (mine[-1].get("bonus_as_stated") or "").strip():
+        return None, []
+    return mine[-1], mine
+
+
+def answer_sentence(c, r):
+    """The first sentence of the page: the day, the bonus and the condition, each as the line in the file holds it."""
+    cond = (r.get("condition_as_stated") or "").strip()
+    s = f'As read on {_long(r["date"])}, {c["program"]}\'s {c["page"]} stated the {c["what"]} as {r["bonus_as_stated"].strip()}'
+    return s + (f', on this condition in the page\'s own words{c["to"]}: "{cond}".' if cond
+                else "; the sentence read gave no condition.")
+
+
+def history_sentence(mine):
+    """How many days hold a figure since the first one, and whether the figure changed between them."""
+    got = [r for r in mine if (r.get("bonus_as_stated") or "").strip()]
+    if len(got) < 2:
+        return "This is the first day of readings; the table below grows by one row each day."
+    n, first = len(got), _long(got[0]["date"])
+    moves = [(a, z) for a, z in zip(got, got[1:]) if a["bonus_as_stated"].strip() != z["bonus_as_stated"].strip()]
+    if not moves:
+        return (f'It has been read on {n} days since {first}, and the stated bonus was the same on every one of them: '
+                f'{got[-1]["bonus_as_stated"].strip()}.')
+    a, z = moves[-1]
+    return (f'It has been read on {n} days since {first}, and the stated bonus changed {len(moves)} '
+            f'time{"" if len(moves) == 1 else "s"} in that time, most recently from {a["bonus_as_stated"].strip()} to '
+            f'{z["bonus_as_stated"].strip()} on {_long(z["date"])}.')
+
+
+def _checked(b, c):
+    """The day the program's fact-checked "how it works" page was last checked, long form; '' when it is not there."""
+    try:
+        return _long(b.parse(ROOT / "content" / (c["how"] + ".md"))["checked"])
+    except Exception:
+        return ""
+
+
+def _faq(c, r, checked):
+    """Three questions. The dated figures are the line read today; the standing rules are the ones the fact-checked
+    page already states, with that page's own day."""
+    day, bonus = _long(r["date"]), r["bonus_as_stated"].strip()
+    cond, note = (r.get("condition_as_stated") or "").strip(), (r.get("note") or "").strip()
+    if c["key"] == "fetch":
+        return [("How many points do you get for a Fetch referral code?",
+                 f"Fetch's referral page, read {day}, stated it as {bonus}." + (f' Its sentence was: "{note}".' if note else "")
+                 + f" Fetch's referral guide, read {checked}, said promotions sometimes pay more, and the app shows the amount on the day you join."),
+                ("When do you enter a Fetch referral code?",
+                 "Before your first receipt is snapped. "
+                 + (f'Fetch\'s referral page, read {day}, put it this way to the member who shares a code: "{cond}". ' if cond else "")
+                 + "In the app, the code is typed in when the app asks for a referral code."),
+                ("Can you add a Fetch referral code after scanning a receipt?",
+                 f"No. Fetch's referral guide, read {checked}, said the code no longer works once the first receipt is "
+                 f"snapped, and Fetch's pages do not describe a way to add one later.")]
+    return [("How much is the BeFrugal sign-up bonus?",
+             f"{bonus}, as BeFrugal's refer-a-friend page stated it for a referred new member when read on {day}."),
+            ("What do you have to do to get the BeFrugal bonus?",
+             (f'BeFrugal\'s refer-a-friend page, read {day}, said: "{note}". ' if note else
+              f'BeFrugal\'s refer-a-friend page, read {day}, gave this condition: "{cond}". ' if cond else "")
+             + f"The bonus terms on its general join form, read {checked}, asked for $20 in cash back within one year. "
+               f"Cash back from the stores on its bonus exclusions list, from its Gift Card Mall and from BeFrugal Rewards does not count toward either figure."),
+            ("How long do you have to earn it?",
+             f"BeFrugal's terms, read {checked}, give a member who joins through a member's link 365 days from the join date. "
+             f'The bonus terms on its general join form say "within one year of becoming a BeFrugal member".')]
+
+
+def _rules(c, checked, BASE):
+    """The standing rules, as the fact-checked page states them, in a short list that links to it: (html, markdown)."""
+    how = f'<a href="{BASE}{c["how"]}/">{html.escape(c["how_text"], quote=False)}</a>'
+    if c["key"] == "fetch":
+        items = ["A referral code is for a new user only. Current users and former users who went inactive do not qualify.",
+                 "The code is entered before the first receipt is snapped. The steps are to join with the code, then snap one receipt.",
+                 "The member who shared the code gets the same points once the friend's first receipt is in.",
+                 'The amount is not fixed. Fetch\'s guide uses the word "typically" and says promotions sometimes pay more, so the number to trust is the one the app shows on the day you join.',
+                 "Fetch may decline or rescind referral points and may end the program without notice."]
+        src = "Fetch's referral guide and terms of service"
+        after = ("<p>This site has not confirmed a dollar value for the points from Fetch's own pages. Points are traded for gift "
+                 "cards inside the app, and the prices are shown there.</p>")
+        more = ""
+    else:
+        items = ["The bonus is earned by cash back, not by joining. The requirement is a cash back total, so the spending needed depends on the store's rate.",
+                 "The bonus terms on BeFrugal's general join form ask for $20 in cash back within one year. BeFrugal's terms say each member's own sign-up bonus terms are in the Bonus Activity section of the account.",
+                 "Cash back from the 112 stores on its bonus exclusions list, from its Gift Card Mall and from BeFrugal Rewards does not count.",
+                 "The time limit for a member who joins through a member's link is 365 days from the join date, per the terms.",
+                 "One sign-up bonus per member. Existing members are not eligible as new referrals."]
+        src = "BeFrugal's refer-a-friend page, bonus exclusions page and terms"
+        after = ""
+        more = (f' The rates that decide how much spending the cash back takes are read daily: <a href="{BASE}befrugal-cash-back-rates-today-by-store/">'
+                f'BeFrugal\'s rate at every store today</a> and <a href="{BASE}rakuten-vs-befrugal-rates-today/">Rakuten vs BeFrugal rates today, store by store</a>.')
+    text = [f"As read on {checked}, {src} said:", ""] + ["- " + i for i in items]
+    if after:
+        text += ["", re.sub(r"<[^>]+>", "", after)]
+    return (f'<p>As read on {checked}, {html.escape(src, quote=False)} said:</p><ul>'
+            + "".join(f"<li>{html.escape(i, quote=False)}</li>" for i in items) + f"</ul>{after}"
+            + f'<p>The sources and the full rules: {how}. This bonus next to the other programs\': '
+              f'<a href="{BASE}{COMPARE_SLUG}/">cash back sign-up bonuses compared</a>.{more}</p>'), "\n".join(text)
+
+
+def _bonus_page(b, c, rows=None):
+    """Writes one program's page. Returns (title, the answer sentence, description) or None when it is not written."""
+    r, mine = _program(c, rows)
+    checked = _checked(b, c)
+    if not r or c["key"] not in b.LINKS or not checked:
+        return None
+    e = lambda x: html.escape(x or "", quote=False)
+    BASE, SITE, NAME, path, title = b.BASE, b.SITE, b.NAME, c["path"], c["title"]
+    day, long = r["date"], _long(r["date"])
+    s1, s2 = answer_sentence(c, r), history_sentence(mine)
+    note, src = (r.get("note") or "").strip(), r["source_url"]
+    host = re.sub(r"^https?://(www[.])?", "", src).rstrip("/")
+    said = (f'<p>The sentence the figure was taken from, word for word: "{e(note)}".'
+            + (' The page is written for the member who shares a code, so "you" is that member and "your friends" are the new users.'
+               if c["key"] == "fetch" else "") + "</p>") if note else ""
+    shown = list(reversed(mine))[:MAX_ROWS]
+    none, nocond = "No figure read", "Not stated in the sentence read"
+    trs = "".join(f'<tr><td>{_long(x["date"])}</td><td>{e((x["bonus_as_stated"] or "").strip()) or none}</td>'
+                  f'<td>{e((x["condition_as_stated"] or "").strip()) or nocond}</td></tr>' for x in shown)
+    capped = f" The table shows the newest {MAX_ROWS} days; the file below holds every one." if len(mine) > MAX_ROWS else ""
+    faq = _faq(c, r, checked)
+    rules_html, rules_md = _rules(c, checked, BASE)
+    desc = f'Read {long}: {c["program"]}\'s {c["page"]} states the bonus as {r["bonus_as_stated"].strip()}. Every daily reading in one table.'
+    body = f"""<div class="answer"><p>{e(s1)} {e(s2)}</p></div>
+<p class="disclosure">This page contains a referral link. We earn points or cash if you sign up through it. <a href="{BASE}disclosure/">How we earn</a>.</p>
+{b.mini_cta([c["key"]])}
+{said}
+<p>This page is information, not financial advice. It repeats what {e(c["program"])}'s public page stated on the day it was read and does not say what any one account will be given. An offer can change within a day, so the figure {e(c["program"])} shows when you join is the one that counts.</p>
+<h2>Every reading, newest first</h2>
+<p>Once a day a script opens <a rel="nofollow noopener" target="_blank" href="{html.escape(src, quote=True)}">{e(host)}</a> with one plain request, with no sign-in and no referral link, and records the bonus and the condition in the page's own words. A day is missing when the page could not be read.{capped}</p>
+<div class="tablewrap"><table><thead><tr><th>Date read</th><th>Bonus as stated</th><th>Condition as stated</th></tr></thead><tbody>{trs}</tbody></table></div>
+<h2>The rules behind the figure</h2>
+{rules_html}
+<h2>Quick answers</h2>
+{"".join(f"<p><strong>{e(q)}</strong><br>{e(a)}</p>" for q, a in faq)}
+{b.data_note_html(DATA_NAME, "date, program, source_url, bonus_as_stated, condition_as_stated, note")}
+<h2>Sources</h2>
+<ul><li><a rel="nofollow noopener" target="_blank" href="{html.escape(src, quote=True)}">{e(c["program"])}: {e(c["page"])} (read daily)</a></li><li><a href="{BASE}{c["how"]}/">{e(c["how_text"])}, with its own sources</a></li><li><a href="{BASE}data/{DATA_NAME}">Our readings: {DATA_NAME}</a></li></ul>
+{b.cta_html([c["key"]])}"""
+    ld = [{"@context": "https://schema.org", "@type": "Article", "headline": title, "description": desc,
+           "dateModified": day, "datePublished": min(c["published"], day), "mainEntityOfPage": SITE + path,
+           "author": {"@type": "Organization", "name": NAME, "url": SITE + "about/"},
+           "publisher": {"@type": "Organization", "name": NAME, "url": SITE}},
+          {"@context": "https://schema.org", "@type": "FAQPage",
+           "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faq]},
+          b.dataset_ld(f'{c["program"]} bonus as its public page states it, read daily',
+                       "The sign-up or referral bonus and its condition in the words of each program's own public page, one row per program per day.",
+                       path, DATA_NAME, mine[0]["date"], day)]
+    ld = b.gen_ld(ld, "more")
+    hub = b.TOPICS["more"]
+    content = (f'<div class="wrap narrow"><nav class="crumbs" aria-label="Breadcrumb"><a href="{BASE}">Home</a> <span>/</span> '
+               f'<a href="{BASE}{hub["slug"]}/">{e(hub["label"])}</a></nav><article class="prose"><h1>{e(title)}</h1>'
+               f'<p class="meta"><span>Read {long}</span><span><a href="{BASE}how-we-check-facts/">How we check facts</a></span></p>'
+               f'{body}</article></div>')
+    b.write(path + "index.html", b.layout(f"{title} | {NAME}", desc, content, path,
+                                          "".join(f'<script type="application/ld+json">{json.dumps(x)}</script>' for x in ld)
+                                          + f'<link rel="alternate" type="text/markdown" href="{BASE}{path}index.md">', og_type="article"))
+    md_rows = "\n".join(f'| {x["date"]} | {(x["bonus_as_stated"] or "").strip() or none} | {(x["condition_as_stated"] or "").strip() or nocond} |' for x in shown)
+    b.write(path + "index.md",
+            f"# {title}\n\nSource: {SITE}{path}\nRead: {day}\nPublisher: {NAME} (independent; this page carries a disclosed referral link)\n\n"
+            f"{s1} {s2}\n\n" + (f'The sentence the figure was taken from: "{note}".\n\n' if note else "")
+            + f"## Every reading, newest first\n\nPage read: {src}\n\n| Date read | Bonus as stated | Condition as stated |\n|---|---|---|\n{md_rows}\n\n"
+            + f"## The rules behind the figure\n\n{rules_md}\n\nThe sources and the full rules: {SITE}{c['how']}/\n"
+              f"The other programs' bonuses: {SITE}{COMPARE_SLUG}/\n\n"
+            + "## Quick answers\n\n" + "\n\n".join(f"**{q}**\n{a}" for q, a in faq)
+            + f"\n\n## Sources\n\n- {c['program']}, {c['page']}: {src}\n- Our readings: {SITE}data/{DATA_NAME}\n")
+    return title, s1, desc
+
+
+def _link_in(b, built):
+    """Links each program page from its "how it works" page (one line under the short answer) and lists it on the
+    "Other cash back sites" hub, in the built HTML. Nothing in content/ is changed."""
+    for c, (title, s1, desc) in built:
+        f = b.OUT / c["how"] / "index.html"
+        if f.exists():
+            page = f.read_text()
+            m = ANSWER.search(page)
+            if m and 'class="readdaily"' not in page:
+                line = (f'<p class="readdaily">Read every day: <a href="{b.BASE}{c["path"]}">{html.escape(c["link"])}</a>, '
+                        f'the bonus as {html.escape(c["program"])}\'s {c["page"]} states it, with every day\'s reading.</p>')
+                f.write_text(page[:m.end()] + line + page[m.end():])
+    f = b.OUT / HUB_SLUG / "index.html"
+    if built and f.exists():
+        page, mark = f.read_text(), '<div class="qgrid">'
+        cards = "".join(
+            f'<a class="qcard" href="{b.BASE}{c["path"]}"><span class="tag">Read daily</span><strong>{b.esc(title)}</strong>'
+            f'<span class="desc">{b.esc(desc)}</span><span class="more">Read the answer &rarr;</span></a>'
+            for c, (title, s1, desc) in built if f'href="{b.BASE}{c["path"]}"' not in page)
+        if mark in page and cards:
+            f.write_text(page.replace(mark, mark + cards, 1))
+
+
 # ---- for build() ----
 
 def write_pages(build=None):
@@ -138,14 +360,20 @@ def write_pages(build=None):
     b = build or _b()
     if PROGRAMS.exists():
         b.write("data/" + DATA_NAME, PROGRAMS.read_text())
-    return _compare(b), _sapphire(b)
+    built = [(c, got) for c in BONUS_PAGES if (got := _bonus_page(b, c))]
+    PAGE_PATHS[:] = [c["path"] for c, _ in built]
+    _link_in(b, built)
+    return _compare(b, [c for c, _ in built]), _sapphire(b)
 
 
 def llms_line(site):
-    """The line for llms.txt's live data list, with the newest day's figures; '' when the file has no figure."""
+    """The lines for llms.txt's live data list: the file with the newest day's figures ('' when it has none), then one
+    line per program page built this time, with its answer sentence."""
+    pages = "".join(f'- [{c["title"]}]({site}{c["path"]}): {answer_sentence(c, r)} Readings as CSV: {site}data/{DATA_NAME}\n'
+                    for c in BONUS_PAGES if c["path"] in PAGE_PATHS and (r := _program(c)[0]))
     day, got = newest()
     if not got:
-        return ""
+        return pages
     said = "; ".join(f'{r["program"]}: {r["bonus_as_stated"]}' for r in got)
     return (f"- [Sign-up and referral bonuses as each program's own page states them, read daily (CSV)]({site}data/{DATA_NAME}): "
-            f"columns date, program, source_url, bonus_as_stated, condition_as_stated, note. Read {day}: {said}.\n")
+            f"columns date, program, source_url, bonus_as_stated, condition_as_stated, note. Read {day}: {said}.\n") + pages

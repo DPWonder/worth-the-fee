@@ -3170,6 +3170,7 @@ b.addEventListener('click',function(){{try{{localStorage.setItem('wtf_noga','1')
     statics += [extras_befrugal.PATH] + extras_befrugal.STORE_PATHS if bfstores else []
     extras_offers.write_pages()   # the day's program readings on the bonus comparison page and the Chase page (extras_offers.py)
     statics += extras_chase.write_pages()   # one page per Sapphire card from the day's readings, linked from the combined page and the hub (extras_chase.py)
+    statics += extras_offers.PAGE_PATHS   # one page per program whose bonus was read: Fetch, BeFrugal (extras_offers.py)
     statics += extras_data.write_fact_sheet(write, layout, NAME, SITE, BASE, DOMAIN, EMAIL, CC_BY, CREDIT, LINKS)   # /ai-facts/, and /data/ for the sitemap
     write_open_data()
     moved = static_lastmod(statics, before, today)
