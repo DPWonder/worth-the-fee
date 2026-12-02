@@ -4,7 +4,7 @@ Source: https://itsworththefee.com/rakuten-e-l-f-cosmetics-cash-back-how-it-work
 Rates read: 2026-12-02
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On December 2, 2026, Rakuten's page for e.l.f. Cosmetics showed 10% cash back. That is our first reading of this store. BeFrugal's page for e.l.f. Cosmetics showed 5% cash back the same morning.
+On December 2, 2026, Rakuten's page for e.l.f. Cosmetics showed 10% cash back. Rakuten's terms on that page, read December 2, 2026, say a coupon or promo code not listed on Rakuten may void the cash back. That is our first reading of this store. BeFrugal's page for e.l.f. Cosmetics showed 5% cash back the same morning.
 
 ## Every reading of e.l.f. Cosmetics
 
@@ -12,16 +12,26 @@ On December 2, 2026, Rakuten's page for e.l.f. Cosmetics showed 10% cash back. T
 |---|---|
 | 2026-12-02 | 10% |
 
+## What Rakuten's page says does not earn cash back at e.l.f. Cosmetics
+
+Read 2026-12-02.
+
+- A coupon or promo code that is not listed on Rakuten may void the cash back.
+- No other exclusion is listed on Rakuten's page for e.l.f.
+
 ## Quick answers
 
 **What is the Rakuten cash back rate at e.l.f. Cosmetics today?**
-On December 2, 2026, Rakuten's page for e.l.f. Cosmetics showed 10% cash back. That is our first reading of this store. BeFrugal's page for e.l.f. Cosmetics showed 5% cash back the same morning.
+On December 2, 2026, Rakuten's page for e.l.f. Cosmetics showed 10% cash back. Rakuten's terms on that page, read December 2, 2026, say a coupon or promo code not listed on Rakuten may void the cash back. That is our first reading of this store. BeFrugal's page for e.l.f. Cosmetics showed 5% cash back the same morning.
 
 **What is the highest Rakuten rate e.l.f. Cosmetics has shown?**
 Our one reading, on December 2, 2026, showed 10% cash back, so there is no higher or lower reading to compare.
 
 **How often does the Rakuten rate at e.l.f. Cosmetics change?**
 In 1 daily reading since December 2, 2026, the headline changed 0 times. It has shown 10% cash back on every reading.
+
+**What is excluded from Rakuten cash back at e.l.f. Cosmetics?**
+As read on December 2, 2026 from the terms on Rakuten's page for e.l.f. Cosmetics: A coupon or promo code that is not listed on Rakuten may void the cash back. No other exclusion is listed on Rakuten's page for e.l.f.
 
 ## Sources
 

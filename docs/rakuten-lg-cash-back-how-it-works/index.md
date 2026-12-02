@@ -4,7 +4,7 @@ Source: https://itsworththefee.com/rakuten-lg-cash-back-how-it-works/
 Rates read: 2026-12-02
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On December 2, 2026, Rakuten's page for LG showed 10% cash back. That is our first reading of this store. BeFrugal's page for LG showed 6% cash back the same morning.
+On December 2, 2026, Rakuten's page for LG showed 10% cash back. Rakuten's terms on that page, read December 2, 2026, say projectors, air conditioners, soundbars, non-LG products and orders outside LG's US site earn nothing. That is our first reading of this store. BeFrugal's page for LG showed 6% cash back the same morning.
 
 ## Every reading of LG
 
@@ -12,16 +12,29 @@ On December 2, 2026, Rakuten's page for LG showed 10% cash back. That is our fir
 |---|---|
 | 2026-12-02 | 10% |
 
+## What Rakuten's page says does not earn cash back at LG
+
+Read 2026-12-02.
+
+- Projectors, air conditioners, air care products, personal audio and soundbars earn nothing.
+- Products from other brands, repair purchases, Pro and Pro Care memberships, business orders and orders from LG partner or employee stores earn nothing.
+- Two LG gram 16-inch laptop models are excluded by part number.
+- Only orders on LG's US site earn; the part paid with rewards earns nothing.
+- A coupon code not listed on Rakuten may void the cash back.
+
 ## Quick answers
 
 **What is the Rakuten cash back rate at LG today?**
-On December 2, 2026, Rakuten's page for LG showed 10% cash back. That is our first reading of this store. BeFrugal's page for LG showed 6% cash back the same morning.
+On December 2, 2026, Rakuten's page for LG showed 10% cash back. Rakuten's terms on that page, read December 2, 2026, say projectors, air conditioners, soundbars, non-LG products and orders outside LG's US site earn nothing. That is our first reading of this store. BeFrugal's page for LG showed 6% cash back the same morning.
 
 **What is the highest Rakuten rate LG has shown?**
 Our one reading, on December 2, 2026, showed 10% cash back, so there is no higher or lower reading to compare.
 
 **How often does the Rakuten rate at LG change?**
 In 1 daily reading since December 2, 2026, the headline changed 0 times. It has shown 10% cash back on every reading.
+
+**What is excluded from Rakuten cash back at LG?**
+As read on December 2, 2026 from the terms on Rakuten's page for LG: Projectors, air conditioners, air care products, personal audio and soundbars earn nothing. Products from other brands, repair purchases, Pro and Pro Care memberships, business orders and orders from LG partner or employee stores earn nothing. Two LG gram 16-inch laptop models are excluded by part number. Only orders on LG's US site earn; the part paid with rewards earns nothing. A coupon code not listed on Rakuten may void the cash back.
 
 ## Sources
 
