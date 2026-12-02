@@ -11,6 +11,8 @@ As read on December 1, 2026, the Capital One Shopping sign-up bonus through a re
 
 This page is information, not financial advice. The button on this page is this site's own referral link; if you join through it and qualify, the person who runs this site also gets $80 in Capital One Shopping rewards.
 
+The referral link itself, and whether a code exists, is on [the Capital One Shopping referral link, December 2026](/capital-one-shopping-referral-link-december-2026/).
+
 ## The rules as read on December 1, 2026
 
 | Point | What Capital One Shopping's pages said |

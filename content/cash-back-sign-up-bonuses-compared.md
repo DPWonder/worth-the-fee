@@ -47,6 +47,8 @@ Rakuten shows a smaller welcome bonus on its own pages ($10 on its store pages w
 
 More on each: [Rakuten's welcome bonus against the referral bonus](/rakuten-welcome-bonus-vs-referral-bonus/), [how BeFrugal's $10 bonus works](/befrugal-sign-up-bonus-how-it-works/), [Rakuten against Capital One Shopping](/rakuten-vs-capital-one-shopping/), [how a Fetch referral code works](/fetch-referral-code-how-it-works/), [Rakuten against TopCashback](/rakuten-vs-topcashback/).
 
+The referral link or code for each, December 2026: [Capital One Shopping](/capital-one-shopping-referral-link-december-2026/), [Rakuten](/rakuten-referral-link-december-2026/), [BeFrugal](/befrugal-referral-link-december-2026/), [Fetch](/fetch-referral-code-december-2026/).
+
 ## Who should skip which
 
 - Skip Capital One Shopping's bonus if you do not want a browser extension installed for 90 days, or if e-gift cards are no use to you.
