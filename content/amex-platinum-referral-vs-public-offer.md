@@ -11,6 +11,8 @@ Neither route is reliably higher. In November 2026 the public page and referral 
 
 This page is information, not financial advice.
 
+The referral link itself is covered on [Amex Platinum referral link, December 2026](/amex-platinum-referral-link-december-2026/).
+
 ## What each route shows in November 2026
 
 | Route | Headline wording | Spending requirement | Who sets your number |
