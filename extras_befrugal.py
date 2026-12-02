@@ -323,7 +323,8 @@ def _store_page(b, f, store, bf_days, rk_days):
                f'{body}</article></div>')
     b.write(path + "index.html", b.layout(head_title, desc, content, path,
                                           "".join(f'<script type="application/ld+json">{json.dumps(x)}</script>' for x in ld)
-                                          + f'<link rel="alternate" type="text/markdown" href="{BASE}{path}index.md">', og_type="article"))
+                                          + f'<link rel="alternate" type="text/markdown" href="{BASE}{path}index.md">'
+                                          + getattr(b, "GOOGLE_NOINDEX", ""), og_type="article"))
     md_table = ("| Site | Rate on " + nice + " |" + (f" Rate on {before_nice} |" if has_before else "") + "\n|---|---|" + ("---|" if has_before else "")
                 + f"\n| BeFrugal | {bf or 'Not read'} |" + (f" {bf_before or 'Not read'} |" if has_before else "")
                 + f"\n| Rakuten | {rk or 'Not read'} |" + (f" {rk_before or 'Not read'} |" if has_before else ""))

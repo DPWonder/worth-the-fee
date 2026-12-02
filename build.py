@@ -2986,7 +2986,8 @@ def build():
     org = {"@context": "https://schema.org", "@type": "Organization", "name": NAME, "url": SITE,
            "logo": SITE + "logo.png", "email": EMAIL, "sameAs": SAME_AS}
     web = {"@context": "https://schema.org", "@type": "WebSite", "name": NAME, "url": SITE}
-    write("index.html", layout(f"{NAME}: is that travel card or program worth it?", TAGLINE, home, "",
+    write("index.html", layout(f"{NAME}: cash back rates and card offers, read every morning",
+                               "Rakuten and BeFrugal cash back rates by store, sign-up bonuses and card welcome offers, read from each program's own pages every morning and dated.", home, "",
                                "".join(f'<script type="application/ld+json">{json.dumps(x)}</script>' for x in (org, web))))
 
     # static pages
