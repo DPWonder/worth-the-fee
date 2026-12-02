@@ -130,8 +130,19 @@ def _table(b, rows):
         sl = b.page_slug(store)
         return f'<a href="{b.BASE}{sl}/">{e(store)}</a>' if sl else e(store)
 
-    trs = "".join(f"<tr><td>{name(s)}</td><td>{e(_short(d))}</td><td>{e(c)}</td></tr>" for s, d, c in rows)
-    return ('<div class="tablewrap"><table><thead><tr><th>Store</th><th>Read on</th><th>What earns nothing</th></tr></thead>'
+    def hist(store):
+        """(rate today, 'highest X in N daily readings') from build.py's own readings, or ('', '') when there are none."""
+        idx = b.STORE_INDEX.get(store)
+        h = b.STORE_HISTORY.get(idx[1], []) if idx else []
+        if not h:
+            return "", ""
+        nums = [(b._pct(r), r) for _, r in h if b._pct(r) is not None]
+        top = max(nums)[1] if nums else ""
+        n = len(h)
+        return h[-1][1], (f"{top} is the highest of {n} daily reading{'' if n == 1 else 's'}" if top else f"{n} daily reading{'' if n == 1 else 's'}")
+
+    trs = "".join(f"<tr><td>{name(s)}</td><td>{e(hist(s)[0])}</td><td>{e(hist(s)[1])}</td><td>{e(_short(d))}</td><td>{e(c)}</td></tr>" for s, d, c in rows)
+    return ('<div class="tablewrap"><table><thead><tr><th>Store</th><th>Rakuten rate at the newest reading</th><th>Our rate readings</th><th>Terms read on</th><th>What earns nothing</th></tr></thead>'
             f"<tbody>{trs}</tbody></table></div>")
 
 

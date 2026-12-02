@@ -585,7 +585,15 @@ def store_today(pg):
     # BeFrugal's figure for the same morning goes in the description only when the whole of it still fits
     bf = bf_reading(store, day)
     with_bf = [c[:-1] + f"; BeFrugal's showed {_shown(bf)}." for c in (sentence, bare + ".")] if bf else []
-    desc = next((c for c in (*with_bf, sentence + tail, sentence, bare + ".") if len(c) <= 160), bare + ".")
+    # When Rakuten's exclusions for the store have been read, the description says the rate and the main exclusion first:
+    # the title asks "what is excluded?", so the line under it in a search result answers that (2026-12-02).
+    tm = STORE_TERMS.get(store)
+    with_terms = []
+    if tm and rate != "None":
+        t1 = f"{bare}. Rakuten's terms say {tm[1]}."
+        t2 = f"{bare}. Terms: {tm[1]}."   # keeps the long date and "showed", which store_checks() looks for
+        with_terms = ([t1[:-1] + f"; BeFrugal's showed {_shown(bf)}."] if bf else []) + [t1, t2]
+    desc = next((c for c in (*with_terms, *with_bf, sentence + tail, sentence, bare + ".") if len(c) <= 160), bare + ".")
     notes = [x for x in (amex_clause(rate), short) if x]
     sentence = bare + (f" ({'; '.join(notes)})." if notes else ".")
     sentence += big_deal_note(store)

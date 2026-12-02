@@ -25,7 +25,7 @@ The 63 stores in alphabetical order, each with the day its terms were read and o
 | 1-800-PetMeds | Dec 2 | Prescription items earn nothing, and autoship orders earn on the first order only. |
 | Adidas | Dec 2 | Named collaborations such as Y-3 and Bad Bunny, gift cards and Confirmed app purchases earn nothing. |
 | AliExpress | Dec 2 | Bulk, wholesale and reseller orders and gift cards earn nothing. |
-| Best Buy | Dec 2 | Only select categories earn; Apple products, laptops, desktops and game consoles earn nothing. |
+| Best Buy | Dec 2 | Apple products, laptops, desktops and game consoles earn nothing. |
 | Blue Apron | Dec 2 | Cash back is for first-time orders only, one per member. |
 | Bluemercury | Dec 2 | Gift cards, samples, bulk purchases and employee-discount orders earn nothing. |
 | Bobbi Brown | Dec 2 | The BBU Palette, the Artist Palette for Lips and gift cards earn nothing. |
