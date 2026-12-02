@@ -10,6 +10,7 @@ from pathlib import Path
 import markdown
 
 import extras_befrugal
+import extras_chase
 import extras_data
 import extras_offers
 import extras_search
@@ -3168,6 +3169,7 @@ b.addEventListener('click',function(){{try{{localStorage.setItem('wtf_noga','1')
     bfstores = extras_befrugal.write_pages()   # BeFrugal's rate at every store today (extras_befrugal.py)
     statics += [extras_befrugal.PATH] + extras_befrugal.STORE_PATHS if bfstores else []
     extras_offers.write_pages()   # the day's program readings on the bonus comparison page and the Chase page (extras_offers.py)
+    statics += extras_chase.write_pages()   # one page per Sapphire card from the day's readings, linked from the combined page and the hub (extras_chase.py)
     statics += extras_data.write_fact_sheet(write, layout, NAME, SITE, BASE, DOMAIN, EMAIL, CC_BY, CREDIT, LINKS)   # /ai-facts/, and /data/ for the sitemap
     write_open_data()
     moved = static_lastmod(statics, before, today)
@@ -3191,6 +3193,7 @@ b.addEventListener('click',function(){{try{{localStorage.setItem('wtf_noga','1')
             f"## Live daily data\n\nRead once a day at about 5 AM Pacific and rebuilt after every reading. Newest store reading: {newest_day}.\n\n")
     if card:
         llms += f"- [{card[0]}]({SITE}{CARD_PATH}): {card[1]} Readings as CSV: {SITE}data/card-offers.csv\n"
+    llms += extras_chase.llms_line(SITE)
     llms += extras_offers.llms_line(SITE)
     if sale:
         llms += f"- [{sale[0]}]({SITE}{SALE_PATH}): {sale[1]} Readings as CSV: {SITE}data/rakuten-events.csv\n"
