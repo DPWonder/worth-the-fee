@@ -2042,7 +2042,8 @@ def store_page(slug):
     if terms:
         terms_html = (f"<h2>What Rakuten's page says does not earn cash back at {esc(store)}</h2>"
                       f"<p>Read from the terms on Rakuten's page for {esc(store)} on {long(terms[0])} and restated here in plain words. "
-                      f"Terms change, so the list on Rakuten's page when you activate is the one that applies.</p>"
+                      f"Terms change, so the list on Rakuten's page when you activate is the one that applies. "
+                      f'<a href="{BASE}rakuten-exclusions-by-store/">Exclusions at every store we have read</a>.</p>'
                       f"<ul>{''.join(f'<li>{esc(x)}</li>' for x in terms[2])}</ul>")
     trs = ""
     for i in range(n - 1, -1, -1):
