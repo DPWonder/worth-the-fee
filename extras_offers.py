@@ -352,7 +352,9 @@ def _link_in(b, built):
             f.write_text(page.replace(mark, mark + cards, 1))
 
 
-RAKUTEN_PAGES = ("rakuten-referral-link-december-2026", "rakuten-50-bonus-how-it-works", "is-the-rakuten-50-bonus-real")
+RAKUTEN_PAGES = ("rakuten-referral-link-december-2026", "rakuten-50-bonus-how-it-works", "is-the-rakuten-50-bonus-real",
+                 "rakuten-sign-up-bonus-december-2026", "rakuten-refer-a-friend-what-both-people-get",
+                 "when-does-the-rakuten-50-bonus-offer-end")
 
 
 def _rakuten_today(b, rows=None):
