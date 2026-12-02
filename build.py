@@ -15,6 +15,7 @@ import extras_data
 import extras_offers
 import extras_exclusions
 import extras_thresholds
+import extras_cos
 import extras_search
 import extras_tools
 import og
@@ -3255,6 +3256,7 @@ b.addEventListener('click',function(){{try{{localStorage.setItem('wtf_noga','1')
     extras_offers.write_pages()   # the day's program readings on the bonus comparison page and the Chase page (extras_offers.py)
     statics += extras_chase.write_pages()   # one page per Sapphire card from the day's readings, linked from the combined page and the hub (extras_chase.py)
     statics += extras_thresholds.write_pages()   # stores at 10% and 15% or more today, and travel sites at 10% or more (extras_thresholds.py)
+    statics += extras_cos.write_pages()   # Rakuten and Capital One Shopping at every store read on both today, and data/capital-one-shopping-rates.csv (extras_cos.py)
     statics += extras_exclusions.write_pages()   # what each store's Rakuten terms exclude, one line per store (extras_exclusions.py)
     statics += extras_offers.PAGE_PATHS   # one page per program whose bonus was read: Fetch, BeFrugal (extras_offers.py)
     statics += extras_data.write_fact_sheet(write, layout, NAME, SITE, BASE, DOMAIN, EMAIL, CC_BY, CREDIT, LINKS)   # /ai-facts/, and /data/ for the sitemap
@@ -3283,6 +3285,7 @@ b.addEventListener('click',function(){{try{{localStorage.setItem('wtf_noga','1')
     llms += extras_chase.llms_line(SITE)
     llms += extras_offers.llms_line(SITE)
     llms += extras_thresholds.llms_line(SITE)
+    llms += extras_cos.llms_line(SITE)
     llms += extras_exclusions.llms_line(SITE)
     if sale:
         llms += f"- [{sale[0]}]({SITE}{SALE_PATH}): {sale[1]} Readings as CSV: {SITE}data/rakuten-events.csv\n"
