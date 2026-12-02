@@ -50,4 +50,24 @@ User-agent: CCBot
 Allow: /
 Disallow: /go/
 
+User-agent: meta-webindexer
+Allow: /
+Disallow: /go/
+
+User-agent: meta-externalfetcher
+Allow: /
+Disallow: /go/
+
+User-agent: DuckAssistBot
+Allow: /
+Disallow: /go/
+
+User-agent: YouBot
+Allow: /
+Disallow: /go/
+
+User-agent: Applebot
+Allow: /
+Disallow: /go/
+
 Sitemap: https://itsworththefee.com/sitemap.xml
