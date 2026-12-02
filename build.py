@@ -532,6 +532,21 @@ def standing_short(slug):
     return f"the same since {nice(h[run][0])}; before that, {_say(h[run - 1][1])}"
 
 
+# Rakuten's blog post of December 1, 2026 ("2026 Holiday Big Deal Reveal, Part 2") names one brand a day, as stated there.
+BIG_DEAL = {"Neiman Marcus": ("2026-12-02", "up to 20%"), "Under Armour": ("2026-12-03", "20%"), "LEGO": ("2026-12-04", "up to 20%"),
+            "Columbia": ("2026-12-05", "22%"), "iHerb": ("2026-12-06", "20%")}
+
+
+def big_deal_note(store):
+    """One sentence on a named store's page until its day has passed: what Rakuten's blog announced, with a link. Else ''."""
+    d = BIG_DEAL.get(store)
+    if not d or str(date.today()) > d[0]:
+        return ""
+    when = date.fromisoformat(d[0]).strftime("%B %-d, %Y")
+    return (f" Rakuten's blog, read December 1, 2026, names {store} at {d[1]} cash back for {when} in its "
+            f"Holiday Big Deal Reveal, Part 2.")
+
+
 def store_today(pg):
     """What a hand-written store page says from the newest reading, or None when it has none: the first sentence of the
     short answer, the description, and the day the page counts as modified. One source for the HTML, the JSON-LD, the
@@ -552,6 +567,7 @@ def store_today(pg):
     desc = next((c for c in (*with_bf, sentence + tail, sentence, bare + ".") if len(c) <= 160), bare + ".")
     notes = [x for x in (amex_clause(rate), short) if x]
     sentence = bare + (f" ({'; '.join(notes)})." if notes else ".")
+    sentence += big_deal_note(store)
     return {"store": store, "rate": rate, "day": day, "sentence": sentence, "description": desc,
             "modified": max(checked, day), "befrugal": bf_sentence(store, day).strip()}
 
@@ -689,6 +705,7 @@ def home_rates_html():
             f'<p><a href="{BASE}rakuten-cash-back-rates-today-by-store/">Today\'s rate at every store</a> &middot; '
             f'<a href="{BASE}{HILO_PATH}">Stores at their highest rate today</a> &middot; '
             f'<a href="{BASE}{CHANGES_PATH}">Which rates went up and down today</a> &middot; '
+            f'<a href="{BASE}rakuten-holiday-big-deal-reveal-part-2-2026/">Rakuten\'s Big Deal Reveal brands, December 2 to 6</a> &middot; '
             f'<a href="{BASE}{AFTER_PATH}">Rates after Cyber Monday</a> &middot; '
             f'<a href="{BASE}rakuten-rate-history/">Every reading since November 24</a> &middot; '
             f'<a href="{BASE}how-does-rakuten-work-step-by-step/">How Rakuten works, before you join</a> &middot; '
@@ -1987,7 +2004,7 @@ def store_page(slug):
     title = f"Rakuten {store} cash back today: {low}"
     desc = (f"Rakuten's page for {store} showed {shown(rate)} on {long(last)}. Every daily reading since {nice(first)}, "
             f"with the highest and the lowest.")
-    answer = f"On {long(last)}, Rakuten's page for {store} showed {shown(rate)}. {stand} {bf_sentence(store, last)}".strip()
+    answer = f"On {long(last)}, Rakuten's page for {store} showed {shown(rate)}. {stand}{big_deal_note(store)} {bf_sentence(store, last)}".strip()
     trs = ""
     for i in range(n - 1, -1, -1):
         d, r = h[i]
@@ -2179,7 +2196,8 @@ def sale_today_page():
             r = _cur[0]
             announced = (f'<p class="announced"><strong>Announced by Rakuten:</strong> its blog, read {long(r["read"])}, names '
                          f'"{esc(r["event"])}" for {long(r["starts"])} to {long(r["ends"])}. {esc(r.get("stated", ""))} '
-                         f'<a rel="nofollow" href="{esc(r["source"])}">Rakuten blog post</a>. The dates and wording are Rakuten\'s.</p>')
+                         f'<a rel="nofollow" href="{esc(r["source"])}">Rakuten blog post</a>. The dates and wording are Rakuten\'s.'
+                         + (f' <a href="{BASE}rakuten-holiday-big-deal-reveal-part-2-2026/">The five brands, day by day</a>.' if "Part 2" in r["event"] else "") + '</p>')
     except Exception:
         announced = ""
     if named:
