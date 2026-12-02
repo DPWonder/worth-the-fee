@@ -9,7 +9,7 @@ checked: 2026-12-02
 
 A Chase Sapphire referral page read on December 2, 2026 showed 100,000 bonus points on the Sapphire Reserve after $6,000 of purchases in the first 3 months, the same bonus Chase's public page showed that day. Chase states one figure on the page for every applicant, so the number on the page you apply from is the one that applies.
 
-This page is information, not financial advice. The button on this page is this site's own refer-a-friend link. It opens Chase's Sapphire referral page, which covers both Sapphire cards, and the Reserve can be chosen there. If you are approved, the person who runs this site earns Chase points. The referrer's points come from Chase, not from the applicant's bonus.
+This page is information, not financial advice. The button on this page is this site's own refer-a-friend link. It opens Chase's Sapphire referral page, which showed offers for both Sapphire cards when read on December 2, 2026. If you are approved, the person who runs this site earns Chase points. The referrer's points come from Chase, not from the applicant's bonus.
 
 ## The offer as read
 
