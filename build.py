@@ -2118,7 +2118,8 @@ def store_page(slug):
     write(path + "index.html", layout(f"{title} | {NAME}", desc, content, path,
                                       "".join(f'<script type="application/ld+json">{json.dumps(x)}</script>' for x in ld)
                                       + f'<link rel="alternate" type="text/markdown" href="{BASE}{path}index.md">'
-                                      + GOOGLE_NOINDEX, og_type="article"))
+                                      + ('' if terms else GOOGLE_NOINDEX),   # a page with its exclusions read is open to Google too
+                                       og_type="article"))
     md_text = (f"# {title}\n\nSource: {SITE}{path}\nRates read: {last}\nPublisher: {NAME} (independent; this page carries a disclosed referral link)\n\n"
                f"{answer}\n\n## Every reading of {store}\n\n| Day read | Headline rate |\n|---|---|\n"
                + "\n".join(f"| {d} | {r} |" for d, r in reversed(h))
