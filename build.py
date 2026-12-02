@@ -696,7 +696,9 @@ def home_rates_html():
         st = standing(GENERATED[slug]["key"] if slug in GENERATED else slug)
         return word[st[0]] if st else "New reading"
     hkey = lambda slug: GENERATED[slug]["key"] if slug in GENERATED else slug
-    trs = "".join(f'<tr><td><a href="{BASE}{slug}/">{esc(store)}</a></td><td>{go_rate("rakuten", rate)}{rate_badges(hkey(slug), day)}</td><td>{stand(slug)}</td></tr>'
+    cond = lambda store: (f'<br><small class="cond">Rakuten\'s terms, read {date.fromisoformat(STORE_TERMS[store][0]).strftime("%b %-d")}: '
+                          f'{esc(STORE_TERMS[store][1])}.</small>' if store in STORE_TERMS else "")
+    trs = "".join(f'<tr><td><a href="{BASE}{slug}/">{esc(store)}</a>{cond(store)}</td><td>{go_rate("rakuten", rate)}{rate_badges(hkey(slug), day)}</td><td>{stand(slug)}</td></tr>'
                   for slug, store, rate in top)
     return (f'<section class="all homerates"><div class="wrap"><h2>Highest Rakuten cash back rates today</h2>'
             f'<p>Read from Rakuten\'s own store pages on {d.strftime("%B %-d, %Y")}{read_time(d.isoformat())}. The ten highest headline rates among the '
@@ -1979,6 +1981,21 @@ def card_offer_page():
 GOOGLE_NOINDEX = '<meta name="googlebot" content="noindex">'
 
 
+def _store_terms():
+    """store -> (day read, one-line summary, [items]) from research/store-terms.csv: what Rakuten's own page for the store
+    says does not earn cash back, restated in this site's words on the day given. Only stores someone has read."""
+    import csv
+    p = ROOT / "research" / "store-terms.csv"
+    if not p.exists():
+        return {}
+    with open(p, newline="", encoding="utf-8") as f:
+        return {r["store"]: (r["read"], r["short"].strip(), [x.strip() for x in r["items"].split("|") if x.strip()])
+                for r in csv.DictReader(f)}
+
+
+STORE_TERMS = _store_terms()
+
+
 def store_page(slug):
     """One released store's page, from its readings in research/rakuten-rates.csv and nothing else: today's rate, where it
     stands among our readings, every reading, and three answers worked out from them. Rebuilt on every build."""
@@ -2012,7 +2029,15 @@ def store_page(slug):
     title = f"Rakuten {store} cash back today: {low}"
     desc = (f"Rakuten's page for {store} showed {shown(rate)} on {long(last)}. Every daily reading since {nice(first)}, "
             f"with the highest and the lowest.")
-    answer = f"On {long(last)}, Rakuten's page for {store} showed {shown(rate)}. {stand}{big_deal_note(store)} {bf_sentence(store, last)}".strip()
+    terms = STORE_TERMS.get(store)
+    terms_note = (f" Rakuten's terms on that page, read {long(terms[0])}, say {terms[1]}." if terms and rate != "None" else "")
+    answer = f"On {long(last)}, Rakuten's page for {store} showed {shown(rate)}.{terms_note} {stand}{big_deal_note(store)} {bf_sentence(store, last)}".strip()
+    terms_html = ""
+    if terms:
+        terms_html = (f"<h2>What Rakuten's page says does not earn cash back at {esc(store)}</h2>"
+                      f"<p>Read from the terms on Rakuten's page for {esc(store)} on {long(terms[0])} and restated here in plain words. "
+                      f"Terms change, so the list on Rakuten's page when you activate is the one that applies.</p>"
+                      f"<ul>{''.join(f'<li>{esc(x)}</li>' for x in terms[2])}</ul>")
     trs = ""
     for i in range(n - 1, -1, -1):
         d, r = h[i]
@@ -2038,6 +2063,9 @@ def store_page(slug):
     faq = [(f"What is the Rakuten cash back rate at {store} today?", answer),
            (f"What is the highest Rakuten rate {store} has shown?", a_high),
            (f"How often does the Rakuten rate at {store} change?", a_change)]
+    if terms:
+        faq.append((f"What is excluded from Rakuten cash back at {store}?",
+                    f"As read on {long(terms[0])} from the terms on Rakuten's page for {store}: " + " ".join(terms[2])))
     src = f"https://www.rakuten.com/{g['addr']}"
     if rate == "None":
         how = (f"<p>While Rakuten's page for {esc(store)} shows no cash back, there is nothing to activate there. If a rate appears, it will be in the "
@@ -2054,8 +2082,8 @@ def store_page(slug):
 <p class="disclosure">This page contains a referral link. We earn points or cash if you sign up through it. <a href="{BASE}disclosure/">How we earn</a>.</p>
 <div class="answer"><p class="eyebrow">The short answer</p><p>{esc(answer)}</p></div>
 {mini_cta(["rakuten"], store=(store, rate, last))}
-<p>This page is information, not financial advice. It is built from our own daily readings of the headline rate on Rakuten's page for {esc(store)} and says nothing else about the store. "Highest" and "lowest" mean among those readings, the first of which was {long(first)}.</p>
-<h2>Every reading of {esc(store)}</h2>
+<p>This page is information, not financial advice. It is built from our own daily readings of the headline rate on Rakuten's page for {esc(store)} and {"on the terms on that page read on the day stated below" if terms else "says nothing else about the store"}. "Highest" and "lowest" mean among those readings, the first of which was {long(first)}.</p>
+{terms_html}<h2>Every reading of {esc(store)}</h2>
 {extras_data.chart_html(h)}
 <div class="tablewrap"><table><thead><tr><th>Day read</th><th>Headline rate</th><th>Change</th></tr></thead><tbody>{trs}</tbody></table></div>
 <p>"None" means the page showed no cash back that day. A day is missing when the page could not be read. Today's rate at every store is on <a href="{BASE}rakuten-cash-back-rates-today-by-store/">Rakuten rates today, by store</a>, and <a href="{BASE}{HILO_PATH}">stores at their highest rate today</a> shows where each one stands. The full file is on <a href="{BASE}rakuten-rate-history/">the rate history page</a>.</p>
@@ -2089,6 +2117,7 @@ def store_page(slug):
     md_text = (f"# {title}\n\nSource: {SITE}{path}\nRates read: {last}\nPublisher: {NAME} (independent; this page carries a disclosed referral link)\n\n"
                f"{answer}\n\n## Every reading of {store}\n\n| Day read | Headline rate |\n|---|---|\n"
                + "\n".join(f"| {d} | {r} |" for d, r in reversed(h))
+               + (f"\n\n## What Rakuten's page says does not earn cash back at {store}\n\nRead {terms[0]}.\n\n" + "\n".join("- " + x for x in terms[2]) if terms else "")
                + "\n\n## Quick answers\n\n" + "\n\n".join(f"**{q}**\n{a}" for q, a in faq)
                + f"\n\n## Sources\n\n- Rakuten: {store} store page (read daily): {src}\n- Our readings: {SITE}data/rakuten-rates.csv\n")
     write(path + "index.md", md_text)

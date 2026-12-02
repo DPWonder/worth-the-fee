@@ -4,7 +4,7 @@ Source: https://itsworththefee.com/rakuten-teleflora-cash-back-how-it-works/
 Rates read: 2026-12-02
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On December 2, 2026, Rakuten's page for Teleflora showed 22% cash back. That is our first reading of this store. BeFrugal's page for Teleflora showed up to 9% cash back the same morning.
+On December 2, 2026, Rakuten's page for Teleflora showed 22% cash back. Rakuten's terms on that page, read December 2, 2026, say funeral and sympathy flowers earn nothing, and coupon codes are not allowed with cash back. That is our first reading of this store. BeFrugal's page for Teleflora showed up to 9% cash back the same morning.
 
 ## Every reading of Teleflora
 
@@ -12,16 +12,28 @@ On December 2, 2026, Rakuten's page for Teleflora showed 22% cash back. That is 
 |---|---|
 | 2026-12-02 | 22% |
 
+## What Rakuten's page says does not earn cash back at Teleflora
+
+Read 2026-12-02.
+
+- Funeral and sympathy flowers and Luxury Bouquets & Gifts earn nothing.
+- Coupon codes, promotional codes and membership discounts are not allowed with cash back.
+- Payment codes from deal sites void the cash back.
+- Cancelled or returned orders earn nothing.
+
 ## Quick answers
 
 **What is the Rakuten cash back rate at Teleflora today?**
-On December 2, 2026, Rakuten's page for Teleflora showed 22% cash back. That is our first reading of this store. BeFrugal's page for Teleflora showed up to 9% cash back the same morning.
+On December 2, 2026, Rakuten's page for Teleflora showed 22% cash back. Rakuten's terms on that page, read December 2, 2026, say funeral and sympathy flowers earn nothing, and coupon codes are not allowed with cash back. That is our first reading of this store. BeFrugal's page for Teleflora showed up to 9% cash back the same morning.
 
 **What is the highest Rakuten rate Teleflora has shown?**
 Our one reading, on December 2, 2026, showed 22% cash back, so there is no higher or lower reading to compare.
 
 **How often does the Rakuten rate at Teleflora change?**
 In 1 daily reading since December 2, 2026, the headline changed 0 times. It has shown 22% cash back on every reading.
+
+**What is excluded from Rakuten cash back at Teleflora?**
+As read on December 2, 2026 from the terms on Rakuten's page for Teleflora: Funeral and sympathy flowers and Luxury Bouquets & Gifts earn nothing. Coupon codes, promotional codes and membership discounts are not allowed with cash back. Payment codes from deal sites void the cash back. Cancelled or returned orders earn nothing.
 
 ## Sources
 

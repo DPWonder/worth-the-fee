@@ -351,3 +351,4 @@ a.calcquiet { font-size: 14px; font-weight: 400; color: var(--muted); text-decor
 .calcout[data-state="start"] #calcsum { font-weight: 600; }
 .calcout[data-state="start"] #calccta, .calcout[data-state="costs"] #calccta { font-size: 14px; color: var(--muted); }
 .homejoin .ctas { margin-top: 18px; }
+small.cond { color: var(--muted); font-size: 12.5px; line-height: 1.35; display: inline-block; margin-top: 3px; }
