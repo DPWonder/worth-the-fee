@@ -2965,13 +2965,14 @@ def build():
 <h1>Is it worth the fee?</h1>
 <p class="lede">Travel cards and programs sell a big number. We work out what it is worth for the way <em>you</em> travel, and we say so when the answer is no.</p>
 <p class="herocta"><a class="btn" href="{BASE}fee-calculator/">Try the annual fee calculator</a> <a class="btn" href="{BASE}rakuten-cash-back-rates-today-by-store/">Today's Rakuten rates at {TRACKED} stores</a></p>
-<div class="tgrid">{tcards}</div>
 </div></section>
-<section class="dailysec"><div class="wrap">{home_daily}</div></section>
 {home_rates_html()}
+<section class="dailysec"><div class="wrap">{home_daily}</div></section>
+<section class="all hometopics"><div class="wrap"><h2>Every topic</h2>
+<div class="tgrid">{tcards}</div></div></section>
 <section class="all homeq"><div class="wrap"><h2>Recently checked answers</h2>
 <div class="qgrid">{"".join(qcard(p) for p in picked)}</div>
-<p class="homeall">{len(pages)} questions answered so far. Pick a topic at the top of this page to see every one.</p></div></section>
+<p class="homeall">{len(pages)} questions answered so far. Pick a topic above to see every one.</p></div></section>
 <section class="how"><div class="wrap">
 <h2>How every page works</h2>
 <div class="feats">
