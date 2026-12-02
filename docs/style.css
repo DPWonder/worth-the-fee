@@ -326,11 +326,11 @@ section.homeq { padding: 40px 0; }
 .homeall { color: var(--muted); font-size: 15px; margin: 18px 0 0; }
 @media (max-width: 720px) {
   /* topic cards: two short columns, name and count only, so the rates table is a thumb away */
-  .hero .tgrid { grid-template-columns: 1fr 1fr; gap: 10px; }
-  .hero .tcard { padding: 12px 14px; gap: 2px; min-width: 0; }
-  .hero .tcard strong { font-size: 16px; }
-  .hero .tcard span { display: none; }
-  .hero .tcard span.more { display: block; font-size: 13px; }
+  .tgrid { grid-template-columns: 1fr 1fr; gap: 10px; }
+  .tcard { padding: 12px 14px; gap: 2px; min-width: 0; }
+  .tcard strong { font-size: 16px; }
+  .tcard span { display: none; }
+  .tcard span.more { display: block; font-size: 13px; }
   .hero .lede { margin-bottom: 22px; }
   .herocta .btn { display: block; text-align: center; margin: 0 0 10px; }
   /* question cards: title and topic only */
