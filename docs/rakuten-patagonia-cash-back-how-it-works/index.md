@@ -4,7 +4,7 @@ Source: https://itsworththefee.com/rakuten-patagonia-cash-back-how-it-works/
 Rates read: 2026-12-02
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On December 2, 2026, Rakuten's page for Patagonia showed 5% cash back. It showed the same headline rate on all 4 days we read it since Nov 29.
+On December 2, 2026, Rakuten's page for Patagonia showed 5% cash back. Rakuten's terms on that page, read December 2, 2026, say Worn Wear orders, Pro discount orders, gift cards and orders paid with a gift card earn nothing. It showed the same headline rate on all 4 days we read it since Nov 29.
 
 ## Every reading of Patagonia
 
@@ -15,16 +15,28 @@ On December 2, 2026, Rakuten's page for Patagonia showed 5% cash back. It showed
 | 2026-11-30 | 5% |
 | 2026-11-29 | 5% |
 
+## What Rakuten's page says does not earn cash back at Patagonia
+
+Read 2026-12-02.
+
+- Orders and trade-ins through the Worn Wear program earn nothing.
+- Patagonia Pro discount orders earn nothing.
+- Gift cards and orders where a gift card is used to pay earn nothing.
+- Orders treated as for a reseller or a freight forwarder earn nothing.
+
 ## Quick answers
 
 **What is the Rakuten cash back rate at Patagonia today?**
-On December 2, 2026, Rakuten's page for Patagonia showed 5% cash back. It showed the same headline rate on all 4 days we read it since Nov 29.
+On December 2, 2026, Rakuten's page for Patagonia showed 5% cash back. Rakuten's terms on that page, read December 2, 2026, say Worn Wear orders, Pro discount orders, gift cards and orders paid with a gift card earn nothing. It showed the same headline rate on all 4 days we read it since Nov 29.
 
 **What is the highest Rakuten rate Patagonia has shown?**
 Every one of our 4 daily readings since November 29, 2026 showed 5% cash back, so there is no higher or lower reading to compare.
 
 **How often does the Rakuten rate at Patagonia change?**
 In 4 daily readings since November 29, 2026, the headline changed 0 times. It has shown 5% cash back on every reading.
+
+**What is excluded from Rakuten cash back at Patagonia?**
+As read on December 2, 2026 from the terms on Rakuten's page for Patagonia: Orders and trade-ins through the Worn Wear program earn nothing. Patagonia Pro discount orders earn nothing. Gift cards and orders where a gift card is used to pay earn nothing. Orders treated as for a reseller or a freight forwarder earn nothing.
 
 ## Sources
 

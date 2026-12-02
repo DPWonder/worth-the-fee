@@ -4,7 +4,7 @@ Source: https://itsworththefee.com/rakuten-keen-cash-back-how-it-works/
 Rates read: 2026-12-02
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On December 2, 2026, Rakuten's page for Keen showed 4% cash back. That is our first reading of this store.
+On December 2, 2026, Rakuten's page for Keen showed 4% cash back. Rakuten's terms on that page, read December 2, 2026, say gift cards, shipping costs and employee orders earn nothing. That is our first reading of this store.
 
 ## Every reading of Keen
 
@@ -12,16 +12,26 @@ On December 2, 2026, Rakuten's page for Keen showed 4% cash back. That is our fi
 |---|---|
 | 2026-12-02 | 4% |
 
+## What Rakuten's page says does not earn cash back at Keen
+
+Read 2026-12-02.
+
+- Gift cards (bought or redeemed), shipping costs and employee orders earn nothing.
+- A coupon or promo code not listed on Rakuten may void the cash back.
+
 ## Quick answers
 
 **What is the Rakuten cash back rate at Keen today?**
-On December 2, 2026, Rakuten's page for Keen showed 4% cash back. That is our first reading of this store.
+On December 2, 2026, Rakuten's page for Keen showed 4% cash back. Rakuten's terms on that page, read December 2, 2026, say gift cards, shipping costs and employee orders earn nothing. That is our first reading of this store.
 
 **What is the highest Rakuten rate Keen has shown?**
 Our one reading, on December 2, 2026, showed 4% cash back, so there is no higher or lower reading to compare.
 
 **How often does the Rakuten rate at Keen change?**
 In 1 daily reading since December 2, 2026, the headline changed 0 times. It has shown 4% cash back on every reading.
+
+**What is excluded from Rakuten cash back at Keen?**
+As read on December 2, 2026 from the terms on Rakuten's page for Keen: Gift cards (bought or redeemed), shipping costs and employee orders earn nothing. A coupon or promo code not listed on Rakuten may void the cash back.
 
 ## Sources
 
