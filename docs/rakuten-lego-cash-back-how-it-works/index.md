@@ -4,7 +4,7 @@ Source: https://itsworththefee.com/rakuten-lego-cash-back-how-it-works/
 Rates read: 2026-12-01
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On December 1, 2026, Rakuten's page for LEGO showed up to 10% cash back. That is the lowest of our 3 daily readings since Nov 29; the highest was up to 15%, last seen Nov 30. BeFrugal's page for LEGO showed 4% cash back the same morning.
+On December 1, 2026, Rakuten's page for LEGO showed up to 10% cash back. That is the lowest of our 3 daily readings since Nov 29; the highest was up to 15%, last seen Nov 30. Rakuten's blog, read December 1, 2026, names LEGO at up to 20% cash back for December 4, 2026 in its Holiday Big Deal Reveal, Part 2. BeFrugal's page for LEGO showed 4% cash back the same morning.
 
 ## Every reading of LEGO
 
@@ -17,7 +17,7 @@ On December 1, 2026, Rakuten's page for LEGO showed up to 10% cash back. That is
 ## Quick answers
 
 **What is the Rakuten cash back rate at LEGO today?**
-On December 1, 2026, Rakuten's page for LEGO showed up to 10% cash back. That is the lowest of our 3 daily readings since Nov 29; the highest was up to 15%, last seen Nov 30. BeFrugal's page for LEGO showed 4% cash back the same morning.
+On December 1, 2026, Rakuten's page for LEGO showed up to 10% cash back. That is the lowest of our 3 daily readings since Nov 29; the highest was up to 15%, last seen Nov 30. Rakuten's blog, read December 1, 2026, names LEGO at up to 20% cash back for December 4, 2026 in its Holiday Big Deal Reveal, Part 2. BeFrugal's page for LEGO showed 4% cash back the same morning.
 
 **What is the highest Rakuten rate LEGO has shown?**
 The highest of our 3 daily readings since November 29, 2026 is up to 15% cash back, last seen November 30, 2026. The lowest is up to 10% cash back, last seen December 1, 2026.
