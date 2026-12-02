@@ -72,6 +72,8 @@ Rakuten pays every three months, by February 15, May 15, August 15 and November 
 
 A plain comparison with the smaller welcome bonus is on [welcome bonus or referral bonus](/rakuten-welcome-bonus-vs-referral-bonus/), and the question of whether the offer is real is on [is the Rakuten $50 bonus real](/is-the-rakuten-50-bonus-real/).
 
+Single questions have their own pages: [the sign-up bonus with and without a referral](/rakuten-sign-up-bonus-december-2026/), [whether there is a referral code](/is-there-a-rakuten-referral-code/), [using a link when you already have an account](/rakuten-referral-link-if-you-already-have-an-account/), [how long the $50 takes to arrive](/how-long-does-the-rakuten-50-bonus-take-to-arrive/), [what both people get](/rakuten-refer-a-friend-what-both-people-get/) and [when the offer ends](/when-does-the-rakuten-50-bonus-offer-end/).
+
 ## Quick answers
 
 **Is there a Rakuten referral code?**
