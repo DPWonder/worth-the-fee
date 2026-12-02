@@ -7216,44 +7216,108 @@ The 112 on its bonus exclusions list dated December 1, 2026, including Instacart
 
 ---
 
-# BeFrugal vs Rakuten: which pays more, and how do payouts differ?
+# BeFrugal vs Rakuten: which paid more at 320 stores, December 2, 2026?
 
 Source: https://itsworththefee.com/befrugal-vs-rakuten/
-Facts checked: 2026-12-01
+Facts checked: 2026-12-02
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On December 1, 2026, across 11 well-known stores read on both sites while signed out, BeFrugal showed the higher headline cash back rate at 7, Rakuten at 3, and Nike was a tie at 10%. The steadier difference is the payout: BeFrugal pays on request from $0.01 by PayPal, direct deposit, Venmo or Zelle, while Rakuten pays on four fixed dates a year once about $5 is confirmed.
+On December 2, 2026, across 320 stores read on both sites, BeFrugal's headline cash back rate was higher at 158, Rakuten's at 103, the two were equal at 28, neither paid cash back at 29, and 2 could not be compared (one site gave a percentage, the other a dollar amount). The steadier difference is the payout: BeFrugal pays on request from $0.01 by PayPal, direct deposit, Venmo or Zelle, while Rakuten pays on four fixed dates a year once at least $5 is confirmed.
 
-This page is information, not financial advice. Rates on both sites change daily. The buttons on this page are this site's own refer-a-friend links; what each pays the person who runs this site is stated beside the button.
+This page is information, not financial advice. When checked on December 1, 2026, Rakuten's referral offer was a $50 bonus after you join and spend $50 on qualifying purchases within 90 days; Rakuten's terms give December 31, 2026 as the last day to join on this offer. The buttons on this page are this site's own refer-a-friend links; what each pays the person who runs this site is stated beside the button.
 
-## The rates read on December 1, 2026
+## The count for December 2, 2026
 
-Each rate is the headline figure on the site's public store page, read between 10:40 and 10:43 AM Pacific. "Up to" means the top category; other categories earn less.
+Each site's rate is the headline figure on its public store page, read by this site's daily tracker early that morning while signed out (Rakuten from 5:20 AM Pacific). Store names were matched one to one; stores listed on only one site are left out (33 on Rakuten only, 4 on BeFrugal only). "Up to" figures were compared on their top number.
 
-| Store | Rakuten | BeFrugal | Higher that morning |
-|---|---|---|---|
-| Best Buy | Up to 6% | Up to 12% | BeFrugal |
-| Home Depot | No cash back | Up to 10.1% | BeFrugal |
-| Kohl's | 2% | 5% | BeFrugal |
-| Lowe's | Up to 6% | Up to 7% | BeFrugal |
-| Macy's | 10% | 7.5% | Rakuten |
-| Nike | 10% | 10% | Tie |
-| Old Navy | 2% | 9% | BeFrugal |
-| Sephora | 2% | 7.5% | BeFrugal |
-| Target | 1% | 0.1% | Rakuten |
-| Ulta | 10% | 7% | Rakuten |
-| Walmart | No cash back | Up to 18% | BeFrugal |
+| Result on December 2 | Stores | Share of 320 |
+|---|---|---|
+| BeFrugal's rate higher | 158 | 49% |
+| Rakuten's rate higher | 103 | 32% |
+| Same rate | 28 | 9% |
+| Neither showed cash back | 29 | 9% |
+| Not comparable (% against $) | 2 | 1% |
+| At least one side said "up to" | 64 | 20% |
+| Cash back on BeFrugal only | 12 | 4% |
+| Cash back on Rakuten only | 30 | 9% |
 
-The "up to" figures need reading before an order. BeFrugal's category lists that morning showed:
+The full store-by-store list for today is on [Rakuten vs BeFrugal rates today](/rakuten-vs-befrugal-rates-today/), and each site's own list is on [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/) and [BeFrugal rates today, by store](/befrugal-cash-back-rates-today-by-store/).
+
+## Well-known stores, December 1 and December 2
+
+Rates on both sites fell after Cyber Monday. These are the daily readings for both mornings.
+
+| Store | Rakuten Dec 1 | Rakuten Dec 2 | BeFrugal Dec 1 | BeFrugal Dec 2 | Higher Dec 2 |
+|---|---|---|---|---|---|
+| Adidas | Up to 10% | Up to 4% | 4% | 4% | Equal |
+| Best Buy | Up to 6% | Up to 6% | Up to 12% | Up to 12% | BeFrugal |
+| Chewy | 10% | 4% | 6% | 1% | Rakuten |
+| Home Depot | None | None | Up to 10.1% | Up to 10.1% | BeFrugal |
+| Kohl's | 2% | 2% | 5% | 2% | Equal |
+| Lowe's | Up to 6% | 1% | Up to 7% | Up to 2% | BeFrugal |
+| Macy's | 10% | 6% | 7.5% | 7.5% | BeFrugal |
+| Nike | 10% | 6% | 10% | 8% | BeFrugal |
+| Old Navy | 2% | 2% | 9% | 4% | BeFrugal |
+| Samsung | Up to 6% | Up to 6% | 7% | 7% | BeFrugal |
+| Sephora | 2% | 2% | 7.5% | 5% | BeFrugal |
+| Target | 1% | 1% | 0.1% | 0.1% | Rakuten |
+| Ulta | 10% | 2% | 7% | 2% | Equal |
+| Walmart | None | None | Up to 18% | Up to 12% | BeFrugal |
+
+Worked at December 2 rates: $100 at Sephora earns $5.00 on BeFrugal and $2.00 on Rakuten; $100 at Chewy earns $4.00 on Rakuten and $1.00 on BeFrugal; $100 at Macy's earns $7.50 on BeFrugal and $6.00 on Rakuten.
+
+## Widest gaps on December 2
+
+Where BeFrugal's figure was higher:
+
+| Store | Rakuten | BeFrugal |
+|---|---|---|
+| Temu | 2% | Up to 45% |
+| Kiehl's | 2% | 21% |
+| Ray-Ban | Up to 4% | Up to 21% |
+| Bluemercury | 4% | 16% |
+| Shein | 3% | Up to 15% |
+| Casper | 4% | Up to 15% |
+| Walmart | No cash back | Up to 12% |
+| Kate Spade | 10% | 20% |
+| Puma | 3% | Up to 13% |
+| 1-800-PetMeds | 6% | 15.25% |
+| Bloomingdale's | 2% | 11% |
+| Saks Fifth Avenue | 2% | 11% |
+| UGG | 2% | 11% |
+| CVS | 3% | 10% |
+
+Where Rakuten's figure was higher:
+
+| Store | Rakuten | BeFrugal |
+|---|---|---|
+| NordVPN | 95% | 40% |
+| McAfee | 70% | Up to 45% |
+| Neiman Marcus | Up to 20% | 2% |
+| Blue Apron | 20% | Up to 5% |
+| Teleflora | 22% | Up to 9% |
+| AliExpress | 18% | Up to 6% |
+| FTD | 15% | 5% |
+| ProFlowers | 15% | 5% |
+| PetSmart | 10% | 2% |
+| Godiva | 10% | 2.12% |
+| Origins | 8% | 1% |
+| Clinique | 8% | 2% |
+| Michael Kors | 10% | 4% |
+| Golf Galaxy | 10% | 4% |
+
+The 28 equal stores were Academy Sports, Adidas, Cabela's, Canon, Carhartt, Dick's Sporting Goods, Disney Store, Disney+, DSW, Hoka, Kohl's, Lancome, LensCrafters, Levi's, Marriott, Norton, Petco, PGA Tour Superstore, Sally Beauty, Sam's Club, Snapfish, Talbots, Tempur-Pedic, The Bouqs, Ulta, Vans, Vistaprint and Wrangler. The two not compared were Instacart (1% on Rakuten, $5 on BeFrugal) and Stitch Fix (up to 2% on Rakuten, $25 on BeFrugal).
+
+## Read the "up to" before an order
+
+An "up to" figure is the top category only. BeFrugal's category lists, read later on December 2:
 
 | Store on BeFrugal | Top rate applies to | Lower rates |
 |---|---|---|
 | Walmart | 18% on Flash Deals and Extra Savings Deals | 4.5% on most listed categories, 1.5% on media, gaming and electronics, 0% on other |
-| Home Depot | 10.1% on home decor, bedding, furniture, rugs, housewares | 1.26% on appliances, power tools, building materials, paint, other |
-| Best Buy | 12% on a few named brand lines | 10% down to 1% on other lines |
-| Lowe's | 7% on decor, lawn and garden, tools and hardware | 3.5% on other |
+| Home Depot | 10.1% on housewares, home decor, bedding, furniture, rugs, mattresses, luggage | 1.26% on appliances, tools, building materials, paint, lighting, other |
 
-Rakuten's terms say rates are personalized, and BeFrugal's terms mention rates offered only to individual members, so a signed-in member may see something else. Rakuten's daily readings for 170 stores are on [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
+The Walmart category list showed 18% while the early-morning headline reading for Walmart was up to 12%; the two readings were taken hours apart and which one a member sees at checkout is not confirmed. Rakuten's terms say its rates are personalized and may vary by member, so a signed-in member may see other figures on either site.
 
 ## How each one pays
 
@@ -7262,25 +7326,16 @@ Rakuten's terms say rates are personalized, and BeFrugal's terms mention rates o
 | Cost to join | Free | Free |
 | When you are paid | February 15, May 15, August 15, November 15 | On request; most payouts sent the next business day |
 | Minimum | $5 on the help page; $5.01 in the terms | $0.01 for PayPal, direct deposit, Venmo, Zelle; $25 for a check |
-| Cash methods | Check, PayPal | Check, PayPal, direct deposit, Venmo, Zelle |
-| Other methods | Amex Membership Rewards points, Bilt Points | eGift cards, with a bonus amount shown beside each card |
-| Wait before money is yours | Typically 3 to 14 weeks to confirm, then the next date | 30 to 90 days as "Verified" before it is "Payable" |
-| How often you can ask | Not applicable | Once every 15 days above $25, once every 30 days otherwise |
-| Idle account fee | $5.00 a month after more than 12 idle months | $2.00 a month after more than 365 idle days |
+| Methods | PayPal, check, Bilt Points, Samsung Cash, Amex Membership Rewards points for eligible card members | PayPal, check, direct deposit, Venmo, Zelle, eCards |
+| Wait before money is yours | Typically 3 to 14 weeks to confirm, then the next date | 30 to 90 days as "Verified"; the same page also says typically payable 15 to 60 days after purchase |
+| How often you can ask | Not applicable | Once every 15 days above $25, once every 30 days at $25 or less |
+| Idle account fee | $5.00 a month after more than 12 months without shopping | $2.00 a month after more than 365 idle days |
 
-BeFrugal's figures are from its payouts help page and terms, read December 1, 2026. Rakuten's are from this site's pages on [when Rakuten pays](/rakuten-when-do-you-get-paid/) and [whether Rakuten is free](/is-rakuten-free/). Neither idle fee can take a balance below zero, by each site's terms.
+All of these were read on each site's payout help page and terms on December 2, 2026. Neither idle fee can take a balance below zero. Rakuten's payout page now lists Samsung Cash as a method. BeFrugal's payouts page no longer showed a bonus beside eCards; its Visa and American Express eCards expire 6 months after issue. More on [when Rakuten pays](/rakuten-when-do-you-get-paid/) and [whether Rakuten is free](/is-rakuten-free/).
 
 ## BeFrugal's 125% rate guarantee
 
-BeFrugal's terms carry a Highest Cash Back Guarantee: if you buy through BeFrugal and find a higher rate on another cash back site, it will match 125% of the higher rate. The conditions in the terms:
-
-- The purchase must have been made through BeFrugal and be eligible for cash back.
-- The claim must be sent within 24 hours of the purchase, with the receipt, the store name, the other site's rate and a link to it.
-- One claim per store per member, and at most $25 of credit per transaction.
-- Rates from paid-membership sites and card rewards programs are not matched.
-- Rates offered only to individual members, to a fixed number of members, or for one use are not matched.
-
-Whether a Rakuten rate shown as Amex points is matched is not confirmed; the terms do not mention points.
+BeFrugal's terms carry a Highest Cash Back Guarantee: buy through BeFrugal, find a higher rate on another cash back site, and it matches 125% of that rate. The conditions: the purchase was made through BeFrugal and earns cash back; the claim is sent within 24 hours with the receipt, store, other site's rate and a link; one claim per store per member; at most $25 of credit per transaction; rates from paid-membership sites, card rewards programs, one-time-use offers and offers shown only to individual members are not matched. Whether a Rakuten rate shown as Amex points is matched is not confirmed.
 
 ## What a new member gets
 
@@ -7291,26 +7346,26 @@ Whether a Rakuten rate shown as Amex points is matched is not confirmed; the ter
 | Time limit | 90 days from joining | 365 days from joining |
 | Last day to join on this offer | December 31, 2026 | None stated |
 
-The two conditions are not alike. Rakuten counts what you spend; BeFrugal counts what you earn. At a 5% rate, $10 of cash back takes $200 of purchases. BeFrugal's refer-a-friend page states the $10 figure; the bonus terms on its general join form say $20 in cash back, and which one a referred member's account shows is not confirmed. Details: [how the Rakuten bonus works](/rakuten-50-bonus-how-it-works/) and [how the BeFrugal sign-up bonus works](/befrugal-sign-up-bonus-how-it-works/).
+Rakuten counts what you spend; BeFrugal counts what you earn. At BeFrugal's 5% Sephora rate on December 2, $10 of cash back takes $200 of purchases. BeFrugal's refer-a-friend page states the $10 figure, while the general bonus terms on the same page say $20 in cash back; which one a referred account shows is not confirmed. Details: [the Rakuten bonus](/rakuten-50-bonus-how-it-works/), [what counts as a qualifying purchase](/rakuten-bonus-qualifying-purchase-what-counts/) and [the BeFrugal sign-up bonus](/befrugal-sign-up-bonus-how-it-works/).
 
 ## Can you use both?
 
-You can hold both accounts, but one order can be tracked by only one of them. BeFrugal's help page says other coupon or cash back add-ons "can redirect your Cash Back credit to another shopping portal" and asks members to disable them. Rakuten's help center says a click from another rewards site disables its cash back. Compare the two rates, then start the order from one site with an empty cart.
+You can hold both accounts, but one order is tracked by only one of them. BeFrugal's help page says other cash back toolbars "can redirect your Cash Back credit to another shopping portal" and asks members to turn them off. Rakuten's help center says a click from another rewards site disables its cash back. Compare the two rates, then start the order from one site with an empty cart.
 
 ## Who should skip it
 
 - Skip BeFrugal for an order if you collect Amex or Bilt points; its payout list has no points option.
-- Skip Rakuten for an order if the store shows no cash back there that day, as Walmart and Home Depot did on December 1.
+- Skip Rakuten for an order where the store shows no cash back there, as Walmart and Home Depot did on December 2.
 - Skip an "up to" rate as a reason to switch until you have read the category list for what you are buying.
-- Skip counting on BeFrugal's rate if you pay with a gift card; its help page says most stores pay nothing on orders paid that way.
+- Skip counting on BeFrugal's rate if you pay with a gift card or store credit card; its help page says not to.
 
 ## Quick answers
 
 **Does BeFrugal pay more than Rakuten?**
-Not at every store. On December 1, 2026 BeFrugal's headline rate was higher at 7 of 11 stores read, Rakuten's at 3, and one was equal.
+Not at every store. On December 2, 2026, across 320 stores on both sites, BeFrugal's headline rate was higher at 158, Rakuten's at 103, and 28 were equal.
 
 **What is BeFrugal's minimum payout?**
-$0.01 by PayPal, direct deposit, Venmo or Zelle, and $25 by check, per its payouts help page read December 1, 2026.
+$0.01 by PayPal, direct deposit, Venmo or Zelle, and $25 by check, per its payouts help page read December 2, 2026.
 
 **Can one order earn cash back from both BeFrugal and Rakuten?**
 No. Only one site can track a purchase, and each tells members to switch off other cash back extensions.
@@ -7323,7 +7378,6 @@ No. Only one site can track a purchase, and each tells members to switch off oth
 - [BeFrugal: Refer-a-Friend program terms](https://www.befrugal.com/refer-a-friend/)
 - [BeFrugal: Walmart store page](https://www.befrugal.com/store/walmart/)
 - [BeFrugal: Home Depot store page](https://www.befrugal.com/store/homedepot/)
-- [Rakuten: Best Buy store page](https://www.rakuten.com/bestbuy.com)
 - [Rakuten: When will I get paid?](https://www.rakuten.com/help/article/when-will-i-get-paid-360002117667)
 - [Rakuten: Terms and conditions](https://www.rakuten.com/help/article/terms-conditions)
 - [Rakuten: Using the extension with other similar browser extensions](https://rakuten.com/help/article/using-the-cash-back-button-with-other-similar-browser-extensions-360001446948)
@@ -7502,6 +7556,128 @@ No. The Refer-a-Friend terms require a new member, and each person is limited to
 - [Rakuten: Terms and conditions](https://www.rakuten.com/help/article/terms-conditions)
 - [Rakuten: Welcome bonus terms](https://www.rakuten.com/help/article/welcome-bonus-terms)
 - [Rakuten: Refer-a-friend page](https://www.rakuten.com/referral)
+
+---
+
+# Can you use Fetch and Rakuten on the same purchase?
+
+Source: https://itsworththefee.com/can-you-use-fetch-and-rakuten-on-the-same-purchase/
+Facts checked: 2026-12-02
+Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
+
+Yes, in most cases: as read on December 2, 2026, Rakuten pays on a purchase it tracks through a click or a linked card (a $100 Macy's order at today's 6% rate earns $6), while Fetch pays points on the receipt you photograph afterward (at least 25 points for any physical receipt, per Fetch's help center), and neither company's pages bar using both. The one clash is online: an order started from Fetch Shop inside the Fetch app is a second click, and Rakuten says a later click from another rewards site turns its cash back off.
+
+This page is information, not financial advice. Rakuten rates below are this site's own readings of Rakuten's store pages on December 2, 2026; for this morning's figures see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
+
+New to Rakuten: when checked on December 1, 2026, Rakuten's referral offer was a $50 bonus after you join and spend $50 on qualifying purchases within 90 days, and its terms give December 31, 2026 as the last day to join on this offer. New to Fetch: when checked on December 1, 2026, Fetch's own referral guide said a new user who enters a member's code and snaps a first receipt typically gets 2,000 points, sometimes more during promotions; the code must go in before the first receipt, and the app shows the amount on the day you join.
+
+## Why both can pay on one purchase
+
+The two programs see different things.
+
+- **Rakuten** sees the start of the purchase. Online, it is the shopping trip you start from its site, app or extension. In a physical store, it is the card network reporting a payment on a card linked to your Rakuten account, after you added that store's in-store offer. Rakuten's in-store FAQ says there is no need to upload receipts.
+- **Fetch** sees the end of the purchase. You photograph a paper receipt, or connect an email or Amazon account so Fetch can read eReceipts for online orders. Fetch's FAQ says no credit card is needed.
+
+So the same purchase can be reported to both. Fetch's FAQ, referral guide, earning help article and terms, all read today, do not mention cash back portals, and Rakuten's help pages and terms do not mention receipt apps. No rule on either side forbids it; neither company promises it.
+
+## Where it works and where it clashes
+
+| Situation | Rakuten | Fetch | Both on the same purchase? |
+|---|---|---|---|
+| Online order started from Rakuten, receipt emailed to you | Pays its store rate on the tracked order | eReceipts can earn points on eligible online purchases from a linked email or Amazon account | Yes, as far as both companies' pages go. Fetch reads the email after the order; no second click |
+| Online order started from Fetch Shop in the Fetch app | A later click from another rewards site "will disable Rakuten Cash Back," per Rakuten's help page | Pays Fetch Shop points at the rate shown in the app | No. Plan on one or the other |
+| In store, linked card, Rakuten in-store offer added first | Pays the in-store offer | Paper receipt earns at least 25 points, plus any matching offers | Yes. Card tracking and a receipt photo do not interfere |
+| In store, no Rakuten in-store offer at that store | Nothing | Paper receipt earns at least 25 points | Only Fetch pays |
+| Restaurant paid with a linked card | 5% at participating restaurants, per Rakuten's home page | Fetch lists dinner out among receipts that earn | Yes |
+
+Rakuten's terms add that coupons not provided by Rakuten may send the credit elsewhere. Rakuten's Macy's in-store terms say the offer cannot be combined with other offers; whether Rakuten reads a Fetch receipt as another offer is not confirmed, and its pages do not say so.
+
+## Worked examples at today's Rakuten rates
+
+Online rates are from Rakuten's store pages read December 2, 2026. In-store rates are from Rakuten's in-store page read the same day, signed out. Fetch's column holds only what Fetch's own pages state.
+
+| Purchase | Rakuten rate today | Rakuten pays | What Fetch's pages say it gives |
+|---|---|---|---|
+| $100 online at Macy's | 6% (was 2%) | $6.00 | Points on eligible eReceipts; amount for a given order not stated |
+| $100 online at Nike | 6% | $6.00 | Same; not stated |
+| $100 online at PetSmart | 10% | $10.00 | Same; not stated |
+| $100 online at Chewy | 4% | $4.00 | Same; not stated |
+| $100 online at Kohl's | 2% | $2.00 | Same; not stated |
+| $100 online at Target | 1% | $1.00 | Same; not stated |
+| $100 online at Walmart | None listed | $0.00 | Same; not stated |
+| $100 in store at Macy's, linked card | $10 in-store offer, $100 minimum, through December 13, 2026 | $10.00 | Paper receipt: at least 25 points, plus any offers |
+| $100 in store at CVS, linked card | 2% in store | $2.00 | Paper receipt: at least 25 points, plus any offers |
+| $100 in store at Sephora, linked card | 2% in store | $2.00 | Paper receipt: at least 25 points, plus any offers |
+| $150 grocery receipt at a supermarket with no Rakuten in-store offer | None | $0.00 | Paper receipt: at least 25 points, plus points on any featured items bought |
+| $60 dinner at a participating restaurant, linked card | 5% | $3.00 | Receipt: at least 25 points |
+
+Rakuten's figures are its posted rate times the order; exclusions and returns can lower them, and cash back is typically confirmed 3 to 14 weeks later. Fetch offer points depend on offers shown only in the app, so none is listed.
+
+**What the Fetch points are worth in dollars: not confirmed.** No Fetch page read today states how many points equal $1. Fetch's terms say points have no cash value and can only be used for rewards and are redeemed at the rate the app shows at the time. Its FAQ says most rewards need at least 3,000 points, and a first redemption can only be a $10, $25 or $50 reward. Read the reward prices in the app before putting a dollar figure on a receipt.
+
+## How the two differ, for someone about to join one
+
+| | Rakuten | Fetch |
+|---|---|---|
+| What it is | Cash back site, app and browser extension | Phone app for receipts, plus Fetch Shop and games |
+| What you earn | Dollars, as a percentage of the order | Points, traded for gift cards in the app |
+| How a purchase is matched | Click-through online; linked Visa, Mastercard or Amex card in store | Photo of a paper receipt; eReceipts from a linked email or Amazon account; Fetch Shop links |
+| Where it pays | 3,500+ stores online, in-store offers at listed stores, 22,000+ restaurants | Any receipt Fetch can read; at least 25 points per physical receipt |
+| Deadline after buying | None to act on; the click or card tracks | Paper receipts within 14 days of the checkout date |
+| Volume limit | None stated for members | Up to 35 receipts in a rolling 7 days |
+| Getting money out | $5 or more, paid February 15, May 15, August 15, November 15; PayPal, check, Bilt Points, Samsung Cash; Amex points for eligible card members | Most rewards need 3,000 points; first one $10, $25 or $50; up to 72 hours to process |
+| What makes the balance shrink | $5.00 a month after more than 12 months without a shopping trip | Points expire after 90 days with no points earned and none redeemed |
+| Who can join | 18 or older, in the 50 states or Washington D.C. | Shoppers in the United States; Fetch's terms require the age of majority where you live |
+| New-member offer | $50 after $50 of qualifying purchases within 90 days, through the referral offer read December 1 | Typically 2,000 points after a first receipt, per the referral guide read December 1 |
+
+The one figure that disagrees among Fetch's own pages: its help article on earning points, updated December 2, 2026, says the new user and the member who shared the code both get 1,000 points once the first receipt is snapped, while its referral guide says typically 2,000. The amount the app shows when you join is the one that applies. The code rules are on [how a Fetch referral code works](/fetch-referral-code-how-it-works/).
+
+## Setting up both without losing either
+
+1. **Online:** start the order from Rakuten, finish it in the same session, and leave Fetch Shop out of that order. If Fetch eReceipts are connected, Fetch reads the confirmation email afterward.
+2. **In store:** add the store's Rakuten in-store offer before you go, pay with the linked card (run a debit card as credit), and keep the paper receipt. Snap it in Fetch within 14 days. Rakuten asks members to keep receipts anyway, in case a purchase does not track.
+3. **Phone wallets:** Rakuten's in-store FAQ says they may not always track; a physical card avoids the question.
+
+The card steps are on [linking a card to Rakuten](/rakuten-link-card-for-in-store-cash-back/), and the offer rules on [how Rakuten in-store cash back works](/rakuten-in-store-cash-back-how-it-works/). The card's own rewards are a third, separate layer: see [stacking Rakuten with card rewards](/rakuten-stack-with-credit-card-rewards/).
+
+## Fetch, Rakuten and Ibotta
+
+Ibotta, the other receipt app, pays on items you add to a list before shopping, with paper receipts due within 7 days: see [Rakuten vs Ibotta](/rakuten-vs-ibotta/).
+
+## Who should skip one or both
+
+- Skip Fetch if you do not want an app reading what you bought. Fetch's FAQ says it uses receipts to help brands and retailers understand what people buy.
+- Skip Fetch eReceipts if you do not want to give an app access to your email or Amazon account; paper receipts still work without it.
+- Skip Rakuten's in-store side if you do not want a card network reporting purchases at participating stores to Rakuten.
+- Skip both if a small balance would sit unused: Fetch points expire after 90 quiet days, and Rakuten charges $5 a month after a year with no shopping trip.
+
+## Quick answers
+
+**Can you earn Fetch points and Rakuten cash back on the same purchase?**
+Yes, in most cases. Rakuten tracks the click or linked card and Fetch reads the receipt. The exception is an online order started from Fetch Shop, which Rakuten treats as a competing click.
+
+**Does Fetch pay a percentage like Rakuten?**
+Not on ordinary receipts. Fetch's help center says any physical receipt earns at least 25 points, plus points on featured items. Fetch Shop pays points per dollar at rates shown in the app.
+
+**How much are Fetch points worth?**
+Not confirmed. Fetch's pages read December 2, 2026 give no points-to-dollar rate; most rewards need at least 3,000 points, and prices show in the app.
+
+## Sources
+
+- [Fetch: How to Earn Points on Fetch (help center)](https://help.fetch.com/hc/en-us/articles/115015863848-How-to-Earn-Points-on-Fetch)
+- [Fetch: How to Snap Receipts (help center)](https://help.fetch.com/hc/en-us/articles/115015779467-How-to-Snap-Receipts)
+- [Fetch: FAQ](https://fetch.com/faq)
+- [Fetch: Referral guide](https://fetch.com/the-ultimate-fetch-referral-guide)
+- [Fetch: Terms of Service](https://fetch.com/terms-of-service)
+- [Fetch: Fetch Shop](https://fetch.com/feature/fetch-shop)
+- [Rakuten: How does Rakuten work?](https://www.rakuten.com/help/article/how-does-rakuten-work-360002117047)
+- [Rakuten: Using the extension with other coupon or rewards sites](https://www.rakuten.com/help/article/using-the-cash-back-button-with-other-similar-browser-extensions-360001446948)
+- [Rakuten: In-store cash back FAQ](https://www.rakuten.com/help/article/in-store-cash-back-faq-15935028227987)
+- [Rakuten: In-store offers](https://www.rakuten.com/in-store)
+- [Rakuten: Macy's](https://www.rakuten.com/macys.com)
+- [Rakuten: When will I get paid?](https://www.rakuten.com/help/article/when-will-i-get-paid-360002117667)
+- [Rakuten: Terms and conditions](https://www.rakuten.com/help/article/terms-conditions)
+- [Rakuten: home page (restaurants)](https://www.rakuten.com/)
 
 ---
 
@@ -9287,6 +9463,8 @@ On December 2, 2026 the two matched. They have differed before: in 2021 referral
 - Anyone at or over 5/24.
 - Anyone whose normal spending will not reach $5,000 in three months without extra purchases, or who would carry a balance to get there.
 
+The same reading for the other Sapphire card is on [Chase Sapphire Reserve referral link, December 2026](/chase-sapphire-reserve-referral-link-december-2026/).
+
 ## Quick answers
 
 **How many points is the Chase Sapphire Preferred referral bonus in December 2026?**
@@ -11023,6 +11201,80 @@ Yes on the personal Reserve. Each authorized user gets their own access and can 
 
 ---
 
+# Chase Sapphire Reserve referral link, December 2026: 100,000 points
+
+Source: https://itsworththefee.com/chase-sapphire-reserve-referral-link-december-2026/
+Facts checked: 2026-12-02
+Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
+
+A Chase Sapphire referral page read on December 2, 2026 showed 100,000 bonus points on the Sapphire Reserve after $6,000 of purchases in the first 3 months, the same bonus Chase's public page showed that day. Chase states one figure on the page for every applicant, so the number on the page you apply from is the one that applies.
+
+This page is information, not financial advice. The button on this page is this site's own refer-a-friend link. It opens Chase's Sapphire referral page, which showed offers for both Sapphire cards when read on December 2, 2026. If you are approved, the person who runs this site earns Chase points. The referrer's points come from Chase, not from the applicant's bonus.
+
+## The offer as read
+
+| Item | What was read | Date read |
+|---|---|---|
+| Reserve bonus on the referral page | 100,000 points | December 2, 2026 |
+| Purchases needed | $6,000 | December 2, 2026 |
+| Time allowed | First 3 months | December 2, 2026 |
+| Reserve bonus on Chase's public page | 100,000 points after $6,000 in 3 months | December 2, 2026 |
+| Annual fee | $795 | November 22, 2026 |
+
+How long this offer will stay is not confirmed. Chase's card page says "Offers may vary depending on where you apply." Each morning's reading is kept on [Chase Sapphire bonus today](/chase-sapphire-bonus-today/).
+
+## What happens after the link opens
+
+1. The link opens Chase's refer-a-friend page for the Sapphire cards. Since May 2026 a Sapphire referral covers the Sapphire Preferred or the Sapphire Reserve, according to Upgraded Points.
+2. You apply for the Reserve. Chase runs its normal credit check, and applying adds a hard inquiry whether or not you are approved.
+3. If you would be approved without the bonus, Chase shows a notice during the application. The Points Guy reports you can cancel at that point.
+4. If approved and eligible, you earn the bonus by meeting the spending requirement in time.
+5. Chase's terms say to allow 6 to 8 weeks after qualifying for the points to post.
+
+## What the link does not change
+
+A referral link changes where the application starts. No source read says it changes Chase's rules, though that is not confirmed as a stated Chase rule.
+
+- **Bonus eligibility.** Each Sapphire card's bonus is once per lifetime. See [the 2026 eligibility rules](/chase-sapphire-bonus-eligibility-2026/).
+- **5/24.** Five or more personal cards opened at any bank in the past 24 months generally means a denial. See [the 5/24 rule](/chase-5-24-rule-explained/).
+- **What counts as spending.** Purchases by you or an authorized user count. The annual fee, interest, balance transfers, cash advances and cash-like transactions such as money orders do not. See [the spending requirement](/chase-sapphire-welcome-bonus-spending-requirement/).
+
+## Referral link or public page
+
+On December 2, 2026 the two matched for the Reserve. The gaps recorded in sources read, in 2021 and summer 2026, were on the Sapphire Preferred. The comparison is on [referral against public and in-branch offers](/chase-sapphire-referral-vs-public-offer/).
+
+## The fee next to the bonus
+
+The Reserve's annual fee is $795, against $95 for the Sapphire Preferred. A travel credit of up to $300 each account anniversary year brings that to $495 if used. The other credits are on [what the Reserve credits are really worth](/chase-sapphire-reserve-credits-real-value/), and the two cards are compared on [Preferred or Reserve for a light traveler](/sapphire-preferred-vs-reserve-light-traveler/).
+
+## Who should skip it
+
+- Anyone who has earned the Sapphire Reserve bonus before.
+- Anyone who has the Sapphire Reserve open now. Chase's Reserve page says the card is not available to a current holder.
+- Anyone at or over 5/24.
+- Anyone whose normal spending will not reach $6,000 in three months without extra purchases, or who would carry a balance to get there.
+- Anyone whose total of credits they would use anyway is under $795 and who does not value the lounges or earning rates enough to cover the gap.
+
+## Quick answers
+
+**How many points is the Chase Sapphire Reserve referral bonus in December 2026?**
+On December 2, 2026 the referral page showed 100,000 points after $6,000 of purchases in the first 3 months. Offers change, so the page itself is the figure that applies.
+
+**Is the Chase Sapphire Reserve referral bonus higher than the public offer?**
+Not on December 2, 2026, when both showed 100,000 points after $6,000 in 3 months.
+
+**Can a Sapphire Preferred cardholder get the Sapphire Reserve bonus?**
+Yes, if they never earned the Reserve bonus and Chase approves them. Holding the Preferred has not blocked it since January 2026.
+
+## Sources
+
+- [Chase: Sapphire Reserve card page](https://creditcards.chase.com/rewards-credit-cards/sapphire/reserve)
+- [Upgraded Points: Chase expands Sapphire referrals](https://upgradedpoints.com/news/chase-expands-sapphire-card-referral-program/)
+- [The Points Guy: Sapphire bonus eligibility changes 2026](https://thepointsguy.com/news/chase-sapphire-bonus-eligibility-changes-2026)
+- [The Points Guy: the Sapphire bonus eligibility pop-up](https://thepointsguy.com/credit-cards/chase-sapphire-preferred-lifetime-bonus-popup/)
+
+---
+
 # How does the Chase Sapphire Reserve StubHub credit work, and what counts?
 
 Source: https://itsworththefee.com/chase-sapphire-reserve-stubhub-credit-how-it-works/
@@ -12265,6 +12517,156 @@ The card will not pay for damage to a Turo car. Without a plan, Turo says you ow
 - [Turo: Protection plans in brief, US guests](https://help.turo.com/en_us/summary-and-cost-of-protection-plans-or-us-guests-BJSgBNgVq.md)
 - [The Points Guy: credit card coverage and Turo](https://thepointsguy.com/credit-cards/turo-car-rental-insurance/)
 - [Upgraded Points: Sapphire Preferred travel insurance benefits](https://upgradedpoints.com/credit-cards/reviews/chase-sapphire-preferred-card/travel-insurance-benefits)
+
+---
+
+# Does Rakuten cash back work with Apple Pay, PayPal or a gift card?
+
+Source: https://itsworththefee.com/does-rakuten-cash-back-work-with-apple-pay-or-paypal/
+Facts checked: 2026-12-02
+Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
+
+Usually yes, but it is the most common way to lose tracking: on December 2, 2026, only 1 of the 30 Rakuten store listings read for this page (Kohl's, at 2%) excluded a wallet, naming Apple Pay, Masterpass and Visa Checkout, while 8 of 30 excluded the part of an order paid with a gift card. Rakuten's own blog says PayPal, Apple Pay, Shop Pay, Google Pay and Samsung Pay can open a new window or app that may interrupt tracking, so a wallet that is allowed can still leave the order unrecorded.
+
+This page is information, not financial advice. Store terms change; read the store's Rakuten terms on the day you buy.
+
+For someone deciding whether to join: when checked on December 1, 2026, Rakuten's referral offer was a $50 bonus after you join and spend $50 on qualifying purchases within 90 days, and Rakuten's terms give December 31, 2026 as the last day to join on this offer.
+
+## The short version, by payment method
+
+| How you pay | What Rakuten's pages say (read December 2, 2026) | What the 30 store listings say |
+|---|---|---|
+| Card number typed at checkout | The standard case; no warning | No exclusion found |
+| Apple Pay | May interrupt online tracking; in stores, may not track properly | Excluded at Kohl's; not mentioned at the other 29 |
+| PayPal | May interrupt online tracking | Not excluded anywhere; eBay's listing offers Rakuten Card holders an extra 4% when paying with that card through PayPal |
+| Google Pay, Samsung Pay, Shop Pay | May interrupt online tracking | Not mentioned at any of the 30 |
+| Masterpass, Visa Checkout | Not mentioned | Excluded at Kohl's |
+| Klarna, Afterpay, Affirm | Not mentioned in any Rakuten page read | Not mentioned at any of the 30 |
+| A gift card, as payment | Some stores exclude the part paid with one | Excluded in 8 listings' own words |
+| Store rewards or store cash | Not covered in general | The part paid with them excluded at 11 stores |
+
+Two different things can go wrong. An **exclusion** means the store's terms say that payment does not earn, and there is nothing to claim. **Lost tracking** means the payment is allowed but the pop-up or app switch broke the link to the Rakuten click; that can be claimed, within 90 days under Rakuten's terms, through [the missing cash back form](/rakuten-missing-cash-back-what-to-do/).
+
+## Store by store: what 30 Rakuten listings say
+
+Each store's Rakuten page was read on December 2, 2026, with that morning's rate from this site's [daily tracker](/rakuten-cash-back-rates-today-by-store/). "Not mentioned" means the terms are silent on that payment type. Silence is not confirmation either way: the store or Rakuten can still decline an order, and a wallet can still break tracking.
+
+| Store | Rate on December 2, 2026 | Apple Pay, PayPal or other wallets | Gift cards |
+|---|---|---|---|
+| [Kohl's](/rakuten-kohls-cash-back-how-it-works/) | 2% | Apple Pay, Masterpass and Visa Checkout excluded | Buying excluded; Kohl's Cash portion excluded |
+| [Macy's](/rakuten-macys-cash-back-how-it-works/) | 6% | Not mentioned | Buying excluded; paying not mentioned |
+| [Target](/rakuten-target-cash-back-how-it-works/) | 1% | Not mentioned | Buying prepaid and gift cards excluded |
+| [Best Buy](/rakuten-best-buy-cash-back-how-it-works/) | Up to 6% | Not mentioned | Buying excluded; paying not mentioned |
+| [Ulta](/rakuten-ulta-cash-back-how-it-works/) | 2% | Not mentioned | Buying excluded; Rewards portion excluded |
+| [Sephora](/rakuten-sephora-cash-back-how-it-works/) | 2% | Not mentioned | Buying excluded; rewards portion excluded |
+| [Nike](/rakuten-nike-cash-back-how-it-works/) | 6% | Not mentioned | Buying and paying with one excluded |
+| [Lowe's](/rakuten-lowes-cash-back-how-it-works/) | 1% | Not mentioned | Buying and redeeming excluded |
+| [Apple](/rakuten-apple-cash-back-how-it-works/) | 2% | Not mentioned, Apple Pay included | Buying and redeeming excluded |
+| [eBay](/rakuten-ebay-cash-back-how-it-works/) | 1% | PayPal named as a way to earn more with the Rakuten Card | Gift card category excluded |
+| [Chewy](/rakuten-chewy-cash-back-how-it-works/) | 4% | Not mentioned | Buying and redeeming excluded |
+| [Gap](/rakuten-gap-cash-back-how-it-works/) | 2% | Not mentioned | Buying excluded; reward points portion excluded |
+| [Old Navy](/rakuten-old-navy-cash-back-how-it-works/) | 2% | Not mentioned | Buying excluded; paying not mentioned |
+| [Expedia](/rakuten-expedia-booking-com-cash-back/) | Up to 3% | Not mentioned | Not mentioned |
+| [Adidas](/rakuten-adidas-cash-back-how-it-works/) | Up to 4% | Not mentioned | Buying excluded |
+| [Samsung](/rakuten-samsung-cash-back-how-it-works/) | Up to 6% | Not mentioned | Buying excluded |
+| [Dick's Sporting Goods](/rakuten-dicks-sporting-goods-cash-back-how-it-works/) | 2% | Not mentioned | Buying and redeeming excluded |
+| Booking.com | Up to 5% | Not mentioned | Not mentioned |
+| [Bloomingdale's](/rakuten-bloomingdales-cash-back-how-it-works/) | 2% | Not mentioned | Buying excluded |
+| [Kate Spade](/rakuten-kate-spade-cash-back-how-it-works/) | 10% | Not mentioned | Buying excluded |
+| [Zappos](/rakuten-zappos-cash-back-how-it-works/) | 2% | Not mentioned | Buying and paying with one excluded |
+| [Staples](/rakuten-staples-cash-back-how-it-works/) | 2% | Not mentioned | Buying excluded; gift card portion excluded |
+| [Petco](/rakuten-petco-cash-back-how-it-works/) | 2% | Not mentioned | Buying excluded; paying not mentioned |
+| [CVS](/rakuten-cvs-cash-back-how-it-works/) | 3% | Not mentioned | Buying and redeeming excluded |
+| [H&M](/rakuten-hm-cash-back-how-it-works/) | 2% | Not mentioned | Buying and redeeming excluded |
+| [Walgreens](/rakuten-walgreens-cash-back-how-it-works/) | 2% | Not mentioned | Buying excluded; rewards portion excluded |
+| [PetSmart](/rakuten-petsmart-cash-back-how-it-works/) | 10% | Not mentioned | Buying excluded; Treats Rewards portion excluded |
+| [Saks Fifth Avenue](/rakuten-saks-fifth-avenue-cash-back-how-it-works/) | 2% | Not mentioned | Buying excluded |
+| Nordstrom Rack | 2% | Not mentioned | Buying excluded |
+| [Under Armour](/rakuten-under-armour-cash-back-how-it-works/) | 15% | Not mentioned | Buying excluded |
+
+"Redeeming" is the listing's own word for paying with a gift card. Four more stores were checked and left out of the count: Nordstrom, Walmart, Home Depot and Wayfair all showed no cash back on December 2, 2026, and their pages carried no terms to read.
+
+## The counts
+
+| What the terms say | Stores, out of 30 read |
+|---|---|
+| Exclude a named wallet (Apple Pay, PayPal, Google Pay, Shop Pay, Samsung Pay, Masterpass, Visa Checkout) | 1 (Kohl's) |
+| Mention Klarna, Afterpay or Affirm at all | 0 |
+| Exclude buying gift cards | 28 |
+| Exclude paying with a gift card, in the listing's own words | 8 |
+| Exclude the part paid with store rewards, points or store cash | 11 |
+
+A written wallet exclusion is rare; Kohl's is the one case here. Its terms list it as "Purchases made with Masterpass, Visa Checkout or Apple Pay" (Rakuten's Kohl's page). Gift card and store-rewards rules are far more common.
+
+## Where Rakuten's own pages disagree with the store listings
+
+Rakuten's gift card FAQ names ten stores that do not pay on the part of a purchase made with a gift card: Athleta, Best Buy, CVS, Dick's Sporting Goods, Fanatics, H&M, Lowe's, Marriott, Old Navy and Petco. For CVS, Dick's, H&M and Lowe's the store listing agrees. For Best Buy, Old Navy and Petco, the listings read on December 2, 2026, exclude buying gift cards but say nothing about paying with one. Athleta, Fanatics and Marriott were not read for this page. Until the two agree, the stricter reading is the safer one: assume the gift card portion earns nothing at those stores.
+
+## What the money looks like
+
+Worked examples at December 2, 2026 rates, before taxes and shipping, which never earn:
+
+| Order | Rate | Paid how | Cash back |
+|---|---|---|---|
+| $100 at Kohl's | 2% | Card number typed in | $2.00 |
+| $100 at Kohl's | 2% | Apple Pay | $0 (excluded) |
+| $100 at Nike | 6% | Card | $6.00 |
+| $100 at Nike | 6% | $40 gift card plus $60 card | $3.60 on the card part, or $0 if the whole order is excluded (not confirmed which) |
+| $100 at Staples | 2% | $40 gift card plus $60 card | $1.20 (gift card portion excluded) |
+| $100 at Under Armour | 15% | PayPal, tracking holds | $15.00 |
+| $100 at Under Armour | 15% | PayPal, pop-up breaks tracking | $0 until a claim is approved |
+| $100 at Macy's | 6% | Apple Pay, tracking holds | $6.00 |
+
+Nike's wording covers purchases paid for with gift cards rather than "the portion", so whether a split order loses all of it or only the gift card part is not confirmed. At a high-rate store like Under Armour, tracking matters more than the rules.
+
+## Why a wallet can break tracking
+
+Rakuten's blog, dated May 29, 2026, answers this question directly. Its answer is yes, cash back can still earn with PayPal, Apple Pay, Shop Pay or Google Pay. But these, along with Samsung Pay, open a new browser window or app, and if checkout leaves the session Rakuten started, the order may not be recorded. Rakuten's steps are short: start the trip on Rakuten, stay in the same browser session, and finish checkout on the store's own site.
+
+In practice: activate before anything is in the cart (late activation is covered in [forgot to activate Rakuten](/rakuten-forgot-to-activate-cash-back/)), skip "express" buttons that bypass the store's checkout, finish any PayPal or Shop Pay window and return to the same tab, and keep the order email as evidence for a claim.
+
+## Buy now, pay later
+
+No Rakuten help page or blog post read on December 2, 2026, mentions Klarna, Afterpay or Affirm, and none of the 30 store listings does either. Rakuten and Afterpay announced a tie-up in 2021, but Afterpay's Rakuten page returned "not found" on December 2, 2026. Whether a pay-later checkout tracks is therefore not confirmed either way.
+
+## In a store, with a linked card
+
+In-store cash back works differently: the offer is tied to a card linked to the Rakuten account, not to a click. Rakuten's in-store FAQ recommends physical credit and debit cards and says mobile wallets such as Apple Pay, Google Wallet and Samsung Pay may not always track properly. Its blog goes further, saying any digital wallet at an in-store checkout can break reporting, and that splitting a bill across cards, gift cards or store credit may stop the offer being recognized. Details are in [how in-store cash back works](/rakuten-in-store-cash-back-how-it-works/) and [linking a card](/rakuten-link-card-for-in-store-cash-back/).
+
+## Gift cards and getting paid
+
+Gift card sellers with their own Rakuten listing are a separate case; see [gift cards and Rakuten](/rakuten-gift-cards-cash-back/). Being paid by Rakuten through PayPal is unrelated to paying a store with PayPal; see [check versus PayPal](/rakuten-big-fat-check-vs-paypal/).
+
+## Who should skip it
+
+- You only ever pay with Apple Pay and shop mostly at Kohl's. The terms exclude it.
+- You plan to pay mostly with gift cards or store rewards at the stores listed above. Little is left to earn on.
+- You will not change how you check out. A wallet that breaks tracking will keep breaking it.
+
+## Quick answers
+
+**Does Rakuten cash back work with PayPal?**
+Usually. None of the 30 store listings read on December 2, 2026, excluded PayPal, but Rakuten says its pop-up can interrupt tracking.
+
+**Does Apple Pay void Rakuten cash back?**
+At Kohl's, yes: its terms exclude Apple Pay. At the other 29 stores read it was not mentioned, so it is not confirmed either way.
+
+**Do Klarna or Afterpay orders earn Rakuten cash back?**
+Not confirmed. No Rakuten page or store listing read on December 2, 2026, mentions them.
+
+## Sources
+
+- [Rakuten blog: Answers to common questions](https://www.rakuten.com/blog/answers-to-15-common-questions-about-rakuten/)
+- [Rakuten: Why didn't I earn cash back?](https://www.rakuten.com/help/article/why-didnt-i-earn-cash-back-360036367393)
+- [Rakuten: Redeeming cash back for gift cards FAQ](https://www.rakuten.com/help/article/redeeming-cash-back-for-gift-cards-faq-35415901080851)
+- [Rakuten: In-store cash back FAQ](https://www.rakuten.com/help/article/in-store-cash-back-faq-15935028227987)
+- [Rakuten: Terms and conditions](https://www.rakuten.com/help/article/terms-conditions)
+- [Rakuten: Kohl's store page](https://www.rakuten.com/kohls.com)
+- [Rakuten: Best Buy store page](https://www.rakuten.com/bestbuy.com)
+- [Rakuten: Nike store page](https://www.rakuten.com/nike.com)
+- [Rakuten: Apple store page](https://www.rakuten.com/apple.com)
+- [Rakuten: eBay store page](https://www.rakuten.com/ebay.com)
+- [Rakuten: Staples store page](https://www.rakuten.com/staples.com)
 
 ---
 
@@ -13602,6 +14004,75 @@ Only codes listed on TopCashback's own page for that store. Other codes can canc
 
 ---
 
+# How long does the Rakuten $50 bonus take to arrive?
+
+Source: https://itsworththefee.com/how-long-does-the-rakuten-50-bonus-take-to-arrive/
+Facts checked: 2026-12-01
+Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
+
+The Rakuten $50 referral bonus takes months, not days: as read on December 1, 2026, it is confirmed at the same time as the cash back on the qualifying order, typically 3 to 14 weeks after the purchase, and is then paid by the next of February 15, May 15, August 15 and November 15. A new member who joins and buys in early December 2026 would be paid by February 15, 2027 if the store confirms before that date, and by May 15, 2027 if it does not.
+
+This page is information, not financial advice. The button on this page is this site's own refer-a-friend link. If you join through it and qualify, the person who runs this site also gets a $50 bonus from Rakuten. The offer is for people who do not have a Rakuten account yet; it does nothing for existing members.
+
+## The waits, one after another
+
+| Step | Timing on Rakuten's pages |
+|---|---|
+| Make qualifying purchases totaling at least $50 | Within 90 days of joining |
+| Order shows as processing | 24 to 48 hours, as read on November 23, 2026 |
+| Store confirms the order | Typically 3 to 14 weeks on the payment page; 3 to 17 weeks on the status page |
+| Bonus confirmed | At the same time as the cash back on that order |
+| Payment sent | By the next of February 15, May 15, August 15, November 15 |
+
+Two waits stack. The store confirms first, after its return period has run. Then only cash back and bonuses confirmed before a payment date are included in that payment.
+
+## Worked out from those ranges
+
+A first purchase in the first week of December 2026 that the store confirms in 3 weeks is paid by February 15, 2027; one confirmed in 14 weeks misses that date and is paid by May 15, 2027. As read on November 23, 2026, an ordinary online order takes roughly 3 to 6 months from checkout to payment. The schedule is laid out on [when Rakuten pays](/rakuten-when-do-you-get-paid/).
+
+## What slows it down
+
+- **A travel booking as the qualifying purchase.** As read on November 23, 2026, Rakuten's payment page gives 45 to 120 days after the booking; its travel article gives 6 to 17 weeks after the trip ends.
+- **A return, cancellation or exchange.** The offer terms say that purchase does not qualify.
+- **No payment method chosen.** A check or PayPal needs a mailing address on file.
+- **An order that never tracked.** See [how long until a purchase shows up](/rakuten-how-long-until-purchase-shows-up/).
+
+## What is not confirmed
+
+- Whether Rakuten pays a referral sign-up bonus ahead of the four dates.
+- How many days a check or PayPal transfer takes to arrive after a payment date; Rakuten's page does not say.
+- Whether an order made inside the 90 days but confirmed after them still counts. The offer terms tie the 90 days to making the purchases.
+
+## Before the clock starts
+
+The purchases must earn cash back and be started at Rakuten's site, app or browser extension; the list is on [what counts as a qualifying purchase](/rakuten-bonus-qualifying-purchase-what-counts/). The offer itself, and how a referral is recorded, are on [the Rakuten referral link in December 2026](/rakuten-referral-link-december-2026/).
+
+## Who should skip it
+
+- Anyone who expects cash on the day of joining.
+- Anyone who already has a Rakuten account. The bonus is for new members only.
+- Anyone living outside the 50 states and D.C.
+
+## Quick answers
+
+**How long does the Rakuten $50 bonus take to arrive?**
+The store must confirm the purchase first, typically 3 to 14 weeks. The bonus then goes out by the next of February 15, May 15, August 15 or November 15.
+
+**Is the Rakuten $50 bonus paid right after the purchase?**
+No. As read on December 1, 2026, a bonus is confirmed at the same time as the cash back on the order, and paid with the next cash back payment.
+
+**When would a December 2026 sign-up be paid?**
+By February 15, 2027 if the store confirms the purchase before that date; by May 15, 2027 if it confirms later.
+
+## Sources
+
+- [Rakuten: When will I get paid?](https://www.rakuten.com/help/article/when-will-i-get-paid-360002117667)
+- [Rakuten: Checking the status of your cash back](https://www.rakuten.com/help/article/tracking-your-cash-back-360002117107)
+- [Rakuten: Refer-a-friend page and current offer terms](https://www.rakuten.com/referral)
+- [Rakuten: How cash back on travel works](https://www.rakuten.com/help/article/how-cash-back-on-travel-works-360002117527)
+
+---
+
 # How many Amex or Chase points does a round trip to Europe cost?
 
 Source: https://itsworththefee.com/how-many-points-for-a-flight-to-europe/
@@ -14237,34 +14708,58 @@ Not confirmed. One member reported a 1099-NEC for a referral bonus; another repo
 # Is Rakuten free? Yes, free to join and use, with one fee that can apply
 
 Source: https://itsworththefee.com/is-rakuten-free/
-Facts checked: 2026-11-29
+Facts checked: 2026-12-02
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-Yes, Rakuten is free to join and free to use: its own pages, read on November 29, 2026, list no membership fee and no charge for shopping through it. The catch is not a price but a trade, because Rakuten collects data on your shopping, pays only four times a year, and holds any balance under about $5.
+Yes, Rakuten is free to join and free to use: its own pages, read on December 2, 2026, list no membership fee and no charge for shopping through it, and the only fee in its terms is $5 a month on an account idle for more than 12 months. The catch is not a price but a trade, because Rakuten collects data on your shopping, pays only four times a year, and holds any balance under about $5.
 
-This page is information, not financial advice. Every figure was re-read on Rakuten's own pages on November 29, 2026, and none had changed since the last reading; its terms carry the date October 23, 2026. For the joining step, see [how to sign up for Rakuten](/how-to-sign-up-for-rakuten/); for what happens after, see [how Rakuten works, step by step](/how-does-rakuten-work-step-by-step/).
+This page is information, not financial advice. As checked on December 1, 2026, Rakuten's referral offer was a $50 bonus after a new member joins and spends $50 on qualifying purchases within 90 days, and Rakuten's terms give December 31, 2026 as the last day to join on that offer.
+
+Every figure below was re-read on Rakuten's own pages on December 2, 2026. Its terms carry the date October 23, 2026 and had not changed since the November 29 reading. One thing on the home page had changed: the new-member offer now states a cap of an extra $50. For the joining step, see [how to sign up for Rakuten](/how-to-sign-up-for-rakuten/); for what happens after, see [how Rakuten works, step by step](/how-does-rakuten-work-step-by-step/).
 
 ## What it costs in money
 
-| Item | What Rakuten's pages say |
+| Item | What Rakuten's pages say, December 2, 2026 |
 |---|---|
-| Fee to join | None. The join page calls it "simple and free." |
-| Fee for the app or browser extension | None. Both are described as free. |
+| Fee to join | None. The join page and the home page both call joining free. |
+| Fee for the app or browser extension | None. The help page calls Rakuten a free shopping platform with a free app and extension. |
 | Payment card needed to join | No. An account needs an email and password, or a Facebook, Google or Apple sign-in. |
 | Minimum before a payment is sent | $5 on the help page; $5.01 in the terms |
 | Fee taken from a payment | None is listed on Rakuten's payment page. Any fee charged by PayPal: not confirmed. |
 | Inactive account fee | $5.00 a month, after more than 12 months with no shopping trip |
-| Rakuten+ | A separate, optional annual membership that renews automatically. Price: not confirmed. |
+| Gift card redemption | At least $5 confirmed; capped at $2,000 a day; final once redeemed |
+| Rakuten+ | A separate, optional membership by invitation that renews automatically. Price: not confirmed. |
 
 A card comes into it only if you choose to link one for [in-store offers](/rakuten-in-store-cash-back-how-it-works/). Rakuten's home page says of linking a card, "You don't have to." Members must be at least 18 and live in the 50 states or Washington D.C., and each person is limited to one account.
 
 The one fee in the terms is for an inactive account. If you have not shopped or started a shopping trip for more than 12 months in a row, Rakuten may take $5.00 a month from your balance. It comes out of cash back you have earned, not from your bank. The terms say the fee cannot make a balance negative or leave you owing money, so an account with nothing in it is not charged. Shopping or starting a shopping trip stops it. After more than 36 idle months with a zero balance, Rakuten may close the account.
 
+## What a first $50 earns at today's rates
+
+A free account is worth what it pays back. This table uses the rates Rakuten showed on December 2, 2026, read by this site's daily tracker, on a $50 order in a category that earns the full rate. Many stores list some categories at lower rates; Macy's, for example, showed 1.5% on mattresses, furniture, electronics and marketplace items that day.
+
+| Store | Rate on Dec 2, 2026 | Cash back on $50 | Counts toward the $50 bonus? |
+|---|---|---|---|
+| Under Armour | 15% | $7.50 | Yes, if kept |
+| Kate Spade | 10% | $5.00 | Yes, if kept |
+| PetSmart | 10% | $5.00 | Yes, if kept |
+| Clinique | 8% | $4.00 | Yes, if kept |
+| Macy's | 6% | $3.00 | Yes, if kept |
+| Nike | 6% | $3.00 | Yes, if kept |
+| Sephora | 2% | $1.00 | Yes, if kept |
+| Target | 1% | $0.50 | Yes, if kept |
+| Walmart | None | $0.00 | No, it earns no cash back that day |
+| Home Depot | None | $0.00 | No, it earns no cash back that day |
+
+On the referral offer as stated above, a new member who keeps a $50 Under Armour order would have $7.50 in cash back plus the $50 bonus, $57.50 in all. At Target the same $50 would be $0.50 plus $50, or $50.50. The bonus, not the rate, is most of the first-year value for a small spender. A store at no cash back that day does not count toward the $50, because a qualifying purchase must earn cash back; see [what counts as a qualifying purchase](/rakuten-bonus-qualifying-purchase-what-counts/). Every tracked store's rate is on [Rakuten cash back rates today by store](/rakuten-cash-back-rates-today-by-store/), and the stores at their top rate are on [stores at their highest rate today](/rakuten-stores-at-highest-rate-today/).
+
+Both bonus amounts need money spent to reach them. The free part is the account; the purchase is yours to pay for, and cash back on it arrives months later.
+
 ## The paid extras you can ignore
 
 Two things with Rakuten's name are not part of the free membership, and neither is needed to earn cash back.
 
-- **Rakuten+.** Rakuten's help center describes an annual membership, offered by invitation, that pays at least 10% at a list of premium stores. It renews automatically on the date you joined, can be canceled up to 3 days before renewal, and gives no refund for a part-used year. The help pages mention a free trial but do not state the price, so it is not confirmed.
+- **Rakuten+.** Rakuten's help center describes an annual membership, offered by invitation, that pays at least 10% at a list of premium stores. It renews automatically on the date you joined, can be canceled up to 3 days before renewal, and gives no refund for a part-used year. Its own bonus is $50 after $250 at Rakuten+ stores within 90 days, and trial members cannot get the $50 bonus. The help pages mention a free trial but do not state the price, so it is not confirmed.
 - **The Rakuten American Express Card.** A credit card with its own terms. Its fees were not read for this page.
 
 ## How Rakuten earns if you pay nothing
@@ -14275,31 +14770,40 @@ Stores pay Rakuten a commission when it sends them a shopper who buys. Rakuten k
 
 **Your data.** Rakuten's terms say the browser extension collects information on the pages you visit and on search results pages, whether or not you are interacting with it. That is how it shows offers. What is collected and how to limit it is covered on [the extension and your privacy](/rakuten-browser-extension-safe-privacy/). Rakuten's home page says it does not sell personal data to data brokers, may share limited information with advertising partners, and lets you opt out of that sharing. You can earn without the extension by starting at Rakuten.com each time.
 
-**The wait.** Cash back starts as pending. Rakuten says online and in-store cash back typically takes 3 to 14 weeks to be confirmed, and confirmed cash back is sent by February 15, May 15, August 15 and November 15. A purchase can take months to become money; see [when Rakuten pays](/rakuten-when-do-you-get-paid/). Rakuten also lets members redeem a confirmed balance of at least $5 for a gift card without waiting for a payment date.
+**The wait.** Cash back starts as pending. Rakuten's confirmation and payment pages say online and in-store cash back typically takes 3 to 14 weeks to be confirmed; its tracking page says 3 to 17 weeks. Confirmed cash back is sent on February 15, May 15, August 15 and November 15. A purchase made today and confirmed in 3 weeks would most likely be paid February 15, 2027; one confirmed in 14 weeks, May 15, 2027. See [when Rakuten pays](/rakuten-when-do-you-get-paid/). Rakuten also lets members redeem a confirmed balance of at least $5 for a gift card without waiting for a payment date.
 
 **The minimum.** The help page says you need $5 or more in confirmed cash back to be paid. The terms put the minimum at $5.01. Either way, a smaller balance is not lost: it carries over to the next payment date.
 
-**Returns.** Returned or canceled orders do not earn cash back. For a partial return, Rakuten says the cash back is adjusted.
+**Returns.** Returned or canceled orders earn no cash back, and a partial return reduces it. Rakuten's terms say rewards are paid on net purchases, leaving out taxes, shipping, gift-wrapping, discounts, returns and cancellations. An exchange can be treated as a canceled order. For a new member, returning or exchanging the purchase that met the $50 requirement means the referral does not qualify. Worked examples at today's rates are on [what happens to cash back if you return a gift](/rakuten-cash-back-if-you-return-a-gift/).
 
-**Coupon codes.** Rakuten's help page says codes not listed on Rakuten "may void Cash Back." If a code from elsewhere saves more than the cash back would pay, the code is the better deal for that order; you usually cannot count on both.
+**Coupon codes.** Rakuten's help page says codes not listed on Rakuten may void the cash back. If a code from elsewhere saves more than the cash back would pay, the code is the better deal for that order; you usually cannot count on both.
 
 **Tracking that does not happen.** Ad blockers, VPNs, declined cookies, or finishing checkout in a different tab can stop a purchase from being linked to your account. The fix is on [missing cash back](/rakuten-missing-cash-back-what-to-do/).
 
 ## Is the joining bonus free too
 
-The bonus for new members costs nothing, but it is not paid for joining alone. As read on November 29, 2026, the welcome bonus terms ask for at least $25 of purchases that earn cash back within 90 days, and the referral offer asks for $50. That day, signed out, Rakuten's store pages showed a $10 welcome bonus, its home page an extra 10% cash back for new members, and its referral page $50 after $50 of purchases. Amounts vary and change. An order placed the day you join can count; see [joining today and earning the same day](/join-rakuten-today-earn-cash-back-same-day/). See also [how the sign-up and referral bonuses work](/rakuten-50-bonus-how-it-works/) and [welcome bonus or referral bonus](/rakuten-welcome-bonus-vs-referral-bonus/).
+The bonus for new members costs nothing, but it is not paid for joining alone. As read on December 2, 2026, the welcome bonus terms ask for at least $25 of purchases that earn cash back within 90 days, and the referral offer asks for $50. The two cannot be combined. That day, signed out, Macy's store page listed a $10 welcome bonus for new members without stating its conditions; the part of the Best Buy page read showed none. Rakuten's home page offered an extra 10% cash back for new members on eligible rates, up to an extra $50. The referral page showed $50 after $50 of purchases, for members who join by 11:59 PM Pacific on December 31, 2026. Amounts vary and change.
+
+| New-member offer seen December 2, 2026 | Spend needed | Window |
+|---|---|---|
+| Referral bonus | $50 of qualifying purchases | 90 days from joining |
+| Welcome bonus (store pages) | $25 of qualifying purchases, per the welcome bonus terms | 90 days from joining |
+| Home page welcome reward | Extra 10% on eligible rates, up to an extra $50; other conditions not read | Not confirmed |
+
+A member who joins today has to March 2, 2027 to reach the total; one who joins on December 31 has to March 31, 2027. An order placed the day you join can count; see [joining today and earning the same day](/join-rakuten-today-earn-cash-back-same-day/). See also [how the sign-up and referral bonuses work](/rakuten-50-bonus-how-it-works/) and [welcome bonus or referral bonus](/rakuten-welcome-bonus-vs-referral-bonus/).
 
 ## Who should skip it
 
 - You do not want a company recording which shopping pages you visit. Use the website only, or leave it.
 - You shop online once or twice a year for small amounts. The balance may stay under $5, and after 12 idle months the fee can reduce it.
 - You rely on coupon codes from other sites at checkout.
+- You often return or exchange what you buy. The cash back goes with the return.
 - You would buy more than you planned in order to earn cash back. That spending is the real cost.
 
 ## Quick answers
 
 **Is Rakuten free to use?**
-Yes. Rakuten charges no fee to join, shop, or use its app and extension.
+Yes. Rakuten charges no fee to join, shop, or use its app and extension. The only fee is $5 a month after 12 idle months.
 
 **Do you need a credit card to join Rakuten?**
 No. An email and password is enough. A card is linked only for in-store offers, by choice.
@@ -14312,12 +14816,15 @@ About $5 in confirmed cash back. The help page says $5; the terms say $5.01. Les
 - [Rakuten: How to join Rakuten](https://www.rakuten.com/help/article/how-to-join-rakuten-360002101108)
 - [Rakuten: How does Rakuten work?](https://www.rakuten.com/help/article/how-does-rakuten-work-360002117047)
 - [Rakuten: When will I get paid?](https://www.rakuten.com/help/article/when-will-i-get-paid-360002117667)
+- [Rakuten: Tracking your cash back](https://www.rakuten.com/help/article/tracking-your-cash-back-360002117107)
 - [Rakuten: Why didn't I earn cash back?](https://www.rakuten.com/help/article/why-didnt-i-earn-cash-back-360036367393)
+- [Rakuten: Returns, cancellations and exchanges](https://www.rakuten.com/help/article/returns-cancellations-exchanges-360002100688)
 - [Rakuten: Terms and conditions](https://www.rakuten.com/help/article/terms-conditions)
 - [Rakuten: home page](https://www.rakuten.com/)
 - [Rakuten: Rakuten+ FAQ](https://www.rakuten.com/help/category/rakuten-33139494773011)
 - [Rakuten: Welcome bonus terms](https://www.rakuten.com/help/article/welcome-bonus-terms)
 - [Rakuten: Refer-a-friend page](https://www.rakuten.com/referral)
+- [Rakuten: Macy's store page](https://www.rakuten.com/macys.com)
 - [Rakuten: Best Buy store page](https://www.rakuten.com/bestbuy.com)
 
 ---
@@ -14605,6 +15112,71 @@ The store must confirm the purchase first, typically 3 to 14 weeks. The bonus th
 - [Rakuten: When will I get paid?](https://www.rakuten.com/help/article/when-will-i-get-paid-360002117667)
 - [Rakuten: Best Buy store page](https://www.rakuten.com/bestbuy.com)
 - [Rakuten: Terms and conditions](https://www.rakuten.com/help/article/terms-conditions)
+
+---
+
+# Is there a Rakuten referral code? No: how the link and email work
+
+Source: https://itsworththefee.com/is-there-a-rakuten-referral-code/
+Facts checked: 2026-12-01
+Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
+
+No: Rakuten has no referral code to type in, and no code field is described on Rakuten's help pages as read on December 1, 2026. A referral is recorded in one of two ways while the account is being created: the new member joins through a member's link, or enters the email that member uses for Rakuten on the join form.
+
+This page is information, not financial advice. The button on this page is this site's own refer-a-friend link. If you join through it and qualify, the person who runs this site also gets a $50 bonus from Rakuten. The offer is for people who do not have a Rakuten account yet; it does nothing for existing members.
+
+## The two methods Rakuten describes
+
+| Method | Where it happens | What the new member needs |
+|---|---|---|
+| The member's referral link | Before the join form opens | The link the member shared |
+| "Did someone refer you?" | At the bottom of the join form | The email address on that member's own Rakuten account |
+
+Rakuten's join article calls the link the easiest way. The second method asks for an email address, not a code, and it has to be the address the member uses for Rakuten.
+
+## What looks like a code
+
+A referral link ends in letters and numbers. They identify the member who shared the link, and the link carries them for the new member. Nothing on the help pages read describes a place to enter them by hand.
+
+The Refer-a-Friend program terms, last updated October 8, 2024, say the new member must sign up through the member's link or another method Rakuten supplies that allows the referral to be tracked. The email field is the one other method the join article describes.
+
+## Using each method
+
+By link: open the member's link, read the amount on the page, and create the account there. On December 1, 2026 the page said a friend invites you to join and get a $50 bonus when you spend $50, before any details were asked for. If the page shows a different amount, that page is the one that applies.
+
+By email: open Rakuten's join form, choose "Did someone refer you?" at the bottom, and enter the address the referring member uses for Rakuten.
+
+This site does not publish an email address for the second method, so the link is the way to use its referral. The join form itself is covered on [how to sign up for Rakuten](/how-to-sign-up-for-rakuten/).
+
+## If the account already exists
+
+Both methods happen at sign-up. No Rakuten page read on November 28, 2026 describes adding a referral to an account that has already been opened, so whether it can be done afterward is not confirmed; see [adding a referral after signing up](/can-you-add-a-rakuten-referral-after-signing-up/). An account opened from Rakuten's own pages with neither method gets the welcome bonus shown there instead; the two are compared on [welcome bonus or referral bonus](/rakuten-welcome-bonus-vs-referral-bonus/).
+
+The offer behind the link, and the steps after joining, are on [the Rakuten referral link in December 2026](/rakuten-referral-link-december-2026/).
+
+## When this does not apply
+
+- A person who already has a Rakuten account. The referral bonus is for new members, and the terms allow one account per person.
+- A person living outside the 50 states and D.C.
+- A person who would open a second account to use a link. The program terms list self-referral among the things that disqualify both people.
+
+## Quick answers
+
+**Is there a Rakuten referral code?**
+No. Rakuten's help pages, read December 1, 2026, describe no code field. A new member joins through a member's link or enters that member's Rakuten email.
+
+**Where do you enter a Rakuten referral?**
+On the join form. Choose "Did someone refer you?" at the bottom and enter the member's Rakuten email, or open the member's link first.
+
+**What are the letters and numbers at the end of a Rakuten referral link?**
+They identify the member who shared the link. The link carries them, so there is nothing to type in.
+
+## Sources
+
+- [Rakuten: How to join Rakuten](https://www.rakuten.com/help/article/how-to-join-rakuten-360002101108)
+- [Rakuten: Refer-a-friend program FAQ](https://www.rakuten.com/help/article/referafriend-program-faq-360002117087)
+- [Rakuten: Referral program terms](https://www.rakuten.com/help/article/referral-program-terms-360002101348)
+- [Rakuten: Refer-a-friend page and current offer terms](https://www.rakuten.com/referral)
 
 ---
 
@@ -15994,20 +16566,38 @@ On a computer the toolbar icon turns blue. In any case, look for the activation 
 
 Source: https://itsworththefee.com/rakuten-apple-cash-back-how-it-works/
 Rate read from Rakuten: 2026-12-02
-Facts checked: 2026-11-30
+Facts checked: 2026-12-02
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
 On December 2, 2026, Rakuten's page for Apple showed 2% cash back (2 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the same on all 9 days we read it since Nov 24). BeFrugal's page for Apple showed no cash back the same morning.
 
-Yes, Apple is on Rakuten: 2% cash back on Cyber Monday, November 30, 2026, the same as on every morning this site has read it, and only for accessories, Apple Refurbished products, AppleCare+ and Beats. A new iPhone, Mac, iPad, Apple Watch or AirPods earns nothing, even on a day when 77 other tracked stores raised their rates.
+Yes, Apple is on Rakuten: 2% cash back on December 2, 2026, the same as on all 9 mornings this site has read it since November 24, and only on accessories, Apple Refurbished products, AppleCare+ and Beats. A new iPhone, Mac, iPad, Apple Watch or AirPods earns nothing.
 
-This page is information, not financial advice. Rates change daily, so check Apple's page on Rakuten on the day you buy. For this morning's headline rate here and at other stores, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
+This page is information, not financial advice. Rates change daily, so check Apple's page on Rakuten on the day you buy. For this morning's rates at every store this site reads, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/), and for electronics stores only, [Rakuten electronics cash back today](/rakuten-electronics-cash-back-today/).
+
+For a new Rakuten member, the joining offer is separate from Apple's rate: when checked on December 1, 2026, Rakuten's referral offer was a $50 bonus after joining and spending $50 on qualifying purchases within 90 days, and Rakuten's terms give December 31, 2026 as the last day to join on this offer.
+
+## What Rakuten's Apple page shows today
+
+Read on December 2, 2026:
+
+| Point | Apple on December 2, 2026 |
+|---|---|
+| Page title | "Apple Coupons, Promo Codes & 2% Cash Back - December 2026" |
+| Headline rate | 2% |
+| Rakuten's "was" label | None shown |
+| Categories listed | 8, all at 2% |
+| Posting time | "Cash Back will be automatically added to your Rakuten account today." |
+| Who pays | "Rakuten provides all Cash Back." (the terms) |
+| Page last edited | November 18, 2026 |
+
+"Was" is Rakuten's own label for a store's usual rate. With no "was" label, 2% is shown as Apple's ordinary rate, not a raised one.
 
 ## What earns and what does not
 
-Rakuten's terms for Apple say: "Cash Back is only available on Accessories, Apple Refurbished products, AppleCare+ and Beats."
+Rakuten's terms for Apple say cash back "is only available on Accessories, Apple Refurbished products, AppleCare+ and Beats."
 
-| Earned 2% on November 28, 2026 | Earned nothing |
+| Earned 2% on December 2, 2026 | Earned nothing |
 |---|---|
 | Apple Certified Refurbished | iPhone |
 | AirTag | Mac and MacBooks |
@@ -16015,88 +16605,124 @@ Rakuten's terms for Apple say: "Cash Back is only available on Accessories, Appl
 | Apple Watch bands | Apple Watch |
 | Mice and keyboards | AirPods |
 | Other accessories | HomePod, HomePod mini and Apple TV |
-| Beats by Dre | Apple Vision Pro |
-| AppleCare+ | Gift cards and gift wrap |
+| Beats by Dre | Apple Vision Pro and its accessories |
+| AppleCare+ (paid up front) | Gift cards (buying or redeeming) and gift wrap |
 
-Also excluded: Apple displays (Pro Display XDR and Studio Display), Apple Vision Pro accessories, redeeming a gift card, Apple Developer Programs, AppleCare+ and AppleCare One paid as a monthly subscription, resale orders, and orders through Apple's employee purchase, government or veterans and military stores. The terms also say Rakuten provides all of the cash back.
+Also excluded: Apple displays (Pro Display XDR and Studio Display), Apple Developer Programs, AppleCare+ paid as a monthly subscription, AppleCare One subscriptions, resale orders, and orders through Apple's Employee Purchase Program or its Government or Veterans and Military stores. The terms and categories were the same as on November 28, 2026, when this page last read them in full.
 
-## The rate, by date
+## Every reading of Apple, next to other electronics stores
 
-| Date read | Rate shown on Rakuten's Apple page |
+This site reads Rakuten's store pages every morning and keeps each reading. No other page shows this record side by side. The columns after Apple are the electronics stores read on all nine days.
+
+| Date read | Apple | Best Buy | Samsung | Lenovo | Sonos | HP | Newegg | What changed |
+|---|---|---|---|---|---|---|---|---|
+| Nov 24 | 2% | Up to 8% | Up to 6% | 2% | 2% | Up to 3% | 1% | First reading |
+| Nov 25 | 2% | Up to 6% | Up to 6% | 2% | 2% | Up to 3% | 1% | Best Buy down |
+| Nov 26 | 2% | Up to 6% | Up to 6% | 12% | 12% | Up to 3% | 1% | Lenovo and Sonos up |
+| Nov 27 (Black Friday) | 2% | Up to 6% | Up to 6% | 12% | 12% | Up to 3% | 1% | No change |
+| Nov 28 | 2% | Up to 6% | Up to 6% | 10% | 12% | Up to 3% | 1% | Lenovo down |
+| Nov 29 | 2% | Up to 6% | Up to 6% | 10% | 12% | Up to 3% | 1% | No change |
+| Nov 30 (Cyber Monday) | 2% | Up to 6% | Up to 6% | 15% | 2% | Up to 3% | 1% | Lenovo up, Sonos down |
+| Dec 1 | 2% | Up to 6% | Up to 6% | 10% | 2% | Up to 3% | 1% | Lenovo down |
+| Dec 2 | 2% | Up to 6% | Up to 6% | 2% | 6% | Up to 3% | 1% | Lenovo down, Sonos up |
+
+Apple's 2% did not move on any day, including Black Friday and Cyber Monday. The stores that did move were laptop and speaker makers, and by December 2 Lenovo was back at the 2% it showed on November 24. Waiting for a sale day did not raise Apple's rate in this record.
+
+## Electronics stores today
+
+Today's readings, December 2, 2026, for electronics stores in this site's daily list:
+
+| Store | Rakuten rate, Dec 2 |
 |---|---|
-| November 24, 2026 | 2% |
-| November 25, 2026 | 2% |
-| November 26, 2026 | 2% |
-| November 27, 2026 (Black Friday) | 2% |
-| November 28, 2026 | 2% |
-| November 29, 2026 | 2% |
-| November 30, 2026 (Cyber Monday) | 2% |
+| LG | 10% |
+| Best Buy | Up to 6% (Apple products excluded) |
+| Samsung | Up to 6% |
+| Sonos | 6% |
+| OtterBox | 3% |
+| Acer | 3% |
+| HP | Up to 3% |
+| Canon | Up to 2.5% |
+| Apple | 2% |
+| Sony | 2% |
+| JBL | 2% |
+| Adorama | 2% |
+| Logitech | 2% |
+| Garmin | 2% |
+| Lenovo | 2% |
+| Newegg | 1% |
+| Target | 1% |
+| GameStop | None |
 
-All eight categories listed on the page showed the same 2% on November 28, and no "was" rate was shown, so 2% looked like the ordinary rate, not a raised one. It did not move on Black Friday, when many other stores on Rakuten showed raised rates. Rakuten's Black Friday and Cyber Monday pages both name Apple, and the exclusions above still apply. It did not move on Cyber Monday either: on November 30 the page still showed 2% with no "was" label, while Rakuten's Cyber Monday page showed 15% at 600+ stores. See [which rates went up on Cyber Monday](/rakuten-rates-that-rose-on-cyber-monday-2026/), [Rakuten on Black Friday](/rakuten-black-friday-cash-back-2026/) and [Rakuten on Cyber Monday](/rakuten-cyber-monday-cash-back-2026/).
+Rakuten's own Apple page also listed, under "Stores that might interest you" on December 2, Anker at 4%, Tech for Less at 3%, Speck and Case-Mate at 2.5%, and mac of all trades at 2%. Each store has its own terms; most were not read for this page.
 
-The one deal listed on the page that day was a link to Apple refurbished products with a one-year warranty, not a code. The page showed no in-store offer for Apple; how linked-card offers work elsewhere is in [in-store cash back](/rakuten-in-store-cash-back-how-it-works/).
+## Apple products at other stores
 
-## The sums
+A higher rate at another store helps only if that store pays on Apple products. On December 2, 2026, Rakuten's Best Buy page said cash back "is not available on the PS5 Pro, Apple Products", naming iPhones, Apple Watch, MacBooks and AirPods, and listed Apple among excluded third-party sellers. Beats by Dr. Dre headphones are also excluded at Best Buy, while Apple's own page pays 2% on Beats.
 
-| Purchase | At 2% |
-|---|---|
-| $50 case | $1.00 |
-| $100 of accessories | $2.00 |
-| $200 Beats headphones | $4.00 |
-| $1,000 new Mac | $0 |
+One disagreement on the Best Buy page: its category list showed "All Other Laptops (including MacBooks)" at 4%, while its terms exclude Apple products, MacBooks included. The terms are the narrower reading, so a MacBook at Best Buy should be counted at $0 until the order shows otherwise. More in [Rakuten at Best Buy](/rakuten-best-buy-cash-back-how-it-works/).
 
-A mixed cart is where it gets less obvious. Buy a new Mac with a $100 keyboard and only the keyboard counts, so the order earns about $2.
+On November 28, 2026, the Rakuten listings for [Target](/rakuten-target-cash-back-how-it-works/) and [Kohl's](/rakuten-kohls-cash-back-how-it-works/) also excluded Apple products; they were not re-read for this page. Other phone and laptop makers set their own rules; see [Rakuten at Samsung](/rakuten-samsung-cash-back-how-it-works/) and [Rakuten at Sonos](/rakuten-sonos-cash-back-how-it-works/).
+
+## BeFrugal's reading for Apple
+
+BeFrugal, another cash back site, showed no cash back for Apple on December 1 and December 2, 2026, the two days this site read it. On Apple's own store, Rakuten's 2% was the only rate of the two.
+
+## Worked examples at today's 2%
+
+| Purchase at Apple | Eligible? | Cash back at 2% |
+|---|---|---|
+| $29 AirTag | Yes | $0.58 |
+| $50 case | Yes | $1.00 |
+| $99 Magic Keyboard | Yes (mice and keyboards) | $1.98 |
+| $199 AppleCare+ paid up front | Yes | $3.98 |
+| $250 Beats headphones | Yes | $5.00 |
+| $900 Apple Certified Refurbished item | Yes, per the terms | $18.00 |
+| $1,000 new Mac | No | $0 |
+| $249 AirPods | No | $0 |
+
+Prices here are round figures for the sums, not Apple's prices. A mixed cart is where it gets less obvious: a new $1,000 Mac with a $99 keyboard earns about $1.98, because only the keyboard counts. The same $99 keyboard with a $50 case earns $2.98. Taxes and shipping do not earn cash back.
 
 ## Refurbished products
 
-Refurbished is the one route to cash back on a larger Apple purchase. The terms include Apple Refurbished products and show Apple Certified Refurbished at 2%. On a $900 refurbished item that is $18.
-
-One caution. New Macs, iPads and iPhones are on the excluded list, and the terms as read do not spell out how the two rules meet for a refurbished Mac or iPad. The plain reading is that refurbished products qualify. It is not confirmed beyond that wording, so check the pending amount after the order.
+Refurbished is the one route to cash back on a larger Apple purchase. The terms include Apple Refurbished products, and the page lists Apple Certified Refurbished at 2%. Rakuten's page describes them as backed by a one-year warranty. The terms do not spell out how the refurbished rule meets the excluded list for a refurbished Mac or iPad; the plain reading is that refurbished products qualify, but it is not confirmed beyond that wording, so check the pending amount after the order.
 
 ## Limits and timing
 
-- **Unit limits.** The terms set lifetime limits: 6 units per model for iPhone, Mac, iPad, Watch, Vision, Apple TV and HomePod; 32 each of the AirTag 1-pack and AirTag accessories; 8 AirTag 4-packs; and 10 each of AirPods and other eligible accessories. The limits count purchases on Apple's website and in its app, and no reward is paid past the limit for a product.
-- **Posting.** Apple's listing says cash back is added to the Rakuten account the same day. It still has to move from pending to confirmed before it is paid; see [when Rakuten pays](/rakuten-when-do-you-get-paid/).
-- **Gift cards.** Buying an Apple gift card earns nothing. More on that in [gift cards and Rakuten](/rakuten-gift-cards-cash-back/).
-- **Other stores.** Apple products sold elsewhere follow that store's terms. On November 28, 2026, the Rakuten listings for [Best Buy](/rakuten-best-buy-cash-back-how-it-works/) (up to 6% that day), [Target](/rakuten-target-cash-back-how-it-works/) and [Kohl's](/rakuten-kohls-cash-back-how-it-works/) each excluded Apple products.
-- **Other phone and laptop makers.** Their own stores have different rules; see [Rakuten at Samsung](/rakuten-samsung-cash-back-how-it-works/).
+- **Lifetime unit limits.** Six units per model for iPhone, Mac, iPad, Watch, Vision, Apple TV and HomePod; 32 each of the AirTag 1-pack and AirTag accessories; 8 AirTag 4-packs; and 10 each of AirPods and other eligible accessories. They count purchases on Apple's website and app, and no reward is paid past the limit.
+- **Posting.** The page says cash back is added the same day. It still has to move from pending to confirmed; the page says a first payment can come "as soon as 15 days" after a first purchase, then quarterly. See [when Rakuten pays](/rakuten-when-do-you-get-paid/).
+- **Gift cards.** Buying or redeeming an Apple gift card earns nothing; see [gift cards and Rakuten](/rakuten-gift-cards-cash-back/).
+- **Trade-in and education pricing.** Rakuten's page mentions Apple's trade-in for iPhones, iPads, Apple Watches and Macs, and education pricing for college students. Whether either changes eligibility is not stated in the terms, so it is not confirmed.
 
-## How this fits with other savings
-
-Rakuten cash back comes on top of whatever the credit card earns on the purchase; see [stacking with card rewards](/rakuten-stack-with-credit-card-rewards/). Rakuten's page mentions Apple's trade-in credit and its education, military and government pricing. Government and veterans and military store orders are on the excluded list. Whether education pricing or a trade-in changes eligibility is not stated in the terms read, so it is not confirmed.
-
-If an eligible order shows nothing after two days, see [what to do about missing cash back](/rakuten-missing-cash-back-what-to-do/).
+Rakuten cash back comes on top of whatever the card earns; see [stacking with card rewards](/rakuten-stack-with-credit-card-rewards/). If an eligible order shows nothing after two days, see [missing cash back](/rakuten-missing-cash-back-what-to-do/). To see whether Apple's rate moved on a given morning, see [Rakuten rate changes today](/rakuten-cash-back-rate-changes-today/).
 
 ## Who should skip it
 
 - You are buying a new iPhone, Mac, iPad, Apple Watch or AirPods and nothing else. The order earns nothing.
 - You pay for AppleCare+ monthly. The subscription form is excluded.
 - You buy through an employee, government or veterans store. Those orders are excluded.
-- You are buying a gift card.
+- You expect a higher rate at Best Buy on Apple products. Its terms exclude them.
 
 ## Quick answers
 
 **Is Apple on Rakuten?**
-Yes. Apple was listed at 2% on November 28, 2026, for accessories, Apple Refurbished products, AppleCare+ and Beats only.
+Yes. Apple was listed at 2% on December 2, 2026, for accessories, Apple Refurbished products, AppleCare+ and Beats only.
 
 **Does a new iPhone earn Rakuten cash back at Apple?**
-No. iPhone was on the excluded list on November 28, 2026.
+No. iPhone was on the excluded list on December 2, 2026, and Best Buy's terms excluded iPhones too.
 
-**When is Apple cash back added?**
-The listing says the same day. It is paid on Rakuten's next quarterly date after it is confirmed.
+**Did Apple's Rakuten rate go up on Black Friday or Cyber Monday?**
+No. It showed 2% on all 9 days read from November 24 to December 2, 2026.
 
 ## Not a Rakuten member yet
 
-Joining costs nothing; the one fee in the terms is covered in [is Rakuten free](/is-rakuten-free/). A new member gets one joining bonus, not two. [Welcome bonus or a friend's referral bonus](/rakuten-welcome-bonus-vs-referral-bonus/) compares the two offers.
+Joining costs nothing; the one fee in the terms is covered in [is Rakuten free](/is-rakuten-free/). The steps from joining to being paid are in [how Rakuten works, step by step](/how-does-rakuten-work-step-by-step/), and what counts toward the bonus is in [the $50 bonus](/rakuten-50-bonus-how-it-works/) and [what counts as a qualifying purchase](/rakuten-bonus-qualifying-purchase-what-counts/). A new member gets one joining bonus, not two; [welcome bonus or a friend's referral bonus](/rakuten-welcome-bonus-vs-referral-bonus/) compares them.
 
 ## Sources
 
 - [Rakuten: Apple store page](https://www.rakuten.com/apple.com)
-- [Rakuten: Black Friday](https://www.rakuten.com/black-friday)
-- [Rakuten: Cyber Monday](https://www.rakuten.com/cyber-monday)
-- [Rakuten: Kohl's store page](https://www.rakuten.com/kohls.com)
 - [Rakuten: Best Buy store page](https://www.rakuten.com/bestbuy.com)
 - [Rakuten: Target store page](https://www.rakuten.com/target.com)
+- [Rakuten: Kohl's store page](https://www.rakuten.com/kohls.com)
 - [Rakuten: Checking the status of your cash back](https://www.rakuten.com/help/article/tracking-your-cash-back-360002117107)
 
 Stores at their highest rate today: https://itsworththefee.com/rakuten-stores-at-highest-rate-today/
@@ -17400,6 +18026,143 @@ Joining costs nothing; the one fee in the terms is covered in [is Rakuten free](
 - [Rakuten: In-store offers](https://www.rakuten.com/in-store)
 
 Stores at their highest rate today: https://itsworththefee.com/rakuten-stores-at-highest-rate-today/
+
+---
+
+# What happens to Rakuten cash back if you return or exchange a gift?
+
+Source: https://itsworththefee.com/rakuten-cash-back-if-you-return-a-gift/
+Facts checked: 2026-12-02
+Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
+
+As Rakuten's help pages read on December 2, 2026, a returned or canceled order earns no cash back and a partial return reduces it, so a $200 Kate Spade gift at today's 10% loses its $20.00 if it goes back. The cash back is usually removed while it is still pending, which Rakuten says typically lasts 3 to 14 weeks, and a new member who returns or exchanges the purchase that met the $50 bonus requirement does not qualify for the referral bonus.
+
+This page is information, not financial advice. As checked on December 1, 2026, Rakuten's referral offer was a $50 bonus after a new member joins and spends $50 on qualifying purchases within 90 days, and Rakuten's terms give December 31, 2026 as the last day to join on that offer.
+
+## The rules in one table
+
+| Situation | What Rakuten's pages say |
+|---|---|
+| Full return | Returned or canceled orders earn no cash back (help page on missing cash back) |
+| Partial return | If all or part of an order is returned, the cash back is adjusted |
+| Canceled order | Not eligible, because the purchase was never completed |
+| Exchange | May be treated as a canceled order if the store handles it as a cancellation and a new transaction |
+| Keeping cash back on a swap | Return the item and place an entirely new order, starting at Rakuten |
+| Whose policy decides | Each store's own return and cancellation policy |
+| What the cash back is paid on | Net purchases: taxes, fees, shipping, gift-wrapping, discounts, credits, returns and cancellations are left out (terms, section 7.1) |
+| Taking it back | The terms let Rakuten deduct rewards from the account to adjust for returns and cancellations (section 10.4) |
+| Status after a return | The tracking page lists it as "Ineligible" |
+
+Rakuten's pages do not mention gift receipts. The cash back belongs to the member who placed the order, so a return matters when the store reports it against that order. Whether a store links a gift-receipt return to the original order is up to the store and is not confirmed for any store named here.
+
+## Worked examples at today's rates
+
+Rates are the ones Rakuten showed on December 2, 2026, read by this site's daily tracker. Each assumes the whole order earns the listed rate and a partial return is adjusted in proportion to the item's price. Rakuten says the cash back is adjusted but does not publish the method, so the partial figures are a worked estimate, not a promise. Taxes and shipping earn nothing either way.
+
+| Store | Gift order (before tax) | Rate on Dec 2, 2026 | Cash back | Item returned | Removed after the partial return | Kept | Removed after a full return |
+|---|---|---|---|---|---|---|---|
+| Under Armour | $100 | 15% | $15.00 | $35 | $5.25 | $9.75 | $15.00 |
+| Kate Spade | $200 | 10% | $20.00 | $80 | $8.00 | $12.00 | $20.00 |
+| Michael Kors | $180 | 10% | $18.00 | $50 | $5.00 | $13.00 | $18.00 |
+| Macy's | $120 | 6% | $7.20 | $40 | $2.40 | $4.80 | $7.20 |
+| Nike | $150 | 6% | $9.00 | $60 | $3.60 | $5.40 | $9.00 |
+| Sonos | $450 | 6% | $27.00 | $200 | $12.00 | $15.00 | $27.00 |
+| Carter's | $75 | 6% | $4.50 | $25 | $1.50 | $3.00 | $4.50 |
+| Apple | $1,000 | 2% | $20.00 | $200 | $4.00 | $16.00 | $20.00 |
+| Sephora | $90 | 2% | $1.80 | $30 | $0.60 | $1.20 | $1.80 |
+| Target | $60 | 1% | $0.60 | $20 | $0.20 | $0.40 | $0.60 |
+
+Two things change these sums. Macy's page that day showed 1.5% on mattresses, furniture, electronics and marketplace items, and most stores list some categories lower. And a store's own coupon from outside Rakuten can stop tracking altogether; Rakuten's help page says codes not listed on Rakuten may void the cash back. Today's rate for every tracked store is on [Rakuten cash back rates today by store](/rakuten-cash-back-rates-today-by-store/), and stores at their highest rate are on [stores at their highest rate today](/rakuten-stores-at-highest-rate-today/).
+
+## Exchanging a gift for another size or color
+
+An exchange is where cash back is most easily lost without anyone noticing. Rakuten's returns article says that if a store processes an exchange as a cancellation and then a new transaction, the exchange may be treated as a canceled order. The new transaction was not started at Rakuten, so it has no shopping trip to attach cash back to.
+
+Rakuten's own suggestion is to return the item and place an entirely new order at that store, starting at Rakuten. At today's rates, a $150 Nike gift exchanged through Nike's own process could lose $9.00; returned and reordered through Rakuten at 6%, a $150 replacement would earn $9.00 again, if the rate is still 6% that day. Rates move often; see [today's rate changes](/rakuten-cash-back-rate-changes-today/).
+
+## When the cash back is taken back
+
+Cash back passes through three stages. It is "processing" for 24 to 48 hours until the store reports the order (see [how long a purchase takes to show up](/rakuten-how-long-until-purchase-shows-up/)), then "pending," then "confirmed." Rakuten says the pending wait exists to cover returns, exchanges, exclusions and other changes to an order.
+
+| Kind of purchase | Pending to confirmed, per Rakuten |
+|---|---|
+| Online and in-store shopping | Typically 3 to 14 weeks |
+| Dining | 3 to 5 days after you dine |
+| Travel | 6 to 17 weeks after the trip ends |
+| Expedia travel | Within one week after the trip ends |
+
+Rakuten's own pages do not agree on the shopping range. The confirmation article and the payment page say 3 to 14 weeks; the tracking page says typically 3 to 17 weeks. Most returns are therefore handled while the cash back is still pending, so it never becomes confirmed.
+
+A return reported after the cash back is confirmed is less clear. The terms allow Rakuten to deduct rewards from the account to adjust for returns and cancellations, and say its adjustments are final. They do not say how a return is handled after a payment has gone out, so whether it comes out of a later balance is not confirmed. A gift card redeemed from the balance is final and cannot be returned, per the terms.
+
+For a gift bought on December 2, 2026, the typical range puts confirmation between about December 23, 2026 (3 weeks) and March 10, 2027 (14 weeks), or March 31, 2027 on the tracking page's 17 weeks. A store with a long holiday return window may keep the cash back pending until that window closes; each store's window was not read for this page.
+
+## Rakuten's 2027 payment dates
+
+Rakuten's help page lists four dates each year without naming a year. Rakuten's blog ties each date to a calendar quarter. Applied to 2027:
+
+| Payment date | Cash back earned and confirmed in |
+|---|---|
+| February 15, 2027 | October 1 to December 31, 2026 |
+| May 15, 2027 | January 1 to March 31, 2027 |
+| August 15, 2027 | April 1 to June 30, 2027 |
+| November 15, 2027 | July 1 to September 30, 2027 |
+
+The sources differ on the cutoff. The blog says the cash back must be confirmed by the end of the quarter; the help page says it must be confirmed before the payment date. The minimum is $5 on the help page and $5.01 in the terms, and a smaller balance carries over. Rakuten's terms say it may change the schedule. A December gift confirmed in 3 weeks would most likely be paid February 15, 2027; one confirmed in 14 weeks, May 15, 2027. More on [when Rakuten pays](/rakuten-when-do-you-get-paid/).
+
+## Returns and the $50 new-member bonus
+
+The referral offer terms read on December 2, 2026 are direct: a new member "will not be a Qualified Referral if they cancel, return, or exchange" the qualifying purchase. A qualifying purchase must also earn cash back, so an order at a store showing no cash back that day (Home Depot, Walmart and Wayfair all showed none on December 2) does not count toward the $50.
+
+| New member's orders in the first 90 days | Result under the terms read today |
+|---|---|
+| $60 at Macy's at 6%, kept | $3.60 cash back; $60 meets the $50 requirement |
+| $60 at Macy's, fully returned | No cash back; the return disqualifies the referral |
+| $60 at Macy's, exchanged through the store | Disqualified under the terms' "exchange" wording |
+| $60 at Macy's, $20 item returned | $2.40 cash back left if adjusted in proportion; whether $40 kept still qualifies: not confirmed, and it is under $50 either way |
+| $100 at Nike at 6%, $30 item returned | $4.20 cash back left if adjusted in proportion; whether $70 kept still qualifies: not confirmed |
+| $60 at Walmart | No cash back that day, so it does not count |
+
+A member who joins on December 2, 2026 has 90 days, to March 2, 2027. One who joins on December 31, 2026, the last day of the current offer, has to March 31, 2027. A second purchase that is kept can still bring the total to $50 inside the 90 days. Rakuten says bonuses are confirmed alongside the related cash back, and the refer-a-friend FAQ says they are confirmed once the friend's cash back is confirmed, so a return during the pending wait is seen before the bonus is paid.
+
+The separate welcome bonus asks for $25 of qualifying purchases within 90 days; its terms and FAQ do not address returns. What counts toward either total is set out on [what counts as a qualifying purchase](/rakuten-bonus-qualifying-purchase-what-counts/), and how the two bonuses differ is on [how the $50 bonus works](/rakuten-50-bonus-how-it-works/).
+
+## If cash back disappears when nothing was returned
+
+A status of "Ineligible" on a kept gift can mean an excluded item or an outside coupon code. Rakuten's terms give 90 days from the purchase to report it; see [missing cash back: what to do](/rakuten-missing-cash-back-what-to-do/).
+
+## Who should skip cash back on gifts
+
+- Anyone buying gifts that are likely to be swapped. The exchange can cancel the cash back, and for a new member the bonus.
+- A new member whose only planned purchase is a gift that may come back. A kept order is the safer way to meet the $50.
+- Shoppers who want a store coupon from elsewhere. It may void the cash back regardless of returns.
+
+## Quick answers
+
+**Do you lose Rakuten cash back if you return an item?**
+Yes. A full return removes it, and a partial return reduces it, per Rakuten's help page.
+
+**When does Rakuten take cash back away after a return?**
+Usually while it is pending, which Rakuten says typically takes 3 to 14 weeks for shopping.
+
+**Does a return affect the Rakuten $50 referral bonus?**
+Yes. The terms say a new member who cancels, returns or exchanges the qualifying purchase does not qualify.
+
+## Sources
+
+- [Rakuten: Why didn't I earn cash back?](https://www.rakuten.com/help/article/why-didnt-i-earn-cash-back-360036367393)
+- [Rakuten: Returns, cancellations and exchanges](https://www.rakuten.com/help/article/returns-cancellations-exchanges-360002100688)
+- [Rakuten: How long pending cash back takes to be confirmed](https://rakuten.com/help/article/how-long-does-it-take-for-pending-cash-back-to-be-confirmed-34494180297875)
+- [Rakuten: Tracking your cash back](https://www.rakuten.com/help/article/tracking-your-cash-back-360002117107)
+- [Rakuten: When will I get paid?](https://www.rakuten.com/help/article/when-will-i-get-paid-360002117667)
+- [Rakuten blog: Big Fat Check schedule](https://www.rakuten.com/blog/rakuten-big-fat-check-schedule-faqs/)
+- [Rakuten: Terms and conditions](https://www.rakuten.com/help/article/terms-conditions)
+- [Rakuten: Refer-a-friend page and offer terms](https://www.rakuten.com/referral)
+- [Rakuten: Referral program terms](https://www.rakuten.com/help/article/referral-program-terms-360002101348)
+- [Rakuten: Refer-a-friend FAQ](https://www.rakuten.com/help/article/referafriend-program-faq-360002117087)
+- [Rakuten: Welcome bonus terms](https://www.rakuten.com/help/article/welcome-bonus-terms)
+- [Rakuten: Welcome bonus and new member FAQs](https://www.rakuten.com/help/article/welcome-bonus-new-member-faqs)
+- [Rakuten: Macy's store page](https://www.rakuten.com/macys.com)
 
 ---
 
@@ -20957,89 +21720,140 @@ Stores at their highest rate today: https://itsworththefee.com/rakuten-stores-at
 
 ---
 
-# Can you use Rakuten in store? Yes, with a linked card
+# Can you use Rakuten in store? Yes: 27 offers seen December 2, 2026
 
 Source: https://itsworththefee.com/rakuten-in-store-cash-back-how-it-works/
-Facts checked: 2026-11-29
+Facts checked: 2026-12-02
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-Yes, you can use Rakuten in store; it is not only for online shopping. You link a credit card or debit card to your Rakuten account, add a store's in-store offer before you shop, and pay at the register with that card. Rakuten says you can link most Visa and Mastercard credit and debit cards and most American Express cards.
+Yes, you can use Rakuten in store: on December 2, 2026, Rakuten's in-store page showed 27 store offers in the part of the list that loaded, from 2% to 6% back plus $10 back at Macy's on a purchase of $100 or more. You link a Visa, Mastercard or American Express card to your Rakuten account, add the store's in-store offer before you shop, and pay at the register with that card.
 
-This page is information, not financial advice. Rates change daily, so check the offer in the Rakuten app on the day you shop. New to Rakuten? [How Rakuten works, step by step](/how-does-rakuten-work-step-by-step/) covers the online side.
+| Question | Answer, as read December 2, 2026 |
+|---|---|
+| Can you earn Rakuten cash back in a physical store? | Yes, at stores with an in-store offer |
+| What you need | A linked eligible card and the store's offer added before you pay |
+| Cards that can be linked | Most Visa and Mastercard credit and debit cards, and American Express cards |
+| Receipt upload needed? | No. Keep the receipt in case cash back does not post |
+| In-store offers seen | 27, from 2% to 6%, plus $10 on $100 or more at Macy's |
+| Highest percentage seen | 6% at ASICS and Carhartt (each "was 3%") |
+| How long an added offer lasts | Most expire 75 days after you add them, or once used |
+| When it shows | Pending within a few days; confirmed typically 3 to 14 weeks after the purchase |
+
+This page is information, not financial advice. When checked on December 1, 2026, Rakuten's referral offer was a $50 bonus after you join and spend $50 on qualifying purchases within 90 days; Rakuten's terms give December 31, 2026 as the last day to join on this offer.
+
+In-store offers change often; trust the figure in the Rakuten app on the day you shop. Online rates are read every morning on [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/), with the day's moves on [Rakuten rate changes today](/rakuten-cash-back-rate-changes-today/) and the top online figures on [stores at their highest rate today](/rakuten-stores-at-highest-rate-today/). New to Rakuten? [How Rakuten works, step by step](/how-does-rakuten-work-step-by-step/) covers the online side.
+
+## In-store offers read December 2, 2026
+
+Rakuten's public in-store page showed these at about 9 AM Pacific on December 2, read signed out. More offers sit behind a "See More" button, so a store missing here may still have one. "Was" is Rakuten's own label for the usual rate. The online rate is Rakuten's headline figure for the same store from this site's daily reading at 5:20 AM Pacific that morning; a dash means the store is not in that daily reading.
+
+| Store | In-store offer | Online rate, December 2 reading |
+|---|---|---|
+| ASICS | 6% (was 3%) | 3% |
+| Carhartt | 6% (was 3%) | 2% |
+| Macy's | $10 on $100 or more | 6% |
+| Bond No. 9 | 4.5% | - |
+| Roller Rabbit | 4% | - |
+| Fleur du Mal | 4% | - |
+| Uncharted | 4% | - |
+| Robert Graham | 3% | - |
+| Everything But Water | 3% | - |
+| Baked by Melissa | 3% | - |
+| Auto Glass Now | 3% | - |
+| CVS | 2% | 3% |
+| Sephora | 2% | 2% |
+| Cole Haan | 2% | 2% |
+| UGG | 2% | 2% |
+| maurices | 2% | 2% |
+| Famous Footwear | 2% | 2% |
+| Torrid | 2% | 2% |
+| Sally Beauty | 2% | 2% |
+| ALICE + OLIVIA | 2% | - |
+| Theory | 2% | - |
+| 7 For All Mankind | 2% | - |
+| ECCO | 2% | - |
+| DXL Big + Tall | 2% | - |
+| Marathon Sports | 2% | - |
+| rag & bone | 2% | - |
+| Sportsman's Warehouse | 2% | - |
+
+Of the 27, 16 showed 2%, eight showed 3% to 4.5%, two showed 6%, and Macy's showed a fixed $10. Only ASICS and Carhartt showed a raised rate. At ASICS and Carhartt the in-store figure was above the online one that morning; at CVS the online figure (3%) was above the in-store one (2%); at the other seven tracked stores the two were the same, and Macy's in-store offer is a fixed amount rather than a rate.
+
+Rakuten listed Macy's, Sally Beauty, Torrid, Auto Glass Now, rag & bone, Sportsman's Warehouse and Uncharted as new to in-store cash back. The Macy's offer terms on Rakuten's Macy's page give $10 back on a minimum spend of $100, valid through December 13, 2026. That is separate from the 6% Macy's showed online the same day; more on [Rakuten at Macy's](/rakuten-macys-cash-back-how-it-works/).
+
+## What the December 2 offers pay on a purchase
+
+Each line uses the figure read December 2, 2026.
+
+| Purchase in store | Offer | Cash back |
+|---|---|---|
+| $100 at ASICS | 6% | $6.00 |
+| $100 at Carhartt | 6% | $6.00 |
+| $100 at Macy's | $10 on $100 or more | $10.00 |
+| $250 at Macy's | $10 on $100 or more | $10.00 |
+| $50 at CVS | 2% | $1.00 |
+| $60 at Sephora | 2% | $1.20 |
+
+Online at that morning's 3%, the same $100 at ASICS would be $3.00. At Macy's, $10 is 10% of $100 but 4% of $250, where the online 6% would give $15.00.
+
+Rakuten's FAQ says its own American Express card earns an extra 4% on in-store purchases; how that shows on a given offer is not confirmed.
+
+On November 29 the same page showed ASICS and Carhartt at 12% and Sephora at 1%. Bluemercury, Pandora Jewelry and Johnson Fitness & Wellness, at 12% that day, did not load on December 2; whether those offers ended is not confirmed.
 
 ## The steps
 
-1. In your Rakuten account, link an eligible card.
+1. In your Rakuten account, link an eligible card. The screens are on [how to link a card for in-store cash back](/rakuten-link-card-for-in-store-cash-back/).
 2. On the Rakuten site or in the app, open the In-Store tab and add the offer for the store you plan to visit.
-3. Pay in the physical store with the linked card.
+3. Pay in the physical store with the linked card, at the register.
 4. Keep the receipt until the cash back is confirmed.
 
-Rakuten's FAQ says the purchase is tracked automatically: "you don't need to upload receipts." There is nothing to show or scan at the register. A newly linked card can take about 24 hours to start reporting, according to the program terms.
+No receipt upload is needed, and nothing is scanned at the register. The terms say a newly linked card can take about 24 hours to start reporting.
 
-## Which credit card you can link for in-store Rakuten
+## Which cards can be linked
 
 | Card | Can it be linked? |
 |---|---|
 | Most Visa credit and debit cards | Yes |
 | Most Mastercard credit and debit cards | Yes |
-| Most American Express cards | Yes |
+| American Express cards | Yes |
 | Discover, Diners Club, Wells Fargo Mastercards | No |
 | American Express debit cards, Macy's American Express | No |
 | Apple Card and other virtual cards with a new number each time | No |
-| Corporate, purchasing, HSA, FSA, Visa Buxx and prepaid government or insurance cards | No |
+| Corporate, purchasing, HSA, FSA, Visa Buxx, EBT and other government or insurance prepaid cards | No |
 
-The linking steps, screen by screen, are on [how to link a card for in-store cash back](/rakuten-link-card-for-in-store-cash-back/).
+You can link more than one card.
 
-You can link more than one card. Rakuten's in-store page mentions credit cards only, while its help FAQ adds Visa and Mastercard debit cards. The FAQ also says Rakuten's own American Express card earns an extra 4% on in-store purchases.
+**Debit cards.** Run the card as credit and sign if asked. Rakuten's FAQ says debit purchases made with a PIN may not qualify, and the terms list PIN purchases as not eligible.
 
-**Debit cards.** Run the card as credit and sign if asked. Rakuten says debit purchases made with a PIN may not qualify.
-
-**Phone wallets.** Rakuten's pages do not agree. The FAQ recommends the physical card and says Apple Pay, Google Wallet and Samsung Pay may not always track. The program terms say Apple Pay and Samsung Wallet are eligible. Which one holds at a given store is not confirmed; the physical card avoids the question.
+**Phone wallets.** Rakuten's pages do not say the same thing. The FAQ recommends the physical card and says Apple Pay, Google Wallet and Samsung Pay may not always track. The card-linked terms name Apple Pay and Samsung Wallet as the wallets that can qualify, and say other wallets and payment apps may not. Which holds at a given store is not confirmed; the physical card avoids the question.
 
 ## Rules for offers
 
 | Rule | Detail |
 |---|---|
 | When to add the offer | Before you pay. An offer added after the purchase does not count. |
-| How long it lasts | Most expire 75 days after you add them, or once used. Check the offer details when adding. |
-| Using it again | Add the offer again after each purchase |
-| Where it works | Physical stores only, at a store register. Online and phone orders do not qualify. |
-| Exclusions | Some stores do not pay on gift cards or on departments such as pharmacy or automotive |
+| How long it lasts | Most expire 75 days after you add them, or once used |
+| Using it again | Add the offer again after each purchase or once it expires |
+| Where it works | Physical stores only, at a store register. Online orders and orders through a store's online ordering system do not qualify. |
+| Exclusions | Some stores do not pay on gift cards or on departments such as pharmacy or automotive; Rakuten may deduct cash back for purchases that do not qualify |
 
-## Rates seen on November 29, 2026
-
-"Was" is Rakuten's own label for the usual rate. These were on Rakuten's in-store page, read while signed out on the day before Cyber Monday.
-
-| Store | In-store rate seen November 29 | Seen November 26 |
-|---|---|---|
-| 49ers Team Store | 20% (was 10%) | Not read |
-| Carhartt | 12% (was 3%) | 12% |
-| ASICS | 12% (was 3%) | 12% |
-| Johnson Fitness & Wellness | 12% (was 2.5%) | Not read |
-| Pandora Jewelry | 12% (was 2%) | 12% |
-| Bluemercury | 12% (was 2%) | 12% |
-| Macy's | $10 on $100 or more | $10 on $100 or more |
-| Sally Beauty | 2% | 12% (was 2%) |
-| Famous Footwear | 2% | 2% |
-| Sephora | 1% | Not read |
-
-Six stores showed a raised in-store rate on November 29, down from thirteen on November 26. Sally Beauty was back at 2%. Stores that showed raised rates on November 26, among them kate spade new york, Total Wireless, The Paper Store and Tommy Hilfiger, were not in the part of the list that loaded; whether their offers ended is not confirmed.
-
-Macy's was still listed as new to in-store cash back: its offer terms give $10 on a minimum spend of $100, through December 13, 2026, and are separate from the 12% [Macy's](/rakuten-macys-cash-back-how-it-works/) showed online. Ordinary in-store rates in the part of the list that loaded ran from 1% to 4.5%, and most were 2%. [Best Buy](/rakuten-best-buy-cash-back-how-it-works/), [Kohl's](/rakuten-kohls-cash-back-how-it-works/), [Ulta](/rakuten-ulta-cash-back-how-it-works/), CVS and Mattress Firm were not seen in it; whether they have in-store offers is not confirmed. For online rates this morning, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
-
-Restaurants are a separate linked-card program. Rakuten's home page says 5% at more than 22,000 participating restaurants, once a card is linked.
+Restaurants are a separate linked-card program, Rakuten Dining; the in-store page did not show a dining rate on December 2.
 
 ## When the cash back shows up
 
-Rakuten's FAQ says pending cash back appears within a few days and is typically confirmed 3 to 14 weeks after the purchase. See [when Rakuten pays](/rakuten-when-do-you-get-paid/).
+Rakuten's FAQ says pending cash back appears within a few days and is typically confirmed 3 to 14 weeks after the purchase. Confirmed cash back is paid on the next of Rakuten's four payment dates (February 15, May 15, August 15 and November 15) once at least $5 is confirmed. See [when Rakuten pays](/rakuten-when-do-you-get-paid/).
 
-If nothing shows, the FAQ gives three usual causes: the offer was not added before the purchase, the card was not linked, or a debit card was not run as credit. See [what to do when cash back did not track](/rakuten-missing-cash-back-what-to-do/).
+If nothing shows, the FAQ names three usual causes: the offer was not added before the purchase, the card was not linked, or a debit card was not run as credit. Rakuten has a Missing Cash Back form for the rest; see [what to do when cash back did not track](/rakuten-missing-cash-back-what-to-do/).
 
-The card's own rewards are separate; see [stacking with card rewards](/rakuten-stack-with-credit-card-rewards/).
+The card's own rewards are separate and still earned; see [stacking with card rewards](/rakuten-stack-with-credit-card-rewards/).
+
+## Fetch is a separate program
+
+Fetch is a free phone app that gives points for photos of receipts. It is not part of Rakuten and does not use a linked card or an added offer: its points come from the receipt you scan after the purchase. More on its referral code is on [how a Fetch referral code works](/fetch-referral-code-how-it-works/), and whether one in-store purchase can count in both is on [can you use Fetch and Rakuten on the same purchase](/can-you-use-fetch-and-rakuten-on-the-same-purchase/).
 
 ## What you agree to when you link a card
 
-The program terms say that by enrolling a card, you agree the card network or processor may monitor transactions on that card at participating stores. Merchant name, location, date and amount are shared so the purchase can be matched and so offers can be targeted. You can remove a card at any time in account settings. Rakuten keeps the past transaction data.
+By enrolling a card, the terms say, you agree the card network may share that card's transactions at participating stores with Rakuten: merchant name, location, date and amount. You can remove a card at any time; Rakuten keeps the past data.
 
 ## Who should skip it
 
@@ -21047,30 +21861,32 @@ The program terms say that by enrolling a card, you agree the card network or pr
 - Your main card is on the "No" list: Discover, Apple Card, a Wells Fargo Mastercard, or a store card with no Visa, Mastercard or Amex logo.
 - You pay by phone tap or debit PIN and do not want to change.
 - You will not add the offer before each visit. Without that step nothing is earned.
+- The stores you visit are not on the list; on December 2 it was mostly clothing, shoes and beauty, plus CVS and Macy's.
+
+## Not a Rakuten member yet
+
+Joining costs nothing; the one fee in the terms is covered in [is Rakuten free](/is-rakuten-free/), and the steps are in [how to sign up for Rakuten](/how-to-sign-up-for-rakuten/). A new member gets one joining bonus, not two: [how the $50 bonus works](/rakuten-50-bonus-how-it-works/) sets out the offers, and [what counts as a qualifying purchase](/rakuten-bonus-qualifying-purchase-what-counts/) covers what counts toward it.
 
 ## Quick answers
 
 **Can you use Rakuten in store?**
-Yes. Link an eligible card, add the store's in-store offer, then pay in the physical store with that card.
+Yes. Link an eligible card, add the store's in-store offer, then pay in the physical store with that card. On December 2, 2026, 27 offers showed, from 2% to 6% plus $10 at Macy's.
 
 **Which credit card can you link for in-store Rakuten?**
-Most Visa, Mastercard and American Express cards. Discover, Apple Card and Wells Fargo Mastercards cannot be linked.
+Most Visa and Mastercard cards and American Express cards. Discover, Apple Card and Wells Fargo Mastercards cannot be linked.
 
 **Do you need to scan a receipt?**
 No. Tracking is automatic. Keep the receipt in case of a problem.
 
-## Not a Rakuten member yet
-
-Joining costs nothing; the one fee in the terms is covered in [is Rakuten free](/is-rakuten-free/), and the steps are in [how to sign up for Rakuten](/how-to-sign-up-for-rakuten/). A new member gets one joining bonus, not two. [How the sign-up and referral bonuses work](/rakuten-50-bonus-how-it-works/) sets out both offers.
-
 ## Sources
 
+- [Rakuten: In-store offers](https://www.rakuten.com/in-store)
 - [Rakuten: In-store cash back FAQ](https://www.rakuten.com/help/article/in-store-cash-back-faq-15935028227987)
 - [Rakuten: Card linked offers terms](https://www.rakuten.com/help/article/in-store-cash-back-terms-conditions-115013738007)
-- [Rakuten: In-store offers](https://www.rakuten.com/in-store)
-- [Rakuten: Macy's (in-store terms)](https://www.rakuten.com/macys.com)
-- [Rakuten: home page](https://www.rakuten.com/)
+- [Rakuten: Macy's (online rate and in-store terms)](https://www.rakuten.com/macys.com)
 - [Rakuten: When will I get paid?](https://www.rakuten.com/help/article/when-will-i-get-paid-360002117667)
+- [Rakuten: Refer-a-friend page and current offer terms](https://www.rakuten.com/referral)
+- [Fetch: Referral guide](https://fetch.com/the-ultimate-fetch-referral-guide)
 
 ---
 
@@ -21553,7 +22369,7 @@ Rakuten's terms for Kohl's, read on December 1, 2026, exclude:
 - The part of an order paid with Kohl's Cash
 - Purchases made with Masterpass, Visa Checkout or Apple Pay
 
-The last line is easy to miss. Paying with Apple Pay at checkout puts the order on the excluded list, so enter the card number the usual way. If an eligible order still shows nothing, see [what to do about missing cash back](/rakuten-missing-cash-back-what-to-do/).
+The last line is easy to miss. Paying with Apple Pay at checkout puts the order on the excluded list, so enter the card number the usual way. How other stores' Rakuten terms treat Apple Pay, PayPal and gift card payment is compared in [Rakuten with Apple Pay, PayPal or a gift card](/does-rakuten-cash-back-work-with-apple-pay-or-paypal/). If an eligible order still shows nothing, see [what to do about missing cash back](/rakuten-missing-cash-back-what-to-do/).
 
 Sephora at Kohl's is not on the exclusion list, and a Sephora sale at Kohl's was listed on the page at 2% on November 27. Whether a Sephora purchase earns Kohl's Cash is a separate Kohl's rule and is not confirmed. Sephora's own site is a different listing; see [Rakuten at Sephora](/rakuten-sephora-cash-back-how-it-works/).
 
@@ -22523,7 +23339,7 @@ Rakuten separates two cases.
 - You checked out in a different tab, or after the session sat idle too long.
 - You activated cash back after items were already in the cart. This is covered in [forgot to activate Rakuten](/rakuten-forgot-to-activate-cash-back/).
 - The order was placed by phone, chat or customer service.
-- You paid with a button such as PayPal, Apple Pay, Shop Pay, Google Pay or Samsung Pay. Rakuten's blog says these open a new window or app that may interrupt tracking.
+- You paid with a button such as PayPal, Apple Pay, Shop Pay, Google Pay or Samsung Pay. Rakuten's blog says these open a new window or app that may interrupt tracking. Which stores' terms exclude a wallet or gift card payment outright is in [Rakuten with Apple Pay, PayPal or a gift card](/does-rakuten-cash-back-work-with-apple-pay-or-paypal/).
 - You placed a second order without starting a new shopping trip. The blog says each order needs its own.
 
 **The order did not qualify**
@@ -24206,6 +25022,83 @@ Because the page has two tiers: 25% on Meta glasses and 15% on everything else n
 
 ---
 
+# Rakuten refer a friend: what both people get, December 2026
+
+Source: https://itsworththefee.com/rakuten-refer-a-friend-what-both-people-get/
+Facts checked: 2026-12-01
+Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
+
+Under Rakuten's refer-a-friend offer as read on December 1, 2026, both people get $50: the new member after qualifying purchases totaling at least $50 within 90 days of joining, and the referring member for each new member who qualifies. Neither amount is paid when the friend only opens an account, and the offer terms cover friends who join from October 1 through December 31, 2026.
+
+This page is information, not financial advice. The button on this page is this site's own refer-a-friend link. If you join through it and qualify, the person who runs this site also gets a $50 bonus from Rakuten. The offer is for people who do not have a Rakuten account yet; it does nothing for existing members.
+
+## The two sides, as read on December 1, 2026
+
+| | The new member | The referring member |
+|---|---|---|
+| Amount | $50 | $50 for each new member who qualifies |
+| What triggers it | The new member's own qualifying purchases of at least $50 within 90 days | The same purchases by the new member |
+| Who must pay for those purchases | The new member | The new member, not the referrer |
+
+## What makes a referral count
+
+The Refer-a-Friend program terms, last updated October 8, 2024, define a qualified referral. The person referred must:
+
+- be a real person and a new member of Rakuten.com;
+- sign up through the member's link, or enter the member's Rakuten email on the join form;
+- make purchases that earn cash back within 90 days of signing up, with Amazon.com purchases excluded other than music.amazon.com;
+- be the individual who pays for those purchases.
+
+The terms allow one referral sign-up bonus per eligible new member, with no welcome bonus on top; see [welcome bonus or referral bonus](/rakuten-welcome-bonus-vs-referral-bonus/).
+
+## Who can be referred
+
+Rakuten's program terms describe referring friends and family, and its FAQ adds coworkers, as read on November 27, 2026. A person in the same home is not barred by name, but accounts that share a name, address or email "may be flagged as fraudulent referrals", so whether a same-address referral is paid is not confirmed. See [two people in one household](/can-two-people-in-one-household-have-rakuten-accounts/).
+
+## What the terms do not allow
+
+- Self-referral, which includes opening a second account for yourself.
+- Making purchases on behalf of the person referred.
+- Referring someone who already has an account, including an old Ebates one.
+
+The terms let Rakuten withhold or cancel a bonus and close an account.
+
+## When each person is paid
+
+For the new member, the bonus is confirmed at the same time as the cash back on the qualifying order, typically 3 to 14 weeks, and is paid with the next cash back payment: February 15, May 15, August 15 or November 15. When the referring member's $50 is confirmed and paid is not confirmed on this page.
+
+## Where Rakuten's pages disagree
+
+The program terms and FAQ say the referral program is open to residents of the 50 states, D.C. and Canada. The current offer terms on the referral page, and Rakuten's main terms, say the 50 United States and D.C. only.
+
+The steps for the new member are on [the Rakuten referral link in December 2026](/rakuten-referral-link-december-2026/), and the purchase rules are on [what counts as a qualifying purchase](/rakuten-bonus-qualifying-purchase-what-counts/).
+
+## Who should skip it
+
+- Anyone who already has a Rakuten account and hopes to be the new member.
+- Anyone living outside the 50 states and D.C.
+- Anyone who would buy $50 of things they do not need so that a friend gets paid.
+
+## Quick answers
+
+**What do both people get from Rakuten refer a friend?**
+On December 1, 2026: $50 for the new member after $50 of qualifying purchases in 90 days, and $50 for the referring member.
+
+**Does the person who referred you get paid if you buy nothing?**
+No. The referring member's bonus is for each new member who qualifies, and qualifying takes the purchases.
+
+**Can you refer a family member to Rakuten?**
+The terms describe referring friends and family. Accounts that share a name, address or email may be flagged, so payment is not confirmed.
+
+## Sources
+
+- [Rakuten: Refer-a-friend page and current offer terms](https://www.rakuten.com/referral)
+- [Rakuten: Referral program terms](https://www.rakuten.com/help/article/referral-program-terms-360002101348)
+- [Rakuten: Refer-a-friend program FAQ](https://www.rakuten.com/help/article/referafriend-program-faq-360002117087)
+- [Rakuten: When will I get paid?](https://www.rakuten.com/help/article/when-will-i-get-paid-360002117667)
+
+---
+
 # Rakuten referral link, December 2026: $50 after $50 of purchases, and why there is no referral code
 
 Source: https://itsworththefee.com/rakuten-referral-link-december-2026/
@@ -24277,6 +25170,8 @@ Rakuten pays every three months, by February 15, May 15, August 15 and November 
 
 A plain comparison with the smaller welcome bonus is on [welcome bonus or referral bonus](/rakuten-welcome-bonus-vs-referral-bonus/), and the question of whether the offer is real is on [is the Rakuten $50 bonus real](/is-the-rakuten-50-bonus-real/).
 
+Single questions have their own pages: [the sign-up bonus with and without a referral](/rakuten-sign-up-bonus-december-2026/), [whether there is a referral code](/is-there-a-rakuten-referral-code/), [using a link when you already have an account](/rakuten-referral-link-if-you-already-have-an-account/), [how long the $50 takes to arrive](/how-long-does-the-rakuten-50-bonus-take-to-arrive/), [what both people get](/rakuten-refer-a-friend-what-both-people-get/) and [when the offer ends](/when-does-the-rakuten-50-bonus-offer-end/).
+
 ## Quick answers
 
 **Is there a Rakuten referral code?**
@@ -24298,6 +25193,69 @@ The terms read on December 1, 2026 give an offer period ending December 31, 2026
 - [Rakuten: Why didn't I earn cash back?](https://www.rakuten.com/help/article/why-didnt-i-earn-cash-back-360036367393)
 - [Rakuten: When will I get paid?](https://www.rakuten.com/help/article/when-will-i-get-paid-360002117667)
 - [Rakuten: Terms and conditions](https://www.rakuten.com/help/article/terms-conditions)
+
+---
+
+# Can you use a Rakuten referral link if you already have an account?
+
+Source: https://itsworththefee.com/rakuten-referral-link-if-you-already-have-an-account/
+Facts checked: 2026-12-01
+Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
+
+No: a Rakuten referral link does nothing for a person who already has a Rakuten account, because the $50 bonus read on December 1, 2026 is for new members only and Rakuten's terms allow one account per person. That includes an account opened years ago and an old Ebates account.
+
+This page is information, not financial advice. The button on this page is this site's own refer-a-friend link. If a person without an account joins through it and qualifies, the person who runs this site also gets a $50 bonus from Rakuten. The offer is for people who do not have a Rakuten account yet, so an existing member has no use for the button.
+
+## What the terms say
+
+| Question | What Rakuten's pages said |
+|---|---|
+| Who gets the referral bonus | A new member of Rakuten.com, under the Refer-a-Friend program terms |
+| Accounts allowed | One per person, under the main terms |
+| An old account not used for years | The terms make no exception for it |
+| An old Ebates account | Counts as an existing account |
+
+The referral page carries a message for members who invite someone by email: "This email is already connected to an account."
+
+## Opening a second account to use the link
+
+A second account breaks the one-account rule. The program terms list self-referral and fake accounts among the things that disqualify both people. They add that multiple accounts with the same name, address, email, payment method or PayPal account may be flagged as fraudulent referrals, and that Rakuten may withhold bonuses or close accounts in that case.
+
+## An account opened recently without a referral
+
+This is a different case from a long-standing account, and the answer is less certain. Rakuten's join article describes a referral only on the join form, through a member's link or the member's Rakuten email. No Rakuten page read on November 28, 2026 describes adding a referral to an account that exists, so it is not confirmed either way. See [adding a referral after signing up](/can-you-add-a-rakuten-referral-after-signing-up/).
+
+An account opened from Rakuten's own pages gets the welcome bonus shown there, which is also for new members and cannot be combined with the referral one; see [welcome bonus or referral bonus](/rakuten-welcome-bonus-vs-referral-bonus/).
+
+## What an existing member can do
+
+- **Refer someone else.** The offer terms read on December 1, 2026 give the referring member a $50 bonus for each new member who qualifies. The new member must be a real person who is new to Rakuten and who pays for their own purchases.
+- **A different person in the same home can join.** The limit is one account per person, not per household, as the terms read on November 27, 2026. Accounts that share an address or payment method may be flagged, so whether a same-address referral is paid is not confirmed; see [two people in one household](/can-two-people-in-one-household-have-rakuten-accounts/).
+
+What the link offers a person who has never joined is on [the Rakuten referral link in December 2026](/rakuten-referral-link-december-2026/).
+
+## When this does not apply
+
+- A person who has never had a Rakuten or Ebates account. The link is for that person, if they are located in the 50 United States or D.C.
+- A person asking for someone else in the home who has never joined. That person is a new member in their own right.
+
+## Quick answers
+
+**Can an existing Rakuten member use a referral link?**
+No. The Refer-a-Friend terms require a new member, and Rakuten's terms limit each person to one account.
+
+**Does an old Ebates account count as a Rakuten account?**
+Yes. A person with an old Ebates account is an existing member, and the joining bonuses are for new members.
+
+**Can you open a second Rakuten account to get the $50?**
+Not within the rules. The terms allow one account per person and list self-referral as a reason to disqualify both accounts.
+
+## Sources
+
+- [Rakuten: Referral program terms](https://www.rakuten.com/help/article/referral-program-terms-360002101348)
+- [Rakuten: Terms and conditions](https://www.rakuten.com/help/article/terms-conditions)
+- [Rakuten: Refer-a-friend page and current offer terms](https://www.rakuten.com/referral)
+- [Rakuten: How to join Rakuten](https://www.rakuten.com/help/article/how-to-join-rakuten-360002101108)
 
 ---
 
@@ -25086,6 +26044,75 @@ Rakuten sets no deadline, but sources disagree on later switches. Linking at sig
 - [Upgraded Points: Rakuten new member bonus](https://upgradedpoints.com/news/rakuten-new-member-50-bonus/)
 - [One Mile at a Time: Rakuten new member bonus](https://onemileatatime.com/insights/maximize-rakuten-bonus/)
 - [The Points Guy: Earn Amex points with Rakuten](https://thepointsguy.com/loyalty-programs/earn-amex-points-with-rakuten/)
+
+---
+
+# Rakuten sign-up bonus, December 2026: $50 with a referral, $10 without
+
+Source: https://itsworththefee.com/rakuten-sign-up-bonus-december-2026/
+Facts checked: 2026-12-01
+Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
+
+On December 1, 2026, Rakuten's sign-up bonus was $50 for a new member who joined through a member's referral link and made qualifying purchases totaling at least $50 within 90 days, and $10 for one who joined from Rakuten's own store pages with no referral. A new member gets one of the two, never both, and neither is paid for opening the account alone.
+
+This page is information, not financial advice. The button on this page is this site's own refer-a-friend link. If you join through it and qualify, the person who runs this site also gets a $50 bonus from Rakuten. The offer is for people who do not have a Rakuten account yet; it does nothing for existing members.
+
+## The two sign-up bonuses as read on December 1, 2026
+
+| | With a referral | Without a referral |
+|---|---|---|
+| Amount shown | $50 | $10 on Rakuten's Best Buy store page |
+| How the account is opened | A member's link, or that member's Rakuten email on the join form | Rakuten's own site, app or extension, where the welcome bonus is offered |
+| Purchases needed | At least $50 that earn cash back | At least $25 that earn cash back or points |
+| Time limit | 90 days from signing up | 90 days from signing up |
+
+The $50 figure was on Rakuten's public refer-a-friend page and on the page a member's link opens. The offer terms give a period for joining of October 1, 2026 through 11:59 PM Pacific on December 31, 2026, and limit the bonus to new members located in the 50 United States or D.C.
+
+## Other amounts on Rakuten's pages the same day
+
+Rakuten's pages did not all show one number on December 1, 2026:
+
+- The home page offered new members an extra 10% cash back, up to $50, in place of a fixed dollar bonus. Rakuten's terms call this the Boost Bonus; the length of its period is not confirmed.
+- Text built into Rakuten's pages carried a $20 welcome bonus after $25 of purchases.
+- The American Express page showed 5,000 points after $25 of purchases.
+- The referral page's share text carried a $30 bonus after $30 of purchases.
+
+Which amount a given new member is offered is not confirmed. The page a person joins from shows the amount that applies.
+
+## Why the amount depends on how you join
+
+An account opened from Rakuten's own pages gets the welcome bonus shown there; one opened by referral gets the referral bonus. The welcome bonus terms say the two cannot be combined, and each is one per new member. Switching after the account exists is not confirmed; see [adding a referral after signing up](/can-you-add-a-rakuten-referral-after-signing-up/) and [welcome bonus or referral bonus](/rakuten-welcome-bonus-vs-referral-bonus/).
+
+## When either bonus is paid
+
+The bonus is confirmed at the same time as the cash back on the order that earned it, typically 3 to 14 weeks, and is paid with the next cash back payment. The rules are on [how the sign-up and referral bonuses work](/rakuten-50-bonus-how-it-works/), and the joining steps are on [the Rakuten referral link in December 2026](/rakuten-referral-link-december-2026/).
+
+## Who should skip it
+
+- Anyone who already has a Rakuten account. Both bonuses are for new members.
+- Anyone living outside the 50 states and D.C.
+- Anyone who would buy $50 of things they do not need to reach the larger bonus.
+- Anyone whose first purchases will be at Amazon.com. Those orders count toward neither bonus.
+
+## Quick answers
+
+**How much is the Rakuten sign-up bonus in December 2026?**
+On December 1, 2026 it was $50 through a member's referral link after $50 of qualifying purchases in 90 days, or $10 from Rakuten's own store pages.
+
+**Can you get both the $50 and the $10?**
+No. Rakuten's welcome bonus terms say it cannot be combined with the referral sign-up bonus, and each is one per new member.
+
+**Do you get the bonus just for signing up?**
+No. The referral bonus follows at least $50 of qualifying purchases within 90 days; the welcome bonus asks for at least $25.
+
+## Sources
+
+- [Rakuten: Refer-a-friend page and current offer terms](https://www.rakuten.com/referral)
+- [Rakuten: Welcome bonus terms](https://www.rakuten.com/help/article/welcome-bonus-terms)
+- [Rakuten: Welcome Boost Bonus terms](https://www.rakuten.com/help/article/welcome-boost-bonus-20416064094355)
+- [Rakuten: Best Buy store page (welcome bonus text)](https://www.rakuten.com/bestbuy.com)
+- [Rakuten: home page](https://www.rakuten.com/)
+- [Rakuten: American Express Membership Rewards page](https://www.rakuten.com/american-express)
 
 ---
 
@@ -27227,82 +28254,124 @@ No. Both companies say another rewards extension can stop their tracking.
 
 ---
 
-# Rakuten or Ibotta: how do they differ, and can you use both?
+# Rakuten vs Ibotta: how do they differ, and can you use both?
 
 Source: https://itsworththefee.com/rakuten-vs-ibotta/
-Facts checked: 2026-11-26
+Facts checked: 2026-12-02
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-Rakuten is mainly an online shopping portal: you click through to a store and earn a percentage of the order, paid four times a year. Ibotta is mainly an app for item-by-item offers on groceries and everyday goods, claimed with a receipt or a linked store loyalty account and withdrawn once you have $20. You can hold both accounts; they overlap only on online shopping, where one click-through gets the credit.
+As read on December 2, 2026, Rakuten pays a percentage of an order you start from its site (a $100 Macy's order at today's 6% rate earns $6), sent four times a year once you have $5, while Ibotta pays fixed amounts on specific items you add to a list, proven with a receipt or a linked store loyalty account and withdrawn on request once you have $20. You can hold both accounts; they compete only on online orders, where one tracked click gets the credit.
 
-This page is information, not financial advice. Every figure below was read on each company's own pages on November 26, 2026.
+This page is information, not financial advice. Every figure below was read on each company's own pages on December 2, 2026; Rakuten rates are this site's own readings of Rakuten's store pages that day. For this morning's rates see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
+
+New to Rakuten: when checked on December 1, 2026, Rakuten's referral offer was a $50 bonus after you join and spend $50 on qualifying purchases within 90 days, and its terms give December 31, 2026 as the last day to join on this offer.
 
 ## Side by side
 
 | | Rakuten | Ibotta |
 |---|---|---|
 | Main use | Cash back on online orders at stores, travel sites and services | Cash back on named products, mostly groceries and everyday items |
-| How a purchase is matched | A "shopping trip" started from the site, app or extension | A paper receipt photo, a linked loyalty account, or an online click-through |
-| Stores | More than 3,500 | Over 2,000 retail chains |
+| How a purchase is matched | A shopping trip started from the site, app or extension; a linked card in stores | A paper receipt photo, a linked loyalty account, or an online click-through |
+| Stores | 3,500+ online; in-store offers at listed stores; 22,000+ restaurants with a linked card | Over 2,000 retail chains, restaurants, theaters, pharmacies and others |
+| What sets the reward | A percentage of the order, set per store | A set amount per offer, set per item |
 | Cost | Free to join | Free to use |
-| Minimum to get money out | $5 on the help page; $5.01 in the terms | $20 |
-| When money moves | February 15, May 15, August 15, November 15 | When you ask, once qualified |
-| Ways to be paid | PayPal, check, Bilt Points, Samsung Cash; Amex points for eligible card members | Bank account, PayPal, digital gift cards |
+| Minimum to get money out | $5 on the help pages; $5.01 in the terms | $20, plus one redeemed offer and a 7-day wait after the first |
+| When money moves | February 15, May 15, August 15, November 15 | When you ask, once qualified; 0 to 5 days |
+| Ways to be paid | PayPal, check, Bilt Points, Samsung Cash; Amex points for eligible card members; gift cards from $5 confirmed | Bank account, PayPal, digital gift cards |
 | Inactive account fee | $5.00 a month after more than 12 months without a shopping trip | $3.99 per 30 days after 180 days without activity |
+| Who can join | 18 or older, in the 50 states or Washington D.C. | Not confirmed (terms page did not load) |
 
-Both fees come out of the rewards balance only. Ibotta says its fee is never taken from a personal bank account, and Rakuten's terms say its fee cannot make a balance negative.
+Both fees come out of the rewards balance only. Ibotta says its fee is never taken from a personal bank account, and Rakuten's terms say its fee runs until the balance reaches zero. Ibotta's help article, updated December 1, 2026, now counts completing one gaming offer as activity, alongside a redeemed offer or a credited referral bonus.
 
 ## What each one is for
 
-**Rakuten.** A store pays Rakuten a commission for sending a shopper, and Rakuten passes part to the member. The reward is a percentage of the order, whatever the items are, subject to each store's exclusions. It also has card-linked offers in physical stores. The full sequence is on [how Rakuten works, step by step](/how-does-rakuten-work-step-by-step/).
+**Rakuten.** A store pays Rakuten a commission for sending a shopper, and Rakuten passes part of it to the member. The reward is a percentage of the order, whatever the items are, subject to each store's exclusions. It also has card-linked offers in physical stores and 5% at participating restaurants. The full sequence is on [how Rakuten works, step by step](/how-does-rakuten-work-step-by-step/).
 
 **Ibotta.** Its help center describes offers tied to specific products. You add an offer to your list before shopping, buy the item, then prove the purchase in one of three ways:
 
 - **Loyalty account.** At retailers that support it, a linked store account matches purchases to offers with no receipt.
-- **Paper receipt.** For in-store purchases, a photo of the register receipt, submitted within 7 days. Digital and emailed receipts do not count.
+- **Paper receipt.** For in-store purchases, a photo of the register receipt, submitted within 7 days. It must show the store name, location, date and time, subtotal and total, and every item. Digital and emailed receipts, screenshots and printed-at-home copies do not count.
 - **Online shopping.** A click-through from Ibotta's app, website or browser extension to the retailer, which works much like Rakuten.
+
+## Rakuten rates on December 2, 2026, and what $100 earns
+
+These are online rates from Rakuten's store pages, as tracked by this site each day. Ibotta's online rates for the same stores are shown only in its app and are not confirmed here.
+
+| Store | Rakuten Dec 2 | $100 earns Dec 2 | Rakuten Dec 1 | Rakuten Nov 26 |
+|---|---|---|---|---|
+| PetSmart | 10% | $10.00 | 15% | 15% |
+| Macy's | 6% | $6.00 | 10% | 12% |
+| Nike | 6% | $6.00 | 10% | 6% |
+| Best Buy | Up to 6% | Up to $6.00 | Up to 6% | Up to 6% |
+| Chewy | 4% | $4.00 | 10% | 2% |
+| CVS | 3% | $3.00 | 10% | 12% |
+| Sephora | 2% | $2.00 | 2% | 2% |
+| Kohl's | 2% | $2.00 | 2% | 2% |
+| Old Navy | 2% | $2.00 | 2% | 12% |
+| Target | 1% | $1.00 | 1% | 1% |
+| Instacart | 1% | $1.00 | 1% | 1% |
+| Walmart | None listed | $0.00 | None | None |
+
+Five of these twelve stores paid less on December 2 than on December 1, and none paid more. Which stores moved most is on [Rakuten rate changes today](/rakuten-cash-back-rate-changes-today/).
+
+**In store, the same day.** Rakuten's in-store page showed Macy's at $10 on a $100 minimum spend through December 13, 2026, and CVS and Sephora at 2% each. Grocery chains were not in the part of the in-store list that loaded. 
+| Example purchase on December 2 | Rakuten | Ibotta |
+|---|---|---|
+| $100 online at Macy's from Rakuten | $6.00 at 6% | Only if started from Ibotta instead; rate not confirmed |
+| $100 in store at Macy's, linked card, offer added | $10.00 in-store offer | Only on items with an Ibotta offer added first |
+| $100 in store at CVS, linked card, offer added | $2.00 at 2% | Only on items with an Ibotta offer added first |
+| $150 grocery run, no Rakuten in-store offer | $0.00 | The listed amount on each offer item bought; amounts not confirmed |
 
 ## How each one pays
 
-Rakuten sends confirmed cash back on four fixed dates. Online and in-store cash back typically takes 3 to 14 weeks to be confirmed, and a balance under the minimum carries to the next date. Dates are worked through on [when Rakuten pays](/rakuten-when-do-you-get-paid/).
+Rakuten sends confirmed cash back on four fixed dates. Online and in-store cash back typically takes 3 to 14 weeks to be confirmed, and a balance under the minimum carries to the next date. A gift card can be taken from $5 confirmed. Dates are worked through on [when Rakuten pays](/rakuten-when-do-you-get-paid/).
 
 Ibotta has no payment dates. Its help center lists three conditions before a first withdrawal: at least $20 in earnings, at least one redeemed offer, and 7 days since the first redeemed offer or gift card purchase. Funds then take 0 to 5 days depending on the method.
 
 | Ibotta method | Detail from Ibotta's help center |
 |---|---|
-| Bank account | Only banks that have opted in; linked in the app or on Ibotta.com |
+| Bank account | Only banks that have opted in; some banks do not allow third-party transfers |
 | PayPal | App only; usually within 2 hours, 1 to 3 business days in busy periods |
 | Gift card | Emailed within the hour; some cards have a $25 minimum purchase |
 
-Ibotta's online shopping offers also wait before they pay: 7 days after the transaction at qualifying retailers, with other retailers setting their own pending periods. Any withdrawal fee is not mentioned on the pages read.
+Ibotta's online shopping offers also wait before they pay: 7 days after the transaction at qualifying retailers, with other retailers and travel partners setting their own pending periods. A withdrawal fee is not mentioned on the pages read.
 
 ## Can you use both?
 
 Holding both accounts breaks neither company's rules on the pages read. Where they meet depends on the purchase.
 
-- **Groceries in a store.** This is where Ibotta's product offers apply. Rakuten's cash back is set per store, not per grocery item.
-- **Online orders at a store both list.** Both work by a tracked click. Rakuten's help page says clicking a link from another coupon or rewards site after activating Rakuten "will disable Rakuten Cash Back." Plan on one program per order and compare the two rates first.
-- **A linked card at a physical store plus an Ibotta receipt.** Whether both pay on the same purchase is not confirmed; neither company's pages address it.
+- **Groceries in a store.** This is where Ibotta's product offers apply. Rakuten's cash back is set per store, not per grocery item, and needs an in-store offer at that store.
+- **Online orders at a store both list.** Both work by a tracked click. Rakuten's help page says clicking a link from another coupon or rewards site after activating Rakuten "will disable Rakuten Cash Back." Its terms add that coupons not provided by Rakuten may move the credit elsewhere. Plan on one program per order and compare the two rates first.
+- **A linked card at a physical store plus an Ibotta receipt.** Rakuten tracks the card and Ibotta reads the receipt, and neither company's pages bar it; whether both pay on a given purchase is not confirmed, because neither addresses it.
 
-Minimum age and residency rules for Ibotta are not confirmed here, because its terms page did not load. Rakuten requires members to be 18 and to live in the 50 states or Washington D.C.
+## Fetch, the other receipt app
+
+Fetch is often weighed against Ibotta. Its own pages, read December 2, 2026:
+
+- **Every receipt earns.** Fetch's help center says any physical receipt earns at least 25 points, with more on featured items. Ibotta pays only on offers added before shopping.
+- **Deadlines and limits.** Paper receipts must be snapped within 14 days of the checkout date, and up to 35 receipts count in a rolling 7 days. Ibotta's window is 7 days.
+- **Rewards.** Points go to gift cards in the app; most need 3,000 points, and a first reward must be $10, $25 or $50. A points-to-dollar rate is not confirmed on Fetch's pages.
+- **Expiry.** Points expire after 90 days with nothing earned or redeemed.
+
+When checked on December 1, 2026, Fetch's own referral guide said a new user who enters a member's code and snaps a first receipt typically gets 2,000 points, sometimes more during promotions; the code must go in before the first receipt, and the app shows the amount on the day you join. A Fetch help article updated December 2 gives 1,000 points for the same step, so the two Fetch pages disagree. Whether Fetch and Rakuten can both pay on one purchase is set out on [using Fetch and Rakuten on the same purchase](/can-you-use-fetch-and-rakuten-on-the-same-purchase/).
 
 ## Who should skip it
 
 - Skip Ibotta if you will not add offers before shopping or keep paper receipts for a week. Its offers need both steps, or a linked loyalty account.
-- Skip Rakuten if you rarely order online. Its rewards come from store click-throughs and linked cards.
+- Skip Rakuten if you rarely order online and your stores have no in-store offer. Its rewards come from store click-throughs and linked cards.
 - Skip both if a small balance would sit unused. Each has an inactivity fee that draws the balance down.
 - Skip both if you would buy items you did not plan to buy. An offer on an unneeded item is a cost.
 
 ## Quick answers
 
 **Is Ibotta the same kind of service as Rakuten?**
-Partly. Both pay cash back, but Ibotta centers on product offers and receipts; Rakuten centers on store click-throughs.
+Partly. Both pay cash back, but Ibotta centers on product offers and receipts; Rakuten centers on store click-throughs and pays a percentage of the order.
 
 **Which has the lower payout minimum?**
-Rakuten, at about $5 on set dates. Ibotta requires $20 and pays when you ask.
+Rakuten, at about $5 on set dates or as a gift card. Ibotta requires $20, one redeemed offer and a 7-day wait, then pays when you ask.
 
 **Can both pay on the same online order?**
-Do not count on it. Rakuten says a later click from another rewards site disables its cash back.
+Do not count on it. Rakuten says a later click from another rewards site disables its cash back, so pick one per order.
 
 ## Sources
 
@@ -27310,7 +28379,9 @@ Do not count on it. Rakuten says a later click from another rewards site disable
 - [Rakuten: When will I get paid?](https://www.rakuten.com/help/article/when-will-i-get-paid-360002117667)
 - [Rakuten: Choosing how you get paid](https://www.rakuten.com/help/article/choosing-how-you-get-paid-360002100828)
 - [Rakuten: Terms and conditions](https://www.rakuten.com/help/article/terms-conditions)
-- [Rakuten: Using the Cash Back Button with similar browser extensions](https://www.rakuten.com/help/article/using-the-cash-back-button-with-other-similar-browser-extensions-360001446948)
+- [Rakuten: Using the extension with other coupon or rewards sites](https://www.rakuten.com/help/article/using-the-cash-back-button-with-other-similar-browser-extensions-360001446948)
+- [Rakuten: In-store offers](https://www.rakuten.com/in-store)
+- [Rakuten: Macy's](https://www.rakuten.com/macys.com)
 - [Ibotta: How to get cash back](https://home.ibotta.com/how/)
 - [Ibotta help: How does Ibotta work?](https://help.ibotta.com/hc/en-us/articles/360008385000-How-does-Ibotta-work-A-Step-By-Step-Guide-for-the-App)
 - [Ibotta help: Ways to withdraw earnings](https://help.ibotta.com/hc/en-us/articles/223788308-What-are-the-different-ways-to-withdraw-my-earnings)
@@ -27320,6 +28391,9 @@ Do not count on it. Rakuten says a later click from another rewards site disable
 - [Ibotta help: Online shopping questions](https://help.ibotta.com/hc/en-us/articles/115006516068-What-are-some-frequent-Online-Shopping-questions)
 - [Ibotta help: Account maintenance fees](https://help.ibotta.com/hc/en-us/articles/225528367-What-are-Account-Maintenance-Fees)
 - [Ibotta help: Where does Ibotta work?](https://help.ibotta.com/hc/en-us/articles/223834187-Where-Does-Ibotta-Work)
+- [Fetch: How to Earn Points on Fetch](https://help.fetch.com/hc/en-us/articles/115015863848-How-to-Earn-Points-on-Fetch)
+- [Fetch: FAQ](https://fetch.com/faq)
+- [Fetch: Referral guide](https://fetch.com/the-ultimate-fetch-referral-guide)
 
 ---
 
@@ -27756,113 +28830,188 @@ Stores at their highest rate today: https://itsworththefee.com/rakuten-stores-at
 
 ---
 
-# Rakuten Wayfair cash back: is Wayfair on Rakuten, and what works instead?
+# Rakuten Wayfair cash back: is it on Rakuten, and what works instead?
 
 Source: https://itsworththefee.com/rakuten-wayfair-cash-back-how-it-works/
 Rate read from Rakuten: 2026-12-02
-Facts checked: 2026-11-30
+Facts checked: 2026-12-02
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
 On December 2, 2026, Rakuten's page for Wayfair showed no cash back (the same on all 9 days we read it since Nov 24). BeFrugal's page for Wayfair showed no cash back the same morning.
 
-No. Wayfair has a page on Rakuten, but on Cyber Monday, November 30, 2026, that page showed "No Cash Back" in its title, with no rate and no "was" rate, while Rakuten's Cyber Monday page showed 15% at 600+ other stores. It has shown the same on every day read since November 22, so a purchase started from it earned nothing.
+No. On December 2, 2026, Rakuten's Wayfair page showed "No Cash Back", so a Wayfair order started from Rakuten earned 0%, the same as on all 9 mornings this site has read it since November 24, including Black Friday and Cyber Monday.
 
-This page is information, not financial advice. Rates change daily, so check the store page on Rakuten on the day you buy. For this morning's headline rate here and at other stores, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
+This page is information, not financial advice. Rates change daily, so check the store page on Rakuten on the day you buy. For this morning's rates at every store this site reads, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/), and for home stores only, [Rakuten home and furniture cash back today](/rakuten-home-and-furniture-cash-back-today/).
 
-## What the page shows, by date
+For a new Rakuten member, the joining offer is separate from any store rate: when checked on December 1, 2026, Rakuten's referral offer was a $50 bonus after joining and spending $50 on qualifying purchases within 90 days, and Rakuten's terms give December 31, 2026 as the last day to join on this offer. A Wayfair order does not count toward it today, because a qualifying purchase has to earn cash back.
 
-| Date read | Shown on Rakuten's Wayfair page |
+## What Rakuten's Wayfair page shows today
+
+Read on December 2, 2026:
+
+| Point | Wayfair on December 2, 2026 |
 |---|---|
-| November 22, 2026 | No cash back |
-| November 24, 2026 | No cash back |
-| November 25, 2026 | No cash back |
-| November 26, 2026 | No cash back |
-| November 27, 2026 (Black Friday) | No cash back |
-| November 28, 2026 | No cash back |
-| November 29, 2026 | No cash back |
-| November 30, 2026 (Cyber Monday) | No cash back |
-
-Other points read on November 28, 2026:
-
-| Point | Wayfair that day |
-|---|---|
+| Page title | "Wayfair Coupons, Promo Codes & No Cash Back - December 2026" |
+| Headline rate | No Cash Back |
 | Rakuten's "was" label | None shown |
-| Category rates | None |
+| Category rates | None. Furniture, home decor, kitchen and dining, bedding and bath, and outdoor and garden are described, with no rate |
 | Terms and exclusions | None listed |
 | Posting time | None listed |
+| In-store offer | None shown |
 | Page last edited | November 18, 2026 |
 
-"Was" is Rakuten's own label for a store's usual rate. The page's title describes it as coupons, promo codes and no cash back for November 2026.
+"Was" is Rakuten's own label for a store's usual rate. With no offer, there is nothing to exclude: furniture, rugs, sale items, gift cards and app orders all earn the same nothing. The page gives no reason for the missing cash back and no date for a return. Whether Wayfair paid a rate through Rakuten earlier in 2026 is not confirmed.
 
-The page describes the store, its main categories and its sale pages for Black Friday and Cyber Monday. Those are the store's own sales, not Rakuten cash back. The page gives no reason for the missing cash back and no return date.
+## Every reading of Wayfair, next to other home stores
 
-## What "No Cash Back" means in practice
+This site reads Rakuten's store pages every morning and keeps each reading. No other page shows this record side by side. The columns after Wayfair are the home stores read on all nine days.
 
-- **Every purchase earns nothing.** With no offer, there are no exclusions to read. Furniture, rugs, sale items, gift cards and app orders are all in the same position.
-- **Earlier rates.** Whether Wayfair paid a rate through Rakuten earlier in 2026 is not confirmed. A customer review on the page mentions cash back, but it carries no date.
-- **Black Friday and Cyber Monday.** The page showed no cash back on Black Friday, November 27, 2026, and again the day after. It still showed none on Cyber Monday, November 30. Walmart, Home Depot and Costco also showed none that morning; see [which rates went up on Cyber Monday](/rakuten-rates-that-rose-on-cyber-monday-2026/), [Black Friday on Rakuten](/rakuten-black-friday-cash-back-2026/) and [Cyber Monday on Rakuten](/rakuten-cyber-monday-cash-back-2026/).
-- **The sign-up bonus.** A Wayfair order does not count toward a new member's bonus, because a qualifying purchase has to earn cash back; see [how the bonuses work](/rakuten-50-bonus-how-it-works/).
+| Date read | Wayfair | Lowe's | Ace Hardware | Dyson | Home Depot | Pottery Barn | Williams Sonoma | What changed |
+|---|---|---|---|---|---|---|---|---|
+| Nov 24 | None | Up to 8% | Up to 6% | 10% | None | None | None | First reading |
+| Nov 25 | None | Up to 8% | Up to 6% | 12% | None | None | None | Dyson up |
+| Nov 26 | None | Up to 8% | 12% | 15% | None | None | None | Ace and Dyson up |
+| Nov 27 (Black Friday) | None | Up to 8% | 12% | 15% | None | None | None | No change |
+| Nov 28 | None | Up to 6% | Up to 2% | 12% | None | None | None | Lowe's, Ace and Dyson down |
+| Nov 29 | None | Up to 6% | Up to 2% | 12% | None | None | None | No change |
+| Nov 30 (Cyber Monday) | None | Up to 8% | 15% | 20% | None | None | None | Lowe's, Ace and Dyson up |
+| Dec 1 | None | Up to 6% | 10% | 10% | None | None | None | Lowe's, Ace and Dyson down |
+| Dec 2 | None | 1% | Up to 2% | 1% | None | None | None | Lowe's, Ace and Dyson down |
 
-## What works instead: home stores that showed a rate
+Wayfair never moved. On the two days the most stores raised their rates, Black Friday and Cyber Monday, it still showed nothing. Home Depot, Pottery Barn and Williams Sonoma also showed none on every day. The stores that did pay rose for the sale days and fell back after them: on December 2, Lowe's showed 1%, its lowest reading, against up to 8% on Cyber Monday.
 
-The Wayfair page lists other stores under "Stores that might interest you". These rates were shown there on November 28, 2026:
+Stores this site started reading on November 29:
 
-| Store | Rate shown | "Was" label |
+| Date read | Crate & Barrel | Overstock | Ashley | Bed Bath & Beyond | World Market |
+|---|---|---|---|---|---|
+| Nov 29 | Up to 4% | 2% | 2% | 2% | None |
+| Nov 30 (Cyber Monday) | Up to 15% | 2% | 2% | 2% | None |
+| Dec 1 | Up to 10% | 2% | 3% | 2% | None |
+| Dec 2 | Up to 4% | 2% | 2% | 2% | None |
+
+Overstock and Bed Bath & Beyond held 2% on every reading. Crate & Barrel went from up to 15% on Cyber Monday to up to 4% on December 2. "Up to" means the top category at that store; most items earn less.
+
+## Home stores with a rate today
+
+Today's readings, December 2, 2026, for home and furniture stores in this site's daily list:
+
+| Store | Rakuten rate, Dec 2 |
+|---|---|
+| Crate & Barrel | Up to 4% |
+| Casper | 4% |
+| Mattress Firm | Up to 4% |
+| Ace Hardware | Up to 2% |
+| CB2 | Up to 2% |
+| Overstock | 2% |
+| Bed Bath & Beyond | 2% |
+| Ashley | 2% |
+| At Home | 2% |
+| La-Z-Boy | 2% |
+| Ruggable | 2% |
+| Brooklinen | 2% |
+| The Container Store | 2% |
+| Sur La Table | 2% |
+| Lowe's | 1% |
+| Wayfair | None |
+| Home Depot | None |
+| Pottery Barn | None |
+| Williams Sonoma | None |
+| West Elm | None |
+| World Market | None |
+| Kirkland's | None |
+
+Each store has its own terms and exclusions. Most were not read for this page; see [Rakuten at Lowe's](/rakuten-lowes-cash-back-how-it-works/), [Rakuten at Home Depot](/rakuten-home-depot-cash-back-how-it-works/), [Rakuten at Pottery Barn](/rakuten-pottery-barn-cash-back-how-it-works/) and [Rakuten at Williams Sonoma](/rakuten-williams-sonoma-cash-back-how-it-works/).
+
+## The "Stores that might interest you" list, then and now
+
+Rakuten's own Wayfair page lists other home stores beside the "No Cash Back" line. The same list was read on November 28 and on December 2, 2026:
+
+| Store on the Wayfair page | November 28 | December 2 |
 |---|---|---|
-| Bed Bath and Beyond | 2% | None shown |
-| Ashley | 2% | None shown |
-| Ruggable | 2% | None shown |
-| Raymour & Flanigan | 3% | 2% |
-| CB2 | Up to 3% | 2% |
 | Lowe's | Up to 6% | 1% |
-| Homary | 6% | 2.5% |
-| Albany Park | 7.5% | 2% |
 | At Home | 12% | 2% |
+| Albany Park | 7.5% | 2% |
+| Homary | 6% (was 2.5%) | 6% (was 2.5%) |
+| Raymour & Flanigan | 3% | 2% |
+| CB2 | Up to 3% | Up to 2% |
+| Ashley | 2% | 2% |
+| Ruggable | 2% | 2% |
+| Bed Bath and Beyond | 2% | 2% |
 
-Each store has its own terms and exclusions, which were not read for this page, except for Lowe's; see [Rakuten at Lowe's](/rakuten-lowes-cash-back-how-it-works/). [Rakuten at Home Depot](/rakuten-home-depot-cash-back-how-it-works/) covers the other large home store, which also showed no cash back that day.
+On December 2 the list also showed Aosom at 5.5%, Zoro at 4% (was 2%), Covers And All at 4%, SelectBlinds at 3.5%, Lighting New York at 3% and Songmics at 2.5%. Most of the raised rates of late November had ended by December 2; Homary's 6% was one of the few still marked as raised.
 
-A rate at another store helps only if the item and the delivered price are the same. On a large piece of furniture, a delivery fee or a price gap can outweigh the cash back. For scale, 2% on a $1,200 sofa is $24.00 and 6% is $72.00; 2% on a $200 rug is $4.00. Taxes and shipping do not count.
+## BeFrugal's reading for Wayfair
+
+BeFrugal is another cash back site with its own rates. This site read it on December 1 and December 2, 2026, and it showed no cash back for Wayfair on either day. At the same home stores BeFrugal's December 2 readings were different from Rakuten's:
+
+| Store | Rakuten, Dec 2 | BeFrugal, Dec 2 |
+|---|---|---|
+| Wayfair | None | None |
+| Home Depot | None | Up to 10.1% |
+| Overstock | 2% | 3% |
+| At Home | 2% | 3% |
+| Ace Hardware | Up to 2% | Up to 4% |
+| Lowe's | 1% | Up to 2% |
+| Ashley | 2% | 1% |
+| Bed Bath & Beyond | 2% | 1% |
+| CB2 | Up to 2% | 1% |
+| Pottery Barn | None | None |
+| Williams Sonoma | None | None |
+
+Neither site paid on Wayfair on either day read, so switching sites does not change a Wayfair order. For other stores, the two sites' rates move on their own; see [BeFrugal and Rakuten compared](/befrugal-vs-rakuten/).
+
+## Worked example at today's rates
+
+Take the same $800 sofa and a $200 rug, each priced the same at every store, before tax and shipping:
+
+| Where | Rate, Dec 2 | $800 sofa | $200 rug |
+|---|---|---|---|
+| Wayfair via Rakuten | None | $0 | $0 |
+| Lowe's via Rakuten | 1% | $8.00 | $2.00 |
+| Overstock via Rakuten | 2% | $16.00 | $4.00 |
+| Ashley via Rakuten | 2% | $16.00 | $4.00 |
+| Casper via Rakuten (mattress) | 4% | $32.00 | not applicable |
+
+So at today's rates the gap between Wayfair and a 2% store on an $800 sofa is $16. A delivery fee, a price difference or a sale price at Wayfair can easily be larger than that. Taxes and shipping do not earn cash back. "Up to" rates such as Crate & Barrel's up to 4% apply only to the top category, so a worked example at 4% would overstate most items there.
 
 ## What still works at Wayfair itself
 
-Rakuten cash back and card rewards are separate. A card that earns points or cash on the purchase still does, whatever the Rakuten page shows; see [stacking with card rewards](/rakuten-stack-with-credit-card-rewards/). Other portals set their own rates; none was checked for Wayfair on November 28, 2026. See [Rakuten and TopCashback](/rakuten-vs-topcashback/).
-
-## In stores
-
-Wayfair did not appear in the part of Rakuten's in-store offer list that loaded on November 28, 2026. The list stops at a "See More" button after about 20 stores, so this is not confirmed. See [how in-store cash back works](/rakuten-in-store-cash-back-how-it-works/).
+Rakuten cash back and card rewards are separate. A card that earns points or cash on the purchase still does, whatever Rakuten's page shows; see [stacking with card rewards](/rakuten-stack-with-credit-card-rewards/). Wayfair's own sales are the store's prices, not Rakuten cash back. Wayfair did not appear as an in-store offer on its Rakuten page; how linked-card offers work elsewhere is in [in-store cash back](/rakuten-in-store-cash-back-how-it-works/).
 
 ## If an offer returns
 
-The general rules would apply. Online purchases typically take 3 to 14 weeks to be confirmed, then are paid on the next of four dates a year. See [when Rakuten pays](/rakuten-when-do-you-get-paid/).
+The general rules would apply. Online purchases typically take weeks to move from pending to confirmed, and are then paid on Rakuten's next payment date; see [when Rakuten pays](/rakuten-when-do-you-get-paid/). To see on the morning it happens whether any store changed its rate, see [Rakuten rate changes today](/rakuten-cash-back-rate-changes-today/).
 
 ## Who should skip it
 
-- You are buying from Wayfair today and expect cash back. The page shows none.
-- You are delaying a purchase in the hope of a rate. None is promised, and sale prices can end.
-- You would pay more at another store only to earn 2%.
+- You are buying from Wayfair today and expect cash back. The page shows none, and has on every day read.
+- You are delaying a purchase in the hope of a Rakuten rate at Wayfair. None is promised, and sale prices can end.
+- You would pay more at another store only to earn 1% or 2%. On $800, 2% is $16.
+- You plan to use a Wayfair order to meet a new member's qualifying purchase. With no cash back, it does not count.
 
 ## Quick answers
 
 **Is Wayfair on Rakuten?**
-It has a page, but the page showed "No Cash Back" on November 28, 2026, and on every day read since November 22.
+It has a page, but on December 2, 2026 the page showed "No Cash Back", as on all 9 days read since November 24.
 
 **What is excluded at Wayfair?**
 No terms or exclusions are listed, because there is no offer. Every purchase earns nothing.
 
-**Will Wayfair have cash back on Cyber Monday?**
-Not confirmed. It showed none on Black Friday 2026 or the day after, and the page promises nothing.
+**Which home stores paid cash back on Rakuten today?**
+On December 2, 2026: Crate & Barrel up to 4%, Casper 4%, Overstock, Ashley and Bed Bath & Beyond 2%, and Lowe's 1%. Home Depot and Pottery Barn showed none.
 
 ## Not a Rakuten member yet
 
-Joining costs nothing; the one fee in the terms is covered in [is Rakuten free](/is-rakuten-free/). A new member gets one joining bonus, not two. [Welcome bonus or a friend's referral bonus](/rakuten-welcome-bonus-vs-referral-bonus/) compares the two offers.
+Joining costs nothing; the one fee in the terms is covered in [is Rakuten free](/is-rakuten-free/). The steps from joining to being paid are in [how Rakuten works, step by step](/how-does-rakuten-work-step-by-step/), and what counts toward the bonus is in [the $50 bonus](/rakuten-50-bonus-how-it-works/) and [what counts as a qualifying purchase](/rakuten-bonus-qualifying-purchase-what-counts/). A new member gets one joining bonus, not two; [welcome bonus or a friend's referral bonus](/rakuten-welcome-bonus-vs-referral-bonus/) compares them.
 
 ## Sources
 
 - [Rakuten: Wayfair store page](https://www.rakuten.com/wayfair.com)
-- [Rakuten: Wayfair store page, second address](https://www.rakuten.com/shop/wayfair)
+- [Rakuten: Lowe's store page](https://www.rakuten.com/lowes.com)
 - [Rakuten: In-store offers](https://www.rakuten.com/in-store)
 - [Rakuten: Why didn't I earn cash back?](https://www.rakuten.com/help/article/why-didnt-i-earn-cash-back-360036367393)
 - [Rakuten: When will I get paid?](https://www.rakuten.com/help/article/when-will-i-get-paid-360002117667)
+- [BeFrugal: Wayfair](https://www.befrugal.com/store/wayfair/)
 
 Stores at their highest rate today: https://itsworththefee.com/rakuten-stores-at-highest-rate-today/
 
@@ -28015,7 +29164,7 @@ If you hold an eligible Amex card you can take points in place of cash on the sa
 
 ## Things that reduce or delay a payment
 
-- A return, exchange or cancellation. Rakuten deducts the cash back for it.
+- A return, exchange or cancellation. Rakuten deducts the cash back for it. Worked examples, and what a return does to the new-member bonus, are on [what happens to cash back if you return a gift](/rakuten-cash-back-if-you-return-a-gift/).
 - A purchase that never tracked. Rakuten's terms give 90 days from the purchase to report it. See [what to do when cash back did not track](/rakuten-missing-cash-back-what-to-do/).
 - Long inactivity. After 12 months with no shopping trip, the terms allow a $5 monthly maintenance fee taken from the balance.
 
@@ -28884,6 +30033,74 @@ Rakuten says it is the base percentage set when the store joined, not necessaril
 - [Rakuten: Terms and conditions](https://www.rakuten.com/help/article/terms-conditions)
 - [Rakuten: Why didn't I earn cash back?](https://www.rakuten.com/help/article/why-didnt-i-earn-cash-back-360036367393)
 - [Worth the Fee: Rakuten rate readings (CSV)](https://itsworththefee.com/data/rakuten-rates.csv)
+
+---
+
+# When does the Rakuten $50 bonus offer end? December 31, 2026
+
+Source: https://itsworththefee.com/when-does-the-rakuten-50-bonus-offer-end/
+Facts checked: 2026-12-01
+Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
+
+The Rakuten $50 referral bonus offer ends for new sign-ups at 11:59 PM Pacific on December 31, 2026, under the offer terms read on December 1, 2026. That date is the last day to join on this offer, not the last day to shop: the qualifying purchases of at least $50 can be made in the 90 days after joining.
+
+This page is information, not financial advice. The button on this page is this site's own refer-a-friend link. If you join through it and qualify, the person who runs this site also gets a $50 bonus from Rakuten. The offer is for people who do not have a Rakuten account yet; it does nothing for existing members.
+
+## The dates in the offer terms
+
+| Date | What it is |
+|---|---|
+| October 1, 2026 | Start of the offer period for joining |
+| December 31, 2026, 11:59 PM Pacific | End of the offer period for joining |
+| 90 days from joining | Time to make qualifying purchases totaling at least $50 |
+| About March 1, 2027 | End of the 90 days for an account opened December 1, 2026 |
+| About March 31, 2027 | End of the 90 days for an account opened December 31, 2026 |
+
+Whether the day of joining counts as the first of the 90 days is not confirmed.
+
+## What the end date does and does not cover
+
+The offer period is a period for joining. Rakuten's referral FAQ says the new member gets "the bonus that was available on day of sign up." A person who joins on the last day, December 31, 2026, has until about March 31, 2027 to make the purchases.
+
+The end date does not move the payment. A bonus is confirmed at the same time as the cash back on the order that earned it, typically 3 to 14 weeks, and paid on Rakuten's next quarterly date; see [how the sign-up and referral bonuses work](/rakuten-50-bonus-how-it-works/).
+
+## Can it end or change before December 31
+
+The terms say the offer may be changed or ended at any time. The page a referral link opens states the amount before any details are given; on December 1, 2026 it said $50 when you spend $50. If the page a person lands on shows a different amount, that page is the one that applies.
+
+## What happens after December 31, 2026
+
+What Rakuten will offer to people who join after December 31, 2026 is not confirmed.
+
+A person who joins with no referral gets the welcome bonus shown on Rakuten's own pages that day. On December 1, 2026 Rakuten's Best Buy store page showed it as $10, after at least $25 of qualifying purchases within 90 days. That bonus has its own terms; whether it will be the same in January 2027 is not confirmed. The two are compared on [welcome bonus or referral bonus](/rakuten-welcome-bonus-vs-referral-bonus/).
+
+## What the date does not change
+
+The conditions are the same on the first day of the offer period and the last: a new member, located in the 50 United States or D.C., who pays for purchases that earn cash back. The steps are on [the Rakuten referral link in December 2026](/rakuten-referral-link-december-2026/), and whether the offer is real is on [is the Rakuten $50 bonus real](/is-the-rakuten-50-bonus-real/).
+
+## Who should skip it
+
+- Anyone who already has a Rakuten account. The end date makes no difference to an existing member.
+- Anyone living outside the 50 states and D.C.
+- Anyone who would buy $50 of things they do not need because a date is close.
+
+## Quick answers
+
+**When does the Rakuten $50 referral offer end?**
+The terms read on December 1, 2026 give an offer period for joining that ends December 31, 2026 at 11:59 PM Pacific.
+
+**Do the purchases have to be made by December 31, 2026?**
+No. The date is for joining. The qualifying purchases of at least $50 have 90 days from the day of joining.
+
+**Will Rakuten still offer $50 in January 2027?**
+Not confirmed. The terms say the offer may be changed or ended at any time.
+
+## Sources
+
+- [Rakuten: Refer-a-friend page and current offer terms](https://www.rakuten.com/referral)
+- [Rakuten: Refer-a-friend program FAQ](https://www.rakuten.com/help/article/referafriend-program-faq-360002117087)
+- [Rakuten: Welcome bonus terms](https://www.rakuten.com/help/article/welcome-bonus-terms)
+- [Rakuten: Best Buy store page (welcome bonus text)](https://www.rakuten.com/bestbuy.com)
 
 ---
 

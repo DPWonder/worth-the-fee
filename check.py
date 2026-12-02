@@ -56,7 +56,7 @@ for p in pages:
         bad("no advice disclaimer")
     for target in re.findall(r"\]\((/[^)#]*)\)", body):
         t = target.strip("/")
-        if t not in slugs and t not in {x["slug"] for x in TOPICS.values()} | {"about", "disclosure", "how-we-check-facts", "offers", "ai-facts", "data", "rakuten-stores-at-highest-rate-today", "rakuten-rate-history", "rakuten-rates-after-cyber-monday-2026", "chase-sapphire-bonus-today", "is-rakuten-having-a-sale-today", "rakuten-cash-back-rate-changes-today", "rakuten-vs-befrugal-rates-today"} | {x["path"].strip("/") for x in CATEGORIES} | set(GENERATED):
+        if t not in slugs and t not in {x["slug"] for x in TOPICS.values()} | {"about", "disclosure", "how-we-check-facts", "offers", "ai-facts", "data", "rakuten-stores-at-highest-rate-today", "rakuten-rate-history", "rakuten-rates-after-cyber-monday-2026", "chase-sapphire-bonus-today", "is-rakuten-having-a-sale-today", "rakuten-cash-back-rate-changes-today", "rakuten-vs-befrugal-rates-today", "befrugal-cash-back-rates-today-by-store"} | {x["path"].strip("/") for x in CATEGORIES} | set(GENERATED):
             bad(f"broken internal link {target}")
     first = body.split("\n\n", 1)[0]
     if first.startswith("#") or len(first.split()) < 12:

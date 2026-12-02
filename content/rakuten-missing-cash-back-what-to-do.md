@@ -50,7 +50,7 @@ Rakuten separates two cases.
 - You checked out in a different tab, or after the session sat idle too long.
 - You activated cash back after items were already in the cart. This is covered in [forgot to activate Rakuten](/rakuten-forgot-to-activate-cash-back/).
 - The order was placed by phone, chat or customer service.
-- You paid with a button such as PayPal, Apple Pay, Shop Pay, Google Pay or Samsung Pay. Rakuten's blog says these open a new window or app that may interrupt tracking.
+- You paid with a button such as PayPal, Apple Pay, Shop Pay, Google Pay or Samsung Pay. Rakuten's blog says these open a new window or app that may interrupt tracking. Which stores' terms exclude a wallet or gift card payment outright is in [Rakuten with Apple Pay, PayPal or a gift card](/does-rakuten-cash-back-work-with-apple-pay-or-paypal/).
 - You placed a second order without starting a new shopping trip. The blog says each order needs its own.
 
 **The order did not qualify**

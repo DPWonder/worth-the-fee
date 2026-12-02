@@ -68,7 +68,7 @@ If you hold an eligible Amex card you can take points in place of cash on the sa
 
 ## Things that reduce or delay a payment
 
-- A return, exchange or cancellation. Rakuten deducts the cash back for it.
+- A return, exchange or cancellation. Rakuten deducts the cash back for it. Worked examples, and what a return does to the new-member bonus, are on [what happens to cash back if you return a gift](/rakuten-cash-back-if-you-return-a-gift/).
 - A purchase that never tracked. Rakuten's terms give 90 days from the purchase to report it. See [what to do when cash back did not track](/rakuten-missing-cash-back-what-to-do/).
 - Long inactivity. After 12 months with no shopping trip, the terms allow a $5 monthly maintenance fee taken from the balance.
 

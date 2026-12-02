@@ -1,21 +1,39 @@
 ---
 title: Rakuten Apple cash back: is Apple on Rakuten, and what is excluded?
 slug: rakuten-apple-cash-back-how-it-works
-description: Yes, Apple is on Rakuten: 2% on Cyber Monday, November 30, 2026, only on accessories, refurbished, AppleCare+ and Beats. New iPhones and Macs earn nothing.
+description: Yes: 2% on December 2, 2026, as on all 9 days read since Nov 24, only on accessories, refurbished, AppleCare+ and Beats. New iPhones and Macs earn 0%.
 topic: rakuten
 cta: rakuten
-checked: 2026-11-30
+checked: 2026-12-02
 ---
 
-Yes, Apple is on Rakuten: 2% cash back on Cyber Monday, November 30, 2026, the same as on every morning this site has read it, and only for accessories, Apple Refurbished products, AppleCare+ and Beats. A new iPhone, Mac, iPad, Apple Watch or AirPods earns nothing, even on a day when 77 other tracked stores raised their rates.
+Yes, Apple is on Rakuten: 2% cash back on December 2, 2026, the same as on all 9 mornings this site has read it since November 24, and only on accessories, Apple Refurbished products, AppleCare+ and Beats. A new iPhone, Mac, iPad, Apple Watch or AirPods earns nothing.
 
-This page is information, not financial advice. Rates change daily, so check Apple's page on Rakuten on the day you buy. For this morning's headline rate here and at other stores, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
+This page is information, not financial advice. Rates change daily, so check Apple's page on Rakuten on the day you buy. For this morning's rates at every store this site reads, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/), and for electronics stores only, [Rakuten electronics cash back today](/rakuten-electronics-cash-back-today/).
+
+For a new Rakuten member, the joining offer is separate from Apple's rate: when checked on December 1, 2026, Rakuten's referral offer was a $50 bonus after joining and spending $50 on qualifying purchases within 90 days, and Rakuten's terms give December 31, 2026 as the last day to join on this offer.
+
+## What Rakuten's Apple page shows today
+
+Read on December 2, 2026:
+
+| Point | Apple on December 2, 2026 |
+|---|---|
+| Page title | "Apple Coupons, Promo Codes & 2% Cash Back - December 2026" |
+| Headline rate | 2% |
+| Rakuten's "was" label | None shown |
+| Categories listed | 8, all at 2% |
+| Posting time | "Cash Back will be automatically added to your Rakuten account today." |
+| Who pays | "Rakuten provides all Cash Back." (the terms) |
+| Page last edited | November 18, 2026 |
+
+"Was" is Rakuten's own label for a store's usual rate. With no "was" label, 2% is shown as Apple's ordinary rate, not a raised one.
 
 ## What earns and what does not
 
-Rakuten's terms for Apple say: "Cash Back is only available on Accessories, Apple Refurbished products, AppleCare+ and Beats."
+Rakuten's terms for Apple say cash back "is only available on Accessories, Apple Refurbished products, AppleCare+ and Beats."
 
-| Earned 2% on November 28, 2026 | Earned nothing |
+| Earned 2% on December 2, 2026 | Earned nothing |
 |---|---|
 | Apple Certified Refurbished | iPhone |
 | AirTag | Mac and MacBooks |
@@ -23,86 +41,122 @@ Rakuten's terms for Apple say: "Cash Back is only available on Accessories, Appl
 | Apple Watch bands | Apple Watch |
 | Mice and keyboards | AirPods |
 | Other accessories | HomePod, HomePod mini and Apple TV |
-| Beats by Dre | Apple Vision Pro |
-| AppleCare+ | Gift cards and gift wrap |
+| Beats by Dre | Apple Vision Pro and its accessories |
+| AppleCare+ (paid up front) | Gift cards (buying or redeeming) and gift wrap |
 
-Also excluded: Apple displays (Pro Display XDR and Studio Display), Apple Vision Pro accessories, redeeming a gift card, Apple Developer Programs, AppleCare+ and AppleCare One paid as a monthly subscription, resale orders, and orders through Apple's employee purchase, government or veterans and military stores. The terms also say Rakuten provides all of the cash back.
+Also excluded: Apple displays (Pro Display XDR and Studio Display), Apple Developer Programs, AppleCare+ paid as a monthly subscription, AppleCare One subscriptions, resale orders, and orders through Apple's Employee Purchase Program or its Government or Veterans and Military stores. The terms and categories were the same as on November 28, 2026, when this page last read them in full.
 
-## The rate, by date
+## Every reading of Apple, next to other electronics stores
 
-| Date read | Rate shown on Rakuten's Apple page |
+This site reads Rakuten's store pages every morning and keeps each reading. No other page shows this record side by side. The columns after Apple are the electronics stores read on all nine days.
+
+| Date read | Apple | Best Buy | Samsung | Lenovo | Sonos | HP | Newegg | What changed |
+|---|---|---|---|---|---|---|---|---|
+| Nov 24 | 2% | Up to 8% | Up to 6% | 2% | 2% | Up to 3% | 1% | First reading |
+| Nov 25 | 2% | Up to 6% | Up to 6% | 2% | 2% | Up to 3% | 1% | Best Buy down |
+| Nov 26 | 2% | Up to 6% | Up to 6% | 12% | 12% | Up to 3% | 1% | Lenovo and Sonos up |
+| Nov 27 (Black Friday) | 2% | Up to 6% | Up to 6% | 12% | 12% | Up to 3% | 1% | No change |
+| Nov 28 | 2% | Up to 6% | Up to 6% | 10% | 12% | Up to 3% | 1% | Lenovo down |
+| Nov 29 | 2% | Up to 6% | Up to 6% | 10% | 12% | Up to 3% | 1% | No change |
+| Nov 30 (Cyber Monday) | 2% | Up to 6% | Up to 6% | 15% | 2% | Up to 3% | 1% | Lenovo up, Sonos down |
+| Dec 1 | 2% | Up to 6% | Up to 6% | 10% | 2% | Up to 3% | 1% | Lenovo down |
+| Dec 2 | 2% | Up to 6% | Up to 6% | 2% | 6% | Up to 3% | 1% | Lenovo down, Sonos up |
+
+Apple's 2% did not move on any day, including Black Friday and Cyber Monday. The stores that did move were laptop and speaker makers, and by December 2 Lenovo was back at the 2% it showed on November 24. Waiting for a sale day did not raise Apple's rate in this record.
+
+## Electronics stores today
+
+Today's readings, December 2, 2026, for electronics stores in this site's daily list:
+
+| Store | Rakuten rate, Dec 2 |
 |---|---|
-| November 24, 2026 | 2% |
-| November 25, 2026 | 2% |
-| November 26, 2026 | 2% |
-| November 27, 2026 (Black Friday) | 2% |
-| November 28, 2026 | 2% |
-| November 29, 2026 | 2% |
-| November 30, 2026 (Cyber Monday) | 2% |
+| LG | 10% |
+| Best Buy | Up to 6% (Apple products excluded) |
+| Samsung | Up to 6% |
+| Sonos | 6% |
+| OtterBox | 3% |
+| Acer | 3% |
+| HP | Up to 3% |
+| Canon | Up to 2.5% |
+| Apple | 2% |
+| Sony | 2% |
+| JBL | 2% |
+| Adorama | 2% |
+| Logitech | 2% |
+| Garmin | 2% |
+| Lenovo | 2% |
+| Newegg | 1% |
+| Target | 1% |
+| GameStop | None |
 
-All eight categories listed on the page showed the same 2% on November 28, and no "was" rate was shown, so 2% looked like the ordinary rate, not a raised one. It did not move on Black Friday, when many other stores on Rakuten showed raised rates. Rakuten's Black Friday and Cyber Monday pages both name Apple, and the exclusions above still apply. It did not move on Cyber Monday either: on November 30 the page still showed 2% with no "was" label, while Rakuten's Cyber Monday page showed 15% at 600+ stores. See [which rates went up on Cyber Monday](/rakuten-rates-that-rose-on-cyber-monday-2026/), [Rakuten on Black Friday](/rakuten-black-friday-cash-back-2026/) and [Rakuten on Cyber Monday](/rakuten-cyber-monday-cash-back-2026/).
+Rakuten's own Apple page also listed, under "Stores that might interest you" on December 2, Anker at 4%, Tech for Less at 3%, Speck and Case-Mate at 2.5%, and mac of all trades at 2%. Each store has its own terms; most were not read for this page.
 
-The one deal listed on the page that day was a link to Apple refurbished products with a one-year warranty, not a code. The page showed no in-store offer for Apple; how linked-card offers work elsewhere is in [in-store cash back](/rakuten-in-store-cash-back-how-it-works/).
+## Apple products at other stores
 
-## The sums
+A higher rate at another store helps only if that store pays on Apple products. On December 2, 2026, Rakuten's Best Buy page said cash back "is not available on the PS5 Pro, Apple Products", naming iPhones, Apple Watch, MacBooks and AirPods, and listed Apple among excluded third-party sellers. Beats by Dr. Dre headphones are also excluded at Best Buy, while Apple's own page pays 2% on Beats.
 
-| Purchase | At 2% |
-|---|---|
-| $50 case | $1.00 |
-| $100 of accessories | $2.00 |
-| $200 Beats headphones | $4.00 |
-| $1,000 new Mac | $0 |
+One disagreement on the Best Buy page: its category list showed "All Other Laptops (including MacBooks)" at 4%, while its terms exclude Apple products, MacBooks included. The terms are the narrower reading, so a MacBook at Best Buy should be counted at $0 until the order shows otherwise. More in [Rakuten at Best Buy](/rakuten-best-buy-cash-back-how-it-works/).
 
-A mixed cart is where it gets less obvious. Buy a new Mac with a $100 keyboard and only the keyboard counts, so the order earns about $2.
+On November 28, 2026, the Rakuten listings for [Target](/rakuten-target-cash-back-how-it-works/) and [Kohl's](/rakuten-kohls-cash-back-how-it-works/) also excluded Apple products; they were not re-read for this page. Other phone and laptop makers set their own rules; see [Rakuten at Samsung](/rakuten-samsung-cash-back-how-it-works/) and [Rakuten at Sonos](/rakuten-sonos-cash-back-how-it-works/).
+
+## BeFrugal's reading for Apple
+
+BeFrugal, another cash back site, showed no cash back for Apple on December 1 and December 2, 2026, the two days this site read it. On Apple's own store, Rakuten's 2% was the only rate of the two.
+
+## Worked examples at today's 2%
+
+| Purchase at Apple | Eligible? | Cash back at 2% |
+|---|---|---|
+| $29 AirTag | Yes | $0.58 |
+| $50 case | Yes | $1.00 |
+| $99 Magic Keyboard | Yes (mice and keyboards) | $1.98 |
+| $199 AppleCare+ paid up front | Yes | $3.98 |
+| $250 Beats headphones | Yes | $5.00 |
+| $900 Apple Certified Refurbished item | Yes, per the terms | $18.00 |
+| $1,000 new Mac | No | $0 |
+| $249 AirPods | No | $0 |
+
+Prices here are round figures for the sums, not Apple's prices. A mixed cart is where it gets less obvious: a new $1,000 Mac with a $99 keyboard earns about $1.98, because only the keyboard counts. The same $99 keyboard with a $50 case earns $2.98. Taxes and shipping do not earn cash back.
 
 ## Refurbished products
 
-Refurbished is the one route to cash back on a larger Apple purchase. The terms include Apple Refurbished products and show Apple Certified Refurbished at 2%. On a $900 refurbished item that is $18.
-
-One caution. New Macs, iPads and iPhones are on the excluded list, and the terms as read do not spell out how the two rules meet for a refurbished Mac or iPad. The plain reading is that refurbished products qualify. It is not confirmed beyond that wording, so check the pending amount after the order.
+Refurbished is the one route to cash back on a larger Apple purchase. The terms include Apple Refurbished products, and the page lists Apple Certified Refurbished at 2%. Rakuten's page describes them as backed by a one-year warranty. The terms do not spell out how the refurbished rule meets the excluded list for a refurbished Mac or iPad; the plain reading is that refurbished products qualify, but it is not confirmed beyond that wording, so check the pending amount after the order.
 
 ## Limits and timing
 
-- **Unit limits.** The terms set lifetime limits: 6 units per model for iPhone, Mac, iPad, Watch, Vision, Apple TV and HomePod; 32 each of the AirTag 1-pack and AirTag accessories; 8 AirTag 4-packs; and 10 each of AirPods and other eligible accessories. The limits count purchases on Apple's website and in its app, and no reward is paid past the limit for a product.
-- **Posting.** Apple's listing says cash back is added to the Rakuten account the same day. It still has to move from pending to confirmed before it is paid; see [when Rakuten pays](/rakuten-when-do-you-get-paid/).
-- **Gift cards.** Buying an Apple gift card earns nothing. More on that in [gift cards and Rakuten](/rakuten-gift-cards-cash-back/).
-- **Other stores.** Apple products sold elsewhere follow that store's terms. On November 28, 2026, the Rakuten listings for [Best Buy](/rakuten-best-buy-cash-back-how-it-works/) (up to 6% that day), [Target](/rakuten-target-cash-back-how-it-works/) and [Kohl's](/rakuten-kohls-cash-back-how-it-works/) each excluded Apple products.
-- **Other phone and laptop makers.** Their own stores have different rules; see [Rakuten at Samsung](/rakuten-samsung-cash-back-how-it-works/).
+- **Lifetime unit limits.** Six units per model for iPhone, Mac, iPad, Watch, Vision, Apple TV and HomePod; 32 each of the AirTag 1-pack and AirTag accessories; 8 AirTag 4-packs; and 10 each of AirPods and other eligible accessories. They count purchases on Apple's website and app, and no reward is paid past the limit.
+- **Posting.** The page says cash back is added the same day. It still has to move from pending to confirmed; the page says a first payment can come "as soon as 15 days" after a first purchase, then quarterly. See [when Rakuten pays](/rakuten-when-do-you-get-paid/).
+- **Gift cards.** Buying or redeeming an Apple gift card earns nothing; see [gift cards and Rakuten](/rakuten-gift-cards-cash-back/).
+- **Trade-in and education pricing.** Rakuten's page mentions Apple's trade-in for iPhones, iPads, Apple Watches and Macs, and education pricing for college students. Whether either changes eligibility is not stated in the terms, so it is not confirmed.
 
-## How this fits with other savings
-
-Rakuten cash back comes on top of whatever the credit card earns on the purchase; see [stacking with card rewards](/rakuten-stack-with-credit-card-rewards/). Rakuten's page mentions Apple's trade-in credit and its education, military and government pricing. Government and veterans and military store orders are on the excluded list. Whether education pricing or a trade-in changes eligibility is not stated in the terms read, so it is not confirmed.
-
-If an eligible order shows nothing after two days, see [what to do about missing cash back](/rakuten-missing-cash-back-what-to-do/).
+Rakuten cash back comes on top of whatever the card earns; see [stacking with card rewards](/rakuten-stack-with-credit-card-rewards/). If an eligible order shows nothing after two days, see [missing cash back](/rakuten-missing-cash-back-what-to-do/). To see whether Apple's rate moved on a given morning, see [Rakuten rate changes today](/rakuten-cash-back-rate-changes-today/).
 
 ## Who should skip it
 
 - You are buying a new iPhone, Mac, iPad, Apple Watch or AirPods and nothing else. The order earns nothing.
 - You pay for AppleCare+ monthly. The subscription form is excluded.
 - You buy through an employee, government or veterans store. Those orders are excluded.
-- You are buying a gift card.
+- You expect a higher rate at Best Buy on Apple products. Its terms exclude them.
 
 ## Quick answers
 
 **Is Apple on Rakuten?**
-Yes. Apple was listed at 2% on November 28, 2026, for accessories, Apple Refurbished products, AppleCare+ and Beats only.
+Yes. Apple was listed at 2% on December 2, 2026, for accessories, Apple Refurbished products, AppleCare+ and Beats only.
 
 **Does a new iPhone earn Rakuten cash back at Apple?**
-No. iPhone was on the excluded list on November 28, 2026.
+No. iPhone was on the excluded list on December 2, 2026, and Best Buy's terms excluded iPhones too.
 
-**When is Apple cash back added?**
-The listing says the same day. It is paid on Rakuten's next quarterly date after it is confirmed.
+**Did Apple's Rakuten rate go up on Black Friday or Cyber Monday?**
+No. It showed 2% on all 9 days read from November 24 to December 2, 2026.
 
 ## Not a Rakuten member yet
 
-Joining costs nothing; the one fee in the terms is covered in [is Rakuten free](/is-rakuten-free/). A new member gets one joining bonus, not two. [Welcome bonus or a friend's referral bonus](/rakuten-welcome-bonus-vs-referral-bonus/) compares the two offers.
+Joining costs nothing; the one fee in the terms is covered in [is Rakuten free](/is-rakuten-free/). The steps from joining to being paid are in [how Rakuten works, step by step](/how-does-rakuten-work-step-by-step/), and what counts toward the bonus is in [the $50 bonus](/rakuten-50-bonus-how-it-works/) and [what counts as a qualifying purchase](/rakuten-bonus-qualifying-purchase-what-counts/). A new member gets one joining bonus, not two; [welcome bonus or a friend's referral bonus](/rakuten-welcome-bonus-vs-referral-bonus/) compares them.
 
 ## Sources
 
 - [Rakuten: Apple store page](https://www.rakuten.com/apple.com)
-- [Rakuten: Black Friday](https://www.rakuten.com/black-friday)
-- [Rakuten: Cyber Monday](https://www.rakuten.com/cyber-monday)
-- [Rakuten: Kohl's store page](https://www.rakuten.com/kohls.com)
 - [Rakuten: Best Buy store page](https://www.rakuten.com/bestbuy.com)
 - [Rakuten: Target store page](https://www.rakuten.com/target.com)
+- [Rakuten: Kohl's store page](https://www.rakuten.com/kohls.com)
 - [Rakuten: Checking the status of your cash back](https://www.rakuten.com/help/article/tracking-your-cash-back-360002117107)

@@ -77,7 +77,7 @@ Rakuten's terms for Kohl's, read on December 1, 2026, exclude:
 - The part of an order paid with Kohl's Cash
 - Purchases made with Masterpass, Visa Checkout or Apple Pay
 
-The last line is easy to miss. Paying with Apple Pay at checkout puts the order on the excluded list, so enter the card number the usual way. If an eligible order still shows nothing, see [what to do about missing cash back](/rakuten-missing-cash-back-what-to-do/).
+The last line is easy to miss. Paying with Apple Pay at checkout puts the order on the excluded list, so enter the card number the usual way. How other stores' Rakuten terms treat Apple Pay, PayPal and gift card payment is compared in [Rakuten with Apple Pay, PayPal or a gift card](/does-rakuten-cash-back-work-with-apple-pay-or-paypal/). If an eligible order still shows nothing, see [what to do about missing cash back](/rakuten-missing-cash-back-what-to-do/).
 
 Sephora at Kohl's is not on the exclusion list, and a Sephora sale at Kohl's was listed on the page at 2% on November 27. Whether a Sephora purchase earns Kohl's Cash is a separate Kohl's rule and is not confirmed. Sephora's own site is a different listing; see [Rakuten at Sephora](/rakuten-sephora-cash-back-how-it-works/).
 

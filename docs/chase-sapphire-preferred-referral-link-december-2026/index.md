@@ -48,6 +48,8 @@ On December 2, 2026 the two matched. They have differed before: in 2021 referral
 - Anyone at or over 5/24.
 - Anyone whose normal spending will not reach $5,000 in three months without extra purchases, or who would carry a balance to get there.
 
+The same reading for the other Sapphire card is on [Chase Sapphire Reserve referral link, December 2026](/chase-sapphire-reserve-referral-link-december-2026/).
+
 ## Quick answers
 
 **How many points is the Chase Sapphire Preferred referral bonus in December 2026?**
