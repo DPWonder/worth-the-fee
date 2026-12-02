@@ -9,6 +9,7 @@ Updated: each morning, after the reading at about 5 AM Pacific.
 | File | What it holds | Columns or fields | Newest reading |
 |---|---|---|---|
 | https://itsworththefee.com/data/befrugal-rates.csv | Every daily reading of BeFrugal's headline rate at the stores it lists. | date, store, rate | 2026-12-02 |
+| https://itsworththefee.com/data/capital-one-shopping-rates.csv | Every daily reading of Capital One Shopping's headline rewards rate at the stores read there. | date, store, rate | 2026-12-02 |
 | https://itsworththefee.com/data/card-offers.csv | Chase Sapphire welcome offers, by day. | date, card, source, points, spend, months | 2026-12-02 |
 | https://itsworththefee.com/data/highs.json | Stores whose Rakuten rate today equals the highest recorded for them (at least 5 readings, and the rate has varied). | store, rate, days_read, first_seen, at_this_rate_since, page | 2026-12-02 |
 | https://itsworththefee.com/data/latest.json | The newest reading of everything in one file. | rakuten_store_rates, rakuten_promotions, chase_sapphire_welcome_offers, befrugal_store_rates | 2026-12-02 |

@@ -177,7 +177,7 @@
  },
  "/data/": {
   "date": "2026-12-02",
-  "id": "c94de7103ed841024ffb24a18887ac088a98aa0a"
+  "id": "9f989368774d927a6571122958f82253b4c55269"
  },
  "/disclosure/": {
   "date": "2026-12-01",
@@ -298,6 +298,10 @@
  "/rakuten-vs-befrugal-rates-today/": {
   "date": "2026-12-02",
   "id": "7df60087ab6591f2f9c9c30de101372ac4eda096"
+ },
+ "/rakuten-vs-capital-one-shopping-rates-today/": {
+  "date": "2026-12-02",
+  "id": "12fccc870ce863b14fd76de1c1ab425c2265e977"
  },
  "/rakuten/": {
   "date": "2026-12-02",
