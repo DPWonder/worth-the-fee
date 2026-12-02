@@ -181,7 +181,11 @@ def faq(b, f, others):
     return [(page["q"], a1), q2, q3]
 
 
-def _how(rate):
+def _how(rate, store=None, terms=None):
+    t = (terms or {}).get(store)
+    if t:
+        up = "Top rate; some items earn less. " if rate.startswith("Up to") else ""
+        return f"{up}Rakuten's terms, read {date.fromisoformat(t[0]).strftime('%b %-d')}: {t[1]}."
     return 'Stated with "up to"' if rate.startswith("Up to") else ('Stated without "up to"' if rate.endswith("%") else "Not a percentage")
 
 
@@ -192,9 +196,10 @@ def _table(b, rows, day):
         sl = b.page_slug(store)
         return f'<a href="{b.BASE}{sl}/">{e(store)}</a>' if sl else e(store)
 
-    trs = "".join(f"<tr><td>{name(s)}</td><td>{e(r)}</td><td>{e(_how(r))}</td></tr>" for s, r, _ in rows)
+    terms = getattr(b, "STORE_TERMS", {})
+    trs = "".join(f"<tr><td>{name(s)}</td><td>{e(r)}</td><td>{e(_how(r, s, terms))}</td></tr>" for s, r, _ in rows)
     return (f'<div class="tablewrap"><table><thead><tr><th>Store</th><th>Rate on {date.fromisoformat(day).strftime("%b %-d")}</th>'
-            f'<th>"Up to" or not</th></tr></thead><tbody>{trs}</tbody></table></div>')
+            f'<th>Conditions we have read</th></tr></thead><tbody>{trs}</tbody></table></div>')
 
 
 def _md_table(rows):
@@ -243,7 +248,7 @@ def _page(b, f, others):
     body = f"""
 {disclosure}
 <div class="answer"><p>{e(f["s1"])}</p></div>
-<p>This page is information, not financial advice. It lists the headline rate read from each store's public page on rakuten.com once that morning and says nothing else about any store. A rate can change within a day, and the rate shown when you activate is the one that counts.</p>
+<p>This page is information, not financial advice. It lists the headline rate read from each store's public page on rakuten.com once that morning and, for the stores where it has been read, a condition from Rakuten's terms on that page with the day it was read. A rate can change within a day, and the rate shown when you activate is the one that counts.</p>
 <h2>{e(h2)}</h2>
 <p>{e(lead)}</p>
 {table}

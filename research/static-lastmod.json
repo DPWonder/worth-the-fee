@@ -271,6 +271,14 @@
   "date": "2026-12-02",
   "id": "d8f88d9eb15003c48020844ff749e802f0b9b3dd"
  },
+ "/rakuten-stores-at-10-percent-cash-back-today/": {
+  "date": "2026-12-02",
+  "id": "bdbbbb77d16cded4a45a43faa708f55bcf0e6bc1"
+ },
+ "/rakuten-stores-at-15-percent-cash-back-today/": {
+  "date": "2026-12-02",
+  "id": "f19f53f48049c484e2897f477c329029f4dc9d3e"
+ },
  "/rakuten-stores-at-highest-rate-today/": {
   "date": "2026-12-02",
   "id": "46ba7622dba98135ffab2038b2d50a589b4614d2"
@@ -278,6 +286,10 @@
  "/rakuten-travel-cash-back-today/": {
   "date": "2026-12-02",
   "id": "add02368c8a966a72e88b94b5ab64ec719956462"
+ },
+ "/rakuten-travel-sites-10-percent-or-more-today/": {
+  "date": "2026-12-02",
+  "id": "ba6f2bbdba5189f6a7d73626f4ba985a478c5341"
  },
  "/rakuten-vs-befrugal-rates-today/": {
   "date": "2026-12-02",
