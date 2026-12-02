@@ -1732,18 +1732,20 @@ def mini_cta(keys, store=None):
                                 if LINKS[k].get("top_link") else "")
         for k in keys if LINKS[k].get("top"))
     lead = tops or "Read the page first."
+    first = ""
     if bft:
-        # BeFrugal's headline rate for this store was the higher one this morning: both figures, and its button first.
-        lead = esc(bft[1]) + (" " + tops if tops else "")
-        links = (f'<a class="btn small" rel="sponsored nofollow" data-go="befrugal" data-pos="top" href="{BASE}go/befrugal/">'
-                 f'{esc(LINKS["befrugal"]["button"])}</a> ' + links)
+        # BeFrugal's headline rate for this store was the higher one this morning: its sentence and button come first, in a
+        # box of their own, so the "New to Rakuten?" line below sits beside the Rakuten button and no other.
+        first = (f'<p class="minicta nopay"><span>Referral link: we earn if you sign up. {esc(bft[1])}</span> '
+                 f'<a class="btn small" rel="sponsored nofollow" data-go="befrugal" data-pos="top" href="{BASE}go/befrugal/">'
+                 f'{esc(LINKS["befrugal"]["button"])}</a></p>')
     member = ""
     if list(keys) == ["rakuten"] and "topcashback" in LINKS and "befrugal" in LINKS and "capitaloneshopping" in LINKS:
         # Most people who land on a rate page already have Rakuten, and its bonus is for new members only.
         member = (f'<p class="fine member">Already a Rakuten member? Its bonus is for new members only. BeFrugal and Capital One Shopping are separate '
                   f'cash back sites you can still join and compare before you buy: '
                   f'<a rel="sponsored nofollow" data-go="befrugal" data-pos="member" href="{BASE}go/befrugal/">{esc(LINKS["befrugal"]["button"])}</a> or <a rel="sponsored nofollow" data-go="capitaloneshopping" data-pos="member" href="{BASE}go/capitaloneshopping/">{esc(LINKS["capitaloneshopping"]["button"])}</a>. Those are our referral links too; we earn if you join and earn cash back. Have an American Express card that earns Membership Rewards? Rakuten can pay you in points in place of cash: <a href="{BASE}rakuten-amex-points-worth-more-than-cash/">are the points worth more than the cash</a>.</p>')
-    return (f'<p class="minicta{" nopay" if bft else ""}"><span>Referral link{"s" if len(keys) > 1 or bft else ""}: we earn if you sign up. '
+    return (f'{first}<p class="minicta"><span>Referral link{"s" if len(keys) > 1 else ""}: we earn if you sign up. '
             f'{lead}</span> {links}</p>{"".join(pair_note(k) for k in keys)}{member}')
 
 
@@ -2905,11 +2907,15 @@ def build():
         if pg["cta"]:
             disclosure = (f'<p class="disclosure">This page contains a referral link. We earn points or cash if you sign up '
                           f'through it. <a href="{BASE}disclosure/">How we earn</a>.</p>')
+        stamp = f'Facts checked {nice}'
+        if sr and date.fromisoformat(sr[2]) > date.fromisoformat(str(pg.get("checked", sr[2]))):
+            # the rate at the top was read this morning; the rest of the page keeps the day it was last read
+            stamp = f'Rate read {date.fromisoformat(sr[2]).strftime("%B %-d, %Y")}. Other facts checked {nice}'
         content = (
             f'<div class="wrap narrow"><nav class="crumbs" aria-label="Breadcrumb"><a href="{BASE}">Home</a> <span>/</span> '
             f'<a href="{BASE}{topic["slug"]}/">{esc(topic["label"])}</a></nav>'
             f'<article class="prose"><h1>{esc(pg["title"])}</h1>'
-            f'<p class="meta"><span>Facts checked {nice}</span><span>{pg["minutes"]} min read</span>'
+            f'<p class="meta"><span>{stamp}</span><span>{pg["minutes"]} min read</span>'
             f'<span><a href="{BASE}how-we-check-facts/">How we check facts</a></span></p>'
             f'{disclosure}<div class="answer"><p class="eyebrow">The short answer</p>{answer_html}</div>{rate_line}{mini_cta(pg["cta"], store=sr or newest_reading(pg["slug"]))}{calc_link(pg)}'
             f'{body_html}{cta_html(pg["cta"])}'
@@ -2976,6 +2982,9 @@ def build():
 <p class="herocta"><a class="btn" href="{BASE}fee-calculator/">Try the annual fee calculator</a> <a class="btn" href="{BASE}rakuten-cash-back-rates-today-by-store/">Today's Rakuten rates at {TRACKED} stores</a></p>
 </div></section>
 {home_rates_html()}
+<section class="all homejoin"><div class="wrap narrow"><h2>New-member bonuses at the cash back sites</h2>
+<p>Each is the program's own stated offer on the day given, and each has its own steps and deadline. All compared in one table: <a href="{BASE}cash-back-sign-up-bonuses-compared/">which cash back site has the biggest sign-up bonus</a>.</p>
+{cta_html([k for k in ("rakuten", "capitaloneshopping", "befrugal") if k in LINKS])}</div></section>
 <section class="dailysec"><div class="wrap">{home_daily}</div></section>
 <section class="all hometopics"><div class="wrap"><h2>Every topic</h2>
 <div class="tgrid">{tcards}</div></div></section>
