@@ -352,6 +352,33 @@ def _link_in(b, built):
             f.write_text(page.replace(mark, mark + cards, 1))
 
 
+RAKUTEN_PAGES = ("rakuten-referral-link-december-2026", "rakuten-50-bonus-how-it-works", "is-the-rakuten-50-bonus-real")
+
+
+def _rakuten_today(b, rows=None):
+    """One dated line under the short answer of the Rakuten referral pages: what Rakuten's refer-a-friend page stated on
+    the newest day it was read, in its own words, and on how many days it has been read. Nothing in content/ is changed."""
+    mine = [r for r in (_rows(PROGRAMS) if rows is None else rows)
+            if r.get("program") == "Rakuten" and (r.get("bonus_as_stated") or "").strip()]
+    if not mine:
+        return
+    mine.sort(key=lambda r: r["date"])
+    r, days = mine[-1], len({x["date"] for x in mine})
+    same = len({x["bonus_as_stated"].strip() for x in mine}) == 1
+    hist = ("" if days < 2 else
+            f' It has been read on {days} days since {_long(mine[0]["date"])}' + (", with the same figure each day." if same else "."))
+    line = (f'<p class="readdaily">Read again on {_long(r["date"])}: Rakuten\'s refer-a-friend page stated the bonus as '
+            f'{html.escape(r["bonus_as_stated"].strip())}, in its words: "{html.escape((r.get("condition_as_stated") or "").strip())}"'
+            f'{hist} <a href="{b.BASE}data/{DATA_NAME}">Every reading</a>.</p>')
+    for slug in RAKUTEN_PAGES:
+        f = b.OUT / slug / "index.html"
+        if f.exists():
+            page = f.read_text()
+            m = ANSWER.search(page)
+            if m and "Read again on" not in page:
+                f.write_text(page[:m.end()] + line + page[m.end():])
+
+
 # ---- for build() ----
 
 def write_pages(build=None):
@@ -363,6 +390,7 @@ def write_pages(build=None):
     built = [(c, got) for c in BONUS_PAGES if (got := _bonus_page(b, c))]
     PAGE_PATHS[:] = [c["path"] for c, _ in built]
     _link_in(b, built)
+    _rakuten_today(b)
     return _compare(b, [c for c, _ in built]), _sapphire(b)
 
 
