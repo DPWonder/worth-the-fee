@@ -1,11 +1,11 @@
 # Rakuten CVS cash back: does it work, and what is excluded?
 
 Source: https://itsworththefee.com/rakuten-cvs-cash-back-how-it-works/
-Rate read from Rakuten: 2026-12-01
+Rate read from Rakuten: 2026-12-02
 Facts checked: 2026-11-25
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On December 1, 2026, Rakuten's page for CVS showed 10% cash back (10 Membership Rewards points per dollar if your Rakuten account is set to Amex points; our 8 daily readings since Nov 24 range from 3% to 12%). BeFrugal's page for CVS showed 10% cash back the same morning.
+On December 2, 2026, Rakuten's page for CVS showed 3% cash back (3 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the lowest of our 9 daily readings since Nov 24). BeFrugal's page for CVS showed 10% cash back the same morning.
 
 Yes, Rakuten pays cash back on online orders at CVS. On November 25, 2026, Rakuten's CVS page showed 3% cash back on all non-excluded items, with no raised rate. Prescriptions, orders placed through the CVS mobile app, gift cards and the part of an order paid with ExtraBucks earn nothing.
 

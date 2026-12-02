@@ -1,11 +1,11 @@
 # Rakuten Walgreens cash back: does it work, and what is excluded?
 
 Source: https://itsworththefee.com/rakuten-walgreens-cash-back-how-it-works/
-Rate read from Rakuten: 2026-12-01
+Rate read from Rakuten: 2026-12-02
 Facts checked: 2026-11-25
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On December 1, 2026, Rakuten's page for Walgreens showed 10% cash back (10 Membership Rewards points per dollar if your Rakuten account is set to Amex points; our 8 daily readings since Nov 24 range from 2% to 15%). BeFrugal's page for Walgreens showed 12% cash back the same morning.
+On December 2, 2026, Rakuten's page for Walgreens showed 2% cash back (2 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the lowest of our 9 daily readings since Nov 24). BeFrugal's page for Walgreens showed 8.5% cash back the same morning.
 
 Yes, Rakuten pays cash back at Walgreens. On November 25, 2026, Rakuten's Walgreens page showed 2% cash back, with no raised rate two days before Black Friday. Pharmacy, prescription drugs, gift cards and the part of an order paid with Walgreens rewards earn nothing.
 

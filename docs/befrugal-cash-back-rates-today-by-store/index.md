@@ -1,354 +1,354 @@
 # BeFrugal cash back rates today, by store
 
 Source: https://itsworththefee.com/befrugal-cash-back-rates-today-by-store/
-Rates read: 2026-12-01
+Rates read: 2026-12-02
 Publisher: Worth the Fee (independent; this page carries disclosed referral links)
 
-On December 1, 2026, BeFrugal's own store pages showed a headline cash back rate at 264 of the 324 stores read that morning. The highest was up to 50% at McAfee. BeFrugal's headline rate was higher than Rakuten's at 75 of the 162 stores read at both sites that morning. An "up to" rate is a ceiling: it applies to some items or categories only, and most earn less.
+On December 2, 2026, BeFrugal's own store pages showed a headline cash back rate at 264 of the 324 stores read that morning. The highest was up to 45% at McAfee and Temu. BeFrugal's headline rate was higher than Rakuten's at 155 of the 320 stores read at both sites that morning. An "up to" rate is a ceiling: it applies to some items or categories only, and most earn less.
 
 ## Highest BeFrugal cash back rates today
 
-The 10 highest headline rates among the 324 stores read on December 1, 2026, by rate and then by name. "Up to" means the rate applies to some items or categories only.
+The 10 highest headline rates among the 324 stores read on December 2, 2026, by rate and then by name. "Up to" means the rate applies to some items or categories only.
 
-1. McAfee: up to 50%
-2. NordVPN: 45%
-3. Temu: up to 45%
-4. Kate Spade: 25%
-5. Norton: 25%
-6. Kiehl's: 21%
-7. Ray-Ban: up to 21%
-8. 1-800-PetMeds: 20%
-9. Casper: up to 20%
-10. Shein: up to 20%
+1. McAfee: up to 45%
+2. Temu: up to 45%
+3. NordVPN: 40%
+4. Kiehl's: 21%
+5. Ray-Ban: up to 21%
+6. Kate Spade: 20%
+7. Norton: 20%
+8. Bluemercury: 16%
+9. Under Armour: 16%
+10. 1-800-PetMeds: 15.25%
 
-## BeFrugal's rate at every store read on December 1, 2026
+## BeFrugal's rate at every store read on December 2, 2026
 
-| Store | BeFrugal | Rakuten |
-|---|---|---|
-| McAfee | Up to 50% | Not read |
-| NordVPN | 45% | Not read |
-| Temu | Up to 45% | 2% |
-| Kate Spade | 25% | 20% |
-| Norton | 25% | Not read |
-| Kiehl's | 21% | 2% |
-| Ray-Ban | Up to 21% | Up to 10% |
-| 1-800-PetMeds | 20% | Not read |
-| Casper | Up to 20% | Not read |
-| Shein | Up to 20% | 10% |
-| Puma | Up to 18% | 10% |
-| Walmart | Up to 18% | None |
-| Men's Wearhouse | 17.5% | 17% |
-| EyeBuyDirect | Up to 17% | Not read |
-| Nectar | Up to 17% | Not read |
-| Bluemercury | 16% | 10% |
-| NYX Cosmetics | 16% | Not read |
-| Oakley | Up to 16% | Up to 10% |
-| Sunglass Hut | Up to 16% | Up to 10% |
-| Under Armour | 16% | 15% |
-| Viator | 16% | 11% |
-| iHerb | Up to 15% | 10% |
-| OtterBox | 15% | Not read |
-| Reebok | 15% | 4% |
-| TurboTax | 15% | 5% |
-| Udemy | 15% | Not read |
-| Lancome | 14% | Not read |
-| Teleflora | Up to 14% | Not read |
-| Estee Lauder | 13.5% | 10% |
-| 1-800-Flowers | 13% | 2% |
-| iRobot | Up to 13% | Not read |
-| LensCrafters | Up to 13% | None |
-| Mixbook | Up to 13% | Not read |
-| QVC | 13% | 2% |
-| Best Buy | Up to 12% | Up to 6% |
-| Eddie Bauer | 12% | 10% |
-| GetYourGuide | 12% | Not read |
-| Harry's | Up to 12% | Not read |
-| MAC Cosmetics | 12% | 10% |
-| Priceline | Up to 12% | Up to 10% |
-| Rosetta Stone | 12% | Not read |
-| Sam Edelman | 12% | Not read |
-| Trip.com | Up to 12% | Not read |
-| Walgreens | 12% | 10% |
-| 1-800 Contacts | Up to 11% | 4% |
-| Agoda | 11% | Not read |
-| Aldo | 11% | Not read |
-| AliExpress | Up to 11% | Not read |
-| Bloomingdale's | 11% | 10% |
-| Bombas | 11% | Not read |
-| Expedia | Up to 11% | Up to 10% |
-| Fenty Beauty | 11% | Not read |
-| Finish Line | 11% | 10% |
-| Groupon | Up to 11% | 10% |
-| HSN | 11% | 10% |
-| J.Crew Factory | 11% | Not read |
-| LG | 11% | Not read |
-| Saks Fifth Avenue | 11% | 10% |
-| Tarte | Up to 11% | 10% |
-| UGG | 11% | 10% |
-| Maurices | 10.5% | Not read |
-| Home Depot | Up to 10.1% | None |
-| Blue Apron | Up to 10% | Not read |
-| Booking.com | Up to 10% | Up to 8% |
-| Charlotte Tilbury | 10% | Not read |
-| CVS | 10% | 10% |
-| e.l.f. Cosmetics | 10% | Not read |
-| FTD | 10% | Not read |
-| JD Sports | 10% | 10% |
-| Nike | 10% | 10% |
-| Office Depot | Up to 10% | Up to 10% |
-| Orbitz | Up to 10% | Up to 3% |
-| ProFlowers | 10% | Not read |
-| Samsonite | 10% | Not read |
-| Sperry | 10% | Not read |
-| Vitamix | 10% | Not read |
-| Ace Hardware | Up to 9% | 10% |
-| Acer | 9% | 3% |
-| Advance Auto Parts | 9% | 2% |
-| American Eagle | 9% | Not read |
-| Athleta | 9% | 2% |
-| Backcountry | Up to 9% | 10% |
-| Banana Republic | 9% | 2% |
-| Belk | 9% | 10% |
-| Benefit Cosmetics | 9% | Not read |
-| Bobbi Brown | 9% | Not read |
-| Champs Sports | 9% | 10% |
-| Chico's | 9% | Not read |
-| Cole Haan | 9% | 10% |
-| Cricut | 9% | Not read |
-| Dermstore | Up to 9% | 10% |
-| Dickies | 9% | Not read |
-| Foot Locker | 9% | 10% |
-| Gap | 9% | 10% |
-| Gap Factory | 9% | Not read |
-| Golf Galaxy | 9% | Not read |
-| Guess | 9% | Not read |
-| Hey Dude | 9% | Not read |
-| Hotels.com | Up to 9% | Up to 10% |
-| IHG | Up to 9% | 10% |
-| La-Z-Boy | 9% | Not read |
-| Lands' End | 9% | 10% |
-| Lenovo | 9% | 10% |
-| Logitech | 9% | 2% |
-| Lucky Brand | 9% | Not read |
-| Michael Kors | 9% | 10% |
-| NFL Shop | 9% | Not read |
-| Old Navy | 9% | 2% |
-| Oriental Trading | 9% | Not read |
-| Rothy's | 9% | Not read |
-| Shipt | 9% | Not read |
-| Snapfish | Up to 9% | Not read |
-| Soma | 9% | Not read |
-| Staples | 9% | Up to 10% |
-| Steve Madden | 9% | 10% |
-| StubHub | 9% | 2% |
-| Sur La Table | 9% | Not read |
-| Swarovski | 9% | Not read |
-| The Bouqs | 9% | Not read |
-| Tillys | 9% | Not read |
-| Tommy Bahama | 9% | Not read |
-| Vivid Seats | Up to 9% | 10% |
-| White House Black Market | 9% | Not read |
-| Alamo | 8% | Not read |
-| Alo Yoga | 8% | Not read |
-| Asics | 8% | Not read |
-| ASOS | Up to 8% | 2% |
-| At Home | 8% | Not read |
-| Books-A-Million | 8% | Not read |
-| Cabela's | 8% | 10% |
-| Edible Arrangements | 8% | Not read |
-| Fanatics | 8% | 2% |
-| Hoka | 8% | 10% |
-| Jos. A. Bank | 8% | Not read |
-| Marriott | 8% | 3% |
-| Mattress Firm | 8% | Not read |
-| NBA Store | 8% | Not read |
-| Omaha Steaks | 8% | Not read |
-| Overstock | 8% | 2% |
-| Saatva | 8% | Not read |
-| Sam's Club | Up to 8% | Up to 10% |
-| Saucony | 8% | Not read |
-| Shari's Berries | 8% | Not read |
-| Shutterfly | Up to 8% | 2% |
-| Sony | 8% | Not read |
-| The Body Shop | 8% | Not read |
-| Tire Rack | 8% | Not read |
-| Torrid | 8% | 10% |
-| Zazzle | 8% | Not read |
-| Canon | Up to 7.5% | Not read |
-| GlassesUSA | 7.5% | Not read |
-| L'Occitane | 7.5% | Not read |
-| Macy's | 7.5% | 10% |
-| Sephora | 7.5% | 2% |
-| Academy Sports | 7% | 10% |
-| Avis | 7% | 2.5% |
-| Brooks Brothers | 7% | 10% |
-| Carhartt | 7% | Not read |
-| Carter's | 7% | 15% |
-| Clinique | 7% | 10% |
-| Crocs | 7% | 10% |
-| Disney Store | 7% | 10% |
-| DSW | Up to 7% | 10% |
-| Dyson | 7% | 10% |
-| Enterprise | 7% | Not read |
-| Godiva | 7% | Not read |
-| Hanna Andersson | 7% | 2% |
-| Harry & David | 7% | Not read |
-| Hobby Lobby | 7% | Not read |
-| Hydro Flask | 7% | Not read |
-| J.Jill | 7% | Not read |
-| KitchenAid | 7% | Not read |
-| Levi's | 7% | 10% |
-| Lids | 7% | Not read |
-| Lowe's | Up to 7% | Up to 6% |
-| Merrell | 7% | Not read |
-| Michaels | 7% | Not read |
-| National Car Rental | 7% | Not read |
-| Neiman Marcus | 7% | Up to 15% |
-| New Balance | 7% | 10% |
-| Petco | 7% | 10% |
-| PetSmart | 7% | 15% |
-| PGA Tour Superstore | Up to 7% | Not read |
-| Sally Beauty | 7% | Not read |
-| Samsung | 7% | Up to 6% |
-| Skechers | 7% | 15% |
-| Spirit Halloween | 7% | Not read |
-| The Container Store | 7% | Not read |
-| Ulta | 7% | 10% |
-| Vans | 7% | 2% |
-| Vineyard Vines | 7% | Not read |
-| Vistaprint | 7% | 10% |
-| Vrbo | 7% | Up to 10% |
-| Warby Parker | 7% | Not read |
-| Wrangler | 7% | Not read |
-| Zales | 7% | 10% |
-| Madewell | 6.5% | 2% |
-| Adorama | 6% | Not read |
-| Ann Taylor | 6% | 2% |
-| Anthropologie | 6% | Not read |
-| Ashley | 6% | 3% |
-| Bed Bath & Beyond | 6% | 2% |
-| Bonobos | 6% | Not read |
-| Callaway Golf | 6% | Not read |
-| CB2 | 6% | Not read |
-| Chewy | 6% | 10% |
-| Columbia | 6% | 2% |
-| Express | 6% | None |
-| Famous Footwear | 6% | 2% |
-| Farfetch | 6% | Not read |
-| GameStop | 6% | None |
-| GNC | 6% | 10% |
-| Hertz | 6% | None |
-| Janie and Jack | 6% | Not read |
-| JBL | 6% | Not read |
-| Kay Jewelers | 6% | Not read |
-| Kendra Scott | 6% | Not read |
-| Minted | 6% | Not read |
-| NARS | 6% | Not read |
-| Origins | 6% | Not read |
-| PacSun | 6% | Not read |
-| Quill | 6% | Not read |
-| SharkNinja | 6% | Not read |
-| Timberland | 6% | 10% |
-| Tory Burch | 6% | 12% |
-| Yankee Candle | 6% | Not read |
-| Jared | 5.5% | Not read |
-| Loft | 5.5% | 10% |
-| Best Western | 5% | 2% |
-| Calvin Klein | 5% | 2% |
-| HP | Up to 5% | Up to 3% |
-| J.Crew | 5% | 2% |
-| Journeys | 5% | 10% |
-| Keurig | 5% | Not read |
-| Kohl's | 5% | 2% |
-| L.L.Bean | 5% | 10% |
-| SeaWorld | 5% | Not read |
-| Travelocity | Up to 5% | Up to 3% |
-| Adidas | 4% | Up to 10% |
-| Dick's Sporting Goods | Up to 4% | 2% |
-| Lane Bryant | 4% | 10% |
-| LEGO | 4% | Up to 10% |
-| Shopbop | 4% | Not read |
-| Talbots | 4% | Not read |
-| Tommy Hilfiger | 4% | Not read |
-| Zappos | 4% | 10% |
-| JCPenney | 3% | None |
-| Tempur-Pedic | 3% | Not read |
-| Aerie | 2.5% | Not read |
-| Newegg | 2.5% | 1% |
-| Tractor Supply | 2% | 1% |
-| Tumi | 1% | Not read |
-| Target | 0.1% | 1% |
-| Verizon | Up to $150 | Up to $75 |
-| CheapOair | Up to $35 | Not read |
-| Stitch Fix | $25 | Not read |
-| Disney+ | Up to $15 | Not read |
-| HelloFresh | $10 | Not read |
-| Thrive Market | Up to $10 | Not read |
-| Instacart | $5 | 1% |
-| Mint Mobile | $5 | Not read |
-| Uber | $5 | Not read |
-| DoorDash | $3 | None |
-| Visible | $2 | Not read |
-| Abercrombie & Fitch | None | Not read |
-| Adobe | None | Not read |
-| Airbnb | None | Not read |
-| Apple | None | 2% |
-| AutoZone | None | None |
-| Bath & Body Works | None | None |
-| Blue Nile | None | Not read |
-| Bose | None | Not read |
-| Brooks Running | None | Not read |
-| Budget | None | 2.5% |
-| Build-A-Bear | None | Not read |
-| Clarks | None | Not read |
-| Coach | None | 2% |
-| Costco | None | None |
-| Crate & Barrel | None | Up to 10% |
-| Dillard's | None | None |
-| eBay | None | 1% |
-| Etsy | None | 1% |
-| Garmin | None | 2% |
-| Grubhub | None | Not read |
-| H&M | None | 2% |
-| H&R Block | None | Not read |
-| Hallmark | None | Not read |
-| Harbor Freight | None | Not read |
-| Hollister | None | 10% |
-| Hotwire | None | None |
-| IT Cosmetics | None | Not read |
-| JetBlue Vacations | None | Not read |
-| Kirkland's | None | Not read |
-| Lululemon | None | None |
-| Nordstrom | None | None |
-| Nordstrom Rack | None | 2% |
-| Pandora | None | Not read |
-| Paramount+ | None | Not read |
-| Pottery Barn | None | None |
-| Purple | None | Not read |
-| REI | None | None |
-| Revolve | None | Not read |
-| Saks Off 5th | None | None |
-| Sierra | None | Not read |
-| Sixt | None | Not read |
-| Sonos | None | 2% |
-| Southwest Airlines | None | Not read |
-| Stanley | None | Not read |
-| Sweetwater | None | Not read |
-| T-Mobile | None | Not read |
-| The Children's Place | None | Not read |
-| The North Face | None | 10% |
-| The Vitamin Shoppe | None | 2% |
-| ThriftBooks | None | Not read |
-| Ticketmaster | None | Up to 3% |
-| Tripadvisor | None | 4% |
-| Uniqlo | None | Not read |
-| Victoria's Secret | None | 2% |
-| Wayfair | None | None |
-| West Elm | None | Not read |
-| Williams Sonoma | None | None |
-| World Market | None | None |
-| Wyndham | None | None |
-| Zumiez | None | Not read |
+| Store | BeFrugal | BeFrugal, reading before | Rakuten |
+|---|---|---|---|
+| McAfee | Up to 45% | Up to 50% | 70% |
+| Temu | Up to 45% | Up to 45% | 2% |
+| NordVPN | 40% | 45% | 95% |
+| Kiehl's | 21% | 21% | 2% |
+| Ray-Ban | Up to 21% | Up to 21% | Up to 4% |
+| Kate Spade | 20% | 25% | 10% |
+| Norton | 20% | 25% | 20% |
+| Bluemercury | 16% | 16% | 4% |
+| Under Armour | 16% | 16% | 15% |
+| 1-800-PetMeds | 15.25% | 20% | 6% |
+| Casper | Up to 15% | Up to 20% | 4% |
+| Shein | Up to 15% | Up to 20% | 3% |
+| Puma | Up to 13% | Up to 18% | 3% |
+| Best Buy | Up to 12% | Up to 12% | Up to 6% |
+| EyeBuyDirect | Up to 12% | Up to 17% | Up to 5% |
+| MAC Cosmetics | 12% | 12% | 8% |
+| Nectar | Up to 12% | Up to 17% | 5% |
+| Walmart | Up to 12% | Up to 18% | None |
+| Bloomingdale's | 11% | 11% | 2% |
+| Bombas | 11% | 11% | 2% |
+| Finish Line | 11% | 11% | 8% |
+| Groupon | Up to 11% | Up to 11% | 2% |
+| J.Crew Factory | 11% | 11% | 2% |
+| NYX Cosmetics | 11% | 16% | 4% |
+| Oakley | Up to 11% | Up to 16% | Up to 4% |
+| Saks Fifth Avenue | 11% | 11% | 2% |
+| Sunglass Hut | Up to 11% | Up to 16% | Up to 4% |
+| Swarovski | 11% | 9% | 2% |
+| UGG | 11% | 11% | 2% |
+| Maurices | 10.5% | 10.5% | 2% |
+| Home Depot | Up to 10.1% | Up to 10.1% | None |
+| OtterBox | 10.1% | 15% | 3% |
+| Booking.com | Up to 10% | Up to 10% | Up to 5% |
+| CVS | 10% | 10% | 3% |
+| Estee Lauder | 10% | 13.5% | 3% |
+| iHerb | Up to 10% | Up to 15% | 2% |
+| Reebok | 10% | 15% | 4% |
+| TurboTax | 10% | 15% | 5% |
+| Udemy | 10% | 15% | 5% |
+| Viator | 10% | 16% | 11% |
+| Teleflora | Up to 9% | Up to 14% | 22% |
+| Walgreens | 8.5% | 12% | 2% |
+| 1-800-Flowers | 8% | 13% | 2% |
+| iRobot | Up to 8% | Up to 13% | 2% |
+| LensCrafters | Up to 8% | Up to 13% | 8% |
+| Mixbook | Up to 8% | Up to 13% | 4% |
+| Nike | 8% | 10% | 6% |
+| QVC | 8% | 13% | 2% |
+| Sam's Club | Up to 8% | Up to 8% | Up to 8% |
+| Macy's | 7.5% | 7.5% | 6% |
+| Eddie Bauer | 7% | 12% | 2% |
+| GetYourGuide | 7% | 12% | 2% |
+| Harry's | Up to 7% | Up to 12% | 3.5% |
+| Rosetta Stone | 7% | 12% | 2% |
+| Sam Edelman | 7% | 12% | 3% |
+| Samsung | 7% | 7% | Up to 6% |
+| Trip.com | Up to 7% | Up to 12% | Up to 5% |
+| Aldo | 6.16% | 11% | 2% |
+| Fenty Beauty | 6.1% | 11% | 2% |
+| 1-800 Contacts | Up to 6% | Up to 11% | 4% |
+| Agoda | 6% | 11% | 3% |
+| AliExpress | Up to 6% | Up to 11% | 18% |
+| Anthropologie | 6% | 6% | Not read |
+| Columbia | 6% | 6% | 2% |
+| Expedia | Up to 6% | Up to 11% | Up to 3% |
+| Hertz | 6% | 6% | None |
+| HSN | 6% | 11% | 2% |
+| LG | 6% | 11% | 10% |
+| Priceline | Up to 6% | Up to 12% | Up to 8% |
+| Tarte | Up to 6% | Up to 11% | 4% |
+| Samsonite | 5.15% | 10% | 2.5% |
+| Blue Apron | Up to 5% | Up to 10% | 20% |
+| Calvin Klein | 5% | 5% | 2% |
+| Charlotte Tilbury | 5% | 10% | 2% |
+| e.l.f. Cosmetics | 5% | 10% | 10% |
+| FTD | 5% | 10% | 15% |
+| HP | Up to 5% | Up to 5% | Up to 3% |
+| J.Crew | 5% | 5% | 2% |
+| JD Sports | 5% | 10% | 3% |
+| Journeys | 5% | 5% | 3% |
+| L.L.Bean | 5% | 5% | 2% |
+| Men's Wearhouse | 5% | 17.5% | 2.5% |
+| Office Depot | Up to 5% | Up to 10% | 2% |
+| Orbitz | Up to 5% | Up to 10% | Up to 3% |
+| ProFlowers | 5% | 10% | 15% |
+| Sephora | 5% | 7.5% | 2% |
+| Sperry | 5% | 10% | 4% |
+| Travelocity | Up to 5% | Up to 5% | Up to 3% |
+| Vitamix | 5% | 10% | 4.5% |
+| Cricut | 4.14% | 9% | 2% |
+| La-Z-Boy | 4.14% | 9% | 2% |
+| Lucky Brand | 4.14% | 9% | 2% |
+| Rothy's | 4.14% | 9% | 2% |
+| Sur La Table | 4.14% | 9% | 2% |
+| Tillys | 4.14% | 9% | 2% |
+| Tommy Bahama | 4.14% | 9% | 2% |
+| Ace Hardware | Up to 4% | Up to 9% | Up to 2% |
+| Acer | 4% | 9% | 3% |
+| Adidas | 4% | 4% | Up to 4% |
+| Advance Auto Parts | 4% | 9% | 2% |
+| American Eagle | 4% | 9% | 2% |
+| Athleta | 4% | 9% | 2% |
+| Backcountry | Up to 4% | Up to 9% | 3% |
+| Banana Republic | 4% | 9% | 2% |
+| Belk | 4% | 9% | 2% |
+| Benefit Cosmetics | 4% | 9% | 2% |
+| Bobbi Brown | 4% | 9% | 10% |
+| Champs Sports | 4% | 9% | 3% |
+| Chico's | 4% | 9% | 2% |
+| Cole Haan | 4% | 9% | 2% |
+| Dermstore | Up to 4% | Up to 9% | 6% |
+| Dickies | 4% | 9% | 2% |
+| Foot Locker | 4% | 9% | 6% |
+| Gap | 4% | 9% | 2% |
+| Gap Factory | 4% | 9% | 2% |
+| Golf Galaxy | 4% | 9% | 10% |
+| Guess | 4% | 9% | 2% |
+| Hey Dude | 4% | 9% | 6% |
+| Hotels.com | Up to 4% | Up to 9% | Up to 3% |
+| IHG | Up to 4% | Up to 9% | Up to 5% |
+| Lands' End | 4% | 9% | 2% |
+| Lane Bryant | 4% | 4% | 2% |
+| Lenovo | 4% | 9% | 2% |
+| Logitech | 4% | 9% | 2% |
+| Michael Kors | 4% | 9% | 10% |
+| NFL Shop | 4% | 9% | 2% |
+| Old Navy | 4% | 9% | 2% |
+| Oriental Trading | 4% | 9% | 2% |
+| Shipt | 4% | 9% | Up to 5% |
+| Snapfish | Up to 4% | Up to 9% | 4% |
+| Soma | 4% | 9% | 2% |
+| Staples | 4% | 9% | 2% |
+| Steve Madden | 4% | 9% | 6% |
+| StubHub | 4% | 9% | 5% |
+| The Bouqs | 4% | 9% | 4% |
+| Tommy Hilfiger | 4% | 4% | 2% |
+| Vivid Seats | Up to 4% | Up to 9% | 2% |
+| White House Black Market | 4% | 9% | 2% |
+| Zappos | 4% | 4% | 2% |
+| Asics | 3.13% | 8% | 3% |
+| Edible Arrangements | 3.13% | 8% | 2% |
+| Jos. A. Bank | 3.13% | 8% | 2.5% |
+| Saucony | 3.13% | 8% | 2% |
+| SeaWorld | 3.13% | 5% | 2% |
+| Tire Rack | 3.13% | 8% | 3% |
+| Torrid | 3.13% | 8% | 2% |
+| Books-A-Million | 3.1% | 8% | 2% |
+| Alamo | 3% | 8% | None |
+| Alo Yoga | 3% | 8% | 2% |
+| ASOS | Up to 3% | Up to 8% | 2% |
+| At Home | 3% | 8% | 2% |
+| Best Western | 3% | 5% | 2% |
+| Cabela's | 3% | 8% | 3% |
+| Fanatics | 3% | 8% | 2% |
+| Hoka | 3% | 8% | 3% |
+| J.Jill | 3% | 7% | 2% |
+| JCPenney | 3% | 3% | None |
+| LEGO | 3% | 4% | Up to 2.5% |
+| Marriott | 3% | 8% | 3% |
+| Mattress Firm | 3% | 8% | Up to 4% |
+| NBA Store | 3% | 8% | 2% |
+| Omaha Steaks | 3% | 8% | 4% |
+| Overstock | 3% | 8% | 2% |
+| Saatva | 3% | 8% | 2% |
+| Shari's Berries | 3% | 8% | 2% |
+| Shutterfly | Up to 3% | Up to 8% | 4% |
+| Sony | 3% | 8% | 2% |
+| Tempur-Pedic | 3% | 3% | 3% |
+| The Body Shop | 3% | 8% | 4% |
+| Zazzle | 3% | 8% | 2% |
+| GlassesUSA | 2.62% | 7.5% | 2.5% |
+| Canon | Up to 2.5% | Up to 7.5% | Up to 2.5% |
+| L'Occitane | 2.5% | 7.5% | 4% |
+| Newegg | 2.5% | 2.5% | 1% |
+| Keurig | 2.4% | 5% | 2% |
+| Godiva | 2.12% | 7% | 10% |
+| Spirit Halloween | 2.12% | 7% | None |
+| Vineyard Vines | 2.12% | 7% | 2% |
+| Warby Parker | 2.12% | 7% | 2% |
+| Zales | 2.12% | 7% | 2% |
+| Brooks Brothers | 2.1% | 7% | 2% |
+| Dyson | 2.1% | 7% | 1% |
+| Hanna Andersson | 2.1% | 7% | 2% |
+| Hobby Lobby | 2.1% | 7% | 2% |
+| Lids | 2.1% | 7% | 2% |
+| The Container Store | 2.1% | 7% | 2% |
+| Academy Sports | 2% | 7% | 2% |
+| Avis | 2% | 7% | 2.5% |
+| Carhartt | 2% | 7% | 2% |
+| Carter's | 2% | 7% | 6% |
+| Clinique | 2% | 7% | 8% |
+| Crocs | 2% | 7% | 3% |
+| Dick's Sporting Goods | Up to 2% | Up to 4% | 2% |
+| Disney Store | 2% | 7% | 2% |
+| DSW | Up to 2% | Up to 7% | 2% |
+| Enterprise | 2% | 7% | None |
+| Harry & David | 2% | 7% | 2.5% |
+| Hydro Flask | 2% | 7% | 3% |
+| KitchenAid | 2% | 7% | 3% |
+| Kohl's | 2% | 5% | 2% |
+| Lancome | 2% | 14% | 2% |
+| Levi's | 2% | 7% | 2% |
+| Lowe's | Up to 2% | Up to 7% | 1% |
+| Merrell | 2% | 7% | 3% |
+| Michaels | 2% | 7% | Not read |
+| National Car Rental | 2% | 7% | None |
+| Neiman Marcus | 2% | 7% | Up to 20% |
+| New Balance | 2% | 7% | 3% |
+| Petco | 2% | 7% | 2% |
+| PetSmart | 2% | 7% | 10% |
+| PGA Tour Superstore | Up to 2% | Up to 7% | 2% |
+| Sally Beauty | 2% | 7% | 2% |
+| Skechers | 2% | 7% | 3% |
+| Talbots | 2% | 4% | 2% |
+| Tractor Supply | 2% | 2% | 1% |
+| Ulta | 2% | 7% | 2% |
+| Vans | 2% | 7% | 2% |
+| Vistaprint | 2% | 7% | 2% |
+| Vrbo | 2% | 7% | 3% |
+| Wrangler | 2% | 7% | 2% |
+| Madewell | 1.5% | 6.5% | 2% |
+| Aerie | 1.11% | 2.5% | 2% |
+| Ann Taylor | 1.11% | 6% | 2% |
+| Famous Footwear | 1.11% | 6% | 2% |
+| Kendra Scott | 1.11% | 6% | 3% |
+| PacSun | 1.11% | 6% | 2% |
+| Tumi | 1.11% | 1% | 2% |
+| Adorama | 1% | 6% | 2% |
+| Ashley | 1% | 6% | 2% |
+| Bed Bath & Beyond | 1% | 6% | 2% |
+| Bonobos | 1% | 6% | 2% |
+| Callaway Golf | 1% | 6% | 3% |
+| CB2 | 1% | 6% | Up to 2% |
+| Chewy | 1% | 6% | 4% |
+| Express | 1% | 6% | None |
+| Farfetch | 1% | 6% | 3% |
+| GameStop | 1% | 6% | None |
+| GNC | 1% | 6% | 2% |
+| Janie and Jack | 1% | 6% | 2% |
+| JBL | 1% | 6% | 2% |
+| Kay Jewelers | 1% | 6% | 4% |
+| Minted | 1% | 6% | 2% |
+| NARS | 1% | 6% | 4% |
+| Origins | 1% | 6% | 8% |
+| Quill | 1% | 6% | 2% |
+| SharkNinja | 1% | 6% | 2% |
+| Shopbop | 1% | 4% | 2% |
+| Timberland | 1% | 6% | 2% |
+| Tory Burch | 1% | 6% | 2% |
+| Yankee Candle | 1% | 6% | None |
+| Jared | 0.5% | 5.5% | 2% |
+| Loft | 0.5% | 5.5% | 2% |
+| Target | 0.1% | 0.1% | 1% |
+| Verizon | Up to $150 | Up to $150 | Up to $75 |
+| CheapOair | Up to $35 | Up to $35 | Up to $15 |
+| Stitch Fix | $25 | $25 | Up to 2% |
+| Disney+ | Up to $15 | Up to $15 | Up to $15 |
+| HelloFresh | $10 | $10 | $15 |
+| Thrive Market | Up to $10 | Up to $10 | Up to $7.50 |
+| Instacart | $5 | $5 | 1% |
+| Mint Mobile | $5 | $5 | Up to $10 |
+| Uber | $5 | $5 | Not read |
+| DoorDash | $3 | $3 | None |
+| Visible | $2 | $2 | $20 |
+| Abercrombie & Fitch | None | None | 2% |
+| Adobe | None | None | None |
+| Airbnb | None | None | None |
+| Apple | None | None | 2% |
+| AutoZone | None | None | None |
+| Bath & Body Works | None | None | None |
+| Blue Nile | None | None | None |
+| Bose | None | None | Not read |
+| Brooks Running | None | None | 2% |
+| Budget | None | None | 2.5% |
+| Build-A-Bear | None | None | 2% |
+| Clarks | None | None | 2% |
+| Coach | None | None | 2% |
+| Costco | None | None | None |
+| Crate & Barrel | None | None | Up to 4% |
+| Dillard's | None | None | None |
+| eBay | None | None | 1% |
+| Etsy | None | None | 1% |
+| Garmin | None | None | 2% |
+| Grubhub | None | None | Up to 4% |
+| H&M | None | None | 2% |
+| H&R Block | None | None | None |
+| Hallmark | None | None | None |
+| Harbor Freight | None | None | None |
+| Hollister | None | None | 2% |
+| Hotwire | None | None | None |
+| IT Cosmetics | None | None | None |
+| JetBlue Vacations | None | None | 1% |
+| Kirkland's | None | None | None |
+| Lululemon | None | None | None |
+| Nordstrom | None | None | None |
+| Nordstrom Rack | None | None | 2% |
+| Pandora | None | None | 2% |
+| Paramount+ | None | None | Up to $4.50 |
+| Pottery Barn | None | None | None |
+| Purple | None | None | 2% |
+| REI | None | None | None |
+| Revolve | None | None | None |
+| Saks Off 5th | None | None | None |
+| Sierra | None | None | None |
+| Sixt | None | None | 4% |
+| Sonos | None | None | 6% |
+| Southwest Airlines | None | None | None |
+| Stanley | None | None | 2% |
+| Sweetwater | None | None | 2% |
+| T-Mobile | None | None | None |
+| The Children's Place | None | None | None |
+| The North Face | None | None | 2% |
+| The Vitamin Shoppe | None | None | 2% |
+| ThriftBooks | None | None | 2% |
+| Ticketmaster | None | None | Up to 3% |
+| Tripadvisor | None | None | 4% |
+| Uniqlo | None | None | 2% |
+| Victoria's Secret | None | None | 2% |
+| Wayfair | None | None | None |
+| West Elm | None | None | None |
+| Williams Sonoma | None | None | None |
+| World Market | None | None | None |
+| Wyndham | None | None | None |
+| Zumiez | None | None | None |
 
 ## One page per store
 
@@ -387,32 +387,32 @@ The 10 highest headline rates among the 324 stores read on December 1, 2026, by 
 
 - Temu: BeFrugal up to 45%, Rakuten 2%
 - Kiehl's: BeFrugal 21%, Rakuten 2%
-- Walmart: BeFrugal up to 18%, Rakuten none
-- LensCrafters: BeFrugal up to 13%, Rakuten none
-- 1-800-Flowers: BeFrugal 13%, Rakuten 2%
-- QVC: BeFrugal 13%, Rakuten 2%
-- Ray-Ban: BeFrugal up to 21%, Rakuten up to 10%
-- Reebok: BeFrugal 15%, Rakuten 4%
+- Ray-Ban: BeFrugal up to 21%, Rakuten up to 4%
+- Bluemercury: BeFrugal 16%, Rakuten 4%
+- Shein: BeFrugal up to 15%, Rakuten 3%
+- Walmart: BeFrugal up to 12%, Rakuten none
+- Casper: BeFrugal up to 15%, Rakuten 4%
 - Home Depot: BeFrugal up to 10.1%, Rakuten none
-- Shein: BeFrugal up to 20%, Rakuten 10%
-- TurboTax: BeFrugal 15%, Rakuten 5%
-- Puma: BeFrugal up to 18%, Rakuten 10%
-- 1-800 Contacts: BeFrugal up to 11%, Rakuten 4%
-- Advance Auto Parts: BeFrugal 9%, Rakuten 2%
-- Athleta: BeFrugal 9%, Rakuten 2%
+- Kate Spade: BeFrugal 20%, Rakuten 10%
+- Puma: BeFrugal up to 13%, Rakuten 3%
+- 1-800-PetMeds: BeFrugal 15.25%, Rakuten 6%
+- Bloomingdale's: BeFrugal 11%, Rakuten 2%
+- Bombas: BeFrugal 11%, Rakuten 2%
+- Groupon: BeFrugal up to 11%, Rakuten 2%
+- J.Crew Factory: BeFrugal 11%, Rakuten 2%
 
 Every store read at both sites: https://itsworththefee.com/rakuten-vs-befrugal-rates-today/
 
 ## Quick answers
 
 **Which store has the highest BeFrugal cash back rate today?**
-On December 1, 2026, the highest headline rate read on BeFrugal's store pages was up to 50%, at McAfee. "Up to" means that rate applies to some items only. BeFrugal showed a rate at 264 of the 324 stores read; the rest showed no cash back.
+On December 2, 2026, the highest headline rate read on BeFrugal's store pages was up to 45%, at McAfee and Temu. "Up to" means that rate applies to some items only. BeFrugal showed a rate at 264 of the 324 stores read; the rest showed no cash back.
 
 **At how many stores does BeFrugal show more cash back than Rakuten today?**
-On December 1, 2026, BeFrugal's headline rate was higher than Rakuten's at 75 of the 162 stores read at both sites. Rakuten's was higher at 67, and 18 were the same; the other 2 showed a dollar amount and were not compared. Many of these are "up to" rates, which apply to some items only.
+On December 2, 2026, BeFrugal's headline rate was higher than Rakuten's at 155 of the 320 stores read at both sites. Rakuten's was higher at 100, and 56 were the same; the other 9 showed a dollar amount and were not compared. Many of these are "up to" rates, which apply to some items only.
 
 **How often are BeFrugal's rates read for this page?**
-Once a day, in the morning Pacific time. A script opens each store's public page on befrugal.com, one page at a time, and records the headline rate it states. The newest reading is from December 1, 2026. A rate can change within a day, so the rate BeFrugal shows when you activate is the one that counts.
+Once a day, in the morning Pacific time. A script opens each store's public page on befrugal.com, one page at a time, and records the headline rate it states. The newest reading is from December 2, 2026. A rate can change within a day, so the rate BeFrugal shows when you activate is the one that counts.
 
 ## Sources
 

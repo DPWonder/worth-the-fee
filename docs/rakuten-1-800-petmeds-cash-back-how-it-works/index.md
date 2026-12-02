@@ -1,0 +1,29 @@
+# Rakuten 1-800-PetMeds cash back today: 6%
+
+Source: https://itsworththefee.com/rakuten-1-800-petmeds-cash-back-how-it-works/
+Rates read: 2026-12-02
+Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
+
+On December 2, 2026, Rakuten's page for 1-800-PetMeds showed 6% cash back. That is our first reading of this store. BeFrugal's page for 1-800-PetMeds showed 15.25% cash back the same morning.
+
+## Every reading of 1-800-PetMeds
+
+| Day read | Headline rate |
+|---|---|
+| 2026-12-02 | 6% |
+
+## Quick answers
+
+**What is the Rakuten cash back rate at 1-800-PetMeds today?**
+On December 2, 2026, Rakuten's page for 1-800-PetMeds showed 6% cash back. That is our first reading of this store. BeFrugal's page for 1-800-PetMeds showed 15.25% cash back the same morning.
+
+**What is the highest Rakuten rate 1-800-PetMeds has shown?**
+Our one reading, on December 2, 2026, showed 6% cash back, so there is no higher or lower reading to compare.
+
+**How often does the Rakuten rate at 1-800-PetMeds change?**
+In 1 daily reading since December 2, 2026, the headline changed 0 times. It has shown 6% cash back on every reading.
+
+## Sources
+
+- Rakuten: 1-800-PetMeds store page (read daily): https://www.rakuten.com/shop/1800petmeds
+- Our readings: https://itsworththefee.com/data/rakuten-rates.csv
