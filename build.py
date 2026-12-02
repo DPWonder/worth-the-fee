@@ -373,7 +373,7 @@ def category_pages():
 
 # Store pages built from the readings alone, for tracked stores that have no hand-written page in content/.
 # They are released a few a day, highest rate first, and a released page is never taken back.
-STORE_PAGES_PER_DAY = 12
+STORE_PAGES_PER_DAY = 40   # was 12: a limit this site set for itself; 76 tracked stores were waiting behind it
 RELEASE_FILE = ROOT / "research" / "store-page-release.json"
 
 
