@@ -4,7 +4,7 @@ Source: https://itsworththefee.com/rakuten-ftd-cash-back-how-it-works/
 Rates read: 2026-12-02
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On December 2, 2026, Rakuten's page for FTD showed 15% cash back. Rakuten's terms on that page, read December 2, 2026, say a Gold free-shipping membership, orders using it and checkout add-ons earn nothing. That is our first reading of this store. BeFrugal's page for FTD showed 5% cash back the same morning.
+On December 2, 2026, Rakuten's page for FTD showed 15% cash back. Rakuten's terms on that page, read December 2, 2026, say a Gold free-shipping membership, orders using it and checkout add-ons earn nothing. That is our first reading of this store. BeFrugal's page for FTD showed 5% cash back the same morning. Capital One Shopping's page for FTD showed 4% back in Shopping Rewards, redeemed for e-gift cards, the same day.
 
 ## Every reading of FTD
 
@@ -24,7 +24,7 @@ Read 2026-12-02.
 ## Quick answers
 
 **What is the Rakuten cash back rate at FTD today?**
-On December 2, 2026, Rakuten's page for FTD showed 15% cash back. Rakuten's terms on that page, read December 2, 2026, say a Gold free-shipping membership, orders using it and checkout add-ons earn nothing. That is our first reading of this store. BeFrugal's page for FTD showed 5% cash back the same morning.
+On December 2, 2026, Rakuten's page for FTD showed 15% cash back. Rakuten's terms on that page, read December 2, 2026, say a Gold free-shipping membership, orders using it and checkout add-ons earn nothing. That is our first reading of this store. BeFrugal's page for FTD showed 5% cash back the same morning. Capital One Shopping's page for FTD showed 4% back in Shopping Rewards, redeemed for e-gift cards, the same day.
 
 **What is the highest Rakuten rate FTD has shown?**
 Our one reading, on December 2, 2026, showed 15% cash back, so there is no higher or lower reading to compare.

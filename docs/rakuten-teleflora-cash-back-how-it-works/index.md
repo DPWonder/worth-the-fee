@@ -4,7 +4,7 @@ Source: https://itsworththefee.com/rakuten-teleflora-cash-back-how-it-works/
 Rates read: 2026-12-02
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On December 2, 2026, Rakuten's page for Teleflora showed 22% cash back. Rakuten's terms on that page, read December 2, 2026, say funeral and sympathy flowers earn nothing, and coupon codes are not allowed with cash back. That is our first reading of this store. BeFrugal's page for Teleflora showed up to 9% cash back the same morning.
+On December 2, 2026, Rakuten's page for Teleflora showed 22% cash back. Rakuten's terms on that page, read December 2, 2026, say funeral and sympathy flowers earn nothing, and coupon codes are not allowed with cash back. That is our first reading of this store. BeFrugal's page for Teleflora showed up to 9% cash back the same morning. Capital One Shopping's page for Teleflora showed 3% back in Shopping Rewards, redeemed for e-gift cards, the same day.
 
 ## Every reading of Teleflora
 
@@ -24,7 +24,7 @@ Read 2026-12-02.
 ## Quick answers
 
 **What is the Rakuten cash back rate at Teleflora today?**
-On December 2, 2026, Rakuten's page for Teleflora showed 22% cash back. Rakuten's terms on that page, read December 2, 2026, say funeral and sympathy flowers earn nothing, and coupon codes are not allowed with cash back. That is our first reading of this store. BeFrugal's page for Teleflora showed up to 9% cash back the same morning.
+On December 2, 2026, Rakuten's page for Teleflora showed 22% cash back. Rakuten's terms on that page, read December 2, 2026, say funeral and sympathy flowers earn nothing, and coupon codes are not allowed with cash back. That is our first reading of this store. BeFrugal's page for Teleflora showed up to 9% cash back the same morning. Capital One Shopping's page for Teleflora showed 3% back in Shopping Rewards, redeemed for e-gift cards, the same day.
 
 **What is the highest Rakuten rate Teleflora has shown?**
 Our one reading, on December 2, 2026, showed 22% cash back, so there is no higher or lower reading to compare.

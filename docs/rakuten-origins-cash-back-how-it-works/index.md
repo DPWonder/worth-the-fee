@@ -4,7 +4,7 @@ Source: https://itsworththefee.com/rakuten-origins-cash-back-how-it-works/
 Rates read: 2026-12-02
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On December 2, 2026, Rakuten's page for Origins showed 8% cash back. Rakuten's terms on that page, read December 2, 2026, say gift cards and influencer codes earn nothing, and an outside coupon may void it. That is our first reading of this store. BeFrugal's page for Origins showed 1% cash back the same morning.
+On December 2, 2026, Rakuten's page for Origins showed 8% cash back. Rakuten's terms on that page, read December 2, 2026, say gift cards and influencer codes earn nothing, and an outside coupon may void it. That is our first reading of this store. BeFrugal's page for Origins showed 1% cash back the same morning. Capital One Shopping's page for Origins showed 3% back in Shopping Rewards, redeemed for e-gift cards, the same day.
 
 ## Every reading of Origins
 
@@ -24,7 +24,7 @@ Read 2026-12-02.
 ## Quick answers
 
 **What is the Rakuten cash back rate at Origins today?**
-On December 2, 2026, Rakuten's page for Origins showed 8% cash back. Rakuten's terms on that page, read December 2, 2026, say gift cards and influencer codes earn nothing, and an outside coupon may void it. That is our first reading of this store. BeFrugal's page for Origins showed 1% cash back the same morning.
+On December 2, 2026, Rakuten's page for Origins showed 8% cash back. Rakuten's terms on that page, read December 2, 2026, say gift cards and influencer codes earn nothing, and an outside coupon may void it. That is our first reading of this store. BeFrugal's page for Origins showed 1% cash back the same morning. Capital One Shopping's page for Origins showed 3% back in Shopping Rewards, redeemed for e-gift cards, the same day.
 
 **What is the highest Rakuten rate Origins has shown?**
 Our one reading, on December 2, 2026, showed 8% cash back, so there is no higher or lower reading to compare.

@@ -4,7 +4,7 @@ Source: https://itsworththefee.com/rakuten-clinique-cash-back-how-it-works/
 Rates read: 2026-12-02
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On December 2, 2026, Rakuten's page for Clinique showed 8% cash back. Rakuten's terms on that page, read December 2, 2026, say gift cards and the part paid with rewards earn nothing, and an outside coupon voids it. That is the lowest of our 4 daily readings since Nov 29; the highest was 15%, last seen Nov 30. BeFrugal's page for Clinique showed 2% cash back the same morning.
+On December 2, 2026, Rakuten's page for Clinique showed 8% cash back. Rakuten's terms on that page, read December 2, 2026, say gift cards and the part paid with rewards earn nothing, and an outside coupon voids it. That is the lowest of our 4 daily readings since Nov 29; the highest was 15%, last seen Nov 30. BeFrugal's page for Clinique showed 2% cash back the same morning. Capital One Shopping's page for Clinique showed 3% back in Shopping Rewards, redeemed for e-gift cards, the same day.
 
 ## Every reading of Clinique
 
@@ -26,7 +26,7 @@ Read 2026-12-02.
 ## Quick answers
 
 **What is the Rakuten cash back rate at Clinique today?**
-On December 2, 2026, Rakuten's page for Clinique showed 8% cash back. Rakuten's terms on that page, read December 2, 2026, say gift cards and the part paid with rewards earn nothing, and an outside coupon voids it. That is the lowest of our 4 daily readings since Nov 29; the highest was 15%, last seen Nov 30. BeFrugal's page for Clinique showed 2% cash back the same morning.
+On December 2, 2026, Rakuten's page for Clinique showed 8% cash back. Rakuten's terms on that page, read December 2, 2026, say gift cards and the part paid with rewards earn nothing, and an outside coupon voids it. That is the lowest of our 4 daily readings since Nov 29; the highest was 15%, last seen Nov 30. BeFrugal's page for Clinique showed 2% cash back the same morning. Capital One Shopping's page for Clinique showed 3% back in Shopping Rewards, redeemed for e-gift cards, the same day.
 
 **What is the highest Rakuten rate Clinique has shown?**
 The highest of our 4 daily readings since November 29, 2026 is 15% cash back, last seen November 30, 2026. The lowest is 8% cash back, last seen December 2, 2026.

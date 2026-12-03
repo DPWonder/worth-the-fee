@@ -4,7 +4,7 @@ Source: https://itsworththefee.com/rakuten-nordvpn-cash-back-how-it-works/
 Rates read: 2026-12-02
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On December 2, 2026, Rakuten's page for NordVPN showed 95% cash back. Rakuten's terms on that page, read December 2, 2026, say cash back is for new NordVPN customers only, on the first sign-up, once per Rakuten member. That is our first reading of this store. BeFrugal's page for NordVPN showed 40% cash back the same morning.
+On December 2, 2026, Rakuten's page for NordVPN showed 95% cash back. Rakuten's terms on that page, read December 2, 2026, say cash back is for new NordVPN customers only, on the first sign-up, once per Rakuten member. That is our first reading of this store. BeFrugal's page for NordVPN showed 40% cash back the same morning. Capital One Shopping's page for NordVPN showed 0.5% back in Shopping Rewards, redeemed for e-gift cards, the same day.
 
 ## Every reading of NordVPN
 
@@ -25,7 +25,7 @@ Read 2026-12-02.
 ## Quick answers
 
 **What is the Rakuten cash back rate at NordVPN today?**
-On December 2, 2026, Rakuten's page for NordVPN showed 95% cash back. Rakuten's terms on that page, read December 2, 2026, say cash back is for new NordVPN customers only, on the first sign-up, once per Rakuten member. That is our first reading of this store. BeFrugal's page for NordVPN showed 40% cash back the same morning.
+On December 2, 2026, Rakuten's page for NordVPN showed 95% cash back. Rakuten's terms on that page, read December 2, 2026, say cash back is for new NordVPN customers only, on the first sign-up, once per Rakuten member. That is our first reading of this store. BeFrugal's page for NordVPN showed 40% cash back the same morning. Capital One Shopping's page for NordVPN showed 0.5% back in Shopping Rewards, redeemed for e-gift cards, the same day.
 
 **What is the highest Rakuten rate NordVPN has shown?**
 Our one reading, on December 2, 2026, showed 95% cash back, so there is no higher or lower reading to compare.
