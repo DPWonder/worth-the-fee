@@ -1,7 +1,7 @@
 {
  "/": {
   "date": "2026-12-02",
-  "id": "5f9ac1c0eea1f3e94d0df5ece97393927a606d98"
+  "id": "9bf543bf585e170bf345f1bb16b71b8f5d0762da"
  },
  "/about/": {
   "date": "2026-12-01",
@@ -223,6 +223,10 @@
   "date": "2026-12-02",
   "id": "09f8a03868531e5758dd99eba5a0976f1f98d8fd"
  },
+ "/rakuten-big-deal-reveal-today/": {
+  "date": "2026-12-02",
+  "id": "95ea806bf61e6396f5b3dff1de8e425f99db35c7"
+ },
  "/rakuten-cash-back-rate-changes-today/": {
   "date": "2026-12-02",
   "id": "a7df370d39c0d755df8607430c078c32559b6e12"
@@ -309,7 +313,7 @@
  },
  "/rakuten/": {
   "date": "2026-12-02",
-  "id": "95c16ca54b49412cdd07e0ee05432c93b733543d"
+  "id": "401ef390e9f9d15937a7ef28659d82dfc854c62f"
  },
  "/stores-where-rakuten-beats-befrugal-today/": {
   "date": "2026-12-02",

@@ -1,4 +1,4 @@
-# Rakuten Under Armour cash back: does it work, and what is excluded?
+# Rakuten Under Armour cash back today: the rate and what is excluded
 
 Source: https://itsworththefee.com/rakuten-under-armour-cash-back-how-it-works/
 Rate read from Rakuten: 2026-12-02

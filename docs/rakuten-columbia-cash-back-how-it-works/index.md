@@ -1,4 +1,4 @@
-# Rakuten Columbia cash back: does it work, and what is excluded?
+# Rakuten Columbia cash back today: the rate and what is excluded
 
 Source: https://itsworththefee.com/rakuten-columbia-cash-back-how-it-works/
 Rate read from Rakuten: 2026-12-02
