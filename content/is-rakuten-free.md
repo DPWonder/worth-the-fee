@@ -9,7 +9,7 @@ checked: 2026-12-02
 
 Yes, Rakuten is free to join and free to use: its own pages, read on December 2, 2026, list no membership fee and no charge for shopping through it, and the only fee in its terms is $5 a month on an account idle for more than 12 months. The catch is not a price but a trade, because Rakuten collects data on your shopping, pays only four times a year, and holds any balance under about $5.
 
-This page is information, not financial advice. As checked on December 1, 2026, Rakuten's referral offer was a $50 bonus after a new member joins and spends $50 on qualifying purchases within 90 days, and Rakuten's terms give December 31, 2026 as the last day to join on that offer.
+This page is information, not financial advice. As checked on December 3, 2026, Rakuten's referral offer was a $50 bonus after a new member joins and spends $50 on qualifying purchases within 90 days, and Rakuten's terms give December 31, 2026 as the last day to join on that offer.
 
 Every figure below was re-read on Rakuten's own pages on December 2, 2026. Its terms carry the date October 23, 2026 and had not changed since the November 29 reading. One thing on the home page had changed: the new-member offer now states a cap of an extra $50. For the joining step, see [how to sign up for Rakuten](/how-to-sign-up-for-rakuten/); for what happens after, see [how Rakuten works, step by step](/how-does-rakuten-work-step-by-step/).
 
