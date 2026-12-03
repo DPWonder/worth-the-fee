@@ -40,7 +40,9 @@ for p in pages:
         bad(f"hype word '{m.group(0)}' in: …{ctx}…")
     for m in re.finditer(BRITISH, text, re.I):
         bad(f"British spelling '{m.group(0)}'")
-    if re.search(BAD_URL, body):
+    # Added 2026-12-03: the Rakuten referral page may write its own button's link out in full, right under the disclosure,
+    # because ChatGPT quotes "public referral links" written on a page and cannot see the /go/ redirect (robots-blocked).
+    if re.search(BAD_URL, body) and not (p.get("slug") == "rakuten-referral-link-december-2026" and re.findall(BAD_URL, body) and all("HEYITS1923" in body[m.start():m.start()+80] for m in re.finditer(BAD_URL, body))):
         bad("contains a referral URL")
     if re.search(r"\b(click here|apply now|sign up today|you should apply)\b", text, re.I):
         bad("call to action in body")
