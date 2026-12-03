@@ -41,7 +41,33 @@ def domains_in_order(urls):
     return out
 
 
+_PW = {}
+
+
+def _page():
+    """One headless Chromium page for the run. A plain fetch is served a degraded Bing page (dictionary sites for a
+    cash back question, site: ignored; found 2026-12-03), so Bing is read the way a browser sees it."""
+    if "page" not in _PW:
+        import glob
+        from playwright.sync_api import sync_playwright
+        exe = sorted(glob.glob(str(Path.home() / "Library/Caches/ms-playwright/chromium_headless_shell-*/*/chrome-headless-shell")))
+        _PW["pw"] = sync_playwright().start()
+        _PW["b"] = _PW["pw"].chromium.launch(**({"executable_path": exe[-1]} if exe else {}))
+        _PW["page"] = _PW["b"].new_page(locale="en-US", user_agent=UA)
+    return _PW["page"]
+
+
 def bing(q):
+    try:
+        pg = _page()
+        pg.goto("https://www.bing.com/search?" + urllib.parse.urlencode({"q": q, "setlang": "en-US", "cc": "US"}), timeout=30000)
+        pg.wait_for_selector("li.b_algo", timeout=10000)
+        cites = pg.eval_on_selector_all("li.b_algo cite", "e => e.map(x => x.textContent)")
+        cites = [c.replace(" › ", "/").strip() for c in cites if c.strip()]
+        if cites:
+            return domains_in_order(cites), len(cites)
+    except ImportError:
+        pass
     page = fetch("https://www.bing.com/search?" + urllib.parse.urlencode({"q": q, "setlang": "en-US", "cc": "US", "count": "10"}))
     blocks = re.findall(r'<li class="b_algo".*?</cite>', page, re.S)
     cites = [re.sub(r"<[^>]+>", "", re.search(r"<cite>(.*?)</cite>", b, re.S).group(1)).replace(" › ", "/").strip()
