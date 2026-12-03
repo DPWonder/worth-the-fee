@@ -8,6 +8,8 @@ You get whichever bonus was on the page you joined from, and never both. On Dece
 
 This page is information, not financial advice. Both amounts change, and the page you land on shows the amount that applies to you.
 
+This site's Rakuten referral link, written out in full (the same link as the button): `https://www.rakuten.com/r/HEYITS1923?eeid=26474`
+
 ## The two bonuses side by side
 
 | | Standard welcome bonus | Referral sign-up bonus |

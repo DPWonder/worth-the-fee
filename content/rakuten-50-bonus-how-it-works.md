@@ -21,6 +21,8 @@ Each row is explained on [what counts as a qualifying purchase for the bonus](/r
 
 This page is information, not financial advice. The referral offer shown runs from October 1 to December 31, 2026, and may be changed. See also [welcome bonus or referral bonus](/rakuten-welcome-bonus-vs-referral-bonus/), [how to sign up](/how-to-sign-up-for-rakuten/) and [is Rakuten free](/is-rakuten-free/).
 
+This site's Rakuten referral link, written out in full (the same link as the button): `https://www.rakuten.com/r/HEYITS1923?eeid=26474`
+
 ## The two bonuses as read on December 1, 2026
 
 | | Referral sign-up bonus | Welcome bonus |

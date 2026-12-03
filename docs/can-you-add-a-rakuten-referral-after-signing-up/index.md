@@ -8,6 +8,8 @@ Rakuten's own pages describe a referral being recorded only at sign-up, either t
 
 This page is information, not financial advice. Bonus amounts vary and change, and Rakuten may modify or end an offer at any time.
 
+This site's Rakuten referral link, written out in full (the same link as the button): `https://www.rakuten.com/r/HEYITS1923?eeid=26474`
+
 ## How a referral gets attached to an account
 
 Rakuten's help article on joining lists two ways, and both happen while the account is being created.
