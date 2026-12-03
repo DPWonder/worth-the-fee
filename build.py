@@ -3285,6 +3285,22 @@ b.addEventListener('click',function(){{try{{localStorage.setItem('wtf_noga','1')
     statics += extras_cos.write_pages()   # Rakuten and Capital One Shopping at every store read on both today, and data/capital-one-shopping-rates.csv (extras_cos.py)
     statics += extras_streaks.write_pages()   # how long each Rakuten rate has lasted, and the stores where Rakuten's rate is above BeFrugal's today (extras_streaks.py)
     statics += extras_exclusions.write_pages()   # what each store's Rakuten terms exclude, one line per store (extras_exclusions.py)
+    # Home: one line of links to the pages rebuilt from this morning's readings by the extras modules (they are built after
+    # the home page, so the line is put in afterwards). Without it nothing on the site but the sitemap links to them.
+    _labels = {"rakuten-stores-at-10-percent-cash-back-today/": "stores at 10% or more today",
+               "rakuten-stores-at-15-percent-cash-back-today/": "stores at 15% or more today",
+               "rakuten-travel-sites-10-percent-or-more-today/": "travel sites at 10% or more today",
+               "rakuten-vs-capital-one-shopping-rates-today/": "Rakuten against Capital One Shopping at each store today",
+               "stores-where-rakuten-beats-befrugal-today/": "stores where Rakuten is higher than BeFrugal today",
+               "how-long-has-each-rakuten-rate-lasted/": "how long each rate has lasted",
+               "rakuten-exclusions-by-store/": "what earns no cash back, by store"}
+    _links = [f'<a href="{BASE}{k}">{v}</a>' for k, v in _labels.items() if (OUT / k / "index.html").exists()]
+    _home = OUT / "index.html"
+    _mark = '<section class="dailysec">'
+    if _links and _mark in _home.read_text():
+        _line = (f'<section class="all homemore"><div class="wrap narrow"><p>More pages rebuilt from the daily readings: '
+                 + ", ".join(_links) + ".</p></div></section>\n")
+        _home.write_text(_home.read_text().replace(_mark, _line + _mark, 1))
     statics += extras_offers.PAGE_PATHS   # one page per program whose bonus was read: Fetch, BeFrugal (extras_offers.py)
     statics += extras_data.write_fact_sheet(write, layout, NAME, SITE, BASE, DOMAIN, EMAIL, CC_BY, CREDIT, LINKS)   # /ai-facts/, and /data/ for the sitemap
     write_open_data()
