@@ -50,20 +50,14 @@ def bing(q):
 
 
 def brave(q):
-    for wait in (0, 60, 120):  # Brave answers 429 when asked too fast: wait and ask again, twice
+    for wait in (0, 45):  # Brave answers 429 when asked too fast: wait and ask once more
         time.sleep(wait)
         try:
             page = fetch("https://search.brave.com/search?" + urllib.parse.urlencode({"q": q, "source": "web"}))
             break
         except urllib.error.HTTPError as e:
-            if e.code != 429 or wait == 120:
+            if e.code != 429 or wait == 45:
                 raise
-    hrefs = re.findall(r'<a href="(https?://[^"]+)"', page)
-    return domains_in_order(hrefs)[:20], len(hrefs)
-
-
-def _old_brave(q):
-    page = fetch("https://search.brave.com/search?" + urllib.parse.urlencode({"q": q, "source": "web"}))
     hrefs = re.findall(r'<a href="(https?://[^"]+)"', page)
     return domains_in_order(hrefs)[:20], len(hrefs)
 
@@ -83,14 +77,19 @@ def main():
         print("Probe already read today."); return
     rows = [r for r in rows if r["date"] != today]
     qs = [l.strip() for l in open(QUERIES) if l.strip() and not l.startswith("#")]
-    new = []
+    new, brave_fails = [], 0
     for q in qs:
         for name, fn in (("bing", bing), ("brave", brave)):
+            if name == "brave" and brave_fails >= 3:  # Brave is refusing today: record blank and keep the run short
+                new.append({"date": today, "engine": name, "query": q, "position": "", "url": "skipped: brave refusing"}); continue
             try:
                 res, n = fn(q)
                 pos, url = position(res) if n else ("", "")
             except Exception as e:  # a blocked or failed read is recorded as blank, never as "not shown"
                 pos, url = "", f"error: {type(e).__name__}"
+                brave_fails += name == "brave"
+            if name == "brave" and pos != "":
+                brave_fails = 0
             new.append({"date": today, "engine": name, "query": q, "position": pos, "url": url})
             time.sleep(random.uniform(12, 18) if name == "brave" else random.uniform(2.5, 5))
     rows += new
