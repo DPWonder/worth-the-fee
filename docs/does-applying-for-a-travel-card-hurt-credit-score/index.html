@@ -212,7 +212,8 @@ if(off){window['ga-disable-G-RQB06CSYNM']=true;}
 else{var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-RQB06CSYNM';document.head.appendChild(s);}
 window.dataLayer=window.dataLayer||[];window.gtag=function(){dataLayer.push(arguments);};
 gtag('js',new Date());gtag('config','G-RQB06CSYNM');
-document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[data-go]');if(a){gtag('event','referral_click',{link:a.getAttribute('data-go'),position:a.getAttribute('data-pos')||'bottom',page_path:location.pathname,transport_type:'beacon'});}});
+var go=function(e){if(e.type==='auxclick'&&e.button!==1)return;var a=e.target.closest&&e.target.closest('a[data-go]');if(a){gtag('event','referral_click',{link:a.getAttribute('data-go'),position:a.getAttribute('data-pos')||'bottom',page_path:location.pathname,transport_type:'beacon'});}};
+document.addEventListener('click',go);document.addEventListener('auxclick',go);
 var seen=false;try{seen=!!localStorage.getItem('wtf_cookie_seen');}catch(e){}
 if(!seen&&!off){var b=document.createElement('div');b.className='cookiebar';b.setAttribute('role','region');b.setAttribute('aria-label','Cookies');
 b.innerHTML='<span>This site uses Google Analytics cookies to count visits. Referral links lead to sites that set their own cookies. <a href="/cookies/">Cookies</a></span> <button type="button" data-c="ok">OK</button> <button type="button" data-c="off">Turn analytics off</button>';

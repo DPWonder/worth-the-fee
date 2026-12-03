@@ -1828,6 +1828,19 @@ def calc_link(pg):
             f'annual fee calculator</a>.</p>')
 
 
+REFERRAL_PAGE = "rakuten-referral-link-december-2026/"
+
+
+def referral_bridge(path):
+    """One plain line inside the page body of every Rakuten page except the referral page itself: the rate and store pages
+    get most visits from ChatGPT and Bing but never pointed at the page where people actually join (audit 2026-12-03)."""
+    if not path.startswith("rakuten") or path == REFERRAL_PAGE or "referral" in path:
+        return ""
+    return (f'<div class="wrap narrow"><p class="bridge">New to Rakuten? A new member who joins through a member\'s referral link '
+            f'can get a bonus on top of the cash back; this month\'s amount and terms are on <a href="{BASE}{REFERRAL_PAGE}">'
+            f'Rakuten referral link, December 2026</a>. Every current sign-up bonus: <a href="{BASE}offers/">current referral offers</a>.</p></div>')
+
+
 def layout(title, description, content, path, extra_head="", noindex=False, og_type="website", image="og/default.png"):
     canonical = SITE + path
     if len(description) > 160:
@@ -1875,7 +1888,7 @@ def layout(title, description, content, path, extra_head="", noindex=False, og_t
 {extras_search.header_html(path)}
 </div></header>
 <main id="main">
-{content}
+{content}{referral_bridge(path)}
 </main>
 <footer class="site"><div class="wrap">
 <div class="fcols fcols4">

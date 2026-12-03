@@ -9,6 +9,7 @@ on:
   workflow_dispatch:
 permissions:
   contents: write
+  actions: read
 env:
   TZ: America/Los_Angeles
 jobs:
@@ -60,6 +61,14 @@ jobs:
           git commit -q -m "Rates $today (early cloud reading)" || { echo "Nothing new."; exit 0; }
           git pull -q --rebase origin main
           git push -q
+          # Tell Bing only once GitHub Pages has deployed this commit, so it never fetches a 404 or an old copy (audit 2026-12-03).
+          sha=$(git rev-parse HEAD); i=0
+          while [ $i -lt 40 ]; do
+            st=$(GH_TOKEN=${{ github.token }} gh run list -R ${{ github.repository }} -w pages-build-deployment -L 5 --json headSha,conclusion -q ".[] | select(.headSha==\"$sha\") | .conclusion" 2>/dev/null | head -1)
+            [ "$st" = success ] && break
+            sleep 15; i=$((i+1))
+          done
+          [ "$st" = success ] || { echo "Deploy not confirmed; search engines not notified."; exit 0; }
           python - <<'PY'
           import json, os, urllib.request
           # Only the pages whose built HTML changed (build.py writes the list); every page if the list is missing.

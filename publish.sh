@@ -1,5 +1,5 @@
 #!/bin/sh
-# Checks every page, rebuilds, publishes to itsworththefee.com and tells Bing.
+# Checks every page, rebuilds, publishes to itsworththefee.com and, once it is live, tells Bing.
 set -e
 cd "$(dirname "$0")"
 # Take in anything the cloud backup run pushed (it runs only on days this Mac did not publish).
@@ -20,6 +20,20 @@ git add -A
 git commit -q -m "${1:-Update site}" || echo "Nothing new to commit."
 git push -q origin main
 ./private-sync.sh "${1:-Update site}" || true
+# GitHub's deploy sometimes fails with a server error (seen 2026-11-25). Wait for it and ask again, up to 6 times.
+R=DPWonder/worth-the-fee; sha=$(git rev-parse HEAD); tries=0; i=0; live=no
+while [ $i -lt 40 ]; do
+  st=$(gh run list -R $R -w pages-build-deployment -L 1 --json headSha,status,conclusion -q '.[0].headSha+" "+.[0].status+" "+.[0].conclusion' 2>/dev/null || true)
+  case "$st" in
+    "$sha completed success") live=yes; break;;
+    *"completed failure"|*"completed cancelled")
+      [ $tries -ge 6 ] && break
+      tries=$((tries+1)); gh api -X POST repos/$R/pages/builds >/dev/null 2>&1 || true;;
+  esac
+  /bin/sleep 15; i=$((i+1))
+done
+if [ $live = yes ]; then echo "Published and live."
+# Tell Bing (ChatGPT's lookup) only once the pages are live, so it never fetches a 404 or an old copy (audit 2026-12-03).
 .venv/bin/python - <<'PY'
 import json, os, urllib.request
 # Only the pages whose built HTML changed (build.py writes the list); every page if the list is missing.
@@ -34,16 +48,4 @@ req = urllib.request.Request("https://api.indexnow.org/indexnow", data=body,
                              headers={"Content-Type": "application/json; charset=utf-8"})
 print("Search engines notified:", urllib.request.urlopen(req).status, f"({len(urls)} pages)")
 PY
-# GitHub's deploy sometimes fails with a server error (seen 2026-11-25). Wait for it and ask again, up to 6 times.
-R=DPWonder/worth-the-fee; sha=$(git rev-parse HEAD); tries=0; i=0; live=no
-while [ $i -lt 40 ]; do
-  st=$(gh run list -R $R -w pages-build-deployment -L 1 --json headSha,status,conclusion -q '.[0].headSha+" "+.[0].status+" "+.[0].conclusion' 2>/dev/null || true)
-  case "$st" in
-    "$sha completed success") live=yes; break;;
-    *"completed failure"|*"completed cancelled")
-      [ $tries -ge 6 ] && break
-      tries=$((tries+1)); gh api -X POST repos/$R/pages/builds >/dev/null 2>&1 || true;;
-  esac
-  /bin/sleep 15; i=$((i+1))
-done
-if [ $live = yes ]; then echo "Published and live."; else echo "PUSHED BUT NOT LIVE: GitHub's deploy did not succeed ($st). Run ./publish.sh again later."; fi
+else echo "PUSHED BUT NOT LIVE: GitHub's deploy did not succeed ($st). Run ./publish.sh again later."; fi
