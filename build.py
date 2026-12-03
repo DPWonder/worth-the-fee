@@ -16,6 +16,7 @@ import extras_offers
 import extras_exclusions
 import extras_thresholds
 import extras_cos
+import extras_compare
 import extras_streaks
 import extras_reveal
 import extras_search
@@ -1888,7 +1889,7 @@ def layout(title, description, content, path, extra_head="", noindex=False, og_t
 {extras_search.header_html(path)}
 </div></header>
 <main id="main">
-{content}{referral_bridge(path)}
+{content}{referral_bridge(path)}{extras_compare.store_line(path)}
 </main>
 <footer class="site"><div class="wrap">
 <div class="fcols fcols4">
@@ -3323,6 +3324,7 @@ b.addEventListener('click',function(){{try{{localStorage.setItem('wtf_noga','1')
     statics += extras_chase.write_pages()   # one page per Sapphire card from the day's readings, linked from the combined page and the hub (extras_chase.py)
     statics += extras_thresholds.write_pages()   # stores at 10% and 15% or more today, and travel sites at 10% or more (extras_thresholds.py)
     statics += extras_cos.write_pages()   # Rakuten and Capital One Shopping at every store read on both today, and data/capital-one-shopping-rates.csv (extras_cos.py)
+    statics += extras_compare.write_pages()   # which of Rakuten, BeFrugal and Capital One Shopping pays most at each store read on all three (extras_compare.py)
     statics += extras_streaks.write_pages()   # how long each Rakuten rate has lasted, and the stores where Rakuten's rate is above BeFrugal's today (extras_streaks.py)
     statics += extras_reveal.write_pages()   # today's store in Rakuten's Holiday Big Deal Reveal, Part 2, with the rate read that morning (extras_reveal.py)
     statics += extras_exclusions.write_pages()   # what each store's Rakuten terms exclude, one line per store (extras_exclusions.py)
@@ -3333,6 +3335,7 @@ b.addEventListener('click',function(){{try{{localStorage.setItem('wtf_noga','1')
                "rakuten-stores-at-15-percent-cash-back-today/": "stores at 15% or more today",
                "rakuten-travel-sites-10-percent-or-more-today/": "travel sites at 10% or more today",
                "rakuten-vs-capital-one-shopping-rates-today/": "Rakuten against Capital One Shopping at each store today",
+               "which-cash-back-site-pays-most-today/": "which cash back site pays most at each store today",
                "stores-where-rakuten-beats-befrugal-today/": "stores where Rakuten is higher than BeFrugal today",
                "how-long-has-each-rakuten-rate-lasted/": "how long each rate has lasted",
                "rakuten-exclusions-by-store/": "what earns no cash back, by store"}
@@ -3371,6 +3374,7 @@ b.addEventListener('click',function(){{try{{localStorage.setItem('wtf_noga','1')
     llms += extras_offers.llms_line(SITE)
     llms += extras_thresholds.llms_line(SITE)
     llms += extras_cos.llms_line(SITE)
+    llms += extras_compare.llms_line(SITE)
     llms += extras_streaks.llms_line(SITE)
     llms += extras_reveal.llms_line(SITE)
     llms += extras_exclusions.llms_line(SITE)

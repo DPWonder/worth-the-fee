@@ -1,0 +1,279 @@
+"""One page per store answering "which cash back site pays the most at <store> today?", from the same morning's readings of
+Rakuten (research/rakuten-rates.csv), BeFrugal (research/befrugal-rates.csv) and Capital One Shopping
+(research/capital-one-shopping-rates.csv), plus one hub page listing every store: /which-cash-back-site-pays-most-today/.
+
+build.py calls:
+  write_pages()        after extras_cos.write_pages(); returns the paths built, for the sitemap
+  llms_line(SITE)      one line for llms.txt
+  store_line(path)     one sentence (HTML) for a Rakuten store page whose store has a comparison page, else ''
+
+A store gets a page once it has been read on all three sites on the same day; it keeps its page after that (the list is
+research/compare-stores.json), and the page always shows the newest day all three were read, with that day in the title
+area. Only percentages are ranked: "None" counts as zero and a dollar amount is listed, never ranked. Every figure is a
+reading; nothing is estimated. Each site's new-member offer is the dated "offer" line of links.json, shown in its own box."""
+import csv
+import json
+import re
+import sys
+from datetime import date
+from pathlib import Path
+
+ROOT = Path(__file__).parent
+FILES = {"rakuten": "rakuten-rates.csv", "befrugal": "befrugal-rates.csv", "capitaloneshopping": "capital-one-shopping-rates.csv"}
+NAMES = {"rakuten": "Rakuten", "befrugal": "BeFrugal", "capitaloneshopping": "Capital One Shopping"}
+NOTHING = {"rakuten": "no cash back", "befrugal": "no cash back", "capitaloneshopping": "no rewards"}
+KEEP = ROOT / "research" / "compare-stores.json"
+HUB = "which-cash-back-site-pays-most-today/"
+PUBLISHED = "2026-12-03"
+PATHS, _BUILT = [], []
+_CACHE = {}
+
+
+def _b():
+    m = sys.modules.get("__main__")
+    if m is not None and hasattr(m, "STORE_INDEX") and hasattr(m, "layout"):
+        return m
+    import build
+    return build
+
+
+def _by_day(name):
+    out = {}
+    try:
+        for r in csv.DictReader(open(ROOT / "research" / name)):
+            out.setdefault(r["date"], {})[r["store"]] = r["rate"]
+    except Exception:
+        return {}
+    return out
+
+
+def slug(store):
+    t = store.lower().replace(" & ", " and ").replace("&", "").replace("'", "")
+    return re.sub(r"[^a-z0-9]+", "-", t).strip("-")
+
+
+def path_for(store):
+    return f"which-cash-back-site-pays-most-at-{slug(store)}/"
+
+
+def readings():
+    """{store: (day, {key: rate})} for the newest day each store was read on all three sites."""
+    if "r" in _CACHE:
+        return _CACHE["r"]
+    data = {k: _by_day(f) for k, f in FILES.items()}
+    out = {}
+    for day in sorted(set(data["rakuten"]) & set(data["befrugal"]) & set(data["capitaloneshopping"])):
+        for store in set(data["rakuten"][day]) & set(data["befrugal"][day]) & set(data["capitaloneshopping"][day]):
+            out[store] = (day, {k: re.sub(r"(\d)\.0(%)", r"\1\2", data[k][day][store]) for k in FILES})
+    _CACHE["r"] = out
+    return out
+
+
+def stores():
+    """The stores that have a page: every one kept before, plus any read on all three sites, alphabetical."""
+    if "s" in _CACHE:
+        return _CACHE["s"]
+    try:
+        kept = [x for x in json.loads(KEEP.read_text()) if isinstance(x, str)]
+    except Exception:
+        kept = []
+    r = readings()
+    allx = sorted(set(kept) | set(r), key=str.lower)
+    allx = [s for s in allx if s in r]
+    if allx != kept:
+        KEEP.write_text(json.dumps(allx, indent=1) + "\n")
+    _CACHE["s"] = allx
+    return allx
+
+
+def rank(b, rates):
+    """(winners, ranked) where ranked is [(key, number)] highest first for the percentage readings; winners are the keys
+    with the top number when it is above zero (one, or several when equal); [] when nothing pays a percentage."""
+    nums = [(k, b._pct(v)) for k, v in rates.items()]
+    ranked = sorted(((k, n) for k, n in nums if n is not None), key=lambda t: (-t[1], NAMES[t[0]]))
+    if not ranked or ranked[0][1] <= 0:
+        return [], ranked
+    return [k for k, n in ranked if n == ranked[0][1]], ranked
+
+
+def _say(k, rate):
+    return NOTHING[k] if rate == "None" else rate[0].lower() + rate[1:]
+
+
+def _cell(k, rate):
+    return NOTHING[k][0].upper() + NOTHING[k][1:] if rate == "None" else rate
+
+
+def _list(items):
+    items = list(items)
+    return items[0] if len(items) == 1 else ", ".join(items[:-1]) + " and " + items[-1]
+
+
+def answer(b, store, day, rates):
+    long = date.fromisoformat(day).strftime("%B %-d, %Y")
+    win, ranked = rank(b, rates)
+    each = _list(f"{NAMES[k]} {_say(k, rates[k])}" for k in FILES)
+    dollars = [k for k in FILES if b._pct(rates[k]) is None]
+    if not win:
+        s = f"On {long}, none of the three sites showed a percentage rate above zero at {store}: {each}."
+    elif len(win) == 1:
+        rest = [t for t in ranked if t[0] != win[0]]
+        gap = f", {rates[win[0]].replace('Up to ', 'up to ')} against {_list(f'{_say(k, rates[k])} on {NAMES[k]}' for k, _ in rest)}" if rest else ""
+        s = f"On {long}, {NAMES[win[0]]} showed the highest headline rate at {store}{gap}."
+    else:
+        s = f"On {long}, {_list(NAMES[k] for k in win)} showed the same highest headline rate at {store}: {rates[win[0]]}. All three: {each}."
+    if dollars:
+        s += f" {_list(NAMES[k] for k in dollars)} showed a dollar amount ({_list(rates[k] for k in dollars)}), which is listed and not ranked."
+    return s, long, win
+
+
+def _faq(b, store, day, rates, s, win):
+    long = date.fromisoformat(day).strftime("%B %-d, %Y")
+    a2 = (f"Rakuten pays cash back by check or PayPal, or as Amex or Bilt points. BeFrugal pays cash back on request; its "
+          f"payout page lists the methods. Capital One Shopping pays Shopping Rewards, which have no cash value and are redeemed for "
+          f"e-gift cards. Only the site you start from can track an order, so one purchase earns on one site.")
+    a3 = (f"Each site states its own exclusions on its {store} page, and a rate can change within a day. These are the headline "
+          f"rates read once on {long}; the rate a site shows when you activate is the one that counts.")
+    return [(f"Which cash back site pays the most at {store} today?", s),
+            ("Do the three sites pay in the same form?", a2),
+            (f"Is the {store} rate the same on every item?", a3)]
+
+
+def _buttons(b, keys):
+    return " ".join(f'<a class="btn small" rel="sponsored nofollow" data-go="{k}" data-pos="top" href="{b.BASE}go/{k}/">'
+                    f'{b.esc(b.LINKS[k]["button"])}</a>' for k in keys)
+
+
+def _table(b, store, day, rates, win):
+    e = b.esc
+    nice = date.fromisoformat(day).strftime("%b %-d")
+    rows = "".join(f"<tr><td>{e(NAMES[k])}</td><td>{e(_cell(k, rates[k]))}</td><td>{'Highest' if k in win else ''}</td></tr>" for k in FILES)
+    return (f'<div class="tablewrap"><table><thead><tr><th>Site</th><th>{e(store)}, {nice}</th><th></th></tr></thead>'
+            f'<tbody>{rows}</tbody></table></div>')
+
+
+def _page(b, store):
+    e = b.esc
+    day, rates = readings()[store]
+    s, long, win = answer(b, store, day, rates)
+    keys = [k for k in (win + [k for k in FILES if k not in win]) if k in b.LINKS]
+    path = path_for(store)
+    q = f"Which cash back site pays most at {store} today?"
+    qa = _faq(b, store, day, rates, s, win)
+    desc = (s if len(s) <= 155 else s[:152].rsplit(" ", 1)[0] + "...")
+    rk = b.page_slug(store)
+    more = []
+    if rk:
+        more.append(f'<li><a href="{b.BASE}{rk}/">{e(store)} on Rakuten: rate history and terms</a></li>')
+    try:
+        import extras_befrugal
+        bp = extras_befrugal.store_path(store)
+        if bp in extras_befrugal.STORE_PATHS:
+            more.append(f'<li><a href="{b.BASE}{bp}">{e(store)} on BeFrugal today</a></li>')
+    except Exception:
+        pass
+    more += [f'<li><a href="{b.BASE}{HUB}">Which site pays most at every store read today</a></li>',
+             f'<li><a href="{b.BASE}rakuten-cash-back-rates-today-by-store/">Rakuten cash back rates today, by store</a></li>',
+             f'<li><a href="{b.BASE}offers/">Every current sign-up bonus</a></li>']
+    body = f"""
+<p class="disclosure">This page contains referral links. We earn points, cash or rewards if you sign up through one. <a href="{b.BASE}disclosure/">How we earn</a>.</p>
+<div class="answer"><p>{e(s)}</p></div>
+<p class="minicta"><span>Join the site you want to use before you shop; each box below gives its new-member offer as read.</span> {_buttons(b, keys)}</p>
+<h2>{e(store)} on three cash back sites, {e(long)}</h2>
+{_table(b, store, day, rates, win)}
+<p>Where a rate begins with "up to", that is the site's own wording: the top of a range, not the rate on every item. "No cash back" and "no rewards" mean the site's page for {e(store)} showed no offer that day. A dollar amount is a fixed reward per order and is not ranked against a percentage.</p>
+<p>This page is information, not financial advice. It lists the headline rate read once that day from {e(store)}'s public page on rakuten.com, befrugal.com and capitaloneshopping.com.</p>
+<h2>Related pages</h2>
+<ul>{"".join(more)}</ul>
+<h2>Quick answers</h2>
+{"".join(f"<p><strong>{e(x)}</strong><br>{e(a)}</p>" for x, a in qa)}
+<h2>Sources</h2>
+<ul><li><a href="{b.BASE}data/rakuten-rates.csv">Our readings: rakuten-rates.csv</a></li><li><a href="{b.BASE}data/befrugal-rates.csv">Our readings: befrugal-rates.csv</a></li><li><a href="{b.BASE}data/capital-one-shopping-rates.csv">Our readings: capital-one-shopping-rates.csv</a></li><li><a href="{b.BASE}how-we-check-facts/">How this site checks facts</a></li></ul>
+{b.cta_html(keys)}"""
+    title = q
+    ld = [{"@context": "https://schema.org", "@type": "Article", "headline": title, "description": desc, "dateModified": day,
+           "datePublished": min(PUBLISHED, day), "mainEntityOfPage": b.SITE + path,
+           "author": {"@type": "Organization", "name": b.NAME, "url": b.SITE + "about/"},
+           "publisher": {"@type": "Organization", "name": b.NAME, "url": b.SITE}},
+          {"@context": "https://schema.org", "@type": "FAQPage",
+           "mainEntity": [{"@type": "Question", "name": x, "acceptedAnswer": {"@type": "Answer", "text": a}} for x, a in qa]}]
+    ld = b.gen_ld(ld, "rakuten")
+    content = (f'<div class="wrap narrow"><nav class="crumbs" aria-label="Breadcrumb"><a href="{b.BASE}">Home</a> <span>/</span> '
+               f'<a href="{b.BASE}{HUB}">Which site pays most today</a></nav><article class="prose"><h1>{e(q)}</h1>'
+               f'<p class="meta"><span>Rates read {long}</span><span><a href="{b.BASE}how-we-check-facts/">How we check facts</a></span></p>'
+               f'{body}</article></div>')
+    b.write(path + "index.html", b.layout(
+        f"{title} | {b.NAME}", desc, content, path,
+        "".join(f'<script type="application/ld+json">{json.dumps(x)}</script>' for x in ld)
+        + f'<link rel="alternate" type="text/markdown" href="{b.BASE}{path}index.md">', og_type="article"))
+    b.write(path + "index.md",
+            f"# {q}\n\nSource: {b.SITE}{path}\nRates read: {day}\nPublisher: {b.NAME} (independent; this page carries disclosed referral links)\n\n"
+            f"{s}\n\n| Site | {store}, {day} |\n|---|---|\n" + "".join(f"| {NAMES[k]} | {_cell(k, rates[k])} |\n" for k in FILES)
+            + "\nThis page is information, not financial advice.\n\n" + "".join(f"## {x}\n\n{a}\n\n" for x, a in qa))
+    return path, day, win
+
+
+def _hub(b, rows):
+    e = b.esc
+    newest = max(d for _, d, _ in rows)
+    long = date.fromisoformat(newest).strftime("%B %-d, %Y")
+    count = {k: sum(1 for _, _, w in rows if w == [k]) for k in FILES}
+    s = (f"Of the {len(rows)} stores read on Rakuten, BeFrugal and Capital One Shopping on the same day (newest {long}), the highest "
+         f"headline rate was on Rakuten at {count['rakuten']}, BeFrugal at {count['befrugal']} and Capital One Shopping at "
+         f"{count['capitaloneshopping']}; the rest were equal at the top or not ranked. No one site was highest everywhere.")
+    trs = "".join(f'<tr><td><a href="{b.BASE}{path_for(st)}">{e(st)}</a></td>'
+                  + "".join(f"<td>{e(_cell(k, readings()[st][1][k]))}</td>" for k in FILES)
+                  + f"<td>{e(_list(NAMES[k] for k in w) if w else 'None above zero')}</td></tr>" for st, d, w in rows)
+    body = f"""
+<p class="disclosure">This page contains referral links. We earn points, cash or rewards if you sign up through one. <a href="{b.BASE}disclosure/">How we earn</a>.</p>
+<div class="answer"><p>{e(s)}</p></div>
+<p>Each store links to its own page with the day it was read and each site's new-member offer. Only percentages are ranked; a dollar amount is listed, never ranked. This page is information, not financial advice.</p>
+<div class="tablewrap"><table><thead><tr><th>Store</th><th>Rakuten</th><th>BeFrugal</th><th>Capital One Shopping</th><th>Highest</th></tr></thead><tbody>{trs}</tbody></table></div>
+<h2>Related pages</h2>
+<ul><li><a href="{b.BASE}rakuten-vs-capital-one-shopping-rates-today/">Rakuten vs Capital One Shopping at each store today</a></li><li><a href="{b.BASE}rakuten-cash-back-rates-today-by-store/">Rakuten cash back rates today, by store</a></li><li><a href="{b.BASE}offers/">Every current sign-up bonus</a></li></ul>
+{b.cta_html([k for k in FILES if k in b.LINKS])}"""
+    q = "Which cash back site pays most at each store today?"
+    content = (f'<div class="wrap narrow"><nav class="crumbs" aria-label="Breadcrumb"><a href="{b.BASE}">Home</a></nav>'
+               f'<article class="prose"><h1>{e(q)}</h1><p class="meta"><span>Rates read {long}</span></p>{body}</article></div>')
+    ld = b.gen_ld([{"@context": "https://schema.org", "@type": "Article", "headline": q, "description": s[:155], "dateModified": newest,
+                    "datePublished": min(PUBLISHED, newest), "mainEntityOfPage": b.SITE + HUB,
+                    "author": {"@type": "Organization", "name": b.NAME, "url": b.SITE + "about/"},
+                    "publisher": {"@type": "Organization", "name": b.NAME, "url": b.SITE}}], "rakuten")
+    b.write(HUB + "index.html", b.layout(f"{q} | {b.NAME}", s[:152].rsplit(" ", 1)[0] + "...", content, HUB,
+                                        "".join(f'<script type="application/ld+json">{json.dumps(x)}</script>' for x in ld),
+                                        og_type="article"))
+    return q, s
+
+
+def write_pages(build=None):
+    b = build or _b()
+    PATHS.clear(); _BUILT.clear(); _CACHE.clear()
+    rows = []
+    for st in stores():
+        path, day, win = _page(b, st)
+        PATHS.append(path)
+        rows.append((st, day, win))
+    if rows:
+        q, s = _hub(b, rows)
+        PATHS.insert(0, HUB)
+        _BUILT.append((q, s, HUB))
+    return list(PATHS)
+
+
+def llms_line(site):
+    return "".join(f"- [{t}]({site}{p}): {d} One page per store, each linked from it.\n" for t, d, p in _BUILT)
+
+
+def store_line(path):
+    """For a Rakuten store page: a link to the three-site comparison for that store, or ''."""
+    try:
+        b = _b()
+        if "map" not in _CACHE:
+            _CACHE["map"] = {b.page_slug(st) + "/": st for st in stores() if b.page_slug(st)}
+        st = _CACHE["map"].get(path)
+    except Exception:
+        return ""
+    if not st:
+        return ""
+    return (f'<div class="wrap narrow"><p class="bridge">Rakuten, BeFrugal and Capital One Shopping side by side at {b.esc(st)}, '
+            f'as read the same morning: <a href="{b.BASE}{path_for(st)}">which cash back site pays most at {b.esc(st)} today</a>.</p></div>')

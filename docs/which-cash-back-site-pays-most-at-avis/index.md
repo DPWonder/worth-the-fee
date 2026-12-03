@@ -1,0 +1,28 @@
+# Which cash back site pays most at Avis today?
+
+Source: https://itsworththefee.com/which-cash-back-site-pays-most-at-avis/
+Rates read: 2026-12-03
+Publisher: Worth the Fee (independent; this page carries disclosed referral links)
+
+On December 3, 2026, BeFrugal showed the highest headline rate at Avis, 7% against 2.5% on Rakuten and 1% on Capital One Shopping.
+
+| Site | Avis, 2026-12-03 |
+|---|---|
+| Rakuten | 2.5% |
+| BeFrugal | 7% |
+| Capital One Shopping | 1% |
+
+This page is information, not financial advice.
+
+## Which cash back site pays the most at Avis today?
+
+On December 3, 2026, BeFrugal showed the highest headline rate at Avis, 7% against 2.5% on Rakuten and 1% on Capital One Shopping.
+
+## Do the three sites pay in the same form?
+
+Rakuten pays cash back by check or PayPal, or as Amex or Bilt points. BeFrugal pays cash back on request; its payout page lists the methods. Capital One Shopping pays Shopping Rewards, which have no cash value and are redeemed for e-gift cards. Only the site you start from can track an order, so one purchase earns on one site.
+
+## Is the Avis rate the same on every item?
+
+Each site states its own exclusions on its Avis page, and a rate can change within a day. These are the headline rates read once on December 3, 2026; the rate a site shows when you activate is the one that counts.
+
