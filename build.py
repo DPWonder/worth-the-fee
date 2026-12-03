@@ -17,6 +17,7 @@ import extras_exclusions
 import extras_thresholds
 import extras_cos
 import extras_streaks
+import extras_reveal
 import extras_search
 import extras_tools
 import og
@@ -3284,6 +3285,7 @@ b.addEventListener('click',function(){{try{{localStorage.setItem('wtf_noga','1')
     statics += extras_thresholds.write_pages()   # stores at 10% and 15% or more today, and travel sites at 10% or more (extras_thresholds.py)
     statics += extras_cos.write_pages()   # Rakuten and Capital One Shopping at every store read on both today, and data/capital-one-shopping-rates.csv (extras_cos.py)
     statics += extras_streaks.write_pages()   # how long each Rakuten rate has lasted, and the stores where Rakuten's rate is above BeFrugal's today (extras_streaks.py)
+    statics += extras_reveal.write_pages()   # today's store in Rakuten's Holiday Big Deal Reveal, Part 2, with the rate read that morning (extras_reveal.py)
     statics += extras_exclusions.write_pages()   # what each store's Rakuten terms exclude, one line per store (extras_exclusions.py)
     # Home: one line of links to the pages rebuilt from this morning's readings by the extras modules (they are built after
     # the home page, so the line is put in afterwards). Without it nothing on the site but the sitemap links to them.
@@ -3330,6 +3332,7 @@ b.addEventListener('click',function(){{try{{localStorage.setItem('wtf_noga','1')
     llms += extras_thresholds.llms_line(SITE)
     llms += extras_cos.llms_line(SITE)
     llms += extras_streaks.llms_line(SITE)
+    llms += extras_reveal.llms_line(SITE)
     llms += extras_exclusions.llms_line(SITE)
     if sale:
         llms += f"- [{sale[0]}]({SITE}{SALE_PATH}): {sale[1]} Readings as CSV: {SITE}data/rakuten-events.csv\n"
