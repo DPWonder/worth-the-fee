@@ -35,7 +35,7 @@ This page is information, not financial advice. Rates change daily, and sometime
 | Michael Kors Outlet | 10% | First reading |
 | [PetSmart](/rakuten-petsmart-cash-back-how-it-works/) | 10% | Same |
 | [Clinique](/rakuten-clinique-cash-back-how-it-works/) | 8% | Same |
-| [Finish Line](/rakuten-finish-line-cash-back-how-it-works/) | 8% | Same |
+| Finish Line | 8% | Same |
 | [LensCrafters](/rakuten-lenscrafters-cash-back-how-it-works/) | 8% | Same |
 | [MAC Cosmetics](/rakuten-mac-cosmetics-cash-back-how-it-works/) | 8% | Same |
 | [Origins](/rakuten-origins-cash-back-how-it-works/) | 8% | Same |
@@ -93,7 +93,7 @@ This page is information, not financial advice. Rates change daily, and sometime
 | [NARS](/rakuten-nars-cash-back-how-it-works/) | 4% | Same |
 | [NYX Cosmetics](/rakuten-nyx-cosmetics-cash-back-how-it-works/) | 4% | Same |
 | [Oakley](/rakuten-oakley-cash-back-how-it-works/) | Up to 4% | Same |
-| [Omaha Steaks](/rakuten-omaha-steaks-cash-back-how-it-works/) | 4% | Same |
+| Omaha Steaks | 4% | Same |
 | Panasonic | 4% | First reading |
 | Rack Room Shoes | 4% | First reading |
 | [Ray-Ban](/rakuten-ray-ban-cash-back-how-it-works/) | Up to 4% | Same |
