@@ -2239,9 +2239,35 @@ def sale_today_page():
     else:
         s2 = "Store rates were not read that morning, so there is no count of stores at 10% or 15% for the day."
         count_line = "Store rates were not read that morning."
-    answer = s1 + " " + s2
-    title = "Is Rakuten having a double cash back sale today?"
-    desc = f'Read {long(last)}: Rakuten\'s promotions page is headed "{head}". {count_line}'
+    # What changed for a shopper that morning, first: the Big Deal Reveal store Rakuten's blog named for the day (with the
+    # rate this site read) and the stores whose rate rose since the reading before. Owner review 2026-12-03 (E008).
+    lead, lead_desc, reveal = "", "", None
+    try:
+        _rf = extras_reveal.facts(extras_reveal._b())
+        if _rf and _rf.get("live") and _rf.get("day") == last and _rf.get("rate") not in (None, "None"):
+            reveal = _rf
+    except Exception:
+        reveal = None
+    _rc = [c for c in _rate_changes() if c["day"] == last]
+    rose = _rc[0]["rose"] if _rc else []
+    if reveal:
+        lead = (f"Rakuten's sale named for today is its Big Deal Reveal: the store for {long(last)} is {reveal['store']}, and its Rakuten page "
+                f"showed {_say(reveal['rate'])} cash back at this site's morning reading ({reveal['announced']} announced on Rakuten's blog). ")
+        lead_desc = f"{reveal['store']} at {_say(reveal['rate'])} (Big Deal Reveal). "
+    if _rc:
+        if rose:
+            lead += (f"{_stores(len(rose)).capitalize()} showed a higher rate than the day before: "
+                     + ", ".join(f"{x[1]} ({_say(x[2])} to {_say(x[3])})" for x in rose[:4])
+                     + (f" and {len(rose) - 4} more" if len(rose) > 4 else "") + ". ")
+            lead_desc += f"{len(rose)} rates up. "
+        else:
+            lead += "No store this site reads showed a higher rate than the day before. "
+    answer = lead + s1 + " " + s2
+    title = (f"Is Rakuten having a sale today? {date.fromisoformat(last).strftime('%B %-d')}: {reveal['store']} at {_say(reveal['rate'])}"
+             if reveal else "Is Rakuten having a double cash back sale today?")
+    desc = f'Read {long(last)}: {lead_desc}Rakuten\'s promotions page is headed "{head}". {count_line}'
+    if len(desc) > 165:
+        desc = f'Read {long(last)}: {lead_desc}{count_line}'
     # every day read, newest first
     days = sorted(set(per) | set(ev), reverse=True)
     def cell(d, i):
@@ -2308,7 +2334,7 @@ def sale_today_page():
         named_md = (f"## Named Rakuten sale events in {yr}, as stated by Rakuten\n\n"
                     + "\n".join(f"- {r['event']}: {r['starts']} to {r['ends']}. {r.get('stated', '')} Source: {r['source']} (read {r['read']})." for r in named)
                     + "\n\n")
-    faq = [("Is Rakuten having a double cash back or 15% cash back sale today?", f"{s1} {count_line}"),
+    faq = ([("Is Rakuten having a sale today?", answer)] if lead else []) + [("Is Rakuten having a double cash back or 15% cash back sale today?", f"{s1} {count_line}"),
            ("How many stores are at 10% cash back or more on Rakuten today?", s2 if today else count_line),
            ("When is the next Rakuten Big Give Week or double cash back sale?", next_line)]
     body = f"""
