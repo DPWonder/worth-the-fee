@@ -58,5 +58,12 @@
     "offer": "Fetch is a free phone app that gives points for photos of receipts. When checked on December 1, 2026, Fetch's own referral guide said a new user who enters a member's code and snaps a first receipt typically gets 2,000 points, sometimes more during promotions. The code must be entered before your first receipt: in the app, type QMPXUT when it asks for a referral code. The app shows the amount on the day you join.",
     "we_get": "QMPXUT is this site's own referral code. If you enter it and snap your first receipt, the person who runs this site also gets points from Fetch (typically 2,000).",
     "top": "Fetch is a free receipt app. When checked on December 1, 2026, its referral guide said a new user who enters a member's code (ours is QMPXUT) before a first receipt typically gets 2,000 points."
+  },
+  "chasechecking": {
+    "name": "Chase checking accounts",
+    "url": "https://www.chase.com/personal/offers/raf?key=3868272741",
+    "button": "See the Chase checking offers",
+    "offer": "When checked on December 3, 2026, the referral page showed new-customer bonuses of $175 on Chase Secure Banking after 10 qualifying transactions in 60 days, $400 on Chase Total Checking after $1,000 of direct deposits within 90 days, and $650 on Chase Premier Plus Checking after $15,000 of new money held for 90 days. Each account has a monthly fee unless you meet its conditions. Offers change, so read the page.",
+    "we_get": "If you open an eligible account through this link, the person who runs this site gets $50 from Chase, up to $500 a year."
   }
 }
