@@ -18,3 +18,6 @@ research/rakuten-referrals.csv
 research/daily-*.md
 research/tune-up-*.md
 research/join-pages-*.md
+
+# Private probe, scoreboard and experiment ledger (private-sync.sh)
+research/private/

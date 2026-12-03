@@ -7,6 +7,6 @@ G=(git --git-dir=.private.git --work-tree=.)
 setopt null_glob
 "${G[@]}" add -f RESUME.md private-sync.sh outreach posts \
   research/owner-log.md research/numbers.csv research/compounding.csv research/bing*.csv research/rakuten-referrals.csv \
-  research/daily-*.md research/tune-up-*.md research/join-pages-*.md 2>/dev/null
+  research/daily-*.md research/tune-up-*.md research/join-pages-*.md research/private 2>/dev/null
 "${G[@]}" commit -q -m "${1:-Logs $(date +%F\ %H:%M)}" || { echo "Private logs: nothing new."; exit 0; }
 "${G[@]}" push -q origin main && echo "Private logs saved."

@@ -14,6 +14,8 @@ grep -q "^$(date +%F)," research/befrugal-rates.csv 2>/dev/null || .venv/bin/pyt
 grep -q "^$(date +%F)," research/capital-one-shopping-rates.csv 2>/dev/null || .venv/bin/python cos_rates.py >/dev/null 2>&1 || echo "Capital One Shopping rates not read today."
 .venv/bin/python check.py
 .venv/bin/python build.py
+# Pages people arrive on must keep their title, address, buttons and place in search (research/private/protected.json).
+[ -f research/private/protected.json ] && .venv/bin/python guard.py
 git add -A
 git commit -q -m "${1:-Update site}" || echo "Nothing new to commit."
 git push -q origin main

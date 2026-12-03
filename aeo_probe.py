@@ -1,0 +1,117 @@
+"""Daily visibility probe: where does this site show for the questions people ask?
+
+Bing is where ChatGPT and Copilot look pages up; Brave is where Claude does. For each question in
+research/private/probe-queries.txt (one per line, # for notes) this reads the first page of results on both
+and writes the position of the first itsworththefee.com result (0 = not shown) to research/private/probe.csv,
+one row per engine and question per day. It prints a one-line summary per engine and, against the last
+reading, which questions were won and which were lost.
+
+Run:  .venv/bin/python aeo_probe.py          (skips if today is already recorded)
+      .venv/bin/python aeo_probe.py --force  (reads again)
+Read only: it only fetches public result pages, slowly (a few seconds between requests).
+"""
+import csv, html, random, re, sys, time, urllib.error, urllib.parse, urllib.request
+from datetime import date
+from pathlib import Path
+
+ROOT = Path(__file__).parent
+PRIV = ROOT / "research" / "private"
+QUERIES = PRIV / "probe-queries.txt"
+OUT = PRIV / "probe.csv"
+SITE = "itsworththefee.com"
+UA = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"
+SKIP = ("bing.com", "microsoft.com", "brave.com", "bravesoftware", "imgs.search", "cdn.search", "w3.org", "schema.org")
+
+
+def fetch(url):
+    req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept-Language": "en-US,en;q=0.9"})
+    return urllib.request.urlopen(req, timeout=25).read().decode("utf-8", "ignore")
+
+
+def domains_in_order(urls):
+    seen, out = set(), []
+    for u in urls:
+        u = html.unescape(u)
+        host = urllib.parse.urlparse(u if "//" in u else "https://" + u).netloc.lower().removeprefix("www.")
+        if not host or any(s in host for s in SKIP) or (host, u) in seen:
+            continue
+        seen.add((host, u))
+        if not out or out[-1][0] != host:
+            out.append((host, u))
+    return out
+
+
+def bing(q):
+    page = fetch("https://www.bing.com/search?" + urllib.parse.urlencode({"q": q, "setlang": "en-US", "cc": "US", "count": "10"}))
+    blocks = re.findall(r'<li class="b_algo".*?</cite>', page, re.S)
+    cites = [re.sub(r"<[^>]+>", "", re.search(r"<cite>(.*?)</cite>", b, re.S).group(1)).replace(" › ", "/").strip()
+             for b in blocks if "<cite>" in b]
+    return domains_in_order(cites), len(blocks)
+
+
+def brave(q):
+    for wait in (0, 60, 120):  # Brave answers 429 when asked too fast: wait and ask again, twice
+        time.sleep(wait)
+        try:
+            page = fetch("https://search.brave.com/search?" + urllib.parse.urlencode({"q": q, "source": "web"}))
+            break
+        except urllib.error.HTTPError as e:
+            if e.code != 429 or wait == 120:
+                raise
+    hrefs = re.findall(r'<a href="(https?://[^"]+)"', page)
+    return domains_in_order(hrefs)[:20], len(hrefs)
+
+
+def _old_brave(q):
+    page = fetch("https://search.brave.com/search?" + urllib.parse.urlencode({"q": q, "source": "web"}))
+    hrefs = re.findall(r'<a href="(https?://[^"]+)"', page)
+    return domains_in_order(hrefs)[:20], len(hrefs)
+
+
+def position(results):
+    for i, (host, u) in enumerate(results, 1):
+        if host.endswith(SITE):
+            return i, u
+    return 0, ""
+
+
+def main():
+    today = date.today().isoformat()
+    PRIV.mkdir(parents=True, exist_ok=True)
+    rows = list(csv.DictReader(open(OUT))) if OUT.exists() else []
+    if any(r["date"] == today for r in rows) and "--force" not in sys.argv:
+        print("Probe already read today."); return
+    rows = [r for r in rows if r["date"] != today]
+    qs = [l.strip() for l in open(QUERIES) if l.strip() and not l.startswith("#")]
+    new = []
+    for q in qs:
+        for name, fn in (("bing", bing), ("brave", brave)):
+            try:
+                res, n = fn(q)
+                pos, url = position(res) if n else ("", "")
+            except Exception as e:  # a blocked or failed read is recorded as blank, never as "not shown"
+                pos, url = "", f"error: {type(e).__name__}"
+            new.append({"date": today, "engine": name, "query": q, "position": pos, "url": url})
+            time.sleep(random.uniform(12, 18) if name == "brave" else random.uniform(2.5, 5))
+    rows += new
+    with open(OUT, "w", newline="") as f:
+        w = csv.DictWriter(f, ["date", "engine", "query", "position", "url"]); w.writeheader(); w.writerows(rows)
+    prev_day = max((r["date"] for r in rows if r["date"] < today), default=None)
+    prev = {(r["engine"], r["query"]): r["position"] for r in rows if r["date"] == prev_day}
+    for eng in ("bing", "brave"):
+        mine = [r for r in new if r["engine"] == eng]
+        read = [r for r in mine if r["position"] != ""]
+        shown = [r for r in read if int(r["position"]) > 0]
+        top3 = [r for r in shown if int(r["position"]) <= 3]
+        print(f"{eng}: shown for {len(shown)} of {len(read)} questions read ({len(mine) - len(read)} unreadable), top 3 for {len(top3)}")
+        for r in mine:
+            was = prev.get((eng, r["query"]))
+            if was in (None, "") or r["position"] == "":
+                continue
+            a, b = int(was), int(r["position"])
+            if a == 0 and b > 0: print(f"  WON  {r['query']} (now {b})")
+            if a > 0 and b == 0: print(f"  LOST {r['query']} (was {a})")
+
+
+if __name__ == "__main__":
+    main()
