@@ -1,5 +1,5 @@
 ---
-title: Rakuten Columbia cash back: does it work, and what is excluded?
+title: "Rakuten Columbia cash back today: the rate and what is excluded"
 slug: rakuten-columbia-cash-back-how-it-works
 description: 2% on November 25, 2026, with no raised rate. Gift cards, pro and employee discount orders and the Star Wars Collection earn nothing.
 topic: rakuten

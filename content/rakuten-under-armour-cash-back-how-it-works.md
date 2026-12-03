@@ -1,5 +1,5 @@
 ---
-title: Rakuten Under Armour cash back: does it work, and what is excluded?
+title: "Rakuten Under Armour cash back today: the rate and what is excluded"
 slug: rakuten-under-armour-cash-back-how-it-works
 description: 10% on November 25, 2026, raised from 2%. Orders using a code not listed on Rakuten, gift cards and non-US shipping earn nothing.
 topic: rakuten
