@@ -1,11 +1,11 @@
 # Rakuten Old Navy cash back: does it work, and what is excluded?
 
 Source: https://itsworththefee.com/rakuten-old-navy-cash-back-how-it-works/
-Rate read from Rakuten: 2026-12-02
+Rate read from Rakuten: 2026-12-03
 Facts checked: 2026-11-22
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On December 2, 2026, Rakuten's page for Old Navy showed 2% cash back (2 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the lowest of our 9 daily readings since Nov 24). BeFrugal's page for Old Navy showed 4% cash back the same morning.
+On December 3, 2026, Rakuten's page for Old Navy showed 2% cash back (2 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the lowest of our 10 daily readings since Nov 24). BeFrugal's page for Old Navy showed 9% cash back the same morning.
 
 Yes. On November 22, 2026, Rakuten's Old Navy page showed 2% cash back, with no raised rate. Gift cards, e-gift cards, Joseph Altuzarra items and the part of an order paid for with reward points are excluded.
 

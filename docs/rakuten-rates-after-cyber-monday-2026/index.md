@@ -1,14 +1,15 @@
 # Which Rakuten stores dropped after Cyber Monday 2026? By store
 
 Source: https://itsworththefee.com/rakuten-rates-after-cyber-monday-2026/
-Rates read: 2026-12-02
+Rates read: 2026-12-03
 Publisher: Worth the Fee (independent; this page ends with a disclosed referral link)
 
-On December 2, 2026, 2 days after Cyber Monday, 53 of the 170 stores we read every morning still showed the same Rakuten cash back rate as on Cyber Monday, November 30, 2026. 87 showed a lower rate and 3 a higher one; 25 showed no cash back on both days.
+On December 3, 2026, 3 days after Cyber Monday, 50 of the 170 stores we read every morning still showed the same Rakuten cash back rate as on Cyber Monday, November 30, 2026. 88 showed a lower rate and 5 a higher one; 25 showed no cash back on both days.
 
-| Store | Nov 30 (Cyber Monday) | Dec 2 | Against Cyber Monday |
+| Store | Nov 30 (Cyber Monday) | Dec 3 | Against Cyber Monday |
 |---|---|---|---|
 | Viator | 15% | 11% | lower |
+| Bluemercury | 15% | 10% | lower |
 | Kate Spade | 20% | 10% | lower |
 | Michael Kors | 15% | 10% | lower |
 | PetSmart | 20% | 10% | lower |
@@ -25,9 +26,9 @@ On December 2, 2026, 2 days after Cyber Monday, 53 of the 170 stores we read eve
 | Nike | 10% | 6% | lower |
 | Steve Madden | 15% | 6% | lower |
 | Booking.com | Up to 8% | Up to 5% | lower |
+| Estee Lauder | 15% | 5% | lower |
 | IHG | 15% | Up to 5% | lower |
 | Adidas | Up to 15% | Up to 4% | lower |
-| Bluemercury | 15% | 4% | lower |
 | Chewy | 15% | 4% | lower |
 | Crate & Barrel | Up to 15% | Up to 4% | lower |
 | Oakley | Up to 25% | Up to 4% | lower |
@@ -37,7 +38,6 @@ On December 2, 2026, 2 days after Cyber Monday, 53 of the 170 stores we read eve
 | Backcountry | 15% | 3% | lower |
 | Champs Sports | 15% | 3% | lower |
 | Crocs | 15% | 3% | lower |
-| Estee Lauder | 15% | 3% | lower |
 | Expedia | Up to 15% | Up to 3% | lower |
 | Hoka | 15% | 3% | lower |
 | Hotels.com | Up to 15% | Up to 3% | lower |
@@ -76,6 +76,7 @@ On December 2, 2026, 2 days after Cyber Monday, 53 of the 170 stores we read eve
 | Levi's | 15% | 2% | lower |
 | Loft | 15% | 2% | lower |
 | Logitech | 5% | 2% | lower |
+| Neiman Marcus | Up to 20% | 2% | lower |
 | Office Depot | Up to 15% | 2% | lower |
 | Old Navy | 15% | 2% | lower |
 | Petco | 20% | 2% | lower |
@@ -97,8 +98,6 @@ On December 2, 2026, 2 days after Cyber Monday, 53 of the 170 stores we read eve
 | Lowe's | Up to 8% | 1% | lower |
 | AT&T | Up to $150 | Up to $50 | changed |
 | Verizon | Up to $150 | Up to $75 | changed |
-| Neiman Marcus | Up to 20% | Up to 20% | same |
-| Under Armour | 15% | 15% | same |
 | Best Buy | Up to 6% | Up to 6% | same |
 | Samsung | Up to 6% | Up to 6% | same |
 | Patagonia | 5% | 5% | same |
@@ -116,7 +115,6 @@ On December 2, 2026, 2 days after Cyber Monday, 53 of the 170 stores we read eve
 | Travelocity | Up to 3% | Up to 3% | same |
 | Avis | 2.5% | 2.5% | same |
 | Budget | 2.5% | 2.5% | same |
-| 1-800-Flowers | 2% | 2% | same |
 | Advance Auto Parts | 2% | 2% | same |
 | Ann Taylor | 2% | 2% | same |
 | Apple | 2% | 2% | same |
@@ -175,15 +173,17 @@ On December 2, 2026, 2 days after Cyber Monday, 53 of the 170 stores we read eve
 | Williams Sonoma | None | None | same |
 | World Market | None | None | same |
 | Wyndham | None | None | same |
-| Sonos | 2% | 6% | higher |
+| Under Armour | 15% | 20% | higher |
+| 1-800-Flowers | 2% | 5% | higher |
 | StubHub | 2% | 5% | higher |
 | Shutterfly | 2% | 4% | higher |
+| Sonos | 2% | 4% | higher |
 
 **Do Rakuten's Cyber Monday rates last after Monday?**
-For some stores. On December 2, 2026, 53 of 170 stores read still showed their Cyber Monday rate and 87 showed less, among them Viator (11%, was 15%), Kate Spade (10%, was 20%), Michael Kors (10%, was 15%), PetSmart (10%, was 20%), Clinique (8%, was 15%), Finish Line (8%, was 15%).
+For some stores. On December 3, 2026, 50 of 170 stores read still showed their Cyber Monday rate and 88 showed less, among them Viator (11%, was 15%), Bluemercury (10%, was 15%), Kate Spade (10%, was 20%), Michael Kors (10%, was 15%), PetSmart (10%, was 20%), Clinique (8%, was 15%).
 
 **Which stores still pay their Cyber Monday rate on Rakuten?**
-On December 2, 2026: Neiman Marcus (up to 20%), Under Armour (15%), Best Buy (up to 6%), Samsung (up to 6%), Patagonia (5%), TurboTax (5%), 1-800 Contacts (4%), Reebok (4%), and 45 more in the table.
+On December 3, 2026: Best Buy (up to 6%), Samsung (up to 6%), Patagonia (5%), TurboTax (5%), 1-800 Contacts (4%), Reebok (4%), Tripadvisor (4%), Acer (3%), and 42 more in the table.
 
 **How is this measured?**
 A script reads the headline rate in the title of each store's public page on rakuten.com once a day, at about 5 AM Pacific. "Up to" rates apply to some categories only, and a rate can change within a day.

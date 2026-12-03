@@ -1,11 +1,11 @@
 # Rakuten Newegg cash back: does it work, and what is excluded?
 
 Source: https://itsworththefee.com/rakuten-newegg-cash-back-how-it-works/
-Rate read from Rakuten: 2026-12-02
+Rate read from Rakuten: 2026-12-03
 Facts checked: 2026-11-25
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On December 2, 2026, Rakuten's page for Newegg showed 1% cash back (1 Membership Rewards point per dollar if your Rakuten account is set to Amex points; the same on all 9 days we read it since Nov 24). BeFrugal's page for Newegg showed 2.5% cash back the same morning.
+On December 3, 2026, Rakuten's page for Newegg showed 1% cash back (1 Membership Rewards point per dollar if your Rakuten account is set to Amex points; the same on all 10 days we read it since Nov 24). BeFrugal's page for Newegg showed 2.5% cash back the same morning.
 
 Yes, Rakuten pays cash back at Newegg. On November 25, 2026, Rakuten's Newegg page showed 1% cash back, with no raised rate. Gift cards earn nothing, and orders using coupon codes that begin with any of seven named prefixes, such as EMC, earn nothing.
 

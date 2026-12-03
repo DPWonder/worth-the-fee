@@ -1,11 +1,11 @@
 # Does Rakuten work at Home Depot? No cash back, and what pays instead
 
 Source: https://itsworththefee.com/rakuten-home-depot-cash-back-how-it-works/
-Rate read from Rakuten: 2026-12-02
+Rate read from Rakuten: 2026-12-03
 Facts checked: 2026-12-01
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On December 2, 2026, Rakuten's page for Home Depot showed no cash back (the same on all 9 days we read it since Nov 24). BeFrugal's page for Home Depot showed up to 10.1% cash back the same morning.
+On December 3, 2026, Rakuten's page for Home Depot showed no cash back (the same on all 10 days we read it since Nov 24). BeFrugal's page for Home Depot showed up to 10.1% cash back the same morning.
 
 No. The Home Depot has a page on Rakuten, but on December 1, 2026 that page showed "No Cash Back" and listed coupons only, as it did on all 9 days this site read it from November 21 to December 1, 2026, Black Friday and Cyber Monday included. An order started there earned nothing, in any category; on the same day BeFrugal's Home Depot page showed up to 10.1% and Capital One Shopping's showed 1%.
 

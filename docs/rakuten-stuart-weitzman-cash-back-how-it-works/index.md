@@ -1,15 +1,16 @@
-# Rakuten Stuart Weitzman cash back today: 20%
+# Rakuten Stuart Weitzman cash back today: 4%
 
 Source: https://itsworththefee.com/rakuten-stuart-weitzman-cash-back-how-it-works/
-Rates read: 2026-12-02
+Rates read: 2026-12-03
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On December 2, 2026, Rakuten's page for Stuart Weitzman showed 20% cash back. Rakuten's terms on that page, read December 2, 2026, say gift cards, Disney products and employee purchases earn nothing. That is our first reading of this store. Capital One Shopping's page for Stuart Weitzman showed 6% back in Shopping Rewards, redeemed for e-gift cards, the same day.
+On December 3, 2026, Rakuten's page for Stuart Weitzman showed 4% cash back. Rakuten's terms on that page, read December 2, 2026, say gift cards, Disney products and employee purchases earn nothing. Our 2 daily readings since Dec 2 are in the table below. Capital One Shopping's page for Stuart Weitzman showed 6% back in Shopping Rewards, redeemed for e-gift cards, the same day.
 
 ## Every reading of Stuart Weitzman
 
 | Day read | Headline rate |
 |---|---|
+| 2026-12-03 | 4% |
 | 2026-12-02 | 20% |
 
 ## What Rakuten's page says does not earn cash back at Stuart Weitzman
@@ -22,13 +23,13 @@ Read 2026-12-02.
 ## Quick answers
 
 **What is the Rakuten cash back rate at Stuart Weitzman today?**
-On December 2, 2026, Rakuten's page for Stuart Weitzman showed 20% cash back. Rakuten's terms on that page, read December 2, 2026, say gift cards, Disney products and employee purchases earn nothing. That is our first reading of this store. Capital One Shopping's page for Stuart Weitzman showed 6% back in Shopping Rewards, redeemed for e-gift cards, the same day.
+On December 3, 2026, Rakuten's page for Stuart Weitzman showed 4% cash back. Rakuten's terms on that page, read December 2, 2026, say gift cards, Disney products and employee purchases earn nothing. Our 2 daily readings since Dec 2 are in the table below. Capital One Shopping's page for Stuart Weitzman showed 6% back in Shopping Rewards, redeemed for e-gift cards, the same day.
 
 **What is the highest Rakuten rate Stuart Weitzman has shown?**
-Our one reading, on December 2, 2026, showed 20% cash back, so there is no higher or lower reading to compare.
+The highest of our 2 daily readings since December 2, 2026 is 20% cash back, last seen December 2, 2026. The lowest is 4% cash back, last seen December 3, 2026.
 
 **How often does the Rakuten rate at Stuart Weitzman change?**
-In 1 daily reading since December 2, 2026, the headline changed 0 times. It has shown 20% cash back on every reading.
+In 2 daily readings since December 2, 2026, the headline changed 1 time. It has shown 4% cash back since December 3, 2026.
 
 **What is excluded from Rakuten cash back at Stuart Weitzman?**
 As read on December 2, 2026 from the terms on Rakuten's page for Stuart Weitzman: Gift cards, Disney products and employee purchases earn nothing. A coupon or promotional code that is not listed on Rakuten may void the cash back.

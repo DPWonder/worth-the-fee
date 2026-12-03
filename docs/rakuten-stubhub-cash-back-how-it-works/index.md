@@ -1,11 +1,11 @@
 # Rakuten StubHub cash back: does it work, and what is excluded?
 
 Source: https://itsworththefee.com/rakuten-stubhub-cash-back-how-it-works/
-Rate read from Rakuten: 2026-12-02
+Rate read from Rakuten: 2026-12-03
 Facts checked: 2026-11-25
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On December 2, 2026, Rakuten's page for StubHub showed 5% cash back (5 Membership Rewards points per dollar if your Rakuten account is set to Amex points; our 9 daily readings since Nov 24 range from 2% to 7%). BeFrugal's page for StubHub showed 4% cash back the same morning.
+On December 3, 2026, Rakuten's page for StubHub showed 5% cash back (5 Membership Rewards points per dollar if your Rakuten account is set to Amex points; our 10 daily readings since Nov 24 range from 2% to 7%). BeFrugal's page for StubHub showed 9% cash back the same morning.
 
 Yes, Rakuten pays cash back at StubHub. On November 25, 2026, Rakuten's StubHub page showed 7% cash back, marked "was 2%". Buying or redeeming gift cards and orders completed by ticket brokers earn nothing, and the terms say a coupon code not listed on Rakuten will void cash back.
 

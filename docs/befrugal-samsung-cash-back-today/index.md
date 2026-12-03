@@ -1,14 +1,14 @@
 # What is BeFrugal's cash back rate at Samsung today?
 
 Source: https://itsworththefee.com/befrugal-samsung-cash-back-today/
-Rates read: 2026-12-02
+Rates read: 2026-12-03
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On December 2, 2026, BeFrugal's Samsung page showed a headline rate of 7%; Rakuten's showed up to 6% the same morning. An "up to" rate is a ceiling: it applies to some items or categories only, and most earn less.
+On December 3, 2026, BeFrugal's Samsung page showed a headline rate of 7%; Rakuten's showed up to 6% the same morning. An "up to" rate is a ceiling: it applies to some items or categories only, and most earn less.
 
-## BeFrugal and Rakuten at Samsung on December 2, 2026
+## BeFrugal and Rakuten at Samsung on December 3, 2026
 
-| Site | Rate on Dec 2 | Rate on Dec 1 |
+| Site | Rate on Dec 3 | Rate on Dec 2 |
 |---|---|---|
 | BeFrugal | 7% | 7% |
 | Rakuten | Up to 6% | Up to 6% |
@@ -17,6 +17,7 @@ BeFrugal's headline rate was the higher of the two that morning, by 1 percentage
 
 ## Every BeFrugal reading on file for Samsung
 
+- 2026-12-03: 7%
 - 2026-12-02: 7%
 - 2026-12-01: 7%
 
@@ -28,13 +29,13 @@ How BeFrugal's sign-up bonus works: https://itsworththefee.com/befrugal-sign-up-
 ## Quick answers
 
 **How much cash back does BeFrugal show at Samsung today?**
-On December 2, 2026, BeFrugal's Samsung page showed a headline rate of 7%; Rakuten's showed up to 6% the same morning. An "up to" rate is a ceiling: it applies to some items or categories only, and most earn less. A rate can change within a day, so the rate BeFrugal shows when you activate is the one that counts.
+On December 3, 2026, BeFrugal's Samsung page showed a headline rate of 7%; Rakuten's showed up to 6% the same morning. An "up to" rate is a ceiling: it applies to some items or categories only, and most earn less. A rate can change within a day, so the rate BeFrugal shows when you activate is the one that counts.
 
 **Does BeFrugal or Rakuten show more cash back at Samsung today?**
-On December 2, 2026, BeFrugal's Samsung page showed 7% and Rakuten's showed up to 6%. BeFrugal's headline rate was the higher of the two that morning, by 1 percentage point. A gap between headline rates is not the gap on a given item.
+On December 3, 2026, BeFrugal's Samsung page showed 7% and Rakuten's showed up to 6%. BeFrugal's headline rate was the higher of the two that morning, by 1 percentage point. A gap between headline rates is not the gap on a given item.
 
 **Has BeFrugal's rate at Samsung changed since the reading before?**
-BeFrugal's headline rate at Samsung was 7% on December 1, 2026 and 7% on December 2, 2026. It did not change between those two readings. 2 daily readings are on file for this store.
+BeFrugal's headline rate at Samsung was 7% on December 2, 2026 and 7% on December 3, 2026. It did not change between those two readings. 3 daily readings are on file for this store.
 
 ## Sources
 

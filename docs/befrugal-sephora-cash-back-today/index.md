@@ -1,22 +1,23 @@
 # What is BeFrugal's cash back rate at Sephora today?
 
 Source: https://itsworththefee.com/befrugal-sephora-cash-back-today/
-Rates read: 2026-12-02
+Rates read: 2026-12-03
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On December 2, 2026, BeFrugal's Sephora page showed a headline rate of 5%; Rakuten's showed 2% the same morning.
+On December 3, 2026, BeFrugal's Sephora page showed a headline rate of 5%; Rakuten's showed 2% the same morning.
 
-## BeFrugal and Rakuten at Sephora on December 2, 2026
+## BeFrugal and Rakuten at Sephora on December 3, 2026
 
-| Site | Rate on Dec 2 | Rate on Dec 1 |
+| Site | Rate on Dec 3 | Rate on Dec 2 |
 |---|---|---|
-| BeFrugal | 5% | 7.5% |
+| BeFrugal | 5% | 5% |
 | Rakuten | 2% | 2% |
 
 BeFrugal's headline rate was the higher of the two that morning, by 3 percentage points.
 
 ## Every BeFrugal reading on file for Sephora
 
+- 2026-12-03: 5%
 - 2026-12-02: 5%
 - 2026-12-01: 7.5%
 
@@ -28,13 +29,13 @@ How BeFrugal's sign-up bonus works: https://itsworththefee.com/befrugal-sign-up-
 ## Quick answers
 
 **How much cash back does BeFrugal show at Sephora today?**
-On December 2, 2026, BeFrugal's Sephora page showed a headline rate of 5%; Rakuten's showed 2% the same morning. A rate can change within a day, so the rate BeFrugal shows when you activate is the one that counts.
+On December 3, 2026, BeFrugal's Sephora page showed a headline rate of 5%; Rakuten's showed 2% the same morning. A rate can change within a day, so the rate BeFrugal shows when you activate is the one that counts.
 
 **Does BeFrugal or Rakuten show more cash back at Sephora today?**
-On December 2, 2026, BeFrugal's Sephora page showed 5% and Rakuten's showed 2%. BeFrugal's headline rate was the higher of the two that morning, by 3 percentage points.
+On December 3, 2026, BeFrugal's Sephora page showed 5% and Rakuten's showed 2%. BeFrugal's headline rate was the higher of the two that morning, by 3 percentage points.
 
 **Has BeFrugal's rate at Sephora changed since the reading before?**
-BeFrugal's headline rate at Sephora was 7.5% on December 1, 2026 and 5% on December 2, 2026. That is down 2.5 percentage points. 2 daily readings are on file for this store.
+BeFrugal's headline rate at Sephora was 5% on December 2, 2026 and 5% on December 3, 2026. It did not change between those two readings. 3 daily readings are on file for this store.
 
 ## Sources
 

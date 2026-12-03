@@ -1,15 +1,16 @@
 # Rakuten Timberland cash back today: 2%
 
 Source: https://itsworththefee.com/rakuten-timberland-cash-back-how-it-works/
-Rates read: 2026-12-02
+Rates read: 2026-12-03
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On December 2, 2026, Rakuten's page for Timberland showed 2% cash back. That is the lowest of our 4 daily readings since Nov 29; the highest was 15%, last seen Nov 30. BeFrugal's page for Timberland showed 1% cash back the same morning.
+On December 3, 2026, Rakuten's page for Timberland showed 2% cash back. That is the lowest of our 5 daily readings since Nov 29; the highest was 15%, last seen Nov 30. BeFrugal's page for Timberland showed 6% cash back the same morning.
 
 ## Every reading of Timberland
 
 | Day read | Headline rate |
 |---|---|
+| 2026-12-03 | 2% |
 | 2026-12-02 | 2% |
 | 2026-12-01 | 10% |
 | 2026-11-30 | 15% |
@@ -18,13 +19,13 @@ On December 2, 2026, Rakuten's page for Timberland showed 2% cash back. That is 
 ## Quick answers
 
 **What is the Rakuten cash back rate at Timberland today?**
-On December 2, 2026, Rakuten's page for Timberland showed 2% cash back. That is the lowest of our 4 daily readings since Nov 29; the highest was 15%, last seen Nov 30. BeFrugal's page for Timberland showed 1% cash back the same morning.
+On December 3, 2026, Rakuten's page for Timberland showed 2% cash back. That is the lowest of our 5 daily readings since Nov 29; the highest was 15%, last seen Nov 30. BeFrugal's page for Timberland showed 6% cash back the same morning.
 
 **What is the highest Rakuten rate Timberland has shown?**
-The highest of our 4 daily readings since November 29, 2026 is 15% cash back, last seen November 30, 2026. The lowest is 2% cash back, last seen December 2, 2026.
+The highest of our 5 daily readings since November 29, 2026 is 15% cash back, last seen November 30, 2026. The lowest is 2% cash back, last seen December 3, 2026.
 
 **How often does the Rakuten rate at Timberland change?**
-In 4 daily readings since November 29, 2026, the headline changed 3 times. It has shown 2% cash back since December 2, 2026.
+In 5 daily readings since November 29, 2026, the headline changed 3 times. It has shown 2% cash back since December 2, 2026.
 
 ## Sources
 

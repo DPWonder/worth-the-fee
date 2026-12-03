@@ -1,22 +1,23 @@
 # What is BeFrugal's cash back rate at Lowe's today?
 
 Source: https://itsworththefee.com/befrugal-lowes-cash-back-today/
-Rates read: 2026-12-02
+Rates read: 2026-12-03
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On December 2, 2026, BeFrugal's Lowe's page showed a headline rate of up to 2%; Rakuten's showed 1% the same morning. An "up to" rate is a ceiling: it applies to some items or categories only, and most earn less.
+On December 3, 2026, BeFrugal's Lowe's page showed a headline rate of up to 7%; Rakuten's showed 1% the same morning. An "up to" rate is a ceiling: it applies to some items or categories only, and most earn less.
 
-## BeFrugal and Rakuten at Lowe's on December 2, 2026
+## BeFrugal and Rakuten at Lowe's on December 3, 2026
 
-| Site | Rate on Dec 2 | Rate on Dec 1 |
+| Site | Rate on Dec 3 | Rate on Dec 2 |
 |---|---|---|
-| BeFrugal | Up to 2% | Up to 7% |
-| Rakuten | 1% | Up to 6% |
+| BeFrugal | Up to 7% | Up to 2% |
+| Rakuten | 1% | 1% |
 
-BeFrugal's headline rate was the higher of the two that morning, by 1 percentage point. A gap between headline rates is not the gap on a given item.
+BeFrugal's headline rate was the higher of the two that morning, by 6 percentage points. A gap between headline rates is not the gap on a given item.
 
 ## Every BeFrugal reading on file for Lowe's
 
+- 2026-12-03: Up to 7%
 - 2026-12-02: Up to 2%
 - 2026-12-01: Up to 7%
 
@@ -28,13 +29,13 @@ How BeFrugal's sign-up bonus works: https://itsworththefee.com/befrugal-sign-up-
 ## Quick answers
 
 **How much cash back does BeFrugal show at Lowe's today?**
-On December 2, 2026, BeFrugal's Lowe's page showed a headline rate of up to 2%; Rakuten's showed 1% the same morning. An "up to" rate is a ceiling: it applies to some items or categories only, and most earn less. A rate can change within a day, so the rate BeFrugal shows when you activate is the one that counts.
+On December 3, 2026, BeFrugal's Lowe's page showed a headline rate of up to 7%; Rakuten's showed 1% the same morning. An "up to" rate is a ceiling: it applies to some items or categories only, and most earn less. A rate can change within a day, so the rate BeFrugal shows when you activate is the one that counts.
 
 **Does BeFrugal or Rakuten show more cash back at Lowe's today?**
-On December 2, 2026, BeFrugal's Lowe's page showed up to 2% and Rakuten's showed 1%. BeFrugal's headline rate was the higher of the two that morning, by 1 percentage point. A gap between headline rates is not the gap on a given item.
+On December 3, 2026, BeFrugal's Lowe's page showed up to 7% and Rakuten's showed 1%. BeFrugal's headline rate was the higher of the two that morning, by 6 percentage points. A gap between headline rates is not the gap on a given item.
 
 **Has BeFrugal's rate at Lowe's changed since the reading before?**
-BeFrugal's headline rate at Lowe's was up to 7% on December 1, 2026 and up to 2% on December 2, 2026. That is down 5 percentage points. 2 daily readings are on file for this store.
+BeFrugal's headline rate at Lowe's was up to 2% on December 2, 2026 and up to 7% on December 3, 2026. That is up 5 percentage points. 3 daily readings are on file for this store.
 
 ## Sources
 
