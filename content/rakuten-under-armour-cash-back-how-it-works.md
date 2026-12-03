@@ -1,17 +1,44 @@
 ---
 title: "Rakuten Under Armour cash back today: the rate and what is excluded"
 slug: rakuten-under-armour-cash-back-how-it-works
-description: 10% on November 25, 2026, raised from 2%. Orders using a code not listed on Rakuten, gift cards and non-US shipping earn nothing.
+description: 20% on December 3, 2026 (Big Deal Reveal), was 2%. Orders using a code not listed on Rakuten, gift cards and non-US shipping earn nothing.
 topic: rakuten
 cta: rakuten
-checked: 2026-11-25
+checked: 2026-12-03
 ---
 
-Yes. On November 25, 2026, Rakuten's Under Armour page showed 10% cash back, raised from a base of 2%. The biggest exclusion is coupon codes: an order using any code not listed on Rakuten earns nothing, and gift cards and orders shipped outside the United States are excluded too.
+Yes. On the morning of December 3, 2026, Rakuten's Under Armour page showed 20% cash back with a "was 2%" label; Rakuten's blog named Under Armour as that day's Big Deal Reveal store. The rate was 15% from November 29 to December 2 and 10% on November 25. The biggest exclusion is coupon codes: an order using any code not listed on Rakuten earns nothing, and gift cards and orders shipped outside the United States are excluded too.
 
 This page is information, not financial advice. Rates change daily, so check the store page on Rakuten on the day you buy. For this morning's headline rate at other stores, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
-## The rate seen on November 25, 2026
+## The rate seen on December 3, 2026
+
+| Item | What the page showed on December 3 |
+|---|---|
+| Headline rate | 20% |
+| Rakuten's "was" label | 2% |
+| Rate on the listed deals and products | 20%, each marked "was 2%" |
+| Exclusions | Same list as on November 25 (below) |
+| Posting time | Added to the Rakuten account within one week |
+
+The page does not say when 20% ends. At 20%, a $65.00 pair of UA Motion Women's Joggers, a price shown on Rakuten's page that morning, would earn $13.00; at the 2% base it would earn $1.30. Taxes and shipping do not count. For every store's reading this morning, see [Rakuten's Big Deal Reveal today](/rakuten-big-deal-reveal-today/) and [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
+
+### Daily readings
+
+| Date (2026) | Rate |
+|---|---|
+| Nov 24 | 10% |
+| Nov 25 | 10% |
+| Nov 26 | 15% |
+| Nov 27 | 15% |
+| Nov 28 | 12% |
+| Nov 29 | 15% |
+| Nov 30 | 15% |
+| Dec 1 | 15% |
+| Dec 2 | 15% |
+| Dec 3 | 20% |
+
+## The earlier reading, November 25, 2026
 
 | Item | What the page showed |
 |---|---|
@@ -43,7 +70,7 @@ The page also describes discounts that do not come from Rakuten: 15% off a first
 
 | Purchase | Earns? |
 |---|---|
-| Clothing or shoes, shipped to a US address, no outside code | Yes, 10% that day |
+| Clothing or shoes, shipped to a US address, no outside code | Yes, 20% on December 3 (10% on November 25) |
 | Same order with a code listed on Rakuten | Yes |
 | Same order with a code from elsewhere | No |
 | Gift card | No |
@@ -74,7 +101,7 @@ The page says cash back is added to the Rakuten account within one week, after t
 ## Quick answers
 
 **What rate does Rakuten pay at Under Armour?**
-10% on November 25, 2026, with a "was 2%" label. Rates change daily.
+20% on December 3, 2026, with a "was 2%" label; 10% on November 25. Rates change daily.
 
 **Can you use a promo code and still get cash back?**
 Only a code listed on Rakuten. Orders using other codes are excluded.
