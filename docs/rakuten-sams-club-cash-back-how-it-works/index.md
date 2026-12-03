@@ -2,12 +2,19 @@
 
 Source: https://itsworththefee.com/rakuten-sams-club-cash-back-how-it-works/
 Rate read from Rakuten: 2026-12-03
-Facts checked: 2026-11-24
+Facts checked: 2026-12-03
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
 On December 3, 2026, Rakuten's page for Sam's Club showed up to 8% cash back (up to 8 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the lowest of our 10 daily readings since Nov 24). BeFrugal's page for Sam's Club showed up to 8% cash back the same morning.
 
-Yes. On November 24, 2026, Rakuten's Sam's Club page showed up to 9% cash back: 9% on new memberships, raised from a usual 4%, and 3% on all other eligible items, raised from a usual 1%. Groceries, household essentials, membership renewals, Scan & Go purchases, cell phones and iPads earn nothing.
+On December 3, 2026, Rakuten's Sam's Club page showed up to 8% cash back: 8% on new memberships, marked "was 4%", and 2% on all other eligible items, marked "was 1%". On November 24, 2026 the same tiers read 9% and 3%. Groceries, household essentials, membership renewals, Scan & Go purchases, cell phones and iPads earn nothing.
+
+| Sam's Club on Rakuten | Nov 24, 2026 | Dec 3, 2026 |
+|---|---|---|
+| New memberships | 9% (was 4%) | 8% (was 4%) |
+| All other eligible items | 3% (was 1%) | 2% (was 1%) |
+| Pickup and Delivery from Club | 3% | 2% |
+| Headline | Up to 9% | Up to 8% |
 
 This page is information, not financial advice. Rates change daily, so check the store page on Rakuten on the day you buy. For this morning's headline rate here and at other stores, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
@@ -87,6 +94,29 @@ Rakuten's Costco page showed no cash back on the same day. See [Rakuten at Costc
 ## When you get the money
 
 Online purchases typically take 3 to 14 weeks to be confirmed, then are paid on the next of four dates a year. See [when Rakuten pays](/rakuten-when-do-you-get-paid/). Card rewards are separate and come on top; see [stacking with card rewards](/rakuten-stack-with-credit-card-rewards/).
+
+## Daily readings, November 24 to December 3, 2026
+
+This site's tracker reads the headline ("up to") rate every morning; it is the membership tier:
+
+| Morning (2026) | Headline rate on Rakuten |
+|---|---|
+| November 24 | Up to 9% |
+| November 25 | Up to 9% |
+| November 26 | Up to 12% |
+| November 27 (Black Friday) | Up to 12% |
+| November 28 | Up to 12% |
+| November 29 | Up to 12% |
+| November 30 (Cyber Monday) | Up to 15% |
+| December 1 | Up to 10% |
+| December 2 | Up to 8% |
+| December 3 | Up to 8% |
+
+On December 3 the page listed 2% (was 1%) for the merchandise departments read that morning, among them appliances, electronics, mattresses, bedding, gaming, home, kitchen and dining, Member's Mark Home, office, outdoor and patio, and savings and clearance, plus Pickup and Delivery from Club on eligible items. The merchandise rates on the earlier days were not read by department, so only the headline is in the table.
+
+The exclusions read on December 3 match the list above: consumables, gift cards, alcohol, fuel, renewals, My Pillow, pharmacy, Scan & Go, tires, tobacco, stamps, travel, Sam's Services, cell phones and iPads, resale and high-volume orders, and the part paid by gift card or Sam's Cash. The title above keeps the November 24 figures; the rates in force on December 3 are 8% and 2%.
+
+For every store's rate this morning, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/); the stores paying the most are on [Rakuten stores at their highest rate today](/rakuten-stores-at-highest-rate-today/), and what moved overnight on [Rakuten rate changes today](/rakuten-cash-back-rate-changes-today/). Which raised rates outlasted the holiday weekend is tracked on [Rakuten rates after Cyber Monday](/rakuten-rates-after-cyber-monday-2026/), and today's featured store on [Rakuten's Big Deal Reveal today](/rakuten-big-deal-reveal-today/). For scale, the middle rate across all stores on December 3 was 2%; see [what a typical Rakuten rate is](/average-rakuten-cash-back-rate-today/). How this store's rules compare with 74 others is counted in [what does not earn Rakuten cash back](/what-does-not-earn-rakuten-cash-back/).
 
 ## Who should skip it
 

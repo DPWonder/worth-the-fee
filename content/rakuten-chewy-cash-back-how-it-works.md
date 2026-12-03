@@ -1,13 +1,21 @@
 ---
 title: Rakuten Chewy cash back: does it work, and what is excluded?
 slug: rakuten-chewy-cash-back-how-it-works
-description: Yes: 4% on November 22, 2026 (usual rate 2%). Prescriptions, flea and tick products, gift cards and repeat Autoship orders are excluded.
+description: Yes: 4% on December 3, 2026 (usual rate 2%), down from 15% on Cyber Monday. Prescriptions, flea and tick products, gift cards and repeat Autoship earn nothing.
 topic: rakuten
 cta: rakuten
-checked: 2026-11-22
+checked: 2026-12-03
 ---
 
-Yes. On November 22, 2026, Rakuten's Chewy page showed 4% cash back, raised from a usual 2%. Pet prescriptions, flea and tick products, Chewy+ subscriptions, gift cards and every Autoship order after the first are excluded.
+On December 3, 2026, Rakuten's Chewy page showed 4% cash back, marked "was 2%", after 15% on Cyber Monday. Yes, Rakuten pays at Chewy: pet prescriptions, flea and tick products, Chewy+ subscriptions, gift cards and every Autoship order after the first are excluded.
+
+| Chewy on Rakuten, December 3, 2026 | Reading |
+|---|---|
+| Rate | 4% |
+| "Was" label | 2% |
+| Highest this season | 15% on November 30 |
+| Posting line | Added the same day, as pending |
+| Repeat Autoship | Earns nothing |
 
 This page is information, not financial advice. Rates change daily, so check the store page on Rakuten on the day you buy. For this morning's headline rate here and at other stores, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
@@ -71,6 +79,29 @@ Chewy sells online. It did not appear in the part of Rakuten's in-store offer li
 
 The page says cash back is added to the Rakuten account the same day, as pending. Online purchases typically take 3 to 14 weeks to be confirmed, then are paid on the next of four dates a year. See [when Rakuten pays](/rakuten-when-do-you-get-paid/) and [what to do when cash back did not track](/rakuten-missing-cash-back-what-to-do/). Card rewards are separate and come on top; see [stacking with card rewards](/rakuten-stack-with-credit-card-rewards/).
 
+## Daily readings, November 24 to December 3, 2026
+
+This site's tracker reads Chewy's headline rate on Rakuten every morning:
+
+| Morning (2026) | Rate on Rakuten |
+|---|---|
+| November 24 | 6% |
+| November 25 | 6% |
+| November 26 | 2% |
+| November 27 (Black Friday) | 8% |
+| November 28 | 12% |
+| November 29 | 12% |
+| November 30 (Cyber Monday) | 15% |
+| December 1 | 10% |
+| December 2 | 4% |
+| December 3 | 4% |
+
+The rate fell to its usual 2% for one morning, November 26, then climbed to 15% by Cyber Monday. On the $80 food order above, 15% would have been $12.00, more than the repeat Autoship discount; at the December 3 rate of 4% it is $3.20. The exclusion list read on December 3 was the same as on November 22: pet prescriptions, flea and tick products, Chewy+, gift cards and Autoship after the first order. The terms still carry no coupon-code line.
+
+How Chewy compared with Petco and PetSmart over the same week is on [Chewy, Petco or PetSmart on Rakuten](/rakuten-pet-store-rates-chewy-petco-petsmart-this-week/).
+
+For every store's rate this morning, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/); the stores paying the most are on [Rakuten stores at their highest rate today](/rakuten-stores-at-highest-rate-today/), and what moved overnight on [Rakuten rate changes today](/rakuten-cash-back-rate-changes-today/). Which raised rates outlasted the holiday weekend is tracked on [Rakuten rates after Cyber Monday](/rakuten-rates-after-cyber-monday-2026/), and today's featured store on [Rakuten's Big Deal Reveal today](/rakuten-big-deal-reveal-today/). For scale, the middle rate across all stores on December 3 was 2%; see [what a typical Rakuten rate is](/average-rakuten-cash-back-rate-today/). How this store's rules compare with 74 others is counted in [what does not earn Rakuten cash back](/what-does-not-earn-rakuten-cash-back/).
+
 ## Who should skip it
 
 - Your orders are repeat Autoship deliveries. Only the first one earns.
@@ -82,7 +113,7 @@ The page says cash back is added to the Rakuten account the same day, as pending
 ## Quick answers
 
 **What rate does Rakuten pay at Chewy?**
-4% on November 22, 2026, against a usual 2%. Rates change daily.
+4% on December 3, 2026, against a usual 2%. It was 15% on Cyber Monday.
 
 **Do Autoship orders earn cash back?**
 The first Autoship order does. Later Autoship orders do not.

@@ -4,7 +4,7 @@ Source: https://itsworththefee.com/rakuten-journeys-cash-back-how-it-works/
 Rates read: 2026-12-03
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On December 3, 2026, Rakuten's page for Journeys showed 3% cash back. That is the lowest of our 5 daily readings since Nov 29; the highest was 15%, last seen Nov 30. BeFrugal's page for Journeys showed 5% cash back the same morning.
+On December 3, 2026, Rakuten's page for Journeys showed 3% cash back. Rakuten's terms on that page, read December 3, 2026, say a list of popular shoes, including UGG Tasman and PUMA Speedcat styles, earns nothing. That is the lowest of our 5 daily readings since Nov 29; the highest was 15%, last seen Nov 30. BeFrugal's page for Journeys showed 5% cash back the same morning.
 
 ## Every reading of Journeys
 
@@ -16,16 +16,27 @@ On December 3, 2026, Rakuten's page for Journeys showed 3% cash back. That is th
 | 2026-11-30 | 15% |
 | 2026-11-29 | 12% |
 
+## What Rakuten's page says does not earn cash back at Journeys
+
+Read 2026-12-03.
+
+- A list of named shoes earns nothing, including some UGG Tasman, Lowmel and Tazz styles.
+- Some PUMA Speedcat, adidas Samba OG and ASICS GEL-1130 colors are on that list.
+- A Timberland boot color and a Birkenstock Boston color are on it too.
+
 ## Quick answers
 
 **What is the Rakuten cash back rate at Journeys today?**
-On December 3, 2026, Rakuten's page for Journeys showed 3% cash back. That is the lowest of our 5 daily readings since Nov 29; the highest was 15%, last seen Nov 30. BeFrugal's page for Journeys showed 5% cash back the same morning.
+On December 3, 2026, Rakuten's page for Journeys showed 3% cash back. Rakuten's terms on that page, read December 3, 2026, say a list of popular shoes, including UGG Tasman and PUMA Speedcat styles, earns nothing. That is the lowest of our 5 daily readings since Nov 29; the highest was 15%, last seen Nov 30. BeFrugal's page for Journeys showed 5% cash back the same morning.
 
 **What is the highest Rakuten rate Journeys has shown?**
 The highest of our 5 daily readings since November 29, 2026 is 15% cash back, last seen November 30, 2026. The lowest is 3% cash back, last seen December 3, 2026.
 
 **How often does the Rakuten rate at Journeys change?**
 In 5 daily readings since November 29, 2026, the headline changed 3 times. It has shown 3% cash back since December 2, 2026.
+
+**What is excluded from Rakuten cash back at Journeys?**
+As read on December 3, 2026 from the terms on Rakuten's page for Journeys: A list of named shoes earns nothing, including some UGG Tasman, Lowmel and Tazz styles. Some PUMA Speedcat, adidas Samba OG and ASICS GEL-1130 colors are on that list. A Timberland boot color and a Birkenstock Boston color are on it too.
 
 ## Sources
 

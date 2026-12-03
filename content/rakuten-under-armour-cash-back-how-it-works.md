@@ -90,6 +90,8 @@ Prices shown on Rakuten's page that day put this in dollars: the UA Rival Fleece
 
 The page says cash back is added to the Rakuten account within one week, after the order is confirmed. Payment follows on Rakuten's four dates a year; see [when Rakuten pays](/rakuten-when-do-you-get-paid/). For another sportswear brand, see [Rakuten at Nike](/rakuten-nike-cash-back-how-it-works/).
 
+The same December 3 reading on BeFrugal (16%) and Capital One Shopping (25% in rewards) is in [the Big Deal Reveal stores on three sites](/rakuten-big-deal-reveal-stores-vs-befrugal-capital-one-shopping/). How Under Armour's coupon rule compares with 74 other stores is in [what does not earn Rakuten cash back](/what-does-not-earn-rakuten-cash-back/).
+
 ## Who should skip it
 
 - You have a code from the store's emails or app that saves more than the cash back.

@@ -1,7 +1,7 @@
 # Rakuten sign-up bonus: how the welcome and referral bonuses work, what to spend, and what makes one fail
 
 Source: https://itsworththefee.com/rakuten-50-bonus-how-it-works/
-Facts checked: 2026-12-01
+Facts checked: 2026-12-03
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
 A new Rakuten member gets one sign-up bonus, not two: the referral bonus for joining through a member's link, or the welcome bonus for joining from Rakuten's own pages. As read on December 1, 2026, the referral offer was $50 after purchases that earn cash back totaling at least $50 within 90 days of signing up, and the welcome bonus asks for $25. Neither is paid for joining alone, and offers change.
@@ -89,6 +89,10 @@ A member who joins on December 1, 2026 has until about March 1, 2027 to reach th
 - An ad blocker, VPN, declined cookies or another coupon extension stopped the tracking, or you filled the cart before activating Rakuten.
 
 If a purchase does not show up, see [missing cash back](/rakuten-missing-cash-back-what-to-do/).
+
+## The store rules that decide a qualifying purchase, read December 2 and 3, 2026
+
+A purchase counts toward the bonus only if it earns cash back. Of 75 store pages this site read on December 2 and 3, 2026, 54 exclude gift cards, 23 say a coupon code not listed on Rakuten voids the cash back and 32 say it may, and 9 exclude orders placed in the store's own app. The middle rate across stores on December 3 was 2%. See [what does not earn Rakuten cash back](/what-does-not-earn-rakuten-cash-back/) and [what a typical Rakuten rate is](/average-rakuten-cash-back-rate-today/).
 
 ## Who should skip it
 

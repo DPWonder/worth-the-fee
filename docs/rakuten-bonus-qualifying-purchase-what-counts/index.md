@@ -77,6 +77,8 @@ For an account opened on December 1, 2026, 90 days runs to about March 1, 2027.
 
 A person who joins from Rakuten's own pages, with no referral, gets the welcome bonus terms instead: qualifying purchases totaling at least $25 within 90 days, with the same Amazon.com exclusion. On December 1, 2026 Rakuten's Best Buy store page showed that bonus as $10. The two cannot be combined; see [welcome bonus or referral bonus](/rakuten-welcome-bonus-vs-referral-bonus/).
 
+How often each store rule appears, counted across 75 store pages on December 2 and 3, 2026, is in [what does not earn Rakuten cash back](/what-does-not-earn-rakuten-cash-back/).
+
 ## Who should skip it
 
 - Anyone who already has a Rakuten account. No purchase qualifies an existing member for a new-member bonus.

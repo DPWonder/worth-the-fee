@@ -7250,6 +7250,145 @@ The IRS instructions set it at $2,000 for tax years beginning after 2025. It was
 
 ---
 
+# What is a typical Rakuten cash back rate? 2% at 238 of 503 stores, December 3, 2026
+
+Source: https://itsworththefee.com/average-rakuten-cash-back-rate-today/
+Facts checked: 2026-12-03
+Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
+
+On the morning of December 3, 2026, the middle (median) Rakuten cash back rate across the 418 stores that showed a percentage was 2%, and 238 of the 503 stores read that morning showed exactly 2%. The average was 3.57%, pulled up by a few high rates; only 20 stores paid 10% or more, and 73 showed no cash back at all.
+
+This page is information, not financial advice. When checked on December 1, 2026, Rakuten's referral offer was a $50 bonus after you join and spend $50 on qualifying purchases within 90 days; Rakuten's terms give December 31, 2026 as the last day to join on this offer. For every store's rate this morning, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
+
+| December 3, 2026 reading | Figure |
+|---|---|
+| Stores read | 503 |
+| Showing a percentage | 418 |
+| Median of those percentages | 2% |
+| Average of those percentages | 3.57% |
+| Stores at exactly 2% | 238 |
+| Stores at 10% or more | 20 |
+| Stores showing a dollar amount instead | 12 |
+| Stores showing no cash back | 73 |
+
+## How these numbers were read
+
+Each figure is the headline rate on a store's public Rakuten page, read by this site's own tracker at 5:20 AM Pacific on December 3, 2026, while signed out. The tracker reads each store once a morning and keeps every reading in a public file; see [Rakuten rate history](/rakuten-rate-history/). A rate shown as "Up to 5%" is counted at its top number, which flatters the result slightly: 37 of the 503 stores showed an "up to" rate that morning, meaning only some categories at that store earn the top figure.
+
+Stores that show a fixed dollar amount (for example phone carriers and streaming services) are left out of the median and average, because a dollar amount cannot be put on the same scale as a percentage. Stores that showed no cash back are also left out of the median; counting them as zero would pull the median below 2%.
+
+## How the rates spread out
+
+Most stores sit in a narrow band. Of the 418 stores showing a percentage on December 3:
+
+| Rate on December 3, 2026 | Stores | Share of 418 |
+|---|---|---|
+| 1% or less | 10 | 2% |
+| Over 1% up to 2% | 239 | 57% |
+| 2.5% to 3% | 67 | 16% |
+| 3.5% to 5% | 60 | 14% |
+| 5.5% to 9.5% | 22 | 5% |
+| 10% or more | 20 | 5% |
+
+The single most common rates that morning were 2% (238 stores), 3% (49), 4% (36), 2.5% and 5% (18 each), 6% (13) and 1% (10).
+
+So a shopper who opens a random store on Rakuten on an ordinary day should expect something close to 2%. On a $100 order that is $2.00, before any exclusions on that store's page. Taxes and shipping are not counted by Rakuten, so the dollar figure applies to the item price only.
+
+## The 20 stores at 10% or more
+
+The high end is mostly software, flowers, food delivery and the day's featured store. The top twelve on December 3:
+
+| Store | Rate on December 3, 2026 |
+|---|---|
+| NordVPN | 95% |
+| McAfee | 70% |
+| Teleflora | 22% |
+| Under Armour | 20% |
+| Norton | 20% |
+| Blue Apron | 20% |
+| AliExpress | 18% |
+| FTD | 15% |
+| ProFlowers | 15% |
+| Woot | Up to 12% |
+| Viator | 11% |
+| e.l.f. Cosmetics | 10% |
+
+High rates often come with tight rules. Rakuten's pages limit NordVPN and McAfee to a first sign-up, one per member, and Norton to one per member with renewals excluded; Blue Apron's rate is for a first order only. Under Armour was that day's store in Rakuten's [Big Deal Reveal](/rakuten-big-deal-reveal-today/), with a "was 2%" label; see [Rakuten at Under Armour](/rakuten-under-armour-cash-back-how-it-works/) for its exclusions. The full ranked list for today is on [Rakuten stores at their highest rate today](/rakuten-stores-at-highest-rate-today/).
+
+## A typical day against a sale week
+
+The same median looks very different the week after Thanksgiving. For the 143 stores that showed a percentage on each of the last five mornings (the set the tracker has read every day since November 29):
+
+| Morning (2026) | Median | Average | Stores at 10%+ |
+|---|---|---|---|
+| November 29 | 6% | 7.30% | 67 |
+| November 30 (Cyber Monday) | 15% | 10.34% | 84 |
+| December 1 | 10% | 7.16% | 82 |
+| December 2 | 2% | 3.34% | 6 |
+| December 3 | 2% | 3.31% | 6 |
+
+The drop happened overnight between December 1 and December 2: the median fell from 10% to 2%, and the number of stores at 10% or more fell from 82 to 6. In other words, the 2% median on December 3 is the normal level, and the Cyber Monday figures were the exception. Which stores kept a raised rate is listed on [Rakuten rates after Cyber Monday](/rakuten-rates-after-cyber-monday-2026/), and how often rates move is covered in [when Rakuten rates change](/when-do-rakuten-cash-back-rates-change/).
+
+## The middle rate by kind of store
+
+The tracker groups stores into kinds. The median for each kind on December 3, counting only stores that showed a percentage:
+
+| Kind of store | Stores with a % | Median | Highest that morning |
+|---|---|---|---|
+| Clothing | 61 | 2% | Under Armour, 20% |
+| Shoes | 45 | 3% | Finish Line, 8% |
+| Home and furniture | 30 | 2% | Philips Home Appliances, 6% |
+| Electronics | 27 | 2% | Samsung, 6% |
+| Handbags and accessories | 21 | 2% | Michael Kors Outlet, 10% |
+| Department stores | 15 | 2% | Woot, up to 12% |
+| Travel | 14 | 3% | Viator, 11% |
+| Sporting goods and outdoors | 13 | 2.5% | Patagonia, 5% |
+| Beauty | 10 | 4.5% | Bluemercury, 10% |
+| Health and vitamins | 7 | 2% | LensCrafters, 8% |
+| Kids and toys | 4 | 2.25% | Carter's, 6% |
+| Pets | 3 | 4% | PetSmart, 10% |
+
+Beauty and pet stores sat above the overall median that morning, while clothing, electronics and home stores sat right at 2%. Each kind has its own daily page, for example [Rakuten electronics cash back today](/rakuten-electronics-cash-back-today/) and [Rakuten shoes cash back today](/rakuten-shoes-cash-back-today/).
+
+## What 2% is worth for a new member
+
+A worked example, using only the readings above. Suppose a new member's first purchases total $50 at stores paying the 2% median:
+
+| Item | Amount |
+|---|---|
+| Cash back at 2% on $50 | $1.00 |
+| Same $50 at a 10% store | $5.00 |
+| Same $50 at a store showing no cash back | $0.00 |
+
+The rate on an ordinary store is small. For someone joining, the referral bonus is the larger number in the first months, and how it is earned (which purchases count, and the 90-day window) is laid out in [how the Rakuten bonus works](/rakuten-50-bonus-how-it-works/) and [what counts toward the bonus](/rakuten-bonus-qualifying-purchase-what-counts/). Joining costs nothing; the one fee in the terms is covered in [is Rakuten free](/is-rakuten-free/). Cash back is paid on four fixed dates a year once at least $5 is confirmed; see [when Rakuten pays](/rakuten-when-do-you-get-paid/).
+
+## Who should skip it
+
+- You only shop at stores that showed no cash back this morning (73 of the 503, among them Home Depot, Walmart, Costco and Nordstrom). Rates do change, so a store at none today may pay later.
+- You mostly buy gift cards, which many stores' Rakuten terms exclude.
+- You prefer the store's own coupon codes: many stores' Rakuten terms say a code not listed on Rakuten voids or may void the cash back.
+- You do not want an extra step before each online purchase. Cash back needs the trip to start from Rakuten's site, app or extension.
+
+## Quick answers
+
+**What is the average Rakuten cash back rate?**
+On December 3, 2026, the median across 418 stores showing a percentage was 2% and the average was 3.57%.
+
+**How many Rakuten stores pay 10% or more?**
+20 of 503 on December 3, 2026, against 84 of a 143-store set on Cyber Monday.
+
+**Is 2% a low rate on Rakuten?**
+No. It was the most common rate that morning, shown by 238 of 503 stores.
+
+## Sources
+
+- [Rakuten: all stores](https://www.rakuten.com/stores/all)
+- [Rakuten: Under Armour store page](https://www.rakuten.com/shop/underarmour)
+- [Rakuten: When will I get paid?](https://www.rakuten.com/help/article/when-will-i-get-paid-360002117667)
+- [Rakuten: Terms and conditions](https://www.rakuten.com/help/article/terms-conditions)
+
+---
+
 # BeFrugal referral link, December 2026: $10 bonus and how to earn it
 
 Source: https://itsworththefee.com/befrugal-referral-link-december-2026/
@@ -7572,6 +7711,8 @@ Rakuten counts what you spend; BeFrugal counts what you earn. At BeFrugal's 5% S
 ## Can you use both?
 
 You can hold both accounts, but one order is tracked by only one of them. BeFrugal's help page says other cash back toolbars "can redirect your Cash Back credit to another shopping portal" and asks members to turn them off. Rakuten's help center says a click from another rewards site disables its cash back. Compare the two rates, then start the order from one site with an empty cart.
+
+Rakuten's five Big Deal Reveal stores, read the same morning on BeFrugal and Capital One Shopping, are compared in [the Big Deal Reveal stores on three sites](/rakuten-big-deal-reveal-stores-vs-befrugal-capital-one-shopping/).
 
 ## Who should skip it
 
@@ -14029,7 +14170,7 @@ The Surpass gives Hilton Honors Gold. The Aspire gives Diamond.
 # How does Rakuten work, step by step?
 
 Source: https://itsworththefee.com/how-does-rakuten-work-step-by-step/
-Facts checked: 2026-11-30
+Facts checked: 2026-12-03
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
 Rakuten works in six steps: you create a free account, click through Rakuten to a store, and buy as usual; the store pays Rakuten a commission, Rakuten passes part of it to you as cash back, and confirmed cash back is paid four times a year once you have about $5. Every step below was re-read on Rakuten's help pages on November 30, 2026 (Cyber Monday), and none had changed since November 27.
@@ -14092,6 +14233,10 @@ Rakuten pays on February 15, May 15, August 15 and November 15. Each payment cov
 The minimum is about $5. Rakuten's help page says $5 or more; its terms say $5.01. A smaller balance carries over to the next date. What that means for someone with one or two orders a year is worked out on [is Rakuten worth it if you rarely shop online](/is-rakuten-worth-it-if-you-rarely-shop-online/).
 
 Rakuten's payment page lists PayPal, check, Bilt points and Samsung Cash. Its home page lists PayPal, Bilt points and check. Eligible American Express card members can take Membership Rewards points instead. A check or PayPal payment needs a mailing address on the account. The payment page also offers a faster route: a confirmed balance of at least $5 can be redeemed for a gift card, within limits. Worked dates are in [when Rakuten pays](/rakuten-when-do-you-get-paid/).
+
+## What the steps earned on December 3, 2026
+
+On December 3, 2026, 238 of the 503 stores this site read on Rakuten showed exactly 2%, the middle rate, and 20 showed 10% or more. That day's featured store in the Big Deal Reveal, Under Armour, showed 20%. The store's own terms still decide what counts: see [what a typical Rakuten rate is](/average-rakuten-cash-back-rate-today/), [what does not earn Rakuten cash back](/what-does-not-earn-rakuten-cash-back/) and [the Big Deal Reveal stores on three sites](/rakuten-big-deal-reveal-stores-vs-befrugal-capital-one-shopping/).
 
 ## Who should skip it
 
@@ -15980,7 +16125,7 @@ With the Amex Platinum, yes. With the Sapphire Reserve, enrollment has been auto
 # Rakuten sign-up bonus: how the welcome and referral bonuses work, what to spend, and what makes one fail
 
 Source: https://itsworththefee.com/rakuten-50-bonus-how-it-works/
-Facts checked: 2026-12-01
+Facts checked: 2026-12-03
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
 A new Rakuten member gets one sign-up bonus, not two: the referral bonus for joining through a member's link, or the welcome bonus for joining from Rakuten's own pages. As read on December 1, 2026, the referral offer was $50 after purchases that earn cash back totaling at least $50 within 90 days of signing up, and the welcome bonus asks for $25. Neither is paid for joining alone, and offers change.
@@ -16068,6 +16213,10 @@ A member who joins on December 1, 2026 has until about March 1, 2027 to reach th
 - An ad blocker, VPN, declined cookies or another coupon extension stopped the tracking, or you filled the cart before activating Rakuten.
 
 If a purchase does not show up, see [missing cash back](/rakuten-missing-cash-back-what-to-do/).
+
+## The store rules that decide a qualifying purchase, read December 2 and 3, 2026
+
+A purchase counts toward the bonus only if it earns cash back. Of 75 store pages this site read on December 2 and 3, 2026, 54 exclude gift cards, 23 say a coupon code not listed on Rakuten voids the cash back and 32 say it may, and 9 exclude orders placed in the store's own app. The middle rate across stores on December 3 was 2%. See [what does not earn Rakuten cash back](/what-does-not-earn-rakuten-cash-back/) and [what a typical Rakuten rate is](/average-rakuten-cash-back-rate-today/).
 
 ## Who should skip it
 
@@ -17481,6 +17630,112 @@ Stores at their highest rate today: https://itsworththefee.com/rakuten-stores-at
 
 ---
 
+# Rakuten's Big Deal Reveal stores on BeFrugal and Capital One Shopping, December 2026
+
+Source: https://itsworththefee.com/rakuten-big-deal-reveal-stores-vs-befrugal-capital-one-shopping/
+Facts checked: 2026-12-03
+Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
+
+On the morning of December 3, 2026, Under Armour, that day's store in Rakuten's Holiday Big Deal Reveal, showed 20% cash back on Rakuten, 16% on BeFrugal and 25% on Capital One Shopping, which pays in Shopping Rewards redeemed for e-gift cards rather than cash. The day before's store, Neiman Marcus, showed up to 20% on Rakuten on its day (December 2) and 2% the next morning, while BeFrugal showed 7%.
+
+This page is information, not financial advice. When checked on December 1, 2026, Rakuten's referral offer was a $50 bonus after you join and spend $50 on qualifying purchases within 90 days; BeFrugal's refer-a-friend page said $10 once a referred member earns $10 in cash back; Capital One Shopping's referral terms said $80 in rewards after installing its extension within 7 days and spending at least $10 within 30 days. The buttons on this page are this site's own referral links; what each pays the person who runs this site is stated beside the button. Only one of these sites can track a given order.
+
+## The five stores on December 3, 2026
+
+Rakuten's blog post for the event, read December 1, 2026, names one store a day from December 2 to 6 with its announced rate. Each figure below is the headline rate on that store's public page on each site, read by this site's own tracker early on December 3 (Rakuten at 5:20 AM Pacific). A blank means the tracker has no reading for that store on that site.
+
+| Store | Its Rakuten day | Announced by Rakuten | Rakuten, Dec 3 | BeFrugal, Dec 3 | Capital One Shopping, Dec 3 |
+|---|---|---|---|---|---|
+| Neiman Marcus | December 2 | Up to 20% | 2% | 7% | Up to 2% |
+| Under Armour | December 3 | 20% | 20% | 16% | 25% |
+| LEGO | December 4 | Up to 20% | Up to 2.5% | 8% | |
+| Columbia | December 5 | 22% | 2% | 6% | 5.5% |
+| iHerb | December 6 | 20% | 2% | Up to 15% | |
+
+For today's store only, with the exclusions read from Rakuten's page, see [Rakuten's Big Deal Reveal today](/rakuten-big-deal-reveal-today/), which is rebuilt each morning. The event as a whole is covered in [Rakuten's Holiday Big Deal Reveal, Part 2](/rakuten-holiday-big-deal-reveal-part-2-2026/).
+
+## What the readings show so far
+
+Two days into the event, the pattern on Rakuten is a one-day raise. Neiman Marcus read "Up to 20%" on December 2 and 2% on December 3. On the days before its turn, a store can sit at its base rate on Rakuten while another site pays more: on December 3, BeFrugal's rates for LEGO (8%), Columbia (6%) and iHerb (up to 15%) were above Rakuten's for those three stores. On each store's own day, Rakuten's announced rate is above BeFrugal's December 3 reading for all five.
+
+Capital One Shopping's 25% at Under Armour was the highest figure on any of the three sites for any of the five stores that morning. It is a different kind of reward: its help pages describe Shopping Rewards as having no cash value, redeemed for e-gift cards once the balance reaches $5.00.
+
+## Rakuten's readings, day by day
+
+| Store | Nov 29 | Nov 30 | Dec 1 | Dec 2 | Dec 3 |
+|---|---|---|---|---|---|
+| Neiman Marcus | Up to 15% | Up to 20% | Up to 15% | Up to 20% | 2% |
+| Under Armour | 15% | 15% | 15% | 15% | 20% |
+| LEGO | Up to 12% | Up to 15% | Up to 10% | Up to 2.5% | Up to 2.5% |
+| Columbia | 12% | 15% | 2% | 2% | 2% |
+| iHerb | 12% | 15% | 10% | 2% | 2% |
+
+All five were raised over the Cyber Monday weekend and most fell back on December 1 or 2. Under Armour is the exception: it held 15% from November 29 to December 2 before its 20% day. For every store's movement since Cyber Monday, see [Rakuten rates after Cyber Monday](/rakuten-rates-after-cyber-monday-2026/).
+
+## BeFrugal's readings, day by day
+
+| Store | Dec 1 | Dec 2 | Dec 3 |
+|---|---|---|---|
+| Neiman Marcus | 7% | 2% | 7% |
+| Under Armour | 16% | 16% | 16% |
+| LEGO | 4% | 3% | 8% |
+| Columbia | 6% | 6% | 6% |
+| iHerb | Up to 15% | Up to 10% | Up to 15% |
+
+BeFrugal's tracker readings start on December 1, 2026. Its Under Armour and Columbia rates did not move over the three mornings; LEGO and Neiman Marcus moved in both directions. The site-wide comparison for the same mornings is on [Rakuten vs BeFrugal](/befrugal-vs-rakuten/), and the store-by-store table for today on [Rakuten vs BeFrugal rates today](/rakuten-vs-befrugal-rates-today/).
+
+## A $100 Under Armour order on December 3
+
+The same order through each site, at the December 3 readings. The dollar figures apply to the item price; taxes and shipping are not counted on Rakuten, and each site's own terms apply.
+
+| Through | Rate read | Earned on $100 | Paid as |
+|---|---|---|---|
+| Rakuten | 20% | $20.00 | Cash by check or PayPal on four fixed dates a year, or Amex or Bilt points |
+| BeFrugal | 16% | $16.00 | Cash on request from $0.01, by PayPal, direct deposit, Venmo or Zelle |
+| Capital One Shopping | 25% | $25.00 in rewards | Shopping Rewards redeemed for e-gift cards |
+
+Under Armour's Rakuten page, read December 3, says orders using a coupon or promo code not listed on Rakuten earn nothing, and only orders shipped to the United States earn; see [Rakuten at Under Armour](/rakuten-under-armour-cash-back-how-it-works/). BeFrugal's and Capital One Shopping's store terms for Under Armour were not read for this page, so their exclusions are not confirmed here.
+
+## What else differs between the three
+
+| | Rakuten | BeFrugal | Capital One Shopping |
+|---|---|---|---|
+| Cost to join | Free | Free | Free; no Capital One card needed |
+| How you earn | Start the trip from Rakuten's site, app or extension | Start the trip from BeFrugal | Its browser extension; the referral terms require installing it |
+| Payout form | Cash or Amex or Bilt points | Cash | Rewards for e-gift cards |
+| When paid | Four fixed dates a year, once $5 is confirmed | On request from $0.01 | Redeemed from a $5.00 balance |
+| Referral bonus read Dec 1 | $50 after $50 in 90 days | $10 after $10 earned | $80 in rewards, extension in 7 days, $10 in 30 days |
+
+The full side-by-side pages are [Rakuten vs Capital One Shopping](/rakuten-vs-capital-one-shopping/) and [Rakuten vs BeFrugal](/befrugal-vs-rakuten/). How the Rakuten joining bonus is earned is laid out in [how the Rakuten bonus works](/rakuten-50-bonus-how-it-works/), and the other sites' bonuses in [cash back sign-up bonuses compared](/cash-back-sign-up-bonuses-compared/).
+
+## Who should skip it
+
+- You want cash, not gift cards: Capital One Shopping's higher figure is paid in rewards.
+- You plan to use a coupon code from outside Rakuten at Under Armour: its Rakuten page excludes those orders.
+- You are buying before a store's announced day: on December 3, LEGO, Columbia and iHerb were at their base rate on Rakuten.
+- You want one site only: these readings change daily, and only one site can track an order.
+
+## Quick answers
+
+**Which site paid the most at Under Armour on December 3, 2026?**
+Capital One Shopping showed 25% in rewards; Rakuten 20% in cash back; BeFrugal 16%.
+
+**Does Rakuten's Big Deal Reveal rate last more than a day?**
+For Neiman Marcus it did not: up to 20% on December 2, 2% on December 3.
+
+**Are LEGO, Columbia and iHerb raised yet on Rakuten?**
+Not on December 3. Rakuten's blog names them for December 4, 5 and 6.
+
+## Sources
+
+- [Rakuten: Holiday Big Deal Reveal, Part 2](https://www.rakuten.com/blog/holiday-big-deal-reveal-2026-part-2/)
+- [Rakuten: Under Armour store page](https://www.rakuten.com/underarmour.com)
+- [BeFrugal: Under Armour](https://www.befrugal.com/store/underarmour/)
+- [Capital One Shopping: Under Armour](https://capitaloneshopping.com/s/underarmour.com/coupon)
+- [Rakuten: When will I get paid?](https://www.rakuten.com/help/article/when-will-i-get-paid-360002117667)
+
+---
+
 # Rakuten payout: check or PayPal, and what are the dates and minimum?
 
 Source: https://itsworththefee.com/rakuten-big-fat-check-vs-paypal/
@@ -17705,12 +17960,19 @@ On February 15 or May 15, 2027, depending on when the store confirms the order.
 
 Source: https://itsworththefee.com/rakuten-bloomingdales-cash-back-how-it-works/
 Rate read from Rakuten: 2026-12-03
-Facts checked: 2026-11-25
+Facts checked: 2026-12-03
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
 On December 3, 2026, Rakuten's page for Bloomingdale's showed 2% cash back (2 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the lowest of our 10 daily readings since Nov 24). BeFrugal's page for Bloomingdale's showed 13% cash back the same morning.
 
-Yes, Rakuten pays cash back at Bloomingdale's. On November 25, 2026, Rakuten's Bloomingdale's page showed 12% cash back, marked "was 2%". Gift cards, phone orders, orders placed through a style advisor or customer service, and orders with five or more of the same item earn nothing.
+On December 3, 2026, Rakuten's Bloomingdale's page showed 2% cash back, its usual rate, after 15% on Cyber Monday and 12% on November 25. Yes, Rakuten pays at Bloomingdale's: gift cards, phone orders, orders placed through a style advisor or customer service, and orders with five or more of the same item earn nothing.
+
+| Bloomingdale's on Rakuten, December 3, 2026 | Reading |
+|---|---|
+| Rate | 2%, no "was" label |
+| Highest this season | 15% (Nov 26 to 28 and Nov 30) |
+| Posting line | Added within one week |
+| Free shipping (store's terms) | Loyallists, or orders of $150 or more |
 
 This page is information, not financial advice. Rates change daily, so check the store page on Rakuten on the day you buy. For this morning's headline rate at other stores, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
@@ -17775,6 +18037,29 @@ Taxes and shipping do not count. Card rewards are separate; see [stacking with c
 ## When it shows up
 
 The posting line says cash back is added to the Rakuten account within one week. Payment follows every three months; see [when Rakuten pays](/rakuten-when-do-you-get-paid/). If nothing appears, see [what to do when cash back did not track](/rakuten-missing-cash-back-what-to-do/).
+
+## Daily readings, November 24 to December 3, 2026
+
+This site's tracker reads Bloomingdale's headline rate on Rakuten every morning:
+
+| Morning (2026) | Rate on Rakuten |
+|---|---|
+| November 24 | 2% |
+| November 25 | 12% |
+| November 26 | 15% |
+| November 27 (Black Friday) | 15% |
+| November 28 | 15% |
+| November 29 | 12% |
+| November 30 (Cyber Monday) | 15% |
+| December 1 | 10% |
+| December 2 | 2% |
+| December 3 | 2% |
+
+The raised rate ran for a week, from November 25 to December 1, and the page went back to 2% on December 2. On a $300 order, 15% is $45.00 and 2% is $6.00. With no "was" label on December 3, 2% is the plain rate.
+
+The exclusions read on December 3 match the list above: gift cards or adjustments, employee orders or an employee discount, phone, style advisor and customer service orders, 5 or more of the same item, and orders Bloomingdale's deems to be for reselling. The page's offer list that morning showed several store sales at 2% cash back, among them a Friends & Family offer the page said ends December 16. A store sale does not raise the cash back rate; the two are separate.
+
+For every store's rate this morning, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/); the stores paying the most are on [Rakuten stores at their highest rate today](/rakuten-stores-at-highest-rate-today/), and what moved overnight on [Rakuten rate changes today](/rakuten-cash-back-rate-changes-today/). Which raised rates outlasted the holiday weekend is tracked on [Rakuten rates after Cyber Monday](/rakuten-rates-after-cyber-monday-2026/), and today's featured store on [Rakuten's Big Deal Reveal today](/rakuten-big-deal-reveal-today/). For scale, the middle rate across all stores on December 3 was 2%; see [what a typical Rakuten rate is](/average-rakuten-cash-back-rate-today/). How this store's rules compare with 74 others is counted in [what does not earn Rakuten cash back](/what-does-not-earn-rakuten-cash-back/).
 
 ## Who should skip it
 
@@ -17886,6 +18171,8 @@ For an account opened on December 1, 2026, 90 days runs to about March 1, 2027.
 ## The welcome bonus uses a different number
 
 A person who joins from Rakuten's own pages, with no referral, gets the welcome bonus terms instead: qualifying purchases totaling at least $25 within 90 days, with the same Amazon.com exclusion. On December 1, 2026 Rakuten's Best Buy store page showed that bonus as $10. The two cannot be combined; see [welcome bonus or referral bonus](/rakuten-welcome-bonus-vs-referral-bonus/).
+
+How often each store rule appears, counted across 75 store pages on December 2 and 3, 2026, is in [what does not earn Rakuten cash back](/what-does-not-earn-rakuten-cash-back/).
 
 ## Who should skip it
 
@@ -18974,12 +19261,20 @@ Stores set their own rates and can pause them. Today these showed none: Adobe, A
 
 Source: https://itsworththefee.com/rakuten-chewy-cash-back-how-it-works/
 Rate read from Rakuten: 2026-12-03
-Facts checked: 2026-11-22
+Facts checked: 2026-12-03
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
 On December 3, 2026, Rakuten's page for Chewy showed 4% cash back (4 Membership Rewards points per dollar if your Rakuten account is set to Amex points; our 10 daily readings since Nov 24 range from 2% to 15%). BeFrugal's page for Chewy showed 6% cash back the same morning.
 
-Yes. On November 22, 2026, Rakuten's Chewy page showed 4% cash back, raised from a usual 2%. Pet prescriptions, flea and tick products, Chewy+ subscriptions, gift cards and every Autoship order after the first are excluded.
+On December 3, 2026, Rakuten's Chewy page showed 4% cash back, marked "was 2%", after 15% on Cyber Monday. Yes, Rakuten pays at Chewy: pet prescriptions, flea and tick products, Chewy+ subscriptions, gift cards and every Autoship order after the first are excluded.
+
+| Chewy on Rakuten, December 3, 2026 | Reading |
+|---|---|
+| Rate | 4% |
+| "Was" label | 2% |
+| Highest this season | 15% on November 30 |
+| Posting line | Added the same day, as pending |
+| Repeat Autoship | Earns nothing |
 
 This page is information, not financial advice. Rates change daily, so check the store page on Rakuten on the day you buy. For this morning's headline rate here and at other stores, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
@@ -19043,6 +19338,29 @@ Chewy sells online. It did not appear in the part of Rakuten's in-store offer li
 
 The page says cash back is added to the Rakuten account the same day, as pending. Online purchases typically take 3 to 14 weeks to be confirmed, then are paid on the next of four dates a year. See [when Rakuten pays](/rakuten-when-do-you-get-paid/) and [what to do when cash back did not track](/rakuten-missing-cash-back-what-to-do/). Card rewards are separate and come on top; see [stacking with card rewards](/rakuten-stack-with-credit-card-rewards/).
 
+## Daily readings, November 24 to December 3, 2026
+
+This site's tracker reads Chewy's headline rate on Rakuten every morning:
+
+| Morning (2026) | Rate on Rakuten |
+|---|---|
+| November 24 | 6% |
+| November 25 | 6% |
+| November 26 | 2% |
+| November 27 (Black Friday) | 8% |
+| November 28 | 12% |
+| November 29 | 12% |
+| November 30 (Cyber Monday) | 15% |
+| December 1 | 10% |
+| December 2 | 4% |
+| December 3 | 4% |
+
+The rate fell to its usual 2% for one morning, November 26, then climbed to 15% by Cyber Monday. On the $80 food order above, 15% would have been $12.00, more than the repeat Autoship discount; at the December 3 rate of 4% it is $3.20. The exclusion list read on December 3 was the same as on November 22: pet prescriptions, flea and tick products, Chewy+, gift cards and Autoship after the first order. The terms still carry no coupon-code line.
+
+How Chewy compared with Petco and PetSmart over the same week is on [Chewy, Petco or PetSmart on Rakuten](/rakuten-pet-store-rates-chewy-petco-petsmart-this-week/).
+
+For every store's rate this morning, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/); the stores paying the most are on [Rakuten stores at their highest rate today](/rakuten-stores-at-highest-rate-today/), and what moved overnight on [Rakuten rate changes today](/rakuten-cash-back-rate-changes-today/). Which raised rates outlasted the holiday weekend is tracked on [Rakuten rates after Cyber Monday](/rakuten-rates-after-cyber-monday-2026/), and today's featured store on [Rakuten's Big Deal Reveal today](/rakuten-big-deal-reveal-today/). For scale, the middle rate across all stores on December 3 was 2%; see [what a typical Rakuten rate is](/average-rakuten-cash-back-rate-today/). How this store's rules compare with 74 others is counted in [what does not earn Rakuten cash back](/what-does-not-earn-rakuten-cash-back/).
+
 ## Who should skip it
 
 - Your orders are repeat Autoship deliveries. Only the first one earns.
@@ -19054,7 +19372,7 @@ The page says cash back is added to the Rakuten account the same day, as pending
 ## Quick answers
 
 **What rate does Rakuten pay at Chewy?**
-4% on November 22, 2026, against a usual 2%. Rates change daily.
+4% on December 3, 2026, against a usual 2%. It was 15% on Cyber Monday.
 
 **Do Autoship orders earn cash back?**
 The first Autoship order does. Later Autoship orders do not.
@@ -19412,12 +19730,19 @@ Stores at their highest rate today: https://itsworththefee.com/rakuten-stores-at
 
 Source: https://itsworththefee.com/rakuten-cvs-cash-back-how-it-works/
 Rate read from Rakuten: 2026-12-03
-Facts checked: 2026-11-25
+Facts checked: 2026-12-03
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
 On December 3, 2026, Rakuten's page for CVS showed 3% cash back (3 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the lowest of our 10 daily readings since Nov 24). BeFrugal's page for CVS showed 10% cash back the same morning.
 
-Yes, Rakuten pays cash back on online orders at CVS. On November 25, 2026, Rakuten's CVS page showed 3% cash back on all non-excluded items, with no raised rate. Prescriptions, orders placed through the CVS mobile app, gift cards and the part of an order paid with ExtraBucks earn nothing.
+On December 3, 2026, Rakuten's CVS page showed 3% cash back online and, for the first time in this site's readings, a 2% in-store rate. Online, prescriptions, orders placed through the CVS mobile app, gift cards and the part of an order paid with ExtraBucks earn nothing. On November 25, 2026, the page showed the same 3% online, with no raised rate.
+
+| CVS on Rakuten, December 3, 2026 | Reading |
+|---|---|
+| Online rate | 3%, all non-excluded items |
+| In-store rate | 2% (US stores, card linked) |
+| Raised rate this week | 12% from Nov 26 to 29, 10% on Dec 1 |
+| Posting line | Added to the account "tomorrow" |
 
 This page is information, not financial advice. Rates change daily, so check the store page on Rakuten on the day you buy. For this morning's headline rate at other stores, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
@@ -19473,11 +19798,47 @@ Taxes and shipping are not mentioned in the CVS terms. The page says CVS ships f
 
 - **Pickup.** The terms do not mention store pickup of online orders. Not confirmed.
 - **Instacart.** Rakuten's page describes one-hour CVS delivery through Instacart. That is an order with a different company; the CVS terms do not cover it. Not confirmed.
-- **In stores.** The CVS page showed an online rate only. CVS did not appear in the part of Rakuten's in-store offer list that loaded on November 25, 2026; the list does not load in full, so this is not confirmed. See [how in-store cash back works](/rakuten-in-store-cash-back-how-it-works/).
+- **In stores.** On November 25, 2026, the CVS page showed an online rate only. On December 3, 2026 it showed 2% in store; the terms are in the table above.
 
 ## When it shows up
 
 The posting line says cash back is added to the Rakuten account "tomorrow". Payment follows on Rakuten's schedule; see [when Rakuten pays](/rakuten-when-do-you-get-paid/). Card rewards are separate; see [stacking with card rewards](/rakuten-stack-with-credit-card-rewards/).
+
+## Daily readings, November 24 to December 3, 2026
+
+This site's tracker reads CVS's headline rate on Rakuten every morning. The online rate moved during the holiday week and was back at 3% on December 3:
+
+| Morning (2026) | Online rate on Rakuten |
+|---|---|
+| November 24 | 3% |
+| November 25 | 3% |
+| November 26 | 12% |
+| November 27 (Black Friday) | 12% |
+| November 28 | 12% |
+| November 29 | 12% |
+| November 30 (Cyber Monday) | 3% |
+| December 1 | 10% |
+| December 2 | 3% |
+| December 3 | 3% |
+
+So the 3% read on November 25 was the plain rate, and the raise came the day after. A $40 web order that earned $1.20 at 3% would have earned $4.80 at 12% on Black Friday. The rate that counts is the one shown when the trip starts from Rakuten.
+
+## The in-store terms read on December 3, 2026
+
+The CVS page showed "2% In-Store" next to the 3% online rate on December 3. In-store cash back works by adding the offer and paying with a card linked to Rakuten; see [how in-store cash back works](/rakuten-in-store-cash-back-how-it-works/). The in-store terms on the page, restated:
+
+| In-store rule | What the page says |
+|---|---|
+| Where | US stores only; not US territories |
+| Not counted | Longs Drugs locations and CVS stores inside Target |
+| Not counted | Gift card and money order purchases |
+| Size limit | A transaction over $150, or several adding up to more than $150, is treated as fraudulent and earns nothing |
+| Online orders | Not covered; buy online, pick up in store does not qualify |
+| Debit cards | Must be run as credit, without a PIN |
+
+The online exclusions did not change between November 25 and December 3: the same list of prescriptions, CarePass sign-ups, OTC Health Solutions orders, COVID-19 tests, ExtraBucks, gift cards and app orders, and the same reselling limits of $200 or more than 8 of one SKU.
+
+For every store's rate this morning, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/); the stores paying the most are on [Rakuten stores at their highest rate today](/rakuten-stores-at-highest-rate-today/), and what moved overnight on [Rakuten rate changes today](/rakuten-cash-back-rate-changes-today/). Which raised rates outlasted the holiday weekend is tracked on [Rakuten rates after Cyber Monday](/rakuten-rates-after-cyber-monday-2026/), and today's featured store on [Rakuten's Big Deal Reveal today](/rakuten-big-deal-reveal-today/). For scale, the middle rate across all stores on December 3 was 2%; see [what a typical Rakuten rate is](/average-rakuten-cash-back-rate-today/). How this store's rules compare with 74 others is counted in [what does not earn Rakuten cash back](/what-does-not-earn-rakuten-cash-back/).
 
 ## Who should skip it
 
@@ -19490,7 +19851,7 @@ The posting line says cash back is added to the Rakuten account "tomorrow". Paym
 ## Quick answers
 
 **What rate does Rakuten pay at CVS?**
-3% on November 25, 2026, on all non-excluded items, with no raised rate shown. Rates change daily.
+3% online and 2% in store on December 3, 2026. It was 12% online from November 26 to 29.
 
 **Do prescriptions earn cash back?**
 No. Prescriptions are first on the excluded list, along with COVID-19 tests and CarePass signups.
@@ -19927,12 +20288,20 @@ Stores at their highest rate today: https://itsworththefee.com/rakuten-stores-at
 
 Source: https://itsworththefee.com/rakuten-dyson-cash-back-how-it-works/
 Rate read from Rakuten: 2026-12-03
-Facts checked: 2026-11-24
+Facts checked: 2026-12-03
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
 On December 3, 2026, Rakuten's page for Dyson showed 1% cash back (1 Membership Rewards point per dollar if your Rakuten account is set to Amex points; the lowest of our 10 daily readings since Nov 24). BeFrugal's page for Dyson showed 7% cash back the same morning.
 
-Yes. On November 24, 2026, Rakuten's Dyson page showed 10% cash back online, raised from a usual 1%, and 1% in Dyson's own stores. Refurbished machines, spare and replacement parts, accessories and gift cards earn nothing.
+On December 3, 2026, Rakuten's Dyson page showed 1% cash back online and 1% in Dyson's own stores, after 20% online on Cyber Monday and 10% on November 24. Yes, Rakuten pays at Dyson: refurbished machines, spare and replacement parts, accessories and gift cards earn nothing.
+
+| Dyson on Rakuten, December 3, 2026 | Reading |
+|---|---|
+| Online rate | 1% |
+| In-store rate | 1% |
+| Highest this season | 20% on November 30 |
+| On a $400 machine | $4 at 1%, $80 at 20% |
+| Posting line | Added in a few days |
 
 This page is information, not financial advice. Rates change daily, so check the store page on Rakuten on the day you buy. For this morning's headline rate here and at other stores, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
@@ -20007,6 +20376,29 @@ Rakuten's page says Dyson accepts returns within 30 days of delivery and that re
 ## When you get the money
 
 The page says cash back is added to the Rakuten account in a few days, as pending. Online purchases typically take 3 to 14 weeks to be confirmed, then are paid on the next of four dates a year. See [when Rakuten pays](/rakuten-when-do-you-get-paid/) and [what to do when cash back did not track](/rakuten-missing-cash-back-what-to-do/). Card rewards are separate; see [stacking with card rewards](/rakuten-stack-with-credit-card-rewards/).
+
+## Daily readings, November 24 to December 3, 2026
+
+This site's tracker reads Dyson's headline online rate on Rakuten every morning:
+
+| Morning (2026) | Online rate on Rakuten |
+|---|---|
+| November 24 | 10% |
+| November 25 | 12% |
+| November 26 | 15% |
+| November 27 (Black Friday) | 15% |
+| November 28 | 12% |
+| November 29 | 12% |
+| November 30 (Cyber Monday) | 20% |
+| December 1 | 10% |
+| December 2 | 1% |
+| December 3 | 1% |
+
+The raised rate that started before November 21 ended overnight between December 1 and 2. On December 3 the page showed no "was" label, so 1% is the plain rate. The gap is the widest of the stores this site follows closely: on a $400 machine, $80 on Cyber Monday against $4 on December 3.
+
+The terms read on December 3 match the list above: Camerajet toothbrush, The Robot, Chitosan products, refurbished items, spare and replacement parts, accessories, more than 10 of one product, gift cards, and any order outside the Dyson US site. The in-store terms on the page say US stores only, not US territories, gift card purchases excluded, and debit cards run as credit without a PIN.
+
+For every store's rate this morning, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/); the stores paying the most are on [Rakuten stores at their highest rate today](/rakuten-stores-at-highest-rate-today/), and what moved overnight on [Rakuten rate changes today](/rakuten-cash-back-rate-changes-today/). Which raised rates outlasted the holiday weekend is tracked on [Rakuten rates after Cyber Monday](/rakuten-rates-after-cyber-monday-2026/), and today's featured store on [Rakuten's Big Deal Reveal today](/rakuten-big-deal-reveal-today/). For scale, the middle rate across all stores on December 3 was 2%; see [what a typical Rakuten rate is](/average-rakuten-cash-back-rate-today/). How this store's rules compare with 74 others is counted in [what does not earn Rakuten cash back](/what-does-not-earn-rakuten-cash-back/).
 
 ## Who should skip it
 
@@ -20268,10 +20660,18 @@ Stores at their highest rate today: https://itsworththefee.com/rakuten-stores-at
 # Does Rakuten give cash back on Expedia and Booking.com, and when does it pay out?
 
 Source: https://itsworththefee.com/rakuten-expedia-booking-com-cash-back/
-Facts checked: 2026-11-21
+Facts checked: 2026-12-03
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-Yes, both are listed. On November 21, 2026 Rakuten showed Expedia at up to 3% and Booking.com at up to 8%, with flights at a flat $1 to $1.25. The cash back is added only after the trip is over: within a week at Expedia, within three months at Booking.com.
+On December 3, 2026, Rakuten showed Expedia at up to 3% (3% on hotels and homes) and Booking.com at up to 5% (5% on accommodations, marked "was 4%"), with flights at a flat $1.25 and $1. Both are listed, and the cash back is added only after the trip is over: within a week at Expedia, within three months at Booking.com.
+
+| Rakuten, December 3, 2026 | Expedia | Booking.com |
+|---|---|---|
+| Headline | Up to 3% | Up to 5% (was 4%) |
+| Stays | 3% | 5% |
+| Flights | $1.25 | $1 |
+| Rental cars | 1% | 3% prepaid, 2% at pickup |
+| Added to account | Within a week after travel | Within 3 months after travel |
 
 This page is information, not financial advice. Rates change daily, so check each store's page on Rakuten on the day you book.
 
@@ -20341,6 +20741,39 @@ Rakuten's travel rules say any change to a reservation voids cash back, includin
 - Whether pay-at-the-property stays are treated differently from prepaid ones.
 - Whether a Booking.com Genius discount affects eligibility.
 
+## Daily readings, November 24 to December 3, 2026
+
+This site's tracker reads each store's headline rate every morning. Both moved during the holiday week:
+
+| Morning (2026) | Expedia | Booking.com |
+|---|---|---|
+| November 24 | Up to 3% | Up to 6% |
+| November 25 | Up to 3% | Up to 6% |
+| November 26 | Up to 12% | Up to 6% |
+| November 27 (Black Friday) | Up to 12% | Up to 8% |
+| November 28 | Up to 3% | Up to 8% |
+| November 29 | Up to 3% | Up to 8% |
+| November 30 (Cyber Monday) | Up to 15% | Up to 8% |
+| December 1 | Up to 10% | Up to 8% |
+| December 2 | Up to 3% | Up to 5% |
+| December 3 | Up to 3% | Up to 5% |
+
+On the same $800 stay as above, Expedia's Cyber Monday high would have been worth $120 and its December 3 rate $24; Booking.com's 5% on December 3 is $40. The Expedia raises lasted one to two days each, so a rate seen on one morning is not a guide to the next.
+
+## The terms read again on December 3, 2026
+
+| Rule | Expedia | Booking.com |
+|---|---|---|
+| Excluded | Event tickets, cruises, bookings using a coupon code, travel agent portal bookings | Booking.com for Business, bookings with Partner Offers |
+| Site | Only orders completed through Expedia.com | Only bookings made directly on the U.S. site |
+| Codes | Codes not listed on Rakuten "will void" cash back | No code line |
+| Packages | 2% | Stays or flights in a package are eligible |
+| Paid only if | (not stated) | The booking is completed |
+
+Both pages carried the same rules on December 3 as on November 21. Expedia's page still has the two code lines noted above, one excluding any booking with a coupon code and one voiding only codes not listed on Rakuten.
+
+For every store's rate this morning, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/); the stores paying the most are on [Rakuten stores at their highest rate today](/rakuten-stores-at-highest-rate-today/), and what moved overnight on [Rakuten rate changes today](/rakuten-cash-back-rate-changes-today/). Which raised rates outlasted the holiday weekend is tracked on [Rakuten rates after Cyber Monday](/rakuten-rates-after-cyber-monday-2026/), and today's featured store on [Rakuten's Big Deal Reveal today](/rakuten-big-deal-reveal-today/). For scale, the middle rate across all stores on December 3 was 2%; see [what a typical Rakuten rate is](/average-rakuten-cash-back-rate-today/). How this store's rules compare with 74 others is counted in [what does not earn Rakuten cash back](/what-does-not-earn-rakuten-cash-back/).
+
 ## Who should skip it
 
 - Your plans may change. An edited booking loses the cash back.
@@ -20352,10 +20785,10 @@ Rakuten's travel rules say any change to a reservation voids cash back, includin
 ## Quick answers
 
 **Does Rakuten work with Expedia?**
-Yes. On November 21, 2026 it showed 3% on hotels and homes, 2% on packages, 1% on cars and $1.25 on flights.
+Yes. On December 3, 2026 it showed 3% on hotels and homes and things to do, 2% on packages, 1% on cars and $1.25 on flights.
 
 **Does Rakuten work with Booking.com?**
-Yes. On November 21, 2026 it showed 8% on accommodations and $1 on flights, on the U.S. site only.
+Yes. On December 3, 2026 it showed 5% on accommodations (8% on November 21) and $1 on flights, on the U.S. site only.
 
 **When is travel cash back paid?**
 After the trip. Expedia adds it within a week of travel, Booking.com within three months, then it goes out on the next quarterly payment date.
@@ -20824,7 +21257,7 @@ Stores at their highest rate today: https://itsworththefee.com/rakuten-stores-at
 # Do gift card purchases earn Rakuten cash back?
 
 Source: https://itsworththefee.com/rakuten-gift-cards-cash-back/
-Facts checked: 2026-11-21
+Facts checked: 2026-12-03
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
 Mostly no. Rakuten says most gift cards are excluded, and every store listing read for this page excluded them. The exception is a gift card seller with its own Rakuten listing: Giftcards.com showed 3% and CardCash 1% on November 21, 2026.
@@ -20909,6 +21342,8 @@ Rakuten also lets some members redeem confirmed cash back for a gift card. That 
 - A request cannot be canceled once made
 
 The other ways to be paid are in [check versus PayPal](/rakuten-big-fat-check-vs-paypal/).
+
+Store pages are stricter than Rakuten's own gift card offers: 54 of 75 store pages this site read on December 2 and 3, 2026 exclude gift cards. The count is in [what does not earn Rakuten cash back](/what-does-not-earn-rakuten-cash-back/).
 
 ## Who should skip it
 
@@ -25650,12 +26085,19 @@ Stores at their highest rate today: https://itsworththefee.com/rakuten-stores-at
 
 Source: https://itsworththefee.com/rakuten-sams-club-cash-back-how-it-works/
 Rate read from Rakuten: 2026-12-03
-Facts checked: 2026-11-24
+Facts checked: 2026-12-03
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
 On December 3, 2026, Rakuten's page for Sam's Club showed up to 8% cash back (up to 8 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the lowest of our 10 daily readings since Nov 24). BeFrugal's page for Sam's Club showed up to 8% cash back the same morning.
 
-Yes. On November 24, 2026, Rakuten's Sam's Club page showed up to 9% cash back: 9% on new memberships, raised from a usual 4%, and 3% on all other eligible items, raised from a usual 1%. Groceries, household essentials, membership renewals, Scan & Go purchases, cell phones and iPads earn nothing.
+On December 3, 2026, Rakuten's Sam's Club page showed up to 8% cash back: 8% on new memberships, marked "was 4%", and 2% on all other eligible items, marked "was 1%". On November 24, 2026 the same tiers read 9% and 3%. Groceries, household essentials, membership renewals, Scan & Go purchases, cell phones and iPads earn nothing.
+
+| Sam's Club on Rakuten | Nov 24, 2026 | Dec 3, 2026 |
+|---|---|---|
+| New memberships | 9% (was 4%) | 8% (was 4%) |
+| All other eligible items | 3% (was 1%) | 2% (was 1%) |
+| Pickup and Delivery from Club | 3% | 2% |
+| Headline | Up to 9% | Up to 8% |
 
 This page is information, not financial advice. Rates change daily, so check the store page on Rakuten on the day you buy. For this morning's headline rate here and at other stores, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
@@ -25735,6 +26177,29 @@ Rakuten's Costco page showed no cash back on the same day. See [Rakuten at Costc
 ## When you get the money
 
 Online purchases typically take 3 to 14 weeks to be confirmed, then are paid on the next of four dates a year. See [when Rakuten pays](/rakuten-when-do-you-get-paid/). Card rewards are separate and come on top; see [stacking with card rewards](/rakuten-stack-with-credit-card-rewards/).
+
+## Daily readings, November 24 to December 3, 2026
+
+This site's tracker reads the headline ("up to") rate every morning; it is the membership tier:
+
+| Morning (2026) | Headline rate on Rakuten |
+|---|---|
+| November 24 | Up to 9% |
+| November 25 | Up to 9% |
+| November 26 | Up to 12% |
+| November 27 (Black Friday) | Up to 12% |
+| November 28 | Up to 12% |
+| November 29 | Up to 12% |
+| November 30 (Cyber Monday) | Up to 15% |
+| December 1 | Up to 10% |
+| December 2 | Up to 8% |
+| December 3 | Up to 8% |
+
+On December 3 the page listed 2% (was 1%) for the merchandise departments read that morning, among them appliances, electronics, mattresses, bedding, gaming, home, kitchen and dining, Member's Mark Home, office, outdoor and patio, and savings and clearance, plus Pickup and Delivery from Club on eligible items. The merchandise rates on the earlier days were not read by department, so only the headline is in the table.
+
+The exclusions read on December 3 match the list above: consumables, gift cards, alcohol, fuel, renewals, My Pillow, pharmacy, Scan & Go, tires, tobacco, stamps, travel, Sam's Services, cell phones and iPads, resale and high-volume orders, and the part paid by gift card or Sam's Cash. The title above keeps the November 24 figures; the rates in force on December 3 are 8% and 2%.
+
+For every store's rate this morning, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/); the stores paying the most are on [Rakuten stores at their highest rate today](/rakuten-stores-at-highest-rate-today/), and what moved overnight on [Rakuten rate changes today](/rakuten-cash-back-rate-changes-today/). Which raised rates outlasted the holiday weekend is tracked on [Rakuten rates after Cyber Monday](/rakuten-rates-after-cyber-monday-2026/), and today's featured store on [Rakuten's Big Deal Reveal today](/rakuten-big-deal-reveal-today/). For scale, the middle rate across all stores on December 3 was 2%; see [what a typical Rakuten rate is](/average-rakuten-cash-back-rate-today/). How this store's rules compare with 74 others is counted in [what does not earn Rakuten cash back](/what-does-not-earn-rakuten-cash-back/).
 
 ## Who should skip it
 
@@ -28025,6 +28490,8 @@ Prices shown on Rakuten's page that day put this in dollars: the UA Rival Fleece
 
 The page says cash back is added to the Rakuten account within one week, after the order is confirmed. Payment follows on Rakuten's four dates a year; see [when Rakuten pays](/rakuten-when-do-you-get-paid/). For another sportswear brand, see [Rakuten at Nike](/rakuten-nike-cash-back-how-it-works/).
 
+The same December 3 reading on BeFrugal (16%) and Capital One Shopping (25% in rewards) is in [the Big Deal Reveal stores on three sites](/rakuten-big-deal-reveal-stores-vs-befrugal-capital-one-shopping/). How Under Armour's coupon rule compares with 74 other stores is in [what does not earn Rakuten cash back](/what-does-not-earn-rakuten-cash-back/).
+
 ## Who should skip it
 
 - You have a code from the store's emails or app that saves more than the cash back.
@@ -30265,6 +30732,125 @@ Each store has its own validation period. Travel becomes available only after th
 
 ---
 
+# What does not earn Rakuten cash back? Exclusions counted at 75 stores, December 2026
+
+Source: https://itsworththefee.com/what-does-not-earn-rakuten-cash-back/
+Facts checked: 2026-12-03
+Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
+
+On December 2 and 3, 2026, this site read the exclusions on 75 stores' Rakuten pages: 54 exclude gift cards, 55 say a coupon code from outside Rakuten voids or may void the cash back (23 say it does, 32 say it may), 21 exclude orders treated as for resale, and 9 exclude orders placed in the store's own app. The rest of the rules differ store by store, which is why the store page on Rakuten is worth reading on the day you buy.
+
+This page is information, not financial advice. When checked on December 1, 2026, Rakuten's referral offer was a $50 bonus after you join and spend $50 on qualifying purchases within 90 days; Rakuten's terms give December 31, 2026 as the last day to join on this offer.
+
+| Rule on the store's Rakuten page | Stores of 75 |
+|---|---|
+| Gift cards earn nothing (bought, and often redeemed) | 54 |
+| An outside coupon code voids the cash back, or the order earns nothing | 23 |
+| An outside coupon code may void the cash back | 32 |
+| No line about coupon codes | 20 |
+| Orders treated as for resale earn nothing | 21 |
+| Employee or staff orders earn nothing | 15 |
+| Only orders on the US site or shipped in the US earn | 15 |
+| Large quantities of one item, or bulk orders, earn nothing | 12 |
+| The part paid with store rewards or points earns nothing | 12 |
+| Orders placed in the store's own app earn nothing | 9 |
+| A deal site's promotion or payment code voids the cash back | 7 |
+
+## How this was counted
+
+Each store's Rakuten page has a "Terms & Exclusions" box, with lines headed "Exclusions" and often "Special Terms". This site reads that box for the stores in the daily top ten and for the stores it has a page about, then restates each line in plain words. Sixty-three of the 75 were read on December 2, 2026 and twelve on December 3, 2026. A store counts toward a row when its box says so in any words. Rakuten's general terms, which apply to every store, are not counted here; they are covered further down.
+
+The 75 are not a random sample. They lean toward stores with a high rate on those days (software, flowers, beauty and shoe stores) and stores readers look up most. Stores with a short or empty box were skipped, so the share of stores with long lists may be a little higher here than across all of Rakuten.
+
+## Coupon codes: the rule most likely to cost money
+
+Rakuten's own help page says many coupons and promo codes can be used together with cash back, and lists codes on each store page. The risk is a code found elsewhere. On the 75 pages:
+
+| What the page says about a code not listed on Rakuten | Stores | Examples |
+|---|---|---|
+| It voids the cash back, or the order earns nothing | 23 | NordVPN, Norton, AliExpress, Under Armour, Neiman Marcus, Kate Spade, Sonos, StubHub, JD Sports |
+| It may void the cash back | 32 | Adidas, Columbia, Foot Locker, Samsung, Steve Madden, Puma, Tarte, Oakley |
+| Nothing about codes | 20 | Best Buy, Macy's, Nike, Sam's Club, Dyson, Chewy, LEGO |
+
+A few go further. Priceline's box says orders placed with any coupon or promotional code earn nothing. Teleflora's says coupon codes, promotional codes and membership discounts are not allowed with cash back. ProFlowers excludes an order that used another promotion, naming codes from Groupon and LivingSocial. Viator excludes bookings with a discount code or a staff or student code. iHerb excludes orders that use a customer referral code.
+
+A store's email sign-up code is not "listed on Rakuten" unless Rakuten shows it, so under these words it carries the same risk. [Rakuten at Under Armour](/rakuten-under-armour-cash-back-how-it-works/) walks through one store where the outside code is on the exclusion list itself. How codes, card rewards and cash back combine is covered in [stacking Rakuten with card rewards and coupons](/rakuten-stack-with-credit-card-rewards/).
+
+## Gift cards: excluded at most stores
+
+Fifty-four of the 75 pages exclude gift cards. Many also exclude the part of an order paid with a gift card, so buying a store gift card at a discount and then using it can reduce the cash back on the later order. A few examples of the wording, restated:
+
+| Store | Gift card rule |
+|---|---|
+| Columbia | Gift cards, and the part of an order paid with gift cards, earn nothing |
+| Patagonia | Gift cards, and orders paid with a gift card, earn nothing |
+| AliExpress | Gift cards, purchases paid with them, and any part paid with an account balance or bonus earn nothing |
+| Oakley | The part paid with gift cards or insurance benefits earns nothing |
+| Omaha Steaks | Buying or paying with gift cards earns nothing |
+
+Rakuten's separate gift card offers are a different case; see [Rakuten and gift card purchases](/rakuten-gift-cards-cash-back/).
+
+## Store apps, rewards and quantities
+
+Nine stores exclude orders placed in the store's own app: iHerb, Finish Line, Neiman Marcus, Viator, Nike (the SNKRS app), Shipt, 1-800 Contacts (may void), Adidas (the Confirmed app) and JD Sports. Cash back tracks from a trip that starts at Rakuten's site, app or extension; see [Rakuten app vs browser extension](/rakuten-app-vs-browser-extension/).
+
+Twelve exclude the part of an order paid with the store's own rewards or points, among them LEGO (Insiders points), PetSmart (Treats Rewards), JD Sports and Finish Line (Status points) and IHG (rooms paid with points).
+
+Twelve set a quantity limit. Some name it: Tarte excludes 6 or more units of one item, Foot Locker 5 or more of the same item, Michael Kors 3 or more, Dyson more than 10 of one product, and Golf Galaxy treats a single order over 15 items as resale.
+
+## Products and categories named one by one
+
+Beyond the common rules, many pages name products. These are the lines most likely to surprise a shopper, and they change:
+
+| Store | Named as earning nothing (read December 2 or 3, 2026) |
+|---|---|
+| Best Buy | Apple products, laptops and desktops, video game consoles and more; only select categories earn |
+| Macy's | Apple, Birkenstock, Hugo Boss, Pandora and other brands; some categories earn 1.5% |
+| Nike | New releases, select Jordans, refurbished shoes |
+| Foot Locker | New Balance 550, Jordan Retro and several Nike lines |
+| JD Sports | Jordan products, Dunk, select new releases |
+| Puma | New launches, among them Speedcat, FENTY and Nitro |
+| Journeys | A list of named shoe styles and colors, including some UGG Tasman styles |
+| Sunglass Hut | Several Meta smart glasses models |
+| LG | Projectors, air conditioners, soundbars and personal audio |
+| Sam's Club | Groceries and household essentials, fuel, tires, phones, membership renewals |
+
+Each store's page on this site carries its own list, read from Rakuten; for example [Rakuten at Best Buy](/rakuten-best-buy-cash-back-how-it-works/) and [Rakuten at Macy's](/rakuten-macys-cash-back-how-it-works/).
+
+## Rules that apply at every store
+
+Rakuten's general help pages add rules that are not in each store's box. Taxes and shipping never earn. Returned or canceled orders lose their cash back. Another rewards site or extension clicked after Rakuten can take the credit. These apply on top of the store's own list; see [why cash back goes missing](/rakuten-missing-cash-back-what-to-do/).
+
+For someone about to join, the same rules decide what counts toward the joining bonus, which needs qualifying purchases: see [what counts toward the Rakuten bonus](/rakuten-bonus-qualifying-purchase-what-counts/) and [how the bonus works](/rakuten-50-bonus-how-it-works/). Joining costs nothing; see [is Rakuten free](/is-rakuten-free/).
+
+## Who should skip it
+
+- You mostly buy gift cards to resell or give: 54 of 75 stores read exclude them.
+- You rely on codes from coupon sites or store emails, and the saving is larger than the cash back.
+- You shop mainly in store apps at stores that exclude app orders.
+- You buy in bulk for a business; resale and quantity rules exclude many such orders.
+
+## Quick answers
+
+**Do gift cards earn Rakuten cash back?**
+Usually not. 54 of 75 store pages read on December 2 and 3, 2026 exclude them.
+
+**Can a coupon code cancel Rakuten cash back?**
+Yes. 23 of 75 stores say an outside code voids it and 32 say it may.
+
+**Do purchases in a store's own app earn Rakuten cash back?**
+At 9 of the 75 stores, app orders are excluded by name. Start from Rakuten instead.
+
+## Sources
+
+- [Rakuten: Under Armour store page](https://www.rakuten.com/underarmour.com)
+- [Rakuten: Columbia store page](https://www.rakuten.com/columbiasportswear.com)
+- [Rakuten: JD Sports store page](https://www.rakuten.com/shop/jdsports)
+- [Rakuten: Why didn't I earn cash back?](https://www.rakuten.com/help/article/why-didnt-i-earn-cash-back-360036367393)
+- [Rakuten: Terms and conditions](https://www.rakuten.com/help/article/terms-conditions)
+
+---
+
 # When do Rakuten percentages change? What five days of daily readings show
 
 Source: https://itsworththefee.com/when-do-rakuten-cash-back-rates-change/
@@ -31263,7 +31849,7 @@ Source: https://itsworththefee.com/rakuten-estee-lauder-cash-back-how-it-works/
 Rates read: 2026-12-03
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On December 3, 2026, Rakuten's page for Estee Lauder showed 5% cash back. In our 5 daily readings since Nov 29 it has ranged from 3% to 15% (the high last seen Nov 30). BeFrugal's page for Estee Lauder showed 15% cash back the same morning.
+On December 3, 2026, Rakuten's page for Estee Lauder showed 5% cash back. Rakuten's terms on that page, read December 3, 2026, say gift cards, the part paid with rewards and orders with an outside code earn nothing. In our 5 daily readings since Nov 29 it has ranged from 3% to 15% (the high last seen Nov 30). BeFrugal's page for Estee Lauder showed 15% cash back the same morning.
 
 ## Every reading of Estee Lauder
 
@@ -31275,16 +31861,28 @@ On December 3, 2026, Rakuten's page for Estee Lauder showed 5% cash back. In our
 | 2026-11-30 | 15% |
 | 2026-11-29 | 15% |
 
+## What Rakuten's page says does not earn cash back at Estee Lauder
+
+Read 2026-12-03.
+
+- Buying or paying with gift cards earns nothing.
+- The part of an order paid with rewards earns nothing.
+- Combining the order with a promotion from a third-party deal site earns nothing.
+- A coupon, code or discount not listed on Rakuten voids the cash back.
+
 ## Quick answers
 
 **What is the Rakuten cash back rate at Estee Lauder today?**
-On December 3, 2026, Rakuten's page for Estee Lauder showed 5% cash back. In our 5 daily readings since Nov 29 it has ranged from 3% to 15% (the high last seen Nov 30). BeFrugal's page for Estee Lauder showed 15% cash back the same morning.
+On December 3, 2026, Rakuten's page for Estee Lauder showed 5% cash back. Rakuten's terms on that page, read December 3, 2026, say gift cards, the part paid with rewards and orders with an outside code earn nothing. In our 5 daily readings since Nov 29 it has ranged from 3% to 15% (the high last seen Nov 30). BeFrugal's page for Estee Lauder showed 15% cash back the same morning.
 
 **What is the highest Rakuten rate Estee Lauder has shown?**
 The highest of our 5 daily readings since November 29, 2026 is 15% cash back, last seen November 30, 2026. The lowest is 3% cash back, last seen December 2, 2026.
 
 **How often does the Rakuten rate at Estee Lauder change?**
 In 5 daily readings since November 29, 2026, the headline changed 3 times. It has shown 5% cash back since December 3, 2026.
+
+**What is excluded from Rakuten cash back at Estee Lauder?**
+As read on December 3, 2026 from the terms on Rakuten's page for Estee Lauder: Buying or paying with gift cards earns nothing. The part of an order paid with rewards earns nothing. Combining the order with a promotion from a third-party deal site earns nothing. A coupon, code or discount not listed on Rakuten voids the cash back.
 
 ## Sources
 
@@ -31875,7 +32473,7 @@ Source: https://itsworththefee.com/rakuten-jd-sports-cash-back-how-it-works/
 Rates read: 2026-12-03
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On December 3, 2026, Rakuten's page for JD Sports showed 3% cash back. That is the lowest of our 5 daily readings since Nov 29; the highest was 15%, last seen Nov 30. BeFrugal's page for JD Sports showed 10% cash back the same morning.
+On December 3, 2026, Rakuten's page for JD Sports showed 3% cash back. Rakuten's terms on that page, read December 3, 2026, say Jordan, Dunk, new releases, gift cards and app orders earn nothing. That is the lowest of our 5 daily readings since Nov 29; the highest was 15%, last seen Nov 30. BeFrugal's page for JD Sports showed 10% cash back the same morning.
 
 ## Every reading of JD Sports
 
@@ -31887,16 +32485,28 @@ On December 3, 2026, Rakuten's page for JD Sports showed 3% cash back. That is t
 | 2026-11-30 | 15% |
 | 2026-11-29 | 12% |
 
+## What Rakuten's page says does not earn cash back at JD Sports
+
+Read 2026-12-03.
+
+- Jordan products, Dunk, select new releases and ReJD products earn nothing.
+- Gift cards, Status Exclusive Access purchases and the part paid with Status points earn nothing.
+- Orders in the JD Sports app earn nothing; only the JD Sports US site counts.
+- A coupon code not listed on Rakuten voids the cash back.
+
 ## Quick answers
 
 **What is the Rakuten cash back rate at JD Sports today?**
-On December 3, 2026, Rakuten's page for JD Sports showed 3% cash back. That is the lowest of our 5 daily readings since Nov 29; the highest was 15%, last seen Nov 30. BeFrugal's page for JD Sports showed 10% cash back the same morning.
+On December 3, 2026, Rakuten's page for JD Sports showed 3% cash back. Rakuten's terms on that page, read December 3, 2026, say Jordan, Dunk, new releases, gift cards and app orders earn nothing. That is the lowest of our 5 daily readings since Nov 29; the highest was 15%, last seen Nov 30. BeFrugal's page for JD Sports showed 10% cash back the same morning.
 
 **What is the highest Rakuten rate JD Sports has shown?**
 The highest of our 5 daily readings since November 29, 2026 is 15% cash back, last seen November 30, 2026. The lowest is 3% cash back, last seen December 3, 2026.
 
 **How often does the Rakuten rate at JD Sports change?**
 In 5 daily readings since November 29, 2026, the headline changed 3 times. It has shown 3% cash back since December 2, 2026.
+
+**What is excluded from Rakuten cash back at JD Sports?**
+As read on December 3, 2026 from the terms on Rakuten's page for JD Sports: Jordan products, Dunk, select new releases and ReJD products earn nothing. Gift cards, Status Exclusive Access purchases and the part paid with Status points earn nothing. Orders in the JD Sports app earn nothing; only the JD Sports US site counts. A coupon code not listed on Rakuten voids the cash back.
 
 ## Sources
 
@@ -31911,7 +32521,7 @@ Source: https://itsworththefee.com/rakuten-journeys-cash-back-how-it-works/
 Rates read: 2026-12-03
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On December 3, 2026, Rakuten's page for Journeys showed 3% cash back. That is the lowest of our 5 daily readings since Nov 29; the highest was 15%, last seen Nov 30. BeFrugal's page for Journeys showed 5% cash back the same morning.
+On December 3, 2026, Rakuten's page for Journeys showed 3% cash back. Rakuten's terms on that page, read December 3, 2026, say a list of popular shoes, including UGG Tasman and PUMA Speedcat styles, earns nothing. That is the lowest of our 5 daily readings since Nov 29; the highest was 15%, last seen Nov 30. BeFrugal's page for Journeys showed 5% cash back the same morning.
 
 ## Every reading of Journeys
 
@@ -31923,16 +32533,27 @@ On December 3, 2026, Rakuten's page for Journeys showed 3% cash back. That is th
 | 2026-11-30 | 15% |
 | 2026-11-29 | 12% |
 
+## What Rakuten's page says does not earn cash back at Journeys
+
+Read 2026-12-03.
+
+- A list of named shoes earns nothing, including some UGG Tasman, Lowmel and Tazz styles.
+- Some PUMA Speedcat, adidas Samba OG and ASICS GEL-1130 colors are on that list.
+- A Timberland boot color and a Birkenstock Boston color are on it too.
+
 ## Quick answers
 
 **What is the Rakuten cash back rate at Journeys today?**
-On December 3, 2026, Rakuten's page for Journeys showed 3% cash back. That is the lowest of our 5 daily readings since Nov 29; the highest was 15%, last seen Nov 30. BeFrugal's page for Journeys showed 5% cash back the same morning.
+On December 3, 2026, Rakuten's page for Journeys showed 3% cash back. Rakuten's terms on that page, read December 3, 2026, say a list of popular shoes, including UGG Tasman and PUMA Speedcat styles, earns nothing. That is the lowest of our 5 daily readings since Nov 29; the highest was 15%, last seen Nov 30. BeFrugal's page for Journeys showed 5% cash back the same morning.
 
 **What is the highest Rakuten rate Journeys has shown?**
 The highest of our 5 daily readings since November 29, 2026 is 15% cash back, last seen November 30, 2026. The lowest is 3% cash back, last seen December 3, 2026.
 
 **How often does the Rakuten rate at Journeys change?**
 In 5 daily readings since November 29, 2026, the headline changed 3 times. It has shown 3% cash back since December 2, 2026.
+
+**What is excluded from Rakuten cash back at Journeys?**
+As read on December 3, 2026 from the terms on Rakuten's page for Journeys: A list of named shoes earns nothing, including some UGG Tasman, Lowmel and Tazz styles. Some PUMA Speedcat, adidas Samba OG and ASICS GEL-1130 colors are on that list. A Timberland boot color and a Birkenstock Boston color are on it too.
 
 ## Sources
 
@@ -32771,7 +33392,7 @@ Source: https://itsworththefee.com/rakuten-nyx-cosmetics-cash-back-how-it-works/
 Rates read: 2026-12-03
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On December 3, 2026, Rakuten's page for NYX Cosmetics showed 4% cash back. It showed the same headline rate on all 2 days we read it since Dec 2. BeFrugal's page for NYX Cosmetics showed 16% cash back the same morning.
+On December 3, 2026, Rakuten's page for NYX Cosmetics showed 4% cash back. Rakuten's terms on that page, read December 3, 2026, say gift cards earn nothing, and an outside code may void it. It showed the same headline rate on all 2 days we read it since Dec 2. BeFrugal's page for NYX Cosmetics showed 16% cash back the same morning.
 
 ## Every reading of NYX Cosmetics
 
@@ -32780,16 +33401,26 @@ On December 3, 2026, Rakuten's page for NYX Cosmetics showed 4% cash back. It sh
 | 2026-12-03 | 4% |
 | 2026-12-02 | 4% |
 
+## What Rakuten's page says does not earn cash back at NYX Cosmetics
+
+Read 2026-12-03.
+
+- Buying or paying with gift cards earns nothing.
+- A coupon or promo code not listed on Rakuten may void the cash back.
+
 ## Quick answers
 
 **What is the Rakuten cash back rate at NYX Cosmetics today?**
-On December 3, 2026, Rakuten's page for NYX Cosmetics showed 4% cash back. It showed the same headline rate on all 2 days we read it since Dec 2. BeFrugal's page for NYX Cosmetics showed 16% cash back the same morning.
+On December 3, 2026, Rakuten's page for NYX Cosmetics showed 4% cash back. Rakuten's terms on that page, read December 3, 2026, say gift cards earn nothing, and an outside code may void it. It showed the same headline rate on all 2 days we read it since Dec 2. BeFrugal's page for NYX Cosmetics showed 16% cash back the same morning.
 
 **What is the highest Rakuten rate NYX Cosmetics has shown?**
 Every one of our 2 daily readings since December 2, 2026 showed 4% cash back, so there is no higher or lower reading to compare.
 
 **How often does the Rakuten rate at NYX Cosmetics change?**
 In 2 daily readings since December 2, 2026, the headline changed 0 times. It has shown 4% cash back on every reading.
+
+**What is excluded from Rakuten cash back at NYX Cosmetics?**
+As read on December 3, 2026 from the terms on Rakuten's page for NYX Cosmetics: Buying or paying with gift cards earns nothing. A coupon or promo code not listed on Rakuten may void the cash back.
 
 ## Sources
 
@@ -32804,7 +33435,7 @@ Source: https://itsworththefee.com/rakuten-oakley-cash-back-how-it-works/
 Rates read: 2026-12-03
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On December 3, 2026, Rakuten's page for Oakley showed up to 4% cash back. That is the lowest of our 5 daily readings since Nov 29; the highest was up to 25%, last seen Nov 30. BeFrugal's page for Oakley showed up to 16% cash back the same morning.
+On December 3, 2026, Rakuten's page for Oakley showed up to 4% cash back. Rakuten's terms on that page, read December 3, 2026, say gift cards and the part paid with insurance benefits earn nothing. That is the lowest of our 5 daily readings since Nov 29; the highest was up to 25%, last seen Nov 30. BeFrugal's page for Oakley showed up to 16% cash back the same morning.
 
 ## Every reading of Oakley
 
@@ -32816,16 +33447,27 @@ On December 3, 2026, Rakuten's page for Oakley showed up to 4% cash back. That i
 | 2026-11-30 | Up to 25% |
 | 2026-11-29 | Up to 12% |
 
+## What Rakuten's page says does not earn cash back at Oakley
+
+Read 2026-12-03.
+
+- Buying gift cards earns nothing.
+- The part of an order paid with insurance benefits or gift cards earns nothing.
+- A coupon or promo code not listed on Rakuten may void the cash back.
+
 ## Quick answers
 
 **What is the Rakuten cash back rate at Oakley today?**
-On December 3, 2026, Rakuten's page for Oakley showed up to 4% cash back. That is the lowest of our 5 daily readings since Nov 29; the highest was up to 25%, last seen Nov 30. BeFrugal's page for Oakley showed up to 16% cash back the same morning.
+On December 3, 2026, Rakuten's page for Oakley showed up to 4% cash back. Rakuten's terms on that page, read December 3, 2026, say gift cards and the part paid with insurance benefits earn nothing. That is the lowest of our 5 daily readings since Nov 29; the highest was up to 25%, last seen Nov 30. BeFrugal's page for Oakley showed up to 16% cash back the same morning.
 
 **What is the highest Rakuten rate Oakley has shown?**
 The highest of our 5 daily readings since November 29, 2026 is up to 25% cash back, last seen November 30, 2026. The lowest is up to 4% cash back, last seen December 3, 2026.
 
 **How often does the Rakuten rate at Oakley change?**
 In 5 daily readings since November 29, 2026, the headline changed 3 times. It has shown up to 4% cash back since December 2, 2026.
+
+**What is excluded from Rakuten cash back at Oakley?**
+As read on December 3, 2026 from the terms on Rakuten's page for Oakley: Buying gift cards earns nothing. The part of an order paid with insurance benefits or gift cards earns nothing. A coupon or promo code not listed on Rakuten may void the cash back.
 
 ## Sources
 
@@ -32840,7 +33482,7 @@ Source: https://itsworththefee.com/rakuten-omaha-steaks-cash-back-how-it-works/
 Rates read: 2026-12-03
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On December 3, 2026, Rakuten's page for Omaha Steaks showed 4% cash back. It showed the same headline rate on all 2 days we read it since Dec 2. BeFrugal's page for Omaha Steaks showed 8% cash back the same morning.
+On December 3, 2026, Rakuten's page for Omaha Steaks showed 4% cash back. Rakuten's terms on that page, read December 3, 2026, say buying or paying with gift cards earns nothing. It showed the same headline rate on all 2 days we read it since Dec 2. BeFrugal's page for Omaha Steaks showed 8% cash back the same morning.
 
 ## Every reading of Omaha Steaks
 
@@ -32849,16 +33491,26 @@ On December 3, 2026, Rakuten's page for Omaha Steaks showed 4% cash back. It sho
 | 2026-12-03 | 4% |
 | 2026-12-02 | 4% |
 
+## What Rakuten's page says does not earn cash back at Omaha Steaks
+
+Read 2026-12-03.
+
+- Buying gift cards earns nothing.
+- Paying with gift cards earns nothing.
+
 ## Quick answers
 
 **What is the Rakuten cash back rate at Omaha Steaks today?**
-On December 3, 2026, Rakuten's page for Omaha Steaks showed 4% cash back. It showed the same headline rate on all 2 days we read it since Dec 2. BeFrugal's page for Omaha Steaks showed 8% cash back the same morning.
+On December 3, 2026, Rakuten's page for Omaha Steaks showed 4% cash back. Rakuten's terms on that page, read December 3, 2026, say buying or paying with gift cards earns nothing. It showed the same headline rate on all 2 days we read it since Dec 2. BeFrugal's page for Omaha Steaks showed 8% cash back the same morning.
 
 **What is the highest Rakuten rate Omaha Steaks has shown?**
 Every one of our 2 daily readings since December 2, 2026 showed 4% cash back, so there is no higher or lower reading to compare.
 
 **How often does the Rakuten rate at Omaha Steaks change?**
 In 2 daily readings since December 2, 2026, the headline changed 0 times. It has shown 4% cash back on every reading.
+
+**What is excluded from Rakuten cash back at Omaha Steaks?**
+As read on December 3, 2026 from the terms on Rakuten's page for Omaha Steaks: Buying gift cards earns nothing. Paying with gift cards earns nothing.
 
 ## Sources
 
@@ -33011,7 +33663,7 @@ Source: https://itsworththefee.com/rakuten-puma-cash-back-how-it-works/
 Rates read: 2026-12-03
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On December 3, 2026, Rakuten's page for Puma showed 3% cash back. That is the lowest of our 5 daily readings since Nov 29; the highest was 15%, last seen Nov 30. BeFrugal's page for Puma showed up to 18% cash back the same morning.
+On December 3, 2026, Rakuten's page for Puma showed 3% cash back. Rakuten's terms on that page, read December 3, 2026, say new launches such as Speedcat, FENTY and Nitro earn nothing, nor does COBRA PUMA GOLF. That is the lowest of our 5 daily readings since Nov 29; the highest was 15%, last seen Nov 30. BeFrugal's page for Puma showed up to 18% cash back the same morning.
 
 ## Every reading of Puma
 
@@ -33023,16 +33675,28 @@ On December 3, 2026, Rakuten's page for Puma showed 3% cash back. That is the lo
 | 2026-11-30 | 15% |
 | 2026-11-29 | 12% |
 
+## What Rakuten's page says does not earn cash back at Puma
+
+Read 2026-12-03.
+
+- New product launches earn nothing, among them the Pokémon Collection, Speedcat, FENTY, PUMA x KIDSUPER and Nitro.
+- Orders PUMA treats as for resale earn nothing.
+- COBRA PUMA GOLF purchases need a trip from that store's own Rakuten page.
+- A coupon or promo code not listed on Rakuten may void the cash back.
+
 ## Quick answers
 
 **What is the Rakuten cash back rate at Puma today?**
-On December 3, 2026, Rakuten's page for Puma showed 3% cash back. That is the lowest of our 5 daily readings since Nov 29; the highest was 15%, last seen Nov 30. BeFrugal's page for Puma showed up to 18% cash back the same morning.
+On December 3, 2026, Rakuten's page for Puma showed 3% cash back. Rakuten's terms on that page, read December 3, 2026, say new launches such as Speedcat, FENTY and Nitro earn nothing, nor does COBRA PUMA GOLF. That is the lowest of our 5 daily readings since Nov 29; the highest was 15%, last seen Nov 30. BeFrugal's page for Puma showed up to 18% cash back the same morning.
 
 **What is the highest Rakuten rate Puma has shown?**
 The highest of our 5 daily readings since November 29, 2026 is 15% cash back, last seen November 30, 2026. The lowest is 3% cash back, last seen December 3, 2026.
 
 **How often does the Rakuten rate at Puma change?**
 In 5 daily readings since November 29, 2026, the headline changed 3 times. It has shown 3% cash back since December 2, 2026.
+
+**What is excluded from Rakuten cash back at Puma?**
+As read on December 3, 2026 from the terms on Rakuten's page for Puma: New product launches earn nothing, among them the Pokémon Collection, Speedcat, FENTY, PUMA x KIDSUPER and Nitro. Orders PUMA treats as for resale earn nothing. COBRA PUMA GOLF purchases need a trip from that store's own Rakuten page. A coupon or promo code not listed on Rakuten may void the cash back.
 
 ## Sources
 
@@ -33047,7 +33711,7 @@ Source: https://itsworththefee.com/rakuten-reebok-cash-back-how-it-works/
 Rates read: 2026-12-03
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On December 3, 2026, Rakuten's page for Reebok showed 4% cash back. It showed the same headline rate on all 5 days we read it since Nov 29. BeFrugal's page for Reebok showed 15% cash back the same morning.
+On December 3, 2026, Rakuten's page for Reebok showed 4% cash back. Rakuten's terms on that page, read December 3, 2026, say gift cards and resale orders earn nothing, and an outside code may void it. It showed the same headline rate on all 5 days we read it since Nov 29. BeFrugal's page for Reebok showed 15% cash back the same morning.
 
 ## Every reading of Reebok
 
@@ -33059,16 +33723,27 @@ On December 3, 2026, Rakuten's page for Reebok showed 4% cash back. It showed th
 | 2026-11-30 | 4% |
 | 2026-11-29 | 4% |
 
+## What Rakuten's page says does not earn cash back at Reebok
+
+Read 2026-12-03.
+
+- Gift cards earn nothing.
+- Orders Reebok treats as for resale earn nothing.
+- A coupon or promo code not found on Rakuten may void the cash back.
+
 ## Quick answers
 
 **What is the Rakuten cash back rate at Reebok today?**
-On December 3, 2026, Rakuten's page for Reebok showed 4% cash back. It showed the same headline rate on all 5 days we read it since Nov 29. BeFrugal's page for Reebok showed 15% cash back the same morning.
+On December 3, 2026, Rakuten's page for Reebok showed 4% cash back. Rakuten's terms on that page, read December 3, 2026, say gift cards and resale orders earn nothing, and an outside code may void it. It showed the same headline rate on all 5 days we read it since Nov 29. BeFrugal's page for Reebok showed 15% cash back the same morning.
 
 **What is the highest Rakuten rate Reebok has shown?**
 Every one of our 5 daily readings since November 29, 2026 showed 4% cash back, so there is no higher or lower reading to compare.
 
 **How often does the Rakuten rate at Reebok change?**
 In 5 daily readings since November 29, 2026, the headline changed 0 times. It has shown 4% cash back on every reading.
+
+**What is excluded from Rakuten cash back at Reebok?**
+As read on December 3, 2026 from the terms on Rakuten's page for Reebok: Gift cards earn nothing. Orders Reebok treats as for resale earn nothing. A coupon or promo code not found on Rakuten may void the cash back.
 
 ## Sources
 
@@ -33127,7 +33802,7 @@ Source: https://itsworththefee.com/rakuten-shutterfly-cash-back-how-it-works/
 Rates read: 2026-12-03
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On December 3, 2026, Rakuten's page for Shutterfly showed 4% cash back. That is the highest of our 5 daily readings since Nov 29; the lowest was 2%, last seen Dec 1. BeFrugal's page for Shutterfly showed up to 8% cash back the same morning.
+On December 3, 2026, Rakuten's page for Shutterfly showed 4% cash back. Rakuten's terms on that page, read December 3, 2026, say only Shutterfly.com orders earn; Lifetouch, prepaid plans and gift cards earn nothing. That is the highest of our 5 daily readings since Nov 29; the lowest was 2%, last seen Dec 1. BeFrugal's page for Shutterfly showed up to 8% cash back the same morning.
 
 ## Every reading of Shutterfly
 
@@ -33139,16 +33814,27 @@ On December 3, 2026, Rakuten's page for Shutterfly showed 4% cash back. That is 
 | 2026-11-30 | 2% |
 | 2026-11-29 | 2% |
 
+## What Rakuten's page says does not earn cash back at Shutterfly
+
+Read 2026-12-03.
+
+- Only purchases on Shutterfly.com earn.
+- Lifetouch.com purchases earn nothing.
+- Prepaid plans and gift cards earn nothing.
+
 ## Quick answers
 
 **What is the Rakuten cash back rate at Shutterfly today?**
-On December 3, 2026, Rakuten's page for Shutterfly showed 4% cash back. That is the highest of our 5 daily readings since Nov 29; the lowest was 2%, last seen Dec 1. BeFrugal's page for Shutterfly showed up to 8% cash back the same morning.
+On December 3, 2026, Rakuten's page for Shutterfly showed 4% cash back. Rakuten's terms on that page, read December 3, 2026, say only Shutterfly.com orders earn; Lifetouch, prepaid plans and gift cards earn nothing. That is the highest of our 5 daily readings since Nov 29; the lowest was 2%, last seen Dec 1. BeFrugal's page for Shutterfly showed up to 8% cash back the same morning.
 
 **What is the highest Rakuten rate Shutterfly has shown?**
 The highest of our 5 daily readings since November 29, 2026 is 4% cash back, last seen December 3, 2026. The lowest is 2% cash back, last seen December 1, 2026.
 
 **How often does the Rakuten rate at Shutterfly change?**
 In 5 daily readings since November 29, 2026, the headline changed 1 time. It has shown 4% cash back since December 2, 2026.
+
+**What is excluded from Rakuten cash back at Shutterfly?**
+As read on December 3, 2026 from the terms on Rakuten's page for Shutterfly: Only purchases on Shutterfly.com earn. Lifetouch.com purchases earn nothing. Prepaid plans and gift cards earn nothing.
 
 ## Sources
 
@@ -33163,7 +33849,7 @@ Source: https://itsworththefee.com/rakuten-sixt-cash-back-how-it-works/
 Rates read: 2026-12-03
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On December 3, 2026, Rakuten's page for Sixt showed 4% cash back. It showed the same headline rate on all 2 days we read it since Dec 2. BeFrugal's page for Sixt showed no cash back the same morning.
+On December 3, 2026, Rakuten's page for Sixt showed 4% cash back. Rakuten's terms on that page, read December 3, 2026, say only prepaid "Pay Now" rentals earn; "Pay Later" bookings earn nothing. It showed the same headline rate on all 2 days we read it since Dec 2. BeFrugal's page for Sixt showed no cash back the same morning.
 
 ## Every reading of Sixt
 
@@ -33172,16 +33858,28 @@ On December 3, 2026, Rakuten's page for Sixt showed 4% cash back. It showed the 
 | 2026-12-03 | 4% |
 | 2026-12-02 | 4% |
 
+## What Rakuten's page says does not earn cash back at Sixt
+
+Read 2026-12-03.
+
+- Only rentals booked with the "Pay Now" option earn.
+- Rentals booked with "Pay Later" earn nothing.
+- Subscriptions, Sixt+ bookings, corporate rates and gift cards earn nothing.
+- The rental has to be in the US or one of nine European countries the page names.
+
 ## Quick answers
 
 **What is the Rakuten cash back rate at Sixt today?**
-On December 3, 2026, Rakuten's page for Sixt showed 4% cash back. It showed the same headline rate on all 2 days we read it since Dec 2. BeFrugal's page for Sixt showed no cash back the same morning.
+On December 3, 2026, Rakuten's page for Sixt showed 4% cash back. Rakuten's terms on that page, read December 3, 2026, say only prepaid "Pay Now" rentals earn; "Pay Later" bookings earn nothing. It showed the same headline rate on all 2 days we read it since Dec 2. BeFrugal's page for Sixt showed no cash back the same morning.
 
 **What is the highest Rakuten rate Sixt has shown?**
 Every one of our 2 daily readings since December 2, 2026 showed 4% cash back, so there is no higher or lower reading to compare.
 
 **How often does the Rakuten rate at Sixt change?**
 In 2 daily readings since December 2, 2026, the headline changed 0 times. It has shown 4% cash back on every reading.
+
+**What is excluded from Rakuten cash back at Sixt?**
+As read on December 3, 2026 from the terms on Rakuten's page for Sixt: Only rentals booked with the "Pay Now" option earn. Rentals booked with "Pay Later" earn nothing. Subscriptions, Sixt+ bookings, corporate rates and gift cards earn nothing. The rental has to be in the US or one of nine European countries the page names.
 
 ## Sources
 
@@ -33285,7 +33983,7 @@ Source: https://itsworththefee.com/rakuten-sunglass-hut-cash-back-how-it-works/
 Rates read: 2026-12-03
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On December 3, 2026, Rakuten's page for Sunglass Hut showed up to 4% cash back. That is the lowest of our 5 daily readings since Nov 29; the highest was up to 15%, last seen Nov 30. BeFrugal's page for Sunglass Hut showed up to 16% cash back the same morning.
+On December 3, 2026, Rakuten's page for Sunglass Hut showed up to 4% cash back. Rakuten's terms on that page, read December 3, 2026, say several Meta smart glasses models, gift cards and employee-discount orders earn nothing. That is the lowest of our 5 daily readings since Nov 29; the highest was up to 15%, last seen Nov 30. BeFrugal's page for Sunglass Hut showed up to 16% cash back the same morning.
 
 ## Every reading of Sunglass Hut
 
@@ -33297,16 +33995,28 @@ On December 3, 2026, Rakuten's page for Sunglass Hut showed up to 4% cash back. 
 | 2026-11-30 | Up to 15% |
 | 2026-11-29 | Up to 12% |
 
+## What Rakuten's page says does not earn cash back at Sunglass Hut
+
+Read 2026-12-03.
+
+- Several Meta smart glasses models, named one by one on the page, earn nothing.
+- Gift cards earn nothing.
+- Orders that use an employee discount earn nothing.
+- A coupon or promo code not listed on Rakuten may void the cash back.
+
 ## Quick answers
 
 **What is the Rakuten cash back rate at Sunglass Hut today?**
-On December 3, 2026, Rakuten's page for Sunglass Hut showed up to 4% cash back. That is the lowest of our 5 daily readings since Nov 29; the highest was up to 15%, last seen Nov 30. BeFrugal's page for Sunglass Hut showed up to 16% cash back the same morning.
+On December 3, 2026, Rakuten's page for Sunglass Hut showed up to 4% cash back. Rakuten's terms on that page, read December 3, 2026, say several Meta smart glasses models, gift cards and employee-discount orders earn nothing. That is the lowest of our 5 daily readings since Nov 29; the highest was up to 15%, last seen Nov 30. BeFrugal's page for Sunglass Hut showed up to 16% cash back the same morning.
 
 **What is the highest Rakuten rate Sunglass Hut has shown?**
 The highest of our 5 daily readings since November 29, 2026 is up to 15% cash back, last seen November 30, 2026. The lowest is up to 4% cash back, last seen December 3, 2026.
 
 **How often does the Rakuten rate at Sunglass Hut change?**
 In 5 daily readings since November 29, 2026, the headline changed 3 times. It has shown up to 4% cash back since December 2, 2026.
+
+**What is excluded from Rakuten cash back at Sunglass Hut?**
+As read on December 3, 2026 from the terms on Rakuten's page for Sunglass Hut: Several Meta smart glasses models, named one by one on the page, earn nothing. Gift cards earn nothing. Orders that use an employee discount earn nothing. A coupon or promo code not listed on Rakuten may void the cash back.
 
 ## Sources
 
@@ -33321,7 +34031,7 @@ Source: https://itsworththefee.com/rakuten-tarte-cash-back-how-it-works/
 Rates read: 2026-12-03
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On December 3, 2026, Rakuten's page for Tarte showed 4% cash back. That is the lowest of our 5 daily readings since Nov 29; the highest was 15%, last seen Nov 30. BeFrugal's page for Tarte showed up to 11% cash back the same morning.
+On December 3, 2026, Rakuten's page for Tarte showed 4% cash back. Rakuten's terms on that page, read December 3, 2026, say gift cards and orders of 6 or more of one item earn nothing. That is the lowest of our 5 daily readings since Nov 29; the highest was 15%, last seen Nov 30. BeFrugal's page for Tarte showed up to 11% cash back the same morning.
 
 ## Every reading of Tarte
 
@@ -33333,16 +34043,28 @@ On December 3, 2026, Rakuten's page for Tarte showed 4% cash back. That is the l
 | 2026-11-30 | 15% |
 | 2026-11-29 | 12% |
 
+## What Rakuten's page says does not earn cash back at Tarte
+
+Read 2026-12-03.
+
+- Buying or paying with gift cards earns nothing.
+- Buying 6 or more units of the same item earns nothing.
+- Orders placed to resell earn nothing.
+- A coupon code not listed on Rakuten may void the cash back.
+
 ## Quick answers
 
 **What is the Rakuten cash back rate at Tarte today?**
-On December 3, 2026, Rakuten's page for Tarte showed 4% cash back. That is the lowest of our 5 daily readings since Nov 29; the highest was 15%, last seen Nov 30. BeFrugal's page for Tarte showed up to 11% cash back the same morning.
+On December 3, 2026, Rakuten's page for Tarte showed 4% cash back. Rakuten's terms on that page, read December 3, 2026, say gift cards and orders of 6 or more of one item earn nothing. That is the lowest of our 5 daily readings since Nov 29; the highest was 15%, last seen Nov 30. BeFrugal's page for Tarte showed up to 11% cash back the same morning.
 
 **What is the highest Rakuten rate Tarte has shown?**
 The highest of our 5 daily readings since November 29, 2026 is 15% cash back, last seen November 30, 2026. The lowest is 4% cash back, last seen December 3, 2026.
 
 **How often does the Rakuten rate at Tarte change?**
 In 5 daily readings since November 29, 2026, the headline changed 3 times. It has shown 4% cash back since December 2, 2026.
+
+**What is excluded from Rakuten cash back at Tarte?**
+As read on December 3, 2026 from the terms on Rakuten's page for Tarte: Buying or paying with gift cards earns nothing. Buying 6 or more units of the same item earns nothing. Orders placed to resell earn nothing. A coupon code not listed on Rakuten may void the cash back.
 
 ## Sources
 

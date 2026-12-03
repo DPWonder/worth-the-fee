@@ -1,13 +1,20 @@
 ---
 title: Rakuten Bloomingdale's cash back: does it work, and what is excluded?
 slug: rakuten-bloomingdales-cash-back-how-it-works
-description: Rakuten's Bloomingdale's page showed 12% (was 2%) on November 25, 2026. Gift cards, phone orders and 5 or more of one item earn nothing.
+description: Rakuten's Bloomingdale's page showed 2% on December 3, 2026, after 15% on Cyber Monday. Gift cards, phone orders and 5 or more of one item earn nothing.
 topic: rakuten
 cta: rakuten
-checked: 2026-11-25
+checked: 2026-12-03
 ---
 
-Yes, Rakuten pays cash back at Bloomingdale's. On November 25, 2026, Rakuten's Bloomingdale's page showed 12% cash back, marked "was 2%". Gift cards, phone orders, orders placed through a style advisor or customer service, and orders with five or more of the same item earn nothing.
+On December 3, 2026, Rakuten's Bloomingdale's page showed 2% cash back, its usual rate, after 15% on Cyber Monday and 12% on November 25. Yes, Rakuten pays at Bloomingdale's: gift cards, phone orders, orders placed through a style advisor or customer service, and orders with five or more of the same item earn nothing.
+
+| Bloomingdale's on Rakuten, December 3, 2026 | Reading |
+|---|---|
+| Rate | 2%, no "was" label |
+| Highest this season | 15% (Nov 26 to 28 and Nov 30) |
+| Posting line | Added within one week |
+| Free shipping (store's terms) | Loyallists, or orders of $150 or more |
 
 This page is information, not financial advice. Rates change daily, so check the store page on Rakuten on the day you buy. For this morning's headline rate at other stores, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
@@ -72,6 +79,29 @@ Taxes and shipping do not count. Card rewards are separate; see [stacking with c
 ## When it shows up
 
 The posting line says cash back is added to the Rakuten account within one week. Payment follows every three months; see [when Rakuten pays](/rakuten-when-do-you-get-paid/). If nothing appears, see [what to do when cash back did not track](/rakuten-missing-cash-back-what-to-do/).
+
+## Daily readings, November 24 to December 3, 2026
+
+This site's tracker reads Bloomingdale's headline rate on Rakuten every morning:
+
+| Morning (2026) | Rate on Rakuten |
+|---|---|
+| November 24 | 2% |
+| November 25 | 12% |
+| November 26 | 15% |
+| November 27 (Black Friday) | 15% |
+| November 28 | 15% |
+| November 29 | 12% |
+| November 30 (Cyber Monday) | 15% |
+| December 1 | 10% |
+| December 2 | 2% |
+| December 3 | 2% |
+
+The raised rate ran for a week, from November 25 to December 1, and the page went back to 2% on December 2. On a $300 order, 15% is $45.00 and 2% is $6.00. With no "was" label on December 3, 2% is the plain rate.
+
+The exclusions read on December 3 match the list above: gift cards or adjustments, employee orders or an employee discount, phone, style advisor and customer service orders, 5 or more of the same item, and orders Bloomingdale's deems to be for reselling. The page's offer list that morning showed several store sales at 2% cash back, among them a Friends & Family offer the page said ends December 16. A store sale does not raise the cash back rate; the two are separate.
+
+For every store's rate this morning, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/); the stores paying the most are on [Rakuten stores at their highest rate today](/rakuten-stores-at-highest-rate-today/), and what moved overnight on [Rakuten rate changes today](/rakuten-cash-back-rate-changes-today/). Which raised rates outlasted the holiday weekend is tracked on [Rakuten rates after Cyber Monday](/rakuten-rates-after-cyber-monday-2026/), and today's featured store on [Rakuten's Big Deal Reveal today](/rakuten-big-deal-reveal-today/). For scale, the middle rate across all stores on December 3 was 2%; see [what a typical Rakuten rate is](/average-rakuten-cash-back-rate-today/). How this store's rules compare with 74 others is counted in [what does not earn Rakuten cash back](/what-does-not-earn-rakuten-cash-back/).
 
 ## Who should skip it
 

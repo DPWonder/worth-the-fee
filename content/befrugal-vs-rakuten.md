@@ -137,6 +137,8 @@ Rakuten counts what you spend; BeFrugal counts what you earn. At BeFrugal's 5% S
 
 You can hold both accounts, but one order is tracked by only one of them. BeFrugal's help page says other cash back toolbars "can redirect your Cash Back credit to another shopping portal" and asks members to turn them off. Rakuten's help center says a click from another rewards site disables its cash back. Compare the two rates, then start the order from one site with an empty cart.
 
+Rakuten's five Big Deal Reveal stores, read the same morning on BeFrugal and Capital One Shopping, are compared in [the Big Deal Reveal stores on three sites](/rakuten-big-deal-reveal-stores-vs-befrugal-capital-one-shopping/).
+
 ## Who should skip it
 
 - Skip BeFrugal for an order if you collect Amex or Bilt points; its payout list has no points option.

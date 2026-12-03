@@ -1,13 +1,20 @@
 ---
 title: Rakuten CVS cash back: does it work, and what is excluded?
 slug: rakuten-cvs-cash-back-how-it-works
-description: 3% on November 25, 2026, with no raised rate. Prescriptions, CVS app orders, gift cards and the part paid with ExtraBucks earn nothing.
+description: 3% online and 2% in store on December 3, 2026. Prescriptions, CVS app orders, gift cards and the part paid with ExtraBucks earn nothing online.
 topic: rakuten
 cta: rakuten
-checked: 2026-11-25
+checked: 2026-12-03
 ---
 
-Yes, Rakuten pays cash back on online orders at CVS. On November 25, 2026, Rakuten's CVS page showed 3% cash back on all non-excluded items, with no raised rate. Prescriptions, orders placed through the CVS mobile app, gift cards and the part of an order paid with ExtraBucks earn nothing.
+On December 3, 2026, Rakuten's CVS page showed 3% cash back online and, for the first time in this site's readings, a 2% in-store rate. Online, prescriptions, orders placed through the CVS mobile app, gift cards and the part of an order paid with ExtraBucks earn nothing. On November 25, 2026, the page showed the same 3% online, with no raised rate.
+
+| CVS on Rakuten, December 3, 2026 | Reading |
+|---|---|
+| Online rate | 3%, all non-excluded items |
+| In-store rate | 2% (US stores, card linked) |
+| Raised rate this week | 12% from Nov 26 to 29, 10% on Dec 1 |
+| Posting line | Added to the account "tomorrow" |
 
 This page is information, not financial advice. Rates change daily, so check the store page on Rakuten on the day you buy. For this morning's headline rate at other stores, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
@@ -63,11 +70,47 @@ Taxes and shipping are not mentioned in the CVS terms. The page says CVS ships f
 
 - **Pickup.** The terms do not mention store pickup of online orders. Not confirmed.
 - **Instacart.** Rakuten's page describes one-hour CVS delivery through Instacart. That is an order with a different company; the CVS terms do not cover it. Not confirmed.
-- **In stores.** The CVS page showed an online rate only. CVS did not appear in the part of Rakuten's in-store offer list that loaded on November 25, 2026; the list does not load in full, so this is not confirmed. See [how in-store cash back works](/rakuten-in-store-cash-back-how-it-works/).
+- **In stores.** On November 25, 2026, the CVS page showed an online rate only. On December 3, 2026 it showed 2% in store; the terms are in the table above.
 
 ## When it shows up
 
 The posting line says cash back is added to the Rakuten account "tomorrow". Payment follows on Rakuten's schedule; see [when Rakuten pays](/rakuten-when-do-you-get-paid/). Card rewards are separate; see [stacking with card rewards](/rakuten-stack-with-credit-card-rewards/).
+
+## Daily readings, November 24 to December 3, 2026
+
+This site's tracker reads CVS's headline rate on Rakuten every morning. The online rate moved during the holiday week and was back at 3% on December 3:
+
+| Morning (2026) | Online rate on Rakuten |
+|---|---|
+| November 24 | 3% |
+| November 25 | 3% |
+| November 26 | 12% |
+| November 27 (Black Friday) | 12% |
+| November 28 | 12% |
+| November 29 | 12% |
+| November 30 (Cyber Monday) | 3% |
+| December 1 | 10% |
+| December 2 | 3% |
+| December 3 | 3% |
+
+So the 3% read on November 25 was the plain rate, and the raise came the day after. A $40 web order that earned $1.20 at 3% would have earned $4.80 at 12% on Black Friday. The rate that counts is the one shown when the trip starts from Rakuten.
+
+## The in-store terms read on December 3, 2026
+
+The CVS page showed "2% In-Store" next to the 3% online rate on December 3. In-store cash back works by adding the offer and paying with a card linked to Rakuten; see [how in-store cash back works](/rakuten-in-store-cash-back-how-it-works/). The in-store terms on the page, restated:
+
+| In-store rule | What the page says |
+|---|---|
+| Where | US stores only; not US territories |
+| Not counted | Longs Drugs locations and CVS stores inside Target |
+| Not counted | Gift card and money order purchases |
+| Size limit | A transaction over $150, or several adding up to more than $150, is treated as fraudulent and earns nothing |
+| Online orders | Not covered; buy online, pick up in store does not qualify |
+| Debit cards | Must be run as credit, without a PIN |
+
+The online exclusions did not change between November 25 and December 3: the same list of prescriptions, CarePass sign-ups, OTC Health Solutions orders, COVID-19 tests, ExtraBucks, gift cards and app orders, and the same reselling limits of $200 or more than 8 of one SKU.
+
+For every store's rate this morning, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/); the stores paying the most are on [Rakuten stores at their highest rate today](/rakuten-stores-at-highest-rate-today/), and what moved overnight on [Rakuten rate changes today](/rakuten-cash-back-rate-changes-today/). Which raised rates outlasted the holiday weekend is tracked on [Rakuten rates after Cyber Monday](/rakuten-rates-after-cyber-monday-2026/), and today's featured store on [Rakuten's Big Deal Reveal today](/rakuten-big-deal-reveal-today/). For scale, the middle rate across all stores on December 3 was 2%; see [what a typical Rakuten rate is](/average-rakuten-cash-back-rate-today/). How this store's rules compare with 74 others is counted in [what does not earn Rakuten cash back](/what-does-not-earn-rakuten-cash-back/).
 
 ## Who should skip it
 
@@ -80,7 +123,7 @@ The posting line says cash back is added to the Rakuten account "tomorrow". Paym
 ## Quick answers
 
 **What rate does Rakuten pay at CVS?**
-3% on November 25, 2026, on all non-excluded items, with no raised rate shown. Rates change daily.
+3% online and 2% in store on December 3, 2026. It was 12% online from November 26 to 29.
 
 **Do prescriptions earn cash back?**
 No. Prescriptions are first on the excluded list, along with COVID-19 tests and CarePass signups.

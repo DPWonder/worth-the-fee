@@ -4,7 +4,7 @@ Source: https://itsworththefee.com/rakuten-reebok-cash-back-how-it-works/
 Rates read: 2026-12-03
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On December 3, 2026, Rakuten's page for Reebok showed 4% cash back. It showed the same headline rate on all 5 days we read it since Nov 29. BeFrugal's page for Reebok showed 15% cash back the same morning.
+On December 3, 2026, Rakuten's page for Reebok showed 4% cash back. Rakuten's terms on that page, read December 3, 2026, say gift cards and resale orders earn nothing, and an outside code may void it. It showed the same headline rate on all 5 days we read it since Nov 29. BeFrugal's page for Reebok showed 15% cash back the same morning.
 
 ## Every reading of Reebok
 
@@ -16,16 +16,27 @@ On December 3, 2026, Rakuten's page for Reebok showed 4% cash back. It showed th
 | 2026-11-30 | 4% |
 | 2026-11-29 | 4% |
 
+## What Rakuten's page says does not earn cash back at Reebok
+
+Read 2026-12-03.
+
+- Gift cards earn nothing.
+- Orders Reebok treats as for resale earn nothing.
+- A coupon or promo code not found on Rakuten may void the cash back.
+
 ## Quick answers
 
 **What is the Rakuten cash back rate at Reebok today?**
-On December 3, 2026, Rakuten's page for Reebok showed 4% cash back. It showed the same headline rate on all 5 days we read it since Nov 29. BeFrugal's page for Reebok showed 15% cash back the same morning.
+On December 3, 2026, Rakuten's page for Reebok showed 4% cash back. Rakuten's terms on that page, read December 3, 2026, say gift cards and resale orders earn nothing, and an outside code may void it. It showed the same headline rate on all 5 days we read it since Nov 29. BeFrugal's page for Reebok showed 15% cash back the same morning.
 
 **What is the highest Rakuten rate Reebok has shown?**
 Every one of our 5 daily readings since November 29, 2026 showed 4% cash back, so there is no higher or lower reading to compare.
 
 **How often does the Rakuten rate at Reebok change?**
 In 5 daily readings since November 29, 2026, the headline changed 0 times. It has shown 4% cash back on every reading.
+
+**What is excluded from Rakuten cash back at Reebok?**
+As read on December 3, 2026 from the terms on Rakuten's page for Reebok: Gift cards earn nothing. Orders Reebok treats as for resale earn nothing. A coupon or promo code not found on Rakuten may void the cash back.
 
 ## Sources
 

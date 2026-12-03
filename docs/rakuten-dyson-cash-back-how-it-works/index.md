@@ -2,12 +2,20 @@
 
 Source: https://itsworththefee.com/rakuten-dyson-cash-back-how-it-works/
 Rate read from Rakuten: 2026-12-03
-Facts checked: 2026-11-24
+Facts checked: 2026-12-03
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
 On December 3, 2026, Rakuten's page for Dyson showed 1% cash back (1 Membership Rewards point per dollar if your Rakuten account is set to Amex points; the lowest of our 10 daily readings since Nov 24). BeFrugal's page for Dyson showed 7% cash back the same morning.
 
-Yes. On November 24, 2026, Rakuten's Dyson page showed 10% cash back online, raised from a usual 1%, and 1% in Dyson's own stores. Refurbished machines, spare and replacement parts, accessories and gift cards earn nothing.
+On December 3, 2026, Rakuten's Dyson page showed 1% cash back online and 1% in Dyson's own stores, after 20% online on Cyber Monday and 10% on November 24. Yes, Rakuten pays at Dyson: refurbished machines, spare and replacement parts, accessories and gift cards earn nothing.
+
+| Dyson on Rakuten, December 3, 2026 | Reading |
+|---|---|
+| Online rate | 1% |
+| In-store rate | 1% |
+| Highest this season | 20% on November 30 |
+| On a $400 machine | $4 at 1%, $80 at 20% |
+| Posting line | Added in a few days |
 
 This page is information, not financial advice. Rates change daily, so check the store page on Rakuten on the day you buy. For this morning's headline rate here and at other stores, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
@@ -82,6 +90,29 @@ Rakuten's page says Dyson accepts returns within 30 days of delivery and that re
 ## When you get the money
 
 The page says cash back is added to the Rakuten account in a few days, as pending. Online purchases typically take 3 to 14 weeks to be confirmed, then are paid on the next of four dates a year. See [when Rakuten pays](/rakuten-when-do-you-get-paid/) and [what to do when cash back did not track](/rakuten-missing-cash-back-what-to-do/). Card rewards are separate; see [stacking with card rewards](/rakuten-stack-with-credit-card-rewards/).
+
+## Daily readings, November 24 to December 3, 2026
+
+This site's tracker reads Dyson's headline online rate on Rakuten every morning:
+
+| Morning (2026) | Online rate on Rakuten |
+|---|---|
+| November 24 | 10% |
+| November 25 | 12% |
+| November 26 | 15% |
+| November 27 (Black Friday) | 15% |
+| November 28 | 12% |
+| November 29 | 12% |
+| November 30 (Cyber Monday) | 20% |
+| December 1 | 10% |
+| December 2 | 1% |
+| December 3 | 1% |
+
+The raised rate that started before November 21 ended overnight between December 1 and 2. On December 3 the page showed no "was" label, so 1% is the plain rate. The gap is the widest of the stores this site follows closely: on a $400 machine, $80 on Cyber Monday against $4 on December 3.
+
+The terms read on December 3 match the list above: Camerajet toothbrush, The Robot, Chitosan products, refurbished items, spare and replacement parts, accessories, more than 10 of one product, gift cards, and any order outside the Dyson US site. The in-store terms on the page say US stores only, not US territories, gift card purchases excluded, and debit cards run as credit without a PIN.
+
+For every store's rate this morning, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/); the stores paying the most are on [Rakuten stores at their highest rate today](/rakuten-stores-at-highest-rate-today/), and what moved overnight on [Rakuten rate changes today](/rakuten-cash-back-rate-changes-today/). Which raised rates outlasted the holiday weekend is tracked on [Rakuten rates after Cyber Monday](/rakuten-rates-after-cyber-monday-2026/), and today's featured store on [Rakuten's Big Deal Reveal today](/rakuten-big-deal-reveal-today/). For scale, the middle rate across all stores on December 3 was 2%; see [what a typical Rakuten rate is](/average-rakuten-cash-back-rate-today/). How this store's rules compare with 74 others is counted in [what does not earn Rakuten cash back](/what-does-not-earn-rakuten-cash-back/).
 
 ## Who should skip it
 

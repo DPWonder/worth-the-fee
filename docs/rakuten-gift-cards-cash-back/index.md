@@ -1,7 +1,7 @@
 # Do gift card purchases earn Rakuten cash back?
 
 Source: https://itsworththefee.com/rakuten-gift-cards-cash-back/
-Facts checked: 2026-11-21
+Facts checked: 2026-12-03
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
 Mostly no. Rakuten says most gift cards are excluded, and every store listing read for this page excluded them. The exception is a gift card seller with its own Rakuten listing: Giftcards.com showed 3% and CardCash 1% on November 21, 2026.
@@ -86,6 +86,8 @@ Rakuten also lets some members redeem confirmed cash back for a gift card. That 
 - A request cannot be canceled once made
 
 The other ways to be paid are in [check versus PayPal](/rakuten-big-fat-check-vs-paypal/).
+
+Store pages are stricter than Rakuten's own gift card offers: 54 of 75 store pages this site read on December 2 and 3, 2026 exclude gift cards. The count is in [what does not earn Rakuten cash back](/what-does-not-earn-rakuten-cash-back/).
 
 ## Who should skip it
 
