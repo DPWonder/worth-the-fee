@@ -903,6 +903,31 @@ def bf_sentence(store, day):
     return f"BeFrugal's page for {store} showed {_shown(r)} the same morning. " if r else ""
 
 
+def _cos_latest():
+    """store -> (date, rate) for the newest Capital One Shopping reading of each store (research/capital-one-shopping-rates.csv)."""
+    out = {}
+    f = ROOT / "research" / "capital-one-shopping-rates.csv"
+    if f.exists():
+        import csv
+        for r in csv.DictReader(f.open()):
+            if r["store"] not in out or r["date"] >= out[r["store"]][0]:
+                out[r["store"]] = (r["date"], r["rate"])
+    return out
+
+
+COS_LATEST = _cos_latest()
+
+
+def cos_sentence(store, day):
+    """' Capital One Shopping's page for Nike showed 4% back in Shopping Rewards on December 2, 2026.' or '' when there is
+    no percentage reading from the last 2 days. Generated store pages only."""
+    r = COS_LATEST.get(store)
+    if not r or _pct(r[1]) is None or (date.fromisoformat(day) - date.fromisoformat(r[0])).days > 2:
+        return ""
+    when = "the same day" if r[0] == day else f"on {long(r[0])}"
+    return f" Capital One Shopping's page for {store} showed {r[1][0].lower() + r[1][1:]} back in Shopping Rewards, redeemed for e-gift cards, {when}."
+
+
 def bf_higher(rk, bf):
     """'befrugal', 'rakuten', 'tie' or None (not comparable) for two headline readings. A percentage is compared with a
     percentage and anything beats "None"; a dollar amount is never ranked against a percentage."""
@@ -2047,7 +2072,7 @@ def store_page(slug):
             f"with the highest and the lowest.")
     terms = STORE_TERMS.get(store)
     terms_note = (f" Rakuten's terms on that page, read {long(terms[0])}, say {terms[1]}." if terms and rate != "None" else "")
-    answer = f"On {long(last)}, Rakuten's page for {store} showed {shown(rate)}.{terms_note} {stand}{big_deal_note(store)} {bf_sentence(store, last)}".strip()
+    answer = f"On {long(last)}, Rakuten's page for {store} showed {shown(rate)}.{terms_note} {stand}{big_deal_note(store)} {bf_sentence(store, last)}".strip() + cos_sentence(store, last)
     terms_html = ""
     if terms:
         terms_html = (f"<h2>What Rakuten's page says does not earn cash back at {esc(store)}</h2>"
