@@ -1,7 +1,7 @@
 ---
 title: Chase checking referral link, December 2026: $175, $400 or $650
 slug: chase-checking-referral-link-december-2026
-description: Read December 3, 2026: a Chase checking referral link showed $175 on Secure Banking, $400 on Total Checking after $1,000 of direct deposits, $650 on Premier Plus
+description: Chase checking referral link, read December 3, 2026: $175 on Secure Banking, $400 on Total Checking after $1,000 of direct deposits, $650 on Premier Plus.
 topic: chase
 cta: chasechecking
 checked: 2026-12-03
