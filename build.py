@@ -3289,7 +3289,8 @@ b.addEventListener('click',function(){{try{{localStorage.setItem('wtf_noga','1')
     statics += extras_exclusions.write_pages()   # what each store's Rakuten terms exclude, one line per store (extras_exclusions.py)
     # Home: one line of links to the pages rebuilt from this morning's readings by the extras modules (they are built after
     # the home page, so the line is put in afterwards). Without it nothing on the site but the sitemap links to them.
-    _labels = {"rakuten-stores-at-10-percent-cash-back-today/": "stores at 10% or more today",
+    _labels = {"rakuten-big-deal-reveal-today/": "today's Big Deal Reveal store",
+               "rakuten-stores-at-10-percent-cash-back-today/": "stores at 10% or more today",
                "rakuten-stores-at-15-percent-cash-back-today/": "stores at 15% or more today",
                "rakuten-travel-sites-10-percent-or-more-today/": "travel sites at 10% or more today",
                "rakuten-vs-capital-one-shopping-rates-today/": "Rakuten against Capital One Shopping at each store today",
