@@ -8369,6 +8369,68 @@ No. Only opened accounts count, not inquiries.
 
 ---
 
+# Chase checking referral link, December 2026: $175, $400 or $650
+
+Source: https://itsworththefee.com/chase-checking-referral-link-december-2026/
+Facts checked: 2026-12-03
+Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
+
+A Chase checking referral link read on December 3, 2026 showed three new-customer bonuses: $175 on Chase Secure Banking after 10 qualifying transactions in 60 days, $400 on Chase Total Checking after $1,000 of direct deposits within 90 days, and $650 on Chase Premier Plus Checking after $15,000 of new money deposited within 30 days and held for 90 days. Chase's own Total Checking page, read the same day, showed no bonus figure, only a line saying existing customers can refer a friend.
+
+This page is information, not financial advice. The button on this page is this site's own refer-a-friend link. If you open an eligible account through it, the person who runs this site gets $50 from Chase, up to $500 a year. That money comes from Chase and does not reduce your bonus.
+
+## The three offers as read
+
+| Account | Bonus | What you have to do | Monthly fee | Read |
+|---|---|---|---|---|
+| Chase Secure Banking | $175 | Open the account and make at least 10 qualifying transactions within 60 days of enrolling in the offer | $4.95, or $0 with $250+ of qualifying electronic deposits in the statement period, or an owner aged 17 to 24 | December 3, 2026 |
+| Chase Total Checking | $400 | Open the account and receive direct deposits totaling $1,000 or more within 90 days of enrolling | $15, or $0 with any one of: $500+ of qualifying electronic deposits, a $1,500+ balance at the start of each day, a $5,000+ average balance across linked Chase deposits and investments, or a linked qualifying checking account | December 3, 2026 |
+| Chase Premier Plus Checking | $650 | Deposit $15,000 or more in new money within 30 days of enrolling, and keep at least $15,000 for 90 days | $25, or $0 with a $15,000+ average balance across qualifying accounts, a linked qualifying checking account or mortgage, or an owner who is a current servicemember or veteran | December 3, 2026 |
+
+Qualifying transactions for the $175 offer, per Chase's terms: debit card purchases, online bill payments, Chase QuickDeposit, Zelle, or ACH credits. "New money" for the $650 offer cannot be money you already hold at Chase or its affiliates.
+
+## Rules that apply to all three
+
+Restated from the terms on Chase's referral page, December 3, 2026:
+
+- The offers are not for existing Chase checking customers, or for anyone whose Chase checking account was closed within the last 90 days, or closed with a negative balance within the last 3 years.
+- One new-checking-account bonus every two years, counted from the last offer enrollment date, and one bonus per account.
+- Chase says it deposits the bonus into the new account within 15 days after the requirements are met. The account must not be closed or restricted at payout.
+- Chase reports the bonus as interest on IRS Form 1099-INT (or Form 1042-S, where that applies). Your accountant can tell you what that means for your own return.
+- Each account is subject to Chase's approval.
+
+## What counts as a direct deposit for the $400
+
+Chase's terms say the direct deposit must be an electronic deposit of a paycheck, pension or government benefits such as Social Security, from an employer or the government. Zelle and other person-to-person payments do not count, and neither do micro-deposits (the small amounts sent to verify an account). More: [the Chase Total Checking $400 bonus, step by step](/chase-total-checking-400-bonus-how-it-works/).
+
+## Who should skip it
+
+- Anyone who has a Chase checking account open now, or has had a checking bonus from Chase within the last two years.
+- Anyone who cannot move at least $1,000 of paycheck or benefit deposits to the new account within 90 days (for the $400), or keep $15,000 there for 90 days (for the $650).
+- Anyone who would pay the monthly fee because they will not meet a waiver condition; a $15 fee for a few months takes back part of the bonus.
+- Anyone who would rather not have a bonus counted as taxable interest this year or next.
+
+This is a bank account offer. The Chase Sapphire credit card referral is a separate program with its own rules: [Chase Sapphire Preferred referral link, December 2026](/chase-sapphire-preferred-referral-link-december-2026/).
+
+## Quick answers
+
+**What is the Chase checking referral bonus in December 2026?**
+On December 3, 2026 the referral page showed $175 on Secure Banking, $400 on Total Checking after $1,000 of direct deposits within 90 days, and $650 on Premier Plus Checking after $15,000 of new money held for 90 days.
+
+**Can I get the Chase checking bonus if I already bank with Chase?**
+Not if you have a Chase checking account now. Chase's terms exclude existing checking customers and anyone whose checking account was closed in the last 90 days.
+
+**When does Chase pay the checking bonus?**
+Chase says it deposits the bonus into the new account within 15 days after you meet the requirements, as long as the account is open and not restricted.
+
+## Sources
+
+- [Chase: Refer-a-friend checking offers (the link on this page)](https://www.chase.com/personal/offers/raf?key=3868272741)
+- [Chase: Total Checking account page](https://www.chase.com/personal/checking/total-checking)
+- [IRS: About Form 1099-INT](https://www.irs.gov/forms-pubs/about-form-1099-int)
+
+---
+
 # What is Chase Points Boost, and how much are Chase points worth now?
 
 Source: https://itsworththefee.com/chase-points-boost-explained/
@@ -12326,6 +12388,66 @@ Yes, if the Reserve account is yours. Points moved there transfer to Hyatt at 1:
 - [AwardWallet: Hyatt transfer rate change news](https://awardwallet.com/news/chase-ultimate-rewards/hyatt-transfer-rate-devaluation/)
 - [AwardWallet: World of Hyatt award charts](https://awardwallet.com/hotels/world-of-hyatt/award-charts/)
 - [Chase: Sapphire Preferred card page](https://creditcards.chase.com/rewards-credit-cards/sapphire/preferred)
+
+---
+
+# Chase Total Checking $400 bonus: what counts as a direct deposit?
+
+Source: https://itsworththefee.com/chase-total-checking-400-bonus-how-it-works/
+Facts checked: 2026-12-03
+Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
+
+On December 3, 2026, Chase's referral page offered $400 to a new Chase Total Checking customer who receives direct deposits totaling $1,000 or more within 90 days of enrolling in the offer, and its terms said the deposit must be an electronic paycheck, pension or government-benefit payment from an employer or the government. Zelle and other person-to-person payments do not count, and neither do micro-deposits.
+
+This page is information, not financial advice, and not tax advice. The button on this page is this site's own refer-a-friend link. If you open an eligible account through it, the person who runs this site gets $50 from Chase, up to $500 a year.
+
+## The steps, as Chase's terms set them out
+
+1. Open a new Chase Total Checking account from the offer page. The account is subject to approval.
+2. Within 90 days of enrolling in the offer, receive direct deposits totaling $1,000 or more into that account. This can be one deposit or several.
+3. Chase says it deposits the $400 into the new account within 15 days after the requirement is met.
+4. Keep the account open and unrestricted until the bonus is paid.
+
+## What counts and what does not
+
+| Counts as a direct deposit (per Chase's terms) | Does not count |
+|---|---|
+| An electronic deposit of your paycheck from your employer | Zelle and other person-to-person payments |
+| A pension paid electronically | Micro-deposits, the small amounts sent to verify an account |
+| Government benefits such as Social Security | |
+
+Chase's terms do not list other transfers, such as a move from your own account at another bank, as qualifying. This site has not confirmed whether any of those count, so the paycheck route is the one the terms describe.
+
+## The monthly fee while you wait
+
+Total Checking has a $15 monthly service fee. Chase waives it in any statement period with one of: $500 or more in qualifying electronic deposits; a balance of $1,500 or more at the start of each day; an average beginning-day balance of $5,000 or more across this account and linked Chase deposits or investments; or a link to a qualifying Chase checking account. A paycheck of $500 or more each month meets the first one, read on December 3, 2026.
+
+## Who should skip it
+
+- Current Chase checking customers, and anyone who received a Chase checking-opening bonus in the last two years: Chase's terms exclude both.
+- Anyone who cannot redirect a paycheck, pension or benefit payment for a few months. Moving it later or back is the account holder's own task with their employer.
+- Anyone who would otherwise pay the $15 fee; three months of fees would take $45 off the $400.
+
+Chase reports the bonus as interest on IRS Form 1099-INT. For what that means on your own return, ask your accountant.
+
+The other two Chase checking offers on the same link, $175 and $650, are set out on [Chase checking referral link, December 2026](/chase-checking-referral-link-december-2026/).
+
+## Quick answers
+
+**Does Zelle count as a direct deposit for the Chase $400 bonus?**
+No. Chase's terms, read December 3, 2026, say person-to-person payments such as Zelle are not a direct deposit for the bonus.
+
+**How long do I have to get the $1,000 in direct deposits?**
+90 days from enrolling in the offer, per the terms read December 3, 2026.
+
+**Is the Chase $400 bonus taxable?**
+Chase says it reports the bonus as interest on Form 1099-INT. Ask your accountant how it applies to you.
+
+## Sources
+
+- [Chase: Refer-a-friend checking offers and their terms](https://www.chase.com/personal/offers/raf?key=3868272741)
+- [Chase: Total Checking account page](https://www.chase.com/personal/checking/total-checking)
+- [IRS: About Form 1099-INT](https://www.irs.gov/forms-pubs/about-form-1099-int)
 
 ---
 

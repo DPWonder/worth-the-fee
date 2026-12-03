@@ -32,7 +32,7 @@ The readings are free to quote, chart or republish under [CC BY 4.0](https://cre
 
 ## Referral links
 
-Some pages end with a refer-a-friend link, the ordinary kind a company gives its own customers to share. The site has such links for American Express Platinum Card, Chase Sapphire cards, Rakuten, TopCashback, BeFrugal, Capital One Shopping and Fetch. Each one is labeled where it appears, opens through an address under https://itsworththefee.com/go/, and is listed with what the site receives on [How we earn](https://itsworththefee.com/disclosure/). The site earns points or cash from that company when a reader signs up through a link; the reader pays nothing extra. No company pays to be written about, ranked or featured.
+Some pages end with a refer-a-friend link, the ordinary kind a company gives its own customers to share. The site has such links for American Express Platinum Card, Chase Sapphire cards, Rakuten, TopCashback, BeFrugal, Capital One Shopping, Fetch and Chase checking accounts. Each one is labeled where it appears, opens through an address under https://itsworththefee.com/go/, and is listed with what the site receives on [How we earn](https://itsworththefee.com/disclosure/). The site earns points or cash from that company when a reader signs up through a link; the reader pays nothing extra. No company pays to be written about, ranked or featured.
 
 ## Not affiliated
 
