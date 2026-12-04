@@ -47,6 +47,8 @@ The bonus is confirmed at the same time as the cash back on the order that earne
 - Anyone who would buy $50 of things they do not need to reach the larger bonus.
 - Anyone whose first purchases will be at Amazon.com. Those orders count toward neither bonus.
 
+The difference between the Rakuten welcome bonus and the referral bonus is where you join from: the welcome bonus is Rakuten's own ($10 after $25 of purchases on its store pages); the referral bonus comes through a member's link ($50 after $50 of purchases, read again on December 4, 2026). Side by side: [Rakuten welcome bonus vs referral bonus](/rakuten-welcome-bonus-vs-referral-bonus/).
+
 ## Quick answers
 
 **How much is the Rakuten sign-up bonus in December 2026?**
