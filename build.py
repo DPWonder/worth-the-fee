@@ -3038,6 +3038,7 @@ def write_open_data():
     write("data/latest.json", json.dumps(out, indent=1, ensure_ascii=False) + "\n")
     # data/highs.json, data/movers.json and the page /data/ that lists every file (extras_data.py)
     extras_data.write_feeds(write, NAME, SITE, CC_BY, CREDIT, lambda store: (SITE + page_slug(store) + "/") if page_slug(store) else None)
+    extras_data.write_embed(write, NAME, SITE, lambda store: (SITE + page_slug(store) + "/") if page_slug(store) else None)
     extras_data.write_data_index(write, layout, OUT, NAME, SITE, BASE, CC_BY, CREDIT)
 
 

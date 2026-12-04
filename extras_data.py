@@ -285,7 +285,8 @@ def write_data_index(write, layout, out_dir, name, site, base, cc_by, credit):
             f'A store that could not be read on a day has no row for that day.</p>'
             f'<h2>License and credit</h2><p>The files are free to quote, chart or republish under <a rel="noopener" href="{cc_by}">CC BY 4.0</a>. '
             f'Credit them in one line as: <strong>Source: {esc(credit)}</strong>, with a link to the page you used. '
-            f'<a href="{base}{FACTS_PATH}">Facts about this site, for assistants and writers</a>.</p>')
+            f'<a href="{base}{FACTS_PATH}">Facts about this site, for assistants and writers</a>.</p>'
+            + embed_section(site, base))
     content = f'<div class="wrap narrow"><article class="prose"><h1>{title}</h1>{body}</article></div>'
     write(DATA_PATH + "index.html", layout(f"{title} | {name}", desc, content, DATA_PATH))
     md = (f"# {title}\n\nSource: {site}{DATA_PATH}\nPublisher: {name}\nLicense: CC BY 4.0 ({cc_by}). Credit as: Source: {credit}\n\n"
@@ -408,3 +409,48 @@ def stale_offer_pages(pages, today=None):
         if keys and age > STALE_DAYS:
             out.append((age, p["checked"], p["slug"], keys))
     return sorted(out, key=lambda x: (-x[0], x[2]))
+
+# ---- the embeddable box (new way 3, 2026-12-04) ----
+EMBED_PATH = "embed/rakuten-top-rates.html"
+
+
+def top_rates(n=10):
+    """(newest day, [(store, rate), ...]) the n highest percentage readings on the newest day in rakuten-rates.csv."""
+    rows = _rows(RK)
+    if not rows:
+        return "", []
+    last = max(r["date"] for r in rows)
+    day = [(r["store"], r["rate"]) for r in rows if r["date"] == last and pct(r["rate"]) is not None]
+    day.sort(key=lambda x: (-pct(x[1]), x[0]))
+    return last, day[:n]
+
+
+def write_embed(write, name, site, page_url):
+    """A small standalone page other sites can show in an iframe: today's 10 highest Rakuten rates, each store linked to
+    its page here, and one credit line linking back. Figures and our own pages only; no referral link. Not indexed."""
+    last, top = top_rates()
+    if not top:
+        return None
+    tag = "?utm_source=embed&utm_medium=referral&utm_campaign=top-rates-box"
+    lis = "".join(f'<li><a target="_blank" rel="noopener" href="{esc((page_url(s) or site + "rakuten-cash-back-rates-today-by-store/") + tag)}">{esc(s)}</a><b>{esc(r)}</b></li>'
+                  for s, r in top)
+    page = ('<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'
+            '<meta name="robots" content="noindex"><title>Highest Rakuten cash back today</title><style>'
+            'body{margin:0;font:14px/1.4 system-ui,-apple-system,sans-serif;color:#1b1b1b;background:#fff}'
+            '.box{border:1px solid #ddd;border-radius:8px;padding:12px 14px}h2{font-size:15px;margin:0 0 2px}'
+            'p{margin:0 0 8px;color:#555;font-size:12px}ol{margin:0;padding-left:20px}li{display:flex;justify-content:space-between;gap:8px;padding:2px 0}'
+            'li a{color:#1a56db;text-decoration:none}li b{white-space:nowrap}.cr{margin:8px 0 0;font-size:12px}'
+            '@media (prefers-color-scheme:dark){body{background:#111;color:#eee}.box{border-color:#333}p{color:#aaa}li a{color:#8ab4ff}}'
+            f'</style></head><body><div class="box"><h2>Highest Rakuten cash back today</h2><p>Read from each store\'s Rakuten page on {esc(_long(last))}. Rates change during the day.</p>'
+            f'<ol>{lis}</ol><p class="cr">Source: <a target="_blank" rel="noopener" href="{esc(site + "rakuten-cash-back-rates-today-by-store/" + tag)}">{esc(name)}</a>, updated every morning</p></div></body></html>\n')
+    write(EMBED_PATH, page)
+    return last
+
+
+def embed_section(site, base):
+    """The part of /data/ that offers the box: a live preview and the line to paste."""
+    snippet = (f'<iframe src="{site}{EMBED_PATH}" title="Highest Rakuten cash back today" width="340" height="380" '
+               f'style="border:0;max-width:100%" loading="lazy"></iframe>')
+    return (f'<h2 id="embed">Put today\'s highest Rakuten rates on your site</h2><p>Free to use. Paste this one line into any page; '
+            f'the box updates itself each morning after our reading and links back here.</p>'
+            f'<pre><code>{esc(snippet)}</code></pre><p>How it looks today:</p>{snippet}')
