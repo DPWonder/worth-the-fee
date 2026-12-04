@@ -1,10 +1,10 @@
 # What is excluded from Rakuten cash back? Exclusions at 75 stores, read from Rakuten's own pages
 
 Source: https://itsworththefee.com/rakuten-exclusions-by-store/
-Terms read through: 2026-12-03
+Terms read through: 2026-12-04
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-This site has read the Terms & Exclusions on Rakuten's own page for 75 stores, the newest on December 3, 2026. 54 of 75 stores' terms read mention gift cards; 51 of 75 stores' terms read say a coupon code not listed on Rakuten voids or may void the cash back; 3 of 75 stores' terms read limit cash back to new customers or to a first order or enrollment; 7 of 75 stores' terms read say purchases made in a named app earn nothing.
+This site has read the Terms & Exclusions on Rakuten's own page for 75 stores, the newest on December 4, 2026. 54 of 75 stores' terms read mention gift cards; 51 of 75 stores' terms read say a coupon code not listed on Rakuten voids or may void the cash back; 3 of 75 stores' terms read limit cash back to new customers or to a first order or enrollment; 7 of 75 stores' terms read say purchases made in a named app earn nothing.
 
 This page is information, not financial advice. Each line is this site's plain-word restatement of the Terms & Exclusions on the store's Rakuten page on the day shown. Terms change, and the list on Rakuten's page when the shopping trip is activated is the one that applies.
 
@@ -56,7 +56,7 @@ The 75 stores in alphabetical order, each with the day its terms were read and o
 | Kay Jewelers | Dec 2 | Gold Exchange, credit applications and gift cards earn nothing. |
 | Keen | Dec 2 | Gift cards, shipping costs and employee orders earn nothing. |
 | L'Occitane | Dec 2 | Gift cards and gifts with purchase earn nothing, and a subscription earns on its first payment only. |
-| LEGO | Dec 2 | LEGOLAND tickets, BrickLink items and gift cards earn nothing. |
+| LEGO | Dec 4 | LEGOLAND tickets, BrickLink items and gift cards earn nothing. |
 | LensCrafters | Dec 2 | A coupon code not listed on Rakuten may void the cash back. |
 | LG | Dec 2 | Projectors, air conditioners, soundbars, non-LG products and orders outside LG's US site earn nothing. |
 | MAC Cosmetics | Dec 2 | Viva Glam products, gift cards and orders from MAC PRO member accounts earn nothing. |
@@ -99,11 +99,11 @@ The 75 stores in alphabetical order, each with the day its terms were read and o
 
 ## Do gift cards earn Rakuten cash back?
 
-It depends on the store, and the store's page on Rakuten states it under Terms & Exclusions. As of December 3, 2026, 54 of 75 stores' terms read mention gift cards.
+It depends on the store, and the store's page on Rakuten states it under Terms & Exclusions. As of December 4, 2026, 54 of 75 stores' terms read mention gift cards.
 
 ## Does using a coupon code void Rakuten cash back?
 
-It depends on the store, and the store's page on Rakuten states it under Terms & Exclusions. As of December 3, 2026, 51 of 75 stores' terms read say a coupon code not listed on Rakuten voids or may void the cash back.
+It depends on the store, and the store's page on Rakuten states it under Terms & Exclusions. As of December 4, 2026, 51 of 75 stores' terms read say a coupon code not listed on Rakuten voids or may void the cash back.
 
 ## Where does Rakuten list a store's exclusions?
 

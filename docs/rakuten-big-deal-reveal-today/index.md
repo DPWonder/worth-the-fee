@@ -20,7 +20,7 @@ One row for each day in Rakuten's blog post, read December 1, 2026. "Announced" 
 
 ## What does not earn cash back at LEGO
 
-As read on December 2, 2026 from the terms on Rakuten's page for LEGO, restated in this site's words:
+As read on December 4, 2026 from the terms on Rakuten's page for LEGO, restated in this site's words:
 
 - LEGOLAND tickets, BrickLink items and gift cards earn nothing.
 - Any part of an order paid with LEGO Insiders points or a gift card earns nothing.
