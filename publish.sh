@@ -19,6 +19,8 @@ grep -q "^$(date +%F)," research/rakuten-events.csv 2>/dev/null || .venv/bin/pyt
 # BeFrugal's store pages, one at a time (about 8 minutes, once a day); the publish goes on without them if they cannot be read.
 grep -q "^$(date +%F)," research/befrugal-rates.csv 2>/dev/null || .venv/bin/python befrugal_rates.py >/dev/null 2>&1 || echo "BeFrugal rates not read today."
 grep -q "^$(date +%F)," research/capital-one-shopping-rates.csv 2>/dev/null || .venv/bin/python cos_rates.py >/dev/null 2>&1 || echo "Capital One Shopping rates not read today."
+# New pages a day are limited across every desk (Google cut the site's views after it grew too fast in November).
+[ -f research/private/pages_today.py ] && { .venv/bin/python research/private/pages_today.py || { echo "PAGE LIMIT: today's new pages are over the limit. Move the unpublished new page(s) out of content/ to research/private/held-pages/, add a line to research/private/queue.md to release them tomorrow, and publish again. Fixes and links to existing pages are not limited."; exit 1; }; }
 .venv/bin/python check.py
 .venv/bin/python build.py
 # Pages people arrive on must keep their title, address, buttons and place in search (research/private/protected.json).
