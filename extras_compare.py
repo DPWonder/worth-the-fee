@@ -236,7 +236,10 @@ def _page(b, store):
     b.write(path + "index.html", b.layout(
         f"{title} | {b.NAME}", desc, content, path,
         "".join(f'<script type="application/ld+json">{json.dumps(x)}</script>' for x in ld)
-        + f'<link rel="alternate" type="text/markdown" href="{b.BASE}{path}index.md">', og_type="article"))
+        + f'<link rel="alternate" type="text/markdown" href="{b.BASE}{path}index.md">'
+        # 100 pages from one template (outside review 2026-12-04: 86-89% alike): Google is asked not to index them, as with the
+        # other generated store pages; Bing, ChatGPT and every other reader still do. The hub stays open to all.
+        + getattr(b, "GOOGLE_NOINDEX", ""), og_type="article"))
     b.write(path + "index.md",
             f"# {q}\n\nSource: {b.SITE}{path}\nRates read: {day}\nPublisher: {b.NAME} (independent; this page carries disclosed referral links)\n\n"
             f"{s}\n\n| Site | {store}, {day} |\n|---|---|\n" + "".join(f"| {NAMES[k]} | {_cell(k, rates[k])} |\n" for k in FILES)
@@ -281,6 +284,7 @@ def _hub(b, rows):
 <p class="disclosure">This page contains referral links. We earn points, cash or rewards if you sign up through one. <a href="{b.BASE}disclosure/">How we earn</a>.</p>
 <div class="answer"><p>{e(s)}</p></div>
 {_usual_line(b, rows, long)}
+{getattr(b, "first_order_line", lambda: "")()}
 <p>Each store links to its own page with the day it was read and each site's new-member offer. Only percentages are ranked; a dollar amount is listed, never ranked. This page is information, not financial advice.</p>
 <p>The same readings are free to reuse as <a href="{b.BASE}{DATA}.json">JSON</a> or <a href="{b.BASE}{DATA}.csv">CSV</a> (CC BY 4.0; credit "Source: Worth the Fee (itsworththefee.com)").</p>
 <div class="tablewrap"><table><thead><tr><th>Store</th><th>Rakuten</th><th>BeFrugal</th><th>Capital One Shopping</th><th>Highest</th></tr></thead><tbody>{trs}</tbody></table></div>

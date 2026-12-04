@@ -1832,14 +1832,50 @@ def calc_link(pg):
 REFERRAL_PAGE = "rakuten-referral-link-december-2026/"
 
 
+COS_BONUS_PAGE = "capital-one-shopping-sign-up-bonus/"
+BONUSES_PAGE = "cash-back-sign-up-bonuses-compared/"
+
+
+def _bonus(key, pattern):
+    """A dollar amount read from that program's offer line in links.json, or "" when the line no longer says it."""
+    m = re.search(pattern, LINKS.get(key, {}).get("offer", ""))
+    return m.group(1) if m else ""
+
+
+def first_order_line():
+    """For a first purchase, the new-member bonuses are larger than a few points of rate. Amounts come from links.json (the
+    offer lines the daily run re-reads), so a changed offer changes this line; an amount it cannot find is left out.
+    Added 2026-12-04 after the outside review: the rate hubs led with BeFrugal's store count while readers' presses and
+    sign-ups came from the Capital One Shopping and Rakuten bonus pages."""
+    cos = _bonus("capitaloneshopping", r"\$(\d+) in rewards")
+    rak = _bonus("rakuten", r"\$(\d+) bonus after you join")
+    bef = _bonus("befrugal", r"gets a \$(\d+) sign-up bonus")
+    parts = [p for p in (cos and f'Capital One Shopping ${cos} in rewards (<a href="{BASE}{COS_BONUS_PAGE}">terms and steps</a>)',
+                         rak and f'Rakuten ${rak} after $50 of qualifying spend (<a href="{BASE}{REFERRAL_PAGE}">terms</a>)',
+                         bef and f"BeFrugal ${bef} once you earn $10 in cash back") if p]
+    if not parts:
+        return ""
+    return (f'<p class="bridge"><strong>On a first order:</strong> on a $100 purchase, a rate 5 points higher is $5 more. The '
+            f'new-member bonuses in each program\'s referral terms, as last read, are larger: {"; ".join(parts)}. All of them side by side: '
+            f'<a href="{BASE}{BONUSES_PAGE}">cash back sign-up bonuses compared</a>.</p>')
+
+
 def referral_bridge(path):
     """One plain line inside the page body of every Rakuten page except the referral page itself: the rate and store pages
-    get most visits from ChatGPT and Bing but never pointed at the page where people actually join (audit 2026-12-03)."""
-    if not path.startswith("rakuten") or path == REFERRAL_PAGE or "referral" in path:
+    get most visits from ChatGPT and Bing but never pointed at the page where people actually join (audit 2026-12-03).
+    Since 2026-12-04 the comparison and BeFrugal pages carry the first-order line too, which also names the Capital One
+    Shopping bonus page (3 of 3 ChatGPT readers pressed there on 12-02 while it had 15 links pointing at it)."""
+    if "referral" in path or path in (REFERRAL_PAGE, COS_BONUS_PAGE, BONUSES_PAGE, "which-cash-back-site-pays-most-today/"):  # the hub has it near the top
         return ""
-    return (f'<div class="wrap narrow"><p class="bridge">New to Rakuten? A new member who joins through a member\'s referral link '
-            f'can get a bonus on top of the cash back; this month\'s amount and terms are on <a href="{BASE}{REFERRAL_PAGE}">'
-            f'Rakuten referral link, December 2026</a>. Every current sign-up bonus: <a href="{BASE}offers/">current referral offers</a>.</p></div>')
+    if path.startswith("rakuten"):
+        return (f'<div class="wrap narrow"><p class="bridge">New to Rakuten? A new member who joins through a member\'s referral link '
+                f'can get a bonus on top of the cash back; this month\'s amount and terms are on <a href="{BASE}{REFERRAL_PAGE}">'
+                f'Rakuten referral link, December 2026</a>. Every current sign-up bonus: <a href="{BASE}offers/">current referral offers</a>.</p>'
+                f'{first_order_line()}</div>')
+    if path.startswith(("which-cash-back-site", "befrugal", "best-cash-back", "stores-where", "capital-one-shopping")):
+        line = first_order_line()
+        return f'<div class="wrap narrow">{line}</div>' if line else ""
+    return ""
 
 
 def layout(title, description, content, path, extra_head="", noindex=False, og_type="website", image="og/default.png"):
