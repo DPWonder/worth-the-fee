@@ -8,6 +8,8 @@ TopCashback's headline rate was highest at most stores where all three could be 
 
 This page is information, not financial advice. The button on this page is this site's own Rakuten referral link; what it pays the person who runs this site is stated beside the button.
 
+What each pays a new member: [Capital One Shopping sign-up bonus](/capital-one-shopping-sign-up-bonus/), [Rakuten sign-up bonus](/rakuten-sign-up-bonus-december-2026/).
+
 ## Rates at 8 stores, December 4, 2026
 
 Rakuten and Capital One Shopping figures are this site's daily reading of each site's public store page on the morning of December 4, 2026. TopCashback figures were read on its public store pages later the same day, signed out. Only stores where all three showed a percentage are counted; an "up to" figure is ranked on its top number.

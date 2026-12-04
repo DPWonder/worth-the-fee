@@ -11,6 +11,8 @@ No, Capital One Shopping Rewards do not expire: as read on December 4, 2026, its
 
 This page is information, not financial advice. The button on this page is this site's own referral link; if you join through it and qualify, the person who runs this site also gets Capital One Shopping rewards. That is a reason to check the claims here against the sources listed at the bottom.
 
+New to it? The [Capital One Shopping sign-up bonus](/capital-one-shopping-sign-up-bonus/) explains what a new member gets and what it asks.
+
 ## The expiry rule, word for word
 
 - **Terms of service, last updated November 5, 2026:** "unused Shopping Rewards associated with a valid Capital One Shopping Account do not expire."
