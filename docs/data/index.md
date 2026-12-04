@@ -18,3 +18,5 @@ Updated: each morning, after the reading at about 5 AM Pacific.
 | https://itsworththefee.com/data/rakuten-events.csv | The headline on Rakuten's promotions page, by day. | date, page, headline, stores_stated, ends, at10, at15, tracked | 2026-12-04 |
 | https://itsworththefee.com/data/rakuten-rates.csv | Every daily reading of Rakuten's headline rate at every store. | date, store, rate | 2026-12-04 |
 | https://itsworththefee.com/data/search.json |  | day, read, stores |  |
+| https://itsworththefee.com/data/which-cash-back-site-pays-most-today.csv |  | store, read_on, rakuten, befrugal, capitaloneshopping, highest, page |  |
+| https://itsworththefee.com/data/which-cash-back-site-pays-most-today.json |  | title, publisher, source, license, credit, read_on, note, stores |  |

@@ -228,6 +228,7 @@ def _hub(b, rows):
 <p class="disclosure">This page contains referral links. We earn points, cash or rewards if you sign up through one. <a href="{b.BASE}disclosure/">How we earn</a>.</p>
 <div class="answer"><p>{e(s)}</p></div>
 <p>Each store links to its own page with the day it was read and each site's new-member offer. Only percentages are ranked; a dollar amount is listed, never ranked. This page is information, not financial advice.</p>
+<p>The same readings are free to reuse as <a href="{b.BASE}{DATA}.json">JSON</a> or <a href="{b.BASE}{DATA}.csv">CSV</a> (CC BY 4.0; credit "Source: Worth the Fee (itsworththefee.com)").</p>
 <div class="tablewrap"><table><thead><tr><th>Store</th><th>Rakuten</th><th>BeFrugal</th><th>Capital One Shopping</th><th>Highest</th></tr></thead><tbody>{trs}</tbody></table></div>
 <h2>Related pages</h2>
 <ul><li><a href="{b.BASE}rakuten-vs-capital-one-shopping-rates-today/">Rakuten vs Capital One Shopping at each store today</a></li><li><a href="{b.BASE}rakuten-cash-back-rates-today-by-store/">Rakuten cash back rates today, by store</a></li><li><a href="{b.BASE}offers/">Every current sign-up bonus</a></li></ul>
@@ -257,11 +258,40 @@ def write_pages(build=None):
         q, s = _hub(b, rows)
         PATHS.insert(0, HUB)
         _BUILT.append((q, s, HUB))
+        _data(b)
     return list(PATHS)
 
 
+DATA = "data/which-cash-back-site-pays-most-today"
+
+
+def _data(b):
+    """The same readings as free data (CC BY 4.0), as JSON and CSV, so assistants and other sites can quote and credit them."""
+    r = readings()
+    items = []
+    for st in stores():
+        day, rates = r[st]
+        win, _ = rank(b, rates)
+        items.append({"store": st, "read_on": day, **{k: rates[k] for k in FILES},
+                      "highest": [NAMES[k] for k in win], "page": b.SITE + path_for(st)})
+    newest = max((i["read_on"] for i in items), default="")
+    b.write(DATA + ".json", json.dumps({
+        "title": "Which cash back site pays most at each store today", "publisher": b.NAME, "source": b.SITE + HUB,
+        "license": "CC BY 4.0", "credit": "Source: Worth the Fee (itsworththefee.com)", "read_on": newest,
+        "note": "Headline rates as shown on each site that morning. Only percentages are ranked; a dollar amount is listed, "
+                "not ranked. Capital One Shopping pays Shopping Rewards, not cash.",
+        "stores": items}, indent=1) + "\n")
+    cols = ["store", "read_on", *FILES, "highest", "page"]
+    b.write(DATA + ".csv", ",".join(cols) + "\n" + "".join(
+        ",".join('"' + str("; ".join(i[c]) if isinstance(i[c], list) else i[c]).replace('"', '""') + '"' for c in cols) + "\n"
+        for i in items))
+
+
 def llms_line(site):
-    return "".join(f"- [{t}]({site}{p}): {d} One page per store, each linked from it.\n" for t, d, p in _BUILT)
+    return ("".join(f"- [{t}]({site}{p}): {d} One page per store, each linked from it.\n" for t, d, p in _BUILT)
+            + (f"- [Free data: which site pays most at each store today (JSON)]({site}{DATA}.json): the same morning readings "
+               f"for every store, with the highest site named; also as [CSV]({site}{DATA}.csv). CC BY 4.0; credit "
+               f"\"Source: Worth the Fee (itsworththefee.com)\".\n" if _BUILT else ""))
 
 
 def store_line(path):
