@@ -269,6 +269,49 @@ def _usual_line(b, rows, long):
             f'{len(names)} paid above their usual rate, {at} their usual and {down} below it.{who}</p>')
 
 
+def _calculator(b):
+    """A first-order calculator (outside review 6, 2026-12-04): pick a store and an amount, see each site's cash back at
+    today's headline rate plus its new-member bonus when the order meets the bonus terms. An answer an assistant cannot
+    pre-compute for the reader. Reads the JSON this page already publishes; bonus amounts come from links.json."""
+    bonus = getattr(b, "_bonus", None)
+    if not bonus:
+        return ""
+    amt = {"capitaloneshopping": bonus("capitaloneshopping", r"\$(\d+) in rewards"),
+           "rakuten": bonus("rakuten", r"\$(\d+) bonus after you join"),
+           "befrugal": bonus("befrugal", r"gets a \$(\d+) sign-up bonus")}
+    cfg = json.dumps({"data": f"{b.BASE}{DATA}.json", "names": NAMES,
+                      "bonus": {k: int(v) for k, v in amt.items() if v},
+                      "pages": {"capitaloneshopping": f"{b.BASE}{getattr(b, 'COS_BONUS_PAGE', 'offers/')}",
+                                "rakuten": f"{b.BASE}{getattr(b, 'REFERRAL_PAGE', 'offers/')}",
+                                "befrugal": f"{b.BASE}offers/"}})
+    return f"""<div class="calc" id="first-order">
+<h2>Your first order: cash back plus sign-up bonus</h2>
+<p><label>Store <select id="fo-store"><option>Loading stores…</option></select></label>
+<label>Order amount ($) <input id="fo-amt" type="number" min="1" step="1" value="100" inputmode="decimal"></label></p>
+<div id="fo-out" aria-live="polite"></div>
+<p class="meta">An estimate from the headline rates read this morning and each program's referral terms as last read; a bonus is counted only
+when this one order meets its terms (Rakuten: $50 of qualifying spend; Capital One Shopping: install the extension within 7 days and spend
+$10 within 30 days; BeFrugal: after $10 of cash back is earned). Rates and offers change. Information, not financial advice.</p>
+</div>
+<script>
+(function(){{var C={cfg},S=[];
+function pct(v){{var m=/([\\d.]+)%/.exec(v||"");return m?parseFloat(m[1]):null}}
+function money(x){{return "$"+x.toFixed(2)}}
+function draw(){{var st=S[document.getElementById("fo-store").value],a=parseFloat(document.getElementById("fo-amt").value)||0,rows=[];
+if(!st)return;
+for(var k in C.names){{var p=pct(st[k]),cb=p===null?0:a*p/100,b=C.bonus[k]||0,ok=false;
+if(k==="rakuten")ok=a>=50;else if(k==="capitaloneshopping")ok=a>=10;else if(k==="befrugal")ok=cb>=10;
+var tot=cb+(ok?b:0);
+rows.push({{k:k,tot:tot,html:"<tr><td>"+C.names[k]+"</td><td>"+(st[k]||"not listed")+"</td><td>"+(p===null?"not counted":money(cb))+"</td><td>"+(b?(ok?money(b):"not on this order ($"+b+" "+(k==="befrugal"?"after $10 earned":"needs more spend")+")"):"none read")+"</td><td><strong>"+money(tot)+"</strong></td><td><a href=\\""+C.pages[k]+"\\">terms</a></td></tr>"}})}}
+rows.sort(function(x,y){{return y.tot-x.tot}});
+document.getElementById("fo-out").innerHTML='<div class="tablewrap"><table><thead><tr><th>Site</th><th>Rate today</th><th>Cash back</th><th>New-member bonus</th><th>First order total</th><th></th></tr></thead><tbody>'+rows.map(function(r){{return r.html}}).join("")+"</tbody></table></div>"}}
+fetch(C.data).then(function(r){{return r.json()}}).then(function(d){{S=d.stores;var sel=document.getElementById("fo-store");
+sel.innerHTML=S.map(function(s,i){{return '<option value="'+i+'">'+s.store.replace(/</g,"&lt;")+"</option>"}}).join("");
+sel.onchange=draw;document.getElementById("fo-amt").oninput=draw;draw()}}).catch(function(){{document.getElementById("fo-out").textContent="The store list could not be loaded; the table below has the same rates."}});
+}})();
+</script>"""
+
+
 def _hub(b, rows):
     e = b.esc
     newest = max(d for _, d, _ in rows)
@@ -285,6 +328,7 @@ def _hub(b, rows):
 <div class="answer"><p>{e(s)}</p></div>
 {_usual_line(b, rows, long)}
 {getattr(b, "first_order_line", lambda: "")()}
+{_calculator(b)}
 <p>Each store links to its own page with the day it was read and each site's new-member offer. Only percentages are ranked; a dollar amount is listed, never ranked. This page is information, not financial advice.</p>
 <p>The same readings are free to reuse as <a href="{b.BASE}{DATA}.json">JSON</a> or <a href="{b.BASE}{DATA}.csv">CSV</a> (CC BY 4.0; credit "Source: Worth the Fee (itsworththefee.com)").</p>
 <div class="tablewrap"><table><thead><tr><th>Store</th><th>Rakuten</th><th>BeFrugal</th><th>Capital One Shopping</th><th>Highest</th></tr></thead><tbody>{trs}</tbody></table></div>

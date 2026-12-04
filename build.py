@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 """Builds the Worth the Fee site: content/*.md -> docs/ (static HTML)."""
+import hashlib
 import html
 import json
 import re
@@ -679,7 +680,7 @@ def store_freshness_problems(pages):
         if not faq or not has(faq["mainEntity"][0]["acceptedAnswer"]["text"]):
             out.append(f"{s}: first FAQPage answer does not state {rate} read {day}")
         m = re.search(r"<title>(.*?)</title>", page, re.S)
-        if not m or html.unescape(m.group(1)) != f'{pg["title"]} | {NAME}':
+        if not m or html.unescape(m.group(1)) != short_title(f'{pg["title"]} | {NAME}', s + "/"):
             out.append(f"{s}: <title> is not the page's own title")
         mdf = OUT / s / "index.md"
         if not mdf.exists() or not has(mdf.read_text()[:700]):
@@ -1860,11 +1861,60 @@ def first_order_line():
             f'<a href="{BASE}{BONUSES_PAGE}">cash back sign-up bonuses compared</a>.</p>')
 
 
+try:
+    PROTECTED = set(json.loads((ROOT / "research" / "private" / "protected.json").read_text()))
+except Exception:
+    PROTECTED = None   # without the list, no title is shortened
+
+
+def short_title(title, path):
+    """The <title> search engines show, at most about 65 characters, on pages that are NOT protected (outside review 6,
+    2026-12-04: 361 of 559 titles were cut off in results). The page's H1 is untouched. First the " | Worth the Fee"
+    ending goes; if still too long, the question before a colon or dash is kept when it is at least 25 characters."""
+    slug = path.strip("/")
+    if PROTECTED is None or not slug or slug in PROTECTED or len(title) <= 65:
+        return title
+    t = title.removesuffix(f" | {NAME}")
+    if len(t) <= 65:
+        return t
+    for sep in (": ", " - ", " — "):
+        head = t.split(sep, 1)[0]
+        if 25 <= len(head) <= 65:
+            return head
+    return t
+
+
+SEASON_PATHS = ("", "rakuten-cash-back-rates-today-by-store/", "is-rakuten-having-a-sale-today/", "rakuten-cash-back-rate-changes-today/")
+
+
+def season_line(path):
+    """December dates people search for, linked from the pages most visited (outside review 6, 2026-12-04). Each link goes
+    away by itself after its day: Green Monday is Monday, December 14, 2026; Rakuten's $50 offer ends December 31."""
+    if path not in SEASON_PATHS:
+        return ""
+    today = date.today().isoformat()
+    links = []
+    if today <= "2026-12-15":
+        links.append(f'<a href="{BASE}rakuten-green-monday-cash-back-2026/">Green Monday, December 14</a>')
+    if today <= "2026-12-25":
+        links.append(f'<a href="{BASE}rakuten-christmas-cash-back-2026/">Christmas cash back: which stores are up</a>')
+    if today <= "2026-12-31":
+        links.append(f'<a href="{BASE}when-does-the-rakuten-50-bonus-offer-end/">when the Rakuten $50 bonus offer ends (December 31)</a>')
+    if not links:
+        return ""
+    return f'<div class="wrap narrow"><p class="bridge"><strong>December dates:</strong> {"; ".join(links)}.</p></div>'
+
+
 def referral_bridge(path):
     """One plain line inside the page body of every Rakuten page except the referral page itself: the rate and store pages
     get most visits from ChatGPT and Bing but never pointed at the page where people actually join (audit 2026-12-03).
     Since 2026-12-04 the comparison and BeFrugal pages carry the first-order line too, which also names the Capital One
     Shopping bonus page (3 of 3 ChatGPT readers pressed there on 12-02 while it had 15 links pointing at it)."""
+    fetch_main = "fetch-referral-code-december-2026/"
+    if "fetch" in path and path != fetch_main:
+        # Four Fetch pages split "fetch referral code" (3,600 searches a month); the others point at one (review 6, 2026-12-04)
+        return (f'<div class="wrap narrow"><p class="bridge">Looking for the code itself? It is on <a href="{BASE}{fetch_main}">'
+                f'Fetch referral code, December 2026</a>, with the steps to enter it before your first receipt.</p></div>')
     if "referral" in path or path in (REFERRAL_PAGE, COS_BONUS_PAGE, BONUSES_PAGE, "which-cash-back-site-pays-most-today/"):  # the hub has it near the top
         return ""
     if path.startswith("rakuten"):
@@ -1886,6 +1936,7 @@ def layout(title, description, content, path, extra_head="", noindex=False, og_t
         end = max(cut.rfind(". "), cut.rfind('." '))
         description = cut[:end + 1] if end >= 70 else cut[:157].rsplit(" ", 1)[0].rstrip(",;:") + "..."
     robots = '<meta name="robots" content="noindex">' if noindex else ""
+    title = short_title(title, path)
     live = [t for k, t in TOPICS.items() if k in LIVE_TOPICS]
     topic_nav = "".join(f'<a href="{BASE}{t["slug"]}/">{esc(t.get("nav", t["label"]))}</a>' for t in live)
     topic_foot = "".join(f'<li><a href="{BASE}{t["slug"]}/">{esc(t["label"])}</a></li>' for t in live)
@@ -1925,7 +1976,7 @@ def layout(title, description, content, path, extra_head="", noindex=False, og_t
 {extras_search.header_html(path)}
 </div></header>
 <main id="main">
-{content}{referral_bridge(path)}{extras_compare.store_line(path)}
+{season_line(path)}{content}{referral_bridge(path)}{extras_compare.store_line(path)}
 </main>
 <footer class="site"><div class="wrap">
 <div class="fcols fcols4">
@@ -2915,6 +2966,10 @@ def published_before():
     return out
 
 
+_DATES = re.compile(rb"\d{4}-\d{2}-\d{2}(?:T[\d:.]+Z?)?|\d{8}|(?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]*\.? \d{1,2}(?:, \d{4})?"
+                    rb"|(?:Mon|Tues|Wednes|Thurs|Fri|Satur|Sun)day")
+
+
 def static_lastmod(paths, before, today):
     """path -> the day its built page last changed, for pages with no checked date of their own. Kept with each page's
     id in research/static-lastmod.json: a page whose built HTML is the same as last time keeps its day, one that differs
@@ -2928,8 +2983,13 @@ def static_lastmod(paths, before, today):
         f = OUT / u / "index.html"
         if not f.exists():
             continue
-        h, e, day = _blob_id(f.read_bytes()), seen.get("/" + u), today
-        if e and e.get("id") == h:
+        raw = f.read_bytes()
+        h, e, day = _blob_id(raw), seen.get("/" + u), today
+        # Since 2026-12-04 (outside review 6: 352 of 559 sitemap dates moved in one day while 471 of 498 rates had not):
+        # a page counts as changed only when something other than its dates changed. "nid" is the page with every date
+        # taken out; an entry written before this has no nid and is compared whole, once.
+        nid = hashlib.sha1(_DATES.sub(b"", raw)).hexdigest()
+        if e and (e.get("nid") == nid or (not e.get("nid") and e.get("id") == h)):
             day = e["date"]
         elif not e and before.get(u + "index.html") == h:
             try:
@@ -2938,7 +2998,7 @@ def static_lastmod(paths, before, today):
                                      capture_output=True, text=True, timeout=30).stdout.strip() or today
             except Exception:
                 pass
-        out["/" + u] = {"id": h, "date": day}
+        out["/" + u] = {"id": h, "nid": nid, "date": day}
     if out != seen:
         LASTMOD_FILE.write_text(json.dumps(out, indent=1, sort_keys=True) + "\n")
     return {u: out["/" + u]["date"] for u in paths if "/" + u in out}
