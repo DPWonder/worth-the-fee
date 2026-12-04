@@ -1,12 +1,12 @@
 # Which cash back site pays most at Kate Spade today?
 
 Source: https://itsworththefee.com/which-cash-back-site-pays-most-at-kate-spade/
-Rates read: 2026-12-03
+Rates read: 2026-12-04
 Publisher: Worth the Fee (independent; this page carries disclosed referral links)
 
-On December 3, 2026, BeFrugal showed the highest headline rate at Kate Spade, 25% against 10% on Rakuten and 4% on Capital One Shopping.
+On December 4, 2026, BeFrugal showed the highest headline rate at Kate Spade, 25% against 10% on Rakuten and 4% on Capital One Shopping.
 
-| Site | Kate Spade, 2026-12-03 |
+| Site | Kate Spade, 2026-12-04 |
 |---|---|
 | Rakuten | 10% |
 | BeFrugal | 25% |
@@ -16,7 +16,7 @@ This page is information, not financial advice.
 
 ## Which cash back site pays the most at Kate Spade today?
 
-On December 3, 2026, BeFrugal showed the highest headline rate at Kate Spade, 25% against 10% on Rakuten and 4% on Capital One Shopping.
+On December 4, 2026, BeFrugal showed the highest headline rate at Kate Spade, 25% against 10% on Rakuten and 4% on Capital One Shopping.
 
 ## Do the three sites pay in the same form?
 
@@ -24,5 +24,5 @@ Rakuten pays cash back by check or PayPal, or as Amex or Bilt points. BeFrugal p
 
 ## Is the Kate Spade rate the same on every item?
 
-Each site states its own exclusions on its Kate Spade page, and a rate can change within a day. These are the headline rates read once on December 3, 2026; the rate a site shows when you activate is the one that counts.
+Each site states its own exclusions on its Kate Spade page, and a rate can change within a day. These are the headline rates read once on December 4, 2026; the rate a site shows when you activate is the one that counts.
 

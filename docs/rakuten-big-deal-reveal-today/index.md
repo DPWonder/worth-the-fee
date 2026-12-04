@@ -1,10 +1,10 @@
-# Rakuten Big Deal Reveal today: Under Armour at 20%, December 3, 2026
+# Rakuten Big Deal Reveal today: LEGO at up to 20%, December 4, 2026
 
 Source: https://itsworththefee.com/rakuten-big-deal-reveal-today/
-Rates read: 2026-12-03
+Rates read: 2026-12-04
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On December 3, 2026 at about 5:20 AM Pacific time, Rakuten's page for Under Armour showed 20% cash back; Rakuten's blog had announced 20% for Under Armour for that day in its Holiday Big Deal Reveal, Part 2.
+On December 4, 2026 at about 5:15 AM Pacific time, Rakuten's page for LEGO showed up to 20% cash back; Rakuten's blog had announced up to 20% for LEGO for that day in its Holiday Big Deal Reveal, Part 2.
 
 ## All five days
 
@@ -14,22 +14,23 @@ One row for each day in Rakuten's blog post, read December 1, 2026. "Announced" 
 |---|---|---|---|---|
 | December 2 | Neiman Marcus | Up to 20% | Up to 20% | Up to 15% |
 | December 3 | Under Armour | 20% | 20% | 15% |
-| December 4 | LEGO | Up to 20% | not yet read | Up to 2.5% |
-| December 5 | Columbia | 22% | not yet read | not yet read |
+| December 4 | LEGO | Up to 20% | Up to 20% | Up to 2.5% |
+| December 5 | Columbia | 22% | not yet read | 2% |
 | December 6 | iHerb | 20% | not yet read | not yet read |
 
-## What does not earn cash back at Under Armour
+## What does not earn cash back at LEGO
 
-As read on December 2, 2026 from the terms on Rakuten's page for Under Armour, restated in this site's words:
+As read on December 2, 2026 from the terms on Rakuten's page for LEGO, restated in this site's words:
 
-- Gift cards and employee or athlete orders earn nothing.
-- Orders using a coupon or promo code not listed on Rakuten earn nothing.
-- Orders Under Armour treats as for resale earn nothing.
-- Only orders shipped to the United States earn.
+- LEGOLAND tickets, BrickLink items and gift cards earn nothing.
+- Any part of an order paid with LEGO Insiders points or a gift card earns nothing.
+- The order has to be completed on LEGO's US site.
+- Missing cash back has to be reported within 90 days of the order.
+- Third-party marketing cookies have to be enabled in the browser.
 
 ## What is today's Rakuten Big Deal Reveal store?
 
-On December 3, 2026 at about 5:20 AM Pacific time, Rakuten's page for Under Armour showed 20% cash back; Rakuten's blog had announced 20% for Under Armour for that day in its Holiday Big Deal Reveal, Part 2.
+On December 4, 2026 at about 5:15 AM Pacific time, Rakuten's page for LEGO showed up to 20% cash back; Rakuten's blog had announced up to 20% for LEGO for that day in its Holiday Big Deal Reveal, Part 2.
 
 ## Does the Big Deal Reveal rate last all day?
 
@@ -42,7 +43,7 @@ Rakuten's blog post, read December 1, 2026, names 5 stores, one a day: Neiman Ma
 ## Sources
 
 - Rakuten's blog post: https://www.rakuten.com/blog/holiday-big-deal-reveal-2026-part-2/
-- Rakuten: Under Armour store page (read daily): https://www.rakuten.com/underarmour.com
+- Rakuten: LEGO store page (read daily): https://www.rakuten.com/shop/lego
 - Every reading as a file: https://itsworththefee.com/data/rakuten-rates.csv
 
 The event as announced: https://itsworththefee.com/rakuten-holiday-big-deal-reveal-part-2-2026/

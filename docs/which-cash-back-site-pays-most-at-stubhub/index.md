@@ -1,12 +1,12 @@
 # Which cash back site pays most at StubHub today?
 
 Source: https://itsworththefee.com/which-cash-back-site-pays-most-at-stubhub/
-Rates read: 2026-12-03
+Rates read: 2026-12-04
 Publisher: Worth the Fee (independent; this page carries disclosed referral links)
 
-On December 3, 2026, BeFrugal showed the highest headline rate at StubHub, 9% against 5% on Rakuten and 2% on Capital One Shopping.
+On December 4, 2026, BeFrugal showed the highest headline rate at StubHub, 9% against 5% on Rakuten and 2% on Capital One Shopping.
 
-| Site | StubHub, 2026-12-03 |
+| Site | StubHub, 2026-12-04 |
 |---|---|
 | Rakuten | 5% |
 | BeFrugal | 9% |
@@ -16,7 +16,7 @@ This page is information, not financial advice.
 
 ## Which cash back site pays the most at StubHub today?
 
-On December 3, 2026, BeFrugal showed the highest headline rate at StubHub, 9% against 5% on Rakuten and 2% on Capital One Shopping.
+On December 4, 2026, BeFrugal showed the highest headline rate at StubHub, 9% against 5% on Rakuten and 2% on Capital One Shopping.
 
 ## Do the three sites pay in the same form?
 
@@ -24,5 +24,5 @@ Rakuten pays cash back by check or PayPal, or as Amex or Bilt points. BeFrugal p
 
 ## Is the StubHub rate the same on every item?
 
-Each site states its own exclusions on its StubHub page, and a rate can change within a day. These are the headline rates read once on December 3, 2026; the rate a site shows when you activate is the one that counts.
+Each site states its own exclusions on its StubHub page, and a rate can change within a day. These are the headline rates read once on December 4, 2026; the rate a site shows when you activate is the one that counts.
 

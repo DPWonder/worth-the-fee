@@ -1,12 +1,12 @@
 # Which cash back site pays most at e.l.f. Cosmetics today?
 
 Source: https://itsworththefee.com/which-cash-back-site-pays-most-at-e-l-f-cosmetics/
-Rates read: 2026-12-03
+Rates read: 2026-12-04
 Publisher: Worth the Fee (independent; this page carries disclosed referral links)
 
-On December 3, 2026, BeFrugal and Rakuten showed the same highest headline rate at e.l.f. Cosmetics: 10%. All three: Rakuten 10%, BeFrugal 10% and Capital One Shopping 9%.
+On December 4, 2026, BeFrugal and Rakuten showed the same highest headline rate at e.l.f. Cosmetics: 10%. All three: Rakuten 10%, BeFrugal 10% and Capital One Shopping 9%.
 
-| Site | e.l.f. Cosmetics, 2026-12-03 |
+| Site | e.l.f. Cosmetics, 2026-12-04 |
 |---|---|
 | Rakuten | 10% |
 | BeFrugal | 10% |
@@ -16,7 +16,7 @@ This page is information, not financial advice.
 
 ## Which cash back site pays the most at e.l.f. Cosmetics today?
 
-On December 3, 2026, BeFrugal and Rakuten showed the same highest headline rate at e.l.f. Cosmetics: 10%. All three: Rakuten 10%, BeFrugal 10% and Capital One Shopping 9%.
+On December 4, 2026, BeFrugal and Rakuten showed the same highest headline rate at e.l.f. Cosmetics: 10%. All three: Rakuten 10%, BeFrugal 10% and Capital One Shopping 9%.
 
 ## Do the three sites pay in the same form?
 
@@ -24,5 +24,5 @@ Rakuten pays cash back by check or PayPal, or as Amex or Bilt points. BeFrugal p
 
 ## Is the e.l.f. Cosmetics rate the same on every item?
 
-Each site states its own exclusions on its e.l.f. Cosmetics page, and a rate can change within a day. These are the headline rates read once on December 3, 2026; the rate a site shows when you activate is the one that counts.
+Each site states its own exclusions on its e.l.f. Cosmetics page, and a rate can change within a day. These are the headline rates read once on December 4, 2026; the rate a site shows when you activate is the one that counts.
 

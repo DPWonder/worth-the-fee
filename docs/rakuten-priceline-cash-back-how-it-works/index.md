@@ -1,11 +1,8 @@
 # Rakuten Priceline cash back: does it work, and what is excluded?
 
 Source: https://itsworththefee.com/rakuten-priceline-cash-back-how-it-works/
-Rate read from Rakuten: 2026-12-03
 Facts checked: 2026-11-25
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
-
-On December 3, 2026, Rakuten's page for Priceline showed up to 8% cash back (up to 8 Membership Rewards points per dollar if your Rakuten account is set to Amex points; our 10 daily readings since Nov 24 range from up to 4% to up to 10%). BeFrugal's page for Priceline showed up to 11% cash back the same morning.
 
 Yes, Rakuten pays cash back at Priceline. On November 25, 2026, Rakuten's Priceline page showed up to 8% cash back, marked "was 4%", with 8% on hotels and a flat $2 on flights. The biggest exclusion is coupon codes: the terms say an order placed with any coupon or promotional code earns nothing.
 
@@ -101,5 +98,3 @@ Joining costs nothing; the one fee in the terms is covered in [is Rakuten free](
 - [Rakuten: Priceline store page](https://www.rakuten.com/priceline.com)
 - [Rakuten: Why didn't I earn cash back?](https://www.rakuten.com/help/article/why-didnt-i-earn-cash-back-360036367393)
 - [Rakuten: In-store offers](https://www.rakuten.com/in-store)
-
-Stores at their highest rate today: https://itsworththefee.com/rakuten-stores-at-highest-rate-today/

@@ -1,11 +1,11 @@
 # Rakuten and SHEIN: how the cash back works and what is excluded
 
 Source: https://itsworththefee.com/rakuten-shein-cash-back-how-it-works/
-Rate read from Rakuten: 2026-12-03
+Rate read from Rakuten: 2026-12-04
 Facts checked: 2026-11-25
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On December 3, 2026, Rakuten's page for Shein showed 3% cash back (3 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the lowest of our 9 daily readings since Nov 25). BeFrugal's page for Shein showed up to 20% cash back the same morning.
+On December 4, 2026, Rakuten's page for Shein showed 3% cash back (3 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the lowest of our 10 daily readings since Nov 25). BeFrugal's page for Shein showed up to 20% cash back the same morning.
 
 Yes. On November 25, 2026, Rakuten's SHEIN page showed 6% cash back, raised from a usual 2%. Buying or redeeming gift cards, subscriptions and the redemption of SHEIN reward points earn nothing, and a coupon code not listed on Rakuten may void the cash back.
 

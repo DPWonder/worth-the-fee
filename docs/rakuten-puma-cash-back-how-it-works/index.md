@@ -1,15 +1,16 @@
 # Rakuten Puma cash back today: 3%
 
 Source: https://itsworththefee.com/rakuten-puma-cash-back-how-it-works/
-Rates read: 2026-12-03
+Rates read: 2026-12-04
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On December 3, 2026, Rakuten's page for Puma showed 3% cash back. Rakuten's terms on that page, read December 3, 2026, say new launches such as Speedcat, FENTY and Nitro earn nothing, nor does COBRA PUMA GOLF. That is the lowest of our 5 daily readings since Nov 29; the highest was 15%, last seen Nov 30. BeFrugal's page for Puma showed up to 18% cash back the same morning.
+On December 4, 2026, Rakuten's page for Puma showed 3% cash back. Rakuten's terms on that page, read December 3, 2026, say new launches such as Speedcat, FENTY and Nitro earn nothing, nor does COBRA PUMA GOLF. That is the lowest of our 6 daily readings since Nov 29; the highest was 15%, last seen Nov 30. BeFrugal's page for Puma showed up to 18% cash back the same morning.
 
 ## Every reading of Puma
 
 | Day read | Headline rate |
 |---|---|
+| 2026-12-04 | 3% |
 | 2026-12-03 | 3% |
 | 2026-12-02 | 3% |
 | 2026-12-01 | 10% |
@@ -28,13 +29,13 @@ Read 2026-12-03.
 ## Quick answers
 
 **What is the Rakuten cash back rate at Puma today?**
-On December 3, 2026, Rakuten's page for Puma showed 3% cash back. Rakuten's terms on that page, read December 3, 2026, say new launches such as Speedcat, FENTY and Nitro earn nothing, nor does COBRA PUMA GOLF. That is the lowest of our 5 daily readings since Nov 29; the highest was 15%, last seen Nov 30. BeFrugal's page for Puma showed up to 18% cash back the same morning.
+On December 4, 2026, Rakuten's page for Puma showed 3% cash back. Rakuten's terms on that page, read December 3, 2026, say new launches such as Speedcat, FENTY and Nitro earn nothing, nor does COBRA PUMA GOLF. That is the lowest of our 6 daily readings since Nov 29; the highest was 15%, last seen Nov 30. BeFrugal's page for Puma showed up to 18% cash back the same morning.
 
 **What is the highest Rakuten rate Puma has shown?**
-The highest of our 5 daily readings since November 29, 2026 is 15% cash back, last seen November 30, 2026. The lowest is 3% cash back, last seen December 3, 2026.
+The highest of our 6 daily readings since November 29, 2026 is 15% cash back, last seen November 30, 2026. The lowest is 3% cash back, last seen December 4, 2026.
 
 **How often does the Rakuten rate at Puma change?**
-In 5 daily readings since November 29, 2026, the headline changed 3 times. It has shown 3% cash back since December 2, 2026.
+In 6 daily readings since November 29, 2026, the headline changed 3 times. It has shown 3% cash back since December 2, 2026.
 
 **What is excluded from Rakuten cash back at Puma?**
 As read on December 3, 2026 from the terms on Rakuten's page for Puma: New product launches earn nothing, among them the Pokémon Collection, Speedcat, FENTY, PUMA x KIDSUPER and Nitro. Orders PUMA treats as for resale earn nothing. COBRA PUMA GOLF purchases need a trip from that store's own Rakuten page. A coupon or promo code not listed on Rakuten may void the cash back.

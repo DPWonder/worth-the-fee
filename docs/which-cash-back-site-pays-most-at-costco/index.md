@@ -1,12 +1,12 @@
 # Which cash back site pays most at Costco today?
 
 Source: https://itsworththefee.com/which-cash-back-site-pays-most-at-costco/
-Rates read: 2026-12-03
+Rates read: 2026-12-04
 Publisher: Worth the Fee (independent; this page carries disclosed referral links)
 
-On December 3, 2026, none of the three sites showed a percentage rate above zero at Costco: Rakuten no cash back, BeFrugal no cash back and Capital One Shopping no rewards.
+On December 4, 2026, none of the three sites showed a percentage rate above zero at Costco: Rakuten no cash back, BeFrugal no cash back and Capital One Shopping no rewards.
 
-| Site | Costco, 2026-12-03 |
+| Site | Costco, 2026-12-04 |
 |---|---|
 | Rakuten | No cash back |
 | BeFrugal | No cash back |
@@ -16,7 +16,7 @@ This page is information, not financial advice.
 
 ## Which cash back site pays the most at Costco today?
 
-On December 3, 2026, none of the three sites showed a percentage rate above zero at Costco: Rakuten no cash back, BeFrugal no cash back and Capital One Shopping no rewards.
+On December 4, 2026, none of the three sites showed a percentage rate above zero at Costco: Rakuten no cash back, BeFrugal no cash back and Capital One Shopping no rewards.
 
 ## Do the three sites pay in the same form?
 
@@ -24,5 +24,5 @@ Rakuten pays cash back by check or PayPal, or as Amex or Bilt points. BeFrugal p
 
 ## Is the Costco rate the same on every item?
 
-Each site states its own exclusions on its Costco page, and a rate can change within a day. These are the headline rates read once on December 3, 2026; the rate a site shows when you activate is the one that counts.
+Each site states its own exclusions on its Costco page, and a rate can change within a day. These are the headline rates read once on December 4, 2026; the rate a site shows when you activate is the one that counts.
 

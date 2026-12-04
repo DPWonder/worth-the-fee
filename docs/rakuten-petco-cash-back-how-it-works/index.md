@@ -1,11 +1,11 @@
 # Rakuten and Petco: how the cash back works and what is excluded
 
 Source: https://itsworththefee.com/rakuten-petco-cash-back-how-it-works/
-Rate read from Rakuten: 2026-12-03
+Rate read from Rakuten: 2026-12-04
 Facts checked: 2026-11-25
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On December 3, 2026, Rakuten's page for Petco showed 2% cash back (2 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the lowest of our 10 daily readings since Nov 24). BeFrugal's page for Petco showed 7% cash back the same morning.
+On December 4, 2026, Rakuten's page for Petco showed 2% cash back (2 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the lowest of our 11 daily readings since Nov 24). BeFrugal's page for Petco showed 7% cash back the same morning.
 
 Yes. On November 25, 2026, Rakuten's Petco page showed 2% cash back online and 2% in stores. Grooming, training, pharmacy items, Vital Care, gift cards, donations and every repeat delivery after the first earn nothing.
 

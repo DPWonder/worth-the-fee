@@ -1,11 +1,11 @@
 # Rakuten Omaha Steaks cash back today: the rate and what is excluded
 
 Source: https://itsworththefee.com/rakuten-omaha-steaks-cash-back-how-it-works/
-Rate read from Rakuten: 2026-12-03
+Rate read from Rakuten: 2026-12-04
 Facts checked: 2026-12-03
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On December 3, 2026, Rakuten's page for Omaha Steaks showed 4% cash back (4 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the same on all 2 days we read it since Dec 2). BeFrugal's page for Omaha Steaks showed 8% cash back the same morning.
+On December 4, 2026, Rakuten's page for Omaha Steaks showed 10% cash back (10 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the highest of our 3 daily readings since Dec 2). BeFrugal's page for Omaha Steaks showed 8% cash back the same morning.
 
 At midday on December 3, 2026, Rakuten's Omaha Steaks page showed 10% cash back, marked "was 4%"; the same page had read 4% at 5 AM Pacific that morning, so the rate rose during the day. The only exclusion listed is gift cards, bought or used, and the page says cash back is added to the Rakuten account the same day.
 

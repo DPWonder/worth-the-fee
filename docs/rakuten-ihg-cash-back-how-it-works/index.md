@@ -1,11 +1,11 @@
 # Rakuten IHG cash back: does it work, and what is excluded?
 
 Source: https://itsworththefee.com/rakuten-ihg-cash-back-how-it-works/
-Rate read from Rakuten: 2026-12-03
+Rate read from Rakuten: 2026-12-04
 Facts checked: 2026-11-25
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On December 3, 2026, Rakuten's page for IHG showed up to 5% cash back (up to 5 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the lowest of our 10 daily readings since Nov 24). BeFrugal's page for IHG showed up to 9% cash back the same morning.
+On December 4, 2026, Rakuten's page for IHG showed up to 5% cash back (up to 5 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the lowest of our 11 daily readings since Nov 24). BeFrugal's page for IHG showed up to 9% cash back the same morning.
 
 Yes. On November 25, 2026, Rakuten's IHG Hotels & Resorts page showed 9% cash back, raised from a base of 3%, across 18 listed brands. Rooms paid for with points, corporate, group and friends-and-family rates earn nothing, and a change made to the reservation at the hotel voids the cash back.
 

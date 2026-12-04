@@ -1,11 +1,11 @@
 # Rakuten Avis cash back: does it work, and what is excluded?
 
 Source: https://itsworththefee.com/rakuten-avis-cash-back-how-it-works/
-Rate read from Rakuten: 2026-12-03
+Rate read from Rakuten: 2026-12-04
 Facts checked: 2026-11-25
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On December 3, 2026, Rakuten's page for Avis showed 2.5% cash back (2.5 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the same on all 10 days we read it since Nov 24). BeFrugal's page for Avis showed 7% cash back the same morning.
+On December 4, 2026, Rakuten's page for Avis showed 5% cash back (5 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the highest of our 11 daily readings since Nov 24). BeFrugal's page for Avis showed 7% cash back the same morning.
 
 Yes. On November 25, 2026, Rakuten's Avis page showed 2.5% cash back, with no raised rate. Rentals picked up in Alaska, rentals outside the U.S. and Canada and rentals that use the Avis Worldwide Discount earn nothing, and cash back posts only after the travel is completed.
 

@@ -1,12 +1,12 @@
 # Which cash back site pays most at Best Buy today?
 
 Source: https://itsworththefee.com/which-cash-back-site-pays-most-at-best-buy/
-Rates read: 2026-12-03
+Rates read: 2026-12-04
 Publisher: Worth the Fee (independent; this page carries disclosed referral links)
 
-On December 3, 2026, BeFrugal showed the highest headline rate at Best Buy, up to 12% against up to 6% on Rakuten and 0.5% on Capital One Shopping.
+On December 4, 2026, BeFrugal showed the highest headline rate at Best Buy, up to 12% against up to 6% on Rakuten and 0.5% on Capital One Shopping.
 
-| Site | Best Buy, 2026-12-03 |
+| Site | Best Buy, 2026-12-04 |
 |---|---|
 | Rakuten | Up to 6% |
 | BeFrugal | Up to 12% |
@@ -16,7 +16,7 @@ This page is information, not financial advice.
 
 ## Which cash back site pays the most at Best Buy today?
 
-On December 3, 2026, BeFrugal showed the highest headline rate at Best Buy, up to 12% against up to 6% on Rakuten and 0.5% on Capital One Shopping.
+On December 4, 2026, BeFrugal showed the highest headline rate at Best Buy, up to 12% against up to 6% on Rakuten and 0.5% on Capital One Shopping.
 
 ## Do the three sites pay in the same form?
 
@@ -24,5 +24,5 @@ Rakuten pays cash back by check or PayPal, or as Amex or Bilt points. BeFrugal p
 
 ## Is the Best Buy rate the same on every item?
 
-Each site states its own exclusions on its Best Buy page, and a rate can change within a day. These are the headline rates read once on December 3, 2026; the rate a site shows when you activate is the one that counts.
+Each site states its own exclusions on its Best Buy page, and a rate can change within a day. These are the headline rates read once on December 4, 2026; the rate a site shows when you activate is the one that counts.
 

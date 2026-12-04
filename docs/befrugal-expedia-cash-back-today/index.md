@@ -1,22 +1,23 @@
 # What is BeFrugal's cash back rate at Expedia today?
 
 Source: https://itsworththefee.com/befrugal-expedia-cash-back-today/
-Rates read: 2026-12-03
+Rates read: 2026-12-04
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On December 3, 2026, BeFrugal's Expedia page showed a headline rate of up to 11%; Rakuten's showed up to 3% the same morning. An "up to" rate is a ceiling: it applies to some items or categories only, and most earn less.
+On December 4, 2026, BeFrugal's Expedia page showed a headline rate of up to 11%; Rakuten's showed up to 3% the same morning. An "up to" rate is a ceiling: it applies to some items or categories only, and most earn less.
 
-## BeFrugal and Rakuten at Expedia on December 3, 2026
+## BeFrugal and Rakuten at Expedia on December 4, 2026
 
-| Site | Rate on Dec 3 | Rate on Dec 2 |
+| Site | Rate on Dec 4 | Rate on Dec 3 |
 |---|---|---|
-| BeFrugal | Up to 11% | Up to 6% |
+| BeFrugal | Up to 11% | Up to 11% |
 | Rakuten | Up to 3% | Up to 3% |
 
 BeFrugal's headline rate was the higher of the two that morning, by 8 percentage points. A gap between headline rates is not the gap on a given item.
 
 ## Every BeFrugal reading on file for Expedia
 
+- 2026-12-04: Up to 11%
 - 2026-12-03: Up to 11%
 - 2026-12-02: Up to 6%
 - 2026-12-01: Up to 11%
@@ -29,13 +30,13 @@ How BeFrugal's sign-up bonus works: https://itsworththefee.com/befrugal-sign-up-
 ## Quick answers
 
 **How much cash back does BeFrugal show at Expedia today?**
-On December 3, 2026, BeFrugal's Expedia page showed a headline rate of up to 11%; Rakuten's showed up to 3% the same morning. An "up to" rate is a ceiling: it applies to some items or categories only, and most earn less. A rate can change within a day, so the rate BeFrugal shows when you activate is the one that counts.
+On December 4, 2026, BeFrugal's Expedia page showed a headline rate of up to 11%; Rakuten's showed up to 3% the same morning. An "up to" rate is a ceiling: it applies to some items or categories only, and most earn less. A rate can change within a day, so the rate BeFrugal shows when you activate is the one that counts.
 
 **Does BeFrugal or Rakuten show more cash back at Expedia today?**
-On December 3, 2026, BeFrugal's Expedia page showed up to 11% and Rakuten's showed up to 3%. BeFrugal's headline rate was the higher of the two that morning, by 8 percentage points. A gap between headline rates is not the gap on a given item.
+On December 4, 2026, BeFrugal's Expedia page showed up to 11% and Rakuten's showed up to 3%. BeFrugal's headline rate was the higher of the two that morning, by 8 percentage points. A gap between headline rates is not the gap on a given item.
 
 **Has BeFrugal's rate at Expedia changed since the reading before?**
-BeFrugal's headline rate at Expedia was up to 6% on December 2, 2026 and up to 11% on December 3, 2026. That is up 5 percentage points. 3 daily readings are on file for this store.
+BeFrugal's headline rate at Expedia was up to 11% on December 3, 2026 and up to 11% on December 4, 2026. It did not change between those two readings. 4 daily readings are on file for this store.
 
 ## Sources
 
