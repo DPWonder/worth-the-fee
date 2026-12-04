@@ -1905,6 +1905,29 @@ def season_line(path):
     return f'<div class="wrap narrow"><p class="bridge"><strong>December dates:</strong> {"; ".join(links)}.</p></div>'
 
 
+GIFT_PAGES = [
+    ("rakuten-ray-ban-oakley-meta-glasses-cash-back/", "Ray-Ban and Oakley Meta glasses"),
+    ("rakuten-cash-back-on-airpods-ipad-apple-gifts/", "AirPods, iPad and Apple Watch"),
+    ("rakuten-cash-back-on-ps5-switch-xbox-consoles/", "PS5, Switch and Xbox"),
+    ("rakuten-dyson-airwrap-cash-back-which-store/", "Dyson Airwrap"),
+    ("rakuten-lego-cash-back-december-4-2026/", "LEGO"),
+]
+GIFT_LINE_PATHS = {g for g, _ in GIFT_PAGES} | {
+    "rakuten-cash-back-rates-today-by-store/", "rakuten-rate-history/", "rakuten-black-friday-cash-back-2026/",
+    "rakuten-christmas-cash-back-2026/", "rakuten-cyber-monday-cash-back-2026/",
+} | {f"rakuten-{s}-cash-back-how-it-works/" for s in
+     ("apple", "best-buy", "target", "walmart", "gamestop", "dyson", "ulta", "sephora", "ray-ban")}
+
+
+def gift_line(path):
+    """Product-level gift pages (the Ray-Ban Meta mould: ChatGPT sent it 5 landings in its first week, 2026-12-04),
+    linked from the store and season pages ChatGPT lands on most."""
+    if path not in GIFT_LINE_PATHS:
+        return ""
+    links = [f'<a href="{BASE}{g}">{label}</a>' for g, label in GIFT_PAGES if g != path]
+    return f'<div class="wrap narrow"><p class="bridge"><strong>Cash back on popular gifts, store by store:</strong> {"; ".join(links)}.</p></div>'
+
+
 def referral_bridge(path):
     """One plain line inside the page body of every Rakuten page except the referral page itself: the rate and store pages
     get most visits from ChatGPT and Bing but never pointed at the page where people actually join (audit 2026-12-03).
@@ -1976,7 +1999,7 @@ def layout(title, description, content, path, extra_head="", noindex=False, og_t
 {extras_search.header_html(path)}
 </div></header>
 <main id="main">
-{season_line(path)}{content}{referral_bridge(path)}{extras_compare.store_line(path)}
+{season_line(path)}{content}{referral_bridge(path)}{gift_line(path)}{extras_compare.store_line(path)}
 </main>
 <footer class="site"><div class="wrap">
 <div class="fcols fcols4">

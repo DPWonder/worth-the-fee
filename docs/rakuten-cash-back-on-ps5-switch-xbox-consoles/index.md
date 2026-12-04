@@ -1,0 +1,63 @@
+# Does a PS5, Switch or Xbox earn Rakuten cash back? Not at Best Buy, Target, PlayStation Direct, GameStop or Walmart
+
+Source: https://itsworththefee.com/rakuten-cash-back-on-ps5-switch-xbox-consoles/
+Facts checked: 2026-12-04
+Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
+
+No. On the morning of December 4, 2026, none of the five big console stores on Rakuten paid cash back on a new game console. Best Buy (up to 6%), Target (1%) and PlayStation Direct (1%) all name consoles in their exclusions, and GameStop and Walmart showed no cash back at all. A PS5, PS5 Pro, Nintendo Switch or Xbox bought through Rakuten earns $0 at any of them.
+
+This page is information, not financial advice. Rates and terms change, so the store's Rakuten page on the day you buy is the one that counts. Today's readings for every tracked store are on [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
+
+## The readings
+
+This site reads the headline rate in each store's Rakuten page title once a morning, signed out. The exclusions are quoted from each store's Rakuten terms.
+
+| Store | Rakuten rate, Fri Dec 4 | What the terms say about consoles |
+|---|---|---|
+| Best Buy | up to 6% | "video game consoles, the PS5 Pro" earn nothing; consoles from third-party sellers earn nothing |
+| Target | 1% | "Video Games and Consoles" are excluded, along with toys and home electronics |
+| PlayStation Direct | 1% | "Cash Back is not available on all new and refurbished consoles" |
+| GameStop | no cash back (coupons only) | nothing to earn |
+| Walmart | no cash back | nothing to earn |
+
+Best Buy has read "up to 6%" every morning from November 28 to December 4, Target 1%, and GameStop and Walmart no cash back. PlayStation Direct has read 1% since this site added it on December 3.
+
+## What that is in dollars
+
+Cash back is paid on the price after discounts, before tax and shipping. At 0%, every console row is zero, whatever the price.
+
+| Price paid | Best Buy | Target | PlayStation Direct | GameStop or Walmart |
+|---|---|---|---|---|
+| $499.99 console (example price) | $0 | $0 | $0 | $0 |
+| $69.99 game (example price) | – | – | $0.70 at 1% | – |
+| $69.99 controller (example price) | – | – | $0.70 at 1% | – |
+
+The game and controller rows assume PlayStation Direct pays its 1% on them; its terms exclude only consoles. Best Buy's terms say only select categories earn, so check its Rakuten page before counting on games or accessories there. These are sums, not a promise.
+
+## Who should skip it
+
+- You are buying the console itself. No store above pays on it through Rakuten.
+- You would add things to the cart only to earn 1%. On a $70 game that is 70 cents.
+- You need the money soon. Cash back is paid quarterly; see [when Rakuten pays](/rakuten-when-do-you-get-paid/).
+
+Store by store: [Rakuten at Best Buy](/rakuten-best-buy-cash-back-how-it-works/), [at Target](/rakuten-target-cash-back-how-it-works/), [at GameStop](/rakuten-gamestop-cash-back-how-it-works/), [at Walmart](/rakuten-walmart-cash-back-how-it-works/). Other gifts: [AirPods, iPad and Apple gifts](/rakuten-cash-back-on-airpods-ipad-apple-gifts/), [Dyson Airwrap](/rakuten-dyson-airwrap-cash-back-which-store/), [Ray-Ban and Oakley Meta glasses](/rakuten-ray-ban-oakley-meta-glasses-cash-back/).
+
+## Quick answers
+
+**Does a PS5 earn Rakuten cash back?**
+No. On December 4, 2026, Best Buy, Target and PlayStation Direct all excluded consoles on Rakuten, and GameStop and Walmart showed no cash back.
+
+**Does a Nintendo Switch earn Rakuten cash back at Target?**
+No. Target's Rakuten terms exclude "Video Games and Consoles", read December 4, 2026.
+
+**What earns at PlayStation Direct on Rakuten?**
+1% on December 4, 2026, on items other than consoles; its terms exclude all new and refurbished consoles.
+
+## Sources
+
+- [Rakuten: Best Buy](https://www.rakuten.com/bestbuy.com)
+- [Rakuten: Target](https://www.rakuten.com/target.com)
+- [Rakuten: PlayStation Direct](https://www.rakuten.com/shop/playstationdirect)
+- [Rakuten: GameStop](https://www.rakuten.com/gamestop.com)
+- [Rakuten: Walmart](https://www.rakuten.com/walmart.com)
+- [Worth the Fee: Rakuten rate readings (CSV)](https://itsworththefee.com/data/rakuten-rates.csv)
