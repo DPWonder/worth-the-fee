@@ -2,6 +2,20 @@
 
 Static site at https://itsworththefee.com answering narrow questions about travel cards and programs.
 
+## Open data: daily cash back rates (CC BY 4.0)
+
+Headline cash back rates read each morning on each site's own store pages, free to reuse with the credit "Source: Worth the Fee (itsworththefee.com)". No referral links in the files. Updated daily; the files below are always the newest.
+
+| File | What | Since |
+|---|---|---|
+| [`docs/data/rakuten-rates.csv`](docs/data/rakuten-rates.csv) | Rakuten rate per store per day (`date,store,rate`) | 2026-11-24 |
+| [`docs/data/befrugal-rates.csv`](docs/data/befrugal-rates.csv) | BeFrugal rate per store per day | 2026-12-01 |
+| [`docs/data/capital-one-shopping-rates.csv`](docs/data/capital-one-shopping-rates.csv) | Capital One Shopping rate per store per day | 2026-12-02 |
+| [`docs/data/which-cash-back-site-pays-most-today.csv`](docs/data/which-cash-back-site-pays-most-today.csv) ([JSON](docs/data/which-cash-back-site-pays-most-today.json)) | 100 stores read on all three the same day, and which pays most | daily |
+| [`docs/data/rakuten-events.csv`](docs/data/rakuten-events.csv) | Rakuten sale events: headline, stores stated, end date | 2026-12-01 |
+
+Read on the site: [which cash back site pays most at each store today](https://itsworththefee.com/which-cash-back-site-pays-most-today/), [Rakuten rate history](https://itsworththefee.com/rakuten-rate-history/). Rates are as shown on each site that morning; "Up to" rates are kept as written. Capital One Shopping pays Shopping Rewards, not cash.
+
 - Build: `python3 -m venv .venv && .venv/bin/pip install markdown && .venv/bin/python build.py` (writes `docs/`, served by GitHub Pages).
 - Pages: `content/*.md` (frontmatter: title, slug, description, cta, checked). Referral links: `links.json` (a link's optional `top` line is shown beside the first button on each page; when an offer check changes `offer`, re-check and re-date `top` too).
 - Unpublished drafts: `drafts/`. Fact sheets behind the pages: `research/`.
