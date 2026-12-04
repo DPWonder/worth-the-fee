@@ -2,6 +2,13 @@
 # Checks every page, rebuilds, publishes to itsworththefee.com and, once it is live, tells Bing.
 set -e
 cd "$(dirname "$0")"
+# One publish at a time: the desks now run every hour, so two may finish together. Wait up to 30 minutes for the other.
+L=/tmp/worth-the-fee-publish.lock; n=0
+until mkdir "$L" 2>/dev/null; do
+  n=$((n+1)); if [ $n -gt 120 ]; then echo "Another publish held the lock 30 minutes; taking it."; rm -rf "$L"; mkdir "$L"; break; fi
+  /bin/sleep 15
+done
+trap 'rm -rf "$L"' EXIT
 # Take in anything the cloud backup run pushed (it runs only on days this Mac did not publish).
 git pull -q --rebase --autostash origin main 2>/dev/null || echo "Could not pull first; continuing."
 # Once a day, read today's Rakuten store rates into the tracker page (skipped quietly if Rakuten cannot be read).
