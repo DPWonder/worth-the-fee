@@ -3264,7 +3264,7 @@ def build():
 <p class="eyebrow">Independent. Sourced. Dated.</p>
 <h1>Is it worth the fee?</h1>
 <p class="lede">Travel cards and programs sell a big number. We work out what it is worth for the way <em>you</em> travel, and we say so when the answer is no.</p>
-<p class="herocta"><a class="btn" href="{BASE}fee-calculator/">Try the annual fee calculator</a> <a class="btn" href="{BASE}rakuten-cash-back-rates-today-by-store/">Today's Rakuten rates at {TRACKED} stores</a></p>
+<p class="herocta"><a class="btn" href="{BASE}fee-calculator/">Try the annual fee calculator</a> <a class="btn" href="{BASE}rakuten-cash-back-rates-today-by-store/">Today's Rakuten rates at {TRACKED} stores</a> <a class="btn" href="{BASE}rakuten-referral-link-december-2026/">New to Rakuten? The $50 referral bonus, read this month</a></p>
 </div></section>
 {home_rates_html()}
 <section class="all homejoin"><div class="wrap narrow"><h2>New-member bonuses at the cash back sites</h2>
