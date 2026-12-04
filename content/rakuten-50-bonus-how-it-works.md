@@ -103,6 +103,8 @@ A purchase counts toward the bonus only if it earns cash back. Of 75 store pages
 - You would be buying $50 of something you do not need.
 - Your next $50 of shopping will be at Amazon.com or on gift cards.
 
+Is the Rakuten $50 bonus real? Yes, with conditions; the offer was still on Rakuten's referral page when re-read on December 4, 2026. Each common claim is checked against Rakuten's terms on [is the Rakuten $50 bonus real](/is-the-rakuten-50-bonus-real/).
+
 ## Quick answers
 
 **How much do I need to spend for the Rakuten referral bonus?**

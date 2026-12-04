@@ -79,6 +79,8 @@ The policy also says offers and cash back rates may be personalized based on you
 - You rarely shop online. With one or two small orders a year, the balance may sit unused and the inactivity fee can reduce it. The sums are on [is Rakuten worth it if you rarely shop online](/is-rakuten-worth-it-if-you-rarely-shop-online/).
 - You always check out with coupon codes from other sites. Codes not listed on Rakuten can void the cash back.
 
+The sign-up money is real too, with conditions: when read on December 4, 2026, Rakuten's referral offer was $50 for a new member after $50 of qualifying purchases within 90 days. What is true and what is not: [is the Rakuten $50 bonus real](/is-the-rakuten-50-bonus-real/).
+
 ## Quick answers
 
 **Does Rakuten cost anything to join?**

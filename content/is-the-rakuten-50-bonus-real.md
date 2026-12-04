@@ -1,13 +1,15 @@
 ---
 title: Is the Rakuten $50 bonus real? What Rakuten's own terms said on December 1, 2026
 slug: is-the-rakuten-50-bonus-real
-description: Yes, with conditions. Read December 1, 2026: $50 for a new member who joins by referral and makes $50 of qualifying purchases in 90 days.
+description: Yes, with conditions. Offer re-read December 4, 2026: $50 for a new member who joins by referral and makes $50 of qualifying purchases in 90 days.
 topic: rakuten
 cta: rakuten
-checked: 2026-12-01
+checked: 2026-12-04
 ---
 
 Yes, the $50 bonus is a real offer written into Rakuten's own referral terms, but it is conditional and it is not paid for joining alone. As read on December 1, 2026, a new member who joins through a member's referral link gets $50 after qualifying purchases totaling at least $50 within 90 days, and the money comes with a later cash back payment, not on the day of the purchase.
+
+Read again on December 4, 2026: the offer is unchanged. This site's referral link still opened a Rakuten page offering a new member a $50 bonus after $50 of spending, with the same footnote (new members only, qualifying orders totaling at least $50 within 90 days, located in the 50 United States or D.C.), and Rakuten's refer-a-friend terms gave the offer period as October 1 to December 31, 2026. The rest of this page is as read on December 1, 2026.
 
 This page is information, not financial advice. The button on this page is this site's own refer-a-friend link, and if you join through it and qualify, the person who runs this site also gets a $50 bonus from Rakuten. That is a reason to check the claims here against Rakuten's pages, which are listed at the bottom.
 
@@ -78,6 +80,12 @@ The bonus returns $50 on $50 of spending only if that spending was going to happ
 - Anyone who would shop only to reach the $50.
 
 The steps for joining are on [the Rakuten referral link in December 2026](/rakuten-referral-link-december-2026/) and [how to sign up](/how-to-sign-up-for-rakuten/).
+
+## Is the Rakuten $50 bonus legit or a scam, and is it still on offer?
+
+It is legit: the $50 is Rakuten's own referral offer, on its refer-a-friend page and in its terms when read on December 4, 2026. It is not free money for joining; it follows $50 of qualifying purchases within 90 days.
+
+It is still available in December 2026. Rakuten's refer-a-friend terms, read on December 4, 2026, give the offer period as October 1 to December 31, 2026, and say the offer may be modified or canceled at any time. The last day is covered on [when the Rakuten $50 bonus offer ends](/when-does-the-rakuten-50-bonus-offer-end/).
 
 ## Quick answers
 

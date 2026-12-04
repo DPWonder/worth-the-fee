@@ -49,6 +49,8 @@ The purchases must earn cash back and be started at Rakuten's site, app or brows
 - Anyone who already has a Rakuten account. The bonus is for new members only.
 - Anyone living outside the 50 states and D.C.
 
+If the wait makes you wonder whether the bonus is paid at all: it is a real offer in Rakuten's referral terms (re-read December 4, 2026), and the claims about it are checked one by one on [is the Rakuten $50 bonus real](/is-the-rakuten-50-bonus-real/).
+
 ## Quick answers
 
 **How long does the Rakuten $50 bonus take to arrive?**
