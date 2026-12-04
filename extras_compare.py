@@ -47,6 +47,32 @@ def _by_day(name):
     return out
 
 
+def usual(b, store, k, day, window=30):
+    """How today's reading at one site compares with that site's own readings for the store over the window before
+    `day`: (label, usual) where usual is the median percentage ('' when fewer than 5 earlier readings or no percentage)."""
+    key = ("h", k)
+    if key not in _CACHE:
+        _CACHE[key] = _by_day(FILES[k])
+    hist = _CACHE[key]
+    d0 = date.fromisoformat(day)
+    past = [b._pct(hist[d][store]) for d in sorted(hist) if store in hist[d] and d < day
+            and (d0 - date.fromisoformat(d)).days <= window]
+    past = [x for x in past if x is not None]
+    now = b._pct(readings()[store][1][k])
+    if now is None or len(past) < 5:
+        return "", ""
+    srt = sorted(past)
+    med = srt[len(srt) // 2] if len(srt) % 2 else (srt[len(srt) // 2 - 1] + srt[len(srt) // 2]) / 2
+    usual_s = (f"{med:g}%" if med else "none")
+    if now > max(past):
+        return f"Highest in {len(past)} readings", usual_s
+    if now > med:
+        return "Above its usual", usual_s
+    if now < med:
+        return "Below its usual", usual_s
+    return "Its usual rate", usual_s
+
+
 def slug(store):
     t = store.lower().replace(" & ", " and ").replace("&", "").replace("'", "")
     return re.sub(r"[^a-z0-9]+", "-", t).strip("-")
@@ -147,9 +173,14 @@ def _buttons(b, keys):
 def _table(b, store, day, rates, win):
     e = b.esc
     nice = date.fromisoformat(day).strftime("%b %-d")
-    rows = "".join(f"<tr><td>{e(NAMES[k])}</td><td>{e(_cell(k, rates[k]))}</td><td>{'Highest' if k in win else ''}</td></tr>" for k in FILES)
-    return (f'<div class="tablewrap"><table><thead><tr><th>Site</th><th>{e(store)}, {nice}</th><th></th></tr></thead>'
-            f'<tbody>{rows}</tbody></table></div>')
+    def vs(k):
+        lab, us = usual(b, store, k, day)
+        return f"{lab} (usual {us})" if lab else "Too few readings yet"
+    rows = "".join(f"<tr><td>{e(NAMES[k])}</td><td>{e(_cell(k, rates[k]))}</td><td>{'Highest' if k in win else ''}</td>"
+                   f"<td>{e(vs(k))}</td></tr>" for k in FILES)
+    return (f'<div class="tablewrap"><table><thead><tr><th>Site</th><th>{e(store)}, {nice}</th><th></th>'
+            f'<th>Against its own last 30 days</th></tr></thead><tbody>{rows}</tbody></table></div>'
+            f'<p class="note">"Usual" is the middle of that site\'s own readings for {e(store)} over the 30 days before, as read by this site each morning.</p>')
 
 
 def _page(b, store):
@@ -213,6 +244,28 @@ def _page(b, store):
     return path, day, win
 
 
+def _usual_line(b, rows, long):
+    """One counted sentence: how many stores' Rakuten rates are above, at or below their own last 30 days, and which are up."""
+    up, at, down, high = [], 0, 0, []
+    for st, d, _ in rows:
+        lab, _u = usual(b, st, "rakuten", d)
+        if lab.startswith("Highest"):
+            high.append(st)
+        elif lab == "Above its usual":
+            up.append(st)
+        elif lab == "Its usual rate":
+            at += 1
+        elif lab == "Below its usual":
+            down += 1
+    n = len(up) + len(high) + at + down
+    if not n:
+        return ""
+    names = high + up
+    who = f" Above: {_list(b.esc(x) for x in names[:8])}." if names else ""
+    return (f'<p><strong>Against Rakuten\'s own last 30 days</strong> (as read {long}), of {n} stores with enough readings, '
+            f'{len(names)} paid above their usual rate, {at} their usual and {down} below it.{who}</p>')
+
+
 def _hub(b, rows):
     e = b.esc
     newest = max(d for _, d, _ in rows)
@@ -227,6 +280,7 @@ def _hub(b, rows):
     body = f"""
 <p class="disclosure">This page contains referral links. We earn points, cash or rewards if you sign up through one. <a href="{b.BASE}disclosure/">How we earn</a>.</p>
 <div class="answer"><p>{e(s)}</p></div>
+{_usual_line(b, rows, long)}
 <p>Each store links to its own page with the day it was read and each site's new-member offer. Only percentages are ranked; a dollar amount is listed, never ranked. This page is information, not financial advice.</p>
 <p>The same readings are free to reuse as <a href="{b.BASE}{DATA}.json">JSON</a> or <a href="{b.BASE}{DATA}.csv">CSV</a> (CC BY 4.0; credit "Source: Worth the Fee (itsworththefee.com)").</p>
 <div class="tablewrap"><table><thead><tr><th>Store</th><th>Rakuten</th><th>BeFrugal</th><th>Capital One Shopping</th><th>Highest</th></tr></thead><tbody>{trs}</tbody></table></div>
@@ -273,7 +327,8 @@ def _data(b):
         day, rates = r[st]
         win, _ = rank(b, rates)
         items.append({"store": st, "read_on": day, **{k: rates[k] for k in FILES},
-                      "highest": [NAMES[k] for k in win], "page": b.SITE + path_for(st)})
+                      "highest": [NAMES[k] for k in win], "page": b.SITE + path_for(st),
+                      "against_usual": {k: " / usual ".join(x for x in usual(b, st, k, day) if x) for k in FILES}})
     newest = max((i["read_on"] for i in items), default="")
     b.write(DATA + ".json", json.dumps({
         "title": "Which cash back site pays most at each store today", "publisher": b.NAME, "source": b.SITE + HUB,
