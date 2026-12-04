@@ -1,15 +1,17 @@
 ---
 title: "Rakuten Under Armour cash back today: the rate and what is excluded"
 slug: rakuten-under-armour-cash-back-how-it-works
-description: 20% on December 3, 2026 (Big Deal Reveal), was 2%. Orders using a code not listed on Rakuten, gift cards and non-US shipping earn nothing.
+description: 10% on December 4, 2026, the morning after its 20% Big Deal Reveal day (was 2%). Outside codes, gift cards and non-US shipping earn nothing.
 topic: rakuten
 cta: rakuten
-checked: 2026-12-03
+checked: 2026-12-04
 ---
 
 Yes. On the morning of December 3, 2026, Rakuten's Under Armour page showed 20% cash back with a "was 2%" label; Rakuten's blog named Under Armour as that day's Big Deal Reveal store. The rate was 15% from November 29 to December 2 and 10% on November 25. The biggest exclusion is coupon codes: an order using any code not listed on Rakuten earns nothing, and gift cards and orders shipped outside the United States are excluded too.
 
 This page is information, not financial advice. Rates change daily, so check the store page on Rakuten on the day you buy. For this morning's headline rate at other stores, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
+
+**Read December 4, 2026:** the morning after its Big Deal Reveal day, this site's 5 AM Pacific reading of Rakuten's Under Armour page showed 10%, down from 20% on December 3 and still five times the 2% "was" rate. On a $120 order, 10% is $12.00, against $24.00 on December 3. The same morning BeFrugal read 16% for Under Armour and Capital One Shopping 25% in rewards; see [which cash back site pays most at Under Armour](/which-cash-back-site-pays-most-at-under-armour/). The next Big Deal Reveal store, LEGO, is on [Rakuten LEGO cash back, December 4](/rakuten-lego-cash-back-december-4-2026/).
 
 ## The rate seen on December 3, 2026
 

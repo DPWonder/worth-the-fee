@@ -1,7 +1,7 @@
 # What counts as a qualifying purchase for the Rakuten $50 bonus?
 
 Source: https://itsworththefee.com/rakuten-bonus-qualifying-purchase-what-counts/
-Facts checked: 2026-12-01
+Facts checked: 2026-12-04
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
 A qualifying purchase is a purchase that earns cash back through Rakuten.com, the Rakuten app or the Rakuten browser extension, as Rakuten's referral terms read on December 1, 2026. For the $50 referral bonus a new member needs qualifying purchases totaling at least $50 within 90 days of joining, and Amazon.com orders, returned orders and purchases that earn no cash back do not count.
@@ -52,6 +52,17 @@ On December 1, 2026 the title of Rakuten's Best Buy page read "Up to 6% Cash Bac
 | Referral bonus, once the store confirms the order | $50 |
 
 Rates change, sometimes within a day; today's readings are on [Rakuten cash back rates by store](/rakuten-cash-back-rates-today-by-store/). A store that shows no cash back on the day you buy does not move you toward the bonus at all.
+
+### Three first purchases, read December 4, 2026
+
+| First purchase | Rakuten rate read Dec 4 | Cash back on the order | Toward the $50 |
+|---|---|---|---|
+| $60 of regular LEGO sets ([LEGO, Dec 4](/rakuten-lego-cash-back-december-4-2026/)) | Up to 20% (20% regular, 3% exclusives) | $12.00 | $60 of $50, once it tracks and is not returned |
+| $60 at Nautica ([Nautica](/rakuten-nautica-cash-back-how-it-works/)) | 4% | $2.40 | $60 of $50, once it tracks and is not returned |
+| A $300 Budget car rental for travel in March ([Budget](/rakuten-budget-cash-back-how-it-works/)) | 5% | $15.00, posted up to six weeks after the rental ends | Not confirmed: the rental earns only after it is completed, which may fall outside the 90 days |
+| A $60 order at a store showing no cash back that morning (for example Hertz) | None | $0 | Does not count |
+
+Each figure is worked out here from that morning's rate on the price before tax; the store's own terms on Rakuten decide which items earn.
 
 ## Making sure the purchase is tracked
 

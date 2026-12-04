@@ -4,7 +4,7 @@ slug: rakuten-omaha-steaks-cash-back-how-it-works
 description: 10% at midday December 3, 2026, marked was 4% (4% that morning). Only gift cards are excluded, and cash back posts the same day.
 topic: rakuten
 cta: rakuten
-checked: 2026-12-03
+checked: 2026-12-04
 ---
 
 At midday on December 3, 2026, Rakuten's Omaha Steaks page showed 10% cash back, marked "was 4%"; the same page had read 4% at 5 AM Pacific that morning, so the rate rose during the day. The only exclusion listed is gift cards, bought or used, and the page says cash back is added to the Rakuten account the same day.
@@ -36,6 +36,7 @@ This site added Omaha Steaks to its morning reading on December 2.
 | Dec 2, 5 AM Pacific | 4% |
 | Dec 3, 5 AM Pacific | 4% |
 | Dec 3, about 11:50 AM Pacific | 10%, "was 4%" |
+| Dec 4, 5 AM Pacific | 10%, "was 4%" (page re-read about 6:30 AM: 10%, terms unchanged) |
 
 The page did not say when 10% ends. The morning reading on [rate changes today](/rakuten-cash-back-rate-changes-today/) shows the next day's rate, so a drop back to 4% would show there.
 

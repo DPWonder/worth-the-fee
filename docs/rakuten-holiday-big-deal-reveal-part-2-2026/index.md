@@ -22,6 +22,8 @@ The last two columns are readings taken by a script from each store's public Rak
 
 On the first day, December 2, 2026, the reading at about 5:20 AM Pacific time showed up to 20% on Neiman Marcus's Rakuten page, the rate the post announced.
 
+The readings since, at about 5 AM Pacific: on December 3 Under Armour read 20% and Neiman Marcus was back to 2%; on December 4 LEGO read up to 20% (20% on regular items, 3% on exclusives; see [Rakuten LEGO cash back, December 4](/rakuten-lego-cash-back-december-4-2026/)) and Under Armour read 10%. So each store showed its announced rate on its own day, and the rate dropped the next morning: to 2% for Neiman Marcus and to 10% for Under Armour.
+
 The largest gap is Columbia: its page showed 2% on December 1, and Rakuten's post names 22% for December 5. Under Armour, Lego, Columbia and iHerb are each announced at a rate above what their pages showed on Cyber Monday. Neiman Marcus is announced at the same top rate it showed on Cyber Monday.
 
 ## What "up to" means on two of the days

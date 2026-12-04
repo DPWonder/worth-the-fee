@@ -4,7 +4,7 @@ Source: https://itsworththefee.com/rakuten-loft-cash-back-how-it-works/
 Rates read: 2026-12-04
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On December 4, 2026, Rakuten's page for Loft showed 2% cash back. That is the lowest of our 6 daily readings since Nov 29; the highest was 15%, last seen Nov 30. BeFrugal's page for Loft showed 5.5% cash back the same morning.
+On December 4, 2026, Rakuten's page for Loft showed 2% cash back. Rakuten's terms on that page, read December 4, 2026, say gift cards earn nothing, and an outside coupon code may void the cash back. That is the lowest of our 6 daily readings since Nov 29; the highest was 15%, last seen Nov 30. BeFrugal's page for Loft showed 5.5% cash back the same morning.
 
 ## Every reading of Loft
 
@@ -17,16 +17,27 @@ On December 4, 2026, Rakuten's page for Loft showed 2% cash back. That is the lo
 | 2026-11-30 | 15% |
 | 2026-11-29 | 2% |
 
+## What Rakuten's page says does not earn cash back at Loft
+
+Read 2026-12-04.
+
+- Gift cards earn nothing.
+- A coupon code that is not listed on Rakuten may void the cash back.
+- Cash back is added to the Rakuten account the next day.
+
 ## Quick answers
 
 **What is the Rakuten cash back rate at Loft today?**
-On December 4, 2026, Rakuten's page for Loft showed 2% cash back. That is the lowest of our 6 daily readings since Nov 29; the highest was 15%, last seen Nov 30. BeFrugal's page for Loft showed 5.5% cash back the same morning.
+On December 4, 2026, Rakuten's page for Loft showed 2% cash back. Rakuten's terms on that page, read December 4, 2026, say gift cards earn nothing, and an outside coupon code may void the cash back. That is the lowest of our 6 daily readings since Nov 29; the highest was 15%, last seen Nov 30. BeFrugal's page for Loft showed 5.5% cash back the same morning.
 
 **What is the highest Rakuten rate Loft has shown?**
 The highest of our 6 daily readings since November 29, 2026 is 15% cash back, last seen November 30, 2026. The lowest is 2% cash back, last seen December 4, 2026.
 
 **How often does the Rakuten rate at Loft change?**
 In 6 daily readings since November 29, 2026, the headline changed 3 times. It has shown 2% cash back since December 2, 2026.
+
+**What is excluded from Rakuten cash back at Loft?**
+As read on December 4, 2026 from the terms on Rakuten's page for Loft: Gift cards earn nothing. A coupon code that is not listed on Rakuten may void the cash back. Cash back is added to the Rakuten account the next day.
 
 ## Sources
 

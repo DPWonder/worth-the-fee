@@ -1,17 +1,28 @@
 ---
 title: Rakuten Avis cash back: does it work, and what is excluded?
 slug: rakuten-avis-cash-back-how-it-works
-description: 2.5% on November 25, 2026. Rentals picked up in Alaska or outside the U.S. and Canada, and Avis Worldwide Discount rentals, earn nothing.
+description: 5%, was 2.5%, on December 4, 2026. Rentals picked up in Alaska or outside the U.S. and Canada, and Avis Worldwide Discount rentals, earn nothing.
 topic: rakuten
 cta: rakuten
-checked: 2026-11-25
+checked: 2026-12-04
 ---
 
-Yes. On November 25, 2026, Rakuten's Avis page showed 2.5% cash back, with no raised rate. Rentals picked up in Alaska, rentals outside the U.S. and Canada and rentals that use the Avis Worldwide Discount earn nothing, and cash back posts only after the travel is completed.
+Yes. On December 4, 2026, Rakuten's Avis page showed 5% cash back, marked "was 2.5%", after eleven morning readings of 2.5% from November 24 to December 3. Rentals picked up in Alaska, rentals outside the U.S. and Canada and rentals that use the Avis Worldwide Discount earn nothing, and cash back posts only after the travel is completed.
 
 This page is information, not financial advice. Rates change daily, so check the store page on Rakuten on the day you buy. For this morning's headline rate at other stores, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
 ## The rate
+
+### Read December 4, 2026
+
+| Morning reading (2026) | Avis on Rakuten |
+|---|---|
+| Nov 24 to Dec 3 (11 readings) | 2.5% every day, including Black Friday and Cyber Monday |
+| Dec 4 | 5%, "was 2.5%" |
+
+On December 4 every Avis deal on Rakuten's page showed 5%, including a code for 25% off at more locations and the pay-now price guarantee of up to 35% off. Budget, which belongs to the same company, rose from 2.5% to 5% the same morning; see [Rakuten Budget cash back](/rakuten-budget-cash-back-how-it-works/). The exclusions and the six-week posting line read the same as on November 25. On a $450 one-week base rental, 5% is $22.50, against $11.25 at 2.5%. The page did not say when 5% ends; the next morning shows on [rate changes today](/rakuten-cash-back-rate-changes-today/). On the same morning BeFrugal read 7% for Avis and Capital One Shopping 2%; see [which cash back site pays most at Avis](/which-cash-back-site-pays-most-at-avis/).
+
+### Read November 25, 2026
 
 The page showed 2.5% with no "was" label and no rate by category or car class. With no "was" label, 2.5% is the plain rate. Nothing on the page promises a higher rate on Black Friday (November 27, 2026) or after.
 

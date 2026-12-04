@@ -4,7 +4,7 @@ Source: https://itsworththefee.com/rakuten-backcountry-cash-back-how-it-works/
 Rates read: 2026-12-04
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On December 4, 2026, Rakuten's page for Backcountry showed 3% cash back. That is the lowest of our 6 daily readings since Nov 29; the highest was 15%, last seen Nov 30. BeFrugal's page for Backcountry showed up to 9% cash back the same morning.
+On December 4, 2026, Rakuten's page for Backcountry showed 3% cash back. Rakuten's terms on that page, read December 4, 2026, say bikes, frames, gift cards, Gearhead-placed orders and five named bike brands earn nothing. That is the lowest of our 6 daily readings since Nov 29; the highest was 15%, last seen Nov 30. BeFrugal's page for Backcountry showed up to 9% cash back the same morning.
 
 ## Every reading of Backcountry
 
@@ -17,16 +17,29 @@ On December 4, 2026, Rakuten's page for Backcountry showed 3% cash back. That is
 | 2026-11-30 | 15% |
 | 2026-11-29 | 12% |
 
+## What Rakuten's page says does not earn cash back at Backcountry
+
+Read 2026-12-04.
+
+- Bikes and frames earn nothing, and neither do Yeti Cycles, Specialized, Santa Cruz, Evil and Ibis items.
+- Gift cards, donations, orders placed through a Gearhead and any part paid with rewards earn nothing.
+- Summit Club+ members get 2% instead of the full rate.
+- Only 3 orders per member per day earn, and a missing order can be looked into for 60 days.
+- A coupon code that is not listed on Rakuten voids the cash back.
+
 ## Quick answers
 
 **What is the Rakuten cash back rate at Backcountry today?**
-On December 4, 2026, Rakuten's page for Backcountry showed 3% cash back. That is the lowest of our 6 daily readings since Nov 29; the highest was 15%, last seen Nov 30. BeFrugal's page for Backcountry showed up to 9% cash back the same morning.
+On December 4, 2026, Rakuten's page for Backcountry showed 3% cash back. Rakuten's terms on that page, read December 4, 2026, say bikes, frames, gift cards, Gearhead-placed orders and five named bike brands earn nothing. That is the lowest of our 6 daily readings since Nov 29; the highest was 15%, last seen Nov 30. BeFrugal's page for Backcountry showed up to 9% cash back the same morning.
 
 **What is the highest Rakuten rate Backcountry has shown?**
 The highest of our 6 daily readings since November 29, 2026 is 15% cash back, last seen November 30, 2026. The lowest is 3% cash back, last seen December 4, 2026.
 
 **How often does the Rakuten rate at Backcountry change?**
 In 6 daily readings since November 29, 2026, the headline changed 3 times. It has shown 3% cash back since December 2, 2026.
+
+**What is excluded from Rakuten cash back at Backcountry?**
+As read on December 4, 2026 from the terms on Rakuten's page for Backcountry: Bikes and frames earn nothing, and neither do Yeti Cycles, Specialized, Santa Cruz, Evil and Ibis items. Gift cards, donations, orders placed through a Gearhead and any part paid with rewards earn nothing. Summit Club+ members get 2% instead of the full rate. Only 3 orders per member per day earn, and a missing order can be looked into for 60 days. A coupon code that is not listed on Rakuten voids the cash back.
 
 ## Sources
 

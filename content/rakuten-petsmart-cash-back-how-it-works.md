@@ -1,15 +1,17 @@
 ---
 title: Rakuten PetSmart cash back: does it work, and what is excluded?
 slug: rakuten-petsmart-cash-back-how-it-works
-description: Yes: 10% on November 24, 2026 (usual rate 2%). Pharmacy items, vet care, gift cards and repeat Autoship orders are excluded.
+description: Yes: 15% on December 4, 2026 (was 2%), up from 10% the day before. Pharmacy items, vet care, gift cards and repeat Autoship orders are excluded.
 topic: rakuten
 cta: rakuten
-checked: 2026-11-24
+checked: 2026-12-04
 ---
 
 Yes. On November 24, 2026, Rakuten's PetSmart page showed 10% cash back, raised from a usual 2%. Pharmacy items, veterinary care, adoption services, gift cards and every Autoship order after the first earn nothing.
 
 This page is information, not financial advice. Rates change daily, so check the store page on Rakuten on the day you buy. For this morning's headline rate here and at other stores, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
+
+**Read December 4, 2026:** Rakuten's PetSmart page showed 15% cash back, marked "was 2%", up from 10% on the December 2 and 3 mornings. The exclusions read the same as below: gift cards, vet care, adoption, pharmacy items, more than 100 of one item, donations, the part paid with Treats Rewards points, and Autoship orders after the first; grooming (not packages) and PetsHotel earn after the service is done. This site's morning readings: 10% (Nov 24 and 25), 15% (Nov 26), 20% (Black Friday), 15% (Nov 28 and 29), 20% (Cyber Monday), 15% (Dec 1), 10% (Dec 2 and 3), 15% (Dec 4). On a $60 bag of food, 15% is $9.00. The same morning BeFrugal read 7% for PetSmart and Capital One Shopping 2%; see [which cash back site pays most at PetSmart](/which-cash-back-site-pays-most-at-petsmart/), and for Chewy and Petco see [Rakuten pet stores cash back today](/rakuten-pets-cash-back-today/).
 
 ## The rate, and how it moves
 

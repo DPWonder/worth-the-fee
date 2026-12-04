@@ -1,7 +1,7 @@
 # How does Rakuten work, step by step?
 
 Source: https://itsworththefee.com/how-does-rakuten-work-step-by-step/
-Facts checked: 2026-12-03
+Facts checked: 2026-12-04
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
 Rakuten works in six steps: you create a free account, click through Rakuten to a store, and buy as usual; the store pays Rakuten a commission, Rakuten passes part of it to you as cash back, and confirmed cash back is paid four times a year once you have about $5. Every step below was re-read on Rakuten's help pages on November 30, 2026 (Cyber Monday), and none had changed since November 27.
@@ -65,9 +65,11 @@ The minimum is about $5. Rakuten's help page says $5 or more; its terms say $5.0
 
 Rakuten's payment page lists PayPal, check, Bilt points and Samsung Cash. Its home page lists PayPal, Bilt points and check. Eligible American Express card members can take Membership Rewards points instead. A check or PayPal payment needs a mailing address on the account. The payment page also offers a faster route: a confirmed balance of at least $5 can be redeemed for a gift card, within limits. Worked dates are in [when Rakuten pays](/rakuten-when-do-you-get-paid/).
 
-## What the steps earned on December 3, 2026
+## What the steps earned on December 4, 2026
 
-On December 3, 2026, 238 of the 503 stores this site read on Rakuten showed exactly 2%, the middle rate, and 20 showed 10% or more. That day's featured store in the Big Deal Reveal, Under Armour, showed 20%. The store's own terms still decide what counts: see [what a typical Rakuten rate is](/average-rakuten-cash-back-rate-today/), [what does not earn Rakuten cash back](/what-does-not-earn-rakuten-cash-back/) and [the Big Deal Reveal stores on three sites](/rakuten-big-deal-reveal-stores-vs-befrugal-capital-one-shopping/).
+On December 4, 2026, 238 of the 498 stores this site read on Rakuten showed exactly 2%, and 20 showed 10% or more. That day's Big Deal Reveal store, LEGO, showed up to 20% (20% on regular sets, 3% on exclusives); see [Rakuten LEGO cash back, December 4](/rakuten-lego-cash-back-december-4-2026/). For a new member, an order like that is also the kind of purchase that counts toward the referral bonus's $50: see [what counts as a qualifying purchase](/rakuten-bonus-qualifying-purchase-what-counts/).
+
+The day before, on December 3, 2026, 238 of the 503 stores this site read on Rakuten showed exactly 2%, the middle rate, and 20 showed 10% or more. That day's featured store in the Big Deal Reveal, Under Armour, showed 20%. The store's own terms still decide what counts: see [what a typical Rakuten rate is](/average-rakuten-cash-back-rate-today/), [what does not earn Rakuten cash back](/what-does-not-earn-rakuten-cash-back/) and [the Big Deal Reveal stores on three sites](/rakuten-big-deal-reveal-stores-vs-befrugal-capital-one-shopping/).
 
 ## Who should skip it
 
