@@ -189,7 +189,7 @@ def _page(b, f):
 {_table(b, f["rows"], day)}
 <p>{e(upto)}</p>
 <h2>Related pages</h2>
-<ul><li><a href="{b.BASE}{GUIDE}">Rakuten vs Capital One Shopping: what differs, and can you use both?</a></li><li><a href="{b.BASE}rakuten-cash-back-rates-today-by-store/">Rakuten cash back rates today, by store</a></li></ul>
+<ul><li><a href="{b.BASE}{GUIDE}">Rakuten vs Capital One Shopping: what differs, and can you use both?</a></li><li><a href="{b.BASE}rakuten-cash-back-rates-today-by-store/">Rakuten cash back rates today, by store</a></li><li><a href="{b.BASE}capital-one-shopping-referral-link-december-2026/">Capital One Shopping referral link, December 2026: the new-member offer and its steps</a></li></ul>
 <h2>Quick answers</h2>
 {"".join(f"<p><strong>{e(q)}</strong><br>{e(a)}</p>" for q, a in qa)}
 <h2>How the readings are taken</h2>

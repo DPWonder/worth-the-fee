@@ -747,6 +747,7 @@ def home_rates_html():
             f'<a href="{BASE}how-does-rakuten-work-step-by-step/">How Rakuten works, before you join</a> &middot; '
             f'<a href="{BASE}cash-back-sign-up-bonuses-compared/">Sign-up bonuses at five cash back programs, side by side</a> &middot; '
             f'<a href="{BASE}rakuten-referral-link-december-2026/">Rakuten referral link, December 2026</a> &middot; '
+            f'<a href="{BASE}capital-one-shopping-referral-link-december-2026/">Capital One Shopping referral link, December 2026</a> &middot; '
             f'<a href="{BASE}rakuten-sign-up-bonus-december-2026/">Rakuten sign-up bonus, December 2026</a></p>'
             f'{category_links_html()}{mini_cta(["rakuten"])}</div></section>')
 
@@ -1255,6 +1256,7 @@ def changes_page():
 {rose_html}
 <h2>Stores that went down</h2>
 {fell_html}
+{join_line()}
 <h2>The last {len(week)} reading{'' if len(week) == 1 else 's'}, day by day</h2>
 <p>Each row compares that morning's reading with the one before it. Only stores read on both days are counted, so the totals grow when stores are added to the list.</p>
 <div class="tablewrap"><table><thead><tr><th>Read on</th><th>Went up</th><th>Went down</th><th>Same</th><th>Biggest move</th></tr></thead><tbody>{wk}</tbody></table></div>
@@ -1820,6 +1822,30 @@ OFFER_FIRST = {"amex": [("amex-platinum-referral-vs-public-offer", None), ("high
                "rakuten": [("rakuten-50-bonus-how-it-works", None), ("how-does-rakuten-work-step-by-step", None),
                            ("rakuten-cash-back-rates-today-by-store", None), ("rakuten-amex-points-worth-more-than-cash", None)],
                "topcashback": [("how-does-topcashback-work-step-by-step", None), ("rakuten-vs-topcashback", None)]}
+
+
+def join_line():
+    """A join line for the middle of a long rate page, where a reader stops after the first table (night desk, 2026-12-04:
+    rate history had 23 landings and 0 presses in 10 days; its only button sat above 60 KB of tables). It answers the two
+    questions a person has right before joining: what a new member gets (the dated offer line in links.json) and what
+    joining asks for (the first sentence of the sign-up page, with the day it was read). Presses are counted as position
+    "mid". Returns "" if either source no longer says it."""
+    offer = LINKS.get("rakuten", {}).get("offer", "")
+    if not offer:
+        return ""
+    how = ""
+    try:
+        src = (ROOT / "content" / "how-to-sign-up-for-rakuten.md").read_text()
+        day = re.search(r"^checked: (\d{4}-\d{2}-\d{2})$", src, re.M)
+        if day and "an email address and a password" in src and "No payment card or bank account is needed to join" in src:
+            how = (f' Joining asks for an email address and a password and no payment card, as Rakuten\'s join article read on '
+                   f'{date.fromisoformat(day.group(1)).strftime("%B %-d, %Y")}: <a href="{BASE}how-to-sign-up-for-rakuten/">how to sign up</a>.')
+    except Exception:
+        pass
+    return (f'<p class="minicta"><span><strong>Not a Rakuten member yet?</strong> {esc(offer)}{how} This is a referral link: we earn '
+            f'if you sign up. The terms as read this month: <a href="{BASE}{REFERRAL_PAGE}">Rakuten referral link, December 2026</a>.</span> '
+            f'<a class="btn small" rel="sponsored nofollow" data-go="rakuten" data-pos="mid" href="{BASE}go/rakuten/">'
+            f'{esc(LINKS["rakuten"]["button"])}</a></p>')
 
 
 def calc_link(pg):
@@ -2643,6 +2669,7 @@ def rate_history_page():
 <p class="lede">The headline Rakuten cash back rate at {len(by)} large stores, read from each store's page on rakuten.com once a day since {first.strftime('%B %-d, %Y')}. Newest reading: {last.strftime('%B %-d, %Y')}. {len(rows)} readings over {len(days)} days so far.</p>
 <p>This page is information, not financial advice. A rate can change within a day, and Rakuten's terms say rates may differ between members, so the rate shown when you activate is the one that counts.</p>
 {swing_html}
+{join_line()}
 <h2>Every store read</h2>
 <div class="tablewrap"><table><thead><tr><th>Store</th><th>Latest</th><th>Highest seen</th><th>First reading</th><th>Changes</th><th>Days read</th></tr></thead><tbody>{trs}</tbody></table></div>
 <h2>How the readings are taken</h2>
@@ -3136,7 +3163,8 @@ def build():
         if pg["slug"] in HOLIDAY_SLUGS:
             grid, mark = holiday_grid_html(), HOLIDAY_SLUGS[pg["slug"]]
             if grid and mark in body_html:
-                body_html = body_html.replace(mark, grid + mark, 1)
+                # Cyber Monday is over, so its readers get the join line before the long day-by-day table (night desk, 2026-12-04)
+                body_html = body_html.replace(mark, (join_line() if pg["slug"] == "rakuten-cyber-monday-cash-back-2026" else "") + grid + mark, 1)
         checked = pg.get("checked", today)
         nice = date.fromisoformat(checked).strftime("%B %-d, %Y")
         path = pg["slug"] + "/"

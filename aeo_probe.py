@@ -46,15 +46,63 @@ _PW = {}
 
 def _page():
     """One headless Chromium page for the run. A plain fetch is served a degraded Bing page (dictionary sites for a
-    cash back question, site: ignored; found 2026-12-03), so Bing is read the way a browser sees it."""
+    cash back question, site: ignored; found 2026-12-03), so Bing is read the way a browser sees it. The page first
+    visits Bing's front page, so the search arrives with Bing's own cookies like a person's would."""
     if "page" not in _PW:
         import glob
         from playwright.sync_api import sync_playwright
         exe = sorted(glob.glob(str(Path.home() / "Library/Caches/ms-playwright/chromium_headless_shell-*/*/chrome-headless-shell")))
-        _PW["pw"] = sync_playwright().start()
+        if "pw" not in _PW:
+            _PW["pw"] = sync_playwright().start()
         _PW["b"] = _PW["pw"].chromium.launch(**({"executable_path": exe[-1]} if exe else {}))
         _PW["page"] = _PW["b"].new_page(locale="en-US", user_agent=UA)
+        try:
+            _PW["page"].goto("https://www.bing.com/?setlang=en-US&cc=US", timeout=30000)
+            _PW["page"].wait_for_timeout(2000)
+        except Exception:
+            pass
     return _PW["page"]
+
+
+def _fresh_browser():
+    """Close the browser so the next read starts a new one (new cookies, new session)."""
+    try:
+        _PW["b"].close()
+    except Exception:
+        pass
+    _PW.pop("b", None); _PW.pop("page", None)
+
+
+def controls(rows, today):
+    """Questions Bing showed us for on the newest earlier day with any: if none of them shows the site now,
+    Bing is serving this browser a blind page and nothing it says today is a real 'not shown' (2026-12-04:
+    two runs wrote 0 of 49 while a person's browser showed the site first for two of the questions)."""
+    days = sorted({r["date"] for r in rows if r["engine"] == "bing" and r["position"] not in ("", "0") and r["date"] <= today}, reverse=True)
+    out = []
+    for d in days[:3]:
+        for r in rows:
+            if r["date"] == d and r["engine"] == "bing" and r["position"] not in ("", "0") and r["query"] not in out:
+                out.append(r["query"])
+    return out[:3]
+
+
+def bing_sees_us(ctrl):
+    """Which try (1, 2 or 3) Bing showed the site for a control question on; 0 if never. Each later try uses a
+    new browser after a longer wait. With no control questions yet (a new site) there is nothing to check: 1."""
+    if not ctrl:
+        return 1
+    for attempt, wait in enumerate((0, 30, 90), 1):
+        if wait:
+            _fresh_browser(); time.sleep(wait)
+        for q in ctrl:
+            try:
+                res, n = bing(q)
+                if n and position(res)[0] > 0:
+                    return attempt
+            except Exception:
+                pass
+            time.sleep(random.uniform(2.5, 4))
+    return 0
 
 
 def bing(q):
@@ -101,11 +149,19 @@ def main():
     rows = list(csv.DictReader(open(OUT))) if OUT.exists() else []
     if any(r["date"] == today for r in rows) and "--force" not in sys.argv:
         print("Probe already read today."); return
-    rows = [r for r in rows if r["date"] != today]
+    rows_all = rows  # today's hand reads, if any, still count as control questions
+    rows = [r for r in rows if r["date"] != today or "manual" in r["url"]]
     qs = [l.strip() for l in open(QUERIES) if l.strip() and not l.startswith("#")]
+    ctrl = controls(rows_all, today)
     new, brave_fails = [], 0
-    for q in qs:
+    bing_ok = bing_sees_us(ctrl)
+    if not bing_ok:
+        print("bing: BLIND (control questions " + "; ".join(ctrl) + " not shown after 3 tries); Bing rows left blank, not 0")
+    since_check = []  # Bing rows read since the controls last passed
+    for i, q in enumerate(qs):
         for name, fn in (("bing", bing), ("brave", brave)):
+            if name == "bing" and not bing_ok:
+                new.append({"date": today, "engine": name, "query": q, "position": "", "url": "unreadable: bing blind (controls not shown)"}); continue
             if name == "brave" and brave_fails >= 3:  # Brave is refusing today: record blank and keep the run short
                 new.append({"date": today, "engine": name, "query": q, "position": "", "url": "skipped: brave refusing"}); continue
             try:
@@ -116,8 +172,29 @@ def main():
                 brave_fails += name == "brave"
             if name == "brave" and pos != "":
                 brave_fails = 0
-            new.append({"date": today, "engine": name, "query": q, "position": pos, "url": url})
+            row = {"date": today, "engine": name, "query": q, "position": pos, "url": url}
+            new.append(row)
+            if name == "bing":
+                since_check.append((row, q))
             time.sleep(random.uniform(12, 18) if name == "brave" else random.uniform(2.5, 5))
+        if bing_ok and ctrl and since_check and (len(since_check) >= 12 or i == len(qs) - 1):
+            seen = 1 if any(r["position"] not in ("", 0) for r, _ in since_check) else bing_sees_us(ctrl)
+            if seen != 1:  # Bing was blind for this stretch: read it again if it came back, else leave it blank
+                bing_ok = seen > 0
+                if not bing_ok:
+                    print("bing: went BLIND mid-run; the rest of today's Bing rows are left blank, not 0")
+                for r, rq in since_check:
+                    r["position"], r["url"] = "", "unreadable: bing went blind mid-run"
+                    if bing_ok:
+                        try:
+                            res, n = bing(rq)
+                            r["position"], r["url"] = position(res) if n else ("", "")
+                        except Exception as e:
+                            r["url"] = f"error: {type(e).__name__}"
+                        time.sleep(random.uniform(2.5, 5))
+            since_check = []
+    if bing_ok:  # a real read replaces today's hand reads; a blind one keeps them
+        rows = [r for r in rows if r["date"] != today]
     rows += new
     with open(OUT, "w", newline="") as f:
         w = csv.DictWriter(f, ["date", "engine", "query", "position", "url"]); w.writeheader(); w.writerows(rows)
