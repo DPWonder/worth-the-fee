@@ -352,3 +352,8 @@ a.calcquiet { font-size: 14px; font-weight: 400; color: var(--muted); text-decor
 .calcout[data-state="start"] #calccta, .calcout[data-state="costs"] #calccta { font-size: 14px; color: var(--muted); }
 .homejoin .ctas { margin-top: 18px; }
 small.cond { color: var(--muted); font-size: 12.5px; line-height: 1.35; display: inline-block; margin-top: 3px; }
+
+.ask{margin:28px 0 8px;padding:12px 14px;border:1px solid #ddd;border-radius:8px;font-size:.95em}
+.ask button{margin-left:6px;padding:4px 14px;border:1px solid #999;border-radius:6px;background:#fff;cursor:pointer;font:inherit}
+.ask button:disabled{opacity:.5;cursor:default}
+.ask p{margin:8px 0 0}

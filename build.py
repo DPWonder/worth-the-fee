@@ -1900,9 +1900,11 @@ def season_line(path):
         links.append(f'<a href="{BASE}rakuten-christmas-cash-back-2026/">Christmas cash back: which stores are up</a>')
     if today <= "2026-12-31":
         links.append(f'<a href="{BASE}when-does-the-rakuten-50-bonus-offer-end/">when the Rakuten $50 bonus offer ends (December 31)</a>')
+    if today <= "2027-02-14":
+        links.append(f'<a href="{BASE}rakuten-valentines-day-flowers-chocolate-cash-back-2027/">Valentine\'s Day flowers (Sunday, February 14)</a>')
     if not links:
         return ""
-    return f'<div class="wrap narrow"><p class="bridge"><strong>December dates:</strong> {"; ".join(links)}.</p></div>'
+    return f'<div class="wrap narrow"><p class="bridge"><strong>Dates ahead:</strong> {"; ".join(links)}.</p></div>'
 
 
 GIFT_PAGES = [
@@ -1911,6 +1913,8 @@ GIFT_PAGES = [
     ("rakuten-cash-back-on-ps5-switch-xbox-consoles/", "PS5, Switch and Xbox"),
     ("rakuten-dyson-airwrap-cash-back-which-store/", "Dyson Airwrap"),
     ("rakuten-lego-cash-back-december-4-2026/", "LEGO"),
+    ("rakuten-jewelry-cash-back-kay-zales-pandora/", "jewelry (Kay, Zales, Pandora)"),
+    ("rakuten-valentines-day-flowers-chocolate-cash-back-2027/", "Valentine's flowers and chocolate"),
 ]
 GIFT_LINE_PATHS = {g for g, _ in GIFT_PAGES} | {
     "rakuten-cash-back-rates-today-by-store/", "rakuten-rate-history/", "rakuten-black-friday-cash-back-2026/",
@@ -1928,6 +1932,24 @@ def gift_line(path):
     return f'<div class="wrap narrow"><p class="bridge"><strong>Cash back on popular gifts, store by store:</strong> {"; ".join(links)}.</p></div>'
 
 
+def answer_box(path):
+    """One question to every reader (COO audit, 2026-12-04: the site had never heard a visitor's words). Yes/No go to
+    Analytics as page_answer; No also offers a prefilled email so the reader can say what was missing. No text is
+    collected by the page itself, so the privacy page's "no comment forms" stays true."""
+    if not path or path.startswith(("go/", "privacy/", "cookies/", "contact/", "offers/")):
+        return ""
+    subj = "Missing on " + path.strip("/")
+    return (f'<div class="wrap narrow"><div class="ask" data-ask="{path}"><span>Did this page answer your question?</span> '
+            f'<button type="button" data-a="yes">Yes</button> <button type="button" data-a="no">No</button>'
+            f'<p class="ask-no" hidden>Thanks. What were you looking for? <a href="mailto:{EMAIL}?subject={subj.replace(" ", "%20")}">'
+            f'Tell us in one line</a>; we read every message and the next page we write may be the answer.</p>'
+            f'<p class="ask-yes" hidden>Thanks, that helps us decide what to write next.</p></div></div>'
+            "<script>(function(){var b=document.currentScript.previousElementSibling.querySelector('.ask');"
+            "b.addEventListener('click',function(e){var a=e.target.getAttribute('data-a');if(!a)return;"
+            "try{if(window.gtag)gtag('event','page_answer',{answer:a,page:b.getAttribute('data-ask')});}catch(x){}"
+            "b.querySelectorAll('button').forEach(function(x){x.disabled=true;});b.querySelector('.ask-'+a).hidden=false;});})();</script>")
+
+
 def referral_bridge(path):
     """One plain line inside the page body of every Rakuten page except the referral page itself: the rate and store pages
     get most visits from ChatGPT and Bing but never pointed at the page where people actually join (audit 2026-12-03).
@@ -1938,13 +1960,35 @@ def referral_bridge(path):
         # Four Fetch pages split "fetch referral code" (3,600 searches a month); the others point at one (review 6, 2026-12-04)
         return (f'<div class="wrap narrow"><p class="bridge">Looking for the code itself? It is on <a href="{BASE}{fetch_main}">'
                 f'Fetch referral code, December 2026</a>, with the steps to enter it before your first receipt.</p></div>')
+    if path.startswith(("rakuten", "is-the-rakuten", "is-there-a-rakuten", "can-you-add-a-rakuten", "how-long-does-the-rakuten",
+                        "when-does-the-rakuten")) and any(w in path for w in ("referral", "bonus", "refer-a-friend")):
+        # Already-member line (COO audit WTF-1, 2026-12-04): a Rakuten bonus page reader who already has Rakuten earns us
+        # nothing and gets nothing; the two other free sign-up bonuses are the next useful thing for them.
+        cos, bf = _bonus("capitaloneshopping", r"\$(\d+) in rewards"), _bonus("befrugal", r"gets a \$(\d+) sign-up bonus")
+        if cos and bf:
+            already = (f'<div class="wrap narrow"><p class="bridge"><strong>Already on Rakuten?</strong> Its referral bonus is for new '
+                    f'members only. Two other free sites still had a new-member bonus when last checked: Capital One Shopping, '
+                    f'${cos} in rewards (<a href="{BASE}{COS_BONUS_PAGE}">its terms</a>), and BeFrugal, ${bf} once you earn ${bf} '
+                    f'(<a href="{BASE}befrugal-sign-up-bonus-how-it-works/">its terms</a>). All of them side by side: '
+                    f'<a href="{BASE}{BONUSES_PAGE}">sign-up bonuses compared</a>.</p></div>')
+            if "referral" in path or path == REFERRAL_PAGE:
+                return already
+            return already + referral_bridge_rakuten(path)
     if "referral" in path or path in (REFERRAL_PAGE, COS_BONUS_PAGE, BONUSES_PAGE, "which-cash-back-site-pays-most-today/"):  # the hub has it near the top
         return ""
+    return referral_bridge_rakuten(path) if path.startswith("rakuten") else referral_bridge_other(path)
+
+
+def referral_bridge_rakuten(path):
     if path.startswith("rakuten"):
         return (f'<div class="wrap narrow"><p class="bridge">New to Rakuten? A new member who joins through a member\'s referral link '
                 f'can get a bonus on top of the cash back; this month\'s amount and terms are on <a href="{BASE}{REFERRAL_PAGE}">'
                 f'Rakuten referral link, December 2026</a>. Every current sign-up bonus: <a href="{BASE}offers/">current referral offers</a>.</p>'
                 f'{first_order_line()}</div>')
+    return ""
+
+
+def referral_bridge_other(path):
     if path.startswith(("which-cash-back-site", "befrugal", "best-cash-back", "stores-where", "capital-one-shopping")):
         line = first_order_line()
         return f'<div class="wrap narrow">{line}</div>' if line else ""
@@ -1999,7 +2043,7 @@ def layout(title, description, content, path, extra_head="", noindex=False, og_t
 {extras_search.header_html(path)}
 </div></header>
 <main id="main">
-{season_line(path)}{content}{referral_bridge(path)}{gift_line(path)}{extras_compare.store_line(path)}
+{season_line(path)}{content}{referral_bridge(path)}{gift_line(path)}{extras_compare.store_line(path)}{"" if noindex else answer_box(path)}
 </main>
 <footer class="site"><div class="wrap">
 <div class="fcols fcols4">
@@ -2993,6 +3037,9 @@ _DATES = re.compile(rb"\d{4}-\d{2}-\d{2}(?:T[\d:.]+Z?)?|\d{8}|(?:Jan|Feb|Mar|Apr
                     rb"|(?:Mon|Tues|Wednes|Thurs|Fri|Satur|Sun)day")
 
 
+_ASK = re.compile(rb'<div class="wrap narrow"><div class="ask".*?</script>', re.S)
+
+
 def static_lastmod(paths, before, today):
     """path -> the day its built page last changed, for pages with no checked date of their own. Kept with each page's
     id in research/static-lastmod.json: a page whose built HTML is the same as last time keeps its day, one that differs
@@ -3011,7 +3058,7 @@ def static_lastmod(paths, before, today):
         # Since 2026-12-04 (outside review 6: 352 of 559 sitemap dates moved in one day while 471 of 498 rates had not):
         # a page counts as changed only when something other than its dates changed. "nid" is the page with every date
         # taken out; an entry written before this has no nid and is compared whole, once.
-        nid = hashlib.sha1(_DATES.sub(b"", raw)).hexdigest()
+        nid = hashlib.sha1(_DATES.sub(b"", _ASK.sub(b"", raw))).hexdigest()  # the reader question box is chrome, not content
         if e and (e.get("nid") == nid or (not e.get("nid") and e.get("id") == h)):
             day = e["date"]
         elif not e and before.get(u + "index.html") == h:
