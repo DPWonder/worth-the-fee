@@ -2206,6 +2206,12 @@ def card_offer_page():
 GOOGLE_NOINDEX = '<meta name="googlebot" content="noindex">'
 
 
+# E022 (2026-12-04): 25 generated store pages with no landing in GA over Nov 6 - Dec 3 and open to Google. Google is asked
+# not to index them, as E015 did, so its crawl goes to the pages people land on; Bing and the AI readers keep them. Read 12-18.
+GOOGLE_DROP_E022 = {"rakuten-" + s + "-cash-back-how-it-works" for s in (
+    "1-800-contacts", "1-800-petmeds", "aliexpress", "backcountry", "blue-apron", "bluemercury", "bobbi-brown", "brilliant-earth", "cabelas", "casper", "champs-sports", "clinique", "crate-and-barrel", "dermstore", "e-l-f-cosmetics", "estee-lauder", "eyebuydirect", "glossier", "golf-galaxy", "grubhub", "hey-dude", "hoka", "hollister", "iherb", "jd-sports")}
+
+
 def store_page(slug):
     """One released store's page, from its readings in research/rakuten-rates.csv and nothing else: today's rate, where it
     stands among our readings, every reading, and three answers worked out from them. Rebuilt on every build."""
@@ -2324,7 +2330,7 @@ def store_page(slug):
     write(path + "index.html", layout(f"{title} | {NAME}", desc, content, path,
                                       "".join(f'<script type="application/ld+json">{json.dumps(x)}</script>' for x in ld)
                                       + f'<link rel="alternate" type="text/markdown" href="{BASE}{path}index.md">'
-                                      + ('' if terms else GOOGLE_NOINDEX),   # a page with its exclusions read is open to Google too
+                                      + ('' if terms and slug not in GOOGLE_DROP_E022 else GOOGLE_NOINDEX),   # a page with its exclusions read is open to Google too
                                        og_type="article"))
     md_text = (f"# {title}\n\nSource: {SITE}{path}\nRates read: {last}\nPublisher: {NAME} (independent; this page carries a disclosed referral link)\n\n"
                f"{answer}\n\n## Every reading of {store}\n\n| Day read | Headline rate |\n|---|---|\n"
