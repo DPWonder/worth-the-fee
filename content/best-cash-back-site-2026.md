@@ -11,6 +11,8 @@ Of 100 stores read on December 4, 2026, BeFrugal showed the highest headline cas
 
 This page is information, not financial advice. The buttons on this page are this site's own referral links; what each pays the person who runs this site is stated beside the button.
 
+Three sites side by side, with a count of who paid most: [Rakuten vs TopCashback vs Capital One Shopping](/rakuten-vs-topcashback-vs-capital-one-shopping/).
+
 ## The count for December 4, 2026
 
 Headline rates on each store's public page, read signed out that morning. Only percentages are ranked; an "up to" figure is ranked on its top number, and a dollar amount is listed but not ranked.

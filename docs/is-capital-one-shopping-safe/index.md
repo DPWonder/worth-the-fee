@@ -8,6 +8,8 @@ Yes, Capital One Shopping is a legitimate service run by Capital One Shopping Ho
 
 This page is information, not financial advice. The button on this page is this site's own referral link; if you join through it and qualify, the person who runs this site also gets Capital One Shopping rewards. That is a reason to check the claims here against the sources listed at the bottom.
 
+See also: [is Capital One Shopping worth it](/is-capital-one-shopping-worth-it/).
+
 ## Who runs it
 
 - **The company.** The terms of service, last updated November 5, 2026, are an agreement between you and Capital One Shopping Holdings, LLC. The privacy policy, effective July 31, 2026, names the same company for the United States.

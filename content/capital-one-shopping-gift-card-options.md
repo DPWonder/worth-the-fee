@@ -1,0 +1,66 @@
+---
+title: Capital One Shopping gift card options: which cards, $5 min, delivery
+slug: capital-one-shopping-gift-card-options
+description: Read December 4, 2026: Shopping Rewards buy e-gift cards from over 120 retailers, Ulta, Dick's and Marriott among them, from a $5.00 balance.
+topic: more
+cta: capitaloneshopping
+checked: 2026-12-04
+---
+
+Capital One Shopping Rewards can be redeemed only for e-gift cards: as read on December 4, 2026, Capital One's own page names Ulta, Dick's Sporting Goods and Marriott among "over 120 other retailers," the terms set a $5.00 minimum balance, and the help center says a card can take up to three business days to reach your account. No redemption fee is stated in the terms or the help center.
+
+This page is information, not financial advice. The button on this page is this site's own referral link; if you join through it and qualify, the person who runs this site also gets Capital One Shopping rewards. That is a reason to check the claims here against the sources listed at the bottom.
+
+## Which gift cards are on the list
+
+Only three brands are named in public by Capital One itself. Its page on Capital One Shopping, dated November 19, 2026, says Ulta, Dick's Sporting Goods and Marriott "and over 120 other retailers" are available for gift card redemption. It adds that availability is not guaranteed and may change.
+
+The full list sits behind a sign-in. This site opened the redemption page on December 4, 2026 and was shown only a sign-in screen. The help center says you can "choose from dozens of retailers" and that retailers are added or removed from time to time.
+
+Whether an Amazon, Walmart or Target gift card is on the list today is not confirmed. No Capital One Shopping page read on December 4, 2026 named them.
+
+## The rules for redeeming
+
+| | What the source says |
+|---|---|
+| Paid as | E-gift cards only; rewards "may never be redeemed for cash" (terms) |
+| Minimum | $5.00 of Shopping Rewards, or a lower minimum it may set (terms) |
+| Fee | None stated in the terms or the help center |
+| Delivery | Confirmation email within 24 to 72 business hours; up to three business days for the card to show in your account (help center) |
+| Refunds | Gift cards bought with rewards are nonrefundable and cannot be exchanged (help center) |
+| Final | "All redemptions of Shopping Rewards are final" (terms) |
+| Amount per card | No maximum in the terms; stores or gift card suppliers may set their own limits |
+| Gift card expiry | Not stated |
+
+The terms are dated November 5, 2026. After redeeming, you find the card codes under gift card purchases in your account settings, per the help center.
+
+## What you need before your first redemption
+
+The terms list several checks. Your account must be in good standing. You must pass its verification and fraud checks, give a working United States phone number and verify your email. It may also ask you to connect an eligible credit card or bank account, which you can disconnect later. The terms also say rewards may be subject to tax.
+
+## How to pick a card
+
+A gift card to a store you already buy from works close to cash for you. A card to a store you rarely use does not. Because redemptions are final and cards cannot be exchanged, check the store before you press redeem.
+
+Do the rewards run out while you decide? Its terms say unused rewards on a valid account do not expire. The details, and the ways a balance can still be lost, are on [do Capital One Shopping rewards expire](/do-capital-one-shopping-rewards-expire/). Whether the gift-card payout suits you at all is on [is Capital One Shopping worth it](/is-capital-one-shopping-worth-it/).
+
+How rewards are earned in the first place is on [does Capital One Shopping really work](/does-capital-one-shopping-really-work/). The new-user bonus is on [the Capital One Shopping sign-up bonus](/capital-one-shopping-sign-up-bonus/). If you want cash rather than gift cards, see [Rakuten vs Capital One Shopping](/rakuten-vs-capital-one-shopping/).
+
+## Quick answers
+
+**What gift cards can you get with Capital One Shopping?**
+E-gift cards only. Capital One names Ulta, Dick's Sporting Goods and Marriott among over 120 retailers; the full list needs a sign-in.
+
+**What is the minimum to redeem Capital One Shopping rewards?**
+$5.00 of Shopping Rewards, per its terms of service, or a lower minimum it may set.
+
+**How long does a Capital One Shopping gift card take?**
+Up to three business days to show in your account, per its help center; the confirmation email comes within 24 to 72 business hours.
+
+## Sources
+
+- [Capital One: Capital One Shopping, a free tool to find deals online, November 19, 2026](https://www.capitalone.com/learn-grow/money-management/capital-one-shopping/)
+- [Capital One Shopping: Terms of service](https://capitaloneshopping.com/our-terms/terms-of-service)
+- [Capital One Shopping: Help center, gift cards](https://capitaloneshopping.com/help?sp_faqs=true&category=gift-cards)
+- [Capital One Shopping: Help center](https://capitaloneshopping.com/help)
+- [Capital One Shopping: Redemption page (sign-in required)](https://capitaloneshopping.com/redeem)

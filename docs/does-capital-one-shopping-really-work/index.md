@@ -8,6 +8,8 @@ Yes, Capital One Shopping works for online shopping: as read on December 4, 2026
 
 This page is information, not financial advice. The button on this page is this site's own referral link; if you join through it and qualify, the person who runs this site also gets Capital One Shopping rewards. That is a reason to check the claims here against the sources listed at the bottom.
 
+More on it: [is Capital One Shopping worth it](/is-capital-one-shopping-worth-it/), [which gift cards rewards buy](/capital-one-shopping-gift-card-options/) and [do the rewards expire](/do-capital-one-shopping-rewards-expire/).
+
 ## What it does
 
 Capital One Shopping has three parts. Each is described on its own help center, read December 4, 2026.
