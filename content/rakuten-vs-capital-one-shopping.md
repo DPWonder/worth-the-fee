@@ -1,10 +1,10 @@
 ---
 title: Rakuten vs Capital One Shopping: what differs, and can you use both?
 slug: rakuten-vs-capital-one-shopping
-description: Read December 1, 2026: Rakuten's referral bonus is $50 in cash after $50 spent; Capital One Shopping's is $80 in rewards redeemed for e-gift cards.
+description: Re-read December 5, 2026: Rakuten's referral bonus is $50 in cash after $50 spent; Capital One Shopping's is $80 in rewards redeemed for e-gift cards.
 topic: rakuten
 cta: rakuten, capitaloneshopping
-checked: 2026-12-01
+checked: 2026-12-05
 ---
 
 As read on December 1, 2026, a new member referred to Rakuten gets $50 after $50 of qualifying purchases within 90 days, paid as cash or points, and a new user referred to Capital One Shopping gets $80 in Shopping Rewards after installing its browser extension within 7 days and spending at least $10 within 30 days. Rakuten pays by check or PayPal four times a year; Capital One Shopping's rewards have no cash value and are redeemed for e-gift cards from a $5.00 balance. Only one of the two can track a given order.
@@ -23,7 +23,7 @@ This page is information, not financial advice. The buttons on this page are thi
 | Last day to join on this offer | December 31, 2026 | Not stated |
 | What does not count | Amazon.com orders; returns; orders that earn no cash back | Taxes, shipping and items the store excludes, per the help center's bonus rules |
 
-Rakuten's column is from its refer-a-friend page and Capital One Shopping's from its referral offer terms, both read by this site on December 1, 2026.
+Rakuten's column is from its refer-a-friend page and Capital One Shopping's from its referral offer terms, both read by this site on December 1, 2026. Both pages showed the same amounts ($50 and $80) when read again on December 5, 2026.
 
 Capital One Shopping's public help center, read the same day, describes the referral steps differently. It lists signing up for the first time through the link, installing the desktop extension or the Safari iOS extension with full permissions, verifying a unique email address, and regularly using the extension for 90 days, with bonuses applied within 30 days after that. Which wording governs a given referral is not confirmed; the offer page shown when you join is the one to read. The help center also says a unique phone number must be verified to receive a referral bonus, and that the program is for United States residents aged 18 or over.
 
