@@ -69,6 +69,8 @@ The stated spending is $10. The other cost is the extension itself: the help cen
 - Anyone who expects the rewards in the first week.
 - Anyone outside the United States or under 18.
 
+Whether the tool itself is worth keeping after the bonus: on December 4, 2026 its rate was higher than Rakuten's at 17 of 84 stores we read on both, and lower at 50; see [is Capital One Shopping worth it](/is-capital-one-shopping-worth-it/).
+
 The steps in order are on [the Capital One Shopping sign-up bonus](/capital-one-shopping-sign-up-bonus/), and five programs are set side by side on [cash back sign-up bonuses compared](/cash-back-sign-up-bonuses-compared/).
 
 ## Quick answers

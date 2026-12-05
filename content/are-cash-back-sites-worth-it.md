@@ -22,7 +22,7 @@ The rates are the middle (median) headline rate among the stores where each site
 | $250 | $22.50 | $7.50 | $5.00 in rewards |
 | $500 | $45.00 | $15.00 | $10.00 in rewards |
 
-Store by store, the spread is wide. On December 4, $100 at Sephora earned $5.00 on BeFrugal and $2.00 on Rakuten; $100 at Target earned $1.00 on Rakuten and $0.10 on BeFrugal; $100 at PetSmart earned $15.00 on Rakuten and $7.00 on BeFrugal. At Costco, Nordstrom and Wayfair none of the three showed any cash back. The site with the highest rate was BeFrugal at 66 of the 100 stores, Rakuten at 18 and Capital One Shopping at 7: [which cash back site pays most, counted](/best-cash-back-site-2026/), and every store on [which cash back site pays most today](/which-cash-back-site-pays-most-today/).
+Store by store, the spread is wide. On December 4, $100 at Sephora earned $5.00 on BeFrugal and $2.00 on Rakuten; $100 at Target earned $1.00 on Rakuten and $0.10 on BeFrugal; $100 at PetSmart earned $15.00 on Rakuten and $7.00 on BeFrugal. At Costco, Nordstrom and Wayfair none of the three showed any cash back. The site with the highest rate was BeFrugal at 66 of the 100 stores, Rakuten at 18 and Capital One Shopping at 7: [which cash back site pays most, counted](/best-cash-back-site-2026/), and every store on [which cash back site pays most today](/which-cash-back-site-pays-most-today/). Capital One Shopping against Rakuten alone, at the 84 stores listed on both that day: higher at 17, equal at 17, lower at 50; see [is Capital One Shopping worth it](/is-capital-one-shopping-worth-it/).
 
 Of 82 Rakuten stores with enough earlier readings, 41 were below the middle of their own last 30 days, a window that still includes Thanksgiving week.
 

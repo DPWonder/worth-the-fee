@@ -1,13 +1,17 @@
 ---
 title: Is Capital One Shopping worth it? Who it suits, what it costs
 slug: is-capital-one-shopping-worth-it
-description: Read December 4, 2026: worth it if you shop online and use its gift cards. It is free, pays in e-gift cards, and its extension reads pages you view.
+description: Yes, if you shop online and use its gift cards. Read December 4, 2026: free, pays in e-gift cards, and beat Rakuten's rate at 17 of 84 stores we read.
 topic: more
 cta: capitaloneshopping
 checked: 2026-12-04
 ---
 
-Capital One Shopping is worth it if you shop online and would use gift cards from its list: as read on December 4, 2026, it is free, it compares prices and applies coupons, and it pays Shopping Rewards that are redeemed for e-gift cards, not cash. The trade is data: its privacy policy says the extension collects pages you view and your purchase history on other websites.
+Yes, Capital One Shopping is worth it if you shop online and would use gift cards from its list: as read on December 4, 2026, it is free, it compares prices and applies coupons, and it pays Shopping Rewards that are redeemed for e-gift cards, not cash. The trade is data: its privacy policy says the extension collects pages you view and your purchase history on other websites.
+
+On this site's own readings of December 4, 2026, Capital One Shopping's headline rate was higher than Rakuten's at 17 of the 84 stores listed on both, equal at 17 and lower at 50. So it is worth adding for the stores where it wins, not as a replacement for Rakuten everywhere. The store-by-store table is on [which cash back site pays most today](/which-cash-back-site-pays-most-today/).
+
+What a new member gets: through a member's referral link, the offer page read "A friend just gifted you an $80 Referral Bonus" on December 4, 2026; the $80 is Shopping Rewards, not cash, and the offer terms, read December 1, 2026, ask you to install the extension within 7 days and spend at least $10 within 30 days. The link is on [the Capital One Shopping referral link, December 2026](/capital-one-shopping-referral-link-december-2026/).
 
 This page is information, not financial advice. The button on this page is this site's own referral link; if you join through it and qualify, the person who runs this site also gets Capital One Shopping rewards. That is a reason to check the claims here against the sources listed at the bottom.
 
@@ -19,6 +23,28 @@ This page is information, not financial advice. The button on this page is this 
 | You would use a gift card from its list | You want cash in a bank account or PayPal |
 | You want price comparison and coupons in one tool | You keep another rewards extension on; the help center says to turn others off |
 | You are fine with the extension reading the pages you shop on | You do not want a company to see the pages you view and what you buy |
+
+## Is it worth it next to Rakuten? Our readings, December 4, 2026
+
+We read the headline rate at the same stores on Capital One Shopping and Rakuten each morning. On December 4, 2026, of 84 stores listed on both:
+
+| Result | Stores |
+|---|---|
+| Capital One Shopping's rate was higher | 17 |
+| Both showed the same rate | 17 |
+| Rakuten's rate was higher | 50 |
+
+Where Capital One Shopping was furthest ahead that day:
+
+| Store | Capital One Shopping | Rakuten |
+|---|---|---|
+| Under Armour | 25% | 10% |
+| AliExpress | 15% | 2% |
+| Temu | Up to 8% | 2% |
+| Columbia | 5.5% | 2% |
+| Dyson | 4% | 1% |
+
+Counting BeFrugal as well, Capital One Shopping had the highest rate of the three at 7 of 100 stores that day: AliExpress, DoorDash, eBay, Instacart, Lululemon, The North Face and Under Armour. These are headline rates and they change daily; Capital One Shopping's is paid in rewards for e-gift cards, Rakuten's in cash. The daily file is free on [the data page](/data/).
 
 ## What it costs
 
@@ -47,7 +73,7 @@ Rates change from day to day, so check the store's rate on the day you buy. What
 ## Quick answers
 
 **Is Capital One Shopping worth it?**
-For online shoppers who would use its gift cards, yes. It is free, but pays in e-gift cards, not cash, and its extension collects browsing data.
+Yes, for online shoppers who would use its gift cards. It is free, and on December 4, 2026 its rate beat Rakuten's at 17 of 84 stores we read; it pays in e-gift cards, not cash, and its extension collects browsing data.
 
 **Does Capital One Shopping cost anything?**
 No. Capital One says there is no fee and it is free for everyone, including people who are not Capital One customers.
