@@ -13,6 +13,8 @@ This page is information, not financial advice. The button on this page is this 
 
 This site's Rakuten referral link, written out in full (the same link as the button): `https://www.rakuten.com/r/HEYITS1923?eeid=26474`
 
+Read again on December 4, 2026: the offer is unchanged, and yes, a Rakuten referral link still gives the new member a bonus: $50 after joining and spending $50 on qualifying purchases within 90 days. How to use a link, and what does not count, is on [the Rakuten referral link page](/rakuten-referral-link-december-2026/).
+
 ## The two sides, as read on December 1, 2026
 
 | | The new member | The referring member |
