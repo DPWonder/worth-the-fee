@@ -3683,6 +3683,13 @@ b.addEventListener('click',function(){{try{{localStorage.setItem('wtf_noga','1')
     moved = static_lastmod(statics, before, today)
     urls = [(u, moved.get(u, today)) for u in statics] + [(p["slug"] + "/", page_lastmod(p, today)) for p in pages]
     urls += [(sl + "/", r[2]) for _, sl, r in stores]
+    # A page closed to Google (googlebot noindex) or to everyone is left out of the sitemap: listing it there tells Google
+    # "crawl this" and "do not index this" at once (outside audit 7, 2026-12-05: 169 of 568 sitemap URLs were closed pages).
+    # Bing still learns of them from links and from the IndexNow ping publish.sh sends for every changed page.
+    def _open(u):
+        f = OUT / u / "index.html"
+        return not f.exists() or not re.search(r'<meta name="(robots|googlebot)" content="[^"]*noindex', f.read_text())
+    urls = [(u, d) for u, d in urls if _open(u)]
     sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(
         f"<url><loc>{SITE}{u}</loc><lastmod>{d}</lastmod></url>\n" for u, d in urls) + "</urlset>\n"
     write("sitemap.xml", sm)

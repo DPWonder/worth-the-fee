@@ -93,7 +93,7 @@ if(c==='off'){window['ga-disable-G-RQB06CSYNM']=true;document.cookie.split(';').
 b.remove();});
 (document.body||document.documentElement).appendChild(b);
 /* never over the first button: if the notice would cover it when the page opens, the notice goes in the page, above the header */
-var place=function(){try{var f=document.querySelector('main .btn,main button');if(!f||!b.parentNode||b.className!=='cookiebar')return;var r=f.getBoundingClientRect(),c=b.getBoundingClientRect();if(r.bottom>c.top-12&&r.top<c.bottom+12&&r.right>c.left-12&&r.left<c.right+12){b.className='cookiebar intop';document.body.insertBefore(b,document.body.firstChild);}}catch(e){}};
+var place=function(){try{if(!b.parentNode||b.className!=='cookiebar')return;var fs=document.querySelectorAll('main .btn,main button'),c=b.getBoundingClientRect(),hit=false;for(var i=0;i<fs.length&&i<12;i++){var r=fs[i].getBoundingClientRect();if(r.width&&r.bottom>c.top-12&&r.top<c.bottom+12&&r.right>c.left-12&&r.left<c.right+12){hit=true;break;}}if(hit){b.className='cookiebar intop';document.body.insertBefore(b,document.body.firstChild);}}catch(e){}};
 if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded',place);}else{place();}
 if(document.readyState!=='complete'){window.addEventListener('load',place);}}
 })();
