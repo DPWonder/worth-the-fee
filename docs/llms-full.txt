@@ -9075,12 +9075,22 @@ No. It is paid as Shopping Rewards, which the terms say may never be redeemed fo
 # Which cash back site has the biggest sign-up bonus? December 2026
 
 Source: https://itsworththefee.com/cash-back-sign-up-bonuses-compared/
-Facts checked: 2026-12-01
+Facts checked: 2026-12-05
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
 As read on December 1, 2026, the sign-up bonus for a new member who joins through a referral link was $80 in rewards at Capital One Shopping, $50 at Rakuten, $10 at BeFrugal and typically 2,000 points at Fetch; TopCashback's refer-a-friend page stated no bonus for a person who joins through a member's link, while two of its own partner join pages showed $25. The largest number is not the easiest to get: each bonus has its own steps, deadline and form of payment, set out in the table below.
 
 This page is information, not financial advice. The buttons on this page are this site's own referral links; what each pays the person who runs this site is stated beside the button.
+
+## Read again on December 5, 2026
+
+Each program's own page was opened again on December 5, 2026. Nothing had changed among the pages that could be read:
+
+- **Capital One Shopping:** the page this site's referral link opens read "A friend just gifted you an $80 Referral Bonus".
+- **Rakuten:** the refer-a-friend page read "Give and get unlimited $50 bonuses", with the condition "They join and spend $50. Qualifying purchases must be made within 90 days of joining and total $50." Rakuten's Best Buy store page told non-members "Join now for a free $10 Welcome Bonus."
+- **BeFrugal:** the refer-a-friend page read "They get a $10 sign-up bonus once they earn $10 in Cash Back". The general join form was not read again.
+- **Fetch:** the referral page read "Typically, you and your friends will get 2,000 points for a referral."
+- **TopCashback:** its pages refused to load on December 5, so the $25 on its two partner join pages and the refer-a-friend wording stand as read on December 1 and are not confirmed for today.
 
 ## Cash back site and app sign-up bonuses right now, largest first
 
@@ -9130,7 +9140,7 @@ The referral link or code for each, December 2026: [Capital One Shopping](/capit
 ## Quick answers
 
 **Which cash back site has the biggest sign-up bonus?**
-As read on December 1, 2026, Capital One Shopping's referral offer was the largest at $80 in rewards, paid as e-gift cards. Rakuten's $50 was the largest paid as cash.
+As read on December 1, 2026, Capital One Shopping's referral offer was the largest at $80 in rewards, paid as e-gift cards. Rakuten's $50 was the largest paid as cash. Both pages showed the same amounts when read again on December 5, 2026.
 
 **Which sign-up bonus is easiest to get?**
 Fetch asks for one receipt. Among the cash back sites, Capital One Shopping asks for $10 of spending within 30 days plus the extension, and Rakuten asks for $50 of spending within 90 days.
@@ -19296,7 +19306,7 @@ Stores at their highest rate today: https://itsworththefee.com/rakuten-stores-at
 
 Source: https://itsworththefee.com/rakuten-best-buy-cash-back-how-it-works/
 Rate read from Rakuten: 2026-12-05
-Facts checked: 2026-12-01
+Facts checked: 2026-12-05
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
 On December 5, 2026, Rakuten's page for Best Buy showed up to 6% cash back (up to 6 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the lowest of our 12 daily readings since Nov 24). BeFrugal's page for Best Buy showed up to 13% cash back the same morning.
@@ -19304,6 +19314,34 @@ On December 5, 2026, Rakuten's page for Best Buy showed up to 6% cash back (up t
 On December 1, 2026, the morning after Cyber Monday, Rakuten showed up to 6% cash back at Best Buy, the same headline as on Cyber Monday and on every morning since November 25. The rate is set by category and brand, and many general categories earn 1%. Apple products, video game consoles, gift cards, services and warranties are excluded.
 
 This page is information, not financial advice. Rates change daily, so check the store page on Rakuten on the day you buy. For this morning's headline rate here and at other stores, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
+
+## Read again on December 5, 2026
+
+Rakuten's Best Buy page was read in full again on December 5, 2026. The headline was still up to 6%, with no "was" label beside it. The exclusions read the same as on December 1. The brand list under the headline had moved again:
+
+| $200 item | December 1 | December 5 |
+|---|---|---|
+| Blink home security | 6%, $12.00 | 6%, $12.00 |
+| Sony sound bar | 5%, $10.00 | 6%, $12.00 |
+| Acer laptop | 1.5%, $3.00 | 5%, $10.00 |
+| Dell laptop | 1%, $2.00 | 3%, $6.00 |
+| GE or GE Profile appliance | 6%, $12.00 | 4%, $8.00 |
+| TCL TV | 4%, $8.00 | 2%, $4.00 |
+
+The list as read on December 5:
+
+| Rate | Examples from Rakuten's list on December 5 |
+|---|---|
+| 6% | Sony sound bars, Sonos headphones, Amazon tablets, Asus routers, Ring and Blink home security, Dell and Alienware gaming laptops, Frigidaire and Electrolux appliances, HP printers |
+| 5% | Acer laptops, Meta glasses and virtual reality products, Epson EcoTank printers, LG home audio, Skullcandy headphones, DJI drones |
+| 4% | Chromebooks from Acer, Asus, HP, Lenovo and Samsung, GE and GE Profile appliances, LG appliances |
+| 3% | Dell laptops, Dyson, Ninja and Shark appliances, Insignia products, computer accessories and monitors, Lenovo tablets, Sonos home audio, Sony digital cameras |
+| 2.5% | Amazon video hardware and voice assistants, Philips, Norelco and Sonicare appliances |
+| 2% | LG TVs, TCL TVs, Roku brand TVs, Sony headphones, LG laptops, Ray-Ban Meta glasses, Therabody |
+| 1.5% | Sony TVs, HP inkjet printers, Insta360 products |
+| 1% | Samsung TVs, Hisense TVs, appliances, audio, smart home, video games except digital downloads, all other items not excluded |
+
+"Black Friday Deals" and "All Other Laptops" were no longer on the list; "Intel Laptops" and "Laptops Powered by Snapdragon" were listed at 1%. The same page told a visitor who is not a member: "Join now for a free $10 Welcome Bonus." The tiers have changed between every two full readings so far, so the list on Rakuten on the day you buy is the one that counts.
 
 ## The morning after Cyber Monday: what changed
 

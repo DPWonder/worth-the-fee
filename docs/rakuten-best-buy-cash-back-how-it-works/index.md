@@ -2,7 +2,7 @@
 
 Source: https://itsworththefee.com/rakuten-best-buy-cash-back-how-it-works/
 Rate read from Rakuten: 2026-12-05
-Facts checked: 2026-12-01
+Facts checked: 2026-12-05
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
 On December 5, 2026, Rakuten's page for Best Buy showed up to 6% cash back (up to 6 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the lowest of our 12 daily readings since Nov 24). BeFrugal's page for Best Buy showed up to 13% cash back the same morning.
@@ -10,6 +10,34 @@ On December 5, 2026, Rakuten's page for Best Buy showed up to 6% cash back (up t
 On December 1, 2026, the morning after Cyber Monday, Rakuten showed up to 6% cash back at Best Buy, the same headline as on Cyber Monday and on every morning since November 25. The rate is set by category and brand, and many general categories earn 1%. Apple products, video game consoles, gift cards, services and warranties are excluded.
 
 This page is information, not financial advice. Rates change daily, so check the store page on Rakuten on the day you buy. For this morning's headline rate here and at other stores, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
+
+## Read again on December 5, 2026
+
+Rakuten's Best Buy page was read in full again on December 5, 2026. The headline was still up to 6%, with no "was" label beside it. The exclusions read the same as on December 1. The brand list under the headline had moved again:
+
+| $200 item | December 1 | December 5 |
+|---|---|---|
+| Blink home security | 6%, $12.00 | 6%, $12.00 |
+| Sony sound bar | 5%, $10.00 | 6%, $12.00 |
+| Acer laptop | 1.5%, $3.00 | 5%, $10.00 |
+| Dell laptop | 1%, $2.00 | 3%, $6.00 |
+| GE or GE Profile appliance | 6%, $12.00 | 4%, $8.00 |
+| TCL TV | 4%, $8.00 | 2%, $4.00 |
+
+The list as read on December 5:
+
+| Rate | Examples from Rakuten's list on December 5 |
+|---|---|
+| 6% | Sony sound bars, Sonos headphones, Amazon tablets, Asus routers, Ring and Blink home security, Dell and Alienware gaming laptops, Frigidaire and Electrolux appliances, HP printers |
+| 5% | Acer laptops, Meta glasses and virtual reality products, Epson EcoTank printers, LG home audio, Skullcandy headphones, DJI drones |
+| 4% | Chromebooks from Acer, Asus, HP, Lenovo and Samsung, GE and GE Profile appliances, LG appliances |
+| 3% | Dell laptops, Dyson, Ninja and Shark appliances, Insignia products, computer accessories and monitors, Lenovo tablets, Sonos home audio, Sony digital cameras |
+| 2.5% | Amazon video hardware and voice assistants, Philips, Norelco and Sonicare appliances |
+| 2% | LG TVs, TCL TVs, Roku brand TVs, Sony headphones, LG laptops, Ray-Ban Meta glasses, Therabody |
+| 1.5% | Sony TVs, HP inkjet printers, Insta360 products |
+| 1% | Samsung TVs, Hisense TVs, appliances, audio, smart home, video games except digital downloads, all other items not excluded |
+
+"Black Friday Deals" and "All Other Laptops" were no longer on the list; "Intel Laptops" and "Laptops Powered by Snapdragon" were listed at 1%. The same page told a visitor who is not a member: "Join now for a free $10 Welcome Bonus." The tiers have changed between every two full readings so far, so the list on Rakuten on the day you buy is the one that counts.
 
 ## The morning after Cyber Monday: what changed
 
