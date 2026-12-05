@@ -276,123 +276,128 @@
  },
  "/rakuten-beauty-cash-back-today/": {
   "date": "2026-12-05",
-  "id": "a20317a21eb5dd44372fe06d66b94f77f2d70d17",
-  "nid": "6ee81d39a1242df581e6464cc4fb4d0b963f9908"
+  "id": "8dd8300a38f326fb88fc2400db81b078263a5ed6",
+  "nid": "1b641e3c1743b51c7f922ad1c3a5e3e1df46548a"
  },
  "/rakuten-big-deal-reveal-today/": {
   "date": "2026-12-05",
-  "id": "aeb2599e9934748fd29b6e11ac6e01cdbfbd467a",
-  "nid": "8f9c26e12b05afd4b7632dd80794b36442b154da"
+  "id": "8f4537b8829ecb91a90027b54c46e4aa223d6126",
+  "nid": "c63cb5a2375c0811c5c381ad9d53d7cebcecc6ff"
  },
  "/rakuten-cash-back-rate-changes-today/": {
   "date": "2026-12-05",
-  "id": "e5119fd15e674f845f33076e3ea7fa7f19b02f1d",
-  "nid": "787b6218d7455f69484fc1dc7f800159a93d35ba"
+  "id": "1be19167d420c2cc27ebf2e428d6c5397dab91b2",
+  "nid": "9009944c7a8c1c733da85842a936f3cc1108bf49"
  },
  "/rakuten-clothing-cash-back-today/": {
   "date": "2026-12-05",
-  "id": "7ea779b3c0333d0db793a82dc6c3c58bfbc447f4",
-  "nid": "a4016cdbe00ae697c0189e1cde49ce2f704d3a8e"
+  "id": "528c0dea058f3295d46df49d9176905c360d6dfb",
+  "nid": "8cc4978d98c8c4107fc6fdbfea15442a4c6c5025"
  },
  "/rakuten-department-stores-cash-back-today/": {
   "date": "2026-12-05",
-  "id": "1114c0163524f80bf9a64fc425faf131354b31c2",
-  "nid": "5f53fb0d7202dd9f139cf6c1d368d9c588884fa1"
+  "id": "3284dfa22802c7e0178563d04b06936b94fc1c31",
+  "nid": "b9b350d59c4e2aecabea98d106f5eac3b4597ece"
  },
  "/rakuten-electronics-cash-back-today/": {
   "date": "2026-12-05",
-  "id": "445e9b6c684a2f66b03c5ba3841d916012396002",
-  "nid": "0fcb63d290334d19f0a8997ac5fadc5867f7d933"
+  "id": "46be76a2a2d65ef73636d98e093d99031a3a71af",
+  "nid": "9068e72f492633d6d2ddf85f2e8142fdf1aa1bd7"
  },
  "/rakuten-exclusions-by-store/": {
   "date": "2026-12-05",
-  "id": "44dd8c3d3de5e4c7f20640b34421056019f29a28",
-  "nid": "67353a88f8d2ba0dca35dbe01223cd95014783e3"
+  "id": "b7e66b4f22ace14979f31566c45be3585c1f5c0d",
+  "nid": "aa0f805be81ef91a4014a1fa292a196bd10178ac"
  },
  "/rakuten-handbags-and-accessories-cash-back-today/": {
   "date": "2026-12-05",
-  "id": "a21c820fcd0bdd2b8de9fb2cbe422be2e88ff9f5",
-  "nid": "22b19423e4fdc3c9dc4414230c7aa12f687d6c4c"
+  "id": "0adae916599380bf5523244b631af5b74617122d",
+  "nid": "9ba6c9242662e04f351d4cb55e6be58005a26493"
  },
  "/rakuten-health-and-vitamins-cash-back-today/": {
   "date": "2026-12-05",
-  "id": "535a41802f83b65689e1f5baff7e3e1e0fea3340",
-  "nid": "b6d02dd676426939dce6b8e267920818701451c1"
+  "id": "66861001bd7c5f7975decb50e10c7dfeaf28334b",
+  "nid": "465c7beae8870784c4e49977929271d0f458e4b6"
  },
  "/rakuten-home-and-furniture-cash-back-today/": {
   "date": "2026-12-05",
-  "id": "1346927c5bf54d9ebda2c37874aa13a684652ad4",
-  "nid": "5474ba7743f5f9c04b72d77437cd79f09a5fc7be"
+  "id": "60965e6fa643c29efbaf015e2abffb049b7d3906",
+  "nid": "328af4bd65bf9a1cd88521e1867ff4a960d991d5"
  },
  "/rakuten-kids-and-toys-cash-back-today/": {
   "date": "2026-12-05",
-  "id": "4e6e283d6c31e53829c22b69dd9a78204edc7f92",
-  "nid": "ec28b06bfa2279ac666d9db58c366ca899ef2879"
+  "id": "3e7ae7d2ac40dc142f77edf31973492d7ba5bc3c",
+  "nid": "4a728ae55103fd48e7ae18dc7b07fdd76de7cc45"
  },
  "/rakuten-pets-cash-back-today/": {
   "date": "2026-12-05",
-  "id": "550abd3c04993fcf9de44c367fe0a2800b018b04",
-  "nid": "c18ffdefc3ca977a6ad4255aed0ca646af9ff50d"
+  "id": "38135a9790ec0853278534f94c9bc356c97849e4",
+  "nid": "0705931ce58db7d8b923d1e470290e83b6ad2786"
  },
  "/rakuten-rate-history/": {
   "date": "2026-12-05",
-  "id": "c2397ab6260572816045ad19a61c93eec8d12640",
-  "nid": "603aa84fd8c14f671c4bb9bdb01386d67923b247"
+  "id": "f125712190e341937fed7dee2dd618b0597c6b3f",
+  "nid": "9c8fabe246a0541b5ec07f36db8680b10d3ffe7e"
  },
  "/rakuten-rates-after-cyber-monday-2026/": {
   "date": "2026-12-05",
-  "id": "514ade0054601bf8611ff8f465fb9d6868e6aa70",
-  "nid": "042fd1de457c33f1443f909f5085c263e36db153"
+  "id": "6a6992621870b8f1f0b5f2a36bbaea1d1466310e",
+  "nid": "f58293cf4eac72123971eb3cb20eb49399935ebf"
  },
  "/rakuten-shoes-cash-back-today/": {
   "date": "2026-12-05",
-  "id": "1e0463510c7fe04529a2127233889c1069ba7704",
-  "nid": "4fb6f780fa6e249a9bb587afc39a910253b8fe77"
+  "id": "52d4a0c54c672f11f3c672e1873313145df46c5c",
+  "nid": "fb309c7bab50c245860cfb1bf6c1f6d86bce841e"
+ },
+ "/rakuten-sign-up-bonus-today/": {
+  "date": "2026-12-05",
+  "id": "1463813ab46de88466f8e2d771d91f3702199b18",
+  "nid": "24076a56d1fe2e5570a47ef7e36241c956ec32ca"
  },
  "/rakuten-sporting-goods-and-outdoors-cash-back-today/": {
   "date": "2026-12-05",
-  "id": "92dae07789d29eca51d005785992c0d8ca29ccbe",
-  "nid": "4911a656924850238c7241c719b106d062fb6b6f"
+  "id": "25e678eb69946da2477fea11e0f97a21e90db8e1",
+  "nid": "75be596bd04f2936e19b8471ac92293c89497b42"
  },
  "/rakuten-stores-at-10-percent-cash-back-today/": {
   "date": "2026-12-05",
-  "id": "46b6776f2c4b1a0c7006d03cffb105e5414c5ffe",
-  "nid": "1ed64ac35154dd101f20e782475e92af842192a1"
+  "id": "3a2e1a88a1f5b9122cb7287ff58368bdf9b6119d",
+  "nid": "3ece05096cb2a4c19a2504dc06812ff745bd81f8"
  },
  "/rakuten-stores-at-15-percent-cash-back-today/": {
   "date": "2026-12-05",
-  "id": "5fef4dcce3b08e99848e39ce7041b83f1dff9a4a",
-  "nid": "671392114a4208f58adf7fa9425c580cf6901ed7"
+  "id": "e4716f007dcdf0d305b5098eff75a6c096e1ed46",
+  "nid": "3caf81034a1b075c19cbb9ea4e4330dd2b25ffb8"
  },
  "/rakuten-stores-at-highest-rate-today/": {
   "date": "2026-12-05",
-  "id": "1e16f0d5b504158c5eb994b7b3612f8634e08419",
-  "nid": "1a1d9ec57362e036bc65de8af9a47e3f7ee15e82"
+  "id": "0f1148012350714cad3165b21cfbe6bf049cd1cc",
+  "nid": "0517a98eb0de58250ec3d327991f47160e947556"
  },
  "/rakuten-travel-cash-back-today/": {
   "date": "2026-12-05",
-  "id": "d8a709cd236bc0eb622c424affa871531f5814ea",
-  "nid": "a24c2273d3cf4e0a0af99664ba128c17014a028c"
+  "id": "bd6b6c802df647f10d929dad97f0a5faf5a9d360",
+  "nid": "04524a368c407affce3246d0d1a64456c03fd3a2"
  },
  "/rakuten-travel-sites-10-percent-or-more-today/": {
   "date": "2026-12-05",
-  "id": "ca38b0fb73089dc652dede56ad5dedc86304ecf5",
-  "nid": "e698154843586c87132325139c7dc717df44da31"
+  "id": "24db0ea498c44e5a57df32664916f1f8a80cfad7",
+  "nid": "5d49503ea935dd338e29e44a786f8ac52fb191e1"
  },
  "/rakuten-vs-befrugal-rates-today/": {
   "date": "2026-12-05",
-  "id": "0e68ed503694dccc48f31c14b72446d4c6079a3b",
-  "nid": "ecd51ac0060bc264ce6f4f46720b25fcb57ff2d4"
+  "id": "6c2d37755ebf70218f85891acc7d055e39359184",
+  "nid": "17c3f022b5b99444d61f553aeb03c81d8f0de334"
  },
  "/rakuten-vs-capital-one-shopping-rates-today/": {
   "date": "2026-12-05",
-  "id": "13bbcbbbe62dba9f27cf8080be7d99c73fbea2f2",
-  "nid": "b174438685b682ad1602bc3cd122b9d41371fcfe"
+  "id": "c133b2a4437f93951b4d6defd1f03e6337bc7dc2",
+  "nid": "d7d9cc0a9005e32b51bd31be95cd5bde3377ff4e"
  },
  "/rakuten/": {
   "date": "2026-12-05",
-  "id": "66093e3e8918b23500575b6b83a36058e557e630",
-  "nid": "fbe5c8ca87d1de172d7e48fc224e80c7a5796713"
+  "id": "df5609944eac7f4c985a9f8450fcd2808af4e644",
+  "nid": "de02034eedf4f7040f197842dce07ed21964df37"
  },
  "/stores-where-rakuten-beats-befrugal-today/": {
   "date": "2026-12-05",

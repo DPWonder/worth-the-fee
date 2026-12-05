@@ -2080,11 +2080,22 @@ def referral_bridge(path):
     return referral_bridge_rakuten(path) if path.startswith("rakuten") else referral_bridge_other(path)
 
 
+def _bonus_today_link():
+    """A link to the read-every-day Rakuten bonus page, when today's readings hold a figure for it (extras_offers.py)."""
+    try:
+        c = next(x for x in extras_offers.BONUS_PAGES if x["key"] == "rakuten")
+        if extras_offers._program(c)[0]:
+            return f' The amount as Rakuten\'s own page states it today: <a href="{BASE}{c["path"]}">{c["link"]}</a>.'
+    except Exception:
+        pass
+    return ""
+
+
 def referral_bridge_rakuten(path):
     if path.startswith("rakuten"):
         return (f'<div class="wrap narrow"><p class="bridge">New to Rakuten? A new member who joins through a member\'s referral link '
                 f'can get a bonus on top of the cash back; this month\'s amount and terms are on <a href="{BASE}{REFERRAL_PAGE}">'
-                f'Rakuten referral link, December 2026</a>. Every current sign-up bonus: <a href="{BASE}offers/">current referral offers</a>.</p>'
+                f'Rakuten referral link, December 2026</a>.{_bonus_today_link()} Every current sign-up bonus: <a href="{BASE}offers/">current referral offers</a>.</p>'
                 f'{first_order_line()}</div>')
     return ""
 

@@ -39,6 +39,14 @@ MAX_ROWS = 60
 HUB_SLUG = "other-cash-back-sites"
 PAGE_PATHS = []   # filled by write_pages(): the path of every program page built this time
 BONUS_PAGES = [
+    # Added 2026-12-05: "What is the Rakuten sign up bonus right now?" was 0 of 6 ChatGPT answers on 12-04 while every page
+    # of ours ChatGPT and Bing do name is a read-today page. Same mould, for the question where presses happen.
+    {"program": "Rakuten", "key": "rakuten", "path": "rakuten-sign-up-bonus-today/", "published": "2026-12-05", "topic": "rakuten",
+     "title": "Rakuten sign-up bonus today: the amount right now and how to get it",
+     "link": "Rakuten sign-up bonus today", "page": "refer-a-friend page",
+     "what": "bonus for a new member who joins through a member's referral link",
+     "to": " to the member who shares the link", "how": "rakuten-sign-up-bonus-december-2026",
+     "how_text": "The Rakuten sign-up bonus in December 2026: $50 with a referral, $10 without"},
     {"program": "Fetch", "key": "fetch", "path": "fetch-referral-bonus-today/", "published": "2026-12-01",
      "title": "Fetch referral code bonus today: how many points you get",
      "link": "Fetch referral code bonus today", "page": "referral page", "what": "bonus for a referral code",
@@ -172,7 +180,7 @@ def answer_sentence(c, r):
     """The first sentence of the page: the day, the bonus and the condition, each as the line in the file holds it."""
     cond = (r.get("condition_as_stated") or "").strip()
     s = f'As read on {_long(r["date"])}, {c["program"]}\'s {c["page"]} stated the {c["what"]} as {r["bonus_as_stated"].strip()}'
-    return s + (f', on this condition in the page\'s own words{c["to"]}: "{cond}".' if cond
+    return s + (f', on this condition in the page\'s own words{c["to"]}: "{cond.rstrip(".")}".' if cond
                 else "; the sentence read gave no condition.")
 
 
@@ -216,6 +224,16 @@ def _faq(c, r, checked):
                 ("Can you add a Fetch referral code after scanning a receipt?",
                  f"No. Fetch's referral guide, read {checked}, said the code no longer works once the first receipt is "
                  f"snapped, and Fetch's pages do not describe a way to add one later.")]
+    if c["key"] == "rakuten":
+        return [("What is the Rakuten sign-up bonus right now?",
+                 f"{bonus} for a new member who joins through a member's referral link, as Rakuten's refer-a-friend page stated it when read on {day}. "
+                 f"Without a referral, Rakuten's own store pages showed a $10 welcome bonus when read on {checked}. A new member gets one of the two, not both."),
+                ("How do you get the Rakuten sign-up bonus?",
+                 "Join through a member's referral link before you have a Rakuten account, then make purchases that earn cash back. "
+                 + (f'Rakuten\'s refer-a-friend page, read {day}, put it this way to the member who shares a link: "{cond}". ' if cond else "")
+                 + f"As read on {checked}, the offer terms limit the bonus to new members in the 50 United States or D.C. and give 11:59 PM Pacific on December 31, 2026 as the end of the period for joining."),
+                ("When is the Rakuten sign-up bonus paid?",
+                 f"As read on {checked}, the bonus is confirmed at the same time as the cash back on the order that earned it, typically 3 to 14 weeks, and is paid with the next cash back payment.")]
     return [("How much is the BeFrugal sign-up bonus?",
              f"{bonus}, as BeFrugal's refer-a-friend page stated it for a referred new member when read on {day}."),
             ("What do you have to do to get the BeFrugal bonus?",
@@ -241,6 +259,17 @@ def _rules(c, checked, BASE):
         after = ("<p>This site has not confirmed a dollar value for the points from Fetch's own pages. Points are traded for gift "
                  "cards inside the app, and the prices are shown there.</p>")
         more = ""
+    elif c["key"] == "rakuten":
+        items = ["The $50 referral bonus needs at least $50 of purchases that earn cash back, within 90 days of signing up.",
+                 "Without a referral, Rakuten's own store pages showed a $10 welcome bonus after at least $25 of purchases that earn cash back or points, also within 90 days.",
+                 "The welcome bonus terms say the two cannot be combined, and each is one per new member.",
+                 "The offer terms give October 1, 2026 through 11:59 PM Pacific on December 31, 2026 as the period for joining, and limit the bonus to new members in the 50 United States or D.C.",
+                 "Orders at Amazon.com count toward neither bonus.",
+                 "Rakuten's pages did not all show one number that day; the page a person joins from shows the amount that applies."]
+        src = "Rakuten's refer-a-friend page, store pages and offer terms"
+        after = ""
+        more = (f' The link itself and the joining steps: <a href="{BASE}rakuten-referral-link-december-2026/">Rakuten referral link, December 2026</a>. '
+                f'Where the first $50 earns most: <a href="{BASE}rakuten-cash-back-rates-today-by-store/">Rakuten\'s rate at every store today</a>.')
     else:
         items = ["The bonus is earned by cash back, not by joining. The requirement is a cash back total, so the spending needed depends on the store's rate.",
                  "The bonus terms on BeFrugal's general join form ask for $20 in cash back within one year. BeFrugal's terms say each member's own sign-up bonus terms are in the Bonus Activity section of the account.",
@@ -274,7 +303,8 @@ def _bonus_page(b, c, rows=None):
     host = re.sub(r"^https?://(www[.])?", "", src).rstrip("/")
     said = (f'<p>The sentence the figure was taken from, word for word: "{e(note)}".'
             + (' The page is written for the member who shares a code, so "you" is that member and "your friends" are the new users.'
-               if c["key"] == "fetch" else "") + "</p>") if note else ""
+               if c["key"] == "fetch" else ' The page is written for the member who shares a link, so "they" in its condition is the new member.'
+               if c["key"] == "rakuten" else "") + "</p>") if note else ""
     shown = list(reversed(mine))[:MAX_ROWS]
     none, nocond = "No figure read", "Not stated in the sentence read"
     trs = "".join(f'<tr><td>{_long(x["date"])}</td><td>{e((x["bonus_as_stated"] or "").strip()) or none}</td>'
@@ -308,8 +338,8 @@ def _bonus_page(b, c, rows=None):
           b.dataset_ld(f'{c["program"]} bonus as its public page states it, read daily',
                        "The sign-up or referral bonus and its condition in the words of each program's own public page, one row per program per day.",
                        path, DATA_NAME, mine[0]["date"], day)]
-    ld = b.gen_ld(ld, "more")
-    hub = b.TOPICS["more"]
+    ld = b.gen_ld(ld, c.get("topic", "more"))
+    hub = b.TOPICS[c.get("topic", "more")]
     content = (f'<div class="wrap narrow"><nav class="crumbs" aria-label="Breadcrumb"><a href="{BASE}">Home</a> <span>/</span> '
                f'<a href="{BASE}{hub["slug"]}/">{e(hub["label"])}</a></nav><article class="prose"><h1>{e(title)}</h1>'
                f'<p class="meta"><span>Read {long}</span><span><a href="{BASE}how-we-check-facts/">How we check facts</a></span></p>'
@@ -341,13 +371,16 @@ def _link_in(b, built):
                 line = (f'<p class="readdaily">Read every day: <a href="{b.BASE}{c["path"]}">{html.escape(c["link"])}</a>, '
                         f'the bonus as {html.escape(c["program"])}\'s {c["page"]} states it, with every day\'s reading.</p>')
                 f.write_text(page[:m.end()] + line + page[m.end():])
-    f = b.OUT / HUB_SLUG / "index.html"
-    if built and f.exists():
+    for hubslug in sorted({b.TOPICS[c.get("topic", "more")]["slug"] for c, _ in built}):
+        f = b.OUT / hubslug / "index.html"
+        if not f.exists():
+            continue
         page, mark = f.read_text(), '<div class="qgrid">'
         cards = "".join(
             f'<a class="qcard" href="{b.BASE}{c["path"]}"><span class="tag">Read daily</span><strong>{b.esc(title)}</strong>'
             f'<span class="desc">{b.esc(desc)}</span><span class="more">Read the answer &rarr;</span></a>'
-            for c, (title, s1, desc) in built if f'href="{b.BASE}{c["path"]}"' not in page)
+            for c, (title, s1, desc) in built
+            if b.TOPICS[c.get("topic", "more")]["slug"] == hubslug and f'href="{b.BASE}{c["path"]}"' not in page)
         if mark in page and cards:
             f.write_text(page.replace(mark, mark + cards, 1))
 
