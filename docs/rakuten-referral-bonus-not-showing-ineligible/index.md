@@ -88,7 +88,6 @@ Rakuten's help center, through its Contact Us page; for a missing order behind i
 ## Sources
 
 - [Rakuten: Refer-A-Friend page and offer terms](https://www.rakuten.com/referral), read December 4, 2026
-- [Rakuten: a member's referral link page](https://www.rakuten.com/r/HEYITS1923?eeid=26474)
 - [Rakuten: Referral program terms](https://www.rakuten.com/help/article/referral-program-terms-360002101348)
 - [Rakuten: Refer-a-Friend program FAQ](https://www.rakuten.com/help/article/referafriend-program-faq-360002117087)
 - [Rakuten: Why didn't I earn cash back?](https://www.rakuten.com/help/article/why-didnt-i-earn-cash-back-360036367393)

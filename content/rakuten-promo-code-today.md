@@ -79,7 +79,6 @@ An extra 10% cash back for new members at stores where a Boost is advertised, ca
 
 - [Rakuten: home page](https://www.rakuten.com/), read December 4, 2026
 - [Rakuten: Refer-A-Friend page and offer terms](https://www.rakuten.com/referral)
-- [Rakuten: a member's referral link page](https://www.rakuten.com/r/HEYITS1923?eeid=26474)
 - [Rakuten: Refer-a-Friend program FAQ](https://www.rakuten.com/help/article/referafriend-program-faq-360002117087)
 - [Rakuten: Welcome Bonus terms](https://www.rakuten.com/help/article/welcome-bonus-terms)
 - [Rakuten: Welcome Bonus and new member FAQ](https://www.rakuten.com/help/article/welcome-bonus-new-member-faqs)
