@@ -11,8 +11,6 @@ At midday on December 3, 2026, Rakuten's Omaha Steaks page showed 10% cash back,
 
 This page is information, not financial advice. Rates change daily and, as this one shows, sometimes during the day, so check Omaha Steaks' page on Rakuten when you buy. For this morning's rate at every store this site reads, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
-This site's Rakuten referral link, written out in full (the same link as the button): `https://www.rakuten.com/r/HEYITS1923?eeid=26474`
-
 ## The short version, read December 3, 2026
 
 | Question | What Rakuten's Omaha Steaks page showed |

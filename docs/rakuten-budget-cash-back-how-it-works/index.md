@@ -11,8 +11,6 @@ On December 4, 2026, Rakuten's Budget Rent-A-Car page showed 5% cash back, marke
 
 This page is information, not financial advice. Rates change daily, so check Budget's page on Rakuten on the day you book. For this morning's rate at every store this site reads, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/), and for stores with a raised rate today, [is Rakuten having a sale today](/is-rakuten-having-a-sale-today/).
 
-This site's Rakuten referral link, written out in full (the same link as the button): `https://www.rakuten.com/r/HEYITS1923?eeid=26474`
-
 ## The short version, read December 4, 2026
 
 | Question | What Rakuten's Budget page showed |

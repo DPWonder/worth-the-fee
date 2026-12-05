@@ -8,8 +8,6 @@ On December 4, 2026, Rakuten's LEGO page showed up to 20% cash back, marked "was
 
 This page is information, not financial advice. Rates on Rakuten change daily, so check LEGO's page on Rakuten at the moment you buy. For today's rate at every store this site reads, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/), and for whether any store has a raised rate today, see [is Rakuten having a sale today](/is-rakuten-having-a-sale-today/).
 
-This site's Rakuten referral link, written out in full (the same link as the button): `https://www.rakuten.com/r/HEYITS1923?eeid=26474`
-
 ## The short version, read December 4, 2026
 
 | Question | What Rakuten's LEGO page showed on December 4 |

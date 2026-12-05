@@ -11,8 +11,6 @@ On December 4, 2026, Rakuten's Nautica page showed 4% cash back, marked "was 2%"
 
 This page is information, not financial advice. Rates change daily, so check Nautica's page on Rakuten when you buy. For this morning's rate at every store this site reads, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/), for clothing stores only see [Rakuten clothing cash back today](/rakuten-clothing-cash-back-today/), and for raised rates see [is Rakuten having a sale today](/is-rakuten-having-a-sale-today/).
 
-This site's Rakuten referral link, written out in full (the same link as the button): `https://www.rakuten.com/r/HEYITS1923?eeid=26474`
-
 ## The short version, read December 4, 2026
 
 | Question | What Rakuten's Nautica page showed |

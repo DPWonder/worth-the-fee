@@ -11,8 +11,6 @@ The Rakuten $50 referral bonus offer ends for new sign-ups at 11:59 PM Pacific o
 
 This page is information, not financial advice. The button on this page is this site's own refer-a-friend link. If you join through it and qualify, the person who runs this site also gets a $50 bonus from Rakuten. The offer is for people who do not have a Rakuten account yet; it does nothing for existing members.
 
-This site's Rakuten referral link, written out in full (the same link as the button): `https://www.rakuten.com/r/HEYITS1923?eeid=26474`
-
 ## The dates in the offer terms
 
 | Date | What it is |

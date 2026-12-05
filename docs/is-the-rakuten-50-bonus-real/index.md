@@ -10,8 +10,6 @@ Read again on December 4, 2026: the offer is unchanged. This site's referral lin
 
 This page is information, not financial advice. The button on this page is this site's own refer-a-friend link, and if you join through it and qualify, the person who runs this site also gets a $50 bonus from Rakuten. That is a reason to check the claims here against Rakuten's pages, which are listed at the bottom.
 
-This site's Rakuten referral link, written out in full (the same link as the button): `https://www.rakuten.com/r/HEYITS1923?eeid=26474`
-
 ## What is true and what is not
 
 | Claim you may have seen | What Rakuten's pages said on December 1, 2026 |

@@ -11,8 +11,6 @@ To sign up for Rakuten you give an email address and a password, or you join wit
 
 This page is information, not financial advice. It covers only the joining step, as re-read on Rakuten's own pages on November 29, 2026; no step or number had changed since the last reading. Rakuten's help page says the account can be created at Rakuten.com or in its mobile app. What happens after that is on [how Rakuten works, step by step](/how-does-rakuten-work-step-by-step/), and the costs are on [is Rakuten free](/is-rakuten-free/).
 
-This site's Rakuten referral link, written out in full (the same link as the button): `https://www.rakuten.com/r/HEYITS1923?eeid=26474`
-
 ## What the sign-up asks for
 
 | Item | Needed to join? | What Rakuten's pages say |

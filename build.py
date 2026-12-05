@@ -3206,8 +3206,12 @@ def static_lastmod(paths, before, today):
         # Since 2026-12-04 (outside review 6: 352 of 559 sitemap dates moved in one day while 471 of 498 rates had not):
         # a page counts as changed only when something other than its dates changed. "nid" is the page with every date
         # taken out; an entry written before this has no nid and is compared whole, once.
-        nid = hashlib.sha1(_DATES.sub(b"", _ASK.sub(b"", raw))).hexdigest()  # the reader question box is chrome, not content
-        if e and (e.get("nid") == nid or (not e.get("nid") and e.get("id") == h)):
+        old_nid = hashlib.sha1(_DATES.sub(b"", _ASK.sub(b"", raw))).hexdigest()  # the reader question box is chrome, not content
+        # Since 2026-12-05 (outside audit 7: a cookie-notice edit moved 179 sitemap dates): only <main> counts, so a change to
+        # the header, footer or scripts no longer looks like a changed page. An entry written before this is compared the old way, once.
+        m_ = re.search(rb"<main.*?</main>", raw, re.S)
+        nid = hashlib.sha1(_DATES.sub(b"", _ASK.sub(b"", m_.group(0) if m_ else raw))).hexdigest()
+        if e and (e.get("nid") in (nid, old_nid) or (not e.get("nid") and e.get("id") == h)):
             day = e["date"]
         elif not e and before.get(u + "index.html") == h:
             try:
@@ -3685,7 +3689,7 @@ b.addEventListener('click',function(){{try{{localStorage.setItem('wtf_noga','1')
     urls += [(sl + "/", r[2]) for _, sl, r in stores]
     # A page closed to Google (googlebot noindex) or to everyone is left out of the sitemap: listing it there tells Google
     # "crawl this" and "do not index this" at once (outside audit 7, 2026-12-05: 169 of 568 sitemap URLs were closed pages).
-    # Bing still learns of them from links and from the IndexNow ping publish.sh sends for every changed page.
+    # Bing still learns of them from the links on open pages (they are left out of the IndexNow list too, since that list is built from these URLs).
     def _open(u):
         f = OUT / u / "index.html"
         return not f.exists() or not re.search(r'<meta name="(robots|googlebot)" content="[^"]*noindex', f.read_text())

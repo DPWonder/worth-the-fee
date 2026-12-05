@@ -9,16 +9,16 @@ E037,2026-12-05,content,chatgpt+direct,"Night desk: 2 more in the mould of the C
 E036,2026-12-04,internal-links,direct+chatgpt,"Pulse midnight: on the Amex Platinum, Chase Sapphire and Other cash back sites hubs the dated referral-link pages are the first cards (order only; no card, titl",2026-12-07,running
 E035,2026-12-04,ai,claude+chatgpt,AI desk 11:20 PM: /is-capital-one-shopping-worth-it/ opens with 'Yes' and a figure only we read (Dec 4: Capital One Shopping's rate higher than Rakuten's at 17 ,2026-12-06,running
 E034,2026-12-04,internal-links,chatgpt+direct,"Pulse 9 PM: the Chase Total Checking $400 page and the Chase checking referral page linked, with the offer as read Dec 3, from four Sapphire pages (bonus eligib",2026-12-07,running
-E033,2026-12-04,ai,claude+chatgpt,"AI desk 7 PM: /rakuten-referral-link-december-2026/ (protected; title, address, buttons, first paragraph untouched) gets a 'Yes, there is a Rakuten referral lin",2026-12-05,due
+E033,2026-12-04,ai,claude+chatgpt,"AI desk 7 PM: /rakuten-referral-link-december-2026/ (protected; title, address, buttons, first paragraph untouched) gets a 'Yes, there is a Rakuten referral lin",2026-12-08,extended
 E032,2026-12-04,internal-links,chatgpt+direct,"Pulse 6 PM: the three card referral pages (Amex Platinum, Sapphire Reserve, Sapphire Preferred) linked, with the bonus as read Dec 2, from the pages people land",2026-12-07,running
 E031,2026-12-04,ai,google,Google desk 12-04: pull request 150 on okhosting/awesome-open-data listing the daily Rakuten rate files with a link to /data/ (first link from another site; Goo,2026-12-09,running
 E030,2026-12-04,ai,google+gemini,"Home page gets 'Quick answers': 18 buyer questions, each with its page's own dated one-line answer, a link, and FAQ markup. Why: Google holds 26 pages and decli",2026-12-09,running
 E029,2026-12-04,channel:embed,referral,"New way 3: free embeddable box of today's 10 highest Rakuten rates (/embed/rakuten-top-rates.html, noindex, no referral link, store links tagged utm_source=embe",2026-12-08,running
-E028,2026-12-04,ai,claude+chatgpt,"AI desk: /is-the-rakuten-50-bonus-real/ (protected; title, address, buttons, first paragraph untouched) gets a line under the answer with the offer re-read Dec ",2026-12-05,due
+E028,2026-12-04,ai,claude+chatgpt,"AI desk: /is-the-rakuten-50-bonus-real/ (protected; title, address, buttons, first paragraph untouched) gets a line under the answer with the offer re-read Dec ",2026-12-08,extended
 E027,2026-12-04,ai,chatgpt,"Engine desk (ChatGPT day): /capital-one-shopping-sign-up-bonus/ (the page a ChatGPT sign-up was traced to) now opens with 'Yes, Capital One Shopping has a sign-",2026-12-06,running
 E026,2026-12-04,internal-links,all,"Pulse 3 PM: Capital One Shopping referral page linked from the home page link list, /rakuten-vs-capital-one-shopping/, /rakuten-vs-topcashback-vs-capital-one-sh",2026-12-07,running
 E025,2026-12-04,conversion,chatgpt+bing,"Night desk: mid-page join line ('Not a Rakuten member yet?': the dated $50 offer from links.json, what joining asks for, link to the referral page, button count",2026-12-06,running
-E024,2026-12-04,ai,claude+chatgpt,AI desk: /rakuten-welcome-bonus-vs-referral-bonus/ first sentence now answers 'What's the difference between the Rakuten welcome bonus and the referral bonus?' ,2026-12-05,due
+E024,2026-12-04,ai,claude+chatgpt,AI desk: /rakuten-welcome-bonus-vs-referral-bonus/ first sentence now answers 'What's the difference between the Rakuten welcome bonus and the referral bonus?' ,2026-12-08,extended
 E023,2026-12-04,internal-links,bing+chatgpt,"Home page hero gets a third button: 'New to Rakuten? The $50 referral bonus, read this month' -> /rakuten-referral-link-december-2026/. Why: home is the top lan",2026-12-07,running
 E022,2026-12-04,drop,google,googlebot noindex on 25 generated store pages with 0 GA landings Nov 6-Dec 3 (1-800 Contacts ... JD Sports); Bing and AI readers keep them; gift-season stores k,2026-12-18,running
 E021,2026-12-04,process,all,"Three new desks on schedule: engine owners daily 11:20 (one search/AI engine a day, 10 probes, one change), outreach desk weekdays 9:40 (max 10 letters, Google-",2026-12-11,running
@@ -41,4 +41,4 @@ E005,2026-12-03,technical,bing,IndexNow sent only after GitHub Pages deploy is l
 E004,2026-12-03,drop,social,"Daily posts on Medium, Bluesky, Pinterest stopped",2026-12-10,running
 E003,2026-12-03,new-pages:store,chatgpt,"3 store pages a day (was 1), first stores on Rakuten's raised-rate list with no page",2026-12-07,running
 E002,2026-12-03,new-pages:event,chatgpt,"Morning job writes a dated page for every Rakuten-named December event, Black Friday format",2026-12-07,running
-E001,2026-12-03,answer-format,chatgpt,Rakuten referral link written out in full under the disclosure on the referral page (10:30 AM) and 10 more Rakuten referral pages (11:40 AM),2026-12-05,due
+E001,2026-12-03,answer-format,chatgpt,Rakuten referral link written out in full under the disclosure on the referral page (10:30 AM) and 10 more Rakuten referral pages (11:40 AM),2026-12-05,dropped

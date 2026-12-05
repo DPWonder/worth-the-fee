@@ -11,8 +11,6 @@ On December 3, 2026, Rakuten's Finish Line page showed 8% cash back, marked "was
 
 This page is information, not financial advice. Rates change daily, so check Finish Line's page on Rakuten on the day you buy. For this morning's rate at every store this site reads, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
-This site's Rakuten referral link, written out in full (the same link as the button): `https://www.rakuten.com/r/HEYITS1923?eeid=26474`
-
 ## The short version, read December 3, 2026
 
 | Question | What Rakuten's Finish Line page showed |
