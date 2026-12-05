@@ -28,7 +28,7 @@ def look(htmltext):
 
 
 def built(slug):
-    f = ROOT / "docs" / slug / "index.html"
+    f = ROOT / "docs" / slug / "index.html" if slug else ROOT / "docs" / "index.html"   # "" is the home page
     return f.read_text() if f.exists() else None
 
 
@@ -69,7 +69,7 @@ def main():
         problems += breaches(s, want, built(s), "built")
         if "--live" in args:
             try:
-                h = urllib.request.urlopen(urllib.request.Request(BASE + s + "/", headers={"User-Agent": "guard"}), timeout=20).read().decode()
+                h = urllib.request.urlopen(urllib.request.Request(BASE + (s + "/" if s else ""), headers={"User-Agent": "guard"}), timeout=20).read().decode()
             except Exception as e:
                 problems.append(f"{s}: live page not readable ({e})"); continue
             problems += breaches(s, want, h, "live")

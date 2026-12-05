@@ -26,7 +26,7 @@ grep -q "^$(date +%F)," research/capital-one-shopping-rates.csv 2>/dev/null || .
 .venv/bin/python check.py
 .venv/bin/python build.py
 # The same limit again now that the generators have run: a page a script wrote straight into docs/ counts too.
-[ -f research/private/pages_today.py ] && { .venv/bin/python research/private/pages_today.py >/dev/null || { .venv/bin/python research/private/pages_today.py | tail -1; echo "PAGE LIMIT: with the generated pages, today's new pages are over the limit; nothing published. Hold the generator's new pages for tomorrow (or move unpublished content/ pages to research/private/held-pages/) and publish again. If this publish is a fix for something broken, run it as PAGES_OVER_OK=\"<why>\" ./publish.sh \"<message>\"; the reason is logged for the owner review."; exit 1; }; }
+[ -f research/private/pages_today.py ] && { .venv/bin/python research/private/pages_today.py >/dev/null || { .venv/bin/python research/private/pages_today.py | tail -1; echo "PAGE LIMIT: with the generated pages, today's new pages are over the limit; nothing published. Hold the generator's new pages for tomorrow (or move unpublished content/ pages to research/private/held-pages/) and publish again. A fix to an existing page adds no page and is never blocked by this."; exit 1; }; }
 # Pages people arrive on must keep their title, address, buttons and place in search (research/private/protected.json).
 [ -f research/private/protected.json ] && .venv/bin/python guard.py
 git add -A
