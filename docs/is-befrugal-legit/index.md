@@ -1,10 +1,14 @@
 # Is BeFrugal legit? What its BBB, Trustpilot and payout pages show
 
 Source: https://itsworththefee.com/is-befrugal-legit/
-Facts checked: 2026-12-04
+Facts checked: 2026-12-05
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
 Yes, BeFrugal is a real, working cash back site: on December 4, 2026 the Better Business Bureau's own profile rated it A, listed it as accredited since July 18, 2011, and dated the business to July 1, 2009. Its terms name the owner as Capital Intellect Inc. of Boston, and it pays members on request from $0.01 by PayPal, direct deposit, Venmo or Zelle.
+
+On this site's own readings of December 5, 2026, BeFrugal's headline rate was higher than Rakuten's at 63 of the 78 stores where both showed a percentage, equal at 4 and lower at 11. So it is not only real, it often shows the higher rate; the store-by-store table is on [which cash back site pays most today](/which-cash-back-site-pays-most-today/).
+
+What a new member gets: BeFrugal's refer-a-friend page, read December 5, 2026, said a member referred by link gets "a $10 sign-up bonus once they earn $10 in Cash Back". The link and its rules are on [the BeFrugal referral link, December 2026](/befrugal-referral-link-december-2026/).
 
 This page is information, not financial advice. The button on this page is this site's own refer-a-friend link; what it pays the person who runs this site is stated beside the button.
 
@@ -23,6 +27,20 @@ One figure did not match. BeFrugal's home page shows a BBB rating of A+. The BBB
 
 A complaint count is not a verdict on its own. It depends on how many people use a site, and the BBB page did not say how many complaints were resolved in a way this page could read. The Trustpilot spread is split: most reviews are five stars, and about one in eight is one star.
 
+## Does it really pay more? Our count on December 5, 2026
+
+A site can be real and still pay little. This site reads the headline rate at 100 stores on BeFrugal, Rakuten and Capital One Shopping every morning. On December 5, 2026:
+
+| BeFrugal against Rakuten, 78 stores where both showed a percentage | Stores |
+|---|---|
+| BeFrugal's rate higher | 63 |
+| Same rate | 4 |
+| Rakuten's rate higher | 11 |
+
+Where BeFrugal led by most on flat rates: NordVPN 45% against 20%, Kate Spade 25% against 10%, 1-800-PetMeds 20% against 6%, Bloomingdale's 15% against 2%. Where Rakuten led: Columbia 22% against 9.1%, PetSmart 15% against 7%, FTD 15% against 10%, Target 1% against 0.1%. Counting Capital One Shopping as well, BeFrugal alone showed the highest rate of the three at 67 of the 100 stores.
+
+These are headline rates as each site showed them that morning; some are "up to" rates, they change daily, and a higher rate only counts if the purchase tracks (see "Where it can fall short" below). The daily file is free on [the data page](/data/).
+
 ## What BeFrugal says about itself
 
 These figures come from BeFrugal's own pages, read December 4, 2026. No outside audit of them was found.
@@ -39,7 +57,7 @@ These figures come from BeFrugal's own pages, read December 4, 2026. No outside 
 
 BeFrugal is paid the way other cash back sites are. A store pays it a commission when a member clicks through and buys. BeFrugal's terms say it shares most of that commission with the member as cash back. It charges no fee to join. How the rest of the commission is split is not published.
 
-That is why the rate on a store can change from day to day. On December 4, 2026, its store pages showed 7.5% at Macy's, 7% at Kohl's, 5% at Sephora and 0.1% at Target. Rakuten's store pages showed 6%, 2%, 2% and 1% at the same stores that day. Which site paid more at each store today is on [which cash back site pays most today](/which-cash-back-site-pays-most-today/), and the full comparison is on [BeFrugal vs Rakuten](/befrugal-vs-rakuten/).
+That is why the rate on a store can change from day to day. On December 5, 2026, BeFrugal showed 8% at Macy's, 7.1% at Kohl's, 5% at Sephora and 0.1% at Target. Rakuten showed 8%, 2%, 2% and 1% at the same stores that day. Which site paid more at each store today is on [which cash back site pays most today](/which-cash-back-site-pays-most-today/), and the full comparison is on [BeFrugal vs Rakuten](/befrugal-vs-rakuten/).
 
 ## How you get paid
 
@@ -75,8 +93,8 @@ A missing purchase can be reported after 7 days, and must be reported within 60 
 
 ## Quick answers
 
-**Is BeFrugal a scam?**
-No. On December 4, 2026 the BBB rated it A and listed it as accredited since 2011, and it pays out by PayPal, bank, Venmo, Zelle or check.
+**Is BeFrugal legit or a scam?**
+It is legit. On December 4, 2026 the BBB rated it A and listed it as accredited since 2011, and it pays out by PayPal, bank, Venmo, Zelle or check. On December 5, 2026 its rate was higher than Rakuten's at 63 of 78 stores this site read.
 
 **What is BeFrugal's Trustpilot rating?**
 4.1 from 2,481 reviews, read December 4, 2026; 78% of reviews were five stars and 12% one star.

@@ -79,6 +79,8 @@ BeFrugal's terms say the bonus becomes payable within 30 to 90 days after the pu
 
 BeFrugal's Cash Back FAQ, read December 1, 2026, names another coupon or cash back extension or an ad blocker left on, third-party cookies turned off, Safari on an iPhone handing the visit to the store's app, items in the cart before the click, and contacting the store to change the order. A missing-cash-back inquiry must be sent within 60 days of the purchase.
 
+Is BeFrugal legit? Yes: the BBB rated it A and accredited since 2011 (read December 4, 2026), and on December 5, 2026 its rate was higher than Rakuten's at 63 of the 78 stores this site read on both. The reviews, complaints and payout rules are on [is BeFrugal legit](/is-befrugal-legit/).
+
 ## How it compares with Rakuten's bonus
 
 Rakuten's referral offer, read December 1, 2026, is $50 after qualifying purchases totaling $50 within 90 days. Rakuten counts spending; BeFrugal counts cash back earned. See [what counts as a qualifying purchase at Rakuten](/rakuten-bonus-qualifying-purchase-what-counts/).
