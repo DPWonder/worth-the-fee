@@ -86,6 +86,8 @@ Rakuten's referral offer, read December 1, 2026, is $50 after qualifying purchas
 - Anyone whose planned shopping is mainly at the excluded services, such as grocery delivery or a phone plan.
 - Anyone who would spend $100 to $400 on things they do not need in order to collect $10.
 
+The same question for a receipt app, read December 5, 2026: [does Fetch have a sign-up bonus](/does-fetch-have-a-sign-up-bonus/).
+
 ## Quick answers
 
 **How much is the BeFrugal sign-up bonus?**

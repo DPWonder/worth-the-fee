@@ -44,6 +44,8 @@ Rakuten's post says there is nothing new to learn: open Rakuten in its app, brow
 
 The five brands are the only ones the post names. For every other store, the daily readings are here: [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/), [stores at their highest rate today](/rakuten-stores-at-highest-rate-today/) and [is Rakuten having a sale today](/is-rakuten-having-a-sale-today/). How rates moved after Cyber Monday: [Rakuten rates after Cyber Monday](/rakuten-rates-after-cyber-monday-2026/).
 
+Running on December 5, 2026 alongside it: [Rakuten Triple Cash Back](/rakuten-triple-cash-back-december-2026/), 42 stores at three times their usual rate.
+
 ## Quick answers
 
 **What is the Rakuten Big Deal Reveal brand today?**

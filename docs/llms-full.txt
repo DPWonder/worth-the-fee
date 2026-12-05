@@ -8022,6 +8022,8 @@ Rakuten's referral offer, read December 1, 2026, is $50 after qualifying purchas
 - Anyone whose planned shopping is mainly at the excluded services, such as grocery delivery or a phone plan.
 - Anyone who would spend $100 to $400 on things they do not need in order to collect $10.
 
+The same question for a receipt app, read December 5, 2026: [does Fetch have a sign-up bonus](/does-fetch-have-a-sign-up-bonus/).
+
 ## Quick answers
 
 **How much is the BeFrugal sign-up bonus?**
@@ -8714,6 +8716,8 @@ Ibotta, the other receipt app, pays on items you add to a list before shopping, 
 - Skip Fetch eReceipts if you do not want to give an app access to your email or Amazon account; paper receipts still work without it.
 - Skip Rakuten's in-store side if you do not want a card network reporting purchases at participating stores to Rakuten.
 - Skip both if a small balance would sit unused: Fetch points expire after 90 quiet days, and Rakuten charges $5 a month after a year with no shopping trip.
+
+Whether Fetch has a sign-up bonus at all, with the December 5, 2026 reading and what 2,000 points can buy: [does Fetch have a sign-up bonus](/does-fetch-have-a-sign-up-bonus/).
 
 ## Quick answers
 
@@ -14060,6 +14064,134 @@ The card will not pay for damage to a Turo car. Without a plan, Turo says you ow
 
 ---
 
+# Does Fetch have a sign-up bonus? Yes: about 2,000 points with a code (December 2026)
+
+Source: https://itsworththefee.com/does-fetch-have-a-sign-up-bonus/
+Facts checked: 2026-12-05
+Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
+
+Yes. On December 5, 2026, Fetch's own referral guide said a new user who joins with a member's referral code and snaps a first receipt typically gets 2,000 points, sometimes more during promotions. The bonus comes only through a referral code entered before the first receipt; Fetch's pages read that day showed no separate welcome bonus for joining without one.
+
+This page is information, not financial advice. QMPXUT is this site's own Fetch referral code; if you enter it and snap your first receipt, the person who runs this site also gets points from Fetch.
+
+## The answer in one table
+
+Read on December 5, 2026 from Fetch's referral guide, its FAQ and its terms of service.
+
+| Question | What Fetch's pages said on December 5, 2026 | Where |
+|---|---|---|
+| Is there a sign-up bonus? | Yes, through a referral code or link | Referral guide |
+| How many points? | "Typically" 2,000 for the new user, and the same for the member who shared the code | Referral guide |
+| Can it be more? | Yes, the guide says special promotions often pay more per referral | Referral guide |
+| What do you have to do? | Join with the code, then snap your first receipt | Referral guide |
+| When must the code go in? | Before the first receipt is snapped or scanned | FAQ |
+| Does a link enter the code for you? | Not always: the FAQ says the code may need to be typed in by hand even after using a link | FAQ |
+| Who qualifies? | A new user only; current users and inactive former users do not | Terms, section 12 |
+| Can Fetch take the points back? | Yes, it may decline or rescind referral points and may end the program | Terms, section 12 |
+| When do points arrive? | Automatically, once the new user's first receipt is in | Referral guide |
+| Is a sign-up bonus without a code shown? | None was shown on the pages read | Referral guide, FAQ |
+
+The amount is not fixed. The guide's word is "typically", and the app shows the number on the day you join. This site did not read the number inside the app on December 5, 2026, so the in-app amount for that day is not confirmed.
+
+## How the bonus compares with the other programs' sign-up offers
+
+Fetch is a receipt app, not a cash back site, so its bonus is points, not dollars. The other programs this site follows were read on their own pages; the dates are in each row.
+
+| Program | Sign-up offer as read | What you must do | Paid as |
+|---|---|---|---|
+| Fetch | Typically 2,000 points (December 5, 2026) | Enter a code before the first receipt, then snap one receipt | Fetch points |
+| Capital One Shopping | $80 referral bonus on the offer page (December 4, 2026) | Install the extension within 7 days, spend $10 within 30 days | Shopping Rewards for gift cards |
+| BeFrugal | $10 (December 5, 2026, refer-a-friend page) | Earn $10 in cash back when referred | Cash back balance |
+| Rakuten | $50 (December 5, 2026, referral page) | Qualifying purchases totaling $50 within 90 days of joining | Cash back or Amex points |
+
+All four sign-up offers side by side, with the newest readings, are on [cash back sign-up bonuses compared](/cash-back-sign-up-bonuses-compared/). The Capital One Shopping row in detail is on [the Capital One Shopping sign-up bonus](/capital-one-shopping-sign-up-bonus/), and BeFrugal's on [how the BeFrugal sign-up bonus works](/befrugal-sign-up-bonus-how-it-works/).
+
+The main difference is the step you must take. Fetch asks for one receipt of any eligible purchase. The cash back sites ask for a purchase made through their own link or extension. Fetch's step is the smallest of the four, and its bonus is also the one whose dollar value is least clear, which is the next section.
+
+## What 2,000 points can buy
+
+Fetch's FAQ, read on December 5, 2026, sets these rules for spending points:
+
+| Rule | What the FAQ said |
+|---|---|
+| Minimum for most rewards | 3,000 points |
+| First redemption | Only $10, $25 and $50 rewards are offered until you have redeemed 3,000 or more points once |
+| After the first redemption | $3 and $5 rewards open up |
+| How rewards are picked | In the Rewards tab, by tapping the dollar value you want |
+
+So 2,000 points on their own are below the 3,000-point minimum, and a first reward has to be a $10 one or larger. How many points a $10 reward costs was not stated on the pages read on December 5, 2026, so the dollar value of 2,000 points is not confirmed here. The Rewards tab in the app shows the price of each reward.
+
+What this means in practice: the sign-up points are a head start, not a reward you can spend on day one. You keep snapping receipts until the balance reaches the price of a first $10 reward.
+
+## The rules that can cost you the bonus
+
+Fetch's pages, read on December 5, 2026, name four ways to lose it:
+
+1. **Snapping a receipt first.** The FAQ says that once the first receipt is snapped or scanned, a referral code can no longer be entered. This is the most common way to miss it.
+2. **Trusting the link.** The FAQ says the code may still need to be typed by hand even when the app was downloaded through a referral link. Look for the code field before the first receipt.
+3. **Not being new.** The terms say current users and inactive former users do not count as new users for the referral program.
+4. **Several accounts.** The terms say referrals to made-up people or to several accounts for one person are void.
+
+If you skipped the code screen when you joined, the FAQ says you can still add one under the Me tab, in Refer a friend, as long as no receipt has gone in.
+
+## Keeping the points once you have them
+
+Two lines in the FAQ, read the same day, decide whether the points last:
+
+| Rule | What the FAQ said |
+|---|---|
+| Points expire | If the account has no activity for 90 days |
+| What counts as activity | A receipt submission, a reward redemption or a use of Fetch's GoodRx feature |
+| Warning before expiry | Fetch emails and texts before points expire |
+| Paper receipt age limit | Must be snapped within 14 days of the checkout date |
+| Getting back in | An inactive account is reactivated by logging in and scanning a receipt |
+
+A person who joins for the bonus and then stops using the app for three months loses the points.
+
+## Steps in order
+
+1. Install Fetch from the App Store or Google Play.
+2. When the app asks for a referral code, type the member's code. If you came through a link, check that the code is filled in.
+3. Do not snap anything before the code is in. If you skipped the screen, add it under Me, then Refer a friend.
+4. Snap one receipt from a purchase in the last 14 days.
+5. The guide says the referral points arrive automatically once that first receipt is in.
+6. Keep using the app at least once every 90 days so the points do not expire.
+
+## Fetch and a cash back site on the same purchase
+
+Fetch reads the receipt after the purchase; a cash back site tracks the click before it. They do not compete for the same step, which is set out on [can you use Fetch and Rakuten on the same purchase](/can-you-use-fetch-and-rakuten-on-the-same-purchase/). That page also covers which receipts Fetch accepts from online orders.
+
+## Who should skip it
+
+- You already have a Fetch account, or had one and let it go inactive. The terms say you are not a new user.
+- You have already snapped a receipt. The code can no longer be added.
+- You want cash on day one. 2,000 points are below Fetch's 3,000-point minimum for most rewards, and a first reward must be $10 or more.
+- You will not open the app at least every 90 days. Points expire after 90 days with no activity.
+- You keep few paper receipts and do not want to connect an email account. Points come from receipts.
+
+## Where this code is listed
+
+The code itself, with the steps to enter it, is on [the Fetch referral code, December 2026](/fetch-referral-code-december-2026/). How the referral program works in more detail, including what happens to the member who shared the code, is on [how a Fetch referral code works](/fetch-referral-code-how-it-works/).
+
+## Quick answers
+
+**Does Fetch give a sign-up bonus without a referral code?**
+None was shown on Fetch's referral guide or FAQ on December 5, 2026. The bonus described there comes through a member's code.
+
+**How many points is the Fetch sign-up bonus?**
+Fetch's guide, read December 5, 2026, says typically 2,000 points, sometimes more during promotions. The app shows the amount on the day you join.
+
+**Can I add a Fetch referral code after joining?**
+Yes, under Me and then Refer a friend, but only before your first receipt is snapped or scanned.
+
+## Sources
+
+- [Fetch: the referral guide (Fetch with Friends)](https://fetch.com/the-ultimate-fetch-referral-guide)
+- [Fetch: FAQ](https://fetch.com/faq)
+- [Fetch: terms of service](https://fetch.com/terms-of-service)
+
+---
+
 # Does Rakuten cash back expire? The inactive account rule
 
 Source: https://itsworththefee.com/does-rakuten-cash-back-expire/
@@ -14539,6 +14671,8 @@ A bonus is paid once. Rates are paid on every order, so over a year the site wit
 - Anyone joining after December 31, 2026, unless the page then shows a new date.
 - Anyone who would buy things only to reach the $10 in cash back.
 
+The same question for a receipt app, read December 5, 2026: [does Fetch have a sign-up bonus](/does-fetch-have-a-sign-up-bonus/).
+
 ## Quick answers
 
 **Does TopCashback have a sign-up bonus?**
@@ -14619,6 +14753,8 @@ Five programs, read the same day, are side by side on [cash back sign-up bonuses
 
 The rules in more detail are on [how a Fetch referral code works](/fetch-referral-code-how-it-works/).
 
+Whether Fetch has a sign-up bonus at all, with the December 5, 2026 reading and what 2,000 points can buy: [does Fetch have a sign-up bonus](/does-fetch-have-a-sign-up-bonus/).
+
 ## Quick answers
 
 **What is a Fetch referral code for December 2026?**
@@ -14684,6 +14820,8 @@ This site has not confirmed a dollar value from Fetch's own pages. Points are tr
 ## How this compares with a cash back portal
 
 Fetch pays points on receipts after you shop anywhere. A portal such as Rakuten pays a percentage when you start an online order from its site, and its new-member bonus is larger: see [how the Rakuten $50 bonus works](/is-the-rakuten-50-bonus-real/). The two can be used on the same purchase, because one tracks the click and the other reads the receipt.
+
+Whether Fetch has a sign-up bonus at all, with the December 5, 2026 reading and what 2,000 points can buy: [does Fetch have a sign-up bonus](/does-fetch-have-a-sign-up-bonus/).
 
 ## Quick answers
 
@@ -19523,6 +19661,8 @@ The full side-by-side pages are [Rakuten vs Capital One Shopping](/rakuten-vs-ca
 - You are buying before a store's announced day: on December 3, LEGO, Columbia and iHerb were at their base rate on Rakuten.
 - You want one site only: these readings change daily, and only one site can track an order.
 
+Running on December 5, 2026 alongside it: [Rakuten Triple Cash Back](/rakuten-triple-cash-back-december-2026/), 42 stores at three times their usual rate.
+
 ## Quick answers
 
 **Which site paid the most at Under Armour on December 3, 2026?**
@@ -21524,59 +21664,66 @@ Stores at their highest rate today: https://itsworththefee.com/rakuten-stores-at
 # Rakuten Christmas cash back 2026: which stores are up?
 
 Source: https://itsworththefee.com/rakuten-christmas-cash-back-2026/
-Facts checked: 2026-12-04
+Facts checked: 2026-12-05
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-As of December 4, 2026, Rakuten has not announced a Christmas cash back event: no Christmas page or Christmas store list was on rakuten.com, and the event running is the Holiday Big Deal Reveal, Part 2, from December 2 to 6. Of the stores this site tracks, 6 had a higher Rakuten rate on the morning of December 4 than on December 3, led by LEGO at up to 20%.
+As of December 5, 2026, Rakuten has not announced a Christmas cash back event: rakuten.com/christmas still returns "page not found". Two events are running instead: [Triple Cash Back](/rakuten-triple-cash-back-december-2026/), with 42 stores at three times their usual rate on December 5, and the Holiday Big Deal Reveal, Part 2 (December 2 to 6). Of the stores this site tracks, 30 had a higher Rakuten rate on the morning of December 5 than on December 4, led by Columbia at 22%.
 
 This page is read again each day until Christmas, with the date of each reading. Every store's rate today: [is Rakuten having a sale today](/is-rakuten-having-a-sale-today/). Whether another cash back site pays more at a store: [which cash back site pays most today](/which-cash-back-site-pays-most-today/).
 
 This page is information, not financial advice. Rates change daily; the rate on the store's Rakuten page when you buy is the one that counts.
 
-## What Rakuten's pages show on December 4, 2026
+## What Rakuten's pages show on December 5, 2026
 
-- **Christmas event:** not announced. rakuten.com/christmas returned Rakuten's "page not found" page, and no Christmas offer appeared on the home page or the promotions page. **Not confirmed:** whether Rakuten will run a Christmas event this year.
-- **Holiday Gifts page:** Rakuten's seasonal "Holiday Gifts" page lists gift picks at the day's rates, such as kate spade outlet at 15% (was 2%) and Carter's at 6% (was 2%). It names no event or end date.
+- **Christmas event:** not announced. rakuten.com/christmas returned Rakuten's "page not found" page again on December 5, and no Christmas offer appeared on the home page or the promotions page. **Not confirmed:** whether Rakuten will run a Christmas event this year.
+- **Holiday Gifts page:** Rakuten's seasonal "Holiday Gifts" page lists gift picks at the day's rates, such as kate spade outlet at 17% (was 2%), Foot Locker at 9% (was 3%) and Carter's at 6% (was 2%) on December 5. It names no event or end date.
 - **Holiday Big Deal Reveal, Part 2:** Rakuten's blog lists one brand a day from December 2 to 6: Neiman Marcus up to 20%, Under Armour 20%, LEGO up to 20% on December 4, Columbia 22% on December 5 and iHerb 20% on December 6. Details: [the Big Deal Reveal, one brand a day](/rakuten-holiday-big-deal-reveal-part-2-2026/).
-- **Raised rates:** Rakuten's promotions page, headed "Extra Cash Back stores," showed 20 stores at 10% or more on December 4, 9 of them at 15% or more.
+- **Triple Cash Back:** on December 5 Rakuten's promotions page was headed "Triple Cash Back stores" (on December 4 it read "Extra Cash Back stores"). It listed 60 raised stores, 42 of them at exactly three times the usual rate. No end date was shown. Details: [Rakuten Triple Cash Back, December 2026](/rakuten-triple-cash-back-december-2026/).
 
-## Stores whose Rakuten rate rose, December 3 to December 4
+## Stores whose Rakuten rate rose, December 4 to December 5
 
-This site reads the headline rate on about 500 Rakuten store pages each morning. Comparing the two newest readings, early on the mornings of December 3 and December 4, 411 stores showed a percentage rate both days: 6 rose, 7 fell and 398 did not change. Stores paying a fixed dollar amount did not change.
+This site reads the headline rate on about 500 Rakuten store pages each morning. Comparing the readings early on December 4 and December 5, 411 stores showed a percentage rate both days: 30 rose, 17 fell and 364 did not change. The ten largest rises:
 
-| Store | December 3 | December 4 |
+| Store | December 4 | December 5 |
 |---|---|---|
-| LEGO | Up to 2.5% | Up to 20% |
-| Omaha Steaks | 4% | 10% |
-| PetSmart | 10% | 15% |
-| Avis | 2.5% | 5% |
-| Budget | 2.5% | 5% |
-| Nautica | 2% | 4% |
+| Columbia | 2% | 22% |
+| Mixbook | 4% | 12% |
+| Sixt | 4% | 12% |
+| Solo Stove | 3.5% | 10.5% |
+| Dermstore | 6% | 10% |
+| Backcountry | 3% | 9% |
+| JD Sports | 3% | 9% |
+| Champs Sports | 3% | 9% |
+| Hydro Flask | 3% | 9% |
+| Bass Pro Shops | 3% | 9% |
 
-LEGO, PetSmart, Avis and Nautica were read again at 10 AM PT on December 4 and showed the same rates. LEGO's rise is its Big Deal Reveal day.
+Most of these are Triple Cash Back rates; Columbia's is its Big Deal Reveal day. Among gift stores, Kay Jewelers (4% to 6%), Zales and Jared (2% to 6%), Dyson (1% to 6%) and Macy's (6% to 8%) also rose. Visible, a phone plan paid as a fixed amount, went from $20 to $60.
 
 ## Stores that fell the same morning
 
-| Store | December 3 | December 4 |
+| Store | December 4 | December 5 |
 |---|---|---|
-| AliExpress | 18% | 2% |
-| Under Armour | 20% | 10% |
-| Godiva | 10% | 2.5% |
-| Sam's Club | Up to 8% | 2% |
-| Nike | 6% | 4% |
-| True Religion | 4% | 2% |
-| Sperry | 4% | 3% |
+| NordVPN | 95% | 20% |
+| McAfee | 70% | 30% |
+| LEGO | Up to 20% | Up to 2.5% |
+| Golf Galaxy | 10% | 2% |
+| Under Armour | 10% | 6% |
+| LG | 10% | 5% |
+| Finish Line | 8% | 2% |
+| Steve Madden | 6% | 3% |
+| Hey Dude | 6% | 3% |
+| StubHub | 5% | 2% |
 
-Under Armour's 20% was its Big Deal Reveal day, December 3. Clarks and Sharper Image showed a rate on December 3 and no cash back on December 4.
+LEGO's up to 20% was its Big Deal Reveal day, December 4. The December 3 to 4 readings, kept as a record: LEGO rose from up to 2.5% to up to 20%, Omaha Steaks from 4% to 10% and PetSmart from 10% to 15%, while AliExpress fell from 18% to 2% and Under Armour from 20% to 10%.
 
 ## Key dates
 
 | Date | What |
 |---|---|
 | Friday, December 4 | LEGO's Big Deal Reveal day |
-| Saturday, December 5 | Columbia's Big Deal Reveal day |
+| Saturday, December 5 | Columbia's Big Deal Reveal day (22% read that morning); Triple Cash Back on Rakuten's promotions page |
 | Sunday, December 6 | iHerb's day; the Big Deal Reveal, Part 2 ends |
-| Monday, December 14 | Green Monday; no Rakuten event announced as of December 4 ([Green Monday readings](/rakuten-green-monday-cash-back-2026/)) |
+| Monday, December 14 | Green Monday; Rakuten's blog confirms the date, no Rakuten rate boost announced as of December 5 ([Green Monday readings](/rakuten-green-monday-cash-back-2026/)) |
 | Thursday, December 17 | USPS recommended send-by date for Ground Advantage and First-Class Mail, lower 48 states |
 | Friday, December 18 | USPS recommended send-by date for Priority Mail, lower 48 states |
 | Saturday, December 19 | USPS recommended send-by date for Priority Mail Express, lower 48 states |
@@ -21596,17 +21743,18 @@ Rakuten's help center says online cash back typically takes 3 to 14 weeks to be 
 ## Quick answers
 
 **Is Rakuten doing a Christmas cash back event in 2026?**
-Not announced as of December 4, 2026. The event running is the Holiday Big Deal Reveal, Part 2, December 2 to 6.
+Not announced as of December 5, 2026. Running instead: Triple Cash Back (42 stores at 3x on December 5) and the Holiday Big Deal Reveal, Part 2, December 2 to 6.
 
-**Which Rakuten stores went up on December 4, 2026?**
-LEGO (up to 20%), Omaha Steaks (10%), PetSmart (15%), Avis (5%), Budget (5%) and Nautica (4%), against the December 3 reading.
+**Which Rakuten stores went up on December 5, 2026?**
+30 tracked stores, led by Columbia (22%), Mixbook and Sixt (12%), Solo Stove (10.5%) and Dermstore (10%), against the December 4 reading.
 
 **When should I ship Christmas gifts by USPS?**
 USPS recommends December 17 for Ground Advantage, December 18 for Priority Mail and December 19 for Priority Mail Express, within the lower 48 states.
 
 ## Sources
 
-- [Rakuten: home page](https://www.rakuten.com/), read December 4, 2026
+- [Rakuten: home page](https://www.rakuten.com/), read December 4 and 5, 2026
+- [Rakuten: Triple Cash Back page](https://www.rakuten.com/triple-cash-back), read December 5, 2026
 - [Rakuten: Holiday Gifts page](https://www.rakuten.com/gifts-flowers-parties/holiday-gifting)
 - [Rakuten: Promotions page](https://www.rakuten.com/f/promotion)
 - [Rakuten blog: Holiday Big Deal Reveal, Part 2](https://www.rakuten.com/blog/holiday-big-deal-reveal-2026-part-2/)
@@ -23922,39 +24070,43 @@ Usually not. Most golf listings exclude gift cards.
 # Rakuten Green Monday cash back 2026: is there a boost on December 14?
 
 Source: https://itsworththefee.com/rakuten-green-monday-cash-back-2026/
-Facts checked: 2026-12-04
+Facts checked: 2026-12-05
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-Green Monday 2026 is Monday, December 14, and as of the morning of December 4, 2026, Rakuten has not announced a Green Monday cash back event for this year. Its Green Monday page (rakuten.com/green-monday) still carries its 2024 title and the line that 2024 deals started on December 9; the store rates on it are the ordinary ones of the day, such as LG Electronics 10% (was 5%) and Chewy 4% (was 2%).
+Green Monday 2026 is Monday, December 14, and as of the morning of December 5, 2026, Rakuten has not announced Green Monday rates for this year. Its Green Monday page (rakuten.com/green-monday) now carries the line "Green Monday is coming soon!" above its deals but still shows its 2024 title, no 2026 date, no store count and no end time. The rates on it are the day's raised rates, such as adidas up to 8% (was 2%), Chewy 6% (was 2%) and HSN 6% (was 2%).
 
 This page is read again each morning until December 14, with the date of each reading. Today's rates at every store: [is Rakuten having a sale today](/is-rakuten-having-a-sale-today/) and [Rakuten cash back rates today, by store](/rakuten-cash-back-rates-today-by-store/). Running now: [Rakuten's holiday Big Deal Reveal, one brand a day](/rakuten-holiday-big-deal-reveal-part-2-2026/).
 
 This page is information, not financial advice. Rates change daily, so the rate on the store's Rakuten page when you buy is the one that counts.
 
-## What is known on December 4, 2026
+## What is known on December 5, 2026
 
 - The date: Rakuten's page says Green Monday "takes place on the second Monday of December every year". In 2026 that is Monday, December 14.
-- No 2026 Green Monday rates, store list or end time are on Rakuten's site yet. **Not confirmed:** whether Rakuten will raise rates for Green Monday this year.
+- Rakuten's blog post "Green Monday 2026: How to Shop the Last Big Sale Before the Holidays", dated December 4, 2026, gives the date as Monday, December 14 and suggests stores to shop, but announces no raised rates or store count.
+- On December 5, 2026 Rakuten's Green Monday page showed the line "Green Monday is coming soon!". No 2026 Green Monday rates, store list or end time are on Rakuten's site yet. **Not confirmed:** whether Rakuten will raise rates for Green Monday this year.
 - On Cyber Monday, November 30, Rakuten showed 15% at 600+ stores, announced on its own event page that morning: [the Cyber Monday readings](/rakuten-cyber-monday-cash-back-2026/). A Green Monday boost, if there is one, would show the same way, so this page will say so on the morning it appears.
 
-## Rates on Rakuten's Green Monday page, December 4, 2026
+## Rates on Rakuten's Green Monday page, December 5, 2026
 
-Read signed out. "Was" is Rakuten's label for the usual rate; a dash means no "was" rate was shown.
+Read signed out at about 6:30 AM Pacific. "Was" is Rakuten's label for the usual rate; a dash means no "was" rate was shown. The December 4 column is the reading of the day before, so a change shows at a glance.
 
-| Store | Cash back | Was |
-|---|---|---|
-| LG Electronics | 10% | 5% |
-| Chewy | 4% | 2% |
-| adidas | Up to 4% | 2% |
-| Giftcards.com | 3% | 1% |
-| Sam's Club | 2% | 1% |
-| Celebrity Cruises | 4% | 2% |
-| EyeBuyDirect.com | Up to 5% | - |
-| Mattress Firm | Up to 4% | - |
-| Crocs | 3% | - |
-| HSN | 2% | - |
-| The North Face | 2% | - |
-| Lowe's | 1% | - |
+| Store | Cash back, December 5 | Was | December 4 |
+|---|---|---|---|
+| adidas | Up to 8% | 2% | Up to 4% |
+| Chewy | 6% | 2% | 4% |
+| HSN | 6% | 2% | 2% |
+| LG Electronics | 5% | - | 10% |
+| EyeBuyDirect.com | Up to 5% | - | Up to 5% |
+| Mattress Firm | Up to 4% | - | Up to 4% |
+| Giftcards.com | 3% | 1% | 3% |
+| Crocs | 3% | - | 3% |
+| Celebrity Cruises | 2% | - | 4% |
+| The North Face | 2% | - | 2% |
+| Lowe's | 1% | - | 1% |
+| Total Wireless | $12.50 | - | not listed |
+| Sam's Club | not listed | - | 2% |
+
+Three stores rose overnight (adidas, Chewy, HSN) and two fell (LG Electronics from 10% to 5%, Celebrity Cruises from 4% to 2%). These are the day's ordinary raised rates, not a Green Monday event: Rakuten's page labels none of them as Green Monday rates.
 
 ## Is another cash back site paying more at these stores?
 
@@ -23970,14 +24122,15 @@ A new member who joins through a referral link and spends the amount Rakuten's o
 Monday, December 14, 2026, the second Monday of December.
 
 **Is Rakuten doing double cash back on Green Monday 2026?**
-Not announced as of December 4, 2026. Rakuten's Green Monday page still shows its 2024 wording; this page is re-read each morning until December 14.
+Not announced as of December 5, 2026. Rakuten's Green Monday page now says "Green Monday is coming soon!" but shows no 2026 rates; this page is re-read each morning until December 14.
 
 **Do I need to do anything different to earn on Green Monday?**
 No. Earning works as on any other day: start from the store's Rakuten page or the Rakuten button, and the rate shown when you buy is the one that counts.
 
 ## Sources
 
-- [Rakuten: Green Monday](https://www.rakuten.com/green-monday), read December 4, 2026
+- [Rakuten: Green Monday](https://www.rakuten.com/green-monday), read December 4 and December 5, 2026
+- [Rakuten blog: Green Monday 2026](https://www.rakuten.com/blog/green-monday-deals/), dated December 4, 2026, read December 5
 - [Rakuten: Cyber Monday](https://www.rakuten.com/cyber-monday)
 
 ---
@@ -24348,6 +24501,8 @@ Rakuten's post says there is nothing new to learn: open Rakuten in its app, brow
 ## If you want a different store
 
 The five brands are the only ones the post names. For every other store, the daily readings are here: [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/), [stores at their highest rate today](/rakuten-stores-at-highest-rate-today/) and [is Rakuten having a sale today](/is-rakuten-having-a-sale-today/). How rates moved after Cyber Monday: [Rakuten rates after Cyber Monday](/rakuten-rates-after-cyber-monday-2026/).
+
+Running on December 5, 2026 alongside it: [Rakuten Triple Cash Back](/rakuten-triple-cash-back-december-2026/), 42 stores at three times their usual rate.
 
 ## Quick answers
 
@@ -28498,14 +28653,14 @@ Stores at their highest rate today: https://itsworththefee.com/rakuten-stores-at
 # Is there a Rakuten promo code today? New members, existing members, and why the bonus amounts differ
 
 Source: https://itsworththefee.com/rakuten-promo-code-today/
-Facts checked: 2026-12-04
+Facts checked: 2026-12-05
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-No: on December 4, 2026, Rakuten's own pages, read signed out, showed no promo code to type in for joining or for a bonus. A new member's bonus comes from how the account is opened: a member's referral link showed $50 after $50 of purchases, while Rakuten's own pages showed a welcome bonus of $10, $20 or an extra 10% cash back, depending on the page.
+No: on December 5, 2026, Rakuten's own pages, read signed out at about 6:45 AM Pacific, showed no promo code to type in for joining or for a bonus. A new member's bonus comes from how the account is opened: a member's referral link showed $50 after $50 of purchases, while Rakuten's own pages showed a welcome bonus of $10, $20 or an extra 10% cash back, depending on the page.
 
 This page is information, not financial advice. The button on this page is this site's own refer-a-friend link; if you join through it and qualify, this site also gets a $50 Referral Bonus from Rakuten. Offers change, and the page you join from shows the one that applies to you.
 
-## What each kind of member can get, December 4, 2026
+## What each kind of member can get, December 5, 2026
 
 | Who | What Rakuten's pages showed | What it asks | Promo code needed? |
 |---|---|---|---|
@@ -28522,8 +28677,8 @@ The referral offer shown runs from 12:00 AM PT October 1 to 11:59 PM PT December
 Rakuten runs several sign-up offers at once, and each page shows its own:
 
 - **The $50** is the referral offer. On December 4 the referral link page read "Your friend invites you to join and get a $50 bonus when you spend $50." Rakuten's own Refer-A-Friend page showed $50 too.
-- **The $10 and $20** are the standard Welcome Bonus. The home page and the Best Buy store page described "a $10 Welcome Bonus" in their page descriptions, while text built into the same pages said "a $20 Welcome Bonus when you spend $25." Which of the two a given visitor sees is not confirmed.
-- **The extra 10%** is the Boost Bonus, shown on the home page as "an extra 10% Cash Back as your welcome reward. Earn up to an extra $50!"
+- **The $10 and $20** are the standard Welcome Bonus. On December 5, 2026 the home page's join banner text still read "a $20 Welcome Bonus when you spend $25", and its page description named "an extra 10% Cash Back boost" instead of a dollar amount. On December 4 the home page and the Best Buy store page described "a $10 Welcome Bonus" in their page descriptions, while text built into the same pages said "a $20 Welcome Bonus when you spend $25." Which of the two a given visitor sees is not confirmed.
+- **The extra 10%** is the Boost Bonus, shown on the home page on December 4 and again on December 5 as "an extra 10% Cash Back as your welcome reward. Earn up to an extra $50!"
 - **A $30 amount** still appears in the referral page's share-message text: "get $30 after you spend $30." The offer terms on the same page name $50.
 
 **A $40 bonus:** not found on any Rakuten page read on December 4, 2026, so not confirmed. Rakuten's referral FAQ says amounts "are subject to change from time to time" and that the new member gets the bonus that was available on the day of sign-up, so a page showing another number may be from a different day or a different offer. The amount on the page you join from is the one to go by.
@@ -28561,7 +28716,7 @@ Rakuten's terms say "Each person is limited to one Account." An existing member 
 ## Quick answers
 
 **Is there a Rakuten promo code for new members today?**
-No code is needed or shown on Rakuten's pages as read December 4, 2026. A member's referral link showed $50 after $50 of purchases; Rakuten's own pages showed a $10 or $20 welcome bonus, or an extra 10% up to $50.
+No code is needed or shown on Rakuten's pages as read December 5, 2026. A member's referral link showed $50 after $50 of purchases; Rakuten's own pages showed a $10 or $20 welcome bonus, or an extra 10% up to $50.
 
 **Can existing Rakuten members get a sign-up bonus?**
 No. Rakuten's bonus terms say only new members are eligible, and each person is limited to one account.
@@ -28571,7 +28726,7 @@ An extra 10% cash back for new members at stores where a Boost is advertised, ca
 
 ## Sources
 
-- [Rakuten: home page](https://www.rakuten.com/), read December 4, 2026
+- [Rakuten: home page](https://www.rakuten.com/), read December 4 and 5, 2026
 - [Rakuten: Refer-A-Friend page and offer terms](https://www.rakuten.com/referral)
 - [Rakuten: Refer-a-Friend program FAQ](https://www.rakuten.com/help/article/referafriend-program-faq-360002117087)
 - [Rakuten: Welcome Bonus terms](https://www.rakuten.com/help/article/welcome-bonus-terms)
@@ -31293,6 +31448,163 @@ After the stay. Store pages said within a week after travel for Expedia and with
 - [Rakuten: Marriott.com](https://www.rakuten.com/shop/marriotthotelsandresorts)
 - [Rakuten: How cash back on travel works](https://www.rakuten.com/help/article/how-cash-back-on-travel-works-360002117527)
 - [Worth the Fee: Rakuten rate readings (CSV)](https://itsworththefee.com/data/rakuten-rates.csv)
+
+---
+
+# Rakuten Triple Cash Back, December 5, 2026: 42 stores at 3x, which ones
+
+Source: https://itsworththefee.com/rakuten-triple-cash-back-december-2026/
+Facts checked: 2026-12-05
+Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
+
+Yes, Rakuten is running Triple Cash Back on December 5, 2026: at 6:40 AM Pacific its promotions page was headed "Triple Cash Back stores", and of the 60 stores it listed with a raised rate, 42 paid exactly three times their usual rate, such as Foot Locker at 9% (was 3%), Mixbook at 12% (was 4%) and Hydro Flask at 9% (was 3%). Rakuten's pages read that morning gave no end date for the event.
+
+This page is read again each morning while the event runs, with the date of each reading. Every store's rate today: [Rakuten cash back rates today, by store](/rakuten-cash-back-rates-today-by-store/) and [is Rakuten having a sale today](/is-rakuten-having-a-sale-today/). Also running today: Columbia at 22% on its [Big Deal Reveal day](/rakuten-columbia-cash-back-how-it-works/).
+
+This page is information, not financial advice. Rates change daily; the rate on the store's Rakuten page when you buy is the one that counts.
+
+## What Rakuten's pages show on December 5, 2026
+
+| Point | What was read on December 5, 2026 | Where |
+|---|---|---|
+| Name of the event | "Triple Cash Back stores" heading, and a "Triple Cash Back" link in the site menu | rakuten.com/f/promotion |
+| Stores listed with a "was" rate | 60 | Promotions page |
+| Of those, exactly 3x the "was" rate | 42 | Promotions page |
+| More than 3x | 18 (Columbia, kate spade outlet, PetSmart and others) | Promotions page |
+| Less than 3x | 0 | Promotions page |
+| Start | Rakuten states none. This site's tracker shows the 3x rates first on the reading early on December 5 | This site's readings |
+| End | Not stated. **Not confirmed** | Promotions page |
+| Rakuten's evergreen Triple Cash Back page | Calls it a "3X for 3 Days promo", but its text is general and names no 2026 dates | rakuten.com/triple-cash-back |
+
+So the "3 days" wording comes from a general page, not from a dated announcement. Whether this Triple Cash Back runs through December 7 is **not confirmed**; this page will say so on the morning it changes.
+
+## The 42 stores at exactly three times their usual rate
+
+Read on Rakuten's promotions page on December 5, 2026. "Was" is Rakuten's label for the usual rate. The last column is this site's own reading of the store's headline rate on the morning of December 4, where the store is tracked.
+
+| Store | December 5 | Was | This site's December 4 reading |
+|---|---|---|---|
+| Ancestry.com | 18% | 6% | not tracked |
+| NOBULL | 18% | 6% | not tracked |
+| PetCareRx | 18% | 6% | not tracked |
+| Mixbook | 12% | 4% | 4% |
+| KiwiCo | 12% | 4% | not tracked |
+| GourmetGiftBaskets.com | 12% | 4% | not tracked |
+| SIXT | 12% | 4% | 4% |
+| Solo Stove | 10.5% | 3.5% | 3.5% |
+| Backcountry.com | 9% | 3% | 3% |
+| Foot Locker | 9% | 3% | 6% |
+| Kids Foot Locker | 9% | 3% | 3% |
+| Champs Sports | 9% | 3% | 3% |
+| JD Sports | 9% | 3% | 3% |
+| Bass Pro Shops | 9% | 3% | 3% |
+| Hydro Flask | 9% | 3% | 3% |
+| Kt by Knix | 7.5% | 2.5% | not tracked |
+| Chewy | 6% | 2% | 4% |
+| SHEIN | 6% | 2% | 3% |
+| Carter's | 6% | 2% | 6% |
+| HSN | 6% | 2% | 2% |
+| Under Armour | 6% | 2% | 10% |
+| Ace Hardware | Up to 6% | 2% | Up to 2% |
+| Carhartt | 6% | 2% | 2% |
+| Academy Sports & Outdoors | 6% | 2% | 2% |
+| Kay Jewelers | 6% | 2% | 4% |
+| Zales | 6% | 2% | 2% |
+| Jared Jewelers | 6% | 2% | 2% |
+| PC Richard & Son | 6% | 2% | 2% |
+| Snapfish | 6% | 2% | 4% |
+| Rack Room Shoes | 6% | 2% | 4% |
+| Tommy Bahama | 6% | 2% | 2% |
+| Lucky Brand | 6% | 2% | 2% |
+| Jenni Kayne | 6% | 2% | not tracked |
+| Athletic Propulsion Labs | 6% | 2% | not tracked |
+| TableclothsFactory | 6% | 2% | not tracked |
+| Giftcards.com | 3% | 1% | not tracked |
+| LifeLock | 90% | 30% | not tracked |
+| SoFi Invest | $150 | $50 | not tracked |
+| Citi Strata Premier Card | $150 | $50 | not tracked |
+| Intuit QuickBooks Online | $60 | $20 | not tracked |
+| Visible | $60 | $20 | $20 |
+| Metro by T-Mobile | $45 | $15 | not tracked |
+
+Carter's and Under Armour were already raised before December 5: Carter's showed 6% on December 4, and Under Armour's 20% on December 3 was its Big Deal Reveal day, falling to 10% on December 4 and 6% on December 5. For the others the tracked rows show the rate tripling overnight.
+
+## Stores raised by more than three times
+
+| Store | December 5 | Was |
+|---|---|---|
+| Columbia Sportswear | 22% | 2% |
+| kate spade outlet | 17% | 2% |
+| PetSmart | 15% | 2% |
+| Womanizer | 15% | 2% |
+| We-Vibe | 15% | 2% |
+| Viator | 11% | 2% |
+| Bluemercury | 10% | 2% |
+| Michael Kors | 10% | 2% |
+| Michael Kors Outlet | 10% | 2% |
+| Noble Panacea | 10% | 2% |
+| CVSPhoto.com | 10% | 3% |
+| Dermstore | 10% | 3% |
+| Saily | 20% | 5% |
+| Funko | 7.5% | 2% |
+| Loungefly | 7.5% | 2% |
+| Macy's | 8% | 2% |
+| adidas | Up to 8% | 2% |
+| Dyson | 6% | 1% |
+
+Columbia's 22% is its Big Deal Reveal day, which Rakuten's blog dated December 5. PetSmart showed 15% on December 4 as well. Store pages on this site for some of these: [Macy's](/rakuten-macys-cash-back-how-it-works/), [Dyson](/rakuten-dyson-cash-back-how-it-works/), [PetSmart](/rakuten-petsmart-cash-back-how-it-works/), [adidas](/rakuten-adidas-cash-back-how-it-works/), [Viator](/rakuten-viator-cash-back-how-it-works/).
+
+## What this site's tracker shows overnight
+
+This site reads the headline rate on 503 Rakuten store pages each morning. Comparing the readings early on December 4 and December 5, 411 stores showed a percentage both days: 30 rose, 17 fell and 364 did not change. On December 5, 21 tracked stores showed 10% or more and 9 showed 15% or more.
+
+Several of the falls are the end of earlier raises, not part of this event: LEGO went from up to 20% (its Big Deal Reveal day, December 4) to up to 2.5%, and NordVPN from 95% to 20%. The full list of the day's changes is on [Rakuten cash back rate changes today](/rakuten-cash-back-rate-changes-today/).
+
+## What does not earn the triple rate
+
+The raised rate follows each store's own terms on Rakuten. Exclusions differ by store and are not lifted for the event. Two examples read on December 5, 2026:
+
+- **Columbia:** gift cards, the part of an order paid with gift cards, pro, partner and employee discount orders, the Star Wars Collection, and Citadell Shell and Saudan jackets earn nothing.
+- **Any store:** Rakuten's general rules say taxes, shipping and returned or canceled items do not earn cash back.
+
+Before a large order, open the store's page on Rakuten and read the "Exclusions" line under its terms.
+
+## Tracking, returns and when the money arrives
+
+- **Tracking.** The purchase has to start from Rakuten's site, app or extension in the same session. A coupon code not listed on Rakuten can void cash back at many stores, Columbia among them.
+- **Returns.** Returned items lose their cash back: [cash back if you return a gift](/rakuten-cash-back-if-you-return-a-gift/).
+- **When it posts.** Many stores post within days; Columbia's page says "tomorrow". Confirmation can take weeks.
+- **When it is paid.** Rakuten pays four times a year once the balance is at least $5: [when Rakuten pays](/rakuten-when-do-you-get-paid/).
+
+## Who should skip it
+
+- Your gift is at a store not on the list, or in a category its terms exclude.
+- You would buy something you do not need to collect a higher rate. Three times 2% is still 6% of the price.
+- You have a store code that is not listed on Rakuten and saves more than the raised rate; using it can void the cash back.
+- You need the item after the event ends. The end date is not confirmed.
+
+## Not a Rakuten member yet
+
+Joining costs nothing: [is Rakuten free](/is-rakuten-free/). How the joining bonus is earned: [how the Rakuten bonus works](/rakuten-50-bonus-how-it-works/). Whether another site pays more at the same store today: [which cash back site pays most today](/which-cash-back-site-pays-most-today/).
+
+## Quick answers
+
+**Is Rakuten doing Triple Cash Back today?**
+Yes on December 5, 2026: its promotions page was headed "Triple Cash Back stores", with 42 stores at exactly three times their usual rate.
+
+**How long does Rakuten's Triple Cash Back last?**
+Rakuten's pages read on December 5, 2026 gave no end date. An older general Rakuten page calls it "3X for 3 Days"; that is not confirmed for this event.
+
+**Which store has the highest rate in the event?**
+Among stores at exactly 3x, LifeLock at 90% (was 30%), then Ancestry.com, NOBULL and PetCareRx at 18% (was 6%). Columbia's 22% is its separate Big Deal Reveal day.
+
+## Sources
+
+- [Rakuten: promotions page, "Triple Cash Back stores"](https://www.rakuten.com/f/promotion), read December 5, 2026
+- [Rakuten: Triple Cash Back page](https://www.rakuten.com/triple-cash-back), read December 5, 2026
+- [Rakuten: Columbia Sportswear store page](https://www.rakuten.com/columbiasportswear.com), read December 5, 2026
+- [Rakuten blog: Holiday Big Deal Reveal, Part 2](https://www.rakuten.com/blog/holiday-big-deal-reveal-2026-part-2/)
+- [Rakuten: Why didn't I earn cash back?](https://www.rakuten.com/help/article/why-didnt-i-earn-cash-back-360036367393)
 
 ---
 

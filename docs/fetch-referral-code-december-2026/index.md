@@ -53,6 +53,8 @@ Five programs, read the same day, are side by side on [cash back sign-up bonuses
 
 The rules in more detail are on [how a Fetch referral code works](/fetch-referral-code-how-it-works/).
 
+Whether Fetch has a sign-up bonus at all, with the December 5, 2026 reading and what 2,000 points can buy: [does Fetch have a sign-up bonus](/does-fetch-have-a-sign-up-bonus/).
+
 ## Quick answers
 
 **What is a Fetch referral code for December 2026?**

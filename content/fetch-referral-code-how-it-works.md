@@ -49,6 +49,8 @@ This site has not confirmed a dollar value from Fetch's own pages. Points are tr
 
 Fetch pays points on receipts after you shop anywhere. A portal such as Rakuten pays a percentage when you start an online order from its site, and its new-member bonus is larger: see [how the Rakuten $50 bonus works](/is-the-rakuten-50-bonus-real/). The two can be used on the same purchase, because one tracks the click and the other reads the receipt.
 
+Whether Fetch has a sign-up bonus at all, with the December 5, 2026 reading and what 2,000 points can buy: [does Fetch have a sign-up bonus](/does-fetch-have-a-sign-up-bonus/).
+
 ## Quick answers
 
 **When do you have to enter a Fetch referral code?**

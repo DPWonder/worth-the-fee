@@ -63,6 +63,8 @@ A bonus is paid once. Rates are paid on every order, so over a year the site wit
 - Anyone joining after December 31, 2026, unless the page then shows a new date.
 - Anyone who would buy things only to reach the $10 in cash back.
 
+The same question for a receipt app, read December 5, 2026: [does Fetch have a sign-up bonus](/does-fetch-have-a-sign-up-bonus/).
+
 ## Quick answers
 
 **Does TopCashback have a sign-up bonus?**

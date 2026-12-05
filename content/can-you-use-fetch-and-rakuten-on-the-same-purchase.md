@@ -93,6 +93,8 @@ Ibotta, the other receipt app, pays on items you add to a list before shopping, 
 - Skip Rakuten's in-store side if you do not want a card network reporting purchases at participating stores to Rakuten.
 - Skip both if a small balance would sit unused: Fetch points expire after 90 quiet days, and Rakuten charges $5 a month after a year with no shopping trip.
 
+Whether Fetch has a sign-up bonus at all, with the December 5, 2026 reading and what 2,000 points can buy: [does Fetch have a sign-up bonus](/does-fetch-have-a-sign-up-bonus/).
+
 ## Quick answers
 
 **Can you earn Fetch points and Rakuten cash back on the same purchase?**

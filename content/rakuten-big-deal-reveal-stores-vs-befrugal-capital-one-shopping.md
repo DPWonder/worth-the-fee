@@ -86,6 +86,8 @@ The full side-by-side pages are [Rakuten vs Capital One Shopping](/rakuten-vs-ca
 - You are buying before a store's announced day: on December 3, LEGO, Columbia and iHerb were at their base rate on Rakuten.
 - You want one site only: these readings change daily, and only one site can track an order.
 
+Running on December 5, 2026 alongside it: [Rakuten Triple Cash Back](/rakuten-triple-cash-back-december-2026/), 42 stores at three times their usual rate.
+
 ## Quick answers
 
 **Which site paid the most at Under Armour on December 3, 2026?**
