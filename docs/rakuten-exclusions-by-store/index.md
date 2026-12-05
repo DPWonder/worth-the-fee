@@ -1,23 +1,23 @@
-# What is excluded from Rakuten cash back? Exclusions at 87 stores, read from Rakuten's own pages
+# What is excluded from Rakuten cash back? Exclusions at 90 stores, read from Rakuten's own pages
 
 Source: https://itsworththefee.com/rakuten-exclusions-by-store/
 Terms read through: 2026-12-05
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-This site has read the Terms & Exclusions on Rakuten's own page for 87 stores, the newest on December 5, 2026. 66 of 87 stores' terms read mention gift cards; 61 of 87 stores' terms read say a coupon code not listed on Rakuten voids or may void the cash back; 3 of 87 stores' terms read limit cash back to new customers or to a first order or enrollment; 7 of 87 stores' terms read say purchases made in a named app earn nothing.
+This site has read the Terms & Exclusions on Rakuten's own page for 90 stores, the newest on December 5, 2026. 67 of 90 stores' terms read mention gift cards; 62 of 90 stores' terms read say a coupon code not listed on Rakuten voids or may void the cash back; 3 of 90 stores' terms read limit cash back to new customers or to a first order or enrollment; 7 of 90 stores' terms read say purchases made in a named app earn nothing.
 
 This page is information, not financial advice. Each line is this site's plain-word restatement of the Terms & Exclusions on the store's Rakuten page on the day shown. Terms change, and the list on Rakuten's page when the shopping trip is activated is the one that applies.
 
 ## The most common exclusions
 
-- 66 of 87 stores' terms read mention gift cards.
-- 61 of 87 stores' terms read say a coupon code not listed on Rakuten voids or may void the cash back.
-- 3 of 87 stores' terms read limit cash back to new customers or to a first order or enrollment.
-- 7 of 87 stores' terms read say purchases made in a named app earn nothing.
+- 67 of 90 stores' terms read mention gift cards.
+- 62 of 90 stores' terms read say a coupon code not listed on Rakuten voids or may void the cash back.
+- 3 of 90 stores' terms read limit cash back to new customers or to a first order or enrollment.
+- 7 of 90 stores' terms read say purchases made in a named app earn nothing.
 
 ## Exclusions by store
 
-The 87 stores in alphabetical order, each with the day its terms were read and one line from them. A store name that is a link opens that store's page on this site, which carries the full list read.
+The 90 stores in alphabetical order, each with the day its terms were read and one line from them. A store name that is a link opens that store's page on this site, which carries the full list read.
 
 | Store | Read on | What earns nothing |
 |---|---|---|
@@ -26,12 +26,14 @@ The 87 stores in alphabetical order, each with the day its terms were read and o
 | Adidas | Dec 2 | Named collaborations such as Y-3 and Bad Bunny, gift cards and Confirmed app purchases earn nothing. |
 | AliExpress | Dec 2 | Bulk, wholesale and reseller orders and gift cards earn nothing. |
 | Backcountry | Dec 4 | Bikes, frames, gift cards, Gearhead-placed orders and five named bike brands earn nothing. |
+| Bass Pro Shops | Dec 5 | Gift cards, firearms and ammunition, boating centers, resorts and business orders earn nothing. |
 | Best Buy | Dec 2 | Apple products, laptops, desktops and game consoles earn nothing. |
 | Blue Apron | Dec 2 | Cash back is for first-time orders only, one per member. |
 | Bluemercury | Dec 2 | Gift cards, samples, bulk purchases and employee-discount orders earn nothing. |
 | Bobbi Brown | Dec 2 | The BBU Palette, the Artist Palette for Lips and gift cards earn nothing. |
 | Brilliant Earth | Dec 2 | Orders of $20,000 or more, gift cards and warranty plans earn nothing. |
 | Cabela's | Dec 4 | Firearms, ammunition, gift cards, business orders and boating center items earn nothing. |
+| Carhartt | Dec 5 | Carhartt Reworked and Carhartt Company Gear purchases earn nothing. |
 | Carter's | Dec 2 | Gift cards earn nothing, and only orders on Carter's US site earn. |
 | Casper | Dec 2 | The Glow Light earns nothing, and cash back on a mattress posts after the 100-night trial ends. |
 | Champs Sports | Dec 4 | 5 or more of one item, resale orders and several Nike, Jordan and New Balance lines earn nothing. |
@@ -72,6 +74,7 @@ The 87 stores in alphabetical order, each with the day its terms were read and o
 | McAfee | Dec 2 | Cash back is paid on the first enrollment only, and renewals earn nothing. |
 | Men's Wearhouse | Dec 4 | Clearance items, tuxedo rentals and gift cards earn nothing. |
 | Michael Kors | Dec 2 | Michael Kors Collection items, gift wrap and gift cards earn nothing, and so do bulk orders. |
+| Mixbook | Dec 5 | A coupon or promo code not found on Rakuten voids the cash back. |
 | Neiman Marcus | Dec 2 | Jewelry, watches, Prada, gift cards and orders placed in the Neiman Marcus app earn nothing. |
 | Nike | Dec 2 | A return or cancellation on any part of an order voids all of it, and new releases earn nothing. |
 | NordVPN | Dec 2 | Cash back is for new NordVPN customers only, on the first sign-up, once per Rakuten member. |
@@ -111,11 +114,11 @@ The 87 stores in alphabetical order, each with the day its terms were read and o
 
 ## Do gift cards earn Rakuten cash back?
 
-It depends on the store, and the store's page on Rakuten states it under Terms & Exclusions. As of December 5, 2026, 66 of 87 stores' terms read mention gift cards.
+It depends on the store, and the store's page on Rakuten states it under Terms & Exclusions. As of December 5, 2026, 67 of 90 stores' terms read mention gift cards.
 
 ## Does using a coupon code void Rakuten cash back?
 
-It depends on the store, and the store's page on Rakuten states it under Terms & Exclusions. As of December 5, 2026, 61 of 87 stores' terms read say a coupon code not listed on Rakuten voids or may void the cash back.
+It depends on the store, and the store's page on Rakuten states it under Terms & Exclusions. As of December 5, 2026, 62 of 90 stores' terms read say a coupon code not listed on Rakuten voids or may void the cash back.
 
 ## Where does Rakuten list a store's exclusions?
 

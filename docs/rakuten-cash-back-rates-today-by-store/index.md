@@ -36,7 +36,7 @@ This page is information, not financial advice. Rates change daily, and sometime
 | Michael Kors Outlet | 10% | Same |
 | [Omaha Steaks](/rakuten-omaha-steaks-cash-back-how-it-works/) | 10% | Same |
 | [Backcountry](/rakuten-backcountry-cash-back-how-it-works/) | 9% | Was 3% |
-| Bass Pro Shops | 9% | Was 3% |
+| [Bass Pro Shops](/rakuten-bass-pro-shops-cash-back-how-it-works/) | 9% | Was 3% |
 | [Champs Sports](/rakuten-champs-sports-cash-back-how-it-works/) | 9% | Was 3% |
 | [Foot Locker](/rakuten-foot-locker-cash-back-how-it-works/) | 9% | Was 6% |
 | Hydro Flask | 9% | Was 3% |
@@ -55,7 +55,7 @@ This page is information, not financial advice. Rates change daily, and sometime
 | [Academy Sports](/rakuten-academy-sports-cash-back-how-it-works/) | 6% | Was 2% |
 | [Ace Hardware](/rakuten-ace-hardware-cash-back-how-it-works/) | Up to 6% | Was up to 2% |
 | [Best Buy](/rakuten-best-buy-cash-back-how-it-works/) | Up to 6% | Same |
-| Carhartt | 6% | Was 2% |
+| [Carhartt](/rakuten-carhartt-cash-back-how-it-works/) | 6% | Was 2% |
 | [Carter's](/rakuten-carters-cash-back-how-it-works/) | 6% | Same |
 | [Chewy](/rakuten-chewy-cash-back-how-it-works/) | 6% | Was 4% |
 | DreamCloud | 6% | Same |

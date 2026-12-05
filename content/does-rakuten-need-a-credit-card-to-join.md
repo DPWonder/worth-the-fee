@@ -1,15 +1,15 @@
 ---
 title: Do you need a credit card or bank account to join Rakuten?
 slug: does-rakuten-need-a-credit-card-to-join
-description: No. Rakuten's terms ask for an email and password to join. A card is only for optional in-store offers; a mailing address is needed to be paid.
+description: No, read December 5, 2026: Rakuten asks only an email and password to join. A card is for optional in-store offers; an address is needed to be paid.
 topic: rakuten
 cta: rakuten
-checked: 2026-11-27
+checked: 2026-12-05
 ---
 
-No. Rakuten's terms ask for an email address and a password to open an account, and no credit card, debit card or bank account. A card is asked for only if you choose to link one for in-store offers, and a mailing address is asked for before Rakuten will pay you.
+No. Rakuten's terms, re-read on December 5, 2026 and still dated October 23, 2026, ask for an email address and a password to open an account, and no credit card, debit card or bank account. A card is asked for only if you choose to link one for in-store offers, and a mailing address is asked for before Rakuten will pay you.
 
-This page is information, not financial advice. It covers what Rakuten asks for and when, as read on its own pages on November 27, 2026; its terms and privacy policy carry the date October 23, 2026. The joining steps are on [how to sign up for Rakuten](/how-to-sign-up-for-rakuten/) and the costs are on [is Rakuten free](/is-rakuten-free/).
+This page is information, not financial advice. It covers what Rakuten asks for and when, as read on its own pages on November 27, 2026; the terms were read again on December 5, 2026 and carry the date October 23, 2026, so nothing below changed. A new account opened on December 5 needed no card to earn the [Triple Cash Back rates](/rakuten-triple-cash-back-december-2026/) or to work toward the $50 bonus on [the Rakuten sign-up bonus, December 2026](/rakuten-sign-up-bonus-december-2026/). The joining steps are on [how to sign up for Rakuten](/how-to-sign-up-for-rakuten/) and the costs are on [is Rakuten free](/is-rakuten-free/).
 
 ## What Rakuten asks for, and when
 
