@@ -9,7 +9,7 @@ checked: 2026-11-20
 
 Of Chase's 16 transfer partners, Hyatt, Virgin Atlantic, Air Canada Aeroplan, Flying Blue and the Avios programs are the ones published valuations put clearly above the 1 cent a point is worth in Chase Travel. Marriott, IHG and Wyndham are valued below 1 cent, so a transfer to them usually loses value unless a bonus is running.
 
-This page is information, not financial advice.
+This page is information, not financial advice. No Sapphire card yet? The welcome bonuses the referral pages showed on December 2, 2026 are on [Chase Sapphire Preferred referral link, December 2026](/chase-sapphire-preferred-referral-link-december-2026/) (75,000 points after $5,000 of purchases in 3 months) and [Chase Sapphire Reserve referral link, December 2026](/chase-sapphire-reserve-referral-link-december-2026/) (100,000 points after $6,000 in 3 months).
 
 ## The test: does it beat 1 cent?
 

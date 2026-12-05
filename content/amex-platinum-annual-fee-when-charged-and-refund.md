@@ -9,7 +9,7 @@ checked: 2026-11-22
 
 The $895 annual fee is reported to post on your first billing statement and then once every 12 statements. Amex's cardmember agreement says the fee is refunded if you close the account within 30 days after the closing date of the statement that shows it. After that, the fee is non-refundable.
 
-This page is information, not financial advice.
+This page is information, not financial advice. Thinking of applying? What a referral link showed on December 2, 2026 (worded "as high as 175,000" points after $12,000 of purchases in six months; Amex shows you your own number first) is on [Amex Platinum referral link, December 2026](/amex-platinum-referral-link-december-2026/).
 
 ## When the fee posts
 

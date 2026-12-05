@@ -9,7 +9,7 @@ checked: 2026-11-21
 
 The Sapphire Reserve gives up to $250 back on a prepaid stay of two nights or more at a hotel in Chase's The Edit collection, on up to two separate bookings per calendar year, for $500 in total. The catches are the two-night minimum, the need to prepay, hotel prices that often run $500 a night or more, and the fact that one booking can never earn more than $250.
 
-This page is information, not financial advice. The Reserve's other credits are on [the full credits page](/chase-sapphire-reserve-credits-real-value/); this page covers only The Edit.
+This page is information, not financial advice. The Reserve's other credits are on [the full credits page](/chase-sapphire-reserve-credits-real-value/); this page covers only The Edit. Not a cardholder yet? The welcome bonus a referral page showed on December 2, 2026 (100,000 points after $6,000 of purchases in the first 3 months) is set out on [Chase Sapphire Reserve referral link, December 2026](/chase-sapphire-reserve-referral-link-december-2026/).
 
 ## The rules
 

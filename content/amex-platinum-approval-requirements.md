@@ -9,7 +9,7 @@ checked: 2026-11-21
 
 American Express publishes no minimum credit score and no minimum income for the Platinum Card. Guides describe the usual applicant as having good to excellent credit, and Amex's "Apply With Confidence" process can tell a new applicant whether they are approved before any hard inquiry is placed on their credit report.
 
-This page is information, not financial advice.
+This page is information, not financial advice. Thinking of applying? What a referral link showed on December 2, 2026 (worded "as high as 175,000" points after $12,000 of purchases in six months; Amex shows you your own number first) is on [Amex Platinum referral link, December 2026](/amex-platinum-referral-link-december-2026/).
 
 ## What Amex says, and what guides say
 
