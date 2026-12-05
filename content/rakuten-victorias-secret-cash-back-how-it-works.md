@@ -61,6 +61,8 @@ The perfume price is the one shown on Rakuten's page on November 25, 2026. The $
 
 The posting line says cash back is added to the Rakuten account "today". Payment follows on Rakuten's schedule of four dates a year; see [when Rakuten pays](/rakuten-when-do-you-get-paid/).
 
+A neighboring store, read December 5, 2026: [Aerie at 2% on Rakuten, with its coupon and rewards terms](/rakuten-aerie-cash-back-how-it-works/).
+
 ## Who should skip it
 
 - You have an app-only deal or an emailed code that is not on Rakuten and it saves more than 2%.

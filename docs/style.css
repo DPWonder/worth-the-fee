@@ -84,6 +84,7 @@ section h2, .related h2 { font-size: 28px; margin: 0 0 24px; }
 .hubhead h1 { font-size: clamp(34px, 5vw, 48px); margin: 0 0 10px; font-weight: 800; letter-spacing: -0.03em; }
 .lede { font-size: 20px; color: var(--muted); line-height: 1.5; }
 .hubhead + .qgrid { padding-bottom: 64px; }
+.hubnote { font-size: 16px; line-height: 1.55; max-width: 760px; margin: 14px 0 0; }
 .daily { border: 1px solid var(--line); border-radius: 14px; padding: 16px 20px; margin-top: 20px; line-height: 1.9; }
 .daily p { margin: 0; }
 .dailysec { padding: 28px 0 8px; }

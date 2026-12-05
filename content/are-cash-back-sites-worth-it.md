@@ -47,7 +47,7 @@ Worked through for an order placed December 4: on BeFrugal, typically payable be
 |---|---|---|
 | Rakuten | $50 | $50 of qualifying purchases within 90 days of joining; join by December 31, 2026 |
 | BeFrugal | $10 | Earn $10 in cash back, per its refer-a-friend page; the bonus terms on the same page say $20 in cash back within one year |
-| Capital One Shopping | $80 in rewards, as read December 1, 2026 | Install the extension, verify your email, use the extension regularly for 90 days; the amount was not confirmed on December 4 |
+| Capital One Shopping | $80 in rewards; the referral offer page read "$80 Referral Bonus" on December 4 and December 5, 2026 | Install the extension, verify your email, use the extension regularly for 90 days; [how long it takes](/how-long-does-capital-one-shopping-referral-bonus-take/) |
 
 Rakuten's and BeFrugal's terms were read on December 4, 2026. Which BeFrugal figure applies to a referred account is not confirmed. Each program says it can change or end its offer. A bonus can be worth more than months of cash back at the median rates above: Rakuten's $50 equals the cash back on about $1,667 of orders at 3%. More: [every sign-up bonus compared](/cash-back-sign-up-bonuses-compared/) and [how BeFrugal's bonus works](/befrugal-sign-up-bonus-how-it-works/).
 

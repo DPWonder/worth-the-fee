@@ -1,11 +1,11 @@
 # Rakuten Finish Line cash back today: the rate and what is excluded
 
 Source: https://itsworththefee.com/rakuten-finish-line-cash-back-how-it-works/
-Rate read from Rakuten: 2026-12-04
+Rate read from Rakuten: 2026-12-05
 Facts checked: 2026-12-03
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On December 4, 2026, Rakuten's page for Finish Line showed 8% cash back (8 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the lowest of our 6 daily readings since Nov 29). BeFrugal's page for Finish Line showed 11% cash back the same morning.
+On December 5, 2026, Rakuten's page for Finish Line showed 2% cash back (2 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the lowest of our 7 daily readings since Nov 29). BeFrugal's page for Finish Line showed 11% cash back the same morning.
 
 On December 3, 2026, Rakuten's Finish Line page showed 8% cash back, marked "was 2%", the highest rate among the 19 shoe and sportswear stores this site reads apart from Under Armour's one-day 20%. Jordan shoes, Dunks, white-on-white Nike Air Force 1s, select launches, orders placed in the Finish Line app and gift cards earn nothing.
 

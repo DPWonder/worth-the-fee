@@ -1,15 +1,16 @@
-# Rakuten Dermstore cash back today: 6%
+# Rakuten Dermstore cash back today: 10%
 
 Source: https://itsworththefee.com/rakuten-dermstore-cash-back-how-it-works/
-Rates read: 2026-12-04
+Rates read: 2026-12-05
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On December 4, 2026, Rakuten's page for Dermstore showed 6% cash back. Rakuten's terms on that page, read December 2, 2026, say gift cards, high-volume orders and orders for resale earn nothing. That is the lowest of our 6 daily readings since Nov 29; the highest was 20%, last seen Nov 30. BeFrugal's page for Dermstore showed up to 9% cash back the same morning. Capital One Shopping's page for Dermstore showed 6% back in Shopping Rewards, redeemed for e-gift cards, the same day.
+On December 5, 2026, Rakuten's page for Dermstore showed 10% cash back. Rakuten's terms on that page, read December 2, 2026, say gift cards, high-volume orders and orders for resale earn nothing. In our 7 daily readings since Nov 29 it has ranged from 6% to 20% (the high last seen Nov 30). BeFrugal's page for Dermstore showed up to 9% cash back the same morning. Capital One Shopping's page for Dermstore showed 6% back in Shopping Rewards, redeemed for e-gift cards, the same day.
 
 ## Every reading of Dermstore
 
 | Day read | Headline rate |
 |---|---|
+| 2026-12-05 | 10% |
 | 2026-12-04 | 6% |
 | 2026-12-03 | 6% |
 | 2026-12-02 | 6% |
@@ -27,13 +28,13 @@ Read 2026-12-02.
 ## Quick answers
 
 **What is the Rakuten cash back rate at Dermstore today?**
-On December 4, 2026, Rakuten's page for Dermstore showed 6% cash back. Rakuten's terms on that page, read December 2, 2026, say gift cards, high-volume orders and orders for resale earn nothing. That is the lowest of our 6 daily readings since Nov 29; the highest was 20%, last seen Nov 30. BeFrugal's page for Dermstore showed up to 9% cash back the same morning. Capital One Shopping's page for Dermstore showed 6% back in Shopping Rewards, redeemed for e-gift cards, the same day.
+On December 5, 2026, Rakuten's page for Dermstore showed 10% cash back. Rakuten's terms on that page, read December 2, 2026, say gift cards, high-volume orders and orders for resale earn nothing. In our 7 daily readings since Nov 29 it has ranged from 6% to 20% (the high last seen Nov 30). BeFrugal's page for Dermstore showed up to 9% cash back the same morning. Capital One Shopping's page for Dermstore showed 6% back in Shopping Rewards, redeemed for e-gift cards, the same day.
 
 **What is the highest Rakuten rate Dermstore has shown?**
-The highest of our 6 daily readings since November 29, 2026 is 20% cash back, last seen November 30, 2026. The lowest is 6% cash back, last seen December 4, 2026.
+The highest of our 7 daily readings since November 29, 2026 is 20% cash back, last seen November 30, 2026. The lowest is 6% cash back, last seen December 4, 2026.
 
 **How often does the Rakuten rate at Dermstore change?**
-In 6 daily readings since November 29, 2026, the headline changed 3 times. It has shown 6% cash back since December 2, 2026.
+In 7 daily readings since November 29, 2026, the headline changed 4 times. It has shown 10% cash back since December 5, 2026.
 
 **What is excluded from Rakuten cash back at Dermstore?**
 As read on December 2, 2026 from the terms on Rakuten's page for Dermstore: Gift cards and the part of an order paid with rewards earn nothing. High-volume orders and orders Dermstore treats as for resale earn nothing.

@@ -1,11 +1,11 @@
 # Rakuten Apple cash back: is Apple on Rakuten, and what is excluded?
 
 Source: https://itsworththefee.com/rakuten-apple-cash-back-how-it-works/
-Rate read from Rakuten: 2026-12-04
+Rate read from Rakuten: 2026-12-05
 Facts checked: 2026-12-02
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On December 4, 2026, Rakuten's page for Apple showed 2% cash back (2 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the same on all 11 days we read it since Nov 24). BeFrugal's page for Apple showed no cash back the same morning.
+On December 5, 2026, Rakuten's page for Apple showed 2% cash back (2 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the same on all 12 days we read it since Nov 24). BeFrugal's page for Apple showed no cash back the same morning.
 
 Yes, Apple is on Rakuten: 2% cash back on December 2, 2026, the same as on all 9 mornings this site has read it since November 24, and only on accessories, Apple Refurbished products, AppleCare+ and Beats. A new iPhone, Mac, iPad, Apple Watch or AirPods earns nothing.
 

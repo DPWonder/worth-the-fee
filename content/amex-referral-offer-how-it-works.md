@@ -46,6 +46,17 @@ Amex may show a pop-up during the application saying you do not qualify for the 
 
 A referral link is not locked to one card. Amex says that from the page the link opens, a referred friend can look at other available American Express cards and choose a different one.
 
+Read on December 5, 2026: the referral page this site links to carried a "View Cards with Referral Offers" link, and the list it opened showed 13 personal cards. Four of them, with the headline each showed that day:
+
+| Card on the list, December 5, 2026 | Annual fee shown | Headline shown | Spending shown |
+|---|---|---|---|
+| Platinum Card | $895 | As high as 175,000 Membership Rewards points | $12,000 in 6 months |
+| American Express Gold Card | $325 | As high as 100,000 Membership Rewards points | $8,000 in 6 months |
+| Blue Cash Preferred Card | $0 the first year, then $95 | As high as $300 cash back | $3,000 in 6 months |
+| Blue Cash Everyday Card | None | As high as $200 cash back | $2,000 in 6 months |
+
+Each headline is the top of a range. Amex shows an applicant their own offer before they accept, and it may be lower. The list changes, so the page on the day is the one to read.
+
 The card on the link may not fit you. Amex cards differ a lot:
 
 | Card | Annual fee | Built for |

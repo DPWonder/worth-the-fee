@@ -1,10 +1,10 @@
-# Rakuten Big Deal Reveal today: LEGO at up to 20%, December 4, 2026
+# Rakuten Big Deal Reveal today: Columbia at 22%, December 5, 2026
 
 Source: https://itsworththefee.com/rakuten-big-deal-reveal-today/
-Rates read: 2026-12-04
+Rates read: 2026-12-05
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On December 4, 2026 at about 5:15 AM Pacific time, Rakuten's page for LEGO showed up to 20% cash back; Rakuten's blog had announced up to 20% for LEGO for that day in its Holiday Big Deal Reveal, Part 2.
+On December 5, 2026 at about 2:34 AM Pacific time, Rakuten's page for Columbia showed 22% cash back; Rakuten's blog had announced 22% for Columbia for that day in its Holiday Big Deal Reveal, Part 2.
 
 ## All five days
 
@@ -15,22 +15,22 @@ One row for each day in Rakuten's blog post, read December 1, 2026. "Announced" 
 | December 2 | Neiman Marcus | Up to 20% | Up to 20% | Up to 15% |
 | December 3 | Under Armour | 20% | 20% | 15% |
 | December 4 | LEGO | Up to 20% | Up to 20% | Up to 2.5% |
-| December 5 | Columbia | 22% | not yet read | 2% |
-| December 6 | iHerb | 20% | not yet read | not yet read |
+| December 5 | Columbia | 22% | 22% | 2% |
+| December 6 | iHerb | 20% | not yet read | 2% |
 
-## What does not earn cash back at LEGO
+## What does not earn cash back at Columbia
 
-As read on December 4, 2026 from the terms on Rakuten's page for LEGO, restated in this site's words:
+As read on December 2, 2026 from the terms on Rakuten's page for Columbia, restated in this site's words:
 
-- LEGOLAND tickets, BrickLink items and gift cards earn nothing.
-- Any part of an order paid with LEGO Insiders points or a gift card earns nothing.
-- The order has to be completed on LEGO's US site.
-- Missing cash back has to be reported within 90 days of the order.
-- Third-party marketing cookies have to be enabled in the browser.
+- Gift cards and the part of an order paid with gift cards earn nothing.
+- The Star Wars Collection earns nothing.
+- Prodeal, Pro Purchase, partner, employee and friends-and-family discount portal purchases earn nothing.
+- Orders treated as placed by resellers earn nothing.
+- A coupon or promo code not listed on Rakuten may void the cash back.
 
 ## What is today's Rakuten Big Deal Reveal store?
 
-On December 4, 2026 at about 5:15 AM Pacific time, Rakuten's page for LEGO showed up to 20% cash back; Rakuten's blog had announced up to 20% for LEGO for that day in its Holiday Big Deal Reveal, Part 2.
+On December 5, 2026 at about 2:34 AM Pacific time, Rakuten's page for Columbia showed 22% cash back; Rakuten's blog had announced 22% for Columbia for that day in its Holiday Big Deal Reveal, Part 2.
 
 ## Does the Big Deal Reveal rate last all day?
 
@@ -43,7 +43,7 @@ Rakuten's blog post, read December 1, 2026, names 5 stores, one a day: Neiman Ma
 ## Sources
 
 - Rakuten's blog post: https://www.rakuten.com/blog/holiday-big-deal-reveal-2026-part-2/
-- Rakuten: LEGO store page (read daily): https://www.rakuten.com/shop/lego
+- Rakuten: Columbia store page (read daily): https://www.rakuten.com/columbiasportswear.com
 - Every reading as a file: https://itsworththefee.com/data/rakuten-rates.csv
 
 The event as announced: https://itsworththefee.com/rakuten-holiday-big-deal-reveal-part-2-2026/

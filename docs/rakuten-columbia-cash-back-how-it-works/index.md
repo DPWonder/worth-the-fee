@@ -1,11 +1,11 @@
 # Rakuten Columbia cash back today: the rate and what is excluded
 
 Source: https://itsworththefee.com/rakuten-columbia-cash-back-how-it-works/
-Rate read from Rakuten: 2026-12-04
+Rate read from Rakuten: 2026-12-05
 Facts checked: 2026-11-25
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On December 4, 2026, Rakuten's page for Columbia showed 2% cash back (2 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the lowest of our 10 daily readings since Nov 25). Rakuten's blog, read December 1, 2026, names Columbia at 22% cash back for December 5, 2026 in its Holiday Big Deal Reveal, Part 2. BeFrugal's page for Columbia showed 6% cash back the same morning.
+On December 5, 2026, Rakuten's page for Columbia showed 22% cash back (22 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the highest of our 11 daily readings since Nov 25). Rakuten's blog, read December 1, 2026, names Columbia at 22% cash back for December 5, 2026 in its Holiday Big Deal Reveal, Part 2. BeFrugal's page for Columbia showed 9.1% cash back the same morning.
 
 Yes. On November 25, 2026, Rakuten's Columbia Sportswear page showed 2% cash back, with no raised rate two days before Black Friday. Gift cards, the part of an order paid with a gift card, pro, partner and employee discount orders and the Star Wars Collection earn nothing.
 

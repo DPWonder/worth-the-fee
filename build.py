@@ -986,6 +986,39 @@ def bf_top(keys, store):
     return "higher", (f"Read {long}: BeFrugal's page for {name} showed {_shown(bf)} and Rakuten's showed {_shown(rk)}. {caveat}")
 
 
+_RK_HIST = {}
+
+
+def lead_flipped(keys, store):
+    """Night desk 2026-12-05. The other side of bf_top: Rakuten's rate is the higher one today, and BeFrugal's was the higher
+    one on at least one of the 7 reading days before. Returns the sentence with today's two figures and that day, else None.
+    Why: on 12-05 Columbia went to 22% on Rakuten (BeFrugal 9.1%), the BeFrugal box rightly left the page, and the page
+    had one button fewer than the day readers landed on it, which stops every publish at the guard. The box stays in its
+    place for the week after a change of lead, says who leads now, and carries the leading site's button."""
+    if not store or list(keys) != ["rakuten"] or "befrugal" not in LINKS:
+        return None
+    name, rk, day = store
+    bf = bf_reading(name, day)
+    if not bf or bf == "None" or rk == "None" or bf_higher(rk, bf) != "rakuten":
+        return None
+    if not _RK_HIST:
+        import csv
+        try:
+            for r in csv.DictReader(open(ROOT / "research" / "rakuten-rates.csv")):
+                _RK_HIST.setdefault(r["store"], {})[r["date"]] = r["rate"]
+        except Exception:
+            _RK_HIST["?"] = {}
+    for d in sorted((x for x in _RK_HIST.get(name, {}) if x < day), reverse=True)[:7]:
+        was_bf = bf_reading(name, d)
+        if was_bf and was_bf != "None" and bf_higher(_RK_HIST[name][d], was_bf) == "befrugal":
+            long = date.fromisoformat(day).strftime("%B %-d, %Y")
+            return (f"Read {long}: Rakuten's page for {name} showed {_shown(rk)} and BeFrugal's showed {_shown(bf)}. "
+                    f"On {date.fromisoformat(d).strftime('%B %-d')} BeFrugal's was the higher of the two. "
+                    'These are headline rates read from each site\'s public page; "up to" rates apply to some items only, '
+                    'and both can change within a day.')
+    return None
+
+
 def amex_clause(rate):
     """'5 Membership Rewards points per dollar if your Rakuten account is set to Amex points' for a percentage reading,
     worked out from the one conversion our own Amex points page states (1 point per cent of cash back, so 1% of a dollar
@@ -1803,6 +1836,10 @@ def mini_cta(keys, store=None):
         first = (f'<p class="minicta nopay"><span>Referral link: we earn if you sign up. {esc(bft[1])}</span> '
                  f'<a class="btn small" rel="sponsored nofollow" data-go="befrugal" data-pos="top" href="{BASE}go/befrugal/">'
                  f'{esc(LINKS["befrugal"]["button"])}</a></p>')
+    elif lead_flipped(keys, store):
+        first = (f'<p class="minicta nopay"><span>Referral link: we earn if you sign up. {esc(lead_flipped(keys, store))}</span> '
+                 f'<a class="btn small" rel="sponsored nofollow" data-go="rakuten" data-pos="top" href="{BASE}go/rakuten/">'
+                 f'{esc(LINKS["rakuten"]["button"])}</a></p>')
     member = ""
     if list(keys) == ["rakuten"] and "topcashback" in LINKS and "befrugal" in LINKS and "capitaloneshopping" in LINKS:
         # Most people who land on a rate page already have Rakuten, and its bonus is for new members only.
@@ -3291,8 +3328,17 @@ def build():
         ld = {"@context": "https://schema.org", "@type": "ItemList", "name": t["label"],
               "itemListElement": [{"@type": "ListItem", "position": i + 1, "name": p["title"], "url": SITE + p["slug"] + "/"}
                                   for i, p in enumerate(items)]}
+        # Night desk 2026-12-05 (queue, pulse 12-04 11:55 PM): the Other Amex cards hub had no referral page to lead to.
+        # Read 12-05 on Amex's own page: the site's referral link lists the Gold and Blue Cash cards too. One dated line
+        # linking the page that explains it; no button and no referral link added here.
+        hubnote = (f'<p class="hubnote">Read December 5, 2026: the Amex referral link on this site opens the Platinum Card page, '
+                   f'and its &ldquo;View Cards with Referral Offers&rdquo; list showed the Gold Card at &ldquo;as high as 100,000&rdquo; '
+                   f'points after $8,000 of purchases in 6 months, with Blue Cash Preferred and Blue Cash Everyday on the same list. '
+                   f'Amex shows you your own offer before you accept; yours may be lower. '
+                   f'<a href="{BASE}amex-referral-offer-how-it-works/">How an Amex referral offer works, and the four cards as read</a></p>'
+                   ) if key == "amexcards" else ""
         content = (f'<div class="wrap"><section class="hubhead"><p class="eyebrow">Topic</p><h1>{esc(t["label"])}</h1>'
-                   f'<p class="lede">{esc(t["blurb"])}</p>{daily}</section>'
+                   f'<p class="lede">{esc(t["blurb"])}</p>{hubnote}{daily}</section>'
                    f'<div class="qgrid">{"".join(qcard(p) for p in items)}</div></div>')
         write(t["slug"] + "/index.html", layout(f'{t["label"]}: is it worth it? | {NAME}', t["blurb"], content, t["slug"] + "/",
                                                 f'<script type="application/ld+json">{json.dumps(ld)}</script>'))

@@ -58,7 +58,7 @@ The help center describes bonus offers as limited in availability, with an expir
 
 ## How it compares
 
-Capital One Shopping's $80 was the largest of the five referral bonuses this site read on December 1, 2026, and the only one of the cash back sites paid as gift cards. Rakuten's was $50 in cash after $50 of purchases. The table is on [cash back sign-up bonuses compared](/cash-back-sign-up-bonuses-compared/), and the two programs are set side by side on [Rakuten vs Capital One Shopping](/rakuten-vs-capital-one-shopping/). Whether the bonus holds up to a skeptical reading is on [is the $80 referral bonus real](/is-capital-one-shopping-80-bonus-real/).
+Capital One Shopping's $80 was the largest of the five referral bonuses this site read on December 1, 2026, and the only one of the cash back sites paid as gift cards. Rakuten's was $50 in cash after $50 of purchases. The table is on [cash back sign-up bonuses compared](/cash-back-sign-up-bonuses-compared/), and the two programs are set side by side on [Rakuten vs Capital One Shopping](/rakuten-vs-capital-one-shopping/). Whether the bonus holds up to a skeptical reading is on [is the $80 referral bonus real](/is-capital-one-shopping-80-bonus-real/). Read December 5, 2026: [how long the $80 takes, about 90 to 120 days](/how-long-does-capital-one-shopping-referral-bonus-take/) and [the 8 reasons a referral bonus does not show](/capital-one-shopping-referral-bonus-not-showing/).
 
 ## Who should skip it
 

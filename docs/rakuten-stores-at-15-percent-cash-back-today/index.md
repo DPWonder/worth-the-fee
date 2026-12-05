@@ -1,22 +1,22 @@
 # Which stores are 15% cash back on Rakuten today? December 2026
 
 Source: https://itsworththefee.com/rakuten-stores-at-15-percent-cash-back-today/
-Rates read: 2026-12-04
+Rates read: 2026-12-05
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On December 4, 2026 at about 5:15 AM Pacific time, 9 of the 498 stores this site reads on Rakuten each day showed a headline rate of 15% or more; the first three by rate were NordVPN (95%), McAfee (70%) and Teleflora (22%).
+On December 5, 2026 at about 2:34 AM Pacific time, 9 of the 502 stores this site reads on Rakuten each day showed a headline rate of 15% or more; the first three by rate were McAfee (30%), Columbia (22%) and Teleflora (22%).
 
-## Stores at 15% or more on December 4, 2026
+## Stores at 15% or more on December 5, 2026
 
-Every one of the 498 stores read that showed a headline rate of 15% or more, highest first. Stores that showed less, no cash back, or an amount in dollars are left out.
+Every one of the 502 stores read that showed a headline rate of 15% or more, highest first. Stores that showed less, no cash back, or an amount in dollars are left out.
 
 | Store | Rate | "Up to" or not |
 |---|---|---|
-| NordVPN | 95% | Stated without "up to" |
-| McAfee | 70% | Stated without "up to" |
+| McAfee | 30% | Stated without "up to" |
+| Columbia | 22% | Stated without "up to" |
 | Teleflora | 22% | Stated without "up to" |
 | Blue Apron | 20% | Stated without "up to" |
-| LEGO | Up to 20% | Stated with "up to" |
+| NordVPN | 20% | Stated without "up to" |
 | Norton | 20% | Stated without "up to" |
 | FTD | 15% | Stated without "up to" |
 | PetSmart | 15% | Stated without "up to" |
@@ -26,14 +26,14 @@ Every one of the 498 stores read that showed a headline rate of 15% or more, hig
 
 ## Which stores are 15% cash back on Rakuten today?
 
-On December 4, 2026 at about 5:15 AM Pacific time, 9 of the 498 stores this site reads on Rakuten each day showed a headline rate of 15% or more; the first three by rate were NordVPN (95%), McAfee (70%) and Teleflora (22%). All 9: NordVPN (95%), McAfee (70%), Teleflora (22%), Blue Apron (20%), LEGO (up to 20%), Norton (20%), FTD (15%), PetSmart (15%) and ProFlowers (15%).
+On December 5, 2026 at about 2:34 AM Pacific time, 9 of the 502 stores this site reads on Rakuten each day showed a headline rate of 15% or more; the first three by rate were McAfee (30%), Columbia (22%) and Teleflora (22%). All 9: McAfee (30%), Columbia (22%), Teleflora (22%), Blue Apron (20%), NordVPN (20%), Norton (20%), FTD (15%), PetSmart (15%) and ProFlowers (15%).
 
 ## What does "up to 15%" cash back mean on Rakuten?
 
-"Up to" means the top rate applies to some items or categories at that store only, and other items earn less. Of the 9 stores at 15% or more on December 4, 2026, 1 was stated with "up to" and 8 without it.
+"Up to" means the top rate applies to some items or categories at that store only, and other items earn less. Of the 9 stores at 15% or more on December 5, 2026, 0 were stated with "up to" and 9 without it.
 
 ## How many Rakuten stores are at 10% or more today?
 
-On December 4, 2026, 20 of the 498 stores read showed a headline rate of 10% or more, among them NordVPN (95%), McAfee (70%), Teleflora (22%), Blue Apron (20%) and LEGO (up to 20%).
+On December 5, 2026, 21 of the 502 stores read showed a headline rate of 10% or more, among them McAfee (30%), Columbia (22%), Teleflora (22%), Blue Apron (20%) and NordVPN (20%).
 
 Today's rate at every store: https://itsworththefee.com/rakuten-cash-back-rates-today-by-store/

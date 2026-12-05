@@ -1,14 +1,14 @@
 # Which cash back site pays most at Golf Galaxy today?
 
 Source: https://itsworththefee.com/which-cash-back-site-pays-most-at-golf-galaxy/
-Rates read: 2026-12-04
+Rates read: 2026-12-05
 Publisher: Worth the Fee (independent; this page carries disclosed referral links)
 
-On December 4, 2026, Rakuten showed the highest headline rate at Golf Galaxy, 10% against 9% on BeFrugal and 1% on Capital One Shopping.
+On December 5, 2026, BeFrugal showed the highest headline rate at Golf Galaxy, 9% against 2% on Rakuten and 1% on Capital One Shopping.
 
-| Site | Golf Galaxy, 2026-12-04 |
+| Site | Golf Galaxy, 2026-12-05 |
 |---|---|
-| Rakuten | 10% |
+| Rakuten | 2% |
 | BeFrugal | 9% |
 | Capital One Shopping | 1% |
 
@@ -16,7 +16,7 @@ This page is information, not financial advice.
 
 ## Which cash back site pays the most at Golf Galaxy today?
 
-On December 4, 2026, Rakuten showed the highest headline rate at Golf Galaxy, 10% against 9% on BeFrugal and 1% on Capital One Shopping.
+On December 5, 2026, BeFrugal showed the highest headline rate at Golf Galaxy, 9% against 2% on Rakuten and 1% on Capital One Shopping.
 
 ## Do the three sites pay in the same form?
 
@@ -24,5 +24,5 @@ Rakuten pays cash back by check or PayPal, or as Amex or Bilt points. BeFrugal p
 
 ## Is the Golf Galaxy rate the same on every item?
 
-Each site states its own exclusions on its Golf Galaxy page, and a rate can change within a day. These are the headline rates read once on December 4, 2026; the rate a site shows when you activate is the one that counts.
+Each site states its own exclusions on its Golf Galaxy page, and a rate can change within a day. These are the headline rates read once on December 5, 2026; the rate a site shows when you activate is the one that counts.
 

@@ -1,11 +1,11 @@
 # Rakuten Banana Republic cash back: does it work, and what is excluded?
 
 Source: https://itsworththefee.com/rakuten-banana-republic-cash-back-how-it-works/
-Rate read from Rakuten: 2026-12-04
+Rate read from Rakuten: 2026-12-05
 Facts checked: 2026-11-25
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On December 4, 2026, Rakuten's page for Banana Republic showed 2% cash back (2 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the lowest of our 11 daily readings since Nov 24). BeFrugal's page for Banana Republic showed 9% cash back the same morning.
+On December 5, 2026, Rakuten's page for Banana Republic showed 2% cash back (2 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the lowest of our 12 daily readings since Nov 24). BeFrugal's page for Banana Republic showed 9.1% cash back the same morning.
 
 Yes, Rakuten pays cash back at Banana Republic. On November 25, 2026, Rakuten's Banana Republic page showed 2% cash back, with no raised rate. Gift cards, the Peter Do Collection, Banana Republic Home and the part of an order paid with reward points earn nothing.
 

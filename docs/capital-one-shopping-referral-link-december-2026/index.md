@@ -12,7 +12,7 @@ This page is information, not financial advice. The button on this page is this 
 
 | Item | What Capital One Shopping's pages said |
 |---|---|
-| Bonus for the new user | $80 in Shopping Rewards, per the referral offer terms |
+| Bonus for the new user | $80 in Shopping Rewards, per the referral offer terms; the offer page read "$80 Referral Bonus" on December 4 and December 5, 2026 |
 | Install | The browser extension, within 7 days of joining |
 | Spend | At least $10 within 30 days; taxes and shipping do not count |
 | Also listed by the help center | A verified, unique email address, a unique phone number, and regular use of the extension, roughly weekly, for 90 days |
@@ -48,7 +48,7 @@ The help center says the bonus is added within 30 days after the requirements ar
 - Anyone who does not want a browser extension with full permissions installed for 90 days.
 - Anyone outside the United States or under 18.
 
-The rules in full are on [the Capital One Shopping sign-up bonus](/capital-one-shopping-sign-up-bonus/), and whether the offer holds up to a skeptical reading is on [is the $80 referral bonus real](/is-capital-one-shopping-80-bonus-real/). Five programs are side by side on [cash back sign-up bonuses compared](/cash-back-sign-up-bonuses-compared/).
+The rules in full are on [the Capital One Shopping sign-up bonus](/capital-one-shopping-sign-up-bonus/), and whether the offer holds up to a skeptical reading is on [is the $80 referral bonus real](/is-capital-one-shopping-80-bonus-real/). Five programs are side by side on [cash back sign-up bonuses compared](/cash-back-sign-up-bonuses-compared/). The wait, about 90 to 120 days on the help center's wording read December 5, 2026, is laid out day by day on [how long the $80 takes](/how-long-does-capital-one-shopping-referral-bonus-take/), and the 8 reasons the help center lists for a missing bonus are on [referral bonus not showing](/capital-one-shopping-referral-bonus-not-showing/).
 
 ## Quick answers
 

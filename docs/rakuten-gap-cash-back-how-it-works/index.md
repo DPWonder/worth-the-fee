@@ -1,11 +1,11 @@
 # Rakuten and Gap: how the cash back works and what is excluded
 
 Source: https://itsworththefee.com/rakuten-gap-cash-back-how-it-works/
-Rate read from Rakuten: 2026-12-04
+Rate read from Rakuten: 2026-12-05
 Facts checked: 2026-11-25
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On December 4, 2026, Rakuten's page for Gap showed 2% cash back (2 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the lowest of our 11 daily readings since Nov 24). BeFrugal's page for Gap showed 9% cash back the same morning.
+On December 5, 2026, Rakuten's page for Gap showed 2% cash back (2 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the lowest of our 12 daily readings since Nov 24). BeFrugal's page for Gap showed 9.1% cash back the same morning.
 
 Yes. On November 25, 2026, Rakuten's Gap page showed 2% cash back, with no raised rate two days before Black Friday. Collabs, Gap Home, gift cards, items sold and shipped by third-party sellers and the part of an order paid with reward points earn nothing.
 
@@ -81,6 +81,8 @@ Taxes and shipping do not count.
 ## When it shows up
 
 The posting line says cash back is added to the Rakuten account "tomorrow", after the order is confirmed. Payment follows on Rakuten's schedule of four dates a year; see [when Rakuten pays](/rakuten-when-do-you-get-paid/).
+
+Another clothing store, read December 5, 2026: [Aerie at 2% on Rakuten, and what is known about its Cyber Monday rate](/rakuten-aerie-cash-back-how-it-works/).
 
 ## Who should skip it
 

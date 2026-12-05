@@ -1,15 +1,16 @@
-# Is Rakuten having a sale today? December 4: LEGO at up to 20%
+# Is Rakuten having a sale today? December 5: Columbia at 22%
 
 Source: https://itsworththefee.com/is-rakuten-having-a-sale-today/
-Promotions page read: 2026-12-04
+Promotions page read: 2026-12-05
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-Rakuten's sale named for today is its Big Deal Reveal: the store for December 4, 2026 is LEGO, and its Rakuten page showed up to 20% cash back at this site's morning reading (up to 20% announced on Rakuten's blog). 6 stores showed a higher rate than the day before: LEGO (up to 2.5% to up to 20%), Omaha Steaks (4% to 10%), PetSmart (10% to 15%), Avis (2.5% to 5%) and 2 more. On December 4, 2026, Rakuten's own promotions page names no cash back rate in its first heading, which reads "Extra Cash Back stores". Of the 498 stores this site read that morning, 20 (4%) showed 10% cash back or more and 9 (2%) showed 15% or more, against an average of 34% and 13% of stores read over the previous 7 readings.
+Rakuten's sale named for today is its Big Deal Reveal: the store for December 5, 2026 is Columbia, and its Rakuten page showed 22% cash back at this site's morning reading (22% announced on Rakuten's blog). 30 stores showed a higher rate than the day before: Columbia (2% to 22%), Mixbook (4% to 12%), Sixt (4% to 12%), Solo Stove (3.5% to 10.5%) and 26 more. Yes: on December 5, 2026, Rakuten's own promotions page is headed "Triple Cash Back stores", with no end date stated. Of the 502 stores this site read that morning, 21 (4%) showed 10% cash back or more and 9 (2%) showed 15% or more, against an average of 27% and 10% of stores read over the previous 7 readings.
 
-The promotions page headline last changed on December 2, 2026, from "10% Cash Back stores" to "Extra Cash Back stores". In store readings going back to November 24, 2026, the day with the largest share of stores at 15% or more was November 30, 2026 (81 of 170 stores read), and at 10% or more it was November 27, 2026 (41 of 77 stores read).
+The promotions page headline last changed on December 5, 2026, from "Extra Cash Back stores" to "Triple Cash Back stores". In store readings going back to November 24, 2026, the day with the largest share of stores at 15% or more was November 30, 2026 (81 of 170 stores read), and at 10% or more it was November 27, 2026 (41 of 77 stores read).
 
 ## Every day read
 
+- 2026-12-05: headline "Triple Cash Back stores"; stores at 10% or more 21 of 502; at 15% or more 9 of 502.
 - 2026-12-04: headline "Extra Cash Back stores"; stores at 10% or more 20 of 498; at 15% or more 9 of 498.
 - 2026-12-03: headline "Extra Cash Back stores"; stores at 10% or more 20 of 503; at 15% or more 9 of 503.
 - 2026-12-02: headline "Extra Cash Back stores"; stores at 10% or more 21 of 353; at 15% or more 11 of 353.
@@ -34,13 +35,13 @@ The promotions page headline last changed on December 2, 2026, from "10% Cash Ba
 ## Questions
 
 **Is Rakuten having a sale today?**
-Rakuten's sale named for today is its Big Deal Reveal: the store for December 4, 2026 is LEGO, and its Rakuten page showed up to 20% cash back at this site's morning reading (up to 20% announced on Rakuten's blog). 6 stores showed a higher rate than the day before: LEGO (up to 2.5% to up to 20%), Omaha Steaks (4% to 10%), PetSmart (10% to 15%), Avis (2.5% to 5%) and 2 more. On December 4, 2026, Rakuten's own promotions page names no cash back rate in its first heading, which reads "Extra Cash Back stores". Of the 498 stores this site read that morning, 20 (4%) showed 10% cash back or more and 9 (2%) showed 15% or more, against an average of 34% and 13% of stores read over the previous 7 readings.
+Rakuten's sale named for today is its Big Deal Reveal: the store for December 5, 2026 is Columbia, and its Rakuten page showed 22% cash back at this site's morning reading (22% announced on Rakuten's blog). 30 stores showed a higher rate than the day before: Columbia (2% to 22%), Mixbook (4% to 12%), Sixt (4% to 12%), Solo Stove (3.5% to 10.5%) and 26 more. Yes: on December 5, 2026, Rakuten's own promotions page is headed "Triple Cash Back stores", with no end date stated. Of the 502 stores this site read that morning, 21 (4%) showed 10% cash back or more and 9 (2%) showed 15% or more, against an average of 27% and 10% of stores read over the previous 7 readings.
 
 **Is Rakuten having a double cash back or 15% cash back sale today?**
-On December 4, 2026, Rakuten's own promotions page names no cash back rate in its first heading, which reads "Extra Cash Back stores". 20 of 498 stores read showed 10% or more and 9 showed 15% or more.
+Yes: on December 5, 2026, Rakuten's own promotions page is headed "Triple Cash Back stores", with no end date stated. 21 of 502 stores read showed 10% or more and 9 showed 15% or more.
 
 **How many stores are at 10% cash back or more on Rakuten today?**
-Of the 498 stores this site read that morning, 20 (4%) showed 10% cash back or more and 9 (2%) showed 15% or more, against an average of 34% and 13% of stores read over the previous 7 readings.
+Of the 502 stores this site read that morning, 21 (4%) showed 10% cash back or more and 9 (2%) showed 15% or more, against an average of 27% and 10% of stores read over the previous 7 readings.
 
 **When is the next Rakuten Big Give Week or double cash back sale?**
-Rakuten's promotions page gave no date for a coming event on December 4, 2026, and this page does not forecast one. In store readings going back to November 24, 2026, the day with the largest share of stores at 15% or more was November 30, 2026 (81 of 170 stores read), and at 10% or more it was November 27, 2026 (41 of 77 stores read).
+Rakuten's promotions page gave no date for a coming event on December 5, 2026, and this page does not forecast one. In store readings going back to November 24, 2026, the day with the largest share of stores at 15% or more was November 30, 2026 (81 of 170 stores read), and at 10% or more it was November 27, 2026 (41 of 77 stores read).

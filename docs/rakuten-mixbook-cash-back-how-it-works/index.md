@@ -1,15 +1,16 @@
-# Rakuten Mixbook cash back today: 4%
+# Rakuten Mixbook cash back today: 12%
 
 Source: https://itsworththefee.com/rakuten-mixbook-cash-back-how-it-works/
-Rates read: 2026-12-04
+Rates read: 2026-12-05
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On December 4, 2026, Rakuten's page for Mixbook showed 4% cash back. It showed the same headline rate on all 3 days we read it since Dec 2. BeFrugal's page for Mixbook showed up to 13% cash back the same morning.
+On December 5, 2026, Rakuten's page for Mixbook showed 12% cash back. That is the highest of our 4 daily readings since Dec 2; the lowest was 4%, last seen Dec 4. BeFrugal's page for Mixbook showed up to 13% cash back the same morning.
 
 ## Every reading of Mixbook
 
 | Day read | Headline rate |
 |---|---|
+| 2026-12-05 | 12% |
 | 2026-12-04 | 4% |
 | 2026-12-03 | 4% |
 | 2026-12-02 | 4% |
@@ -17,13 +18,13 @@ On December 4, 2026, Rakuten's page for Mixbook showed 4% cash back. It showed t
 ## Quick answers
 
 **What is the Rakuten cash back rate at Mixbook today?**
-On December 4, 2026, Rakuten's page for Mixbook showed 4% cash back. It showed the same headline rate on all 3 days we read it since Dec 2. BeFrugal's page for Mixbook showed up to 13% cash back the same morning.
+On December 5, 2026, Rakuten's page for Mixbook showed 12% cash back. That is the highest of our 4 daily readings since Dec 2; the lowest was 4%, last seen Dec 4. BeFrugal's page for Mixbook showed up to 13% cash back the same morning.
 
 **What is the highest Rakuten rate Mixbook has shown?**
-Every one of our 3 daily readings since December 2, 2026 showed 4% cash back, so there is no higher or lower reading to compare.
+The highest of our 4 daily readings since December 2, 2026 is 12% cash back, last seen December 5, 2026. The lowest is 4% cash back, last seen December 4, 2026.
 
 **How often does the Rakuten rate at Mixbook change?**
-In 3 daily readings since December 2, 2026, the headline changed 0 times. It has shown 4% cash back on every reading.
+In 4 daily readings since December 2, 2026, the headline changed 1 time. It has shown 12% cash back since December 5, 2026.
 
 ## Sources
 

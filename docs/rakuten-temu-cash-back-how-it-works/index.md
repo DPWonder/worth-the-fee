@@ -1,11 +1,11 @@
 # Rakuten Temu cash back: does it work, and what is excluded?
 
 Source: https://itsworththefee.com/rakuten-temu-cash-back-how-it-works/
-Rate read from Rakuten: 2026-12-04
+Rate read from Rakuten: 2026-12-05
 Facts checked: 2026-11-24
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On December 4, 2026, Rakuten's page for Temu showed 2% cash back (2 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the same on all 11 days we read it since Nov 24). BeFrugal's page for Temu showed up to 45% cash back the same morning.
+On December 5, 2026, Rakuten's page for Temu showed 2% cash back (2 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the same on all 12 days we read it since Nov 24). BeFrugal's page for Temu showed up to 45% cash back the same morning.
 
 Yes, on Temu's website only. On November 24, 2026, Rakuten's Temu page showed 2% cash back, paid on orders up to a maximum cart size of $250. Orders placed in the Temu app, phones, tablets, laptops and any order with items put in the cart before clicking through Rakuten are excluded.
 

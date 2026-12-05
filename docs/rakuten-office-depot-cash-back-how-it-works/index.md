@@ -1,11 +1,11 @@
 # Rakuten Office Depot cash back: does it work, and what is excluded?
 
 Source: https://itsworththefee.com/rakuten-office-depot-cash-back-how-it-works/
-Rate read from Rakuten: 2026-12-04
+Rate read from Rakuten: 2026-12-05
 Facts checked: 2026-11-25
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On December 4, 2026, Rakuten's page for Office Depot showed 2% cash back (2 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the lowest of our 11 daily readings since Nov 24). BeFrugal's page for Office Depot showed up to 10% cash back the same morning.
+On December 5, 2026, Rakuten's page for Office Depot showed 2% cash back (2 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the lowest of our 12 daily readings since Nov 24). BeFrugal's page for Office Depot showed up to 10% cash back the same morning.
 
 Yes, Rakuten pays cash back at Office Depot and OfficeMax, which share one store page. On November 25, 2026, that page showed 2% cash back with no raised rate. Gift cards, postage stamps and Business Services Division orders earn nothing, and the store's cookie consent must be accepted on its site.
 

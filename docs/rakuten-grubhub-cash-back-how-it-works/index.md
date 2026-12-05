@@ -1,15 +1,16 @@
 # Rakuten Grubhub cash back today: up to 4%
 
 Source: https://itsworththefee.com/rakuten-grubhub-cash-back-how-it-works/
-Rates read: 2026-12-04
+Rates read: 2026-12-05
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On December 4, 2026, Rakuten's page for Grubhub showed up to 4% cash back. Rakuten's terms on that page, read December 2, 2026, say gift cards, corporate account orders and stores powered by Instacart earn nothing. It showed the same headline rate on all 3 days we read it since Dec 2. BeFrugal's page for Grubhub showed no cash back the same morning.
+On December 5, 2026, Rakuten's page for Grubhub showed up to 4% cash back. Rakuten's terms on that page, read December 2, 2026, say gift cards, corporate account orders and stores powered by Instacart earn nothing. It showed the same headline rate on all 4 days we read it since Dec 2. BeFrugal's page for Grubhub showed no cash back the same morning.
 
 ## Every reading of Grubhub
 
 | Day read | Headline rate |
 |---|---|
+| 2026-12-05 | Up to 4% |
 | 2026-12-04 | Up to 4% |
 | 2026-12-03 | Up to 4% |
 | 2026-12-02 | Up to 4% |
@@ -25,13 +26,13 @@ Read 2026-12-02.
 ## Quick answers
 
 **What is the Rakuten cash back rate at Grubhub today?**
-On December 4, 2026, Rakuten's page for Grubhub showed up to 4% cash back. Rakuten's terms on that page, read December 2, 2026, say gift cards, corporate account orders and stores powered by Instacart earn nothing. It showed the same headline rate on all 3 days we read it since Dec 2. BeFrugal's page for Grubhub showed no cash back the same morning.
+On December 5, 2026, Rakuten's page for Grubhub showed up to 4% cash back. Rakuten's terms on that page, read December 2, 2026, say gift cards, corporate account orders and stores powered by Instacart earn nothing. It showed the same headline rate on all 4 days we read it since Dec 2. BeFrugal's page for Grubhub showed no cash back the same morning.
 
 **What is the highest Rakuten rate Grubhub has shown?**
-Every one of our 3 daily readings since December 2, 2026 showed up to 4% cash back, so there is no higher or lower reading to compare.
+Every one of our 4 daily readings since December 2, 2026 showed up to 4% cash back, so there is no higher or lower reading to compare.
 
 **How often does the Rakuten rate at Grubhub change?**
-In 3 daily readings since December 2, 2026, the headline changed 0 times. It has shown up to 4% cash back on every reading.
+In 4 daily readings since December 2, 2026, the headline changed 0 times. It has shown up to 4% cash back on every reading.
 
 **What is excluded from Rakuten cash back at Grubhub?**
 As read on December 2, 2026 from the terms on Rakuten's page for Grubhub: Gift cards earn nothing. Orders placed with a self-service Grubhub Corporate Account earn nothing. Orders from stores that are powered by Instacart earn nothing.

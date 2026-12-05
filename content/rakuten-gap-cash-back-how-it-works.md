@@ -82,6 +82,8 @@ Taxes and shipping do not count.
 
 The posting line says cash back is added to the Rakuten account "tomorrow", after the order is confirmed. Payment follows on Rakuten's schedule of four dates a year; see [when Rakuten pays](/rakuten-when-do-you-get-paid/).
 
+Another clothing store, read December 5, 2026: [Aerie at 2% on Rakuten, and what is known about its Cyber Monday rate](/rakuten-aerie-cash-back-how-it-works/).
+
 ## Who should skip it
 
 - You have a code from Gap's emails or app that is not on Rakuten. Using it voids the 2%.

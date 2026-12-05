@@ -1,15 +1,16 @@
-# Rakuten Steve Madden cash back today: 6%
+# Rakuten Steve Madden cash back today: 3%
 
 Source: https://itsworththefee.com/rakuten-steve-madden-cash-back-how-it-works/
-Rates read: 2026-12-04
+Rates read: 2026-12-05
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On December 4, 2026, Rakuten's page for Steve Madden showed 6% cash back. Rakuten's terms on that page, read December 2, 2026, say gift cards earn nothing, and a coupon code not listed on Rakuten may void the cash back. That is the lowest of our 6 daily readings since Nov 29; the highest was 15%, last seen Nov 30. BeFrugal's page for Steve Madden showed 9% cash back the same morning. Capital One Shopping's page for Steve Madden showed 3% back in Shopping Rewards, redeemed for e-gift cards, the same day.
+On December 5, 2026, Rakuten's page for Steve Madden showed 3% cash back. Rakuten's terms on that page, read December 2, 2026, say gift cards earn nothing, and a coupon code not listed on Rakuten may void the cash back. That is the lowest of our 7 daily readings since Nov 29; the highest was 15%, last seen Nov 30. BeFrugal's page for Steve Madden showed 9% cash back the same morning. Capital One Shopping's page for Steve Madden showed 3% back in Shopping Rewards, redeemed for e-gift cards, the same day.
 
 ## Every reading of Steve Madden
 
 | Day read | Headline rate |
 |---|---|
+| 2026-12-05 | 3% |
 | 2026-12-04 | 6% |
 | 2026-12-03 | 6% |
 | 2026-12-02 | 6% |
@@ -27,13 +28,13 @@ Read 2026-12-02.
 ## Quick answers
 
 **What is the Rakuten cash back rate at Steve Madden today?**
-On December 4, 2026, Rakuten's page for Steve Madden showed 6% cash back. Rakuten's terms on that page, read December 2, 2026, say gift cards earn nothing, and a coupon code not listed on Rakuten may void the cash back. That is the lowest of our 6 daily readings since Nov 29; the highest was 15%, last seen Nov 30. BeFrugal's page for Steve Madden showed 9% cash back the same morning. Capital One Shopping's page for Steve Madden showed 3% back in Shopping Rewards, redeemed for e-gift cards, the same day.
+On December 5, 2026, Rakuten's page for Steve Madden showed 3% cash back. Rakuten's terms on that page, read December 2, 2026, say gift cards earn nothing, and a coupon code not listed on Rakuten may void the cash back. That is the lowest of our 7 daily readings since Nov 29; the highest was 15%, last seen Nov 30. BeFrugal's page for Steve Madden showed 9% cash back the same morning. Capital One Shopping's page for Steve Madden showed 3% back in Shopping Rewards, redeemed for e-gift cards, the same day.
 
 **What is the highest Rakuten rate Steve Madden has shown?**
-The highest of our 6 daily readings since November 29, 2026 is 15% cash back, last seen November 30, 2026. The lowest is 6% cash back, last seen December 4, 2026.
+The highest of our 7 daily readings since November 29, 2026 is 15% cash back, last seen November 30, 2026. The lowest is 3% cash back, last seen December 5, 2026.
 
 **How often does the Rakuten rate at Steve Madden change?**
-In 6 daily readings since November 29, 2026, the headline changed 3 times. It has shown 6% cash back since December 2, 2026.
+In 7 daily readings since November 29, 2026, the headline changed 4 times. It has shown 3% cash back since December 5, 2026.
 
 **What is excluded from Rakuten cash back at Steve Madden?**
 As read on December 2, 2026 from the terms on Rakuten's page for Steve Madden: Gift cards earn nothing. A coupon code not listed on Rakuten may void the cash back.
