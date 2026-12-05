@@ -2,12 +2,14 @@
 
 Source: https://itsworththefee.com/rakuten-dyson-cash-back-how-it-works/
 Rate read from Rakuten: 2026-12-05
-Facts checked: 2026-12-03
+Facts checked: 2026-12-05
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
 On December 5, 2026, Rakuten's page for Dyson showed 6% cash back (6 Membership Rewards points per dollar if your Rakuten account is set to Amex points; our 12 daily readings since Nov 24 range from 1% to 20%). BeFrugal's page for Dyson showed 7% cash back the same morning.
 
 On December 3, 2026, Rakuten's Dyson page showed 1% cash back online and 1% in Dyson's own stores, after 20% online on Cyber Monday and 10% on November 24. Yes, Rakuten pays at Dyson: refurbished machines, spare and replacement parts, accessories and gift cards earn nothing.
+
+**Does Rakuten give cash back on Dyson today?** Yes. On December 5, 2026 (read 3:25 PM PT), Rakuten's Dyson page showed 6% cash back online, with Rakuten's own label "was 1%", and 1% in Dyson's stores. On a $400 machine that is $24. The rate was 1% on December 2, 3 and 4, so the raised rate came back on December 5. This site's reading that morning showed BeFrugal at 7% and Capital One Shopping at 2.5% for Dyson; see [which cash back site pays most at Dyson today](/which-cash-back-site-pays-most-at-dyson/).
 
 | Dyson on Rakuten, December 3, 2026 | Reading |
 |---|---|
@@ -91,7 +93,7 @@ Rakuten's page says Dyson accepts returns within 30 days of delivery and that re
 
 The page says cash back is added to the Rakuten account in a few days, as pending. Online purchases typically take 3 to 14 weeks to be confirmed, then are paid on the next of four dates a year. See [when Rakuten pays](/rakuten-when-do-you-get-paid/) and [what to do when cash back did not track](/rakuten-missing-cash-back-what-to-do/). Card rewards are separate; see [stacking with card rewards](/rakuten-stack-with-credit-card-rewards/).
 
-## Daily readings, November 24 to December 3, 2026
+## Daily readings, November 24 to December 5, 2026
 
 This site's tracker reads Dyson's headline online rate on Rakuten every morning:
 
@@ -107,8 +109,10 @@ This site's tracker reads Dyson's headline online rate on Rakuten every morning:
 | December 1 | 10% |
 | December 2 | 1% |
 | December 3 | 1% |
+| December 4 | 1% |
+| December 5 | 6% |
 
-The raised rate that started before November 21 ended overnight between December 1 and 2. On December 3 the page showed no "was" label, so 1% is the plain rate. The gap is the widest of the stores this site follows closely: on a $400 machine, $80 on Cyber Monday against $4 on December 3.
+The raised rate that started before November 21 ended overnight between December 1 and 2. On December 3 the page showed no "was" label, so 1% is the plain rate. On December 5 the page showed 6% with the label "was 1%": a raised rate again, with no end date on the page. The gap is the widest of the stores this site follows closely: on a $400 machine, $80 on Cyber Monday against $4 on December 3.
 
 The terms read on December 3 match the list above: Camerajet toothbrush, The Robot, Chitosan products, refurbished items, spare and replacement parts, accessories, more than 10 of one product, gift cards, and any order outside the Dyson US site. The in-store terms on the page say US stores only, not US territories, gift card purchases excluded, and debit cards run as credit without a PIN.
 
@@ -125,7 +129,7 @@ For every store's rate this morning, see [Rakuten rates today, by store](/rakute
 ## Quick answers
 
 **What rate does Rakuten pay at Dyson?**
-10% online on November 24, 2026, against a usual 1%. In Dyson stores it was 1%.
+6% online on December 5, 2026, which Rakuten's page labels "was 1%", and 1% in Dyson stores. It was 20% on Cyber Monday, November 30, and 1% on December 2 to 4.
 
 **Do refurbished Dyson machines earn cash back?**
 No. Refurbished items, spare parts, replacement parts and accessories are excluded.
