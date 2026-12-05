@@ -1,0 +1,41 @@
+id,started,kind,channel,change,read_on,verdict
+E040,2026-12-05,conversion,chatgpt+bing,"Night desk: when Rakuten's rate overtakes BeFrugal's at a store (BeFrugal led on one of the 7 reading days before), the comparison box stays in its place, says ",2026-12-07,running
+E039,2026-12-05,internal-links,direct,"Night desk: Other Amex cards hub (/amex-cards/) gets one dated line (Gold Card 'as high as 100,000' on the referral link's card list, read 12-05 on Amex's page)",2026-12-07,running
+E038,2026-12-05,content,bing,"Night desk: /rakuten-aerie-cash-back-how-it-works/ for Bing's keyword 'what were rakuten aerie cash backs on cyber monday' (rate read 12-05, the 11-30 gap said ",2026-12-08,running
+E037,2026-12-05,content,chatgpt+direct,"Night desk: 2 more in the mould of the Capital One Shopping referral page (surged 12-04), from its help center and terms read 12-05: /capital-one-shopping-refer",2026-12-08,running
+E036,2026-12-04,internal-links,direct+chatgpt,"Pulse midnight: on the Amex Platinum, Chase Sapphire and Other cash back sites hubs the dated referral-link pages are the first cards (order only; no card, titl",2026-12-07,running
+E035,2026-12-04,ai,claude+chatgpt,AI desk 11:20 PM: /is-capital-one-shopping-worth-it/ opens with 'Yes' and a figure only we read (Dec 4: Capital One Shopping's rate higher than Rakuten's at 17 ,2026-12-06,running
+E034,2026-12-04,internal-links,chatgpt+direct,"Pulse 9 PM: the Chase Total Checking $400 page and the Chase checking referral page linked, with the offer as read Dec 3, from four Sapphire pages (bonus eligib",2026-12-07,running
+E033,2026-12-04,ai,claude+chatgpt,"AI desk 7 PM: /rakuten-referral-link-december-2026/ (protected; title, address, buttons, first paragraph untouched) gets a 'Yes, there is a Rakuten referral lin",2026-12-05,due
+E032,2026-12-04,internal-links,chatgpt+direct,"Pulse 6 PM: the three card referral pages (Amex Platinum, Sapphire Reserve, Sapphire Preferred) linked, with the bonus as read Dec 2, from the pages people land",2026-12-07,running
+E031,2026-12-04,ai,google,Google desk 12-04: pull request 150 on okhosting/awesome-open-data listing the daily Rakuten rate files with a link to /data/ (first link from another site; Goo,2026-12-09,running
+E030,2026-12-04,ai,google+gemini,"Home page gets 'Quick answers': 18 buyer questions, each with its page's own dated one-line answer, a link, and FAQ markup. Why: Google holds 26 pages and decli",2026-12-09,running
+E029,2026-12-04,channel:embed,referral,"New way 3: free embeddable box of today's 10 highest Rakuten rates (/embed/rakuten-top-rates.html, noindex, no referral link, store links tagged utm_source=embe",2026-12-08,running
+E028,2026-12-04,ai,claude+chatgpt,"AI desk: /is-the-rakuten-50-bonus-real/ (protected; title, address, buttons, first paragraph untouched) gets a line under the answer with the offer re-read Dec ",2026-12-05,due
+E027,2026-12-04,ai,chatgpt,"Engine desk (ChatGPT day): /capital-one-shopping-sign-up-bonus/ (the page a ChatGPT sign-up was traced to) now opens with 'Yes, Capital One Shopping has a sign-",2026-12-06,running
+E026,2026-12-04,internal-links,all,"Pulse 3 PM: Capital One Shopping referral page linked from the home page link list, /rakuten-vs-capital-one-shopping/, /rakuten-vs-topcashback-vs-capital-one-sh",2026-12-07,running
+E025,2026-12-04,conversion,chatgpt+bing,"Night desk: mid-page join line ('Not a Rakuten member yet?': the dated $50 offer from links.json, what joining asks for, link to the referral page, button count",2026-12-06,running
+E024,2026-12-04,ai,claude+chatgpt,AI desk: /rakuten-welcome-bonus-vs-referral-bonus/ first sentence now answers 'What's the difference between the Rakuten welcome bonus and the referral bonus?' ,2026-12-05,due
+E023,2026-12-04,internal-links,bing+chatgpt,"Home page hero gets a third button: 'New to Rakuten? The $50 referral bonus, read this month' -> /rakuten-referral-link-december-2026/. Why: home is the top lan",2026-12-07,running
+E022,2026-12-04,drop,google,googlebot noindex on 25 generated store pages with 0 GA landings Nov 6-Dec 3 (1-800 Contacts ... JD Sports); Bing and AI readers keep them; gift-season stores k,2026-12-18,running
+E021,2026-12-04,process,all,"Three new desks on schedule: engine owners daily 11:20 (one search/AI engine a day, 10 probes, one change), outreach desk weekdays 9:40 (max 10 letters, Google-",2026-12-11,running
+E020,2026-12-04,content,chatgpt+bing+google,"Valentine's 2027 flowers/chocolate page (Teleflora 22%, FTD/ProFlowers 15%) and jewelry page (Kay 4%, Zales 2%, Pandora 2%); 'Dates ahead' line links Valentine'",2026-12-07,running
+E019,2026-12-04,listening,all,'Did this page answer your question?' Yes/No box on every indexed page; GA event page_answer; No opens a mail to hello@ with the page,2026-12-07,running
+E018,2026-12-04,conversion,all,'Already on Rakuten?' line on Rakuten referral and bonus pages: names Capital One Shopping $80 and BeFrugal $10 for people who already have Rakuten,2026-12-07,running
+E017,2026-12-04,content,chatgpt+bing+google,Compound the Ray-Ban Meta mould (5 ChatGPT landings in its first week): 3 gift product pages (PS5/Switch/Xbox consoles; AirPods/iPad/Apple gifts; Dyson Airwrap ,2026-12-07,running
+E016,2026-12-04,technical,google+bing,"Review 6 part 2: first-order calculator on /which-cash-back-site-pays-most-today/; December date links (Green Monday Dec 14, Christmas, $50 offer ends Dec 31) o",2026-12-08,running
+E015,2026-12-04,drop,google,"googlebot noindex on the 100 /which-cash-back-site-pays-most-at-<store>/ pages (86-89% alike); hub stays open; Bing unaffected (outside review 6, rank 2)",2026-12-11,running
+E014,2026-12-04,offer,chatgpt+bing,"First-order bonus line (COS $80, Rakuten $50, BeFrugal $10, links to COS bonus page and bonuses compared) on all Rakuten, comparison, BeFrugal and COS pages; pa",2026-12-07,running
+E013,2026-12-04,new-pages:measured-volume,google+assistants,"6 pages for gaps with measured Google volume (DataForSEO): capital one shopping gift card options 720, rewards expire 720, worth it 480; rakuten vs topcashback ",2026-12-09,running
+E012,2026-12-04,new-pages:typed-questions,search+assistants,"10 pages for questions people type with no page before (from 163 mined from Google/Bing autocomplete): BeFrugal legit/how it works/vs TopCashback, Capital One S",2026-12-09,running
+E011,2026-12-04,answer-format,other_ai,"Free CC BY data (JSON+CSV) of the 100-store three-site comparison, linked from hub and llms.txt",2026-12-11,running
+E010,2026-12-04,new-pages:event,chatgpt,"Year-round event mould: Green Monday 2026 page (Dec 14), re-read each morning, linked from Cyber Monday page; next events from the calendar in owner-log 12-04",2026-12-08,running
+E009,2026-12-03,new page type,search+assistants,"Generated: which of Rakuten, BeFrugal and Capital One Shopping pays most at each of 100 stores, plus a hub; linked from 100 Rakuten store pages and the home pag",2026-12-11,running
+E008,2026-12-03,answer-format,bing+chatgpt,"/is-rakuten-having-a-sale-today/ (unprotected, 0 landings) now leads with the day's Big Deal Reveal store and rate and the stores whose rate rose since the read",2026-12-06,running
+E007,2026-12-03,measurement,all,referral_click also counted on middle-click (auxclick),2026-12-07,running
+E006,2026-12-03,internal-links,all,One line inside the body of 226 Rakuten pages linking to the referral page and /offers/,2026-12-07,running
+E005,2026-12-03,technical,bing,IndexNow sent only after GitHub Pages deploy is live (publish.sh and 5 AM cloud run),2026-12-10,running
+E004,2026-12-03,drop,social,"Daily posts on Medium, Bluesky, Pinterest stopped",2026-12-10,running
+E003,2026-12-03,new-pages:store,chatgpt,"3 store pages a day (was 1), first stores on Rakuten's raised-rate list with no page",2026-12-07,running
+E002,2026-12-03,new-pages:event,chatgpt,"Morning job writes a dated page for every Rakuten-named December event, Black Friday format",2026-12-07,running
+E001,2026-12-03,answer-format,chatgpt,Rakuten referral link written out in full under the disclosure on the referral page (10:30 AM) and 10 more Rakuten referral pages (11:40 AM),2026-12-05,due

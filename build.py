@@ -1907,6 +1907,43 @@ def _bonus(key, pattern):
     return m.group(1) if m else ""
 
 
+def quick_join():
+    """A short offer line with its button straight under the short answer, on pages whose first referral button sits far
+    down. Measured 2026-12-05 on a 390x844 phone: the two pages ChatGPT names most (Best Buy, sign-up bonuses compared) had
+    their first button 2.45 and 3.0 screens down and turned 4 ChatGPT landings into 0 presses on 12-04, against 1.3 to 1.46
+    screens on the pages that convert. Additive only: nothing already on the page moves, and the full dated offer text stays
+    in the box below. Amounts come from links.json; a program whose amount cannot be read is left out."""
+    said = {"capitaloneshopping": (_bonus("capitaloneshopping", r"\$(\d+) in rewards"), "Capital One Shopping: ${a} in rewards for a new user who joins through a link"),
+            "rakuten": (_bonus("rakuten", r"\$(\d+) bonus after you join"), "Rakuten: ${a} after $50 of qualifying purchases for a new member who joins through a link")}
+    n = 0
+    for f in OUT.glob("*/index.html"):
+        page = f.read_text()
+        if 'class="minicta quickjoin"' in page or '<meta name="robots" content="noindex"' in page:
+            continue
+        ans = re.search(r'<div class="answer">.*?</div>', page, re.S)
+        if not ans:
+            continue
+        rest = page[ans.end():]
+        first = re.search(r'data-go="([a-z]+)" data-pos="top"', rest)
+        if not first:
+            continue
+        gap = len(re.sub(r"<[^>]+>", "", re.sub(r"<script.*?</script>", "", rest[:first.start()], flags=re.S)))
+        if gap < 700:   # the button is already within about a screen and a half of the answer
+            continue
+        top = re.findall(r'data-go="([a-z]+)" data-pos="top"', rest)
+        keys = [k for k in ("capitaloneshopping", "rakuten") if k in top and said[k][0]]
+        if not keys:
+            continue
+        line = "; ".join(said[k][1].replace("{a}", said[k][0]) for k in keys)
+        btns = " ".join(f'<a class="btn small" rel="sponsored nofollow" data-go="{k}" data-pos="quick" href="{BASE}go/{k}/">'
+                        f'{esc(LINKS[k]["button"])}</a>' for k in keys)
+        block = (f'<p class="minicta quickjoin"><span><strong>New here?</strong> {line}, as last checked; the dated terms are in the box '
+                 f'below. Referral link{"s" if len(keys) > 1 else ""}: we earn if you sign up.</span> {btns}</p>')
+        f.write_text(page[:ans.end()] + block + page[ans.end():])
+        n += 1
+    return n
+
+
 def first_order_line():
     """For a first purchase, the new-member bonuses are larger than a few points of rate. Amounts come from links.json (the
     offer lines the daily run re-reads), so a changed offer changes this line; an amount it cannot find is left out.
@@ -3711,6 +3748,7 @@ b.addEventListener('click',function(){{try{{localStorage.setItem('wtf_noga','1')
                 + [c[2] for c in cats]]
     write("llms-full.txt", f"# {NAME}: full text\n\n> {TAGLINE}\n\n" + "\n---\n\n".join(
         daily_md + [(OUT / p["slug"] / "index.md").read_text() for p in pages] + [r[3] for _, _, r in stores]))
+    print(f"quick join line on {quick_join()} pages")
     home_answers()
     # the pages whose built HTML differs from the copy last published: the only ones search engines are told about
     changed = [u for u, _ in urls if before.get(u + "index.html") != _blob_id((OUT / u / "index.html").read_bytes())]
