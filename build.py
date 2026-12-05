@@ -3637,7 +3637,19 @@ b.addEventListener('click',function(){{try{{localStorage.setItem('wtf_noga','1')
         write(f"go/{k}/index.html", page)
 
     write("404.html", layout(f"Page not found | {NAME}", "Page not found.",
-                             f'<div class="wrap narrow"><article class="prose"><h1>Page not found</h1><p><a href="{BASE}">See all questions</a>.</p></article></div>',
+                             f'<div class="wrap narrow"><article class="prose"><h1>Page not found</h1>'
+                             f'<p id="moved">That address has no page. The pages people ask for most:</p>'
+                             f'<ul><li><a href="/rakuten-cash-back-rates-today-by-store/">Rakuten cash back rates today, by store</a></li>'
+                             f'<li><a href="/rakuten-sign-up-bonus-today/">The Rakuten sign-up bonus, read today</a></li>'
+                             f'<li><a href="/cash-back-sign-up-bonuses-compared/">Cash back sign-up bonuses compared</a></li>'
+                             f'<li><a href="/which-cash-back-site-pays-most-today/">Which cash back site pays most today</a></li></ul>'
+                             f'<p><a href="{BASE}">See all questions</a>.</p></article></div>'
+                             # An address an assistant gave a reader that has no page (pulse 12-05: one AI landing on /rakuten-cash-back-rates)
+                             # goes on to the page that answers it, after the visit is counted with its true source. Add a line per address seen.
+                             '<script>(function(){var m={"/rakuten-cash-back-rates":["/rakuten-cash-back-rates-today-by-store/","Rakuten cash back rates today, by store"]};'
+                             'var p=location.pathname.replace(/\\/+$/,"").toLowerCase(),t=m[p];if(!t)return;var e=document.getElementById("moved");'
+                             'if(e){e.textContent="Opening: ";var a=document.createElement("a");a.href=t[0];a.textContent=t[1];e.appendChild(a);}'
+                             'setTimeout(function(){location.replace(t[0]+location.search);},1500);})();</script>',
                              "404.html", noindex=True))
 
     has_hist = rate_history_page()
