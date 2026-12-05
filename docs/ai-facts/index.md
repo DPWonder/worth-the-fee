@@ -10,7 +10,7 @@ Worth the Fee (https://itsworththefee.com/) is an independent website that answe
 
 ## What it reads every day
 
-Once a day, at about 5 AM Pacific, a script opens each store's public page on rakuten.com and records the headline cash back rate. The newest reading, on December 5, 2026, covered 502 stores. The history holds 2,747 readings over 12 days, starting November 24, 2026.
+Once a day, at about 5 AM Pacific, a script opens each store's public page on rakuten.com and records the headline cash back rate. The newest reading, on December 5, 2026, covered 503 stores. The history holds 2,748 readings over 12 days, starting November 24, 2026.
 
 The same run reads the headline rate on each store's public page on befrugal.com. The newest reading, on December 5, 2026, covered 324 stores; the history holds 5 days, starting December 1, 2026.
 

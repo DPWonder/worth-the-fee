@@ -216,10 +216,40 @@ def pct(rate):
 
 def main():
     today = datetime.date.today()
-    with ThreadPoolExecutor(8) as ex:
-        res = list(ex.map(fetch, STORES))
-    # One slower second try for any store that did not answer, so a busy moment does not leave a gap in the history.
-    res = [g or fetch(s) for g, s in zip(res, STORES)]
+    import sys, time
+    only_missing = "--missing" in sys.argv
+    old = list(csv.DictReader(HIST.open())) if HIST.exists() else []
+    if only_missing:
+        # Fill today's gaps only: keep every reading already taken today, and ask again, one store at a time, for stores
+        # that answered on the last reading day but not today (2026-12-05: 17 stores did not answer at 2:35 AM, and a
+        # protected store page lost its rate link, which stopped the publish).
+        have = {h["store"]: h["rate"] for h in old if h["date"] == today.isoformat()}
+        if not have:
+            raise SystemExit("no reading today yet; run rates.py without --missing")
+        last = max((h["date"] for h in old if h["date"] < today.isoformat()), default="")
+        before = {h["store"] for h in old if h["date"] == last}
+        res, asked, filled = [], 0, 0
+        for s in STORES:
+            if s[0] in have:
+                res.append((s[0], s[1], s[2], have[s[0]]))
+            elif s[0] in before:
+                asked += 1; g = fetch(s); time.sleep(2)
+                filled += bool(g); res.append(g)
+            else:
+                res.append(None)
+        print(f"missing stores asked again: {asked}; answered: {filled}")
+        if not filled:
+            return
+    else:
+        with ThreadPoolExecutor(8) as ex:
+            res = list(ex.map(fetch, STORES))
+        # One slower second try for any store that did not answer, so a busy moment does not leave a gap in the history.
+        res = [g or fetch(s) for g, s in zip(res, STORES)]
+        # And a third, one at a time with a pause, when only a few are still silent (Rakuten refuses bursts at times).
+        if sum(1 for g in res if not g) <= 60:
+            for i, s in enumerate(STORES):
+                if not res[i]:
+                    time.sleep(2); res[i] = fetch(s)
     got = [g for g in res if g]
     if len(got) < 0.8 * len(STORES):
         raise SystemExit(f"only {len(got)} stores read; page left as it was")
@@ -238,6 +268,8 @@ def main():
     # The clock time of each day's reading (Pacific), so pages can say when the rates were read, not only the day.
     times = json.loads(TIMES.read_text()) if TIMES.exists() else {}
     now = datetime.datetime.now()
+    if only_missing and today.isoformat() in times:  # the day's reading time stays the first reading's
+        now = datetime.datetime.combine(today, datetime.time(*map(int, times[today.isoformat()].split(":"))))
     times[today.isoformat()] = now.strftime("%H:%M")
     clock = now.strftime("%-I:%M %p")
     TIMES.write_text(json.dumps(times, indent=0, sort_keys=True) + "\n")

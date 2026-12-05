@@ -9,8 +9,8 @@
  "how_read": "Once a day, at about 5 AM Pacific, a script reads each public page and records what it shows.",
  "date_read": "2026-12-05",
  "what": "Stores whose Rakuten headline rate on 2026-12-05 differs from that store's reading before it.",
- "stores": 50,
- "up": 31,
+ "stores": 51,
+ "up": 32,
  "down": 19,
  "movers": [
   {
@@ -49,6 +49,14 @@
    "store": "Bass Pro Shops",
    "from": "3%",
    "to": "9%",
+   "direction": "up",
+   "previous_reading": "2026-12-04",
+   "page": null
+  },
+  {
+   "store": "Carhartt",
+   "from": "2%",
+   "to": "6%",
    "direction": "up",
    "previous_reading": "2026-12-04",
    "page": null

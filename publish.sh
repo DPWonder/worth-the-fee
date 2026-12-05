@@ -13,6 +13,8 @@ trap 'rm -rf "$L"' EXIT
 git pull -q --rebase --autostash origin main 2>/dev/null || echo "Could not pull first; continuing."
 # Once a day, read today's Rakuten store rates into the tracker page (skipped quietly if Rakuten cannot be read).
 grep -q "^$(date +%F)," research/rakuten-rates.csv 2>/dev/null || .venv/bin/python rates.py >/dev/null 2>&1 || echo "Rate tracker not refreshed today."
+# Stores that did not answer the day's first reading are asked again, one at a time, on every publish until they answer.
+.venv/bin/python rates.py --missing 2>/dev/null | head -1
 grep -q "^$(date +%F)," research/card-offers.csv 2>/dev/null || .venv/bin/python offers.py >/dev/null 2>&1 || echo "Card offers not refreshed today."
 grep -q "^$(date +%F)," research/program-offers.csv 2>/dev/null || .venv/bin/python program_offers.py >/dev/null 2>&1 || echo "Program offers not read today."
 grep -q "^$(date +%F)," research/rakuten-events.csv 2>/dev/null || .venv/bin/python events.py >/dev/null 2>&1 || echo "Rakuten promotions page not read today."

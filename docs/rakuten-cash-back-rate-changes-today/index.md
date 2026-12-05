@@ -4,7 +4,7 @@ Source: https://itsworththefee.com/rakuten-cash-back-rate-changes-today/
 Rates read: 2026-12-05
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On December 5, 2026, 30 stores showed a higher Rakuten cash back rate than on December 4, 2026, 17 showed a lower one and 438 showed the same, of 485 read on both days. The biggest rise was Columbia, from 2% to 22%.
+On December 5, 2026, 31 stores showed a higher Rakuten cash back rate than on December 4, 2026, 17 showed a lower one and 438 showed the same, of 486 read on both days. The biggest rise was Columbia, from 2% to 22%.
 
 ## Stores that went up
 
@@ -24,6 +24,7 @@ On December 5, 2026, 30 stores showed a higher Rakuten cash back rate than on De
 | Academy Sports | 2% | 6% |
 | Ace Hardware | Up to 2% | Up to 6% |
 | Adidas | Up to 4% | Up to 8% |
+| Carhartt | 2% | 6% |
 | Dermstore | 6% | 10% |
 | HSN | 2% | 6% |
 | Jared | 2% | 6% |
@@ -67,7 +68,7 @@ On December 5, 2026, 30 stores showed a higher Rakuten cash back rate than on De
 
 | Read on | Went up | Went down | Same | Biggest move |
 |---|---|---|---|---|
-| 2026-12-05 | 30 | 17 | 438 | NordVPN down, from 95% to 20% |
+| 2026-12-05 | 31 | 17 | 438 | NordVPN down, from 95% to 20% |
 | 2026-12-04 | 6 | 9 | 471 | LEGO up, from up to 2.5% to up to 20% |
 | 2026-12-03 | 4 | 5 | 333 | Neiman Marcus down, from up to 20% to 2% |
 | 2026-12-02 | 5 | 81 | 82 | Men's Wearhouse down, from 17% to 2.5% |
@@ -78,10 +79,10 @@ On December 5, 2026, 30 stores showed a higher Rakuten cash back rate than on De
 ## Quick answers
 
 **Did Rakuten cash back rates change today?**
-Yes. On December 5, 2026, 30 of 485 stores showed a higher headline rate than on December 4, 2026, 17 showed a lower one and 438 did not move.
+Yes. On December 5, 2026, 31 of 486 stores showed a higher headline rate than on December 4, 2026, 17 showed a lower one and 438 did not move.
 
 **Which Rakuten stores went up today?**
-30 stores rose between December 4, 2026 and December 5, 2026: Columbia (2% to 22%), Mixbook (4% to 12%), Sixt (4% to 12%), Solo Stove (3.5% to 10.5%), Backcountry (3% to 9%), Bass Pro Shops (3% to 9%), Champs Sports (3% to 9%), Hydro Flask (3% to 9%) and 22 more.
+31 stores rose between December 4, 2026 and December 5, 2026: Columbia (2% to 22%), Mixbook (4% to 12%), Sixt (4% to 12%), Solo Stove (3.5% to 10.5%), Backcountry (3% to 9%), Bass Pro Shops (3% to 9%), Champs Sports (3% to 9%), Hydro Flask (3% to 9%) and 23 more.
 
 **How many Rakuten rates went up this week?**
-Across the 7 readings from November 29, 2026 to December 5, 2026, we counted 128 rises and 200 falls against the reading before each. The day with the most rises was November 30, 2026, with 77.
+Across the 7 readings from November 29, 2026 to December 5, 2026, we counted 129 rises and 200 falls against the reading before each. The day with the most rises was November 30, 2026, with 77.

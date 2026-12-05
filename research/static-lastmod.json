@@ -1,8 +1,8 @@
 {
  "/": {
   "date": "2026-12-05",
-  "id": "6bc0631bdef2b72b2c80972243e24a33a117d66c",
-  "nid": "8554123b3518953339ea8d50dbc0921eb26853d6"
+  "id": "27c8bbd226ce9c1547af74c18b784cb3d55e177a",
+  "nid": "9a71eb94a6ff6204dbbdd8b29fd982ee972989e0"
  },
  "/about/": {
   "date": "2026-12-04",
@@ -11,8 +11,8 @@
  },
  "/ai-facts/": {
   "date": "2026-12-05",
-  "id": "2979595cc09c05c5b186da9ced3064311dd502b0",
-  "nid": "fabbc1417ea6d2bbc90742494262842a2a0774ee"
+  "id": "b15ed04489d23f33cbd0ea07673a64af52ca427b",
+  "nid": "69c5f47d7ed6650c54cb4dc077603395810e73d1"
  },
  "/amex-cards/": {
   "date": "2026-12-05",
@@ -41,8 +41,8 @@
  },
  "/befrugal-cash-back-rates-today-by-store/": {
   "date": "2026-12-05",
-  "id": "c8b68d391aaf7dbef25320371c25e853b065b583",
-  "nid": "f26e400c727af3a67590c63f8c007781f9cf7a79"
+  "id": "ce3022136d38fcecd218bcec5d5d521f22380a95",
+  "nid": "e13847579255277b223f615671096d6b0d6dd568"
  },
  "/befrugal-chewy-cash-back-today/": {
   "date": "2026-12-05",
@@ -246,8 +246,8 @@
  },
  "/how-long-has-each-rakuten-rate-lasted/": {
   "date": "2026-12-05",
-  "id": "5cd504e92b39944393e04301fa80d7aa67038f41",
-  "nid": "114840df5c0360ed0f9fdf27373f3341e815e5ce"
+  "id": "ec57d62cc09697a6a5c99721405bdf6833bfa703",
+  "nid": "03c7959eb6878e2a3cad6f370915f4cda7fa96ee"
  },
  "/how-we-check-facts/": {
   "date": "2026-12-04",
@@ -256,13 +256,13 @@
  },
  "/is-rakuten-having-a-sale-today/": {
   "date": "2026-12-05",
-  "id": "7bc5184fd708915fb6c931f6afd7d8633511ebd2",
-  "nid": "8af44d015c05a0a7466ffe35d07a71d2b796df1e"
+  "id": "ae525fc4855ce5d0a191c77c2d4ad960ade55451",
+  "nid": "1bb48d8ec8a4127a8a581d74f3fa88a23e4aa6c8"
  },
  "/offers/": {
   "date": "2026-12-05",
-  "id": "55ad8b9b229ea1f3744148021f318c5592aadf85",
-  "nid": "eec27f370155532b03401b23aa6cc032508185c5"
+  "id": "ebd10f4f435742aa3c35711356d58f9f3d0e8ac7",
+  "nid": "94f2040e3a37a99ea84abc49013c98331e56cd2e"
  },
  "/other-cash-back-sites/": {
   "date": "2026-12-05",
@@ -286,8 +286,8 @@
  },
  "/rakuten-cash-back-rate-changes-today/": {
   "date": "2026-12-05",
-  "id": "2eb0bc185508e00d7ed68993d39a750ff268947f",
-  "nid": "56d3ddfc5509c86174beabf0be2b2c4016569857"
+  "id": "e5119fd15e674f845f33076e3ea7fa7f19b02f1d",
+  "nid": "787b6218d7455f69484fc1dc7f800159a93d35ba"
  },
  "/rakuten-clothing-cash-back-today/": {
   "date": "2026-12-05",
@@ -336,8 +336,8 @@
  },
  "/rakuten-rate-history/": {
   "date": "2026-12-05",
-  "id": "64a8195d3d1b549b252f73b46c227a866d4c7120",
-  "nid": "39581e87f25ab15d46a5883e400bedffc4bd9ac7"
+  "id": "c2397ab6260572816045ad19a61c93eec8d12640",
+  "nid": "603aa84fd8c14f671c4bb9bdb01386d67923b247"
  },
  "/rakuten-rates-after-cyber-monday-2026/": {
   "date": "2026-12-05",
@@ -356,18 +356,18 @@
  },
  "/rakuten-stores-at-10-percent-cash-back-today/": {
   "date": "2026-12-05",
-  "id": "66e1bbb1059de4ba4d66f600fc09c465bd55fdb4",
-  "nid": "822c1bb13abb35399cbc4cc72c5b80ac8851778c"
+  "id": "46b6776f2c4b1a0c7006d03cffb105e5414c5ffe",
+  "nid": "1ed64ac35154dd101f20e782475e92af842192a1"
  },
  "/rakuten-stores-at-15-percent-cash-back-today/": {
   "date": "2026-12-05",
-  "id": "fbe6a4ec2267c2fbd0d7696d44998037b4362690",
-  "nid": "083cedec10e111e0d62b75ffe4336b0e6e85fe7f"
+  "id": "5fef4dcce3b08e99848e39ce7041b83f1dff9a4a",
+  "nid": "671392114a4208f58adf7fa9425c580cf6901ed7"
  },
  "/rakuten-stores-at-highest-rate-today/": {
   "date": "2026-12-05",
-  "id": "88a44526f2ba4fb20cfe8a7f61f8f3f8a278c2b3",
-  "nid": "fde5ddf6a7cad0a391e65508c6a276380346ae9b"
+  "id": "1e16f0d5b504158c5eb994b7b3612f8634e08419",
+  "nid": "1a1d9ec57362e036bc65de8af9a47e3f7ee15e82"
  },
  "/rakuten-travel-cash-back-today/": {
   "date": "2026-12-05",
@@ -381,8 +381,8 @@
  },
  "/rakuten-vs-befrugal-rates-today/": {
   "date": "2026-12-05",
-  "id": "31a7f280fe4cdec24c50e6d123024aeea6b2945c",
-  "nid": "78b2e60aab099e0eb36803c06fabd4622d7a669b"
+  "id": "0e68ed503694dccc48f31c14b72446d4c6079a3b",
+  "nid": "ecd51ac0060bc264ce6f4f46720b25fcb57ff2d4"
  },
  "/rakuten-vs-capital-one-shopping-rates-today/": {
   "date": "2026-12-05",
@@ -391,13 +391,13 @@
  },
  "/rakuten/": {
   "date": "2026-12-05",
-  "id": "646de1bb9acd4045768087350647a663f135a832",
-  "nid": "a2ec5ed99cdc1c26e230632f5fcf93ac153b9ce0"
+  "id": "66093e3e8918b23500575b6b83a36058e557e630",
+  "nid": "fbe5c8ca87d1de172d7e48fc224e80c7a5796713"
  },
  "/stores-where-rakuten-beats-befrugal-today/": {
   "date": "2026-12-05",
-  "id": "bdb605990a510408e58dffbbc94eb1008f71278d",
-  "nid": "c0671d60c22fa0991f33c25439afb97938d2bceb"
+  "id": "2a3940f4fdae8be5c6177cfb5bdc221e84a1366f",
+  "nid": "28b0fa2d27ab77aebc77045bcbf07ad5eca9ffd2"
  },
  "/using-points/": {
   "date": "2026-12-04",

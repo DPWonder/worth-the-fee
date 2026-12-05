@@ -98,6 +98,7 @@
    "Calvin Klein": "2%",
    "Canon": "Up to 2.5%",
    "Caraway": "2%",
+   "Carhartt": "6%",
    "Carter's": "6%",
    "Casper": "3%",
    "CB2": "Up to 2%",
@@ -513,7 +514,7 @@
    "Zumiez": "None",
    "Zwilling": "1.5%"
   },
-  "stores_read": 502,
+  "stores_read": 503,
   "compared_with": "2026-12-04",
   "rose": [
    {
@@ -585,6 +586,11 @@
     "store": "Adidas",
     "from": "Up to 4%",
     "to": "Up to 8%"
+   },
+   {
+    "store": "Carhartt",
+    "from": "2%",
+    "to": "6%"
    },
    {
     "store": "Dermstore",

@@ -4,7 +4,7 @@ Source: https://itsworththefee.com/rakuten-stores-at-highest-rate-today/
 Rates read: 2026-12-05
 Publisher: Worth the Fee (independent; this page ends with a disclosed referral link)
 
-On December 5, 2026, 20 of 490 stores we read daily showed their highest Rakuten rate since Nov 24, 118 were below it and 352 never moved. "Highest" means the highest of our own daily readings since November 24, 2026, not the highest ever.
+On December 5, 2026, 21 of 490 stores we read daily showed their highest Rakuten rate since Nov 24, 118 were below it and 351 never moved. "Highest" means the highest of our own daily readings since November 24, 2026, not the highest ever.
 
 ## At their highest reading on December 5, 2026
 
@@ -18,6 +18,7 @@ On December 5, 2026, 20 of 490 stores we read daily showed their highest Rakuten
 | Bass Pro Shops | 9% | 3% |
 | Hydro Flask | 9% | 3% |
 | Kids Foot Locker | 9% | 3% |
+| Carhartt | 6% | 2% |
 | Jared | 6% | 2% |
 | Kay Jewelers | 6% | 4% |
 | Lucky Brand | 6% | 2% |
@@ -291,7 +292,6 @@ On December 5, 2026, 20 of 490 stores we read daily showed their highest Rakuten
 | Calpak | 2% |
 | Calvin Klein | 2% |
 | Caraway | 2% |
-| Carhartt | 2% |
 | CB2 | Up to 2% |
 | Charlotte Tilbury | 2% |
 | Chico's | 2% |

@@ -4,7 +4,7 @@ Source: https://itsworththefee.com/befrugal-cash-back-rates-today-by-store/
 Rates read: 2026-12-05
 Publisher: Worth the Fee (independent; this page carries disclosed referral links)
 
-On December 5, 2026, BeFrugal's own store pages showed a headline cash back rate at 263 of the 324 stores read that morning. The highest was up to 50% at McAfee. BeFrugal's headline rate was higher than Rakuten's at 228 of the 319 stores read at both sites that morning. An "up to" rate is a ceiling: it applies to some items or categories only, and most earn less.
+On December 5, 2026, BeFrugal's own store pages showed a headline cash back rate at 263 of the 324 stores read that morning. The highest was up to 50% at McAfee. BeFrugal's headline rate was higher than Rakuten's at 229 of the 320 stores read at both sites that morning. An "up to" rate is a ceiling: it applies to some items or categories only, and most earn less.
 
 ## Highest BeFrugal cash back rates today
 
@@ -197,7 +197,7 @@ The 10 highest headline rates among the 324 stores read on December 5, 2026, by 
 | Academy Sports | 7% | 7% | 6% |
 | Avis | 7% | 7% | 5% |
 | Brooks Brothers | 7% | 7% | 2% |
-| Carhartt | 7% | 7% | Not read |
+| Carhartt | 7% | 7% | 6% |
 | Clinique | 7% | 7% | 8% |
 | Crocs | 7% | 7% | 3% |
 | Disney Store | 7% | 7% | 2% |
@@ -409,7 +409,7 @@ Every store read at both sites: https://itsworththefee.com/rakuten-vs-befrugal-r
 On December 5, 2026, the highest headline rate read on BeFrugal's store pages was up to 50%, at McAfee. "Up to" means that rate applies to some items only. BeFrugal showed a rate at 263 of the 324 stores read; the rest showed no cash back.
 
 **At how many stores does BeFrugal show more cash back than Rakuten today?**
-On December 5, 2026, BeFrugal's headline rate was higher than Rakuten's at 228 of the 319 stores read at both sites. Rakuten's was higher at 44, and 38 were the same; the other 9 showed a dollar amount and were not compared. Many of these are "up to" rates, which apply to some items only.
+On December 5, 2026, BeFrugal's headline rate was higher than Rakuten's at 229 of the 320 stores read at both sites. Rakuten's was higher at 44, and 38 were the same; the other 9 showed a dollar amount and were not compared. Many of these are "up to" rates, which apply to some items only.
 
 **How often are BeFrugal's rates read for this page?**
 Once a day, in the morning Pacific time. A script opens each store's public page on befrugal.com, one page at a time, and records the headline rate it states. The newest reading is from December 5, 2026. A rate can change within a day, so the rate BeFrugal shows when you activate is the one that counts.

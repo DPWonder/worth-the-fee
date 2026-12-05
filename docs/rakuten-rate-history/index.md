@@ -4,9 +4,9 @@ Source: https://itsworththefee.com/rakuten-rate-history/
 Rates read: 2026-12-05
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-The headline Rakuten cash back rate at 503 large stores, read from each store's page on rakuten.com once a day since November 24, 2026. Newest reading: December 5, 2026. 2747 readings over 12 days so far.
+The headline Rakuten cash back rate at 503 large stores, read from each store's page on rakuten.com once a day since November 24, 2026. Newest reading: December 5, 2026. 2748 readings over 12 days so far.
 
-Since November 24, 2026, this page has recorded Rakuten's headline cash back rate every morning: 2747 readings of 503 stores over 12 days, the newest on December 5, 2026, when 502 stores were read (70 on the first day). The widest swing recorded so far is at NordVPN: a low of 20% (first read December 5, 2026) and a high of 95% (first read December 2, 2026), 75 percentage points apart. 142 of the 503 stores showed more than one headline rate in that time; the other 361 read the same every day they were read.
+Since November 24, 2026, this page has recorded Rakuten's headline cash back rate every morning: 2748 readings of 503 stores over 12 days, the newest on December 5, 2026, when 503 stores were read (70 on the first day). The widest swing recorded so far is at NordVPN: a low of 20% (first read December 5, 2026) and a high of 95% (first read December 2, 2026), 75 percentage points apart. 143 of the 503 stores showed more than one headline rate in that time; the other 360 read the same every day they were read.
 
 ## Biggest swings recorded so far
 
@@ -115,7 +115,7 @@ Since November 24, 2026, this page has recorded Rakuten's headline cash back rat
 | Calvin Klein | 2% | 2% (Nov 29) | 2% (Nov 29) | 0 | 7 |
 | Canon | Up to 2.5% | Up to 2.5% (Dec 2) | Up to 2.5% (Dec 2) | 0 | 4 |
 | Caraway | 2% | 2% (Dec 3) | 2% (Dec 3) | 0 | 3 |
-| Carhartt | 2% | 2% (Dec 2) | 2% (Dec 2) | 0 | 3 |
+| Carhartt | 6% | 6% (Dec 5) | 2% (Dec 2) | 1 | 4 |
 | Carter's | 6% | 20% (Nov 30) | 8% (Nov 24) | 5 | 12 |
 | Casper | 3% | 4% (Dec 2) | 4% (Dec 2) | 1 | 4 |
 | CB2 | Up to 2% | Up to 2% (Dec 2) | Up to 2% (Dec 2) | 0 | 4 |
@@ -540,10 +540,10 @@ Since November 24, 2026, this page has recorded Rakuten's headline cash back rat
 ## Questions
 
 **How far back does this Rakuten cash back rate history go?**
-The first reading was taken on November 24, 2026 and the newest on December 5, 2026: 2747 readings of 503 stores over 12 days. Rates before November 24, 2026 are not in this file.
+The first reading was taken on November 24, 2026 and the newest on December 5, 2026: 2748 readings of 503 stores over 12 days. Rates before November 24, 2026 are not in this file.
 
 **Which store's Rakuten cash back rate has changed the most?**
 In these readings, NordVPN: its lowest headline rate was 20% (first read December 5, 2026) and its highest was 95% (first read December 2, 2026), a gap of 75 percentage points. Readings began on November 24, 2026, so earlier rates are not covered.
 
 **How often do Rakuten cash back rates change?**
-Between November 24, 2026 and December 5, 2026, 142 of the 503 stores read showed more than one headline rate, and 361 showed the same rate on every reading. Across all stores the headline rate differed from the previous reading 422 times. Rates are read once a day, so a change within a day is not counted.
+Between November 24, 2026 and December 5, 2026, 143 of the 503 stores read showed more than one headline rate, and 360 showed the same rate on every reading. Across all stores the headline rate differed from the previous reading 423 times. Rates are read once a day, so a change within a day is not counted.

@@ -4,7 +4,7 @@ Source: https://itsworththefee.com/rakuten-vs-befrugal-rates-today/
 Rates read: 2026-12-05
 Publisher: Worth the Fee (independent; this page carries disclosed referral links)
 
-On December 5, 2026, we read the headline cash back rate for 319 stores on both Rakuten and BeFrugal: BeFrugal's page showed the higher rate at 228, Rakuten's at 44, and 38 were tied. The other 9 showed a dollar amount in place of a percentage and were not compared. These are headline rates from each site's public store page, and many are "up to" rates that apply to some items only, so the higher headline is not always the higher payout on what you buy.
+On December 5, 2026, we read the headline cash back rate for 320 stores on both Rakuten and BeFrugal: BeFrugal's page showed the higher rate at 229, Rakuten's at 44, and 38 were tied. The other 9 showed a dollar amount in place of a percentage and were not compared. These are headline rates from each site's public store page, and many are "up to" rates that apply to some items only, so the higher headline is not always the higher payout on what you buy.
 
 ## Every store read at both sites on December 5, 2026
 
@@ -265,6 +265,7 @@ On December 5, 2026, we read the headline cash back rate for 319 stores on both 
 | JD Sports | 9% | 10.1% | BeFrugal |
 | Kay Jewelers | 6% | 7.1% | BeFrugal |
 | Academy Sports | 6% | 7% | BeFrugal |
+| Carhartt | 6% | 7% | BeFrugal |
 | Clinique | 8% | 7% | Rakuten |
 | Dermstore | 10% | Up to 9% | Rakuten |
 | Dyson | 6% | 7% | BeFrugal |
@@ -333,7 +334,7 @@ On December 5, 2026, we read the headline cash back rate for 319 stores on both 
 ## Quick answers
 
 **Does Rakuten or BeFrugal pay more cash back today?**
-By headline rate on December 5, 2026, BeFrugal's page showed more at 228 of the 319 stores we read at both sites, Rakuten's showed more at 44, and 38 showed the same (30 of those showed no cash back at either site). 9 were not compared because a site showed a dollar amount in place of a percentage. Many of these are "up to" rates, which apply to some items only.
+By headline rate on December 5, 2026, BeFrugal's page showed more at 229 of the 320 stores we read at both sites, Rakuten's showed more at 44, and 38 showed the same (30 of those showed no cash back at either site). 9 were not compared because a site showed a dollar amount in place of a percentage. Many of these are "up to" rates, which apply to some items only.
 
 **Where is the gap between Rakuten and BeFrugal widest today?**
 In BeFrugal's favor, the widest gap on December 5, 2026 was at Temu (BeFrugal up to 45%, Rakuten 2%). In Rakuten's favor, it was at Columbia (BeFrugal 9.1%, Rakuten 22%). The gap is between the two headline figures, not between what a given item earns.
