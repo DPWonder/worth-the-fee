@@ -3281,6 +3281,12 @@ def build():
         items = [p for p in pages if p["topic"] == key]
         if not items:
             continue
+        # Pulse 2026-12-04 (E036): on the card and other-sites hubs the dated referral-link pages come first. Hub landings
+        # ended in 0 seconds with the referral page 3 to 10 cards down, while the referral-link pages are the ones that
+        # get pressed. Order only: no card, title or link is added or removed. The Rakuten hub is left as it is while
+        # E023 reads views of its referral page.
+        if key in ("amex", "chase", "more"):
+            items = sorted(items, key=lambda p: 0 if re.search(r"-referral-link-[a-z]+-20\d\d$", p["slug"]) else 1)
         daily = daily_block_html() if key == "rakuten" else daily_block_html(chase_only=True) if key == "chase" else ""
         ld = {"@context": "https://schema.org", "@type": "ItemList", "name": t["label"],
               "itemListElement": [{"@type": "ListItem", "position": i + 1, "name": p["title"], "url": SITE + p["slug"] + "/"}
