@@ -6,7 +6,7 @@ Publisher: Worth the Fee (independent; some pages end with a disclosed referral 
 
 Chase does not publish a minimum credit score for the Sapphire Preferred. Sources that track approvals report a FICO score of about 670 as the low end and 700 or higher as the usual range, and Chase also weighs income, recent card openings and the credit it has already given you.
 
-This page is information, not financial advice.
+This page is information, not financial advice. A separate Chase offer, for a bank account, not a card: a Chase checking referral page read on December 3, 2026 showed $400 on Chase Total Checking after $1,000 of direct deposits within 90 days. What counts as a direct deposit is on [Chase Total Checking $400 bonus](/chase-total-checking-400-bonus-how-it-works/), and the three checking offers are on [Chase checking referral link, December 2026](/chase-checking-referral-link-december-2026/).
 
 ## What Chase says
 

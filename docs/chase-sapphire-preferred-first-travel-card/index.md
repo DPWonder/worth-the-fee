@@ -6,7 +6,7 @@ Publisher: Worth the Fee (independent; some pages end with a disclosed referral 
 
 It can be, for someone who already has good credit, at least a year or two of credit history, and one or more trips a year. Chase publishes no minimum score; guides suggest 670 to 700 or higher. It is a poor first credit card of any kind, because approval is harder with a thin credit file.
 
-This page is information, not financial advice.
+This page is information, not financial advice. A separate Chase offer, for a bank account, not a card: a Chase checking referral page read on December 3, 2026 showed $400 on Chase Total Checking after $1,000 of direct deposits within 90 days. What counts as a direct deposit is on [Chase Total Checking $400 bonus](/chase-total-checking-400-bonus-how-it-works/), and the three checking offers are on [Chase checking referral link, December 2026](/chase-checking-referral-link-december-2026/).
 
 ## What credit you need
 

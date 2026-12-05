@@ -9,7 +9,7 @@ checked: 2026-11-21
 
 Yes: after a year with the card, Chase lets a Sapphire Preferred holder switch to a Sapphire Reserve, or down to a Freedom Flex or Freedom Unlimited, without a new application. A product change pays no welcome bonus on the new card, and after a downgrade to a Freedom card your points can no longer move to airline and hotel partners unless you hold another card that allows it.
 
-This page is information, not financial advice.
+This page is information, not financial advice. A separate Chase offer, for a bank account, not a card: a Chase checking referral page read on December 3, 2026 showed $400 on Chase Total Checking after $1,000 of direct deposits within 90 days. What counts as a direct deposit is on [Chase Total Checking $400 bonus](/chase-total-checking-400-bonus-how-it-works/), and the three checking offers are on [Chase checking referral link, December 2026](/chase-checking-referral-link-december-2026/).
 
 ## The two directions
 

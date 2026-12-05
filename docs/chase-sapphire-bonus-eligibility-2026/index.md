@@ -6,7 +6,7 @@ Publisher: Worth the Fee (independent; some pages end with a disclosed referral 
 
 It depends on which card. Under the rules in force since January 2026, you can earn the welcome bonus on each Sapphire card once in your lifetime, so a past Sapphire Preferred does not block a first Sapphire Reserve bonus, and the reverse. A second bonus on the same card is not available, no matter how long ago the first one was.
 
-This page is information, not financial advice.
+This page is information, not financial advice. A separate Chase offer, for a bank account, not a card: a Chase checking referral page read on December 3, 2026 showed $400 on Chase Total Checking after $1,000 of direct deposits within 90 days. What counts as a direct deposit is on [Chase Total Checking $400 bonus](/chase-total-checking-400-bonus-how-it-works/), and the three checking offers are on [Chase checking referral link, December 2026](/chase-checking-referral-link-december-2026/).
 
 ## The rule by situation
 
