@@ -1,10 +1,10 @@
 # What is excluded from Rakuten cash back? Exclusions at 87 stores, read from Rakuten's own pages
 
 Source: https://itsworththefee.com/rakuten-exclusions-by-store/
-Terms read through: 2026-12-04
+Terms read through: 2026-12-05
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-This site has read the Terms & Exclusions on Rakuten's own page for 87 stores, the newest on December 4, 2026. 66 of 87 stores' terms read mention gift cards; 61 of 87 stores' terms read say a coupon code not listed on Rakuten voids or may void the cash back; 3 of 87 stores' terms read limit cash back to new customers or to a first order or enrollment; 7 of 87 stores' terms read say purchases made in a named app earn nothing.
+This site has read the Terms & Exclusions on Rakuten's own page for 87 stores, the newest on December 5, 2026. 66 of 87 stores' terms read mention gift cards; 61 of 87 stores' terms read say a coupon code not listed on Rakuten voids or may void the cash back; 3 of 87 stores' terms read limit cash back to new customers or to a first order or enrollment; 7 of 87 stores' terms read say purchases made in a named app earn nothing.
 
 This page is information, not financial advice. Each line is this site's plain-word restatement of the Terms & Exclusions on the store's Rakuten page on the day shown. Terms change, and the list on Rakuten's page when the shopping trip is activated is the one that applies.
 
@@ -37,7 +37,7 @@ The 87 stores in alphabetical order, each with the day its terms were read and o
 | Champs Sports | Dec 4 | 5 or more of one item, resale orders and several Nike, Jordan and New Balance lines earn nothing. |
 | Chewy | Dec 2 | Pet prescriptions, flea and tick products and Autoship orders after the first earn nothing. |
 | Clinique | Dec 2 | Gift cards and the part paid with rewards earn nothing, and an outside coupon voids it. |
-| Columbia | Dec 2 | The Star Wars Collection, gift cards and pro, partner or employee discount purchases earn nothing. |
+| Columbia | Dec 5 | Star Wars items, Citadell and Saudan jackets, gift cards and pro or employee orders earn nothing. |
 | Crate & Barrel | Dec 2 | Furniture earns 2.5% with no promotional rate increases, and gift cards earn nothing. |
 | Dermstore | Dec 2 | Gift cards, high-volume orders and orders for resale earn nothing. |
 | Dyson | Dec 2 | Refurbished items, spare parts, accessories and gift cards earn nothing, and only the US site earns. |
@@ -111,11 +111,11 @@ The 87 stores in alphabetical order, each with the day its terms were read and o
 
 ## Do gift cards earn Rakuten cash back?
 
-It depends on the store, and the store's page on Rakuten states it under Terms & Exclusions. As of December 4, 2026, 66 of 87 stores' terms read mention gift cards.
+It depends on the store, and the store's page on Rakuten states it under Terms & Exclusions. As of December 5, 2026, 66 of 87 stores' terms read mention gift cards.
 
 ## Does using a coupon code void Rakuten cash back?
 
-It depends on the store, and the store's page on Rakuten states it under Terms & Exclusions. As of December 4, 2026, 61 of 87 stores' terms read say a coupon code not listed on Rakuten voids or may void the cash back.
+It depends on the store, and the store's page on Rakuten states it under Terms & Exclusions. As of December 5, 2026, 61 of 87 stores' terms read say a coupon code not listed on Rakuten voids or may void the cash back.
 
 ## Where does Rakuten list a store's exclusions?
 

@@ -20,10 +20,10 @@ One row for each day in Rakuten's blog post, read December 1, 2026. "Announced" 
 
 ## What does not earn cash back at Columbia
 
-As read on December 2, 2026 from the terms on Rakuten's page for Columbia, restated in this site's words:
+As read on December 5, 2026 from the terms on Rakuten's page for Columbia, restated in this site's words:
 
 - Gift cards and the part of an order paid with gift cards earn nothing.
-- The Star Wars Collection earns nothing.
+- The Star Wars Collection and Citadell Shell and Saudan jackets earn nothing.
 - Prodeal, Pro Purchase, partner, employee and friends-and-family discount portal purchases earn nothing.
 - Orders treated as placed by resellers earn nothing.
 - A coupon or promo code not listed on Rakuten may void the cash back.
