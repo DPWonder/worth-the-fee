@@ -42,7 +42,7 @@ Three other department stores had live rates on Rakuten the same day.
 | Macy's | 12% online | Was 2% | No cash back on gift cards, furniture and mattresses, electronics and brands such as Apple, Birkenstock and Pandora; added the same day |
 | Belk | 13% | Was 2% | No cash back on PlayStation 5 consoles or gift cards; added in a few days |
 
-Macy's also carried a card-linked offer for its stores: $10 back on a purchase of $100 or more, valid through December 13, 2026. Details are in [Rakuten at Macy's](/rakuten-macys-cash-back-how-it-works/) and [Rakuten at Kohl's](/rakuten-kohls-cash-back-how-it-works/).
+Macy's also carried a card-linked offer for its stores: $10 back on a purchase of $100 or more, valid through December 13, 2026. Details are in [Rakuten at Macy's](/rakuten-macys-cash-back-how-it-works/) and [Rakuten at Kohl's](/rakuten-kohls-cash-back-how-it-works/). Target also pays: this site's tracker read 1% there on December 5, 2026, on listed departments only. See [Rakuten at Target](/rakuten-target-cash-back-how-it-works/).
 
 ## What it comes to
 

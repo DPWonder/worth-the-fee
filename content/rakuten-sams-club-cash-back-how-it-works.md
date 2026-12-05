@@ -89,7 +89,7 @@ Taxes and shipping do not count. On an order of $500 for a television and $200 i
 
 ## Costco and Walmart
 
-Rakuten's Costco page showed no cash back on the same day. See [Rakuten at Costco](/rakuten-costco-cash-back-how-it-works/). Walmart, which owns Sam's Club, has a different kind of offer: see [Rakuten at Walmart](/rakuten-walmart-cash-back-how-it-works/).
+Rakuten's Costco page showed no cash back on the same day. See [Rakuten at Costco](/rakuten-costco-cash-back-how-it-works/). Walmart, which owns Sam's Club, has a different kind of offer: see [Rakuten at Walmart](/rakuten-walmart-cash-back-how-it-works/). Target is another case: this site's tracker read 1% there on December 5, 2026, on listed departments only. See [Rakuten at Target](/rakuten-target-cash-back-how-it-works/).
 
 ## When you get the money
 

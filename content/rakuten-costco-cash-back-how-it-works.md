@@ -77,7 +77,7 @@ The two right-hand columns can both apply to one purchase. Both are paid once a 
 
 ## The other warehouse club
 
-Rakuten lists Sam's Club with cash back, with its own tiers and a long exclusion list. See [Rakuten at Sam's Club](/rakuten-sams-club-cash-back-how-it-works/). Walmart is a third case: see [Rakuten at Walmart](/rakuten-walmart-cash-back-how-it-works/).
+Rakuten lists Sam's Club with cash back, with its own tiers and a long exclusion list. See [Rakuten at Sam's Club](/rakuten-sams-club-cash-back-how-it-works/). Walmart is a third case: see [Rakuten at Walmart](/rakuten-walmart-cash-back-how-it-works/). Target does pay: this site's tracker read 1% there on December 5, 2026, on listed departments only. See [Rakuten at Target](/rakuten-target-cash-back-how-it-works/).
 
 ## Who should skip it
 

@@ -3646,7 +3646,7 @@ b.addEventListener('click',function(){{try{{localStorage.setItem('wtf_noga','1')
                              f'<p><a href="{BASE}">See all questions</a>.</p></article></div>'
                              # An address an assistant gave a reader that has no page (pulse 12-05: one AI landing on /rakuten-cash-back-rates)
                              # goes on to the page that answers it, after the visit is counted with its true source. Add a line per address seen.
-                             '<script>(function(){var m={"/rakuten-cash-back-rates":["/rakuten-cash-back-rates-today-by-store/","Rakuten cash back rates today, by store"]};'
+                             '<script>(function(){var m={"/rakuten-cash-back-rates":["/rakuten-cash-back-rates-today-by-store/","Rakuten cash back rates today, by store"],"/best-buy-cash-back":["/rakuten-best-buy-cash-back-how-it-works/","Rakuten cash back at Best Buy"],"/store/bloomingdales.com":["/rakuten-bloomingdales-cash-back-how-it-works/","Rakuten cash back at Bloomingdale\'s"],"/store/skinceuticals":["/rakuten-cash-back-rates-today-by-store/","Rakuten cash back rates today, by store"]};'
                              'var p=location.pathname.replace(/\\/+$/,"").toLowerCase(),t=m[p];if(!t)return;var e=document.getElementById("moved");'
                              'if(e){e.textContent="Opening: ";var a=document.createElement("a");a.href=t[0];a.textContent=t[1];e.appendChild(a);}'
                              'setTimeout(function(){location.replace(t[0]+location.search);},1500);})();</script>',
