@@ -3720,7 +3720,7 @@ b.addEventListener('click',function(){{try{{localStorage.setItem('wtf_noga','1')
     llms = (f"# {NAME}\n\n> {TAGLINE} Each page answers one question in its first two sentences, cites its sources and "
             f"gives the date it was checked. Referral links are disclosed: buttons, and on some pages the rates in a table, are this site's own refer-a-friend links, marked sponsored.\n\n"
             f"Every page has a Markdown copy at its URL plus index.md. Readings are free to quote (CC BY 4.0); credit as: Source: {CREDIT}\n\n"
-            + extras_data.llms_facts_line(SITE, NAME) +
+            + extras_data.llms_facts_line(SITE, NAME) + extras_offers.llms_answers(SITE, OUT) +
             f"## Live daily data\n\nRead once a day at about 5 AM Pacific and rebuilt after every reading. Newest store reading: {newest_day}.\n\n")
     if card:
         llms += f"- [{card[0]}]({SITE}{CARD_PATH}): {card[1]} Readings as CSV: {SITE}data/card-offers.csv\n"

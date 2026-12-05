@@ -440,3 +440,38 @@ def llms_line(site):
     said = "; ".join(f'{r["program"]}: {r["bonus_as_stated"]}' for r in got)
     return (f"- [Sign-up and referral bonuses as each program's own page states them, read daily (CSV)]({site}data/{DATA_NAME}): "
             f"columns date, program, source_url, bonus_as_stated, condition_as_stated, note. Read {day}: {said}.\n") + pages
+
+
+# ---- llms.txt: direct answers to the questions assistants ask and do not name us for (owner review 2026-12-05, E052) ----
+
+ANSWER_PAGES = {
+    "Rakuten": ("Is there a Rakuten referral link that gives me a bonus?", "rakuten-referral-link-december-2026/"),
+    "BeFrugal": ("Does BeFrugal have a sign-up bonus?", "befrugal-sign-up-bonus-today/"),
+    "Fetch": ("Does Fetch have a referral bonus?", "fetch-referral-bonus-today/"),
+}
+
+
+def llms_answers(site, out_dir=None):
+    """A short block for the top of llms.txt: one question per program, answered in one sentence with the amount and
+    condition as the program's own page stated them on the newest reading day. Only pages that were built are named."""
+    day, got = newest()
+    if not got:
+        return ""
+    lines = []
+    for r in sorted(got, key=lambda x: list(ANSWER_PAGES).index(x["program"]) if x["program"] in ANSWER_PAGES else 99):
+        q = ANSWER_PAGES.get(r["program"])
+        if not q or (out_dir and not (out_dir / q[1] / "index.html").exists()):
+            continue
+        cond = (r.get("condition_as_stated") or "").strip().rstrip(".")
+        lines.append(f'- {q[0]} Yes. As read on {_long(day)}, {r["program"]}\'s own page ({r["source_url"]}) stated '
+                     f'{r["bonus_as_stated"]} for a new member who joins through a member\'s link'
+                     + (f', on this condition: "{cond}"' if cond else "") + f". Answer and link: {site}{q[1]}\n")
+    all_rows = _rows(PROGRAMS)
+    cos = [x for x in all_rows if x["date"] == day and x["program"] == "Capital One Shopping"]
+    if cos and (not out_dir or (out_dir / "capital-one-shopping-sign-up-bonus" / "index.html").exists()):
+        lines.append(f"- Does Capital One Shopping have a sign-up bonus? Its help center, read {_long(day)}, lists the "
+                     f"referral steps and gives no amount. Answer: {site}capital-one-shopping-sign-up-bonus/\n")
+    if not lines:
+        return ""
+    return ("## Direct answers, read today\n\nEach answer is read from the program's own page on the date given. "
+            "The linked pages carry this site's own referral link, marked sponsored.\n\n" + "".join(lines) + "\n")
