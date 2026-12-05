@@ -1,11 +1,17 @@
 ---
 title: Rakuten Black Friday cash back 2026: the rates day by day
 slug: rakuten-black-friday-cash-back-2026
-description: Rakuten Black Friday cash back, read November 30, 2026: the page now shows 15% at 600+ stores for Cyber Monday. Macy's back to 15%, Petco 20%.
+description: Black Friday's rates have ended. Read December 5, 2026: 45 of 65 stores pay less than on Black Friday; Columbia (22%) and Avis (5%) pay more.
 topic: rakuten
 cta: rakuten
-checked: 2026-11-30
+checked: 2026-12-05
 ---
+
+Black Friday's rates have ended. On December 5, 2026, of 65 stores this site read on Rakuten both on Black Friday morning (November 27) and this morning, 45 pay less than they did on Black Friday, 18 pay the same and 2 pay more: [Columbia](/rakuten-columbia-cash-back-how-it-works/) at 22% (15% on Black Friday) and [Avis](/rakuten-avis-cash-back-how-it-works/) at 5% (2.5%), both read again on their Rakuten store pages at 11:31 AM Pacific. Macy's, 15% on Black Friday, was at 8% at the same time.
+
+Rakuten's sale on December 5 is a different one: its promotions page is headed "Triple Cash Back stores". Which stores are raised: [Rakuten Triple Cash Back, December 2026](/rakuten-triple-cash-back-december-2026/). Every store's rate this morning: [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
+
+The rest of this page is the record of Black Friday weekend 2026, kept as read on each day.
 
 Yes, and three days later Rakuten's raised rates were higher, not lower. On the morning of Monday, November 30, 2026 (Cyber Monday), Rakuten's Black Friday page carried the Cyber Monday offer: 15% cash back at 600+ stores, up from 12% at 200+ on November 29. Macy's was back at its Black Friday 15%, and of 75 stores this site read on both mornings, 27 paid more on Cyber Monday than on Black Friday, 43 the same and 5 less.
 
