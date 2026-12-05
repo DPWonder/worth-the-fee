@@ -11,6 +11,8 @@ The "once per lifetime" rule means American Express generally gives the welcome 
 
 This page is information, not financial advice.
 
+For the Platinum Card, Amex's referral page read December 5, 2026 said "as high as 175,000" Membership Rewards points after $12,000 in 6 months. If you have or had the card, you may get no welcome offer through a referral link or the public page; how the two routes compare is on [Amex Platinum referral offer against the public offer](/amex-platinum-referral-vs-public-offer/).
+
 ## What the terms say
 
 The Points Guy reports that the current Platinum Card terms say "you may not be eligible to receive a welcome offer" if you have or have had the card.

@@ -11,6 +11,8 @@ Ordinary purchases of goods and services count toward the Amex Platinum spending
 
 This page is information, not financial advice.
 
+Read December 5, 2026: Amex's referral page worded the Platinum offer "as high as 175,000" Membership Rewards points after $12,000 in 6 months. Whether a referral link shows you more than the public page is on [referral offer against public offer](/amex-platinum-referral-vs-public-offer/).
+
 ## The requirement in numbers
 
 | Item | Figure |
