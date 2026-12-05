@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 """Builds the Worth the Fee site: content/*.md -> docs/ (static HTML)."""
+import csv
 import hashlib
 import html
 import json
@@ -2125,6 +2126,34 @@ def page_md(pg):
             f'Publisher: {NAME} (independent; some pages end with a disclosed referral link)\n\n{pg["body"]}\n')
 
 
+def home_answers():
+    """Quick answers on the home page: the questions people put to search engines and AI assistants, each with the one-line dated
+    answer its own page states (that page's description, so nothing here is written twice or can drift) and a link to the page.
+    Why (2026-12-04): Google holds 26 of the site's pages and declines most answer pages, but it holds and recrawls the home page;
+    its AI Overviews, AI Mode and Gemini can only cite what Google has indexed. Questions and pages: research/home-answers.csv."""
+    f = ROOT / "research" / "home-answers.csv"
+    home = OUT / "index.html"
+    if not f.exists() or "<!--quick-answers-->" not in home.read_text():
+        return
+    qa = []
+    for row in csv.DictReader(f.open()):
+        pg = OUT / row["slug"] / "index.html"
+        m = re.search(r'<meta name="description" content="([^"]*)"', pg.read_text()) if pg.exists() else None
+        if m and m.group(1).strip():
+            qa.append((row["question"], html.unescape(m.group(1).strip()), row["slug"]))
+    if not qa:
+        return
+    items = "".join(f'<div class="qa"><h3><a href="{BASE}{sl}/">{esc(q)}</a></h3><p>{esc(a)} <a href="{BASE}{sl}/">Full answer and sources</a></p></div>'
+                    for q, a, sl in qa)
+    block = (f'<section class="all homeqa"><div class="wrap narrow"><h2>Quick answers, read from each program\'s own pages</h2>'
+             f'<p>Each line is the dated answer from its own page, where the sources and the full reading are.</p>{items}</div></section>')
+    ld = {"@context": "https://schema.org", "@type": "FAQPage",
+          "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a + " Full answer: " + SITE + sl + "/"}} for q, a, sl in qa]}
+    text = home.read_text().replace("<!--quick-answers-->", block, 1)
+    text = text.replace("</head>", f'<script type="application/ld+json">{json.dumps(ld)}</script></head>', 1)
+    home.write_text(text)
+
+
 def qcard(p):
     t = TOPICS[p["topic"]]
     return (f'<a class="qcard" href="{BASE}{p["slug"]}/"><span class="tag">{esc(t["label"])}</span>'
@@ -3299,6 +3328,7 @@ def build():
 <section class="all homejoin"><div class="wrap narrow"><h2>New-member bonuses at the cash back sites</h2>
 <p>Each is the program's own stated offer on the day given, and each has its own steps and deadline. All compared in one table: <a href="{BASE}cash-back-sign-up-bonuses-compared/">which cash back site has the biggest sign-up bonus</a>.</p>
 {cta_html([k for k in ("rakuten", "capitaloneshopping", "befrugal") if k in LINKS])}</div></section>
+<!--quick-answers-->
 <section class="dailysec"><div class="wrap">{home_daily}</div></section>
 <section class="all hometopics"><div class="wrap"><h2>Every topic</h2>
 <div class="tgrid">{tcards}</div></div></section>
@@ -3629,6 +3659,7 @@ b.addEventListener('click',function(){{try{{localStorage.setItem('wtf_noga','1')
                 + [c[2] for c in cats]]
     write("llms-full.txt", f"# {NAME}: full text\n\n> {TAGLINE}\n\n" + "\n---\n\n".join(
         daily_md + [(OUT / p["slug"] / "index.md").read_text() for p in pages] + [r[3] for _, _, r in stores]))
+    home_answers()
     # the pages whose built HTML differs from the copy last published: the only ones search engines are told about
     changed = [u for u, _ in urls if before.get(u + "index.html") != _blob_id((OUT / u / "index.html").read_bytes())]
     (ROOT / "changed-urls.txt").write_text("".join(SITE + u + "\n" for u in changed))

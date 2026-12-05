@@ -357,3 +357,9 @@ small.cond { color: var(--muted); font-size: 12.5px; line-height: 1.35; display:
 .ask button{margin-left:6px;padding:4px 14px;border:1px solid #999;border-radius:6px;background:#fff;cursor:pointer;font:inherit}
 .ask button:disabled{opacity:.5;cursor:default}
 .ask p{margin:8px 0 0}
+
+/* Home: quick answers (question, dated answer, link) */
+section.homeqa { padding: 32px 0; }
+.homeqa .qa { padding: 12px 0; border-top: 1px solid var(--line, #e5e5e5); }
+.homeqa .qa h3 { margin: 0 0 4px; font-size: 1.05rem; }
+.homeqa .qa p { margin: 0; }
