@@ -8064,15 +8064,51 @@ The 112 on its bonus exclusions list dated December 1, 2026, including Instacart
 
 ---
 
-# BeFrugal vs Rakuten: which paid more at 320 stores, December 2, 2026?
+# Rakuten vs BeFrugal: which pays more? Counted at 320 stores, December 5, 2026
 
 Source: https://itsworththefee.com/befrugal-vs-rakuten/
-Facts checked: 2026-12-02
+Facts checked: 2026-12-05
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On December 2, 2026, across 320 stores read on both sites, BeFrugal's headline cash back rate was higher at 158, Rakuten's at 103, the two were equal at 28, neither paid cash back at 29, and 2 could not be compared (one site gave a percentage, the other a dollar amount). The steadier difference is the payout: BeFrugal pays on request from $0.01 by PayPal, direct deposit, Venmo or Zelle, while Rakuten pays on four fixed dates a year once at least $5 is confirmed.
+**Rakuten vs BeFrugal, which pays more?** On December 5, 2026, BeFrugal showed the higher headline cash back rate at 229 of the 320 stores this site reads on both, Rakuten at 44, and 38 were the same (30 of those showed no cash back on either). The other 9 showed a dollar amount on one site and were not compared. So BeFrugal's rate is the higher one at most stores this week, and Rakuten's is still higher at some: Columbia read 22% on Rakuten against 9.1% on BeFrugal, and Target 1% against 0.1%.
 
-This page is information, not financial advice. When checked on December 1, 2026, Rakuten's referral offer was a $50 bonus after you join and spend $50 on qualifying purchases within 90 days; Rakuten's terms give December 31, 2026 as the last day to join on this offer. The buttons on this page are this site's own refer-a-friend links; what each pays the person who runs this site is stated beside the button.
+That is a change from three days earlier. On December 2 the same 320 stores split 158 for BeFrugal and 103 for Rakuten. Between the December 2 and December 3 readings BeFrugal's headline rate rose at 209 stores, at 177 of them by 5 points (Kohl's 2% to 7%, Old Navy 4% to 9%, Chewy 1% to 6%), while Rakuten's moved at 9. BeFrugal's own Kohl's page, read on the evening of December 5, showed "7.1% Cash Back" marked "was 2%", so BeFrugal presents these as raised rates; how long they last is not stated there and is not confirmed. The steadier difference is the payout: BeFrugal pays on request from $0.01 by PayPal, direct deposit, Venmo or Zelle, while Rakuten pays on four fixed dates a year once at least $5 is confirmed.
+
+This page is information, not financial advice. When checked on December 5, 2026, Rakuten's referral offer was a $50 bonus after you join and spend $50 on qualifying purchases within 90 days; Rakuten's terms give December 31, 2026 as the last day to join on this offer. The buttons on this page are this site's own refer-a-friend links; what each pays the person who runs this site is stated beside the button.
+
+## The count day by day, December 2 to 5
+
+Each morning this site reads the headline rate on both sites' public store pages while signed out and counts which is higher. "Same" includes stores where neither showed cash back.
+
+| Morning read | Stores on both | BeFrugal higher | Rakuten higher | Same | Not compared (% against $) |
+|---|---|---|---|---|---|
+| December 3 | 320 | 231 | 46 | 34 | 9 |
+| December 4 | 316 | 229 | 44 | 34 | 9 |
+| December 5 | 320 | 229 | 44 | 38 | 9 |
+
+December 2 was counted by hand in the section below (158 for BeFrugal, 103 for Rakuten, 28 equal, 29 with no cash back on either, 2 not compared), so its "same" figure is split differently.
+
+Well-known stores on December 5:
+
+| Store | Rakuten | BeFrugal | Higher headline |
+|---|---|---|---|
+| Best Buy | Up to 6% | Up to 13% | BeFrugal |
+| Chewy | 6% | 6% | Same |
+| Columbia | 22% | 9.1% | Rakuten |
+| Home Depot | None | Up to 10.1% | BeFrugal |
+| Kohl's | 2% | 7.1% | BeFrugal |
+| Lowe's | 1% | Up to 7% | BeFrugal |
+| Macy's | 8% | 8% | Same |
+| Nike | 4% | 6% | BeFrugal |
+| Old Navy | 2% | 9.1% | BeFrugal |
+| Sephora | 2% | 5% | BeFrugal |
+| Target | 1% | 0.1% | Rakuten |
+| Ulta | 2% | 7% | BeFrugal |
+| Walmart | None | Up to 18% | BeFrugal |
+
+Worked at December 5 rates: a $100 order at Kohl's earns $7.10 on BeFrugal and $2.00 on Rakuten; $100 at Columbia earns $22.00 on Rakuten and $9.10 on BeFrugal; $100 at Macy's earns $8.00 on either. An "up to" rate applies to some items only. Today's full list, every store, is on [Rakuten vs BeFrugal rates today](/rakuten-vs-befrugal-rates-today/).
+
+A new member's bonus is counted apart from the rate: Rakuten's is $50 after $50 of qualifying purchases within 90 days of joining through a member's link (read December 5, 2026), and BeFrugal's is $10 after earning $10 in cash back; the table further down has both.
 
 ## The count for December 2, 2026
 
@@ -8090,71 +8126,6 @@ Each site's rate is the headline figure on its public store page, read by this s
 | Cash back on Rakuten only | 30 | 9% |
 
 The full store-by-store list for today is on [Rakuten vs BeFrugal rates today](/rakuten-vs-befrugal-rates-today/), and each site's own list is on [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/) and [BeFrugal rates today, by store](/befrugal-cash-back-rates-today-by-store/).
-
-## Well-known stores, December 1 and December 2
-
-Rates on both sites fell after Cyber Monday. These are the daily readings for both mornings.
-
-| Store | Rakuten Dec 1 | Rakuten Dec 2 | BeFrugal Dec 1 | BeFrugal Dec 2 | Higher Dec 2 |
-|---|---|---|---|---|---|
-| Adidas | Up to 10% | Up to 4% | 4% | 4% | Equal |
-| Best Buy | Up to 6% | Up to 6% | Up to 12% | Up to 12% | BeFrugal |
-| Chewy | 10% | 4% | 6% | 1% | Rakuten |
-| Home Depot | None | None | Up to 10.1% | Up to 10.1% | BeFrugal |
-| Kohl's | 2% | 2% | 5% | 2% | Equal |
-| Lowe's | Up to 6% | 1% | Up to 7% | Up to 2% | BeFrugal |
-| Macy's | 10% | 6% | 7.5% | 7.5% | BeFrugal |
-| Nike | 10% | 6% | 10% | 8% | BeFrugal |
-| Old Navy | 2% | 2% | 9% | 4% | BeFrugal |
-| Samsung | Up to 6% | Up to 6% | 7% | 7% | BeFrugal |
-| Sephora | 2% | 2% | 7.5% | 5% | BeFrugal |
-| Target | 1% | 1% | 0.1% | 0.1% | Rakuten |
-| Ulta | 10% | 2% | 7% | 2% | Equal |
-| Walmart | None | None | Up to 18% | Up to 12% | BeFrugal |
-
-Worked at December 2 rates: $100 at Sephora earns $5.00 on BeFrugal and $2.00 on Rakuten; $100 at Chewy earns $4.00 on Rakuten and $1.00 on BeFrugal; $100 at Macy's earns $7.50 on BeFrugal and $6.00 on Rakuten.
-
-## Widest gaps on December 2
-
-Where BeFrugal's figure was higher:
-
-| Store | Rakuten | BeFrugal |
-|---|---|---|
-| Temu | 2% | Up to 45% |
-| Kiehl's | 2% | 21% |
-| Ray-Ban | Up to 4% | Up to 21% |
-| Bluemercury | 4% | 16% |
-| Shein | 3% | Up to 15% |
-| Casper | 4% | Up to 15% |
-| Walmart | No cash back | Up to 12% |
-| Kate Spade | 10% | 20% |
-| Puma | 3% | Up to 13% |
-| 1-800-PetMeds | 6% | 15.25% |
-| Bloomingdale's | 2% | 11% |
-| Saks Fifth Avenue | 2% | 11% |
-| UGG | 2% | 11% |
-| CVS | 3% | 10% |
-
-Where Rakuten's figure was higher:
-
-| Store | Rakuten | BeFrugal |
-|---|---|---|
-| NordVPN | 95% | 40% |
-| McAfee | 70% | Up to 45% |
-| Neiman Marcus | Up to 20% | 2% |
-| Blue Apron | 20% | Up to 5% |
-| Teleflora | 22% | Up to 9% |
-| AliExpress | 18% | Up to 6% |
-| FTD | 15% | 5% |
-| ProFlowers | 15% | 5% |
-| PetSmart | 10% | 2% |
-| Godiva | 10% | 2.12% |
-| Origins | 8% | 1% |
-| Clinique | 8% | 2% |
-| Michael Kors | 10% | 4% |
-| Golf Galaxy | 10% | 4% |
-
-The 28 equal stores were Academy Sports, Adidas, Cabela's, Canon, Carhartt, Dick's Sporting Goods, Disney Store, Disney+, DSW, Hoka, Kohl's, Lancome, LensCrafters, Levi's, Marriott, Norton, Petco, PGA Tour Superstore, Sally Beauty, Sam's Club, Snapfish, Talbots, Tempur-Pedic, The Bouqs, Ulta, Vans, Vistaprint and Wrangler. The two not compared were Instacart (1% on Rakuten, $5 on BeFrugal) and Stitch Fix (up to 2% on Rakuten, $25 on BeFrugal).
 
 ## Read the "up to" before an order
 
@@ -8211,8 +8182,8 @@ Rakuten's five Big Deal Reveal stores, read the same morning on BeFrugal and Cap
 
 ## Quick answers
 
-**Does BeFrugal pay more than Rakuten?**
-Not at every store. On December 2, 2026, across 320 stores on both sites, BeFrugal's headline rate was higher at 158, Rakuten's at 103, and 28 were equal.
+**Rakuten vs BeFrugal, which pays more?**
+BeFrugal at most stores this week, Rakuten at some. On December 5, 2026, across 320 stores read on both sites, BeFrugal's headline rate was higher at 229, Rakuten's at 44 (Columbia and Target among them), and 38 were the same. On December 2, before BeFrugal's rates rose, Rakuten's was higher at 103.
 
 **What is BeFrugal's minimum payout?**
 $0.01 by PayPal, direct deposit, Venmo or Zelle, and $25 by check, per its payouts help page read December 2, 2026.
