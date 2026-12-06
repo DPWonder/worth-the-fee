@@ -6,7 +6,7 @@ Publisher: Worth the Fee (independent; some pages end with a disclosed referral 
 
 For most people who fly 4 to 6 times a year, the Amex Platinum is worth its $895 annual fee only if they would already spend money on the things its credits pay for. The lounges and travel perks alone do not cover the fee at that number of flights.
 
-This page is information, not financial advice.
+This page is information, not financial advice. Thinking of applying? What a referral link showed on December 5, 2026 (worded "as high as 175,000" points after $12,000 of purchases in six months; Amex shows you your own number first) is on [Amex Platinum referral link, December 2026](/amex-platinum-referral-link-december-2026/).
 
 ## What the fee buys
 

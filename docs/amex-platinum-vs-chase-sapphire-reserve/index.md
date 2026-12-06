@@ -6,7 +6,7 @@ Publisher: Worth the Fee (independent; some pages end with a disclosed referral 
 
 For most travelers the Sapphire Reserve fee is easier to earn back: its $300 travel credit applies to any travel purchase without enrollment, which leaves $495 of the $795 fee to cover. The $895 Platinum fee comes back only through several credits tied to named brands, so it fits people who already spend with those brands or who use Centurion and Delta lounges.
 
-This page is information, not financial advice. Terms change, so check each issuer's pages before deciding.
+This page is information, not financial advice. Terms change, so check each issuer's pages before deciding. Thinking of applying? What a referral link showed on December 5, 2026 (worded "as high as 175,000" points after $12,000 of purchases in six months; Amex shows you your own number first) is on [Amex Platinum referral link, December 2026](/amex-platinum-referral-link-december-2026/).
 
 ## Side by side
 

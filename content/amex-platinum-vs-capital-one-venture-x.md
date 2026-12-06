@@ -9,7 +9,7 @@ checked: 2026-11-20
 
 The Venture X fee is easier to earn back. One $300 booking through Capital One Travel plus the 10,000 anniversary miles covers its $395 fee, while the $895 Platinum fee takes several separate credits, most of them tied to named brands.
 
-This page is information, not financial advice. Terms change, so check each issuer's pages before deciding.
+This page is information, not financial advice. Terms change, so check each issuer's pages before deciding. Thinking of applying? What a referral link showed on December 5, 2026 (worded "as high as 175,000" points after $12,000 of purchases in six months; Amex shows you your own number first) is on [Amex Platinum referral link, December 2026](/amex-platinum-referral-link-december-2026/).
 
 ## Side by side
 

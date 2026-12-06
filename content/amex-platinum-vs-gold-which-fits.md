@@ -9,7 +9,7 @@ checked: 2026-11-20
 
 For someone who eats out every week and flies a few times a year, the Gold Card is the closer fit: it earns 4 points per dollar at restaurants and costs $325 a year. The Platinum Card earns 1 point per dollar at restaurants and costs $895; it suits that person only if they would use its lounges and its travel credits.
 
-This page is information, not financial advice.
+This page is information, not financial advice. Thinking of applying? What a referral link showed on December 5, 2026 (worded "as high as 175,000" points after $12,000 of purchases in six months; Amex shows you your own number first) is on [Amex Platinum referral link, December 2026](/amex-platinum-referral-link-december-2026/).
 
 ## Fees and earning rates
 

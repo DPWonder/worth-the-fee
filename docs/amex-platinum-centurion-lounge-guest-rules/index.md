@@ -6,7 +6,7 @@ Publisher: Worth the Fee (independent; some pages end with a disclosed referral 
 
 Yes. A Platinum cardholder can bring up to two guests into a US Centurion Lounge, but each adult guest costs $50 and each child costs $30. Guests are free only after you put $75,000 of eligible purchases on the card in a calendar year.
 
-This page is information, not financial advice.
+This page is information, not financial advice. Thinking of applying? What a referral link showed on December 5, 2026 (worded "as high as 175,000" points after $12,000 of purchases in six months; Amex shows you your own number first) is on [Amex Platinum referral link, December 2026](/amex-platinum-referral-link-december-2026/).
 
 ## Guest prices at US Centurion Lounges
 

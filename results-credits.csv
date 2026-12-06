@@ -1,0 +1,4 @@
+program,read_on,referrals,paid,pending,ineligible_or_expired,paid_amount,pending_amount,unit
+Rakuten,2026-12-04,13,1,11,1,50,350,USD
+Capital One Shopping,2026-12-05,3,0,3,0,0,240,USD in Shopping Rewards (e-gift cards)
+Amex,2026-12-05,2,2,0,0,90000,0,Membership Rewards points

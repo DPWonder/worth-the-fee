@@ -1,4 +1,14 @@
 id,started,kind,channel,change,read_on,verdict
+E053,2026-12-05,ai,"chatgpt, claude","Dyson page (protected: line added under the first paragraph, title/address/buttons untouched) answers 'Does Rakuten give cash back on Dyson today?' with Rakuten",2026-12-08,running
+E052,2026-12-05,answer-format,ai,"llms.txt opens with direct answers read today: Rakuten referral link bonus, BeFrugal and Fetch bonuses, Capital One Shopping has no stated amount, each with its",2026-12-08,running
+E051,2026-12-05,links,direct,"Target page (2 landings by noon 12-05 against 6 in the 28 days before) linked from the Sam's Club, Costco and JCPenney pages with the 1% read December 5",2026-12-12,running
+E050,2026-12-05,ended event page answers for today,duckduckgo,"Rakuten Black Friday page (most DuckDuckGo landings: 5 of 20 in 14 days; also 15 ChatGPT, 12 direct) now opens with today's reading against Black Friday: 45 of ",2026-12-12,running
+E049,2026-12-05,ai,chatgpt+claude,AI desk 11 AM: compounding on the page ChatGPT newly names (2 of 2 on 12-05): /amex-platinum-referral-vs-public-offer/ gets a line with Amex's referral page as ,2026-12-08,running
+E048,2026-12-05,fix,chatgpt+assistants,"Pulse 9 AM: the Page not found page now names the four most-asked pages (rates today by store, sign-up bonus today, bonuses compared, which site pays most today",2026-12-12,running
+E047,2026-12-05,ai,google,Google desk 12-05: pull request 1388 on awesomedata/apd-core (the catalogue behind awesome-public-datasets) adds the daily Rakuten rate file under Economics; ho,2026-12-10,running
+E046,2026-12-05,ai,"claude,chatgpt","Is BeFrugal legit: our own Dec 5 count (BeFrugal higher than Rakuten at 63 of 78 stores) under the answer, count table, new-member bonus line, quick answer word",2026-12-08,running
+E045,2026-12-05,new-page,chatgpt,"Fetch yes/no sign-up bonus page in the capital-one-shopping-sign-up-bonus mould (Yes first, offer read that day, what 2,000 points buy, 4 tables), linked from t",2026-12-12,running
+E044,2026-12-05,new-page,chatgpt+bing,"Dated event page for Rakuten's Triple Cash Back, found on its promotions page 12-05 (42 of 60 raised stores at exactly 3x), Black Friday mould: date and count i",2026-12-12,running
 E043,2026-12-05,freshness,chatgpt,"ChatGPT's two most-named pages re-read in full on 12-05 and dated today: Best Buy (brand tiers moved again: Sony sound bars 5->6%, Acer laptops 1.5->5%, Dell 1-",2026-12-08,running
 E042,2026-12-05,new-page,chatgpt+bing,"New read-every-day page /rakuten-sign-up-bonus-today/ (Rakuten's refer-a-friend page read daily, with every reading) for 'What is the Rakuten sign up bonus righ",2026-12-08,running
 E041,2026-12-05,page-layout,chatgpt+bing,"Quick offer line with its button straight under the short answer on 164 pages whose first button sat far down (Best Buy 2.45 -> 1.42 phone screens, bonuses comp",2026-12-07,running
