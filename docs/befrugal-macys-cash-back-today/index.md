@@ -1,22 +1,23 @@
 # What is BeFrugal's cash back rate at Macy's today?
 
 Source: https://itsworththefee.com/befrugal-macys-cash-back-today/
-Rates read: 2026-12-05
+Rates read: 2026-12-06
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On December 5, 2026, BeFrugal's Macy's page showed a headline rate of 8%; Rakuten's showed 8% the same morning.
+On December 6, 2026, BeFrugal's Macy's page showed a headline rate of 8%; Rakuten's showed 8% the same morning.
 
-## BeFrugal and Rakuten at Macy's on December 5, 2026
+## BeFrugal and Rakuten at Macy's on December 6, 2026
 
-| Site | Rate on Dec 5 | Rate on Dec 4 |
+| Site | Rate on Dec 6 | Rate on Dec 5 |
 |---|---|---|
-| BeFrugal | 8% | 7.5% |
-| Rakuten | 8% | 6% |
+| BeFrugal | 8% | 8% |
+| Rakuten | 8% | 8% |
 
 The two sites showed the same headline rate that morning, 8%.
 
 ## Every BeFrugal reading on file for Macy's
 
+- 2026-12-06: 8%
 - 2026-12-05: 8%
 - 2026-12-04: 7.5%
 - 2026-12-03: 7.5%
@@ -31,13 +32,13 @@ How BeFrugal's sign-up bonus works: https://itsworththefee.com/befrugal-sign-up-
 ## Quick answers
 
 **How much cash back does BeFrugal show at Macy's today?**
-On December 5, 2026, BeFrugal's Macy's page showed a headline rate of 8%; Rakuten's showed 8% the same morning. A rate can change within a day, so the rate BeFrugal shows when you activate is the one that counts.
+On December 6, 2026, BeFrugal's Macy's page showed a headline rate of 8%; Rakuten's showed 8% the same morning. A rate can change within a day, so the rate BeFrugal shows when you activate is the one that counts.
 
 **Does BeFrugal or Rakuten show more cash back at Macy's today?**
-On December 5, 2026, BeFrugal's Macy's page showed 8% and Rakuten's showed 8%. The two sites showed the same headline rate that morning, 8%.
+On December 6, 2026, BeFrugal's Macy's page showed 8% and Rakuten's showed 8%. The two sites showed the same headline rate that morning, 8%.
 
 **Has BeFrugal's rate at Macy's changed since the reading before?**
-BeFrugal's headline rate at Macy's was 7.5% on December 4, 2026 and 8% on December 5, 2026. That is up 0.5 percentage points. 5 daily readings are on file for this store.
+BeFrugal's headline rate at Macy's was 8% on December 5, 2026 and 8% on December 6, 2026. It did not change between those two readings. 6 daily readings are on file for this store.
 
 ## Sources
 

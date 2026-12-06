@@ -84,6 +84,8 @@ Someone who already orders from Uber Eats monthly and eats at a Resy restaurant 
 
 Welcome offers on both cards vary by applicant and change. Amex shows its offer before a decision is final; Chase limits each Sapphire bonus to once per person.
 
+The Gold Card's welcome offer as read December 6, 2026, on a referral link and on Amex's public page, is on [the Amex Gold referral link](/amex-gold-referral-link-december-2026/).
+
 ## Quick answers
 
 **Which card earns more at restaurants?**

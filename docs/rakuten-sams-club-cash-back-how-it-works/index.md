@@ -1,11 +1,11 @@
 # Rakuten Sam's Club cash back: what earns 9%, what earns 3%, and what is excluded?
 
 Source: https://itsworththefee.com/rakuten-sams-club-cash-back-how-it-works/
-Rate read from Rakuten: 2026-12-05
+Rate read from Rakuten: 2026-12-06
 Facts checked: 2026-12-03
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On December 5, 2026, Rakuten's page for Sam's Club showed 1% cash back (1 Membership Rewards point per dollar if your Rakuten account is set to Amex points; the lowest of our 12 daily readings since Nov 24). BeFrugal's page for Sam's Club showed 2.5% cash back the same morning.
+On December 6, 2026, Rakuten's page for Sam's Club showed 1% cash back (1 Membership Rewards point per dollar if your Rakuten account is set to Amex points; the lowest of our 13 daily readings since Nov 24). BeFrugal's page for Sam's Club showed 2.5% cash back the same morning.
 
 On December 3, 2026, Rakuten's Sam's Club page showed up to 8% cash back: 8% on new memberships, marked "was 4%", and 2% on all other eligible items, marked "was 1%". On November 24, 2026 the same tiers read 9% and 3%. Groceries, household essentials, membership renewals, Scan & Go purchases, cell phones and iPads earn nothing.
 

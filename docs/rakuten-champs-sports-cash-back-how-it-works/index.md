@@ -1,15 +1,16 @@
 # Rakuten Champs Sports cash back today: 9%
 
 Source: https://itsworththefee.com/rakuten-champs-sports-cash-back-how-it-works/
-Rates read: 2026-12-05
+Rates read: 2026-12-06
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On December 5, 2026, Rakuten's page for Champs Sports showed 9% cash back. Rakuten's terms on that page, read December 4, 2026, say 5 or more of one item, resale orders and several Nike, Jordan and New Balance lines earn nothing. In our 7 daily readings since Nov 29 it has ranged from 3% to 15% (the high last seen Nov 30). BeFrugal's page for Champs Sports showed 9% cash back the same morning.
+On December 6, 2026, Rakuten's page for Champs Sports showed 9% cash back. Rakuten's terms on that page, read December 4, 2026, say 5 or more of one item, resale orders and several Nike, Jordan and New Balance lines earn nothing. In our 8 daily readings since Nov 29 it has ranged from 3% to 15% (the high last seen Nov 30). BeFrugal's page for Champs Sports showed 9% cash back the same morning.
 
 ## Every reading of Champs Sports
 
 | Day read | Headline rate |
 |---|---|
+| 2026-12-06 | 9% |
 | 2026-12-05 | 9% |
 | 2026-12-04 | 3% |
 | 2026-12-03 | 3% |
@@ -31,13 +32,13 @@ Read 2026-12-04.
 ## Quick answers
 
 **What is the Rakuten cash back rate at Champs Sports today?**
-On December 5, 2026, Rakuten's page for Champs Sports showed 9% cash back. Rakuten's terms on that page, read December 4, 2026, say 5 or more of one item, resale orders and several Nike, Jordan and New Balance lines earn nothing. In our 7 daily readings since Nov 29 it has ranged from 3% to 15% (the high last seen Nov 30). BeFrugal's page for Champs Sports showed 9% cash back the same morning.
+On December 6, 2026, Rakuten's page for Champs Sports showed 9% cash back. Rakuten's terms on that page, read December 4, 2026, say 5 or more of one item, resale orders and several Nike, Jordan and New Balance lines earn nothing. In our 8 daily readings since Nov 29 it has ranged from 3% to 15% (the high last seen Nov 30). BeFrugal's page for Champs Sports showed 9% cash back the same morning.
 
 **What is the highest Rakuten rate Champs Sports has shown?**
-The highest of our 7 daily readings since November 29, 2026 is 15% cash back, last seen November 30, 2026. The lowest is 3% cash back, last seen December 4, 2026.
+The highest of our 8 daily readings since November 29, 2026 is 15% cash back, last seen November 30, 2026. The lowest is 3% cash back, last seen December 4, 2026.
 
 **How often does the Rakuten rate at Champs Sports change?**
-In 7 daily readings since November 29, 2026, the headline changed 4 times. It has shown 9% cash back since December 5, 2026.
+In 8 daily readings since November 29, 2026, the headline changed 4 times. It has shown 9% cash back since December 5, 2026.
 
 **What is excluded from Rakuten cash back at Champs Sports?**
 As read on December 4, 2026 from the terms on Rakuten's page for Champs Sports: Five or more of the same item in one order, and orders Champs judges to be for resale, earn nothing. New Balance 550, Jordan Retro and the Nike LeBron, Kyrie, Foamposite, Kobe and PG lines earn nothing. Most gift card purchases earn nothing. Only one order per shopping trip earns. A coupon code not listed on Rakuten may void the cash back.

@@ -79,6 +79,8 @@ People who want points for travel, not cash back, can compare [the Gold Card's g
 
 Welcome offers on both cards vary by applicant and change, and are not part of the sums above.
 
+Read December 6, 2026, a referral link listed Blue Cash Everyday at as high as $200 and Blue Cash Preferred at as high as $300; Amex's public pages stated $200 and $300. See [the Amex Blue Cash referral link](/amex-blue-cash-referral-link-december-2026/).
+
 ## Quick answers
 
 **What is the break-even grocery spend?**

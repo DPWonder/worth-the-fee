@@ -81,6 +81,8 @@ You do not need the extension to earn. Starting each purchase from the Rakuten w
 - You already run another rewards or coupon extension. Rakuten says a competing extension can stop its tracking, and asks members to disable or uninstall others; see [Rakuten compared with PayPal Honey](/rakuten-vs-paypal-honey/).
 - You share a browser profile with other people. Their browsing would be collected under your account.
 
+One Rakuten offer makes the extension a condition: read December 6, 2026, the $50 on Rakuten's own page at rakuten.com/50 needs it installed, and kept installed, plus 3 purchases of $25 or more. See [Rakuten's own $50 extension offer](/rakuten-50-extension-bonus-3-purchases/); the $50 through a referral link does not ask for it.
+
 ## Quick answers
 
 **What data does the Rakuten extension collect?**

@@ -1,11 +1,11 @@
 # Rakuten Vrbo cash back: does it work, and what is excluded?
 
 Source: https://itsworththefee.com/rakuten-vrbo-cash-back-how-it-works/
-Rate read from Rakuten: 2026-12-05
+Rate read from Rakuten: 2026-12-06
 Facts checked: 2026-11-25
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On December 5, 2026, Rakuten's page for Vrbo showed 3% cash back (3 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the lowest of our 12 daily readings since Nov 24). BeFrugal's page for Vrbo showed 7% cash back the same morning.
+On December 6, 2026, Rakuten's page for Vrbo showed 3% cash back (3 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the lowest of our 13 daily readings since Nov 24). BeFrugal's page for Vrbo showed 7% cash back the same morning.
 
 Yes, Rakuten pays cash back on Vrbo bookings. On November 25, 2026, Rakuten's Vrbo page showed 3% cash back, marked "was 1%". Bookings below $20, listing renewals and refer-a-friend coupon codes that start with "RAF" are excluded, and the cash back is added only after the trip has been completed.
 

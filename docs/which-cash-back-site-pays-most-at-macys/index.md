@@ -1,12 +1,12 @@
 # Which cash back site pays most at Macy's today?
 
 Source: https://itsworththefee.com/which-cash-back-site-pays-most-at-macys/
-Rates read: 2026-12-05
+Rates read: 2026-12-06
 Publisher: Worth the Fee (independent; this page carries disclosed referral links)
 
-On December 5, 2026, BeFrugal, Capital One Shopping and Rakuten showed the same highest headline rate at Macy's: 8%. All three: Rakuten 8%, BeFrugal 8% and Capital One Shopping up to 8%.
+On December 6, 2026, BeFrugal, Capital One Shopping and Rakuten showed the same highest headline rate at Macy's: 8%. All three: Rakuten 8%, BeFrugal 8% and Capital One Shopping up to 8%.
 
-| Site | Macy's, 2026-12-05 |
+| Site | Macy's, 2026-12-06 |
 |---|---|
 | Rakuten | 8% |
 | BeFrugal | 8% |
@@ -16,7 +16,7 @@ This page is information, not financial advice.
 
 ## Which cash back site pays the most at Macy's today?
 
-On December 5, 2026, BeFrugal, Capital One Shopping and Rakuten showed the same highest headline rate at Macy's: 8%. All three: Rakuten 8%, BeFrugal 8% and Capital One Shopping up to 8%.
+On December 6, 2026, BeFrugal, Capital One Shopping and Rakuten showed the same highest headline rate at Macy's: 8%. All three: Rakuten 8%, BeFrugal 8% and Capital One Shopping up to 8%.
 
 ## Do the three sites pay in the same form?
 
@@ -24,5 +24,5 @@ Rakuten pays cash back by check or PayPal, or as Amex or Bilt points. BeFrugal p
 
 ## Is the Macy's rate the same on every item?
 
-Each site states its own exclusions on its Macy's page, and a rate can change within a day. These are the headline rates read once on December 5, 2026; the rate a site shows when you activate is the one that counts.
+Each site states its own exclusions on its Macy's page, and a rate can change within a day. These are the headline rates read once on December 6, 2026; the rate a site shows when you activate is the one that counts.
 

@@ -1,22 +1,22 @@
 # Which cash back site pays most at Sam's Club today?
 
 Source: https://itsworththefee.com/which-cash-back-site-pays-most-at-sams-club/
-Rates read: 2026-12-05
+Rates read: 2026-12-06
 Publisher: Worth the Fee (independent; this page carries disclosed referral links)
 
-On December 5, 2026, Capital One Shopping showed the highest headline rate at Sam's Club, 3% against 2.5% on BeFrugal and 1% on Rakuten.
+On December 6, 2026, BeFrugal showed the highest headline rate at Sam's Club, 2.5% against up to 2% on Capital One Shopping and 1% on Rakuten.
 
-| Site | Sam's Club, 2026-12-05 |
+| Site | Sam's Club, 2026-12-06 |
 |---|---|
 | Rakuten | 1% |
 | BeFrugal | 2.5% |
-| Capital One Shopping | 3% |
+| Capital One Shopping | Up to 2% |
 
 This page is information, not financial advice.
 
 ## Which cash back site pays the most at Sam's Club today?
 
-On December 5, 2026, Capital One Shopping showed the highest headline rate at Sam's Club, 3% against 2.5% on BeFrugal and 1% on Rakuten.
+On December 6, 2026, BeFrugal showed the highest headline rate at Sam's Club, 2.5% against up to 2% on Capital One Shopping and 1% on Rakuten.
 
 ## Do the three sites pay in the same form?
 
@@ -24,5 +24,5 @@ Rakuten pays cash back by check or PayPal, or as Amex or Bilt points. BeFrugal p
 
 ## Is the Sam's Club rate the same on every item?
 
-Each site states its own exclusions on its Sam's Club page, and a rate can change within a day. These are the headline rates read once on December 5, 2026; the rate a site shows when you activate is the one that counts.
+Each site states its own exclusions on its Sam's Club page, and a rate can change within a day. These are the headline rates read once on December 6, 2026; the rate a site shows when you activate is the one that counts.
 

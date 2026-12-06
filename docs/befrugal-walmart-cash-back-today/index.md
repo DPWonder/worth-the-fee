@@ -1,14 +1,14 @@
 # What is BeFrugal's cash back rate at Walmart today?
 
 Source: https://itsworththefee.com/befrugal-walmart-cash-back-today/
-Rates read: 2026-12-05
+Rates read: 2026-12-06
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On December 5, 2026, BeFrugal's Walmart page showed a headline rate of up to 18%; Rakuten's showed no cash back the same morning. An "up to" rate is a ceiling: it applies to some items or categories only, and most earn less.
+On December 6, 2026, BeFrugal's Walmart page showed a headline rate of up to 18%; Rakuten's showed no cash back the same morning. An "up to" rate is a ceiling: it applies to some items or categories only, and most earn less.
 
-## BeFrugal and Rakuten at Walmart on December 5, 2026
+## BeFrugal and Rakuten at Walmart on December 6, 2026
 
-| Site | Rate on Dec 5 | Rate on Dec 4 |
+| Site | Rate on Dec 6 | Rate on Dec 5 |
 |---|---|---|
 | BeFrugal | Up to 18% | Up to 18% |
 | Rakuten | None | None |
@@ -17,6 +17,7 @@ BeFrugal's headline rate was the higher of the two that morning, by 18 percentag
 
 ## Every BeFrugal reading on file for Walmart
 
+- 2026-12-06: Up to 18%
 - 2026-12-05: Up to 18%
 - 2026-12-04: Up to 18%
 - 2026-12-03: Up to 18%
@@ -31,13 +32,13 @@ How BeFrugal's sign-up bonus works: https://itsworththefee.com/befrugal-sign-up-
 ## Quick answers
 
 **How much cash back does BeFrugal show at Walmart today?**
-On December 5, 2026, BeFrugal's Walmart page showed a headline rate of up to 18%; Rakuten's showed no cash back the same morning. An "up to" rate is a ceiling: it applies to some items or categories only, and most earn less. A rate can change within a day, so the rate BeFrugal shows when you activate is the one that counts.
+On December 6, 2026, BeFrugal's Walmart page showed a headline rate of up to 18%; Rakuten's showed no cash back the same morning. An "up to" rate is a ceiling: it applies to some items or categories only, and most earn less. A rate can change within a day, so the rate BeFrugal shows when you activate is the one that counts.
 
 **Does BeFrugal or Rakuten show more cash back at Walmart today?**
-On December 5, 2026, BeFrugal's Walmart page showed up to 18% and Rakuten's showed no cash back. BeFrugal's headline rate was the higher of the two that morning, by 18 percentage points, because Rakuten showed no cash back. A gap between headline rates is not the gap on a given item.
+On December 6, 2026, BeFrugal's Walmart page showed up to 18% and Rakuten's showed no cash back. BeFrugal's headline rate was the higher of the two that morning, by 18 percentage points, because Rakuten showed no cash back. A gap between headline rates is not the gap on a given item.
 
 **Has BeFrugal's rate at Walmart changed since the reading before?**
-BeFrugal's headline rate at Walmart was up to 18% on December 4, 2026 and up to 18% on December 5, 2026. It did not change between those two readings. 5 daily readings are on file for this store.
+BeFrugal's headline rate at Walmart was up to 18% on December 5, 2026 and up to 18% on December 6, 2026. It did not change between those two readings. 6 daily readings are on file for this store.
 
 ## Sources
 

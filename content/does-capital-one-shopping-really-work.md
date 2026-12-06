@@ -79,6 +79,8 @@ Not confirmed. The redemption catalog sits behind a sign-in, and this site could
 
 The new-user bonus and its steps are on [the Capital One Shopping sign-up bonus](/capital-one-shopping-sign-up-bonus/), [the referral link for December 2026](/capital-one-shopping-referral-link-december-2026/) and [is the $80 bonus real](/is-capital-one-shopping-80-bonus-real/). How it compares with Rakuten is on [Rakuten vs Capital One Shopping](/rakuten-vs-capital-one-shopping/).
 
+Read December 6, 2026, a referral link showed an $80 referral bonus while Capital One Shopping's home page showed no bonus for joining. The two ways in are compared on [referral link or signing up directly](/capital-one-shopping-referral-link-vs-signing-up-directly/).
+
 ## Quick answers
 
 **Does Capital One Shopping really work?**

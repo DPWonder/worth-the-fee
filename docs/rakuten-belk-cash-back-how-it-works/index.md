@@ -1,15 +1,16 @@
 # Rakuten Belk cash back today: 2%
 
 Source: https://itsworththefee.com/rakuten-belk-cash-back-how-it-works/
-Rates read: 2026-12-05
+Rates read: 2026-12-06
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On December 5, 2026, Rakuten's page for Belk showed 2% cash back. That is the lowest of our 7 daily readings since Nov 29; the highest was 15%, last seen Nov 30. BeFrugal's page for Belk showed 9% cash back the same morning.
+On December 6, 2026, Rakuten's page for Belk showed 2% cash back. That is the lowest of our 8 daily readings since Nov 29; the highest was 15%, last seen Nov 30. BeFrugal's page for Belk showed 9% cash back the same morning.
 
 ## Every reading of Belk
 
 | Day read | Headline rate |
 |---|---|
+| 2026-12-06 | 2% |
 | 2026-12-05 | 2% |
 | 2026-12-04 | 2% |
 | 2026-12-03 | 2% |
@@ -21,13 +22,13 @@ On December 5, 2026, Rakuten's page for Belk showed 2% cash back. That is the lo
 ## Quick answers
 
 **What is the Rakuten cash back rate at Belk today?**
-On December 5, 2026, Rakuten's page for Belk showed 2% cash back. That is the lowest of our 7 daily readings since Nov 29; the highest was 15%, last seen Nov 30. BeFrugal's page for Belk showed 9% cash back the same morning.
+On December 6, 2026, Rakuten's page for Belk showed 2% cash back. That is the lowest of our 8 daily readings since Nov 29; the highest was 15%, last seen Nov 30. BeFrugal's page for Belk showed 9% cash back the same morning.
 
 **What is the highest Rakuten rate Belk has shown?**
-The highest of our 7 daily readings since November 29, 2026 is 15% cash back, last seen November 30, 2026. The lowest is 2% cash back, last seen December 5, 2026.
+The highest of our 8 daily readings since November 29, 2026 is 15% cash back, last seen November 30, 2026. The lowest is 2% cash back, last seen December 6, 2026.
 
 **How often does the Rakuten rate at Belk change?**
-In 7 daily readings since November 29, 2026, the headline changed 3 times. It has shown 2% cash back since December 2, 2026.
+In 8 daily readings since November 29, 2026, the headline changed 3 times. It has shown 2% cash back since December 2, 2026.
 
 ## Sources
 

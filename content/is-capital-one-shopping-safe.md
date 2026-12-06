@@ -72,6 +72,8 @@ Shopping Rewards are not money. The help center says they "do not have a cash va
 
 The new-user bonus is covered on [the Capital One Shopping sign-up bonus](/capital-one-shopping-sign-up-bonus/), [the referral link for December 2026](/capital-one-shopping-referral-link-december-2026/) and [is the $80 bonus real](/is-capital-one-shopping-80-bonus-real/). A side-by-side with Rakuten is on [Rakuten vs Capital One Shopping](/rakuten-vs-capital-one-shopping/), and today's rates at several sites are on [which cash back site pays most today](/which-cash-back-site-pays-most-today/).
 
+On a phone the extension is the Safari one: read December 6, 2026, a referral link opened as an iPhone showed $80 and three steps, the app and the Safari extension among them. See [the $80 referral bonus on a phone](/capital-one-shopping-referral-bonus-on-a-phone/).
+
 ## Quick answers
 
 **Is Capital One Shopping legit?**

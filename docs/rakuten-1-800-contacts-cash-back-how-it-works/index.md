@@ -1,15 +1,16 @@
 # Rakuten 1-800 Contacts cash back today: 4%
 
 Source: https://itsworththefee.com/rakuten-1-800-contacts-cash-back-how-it-works/
-Rates read: 2026-12-05
+Rates read: 2026-12-06
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On December 5, 2026, Rakuten's page for 1-800 Contacts showed 4% cash back. Rakuten's terms on that page, read December 2, 2026, say glasses, eye exams, price-matched orders and the part covered by insurance earn nothing. It showed the same headline rate on all 7 days we read it since Nov 29. BeFrugal's page for 1-800 Contacts showed up to 11% cash back the same morning.
+On December 6, 2026, Rakuten's page for 1-800 Contacts showed 4% cash back. Rakuten's terms on that page, read December 2, 2026, say glasses, eye exams, price-matched orders and the part covered by insurance earn nothing. It showed the same headline rate on all 8 days we read it since Nov 29. BeFrugal's page for 1-800 Contacts showed up to 11% cash back the same morning.
 
 ## Every reading of 1-800 Contacts
 
 | Day read | Headline rate |
 |---|---|
+| 2026-12-06 | 4% |
 | 2026-12-05 | 4% |
 | 2026-12-04 | 4% |
 | 2026-12-03 | 4% |
@@ -31,13 +32,13 @@ Read 2026-12-02.
 ## Quick answers
 
 **What is the Rakuten cash back rate at 1-800 Contacts today?**
-On December 5, 2026, Rakuten's page for 1-800 Contacts showed 4% cash back. Rakuten's terms on that page, read December 2, 2026, say glasses, eye exams, price-matched orders and the part covered by insurance earn nothing. It showed the same headline rate on all 7 days we read it since Nov 29. BeFrugal's page for 1-800 Contacts showed up to 11% cash back the same morning.
+On December 6, 2026, Rakuten's page for 1-800 Contacts showed 4% cash back. Rakuten's terms on that page, read December 2, 2026, say glasses, eye exams, price-matched orders and the part covered by insurance earn nothing. It showed the same headline rate on all 8 days we read it since Nov 29. BeFrugal's page for 1-800 Contacts showed up to 11% cash back the same morning.
 
 **What is the highest Rakuten rate 1-800 Contacts has shown?**
-Every one of our 7 daily readings since November 29, 2026 showed 4% cash back, so there is no higher or lower reading to compare.
+Every one of our 8 daily readings since November 29, 2026 showed 4% cash back, so there is no higher or lower reading to compare.
 
 **How often does the Rakuten rate at 1-800 Contacts change?**
-In 7 daily readings since November 29, 2026, the headline changed 0 times. It has shown 4% cash back on every reading.
+In 8 daily readings since November 29, 2026, the headline changed 0 times. It has shown 4% cash back on every reading.
 
 **What is excluded from Rakuten cash back at 1-800 Contacts?**
 As read on December 2, 2026 from the terms on Rakuten's page for 1-800 Contacts: Glasses, eye exams and gift cards (bought or redeemed) earn nothing. Price-matched orders, employee-discount orders and the part covered by insurance benefits earn nothing. An order completed in the 1-800 Contacts app may void the cash back, and so may a coupon code not listed on Rakuten. Missing cash back has to be reported within 90 days of the order. The cash back posts after the order has shipped.

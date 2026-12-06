@@ -1,11 +1,11 @@
 # Rakuten Staples cash back: does it work, and what is excluded?
 
 Source: https://itsworththefee.com/rakuten-staples-cash-back-how-it-works/
-Rate read from Rakuten: 2026-12-05
+Rate read from Rakuten: 2026-12-06
 Facts checked: 2026-11-25
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On December 5, 2026, Rakuten's page for Staples showed 2% cash back (2 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the lowest of our 12 daily readings since Nov 24). BeFrugal's page for Staples showed 9% cash back the same morning.
+On December 6, 2026, Rakuten's page for Staples showed 2% cash back (2 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the lowest of our 13 daily readings since Nov 24). BeFrugal's page for Staples showed 9% cash back the same morning.
 
 Yes, Rakuten pays cash back at Staples. On November 25, 2026, Rakuten's Staples page showed up to 6% cash back, marked "was 2%". Ink, toner and tech earn 2%, and computers, laptops, desktops, tablets, HP printers, e-readers and gift cards earn nothing.
 

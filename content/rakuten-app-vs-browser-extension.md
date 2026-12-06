@@ -70,6 +70,8 @@ Whichever you use, the check is the same: look for the activation confirmation b
 - **Skip the extension** if you do not want a tool that reads the pages you visit. It collects browsing data whether or not you interact with it; see [extension privacy](/rakuten-browser-extension-safe-privacy/). You can start from Rakuten's website instead.
 - **Skip the app** if you do all your shopping on a computer and never use in-store or restaurant offers.
 
+Neither is required for the $50 referral bonus: read December 6, 2026, that offer asked only for qualifying orders totaling $50 within 90 days. See [the sign-up bonus without the extension](/rakuten-sign-up-bonus-without-the-extension/).
+
 ## Quick answers
 
 **Is the Rakuten app more reliable than the extension?**

@@ -66,6 +66,8 @@ The Gold Card comes out ahead for a home cook mainly when grocery spending is ab
 
 Welcome offers on this card vary by applicant and change, and people who have had the card before may not get one. See [the once per lifetime rule](/amex-once-per-lifetime-welcome-offer-rule/).
 
+Read December 6, 2026, a referral link and Amex's public page both worded the Gold Card welcome offer as high as 100,000 points after $8,000 in 6 months. See [is the Gold referral offer better than the public offer](/amex-gold-referral-link-december-2026/).
+
 ## Quick answers
 
 **Does Costco or Walmart earn 4 points on the Gold Card?**

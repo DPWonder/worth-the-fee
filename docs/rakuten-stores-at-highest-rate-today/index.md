@@ -1,16 +1,16 @@
 # Stores at their highest Rakuten rate today, December 2026
 
 Source: https://itsworththefee.com/rakuten-stores-at-highest-rate-today/
-Rates read: 2026-12-05
+Rates read: 2026-12-06
 Publisher: Worth the Fee (independent; this page ends with a disclosed referral link)
 
-On December 5, 2026, 21 of 490 stores we read daily showed their highest Rakuten rate since Nov 24, 118 were below it and 351 never moved. "Highest" means the highest of our own daily readings since November 24, 2026, not the highest ever.
+On December 6, 2026, 22 of 490 stores we read daily showed their highest Rakuten rate since Nov 24, 121 were below it and 347 never moved. "Highest" means the highest of our own daily readings since November 24, 2026, not the highest ever.
 
-## At their highest reading on December 5, 2026
+## At their highest reading on December 6, 2026
 
 | Store | Rate | Lowest reading |
 |---|---|---|
-| Columbia | 22% | 2% |
+| iHerb | 20% | 2% |
 | Mixbook | 12% | 4% |
 | Sixt | 12% | 4% |
 | Solo Stove | 10.5% | 3.5% |
@@ -26,9 +26,10 @@ On December 5, 2026, 21 of 490 stores we read daily showed their highest Rakuten
 | Rack Room Shoes | 6% | 4% |
 | Snapfish | 6% | 4% |
 | Tommy Bahama | 6% | 2% |
+| Agoda | 5% | 3% |
+| Aldo | 5% | 2% |
 | Avis | 5% | 2.5% |
 | Budget | 5% | 2.5% |
-| Rothy's | 5% | 2% |
 | Nautica | 4% | 2% |
 | Sharper Image | 3% | None |
 
@@ -38,11 +39,13 @@ On December 5, 2026, 21 of 490 stores we read daily showed their highest Rakuten
 |---|---|---|
 | McAfee | 30% | 70% (Dec 4) |
 | NordVPN | 20% | 95% (Dec 4) |
+| Kate Spade | 15% | 20% (Dec 1) |
 | PetSmart | 15% | 20% (Nov 30) |
 | Viator | 11% | 15% (Nov 30) |
+| Bloomingdale's | 10% | 15% (Nov 30) |
 | Bluemercury | 10% | 15% (Nov 30) |
 | Dermstore | 10% | 20% (Nov 30) |
-| Kate Spade | 10% | 20% (Dec 1) |
+| Men's Wearhouse | 10% | 20% (Nov 30) |
 | Michael Kors | 10% | 15% (Nov 30) |
 | Backcountry | 9% | 15% (Nov 30) |
 | Champs Sports | 9% | 15% (Nov 30) |
@@ -72,6 +75,7 @@ On December 5, 2026, 21 of 490 stores we read daily showed their highest Rakuten
 | Crate & Barrel | Up to 4% | Up to 15% (Nov 30) |
 | Nike | 4% | 10% (Dec 1) |
 | Oakley | Up to 4% | Up to 25% (Nov 30) |
+| Philips Home Appliances | 4% | 6% (Dec 5) |
 | Ray-Ban | Up to 4% | Up to 25% (Nov 30) |
 | Stuart Weitzman | 4% | 20% (Dec 2) |
 | Sunglass Hut | Up to 4% | Up to 15% (Nov 30) |
@@ -95,18 +99,18 @@ On December 5, 2026, 21 of 490 stores we read daily showed their highest Rakuten
 | Glossier | 2.5% | 15% (Nov 30) |
 | Godiva | 2.5% | 10% (Dec 3) |
 | LEGO | Up to 2.5% | Up to 20% (Dec 4) |
-| Men's Wearhouse | 2.5% | 20% (Nov 30) |
 | 1-800-Flowers | 2% | 5% (Dec 3) |
 | AliExpress | 2% | 18% (Dec 3) |
 | Ashley | 2% | 3% (Dec 1) |
 | Banana Republic | 2% | 12% (Nov 27) |
 | Belk | 2% | 15% (Nov 30) |
-| Bloomingdale's | 2% | 15% (Nov 30) |
 | Bobbi Brown | 2% | 10% (Dec 2) |
 | Brooks Brothers | 2% | 15% (Nov 30) |
 | Cole Haan | 2% | 15% (Nov 30) |
+| Columbia | 2% | 22% (Dec 5) |
 | Dick's Sporting Goods | 2% | 12% (Nov 27) |
 | Disney Store | 2% | 15% (Nov 30) |
+| DKNY | 2% | 7.5% (Dec 5) |
 | Dollar Tree | 2% | 3.5% (Dec 4) |
 | DSW | 2% | 15% (Nov 30) |
 | Eddie Bauer | 2% | 15% (Nov 30) |
@@ -117,7 +121,6 @@ On December 5, 2026, 21 of 490 stores we read daily showed their highest Rakuten
 | Groupon | 2% | 15% (Nov 30) |
 | H&M | 2% | 6% (Nov 30) |
 | Hollister | 2% | 15% (Nov 30) |
-| iHerb | 2% | 15% (Nov 30) |
 | J.Crew | 2% | 10% (Nov 24) |
 | Kiehl's | 2% | 15% (Nov 30) |
 | L.L.Bean | 2% | 15% (Nov 30) |
@@ -132,6 +135,7 @@ On December 5, 2026, 21 of 490 stores we read daily showed their highest Rakuten
 | Old Navy | 2% | 15% (Nov 30) |
 | Petco | 2% | 25% (Nov 28) |
 | QVC | 2% | 15% (Nov 30) |
+| Rothy's | 2% | 5% (Dec 5) |
 | Saks Fifth Avenue | 2% | 15% (Nov 30) |
 | Sephora | 2% | 8% (Nov 30) |
 | Shutterfly | 2% | 4% (Dec 4) |
@@ -168,12 +172,10 @@ On December 5, 2026, 21 of 490 stores we read daily showed their highest Rakuten
 | e.l.f. Cosmetics | 10% |
 | Michael Kors Outlet | 10% |
 | Origins | 8% |
-| DKNY | 7.5% |
 | Maui Jim | 7.5% |
 | 1-800-PetMeds | 6% |
 | DreamCloud | 6% |
 | Florsheim | 6% |
-| Philips Home Appliances | 6% |
 | Samsung | Up to 6% |
 | Allen Edmonds | 5% |
 | EyeBuyDirect | Up to 5% |
@@ -207,7 +209,6 @@ On December 5, 2026, 21 of 490 stores we read daily showed their highest Rakuten
 | Rent the Runway | 3.5% |
 | Tommy John | 3.5% |
 | Acer | 3% |
-| Agoda | 3% |
 | All-Clad | 3% |
 | Asics | 3% |
 | Callaway Golf | 3% |
@@ -254,7 +255,6 @@ On December 5, 2026, 21 of 490 stores we read daily showed their highest Rakuten
 | Adorama | 2% |
 | Advance Auto Parts | 2% |
 | Aerie | 2% |
-| Aldo | 2% |
 | Alienware | 2% |
 | Alo Yoga | 2% |
 | Altra | 2% |

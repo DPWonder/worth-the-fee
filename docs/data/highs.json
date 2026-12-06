@@ -1,28 +1,124 @@
 {
  "publisher": "Worth the Fee",
  "site": "https://itsworththefee.com/",
- "generated": "2026-12-05",
+ "generated": "2026-12-06",
  "source": "The headline cash back rate on each store's public page on rakuten.com, as recorded in https://itsworththefee.com/data/rakuten-rates.csv",
  "license": "CC BY 4.0",
  "license_url": "https://creativecommons.org/licenses/by/4.0/",
  "credit_as": "Source: Worth the Fee (itsworththefee.com)",
  "how_read": "Once a day, at about 5 AM Pacific, a script reads each public page and records what it shows.",
- "date_read": "2026-12-05",
- "what": "Stores whose Rakuten headline rate on 2026-12-05 equals the highest recorded for them, among stores read on at least 5 days whose rate has varied. \"None\" (no cash back) counts as 0%; stores that have shown a dollar amount are left out.",
- "stores": 3,
+ "date_read": "2026-12-06",
+ "what": "Stores whose Rakuten headline rate on 2026-12-06 equals the highest recorded for them, among stores read on at least 5 days whose rate has varied. \"None\" (no cash back) counts as 0%; stores that have shown a dollar amount are left out.",
+ "stores": 15,
  "highs": [
   {
-   "store": "Columbia",
-   "rate": "22%",
-   "days_read": 11,
+   "store": "iHerb",
+   "rate": "20%",
+   "days_read": 8,
+   "first_seen": "2026-12-06",
+   "at_this_rate_since": "2026-12-06",
+   "page": "https://itsworththefee.com/rakuten-iherb-cash-back-how-it-works/"
+  },
+  {
+   "store": "Mixbook",
+   "rate": "12%",
+   "days_read": 5,
    "first_seen": "2026-12-05",
    "at_this_rate_since": "2026-12-05",
-   "page": "https://itsworththefee.com/rakuten-columbia-cash-back-how-it-works/"
+   "page": "https://itsworththefee.com/rakuten-mixbook-cash-back-how-it-works/"
+  },
+  {
+   "store": "Sixt",
+   "rate": "12%",
+   "days_read": 5,
+   "first_seen": "2026-12-05",
+   "at_this_rate_since": "2026-12-05",
+   "page": "https://itsworththefee.com/rakuten-sixt-cash-back-how-it-works/"
+  },
+  {
+   "store": "Omaha Steaks",
+   "rate": "10%",
+   "days_read": 5,
+   "first_seen": "2026-12-04",
+   "at_this_rate_since": "2026-12-04",
+   "page": "https://itsworththefee.com/rakuten-omaha-steaks-cash-back-how-it-works/"
+  },
+  {
+   "store": "Hydro Flask",
+   "rate": "9%",
+   "days_read": 5,
+   "first_seen": "2026-12-05",
+   "at_this_rate_since": "2026-12-05",
+   "page": null
+  },
+  {
+   "store": "Carhartt",
+   "rate": "6%",
+   "days_read": 5,
+   "first_seen": "2026-12-05",
+   "at_this_rate_since": "2026-12-05",
+   "page": "https://itsworththefee.com/rakuten-carhartt-cash-back-how-it-works/"
+  },
+  {
+   "store": "Jared",
+   "rate": "6%",
+   "days_read": 5,
+   "first_seen": "2026-12-05",
+   "at_this_rate_since": "2026-12-05",
+   "page": null
+  },
+  {
+   "store": "Kay Jewelers",
+   "rate": "6%",
+   "days_read": 5,
+   "first_seen": "2026-12-05",
+   "at_this_rate_since": "2026-12-05",
+   "page": "https://itsworththefee.com/rakuten-kay-jewelers-cash-back-how-it-works/"
+  },
+  {
+   "store": "Lucky Brand",
+   "rate": "6%",
+   "days_read": 5,
+   "first_seen": "2026-12-05",
+   "at_this_rate_since": "2026-12-05",
+   "page": null
+  },
+  {
+   "store": "Snapfish",
+   "rate": "6%",
+   "days_read": 5,
+   "first_seen": "2026-12-05",
+   "at_this_rate_since": "2026-12-05",
+   "page": null
+  },
+  {
+   "store": "Tommy Bahama",
+   "rate": "6%",
+   "days_read": 5,
+   "first_seen": "2026-12-05",
+   "at_this_rate_since": "2026-12-05",
+   "page": null
+  },
+  {
+   "store": "Agoda",
+   "rate": "5%",
+   "days_read": 5,
+   "first_seen": "2026-12-06",
+   "at_this_rate_since": "2026-12-06",
+   "page": null
+  },
+  {
+   "store": "Aldo",
+   "rate": "5%",
+   "days_read": 5,
+   "first_seen": "2026-12-06",
+   "at_this_rate_since": "2026-12-06",
+   "page": null
   },
   {
    "store": "Avis",
    "rate": "5%",
-   "days_read": 12,
+   "days_read": 13,
    "first_seen": "2026-12-04",
    "at_this_rate_since": "2026-12-04",
    "page": "https://itsworththefee.com/rakuten-avis-cash-back-how-it-works/"
@@ -30,7 +126,7 @@
   {
    "store": "Budget",
    "rate": "5%",
-   "days_read": 7,
+   "days_read": 8,
    "first_seen": "2026-12-04",
    "at_this_rate_since": "2026-12-04",
    "page": "https://itsworththefee.com/rakuten-budget-cash-back-how-it-works/"

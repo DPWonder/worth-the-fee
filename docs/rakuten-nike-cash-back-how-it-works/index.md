@@ -1,11 +1,11 @@
 # Rakuten Nike cash back: does it work, and what is excluded?
 
 Source: https://itsworththefee.com/rakuten-nike-cash-back-how-it-works/
-Rate read from Rakuten: 2026-12-05
+Rate read from Rakuten: 2026-12-06
 Facts checked: 2026-11-21
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On December 5, 2026, Rakuten's page for Nike showed 4% cash back (4 Membership Rewards points per dollar if your Rakuten account is set to Amex points; our 12 daily readings since Nov 24 range from 2% to 10%). BeFrugal's page for Nike showed 6% cash back the same morning.
+On December 6, 2026, Rakuten's page for Nike showed 4% cash back (4 Membership Rewards points per dollar if your Rakuten account is set to Amex points; our 13 daily readings since Nov 24 range from 2% to 10%). BeFrugal's page for Nike showed 6% cash back the same morning.
 
 Yes. On November 21, 2026, Rakuten's Nike page showed 4% cash back, raised from a usual 2%. New releases, select Jordans, purchases in the SNKRS app, gift cards and orders paid with gift cards are excluded.
 
