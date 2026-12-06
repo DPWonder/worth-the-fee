@@ -1,13 +1,13 @@
 ---
 title: Capital One Shopping referral link, December 2026: $80, the steps
 slug: capital-one-shopping-referral-link-december-2026
-description: Read December 1, 2026: a Capital One Shopping referral link gave a new user $80 in rewards after the extension in 7 days and $10 spent in 30 days.
+description: Read December 6, 2026: a Capital One Shopping referral link showed an $80 Referral Bonus for creating an account and installing the extension.
 topic: more
 cta: capitaloneshopping
 checked: 2026-12-06
 ---
 
-A Capital One Shopping referral link read on December 1, 2026 gave a new user $80 in Shopping Rewards for joining through the link, installing the browser extension within 7 days and spending at least $10 within 30 days. The $80 is not cash: Capital One Shopping's terms say rewards "may never be redeemed for cash", and they are exchanged for e-gift cards from a $5.00 balance.
+A Capital One Shopping referral link read on December 6, 2026 showed a new user an $80 Referral Bonus in Shopping Rewards for two steps: create an account through the link and install the browser extension. The referral offer terms read on December 1, 2026 also ask for the extension within 7 days and at least $10 spent within 30 days. The $80 is not cash: Capital One Shopping's terms say rewards "may never be redeemed for cash", and they are exchanged for e-gift cards from a $5.00 balance.
 
 This page is information, not financial advice. The button on this page is this site's own referral link. If you join through it and qualify, the person who runs this site also gets $80 in Capital One Shopping rewards. The offer is for first-time users; it does nothing for anyone who has had an account before.
 
