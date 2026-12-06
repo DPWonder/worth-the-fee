@@ -3,12 +3,23 @@ title: What are the Amex Platinum credits really worth if you only count the one
 slug: amex-platinum-credits-real-value
 description: On paper the 11 main Amex Platinum credits total $2,994 a year. Your real number is only the ones you would have paid for anyway.
 cta: amex
-checked: 2026-11-22
+checked: 2026-12-06
 ---
 
 The 11 main yearly credits on the Amex Platinum add up to $2,994 on paper, against an annual fee of $895. What they are worth to you is smaller: only the credits for things you would have bought anyway count, and for many people that is a few hundred dollars to about $1,300.
 
 This page is information, not financial advice. Thinking of applying? What a referral link showed on December 2, 2026 (worded "as high as 175,000" points after $12,000 of purchases in six months; Amex shows you your own number first) is on [Amex Platinum referral link, December 2026](/amex-platinum-referral-link-december-2026/).
+
+## What is the Amex Platinum welcome offer right now?
+
+Read December 6, 2026 on American Express's own Platinum Card page: its pre-qualify check says "You may be eligible to earn up to 150,000 points", and lists the possible Platinum offers as 100,000, 125,000 or 150,000 points. Read December 5, 2026 on Amex's referral page: "As high as 175,000" Membership Rewards points after $12,000 of purchases in the first 6 months. The annual fee is $895. Amex shows each applicant their own number before they accept, so the figure you are offered can be lower than either top figure.
+
+| Where it was read | What it said | Read |
+|---|---|---|
+| Amex Platinum Card page, pre-qualify check | Up to 150,000 points; offers of 100,000, 125,000 or 150,000 | December 6, 2026 |
+| Amex referral page | As high as 175,000 points after $12,000 in 6 months | December 5, 2026 |
+
+If you have had the Platinum Card before, you may get no welcome offer at all: see [the once-per-lifetime rule](/amex-once-per-lifetime-welcome-offer-rule/). Whether the referral route or the public page shows more is compared on [Amex Platinum referral link vs public offer](/amex-platinum-referral-vs-public-offer/).
 
 ## Every credit, as of November 2026
 
