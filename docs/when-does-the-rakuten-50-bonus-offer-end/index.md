@@ -1,12 +1,16 @@
 # When does the Rakuten $50 bonus offer end? December 31, 2026
 
 Source: https://itsworththefee.com/when-does-the-rakuten-50-bonus-offer-end/
-Facts checked: 2026-12-01
+Facts checked: 2026-12-06
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-The Rakuten $50 referral bonus offer ends for new sign-ups at 11:59 PM Pacific on December 31, 2026, under the offer terms read on December 1, 2026. That date is the last day to join on this offer, not the last day to shop: the qualifying purchases of at least $50 can be made in the 90 days after joining.
+The Rakuten $50 referral bonus offer ends for new sign-ups at 11:59 PM Pacific on December 31, 2026, under the offer terms read again on December 6, 2026. That date is the last day to join on this offer, not the last day to shop: the qualifying purchases of at least $50 can be made in the 90 days after joining.
 
 This page is information, not financial advice. The button on this page is this site's own refer-a-friend link. If you join through it and qualify, the person who runs this site also gets a $50 bonus from Rakuten. The offer is for people who do not have a Rakuten account yet; it does nothing for existing members.
+
+## Is there a $70 Rakuten referral bonus?
+
+Not on Rakuten's own referral page. Read on December 6, 2026, rakuten.com/referral says "You get $50!" for each friend who joins and spends $50, under an offer period from October 1 to December 31, 2026. Upgraded Points, updated November 30, 2026, reports that current members earn $70 per friend through December 31, 2026; Rakuten's page did not show that amount on December 6, so it may be shown only to some members. The $70 in that report is the referrer's side; the new member's side is $50 in both. Whether any member is being shown $70 is not confirmed.
 
 ## The dates in the offer terms
 
@@ -28,7 +32,7 @@ The end date does not move the payment. A bonus is confirmed at the same time as
 
 ## Can it end or change before December 31
 
-The terms say the offer may be changed or ended at any time. The page a referral link opens states the amount before any details are given; on December 1, 2026 it said $50 when you spend $50. If the page a person lands on shows a different amount, that page is the one that applies.
+The terms say the offer may be changed or ended at any time. The page a referral link opens states the amount before any details are given; on December 6, 2026 it said $50 when you spend $50. If the page a person lands on shows a different amount, that page is the one that applies.
 
 ## What happens after December 31, 2026
 
@@ -49,17 +53,18 @@ The conditions are the same on the first day of the offer period and the last: a
 ## Quick answers
 
 **When does the Rakuten $50 referral offer end?**
-The terms read on December 1, 2026 give an offer period for joining that ends December 31, 2026 at 11:59 PM Pacific.
+The terms read on December 6, 2026 give an offer period for joining that ends December 31, 2026 at 11:59 PM Pacific.
 
 **Do the purchases have to be made by December 31, 2026?**
 No. The date is for joining. The qualifying purchases of at least $50 have 90 days from the day of joining.
 
-**Will Rakuten still offer $50 in January 2027?**
-Not confirmed. The terms say the offer may be changed or ended at any time.
+**Is the Rakuten referral bonus $70 in December 2026?**
+Not on Rakuten's referral page read December 6, 2026: it shows $50 per friend for the member who refers, and $50 for the new member. One blog reports $70 for referrers through December 31, 2026; that amount was not shown on Rakuten's page that day.
 
 ## Sources
 
 - [Rakuten: Refer-a-friend page and current offer terms](https://www.rakuten.com/referral)
+- [Upgraded Points: Rakuten $70 referral report, updated November 30, 2026](https://upgradedpoints.com/news/rakuten-new-member-70-bonus/)
 - [Rakuten: Refer-a-friend program FAQ](https://www.rakuten.com/help/article/referafriend-program-faq-360002117087)
 - [Rakuten: Welcome bonus terms](https://www.rakuten.com/help/article/welcome-bonus-terms)
 - [Rakuten: Best Buy store page (welcome bonus text)](https://www.rakuten.com/bestbuy.com)
