@@ -2352,6 +2352,23 @@ GOOGLE_DROP_E022 = {"rakuten-" + s + "-cash-back-how-it-works" for s in (
     "1-800-contacts", "1-800-petmeds", "aliexpress", "backcountry", "blue-apron", "bluemercury", "bobbi-brown", "brilliant-earth", "cabelas", "casper", "champs-sports", "clinique", "crate-and-barrel", "dermstore", "e-l-f-cosmetics", "estee-lauder", "eyebuydirect", "glossier", "golf-galaxy", "grubhub", "hey-dude", "hoka", "hollister", "iherb", "jd-sports")}
 
 
+# Pulse 2026-12-06 9 AM: the handbags and accessories daily page surged (5 views, 2 people, the day's first presses), so
+# these four released brand pages of that category, which had no link to it, carry the category line the hand-written
+# store pages already carry. Named pages only: not a template change.
+CAT_LINE_PAGES = {"rakuten-" + s + "-cash-back-how-it-works" for s in ("michael-kors", "tory-burch", "oakley", "sunglass-hut")}
+
+
+def cat_line(slug):
+    if slug not in CAT_LINE_PAGES:
+        return ""
+    by_slug, _ = _store_cats()
+    c = next((c for c in CATEGORIES if c["cat"] == by_slug.get(slug)), None)
+    if not c:
+        return ""
+    return (f'<p class="bykind">Every one of the {esc(c["phrase"])} we read, sorted by today\'s rate: '
+            f'<a href="{BASE}{c["path"]}">Highest Rakuten cash back at {esc(c["phrase"])} today</a>.</p>')
+
+
 def store_page(slug):
     """One released store's page, from its readings in research/rakuten-rates.csv and nothing else: today's rate, where it
     stands among our readings, every reading, and three answers worked out from them. Rebuilt on every build."""
@@ -2448,7 +2465,7 @@ def store_page(slug):
 {how}
 <h2>Quick answers</h2>
 {"".join(f"<p><strong>{esc(q)}</strong><br>{esc(a)}</p>" for q, a in faq)}
-<h2>Sources</h2>
+{cat_line(slug)}<h2>Sources</h2>
 <ul><li><a rel="noopener" target="_blank" href="{src}">Rakuten: {esc(store)} store page (read daily)</a></li><li><a href="{BASE}data/rakuten-rates.csv">Our readings: rakuten-rates.csv</a></li></ul>
 {cta_html(["rakuten"])}"""
     ld = [{"@context": "https://schema.org", "@type": "Article", "headline": title, "description": desc,
