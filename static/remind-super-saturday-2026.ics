@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Worth the Fee//Shopping day reminder//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:super-saturday-2026@itsworththefee.com
+DTSTAMP:20261206T200000Z
+DTSTART:20261219T090000
+DTEND:20261219T091500
+SUMMARY:Super Saturday: check Rakuten rates before you buy
+DESCRIPTION:That morning's Rakuten rates and any event\, read the same day: https://itsworththefee.com/rakuten-super-saturday-cash-back-2026/?utm_source=calendar&utm_medium=reminder&utm_campaign=super-saturday-2026
+URL:https://itsworththefee.com/rakuten-super-saturday-cash-back-2026/?utm_source=calendar&utm_medium=reminder&utm_campaign=super-saturday-2026
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Super Saturday: check Rakuten rates before you buy
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

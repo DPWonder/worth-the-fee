@@ -9,6 +9,8 @@ checked: 2026-12-06
 
 Free Shipping Day 2026 is listed for Monday, December 14, the same day as Green Monday, and as of the morning of December 6, 2026, Rakuten has announced no Free Shipping Day cash back event: rakuten.com/free-shipping-day sends visitors to another page. The rates that morning on Rakuten's Green Monday page were the day's raised rates, such as Chewy 6% (was 2%), adidas up to 8% (was 2%) and HSN 6% (was 2%).
 
+**Remind me on December 14:** [add it to your calendar](/remind-free-shipping-day-2026.ics). It is a calendar file with one 9 AM reminder that opens this page. No email or sign-up.
+
 This page is read again each morning until December 14, with the date of each reading. Every store's rate today: [is Rakuten having a sale today](/is-rakuten-having-a-sale-today/) and [Rakuten cash back rates today, by store](/rakuten-cash-back-rates-today-by-store/). The same day's other event: [Rakuten Green Monday 2026](/rakuten-green-monday-cash-back-2026/). The next one: [Super Saturday, December 19](/rakuten-super-saturday-cash-back-2026/).
 
 This page is information, not financial advice. Rates change daily, so the rate on the store's Rakuten page when you buy is the one that counts.

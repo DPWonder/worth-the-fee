@@ -9,6 +9,8 @@ checked: 2026-12-06
 
 Super Saturday 2026 is Saturday, December 19, and as of the morning of December 6, 2026, Rakuten has announced no Super Saturday cash back event: rakuten.com/super-saturday sends visitors to another page instead of an event page. The same morning, gifts that do not have to be mailed by you were among the highest rates this site read on Rakuten: Teleflora at 22%, FTD and ProFlowers at 15%, Blue Apron at 20% and Viator tours at 11%.
 
+**Remind me on December 19:** [add it to your calendar](/remind-super-saturday-2026.ics). It is a calendar file with one 9 AM reminder that opens this page. No email or sign-up.
+
 This page is read again before December 19, with the date of each reading. Every store's rate today: [is Rakuten having a sale today](/is-rakuten-having-a-sale-today/) and [Rakuten cash back rates today, by store](/rakuten-cash-back-rates-today-by-store/). The events before it: [Green Monday, December 14](/rakuten-green-monday-cash-back-2026/), [Free Shipping Day](/rakuten-free-shipping-day-2026/) and the [Christmas readings](/rakuten-christmas-cash-back-2026/).
 
 This page is information, not financial advice. Rates change daily, so the rate on the store's Rakuten page when you buy is the one that counts.

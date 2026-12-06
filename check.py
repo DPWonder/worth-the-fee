@@ -58,6 +58,8 @@ for p in pages:
         bad("no advice disclaimer")
     for target in re.findall(r"\]\((/[^)#]*)\)", body):
         t = target.strip("/")
+        if (ROOT / "static" / t).is_file() if "ROOT" in globals() else (Path(__file__).parent / "static" / t).is_file():
+            continue   # a file in static/ (calendar reminders, 2026-12-06), copied to the site root by build.py
         if not t.startswith("which-cash-back-site-pays-most-at-") and t not in slugs and t not in {x["slug"] for x in TOPICS.values()} | {"about", "disclosure", "how-we-check-facts", "offers", "ai-facts", "data", "rakuten-stores-at-highest-rate-today", "rakuten-rate-history", "rakuten-rates-after-cyber-monday-2026", "chase-sapphire-bonus-today", "is-rakuten-having-a-sale-today", "rakuten-cash-back-rate-changes-today", "rakuten-vs-befrugal-rates-today", "befrugal-cash-back-rates-today-by-store", "rakuten-big-deal-reveal-today", "which-cash-back-site-pays-most-today"} | {x["path"].strip("/") for x in CATEGORIES} | set(GENERATED):
             bad(f"broken internal link {target}")
     first = body.split("\n\n", 1)[0]

@@ -6,6 +6,8 @@ Publisher: Worth the Fee (independent; some pages end with a disclosed referral 
 
 As of December 6, 2026, Rakuten has not announced a Christmas cash back event: rakuten.com/christmas still returns "page not found". Triple Cash Back is still running: Rakuten's promotions page is headed "Triple Cash Back" that morning, with 27 stores at exactly three times their usual rate, and December 6 is iHerb's Big Deal Reveal day at 20% (was 2%). Of the 417 stores this site read with a percentage rate on both December 5 and December 6, 6 rose overnight, led by iHerb (2% to 20%), and 4 fell, led by Columbia (22% back to 2% after its reveal day).
 
+**Remind me before the last shopping days:** add [Free Shipping Day, December 14](/remind-free-shipping-day-2026.ics) or [Super Saturday, December 19](/remind-super-saturday-2026.ics) to your calendar. Each is a calendar file with one 9 AM reminder that opens that day's page. No email or sign-up.
+
 This page is read again each day until Christmas, with the date of each reading. Every store's rate today: [is Rakuten having a sale today](/is-rakuten-having-a-sale-today/). Whether another cash back site pays more at a store: [which cash back site pays most today](/which-cash-back-site-pays-most-today/). Dates before Christmas: [Free Shipping Day and Green Monday, December 14](/rakuten-free-shipping-day-2026/) and [Super Saturday, December 19](/rakuten-super-saturday-cash-back-2026/).
 
 This page is information, not financial advice. Rates change daily; the rate on the store's Rakuten page when you buy is the one that counts.
