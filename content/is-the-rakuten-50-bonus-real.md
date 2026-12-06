@@ -1,17 +1,33 @@
 ---
 title: Is the Rakuten $50 bonus real? What Rakuten's own terms said on December 1, 2026
 slug: is-the-rakuten-50-bonus-real
-description: Yes, with conditions. Offer re-read December 4, 2026: $50 for a new member who joins by referral and makes $50 of qualifying purchases in 90 days.
+description: Yes, with conditions. Offer re-read December 5, 2026: $50 for a new member who joins by referral and makes $50 of qualifying purchases in 90 days.
 topic: rakuten
 cta: rakuten
-checked: 2026-12-04
+checked: 2026-12-05
 ---
 
 Yes, the $50 bonus is a real offer written into Rakuten's own referral terms, but it is conditional and it is not paid for joining alone. As read on December 1, 2026, a new member who joins through a member's referral link gets $50 after qualifying purchases totaling at least $50 within 90 days, and the money comes with a later cash back payment, not on the day of the purchase.
 
-Read again on December 4, 2026: the offer is unchanged. This site's referral link still opened a Rakuten page offering a new member a $50 bonus after $50 of spending, with the same footnote (new members only, qualifying orders totaling at least $50 within 90 days, located in the 50 United States or D.C.), and Rakuten's refer-a-friend terms gave the offer period as October 1 to December 31, 2026. The rest of this page is as read on December 1, 2026.
+Read again on December 5, 2026 (and on December 4): the offer is unchanged. This site's referral link still opened a Rakuten page offering a new member a $50 bonus after $50 of spending, with the same footnote (new members only, qualifying orders totaling at least $50 within 90 days, located in the 50 United States or D.C.), and Rakuten's refer-a-friend terms gave the offer period as October 1 to December 31, 2026. The rest of this page is as read on December 1, 2026.
 
 This page is information, not financial advice. The button on this page is this site's own refer-a-friend link, and if you join through it and qualify, the person who runs this site also gets a $50 bonus from Rakuten. That is a reason to check the claims here against Rakuten's pages, which are listed at the bottom.
+
+## Rakuten has two different $50 offers: which one you are looking at
+
+Read on December 5, 2026. Both are real, they have different conditions, and a new member gets only one. People who ask whether "the $50" is real have often seen one and been told the conditions of the other.
+
+| | Through a member's referral link | Rakuten's own $50 page (rakuten.com/50) | Rakuten's store pages, no referral |
+|---|---|---|---|
+| Bonus shown | $50 | $50 | $10 (on the Best Buy store page) |
+| What a new member must do | Join through the link, then make qualifying purchases that total at least $50 | Join from that page, install Rakuten's browser extension, then make 3 qualifying purchases of $25 or more each | Join from the store page and make a qualifying purchase |
+| Least you can spend | $50, in any number of orders | $75, in three orders | Not read again on December 5; see [the sign-up bonus page](/rakuten-sign-up-bonus-december-2026/) |
+| Time limit | 90 days from joining | Your first 30 days | Not read again on December 5; see [the sign-up bonus page](/rakuten-sign-up-bonus-december-2026/) |
+| Browser extension needed | No | Yes | No |
+
+Rakuten's terms for its own $50 offer say it is "Not combinable with other offers including the Referral Sign Up Bonus", so a new member gets one of the three, not two.
+
+**Which route asks least for the same $50:** the referral link. It needs $50 of purchases against $75, allows 90 days against 30, counts any number of orders against three of $25 or more, and needs no browser extension. The button on this page is this site's referral link, and it opened that offer when read on December 5, 2026. Whichever page you join from, read the bonus and its conditions on the screen before you create the account, because the offer shown there is the one you get.
 
 ## What is true and what is not
 
