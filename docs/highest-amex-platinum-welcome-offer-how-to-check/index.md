@@ -1,12 +1,25 @@
 # How do you check which Amex Platinum welcome offer you are shown, and why do people see different numbers?
 
 Source: https://itsworththefee.com/highest-amex-platinum-welcome-offer-how-to-check/
-Facts checked: 2026-11-20
+Facts checked: 2026-12-05
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
 You see your own Amex Platinum welcome offer by starting an application: Amex shows the points figure before you accept the card, and reviewers report no hard credit check up to that point. People see different numbers because Amex sets the offer for each applicant, so the headline of as high as 175,000 points is a ceiling and not a promise.
 
+**What is the Amex Platinum welcome offer right now?** Read December 5, 2026 on Amex's own referral page: as high as 175,000 Membership Rewards points after $12,000 of purchases in the first 6 months, on a card with an $895 annual fee. The number Amex shows you during the application is your offer, and it may be lower. See [the referral link against the public offer](/amex-platinum-referral-vs-public-offer/).
+
 This page is information, not financial advice.
+
+## The Amex Platinum welcome offer right now
+
+As read on December 5, 2026, on the card list Amex's referral page links to ("View Cards with Referral Offers"):
+
+| Card | Welcome offer shown (top of the range) | Spending to earn it | Annual fee |
+|---|---|---|---|
+| Platinum Card | As high as 175,000 Membership Rewards points | $12,000 in 6 months | $895 |
+| American Express Gold Card | As high as 100,000 Membership Rewards points | $8,000 in 6 months | $325 |
+
+The Points Guy's offer article, dated November 23, 2026, gives the same Platinum ceiling. Amex does not publish a fixed number: each applicant sees their own figure before accepting, and anyone who has held the Platinum Card before may be shown none. The full card list from that day is on [how Amex referral offers work](/amex-referral-offer-how-it-works/).
 
 ## Ways to check, side by side
 

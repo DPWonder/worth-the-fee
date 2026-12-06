@@ -69,6 +69,7 @@ Two separate things are decided: whether you get the card, and whether you get a
 - Welcome offers vary by applicant and change over time. The amount you are shown may differ from the highest advertised figure.
 - Amex generally gives a welcome offer on a given card once per lifetime. A pop-up during the application tells you if you are not eligible for the offer, and you can stop there. See [the once-per-lifetime rule](/amex-once-per-lifetime-welcome-offer-rule/).
 - For ways to see your own offer before deciding, see [how to check your Platinum offer](/highest-amex-platinum-welcome-offer-how-to-check/).
+- The Platinum welcome offer right now: read December 5, 2026 on Amex's referral page, as high as 175,000 Membership Rewards points after $12,000 in 6 months ($895 annual fee). See [the Amex Platinum welcome offer right now](/highest-amex-platinum-welcome-offer-how-to-check/).
 
 ## If you are declined
 
