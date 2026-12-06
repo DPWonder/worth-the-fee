@@ -9,7 +9,7 @@ checked: 2026-12-04
 
 Of 100 stores read on December 4, 2026, BeFrugal showed the highest headline cash back rate at 66, Rakuten at 18 and Capital One Shopping at 7; BeFrugal and Rakuten tied at 2, and 7 could not be ranked. So no one site paid the most everywhere: the answer depends on the store, and on whether you want cash, points or gift cards.
 
-This page is information, not financial advice. The buttons on this page are this site's own referral links; what each pays the person who runs this site is stated beside the button.
+This page is information, not financial advice. The buttons on this page are this site's own referral links; what each pays the person who runs this site is stated beside the button. What a Capital One Shopping referral link gave a new user when this site read it (the referral terms on December 1, 2026: $80 in Shopping Rewards after installing the extension within 7 days and spending at least $10 within 30 days; the offer page read "$80 Referral Bonus" on December 5, 2026), with the steps to get it, is on [Capital One Shopping referral link, December 2026](/capital-one-shopping-referral-link-december-2026/).
 
 Three sites side by side, with a count of who paid most: [Rakuten vs TopCashback vs Capital One Shopping](/rakuten-vs-topcashback-vs-capital-one-shopping/).
 

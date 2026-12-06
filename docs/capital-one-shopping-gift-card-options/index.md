@@ -6,7 +6,7 @@ Publisher: Worth the Fee (independent; some pages end with a disclosed referral 
 
 Capital One Shopping Rewards can be redeemed only for e-gift cards: as read on December 4, 2026, Capital One's own page names Ulta, Dick's Sporting Goods and Marriott among "over 120 other retailers," the terms set a $5.00 minimum balance, and the help center says a card can take up to three business days to reach your account. No redemption fee is stated in the terms or the help center.
 
-This page is information, not financial advice. The button on this page is this site's own referral link; if you join through it and qualify, the person who runs this site also gets Capital One Shopping rewards. That is a reason to check the claims here against the sources listed at the bottom.
+This page is information, not financial advice. The button on this page is this site's own referral link; if you join through it and qualify, the person who runs this site also gets Capital One Shopping rewards. That is a reason to check the claims here against the sources listed at the bottom. What a Capital One Shopping referral link gave a new user when this site read it (the referral terms on December 1, 2026: $80 in Shopping Rewards after installing the extension within 7 days and spending at least $10 within 30 days; the offer page read "$80 Referral Bonus" on December 5, 2026), with the steps to get it, is on [Capital One Shopping referral link, December 2026](/capital-one-shopping-referral-link-december-2026/).
 
 ## Which gift cards are on the list
 

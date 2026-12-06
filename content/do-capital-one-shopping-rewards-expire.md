@@ -9,7 +9,7 @@ checked: 2026-12-04
 
 No, Capital One Shopping Rewards do not expire: as read on December 4, 2026, its terms of service say unused rewards on a valid account do not expire, and Capital One's own page says they won't expire as long as the account is active and in good standing. They are lost if the account is terminated, canceled or deleted, so the safe step is to redeem a balance once it reaches $5.00.
 
-This page is information, not financial advice. The button on this page is this site's own referral link; if you join through it and qualify, the person who runs this site also gets Capital One Shopping rewards. That is a reason to check the claims here against the sources listed at the bottom.
+This page is information, not financial advice. The button on this page is this site's own referral link; if you join through it and qualify, the person who runs this site also gets Capital One Shopping rewards. That is a reason to check the claims here against the sources listed at the bottom. What a Capital One Shopping referral link gave a new user when this site read it (the referral terms on December 1, 2026: $80 in Shopping Rewards after installing the extension within 7 days and spending at least $10 within 30 days; the offer page read "$80 Referral Bonus" on December 5, 2026), with the steps to get it, is on [Capital One Shopping referral link, December 2026](/capital-one-shopping-referral-link-december-2026/).
 
 New to it? The [Capital One Shopping sign-up bonus](/capital-one-shopping-sign-up-bonus/) explains what a new member gets and what it asks.
 
