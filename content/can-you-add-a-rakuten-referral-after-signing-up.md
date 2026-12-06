@@ -9,7 +9,7 @@ checked: 2026-11-28
 
 Rakuten's own pages describe a referral being recorded only at sign-up, either through a member's link or by entering that member's email on the join form. No Rakuten page read on November 28, 2026 describes a way to add a referral to an account that already exists, so whether it can be done afterward is not confirmed.
 
-This page is information, not financial advice. Bonus amounts vary and change, and Rakuten may modify or end an offer at any time.
+This page is information, not financial advice. Bonus amounts vary and change, and Rakuten may modify or end an offer at any time. What Rakuten's three sign-up offers showed on December 5, 2026 ($50 through a member's referral link after $50 of purchases in 90 days; $50 from its own page at rakuten.com/50 after installing its extension and 3 purchases of $25 or more in 30 days; $10 from its store pages with no referral) is on [Rakuten sign-up bonus, December 2026](/rakuten-sign-up-bonus-december-2026/).
 
 ## How a referral gets attached to an account
 

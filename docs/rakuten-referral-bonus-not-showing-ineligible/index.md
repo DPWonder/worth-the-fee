@@ -6,7 +6,7 @@ Publisher: Worth the Fee (independent; some pages end with a disclosed referral 
 
 A Rakuten referral bonus usually is not missing: Rakuten's help center, read December 4, 2026, says referral bonuses are confirmed only once the friend makes a purchase and that purchase's cash back is confirmed, which typically takes 3 to 14 weeks. A referral does not count at all if the new member was not new to Rakuten, did not reach the qualifying total within 90 days, or returned, canceled or exchanged the purchase.
 
-This page is information, not financial advice. The button on this page is this site's own refer-a-friend link; if you join through it and qualify, this site also gets a $50 Referral Bonus from Rakuten.
+This page is information, not financial advice. The button on this page is this site's own refer-a-friend link; if you join through it and qualify, this site also gets a $50 Referral Bonus from Rakuten. What Rakuten's three sign-up offers showed on December 5, 2026 ($50 through a member's referral link after $50 of purchases in 90 days; $50 from its own page at rakuten.com/50 after installing its extension and 3 purchases of $25 or more in 30 days; $10 from its store pages with no referral) is on [Rakuten sign-up bonus, December 2026](/rakuten-sign-up-bonus-december-2026/).
 
 ## What the referral offer asks, as read December 4, 2026
 

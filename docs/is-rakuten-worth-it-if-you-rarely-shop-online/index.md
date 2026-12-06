@@ -6,7 +6,7 @@ Publisher: Worth the Fee (independent; some pages end with a disclosed referral 
 
 Often yes, but it depends on timing more than on how much you shop. Joining is free, and one $60 order at a holiday rate such as the 15% many stores showed on November 30, 2026 earns $9, enough to pass Rakuten's payout minimum of about $5. At a store's usual 2%, the same order earns $1.20, and small sums wait in the account until they add up.
 
-This page is information, not financial advice. Rates below were read by this site on Rakuten's store pages on the mornings shown; they change daily.
+This page is information, not financial advice. Rates below were read by this site on Rakuten's store pages on the mornings shown; they change daily. What Rakuten's three sign-up offers showed on December 5, 2026 ($50 through a member's referral link after $50 of purchases in 90 days; $50 from its own page at rakuten.com/50 after installing its extension and 3 purchases of $25 or more in 30 days; $10 from its store pages with no referral) is on [Rakuten sign-up bonus, December 2026](/rakuten-sign-up-bonus-december-2026/).
 
 ## The three rules that matter to a light shopper
 
