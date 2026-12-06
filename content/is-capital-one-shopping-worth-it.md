@@ -13,6 +13,8 @@ On this site's own readings of December 4, 2026, Capital One Shopping's headline
 
 What a new member gets: through a member's referral link, the offer page read "A friend just gifted you an $80 Referral Bonus" on December 4, 2026; the $80 is Shopping Rewards, not cash, and the offer terms, read December 1, 2026, ask you to install the extension within 7 days and spend at least $10 within 30 days. The link is on [the Capital One Shopping referral link, December 2026](/capital-one-shopping-referral-link-december-2026/).
 
+Joining without a link is a different offer: read December 6, 2026, Capital One Shopping's home page showed no bonus for joining, while a referral link showed $80. The two are side by side on [referral link or signing up directly](/capital-one-shopping-referral-link-vs-signing-up-directly/).
+
 This page is information, not financial advice. The button on this page is this site's own referral link; if you join through it and qualify, the person who runs this site also gets Capital One Shopping rewards. That is a reason to check the claims here against the sources listed at the bottom.
 
 ## Who it suits, and who should skip it

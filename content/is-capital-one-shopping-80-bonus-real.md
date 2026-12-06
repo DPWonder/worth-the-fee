@@ -9,6 +9,8 @@ checked: 2026-12-01
 
 Yes, the $80 referral bonus is a real offer from Capital One Shopping, but as read on December 1, 2026 it is $80 in Shopping Rewards exchanged for e-gift cards, not $80 in cash, and it is not given for joining alone. A new user has to join through a referral link, install the browser extension within 7 days and spend at least $10 within 30 days, and the public help center adds a verified email and regular use of the extension for 90 days.
 
+Joining without a link is a different offer: read December 6, 2026, Capital One Shopping's home page showed no bonus for joining, while a referral link showed $80. The two are side by side on [referral link or signing up directly](/capital-one-shopping-referral-link-vs-signing-up-directly/).
+
 This page is information, not financial advice. The button on this page is this site's own referral link; if you join through it and qualify, the person who runs this site also gets $80 in Capital One Shopping rewards. That is a reason to check the claims here against Capital One Shopping's own pages, which are listed at the bottom.
 
 ## What is true and what is not

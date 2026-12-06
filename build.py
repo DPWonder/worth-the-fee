@@ -1963,9 +1963,11 @@ def first_order_line():
 
 
 try:
-    PROTECTED = set(json.loads((ROOT / "research" / "private" / "protected.json").read_text()))
+    PROTECTED_TITLES = {k: (v or {}).get("title", "") for k, v in
+                        json.loads((ROOT / "research" / "private" / "protected.json").read_text()).items()}
+    PROTECTED = set(PROTECTED_TITLES)
 except Exception:
-    PROTECTED = None   # without the list, no title is shortened
+    PROTECTED, PROTECTED_TITLES = None, {}   # without the list, no title is shortened
 
 
 def short_title(title, path):
@@ -1973,8 +1975,14 @@ def short_title(title, path):
     2026-12-04: 361 of 559 titles were cut off in results). The page's H1 is untouched. First the " | Worth the Fee"
     ending goes; if still too long, the question before a colon or dash is kept when it is at least 25 characters."""
     slug = path.strip("/")
-    if PROTECTED is None or not slug or slug in PROTECTED or len(title) <= 65:
+    if PROTECTED is None or not slug or len(title) <= 65:
         return title
+    if slug in PROTECTED:
+        # A page protected after its title was shortened keeps the shortened title it had (pulse 2026-12-06: the
+        # Capital One Shopping referral link page regained " | Worth the Fee" the moment it was protected).
+        t = title.removesuffix(f" | {NAME}")
+        want = PROTECTED_TITLES.get(slug, "")
+        return t if want and re.sub(r"\d+", "#", t) == want and re.sub(r"\d+", "#", title) != want else title
     t = title.removesuffix(f" | {NAME}")
     if len(t) <= 65:
         return t

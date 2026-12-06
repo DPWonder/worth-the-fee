@@ -59,6 +59,8 @@ The help center says the bonus is added within 30 days after every requirement i
 - Anyone who has had a Capital One Shopping account before.
 - Anyone outside the United States or under 18.
 
+Joining without a link is a different offer: read December 6, 2026, Capital One Shopping's home page showed no bonus for joining, while a referral link showed $80. The two are side by side on [referral link or signing up directly](/capital-one-shopping-referral-link-vs-signing-up-directly/).
+
 The offer and the steps on a computer are on [the Capital One Shopping referral link in December 2026](/capital-one-shopping-referral-link-december-2026/), and the reasons a bonus goes missing are on [referral bonus not showing](/capital-one-shopping-referral-bonus-not-showing/).
 
 ## Quick answers
