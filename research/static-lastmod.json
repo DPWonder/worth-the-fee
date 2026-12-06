@@ -1,8 +1,8 @@
 {
  "/": {
   "date": "2026-12-06",
-  "id": "61038e2409cfb129d857748534db4a45eb17c0d0",
-  "nid": "d76fc5a73f24bd56691662192f08e9c5e0b4fb90"
+  "id": "dcbfe980ab6f67330863347480e0d96b5fbf925d",
+  "nid": "0b8781b62e13124aa0b82d34bc9332d2e30f8edf"
  },
  "/about/": {
   "date": "2026-12-05",
@@ -281,7 +281,7 @@
  },
  "/rakuten-big-deal-reveal-today/": {
   "date": "2026-12-06",
-  "id": "491e72df9d707e599cd95268b0918db972efbda8",
+  "id": "ec12d055047acf10475a77e32a3b495d5497d75a",
   "nid": "a27a5ce2e2f8dd39bdeaeecaf51762f343b445c0"
  },
  "/rakuten-cash-back-rate-changes-today/": {
@@ -306,7 +306,7 @@
  },
  "/rakuten-exclusions-by-store/": {
   "date": "2026-12-06",
-  "id": "9080ab1353435c7c19443e309e35a431194d26bc",
+  "id": "d3448546209c5afa2ea5706a0f57057782c4527f",
   "nid": "be23a3fd2f5f2575b86b9000fb689412b44d3c22"
  },
  "/rakuten-handbags-and-accessories-cash-back-today/": {
@@ -361,12 +361,12 @@
  },
  "/rakuten-stores-at-10-percent-cash-back-today/": {
   "date": "2026-12-06",
-  "id": "6014a92f468aa5890615b79fa22230377c3a8110",
+  "id": "f5c9d9d36d2b54253f197dd981be5592758eae68",
   "nid": "8b56728942ee7a93d8cb0b38b7dcd8aa5ff7c195"
  },
  "/rakuten-stores-at-15-percent-cash-back-today/": {
   "date": "2026-12-06",
-  "id": "47bf09cb8e90df4eb9174fbe84fba34dfc4cc72d",
+  "id": "04563d7b258d8c56d77b6620da848a3d5d2b0ad7",
   "nid": "fa98ec5baa146168932f02ea1a3feaeb3fbd3ce8"
  },
  "/rakuten-stores-at-highest-rate-today/": {

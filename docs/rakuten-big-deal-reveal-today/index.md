@@ -20,7 +20,7 @@ One row for each day in Rakuten's blog post, read December 1, 2026. "Announced" 
 
 ## What does not earn cash back at iHerb
 
-As read on December 2, 2026 from the terms on Rakuten's page for iHerb, restated in this site's words:
+As read on December 6, 2026 from the terms on Rakuten's page for iHerb, restated in this site's words:
 
 - Orders placed in the iHerb app earn nothing.
 - Orders that use a customer referral code earn nothing.

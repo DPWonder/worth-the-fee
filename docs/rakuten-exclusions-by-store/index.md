@@ -1,10 +1,10 @@
 # What is excluded from Rakuten cash back? Exclusions at 90 stores, read from Rakuten's own pages
 
 Source: https://itsworththefee.com/rakuten-exclusions-by-store/
-Terms read through: 2026-12-05
+Terms read through: 2026-12-06
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-This site has read the Terms & Exclusions on Rakuten's own page for 90 stores, the newest on December 5, 2026. 67 of 90 stores' terms read mention gift cards; 62 of 90 stores' terms read say a coupon code not listed on Rakuten voids or may void the cash back; 3 of 90 stores' terms read limit cash back to new customers or to a first order or enrollment; 7 of 90 stores' terms read say purchases made in a named app earn nothing.
+This site has read the Terms & Exclusions on Rakuten's own page for 90 stores, the newest on December 6, 2026. 67 of 90 stores' terms read mention gift cards; 62 of 90 stores' terms read say a coupon code not listed on Rakuten voids or may void the cash back; 3 of 90 stores' terms read limit cash back to new customers or to a first order or enrollment; 7 of 90 stores' terms read say purchases made in a named app earn nothing.
 
 This page is information, not financial advice. Each line is this site's plain-word restatement of the Terms & Exclusions on the store's Rakuten page on the day shown. Terms change, and the list on Rakuten's page when the shopping trip is activated is the one that applies.
 
@@ -56,7 +56,7 @@ The 90 stores in alphabetical order, each with the day its terms were read and o
 | Hey Dude | Dec 2 | Gift cards and orders treated as for resale earn nothing. |
 | Hoka | Dec 4 | Buying or paying with gift cards and e-gift cards earns nothing. |
 | Hollister | Dec 4 | Gift cards and anything paid for with a gift card earn nothing. |
-| iHerb | Dec 2 | Orders placed in the iHerb app or with a customer referral code earn nothing. |
+| iHerb | Dec 6 | Orders placed in the iHerb app or with a customer referral code earn nothing. |
 | IHG | Dec 2 | Rooms paid with points and special negotiated rates earn nothing, and a change made at the hotel voids it. |
 | JD Sports | Dec 3 | Jordan, Dunk, new releases, gift cards and app orders earn nothing. |
 | Journeys | Dec 3 | A list of popular shoes, including UGG Tasman and PUMA Speedcat styles, earns nothing. |
@@ -114,11 +114,11 @@ The 90 stores in alphabetical order, each with the day its terms were read and o
 
 ## Do gift cards earn Rakuten cash back?
 
-It depends on the store, and the store's page on Rakuten states it under Terms & Exclusions. As of December 5, 2026, 67 of 90 stores' terms read mention gift cards.
+It depends on the store, and the store's page on Rakuten states it under Terms & Exclusions. As of December 6, 2026, 67 of 90 stores' terms read mention gift cards.
 
 ## Does using a coupon code void Rakuten cash back?
 
-It depends on the store, and the store's page on Rakuten states it under Terms & Exclusions. As of December 5, 2026, 62 of 90 stores' terms read say a coupon code not listed on Rakuten voids or may void the cash back.
+It depends on the store, and the store's page on Rakuten states it under Terms & Exclusions. As of December 6, 2026, 62 of 90 stores' terms read say a coupon code not listed on Rakuten voids or may void the cash back.
 
 ## Where does Rakuten list a store's exclusions?
 
