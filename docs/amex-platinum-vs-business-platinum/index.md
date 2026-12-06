@@ -1,12 +1,14 @@
 # Amex Business Platinum vs personal Platinum: how do the fee and credits differ?
 
 Source: https://itsworththefee.com/amex-platinum-vs-business-platinum/
-Facts checked: 2026-11-20
+Facts checked: 2026-12-06
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
 Both cards cost $895 a year and share the same lounge access, hotel status and $600 hotel credit. The difference is in the other credits: the personal Platinum's are for dining, streaming, Uber and retail, and the Business Platinum's are for business costs such as Dell, Indeed, Adobe and a phone bill.
 
 This page is information, not financial advice. Terms change, so check Amex's pages before deciding.
+
+**What is the Amex Platinum welcome offer right now?** For the personal Platinum Card, Amex's referral page read December 6, 2026 said as high as 175,000 Membership Rewards points after $12,000 in purchases in the first 6 months, with an $895 annual fee; Amex shows your own number before you accept. The Business Platinum's welcome offer was not read here. See [the Amex Platinum referral link in December 2026](/amex-platinum-referral-link-december-2026/).
 
 ## Side by side
 

@@ -4,12 +4,14 @@ slug: amex-membership-rewards-points-value
 description: A Membership Rewards point is worth about 0.6 cents as a statement credit, 1 cent on Amex Travel flights, and often more with transfer partners.
 topic: amexcards
 cta: amex
-checked: 2026-11-20
+checked: 2026-12-06
 ---
 
 An Amex Membership Rewards point is worth about 0.6 cents when used against card charges, 0.7 cents at shopping checkouts and on most Amex Travel hotels, 1 cent on flights booked through Amex Travel, and roughly 1 to 2 cents or more when moved to an airline partner and used well. The point has no single value; it depends on how you spend it.
 
 This page is information, not financial advice.
+
+**What is the Amex Platinum welcome offer right now?** Amex's referral page, read December 6, 2026, said as high as 175,000 Membership Rewards points after $12,000 in purchases in the first 6 months, with an $895 annual fee. At the values on this page, 175,000 points is about $1,050 as a statement credit (0.6 cents each) or $1,750 on flights booked through Amex Travel (1 cent each). Amex shows your own number before you accept, and it may be lower. See [the Amex Platinum referral link in December 2026](/amex-platinum-referral-link-december-2026/).
 
 ## Cents per point by use
 
