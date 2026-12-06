@@ -289,6 +289,47 @@ def _rules(c, checked, BASE):
               f'<a href="{BASE}{COMPARE_SLUG}/">cash back sign-up bonuses compared</a>.{more}</p>'), "\n".join(text)
 
 
+# Added 2026-12-06 (owner's word: "add the table to the sign-up bonus today page now"). On 12-05 ChatGPT quoted Rakuten's
+# own $50 offer at rakuten.com/50, which no page of ours covered, and sent the reader there. The two pages besides the
+# referral page were opened by hand on THREE_WAYS_READ; the terms quote was read on THREE_WAYS_TERMS. Re-read before re-dating.
+THREE_WAYS_READ = "2026-12-06"
+THREE_WAYS_TERMS = "2026-12-05"
+
+
+def _three_ways(c, r, BASE):
+    """Rakuten only: the three routes to a sign-up bonus side by side, (html, markdown). The referral column is the line
+    read today; the other two are the pages opened on THREE_WAYS_READ."""
+    if c["key"] != "rakuten":
+        return "", ""
+    rd, sd, td = _long(r["date"]), _long(THREE_WAYS_READ), _long(THREE_WAYS_TERMS)
+    bonus = r["bonus_as_stated"].strip()
+    rows = [("Bonus shown", bonus, "$50", "$10 (on the Best Buy store page)"),
+            ("What a new member must do", "Join through the link, then make qualifying purchases that total at least $50",
+             "Join from that page, install Rakuten's browser extension, then make 3 qualifying purchases of $25 or more each",
+             "Join from the store page and make a qualifying purchase"),
+            ("Least you can spend", "$50, in any number of orders", "$75, in three orders", "Not stated on the store page"),
+            ("Time limit", "90 days from joining", "Your first 30 days", "Not stated on the store page"),
+            ("Browser extension needed", "No", "Yes", "No")]
+    heads = ("", "Through a member's referral link", "Rakuten's own $50 page (rakuten.com/50)", "Rakuten's store pages, no referral")
+    e = lambda x: html.escape(x, quote=False)
+    h = (f'<h2>Three ways to get a Rakuten sign-up bonus, read on {sd}</h2>'
+         f'<p>The referral column is Rakuten\'s refer-a-friend page as read on {rd}. Rakuten\'s page at rakuten.com/50 and its '
+         f'Best Buy store page as a non-member sees it ("Get Up to 6% Cash Back, coupons, and a $10 bonus today") were opened on {sd}.</p>'
+         f'<div class="tablewrap"><table><thead><tr>' + "".join(f"<th>{e(x)}</th>" for x in heads) + '</tr></thead><tbody>'
+         + "".join("<tr>" + "".join(f"<td>{e(x)}</td>" for x in row) + "</tr>" for row in rows) + '</tbody></table></div>'
+         f'<p>Rakuten\'s terms for its own $50 offer, read on {td}, say it is "Not combinable with other offers including the '
+         f'Referral Sign Up Bonus", so a new member gets one of the three, not two.</p>'
+         f'<p><strong>Which route asks least for the same $50:</strong> the referral link. It needs $50 of qualifying purchases '
+         f'in any number of orders within 90 days and no browser extension; rakuten.com/50 needs at least $75 across three '
+         f'orders within 30 days and the extension. Full comparison: <a href="{BASE}rakuten-sign-up-bonus-december-2026/">the '
+         f'Rakuten sign-up bonus in December 2026</a>.</p>')
+    m = ("\n".join([f"## Three ways to get a Rakuten sign-up bonus, read on {sd}", "",
+                    "| " + " | ".join(heads) + " |", "|---|---|---|---|"] + ["| " + " | ".join(row) + " |" for row in rows])
+         + f'\n\nRakuten\'s terms for its own $50 offer, read on {td}: "Not combinable with other offers including the Referral Sign Up Bonus".'
+         + "\n\nWhich route asks least for the same $50: the referral link ($50 in any number of orders within 90 days, no extension).\n\n")
+    return h, m
+
+
 def _bonus_page(b, c, rows=None):
     """Writes one program's page. Returns (title, the answer sentence, description) or None when it is not written."""
     r, mine = _program(c, rows)
@@ -312,11 +353,13 @@ def _bonus_page(b, c, rows=None):
     capped = f" The table shows the newest {MAX_ROWS} days; the file below holds every one." if len(mine) > MAX_ROWS else ""
     faq = _faq(c, r, checked)
     rules_html, rules_md = _rules(c, checked, BASE)
+    three_html, three_md = _three_ways(c, r, BASE)
     desc = f'Read {long}: {c["program"]}\'s {c["page"]} states the bonus as {r["bonus_as_stated"].strip()}. Every daily reading in one table.'
     body = f"""<div class="answer"><p>{e(s1)} {e(s2)}</p></div>
 <p class="disclosure">This page contains a referral link. We earn points or cash if you sign up through it. <a href="{BASE}disclosure/">How we earn</a>.</p>
 {b.mini_cta([c["key"]])}
 {said}
+{three_html}
 <p>This page is information, not financial advice. It repeats what {e(c["program"])}'s public page stated on the day it was read and does not say what any one account will be given. An offer can change within a day, so the figure {e(c["program"])} shows when you join is the one that counts.</p>
 <h2>Every reading, newest first</h2>
 <p>Once a day a script opens <a rel="nofollow noopener" target="_blank" href="{html.escape(src, quote=True)}">{e(host)}</a> with one plain request, with no sign-in and no referral link, and records the bonus and the condition in the page's own words. A day is missing when the page could not be read.{capped}</p>
@@ -351,6 +394,7 @@ def _bonus_page(b, c, rows=None):
     b.write(path + "index.md",
             f"# {title}\n\nSource: {SITE}{path}\nRead: {day}\nPublisher: {NAME} (independent; this page carries a disclosed referral link)\n\n"
             f"{s1} {s2}\n\n" + (f'The sentence the figure was taken from: "{note}".\n\n' if note else "")
+            + three_md
             + f"## Every reading, newest first\n\nPage read: {src}\n\n| Date read | Bonus as stated | Condition as stated |\n|---|---|---|\n{md_rows}\n\n"
             + f"## The rules behind the figure\n\n{rules_md}\n\nThe sources and the full rules: {SITE}{c['how']}/\n"
               f"The other programs' bonuses: {SITE}{COMPARE_SLUG}/\n\n"

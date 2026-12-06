@@ -8,6 +8,20 @@ As read on December 6, 2026, Rakuten's refer-a-friend page stated the bonus for 
 
 The sentence the figure was taken from: "Give and get unlimited $50 bonuses".
 
+## Three ways to get a Rakuten sign-up bonus, read on December 6, 2026
+
+|  | Through a member's referral link | Rakuten's own $50 page (rakuten.com/50) | Rakuten's store pages, no referral |
+|---|---|---|---|
+| Bonus shown | $50 | $50 | $10 (on the Best Buy store page) |
+| What a new member must do | Join through the link, then make qualifying purchases that total at least $50 | Join from that page, install Rakuten's browser extension, then make 3 qualifying purchases of $25 or more each | Join from the store page and make a qualifying purchase |
+| Least you can spend | $50, in any number of orders | $75, in three orders | Not stated on the store page |
+| Time limit | 90 days from joining | Your first 30 days | Not stated on the store page |
+| Browser extension needed | No | Yes | No |
+
+Rakuten's terms for its own $50 offer, read on December 5, 2026: "Not combinable with other offers including the Referral Sign Up Bonus".
+
+Which route asks least for the same $50: the referral link ($50 in any number of orders within 90 days, no extension).
+
 ## Every reading, newest first
 
 Page read: https://www.rakuten.com/referral
