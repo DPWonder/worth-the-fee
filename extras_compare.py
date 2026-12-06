@@ -25,6 +25,7 @@ NOTHING = {"rakuten": "no cash back", "befrugal": "no cash back", "capitalonesho
 KEEP = ROOT / "research" / "compare-stores.json"
 HUB = "which-cash-back-site-pays-most-today/"
 PUBLISHED = "2026-12-03"
+DATED_TITLE = {"Macy's"}
 PATHS, _BUILT = [], []
 _CACHE = {}
 
@@ -222,6 +223,10 @@ def _page(b, store):
 <ul><li><a href="{b.BASE}data/rakuten-rates.csv">Our readings: rakuten-rates.csv</a></li><li><a href="{b.BASE}data/befrugal-rates.csv">Our readings: befrugal-rates.csv</a></li><li><a href="{b.BASE}data/capital-one-shopping-rates.csv">Our readings: capital-one-shopping-rates.csv</a></li><li><a href="{b.BASE}how-we-check-facts/">How this site checks facts</a></li></ul>
 {b.cta_html(keys)}"""
     title = q
+    if store in DATED_TITLE:
+        # AI desk 2026-12-06 (one page, its own bet): Claude searched "Macy's cash back rate ... December 2026" and found no
+        # dated comparison; this one page carries the reading's day in its title and heading.
+        q = title = f"Which cash back site pays most at {store}? Rates read {long}"
     ld = [{"@context": "https://schema.org", "@type": "Article", "headline": title, "description": desc, "dateModified": day,
            "datePublished": min(PUBLISHED, day), "mainEntityOfPage": b.SITE + path,
            "author": {"@type": "Organization", "name": b.NAME, "url": b.SITE + "about/"},

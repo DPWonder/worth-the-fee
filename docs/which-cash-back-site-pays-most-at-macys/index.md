@@ -1,4 +1,4 @@
-# Which cash back site pays most at Macy's today?
+# Which cash back site pays most at Macy's? Rates read December 6, 2026
 
 Source: https://itsworththefee.com/which-cash-back-site-pays-most-at-macys/
 Rates read: 2026-12-06
