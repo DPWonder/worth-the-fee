@@ -2564,8 +2564,9 @@ def sale_today_page():
         else:
             lead += "No store this site reads showed a higher rate than the day before. "
     answer = lead + s1 + " " + s2
-    title = (f"Is Rakuten having a sale today? {date.fromisoformat(last).strftime('%B %-d')}: {reveal['store']} at {_say(reveal['rate'])}"
-             if reveal else "Is Rakuten having a double cash back sale today?")
+    # dated with the year every day, in the words assistants search with ("Rakuten sale December 6 2026"; Claude's own query, 12-06 AI desk)
+    title = (f"Is Rakuten having a sale today? Rakuten sale {long(last)}: {reveal['store']} at {_say(reveal['rate'])}"
+             if reveal else f"Is Rakuten having a sale today? Rakuten sale {long(last)}: {head}")
     desc = f'Read {long(last)}: {lead_desc}Rakuten\'s promotions page is headed "{head}". {count_line}'
     if len(desc) > 165:
         desc = f'Read {long(last)}: {lead_desc}{count_line}'
@@ -2635,11 +2636,12 @@ def sale_today_page():
         named_md = (f"## Named Rakuten sale events in {yr}, as stated by Rakuten\n\n"
                     + "\n".join(f"- {r['event']}: {r['starts']} to {r['ends']}. {r.get('stated', '')} Source: {r['source']} (read {r['read']})." for r in named)
                     + "\n\n")
-    faq = ([("Is Rakuten having a sale today?", answer)] if lead else []) + [("Is Rakuten having a double cash back or 15% cash back sale today?", f"{s1} {count_line}"),
+    faq = ([("Is Rakuten having a sale today?", answer)] if lead else []) + [(f"Is there a Rakuten sale on {long(last)}?", (lead + s1) if lead else s1),("Is Rakuten having a double cash back or 15% cash back sale today?", f"{s1} {count_line}"),
            ("How many stores are at 10% cash back or more on Rakuten today?", s2 if today else count_line),
            ("When is the next Rakuten Big Give Week or double cash back sale?", next_line)]
     body = f"""
 <div class="answer"><p class="eyebrow">The short answer</p><p>{esc(answer)}</p></div>
+<p class="scope">This page is about Rakuten in the US (rakuten.com cash back), read on {long(last)}. Rakuten Ichiba in Japan (rakuten.co.jp) runs its own sales, such as the Rakuten Super Sale; this site does not read those.</p>
 {announced}
 {mini_cta(["rakuten"])}
 <p>This page is information, not financial advice. The headline is quoted as Rakuten states it; the store counts cover only the stores this site reads each morning, not every store on Rakuten. Rates can change during the day, so the rate on the store's Rakuten page when you activate is the one that counts.</p>
