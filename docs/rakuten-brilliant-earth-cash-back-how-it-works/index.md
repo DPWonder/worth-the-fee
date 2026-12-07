@@ -1,15 +1,16 @@
 # Rakuten Brilliant Earth cash back today: up to 5%
 
 Source: https://itsworththefee.com/rakuten-brilliant-earth-cash-back-how-it-works/
-Rates read: 2026-12-06
+Rates read: 2026-12-07
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On December 6, 2026, Rakuten's page for Brilliant Earth showed up to 5% cash back. Rakuten's terms on that page, read December 2, 2026, say orders of $20,000 or more, gift cards and warranty plans earn nothing. That is the lowest of our 5 daily readings since Dec 2; the highest was up to 10%, last seen Dec 2. Capital One Shopping's page for Brilliant Earth showed up to 1% back in Shopping Rewards, redeemed for e-gift cards, the same day.
+On December 7, 2026, Rakuten's page for Brilliant Earth showed up to 5% cash back. Rakuten's terms on that page, read December 2, 2026, say orders of $20,000 or more, gift cards and warranty plans earn nothing. That is the lowest of our 6 daily readings since Dec 2; the highest was up to 10%, last seen Dec 2. Capital One Shopping's page for Brilliant Earth showed up to 1% back in Shopping Rewards, redeemed for e-gift cards, the same day.
 
 ## Every reading of Brilliant Earth
 
 | Day read | Headline rate |
 |---|---|
+| 2026-12-07 | Up to 5% |
 | 2026-12-06 | Up to 5% |
 | 2026-12-05 | Up to 5% |
 | 2026-12-04 | Up to 5% |
@@ -27,13 +28,13 @@ Read 2026-12-02.
 ## Quick answers
 
 **What is the Rakuten cash back rate at Brilliant Earth today?**
-On December 6, 2026, Rakuten's page for Brilliant Earth showed up to 5% cash back. Rakuten's terms on that page, read December 2, 2026, say orders of $20,000 or more, gift cards and warranty plans earn nothing. That is the lowest of our 5 daily readings since Dec 2; the highest was up to 10%, last seen Dec 2. Capital One Shopping's page for Brilliant Earth showed up to 1% back in Shopping Rewards, redeemed for e-gift cards, the same day.
+On December 7, 2026, Rakuten's page for Brilliant Earth showed up to 5% cash back. Rakuten's terms on that page, read December 2, 2026, say orders of $20,000 or more, gift cards and warranty plans earn nothing. That is the lowest of our 6 daily readings since Dec 2; the highest was up to 10%, last seen Dec 2. Capital One Shopping's page for Brilliant Earth showed up to 1% back in Shopping Rewards, redeemed for e-gift cards, the same day.
 
 **What is the highest Rakuten rate Brilliant Earth has shown?**
-The highest of our 5 daily readings since December 2, 2026 is up to 10% cash back, last seen December 2, 2026. The lowest is up to 5% cash back, last seen December 6, 2026.
+The highest of our 6 daily readings since December 2, 2026 is up to 10% cash back, last seen December 2, 2026. The lowest is up to 5% cash back, last seen December 7, 2026.
 
 **How often does the Rakuten rate at Brilliant Earth change?**
-In 5 daily readings since December 2, 2026, the headline changed 1 time. It has shown up to 5% cash back since December 3, 2026.
+In 6 daily readings since December 2, 2026, the headline changed 1 time. It has shown up to 5% cash back since December 3, 2026.
 
 **What is excluded from Rakuten cash back at Brilliant Earth?**
 As read on December 2, 2026 from the terms on Rakuten's page for Brilliant Earth: Purchases of $20,000 or more earn nothing. Gift cards and warranty plans earn nothing. A coupon code not listed on Rakuten may void the cash back.

@@ -1,15 +1,16 @@
 # Rakuten Hollister cash back today: 2%
 
 Source: https://itsworththefee.com/rakuten-hollister-cash-back-how-it-works/
-Rates read: 2026-12-06
+Rates read: 2026-12-07
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On December 6, 2026, Rakuten's page for Hollister showed 2% cash back. Rakuten's terms on that page, read December 4, 2026, say gift cards and anything paid for with a gift card earn nothing. That is the lowest of our 8 daily readings since Nov 29; the highest was 15%, last seen Nov 30. BeFrugal's page for Hollister showed no cash back the same morning.
+On December 7, 2026, Rakuten's page for Hollister showed 2% cash back. Rakuten's terms on that page, read December 4, 2026, say gift cards and anything paid for with a gift card earn nothing. That is the lowest of our 9 daily readings since Nov 29; the highest was 15%, last seen Nov 30. BeFrugal's page for Hollister showed no cash back the same morning.
 
 ## Every reading of Hollister
 
 | Day read | Headline rate |
 |---|---|
+| 2026-12-07 | 2% |
 | 2026-12-06 | 2% |
 | 2026-12-05 | 2% |
 | 2026-12-04 | 2% |
@@ -30,13 +31,13 @@ Read 2026-12-04.
 ## Quick answers
 
 **What is the Rakuten cash back rate at Hollister today?**
-On December 6, 2026, Rakuten's page for Hollister showed 2% cash back. Rakuten's terms on that page, read December 4, 2026, say gift cards and anything paid for with a gift card earn nothing. That is the lowest of our 8 daily readings since Nov 29; the highest was 15%, last seen Nov 30. BeFrugal's page for Hollister showed no cash back the same morning.
+On December 7, 2026, Rakuten's page for Hollister showed 2% cash back. Rakuten's terms on that page, read December 4, 2026, say gift cards and anything paid for with a gift card earn nothing. That is the lowest of our 9 daily readings since Nov 29; the highest was 15%, last seen Nov 30. BeFrugal's page for Hollister showed no cash back the same morning.
 
 **What is the highest Rakuten rate Hollister has shown?**
-The highest of our 8 daily readings since November 29, 2026 is 15% cash back, last seen November 30, 2026. The lowest is 2% cash back, last seen December 6, 2026.
+The highest of our 9 daily readings since November 29, 2026 is 15% cash back, last seen November 30, 2026. The lowest is 2% cash back, last seen December 7, 2026.
 
 **How often does the Rakuten rate at Hollister change?**
-In 8 daily readings since November 29, 2026, the headline changed 3 times. It has shown 2% cash back since December 2, 2026.
+In 9 daily readings since November 29, 2026, the headline changed 3 times. It has shown 2% cash back since December 2, 2026.
 
 **What is excluded from Rakuten cash back at Hollister?**
 As read on December 4, 2026 from the terms on Rakuten's page for Hollister: Buying gift cards earns nothing. Anything paid for with a gift card earns nothing. A coupon code that is not listed on Rakuten may void the cash back.

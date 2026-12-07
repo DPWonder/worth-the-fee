@@ -21,6 +21,8 @@ This page is information, not financial advice. The button on this page is this 
 
 Which threshold a given new member's account shows, $10 or $20, is not confirmed. BeFrugal's terms say each member's own sign-up bonus terms are in the Bonus Activity section of the account, so that is the place to read yours on the day you join.
 
+Read again on December 7, 2026, signed out: the "$10 Bonus Terms" box on the page a referral link opens said earn $10 in cash back within one year, and the same box on BeFrugal's home page join form said earn $20. So the $10 target goes with the referral link and the $20 with joining directly; the two routes are side by side on [BeFrugal referral link vs signing up directly](/befrugal-referral-link-vs-signing-up-directly/).
+
 ## It counts cash back earned, not dollars spent
 
 The spending needed depends on the store's rate. BeFrugal's terms work out cash back on the net sale amount: the total adjusted for taxes, shipping and other fees, multiplied by the store's rate. At a 5% store, $10 in cash back takes $200 of purchases; at a 10% store it takes $100.

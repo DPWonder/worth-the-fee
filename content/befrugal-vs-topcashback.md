@@ -87,7 +87,7 @@ Complaint counts also depend on how many people use a site. More: [is BeFrugal l
 
 ## New-member bonus
 
-BeFrugal's refer-a-friend page, read December 4, 2026, gives a new member $10 after earning $10 in cash back within 365 days; its join form says $20. See [the BeFrugal sign-up bonus](/befrugal-sign-up-bonus-how-it-works/), [the BeFrugal referral link](/befrugal-referral-link-december-2026/) and [TopCashback's bonus](/does-topcashback-have-a-sign-up-bonus/).
+BeFrugal's refer-a-friend page, read December 4, 2026, gives a new member $10 after earning $10 in cash back within 365 days; its join form says $20. Read again December 7, 2026: the $10 target goes with a referral link and the $20 with joining at befrugal.com, side by side on [BeFrugal referral link vs signing up directly](/befrugal-referral-link-vs-signing-up-directly/). See [the BeFrugal sign-up bonus](/befrugal-sign-up-bonus-how-it-works/), [the BeFrugal referral link](/befrugal-referral-link-december-2026/) and [TopCashback's bonus](/does-topcashback-have-a-sign-up-bonus/).
 
 ## Who should skip it
 

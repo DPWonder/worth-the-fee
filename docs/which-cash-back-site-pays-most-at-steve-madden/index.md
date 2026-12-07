@@ -1,14 +1,14 @@
 # Which cash back site pays most at Steve Madden today?
 
 Source: https://itsworththefee.com/which-cash-back-site-pays-most-at-steve-madden/
-Rates read: 2026-12-06
+Rates read: 2026-12-07
 Publisher: Worth the Fee (independent; this page carries disclosed referral links)
 
-On December 6, 2026, BeFrugal showed the highest headline rate at Steve Madden, 9% against 3% on Capital One Shopping and 3% on Rakuten.
+On December 7, 2026, Rakuten showed the highest headline rate at Steve Madden, 10% against 9% on BeFrugal and 3% on Capital One Shopping.
 
-| Site | Steve Madden, 2026-12-06 |
+| Site | Steve Madden, 2026-12-07 |
 |---|---|
-| Rakuten | 3% |
+| Rakuten | 10% |
 | BeFrugal | 9% |
 | Capital One Shopping | 3% |
 
@@ -16,7 +16,7 @@ This page is information, not financial advice.
 
 ## Which cash back site pays the most at Steve Madden today?
 
-On December 6, 2026, BeFrugal showed the highest headline rate at Steve Madden, 9% against 3% on Capital One Shopping and 3% on Rakuten.
+On December 7, 2026, Rakuten showed the highest headline rate at Steve Madden, 10% against 9% on BeFrugal and 3% on Capital One Shopping.
 
 ## Do the three sites pay in the same form?
 
@@ -24,5 +24,5 @@ Rakuten pays cash back by check or PayPal, or as Amex or Bilt points. BeFrugal p
 
 ## Is the Steve Madden rate the same on every item?
 
-Each site states its own exclusions on its Steve Madden page, and a rate can change within a day. These are the headline rates read once on December 6, 2026; the rate a site shows when you activate is the one that counts.
+Each site states its own exclusions on its Steve Madden page, and a rate can change within a day. These are the headline rates read once on December 7, 2026; the rate a site shows when you activate is the one that counts.
 

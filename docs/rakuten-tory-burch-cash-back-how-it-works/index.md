@@ -1,15 +1,16 @@
-# Rakuten Tory Burch cash back today: 2%
+# Rakuten Tory Burch cash back today: 8%
 
 Source: https://itsworththefee.com/rakuten-tory-burch-cash-back-how-it-works/
-Rates read: 2026-12-06
+Rates read: 2026-12-07
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On December 6, 2026, Rakuten's page for Tory Burch showed 2% cash back. Rakuten's terms on that page, read December 4, 2026, say gift cards, face masks and bulk orders earn nothing. That is the lowest of our 8 daily readings since Nov 29; the highest was 15%, last seen Nov 30. BeFrugal's page for Tory Burch showed 6% cash back the same morning.
+On December 7, 2026, Rakuten's page for Tory Burch showed 8% cash back. Rakuten's terms on that page, read December 4, 2026, say gift cards, face masks and bulk orders earn nothing. In our 9 daily readings since Nov 29 it has ranged from 2% to 15% (the high last seen Nov 30). BeFrugal's page for Tory Burch showed 6% cash back the same morning.
 
 ## Every reading of Tory Burch
 
 | Day read | Headline rate |
 |---|---|
+| 2026-12-07 | 8% |
 | 2026-12-06 | 2% |
 | 2026-12-05 | 2% |
 | 2026-12-04 | 2% |
@@ -31,13 +32,13 @@ Read 2026-12-04.
 ## Quick answers
 
 **What is the Rakuten cash back rate at Tory Burch today?**
-On December 6, 2026, Rakuten's page for Tory Burch showed 2% cash back. Rakuten's terms on that page, read December 4, 2026, say gift cards, face masks and bulk orders earn nothing. That is the lowest of our 8 daily readings since Nov 29; the highest was 15%, last seen Nov 30. BeFrugal's page for Tory Burch showed 6% cash back the same morning.
+On December 7, 2026, Rakuten's page for Tory Burch showed 8% cash back. Rakuten's terms on that page, read December 4, 2026, say gift cards, face masks and bulk orders earn nothing. In our 9 daily readings since Nov 29 it has ranged from 2% to 15% (the high last seen Nov 30). BeFrugal's page for Tory Burch showed 6% cash back the same morning.
 
 **What is the highest Rakuten rate Tory Burch has shown?**
-The highest of our 8 daily readings since November 29, 2026 is 15% cash back, last seen November 30, 2026. The lowest is 2% cash back, last seen December 6, 2026.
+The highest of our 9 daily readings since November 29, 2026 is 15% cash back, last seen November 30, 2026. The lowest is 2% cash back, last seen December 6, 2026.
 
 **How often does the Rakuten rate at Tory Burch change?**
-In 8 daily readings since November 29, 2026, the headline changed 3 times. It has shown 2% cash back since December 2, 2026.
+In 9 daily readings since November 29, 2026, the headline changed 4 times. It has shown 8% cash back since December 7, 2026.
 
 **What is excluded from Rakuten cash back at Tory Burch?**
 As read on December 4, 2026 from the terms on Rakuten's page for Tory Burch: Tory Burch gift cards earn nothing. Face masks earn nothing. Orders Tory Burch treats as bulk buying earn nothing. A coupon, code or discount not listed on Rakuten may void the cash back.

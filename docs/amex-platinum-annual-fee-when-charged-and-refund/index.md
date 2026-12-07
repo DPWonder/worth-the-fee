@@ -19,7 +19,7 @@ Amex's agreement does not give a posting date. Doctor of Credit's guide to issue
 
 This timing comes from one source and was not confirmed on a US Amex page.
 
-The fee is due with that statement's balance. It does not count toward a welcome offer's spending requirement, because a fee is not a purchase. See [what counts toward the spending requirement](/amex-platinum-welcome-offer-spending-requirement/).
+The fee is due with that statement's balance. It does not count toward a welcome offer's spending requirement, because a fee is not a purchase. See [what counts toward the spending requirement](/amex-platinum-welcome-offer-spending-requirement/). The offer itself, as read on Amex's pages December 7, 2026 (as high as 175,000 points after $12,000 in 6 months), is on [the Amex Platinum welcome offer right now](/amex-platinum-welcome-offer-today/).
 
 ## The refund rule, in Amex's words
 

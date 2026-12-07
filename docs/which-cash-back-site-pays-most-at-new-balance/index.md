@@ -1,14 +1,14 @@
 # Which cash back site pays most at New Balance today?
 
 Source: https://itsworththefee.com/which-cash-back-site-pays-most-at-new-balance/
-Rates read: 2026-12-06
+Rates read: 2026-12-07
 Publisher: Worth the Fee (independent; this page carries disclosed referral links)
 
-On December 6, 2026, BeFrugal showed the highest headline rate at New Balance, 7% against 3% on Capital One Shopping and 3% on Rakuten.
+On December 7, 2026, Rakuten showed the highest headline rate at New Balance, 10% against 7% on BeFrugal and 3% on Capital One Shopping.
 
-| Site | New Balance, 2026-12-06 |
+| Site | New Balance, 2026-12-07 |
 |---|---|
-| Rakuten | 3% |
+| Rakuten | 10% |
 | BeFrugal | 7% |
 | Capital One Shopping | 3% |
 
@@ -16,7 +16,7 @@ This page is information, not financial advice.
 
 ## Which cash back site pays the most at New Balance today?
 
-On December 6, 2026, BeFrugal showed the highest headline rate at New Balance, 7% against 3% on Capital One Shopping and 3% on Rakuten.
+On December 7, 2026, Rakuten showed the highest headline rate at New Balance, 10% against 7% on BeFrugal and 3% on Capital One Shopping.
 
 ## Do the three sites pay in the same form?
 
@@ -24,5 +24,5 @@ Rakuten pays cash back by check or PayPal, or as Amex or Bilt points. BeFrugal p
 
 ## Is the New Balance rate the same on every item?
 
-Each site states its own exclusions on its New Balance page, and a rate can change within a day. These are the headline rates read once on December 6, 2026; the rate a site shows when you activate is the one that counts.
+Each site states its own exclusions on its New Balance page, and a rate can change within a day. These are the headline rates read once on December 7, 2026; the rate a site shows when you activate is the one that counts.
 

@@ -1,11 +1,11 @@
 # Rakuten AT&T cash back: does it work, and what is excluded?
 
 Source: https://itsworththefee.com/rakuten-att-cash-back-how-it-works/
-Rate read from Rakuten: 2026-12-06
+Rate read from Rakuten: 2026-12-07
 Facts checked: 2026-11-25
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On December 6, 2026, Rakuten's page for AT&T showed up to $50 cash back (the same since Dec 1; before that, up to $150).
+On December 7, 2026, Rakuten's page for AT&T showed up to $50 cash back (the same since Dec 1; before that, up to $150).
 
 Yes, but only for home internet and only for new subscribers. On November 25, 2026, Rakuten's AT&T Internet page showed up to $150 cash back, raised from $50, as a flat dollar amount and not a percentage. It is limited to one per member and is earned only after the service has been active for at least 60 days.
 

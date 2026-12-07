@@ -1,11 +1,11 @@
 # Rakuten Wayfair cash back: is it on Rakuten, and what works instead?
 
 Source: https://itsworththefee.com/rakuten-wayfair-cash-back-how-it-works/
-Rate read from Rakuten: 2026-12-06
+Rate read from Rakuten: 2026-12-07
 Facts checked: 2026-12-02
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On December 6, 2026, Rakuten's page for Wayfair showed no cash back (the same on all 13 days we read it since Nov 24). BeFrugal's page for Wayfair showed no cash back the same morning.
+On December 7, 2026, Rakuten's page for Wayfair showed no cash back (the same on all 14 days we read it since Nov 24). BeFrugal's page for Wayfair showed no cash back the same morning.
 
 No. On December 2, 2026, Rakuten's Wayfair page showed "No Cash Back", so a Wayfair order started from Rakuten earned 0%, the same as on all 9 mornings this site has read it since November 24, including Black Friday and Cyber Monday.
 

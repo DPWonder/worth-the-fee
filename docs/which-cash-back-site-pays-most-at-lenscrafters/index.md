@@ -1,14 +1,14 @@
 # Which cash back site pays most at LensCrafters today?
 
 Source: https://itsworththefee.com/which-cash-back-site-pays-most-at-lenscrafters/
-Rates read: 2026-12-06
+Rates read: 2026-12-07
 Publisher: Worth the Fee (independent; this page carries disclosed referral links)
 
-On December 6, 2026, BeFrugal showed the highest headline rate at LensCrafters, up to 13% against 8% on Rakuten and up to 3% on Capital One Shopping.
+On December 7, 2026, BeFrugal showed the highest headline rate at LensCrafters, up to 13% against 4% on Rakuten and up to 3% on Capital One Shopping.
 
-| Site | LensCrafters, 2026-12-06 |
+| Site | LensCrafters, 2026-12-07 |
 |---|---|
-| Rakuten | 8% |
+| Rakuten | 4% |
 | BeFrugal | Up to 13% |
 | Capital One Shopping | Up to 3% |
 
@@ -16,7 +16,7 @@ This page is information, not financial advice.
 
 ## Which cash back site pays the most at LensCrafters today?
 
-On December 6, 2026, BeFrugal showed the highest headline rate at LensCrafters, up to 13% against 8% on Rakuten and up to 3% on Capital One Shopping.
+On December 7, 2026, BeFrugal showed the highest headline rate at LensCrafters, up to 13% against 4% on Rakuten and up to 3% on Capital One Shopping.
 
 ## Do the three sites pay in the same form?
 
@@ -24,5 +24,5 @@ Rakuten pays cash back by check or PayPal, or as Amex or Bilt points. BeFrugal p
 
 ## Is the LensCrafters rate the same on every item?
 
-Each site states its own exclusions on its LensCrafters page, and a rate can change within a day. These are the headline rates read once on December 6, 2026; the rate a site shows when you activate is the one that counts.
+Each site states its own exclusions on its LensCrafters page, and a rate can change within a day. These are the headline rates read once on December 7, 2026; the rate a site shows when you activate is the one that counts.
 

@@ -1,10 +1,10 @@
-# Rakuten Big Deal Reveal today: iHerb at 20%, December 6, 2026
+# Rakuten Big Deal Reveal, Part 2 (December 2 to 6, 2026): what each store showed
 
 Source: https://itsworththefee.com/rakuten-big-deal-reveal-today/
-Rates read: 2026-12-06
+Rates read: 2026-12-07
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On December 6, 2026 at about 2:31 AM Pacific time, Rakuten's page for iHerb showed 20% cash back; Rakuten's blog had announced 20% for iHerb for that day in its Holiday Big Deal Reveal, Part 2.
+Rakuten's Holiday Big Deal Reveal, Part 2 ended on December 6, 2026. On its announced day, at this site's morning reading of Rakuten's store page, Neiman Marcus showed up to 20% cash back on December 2, Under Armour showed 20% cash back on December 3, LEGO showed up to 20% cash back on December 4, Columbia showed 22% cash back on December 5 and iHerb showed 20% cash back on December 6.
 
 ## All five days
 
@@ -18,19 +18,9 @@ One row for each day in Rakuten's blog post, read December 1, 2026. "Announced" 
 | December 5 | Columbia | 22% | 22% | 2% |
 | December 6 | iHerb | 20% | 20% | 2% |
 
-## What does not earn cash back at iHerb
-
-As read on December 6, 2026 from the terms on Rakuten's page for iHerb, restated in this site's words:
-
-- Orders placed in the iHerb app earn nothing.
-- Orders that use a customer referral code earn nothing.
-- Orders shipping to South Korea, Japan, Egypt or Jordan earn nothing.
-- A coupon code that is not listed on Rakuten voids the cash back.
-- Orders placed more than 60 days ago cannot be investigated.
-
 ## What is today's Rakuten Big Deal Reveal store?
 
-On December 6, 2026 at about 2:31 AM Pacific time, Rakuten's page for iHerb showed 20% cash back; Rakuten's blog had announced 20% for iHerb for that day in its Holiday Big Deal Reveal, Part 2.
+Rakuten's Holiday Big Deal Reveal, Part 2 ended on December 6, 2026, and the blog post names no store for a later day. The last store named was iHerb, at 20% for December 6, 2026.
 
 ## Does the Big Deal Reveal rate last all day?
 
@@ -43,7 +33,7 @@ Rakuten's blog post, read December 1, 2026, names 5 stores, one a day: Neiman Ma
 ## Sources
 
 - Rakuten's blog post: https://www.rakuten.com/blog/holiday-big-deal-reveal-2026-part-2/
-- Rakuten: iHerb store page (read daily): https://www.rakuten.com/shop/iherb
+- Rakuten: store pages (read daily): https://www.rakuten.com/stores
 - Every reading as a file: https://itsworththefee.com/data/rakuten-rates.csv
 
 The event as announced: https://itsworththefee.com/rakuten-holiday-big-deal-reveal-part-2-2026/

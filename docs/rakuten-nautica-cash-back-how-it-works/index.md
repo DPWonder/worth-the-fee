@@ -1,11 +1,11 @@
 # Rakuten Nautica cash back: the rate today and what is excluded
 
 Source: https://itsworththefee.com/rakuten-nautica-cash-back-how-it-works/
-Rate read from Rakuten: 2026-12-06
+Rate read from Rakuten: 2026-12-07
 Facts checked: 2026-12-04
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On December 6, 2026, Rakuten's page for Nautica showed 4% cash back (4 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the highest of our 4 daily readings since Dec 3).
+On December 7, 2026, Rakuten's page for Nautica showed 10% cash back (10 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the highest of our 5 daily readings since Dec 3).
 
 On December 4, 2026, Rakuten's Nautica page showed 4% cash back, marked "was 2%", twice the 2% that a dozen other clothing brands this site reads showed the same morning. The only exclusion it lists is orders Nautica treats as resale or bulk orders, and the page says cash back is added to the Rakuten account the next day.
 

@@ -17,7 +17,7 @@ Read December 6, 2026 on American Express's own Platinum Card page: its pre-qual
 | Amex Platinum Card page, pre-qualify check | Up to 150,000 points; offers of 100,000, 125,000 or 150,000 | December 6, 2026 |
 | Amex referral page | As high as 175,000 points after $12,000 in 6 months | December 5, 2026 |
 
-If you have had the Platinum Card before, you may get no welcome offer at all: see [the once-per-lifetime rule](/amex-once-per-lifetime-welcome-offer-rule/). Whether the referral route or the public page shows more is compared on [Amex Platinum referral link vs public offer](/amex-platinum-referral-vs-public-offer/).
+If you have had the Platinum Card before, you may get no welcome offer at all: see [the once-per-lifetime rule](/amex-once-per-lifetime-welcome-offer-rule/). Whether the referral route or the public page shows more is compared on [Amex Platinum referral link vs public offer](/amex-platinum-referral-vs-public-offer/). Re-read nightly: [the Amex Platinum welcome offer right now](/amex-platinum-welcome-offer-today/).
 
 ## Every credit, as of November 2026
 

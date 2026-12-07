@@ -1,11 +1,11 @@
 # Rakuten Levi's cash back: does it work, and what is excluded?
 
 Source: https://itsworththefee.com/rakuten-levis-cash-back-how-it-works/
-Rate read from Rakuten: 2026-12-06
+Rate read from Rakuten: 2026-12-07
 Facts checked: 2026-11-25
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On December 6, 2026, Rakuten's page for Levi's showed 2% cash back (2 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the lowest of our 12 daily readings since Nov 25). BeFrugal's page for Levi's showed 7.1% cash back the same morning.
+On December 7, 2026, Rakuten's page for Levi's showed 10% cash back (10 Membership Rewards points per dollar if your Rakuten account is set to Amex points; our 13 daily readings since Nov 25 range from 2% to 15%). BeFrugal's page for Levi's showed 7.1% cash back the same morning.
 
 Yes, Rakuten pays cash back at Levi's. On November 25, 2026, Rakuten's Levi's page showed 10% cash back, marked "was 2%". Gift cards, collaboration collections with other brands, bulk or reseller orders and the part of an order paid with rewards earn nothing.
 

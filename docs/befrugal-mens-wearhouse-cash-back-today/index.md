@@ -1,22 +1,23 @@
 # What is BeFrugal's cash back rate at Men's Wearhouse today?
 
 Source: https://itsworththefee.com/befrugal-mens-wearhouse-cash-back-today/
-Rates read: 2026-12-06
+Rates read: 2026-12-07
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On December 6, 2026, BeFrugal's Men's Wearhouse page showed a headline rate of 16.5%; Rakuten's showed 10% the same morning.
+On December 7, 2026, BeFrugal's Men's Wearhouse page showed a headline rate of 16.5%; Rakuten's showed 10% the same morning.
 
-## BeFrugal and Rakuten at Men's Wearhouse on December 6, 2026
+## BeFrugal and Rakuten at Men's Wearhouse on December 7, 2026
 
-| Site | Rate on Dec 6 | Rate on Dec 5 |
+| Site | Rate on Dec 7 | Rate on Dec 6 |
 |---|---|---|
-| BeFrugal | 16.5% | 8% |
-| Rakuten | 10% | 2.5% |
+| BeFrugal | 16.5% | 16.5% |
+| Rakuten | 10% | 10% |
 
 BeFrugal's headline rate was the higher of the two that morning, by 6.5 percentage points.
 
 ## Every BeFrugal reading on file for Men's Wearhouse
 
+- 2026-12-07: 16.5%
 - 2026-12-06: 16.5%
 - 2026-12-05: 8%
 - 2026-12-04: 10%
@@ -32,13 +33,13 @@ How BeFrugal's sign-up bonus works: https://itsworththefee.com/befrugal-sign-up-
 ## Quick answers
 
 **How much cash back does BeFrugal show at Men's Wearhouse today?**
-On December 6, 2026, BeFrugal's Men's Wearhouse page showed a headline rate of 16.5%; Rakuten's showed 10% the same morning. A rate can change within a day, so the rate BeFrugal shows when you activate is the one that counts.
+On December 7, 2026, BeFrugal's Men's Wearhouse page showed a headline rate of 16.5%; Rakuten's showed 10% the same morning. A rate can change within a day, so the rate BeFrugal shows when you activate is the one that counts.
 
 **Does BeFrugal or Rakuten show more cash back at Men's Wearhouse today?**
-On December 6, 2026, BeFrugal's Men's Wearhouse page showed 16.5% and Rakuten's showed 10%. BeFrugal's headline rate was the higher of the two that morning, by 6.5 percentage points.
+On December 7, 2026, BeFrugal's Men's Wearhouse page showed 16.5% and Rakuten's showed 10%. BeFrugal's headline rate was the higher of the two that morning, by 6.5 percentage points.
 
 **Has BeFrugal's rate at Men's Wearhouse changed since the reading before?**
-BeFrugal's headline rate at Men's Wearhouse was 8% on December 5, 2026 and 16.5% on December 6, 2026. That is up 8.5 percentage points. 6 daily readings are on file for this store.
+BeFrugal's headline rate at Men's Wearhouse was 16.5% on December 6, 2026 and 16.5% on December 7, 2026. It did not change between those two readings. 7 daily readings are on file for this store.
 
 ## Sources
 

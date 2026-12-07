@@ -1,15 +1,16 @@
-# Rakuten Kay Jewelers cash back today: 6%
+# Rakuten Kay Jewelers cash back today: 10%
 
 Source: https://itsworththefee.com/rakuten-kay-jewelers-cash-back-how-it-works/
-Rates read: 2026-12-06
+Rates read: 2026-12-07
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On December 6, 2026, Rakuten's page for Kay Jewelers showed 6% cash back. Rakuten's terms on that page, read December 2, 2026, say Gold Exchange, credit applications and gift cards earn nothing. That is the highest of our 5 daily readings since Dec 2; the lowest was 4%, last seen Dec 4. BeFrugal's page for Kay Jewelers showed 7.1% cash back the same morning.
+On December 7, 2026, Rakuten's page for Kay Jewelers showed 10% cash back. Rakuten's terms on that page, read December 2, 2026, say Gold Exchange, credit applications and gift cards earn nothing. That is the highest of our 6 daily readings since Dec 2; the lowest was 4%, last seen Dec 4. BeFrugal's page for Kay Jewelers showed 7.1% cash back the same morning.
 
 ## Every reading of Kay Jewelers
 
 | Day read | Headline rate |
 |---|---|
+| 2026-12-07 | 10% |
 | 2026-12-06 | 6% |
 | 2026-12-05 | 6% |
 | 2026-12-04 | 4% |
@@ -26,13 +27,13 @@ Read 2026-12-02.
 ## Quick answers
 
 **What is the Rakuten cash back rate at Kay Jewelers today?**
-On December 6, 2026, Rakuten's page for Kay Jewelers showed 6% cash back. Rakuten's terms on that page, read December 2, 2026, say Gold Exchange, credit applications and gift cards earn nothing. That is the highest of our 5 daily readings since Dec 2; the lowest was 4%, last seen Dec 4. BeFrugal's page for Kay Jewelers showed 7.1% cash back the same morning.
+On December 7, 2026, Rakuten's page for Kay Jewelers showed 10% cash back. Rakuten's terms on that page, read December 2, 2026, say Gold Exchange, credit applications and gift cards earn nothing. That is the highest of our 6 daily readings since Dec 2; the lowest was 4%, last seen Dec 4. BeFrugal's page for Kay Jewelers showed 7.1% cash back the same morning.
 
 **What is the highest Rakuten rate Kay Jewelers has shown?**
-The highest of our 5 daily readings since December 2, 2026 is 6% cash back, last seen December 6, 2026. The lowest is 4% cash back, last seen December 4, 2026.
+The highest of our 6 daily readings since December 2, 2026 is 10% cash back, last seen December 7, 2026. The lowest is 4% cash back, last seen December 4, 2026.
 
 **How often does the Rakuten rate at Kay Jewelers change?**
-In 5 daily readings since December 2, 2026, the headline changed 1 time. It has shown 6% cash back since December 5, 2026.
+In 6 daily readings since December 2, 2026, the headline changed 2 times. It has shown 10% cash back since December 7, 2026.
 
 **What is excluded from Rakuten cash back at Kay Jewelers?**
 As read on December 2, 2026 from the terms on Rakuten's page for Kay Jewelers: Gold Exchange, credit applications and gift cards earn nothing. A coupon code not listed on Rakuten may void the cash back.

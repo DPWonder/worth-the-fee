@@ -1,105 +1,106 @@
 # Which Rakuten stores dropped after Cyber Monday 2026? By store
 
 Source: https://itsworththefee.com/rakuten-rates-after-cyber-monday-2026/
-Rates read: 2026-12-06
+Rates read: 2026-12-07
 Publisher: Worth the Fee (independent; this page ends with a disclosed referral link)
 
-On December 6, 2026, 6 days after Cyber Monday, 52 of the 170 stores we read every morning still showed the same Rakuten cash back rate as on Cyber Monday, November 30, 2026. 88 showed a lower rate and 3 a higher one; 25 showed no cash back on both days.
+On December 7, 2026, 7 days after Cyber Monday, 50 of the 170 stores we read every morning still showed the same Rakuten cash back rate as on Cyber Monday, November 30, 2026. 90 showed a lower rate and 3 a higher one; 25 showed no cash back on both days.
 
-| Store | Nov 30 (Cyber Monday) | Dec 6 | Against Cyber Monday |
+| Store | Nov 30 (Cyber Monday) | Dec 7 | Against Cyber Monday |
 |---|---|---|---|
 | Kate Spade | 20% | 15% | lower |
-| PetSmart | 20% | 15% | lower |
-| Viator | 15% | 11% | lower |
-| Bloomingdale's | 15% | 10% | lower |
+| Neiman Marcus | Up to 20% | Up to 15% | lower |
+| Skechers | 20% | 15% | lower |
+| Academy Sports | 15% | 10% | lower |
+| Adidas | Up to 15% | Up to 10% | lower |
+| Belk | 15% | 10% | lower |
 | Bluemercury | 15% | 10% | lower |
+| Carter's | 20% | 10% | lower |
+| Champs Sports | 15% | 10% | lower |
+| Clinique | 15% | 10% | lower |
+| Crocs | 15% | 10% | lower |
 | Dermstore | 20% | 10% | lower |
+| DSW | 15% | 10% | lower |
+| Dyson | 20% | 10% | lower |
+| Finish Line | 15% | 10% | lower |
+| Foot Locker | 15% | 10% | lower |
+| Hoka | 15% | 10% | lower |
+| HSN | 15% | 10% | lower |
+| iHerb | 15% | 10% | lower |
+| JD Sports | 15% | 10% | lower |
+| L.L.Bean | 15% | 10% | lower |
+| LEGO | Up to 15% | Up to 10% | lower |
+| Levi's | 15% | 10% | lower |
+| MAC Cosmetics | 15% | 10% | lower |
+| Macy's | 15% | 10% | lower |
 | Men's Wearhouse | 20% | 10% | lower |
-| Michael Kors | 15% | 10% | lower |
-| Backcountry | 15% | 9% | lower |
-| Champs Sports | 15% | 9% | lower |
-| Foot Locker | 15% | 9% | lower |
-| JD Sports | 15% | 9% | lower |
-| Adidas | Up to 15% | Up to 8% | lower |
-| Clinique | 15% | 8% | lower |
-| LensCrafters | 15% | 8% | lower |
-| MAC Cosmetics | 15% | 8% | lower |
-| Macy's | 15% | 8% | lower |
+| New Balance | 15% | 10% | lower |
+| PetSmart | 20% | 10% | lower |
+| Puma | 15% | 10% | lower |
+| Ray-Ban | Up to 25% | Up to 10% | lower |
+| Saks Fifth Avenue | 15% | 10% | lower |
+| Sam's Club | Up to 15% | 10% | lower |
+| Steve Madden | 15% | 10% | lower |
+| Sunglass Hut | Up to 15% | Up to 10% | lower |
+| The North Face | 15% | 10% | lower |
+| UGG | 15% | 10% | lower |
+| Under Armour | 15% | 10% | lower |
+| Viator | 15% | 10% | lower |
+| Vistaprint | 15% | 10% | lower |
+| Walgreens | 15% | 10% | lower |
+| Zales | 15% | 10% | lower |
+| Zappos | 12% | 10% | lower |
+| Office Depot | Up to 15% | Up to 8% | lower |
 | Priceline | Up to 10% | Up to 8% | lower |
-| Academy Sports | 15% | 6% | lower |
-| Ace Hardware | 15% | Up to 6% | lower |
-| Carter's | 20% | 6% | lower |
-| Chewy | 15% | 6% | lower |
-| Dyson | 20% | 6% | lower |
-| HSN | 15% | 6% | lower |
-| Shein | 15% | 6% | lower |
-| Under Armour | 15% | 6% | lower |
-| Zales | 15% | 6% | lower |
+| Tory Burch | 15% | 8% | lower |
 | Booking.com | Up to 8% | Up to 5% | lower |
 | Estee Lauder | 15% | 5% | lower |
 | IHG | 15% | Up to 5% | lower |
 | Crate & Barrel | Up to 15% | Up to 4% | lower |
+| LensCrafters | 15% | 4% | lower |
 | Nike | 10% | 4% | lower |
 | Oakley | Up to 25% | Up to 4% | lower |
-| Ray-Ban | Up to 25% | Up to 4% | lower |
-| Sunglass Hut | Up to 15% | Up to 4% | lower |
 | Tarte | 15% | 4% | lower |
-| Crocs | 15% | 3% | lower |
+| Backcountry | 15% | 3% | lower |
 | Expedia | Up to 15% | Up to 3% | lower |
-| Hoka | 15% | 3% | lower |
 | Hotels.com | Up to 15% | Up to 3% | lower |
 | Journeys | 15% | 3% | lower |
-| New Balance | 15% | 3% | lower |
-| Puma | 15% | 3% | lower |
-| Skechers | 20% | 3% | lower |
-| Steve Madden | 15% | 3% | lower |
+| Shein | 15% | 3% | lower |
 | Vrbo | Up to 15% | 3% | lower |
 | Glossier | 15% | 2.5% | lower |
-| LEGO | Up to 15% | Up to 2.5% | lower |
-| Belk | 15% | 2% | lower |
+| Ace Hardware | 15% | Up to 2% | lower |
+| Bloomingdale's | 15% | 2% | lower |
 | Brooks Brothers | 15% | 2% | lower |
+| Chewy | 15% | 2% | lower |
 | Cole Haan | 15% | 2% | lower |
 | Columbia | 15% | 2% | lower |
 | Disney Store | 15% | 2% | lower |
-| DSW | 15% | 2% | lower |
 | Eddie Bauer | 15% | 2% | lower |
-| Finish Line | 15% | 2% | lower |
 | Gap | 15% | 2% | lower |
 | GNC | 15% | 2% | lower |
 | Groupon | 15% | 2% | lower |
 | H&M | 6% | 2% | lower |
 | Hollister | 15% | 2% | lower |
 | Kiehl's | 15% | 2% | lower |
-| L.L.Bean | 15% | 2% | lower |
 | Lands' End | 15% | 2% | lower |
 | Lane Bryant | 15% | 2% | lower |
 | Lenovo | 15% | 2% | lower |
-| Levi's | 15% | 2% | lower |
 | Loft | 15% | 2% | lower |
 | Logitech | 5% | 2% | lower |
-| Neiman Marcus | Up to 20% | 2% | lower |
-| Office Depot | Up to 15% | 2% | lower |
+| Michael Kors | 15% | 2% | lower |
 | Old Navy | 15% | 2% | lower |
 | Petco | 20% | 2% | lower |
 | QVC | 15% | 2% | lower |
-| Saks Fifth Avenue | 15% | 2% | lower |
+| Samsung | Up to 6% | Up to 2% | lower |
 | Sephora | 8% | 2% | lower |
 | Staples | Up to 15% | 2% | lower |
-| The North Face | 15% | 2% | lower |
 | Timberland | 15% | 2% | lower |
 | Torrid | 15% | 2% | lower |
-| Tory Burch | 15% | 2% | lower |
-| UGG | 15% | 2% | lower |
 | Ulta | 15% | 2% | lower |
-| Vistaprint | 15% | 2% | lower |
-| Walgreens | 15% | 2% | lower |
-| Zappos | 12% | 2% | lower |
 | Lowe's | Up to 8% | 1% | lower |
-| Sam's Club | Up to 15% | 1% | lower |
 | AT&T | Up to $150 | Up to $50 | changed |
 | Verizon | Up to $150 | Up to $75 | changed |
 | Best Buy | Up to 6% | Up to 6% | same |
-| Samsung | Up to 6% | Up to 6% | same |
 | Patagonia | 5% | 5% | same |
 | TurboTax | 5% | 5% | same |
 | 1-800 Contacts | 4% | 4% | same |
@@ -143,7 +144,6 @@ On December 6, 2026, 6 days after Cyber Monday, 52 of the 170 stores we read eve
 | The Vitamin Shoppe | 2% | 2% | same |
 | Vans | 2% | 2% | same |
 | Victoria's Secret | 2% | 2% | same |
-| Vivid Seats | 2% | 2% | same |
 | eBay | 1% | 1% | same |
 | Etsy | 1% | 1% | same |
 | Instacart | 1% | 1% | same |
@@ -175,15 +175,15 @@ On December 6, 2026, 6 days after Cyber Monday, 52 of the 170 stores we read eve
 | Williams Sonoma | None | None | same |
 | World Market | None | None | same |
 | Wyndham | None | None | same |
-| iHerb | 15% | 20% | higher |
+| Vivid Seats | 2% | 10% | higher |
 | Avis | 2.5% | 5% | higher |
 | Budget | 2.5% | 5% | higher |
 
 **Do Rakuten's Cyber Monday rates last after Monday?**
-For some stores. On December 6, 2026, 52 of 170 stores read still showed their Cyber Monday rate and 88 showed less, among them Kate Spade (15%, was 20%), PetSmart (15%, was 20%), Viator (11%, was 15%), Bloomingdale's (10%, was 15%), Bluemercury (10%, was 15%), Dermstore (10%, was 20%).
+For some stores. On December 7, 2026, 50 of 170 stores read still showed their Cyber Monday rate and 90 showed less, among them Kate Spade (15%, was 20%), Neiman Marcus (up to 15%, was up to 20%), Skechers (15%, was 20%), Academy Sports (10%, was 15%), Adidas (up to 10%, was up to 15%), Belk (10%, was 15%).
 
 **Which stores still pay their Cyber Monday rate on Rakuten?**
-On December 6, 2026: Best Buy (up to 6%), Samsung (up to 6%), Patagonia (5%), TurboTax (5%), 1-800 Contacts (4%), Reebok (4%), Tripadvisor (4%), Acer (3%), and 44 more in the table.
+On December 7, 2026: Best Buy (up to 6%), Patagonia (5%), TurboTax (5%), 1-800 Contacts (4%), Reebok (4%), Tripadvisor (4%), Acer (3%), Cabela's (3%), and 42 more in the table.
 
 **How is this measured?**
 A script reads the headline rate in the title of each store's public page on rakuten.com once a day, at about 5 AM Pacific. "Up to" rates apply to some categories only, and a rate can change within a day.

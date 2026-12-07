@@ -1,15 +1,16 @@
-# Rakuten ProFlowers cash back today: 15%
+# Rakuten ProFlowers cash back today: 20%
 
 Source: https://itsworththefee.com/rakuten-proflowers-cash-back-how-it-works/
-Rates read: 2026-12-06
+Rates read: 2026-12-07
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On December 6, 2026, Rakuten's page for ProFlowers showed 15% cash back. Rakuten's terms on that page, read December 2, 2026, say same-day Florist Express orders, gift cards and orders with an outside discount earn nothing. It showed the same headline rate on all 5 days we read it since Dec 2. BeFrugal's page for ProFlowers showed 10% cash back the same morning. Capital One Shopping's page for ProFlowers showed 4% back in Shopping Rewards, redeemed for e-gift cards, the same day.
+On December 7, 2026, Rakuten's page for ProFlowers showed 20% cash back. Rakuten's terms on that page, read December 2, 2026, say same-day Florist Express orders, gift cards and orders with an outside discount earn nothing. That is the highest of our 6 daily readings since Dec 2; the lowest was 15%, last seen Dec 6. BeFrugal's page for ProFlowers showed 10% cash back the same morning. Capital One Shopping's page for ProFlowers showed 4% back in Shopping Rewards, redeemed for e-gift cards, the same day.
 
 ## Every reading of ProFlowers
 
 | Day read | Headline rate |
 |---|---|
+| 2026-12-07 | 20% |
 | 2026-12-06 | 15% |
 | 2026-12-05 | 15% |
 | 2026-12-04 | 15% |
@@ -28,13 +29,13 @@ Read 2026-12-02.
 ## Quick answers
 
 **What is the Rakuten cash back rate at ProFlowers today?**
-On December 6, 2026, Rakuten's page for ProFlowers showed 15% cash back. Rakuten's terms on that page, read December 2, 2026, say same-day Florist Express orders, gift cards and orders with an outside discount earn nothing. It showed the same headline rate on all 5 days we read it since Dec 2. BeFrugal's page for ProFlowers showed 10% cash back the same morning. Capital One Shopping's page for ProFlowers showed 4% back in Shopping Rewards, redeemed for e-gift cards, the same day.
+On December 7, 2026, Rakuten's page for ProFlowers showed 20% cash back. Rakuten's terms on that page, read December 2, 2026, say same-day Florist Express orders, gift cards and orders with an outside discount earn nothing. That is the highest of our 6 daily readings since Dec 2; the lowest was 15%, last seen Dec 6. BeFrugal's page for ProFlowers showed 10% cash back the same morning. Capital One Shopping's page for ProFlowers showed 4% back in Shopping Rewards, redeemed for e-gift cards, the same day.
 
 **What is the highest Rakuten rate ProFlowers has shown?**
-Every one of our 5 daily readings since December 2, 2026 showed 15% cash back, so there is no higher or lower reading to compare.
+The highest of our 6 daily readings since December 2, 2026 is 20% cash back, last seen December 7, 2026. The lowest is 15% cash back, last seen December 6, 2026.
 
 **How often does the Rakuten rate at ProFlowers change?**
-In 5 daily readings since December 2, 2026, the headline changed 0 times. It has shown 15% cash back on every reading.
+In 6 daily readings since December 2, 2026, the headline changed 1 time. It has shown 20% cash back since December 7, 2026.
 
 **What is excluded from Rakuten cash back at ProFlowers?**
 As read on December 2, 2026 from the terms on Rakuten's page for ProFlowers: Gift cards and gift certificates earn nothing. Same-day orders through the Florist Express service earn nothing. Products hosted by another company (wine.com is the example given), international delivery and replacement orders earn nothing. An order that used another promotion or discount, such as a code from Groupon, LivingSocial or another site, earns nothing.

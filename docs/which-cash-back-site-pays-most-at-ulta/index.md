@@ -1,12 +1,12 @@
 # Which cash back site pays most at Ulta today?
 
 Source: https://itsworththefee.com/which-cash-back-site-pays-most-at-ulta/
-Rates read: 2026-12-06
+Rates read: 2026-12-07
 Publisher: Worth the Fee (independent; this page carries disclosed referral links)
 
-On December 6, 2026, BeFrugal showed the highest headline rate at Ulta, 7% against 2% on Capital One Shopping and 2% on Rakuten.
+On December 7, 2026, BeFrugal showed the highest headline rate at Ulta, 7% against 2% on Capital One Shopping and 2% on Rakuten.
 
-| Site | Ulta, 2026-12-06 |
+| Site | Ulta, 2026-12-07 |
 |---|---|
 | Rakuten | 2% |
 | BeFrugal | 7% |
@@ -16,7 +16,7 @@ This page is information, not financial advice.
 
 ## Which cash back site pays the most at Ulta today?
 
-On December 6, 2026, BeFrugal showed the highest headline rate at Ulta, 7% against 2% on Capital One Shopping and 2% on Rakuten.
+On December 7, 2026, BeFrugal showed the highest headline rate at Ulta, 7% against 2% on Capital One Shopping and 2% on Rakuten.
 
 ## Do the three sites pay in the same form?
 
@@ -24,5 +24,5 @@ Rakuten pays cash back by check or PayPal, or as Amex or Bilt points. BeFrugal p
 
 ## Is the Ulta rate the same on every item?
 
-Each site states its own exclusions on its Ulta page, and a rate can change within a day. These are the headline rates read once on December 6, 2026; the rate a site shows when you activate is the one that counts.
+Each site states its own exclusions on its Ulta page, and a rate can change within a day. These are the headline rates read once on December 7, 2026; the rate a site shows when you activate is the one that counts.
 

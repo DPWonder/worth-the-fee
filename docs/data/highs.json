@@ -1,108 +1,348 @@
 {
  "publisher": "Worth the Fee",
  "site": "https://itsworththefee.com/",
- "generated": "2026-12-06",
+ "generated": "2026-12-07",
  "source": "The headline cash back rate on each store's public page on rakuten.com, as recorded in https://itsworththefee.com/data/rakuten-rates.csv",
  "license": "CC BY 4.0",
  "license_url": "https://creativecommons.org/licenses/by/4.0/",
  "credit_as": "Source: Worth the Fee (itsworththefee.com)",
  "how_read": "Once a day, at about 5 AM Pacific, a script reads each public page and records what it shows.",
- "date_read": "2026-12-06",
- "what": "Stores whose Rakuten headline rate on 2026-12-06 equals the highest recorded for them, among stores read on at least 5 days whose rate has varied. \"None\" (no cash back) counts as 0%; stores that have shown a dollar amount are left out.",
- "stores": 15,
+ "date_read": "2026-12-07",
+ "what": "Stores whose Rakuten headline rate on 2026-12-07 equals the highest recorded for them, among stores read on at least 5 days whose rate has varied. \"None\" (no cash back) counts as 0%; stores that have shown a dollar amount are left out.",
+ "stores": 46,
  "highs": [
   {
-   "store": "iHerb",
+   "store": "NordVPN",
+   "rate": "100%",
+   "days_read": 6,
+   "first_seen": "2026-12-07",
+   "at_this_rate_since": "2026-12-07",
+   "page": "https://itsworththefee.com/rakuten-nordvpn-cash-back-how-it-works/"
+  },
+  {
+   "store": "McAfee",
+   "rate": "95%",
+   "days_read": 6,
+   "first_seen": "2026-12-07",
+   "at_this_rate_since": "2026-12-07",
+   "page": "https://itsworththefee.com/rakuten-mcafee-cash-back-how-it-works/"
+  },
+  {
+   "store": "FTD",
    "rate": "20%",
-   "days_read": 8,
-   "first_seen": "2026-12-06",
-   "at_this_rate_since": "2026-12-06",
-   "page": "https://itsworththefee.com/rakuten-iherb-cash-back-how-it-works/"
+   "days_read": 6,
+   "first_seen": "2026-12-07",
+   "at_this_rate_since": "2026-12-07",
+   "page": "https://itsworththefee.com/rakuten-ftd-cash-back-how-it-works/"
   },
   {
-   "store": "Mixbook",
-   "rate": "12%",
-   "days_read": 5,
-   "first_seen": "2026-12-05",
-   "at_this_rate_since": "2026-12-05",
-   "page": "https://itsworththefee.com/rakuten-mixbook-cash-back-how-it-works/"
+   "store": "ProFlowers",
+   "rate": "20%",
+   "days_read": 6,
+   "first_seen": "2026-12-07",
+   "at_this_rate_since": "2026-12-07",
+   "page": "https://itsworththefee.com/rakuten-proflowers-cash-back-how-it-works/"
   },
   {
-   "store": "Sixt",
-   "rate": "12%",
+   "store": "AliExpress",
+   "rate": "18%",
+   "days_read": 6,
+   "first_seen": "2026-12-02",
+   "at_this_rate_since": "2026-12-07",
+   "page": "https://itsworththefee.com/rakuten-aliexpress-cash-back-how-it-works/"
+  },
+  {
+   "store": "Bergdorf Goodman",
+   "rate": "Up to 15%",
    "days_read": 5,
-   "first_seen": "2026-12-05",
-   "at_this_rate_since": "2026-12-05",
-   "page": "https://itsworththefee.com/rakuten-sixt-cash-back-how-it-works/"
+   "first_seen": "2026-12-07",
+   "at_this_rate_since": "2026-12-07",
+   "page": null
+  },
+  {
+   "store": "American Eagle",
+   "rate": "10%",
+   "days_read": 6,
+   "first_seen": "2026-12-07",
+   "at_this_rate_since": "2026-12-07",
+   "page": null
+  },
+  {
+   "store": "Birkenstock",
+   "rate": "10%",
+   "days_read": 6,
+   "first_seen": "2026-12-07",
+   "at_this_rate_since": "2026-12-07",
+   "page": null
+  },
+  {
+   "store": "Brooks Running",
+   "rate": "10%",
+   "days_read": 6,
+   "first_seen": "2026-12-07",
+   "at_this_rate_since": "2026-12-07",
+   "page": null
+  },
+  {
+   "store": "Canon",
+   "rate": "10%",
+   "days_read": 6,
+   "first_seen": "2026-12-07",
+   "at_this_rate_since": "2026-12-07",
+   "page": null
+  },
+  {
+   "store": "Carhartt",
+   "rate": "10%",
+   "days_read": 6,
+   "first_seen": "2026-12-07",
+   "at_this_rate_since": "2026-12-07",
+   "page": "https://itsworththefee.com/rakuten-carhartt-cash-back-how-it-works/"
+  },
+  {
+   "store": "Chico's",
+   "rate": "10%",
+   "days_read": 6,
+   "first_seen": "2026-12-07",
+   "at_this_rate_since": "2026-12-07",
+   "page": null
+  },
+  {
+   "store": "Eileen Fisher",
+   "rate": "10%",
+   "days_read": 5,
+   "first_seen": "2026-12-07",
+   "at_this_rate_since": "2026-12-07",
+   "page": null
+  },
+  {
+   "store": "Godiva",
+   "rate": "10%",
+   "days_read": 6,
+   "first_seen": "2026-12-02",
+   "at_this_rate_since": "2026-12-07",
+   "page": "https://itsworththefee.com/rakuten-godiva-cash-back-how-it-works/"
+  },
+  {
+   "store": "Hey Dude",
+   "rate": "10%",
+   "days_read": 6,
+   "first_seen": "2026-12-07",
+   "at_this_rate_since": "2026-12-07",
+   "page": "https://itsworththefee.com/rakuten-hey-dude-cash-back-how-it-works/"
+  },
+  {
+   "store": "Hugo Boss",
+   "rate": "10%",
+   "days_read": 5,
+   "first_seen": "2026-12-07",
+   "at_this_rate_since": "2026-12-07",
+   "page": null
+  },
+  {
+   "store": "iRobot",
+   "rate": "10%",
+   "days_read": 6,
+   "first_seen": "2026-12-07",
+   "at_this_rate_since": "2026-12-07",
+   "page": null
+  },
+  {
+   "store": "J.Jill",
+   "rate": "10%",
+   "days_read": 6,
+   "first_seen": "2026-12-07",
+   "at_this_rate_since": "2026-12-07",
+   "page": null
+  },
+  {
+   "store": "Jared",
+   "rate": "10%",
+   "days_read": 6,
+   "first_seen": "2026-12-07",
+   "at_this_rate_since": "2026-12-07",
+   "page": null
+  },
+  {
+   "store": "JBL",
+   "rate": "10%",
+   "days_read": 6,
+   "first_seen": "2026-12-07",
+   "at_this_rate_since": "2026-12-07",
+   "page": null
+  },
+  {
+   "store": "Kay Jewelers",
+   "rate": "10%",
+   "days_read": 6,
+   "first_seen": "2026-12-07",
+   "at_this_rate_since": "2026-12-07",
+   "page": "https://itsworththefee.com/rakuten-kay-jewelers-cash-back-how-it-works/"
+  },
+  {
+   "store": "Kids Foot Locker",
+   "rate": "10%",
+   "days_read": 5,
+   "first_seen": "2026-12-07",
+   "at_this_rate_since": "2026-12-07",
+   "page": null
+  },
+  {
+   "store": "LG",
+   "rate": "10%",
+   "days_read": 6,
+   "first_seen": "2026-12-02",
+   "at_this_rate_since": "2026-12-07",
+   "page": "https://itsworththefee.com/rakuten-lg-cash-back-how-it-works/"
+  },
+  {
+   "store": "Lucky Brand",
+   "rate": "10%",
+   "days_read": 6,
+   "first_seen": "2026-12-07",
+   "at_this_rate_since": "2026-12-07",
+   "page": null
+  },
+  {
+   "store": "Mango",
+   "rate": "10%",
+   "days_read": 5,
+   "first_seen": "2026-12-07",
+   "at_this_rate_since": "2026-12-07",
+   "page": null
+  },
+  {
+   "store": "Mattress Firm",
+   "rate": "Up to 10%",
+   "days_read": 6,
+   "first_seen": "2026-12-07",
+   "at_this_rate_since": "2026-12-07",
+   "page": "https://itsworththefee.com/rakuten-mattress-firm-cash-back-how-it-works/"
+  },
+  {
+   "store": "Maurices",
+   "rate": "10%",
+   "days_read": 6,
+   "first_seen": "2026-12-07",
+   "at_this_rate_since": "2026-12-07",
+   "page": null
+  },
+  {
+   "store": "Minted",
+   "rate": "10%",
+   "days_read": 6,
+   "first_seen": "2026-12-07",
+   "at_this_rate_since": "2026-12-07",
+   "page": null
+  },
+  {
+   "store": "Nautica",
+   "rate": "10%",
+   "days_read": 5,
+   "first_seen": "2026-12-07",
+   "at_this_rate_since": "2026-12-07",
+   "page": "https://itsworththefee.com/rakuten-nautica-cash-back-how-it-works/"
+  },
+  {
+   "store": "Nectar",
+   "rate": "10%",
+   "days_read": 6,
+   "first_seen": "2026-12-07",
+   "at_this_rate_since": "2026-12-07",
+   "page": "https://itsworththefee.com/rakuten-nectar-cash-back-how-it-works/"
   },
   {
    "store": "Omaha Steaks",
    "rate": "10%",
-   "days_read": 5,
+   "days_read": 6,
    "first_seen": "2026-12-04",
    "at_this_rate_since": "2026-12-04",
    "page": "https://itsworththefee.com/rakuten-omaha-steaks-cash-back-how-it-works/"
   },
   {
-   "store": "Hydro Flask",
-   "rate": "9%",
+   "store": "Origins",
+   "rate": "10%",
+   "days_read": 6,
+   "first_seen": "2026-12-07",
+   "at_this_rate_since": "2026-12-07",
+   "page": "https://itsworththefee.com/rakuten-origins-cash-back-how-it-works/"
+  },
+  {
+   "store": "Rack Room Shoes",
+   "rate": "10%",
    "days_read": 5,
-   "first_seen": "2026-12-05",
-   "at_this_rate_since": "2026-12-05",
+   "first_seen": "2026-12-07",
+   "at_this_rate_since": "2026-12-07",
    "page": null
   },
   {
-   "store": "Carhartt",
-   "rate": "6%",
-   "days_read": 5,
-   "first_seen": "2026-12-05",
-   "at_this_rate_since": "2026-12-05",
-   "page": "https://itsworththefee.com/rakuten-carhartt-cash-back-how-it-works/"
-  },
-  {
-   "store": "Jared",
-   "rate": "6%",
-   "days_read": 5,
-   "first_seen": "2026-12-05",
-   "at_this_rate_since": "2026-12-05",
-   "page": null
-  },
-  {
-   "store": "Kay Jewelers",
-   "rate": "6%",
-   "days_read": 5,
-   "first_seen": "2026-12-05",
-   "at_this_rate_since": "2026-12-05",
-   "page": "https://itsworththefee.com/rakuten-kay-jewelers-cash-back-how-it-works/"
-  },
-  {
-   "store": "Lucky Brand",
-   "rate": "6%",
-   "days_read": 5,
-   "first_seen": "2026-12-05",
-   "at_this_rate_since": "2026-12-05",
+   "store": "Saatva",
+   "rate": "10%",
+   "days_read": 6,
+   "first_seen": "2026-12-07",
+   "at_this_rate_since": "2026-12-07",
    "page": null
   },
   {
    "store": "Snapfish",
-   "rate": "6%",
-   "days_read": 5,
-   "first_seen": "2026-12-05",
-   "at_this_rate_since": "2026-12-05",
+   "rate": "10%",
+   "days_read": 6,
+   "first_seen": "2026-12-07",
+   "at_this_rate_since": "2026-12-07",
    "page": null
   },
   {
-   "store": "Tommy Bahama",
-   "rate": "6%",
+   "store": "Soma",
+   "rate": "10%",
+   "days_read": 6,
+   "first_seen": "2026-12-07",
+   "at_this_rate_since": "2026-12-07",
+   "page": null
+  },
+  {
+   "store": "Stanley",
+   "rate": "10%",
+   "days_read": 6,
+   "first_seen": "2026-12-07",
+   "at_this_rate_since": "2026-12-07",
+   "page": null
+  },
+  {
+   "store": "Vineyard Vines",
+   "rate": "10%",
+   "days_read": 6,
+   "first_seen": "2026-12-07",
+   "at_this_rate_since": "2026-12-07",
+   "page": null
+  },
+  {
+   "store": "Vionic",
+   "rate": "10%",
    "days_read": 5,
-   "first_seen": "2026-12-05",
-   "at_this_rate_since": "2026-12-05",
+   "first_seen": "2026-12-07",
+   "at_this_rate_since": "2026-12-07",
+   "page": null
+  },
+  {
+   "store": "Vitamix",
+   "rate": "10%",
+   "days_read": 6,
+   "first_seen": "2026-12-07",
+   "at_this_rate_since": "2026-12-07",
+   "page": "https://itsworththefee.com/rakuten-vitamix-cash-back-how-it-works/"
+  },
+  {
+   "store": "Vivid Seats",
+   "rate": "10%",
+   "days_read": 9,
+   "first_seen": "2026-12-01",
+   "at_this_rate_since": "2026-12-07",
    "page": null
   },
   {
    "store": "Agoda",
    "rate": "5%",
-   "days_read": 5,
+   "days_read": 6,
    "first_seen": "2026-12-06",
    "at_this_rate_since": "2026-12-06",
    "page": null
@@ -110,7 +350,7 @@
   {
    "store": "Aldo",
    "rate": "5%",
-   "days_read": 5,
+   "days_read": 6,
    "first_seen": "2026-12-06",
    "at_this_rate_since": "2026-12-06",
    "page": null
@@ -118,7 +358,7 @@
   {
    "store": "Avis",
    "rate": "5%",
-   "days_read": 13,
+   "days_read": 14,
    "first_seen": "2026-12-04",
    "at_this_rate_since": "2026-12-04",
    "page": "https://itsworththefee.com/rakuten-avis-cash-back-how-it-works/"
@@ -126,10 +366,18 @@
   {
    "store": "Budget",
    "rate": "5%",
-   "days_read": 8,
+   "days_read": 9,
    "first_seen": "2026-12-04",
    "at_this_rate_since": "2026-12-04",
    "page": "https://itsworththefee.com/rakuten-budget-cash-back-how-it-works/"
+  },
+  {
+   "store": "Sharper Image",
+   "rate": "3%",
+   "days_read": 5,
+   "first_seen": "2026-12-03",
+   "at_this_rate_since": "2026-12-05",
+   "page": null
   }
  ]
 }
