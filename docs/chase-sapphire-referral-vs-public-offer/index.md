@@ -1,24 +1,24 @@
 # Is the Chase Sapphire referral offer the same as the public or in-branch offer?
 
 Source: https://itsworththefee.com/chase-sapphire-referral-vs-public-offer/
-Facts checked: 2026-11-20
+Facts checked: 2026-12-07
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-Often, but not always. On November 20, 2026 the Sapphire Preferred referral page and Chase's public page showed the same bonus, 75,000 points after $5,000 of purchases in three months. The two have differed for days or weeks in the past, and no current in-branch offer could be confirmed.
+Often, but not always. On December 7, 2026 the Sapphire Preferred referral page and Chase's public page showed the same bonus, 75,000 points after $5,000 of purchases in the first 3 months, with a $95 annual fee. The Sapphire Reserve matched too: 100,000 points after $6,000 in the first 3 months on both. The two have differed for days or weeks in the past, and no current in-branch offer could be confirmed.
 
 Both offers are read again every morning and kept with every earlier reading on [Chase Sapphire bonus today](/chase-sapphire-bonus-today/).
 
 This page is information, not financial advice.
 
-## The three routes on November 20, 2026
+## The three routes on December 7, 2026
 
 | Route | Sapphire Preferred bonus | Spending requirement | Status |
 |---|---|---|---|
 | Chase public page | 75,000 points | $5,000 in 3 months | Confirmed on Chase's page |
-| Referral link | 75,000 points | $5,000 in 3 months | Confirmed on that date |
-| Chase branch | Not confirmed | Not confirmed | No source read lists a branch offer this month |
+| Referral link | 75,000 points | $5,000 in 3 months | Confirmed on December 7, 2026 |
+| Chase branch | Not confirmed | Not confirmed | No source read on November 20, 2026 listed a branch offer |
 
-For the Sapphire Reserve, the public page and the referral page both showed 100,000 points, and the public page states $6,000 of purchases in three months.
+For the Sapphire Reserve, the public page and the referral page both showed 100,000 points after $6,000 of purchases in the first 3 months, read December 7, 2026. Both match what this site read on November 20, 2026.
 
 Chase itself says offers are not uniform. Its card page states: "Offers may vary depending on where you apply," for example online or in a branch, and they can change over time.
 
@@ -82,7 +82,7 @@ No offer amount is promised here. Offers change.
 ## Quick answers
 
 **Is the Sapphire referral bonus higher than the public bonus?**
-Not as of November 20, 2026, when both showed 75,000 points on the Preferred. It has been higher and lower at times.
+Not on December 7, 2026, when both showed 75,000 points on the Preferred and 100,000 on the Reserve. It has been higher and lower at times.
 
 **Are Chase branch offers higher than online offers?**
 Sometimes in the past. No branch offer for November 2026 was confirmed in the sources read.

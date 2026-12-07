@@ -44,6 +44,8 @@ Store by store: [Rakuten at Best Buy](/rakuten-best-buy-cash-back-how-it-works/)
 
 A TV does earn: [what a TV earns on Rakuten at Best Buy, LG, Samsung, Sony and Sam's Club](/rakuten-cash-back-on-tvs-best-buy-lg-samsung/), read December 7, 2026.
 
+A vacuum earns more today: [Dyson and iRobot at 10% on Rakuten, Shark at 2%](/rakuten-vacuum-cash-back-dyson-irobot-shark/), read December 7, 2026.
+
 ## Quick answers
 
 **Does a PS5 earn Rakuten cash back?**

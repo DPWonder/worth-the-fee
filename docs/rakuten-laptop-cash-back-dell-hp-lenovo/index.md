@@ -1,10 +1,10 @@
 # Does Rakuten give cash back on a laptop from Dell, HP or Lenovo?
 
 Source: https://itsworththefee.com/rakuten-laptop-cash-back-dell-hp-lenovo/
-Facts checked: 2026-11-21
+Facts checked: 2026-12-07
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-Yes, all three are listed. On November 21, 2026 Rakuten showed 2% at Dell, 2% at Lenovo and 1% on HP home laptops (3% on other HP items). Outlet stores, business stores, warranties and orders using an outside coupon code are mostly excluded.
+Yes, all three are listed. Read again on December 7, 2026: Dell (listed as Dell Technologies) 2%, Lenovo 2%, and HP 1% on home desktops and laptops with up to 3% on other items, the same as on November 21; Dell Outlet showed no cash back. Acer read 3% and Asus 2% the same morning. On November 21, 2026 Rakuten showed 2% at Dell, 2% at Lenovo and 1% on HP home laptops (3% on other HP items). Outlet stores, business stores, warranties and orders using an outside coupon code are mostly excluded.
 
 This page is information, not financial advice. Rates change daily, so check each store's page on Rakuten on the day you buy.
 
@@ -77,6 +77,8 @@ A coupon or outlet price that beats the regular price by more than 2% is the lar
 - You may return part of an HP order.
 
 Buying a TV too? [What a TV earns on Rakuten at Best Buy, LG, Samsung, Sony and Sam's Club](/rakuten-cash-back-on-tvs-best-buy-lg-samsung/), read December 7, 2026.
+
+A vacuum earns more today: [Dyson and iRobot at 10% on Rakuten, Shark at 2%](/rakuten-vacuum-cash-back-dyson-irobot-shark/), read December 7, 2026.
 
 ## Quick answers
 

@@ -41,7 +41,7 @@ STORES = [
     ("Wayfair", "wayfair.com", "rakuten-wayfair-cash-back-how-it-works"),
     ("Expedia", "expedia.com", "rakuten-expedia-booking-com-cash-back"),
     ("Booking.com", "booking.com", "rakuten-expedia-booking-com-cash-back"),
-    ("Dell", "dell.com", "rakuten-laptop-cash-back-dell-hp-lenovo"),
+    ("Dell", "delltechnologies.com", "rakuten-laptop-cash-back-dell-hp-lenovo"),
     ("HP", "hp.com", "rakuten-laptop-cash-back-dell-hp-lenovo"),
     ("Lenovo", "lenovo.com", "rakuten-laptop-cash-back-dell-hp-lenovo"),
     ("Gap", "gap.com", "rakuten-gap-cash-back-how-it-works"), ("Lululemon", "lululemon.com", "rakuten-lululemon-cash-back-how-it-works"), ("Etsy", "etsy.com", "rakuten-etsy-cash-back-how-it-works"),

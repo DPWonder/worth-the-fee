@@ -43,6 +43,8 @@ More on each store: [Rakuten at Apple](/rakuten-apple-cash-back-how-it-works/), 
 
 For a bigger gift: [what a TV earns on Rakuten, store by store](/rakuten-cash-back-on-tvs-best-buy-lg-samsung/) (LG.com and Sam's Club 10%, Best Buy 1% to 2%, read December 7, 2026).
 
+A vacuum earns more today: [Dyson and iRobot at 10% on Rakuten, Shark at 2%](/rakuten-vacuum-cash-back-dyson-irobot-shark/), read December 7, 2026.
+
 ## Quick answers
 
 **Do AirPods earn Rakuten cash back?**

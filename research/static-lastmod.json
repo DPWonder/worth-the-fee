@@ -1,8 +1,8 @@
 {
  "/": {
   "date": "2026-12-07",
-  "id": "e29adae85cc1e7aa0a0c39a6def5d2a75fe6a5ef",
-  "nid": "5e8c76bc1cc5533c3d76a8ec292a36e7159f726f"
+  "id": "d45f4685b4da66ab3b923ce97c2e2aba9ef63f2a",
+  "nid": "ab87d2b0e9a9556c65ac26a9c55eeb432bb33298"
  },
  "/about/": {
   "date": "2026-12-05",
@@ -205,9 +205,9 @@
   "nid": "4382e0a25219f680af6c8a42f996040702390dcd"
  },
  "/chase-sapphire/": {
-  "date": "2026-12-05",
-  "id": "015ea9822e4e8dcd7e79a582540885b256dc2fc3",
-  "nid": "4084c3648cfef1608a06abab1e6ff5b5699af297"
+  "date": "2026-12-07",
+  "id": "c6483e39fab7630446ea0b5a9a8bcc627eeee998",
+  "nid": "30505f64de049a96765355a88ddfa317bc06f6bd"
  },
  "/contact/": {
   "date": "2026-12-05",
@@ -396,8 +396,8 @@
  },
  "/rakuten/": {
   "date": "2026-12-07",
-  "id": "6339218127041ccacd8334c780e9a32653bcdfb3",
-  "nid": "3d90e6bea3a0a2e59f2302e3966f6ace76f12e14"
+  "id": "d0523263e502781cb486bdb7ec81e807b4eb65fd",
+  "nid": "0ddb3f7b0370fc01f645269bb867ea914de05fdd"
  },
  "/stores-where-rakuten-beats-befrugal-today/": {
   "date": "2026-12-07",
