@@ -1,16 +1,16 @@
-# Are cash back sites worth it? What $100 earned on December 4, 2026
+# Are cash back sites worth it? What $100 earned on December 6, 2026
 
 Source: https://itsworththefee.com/are-cash-back-sites-worth-it/
-Facts checked: 2026-12-04
+Facts checked: 2026-12-06
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-At the median headline rates read at 100 stores on December 4, 2026, a $100 online order earned $9.00 through BeFrugal, $3.00 through Rakuten and $2.00 in Capital One Shopping rewards, and all three are free to join. That makes them worth it for orders you were already going to place, as long as the wait for payment and the form of payment suit you.
+Yes, for orders you were already going to place. At the median headline rates read at 100 stores on December 6, 2026, a $100 online order earned $9.00 through BeFrugal, $3.00 through Rakuten and $2.00 in Capital One Shopping rewards, and all three are free to join. That makes them worth it for orders you were already going to place, as long as the wait for payment and the form of payment suit you.
 
 This page is information, not financial advice. The buttons on this page are this site's own referral links; what each pays the person who runs this site is stated beside the button.
 
 ## What an order earns at today's rates
 
-The rates are the middle (median) headline rate among the stores where each site showed a percentage on December 4: 9% at 83 stores on BeFrugal, 3% at 86 on Rakuten and 2% at 90 on Capital One Shopping. "Up to" figures were counted at their top number, so an actual order can earn less.
+The rates are the middle (median) headline rate among the stores where each site showed a percentage on December 6: 9% at 83 stores on BeFrugal, 3% at 86 on Rakuten and 2% at 90 on Capital One Shopping. "Up to" figures were counted at their top number, so an actual order can earn less.
 
 | Order | BeFrugal at 9% | Rakuten at 3% | Capital One Shopping at 2% |
 |---|---|---|---|
@@ -19,7 +19,7 @@ The rates are the middle (median) headline rate among the stores where each site
 | $250 | $22.50 | $7.50 | $5.00 in rewards |
 | $500 | $45.00 | $15.00 | $10.00 in rewards |
 
-Store by store, the spread is wide. On December 4, $100 at Sephora earned $5.00 on BeFrugal and $2.00 on Rakuten; $100 at Target earned $1.00 on Rakuten and $0.10 on BeFrugal; $100 at PetSmart earned $15.00 on Rakuten and $7.00 on BeFrugal. At Costco, Nordstrom and Wayfair none of the three showed any cash back. The site with the highest rate was BeFrugal at 66 of the 100 stores, Rakuten at 18 and Capital One Shopping at 7: [which cash back site pays most, counted](/best-cash-back-site-2026/), and every store on [which cash back site pays most today](/which-cash-back-site-pays-most-today/). Capital One Shopping against Rakuten alone, at the 84 stores listed on both that day: higher at 17, equal at 17, lower at 50; see [is Capital One Shopping worth it](/is-capital-one-shopping-worth-it/).
+Store by store, the spread is wide. On December 6, $100 at Sephora earned $5.00 on BeFrugal and $2.00 on Rakuten; $100 at Target earned $1.00 on Rakuten and $0.10 on BeFrugal; $100 at PetSmart earned $15.00 on Rakuten and $7.00 on BeFrugal. At Costco, Nordstrom and Wayfair none of the three showed any cash back. The site with the highest rate was BeFrugal at 66 of the 100 stores, Rakuten at 16 and Capital One Shopping at 7 (on December 4: 66, 18 and 7): [which cash back site pays most, counted](/best-cash-back-site-2026/), and every store on [which cash back site pays most today](/which-cash-back-site-pays-most-today/). Capital One Shopping against Rakuten alone, at the 84 stores listed on both on December 4: higher at 17, equal at 17, lower at 50; see [is Capital One Shopping worth it](/is-capital-one-shopping-worth-it/).
 
 Of 82 Rakuten stores with enough earlier readings, 41 were below the middle of their own last 30 days, a window that still includes Thanksgiving week.
 
@@ -46,7 +46,7 @@ Worked through for an order placed December 4: on BeFrugal, typically payable be
 | BeFrugal | $10 | Earn $10 in cash back, per its refer-a-friend page; the bonus terms on the same page say $20 in cash back within one year |
 | Capital One Shopping | $80 in rewards; the referral offer page read "$80 Referral Bonus" on December 4 and December 5, 2026 | Install the extension, verify your email, use the extension regularly for 90 days; [how long it takes](/how-long-does-capital-one-shopping-referral-bonus-take/) |
 
-Rakuten's and BeFrugal's terms were read on December 4, 2026. Which BeFrugal figure applies to a referred account is not confirmed. Each program says it can change or end its offer. A bonus can be worth more than months of cash back at the median rates above: Rakuten's $50 equals the cash back on about $1,667 of orders at 3%. More: [every sign-up bonus compared](/cash-back-sign-up-bonuses-compared/) and [how BeFrugal's bonus works](/befrugal-sign-up-bonus-how-it-works/).
+Rakuten's and BeFrugal's terms were read on December 4, 2026; Rakuten's refer-a-friend page was read again on December 6, 2026 and still showed $50 for the new member, offer period to December 31, 2026. Which BeFrugal figure applies to a referred account is not confirmed. Each program says it can change or end its offer. A bonus can be worth more than months of cash back at the median rates above: Rakuten's $50 equals the cash back on about $1,667 of orders at 3%. More: [every sign-up bonus compared](/cash-back-sign-up-bonuses-compared/) and [how BeFrugal's bonus works](/befrugal-sign-up-bonus-how-it-works/).
 
 ## The costs
 
@@ -61,13 +61,13 @@ Cash back from a shopping site stacks with your credit card's own rewards, becau
 ## Who should skip it
 
 - Skip them if you shop online only a few times a year; at a 3% rate, $200 of orders earns $6.00. More: [Rakuten if you rarely shop online](/is-rakuten-worth-it-if-you-rarely-shop-online/).
-- Skip them if you mostly shop at Costco, Nordstrom or Wayfair; none of the three showed cash back there on December 4.
+- Skip them if you mostly shop at Costco, Nordstrom or Wayfair; none of the three showed cash back there on December 6.
 - Skip Capital One Shopping if e-gift cards are no use to you.
 
 ## Quick answers
 
 **Are cash back sites worth it?**
-For orders you were already placing, yes on the figures: at December 4, 2026 median rates, $100 earned $9.00 on BeFrugal, $3.00 on Rakuten and $2.00 in Capital One Shopping rewards, and joining was free.
+For orders you were already placing, yes on the figures: at December 6, 2026 median rates, $100 earned $9.00 on BeFrugal, $3.00 on Rakuten and $2.00 in Capital One Shopping rewards, and joining was free.
 
 **How long does cash back take to arrive?**
 BeFrugal is typically payable 15 to 60 days after purchase and pays on request. Rakuten confirms in 3 to 14 weeks and pays on four fixed dates a year.
@@ -77,7 +77,7 @@ Cash back on your own purchases is generally treated as a rebate that lowers the
 
 ## Sources
 
-- [Worth the Fee: Which cash back site pays most at each store today (data, December 4, 2026)](https://itsworththefee.com/data/which-cash-back-site-pays-most-today.json)
+- [Worth the Fee: Which cash back site pays most at each store today (data, December 6, 2026)](https://itsworththefee.com/data/which-cash-back-site-pays-most-today.json)
 - [BeFrugal: Payouts FAQ](https://www.befrugal.com/help/payments/)
 - [BeFrugal: Refer-a-Friend program and terms](https://www.befrugal.com/refer-a-friend/)
 - [BeFrugal: Cash Back FAQ](https://www.befrugal.com/help/cashback/)
