@@ -29898,7 +29898,7 @@ The terms read on December 1, 2026 give an offer period ending December 31, 2026
 # Can you use a Rakuten referral link if you already have an account?
 
 Source: https://itsworththefee.com/rakuten-referral-link-if-you-already-have-an-account/
-Facts checked: 2026-12-01
+Facts checked: 2026-12-06
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
 No: a Rakuten referral link does nothing for a person who already has a Rakuten account, because the $50 bonus read on December 1, 2026 is for new members only and Rakuten's terms allow one account per person. That includes an account opened years ago and an old Ebates account.
@@ -29926,9 +29926,20 @@ This is a different case from a long-standing account, and the answer is less ce
 
 An account opened from Rakuten's own pages gets the welcome bonus shown there, which is also for new members and cannot be combined with the referral one; see [welcome bonus or referral bonus](/rakuten-welcome-bonus-vs-referral-bonus/).
 
+## Is there a $70 Rakuten referral bonus for existing members?
+
+Not on Rakuten's own page: read at 7:29 PM Pacific on December 6, 2026, rakuten.com/referral said "Give and get unlimited $50 bonuses" and "You get $50!" for each friend who joins and spends $50 within 90 days, under an offer period that ends December 31, 2026. A blog post reports $70 per friend for referring members through December 31, 2026; that amount was not on Rakuten's public page that evening, so if it exists it is shown only to some members inside their own account. When the offer ends, and what each side gets, is on [when the Rakuten $50 offer ends](/when-does-the-rakuten-50-bonus-offer-end/).
+
+| Read December 6, 2026, 7:29 PM PT | On rakuten.com/referral |
+|---|---|
+| The member who refers | $50 for each friend who qualifies |
+| The friend who joins | $50 after $50 of qualifying purchases within 90 days |
+| Offer period ends | 11:59 PM PT, December 31, 2026 |
+| $70 shown | No |
+
 ## What an existing member can do
 
-- **Refer someone else.** The offer terms read on December 1, 2026 give the referring member a $50 bonus for each new member who qualifies. The new member must be a real person who is new to Rakuten and who pays for their own purchases.
+- **Refer someone else.** The offer terms read on December 1, 2026, and the referral page read again on December 6, 2026, give the referring member a $50 bonus for each new member who qualifies. The new member must be a real person who is new to Rakuten and who pays for their own purchases.
 - **A different person in the same home can join.** The limit is one account per person, not per household, as the terms read on November 27, 2026. Accounts that share an address or payment method may be flagged, so whether a same-address referral is paid is not confirmed; see [two people in one household](/can-two-people-in-one-household-have-rakuten-accounts/).
 
 What the link offers a person who has never joined is on [the Rakuten referral link in December 2026](/rakuten-referral-link-december-2026/).
@@ -29943,8 +29954,8 @@ What the link offers a person who has never joined is on [the Rakuten referral l
 **Can an existing Rakuten member use a referral link?**
 No. The Refer-a-Friend terms require a new member, and Rakuten's terms limit each person to one account.
 
-**Does an old Ebates account count as a Rakuten account?**
-Yes. A person with an old Ebates account is an existing member, and the joining bonuses are for new members.
+**Is there a $70 Rakuten referral bonus?**
+Not on Rakuten's referral page read December 6, 2026: it showed $50 for the member who refers and $50 for the friend, through December 31, 2026. Check your own referral page inside your account, since a blog reports $70 for some members.
 
 **Can you open a second Rakuten account to get the $50?**
 Not within the rules. The terms allow one account per person and list self-referral as a reason to disqualify both accounts.
