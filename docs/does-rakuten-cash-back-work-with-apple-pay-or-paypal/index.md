@@ -144,4 +144,4 @@ Not confirmed. No Rakuten page or store listing read on December 2, 2026, mentio
 - [Rakuten: Nike store page](https://www.rakuten.com/nike.com)
 - [Rakuten: Apple store page](https://www.rakuten.com/apple.com)
 - [Rakuten: eBay store page](https://www.rakuten.com/ebay.com)
-- [Rakuten: Staples store page](https://www.rakuten.com/staples.com)
+- [Rakuten: Staples store page](https://www.rakuten.com/shop/staples)

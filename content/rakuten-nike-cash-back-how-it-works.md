@@ -1,13 +1,13 @@
 ---
 title: Rakuten Nike cash back: does it work, and what is excluded?
 slug: rakuten-nike-cash-back-how-it-works
-description: Yes: 4% on November 21, 2026 (usual rate 2%). New releases, select Jordans, SNKRS app buys and gift cards are excluded.
+description: Yes: 4% on December 7, 2026 (usual 2%; 10% on Dec 1). New releases, select Jordans, SNKRS app buys and gift cards are excluded.
 topic: rakuten
 cta: rakuten
-checked: 2026-11-21
+checked: 2026-12-07
 ---
 
-Yes. On November 21, 2026, Rakuten's Nike page showed 4% cash back, raised from a usual 2%. New releases, select Jordans, purchases in the SNKRS app, gift cards and orders paid with gift cards are excluded.
+Yes. On December 7, 2026, Rakuten's Nike page showed 4% cash back, marked "was 2%". It showed 10% on December 1. New releases, select Jordans, purchases in the SNKRS app, gift cards and orders paid with gift cards are excluded.
 
 This page is information, not financial advice. Rates change daily, so check the store page on Rakuten on the day you buy. For this morning's headline rate here and at other stores, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
@@ -16,6 +16,11 @@ This page is information, not financial advice. Rates change daily, so check the
 | Date checked | Rate shown | Rakuten's "was" label |
 |---|---|---|
 | November 21, 2026 | 4% | 2% |
+| December 1, 2026 | 10% | not read |
+| December 2 and 3, 2026 | 6% | not read |
+| December 4 to 7, 2026 | 4% | 2% (read December 7) |
+
+The December rates are the headline rate read on Rakuten's Nike page each morning by this site's own tracker; the "was" label was read on December 7.
 
 "Was" is Rakuten's own label for the store's usual rate. The page's FAQ says rates may change daily. No category table appears, so the one rate covers all eligible items.
 
@@ -80,7 +85,7 @@ Online purchases typically take 3 to 14 weeks to be confirmed, then are paid on 
 ## Quick answers
 
 **What rate does Rakuten pay at Nike?**
-4% on November 21, 2026, against a usual 2%. Rates change daily.
+4% on December 7, 2026, against a usual 2%. It was 10% on December 1 and 6% on December 2 and 3. Rates change daily.
 
 **Do new releases and Jordans earn cash back?**
 New releases and select Jordans are excluded. The terms do not list which ones.
@@ -94,7 +99,7 @@ Joining costs nothing; the one fee in the terms is covered in [is Rakuten free](
 
 ## Sources
 
-- [Rakuten: Nike store page](https://www.rakuten.com/nike.com)
+- [Rakuten: Nike store page](https://www.rakuten.com/shop/nike)
 - [Rakuten: Why didn't I earn cash back?](https://www.rakuten.com/help/article/why-didnt-i-earn-cash-back-360036367393)
 - [Rakuten: Terms and conditions](https://www.rakuten.com/help/article/terms-conditions)
 - [Rakuten: In-store offers](https://www.rakuten.com/in-store)

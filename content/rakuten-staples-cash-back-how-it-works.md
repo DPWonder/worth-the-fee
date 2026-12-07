@@ -1,26 +1,26 @@
 ---
 title: Rakuten Staples cash back: does it work, and what is excluded?
 slug: rakuten-staples-cash-back-how-it-works
-description: Up to 6% on November 25, 2026, raised from 2%. Ink, toner and tech earn 2%. Computers, tablets, HP printers and gift cards earn nothing.
+description: 2% on December 7, 2026, on all items including ink, toner and tech (up to 6% on Nov 25). Computers, tablets, HP printers and gift cards earn nothing.
 topic: rakuten
 cta: rakuten
-checked: 2026-11-25
+checked: 2026-12-07
 ---
 
-Yes, Rakuten pays cash back at Staples. On November 25, 2026, Rakuten's Staples page showed up to 6% cash back, marked "was 2%". Ink, toner and tech earn 2%, and computers, laptops, desktops, tablets, HP printers, e-readers and gift cards earn nothing.
+Yes, Rakuten pays cash back at Staples. On December 7, 2026, Rakuten's Staples page showed 2% cash back, the same on all other items, ink and toner, and tech; on November 25, 2026, it showed up to 6%. Computers, laptops, desktops, tablets, HP printers, e-readers and gift cards earn nothing.
 
 This page is information, not financial advice. Rates change daily, so check the store page on Rakuten on the day you buy. For this morning's headline rate at other stores, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
-## Rates seen on November 25, 2026
+## Rates seen on Rakuten's Staples page
 
-| Rate | Category on Rakuten's list |
-|---|---|
-| 6% | All other non-excluded items |
-| 2% | Ink and toner |
-| 2% | Tech |
-| 0% | Excluded items (see below) |
+| Category on Rakuten's list | November 25, 2026 | December 7, 2026 |
+|---|---|---|
+| All other non-excluded items | 6% | 2% |
+| Ink and toner | 2% | 2% |
+| Tech | 2% | 2% |
+| Excluded items (see below) | 0% | 0% |
 
-The headline carried a "was 2%" label. That label appears when a rate has been raised above the store's base rate, so 6% is a raised rate and can drop back. The page gives no end date. Which products Staples files under "Tech" is not defined on the page; not confirmed.
+On November 25 the headline carried a "was 2%" label, the mark Rakuten uses for a rate raised above the store's usual one. By December 7 it was back to 2% with no "was" label. Our morning readings showed 2% on each day from December 3 to December 7. Which products Staples files under "Tech" is not defined on the page; not confirmed.
 
 ## What is excluded
 
@@ -36,7 +36,7 @@ Rakuten's terms for Staples list these as earning nothing:
 - The part of a purchase paid with a gift card or Staples Rewards
 - Orders Staples deems to be for reselling
 
-Other printer brands are not named in the exclusions. Whether they earn 2% as tech or 6% as "all other" is not confirmed.
+Other printer brands are not named in the exclusions. Whether they count as tech or as "all other" is not confirmed; on December 7 both paid 2%, so it matters only when the rate is raised again.
 
 ## Two rules that are easy to miss
 
@@ -51,10 +51,10 @@ The Staples terms on Rakuten have no rule about coupon codes. Rakuten's page lis
 
 | Purchase | Price | Rate seen | Cash back |
 |---|---|---|---|
-| Copy paper and office supplies | $100 | 6% | $6.00 |
+| Copy paper and office supplies | $100 | 2% (6% on Nov 25) | $2.00 ($6.00) |
 | Ink or toner | $100 | 2% | $2.00 |
 | Laptop | $700 | Excluded | $0 |
-| Supplies paid half with Staples Rewards | $100 | 6% on $50 | $3.00 |
+| Supplies paid half with Staples Rewards | $100 | 2% on $50 | $1.00 |
 
 Taxes and shipping are not mentioned in the Staples terms.
 
@@ -76,12 +76,12 @@ The posting line says cash back is added to the Rakuten account "in a few days".
 - Your items were already in the Staples cart before the click from Rakuten.
 - You order through Staples Business Advantage.
 - You are paying most of the order with Staples Rewards or a gift card.
-- You are buying only ink or toner and expect 6%. Those earn 2%.
+- You expect the 6% seen on November 25. The rate was 2% on December 7.
 
 ## Quick answers
 
 **What rate does Rakuten pay at Staples?**
-Up to 6% on November 25, 2026, raised from 2%. Ink, toner and tech earn 2%. Rates change daily.
+2% on December 7, 2026, on all items including ink, toner and tech. It was up to 6% on November 25. Rates change daily.
 
 **Do laptops and tablets earn cash back at Staples?**
 No. Computers, laptops, desktops, tablets, iPads, e-readers and HP printers are on the excluded list.
@@ -95,5 +95,5 @@ Joining costs nothing; the one fee in the terms is covered in [is Rakuten free](
 
 ## Sources
 
-- [Rakuten: Staples store page](https://www.rakuten.com/staples.com)
+- [Rakuten: Staples store page](https://www.rakuten.com/shop/staples)
 - [Rakuten: In-store offers](https://www.rakuten.com/in-store)

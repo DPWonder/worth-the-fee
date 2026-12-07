@@ -27,10 +27,14 @@ The promotions page headline last changed on December 7, 2026, from "Triple Cash
 
 ## Named Rakuten sale events in 2026, as stated by Rakuten
 
+- Big Deal Reveal (February to June 2026): 2026-02-04 to 2026-06-17. One store a day, most Wednesdays; the post lists rates from 11% (Priceline hotels) to 30% (AliExpress). Source: https://www.rakuten.com/blog/big-deal-reveal-february-2026/ (read 2026-12-07).
 - Big Give Week 2026: 2026-05-04 to 2026-05-11. Up to 15% Cash Back at hundreds of participating stores. Source: https://www.rakuten.com/blog/big-give-week/ (read 2026-12-01).
 - Summer 2026 Big Stack Event: 2026-06-22 to 2026-06-26. At least 10% Cash Back at over 150 participating stores. Source: https://www.rakuten.com/blog/rakuten-summer-2026-big-stack-event/ (read 2026-12-01).
 - Big Deal Reveal: Black Friday in July Edition: 2026-07-14 to 2026-07-18. One featured store a day; the post lists rates from 12% to 25%. Source: https://www.rakuten.com/blog/big-deal-reveal-black-friday-in-july/ (read 2026-12-01).
+- Big Deal Reveal – August 2026: 2026-08-05 to 2026-08-26. One store each Wednesday, one day only: JD Sports 20%, Groupon 17%, Priceline 11%, Ashley Furniture 15%. Source: https://www.rakuten.com/blog/big-deal-reveal-august-2026/ (read 2026-12-07).
+- Big Deal Reveal – September 2026: 2026-09-02 to 2026-09-30. One store each Wednesday, one day only: rates from 13% (Macy's) to 100% (Coveron, formerly NordProtect). Source: https://www.rakuten.com/blog/big-deal-reveal-september-2026/ (read 2026-12-07).
 - The Big Stack (October): 2026-10-05 to 2026-10-07. 10% Cash Back at nearly 250 participating stores. Source: https://www.rakuten.com/blog/big-stack-is-back-october-5-to-7-2026/ (read 2026-12-01).
+- Big Deal Reveal – October 2026: 2026-10-14 to 2026-10-28. One store each Wednesday, one day only: Tatcha 25%, Kerastase 23%, Adidas 20%. Source: https://www.rakuten.com/blog/big-deal-reveal-october-2026/ (read 2026-12-07).
 - 2026 Holiday Big Deal Reveal: 2026-11-01 to 2026-11-10. A new brand each day; the post lists rates from 12% at Expedia hotels to 30% at AliExpress and Skechers. Source: https://www.rakuten.com/blog/holiday-big-deal-reveal-2026/ (read 2026-12-01).
 - 2026 Holiday Big Deal Reveal, Part 2: 2026-12-02 to 2026-12-06. A new brand each day; the post lists rates from 20% to 22%. Source: https://www.rakuten.com/blog/holiday-big-deal-reveal-2026-part-2/ (read 2026-12-01).
 
