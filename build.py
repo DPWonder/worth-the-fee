@@ -3822,6 +3822,10 @@ b.addEventListener('click',function(){{try{{localStorage.setItem('wtf_noga','1')
     import subprocess
     _new7 = {l.split("/")[-1][:-3] for l in subprocess.run(["git", "log", "--since=7.days", "--diff-filter=A", "--name-only", "--format=", "--", "content"],
              capture_output=True, text=True, cwd=ROOT).stdout.split() if l.endswith(".md")}
+    # Owner 12-07: the build runs before the commit, so a page written today is not yet in git; count untracked and staged files too.
+    _new7 |= {l.split("/")[-1][:-3] for l in (subprocess.run(["git", "ls-files", "--others", "--exclude-standard", "--", "content"],
+              capture_output=True, text=True, cwd=ROOT).stdout + subprocess.run(["git", "diff", "--cached", "--diff-filter=A", "--name-only", "--", "content"],
+              capture_output=True, text=True, cwd=ROOT).stdout).split() if l.endswith(".md")}
     _hubs = {"", "offers", "fee-calculator", "about", "how-we-check-facts", "disclosure", "privacy", "cookies", "contact", "ai-facts", "data"} | {t["slug"] for t in TOPICS.values()}
     def _worth(u):
         s = u.strip("/")
