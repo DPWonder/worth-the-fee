@@ -1540,7 +1540,7 @@ HOLIDAY_SLUGS = {"rakuten-black-friday-cash-back-2026": "<h2>Exclusions</h2>",
                  "rakuten-cyber-monday-cash-back-2026": "<h2>How it differs from Black Friday</h2>"}
 
 
-def holiday_today_html():
+def holiday_today_html(with_join=False):
     """One line, rebuilt every day, for the holiday pages Bing Copilot cites most (owner 12-07: Copilot citations fell 153 -> 49
     once Cyber Monday passed): Rakuten's promotions heading as read today and the highest rates read this morning."""
     import csv
@@ -1563,7 +1563,9 @@ def holiday_today_html():
     head = f'Rakuten\'s promotions page is headed "{html.escape(e[-1]["headline"])}". ' if e else ""
     return (f'<p><strong>Today, {long}:</strong> {head}The highest rates this site read this morning were {top}; '
             f'{n10} of {len(got)} tracked stores were at 10% or more. Every store: '
-            f'<a href="{BASE}rakuten-cash-back-rates-today-by-store/">Rakuten rates today, by store</a>.</p>')
+            f'<a href="{BASE}rakuten-cash-back-rates-today-by-store/">Rakuten rates today, by store</a>.'
+            + (f' New to Rakuten: <a href="{BASE}rakuten-referral-link-vs-signing-up-directly/">the referral link vs signing up '
+               f'directly</a>, both $50 when read on December 6, 2026.' if with_join else '') + '</p>')
 
 
 def holiday_grid_html():
@@ -3380,7 +3382,8 @@ def build():
         if hist:
             body_html = body_html.replace("<h2>Quick answers</h2>", hist + "<h2>Quick answers</h2>", 1) if "<h2>Quick answers</h2>" in body_html else body_html + hist
         if pg["slug"] in HOLIDAY_SLUGS:
-            answer_html += holiday_today_html()
+            # Outside review, Traffic Round 3: route Copilot's readers to a converting page. Cyber Monday is under E025 until 12-11.
+            answer_html += holiday_today_html(with_join=pg["slug"] == "rakuten-black-friday-cash-back-2026")
         if pg["slug"] in HOLIDAY_SLUGS or pg["slug"] in ("rakuten-cash-back-rates-today-by-store", "when-do-rakuten-cash-back-rates-change"):
             answer_html += (f'<p><a href="{BASE}{HILO_PATH}">Which stores are at their highest Rakuten rate today, '
                             f'and which paid more earlier this week</a>.</p>')
