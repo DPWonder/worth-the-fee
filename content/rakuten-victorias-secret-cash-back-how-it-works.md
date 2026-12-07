@@ -74,7 +74,7 @@ A neighboring store, read December 5, 2026: [Aerie at 2% on Rakuten, with its co
 ## Quick answers
 
 **What rate does Rakuten pay at Victoria's Secret?**
-2% on November 25, 2026, with no raised rate shown. Rates change daily.
+2% on December 7, 2026, the same as on every morning since November 24. Rates change daily.
 
 **Do Pink items earn cash back?**
 The Pink offers on the page carried the 2% rate. The terms do not exclude Pink.

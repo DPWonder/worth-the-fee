@@ -84,7 +84,7 @@ Priceline is an online booking site, and the page showed an online offer only. S
 ## Quick answers
 
 **What rate does Rakuten pay at Priceline?**
-Up to 8% on November 25, 2026: 8% on hotels, 4% on rental cars, 2% on cruises and $2 on flights. Rates change daily.
+Up to 8% on December 7, 2026. On November 25 the split was 8% on hotels, 4% on rental cars, 2% on cruises and $2 on flights. Rates change daily.
 
 **Can you use a Priceline coupon code and still get cash back?**
 No. The terms say orders placed using a coupon code are not eligible for cash back.

@@ -100,7 +100,7 @@ CashbackMonitor, which compares portals, listed two offers for Pottery Barn in i
 ## Quick answers
 
 **Does Rakuten pay cash back at Pottery Barn?**
-No. On November 28, 2026, the page was labeled "No Cash Back" and showed no rate or terms.
+No. On December 7, 2026, as on every morning since November 24, the page was labeled "No Cash Back" and showed no rate or terms.
 
 **Does West Elm or Williams Sonoma pay instead?**
 No. Both Rakuten pages read "No Cash Back" the same day.

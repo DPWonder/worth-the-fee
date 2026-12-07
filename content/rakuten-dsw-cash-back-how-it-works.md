@@ -70,7 +70,7 @@ The posting line says cash back is added to the Rakuten account "today". It stay
 ## Quick answers
 
 **What rate does Rakuten pay at DSW?**
-2% on November 25, 2026, with no raised rate shown. Rates change daily.
+10% on December 7, 2026, up from 2% on every morning from December 2 to 6. Rates change daily.
 
 **Does an order paid with a gift card earn cash back?**
 No. The terms exclude gift cards and purchases made with gift cards.

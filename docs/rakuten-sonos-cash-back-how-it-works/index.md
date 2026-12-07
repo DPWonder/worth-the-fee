@@ -90,7 +90,7 @@ The posting line says cash back is added to the Rakuten account "within one week
 ## Quick answers
 
 **What rate does Rakuten pay at Sonos?**
-2% on November 25, 2026, with no raised rate shown. Rates change daily.
+2% on December 7, 2026, after 6% on December 2 and 4% on December 3 and 4. Rates change daily.
 
 **Are any Sonos products excluded?**
 No product is named. The exclusions are gift cards, dealer orders and reselling.

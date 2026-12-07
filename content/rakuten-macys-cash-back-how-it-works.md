@@ -94,7 +94,7 @@ The listing says cash back is added to the Rakuten account the same day. Online 
 ## Quick answers
 
 **What is the Rakuten Macy's cash back rate today?**
-10% on most categories on December 1, 2026, against a usual 2%. It was 15% on Cyber Monday, November 30. Rates change daily.
+10% on most categories on December 7, 2026, against a usual 2%, after 6% on December 2 to 4 and 8% on December 5 and 6. It was 15% on Cyber Monday, November 30. Rates change daily.
 
 **Does furniture earn the same rate?**
 No. Furniture, mattresses, electronics and marketplace seller items showed 1.5%.

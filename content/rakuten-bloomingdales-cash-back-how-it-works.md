@@ -114,7 +114,7 @@ For every store's rate this morning, see [Rakuten rates today, by store](/rakute
 ## Quick answers
 
 **What rate does Rakuten pay at Bloomingdale's?**
-12% on November 25, 2026, shown as raised from 2%. Rates change daily.
+2% on December 7, 2026, its usual rate, a day after 10% on December 6. Rates change daily.
 
 **Do phone orders earn cash back?**
 No. Phone orders and orders through a style advisor or customer service are excluded.

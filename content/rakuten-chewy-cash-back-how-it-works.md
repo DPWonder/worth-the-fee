@@ -113,7 +113,7 @@ For every store's rate this morning, see [Rakuten rates today, by store](/rakute
 ## Quick answers
 
 **What rate does Rakuten pay at Chewy?**
-4% on December 3, 2026, against a usual 2%. It was 15% on Cyber Monday.
+2% on December 7, 2026, its usual rate, after 6% on December 5 and 6. It was 15% on Cyber Monday.
 
 **Do Autoship orders earn cash back?**
 The first Autoship order does. Later Autoship orders do not.

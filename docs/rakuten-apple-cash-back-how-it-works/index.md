@@ -141,7 +141,7 @@ Rakuten cash back comes on top of whatever the card earns; see [stacking with ca
 ## Quick answers
 
 **Is Apple on Rakuten?**
-Yes. Apple was listed at 2% on December 2, 2026, for accessories, Apple Refurbished products, AppleCare+ and Beats only.
+Yes. Apple was listed at 2% on December 7, 2026, for accessories, Apple Refurbished products, AppleCare+ and Beats only (terms read December 2).
 
 **Does a new iPhone earn Rakuten cash back at Apple?**
 No. iPhone was on the excluded list on December 2, 2026, and Best Buy's terms excluded iPhones too.
