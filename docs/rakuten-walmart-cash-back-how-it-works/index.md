@@ -2,12 +2,12 @@
 
 Source: https://itsworththefee.com/rakuten-walmart-cash-back-how-it-works/
 Rate read from Rakuten: 2026-12-07
-Facts checked: 2026-12-01
+Facts checked: 2026-12-07
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
 On December 7, 2026, Rakuten's page for Walmart showed no cash back (the same since Nov 25; before that, $5). BeFrugal's page for Walmart showed up to 18% cash back the same morning.
 
-On December 1, 2026, the morning after Cyber Monday, Rakuten showed no cash back at Walmart, as it has on every morning since November 25, Black Friday and Cyber Monday included. On November 24 the same page showed a flat $5 on each of up to three eligible orders of $25 or more, not a percentage of the order. Under that offer, groceries, pharmacy items and orders placed in the Walmart app were excluded.
+On Monday, December 7, 2026, Rakuten showed no cash back at Walmart, as it has on every morning since November 25, Black Friday and Cyber Monday included. On November 24 the same page showed a flat $5 on each of up to three eligible orders of $25 or more, not a percentage of the order. Under that offer, groceries, pharmacy items and orders placed in the Walmart app were excluded.
 
 This page is information, not financial advice. Rates change daily, so check the store page on Rakuten on the day you buy. For this morning's headline rate here and at other stores, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
@@ -102,7 +102,7 @@ Shopping for a TV? Walmart showed no cash back on December 7, 2026; [these store
 ## Quick answers
 
 **Does Rakuten pay a percentage at Walmart?**
-No. On December 1, 2026, the page showed no cash back, as on Cyber Monday; on November 24 it was a flat $5 on each of up to three orders of $25 or more.
+No. On December 7, 2026, the page showed no cash back, as every day since November 25; on November 24 it was a flat $5 on each of up to three orders of $25 or more.
 
 **Do Walmart groceries earn Rakuten cash back?**
 No. Groceries were on the excluded list of the $5 offer, along with pharmacy, optical and Walmart+ memberships.

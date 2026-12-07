@@ -1,13 +1,13 @@
 ---
 title: Rakuten Sephora cash back: does it work, and what is excluded?
 slug: rakuten-sephora-cash-back-how-it-works
-description: Yes: 4% on November 21, 2026 (usual rate 2%). Gift cards, auto-ship orders and the part paid with rewards are excluded.
+description: Yes: 2% on December 7, 2026, as every day since Dec 1 (8% on Cyber Monday). Gift cards, auto-ship orders and the part paid with rewards are excluded.
 topic: rakuten
 cta: rakuten
-checked: 2026-11-21
+checked: 2026-12-07
 ---
 
-Yes. On November 21, 2026, Rakuten's Sephora page showed 4% cash back, raised from a usual 2%. Gift cards, auto-ship subscription orders and the part of an order paid with rewards are excluded, and a coupon code not listed on Rakuten may void it.
+Yes. On December 7, 2026, Rakuten's Sephora page showed 2% cash back, its usual rate, as on every morning since December 1, after 8% on Cyber Monday and 4% on November 21. Gift cards, auto-ship subscription orders and the part of an order paid with rewards are excluded, and a coupon code not listed on Rakuten may void it.
 
 This page is information, not financial advice. Rates change daily, so check the store page on Rakuten on the day you buy. For this morning's headline rate here and at other stores, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/). The other large beauty listing is [Rakuten at Ulta](/rakuten-ulta-cash-back-how-it-works/).
 
@@ -79,7 +79,7 @@ Online purchases typically take 3 to 14 weeks to be confirmed, then are paid on 
 ## Quick answers
 
 **What rate does Rakuten pay at Sephora?**
-4% on November 21, 2026, against a usual 2%. Rates change daily.
+2% on December 7, 2026, its usual rate, as every day since December 1; it was 8% on Cyber Monday. Rates change daily.
 
 **Can I use a promo code and still get cash back?**
 Only safely with a code listed on Rakuten. The terms say other codes may void it.

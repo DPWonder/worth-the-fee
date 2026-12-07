@@ -1,13 +1,13 @@
 ---
 title: Rakuten Ulta cash back: does Rakuten work at Ulta, and what is excluded?
 slug: rakuten-ulta-cash-back-how-it-works
-description: Rakuten Ulta cash back was 10% on December 1, 2026, down from 15% on Cyber Monday (usual 2%). Dior, Marketplace items and gift cards earn nothing.
+description: Rakuten Ulta cash back was 2% on December 7, 2026, after 10% on Dec 1 and 15% on Cyber Monday. Dior, Marketplace items and gift cards earn nothing.
 topic: rakuten
 cta: rakuten
-checked: 2026-12-01
+checked: 2026-12-07
 ---
 
-On December 1, 2026, the morning after Cyber Monday, Rakuten showed 10% cash back at Ulta Beauty, down from 15% on Cyber Monday and still above the usual 2%. Dior products, Marketplace items, gift cards and the part of an order paid with Ulta rewards earn nothing.
+On Monday, December 7, 2026, Rakuten showed 2% cash back at Ulta Beauty, its usual rate, as on every morning since December 2, after 10% on December 1 and 15% on Cyber Monday. Dior products, Marketplace items, gift cards and the part of an order paid with Ulta rewards earn nothing.
 
 This page is information, not financial advice. Rates change daily, so check Ulta's page on Rakuten on the day you shop. For this morning's headline rate here and at other stores, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
@@ -101,7 +101,7 @@ Cash back also comes on top of what your credit card earns; see [stacking with c
 ## Quick answers
 
 **Does Rakuten work at Ulta?**
-Yes. Ulta showed 10% on December 1, 2026, down from 15% on Cyber Monday, against a usual 2%. Rates change daily.
+Yes. Ulta showed 2% on December 7, 2026, its usual rate since December 2, after 10% on December 1 and 15% on Cyber Monday. Rates change daily.
 
 **Which brands are excluded at Ulta?**
 Dior was the only brand named in the terms read on December 1, 2026. Marketplace items are also excluded.

@@ -1,13 +1,13 @@
 ---
 title: Rakuten Best Buy cash back: does it work, and what is excluded?
 slug: rakuten-best-buy-cash-back-how-it-works
-description: Rakuten Best Buy cash back was up to 6% on December 5, 2026, set by brand: 6% on some lines, 1% on most general categories. Apple and consoles earn nothing.
+description: Rakuten Best Buy cash back was up to 6% on December 7, 2026, set by brand: 6% on some lines, 1% on most general categories. Apple and consoles earn nothing.
 topic: rakuten
 cta: rakuten
-checked: 2026-12-05
+checked: 2026-12-07
 ---
 
-On December 1, 2026, the morning after Cyber Monday, Rakuten showed up to 6% cash back at Best Buy, the same headline as on Cyber Monday and on every morning since November 25. The rate is set by category and brand, and many general categories earn 1%. Apple products, video game consoles, gift cards, services and warranties are excluded.
+On Monday, December 7, 2026, Rakuten showed up to 6% cash back at Best Buy, the same headline as on every morning since November 25, Cyber Monday included. The rate is set by category and brand, and many general categories earn 1%. Apple products, video game consoles, gift cards, services and warranties are excluded.
 
 This page is information, not financial advice. Rates change daily, so check the store page on Rakuten on the day you buy. For this morning's headline rate here and at other stores, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
@@ -123,7 +123,7 @@ The listing says cash back is added to the Rakuten account the same day. Online 
 ## Quick answers
 
 **What is the Rakuten Best Buy cash back rate today?**
-Up to 6% on December 1, 2026, the same as on Cyber Monday, with many general categories at 1%. Rates change daily.
+Up to 6% on December 7, 2026, the same as every day since November 25, with many general categories at 1%. Rates change daily.
 
 **Do Apple products earn cash back?**
 No. Apple products are on the excluded list, as are Beats headphones.

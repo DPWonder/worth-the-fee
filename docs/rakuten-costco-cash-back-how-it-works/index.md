@@ -2,12 +2,12 @@
 
 Source: https://itsworththefee.com/rakuten-costco-cash-back-how-it-works/
 Rate read from Rakuten: 2026-12-07
-Facts checked: 2026-11-24
+Facts checked: 2026-12-07
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
 On December 7, 2026, Rakuten's page for Costco showed no cash back (the same on all 10 days we read it since Nov 28). BeFrugal's page for Costco showed no cash back the same morning.
 
-No. On November 24, 2026, Rakuten's Costco page was labeled "Coupons Only" and showed no cash back rate. What still pays at Costco is Costco's own annual 2% Reward for Executive Members and the rewards on the card you pay with.
+No. On December 7, 2026, Rakuten showed no cash back rate at Costco, as on every day read since November 24, when its page was labeled "Coupons Only". What still pays at Costco is Costco's own annual 2% Reward for Executive Members and the rewards on the card you pay with.
 
 This page is information, not financial advice. Store listings change, so check the store page on Rakuten on the day you buy. For this morning's headline rates at stores that do pay, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
@@ -89,7 +89,7 @@ Rakuten lists Sam's Club with cash back, with its own tiers and a long exclusion
 ## Quick answers
 
 **Does Rakuten give cash back at Costco?**
-No. On November 24, 2026, Rakuten's Costco page showed "Coupons Only" and no cash back rate.
+No. On December 7, 2026, Rakuten showed no cash back rate at Costco, as every day read since November 24 (labeled "Coupons Only" that day).
 
 **Why does a rate appear on Rakuten's Costco Black Friday page?**
 The rates there are for other stores listed as similar to Costco. The Costco entry itself showed coupons only.

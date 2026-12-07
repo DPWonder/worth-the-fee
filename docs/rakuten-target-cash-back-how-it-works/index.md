@@ -2,12 +2,12 @@
 
 Source: https://itsworththefee.com/rakuten-target-cash-back-how-it-works/
 Rate read from Rakuten: 2026-12-07
-Facts checked: 2026-12-01
+Facts checked: 2026-12-07
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
 On December 7, 2026, Rakuten's page for Target showed 1% cash back (1 Membership Rewards point per dollar if your Rakuten account is set to Amex points; the same on all 14 days we read it since Nov 24). BeFrugal's page for Target showed 0.1% cash back the same morning.
 
-On December 1, 2026, the morning after Cyber Monday, Rakuten showed 1% cash back at Target, the same rate as on Cyber Monday, on Black Friday and on every morning since November 24. The 1% applies only to listed departments such as apparel, home, furniture, kitchen and beauty. Grocery, electronics, toys, gift cards and Drive Up orders earn nothing.
+On Monday, December 7, 2026, Rakuten showed 1% cash back at Target, the same rate as on every morning since November 24, Black Friday and Cyber Monday included. The 1% applies only to listed departments such as apparel, home, furniture, kitchen and beauty. Grocery, electronics, toys, gift cards and Drive Up orders earn nothing.
 
 This page is information, not financial advice. Rates change daily, so check the store page on Rakuten on the day you buy. For this morning's headline rate here and at other stores, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
@@ -93,7 +93,7 @@ The listing says cash back is added to the Rakuten account the same day. Online 
 ## Quick answers
 
 **What rate does Rakuten pay at Target?**
-1% on listed categories on December 1, 2026, the same as on Cyber Monday, Black Friday and November 24. Rates change daily.
+1% on listed categories on December 7, 2026, the same as every day since November 24, Black Friday and Cyber Monday included. Rates change daily.
 
 **Did Rakuten raise the Target rate for Black Friday or Cyber Monday?**
 No. Every morning reading from November 24 to December 1, 2026, was 1%.

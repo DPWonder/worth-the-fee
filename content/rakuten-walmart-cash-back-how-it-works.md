@@ -1,13 +1,13 @@
 ---
 title: Rakuten Walmart cash back: does it work, and what is excluded?
 slug: rakuten-walmart-cash-back-how-it-works
-description: Rakuten Walmart cash back: none on December 1, 2026, the seventh morning in a row, Cyber Monday included. A flat $5 offer was last shown on November 24.
+description: Rakuten Walmart cash back: none on December 7, 2026, as every morning since November 25, Cyber Monday included. A flat $5 offer was last shown on November 24.
 topic: rakuten
 cta: rakuten
-checked: 2026-12-01
+checked: 2026-12-07
 ---
 
-On December 1, 2026, the morning after Cyber Monday, Rakuten showed no cash back at Walmart, as it has on every morning since November 25, Black Friday and Cyber Monday included. On November 24 the same page showed a flat $5 on each of up to three eligible orders of $25 or more, not a percentage of the order. Under that offer, groceries, pharmacy items and orders placed in the Walmart app were excluded.
+On Monday, December 7, 2026, Rakuten showed no cash back at Walmart, as it has on every morning since November 25, Black Friday and Cyber Monday included. On November 24 the same page showed a flat $5 on each of up to three eligible orders of $25 or more, not a percentage of the order. Under that offer, groceries, pharmacy items and orders placed in the Walmart app were excluded.
 
 This page is information, not financial advice. Rates change daily, so check the store page on Rakuten on the day you buy. For this morning's headline rate here and at other stores, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
@@ -102,7 +102,7 @@ Shopping for a TV? Walmart showed no cash back on December 7, 2026; [these store
 ## Quick answers
 
 **Does Rakuten pay a percentage at Walmart?**
-No. On December 1, 2026, the page showed no cash back, as on Cyber Monday; on November 24 it was a flat $5 on each of up to three orders of $25 or more.
+No. On December 7, 2026, the page showed no cash back, as every day since November 25; on November 24 it was a flat $5 on each of up to three orders of $25 or more.
 
 **Do Walmart groceries earn Rakuten cash back?**
 No. Groceries were on the excluded list of the $5 offer, along with pharmacy, optical and Walmart+ memberships.
