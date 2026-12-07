@@ -1540,6 +1540,32 @@ HOLIDAY_SLUGS = {"rakuten-black-friday-cash-back-2026": "<h2>Exclusions</h2>",
                  "rakuten-cyber-monday-cash-back-2026": "<h2>How it differs from Black Friday</h2>"}
 
 
+def holiday_today_html():
+    """One line, rebuilt every day, for the holiday pages Bing Copilot cites most (owner 12-07: Copilot citations fell 153 -> 49
+    once Cyber Monday passed): Rakuten's promotions heading as read today and the highest rates read this morning."""
+    import csv
+    try:
+        rows = list(csv.DictReader(open(ROOT / "research" / "rakuten-rates.csv")))
+        ev = [r for r in csv.DictReader(open(ROOT / "research" / "rakuten-events.csv")) if r.get("headline")]
+    except Exception:
+        return ""
+    if not rows:
+        return ""
+    day = max(r["date"] for r in rows)
+    got = [(_pct(r["rate"]) or 0.0, r["store"], r["rate"]) for r in rows if r["date"] == day and "%" in r["rate"]]
+    if not got:
+        return ""
+    got.sort(key=lambda x: -x[0])
+    top = "; ".join(f"{html.escape(s)} {html.escape(rt)}" for _, s, rt in got[:6])
+    n10 = sum(1 for p, _, _ in got if p >= 10)
+    long = date.fromisoformat(day).strftime("%B %-d, %Y")
+    e = [r for r in ev if r["date"] == day]
+    head = f'Rakuten\'s promotions page is headed "{html.escape(e[-1]["headline"])}". ' if e else ""
+    return (f'<p><strong>Today, {long}:</strong> {head}The highest rates this site read this morning were {top}; '
+            f'{n10} of {len(got)} tracked stores were at 10% or more. Every store: '
+            f'<a href="{BASE}rakuten-cash-back-rates-today-by-store/">Rakuten rates today, by store</a>.</p>')
+
+
 def holiday_grid_html():
     """Every tracked store's headline rate on each day from Nov 24 to Nov 30, 2026, with a count of how many
     rose, fell or stayed. Built from research/rakuten-rates.csv, so it grows by itself each day through Cyber Monday."""
@@ -3353,6 +3379,8 @@ def build():
         hist = history_html(pg["slug"])
         if hist:
             body_html = body_html.replace("<h2>Quick answers</h2>", hist + "<h2>Quick answers</h2>", 1) if "<h2>Quick answers</h2>" in body_html else body_html + hist
+        if pg["slug"] in HOLIDAY_SLUGS:
+            answer_html += holiday_today_html()
         if pg["slug"] in HOLIDAY_SLUGS or pg["slug"] in ("rakuten-cash-back-rates-today-by-store", "when-do-rakuten-cash-back-rates-change"):
             answer_html += (f'<p><a href="{BASE}{HILO_PATH}">Which stores are at their highest Rakuten rate today, '
                             f'and which paid more earlier this week</a>.</p>')
