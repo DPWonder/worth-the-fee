@@ -76,6 +76,8 @@ A coupon or outlet price that beats the regular price by more than 2% is the lar
 - You plan to order by phone or chat with a sales agent.
 - You may return part of an HP order.
 
+Buying a TV too? [What a TV earns on Rakuten at Best Buy, LG, Samsung, Sony and Sam's Club](/rakuten-cash-back-on-tvs-best-buy-lg-samsung/), read December 7, 2026.
+
 ## Quick answers
 
 **Which of the three paid the most on a laptop?**

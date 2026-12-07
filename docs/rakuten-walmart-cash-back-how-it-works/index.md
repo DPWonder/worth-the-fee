@@ -97,6 +97,8 @@ Online purchases typically take 3 to 14 weeks to be confirmed, then are paid on 
 - You are counting on a Walmart order to trigger a welcome or referral bonus. It will not.
 - You do not want the browser extension. See [what the extension collects](/rakuten-browser-extension-safe-privacy/).
 
+Shopping for a TV? Walmart showed no cash back on December 7, 2026; [these stores paid 1% to 10% on a TV that day](/rakuten-cash-back-on-tvs-best-buy-lg-samsung/).
+
 ## Quick answers
 
 **Does Rakuten pay a percentage at Walmart?**

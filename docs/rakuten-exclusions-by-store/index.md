@@ -1,23 +1,23 @@
-# What is excluded from Rakuten cash back? Exclusions at 90 stores, read from Rakuten's own pages
+# What is excluded from Rakuten cash back? Exclusions at 93 stores, read from Rakuten's own pages
 
 Source: https://itsworththefee.com/rakuten-exclusions-by-store/
-Terms read through: 2026-12-06
+Terms read through: 2026-12-07
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-This site has read the Terms & Exclusions on Rakuten's own page for 90 stores, the newest on December 6, 2026. 67 of 90 stores' terms read mention gift cards; 62 of 90 stores' terms read say a coupon code not listed on Rakuten voids or may void the cash back; 3 of 90 stores' terms read limit cash back to new customers or to a first order or enrollment; 7 of 90 stores' terms read say purchases made in a named app earn nothing.
+This site has read the Terms & Exclusions on Rakuten's own page for 93 stores, the newest on December 7, 2026. 70 of 93 stores' terms read mention gift cards; 63 of 93 stores' terms read say a coupon code not listed on Rakuten voids or may void the cash back; 3 of 93 stores' terms read limit cash back to new customers or to a first order or enrollment; 7 of 93 stores' terms read say purchases made in a named app earn nothing.
 
 This page is information, not financial advice. Each line is this site's plain-word restatement of the Terms & Exclusions on the store's Rakuten page on the day shown. Terms change, and the list on Rakuten's page when the shopping trip is activated is the one that applies.
 
 ## The most common exclusions
 
-- 67 of 90 stores' terms read mention gift cards.
-- 62 of 90 stores' terms read say a coupon code not listed on Rakuten voids or may void the cash back.
-- 3 of 90 stores' terms read limit cash back to new customers or to a first order or enrollment.
-- 7 of 90 stores' terms read say purchases made in a named app earn nothing.
+- 70 of 93 stores' terms read mention gift cards.
+- 63 of 93 stores' terms read say a coupon code not listed on Rakuten voids or may void the cash back.
+- 3 of 93 stores' terms read limit cash back to new customers or to a first order or enrollment.
+- 7 of 93 stores' terms read say purchases made in a named app earn nothing.
 
 ## Exclusions by store
 
-The 90 stores in alphabetical order, each with the day its terms were read and one line from them. A store name that is a link opens that store's page on this site, which carries the full list read.
+The 93 stores in alphabetical order, each with the day its terms were read and one line from them. A store name that is a link opens that store's page on this site, which carries the full list read.
 
 | Store | Read on | What earns nothing |
 |---|---|---|
@@ -27,6 +27,7 @@ The 90 stores in alphabetical order, each with the day its terms were read and o
 | AliExpress | Dec 2 | Bulk, wholesale and reseller orders and gift cards earn nothing. |
 | Backcountry | Dec 4 | Bikes, frames, gift cards, Gearhead-placed orders and five named bike brands earn nothing. |
 | Bass Pro Shops | Dec 5 | Gift cards, firearms and ammunition, boating centers, resorts and business orders earn nothing. |
+| Belk | Dec 7 | PlayStation 5 consoles, Conn's and gift cards earn nothing. |
 | Best Buy | Dec 2 | Apple products, laptops, desktops and game consoles earn nothing. |
 | Blue Apron | Dec 2 | Cash back is for first-time orders only, one per member. |
 | Bluemercury | Dec 2 | Gift cards, samples, bulk purchases and employee-discount orders earn nothing. |
@@ -56,6 +57,7 @@ The 90 stores in alphabetical order, each with the day its terms were read and o
 | Hey Dude | Dec 2 | Gift cards and orders treated as for resale earn nothing. |
 | Hoka | Dec 4 | Buying or paying with gift cards and e-gift cards earns nothing. |
 | Hollister | Dec 4 | Gift cards and anything paid for with a gift card earn nothing. |
+| HSN | Dec 7 | Gift cards, services, protection plans, warranties and orders for resale earn nothing. |
 | iHerb | Dec 6 | Orders placed in the iHerb app or with a customer referral code earn nothing. |
 | IHG | Dec 2 | Rooms paid with points and special negotiated rates earn nothing, and a change made at the hotel voids it. |
 | JD Sports | Dec 3 | Jordan, Dunk, new releases, gift cards and app orders earn nothing. |
@@ -64,6 +66,7 @@ The 90 stores in alphabetical order, each with the day its terms were read and o
 | Kay Jewelers | Dec 2 | Gold Exchange, credit applications and gift cards earn nothing. |
 | Keen | Dec 2 | Gift cards, shipping costs and employee orders earn nothing. |
 | L'Occitane | Dec 2 | Gift cards and gifts with purchase earn nothing, and a subscription earns on its first payment only. |
+| L.L.Bean | Dec 7 | Gift cards, the part paid with rewards and personalization fees earn nothing. |
 | LEGO | Dec 4 | LEGOLAND tickets, BrickLink items and gift cards earn nothing. |
 | LensCrafters | Dec 2 | A coupon code not listed on Rakuten may void the cash back. |
 | LG | Dec 2 | Projectors, air conditioners, soundbars, non-LG products and orders outside LG's US site earn nothing. |
@@ -114,11 +117,11 @@ The 90 stores in alphabetical order, each with the day its terms were read and o
 
 ## Do gift cards earn Rakuten cash back?
 
-It depends on the store, and the store's page on Rakuten states it under Terms & Exclusions. As of December 6, 2026, 67 of 90 stores' terms read mention gift cards.
+It depends on the store, and the store's page on Rakuten states it under Terms & Exclusions. As of December 7, 2026, 70 of 93 stores' terms read mention gift cards.
 
 ## Does using a coupon code void Rakuten cash back?
 
-It depends on the store, and the store's page on Rakuten states it under Terms & Exclusions. As of December 6, 2026, 62 of 90 stores' terms read say a coupon code not listed on Rakuten voids or may void the cash back.
+It depends on the store, and the store's page on Rakuten states it under Terms & Exclusions. As of December 7, 2026, 63 of 93 stores' terms read say a coupon code not listed on Rakuten voids or may void the cash back.
 
 ## Where does Rakuten list a store's exclusions?
 

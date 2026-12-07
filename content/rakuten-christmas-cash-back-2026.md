@@ -1,13 +1,13 @@
 ---
 title: Rakuten Christmas cash back 2026: which stores are up?
 slug: rakuten-christmas-cash-back-2026
-description: Read December 6, 2026: no Christmas event, Triple Cash Back still on. iHerb rose to 20% overnight, Columbia fell back to 2%. Christmas is Friday, December 25.
+description: Read December 7, 2026: no Christmas event, and Triple Cash Back is gone. 78 stores rose overnight, led by AliExpress at 18%.
 topic: rakuten
 cta: rakuten
-checked: 2026-12-06
+checked: 2026-12-07
 ---
 
-As of December 6, 2026, Rakuten has not announced a Christmas cash back event: rakuten.com/christmas still returns "page not found". Triple Cash Back is still running: Rakuten's promotions page is headed "Triple Cash Back" that morning, with 27 stores at exactly three times their usual rate, and December 6 is iHerb's Big Deal Reveal day at 20% (was 2%). Of the 417 stores this site read with a percentage rate on both December 5 and December 6, 6 rose overnight, led by iHerb (2% to 20%), and 4 fell, led by Columbia (22% back to 2% after its reveal day).
+As of the morning of December 7, 2026, Rakuten has not announced a Christmas cash back event: rakuten.com/christmas still returns "page not found", and the words "Triple Cash Back" are gone from Rakuten's promotions page, which had carried them on December 5 and 6. Even so, it was a busy morning for rates: of the 417 stores this site read with a percentage rate on both December 6 and December 7, 78 rose overnight and 22 fell. The largest rises were AliExpress (2% to 18%), Neiman Marcus and Bergdorf Goodman (2% to up to 15%), Skechers (3% to 15%), Stuart Weitzman (4% to 15%) and Sam's Club (1% to 10%); iHerb fell from its reveal-day 20% to 10%. That morning 75 tracked stores read 10% or "up to 10%", against 8 on December 6 and 7 on December 5, among them Macy's, Saks Fifth Avenue, Dyson, Zappos, UGG, LEGO, Kay Jewelers and Zales; Rakuten's home and promotions pages gave no event name for it. Today's highest rates: [Rakuten stores at their highest rate today](/rakuten-stores-at-highest-rate-today/).
 
 **Remind me before the last shopping days:** add [Free Shipping Day, December 14](/remind-free-shipping-day-2026.ics) or [Super Saturday, December 19](/remind-super-saturday-2026.ics) to your calendar. Each is a calendar file with one 9 AM reminder that opens that day's page. No email or sign-up.
 
@@ -15,14 +15,36 @@ This page is read again each day until Christmas, with the date of each reading.
 
 This page is information, not financial advice. Rates change daily; the rate on the store's Rakuten page when you buy is the one that counts.
 
-## What Rakuten's pages show on December 6, 2026
+## What Rakuten's pages show on December 7, 2026
 
-- **Christmas event:** not announced. rakuten.com/christmas returned Rakuten's "page not found" page again on December 5 and December 6, and no Christmas offer appeared on the home page or the promotions page. **Not confirmed:** whether Rakuten will run a Christmas event this year.
+- **Christmas event:** not announced. rakuten.com/christmas returned Rakuten's "page not found" page on December 5, 6 and 7, and no Christmas offer appeared on the home page or the promotions page. **Not confirmed:** whether Rakuten will run a Christmas event this year.
 - **Holiday Gifts page:** Rakuten's seasonal "Holiday Gifts" page lists gift picks at the day's rates, such as kate spade outlet at 17% (was 2%), Foot Locker at 9% (was 3%) and Carter's at 6% (was 2%) on December 5. It names no event or end date.
 - **Holiday Big Deal Reveal, Part 2:** Rakuten's blog lists one brand a day from December 2 to 6: Neiman Marcus up to 20%, Under Armour 20%, LEGO up to 20% on December 4, Columbia 22% on December 5 and iHerb 20% on December 6. Details: [the Big Deal Reveal, one brand a day](/rakuten-holiday-big-deal-reveal-part-2-2026/).
-- **Triple Cash Back:** on December 6 the promotions page was still headed "Triple Cash Back"; its store tiles that morning showed 38 stores with a "was" rate, 27 at exactly three times it, led by iHerb 20% (was 2%), NOBULL 18% (was 6%) and kate spade outlet 17% (was 2%). On December 5 Rakuten's promotions page was headed "Triple Cash Back stores" (on December 4 it read "Extra Cash Back stores"). It listed 60 raised stores, 42 of them at exactly three times the usual rate. No end date was shown. Details: [Rakuten Triple Cash Back, December 2026](/rakuten-triple-cash-back-december-2026/).
+- **Triple Cash Back:** on December 7 the promotions page no longer carried the words "Triple Cash Back"; its headings read "Featured daily deals and coupons". On December 6 it was still headed "Triple Cash Back", with 38 stores showing a "was" rate, 27 at exactly three times it, led by iHerb 20% (was 2%), NOBULL 18% (was 6%) and kate spade outlet 17% (was 2%). On December 5 it read "Triple Cash Back stores" and on December 4 "Extra Cash Back stores".
 
-## Stores whose Rakuten rate changed, December 5 to December 6
+## Stores whose Rakuten rate changed, December 6 to December 7
+
+Read early on December 7 and compared with the December 6 reading: of 417 stores with a percentage rate both mornings, 78 rose, 22 fell and 317 did not change. The largest moves each way:
+
+| Store | December 6 | December 7 |
+|---|---|---|
+| NordVPN | 20% | 100% |
+| McAfee | 30% | 95% |
+| AliExpress | 2% | 18% |
+| Neiman Marcus | 2% | Up to 15% |
+| Bergdorf Goodman | 2% | Up to 15% |
+| Skechers | 3% | 15% |
+| Stuart Weitzman | 4% | 15% |
+| Sam's Club | 1% | 10% |
+| iHerb | 20% | 10% |
+| Bloomingdale's | 10% | 2% |
+| Michael Kors | 10% | 2% |
+| Mixbook | 12% | 4% |
+| Solo Stove | 10.5% | 3.5% |
+
+NordVPN and McAfee sell software subscriptions; what their rate applies to is set on their own Rakuten pages. Sam's Club's 10% also covers TVs that day; see [what a TV earns on Rakuten, store by store](/rakuten-cash-back-on-tvs-best-buy-lg-samsung/).
+
+## Stores whose Rakuten rate changed, December 5 to December 6 (kept as a record)
 
 Read early on December 6 and compared with the December 5 reading: of 417 stores with a percentage rate both mornings, 6 rose, 4 fell and 407 did not change.
 
@@ -104,10 +126,10 @@ Rakuten's help center says online cash back typically takes 3 to 14 weeks to be 
 ## Quick answers
 
 **Is Rakuten doing a Christmas cash back event in 2026?**
-Not announced as of December 6, 2026. Running instead: Triple Cash Back (27 stores at exactly 3x on its page on December 6) and the Holiday Big Deal Reveal, Part 2, which ends with iHerb at 20% on December 6.
+Not announced as of December 7, 2026, and the Triple Cash Back heading was gone from Rakuten's promotions page that morning. The Holiday Big Deal Reveal, Part 2 ended with iHerb on December 6.
 
-**Which Rakuten stores went up on December 6, 2026?**
-6 tracked stores, led by iHerb (20%), Kate Spade (15%), Bloomingdale's and Men's Wearhouse (10%), against the December 5 reading.
+**Which Rakuten stores went up on December 7, 2026?**
+78 tracked stores against the December 6 reading, led by AliExpress (18%), Neiman Marcus, Bergdorf Goodman, Skechers and Stuart Weitzman (15%) and Sam's Club (10%).
 
 **When should I ship Christmas gifts by USPS?**
 USPS recommends December 17 for Ground Advantage, December 18 for Priority Mail and December 19 for Priority Mail Express, within the lower 48 states.

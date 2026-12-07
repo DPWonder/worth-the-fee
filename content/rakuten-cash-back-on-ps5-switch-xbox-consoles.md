@@ -45,6 +45,8 @@ The game and controller rows assume PlayStation Direct pays its 1% on them; its 
 
 Store by store: [Rakuten at Best Buy](/rakuten-best-buy-cash-back-how-it-works/), [at Target](/rakuten-target-cash-back-how-it-works/), [at GameStop](/rakuten-gamestop-cash-back-how-it-works/), [at Walmart](/rakuten-walmart-cash-back-how-it-works/). Other gifts: [AirPods, iPad and Apple gifts](/rakuten-cash-back-on-airpods-ipad-apple-gifts/), [Dyson Airwrap](/rakuten-dyson-airwrap-cash-back-which-store/), [Ray-Ban and Oakley Meta glasses](/rakuten-ray-ban-oakley-meta-glasses-cash-back/).
 
+A TV does earn: [what a TV earns on Rakuten at Best Buy, LG, Samsung, Sony and Sam's Club](/rakuten-cash-back-on-tvs-best-buy-lg-samsung/), read December 7, 2026.
+
 ## Quick answers
 
 **Does a PS5 earn Rakuten cash back?**

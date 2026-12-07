@@ -1,10 +1,10 @@
 # Rakuten Green Monday cash back 2026: is there a boost on December 14?
 
 Source: https://itsworththefee.com/rakuten-green-monday-cash-back-2026/
-Facts checked: 2026-12-06
+Facts checked: 2026-12-07
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-Green Monday 2026 is Monday, December 14, and as of the morning of December 6, 2026, Rakuten has not announced Green Monday rates for this year. Its Green Monday page (rakuten.com/green-monday) now carries the line "Green Monday is coming soon!" above its deals but still shows its 2024 title, no 2026 date, no store count and no end time. The rates on it are the day's raised rates, such as adidas up to 8% (was 2%), Chewy 6% (was 2%) and HSN 6% (was 2%).
+Green Monday 2026 is Monday, December 14, and as of the morning of December 7, 2026, Rakuten has not announced Green Monday rates for this year. Its Green Monday page (rakuten.com/green-monday) now carries the line "Green Monday is coming soon!" above its deals but still shows its 2024 title, no 2026 date, no store count and no end time. The rates on it are the day's raised rates, such as adidas up to 8% (was 2%), Chewy 6% (was 2%) and HSN 6% (was 2%).
 
 This page is read again each morning until December 14, with the date of each reading. Today's rates at every store: [is Rakuten having a sale today](/is-rakuten-having-a-sale-today/) and [Rakuten cash back rates today, by store](/rakuten-cash-back-rates-today-by-store/). Running now: [Rakuten's holiday Big Deal Reveal, one brand a day](/rakuten-holiday-big-deal-reveal-part-2-2026/).
 
@@ -39,6 +39,8 @@ Read signed out at about 6:30 AM Pacific. "Was" is Rakuten's label for the usual
 
 Read again early on December 6, 2026: the page still says "Green Monday is coming soon!" and lists the same twelve stores at the same rates as on December 5 (Sam's Club still not listed). On December 5, three stores rose overnight (adidas, Chewy, HSN) and two fell (LG Electronics from 10% to 5%, Celebrity Cruises from 4% to 2%). These are the day's ordinary raised rates, not a Green Monday event: Rakuten's page labels none of them as Green Monday rates.
 
+Read again early on December 7, 2026: the page still says "Green Monday is coming soon!" and its title still reads "Green Monday 2024 Deals". Its deal tiles that morning named Lowe's, Sam's Club, Shutterfly, Athleta, Walgreens and Jared Jewelers. This site's own reading of their Rakuten store pages that morning: Sam's Club 10% (1% on December 6), Walgreens 10% (2%), Jared 10% (6%), Lowe's 1%, Shutterfly 2% and Athleta 2%. Of the stores in the table above, HSN, LG, Crocs and The North Face read 10% and Mattress Firm up to 10%, while Chewy fell back to 2%. 75 tracked stores read 10% or "up to 10%" on December 7, against 8 the day before; Rakuten's pages labeled none of it Green Monday.
+
 ## Is another cash back site paying more at these stores?
 
 Rakuten, BeFrugal and Capital One Shopping are read each morning for 100 stores: [which cash back site pays most at each store today](/which-cash-back-site-pays-most-today/). One purchase earns on one site only, the one you start from.
@@ -53,7 +55,7 @@ A new member who joins through a referral link and spends the amount Rakuten's o
 Monday, December 14, 2026, the second Monday of December.
 
 **Is Rakuten doing double cash back on Green Monday 2026?**
-Not announced as of December 6, 2026. Rakuten's Green Monday page now says "Green Monday is coming soon!" but shows no 2026 rates; this page is re-read each morning until December 14.
+Not announced as of December 7, 2026. Rakuten's Green Monday page still says "Green Monday is coming soon!" but shows no 2026 rates; this page is re-read each morning until December 14.
 
 **Do I need to do anything different to earn on Green Monday?**
 No. Earning works as on any other day: start from the store's Rakuten page or the Rakuten button, and the rate shown when you buy is the one that counts.

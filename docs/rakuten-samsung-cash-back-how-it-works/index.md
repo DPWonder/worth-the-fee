@@ -87,6 +87,8 @@ The Samsung page says cash back is added to a Rakuten account within one week. I
 - You are buying memory, Samsung Care+ or gift cards.
 - You buy for a business or to resell.
 
+On December 7, 2026, Samsung TVs earned 1% on Samsung's own store against 10% for LG TVs at LG's store: [what a TV earns on Rakuten, store by store](/rakuten-cash-back-on-tvs-best-buy-lg-samsung/).
+
 ## Quick answers
 
 **What rate does Rakuten pay at Samsung.com?**
