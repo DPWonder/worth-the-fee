@@ -59,6 +59,8 @@ Rakuten's refer-a-friend page, read December 6, 2026, offered a new member $50 a
 
 Store by store: [Rakuten at Dyson](/rakuten-dyson-cash-back-how-it-works/), and the Airwrap on its own: [which store pays most on a Dyson Airwrap](/rakuten-dyson-airwrap-cash-back-which-store/). Other big gifts: [TVs](/rakuten-cash-back-on-tvs-best-buy-lg-samsung/), [laptops](/rakuten-laptop-cash-back-dell-hp-lenovo/), [game consoles](/rakuten-cash-back-on-ps5-switch-xbox-consoles/).
 
+More gifts, read December 7, 2026: [a Stanley cup at 10% today, or YETI](/rakuten-stanley-cup-cash-back-vs-yeti/), [a KitchenAid mixer and kitchen gifts](/rakuten-kitchenaid-mixer-cash-back-kitchen-gifts/), [an Apple Watch, Garmin or Galaxy Watch](/rakuten-smartwatch-cash-back-apple-watch-garmin-samsung/).
+
 ## Quick answers
 
 **Does a Dyson vacuum earn Rakuten cash back?**

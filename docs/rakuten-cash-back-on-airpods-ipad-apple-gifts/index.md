@@ -45,6 +45,8 @@ For a bigger gift: [what a TV earns on Rakuten, store by store](/rakuten-cash-ba
 
 A vacuum earns more today: [Dyson and iRobot at 10% on Rakuten, Shark at 2%](/rakuten-vacuum-cash-back-dyson-irobot-shark/), read December 7, 2026.
 
+More gifts, read December 7, 2026: [a Stanley cup at 10% today, or YETI](/rakuten-stanley-cup-cash-back-vs-yeti/), [a KitchenAid mixer and kitchen gifts](/rakuten-kitchenaid-mixer-cash-back-kitchen-gifts/), [an Apple Watch, Garmin or Galaxy Watch](/rakuten-smartwatch-cash-back-apple-watch-garmin-samsung/).
+
 ## Quick answers
 
 **Do AirPods earn Rakuten cash back?**
