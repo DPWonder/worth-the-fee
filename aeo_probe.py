@@ -123,17 +123,22 @@ def bing(q):
     return domains_in_order(cites), len(blocks)
 
 
+BRAVE_MAX = 5  # Brave answers this Mac for about 6 questions, then 429 (engine desk, 2026-12-07): ask 5 a run, rotating
+
+
 def brave(q):
-    for wait in (0, 45):  # Brave answers 429 when asked too fast: wait and ask once more
-        time.sleep(wait)
-        try:
-            page = fetch("https://search.brave.com/search?" + urllib.parse.urlencode({"q": q, "source": "web"}))
-            break
-        except urllib.error.HTTPError as e:
-            if e.code != 429 or wait == 45:
-                raise
-    hrefs = re.findall(r'<a href="(https?://[^"]+)"', page)
-    return domains_in_order(hrefs)[:20], len(hrefs)
+    """Brave's results live in the page's data as type:"search_result" ... meta_url:{... hostname:"..."}. The old reader
+    took <a href> links, which on Brave are mostly the footer (hackerone.com, status.brave.app), so it missed real
+    results (found 2026-12-07: it saw 1 of our 4 first-page results)."""
+    page = fetch("https://search.brave.com/search?" + urllib.parse.urlencode({"q": q, "source": "web"}))
+    res = []
+    for m in re.finditer(r'type:"search_result",subtype:"[^"]*".{0,200}?meta_url:\{[^}]*?hostname:"([^"]+)"', page, re.S):
+        host = m.group(1).lower().removeprefix("www.")
+        block = page[max(0, m.start() - 3000):m.end() + 3000]
+        found = [x for x in re.findall(r'https://(?:www\.)?' + re.escape(host) + r'/[^"\\\s]*', block)
+                 if "/og/" not in x and not re.search(r'\.(png|jpe?g|webp|gif|svg|ico)$', x)]
+        res.append((host, found[0] if found else "https://" + host + "/"))
+    return res[:20], len(res)
 
 
 def position(results):
@@ -154,6 +159,8 @@ def main():
     qs = [l.strip() for l in open(QUERIES) if l.strip() and not l.startswith("#")]
     ctrl = controls(rows_all, today)
     new, brave_fails = [], 0
+    start = date.today().toordinal() * BRAVE_MAX % max(1, len(qs))  # a different 5 questions each day
+    brave_today = {qs[(start + k) % len(qs)] for k in range(min(BRAVE_MAX, len(qs)))}
     bing_ok = bing_sees_us(ctrl)
     if not bing_ok:
         print("bing: BLIND (control questions " + "; ".join(ctrl) + " not shown after 3 tries); Bing rows left blank, not 0")
@@ -162,7 +169,9 @@ def main():
         for name, fn in (("bing", bing), ("brave", brave)):
             if name == "bing" and not bing_ok:
                 new.append({"date": today, "engine": name, "query": q, "position": "", "url": "unreadable: bing blind (controls not shown)"}); continue
-            if name == "brave" and brave_fails >= 3:  # Brave is refusing today: record blank and keep the run short
+            if name == "brave" and q not in brave_today:
+                new.append({"date": today, "engine": name, "query": q, "position": "", "url": "not asked today (5 a day, rotating)"}); continue
+            if name == "brave" and brave_fails >= 1:  # one 429 and Brave is refusing for the rest of the run
                 new.append({"date": today, "engine": name, "query": q, "position": "", "url": "skipped: brave refusing"}); continue
             try:
                 res, n = fn(q)
@@ -176,7 +185,7 @@ def main():
             new.append(row)
             if name == "bing":
                 since_check.append((row, q))
-            time.sleep(random.uniform(12, 18) if name == "brave" else random.uniform(2.5, 5))
+            time.sleep(random.uniform(40, 65) if name == "brave" else random.uniform(2.5, 5))
         if bing_ok and ctrl and since_check and (len(since_check) >= 12 or i == len(qs) - 1):
             seen = 1 if any(r["position"] not in ("", 0) for r, _ in since_check) else bing_sees_us(ctrl)
             if seen != 1:  # Bing was blind for this stretch: read it again if it came back, else leave it blank
