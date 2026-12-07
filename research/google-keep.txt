@@ -139,3 +139,14 @@ rakuten-vs-topcashback-vs-capital-one-shopping
 using-points
 when-do-rakuten-cash-back-rates-change
 which-cash-back-site-pays-most-at-under-armour
+# Google desk 2026-12-07: the answer pages the Google desk asks Google to index (google-targets.txt). Two of them (the hub and
+# is-rakuten-having-a-sale-today) were missing from sitemap.xml, and five more were in it only as pages under 7 days old.
+is-the-rakuten-50-bonus-real
+rakuten-welcome-bonus-vs-referral-bonus
+is-rakuten-having-a-sale-today
+which-cash-back-site-pays-most-today
+is-befrugal-legit
+is-capital-one-shopping-worth-it
+are-cash-back-sites-worth-it
+rakuten-cash-back-on-ps5-switch-xbox-consoles
+when-does-the-rakuten-50-bonus-offer-end
