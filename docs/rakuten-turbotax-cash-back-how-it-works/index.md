@@ -2,12 +2,12 @@
 
 Source: https://itsworththefee.com/rakuten-turbotax-cash-back-how-it-works/
 Rate read from Rakuten: 2026-12-07
-Facts checked: 2026-11-25
+Facts checked: 2026-12-07
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
 On December 7, 2026, Rakuten's page for TurboTax showed 5% cash back (5 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the same on all 14 days we read it since Nov 24). BeFrugal's page for TurboTax showed 15% cash back the same morning.
 
-Yes, but only on paid online federal filings. On November 25, 2026, Rakuten's TurboTax page showed 5% cash back on three kinds of online federal filing. State filings, free filings and downloadable or CD software earn nothing, and the return must be filed within 7 days of the click.
+Yes, but only on paid online federal filings. On Monday, December 7, 2026, Rakuten's TurboTax page showed 5% cash back, the same as on every morning since November 24. On November 25, 2026, the 5% covered three kinds of online federal filing. State filings, free filings and downloadable or CD software earn nothing, and the return must be filed within 7 days of the click.
 
 This page is information, not financial advice. Rates change daily, so check the store page on Rakuten on the day you buy. For this morning's headline rate at other stores, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
@@ -90,7 +90,7 @@ The posting line says cash back is added to the Rakuten account "within one week
 ## Quick answers
 
 **What rate does Rakuten pay at TurboTax?**
-5% on November 25, 2026, on paid online federal filings. Rates change daily.
+5% on December 7, 2026, the same as every morning since November 24, on paid online federal filings. Rates change daily.
 
 **Does the state return earn cash back?**
 No. State filings are excluded, along with free filings and audit defense.

@@ -2,12 +2,12 @@
 
 Source: https://itsworththefee.com/rakuten-hotels-com-cash-back-how-it-works/
 Rate read from Rakuten: 2026-12-07
-Facts checked: 2026-11-25
+Facts checked: 2026-12-07
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
 On December 7, 2026, Rakuten's page for Hotels.com showed up to 3% cash back (up to 3 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the lowest of our 13 daily readings since Nov 25). BeFrugal's page for Hotels.com showed up to 9% cash back the same morning.
 
-Yes. On November 25, 2026, Rakuten's Hotels.com page showed up to 3% cash back: 3% on hotel bookings and 1% on cars, raised from a base of 1%. The biggest limit is coupon codes: the terms say cash back is not available when a coupon code is used, and it is credited only for completed hotel stays.
+Yes. On Monday, December 7, 2026, Rakuten's Hotels.com page showed up to 3% cash back, the same as on every morning since December 2, after up to 15% on Cyber Monday and up to 10% on December 1. On November 25, 2026, the same up to 3% was 3% on hotel bookings and 1% on cars, raised from a base of 1%. The biggest limit is coupon codes: the terms say cash back is not available when a coupon code is used, and it is credited only for completed hotel stays.
 
 This page is information, not financial advice. Rates change daily, so check the store page on Rakuten on the day you buy. For this morning's headline rate at other stores, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
@@ -69,7 +69,7 @@ The page says cash back is added to the Rakuten account within 3 months after tr
 ## Quick answers
 
 **What rate does Rakuten pay at Hotels.com?**
-Up to 3% on November 25, 2026: 3% on hotel bookings and 1% on cars. Rates change daily.
+Up to 3% on December 7, 2026, the same as every morning since December 2. On November 25 that was 3% on hotel bookings and 1% on cars. Rates change daily.
 
 **Can you use a coupon code and still get cash back?**
 No. The terms say cash back is not available when a coupon code is used.

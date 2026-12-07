@@ -4,7 +4,7 @@ slug: rakuten-avis-cash-back-how-it-works
 description: 5%, was 2.5%, on December 4, 2026. Rentals picked up in Alaska or outside the U.S. and Canada, and Avis Worldwide Discount rentals, earn nothing.
 topic: rakuten
 cta: rakuten
-checked: 2026-12-04
+checked: 2026-12-07
 ---
 
 Yes. On December 4, 2026, Rakuten's Avis page showed 5% cash back, marked "was 2.5%", after eleven morning readings of 2.5% from November 24 to December 3. Rentals picked up in Alaska, rentals outside the U.S. and Canada and rentals that use the Avis Worldwide Discount earn nothing, and cash back posts only after the travel is completed.
@@ -82,7 +82,7 @@ Round examples, not prices from the page.
 ## Quick answers
 
 **What rate does Rakuten pay at Avis?**
-2.5% on November 25, 2026, with no raised rate shown. Rates change daily.
+5% on December 7, 2026, the same as every morning since December 4. It was 2.5% from November 24 to December 3. Rates change daily.
 
 **Do rentals outside the United States earn cash back?**
 Rentals in Canada do. Rentals outside the U.S. and Canada, and pickups in Alaska, earn nothing.

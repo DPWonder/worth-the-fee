@@ -1,13 +1,13 @@
 ---
 title: Rakuten Dick's Sporting Goods cash back: does it work, and what is excluded?
 slug: rakuten-dicks-sporting-goods-cash-back-how-it-works
-description: Yes: 9% on November 22, 2026 (usual rate 2%). Gift cards, warranties, services, three brands and bulk orders are excluded.
+description: Yes: 2% on December 7, 2026, as every morning since Nov 28 (12% on Black Friday). Gift cards, warranties, services, three brands and bulk orders are excluded.
 topic: rakuten
 cta: rakuten
-checked: 2026-11-22
+checked: 2026-12-07
 ---
 
-Yes. On November 22, 2026, Rakuten's Dick's Sporting Goods page showed 9% cash back, raised from a usual 2%. Gift cards, extended warranties, services, three named brands, the part of an order paid with rewards and bulk orders are excluded.
+Yes. On Monday, December 7, 2026, Rakuten's Dick's Sporting Goods page showed 2% cash back, the same as on every morning since November 28; it was 12% on Black Friday, November 27. On November 22, 2026, it showed 9%, raised from a usual 2%. Gift cards, extended warranties, services, three named brands, the part of an order paid with rewards and bulk orders are excluded.
 
 This page is information, not financial advice. Rates change daily, so check the store page on Rakuten on the day you buy. For this morning's headline rate here and at other stores, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
@@ -76,7 +76,7 @@ The page says cash back is added to the Rakuten account the same day, as pending
 ## Quick answers
 
 **What rate does Rakuten pay at Dick's Sporting Goods?**
-9% on November 22, 2026, against a usual 2%. Rates change daily.
+2% on December 7, 2026, the same as every morning since November 28. It was 12% on Black Friday and 9% on November 22. Rates change daily.
 
 **Do ScoreCard points still count?**
 The page says points and cash back can be earned together. The portion paid with rewards earns no cash back.

@@ -1,13 +1,13 @@
 ---
 title: "Rakuten DoorDash cash back: does it work, and what is excluded?"
 slug: rakuten-doordash-cash-back-how-it-works
-description: No cash back on DoorDash orders as of November 26, 2026. Rakuten's page reads "No Cash Back". Grubhub showed up to 4% and Instacart 1% that day.
+description: No cash back on DoorDash orders as of December 7, 2026. Rakuten's page reads "No Cash Back". Grubhub showed up to 4% and Instacart 1% that day.
 topic: rakuten
 cta: rakuten
-checked: 2026-11-26
+checked: 2026-12-07
 ---
 
-No, not as of November 26, 2026. Rakuten's DoorDash page carries the label "No Cash Back", with no rate, no terms and no button to start a shopping trip. Food and grocery orders on DoorDash earn $0 through Rakuten; what does work is Rakuten's listings for Grubhub and Instacart, and the DoorDash benefits attached to some credit cards.
+No, not as of Monday, December 7, 2026, the same as on every morning this site has read it since November 24. Rakuten's DoorDash page carries the label "No Cash Back", with no rate, no terms and no button to start a shopping trip. Food and grocery orders on DoorDash earn $0 through Rakuten; what does work is Rakuten's listings for Grubhub and Instacart, and the DoorDash benefits attached to some credit cards.
 
 This page is information, not financial advice. Rakuten's listings change, so check the store page on the day you order. For this morning's rates at stores that do pay, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
@@ -76,7 +76,7 @@ The Instacart sum assumes the full $60 is eligible groceries; fees, tax and tip 
 ## Quick answers
 
 **Does Rakuten pay cash back on DoorDash orders?**
-No. On November 26, 2026, Rakuten's DoorDash page showed "No Cash Back" and no terms.
+No. On December 7, 2026, Rakuten's DoorDash page showed no cash back, as on every morning since November 24. On November 26 it read "No Cash Back" with no terms.
 
 **What is the $15 DoorDash offer on Rakuten?**
 It is on the DoorDash Driver page. It pays after a new driver account completes its first delivery.

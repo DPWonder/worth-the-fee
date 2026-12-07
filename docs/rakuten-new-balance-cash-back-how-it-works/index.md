@@ -2,12 +2,12 @@
 
 Source: https://itsworththefee.com/rakuten-new-balance-cash-back-how-it-works/
 Rate read from Rakuten: 2026-12-07
-Facts checked: 2026-11-25
+Facts checked: 2026-12-07
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
 On December 7, 2026, Rakuten's page for New Balance showed 10% cash back (10 Membership Rewards points per dollar if your Rakuten account is set to Amex points; our 14 daily readings since Nov 24 range from 3% to 15%). BeFrugal's page for New Balance showed 7% cash back the same morning.
 
-Yes. On November 25, 2026, Rakuten's New Balance page showed 9% cash back, with a "was 3%" label. Limited releases and collaborations earn nothing, and neither do gift card purchases, gift card redemptions or orders judged to be for reselling.
+Yes. On Monday, December 7, 2026, Rakuten's New Balance page showed 10% cash back, up from 3% on December 2 to 6. On November 25, 2026, it showed 9%, with a "was 3%" label. Limited releases and collaborations earn nothing, and neither do gift card purchases, gift card redemptions or orders judged to be for reselling.
 
 This page is information, not financial advice. Rates change daily, so check the store page on Rakuten on the day you buy. For this morning's headline rate at other stores, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
@@ -73,7 +73,7 @@ The posting line says cash back is added to the Rakuten account "today". Payment
 ## Quick answers
 
 **What rate does Rakuten pay at New Balance?**
-9% on November 25, 2026, with a "was 3%" label. Rates change daily.
+10% on December 7, 2026, up from 3% on December 2 to 6. It was 9% on November 25, with a "was 3%" label. Rates change daily.
 
 **Do limited releases earn cash back?**
 No. The terms list Limited Releases and Collaborations as earning nothing.

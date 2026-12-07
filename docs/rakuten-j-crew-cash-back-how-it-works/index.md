@@ -2,12 +2,12 @@
 
 Source: https://itsworththefee.com/rakuten-j-crew-cash-back-how-it-works/
 Rate read from Rakuten: 2026-12-07
-Facts checked: 2026-11-25
+Facts checked: 2026-12-07
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
 On December 7, 2026, Rakuten's page for J.Crew showed 2% cash back (2 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the lowest of our 14 daily readings since Nov 24). BeFrugal's page for J.Crew showed 8.1% cash back the same morning.
 
-Yes, Rakuten pays cash back at J.Crew. On November 25, 2026, Rakuten's J.Crew page showed 2% cash back, with no raised rate two days before Black Friday. Gift cards, gift wrapping, monogramming and "critters" earn nothing, and an order that uses a 6-digit numeric coupon code earns nothing.
+Yes, Rakuten pays cash back at J.Crew. On Monday, December 7, 2026, Rakuten's J.Crew page showed 2% cash back, the same as on every morning since November 25, when it showed no raised rate two days before Black Friday. On November 24 it showed 10%. Gift cards, gift wrapping, monogramming and "critters" earn nothing, and an order that uses a 6-digit numeric coupon code earns nothing.
 
 This page is information, not financial advice. Rates change daily, so check the store page on Rakuten on the day you buy. For this morning's headline rate at other stores, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
@@ -82,7 +82,7 @@ The posting line says cash back is added to the Rakuten account "today". Rakuten
 ## Quick answers
 
 **What rate does Rakuten pay at J.Crew?**
-2% on November 25, 2026, with no raised rate shown. Rates change daily.
+2% on December 7, 2026, the same as every morning since November 25. It was 10% on November 24. Rates change daily.
 
 **Do sale items earn cash back at J.Crew?**
 Sale items are not on the excluded list. Items in the 40% off sale were shown with the 2% rate.

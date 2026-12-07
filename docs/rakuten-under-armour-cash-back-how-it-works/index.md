@@ -2,12 +2,12 @@
 
 Source: https://itsworththefee.com/rakuten-under-armour-cash-back-how-it-works/
 Rate read from Rakuten: 2026-12-07
-Facts checked: 2026-12-04
+Facts checked: 2026-12-07
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
 On December 7, 2026, Rakuten's page for Under Armour showed 10% cash back (10 Membership Rewards points per dollar if your Rakuten account is set to Amex points; our 14 daily readings since Nov 24 range from 6% to 20%). BeFrugal's page for Under Armour showed 11% cash back the same morning.
 
-Yes. On the morning of December 3, 2026, Rakuten's Under Armour page showed 20% cash back with a "was 2%" label; Rakuten's blog named Under Armour as that day's Big Deal Reveal store. The rate was 15% from November 29 to December 2 and 10% on November 25. The biggest exclusion is coupon codes: an order using any code not listed on Rakuten earns nothing, and gift cards and orders shipped outside the United States are excluded too.
+Yes. On Monday, December 7, 2026, Rakuten's Under Armour page showed 10% cash back, up from 6% on December 5 and 6. On the morning of December 3, 2026, it showed 20% cash back with a "was 2%" label; Rakuten's blog named Under Armour as that day's Big Deal Reveal store. The rate was 15% from November 29 to December 2 and 10% on November 25. The biggest exclusion is coupon codes: an order using any code not listed on Rakuten earns nothing, and gift cards and orders shipped outside the United States are excluded too.
 
 This page is information, not financial advice. Rates change daily, so check the store page on Rakuten on the day you buy. For this morning's headline rate at other stores, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
@@ -105,7 +105,7 @@ The same December 3 reading on BeFrugal (16%) and Capital One Shopping (25% in r
 ## Quick answers
 
 **What rate does Rakuten pay at Under Armour?**
-20% on December 3, 2026, with a "was 2%" label; 10% on November 25. Rates change daily.
+10% on December 7, 2026, up from 6% on December 5 and 6. It was 20% on December 3, with a "was 2%" label, and 10% on November 25. Rates change daily.
 
 **Can you use a promo code and still get cash back?**
 Only a code listed on Rakuten. Orders using other codes are excluded.

@@ -1,13 +1,13 @@
 ---
 title: Rakuten Kate Spade cash back: does it work, and what is excluded?
 slug: rakuten-kate-spade-cash-back-how-it-works
-description: Read November 30, 2026: Rakuten showed 20% at kate spade new york, up from a usual 2%. Orders with 3 or more items earn nothing.
+description: Read December 7, 2026: Rakuten showed 15% at kate spade new york, up from 10% on December 2 to 5. Orders with 3 or more items earn nothing.
 topic: rakuten
 cta: rakuten
-checked: 2026-11-30
+checked: 2026-12-07
 ---
 
-Yes. On the morning of November 30, 2026 (Cyber Monday), Rakuten's kate spade new york page showed 20% cash back with the label "was 2%". The rule that matters most: by the page's terms, an order with 3 or more items earns no cash back at all.
+Yes. On the morning of Monday, December 7, 2026, Rakuten's kate spade new york page showed 15% cash back, the same as on December 6 and up from 10% on December 2 to 5. On November 30, 2026 (Cyber Monday), it showed 20% with the label "was 2%". The rule that matters most: by the page's terms, an order with 3 or more items earns no cash back at all.
 
 This page is information, not financial advice. Rates change daily, so the rate on the store's Rakuten page when you start the trip is the one that counts. Every tracked store's rate this morning is on [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
@@ -71,7 +71,7 @@ Not a member yet? Read [is Rakuten free](/is-rakuten-free/), [how Rakuten works,
 ## Quick answers
 
 **What is Rakuten's Kate Spade rate today?**
-On November 30, 2026, it was 20%, against a usual 2%. Check the store's Rakuten page on the day you buy.
+On December 7, 2026, it was 15%, up from 10% on December 2 to 5. On Cyber Monday it was 20%, against a usual 2%. Check the store's Rakuten page on the day you buy.
 
 **Why did my Kate Spade order get no cash back?**
 Three common reasons by the page's terms: the order had 3 or more items, a coupon code not listed on Rakuten was used, or it included gift cards or face masks.

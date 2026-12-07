@@ -1,13 +1,13 @@
 ---
 title: Rakuten Skechers cash back: does it work, and what is excluded?
 slug: rakuten-skechers-cash-back-how-it-works
-description: 3% on November 25, 2026, with no raised rate. Orders over $500, five or more of one item, gift cards and loyalty rewards earn nothing.
+description: 15% on December 7, 2026, up from 3% on December 2 to 6. Orders over $500, five or more of one item, gift cards and loyalty rewards earn nothing.
 topic: rakuten
 cta: rakuten
-checked: 2026-11-25
+checked: 2026-12-07
 ---
 
-Yes, Rakuten pays cash back at Skechers. On November 25, 2026, Rakuten's Skechers page showed 3% cash back, with no raised rate. Orders greater than $500, orders with five or more of the same item, gift cards and the part of an order paid with loyalty rewards earn nothing.
+Yes, Rakuten pays cash back at Skechers. On Monday, December 7, 2026, Rakuten's Skechers page showed 15% cash back, up from 3% on December 2 to 6. On November 25, 2026, it showed 3%, with no raised rate. Orders greater than $500, orders with five or more of the same item, gift cards and the part of an order paid with loyalty rewards earn nothing.
 
 This page is information, not financial advice. Rates change daily, so check the store page on Rakuten on the day you buy. For this morning's headline rate at other stores, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
@@ -84,7 +84,7 @@ The page says cash back is added to the Rakuten account "tomorrow", after the or
 ## Quick answers
 
 **What rate does Rakuten pay at Skechers?**
-3% on November 25, 2026, with no raised rate shown. Rates change daily.
+15% on December 7, 2026, up from 3% on December 2 to 6. It was 3% on November 25, with no raised rate shown. Rates change daily.
 
 **Is there an order size limit?**
 Yes. Orders greater than $500 and orders with five or more of the same item earn nothing.

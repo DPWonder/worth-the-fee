@@ -1,13 +1,13 @@
 ---
 title: Rakuten Sam's Club cash back: what earns 9%, what earns 3%, and what is excluded?
 slug: rakuten-sams-club-cash-back-how-it-works
-description: On December 3, 2026: 8% on new memberships (usual 4%) and 2% on eligible items (usual 1%). Groceries, renewals and Scan & Go earn nothing.
+description: On December 7, 2026, Rakuten showed 10% at Sam's Club, up from 1% on December 5 and 6. Groceries, renewals and Scan & Go earn nothing.
 topic: rakuten
 cta: rakuten
-checked: 2026-12-03
+checked: 2026-12-07
 ---
 
-On December 3, 2026, Rakuten's Sam's Club page showed up to 8% cash back: 8% on new memberships, marked "was 4%", and 2% on all other eligible items, marked "was 1%". On November 24, 2026 the same tiers read 9% and 3%. Groceries, household essentials, membership renewals, Scan & Go purchases, cell phones and iPads earn nothing.
+On Monday, December 7, 2026, Rakuten's Sam's Club page showed 10% cash back, up from 1% on December 5 and 6 and 2% on December 4. On December 3, 2026, it showed up to 8%: 8% on new memberships, marked "was 4%", and 2% on all other eligible items, marked "was 1%". On November 24, 2026 the same tiers read 9% and 3%. Groceries, household essentials, membership renewals, Scan & Go purchases, cell phones and iPads earn nothing.
 
 | Sam's Club on Rakuten | Nov 24, 2026 | Dec 3, 2026 |
 |---|---|---|
@@ -129,7 +129,7 @@ For every store's rate this morning, see [Rakuten rates today, by store](/rakute
 ## Quick answers
 
 **What rate does Rakuten pay at Sam's Club?**
-On November 24, 2026: 9% on new memberships and 3% on other eligible items. The usual rates shown were 4% and 1%.
+10% on December 7, 2026, up from 1% on December 5 and 6. On November 24, 2026, it was 9% on new memberships and 3% on other eligible items; the usual rates shown were 4% and 1%.
 
 **Do groceries earn cash back at Sam's Club?**
 No. Groceries, household essentials and select personal care items are excluded.

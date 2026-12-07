@@ -2,12 +2,12 @@
 
 Source: https://itsworththefee.com/rakuten-gap-cash-back-how-it-works/
 Rate read from Rakuten: 2026-12-07
-Facts checked: 2026-11-25
+Facts checked: 2026-12-07
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
 On December 7, 2026, Rakuten's page for Gap showed 2% cash back (2 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the lowest of our 14 daily readings since Nov 24). BeFrugal's page for Gap showed 9.1% cash back the same morning.
 
-Yes. On November 25, 2026, Rakuten's Gap page showed 2% cash back, with no raised rate two days before Black Friday. Collabs, Gap Home, gift cards, items sold and shipped by third-party sellers and the part of an order paid with reward points earn nothing.
+Yes. On Monday, December 7, 2026, Rakuten's Gap page showed 2% cash back, the same as on every morning since December 2, after 12% from November 26 to 29, 15% on Cyber Monday and 10% on December 1. On November 25, 2026, it showed 2%, with no raised rate two days before Black Friday. Collabs, Gap Home, gift cards, items sold and shipped by third-party sellers and the part of an order paid with reward points earn nothing.
 
 This page is information, not financial advice. Rates change daily, so check the store page on Rakuten on the day you buy. For this morning's headline rate at other stores, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
@@ -95,7 +95,7 @@ Another clothing store, read December 5, 2026: [Aerie at 2% on Rakuten, and what
 ## Quick answers
 
 **What rate does Rakuten pay at Gap?**
-2% on November 25, 2026, with no raised rate shown. Rates change daily.
+2% on December 7, 2026, the same as every morning since December 2. It was 15% on Cyber Monday and 10% on December 1. Rates change daily.
 
 **Can you use a Gap promo code and still get cash back?**
 Only a code listed on Rakuten. The terms say other codes will void cash back.

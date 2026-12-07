@@ -2,12 +2,12 @@
 
 Source: https://itsworththefee.com/rakuten-columbia-cash-back-how-it-works/
 Rate read from Rakuten: 2026-12-07
-Facts checked: 2026-12-05
+Facts checked: 2026-12-07
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
 On December 7, 2026, Rakuten's page for Columbia showed 2% cash back (2 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the lowest of our 13 daily readings since Nov 25). BeFrugal's page for Columbia showed 9.1% cash back the same morning.
 
-Yes. At 6:15 AM Pacific on December 5, 2026, Rakuten's Columbia Sportswear page showed 22% cash back, "was 2%", on the day Rakuten's blog named Columbia for its Holiday Big Deal Reveal. The page showed no end time for the 22%. On November 25, 2026 the same page showed a plain 2%. Gift cards, the part of an order paid with a gift card, pro, partner and employee discount orders, the Star Wars Collection and, since this reading, Citadell Shell and Saudan jackets earn nothing.
+Yes. On Monday, December 7, 2026, Rakuten's Columbia Sportswear page showed 2% cash back, the same as on December 6. At 6:15 AM Pacific on December 5, 2026, it showed 22% cash back, "was 2%", on the day Rakuten's blog named Columbia for its Holiday Big Deal Reveal. The page showed no end time for the 22%, and it read 2% again the next morning. On November 25, 2026 the same page showed a plain 2%. Gift cards, the part of an order paid with a gift card, pro, partner and employee discount orders, the Star Wars Collection and, since this reading, Citadell Shell and Saudan jackets earn nothing.
 
 This page is information, not financial advice. Rates change daily, so check the store page on Rakuten on the day you buy. For this morning's headline rate at other stores, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
@@ -87,7 +87,7 @@ The posting line says cash back is added to the Rakuten account "tomorrow". Paym
 ## Quick answers
 
 **What rate does Rakuten pay at Columbia?**
-22% on December 5, 2026, shown as "was 2%" on Rakuten's Big Deal Reveal day for Columbia. It was 2% on November 25 and December 2 to 4. Rates change daily.
+2% on December 7, 2026, the same as on December 6. It was 22% on December 5, shown as "was 2%" on Rakuten's Big Deal Reveal day for Columbia, and 2% on November 25 and December 1 to 4. Rates change daily.
 
 **Do sale items at Columbia earn cash back?**
 The terms do not exclude sale items. On December 5, 2026 every sale offer on the page carried the 22% rate.

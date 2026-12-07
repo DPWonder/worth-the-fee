@@ -2,12 +2,12 @@
 
 Source: https://itsworththefee.com/rakuten-att-cash-back-how-it-works/
 Rate read from Rakuten: 2026-12-07
-Facts checked: 2026-11-25
+Facts checked: 2026-12-07
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
 On December 7, 2026, Rakuten's page for AT&T showed up to $50 cash back (the same since Dec 1; before that, up to $150).
 
-Yes, but only for home internet and only for new subscribers. On November 25, 2026, Rakuten's AT&T Internet page showed up to $150 cash back, raised from $50, as a flat dollar amount and not a percentage. It is limited to one per member and is earned only after the service has been active for at least 60 days.
+Yes, but only for home internet and only for new subscribers. On Monday, December 7, 2026, Rakuten's AT&T Internet page showed up to $50 cash back, as a flat dollar amount and not a percentage, the same as on every morning since December 1. From November 24 to 30 it showed up to $150, raised from $50. It is limited to one per member and is earned only after the service has been active for at least 60 days.
 
 This page is information, not financial advice. Rates change daily, so check the store page on Rakuten on the day you buy. For this morning's headline rate at other stores, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
@@ -76,7 +76,7 @@ After the 60 days and the confirmed payment, the cash back becomes payable on th
 ## Quick answers
 
 **How much does Rakuten pay for AT&T Internet?**
-Up to $150 on November 25, 2026, for fiber; $5 for copper. Amounts change.
+Up to $50 on December 7, 2026, the same as every morning since December 1. On November 25 it was up to $150 for fiber and $5 for copper. Amounts change.
 
 **Do existing customers qualify?**
 No. The terms say cash back is only available for new subscribers.

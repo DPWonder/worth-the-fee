@@ -2,12 +2,12 @@
 
 Source: https://itsworththefee.com/rakuten-stubhub-cash-back-how-it-works/
 Rate read from Rakuten: 2026-12-07
-Facts checked: 2026-11-25
+Facts checked: 2026-12-07
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
 On December 7, 2026, Rakuten's page for StubHub showed 2% cash back (2 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the lowest of our 14 daily readings since Nov 24). BeFrugal's page for StubHub showed 9% cash back the same morning.
 
-Yes, Rakuten pays cash back at StubHub. On November 25, 2026, Rakuten's StubHub page showed 7% cash back, marked "was 2%". Buying or redeeming gift cards and orders completed by ticket brokers earn nothing, and the terms say a coupon code not listed on Rakuten will void cash back.
+Yes, Rakuten pays cash back at StubHub. On Monday, December 7, 2026, Rakuten's StubHub page showed 2% cash back, the same as on December 5 and 6 and down from 5% on December 2 to 4. On November 25, 2026, it showed 7%, marked "was 2%". Buying or redeeming gift cards and orders completed by ticket brokers earn nothing, and the terms say a coupon code not listed on Rakuten will void cash back.
 
 This page is information, not financial advice. Rates change daily, so check the store page on Rakuten on the day you buy. For this morning's headline rate at other stores, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
@@ -84,7 +84,7 @@ Card rewards are separate and come on top; see [stacking with card rewards](/rak
 ## Quick answers
 
 **What rate does Rakuten pay at StubHub?**
-7% on November 25, 2026, marked "was 2%". Rates change daily.
+2% on December 7, 2026, down from 5% on December 2 to 4. It was 7% on November 25, marked "was 2%". Rates change daily.
 
 **When does StubHub cash back show up?**
 Within a week after the event, according to the terms. Not at purchase.

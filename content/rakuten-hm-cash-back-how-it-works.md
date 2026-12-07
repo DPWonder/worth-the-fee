@@ -1,13 +1,13 @@
 ---
 title: Rakuten H&M cash back: does it work, and what is excluded?
 slug: rakuten-hm-cash-back-how-it-works
-description: 2% on November 25, 2026, with no raised rate. Sale items earn nothing, and neither do shipping, gift cards or Rabanne items.
+description: 2% on December 7, 2026, as every morning since December 1 (6% on Nov 27 to 30). Sale items earn nothing, and neither do shipping, gift cards or Rabanne items.
 topic: rakuten
 cta: rakuten
-checked: 2026-11-25
+checked: 2026-12-07
 ---
 
-Yes, on full-price items. On November 25, 2026, Rakuten's H&M page showed 2% cash back, with no raised rate two days before Black Friday. The biggest exclusion is sale items, which earn nothing; shipping, gift cards and Rabanne items are excluded too.
+Yes, on full-price items. On Monday, December 7, 2026, Rakuten's H&M page showed 2% cash back, the same as on every morning since December 1, after 6% from November 27 to 30. On November 25, 2026, it showed 2%, with no raised rate two days before Black Friday. The biggest exclusion is sale items, which earn nothing; shipping, gift cards and Rabanne items are excluded too.
 
 This page is information, not financial advice. Rates change daily, so check the store page on Rakuten on the day you buy. For this morning's headline rate at other stores, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
@@ -78,7 +78,7 @@ The page says cash back is added to the Rakuten account within one week. Payment
 ## Quick answers
 
 **What rate does Rakuten pay at H&M?**
-2% on November 25, 2026, with no raised rate shown. Rates change daily.
+2% on December 7, 2026, the same as every morning since December 1. It was 6% from November 27 to 30. Rates change daily.
 
 **Do sale items earn cash back?**
 No. Sale items are on the excluded list. The terms do not define the phrase.

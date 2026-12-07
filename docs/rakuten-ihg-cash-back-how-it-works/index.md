@@ -2,12 +2,12 @@
 
 Source: https://itsworththefee.com/rakuten-ihg-cash-back-how-it-works/
 Rate read from Rakuten: 2026-12-07
-Facts checked: 2026-11-25
+Facts checked: 2026-12-07
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
 On December 7, 2026, Rakuten's page for IHG showed up to 5% cash back (up to 5 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the lowest of our 14 daily readings since Nov 24). BeFrugal's page for IHG showed up to 9% cash back the same morning.
 
-Yes. On November 25, 2026, Rakuten's IHG Hotels & Resorts page showed 9% cash back, raised from a base of 3%, across 18 listed brands. Rooms paid for with points, corporate, group and friends-and-family rates earn nothing, and a change made to the reservation at the hotel voids the cash back.
+Yes. On Monday, December 7, 2026, Rakuten's IHG Hotels & Resorts page showed up to 5% cash back, the same as on every morning since December 2, after 15% on Cyber Monday and 10% on December 1. On November 25, 2026, it showed 9%, raised from a base of 3%, across 18 listed brands. Rooms paid for with points, corporate, group and friends-and-family rates earn nothing, and a change made to the reservation at the hotel voids the cash back.
 
 This page is information, not financial advice. Rates change daily, so check the store page on Rakuten on the day you buy. For this morning's headline rate at other stores, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
@@ -71,7 +71,7 @@ Card rewards are separate and come on top; see [stacking with card rewards](/rak
 ## Quick answers
 
 **What rate does Rakuten pay at IHG?**
-9% on November 25, 2026, with a "was 3%" label. Rates change daily.
+Up to 5% on December 7, 2026, the same as every morning since December 2. It was 9% on November 25, with a "was 3%" label. Rates change daily.
 
 **Do award nights earn cash back?**
 No. Rooms booked and paid for with points are not eligible.

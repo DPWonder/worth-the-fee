@@ -1,13 +1,13 @@
 ---
 title: Rakuten and GameStop: how the cash back works and what is excluded
 slug: rakuten-gamestop-cash-back-how-it-works
-description: No cash back on November 27, 2026. Rakuten's GameStop page showed coupons only. GameStop gift cards from one seller showed 1%.
+description: No cash back on December 7, 2026, as every morning since November 28. Rakuten's GameStop page showed coupons only on Black Friday.
 topic: rakuten
 cta: rakuten
-checked: 2026-11-27
+checked: 2026-12-07
 ---
 
-No. On November 27, 2026 (Black Friday), Rakuten's GameStop page carried the label Coupons Only and no cash back rate, with no "was" label. Games, consoles, pre-owned items, collectibles and trade-ins earn nothing; the one related listing with a rate was GameStop gift cards from a separate seller, at 1%.
+No. On Monday, December 7, 2026, Rakuten showed no cash back at GameStop, as on every morning since November 28. On November 27, 2026 (Black Friday), its GameStop page carried the label Coupons Only and no cash back rate, with no "was" label. Games, consoles, pre-owned items, collectibles and trade-ins earn nothing; the one related listing with a rate was GameStop gift cards from a separate seller, at 1%.
 
 This page is information, not financial advice. Store listings change, so check the store page on Rakuten on the day you buy. For this morning's headline rates at stores that do pay, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
@@ -86,7 +86,7 @@ A rate that starts with "up to" is the top tier, not the rate for games. On Best
 ## Quick answers
 
 **Does Rakuten give cash back at GameStop?**
-No. On November 27, 2026, the store's Rakuten page showed coupons only and no rate.
+No. On December 7, 2026, it showed no cash back, as on every morning since November 28. On November 27 the page showed coupons only and no rate.
 
 **Do GameStop gift cards earn cash back on Rakuten?**
 Cards sold by CardCash showed 1% on November 27, 2026. Cards sold by Staples showed no cash back.

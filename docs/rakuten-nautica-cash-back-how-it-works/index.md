@@ -2,12 +2,12 @@
 
 Source: https://itsworththefee.com/rakuten-nautica-cash-back-how-it-works/
 Rate read from Rakuten: 2026-12-07
-Facts checked: 2026-12-04
+Facts checked: 2026-12-07
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
 On December 7, 2026, Rakuten's page for Nautica showed 10% cash back (10 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the highest of our 5 daily readings since Dec 3).
 
-On December 4, 2026, Rakuten's Nautica page showed 4% cash back, marked "was 2%", twice the 2% that a dozen other clothing brands this site reads showed the same morning. The only exclusion it lists is orders Nautica treats as resale or bulk orders, and the page says cash back is added to the Rakuten account the next day.
+On Monday, December 7, 2026, Rakuten's Nautica page showed 10% cash back, up from 4% on December 4 to 6 and 2% on December 3. On December 4, 2026, the 4% was marked "was 2%", twice the 2% that a dozen other clothing brands this site reads showed the same morning. The only exclusion it lists is orders Nautica treats as resale or bulk orders, and the page says cash back is added to the Rakuten account the next day.
 
 This page is information, not financial advice. Rates change daily, so check Nautica's page on Rakuten when you buy. For this morning's rate at every store this site reads, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/), for clothing stores only see [Rakuten clothing cash back today](/rakuten-clothing-cash-back-today/), and for raised rates see [is Rakuten having a sale today](/is-rakuten-having-a-sale-today/).
 
@@ -125,7 +125,7 @@ The full test is on [what counts as a qualifying purchase](/rakuten-bonus-qualif
 ## Quick answers
 
 **What is Rakuten's Nautica rate today?**
-4% on December 4, 2026, marked "was 2%". It read 2% the morning before.
+10% on December 7, 2026, up from 4% on December 4 to 6, when it was marked "was 2%". It read 2% on December 3.
 
 **What does not earn cash back at Nautica?**
 Rakuten's page lists only orders Nautica deems resale or bulk orders.

@@ -1,13 +1,13 @@
 ---
 title: Rakuten Lowe's cash back: does it work, and what is excluded?
 slug: rakuten-lowes-cash-back-how-it-works
-description: Yes: up to 2% on November 21, 2026 (usual rate 1%), with 1% on appliances. Lumber, decking, installations and gift cards are excluded.
+description: Yes: 1% on December 7, 2026, as every morning since December 2 (up to 8% on Cyber Monday). Lumber, decking, installations and gift cards are excluded.
 topic: rakuten
 cta: rakuten
-checked: 2026-11-21
+checked: 2026-12-07
 ---
 
-Yes. On November 21, 2026, Rakuten's Lowe's page showed up to 2% cash back, raised from a usual 1%. Appliances earn 1%, and lumber, decking, installation orders and gift cards earn nothing.
+Yes. On Monday, December 7, 2026, Rakuten's Lowe's page showed 1% cash back, the same as on every morning since December 2, after up to 8% on Cyber Monday and up to 6% on December 1. On November 21, 2026, it showed up to 2%, raised from a usual 1%. Appliances earn 1%, and lumber, decking, installation orders and gift cards earn nothing.
 
 This page is information, not financial advice. Rates change daily, so check the store page on Rakuten on the day you buy. For this morning's headline rate here and at other stores, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
@@ -85,7 +85,7 @@ Online purchases typically take 3 to 14 weeks to be confirmed, then are paid on 
 ## Quick answers
 
 **What rate does Rakuten pay at Lowe's?**
-Up to 2% on November 21, 2026, against a usual 1%. Appliances earn 1%. Rates change daily.
+1% on December 7, 2026, the same as every morning since December 2. It was up to 8% on Cyber Monday and up to 2% on November 21. Appliances earn 1%. Rates change daily.
 
 **Does lumber earn cash back?**
 No. Lumber, decking, installation purchases and gift cards are excluded.

@@ -2,12 +2,12 @@
 
 Source: https://itsworththefee.com/rakuten-williams-sonoma-cash-back-how-it-works/
 Rate read from Rakuten: 2026-12-07
-Facts checked: 2026-11-28
+Facts checked: 2026-12-07
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
 On December 7, 2026, Rakuten's page for Williams Sonoma showed no cash back (the same on all 14 days we read it since Nov 24). BeFrugal's page for Williams Sonoma showed no cash back the same morning.
 
-No, not as of November 28, 2026. Rakuten has a Williams Sonoma page, but its label reads "No Cash Back" and it lists no rate, no terms and no coupons. An order started from Rakuten earns $0 there; what does work is cash back at other kitchen stores, a discounted gift card, and Williams Sonoma's own rewards program.
+No, not as of Monday, December 7, 2026, the same as on every morning this site has read it since November 24. Rakuten has a Williams Sonoma page, but its label reads "No Cash Back" and it lists no rate, no terms and no coupons. An order started from Rakuten earns $0 there; what does work is cash back at other kitchen stores, a discounted gift card, and Williams Sonoma's own rewards program.
 
 This page is information, not financial advice. Rakuten's listings change, so check the store page on the day you buy. For this morning's rates at stores that do pay, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
@@ -85,7 +85,7 @@ CashbackMonitor, which compares portals, listed two offers for Williams-Sonoma i
 ## Quick answers
 
 **Does Rakuten pay cash back at Williams Sonoma?**
-No. On November 28, 2026, the page was labeled "No Cash Back" and showed no rate or terms.
+No. On December 7, 2026, the page showed no cash back, as on every morning since November 24. On November 28 it was labeled "No Cash Back" and showed no rate or terms.
 
 **Which kitchen stores did pay that day?**
 Sur La Table showed 2%, All-Clad 3%, Le Creuset 2% and Crate and Barrel up to 4%.

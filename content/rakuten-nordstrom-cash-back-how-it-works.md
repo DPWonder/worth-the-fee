@@ -1,13 +1,13 @@
 ---
 title: Rakuten Nordstrom and Nordstrom Rack cash back: does it work, and what is excluded?
 slug: rakuten-nordstrom-cash-back-how-it-works
-description: On November 21, 2026, Rakuten showed No Cash Back at Nordstrom and 2% at Nordstrom Rack. Gift cards and five brands are excluded at the Rack.
+description: On December 7, 2026, Rakuten showed no cash back at Nordstrom and 2% at Nordstrom Rack. Gift cards and five brands are excluded at the Rack.
 topic: rakuten
 cta: rakuten
-checked: 2026-11-21
+checked: 2026-12-07
 ---
 
-Not at Nordstrom on the day checked, and yes at Nordstrom Rack. On November 21, 2026, Rakuten's Nordstrom page showed "No Cash Back", while its Nordstrom Rack page showed 2%. At the Rack, gift cards and five brands are excluded.
+Not at Nordstrom on the day checked, and yes at Nordstrom Rack. On Monday, December 7, 2026, Rakuten's Nordstrom page showed no cash back, as on every morning since November 24, while its Nordstrom Rack page showed 2%, as on every morning since November 29. On November 21, 2026, the Nordstrom page read "No Cash Back". At the Rack, gift cards and five brands are excluded.
 
 This page is information, not financial advice. Rates change daily, so check the store page on Rakuten on the day you buy. For this morning's headline rate here and at other stores, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
@@ -92,7 +92,7 @@ Online purchases typically take 3 to 14 weeks to be confirmed, then are paid on 
 ## Quick answers
 
 **Does Rakuten give cash back at Nordstrom?**
-Not on November 21, 2026. Rakuten's Nordstrom page showed no cash back that day.
+Not on December 7, 2026. Rakuten's Nordstrom page showed no cash back that day, as on every morning since November 24.
 
 **What rate does Rakuten pay at Nordstrom Rack?**
 2% on November 21, 2026, with no "was" rate shown. Rates change daily.

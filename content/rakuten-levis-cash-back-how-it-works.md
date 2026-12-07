@@ -1,13 +1,13 @@
 ---
 title: Rakuten Levi's cash back: does it work, and what is excluded?
 slug: rakuten-levis-cash-back-how-it-works
-description: Rakuten's Levi's page showed 10% (was 2%) on November 25, 2026. Gift cards, collaboration collections and bulk orders earn nothing.
+description: Rakuten's Levi's page showed 10% on December 7, 2026, up from 2% on December 2 to 6. Gift cards, collaboration collections and bulk orders earn nothing.
 topic: rakuten
 cta: rakuten
-checked: 2026-11-25
+checked: 2026-12-07
 ---
 
-Yes, Rakuten pays cash back at Levi's. On November 25, 2026, Rakuten's Levi's page showed 10% cash back, marked "was 2%". Gift cards, collaboration collections with other brands, bulk or reseller orders and the part of an order paid with rewards earn nothing.
+Yes, Rakuten pays cash back at Levi's. On Monday, December 7, 2026, Rakuten's Levi's page showed 10% cash back, up from 2% on December 2 to 6. On November 25, 2026, it also showed 10%, marked "was 2%". Gift cards, collaboration collections with other brands, bulk or reseller orders and the part of an order paid with rewards earn nothing.
 
 This page is information, not financial advice. Rates change daily, so check the store page on Rakuten on the day you buy. For this morning's headline rate at other stores, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
@@ -88,7 +88,7 @@ The posting line says cash back is added within one week. Payment follows every 
 ## Quick answers
 
 **What rate does Rakuten pay at Levi's?**
-10% on November 25, 2026, shown as raised from 2%. Rates change daily.
+10% on December 7, 2026, up from 2% on December 2 to 6. It was also 10% on November 25, shown as raised from 2%. Rates change daily.
 
 **Can you use the Levi's welcome code and still get cash back?**
 Not safely. The terms say codes not listed on Rakuten may void cash back.

@@ -1,13 +1,13 @@
 ---
 title: Rakuten Etsy cash back: does it work, and what is excluded?
 slug: rakuten-etsy-cash-back-how-it-works
-description: Yes: 1% on November 24, 2026, with no category tiers. Gift cards and shipping labels bought by Etsy sellers are the only exclusions listed.
+description: Yes: 1% on December 7, 2026, as every morning since November 24. Gift cards and shipping labels bought by Etsy sellers are the only exclusions listed.
 topic: rakuten
 cta: rakuten
-checked: 2026-11-24
+checked: 2026-12-07
 ---
 
-Yes. On November 24, 2026, Rakuten's Etsy page showed 1% cash back, with no raised rate and no category tiers. The only exclusions listed are gift card purchases and shipping labels bought by Etsy sellers.
+Yes. On Monday, December 7, 2026, Rakuten's Etsy page showed 1% cash back, the same as on every morning since November 24. On November 24, 2026, it showed no raised rate and no category tiers. The only exclusions listed are gift card purchases and shipping labels bought by Etsy sellers.
 
 This page is information, not financial advice. Rates change daily, so check the store page on Rakuten on the day you buy. For this morning's headline rate here and at other stores, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
@@ -82,7 +82,7 @@ Online purchases typically take 3 to 14 weeks to be confirmed, then are paid on 
 ## Quick answers
 
 **What rate does Rakuten pay at Etsy?**
-1% on November 24, 2026, with no category tiers and no raised-rate label. Rates change daily.
+1% on December 7, 2026, the same as every morning since November 24, when it showed no category tiers and no raised-rate label. Rates change daily.
 
 **What is excluded at Etsy?**
 Gift card purchases, and shipping labels bought by Etsy sellers. Nothing else is listed.

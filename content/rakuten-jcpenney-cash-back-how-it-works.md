@@ -1,13 +1,13 @@
 ---
 title: "Rakuten JCPenney cash back: does it work, and what is excluded?"
 slug: rakuten-jcpenney-cash-back-how-it-works
-description: No cash back on November 26, 2026. Rakuten lists JCPenney as "Coupons Only", with no rate and no terms. Kohl's showed 2% and Macy's 12% that day.
+description: No cash back on December 7, 2026. Rakuten lists JCPenney as "Coupons Only", with no rate and no terms. Kohl's showed 2% and Macy's 10% that day.
 topic: rakuten
 cta: rakuten
-checked: 2026-11-26
+checked: 2026-12-07
 ---
 
-No, not as of November 26, 2026. Rakuten still has a JCPenney page, but it is labeled "Coupons Only" and states that JCPenney does not offer cash back on Rakuten. A JCPenney order started from Rakuten earns $0; what does work is cash back at other department stores and the rewards on the card you pay with.
+No, not as of Monday, December 7, 2026, the same as on every morning this site has read it since November 28. Rakuten still has a JCPenney page, but it is labeled "Coupons Only" and states that JCPenney does not offer cash back on Rakuten. A JCPenney order started from Rakuten earns $0; what does work is cash back at other department stores and the rewards on the card you pay with.
 
 This page is information, not financial advice. Rakuten's listings change, so check the store page on the day you buy. For this morning's rates at stores that do pay, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
@@ -70,7 +70,7 @@ These sums only help if the other store sells the same item at the same price, a
 ## Quick answers
 
 **Does Rakuten pay cash back at JCPenney?**
-No. On November 26, 2026, the page was labeled "Coupons Only" and showed no rate.
+No. On December 7, 2026, it showed no cash back, as on every morning since November 28. On November 26 the page was labeled "Coupons Only" and showed no rate.
 
 **Did JCPenney ever pay cash back on Rakuten?**
 The page says members earned more than $11 million there. When it stopped is not confirmed.

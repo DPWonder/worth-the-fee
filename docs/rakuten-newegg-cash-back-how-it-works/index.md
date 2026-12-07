@@ -2,12 +2,12 @@
 
 Source: https://itsworththefee.com/rakuten-newegg-cash-back-how-it-works/
 Rate read from Rakuten: 2026-12-07
-Facts checked: 2026-11-25
+Facts checked: 2026-12-07
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
 On December 7, 2026, Rakuten's page for Newegg showed 1% cash back (1 Membership Rewards point per dollar if your Rakuten account is set to Amex points; the same on all 14 days we read it since Nov 24). BeFrugal's page for Newegg showed 6.1% cash back the same morning.
 
-Yes, Rakuten pays cash back at Newegg. On November 25, 2026, Rakuten's Newegg page showed 1% cash back, with no raised rate. Gift cards earn nothing, and orders using coupon codes that begin with any of seven named prefixes, such as EMC, earn nothing.
+Yes, Rakuten pays cash back at Newegg. On Monday, December 7, 2026, Rakuten's Newegg page showed 1% cash back, the same as on every morning since November 24, with no raised rate on November 25. Gift cards earn nothing, and orders using coupon codes that begin with any of seven named prefixes, such as EMC, earn nothing.
 
 This page is information, not financial advice. Rates change daily, so check the store page on Rakuten on the day you buy. For this morning's headline rate at other stores, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
@@ -81,7 +81,7 @@ The posting line says cash back is added to the Rakuten account "in a few days".
 ## Quick answers
 
 **What rate does Rakuten pay at Newegg?**
-1% on November 25, 2026, with no raised rate shown. Rates change daily.
+1% on December 7, 2026, the same as every morning since November 24. Rates change daily.
 
 **Which Newegg promo codes cancel cash back?**
 Codes that begin with EMC, EMP, NAF, DYN, MBLN, B2BEMC or BTE. Other outside codes may void it.

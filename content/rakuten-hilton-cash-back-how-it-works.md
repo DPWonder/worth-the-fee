@@ -1,13 +1,13 @@
 ---
 title: "Rakuten Hilton cash back: does it work, and what is excluded?"
 slug: rakuten-hilton-cash-back-how-it-works
-description: No Cash Back on November 26, 2026. Rakuten's Hilton page lists no rate and no terms. Buying Hilton points pays 1.25%; that is not a room booking.
+description: No cash back on December 7, 2026, as every morning since Nov 24. Rakuten's Hilton page lists no rate and no terms. Buying Hilton points paid 1.25% on Nov 26.
 topic: rakuten
 cta: rakuten
-checked: 2026-11-26
+checked: 2026-12-07
 ---
 
-No (as of November 26, 2026), and here is what works instead. Rakuten's Hilton page read "No Cash Back" that day, with no rate list, no terms and no posting time. A separate listing pays 1.25% on buying Hilton points, and the Marriott and IHG pages on Rakuten paid cash back on room bookings the same day.
+No (as of Monday, December 7, 2026, the same as on every morning since November 24), and here is what works instead. On November 26, 2026, Rakuten's Hilton page read "No Cash Back", with no rate list, no terms and no posting time. A separate listing pays 1.25% on buying Hilton points, and the Marriott and IHG pages on Rakuten paid cash back on room bookings the same day.
 
 This page is information, not financial advice. Rates change daily, so check the store page on Rakuten on the day you book. For this morning's headline rate at other stores, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
@@ -69,7 +69,7 @@ Rakuten members with an eligible American Express card can take Membership Rewar
 ## Quick answers
 
 **Does Rakuten pay cash back at Hilton?**
-Not on November 26, 2026. The Hilton page read "No Cash Back" and showed no terms.
+Not on December 7, 2026, or on any morning since November 24. On November 26 the Hilton page read "No Cash Back" and showed no terms.
 
 **Does buying Hilton points earn cash back?**
 Yes. The "Hilton – Points" page showed 1.25% that day, on points purchases only.

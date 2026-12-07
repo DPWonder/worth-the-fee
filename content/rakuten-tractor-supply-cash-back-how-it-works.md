@@ -1,13 +1,13 @@
 ---
 title: Rakuten Tractor Supply cash back: does it work, and what is excluded?
 slug: rakuten-tractor-supply-cash-back-how-it-works
-description: 1% on November 25, 2026, with no raised rate. The one listed exclusion is gift card redemption; outside codes may void it.
+description: 1% on December 7, 2026, as every morning since November 25. The one listed exclusion is gift card redemption; outside codes may void it.
 topic: rakuten
 cta: rakuten
-checked: 2026-11-25
+checked: 2026-12-07
 ---
 
-Yes. On November 25, 2026, Rakuten's Tractor Supply Company page showed 1% cash back, with no raised rate two days before Black Friday. The one exclusion listed is the redemption of gift cards, and using a coupon code not listed on Rakuten may void the cash back.
+Yes. On Monday, December 7, 2026, Rakuten's Tractor Supply Company page showed 1% cash back, the same as on every morning since November 25, Black Friday and Cyber Monday included. The one exclusion listed is the redemption of gift cards, and using a coupon code not listed on Rakuten may void the cash back.
 
 This page is information, not financial advice. Rates change daily, so check the store page on Rakuten on the day you buy. For this morning's headline rate at other stores, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
@@ -66,7 +66,7 @@ The page says cash back is added to the Rakuten account "in a few days". Payment
 ## Quick answers
 
 **What rate does Rakuten pay at Tractor Supply?**
-1% on November 25, 2026, with no raised rate shown. Rates change daily.
+1% on December 7, 2026, the same as every morning since November 25. Rates change daily.
 
 **What is excluded?**
 The terms list one exclusion: the redemption of gift cards.

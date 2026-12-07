@@ -1,13 +1,13 @@
 ---
 title: Rakuten Temu cash back: does it work, and what is excluded?
 slug: rakuten-temu-cash-back-how-it-works
-description: Yes: 2% on November 24, 2026, on orders up to a $250 cart. Temu app orders, phones, tablets, laptops and carts filled before the click are excluded.
+description: Yes: 2% on December 7, 2026, on orders up to a $250 cart. Temu app orders, phones, tablets, laptops and carts filled before the click are excluded.
 topic: rakuten
 cta: rakuten
-checked: 2026-11-24
+checked: 2026-12-07
 ---
 
-Yes, on Temu's website only. On November 24, 2026, Rakuten's Temu page showed 2% cash back, paid on orders up to a maximum cart size of $250. Orders placed in the Temu app, phones, tablets, laptops and any order with items put in the cart before clicking through Rakuten are excluded.
+Yes, on Temu's website only. On Monday, December 7, 2026, Rakuten's Temu page showed 2% cash back, the same as on every morning since November 24, paid on orders up to a maximum cart size of $250. Orders placed in the Temu app, phones, tablets, laptops and any order with items put in the cart before clicking through Rakuten are excluded.
 
 This page is information, not financial advice. Rates change daily, so check the store page on Rakuten on the day you buy. For this morning's headline rate here and at other stores, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
@@ -106,7 +106,7 @@ Online purchases typically take 3 to 14 weeks to be confirmed, then are paid on 
 ## Quick answers
 
 **What rate does Rakuten pay at Temu?**
-2% on November 24, 2026, on orders up to a $250 cart. Rates change daily.
+2% on December 7, 2026, the same as every morning since November 24, on orders up to a $250 cart. Rates change daily.
 
 **Do Temu app orders earn Rakuten cash back?**
 No. Rakuten's terms exclude orders placed using the Temu app. The order must be completed on Temu's website.

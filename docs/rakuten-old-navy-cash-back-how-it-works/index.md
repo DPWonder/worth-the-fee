@@ -2,12 +2,12 @@
 
 Source: https://itsworththefee.com/rakuten-old-navy-cash-back-how-it-works/
 Rate read from Rakuten: 2026-12-07
-Facts checked: 2026-11-22
+Facts checked: 2026-12-07
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
 On December 7, 2026, Rakuten's page for Old Navy showed 2% cash back (2 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the lowest of our 14 daily readings since Nov 24). BeFrugal's page for Old Navy showed 9.1% cash back the same morning.
 
-Yes. On November 22, 2026, Rakuten's Old Navy page showed 2% cash back, with no raised rate. Gift cards, e-gift cards, Joseph Altuzarra items and the part of an order paid for with reward points are excluded.
+Yes. On Monday, December 7, 2026, Rakuten's Old Navy page showed 2% cash back, the same as on every morning since December 1, after 12% from November 26 to 29 and 15% on Cyber Monday. On November 22, 2026, it showed 2%, with no raised rate. Gift cards, e-gift cards, Joseph Altuzarra items and the part of an order paid for with reward points are excluded.
 
 This page is information, not financial advice. Rates change daily, so check the store page on Rakuten on the day you buy. For this morning's headline rate here and at other stores, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
@@ -71,7 +71,7 @@ The page says cash back is added to the Rakuten account the next day, as pending
 ## Quick answers
 
 **What rate does Rakuten pay at Old Navy?**
-2% on November 22, 2026, with no "was" rate shown. Rates change daily.
+2% on December 7, 2026, the same as every morning since December 1. It was 15% on Cyber Monday. Rates change daily.
 
 **Is Gap's rate the same?**
 On November 22, 2026, yes: Gap's own page also showed 2%. The two stores have separate terms.

@@ -1,13 +1,13 @@
 ---
 title: Rakuten Banana Republic cash back: does it work, and what is excluded?
 slug: rakuten-banana-republic-cash-back-how-it-works
-description: 2% on November 25, 2026, with no raised rate. Gift cards, the Peter Do Collection, Banana Republic Home and the part paid with points earn nothing.
+description: 2% on December 7, 2026, as every morning since Nov 28. Gift cards, the Peter Do Collection, Banana Republic Home and the part paid with points earn nothing.
 topic: rakuten
 cta: rakuten
-checked: 2026-11-25
+checked: 2026-12-07
 ---
 
-Yes, Rakuten pays cash back at Banana Republic. On November 25, 2026, Rakuten's Banana Republic page showed 2% cash back, with no raised rate. Gift cards, the Peter Do Collection, Banana Republic Home and the part of an order paid with reward points earn nothing.
+Yes, Rakuten pays cash back at Banana Republic. On Monday, December 7, 2026, Rakuten's Banana Republic page showed 2% cash back, the same as on every morning since November 28; it was 12% on November 26 and 27. On November 25, 2026, it showed 2%, with no raised rate. Gift cards, the Peter Do Collection, Banana Republic Home and the part of an order paid with reward points earn nothing.
 
 This page is information, not financial advice. Rates change daily, so check the store page on Rakuten on the day you buy. For this morning's headline rate at other stores, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
@@ -81,7 +81,7 @@ The posting line says cash back is added to the Rakuten account "tomorrow". Paym
 ## Quick answers
 
 **What rate does Rakuten pay at Banana Republic?**
-2% on November 25, 2026, with no raised rate shown. Rates change daily.
+2% on December 7, 2026, the same as every morning since November 28. It was 12% on November 26 and 27. Rates change daily.
 
 **Can you use a Banana Republic promo code and still get cash back?**
 Only a code listed on Rakuten. The terms say other codes will void cash back.
