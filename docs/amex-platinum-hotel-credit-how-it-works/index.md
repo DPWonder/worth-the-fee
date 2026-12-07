@@ -61,7 +61,7 @@ The date you book and pay decides the half-year, not the date you stay. One Mile
 
 ## What it is really worth
 
-The credit is worth $600 only to someone who would have paid for two such stays anyway. The card's annual fee is $895.
+The credit is worth $600 only to someone who would have paid for two such stays anyway. The card's annual fee is $895. For the welcome offer that comes with it, see [what Amex's own pages offered on December 7, 2026](/amex-platinum-welcome-offer-today/).
 
 AwardWallet notes that Amex Travel prices can differ from the hotel's own price. Compare the two before booking. A $300 credit on a rate that is $120 higher than the direct rate is worth $180.
 

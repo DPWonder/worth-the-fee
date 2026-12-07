@@ -1911,7 +1911,7 @@ def mini_cta(keys, store=None):
 # /offers/ related reading: the words that name each product in a slug or title, and pages that always come first
 # (a title is given only for a page built from readings, which has no entry in content/).
 OFFER_WORDS = {"amex": ["amexplatinum"], "chase": ["chasesapphire", "sapphirepreferred", "sapphirereserve"]}
-OFFER_FIRST = {"amex": [("amex-platinum-referral-vs-public-offer", None), ("highest-amex-platinum-welcome-offer-how-to-check", None),
+OFFER_FIRST = {"amex": [("amex-platinum-welcome-offer-today", None), ("amex-platinum-referral-vs-public-offer", None), ("highest-amex-platinum-welcome-offer-how-to-check", None),
                         ("amex-platinum-credits-real-value", None)],
                "chase": [("chase-sapphire-bonus-today", "Chase Sapphire bonus today: public offer against referral offer"),
                          ("chase-sapphire-referral-vs-public-offer", None), ("chase-sapphire-bonus-eligibility-2026", None)],

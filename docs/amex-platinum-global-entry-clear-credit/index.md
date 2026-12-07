@@ -56,7 +56,7 @@ Sources disagree on the amount. The Points Guy's main text and Amex's card page 
 | Flies domestically from an airport without CLEAR | About $19: up to $85 for PreCheck over 4.5 years |
 | Already has Global Entry from another card and no CLEAR airport | $0 |
 
-The CLEAR+ credit is worth $219 only if you would pay for CLEAR+ yourself. Many people would not. Amex Platinum's annual fee is $895, so these two credits cover a little over a quarter of it at face value. See [all the credits](/amex-platinum-credits-real-value/).
+The CLEAR+ credit is worth $219 only if you would pay for CLEAR+ yourself. Many people would not. Amex Platinum's annual fee is $895, so these two credits cover a little over a quarter of it at face value. See [all the credits](/amex-platinum-credits-real-value/), and [what Amex's own pages offered on December 7, 2026](/amex-platinum-welcome-offer-today/).
 
 ## Who should skip counting them
 

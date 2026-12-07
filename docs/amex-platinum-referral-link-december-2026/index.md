@@ -30,7 +30,7 @@ The referral page read on December 6, 2026 also said: "Welcome offers vary and y
 
 ## Referral link or public page
 
-Neither route is reliably higher. In November 2026 both used the same wording and the same $12,000 requirement. AwardWallet (June 2026) says a referral offer matches the public one most of the time, is sometimes not as good, and has rarely been higher. The only way to compare is to look at the number each route shows. The steps are on [referral against public offer](/amex-platinum-referral-vs-public-offer/) and [how to check which offer you are shown](/highest-amex-platinum-welcome-offer-how-to-check/).
+Neither route is reliably higher. In November 2026 both used the same wording and the same $12,000 requirement. AwardWallet (June 2026) says a referral offer matches the public one most of the time, is sometimes not as good, and has rarely been higher. The only way to compare is to look at the number each route shows. The steps are on [referral against public offer](/amex-platinum-referral-vs-public-offer/) and [how to check which offer you are shown](/highest-amex-platinum-welcome-offer-how-to-check/). For both routes read on one day, see [what Amex's own pages offered on December 7, 2026](/amex-platinum-welcome-offer-today/).
 
 ## What the link does not change
 
