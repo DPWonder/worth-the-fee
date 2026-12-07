@@ -17712,12 +17712,14 @@ At 15%, one order of about $34 or more. At 2%, about $251 of orders, which can b
 # Is the Rakuten $50 bonus real? What Rakuten's own terms said on December 1, 2026
 
 Source: https://itsworththefee.com/is-the-rakuten-50-bonus-real/
-Facts checked: 2026-12-05
+Facts checked: 2026-12-07
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
 Yes, the $50 bonus is a real offer written into Rakuten's own referral terms, but it is conditional and it is not paid for joining alone. As read on December 1, 2026, a new member who joins through a member's referral link gets $50 after qualifying purchases totaling at least $50 within 90 days, and the money comes with a later cash back payment, not on the day of the purchase.
 
 Read again on December 5, 2026 (and on December 4): the offer is unchanged. This site's referral link still opened a Rakuten page offering a new member a $50 bonus after $50 of spending, with the same footnote (new members only, qualifying orders totaling at least $50 within 90 days, located in the 50 United States or D.C.), and Rakuten's refer-a-friend terms gave the offer period as October 1 to December 31, 2026. The rest of this page is as read on December 1, 2026.
+
+Read December 7, 2026: Rakuten's help center also carries a $100 sign-up bonus for some new members, where Rakuten shows it: install the browser extension and make 3 qualifying purchases of $35 or more within 45 days; it cannot be combined with the referral bonus. All three routes side by side: [Rakuten sign-up bonus right now](/rakuten-sign-up-bonus-december-2026/).
 
 This page is information, not financial advice. The button on this page is this site's own refer-a-friend link, and if you join through it and qualify, the person who runs this site also gets a $50 bonus from Rakuten. That is a reason to check the claims here against Rakuten's pages, which are listed at the bottom.
 
@@ -31303,7 +31305,7 @@ Rakuten sets no deadline, but sources disagree on later switches. Linking at sig
 # Rakuten sign-up bonus, December 2026: $50 with a referral, $10 without
 
 Source: https://itsworththefee.com/rakuten-sign-up-bonus-december-2026/
-Facts checked: 2026-12-05
+Facts checked: 2026-12-07
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
 On December 5, 2026, Rakuten's sign-up bonus was $50 for a new member who joined through a member's referral link and made qualifying purchases totaling at least $50 within 90 days, and $10 for one who joined from Rakuten's own store pages with no referral. Rakuten's own page at rakuten.com/50 showed a third route the same day: $50 after installing its browser extension and making 3 purchases of $25 or more in the first 30 days. A new member gets one of these, never two, and none is paid for opening the account alone.
@@ -31325,6 +31327,18 @@ All three pages were opened on December 5, 2026: the page this site's referral l
 Rakuten's terms for its own $50 offer say it is "Not combinable with other offers including the Referral Sign Up Bonus", so a new member gets one of the three, not two.
 
 **Which route asks least for the same $50:** the referral link. It needs $50 of purchases against $75, allows 90 days against 30, counts any number of orders against three of $25 or more, and needs no browser extension. The button on this page is this site's referral link, and it opened that offer when read on December 5, 2026. Whichever page you join from, read the bonus and its conditions on the screen before you create the account, because the offer shown there is the one you get.
+
+## Is there a $100 Rakuten sign-up bonus? Read December 7, 2026
+
+**Yes, but only where Rakuten shows it to you.** Rakuten's own help center carries "Rakuten $100 Cash Back Bonus Terms" (updated December 4, 2026): a new member who joins where the $100 bonus was offered, installs Rakuten's browser extension and makes 3 qualifying purchases of $35 or more within 45 days of signing up gets $100. It is "Not combinable with other offers including the Referral Sign Up Bonus", travel, in-store and dining purchases do not count, Amazon.com orders do not count, and uninstalling the extension before the bonus is paid loses it. No public Rakuten page we opened on December 7, 2026 showed the $100 offer: rakuten.com/50 showed $50 and the referral page showed $50.
+
+| Route, read December 7, 2026 | Bonus | What a new member must do | Least you spend | Time limit | Extension needed |
+|---|---|---|---|---|---|
+| A member's referral link | $50 | Qualifying purchases totaling $50 | $50 | 90 days | No |
+| Rakuten's $50 page (rakuten.com/50) | $50 | 3 purchases of $25 or more | $75 | 30 days on the page; 45 days in the help-center terms | Yes |
+| Rakuten's $100 offer, where shown | $100 | 3 purchases of $35 or more | $105 | 45 days | Yes |
+
+**Which to take:** if Rakuten shows you the $100 offer and you will make three $35 orders that earn cash back within 45 days with the extension installed, it pays twice the referral bonus. If you are not shown it, or would rather spend $50 once with no extension, the referral link's $50 asks least. You get one of them, never two.
 
 ## The two sign-up bonuses as read on December 1, 2026
 
@@ -31368,7 +31382,7 @@ The difference between the Rakuten welcome bonus and the referral bonus is where
 ## Quick answers
 
 **How much is the Rakuten sign-up bonus in December 2026?**
-On December 1, 2026 it was $50 through a member's referral link after $50 of qualifying purchases in 90 days, or $10 from Rakuten's own store pages.
+On December 1, 2026 it was $50 through a member's referral link after $50 of qualifying purchases in 90 days, or $10 from Rakuten's own store pages. Read again December 7, 2026: the referral link still showed $50, and Rakuten's help center also carries a $100 bonus for some new members, where shown (3 purchases of $35 or more within 45 days with the browser extension; not combinable with the referral bonus).
 
 **Can you get both the $50 and the $10?**
 No. Rakuten's welcome bonus terms say it cannot be combined with the referral sign-up bonus, and each is one per new member.
@@ -31380,6 +31394,8 @@ No. The referral bonus follows at least $50 of qualifying purchases within 90 da
 
 - [Rakuten: Refer-a-friend page and current offer terms](https://www.rakuten.com/referral)
 - [Rakuten: Welcome bonus terms](https://www.rakuten.com/help/article/welcome-bonus-terms)
+- [Rakuten: $100 Cash Back Bonus Terms](https://help.ebates.com/hc/en-us/articles/43839664630675-Rakuten-100-Cash-Back-Bonus-Terms)
+- [Rakuten: $50 Cash Back Bonus Terms](https://help.ebates.com/hc/en-us/articles/43682228165139-Rakuten-50-Cash-Back-Bonus-Terms)
 - [Rakuten: Welcome Boost Bonus terms](https://www.rakuten.com/help/article/welcome-boost-bonus-20416064094355)
 - [Rakuten: Best Buy store page (welcome bonus text)](https://www.rakuten.com/bestbuy.com)
 - [Rakuten: home page](https://www.rakuten.com/)
@@ -34943,12 +34959,14 @@ Stores at their highest rate today: https://itsworththefee.com/rakuten-stores-at
 # Rakuten welcome bonus vs referral bonus: the difference, which is bigger, and can you get both?
 
 Source: https://itsworththefee.com/rakuten-welcome-bonus-vs-referral-bonus/
-Facts checked: 2026-12-04
+Facts checked: 2026-12-07
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
 The difference between the Rakuten welcome bonus and the referral bonus is where you join from: the welcome bonus is the one Rakuten's own site offers anyone ($10 after $25 of purchases on its store pages, December 3, 2026), and the referral bonus comes through a member's link ($50 after $50 of purchases within 90 days, read again on December 4, 2026). You get whichever was on the page you joined from, never both, so the referral bonus was the larger one.
 
 This page is information, not financial advice. Both amounts change, and the page you land on shows the amount that applies to you.
+
+Read December 7, 2026: Rakuten's help center also carries a $100 sign-up bonus for some new members, where Rakuten shows it: install the browser extension and make 3 qualifying purchases of $35 or more within 45 days; it cannot be combined with the referral bonus. All three routes side by side: [Rakuten sign-up bonus right now](/rakuten-sign-up-bonus-december-2026/).
 
 ## The two bonuses side by side
 
