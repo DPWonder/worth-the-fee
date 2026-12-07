@@ -687,7 +687,7 @@ def store_freshness_problems(pages):
         if not mdf.exists() or not has(mdf.read_text()[:700]):
             out.append(f"{s}: index.md does not open with {rate} read {day}")
         m = re.search(rf"<loc>{re.escape(SITE + s)}/</loc><lastmod>([^<]*)</lastmod>", sm)
-        if not m or m.group(1) < day:
+        if (m and m.group(1) < day) or (not m and f"<loc>{SITE}{s}/</loc>" in sm):   # pages kept out of the sitemap (Google cleanup 12-06) have no line
             out.append(f"{s}: sitemap lastmod is older than the reading of {day}")
         line = next((l for l in llms.splitlines() if f"({SITE}{s}/)" in l), "")
         if not has(line):
@@ -2356,6 +2356,22 @@ GOOGLE_NOINDEX = '<meta name="googlebot" content="noindex">'
 
 # E022 (2026-12-04): 25 generated store pages with no landing in GA over Nov 6 - Dec 3 and open to Google. Google is asked
 # not to index them, as E015 did, so its crawl goes to the pages people land on; Bing and the AI readers keep them. Read 12-18.
+# Outside review, Traffic Rounds 1-2 (2026-12-06; owner did it the same evening on Dom's "do now"): Google indexes 26 of ~580
+# pages. The sitemap lists only pages people reached (research/google-keep.txt, from GA), hubs and trust pages, protected pages,
+# referral and sign-up-bonus pages, and pages added in the last 7 days; a generated store page nobody reached is closed to Google.
+def _keep_list():
+    try:
+        return {l.strip().strip("/") for l in (ROOT / "research" / "google-keep.txt").read_text().splitlines() if l.strip() and not l.startswith("#")}
+    except Exception:
+        return None   # no list: nothing is trimmed
+GOOGLE_KEEP = _keep_list()
+try:
+    PROTECTED_SLUGS = set(json.loads((ROOT / "research" / "private" / "protected.json").read_text()))
+except Exception:
+    PROTECTED_SLUGS = set()
+def google_keep(slug):
+    s = slug.strip("/")
+    return GOOGLE_KEEP is None or s in GOOGLE_KEEP or s in PROTECTED_SLUGS
 GOOGLE_DROP_E022 = {"rakuten-" + s + "-cash-back-how-it-works" for s in (
     "1-800-contacts", "1-800-petmeds", "aliexpress", "backcountry", "blue-apron", "bluemercury", "bobbi-brown", "brilliant-earth", "cabelas", "casper", "champs-sports", "clinique", "crate-and-barrel", "dermstore", "e-l-f-cosmetics", "estee-lauder", "eyebuydirect", "glossier", "golf-galaxy", "grubhub", "hey-dude", "hoka", "hollister", "iherb", "jd-sports")}
 
@@ -2495,7 +2511,7 @@ def store_page(slug):
     write(path + "index.html", layout(f"{title} | {NAME}", desc, content, path,
                                       "".join(f'<script type="application/ld+json">{json.dumps(x)}</script>' for x in ld)
                                       + f'<link rel="alternate" type="text/markdown" href="{BASE}{path}index.md">'
-                                      + ('' if terms and slug not in GOOGLE_DROP_E022 else GOOGLE_NOINDEX),   # a page with its exclusions read is open to Google too
+                                      + ('' if terms and slug not in GOOGLE_DROP_E022 and google_keep(slug) else GOOGLE_NOINDEX),   # open to Google only with exclusions read and a visit in GA (2026-12-06)
                                        og_type="article"))
     md_text = (f"# {title}\n\nSource: {SITE}{path}\nRates read: {last}\nPublisher: {NAME} (independent; this page carries a disclosed referral link)\n\n"
                f"{answer}\n\n## Every reading of {store}\n\n| Day read | Headline rate |\n|---|---|\n"
@@ -3733,6 +3749,16 @@ b.addEventListener('click',function(){{try{{localStorage.setItem('wtf_noga','1')
         f = OUT / u / "index.html"
         return not f.exists() or not re.search(r'<meta name="(robots|googlebot)" content="[^"]*noindex', f.read_text())
     urls = [(u, d) for u, d in urls if _open(u)]
+    # Traffic Rounds 1-2 (2026-12-06): the sitemap names only the pages worth Google's crawl (see google_keep above).
+    import subprocess
+    _new7 = {l.split("/")[-1][:-3] for l in subprocess.run(["git", "log", "--since=7.days", "--diff-filter=A", "--name-only", "--format=", "--", "content"],
+             capture_output=True, text=True, cwd=ROOT).stdout.split() if l.endswith(".md")}
+    _hubs = {"", "offers", "fee-calculator", "about", "how-we-check-facts", "disclosure", "privacy", "cookies", "contact", "ai-facts", "data"} | {t["slug"] for t in TOPICS.values()}
+    def _worth(u):
+        s = u.strip("/")
+        return (google_keep(s) or s in _hubs or s in _new7
+                or re.search(r"referral|vs-public|vs-signing-up|sign-up-bonus|welcome-offer", s) is not None)
+    urls = [(u, d) for u, d in urls if _worth(u)]
     sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(
         f"<url><loc>{SITE}{u}</loc><lastmod>{d}</lastmod></url>\n" for u, d in urls) + "</urlset>\n"
     write("sitemap.xml", sm)
