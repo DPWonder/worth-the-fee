@@ -24,7 +24,7 @@ Rakuten's program terms describe the program as a bonus for referring friends an
 3. Make purchases that earn cash back within 90 days of signing up. Amazon.com purchases do not count, other than music.amazon.com.
 4. Be the individual who pays for those purchases.
 
-The offer on Rakuten's referral page, as read on November 27, 2026, asks for qualifying purchases totaling at least $50 within 90 days, for sign-ups from October 1 to December 31, 2026. Amounts and requirements vary and change; the details are on [how the sign-up and referral bonuses work](/rakuten-50-bonus-how-it-works/).
+The offer on Rakuten's referral page, read again on December 6, 2026, still asks for qualifying purchases totaling at least $50 within 90 days, for sign-ups from October 1 to December 31, 2026. Amounts and requirements vary and change; the details are on [how the sign-up and referral bonuses work](/rakuten-50-bonus-how-it-works/).
 
 ## Where a shared home can cause trouble
 
