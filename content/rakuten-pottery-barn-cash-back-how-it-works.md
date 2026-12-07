@@ -1,13 +1,13 @@
 ---
 title: "Rakuten Pottery Barn cash back: does it work, and what works instead?"
 slug: rakuten-pottery-barn-cash-back-how-it-works
-description: No cash back on November 28, 2026. Rakuten's Pottery Barn and West Elm pages show no rate. Crate and Barrel furniture showed 2.5% that day.
+description: No cash back on December 7, 2026, nor any morning since Nov 24: Rakuten's Pottery Barn and West Elm pages show no rate. Crate and Barrel showed 2.5% on Nov 28.
 topic: rakuten
 cta: rakuten
-checked: 2026-11-28
+checked: 2026-12-07
 ---
 
-No, not as of November 28, 2026. Rakuten's Pottery Barn page is labeled "No Cash Back", with no rate, no terms and no coupons, and its West Elm page reads the same. A Pottery Barn order started from Rakuten earns $0; what does work is cash back at some other furniture stores, a discounted gift card, and the brand's own rewards program.
+No, not as of Monday, December 7, 2026. Rakuten's Pottery Barn page is labeled "No Cash Back", as on every morning this site read it since November 24, and its West Elm page reads the same. A Pottery Barn order started from Rakuten earns $0; what does work is cash back at some other furniture stores, a discounted gift card, and the brand's own rewards program.
 
 This page is information, not financial advice. Rakuten's listings change, so check the store page on the day you buy. For this morning's rates at stores that do pay, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 

@@ -2,12 +2,12 @@
 
 Source: https://itsworththefee.com/rakuten-lululemon-cash-back-how-it-works/
 Rate read from Rakuten: 2026-12-07
-Facts checked: 2026-11-24
+Facts checked: 2026-12-07
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
 On December 7, 2026, Rakuten's page for Lululemon showed no cash back (the same on all 14 days we read it since Nov 24). BeFrugal's page for Lululemon showed no cash back the same morning.
 
-Not today. On November 24, 2026, Rakuten's lululemon page read "No Cash Back", so a purchase at lululemon.com started from Rakuten earned nothing. The same day, Rakuten showed 3% on lululemon eGift cards sold by Giftcards.com.
+Not today. On Monday, December 7, 2026, Rakuten's lululemon page read "No Cash Back", as it did on every morning this site read it since November 24, so a purchase at lululemon.com started from Rakuten earns nothing. On November 24, Rakuten showed 3% on lululemon eGift cards sold by Giftcards.com.
 
 This page is information, not financial advice. Store pages change daily, so check the store page on Rakuten on the day you buy. For this morning's headline rate at other stores, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 

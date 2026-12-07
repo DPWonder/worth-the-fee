@@ -1,13 +1,13 @@
 ---
 title: Rakuten Victoria's Secret cash back: does it work, and what is excluded?
 slug: rakuten-victorias-secret-cash-back-how-it-works
-description: 2% on November 25, 2026, with no raised rate. Gift cards, third-party products, reseller orders and orders outside the US site earn nothing.
+description: 2% on December 7, 2026, as on every morning since Nov 24. Gift cards, third-party products, reseller orders and orders outside the US site earn nothing.
 topic: rakuten
 cta: rakuten
-checked: 2026-11-25
+checked: 2026-12-07
 ---
 
-Yes. On November 25, 2026, Rakuten's Victoria's Secret page showed 2% cash back, with no raised rate two days before Black Friday. Gift cards, products sold by third parties, orders judged to be for reselling and orders placed outside the US site earn nothing.
+Yes. On Monday, December 7, 2026, Rakuten's Victoria's Secret page showed 2% cash back, the same as on every morning this site read it since November 24, Black Friday and Cyber Monday included. Gift cards, products sold by third parties, orders judged to be for reselling and orders placed outside the US site earn nothing.
 
 This page is information, not financial advice. Rates change daily, so check the store page on Rakuten on the day you buy. For this morning's headline rate at other stores, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 

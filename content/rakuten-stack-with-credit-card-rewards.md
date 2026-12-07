@@ -1,13 +1,13 @@
 ---
 title: "Can you stack Rakuten with credit card rewards and coupons?"
 slug: rakuten-stack-with-credit-card-rewards
-description: "Yes, they stack. On December 1, 2026 a $200 Macy's order showed $20 from Rakuten plus your card's rewards. A code not listed on Rakuten can void it."
+description: Yes, they stack. On December 7, 2026 a $200 Macy's order showed $20 from Rakuten (10%) plus your card's rewards. A code not listed on Rakuten can void it.
 topic: rakuten
 cta: rakuten
-checked: 2026-12-01
+checked: 2026-12-07
 ---
 
-Yes, you can stack Rakuten cash back with credit card rewards. The two come from different companies, so one purchase can earn both: at the rates we read on Rakuten on December 1, 2026, a $200 order at Macy's (10%) earns $20 from Rakuten, plus whatever the card you pay with earns. Store coupons often work as well, but Rakuten says a code it did not list can void the cash back, and a second cash back site cannot be added on top.
+Yes, you can stack Rakuten cash back with credit card rewards. The two come from different companies, so one purchase can earn both: at the rate we read on Rakuten on Monday, December 7, 2026, a $200 order at Macy's (10%) earns $20 from Rakuten, plus whatever the card you pay with earns. Store coupons often work as well, but Rakuten says a code it did not list can void the cash back, and a second cash back site cannot be added on top.
 
 This page is information, not financial advice.
 

@@ -1,13 +1,13 @@
 ---
 title: Rakuten Apple cash back: is Apple on Rakuten, and what is excluded?
 slug: rakuten-apple-cash-back-how-it-works
-description: Yes: 2% on December 2, 2026, as on all 9 days read since Nov 24, only on accessories, refurbished, AppleCare+ and Beats. New iPhones and Macs earn 0%.
+description: Yes: 2% on December 7, 2026, as on all 14 mornings read since Nov 24, only on accessories, refurbished, AppleCare+ and Beats. New iPhones and Macs earn 0%.
 topic: rakuten
 cta: rakuten
-checked: 2026-12-02
+checked: 2026-12-07
 ---
 
-Yes, Apple is on Rakuten: 2% cash back on December 2, 2026, the same as on all 9 mornings this site has read it since November 24, and only on accessories, Apple Refurbished products, AppleCare+ and Beats. A new iPhone, Mac, iPad, Apple Watch or AirPods earns nothing.
+Yes, Apple is on Rakuten: 2% cash back on Monday, December 7, 2026, the same as on all 14 mornings this site has read it since November 24, and only on accessories, Apple Refurbished products, AppleCare+ and Beats (terms read December 2). A new iPhone, Mac, iPad, Apple Watch or AirPods earns nothing.
 
 This page is information, not financial advice. Rates change daily, so check Apple's page on Rakuten on the day you buy. For this morning's rates at every store this site reads, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/), and for electronics stores only, [Rakuten electronics cash back today](/rakuten-electronics-cash-back-today/).
 

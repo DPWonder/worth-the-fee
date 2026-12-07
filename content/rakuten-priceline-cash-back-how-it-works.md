@@ -1,13 +1,13 @@
 ---
 title: "Rakuten Priceline cash back: does it work, and what is excluded?"
 slug: rakuten-priceline-cash-back-how-it-works
-description: Up to 8% on hotels (was 4%) on November 25, 2026; flights earn a flat $2. Any coupon code voids cash back, and taxes and fees do not count.
+description: Up to 8% on December 7, 2026, after up to 10% on Nov 30 and Dec 1. On Nov 25 hotels paid 8% and flights a flat $2. Any coupon code voids cash back.
 topic: rakuten
 cta: rakuten
-checked: 2026-11-25
+checked: 2026-12-07
 ---
 
-Yes, Rakuten pays cash back at Priceline. On November 25, 2026, Rakuten's Priceline page showed up to 8% cash back, marked "was 4%", with 8% on hotels and a flat $2 on flights. The biggest exclusion is coupon codes: the terms say an order placed with any coupon or promotional code earns nothing.
+Yes, Rakuten pays cash back at Priceline. On Monday, December 7, 2026, Rakuten's Priceline page showed up to 8% cash back, after up to 10% on Cyber Monday and December 1; when this site read the split on November 25, hotels paid 8% and flights a flat $2. The biggest exclusion is coupon codes: the terms say an order placed with any coupon or promotional code earns nothing.
 
 This page is information, not financial advice. Rates change daily, so check the store page on Rakuten on the day you buy. For this morning's headline rate at other stores, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 

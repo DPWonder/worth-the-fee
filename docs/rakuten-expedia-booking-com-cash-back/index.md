@@ -1,10 +1,10 @@
 # Does Rakuten give cash back on Expedia and Booking.com, and when does it pay out?
 
 Source: https://itsworththefee.com/rakuten-expedia-booking-com-cash-back/
-Facts checked: 2026-12-03
+Facts checked: 2026-12-07
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On December 3, 2026, Rakuten showed Expedia at up to 3% (3% on hotels and homes) and Booking.com at up to 5% (5% on accommodations, marked "was 4%"), with flights at a flat $1.25 and $1. Both are listed, and the cash back is added only after the trip is over: within a week at Expedia, within three months at Booking.com.
+On Monday, December 7, 2026, Rakuten showed Expedia at up to 3% and Booking.com at up to 5%, the same as on every morning since December 2 (Expedia paid up to 15% on Cyber Monday, Booking.com up to 8%); on December 3 the split was 3% on Expedia hotels and homes, 5% on Booking.com stays, and a flat $1.25 and $1 on flights. Both are listed, and the cash back is added only after the trip is over: within a week at Expedia, within three months at Booking.com.
 
 | Rakuten, December 3, 2026 | Expedia | Booking.com |
 |---|---|---|
