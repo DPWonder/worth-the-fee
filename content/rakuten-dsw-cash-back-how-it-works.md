@@ -1,13 +1,13 @@
 ---
 title: Rakuten DSW cash back: does it work, and what is excluded?
 slug: rakuten-dsw-cash-back-how-it-works
-description: 2% on November 25, 2026, with no raised rate. The part paid with rewards or gift cards and five luxury brands earn nothing.
+description: 10% on December 7, 2026, up from 2% every morning Dec 2-6. The part paid with rewards or gift cards and five luxury brands earn nothing.
 topic: rakuten
 cta: rakuten
-checked: 2026-11-25
+checked: 2026-12-07
 ---
 
-Yes. On November 25, 2026, Rakuten's DSW page showed 2% cash back, with no raised rate two days before Black Friday. The part of an order paid with rewards, gift cards and purchases made with gift cards, and five named luxury brands earn nothing.
+Yes. On Monday, December 7, 2026, Rakuten's DSW page showed 10% cash back, up from 2% on every morning from December 2 to December 6. The part of an order paid with rewards, gift cards and purchases made with gift cards, and five named luxury brands earn nothing.
 
 This page is information, not financial advice. Rates change daily, so check the store page on Rakuten on the day you buy. For this morning's headline rate at other stores, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 

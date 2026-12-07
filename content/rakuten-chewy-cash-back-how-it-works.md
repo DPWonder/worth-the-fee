@@ -1,13 +1,13 @@
 ---
 title: Rakuten Chewy cash back: does it work, and what is excluded?
 slug: rakuten-chewy-cash-back-how-it-works
-description: Yes: 4% on December 3, 2026 (usual rate 2%), down from 15% on Cyber Monday. Prescriptions, flea and tick products, gift cards and repeat Autoship earn nothing.
+description: Yes: 2% on December 7, 2026, down from 6% on Dec 5-6 and 15% on Cyber Monday. Prescriptions, flea and tick, gift cards and repeat Autoship earn nothing.
 topic: rakuten
 cta: rakuten
-checked: 2026-12-03
+checked: 2026-12-07
 ---
 
-On December 3, 2026, Rakuten's Chewy page showed 4% cash back, marked "was 2%", after 15% on Cyber Monday. Yes, Rakuten pays at Chewy: pet prescriptions, flea and tick products, Chewy+ subscriptions, gift cards and every Autoship order after the first are excluded.
+On Monday, December 7, 2026, Rakuten's Chewy page showed 2% cash back, down from 6% on December 5 and 6 and 4% on December 2 to 4, after 15% on Cyber Monday. Yes, Rakuten pays at Chewy: pet prescriptions, flea and tick products, Chewy+ subscriptions, gift cards and every Autoship order after the first are excluded.
 
 | Chewy on Rakuten, December 3, 2026 | Reading |
 |---|---|

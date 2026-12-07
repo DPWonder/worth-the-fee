@@ -1,13 +1,13 @@
 ---
 title: Rakuten Macy's cash back: does it work, and what is excluded?
 slug: rakuten-macys-cash-back-how-it-works
-description: Rakuten Macy's cash back read 6% on December 4, 2026 (was 2%), after 15% on Cyber Monday and 10% on Dec 1. Furniture and electronics earn 1.5%.
+description: Rakuten showed 10% cash back at Macy's on December 7, 2026, up from 8% on Dec 5-6 and 6% on Dec 2-4. Furniture and electronics earn 1.5%.
 topic: rakuten
 cta: rakuten
-checked: 2026-12-04
+checked: 2026-12-07
 ---
 
-On December 1, 2026, the morning after Cyber Monday, Rakuten showed 10% cash back at Macy's, down from 15% on Cyber Monday and still above the usual 2%. Furniture, mattresses, electronics and marketplace seller items earn 1.5%, and gift cards and a list of brands earn nothing.
+On Monday, December 7, 2026, Rakuten showed 10% cash back at Macy's, up from 8% on December 5 and 6 and 6% on December 2 to 4, after 15% on Cyber Monday; the usual rate is 2%. Furniture, mattresses, electronics and marketplace seller items earn 1.5%, and gift cards and a list of brands earn nothing.
 
 This page is information, not financial advice. Rates change daily, so check the store page on Rakuten on the day you buy. For this morning's headline rate here and at other stores, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 

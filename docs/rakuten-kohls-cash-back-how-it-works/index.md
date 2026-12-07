@@ -2,12 +2,12 @@
 
 Source: https://itsworththefee.com/rakuten-kohls-cash-back-how-it-works/
 Rate read from Rakuten: 2026-12-07
-Facts checked: 2026-12-01
+Facts checked: 2026-12-07
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
 On December 7, 2026, Rakuten's page for Kohl's showed 2% cash back (2 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the same on all 14 days we read it since Nov 24). BeFrugal's page for Kohl's showed 7.1% cash back the same morning.
 
-On December 1, 2026, the morning after Cyber Monday, Rakuten showed 2% cash back at Kohl's, the same rate as on Cyber Monday, on Black Friday and on every morning since November 24. Gift cards, Apple and Google products and the part of an order paid with Kohl's Cash earn nothing. Whether a Rakuten-tracked order still earns new Kohl's Cash is not confirmed by either company.
+On Monday, December 7, 2026, Rakuten showed 2% cash back at Kohl's, the same rate as on every morning since November 24, Black Friday and Cyber Monday included. Gift cards, Apple and Google products and the part of an order paid with Kohl's Cash earn nothing. Whether a Rakuten-tracked order still earns new Kohl's Cash is not confirmed by either company.
 
 This page is information, not financial advice. Rates change daily, so check Kohl's page on Rakuten on the day you shop. For this morning's headline rate here and at other stores, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 

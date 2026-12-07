@@ -1,13 +1,13 @@
 ---
 title: Rakuten Neiman Marcus cash back: does it work, and what is excluded?
 slug: rakuten-neiman-marcus-cash-back-how-it-works
-description: 15% on November 25, 2026, raised from 2%. Jewelry, watches, Prada, gift cards, phone orders and app orders earn nothing.
+description: Up to 15% on December 7, 2026, up from 2% on Dec 3-6. Jewelry, watches, Prada, gift cards, phone orders and app orders earn nothing.
 topic: rakuten
 cta: rakuten
-checked: 2026-11-25
+checked: 2026-12-07
 ---
 
-Yes, Rakuten pays cash back at Neiman Marcus. On November 25, 2026, Rakuten's Neiman Marcus page showed 15% cash back, marked "was 2%". Jewelry, watches, Prada, gift cards, phone orders and orders placed through the Neiman Marcus app earn nothing.
+Yes, Rakuten pays cash back at Neiman Marcus. On Monday, December 7, 2026, Rakuten's Neiman Marcus page showed up to 15% cash back, up from 2% on every morning from December 3 to December 6. Jewelry, watches, Prada, gift cards, phone orders and orders placed through the Neiman Marcus app earn nothing.
 
 This page is information, not financial advice. Rates change daily, so check the store page on Rakuten on the day you buy. For this morning's headline rate at other stores, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
