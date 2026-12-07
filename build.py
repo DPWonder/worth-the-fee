@@ -753,6 +753,36 @@ def home_rates_html():
             f'{category_links_html()}{mini_cta(["rakuten"])}</div></section>')
 
 
+HERO_BONUS_SLUGS = ("rakuten-referral-link-december-2026", "capital-one-shopping-referral-link-december-2026",
+                    "amex-platinum-referral-link-december-2026")
+
+
+def hero_bonus_html(pages):
+    """Home first screen (2026-12-07, E-bet 'home first screen'): the three referral-link pages that took the presses in
+    Dec 4-6 (Rakuten, Capital One Shopping, Amex Platinum), each with its own page's dated description so nothing is written
+    twice, then one line naming the stores that are at the highest Rakuten rate we have read, from this morning's reading.
+    Why: home took the most landings and kept readers 0 to 6 seconds with no press; its first screen spoke about travel cards."""
+    by = {p["slug"]: p for p in pages}
+    items = "".join(f'<li><a href="{BASE}{sl}/">{esc(by[sl]["title"].split(":")[0])}</a>: {esc(re.sub(r"^(Yes|No)\. ", "", by[sl]["description"]))}</li>'
+                    for sl in HERO_BONUS_SLUGS if sl in by)
+    if not items:
+        return ""
+    line = ""
+    if STORE_RATES:
+        day = next(iter(STORE_RATES.values()))[2]
+        highs = []
+        for slug, (store, rate, d) in STORE_RATES.items():
+            st = standing(slug) if slug else None
+            if st and st[0] == "high" and d == day and (n := _pct(rate)):
+                highs.append((-n, store, slug, rate))
+        highs.sort()
+        if highs:
+            names = ", ".join(f'<a href="{BASE}{sl}/">{esc(st)}</a> {esc(_say(r))}' for _, st, sl, r in highs[:3])
+            line = (f'<p class="herohigh">At the highest Rakuten rate we have read, on {date.fromisoformat(day).strftime("%B %-d")}'
+                    f'{read_time(day)}: {names}. <a href="{BASE}{HILO_PATH}">Every store at its high today</a></p>')
+    return (f'<div class="herobonus"><h2>Sign-up bonuses, read from each program\'s own page</h2><ul>{items}</ul>{line}</div>')
+
+
 HILO_PATH = "rakuten-stores-at-highest-rate-today/"
 
 
@@ -1980,9 +2010,16 @@ def short_title(title, path):
     if slug in PROTECTED:
         # A page protected after its title was shortened keeps the shortened title it had (pulse 2026-12-06: the
         # Capital One Shopping referral link page regained " | Worth the Fee" the moment it was protected).
-        t = title.removesuffix(f" | {NAME}")
+        # The same holds for a title cut at its colon before protection (owner review 2026-12-07: the Capital One
+        # Shopping vs-directly page was protected with its colon-cut title).
         want = PROTECTED_TITLES.get(slug, "")
-        return t if want and re.sub(r"\d+", "#", t) == want and re.sub(r"\d+", "#", title) != want else title
+        t = title.removesuffix(f" | {NAME}")
+        cands = [t] + [t.split(sep, 1)[0] for sep in (": ", " - ", " — ") if 25 <= len(t.split(sep, 1)[0]) <= 65]
+        if want and re.sub(r"\d+", "#", title) != want:
+            for c in cands:
+                if re.sub(r"\d+", "#", c) == want:
+                    return c
+        return title
     t = title.removesuffix(f" | {NAME}")
     if len(t) <= 65:
         return t
@@ -3468,6 +3505,7 @@ def build():
     home = f"""<section class="hero"><div class="wrap">
 <p class="eyebrow">Independent. Sourced. Dated.</p>
 <h1>Is it worth the fee?</h1>
+{hero_bonus_html(pages)}
 <p class="lede">Travel cards and programs sell a big number. We work out what it is worth for the way <em>you</em> travel, and we say so when the answer is no.</p>
 <p class="herocta"><a class="btn" href="{BASE}fee-calculator/">Try the annual fee calculator</a> <a class="btn" href="{BASE}rakuten-cash-back-rates-today-by-store/">Today's Rakuten rates at {TRACKED} stores</a> <a class="btn" href="{BASE}rakuten-referral-link-december-2026/">New to Rakuten? The $50 referral bonus, read this month</a></p>
 </div></section>

@@ -366,3 +366,10 @@ section.homeqa { padding: 32px 0; }
 .homeqa .qa p { margin: 0; }
 
 .minicta.quickjoin { margin-top: 0 !important; background: #fffaf0; }
+/* home first screen: sign-up bonuses read this week (2026-12-07) */
+.herobonus { background: rgba(255,255,255,.06); border: 1px solid rgba(255,255,255,.14); border-radius: 12px; padding: 16px 18px; margin: 0 0 28px; max-width: 760px; }
+.herobonus h2 { font-size: 17px; margin: 0 0 8px; color: var(--hero-text); }
+.herobonus ul { margin: 0; padding-left: 18px; color: var(--hero-muted); font-size: 15px; line-height: 1.5; }
+.herobonus li { margin: 4px 0; }
+.herobonus a, .herohigh a { color: var(--gold); }
+.herohigh { margin: 10px 0 0; font-size: 14px; color: var(--hero-muted); }
