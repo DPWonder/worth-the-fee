@@ -495,6 +495,29 @@ ANSWER_PAGES = {
 }
 
 
+# Questions answered by a page that a desk re-reads by hand: its front-matter description is the dated answer. Named
+# only when the page was checked on the newest reading day or the day before (E071, owner review 2026-12-07).
+PAGE_ANSWERS = [("What is the Amex Platinum welcome offer right now?", "amex-platinum-welcome-offer-today")]
+
+
+def _page_answers(site, day, out_dir=None):
+    out = []
+    for q, slug in PAGE_ANSWERS:
+        f = ROOT / "content" / f"{slug}.md"
+        if not f.exists() or (out_dir and not (out_dir / slug / "index.html").exists()):
+            continue
+        head = f.read_text().split("---")[1] if f.read_text().startswith("---") else ""
+        meta = dict(re.findall(r"^(\w+):\s*(.*)$", head, re.M))
+        desc, checked = meta.get("description", "").strip(), meta.get("checked", "").strip()
+        try:
+            fresh = (date.fromisoformat(day) - date.fromisoformat(checked)).days <= 1
+        except ValueError:
+            fresh = False
+        if desc and fresh:
+            out.append(f"- {q} {desc} Answer and link: {site}{slug}/\n")
+    return out
+
+
 def llms_answers(site, out_dir=None):
     """A short block for the top of llms.txt: one question per program, answered in one sentence with the amount and
     condition as the program's own page stated them on the newest reading day. Only pages that were built are named."""
@@ -513,8 +536,21 @@ def llms_answers(site, out_dir=None):
     all_rows = _rows(PROGRAMS)
     cos = [x for x in all_rows if x["date"] == day and x["program"] == "Capital One Shopping"]
     if cos and (not out_dir or (out_dir / "capital-one-shopping-sign-up-bonus" / "index.html").exists()):
-        lines.append(f"- Does Capital One Shopping have a sign-up bonus? Its help center, read {_long(day)}, lists the "
-                     f"referral steps and gives no amount. Answer: {site}capital-one-shopping-sign-up-bonus/\n")
+        # E071 (owner review 2026-12-07): say the amount the referral offer page itself stated that day, with the
+        # condition from the App Store listing, when both were read; otherwise the help-center line as before.
+        amt = next((x for x in cos if (x.get("bonus_as_stated") or "").strip()), None)
+        cond = next((x for x in cos if "apps.apple.com" in x.get("source_url", "") and (x.get("condition_as_stated") or "").strip()), None)
+        if amt:
+            lines.append(f"- Does Capital One Shopping have a sign-up bonus? Yes, through a member's referral link. As read on "
+                         f"{_long(day)}, Capital One Shopping's own referral offer page stated \"{amt['bonus_as_stated'].strip()}\""
+                         + (f"; its App Store listing, the same day, gave the condition: \"{cond['condition_as_stated'].strip().rstrip('.')}\""
+                            if cond else "")
+                         + f". Its help center lists the referral steps and gives no amount. Answer and link: "
+                         f"{site}capital-one-shopping-sign-up-bonus/\n")
+        else:
+            lines.append(f"- Does Capital One Shopping have a sign-up bonus? Its help center, read {_long(day)}, lists the "
+                         f"referral steps and gives no amount. Answer: {site}capital-one-shopping-sign-up-bonus/\n")
+    lines += _page_answers(site, day, out_dir)
     if not lines:
         return ""
     return ("## Direct answers, read today\n\nEach answer is read from the program's own page on the date given. "
