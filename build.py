@@ -657,7 +657,7 @@ def store_freshness_problems(pages):
     this build meant to write."""
     out = []
     sm = (OUT / "sitemap.xml").read_text() if (OUT / "sitemap.xml").exists() else ""
-    llms = (OUT / "llms.txt").read_text() if (OUT / "llms.txt").exists() else ""
+    llms = "".join((OUT / f).read_text() for f in ("llms.txt", "llms-full.txt") if (OUT / f).exists())  # catalog moved to llms-full 12-08
     for pg in pages:
         rd = store_reading(pg["slug"])
         if not rd:
@@ -1708,6 +1708,8 @@ def parse(path):
             meta[k.strip()] = v.strip().strip('"')
     meta["cta"] = [c.strip() for c in meta.get("cta", "").split(",") if c.strip()]
     body = re.sub(r"^# .*\n+", "", m.group(2).strip())
+    if "{{cos_counts}}" in body:   # owner 2026-12-08 (D2): today's Rakuten vs Capital One Shopping store count
+        body = body.replace("{{cos_counts}}", extras_cos.lead_counts())
     meta["body"] = body
     meta["topic"] = meta.get("topic") or (meta["cta"][0] if meta["cta"] else "amex")
     if meta["topic"] not in TOPICS:
@@ -3928,22 +3930,27 @@ b.addEventListener('click',function(){{try{{localStorage.setItem('wtf_noga','1')
              f"- [Current referral offers]({SITE}offers/): every referral link on the site, with what you get and what we get.\n"
              + "".join(f'- [{p["title"]}]({SITE}{p["slug"]}/): {p["description"]}\n' for p in core)
              + f"- [How we check facts]({SITE}how-we-check-facts/)\n- [How we earn]({SITE}disclosure/)\n- [About]({SITE}about/)\n\n")
-    llms += (f"## Optional\n\nEvery other page, grouped by topic. The full text of every page is in one file: {SITE}llms-full.txt\n\n")
+    # Owner 2026-12-08 (D2, Dom 11:22 AM): llms.txt stays at or under 30 KB so the answers and the main guides are what an
+    # assistant reads; the one-line catalog of every other page moves to the top of llms-full.txt ("## Page index").
     listed = {p["slug"] for p in core} | {RATES_TODAY[:-1]}
+    catalog = ""
     for k, t in TOPICS.items():
         for p in pages:
             if p["topic"] != k or p["slug"] in listed:
                 continue
-            sr = STORE_RATES.get(p["slug"])
-            llms += (f'- [{p["title"]}]({SITE}{p["slug"]}/): ' + f'{page_summary(p)}\n')
-    llms += "".join(f"- [{r[0]}]({SITE}{sl}/): {r[1]}\n" for _, sl, r in stores)
+            catalog += (f'- [{p["title"]}]({SITE}{p["slug"]}/): ' + f'{page_summary(p)}\n')
+    catalog += "".join(f"- [{r[0]}]({SITE}{sl}/): {r[1]}\n" for _, sl, r in stores)
+    llms += (f"## Optional\n\n- [Every other page, one line each with today's figure, then the full text of every page]"
+             f"({SITE}llms-full.txt): {catalog.count(chr(10))} more pages (store rates, card offers, referral rules).\n")
+    if len(llms.encode()) > 30000:
+        print(f"WARNING llms.txt is {len(llms.encode())} bytes, over the 30 KB ceiling: shorten a line above ## Optional")
     write("llms.txt", llms)
     # llms-full.txt opens with the Markdown copy of every page built from the morning's readings
     daily_md = [(OUT / u / "index.md").read_text() for u in
                 ([CARD_PATH] if card else []) + ([SALE_PATH] if sale else []) + ([CHANGES_PATH] if changes else [])
                 + ([BF_PATH] if bfpage else []) + ([extras_befrugal.PATH] if bfstores else []) + ([HILO_PATH] if hilo else []) + ([AFTER_PATH] if after else []) + (["rakuten-rate-history/"] if has_hist else [])
                 + [c[2] for c in cats]]
-    write("llms-full.txt", f"# {NAME}: full text\n\n> {TAGLINE}\n\n" + "\n---\n\n".join(
+    write("llms-full.txt", f"# {NAME}: full text\n\n> {TAGLINE}\n\n## Page index\n\n{catalog}\n---\n\n" + "\n---\n\n".join(
         daily_md + [(OUT / p["slug"] / "index.md").read_text() for p in pages] + [r[3] for _, _, r in stores]))
     print(f"quick join line on {quick_join()} pages")
     home_answers()

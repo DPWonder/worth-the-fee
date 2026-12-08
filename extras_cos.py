@@ -128,6 +128,19 @@ def facts(b, day=None, rows=None):
             "s1": " ".join(x for x in (counts, gaps_rk, gaps_co) if x)}
 
 
+def lead_counts():
+    """Owner 2026-12-08 (D2): the day's two-site count for the hand-written comparison page's first paragraph, filled in
+    at build time ({{cos_counts}} in content/rakuten-vs-capital-one-shopping.md) so it never goes stale."""
+    try:
+        f = facts(_b())
+    except Exception:
+        f = None
+    if not f:
+        return "Which of the two pays the higher rate depends on the store"
+    return (f"Of {f['n']} stores read on both sites on {f['long']}, Rakuten's headline rate was higher at "
+            f"{len(f['rkw'])}, Capital One Shopping's at {len(f['cow'])}")
+
+
 def faq(f):
     """Three questions in a shopper's words, each answered only from the day's readings and the two sites' stated terms."""
     a1 = f["counts"] + " Neither site showed the higher rate at every store."
