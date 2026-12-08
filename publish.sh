@@ -69,7 +69,15 @@ q = "research/private/bing-submit-next.txt"
 old = [l.strip() for l in open(q) if l.strip()] if __import__("os").path.exists(q) else []
 # Newest changes go first, so a page changed today reaches Bing at the next reset, ahead of the backlog.
 new = [l.strip() for l in open("changed-urls.txt") if l.strip()]
-open(q, "w").write("".join(u + "\n" for u in new + [u for u in old if u not in new]))
+# Owner 2026-12-08 (huddle): new, protected and re-checked pages first, then protected pages already waiting, then the rest.
+import json, os
+first = [l.strip() for l in open("changed-first.txt") if l.strip()] if os.path.exists("changed-first.txt") else []
+try:
+    prot = {"https://itsworththefee.com/" + k + "/" for k in json.load(open("research/private/protected.json")) if k}
+except Exception:
+    prot = set()
+seen = set()
+open(q, "w").write("".join(u + "\n" for u in first + [u for u in new + old if u in prot] + new + old if not (u in seen or seen.add(u))))
 PY
   python3 research/private/bing-submit.py next 2>&1 | tail -1 || true
 fi

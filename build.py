@@ -629,9 +629,20 @@ def store_page_md(pg, t):
             f'Stores at their highest rate today: {SITE}{HILO_PATH}\n')
 
 
+def rate_changed_day(slug):
+    """The day this store's headline rate last differed from the reading before it (its first reading if it never changed).
+    Owner 2026-12-08 (huddle): the sitemap's lastmod follows real changes, not every morning's unchanged reading."""
+    h = STORE_HISTORY.get(slug, [])
+    d = h[0][0] if h else ""
+    for (_, a), (day, b) in zip(h, h[1:]):
+        if a != b:
+            d = day
+    return d
+
+
 def page_lastmod(pg, today):
     t = store_today(pg)
-    return t["modified"] if t else pg.get("checked", today)
+    return max(str(pg.get("checked") or ""), rate_changed_day(pg["slug"])) or today if t else pg.get("checked", today)
 
 
 def page_summary(pg):
@@ -687,8 +698,8 @@ def store_freshness_problems(pages):
         if not mdf.exists() or not has(mdf.read_text()[:700]):
             out.append(f"{s}: index.md does not open with {rate} read {day}")
         m = re.search(rf"<loc>{re.escape(SITE + s)}/</loc><lastmod>([^<]*)</lastmod>", sm)
-        if (m and m.group(1) < day) or (not m and f"<loc>{SITE}{s}/</loc>" in sm):   # pages kept out of the sitemap (Google cleanup 12-06) have no line
-            out.append(f"{s}: sitemap lastmod is older than the reading of {day}")
+        if (m and m.group(1) != page_lastmod(pg, day)) or (not m and f"<loc>{SITE}{s}/</loc>" in sm):   # pages kept out of the sitemap (Google cleanup 12-06) have no line
+            out.append(f"{s}: sitemap lastmod is not the page's last rate change or fact check")
         line = next((l for l in llms.splitlines() if f"({SITE}{s}/)" in l), "")
         if not has(line):
             out.append(f"{s}: llms.txt line does not state {rate} read {day}")
@@ -1942,6 +1953,23 @@ def join_line():
             f'if you sign up. The terms as read this month: <a href="{BASE}{REFERRAL_PAGE}">Rakuten referral link, December 2026</a>.</span> '
             f'<a class="btn small" rel="sponsored nofollow" data-go="rakuten" data-pos="mid" href="{BASE}go/rakuten/">'
             f'{esc(LINKS["rakuten"]["button"])}</a></p>')
+
+
+# Owner 2026-12-08 (huddle, D4): how the bonus turns from pending into paid, from links.json's offer lines and the page's own text.
+QUALIFY_PAGES = {"capital-one-shopping-sign-up-bonus", "rakuten-50-bonus-how-it-works",
+                 "rakuten-sign-up-bonus-december-2026", "rakuten-referral-link-vs-signing-up-directly"}
+QUALIFY = {"rakuten": ["Join through the link.", "Spend $50 on qualifying purchases within 90 days of joining.",
+                       "Returned, canceled or exchanged orders and most gift cards do not count toward the $50."],
+           "capitaloneshopping": ["Join through the link (no Capital One card needed).", "Install the browser extension within 7 days.",
+                                  "Spend at least $10 within 30 days, verify your email and keep using the extension for 90 days."]}
+
+
+def qualify_html(pg):
+    k = next((k for k in pg.get("cta") or [] if k in QUALIFY), None)
+    if pg["slug"] not in QUALIFY_PAGES or not k:
+        return ""
+    return ('<div class="qualify"><p class="eyebrow">How the bonus turns from pending to paid</p><ol>'
+            + "".join(f"<li>{esc(s)}</li>" for s in QUALIFY[k]) + "</ol></div>")
 
 
 def calc_link(pg):
@@ -3462,7 +3490,7 @@ def build():
             f'<article class="prose"><h1>{esc(pg["title"])}</h1>'
             f'<p class="meta"><span>{stamp}</span><span>{pg["minutes"]} min read</span>'
             f'<span><a href="{BASE}how-we-check-facts/">How we check facts</a></span></p>'
-            f'{disclosure}<div class="answer"><p class="eyebrow">The short answer</p>{answer_html}</div>{rate_line}{mini_cta(pg["cta"], store=sr or newest_reading(pg["slug"]))}{calc_link(pg)}'
+            f'{disclosure}<div class="answer"><p class="eyebrow">The short answer</p>{answer_html}</div>{rate_line}{mini_cta(pg["cta"], store=sr or newest_reading(pg["slug"]))}{qualify_html(pg)}{calc_link(pg)}'
             f'{body_html}{cta_html(pg["cta"])}'
             f'<figure class="pinimg"><img src="{BASE}pin/{pg["slug"]}.png" width="1000" height="1500" loading="lazy" '
             f'alt="{esc(pg["title"])}" data-pin-description="{esc(pg["description"])} We earn from referral links on our site.">'
@@ -3745,7 +3773,7 @@ b.addEventListener('click',function(){{try{{localStorage.setItem('wtf_noga','1')
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <link rel="stylesheet" href="{BASE}style.css">
 {ANALYTICS}
-<script>try{{if(window.gtag)gtag('event','referral_redirect',{{link:'{k}',transport_type:'beacon'}});}}catch(e){{}}</script>
+<script>try{{var f='(direct)';try{{var r=new URL(document.referrer);f=r.host===location.host?r.pathname:r.host;}}catch(e){{}}if(window.gtag)gtag('event','referral_redirect',{{link:'{k}',from_page:f,transport_type:'beacon'}});}}catch(e){{}}</script>
 <meta http-equiv="refresh" content="1;url={url}"></head>
 <body><main><div class="wrap narrow"><p style="margin-top:80px">Opening {esc(v["name"])}. If nothing happens, <a rel="sponsored nofollow" href="{url}">continue here</a>.</p></div></main></body></html>"""
         write(f"go/{k}/index.html", page)
@@ -3922,6 +3950,14 @@ b.addEventListener('click',function(){{try{{localStorage.setItem('wtf_noga','1')
     # the pages whose built HTML differs from the copy last published: the only ones search engines are told about
     changed = [u for u, _ in urls if before.get(u + "index.html") != _blob_id((OUT / u / "index.html").read_bytes())]
     (ROOT / "changed-urls.txt").write_text("".join(SITE + u + "\n" for u in changed))
+    # Owner 2026-12-08 (huddle): the pages Bing should get first: new pages, protected pages and hand-written pages re-checked today.
+    try:
+        prot = set(json.loads((ROOT / "research/private/protected.json").read_text()))
+    except Exception:
+        prot = set()
+    fresh = {p["slug"] + "/" for p in pages if str(p.get("checked", "")) == str(date.today())}
+    first = [u for u in changed if (u + "index.html") not in before or u.rstrip("/") in prot or u in fresh]
+    (ROOT / "changed-first.txt").write_text("".join(SITE + u + "\n" for u in first))
     (ROOT / "urls.txt").write_text("\n".join(SITE + u for u, _ in urls) + "\n")
     stale = store_freshness_problems(pages)
     if stale:

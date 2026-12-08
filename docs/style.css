@@ -373,3 +373,8 @@ section.homeqa { padding: 32px 0; }
 .herobonus li { margin: 4px 0; }
 .herobonus a, .herohigh a { color: var(--gold); }
 .herohigh { margin: 10px 0 0; font-size: 14px; color: var(--hero-muted); }
+
+/* Owner 2026-12-08: pending-to-paid checklist on the bonus pages */
+.qualify{margin:1rem 0;padding:.75rem 1rem;border:1px solid var(--line,#ddd);border-radius:8px}
+.qualify ol{margin:.25rem 0 0 1.25rem;padding:0}
+.qualify li{margin:.2rem 0}
