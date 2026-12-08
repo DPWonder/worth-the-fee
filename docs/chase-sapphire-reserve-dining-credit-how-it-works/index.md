@@ -1,10 +1,10 @@
 # How does the Sapphire Reserve dining credit (Exclusive Tables) work, and which restaurants count?
 
 Source: https://itsworththefee.com/chase-sapphire-reserve-dining-credit-how-it-works/
-Facts checked: 2026-11-21
+Facts checked: 2026-12-07
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-The Sapphire Reserve dining credit pays back up to $150 from January to June and up to $150 from July to December when you pay with the card at a restaurant in the Sapphire Reserve Exclusive Tables list on OpenTable. Only those restaurants count, reported at roughly 360 to 400 in about 50 US cities and metro areas, so the credit is worth nothing in a city without one.
+The Sapphire Reserve dining credit pays back up to $150 from January to June and up to $150 from July to December when you pay with the card at a restaurant in the Sapphire Reserve Exclusive Tables list on OpenTable, so this year's second $150 covers meals through December 31, 2026 (Chase's guide, re-read December 7, 2026). Only those restaurants count, reported at roughly 360 to 400 in about 50 US cities and metro areas, so the credit is worth nothing in a city without one.
 
 This page is information, not financial advice. The card's other credits are on [the full credits page](/chase-sapphire-reserve-credits-real-value/); this page covers only dining.
 
