@@ -3865,7 +3865,13 @@ b.addEventListener('click',function(){{try{{localStorage.setItem('wtf_noga','1')
         llms += f"- [{sale[0]}]({SITE}{SALE_PATH}): {sale[1]} Readings as CSV: {SITE}data/rakuten-events.csv\n"
     if RATES_TODAY[:-1] in by_slug:
         tp = by_slug[RATES_TODAY[:-1]]
-        top = sorted(((_pct(r) or 0, s) for s, r, _ in STORE_RATES.values()), reverse=True)[:1]
+        # Owner 2026-12-08 (huddle): include the generated store pages read the same day, as home_rates_html does,
+        # so this line names the same top store as the 10%+ lines above it (it said Viator 10% while McAfee read 95%).
+        _day = next(iter(STORE_RATES.values()))[2] if STORE_RATES else None
+        _all = [(_pct(r) or 0, s) for s, r, _ in STORE_RATES.values()]
+        _all += [(_pct(h[-1][1]) or 0, g["store"]) for g in GENERATED.values()
+                 if (h := STORE_HISTORY.get(g["key"], [])) and h[-1][0] == _day]
+        top = sorted(_all, reverse=True)[:1]
         llms += (f'- [{tp["title"]}]({SITE}{RATES_TODAY}): {tp["description"]}'
                  + (f" Highest headline rate read: {top[0][0]:g}% at {top[0][1]}." if top else "") + "\n")
     if changes:

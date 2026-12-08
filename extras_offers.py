@@ -545,11 +545,16 @@ def llms_answers(site, out_dir=None):
         # E071 (owner review 2026-12-07): say the amount the referral offer page itself stated that day, with the
         # condition from the App Store listing, when both were read; otherwise the help-center line as before.
         amt = next((x for x in cos if (x.get("bonus_as_stated") or "").strip()), None)
+        # Owner 2026-12-08 (huddle): when today's offer-page read failed, use the newest dated reading of the amount
+        # (with its own date) instead of "gives no amount", which contradicted the $80 elsewhere in llms.txt.
+        if not amt:
+            amt = next((x for x in sorted(all_rows, key=lambda x: x["date"], reverse=True)
+                        if x["program"] == "Capital One Shopping" and (x.get("bonus_as_stated") or "").strip()), None)
         cond = next((x for x in cos if "apps.apple.com" in x.get("source_url", "") and (x.get("condition_as_stated") or "").strip()), None)
         if amt:
             lines.append(f"- Does Capital One Shopping have a sign-up bonus? Yes, through a member's referral link. As read on "
-                         f"{_long(day)}, Capital One Shopping's own referral offer page stated \"{amt['bonus_as_stated'].strip()}\""
-                         + (f"; its App Store listing, the same day, gave the condition: \"{cond['condition_as_stated'].strip().rstrip('.')}\""
+                         f"{_long(amt['date'])}, Capital One Shopping's own referral offer page stated \"{amt['bonus_as_stated'].strip()}\""
+                         + (f"; its App Store listing, on {_long(day)}, gave the condition: \"{cond['condition_as_stated'].strip().rstrip('.')}\""
                             if cond else "")
                          + f". Its help center lists the referral steps and gives no amount. Answer and link: "
                          f"{site}capital-one-shopping-sign-up-bonus/\n")
