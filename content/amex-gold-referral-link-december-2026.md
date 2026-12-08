@@ -7,7 +7,7 @@ cta: amex
 checked: 2026-12-06
 ---
 
-No, not on December 6, 2026: the Amex Gold Card offer reached through a referral link and the offer on Amex's public page were worded the same, as high as 100,000 Membership Rewards points after $8,000 of purchases in the first 6 months, with a $325 annual fee. Amex shows each applicant their own number before they accept the card, so the 100,000 is the top of a range on both routes, not a promise.
+No, not on December 6, 2026: the Amex Gold Card offer reached through a referral link and the offer on Amex's public page were worded the same, as high as 100,000 Membership Rewards points after $8,000 of purchases in the first 6 months, with a $325 annual fee. Amex shows each applicant their own number before they accept the card, so the 100,000 is the top of a range on both routes, not a promise. Amex's public Gold Card page, read again on December 8, 2026, still said as high as 100,000 points after $8,000 in 6 months with a $325 fee; the referral route was not re-read that day.
 
 This page is information, not financial advice. The button on this page is this site's own refer-a-friend link. If you are approved, the person who runs this site earns Membership Rewards points from Amex. The link opens Amex's referral page for the Platinum Card; the Gold Card is reached from there, as set out below.
 

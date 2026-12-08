@@ -1,10 +1,10 @@
 # How does the Sapphire Reserve credit for The Edit hotels work, and what are the catches?
 
 Source: https://itsworththefee.com/chase-sapphire-reserve-the-edit-credit-how-it-works/
-Facts checked: 2026-11-21
+Facts checked: 2026-12-08
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-The Sapphire Reserve gives up to $250 back on a prepaid stay of two nights or more at a hotel in Chase's The Edit collection, on up to two separate bookings per calendar year, for $500 in total. The catches are the two-night minimum, the need to prepay, hotel prices that often run $500 a night or more, and the fact that one booking can never earn more than $250.
+The Sapphire Reserve gives up to $250 back on a prepaid stay of two nights or more at a hotel in Chase's The Edit collection, on up to two separate bookings per calendar year, for $500 in total; what is left of 2026's $500 has to be booked by 11:59 PM ET on December 31, 2026 (Chase's terms, re-read December 8, 2026). The catches are the two-night minimum, the need to prepay, hotel prices that often run $500 a night or more, and the fact that one booking can never earn more than $250.
 
 This page is information, not financial advice. The Reserve's other credits are on [the full credits page](/chase-sapphire-reserve-credits-real-value/); this page covers only The Edit. Not a cardholder yet? The welcome bonus a referral page showed on December 2, 2026 (100,000 points after $6,000 of purchases in the first 3 months) is set out on [Chase Sapphire Reserve referral link, December 2026](/chase-sapphire-reserve-referral-link-december-2026/).
 
@@ -70,11 +70,11 @@ Through December 31, 2026, the Reserve also has a one-time credit of up to $250 
 
 ## Quick answers
 
+**Does the credit follow the calendar year or the account year?**
+The calendar year, January 1 to December 31 (periods end at 11:59 PM ET on the last day). Unused credit does not carry over, and Chase's terms, read December 8, 2026, warn that a processing delay can move a late-December purchase into the next year's period.
+
 **Can one stay use the full $500?**
 No. Each booking gets up to $250. The full $500 takes two separate prepaid stays of two nights or more.
-
-**Does the credit follow the calendar year or the account year?**
-The calendar year, January 1 to December 31. Unused credit does not carry over.
 
 **Do authorized users get their own $500?**
 No. Their bookings can trigger the credit, but the account has one $500 cap.

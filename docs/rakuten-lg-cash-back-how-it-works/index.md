@@ -1,15 +1,16 @@
-# Rakuten LG cash back today: 10%
+# Rakuten LG cash back today: 5%
 
 Source: https://itsworththefee.com/rakuten-lg-cash-back-how-it-works/
-Rates read: 2026-12-07
+Rates read: 2026-12-08
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On December 7, 2026, Rakuten's page for LG showed 10% cash back. Rakuten's terms on that page, read December 2, 2026, say projectors, air conditioners, soundbars, non-LG products and orders outside LG's US site earn nothing. That is the highest of our 6 daily readings since Dec 2; the lowest was 5%, last seen Dec 6. BeFrugal's page for LG showed 11% cash back the same morning. Capital One Shopping's page for LG showed up to 2.5% back in Shopping Rewards, redeemed for e-gift cards, the same day.
+On December 8, 2026, Rakuten's page for LG showed 5% cash back. Rakuten's terms on that page, read December 2, 2026, say projectors, air conditioners, soundbars, non-LG products and orders outside LG's US site earn nothing. That is the lowest of our 7 daily readings since Dec 2; the highest was 10%, last seen Dec 7. BeFrugal's page for LG showed 11% cash back the same morning. Capital One Shopping's page for LG showed up to 2.5% back in Shopping Rewards, redeemed for e-gift cards, the same day.
 
 ## Every reading of LG
 
 | Day read | Headline rate |
 |---|---|
+| 2026-12-08 | 5% |
 | 2026-12-07 | 10% |
 | 2026-12-06 | 5% |
 | 2026-12-05 | 5% |
@@ -30,13 +31,13 @@ Read 2026-12-02.
 ## Quick answers
 
 **What is the Rakuten cash back rate at LG today?**
-On December 7, 2026, Rakuten's page for LG showed 10% cash back. Rakuten's terms on that page, read December 2, 2026, say projectors, air conditioners, soundbars, non-LG products and orders outside LG's US site earn nothing. That is the highest of our 6 daily readings since Dec 2; the lowest was 5%, last seen Dec 6. BeFrugal's page for LG showed 11% cash back the same morning. Capital One Shopping's page for LG showed up to 2.5% back in Shopping Rewards, redeemed for e-gift cards, the same day.
+On December 8, 2026, Rakuten's page for LG showed 5% cash back. Rakuten's terms on that page, read December 2, 2026, say projectors, air conditioners, soundbars, non-LG products and orders outside LG's US site earn nothing. That is the lowest of our 7 daily readings since Dec 2; the highest was 10%, last seen Dec 7. BeFrugal's page for LG showed 11% cash back the same morning. Capital One Shopping's page for LG showed up to 2.5% back in Shopping Rewards, redeemed for e-gift cards, the same day.
 
 **What is the highest Rakuten rate LG has shown?**
-The highest of our 6 daily readings since December 2, 2026 is 10% cash back, last seen December 7, 2026. The lowest is 5% cash back, last seen December 6, 2026.
+The highest of our 7 daily readings since December 2, 2026 is 10% cash back, last seen December 7, 2026. The lowest is 5% cash back, last seen December 8, 2026.
 
 **How often does the Rakuten rate at LG change?**
-In 6 daily readings since December 2, 2026, the headline changed 2 times. It has shown 10% cash back since December 7, 2026.
+In 7 daily readings since December 2, 2026, the headline changed 3 times. It has shown 5% cash back since December 8, 2026.
 
 **What is excluded from Rakuten cash back at LG?**
 As read on December 2, 2026 from the terms on Rakuten's page for LG: Projectors, air conditioners, air care products, personal audio and soundbars earn nothing. Products from other brands, repair purchases, Pro and Pro Care memberships, business orders and orders from LG partner or employee stores earn nothing. Two LG gram 16-inch laptop models are excluded by part number. Only orders on LG's US site earn; the part paid with rewards earns nothing. A coupon code not listed on Rakuten may void the cash back.

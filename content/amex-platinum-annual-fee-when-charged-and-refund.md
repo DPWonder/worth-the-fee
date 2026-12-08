@@ -1,13 +1,13 @@
 ---
 title: When is the Amex Platinum annual fee charged, and can you get it refunded?
 slug: amex-platinum-annual-fee-when-charged-and-refund
-description: The $895 fee is reported to post on the first statement. Amex refunds it only if you close within 30 days after that statement's closing date.
+description: Read Dec 8, 2026: the $895 fee is reported to post on the first statement; Amex refunds it if you close within 30 days of that statement.
 topic: amex
 cta: amex
-checked: 2026-11-22
+checked: 2026-12-08
 ---
 
-The $895 annual fee is reported to post on your first billing statement and then once every 12 statements. Amex's cardmember agreement says the fee is refunded if you close the account within 30 days after the closing date of the statement that shows it. After that, the fee is non-refundable.
+The $895 annual fee (Amex's Platinum Card page, read December 8, 2026) is reported to post on your first billing statement and then once every 12 statements. Amex's cardmember agreement says the fee is refunded if you close the account within 30 days after the closing date of the statement that shows it. After that, the fee is non-refundable.
 
 This page is information, not financial advice. Thinking of applying? What a referral link showed on December 2, 2026 (worded "as high as 175,000" points after $12,000 of purchases in six months; Amex shows you your own number first) is on [Amex Platinum referral link, December 2026](/amex-platinum-referral-link-december-2026/).
 
@@ -22,7 +22,7 @@ Amex's agreement does not give a posting date. Doctor of Credit's guide to issue
 
 This timing comes from one source and was not confirmed on a US Amex page.
 
-The fee is due with that statement's balance. It does not count toward a welcome offer's spending requirement, because a fee is not a purchase. See [what counts toward the spending requirement](/amex-platinum-welcome-offer-spending-requirement/). The offer itself, as read on Amex's pages December 7, 2026 (as high as 175,000 points after $12,000 in 6 months), is on [the Amex Platinum welcome offer right now](/amex-platinum-welcome-offer-today/).
+The fee is due with that statement's balance. It does not count toward a welcome offer's spending requirement, because a fee is not a purchase. See [what counts toward the spending requirement](/amex-platinum-welcome-offer-spending-requirement/). The offer itself, as read on Amex's public and referral pages December 8, 2026 (as high as 175,000 points after $12,000 in 6 months), is on [the Amex Platinum welcome offer right now](/amex-platinum-welcome-offer-today/).
 
 ## The refund rule, in Amex's words
 

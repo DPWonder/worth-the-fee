@@ -1,22 +1,23 @@
 # What is BeFrugal's cash back rate at PetSmart today?
 
 Source: https://itsworththefee.com/befrugal-petsmart-cash-back-today/
-Rates read: 2026-12-07
-Publisher: Worth the Fee (independent; this page carries disclosed referral links)
+Rates read: 2026-12-08
+Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On December 7, 2026, BeFrugal's PetSmart page showed a headline rate of 7%; Rakuten's showed 10% the same morning.
+On December 8, 2026, BeFrugal's PetSmart page showed a headline rate of 7%; Rakuten's showed 2% the same morning.
 
-## BeFrugal and Rakuten at PetSmart on December 7, 2026
+## BeFrugal and Rakuten at PetSmart on December 8, 2026
 
-| Site | Rate on Dec 7 | Rate on Dec 6 |
+| Site | Rate on Dec 8 | Rate on Dec 7 |
 |---|---|---|
 | BeFrugal | 7% | 7% |
-| Rakuten | 10% | 15% |
+| Rakuten | 2% | 10% |
 
-Rakuten's headline rate was the higher of the two that morning, by 3 percentage points.
+BeFrugal's headline rate was the higher of the two that morning, by 5 percentage points.
 
 ## Every BeFrugal reading on file for PetSmart
 
+- 2026-12-08: 7%
 - 2026-12-07: 7%
 - 2026-12-06: 7%
 - 2026-12-05: 7%
@@ -33,13 +34,13 @@ How BeFrugal's sign-up bonus works: https://itsworththefee.com/befrugal-sign-up-
 ## Quick answers
 
 **How much cash back does BeFrugal show at PetSmart today?**
-On December 7, 2026, BeFrugal's PetSmart page showed a headline rate of 7%; Rakuten's showed 10% the same morning. A rate can change within a day, so the rate BeFrugal shows when you activate is the one that counts.
+On December 8, 2026, BeFrugal's PetSmart page showed a headline rate of 7%; Rakuten's showed 2% the same morning. A rate can change within a day, so the rate BeFrugal shows when you activate is the one that counts.
 
 **Does BeFrugal or Rakuten show more cash back at PetSmart today?**
-On December 7, 2026, BeFrugal's PetSmart page showed 7% and Rakuten's showed 10%. Rakuten's headline rate was the higher of the two that morning, by 3 percentage points.
+On December 8, 2026, BeFrugal's PetSmart page showed 7% and Rakuten's showed 2%. BeFrugal's headline rate was the higher of the two that morning, by 5 percentage points.
 
 **Has BeFrugal's rate at PetSmart changed since the reading before?**
-BeFrugal's headline rate at PetSmart was 7% on December 6, 2026 and 7% on December 7, 2026. It did not change between those two readings. 7 daily readings are on file for this store.
+BeFrugal's headline rate at PetSmart was 7% on December 7, 2026 and 7% on December 8, 2026. It did not change between those two readings. 8 daily readings are on file for this store.
 
 ## Sources
 

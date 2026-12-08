@@ -1,11 +1,11 @@
 # Rakuten PetSmart cash back: does it work, and what is excluded?
 
 Source: https://itsworththefee.com/rakuten-petsmart-cash-back-how-it-works/
-Rate read from Rakuten: 2026-12-07
+Rate read from Rakuten: 2026-12-08
 Facts checked: 2026-12-07
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On December 7, 2026, Rakuten's page for PetSmart showed 10% cash back (10 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the lowest of our 14 daily readings since Nov 24). BeFrugal's page for PetSmart showed 7% cash back the same morning.
+On December 8, 2026, Rakuten's page for PetSmart showed 2% cash back (2 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the lowest of our 15 daily readings since Nov 24). BeFrugal's page for PetSmart showed 7% cash back the same morning.
 
 Yes. On Monday, December 7, 2026, Rakuten's PetSmart page showed 10% cash back, down from 15% on December 4 to 6. On November 24, 2026, it also showed 10%, raised from a usual 2%. Pharmacy items, veterinary care, adoption services, gift cards and every Autoship order after the first earn nothing.
 

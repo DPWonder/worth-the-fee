@@ -1,11 +1,11 @@
 # Rakuten Carter's cash back: does it work, and what is excluded?
 
 Source: https://itsworththefee.com/rakuten-carters-cash-back-how-it-works/
-Rate read from Rakuten: 2026-12-07
+Rate read from Rakuten: 2026-12-08
 Facts checked: 2026-12-07
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On December 7, 2026, Rakuten's page for Carter's showed 10% cash back (10 Membership Rewards points per dollar if your Rakuten account is set to Amex points; our 14 daily readings since Nov 24 range from 6% to 20%). BeFrugal's page for Carter's showed 7.1% cash back the same morning.
+On December 8, 2026, Rakuten's page for Carter's showed 4% cash back (4 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the lowest of our 15 daily readings since Nov 24). BeFrugal's page for Carter's showed 7.1% cash back the same morning.
 
 Yes, Rakuten pays cash back at Carter's. On Monday, December 7, 2026, Rakuten's Carter's page showed 10% cash back, up from 6% on December 2 to 6. On November 25, 2026, it showed 8%, marked "was 2%". Buying or redeeming gift cards earns nothing, the offer covers the Carter's US site only, and the terms say a coupon code not listed on Rakuten will void cash back.
 

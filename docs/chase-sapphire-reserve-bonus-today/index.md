@@ -1,15 +1,17 @@
 # Chase Sapphire Reserve bonus today: points and spend required
 
 Source: https://itsworththefee.com/chase-sapphire-reserve-bonus-today/
-Offer read: 2026-12-07
+Offer read: 2026-12-08
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-As read on December 7, 2026, Chase's public page offered 100,000 points for the Chase Sapphire Reserve after $6,000 of purchases in the first 3 months. The refer-a-friend page this site links to showed 100,000 points after $6,000 of purchases in the first 3 months that day, the same number of points as the public page.
+As read on December 8, 2026, Chase's public page offered 100,000 points for the Chase Sapphire Reserve after $6,000 of purchases in the first 3 months. The refer-a-friend page this site links to showed 100,000 points after $6,000 of purchases in the first 3 months that day, the same number of points as the public page.
 
-This site has read Chase's public page for this card on 7 days since December 1, 2026; every reading was 100,000 points.
+This site has read Chase's public page for this card on 8 days since December 1, 2026; every reading was 100,000 points.
 
 | Read on | Page read | Bonus points | Spending required | Months to spend it |
 |---|---|---|---|---|
+| 2026-12-08 | Chase's public page | 100,000 | $6,000 | 3 |
+| 2026-12-08 | Refer-a-friend page | 100,000 | $6,000 | 3 |
 | 2026-12-07 | Chase's public page | 100,000 | $6,000 | 3 |
 | 2026-12-07 | Refer-a-friend page | 100,000 | $6,000 | 3 |
 | 2026-12-06 | Chase's public page | 100,000 | $6,000 | 3 |
@@ -27,14 +29,14 @@ This site has read Chase's public page for this card on 7 days since December 1,
 
 ## Is the Chase Sapphire Reserve 100,000 offer the best right now?
 
-The highest offer this site has recorded on Chase's public page for the Chase Sapphire Reserve is 100,000 points, last read on December 7, 2026. Readings exist for 7 days, starting December 1, 2026; this site has no reading from before that day, so it cannot say whether an earlier offer was higher.
+The highest offer this site has recorded on Chase's public page for the Chase Sapphire Reserve is 100,000 points, last read on December 8, 2026. Readings exist for 8 days, starting December 1, 2026; this site has no reading from before that day, so it cannot say whether an earlier offer was higher.
 
 ## How much do you have to spend to get the Chase Sapphire Reserve bonus?
 
-On December 7, 2026, Chase's public page stated $6,000 of purchases in the first 3 months to earn 100,000 points.
+On December 8, 2026, Chase's public page stated $6,000 of purchases in the first 3 months to earn 100,000 points.
 
 ## Is the Chase Sapphire Reserve referral bonus higher than the public offer?
 
-On December 7, 2026: The refer-a-friend page this site links to showed 100,000 points after $6,000 of purchases in the first 3 months that day, the same number of points as the public page. The public page: 100,000 points after $6,000 of purchases in the first 3 months.
+On December 8, 2026: The refer-a-friend page this site links to showed 100,000 points after $6,000 of purchases in the first 3 months that day, the same number of points as the public page. The public page: 100,000 points after $6,000 of purchases in the first 3 months.
 
 Both cards side by side: https://itsworththefee.com/chase-sapphire-bonus-today/

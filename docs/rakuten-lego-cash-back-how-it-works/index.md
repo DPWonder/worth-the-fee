@@ -1,15 +1,16 @@
-# Rakuten LEGO cash back today: up to 10%
+# Rakuten LEGO cash back today: up to 2.5%
 
 Source: https://itsworththefee.com/rakuten-lego-cash-back-how-it-works/
-Rates read: 2026-12-07
+Rates read: 2026-12-08
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On December 7, 2026, Rakuten's page for LEGO showed up to 10% cash back. Rakuten's terms on that page, read December 4, 2026, say LEGOLAND tickets, BrickLink items and gift cards earn nothing. In our 9 daily readings since Nov 29 it has ranged from up to 2.5% to up to 20% (the high last seen Dec 4). BeFrugal's page for LEGO showed 8% cash back the same morning.
+On December 8, 2026, Rakuten's page for LEGO showed up to 2.5% cash back. Rakuten's terms on that page, read December 4, 2026, say LEGOLAND tickets, BrickLink items and gift cards earn nothing. That is the lowest of our 10 daily readings since Nov 29; the highest was up to 20%, last seen Dec 4. BeFrugal's page for LEGO showed 8% cash back the same morning.
 
 ## Every reading of LEGO
 
 | Day read | Headline rate |
 |---|---|
+| 2026-12-08 | Up to 2.5% |
 | 2026-12-07 | Up to 10% |
 | 2026-12-06 | Up to 2.5% |
 | 2026-12-05 | Up to 2.5% |
@@ -33,13 +34,13 @@ Read 2026-12-04.
 ## Quick answers
 
 **What is the Rakuten cash back rate at LEGO today?**
-On December 7, 2026, Rakuten's page for LEGO showed up to 10% cash back. Rakuten's terms on that page, read December 4, 2026, say LEGOLAND tickets, BrickLink items and gift cards earn nothing. In our 9 daily readings since Nov 29 it has ranged from up to 2.5% to up to 20% (the high last seen Dec 4). BeFrugal's page for LEGO showed 8% cash back the same morning.
+On December 8, 2026, Rakuten's page for LEGO showed up to 2.5% cash back. Rakuten's terms on that page, read December 4, 2026, say LEGOLAND tickets, BrickLink items and gift cards earn nothing. That is the lowest of our 10 daily readings since Nov 29; the highest was up to 20%, last seen Dec 4. BeFrugal's page for LEGO showed 8% cash back the same morning.
 
 **What is the highest Rakuten rate LEGO has shown?**
-The highest of our 9 daily readings since November 29, 2026 is up to 20% cash back, last seen December 4, 2026. The lowest is up to 2.5% cash back, last seen December 6, 2026.
+The highest of our 10 daily readings since November 29, 2026 is up to 20% cash back, last seen December 4, 2026. The lowest is up to 2.5% cash back, last seen December 8, 2026.
 
 **How often does the Rakuten rate at LEGO change?**
-In 9 daily readings since November 29, 2026, the headline changed 6 times. It has shown up to 10% cash back since December 7, 2026.
+In 10 daily readings since November 29, 2026, the headline changed 7 times. It has shown up to 2.5% cash back since December 8, 2026.
 
 **What is excluded from Rakuten cash back at LEGO?**
 As read on December 4, 2026 from the terms on Rakuten's page for LEGO: LEGOLAND tickets, BrickLink items and gift cards earn nothing. Any part of an order paid with LEGO Insiders points or a gift card earns nothing. The order has to be completed on LEGO's US site. Missing cash back has to be reported within 90 days of the order. Third-party marketing cookies have to be enabled in the browser.

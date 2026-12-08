@@ -4,7 +4,7 @@ slug: amex-platinum-welcome-offer-today
 description: Read December 7, 2026: Amex's Platinum page and its referral page both said as high as 175,000 points after $12,000 in 6 months; $895 fee.
 topic: amex
 cta: amex
-checked: 2026-12-07
+checked: 2026-12-08
 ---
 
 On December 7, 2026, American Express's own Platinum Card page and its referral page both said the same thing: a welcome offer "as high as 175,000" Membership Rewards points after $12,000 of purchases on the new card within the first 6 months, with an $895 annual fee. The pre-qualify check built into the public page, read the same night, said "up to 150,000 points" and named three possible Platinum offers: 100,000, 125,000 or 150,000 points. Amex shows each applicant their own number after applying and before accepting the card, so 175,000 is the top of a range, not a promise.
@@ -15,6 +15,8 @@ This page is information, not financial advice. The button on this page is this 
 
 | Where it was read | What it said | Spending asked | Read |
 |---|---|---|---|
+| Amex Platinum Card page (americanexpress.com) | "As high as 175,000" Membership Rewards points; $895 fee | $12,000 in the first 6 months | December 8, 2026 |
+| Amex referral page for the Platinum Card | "As high as 175,000" Membership Rewards points; $895 fee | $12,000 in the first 6 months | December 8, 2026 |
 | Amex Platinum Card page (americanexpress.com) | "As high as 175,000" Membership Rewards points | $12,000 in the first 6 months | December 7, 2026 |
 | Amex referral page for the Platinum Card | "As high as 175,000" Membership Rewards points | $12,000 in the first 6 months | December 7, 2026 |
 | Pre-qualify check on the Platinum Card page | "Up to 150,000 points"; possible offers 100,000, 125,000 or 150,000 | Not stated in the check | December 7, 2026 |
@@ -22,6 +24,8 @@ This page is information, not financial advice. The button on this page is this 
 | Amex referral page, earlier reading | "As high as 175,000" points | $12,000 in 6 months | December 5, 2026 |
 
 Both pages list the same four steps after approval: find out your offer amount, accept the card with that offer, spend $12,000 in 6 months, receive the points. Both also carry the line "Welcome offers vary and you may not be eligible for an offer."
+
+The Gold Card, read on Amex's public page the same day (December 8, 2026), said as high as 100,000 points after $8,000 in 6 months with a $325 fee; how its referral route compares is on [Amex Gold referral offer vs public offer](/amex-gold-referral-link-december-2026/).
 
 ## Why the two numbers differ
 

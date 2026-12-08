@@ -1,11 +1,11 @@
 # Rakuten Verizon cash back: does it work, and what is excluded?
 
 Source: https://itsworththefee.com/rakuten-verizon-cash-back-how-it-works/
-Rate read from Rakuten: 2026-12-07
+Rate read from Rakuten: 2026-12-08
 Facts checked: 2026-12-07
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On December 7, 2026, Rakuten's page for Verizon showed up to $75 cash back (the same since Dec 1; before that, up to $150). BeFrugal's page for Verizon showed up to $150 cash back the same morning.
+On December 8, 2026, Rakuten's page for Verizon showed up to $75 cash back (the same since Dec 1; before that, up to $150). BeFrugal's page for Verizon showed up to $150 cash back the same morning.
 
 Yes, but only for certain orders. On Monday, December 7, 2026, Rakuten's Verizon page showed up to $75 cash back, the same as on every morning since December 1, paid as a flat amount per order for new phone service. From November 25 to 30, 2026, it showed up to $150, marked "was $75" on November 25. Upgrades, bring-your-own-device orders, prepaid service, accessories and orders placed by phone or chat earn nothing.
 

@@ -1,11 +1,11 @@
 # Rakuten Etsy cash back: does it work, and what is excluded?
 
 Source: https://itsworththefee.com/rakuten-etsy-cash-back-how-it-works/
-Rate read from Rakuten: 2026-12-07
+Rate read from Rakuten: 2026-12-08
 Facts checked: 2026-12-07
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On December 7, 2026, Rakuten's page for Etsy showed 1% cash back (1 Membership Rewards point per dollar if your Rakuten account is set to Amex points; the same on all 14 days we read it since Nov 24). BeFrugal's page for Etsy showed no cash back the same morning.
+On December 8, 2026, Rakuten's page for Etsy showed 1% cash back (1 Membership Rewards point per dollar if your Rakuten account is set to Amex points; the same on all 15 days we read it since Nov 24). BeFrugal's page for Etsy showed no cash back the same morning.
 
 Yes. On Monday, December 7, 2026, Rakuten's Etsy page showed 1% cash back, the same as on every morning since November 24. On November 24, 2026, it showed no raised rate and no category tiers. The only exclusions listed are gift card purchases and shipping labels bought by Etsy sellers.
 

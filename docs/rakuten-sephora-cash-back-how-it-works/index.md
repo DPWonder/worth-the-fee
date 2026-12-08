@@ -1,11 +1,11 @@
 # Rakuten Sephora cash back: does it work, and what is excluded?
 
 Source: https://itsworththefee.com/rakuten-sephora-cash-back-how-it-works/
-Rate read from Rakuten: 2026-12-07
+Rate read from Rakuten: 2026-12-08
 Facts checked: 2026-12-07
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On December 7, 2026, Rakuten's page for Sephora showed 2% cash back (2 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the lowest of our 14 daily readings since Nov 24). BeFrugal's page for Sephora showed 5% cash back the same morning.
+On December 8, 2026, Rakuten's page for Sephora showed 4% cash back (4 Membership Rewards points per dollar if your Rakuten account is set to Amex points; our 15 daily readings since Nov 24 range from 2% to 8%). BeFrugal's page for Sephora showed 7.5% cash back the same morning.
 
 Yes. On December 7, 2026, Rakuten's Sephora page showed 2% cash back, its usual rate, as on every morning since December 1, after 8% on Cyber Monday and 4% on November 21. Gift cards, auto-ship subscription orders and the part of an order paid with rewards are excluded, and a coupon code not listed on Rakuten may void it.
 

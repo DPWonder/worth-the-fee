@@ -1,11 +1,11 @@
 # Rakuten Walmart cash back: does it work, and what is excluded?
 
 Source: https://itsworththefee.com/rakuten-walmart-cash-back-how-it-works/
-Rate read from Rakuten: 2026-12-07
+Rate read from Rakuten: 2026-12-08
 Facts checked: 2026-12-07
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On December 7, 2026, Rakuten's page for Walmart showed no cash back (the same since Nov 25; before that, $5). BeFrugal's page for Walmart showed up to 18% cash back the same morning.
+On December 8, 2026, Rakuten's page for Walmart showed no cash back (the same since Nov 25; before that, $5). BeFrugal's page for Walmart showed up to 22.5% cash back the same morning.
 
 On Monday, December 7, 2026, Rakuten showed no cash back at Walmart, as it has on every morning since November 25, Black Friday and Cyber Monday included. On November 24 the same page showed a flat $5 on each of up to three eligible orders of $25 or more, not a percentage of the order. Under that offer, groceries, pharmacy items and orders placed in the Walmart app were excluded.
 

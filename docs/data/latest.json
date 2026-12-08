@@ -4,9 +4,9 @@
  "license": "https://creativecommons.org/licenses/by/4.0/",
  "credit_as": "Source: Worth the Fee (itsworththefee.com)",
  "how_read": "Once a day, at about 5 AM Pacific, a script reads each public page and records what it shows.",
- "date_read": "2026-12-07",
+ "date_read": "2026-12-08",
  "rakuten_store_rates": {
-  "date_read": "2026-12-07",
+  "date_read": "2026-12-08",
   "page": "https://itsworththefee.com/rakuten-cash-back-rates-today-by-store/",
   "history": "https://itsworththefee.com/data/rakuten-rates.csv",
   "rates": {
@@ -15,7 +15,7 @@
    "1-800-PetMeds": "6%",
    "Abercrombie & Fitch": "2%",
    "Abt": "2%",
-   "Academy Sports": "10%",
+   "Academy Sports": "2%",
    "Ace Hardware": "Up to 2%",
    "Acer": "3%",
    "Adidas": "Up to 10%",
@@ -24,17 +24,17 @@
    "Advance Auto Parts": "2%",
    "Aerie": "2%",
    "Aeropostale": "4%",
-   "Agoda": "5%",
+   "Agoda": "6%",
    "Airbnb": "None",
    "Alamo": "None",
-   "Aldo": "5%",
+   "Aldo": "2%",
    "Alienware": "2%",
    "AliExpress": "18%",
    "All-Clad": "3%",
    "Allen Edmonds": "5%",
    "Alo Yoga": "2%",
    "Altra": "2%",
-   "American Eagle": "10%",
+   "American Eagle": "2%",
    "Anker": "4%",
    "Ann Taylor": "2%",
    "Apple": "2%",
@@ -61,33 +61,33 @@
    "Bath & Body Works": "None",
    "BaubleBar": "2.5%",
    "Bed Bath & Beyond": "2%",
-   "Belk": "10%",
+   "Belk": "2%",
    "Belkin": "None",
    "Benefit Cosmetics": "2%",
-   "Bergdorf Goodman": "Up to 15%",
+   "Bergdorf Goodman": "2%",
    "Best Buy": "Up to 6%",
-   "Best Western": "2%",
+   "Best Western": "4%",
    "Billabong": "2%",
-   "Birkenstock": "10%",
+   "Birkenstock": "2%",
    "Bissell": "2%",
    "Blinds.com": "2%",
-   "Bloomingdale's": "2%",
+   "Bloomingdale's": "10%",
    "Blue Apron": "20%",
    "Blue Nile": "None",
-   "Bluemercury": "10%",
-   "Bobbi Brown": "2%",
+   "Bluemercury": "2%",
+   "Bobbi Brown": "4%",
    "Boden": "2%",
    "Bombas": "2%",
    "Bonobos": "2%",
    "Boohoo": "2%",
-   "Booking.com": "Up to 5%",
+   "Booking.com": "Up to 8%",
    "Books-A-Million": "2%",
    "Boost Mobile": "$7",
    "Boscov's": "2%",
    "Brilliant Earth": "Up to 5%",
    "Brooklinen": "2%",
    "Brooks Brothers": "2%",
-   "Brooks Running": "10%",
+   "Brooks Running": "2%",
    "Buckle": "2%",
    "Budget": "5%",
    "Build-A-Bear": "2%",
@@ -96,20 +96,20 @@
    "Callaway Golf": "3%",
    "Calpak": "2%",
    "Calvin Klein": "2%",
-   "Canon": "10%",
+   "Canon": "Up to 2.5%",
    "Caraway": "2%",
-   "Carhartt": "10%",
-   "Carter's": "10%",
+   "Carhartt": "2%",
+   "Carter's": "4%",
    "Casper": "3%",
    "CB2": "Up to 2%",
    "Chaco": "3%",
-   "Champs Sports": "10%",
+   "Champs Sports": "3%",
    "Charlotte Tilbury": "2%",
-   "CheapOair": "Up to $15",
-   "Chewy": "2%",
-   "Chico's": "10%",
+   "CheapOair": "Up to $30",
+   "Chewy": "4%",
+   "Chico's": "2%",
    "Clarks": "None",
-   "Clinique": "10%",
+   "Clinique": "2%",
    "Coach": "2%",
    "Coach Outlet": "2%",
    "Cole Haan": "2%",
@@ -120,14 +120,15 @@
    "Cotton On": "2%",
    "Crate & Barrel": "Up to 4%",
    "Cricut": "2%",
-   "Crocs": "10%",
+   "Crocs": "3%",
    "Cuisinart": "3%",
    "Cupshe": "None",
    "CVS": "3%",
    "Dansko": "2%",
    "David's Bridal": "None",
+   "Dell": "2%",
    "Dell Outlet": "None",
-   "Dermstore": "10%",
+   "Dermstore": "9%",
    "Design Within Reach": "2%",
    "Dick's Sporting Goods": "2%",
    "Dickies": "2%",
@@ -143,7 +144,7 @@
    "DoorDash": "None",
    "Dr. Martens": "2%",
    "DreamCloud": "6%",
-   "DSW": "10%",
+   "DSW": "2%",
    "Duluth Trading": "2%",
    "DXL": "2%",
    "Dyson": "10%",
@@ -152,23 +153,23 @@
    "Ecco": "2%",
    "Eddie Bauer": "2%",
    "Edible Arrangements": "2%",
-   "Eileen Fisher": "10%",
+   "Eileen Fisher": "2%",
    "Enterprise": "None",
    "Epson": "2%",
    "Estee Lauder": "5%",
    "Etsy": "1%",
    "Everlane": "2%",
-   "Expedia": "Up to 3%",
+   "Expedia": "Up to 6%",
    "Express": "None",
-   "EyeBuyDirect": "Up to 5%",
+   "EyeBuyDirect": "Up to 10%",
    "Famous Footwear": "2%",
    "Fanatics": "2%",
    "Farfetch": "3%",
    "Fenty Beauty": "2%",
-   "Finish Line": "10%",
+   "Finish Line": "8%",
    "Florsheim": "6%",
-   "Foot Locker": "10%",
-   "FTD": "20%",
+   "Foot Locker": "6%",
+   "FTD": "15%",
    "GameStop": "None",
    "Gap": "2%",
    "Gap Factory": "2%",
@@ -178,7 +179,7 @@
    "GlassesUSA": "2.5%",
    "Glossier": "2.5%",
    "GNC": "2%",
-   "Godiva": "10%",
+   "Godiva": "2.5%",
    "Golf Galaxy": "2%",
    "Groupon": "2%",
    "Grubhub": "Up to 4%",
@@ -200,48 +201,48 @@
    "Herman Miller": "2%",
    "Herschel": "None",
    "Hertz": "None",
-   "Hey Dude": "10%",
+   "Hey Dude": "3%",
    "Hibbett": "2%",
    "Hilton": "None",
    "Hobby Lobby": "2%",
-   "Hoka": "10%",
+   "Hoka": "3%",
    "Hollister": "2%",
    "Home Depot": "None",
-   "Hotels.com": "Up to 3%",
+   "Hotels.com": "Up to 6%",
    "Hotwire": "None",
    "HP": "Up to 3%",
-   "HSN": "10%",
-   "Hugo Boss": "10%",
+   "HSN": "2%",
+   "Hugo Boss": "4%",
    "Hunter Boots": "2%",
-   "Hydro Flask": "3%",
-   "iHerb": "10%",
-   "IHG": "Up to 5%",
+   "Hydro Flask": "6%",
+   "iHerb": "2%",
+   "IHG": "6%",
    "IKEA": "2%",
    "Instacart": "1%",
-   "iRobot": "10%",
+   "iRobot": "2%",
    "IT Cosmetics": "None",
    "J.Crew": "2%",
    "J.Crew Factory": "2%",
-   "J.Jill": "10%",
+   "J.Jill": "2%",
    "Janie and Jack": "2%",
-   "Jared": "10%",
-   "JBL": "10%",
+   "Jared": "2%",
+   "JBL": "2%",
    "JCPenney": "None",
-   "JD Sports": "10%",
+   "JD Sports": "3%",
    "JetBlue Vacations": "1%",
    "Jockey": "2.5%",
    "Johnston & Murphy": "2%",
    "Jos. A. Bank": "2.5%",
    "Journeys": "3%",
-   "Kate Spade": "15%",
-   "Kay Jewelers": "10%",
+   "Kate Spade": "10%",
+   "Kay Jewelers": "2%",
    "Kayak": "None",
    "Keds": "2%",
    "Keen": "4%",
    "Kendra Scott": "3%",
    "Kenneth Cole": "4%",
    "Keurig": "2%",
-   "Kids Foot Locker": "10%",
+   "Kids Foot Locker": "6%",
    "Kiehl's": "2%",
    "Kipling": "None",
    "Kirkland's": "None",
@@ -250,7 +251,7 @@
    "Kohl's": "2%",
    "Kohler": "2%",
    "L'Occitane": "4%",
-   "L.L.Bean": "10%",
+   "L.L.Bean": "2%",
    "La-Z-Boy": "2%",
    "Lacoste": "None",
    "Lancome": "2%",
@@ -259,40 +260,40 @@
    "Le Creuset": "2%",
    "Lee": "2%",
    "Leesa": "3%",
-   "LEGO": "Up to 10%",
+   "LEGO": "Up to 2.5%",
    "Lenovo": "2%",
    "LensCrafters": "4%",
-   "Levi's": "10%",
-   "LG": "10%",
+   "Levi's": "2%",
+   "LG": "5%",
    "Lids": "2%",
    "Life is Good": "2%",
    "Loft": "2%",
    "Logitech": "2%",
    "Lovevery": "2%",
    "Lowe's": "1%",
-   "Lucky Brand": "10%",
+   "Lucky Brand": "2%",
    "Lululemon": "None",
    "Lulus": "2%",
-   "MAC Cosmetics": "10%",
-   "Macy's": "10%",
+   "MAC Cosmetics": "8%",
+   "Macy's": "6%",
    "Madewell": "2%",
-   "Mango": "10%",
+   "Mango": "2%",
    "Marc Jacobs": "2%",
    "Marmot": "2.5%",
    "Marriott": "3%",
-   "Mattress Firm": "Up to 10%",
+   "Mattress Firm": "Up to 4%",
    "Maui Jim": "7.5%",
-   "Maurices": "10%",
+   "Maurices": "2%",
    "McAfee": "95%",
    "Mejuri": "2%",
    "Men's Wearhouse": "10%",
    "Merrell": "3%",
    "Meta": "2%",
    "MeUndies": "2%",
-   "Michael Kors": "2%",
-   "Michael Kors Outlet": "2%",
+   "Michael Kors": "10%",
+   "Michael Kors Outlet": "10%",
    "Mint Mobile": "Up to $10",
-   "Minted": "10%",
+   "Minted": "2%",
    "Mixbook": "4%",
    "ModCloth": "5%",
    "Monoprice": "2%",
@@ -303,31 +304,31 @@
    "NARS": "2%",
    "National Car Rental": "None",
    "Naturalizer": "3%",
-   "Nautica": "10%",
+   "Nautica": "4%",
    "NBA Store": "2%",
-   "Nectar": "10%",
-   "Neiman Marcus": "Up to 15%",
+   "Nectar": "5%",
+   "Neiman Marcus": "2%",
    "Nespresso": "None",
    "Net-a-Porter": "2%",
    "Netgear": "3%",
-   "New Balance": "10%",
+   "New Balance": "3%",
    "Newegg": "1%",
    "NFL Shop": "2%",
    "Nike": "4%",
    "Nine West": "2%",
    "Nordstrom": "None",
    "Nordstrom Rack": "2%",
-   "NordVPN": "100%",
+   "NordVPN": "20%",
    "Norton": "20%",
    "NYX Cosmetics": "4%",
-   "Oakley": "Up to 4%",
+   "Oakley": "Up to 8%",
    "Office Depot": "Up to 8%",
    "Old Navy": "2%",
-   "Omaha Steaks": "10%",
+   "Omaha Steaks": "4%",
    "Oofos": "2%",
    "Orbitz": "Up to 3%",
    "Oriental Trading": "2%",
-   "Origins": "10%",
+   "Origins": "2%",
    "OtterBox": "3%",
    "Overstock": "2%",
    "P.C. Richard & Son": "2%",
@@ -341,7 +342,7 @@
    "Peloton": "2%",
    "Perry Ellis": "2%",
    "Petco": "2%",
-   "PetSmart": "10%",
+   "PetSmart": "2%",
    "PGA Tour Superstore": "2%",
    "Philips Home Appliances": "4%",
    "PlayStation Direct": "1%",
@@ -350,15 +351,15 @@
    "PrettyLittleThing": "2%",
    "Priceline": "Up to 8%",
    "Princess Polly": "2%",
-   "ProFlowers": "20%",
-   "Puma": "10%",
+   "ProFlowers": "15%",
+   "Puma": "3%",
    "Purple": "2%",
    "Quiksilver": "2%",
    "Quill": "2%",
    "QVC": "2%",
-   "Rack Room Shoes": "10%",
+   "Rack Room Shoes": "2%",
    "Ralph Lauren": "None",
-   "Ray-Ban": "Up to 10%",
+   "Ray-Ban": "Up to 4%",
    "Raymour & Flanigan": "2%",
    "Rebecca Minkoff": "2%",
    "Reebok": "4%",
@@ -375,13 +376,13 @@
    "Rue La La": "None",
    "Ruggable": "2%",
    "Rugs USA": "2%",
-   "Saatva": "10%",
-   "Saks Fifth Avenue": "10%",
+   "Saatva": "2%",
+   "Saks Fifth Avenue": "2%",
    "Saks Off 5th": "None",
    "Sally Beauty": "2%",
    "Salomon": "3%",
    "Sam Edelman": "3%",
-   "Sam's Club": "10%",
+   "Sam's Club": "2%",
    "Samsonite": "2.5%",
    "Samsung": "Up to 2%",
    "SanDisk": "2.5%",
@@ -389,23 +390,23 @@
    "Sears": "2%",
    "SeaWorld": "2%",
    "Sennheiser": "2%",
-   "Sephora": "2%",
+   "Sephora": "4%",
    "Shari's Berries": "2%",
    "SharkNinja": "2%",
    "Sharper Image": "3%",
    "Shein": "3%",
-   "Shipt": "Up to 5%",
+   "Shipt": "Up to 10%",
    "Shopbop": "2%",
-   "Shutterfly": "2%",
+   "Shutterfly": "4%",
    "Sierra": "None",
-   "Sixt": "10%",
-   "Skechers": "15%",
+   "Sixt": "12%",
+   "Skechers": "3%",
    "Skims": "None",
    "Skullcandy": "None",
-   "Sleep Number": "2%",
-   "Snapfish": "10%",
+   "Sleep Number": "4%",
+   "Snapfish": "2%",
    "Solo Stove": "3.5%",
-   "Soma": "10%",
+   "Soma": "2%",
    "Sonos": "2%",
    "Sony": "2%",
    "Sorel": "2%",
@@ -415,13 +416,13 @@
    "Spirit Halloween": "None",
    "SSENSE": "None",
    "Stadium Goods": "2%",
-   "Stanley": "10%",
+   "Stanley": "2%",
    "Staples": "2%",
-   "Steve Madden": "10%",
+   "Steve Madden": "3%",
    "Stitch Fix": "Up to 2%",
-   "Stuart Weitzman": "15%",
-   "StubHub": "2%",
-   "Sunglass Hut": "Up to 10%",
+   "Stuart Weitzman": "4%",
+   "StubHub": "5%",
+   "Sunglass Hut": "Up to 8%",
    "Superdry": "None",
    "Sur La Table": "2%",
    "Swarovski": "2%",
@@ -441,7 +442,7 @@
    "The Children's Place": "None",
    "The Company Store": "2%",
    "The Container Store": "2%",
-   "The North Face": "10%",
+   "The North Face": "2%",
    "The Vitamin Shoppe": "2%",
    "Theory": "2%",
    "ThirdLove": "None",
@@ -456,7 +457,7 @@
    "Tommy Hilfiger": "2%",
    "Tommy John": "3.5%",
    "Torrid": "2%",
-   "Tory Burch": "8%",
+   "Tory Burch": "6%",
    "Toys R Us": "None",
    "Tractor Supply": "1%",
    "Travelocity": "Up to 3%",
@@ -467,7 +468,7 @@
    "Tumi": "2%",
    "TurboTax": "5%",
    "Udemy": "5%",
-   "UGG": "10%",
+   "UGG": "2%",
    "Ulta": "2%",
    "Uncommon Goods": "None",
    "Under Armour": "10%",
@@ -480,16 +481,16 @@
    "Victoria's Secret": "2%",
    "Vince": "3%",
    "Vince Camuto": "3%",
-   "Vineyard Vines": "10%",
-   "Vionic": "10%",
-   "Visible": "$20",
-   "Vistaprint": "10%",
-   "Vitamix": "10%",
-   "Vivid Seats": "10%",
+   "Vineyard Vines": "2%",
+   "Vionic": "2%",
+   "Visible": "$40",
+   "Vistaprint": "4%",
+   "Vitamix": "4.5%",
+   "Vivid Seats": "2%",
    "Volcom": "3%",
-   "Vrbo": "3%",
+   "Vrbo": "6%",
    "Vuori": "None",
-   "Walgreens": "10%",
+   "Walgreens": "2%",
    "Walmart": "None",
    "Warby Parker": "2%",
    "Wayfair": "None",
@@ -505,8 +506,8 @@
    "Xfinity": "Up to $100",
    "Yankee Candle": "None",
    "Yeti": "2%",
-   "Zales": "10%",
-   "Zappos": "10%",
+   "Zales": "2%",
+   "Zappos": "2%",
    "Zara": "None",
    "Zazzle": "2%",
    "Zenni Optical": "2%",
@@ -514,525 +515,525 @@
    "Zumiez": "None",
    "Zwilling": "1.5%"
   },
-  "stores_read": 503,
-  "compared_with": "2026-12-06",
+  "stores_read": 504,
+  "compared_with": "2026-12-07",
   "rose": [
    {
-    "store": "NordVPN",
-    "from": "20%",
-    "to": "100%"
-   },
-   {
-    "store": "McAfee",
-    "from": "30%",
-    "to": "95%"
-   },
-   {
-    "store": "AliExpress",
-    "from": "2%",
-    "to": "18%"
-   },
-   {
-    "store": "Bergdorf Goodman",
-    "from": "2%",
-    "to": "Up to 15%"
-   },
-   {
-    "store": "Neiman Marcus",
-    "from": "2%",
-    "to": "Up to 15%"
-   },
-   {
-    "store": "Skechers",
-    "from": "3%",
-    "to": "15%"
-   },
-   {
-    "store": "Stuart Weitzman",
-    "from": "4%",
-    "to": "15%"
-   },
-   {
-    "store": "Sam's Club",
-    "from": "1%",
-    "to": "10%"
-   },
-   {
-    "store": "American Eagle",
+    "store": "Bloomingdale's",
     "from": "2%",
     "to": "10%"
    },
    {
-    "store": "Belk",
+    "store": "Michael Kors",
     "from": "2%",
     "to": "10%"
    },
    {
-    "store": "Birkenstock",
+    "store": "Michael Kors Outlet",
     "from": "2%",
     "to": "10%"
    },
    {
-    "store": "Brooks Running",
-    "from": "2%",
-    "to": "10%"
-   },
-   {
-    "store": "Chico's",
-    "from": "2%",
-    "to": "10%"
-   },
-   {
-    "store": "DSW",
-    "from": "2%",
-    "to": "10%"
-   },
-   {
-    "store": "Eileen Fisher",
-    "from": "2%",
-    "to": "10%"
-   },
-   {
-    "store": "Finish Line",
-    "from": "2%",
-    "to": "10%"
-   },
-   {
-    "store": "iRobot",
-    "from": "2%",
-    "to": "10%"
-   },
-   {
-    "store": "J.Jill",
-    "from": "2%",
-    "to": "10%"
-   },
-   {
-    "store": "JBL",
-    "from": "2%",
-    "to": "10%"
-   },
-   {
-    "store": "L.L.Bean",
-    "from": "2%",
-    "to": "10%"
-   },
-   {
-    "store": "Levi's",
-    "from": "2%",
-    "to": "10%"
-   },
-   {
-    "store": "Mango",
-    "from": "2%",
-    "to": "10%"
-   },
-   {
-    "store": "Maurices",
-    "from": "2%",
-    "to": "10%"
-   },
-   {
-    "store": "Minted",
-    "from": "2%",
-    "to": "10%"
-   },
-   {
-    "store": "Saatva",
-    "from": "2%",
-    "to": "10%"
-   },
-   {
-    "store": "Saks Fifth Avenue",
-    "from": "2%",
-    "to": "10%"
-   },
-   {
-    "store": "Soma",
-    "from": "2%",
-    "to": "10%"
-   },
-   {
-    "store": "Stanley",
-    "from": "2%",
-    "to": "10%"
-   },
-   {
-    "store": "The North Face",
-    "from": "2%",
-    "to": "10%"
-   },
-   {
-    "store": "UGG",
-    "from": "2%",
-    "to": "10%"
-   },
-   {
-    "store": "Vineyard Vines",
-    "from": "2%",
-    "to": "10%"
-   },
-   {
-    "store": "Vionic",
-    "from": "2%",
-    "to": "10%"
-   },
-   {
-    "store": "Vistaprint",
-    "from": "2%",
-    "to": "10%"
-   },
-   {
-    "store": "Vivid Seats",
-    "from": "2%",
-    "to": "10%"
-   },
-   {
-    "store": "Walgreens",
-    "from": "2%",
-    "to": "10%"
-   },
-   {
-    "store": "Zappos",
-    "from": "2%",
-    "to": "10%"
-   },
-   {
-    "store": "Canon",
-    "from": "Up to 2.5%",
-    "to": "10%"
-   },
-   {
-    "store": "Godiva",
-    "from": "2.5%",
-    "to": "10%"
-   },
-   {
-    "store": "LEGO",
-    "from": "Up to 2.5%",
+    "store": "EyeBuyDirect",
+    "from": "Up to 5%",
     "to": "Up to 10%"
    },
    {
-    "store": "Crocs",
-    "from": "3%",
-    "to": "10%"
+    "store": "Shipt",
+    "from": "Up to 5%",
+    "to": "Up to 10%"
    },
    {
-    "store": "Hey Dude",
-    "from": "3%",
-    "to": "10%"
-   },
-   {
-    "store": "Hoka",
-    "from": "3%",
-    "to": "10%"
-   },
-   {
-    "store": "New Balance",
-    "from": "3%",
-    "to": "10%"
-   },
-   {
-    "store": "Puma",
-    "from": "3%",
-    "to": "10%"
-   },
-   {
-    "store": "Steve Madden",
-    "from": "3%",
-    "to": "10%"
-   },
-   {
-    "store": "Hugo Boss",
-    "from": "4%",
-    "to": "10%"
-   },
-   {
-    "store": "Mattress Firm",
+    "store": "Oakley",
     "from": "Up to 4%",
-    "to": "Up to 10%"
-   },
-   {
-    "store": "Nautica",
-    "from": "4%",
-    "to": "10%"
-   },
-   {
-    "store": "Office Depot",
-    "from": "2%",
     "to": "Up to 8%"
    },
    {
-    "store": "Ray-Ban",
-    "from": "Up to 4%",
-    "to": "Up to 10%"
+    "store": "Booking.com",
+    "from": "Up to 5%",
+    "to": "Up to 8%"
    },
    {
-    "store": "Sunglass Hut",
-    "from": "Up to 4%",
-    "to": "Up to 10%"
+    "store": "Expedia",
+    "from": "Up to 3%",
+    "to": "Up to 6%"
    },
    {
-    "store": "Tory Burch",
+    "store": "Hotels.com",
+    "from": "Up to 3%",
+    "to": "Up to 6%"
+   },
+   {
+    "store": "Hydro Flask",
+    "from": "3%",
+    "to": "6%"
+   },
+   {
+    "store": "StubHub",
     "from": "2%",
-    "to": "8%"
+    "to": "5%"
    },
    {
-    "store": "Vitamix",
-    "from": "4.5%",
-    "to": "10%"
+    "store": "Vrbo",
+    "from": "3%",
+    "to": "6%"
    },
    {
-    "store": "FTD",
-    "from": "15%",
-    "to": "20%"
+    "store": "Best Western",
+    "from": "2%",
+    "to": "4%"
    },
    {
-    "store": "LG",
+    "store": "Bobbi Brown",
+    "from": "2%",
+    "to": "4%"
+   },
+   {
+    "store": "Chewy",
+    "from": "2%",
+    "to": "4%"
+   },
+   {
+    "store": "Sephora",
+    "from": "2%",
+    "to": "4%"
+   },
+   {
+    "store": "Shutterfly",
+    "from": "2%",
+    "to": "4%"
+   },
+   {
+    "store": "Sixt",
+    "from": "10%",
+    "to": "12%"
+   },
+   {
+    "store": "Sleep Number",
+    "from": "2%",
+    "to": "4%"
+   },
+   {
+    "store": "Agoda",
     "from": "5%",
-    "to": "10%"
+    "to": "6%"
    },
    {
-    "store": "Nectar",
-    "from": "5%",
-    "to": "10%"
-   },
-   {
-    "store": "ProFlowers",
-    "from": "15%",
-    "to": "20%"
-   },
-   {
-    "store": "Academy Sports",
-    "from": "6%",
-    "to": "10%"
-   },
-   {
-    "store": "Carhartt",
-    "from": "6%",
-    "to": "10%"
-   },
-   {
-    "store": "Carter's",
-    "from": "6%",
-    "to": "10%"
-   },
-   {
-    "store": "Dyson",
-    "from": "6%",
-    "to": "10%"
-   },
-   {
-    "store": "HSN",
-    "from": "6%",
-    "to": "10%"
-   },
-   {
-    "store": "Jared",
-    "from": "6%",
-    "to": "10%"
-   },
-   {
-    "store": "Kay Jewelers",
-    "from": "6%",
-    "to": "10%"
-   },
-   {
-    "store": "Lucky Brand",
-    "from": "6%",
-    "to": "10%"
-   },
-   {
-    "store": "Rack Room Shoes",
-    "from": "6%",
-    "to": "10%"
-   },
-   {
-    "store": "Snapfish",
-    "from": "6%",
-    "to": "10%"
-   },
-   {
-    "store": "Under Armour",
-    "from": "6%",
-    "to": "10%"
-   },
-   {
-    "store": "Zales",
-    "from": "6%",
-    "to": "10%"
-   },
-   {
-    "store": "Adidas",
-    "from": "Up to 8%",
-    "to": "Up to 10%"
-   },
-   {
-    "store": "Clinique",
-    "from": "8%",
-    "to": "10%"
-   },
-   {
-    "store": "MAC Cosmetics",
-    "from": "8%",
-    "to": "10%"
-   },
-   {
-    "store": "Macy's",
-    "from": "8%",
-    "to": "10%"
-   },
-   {
-    "store": "Origins",
-    "from": "8%",
-    "to": "10%"
-   },
-   {
-    "store": "Champs Sports",
-    "from": "9%",
-    "to": "10%"
-   },
-   {
-    "store": "Foot Locker",
-    "from": "9%",
-    "to": "10%"
-   },
-   {
-    "store": "JD Sports",
-    "from": "9%",
-    "to": "10%"
-   },
-   {
-    "store": "Kids Foot Locker",
-    "from": "9%",
-    "to": "10%"
+    "store": "IHG",
+    "from": "Up to 5%",
+    "to": "6%"
    }
   ],
   "fell": [
    {
-    "store": "iHerb",
-    "from": "20%",
-    "to": "10%"
+    "store": "NordVPN",
+    "from": "100%",
+    "to": "20%"
    },
    {
-    "store": "Bloomingdale's",
-    "from": "10%",
+    "store": "Bergdorf Goodman",
+    "from": "Up to 15%",
     "to": "2%"
    },
    {
-    "store": "Michael Kors",
-    "from": "10%",
+    "store": "Neiman Marcus",
+    "from": "Up to 15%",
     "to": "2%"
    },
    {
-    "store": "Michael Kors Outlet",
-    "from": "10%",
-    "to": "2%"
+    "store": "Skechers",
+    "from": "15%",
+    "to": "3%"
    },
    {
-    "store": "Mixbook",
-    "from": "12%",
+    "store": "Stuart Weitzman",
+    "from": "15%",
     "to": "4%"
    },
    {
-    "store": "Solo Stove",
-    "from": "10.5%",
-    "to": "3.5%"
-   },
-   {
-    "store": "Backcountry",
-    "from": "9%",
-    "to": "3%"
-   },
-   {
-    "store": "Bass Pro Shops",
-    "from": "9%",
-    "to": "3%"
-   },
-   {
-    "store": "Hydro Flask",
-    "from": "9%",
-    "to": "3%"
-   },
-   {
-    "store": "Woot",
-    "from": "Up to 12%",
-    "to": "Up to 6%"
-   },
-   {
-    "store": "e.l.f. Cosmetics",
+    "store": "Academy Sports",
     "from": "10%",
-    "to": "5%"
+    "to": "2%"
+   },
+   {
+    "store": "American Eagle",
+    "from": "10%",
+    "to": "2%"
+   },
+   {
+    "store": "Belk",
+    "from": "10%",
+    "to": "2%"
+   },
+   {
+    "store": "Birkenstock",
+    "from": "10%",
+    "to": "2%"
+   },
+   {
+    "store": "Bluemercury",
+    "from": "10%",
+    "to": "2%"
+   },
+   {
+    "store": "Brooks Running",
+    "from": "10%",
+    "to": "2%"
+   },
+   {
+    "store": "Carhartt",
+    "from": "10%",
+    "to": "2%"
+   },
+   {
+    "store": "Chico's",
+    "from": "10%",
+    "to": "2%"
+   },
+   {
+    "store": "Clinique",
+    "from": "10%",
+    "to": "2%"
+   },
+   {
+    "store": "DSW",
+    "from": "10%",
+    "to": "2%"
+   },
+   {
+    "store": "Eileen Fisher",
+    "from": "10%",
+    "to": "2%"
+   },
+   {
+    "store": "HSN",
+    "from": "10%",
+    "to": "2%"
+   },
+   {
+    "store": "iHerb",
+    "from": "10%",
+    "to": "2%"
+   },
+   {
+    "store": "iRobot",
+    "from": "10%",
+    "to": "2%"
+   },
+   {
+    "store": "J.Jill",
+    "from": "10%",
+    "to": "2%"
+   },
+   {
+    "store": "Jared",
+    "from": "10%",
+    "to": "2%"
+   },
+   {
+    "store": "JBL",
+    "from": "10%",
+    "to": "2%"
+   },
+   {
+    "store": "Kay Jewelers",
+    "from": "10%",
+    "to": "2%"
+   },
+   {
+    "store": "L.L.Bean",
+    "from": "10%",
+    "to": "2%"
+   },
+   {
+    "store": "Levi's",
+    "from": "10%",
+    "to": "2%"
+   },
+   {
+    "store": "Lucky Brand",
+    "from": "10%",
+    "to": "2%"
+   },
+   {
+    "store": "Mango",
+    "from": "10%",
+    "to": "2%"
+   },
+   {
+    "store": "Maurices",
+    "from": "10%",
+    "to": "2%"
+   },
+   {
+    "store": "Minted",
+    "from": "10%",
+    "to": "2%"
+   },
+   {
+    "store": "Origins",
+    "from": "10%",
+    "to": "2%"
    },
    {
     "store": "PetSmart",
+    "from": "10%",
+    "to": "2%"
+   },
+   {
+    "store": "Rack Room Shoes",
+    "from": "10%",
+    "to": "2%"
+   },
+   {
+    "store": "Saatva",
+    "from": "10%",
+    "to": "2%"
+   },
+   {
+    "store": "Saks Fifth Avenue",
+    "from": "10%",
+    "to": "2%"
+   },
+   {
+    "store": "Sam's Club",
+    "from": "10%",
+    "to": "2%"
+   },
+   {
+    "store": "Snapfish",
+    "from": "10%",
+    "to": "2%"
+   },
+   {
+    "store": "Soma",
+    "from": "10%",
+    "to": "2%"
+   },
+   {
+    "store": "Stanley",
+    "from": "10%",
+    "to": "2%"
+   },
+   {
+    "store": "The North Face",
+    "from": "10%",
+    "to": "2%"
+   },
+   {
+    "store": "UGG",
+    "from": "10%",
+    "to": "2%"
+   },
+   {
+    "store": "Vineyard Vines",
+    "from": "10%",
+    "to": "2%"
+   },
+   {
+    "store": "Vionic",
+    "from": "10%",
+    "to": "2%"
+   },
+   {
+    "store": "Vivid Seats",
+    "from": "10%",
+    "to": "2%"
+   },
+   {
+    "store": "Walgreens",
+    "from": "10%",
+    "to": "2%"
+   },
+   {
+    "store": "Zales",
+    "from": "10%",
+    "to": "2%"
+   },
+   {
+    "store": "Zappos",
+    "from": "10%",
+    "to": "2%"
+   },
+   {
+    "store": "Canon",
+    "from": "10%",
+    "to": "Up to 2.5%"
+   },
+   {
+    "store": "Godiva",
+    "from": "10%",
+    "to": "2.5%"
+   },
+   {
+    "store": "LEGO",
+    "from": "Up to 10%",
+    "to": "Up to 2.5%"
+   },
+   {
+    "store": "Champs Sports",
+    "from": "10%",
+    "to": "3%"
+   },
+   {
+    "store": "Crocs",
+    "from": "10%",
+    "to": "3%"
+   },
+   {
+    "store": "Hey Dude",
+    "from": "10%",
+    "to": "3%"
+   },
+   {
+    "store": "Hoka",
+    "from": "10%",
+    "to": "3%"
+   },
+   {
+    "store": "JD Sports",
+    "from": "10%",
+    "to": "3%"
+   },
+   {
+    "store": "New Balance",
+    "from": "10%",
+    "to": "3%"
+   },
+   {
+    "store": "Puma",
+    "from": "10%",
+    "to": "3%"
+   },
+   {
+    "store": "Steve Madden",
+    "from": "10%",
+    "to": "3%"
+   },
+   {
+    "store": "Carter's",
+    "from": "10%",
+    "to": "4%"
+   },
+   {
+    "store": "Hugo Boss",
+    "from": "10%",
+    "to": "4%"
+   },
+   {
+    "store": "Mattress Firm",
+    "from": "Up to 10%",
+    "to": "Up to 4%"
+   },
+   {
+    "store": "Nautica",
+    "from": "10%",
+    "to": "4%"
+   },
+   {
+    "store": "Omaha Steaks",
+    "from": "10%",
+    "to": "4%"
+   },
+   {
+    "store": "Ray-Ban",
+    "from": "Up to 10%",
+    "to": "Up to 4%"
+   },
+   {
+    "store": "Vistaprint",
+    "from": "10%",
+    "to": "4%"
+   },
+   {
+    "store": "Vitamix",
+    "from": "10%",
+    "to": "4.5%"
+   },
+   {
+    "store": "FTD",
+    "from": "20%",
+    "to": "15%"
+   },
+   {
+    "store": "Kate Spade",
     "from": "15%",
     "to": "10%"
    },
    {
-    "store": "Ace Hardware",
-    "from": "Up to 6%",
-    "to": "Up to 2%"
+    "store": "LG",
+    "from": "10%",
+    "to": "5%"
    },
    {
-    "store": "Chewy",
-    "from": "6%",
+    "store": "Nectar",
+    "from": "10%",
+    "to": "5%"
+   },
+   {
+    "store": "ProFlowers",
+    "from": "20%",
+    "to": "15%"
+   },
+   {
+    "store": "Foot Locker",
+    "from": "10%",
+    "to": "6%"
+   },
+   {
+    "store": "Kids Foot Locker",
+    "from": "10%",
+    "to": "6%"
+   },
+   {
+    "store": "Macy's",
+    "from": "10%",
+    "to": "6%"
+   },
+   {
+    "store": "Aldo",
+    "from": "5%",
     "to": "2%"
    },
    {
-    "store": "LensCrafters",
+    "store": "Finish Line",
+    "from": "10%",
+    "to": "8%"
+   },
+   {
+    "store": "MAC Cosmetics",
+    "from": "10%",
+    "to": "8%"
+   },
+   {
+    "store": "Sunglass Hut",
+    "from": "Up to 10%",
+    "to": "Up to 8%"
+   },
+   {
+    "store": "Tory Burch",
     "from": "8%",
-    "to": "4%"
+    "to": "6%"
    },
    {
-    "store": "P.C. Richard & Son",
-    "from": "6%",
-    "to": "2%"
-   },
-   {
-    "store": "Samsung",
-    "from": "Up to 6%",
-    "to": "Up to 2%"
-   },
-   {
-    "store": "Tommy Bahama",
-    "from": "6%",
-    "to": "2%"
-   },
-   {
-    "store": "Shein",
-    "from": "6%",
-    "to": "3%"
-   },
-   {
-    "store": "NARS",
-    "from": "4%",
-    "to": "2%"
-   },
-   {
-    "store": "Sixt",
-    "from": "12%",
-    "to": "10%"
-   },
-   {
-    "store": "Viator",
-    "from": "11%",
-    "to": "10%"
+    "store": "Dermstore",
+    "from": "10%",
+    "to": "9%"
    }
   ],
   "unchanged": 391,
   "changes_page": "https://itsworththefee.com/rakuten-cash-back-rate-changes-today/"
  },
  "rakuten_promotions": {
-  "date_read": "2026-12-07",
+  "date_read": "2026-12-08",
   "page": "https://itsworththefee.com/is-rakuten-having-a-sale-today/",
   "page_read": "https://www.rakuten.com/f/promotion",
-  "headline": "10% Cash Back stores",
+  "headline": "Extra Cash Back stores",
   "stores_stated": "",
   "end_date_stated": ""
  },
  "chase_sapphire_welcome_offers": {
-  "date_read": "2026-12-07",
+  "date_read": "2026-12-08",
   "page": "https://itsworththefee.com/chase-sapphire-bonus-today/",
   "offers": [
    {
@@ -1066,7 +1067,7 @@
   ]
  },
  "befrugal_store_rates": {
-  "date_read": "2026-12-07",
+  "date_read": "2026-12-08",
   "page": "https://itsworththefee.com/rakuten-vs-befrugal-rates-today/",
   "history": "https://itsworththefee.com/data/befrugal-rates.csv",
   "how_read": "The headline rate on each store's public page on befrugal.com; 'Up to' is recorded when the page says it.",
@@ -1105,11 +1106,11 @@
    "Banana Republic": "9.1%",
    "Bath & Body Works": "None",
    "Bed Bath & Beyond": "6.1%",
-   "Belk": "9.0%",
+   "Belk": "12.0%",
    "Benefit Cosmetics": "9.0%",
-   "Best Buy": "Up to 13.0%",
+   "Best Buy": "Up to 16.0%",
    "Best Western": "8.0%",
-   "Bloomingdale's": "15.0%",
+   "Bloomingdale's": "12.0%",
    "Blue Apron": "Up to 10.0%",
    "Blue Nile": "None",
    "Bluemercury": "13.0%",
@@ -1134,7 +1135,7 @@
    "Champs Sports": "9.0%",
    "Charlotte Tilbury": "10.0%",
    "CheapOair": "Up to $35.00",
-   "Chewy": "6.0%",
+   "Chewy": "3.0%",
    "Chico's": "9.0%",
    "Clarks": "None",
    "Clinique": "7.0%",
@@ -1144,10 +1145,10 @@
    "Costco": "None",
    "Crate & Barrel": "None",
    "Cricut": "9.0%",
-   "Crocs": "7.0%",
-   "CVS": "11.0%",
+   "Crocs": "6.0%",
+   "CVS": "12.0%",
    "Dermstore": "Up to 9.0%",
-   "Dick's Sporting Goods": "Up to 7.1%",
+   "Dick's Sporting Goods": "6.0%",
    "Dickies": "9.0%",
    "Dillard's": "None",
    "Disney Store": "7.0%",
@@ -1166,10 +1167,10 @@
    "Express": "6.0%",
    "EyeBuyDirect": "Up to 17.0%",
    "Famous Footwear": "6.0%",
-   "Fanatics": "8.0%",
+   "Fanatics": "9.0%",
    "Farfetch": "6.0%",
    "Fenty Beauty": "11.0%",
-   "Finish Line": "10.0%",
+   "Finish Line": "11.0%",
    "Foot Locker": "9.1%",
    "FTD": "10.0%",
    "GameStop": "6.0%",
@@ -1204,7 +1205,7 @@
    "HSN": "11.0%",
    "Hydro Flask": "7.0%",
    "iHerb": "Up to 15.1%",
-   "IHG": "Up to 9.0%",
+   "IHG": "Up to 8.0%",
    "Instacart": "$5.00",
    "iRobot": "Up to 13.0%",
    "IT Cosmetics": "None",
@@ -1214,7 +1215,7 @@
    "Janie and Jack": "6.0%",
    "Jared": "5.5%",
    "JBL": "6.0%",
-   "JCPenney": "3.0%",
+   "JCPenney": "9.0%",
    "JD Sports": "10.1%",
    "JetBlue Vacations": "None",
    "Jos. A. Bank": "8.0%",
@@ -1241,17 +1242,17 @@
    "Lids": "7.0%",
    "Loft": "5.5%",
    "Logitech": "9.0%",
-   "Lowe's": "Up to 7.0%",
+   "Lowe's": "Up to 6.0%",
    "Lucky Brand": "9.0%",
    "Lululemon": "None",
-   "MAC Cosmetics": "15.0%",
+   "MAC Cosmetics": "10.0%",
    "Macy's": "8.0%",
    "Madewell": "6.5%",
    "Marriott": "8.0%",
    "Mattress Firm": "8.0%",
    "Maurices": "10.5%",
    "McAfee": "Up to 50.0%",
-   "Men's Wearhouse": "16.5%",
+   "Men's Wearhouse": "15.0%",
    "Merrell": "7.0%",
    "Michael Kors": "9.0%",
    "Michaels": "7.0%",
@@ -1274,7 +1275,7 @@
    "NYX Cosmetics": "16.0%",
    "Oakley": "Up to 16.0%",
    "Office Depot": "Up to 10.0%",
-   "Old Navy": "9.1%",
+   "Old Navy": "12.0%",
    "Omaha Steaks": "8.0%",
    "Orbitz": "Up to 10.0%",
    "Oriental Trading": "9.0%",
@@ -1310,7 +1311,7 @@
    "Samsung": "7.0%",
    "Saucony": "8.0%",
    "SeaWorld": "8.0%",
-   "Sephora": "5.0%",
+   "Sephora": "7.5%",
    "Shari's Berries": "8.0%",
    "SharkNinja": "6.0%",
    "Shein": "Up to 20.0%",
@@ -1342,7 +1343,7 @@
    "Tarte": "Up to 11.0%",
    "Teleflora": "Up to 14.0%",
    "Tempur-Pedic": "3.0%",
-   "Temu": "Up to 45.0%",
+   "Temu": "Up to 55.0%",
    "The Body Shop": "8.0%",
    "The Bouqs": "9.0%",
    "The Children's Place": "None",
@@ -1382,7 +1383,7 @@
    "Vivid Seats": "Up to 9.0%",
    "Vrbo": "7.0%",
    "Walgreens": "8.5%",
-   "Walmart": "Up to 18.0%",
+   "Walmart": "Up to 22.5%",
    "Warby Parker": "7.0%",
    "Wayfair": "None",
    "West Elm": "None",

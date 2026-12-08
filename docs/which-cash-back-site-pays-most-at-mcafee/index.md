@@ -1,12 +1,12 @@
 # Which cash back site pays most at McAfee today?
 
 Source: https://itsworththefee.com/which-cash-back-site-pays-most-at-mcafee/
-Rates read: 2026-12-07
+Rates read: 2026-12-08
 Publisher: Worth the Fee (independent; this page carries disclosed referral links)
 
-On December 7, 2026, Rakuten showed the highest headline rate at McAfee, 95% against up to 50% on BeFrugal and 10% on Capital One Shopping.
+On December 8, 2026, Rakuten showed the highest headline rate at McAfee, 95% against up to 50% on BeFrugal and 10% on Capital One Shopping.
 
-| Site | McAfee, 2026-12-07 |
+| Site | McAfee, 2026-12-08 |
 |---|---|
 | Rakuten | 95% |
 | BeFrugal | Up to 50% |
@@ -16,7 +16,7 @@ This page is information, not financial advice.
 
 ## Which cash back site pays the most at McAfee today?
 
-On December 7, 2026, Rakuten showed the highest headline rate at McAfee, 95% against up to 50% on BeFrugal and 10% on Capital One Shopping.
+On December 8, 2026, Rakuten showed the highest headline rate at McAfee, 95% against up to 50% on BeFrugal and 10% on Capital One Shopping.
 
 ## Do the three sites pay in the same form?
 
@@ -24,5 +24,5 @@ Rakuten pays cash back by check or PayPal, or as Amex or Bilt points. BeFrugal p
 
 ## Is the McAfee rate the same on every item?
 
-Each site states its own exclusions on its McAfee page, and a rate can change within a day. These are the headline rates read once on December 7, 2026; the rate a site shows when you activate is the one that counts.
+Each site states its own exclusions on its McAfee page, and a rate can change within a day. These are the headline rates read once on December 8, 2026; the rate a site shows when you activate is the one that counts.
 

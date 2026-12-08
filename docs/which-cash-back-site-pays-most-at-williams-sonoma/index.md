@@ -1,12 +1,12 @@
 # Which cash back site pays most at Williams Sonoma today?
 
 Source: https://itsworththefee.com/which-cash-back-site-pays-most-at-williams-sonoma/
-Rates read: 2026-12-07
+Rates read: 2026-12-08
 Publisher: Worth the Fee (independent; this page carries disclosed referral links)
 
-On December 7, 2026, none of the three sites showed a percentage rate above zero at Williams Sonoma: Rakuten no cash back, BeFrugal no cash back and Capital One Shopping no rewards.
+On December 8, 2026, none of the three sites showed a percentage rate above zero at Williams Sonoma: Rakuten no cash back, BeFrugal no cash back and Capital One Shopping no rewards.
 
-| Site | Williams Sonoma, 2026-12-07 |
+| Site | Williams Sonoma, 2026-12-08 |
 |---|---|
 | Rakuten | No cash back |
 | BeFrugal | No cash back |
@@ -16,7 +16,7 @@ This page is information, not financial advice.
 
 ## Which cash back site pays the most at Williams Sonoma today?
 
-On December 7, 2026, none of the three sites showed a percentage rate above zero at Williams Sonoma: Rakuten no cash back, BeFrugal no cash back and Capital One Shopping no rewards.
+On December 8, 2026, none of the three sites showed a percentage rate above zero at Williams Sonoma: Rakuten no cash back, BeFrugal no cash back and Capital One Shopping no rewards.
 
 ## Do the three sites pay in the same form?
 
@@ -24,5 +24,5 @@ Rakuten pays cash back by check or PayPal, or as Amex or Bilt points. BeFrugal p
 
 ## Is the Williams Sonoma rate the same on every item?
 
-Each site states its own exclusions on its Williams Sonoma page, and a rate can change within a day. These are the headline rates read once on December 7, 2026; the rate a site shows when you activate is the one that counts.
+Each site states its own exclusions on its Williams Sonoma page, and a rate can change within a day. These are the headline rates read once on December 8, 2026; the rate a site shows when you activate is the one that counts.
 

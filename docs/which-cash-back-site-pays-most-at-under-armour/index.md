@@ -1,12 +1,12 @@
 # Which cash back site pays most at Under Armour today?
 
 Source: https://itsworththefee.com/which-cash-back-site-pays-most-at-under-armour/
-Rates read: 2026-12-07
+Rates read: 2026-12-08
 Publisher: Worth the Fee (independent; this page carries disclosed referral links)
 
-On December 7, 2026, BeFrugal showed the highest headline rate at Under Armour, 11% against 10% on Rakuten and 4% on Capital One Shopping.
+On December 8, 2026, BeFrugal showed the highest headline rate at Under Armour, 11% against 10% on Rakuten and 4% on Capital One Shopping.
 
-| Site | Under Armour, 2026-12-07 |
+| Site | Under Armour, 2026-12-08 |
 |---|---|
 | Rakuten | 10% |
 | BeFrugal | 11% |
@@ -16,7 +16,7 @@ This page is information, not financial advice.
 
 ## Which cash back site pays the most at Under Armour today?
 
-On December 7, 2026, BeFrugal showed the highest headline rate at Under Armour, 11% against 10% on Rakuten and 4% on Capital One Shopping.
+On December 8, 2026, BeFrugal showed the highest headline rate at Under Armour, 11% against 10% on Rakuten and 4% on Capital One Shopping.
 
 ## Do the three sites pay in the same form?
 
@@ -24,5 +24,5 @@ Rakuten pays cash back by check or PayPal, or as Amex or Bilt points. BeFrugal p
 
 ## Is the Under Armour rate the same on every item?
 
-Each site states its own exclusions on its Under Armour page, and a rate can change within a day. These are the headline rates read once on December 7, 2026; the rate a site shows when you activate is the one that counts.
+Each site states its own exclusions on its Under Armour page, and a rate can change within a day. These are the headline rates read once on December 8, 2026; the rate a site shows when you activate is the one that counts.
 

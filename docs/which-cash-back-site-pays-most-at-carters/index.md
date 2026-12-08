@@ -1,14 +1,14 @@
 # Which cash back site pays most at Carter's today?
 
 Source: https://itsworththefee.com/which-cash-back-site-pays-most-at-carters/
-Rates read: 2026-12-07
+Rates read: 2026-12-08
 Publisher: Worth the Fee (independent; this page carries disclosed referral links)
 
-On December 7, 2026, Rakuten showed the highest headline rate at Carter's, 10% against 7.1% on BeFrugal and 3% on Capital One Shopping.
+On December 8, 2026, BeFrugal showed the highest headline rate at Carter's, 7.1% against 4% on Rakuten and 3% on Capital One Shopping.
 
-| Site | Carter's, 2026-12-07 |
+| Site | Carter's, 2026-12-08 |
 |---|---|
-| Rakuten | 10% |
+| Rakuten | 4% |
 | BeFrugal | 7.1% |
 | Capital One Shopping | 3% |
 
@@ -16,7 +16,7 @@ This page is information, not financial advice.
 
 ## Which cash back site pays the most at Carter's today?
 
-On December 7, 2026, Rakuten showed the highest headline rate at Carter's, 10% against 7.1% on BeFrugal and 3% on Capital One Shopping.
+On December 8, 2026, BeFrugal showed the highest headline rate at Carter's, 7.1% against 4% on Rakuten and 3% on Capital One Shopping.
 
 ## Do the three sites pay in the same form?
 
@@ -24,5 +24,5 @@ Rakuten pays cash back by check or PayPal, or as Amex or Bilt points. BeFrugal p
 
 ## Is the Carter's rate the same on every item?
 
-Each site states its own exclusions on its Carter's page, and a rate can change within a day. These are the headline rates read once on December 7, 2026; the rate a site shows when you activate is the one that counts.
+Each site states its own exclusions on its Carter's page, and a rate can change within a day. These are the headline rates read once on December 8, 2026; the rate a site shows when you activate is the one that counts.
 
