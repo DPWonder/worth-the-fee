@@ -102,7 +102,7 @@ Whether a rental booked on December 4 for travel in, say, March keeps the 5% sho
 | Is joining free? | Yes, there is no membership fee; see [is Rakuten free](/is-rakuten-free/) |
 | Do I need a credit card to join? | No; see [does Rakuten need a credit card](/does-rakuten-need-a-credit-card-to-join/) |
 
-The full test is on [what counts as a qualifying purchase](/rakuten-bonus-qualifying-purchase-what-counts/). When checked on December 5, 2026, Rakuten's store pages offered new members a $10 welcome bonus, and this site's referral link showed $50 after $50 of qualifying purchases within 90 days.
+The full test is on [what counts as a qualifying purchase](/rakuten-bonus-qualifying-purchase-what-counts/). When checked on December 7, 2026, Rakuten's store pages offered new members a $10 welcome bonus, and this site's referral link showed $50 after $50 of qualifying purchases within 90 days.
 
 ## Who should skip it
 
