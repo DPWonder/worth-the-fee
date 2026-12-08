@@ -4,7 +4,7 @@ slug: amex-platinum-airline-fee-credit-what-counts
 description: Extra fees such as checked bags and seat selection on one airline you pick in advance, up to $200 a year. It does not cover tickets or upgrades.
 topic: amex
 cta: amex
-checked: 2026-11-20
+checked: 2026-12-08
 ---
 
 It covers incidental fees, such as checked bags, seat selection and in-flight food, on one airline you choose in advance, up to $200 per calendar year. It does not cover airline tickets, award tickets, upgrades, miles or gift cards.

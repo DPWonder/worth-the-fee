@@ -4,7 +4,7 @@ slug: chase-sapphire-preferred-referral-bonus-how-it-works
 description: A Sapphire referral link opens a normal Chase application with its own stated offer. Chase's usual approval and bonus rules still apply to you.
 topic: chase
 cta: chase
-checked: 2026-11-20
+checked: 2026-12-08
 ---
 
 A Chase Sapphire refer-a-friend link is a personal link from a cardholder that opens a standard Chase application showing a stated welcome bonus. You get that bonus if you are approved, are eligible for it and meet its spending requirement, and the cardholder who shared the link earns points from Chase.
@@ -23,14 +23,14 @@ The offer as read for December 2026 is on [Chase Sapphire Preferred referral lin
 
 Since May 2026 a cardholder with either Sapphire card can refer a friend to the Sapphire Preferred or the Sapphire Reserve, according to Upgraded Points. Before that, a link covered only the referrer's own card.
 
-## What the offer was on November 20, 2026
+## What the offer was on December 8, 2026
 
 | Route | Sapphire Preferred bonus stated | Spending requirement | Annual fee |
 |---|---|---|---|
 | Referral page | 75,000 points | $5,000 in the first 3 months | $95 |
 | Chase public page | 75,000 points | $5,000 in the first 3 months | $95 |
 
-The two matched on that date. That is a snapshot and not a promise: Chase's own page says "Offers may vary depending on where you apply," for example online or in a branch, and can change over time. Read the figure on the page you apply from. More on the differences: [referral against public and in-branch offers](/chase-sapphire-referral-vs-public-offer/).
+The two matched on that date, as they did on November 20. That is a snapshot and not a promise: Chase's own page says "Offers may vary depending on where you apply," for example online or in a branch, and can change over time. Read the figure on the page you apply from. More on the differences: [referral against public and in-branch offers](/chase-sapphire-referral-vs-public-offer/).
 
 Unlike Amex, Chase states one figure on the page for every applicant.
 
@@ -76,7 +76,7 @@ For whether the card itself fits, see [Sapphire Preferred on one trip a year](/c
 ## Quick answers
 
 **Is the bonus through a Sapphire referral link the same as on Chase's website?**
-On November 20, 2026 both showed 75,000 points after $5,000 in three months. They have differed at times, so compare on the day.
+When read on December 8, 2026, both showed 75,000 points after $5,000 in three months, the same as on November 20. They have differed at times, so compare on the day.
 
 **Does using a referral link cost me anything?**
 No. The cardholder's points come from Chase, not from your bonus.

@@ -1,7 +1,7 @@
 # What do the Marriott Gold and Hilton Gold status from Amex Platinum actually get you?
 
 Source: https://itsworththefee.com/amex-platinum-hotel-status-marriott-hilton-gold/
-Facts checked: 2026-11-20
+Facts checked: 2026-12-08
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
 Hilton Gold is the useful one: a daily food and beverage credit at many US hotels or a continental breakfast abroad, 80% bonus points and possible room upgrades. Marriott Gold is modest: 25% bonus points, 2 p.m. checkout when available and a few hundred welcome points, with no breakfast or lounge access.

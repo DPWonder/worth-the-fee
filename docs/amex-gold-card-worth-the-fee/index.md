@@ -1,7 +1,7 @@
 # Is the Amex Gold Card worth its annual fee if you cook at home most nights?
 
 Source: https://itsworththefee.com/amex-gold-card-worth-the-fee/
-Facts checked: 2026-11-20
+Facts checked: 2026-12-08
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
 For a home cook the Amex Gold Card can cover its $325 annual fee, but only if you spend a lot at US supermarkets or you would use its monthly credits anyway. On grocery points alone, valued at 1 cent each, it takes about $8,125 of supermarket spending a year to pay the fee back.

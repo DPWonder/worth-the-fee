@@ -4,7 +4,7 @@ slug: amex-platinum-authorized-user-worth-195
 description: It pays off for a partner who flies with you about four times a year or wants lounge access alone. It adds no second set of statement credits.
 topic: amex
 cta: amex
-checked: 2026-11-20
+checked: 2026-12-08
 ---
 
 It is worth $195 a year mainly for someone who will use airport lounges, either with you about four or more times a year or alone. The additional cardholder gets lounge access and hotel and car rental status, but not a second set of the statement credits.

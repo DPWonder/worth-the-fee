@@ -1,7 +1,7 @@
 # What does the Amex Platinum $200 airline fee credit actually cover?
 
 Source: https://itsworththefee.com/amex-platinum-airline-fee-credit-what-counts/
-Facts checked: 2026-11-20
+Facts checked: 2026-12-08
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
 It covers incidental fees, such as checked bags, seat selection and in-flight food, on one airline you choose in advance, up to $200 per calendar year. It does not cover airline tickets, award tickets, upgrades, miles or gift cards.

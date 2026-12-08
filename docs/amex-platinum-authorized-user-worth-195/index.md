@@ -1,7 +1,7 @@
 # Is adding an authorized user to the Amex Platinum worth $195?
 
 Source: https://itsworththefee.com/amex-platinum-authorized-user-worth-195/
-Facts checked: 2026-11-20
+Facts checked: 2026-12-08
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
 It is worth $195 a year mainly for someone who will use airport lounges, either with you about four or more times a year or alone. The additional cardholder gets lounge access and hotel and car rental status, but not a second set of the statement credits.

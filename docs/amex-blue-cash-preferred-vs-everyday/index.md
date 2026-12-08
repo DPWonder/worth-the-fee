@@ -1,7 +1,7 @@
 # Blue Cash Preferred or Blue Cash Everyday: at what grocery spend does the annual fee pay off?
 
 Source: https://itsworththefee.com/amex-blue-cash-preferred-vs-everyday/
-Facts checked: 2026-11-20
+Facts checked: 2026-12-08
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
 The Blue Cash Preferred's $95 annual fee pays off against the no-fee Blue Cash Everyday once you spend more than about $3,167 a year at US supermarkets, which is roughly $264 a month. The most the grocery rate can put you ahead is $85 a year, because the 6% rate stops at $6,000 of grocery spending.

@@ -1,7 +1,7 @@
 # Which subscriptions count for the Amex Platinum digital entertainment credit?
 
 Source: https://itsworththefee.com/amex-platinum-digital-entertainment-credit-what-counts/
-Facts checked: 2026-11-20
+Facts checked: 2026-12-08
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
 The credit covers Disney+ (and Disney+ bundles), Hulu, ESPN streaming, Paramount+, standalone Peacock, YouTube Premium, YouTube TV, The New York Times and The Wall Street Journal, when you pay the provider directly with an enrolled Platinum Card. Netflix, Spotify, Apple TV and Amazon Prime Video are not on the list.
@@ -16,7 +16,7 @@ This page is information, not financial advice.
 - Statement credits can take up to 8 weeks, though AwardWallet reports they usually post sooner.
 - There is one credit per card account. An additional card does not add a second $25.
 
-## What counts, as of November 2026
+## What counts, as of December 2026
 
 | Service | Counts | Notes |
 |---|---|---|

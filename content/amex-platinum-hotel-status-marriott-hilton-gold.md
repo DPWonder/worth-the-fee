@@ -4,7 +4,7 @@ slug: amex-platinum-hotel-status-marriott-hilton-gold
 description: Hilton Gold gives a daily food credit or breakfast and 80% bonus points. Marriott Gold gives 25% bonus points and 2 p.m. checkout, with no breakfast.
 topic: amex
 cta: amex
-checked: 2026-11-20
+checked: 2026-12-08
 ---
 
 Hilton Gold is the useful one: a daily food and beverage credit at many US hotels or a continental breakfast abroad, 80% bonus points and possible room upgrades. Marriott Gold is modest: 25% bonus points, 2 p.m. checkout when available and a few hundred welcome points, with no breakfast or lounge access.

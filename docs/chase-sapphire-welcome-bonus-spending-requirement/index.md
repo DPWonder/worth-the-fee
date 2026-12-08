@@ -1,21 +1,21 @@
 # What counts toward the Chase Sapphire welcome-bonus spending requirement, and when do the points post?
 
 Source: https://itsworththefee.com/chase-sapphire-welcome-bonus-spending-requirement/
-Facts checked: 2026-11-20
+Facts checked: 2026-12-08
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
 Purchases of products and services made by you or an authorized user count toward the Chase Sapphire spending requirement. The annual fee, interest, balance transfers, cash advances and cash-like transactions such as money orders do not. Chase asks you to allow 6 to 8 weeks after qualifying for the points to post, though reviewers report they often arrive when the next statement closes.
 
 This page is information, not financial advice.
 
-## The requirement on November 20, 2026
+## The requirement on December 8, 2026
 
 | Card | Public bonus stated | Purchases needed | Time allowed | Annual fee |
 |---|---|---|---|---|
 | Sapphire Preferred | 75,000 points | $5,000 | First 3 months from account opening | $95 |
 | Sapphire Reserve | 100,000 points | $6,000 | First 3 months | $795 |
 
-These are the offers on Chase's pages on that date. Offers change, and the bonus may not be available to you. See [who is eligible](/chase-sapphire-bonus-eligibility-2026/).
+These are the offers on Chase's pages when read on December 8, 2026, unchanged since November 20; Chase's referral link showed the same two offers that day. Offers change, and the bonus may not be available to you. See [who is eligible](/chase-sapphire-bonus-eligibility-2026/).
 
 On average that is about $1,667 a month for the Preferred and $2,000 a month for the Reserve.
 

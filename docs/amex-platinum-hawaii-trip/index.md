@@ -1,7 +1,7 @@
 # What does the Amex Platinum actually do for one Hawaii trip a year?
 
 Source: https://itsworththefee.com/amex-platinum-hawaii-trip/
-Facts checked: 2026-11-20
+Facts checked: 2026-12-08
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
 For one Hawaii trip a year, the Amex Platinum mainly gives you up to $300 back on a prepaid stay at certain hotels, plus lounge access at Honolulu and Maui airports. It does little at Kona and Lihue airports, and one trip does not come close to covering the $895 annual fee by itself.
@@ -30,7 +30,7 @@ Two things to know before you plan around these:
 
 The card gives up to $300 back each half-year, up to $600 per calendar year, on prepaid stays booked through Amex Travel at Fine Hotels + Resorts or The Hotel Collection properties.
 
-On November 20, 2026, Amex Travel listed 40 Hawaii properties in these two programs: 25 Fine Hotels + Resorts and 15 in The Hotel Collection. The list changes.
+On December 8, 2026, Amex Travel listed 40 Hawaii properties in these two programs: 25 Fine Hotels + Resorts and 15 in The Hotel Collection. The list changes.
 
 | Program | Where in Hawaii | Examples |
 |---|---|---|
