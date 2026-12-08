@@ -378,3 +378,4 @@ section.homeqa { padding: 32px 0; }
 .qualify{margin:1rem 0;padding:.75rem 1rem;border:1px solid var(--line,#ddd);border-radius:8px}
 .qualify ol{margin:.25rem 0 0 1.25rem;padding:0}
 .qualify li{margin:.2rem 0}
+.watch a.mailalert { font-size: 13px; font-weight: 600; }
