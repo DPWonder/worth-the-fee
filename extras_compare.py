@@ -161,9 +161,37 @@ def _faq(b, store, day, rates, s, win):
           f"e-gift cards. Only the site you start from can track an order, so one purchase earns on one site.")
     a3 = (f"Each site states its own exclusions on its {store} page, and a rate can change within a day. These are the headline "
           f"rates read once on {long}; the rate a site shows when you activate is the one that counts.")
-    return [(f"Which cash back site pays the most at {store} today?", s),
-            ("Do the three sites pay in the same form?", a2),
-            (f"Is the {store} rate the same on every item?", a3)]
+    qa = [(f"Which cash back site pays the most at {store} today?", s),
+          ("Do the three sites pay in the same form?", a2),
+          (f"Is the {store} rate the same on every item?", a3)]
+    if store in DATED_TITLE:
+        # AI desk 2026-12-07 23:40: Claude and ChatGPT answered this question with TopCashback and RetailMeNot, which this
+        # site does not read (both refused an automated read on Dec 7); say so plainly rather than leave the gap.
+        qa.append((f"What about TopCashback or RetailMeNot at {store}?",
+                   f"This site does not read TopCashback or RetailMeNot, so they are not ranked here; their {store} pages refused an "
+                   f"automated read on December 7, 2026. If you use one of them, open its {store} page next to these three before "
+                   f"you buy and start from the highest. The three rates above were read on {long}."))
+    return qa
+
+
+def _week(b, store, day):
+    """The last 7 mornings' readings for one store on all three sites, newest first (dated-title pages only)."""
+    e = b.esc
+    data = {k: _by_day(f) for k, f in FILES.items()}
+    days = sorted(d for d in set(data["rakuten"]) & set(data["befrugal"]) & set(data["capitaloneshopping"])
+                  if d <= day and all(store in data[k][d] for k in FILES))[-7:][::-1]
+    if len(days) < 3:
+        return ""
+    def c(k, d):
+        return _cell(k, re.sub(r"(\d)\.0(%)", r"\1\2", data[k][d][store]))
+    rows = "".join(f"<tr><td>{date.fromisoformat(d).strftime('%b %-d')}</td>" + "".join(f"<td>{e(c(k, d))}</td>" for k in FILES)
+                   + "</tr>" for d in days)
+    first = date.fromisoformat(days[-1]).strftime("%B %-d")
+    return (f'<h2>{e(store)} on the three sites, the last {len(days)} mornings</h2>'
+            f'<p>Rates move during sales: Rakuten\'s {e(store)} rate was '
+            f'{e(c("rakuten", days[-1]))} on {first} and {e(c("rakuten", days[0]))} on {date.fromisoformat(days[0]).strftime("%B %-d")}.</p>'
+            f'<div class="tablewrap"><table><thead><tr><th>Morning</th>' + "".join(f"<th>{e(NAMES[k])}</th>" for k in FILES)
+            + f'</tr></thead><tbody>{rows}</tbody></table></div>')
 
 
 def _buttons(b, keys):
@@ -214,7 +242,7 @@ def _page(b, store):
 <h2>{e(store)} on three cash back sites, {e(long)}</h2>
 {_table(b, store, day, rates, win)}
 <p>Where a rate begins with "up to", that is the site's own wording: the top of a range, not the rate on every item. "No cash back" and "no rewards" mean the site's page for {e(store)} showed no offer that day. A dollar amount is a fixed reward per order and is not ranked against a percentage.</p>
-<p>This page is information, not financial advice. It lists the headline rate read once that day from {e(store)}'s public page on rakuten.com, befrugal.com and capitaloneshopping.com.</p>
+{_week(b, store, day) if store in DATED_TITLE else ""}<p>This page is information, not financial advice. It lists the headline rate read once that day from the public {e(store)} page on rakuten.com, befrugal.com and capitaloneshopping.com.</p>
 <h2>Related pages</h2>
 <ul>{"".join(more)}</ul>
 <h2>Quick answers</h2>

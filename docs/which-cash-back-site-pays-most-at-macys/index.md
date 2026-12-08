@@ -26,3 +26,7 @@ Rakuten pays cash back by check or PayPal, or as Amex or Bilt points. BeFrugal p
 
 Each site states its own exclusions on its Macy's page, and a rate can change within a day. These are the headline rates read once on December 7, 2026; the rate a site shows when you activate is the one that counts.
 
+## What about TopCashback or RetailMeNot at Macy's?
+
+This site does not read TopCashback or RetailMeNot, so they are not ranked here; their Macy's pages refused an automated read on December 7, 2026. If you use one of them, open its Macy's page next to these three before you buy and start from the highest. The three rates above were read on December 7, 2026.
+
