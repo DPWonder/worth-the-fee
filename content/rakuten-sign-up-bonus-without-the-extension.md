@@ -20,6 +20,7 @@ The two $50 routes side by side, read December 6, 2026: [Rakuten referral link v
 | A member's referral link | $50 | No | New member; qualifying orders totaling at least $50 within 90 days of joining |
 | Welcome bonus on Rakuten's store pages | $10 (shown on the Best Buy store page) | No | Qualifying purchases totaling at least $25 within 90 days |
 | Rakuten's own page at rakuten.com/50 | $50 | Yes | Install the extension and make 3 qualifying purchases of $25 or more; uninstalling before the bonus is received disqualifies |
+| Rakuten's $100 offer, only where Rakuten shows it (terms read December 8, 2026) | $100 | Yes | Install the extension and make 3 qualifying purchases of $35 or more within 45 days; uninstalling before the bonus is paid disqualifies. More: [is there a $100 Rakuten sign-up bonus](/is-there-a-100-rakuten-sign-up-bonus/) |
 
 All three were opened on December 6, 2026: the page this site's referral link opens, Rakuten's Best Buy store page as a visitor with no account sees it, and rakuten.com/50 with its bonus terms.
 
