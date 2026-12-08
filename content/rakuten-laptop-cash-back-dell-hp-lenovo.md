@@ -83,6 +83,8 @@ Buying a TV too? [What a TV earns on Rakuten at Best Buy, LG, Samsung, Sony and 
 
 A vacuum earns more today: [Dyson and iRobot at 10% on Rakuten, Shark at 2%](/rakuten-vacuum-cash-back-dyson-irobot-shark/), read December 7, 2026.
 
+A mattress, read December 8, 2026: [Nectar 5%, Sleep Number 4%, Casper 3% on Rakuten](/rakuten-mattress-cash-back-nectar-casper-sleep-number/).
+
 ## Quick answers
 
 **Which of the three paid the most on a laptop?**

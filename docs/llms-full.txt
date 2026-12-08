@@ -9941,7 +9941,7 @@ This page is information, not financial advice. The button on this page is this 
 
 | Account | Bonus | What you have to do | Monthly fee | Read |
 |---|---|---|---|---|
-| Chase Secure Banking | $175 | Open the account and make at least 10 qualifying transactions within 60 days of enrolling in the offer | $4.95, or $0 with $250+ of qualifying electronic deposits in the statement period, or an owner aged 17 to 24 | December 3, 2026 |
+| Chase Secure Banking | $175 | Open the account and make at least 10 qualifying transactions within 60 days of enrolling in the offer (90 days when re-read on December 8, 2026) | $4.95, or $0 with $250+ of qualifying electronic deposits in the statement period, or an owner aged 17 to 24 | December 3, 2026 |
 | Chase Total Checking | $400 | Open the account and receive direct deposits totaling $1,000 or more within 90 days of enrolling | $15, or $0 with any one of: $500+ of qualifying electronic deposits, a $1,500+ balance at the start of each day, a $5,000+ average balance across linked Chase deposits and investments, or a linked qualifying checking account | December 3, 2026 |
 | Chase Premier Plus Checking | $650 | Deposit $15,000 or more in new money within 30 days of enrolling, and keep at least $15,000 for 90 days | $25, or $0 with a $15,000+ average balance across qualifying accounts, a linked qualifying checking account or mortgage, or an owner who is a current servicemember or veteran | December 3, 2026 |
 
@@ -9960,6 +9960,8 @@ Restated from the terms on Chase's referral page, December 3, 2026:
 ## What counts as a direct deposit for the $400
 
 Chase's terms say the direct deposit must be an electronic deposit of a paycheck, pension or government benefits such as Social Security, from an employer or the government. Zelle and other person-to-person payments do not count, and neither do micro-deposits (the small amounts sent to verify an account). More: [the Chase Total Checking $400 bonus, step by step](/chase-total-checking-400-bonus-how-it-works/).
+
+Re-read on December 8, 2026: the same three amounts, and the Secure Banking offer now gives 90 days for the 10 transactions instead of 60. Chase's public offer page showed the same $400 on Total Checking, open to January 27, 2027; the two routes side by side are on [Chase checking referral link or opening directly](/chase-checking-referral-link-vs-opening-directly/).
 
 ## Who should skip it
 
@@ -9986,6 +9988,110 @@ Chase says it deposits the bonus into the new account within 15 days after you m
 - [Chase: Refer-a-friend checking offers (the link on this page)](https://www.chase.com/personal/offers/raf?key=3868272741)
 - [Chase: Total Checking account page](https://www.chase.com/personal/checking/total-checking)
 - [IRS: About Form 1099-INT](https://www.irs.gov/forms-pubs/about-form-1099-int)
+
+---
+
+# Chase checking referral link or opening directly: both $400 on Total Checking (December 8, 2026)
+
+Source: https://itsworththefee.com/chase-checking-referral-link-vs-opening-directly/
+Facts checked: 2026-12-08
+Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
+
+On December 8, 2026, Chase Total Checking paid the same $400 bonus through a referral link and through Chase's own public offer page: $400 after direct deposits totaling $1,000 or more within 90 days of enrolling in the offer. The difference was what else each page offered. The referral page also listed $175 on Chase Secure Banking and $650 on Chase Premier Plus Checking; the public page showed only Total Checking, with an end date of January 27, 2027.
+
+This page is information, not financial advice. The button on this page is this site's own refer-a-friend link for Chase checking. If you open an eligible account through it, the person who runs this site gets $50 from Chase, up to $500 a year. That money comes from Chase and does not reduce your bonus. When this site opened the link on December 8, 2026, the page showed no referrer's name.
+
+## The two ways in, read December 8, 2026
+
+Both pages were opened the same morning in a signed-out browser.
+
+| | Through a member's referral link | Chase's public offer page, no link |
+|---|---|---|
+| Chase Total Checking | $400 after $1,000 of direct deposits within 90 days | $400 after $1,000 of direct deposits within 90 days |
+| Chase Secure Banking | $175 after 10 qualifying transactions within 90 days | Not shown on that page |
+| Chase Premier Plus Checking | $650 after $15,000 of new money within 30 days, held 90 days | Not shown on that page |
+| End date shown | None shown | Open an account by January 27, 2027 |
+| How the offer is applied | Choose an account on the page | Offer code applied when you choose "Open an account," or emailed to take to a branch |
+| Paid | Within 15 days after the requirements are met | Within 15 days after the requirements are met |
+| Tax form | 1099-INT, the bonus counts as interest | 1099-INT, the bonus counts as interest |
+
+Chase's regular Total Checking product page, read the same morning, showed the account and its fee rules but no bonus figure. So a person who opens Total Checking from the product page, without the offer page or a link, may not be enrolled in any bonus. Whether Chase adds one later in that case is not confirmed.
+
+## What changed since December 3
+
+This site read the same referral link on December 3, 2026. The amounts were the same: $175, $400 and $650. One condition moved. On December 3 the $175 Secure Banking offer asked for 10 qualifying transactions within 60 days; on December 8 the footnote read within 90 days of coupon enrollment. Qualifying transactions, per the terms, are debit card purchases, online bill payments, Chase QuickDeposit, Zelle and ACH credits.
+
+| Offer on the referral page | December 3, 2026 | December 8, 2026 |
+|---|---|---|
+| Secure Banking | $175, 10 transactions in 60 days | $175, 10 transactions in 90 days |
+| Total Checking | $400, $1,000 direct deposits in 90 days | $400, $1,000 direct deposits in 90 days |
+| Premier Plus Checking | $650, $15,000 new money in 30 days, held 90 days | $650, $15,000 new money in 30 days, held 90 days |
+
+The day-by-day page for the link itself is [the Chase checking referral link in December 2026](/chase-checking-referral-link-december-2026/).
+
+## The rules both routes share
+
+The terms printed under each offer were the same on both pages for Total Checking:
+
+- The offer is not for existing Chase checking customers, or for anyone whose account was closed within 90 days, or closed with a negative balance within the last 3 years.
+- Only one new checking account opening bonus every two years from the last enrollment date, and one bonus per account.
+- A direct deposit means an electronic deposit of a paycheck, pension or government benefits, such as Social Security. Zelle and other person-to-person payments do not count. Small test deposits under $1 do not count either.
+- The account must not be closed or restricted when the bonus is paid.
+- Both pages said other Chase checking bonus offers may exist at the same time. Neither page said two of them can be combined, and the one-bonus-every-two-years rule points the other way.
+
+## The monthly fees, from the same pages
+
+A bonus paid into an account with a monthly fee is worth less if the fee is not waived. These are the fee rules printed on December 8, 2026.
+
+| Account | Monthly fee | $0 when, each statement period |
+|---|---|---|
+| Secure Banking | $4.95 | $250+ of qualifying electronic deposits, or an owner aged 17 to 24 |
+| Total Checking | $15 | $500+ of qualifying electronic deposits, or a $1,500+ balance at the start of each day, or a $5,000+ average across linked Chase deposits and investments, or a link to a qualifying checking account |
+| Premier Plus Checking | $25 | A $15,000+ average across qualifying deposits and investments, or a link to a qualifying checking account or a Chase mortgage on autopay, or an owner who is a current servicemember or veteran |
+
+The Premier Plus terms also said a new account is not charged the monthly fee for at least the first two statement periods.
+
+## The sums
+
+| Route and account | Bonus | Fee if never waived, over 3 months | Left after fees |
+|---|---|---|---|
+| Either route, Total Checking | $400 | $45 | $355 |
+| Referral, Secure Banking | $175 | $14.85 | $160.15 |
+| Referral, Premier Plus Checking | $650 | $25 for the third month (first two periods free) | $625 |
+
+A paycheck of $500 or more landing by direct deposit each month would both earn the Total Checking bonus and waive its fee, which turns the $45 column into $0. The Premier Plus bonus asks for $15,000 to sit at Chase for 90 days; the interest that money could earn elsewhere in that time is a cost too, and it is not in this table.
+
+## Which route fits whom
+
+- **Total Checking only:** both routes pay $400 today on the same terms. The public page has a stated end date of January 27, 2027; the referral page showed none.
+- **No regular direct deposit:** only the referral page showed the $175 Secure Banking offer, which asks for transactions instead of a paycheck.
+- **$15,000 to move:** only the referral page showed the $650 Premier Plus offer.
+
+## Who should skip it
+
+- You already have a Chase checking account, or closed one within 90 days. The terms exclude you on both routes.
+- You took a Chase checking bonus within the last two years.
+- You cannot route a paycheck or benefits by direct deposit and want Total Checking. Zelle and transfers you make yourself do not count.
+- You would not meet a fee waiver after the bonus posts. The fee keeps running after the bonus has been paid.
+
+Chase's card offers are a separate program with their own links: [Sapphire referral vs public offer](/chase-sapphire-referral-vs-public-offer/). The same comparison for cash back programs: [Capital One Shopping referral link or signing up directly](/capital-one-shopping-referral-link-vs-signing-up-directly/) and [the Rakuten referral link or signing up directly](/rakuten-referral-link-vs-signing-up-directly/). For card welcome offers read the same way: [the Amex Platinum referral link in December 2026](/amex-platinum-referral-link-december-2026/).
+
+## Quick answers
+
+**Is the Chase Total Checking bonus higher with a referral link?**
+No, not on December 8, 2026. Both the referral page and Chase's public offer page showed $400 after $1,000 of direct deposits within 90 days.
+
+**What does the Chase referral page offer that the public page did not?**
+On December 8, 2026 it also listed $175 on Secure Banking after 10 transactions in 90 days, and $650 on Premier Plus Checking after $15,000 of new money held 90 days.
+
+**When does Chase's public $400 checking offer end?**
+The public offer page read December 8, 2026 said to open an account by January 27, 2027. The referral page showed no end date.
+
+## Sources
+
+- [Chase: checking refer-a-friend page (this site's link)](https://www.chase.com/personal/offers/raf?key=3868272741)
+- [Chase: $400 Total Checking public offer page](https://account.chase.com/consumer/banking/seo/bonus-offer)
+- [Chase: Total Checking product page](https://www.chase.com/personal/checking/total-checking)
 
 ---
 
@@ -12666,6 +12772,8 @@ Asking a banker what the branch offer is does not involve a credit check. Applyi
 No source read says a referral or branch application is exempt from these. That is not confirmed as a stated Chase rule.
 
 For how a referral link works step by step, see [the refer-a-friend page](/chase-sapphire-preferred-referral-bonus-how-it-works/).
+
+Chase's checking accounts have their own referral program; read December 8, 2026, its Total Checking bonus was the same $400 through a link and on Chase's public page: [Chase checking referral link or opening directly](/chase-checking-referral-link-vs-opening-directly/).
 
 ## Who should skip it
 
@@ -16252,7 +16360,7 @@ The Surpass gives Hilton Honors Gold. The Aspire gives Diamond.
 # How does Rakuten work, step by step?
 
 Source: https://itsworththefee.com/how-does-rakuten-work-step-by-step/
-Facts checked: 2026-12-04
+Facts checked: 2026-12-08
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
 Rakuten works in six steps: you create a free account, click through Rakuten to a store, and buy as usual; the store pays Rakuten a commission, Rakuten passes part of it to you as cash back, and confirmed cash back is paid four times a year once you have about $5. Every step below was re-read on Rakuten's help pages on November 30, 2026 (Cyber Monday), and none had changed since November 27.
@@ -16316,7 +16424,9 @@ The minimum is about $5. Rakuten's help page says $5 or more; its terms say $5.0
 
 Rakuten's payment page lists PayPal, check, Bilt points and Samsung Cash. Its home page lists PayPal, Bilt points and check. Eligible American Express card members can take Membership Rewards points instead. A check or PayPal payment needs a mailing address on the account. The payment page also offers a faster route: a confirmed balance of at least $5 can be redeemed for a gift card, within limits. Worked dates are in [when Rakuten pays](/rakuten-when-do-you-get-paid/).
 
-## What the steps earned on December 4, 2026
+## What the steps earned on December 8, 2026
+
+On December 8, 2026, 245 of the 504 stores this site read on Rakuten showed 2% (or up to 2%), and 20 showed 10% or more, among them Under Armour at 10%, FTD and ProFlowers at 15%, and Teleflora at 22%. A large purchase shows the spread most clearly: a mattress at Nectar read 5% that morning and at Purple 2%, which on a $1,500 bed is $75 against $30; see [Rakuten cash back on a mattress](/rakuten-mattress-cash-back-nectar-casper-sleep-number/).
 
 On December 4, 2026, 238 of the 498 stores this site read on Rakuten showed exactly 2%, and 20 showed 10% or more. That day's Big Deal Reveal store, LEGO, showed up to 20% (20% on regular sets, 3% on exclusives); see [Rakuten LEGO cash back, December 4](/rakuten-lego-cash-back-december-4-2026/). For a new member, an order like that is also the kind of purchase that counts toward the referral bonus's $50: see [what counts as a qualifying purchase](/rakuten-bonus-qualifying-purchase-what-counts/).
 
@@ -21854,7 +21964,7 @@ Cash back first shows as pending, then is paid with Rakuten's quarterly payment 
 
 ## New to Rakuten
 
-A new member can also earn a sign-up bonus on a first purchase, and a TV usually clears the spending it asks for. What the bonus is, what counts toward it and how long it takes are on [the Rakuten referral link page](/rakuten-referral-link-december-2026/) and [what counts toward the Rakuten bonus](/rakuten-bonus-qualifying-purchase-what-counts/). Other big purchases, read the same way: [PS5, Switch and Xbox](/rakuten-cash-back-on-ps5-switch-xbox-consoles/), [laptops at Dell, HP and Lenovo](/rakuten-laptop-cash-back-dell-hp-lenovo/), [AirPods, iPad and Apple gifts](/rakuten-cash-back-on-airpods-ipad-apple-gifts/), [Dyson](/rakuten-dyson-cash-back-how-it-works/). Store by store: [Best Buy](/rakuten-best-buy-cash-back-how-it-works/), [Samsung](/rakuten-samsung-cash-back-how-it-works/), [Sam's Club](/rakuten-sams-club-cash-back-how-it-works/), [LG](/rakuten-lg-cash-back-how-it-works/), [Target](/rakuten-target-cash-back-how-it-works/), [Walmart](/rakuten-walmart-cash-back-how-it-works/). Is there a sale today? See [is Rakuten having a sale today](/is-rakuten-having-a-sale-today/).
+A new member can also earn a sign-up bonus on a first purchase, and a TV usually clears the spending it asks for. What the bonus is, what counts toward it and how long it takes are on [the Rakuten referral link page](/rakuten-referral-link-december-2026/) and [what counts toward the Rakuten bonus](/rakuten-bonus-qualifying-purchase-what-counts/). Other big purchases, read the same way: [PS5, Switch and Xbox](/rakuten-cash-back-on-ps5-switch-xbox-consoles/), [laptops at Dell, HP and Lenovo](/rakuten-laptop-cash-back-dell-hp-lenovo/), [AirPods, iPad and Apple gifts](/rakuten-cash-back-on-airpods-ipad-apple-gifts/), [Dyson](/rakuten-dyson-cash-back-how-it-works/), [a mattress at Nectar, Sleep Number or Casper](/rakuten-mattress-cash-back-nectar-casper-sleep-number/) (read December 8, 2026). Store by store: [Best Buy](/rakuten-best-buy-cash-back-how-it-works/), [Samsung](/rakuten-samsung-cash-back-how-it-works/), [Sam's Club](/rakuten-sams-club-cash-back-how-it-works/), [LG](/rakuten-lg-cash-back-how-it-works/), [Target](/rakuten-target-cash-back-how-it-works/), [Walmart](/rakuten-walmart-cash-back-how-it-works/). Is there a sale today? See [is Rakuten having a sale today](/is-rakuten-having-a-sale-today/).
 
 A vacuum earns more today: [Dyson and iRobot at 10% on Rakuten, Shark at 2%](/rakuten-vacuum-cash-back-dyson-irobot-shark/), read December 7, 2026.
 
@@ -27250,6 +27360,8 @@ Buying a TV too? [What a TV earns on Rakuten at Best Buy, LG, Samsung, Sony and 
 
 A vacuum earns more today: [Dyson and iRobot at 10% on Rakuten, Shark at 2%](/rakuten-vacuum-cash-back-dyson-irobot-shark/), read December 7, 2026.
 
+A mattress, read December 8, 2026: [Nectar 5%, Sleep Number 4%, Casper 3% on Rakuten](/rakuten-mattress-cash-back-nectar-casper-sleep-number/).
+
 ## Quick answers
 
 **Which of the three paid the most on a laptop?**
@@ -28092,6 +28204,118 @@ Joining costs nothing; the one fee in the terms is covered in [is Rakuten free](
 - [Rakuten: Redeeming cash back for gift cards FAQ](https://www.rakuten.com/help/article/redeeming-cash-back-for-gift-cards-faq-35415901080851)
 
 Stores at their highest rate today: https://itsworththefee.com/rakuten-stores-at-highest-rate-today/
+
+---
+
+# Rakuten cash back on a mattress: Nectar 5%, Sleep Number 4%, Casper 3% (December 8, 2026)
+
+Source: https://itsworththefee.com/rakuten-mattress-cash-back-nectar-casper-sleep-number/
+Facts checked: 2026-12-08
+Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
+
+On the morning of December 8, 2026, Rakuten paid 5% cash back at Nectar, 4% at Sleep Number, up to 4% at Mattress Firm, 3% at Casper and Tempur-Pedic, and 2% at Purple, Saatva and Avocado. On a $1,500 mattress, 5% is $75 back and 2% is $30. The day before, December 7, Nectar, Saatva and Mattress Firm had read 10% for one morning; all three were back to their usual rate on December 8.
+
+This page is information, not financial advice. The button on this page is this site's own refer-a-friend link for Rakuten. If you join through it and qualify, the person who runs this site also gets a bonus from Rakuten. Rates change, often overnight, so the store's Rakuten page on the day you buy is the one that counts.
+
+## The readings, December 8, 2026
+
+This site reads the headline rate on each store's Rakuten page once a morning, signed out. The terms column is this site's summary of each store's Rakuten terms, read the same morning (Casper and Mattress Firm re-read; the others read for the first time).
+
+| Store | Rakuten rate, Tue Dec 8 | What the terms say |
+|---|---|---|
+| Nectar | 5% | A coupon code not listed on Rakuten may void the cash back. Cash back is added the next day. |
+| Sleep Number | 4% (deals on the page marked "was 2%") | Gift cards, the Furniture category, the Climate 360 smart bed, some bases, frames, headboards and parts, and orders placed through live chat earn nothing |
+| Mattress Firm | Up to 4% | Orders by phone or chat, orders made in a store with DreamHUB, and orders placed from a Sleep Expert's email earn nothing. Cash back counts only once the order is delivered and fulfilled. |
+| Casper | 3% (deals marked "was 2%") | The Glow Light earns nothing. Cash back on a mattress posts only after the 100-night trial ends. |
+| Tempur-Pedic | 3% | A coupon code not listed on Rakuten may void the cash back |
+| Purple | 2% | Only codes found on Rakuten count. A missing cash back claim for a mattress must be filed within the 100-night sleep trial. |
+| Saatva | 2% | Price-adjusted, canceled or returned orders earn nothing, and only one order per shopping trip counts |
+| Avocado Green Mattress | 2% | Not read this morning |
+
+## How long the rates have held
+
+| Store | Dec 2 | Dec 3 | Dec 4 | Dec 5 | Dec 6 | Dec 7 | Dec 8 |
+|---|---|---|---|---|---|---|---|
+| Nectar | 5% | 5% | 5% | 5% | 5% | 10% | 5% |
+| Sleep Number | 4% | 4% | not read | 2% | 2% | 2% | 4% |
+| Mattress Firm | up to 4% | up to 4% | up to 4% | up to 4% | up to 4% | up to 10% | up to 4% |
+| Casper | 4% | 4% | 4% | 3% | 3% | 3% | 3% |
+| Tempur-Pedic | 3% | 3% | 3% | 3% | 3% | 3% | 3% |
+| Purple | 2% | 2% | 2% | 2% | 2% | 2% | 2% |
+| Saatva | 2% | 2% | 2% | 2% | 2% | 10% | 2% |
+| Avocado Green Mattress | not read | 2% | 2% | 2% | 2% | 2% | 2% |
+
+Three stores paid 10% for a single morning on December 7 and dropped back the next. Tempur-Pedic and Purple did not move in seven mornings. Sleep Number went from 4% to 2% and back to 4%. A raised rate on a mattress page can last one day, so a buyer who sees 10% is looking at a short window, not a price that will wait.
+
+## What that is in dollars
+
+Cash back is paid on the price after discounts, before tax, shipping and delivery fees. The prices below are examples, not quotes.
+
+| Price paid | At 5% (Nectar) | At 4% (Sleep Number) | At 3% (Casper, Tempur-Pedic) | At 2% (Purple, Saatva) | At 10% (Dec 7, one morning) |
+|---|---|---|---|---|---|
+| $800 (example price) | $40 | $32 | $24 | $16 | $80 |
+| $1,500 (example price) | $75 | $60 | $45 | $30 | $150 |
+| $2,500 (example price) | $125 | $100 | $75 | $50 | $250 |
+| $4,000 (example price) | $200 | $160 | $120 | $80 | $400 |
+
+At these prices the gap between stores is larger than on most purchases. On a $2,500 bed, 5% against 2% is a $75 difference, before any difference in the store's own discount.
+
+## The trial period and when the money arrives
+
+Mattress stores sell with long home trials, and Rakuten's terms follow them:
+
+- **Casper:** cash back on a mattress posts only after the 100-night guarantee is over. The money is "pending" for more than three months before it is even counted.
+- **Purple:** a claim for missing cash back on a mattress must be made within the 100-night trial. That is the opposite problem: a claim filed after the trial may be too late.
+- **Mattress Firm:** the cash back counts only once the bed is delivered and the order is fulfilled.
+- **Saatva:** a returned order earns nothing, which is the rule for any store, but its terms say it out loud.
+
+A bed returned within the trial earns $0 at every store. After the cash back posts, Rakuten pays it on its quarterly schedule; the dates are on [when Rakuten pays](/rakuten-when-do-you-get-paid/). A mattress bought in December, with a 100-night trial at Casper, would post after mid-March 2027, which places the payment in a later quarter than a gift bought the same day.
+
+## How to keep the cash back
+
+- Start the trip from Rakuten and finish the order online. Mattress Firm's terms exclude orders by phone, by chat and ones made in a store on DreamHUB; Sleep Number's exclude orders made through live chat.
+- Use only a code shown on the store's Rakuten page. Nectar, Tempur-Pedic, Purple, Saatva and Mattress Firm all say an outside code may void the cash back.
+- Keep the order email until the cash back shows as paid. It is what a missing cash back claim asks for; see [missing cash back, what to do](/rakuten-missing-cash-back-what-to-do/).
+- At Sleep Number, the bed's base, frame or headboard may earn nothing even when the mattress does.
+
+## The same stores on BeFrugal this morning
+
+BeFrugal, read the same morning, showed Casper at up to 20%, Nectar at up to 17%, Saatva at 8%, Mattress Firm at 8% and Tempur-Pedic at 3%, and showed no rate for Purple. An "up to" headline may apply to only part of a store's range. A site pays only for the trip you start from it, so pick one before you click through. Today's figures for both are on [Rakuten rates today](/rakuten-cash-back-rates-today-by-store/) and [BeFrugal rates today](/befrugal-cash-back-rates-today-by-store/).
+
+## If you are new to Rakuten
+
+Rakuten's refer-a-friend page, read December 8, 2026, said a new member gets $50 after $50 of qualifying purchases within 90 days of joining. A mattress that costs more than $50 and earns cash back would cover that spend on its own. One caution for mattresses: if the bed goes back within the trial, the purchase no longer counts. Both ways to join are compared on [the referral link vs signing up directly](/rakuten-referral-link-vs-signing-up-directly/). The bonus is for people who do not have a Rakuten account yet.
+
+## Who should skip it
+
+- You will buy in a store or by phone. Mattress Firm and Sleep Number exclude those orders.
+- You expect to return the bed within the trial. Cash back is reversed on a return.
+- You need the money soon. At Casper the cash back does not even post until the 100-night trial is over.
+- You plan to use a coupon code from another site. Most of these stores' terms say it can void the cash back.
+
+Store by store: [Rakuten at Casper](/rakuten-casper-cash-back-how-it-works/), [Rakuten at Nectar](/rakuten-nectar-cash-back-how-it-works/), [Rakuten at Mattress Firm](/rakuten-mattress-firm-cash-back-how-it-works/). Other big purchases read the same way: [a vacuum](/rakuten-vacuum-cash-back-dyson-irobot-shark/), [a TV](/rakuten-cash-back-on-tvs-best-buy-lg-samsung/), [a laptop](/rakuten-laptop-cash-back-dell-hp-lenovo/), [a game console](/rakuten-cash-back-on-ps5-switch-xbox-consoles/). Which stores pay most today across Rakuten: [stores at the highest rate today](/rakuten-stores-at-highest-rate-today/).
+
+## Quick answers
+
+**Does a mattress earn Rakuten cash back?**
+Yes, when bought online after starting from Rakuten. On December 8, 2026 Rakuten showed Nectar 5%, Sleep Number 4%, Casper and Tempur-Pedic 3%, Purple and Saatva 2%.
+
+**When does Rakuten cash back on a Casper mattress post?**
+After the 100-night trial ends, per Casper's Rakuten terms read December 8, 2026. A return within the trial earns nothing.
+
+**Does Mattress Firm in-store or phone shopping earn Rakuten cash back?**
+Not through the online trip. Its Rakuten terms, read December 8, 2026, exclude phone, chat and DreamHUB in-store orders.
+
+## Sources
+
+- [Rakuten: Nectar store page](https://www.rakuten.com/shop/nectarsleep)
+- [Rakuten: Sleep Number store page](https://www.rakuten.com/shop/sleepnumber)
+- [Rakuten: Mattress Firm store page](https://www.rakuten.com/shop/mattressfirm)
+- [Rakuten: Casper store page](https://www.rakuten.com/shop/casper)
+- [Rakuten: Tempur-Pedic store page](https://www.rakuten.com/shop/tempurpedic)
+- [Rakuten: Purple store page](https://www.rakuten.com/shop/purple)
+- [Rakuten: Saatva store page](https://www.rakuten.com/shop/saatva)
+- [Rakuten: refer-a-friend page](https://www.rakuten.com/referral)
 
 ---
 
@@ -30687,24 +30911,24 @@ Not within the rules. The terms allow one account per person and list self-refer
 # Rakuten referral link vs signing up directly: which gets the $50 for less?
 
 Source: https://itsworththefee.com/rakuten-referral-link-vs-signing-up-directly/
-Facts checked: 2026-12-06
+Facts checked: 2026-12-08
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-Both routes offered a new member $50 on December 6, 2026, but the referral link asked for less: $50 of qualifying purchases in any number of orders within 90 days, with no browser extension. Signing up directly at rakuten.com/50 asked for three purchases of $25 or more each ($75 at least) in your first 30 days, with Rakuten's browser extension installed. Joining from an ordinary store page, with neither, showed a $10 bonus.
+Both routes offered a new member $50 on December 8, 2026, as on December 6, but the referral link asked for less: $50 of qualifying purchases in any number of orders within 90 days, with no browser extension. Signing up directly at rakuten.com/50 asked for three purchases of $25 or more each ($75 at least) in your first 30 days, with Rakuten's browser extension installed. On December 6, joining from an ordinary store page, with neither, showed a $10 bonus; on December 8 the Best Buy store page as this site read it showed no joining figure at all.
 
 This page is information, not financial advice. The button on this page is this site's own refer-a-friend link. If you join through it and qualify, the person who runs this site also gets a bonus from Rakuten. The offer is for people who do not have a Rakuten account yet.
 
-## The three ways in, read on December 6, 2026
+## The three ways in, read on December 6 and 8, 2026
 
 | | Through a member's referral link | Directly at rakuten.com/50 | A Rakuten store page, no link |
 |---|---|---|---|
-| Bonus shown | $50 | $50 | $10 (Best Buy store page) |
+| Bonus shown | $50 (same on Dec 8) | $50 (same on Dec 8) | $10 on the Best Buy store page Dec 6; none shown to this site's read Dec 8 |
 | What you must buy | Qualifying purchases totaling $50 | 3 qualifying purchases of $25 or more each | A qualifying purchase |
 | Least you can spend | $50, in any number of orders | $75, in three orders | Not stated on the store page |
 | Time limit | 90 days from joining | Your first 30 days | Not stated on the store page |
 | Browser extension needed | No | Yes | No |
 
-The referral column is Rakuten's refer-a-friend page as read on December 6, 2026 ("They join and spend $50", with qualifying purchases made within 90 days of joining). Rakuten's page at rakuten.com/50 and its Best Buy store page as a non-member sees it were opened the same day. The figures change; the page you join from shows the one that applies to you.
+The referral column is Rakuten's refer-a-friend page as read on December 6, 2026 ("They join and spend $50", with qualifying purchases made within 90 days of joining); on December 8 the same page read "Give and get unlimited $50 bonuses" with the same $50 in 90 days. rakuten.com/50, re-read December 8, still asked for 3 purchases of $25 or more within the first 30 days, with the extension. Rakuten's page at rakuten.com/50 and its Best Buy store page as a non-member sees it were opened the same day. The figures change; the page you join from shows the one that applies to you.
 
 ## Can you get both?
 
@@ -33860,7 +34084,7 @@ Rakuten's refer-a-friend page, read December 6, 2026, offered a new member $50 a
 - You would use a coupon code found somewhere other than Rakuten. Rakuten's Dyson page says outside codes can void cash back.
 - You need the money soon. Cash back is paid quarterly; see [when Rakuten pays](/rakuten-when-do-you-get-paid/).
 
-Store by store: [Rakuten at Dyson](/rakuten-dyson-cash-back-how-it-works/), and the Airwrap on its own: [which store pays most on a Dyson Airwrap](/rakuten-dyson-airwrap-cash-back-which-store/). Other big gifts: [TVs](/rakuten-cash-back-on-tvs-best-buy-lg-samsung/), [laptops](/rakuten-laptop-cash-back-dell-hp-lenovo/), [game consoles](/rakuten-cash-back-on-ps5-switch-xbox-consoles/).
+Store by store: [Rakuten at Dyson](/rakuten-dyson-cash-back-how-it-works/), and the Airwrap on its own: [which store pays most on a Dyson Airwrap](/rakuten-dyson-airwrap-cash-back-which-store/). Other big gifts: [TVs](/rakuten-cash-back-on-tvs-best-buy-lg-samsung/), [laptops](/rakuten-laptop-cash-back-dell-hp-lenovo/), [game consoles](/rakuten-cash-back-on-ps5-switch-xbox-consoles/), [a mattress at Nectar, Sleep Number or Casper](/rakuten-mattress-cash-back-nectar-casper-sleep-number/) (read December 8, 2026).
 
 More gifts, read December 7, 2026: [a Stanley cup at 10% today, or YETI](/rakuten-stanley-cup-cash-back-vs-yeti/), [a KitchenAid mixer and kitchen gifts](/rakuten-kitchenaid-mixer-cash-back-kitchen-gifts/), [an Apple Watch, Garmin or Galaxy Watch](/rakuten-smartwatch-cash-back-apple-watch-garmin-samsung/).
 
@@ -37418,7 +37642,7 @@ Source: https://itsworththefee.com/rakuten-casper-cash-back-how-it-works/
 Rates read: 2026-12-08
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On December 8, 2026, Rakuten's page for Casper showed 3% cash back. Rakuten's terms on that page, read December 2, 2026, say the Glow Light earns nothing, and cash back on a mattress posts after the 100-night trial ends. That is the lowest of our 7 daily readings since Dec 2; the highest was 4%, last seen Dec 4. BeFrugal's page for Casper showed up to 20% cash back the same morning.
+On December 8, 2026, Rakuten's page for Casper showed 3% cash back. Rakuten's terms on that page, read December 8, 2026, say the Glow Light earns nothing, and cash back on a mattress posts after the 100-night trial ends. That is the lowest of our 7 daily readings since Dec 2; the highest was 4%, last seen Dec 4. BeFrugal's page for Casper showed up to 20% cash back the same morning.
 
 ## Every reading of Casper
 
@@ -37434,15 +37658,15 @@ On December 8, 2026, Rakuten's page for Casper showed 3% cash back. Rakuten's te
 
 ## What Rakuten's page says does not earn cash back at Casper
 
-Read 2026-12-02.
+Read 2026-12-08.
 
 - The Glow Light earns nothing.
-- Cash back on a mattress posts after the 100-night guarantee period is complete.
+- Cash back on a mattress posts only after the 100-night guarantee period is over.
 
 ## Quick answers
 
 **What is the Rakuten cash back rate at Casper today?**
-On December 8, 2026, Rakuten's page for Casper showed 3% cash back. Rakuten's terms on that page, read December 2, 2026, say the Glow Light earns nothing, and cash back on a mattress posts after the 100-night trial ends. That is the lowest of our 7 daily readings since Dec 2; the highest was 4%, last seen Dec 4. BeFrugal's page for Casper showed up to 20% cash back the same morning.
+On December 8, 2026, Rakuten's page for Casper showed 3% cash back. Rakuten's terms on that page, read December 8, 2026, say the Glow Light earns nothing, and cash back on a mattress posts after the 100-night trial ends. That is the lowest of our 7 daily readings since Dec 2; the highest was 4%, last seen Dec 4. BeFrugal's page for Casper showed up to 20% cash back the same morning.
 
 **What is the highest Rakuten rate Casper has shown?**
 The highest of our 7 daily readings since December 2, 2026 is 4% cash back, last seen December 4, 2026. The lowest is 3% cash back, last seen December 8, 2026.
@@ -37451,7 +37675,7 @@ The highest of our 7 daily readings since December 2, 2026 is 4% cash back, last
 In 7 daily readings since December 2, 2026, the headline changed 1 time. It has shown 3% cash back since December 5, 2026.
 
 **What is excluded from Rakuten cash back at Casper?**
-As read on December 2, 2026 from the terms on Rakuten's page for Casper: The Glow Light earns nothing. Cash back on a mattress posts after the 100-night guarantee period is complete.
+As read on December 8, 2026 from the terms on Rakuten's page for Casper: The Glow Light earns nothing. Cash back on a mattress posts only after the 100-night guarantee period is over.
 
 ## Sources
 
@@ -39184,7 +39408,7 @@ Source: https://itsworththefee.com/rakuten-mattress-firm-cash-back-how-it-works/
 Rates read: 2026-12-08
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On December 8, 2026, Rakuten's page for Mattress Firm showed up to 4% cash back. Rakuten's terms on that page, read December 2, 2026, say orders by phone, by chat, in store or from a Sleep Expert's email earn nothing. That is the lowest of our 7 daily readings since Dec 2; the highest was up to 10%, last seen Dec 7. BeFrugal's page for Mattress Firm showed 8% cash back the same morning.
+On December 8, 2026, Rakuten's page for Mattress Firm showed up to 4% cash back. Rakuten's terms on that page, read December 8, 2026, say orders by phone, by chat, through a Sleep Expert's email or made in store with DreamHUB earn nothing. That is the lowest of our 7 daily readings since Dec 2; the highest was up to 10%, last seen Dec 7. BeFrugal's page for Mattress Firm showed 8% cash back the same morning.
 
 ## Every reading of Mattress Firm
 
@@ -39200,17 +39424,17 @@ On December 8, 2026, Rakuten's page for Mattress Firm showed up to 4% cash back.
 
 ## What Rakuten's page says does not earn cash back at Mattress Firm
 
-Read 2026-12-02.
+Read 2026-12-08.
 
 - Orders placed by phone or by chat on Mattress Firm's site earn nothing.
 - Orders created in a store with DreamHUB, and orders placed through an email from a Sleep Expert, earn nothing.
-- Cash back applies only once the product has been delivered and the order is confirmed as fulfilled.
+- Cash back counts only once the product is delivered and the order is confirmed as fulfilled.
 - A coupon code not listed on Rakuten may void the cash back.
 
 ## Quick answers
 
 **What is the Rakuten cash back rate at Mattress Firm today?**
-On December 8, 2026, Rakuten's page for Mattress Firm showed up to 4% cash back. Rakuten's terms on that page, read December 2, 2026, say orders by phone, by chat, in store or from a Sleep Expert's email earn nothing. That is the lowest of our 7 daily readings since Dec 2; the highest was up to 10%, last seen Dec 7. BeFrugal's page for Mattress Firm showed 8% cash back the same morning.
+On December 8, 2026, Rakuten's page for Mattress Firm showed up to 4% cash back. Rakuten's terms on that page, read December 8, 2026, say orders by phone, by chat, through a Sleep Expert's email or made in store with DreamHUB earn nothing. That is the lowest of our 7 daily readings since Dec 2; the highest was up to 10%, last seen Dec 7. BeFrugal's page for Mattress Firm showed 8% cash back the same morning.
 
 **What is the highest Rakuten rate Mattress Firm has shown?**
 The highest of our 7 daily readings since December 2, 2026 is up to 10% cash back, last seen December 7, 2026. The lowest is up to 4% cash back, last seen December 8, 2026.
@@ -39219,7 +39443,7 @@ The highest of our 7 daily readings since December 2, 2026 is up to 10% cash bac
 In 7 daily readings since December 2, 2026, the headline changed 2 times. It has shown up to 4% cash back since December 8, 2026.
 
 **What is excluded from Rakuten cash back at Mattress Firm?**
-As read on December 2, 2026 from the terms on Rakuten's page for Mattress Firm: Orders placed by phone or by chat on Mattress Firm's site earn nothing. Orders created in a store with DreamHUB, and orders placed through an email from a Sleep Expert, earn nothing. Cash back applies only once the product has been delivered and the order is confirmed as fulfilled. A coupon code not listed on Rakuten may void the cash back.
+As read on December 8, 2026 from the terms on Rakuten's page for Mattress Firm: Orders placed by phone or by chat on Mattress Firm's site earn nothing. Orders created in a store with DreamHUB, and orders placed through an email from a Sleep Expert, earn nothing. Cash back counts only once the product is delivered and the order is confirmed as fulfilled. A coupon code not listed on Rakuten may void the cash back.
 
 ## Sources
 
@@ -39476,7 +39700,7 @@ Source: https://itsworththefee.com/rakuten-nectar-cash-back-how-it-works/
 Rates read: 2026-12-08
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On December 8, 2026, Rakuten's page for Nectar showed 5% cash back. That is the lowest of our 7 daily readings since Dec 2; the highest was 10%, last seen Dec 7. BeFrugal's page for Nectar showed up to 17% cash back the same morning.
+On December 8, 2026, Rakuten's page for Nectar showed 5% cash back. Rakuten's terms on that page, read December 8, 2026, say only coupon codes listed on Rakuten are safe to use, and cash back is added the next day. That is the lowest of our 7 daily readings since Dec 2; the highest was 10%, last seen Dec 7. BeFrugal's page for Nectar showed up to 17% cash back the same morning.
 
 ## Every reading of Nectar
 
@@ -39490,16 +39714,26 @@ On December 8, 2026, Rakuten's page for Nectar showed 5% cash back. That is the 
 | 2026-12-03 | 5% |
 | 2026-12-02 | 5% |
 
+## What Rakuten's page says does not earn cash back at Nectar
+
+Read 2026-12-08.
+
+- A coupon code that is not listed on Rakuten may void the cash back.
+- Rakuten says the cash back is added to the account the day after the order.
+
 ## Quick answers
 
 **What is the Rakuten cash back rate at Nectar today?**
-On December 8, 2026, Rakuten's page for Nectar showed 5% cash back. That is the lowest of our 7 daily readings since Dec 2; the highest was 10%, last seen Dec 7. BeFrugal's page for Nectar showed up to 17% cash back the same morning.
+On December 8, 2026, Rakuten's page for Nectar showed 5% cash back. Rakuten's terms on that page, read December 8, 2026, say only coupon codes listed on Rakuten are safe to use, and cash back is added the next day. That is the lowest of our 7 daily readings since Dec 2; the highest was 10%, last seen Dec 7. BeFrugal's page for Nectar showed up to 17% cash back the same morning.
 
 **What is the highest Rakuten rate Nectar has shown?**
 The highest of our 7 daily readings since December 2, 2026 is 10% cash back, last seen December 7, 2026. The lowest is 5% cash back, last seen December 8, 2026.
 
 **How often does the Rakuten rate at Nectar change?**
 In 7 daily readings since December 2, 2026, the headline changed 2 times. It has shown 5% cash back since December 8, 2026.
+
+**What is excluded from Rakuten cash back at Nectar?**
+As read on December 8, 2026 from the terms on Rakuten's page for Nectar: A coupon code that is not listed on Rakuten may void the cash back. Rakuten says the cash back is added to the account the day after the order.
 
 ## Sources
 

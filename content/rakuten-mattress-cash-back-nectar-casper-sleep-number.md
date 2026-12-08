@@ -1,0 +1,112 @@
+---
+title: "Rakuten cash back on a mattress: Nectar 5%, Sleep Number 4%, Casper 3% (December 8, 2026)"
+slug: rakuten-mattress-cash-back-nectar-casper-sleep-number
+description: Read December 8, 2026: Rakuten pays Nectar 5%, Sleep Number 4%, Mattress Firm up to 4%, Casper and Tempur-Pedic 3%, Purple and Saatva 2%.
+topic: rakuten
+cta: rakuten
+checked: 2026-12-08
+---
+
+On the morning of December 8, 2026, Rakuten paid 5% cash back at Nectar, 4% at Sleep Number, up to 4% at Mattress Firm, 3% at Casper and Tempur-Pedic, and 2% at Purple, Saatva and Avocado. On a $1,500 mattress, 5% is $75 back and 2% is $30. The day before, December 7, Nectar, Saatva and Mattress Firm had read 10% for one morning; all three were back to their usual rate on December 8.
+
+This page is information, not financial advice. The button on this page is this site's own refer-a-friend link for Rakuten. If you join through it and qualify, the person who runs this site also gets a bonus from Rakuten. Rates change, often overnight, so the store's Rakuten page on the day you buy is the one that counts.
+
+## The readings, December 8, 2026
+
+This site reads the headline rate on each store's Rakuten page once a morning, signed out. The terms column is this site's summary of each store's Rakuten terms, read the same morning (Casper and Mattress Firm re-read; the others read for the first time).
+
+| Store | Rakuten rate, Tue Dec 8 | What the terms say |
+|---|---|---|
+| Nectar | 5% | A coupon code not listed on Rakuten may void the cash back. Cash back is added the next day. |
+| Sleep Number | 4% (deals on the page marked "was 2%") | Gift cards, the Furniture category, the Climate 360 smart bed, some bases, frames, headboards and parts, and orders placed through live chat earn nothing |
+| Mattress Firm | Up to 4% | Orders by phone or chat, orders made in a store with DreamHUB, and orders placed from a Sleep Expert's email earn nothing. Cash back counts only once the order is delivered and fulfilled. |
+| Casper | 3% (deals marked "was 2%") | The Glow Light earns nothing. Cash back on a mattress posts only after the 100-night trial ends. |
+| Tempur-Pedic | 3% | A coupon code not listed on Rakuten may void the cash back |
+| Purple | 2% | Only codes found on Rakuten count. A missing cash back claim for a mattress must be filed within the 100-night sleep trial. |
+| Saatva | 2% | Price-adjusted, canceled or returned orders earn nothing, and only one order per shopping trip counts |
+| Avocado Green Mattress | 2% | Not read this morning |
+
+## How long the rates have held
+
+| Store | Dec 2 | Dec 3 | Dec 4 | Dec 5 | Dec 6 | Dec 7 | Dec 8 |
+|---|---|---|---|---|---|---|---|
+| Nectar | 5% | 5% | 5% | 5% | 5% | 10% | 5% |
+| Sleep Number | 4% | 4% | not read | 2% | 2% | 2% | 4% |
+| Mattress Firm | up to 4% | up to 4% | up to 4% | up to 4% | up to 4% | up to 10% | up to 4% |
+| Casper | 4% | 4% | 4% | 3% | 3% | 3% | 3% |
+| Tempur-Pedic | 3% | 3% | 3% | 3% | 3% | 3% | 3% |
+| Purple | 2% | 2% | 2% | 2% | 2% | 2% | 2% |
+| Saatva | 2% | 2% | 2% | 2% | 2% | 10% | 2% |
+| Avocado Green Mattress | not read | 2% | 2% | 2% | 2% | 2% | 2% |
+
+Three stores paid 10% for a single morning on December 7 and dropped back the next. Tempur-Pedic and Purple did not move in seven mornings. Sleep Number went from 4% to 2% and back to 4%. A raised rate on a mattress page can last one day, so a buyer who sees 10% is looking at a short window, not a price that will wait.
+
+## What that is in dollars
+
+Cash back is paid on the price after discounts, before tax, shipping and delivery fees. The prices below are examples, not quotes.
+
+| Price paid | At 5% (Nectar) | At 4% (Sleep Number) | At 3% (Casper, Tempur-Pedic) | At 2% (Purple, Saatva) | At 10% (Dec 7, one morning) |
+|---|---|---|---|---|---|
+| $800 (example price) | $40 | $32 | $24 | $16 | $80 |
+| $1,500 (example price) | $75 | $60 | $45 | $30 | $150 |
+| $2,500 (example price) | $125 | $100 | $75 | $50 | $250 |
+| $4,000 (example price) | $200 | $160 | $120 | $80 | $400 |
+
+At these prices the gap between stores is larger than on most purchases. On a $2,500 bed, 5% against 2% is a $75 difference, before any difference in the store's own discount.
+
+## The trial period and when the money arrives
+
+Mattress stores sell with long home trials, and Rakuten's terms follow them:
+
+- **Casper:** cash back on a mattress posts only after the 100-night guarantee is over. The money is "pending" for more than three months before it is even counted.
+- **Purple:** a claim for missing cash back on a mattress must be made within the 100-night trial. That is the opposite problem: a claim filed after the trial may be too late.
+- **Mattress Firm:** the cash back counts only once the bed is delivered and the order is fulfilled.
+- **Saatva:** a returned order earns nothing, which is the rule for any store, but its terms say it out loud.
+
+A bed returned within the trial earns $0 at every store. After the cash back posts, Rakuten pays it on its quarterly schedule; the dates are on [when Rakuten pays](/rakuten-when-do-you-get-paid/). A mattress bought in December, with a 100-night trial at Casper, would post after mid-March 2027, which places the payment in a later quarter than a gift bought the same day.
+
+## How to keep the cash back
+
+- Start the trip from Rakuten and finish the order online. Mattress Firm's terms exclude orders by phone, by chat and ones made in a store on DreamHUB; Sleep Number's exclude orders made through live chat.
+- Use only a code shown on the store's Rakuten page. Nectar, Tempur-Pedic, Purple, Saatva and Mattress Firm all say an outside code may void the cash back.
+- Keep the order email until the cash back shows as paid. It is what a missing cash back claim asks for; see [missing cash back, what to do](/rakuten-missing-cash-back-what-to-do/).
+- At Sleep Number, the bed's base, frame or headboard may earn nothing even when the mattress does.
+
+## The same stores on BeFrugal this morning
+
+BeFrugal, read the same morning, showed Casper at up to 20%, Nectar at up to 17%, Saatva at 8%, Mattress Firm at 8% and Tempur-Pedic at 3%, and showed no rate for Purple. An "up to" headline may apply to only part of a store's range. A site pays only for the trip you start from it, so pick one before you click through. Today's figures for both are on [Rakuten rates today](/rakuten-cash-back-rates-today-by-store/) and [BeFrugal rates today](/befrugal-cash-back-rates-today-by-store/).
+
+## If you are new to Rakuten
+
+Rakuten's refer-a-friend page, read December 8, 2026, said a new member gets $50 after $50 of qualifying purchases within 90 days of joining. A mattress that costs more than $50 and earns cash back would cover that spend on its own. One caution for mattresses: if the bed goes back within the trial, the purchase no longer counts. Both ways to join are compared on [the referral link vs signing up directly](/rakuten-referral-link-vs-signing-up-directly/). The bonus is for people who do not have a Rakuten account yet.
+
+## Who should skip it
+
+- You will buy in a store or by phone. Mattress Firm and Sleep Number exclude those orders.
+- You expect to return the bed within the trial. Cash back is reversed on a return.
+- You need the money soon. At Casper the cash back does not even post until the 100-night trial is over.
+- You plan to use a coupon code from another site. Most of these stores' terms say it can void the cash back.
+
+Store by store: [Rakuten at Casper](/rakuten-casper-cash-back-how-it-works/), [Rakuten at Nectar](/rakuten-nectar-cash-back-how-it-works/), [Rakuten at Mattress Firm](/rakuten-mattress-firm-cash-back-how-it-works/). Other big purchases read the same way: [a vacuum](/rakuten-vacuum-cash-back-dyson-irobot-shark/), [a TV](/rakuten-cash-back-on-tvs-best-buy-lg-samsung/), [a laptop](/rakuten-laptop-cash-back-dell-hp-lenovo/), [a game console](/rakuten-cash-back-on-ps5-switch-xbox-consoles/). Which stores pay most today across Rakuten: [stores at the highest rate today](/rakuten-stores-at-highest-rate-today/).
+
+## Quick answers
+
+**Does a mattress earn Rakuten cash back?**
+Yes, when bought online after starting from Rakuten. On December 8, 2026 Rakuten showed Nectar 5%, Sleep Number 4%, Casper and Tempur-Pedic 3%, Purple and Saatva 2%.
+
+**When does Rakuten cash back on a Casper mattress post?**
+After the 100-night trial ends, per Casper's Rakuten terms read December 8, 2026. A return within the trial earns nothing.
+
+**Does Mattress Firm in-store or phone shopping earn Rakuten cash back?**
+Not through the online trip. Its Rakuten terms, read December 8, 2026, exclude phone, chat and DreamHUB in-store orders.
+
+## Sources
+
+- [Rakuten: Nectar store page](https://www.rakuten.com/shop/nectarsleep)
+- [Rakuten: Sleep Number store page](https://www.rakuten.com/shop/sleepnumber)
+- [Rakuten: Mattress Firm store page](https://www.rakuten.com/shop/mattressfirm)
+- [Rakuten: Casper store page](https://www.rakuten.com/shop/casper)
+- [Rakuten: Tempur-Pedic store page](https://www.rakuten.com/shop/tempurpedic)
+- [Rakuten: Purple store page](https://www.rakuten.com/shop/purple)
+- [Rakuten: Saatva store page](https://www.rakuten.com/shop/saatva)
+- [Rakuten: refer-a-friend page](https://www.rakuten.com/referral)

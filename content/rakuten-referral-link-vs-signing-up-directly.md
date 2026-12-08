@@ -1,27 +1,27 @@
 ---
 title: Rakuten referral link vs signing up directly: which gets the $50 for less?
 slug: rakuten-referral-link-vs-signing-up-directly
-description: Read December 6, 2026: both a referral link and rakuten.com/50 offered $50. The link asked $50 in 90 days, no extension; the direct page $75 in 30 days.
+description: Read December 8, 2026: both a referral link and rakuten.com/50 offered $50. The link asked $50 in 90 days, no extension; the direct page $75 in 30 days.
 topic: rakuten
 cta: rakuten
-checked: 2026-12-06
+checked: 2026-12-08
 ---
 
-Both routes offered a new member $50 on December 6, 2026, but the referral link asked for less: $50 of qualifying purchases in any number of orders within 90 days, with no browser extension. Signing up directly at rakuten.com/50 asked for three purchases of $25 or more each ($75 at least) in your first 30 days, with Rakuten's browser extension installed. Joining from an ordinary store page, with neither, showed a $10 bonus.
+Both routes offered a new member $50 on December 8, 2026, as on December 6, but the referral link asked for less: $50 of qualifying purchases in any number of orders within 90 days, with no browser extension. Signing up directly at rakuten.com/50 asked for three purchases of $25 or more each ($75 at least) in your first 30 days, with Rakuten's browser extension installed. On December 6, joining from an ordinary store page, with neither, showed a $10 bonus; on December 8 the Best Buy store page as this site read it showed no joining figure at all.
 
 This page is information, not financial advice. The button on this page is this site's own refer-a-friend link. If you join through it and qualify, the person who runs this site also gets a bonus from Rakuten. The offer is for people who do not have a Rakuten account yet.
 
-## The three ways in, read on December 6, 2026
+## The three ways in, read on December 6 and 8, 2026
 
 | | Through a member's referral link | Directly at rakuten.com/50 | A Rakuten store page, no link |
 |---|---|---|---|
-| Bonus shown | $50 | $50 | $10 (Best Buy store page) |
+| Bonus shown | $50 (same on Dec 8) | $50 (same on Dec 8) | $10 on the Best Buy store page Dec 6; none shown to this site's read Dec 8 |
 | What you must buy | Qualifying purchases totaling $50 | 3 qualifying purchases of $25 or more each | A qualifying purchase |
 | Least you can spend | $50, in any number of orders | $75, in three orders | Not stated on the store page |
 | Time limit | 90 days from joining | Your first 30 days | Not stated on the store page |
 | Browser extension needed | No | Yes | No |
 
-The referral column is Rakuten's refer-a-friend page as read on December 6, 2026 ("They join and spend $50", with qualifying purchases made within 90 days of joining). Rakuten's page at rakuten.com/50 and its Best Buy store page as a non-member sees it were opened the same day. The figures change; the page you join from shows the one that applies to you.
+The referral column is Rakuten's refer-a-friend page as read on December 6, 2026 ("They join and spend $50", with qualifying purchases made within 90 days of joining); on December 8 the same page read "Give and get unlimited $50 bonuses" with the same $50 in 90 days. rakuten.com/50, re-read December 8, still asked for 3 purchases of $25 or more within the first 30 days, with the extension. Rakuten's page at rakuten.com/50 and its Best Buy store page as a non-member sees it were opened the same day. The figures change; the page you join from shows the one that applies to you.
 
 ## Can you get both?
 
