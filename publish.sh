@@ -67,8 +67,9 @@ if [ -f changed-urls.txt ] && [ -f research/private/bing-submit.py ]; then
   .venv/bin/python - <<'PY'
 q = "research/private/bing-submit-next.txt"
 old = [l.strip() for l in open(q) if l.strip()] if __import__("os").path.exists(q) else []
-new = [l.strip() for l in open("changed-urls.txt") if l.strip() and l.strip() not in old]
-open(q, "w").write("".join(u + "\n" for u in old + new))
+# Newest changes go first, so a page changed today reaches Bing at the next reset, ahead of the backlog.
+new = [l.strip() for l in open("changed-urls.txt") if l.strip()]
+open(q, "w").write("".join(u + "\n" for u in new + [u for u in old if u not in new]))
 PY
   python3 research/private/bing-submit.py next 2>&1 | tail -1 || true
 fi
