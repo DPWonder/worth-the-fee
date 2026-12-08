@@ -2002,7 +2002,11 @@ def quick_join():
     screens on the pages that convert. Additive only: nothing already on the page moves, and the full dated offer text stays
     in the box below. Amounts come from links.json; a program whose amount cannot be read is left out."""
     said = {"capitaloneshopping": (_bonus("capitaloneshopping", r"\$(\d+) in rewards"), "Capital One Shopping: ${a} in rewards for a new user who joins through a link"),
-            "rakuten": (_bonus("rakuten", r"\$(\d+) bonus after you join"), "Rakuten: ${a} after $50 of qualifying purchases for a new member who joins through a link")}
+            "rakuten": (_bonus("rakuten", r"\$(\d+) bonus after you join"), "Rakuten: ${a} after $50 of qualifying purchases for a new member who joins through a link"),
+            # Owner 2026-12-08 (Dom 11:31 AM): the card and bank links had no quick line; Amex pays this site most per press.
+            "amex": (_bonus("amex", r'"as high as ([\d,]+)"'), "Amex: its referral page shows a welcome offer as high as {a} Membership Rewards points, and yours before you apply (it may be lower)"),
+            "chase": (_bonus("chase", r"showed ([\d,]+) bonus points on Sapphire Preferred"), "Chase Sapphire Preferred: {a} bonus points after $5,000 of purchases in the first 3 months on its referral page"),
+            "chasechecking": (_bonus("chasechecking", r"bonuses of \$(\d+) on Chase Secure Banking"), "Chase checking: new-customer bonuses from ${a}, each after its own qualifying steps")}
     n = 0
     for f in OUT.glob("*/index.html"):
         page = f.read_text()
@@ -2019,7 +2023,7 @@ def quick_join():
         if gap < 700:   # the button is already within about a screen and a half of the answer
             continue
         top = re.findall(r'data-go="([a-z]+)" data-pos="top"', rest)
-        keys = [k for k in ("capitaloneshopping", "rakuten") if k in top and said[k][0]]
+        keys = [k for k in ("capitaloneshopping", "rakuten", "amex", "chase", "chasechecking") if k in top and said[k][0]][:2]
         if not keys:
             continue
         line = "; ".join(said[k][1].replace("{a}", said[k][0]) for k in keys)

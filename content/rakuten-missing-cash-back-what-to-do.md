@@ -95,6 +95,8 @@ To prevent a repeat: start at Rakuten with an empty cart, stay in the same tab, 
 
 For purchases in a physical store the causes differ. See [how in-store cash back works](/rakuten-in-store-cash-back-how-it-works/).
 
+If the missing order was the one meant to earn your $50 new-member bonus, [when the Rakuten $50 bonus offer ends](/when-does-the-rakuten-50-bonus-offer-end/) gives the 90-day window and the last day to join. Before the next order, [which cash back site pays most today](/which-cash-back-site-pays-most-today/) shows whether another site pays more at that store.
+
 ## Who should skip it
 
 - The amount is a few cents or the item was clearly excluded. A claim will not change that.

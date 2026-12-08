@@ -73,6 +73,8 @@ The policy also says offers and cash back rates may be personalized based on you
 - After 12 months with no shopping trip, Rakuten may take a $5 monthly maintenance fee from your balance. The fee stops when the balance reaches zero.
 - You must report missing cash back within 90 days of the purchase. See [what to do when cash back did not track](/rakuten-missing-cash-back-what-to-do/).
 
+If you are choosing between Rakuten and a browser-extension program, [Rakuten vs Capital One Shopping](/rakuten-vs-capital-one-shopping/) sets the two side by side: the referral bonus, how each pays and which pays more at each store. Rakuten's $50 referral offer has a stated last day; see [when the Rakuten $50 bonus offer ends](/when-does-the-rakuten-50-bonus-offer-end/).
+
 ## Who should skip it
 
 - You do not want a company recording which sites you visit. The extension and app do that by design.

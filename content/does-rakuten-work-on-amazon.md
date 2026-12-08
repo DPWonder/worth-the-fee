@@ -68,6 +68,8 @@ A few Amazon-owned services had their own listings that day, each with separate 
 
 Amazon-brand devices sold by other stores may also be excluded there. Kohl's listing on Rakuten, for one, excludes Amazon products.
 
+Amazon.com orders also do not count toward Rakuten's $50 new-member referral bonus; [when the Rakuten $50 bonus offer ends](/when-does-the-rakuten-50-bonus-offer-end/) gives the last day to join and what does count. For a store that does pay, [which cash back site pays most today](/which-cash-back-site-pays-most-today/) compares Rakuten, BeFrugal and Capital One Shopping store by store.
+
 ## Who should skip it
 
 - You joined Rakuten more than 60 days ago. Nothing was listed for you at Amazon on the day checked.

@@ -165,7 +165,11 @@
       function () { page.hidden = false; page.textContent = 'Could not load the rates. Try again in a moment.'; });
     /* once the page has loaded, analytics is switched off for the rest of this page view, and only then does the list go
        into the address: the list is never part of anything sent */
+    /* owner 2026-12-08: a returning watcher is counted once per visit (a yes, with no store names and no list) before
+       analytics is switched off, so return visits to My stores can be read */
+    var back = !!get('wtf_seen');
     var late = function () {
+      if (back) ev('mystores_return', 'returning');
       setTimeout(function () {
         each('script[src*="gtag/js?id="]', function (s) { window['ga-disable-' + s.src.split('id=')[1]] = true; });
         shown = 1;
