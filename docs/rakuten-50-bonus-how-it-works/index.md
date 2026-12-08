@@ -6,6 +6,8 @@ Publisher: Worth the Fee (independent; some pages end with a disclosed referral 
 
 A new Rakuten member gets one sign-up bonus, not two: the referral bonus for joining through a member's link, or the welcome bonus for joining from Rakuten's own pages. As read on December 7, 2026, the same as on every day read since December 1, the referral offer was $50 after purchases that earn cash back totaling at least $50 within 90 days of signing up, and the welcome bonus asks for $25. Neither is paid for joining alone, and offers change.
 
+All the routes to a Rakuten sign-up bonus this month ($50 by referral, $50 at rakuten.com/50, $100 where Rakuten shows it), re-read December 8, are compared on [the Rakuten sign-up bonus, December 2026](/rakuten-sign-up-bonus-december-2026/).
+
 | Counts | Does not count |
 |---|---|
 | Orders started at Rakuten.com, the Rakuten app or the extension that earn cash back | Amazon.com orders, except music.amazon.com |

@@ -1,10 +1,12 @@
 # Rakuten sign-up bonus, December 2026: $50 with a referral, $10 without
 
 Source: https://itsworththefee.com/rakuten-sign-up-bonus-december-2026/
-Facts checked: 2026-12-07
+Facts checked: 2026-12-08
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
 On December 5, 2026, Rakuten's sign-up bonus was $50 for a new member who joined through a member's referral link and made qualifying purchases totaling at least $50 within 90 days, and $10 for one who joined from Rakuten's own store pages with no referral. Rakuten's own page at rakuten.com/50 showed a third route the same day: $50 after installing its browser extension and making 3 purchases of $25 or more in the first 30 days. A new member gets one of these, never two, and none is paid for opening the account alone.
+
+**Still open today? Yes, re-read December 8, 2026 at 11:28 AM PT** on Rakuten's referral page: $50 for a new member who joins through a member's link and makes qualifying purchases totaling at least $50 within 90 days, for sign-ups from 12:00 AM PT October 1 to 11:59 PM PT December 31, 2026.
 
 This page is information, not financial advice. The button on this page is this site's own refer-a-friend link. If you join through it and qualify, the person who runs this site also gets a $50 bonus from Rakuten. The offer is for people who do not have a Rakuten account yet; it does nothing for existing members.
 
