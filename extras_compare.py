@@ -272,7 +272,7 @@ def _page(b, store):
         + f'<link rel="alternate" type="text/markdown" href="{b.BASE}{path}index.md">'
         # 100 pages from one template (outside review 2026-12-04: 86-89% alike): Google is asked not to index them, as with the
         # other generated store pages; Bing, ChatGPT and every other reader still do. The hub stays open to all.
-        + getattr(b, "GOOGLE_NOINDEX", ""), og_type="article"))
+        + ("" if getattr(b, "google_keep", lambda s: False)(path.strip("/")) else getattr(b, "GOOGLE_NOINDEX", "")), og_type="article"))
     b.write(path + "index.md",
             f"# {q}\n\nSource: {b.SITE}{path}\nRates read: {day}\nPublisher: {b.NAME} (independent; this page carries disclosed referral links)\n\n"
             f"{s}\n\n| Site | {store}, {day} |\n|---|---|\n" + "".join(f"| {NAMES[k]} | {_cell(k, rates[k])} |\n" for k in FILES)

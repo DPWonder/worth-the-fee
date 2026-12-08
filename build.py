@@ -2452,7 +2452,11 @@ def card_offer_page():
 # Generated store pages only: Google was asked not to index them (E015, E022, Traffic Rounds 1-2).
 # Dom, 2026-12-07 11:15 AM: "unhide the store pages from Google now, don't wait". Every store page is open to Google again,
 # so Gemini and AI Overviews can use them as ChatGPT, Claude, Perplexity and Copilot already do. Set it back to the meta tag to close them.
-GOOGLE_NOINDEX = ''
+GOOGLE_NOINDEX = '<meta name="googlebot" content="noindex">'
+# Dom, 2026-12-08 12:05 PM ("yes you need to execute now"): Google indexes 26 of 590 pages and held back 143 it read, with
+# about 300 near-copy generated pages diluting the site. Generated store pages (Rakuten store, which-site-pays-most-at, BeFrugal)
+# that no one reached in GA are closed to Google again; pages with a visit, protected pages and hand-written pages stay open.
+# Bing, ChatGPT, Claude and Perplexity still read every page. To reopen: set this back to ''.
 
 
 # E022 (2026-12-04): 25 generated store pages with no landing in GA over Nov 6 - Dec 3 and open to Google. Google is asked
@@ -3868,7 +3872,8 @@ b.addEventListener('click',function(){{try{{localStorage.setItem('wtf_noga','1')
         return (google_keep(s) or s in _hubs or s in _new7
                 or re.search(r"referral|vs-public|vs-signing-up|sign-up-bonus|welcome-offer", s) is not None)
     # Dom 12-07 ("unhide the store pages from Google now"): every open page is listed again, so Google and IndexNow learn of them today.
-    # To trim the sitemap again: urls = [(u, d) for u, d in urls if _worth(u)]
+    # Dom 12-08 12:05 PM: trimmed again, with the Google-only noindex above.
+    urls = [(u, d) for u, d in urls if _worth(u)]
     sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(
         f"<url><loc>{SITE}{u}</loc><lastmod>{d}</lastmod></url>\n" for u, d in urls) + "</urlset>\n"
     write("sitemap.xml", sm)
