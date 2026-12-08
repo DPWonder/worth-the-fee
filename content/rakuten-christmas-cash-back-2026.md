@@ -1,13 +1,15 @@
 ---
 title: Rakuten Christmas cash back 2026: which stores are up?
 slug: rakuten-christmas-cash-back-2026
-description: Read December 7, 2026: no Christmas event, and Triple Cash Back is gone. 78 stores rose overnight, led by AliExpress at 18%.
+description: Read December 8, 2026: no Christmas event yet; after 78 stores rose on Dec 7, 79 fell on Dec 8. 20 stores read 10% or more, from 75.
 topic: rakuten
 cta: rakuten
-checked: 2026-12-07
+checked: 2026-12-08
 ---
 
-As of the morning of December 7, 2026, Rakuten has not announced a Christmas cash back event: rakuten.com/christmas still returns "page not found", and the words "Triple Cash Back" are gone from Rakuten's promotions page, which had carried them on December 5 and 6. Even so, it was a busy morning for rates: of the 417 stores this site read with a percentage rate on both December 6 and December 7, 78 rose overnight and 22 fell. The largest rises were AliExpress (2% to 18%), Neiman Marcus and Bergdorf Goodman (2% to up to 15%), Skechers (3% to 15%), Stuart Weitzman (4% to 15%) and Sam's Club (1% to 10%); iHerb fell from its reveal-day 20% to 10%. That morning 75 tracked stores read 10% or "up to 10%", against 8 on December 6 and 7 on December 5, among them Macy's, Saks Fifth Avenue, Dyson, Zappos, UGG, LEGO, Kay Jewelers and Zales; Rakuten's home and promotions pages gave no event name for it. Today's highest rates: [Rakuten stores at their highest rate today](/rakuten-stores-at-highest-rate-today/).
+On the morning of December 8, 2026, Rakuten still had not announced a Christmas cash back event (rakuten.com/christmas still sends visitors to its 404 page), and most of the December 7 rises were gone: of the 417 stores read with a percentage rate on both mornings, 79 fell and 21 rose. Neiman Marcus and Bergdorf Goodman went from 15% to 2%, Skechers from 15% to 3%, Saks Fifth Avenue, Walgreens and PetSmart from 10% to 2%, while Bloomingdale's and Michael Kors rose from 2% to 10%. 20 tracked stores read 10% or more on December 8, against 75 the day before.
+
+On the morning of December 7, 2026, Rakuten had not announced a Christmas cash back event: rakuten.com/christmas still returns "page not found", and the words "Triple Cash Back" are gone from Rakuten's promotions page, which had carried them on December 5 and 6. Even so, it was a busy morning for rates: of the 417 stores this site read with a percentage rate on both December 6 and December 7, 78 rose overnight and 22 fell. The largest rises were AliExpress (2% to 18%), Neiman Marcus and Bergdorf Goodman (2% to up to 15%), Skechers (3% to 15%), Stuart Weitzman (4% to 15%) and Sam's Club (1% to 10%); iHerb fell from its reveal-day 20% to 10%. That morning 75 tracked stores read 10% or "up to 10%", against 8 on December 6 and 7 on December 5, among them Macy's, Saks Fifth Avenue, Dyson, Zappos, UGG, LEGO, Kay Jewelers and Zales; Rakuten's home and promotions pages gave no event name for it. Today's highest rates: [Rakuten stores at their highest rate today](/rakuten-stores-at-highest-rate-today/).
 
 **Remind me before the last shopping days:** add [Free Shipping Day, December 14](/remind-free-shipping-day-2026.ics) or [Super Saturday, December 19](/remind-super-saturday-2026.ics) to your calendar. Each is a calendar file with one 9 AM reminder that opens that day's page. No email or sign-up.
 

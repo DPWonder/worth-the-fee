@@ -1,13 +1,13 @@
 ---
 title: Rakuten Green Monday cash back 2026: is there a boost on December 14?
 slug: rakuten-green-monday-cash-back-2026
-description: Rakuten Green Monday 2026 is Monday, December 14. Read December 7: Rakuten's page still says "Green Monday is coming soon!" with no 2026 rates.
+description: Rakuten Green Monday 2026 is Monday, December 14. Read December 8: Rakuten's page still says "Green Monday is coming soon!" with no 2026 rates.
 topic: rakuten
 cta: rakuten
-checked: 2026-12-07
+checked: 2026-12-08
 ---
 
-Green Monday 2026 is Monday, December 14, and as of the morning of December 7, 2026, Rakuten has not announced Green Monday rates for this year. Its Green Monday page (rakuten.com/green-monday) now carries the line "Green Monday is coming soon!" above its deals but still shows its 2024 title, no 2026 date, no store count and no end time. The rates on it are the day's raised rates, such as adidas up to 8% (was 2%), Chewy 6% (was 2%) and HSN 6% (was 2%).
+Green Monday 2026 is Monday, December 14, and as of the morning of December 8, 2026, Rakuten has not announced Green Monday rates for this year. Its Green Monday page (rakuten.com/green-monday) now carries the line "Green Monday is coming soon!" above its deals but still shows its 2024 title, no 2026 date, no store count and no end time. On December 8 the stores at the top of that page were Lowe's 1%, Sam's Club 2% (was 1%), Shutterfly 4% (was 2%), Athleta 2%, Walgreens 2% and Jared 2%; on December 7 the raised rates shown included adidas up to 8% (was 2%), Chewy 6% (was 2%) and HSN 6% (was 2%).
 
 This page is read again each morning until December 14, with the date of each reading. Today's rates at every store: [is Rakuten having a sale today](/is-rakuten-having-a-sale-today/) and [Rakuten cash back rates today, by store](/rakuten-cash-back-rates-today-by-store/). Running now: [Rakuten's holiday Big Deal Reveal, one brand a day](/rakuten-holiday-big-deal-reveal-part-2-2026/).
 
