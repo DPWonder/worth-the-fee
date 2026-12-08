@@ -95,7 +95,7 @@ Online purchases typically take 3 to 14 weeks to be confirmed, then are paid on 
 Not on December 7, 2026. Rakuten's Nordstrom page showed no cash back that day, as on every morning since November 24.
 
 **What rate does Rakuten pay at Nordstrom Rack?**
-2% on November 21, 2026, with no "was" rate shown. Rates change daily.
+2% on December 7, 2026, the same as on November 21 and on every day read since November 29. Rates change daily.
 
 **Which brands are excluded at Nordstrom Rack?**
 Free People, Free People Movement, Coach, Rainbow, Chanel and Birkenstock. Gift cards are excluded too.

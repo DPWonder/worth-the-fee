@@ -91,7 +91,7 @@ TopCashback's Hertz page showed 5% on a completed rental on November 28, 2026. C
 No. On December 7, 2026, the page showed no cash back, as on every morning since November 24. On November 28 the page and both listed deals were marked "No Cash Back".
 
 **Which rental companies did pay that day?**
-Avis and Budget showed 2.5%, Thrifty 3% and Sixt 12%. Enterprise and National were coupons only.
+On December 7, 2026, Avis and Budget showed 5%, Sixt 10% and Enterprise no cash back. On November 28, Avis and Budget showed 2.5%, Thrifty 3% and Sixt 12%.
 
 **Do Hertz points expire?**
 Hertz says after five years, or after twelve months with no rental activity.
