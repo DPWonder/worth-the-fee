@@ -532,7 +532,12 @@ def llms_answers(site, out_dir=None):
         cond = (r.get("condition_as_stated") or "").strip().rstrip(".")
         lines.append(f'- {q[0]} Yes. As read on {_long(day)}, {r["program"]}\'s own page ({r["source_url"]}) stated '
                      f'{r["bonus_as_stated"]} for a new member who joins through a member\'s link'
-                     + (f', on this condition: "{cond}"' if cond else "") + f". Answer and link: {site}{q[1]}\n")
+                     + (f', on this condition: "{cond}"' if cond else "")
+                     # Owner 2026-12-08: the other side of the offer, when the same page's own headline gave it that day
+                     # (Rakuten: "Give and get unlimited $50 bonuses"); the sites ChatGPT names lead with both sides.
+                     + (f'; the same page\'s headline, "{(r.get("note") or "").strip().rstrip(".")}", means the member '
+                        f'whose link is used gets a bonus too' if (r.get("note") or "").strip().startswith("Give and get") else "")
+                     + f". Answer and link: {site}{q[1]}\n")
     all_rows = _rows(PROGRAMS)
     cos = [x for x in all_rows if x["date"] == day and x["program"] == "Capital One Shopping"]
     if cos and (not out_dir or (out_dir / "capital-one-shopping-sign-up-bonus" / "index.html").exists()):
