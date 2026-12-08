@@ -61,4 +61,15 @@ req = urllib.request.Request("https://api.indexnow.org/indexnow", data=body,
                              headers={"Content-Type": "application/json; charset=utf-8"})
 print("Search engines notified:", urllib.request.urlopen(req).status, f"({len(urls)} pages)")
 PY
+# Bing URL Submission API (Dom's yes, 2026-12-07): queue the changed pages, then send what today's 100 allow.
+# Key only in the keychain; the script touches only this site. Never fails the publish.
+if [ -f changed-urls.txt ] && [ -f research/private/bing-submit.py ]; then
+  .venv/bin/python - <<'PY'
+q = "research/private/bing-submit-next.txt"
+old = [l.strip() for l in open(q) if l.strip()] if __import__("os").path.exists(q) else []
+new = [l.strip() for l in open("changed-urls.txt") if l.strip() and l.strip() not in old]
+open(q, "w").write("".join(u + "\n" for u in old + new))
+PY
+  python3 research/private/bing-submit.py next 2>&1 | tail -1 || true
+fi
 else echo "PUSHED BUT NOT LIVE: GitHub's deploy did not succeed ($st). Run ./publish.sh again later."; fi
