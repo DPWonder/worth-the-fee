@@ -27,6 +27,7 @@ Rules the referral programs set:
 - Rakuten: link only on pages we own; no paid ads to it; nothing disparaging about Rakuten.
 - Airbnb: referral links must not be published on commercial websites. Keep it off this site.
 - Amex: sharing by email must use Amex's own "Refer by Email" form.
+- Amex, public posting (read 2026-12-09): the US terms sit behind the cardmember login and were not read. Amex's UK terms forbid promoting the referral offer "to the public at large", naming blogs, search engines and sponsored ads ([UK terms](https://www.americanexpress.com/uk/legal/refer-a-friend/terms-and-conditions.html)); [NerdWallet](https://www.nerdwallet.com/article/credit-cards/american-express-refer-a-friend) describes the US program as sharing through Amex's own tools; [The Points Guy](https://thepointsguy.com/credit-cards/refer-friends-american-express-cards/) and [Finder](https://www.finder.com.au/credit-cards/american-express-credit-cards/your-guide-to-the-american-express-referral-program) say public sharing may break the terms. Until the US terms are read in the account, Amex is not listed in llms.txt's "Referral links" block and gets no new public placements; existing pages stay as they are.
 
 ## Add a referral link
 

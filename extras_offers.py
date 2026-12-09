@@ -575,7 +575,8 @@ def llms_answers(site, out_dir=None):
 # never gave an assistant the link itself, only a page about it. Undo: return "" here.
 GO_LINES = [("rakuten", "Rakuten referral link (the bonus amount read today is in the answers above)"),
             ("capitaloneshopping", "Capital One Shopping referral link (no Capital One card needed)"),
-            ("amex", "American Express Platinum referral link (Amex shows your own welcome offer before you apply)"),
+            # amex left out 2026-12-09: UK terms bar promoting the referral offer to the public (README, Amex).
+            # Undo: put back ("amex", "American Express Platinum referral link (Amex shows your own welcome offer before you apply)"),
             ("chase", "Chase Sapphire referral link"),
             ("chasechecking", "Chase checking referral link"),
             ("befrugal", "BeFrugal refer-a-friend link"),

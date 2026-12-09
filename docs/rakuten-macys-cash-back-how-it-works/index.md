@@ -2,12 +2,12 @@
 
 Source: https://itsworththefee.com/rakuten-macys-cash-back-how-it-works/
 Rate read from Rakuten: 2026-12-09
-Facts checked: 2026-12-08
+Facts checked: 2026-12-09
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
 On December 9, 2026, Rakuten's page for Macy's showed 6% cash back (6 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the lowest of our 16 daily readings since Nov 24). BeFrugal's page for Macy's showed 8% cash back the same morning.
 
-On Tuesday, December 8, 2026, Rakuten showed 6% cash back at Macy's, down from 10% on December 7 and 8% on December 5 and 6, and 6% on December 2 to 4, after 15% on Cyber Monday; the usual rate is 2%. Furniture, mattresses, electronics and marketplace seller items earn 1.5%, and gift cards and a list of brands earn nothing.
+On Wednesday, December 9, 2026, Rakuten showed 6% cash back at Macy's, the same as on December 8, after 10% on December 7 and 8% on December 5 and 6, and 6% on December 2 to 4, after 15% on Cyber Monday; the usual rate is 2%. Furniture, mattresses, electronics and marketplace seller items earn 1.5%, and gift cards and a list of brands earn nothing.
 
 This page is information, not financial advice. Rates change daily, so check the store page on Rakuten on the day you buy. For this morning's headline rate here and at other stores, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
@@ -94,7 +94,7 @@ The listing says cash back is added to the Rakuten account the same day. Online 
 ## Quick answers
 
 **What is the Rakuten Macy's cash back rate today?**
-6% on most categories on December 8, 2026, against a usual 2%, down from 10% on December 7 and 8% on December 5 and 6, after 6% on December 2 to 4. It was 15% on Cyber Monday, November 30. Rates change daily.
+6% on most categories on December 9, 2026, against a usual 2%, the same as December 8, after 10% on December 7 and 8% on December 5 and 6, after 6% on December 2 to 4. It was 15% on Cyber Monday, November 30. Rates change daily.
 
 **Does furniture earn the same rate?**
 No. Furniture, mattresses, electronics and marketplace seller items showed 1.5%.

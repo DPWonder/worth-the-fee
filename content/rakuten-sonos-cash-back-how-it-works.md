@@ -1,13 +1,13 @@
 ---
 title: Rakuten Sonos cash back: does it work, and what is excluded?
 slug: rakuten-sonos-cash-back-how-it-works
-description: 2% on December 7, 2026, after 6% on Dec 2 and 4% on Dec 3-4. Gift cards and dealer orders earn nothing; a code not listed on Rakuten voids cash back.
+description: 2% on December 9, 2026, the same as every morning since Dec 5, after 6% on Dec 2. Gift cards and dealer orders earn nothing; an unlisted code voids cash back.
 topic: rakuten
 cta: rakuten
-checked: 2026-12-07
+checked: 2026-12-09
 ---
 
-Yes, Rakuten pays cash back at Sonos. On Monday, December 7, 2026, Rakuten's Sonos page showed 2% cash back, after 6% on December 2 and 4% on December 3 and 4. Gift cards, dealer orders and orders deemed for reselling earn nothing, and a coupon code not listed on Rakuten voids the cash back.
+Yes, Rakuten pays cash back at Sonos. On Wednesday, December 9, 2026, Rakuten's Sonos page showed 2% cash back, the same as every morning since December 5, after 6% on December 2 and 4% on December 3 and 4. Gift cards, dealer orders and orders deemed for reselling earn nothing, and a coupon code not listed on Rakuten voids the cash back.
 
 This page is information, not financial advice. Rates change daily, so check the store page on Rakuten on the day you buy. For this morning's headline rate at other stores, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
@@ -90,7 +90,7 @@ The posting line says cash back is added to the Rakuten account "within one week
 ## Quick answers
 
 **What rate does Rakuten pay at Sonos?**
-2% on December 7, 2026, after 6% on December 2 and 4% on December 3 and 4. Rates change daily.
+2% on December 9, 2026, the same as every morning since December 5, after 6% on December 2 and 4% on December 3 and 4. Rates change daily.
 
 **Are any Sonos products excluded?**
 No product is named. The exclusions are gift cards, dealer orders and reselling.
