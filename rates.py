@@ -307,6 +307,15 @@ def main():
         change_block = "This is the first day of readings, so there is nothing to compare yet. Changes will be listed here from tomorrow."
     none_txt = (", ".join(none) + ".") if none else "None of the stores on this list."
 
+    # New-member line near the top (owner review 2026-12-09): this page is read longest (2 min, 21 people Dec 2-8) but
+    # showed the referral offer only at the bottom of a 500-row table. The wording is links.json's dated "top" line.
+    try:
+        rk = json.loads((ROOT / "links.json").read_text())["rakuten"]
+        new_member = (rk["top"] + " The link and its terms are on [the Rakuten referral link page](/rakuten-referral-link-december-2026/) (if you qualify, the person who runs this site"
+                      " also gets $50), or see [where a new member can make the first $50 today](/rakuten-refer-a-friend-what-both-people-get/).\n\n")
+    except Exception:
+        new_member = ""
+
     PAGE.write_text(f"""---
 title: Rakuten cash back rates today, by store: {n} stores, read every morning
 slug: rakuten-cash-back-rates-today-by-store
@@ -320,7 +329,7 @@ On {long_date}, the highest headline Rakuten rates among {n} large stores read w
 
 This page is information, not financial advice. Rates change daily, and sometimes within a day, so the rate on Rakuten at the moment you activate is the one that counts.
 
-Whether Rakuten is running a double cash back or site-wide sale today, and which stores it covers, is on [is Rakuten having a sale today](/is-rakuten-having-a-sale-today/).
+{new_member}Whether Rakuten is running a double cash back or site-wide sale today, and which stores it covers, is on [is Rakuten having a sale today](/is-rakuten-having-a-sale-today/).
 
 ## Rates read on {long_date}
 

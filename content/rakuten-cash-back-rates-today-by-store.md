@@ -11,6 +11,8 @@ On December 9, 2026, the highest headline Rakuten rates among 504 large stores r
 
 This page is information, not financial advice. Rates change daily, and sometimes within a day, so the rate on Rakuten at the moment you activate is the one that counts.
 
+New to Rakuten? When checked on December 7, 2026, Rakuten's own store pages offered new members a $10 welcome bonus. This referral link showed $50 after $50 of qualifying purchases within 90 days. The link and its terms are on [the Rakuten referral link page](/rakuten-referral-link-december-2026/) (if you qualify, the person who runs this site also gets $50), or see [where a new member can make the first $50 today](/rakuten-refer-a-friend-what-both-people-get/).
+
 Whether Rakuten is running a double cash back or site-wide sale today, and which stores it covers, is on [is Rakuten having a sale today](/is-rakuten-having-a-sale-today/).
 
 ## Rates read on December 9, 2026
