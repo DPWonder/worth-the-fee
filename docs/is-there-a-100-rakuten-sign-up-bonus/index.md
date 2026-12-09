@@ -1,7 +1,7 @@
 # Is there a $100 Rakuten sign-up bonus? Yes, where Rakuten shows it (read December 8, 2026)
 
 Source: https://itsworththefee.com/is-there-a-100-rakuten-sign-up-bonus/
-Facts checked: 2026-12-08
+Facts checked: 2026-12-09
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
 Yes: on December 8, 2026 (read at 11:31 AM PT), Rakuten's own help center carried "Rakuten $100 Cash Back Bonus Terms", which pay $100 to a new member who joins where the $100 bonus was offered, installs Rakuten's browser extension and makes 3 qualifying purchases of $35 or more within 45 days of signing up. It is not shown to everyone: the public Rakuten pages read the same minute, rakuten.com/50 and the refer-a-friend page, both showed $50, not $100.
@@ -28,6 +28,23 @@ Read on Rakuten's help center, December 8, 2026:
 - A qualifying purchase is one that earns cash back through Rakuten.com, the Rakuten app or the browser extension; a store showing no cash back that day does not help.
 - Uninstalling the browser extension before the $100 is paid loses it.
 - One $100 bonus per member, and Rakuten says the offer may be changed or ended at any time.
+
+## Where the first $50 of the referral route can be spent, December 9, 2026
+
+The referral route needs $50 of purchases that earn cash back within 90 days; Rakuten's referral page, re-read on December 9, 2026 at 6:15 AM PT, still showed it for sign-ups through December 31. The $100 route asks for three purchases of $35 or more within 45 days instead, and the same stores can serve either. Rakuten's store pages showed these flat rates at everyday stores on the morning of December 9 (rates change daily):
+
+| Store | Rakuten rate, Dec 9 | Cash back on $50 | Main exclusion on Rakuten's page |
+|---|---|---|---|
+| Under Armour | 10% | $5.00 | Gift cards earn nothing, and a coupon code not listed on Rakuten earns nothing ([Under Armour](/rakuten-under-armour-cash-back-how-it-works/)) |
+| Dick's Sporting Goods | 9% | $4.50 | Gift cards, warranties and services earn nothing, and neither do 15 or more of one item ([Dick's](/rakuten-dicks-sporting-goods-cash-back-how-it-works/)) |
+| Macy's | 6% | $3.00 | Mattresses, furniture, electronics and marketplace items earn 1.5%; several brands earn nothing ([Macy's](/rakuten-macys-cash-back-how-it-works/)) |
+| Foot Locker | 6% | $3.00 | Jordan Retro, New Balance 550 and several Nike lines earn nothing ([Foot Locker](/rakuten-foot-locker-cash-back-how-it-works/)) |
+| Chewy | 4% | $2.00 | Pet prescriptions, flea and tick products and Autoship orders after the first earn nothing ([Chewy](/rakuten-chewy-cash-back-how-it-works/)) |
+| Sephora | 4% | $2.00 | Gift cards, auto-ship subscription orders and the part paid with rewards earn nothing ([Sephora](/rakuten-sephora-cash-back-how-it-works/)) |
+| Carter's | 4% | $2.00 | Gift cards earn nothing, and only orders on Carter's US site earn ([Carter's](/rakuten-carters-cash-back-how-it-works/)) |
+| CVS | 3% | $1.50 | Prescriptions, gift cards and orders placed in the CVS app earn nothing ([CVS](/rakuten-cvs-cash-back-how-it-works/)) |
+
+On December 9 Home Depot, Walmart, Wayfair, Costco and Nordstrom showed no cash back on Rakuten, Bloomingdale's fell from 10% the day before to 2%, and Amazon.com purchases (other than music.amazon.com) never count toward the referral bonus. Every day's rates are on [Rakuten cash back rates today by store](/rakuten-cash-back-rates-today-by-store/), and the referral terms are on [what both people get](/rakuten-refer-a-friend-what-both-people-get/).
 
 ## Which one to take
 

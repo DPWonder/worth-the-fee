@@ -36,6 +36,10 @@ If you already snapped a receipt, a code can no longer be added, and Fetch's pag
 
 This site has not confirmed a dollar value from Fetch's own pages. Points are traded for gift cards inside the app, and the prices are shown there, so read the reward prices in the app before you count on a figure.
 
+## With a member's code or without one
+
+On December 9, 2026 Fetch's help center also offered its own code, SUPPORT, to people who have no referral code, for "extra points" with no amount given. How that compares with a member's code, typically 2,000 points on the same day, is on [Fetch referral code or signing up directly](/fetch-referral-code-vs-signing-up-directly/).
+
 ## Who should skip it
 
 - Anyone who does not want to photograph receipts. The points come from receipts and the app reads what you bought.

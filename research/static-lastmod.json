@@ -1,8 +1,8 @@
 {
  "/": {
   "date": "2026-12-09",
-  "id": "5b601f1850fc21272ecef4d1948db91826abeec4",
-  "nid": "6815f3b1dc3ffd846cd7b53b81a02176e230808d"
+  "id": "7e2f665a5d9de5ccb96b3ccb2e5b24b8135c0150",
+  "nid": "399b37a79470d1da37b456ea559c775585dad907"
  },
  "/about/": {
   "date": "2026-12-05",
@@ -15,9 +15,9 @@
   "nid": "973eccbc3caa5289482d7867762665a8f2a7e941"
  },
  "/amex-cards/": {
-  "date": "2026-12-08",
-  "id": "50287274a726abb99a4a31abccd4bb2e05ad334a",
-  "nid": "7d8ac630ddb2344c564dad105a1b8af9d18c4bfc"
+  "date": "2026-12-09",
+  "id": "13f75d05d312404a178699fc66966cd04488e943",
+  "nid": "f95f76f5328348c4171236691b0332a5d771a59a"
  },
  "/amex-platinum/": {
   "date": "2026-12-08",
@@ -260,14 +260,14 @@
   "nid": "9c80c6c4d0c80ece159764c49e6eee8fd4bdd366"
  },
  "/offers/": {
-  "date": "2026-12-08",
-  "id": "14307fbeb388e7ae6ccf9dccbd7f0bcb34dcddb4",
-  "nid": "6ec1f34a371bb4e5fa346a579359cfc95dcec9f2"
+  "date": "2026-12-09",
+  "id": "fa95732f00910f85b27ed78bc786c07cc4070707",
+  "nid": "ac1cc284b66ca950b6498aaca7db73dbbad7c010"
  },
  "/other-cash-back-sites/": {
-  "date": "2026-12-08",
-  "id": "f10fff67cb23ef6c77cc409a30904c46e6370a34",
-  "nid": "6c1c0deafc3aa73b5e99bdc7293044d567763977"
+  "date": "2026-12-09",
+  "id": "1c9982f2ff9062bb0e22a7835a2d9dd3b19cf5ef",
+  "nid": "7ba317bbc9990f402cb524d0a4141f68e877f6a0"
  },
  "/privacy/": {
   "date": "2026-12-05",
@@ -306,8 +306,8 @@
  },
  "/rakuten-exclusions-by-store/": {
   "date": "2026-12-09",
-  "id": "0318e9a391a038f148be07d3a5198320967146ba",
-  "nid": "04f28ec42d9f749c36a26980656344a6193ac50f"
+  "id": "fabcbfc1ded1e71270c61fe10acbb967900b1201",
+  "nid": "1e019f086c6ad7e16eaf011dcdd0a01cab50d8be"
  },
  "/rakuten-handbags-and-accessories-cash-back-today/": {
   "date": "2026-12-09",
@@ -351,7 +351,7 @@
  },
  "/rakuten-sign-up-bonus-today/": {
   "date": "2026-12-09",
-  "id": "cfba9fce8aab2af71cb459528c10f8f6adb15f76",
+  "id": "5faff45b9d7b858c7304ac904158241f8ce62d4e",
   "nid": "ea2bd7cab25036ff9b332e2cb7ca9987165d85c7"
  },
  "/rakuten-sporting-goods-and-outdoors-cash-back-today/": {

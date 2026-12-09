@@ -498,7 +498,8 @@ ANSWER_PAGES = {
 # Questions answered by a page that a desk re-reads by hand: its front-matter description is the dated answer. Named
 # only when the page was checked on the newest reading day or the day before (E071, owner review 2026-12-07).
 PAGE_ANSWERS = [("What is the Amex Platinum welcome offer right now?", "amex-platinum-welcome-offer-today"),
-                ("Is the Chase checking bonus higher with a referral link?", "chase-checking-referral-link-vs-opening-directly")]
+                ("Is the Chase checking bonus higher with a referral link?", "chase-checking-referral-link-vs-opening-directly"),
+                ("Can I get the Fetch referral bonus without a referral code?", "fetch-referral-code-vs-signing-up-directly")]
 
 
 def _page_answers(site, day, out_dir=None):

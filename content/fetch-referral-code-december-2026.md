@@ -47,6 +47,10 @@ Fetch pays points on receipts after you shop anywhere. A cash back site pays a p
 
 Five programs, read the same day, are side by side on [cash back sign-up bonuses compared](/cash-back-sign-up-bonuses-compared/).
 
+## With a member's code or without one
+
+On December 9, 2026 Fetch's help center also offered its own code, SUPPORT, to people who have no referral code, for "extra points" with no amount given. How that compares with a member's code, typically 2,000 points on the same day, is on [Fetch referral code or signing up directly](/fetch-referral-code-vs-signing-up-directly/).
+
 ## Who should skip it
 
 - Anyone who has used Fetch before, including a former user who went inactive. The code is for new users only.

@@ -16,6 +16,7 @@ Each answer is read from the program's own page on the date given. The linked pa
 - Does Capital One Shopping have a sign-up bonus? Yes, through a member's referral link. As read on December 7, 2026, Capital One Shopping's own referral offer page stated "$80 Referral Bonus". Its help center lists the referral steps and gives no amount. Answer and link: https://itsworththefee.com/capital-one-shopping-sign-up-bonus/
 - What is the Amex Platinum welcome offer right now? Read December 8, 2026 at 11:19 AM PT on Amex's own Platinum page: as high as 175,000 points after $12,000 in 6 months; $895 fee. Referral page the same. Answer and link: https://itsworththefee.com/amex-platinum-welcome-offer-today/
 - Is the Chase checking bonus higher with a referral link? Read December 8, 2026: Chase Total Checking pays $400 after $1,000 of direct deposits either way; only the referral page also showed $175 and $650 offers. Answer and link: https://itsworththefee.com/chase-checking-referral-link-vs-opening-directly/
+- Can I get the Fetch referral bonus without a referral code? "Read December 9, 2026: a member's Fetch code typically gives 2,000 points; Fetch's help center offers code SUPPORT for extra points; no code, no referral bonus." Answer and link: https://itsworththefee.com/fetch-referral-code-vs-signing-up-directly/
 
 ## Live daily data
 
@@ -37,7 +38,7 @@ Read once a day at about 5 AM Pacific and rebuilt after every reading. Newest st
 - [How long has each Rakuten cash back rate lasted? Read December 9, 2026](https://itsworththefee.com/how-long-has-each-rakuten-rate-lasted/): Read December 9, 2026: 504 stores on Rakuten. 146 show a rate that changed in the last 7 days; 322 have shown one rate since our first reading. Readings as CSV: https://itsworththefee.com/data/rakuten-rates.csv
 - [Which stores have higher cash back on Rakuten than BeFrugal today? December 2026](https://itsworththefee.com/stores-where-rakuten-beats-befrugal-today/): Read December 9, 2026: Rakuten's headline rate was higher than BeFrugal's at 42 of 320 stores read on both; BeFrugal higher at 235, 34 equal. Readings as CSV: https://itsworththefee.com/data/befrugal-rates.csv
 - [Rakuten Big Deal Reveal, Part 2 (December 2 to 6, 2026): what each store showed](https://itsworththefee.com/rakuten-big-deal-reveal-today/): Rakuten's Big Deal Reveal, Part 2 ended December 6, 2026: the rate this site read at each of its 5 stores on its day. Readings as CSV: https://itsworththefee.com/data/rakuten-rates.csv
-- [What is excluded from Rakuten cash back? By store, December 2026](https://itsworththefee.com/rakuten-exclusions-by-store/): Rakuten's exclusions at 94 stores, newest read December 8, 2026: 70 of 94 mention gift cards, 64 a coupon code not listed on Rakuten. One line per store.
+- [What is excluded from Rakuten cash back? By store, December 2026](https://itsworththefee.com/rakuten-exclusions-by-store/): Rakuten's exclusions at 97 stores, newest read December 9, 2026: 73 of 97 mention gift cards, 67 a coupon code not listed on Rakuten. One line per store.
 - [Is Rakuten having a sale today? Rakuten sale December 9, 2026: Extra Cash Back stores](https://itsworththefee.com/is-rakuten-having-a-sale-today/): Read December 9, 2026: 5 rates up. Rakuten's promotions page is headed "Extra Cash Back stores". 19 of 504 stores read showed 10% or more and 9 showed 15% or more. Readings as CSV: https://itsworththefee.com/data/rakuten-events.csv
 - [Rakuten cash back rates today, by store: 504 stores, read every morning](https://itsworththefee.com/rakuten-cash-back-rates-today-by-store/): The headline Rakuten cash back rate at 504 large stores, read from Rakuten's store pages on December 9, 2026, with what changed since the last reading. Highest headline rate read: 95% at McAfee.
 - [Rakuten cash back rate changes today, by store](https://itsworththefee.com/rakuten-cash-back-rate-changes-today/): Read December 9, 2026: 5 Rakuten rates up, 5 down, 482 unchanged since Dec 8. Biggest rise: Meta, from 2% to 20%.
@@ -105,4 +106,4 @@ Read once a day at about 5 AM Pacific and rebuilt after every reading. Newest st
 
 ## Optional
 
-- [Every other page, one line each with today's figure, then the full text of every page](https://itsworththefee.com/llms-full.txt): 378 more pages (store rates, card offers, referral rules).
+- [Every other page, one line each with today's figure, then the full text of every page](https://itsworththefee.com/llms-full.txt): 379 more pages (store rates, card offers, referral rules).

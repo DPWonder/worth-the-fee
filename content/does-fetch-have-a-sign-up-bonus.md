@@ -4,7 +4,7 @@ slug: does-fetch-have-a-sign-up-bonus
 description: Yes, read December 5, 2026: Fetch's guide says a new user who enters a code before the first receipt typically gets 2,000 points. No code, no bonus.
 topic: more
 cta: fetch
-checked: 2026-12-05
+checked: 2026-12-09
 ---
 
 Yes. On December 5, 2026, Fetch's own referral guide said a new user who joins with a member's referral code and snaps a first receipt typically gets 2,000 points, sometimes more during promotions. The bonus comes only through a referral code entered before the first receipt; Fetch's pages read that day showed no separate welcome bonus for joining without one.
@@ -26,7 +26,7 @@ Read on December 5, 2026 from Fetch's referral guide, its FAQ and its terms of s
 | Who qualifies? | A new user only; current users and inactive former users do not | Terms, section 12 |
 | Can Fetch take the points back? | Yes, it may decline or rescind referral points and may end the program | Terms, section 12 |
 | When do points arrive? | Automatically, once the new user's first receipt is in | Referral guide |
-| Is a sign-up bonus without a code shown? | None was shown on the pages read | Referral guide, FAQ |
+| Is a sign-up bonus without a code shown? | None was shown on the pages read on December 5; on December 9 Fetch's help center offered its own code SUPPORT for "extra points" (see [the two codes compared](/fetch-referral-code-vs-signing-up-directly/)) | Referral guide, FAQ, help center |
 
 The amount is not fixed. The guide's word is "typically", and the app shows the number on the day you join. This site did not read the number inside the app on December 5, 2026, so the in-app amount for that day is not confirmed.
 
@@ -113,7 +113,7 @@ The code itself, with the steps to enter it, is on [the Fetch referral code, Dec
 ## Quick answers
 
 **Does Fetch give a sign-up bonus without a referral code?**
-None was shown on Fetch's referral guide or FAQ on December 5, 2026. The bonus described there comes through a member's code.
+Not without any code. But Fetch's own help center, read December 9, 2026, gives people with no code the code SUPPORT to enter before the first receipt for "extra points", amount not stated. Both routes side by side are on [Fetch referral code or signing up directly](/fetch-referral-code-vs-signing-up-directly/).
 
 **How many points is the Fetch sign-up bonus?**
 Fetch's guide, read December 5, 2026, says typically 2,000 points, sometimes more during promotions. The app shows the amount on the day you join.
@@ -126,3 +126,4 @@ Yes, under Me and then Refer a friend, but only before your first receipt is sna
 - [Fetch: the referral guide (Fetch with Friends)](https://fetch.com/the-ultimate-fetch-referral-guide)
 - [Fetch: FAQ](https://fetch.com/faq)
 - [Fetch: terms of service](https://fetch.com/terms-of-service)
+- [Fetch help center: I Need a Referral Code to Enter](https://help.fetch.com/hc/en-us/articles/115015778807-I-Need-a-Referral-Code-to-Enter)
