@@ -1,13 +1,13 @@
 # Rakuten Academy Sports cash back: does it work, and what is excluded?
 
 Source: https://itsworththefee.com/rakuten-academy-sports-cash-back-how-it-works/
-Rate read from Rakuten: 2026-12-08
-Facts checked: 2026-12-07
+Rate read from Rakuten: 2026-12-09
+Facts checked: 2026-12-08
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On December 8, 2026, Rakuten's page for Academy Sports showed 2% cash back (2 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the lowest of our 14 daily readings since Nov 25). BeFrugal's page for Academy Sports showed 7% cash back the same morning.
+On December 9, 2026, Rakuten's page for Academy Sports showed 2% cash back (2 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the lowest of our 15 daily readings since Nov 25). BeFrugal's page for Academy Sports showed 7% cash back the same morning.
 
-Yes, but only on part of the store. On Monday, December 7, 2026, Rakuten's Academy Sports & Outdoors page showed 10% cash back, up from 6% on December 5 and 6 and 2% on December 2 to 4. On November 25, 2026, it showed 2%, with no raised rate. Clearance and sale items, Hot Deals, firearms, ammunition and gift cards earn nothing.
+Yes, but only on part of the store. On Tuesday, December 8, 2026, Rakuten's Academy Sports & Outdoors page showed 2% cash back, down from 10% on December 7. On November 25, 2026, it showed 2%, with no raised rate. Clearance and sale items, Hot Deals, firearms, ammunition and gift cards earn nothing.
 
 This page is information, not financial advice. Rates change daily, so check the store page on Rakuten on the day you buy. For this morning's headline rate at other stores, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
@@ -79,7 +79,7 @@ The posting line says cash back is added to the Rakuten account "tomorrow". Paym
 ## Quick answers
 
 **What rate does Rakuten pay at Academy Sports?**
-10% on December 7, 2026, up from 6% on December 5 and 6. It was 2% on November 25, with no raised rate shown. Rates change daily.
+2% on December 8, 2026, down from 10% on December 7. It was 2% on November 25, with no raised rate shown. Rates change daily.
 
 **Do sale items earn cash back at Academy?**
 The terms say no. Clearance items, sale items and Hot Deals are excluded.

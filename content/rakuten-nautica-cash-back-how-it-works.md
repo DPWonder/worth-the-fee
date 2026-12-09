@@ -1,13 +1,13 @@
 ---
 title: "Rakuten Nautica cash back: the rate today and what is excluded"
 slug: rakuten-nautica-cash-back-how-it-works
-description: "Read December 7, 2026: Rakuten's Nautica page shows 10%, up from 4% on December 4 to 6 and 2% on December 3. Only resale and bulk orders are excluded."
+description: "Read December 8, 2026: Rakuten's Nautica page shows 4%, down from 10% on December 7. Only resale and bulk orders are excluded."
 topic: rakuten
 cta: rakuten
-checked: 2026-12-07
+checked: 2026-12-08
 ---
 
-On Monday, December 7, 2026, Rakuten's Nautica page showed 10% cash back, up from 4% on December 4 to 6 and 2% on December 3. On December 4, 2026, the 4% was marked "was 2%", twice the 2% that a dozen other clothing brands this site reads showed the same morning. The only exclusion it lists is orders Nautica treats as resale or bulk orders, and the page says cash back is added to the Rakuten account the next day.
+On Tuesday, December 8, 2026, Rakuten's Nautica page showed 4% cash back, down from 10% on December 7. On December 4, 2026, the 4% was marked "was 2%", twice the 2% that a dozen other clothing brands this site reads showed the same morning. The only exclusion it lists is orders Nautica treats as resale or bulk orders, and the page says cash back is added to the Rakuten account the next day.
 
 This page is information, not financial advice. Rates change daily, so check Nautica's page on Rakuten when you buy. For this morning's rate at every store this site reads, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/), for clothing stores only see [Rakuten clothing cash back today](/rakuten-clothing-cash-back-today/), and for raised rates see [is Rakuten having a sale today](/is-rakuten-having-a-sale-today/).
 
@@ -125,7 +125,7 @@ The full test is on [what counts as a qualifying purchase](/rakuten-bonus-qualif
 ## Quick answers
 
 **What is Rakuten's Nautica rate today?**
-10% on December 7, 2026, up from 4% on December 4 to 6, when it was marked "was 2%". It read 2% on December 3.
+4% on December 8, 2026, down from 10% on December 7. On December 4 to 6 it read 4%, marked "was 2%", and on December 3 it read 2%.
 
 **What does not earn cash back at Nautica?**
 Rakuten's page lists only orders Nautica deems resale or bulk orders.

@@ -1,15 +1,15 @@
 # Rakuten Apple cash back: is Apple on Rakuten, and what is excluded?
 
 Source: https://itsworththefee.com/rakuten-apple-cash-back-how-it-works/
-Rate read from Rakuten: 2026-12-08
+Rate read from Rakuten: 2026-12-09
 Facts checked: 2026-12-07
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On December 8, 2026, Rakuten's page for Apple showed 2% cash back (2 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the same on all 15 days we read it since Nov 24). BeFrugal's page for Apple showed no cash back the same morning.
+On December 9, 2026, Rakuten's page for Apple showed 2% cash back (2 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the same on all 16 days we read it since Nov 24). BeFrugal's page for Apple showed no cash back the same morning.
 
 Yes, Apple is on Rakuten: 2% cash back on Monday, December 7, 2026, the same as on all 14 mornings this site has read it since November 24, and only on accessories, Apple Refurbished products, AppleCare+ and Beats (terms read December 2). A new iPhone, Mac, iPad, Apple Watch or AirPods earns nothing.
 
-This page is information, not financial advice. Rates change daily, so check Apple's page on Rakuten on the day you buy. For this morning's rates at every store this site reads, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/), and for electronics stores only, [Rakuten electronics cash back today](/rakuten-electronics-cash-back-today/).
+This page is information, not financial advice. Rates change daily, so check Apple's page on Rakuten on the day you buy. For this morning's rates at every store this site reads, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/), and for electronics stores only, [Rakuten electronics cash back today](/rakuten-electronics-cash-back-today/). On December 8, 2026, the three sites this site reads each morning showed Apple at 2% on Rakuten, 0.5% on Capital One Shopping and no cash back on BeFrugal; every store side by side is on [which cash back site pays most today](/which-cash-back-site-pays-most-today/).
 
 For a new Rakuten member, the joining offer is separate from Apple's rate: when checked on December 1, 2026, Rakuten's referral offer was a $50 bonus after joining and spending $50 on qualifying purchases within 90 days, and Rakuten's terms give December 31, 2026 as the last day to join on this offer.
 

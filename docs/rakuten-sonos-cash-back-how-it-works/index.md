@@ -1,11 +1,11 @@
 # Rakuten Sonos cash back: does it work, and what is excluded?
 
 Source: https://itsworththefee.com/rakuten-sonos-cash-back-how-it-works/
-Rate read from Rakuten: 2026-12-08
+Rate read from Rakuten: 2026-12-09
 Facts checked: 2026-12-07
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On December 8, 2026, Rakuten's page for Sonos showed 2% cash back (2 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the lowest of our 15 daily readings since Nov 24). BeFrugal's page for Sonos showed no cash back the same morning.
+On December 9, 2026, Rakuten's page for Sonos showed 2% cash back (2 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the lowest of our 16 daily readings since Nov 24). BeFrugal's page for Sonos showed no cash back the same morning.
 
 Yes, Rakuten pays cash back at Sonos. On Monday, December 7, 2026, Rakuten's Sonos page showed 2% cash back, after 6% on December 2 and 4% on December 3 and 4. Gift cards, dealer orders and orders deemed for reselling earn nothing, and a coupon code not listed on Rakuten voids the cash back.
 

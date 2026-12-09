@@ -1,15 +1,16 @@
 # Rakuten Bass Pro Shops cash back today: 3%
 
 Source: https://itsworththefee.com/rakuten-bass-pro-shops-cash-back-how-it-works/
-Rates read: 2026-12-08
+Rates read: 2026-12-09
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On December 8, 2026, Rakuten's page for Bass Pro Shops showed 3% cash back. Rakuten's terms on that page, read December 5, 2026, say gift cards, firearms and ammunition, boating centers, resorts and business orders earn nothing. That is the lowest of our 6 daily readings since Dec 3; the highest was 9%, last seen Dec 6.
+On December 9, 2026, Rakuten's page for Bass Pro Shops showed 3% cash back. Rakuten's terms on that page, read December 5, 2026, say gift cards, firearms and ammunition, boating centers, resorts and business orders earn nothing. That is the lowest of our 7 daily readings since Dec 3; the highest was 9%, last seen Dec 6.
 
 ## Every reading of Bass Pro Shops
 
 | Day read | Headline rate |
 |---|---|
+| 2026-12-09 | 3% |
 | 2026-12-08 | 3% |
 | 2026-12-07 | 3% |
 | 2026-12-06 | 9% |
@@ -29,13 +30,13 @@ Read 2026-12-05.
 ## Quick answers
 
 **What is the Rakuten cash back rate at Bass Pro Shops today?**
-On December 8, 2026, Rakuten's page for Bass Pro Shops showed 3% cash back. Rakuten's terms on that page, read December 5, 2026, say gift cards, firearms and ammunition, boating centers, resorts and business orders earn nothing. That is the lowest of our 6 daily readings since Dec 3; the highest was 9%, last seen Dec 6.
+On December 9, 2026, Rakuten's page for Bass Pro Shops showed 3% cash back. Rakuten's terms on that page, read December 5, 2026, say gift cards, firearms and ammunition, boating centers, resorts and business orders earn nothing. That is the lowest of our 7 daily readings since Dec 3; the highest was 9%, last seen Dec 6.
 
 **What is the highest Rakuten rate Bass Pro Shops has shown?**
-The highest of our 6 daily readings since December 3, 2026 is 9% cash back, last seen December 6, 2026. The lowest is 3% cash back, last seen December 8, 2026.
+The highest of our 7 daily readings since December 3, 2026 is 9% cash back, last seen December 6, 2026. The lowest is 3% cash back, last seen December 9, 2026.
 
 **How often does the Rakuten rate at Bass Pro Shops change?**
-In 6 daily readings since December 3, 2026, the headline changed 2 times. It has shown 3% cash back since December 7, 2026.
+In 7 daily readings since December 3, 2026, the headline changed 2 times. It has shown 3% cash back since December 7, 2026.
 
 **What is excluded from Rakuten cash back at Bass Pro Shops?**
 As read on December 5, 2026 from the terms on Rakuten's page for Bass Pro Shops: Gift cards and the part of an order paid with rewards earn nothing. Firearms, guns and ammunition earn nothing. Boating Centers products, Tracker Off Road, and Bass Pro resorts, hotels and restaurants earn nothing. Business orders and orders for resale or commercial use earn nothing.

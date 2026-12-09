@@ -1,13 +1,13 @@
 ---
 title: Rakuten Academy Sports cash back: does it work, and what is excluded?
 slug: rakuten-academy-sports-cash-back-how-it-works
-description: 10% on December 7, 2026, up from 6% on December 5 and 6. Clearance and sale items, Hot Deals, firearms, ammunition and gift cards earn nothing.
+description: 2% on December 8, 2026, down from 10% on December 7. Clearance and sale items, Hot Deals, firearms, ammunition and gift cards earn nothing.
 topic: rakuten
 cta: rakuten
-checked: 2026-12-07
+checked: 2026-12-08
 ---
 
-Yes, but only on part of the store. On Monday, December 7, 2026, Rakuten's Academy Sports & Outdoors page showed 10% cash back, up from 6% on December 5 and 6 and 2% on December 2 to 4. On November 25, 2026, it showed 2%, with no raised rate. Clearance and sale items, Hot Deals, firearms, ammunition and gift cards earn nothing.
+Yes, but only on part of the store. On Tuesday, December 8, 2026, Rakuten's Academy Sports & Outdoors page showed 2% cash back, down from 10% on December 7. On November 25, 2026, it showed 2%, with no raised rate. Clearance and sale items, Hot Deals, firearms, ammunition and gift cards earn nothing.
 
 This page is information, not financial advice. Rates change daily, so check the store page on Rakuten on the day you buy. For this morning's headline rate at other stores, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
@@ -79,7 +79,7 @@ The posting line says cash back is added to the Rakuten account "tomorrow". Paym
 ## Quick answers
 
 **What rate does Rakuten pay at Academy Sports?**
-10% on December 7, 2026, up from 6% on December 5 and 6. It was 2% on November 25, with no raised rate shown. Rates change daily.
+2% on December 8, 2026, down from 10% on December 7. It was 2% on November 25, with no raised rate shown. Rates change daily.
 
 **Do sale items earn cash back at Academy?**
 The terms say no. Clearance items, sale items and Hot Deals are excluded.

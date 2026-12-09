@@ -1,13 +1,13 @@
 # Rakuten PetSmart cash back: does it work, and what is excluded?
 
 Source: https://itsworththefee.com/rakuten-petsmart-cash-back-how-it-works/
-Rate read from Rakuten: 2026-12-08
-Facts checked: 2026-12-07
+Rate read from Rakuten: 2026-12-09
+Facts checked: 2026-12-08
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On December 8, 2026, Rakuten's page for PetSmart showed 2% cash back (2 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the lowest of our 15 daily readings since Nov 24). BeFrugal's page for PetSmart showed 7% cash back the same morning.
+On December 9, 2026, Rakuten's page for PetSmart showed 2% cash back (2 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the lowest of our 16 daily readings since Nov 24). BeFrugal's page for PetSmart showed 7% cash back the same morning.
 
-Yes. On Monday, December 7, 2026, Rakuten's PetSmart page showed 10% cash back, down from 15% on December 4 to 6. On November 24, 2026, it also showed 10%, raised from a usual 2%. Pharmacy items, veterinary care, adoption services, gift cards and every Autoship order after the first earn nothing.
+Yes. On Tuesday, December 8, 2026, Rakuten's PetSmart page showed 2% cash back, down from 10% on December 7. On November 24, 2026, it also showed 10%, raised from a usual 2%. Pharmacy items, veterinary care, adoption services, gift cards and every Autoship order after the first earn nothing.
 
 This page is information, not financial advice. Rates change daily, so check the store page on Rakuten on the day you buy. For this morning's headline rate here and at other stores, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
@@ -97,7 +97,7 @@ The posting line on the page says cash back is added to the Rakuten account with
 ## Quick answers
 
 **What rate does Rakuten pay at PetSmart?**
-10% on December 7, 2026, down from 15% on December 4 to 6. It was also 10% on November 24, against a usual 2%. Rates change daily.
+2% on December 8, 2026, down from 10% on December 7. It was also 10% on November 24, against a usual 2%. Rates change daily.
 
 **Do PetSmart Autoship orders earn cash back?**
 The first Autoship order does. Later Autoship orders do not.

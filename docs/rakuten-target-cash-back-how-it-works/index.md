@@ -1,11 +1,11 @@
 # Rakuten Target cash back: does it work, and what is excluded?
 
 Source: https://itsworththefee.com/rakuten-target-cash-back-how-it-works/
-Rate read from Rakuten: 2026-12-08
+Rate read from Rakuten: 2026-12-09
 Facts checked: 2026-12-07
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On December 8, 2026, Rakuten's page for Target showed 1% cash back (1 Membership Rewards point per dollar if your Rakuten account is set to Amex points; the same on all 15 days we read it since Nov 24). BeFrugal's page for Target showed 0.1% cash back the same morning.
+On December 9, 2026, Rakuten's page for Target showed 1% cash back (1 Membership Rewards point per dollar if your Rakuten account is set to Amex points; the same on all 16 days we read it since Nov 24). BeFrugal's page for Target showed 0.1% cash back the same morning.
 
 On Monday, December 7, 2026, Rakuten showed 1% cash back at Target, the same rate as on every morning since November 24, Black Friday and Cyber Monday included. The 1% applies only to listed departments such as apparel, home, furniture, kitchen and beauty. Grocery, electronics, toys, gift cards and Drive Up orders earn nothing.
 

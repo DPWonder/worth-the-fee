@@ -1,13 +1,13 @@
 ---
 title: "Rakuten Crocs cash back: does it work, and what is excluded?"
 slug: rakuten-crocs-cash-back-how-it-works
-description: 10% on December 7, 2026, up from 3% on December 2 to 6. US site only; orders judged to be for resale and gift card redemptions earn nothing.
+description: 3% on December 8, 2026, down from 10% on December 7. US site only; orders judged to be for resale and gift card redemptions earn nothing.
 topic: rakuten
 cta: rakuten
-checked: 2026-12-07
+checked: 2026-12-08
 ---
 
-Yes, Rakuten pays cash back at Crocs. On Monday, December 7, 2026, Rakuten's Crocs page showed 10% cash back, up from 3% on December 2 to 6. On November 25, 2026, it showed 9%, marked "was 3%". The offer covers the crocs.com US site only, and orders judged to be for reselling, along with anything paid for by redeeming a gift card, earn nothing.
+Yes, Rakuten pays cash back at Crocs. On Tuesday, December 8, 2026, Rakuten's Crocs page showed 3% cash back, down from 10% on December 7. On November 25, 2026, it showed 9%, marked "was 3%". The offer covers the crocs.com US site only, and orders judged to be for reselling, along with anything paid for by redeeming a gift card, earn nothing.
 
 This page is information, not financial advice. Rates change daily, so check the store page on Rakuten on the day you buy. For this morning's headline rate at other stores, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
@@ -90,7 +90,7 @@ The posting line says cash back is added to the Rakuten account "today". Rakuten
 ## Quick answers
 
 **What rate does Rakuten pay at Crocs?**
-10% on December 7, 2026, up from 3% on December 2 to 6. It was 9% on November 25, marked "was 3%". Rates change daily.
+3% on December 8, 2026, down from 10% on December 7. It was 9% on November 25, marked "was 3%". Rates change daily.
 
 **Do Crocs gift cards earn cash back?**
 Buying one does, according to the terms. Paying with one does not.

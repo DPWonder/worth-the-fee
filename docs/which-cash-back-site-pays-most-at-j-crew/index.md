@@ -1,12 +1,12 @@
 # Which cash back site pays most at J.Crew today?
 
 Source: https://itsworththefee.com/which-cash-back-site-pays-most-at-j-crew/
-Rates read: 2026-12-08
+Rates read: 2026-12-09
 Publisher: Worth the Fee (independent; this page carries disclosed referral links)
 
-On December 8, 2026, BeFrugal showed the highest headline rate at J.Crew, 8.1% against 2% on Rakuten and 1% on Capital One Shopping.
+On December 9, 2026, BeFrugal showed the highest headline rate at J.Crew, 8.1% against 2% on Rakuten and 1% on Capital One Shopping.
 
-| Site | J.Crew, 2026-12-08 |
+| Site | J.Crew, 2026-12-09 |
 |---|---|
 | Rakuten | 2% |
 | BeFrugal | 8.1% |
@@ -16,7 +16,7 @@ This page is information, not financial advice.
 
 ## Which cash back site pays the most at J.Crew today?
 
-On December 8, 2026, BeFrugal showed the highest headline rate at J.Crew, 8.1% against 2% on Rakuten and 1% on Capital One Shopping.
+On December 9, 2026, BeFrugal showed the highest headline rate at J.Crew, 8.1% against 2% on Rakuten and 1% on Capital One Shopping.
 
 ## Do the three sites pay in the same form?
 
@@ -24,5 +24,5 @@ Rakuten pays cash back by check or PayPal, or as Amex or Bilt points. BeFrugal p
 
 ## Is the J.Crew rate the same on every item?
 
-Each site states its own exclusions on its J.Crew page, and a rate can change within a day. These are the headline rates read once on December 8, 2026; the rate a site shows when you activate is the one that counts.
+Each site states its own exclusions on its J.Crew page, and a rate can change within a day. These are the headline rates read once on December 9, 2026; the rate a site shows when you activate is the one that counts.
 

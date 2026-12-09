@@ -1,12 +1,12 @@
 # Which cash back site pays most at Teleflora today?
 
 Source: https://itsworththefee.com/which-cash-back-site-pays-most-at-teleflora/
-Rates read: 2026-12-08
+Rates read: 2026-12-09
 Publisher: Worth the Fee (independent; this page carries disclosed referral links)
 
-On December 8, 2026, Rakuten showed the highest headline rate at Teleflora, 22% against up to 14% on BeFrugal and 3% on Capital One Shopping.
+On December 9, 2026, Rakuten showed the highest headline rate at Teleflora, 22% against up to 14% on BeFrugal and 3% on Capital One Shopping.
 
-| Site | Teleflora, 2026-12-08 |
+| Site | Teleflora, 2026-12-09 |
 |---|---|
 | Rakuten | 22% |
 | BeFrugal | Up to 14% |
@@ -16,7 +16,7 @@ This page is information, not financial advice.
 
 ## Which cash back site pays the most at Teleflora today?
 
-On December 8, 2026, Rakuten showed the highest headline rate at Teleflora, 22% against up to 14% on BeFrugal and 3% on Capital One Shopping.
+On December 9, 2026, Rakuten showed the highest headline rate at Teleflora, 22% against up to 14% on BeFrugal and 3% on Capital One Shopping.
 
 ## Do the three sites pay in the same form?
 
@@ -24,5 +24,5 @@ Rakuten pays cash back by check or PayPal, or as Amex or Bilt points. BeFrugal p
 
 ## Is the Teleflora rate the same on every item?
 
-Each site states its own exclusions on its Teleflora page, and a rate can change within a day. These are the headline rates read once on December 8, 2026; the rate a site shows when you activate is the one that counts.
+Each site states its own exclusions on its Teleflora page, and a rate can change within a day. These are the headline rates read once on December 9, 2026; the rate a site shows when you activate is the one that counts.
 

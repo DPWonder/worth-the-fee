@@ -1,16 +1,17 @@
 # Stores at their highest Rakuten rate today, December 2026
 
 Source: https://itsworththefee.com/rakuten-stores-at-highest-rate-today/
-Rates read: 2026-12-08
+Rates read: 2026-12-09
 Publisher: Worth the Fee (independent; this page ends with a disclosed referral link)
 
-On December 8, 2026, 14 of 490 stores we read daily showed their highest Rakuten rate since Nov 24, 162 were below it and 314 never moved. "Highest" means the highest of our own daily readings since November 24, 2026, not the highest ever.
+On December 9, 2026, 15 of 490 stores we read daily showed their highest Rakuten rate since Nov 24, 162 were below it and 313 never moved. "Highest" means the highest of our own daily readings since November 24, 2026, not the highest ever.
 
-## At their highest reading on December 8, 2026
+## At their highest reading on December 9, 2026
 
 | Store | Rate | Lowest reading |
 |---|---|---|
 | McAfee | 95% | 30% |
+| Meta | 20% | 2% |
 | AliExpress | 18% | 2% |
 | Sixt | 12% | 4% |
 | EyeBuyDirect | Up to 10% | Up to 5% |
@@ -32,22 +33,21 @@ On December 8, 2026, 14 of 490 stores we read daily showed their highest Rakuten
 | NordVPN | 20% | 100% (Dec 7) |
 | FTD | 15% | 20% (Dec 7) |
 | ProFlowers | 15% | 20% (Dec 7) |
+| Dyson | 12% | 20% (Nov 30) |
 | Adidas | Up to 10% | Up to 15% (Nov 30) |
-| Bloomingdale's | 10% | 15% (Nov 30) |
-| Dyson | 10% | 20% (Nov 30) |
 | Kate Spade | 10% | 20% (Dec 1) |
-| Men's Wearhouse | 10% | 20% (Nov 30) |
 | Michael Kors | 10% | 15% (Nov 30) |
 | Under Armour | 10% | 20% (Dec 3) |
 | Viator | 10% | 15% (Nov 30) |
 | Dermstore | 9% | 20% (Nov 30) |
+| Dick's Sporting Goods | 9% | 12% (Nov 27) |
 | Finish Line | 8% | 15% (Nov 30) |
 | MAC Cosmetics | 8% | 15% (Nov 30) |
 | Oakley | Up to 8% | Up to 25% (Nov 30) |
 | Office Depot | Up to 8% | Up to 15% (Nov 30) |
 | Priceline | Up to 8% | Up to 10% (Dec 1) |
 | Sunglass Hut | Up to 8% | Up to 15% (Nov 30) |
-| Best Buy | Up to 6% | Up to 8% (Nov 24) |
+| Best Buy | Up to 7.5% | Up to 8% (Nov 24) |
 | Expedia | Up to 6% | Up to 15% (Nov 30) |
 | Foot Locker | 6% | 15% (Nov 30) |
 | Hotels.com | Up to 6% | Up to 15% (Nov 30) |
@@ -55,12 +55,10 @@ On December 8, 2026, 14 of 490 stores we read daily showed their highest Rakuten
 | IHG | 6% | 15% (Nov 30) |
 | Kids Foot Locker | 6% | 10% (Dec 7) |
 | Macy's | 6% | 15% (Nov 30) |
-| Tory Burch | 6% | 15% (Nov 30) |
 | Vrbo | 6% | Up to 15% (Nov 30) |
 | Woot | Up to 6% | Up to 12% (Dec 6) |
 | Brilliant Earth | Up to 5% | Up to 10% (Dec 2) |
 | e.l.f. Cosmetics | 5% | 10% (Dec 6) |
-| Estee Lauder | 5% | 15% (Nov 30) |
 | LG | 5% | 10% (Dec 7) |
 | Nectar | 5% | 10% (Dec 7) |
 | StubHub | 5% | 7% (Nov 25) |
@@ -74,7 +72,6 @@ On December 8, 2026, 14 of 490 stores we read daily showed their highest Rakuten
 | Mattress Firm | Up to 4% | Up to 10% (Dec 7) |
 | Mixbook | 4% | 12% (Dec 6) |
 | Nautica | 4% | 10% (Dec 7) |
-| Nike | 4% | 10% (Dec 1) |
 | Omaha Steaks | 4% | 10% (Dec 7) |
 | Philips Home Appliances | 4% | 6% (Dec 5) |
 | Ray-Ban | Up to 4% | Up to 25% (Nov 30) |
@@ -90,6 +87,7 @@ On December 8, 2026, 14 of 490 stores we read daily showed their highest Rakuten
 | Champs Sports | 3% | 15% (Nov 30) |
 | Crocs | 3% | 15% (Nov 30) |
 | CVS | 3% | 12% (Nov 29) |
+| Estee Lauder | 3% | 15% (Nov 30) |
 | Hey Dude | 3% | 10% (Dec 7) |
 | Hoka | 3% | 15% (Nov 30) |
 | JD Sports | 3% | 15% (Nov 30) |
@@ -97,6 +95,7 @@ On December 8, 2026, 14 of 490 stores we read daily showed their highest Rakuten
 | New Balance | 3% | 15% (Nov 30) |
 | Puma | 3% | 15% (Nov 30) |
 | Ross-Simons | 3% | 5% (Dec 4) |
+| Samsung | Up to 3% | Up to 6% (Dec 6) |
 | Shein | 3% | 15% (Nov 30) |
 | Skechers | 3% | 20% (Nov 30) |
 | Sperry | 3% | 4% (Dec 3) |
@@ -105,6 +104,7 @@ On December 8, 2026, 14 of 490 stores we read daily showed their highest Rakuten
 | Glossier | 2.5% | 15% (Nov 30) |
 | Godiva | 2.5% | 10% (Dec 7) |
 | LEGO | Up to 2.5% | Up to 20% (Dec 4) |
+| Men's Wearhouse | 2.5% | 20% (Nov 30) |
 | 1-800-Flowers | 2% | 5% (Dec 3) |
 | Academy Sports | 2% | 15% (Nov 30) |
 | Ace Hardware | Up to 2% | 15% (Nov 30) |
@@ -115,6 +115,7 @@ On December 8, 2026, 14 of 490 stores we read daily showed their highest Rakuten
 | Belk | 2% | 15% (Nov 30) |
 | Bergdorf Goodman | 2% | Up to 15% (Dec 7) |
 | Birkenstock | 2% | 10% (Dec 7) |
+| Bloomingdale's | 2% | 15% (Nov 30) |
 | Bluemercury | 2% | 15% (Nov 30) |
 | Brooks Brothers | 2% | 15% (Nov 30) |
 | Brooks Running | 2% | 10% (Dec 7) |
@@ -123,7 +124,6 @@ On December 8, 2026, 14 of 490 stores we read daily showed their highest Rakuten
 | Clinique | 2% | 15% (Nov 30) |
 | Cole Haan | 2% | 15% (Nov 30) |
 | Columbia | 2% | 22% (Dec 5) |
-| Dick's Sporting Goods | 2% | 12% (Nov 27) |
 | Disney Store | 2% | 15% (Nov 30) |
 | DKNY | 2% | 7.5% (Dec 5) |
 | Dollar Tree | 2% | 3.5% (Dec 4) |
@@ -158,6 +158,7 @@ On December 8, 2026, 14 of 490 stores we read daily showed their highest Rakuten
 | Minted | 2% | 10% (Dec 7) |
 | NARS | 2% | 4% (Dec 6) |
 | Neiman Marcus | 2% | Up to 20% (Dec 2) |
+| Nike | 2% | 10% (Dec 1) |
 | Old Navy | 2% | 15% (Nov 30) |
 | Origins | 2% | 10% (Dec 7) |
 | P.C. Richard & Son | 2% | 6% (Dec 6) |
@@ -169,7 +170,6 @@ On December 8, 2026, 14 of 490 stores we read daily showed their highest Rakuten
 | Saatva | 2% | 10% (Dec 7) |
 | Saks Fifth Avenue | 2% | 15% (Nov 30) |
 | Sam's Club | 2% | Up to 15% (Nov 30) |
-| Samsung | Up to 2% | Up to 6% (Dec 6) |
 | Snapfish | 2% | 10% (Dec 7) |
 | Soma | 2% | 10% (Dec 7) |
 | Sonos | 2% | 12% (Nov 29) |
@@ -179,6 +179,7 @@ On December 8, 2026, 14 of 490 stores we read daily showed their highest Rakuten
 | Timberland | 2% | 15% (Nov 30) |
 | Tommy Bahama | 2% | 6% (Dec 6) |
 | Torrid | 2% | 15% (Nov 30) |
+| Tory Burch | 2% | 15% (Nov 30) |
 | True Religion | 2% | 4% (Dec 3) |
 | UGG | 2% | 15% (Nov 30) |
 | Ulta | 2% | 15% (Nov 30) |
@@ -358,7 +359,6 @@ On December 8, 2026, 14 of 490 stores we read daily showed their highest Rakuten
 | Madewell | 2% |
 | Marc Jacobs | 2% |
 | Mejuri | 2% |
-| Meta | 2% |
 | MeUndies | 2% |
 | Monoprice | 2% |
 | Motorola | 2% |

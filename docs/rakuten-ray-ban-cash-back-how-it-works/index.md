@@ -1,13 +1,13 @@
 # Rakuten Ray-Ban cash back: does it work, and what is excluded?
 
 Source: https://itsworththefee.com/rakuten-ray-ban-cash-back-how-it-works/
-Rate read from Rakuten: 2026-12-08
-Facts checked: 2026-12-07
+Rate read from Rakuten: 2026-12-09
+Facts checked: 2026-12-08
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On December 8, 2026, Rakuten's page for Ray-Ban showed up to 4% cash back (up to 4 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the lowest of our 15 daily readings since Nov 24). BeFrugal's page for Ray-Ban showed up to 21% cash back the same morning.
+On December 9, 2026, Rakuten's page for Ray-Ban showed up to 4% cash back (up to 4 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the lowest of our 16 daily readings since Nov 24). BeFrugal's page for Ray-Ban showed up to 21% cash back the same morning.
 
-Yes. On Monday, December 7, 2026, Rakuten's Ray-Ban page showed up to 10% cash back, up from up to 4% on December 2 to 6. On November 25, 2026, it showed up to 12%, with a "was 4%" label: 12% on most items and 4% on Meta glasses. The one exclusion in the terms is gift cards, which earn nothing.
+Yes. On Tuesday, December 8, 2026, Rakuten's Ray-Ban page showed up to 4% cash back, down from up to 10% on December 7. On November 25, 2026, it showed up to 12%, with a "was 4%" label: 12% on most items and 4% on Meta glasses. The one exclusion in the terms is gift cards, which earn nothing.
 
 This page is information, not financial advice. Rates change daily, so check the store page on Rakuten on the day you buy. For this morning's headline rate at other stores, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
@@ -71,7 +71,7 @@ The posting line says cash back is added to the Rakuten account "tomorrow". Paym
 ## Quick answers
 
 **What rate does Rakuten pay at Ray-Ban?**
-Up to 10% on December 7, 2026, up from up to 4% on December 2 to 6. It was up to 12% on November 25, with a "was 4%" label. Rates change daily.
+Up to 4% on December 8, 2026, down from up to 10% on December 7. It was up to 12% on November 25, with a "was 4%" label. Rates change daily.
 
 **Do Ray-Ban Meta glasses earn the top rate?**
 No. Meta glasses were listed at 4%. All other non-excluded items were at 12%.

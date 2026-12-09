@@ -52,7 +52,7 @@ Rakuten separates two cases.
 
 **The order did not qualify**
 
-- The item, category or brand is excluded at that store.
+- The item, category or brand is excluded at that store. Each store's rate this morning is on [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/); a store showing no cash back that day pays nothing on any item.
 - You used a coupon code that Rakuten did not list.
 - The order was returned or canceled. A partial return is adjusted.
 - It was a gift card purchase. Most are excluded, and some stores exclude orders paid with a gift card.

@@ -1,13 +1,13 @@
 ---
 title: "Rakuten Finish Line cash back today: the rate and what is excluded"
 slug: rakuten-finish-line-cash-back-how-it-works
-description: 10% on December 7, 2026, up from 2% on December 5 and 6. Jordans, Dunks, white Air Force 1s, launches, app orders and gift cards earn nothing.
+description: 8% on December 8, 2026, down from 10% on December 7. Jordans, Dunks, white Air Force 1s, launches, app orders and gift cards earn nothing.
 topic: rakuten
 cta: rakuten
-checked: 2026-12-07
+checked: 2026-12-08
 ---
 
-On Monday, December 7, 2026, Rakuten's Finish Line page showed 10% cash back, up from 2% on December 5 and 6. On December 3, 2026, it showed 8%, marked "was 2%", the highest rate among the 19 shoe and sportswear stores this site reads apart from Under Armour's one-day 20%. Jordan shoes, Dunks, white-on-white Nike Air Force 1s, select launches, orders placed in the Finish Line app and gift cards earn nothing.
+On Tuesday, December 8, 2026, Rakuten's Finish Line page showed 8% cash back, down from 10% on December 7. On December 3, 2026, it showed 8%, marked "was 2%", the highest rate among the 19 shoe and sportswear stores this site reads apart from Under Armour's one-day 20%. Jordan shoes, Dunks, white-on-white Nike Air Force 1s, select launches, orders placed in the Finish Line app and gift cards earn nothing.
 
 This page is information, not financial advice. Rates change daily, so check Finish Line's page on Rakuten on the day you buy. For this morning's rate at every store this site reads, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
@@ -121,7 +121,7 @@ Joining costs nothing; the one fee in the terms is covered in [is Rakuten free](
 ## Quick answers
 
 **What rate does Rakuten pay at Finish Line?**
-10% on December 7, 2026, up from 2% on December 5 and 6. It was 8% on December 2 to 4, 15% on Cyber Monday and 10% on December 1.
+8% on December 8, 2026, down from 10% on December 7. It was 8% on December 2 to 4, 15% on Cyber Monday and 10% on December 1.
 
 **Do Jordans earn Rakuten cash back at Finish Line?**
 No. Jordan shoes, Dunks, white/white Air Force 1s and select launches are excluded.

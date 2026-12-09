@@ -1,12 +1,12 @@
 # Which cash back site pays most at The North Face today?
 
 Source: https://itsworththefee.com/which-cash-back-site-pays-most-at-the-north-face/
-Rates read: 2026-12-08
+Rates read: 2026-12-09
 Publisher: Worth the Fee (independent; this page carries disclosed referral links)
 
-On December 8, 2026, Capital One Shopping showed the highest headline rate at The North Face, 2.5% against 2% on Rakuten and no cash back on BeFrugal.
+On December 9, 2026, Capital One Shopping showed the highest headline rate at The North Face, 2.5% against 2% on Rakuten and no cash back on BeFrugal.
 
-| Site | The North Face, 2026-12-08 |
+| Site | The North Face, 2026-12-09 |
 |---|---|
 | Rakuten | 2% |
 | BeFrugal | No cash back |
@@ -16,7 +16,7 @@ This page is information, not financial advice.
 
 ## Which cash back site pays the most at The North Face today?
 
-On December 8, 2026, Capital One Shopping showed the highest headline rate at The North Face, 2.5% against 2% on Rakuten and no cash back on BeFrugal.
+On December 9, 2026, Capital One Shopping showed the highest headline rate at The North Face, 2.5% against 2% on Rakuten and no cash back on BeFrugal.
 
 ## Do the three sites pay in the same form?
 
@@ -24,5 +24,5 @@ Rakuten pays cash back by check or PayPal, or as Amex or Bilt points. BeFrugal p
 
 ## Is the The North Face rate the same on every item?
 
-Each site states its own exclusions on its The North Face page, and a rate can change within a day. These are the headline rates read once on December 8, 2026; the rate a site shows when you activate is the one that counts.
+Each site states its own exclusions on its The North Face page, and a rate can change within a day. These are the headline rates read once on December 9, 2026; the rate a site shows when you activate is the one that counts.
 

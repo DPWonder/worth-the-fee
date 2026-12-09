@@ -1,22 +1,22 @@
 # Which cash back site pays most at Finish Line today?
 
 Source: https://itsworththefee.com/which-cash-back-site-pays-most-at-finish-line/
-Rates read: 2026-12-08
+Rates read: 2026-12-09
 Publisher: Worth the Fee (independent; this page carries disclosed referral links)
 
-On December 8, 2026, BeFrugal showed the highest headline rate at Finish Line, 11% against 8% on Rakuten and 3% on Capital One Shopping.
+On December 9, 2026, BeFrugal showed the highest headline rate at Finish Line, 10% against 8% on Rakuten and 3% on Capital One Shopping.
 
-| Site | Finish Line, 2026-12-08 |
+| Site | Finish Line, 2026-12-09 |
 |---|---|
 | Rakuten | 8% |
-| BeFrugal | 11% |
+| BeFrugal | 10% |
 | Capital One Shopping | 3% |
 
 This page is information, not financial advice.
 
 ## Which cash back site pays the most at Finish Line today?
 
-On December 8, 2026, BeFrugal showed the highest headline rate at Finish Line, 11% against 8% on Rakuten and 3% on Capital One Shopping.
+On December 9, 2026, BeFrugal showed the highest headline rate at Finish Line, 10% against 8% on Rakuten and 3% on Capital One Shopping.
 
 ## Do the three sites pay in the same form?
 
@@ -24,5 +24,5 @@ Rakuten pays cash back by check or PayPal, or as Amex or Bilt points. BeFrugal p
 
 ## Is the Finish Line rate the same on every item?
 
-Each site states its own exclusions on its Finish Line page, and a rate can change within a day. These are the headline rates read once on December 8, 2026; the rate a site shows when you activate is the one that counts.
+Each site states its own exclusions on its Finish Line page, and a rate can change within a day. These are the headline rates read once on December 9, 2026; the rate a site shows when you activate is the one that counts.
 

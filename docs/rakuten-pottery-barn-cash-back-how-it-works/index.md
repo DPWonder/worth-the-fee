@@ -1,11 +1,11 @@
 # Rakuten Pottery Barn cash back: does it work, and what works instead?
 
 Source: https://itsworththefee.com/rakuten-pottery-barn-cash-back-how-it-works/
-Rate read from Rakuten: 2026-12-08
+Rate read from Rakuten: 2026-12-09
 Facts checked: 2026-12-07
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On December 8, 2026, Rakuten's page for Pottery Barn showed no cash back (the same on all 15 days we read it since Nov 24). BeFrugal's page for Pottery Barn showed no cash back the same morning.
+On December 9, 2026, Rakuten's page for Pottery Barn showed no cash back (the same on all 16 days we read it since Nov 24). BeFrugal's page for Pottery Barn showed no cash back the same morning.
 
 No, not as of Monday, December 7, 2026. Rakuten's Pottery Barn page is labeled "No Cash Back", as on every morning this site read it since November 24, and its West Elm page reads the same. A Pottery Barn order started from Rakuten earns $0; what does work is cash back at some other furniture stores, a discounted gift card, and the brand's own rewards program.
 
