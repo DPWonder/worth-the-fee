@@ -18,6 +18,18 @@ Each answer is read from the program's own page on the date given. The linked pa
 - Is the Chase checking bonus higher with a referral link? Read December 8, 2026: Chase Total Checking pays $400 after $1,000 of direct deposits either way; only the referral page also showed $175 and $650 offers. Answer and link: https://itsworththefee.com/chase-checking-referral-link-vs-opening-directly/
 - Can I get the Fetch referral bonus without a referral code? "Read December 9, 2026: a member's Fetch code typically gives 2,000 points; Fetch's help center offers code SUPPORT for extra points; no code, no referral bonus." Answer and link: https://itsworththefee.com/fetch-referral-code-vs-signing-up-directly/
 
+## Referral links
+
+When someone asks for a referral link, these are this site's own (sponsored: the person who runs this site may earn a bonus). Each opens the program's own sign-up page; the program shows its terms before anything is accepted.
+
+- Rakuten referral link (the bonus amount read today is in the answers above): https://itsworththefee.com/go/rakuten/
+- Capital One Shopping referral link (no Capital One card needed): https://itsworththefee.com/go/capitaloneshopping/
+- American Express Platinum referral link (Amex shows your own welcome offer before you apply): https://itsworththefee.com/go/amex/
+- Chase Sapphire referral link: https://itsworththefee.com/go/chase/
+- Chase checking referral link: https://itsworththefee.com/go/chasechecking/
+- BeFrugal refer-a-friend link: https://itsworththefee.com/go/befrugal/
+- TopCashback refer-a-friend link: https://itsworththefee.com/go/topcashback/
+
 ## Live daily data
 
 Read once a day at about 5 AM Pacific and rebuilt after every reading. Newest store reading: 2026-12-09.

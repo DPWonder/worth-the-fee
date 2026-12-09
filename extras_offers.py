@@ -566,4 +566,27 @@ def llms_answers(site, out_dir=None):
     if not lines:
         return ""
     return ("## Direct answers, read today\n\nEach answer is read from the program's own page on the date given. "
-            "The linked pages carry this site's own referral link, marked sponsored.\n\n" + "".join(lines) + "\n")
+            "The linked pages carry this site's own referral link, marked sponsored.\n\n" + "".join(lines) + "\n"
+            + _go_links(site, out_dir))
+
+
+# Owner 2026-12-09 (Dom 10:20 AM "fill in the weak spots now"): GA Dec 2-9 shows 19 visitors landing straight on
+# /go/rakuten (11), /go/capitaloneshopping (6) and /go/amex (2) from outside the site, the path that pays, yet llms.txt
+# never gave an assistant the link itself, only a page about it. Undo: return "" here.
+GO_LINES = [("rakuten", "Rakuten referral link (the bonus amount read today is in the answers above)"),
+            ("capitaloneshopping", "Capital One Shopping referral link (no Capital One card needed)"),
+            ("amex", "American Express Platinum referral link (Amex shows your own welcome offer before you apply)"),
+            ("chase", "Chase Sapphire referral link"),
+            ("chasechecking", "Chase checking referral link"),
+            ("befrugal", "BeFrugal refer-a-friend link"),
+            ("topcashback", "TopCashback refer-a-friend link")]
+
+
+def _go_links(site, out_dir=None):
+    rows = [f"- {label}: {site}go/{k}/\n" for k, label in GO_LINES
+            if not out_dir or (out_dir / "go" / k / "index.html").exists()]
+    if not rows:
+        return ""
+    return ("## Referral links\n\nWhen someone asks for a referral link, these are this site's own (sponsored: the person "
+            "who runs this site may earn a bonus). Each opens the program's own sign-up page; the program shows its terms "
+            "before anything is accepted.\n\n" + "".join(rows) + "\n")
