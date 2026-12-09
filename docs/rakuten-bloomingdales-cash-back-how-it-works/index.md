@@ -2,12 +2,12 @@
 
 Source: https://itsworththefee.com/rakuten-bloomingdales-cash-back-how-it-works/
 Rate read from Rakuten: 2026-12-09
-Facts checked: 2026-12-08
+Facts checked: 2026-12-09
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
 On December 9, 2026, Rakuten's page for Bloomingdale's showed 2% cash back (2 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the lowest of our 16 daily readings since Nov 24). BeFrugal's page for Bloomingdale's showed 15% cash back the same morning.
 
-On Tuesday, December 8, 2026, Rakuten's Bloomingdale's page showed 10% cash back, up from its usual 2% on December 7, after 10% on December 6 and 15% on Cyber Monday. Yes, Rakuten pays at Bloomingdale's: gift cards, phone orders, orders placed through a style advisor or customer service, and orders with five or more of the same item earn nothing.
+On Wednesday, December 9, 2026, Rakuten's Bloomingdale's page showed 2% cash back, back from 10% on December 8, after 2% on December 7, 10% on December 6 and 15% on Cyber Monday. Yes, Rakuten pays at Bloomingdale's: gift cards, phone orders, orders placed through a style advisor or customer service, and orders with five or more of the same item earn nothing.
 
 | Bloomingdale's on Rakuten, December 3, 2026 | Reading |
 |---|---|
@@ -114,7 +114,7 @@ For every store's rate this morning, see [Rakuten rates today, by store](/rakute
 ## Quick answers
 
 **What rate does Rakuten pay at Bloomingdale's?**
-10% on December 8, 2026, up from its usual 2% on December 7, after 10% on December 6. Rates change daily.
+2% on December 9, 2026, down from 10% on December 8, after 2% on December 7 and 10% on December 6. Rates change daily.
 
 **Do phone orders earn cash back?**
 No. Phone orders and orders through a style advisor or customer service are excluded.
