@@ -4,14 +4,14 @@ slug: rakuten-refer-a-friend-what-both-people-get
 description: Read December 7, 2026: Rakuten's refer-a-friend offer gives the new member $50 after $50 of purchases in 90 days, and the referring member $50 too.
 topic: rakuten
 cta: rakuten
-checked: 2026-12-07
+checked: 2026-12-08
 ---
 
 Under Rakuten's refer-a-friend offer as read on December 7, 2026, the same as on every day read since December 1, both people get $50: the new member after qualifying purchases totaling at least $50 within 90 days of joining, and the referring member for each new member who qualifies. Neither amount is paid when the friend only opens an account, and the offer terms cover friends who join from October 1 through December 31, 2026.
 
 This page is information, not financial advice. The button on this page is this site's own refer-a-friend link. If you join through it and qualify, the person who runs this site also gets a $50 bonus from Rakuten. The offer is for people who do not have a Rakuten account yet; it does nothing for existing members.
 
-Read again on December 7, 2026, when Rakuten's referral page said "Give and get unlimited $50 bonuses": the offer is unchanged, and yes, a Rakuten referral link still gives the new member a bonus: $50 after joining and spending $50 on qualifying purchases within 90 days. How to use a link, and what does not count, is on [the Rakuten referral link page](/rakuten-referral-link-december-2026/).
+Read again on December 8, 2026 at 7:15 PM PT, and on December 7, when Rakuten's referral page said "Give and get unlimited $50 bonuses": the offer is unchanged, and yes, a Rakuten referral link still gives the new member a bonus: $50 after joining and spending $50 on qualifying purchases within 90 days. How to use a link, and what does not count, is on [the Rakuten referral link page](/rakuten-referral-link-december-2026/).
 
 ## The two sides, as read on December 7, 2026
 
@@ -80,11 +80,11 @@ The steps for the new member are on [the Rakuten referral link in December 2026]
 **What do both people get from Rakuten refer a friend?**
 On December 7, 2026, as on every day read since December 1: $50 for the new member after $50 of qualifying purchases in 90 days, and $50 for the referring member.
 
-**Does the person who referred you get paid if you buy nothing?**
-No. The referring member's bonus is for each new member who qualifies, and qualifying takes the purchases.
-
 **Where can a new Rakuten member spend the first $50 to get the referral bonus?**
 At any store that shows cash back on Rakuten that day, Amazon.com excepted. On December 8, 2026 the highest flat rates at everyday stores were Bloomingdale's 10%, Macy's 6%, and Chewy, Sephora and Nike 4%; Home Depot, Walmart, Wayfair, Costco and Nordstrom showed none.
+
+**Is there a Rakuten referral link that gives me a bonus?**
+Yes. Read on Rakuten's referral page December 8, 2026 at 7:15 PM PT: a new member who joins through a member's referral link and makes qualifying purchases totaling at least $50 within 90 days gets $50, for sign-ups through December 31, 2026. The button on this page is this site's own referral link; it does nothing for someone who already has a Rakuten account. Steps: [the Rakuten referral link in December 2026](/rakuten-referral-link-december-2026/).
 
 ## Sources
 
