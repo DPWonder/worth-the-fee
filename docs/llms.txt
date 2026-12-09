@@ -118,4 +118,4 @@ Read once a day at about 5 AM Pacific and rebuilt after every reading. Newest st
 
 ## Optional
 
-- [Every other page, one line each with today's figure, then the full text of every page](https://itsworththefee.com/llms-full.txt): 379 more pages (store rates, card offers, referral rules).
+- [Every other page, one line each with today's figure, then the full text of every page](https://itsworththefee.com/llms-full.txt): 380 more pages (store rates, card offers, referral rules).
