@@ -11,9 +11,11 @@ Yes, the $50 bonus is a real offer written into Rakuten's own referral terms, bu
 
 **Is it open today? Yes, read December 7, 2026 at 7:20 PM PT.** Rakuten's refer-a-friend page still states $50 for a new member who signs up through a member's referral link between 12:00 AM PT October 1, 2026 and 11:59 PM PT December 31, 2026 and makes qualifying purchases totaling at least $50 within 90 days of signing up. Reports of a $50 referral bonus that "ended September 30" describe the previous offer period, not this one.
 
-Read again on December 5, 2026 (and on December 4): the offer is unchanged. This site's referral link still opened a Rakuten page offering a new member a $50 bonus after $50 of spending, with the same footnote (new members only, qualifying orders totaling at least $50 within 90 days, located in the 50 United States or D.C.), and Rakuten's refer-a-friend terms gave the offer period as October 1 to December 31, 2026. The rest of this page is as read on December 1, 2026.
+Read again on December 5, 2026: unchanged, and the offer period still runs October 1 to December 31, 2026. The rest of this page is as read on December 1, 2026.
 
 Read December 7, 2026: Rakuten's help center also carries a $100 sign-up bonus for some new members, where Rakuten shows it: install the browser extension and make 3 qualifying purchases of $35 or more within 45 days; it cannot be combined with the referral bonus. All three routes side by side: [Rakuten sign-up bonus right now](/rakuten-sign-up-bonus-december-2026/).
+
+Read December 8, 2026 at 11:30 PM PT on SoFi's own promotion page: there is a fourth, narrower $50 Welcome Bonus, only for SoFi Plus members who create a new Rakuten account from the link in a marketing message sent to them directly by SoFi; it pays after $50 of qualifying purchases within 90 days and is not combinable with the referral bonus.
 
 This page is information, not financial advice. The button on this page is this site's own refer-a-friend link, and if you join through it and qualify, the person who runs this site also gets a $50 bonus from Rakuten. That is a reason to check the claims here against Rakuten's pages, which are listed at the bottom.
 
