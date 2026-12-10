@@ -1,12 +1,12 @@
 # Rakuten sign-up bonus, December 2026: $50 with a referral, $10 without
 
 Source: https://itsworththefee.com/rakuten-sign-up-bonus-december-2026/
-Facts checked: 2026-12-09
+Facts checked: 2026-12-10
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
 On December 5, 2026, Rakuten's sign-up bonus was $50 for a new member who joined through a member's referral link and made qualifying purchases totaling at least $50 within 90 days, and $10 for one who joined from Rakuten's own store pages with no referral. Rakuten's own page at rakuten.com/50 showed a third route the same day: $50 after installing its browser extension and making 3 purchases of $25 or more in the first 30 days. A new member gets one of these, never two, and none is paid for opening the account alone.
 
-**Still open today? Yes, re-read December 8, 2026 at 11:28 AM PT** on Rakuten's referral page: $50 for a new member who joins through a member's link and makes qualifying purchases totaling at least $50 within 90 days, for sign-ups from 12:00 AM PT October 1 to 11:59 PM PT December 31, 2026.
+**Still open today? Yes, re-read December 10, 2026 at 6:20 AM PT** on Rakuten's referral page: $50 for a new member who joins through a member's link and makes qualifying purchases totaling at least $50 within 90 days, for sign-ups from 12:00 AM PT October 1 to 11:59 PM PT December 31, 2026.
 
 This page is information, not financial advice. The button on this page is this site's own refer-a-friend link. If you join through it and qualify, the person who runs this site also gets a $50 bonus from Rakuten. The offer is for people who do not have a Rakuten account yet; it does nothing for existing members.
 
@@ -26,22 +26,22 @@ Rakuten's terms for its own $50 offer say it is "Not combinable with other offer
 
 **Which route asks least for the same $50:** the referral link. It needs $50 of purchases against $75, allows 90 days against 30, counts any number of orders against three of $25 or more, and needs no browser extension. The button on this page is this site's referral link, and it opened that offer when read on December 5, 2026. Whichever page you join from, read the bonus and its conditions on the screen before you create the account, because the offer shown there is the one you get.
 
-## Where a new member can make the first $50 today, December 9, 2026
+## Where a new member can make the first $50 today, December 10, 2026
 
-Rakuten's referral page, read again on December 9, 2026 at 6:15 AM PT, still gives a new member $50 after qualifying purchases totaling at least $50 within 90 days of joining, for sign-ups through 11:59 PM PT December 31, 2026. Only purchases that earn cash back count, so a store showing no cash back that day does not move a new member toward the $50. Rakuten's store pages showed these flat rates at everyday stores on the morning of December 9 (rates change daily, so check the store's Rakuten page before buying):
+Rakuten's referral page, read again on December 10, 2026 at 6:20 AM PT, still gives a new member $50 after qualifying purchases totaling at least $50 within 90 days of joining, for sign-ups through 11:59 PM PT December 31, 2026. Only purchases that earn cash back count, so a store showing no cash back that day does not move a new member toward the $50. Rakuten's store pages showed these flat rates at everyday stores on the morning of December 10 (rates change daily, so check the store's Rakuten page before buying):
 
-| Store | Rakuten rate, Dec 9 | Cash back on $50 | Main exclusion on Rakuten's page |
+| Store | Rakuten rate, Dec 10 | Cash back on $50 | Main exclusion on Rakuten's page |
 |---|---|---|---|
+| Foot Locker | 10% | $5.00 | Jordan Retro, New Balance 550 and several Nike lines earn nothing ([Foot Locker](/rakuten-foot-locker-cash-back-how-it-works/)) |
+| Carter's | 10% | $5.00 | Gift cards earn nothing, and only orders on Carter's US site earn ([Carter's](/rakuten-carters-cash-back-how-it-works/)) |
 | Under Armour | 10% | $5.00 | Gift cards earn nothing, and a coupon code not listed on Rakuten earns nothing ([Under Armour](/rakuten-under-armour-cash-back-how-it-works/)) |
 | Dick's Sporting Goods | 9% | $4.50 | Gift cards, warranties and services earn nothing, and neither do 15 or more of one item ([Dick's](/rakuten-dicks-sporting-goods-cash-back-how-it-works/)) |
-| Macy's | 6% | $3.00 | Mattresses, furniture, electronics and marketplace items earn 1.5%; several brands earn nothing ([Macy's](/rakuten-macys-cash-back-how-it-works/)) |
-| Foot Locker | 6% | $3.00 | Jordan Retro, New Balance 550 and several Nike lines earn nothing ([Foot Locker](/rakuten-foot-locker-cash-back-how-it-works/)) |
+| Macy's | 4% | $2.00 | Mattresses, furniture, electronics and marketplace items earn 1.5%; several brands earn nothing ([Macy's](/rakuten-macys-cash-back-how-it-works/)) |
 | Chewy | 4% | $2.00 | Pet prescriptions, flea and tick products and Autoship orders after the first earn nothing ([Chewy](/rakuten-chewy-cash-back-how-it-works/)) |
 | Sephora | 4% | $2.00 | Gift cards, auto-ship subscription orders and the part paid with rewards earn nothing ([Sephora](/rakuten-sephora-cash-back-how-it-works/)) |
-| Carter's | 4% | $2.00 | Gift cards earn nothing, and only orders on Carter's US site earn ([Carter's](/rakuten-carters-cash-back-how-it-works/)) |
 | CVS | 3% | $1.50 | Prescriptions, gift cards and orders placed in the CVS app earn nothing ([CVS](/rakuten-cvs-cash-back-how-it-works/)) |
 
-On December 9 Home Depot, Walmart, Wayfair, Costco and Nordstrom showed no cash back on Rakuten, Bloomingdale's fell from 10% the day before to 2%, and Amazon.com purchases (other than music.amazon.com) never count toward the referral bonus. Every day's rates are on [Rakuten cash back rates today by store](/rakuten-cash-back-rates-today-by-store/), and the referral terms are on [what both people get](/rakuten-refer-a-friend-what-both-people-get/).
+Three stores in yesterday's table moved overnight: Foot Locker rose from 6% on December 9 to 10% on December 10, Carter's from 4% to 10%, and Macy's fell from 6% to 4%. On December 10 Home Depot, Walmart, Wayfair, Costco and Nordstrom showed no cash back on Rakuten, and Amazon.com purchases (other than music.amazon.com) never count toward the referral bonus. Every day's rates are on [Rakuten cash back rates today by store](/rakuten-cash-back-rates-today-by-store/), and the referral terms are on [what both people get](/rakuten-refer-a-friend-what-both-people-get/).
 
 ## Is there a $100 Rakuten sign-up bonus? Read December 7, 2026
 
