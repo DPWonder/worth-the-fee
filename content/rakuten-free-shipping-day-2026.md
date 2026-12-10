@@ -1,11 +1,13 @@
 ---
 title: Free Shipping Day 2026 and Rakuten: December 14, and is there extra cash back?
 slug: rakuten-free-shipping-day-2026
-description: Read December 6, 2026: Free Shipping Day is listed for Monday, December 14, Green Monday's date. Rakuten has no event page for it; Chewy 6% (was 2%).
+description: Read December 10, 2026: Free Shipping Day is listed for Monday, December 14. Rakuten has no event page for it; Dyson 12%, Jared 10% on Green Monday's.
 topic: rakuten
 cta: rakuten
-checked: 2026-12-06
+checked: 2026-12-10
 ---
+
+On the morning of December 10, 2026, four days before Free Shipping Day (listed for Monday, December 14), Rakuten still had no Free Shipping Day event: rakuten.com/free-shipping-day sent visitors to its 404 page, and the organizer's site, freeshippingday.com, did not answer. Rakuten's Green Monday page, for the same day, still said "Green Monday is coming soon!" but its top row that morning showed Dyson 12% (was 1%), Jared 10% (was 2%), Shutterfly 4% (was 2%) and Sam's Club 2% (was 1%). USPS's send-by dates for Christmas in the lower 48 are a week away: December 17 for Ground Advantage, 18 for Priority Mail.
 
 Free Shipping Day 2026 is listed for Monday, December 14, the same day as Green Monday, and as of the morning of December 6, 2026, Rakuten has announced no Free Shipping Day cash back event: rakuten.com/free-shipping-day sends visitors to another page. The rates that morning on Rakuten's Green Monday page were the day's raised rates, such as Chewy 6% (was 2%), adidas up to 8% (was 2%) and HSN 6% (was 2%).
 

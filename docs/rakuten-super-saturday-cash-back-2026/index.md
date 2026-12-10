@@ -1,8 +1,10 @@
 # Rakuten Super Saturday 2026 (December 19): is there a cash back boost?
 
 Source: https://itsworththefee.com/rakuten-super-saturday-cash-back-2026/
-Facts checked: 2026-12-06
+Facts checked: 2026-12-10
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
+
+On the morning of December 10, 2026, nine days before Super Saturday, Rakuten still had no Super Saturday event: rakuten.com/super-saturday sent visitors to its 404 page. Gifts you do not have to ship yourself still read among the highest rates on Rakuten that morning: Teleflora 22%, Blue Apron 20%, FTD and ProFlowers 15%, Viator tours 10% and Omaha Steaks 10% (up from 4% the day before). For a gift that must be mailed by December 19, USPS's lower-48 send-by dates are December 17 (Ground Advantage) and December 19 (Priority Mail Express).
 
 Super Saturday 2026 is Saturday, December 19, and as of the morning of December 6, 2026, Rakuten has announced no Super Saturday cash back event: rakuten.com/super-saturday sends visitors to another page instead of an event page. The same morning, gifts that do not have to be mailed by you were among the highest rates this site read on Rakuten: Teleflora at 22%, FTD and ProFlowers at 15%, Blue Apron at 20% and Viator tours at 11%.
 

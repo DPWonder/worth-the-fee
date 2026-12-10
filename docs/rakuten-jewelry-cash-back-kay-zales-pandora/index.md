@@ -1,10 +1,10 @@
-# Rakuten cash back on jewelry gifts: Kay 4%, Zales 2%, Pandora 2% on December 4, Zales 15% on Cyber Monday
+# Rakuten cash back on jewelry gifts: Kay and Jared 10% on December 10, Zales 2%, Pandora 2%
 
 Source: https://itsworththefee.com/rakuten-jewelry-cash-back-kay-zales-pandora/
-Facts checked: 2026-12-04
+Facts checked: 2026-12-10
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On the morning of December 4, 2026, Rakuten paid 4% at Kay Jewelers, 2% at Zales and 2% at Pandora. Zales had paid 15% on Cyber Monday (November 30) and 12% the two days before, then fell to 10% on December 1 and 2% from December 2.
+On the morning of December 10, 2026, Rakuten paid 10% at Kay Jewelers and 10% at Jared, up from 2% at both the morning before. Zales stayed at 2% and Pandora at 2%. The last time Kay, Jared and Zales were at 10% (December 7), the rate lasted one day and was back to 2% on December 8, so a raised jewelry rate here has not lasted.
 
 This page is information, not financial advice. Rates change daily, so the rate on the store's Rakuten page when you start the trip is the one that counts. Today's readings for every tracked store are on [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
@@ -12,30 +12,35 @@ This page is information, not financial advice. Rates change daily, so the rate 
 
 This site reads the headline rate in each store's Rakuten page title once a morning, signed out.
 
-| Date read | Kay Jewelers | Zales | Pandora |
-|---|---|---|---|
-| Sun, November 29 | not read | 12% | not read |
-| Mon, November 30 (Cyber Monday) | not read | 15% | not read |
-| Tue, December 1 | not read | 10% | not read |
-| Wed, December 2 | 4% | 2% | 2% |
-| Thu, December 3 | 4% | 2% | 2% |
-| Fri, December 4 | 4% | 2% | 2% |
+| Date read | Kay Jewelers | Jared | Zales | Pandora |
+|---|---|---|---|---|
+| Mon, November 30 (Cyber Monday) | not read | not read | 15% | not read |
+| Tue, December 1 | not read | not read | 10% | not read |
+| Wed, December 2 | 4% | not read | 2% | 2% |
+| Thu, December 3 | 4% | 2% | 2% | 2% |
+| Fri, December 4 | 4% | 2% | 2% | 2% |
+| Sat, December 5 | 6% | 6% | 6% | 2% |
+| Sun, December 6 | 6% | 6% | 6% | 2% |
+| Mon, December 7 | 10% | 10% | 10% | 2% |
+| Tue, December 8 | 2% | 2% | 2% | 2% |
+| Wed, December 9 | 2% | 2% | 2% | 2% |
+| **Thu, December 10** | **10%** | **10%** | 2% | 2% |
 
-When a rate rises again, it shows on [Rakuten rate changes today](/rakuten-cash-back-rate-changes-today/).
+Other jewelry stores on December 10: Brilliant Earth up to 5%, Ross-Simons 3%, Kendra Scott 3%, BaubleBar 2.5%, Helzberg Diamonds 2%, Mejuri 2%, Swarovski 2%. Blue Nile showed no Rakuten cash back. When a rate rises again, it shows on [Rakuten rate changes today](/rakuten-cash-back-rate-changes-today/).
 
 ## What that is in dollars
 
 Cash back is paid on the price after discounts, before tax and shipping. The prices are examples; these are sums, not a promise.
 
-| Price paid | At 2% (Zales or Pandora, Dec 4) | At 4% (Kay, Dec 4) | At 15% (Zales, Nov 30) |
+| Price paid | At 2% (Zales or Pandora, Dec 10) | At 10% (Kay or Jared, Dec 10) | At 15% (Zales, Nov 30) |
 |---|---|---|---|
-| $150 | $3.00 | $6.00 | $22.50 |
-| $500 | $10.00 | $20.00 | $75.00 |
-| $1,500 | $30.00 | $60.00 | $225.00 |
+| $150 | $3.00 | $15.00 | $22.50 |
+| $500 | $10.00 | $50.00 | $75.00 |
+| $1,500 | $30.00 | $150.00 | $225.00 |
 
 ## The terms
 
-Kay's Rakuten terms, read December 2, 2026: Gold Exchange, credit applications and gift cards earn nothing, and a coupon code not listed on Rakuten may void the cash back. For Zales and Pandora, read the terms on the store's Rakuten page before you buy; this site has not recorded them yet.
+Kay's Rakuten terms, read December 2, 2026: Gold Exchange, credit applications and gift cards earn nothing, and a coupon code not listed on Rakuten may void the cash back. For Jared, Zales and Pandora, read the terms on the store's Rakuten page before you buy; this site has not recorded them yet.
 
 ## Who should skip it
 
@@ -47,18 +52,19 @@ Other gifts: [Valentine's flowers and chocolate](/rakuten-valentines-day-flowers
 
 ## Quick answers
 
-**Does Kay Jewelers have Rakuten cash back?**
-Yes: 4% on December 4, 2026; Gold Exchange, credit applications and gift cards earn nothing.
+**Do Kay Jewelers and Jared have Rakuten cash back?**
+Yes: both 10% on December 10, 2026, up from 2% on December 9. Both were also 10% on December 7 and back to 2% the next morning. At Kay, Gold Exchange, credit applications and gift cards earn nothing.
 
 **What was Zales' Rakuten rate on Cyber Monday 2026?**
 15% on November 30, 2026, then 10% on December 1 and 2% from December 2.
 
 **Does Pandora have Rakuten cash back?**
-Yes: 2% on December 4, 2026.
+Yes: 2% on December 10, 2026, the same every morning since December 2.
 
 ## Sources
 
 - [Rakuten: Kay Jewelers](https://www.rakuten.com/shop/kayjewelers)
+- [Rakuten: Jared](https://www.rakuten.com/shop/jared)
 - [Rakuten: Zales](https://www.rakuten.com/shop/zales)
 - [Rakuten: Pandora](https://www.rakuten.com/shop/pandora-jewelry)
 - [Worth the Fee: Rakuten rate readings (CSV)](https://itsworththefee.com/data/rakuten-rates.csv)
