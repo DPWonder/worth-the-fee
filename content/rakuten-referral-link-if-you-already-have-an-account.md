@@ -68,6 +68,8 @@ Not on Rakuten's referral page read at 7:27 AM PT on December 10, 2026 (unchange
 **Can you open a second Rakuten account to get the $50?**
 Not within the rules. The terms allow one account per person and list self-referral as a reason to disqualify both accounts.
 
+Is the $50 itself real, and what does Rakuten's own page say today? See [Is the Rakuten $50 bonus real?](/is-the-rakuten-50-bonus-real/) (re-read December 10, 2026).
+
 ## Sources
 
 - [Rakuten: Referral program terms](https://www.rakuten.com/help/article/referral-program-terms-360002101348)

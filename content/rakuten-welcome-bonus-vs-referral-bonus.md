@@ -83,6 +83,8 @@ No. Rakuten's terms say the two cannot be combined, and each is one per new memb
 **Does an existing Rakuten member get either bonus?**
 No. Both are for new members, and the terms allow one account per person.
 
+Is the $50 itself real, and what does Rakuten's own page say today? See [Is the Rakuten $50 bonus real?](/is-the-rakuten-50-bonus-real/) (re-read December 10, 2026).
+
 ## Sources
 
 - [Rakuten: Welcome bonus terms](https://www.rakuten.com/help/article/welcome-bonus-terms)
