@@ -8,6 +8,8 @@ Yes, but only on certain pages: as read on December 1, 2026, two of TopCashback'
 
 This page is information, not financial advice. This site has a TopCashback refer-a-friend link, and it is left off this page on purpose: a person who joins through a member's link is not shown the $25 that TopCashback's partner pages offer. The buttons on this page are this site's own referral links for Rakuten and Capital One Shopping, the two programs compared with TopCashback below; what each pays the person who runs this site is stated beside the button.
 
+This site's Rakuten referral link, to paste or type: www.rakuten.com/r/HEYITS1923?eeid=26474 (the same link the button opens).
+
 ## What each TopCashback page said on December 1, 2026
 
 | TopCashback page | What it offered a new member |

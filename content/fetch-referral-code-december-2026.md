@@ -11,6 +11,8 @@ Fetch's own referral guide, read on December 1, 2026, said a new user who enters
 
 This page is information, not financial advice. QMPXUT is this site's own referral code. If you enter it and snap your first receipt, the person who runs this site also gets points from Fetch (typically 2,000). The code is for people who have not used Fetch before; it does nothing for current users.
 
+This site's Fetch referral code: QMPXUT, or the link: referral.fetch.com/vvv3/share?code=QMPXUT (the same link the button opens).
+
 ## The offer as read on December 1, 2026
 
 | Item | What Fetch's pages said |

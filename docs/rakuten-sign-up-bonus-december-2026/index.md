@@ -10,6 +10,8 @@ On December 5, 2026, Rakuten's sign-up bonus was $50 for a new member who joined
 
 This page is information, not financial advice. The button on this page is this site's own refer-a-friend link. If you join through it and qualify, the person who runs this site also gets a $50 bonus from Rakuten. The offer is for people who do not have a Rakuten account yet; it does nothing for existing members.
 
+This site's Rakuten referral link, to paste or type: www.rakuten.com/r/HEYITS1923?eeid=26474 (the same link the button opens).
+
 ## Three ways to get a Rakuten sign-up bonus, read on December 5, 2026
 
 All three pages were opened on December 5, 2026: the page this site's referral link opens, Rakuten's page at rakuten.com/50 with its terms, and Rakuten's Best Buy store page as a non-member sees it ("Get Up to 6% Cash Back, coupons, and a $10 bonus today").

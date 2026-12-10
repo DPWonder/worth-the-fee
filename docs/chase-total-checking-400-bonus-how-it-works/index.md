@@ -8,6 +8,8 @@ On December 3, 2026, Chase's referral page offered $400 to a new Chase Total Che
 
 This page is information, not financial advice, and not tax advice. The button on this page is this site's own refer-a-friend link. If you open an eligible account through it, the person who runs this site gets $50 from Chase, up to $500 a year.
 
+This site's Chase checking referral link, to paste or type: www.chase.com/personal/offers/raf?key=3868272741 (the same link the button opens).
+
 ## The steps, as Chase's terms set them out
 
 1. Open a new Chase Total Checking account from the offer page. The account is subject to approval.

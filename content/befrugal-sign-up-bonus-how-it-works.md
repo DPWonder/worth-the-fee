@@ -11,6 +11,8 @@ BeFrugal's sign-up bonus is $10, and it is earned by cash back, not by joining: 
 
 This page is information, not financial advice. The button on this page is this site's own refer-a-friend link; if you join through it and earn $10 or more in cash back within 365 days, the person who runs this site gets a $15 bonus from BeFrugal (its refer-a-friend page, read December 4, 2026).
 
+This site's BeFrugal referral link, to paste or type: befrugal.com/rs/GUKTISH/ (the same link the button opens).
+
 The referral link itself is on [the BeFrugal referral link, December 2026](/befrugal-referral-link-december-2026/).
 
 ## The bonus as read on December 1, 2026

@@ -8,6 +8,8 @@ Yes, on an iPhone: read on December 6, 2026, a Capital One Shopping referral lin
 
 This page is information, not financial advice. The button on this page is this site's own referral link. If you join through it and qualify, the person who runs this site also gets $80 in Capital One Shopping rewards. The offer is for first-time users only.
 
+This site's Capital One Shopping referral link, to paste or type: capitaloneshopping.com/r/c1572117-eb3b-4e4e-9ae4-87e0be8ea4e6 (the same link the button opens).
+
 ## The same link on a computer and on an iPhone, December 6, 2026
 
 | | On a computer (Chrome) | On an iPhone (Safari) |

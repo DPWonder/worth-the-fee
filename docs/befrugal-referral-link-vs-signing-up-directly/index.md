@@ -8,6 +8,8 @@ Both routes showed a new BeFrugal member the same $10 sign-up bonus on December 
 
 This page is information, not financial advice. The button on this page is this site's own refer-a-friend link. If you join through it and earn $10 or more in cash back within 365 days, the person who runs this site gets a $15 bonus from BeFrugal (its refer-a-friend page, read December 7, 2026). The offer is for people who do not have a BeFrugal account yet; existing members are not eligible as new referrals.
 
+This site's BeFrugal referral link, to paste or type: befrugal.com/rs/GUKTISH/ (the same link the button opens).
+
 ## The two ways in, read on December 7, 2026
 
 | | Through a member's referral link | Directly at befrugal.com |

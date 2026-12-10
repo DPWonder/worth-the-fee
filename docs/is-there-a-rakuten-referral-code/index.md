@@ -8,6 +8,8 @@ No: Rakuten has no referral code to type in, and no code field is described on R
 
 This page is information, not financial advice. The button on this page is this site's own refer-a-friend link. If you join through it and qualify, the person who runs this site also gets a $50 bonus from Rakuten. The offer is for people who do not have a Rakuten account yet; it does nothing for existing members.
 
+This site's Rakuten referral link, to paste or type: www.rakuten.com/r/HEYITS1923?eeid=26474 (the same link the button opens).
+
 There is a referral link that gives a bonus, though: read again on December 4, 2026, Rakuten's refer-a-friend page still stated $50 for a new member who joins through a member's link and spends $50 on qualifying purchases within 90 days. The full offer is on [the Rakuten referral link page](/rakuten-referral-link-december-2026/).
 
 ## The two methods Rakuten describes

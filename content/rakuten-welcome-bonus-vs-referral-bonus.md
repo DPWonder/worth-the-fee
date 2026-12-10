@@ -11,6 +11,8 @@ The difference between the Rakuten welcome bonus and the referral bonus is where
 
 This page is information, not financial advice. Both amounts change, and the page you land on shows the amount that applies to you.
 
+This site's Rakuten referral link, to paste or type: www.rakuten.com/r/HEYITS1923?eeid=26474 (the same link the button opens).
+
 Read December 7, 2026: Rakuten's help center also carries a $100 sign-up bonus for some new members, where Rakuten shows it: install the browser extension and make 3 qualifying purchases of $35 or more within 45 days; it cannot be combined with the referral bonus. All three routes side by side: [Rakuten sign-up bonus right now](/rakuten-sign-up-bonus-december-2026/).
 
 ## Every new-member bonus Rakuten's terms name, read December 7, 2026

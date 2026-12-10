@@ -8,6 +8,8 @@ Yes. On December 5, 2026, Fetch's own referral guide said a new user who joins w
 
 This page is information, not financial advice. QMPXUT is this site's own Fetch referral code; if you enter it and snap your first receipt, the person who runs this site also gets points from Fetch.
 
+This site's Fetch referral code: QMPXUT, or the link: referral.fetch.com/vvv3/share?code=QMPXUT (the same link the button opens).
+
 ## The answer in one table
 
 Read on December 5, 2026 from Fetch's referral guide, its FAQ and its terms of service.

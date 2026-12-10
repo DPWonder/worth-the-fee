@@ -8,6 +8,8 @@ Rakuten's own pages, read on December 1, 2026, say yes for its standard welcome 
 
 This page is information, not financial advice. Offers change; the amount shown the day you join applies.
 
+This site's Rakuten referral link, to paste or type: www.rakuten.com/r/HEYITS1923?eeid=26474 (the same link the button opens).
+
 ## Two different bonuses
 
 Rakuten has two new-member bonuses, and its terms say they cannot be combined.

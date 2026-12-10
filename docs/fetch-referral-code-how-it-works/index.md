@@ -8,6 +8,8 @@ A Fetch referral code only works if you enter it before you snap your first rece
 
 This page is information, not financial advice. QMPXUT is this site's own referral code; if you enter it and snap your first receipt, the person who runs this site also gets points from Fetch.
 
+This site's Fetch referral code: QMPXUT, or the link: referral.fetch.com/vvv3/share?code=QMPXUT (the same link the button opens).
+
 The code and the points in one place: [Fetch referral code, December 2026](/fetch-referral-code-december-2026/).
 
 ## The rules as read on December 1, 2026

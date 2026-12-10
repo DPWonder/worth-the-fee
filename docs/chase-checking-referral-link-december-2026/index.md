@@ -8,6 +8,8 @@ A Chase checking referral link read on December 3, 2026 showed three new-custome
 
 This page is information, not financial advice. The button on this page is this site's own refer-a-friend link. If you open an eligible account through it, the person who runs this site gets $50 from Chase, up to $500 a year. That money comes from Chase and does not reduce your bonus.
 
+This site's Chase checking referral link, to paste or type: www.chase.com/personal/offers/raf?key=3868272741 (the same link the button opens).
+
 ## The three offers as read
 
 | Account | Bonus | What you have to do | Monthly fee | Read |

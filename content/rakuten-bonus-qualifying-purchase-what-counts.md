@@ -22,6 +22,8 @@ Rakuten's help page says taxes and shipping fees never earn cash back; whether t
 
 This page is information, not financial advice. The button on this page is this site's own refer-a-friend link; if you join through it and qualify, the person who runs this site also gets a $50 bonus from Rakuten. The rules below apply to new members only, because the bonus is not open to anyone who already has an account. What Rakuten's three sign-up offers showed on December 5, 2026 ($50 through a member's referral link after $50 of purchases in 90 days; $50 from its own page at rakuten.com/50 after installing its extension and 3 purchases of $25 or more in 30 days; $10 from its store pages with no referral) is on [Rakuten sign-up bonus, December 2026](/rakuten-sign-up-bonus-december-2026/).
 
+This site's Rakuten referral link, to paste or type: www.rakuten.com/r/HEYITS1923?eeid=26474 (the same link the button opens).
+
 ## The test in one table
 
 | Purchase | Counts toward the $50? | Where Rakuten says so |

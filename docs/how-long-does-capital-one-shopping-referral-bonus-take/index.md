@@ -8,6 +8,8 @@ About 90 to 120 days from the day you join. On December 5, 2026, Capital One Sho
 
 This page is information, not financial advice. The button on this page is this site's own referral link. If you join through it and qualify, the person who runs this site also gets $80 in Capital One Shopping rewards. The offer is for first-time users; it does nothing for anyone who has had an account before.
 
+This site's Capital One Shopping referral link, to paste or type: capitaloneshopping.com/r/c1572117-eb3b-4e4e-9ae4-87e0be8ea4e6 (the same link the button opens).
+
 ## The timeline, from Capital One Shopping's own pages
 
 The referral offer page read on December 5, 2026 said "A friend just gifted you an $80 Referral Bonus". The waiting periods below come from the help center and terms of service read the same day, and from the referral offer terms this site read on December 1, 2026.

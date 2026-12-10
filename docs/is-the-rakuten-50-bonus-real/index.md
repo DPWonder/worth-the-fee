@@ -16,6 +16,8 @@ Read December 8, 2026 at 11:30 PM PT on SoFi's own promotion page: there is a fo
 
 This page is information, not financial advice. The button on this page is this site's own refer-a-friend link, and if you join through it and qualify, the person who runs this site also gets a $50 bonus from Rakuten. That is a reason to check the claims here against Rakuten's pages, which are listed at the bottom.
 
+This site's Rakuten referral link, to paste or type: www.rakuten.com/r/HEYITS1923?eeid=26474 (the same link the button opens).
+
 ## Rakuten has two different $50 offers: which one you are looking at
 
 Read on December 5, 2026. Both are real, they have different conditions, and a new member gets only one. People who ask whether "the $50" is real have often seen one and been told the conditions of the other.

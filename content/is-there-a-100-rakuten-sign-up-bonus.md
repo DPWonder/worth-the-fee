@@ -11,6 +11,8 @@ Yes: on December 8, 2026 (read at 11:31 AM PT), Rakuten's own help center carrie
 
 This page is information, not financial advice. The button on this page is this site's own Rakuten refer-a-friend link, which opens the $50 referral offer, not the $100 one. If you join through it and qualify, the person who runs this site also gets a $50 bonus from Rakuten.
 
+This site's Rakuten referral link, to paste or type: www.rakuten.com/r/HEYITS1923?eeid=26474 (the same link the button opens).
+
 ## Every Rakuten sign-up bonus, read December 8, 2026
 
 | Route, read Dec 8, 2026 (11:31-11:32 AM PT) | Bonus | What a new member must do | Least you spend | Time limit | Extension needed |

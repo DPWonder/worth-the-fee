@@ -8,6 +8,8 @@ As read on December 8, 2026, the sign-up bonus for a new member who joins throug
 
 This page is information, not financial advice. The buttons on this page are this site's own referral links; what each pays the person who runs this site is stated beside the button.
 
+This site's Capital One Shopping referral link, to paste or type: capitaloneshopping.com/r/c1572117-eb3b-4e4e-9ae4-87e0be8ea4e6 (the same link the button opens).
+
 ## Read again on December 8, 2026
 
 Rakuten's, BeFrugal's and Fetch's own pages were opened on December 8, 2026, and Capital One Shopping's referral page on December 7. Nothing had changed since December 1:
