@@ -1,0 +1,49 @@
+# Rakuten Jared cash back today: 10%
+
+Source: https://itsworththefee.com/rakuten-jared-cash-back-how-it-works/
+Rates read: 2026-12-10
+Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
+
+On December 10, 2026, Rakuten's page for Jared showed 10% cash back. Rakuten's terms on that page, read December 10, 2026, say protection plans, Gold Exchange, gift cards and Pandora, Alex and Ani and John Hardy items earn nothing. That is the highest of our 9 daily readings since Dec 2; the lowest was 2%, last seen Dec 9. BeFrugal's page for Jared showed 5.5% cash back the same morning.
+
+## Every reading of Jared
+
+| Day read | Headline rate |
+|---|---|
+| 2026-12-10 | 10% |
+| 2026-12-09 | 2% |
+| 2026-12-08 | 2% |
+| 2026-12-07 | 10% |
+| 2026-12-06 | 6% |
+| 2026-12-05 | 6% |
+| 2026-12-04 | 2% |
+| 2026-12-03 | 2% |
+| 2026-12-02 | 2% |
+
+## What Rakuten's page says does not earn cash back at Jared
+
+Read 2026-12-10.
+
+- Protection plans earn nothing.
+- Gold Exchange earns nothing.
+- Gift cards earn nothing.
+- Pandora, Alex and Ani and John Hardy products earn nothing.
+
+## Quick answers
+
+**What is the Rakuten cash back rate at Jared today?**
+On December 10, 2026, Rakuten's page for Jared showed 10% cash back. Rakuten's terms on that page, read December 10, 2026, say protection plans, Gold Exchange, gift cards and Pandora, Alex and Ani and John Hardy items earn nothing. That is the highest of our 9 daily readings since Dec 2; the lowest was 2%, last seen Dec 9. BeFrugal's page for Jared showed 5.5% cash back the same morning.
+
+**What is the highest Rakuten rate Jared has shown?**
+The highest of our 9 daily readings since December 2, 2026 is 10% cash back, last seen December 10, 2026. The lowest is 2% cash back, last seen December 9, 2026.
+
+**How often does the Rakuten rate at Jared change?**
+In 9 daily readings since December 2, 2026, the headline changed 4 times. It has shown 10% cash back since December 10, 2026.
+
+**What is excluded from Rakuten cash back at Jared?**
+As read on December 10, 2026 from the terms on Rakuten's page for Jared: Protection plans earn nothing. Gold Exchange earns nothing. Gift cards earn nothing. Pandora, Alex and Ani and John Hardy products earn nothing.
+
+## Sources
+
+- Rakuten: Jared store page (read daily): https://www.rakuten.com/shop/jared
+- Our readings: https://itsworththefee.com/data/rakuten-rates.csv

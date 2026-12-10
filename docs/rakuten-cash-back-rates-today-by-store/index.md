@@ -30,16 +30,16 @@ Whether Rakuten is running a double cash back or site-wide sale today, and which
 | [Dyson](/rakuten-dyson-cash-back-how-it-works/) | 12% | Same |
 | [Sixt](/rakuten-sixt-cash-back-how-it-works/) | 12% | Same |
 | [Adidas](/rakuten-adidas-cash-back-how-it-works/) | Up to 10% | Same |
-| Canon | 10% | Was up to 2.5% |
+| [Canon](/rakuten-canon-cash-back-how-it-works/) | 10% | Was up to 2.5% |
 | [Carter's](/rakuten-carters-cash-back-how-it-works/) | 10% | Was 4% |
 | [Estee Lauder](/rakuten-estee-lauder-cash-back-how-it-works/) | 10% | Was 3% |
 | [EyeBuyDirect](/rakuten-eyebuydirect-cash-back-how-it-works/) | Up to 10% | Same |
 | [Foot Locker](/rakuten-foot-locker-cash-back-how-it-works/) | 10% | Was 6% |
-| Jared | 10% | Was 2% |
+| [Jared](/rakuten-jared-cash-back-how-it-works/) | 10% | Was 2% |
 | JBL | 10% | Was 2% |
 | [Kate Spade](/rakuten-kate-spade-cash-back-how-it-works/) | 10% | Same |
 | [Kay Jewelers](/rakuten-kay-jewelers-cash-back-how-it-works/) | 10% | Was 2% |
-| Kids Foot Locker | 10% | Was 6% |
+| [Kids Foot Locker](/rakuten-kids-foot-locker-cash-back-how-it-works/) | 10% | Was 6% |
 | Meta | 10% | Was 20% |
 | [Michael Kors](/rakuten-michael-kors-cash-back-how-it-works/) | 10% | Same |
 | Michael Kors Outlet | 10% | Same |

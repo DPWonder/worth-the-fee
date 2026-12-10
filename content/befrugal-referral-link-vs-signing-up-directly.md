@@ -1,13 +1,13 @@
 ---
 title: "BeFrugal referral link vs signing up directly: which gets the $10 for less?"
 slug: befrugal-referral-link-vs-signing-up-directly
-description: "Read December 7, 2026: both routes showed a $10 bonus. Through a referral link it asked $10 in cash back; joining at befrugal.com asked $20."
+description: "Read December 10, 2026: both routes showed a $10 bonus. Through a referral link it asked $10 in cash back; joining at befrugal.com asked $20."
 topic: more
 cta: befrugal
-checked: 2026-12-07
+checked: 2026-12-10
 ---
 
-Both routes showed a new BeFrugal member the same $10 sign-up bonus on December 7, 2026, but the referral link asked for half the cash back: the bonus terms on the page a member's referral link opens said earn $10 in cash back within one year, while the bonus terms on BeFrugal's home page join form said earn $20 in cash back within one year. Joining is free either way, and a member gets one sign-up bonus at most.
+Both routes showed a new BeFrugal member the same $10 sign-up bonus on December 10, 2026, as on December 7, but the referral link asked for half the cash back: the bonus terms on the page a member's referral link opens said earn $10 in cash back within one year, while the bonus terms on BeFrugal's home page join form said earn $20 in cash back within one year. Joining is free either way, and a member gets one sign-up bonus at most.
 
 This page is information, not financial advice. The button on this page is this site's own refer-a-friend link. If you join through it and earn $10 or more in cash back within 365 days, the person who runs this site gets a $15 bonus from BeFrugal (its refer-a-friend page, read December 7, 2026). The offer is for people who do not have a BeFrugal account yet; existing members are not eligible as new referrals.
 

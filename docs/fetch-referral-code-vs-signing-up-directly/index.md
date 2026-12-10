@@ -1,7 +1,7 @@
 # Fetch referral code or signing up directly: what each gives, December 9, 2026
 
 Source: https://itsworththefee.com/fetch-referral-code-vs-signing-up-directly/
-Facts checked: 2026-12-09
+Facts checked: 2026-12-10
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
 On December 9, 2026, Fetch's referral page said a new user who joins with a member's referral code and snaps a first receipt typically gets 2,000 points, and Fetch's own help center gave anyone without a code the code SUPPORT for "extra points", amount not stated. Joining with no code at all carries no referral bonus, and no code of either kind can be added once the first receipt is in.
@@ -34,6 +34,7 @@ This site reads Fetch's referral page each morning along with the other programs
 | December 5, 2026 | Referral guide and FAQ | Typically 2,000 points | Enter the code before your first receipt |
 | December 7, 2026 | fetch.com/referral | Typically 2,000 points | Use the link or enter the code before the first receipt |
 | December 8, 2026 | fetch.com/referral | Typically 2,000 points | Use the link or enter the code before the first receipt |
+| December 10, 2026 | fetch.com/referral | Typically 2,000 points | Use the link or enter the code before the first receipt |
 | December 9, 2026 | fetch.com/referral | Typically 2,000 points | Use the link or enter the code before the first receipt |
 
 The page also says "special promos" can pay more per referral. None was shown on the referral page on December 9.

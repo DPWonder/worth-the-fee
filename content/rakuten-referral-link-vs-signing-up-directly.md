@@ -1,13 +1,13 @@
 ---
 title: Rakuten referral link vs signing up directly: which gets the $50 for less?
 slug: rakuten-referral-link-vs-signing-up-directly
-description: Read December 8, 2026: both a referral link and rakuten.com/50 offered $50. The link asked $50 in 90 days, no extension; the direct page $75 in 30 days.
+description: Read December 10, 2026: both a referral link and rakuten.com/50 offered $50. The link asked $50 in 90 days, no extension; the direct page $75 in 30 days.
 topic: rakuten
 cta: rakuten
-checked: 2026-12-09
+checked: 2026-12-10
 ---
 
-Yes, there is a Rakuten referral link that gives a bonus: on December 9, 2026 Rakuten's refer-a-friend page (rakuten.com/referral) offered a new member $50 after $50 of qualifying purchases within 90 days, shown through December 31. Both routes offered a new member $50 on December 8, 2026, as on December 6, but the referral link asked for less: $50 of qualifying purchases in any number of orders within 90 days, with no browser extension. Signing up directly at rakuten.com/50 asked for three purchases of $25 or more each ($75 at least) in your first 30 days, with Rakuten's browser extension installed. On December 6, joining from an ordinary store page, with neither, showed a $10 bonus; on December 8 the Best Buy store page as this site read it showed no joining figure at all.
+Yes, there is a Rakuten referral link that gives a bonus: on December 10, 2026, as on December 9, Rakuten's refer-a-friend page (rakuten.com/referral) offered a new member $50 after $50 of qualifying purchases within 90 days, shown through December 31. Both routes offered a new member $50 on December 10, 2026, as on December 6 and 8, but the referral link asked for less: $50 of qualifying purchases in any number of orders within 90 days, with no browser extension. Signing up directly at rakuten.com/50 asked for three purchases of $25 or more each ($75 at least) in your first 30 days, with Rakuten's browser extension installed. On December 6, joining from an ordinary store page, with neither, showed a $10 bonus; on December 8 the Best Buy store page as this site read it showed no joining figure at all.
 
 This page is information, not financial advice. The button on this page is this site's own refer-a-friend link. If you join through it and qualify, the person who runs this site also gets a bonus from Rakuten. The offer is for people who do not have a Rakuten account yet.
 
