@@ -383,18 +383,3 @@ section.homeqa { padding: 32px 0; }
 .alertbox input[type=email] { flex: 1 1 200px; font: inherit; padding: 8px 10px; border: 1px solid var(--line); border-radius: 8px; }
 .alertbox .hp { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }
 .alertbox .alertok { flex-basis: 100%; color: var(--ink, inherit); font-weight: 600; }
-
-/* unslop polish pass, 2026-12-10 (checklist: unslop by Damir Sokolovsky, @heydamir, CC BY 4.0).
-   Polish mode: same brand, same words, same buttons; only weight, case and shape. Undo: delete this block. */
-.eyebrow { text-transform: none; letter-spacing: 0; font-size: 14px; font-weight: 600; }
-.hero h1, .hubhead h1, .prose h1 { font-weight: 600; }
-.hero h1 { letter-spacing: -0.03em; }
-.brand { font-weight: 700; }
-.btn { border-radius: 10px; font-weight: 600; transition: filter .18s cubic-bezier(0.22,1,0.36,1); }
-.btn:hover { filter: brightness(1.05); }
-.calctabs button, .seg button, .ocquick button, .watch button, .myrm { border-radius: 8px; }
-nav[aria-label="Topics"] a { border-radius: 8px; }
-nav[aria-label="Topics"] a.navoffers { font-weight: 600; }
-th { text-transform: none; letter-spacing: 0; font-size: 14px; }
-.fcols h4 { text-transform: none; letter-spacing: 0; font-size: 15px; }
-a.tgo, .tag, .num { font-weight: 600; }
