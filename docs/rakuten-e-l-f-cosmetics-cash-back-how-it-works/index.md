@@ -1,15 +1,16 @@
 # Rakuten e.l.f. Cosmetics cash back today: 5%
 
 Source: https://itsworththefee.com/rakuten-e-l-f-cosmetics-cash-back-how-it-works/
-Rates read: 2026-12-09
+Rates read: 2026-12-10
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On December 9, 2026, Rakuten's page for e.l.f. Cosmetics showed 5% cash back. Rakuten's terms on that page, read December 2, 2026, say a coupon or promo code not listed on Rakuten may void the cash back. That is the lowest of our 8 daily readings since Dec 2; the highest was 10%, last seen Dec 6. BeFrugal's page for e.l.f. Cosmetics showed 10% cash back the same morning. Capital One Shopping's page for e.l.f. Cosmetics showed 7.5% back in Shopping Rewards, redeemed for e-gift cards, the same day.
+On December 10, 2026, Rakuten's page for e.l.f. Cosmetics showed 5% cash back. Rakuten's terms on that page, read December 2, 2026, say a coupon or promo code not listed on Rakuten may void the cash back. That is the lowest of our 9 daily readings since Dec 2; the highest was 10%, last seen Dec 6. BeFrugal's page for e.l.f. Cosmetics showed 10% cash back the same morning. Capital One Shopping's page for e.l.f. Cosmetics showed 7.5% back in Shopping Rewards, redeemed for e-gift cards, the same day.
 
 ## Every reading of e.l.f. Cosmetics
 
 | Day read | Headline rate |
 |---|---|
+| 2026-12-10 | 5% |
 | 2026-12-09 | 5% |
 | 2026-12-08 | 5% |
 | 2026-12-07 | 5% |
@@ -29,13 +30,13 @@ Read 2026-12-02.
 ## Quick answers
 
 **What is the Rakuten cash back rate at e.l.f. Cosmetics today?**
-On December 9, 2026, Rakuten's page for e.l.f. Cosmetics showed 5% cash back. Rakuten's terms on that page, read December 2, 2026, say a coupon or promo code not listed on Rakuten may void the cash back. That is the lowest of our 8 daily readings since Dec 2; the highest was 10%, last seen Dec 6. BeFrugal's page for e.l.f. Cosmetics showed 10% cash back the same morning. Capital One Shopping's page for e.l.f. Cosmetics showed 7.5% back in Shopping Rewards, redeemed for e-gift cards, the same day.
+On December 10, 2026, Rakuten's page for e.l.f. Cosmetics showed 5% cash back. Rakuten's terms on that page, read December 2, 2026, say a coupon or promo code not listed on Rakuten may void the cash back. That is the lowest of our 9 daily readings since Dec 2; the highest was 10%, last seen Dec 6. BeFrugal's page for e.l.f. Cosmetics showed 10% cash back the same morning. Capital One Shopping's page for e.l.f. Cosmetics showed 7.5% back in Shopping Rewards, redeemed for e-gift cards, the same day.
 
 **What is the highest Rakuten rate e.l.f. Cosmetics has shown?**
-The highest of our 8 daily readings since December 2, 2026 is 10% cash back, last seen December 6, 2026. The lowest is 5% cash back, last seen December 9, 2026.
+The highest of our 9 daily readings since December 2, 2026 is 10% cash back, last seen December 6, 2026. The lowest is 5% cash back, last seen December 10, 2026.
 
 **How often does the Rakuten rate at e.l.f. Cosmetics change?**
-In 8 daily readings since December 2, 2026, the headline changed 1 time. It has shown 5% cash back since December 7, 2026.
+In 9 daily readings since December 2, 2026, the headline changed 1 time. It has shown 5% cash back since December 7, 2026.
 
 **What is excluded from Rakuten cash back at e.l.f. Cosmetics?**
 As read on December 2, 2026 from the terms on Rakuten's page for e.l.f. Cosmetics: A coupon or promo code that is not listed on Rakuten may void the cash back. No other exclusion is listed on Rakuten's page for e.l.f.

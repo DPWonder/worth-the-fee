@@ -1,12 +1,12 @@
 # Which cash back site pays most at Viator today?
 
 Source: https://itsworththefee.com/which-cash-back-site-pays-most-at-viator/
-Rates read: 2026-12-09
+Rates read: 2026-12-10
 Publisher: Worth the Fee (independent; this page carries disclosed referral links)
 
-On December 9, 2026, Rakuten showed the highest headline rate at Viator, 10% against 8% on BeFrugal and 3% on Capital One Shopping.
+On December 10, 2026, Rakuten showed the highest headline rate at Viator, 10% against 8% on BeFrugal and 3% on Capital One Shopping.
 
-| Site | Viator, 2026-12-09 |
+| Site | Viator, 2026-12-10 |
 |---|---|
 | Rakuten | 10% |
 | BeFrugal | 8% |
@@ -16,7 +16,7 @@ This page is information, not financial advice.
 
 ## Which cash back site pays the most at Viator today?
 
-On December 9, 2026, Rakuten showed the highest headline rate at Viator, 10% against 8% on BeFrugal and 3% on Capital One Shopping.
+On December 10, 2026, Rakuten showed the highest headline rate at Viator, 10% against 8% on BeFrugal and 3% on Capital One Shopping.
 
 ## Do the three sites pay in the same form?
 
@@ -24,5 +24,5 @@ Rakuten pays cash back by check or PayPal, or as Amex or Bilt points. BeFrugal p
 
 ## Is the Viator rate the same on every item?
 
-Each site states its own exclusions on its Viator page, and a rate can change within a day. These are the headline rates read once on December 9, 2026; the rate a site shows when you activate is the one that counts.
+Each site states its own exclusions on its Viator page, and a rate can change within a day. These are the headline rates read once on December 10, 2026; the rate a site shows when you activate is the one that counts.
 

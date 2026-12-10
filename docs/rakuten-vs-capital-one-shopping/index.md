@@ -4,7 +4,7 @@ Source: https://itsworththefee.com/rakuten-vs-capital-one-shopping/
 Facts checked: 2026-12-08
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On December 8, 2026, Rakuten's referral bonus was $50 (cash or points) after $50 of qualifying purchases within 90 days; Capital One Shopping's, read December 7, was $80 in Shopping Rewards, redeemed for e-gift cards. Of 103 stores read on both sites on December 9, 2026, Rakuten's headline rate was higher at 63, Capital One Shopping's at 16 ([store by store](/rakuten-vs-capital-one-shopping-rates-today/)).
+On December 8, 2026, Rakuten's referral bonus was $50 (cash or points) after $50 of qualifying purchases within 90 days; Capital One Shopping's, read December 7, was $80 in Shopping Rewards, redeemed for e-gift cards. Of 101 stores read on both sites on December 10, 2026, Rakuten's headline rate was higher at 58, Capital One Shopping's at 18 ([store by store](/rakuten-vs-capital-one-shopping-rates-today/)).
 
 Capital One Shopping's referral terms, read December 1, pay the $80 after installing its browser extension within 7 days and spending at least $10 within 30 days. Rakuten pays by check or PayPal four times a year; Capital One Shopping's rewards have no cash value and are redeemed for e-gift cards from a $5.00 balance. Only one of the two can track a given order.
 
@@ -86,7 +86,7 @@ New to both? Each program's new-member offer and its steps: [Capital One Shoppin
 ## Quick answers
 
 **Which pays the higher cash back rate, Rakuten or Capital One Shopping?**
-Of 103 stores read on both sites on December 9, 2026, Rakuten's headline rate was higher at 63, Capital One Shopping's at 16. Which one is higher changes by store and by day; every store, read every morning, is on the store-by-store comparison page.
+Of 101 stores read on both sites on December 10, 2026, Rakuten's headline rate was higher at 58, Capital One Shopping's at 18. Which one is higher changes by store and by day; every store, read every morning, is on the store-by-store comparison page.
 
 **How does the Rakuten $50 referral bonus work?**
 As read December 8, 2026, a new member who joins through a referral link and makes qualifying purchases totaling at least $50 within 90 days gets $50, as cash by check or PayPal or as Amex or Bilt points. Amazon.com orders do not count.

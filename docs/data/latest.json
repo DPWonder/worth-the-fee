@@ -4,9 +4,9 @@
  "license": "https://creativecommons.org/licenses/by/4.0/",
  "credit_as": "Source: Worth the Fee (itsworththefee.com)",
  "how_read": "Once a day, at about 5 AM Pacific, a script reads each public page and records what it shows.",
- "date_read": "2026-12-09",
+ "date_read": "2026-12-10",
  "rakuten_store_rates": {
-  "date_read": "2026-12-09",
+  "date_read": "2026-12-10",
   "page": "https://itsworththefee.com/rakuten-cash-back-rates-today-by-store/",
   "history": "https://itsworththefee.com/data/rakuten-rates.csv",
   "rates": {
@@ -38,7 +38,7 @@
    "Anker": "4%",
    "Ann Taylor": "2%",
    "Apple": "2%",
-   "Arc'teryx": "2%",
+   "Arc'teryx": "5%",
    "Ariat": "2%",
    "Arlo": "None",
    "Ashley": "2%",
@@ -74,7 +74,7 @@
    "Bloomingdale's": "2%",
    "Blue Apron": "20%",
    "Blue Nile": "None",
-   "Bluemercury": "2%",
+   "Bluemercury": "12%",
    "Bobbi Brown": "4%",
    "Boden": "2%",
    "Bombas": "2%",
@@ -96,12 +96,12 @@
    "Callaway Golf": "3%",
    "Calpak": "2%",
    "Calvin Klein": "2%",
-   "Canon": "Up to 2.5%",
+   "Canon": "10%",
    "Caraway": "2%",
    "Carhartt": "2%",
-   "Carter's": "4%",
+   "Carter's": "10%",
    "Casper": "3%",
-   "CB2": "Up to 2%",
+   "CB2": "Up to 4%",
    "Chaco": "3%",
    "Champs Sports": "3%",
    "Charlotte Tilbury": "2%",
@@ -156,7 +156,7 @@
    "Eileen Fisher": "2%",
    "Enterprise": "None",
    "Epson": "2%",
-   "Estee Lauder": "3%",
+   "Estee Lauder": "10%",
    "Etsy": "1%",
    "Everlane": "2%",
    "Expedia": "Up to 6%",
@@ -168,7 +168,7 @@
    "Fenty Beauty": "2%",
    "Finish Line": "8%",
    "Florsheim": "6%",
-   "Foot Locker": "6%",
+   "Foot Locker": "10%",
    "FTD": "15%",
    "GameStop": "None",
    "Gap": "2%",
@@ -225,8 +225,8 @@
    "J.Crew Factory": "2%",
    "J.Jill": "2%",
    "Janie and Jack": "2%",
-   "Jared": "2%",
-   "JBL": "2%",
+   "Jared": "10%",
+   "JBL": "10%",
    "JCPenney": "None",
    "JD Sports": "3%",
    "JetBlue Vacations": "1%",
@@ -235,14 +235,14 @@
    "Jos. A. Bank": "2.5%",
    "Journeys": "3%",
    "Kate Spade": "10%",
-   "Kay Jewelers": "2%",
+   "Kay Jewelers": "10%",
    "Kayak": "None",
    "Keds": "2%",
    "Keen": "4%",
    "Kendra Scott": "3%",
    "Kenneth Cole": "4%",
    "Keurig": "2%",
-   "Kids Foot Locker": "6%",
+   "Kids Foot Locker": "10%",
    "Kiehl's": "2%",
    "Kipling": "None",
    "Kirkland's": "None",
@@ -275,7 +275,7 @@
    "Lululemon": "None",
    "Lulus": "2%",
    "MAC Cosmetics": "8%",
-   "Macy's": "6%",
+   "Macy's": "4%",
    "Madewell": "2%",
    "Mango": "2%",
    "Marc Jacobs": "2%",
@@ -288,13 +288,13 @@
    "Mejuri": "2%",
    "Men's Wearhouse": "2.5%",
    "Merrell": "3%",
-   "Meta": "20%",
+   "Meta": "10%",
    "MeUndies": "2%",
    "Michael Kors": "10%",
    "Michael Kors Outlet": "10%",
    "Mint Mobile": "Up to $10",
    "Minted": "2%",
-   "Mixbook": "4%",
+   "Mixbook": "10%",
    "ModCloth": "5%",
    "Monoprice": "2%",
    "Motorola": "2%",
@@ -314,7 +314,7 @@
    "New Balance": "3%",
    "Newegg": "1%",
    "NFL Shop": "2%",
-   "Nike": "2%",
+   "Nike": "4%",
    "Nine West": "2%",
    "Nordstrom": "None",
    "Nordstrom Rack": "2%",
@@ -322,9 +322,9 @@
    "Norton": "20%",
    "NYX Cosmetics": "4%",
    "Oakley": "Up to 8%",
-   "Office Depot": "Up to 8%",
+   "Office Depot": "2%",
    "Old Navy": "2%",
-   "Omaha Steaks": "4%",
+   "Omaha Steaks": "10%",
    "Oofos": "2%",
    "Orbitz": "Up to 3%",
    "Oriental Trading": "2%",
@@ -516,66 +516,101 @@
    "Zwilling": "1.5%"
   },
   "stores_read": 504,
-  "compared_with": "2026-12-08",
+  "compared_with": "2026-12-09",
   "rose": [
    {
-    "store": "Meta",
+    "store": "Bluemercury",
     "from": "2%",
-    "to": "20%"
-   },
-   {
-    "store": "Dick's Sporting Goods",
-    "from": "2%",
-    "to": "9%"
-   },
-   {
-    "store": "Dyson",
-    "from": "10%",
     "to": "12%"
    },
    {
-    "store": "Best Buy",
-    "from": "Up to 6%",
-    "to": "Up to 7.5%"
+    "store": "Jared",
+    "from": "2%",
+    "to": "10%"
    },
    {
-    "store": "Samsung",
+    "store": "JBL",
+    "from": "2%",
+    "to": "10%"
+   },
+   {
+    "store": "Kay Jewelers",
+    "from": "2%",
+    "to": "10%"
+   },
+   {
+    "store": "Canon",
+    "from": "Up to 2.5%",
+    "to": "10%"
+   },
+   {
+    "store": "Estee Lauder",
+    "from": "3%",
+    "to": "10%"
+   },
+   {
+    "store": "Carter's",
+    "from": "4%",
+    "to": "10%"
+   },
+   {
+    "store": "Mixbook",
+    "from": "4%",
+    "to": "10%"
+   },
+   {
+    "store": "Omaha Steaks",
+    "from": "4%",
+    "to": "10%"
+   },
+   {
+    "store": "Foot Locker",
+    "from": "6%",
+    "to": "10%"
+   },
+   {
+    "store": "Kids Foot Locker",
+    "from": "6%",
+    "to": "10%"
+   },
+   {
+    "store": "Arc'teryx",
+    "from": "2%",
+    "to": "5%"
+   },
+   {
+    "store": "CB2",
     "from": "Up to 2%",
-    "to": "Up to 3%"
+    "to": "Up to 4%"
+   },
+   {
+    "store": "Nike",
+    "from": "2%",
+    "to": "4%"
    }
   ],
   "fell": [
    {
-    "store": "Bloomingdale's",
-    "from": "10%",
+    "store": "Meta",
+    "from": "20%",
+    "to": "10%"
+   },
+   {
+    "store": "Office Depot",
+    "from": "Up to 8%",
     "to": "2%"
    },
    {
-    "store": "Men's Wearhouse",
-    "from": "10%",
-    "to": "2.5%"
-   },
-   {
-    "store": "Tory Burch",
+    "store": "Macy's",
     "from": "6%",
-    "to": "2%"
-   },
-   {
-    "store": "Estee Lauder",
-    "from": "5%",
-    "to": "3%"
-   },
-   {
-    "store": "Nike",
-    "from": "4%",
-    "to": "2%"
+    "to": "4%"
    }
   ],
-  "unchanged": 482,
+  "unchanged": 475,
   "changes_page": "https://itsworththefee.com/rakuten-cash-back-rate-changes-today/"
  },
  "rakuten_promotions": {
-  "date_read": "2026-12-09",
+  "date_read": "2026-12-10",
   "page": "https://itsworththefee.com/is-rakuten-having-a-sale-today/",
   "page_read": "https://www.rakuten.com/f/promotion",
   "headline": "Extra Cash Back stores",
@@ -583,7 +618,7 @@
   "end_date_stated": ""
  },
  "chase_sapphire_welcome_offers": {
-  "date_read": "2026-12-09",
+  "date_read": "2026-12-10",
   "page": "https://itsworththefee.com/chase-sapphire-bonus-today/",
   "offers": [
    {
@@ -617,7 +652,7 @@
   ]
  },
  "befrugal_store_rates": {
-  "date_read": "2026-12-09",
+  "date_read": "2026-12-10",
   "page": "https://itsworththefee.com/rakuten-vs-befrugal-rates-today/",
   "history": "https://itsworththefee.com/data/befrugal-rates.csv",
   "how_read": "The headline rate on each store's public page on befrugal.com; 'Up to' is recorded when the page says it.",
@@ -755,7 +790,7 @@
    "HSN": "11.0%",
    "Hydro Flask": "7.0%",
    "iHerb": "Up to 15.1%",
-   "IHG": "Up to 8.0%",
+   "IHG": "Up to 9.0%",
    "Instacart": "$5.00",
    "iRobot": "Up to 13.0%",
    "IT Cosmetics": "None",
@@ -802,7 +837,7 @@
    "Mattress Firm": "8.0%",
    "Maurices": "10.5%",
    "McAfee": "Up to 50.0%",
-   "Men's Wearhouse": "16.0%",
+   "Men's Wearhouse": "8.0%",
    "Merrell": "7.0%",
    "Michael Kors": "9.0%",
    "Michaels": "7.0%",
@@ -932,7 +967,7 @@
    "Vitamix": "10.0%",
    "Vivid Seats": "Up to 9.0%",
    "Vrbo": "7.0%",
-   "Walgreens": "8.5%",
+   "Walgreens": "13.0%",
    "Walmart": "Up to 18.0%",
    "Warby Parker": "7.0%",
    "Wayfair": "None",

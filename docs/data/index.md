@@ -8,15 +8,15 @@ Updated: each morning, after the reading at about 5 AM Pacific.
 
 | File | What it holds | Columns or fields | Newest reading |
 |---|---|---|---|
-| https://itsworththefee.com/data/befrugal-rates.csv | Every daily reading of BeFrugal's headline rate at the stores it lists. | date, store, rate | 2026-12-09 |
-| https://itsworththefee.com/data/capital-one-shopping-rates.csv | Every daily reading of Capital One Shopping's headline rewards rate at the stores read there. | date, store, rate | 2026-12-09 |
-| https://itsworththefee.com/data/card-offers.csv | Chase Sapphire welcome offers, by day. | date, card, source, points, spend, months | 2026-12-09 |
-| https://itsworththefee.com/data/highs.json | Stores whose Rakuten rate today equals the highest recorded for them (at least 5 readings, and the rate has varied). | store, rate, days_read, first_seen, at_this_rate_since, page | 2026-12-09 |
-| https://itsworththefee.com/data/latest.json | The newest reading of everything in one file. | rakuten_store_rates, rakuten_promotions, chase_sapphire_welcome_offers, befrugal_store_rates | 2026-12-09 |
-| https://itsworththefee.com/data/movers.json | Stores whose Rakuten rate today differs from the reading before it. | store, from, to, direction, previous_reading, page | 2026-12-09 |
-| https://itsworththefee.com/data/program-offers.csv | Sign-up and referral bonuses as each program's own public page states them, by day. | date, program, source_url, bonus_as_stated, condition_as_stated, note | 2026-12-09 |
-| https://itsworththefee.com/data/rakuten-events.csv | The headline on Rakuten's promotions page, by day. | date, page, headline, stores_stated, ends, at10, at15, tracked | 2026-12-09 |
-| https://itsworththefee.com/data/rakuten-rates.csv | Every daily reading of Rakuten's headline rate at every store. | date, store, rate | 2026-12-09 |
+| https://itsworththefee.com/data/befrugal-rates.csv | Every daily reading of BeFrugal's headline rate at the stores it lists. | date, store, rate | 2026-12-10 |
+| https://itsworththefee.com/data/capital-one-shopping-rates.csv | Every daily reading of Capital One Shopping's headline rewards rate at the stores read there. | date, store, rate | 2026-12-10 |
+| https://itsworththefee.com/data/card-offers.csv | Chase Sapphire welcome offers, by day. | date, card, source, points, spend, months | 2026-12-10 |
+| https://itsworththefee.com/data/highs.json | Stores whose Rakuten rate today equals the highest recorded for them (at least 5 readings, and the rate has varied). | store, rate, days_read, first_seen, at_this_rate_since, page | 2026-12-10 |
+| https://itsworththefee.com/data/latest.json | The newest reading of everything in one file. | rakuten_store_rates, rakuten_promotions, chase_sapphire_welcome_offers, befrugal_store_rates | 2026-12-10 |
+| https://itsworththefee.com/data/movers.json | Stores whose Rakuten rate today differs from the reading before it. | store, from, to, direction, previous_reading, page | 2026-12-10 |
+| https://itsworththefee.com/data/program-offers.csv | Sign-up and referral bonuses as each program's own public page states them, by day. | date, program, source_url, bonus_as_stated, condition_as_stated, note | 2026-12-10 |
+| https://itsworththefee.com/data/rakuten-events.csv | The headline on Rakuten's promotions page, by day. | date, page, headline, stores_stated, ends, at10, at15, tracked | 2026-12-10 |
+| https://itsworththefee.com/data/rakuten-rates.csv | Every daily reading of Rakuten's headline rate at every store. | date, store, rate | 2026-12-10 |
 | https://itsworththefee.com/data/search.json |  | day, read, stores |  |
 | https://itsworththefee.com/data/which-cash-back-site-pays-most-today.csv |  | store, read_on, rakuten, befrugal, capitaloneshopping, highest, page |  |
 | https://itsworththefee.com/data/which-cash-back-site-pays-most-today.json |  | title, publisher, source, license, credit, read_on, note, stores |  |

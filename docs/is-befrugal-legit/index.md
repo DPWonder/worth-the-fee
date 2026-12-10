@@ -1,14 +1,14 @@
 # Is BeFrugal legit? What its BBB, Trustpilot and payout pages show
 
 Source: https://itsworththefee.com/is-befrugal-legit/
-Facts checked: 2026-12-05
+Facts checked: 2026-12-09
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
 Yes, BeFrugal is a real, working cash back site: on December 4, 2026 the Better Business Bureau's own profile rated it A, listed it as accredited since July 18, 2011, and dated the business to July 1, 2009. Its terms name the owner as Capital Intellect Inc. of Boston, and it pays members on request from $0.01 by PayPal, direct deposit, Venmo or Zelle.
 
 On this site's own readings of December 5, 2026, BeFrugal's headline rate was higher than Rakuten's at 63 of the 78 stores where both showed a percentage, equal at 4 and lower at 11. So it is not only real, it often shows the higher rate; the store-by-store table is on [which cash back site pays most today](/which-cash-back-site-pays-most-today/).
 
-What a new member gets: BeFrugal's refer-a-friend page, read December 5, 2026, said a member referred by link gets "a $10 sign-up bonus once they earn $10 in Cash Back". The link and its rules are on [the BeFrugal referral link, December 2026](/befrugal-referral-link-december-2026/).
+What a new member gets: BeFrugal's refer-a-friend page, re-read December 9, 2026, still said a member referred by link gets "a $10 sign-up bonus once they earn $10 in Cash Back". The link and its rules are on [the BeFrugal referral link, December 2026](/befrugal-referral-link-december-2026/).
 
 This page is information, not financial advice. The button on this page is this site's own refer-a-friend link; what it pays the person who runs this site is stated beside the button.
 
@@ -99,8 +99,8 @@ It is legit. On December 4, 2026 the BBB rated it A and listed it as accredited 
 **What is BeFrugal's Trustpilot rating?**
 4.1 from 2,481 reviews, read December 4, 2026; 78% of reviews were five stars and 12% one star.
 
-**Who owns BeFrugal?**
-Capital Intellect Inc., per BeFrugal's terms, with a Boston mailing address.
+**Does BeFrugal really pay a sign-up bonus?**
+Yes, $10, but it is earned: on December 9, 2026 BeFrugal's refer-a-friend page said a referred member gets it once they earn $10 in cash back, while the bonus terms on the same page said $20 in cash back within one year. Details on [how the BeFrugal sign-up bonus works](/befrugal-sign-up-bonus-how-it-works/).
 
 ## Sources
 

@@ -1,15 +1,16 @@
 # Rakuten Mattress Firm cash back today: up to 4%
 
 Source: https://itsworththefee.com/rakuten-mattress-firm-cash-back-how-it-works/
-Rates read: 2026-12-09
+Rates read: 2026-12-10
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On December 9, 2026, Rakuten's page for Mattress Firm showed up to 4% cash back. Rakuten's terms on that page, read December 8, 2026, say orders by phone, by chat, through a Sleep Expert's email or made in store with DreamHUB earn nothing. That is the lowest of our 8 daily readings since Dec 2; the highest was up to 10%, last seen Dec 7. BeFrugal's page for Mattress Firm showed 8% cash back the same morning.
+On December 10, 2026, Rakuten's page for Mattress Firm showed up to 4% cash back. Rakuten's terms on that page, read December 8, 2026, say orders by phone, by chat, through a Sleep Expert's email or made in store with DreamHUB earn nothing. That is the lowest of our 9 daily readings since Dec 2; the highest was up to 10%, last seen Dec 7. BeFrugal's page for Mattress Firm showed 8% cash back the same morning.
 
 ## Every reading of Mattress Firm
 
 | Day read | Headline rate |
 |---|---|
+| 2026-12-10 | Up to 4% |
 | 2026-12-09 | Up to 4% |
 | 2026-12-08 | Up to 4% |
 | 2026-12-07 | Up to 10% |
@@ -31,13 +32,13 @@ Read 2026-12-08.
 ## Quick answers
 
 **What is the Rakuten cash back rate at Mattress Firm today?**
-On December 9, 2026, Rakuten's page for Mattress Firm showed up to 4% cash back. Rakuten's terms on that page, read December 8, 2026, say orders by phone, by chat, through a Sleep Expert's email or made in store with DreamHUB earn nothing. That is the lowest of our 8 daily readings since Dec 2; the highest was up to 10%, last seen Dec 7. BeFrugal's page for Mattress Firm showed 8% cash back the same morning.
+On December 10, 2026, Rakuten's page for Mattress Firm showed up to 4% cash back. Rakuten's terms on that page, read December 8, 2026, say orders by phone, by chat, through a Sleep Expert's email or made in store with DreamHUB earn nothing. That is the lowest of our 9 daily readings since Dec 2; the highest was up to 10%, last seen Dec 7. BeFrugal's page for Mattress Firm showed 8% cash back the same morning.
 
 **What is the highest Rakuten rate Mattress Firm has shown?**
-The highest of our 8 daily readings since December 2, 2026 is up to 10% cash back, last seen December 7, 2026. The lowest is up to 4% cash back, last seen December 9, 2026.
+The highest of our 9 daily readings since December 2, 2026 is up to 10% cash back, last seen December 7, 2026. The lowest is up to 4% cash back, last seen December 10, 2026.
 
 **How often does the Rakuten rate at Mattress Firm change?**
-In 8 daily readings since December 2, 2026, the headline changed 2 times. It has shown up to 4% cash back since December 8, 2026.
+In 9 daily readings since December 2, 2026, the headline changed 2 times. It has shown up to 4% cash back since December 8, 2026.
 
 **What is excluded from Rakuten cash back at Mattress Firm?**
 As read on December 8, 2026 from the terms on Rakuten's page for Mattress Firm: Orders placed by phone or by chat on Mattress Firm's site earn nothing. Orders created in a store with DreamHUB, and orders placed through an email from a Sleep Expert, earn nothing. Cash back counts only once the product is delivered and the order is confirmed as fulfilled. A coupon code not listed on Rakuten may void the cash back.

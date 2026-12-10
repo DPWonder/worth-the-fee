@@ -1,27 +1,34 @@
 # Stores at their highest Rakuten rate today, December 2026
 
 Source: https://itsworththefee.com/rakuten-stores-at-highest-rate-today/
-Rates read: 2026-12-09
+Rates read: 2026-12-10
 Publisher: Worth the Fee (independent; this page ends with a disclosed referral link)
 
-On December 9, 2026, 15 of 490 stores we read daily showed their highest Rakuten rate since Nov 24, 162 were below it and 313 never moved. "Highest" means the highest of our own daily readings since November 24, 2026, not the highest ever.
+On December 10, 2026, 22 of 491 stores we read daily showed their highest Rakuten rate since Nov 24, 157 were below it and 312 never moved. "Highest" means the highest of our own daily readings since November 24, 2026, not the highest ever.
 
-## At their highest reading on December 9, 2026
+## At their highest reading on December 10, 2026
 
 | Store | Rate | Lowest reading |
 |---|---|---|
 | McAfee | 95% | 30% |
-| Meta | 20% | 2% |
 | AliExpress | 18% | 2% |
 | Sixt | 12% | 4% |
+| Canon | 10% | Up to 2.5% |
 | EyeBuyDirect | Up to 10% | Up to 5% |
+| Jared | 10% | 2% |
+| JBL | 10% | 2% |
+| Kay Jewelers | 10% | 2% |
+| Kids Foot Locker | 10% | 3% |
 | Michael Kors Outlet | 10% | 2% |
+| Omaha Steaks | 10% | 4% |
 | Shipt | Up to 10% | Up to 5% |
 | Booking.com | Up to 8% | Up to 5% |
 | Agoda | 6% | 3% |
+| Arc'teryx | 5% | 2% |
 | Avis | 5% | 2.5% |
 | Budget | 5% | 2.5% |
 | Best Western | 4% | 2% |
+| CB2 | Up to 4% | Up to 2% |
 | Shutterfly | 4% | 2% |
 | Sleep Number | 4% | 2% |
 | Sharper Image | 3% | None |
@@ -33,10 +40,16 @@ On December 9, 2026, 15 of 490 stores we read daily showed their highest Rakuten
 | NordVPN | 20% | 100% (Dec 7) |
 | FTD | 15% | 20% (Dec 7) |
 | ProFlowers | 15% | 20% (Dec 7) |
+| Bluemercury | 12% | 15% (Nov 30) |
 | Dyson | 12% | 20% (Nov 30) |
 | Adidas | Up to 10% | Up to 15% (Nov 30) |
+| Carter's | 10% | 20% (Nov 30) |
+| Estee Lauder | 10% | 15% (Nov 30) |
+| Foot Locker | 10% | 15% (Nov 30) |
 | Kate Spade | 10% | 20% (Dec 1) |
+| Meta | 10% | 20% (Dec 9) |
 | Michael Kors | 10% | 15% (Nov 30) |
+| Mixbook | 10% | 12% (Dec 6) |
 | Under Armour | 10% | 20% (Dec 3) |
 | Viator | 10% | 15% (Nov 30) |
 | Dermstore | 9% | 20% (Nov 30) |
@@ -44,17 +57,13 @@ On December 9, 2026, 15 of 490 stores we read daily showed their highest Rakuten
 | Finish Line | 8% | 15% (Nov 30) |
 | MAC Cosmetics | 8% | 15% (Nov 30) |
 | Oakley | Up to 8% | Up to 25% (Nov 30) |
-| Office Depot | Up to 8% | Up to 15% (Nov 30) |
 | Priceline | Up to 8% | Up to 10% (Dec 1) |
 | Sunglass Hut | Up to 8% | Up to 15% (Nov 30) |
 | Best Buy | Up to 7.5% | Up to 8% (Nov 24) |
 | Expedia | Up to 6% | Up to 15% (Nov 30) |
-| Foot Locker | 6% | 15% (Nov 30) |
 | Hotels.com | Up to 6% | Up to 15% (Nov 30) |
 | Hydro Flask | 6% | 9% (Dec 6) |
 | IHG | 6% | 15% (Nov 30) |
-| Kids Foot Locker | 6% | 10% (Dec 7) |
-| Macy's | 6% | 15% (Nov 30) |
 | Vrbo | 6% | Up to 15% (Nov 30) |
 | Woot | Up to 6% | Up to 12% (Dec 6) |
 | Brilliant Earth | Up to 5% | Up to 10% (Dec 2) |
@@ -64,15 +73,14 @@ On December 9, 2026, 15 of 490 stores we read daily showed their highest Rakuten
 | StubHub | 5% | 7% (Nov 25) |
 | Vitamix | 4.5% | 10% (Dec 7) |
 | Bobbi Brown | 4% | 10% (Dec 2) |
-| Carter's | 4% | 20% (Nov 30) |
 | Chewy | 4% | 15% (Nov 30) |
 | Crate & Barrel | Up to 4% | Up to 15% (Nov 30) |
 | Hugo Boss | 4% | 10% (Dec 7) |
 | LensCrafters | 4% | 15% (Nov 30) |
+| Macy's | 4% | 15% (Nov 30) |
 | Mattress Firm | Up to 4% | Up to 10% (Dec 7) |
-| Mixbook | 4% | 12% (Dec 6) |
 | Nautica | 4% | 10% (Dec 7) |
-| Omaha Steaks | 4% | 10% (Dec 7) |
+| Nike | 4% | 10% (Dec 1) |
 | Philips Home Appliances | 4% | 6% (Dec 5) |
 | Ray-Ban | Up to 4% | Up to 25% (Nov 30) |
 | Sephora | 4% | 8% (Nov 30) |
@@ -87,7 +95,6 @@ On December 9, 2026, 15 of 490 stores we read daily showed their highest Rakuten
 | Champs Sports | 3% | 15% (Nov 30) |
 | Crocs | 3% | 15% (Nov 30) |
 | CVS | 3% | 12% (Nov 29) |
-| Estee Lauder | 3% | 15% (Nov 30) |
 | Hey Dude | 3% | 10% (Dec 7) |
 | Hoka | 3% | 15% (Nov 30) |
 | JD Sports | 3% | 15% (Nov 30) |
@@ -100,7 +107,6 @@ On December 9, 2026, 15 of 490 stores we read daily showed their highest Rakuten
 | Skechers | 3% | 20% (Nov 30) |
 | Sperry | 3% | 4% (Dec 3) |
 | Steve Madden | 3% | 15% (Nov 30) |
-| Canon | Up to 2.5% | 10% (Dec 7) |
 | Glossier | 2.5% | 15% (Nov 30) |
 | Godiva | 2.5% | 10% (Dec 7) |
 | LEGO | Up to 2.5% | Up to 20% (Dec 4) |
@@ -116,7 +122,6 @@ On December 9, 2026, 15 of 490 stores we read daily showed their highest Rakuten
 | Bergdorf Goodman | 2% | Up to 15% (Dec 7) |
 | Birkenstock | 2% | 10% (Dec 7) |
 | Bloomingdale's | 2% | 15% (Nov 30) |
-| Bluemercury | 2% | 15% (Nov 30) |
 | Brooks Brothers | 2% | 15% (Nov 30) |
 | Brooks Running | 2% | 10% (Dec 7) |
 | Carhartt | 2% | 10% (Dec 7) |
@@ -141,9 +146,6 @@ On December 9, 2026, 15 of 490 stores we read daily showed their highest Rakuten
 | iRobot | 2% | 10% (Dec 7) |
 | J.Crew | 2% | 10% (Nov 24) |
 | J.Jill | 2% | 10% (Dec 7) |
-| Jared | 2% | 10% (Dec 7) |
-| JBL | 2% | 10% (Dec 7) |
-| Kay Jewelers | 2% | 10% (Dec 7) |
 | Kiehl's | 2% | 15% (Nov 30) |
 | L.L.Bean | 2% | 15% (Nov 30) |
 | Lands' End | 2% | 15% (Nov 30) |
@@ -158,7 +160,7 @@ On December 9, 2026, 15 of 490 stores we read daily showed their highest Rakuten
 | Minted | 2% | 10% (Dec 7) |
 | NARS | 2% | 4% (Dec 6) |
 | Neiman Marcus | 2% | Up to 20% (Dec 2) |
-| Nike | 2% | 10% (Dec 1) |
+| Office Depot | 2% | Up to 15% (Nov 30) |
 | Old Navy | 2% | 15% (Nov 30) |
 | Origins | 2% | 10% (Dec 7) |
 | P.C. Richard & Son | 2% | 6% (Dec 6) |
@@ -279,7 +281,6 @@ On December 9, 2026, 15 of 490 stores we read daily showed their highest Rakuten
 | Altra | 2% |
 | Ann Taylor | 2% |
 | Apple | 2% |
-| Arc'teryx | 2% |
 | Ariat | 2% |
 | ASOS | 2% |
 | Asus | 2% |
@@ -306,7 +307,6 @@ On December 9, 2026, 15 of 490 stores we read daily showed their highest Rakuten
 | Calpak | 2% |
 | Calvin Klein | 2% |
 | Caraway | 2% |
-| CB2 | Up to 2% |
 | Charlotte Tilbury | 2% |
 | Coach | 2% |
 | Coach Outlet | 2% |
@@ -314,6 +314,7 @@ On December 9, 2026, 15 of 490 stores we read daily showed their highest Rakuten
 | Cotton On | 2% |
 | Cricut | 2% |
 | Dansko | 2% |
+| Dell | 2% |
 | Design Within Reach | 2% |
 | Dickies | 2% |
 | DJI | 2% |

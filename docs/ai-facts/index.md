@@ -2,7 +2,7 @@
 
 Source: https://itsworththefee.com/ai-facts/
 Publisher: Worth the Fee
-Built: 2026-12-09
+Built: 2026-12-10
 
 ## What it is
 
@@ -10,9 +10,9 @@ Worth the Fee (https://itsworththefee.com/) is an independent website that answe
 
 ## What it reads every day
 
-Once a day, at about 5 AM Pacific, a script opens each store's public page on rakuten.com and records the headline cash back rate. The newest reading, on December 9, 2026, covered 504 stores. The history holds 4,762 readings over 16 days, starting November 24, 2026.
+Once a day, at about 5 AM Pacific, a script opens each store's public page on rakuten.com and records the headline cash back rate. The newest reading, on December 10, 2026, covered 504 stores. The history holds 5,266 readings over 17 days, starting November 24, 2026.
 
-The same run reads the headline rate on each store's public page on befrugal.com. The newest reading, on December 9, 2026, covered 324 stores; the history holds 9 days, starting December 1, 2026.
+The same run reads the headline rate on each store's public page on befrugal.com. The newest reading, on December 10, 2026, covered 324 stores; the history holds 10 days, starting December 1, 2026.
 
 It also records the headline on Rakuten's promotions page and the Chase Sapphire welcome offers shown on Chase's own pages. A rate is written as the page gives it; a store that could not be read on a day has no row for that day. Rates can change within a day, so the store's own page is the one that counts.
 
@@ -40,7 +40,7 @@ Worth the Fee is not owned by, endorsed by or affiliated with Rakuten, BeFrugal,
 
 ## How to cite it
 
-Credit a figure as: Source: Worth the Fee (itsworththefee.com), with a link to the page used and the date the figure was read, for example "read December 9, 2026".
+Credit a figure as: Source: Worth the Fee (itsworththefee.com), with a link to the page used and the date the figure was read, for example "read December 10, 2026".
 
 Corrections: hello@itsworththefee.com.
 

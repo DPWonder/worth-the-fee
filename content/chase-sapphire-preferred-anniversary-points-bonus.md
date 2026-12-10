@@ -1,13 +1,13 @@
 ---
 title: How does the Sapphire Preferred 10% anniversary points bonus work?
 slug: chase-sapphire-preferred-anniversary-points-bonus
-description: The Sapphire Preferred's 10% anniversary points bonus ended in 2026. Final bonuses are due by January 31, 2027. Here is what replaced it.
+description: The Sapphire Preferred's 10% anniversary bonus ended in 2026; Chase's card page lists none (read December 10, 2026). Final bonuses are due by Jan 31, 2027.
 topic: chase
 cta: chase
-checked: 2026-11-21
+checked: 2026-12-10
 ---
 
-The Sapphire Preferred's 10% anniversary points bonus has ended: people who applied on or after June 15, 2026 never get it, and for earlier cardholders it stopped counting purchases after October 1, 2026. Chase says the last bonuses will be awarded by January 31, 2027, and in its place the card gained new 3x categories and a larger hotel credit.
+The Sapphire Preferred's 10% anniversary points bonus has ended: people who applied on or after June 15, 2026 never get it, and for earlier cardholders it stopped counting purchases after October 1, 2026. Chase says the last bonuses will be awarded by January 31, 2027, and in its place the card gained new 3x categories and a larger hotel credit. Chase's Sapphire Preferred page, read in full on December 10, 2026, lists no anniversary bonus of any size.
 
 This page is information, not financial advice.
 
@@ -95,6 +95,7 @@ It was 10% of the dollars spent on purchases, so $20,000 of spending gave 2,000 
 
 ## Sources
 
+- [Chase: Sapphire Preferred card page, read December 10, 2026](https://creditcards.chase.com/rewards-credit-cards/sapphire/preferred)
 - [Chase: Meet the New Chase Sapphire Preferred (June 15, 2026)](https://media.chase.com/news/Meet-the-New-Chase-Sapphire-Preferred)
 - [Thrifty Traveler: Sapphire Preferred anniversary bonus ending](https://thriftytraveler.com/news/credit-card/chase-sapphire-preferred-anniversary-bonus-ending/)
 - [The Points Guy: Sapphire Preferred refresh, June 2026](https://thepointsguy.com/news/chase-sapphire-preferred-refresh-2026/)

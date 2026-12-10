@@ -1,10 +1,10 @@
 # Chase Sapphire Preferred hotel credit: how it works and what bookings count
 
 Source: https://itsworththefee.com/chase-sapphire-preferred-50-hotel-credit-how-it-works/
-Facts checked: 2026-11-23
+Facts checked: 2026-12-10
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-The Sapphire Preferred's $50 hotel credit no longer exists in that form: Chase doubled it to $100 on June 15, 2026. It is a statement credit of up to $100 each account anniversary year for hotel stays booked and paid for through Chase Travel with the card, and it does not apply to hotels booked anywhere else.
+The Sapphire Preferred's $50 hotel credit no longer exists in that form: Chase doubled it to $100 on June 15, 2026, and Chase's card page still showed "$100 Chase Travel Hotel Credit" when read on December 10, 2026. It is a statement credit of up to $100 each account anniversary year for hotel stays booked and paid for through Chase Travel with the card, and it does not apply to hotels booked anywhere else.
 
 This page is information, not financial advice.
 
@@ -73,7 +73,7 @@ Used in full on a stay you would have booked anyway at the same price, the credi
 ## Quick answers
 
 **Is the Sapphire Preferred hotel credit $50 or $100?**
-It is up to $100 per account anniversary year. Chase raised it from $50 on June 15, 2026.
+It is up to $100 per account anniversary year, as Chase's card page showed on December 10, 2026. Chase raised it from $50 on June 15, 2026.
 
 **Does a hotel booked directly with the hotel count?**
 No. Only hotel stays bought through Chase Travel with the card count.
@@ -83,6 +83,7 @@ No. It resets each account anniversary year and unused credit is lost.
 
 ## Sources
 
+- [Chase: Sapphire Preferred card page, read December 10, 2026](https://creditcards.chase.com/rewards-credit-cards/sapphire/preferred)
 - [Chase: Meet the New Chase Sapphire Preferred (June 15, 2026)](https://media.chase.com/news/Meet-the-New-Chase-Sapphire-Preferred)
 - [Chase: Sapphire offer and benefit terms](https://www.chase.com/personal/credit-cards/offerdetails/chasesapphire)
 - [Chase: how to use the Sapphire Preferred hotel credit](https://chase.com/personal/credit-cards/education/rewards-benefits/how-to-use-the-sapphire-preferred-hotel-credit)

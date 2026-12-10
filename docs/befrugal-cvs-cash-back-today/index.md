@@ -1,14 +1,14 @@
 # What is BeFrugal's cash back rate at CVS today?
 
 Source: https://itsworththefee.com/befrugal-cvs-cash-back-today/
-Rates read: 2026-12-09
+Rates read: 2026-12-10
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On December 9, 2026, BeFrugal's CVS page showed a headline rate of 12%; Rakuten's showed 3% the same morning.
+On December 10, 2026, BeFrugal's CVS page showed a headline rate of 12%; Rakuten's showed 3% the same morning.
 
-## BeFrugal and Rakuten at CVS on December 9, 2026
+## BeFrugal and Rakuten at CVS on December 10, 2026
 
-| Site | Rate on Dec 9 | Rate on Dec 8 |
+| Site | Rate on Dec 10 | Rate on Dec 9 |
 |---|---|---|
 | BeFrugal | 12% | 12% |
 | Rakuten | 3% | 3% |
@@ -17,6 +17,7 @@ BeFrugal's headline rate was the higher of the two that morning, by 9 percentage
 
 ## Every BeFrugal reading on file for CVS
 
+- 2026-12-10: 12%
 - 2026-12-09: 12%
 - 2026-12-08: 12%
 - 2026-12-07: 11%
@@ -35,13 +36,13 @@ How BeFrugal's sign-up bonus works: https://itsworththefee.com/befrugal-sign-up-
 ## Quick answers
 
 **How much cash back does BeFrugal show at CVS today?**
-On December 9, 2026, BeFrugal's CVS page showed a headline rate of 12%; Rakuten's showed 3% the same morning. A rate can change within a day, so the rate BeFrugal shows when you activate is the one that counts.
+On December 10, 2026, BeFrugal's CVS page showed a headline rate of 12%; Rakuten's showed 3% the same morning. A rate can change within a day, so the rate BeFrugal shows when you activate is the one that counts.
 
 **Does BeFrugal or Rakuten show more cash back at CVS today?**
-On December 9, 2026, BeFrugal's CVS page showed 12% and Rakuten's showed 3%. BeFrugal's headline rate was the higher of the two that morning, by 9 percentage points.
+On December 10, 2026, BeFrugal's CVS page showed 12% and Rakuten's showed 3%. BeFrugal's headline rate was the higher of the two that morning, by 9 percentage points.
 
 **Has BeFrugal's rate at CVS changed since the reading before?**
-BeFrugal's headline rate at CVS was 12% on December 8, 2026 and 12% on December 9, 2026. It did not change between those two readings. 9 daily readings are on file for this store.
+BeFrugal's headline rate at CVS was 12% on December 9, 2026 and 12% on December 10, 2026. It did not change between those two readings. 10 daily readings are on file for this store.
 
 ## Sources
 

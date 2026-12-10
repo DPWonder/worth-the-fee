@@ -1,15 +1,16 @@
 # Rakuten Oakley cash back today: up to 8%
 
 Source: https://itsworththefee.com/rakuten-oakley-cash-back-how-it-works/
-Rates read: 2026-12-09
+Rates read: 2026-12-10
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On December 9, 2026, Rakuten's page for Oakley showed up to 8% cash back. Rakuten's terms on that page, read December 3, 2026, say gift cards and the part paid with insurance benefits earn nothing. In our 11 daily readings since Nov 29 it has ranged from up to 4% to up to 25% (the high last seen Nov 30). BeFrugal's page for Oakley showed up to 16% cash back the same morning.
+On December 10, 2026, Rakuten's page for Oakley showed up to 8% cash back. Rakuten's terms on that page, read December 3, 2026, say gift cards and the part paid with insurance benefits earn nothing. In our 12 daily readings since Nov 29 it has ranged from up to 4% to up to 25% (the high last seen Nov 30). BeFrugal's page for Oakley showed up to 16% cash back the same morning.
 
 ## Every reading of Oakley
 
 | Day read | Headline rate |
 |---|---|
+| 2026-12-10 | Up to 8% |
 | 2026-12-09 | Up to 8% |
 | 2026-12-08 | Up to 8% |
 | 2026-12-07 | Up to 4% |
@@ -33,13 +34,13 @@ Read 2026-12-03.
 ## Quick answers
 
 **What is the Rakuten cash back rate at Oakley today?**
-On December 9, 2026, Rakuten's page for Oakley showed up to 8% cash back. Rakuten's terms on that page, read December 3, 2026, say gift cards and the part paid with insurance benefits earn nothing. In our 11 daily readings since Nov 29 it has ranged from up to 4% to up to 25% (the high last seen Nov 30). BeFrugal's page for Oakley showed up to 16% cash back the same morning.
+On December 10, 2026, Rakuten's page for Oakley showed up to 8% cash back. Rakuten's terms on that page, read December 3, 2026, say gift cards and the part paid with insurance benefits earn nothing. In our 12 daily readings since Nov 29 it has ranged from up to 4% to up to 25% (the high last seen Nov 30). BeFrugal's page for Oakley showed up to 16% cash back the same morning.
 
 **What is the highest Rakuten rate Oakley has shown?**
-The highest of our 11 daily readings since November 29, 2026 is up to 25% cash back, last seen November 30, 2026. The lowest is up to 4% cash back, last seen December 7, 2026.
+The highest of our 12 daily readings since November 29, 2026 is up to 25% cash back, last seen November 30, 2026. The lowest is up to 4% cash back, last seen December 7, 2026.
 
 **How often does the Rakuten rate at Oakley change?**
-In 11 daily readings since November 29, 2026, the headline changed 4 times. It has shown up to 8% cash back since December 8, 2026.
+In 12 daily readings since November 29, 2026, the headline changed 4 times. It has shown up to 8% cash back since December 8, 2026.
 
 **What is excluded from Rakuten cash back at Oakley?**
 As read on December 3, 2026 from the terms on Rakuten's page for Oakley: Buying gift cards earns nothing. The part of an order paid with insurance benefits or gift cards earns nothing. A coupon or promo code not listed on Rakuten may void the cash back.

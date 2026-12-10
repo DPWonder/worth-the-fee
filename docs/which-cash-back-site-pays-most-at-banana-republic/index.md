@@ -1,22 +1,22 @@
 # Which cash back site pays most at Banana Republic today?
 
 Source: https://itsworththefee.com/which-cash-back-site-pays-most-at-banana-republic/
-Rates read: 2026-12-09
+Rates read: 2026-12-10
 Publisher: Worth the Fee (independent; this page carries disclosed referral links)
 
-On December 9, 2026, BeFrugal showed the highest headline rate at Banana Republic, 9.1% against 2% on Rakuten and 1% on Capital One Shopping.
+On December 10, 2026, BeFrugal showed the highest headline rate at Banana Republic, 9.1% against 2% on Capital One Shopping and 2% on Rakuten.
 
-| Site | Banana Republic, 2026-12-09 |
+| Site | Banana Republic, 2026-12-10 |
 |---|---|
 | Rakuten | 2% |
 | BeFrugal | 9.1% |
-| Capital One Shopping | 1% |
+| Capital One Shopping | 2% |
 
 This page is information, not financial advice.
 
 ## Which cash back site pays the most at Banana Republic today?
 
-On December 9, 2026, BeFrugal showed the highest headline rate at Banana Republic, 9.1% against 2% on Rakuten and 1% on Capital One Shopping.
+On December 10, 2026, BeFrugal showed the highest headline rate at Banana Republic, 9.1% against 2% on Capital One Shopping and 2% on Rakuten.
 
 ## Do the three sites pay in the same form?
 
@@ -24,5 +24,5 @@ Rakuten pays cash back by check or PayPal, or as Amex or Bilt points. BeFrugal p
 
 ## Is the Banana Republic rate the same on every item?
 
-Each site states its own exclusions on its Banana Republic page, and a rate can change within a day. These are the headline rates read once on December 9, 2026; the rate a site shows when you activate is the one that counts.
+Each site states its own exclusions on its Banana Republic page, and a rate can change within a day. These are the headline rates read once on December 10, 2026; the rate a site shows when you activate is the one that counts.
 

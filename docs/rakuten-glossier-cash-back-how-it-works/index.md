@@ -1,15 +1,16 @@
 # Rakuten Glossier cash back today: 2.5%
 
 Source: https://itsworththefee.com/rakuten-glossier-cash-back-how-it-works/
-Rates read: 2026-12-09
+Rates read: 2026-12-10
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On December 9, 2026, Rakuten's page for Glossier showed 2.5% cash back. Rakuten's terms on that page, read December 4, 2026, say merch, sets, gift cards and orders meant for resale earn nothing. That is the lowest of our 11 daily readings since Nov 29; the highest was 15%, last seen Nov 30.
+On December 10, 2026, Rakuten's page for Glossier showed 2.5% cash back. Rakuten's terms on that page, read December 4, 2026, say merch, sets, gift cards and orders meant for resale earn nothing. That is the lowest of our 12 daily readings since Nov 29; the highest was 15%, last seen Nov 30.
 
 ## Every reading of Glossier
 
 | Day read | Headline rate |
 |---|---|
+| 2026-12-10 | 2.5% |
 | 2026-12-09 | 2.5% |
 | 2026-12-08 | 2.5% |
 | 2026-12-07 | 2.5% |
@@ -34,13 +35,13 @@ Read 2026-12-04.
 ## Quick answers
 
 **What is the Rakuten cash back rate at Glossier today?**
-On December 9, 2026, Rakuten's page for Glossier showed 2.5% cash back. Rakuten's terms on that page, read December 4, 2026, say merch, sets, gift cards and orders meant for resale earn nothing. That is the lowest of our 11 daily readings since Nov 29; the highest was 15%, last seen Nov 30.
+On December 10, 2026, Rakuten's page for Glossier showed 2.5% cash back. Rakuten's terms on that page, read December 4, 2026, say merch, sets, gift cards and orders meant for resale earn nothing. That is the lowest of our 12 daily readings since Nov 29; the highest was 15%, last seen Nov 30.
 
 **What is the highest Rakuten rate Glossier has shown?**
-The highest of our 11 daily readings since November 29, 2026 is 15% cash back, last seen November 30, 2026. The lowest is 2.5% cash back, last seen December 9, 2026.
+The highest of our 12 daily readings since November 29, 2026 is 15% cash back, last seen November 30, 2026. The lowest is 2.5% cash back, last seen December 10, 2026.
 
 **How often does the Rakuten rate at Glossier change?**
-In 11 daily readings since November 29, 2026, the headline changed 3 times. It has shown 2.5% cash back since December 2, 2026.
+In 12 daily readings since November 29, 2026, the headline changed 3 times. It has shown 2.5% cash back since December 2, 2026.
 
 **What is excluded from Rakuten cash back at Glossier?**
 As read on December 4, 2026 from the terms on Rakuten's page for Glossier: Glossier merch and sets earn nothing. Gift cards earn nothing. Orders meant for resale earn nothing. A coupon code that is not listed on Rakuten may void the cash back.

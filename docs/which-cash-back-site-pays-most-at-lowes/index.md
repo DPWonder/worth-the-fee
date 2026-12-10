@@ -1,12 +1,12 @@
 # Which cash back site pays most at Lowe's today?
 
 Source: https://itsworththefee.com/which-cash-back-site-pays-most-at-lowes/
-Rates read: 2026-12-09
+Rates read: 2026-12-10
 Publisher: Worth the Fee (independent; this page carries disclosed referral links)
 
-On December 9, 2026, BeFrugal showed the highest headline rate at Lowe's, up to 7% against 1% on Rakuten and 0.5% on Capital One Shopping.
+On December 10, 2026, BeFrugal showed the highest headline rate at Lowe's, up to 7% against 1% on Rakuten and 0.5% on Capital One Shopping.
 
-| Site | Lowe's, 2026-12-09 |
+| Site | Lowe's, 2026-12-10 |
 |---|---|
 | Rakuten | 1% |
 | BeFrugal | Up to 7% |
@@ -16,7 +16,7 @@ This page is information, not financial advice.
 
 ## Which cash back site pays the most at Lowe's today?
 
-On December 9, 2026, BeFrugal showed the highest headline rate at Lowe's, up to 7% against 1% on Rakuten and 0.5% on Capital One Shopping.
+On December 10, 2026, BeFrugal showed the highest headline rate at Lowe's, up to 7% against 1% on Rakuten and 0.5% on Capital One Shopping.
 
 ## Do the three sites pay in the same form?
 
@@ -24,5 +24,5 @@ Rakuten pays cash back by check or PayPal, or as Amex or Bilt points. BeFrugal p
 
 ## Is the Lowe's rate the same on every item?
 
-Each site states its own exclusions on its Lowe's page, and a rate can change within a day. These are the headline rates read once on December 9, 2026; the rate a site shows when you activate is the one that counts.
+Each site states its own exclusions on its Lowe's page, and a rate can change within a day. These are the headline rates read once on December 10, 2026; the rate a site shows when you activate is the one that counts.
 

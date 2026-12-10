@@ -970,7 +970,7 @@ def cos_sentence(store, day):
     r = COS_LATEST.get(store)
     if not r or _pct(r[1]) is None or (date.fromisoformat(day) - date.fromisoformat(r[0])).days > 2:
         return ""
-    when = "the same day" if r[0] == day else f"on {long(r[0])}"
+    when = "the same day" if r[0] == day else f"on {date.fromisoformat(r[0]).strftime('%B %-d, %Y')}"
     return f" Capital One Shopping's page for {store} showed {r[1][0].lower() + r[1][1:]} back in Shopping Rewards, redeemed for e-gift cards, {when}."
 
 

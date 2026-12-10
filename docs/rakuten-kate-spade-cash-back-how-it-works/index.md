@@ -1,11 +1,11 @@
 # Rakuten Kate Spade cash back: does it work, and what is excluded?
 
 Source: https://itsworththefee.com/rakuten-kate-spade-cash-back-how-it-works/
-Rate read from Rakuten: 2026-12-09
+Rate read from Rakuten: 2026-12-10
 Facts checked: 2026-12-08
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On December 9, 2026, Rakuten's page for Kate Spade showed 10% cash back (10 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the lowest of our 11 daily readings since Nov 29). BeFrugal's page for Kate Spade showed 25% cash back the same morning.
+On December 10, 2026, Rakuten's page for Kate Spade showed 10% cash back (10 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the lowest of our 12 daily readings since Nov 29). BeFrugal's page for Kate Spade showed 25% cash back the same morning.
 
 Yes. On Tuesday, December 8, 2026, Rakuten's kate spade new york page showed 10% cash back, down from 15% on December 6 and 7. On November 30, 2026 (Cyber Monday), it showed 20% with the label "was 2%". The rule that matters most: by the page's terms, an order with 3 or more items earns no cash back at all.
 

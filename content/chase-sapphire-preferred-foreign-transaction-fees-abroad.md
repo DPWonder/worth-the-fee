@@ -1,13 +1,13 @@
 ---
 title: Is the Chase Sapphire Preferred a good card to use abroad?
 slug: chase-sapphire-preferred-foreign-transaction-fees-abroad
-description: The Sapphire Preferred has no foreign transaction fee and runs on Visa. Cash withdrawals are costly, and it does not pay medical bills abroad.
+description: Read December 10, 2026: the Sapphire Preferred has no foreign transaction fee. Cash withdrawals are costly, and it does not pay medical bills abroad.
 topic: chase
 cta: chase
-checked: 2026-11-20
+checked: 2026-12-10
 ---
 
-For purchases, yes. The Sapphire Preferred charges no foreign transaction fee, runs on the Visa network, and carries trip and rental car protections that apply outside the United States. It is a poor way to get cash, it has no lounge access, and it does not pay medical bills abroad.
+For purchases, yes. The Sapphire Preferred charges no foreign transaction fee (Chase's card page, read December 10, 2026: "No foreign transaction fees", with a $95 annual fee), runs on the Visa network, and carries trip and rental car protections that apply outside the United States. It is a poor way to get cash, it has no lounge access, and it does not pay medical bills abroad.
 
 This page is information, not financial advice.
 
@@ -88,6 +88,7 @@ Yes, but it is a cash advance. The reported fee is $10 or 5%, whichever is great
 
 ## Sources
 
+- [Chase: Sapphire Preferred card page, read December 10, 2026](https://creditcards.chase.com/rewards-credit-cards/sapphire/preferred)
 - [Chase: Sapphire Preferred card page](https://creditcards.chase.com/rewards-credit-cards/sapphire/preferred)
 - [Wise: Chase Sapphire foreign transaction fee guide](https://wise.com/us/blog/chase-sapphire-foreign-transaction-fee)
 - [FinanceBuzz: using the Sapphire Preferred internationally](https://financebuzz.com/using-chase-sapphire-preferred-internationally)

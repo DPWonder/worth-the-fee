@@ -1,13 +1,13 @@
 ---
 title: What DoorDash and DashPass benefits come with the Sapphire Preferred, and what are they worth?
 slug: chase-sapphire-preferred-doordash-dashpass-benefit
-description: The Sapphire Preferred includes free DashPass through 2029 and $10 a month off one non-restaurant DoorDash order. It is worth $0 to non-users.
+description: Read December 10, 2026: the Sapphire Preferred includes free DashPass through 2029 and $10 a month off one non-restaurant DoorDash order.
 topic: chase
 cta: chase
-checked: 2026-11-21
+checked: 2026-12-10
 ---
 
-The Sapphire Preferred comes with a free DashPass membership, which runs until December 31, 2029 if you activate it before then, plus $10 off one non-restaurant DoorDash order each month. At face value that is up to $240 a year, but it is worth only what you already spend on DoorDash delivery fees and grocery or convenience orders.
+As read on Chase's card page on December 10, 2026, the Sapphire Preferred comes with a free DashPass membership, which runs until December 31, 2029 if you activate it before then, plus $10 off one non-restaurant DoorDash order each month. At face value that is up to $240 a year, but it is worth only what you already spend on DoorDash delivery fees and grocery or convenience orders.
 
 This page is information, not financial advice.
 
@@ -86,6 +86,7 @@ Yes. Each adds the card in the app and activates; everyone on the account shares
 
 ## Sources
 
+- [Chase: Sapphire Preferred card page, read December 10, 2026](https://creditcards.chase.com/rewards-credit-cards/sapphire/preferred)
 - [Chase: DashPass terms for Sapphire and Sapphire Preferred](https://chase.com/digital/resources/terms-of-use/sapphire-doordash)
 - [Chase: Sapphire offer and benefit terms](https://www.chase.com/personal/credit-cards/offerdetails/chasesapphire)
 - [DoorDash help: DashPass for Chase card members](https://help.doordash.com/consumers/s/article/Chase-Partnership)

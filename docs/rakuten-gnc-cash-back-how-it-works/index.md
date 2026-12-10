@@ -1,15 +1,16 @@
 # Rakuten GNC cash back today: 2%
 
 Source: https://itsworththefee.com/rakuten-gnc-cash-back-how-it-works/
-Rates read: 2026-12-09
+Rates read: 2026-12-10
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On December 9, 2026, Rakuten's page for GNC showed 2% cash back. That is the lowest of our 11 daily readings since Nov 29; the highest was 15%, last seen Nov 30. BeFrugal's page for GNC showed 6% cash back the same morning.
+On December 10, 2026, Rakuten's page for GNC showed 2% cash back. That is the lowest of our 12 daily readings since Nov 29; the highest was 15%, last seen Nov 30. BeFrugal's page for GNC showed 6% cash back the same morning.
 
 ## Every reading of GNC
 
 | Day read | Headline rate |
 |---|---|
+| 2026-12-10 | 2% |
 | 2026-12-09 | 2% |
 | 2026-12-08 | 2% |
 | 2026-12-07 | 2% |
@@ -25,13 +26,13 @@ On December 9, 2026, Rakuten's page for GNC showed 2% cash back. That is the low
 ## Quick answers
 
 **What is the Rakuten cash back rate at GNC today?**
-On December 9, 2026, Rakuten's page for GNC showed 2% cash back. That is the lowest of our 11 daily readings since Nov 29; the highest was 15%, last seen Nov 30. BeFrugal's page for GNC showed 6% cash back the same morning.
+On December 10, 2026, Rakuten's page for GNC showed 2% cash back. That is the lowest of our 12 daily readings since Nov 29; the highest was 15%, last seen Nov 30. BeFrugal's page for GNC showed 6% cash back the same morning.
 
 **What is the highest Rakuten rate GNC has shown?**
-The highest of our 11 daily readings since November 29, 2026 is 15% cash back, last seen November 30, 2026. The lowest is 2% cash back, last seen December 9, 2026.
+The highest of our 12 daily readings since November 29, 2026 is 15% cash back, last seen November 30, 2026. The lowest is 2% cash back, last seen December 10, 2026.
 
 **How often does the Rakuten rate at GNC change?**
-In 11 daily readings since November 29, 2026, the headline changed 3 times. It has shown 2% cash back since December 2, 2026.
+In 12 daily readings since November 29, 2026, the headline changed 3 times. It has shown 2% cash back since December 2, 2026.
 
 ## Sources
 
