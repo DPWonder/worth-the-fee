@@ -766,6 +766,7 @@ def home_rates_html():
 
 HERO_BONUS_SLUGS = ("rakuten-referral-link-december-2026", "capital-one-shopping-referral-link-december-2026",
                     "amex-platinum-referral-link-december-2026")
+HERO_GO = {"rakuten-referral-link-december-2026": "rakuten", "capital-one-shopping-referral-link-december-2026": "capitaloneshopping"}
 
 
 def hero_bonus_html(pages):
@@ -774,7 +775,12 @@ def hero_bonus_html(pages):
     twice, then one line naming the stores that are at the highest Rakuten rate we have read, from this morning's reading.
     Why: home took the most landings and kept readers 0 to 6 seconds with no press; its first screen spoke about travel cards."""
     by = {p["slug"]: p for p in pages}
-    items = "".join(f'<li><a href="{BASE}{sl}/">{esc(by[sl]["title"].split(":")[0])}</a>: {esc(re.sub(r"^(Yes|No)\. ", "", by[sl]["description"]))}</li>'
+    # 2026-12-10 (Dom: "how do we increase the presses"): the first screen linked only to our own pages, two clicks from a
+    # press; Rakuten and Capital One Shopping now carry their button on the same line. Amex left out (README: its terms).
+    # Read: home presses (data-pos="hero") Dec 10-16 against 0 such presses before. Undo: HERO_GO = {}.
+    go = lambda sl: (f' <a class="btn small" rel="sponsored nofollow" data-go="{HERO_GO[sl]}" data-pos="hero" href="{BASE}go/{HERO_GO[sl]}/">'
+                     f'{esc(LINKS[HERO_GO[sl]]["button"])}</a>') if sl in HERO_GO and HERO_GO[sl] in LINKS else ""
+    items = "".join(f'<li><a href="{BASE}{sl}/">{esc(by[sl]["title"].split(":")[0])}</a>: {esc(re.sub(r"^(Yes|No)\. ", "", by[sl]["description"]))}{go(sl)}</li>'
                     for sl in HERO_BONUS_SLUGS if sl in by)
     if not items:
         return ""
@@ -791,7 +797,8 @@ def hero_bonus_html(pages):
             names = ", ".join(f'<a href="{BASE}{sl}/">{esc(st)}</a> {esc(_say(r))}' for _, st, sl, r in highs[:3])
             line = (f'<p class="herohigh">At the highest Rakuten rate we have read, on {date.fromisoformat(day).strftime("%B %-d")}'
                     f'{read_time(day)}: {names}. <a href="{BASE}{HILO_PATH}">Every store at its high today</a></p>')
-    return (f'<div class="herobonus"><h2>Sign-up bonuses, read from each program\'s own page</h2><ul>{items}</ul>{line}</div>')
+    note = '<p class="fine">The buttons are our referral links: we earn if you sign up.</p>' if HERO_GO else ""
+    return (f'<div class="herobonus"><h2>Sign-up bonuses, read from each program\'s own page</h2><ul>{items}</ul>{note}{line}</div>')
 
 
 HILO_PATH = "rakuten-stores-at-highest-rate-today/"
