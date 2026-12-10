@@ -8,6 +8,8 @@ Yes. As read on December 7, 2026, Rakuten's refer-a-friend page (rakuten.com/ref
 
 This page is information, not financial advice. The button on this page is this site's own refer-a-friend link. If you join through it and qualify, the person who runs this site also gets a $50 bonus from Rakuten. The offer is for people who do not have a Rakuten account yet; it does nothing for existing members.
 
+The link itself, to paste or type: www.rakuten.com/r/HEYITS1923?eeid=26474 (the same link the button opens).
+
 Yes, there is a Rakuten referral link that gives you a bonus, and the offer was read again on December 10, 2026 at 6:20 AM PT: Rakuten's refer-a-friend page still stated a $50 bonus for a friend who joins and spends $50, with qualifying purchases made within 90 days of joining, and its terms gave the offer period as October 1 to December 31, 2026. The bonus is for new members only and comes from joining through a member's link, such as the one written out above. The rest of this page is as read on December 1, 2026.
 
 ## The offer as read on December 1, 2026

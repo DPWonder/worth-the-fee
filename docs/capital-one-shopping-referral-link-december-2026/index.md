@@ -8,6 +8,8 @@ A Capital One Shopping referral link read on December 10, 2026 showed a new user
 
 This page is information, not financial advice. The button on this page is this site's own referral link. If you join through it and qualify, the person who runs this site also gets $80 in Capital One Shopping rewards. The offer is for first-time users; it does nothing for anyone who has had an account before.
 
+The link itself, to paste or type: capitaloneshopping.com/r/c1572117-eb3b-4e4e-9ae4-87e0be8ea4e6 (the same link the button opens).
+
 ## The offer as read on December 1, 2026
 
 | Item | What Capital One Shopping's pages said |
