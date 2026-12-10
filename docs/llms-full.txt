@@ -295,7 +295,7 @@
 - [TopCashback browser extension: how does it work and what does it see?](https://itsworththefee.com/topcashback-browser-extension-how-it-works/): The free TopCashback extension shows a pop-up on stores that pay cash back. It reads site addresses, not your searches, by its own privacy notice.
 - [How does TopCashback pay you, and when can you cash out?](https://itsworththefee.com/topcashback-how-to-cash-out-and-when/): You can cash out any time once cash back is marked available: to a bank, Venmo, PayPal or a gift card. Each store sets how long that takes.
 - [What is BeFrugal and how does it work, step by step?](https://itsworththefee.com/what-is-befrugal-how-it-works/): Read December 4, 2026: BeFrugal is a free cash back site. Click through to a store, buy, wait 30 to 90 days, then cash out from $0.01.
-- [Which cash back site pays the most at Macy's? Rakuten 6%, BeFrugal 8%, Capital One Shopping up to 2% (December 9, 2026)](https://itsworththefee.com/which-cash-back-site-pays-the-most-at-macys/): Read Dec 9, 2026: BeFrugal showed 8% at Macy's, Rakuten 6% and Capital One Shopping up to 2%. Day-by-day table since Dec 4, with what each excludes.
+- [Which cash back site pays the most at Macy's? BeFrugal 8%, Rakuten 4%, Capital One Shopping up to 8% (December 10, 2026)](https://itsworththefee.com/which-cash-back-site-pays-the-most-at-macys/): Read Dec 10, 2026: BeFrugal showed 8% at Macy's, Rakuten 4% and Capital One Shopping up to 8%. Day-by-day table since Dec 4, with what each excludes.
 - [What are Amex points worth at Amazon?](https://itsworththefee.com/amex-points-value-at-amazon/): An Amex Membership Rewards point is worth 0.7 cents at Amazon checkout, so 10,000 points pay for $70. Flights and transfers give more.
 - [Which Amex transfer partners are worth using, and which rarely are?](https://itsworththefee.com/amex-transfer-partners-which-are-worth-it/): Avianca, Virgin Atlantic, Aeroplan, Flying Blue, ANA and the Avios programs tend to beat 1 cent. Hilton, Marriott, Choice and Emirates rarely do.
 - [Which Chase transfer partners are worth using, and which rarely are?](https://itsworththefee.com/chase-transfer-partners-which-are-worth-it/): Hyatt, Virgin Atlantic, Aeroplan, Flying Blue and the Avios programs tend to beat Chase Travel's 1 cent. Marriott, IHG and Wyndham rarely do.
@@ -37515,15 +37515,15 @@ Not on Rakuten's referral page read December 6, 2026: it shows $50 per friend fo
 
 ---
 
-# Which cash back site pays the most at Macy's? Rakuten 6%, BeFrugal 8%, Capital One Shopping up to 2% (December 9, 2026)
+# Which cash back site pays the most at Macy's? BeFrugal 8%, Rakuten 4%, Capital One Shopping up to 8% (December 10, 2026)
 
 Source: https://itsworththefee.com/which-cash-back-site-pays-the-most-at-macys/
-Facts checked: 2026-12-09
+Facts checked: 2026-12-10
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-**Which cash back site pays the most at Macy's?** On the morning of December 9, 2026, BeFrugal showed the highest headline rate at Macy's, 8%, against 6% on Rakuten and up to 2% on Capital One Shopping. On a $200 order of clothing that is $16.00 on BeFrugal, $12.00 on Rakuten and up to $4.00 on Capital One Shopping. The order has changed from day to day this week, so read the rate on the day you buy.
+**Which cash back site pays the most at Macy's?** On the morning of December 10, 2026, BeFrugal showed 8% at Macy's, the highest single rate, against 4% on Rakuten; Capital One Shopping's headline was up to 8%, which applies to some items only. On a $200 order of clothing that is $16.00 on BeFrugal, $8.00 on Rakuten and up to $16.00 on Capital One Shopping. The order has changed from day to day this week, so read the rate on the day you buy.
 
-This page is information, not financial advice. Each site's rate is the headline figure on its public Macy's page, read by this site's daily tracker while signed out. The buttons on this page are this site's own referral links; what each pays the person who runs this site is stated beside the button. When checked on December 9, 2026, Rakuten's referral offer was $50 after you join and spend $50 on qualifying purchases within 90 days, for sign-ups to December 31, 2026.
+This page is information, not financial advice. Each site's rate is the headline figure on its public Macy's page, read by this site's daily tracker while signed out. The buttons on this page are this site's own referral links; what each pays the person who runs this site is stated beside the button. When checked on December 10, 2026, Rakuten's referral offer was $50 after you join and spend $50 on qualifying purchases within 90 days, for sign-ups to December 31, 2026.
 
 ## Macy's headline rate on each site, day by day
 
@@ -37535,16 +37535,17 @@ This page is information, not financial advice. Each site's rate is the headline
 | December 7 | 10% | 8% | up to 3% | Rakuten |
 | December 8 | 6% | 8% | up to 6% | BeFrugal |
 | December 9 | 6% | 8% | up to 2% | BeFrugal |
+| December 10 | 4% | 8% | up to 8% | BeFrugal (Capital One Shopping's is an "up to") |
 
-"Up to" means the top rate on some items only, not the rate on the whole order. Capital One Shopping's figure is its "up to" headline; the other two sites showed a single rate on most items. Rakuten's usual Macy's rate is 2%, and its page marks the higher rates as raised.
+"Up to" means the top rate on some items only, not the rate on the whole order. Capital One Shopping's figure is its "up to" headline; the other two sites showed a single rate on most items. Rakuten's usual Macy's rate is 2%, and its page marks the higher rates as raised (4% on December 10, shown as "was 2%").
 
-## What the same order earns on December 9
+## What the same order earns on December 10
 
-| Order, goods only | Rakuten 6% | BeFrugal 8% | Capital One Shopping, up to 2% |
+| Order, goods only | Rakuten 4% | BeFrugal 8% | Capital One Shopping, up to 8% |
 |---|---|---|---|
-| $100 shirt and jeans | $6.00 | $8.00 | up to $2.00 |
-| $200 coat | $12.00 | $16.00 | up to $4.00 |
-| $350 cookware set | $21.00 | $28.00 | up to $7.00 |
+| $100 shirt and jeans | $4.00 | $8.00 | up to $8.00 |
+| $200 coat | $8.00 | $16.00 | up to $16.00 |
+| $350 cookware set | $14.00 | $28.00 | up to $28.00 |
 
 Taxes and shipping do not count on any of the three; cash back is figured on what you pay for the goods after discounts.
 
@@ -37562,18 +37563,18 @@ A higher rate that pays in gift cards or months later is not the same as the sam
 
 ## Before you buy
 
-Rakuten's rate changes daily and moved 10% to 6% between December 7 and 8, so check the Macy's page on the day. This site's own morning list for every store is [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/). New to Rakuten: the $50 offer and its end date are on [when the $50 offer ends](/when-does-the-rakuten-50-bonus-offer-end/).
+Rakuten's rate changes daily and moved 10% to 6% between December 7 and 8, then to 4% by December 10, so check the Macy's page on the day. This site's own morning list for every store is [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/). New to Rakuten: the $50 offer and its end date are on [when the $50 offer ends](/when-does-the-rakuten-50-bonus-offer-end/).
 
 ## Quick answers
 
 **Which cash back site pays the most at Macy's?**
-On December 9, 2026, BeFrugal at 8%, then Rakuten at 6% and Capital One Shopping at up to 2%. The order changed on December 7, when Rakuten's 10% was the highest.
+On December 10, 2026, BeFrugal at 8% (Capital One Shopping's headline also reads up to 8%, on some items only), then Rakuten at 4%. The order changed on December 7, when Rakuten's 10% was the highest.
 
 **How much cash back does Rakuten give at Macy's today?**
-6% on most items on December 9, 2026, usually 2%. Furniture, mattresses, electronics and marketplace items earn 1.5%.
+4% on most items on December 10, 2026 (6% on December 9), usually 2%. Furniture, mattresses, electronics and marketplace items earn 1.5%.
 
 **Is BeFrugal better than Rakuten at Macy's?**
-On December 8 and 9, 2026, yes by 2 points (8% against 6%). On December 5 and 6 they matched at 8%, and on December 7 Rakuten was higher at 10%.
+On December 8 to 10, 2026, yes: 8% against 6%, 6% and 4%. On December 5 and 6 they matched at 8%, and on December 7 Rakuten was higher at 10%.
 
 ## Sources
 
