@@ -9977,7 +9977,7 @@ No source says so. The help center lists not being a first-time user among the r
 # Capital One Shopping sign-up bonus, December 2026: $80 and the steps
 
 Source: https://itsworththefee.com/capital-one-shopping-sign-up-bonus/
-Facts checked: 2026-12-07
+Facts checked: 2026-12-10
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
 Yes, Capital One Shopping has a sign-up bonus, but only for a new user who joins through a member's referral link. On December 7, 2026 at 11:19 AM PT the referral offer page read "A friend just gifted you an $80 Referral Bonus", and Capital One Shopping's help center, read the same day, states no bonus and no amount for joining without a link.
@@ -10056,10 +10056,10 @@ Capital One Shopping's $80 was the largest of the five referral bonuses this sit
 ## Quick answers
 
 **Does Capital One Shopping have a sign-up bonus?**
-Yes, through a referral link. On December 7, 2026 the referral offer page read "A friend just gifted you an $80 Referral Bonus", paid as Shopping Rewards that are exchanged for e-gift cards, not cash. The help center states no sign-up bonus for joining without a link, and says no Capital One card is needed.
+Yes, through a referral link. On December 10, 2026 (11:25 AM PT) the referral offer page still read "A friend just gifted you an $80 Referral Bonus", paid as Shopping Rewards that are exchanged for e-gift cards, not cash. The help center states no sign-up bonus for joining without a link, and says no Capital One card is needed.
 
 **What is the Capital One Shopping sign-up bonus in December 2026?**
-The referral offer page still read $80 on December 7, 2026. As read on December 1, 2026, the referral offer was $80 in Shopping Rewards for a new user who installs the extension within 7 days and spends at least $10 within 30 days.
+The referral offer page still read $80 on December 10, 2026 (and on December 7). As read on December 1, 2026, the referral offer was $80 in Shopping Rewards for a new user who installs the extension within 7 days and spends at least $10 within 30 days.
 
 **Is the Capital One Shopping $80 bonus paid in cash?**
 No. It is paid as Shopping Rewards, which the terms say may never be redeemed for cash. They are exchanged for e-gift cards from a $5.00 balance.
