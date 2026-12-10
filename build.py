@@ -3901,6 +3901,18 @@ b.addEventListener('click',function(){{try{{localStorage.setItem('wtf_noga','1')
                 or re.search(r"referral|vs-public|vs-signing-up|sign-up-bonus|welcome-offer", s) is not None)
     # Dom 12-07 ("unhide the store pages from Google now"): every open page is listed again, so Google and IndexNow learn of them today.
     # Dom 12-08 12:05 PM: trimmed again, with the Google-only noindex above.
+    # Dom 2026-12-10 ("Yes, do it"): Google has shown the site 0-2 times a day since 11-29 and indexes 26 pages. Every open
+    # page that fails the same test as the sitemap (no GA visit in 28 days, not a hub, not protected, not a referral or bonus
+    # page, not new this week) is closed to Google too, hand-written card and store pages included, so Google judges the
+    # site by the pages people use. Bing and the AI readers still read every page. Undo: CLOSE_UNREACHED = False. Read 12-24.
+    CLOSE_UNREACHED = True
+    if CLOSE_UNREACHED:
+        for u, _d in urls:
+            f = OUT / u / "index.html"
+            if not _worth(u) and f.exists():
+                t = f.read_text()
+                if GOOGLE_NOINDEX not in t:
+                    f.write_text(t.replace("<head>", "<head>" + GOOGLE_NOINDEX, 1))
     urls = [(u, d) for u, d in urls if _worth(u)]
     sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(
         f"<url><loc>{SITE}{u}</loc><lastmod>{d}</lastmod></url>\n" for u, d in urls) + "</urlset>\n"
