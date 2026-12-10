@@ -4,10 +4,10 @@ slug: rakuten-referral-link-if-you-already-have-an-account
 description: No. Rakuten's terms, read December 1, 2026, give the $50 referral bonus to new members only and allow one account per person, old accounts included.
 topic: rakuten
 cta: capitaloneshopping, befrugal
-checked: 2026-12-08
+checked: 2026-12-10
 ---
 
-No, and there is no $70 bonus: Rakuten's referral page, read at 3:22 PM PT on December 8, 2026, still shows $50 for you and $50 for each new friend (after $50 in purchases within 90 days) through December 31, 2026. A Rakuten referral link does nothing for a person who already has a Rakuten account, because the $50 bonus read on December 1, 2026 is for new members only and Rakuten's terms allow one account per person. That includes an account opened years ago and an old Ebates account.
+No, and there is no $70 bonus: Rakuten's referral page, read at 7:27 AM PT on December 10, 2026, still shows $50 for you and $50 for each new friend (after $50 in purchases within 90 days) through December 31, 2026. A Rakuten referral link does nothing for a person who already has a Rakuten account, because the $50 bonus read on December 1, 2026 is for new members only and Rakuten's terms allow one account per person. That includes an account opened years ago and an old Ebates account.
 
 This page is information, not financial advice. A Rakuten referral link does nothing for an existing member, so this page carries no Rakuten button. The buttons on this page are this site's own referral links for two other cash back programs, Capital One Shopping and BeFrugal, which a Rakuten member can still join as a new member; what each pays the person who runs this site is stated beside the button.
 
@@ -61,7 +61,7 @@ What the link offers a person who has never joined is on [the Rakuten referral l
 No. The Refer-a-Friend terms require a new member, and Rakuten's terms limit each person to one account.
 
 **Is there a $70 Rakuten referral bonus?**
-Not on Rakuten's referral page read at 3:22 PM PT on December 8, 2026 (and again unchanged from December 6): it showed $50 for the member who refers and $50 for the friend, through December 31, 2026. Check your own referral page inside your account, since a blog reports $70 for some members.
+Not on Rakuten's referral page read at 7:27 AM PT on December 10, 2026 (unchanged since December 6): it showed $50 for the member who refers and $50 for the friend, through December 31, 2026. Check your own referral page inside your account, since a blog reports $70 for some members.
 
 **Can you open a second Rakuten account to get the $50?**
 Not within the rules. The terms allow one account per person and list self-referral as a reason to disqualify both accounts.
