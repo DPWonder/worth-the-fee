@@ -379,3 +379,6 @@ section.homeqa { padding: 32px 0; }
 .qualify ol{margin:.25rem 0 0 1.25rem;padding:0}
 .qualify li{margin:.2rem 0}
 .watch a.mailalert { font-size: 13px; font-weight: 600; }
+.alertbox input[type=email] { flex: 1 1 200px; font: inherit; padding: 8px 10px; border: 1px solid var(--line); border-radius: 8px; }
+.alertbox .hp { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }
+.alertbox .alertok { flex-basis: 100%; color: var(--ink, inherit); font-weight: 600; }

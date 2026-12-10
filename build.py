@@ -766,6 +766,26 @@ def home_rates_html():
 
 HERO_BONUS_SLUGS = ("rakuten-referral-link-december-2026", "capital-one-shopping-referral-link-december-2026",
                     "amex-platinum-referral-link-december-2026")
+# Rate alerts (Dom, 2026-12-10: "Build alerts"). The team@ Apps Script web app's /exec URL; empty hides every alert box.
+# Undo: ALERTS_URL = "".
+ALERTS_URL = "https://script.google.com/macros/s/AKfycbyvrpX4txho9xT07ZhlpY-zg20zrr7i3mIEUOslsIG6bWc41MC9Q1xxxtiVq09Cp-RG/exec"
+
+
+def alert_box(store, rate):
+    """One email when Rakuten's headline rate at this store goes up. Posts to the team@ Apps Script; double opt-in there."""
+    if not ALERTS_URL or not store:
+        return ""
+    now = f" It showed {esc(rate)} this morning." if rate and rate != "None" else ""
+    return (f'<form class="minicta alertbox" data-alert action="{esc(ALERTS_URL)}" method="post">'
+            f'<span><strong>Get one email when Rakuten\'s rate at {esc(store)} goes up.</strong>{now} '
+            f'We read it every morning. One email per rise, nothing else; stop it in one press.</span>'
+            f'<input type="hidden" name="store" value="{esc(store)}">'
+            f'<input type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" class="hp">'
+            f'<input type="email" name="email" required placeholder="you@example.com" aria-label="Your email">'
+            f'<button class="btn small" type="submit">Email me when it rises</button>'
+            f'<span class="alertok" hidden>Check your inbox and press Confirm in our email to start the alert.</span></form>')
+
+
 HERO_GO = {"rakuten-referral-link-december-2026": "rakuten", "capital-one-shopping-referral-link-december-2026": "capitaloneshopping"}
 
 
@@ -2592,6 +2612,7 @@ def store_page(slug):
 <p class="disclosure">This page contains a referral link. We earn points or cash if you sign up through it. <a href="{BASE}disclosure/">How we earn</a>.</p>
 <div class="answer"><p class="eyebrow">The short answer</p><p>{esc(answer)}</p></div>
 {mini_cta(["rakuten"], store=(store, rate, last))}
+{alert_box(store, rate)}
 <p>This page is information, not financial advice. It is built from our own daily readings of the headline rate on Rakuten's page for {esc(store)} and {"on the terms on that page read on the day stated below" if terms else "says nothing else about the store"}. "Highest" and "lowest" mean among those readings, the first of which was {long(first)}.</p>
 {terms_html}<h2>Every reading of {esc(store)}</h2>
 {extras_data.chart_html(h)}
@@ -3507,7 +3528,7 @@ def build():
             f'<article class="prose"><h1>{esc(pg["title"])}</h1>'
             f'<p class="meta"><span>{stamp}</span><span>{pg["minutes"]} min read</span>'
             f'<span><a href="{BASE}how-we-check-facts/">How we check facts</a></span></p>'
-            f'{disclosure}<div class="answer"><p class="eyebrow">The short answer</p>{answer_html}</div>{rate_line}{mini_cta(pg["cta"], store=sr or newest_reading(pg["slug"]))}{qualify_html(pg)}{calc_link(pg)}'
+            f'{disclosure}<div class="answer"><p class="eyebrow">The short answer</p>{answer_html}</div>{rate_line}{mini_cta(pg["cta"], store=sr or newest_reading(pg["slug"]))}{alert_box(*((sr or newest_reading(pg["slug"]) or (None, None))[:2]))}{qualify_html(pg)}{calc_link(pg)}'
             f'{body_html}{cta_html(pg["cta"])}'
             f'<figure class="pinimg"><img src="{BASE}pin/{pg["slug"]}.png" width="1000" height="1500" loading="lazy" '
             f'alt="{esc(pg["title"])}" data-pin-description="{esc(pg["description"])} We earn from referral links on our site.">'

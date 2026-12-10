@@ -365,6 +365,7 @@ if(document.readyState!=='complete'){window.addEventListener('load',place);}}
 <style>.cookiebar{position:fixed;left:0;right:0;bottom:0;z-index:50;background:#fff;color:#1a1a1a;border-top:1px solid #cfcfcf;padding:8px 12px;font-size:13px;line-height:1.35;box-shadow:0 -2px 12px rgba(0,0,0,.1);display:flex;flex-wrap:wrap;gap:6px 8px;align-items:center}.cookiebar span{flex:1 1 240px}.cookiebar button{font:inherit;padding:4px 10px;border-radius:8px;border:1px solid #888;background:#fff;color:#1a1a1a;cursor:pointer}.cookiebar button[data-c=ok]{background:#1a1a1a;color:#fff;border-color:#1a1a1a}
 .cookiebar.intop{position:static;box-shadow:none;border-top:0;border-bottom:1px solid #cfcfcf}
 @media(min-width:1280px){.cookiebar:not(.intop){left:auto;right:12px;bottom:12px;width:calc((100vw - 760px)/2 - 24px);max-width:340px;border:1px solid #cfcfcf;border-radius:10px;padding:10px 12px;box-shadow:0 4px 18px rgba(0,0,0,.12)}.cookiebar:not(.intop) span{flex-basis:100%}}</style>
+<script>document.addEventListener('submit',function(e){var f=e.target;if(!f.matches||!f.matches('form[data-alert]'))return;e.preventDefault();var d=new FormData(f);d.append('page',location.pathname);d.append('src',(document.referrer.split('/')[2]||'direct').slice(0,40));fetch(f.action,{method:'POST',mode:'no-cors',body:new URLSearchParams(d)}).catch(function(){});f.querySelector('.alertok').hidden=false;f.querySelector('button').disabled=true;if(window.gtag)gtag('event','alert_signup',{store:d.get('store'),page_path:location.pathname});});</script>
 
 </body>
 </html>
