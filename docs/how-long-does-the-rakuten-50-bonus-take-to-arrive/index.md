@@ -8,8 +8,6 @@ The Rakuten $50 referral bonus takes months, not days: as read on December 1, 20
 
 This page is information, not financial advice. The button on this page is this site's own refer-a-friend link. If you join through it and qualify, the person who runs this site also gets a $50 bonus from Rakuten. The offer is for people who do not have a Rakuten account yet; it does nothing for existing members.
 
-This site's Rakuten referral link, to paste or type: www.rakuten.com/r/HEYITS1923?eeid=26474 (the same link the button opens).
-
 ## The waits, one after another
 
 | Step | Timing on Rakuten's pages |

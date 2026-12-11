@@ -8,8 +8,6 @@ On December 6, 2026, Rakuten's own page at rakuten.com/50 offered a new member a
 
 This page is information, not financial advice. The button on this page is this site's own refer-a-friend link, which opens the referral offer, not the rakuten.com/50 offer. If you join through it and qualify, the person who runs this site also gets a $50 bonus from Rakuten. Both offers are for people with no Rakuten account yet.
 
-This site's Rakuten referral link, to paste or type: www.rakuten.com/r/HEYITS1923?eeid=26474 (the same link the button opens).
-
 The two $50 routes side by side, read December 6, 2026: [Rakuten referral link vs signing up directly](/rakuten-referral-link-vs-signing-up-directly/).
 
 ## The rakuten.com/50 offer as read on December 6, 2026

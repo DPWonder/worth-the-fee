@@ -11,8 +11,6 @@ Yes, there is a Rakuten referral link that gives a bonus: on December 10, 2026, 
 
 This page is information, not financial advice. The button on this page is this site's own refer-a-friend link. If you join through it and qualify, the person who runs this site also gets a bonus from Rakuten. The offer is for people who do not have a Rakuten account yet.
 
-This site's Rakuten referral link, to paste or type: www.rakuten.com/r/HEYITS1923?eeid=26474 (the same link the button opens).
-
 ## The three ways in, read on December 6 and 8, 2026
 
 | | Through a member's referral link | Directly at rakuten.com/50 | A Rakuten store page, no link |

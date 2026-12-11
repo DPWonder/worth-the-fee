@@ -1,23 +1,21 @@
 ---
 title: Capital One Shopping referral link, December 2026: $80, the steps
 slug: capital-one-shopping-referral-link-december-2026
-description: Read December 11, 2026: a Capital One Shopping referral link showed an $80 Referral Bonus for creating an account and installing the extension.
+description: Read December 6, 2026: a Capital One Shopping referral link showed an $80 Referral Bonus for creating an account and installing the extension.
 topic: more
 cta: capitaloneshopping
-checked: 2026-12-11
+checked: 2026-12-06
 ---
 
-A Capital One Shopping referral link read on December 11, 2026 showed a new user an $80 Referral Bonus in Shopping Rewards for two steps: create an account through the link and install the browser extension. The referral offer terms read on December 1, 2026 also ask for the extension within 7 days and at least $10 spent within 30 days. The $80 is not cash: Capital One Shopping's terms say rewards "may never be redeemed for cash", and they are exchanged for e-gift cards from a $5.00 balance.
+A Capital One Shopping referral link read on December 6, 2026 showed a new user an $80 Referral Bonus in Shopping Rewards for two steps: create an account through the link and install the browser extension. The referral offer terms read on December 1, 2026 also ask for the extension within 7 days and at least $10 spent within 30 days. The $80 is not cash: Capital One Shopping's terms say rewards "may never be redeemed for cash", and they are exchanged for e-gift cards from a $5.00 balance.
 
 This page is information, not financial advice. The button on this page is this site's own referral link. If you join through it and qualify, the person who runs this site also gets $80 in Capital One Shopping rewards. The offer is for first-time users; it does nothing for anyone who has had an account before.
-
-This site's Capital One Shopping referral link, to paste or type: capitaloneshopping.com/r/c1572117-eb3b-4e4e-9ae4-87e0be8ea4e6 (the same link the button opens).
 
 ## The offer as read on December 1, 2026
 
 | Item | What Capital One Shopping's pages said |
 |---|---|
-| Bonus for the new user | $80 in Shopping Rewards, per the referral offer terms; the offer page read "$80 Referral Bonus" on December 4, 5, 6 and 10, 2026 |
+| Bonus for the new user | $80 in Shopping Rewards, per the referral offer terms; the offer page read "$80 Referral Bonus" on December 4, December 5 and December 6, 2026 |
 | Install | The browser extension, within 7 days of joining |
 | Spend | At least $10 within 30 days; taxes and shipping do not count |
 | Also listed by the help center | A verified, unique email address, a unique phone number, and regular use of the extension, roughly weekly, for 90 days |
@@ -27,7 +25,7 @@ This site's Capital One Shopping referral link, to paste or type: capitaloneshop
 
 The help center says the refer-a-friend program gives bonus incentives to "a limited number of users", so an amount seen through one link may differ from another; the offer page a link opens shows it.
 
-Read again on December 11, 2026 at 6:14 AM PT: the page this link opens showed an $80 Referral Bonus and the same two steps, create an account and install the Chrome extension. On December 10, 2026 at 6:22 AM PT: the page this link opens showed an $80 Referral Bonus and the same two steps, create an account and install the Chrome extension, and the help center listed the same four steps (extension with full permissions, a verified email, regular use for 90 days). On December 6, 2026 the page this link opens showed an $80 Referral Bonus and two steps, create an account and install the browser extension; the help center listed the same four steps as before; the terms of service carried a last update of November 5, 2026. The offer terms with the 7 days and the $10 were not shown on the page that day.
+Read again on December 6, 2026: the page this link opens showed an $80 Referral Bonus and two steps, create an account and install the browser extension; the help center listed the same four steps as before; the terms of service carried a last update of November 5, 2026. The offer terms with the 7 days and the $10 were not shown on the page that day.
 
 Two sets of wording exist. The referral offer terms give the $80, the 7 days and the $10 within 30 days. The help center, read the same day, lists the email check and the 90 days of use, and says "Purchases are not required in order to be eligible to receive a referral bonus." Which wording governs a given account is not confirmed.
 

@@ -8,8 +8,6 @@ On the morning of December 11, 2026, the highest Rakuten rates on gifts that do 
 
 This page is information, not financial advice. The button on this page is this site's own refer-a-friend link. If you join through it and qualify, the person who runs this site also gets a $50 bonus from Rakuten. The offer is for people who do not have a Rakuten account yet; it does nothing for existing members.
 
-This site's Rakuten referral link, to paste or type: www.rakuten.com/r/HEYITS1923?eeid=26474 (the same link the button opens).
-
 The rate on the store's Rakuten page when you click through is the one that counts; rates on this page are this site's own readings from the morning of December 11. Every store's rate today: [Rakuten cash back rates today, by store](/rakuten-cash-back-rates-today-by-store/). Is anything raised today: [Is Rakuten having a sale today?](/is-rakuten-having-a-sale-today/).
 
 ## The rates on December 11, 2026, and what each store's terms leave out

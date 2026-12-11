@@ -11,8 +11,6 @@ No, and there is no $70 bonus: Rakuten's referral page, read at 7:27 AM PT on De
 
 This page is information, not financial advice. A Rakuten referral link does nothing for an existing member, so this page carries no Rakuten button. The buttons on this page are this site's own referral links for two other cash back programs, Capital One Shopping and BeFrugal, which a Rakuten member can still join as a new member; what each pays the person who runs this site is stated beside the button.
 
-This site's Capital One Shopping referral link, to paste or type: capitaloneshopping.com/r/c1572117-eb3b-4e4e-9ae4-87e0be8ea4e6 (the same link the button opens).
-
 ## What the terms say
 
 | Question | What Rakuten's pages said |

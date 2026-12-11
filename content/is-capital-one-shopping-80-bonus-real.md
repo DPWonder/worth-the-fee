@@ -13,8 +13,6 @@ Joining without a link is a different offer: read December 6, 2026, Capital One 
 
 This page is information, not financial advice. The button on this page is this site's own referral link; if you join through it and qualify, the person who runs this site also gets $80 in Capital One Shopping rewards. That is a reason to check the claims here against Capital One Shopping's own pages, which are listed at the bottom.
 
-This site's Capital One Shopping referral link, to paste or type: capitaloneshopping.com/r/c1572117-eb3b-4e4e-9ae4-87e0be8ea4e6 (the same link the button opens).
-
 ## What is true and what is not
 
 | Claim you may have seen | What Capital One Shopping's pages said on December 1, 2026 |

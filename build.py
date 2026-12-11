@@ -1987,6 +1987,13 @@ def join_line():
             f'{esc(LINKS["rakuten"]["button"])}</a></p>')
 
 
+# 2026-12-11 (Dom: "yes i approve and execute"): back to the Dec 6 build on the pages people land on. Referral-link page
+# arrivals went 13 (Dec 1-7) -> 0 (Dec 8-10) and presses 42 -> 4. Turned off the Dec 8 pending-to-paid checklist and the Dec 8
+# widening of the quick join line to Amex/Chase. Undo: QUALIFY_ON = True; QUICK_WIDE_ON = True.
+QUALIFY_ON = False
+QUICK_WIDE_ON = False
+QUICK_KEYS = ("capitaloneshopping", "rakuten", "amex", "chase", "chasechecking")
+
 # Owner 2026-12-08 (huddle, D4): how the bonus turns from pending into paid, from links.json's offer lines and the page's own text.
 QUALIFY_PAGES = {"capital-one-shopping-sign-up-bonus", "rakuten-50-bonus-how-it-works",
                  "rakuten-sign-up-bonus-december-2026", "rakuten-referral-link-vs-signing-up-directly"}
@@ -1997,6 +2004,8 @@ QUALIFY = {"rakuten": ["Join through the link.", "Spend $50 on qualifying purcha
 
 
 def qualify_html(pg):
+    if not QUALIFY_ON:
+        return ""
     k = next((k for k in pg.get("cta") or [] if k in QUALIFY), None)
     if pg["slug"] not in QUALIFY_PAGES or not k:
         return ""
@@ -2053,7 +2062,7 @@ def quick_join():
         if gap < 700:   # the button is already within about a screen and a half of the answer
             continue
         top = re.findall(r'data-go="([a-z]+)" data-pos="top"', rest)
-        keys = [k for k in ("capitaloneshopping", "rakuten", "amex", "chase", "chasechecking") if k in top and said[k][0]][:2]
+        keys = [k for k in (QUICK_KEYS if QUICK_WIDE_ON else ("capitaloneshopping", "rakuten")) if k in top and said[k][0]][:2]
         if not keys:
             continue
         line = "; ".join(said[k][1].replace("{a}", said[k][0]) for k in keys)

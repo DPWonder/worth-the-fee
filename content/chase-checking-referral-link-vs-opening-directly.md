@@ -11,8 +11,6 @@ On December 8, 2026, Chase Total Checking paid the same $400 bonus through a ref
 
 This page is information, not financial advice. The button on this page is this site's own refer-a-friend link for Chase checking. If you open an eligible account through it, the person who runs this site gets $50 from Chase, up to $500 a year. That money comes from Chase and does not reduce your bonus. When this site opened the link on December 8, 2026, the page showed no referrer's name.
 
-This site's Chase checking referral link, to paste or type: www.chase.com/personal/offers/raf?key=3868272741 (the same link the button opens).
-
 ## The two ways in, read December 8, 2026
 
 Both pages were opened the same morning in a signed-out browser.
