@@ -1,11 +1,11 @@
 # Rakuten Chewy cash back: does it work, and what is excluded?
 
 Source: https://itsworththefee.com/rakuten-chewy-cash-back-how-it-works/
-Rate read from Rakuten: 2026-12-10
+Rate read from Rakuten: 2026-12-11
 Facts checked: 2026-12-09
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On December 10, 2026, Rakuten's page for Chewy showed 4% cash back (4 Membership Rewards points per dollar if your Rakuten account is set to Amex points; our 17 daily readings since Nov 24 range from 2% to 15%). BeFrugal's page for Chewy showed 6% cash back the same morning.
+On December 11, 2026, Rakuten's page for Chewy showed 2% cash back (2 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the lowest of our 18 daily readings since Nov 24). BeFrugal's page for Chewy showed 6% cash back the same morning.
 
 On Wednesday, December 9, 2026, Rakuten's Chewy page showed 4% cash back, the same as on December 8, after 2% on December 7, after 6% on December 5 and 6 and 4% on December 2 to 4, after 15% on Cyber Monday. Yes, Rakuten pays at Chewy: pet prescriptions, flea and tick products, Chewy+ subscriptions, gift cards and every Autoship order after the first are excluded.
 

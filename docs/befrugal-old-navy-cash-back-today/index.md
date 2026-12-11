@@ -1,14 +1,14 @@
 # What is BeFrugal's cash back rate at Old Navy today?
 
 Source: https://itsworththefee.com/befrugal-old-navy-cash-back-today/
-Rates read: 2026-12-10
+Rates read: 2026-12-11
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On December 10, 2026, BeFrugal's Old Navy page showed a headline rate of 9.1%; Rakuten's showed 2% the same morning.
+On December 11, 2026, BeFrugal's Old Navy page showed a headline rate of 9.1%; Rakuten's showed 2% the same morning.
 
-## BeFrugal and Rakuten at Old Navy on December 10, 2026
+## BeFrugal and Rakuten at Old Navy on December 11, 2026
 
-| Site | Rate on Dec 10 | Rate on Dec 9 |
+| Site | Rate on Dec 11 | Rate on Dec 10 |
 |---|---|---|
 | BeFrugal | 9.1% | 9.1% |
 | Rakuten | 2% | 2% |
@@ -17,6 +17,7 @@ BeFrugal's headline rate was the higher of the two that morning, by 7.1 percenta
 
 ## Every BeFrugal reading on file for Old Navy
 
+- 2026-12-11: 9.1%
 - 2026-12-10: 9.1%
 - 2026-12-09: 9.1%
 - 2026-12-08: 12%
@@ -36,13 +37,13 @@ How BeFrugal's sign-up bonus works: https://itsworththefee.com/befrugal-sign-up-
 ## Quick answers
 
 **How much cash back does BeFrugal show at Old Navy today?**
-On December 10, 2026, BeFrugal's Old Navy page showed a headline rate of 9.1%; Rakuten's showed 2% the same morning. A rate can change within a day, so the rate BeFrugal shows when you activate is the one that counts.
+On December 11, 2026, BeFrugal's Old Navy page showed a headline rate of 9.1%; Rakuten's showed 2% the same morning. A rate can change within a day, so the rate BeFrugal shows when you activate is the one that counts.
 
 **Does BeFrugal or Rakuten show more cash back at Old Navy today?**
-On December 10, 2026, BeFrugal's Old Navy page showed 9.1% and Rakuten's showed 2%. BeFrugal's headline rate was the higher of the two that morning, by 7.1 percentage points.
+On December 11, 2026, BeFrugal's Old Navy page showed 9.1% and Rakuten's showed 2%. BeFrugal's headline rate was the higher of the two that morning, by 7.1 percentage points.
 
 **Has BeFrugal's rate at Old Navy changed since the reading before?**
-BeFrugal's headline rate at Old Navy was 9.1% on December 9, 2026 and 9.1% on December 10, 2026. It did not change between those two readings. 10 daily readings are on file for this store.
+BeFrugal's headline rate at Old Navy was 9.1% on December 10, 2026 and 9.1% on December 11, 2026. It did not change between those two readings. 11 daily readings are on file for this store.
 
 ## Sources
 

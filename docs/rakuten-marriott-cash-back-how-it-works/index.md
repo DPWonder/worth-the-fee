@@ -1,11 +1,11 @@
 # Rakuten Marriott cash back: does it work, and what is excluded?
 
 Source: https://itsworththefee.com/rakuten-marriott-cash-back-how-it-works/
-Rate read from Rakuten: 2026-12-10
+Rate read from Rakuten: 2026-12-11
 Facts checked: 2026-12-07
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On December 10, 2026, Rakuten's page for Marriott showed 3% cash back (3 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the same on all 15 days we read it since Nov 26). BeFrugal's page for Marriott showed 8% cash back the same morning.
+On December 11, 2026, Rakuten's page for Marriott showed 3% cash back (3 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the same on all 16 days we read it since Nov 26). BeFrugal's page for Marriott showed 8% cash back the same morning.
 
 Yes. On Monday, December 7, 2026, Rakuten's Marriott.com page showed 3% cash back on bookings, the same as on every morning since November 26, paid on the room rate of a completed stay and capped at $100 per order. On November 26, 2026, it showed no "was" label. Rooms paid with points, member-only and negotiated rates, and hotels in Asia or Australia earn nothing.
 

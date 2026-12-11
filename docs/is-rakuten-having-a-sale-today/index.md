@@ -1,15 +1,16 @@
-# Is Rakuten having a sale today? Rakuten sale December 10, 2026: Extra Cash Back stores
+# Is Rakuten having a sale today? Rakuten sale December 11, 2026: Triple Cash Back stores
 
 Source: https://itsworththefee.com/is-rakuten-having-a-sale-today/
-Promotions page read: 2026-12-10
+Promotions page read: 2026-12-11
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-14 stores showed a higher rate than the day before: Bluemercury (2% to 12%), Jared (2% to 10%), JBL (2% to 10%), Kay Jewelers (2% to 10%) and 10 more. On December 10, 2026, Rakuten's own promotions page names no cash back rate in its first heading, which reads "Extra Cash Back stores". Of the 504 stores this site read that morning, 30 (6%) showed 10% cash back or more and 8 (2%) showed 15% or more, against an average of 6% and 2% of stores read over the previous 7 readings.
+42 stores showed a higher rate than the day before: Norton (20% to 80%), Lands' End (2% to 18%), Bergdorf Goodman (2% to up to 15%), 1-800-PetMeds (6% to 15%) and 38 more. Yes: on December 11, 2026, Rakuten's own promotions page is headed "Triple Cash Back stores", with no end date stated. Of the 503 stores this site read that morning, 32 (6%) showed 10% cash back or more and 11 (2%) showed 15% or more, against an average of 6% and 2% of stores read over the previous 7 readings.
 
-The promotions page headline last changed on December 8, 2026, from "10% Cash Back stores" to "Extra Cash Back stores". In store readings going back to November 24, 2026, the day with the largest share of stores at 15% or more was November 30, 2026 (81 of 170 stores read), and at 10% or more it was November 27, 2026 (41 of 77 stores read).
+The promotions page headline last changed on December 11, 2026, from "Extra Cash Back stores" to "Triple Cash Back stores". In store readings going back to November 24, 2026, the day with the largest share of stores at 15% or more was November 30, 2026 (81 of 170 stores read), and at 10% or more it was November 27, 2026 (41 of 77 stores read).
 
 ## Every day read
 
+- 2026-12-11: headline "Triple Cash Back stores"; stores at 10% or more 32 of 503; at 15% or more 11 of 503.
 - 2026-12-10: headline "Extra Cash Back stores"; stores at 10% or more 30 of 504; at 15% or more 8 of 504.
 - 2026-12-09: headline "Extra Cash Back stores"; stores at 10% or more 19 of 504; at 15% or more 9 of 504.
 - 2026-12-08: headline "Extra Cash Back stores"; stores at 10% or more 20 of 504; at 15% or more 8 of 504.
@@ -44,16 +45,16 @@ The promotions page headline last changed on December 8, 2026, from "10% Cash Ba
 ## Questions
 
 **Is Rakuten having a sale today?**
-14 stores showed a higher rate than the day before: Bluemercury (2% to 12%), Jared (2% to 10%), JBL (2% to 10%), Kay Jewelers (2% to 10%) and 10 more. On December 10, 2026, Rakuten's own promotions page names no cash back rate in its first heading, which reads "Extra Cash Back stores". Of the 504 stores this site read that morning, 30 (6%) showed 10% cash back or more and 8 (2%) showed 15% or more, against an average of 6% and 2% of stores read over the previous 7 readings.
+42 stores showed a higher rate than the day before: Norton (20% to 80%), Lands' End (2% to 18%), Bergdorf Goodman (2% to up to 15%), 1-800-PetMeds (6% to 15%) and 38 more. Yes: on December 11, 2026, Rakuten's own promotions page is headed "Triple Cash Back stores", with no end date stated. Of the 503 stores this site read that morning, 32 (6%) showed 10% cash back or more and 11 (2%) showed 15% or more, against an average of 6% and 2% of stores read over the previous 7 readings.
 
-**Is there a Rakuten sale on December 10, 2026?**
-14 stores showed a higher rate than the day before: Bluemercury (2% to 12%), Jared (2% to 10%), JBL (2% to 10%), Kay Jewelers (2% to 10%) and 10 more. On December 10, 2026, Rakuten's own promotions page names no cash back rate in its first heading, which reads "Extra Cash Back stores".
+**Is there a Rakuten sale on December 11, 2026?**
+42 stores showed a higher rate than the day before: Norton (20% to 80%), Lands' End (2% to 18%), Bergdorf Goodman (2% to up to 15%), 1-800-PetMeds (6% to 15%) and 38 more. Yes: on December 11, 2026, Rakuten's own promotions page is headed "Triple Cash Back stores", with no end date stated.
 
 **Is Rakuten having a double cash back or 15% cash back sale today?**
-On December 10, 2026, Rakuten's own promotions page names no cash back rate in its first heading, which reads "Extra Cash Back stores". 30 of 504 stores read showed 10% or more and 8 showed 15% or more.
+Yes: on December 11, 2026, Rakuten's own promotions page is headed "Triple Cash Back stores", with no end date stated. 32 of 503 stores read showed 10% or more and 11 showed 15% or more.
 
 **How many stores are at 10% cash back or more on Rakuten today?**
-Of the 504 stores this site read that morning, 30 (6%) showed 10% cash back or more and 8 (2%) showed 15% or more, against an average of 6% and 2% of stores read over the previous 7 readings.
+Of the 503 stores this site read that morning, 32 (6%) showed 10% cash back or more and 11 (2%) showed 15% or more, against an average of 6% and 2% of stores read over the previous 7 readings.
 
 **When is the next Rakuten Big Give Week or double cash back sale?**
-Rakuten's promotions page gave no date for a coming event on December 10, 2026, and this page does not forecast one. In store readings going back to November 24, 2026, the day with the largest share of stores at 15% or more was November 30, 2026 (81 of 170 stores read), and at 10% or more it was November 27, 2026 (41 of 77 stores read).
+Rakuten's promotions page gave no date for a coming event on December 11, 2026, and this page does not forecast one. In store readings going back to November 24, 2026, the day with the largest share of stores at 15% or more was November 30, 2026 (81 of 170 stores read), and at 10% or more it was November 27, 2026 (41 of 77 stores read).

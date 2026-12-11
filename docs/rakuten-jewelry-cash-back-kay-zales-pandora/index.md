@@ -28,6 +28,8 @@ This site reads the headline rate in each store's Rakuten page title once a morn
 
 Other jewelry stores on December 10: Brilliant Earth up to 5%, Ross-Simons 3%, Kendra Scott 3%, BaubleBar 2.5%, Helzberg Diamonds 2%, Mejuri 2%, Swarovski 2%. Blue Nile showed no Rakuten cash back. When a rate rises again, it shows on [Rakuten rate changes today](/rakuten-cash-back-rate-changes-today/).
 
+
+Giving it by December 25: the stores' own order-by dates and the USPS send-by dates, read December 10, are on [Christmas 2026 order-by dates by store](/christmas-order-by-dates-2026-by-store/).
 ## What that is in dollars
 
 Cash back is paid on the price after discounts, before tax and shipping. The prices are examples; these are sums, not a promise.

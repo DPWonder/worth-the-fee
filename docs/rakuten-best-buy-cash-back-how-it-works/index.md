@@ -1,15 +1,15 @@
 # Rakuten Best Buy cash back: does it work, and what is excluded?
 
 Source: https://itsworththefee.com/rakuten-best-buy-cash-back-how-it-works/
-Rate read from Rakuten: 2026-12-10
+Rate read from Rakuten: 2026-12-11
 Facts checked: 2026-12-07
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On December 10, 2026, Rakuten's page for Best Buy showed up to 7.5% cash back (up to 7.5 Membership Rewards points per dollar if your Rakuten account is set to Amex points; our 17 daily readings since Nov 24 range from up to 6% to up to 8%). BeFrugal's page for Best Buy showed up to 13% cash back the same morning.
+On December 11, 2026, Rakuten's page for Best Buy showed up to 7.5% cash back (up to 7.5 Membership Rewards points per dollar if your Rakuten account is set to Amex points; our 18 daily readings since Nov 24 range from up to 6% to up to 8%). BeFrugal's page for Best Buy showed up to 13% cash back the same morning.
 
 On Monday, December 7, 2026, Rakuten showed up to 6% cash back at Best Buy, the same headline as on every morning since November 25, Cyber Monday included. The rate is set by category and brand, and many general categories earn 1%. Apple products, video game consoles, gift cards, services and warranties are excluded.
 
-This page is information, not financial advice. Rates change daily, so check the store page on Rakuten on the day you buy. For this morning's headline rate here and at other stores, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
+This page is information, not financial advice. Rates change daily, so check the store page on Rakuten on the day you buy. For this morning's headline rate here and at other stores, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/). Rakuten against BeFrugal and Capital One Shopping at Best Buy, read every morning since December 3: [which cash back site pays the most at Best Buy](/which-cash-back-site-pays-the-most-at-best-buy/). Christmas cut-offs at Best Buy and other stores: [order-by dates by store](/christmas-order-by-dates-2026-by-store/).
 
 ## Read again on December 5, 2026
 

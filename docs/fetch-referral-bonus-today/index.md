@@ -1,10 +1,10 @@
 # Fetch referral code bonus today: how many points you get
 
 Source: https://itsworththefee.com/fetch-referral-bonus-today/
-Read: 2026-12-10
+Read: 2026-12-11
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-As read on December 10, 2026, Fetch's referral page stated the bonus for a referral code as typically 2,000 points, on this condition in the page's own words to the member who shares the code: "use your link or enter your unique code before they snap their first receipt". It has been read on 10 days since December 1, 2026, and the stated bonus was the same on every one of them: typically 2,000 points.
+As read on December 11, 2026, Fetch's referral page stated the bonus for a referral code as typically 2,000 points, on this condition in the page's own words to the member who shares the code: "use your link or enter your unique code before they snap their first receipt". It has been read on 11 days since December 1, 2026, and the stated bonus was the same on every one of them: typically 2,000 points.
 
 The sentence the figure was taken from: "Typically, you and your friends will get 2,000 points for a referral".
 
@@ -14,6 +14,7 @@ Page read: https://fetch.com/referral
 
 | Date read | Bonus as stated | Condition as stated |
 |---|---|---|
+| 2026-12-11 | typically 2,000 points | use your link or enter your unique code before they snap their first receipt |
 | 2026-12-10 | typically 2,000 points | use your link or enter your unique code before they snap their first receipt |
 | 2026-12-09 | typically 2,000 points | use your link or enter your unique code before they snap their first receipt |
 | 2026-12-08 | typically 2,000 points | use your link or enter your unique code before they snap their first receipt |
@@ -43,10 +44,10 @@ The other programs' bonuses: https://itsworththefee.com/cash-back-sign-up-bonuse
 ## Quick answers
 
 **How many points do you get for a Fetch referral code?**
-Fetch's referral page, read December 10, 2026, stated it as typically 2,000 points. Its sentence was: "Typically, you and your friends will get 2,000 points for a referral". Fetch's referral guide, read December 1, 2026, said promotions sometimes pay more, and the app shows the amount on the day you join.
+Fetch's referral page, read December 11, 2026, stated it as typically 2,000 points. Its sentence was: "Typically, you and your friends will get 2,000 points for a referral". Fetch's referral guide, read December 1, 2026, said promotions sometimes pay more, and the app shows the amount on the day you join.
 
 **When do you enter a Fetch referral code?**
-Before your first receipt is snapped. Fetch's referral page, read December 10, 2026, put it this way to the member who shares a code: "use your link or enter your unique code before they snap their first receipt". In the app, the code is typed in when the app asks for a referral code.
+Before your first receipt is snapped. Fetch's referral page, read December 11, 2026, put it this way to the member who shares a code: "use your link or enter your unique code before they snap their first receipt". In the app, the code is typed in when the app asks for a referral code.
 
 **Can you add a Fetch referral code after scanning a receipt?**
 No. Fetch's referral guide, read December 1, 2026, said the code no longer works once the first receipt is snapped, and Fetch's pages do not describe a way to add one later.

@@ -1,11 +1,11 @@
 # Rakuten Budget car rental cash back: the rate today and what is excluded
 
 Source: https://itsworththefee.com/rakuten-budget-cash-back-how-it-works/
-Rate read from Rakuten: 2026-12-10
+Rate read from Rakuten: 2026-12-11
 Facts checked: 2026-12-04
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On December 10, 2026, Rakuten's page for Budget showed 5% cash back (5 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the highest of our 12 daily readings since Nov 29). BeFrugal's page for Budget showed no cash back the same morning.
+On December 11, 2026, Rakuten's page for Budget showed 5% cash back (5 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the highest of our 13 daily readings since Nov 29). BeFrugal's page for Budget showed no cash back the same morning.
 
 On December 4, 2026, Rakuten's Budget Rent-A-Car page showed 5% cash back, marked "was 2.5%", after five straight morning readings of 2.5%. The only exclusion it lists is gift cards, and the page says cash back is added within six weeks after the rental is completed, not when you book.
 

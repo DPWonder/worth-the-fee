@@ -1,11 +1,11 @@
 # Rakuten Viator cash back: does it work, and what is excluded?
 
 Source: https://itsworththefee.com/rakuten-viator-cash-back-how-it-works/
-Rate read from Rakuten: 2026-12-10
+Rate read from Rakuten: 2026-12-11
 Facts checked: 2026-12-07
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On December 10, 2026, Rakuten's page for Viator showed 10% cash back (10 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the lowest of our 17 daily readings since Nov 24). BeFrugal's page for Viator showed 8% cash back the same morning.
+On December 11, 2026, Rakuten's page for Viator showed 10% cash back (10 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the lowest of our 18 daily readings since Nov 24). BeFrugal's page for Viator showed 8% cash back the same morning.
 
 Yes. On Monday, December 7, 2026, Rakuten's Viator page showed 10% cash back, down from 11% on December 1 to 6. On November 25, 2026, it showed 11%, with a "was 2%" label. Cash back is paid on completed tours only, and theme park purchases, virtual tours, gift vouchers and bookings made with a discount code or card-linked offer earn nothing.
 

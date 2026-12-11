@@ -1,10 +1,10 @@
 # BeFrugal sign-up bonus today: the amount and how to earn it
 
 Source: https://itsworththefee.com/befrugal-sign-up-bonus-today/
-Read: 2026-12-10
+Read: 2026-12-11
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-As read on December 10, 2026, BeFrugal's refer-a-friend page stated the sign-up bonus for a new member who joins through a member's link as $10, on this condition in the page's own words: "once they earn $10 in Cash Back". It has been read on 10 days since December 1, 2026, and the stated bonus was the same on every one of them: $10.
+As read on December 11, 2026, BeFrugal's refer-a-friend page stated the sign-up bonus for a new member who joins through a member's link as $10, on this condition in the page's own words: "once they earn $10 in Cash Back". It has been read on 11 days since December 1, 2026, and the stated bonus was the same on every one of them: $10.
 
 The sentence the figure was taken from: "They get a $10 sign-up bonus once they earn $10 in Cash Back".
 
@@ -14,6 +14,7 @@ Page read: https://www.befrugal.com/refer-a-friend/
 
 | Date read | Bonus as stated | Condition as stated |
 |---|---|---|
+| 2026-12-11 | $10 | once they earn $10 in Cash Back |
 | 2026-12-10 | $10 | once they earn $10 in Cash Back |
 | 2026-12-09 | $10 | once they earn $10 in Cash Back |
 | 2026-12-08 | $10 | once they earn $10 in Cash Back |
@@ -41,10 +42,10 @@ The other programs' bonuses: https://itsworththefee.com/cash-back-sign-up-bonuse
 ## Quick answers
 
 **How much is the BeFrugal sign-up bonus?**
-$10, as BeFrugal's refer-a-friend page stated it for a referred new member when read on December 10, 2026.
+$10, as BeFrugal's refer-a-friend page stated it for a referred new member when read on December 11, 2026.
 
 **What do you have to do to get the BeFrugal bonus?**
-BeFrugal's refer-a-friend page, read December 10, 2026, said: "They get a $10 sign-up bonus once they earn $10 in Cash Back". The bonus terms on its general join form, read December 1, 2026, asked for $20 in cash back within one year. Cash back from the stores on its bonus exclusions list, from its Gift Card Mall and from BeFrugal Rewards does not count toward either figure.
+BeFrugal's refer-a-friend page, read December 11, 2026, said: "They get a $10 sign-up bonus once they earn $10 in Cash Back". The bonus terms on its general join form, read December 1, 2026, asked for $20 in cash back within one year. Cash back from the stores on its bonus exclusions list, from its Gift Card Mall and from BeFrugal Rewards does not count toward either figure.
 
 **How long do you have to earn it?**
 BeFrugal's terms, read December 1, 2026, give a member who joins through a member's link 365 days from the join date. The bonus terms on its general join form say "within one year of becoming a BeFrugal member".

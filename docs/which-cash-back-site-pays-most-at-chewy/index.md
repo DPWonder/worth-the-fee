@@ -1,14 +1,14 @@
 # Which cash back site pays most at Chewy today?
 
 Source: https://itsworththefee.com/which-cash-back-site-pays-most-at-chewy/
-Rates read: 2026-12-10
+Rates read: 2026-12-11
 Publisher: Worth the Fee (independent; this page carries disclosed referral links)
 
-On December 10, 2026, BeFrugal showed the highest headline rate at Chewy, 6% against 4% on Rakuten and 3% on Capital One Shopping.
+On December 11, 2026, BeFrugal showed the highest headline rate at Chewy, 6% against 3% on Capital One Shopping and 2% on Rakuten.
 
-| Site | Chewy, 2026-12-10 |
+| Site | Chewy, 2026-12-11 |
 |---|---|
-| Rakuten | 4% |
+| Rakuten | 2% |
 | BeFrugal | 6% |
 | Capital One Shopping | 3% |
 
@@ -16,7 +16,7 @@ This page is information, not financial advice.
 
 ## Which cash back site pays the most at Chewy today?
 
-On December 10, 2026, BeFrugal showed the highest headline rate at Chewy, 6% against 4% on Rakuten and 3% on Capital One Shopping.
+On December 11, 2026, BeFrugal showed the highest headline rate at Chewy, 6% against 3% on Capital One Shopping and 2% on Rakuten.
 
 ## Do the three sites pay in the same form?
 
@@ -24,5 +24,5 @@ Rakuten pays cash back by check or PayPal, or as Amex or Bilt points. BeFrugal p
 
 ## Is the Chewy rate the same on every item?
 
-Each site states its own exclusions on its Chewy page, and a rate can change within a day. These are the headline rates read once on December 10, 2026; the rate a site shows when you activate is the one that counts.
+Each site states its own exclusions on its Chewy page, and a rate can change within a day. These are the headline rates read once on December 11, 2026; the rate a site shows when you activate is the one that counts.
 

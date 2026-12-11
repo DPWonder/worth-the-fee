@@ -1,15 +1,16 @@
-# Rakuten Carhartt cash back today: 2%
+# Rakuten Carhartt cash back today: 6%
 
 Source: https://itsworththefee.com/rakuten-carhartt-cash-back-how-it-works/
-Rates read: 2026-12-10
+Rates read: 2026-12-11
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On December 10, 2026, Rakuten's page for Carhartt showed 2% cash back. Rakuten's terms on that page, read December 5, 2026, say Carhartt Reworked and Carhartt Company Gear purchases earn nothing. That is the lowest of our 9 daily readings since Dec 2; the highest was 10%, last seen Dec 7. BeFrugal's page for Carhartt showed 7% cash back the same morning.
+On December 11, 2026, Rakuten's page for Carhartt showed 6% cash back. Rakuten's terms on that page, read December 5, 2026, say Carhartt Reworked and Carhartt Company Gear purchases earn nothing. In our 10 daily readings since Dec 2 it has ranged from 2% to 10% (the high last seen Dec 7). BeFrugal's page for Carhartt showed 7% cash back the same morning.
 
 ## Every reading of Carhartt
 
 | Day read | Headline rate |
 |---|---|
+| 2026-12-11 | 6% |
 | 2026-12-10 | 2% |
 | 2026-12-09 | 2% |
 | 2026-12-08 | 2% |
@@ -31,13 +32,13 @@ Read 2026-12-05.
 ## Quick answers
 
 **What is the Rakuten cash back rate at Carhartt today?**
-On December 10, 2026, Rakuten's page for Carhartt showed 2% cash back. Rakuten's terms on that page, read December 5, 2026, say Carhartt Reworked and Carhartt Company Gear purchases earn nothing. That is the lowest of our 9 daily readings since Dec 2; the highest was 10%, last seen Dec 7. BeFrugal's page for Carhartt showed 7% cash back the same morning.
+On December 11, 2026, Rakuten's page for Carhartt showed 6% cash back. Rakuten's terms on that page, read December 5, 2026, say Carhartt Reworked and Carhartt Company Gear purchases earn nothing. In our 10 daily readings since Dec 2 it has ranged from 2% to 10% (the high last seen Dec 7). BeFrugal's page for Carhartt showed 7% cash back the same morning.
 
 **What is the highest Rakuten rate Carhartt has shown?**
-The highest of our 9 daily readings since December 2, 2026 is 10% cash back, last seen December 7, 2026. The lowest is 2% cash back, last seen December 10, 2026.
+The highest of our 10 daily readings since December 2, 2026 is 10% cash back, last seen December 7, 2026. The lowest is 2% cash back, last seen December 10, 2026.
 
 **How often does the Rakuten rate at Carhartt change?**
-In 9 daily readings since December 2, 2026, the headline changed 3 times. It has shown 2% cash back since December 8, 2026.
+In 10 daily readings since December 2, 2026, the headline changed 4 times. It has shown 6% cash back since December 11, 2026.
 
 **What is excluded from Rakuten cash back at Carhartt?**
 As read on December 5, 2026 from the terms on Rakuten's page for Carhartt: Carhartt Reworked purchases earn nothing. Carhartt Company Gear purchases earn nothing. Cash back can take up to 10 days after the purchase to appear.

@@ -1,12 +1,12 @@
 # Which cash back site pays most at Godiva today?
 
 Source: https://itsworththefee.com/which-cash-back-site-pays-most-at-godiva/
-Rates read: 2026-12-10
+Rates read: 2026-12-11
 Publisher: Worth the Fee (independent; this page carries disclosed referral links)
 
-On December 10, 2026, BeFrugal showed the highest headline rate at Godiva, 7% against 2.5% on Rakuten and 2% on Capital One Shopping.
+On December 11, 2026, BeFrugal showed the highest headline rate at Godiva, 7% against 2.5% on Rakuten and 2% on Capital One Shopping.
 
-| Site | Godiva, 2026-12-10 |
+| Site | Godiva, 2026-12-11 |
 |---|---|
 | Rakuten | 2.5% |
 | BeFrugal | 7% |
@@ -16,7 +16,7 @@ This page is information, not financial advice.
 
 ## Which cash back site pays the most at Godiva today?
 
-On December 10, 2026, BeFrugal showed the highest headline rate at Godiva, 7% against 2.5% on Rakuten and 2% on Capital One Shopping.
+On December 11, 2026, BeFrugal showed the highest headline rate at Godiva, 7% against 2.5% on Rakuten and 2% on Capital One Shopping.
 
 ## Do the three sites pay in the same form?
 
@@ -24,5 +24,5 @@ Rakuten pays cash back by check or PayPal, or as Amex or Bilt points. BeFrugal p
 
 ## Is the Godiva rate the same on every item?
 
-Each site states its own exclusions on its Godiva page, and a rate can change within a day. These are the headline rates read once on December 10, 2026; the rate a site shows when you activate is the one that counts.
+Each site states its own exclusions on its Godiva page, and a rate can change within a day. These are the headline rates read once on December 11, 2026; the rate a site shows when you activate is the one that counts.
 

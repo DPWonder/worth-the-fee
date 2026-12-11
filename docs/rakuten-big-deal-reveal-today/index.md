@@ -1,7 +1,7 @@
 # Rakuten Big Deal Reveal, Part 2 (December 2 to 6, 2026): what each store showed
 
 Source: https://itsworththefee.com/rakuten-big-deal-reveal-today/
-Rates read: 2026-12-10
+Rates read: 2026-12-11
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
 Rakuten's Holiday Big Deal Reveal, Part 2 ended on December 6, 2026. On its announced day, at this site's morning reading of Rakuten's store page, Neiman Marcus showed up to 20% cash back on December 2, Under Armour showed 20% cash back on December 3, LEGO showed up to 20% cash back on December 4, Columbia showed 22% cash back on December 5 and iHerb showed 20% cash back on December 6.

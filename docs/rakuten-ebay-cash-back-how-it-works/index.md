@@ -1,11 +1,11 @@
 # Rakuten eBay cash back: does it work, and what is excluded?
 
 Source: https://itsworththefee.com/rakuten-ebay-cash-back-how-it-works/
-Rate read from Rakuten: 2026-12-10
+Rate read from Rakuten: 2026-12-11
 Facts checked: 2026-12-07
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On December 10, 2026, Rakuten's page for eBay showed 1% cash back (1 Membership Rewards point per dollar if your Rakuten account is set to Amex points; the same on all 17 days we read it since Nov 24). BeFrugal's page for eBay showed no cash back the same morning.
+On December 11, 2026, Rakuten's page for eBay showed 1% cash back (1 Membership Rewards point per dollar if your Rakuten account is set to Amex points; the same on all 18 days we read it since Nov 24). BeFrugal's page for eBay showed no cash back the same morning.
 
 Yes, in select departments. On Monday, December 7, 2026, Rakuten's eBay page showed 1% cash back, the same as on every morning since November 24. On November 30, 2026, it was capped at $50 on any single purchase. Electronics, phones, computers, video games, gift cards and purchases made by sending the seller an offer are excluded.
 

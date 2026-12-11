@@ -1,15 +1,16 @@
 # Rakuten Eddie Bauer cash back today: 2%
 
 Source: https://itsworththefee.com/rakuten-eddie-bauer-cash-back-how-it-works/
-Rates read: 2026-12-10
+Rates read: 2026-12-11
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On December 10, 2026, Rakuten's page for Eddie Bauer showed 2% cash back. That is the lowest of our 12 daily readings since Nov 29; the highest was 15%, last seen Nov 30. BeFrugal's page for Eddie Bauer showed 12% cash back the same morning.
+On December 11, 2026, Rakuten's page for Eddie Bauer showed 2% cash back. That is the lowest of our 13 daily readings since Nov 29; the highest was 15%, last seen Nov 30. BeFrugal's page for Eddie Bauer showed 12% cash back the same morning.
 
 ## Every reading of Eddie Bauer
 
 | Day read | Headline rate |
 |---|---|
+| 2026-12-11 | 2% |
 | 2026-12-10 | 2% |
 | 2026-12-09 | 2% |
 | 2026-12-08 | 2% |
@@ -26,13 +27,13 @@ On December 10, 2026, Rakuten's page for Eddie Bauer showed 2% cash back. That i
 ## Quick answers
 
 **What is the Rakuten cash back rate at Eddie Bauer today?**
-On December 10, 2026, Rakuten's page for Eddie Bauer showed 2% cash back. That is the lowest of our 12 daily readings since Nov 29; the highest was 15%, last seen Nov 30. BeFrugal's page for Eddie Bauer showed 12% cash back the same morning.
+On December 11, 2026, Rakuten's page for Eddie Bauer showed 2% cash back. That is the lowest of our 13 daily readings since Nov 29; the highest was 15%, last seen Nov 30. BeFrugal's page for Eddie Bauer showed 12% cash back the same morning.
 
 **What is the highest Rakuten rate Eddie Bauer has shown?**
-The highest of our 12 daily readings since November 29, 2026 is 15% cash back, last seen November 30, 2026. The lowest is 2% cash back, last seen December 10, 2026.
+The highest of our 13 daily readings since November 29, 2026 is 15% cash back, last seen November 30, 2026. The lowest is 2% cash back, last seen December 11, 2026.
 
 **How often does the Rakuten rate at Eddie Bauer change?**
-In 12 daily readings since November 29, 2026, the headline changed 3 times. It has shown 2% cash back since December 2, 2026.
+In 13 daily readings since November 29, 2026, the headline changed 3 times. It has shown 2% cash back since December 2, 2026.
 
 ## Sources
 

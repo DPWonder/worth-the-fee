@@ -1,15 +1,16 @@
-# Rakuten Canon cash back today: 10%
+# Rakuten Canon cash back today: up to 2.5%
 
 Source: https://itsworththefee.com/rakuten-canon-cash-back-how-it-works/
-Rates read: 2026-12-10
+Rates read: 2026-12-11
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On December 10, 2026, Rakuten's page for Canon showed 10% cash back. Rakuten's terms on that page, read December 10, 2026, say a list of named cameras and lenses, gift cards, reseller orders and Canon business orders earn nothing. That is the highest of our 9 daily readings since Dec 2; the lowest was up to 2.5%, last seen Dec 9. BeFrugal's page for Canon showed up to 7.5% cash back the same morning.
+On December 11, 2026, Rakuten's page for Canon showed up to 2.5% cash back. Rakuten's terms on that page, read December 10, 2026, say a list of named cameras and lenses, gift cards, reseller orders and Canon business orders earn nothing. That is the lowest of our 10 daily readings since Dec 2; the highest was 10%, last seen Dec 10. BeFrugal's page for Canon showed up to 7.5% cash back the same morning.
 
 ## Every reading of Canon
 
 | Day read | Headline rate |
 |---|---|
+| 2026-12-11 | Up to 2.5% |
 | 2026-12-10 | 10% |
 | 2026-12-09 | Up to 2.5% |
 | 2026-12-08 | Up to 2.5% |
@@ -32,13 +33,13 @@ Read 2026-12-10.
 ## Quick answers
 
 **What is the Rakuten cash back rate at Canon today?**
-On December 10, 2026, Rakuten's page for Canon showed 10% cash back. Rakuten's terms on that page, read December 10, 2026, say a list of named cameras and lenses, gift cards, reseller orders and Canon business orders earn nothing. That is the highest of our 9 daily readings since Dec 2; the lowest was up to 2.5%, last seen Dec 9. BeFrugal's page for Canon showed up to 7.5% cash back the same morning.
+On December 11, 2026, Rakuten's page for Canon showed up to 2.5% cash back. Rakuten's terms on that page, read December 10, 2026, say a list of named cameras and lenses, gift cards, reseller orders and Canon business orders earn nothing. That is the lowest of our 10 daily readings since Dec 2; the highest was 10%, last seen Dec 10. BeFrugal's page for Canon showed up to 7.5% cash back the same morning.
 
 **What is the highest Rakuten rate Canon has shown?**
-The highest of our 9 daily readings since December 2, 2026 is 10% cash back, last seen December 10, 2026. The lowest is up to 2.5% cash back, last seen December 9, 2026.
+The highest of our 10 daily readings since December 2, 2026 is 10% cash back, last seen December 10, 2026. The lowest is up to 2.5% cash back, last seen December 11, 2026.
 
 **How often does the Rakuten rate at Canon change?**
-In 9 daily readings since December 2, 2026, the headline changed 3 times. It has shown 10% cash back since December 10, 2026.
+In 10 daily readings since December 2, 2026, the headline changed 4 times. It has shown up to 2.5% cash back since December 11, 2026.
 
 **What is excluded from Rakuten cash back at Canon?**
 As read on December 10, 2026 from the terms on Rakuten's page for Canon: Several named models earn nothing, among them the EOS R1, EOS C70, PowerShot G7 X Mark II and III, PowerShot SX740 HS, PowerShot ELPH 360 HS and the RF100-300 and RF200-800 lenses. Gift cards earn nothing. Orders Canon treats as bought for resale earn nothing. Orders placed in the business part of Canon's site earn nothing.

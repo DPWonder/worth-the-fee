@@ -1,12 +1,12 @@
 # Which cash back site pays most at H&M today?
 
 Source: https://itsworththefee.com/which-cash-back-site-pays-most-at-hm/
-Rates read: 2026-12-10
+Rates read: 2026-12-11
 Publisher: Worth the Fee (independent; this page carries disclosed referral links)
 
-On December 10, 2026, Rakuten showed the highest headline rate at H&M, 2% against up to 0.5% on Capital One Shopping and no cash back on BeFrugal.
+On December 11, 2026, Rakuten showed the highest headline rate at H&M, 2% against up to 0.5% on Capital One Shopping and no cash back on BeFrugal.
 
-| Site | H&M, 2026-12-10 |
+| Site | H&M, 2026-12-11 |
 |---|---|
 | Rakuten | 2% |
 | BeFrugal | No cash back |
@@ -16,7 +16,7 @@ This page is information, not financial advice.
 
 ## Which cash back site pays the most at H&M today?
 
-On December 10, 2026, Rakuten showed the highest headline rate at H&M, 2% against up to 0.5% on Capital One Shopping and no cash back on BeFrugal.
+On December 11, 2026, Rakuten showed the highest headline rate at H&M, 2% against up to 0.5% on Capital One Shopping and no cash back on BeFrugal.
 
 ## Do the three sites pay in the same form?
 
@@ -24,5 +24,5 @@ Rakuten pays cash back by check or PayPal, or as Amex or Bilt points. BeFrugal p
 
 ## Is the H&M rate the same on every item?
 
-Each site states its own exclusions on its H&M page, and a rate can change within a day. These are the headline rates read once on December 10, 2026; the rate a site shows when you activate is the one that counts.
+Each site states its own exclusions on its H&M page, and a rate can change within a day. These are the headline rates read once on December 11, 2026; the rate a site shows when you activate is the one that counts.
 
