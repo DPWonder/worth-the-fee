@@ -54,6 +54,8 @@ The biggest flat-rate gaps that morning: Temu 45% on BeFrugal against 2% on Raku
 
 These are headline rates as each site showed them that morning; some are "up to" rates, they change daily, and a higher rate only counts if the purchase tracks (see "Where it can fall short" below). The daily file is free on [the data page](/data/).
 
+At one big store, Macy's, BeFrugal's 8% headline was the highest or tied on 6 of the 7 mornings from December 4 to 10, 2026: [which cash back site pays the most at Macy's](/which-cash-back-site-pays-the-most-at-macys/).
+
 ## What BeFrugal says about itself
 
 These figures come from BeFrugal's own pages, read December 4, 2026. No outside audit of them was found.

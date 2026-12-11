@@ -23,6 +23,8 @@ This page is information, not financial advice. Each site's rate is the headline
 | December 9 | 6% | 8% | up to 2% | BeFrugal |
 | December 10 | 4% | 8% | up to 8% | BeFrugal (Capital One Shopping's is an "up to") |
 
+Across the seven mornings, BeFrugal's headline was the highest on 4, tied with Rakuten on 2 (December 5 and 6) and behind Rakuten on 1 (December 7).
+
 "Up to" means the top rate on some items only, not the rate on the whole order. Capital One Shopping's figure is its "up to" headline; the other two sites showed a single rate on most items. Rakuten's usual Macy's rate is 2%, and its page marks the higher rates as raised (4% on December 10, shown as "was 2%").
 
 ## What the same order earns on December 10

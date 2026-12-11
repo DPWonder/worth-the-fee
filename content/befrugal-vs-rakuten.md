@@ -64,6 +64,8 @@ Each site's rate is the headline figure on its public store page, read by this s
 
 The full store-by-store list for today is on [Rakuten vs BeFrugal rates today](/rakuten-vs-befrugal-rates-today/), and each site's own list is on [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/) and [BeFrugal rates today, by store](/befrugal-cash-back-rates-today-by-store/).
 
+One store read daily: at Macy's, BeFrugal's headline was the highest or tied on 6 of the 7 mornings from December 4 to 10, 2026 (Rakuten led on December 7); see [which cash back site pays the most at Macy's](/which-cash-back-site-pays-the-most-at-macys/).
+
 ## Read the "up to" before an order
 
 An "up to" figure is the top category only. BeFrugal's category lists, read later on December 2:
