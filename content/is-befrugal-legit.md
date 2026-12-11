@@ -4,12 +4,12 @@ slug: is-befrugal-legit
 description: Yes. BBB-rated A, accredited since 2011 (read December 4, 2026); on December 5 its rate beat Rakuten's at 63 of 78 stores we read.
 topic: more
 cta: befrugal
-checked: 2026-12-09
+checked: 2026-12-10
 ---
 
 Yes, BeFrugal is a real, working cash back site: on December 4, 2026 the Better Business Bureau's own profile rated it A, listed it as accredited since July 18, 2011, and dated the business to July 1, 2009. Its terms name the owner as Capital Intellect Inc. of Boston, and it pays members on request from $0.01 by PayPal, direct deposit, Venmo or Zelle.
 
-On this site's own readings of December 5, 2026, BeFrugal's headline rate was higher than Rakuten's at 63 of the 78 stores where both showed a percentage, equal at 4 and lower at 11. So it is not only real, it often shows the higher rate; the store-by-store table is on [which cash back site pays most today](/which-cash-back-site-pays-most-today/).
+On this site's own readings of December 5, 2026, BeFrugal's headline rate was higher than Rakuten's at 63 of the 78 stores where both showed a percentage, equal at 4 and lower at 11. On the December 10, 2026 reading, which covered more stores, it was higher at 216 of the 239 stores where both showed a percentage, equal at 4 and lower at 19. So it is not only real, it often shows the higher rate; the store-by-store table is on [which cash back site pays most today](/which-cash-back-site-pays-most-today/).
 
 What a new member gets: BeFrugal's refer-a-friend page, re-read December 9, 2026, still said a member referred by link gets "a $10 sign-up bonus once they earn $10 in Cash Back". The link and its rules are on [the BeFrugal referral link, December 2026](/befrugal-referral-link-december-2026/).
 
@@ -41,6 +41,16 @@ A site can be real and still pay little. This site reads the headline rate at 10
 | Rakuten's rate higher | 11 |
 
 Where BeFrugal led by most on flat rates: NordVPN 45% against 20%, Kate Spade 25% against 10%, 1-800-PetMeds 20% against 6%, Bloomingdale's 15% against 2%. Where Rakuten led: Columbia 22% against 9.1%, PetSmart 15% against 7%, FTD 15% against 10%, Target 1% against 0.1%. Counting Capital One Shopping as well, BeFrugal alone showed the highest rate of the three at 67 of the 100 stores.
+
+Reading of December 10, 2026 (239 stores where both showed a percentage):
+
+| BeFrugal against Rakuten | Stores |
+|---|---|
+| BeFrugal's rate higher | 216 |
+| Same rate | 4 |
+| Rakuten's rate higher | 19 |
+
+The biggest flat-rate gaps that morning: Temu 45% on BeFrugal against 2% on Rakuten, NordVPN 45% against 20%, Shein 20% against 3%. Rakuten led at McAfee (95% against 50%), Teleflora (22% against 14%) and Blue Apron (20% against 10%). At Macy's BeFrugal showed 8% and Rakuten 4%.
 
 These are headline rates as each site showed them that morning; some are "up to" rates, they change daily, and a higher rate only counts if the purchase tracks (see "Where it can fall short" below). The daily file is free on [the data page](/data/).
 
