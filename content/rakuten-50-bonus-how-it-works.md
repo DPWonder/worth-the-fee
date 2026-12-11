@@ -10,7 +10,7 @@ A new Rakuten member gets one sign-up bonus, not two: the referral bonus for joi
 
 All the routes to a Rakuten sign-up bonus this month ($50 by referral, $50 at rakuten.com/50, $100 where Rakuten shows it), re-read December 8, are compared on [the Rakuten sign-up bonus, December 2026](/rakuten-sign-up-bonus-december-2026/). Whether the $50 is real and still open is answered, dated December 9, on [Is the Rakuten $50 bonus real?](/is-the-rakuten-50-bonus-real/).
 
-**A second bonus that does not depend on Rakuten, read December 10, 2026 at 6:22 AM PT:** a Capital One Shopping referral link showed a new user an $80 Referral Bonus in Shopping Rewards (exchanged for e-gift cards, not cash) for creating an account through the link and installing the browser extension; its offer terms, read December 1, also ask for at least $10 spent within 30 days. Steps and the fine print: [Capital One Shopping referral link, December 2026](/capital-one-shopping-referral-link-december-2026/). The person who runs this site also gets $80 in rewards if you qualify through its link.
+**A second bonus that does not depend on Rakuten, read December 11, 2026 at 6:14 AM PT:** a Capital One Shopping referral link showed a new user an $80 Referral Bonus in Shopping Rewards (exchanged for e-gift cards, not cash) for creating an account through the link and installing the browser extension; its offer terms, read December 1, also ask for at least $10 spent within 30 days. Steps and the fine print: [Capital One Shopping referral link, December 2026](/capital-one-shopping-referral-link-december-2026/). The person who runs this site also gets $80 in rewards if you qualify through its link.
 
 | Counts | Does not count |
 |---|---|

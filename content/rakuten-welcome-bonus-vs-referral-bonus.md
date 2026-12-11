@@ -13,6 +13,8 @@ This page is information, not financial advice. Both amounts change, and the pag
 
 This site's Rakuten referral link, to paste or type: www.rakuten.com/r/HEYITS1923?eeid=26474 (the same link the button opens).
 
+**A second bonus that does not depend on Rakuten, read December 11, 2026 at 6:14 AM PT:** a Capital One Shopping referral link showed a new user an $80 Referral Bonus in Shopping Rewards (exchanged for e-gift cards, not cash) for creating an account through the link and installing the browser extension; its offer terms, read December 1, also ask for at least $10 spent within 30 days. Steps and the fine print: [Capital One Shopping referral link, December 2026](/capital-one-shopping-referral-link-december-2026/). The person who runs this site also gets $80 in rewards if you qualify through its link.
+
 Read December 7, 2026: Rakuten's help center also carries a $100 sign-up bonus for some new members, where Rakuten shows it: install the browser extension and make 3 qualifying purchases of $35 or more within 45 days; it cannot be combined with the referral bonus. All three routes side by side: [Rakuten sign-up bonus right now](/rakuten-sign-up-bonus-december-2026/).
 
 ## Every new-member bonus Rakuten's terms name, read December 7, 2026

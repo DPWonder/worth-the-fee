@@ -8,6 +8,8 @@ Mostly no. Rakuten says most gift cards are excluded, and every store listing re
 
 This page is information, not financial advice. Rates change daily, so check the seller's page on Rakuten on the day you buy.
 
+Last-minute gifts that do not need the mail (flowers, tours, meal kits), with the December 11, 2026 Rakuten rates and what each store's terms leave out: [Rakuten cash back on last-minute gifts, December 2026](/rakuten-cash-back-last-minute-gifts-december-2026/).
+
 ## The general rule
 
 Rakuten's help page puts it in one line: "Most gift cards are excluded from Cash Back." It then adds that cash back is offered on select gift cards.

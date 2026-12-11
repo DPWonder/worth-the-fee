@@ -34,7 +34,7 @@ Not read on the store's own site on December 10, so no date is given here: Amazo
 
 ## Too late to ship? Gifts nobody has to mail
 
-On December 10, some of the highest rates read on Rakuten were at stores whose gifts are delivered by the store or not shipped at all: Teleflora 22%, Blue Apron 20%, FTD and ProFlowers 15%, Omaha Steaks 10% and Viator tours 10%. Jewelry was up the same morning: Kay and Jared at 10% (2% the day before), see [Rakuten cash back on jewelry gifts](/rakuten-jewelry-cash-back-kay-zales-pandora/). The events still to come: [Green Monday and Free Shipping Day, December 14](/rakuten-free-shipping-day-2026/) and [Super Saturday, December 19](/rakuten-super-saturday-cash-back-2026/).
+On December 10, some of the highest rates read on Rakuten were at stores whose gifts are delivered by the store or not shipped at all: Teleflora 22%, Blue Apron 20%, FTD and ProFlowers 15%, Omaha Steaks 10% and Viator tours 10%. Jewelry was up the same morning: Kay and Jared at 10% (2% the day before), see [Rakuten cash back on jewelry gifts](/rakuten-jewelry-cash-back-kay-zales-pandora/). Each of those stores' December 11 rate and what its terms leave out (Viator gift vouchers and ProFlowers same-day orders earn nothing): [Rakuten cash back on last-minute gifts, December 11](/rakuten-cash-back-last-minute-gifts-december-2026/). The events still to come: [Green Monday and Free Shipping Day, December 14](/rakuten-free-shipping-day-2026/) and [Super Saturday, December 19](/rakuten-super-saturday-cash-back-2026/).
 
 ## Quick answers
 

@@ -8,7 +8,7 @@ TopCashback's headline rate was highest at most stores where all three could be 
 
 This page is information, not financial advice. The button on this page is this site's own Rakuten referral link; what it pays the person who runs this site is stated beside the button.
 
-**A second bonus that does not depend on Rakuten, read December 10, 2026 at 6:22 AM PT:** a Capital One Shopping referral link showed a new user an $80 Referral Bonus in Shopping Rewards (exchanged for e-gift cards, not cash) for creating an account through the link and installing the browser extension; its offer terms, read December 1, also ask for at least $10 spent within 30 days. Steps and the fine print: [Capital One Shopping referral link, December 2026](/capital-one-shopping-referral-link-december-2026/). The person who runs this site also gets $80 in rewards if you qualify through its link.
+**A second bonus that does not depend on Rakuten, read December 11, 2026 at 6:14 AM PT:** a Capital One Shopping referral link showed a new user an $80 Referral Bonus in Shopping Rewards (exchanged for e-gift cards, not cash) for creating an account through the link and installing the browser extension; its offer terms, read December 1, also ask for at least $10 spent within 30 days. Steps and the fine print: [Capital One Shopping referral link, December 2026](/capital-one-shopping-referral-link-december-2026/). The person who runs this site also gets $80 in rewards if you qualify through its link.
 
 What each pays a new member: [Capital One Shopping sign-up bonus](/capital-one-shopping-sign-up-bonus/) and [its referral link with the steps](/capital-one-shopping-referral-link-december-2026/), [Rakuten sign-up bonus](/rakuten-sign-up-bonus-december-2026/).
 

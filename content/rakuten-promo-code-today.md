@@ -1,13 +1,13 @@
 ---
 title: Is there a Rakuten promo code today? New members, existing members, and why the bonus amounts differ
 slug: rakuten-promo-code-today
-description: Read December 10, 2026: no Rakuten promo code. New members get $50 via a member's link or a $10 to $20 welcome bonus; existing members get neither.
+description: Read December 11, 2026: no Rakuten promo code. New members get $50 via a member's link or a $10 to $20 welcome bonus; existing members get neither.
 topic: rakuten
 cta: rakuten
-checked: 2026-12-10
+checked: 2026-12-11
 ---
 
-No: on December 10, 2026, as on December 7 and 8, Rakuten's own pages, read signed out in the morning, showed no promo code to type in for joining or for a bonus. A new member's bonus comes from how the account is opened: a member's referral link showed $50 after $50 of purchases, while Rakuten's own pages showed a welcome bonus of $10, $20 or an extra 10% cash back, depending on the page.
+No: on December 11, 2026, as on December 7, 8 and 10, Rakuten's own pages, read signed out in the morning, showed no promo code to type in for joining or for a bonus. A new member's bonus comes from how the account is opened: a member's referral link showed $50 after $50 of purchases, while Rakuten's own pages showed a welcome bonus of $10, $20 or an extra 10% cash back, depending on the page.
 
 This page is information, not financial advice. The button on this page is this site's own refer-a-friend link; if you join through it and qualify, this site also gets a $50 Referral Bonus from Rakuten. Offers change, and the page you join from shows the one that applies to you.
 
@@ -31,7 +31,7 @@ Rakuten runs several sign-up offers at once, and each page shows its own:
 - **The $50** is the referral offer. On December 4 the referral link page read "Your friend invites you to join and get a $50 bonus when you spend $50." Rakuten's own Refer-A-Friend page showed $50 too.
 - **The $10 and $20** are the standard Welcome Bonus. On December 10, 2026, as on December 5 to 8, the home page's join banner text read "a $20 Welcome Bonus when you spend $25", and its page description named "an extra 10% Cash Back boost" instead of a dollar amount. On December 4 the home page and the Best Buy store page described "a $10 Welcome Bonus" in their page descriptions, while text built into the same pages said "a $20 Welcome Bonus when you spend $25." Which of the two a given visitor sees is not confirmed.
 - **The extra 10%** is the Boost Bonus, shown on the home page on December 4, 5, 6 and 7 as "an extra 10% Cash Back as your welcome reward. Earn up to an extra $50!"
-- **A second $50** is the extension offer at rakuten.com/50, read again early on December 10: three purchases of $25 or more with the Rakuten browser extension. Its page says 30 days and its terms say 45 days, so the shorter window is the safe one to plan on. More: [the Rakuten extension $50 offer](/rakuten-50-extension-bonus-3-purchases/).
+- **A second $50** is the extension offer at rakuten.com/50, read again early on December 11 (6:17 AM PT): three purchases of $25 or more with the Rakuten browser extension. Its page says 30 days and its terms say 45 days, so the shorter window is the safe one to plan on. More: [the Rakuten extension $50 offer](/rakuten-50-extension-bonus-3-purchases/).
 - **A $30 amount** still appears in the referral page's share-message text: "get $30 after you spend $30." The offer terms on the same page name $50.
 
 **A $40 bonus:** not found on any Rakuten page read on December 4, 2026, so not confirmed. Rakuten's referral FAQ says amounts "are subject to change from time to time" and that the new member gets the bonus that was available on the day of sign-up, so a page showing another number may be from a different day or a different offer. The amount on the page you join from is the one to go by.

@@ -1,10 +1,10 @@
 # Rakuten referral link, December 2026: $50 after $50 of purchases, and why there is no referral code
 
 Source: https://itsworththefee.com/rakuten-referral-link-december-2026/
-Facts checked: 2026-12-10
+Facts checked: 2026-12-11
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-Yes. As read on December 7, 2026, Rakuten's refer-a-friend page (rakuten.com/referral) gave a new member who joins through a member's referral link a $50 bonus after qualifying purchases totaling at least $50 within 90 days of joining, for people who join by December 31, 2026; the same $50 was read on every day since December 1, 2026, and the same page says the member who referred you gets $50 too. Rakuten has no referral code to type in: a new member joins through a member's link, or enters that member's Rakuten email on the join form.
+Yes. As read on December 11, 2026 at 6:17 AM PT, Rakuten's refer-a-friend page (rakuten.com/referral) gave a new member who joins through a member's referral link a $50 bonus after qualifying purchases totaling at least $50 within 90 days of joining, for people who join by December 31, 2026; the same $50 was read on every day since December 1, 2026, and the same page says the member who referred you gets $50 too. Rakuten has no referral code to type in: a new member joins through a member's link, or enters that member's Rakuten email on the join form.
 
 This page is information, not financial advice. The button on this page is this site's own refer-a-friend link. If you join through it and qualify, the person who runs this site also gets a $50 bonus from Rakuten. The offer is for people who do not have a Rakuten account yet; it does nothing for existing members.
 

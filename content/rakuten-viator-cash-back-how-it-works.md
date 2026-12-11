@@ -11,6 +11,8 @@ Yes. On Monday, December 7, 2026, Rakuten's Viator page showed 10% cash back, do
 
 This page is information, not financial advice. Rates change daily, so check the store page on Rakuten on the day you buy. For this morning's headline rate at other stores, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
+Last-minute gifts that do not need the mail (flowers, tours, meal kits), with the December 11, 2026 Rakuten rates and what each store's terms leave out: [Rakuten cash back on last-minute gifts, December 2026](/rakuten-cash-back-last-minute-gifts-december-2026/).
+
 ## The rate
 
 The page showed 11% with a "was 2%" label and no rate by category. A "was" label means the rate has been raised above the store's usual rate. The page does not say how long 11% lasts, and nothing on it promises this rate on Black Friday (November 27, 2026) or after.
