@@ -309,7 +309,11 @@ def main():
 
     # New-member line near the top (owner review 2026-12-09): this page is read longest (2 min, 21 people Dec 2-8) but
     # showed the referral offer only at the bottom of a 500-row table. The wording is links.json's dated "top" line.
+    # Off 2026-12-11 (Dom: "Keep and fix today"): came in with the Dec 8-10 drop (time on this page 70 s -> 7 s). Undo: NEW_MEMBER_ON = True.
+    NEW_MEMBER_ON = False
     try:
+        if not NEW_MEMBER_ON:
+            raise ValueError("off")
         rk = json.loads((ROOT / "links.json").read_text())["rakuten"]
         new_member = (rk["top"] + " The link and its terms are on [the Rakuten referral link page](/rakuten-referral-link-december-2026/) (if you qualify, the person who runs this site"
                       " also gets $50), or see [where a new member can make the first $50 today](/rakuten-refer-a-friend-what-both-people-get/).\n\n")

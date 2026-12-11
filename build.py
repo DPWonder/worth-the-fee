@@ -764,6 +764,9 @@ def home_rates_html():
             f'{category_links_html()}{mini_cta(["rakuten"])}</div></section>')
 
 
+# 2026-12-11 (Dom: "Keep and fix today"): the Dec 7 box came in the week the home page's time on page fell 34 s -> 2 s and
+# presses stopped (Dec 8-10 vs Dec 1-7). Off, so the first screen is the one that had the presses. Undo: HERO_ON = True.
+HERO_ON = False
 HERO_BONUS_SLUGS = ("rakuten-referral-link-december-2026", "capital-one-shopping-referral-link-december-2026",
                     "amex-platinum-referral-link-december-2026")
 # Rate alerts (Dom, 2026-12-10: "Build alerts"). The team@ Apps Script web app's /exec URL; empty hides every alert box.
@@ -2029,7 +2032,7 @@ def quick_join():
     screens on the pages that convert. Additive only: nothing already on the page moves, and the full dated offer text stays
     in the box below. Amounts come from links.json; a program whose amount cannot be read is left out."""
     said = {"capitaloneshopping": (_bonus("capitaloneshopping", r"\$(\d+) in rewards"), "Capital One Shopping: ${a} in rewards for a new user who joins through a link"),
-            "rakuten": (_bonus("rakuten", r"\$(\d+) bonus after you join"), "Rakuten: ${a} after $50 of qualifying purchases for a new member who joins through a link"),
+            "rakuten": (_bonus("rakuten", r"\$(\d+) bonus after you join"), "Rakuten: ${a} after $50 of qualifying purchases for a new member who joins through a link" + _rk_end()),
             # Owner 2026-12-08 (Dom 11:31 AM): the card and bank links had no quick line; Amex pays this site most per press.
             "amex": (_bonus("amex", r'"as high as ([\d,]+)"'), "Amex: its referral page shows a welcome offer as high as {a} Membership Rewards points, and yours before you apply (it may be lower)"),
             "chase": (_bonus("chase", r"showed ([\d,]+) bonus points on Sapphire Preferred"), "Chase Sapphire Preferred: {a} bonus points after $5,000 of purchases in the first 3 months on its referral page"),
@@ -2061,6 +2064,13 @@ def quick_join():
         f.write_text(page[:ans.end()] + block + page[ans.end():])
         n += 1
     return n
+
+
+def _rk_end():
+    """2026-12-11 (Dom: "Keep and fix today"): the quick line says the last day to join on the $50 offer, from Rakuten's terms
+    as links.json's dated offer line gives it; nothing is said if the line has no date. Read: /go/rakuten views Dec 11-17."""
+    m = re.search(r"give (\w+ \d+), (\d{4}) as the last day to join", LINKS.get("rakuten", {}).get("offer", ""))
+    return f" (Rakuten's terms give {m.group(1)} as the last day to join on it)" if m else ""
 
 
 def first_order_line():
@@ -3604,7 +3614,7 @@ def build():
     home = f"""<section class="hero"><div class="wrap">
 <p class="eyebrow">Independent. Sourced. Dated.</p>
 <h1>Is it worth the fee?</h1>
-{hero_bonus_html(pages)}
+{hero_bonus_html(pages) if HERO_ON else ''}
 <p class="lede">Travel cards and programs sell a big number. We work out what it is worth for the way <em>you</em> travel, and we say so when the answer is no.</p>
 <p class="herocta"><a class="btn" href="{BASE}fee-calculator/">Try the annual fee calculator</a> <a class="btn" href="{BASE}rakuten-cash-back-rates-today-by-store/">Today's Rakuten rates at {TRACKED} stores</a> <a class="btn" href="{BASE}rakuten-referral-link-december-2026/">New to Rakuten? The $50 referral bonus, read this month</a></p>
 </div></section>
