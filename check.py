@@ -74,6 +74,17 @@ if "--built" in sys.argv:
     problems += stale
     print(f"{sum(1 for p in pages if store_reading(p['slug']))} built store pages compared with the newest reading, {len(stale)} stale")
 
+# 2026-12-11 (Dom: "yes i approve and execute"): the four pages that took last week's sign-ups stay at their Dec 6 text
+# (commit 2e9a08c0) through 2026-12-13, so the read of that build is clean. No re-dating, no new lines. Ends by itself on 12-14.
+# A desk that meets this: leave the page alone (git checkout 2e9a08c0 -- content/<slug>.md) and do other work.
+import datetime as _dt, subprocess as _sp
+if _dt.date.today() <= _dt.date(2026, 12, 13):
+    for _s in ("rakuten-referral-link-december-2026", "capital-one-shopping-referral-link-december-2026",
+               "rakuten-sign-up-bonus-december-2026", "cash-back-sign-up-bonuses-compared"):
+        _was = _sp.run(["git", "show", f"2e9a08c0:content/{_s}.md"], capture_output=True, text=True, cwd=ROOT).stdout
+        if _was and _was != (ROOT / "content" / f"{_s}.md").read_text():
+            problems.append(f"{_s}: FROZEN at its Dec 6 text until 2026-12-14 (Dom's rescue plan); restore with: git checkout 2e9a08c0 -- content/{_s}.md")
+
 print(f"{len(pages)} pages checked, {len(problems)} problems")
 for x in problems:
     print(" -", x)

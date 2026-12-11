@@ -1,10 +1,10 @@
 engine,today,share_today,day_before,share_day_before,how_measured
-ChatGPT app,4 of 13,31%,7 of 13,54%,once a day
-ChatGPT model by command line,8 of 37,22%,27 of 109,25%,"asked 5 times a day from this Mac; a pointer, not in the average"
+ChatGPT app,4 of 13,31%,4 of 13,31%,once a day
+ChatGPT model by command line,12 of 38,32%,30 of 106,28%,"asked 5 times a day from this Mac; a pointer, not in the average"
 Google AI Overviews,0 of 12,0%,0 of 12,0%,once a day
 Google AI Mode,0 of 12,0%,0 of 12,0%,once a day
 Gemini,0 of 13,0%,0 of 13,0%,once a day
-Perplexity,22 of 23,96%,22 of 23,96%,once a day
-Claude,1 of 46,2%,4 of 116,3%,asked 5 times a day from this Mac
+Perplexity,23 of 23,100%,22 of 23,96%,once a day
+Claude,0 of 46,0%,2 of 115,2%,asked 5 times a day from this Mac
 Brave,waiting for a Brave API key,,,,"our site in Brave's first 10 results (Claude looks pages up through Brave); Brave's own API, once a day"
-Bing / Copilot,108 citations (day 2026-12-05),,49 citations (day 2026-12-04),,"Bing's own count of AI answers citing us, read daily at 5 PM; Bing reports about 2 days late"
+Bing / Copilot,46 citations (day 2026-12-09),,29 citations (day 2026-12-07),,"Bing's own count of AI answers citing us, read daily at 5 PM; Bing reports about 2 days late"
