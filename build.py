@@ -93,6 +93,7 @@ TOPICS = {
 }
 
 LIVE_TOPICS = set()
+PLAT_HUB_LINK = True  # owner review 2026-12-11
 
 
 def _store_rates():
@@ -3587,6 +3588,14 @@ def build():
                    f'Amex shows you your own offer before you accept; yours may be lower. '
                    f'<a href="{BASE}amex-referral-offer-how-it-works/">How an Amex referral offer works, and the four cards as read</a></p>'
                    ) if key == "amexcards" else ""
+        # Owner review 2026-12-11: the Amex Platinum referral-link page took 6 presses from 12 views Dec 4-10 (GA
+        # referral_click), the best rate on the site, but neither the Chase hub nor the Other Amex cards hub linked to it.
+        # One dated link line, no button. Undo: PLAT_HUB_LINK = False.
+        if PLAT_HUB_LINK and key in ("chase", "amexcards"):
+            hubnote += (f'<p class="hubnote">{"Weighing a Sapphire card against the Amex Platinum? " if key == "chase" else ""}'
+                        f'The Amex Platinum referral link, read December 6, 2026, said &ldquo;as high as 175,000&rdquo; points '
+                        f'after $12,000 of purchases in 6 months; Amex shows you your own offer first. '
+                        f'<a href="{BASE}amex-platinum-referral-link-december-2026/">Amex Platinum referral link against the public offer</a></p>')
         content = (f'<div class="wrap"><section class="hubhead"><p class="eyebrow">Topic</p><h1>{esc(t["label"])}</h1>'
                    f'<p class="lede">{esc(t["blurb"])}</p>{hubnote}{daily}</section>'
                    f'<div class="qgrid">{"".join(qcard(p) for p in items)}</div></div>')
