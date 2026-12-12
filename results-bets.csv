@@ -1,4 +1,5 @@
 id,started,kind,channel,change,read_on,verdict
+E084,2026-12-12,links,internal,Owner review 12-11 (live 1:10 PM): Chase Sapphire and Other Amex cards hubs each carry one dated line linking /amex-platinum-referral-link-december-2026/ (Dec 6,2026-12-19,running
 E083,2026-12-11,page,chatgpt,"New dated page: Rakuten cash back on last-minute gifts Dec 11 (Teleflora 22%, Blue Apron 20%, FTD/ProFlowers 15%, Viator 10%, with each store's exclusions; Viat",2026-12-18,running
 E082,2026-12-11,wording,referral-link,Dated Capital One Shopping $80 second-bonus line (read Dec 11 6:14 AM PT) added under the Rakuten link on welcome-vs-referral and when-does-the-50-bonus-end pag,2026-12-18,running
 E081,2026-12-11,offer,chatgpt+after-landing,"Capital One Shopping $80 offer (read Dec 10) as a dated second-bonus line on two Rakuten bonus pages (new way 7), live 12-10 1:10 PM",2026-12-18,running
@@ -26,15 +27,15 @@ E060,2026-12-06,ai,google,"GitHub Pages dataset page for the site's own data rep
 E059,2026-12-06,ai,claude+chatgpt,"AI desk 7:25 AM: /is-rakuten-having-a-sale-today/ (E008 closed today) title now 'Is Rakuten having a sale today? Rakuten sale <Month D, YYYY>' every day (reveal",2026-12-09,dropped
 E058,2026-12-05,links,ai+direct,"Pulse midnight 12-05: the Capital One Shopping referral link page (3 landings and 1 /go/capitaloneshopping/ press between 8:55 and 11:55 PM on 12-05, none earli",2026-12-13,running
 E057,2026-12-05,ai,claude,"/befrugal-vs-rakuten/ retitled as the question 'Rakuten vs BeFrugal: which pays more?' and opens with the December 5 count (BeFrugal higher at 229 of 320, Rakut",2026-12-08,dropped
-E056,2026-12-05,link,internal,"Rakuten sign-up bonus December page (surged 12-05 evening: 2 landings, 3 views, the day's first 2 /go/rakuten/ presses) linked with the three offers as read Dec",2026-12-12,running
+E056,2026-12-05,link,internal,"Rakuten sign-up bonus December page (surged 12-05 evening: 2 landings, 3 views, the day's first 2 /go/rakuten/ presses) linked with the three offers as read Dec",2026-12-12,dropped
 E055,2026-12-05,ai,claude+chatgpt,"Amex Platinum how-to-check page: answer line worded 'What is the Amex Platinum welcome offer right now?' with Amex referral page read Dec 5 (as high as 175,000 ",2026-12-08,dropped
-E054,2026-12-05,links,direct,"Pulse 6 PM 12-05: the Amex Platinum referral link page (2 landings and both of the day's presses on 12-05; Amex paid two approvals) is linked, with the offer as",2026-12-12,running
+E054,2026-12-05,links,direct,"Pulse 6 PM 12-05: the Amex Platinum referral link page (2 landings and both of the day's presses on 12-05; Amex paid two approvals) is linked, with the offer as",2026-12-12,dropped
 E053,2026-12-05,ai,"chatgpt, claude","Dyson page (protected: line added under the first paragraph, title/address/buttons untouched) answers 'Does Rakuten give cash back on Dyson today?' with Rakuten",2026-12-08,dropped
 E052,2026-12-05,answer-format,ai,"llms.txt opens with direct answers read today: Rakuten referral link bonus, BeFrugal and Fetch bonuses, Capital One Shopping has no stated amount, each with its",2026-12-08,kept
-E051,2026-12-05,links,direct,"Target page (2 landings by noon 12-05 against 6 in the 28 days before) linked from the Sam's Club, Costco and JCPenney pages with the 1% read December 5",2026-12-12,running
+E051,2026-12-05,links,direct,"Target page (2 landings by noon 12-05 against 6 in the 28 days before) linked from the Sam's Club, Costco and JCPenney pages with the 1% read December 5",2026-12-12,dropped
 E050,2026-12-05,ended event page answers for today,duckduckgo,"Rakuten Black Friday page (most DuckDuckGo landings: 5 of 20 in 14 days; also 15 ChatGPT, 12 direct) now opens with today's reading against Black Friday: 45 of ",2026-12-12,dropped
 E049,2026-12-05,ai,chatgpt+claude,AI desk 11 AM: compounding on the page ChatGPT newly names (2 of 2 on 12-05): /amex-platinum-referral-vs-public-offer/ gets a line with Amex's referral page as ,2026-12-08,dropped
-E048,2026-12-05,fix,chatgpt+assistants,"Pulse 9 AM: the Page not found page now names the four most-asked pages (rates today by store, sign-up bonus today, bonuses compared, which site pays most today",2026-12-12,running
+E048,2026-12-05,fix,chatgpt+assistants,"Pulse 9 AM: the Page not found page now names the four most-asked pages (rates today by store, sign-up bonus today, bonuses compared, which site pays most today",2026-12-12,dropped
 E047,2026-12-05,ai,google,Google desk 12-05: pull request 1388 on awesomedata/apd-core (the catalogue behind awesome-public-datasets) adds the daily Rakuten rate file under Economics; ho,2026-12-10,dropped
 E046,2026-12-05,ai,"claude,chatgpt","Is BeFrugal legit: our own Dec 5 count (BeFrugal higher than Rakuten at 63 of 78 stores) under the answer, count table, new-member bonus line, quick answer word",2026-12-08,dropped
 E045,2026-12-05,new-page,chatgpt,"Fetch yes/no sign-up bonus page in the capital-one-shopping-sign-up-bonus mould (Yes first, offer read that day, what 2,000 points buy, 4 tables), linked from t",2026-12-12,dropped
