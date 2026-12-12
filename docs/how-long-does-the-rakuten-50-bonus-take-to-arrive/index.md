@@ -60,6 +60,8 @@ No. As read on December 1, 2026, a bonus is confirmed at the same time as the ca
 **When would a December 2026 sign-up be paid?**
 By February 15, 2027 if the store confirms the purchase before that date; by May 15, 2027 if it confirms later.
 
+Not yet a member? The three ways to get a Rakuten sign-up bonus, and what each asks for, are compared on [Rakuten sign-up bonus, December 2026](/rakuten-sign-up-bonus-december-2026/).
+
 ## Sources
 
 - [Rakuten: When will I get paid?](https://www.rakuten.com/help/article/when-will-i-get-paid-360002117667)
