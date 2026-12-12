@@ -1,13 +1,13 @@
 ---
 title: Can you take the Rakuten sign-up bonus as Amex points instead of cash?
 slug: rakuten-sign-up-bonus-as-amex-points
-description: Read December 1, 2026: Rakuten's Amex page shows a 5,000-point welcome bonus after $25 of purchases. For a friend's-link bonus, sources disagree.
+description: Read December 12, 2026: Rakuten's Amex page shows a 5,000-point welcome bonus after $25 of purchases. For a friend's-link bonus, sources disagree.
 topic: rakuten
 cta: rakuten, amex
-checked: 2026-12-01
+checked: 2026-12-12
 ---
 
-Rakuten's own pages, read on December 1, 2026, say yes for its standard welcome bonus: it is added to your next cash back payment or points transfer, and Rakuten's American Express page showed it as 5,000 points after $25 of purchases within 90 days. For the bonus that comes with a friend's referral link, Rakuten's referral pages do not mention points and travel sites disagree, so that part is not confirmed.
+Rakuten's own pages say yes for its standard welcome bonus: it is added to your next cash back payment or points transfer, and Rakuten's American Express page, read again on December 12, 2026, showed it as 5,000 points after $25 of purchases eligible for points within 90 days, the same as on December 1. For the bonus that comes with a friend's referral link, Rakuten's referral pages do not mention points and travel sites disagree, so that part is not confirmed.
 
 This page is information, not financial advice. Offers change; the amount shown the day you join applies.
 
@@ -19,7 +19,7 @@ Rakuten has two new-member bonuses, and its terms say they cannot be combined.
 |---|---|---|
 | Purchases needed | At least $25 | At least $50 |
 | Time limit | 90 days from joining | 90 days from joining |
-| Amount shown on December 1, 2026 | 5,000 points on the American Express page | $50 on the referral page |
+| Amount shown on December 12, 2026 | 5,000 points after $25 on the American Express page (the same on December 1) | Referral page, December 12: a friend joins and spends $50 within 90 days; sign-ups October 1 to December 31, 2026 |
 | Paid as points, per Rakuten | Yes: terms say "Cash Back payment or points transfer" | Not stated on the referral pages |
 | Paid as points, per travel sites | Not addressed separately | Two say yes, two say no |
 

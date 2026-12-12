@@ -4,7 +4,7 @@ slug: how-does-rakuten-work-step-by-step
 description: How Rakuten works: join free, click through to a store, buy as usual. The store pays Rakuten, and Rakuten pays you part of it four times a year.
 topic: rakuten
 cta: rakuten
-checked: 2026-12-08
+checked: 2026-12-12
 ---
 
 Rakuten works in six steps: you create a free account, click through Rakuten to a store, and buy as usual; the store pays Rakuten a commission, Rakuten passes part of it to you as cash back, and confirmed cash back is paid four times a year once you have about $5. Every step below was re-read on Rakuten's help pages on November 30, 2026 (Cyber Monday), and none had changed since November 27.
@@ -67,6 +67,22 @@ Rakuten pays on February 15, May 15, August 15 and November 15. Each payment cov
 The minimum is about $5. Rakuten's help page says $5 or more; its terms say $5.01. A smaller balance carries over to the next date. What that means for someone with one or two orders a year is worked out on [is Rakuten worth it if you rarely shop online](/is-rakuten-worth-it-if-you-rarely-shop-online/).
 
 Rakuten's payment page lists PayPal, check, Bilt points and Samsung Cash. Its home page lists PayPal, Bilt points and check. Eligible American Express card members can take Membership Rewards points instead. A check or PayPal payment needs a mailing address on the account. The payment page also offers a faster route: a confirmed balance of at least $5 can be redeemed for a gift card, within limits. Worked dates are in [when Rakuten pays](/rakuten-when-do-you-get-paid/).
+
+## What the steps earned on December 12, 2026
+
+On the morning of Saturday, December 12, 2026, 227 of the 502 stores this site read on Rakuten showed 2% (or up to 2%), and 31 showed 10% or more, up from 20 on December 8. The two highest were antivirus software, Norton at 80% and McAfee at 70%. Among shops: Skechers at 25%, Teleflora 22%, Blue Apron 20%, FTD and ProFlowers 15%, Dyson and Omaha Steaks 12%, and Nike, Zappos and Under Armour 10%. Nectar still read 5%.
+
+| Store | Rakuten rate, December 8 | Rakuten rate, December 12 | On a $100 order, December 12 |
+|---|---|---|---|
+| Teleflora | 22% | 22% | $22.00 |
+| FTD | 15% | 15% | $15.00 |
+| Under Armour | 10% | 10% | $10.00 |
+| Nike | 4% | 10% | $10.00 |
+| Nectar | 5% | 5% | $5.00 |
+
+Sums are before tax and shipping and before each store's exclusions; they are not a promise. Every store read that morning is on [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
+
+The join step, read the same morning: Rakuten's referral page said a friend joins and spends $50 within 90 days of joining, for sign-ups from October 1 to December 31, 2026, and the referral link's own page asked a new member for qualifying orders totaling at least $50 within 90 days. How the bonus is paid is on [how the sign-up and referral bonuses work](/rakuten-50-bonus-how-it-works/).
 
 ## What the steps earned on December 8, 2026
 

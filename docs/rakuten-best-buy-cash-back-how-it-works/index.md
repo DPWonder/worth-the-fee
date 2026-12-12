@@ -2,14 +2,30 @@
 
 Source: https://itsworththefee.com/rakuten-best-buy-cash-back-how-it-works/
 Rate read from Rakuten: 2026-12-12
-Facts checked: 2026-12-07
+Facts checked: 2026-12-12
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
 On December 12, 2026, Rakuten's page for Best Buy showed up to 7.5% cash back (up to 7.5 Membership Rewards points per dollar if your Rakuten account is set to Amex points; our 19 daily readings since Nov 24 range from up to 6% to up to 8%). BeFrugal's page for Best Buy showed up to 13% cash back the same morning.
 
-On Monday, December 7, 2026, Rakuten showed up to 6% cash back at Best Buy, the same headline as on every morning since November 25, Cyber Monday included. The rate is set by category and brand, and many general categories earn 1%. Apple products, video game consoles, gift cards, services and warranties are excluded.
+On Saturday, December 12, 2026, Rakuten showed up to 7.5% cash back at Best Buy, the headline it has shown every morning since December 9 (up to 6% from November 25 to December 8, Cyber Monday included). The rate is set by category and brand, and many general categories earn 1%. Apple products, video game consoles, gift cards, services and warranties are excluded.
 
 This page is information, not financial advice. Rates change daily, so check the store page on Rakuten on the day you buy. For this morning's headline rate here and at other stores, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/). Rakuten against BeFrugal and Capital One Shopping at Best Buy, read every morning since December 3: [which cash back site pays the most at Best Buy](/which-cash-back-site-pays-the-most-at-best-buy/). Christmas cut-offs at Best Buy and other stores: [order-by dates by store](/christmas-order-by-dates-2026-by-store/).
+
+## Read again on December 12, 2026
+
+Rakuten's Best Buy page was read in full again on the morning of December 12, 2026. The headline read up to 7.5%, up from up to 6% on December 5. The top tier is new: Sonos headphones, HP printers and Sony sound bars at 7.5%. The exclusions read the same as on December 5. Consoles are covered on [does a PS5, Switch or Xbox earn Rakuten cash back](/rakuten-cash-back-on-ps5-switch-xbox-consoles/).
+
+| $200 item | December 5 | December 12 |
+|---|---|---|
+| Sony sound bar | 6%, $12.00 | 7.5%, $15.00 |
+| Dell laptop | 3%, $6.00 | 6%, $12.00 |
+| Dyson appliance | 3%, $6.00 | 5%, $10.00 |
+| Blink home security | 6%, $12.00 | 6%, $12.00 |
+| Acer laptop | 5%, $10.00 | 5%, $10.00 |
+| TCL TV | 2%, $4.00 | 2%, $4.00 |
+| GE or GE Profile appliance | 4%, $8.00 | 1.5%, $3.00 |
+
+The amounts are sums on a $200 price before tax, not a promise. Ring moved from 6% to 3% and Ninja and Shark from 3% to 2%; most general categories stayed at 1%. The list on Rakuten on the day you buy is the one that counts. Rakuten, BeFrugal and Capital One Shopping side by side at Best Buy: [which cash back site pays the most at Best Buy](/which-cash-back-site-pays-the-most-at-best-buy/).
 
 ## Read again on December 5, 2026
 
@@ -123,7 +139,7 @@ The listing says cash back is added to the Rakuten account the same day. Online 
 ## Quick answers
 
 **What is the Rakuten Best Buy cash back rate today?**
-Up to 6% on December 7, 2026, the same as every day since November 25, with many general categories at 1%. Rates change daily.
+Up to 7.5% on December 12, 2026, as on every morning since December 9 (up to 6% from November 25 to December 8), with many general categories at 1%. Rates change daily.
 
 **Do Apple products earn cash back?**
 No. Apple products are on the excluded list, as are Beats headphones.

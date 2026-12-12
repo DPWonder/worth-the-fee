@@ -1,29 +1,29 @@
 ---
 title: Does a PS5, Switch or Xbox earn Rakuten cash back? Not at Best Buy, Target, PlayStation Direct, GameStop or Walmart
 slug: rakuten-cash-back-on-ps5-switch-xbox-consoles
-description: Read December 4, 2026: Best Buy, Target and PlayStation Direct exclude consoles on Rakuten; GameStop and Walmart show no cash back at all.
+description: Read December 12, 2026: Best Buy, Target and PlayStation Direct exclude consoles on Rakuten; GameStop and Walmart show no cash back at all.
 topic: rakuten
 cta: rakuten
-checked: 2026-12-04
+checked: 2026-12-12
 ---
 
-No. On the morning of December 4, 2026, none of the five big console stores on Rakuten paid cash back on a new game console. Best Buy (up to 6%), Target (1%) and PlayStation Direct (1%) all name consoles in their exclusions, and GameStop and Walmart showed no cash back at all. A PS5, PS5 Pro, Nintendo Switch or Xbox bought through Rakuten earns $0 at any of them.
+No. On the morning of Saturday, December 12, 2026, none of the five big console stores on Rakuten paid cash back on a new game console. Best Buy (up to 7.5%), Target (1%) and PlayStation Direct (1%) all name consoles in their exclusions, and GameStop and Walmart showed no cash back at all. A PS5, PS5 Pro, Nintendo Switch or Xbox bought through Rakuten earns $0 at any of them.
 
 This page is information, not financial advice. Rates and terms change, so the store's Rakuten page on the day you buy is the one that counts. Today's readings for every tracked store are on [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
 ## The readings
 
-This site reads the headline rate in each store's Rakuten page title once a morning, signed out. The exclusions are quoted from each store's Rakuten terms.
+This site reads the headline rate in each store's Rakuten page title once a morning, signed out. The exclusions are quoted from each store's Rakuten terms, read again on December 12, 2026.
 
-| Store | Rakuten rate, Fri Dec 4 | What the terms say about consoles |
-|---|---|---|
-| Best Buy | up to 6% | "video game consoles, the PS5 Pro" earn nothing; consoles from third-party sellers earn nothing |
-| Target | 1% | "Video Games and Consoles" are excluded, along with toys and home electronics |
-| PlayStation Direct | 1% | "Cash Back is not available on all new and refurbished consoles" |
-| GameStop | no cash back (coupons only) | nothing to earn |
-| Walmart | no cash back | nothing to earn |
+| Store | Rakuten rate, Sat Dec 12 | Rate, Fri Dec 4 | What the terms say about consoles |
+|---|---|---|---|
+| Best Buy | up to 7.5% | up to 6% | "video game consoles, the PS5 Pro" earn nothing; consoles from third-party sellers earn nothing |
+| Target | 1% | 1% | "Video Games and Consoles" are excluded, along with toys and home electronics |
+| PlayStation Direct | 1% | 1% | "Cash Back is not available on all new and refurbished consoles" |
+| GameStop | no cash back (coupons only) | no cash back | nothing to earn |
+| Walmart | no cash back | no cash back | nothing to earn |
 
-Best Buy has read "up to 6%" every morning from November 28 to December 4, Target 1%, and GameStop and Walmart no cash back. PlayStation Direct has read 1% since this site added it on December 3.
+Best Buy read "up to 6%" every morning from November 28 to December 8 and "up to 7.5%" from December 9 to December 12; its terms on December 12 still list "Video Game Consoles" and the PS5 Pro among what earns nothing, and consoles from third-party sellers too. Target read 1% and GameStop and Walmart no cash back on every one of those mornings. PlayStation Direct has read 1% every morning since this site added it on December 3. A higher headline rate does not change the console rows: an excluded item earns $0 at any rate.
 
 ## What that is in dollars
 
