@@ -1,52 +1,44 @@
 {
  "publisher": "Worth the Fee",
  "site": "https://itsworththefee.com/",
- "generated": "2026-12-11",
+ "generated": "2026-12-12",
  "source": "The headline cash back rate on each store's public page on rakuten.com, as recorded in https://itsworththefee.com/data/rakuten-rates.csv",
  "license": "CC BY 4.0",
  "license_url": "https://creativecommons.org/licenses/by/4.0/",
  "credit_as": "Source: Worth the Fee (itsworththefee.com)",
  "how_read": "Once a day, at about 5 AM Pacific, a script reads each public page and records what it shows.",
- "date_read": "2026-12-11",
- "what": "Stores whose Rakuten headline rate on 2026-12-11 equals the highest recorded for them, among stores read on at least 5 days whose rate has varied. \"None\" (no cash back) counts as 0%; stores that have shown a dollar amount are left out.",
+ "date_read": "2026-12-12",
+ "what": "Stores whose Rakuten headline rate on 2026-12-12 equals the highest recorded for them, among stores read on at least 5 days whose rate has varied. \"None\" (no cash back) counts as 0%; stores that have shown a dollar amount are left out.",
  "stores": 25,
  "highs": [
   {
    "store": "Norton",
    "rate": "80%",
-   "days_read": 10,
+   "days_read": 11,
    "first_seen": "2026-12-11",
    "at_this_rate_since": "2026-12-11",
    "page": "https://itsworththefee.com/rakuten-norton-cash-back-how-it-works/"
   },
   {
-   "store": "Lands' End",
-   "rate": "18%",
-   "days_read": 13,
-   "first_seen": "2026-12-11",
-   "at_this_rate_since": "2026-12-11",
-   "page": "https://itsworththefee.com/rakuten-lands-end-cash-back-how-it-works/"
+   "store": "Skechers",
+   "rate": "25%",
+   "days_read": 19,
+   "first_seen": "2026-12-12",
+   "at_this_rate_since": "2026-12-12",
+   "page": "https://itsworththefee.com/rakuten-skechers-cash-back-how-it-works/"
   },
   {
    "store": "1-800-PetMeds",
    "rate": "15%",
-   "days_read": 10,
+   "days_read": 11,
    "first_seen": "2026-12-11",
    "at_this_rate_since": "2026-12-11",
    "page": "https://itsworththefee.com/rakuten-1-800-petmeds-cash-back-how-it-works/"
   },
   {
-   "store": "Bergdorf Goodman",
-   "rate": "Up to 15%",
-   "days_read": 9,
-   "first_seen": "2026-12-07",
-   "at_this_rate_since": "2026-12-11",
-   "page": null
-  },
-  {
    "store": "Mattress Firm",
    "rate": "Up to 12%",
-   "days_read": 10,
+   "days_read": 11,
    "first_seen": "2026-12-11",
    "at_this_rate_since": "2026-12-11",
    "page": "https://itsworththefee.com/rakuten-mattress-firm-cash-back-how-it-works/"
@@ -54,7 +46,7 @@
   {
    "store": "Mixbook",
    "rate": "12%",
-   "days_read": 10,
+   "days_read": 11,
    "first_seen": "2026-12-05",
    "at_this_rate_since": "2026-12-11",
    "page": "https://itsworththefee.com/rakuten-mixbook-cash-back-how-it-works/"
@@ -62,7 +54,7 @@
   {
    "store": "Omaha Steaks",
    "rate": "12%",
-   "days_read": 10,
+   "days_read": 11,
    "first_seen": "2026-12-11",
    "at_this_rate_since": "2026-12-11",
    "page": "https://itsworththefee.com/rakuten-omaha-steaks-cash-back-how-it-works/"
@@ -70,7 +62,7 @@
   {
    "store": "Sixt",
    "rate": "12%",
-   "days_read": 10,
+   "days_read": 11,
    "first_seen": "2026-12-05",
    "at_this_rate_since": "2026-12-08",
    "page": "https://itsworththefee.com/rakuten-sixt-cash-back-how-it-works/"
@@ -78,7 +70,7 @@
   {
    "store": "Solo Stove",
    "rate": "10.5%",
-   "days_read": 9,
+   "days_read": 10,
    "first_seen": "2026-12-05",
    "at_this_rate_since": "2026-12-11",
    "page": null
@@ -86,15 +78,23 @@
   {
    "store": "Michael Kors Outlet",
    "rate": "10%",
-   "days_read": 9,
+   "days_read": 10,
    "first_seen": "2026-12-03",
    "at_this_rate_since": "2026-12-08",
    "page": null
   },
   {
+   "store": "Nike",
+   "rate": "10%",
+   "days_read": 19,
+   "first_seen": "2026-11-27",
+   "at_this_rate_since": "2026-12-12",
+   "page": "https://itsworththefee.com/rakuten-nike-cash-back-how-it-works/"
+  },
+  {
    "store": "Princess Polly",
    "rate": "10%",
-   "days_read": 9,
+   "days_read": 10,
    "first_seen": "2026-12-11",
    "at_this_rate_since": "2026-12-11",
    "page": null
@@ -102,7 +102,7 @@
   {
    "store": "Shipt",
    "rate": "Up to 10%",
-   "days_read": 10,
+   "days_read": 11,
    "first_seen": "2026-12-08",
    "at_this_rate_since": "2026-12-08",
    "page": "https://itsworththefee.com/rakuten-shipt-cash-back-how-it-works/"
@@ -110,7 +110,7 @@
   {
    "store": "Duluth Trading",
    "rate": "9%",
-   "days_read": 9,
+   "days_read": 10,
    "first_seen": "2026-12-11",
    "at_this_rate_since": "2026-12-11",
    "page": null
@@ -118,7 +118,7 @@
   {
    "store": "KitchenAid",
    "rate": "9%",
-   "days_read": 10,
+   "days_read": 11,
    "first_seen": "2026-12-11",
    "at_this_rate_since": "2026-12-11",
    "page": null
@@ -126,7 +126,7 @@
   {
    "store": "Booking.com",
    "rate": "Up to 8%",
-   "days_read": 18,
+   "days_read": 19,
    "first_seen": "2026-11-27",
    "at_this_rate_since": "2026-12-08",
    "page": "https://itsworththefee.com/rakuten-expedia-booking-com-cash-back/"
@@ -134,7 +134,7 @@
   {
    "store": "UNTUCKit",
    "rate": "7.5%",
-   "days_read": 9,
+   "days_read": 10,
    "first_seen": "2026-12-11",
    "at_this_rate_since": "2026-12-11",
    "page": null
@@ -142,7 +142,7 @@
   {
    "store": "Agoda",
    "rate": "6%",
-   "days_read": 10,
+   "days_read": 11,
    "first_seen": "2026-12-08",
    "at_this_rate_since": "2026-12-08",
    "page": null
@@ -150,7 +150,7 @@
   {
    "store": "Athleta",
    "rate": "6%",
-   "days_read": 13,
+   "days_read": 14,
    "first_seen": "2026-12-11",
    "at_this_rate_since": "2026-12-11",
    "page": null
@@ -158,7 +158,7 @@
   {
    "store": "CB2",
    "rate": "Up to 6%",
-   "days_read": 10,
+   "days_read": 11,
    "first_seen": "2026-12-11",
    "at_this_rate_since": "2026-12-11",
    "page": null
@@ -166,7 +166,7 @@
   {
    "store": "Gap Factory",
    "rate": "6%",
-   "days_read": 10,
+   "days_read": 11,
    "first_seen": "2026-12-11",
    "at_this_rate_since": "2026-12-11",
    "page": null
@@ -174,7 +174,7 @@
   {
    "store": "Arc'teryx",
    "rate": "5%",
-   "days_read": 10,
+   "days_read": 11,
    "first_seen": "2026-12-10",
    "at_this_rate_since": "2026-12-10",
    "page": null
@@ -182,7 +182,7 @@
   {
    "store": "Avis",
    "rate": "5%",
-   "days_read": 18,
+   "days_read": 19,
    "first_seen": "2026-12-04",
    "at_this_rate_since": "2026-12-04",
    "page": "https://itsworththefee.com/rakuten-avis-cash-back-how-it-works/"
@@ -190,7 +190,7 @@
   {
    "store": "Budget",
    "rate": "5%",
-   "days_read": 13,
+   "days_read": 14,
    "first_seen": "2026-12-04",
    "at_this_rate_since": "2026-12-04",
    "page": "https://itsworththefee.com/rakuten-budget-cash-back-how-it-works/"
@@ -198,7 +198,7 @@
   {
    "store": "Best Western",
    "rate": "4%",
-   "days_read": 13,
+   "days_read": 14,
    "first_seen": "2026-12-08",
    "at_this_rate_since": "2026-12-08",
    "page": null
@@ -206,7 +206,7 @@
   {
    "store": "Sharper Image",
    "rate": "3%",
-   "days_read": 9,
+   "days_read": 10,
    "first_seen": "2026-12-03",
    "at_this_rate_since": "2026-12-05",
    "page": null

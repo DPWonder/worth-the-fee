@@ -1,15 +1,16 @@
 # Rakuten Sunglass Hut cash back today: up to 12%
 
 Source: https://itsworththefee.com/rakuten-sunglass-hut-cash-back-how-it-works/
-Rates read: 2026-12-11
+Rates read: 2026-12-12
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On December 11, 2026, Rakuten's page for Sunglass Hut showed up to 12% cash back. Rakuten's terms on that page, read December 3, 2026, say several Meta smart glasses models, gift cards and employee-discount orders earn nothing. In our 13 daily readings since Nov 29 it has ranged from up to 4% to up to 15% (the high last seen Nov 30). BeFrugal's page for Sunglass Hut showed up to 16% cash back the same morning.
+On December 12, 2026, Rakuten's page for Sunglass Hut showed up to 12% cash back. Rakuten's terms on that page, read December 3, 2026, say several Meta smart glasses models, gift cards and employee-discount orders earn nothing. In our 14 daily readings since Nov 29 it has ranged from up to 4% to up to 15% (the high last seen Nov 30). BeFrugal's page for Sunglass Hut showed up to 16% cash back the same morning.
 
 ## Every reading of Sunglass Hut
 
 | Day read | Headline rate |
 |---|---|
+| 2026-12-12 | Up to 12% |
 | 2026-12-11 | Up to 12% |
 | 2026-12-10 | Up to 8% |
 | 2026-12-09 | Up to 8% |
@@ -36,13 +37,13 @@ Read 2026-12-03.
 ## Quick answers
 
 **What is the Rakuten cash back rate at Sunglass Hut today?**
-On December 11, 2026, Rakuten's page for Sunglass Hut showed up to 12% cash back. Rakuten's terms on that page, read December 3, 2026, say several Meta smart glasses models, gift cards and employee-discount orders earn nothing. In our 13 daily readings since Nov 29 it has ranged from up to 4% to up to 15% (the high last seen Nov 30). BeFrugal's page for Sunglass Hut showed up to 16% cash back the same morning.
+On December 12, 2026, Rakuten's page for Sunglass Hut showed up to 12% cash back. Rakuten's terms on that page, read December 3, 2026, say several Meta smart glasses models, gift cards and employee-discount orders earn nothing. In our 14 daily readings since Nov 29 it has ranged from up to 4% to up to 15% (the high last seen Nov 30). BeFrugal's page for Sunglass Hut showed up to 16% cash back the same morning.
 
 **What is the highest Rakuten rate Sunglass Hut has shown?**
-The highest of our 13 daily readings since November 29, 2026 is up to 15% cash back, last seen November 30, 2026. The lowest is up to 4% cash back, last seen December 6, 2026.
+The highest of our 14 daily readings since November 29, 2026 is up to 15% cash back, last seen November 30, 2026. The lowest is up to 4% cash back, last seen December 6, 2026.
 
 **How often does the Rakuten rate at Sunglass Hut change?**
-In 13 daily readings since November 29, 2026, the headline changed 6 times. It has shown up to 12% cash back since December 11, 2026.
+In 14 daily readings since November 29, 2026, the headline changed 6 times. It has shown up to 12% cash back since December 11, 2026.
 
 **What is excluded from Rakuten cash back at Sunglass Hut?**
 As read on December 3, 2026 from the terms on Rakuten's page for Sunglass Hut: Several Meta smart glasses models, named one by one on the page, earn nothing. Gift cards earn nothing. Orders that use an employee discount earn nothing. A coupon or promo code not listed on Rakuten may void the cash back.

@@ -1,16 +1,16 @@
 # Rakuten vs Capital One Shopping: which pays more at each store today? December 2026
 
 Source: https://itsworththefee.com/rakuten-vs-capital-one-shopping-rates-today/
-Rates read: 2026-12-11
+Rates read: 2026-12-12
 Publisher: Worth the Fee (independent; this page carries disclosed referral links)
 
-On December 11, 2026, of the 103 stores read on both sites that day, Rakuten's headline rate was higher at 63, Capital One Shopping's was higher at 18, and they were equal at 20. The other 2 showed a dollar amount on one of the two sites and are listed without being ranked. The largest gaps where Rakuten's rate was higher: Norton (80% on Rakuten, 10% on Capital One Shopping), McAfee (70% on Rakuten, 10% on Capital One Shopping) and NordVPN (20% on Rakuten, 0.5% on Capital One Shopping). The largest gaps where Capital One Shopping's rate was higher: Under Armour (10% on Rakuten, 25% on Capital One Shopping), Skechers (3% on Rakuten, 9% on Capital One Shopping) and Temu (2% on Rakuten, up to 8% on Capital One Shopping).
+On December 12, 2026, of the 103 stores read on both sites that day, Rakuten's headline rate was higher at 64, Capital One Shopping's was higher at 16, and they were equal at 21. The other 2 showed a dollar amount on one of the two sites and are listed without being ranked. The largest gaps where Rakuten's rate was higher: Norton (80% on Rakuten, 10% on Capital One Shopping), McAfee (70% on Rakuten, 10% on Capital One Shopping) and NordVPN (20% on Rakuten, 0.5% on Capital One Shopping). The largest gaps where Capital One Shopping's rate was higher: Under Armour (10% on Rakuten, 25% on Capital One Shopping), Temu (2% on Rakuten, up to 8% on Capital One Shopping) and DoorDash (no cash back on Rakuten, up to 3% on Capital One Shopping).
 
 The two sites do not pay in the same form. Rakuten pays cash back by check or PayPal, or as Amex or Bilt points. Capital One Shopping pays Shopping Rewards, which have no cash value and are redeemed for e-gift cards. Only one of the two can track a given order. A headline rate can carry conditions, such as items that are excluded, and each site's own page for the store states them. More: https://itsworththefee.com/rakuten-vs-capital-one-shopping/
 
 This page is information, not financial advice.
 
-## Both sites, store by store, on December 11, 2026
+## Both sites, store by store, on December 12, 2026
 
 Every one of the 103 stores read on both sites that day, in alphabetical order. "Higher today" compares the two percentages as each page stated them; a store where either site showed a dollar amount is not ranked.
 
@@ -20,25 +20,25 @@ Every one of the 103 stores read on both sites that day, in alphabetical order. 
 | Academy Sports | 2% | Up to 0.5% | Rakuten |
 | Ace Hardware | Up to 6% | 1% | Rakuten |
 | Adidas | Up to 10% | Up to 2% | Rakuten |
-| AliExpress | 15% | 6% | Rakuten |
+| AliExpress | 15% | 3% | Rakuten |
 | Apple | 2% | 0.5% | Rakuten |
 | Avis | 5% | 2% | Rakuten |
 | Banana Republic | 2% | 2% | Equal |
 | Bath & Body Works | No cash back | No rewards | Equal |
 | Best Buy | Up to 7.5% | 0.5% | Rakuten |
-| Bloomingdale's | Up to 10% | 2% | Rakuten |
+| Bloomingdale's | 2% | 2% | Equal |
 | Blue Apron | 20% | 2% | Rakuten |
 | Bobbi Brown | 4% | 3% | Rakuten |
 | Brilliant Earth | Up to 5% | Up to 1% | Rakuten |
 | Carter's | 6% | 3% | Rakuten |
 | Chewy | 2% | 3% | Capital One Shopping |
-| Clinique | 6% | 2% | Rakuten |
-| Columbia | 2% | 4% | Capital One Shopping |
+| Clinique | 6% | 3% | Rakuten |
+| Columbia | 2% | 2% | Equal |
 | Costco | No cash back | No rewards | Equal |
 | Crocs | 3% | 3% | Equal |
 | CVS | 3% | 4% | Capital One Shopping |
 | Dermstore | 9% | 6% | Rakuten |
-| Dick's Sporting Goods | 9% | Up to 1% | Rakuten |
+| Dick's Sporting Goods | 2% | Up to 1% | Rakuten |
 | DoorDash | No cash back | Up to 3% | Capital One Shopping |
 | DSW | 2% | 1% | Rakuten |
 | Dyson | 12% | 2.5% | Rakuten |
@@ -60,24 +60,24 @@ Every one of the 103 stores read on both sites that day, in alphabetical order. 
 | Hotels.com | Up to 6% | Up to 1% | Rakuten |
 | IHG | 6% | 2% | Rakuten |
 | Instacart | 1% | Up to 3.5% | Capital One Shopping |
-| J.Crew | 2% | 1% | Rakuten |
+| J.Crew | 2% | 2% | Equal |
 | JCPenney | No cash back | 1% | Capital One Shopping |
-| Kate Spade | 10% | 4% | Rakuten |
+| Kate Spade | 10% | 3% | Rakuten |
 | Kohl's | 2% | 0.5% | Rakuten |
-| LensCrafters | 4% | Up to 3% | Rakuten |
-| Levi's | 6% | 2% | Rakuten |
+| LensCrafters | 4% | Up to 2% | Rakuten |
+| Levi's | 10% | 2% | Rakuten |
 | LG | 5% | Up to 2.5% | Rakuten |
 | Lowe's | 1% | 0.5% | Rakuten |
 | Lululemon | No cash back | 2% | Capital One Shopping |
-| MAC Cosmetics | 8% | 2% | Rakuten |
-| Macy's | 7% | Up to 6% | Rakuten |
+| MAC Cosmetics | 8% | 3% | Rakuten |
+| Macy's | 7% | Up to 5% | Rakuten |
 | Marriott | 3% | Up to 0.5% | Rakuten |
 | McAfee | 70% | 10% | Rakuten |
 | Michael Kors | 10% | 2% | Rakuten |
-| Neiman Marcus | 2% | Up to 2% | Equal |
+| Neiman Marcus | 2% | 3% | Capital One Shopping |
 | New Balance | 9% | 3% | Rakuten |
 | Newegg | 1% | No rewards | Rakuten |
-| Nike | 8% | 8% | Equal |
+| Nike | 10% | 2% | Rakuten |
 | Nordstrom | No cash back | No rewards | Equal |
 | NordVPN | 20% | 0.5% | Rakuten |
 | Norton | 80% | 10% | Rakuten |
@@ -85,7 +85,7 @@ Every one of the 103 stores read on both sites that day, in alphabetical order. 
 | Old Navy | 2% | 1% | Rakuten |
 | Origins | 2% | 2% | Equal |
 | Petco | 2% | 2% | Equal |
-| PetSmart | 10% | 2% | Rakuten |
+| PetSmart | 6% | 2% | Rakuten |
 | Pottery Barn | No cash back | No rewards | Equal |
 | Priceline | Up to 8% | Up to 2% | Rakuten |
 | ProFlowers | 15% | 4% | Rakuten |
@@ -94,8 +94,8 @@ Every one of the 103 stores read on both sites that day, in alphabetical order. 
 | Sam's Club | 3% | Up to 0.5% | Rakuten |
 | Samsung | Up to 3% | Up to 0.75% | Rakuten |
 | Sephora | 2% | 2% | Equal |
-| Shein | 3% | Up to 7.5% | Capital One Shopping |
-| Skechers | 3% | 9% | Capital One Shopping |
+| Shein | 9% | Up to 3.5% | Rakuten |
+| Skechers | 25% | 11% | Rakuten |
 | Sonos | 2% | No rewards | Rakuten |
 | Staples | 2% | 2% | Equal |
 | Steve Madden | 2% | 2% | Equal |
@@ -124,11 +124,11 @@ Where a rate begins with "up to", that is the site's own wording: the figure is 
 
 ## Which pays more today, Rakuten or Capital One Shopping?
 
-On December 11, 2026, of the 103 stores read on both sites that day, Rakuten's headline rate was higher at 63, Capital One Shopping's was higher at 18, and they were equal at 20. The other 2 showed a dollar amount on one of the two sites and are listed without being ranked. Neither site showed the higher rate at every store. At 7 of the 20 equal stores, neither site's page showed a rate.
+On December 12, 2026, of the 103 stores read on both sites that day, Rakuten's headline rate was higher at 64, Capital One Shopping's was higher at 16, and they were equal at 21. The other 2 showed a dollar amount on one of the two sites and are listed without being ranked. Neither site showed the higher rate at every store. At 7 of the 21 equal stores, neither site's page showed a rate.
 
 ## Where is the gap between Rakuten and Capital One Shopping largest today?
 
-These are the readings of December 11, 2026. The largest gaps where Rakuten's rate was higher: Norton (80% on Rakuten, 10% on Capital One Shopping), McAfee (70% on Rakuten, 10% on Capital One Shopping) and NordVPN (20% on Rakuten, 0.5% on Capital One Shopping). The largest gaps where Capital One Shopping's rate was higher: Under Armour (10% on Rakuten, 25% on Capital One Shopping), Skechers (3% on Rakuten, 9% on Capital One Shopping) and Temu (2% on Rakuten, up to 8% on Capital One Shopping).
+These are the readings of December 12, 2026. The largest gaps where Rakuten's rate was higher: Norton (80% on Rakuten, 10% on Capital One Shopping), McAfee (70% on Rakuten, 10% on Capital One Shopping) and NordVPN (20% on Rakuten, 0.5% on Capital One Shopping). The largest gaps where Capital One Shopping's rate was higher: Under Armour (10% on Rakuten, 25% on Capital One Shopping), Temu (2% on Rakuten, up to 8% on Capital One Shopping) and DoorDash (no cash back on Rakuten, up to 3% on Capital One Shopping).
 
 ## Does Capital One Shopping pay cash like Rakuten?
 

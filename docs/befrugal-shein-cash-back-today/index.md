@@ -1,22 +1,23 @@
 # What is BeFrugal's cash back rate at Shein today?
 
 Source: https://itsworththefee.com/befrugal-shein-cash-back-today/
-Rates read: 2026-12-11
+Rates read: 2026-12-12
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On December 11, 2026, BeFrugal's Shein page showed a headline rate of up to 20%; Rakuten's showed 3% the same morning. An "up to" rate is a ceiling: it applies to some items or categories only, and most earn less.
+On December 12, 2026, BeFrugal's Shein page showed a headline rate of up to 20%; Rakuten's showed 9% the same morning. An "up to" rate is a ceiling: it applies to some items or categories only, and most earn less.
 
-## BeFrugal and Rakuten at Shein on December 11, 2026
+## BeFrugal and Rakuten at Shein on December 12, 2026
 
-| Site | Rate on Dec 11 | Rate on Dec 10 |
+| Site | Rate on Dec 12 | Rate on Dec 11 |
 |---|---|---|
 | BeFrugal | Up to 20% | Up to 20% |
-| Rakuten | 3% | 3% |
+| Rakuten | 9% | 3% |
 
-BeFrugal's headline rate was the higher of the two that morning, by 17 percentage points. A gap between headline rates is not the gap on a given item.
+BeFrugal's headline rate was the higher of the two that morning, by 11 percentage points. A gap between headline rates is not the gap on a given item.
 
 ## Every BeFrugal reading on file for Shein
 
+- 2026-12-12: Up to 20%
 - 2026-12-11: Up to 20%
 - 2026-12-10: Up to 20%
 - 2026-12-09: Up to 20%
@@ -37,13 +38,13 @@ How BeFrugal's sign-up bonus works: https://itsworththefee.com/befrugal-sign-up-
 ## Quick answers
 
 **How much cash back does BeFrugal show at Shein today?**
-On December 11, 2026, BeFrugal's Shein page showed a headline rate of up to 20%; Rakuten's showed 3% the same morning. An "up to" rate is a ceiling: it applies to some items or categories only, and most earn less. A rate can change within a day, so the rate BeFrugal shows when you activate is the one that counts.
+On December 12, 2026, BeFrugal's Shein page showed a headline rate of up to 20%; Rakuten's showed 9% the same morning. An "up to" rate is a ceiling: it applies to some items or categories only, and most earn less. A rate can change within a day, so the rate BeFrugal shows when you activate is the one that counts.
 
 **Does BeFrugal or Rakuten show more cash back at Shein today?**
-On December 11, 2026, BeFrugal's Shein page showed up to 20% and Rakuten's showed 3%. BeFrugal's headline rate was the higher of the two that morning, by 17 percentage points. A gap between headline rates is not the gap on a given item.
+On December 12, 2026, BeFrugal's Shein page showed up to 20% and Rakuten's showed 9%. BeFrugal's headline rate was the higher of the two that morning, by 11 percentage points. A gap between headline rates is not the gap on a given item.
 
 **Has BeFrugal's rate at Shein changed since the reading before?**
-BeFrugal's headline rate at Shein was up to 20% on December 10, 2026 and up to 20% on December 11, 2026. It did not change between those two readings. 11 daily readings are on file for this store.
+BeFrugal's headline rate at Shein was up to 20% on December 11, 2026 and up to 20% on December 12, 2026. It did not change between those two readings. 12 daily readings are on file for this store.
 
 ## Sources
 

@@ -1,15 +1,16 @@
 # Rakuten HSN cash back today: 6%
 
 Source: https://itsworththefee.com/rakuten-hsn-cash-back-how-it-works/
-Rates read: 2026-12-11
+Rates read: 2026-12-12
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On December 11, 2026, Rakuten's page for HSN showed 6% cash back. Rakuten's terms on that page, read December 7, 2026, say gift cards, services, protection plans, warranties and orders for resale earn nothing. In our 13 daily readings since Nov 29 it has ranged from 2% to 15% (the high last seen Nov 30). BeFrugal's page for HSN showed 11% cash back the same morning.
+On December 12, 2026, Rakuten's page for HSN showed 6% cash back. Rakuten's terms on that page, read December 7, 2026, say gift cards, services, protection plans, warranties and orders for resale earn nothing. In our 14 daily readings since Nov 29 it has ranged from 2% to 15% (the high last seen Nov 30). BeFrugal's page for HSN showed 11% cash back the same morning.
 
 ## Every reading of HSN
 
 | Day read | Headline rate |
 |---|---|
+| 2026-12-12 | 6% |
 | 2026-12-11 | 6% |
 | 2026-12-10 | 2% |
 | 2026-12-09 | 2% |
@@ -37,13 +38,13 @@ Read 2026-12-07.
 ## Quick answers
 
 **What is the Rakuten cash back rate at HSN today?**
-On December 11, 2026, Rakuten's page for HSN showed 6% cash back. Rakuten's terms on that page, read December 7, 2026, say gift cards, services, protection plans, warranties and orders for resale earn nothing. In our 13 daily readings since Nov 29 it has ranged from 2% to 15% (the high last seen Nov 30). BeFrugal's page for HSN showed 11% cash back the same morning.
+On December 12, 2026, Rakuten's page for HSN showed 6% cash back. Rakuten's terms on that page, read December 7, 2026, say gift cards, services, protection plans, warranties and orders for resale earn nothing. In our 14 daily readings since Nov 29 it has ranged from 2% to 15% (the high last seen Nov 30). BeFrugal's page for HSN showed 11% cash back the same morning.
 
 **What is the highest Rakuten rate HSN has shown?**
-The highest of our 13 daily readings since November 29, 2026 is 15% cash back, last seen November 30, 2026. The lowest is 2% cash back, last seen December 10, 2026.
+The highest of our 14 daily readings since November 29, 2026 is 15% cash back, last seen November 30, 2026. The lowest is 2% cash back, last seen December 10, 2026.
 
 **How often does the Rakuten rate at HSN change?**
-In 13 daily readings since November 29, 2026, the headline changed 7 times. It has shown 6% cash back since December 11, 2026.
+In 14 daily readings since November 29, 2026, the headline changed 7 times. It has shown 6% cash back since December 11, 2026.
 
 **What is excluded from Rakuten cash back at HSN?**
 As read on December 7, 2026 from the terms on Rakuten's page for HSN: Gift cards, service offerings, protection plans and warranties earn nothing. Orders HSN treats as for resale earn nothing. On auto-delivery items, only the first order earns. Tax, shipping and discounts are not counted in the amount that earns. HSN can look into missing cash back only up to 60 days after the order month.

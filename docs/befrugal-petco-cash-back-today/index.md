@@ -1,14 +1,14 @@
 # What is BeFrugal's cash back rate at Petco today?
 
 Source: https://itsworththefee.com/befrugal-petco-cash-back-today/
-Rates read: 2026-12-11
+Rates read: 2026-12-12
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On December 11, 2026, BeFrugal's Petco page showed a headline rate of 7.1%; Rakuten's showed 2% the same morning.
+On December 12, 2026, BeFrugal's Petco page showed a headline rate of 7.1%; Rakuten's showed 2% the same morning.
 
-## BeFrugal and Rakuten at Petco on December 11, 2026
+## BeFrugal and Rakuten at Petco on December 12, 2026
 
-| Site | Rate on Dec 11 | Rate on Dec 10 |
+| Site | Rate on Dec 12 | Rate on Dec 11 |
 |---|---|---|
 | BeFrugal | 7.1% | 7.1% |
 | Rakuten | 2% | 2% |
@@ -17,6 +17,7 @@ BeFrugal's headline rate was the higher of the two that morning, by 5.1 percenta
 
 ## Every BeFrugal reading on file for Petco
 
+- 2026-12-12: 7.1%
 - 2026-12-11: 7.1%
 - 2026-12-10: 7.1%
 - 2026-12-09: 7.1%
@@ -37,13 +38,13 @@ How BeFrugal's sign-up bonus works: https://itsworththefee.com/befrugal-sign-up-
 ## Quick answers
 
 **How much cash back does BeFrugal show at Petco today?**
-On December 11, 2026, BeFrugal's Petco page showed a headline rate of 7.1%; Rakuten's showed 2% the same morning. A rate can change within a day, so the rate BeFrugal shows when you activate is the one that counts.
+On December 12, 2026, BeFrugal's Petco page showed a headline rate of 7.1%; Rakuten's showed 2% the same morning. A rate can change within a day, so the rate BeFrugal shows when you activate is the one that counts.
 
 **Does BeFrugal or Rakuten show more cash back at Petco today?**
-On December 11, 2026, BeFrugal's Petco page showed 7.1% and Rakuten's showed 2%. BeFrugal's headline rate was the higher of the two that morning, by 5.1 percentage points.
+On December 12, 2026, BeFrugal's Petco page showed 7.1% and Rakuten's showed 2%. BeFrugal's headline rate was the higher of the two that morning, by 5.1 percentage points.
 
 **Has BeFrugal's rate at Petco changed since the reading before?**
-BeFrugal's headline rate at Petco was 7.1% on December 10, 2026 and 7.1% on December 11, 2026. It did not change between those two readings. 11 daily readings are on file for this store.
+BeFrugal's headline rate at Petco was 7.1% on December 11, 2026 and 7.1% on December 12, 2026. It did not change between those two readings. 12 daily readings are on file for this store.
 
 ## Sources
 

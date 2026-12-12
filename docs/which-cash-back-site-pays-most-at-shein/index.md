@@ -1,22 +1,22 @@
 # Which cash back site pays most at Shein today?
 
 Source: https://itsworththefee.com/which-cash-back-site-pays-most-at-shein/
-Rates read: 2026-12-11
+Rates read: 2026-12-12
 Publisher: Worth the Fee (independent; this page carries disclosed referral links)
 
-On December 11, 2026, BeFrugal showed the highest headline rate at Shein, up to 20% against up to 7.5% on Capital One Shopping and 3% on Rakuten.
+On December 12, 2026, BeFrugal showed the highest headline rate at Shein, up to 20% against 9% on Rakuten and up to 3.5% on Capital One Shopping.
 
-| Site | Shein, 2026-12-11 |
+| Site | Shein, 2026-12-12 |
 |---|---|
-| Rakuten | 3% |
+| Rakuten | 9% |
 | BeFrugal | Up to 20% |
-| Capital One Shopping | Up to 7.5% |
+| Capital One Shopping | Up to 3.5% |
 
 This page is information, not financial advice.
 
 ## Which cash back site pays the most at Shein today?
 
-On December 11, 2026, BeFrugal showed the highest headline rate at Shein, up to 20% against up to 7.5% on Capital One Shopping and 3% on Rakuten.
+On December 12, 2026, BeFrugal showed the highest headline rate at Shein, up to 20% against 9% on Rakuten and up to 3.5% on Capital One Shopping.
 
 ## Do the three sites pay in the same form?
 
@@ -24,5 +24,5 @@ Rakuten pays cash back by check or PayPal, or as Amex or Bilt points. BeFrugal p
 
 ## Is the Shein rate the same on every item?
 
-Each site states its own exclusions on its Shein page, and a rate can change within a day. These are the headline rates read once on December 11, 2026; the rate a site shows when you activate is the one that counts.
+Each site states its own exclusions on its Shein page, and a rate can change within a day. These are the headline rates read once on December 12, 2026; the rate a site shows when you activate is the one that counts.
 

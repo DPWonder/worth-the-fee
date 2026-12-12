@@ -1,11 +1,11 @@
 # Rakuten Lowe's cash back: does it work, and what is excluded?
 
 Source: https://itsworththefee.com/rakuten-lowes-cash-back-how-it-works/
-Rate read from Rakuten: 2026-12-11
+Rate read from Rakuten: 2026-12-12
 Facts checked: 2026-12-07
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On December 11, 2026, Rakuten's page for Lowe's showed 1% cash back (1 Membership Rewards point per dollar if your Rakuten account is set to Amex points; the lowest of our 18 daily readings since Nov 24). BeFrugal's page for Lowe's showed up to 7% cash back the same morning.
+On December 12, 2026, Rakuten's page for Lowe's showed 1% cash back (1 Membership Rewards point per dollar if your Rakuten account is set to Amex points; the lowest of our 19 daily readings since Nov 24). BeFrugal's page for Lowe's showed up to 7% cash back the same morning.
 
 Yes. On Monday, December 7, 2026, Rakuten's Lowe's page showed 1% cash back, the same as on every morning since December 2, after up to 8% on Cyber Monday and up to 6% on December 1. On November 21, 2026, it showed up to 2%, raised from a usual 1%. Appliances earn 1%, and lumber, decking, installation orders and gift cards earn nothing.
 

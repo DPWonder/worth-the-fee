@@ -1,15 +1,16 @@
 # Rakuten Jared cash back today: 6%
 
 Source: https://itsworththefee.com/rakuten-jared-cash-back-how-it-works/
-Rates read: 2026-12-11
+Rates read: 2026-12-12
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On December 11, 2026, Rakuten's page for Jared showed 6% cash back. Rakuten's terms on that page, read December 10, 2026, say protection plans, Gold Exchange, gift cards and Pandora, Alex and Ani and John Hardy items earn nothing. In our 10 daily readings since Dec 2 it has ranged from 2% to 10% (the high last seen Dec 10). BeFrugal's page for Jared showed 5.5% cash back the same morning.
+On December 12, 2026, Rakuten's page for Jared showed 6% cash back. Rakuten's terms on that page, read December 10, 2026, say protection plans, Gold Exchange, gift cards and Pandora, Alex and Ani and John Hardy items earn nothing. In our 11 daily readings since Dec 2 it has ranged from 2% to 10% (the high last seen Dec 10). BeFrugal's page for Jared showed 5.5% cash back the same morning.
 
 ## Every reading of Jared
 
 | Day read | Headline rate |
 |---|---|
+| 2026-12-12 | 6% |
 | 2026-12-11 | 6% |
 | 2026-12-10 | 10% |
 | 2026-12-09 | 2% |
@@ -33,13 +34,13 @@ Read 2026-12-10.
 ## Quick answers
 
 **What is the Rakuten cash back rate at Jared today?**
-On December 11, 2026, Rakuten's page for Jared showed 6% cash back. Rakuten's terms on that page, read December 10, 2026, say protection plans, Gold Exchange, gift cards and Pandora, Alex and Ani and John Hardy items earn nothing. In our 10 daily readings since Dec 2 it has ranged from 2% to 10% (the high last seen Dec 10). BeFrugal's page for Jared showed 5.5% cash back the same morning.
+On December 12, 2026, Rakuten's page for Jared showed 6% cash back. Rakuten's terms on that page, read December 10, 2026, say protection plans, Gold Exchange, gift cards and Pandora, Alex and Ani and John Hardy items earn nothing. In our 11 daily readings since Dec 2 it has ranged from 2% to 10% (the high last seen Dec 10). BeFrugal's page for Jared showed 5.5% cash back the same morning.
 
 **What is the highest Rakuten rate Jared has shown?**
-The highest of our 10 daily readings since December 2, 2026 is 10% cash back, last seen December 10, 2026. The lowest is 2% cash back, last seen December 9, 2026.
+The highest of our 11 daily readings since December 2, 2026 is 10% cash back, last seen December 10, 2026. The lowest is 2% cash back, last seen December 9, 2026.
 
 **How often does the Rakuten rate at Jared change?**
-In 10 daily readings since December 2, 2026, the headline changed 5 times. It has shown 6% cash back since December 11, 2026.
+In 11 daily readings since December 2, 2026, the headline changed 5 times. It has shown 6% cash back since December 11, 2026.
 
 **What is excluded from Rakuten cash back at Jared?**
 As read on December 10, 2026 from the terms on Rakuten's page for Jared: Protection plans earn nothing. Gold Exchange earns nothing. Gift cards earn nothing. Pandora, Alex and Ani and John Hardy products earn nothing.

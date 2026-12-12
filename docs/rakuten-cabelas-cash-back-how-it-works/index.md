@@ -1,15 +1,16 @@
 # Rakuten Cabela's cash back today: 3%
 
 Source: https://itsworththefee.com/rakuten-cabelas-cash-back-how-it-works/
-Rates read: 2026-12-11
+Rates read: 2026-12-12
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On December 11, 2026, Rakuten's page for Cabela's showed 3% cash back. Rakuten's terms on that page, read December 4, 2026, say firearms, ammunition, gift cards, business orders and boating center items earn nothing. That is the lowest of our 13 daily readings since Nov 29; the highest was 10%, last seen Dec 1. BeFrugal's page for Cabela's showed 8% cash back the same morning.
+On December 12, 2026, Rakuten's page for Cabela's showed 3% cash back. Rakuten's terms on that page, read December 4, 2026, say firearms, ammunition, gift cards, business orders and boating center items earn nothing. That is the lowest of our 14 daily readings since Nov 29; the highest was 10%, last seen Dec 1. BeFrugal's page for Cabela's showed 8% cash back the same morning.
 
 ## Every reading of Cabela's
 
 | Day read | Headline rate |
 |---|---|
+| 2026-12-12 | 3% |
 | 2026-12-11 | 3% |
 | 2026-12-10 | 3% |
 | 2026-12-09 | 3% |
@@ -37,13 +38,13 @@ Read 2026-12-04.
 ## Quick answers
 
 **What is the Rakuten cash back rate at Cabela's today?**
-On December 11, 2026, Rakuten's page for Cabela's showed 3% cash back. Rakuten's terms on that page, read December 4, 2026, say firearms, ammunition, gift cards, business orders and boating center items earn nothing. That is the lowest of our 13 daily readings since Nov 29; the highest was 10%, last seen Dec 1. BeFrugal's page for Cabela's showed 8% cash back the same morning.
+On December 12, 2026, Rakuten's page for Cabela's showed 3% cash back. Rakuten's terms on that page, read December 4, 2026, say firearms, ammunition, gift cards, business orders and boating center items earn nothing. That is the lowest of our 14 daily readings since Nov 29; the highest was 10%, last seen Dec 1. BeFrugal's page for Cabela's showed 8% cash back the same morning.
 
 **What is the highest Rakuten rate Cabela's has shown?**
-The highest of our 13 daily readings since November 29, 2026 is 10% cash back, last seen December 1, 2026. The lowest is 3% cash back, last seen December 11, 2026.
+The highest of our 14 daily readings since November 29, 2026 is 10% cash back, last seen December 1, 2026. The lowest is 3% cash back, last seen December 12, 2026.
 
 **How often does the Rakuten rate at Cabela's change?**
-In 13 daily readings since November 29, 2026, the headline changed 2 times. It has shown 3% cash back since December 2, 2026.
+In 14 daily readings since November 29, 2026, the headline changed 2 times. It has shown 3% cash back since December 2, 2026.
 
 **What is excluded from Rakuten cash back at Cabela's?**
 As read on December 4, 2026 from the terms on Rakuten's page for Cabela's: Firearms, guns and ammunition earn nothing. Buying or redeeming gift cards, and any part paid with rewards, earns nothing. Business-to-business orders earn nothing. Bass Pro Boating Centers and Tracker Off Road products earn nothing. Cash back is added within about a week.

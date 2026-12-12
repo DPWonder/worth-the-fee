@@ -1,15 +1,16 @@
 # Rakuten Norton cash back today: 80%
 
 Source: https://itsworththefee.com/rakuten-norton-cash-back-how-it-works/
-Rates read: 2026-12-11
+Rates read: 2026-12-12
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On December 11, 2026, Rakuten's page for Norton showed 80% cash back. Rakuten's terms on that page, read December 2, 2026, say free trials, auto-renewals and re-orders earn nothing, and it is one per member. That is the highest of our 10 daily readings since Dec 2; the lowest was 20%, last seen Dec 10. BeFrugal's page for Norton showed 25% cash back the same morning. Capital One Shopping's page for Norton showed 10% back in Shopping Rewards, redeemed for e-gift cards, the same day.
+On December 12, 2026, Rakuten's page for Norton showed 80% cash back. Rakuten's terms on that page, read December 2, 2026, say free trials, auto-renewals and re-orders earn nothing, and it is one per member. That is the highest of our 11 daily readings since Dec 2; the lowest was 20%, last seen Dec 10. BeFrugal's page for Norton showed 25% cash back the same morning. Capital One Shopping's page for Norton showed 10% back in Shopping Rewards, redeemed for e-gift cards, the same day.
 
 ## Every reading of Norton
 
 | Day read | Headline rate |
 |---|---|
+| 2026-12-12 | 80% |
 | 2026-12-11 | 80% |
 | 2026-12-10 | 20% |
 | 2026-12-09 | 20% |
@@ -32,13 +33,13 @@ Read 2026-12-02.
 ## Quick answers
 
 **What is the Rakuten cash back rate at Norton today?**
-On December 11, 2026, Rakuten's page for Norton showed 80% cash back. Rakuten's terms on that page, read December 2, 2026, say free trials, auto-renewals and re-orders earn nothing, and it is one per member. That is the highest of our 10 daily readings since Dec 2; the lowest was 20%, last seen Dec 10. BeFrugal's page for Norton showed 25% cash back the same morning. Capital One Shopping's page for Norton showed 10% back in Shopping Rewards, redeemed for e-gift cards, the same day.
+On December 12, 2026, Rakuten's page for Norton showed 80% cash back. Rakuten's terms on that page, read December 2, 2026, say free trials, auto-renewals and re-orders earn nothing, and it is one per member. That is the highest of our 11 daily readings since Dec 2; the lowest was 20%, last seen Dec 10. BeFrugal's page for Norton showed 25% cash back the same morning. Capital One Shopping's page for Norton showed 10% back in Shopping Rewards, redeemed for e-gift cards, the same day.
 
 **What is the highest Rakuten rate Norton has shown?**
-The highest of our 10 daily readings since December 2, 2026 is 80% cash back, last seen December 11, 2026. The lowest is 20% cash back, last seen December 10, 2026.
+The highest of our 11 daily readings since December 2, 2026 is 80% cash back, last seen December 12, 2026. The lowest is 20% cash back, last seen December 10, 2026.
 
 **How often does the Rakuten rate at Norton change?**
-In 10 daily readings since December 2, 2026, the headline changed 1 time. It has shown 80% cash back since December 11, 2026.
+In 11 daily readings since December 2, 2026, the headline changed 1 time. It has shown 80% cash back since December 11, 2026.
 
 **What is excluded from Rakuten cash back at Norton?**
 As read on December 2, 2026 from the terms on Rakuten's page for Norton: Free trials, trialware, auto-renewals, re-orders, Norton Download Insurance and small and midsize business renewals earn nothing. One per member, and the cash back cannot be more than the amount paid for the subscription. A coupon code that is not listed on Rakuten voids the cash back.

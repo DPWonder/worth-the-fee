@@ -123,6 +123,36 @@ def bing(q):
     return domains_in_order(cites), len(blocks)
 
 
+def bing_api_week():
+    """Bing's own report, through the Webmaster API key the project keeps in its keychain (the private
+    bing-submit.py reads it): the newest week of queries Bing showed the site for, with average positions.
+    Used when the headless browser is served a blind page (12-04 to 12-11), so the probe still has a sanctioned
+    Bing read. Returns ({query: avg position}, week, totals) or ({}, "", {}) when the key or API is missing.
+    Writes the whole week to research/private/bing-query-stats.csv."""
+    try:
+        import importlib.util
+        spec = importlib.util.spec_from_file_location("bing_submit", PRIV / "bing-submit.py")
+        m = importlib.util.module_from_spec(spec); spec.loader.exec_module(m)
+        d = m.call("GetQueryStats", siteUrl="https://itsworththefee.com/")
+        d = d.get("d", d) if isinstance(d, dict) else d
+    except (Exception, SystemExit) as e:
+        print("bing api: unreadable (" + type(e).__name__ + ")"); return {}, "", {}
+    from datetime import datetime, timezone
+    day = lambda x: datetime.fromtimestamp(int(re.search(r"\d+", x["Date"]).group()) // 1000, timezone.utc).date().isoformat()
+    week = max((day(x) for x in d), default="")
+    rows = [x for x in d if day(x) == week]
+    out = PRIV / "bing-query-stats.csv"
+    old = [r for r in csv.DictReader(open(out))] if out.exists() else []
+    old = [r for r in old if r["week"] != week]
+    with open(out, "w", newline="") as f:
+        w = csv.DictWriter(f, ["week", "query", "impressions", "clicks", "avg_position"]); w.writeheader(); w.writerows(old)
+        for x in sorted(rows, key=lambda x: -x["Impressions"]):
+            w.writerow({"week": week, "query": x["Query"], "impressions": x["Impressions"], "clicks": x["Clicks"],
+                        "avg_position": x["AvgImpressionPosition"]})
+    tot = {"queries": len(rows), "impressions": sum(x["Impressions"] for x in rows), "clicks": sum(x["Clicks"] for x in rows)}
+    return {x["Query"].strip().lower(): x["AvgImpressionPosition"] for x in rows if x["AvgImpressionPosition"] > 0}, week, tot
+
+
 BRAVE_MAX = 5  # Brave answers this Mac for about 6 questions, then 429 (engine desk, 2026-12-07): ask 5 a run, rotating
 
 
@@ -162,11 +192,19 @@ def main():
     start = date.today().toordinal() * BRAVE_MAX % max(1, len(qs))  # a different 5 questions each day
     brave_today = {qs[(start + k) % len(qs)] for k in range(min(BRAVE_MAX, len(qs)))}
     bing_ok = bing_sees_us(ctrl)
+    api, api_week = {}, ""
     if not bing_ok:
         print("bing: BLIND (control questions " + "; ".join(ctrl) + " not shown after 3 tries); Bing rows left blank, not 0")
+        api, api_week, tot = bing_api_week()
+        if api_week:
+            print(f"bing api (week of {api_week}): shown for {tot['queries']} queries, {tot['impressions']} impressions, "
+                  f"{tot['clicks']} clicks; probe questions in it: {sum(q.lower() in api for q in qs)} of {len(qs)}")
     since_check = []  # Bing rows read since the controls last passed
     for i, q in enumerate(qs):
         for name, fn in (("bing", bing), ("brave", brave)):
+            if name == "bing" and not bing_ok and q.lower() in api:
+                new.append({"date": today, "engine": name, "query": q, "position": round(api[q.lower()]),
+                            "url": f"bing api: avg position, week of {api_week} (browser blind)"}); continue
             if name == "bing" and not bing_ok:
                 new.append({"date": today, "engine": name, "query": q, "position": "", "url": "unreadable: bing blind (controls not shown)"}); continue
             if name == "brave" and q not in brave_today:
