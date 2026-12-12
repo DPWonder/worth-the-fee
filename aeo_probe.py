@@ -160,7 +160,15 @@ def brave(q):
     """Brave's results live in the page's data as type:"search_result" ... meta_url:{... hostname:"..."}. The old reader
     took <a href> links, which on Brave are mostly the footer (hackerone.com, status.brave.app), so it missed real
     results (found 2026-12-07: it saw 1 of our 4 first-page results)."""
-    page = fetch("https://search.brave.com/search?" + urllib.parse.urlencode({"q": q, "source": "web"}))
+    # 2026-12-12: Brave answers 429 to Python's own fetch on the first question and 200 to curl from the same Mac,
+    # so this one read goes through curl. Undo: put fetch(url) back.
+    import subprocess
+    url = "https://search.brave.com/search?" + urllib.parse.urlencode({"q": q, "source": "web"})
+    got = subprocess.run(["curl", "-s", "--max-time", "25", "-A", UA, "-H", "Accept-Language: en-US,en;q=0.9",
+                          "-w", "\n%{http_code}", url], capture_output=True, text=True).stdout
+    page, _, code = got.rpartition("\n")
+    if code != "200":
+        raise urllib.error.HTTPError(url, int(code or 0), "brave " + code, None, None)
     res = []
     for m in re.finditer(r'type:"search_result",subtype:"[^"]*".{0,200}?meta_url:\{[^}]*?hostname:"([^"]+)"', page, re.S):
         host = m.group(1).lower().removeprefix("www.")
