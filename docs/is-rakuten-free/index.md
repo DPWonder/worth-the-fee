@@ -1,14 +1,14 @@
 # Is Rakuten free? Yes, free to join and use, with one fee that can apply
 
 Source: https://itsworththefee.com/is-rakuten-free/
-Facts checked: 2026-12-02
+Facts checked: 2026-12-12
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-Yes, Rakuten is free to join and free to use: its own pages, read on December 2, 2026, list no membership fee and no charge for shopping through it, and the only fee in its terms is $5 a month on an account idle for more than 12 months. The catch is not a price but a trade, because Rakuten collects data on your shopping, pays only four times a year, and holds any balance under about $5.
+Yes, Rakuten is free to join and free to use: there is no membership fee. Its terms, re-read on December 12, 2026, list no membership fee and no charge for shopping through it, and the only fee in its terms is $5 a month on an account idle for more than 12 months. The catch is not a price but a trade, because Rakuten collects data on your shopping, pays only four times a year, and holds any balance under about $5.
 
-This page is information, not financial advice. As checked on December 5, 2026, Rakuten's referral offer was a $50 bonus after a new member joins and spends $50 on qualifying purchases within 90 days, and Rakuten's terms give December 31, 2026 as the last day to join on that offer.
+This page is information, not financial advice. On December 12, 2026, Rakuten's referral page read a $50 bonus after a new member spends $50 on qualifying purchases within 90 days; on December 5, its terms gave December 31, 2026 as the last day to join on that offer.
 
-Every figure below was re-read on Rakuten's own pages on December 2, 2026. Its terms carry the date October 23, 2026 and had not changed since the November 29 reading. One thing on the home page had changed: the new-member offer now states a cap of an extra $50. For the joining step, see [how to sign up for Rakuten](/how-to-sign-up-for-rakuten/); for what happens after, see [how Rakuten works, step by step](/how-does-rakuten-work-step-by-step/).
+Every figure below was read on Rakuten's own pages on December 2, 2026, and the terms again on December 12. The terms now carry the date December 10, 2026: the idle fee is unchanged, and the minimum payout is $5.00 (it was $5.01). For the joining step, see [how to sign up for Rakuten](/how-to-sign-up-for-rakuten/); for what happens after, see [how Rakuten works, step by step](/how-does-rakuten-work-step-by-step/).
 
 ## What it costs in money
 
@@ -17,7 +17,7 @@ Every figure below was re-read on Rakuten's own pages on December 2, 2026. Its t
 | Fee to join | None. The join page and the home page both call joining free. |
 | Fee for the app or browser extension | None. The help page calls Rakuten a free shopping platform with a free app and extension. |
 | Payment card needed to join | No. An account needs an email and password, or a Facebook, Google or Apple sign-in. |
-| Minimum before a payment is sent | $5 on the help page; $5.01 in the terms |
+| Minimum before a payment is sent | $5 on the help page; $5.00 in the terms updated December 10, 2026 (was $5.01) |
 | Fee taken from a payment | None is listed on Rakuten's payment page. Any fee charged by PayPal: not confirmed. |
 | Inactive account fee | $5.00 a month, after more than 12 months with no shopping trip |
 | Gift card redemption | At least $5 confirmed; capped at $2,000 a day; final once redeemed |
@@ -29,22 +29,22 @@ The one fee in the terms is for an inactive account. If you have not shopped or 
 
 ## What a first $50 earns at today's rates
 
-A free account is worth what it pays back. This table uses the rates Rakuten showed on December 2, 2026, read by this site's daily tracker, on a $50 order in a category that earns the full rate. Many stores list some categories at lower rates; Macy's, for example, showed 1.5% on mattresses, furniture, electronics and marketplace items that day.
+A free account is worth what it pays back. This table uses the rates Rakuten showed on December 12, 2026, read by this site's daily tracker, on a $50 order in a category that earns the full rate. Many stores list some categories at lower rates; Macy's, for example, showed 1.5% on mattresses, furniture, electronics and marketplace items on December 2.
 
-| Store | Rate on Dec 2, 2026 | Cash back on $50 | Counts toward the $50 bonus? |
+| Store | Rate on Dec 12, 2026 | Cash back on $50 | Counts toward the $50 bonus? |
 |---|---|---|---|
-| Under Armour | 15% | $7.50 | Yes, if kept |
+| Under Armour | 10% | $5.00 | Yes, if kept |
 | Kate Spade | 10% | $5.00 | Yes, if kept |
-| PetSmart | 10% | $5.00 | Yes, if kept |
-| Clinique | 8% | $4.00 | Yes, if kept |
-| Macy's | 6% | $3.00 | Yes, if kept |
-| Nike | 6% | $3.00 | Yes, if kept |
+| Nike | 10% | $5.00 | Yes, if kept |
+| Macy's | 7% | $3.50 | Yes, if kept |
+| PetSmart | 6% | $3.00 | Yes, if kept |
+| Clinique | 6% | $3.00 | Yes, if kept |
 | Sephora | 2% | $1.00 | Yes, if kept |
 | Target | 1% | $0.50 | Yes, if kept |
 | Walmart | None | $0.00 | No, it earns no cash back that day |
 | Home Depot | None | $0.00 | No, it earns no cash back that day |
 
-On the referral offer as stated above, a new member who keeps a $50 Under Armour order would have $7.50 in cash back plus the $50 bonus, $57.50 in all. At Target the same $50 would be $0.50 plus $50, or $50.50. The bonus, not the rate, is most of the first-year value for a small spender. A store at no cash back that day does not count toward the $50, because a qualifying purchase must earn cash back; see [what counts as a qualifying purchase](/rakuten-bonus-qualifying-purchase-what-counts/). Every tracked store's rate is on [Rakuten cash back rates today by store](/rakuten-cash-back-rates-today-by-store/), and the stores at their top rate are on [stores at their highest rate today](/rakuten-stores-at-highest-rate-today/).
+On the referral offer as stated above, a new member who keeps a $50 Under Armour order would have $5.00 in cash back plus the $50 bonus, $55.00 in all. At Target the same $50 would be $0.50 plus $50, or $50.50. A store at no cash back that day does not count toward the $50, because a qualifying purchase must earn cash back; see [what counts as a qualifying purchase](/rakuten-bonus-qualifying-purchase-what-counts/). Every tracked store's rate is on [Rakuten cash back rates today by store](/rakuten-cash-back-rates-today-by-store/), and the stores at their top rate are on [stores at their highest rate today](/rakuten-stores-at-highest-rate-today/).
 
 Both bonus amounts need money spent to reach them. The free part is the account; the purchase is yours to pay for, and cash back on it arrives months later.
 
@@ -65,7 +65,7 @@ Stores pay Rakuten a commission when it sends them a shopper who buys. Rakuten k
 
 **The wait.** Cash back starts as pending. Rakuten's confirmation and payment pages say online and in-store cash back typically takes 3 to 14 weeks to be confirmed; its tracking page says 3 to 17 weeks. Confirmed cash back is sent on February 15, May 15, August 15 and November 15. A purchase made today and confirmed in 3 weeks would most likely be paid February 15, 2027; one confirmed in 14 weeks, May 15, 2027. See [when Rakuten pays](/rakuten-when-do-you-get-paid/). Rakuten also lets members redeem a confirmed balance of at least $5 for a gift card without waiting for a payment date.
 
-**The minimum.** The help page says you need $5 or more in confirmed cash back to be paid. The terms put the minimum at $5.01. Either way, a smaller balance is not lost: it carries over to the next payment date.
+**The minimum.** The help page says you need $5 or more in confirmed cash back to be paid. The terms put the minimum at $5.00 since their December 10, 2026 update (it was $5.01). Either way, a smaller balance is not lost: it carries over to the next payment date.
 
 **Returns.** Returned or canceled orders earn no cash back, and a partial return reduces it. Rakuten's terms say rewards are paid on net purchases, leaving out taxes, shipping, gift-wrapping, discounts, returns and cancellations. An exchange can be treated as a canceled order. For a new member, returning or exchanging the purchase that met the $50 requirement means the referral does not qualify. Worked examples at today's rates are on [what happens to cash back if you return a gift](/rakuten-cash-back-if-you-return-a-gift/).
 
@@ -75,7 +75,7 @@ Stores pay Rakuten a commission when it sends them a shopper who buys. Rakuten k
 
 ## Is the joining bonus free too
 
-The bonus for new members costs nothing, but it is not paid for joining alone. As read on December 2, 2026, the welcome bonus terms ask for at least $25 of purchases that earn cash back within 90 days, and the referral offer asks for $50. The two cannot be combined. That day, signed out, Macy's store page listed a $10 welcome bonus for new members without stating its conditions; the part of the Best Buy page read showed none. Rakuten's home page offered an extra 10% cash back for new members on eligible rates, up to an extra $50. The referral page showed $50 after $50 of purchases, for members who join by 11:59 PM Pacific on December 31, 2026. Amounts vary and change.
+The bonus for new members costs nothing, but it is not paid for joining alone. As read on December 2, 2026, the welcome bonus terms ask for at least $25 of purchases that earn cash back within 90 days, and the referral offer asks for $50. The two cannot be combined. Rakuten's home page offered an extra 10% cash back for new members on eligible rates, up to an extra $50. The referral page showed $50 after $50 of purchases, for members who join by 11:59 PM Pacific on December 31, 2026. Amounts vary and change.
 
 | New-member offer seen December 2, 2026 | Spend needed | Window |
 |---|---|---|
@@ -83,7 +83,7 @@ The bonus for new members costs nothing, but it is not paid for joining alone. A
 | Welcome bonus (store pages) | $25 of qualifying purchases, per the welcome bonus terms | 90 days from joining |
 | Home page welcome reward | Extra 10% on eligible rates, up to an extra $50; other conditions not read | Not confirmed |
 
-A member who joins today has to March 2, 2027 to reach the total; one who joins on December 31 has to March 31, 2027. An order placed the day you join can count; see [joining today and earning the same day](/join-rakuten-today-earn-cash-back-same-day/). See also [how the sign-up and referral bonuses work](/rakuten-50-bonus-how-it-works/) and [welcome bonus or referral bonus](/rakuten-welcome-bonus-vs-referral-bonus/).
+A member who joins on December 12, 2026 has to March 12, 2027 to reach the total; one who joins on December 31 has to March 31, 2027. An order placed the day you join can count; see [joining today and earning the same day](/join-rakuten-today-earn-cash-back-same-day/). See also [how the sign-up and referral bonuses work](/rakuten-50-bonus-how-it-works/) and [welcome bonus or referral bonus](/rakuten-welcome-bonus-vs-referral-bonus/).
 
 ## Who should skip it
 
@@ -95,14 +95,14 @@ A member who joins today has to March 2, 2027 to reach the total; one who joins 
 
 ## Quick answers
 
-**Is Rakuten free to use?**
-Yes. Rakuten charges no fee to join, shop, or use its app and extension. The only fee is $5 a month after 12 idle months.
+**Is Rakuten free to use? Is there a membership fee?**
+Yes, it is free, and there is no membership fee. Rakuten charges nothing to join, shop, or use its app and extension. The only fee in its terms (updated December 10, 2026) is $5 a month after 12 idle months.
 
 **Do you need a credit card to join Rakuten?**
 No. An email and password is enough. A card is linked only for in-store offers, by choice.
 
 **What is the minimum Rakuten will pay out?**
-About $5 in confirmed cash back. The help page says $5; the terms say $5.01. Less carries over.
+$5 in confirmed cash back. The help page says $5, and the terms updated December 10, 2026 say $5.00. Less carries over.
 
 ## Sources
 
