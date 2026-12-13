@@ -1,12 +1,12 @@
 # Rakuten missing cash back: why it happens and how to claim it
 
 Source: https://itsworththefee.com/rakuten-missing-cash-back-what-to-do/
-Facts checked: 2026-12-01
+Facts checked: 2026-12-13
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-If your Rakuten cash back is missing, wait 48 hours, check the store's exclusions, then file Rakuten's Missing Cash Back form: Rakuten's terms give you 90 days from the purchase, and Best Buy's listing gives only 30. It usually goes missing for one of two reasons: the click from Rakuten to the store was lost, or the item or order was excluded.
+If your Rakuten cash back is missing, wait 48 hours, check the store's exclusions, then file Rakuten's Missing Cash Back form: as read on December 13, 2026, Rakuten's terms give you 90 days from the purchase, and Best Buy's listing gives only 30. It usually goes missing for one of two reasons: the click from Rakuten to the store was lost, or the item or order was excluded.
 
-| Question | Answer, as read on Rakuten's pages on December 1, 2026 |
+| Question | Answer, as read on Rakuten's pages on December 13, 2026 |
 |---|---|
 | How long before it should show? | 24 to 48 hours as "processing"; travel can wait until the trip is over |
 | How long do you have to report it? | 90 days from the purchase (terms, section 10.4); 30 days from the order at Best Buy |
@@ -14,7 +14,7 @@ If your Rakuten cash back is missing, wait 48 hours, check the store's exclusion
 | Most common causes Rakuten lists | An excluded item, a coupon code not listed on Rakuten, an ad blocker or VPN, checkout in a different tab |
 | Is a claim guaranteed? | No. Rakuten checks the order with the store and decides |
 
-This page is information, not financial advice. The wait, the 90-day and 30-day windows and the list of causes were re-read on Rakuten's pages on December 1, 2026; the rest on November 25, 2026.
+This page is information, not financial advice. The wait, the 90-day and 30-day windows and the list of causes were re-read on Rakuten's pages on December 13, 2026 (the terms, updated December 10, 2026, still give 90 days in section 10.4); the rest on November 25, 2026.
 
 ## First, give it two days
 
