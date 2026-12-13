@@ -2,12 +2,12 @@
 
 Source: https://itsworththefee.com/rakuten-nike-cash-back-how-it-works/
 Rate read from Rakuten: 2026-12-13
-Facts checked: 2026-12-07
+Facts checked: 2026-12-13
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
 On December 13, 2026, Rakuten's page for Nike showed 10% cash back (10 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the highest of our 20 daily readings since Nov 24). BeFrugal's page for Nike showed 10% cash back the same morning.
 
-Yes. On December 7, 2026, Rakuten's Nike page showed 4% cash back, marked "was 2%". It showed 10% on December 1. New releases, select Jordans, purchases in the SNKRS app, gift cards and orders paid with gift cards are excluded.
+Yes. On December 13, 2026, Rakuten's Nike page showed 10% cash back, marked "was 2%". It showed 4% on December 7 and 10% on December 1. New releases, select Jordans, purchases in the SNKRS app, gift cards and orders paid with gift cards are excluded.
 
 This page is information, not financial advice. Rates change daily, so check the store page on Rakuten on the day you buy. For this morning's headline rate here and at other stores, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
@@ -19,8 +19,9 @@ This page is information, not financial advice. Rates change daily, so check the
 | December 1, 2026 | 10% | not read |
 | December 2 and 3, 2026 | 6% | not read |
 | December 4 to 7, 2026 | 4% | 2% (read December 7) |
+| December 13, 2026 | 10% | 2% (read December 13) |
 
-The December rates are the headline rate read on Rakuten's Nike page each morning by this site's own tracker; the "was" label was read on December 7.
+The December rates are the headline rate read on Rakuten's Nike page each morning by this site's own tracker; the "was" label was read on December 7 and December 13. Rakuten's Nike terms and exclusions read the same on December 13.
 
 "Was" is Rakuten's own label for the store's usual rate. The page's FAQ says rates may change daily. No category table appears, so the one rate covers all eligible items.
 
