@@ -1,15 +1,16 @@
-# Is Rakuten having a sale today? Rakuten sale December 12, 2026: Triple Cash Back stores
+# Is Rakuten having a sale today? Rakuten sale December 13, 2026: Triple Cash Back stores
 
 Source: https://itsworththefee.com/is-rakuten-having-a-sale-today/
-Promotions page read: 2026-12-12
+Promotions page read: 2026-12-13
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-6 stores showed a higher rate than the day before: Skechers (3% to 25%), Shein (3% to 9%), Levi's (6% to 10%), Aldo (2% to 4%) and 2 more. Yes: on December 12, 2026, Rakuten's own promotions page is headed "Triple Cash Back stores", with no end date stated. Of the 502 stores this site read that morning, 31 (6%) showed 10% cash back or more and 10 (2%) showed 15% or more, against an average of 7% and 2% of stores read over the previous 7 readings.
+4 stores showed a higher rate than the day before: Bloomingdale's (2% to 10%), Dyson (12% to 20%), Omaha Steaks (12% to 20%), Kate Spade (10% to 15%). Yes: on December 13, 2026, Rakuten's own promotions page is headed "Triple Cash Back stores", with no end date stated. Of the 502 stores this site read that morning, 31 (6%) showed 10% cash back or more and 12 (2%) showed 15% or more, against an average of 7% and 2% of stores read over the previous 7 readings.
 
 The promotions page headline last changed on December 11, 2026, from "Extra Cash Back stores" to "Triple Cash Back stores". In store readings going back to November 24, 2026, the day with the largest share of stores at 15% or more was November 30, 2026 (81 of 170 stores read), and at 10% or more it was November 27, 2026 (41 of 77 stores read).
 
 ## Every day read
 
+- 2026-12-13: headline "Triple Cash Back stores"; stores at 10% or more 31 of 502; at 15% or more 12 of 502.
 - 2026-12-12: headline "Triple Cash Back stores"; stores at 10% or more 31 of 502; at 15% or more 10 of 502.
 - 2026-12-11: headline "Triple Cash Back stores"; stores at 10% or more 32 of 503; at 15% or more 11 of 503.
 - 2026-12-10: headline "Extra Cash Back stores"; stores at 10% or more 30 of 504; at 15% or more 8 of 504.
@@ -46,16 +47,16 @@ The promotions page headline last changed on December 11, 2026, from "Extra Cash
 ## Questions
 
 **Is Rakuten having a sale today?**
-6 stores showed a higher rate than the day before: Skechers (3% to 25%), Shein (3% to 9%), Levi's (6% to 10%), Aldo (2% to 4%) and 2 more. Yes: on December 12, 2026, Rakuten's own promotions page is headed "Triple Cash Back stores", with no end date stated. Of the 502 stores this site read that morning, 31 (6%) showed 10% cash back or more and 10 (2%) showed 15% or more, against an average of 7% and 2% of stores read over the previous 7 readings.
+4 stores showed a higher rate than the day before: Bloomingdale's (2% to 10%), Dyson (12% to 20%), Omaha Steaks (12% to 20%), Kate Spade (10% to 15%). Yes: on December 13, 2026, Rakuten's own promotions page is headed "Triple Cash Back stores", with no end date stated. Of the 502 stores this site read that morning, 31 (6%) showed 10% cash back or more and 12 (2%) showed 15% or more, against an average of 7% and 2% of stores read over the previous 7 readings.
 
-**Is there a Rakuten sale on December 12, 2026?**
-6 stores showed a higher rate than the day before: Skechers (3% to 25%), Shein (3% to 9%), Levi's (6% to 10%), Aldo (2% to 4%) and 2 more. Yes: on December 12, 2026, Rakuten's own promotions page is headed "Triple Cash Back stores", with no end date stated.
+**Is there a Rakuten sale on December 13, 2026?**
+4 stores showed a higher rate than the day before: Bloomingdale's (2% to 10%), Dyson (12% to 20%), Omaha Steaks (12% to 20%), Kate Spade (10% to 15%). Yes: on December 13, 2026, Rakuten's own promotions page is headed "Triple Cash Back stores", with no end date stated.
 
 **Is Rakuten having a double cash back or 15% cash back sale today?**
-Yes: on December 12, 2026, Rakuten's own promotions page is headed "Triple Cash Back stores", with no end date stated. 31 of 502 stores read showed 10% or more and 10 showed 15% or more.
+Yes: on December 13, 2026, Rakuten's own promotions page is headed "Triple Cash Back stores", with no end date stated. 31 of 502 stores read showed 10% or more and 12 showed 15% or more.
 
 **How many stores are at 10% cash back or more on Rakuten today?**
-Of the 502 stores this site read that morning, 31 (6%) showed 10% cash back or more and 10 (2%) showed 15% or more, against an average of 7% and 2% of stores read over the previous 7 readings.
+Of the 502 stores this site read that morning, 31 (6%) showed 10% cash back or more and 12 (2%) showed 15% or more, against an average of 7% and 2% of stores read over the previous 7 readings.
 
 **When is the next Rakuten Big Give Week or double cash back sale?**
-Rakuten's promotions page gave no date for a coming event on December 12, 2026, and this page does not forecast one. In store readings going back to November 24, 2026, the day with the largest share of stores at 15% or more was November 30, 2026 (81 of 170 stores read), and at 10% or more it was November 27, 2026 (41 of 77 stores read).
+Rakuten's promotions page gave no date for a coming event on December 13, 2026, and this page does not forecast one. In store readings going back to November 24, 2026, the day with the largest share of stores at 15% or more was November 30, 2026 (81 of 170 stores read), and at 10% or more it was November 27, 2026 (41 of 77 stores read).

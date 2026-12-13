@@ -1,21 +1,21 @@
 # Stores at their highest Rakuten rate today, December 2026
 
 Source: https://itsworththefee.com/rakuten-stores-at-highest-rate-today/
-Rates read: 2026-12-12
+Rates read: 2026-12-13
 Publisher: Worth the Fee (independent; this page ends with a disclosed referral link)
 
-On December 12, 2026, 25 of 491 stores we read daily showed their highest Rakuten rate since Nov 24, 162 were below it and 304 never moved. "Highest" means the highest of our own daily readings since November 24, 2026, not the highest ever.
+On December 13, 2026, 25 of 490 stores we read daily showed their highest Rakuten rate since Nov 24, 162 were below it and 303 never moved. "Highest" means the highest of our own daily readings since November 24, 2026, not the highest ever.
 
-## At their highest reading on December 12, 2026
+## At their highest reading on December 13, 2026
 
 | Store | Rate | Lowest reading |
 |---|---|---|
 | Norton | 80% | 20% |
-| Skechers | 25% | 3% |
+| Dyson | 20% | 1% |
+| Omaha Steaks | 20% | 4% |
 | 1-800-PetMeds | 15% | 6% |
 | Mattress Firm | Up to 12% | Up to 4% |
 | Mixbook | 12% | 4% |
-| Omaha Steaks | 12% | 4% |
 | Sixt | 12% | 4% |
 | Solo Stove | 10.5% | 3.5% |
 | Michael Kors Outlet | 10% | 2% |
@@ -44,14 +44,14 @@ On December 12, 2026, 25 of 491 stores we read daily showed their highest Rakute
 | NordVPN | 20% | 100% (Dec 7) |
 | AliExpress | 15% | 18% (Dec 10) |
 | FTD | 15% | 20% (Dec 7) |
+| Kate Spade | 15% | 20% (Dec 1) |
 | ProFlowers | 15% | 20% (Dec 7) |
-| Dyson | 12% | 20% (Nov 30) |
 | Oakley | Up to 12% | Up to 25% (Nov 30) |
 | Ray-Ban | Up to 12% | Up to 25% (Nov 30) |
 | Sunglass Hut | Up to 12% | Up to 15% (Nov 30) |
 | Adidas | Up to 10% | Up to 15% (Nov 30) |
+| Bloomingdale's | 10% | 15% (Nov 30) |
 | Estee Lauder | 10% | 15% (Nov 30) |
-| Kate Spade | 10% | 20% (Dec 1) |
 | Levi's | 10% | 15% (Nov 30) |
 | Michael Kors | 10% | 15% (Nov 30) |
 | Under Armour | 10% | 20% (Dec 3) |
@@ -122,6 +122,7 @@ On December 12, 2026, 25 of 491 stores we read daily showed their highest Rakute
 | Ross-Simons | 3% | 5% (Dec 4) |
 | Sam's Club | 3% | Up to 15% (Nov 30) |
 | Samsung | Up to 3% | Up to 6% (Dec 6) |
+| Skechers | 3% | 25% (Dec 12) |
 | Canon | Up to 2.5% | 10% (Dec 10) |
 | Glossier | 2.5% | 15% (Nov 30) |
 | Godiva | 2.5% | 10% (Dec 7) |
@@ -133,7 +134,6 @@ On December 12, 2026, 25 of 491 stores we read daily showed their highest Rakute
 | Belk | 2% | 15% (Nov 30) |
 | Bergdorf Goodman | 2% | Up to 15% (Dec 11) |
 | Birkenstock | 2% | 10% (Dec 7) |
-| Bloomingdale's | 2% | 15% (Nov 30) |
 | Brooks Brothers | 2% | 15% (Nov 30) |
 | Brooks Running | 2% | 10% (Dec 7) |
 | Chewy | 2% | 15% (Nov 30) |
@@ -321,7 +321,6 @@ On December 12, 2026, 25 of 491 stores we read daily showed their highest Rakute
 | Design Within Reach | 2% |
 | Dickies | 2% |
 | DJI | 2% |
-| Dollar Shave Club | 2% |
 | Dr. Martens | 2% |
 | DXL | 2% |
 | Ecco | 2% |

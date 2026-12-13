@@ -45,7 +45,7 @@ Two sets of wording exist, and they do not match in every line. The $80, the 7 d
 
 ## The steps in order
 
-1. Open a referral link and read the amount and the terms on that page before typing anything. The amount is shown on the offer page, not in the help center.
+1. Open a referral link and read the amount and the terms on that page before typing anything. The amount is shown on the offer page, not in the help center. On this page that link is the "Join Capital One Shopping" button under the short answer and again at the end; it opens Capital One Shopping's own offer page, where the account is created.
 2. Create the account with an email address that has not been used for Capital One Shopping before.
 3. Install the browser extension within 7 days and allow the permissions it asks for.
 4. Verify the email address, and the phone number when asked.

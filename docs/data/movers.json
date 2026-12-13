@@ -1,113 +1,65 @@
 {
  "publisher": "Worth the Fee",
  "site": "https://itsworththefee.com/",
- "generated": "2026-12-12",
+ "generated": "2026-12-13",
  "source": "The headline cash back rate on each store's public page on rakuten.com, as recorded in https://itsworththefee.com/data/rakuten-rates.csv",
  "license": "CC BY 4.0",
  "license_url": "https://creativecommons.org/licenses/by/4.0/",
  "credit_as": "Source: Worth the Fee (itsworththefee.com)",
  "how_read": "Once a day, at about 5 AM Pacific, a script reads each public page and records what it shows.",
- "date_read": "2026-12-12",
- "what": "Stores whose Rakuten headline rate on 2026-12-12 differs from that store's reading before it.",
- "stores": 12,
- "up": 6,
- "down": 6,
+ "date_read": "2026-12-13",
+ "what": "Stores whose Rakuten headline rate on 2026-12-13 differs from that store's reading before it.",
+ "stores": 6,
+ "up": 5,
+ "down": 1,
  "movers": [
   {
-   "store": "Aldo",
-   "from": "2%",
-   "to": "4%",
-   "direction": "up",
-   "previous_reading": "2026-12-11",
-   "page": null
-  },
-  {
-   "store": "Eileen Fisher",
-   "from": "2%",
-   "to": "4%",
-   "direction": "up",
-   "previous_reading": "2026-12-11",
-   "page": null
-  },
-  {
-   "store": "Levi's",
-   "from": "6%",
-   "to": "10%",
-   "direction": "up",
-   "previous_reading": "2026-12-11",
-   "page": "https://itsworththefee.com/rakuten-levis-cash-back-how-it-works/"
-  },
-  {
-   "store": "Nike",
-   "from": "8%",
-   "to": "10%",
-   "direction": "up",
-   "previous_reading": "2026-12-11",
-   "page": "https://itsworththefee.com/rakuten-nike-cash-back-how-it-works/"
-  },
-  {
-   "store": "Shein",
-   "from": "3%",
-   "to": "9%",
-   "direction": "up",
-   "previous_reading": "2026-12-11",
-   "page": "https://itsworththefee.com/rakuten-shein-cash-back-how-it-works/"
-  },
-  {
-   "store": "Skechers",
-   "from": "3%",
-   "to": "25%",
-   "direction": "up",
-   "previous_reading": "2026-12-11",
-   "page": "https://itsworththefee.com/rakuten-skechers-cash-back-how-it-works/"
-  },
-  {
-   "store": "Bergdorf Goodman",
-   "from": "Up to 15%",
-   "to": "2%",
-   "direction": "down",
-   "previous_reading": "2026-12-11",
-   "page": null
-  },
-  {
    "store": "Bloomingdale's",
-   "from": "Up to 10%",
-   "to": "2%",
-   "direction": "down",
-   "previous_reading": "2026-12-11",
+   "from": "2%",
+   "to": "10%",
+   "direction": "up",
+   "previous_reading": "2026-12-12",
    "page": "https://itsworththefee.com/rakuten-bloomingdales-cash-back-how-it-works/"
   },
   {
-   "store": "Dick's Sporting Goods",
-   "from": "9%",
-   "to": "2%",
-   "direction": "down",
-   "previous_reading": "2026-12-11",
-   "page": "https://itsworththefee.com/rakuten-dicks-sporting-goods-cash-back-how-it-works/"
+   "store": "Dyson",
+   "from": "12%",
+   "to": "20%",
+   "direction": "up",
+   "previous_reading": "2026-12-12",
+   "page": "https://itsworththefee.com/rakuten-dyson-cash-back-how-it-works/"
   },
   {
-   "store": "Lands' End",
-   "from": "18%",
-   "to": "2%",
-   "direction": "down",
-   "previous_reading": "2026-12-11",
-   "page": "https://itsworththefee.com/rakuten-lands-end-cash-back-how-it-works/"
-  },
-  {
-   "store": "PetSmart",
+   "store": "Kate Spade",
    "from": "10%",
-   "to": "6%",
-   "direction": "down",
-   "previous_reading": "2026-12-11",
-   "page": "https://itsworththefee.com/rakuten-petsmart-cash-back-how-it-works/"
+   "to": "15%",
+   "direction": "up",
+   "previous_reading": "2026-12-12",
+   "page": "https://itsworththefee.com/rakuten-kate-spade-cash-back-how-it-works/"
+  },
+  {
+   "store": "Omaha Steaks",
+   "from": "12%",
+   "to": "20%",
+   "direction": "up",
+   "previous_reading": "2026-12-12",
+   "page": "https://itsworththefee.com/rakuten-omaha-steaks-cash-back-how-it-works/"
   },
   {
    "store": "Xfinity",
-   "from": "Up to $100",
-   "to": "Up to $0.01",
-   "direction": "down",
-   "previous_reading": "2026-12-11",
+   "from": "Up to $0.01",
+   "to": "Up to $100",
+   "direction": "up",
+   "previous_reading": "2026-12-12",
    "page": null
+  },
+  {
+   "store": "Skechers",
+   "from": "25%",
+   "to": "3%",
+   "direction": "down",
+   "previous_reading": "2026-12-12",
+   "page": "https://itsworththefee.com/rakuten-skechers-cash-back-how-it-works/"
   }
  ]
 }

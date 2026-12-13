@@ -4,9 +4,9 @@
  "license": "https://creativecommons.org/licenses/by/4.0/",
  "credit_as": "Source: Worth the Fee (itsworththefee.com)",
  "how_read": "Once a day, at about 5 AM Pacific, a script reads each public page and records what it shows.",
- "date_read": "2026-12-12",
+ "date_read": "2026-12-13",
  "rakuten_store_rates": {
-  "date_read": "2026-12-12",
+  "date_read": "2026-12-13",
   "page": "https://itsworththefee.com/rakuten-cash-back-rates-today-by-store/",
   "history": "https://itsworththefee.com/data/rakuten-rates.csv",
   "rates": {
@@ -71,7 +71,7 @@
    "Birkenstock": "2%",
    "Bissell": "2%",
    "Blinds.com": "2%",
-   "Bloomingdale's": "2%",
+   "Bloomingdale's": "10%",
    "Blue Apron": "20%",
    "Blue Nile": "None",
    "Bluemercury": "8%",
@@ -146,7 +146,7 @@
    "DSW": "2%",
    "Duluth Trading": "9%",
    "DXL": "2%",
-   "Dyson": "12%",
+   "Dyson": "20%",
    "e.l.f. Cosmetics": "5%",
    "eBay": "1%",
    "Ecco": "2%",
@@ -233,7 +233,7 @@
    "Johnston & Murphy": "2%",
    "Jos. A. Bank": "2.5%",
    "Journeys": "3%",
-   "Kate Spade": "10%",
+   "Kate Spade": "15%",
    "Kay Jewelers": "6%",
    "Kayak": "None",
    "Keds": "2%",
@@ -323,7 +323,7 @@
    "Oakley": "Up to 12%",
    "Office Depot": "2%",
    "Old Navy": "2%",
-   "Omaha Steaks": "12%",
+   "Omaha Steaks": "20%",
    "Oofos": "2%",
    "Orbitz": "Up to 3%",
    "Oriental Trading": "2%",
@@ -399,7 +399,7 @@
    "Shutterfly": "2%",
    "Sierra": "None",
    "Sixt": "12%",
-   "Skechers": "25%",
+   "Skechers": "3%",
    "Skims": "None",
    "Skullcandy": "None",
    "Sleep Number": "2%",
@@ -502,7 +502,7 @@
    "World Market": "None",
    "Wrangler": "2%",
    "Wyndham": "None",
-   "Xfinity": "Up to $0.01",
+   "Xfinity": "Up to $100",
    "Yankee Candle": "None",
    "Yeti": "2%",
    "Zales": "6%",
@@ -514,71 +514,41 @@
    "Zwilling": "1.5%"
   },
   "stores_read": 502,
-  "compared_with": "2026-12-11",
+  "compared_with": "2026-12-12",
   "rose": [
    {
-    "store": "Skechers",
-    "from": "3%",
-    "to": "25%"
-   },
-   {
-    "store": "Shein",
-    "from": "3%",
-    "to": "9%"
-   },
-   {
-    "store": "Levi's",
-    "from": "6%",
+    "store": "Bloomingdale's",
+    "from": "2%",
     "to": "10%"
    },
    {
-    "store": "Aldo",
-    "from": "2%",
-    "to": "4%"
+    "store": "Dyson",
+    "from": "12%",
+    "to": "20%"
    },
    {
-    "store": "Eileen Fisher",
-    "from": "2%",
-    "to": "4%"
+    "store": "Omaha Steaks",
+    "from": "12%",
+    "to": "20%"
    },
    {
-    "store": "Nike",
-    "from": "8%",
-    "to": "10%"
+    "store": "Kate Spade",
+    "from": "10%",
+    "to": "15%"
    }
   ],
   "fell": [
    {
-    "store": "Lands' End",
-    "from": "18%",
-    "to": "2%"
-   },
-   {
-    "store": "Bergdorf Goodman",
-    "from": "Up to 15%",
-    "to": "2%"
-   },
-   {
-    "store": "Bloomingdale's",
-    "from": "Up to 10%",
-    "to": "2%"
-   },
-   {
-    "store": "Dick's Sporting Goods",
-    "from": "9%",
-    "to": "2%"
-   },
-   {
-    "store": "PetSmart",
-    "from": "10%",
-    "to": "6%"
+    "store": "Skechers",
+    "from": "25%",
+    "to": "3%"
    }
   ],
-  "unchanged": 479,
+  "unchanged": 485,
   "changes_page": "https://itsworththefee.com/rakuten-cash-back-rate-changes-today/"
  },
  "rakuten_promotions": {
-  "date_read": "2026-12-12",
+  "date_read": "2026-12-13",
   "page": "https://itsworththefee.com/is-rakuten-having-a-sale-today/",
   "page_read": "https://www.rakuten.com/f/promotion",
   "headline": "Triple Cash Back stores",
@@ -586,7 +556,7 @@
   "end_date_stated": ""
  },
  "chase_sapphire_welcome_offers": {
-  "date_read": "2026-12-12",
+  "date_read": "2026-12-13",
   "page": "https://itsworththefee.com/chase-sapphire-bonus-today/",
   "offers": [
    {
@@ -620,7 +590,7 @@
   ]
  },
  "befrugal_store_rates": {
-  "date_read": "2026-12-12",
+  "date_read": "2026-12-13",
   "page": "https://itsworththefee.com/rakuten-vs-befrugal-rates-today/",
   "history": "https://itsworththefee.com/data/befrugal-rates.csv",
   "how_read": "The headline rate on each store's public page on befrugal.com; 'Up to' is recorded when the page says it.",
@@ -727,7 +697,7 @@
    "Foot Locker": "9.1%",
    "FTD": "10.0%",
    "GameStop": "6.0%",
-   "Gap": "9.1%",
+   "Gap": "10.0%",
    "Gap Factory": "9.1%",
    "Garmin": "None",
    "GetYourGuide": "12.0%",
@@ -799,7 +769,7 @@
    "Lucky Brand": "9.0%",
    "Lululemon": "None",
    "MAC Cosmetics": "10.0%",
-   "Macy's": "12.0%",
+   "Macy's": "8.0%",
    "Madewell": "6.5%",
    "Marriott": "8.0%",
    "Mattress Firm": "8.0%",
@@ -817,7 +787,7 @@
    "NBA Store": "8.0%",
    "Nectar": "Up to 17.0%",
    "Neiman Marcus": "7.0%",
-   "New Balance": "7.0%",
+   "New Balance": "14.0%",
    "Newegg": "6.1%",
    "NFL Shop": "9.0%",
    "Nike": "10.0%",
