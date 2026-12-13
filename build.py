@@ -826,6 +826,16 @@ def hero_bonus_html(pages):
 
 
 HILO_PATH = "rakuten-stores-at-highest-rate-today/"
+HILO_LLMS_ON = True
+HILO_LLMS = ""
+
+
+def _with_hilo(block):
+    """Put the rate-history answer (HILO_LLMS) at the end of llms.txt's direct answers, before the referral links."""
+    if not HILO_LLMS or "## Direct answers, read today" not in block:
+        return block
+    i = block.find("\n## Referral links")
+    return block[:i].rstrip("\n") + "\n" + HILO_LLMS + "\n" + block[i:].lstrip("\n") if i > 0 else block.rstrip("\n") + "\n" + HILO_LLMS + "\n"
 
 
 def hilo_page():
@@ -880,6 +890,17 @@ def hilo_page():
                     ["Store", f"Rate on {nice(last)}", "Highest reading (last seen)", "Days read"])
     t_flat = table([f"<tr><td>{x[2]}</td><td>{now(x)}</td><td>{x[7]}</td></tr>" for x in groups["flat"]],
                    ["Store", "Rate on every day read", "Days read"])
+    # Owner review 2026-12-13 (E-number in experiments.csv): /rakuten-rate-history/ is the page ChatGPT lands most people on
+    # (8 of 24 landings Dec 6-12, 42 s read) yet llms.txt gave no direct answer for it. One dated line, rebuilt every
+    # morning from the same readings. Undo: HILO_LLMS_ON = False.
+    global HILO_LLMS
+    if HILO_LLMS_ON:
+        HILO_LLMS = (f"- Is a store's Rakuten rate today the highest it has been? As read on {long(last)}, {len(groups['high'])} of "
+                     f"{total} large stores read every day showed their highest headline Rakuten rate since {long(first)}"
+                     + (f", among them {names(groups['high'], 3)}" if groups["high"] else "")
+                     + f"; {len(below)} were below their highest reading"
+                     + (f", among them {', '.join(strip(x[2]) + ' (' + _say(x[3]) + ', was ' + _say(x[4]) + ' on ' + nice(x[5]) + ')' for x in below[:3])}" if below else "")
+                     + f". Every store's daily readings: {SITE}rakuten-rate-history/ ; today's highs: {SITE}{HILO_PATH}\n")
     faq = [("Which stores show their highest Rakuten rate today?",
             f"Of {total} stores read on {long(last)}, {len(groups['high'])} showed their highest headline rate since {nice(first)}"
             + (f", among them {names(groups['high'], 6)}." if groups["high"] else ".")),
@@ -3956,7 +3977,7 @@ b.addEventListener('click',function(){{try{{localStorage.setItem('wtf_noga','1')
     llms = (f"# {NAME}\n\n> {TAGLINE} Each page answers one question in its first two sentences, cites its sources and "
             f"gives the date it was checked. Referral links are disclosed: buttons, and on some pages the rates in a table, are this site's own refer-a-friend links, marked sponsored.\n\n"
             f"Every page has a Markdown copy at its URL plus index.md. Readings are free to quote (CC BY 4.0); credit as: Source: {CREDIT}\n\n"
-            + extras_data.llms_facts_line(SITE, NAME) + extras_offers.llms_answers(SITE, OUT) +
+            + extras_data.llms_facts_line(SITE, NAME) + _with_hilo(extras_offers.llms_answers(SITE, OUT)) +
             f"## Live daily data\n\nRead once a day at about 5 AM Pacific and rebuilt after every reading. Newest store reading: {newest_day}.\n\n")
     if card:
         llms += f"- [{card[0]}]({SITE}{CARD_PATH}): {card[1]} Readings as CSV: {SITE}data/card-offers.csv\n"
