@@ -1,12 +1,12 @@
 # Is Capital One Shopping worth it? Who it suits, what it costs
 
 Source: https://itsworththefee.com/is-capital-one-shopping-worth-it/
-Facts checked: 2026-12-04
+Facts checked: 2026-12-13
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-Yes, Capital One Shopping is worth it if you shop online and would use gift cards from its list: as read on December 4, 2026, it is free, it compares prices and applies coupons, and it pays Shopping Rewards that are redeemed for e-gift cards, not cash. The trade is data: its privacy policy says the extension collects pages you view and your purchase history on other websites.
+Yes, Capital One Shopping is worth it if you shop online and would use gift cards from its list: as read on December 13, 2026, it is free, it compares prices and applies coupons, and it pays Shopping Rewards that are redeemed for e-gift cards, not cash. The trade is data: its privacy policy says the extension collects pages you view and your purchase history on other websites.
 
-On this site's own readings of December 4, 2026, Capital One Shopping's headline rate was higher than Rakuten's at 17 of the 84 stores listed on both, equal at 17 and lower at 50. So it is worth adding for the stores where it wins, not as a replacement for Rakuten everywhere. The store-by-store table is on [which cash back site pays most today](/which-cash-back-site-pays-most-today/).
+On this site's own readings of December 13, 2026, Capital One Shopping's headline rate was higher than Rakuten's at 11 of the 86 stores listed on both with a percentage rate, equal at 13 and lower at 62. So it is worth adding for the stores where it wins, not as a replacement for Rakuten everywhere. The store-by-store table is on [which cash back site pays most today](/which-cash-back-site-pays-most-today/).
 
 What a new member gets: through a member's referral link, the offer page read "A friend just gifted you an $80 Referral Bonus" on December 4, 2026; the $80 is Shopping Rewards, not cash, and the offer terms, read December 1, 2026, ask you to install the extension within 7 days and spend at least $10 within 30 days. The link is on [the Capital One Shopping referral link, December 2026](/capital-one-shopping-referral-link-december-2026/).
 
@@ -23,27 +23,27 @@ This page is information, not financial advice. The button on this page is this 
 | You want price comparison and coupons in one tool | You keep another rewards extension on; the help center says to turn others off |
 | You are fine with the extension reading the pages you shop on | You do not want a company to see the pages you view and what you buy |
 
-## Is it worth it next to Rakuten? Our readings, December 4, 2026
+## Is it worth it next to Rakuten? Our readings, December 13, 2026
 
-We read the headline rate at the same stores on Capital One Shopping and Rakuten each morning. On December 4, 2026, of 84 stores listed on both:
+We read the headline rate at the same stores on Capital One Shopping and Rakuten each morning. On December 13, 2026, of 86 stores listed on both with a percentage rate:
 
 | Result | Stores |
 |---|---|
-| Capital One Shopping's rate was higher | 17 |
-| Both showed the same rate | 17 |
-| Rakuten's rate was higher | 50 |
+| Capital One Shopping's rate was higher | 11 |
+| Both showed the same rate | 13 |
+| Rakuten's rate was higher | 62 |
 
-Where Capital One Shopping was furthest ahead that day:
+Where Capital One Shopping was furthest ahead that day (percentage rates only):
 
 | Store | Capital One Shopping | Rakuten |
 |---|---|---|
 | Under Armour | 25% | 10% |
-| AliExpress | 15% | 2% |
+| Skechers | 11% | 3% |
 | Temu | Up to 8% | 2% |
-| Columbia | 5.5% | 2% |
-| Dyson | 4% | 1% |
+| e.l.f. Cosmetics | 7.5% | 5% |
+| Instacart | Up to 3.5% | 1% |
 
-Counting BeFrugal as well, Capital One Shopping had the highest rate of the three at 7 of 100 stores that day: AliExpress, DoorDash, eBay, Instacart, Lululemon, The North Face and Under Armour. These are headline rates and they change daily; Capital One Shopping's is paid in rewards for e-gift cards, Rakuten's in cash. The daily file is free on [the data page](/data/).
+Counting BeFrugal as well, on December 4, 2026 Capital One Shopping had the highest rate of the three at 7 of 100 stores: AliExpress, DoorDash, eBay, Instacart, Lululemon, The North Face and Under Armour. These are headline rates and they change daily; Capital One Shopping's is paid in rewards for e-gift cards, Rakuten's in cash. The daily file is free on [the data page](/data/).
 
 ## What it costs
 
