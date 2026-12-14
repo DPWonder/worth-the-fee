@@ -104,6 +104,8 @@ No. The refer-a-friend page asks a referred member to earn $10 in cash back firs
 **Which stores do not count toward the BeFrugal bonus?**
 The 112 on its bonus exclusions list dated December 1, 2026, including Instacart, DoorDash and Uber Eats, plus its Gift Card Mall and BeFrugal Rewards.
 
+Comparing programs: [which cash back site has the biggest sign-up bonus, read December 13, 2026](/cash-back-sign-up-bonuses-compared/) puts BeFrugal's $10 beside Capital One Shopping, Rakuten and Fetch.
+
 ## Sources
 
 - [BeFrugal: Refer-a-Friend program and terms](https://www.befrugal.com/refer-a-friend/)

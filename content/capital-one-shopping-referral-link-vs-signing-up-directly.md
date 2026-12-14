@@ -69,6 +69,8 @@ Its home page showed none for joining on December 6, 2026. It showed store offer
 **Can you use a referral link after you already made an account?**
 No source says so. The help center lists not being a first-time user among the reasons a referral bonus is not paid.
 
+Comparing programs: [which cash back site has the biggest sign-up bonus, read December 13, 2026](/cash-back-sign-up-bonuses-compared/) sets Capital One Shopping's $80 beside Rakuten, BeFrugal and Fetch.
+
 ## Sources
 
 - [Capital One Shopping: Help center](https://capitaloneshopping.com/help)

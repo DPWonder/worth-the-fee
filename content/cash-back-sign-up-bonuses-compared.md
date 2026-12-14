@@ -11,9 +11,9 @@ As read on December 13, 2026, the sign-up bonus for a new member who joins throu
 
 This page is information, not financial advice. The buttons on this page are this site's own referral links; what each pays the person who runs this site is stated beside the button.
 
-## Read again on December 5, 2026
+## Read again on December 13, 2026
 
-Each program's own page was opened on December 5, 2026. Among the pages that could be read, nothing had changed since December 1:
+Each program's own page was opened on December 13, 2026 (the bullets below keep the wording each page showed). Among the pages that could be read, nothing had changed since December 1:
 
 - **Capital One Shopping:** the page this site's referral link opens read "A friend just gifted you an $80 Referral Bonus".
 - **Rakuten:** the refer-a-friend page read "Give and get unlimited $50 bonuses", with the condition "They join and spend $50. Qualifying purchases must be made within 90 days of joining and total $50." Rakuten's Best Buy store page told non-members "Join now for a free $10 Welcome Bonus." Rakuten's own page at rakuten.com/50 offered $50 a second way the same day: install its browser extension and make 3 purchases of $25 or more in the first 30 days, at least $75 in all, against $50 of purchases in 90 days through a referral link. Its terms say the two are "Not combinable", so the referral link is the route to Rakuten's $50 that asks least; the three routes are side by side on [the Rakuten sign-up bonus page](/rakuten-sign-up-bonus-december-2026/).
