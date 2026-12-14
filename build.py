@@ -2899,6 +2899,32 @@ def sale_today_page():
     return title, desc
 
 
+def rh_lookup_html(newest, first):
+    """Owner review 2026-12-14: /rakuten-rate-history/ is the page ChatGPT lands the most people on (26 landings Dec 7-13,
+    23 s, 0 presses). Readers come for one store, and the 504-row table sits below the swings. This box, under the short
+    answer and the join button (neither moved), finds one store in that table and says today's reading against the highest
+    read. It reads the table on the page itself (no extra data), is hidden without JavaScript, and sends 'store_lookup'.
+    Undo: return "" here."""
+    return (f'<div id="rh-look" hidden style="margin:1rem 0;padding:.75rem 1rem;border:1px solid #d8dde3;border-radius:8px">'
+            f'<label for="rh-q"><strong>Look up one store:</strong> its rate today ({esc(newest)}) against the highest we have read since {esc(first)}</label>'
+            f'<input id="rh-q" type="search" list="rh-names" autocomplete="off" placeholder="Type a store, e.g. Macy\'s" '
+            f'style="display:block;width:100%;max-width:24rem;margin:.5rem 0;padding:.45rem .6rem;font:inherit;box-sizing:border-box">'
+            f'<datalist id="rh-names"></datalist><p id="rh-out" aria-live="polite" style="margin:.25rem 0 0"></p></div>'
+            "<script>document.addEventListener('DOMContentLoaded',function(){var t=document.getElementById('rh-all'),b=document.getElementById('rh-look');if(!t||!b)return;"
+            "var q=document.getElementById('rh-q'),o=document.getElementById('rh-out'),d=document.getElementById('rh-names'),m={},sent={};"
+            "[].forEach.call(t.tBodies[0].rows,function(r){var c=r.cells,n=c[0].textContent.trim();m[n.toLowerCase()]=r;"
+            "var op=document.createElement('option');op.value=n;d.appendChild(op);});b.hidden=false;"
+            "function esc(x){return x.replace(/[&<>\"]/g,function(ch){return{'&':'&amp;','<':'&lt;','>':'&gt;','\"':'&quot;'}[ch];});}"
+            "function show(){var v=q.value.trim().toLowerCase(),r=m[v];if(!r){var k=Object.keys(m).filter(function(x){return v.length>1&&x.indexOf(v)===0;});"
+            "r=k.length===1?m[k[0]]:null;}if(!r){o.textContent=v.length>1?'Pick a store from the list as you type.':'';return;}"
+            "var c=r.cells,n=c[0].textContent.trim(),a=c[0].querySelector('a'),lt=c[1].textContent.trim(),hi=c[2].textContent.trim(),"
+            "hv=hi.replace(/ \\(.*$/,''),at=(lt===hv);"
+            "o.innerHTML='<strong>'+esc(n)+'</strong>: '+esc(lt)+' today. Highest we have read: '+esc(hi)+'. '+(at?'Today matches the highest reading so far.':'Today is not its highest reading so far.')"
+            "+' Changed '+esc(c[4].textContent.trim())+' times in '+esc(c[5].textContent.trim())+' days read.'+(a?' <a href=\"'+a.getAttribute('href')+'\">What earns and what does not at '+esc(n)+'</a>.':'');"
+            "if(!sent[n]){sent[n]=1;try{if(window.gtag)gtag('event','store_lookup',{store:n,at_high:at?'yes':'no',page_path:location.pathname});}catch(e){}}}"
+            "q.addEventListener('input',show);q.addEventListener('change',show);});</script>")
+
+
 def rate_history_page():
     """One page with every store's readings, plus the raw file, so the history can be cited and linked."""
     import csv
@@ -3002,8 +3028,8 @@ def rate_history_page():
 <p>This page is information, not financial advice. A rate can change within a day, and Rakuten's terms say rates may differ between members, so the rate shown when you activate is the one that counts.</p>
 {swing_html}
 {join_line()}
-<h2>Every store read</h2>
-<div class="tablewrap"><table><thead><tr><th>Store</th><th>Latest</th><th>Highest seen</th><th>First reading</th><th>Changes</th><th>Days read</th></tr></thead><tbody>{trs}</tbody></table></div>
+<h2 id="every-store">Every store read</h2>
+<div class="tablewrap"><table id="rh-all"><thead><tr><th>Store</th><th>Latest</th><th>Highest seen</th><th>First reading</th><th>Changes</th><th>Days read</th></tr></thead><tbody>{trs}</tbody></table></div>
 <h2>How the readings are taken</h2>
 <p>Once a day a script opens each store's public page on rakuten.com and records the headline rate in the page title, such as "Up to 8%" or "2%". "None" means the page said the store offers no cash back that day. A store is missing for a day when its page could not be read. Category rates and exclusions are not in this file; each store's own page here lists them as read on its checked date.</p>
 <h2>Use the data</h2>
@@ -3027,7 +3053,7 @@ def rate_history_page():
     content = (f'<div class="wrap narrow"><nav class="crumbs" aria-label="Breadcrumb"><a href="{BASE}">Home</a> <span>/</span> '
                f'<a href="{BASE}rakuten/">Rakuten</a></nav><article class="prose"><h1>{esc(title)}</h1>'
                f'<div class="answer"><p class="eyebrow">The short answer</p><p>{esc(answer)}</p></div>'
-               f'{mini_cta(["rakuten"])}{body}</article></div>')
+               f'{mini_cta(["rakuten"])}{rh_lookup_html(full(days[-1]), nice(days[0]))}{body}</article></div>')
     write("rakuten-rate-history/index.html", layout(f"{title} | {NAME}", desc, content, "rakuten-rate-history/",
                                                     "".join(f'<script type="application/ld+json">{json.dumps(x)}</script>' for x in art)
                                                     + f'<script type="application/ld+json">{json.dumps(ld)}</script>'
