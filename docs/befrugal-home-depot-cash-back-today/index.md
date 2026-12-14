@@ -1,22 +1,23 @@
 # What is BeFrugal's cash back rate at Home Depot today?
 
 Source: https://itsworththefee.com/befrugal-home-depot-cash-back-today/
-Rates read: 2026-12-13
+Rates read: 2026-12-14
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On December 13, 2026, BeFrugal's Home Depot page showed a headline rate of up to 10.1%; Rakuten's showed no cash back the same morning. An "up to" rate is a ceiling: it applies to some items or categories only, and most earn less.
+On December 14, 2026, BeFrugal's Home Depot page showed a headline rate of up to 12%; Rakuten's showed no cash back the same morning. An "up to" rate is a ceiling: it applies to some items or categories only, and most earn less.
 
-## BeFrugal and Rakuten at Home Depot on December 13, 2026
+## BeFrugal and Rakuten at Home Depot on December 14, 2026
 
-| Site | Rate on Dec 13 | Rate on Dec 12 |
+| Site | Rate on Dec 14 | Rate on Dec 13 |
 |---|---|---|
-| BeFrugal | Up to 10.1% | Up to 10.1% |
+| BeFrugal | Up to 12% | Up to 10.1% |
 | Rakuten | None | None |
 
-BeFrugal's headline rate was the higher of the two that morning, by 10.1 percentage points, because Rakuten showed no cash back. A gap between headline rates is not the gap on a given item.
+BeFrugal's headline rate was the higher of the two that morning, by 12 percentage points, because Rakuten showed no cash back. A gap between headline rates is not the gap on a given item.
 
 ## Every BeFrugal reading on file for Home Depot
 
+- 2026-12-14: Up to 12%
 - 2026-12-13: Up to 10.1%
 - 2026-12-12: Up to 10.1%
 - 2026-12-11: Up to 10.1%
@@ -39,13 +40,13 @@ How BeFrugal's sign-up bonus works: https://itsworththefee.com/befrugal-sign-up-
 ## Quick answers
 
 **How much cash back does BeFrugal show at Home Depot today?**
-On December 13, 2026, BeFrugal's Home Depot page showed a headline rate of up to 10.1%; Rakuten's showed no cash back the same morning. An "up to" rate is a ceiling: it applies to some items or categories only, and most earn less. A rate can change within a day, so the rate BeFrugal shows when you activate is the one that counts.
+On December 14, 2026, BeFrugal's Home Depot page showed a headline rate of up to 12%; Rakuten's showed no cash back the same morning. An "up to" rate is a ceiling: it applies to some items or categories only, and most earn less. A rate can change within a day, so the rate BeFrugal shows when you activate is the one that counts.
 
 **Does BeFrugal or Rakuten show more cash back at Home Depot today?**
-On December 13, 2026, BeFrugal's Home Depot page showed up to 10.1% and Rakuten's showed no cash back. BeFrugal's headline rate was the higher of the two that morning, by 10.1 percentage points, because Rakuten showed no cash back. A gap between headline rates is not the gap on a given item.
+On December 14, 2026, BeFrugal's Home Depot page showed up to 12% and Rakuten's showed no cash back. BeFrugal's headline rate was the higher of the two that morning, by 12 percentage points, because Rakuten showed no cash back. A gap between headline rates is not the gap on a given item.
 
 **Has BeFrugal's rate at Home Depot changed since the reading before?**
-BeFrugal's headline rate at Home Depot was up to 10.1% on December 12, 2026 and up to 10.1% on December 13, 2026. It did not change between those two readings. 13 daily readings are on file for this store.
+BeFrugal's headline rate at Home Depot was up to 10.1% on December 13, 2026 and up to 12% on December 14, 2026. That is up 1.9 percentage points. 14 daily readings are on file for this store.
 
 ## Sources
 

@@ -1,15 +1,16 @@
-# Rakuten Disney Store cash back today: 2%
+# Rakuten Disney Store cash back today: 10%
 
 Source: https://itsworththefee.com/rakuten-disney-store-cash-back-how-it-works/
-Rates read: 2026-12-13
+Rates read: 2026-12-14
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On December 13, 2026, Rakuten's page for Disney Store showed 2% cash back. That is the lowest of our 15 daily readings since Nov 29; the highest was 15%, last seen Nov 30. BeFrugal's page for Disney Store showed 7% cash back the same morning.
+On December 14, 2026, Rakuten's page for Disney Store showed 10% cash back. In our 16 daily readings since Nov 29 it has ranged from 2% to 15% (the high last seen Nov 30). BeFrugal's page for Disney Store showed 7% cash back the same morning.
 
 ## Every reading of Disney Store
 
 | Day read | Headline rate |
 |---|---|
+| 2026-12-14 | 10% |
 | 2026-12-13 | 2% |
 | 2026-12-12 | 2% |
 | 2026-12-11 | 2% |
@@ -29,13 +30,13 @@ On December 13, 2026, Rakuten's page for Disney Store showed 2% cash back. That 
 ## Quick answers
 
 **What is the Rakuten cash back rate at Disney Store today?**
-On December 13, 2026, Rakuten's page for Disney Store showed 2% cash back. That is the lowest of our 15 daily readings since Nov 29; the highest was 15%, last seen Nov 30. BeFrugal's page for Disney Store showed 7% cash back the same morning.
+On December 14, 2026, Rakuten's page for Disney Store showed 10% cash back. In our 16 daily readings since Nov 29 it has ranged from 2% to 15% (the high last seen Nov 30). BeFrugal's page for Disney Store showed 7% cash back the same morning.
 
 **What is the highest Rakuten rate Disney Store has shown?**
-The highest of our 15 daily readings since November 29, 2026 is 15% cash back, last seen November 30, 2026. The lowest is 2% cash back, last seen December 13, 2026.
+The highest of our 16 daily readings since November 29, 2026 is 15% cash back, last seen November 30, 2026. The lowest is 2% cash back, last seen December 13, 2026.
 
 **How often does the Rakuten rate at Disney Store change?**
-In 15 daily readings since November 29, 2026, the headline changed 3 times. It has shown 2% cash back since December 2, 2026.
+In 16 daily readings since November 29, 2026, the headline changed 4 times. It has shown 10% cash back since December 14, 2026.
 
 ## Sources
 

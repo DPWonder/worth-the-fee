@@ -1,15 +1,16 @@
-# Rakuten Belk cash back today: 2%
+# Rakuten Belk cash back today: 10%
 
 Source: https://itsworththefee.com/rakuten-belk-cash-back-how-it-works/
-Rates read: 2026-12-13
+Rates read: 2026-12-14
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On December 13, 2026, Rakuten's page for Belk showed 2% cash back. Rakuten's terms on that page, read December 7, 2026, say PlayStation 5 consoles, Conn's and gift cards earn nothing. That is the lowest of our 15 daily readings since Nov 29; the highest was 15%, last seen Nov 30. BeFrugal's page for Belk showed 9% cash back the same morning.
+On December 14, 2026, Rakuten's page for Belk showed 10% cash back. Rakuten's terms on that page, read December 7, 2026, say PlayStation 5 consoles, Conn's and gift cards earn nothing. In our 16 daily readings since Nov 29 it has ranged from 2% to 15% (the high last seen Nov 30). BeFrugal's page for Belk showed 9% cash back the same morning.
 
 ## Every reading of Belk
 
 | Day read | Headline rate |
 |---|---|
+| 2026-12-14 | 10% |
 | 2026-12-13 | 2% |
 | 2026-12-12 | 2% |
 | 2026-12-11 | 2% |
@@ -37,13 +38,13 @@ Read 2026-12-07.
 ## Quick answers
 
 **What is the Rakuten cash back rate at Belk today?**
-On December 13, 2026, Rakuten's page for Belk showed 2% cash back. Rakuten's terms on that page, read December 7, 2026, say PlayStation 5 consoles, Conn's and gift cards earn nothing. That is the lowest of our 15 daily readings since Nov 29; the highest was 15%, last seen Nov 30. BeFrugal's page for Belk showed 9% cash back the same morning.
+On December 14, 2026, Rakuten's page for Belk showed 10% cash back. Rakuten's terms on that page, read December 7, 2026, say PlayStation 5 consoles, Conn's and gift cards earn nothing. In our 16 daily readings since Nov 29 it has ranged from 2% to 15% (the high last seen Nov 30). BeFrugal's page for Belk showed 9% cash back the same morning.
 
 **What is the highest Rakuten rate Belk has shown?**
-The highest of our 15 daily readings since November 29, 2026 is 15% cash back, last seen November 30, 2026. The lowest is 2% cash back, last seen December 13, 2026.
+The highest of our 16 daily readings since November 29, 2026 is 15% cash back, last seen November 30, 2026. The lowest is 2% cash back, last seen December 13, 2026.
 
 **How often does the Rakuten rate at Belk change?**
-In 15 daily readings since November 29, 2026, the headline changed 5 times. It has shown 2% cash back since December 8, 2026.
+In 16 daily readings since November 29, 2026, the headline changed 6 times. It has shown 10% cash back since December 14, 2026.
 
 **What is excluded from Rakuten cash back at Belk?**
 As read on December 7, 2026 from the terms on Rakuten's page for Belk: PlayStation 5 consoles earn nothing. Conn's purchases earn nothing. Buying or redeeming gift cards earns nothing.

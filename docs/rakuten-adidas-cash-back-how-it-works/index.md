@@ -1,11 +1,11 @@
 # Rakuten Adidas cash back: does it work, and what is excluded?
 
 Source: https://itsworththefee.com/rakuten-adidas-cash-back-how-it-works/
-Rate read from Rakuten: 2026-12-13
+Rate read from Rakuten: 2026-12-14
 Facts checked: 2026-12-07
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On December 13, 2026, Rakuten's page for Adidas showed up to 10% cash back (up to 10 Membership Rewards points per dollar if your Rakuten account is set to Amex points; our 20 daily readings since Nov 24 range from up to 4% to up to 15%). BeFrugal's page for Adidas showed 10% cash back the same morning.
+On December 14, 2026, Rakuten's page for Adidas showed up to 10% cash back (up to 10 Membership Rewards points per dollar if your Rakuten account is set to Amex points; our 21 daily readings since Nov 24 range from up to 4% to up to 15%). BeFrugal's page for Adidas showed 10% cash back the same morning.
 
 Yes. On Monday, December 7, 2026, Rakuten's Adidas page showed up to 10% cash back, up from up to 8% on December 5 and 6 and up to 4% on December 2 to 4. On November 21, 2026, it showed up to 6%, raised from a usual 2%. Samba, Gazelle, Spezial and EVO SL shoes earn 2%, and named collaborations, gift cards and purchases in the Confirmed app earn nothing.
 

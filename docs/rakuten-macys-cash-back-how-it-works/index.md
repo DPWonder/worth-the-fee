@@ -1,11 +1,11 @@
 # Rakuten Macy's cash back: does it work, and what is excluded?
 
 Source: https://itsworththefee.com/rakuten-macys-cash-back-how-it-works/
-Rate read from Rakuten: 2026-12-13
+Rate read from Rakuten: 2026-12-14
 Facts checked: 2026-12-13
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On December 13, 2026, Rakuten's page for Macy's showed 7% cash back (7 Membership Rewards points per dollar if your Rakuten account is set to Amex points; our 20 daily readings since Nov 24 range from 4% to 15%). BeFrugal's page for Macy's showed 8% cash back the same morning.
+On December 14, 2026, Rakuten's page for Macy's showed 10% cash back (10 Membership Rewards points per dollar if your Rakuten account is set to Amex points; our 21 daily readings since Nov 24 range from 4% to 15%). BeFrugal's page for Macy's showed 10% cash back the same morning.
 
 On Sunday, December 13, 2026, Rakuten showed 7% cash back at Macy's, the same as on December 11 and 12, after 4% on December 10, 6% on December 8 and 9, 10% on December 7 and 8% on December 5 and 6, and 15% on Cyber Monday; the usual rate is 2%. Furniture, mattresses, electronics and marketplace seller items earn 1.5%, and gift cards and a list of brands earn nothing.
 

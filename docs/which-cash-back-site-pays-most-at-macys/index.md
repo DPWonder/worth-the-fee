@@ -1,22 +1,22 @@
-# Which cash back site pays most at Macy's? Rates read December 13, 2026
+# Which cash back site pays most at Macy's? Rates read December 14, 2026
 
 Source: https://itsworththefee.com/which-cash-back-site-pays-most-at-macys/
-Rates read: 2026-12-13
+Rates read: 2026-12-14
 Publisher: Worth the Fee (independent; this page carries disclosed referral links)
 
-On December 13, 2026, BeFrugal showed the highest headline rate at Macy's, 8% against 7% on Rakuten and up to 6% on Capital One Shopping.
+On December 14, 2026, BeFrugal and Rakuten showed the same highest headline rate at Macy's: 10%. All three: Rakuten 10%, BeFrugal 10% and Capital One Shopping up to 7%.
 
-| Site | Macy's, 2026-12-13 |
+| Site | Macy's, 2026-12-14 |
 |---|---|
-| Rakuten | 7% |
-| BeFrugal | 8% |
-| Capital One Shopping | Up to 6% |
+| Rakuten | 10% |
+| BeFrugal | 10% |
+| Capital One Shopping | Up to 7% |
 
 This page is information, not financial advice.
 
 ## Which cash back site pays the most at Macy's today?
 
-On December 13, 2026, BeFrugal showed the highest headline rate at Macy's, 8% against 7% on Rakuten and up to 6% on Capital One Shopping.
+On December 14, 2026, BeFrugal and Rakuten showed the same highest headline rate at Macy's: 10%. All three: Rakuten 10%, BeFrugal 10% and Capital One Shopping up to 7%.
 
 ## Do the three sites pay in the same form?
 
@@ -24,9 +24,9 @@ Rakuten pays cash back by check or PayPal, or as Amex or Bilt points. BeFrugal p
 
 ## Is the Macy's rate the same on every item?
 
-Each site states its own exclusions on its Macy's page, and a rate can change within a day. These are the headline rates read once on December 13, 2026; the rate a site shows when you activate is the one that counts.
+Each site states its own exclusions on its Macy's page, and a rate can change within a day. These are the headline rates read once on December 14, 2026; the rate a site shows when you activate is the one that counts.
 
 ## What about TopCashback or RetailMeNot at Macy's?
 
-This site does not read TopCashback or RetailMeNot, so they are not ranked here; their Macy's pages refused an automated read on December 7, 2026. If you use one of them, open its Macy's page next to these three before you buy and start from the highest. The three rates above were read on December 13, 2026.
+This site does not read TopCashback or RetailMeNot, so they are not ranked here; their Macy's pages refused an automated read on December 7, 2026. If you use one of them, open its Macy's page next to these three before you buy and start from the highest. The three rates above were read on December 14, 2026.
 

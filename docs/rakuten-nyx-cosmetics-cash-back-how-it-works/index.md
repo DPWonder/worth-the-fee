@@ -1,15 +1,16 @@
-# Rakuten NYX Cosmetics cash back today: 4%
+# Rakuten NYX Cosmetics cash back today: 10%
 
 Source: https://itsworththefee.com/rakuten-nyx-cosmetics-cash-back-how-it-works/
-Rates read: 2026-12-13
+Rates read: 2026-12-14
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On December 13, 2026, Rakuten's page for NYX Cosmetics showed 4% cash back. Rakuten's terms on that page, read December 3, 2026, say gift cards earn nothing, and an outside code may void it. It showed the same headline rate on all 12 days we read it since Dec 2. BeFrugal's page for NYX Cosmetics showed 16% cash back the same morning.
+On December 14, 2026, Rakuten's page for NYX Cosmetics showed 10% cash back. Rakuten's terms on that page, read December 3, 2026, say gift cards earn nothing, and an outside code may void it. That is the highest of our 13 daily readings since Dec 2; the lowest was 4%, last seen Dec 13. BeFrugal's page for NYX Cosmetics showed 16% cash back the same morning.
 
 ## Every reading of NYX Cosmetics
 
 | Day read | Headline rate |
 |---|---|
+| 2026-12-14 | 10% |
 | 2026-12-13 | 4% |
 | 2026-12-12 | 4% |
 | 2026-12-11 | 4% |
@@ -33,13 +34,13 @@ Read 2026-12-03.
 ## Quick answers
 
 **What is the Rakuten cash back rate at NYX Cosmetics today?**
-On December 13, 2026, Rakuten's page for NYX Cosmetics showed 4% cash back. Rakuten's terms on that page, read December 3, 2026, say gift cards earn nothing, and an outside code may void it. It showed the same headline rate on all 12 days we read it since Dec 2. BeFrugal's page for NYX Cosmetics showed 16% cash back the same morning.
+On December 14, 2026, Rakuten's page for NYX Cosmetics showed 10% cash back. Rakuten's terms on that page, read December 3, 2026, say gift cards earn nothing, and an outside code may void it. That is the highest of our 13 daily readings since Dec 2; the lowest was 4%, last seen Dec 13. BeFrugal's page for NYX Cosmetics showed 16% cash back the same morning.
 
 **What is the highest Rakuten rate NYX Cosmetics has shown?**
-Every one of our 12 daily readings since December 2, 2026 showed 4% cash back, so there is no higher or lower reading to compare.
+The highest of our 13 daily readings since December 2, 2026 is 10% cash back, last seen December 14, 2026. The lowest is 4% cash back, last seen December 13, 2026.
 
 **How often does the Rakuten rate at NYX Cosmetics change?**
-In 12 daily readings since December 2, 2026, the headline changed 0 times. It has shown 4% cash back on every reading.
+In 13 daily readings since December 2, 2026, the headline changed 1 time. It has shown 10% cash back since December 14, 2026.
 
 **What is excluded from Rakuten cash back at NYX Cosmetics?**
 As read on December 3, 2026 from the terms on Rakuten's page for NYX Cosmetics: Buying or paying with gift cards earns nothing. A coupon or promo code not listed on Rakuten may void the cash back.

@@ -1,11 +1,11 @@
 # Rakuten Neiman Marcus cash back: does it work, and what is excluded?
 
 Source: https://itsworththefee.com/rakuten-neiman-marcus-cash-back-how-it-works/
-Rate read from Rakuten: 2026-12-13
+Rate read from Rakuten: 2026-12-14
 Facts checked: 2026-12-13
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On December 13, 2026, Rakuten's page for Neiman Marcus showed 2% cash back (2 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the lowest of our 20 daily readings since Nov 24). BeFrugal's page for Neiman Marcus showed 7% cash back the same morning.
+On December 14, 2026, Rakuten's page for Neiman Marcus showed up to 15% cash back (up to 15 Membership Rewards points per dollar if your Rakuten account is set to Amex points; our 21 daily readings since Nov 24 range from 2% to up to 20%). BeFrugal's page for Neiman Marcus showed 7% cash back the same morning.
 
 Yes, Rakuten pays cash back at Neiman Marcus. On Sunday, December 13, 2026, Rakuten's Neiman Marcus page showed 2% cash back, the same as on every morning since December 8 and down from up to 15% on December 7, after 2% on every morning from December 3 to December 6. Jewelry, watches, Prada, gift cards, phone orders and orders placed through the Neiman Marcus app earn nothing.
 

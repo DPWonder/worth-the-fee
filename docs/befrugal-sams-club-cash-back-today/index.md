@@ -1,22 +1,23 @@
 # What is BeFrugal's cash back rate at Sam's Club today?
 
 Source: https://itsworththefee.com/befrugal-sams-club-cash-back-today/
-Rates read: 2026-12-13
+Rates read: 2026-12-14
 Publisher: Worth the Fee (independent; this page carries disclosed referral links)
 
-On December 13, 2026, BeFrugal's Sam's Club page showed a headline rate of 2.5%; Rakuten's showed 3% the same morning.
+On December 14, 2026, BeFrugal's Sam's Club page showed a headline rate of 4%; Rakuten's showed 10% the same morning.
 
-## BeFrugal and Rakuten at Sam's Club on December 13, 2026
+## BeFrugal and Rakuten at Sam's Club on December 14, 2026
 
-| Site | Rate on Dec 13 | Rate on Dec 12 |
+| Site | Rate on Dec 14 | Rate on Dec 13 |
 |---|---|---|
-| BeFrugal | 2.5% | 2.5% |
-| Rakuten | 3% | 3% |
+| BeFrugal | 4% | 2.5% |
+| Rakuten | 10% | 3% |
 
-Rakuten's headline rate was the higher of the two that morning, by 0.5 percentage points.
+Rakuten's headline rate was the higher of the two that morning, by 6 percentage points.
 
 ## Every BeFrugal reading on file for Sam's Club
 
+- 2026-12-14: 4%
 - 2026-12-13: 2.5%
 - 2026-12-12: 2.5%
 - 2026-12-11: 2.5%
@@ -39,13 +40,13 @@ How BeFrugal's sign-up bonus works: https://itsworththefee.com/befrugal-sign-up-
 ## Quick answers
 
 **How much cash back does BeFrugal show at Sam's Club today?**
-On December 13, 2026, BeFrugal's Sam's Club page showed a headline rate of 2.5%; Rakuten's showed 3% the same morning. A rate can change within a day, so the rate BeFrugal shows when you activate is the one that counts.
+On December 14, 2026, BeFrugal's Sam's Club page showed a headline rate of 4%; Rakuten's showed 10% the same morning. A rate can change within a day, so the rate BeFrugal shows when you activate is the one that counts.
 
 **Does BeFrugal or Rakuten show more cash back at Sam's Club today?**
-On December 13, 2026, BeFrugal's Sam's Club page showed 2.5% and Rakuten's showed 3%. Rakuten's headline rate was the higher of the two that morning, by 0.5 percentage points.
+On December 14, 2026, BeFrugal's Sam's Club page showed 4% and Rakuten's showed 10%. Rakuten's headline rate was the higher of the two that morning, by 6 percentage points.
 
 **Has BeFrugal's rate at Sam's Club changed since the reading before?**
-BeFrugal's headline rate at Sam's Club was 2.5% on December 12, 2026 and 2.5% on December 13, 2026. It did not change between those two readings. 13 daily readings are on file for this store.
+BeFrugal's headline rate at Sam's Club was 2.5% on December 13, 2026 and 4% on December 14, 2026. That is up 1.5 percentage points. 14 daily readings are on file for this store.
 
 ## Sources
 
