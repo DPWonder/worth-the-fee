@@ -67,7 +67,7 @@ BeFrugal's terms allow a payout request once every 15 days for amounts above $25
 
 **Highest Cash Back Guarantee.** If you buy through BeFrugal and find a higher rate at another cash back site, its terms say it matches 125% of that rate. The claim must go in within 24 hours of the purchase, with at most $25 of credit per transaction and one claim per store per member. Rates from paid membership sites are not matched.
 
-**Is it legit?** Yes: the BBB rated BeFrugal A and accredited since 2011 (read December 4, 2026), and on December 5, 2026 its rate was higher than Rakuten's at 63 of the 78 stores this site read on both. The reviews, complaints and payout rules are on [is BeFrugal legit](/is-befrugal-legit/).
+**Is it legit?** Yes: the BBB rated BeFrugal A and accredited since 2011 (read December 4, 2026), and on December 14, 2026 its headline rate was higher than Rakuten's at 122 of the 239 stores where both showed a percentage, equal at 13 and lower at 104 (Rakuten raised many rates that week). The reviews, complaints and payout rules are on [is BeFrugal legit](/is-befrugal-legit/).
 
 ## What stops a purchase from tracking
 
