@@ -2,12 +2,12 @@
 
 Source: https://itsworththefee.com/rakuten-dsw-cash-back-how-it-works/
 Rate read from Rakuten: 2026-12-14
-Facts checked: 2026-12-09
+Facts checked: 2026-12-14
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
 On December 14, 2026, Rakuten's page for DSW showed 10% cash back (10 Membership Rewards points per dollar if your Rakuten account is set to Amex points; our 21 daily readings since Nov 24 range from 2% to 15%). BeFrugal's page for DSW showed up to 7% cash back the same morning.
 
-Yes. On Wednesday, December 9, 2026, Rakuten's DSW page showed 2% cash back, the same as on December 8 and down from 10% on December 7, after 2% on every morning from December 2 to December 6. The part of an order paid with rewards, gift cards and purchases made with gift cards, and five named luxury brands earn nothing.
+Yes. On Monday, December 14, 2026, Rakuten's DSW page showed 10% cash back, up from 2% on every morning from December 8 to 13, after 10% on December 7 and 2% on every morning from December 2 to 6. The part of an order paid with rewards, gift cards and purchases made with gift cards, and five named luxury brands earn nothing.
 
 This page is information, not financial advice. Rates change daily, so check the store page on Rakuten on the day you buy. For this morning's headline rate at other stores, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
@@ -70,7 +70,7 @@ The posting line says cash back is added to the Rakuten account "today". It stay
 ## Quick answers
 
 **What rate does Rakuten pay at DSW?**
-2% on December 9, 2026, the same as December 8 and down from 10% on December 7, after 2% on every morning from December 2 to 6. Rates change daily.
+10% on December 14, 2026, up from 2% on every morning from December 8 to 13, after 10% on December 7 and 2% from December 2 to 6. Rates change daily.
 
 **Does an order paid with a gift card earn cash back?**
 No. The terms exclude gift cards and purchases made with gift cards.
