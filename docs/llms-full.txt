@@ -107,7 +107,7 @@
 - [Rakuten Avis cash back: does it work, and what is excluded?](https://itsworththefee.com/rakuten-avis-cash-back-how-it-works/): On December 14, 2026, Rakuten's page for Avis showed 5% cash back (the highest of our 21 daily readings since Nov 24); BeFrugal's showed 7% cash back.
 - [Rakuten Banana Republic cash back: does it work, and what is excluded?](https://itsworththefee.com/rakuten-banana-republic-cash-back-how-it-works/): On December 14, 2026, Rakuten's page for Banana Republic showed 2% cash back (the lowest of our 21 daily readings since Nov 24); BeFrugal's showed 9% cash back.
 - [Rakuten and Bath & Body Works: how the cash back works and what is excluded](https://itsworththefee.com/rakuten-bath-and-body-works-cash-back-how-it-works/): On December 14, 2026, Rakuten's page for Bath & Body Works showed no cash back; BeFrugal's showed no cash back.
-- [Rakuten Best Buy cash back: does it work, and what is excluded?](https://itsworththefee.com/rakuten-best-buy-cash-back-how-it-works/): On December 14, 2026, Rakuten's page for Best Buy showed up to 7.5% cash back. Terms: Apple products, laptops, desktops and game consoles earn nothing.
+- [Rakuten Best Buy cash back: does it work, and what is excluded?](https://itsworththefee.com/rakuten-best-buy-cash-back-how-it-works/): On December 14, 2026, Rakuten's page for Best Buy showed up to 7.5% cash back; BeFrugal's showed up to 16% cash back.
 - [Rakuten payout: check or PayPal, and what are the dates and minimum?](https://itsworththefee.com/rakuten-big-fat-check-vs-paypal/): Both pay the same amount on the same four dates from about $5. A check is good for 180 days; PayPal needs a valid PayPal email on file.
 - [Rakuten Black Friday cash back 2026: the rates day by day](https://itsworththefee.com/rakuten-black-friday-cash-back-2026/): Black Friday's rates have ended. Read December 5, 2026: 45 of 65 stores pay less than on Black Friday; Columbia (22%) and Avis (5%) pay more.
 - [Rakuten Bloomingdale's cash back: does it work, and what is excluded?](https://itsworththefee.com/rakuten-bloomingdales-cash-back-how-it-works/): On December 14, 2026, Rakuten's page for Bloomingdale's showed 10% cash back; BeFrugal's showed 15% cash back.
@@ -21325,6 +21325,7 @@ Rakuten's terms say cash back is only on select categories. The list read the sa
 
 - Apple products and Beats headphones (what earns at Apple's own store is in [Rakuten at Apple](/rakuten-apple-cash-back-how-it-works/))
 - Video game consoles, including the PS5 Pro, and digital download games
+- Laptops and desktops, and MacBooks (the rate list still gives rates for several laptop lines; see "Where the page disagrees with itself" below)
 - Gift cards and prepaid cards
 - Services, installation, delivery, warranties and Geek Squad Protection
 - Premium and luxury appliances, appliance parts and accessories
@@ -37805,7 +37806,7 @@ Beyond the common rules, many pages name products. These are the lines most like
 
 | Store | Named as earning nothing (read December 2 or 3, 2026) |
 |---|---|
-| Best Buy | Apple products, laptops and desktops, video game consoles and more; only select categories earn |
+| Best Buy | Apple products, video game consoles and more; laptops are listed both as excluded and with brand rates; only select categories earn |
 | Macy's | Apple, Birkenstock, Hugo Boss, Pandora and other brands; some categories earn 1.5% |
 | Nike | New releases, select Jordans, refurbished shoes |
 | Foot Locker | New Balance 550, Jordan Retro and several Nike lines |
@@ -38164,7 +38165,7 @@ BeFrugal's headline was the highest on all eleven mornings. Every "up to" figure
 
 ## What is excluded at Best Buy
 
-Rakuten's Best Buy terms, read December 2, 2026, say only select categories earn. Apple products, laptops and desktops, video game consoles, the PS5 Pro, premium and luxury appliances, Wi-Fi and networking, security, tools, musical instruments, Beats headphones, gift cards, services, warranties, installation, delivery and Geek Squad Protection are among the items that earn nothing. The full list is on [Rakuten cash back at Best Buy](/rakuten-best-buy-cash-back-how-it-works/). BeFrugal and Capital One Shopping publish their own exclusions, and this site has not confirmed that theirs match Rakuten's, so a laptop or a console may earn less than the headline on any of them.
+Rakuten's Best Buy terms, read December 2, 2026, say only select categories earn. Apple products, video game consoles, the PS5 Pro, premium and luxury appliances, Wi-Fi and networking, security, tools, musical instruments, Beats headphones, gift cards, services, warranties, installation, delivery and Geek Squad Protection are among the items that earn nothing. Laptops and desktops are on that excluded list too, yet Rakuten's rate list on December 12, 2026 gave 6% for Dell laptops and 5% for Acer; which rule wins for a given laptop is not confirmed. The full list is on [Rakuten cash back at Best Buy](/rakuten-best-buy-cash-back-how-it-works/). BeFrugal and Capital One Shopping publish their own exclusions, and this site has not confirmed that theirs match Rakuten's, so a laptop or a console may earn less than the headline on any of them.
 
 ## How you are paid
 

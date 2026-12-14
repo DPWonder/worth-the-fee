@@ -93,6 +93,7 @@ Rakuten's terms say cash back is only on select categories. The list read the sa
 
 - Apple products and Beats headphones (what earns at Apple's own store is in [Rakuten at Apple](/rakuten-apple-cash-back-how-it-works/))
 - Video game consoles, including the PS5 Pro, and digital download games
+- Laptops and desktops, and MacBooks (the rate list still gives rates for several laptop lines; see "Where the page disagrees with itself" below)
 - Gift cards and prepaid cards
 - Services, installation, delivery, warranties and Geek Squad Protection
 - Premium and luxury appliances, appliance parts and accessories

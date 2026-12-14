@@ -73,7 +73,7 @@ Beyond the common rules, many pages name products. These are the lines most like
 
 | Store | Named as earning nothing (read December 2 or 3, 2026) |
 |---|---|
-| Best Buy | Apple products, laptops and desktops, video game consoles and more; only select categories earn |
+| Best Buy | Apple products, video game consoles and more; laptops are listed both as excluded and with brand rates; only select categories earn |
 | Macy's | Apple, Birkenstock, Hugo Boss, Pandora and other brands; some categories earn 1.5% |
 | Nike | New releases, select Jordans, refurbished shoes |
 | Foot Locker | New Balance 550, Jordan Retro and several Nike lines |

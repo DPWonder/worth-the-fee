@@ -1193,9 +1193,9 @@ def befrugal_page():
     s2 = ('These are headline rates from each site\'s public store page, and many are "up to" rates that apply to some items only, '
           'so the higher headline is not always the higher payout on what you buy.')
     desc = (f"Read {long}: {_stores(n)} at both sites. BeFrugal showed the higher headline rate at {len(bfw)}, "
-            f"Rakuten at {len(rkw)}, {len(ties)} tied. Sorted by the gap.")
+            f"Rakuten at {len(rkw)}, {len(ties)} tied" + (f", {len(skipped)} not compared" if skipped else "") + ". Sorted by the gap.")   # owner 2026-12-14: the three counts did not add up to the total
     if len(desc) > 160:
-        desc = f"Read {long}: {_stores(n)} at both. Higher headline rate: BeFrugal at {len(bfw)}, Rakuten at {len(rkw)}; {len(ties)} tied."
+        desc = f"Read {long}: {_stores(n)} at both. Higher headline rate: BeFrugal at {len(bfw)}, Rakuten at {len(rkw)}; {len(ties)} tied" + (f", {len(skipped)} not compared." if skipped else ".")
     label = {"befrugal": "BeFrugal", "rakuten": "Rakuten", "tie": "Same", None: "Not compared"}
 
     def link(store):

@@ -28,7 +28,7 @@ BeFrugal's headline was the highest on all eleven mornings. Every "up to" figure
 
 ## What is excluded at Best Buy
 
-Rakuten's Best Buy terms, read December 2, 2026, say only select categories earn. Apple products, laptops and desktops, video game consoles, the PS5 Pro, premium and luxury appliances, Wi-Fi and networking, security, tools, musical instruments, Beats headphones, gift cards, services, warranties, installation, delivery and Geek Squad Protection are among the items that earn nothing. The full list is on [Rakuten cash back at Best Buy](/rakuten-best-buy-cash-back-how-it-works/). BeFrugal and Capital One Shopping publish their own exclusions, and this site has not confirmed that theirs match Rakuten's, so a laptop or a console may earn less than the headline on any of them.
+Rakuten's Best Buy terms, read December 2, 2026, say only select categories earn. Apple products, video game consoles, the PS5 Pro, premium and luxury appliances, Wi-Fi and networking, security, tools, musical instruments, Beats headphones, gift cards, services, warranties, installation, delivery and Geek Squad Protection are among the items that earn nothing. Laptops and desktops are on that excluded list too, yet Rakuten's rate list on December 12, 2026 gave 6% for Dell laptops and 5% for Acer; which rule wins for a given laptop is not confirmed. The full list is on [Rakuten cash back at Best Buy](/rakuten-best-buy-cash-back-how-it-works/). BeFrugal and Capital One Shopping publish their own exclusions, and this site has not confirmed that theirs match Rakuten's, so a laptop or a console may earn less than the headline on any of them.
 
 ## How you are paid
 

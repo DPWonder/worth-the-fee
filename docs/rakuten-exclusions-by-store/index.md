@@ -28,7 +28,7 @@ The 103 stores in alphabetical order, each with the day its terms were read and 
 | Backcountry | Dec 4 | Bikes, frames, gift cards, Gearhead-placed orders and five named bike brands earn nothing. |
 | Bass Pro Shops | Dec 5 | Gift cards, firearms and ammunition, boating centers, resorts and business orders earn nothing. |
 | Belk | Dec 7 | PlayStation 5 consoles, Conn's and gift cards earn nothing. |
-| Best Buy | Dec 2 | Apple products, laptops, desktops and game consoles earn nothing. |
+| Best Buy | Dec 2 | Apple products and game consoles earn nothing; laptops are listed both as excluded and with brand rates. |
 | Blue Apron | Dec 2 | Cash back is for first-time orders only, one per member. |
 | Bluemercury | Dec 2 | Gift cards, samples, bulk purchases and employee-discount orders earn nothing. |
 | Bobbi Brown | Dec 2 | The BBU Palette, the Artist Palette for Lips and gift cards earn nothing. |
