@@ -1,17 +1,17 @@
 ---
 title: Is the Amex Platinum referral offer higher or lower than the public offer?
 slug: amex-platinum-referral-vs-public-offer
-description: It can be higher, lower or the same. Read December 5, 2026, Amex's referral page said as high as 175,000 points after $12,000 in six months.
+description: It can be higher, lower or the same. Read December 14, 2026, Amex's referral page said as high as 175,000 points after $12,000 in six months.
 topic: amex
 cta: amex
-checked: 2026-12-05
+checked: 2026-12-14
 ---
 
 Neither route is reliably higher. In November 2026 the public page and referral links both lead to the same kind of offer, worded as high as 175,000 points, and Amex shows each applicant their own number before they accept. The only way to compare is to look at the number each route gives you.
 
 This page is information, not financial advice.
 
-Read December 5, 2026: the card list on Amex's own referral page showed the Platinum Card at "As high as 175,000 Membership Rewards points" after $12,000 of purchases in 6 months, with an $895 annual fee. So yes, there is an Amex Platinum referral link, and no, it does not promise a higher welcome offer than the public page: 175,000 is the top of a range, and the number Amex shows you before you accept is the one that counts.
+Read December 14, 2026: Amex's own Platinum referral page showed "As high as 175,000 Membership Rewards points" after $12,000 of purchases in the first 6 months, with an $895 annual fee (the same as on December 5). The same morning Amex's public Platinum page opened in a cardmember view with no welcome offer, so its last public reading is December 10, 2026: the same as high as 175,000 after $12,000. So yes, there is an Amex Platinum referral link, and no, it does not promise a higher welcome offer than the public page: 175,000 is the top of a range, and the number Amex shows you before you accept is the one that counts.
 
 The referral link itself is covered on [Amex Platinum referral link, December 2026](/amex-platinum-referral-link-december-2026/).
 

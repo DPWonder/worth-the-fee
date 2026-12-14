@@ -1,17 +1,40 @@
 ---
 title: Rakuten Green Monday cash back 2026: is there a boost on December 14?
 slug: rakuten-green-monday-cash-back-2026
-description: Rakuten Green Monday 2026 is Monday, December 14. Read December 10: Rakuten's page still says "Green Monday is coming soon!" with no 2026 rates.
+description: Green Monday 2026 is today, December 14. Read that morning: 198 of 502 tracked Rakuten stores at 10% or more, from 31 on December 13.
 topic: rakuten
 cta: rakuten
-checked: 2026-12-10
+checked: 2026-12-14
 ---
 
-Green Monday 2026 is Monday, December 14, and as of the morning of December 10, 2026, four days before, Rakuten has not announced Green Monday rates for this year. Its Green Monday page (rakuten.com/green-monday) still carries the line "Green Monday is coming soon!" above its deals and still shows its 2024 title, no 2026 date, no store count and no end time. On December 10 the stores at the top of that page were Lowe's 1%, Sam's Club 2% (was 1%), Shutterfly 4% (was 2%), Dyson 12% (was 1%), Walgreens 2%, Athleta 2% and Jared Jewelers 10% (was 2%); on December 8 Jared showed 2% and Dyson was not in that top row.
+Green Monday 2026 is today, Monday, December 14, and on the morning of December 14 this site's daily reading found 198 of the 502 stores it tracks on Rakuten at 10% cash back or more (including "up to" rates), against 31 the day before; 15 stores read 15% or more. Rakuten's own Green Monday page (rakuten.com/green-monday) still carried the line "Green Monday is coming soon!" and its 2024 title that morning, with no 2026 store count or end time, so Rakuten has not labeled these raised rates as a Green Monday event on its page.
 
-This page is read again each morning until December 14, with the date of each reading. Today's rates at every store: [is Rakuten having a sale today](/is-rakuten-having-a-sale-today/) and [Rakuten cash back rates today, by store](/rakuten-cash-back-rates-today-by-store/). Running now: [Rakuten's holiday Big Deal Reveal, one brand a day](/rakuten-holiday-big-deal-reveal-part-2-2026/).
+On December 14 the stores at the top of Rakuten's Green Monday page were Best Buy up to 7.5%, Dyson 15% (was 1%), Giftcards.com 3% (was 1%), Athleta 10% (was 2%), Pandora Jewelry 10% (was 2%), Ancestry.com 25% (was 6%), McAfee 95% (was 30%) and Alliant Jumbo High-Rate Checking $400 (was $350). "Was" is Rakuten's own label for the usual rate.
+
+This page was read each morning until December 14, 2026, with the date of each reading; from December 15 it stays as the record of these days. Today's rates at every store: [is Rakuten having a sale today](/is-rakuten-having-a-sale-today/) and [Rakuten cash back rates today, by store](/rakuten-cash-back-rates-today-by-store/). Running now: [Rakuten's holiday Big Deal Reveal, one brand a day](/rakuten-holiday-big-deal-reveal-part-2-2026/).
 
 This page is information, not financial advice. Rates change daily, so the rate on the store's Rakuten page when you buy is the one that counts.
+
+## Read on the morning of Green Monday, December 14, 2026
+
+Read signed out at about 6:45 AM Pacific; the store rates are this site's own reading of each store's Rakuten page that morning (the early reading at about 5 AM Pacific).
+
+| Store | December 14 | December 13 | December 7 |
+|---|---|---|---|
+| Dyson | 15% | 20% | 10% |
+| McAfee | 95% | 70% | 95% |
+| Athleta | 10% | 6% | 2% |
+| Sam's Club | 10% | 3% | 10% |
+| Walgreens | 10% | 2% | 10% |
+| Best Buy | Up to 7.5% | Up to 7.5% | Up to 6% |
+| Lowe's | 1% | 1% | 1% |
+
+| Count across 502 tracked stores | December 14 | December 13 | December 7 |
+|---|---|---|---|
+| 10% or more (including "up to") | 198 | 31 | 88 |
+| 15% or more | 15 | 12 | 13 |
+
+**Not confirmed:** whether Rakuten calls these rates a Green Monday event, how many of its stores it raised, and when the raised rates end. Rakuten's page showed none of that on the morning of December 14.
 
 ## What is known on December 5, 2026
 

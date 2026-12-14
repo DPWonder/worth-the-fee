@@ -1,8 +1,10 @@
 # Rakuten Christmas cash back 2026: which stores are up?
 
 Source: https://itsworththefee.com/rakuten-christmas-cash-back-2026/
-Facts checked: 2026-12-10
+Facts checked: 2026-12-14
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
+
+On the morning of December 14, 2026, Green Monday, Rakuten still had no Christmas event (rakuten.com/christmas still goes to its 404 page), but of 384 stores read with a flat rate on December 13 and 14, 159 rose and 6 fell: NordVPN 20% to 100%, Stanley 2% to 15%, Skechers 3% to 15%; Omaha Steaks fell from 20% to 10%. 181 stores read a flat 10% or more, against 25. More: [Rakuten Green Monday 2026](/rakuten-green-monday-cash-back-2026/).
 
 On the morning of December 10, 2026, Rakuten still had not announced a Christmas cash back event (rakuten.com/christmas still sends visitors to its 404 page), but more rates rose than fell overnight: of the 390 stores read with a flat percentage rate on both December 9 and December 10, 12 rose and 2 fell. Bluemercury went from 2% to 12%, JBL, Kay Jewelers and Jared from 2% to 10%, Estee Lauder from 3% to 10%, and Carter's, Mixbook and Omaha Steaks from 4% to 10%, while Meta fell from 20% to 10% and Macy's from 6% to 4%. 27 tracked stores read a flat 10% or more on December 10, against 16 on December 9.
 
