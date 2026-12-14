@@ -1,15 +1,15 @@
 ---
 title: Is BeFrugal legit? What its BBB, Trustpilot and payout pages show
 slug: is-befrugal-legit
-description: Yes. BBB-rated A, accredited since 2011 (read December 4, 2026); on December 5 its rate beat Rakuten's at 63 of 78 stores we read.
+description: Yes. BBB-rated A, accredited since 2011 (read December 4, 2026); on December 14 its rate beat Rakuten's at 122 of 239 stores.
 topic: more
 cta: befrugal
-checked: 2026-12-12
+checked: 2026-12-14
 ---
 
 Yes, BeFrugal is a real, working cash back site: on December 4, 2026 the Better Business Bureau's own profile rated it A, listed it as accredited since July 18, 2011, and dated the business to July 1, 2009. Its terms name the owner as Capital Intellect Inc. of Boston, and it pays members on request from $0.01 by PayPal, direct deposit, Venmo or Zelle.
 
-On this site's own readings of December 5, 2026, BeFrugal's headline rate was higher than Rakuten's at 63 of the 78 stores where both showed a percentage, equal at 4 and lower at 11. On the latest reading, December 12, 2026, it was higher at 213 of the 239 stores where both showed a percentage, equal at 5 and lower at 21 (December 10: 216, 4 and 19). So it is not only real, it often shows the higher rate; the store-by-store table is on [which cash back site pays most today](/which-cash-back-site-pays-most-today/).
+On this site's own readings of December 5, 2026, BeFrugal's headline rate was higher than Rakuten's at 63 of the 78 stores where both showed a percentage, equal at 4 and lower at 11. On the latest reading, December 14, 2026, it was higher at 122 of the 239 stores where both showed a percentage, equal at 13 and lower at 104 (December 12: 213, 5 and 21), because Rakuten raised many of its rates that week. So it is real, and it still showed the higher rate at more stores than Rakuten did; the store-by-store table is on [which cash back site pays most today](/which-cash-back-site-pays-most-today/).
 
 What a new member gets: BeFrugal's refer-a-friend page, re-read December 9, 2026, still said a member referred by link gets "a $10 sign-up bonus once they earn $10 in Cash Back". The link and its rules are on [the BeFrugal referral link, December 2026](/befrugal-referral-link-december-2026/).
 
@@ -41,6 +41,16 @@ A site can be real and still pay little. This site reads the headline rate at 10
 | Rakuten's rate higher | 11 |
 
 Where BeFrugal led by most on flat rates: NordVPN 45% against 20%, Kate Spade 25% against 10%, 1-800-PetMeds 20% against 6%, Bloomingdale's 15% against 2%. Where Rakuten led: Columbia 22% against 9.1%, PetSmart 15% against 7%, FTD 15% against 10%, Target 1% against 0.1%. Counting Capital One Shopping as well, BeFrugal alone showed the highest rate of the three at 67 of the 100 stores.
+
+Reading of December 14, 2026 (239 stores where both showed a percentage):
+
+| BeFrugal against Rakuten | Stores |
+|---|---|
+| BeFrugal's rate higher | 122 |
+| Same rate | 13 |
+| Rakuten's rate higher | 104 |
+
+The biggest flat-rate gaps that morning: Temu 45% on BeFrugal against 2% on Rakuten, Casper 20% against 3%, Shein 25% against 10%. Rakuten led at NordVPN (100% against 45%), Norton (80% against 25%) and McAfee (95% against 50%).
 
 Reading of December 12, 2026 (239 stores where both showed a percentage):
 
