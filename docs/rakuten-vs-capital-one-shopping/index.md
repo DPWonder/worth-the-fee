@@ -86,7 +86,7 @@ New to both? Each program's new-member offer and its steps: [Capital One Shoppin
 ## Quick answers
 
 **Which pays the higher cash back rate, Rakuten or Capital One Shopping?**
-Of 102 stores read on both sites on December 14, 2026, Rakuten's headline rate was higher at 76, Capital One Shopping's at 12. Which one is higher changes by store and by day; every store, read every morning, is on the store-by-store comparison page.
+Of 102 stores read on both sites on December 14, 2026, Rakuten's headline rate was higher at 76, Capital One Shopping's at 12. Which one is higher changes by store and by day; every store this site has read at both is on the store-by-store comparison page, with the day of the reading.
 
 **How does the Rakuten $50 referral bonus work?**
 As read December 8, 2026, a new member who joins through a referral link and makes qualifying purchases totaling at least $50 within 90 days gets $50, as cash by check or PayPal or as Amex or Bilt points. Amazon.com orders do not count.

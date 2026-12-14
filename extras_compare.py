@@ -10,18 +10,28 @@ build.py calls:
 A store gets a page once it has been read on all three sites on the same day; it keeps its page after that (the list is
 research/compare-stores.json), and the page always shows the newest day all three were read, with that day in the title
 area. Only percentages are ranked: "None" counts as zero and a dollar amount is listed, never ranked. Every figure is a
-reading; nothing is estimated. Each site's new-member offer is the dated "offer" line of links.json, shown in its own box."""
+reading; nothing is estimated. Each site's new-member offer is the dated "offer" line of links.json, shown in its own box.
+
+Owner 2026-12-14: this site stops reading Capital One Shopping after 2026-12-14 (publish.sh runs cos_rates.py only while
+research/cos-reader-on exists). From the first day Rakuten and BeFrugal are both read and Capital One Shopping is not
+(unread() below), every page and the hub rank Rakuten and BeFrugal on the newest day those two were read. Capital One
+Shopping keeps its row, which says "Not read since <its last day in the file>"; it is never ranked and never given a rate,
+and every sentence is worded from how many sites were read that day. No store gains or loses a page by this. On a day all
+three were read, nothing here changes."""
 import csv
 import json
 import re
 import sys
-from datetime import date
+from datetime import date, timedelta
 from pathlib import Path
 
 ROOT = Path(__file__).parent
 FILES = {"rakuten": "rakuten-rates.csv", "befrugal": "befrugal-rates.csv", "capitaloneshopping": "capital-one-shopping-rates.csv"}
 NAMES = {"rakuten": "Rakuten", "befrugal": "BeFrugal", "capitaloneshopping": "Capital One Shopping"}
 NOTHING = {"rakuten": "no cash back", "befrugal": "no cash back", "capitaloneshopping": "no rewards"}
+DOMAINS = {"rakuten": "rakuten.com", "befrugal": "befrugal.com", "capitaloneshopping": "capitaloneshopping.com"}
+SWITCH = ROOT / "research" / "cos-reader-on"   # publish.sh reads Capital One Shopping only while this file exists (owner 2026-12-14)
+NUM = {1: "one", 2: "two", 3: "three"}
 KEEP = ROOT / "research" / "compare-stores.json"
 HUB = "which-cash-back-site-pays-most-today/"
 PUBLISHED = "2026-12-03"
@@ -83,8 +93,46 @@ def path_for(store):
     return f"which-cash-back-site-pays-most-at-{slug(store)}/"
 
 
+def _long(day):
+    return date.fromisoformat(day).strftime("%B %-d, %Y")
+
+
+def unread():
+    """Owner 2026-12-14: {key: last day in its file} for a site this site has stopped reading, else {}. That is Capital
+    One Shopping once its reader is switched off (no research/cos-reader-on) and Rakuten and BeFrugal have both been read
+    on a later day than its last reading. While the reader is on, or on a day all three were read, it is {} and every
+    page is built exactly as before."""
+    if "u" not in _CACHE:
+        out = {}
+        if not SWITCH.exists():
+            data = {k: _by_day(f) for k, f in FILES.items()}
+            last = max(data["capitaloneshopping"], default="")
+            both = set(data["rakuten"]) & set(data["befrugal"])
+            if last and both and max(both) > last:
+                out = {"capitaloneshopping": last}
+        _CACHE["u"] = out
+    return _CACHE["u"]
+
+
+def _not_read(store, k):
+    """'Not read since December 14, 2026': the newest day in the file that site k was read for this store."""
+    if ("h", k) not in _CACHE:
+        _CACHE[("h", k)] = _by_day(FILES[k])
+    hist = _CACHE[("h", k)]
+    return f"Not read since {_long(max((d for d in hist if store in hist[d]), default=unread()[k]))}"
+
+
+def _stopped_note():
+    """The one plain sentence, with no reason given (owner 2026-12-14); the day is the day after the last reading. '' when
+    nothing has stopped."""
+    return " ".join(f"This site stopped reading {NAMES[k]}'s pages on {_long(str(date.fromisoformat(d) + timedelta(days=1)))}; "
+                    f"its last readings are in the file below." for k, d in unread().items())
+
+
 def readings():
-    """{store: (day, {key: rate})} for the newest day each store was read on all three sites."""
+    """{store: (day, {key: rate})} for the newest day each store was read on all three sites. Once a site is no longer
+    read (unread(), owner 2026-12-14) the day is the newest one the store was read on the sites still read, the rates
+    hold those sites only, and the stores are the same ones as before: those that have had a reading on all three."""
     if "r" in _CACHE:
         return _CACHE["r"]
     data = {k: _by_day(f) for k, f in FILES.items()}
@@ -92,6 +140,11 @@ def readings():
     for day in sorted(set(data["rakuten"]) & set(data["befrugal"]) & set(data["capitaloneshopping"])):
         for store in set(data["rakuten"][day]) & set(data["befrugal"][day]) & set(data["capitaloneshopping"][day]):
             out[store] = (day, {k: re.sub(r"(\d)\.0(%)", r"\1\2", data[k][day][store]) for k in FILES})
+    live = [k for k in FILES if k not in unread()]
+    if len(live) < len(FILES):
+        for day in sorted(set.intersection(*(set(data[k]) for k in live))):
+            for store in set.intersection(*(set(data[k][day]) for k in live)) & set(out):
+                out[store] = (day, {k: re.sub(r"(\d)\.0(%)", r"\1\2", data[k][day][store]) for k in live})
     _CACHE["r"] = out
     return out
 
@@ -139,8 +192,26 @@ def _list(items):
 def answer(b, store, day, rates):
     long = date.fromisoformat(day).strftime("%B %-d, %Y")
     win, ranked = rank(b, rates)
-    each = _list(f"{NAMES[k]} {_say(k, rates[k])}" for k in FILES)
-    dollars = [k for k in FILES if b._pct(rates[k]) is None]
+    read, gone = [k for k in FILES if k in rates], [k for k in FILES if k not in rates]
+    each = _list(f"{NAMES[k]} {_say(k, rates[k])}" for k in read)
+    dollars = [k for k in read if b._pct(rates[k]) is None]
+    if gone:
+        # Owner 2026-12-14: worded from the sites read that day; a site no longer read is named with its last day, never ranked.
+        n = NUM[len(read)]
+        if not win:
+            s = f"On {long}, none of the {n} sites read that day showed a percentage rate above zero at {store}: {each}."
+        elif len(win) == 1:
+            rest = [t for t in ranked if t[0] != win[0]]
+            gap = f", {rates[win[0]].replace('Up to ', 'up to ')} against {_list(f'{_say(k, rates[k])} on {NAMES[k]}' for k, _ in rest)}" if rest else ""
+            s = f"On {long}, of the {n} sites read that day, {NAMES[win[0]]} showed the {'higher' if len(read) == 2 else 'highest'} headline rate at {store}{gap}."
+        elif len(win) == len(read):
+            s = f"On {long}, the {n} sites read that day, {_list(NAMES[k] for k in win)}, showed the same headline rate at {store}: {rates[win[0]]}."
+        else:
+            s = f"On {long}, {_list(NAMES[k] for k in win)} showed the same highest headline rate at {store}: {rates[win[0]]}. The {n} sites read that day: {each}."
+        if dollars:
+            s += f" {_list(NAMES[k] for k in dollars)} showed a dollar amount ({_list(rates[k] for k in dollars)}), which is listed and not ranked."
+        s += "".join(f" {NAMES[k]} has not been read since {_not_read(store, k)[15:]} and is not ranked." for k in gone)
+        return s, long, win
     if not win:
         s = f"On {long}, none of the three sites showed a percentage rate above zero at {store}: {each}."
     elif len(win) == 1:
@@ -161,6 +232,15 @@ def _faq(b, store, day, rates, s, win):
           f"e-gift cards. Only the site you start from can track an order, so one purchase earns on one site.")
     a3 = (f"Each site states its own exclusions on its {store} page, and a rate can change within a day. These are the headline "
           f"rates read once on {long}; the rate a site shows when you activate is the one that counts.")
+    if len(rates) < len(FILES) and store in DATED_TITLE:   # owner 2026-12-14: count the rates on the page, not the sites
+        qa = [(f"Which cash back site pays the most at {store} today?", s),
+              ("Do the three sites pay in the same form?", a2),
+              (f"Is the {store} rate the same on every item?", a3),
+              (f"What about TopCashback or RetailMeNot at {store}?",
+               f"This site does not read TopCashback or RetailMeNot, so they are not ranked here; their {store} pages refused an "
+               f"automated read on December 7, 2026. If you use one of them, open its {store} page next to these before "
+               f"you buy and start from the highest. The {NUM[len(rates)]} rates above were read on {long}.")]
+        return qa
     qa = [(f"Which cash back site pays the most at {store} today?", s),
           ("Do the three sites pay in the same form?", a2),
           (f"Is the {store} rate the same on every item?", a3)]
@@ -178,16 +258,19 @@ def _week(b, store, day):
     """The last 7 mornings' readings for one store on all three sites, newest first (dated-title pages only)."""
     e = b.esc
     data = {k: _by_day(f) for k, f in FILES.items()}
-    days = sorted(d for d in set(data["rakuten"]) & set(data["befrugal"]) & set(data["capitaloneshopping"])
-                  if d <= day and all(store in data[k][d] for k in FILES))[-7:][::-1]
+    live = [k for k in FILES if k not in unread()]   # owner 2026-12-14: the mornings are those of the sites still read
+    days = sorted(d for d in set.intersection(*(set(data[k]) for k in live))
+                  if d <= day and all(store in data[k][d] for k in live))[-7:][::-1]
     if len(days) < 3:
         return ""
     def c(k, d):
+        if store not in data[k].get(d, {}):
+            return "Not read"
         return _cell(k, re.sub(r"(\d)\.0(%)", r"\1\2", data[k][d][store]))
     rows = "".join(f"<tr><td>{date.fromisoformat(d).strftime('%b %-d')}</td>" + "".join(f"<td>{e(c(k, d))}</td>" for k in FILES)
                    + "</tr>" for d in days)
     first = date.fromisoformat(days[-1]).strftime("%B %-d")
-    return (f'<h2>{e(store)} on the three sites, the last {len(days)} mornings</h2>'
+    return (f'<h2>{e(store)} on {"the three sites" if len(live) == len(FILES) else e(_list(NAMES.values()))}, the last {len(days)} mornings</h2>'
             f'<p>Rates move during sales: Rakuten\'s {e(store)} rate was '
             f'{e(c("rakuten", days[-1]))} on {first} and {e(c("rakuten", days[0]))} on {date.fromisoformat(days[0]).strftime("%B %-d")}.</p>'
             f'<div class="tablewrap"><table><thead><tr><th>Morning</th>' + "".join(f"<th>{e(NAMES[k])}</th>" for k in FILES)
@@ -206,7 +289,9 @@ def _table(b, store, day, rates, win):
         lab, us = usual(b, store, k, day)
         return f"{lab} (usual {us})" if lab else "Too few readings yet"
     rows = "".join(f"<tr><td>{e(NAMES[k])}</td><td>{e(_cell(k, rates[k]))}</td><td>{'Highest' if k in win else ''}</td>"
-                   f"<td>{e(vs(k))}</td></tr>" for k in FILES)
+                   f"<td>{e(vs(k))}</td></tr>" if k in rates else
+                   # owner 2026-12-14: a site no longer read keeps its row; it has no rate and is not ranked
+                   f"<tr><td>{e(NAMES[k])}</td><td>{e(_not_read(store, k))}</td><td></td><td>Not ranked</td></tr>" for k in FILES)
     return (f'<div class="tablewrap"><table><thead><tr><th>Site</th><th>{e(store)}, {nice}</th><th></th>'
             f'<th>Against its own last 30 days</th></tr></thead><tbody>{rows}</tbody></table></div>'
             f'<p class="note">"Usual" is the middle of that site\'s own readings for {e(store)} over the 30 days before, as read by this site each morning.</p>')
@@ -239,10 +324,10 @@ def _page(b, store):
 <p class="disclosure">This page contains referral links. We earn points, cash or rewards if you sign up through one. <a href="{b.BASE}disclosure/">How we earn</a>.</p>
 <div class="answer"><p>{e(s)}</p></div>
 <p class="minicta"><span>Join the site you want to use before you shop; each box below gives its new-member offer as read.</span> {_buttons(b, keys)}</p>
-<h2>{e(store)} on three cash back sites, {e(long)}</h2>
+<h2>{e(store)} on {NUM[len(rates)]} cash back sites, {e(long)}</h2>
 {_table(b, store, day, rates, win)}
-<p>Where a rate begins with "up to", that is the site's own wording: the top of a range, not the rate on every item. "No cash back" and "no rewards" mean the site's page for {e(store)} showed no offer that day. A dollar amount is a fixed reward per order and is not ranked against a percentage.</p>
-{_week(b, store, day) if store in DATED_TITLE else ""}<p>This page is information, not financial advice. It lists the headline rate read once that day from the public {e(store)} page on rakuten.com, befrugal.com and capitaloneshopping.com.</p>
+<p>Where a rate begins with "up to", that is the site's own wording: the top of a range, not the rate on every item. "No cash back" and "no rewards" mean the site's page for {e(store)} showed no offer that day. A dollar amount is a fixed reward per order and is not ranked against a percentage.{" " + e(_stopped_note()) if len(rates) < len(FILES) else ""}</p>
+{_week(b, store, day) if store in DATED_TITLE else ""}<p>This page is information, not financial advice. It lists the headline rate read once that day from the public {e(store)} page on {_list(DOMAINS[k] for k in FILES if k in rates)}.</p>
 <h2>Related pages</h2>
 <ul>{"".join(more)}</ul>
 <h2>Quick answers</h2>
@@ -275,7 +360,8 @@ def _page(b, store):
         + ("" if getattr(b, "google_keep", lambda s: False)(path.strip("/")) else getattr(b, "GOOGLE_NOINDEX", "")), og_type="article"))
     b.write(path + "index.md",
             f"# {q}\n\nSource: {b.SITE}{path}\nRates read: {day}\nPublisher: {b.NAME} (independent; this page carries disclosed referral links)\n\n"
-            f"{s}\n\n| Site | {store}, {day} |\n|---|---|\n" + "".join(f"| {NAMES[k]} | {_cell(k, rates[k])} |\n" for k in FILES)
+            f"{s}\n\n| Site | {store}, {day} |\n|---|---|\n" + "".join(f"| {NAMES[k]} | {_cell(k, rates[k]) if k in rates else _not_read(store, k)} |\n" for k in FILES)
+            + (f"\n{_stopped_note().replace('in the file below', 'at ' + b.SITE + 'data/' + FILES['capitaloneshopping'])}\n" if len(rates) < len(FILES) else "")
             + "\nThis page is information, not financial advice.\n\n" + "".join(f"## {x}\n\n{a}\n\n" for x, a in qa))
     return path, day, win
 
@@ -312,7 +398,13 @@ def _calculator(b):
     amt = {"capitaloneshopping": bonus("capitaloneshopping", r"\$(\d+) in rewards"),
            "rakuten": bonus("rakuten", r"\$(\d+) bonus after you join"),
            "befrugal": bonus("befrugal", r"gets a \$(\d+) sign-up bonus")}
-    cfg = json.dumps({"data": f"{b.BASE}{DATA}.json", "names": NAMES,
+    # Owner 2026-12-14: a site no longer read has no rate to count, so it is left out of the calculator and of its note.
+    gone = unread()
+    terms = ("Rakuten: $50 of qualifying spend; Capital One Shopping: install the extension within 7 days and spend\n"
+             "$10 within 30 days; BeFrugal: after $10 of cash back is earned")
+    if gone:
+        terms = "Rakuten: $50 of qualifying spend; BeFrugal: after $10 of cash back is earned"
+    cfg = json.dumps({"data": f"{b.BASE}{DATA}.json", "names": {k: v for k, v in NAMES.items() if k not in gone},
                       "bonus": {k: int(v) for k, v in amt.items() if v},
                       "pages": {"capitaloneshopping": f"{b.BASE}{getattr(b, 'COS_BONUS_PAGE', 'offers/')}",
                                 "rakuten": f"{b.BASE}{getattr(b, 'REFERRAL_PAGE', 'offers/')}",
@@ -323,8 +415,7 @@ def _calculator(b):
 <label>Order amount ($) <input id="fo-amt" type="number" min="1" step="1" value="100" inputmode="decimal"></label></p>
 <div id="fo-out" aria-live="polite"></div>
 <p class="meta">An estimate from the headline rates read this morning and each program's referral terms as last read; a bonus is counted only
-when this one order meets its terms (Rakuten: $50 of qualifying spend; Capital One Shopping: install the extension within 7 days and spend
-$10 within 30 days; BeFrugal: after $10 of cash back is earned). Rates and offers change. Information, not financial advice.</p>
+when this one order meets its terms ({terms}). Rates and offers change. Information, not financial advice.</p>
 </div>
 <script>
 (function(){{var C={cfg},S=[];
@@ -353,8 +444,19 @@ def _hub(b, rows):
     s = (f"Of the {len(rows)} stores read on Rakuten, BeFrugal and Capital One Shopping on the same day (newest {long}), the highest "
          f"headline rate was on Rakuten at {count['rakuten']}, BeFrugal at {count['befrugal']} and Capital One Shopping at "
          f"{count['capitaloneshopping']}; the rest were equal at the top or not ranked. No one site was highest everywhere.")
+    gone = unread()
+    stopped = ""
+    if gone:
+        # Owner 2026-12-14: counted over the sites still read; the site no longer read is named with its last day.
+        live = [k for k in FILES if k not in gone]
+        s = (f"Of the {len(rows)} stores read on {_list(NAMES[k] for k in live)} on the same day (newest {long}), the {'higher' if len(live) == 2 else 'highest'} "
+             f"headline rate was on {_list(f'{NAMES[k]} at {count[k]}' for k in live)}; the rest were equal at the top or not ranked. "
+             + " ".join(f"{NAMES[k]} has not been read since {_long(d)} and is not ranked." for k, d in gone.items()))
+        stopped = (f'<p>{e(_stopped_note())} <a href="{b.BASE}data/{FILES["capitaloneshopping"]}">{FILES["capitaloneshopping"]}</a></p>')
+    cos_link = getattr(getattr(b, "extras_cos", None), "link_label", lambda fresh, stale: fresh)(
+        "Rakuten vs Capital One Shopping at each store today", "Rakuten vs Capital One Shopping at each store: the last readings, {long}")
     trs = "".join(f'<tr><td><a href="{b.BASE}{path_for(st)}">{e(st)}</a></td>'
-                  + "".join(f"<td>{e(_cell(k, readings()[st][1][k]))}</td>" for k in FILES)
+                  + "".join(f"<td>{e(_cell(k, readings()[st][1][k]) if k in readings()[st][1] else _not_read(st, k))}</td>" for k in FILES)
                   + f"<td>{e(_list(NAMES[k] for k in w) if w else 'None above zero')}</td></tr>" for st, d, w in rows)
     body = f"""
 <p class="disclosure">This page contains referral links. We earn points, cash or rewards if you sign up through one. <a href="{b.BASE}disclosure/">How we earn</a>.</p>
@@ -364,9 +466,9 @@ def _hub(b, rows):
 {_calculator(b)}
 <p>Each store links to its own page with the day it was read and each site's new-member offer. Only percentages are ranked; a dollar amount is listed, never ranked. This page is information, not financial advice.</p>
 <p>The same readings are free to reuse as <a href="{b.BASE}{DATA}.json">JSON</a> or <a href="{b.BASE}{DATA}.csv">CSV</a> (CC BY 4.0; credit "Source: Worth the Fee (itsworththefee.com)").</p>
-<div class="tablewrap"><table><thead><tr><th>Store</th><th>Rakuten</th><th>BeFrugal</th><th>Capital One Shopping</th><th>Highest</th></tr></thead><tbody>{trs}</tbody></table></div>
+{stopped}<div class="tablewrap"><table><thead><tr><th>Store</th><th>Rakuten</th><th>BeFrugal</th><th>Capital One Shopping</th><th>Highest</th></tr></thead><tbody>{trs}</tbody></table></div>
 <h2>Related pages</h2>
-<ul><li><a href="{b.BASE}rakuten-vs-capital-one-shopping-rates-today/">Rakuten vs Capital One Shopping at each store today</a></li><li><a href="{b.BASE}rakuten-cash-back-rates-today-by-store/">Rakuten cash back rates today, by store</a></li><li><a href="{b.BASE}offers/">Every current sign-up bonus</a></li></ul>
+<ul><li><a href="{b.BASE}rakuten-vs-capital-one-shopping-rates-today/">{e(cos_link)}</a></li><li><a href="{b.BASE}rakuten-cash-back-rates-today-by-store/">Rakuten cash back rates today, by store</a></li><li><a href="{b.BASE}offers/">Every current sign-up bonus</a></li></ul>
 {b.cta_html([k for k in FILES if k in b.LINKS])}"""
     q = "Which cash back site pays most at each store today?"
     content = (f'<div class="wrap narrow"><nav class="crumbs" aria-label="Breadcrumb"><a href="{b.BASE}">Home</a></nav>'
@@ -407,15 +509,17 @@ def _data(b):
     for st in stores():
         day, rates = r[st]
         win, _ = rank(b, rates)
-        items.append({"store": st, "read_on": day, **{k: rates[k] for k in FILES},
+        # owner 2026-12-14: a site no longer read carries "Not read since <day>" in place of a rate, and no "usual"
+        items.append({"store": st, "read_on": day, **{k: rates[k] if k in rates else _not_read(st, k) for k in FILES},
                       "highest": [NAMES[k] for k in win], "page": b.SITE + path_for(st),
-                      "against_usual": {k: " / usual ".join(x for x in usual(b, st, k, day) if x) for k in FILES}})
+                      "against_usual": {k: " / usual ".join(x for x in usual(b, st, k, day) if x) if k in rates else "" for k in FILES}})
     newest = max((i["read_on"] for i in items), default="")
     b.write(DATA + ".json", json.dumps({
         "title": "Which cash back site pays most at each store today", "publisher": b.NAME, "source": b.SITE + HUB,
         "license": "CC BY 4.0", "credit": "Source: Worth the Fee (itsworththefee.com)", "read_on": newest,
         "note": "Headline rates as shown on each site that morning. Only percentages are ranked; a dollar amount is listed, "
-                "not ranked. Capital One Shopping pays Shopping Rewards, not cash.",
+                "not ranked. Capital One Shopping pays Shopping Rewards, not cash."
+                + (" " + _stopped_note().replace("in the file below", "at " + b.SITE + "data/" + FILES["capitaloneshopping"]) if unread() else ""),
         "stores": items}, indent=1) + "\n")
     cols = ["store", "read_on", *FILES, "highest", "page"]
     b.write(DATA + ".csv", ",".join(cols) + "\n" + "".join(
@@ -441,5 +545,6 @@ def store_line(path):
         return ""
     if not st:
         return ""
-    return (f'<div class="wrap narrow"><p class="bridge">Rakuten, BeFrugal and Capital One Shopping side by side at {b.esc(st)}, '
+    # owner 2026-12-14: the link names the sites read that day (all three, or the two still read)
+    return (f'<div class="wrap narrow"><p class="bridge">{_list(NAMES[k] for k in FILES if k in readings()[st][1])} side by side at {b.esc(st)}, '
             f'as read the same morning: <a href="{b.BASE}{path_for(st)}">which cash back site pays most at {b.esc(st)} today</a>.</p></div>')

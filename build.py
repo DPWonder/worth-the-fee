@@ -17,6 +17,7 @@ import extras_data
 import extras_offers
 import extras_exclusions
 import extras_thresholds
+import extras_category
 import extras_cos
 import extras_compare
 import extras_streaks
@@ -3490,6 +3491,10 @@ def build():
         hist = history_html(pg["slug"])
         if hist:
             body_html = body_html.replace("<h2>Quick answers</h2>", hist + "<h2>Quick answers</h2>", 1) if "<h2>Quick answers</h2>" in body_html else body_html + hist
+        if pg["slug"] in extras_category.SLUGS:
+            # owner 2026-12-14 (one move, one page): what each kind of item earns and what earns nothing, with the rate alert
+            # and "what are you buying", directly under the short answer and the join buttons. Undo: extras_category.SLUGS = {}.
+            body_html = extras_category.block(type("B", (), {"esc": staticmethod(esc), "BASE": BASE, "ALERTS_URL": ALERTS_URL}), extras_category.SLUGS[pg["slug"]]) + body_html
         if pg["slug"] in HOLIDAY_SLUGS:
             # Outside review, Traffic Round 3: route Copilot's readers to a converting page. Cyber Monday is under E025 until 12-11.
             answer_html += holiday_today_html(with_join=pg["slug"] == "rakuten-black-friday-cash-back-2026")
@@ -3910,7 +3915,10 @@ b.addEventListener('click',function(){{try{{localStorage.setItem('wtf_noga','1')
                "rakuten-stores-at-10-percent-cash-back-today/": "stores at 10% or more today",
                "rakuten-stores-at-15-percent-cash-back-today/": "stores at 15% or more today",
                "rakuten-travel-sites-10-percent-or-more-today/": "travel sites at 10% or more today",
-               "rakuten-vs-capital-one-shopping-rates-today/": "Rakuten against Capital One Shopping at each store today",
+               # owner 2026-12-14: once the Capital One Shopping reader is off, the link says these are its last readings
+               "rakuten-vs-capital-one-shopping-rates-today/": extras_cos.link_label(
+                   "Rakuten against Capital One Shopping at each store today",
+                   "Rakuten against Capital One Shopping at each store, as last read {long}"),
                "which-cash-back-site-pays-most-today/": "which cash back site pays most at each store today",
                "stores-where-rakuten-beats-befrugal-today/": "stores where Rakuten is higher than BeFrugal today",
                "how-long-has-each-rakuten-rate-lasted/": "how long each rate has lasted",

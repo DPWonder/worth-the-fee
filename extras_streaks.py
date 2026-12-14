@@ -371,9 +371,12 @@ def _beats_page(b, f):
              + "".join(f"<tr><td>{_name(b, r[0])}</td><td>{e(r[1])}</td><td>{e(r[2])}</td><td>{e(_pts(r[4]))}</td></tr>" for r in lead)
              + "</tbody></table></div>")
     cos_built = COS_FULL in getattr(getattr(b, "extras_cos", None), "PATHS", [])
+    # owner 2026-12-14: once the Capital One Shopping reader is off that page holds its last readings, and the link says so
+    cos_label = getattr(getattr(b, "extras_cos", None), "link_label", lambda fresh, stale: fresh)(
+        "Rakuten vs Capital One Shopping, store by store today", "Rakuten vs Capital One Shopping, store by store: the last readings, {long}")
     related = (f'<li><a href="{b.BASE}{BF_FULL}">Rakuten vs BeFrugal, every store read on both today</a>: the full table, '
                f'with the stores where BeFrugal\'s rate was higher</li>'
-               + (f'<li><a href="{b.BASE}{COS_FULL}">Rakuten vs Capital One Shopping, store by store today</a></li>' if cos_built else "")
+               + (f'<li><a href="{b.BASE}{COS_FULL}">{cos_label}</a></li>' if cos_built else "")
                + f'<li><a href="{b.BASE}{BY_STORE}">Rakuten cash back rates today, by store</a></li>')
     skip = ("Who can skip this page: anyone not buying from one of these stores soon, and anyone whose item falls outside "
             "the category a headline rate applies to. Only one cash back site can track a given order.")
