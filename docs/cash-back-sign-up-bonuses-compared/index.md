@@ -1,10 +1,10 @@
 # Which cash back site has the biggest sign-up bonus? December 2026
 
 Source: https://itsworththefee.com/cash-back-sign-up-bonuses-compared/
-Facts checked: 2026-12-05
+Facts checked: 2026-12-13
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-As read on December 5, 2026, the sign-up bonus for a new member who joins through a referral link was $80 in rewards at Capital One Shopping, $50 at Rakuten, $10 at BeFrugal and typically 2,000 points at Fetch; TopCashback's refer-a-friend page, last read on December 1, stated no bonus for a person who joins through a member's link, while two of its own partner join pages showed $25. The largest number is not the easiest to get: each bonus has its own steps, deadline and form of payment, set out in the table below.
+As read on December 13, 2026, the sign-up bonus for a new member who joins through a referral link was $80 in rewards at Capital One Shopping, $50 at Rakuten, $10 at BeFrugal and typically 2,000 points at Fetch; TopCashback's refer-a-friend page, last read on December 1, stated no bonus for a person who joins through a member's link, while two of its own partner join pages showed $25. The largest number is not the easiest to get: each bonus has its own steps, deadline and form of payment, set out in the table below.
 
 This page is information, not financial advice. The buttons on this page are this site's own referral links; what each pays the person who runs this site is stated beside the button.
 

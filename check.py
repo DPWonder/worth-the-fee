@@ -78,7 +78,7 @@ if "--built" in sys.argv:
 # (commit 2e9a08c0) through 2026-12-13, so the read of that build is clean. No re-dating, no new lines. Ends by itself on 12-14.
 # A desk that meets this: leave the page alone (git checkout 2e9a08c0 -- content/<slug>.md) and do other work.
 import datetime as _dt, subprocess as _sp
-if _dt.date.today() <= _dt.date(2026, 12, 13):
+if _dt.datetime.now() < _dt.datetime(2026, 12, 13, 17, 0):  # ends 5 PM Sunday 12-13 (operators' relay of the plan's end, 12-13)
     for _s in ("rakuten-referral-link-december-2026", "capital-one-shopping-referral-link-december-2026",
                "rakuten-sign-up-bonus-december-2026", "cash-back-sign-up-bonuses-compared"):
         _was = _sp.run(["git", "show", f"2e9a08c0:content/{_s}.md"], capture_output=True, text=True, cwd=ROOT).stdout
