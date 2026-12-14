@@ -85,6 +85,17 @@ if _dt.datetime.now() < _dt.datetime(2026, 12, 13, 17, 0):  # ends 5 PM Sunday 1
         if _was and _was != (ROOT / "content" / f"{_s}.md").read_text():
             problems.append(f"{_s}: FROZEN at its Dec 6 text until 2026-12-14 (Dom's rescue plan); restore with: git checkout 2e9a08c0 -- content/{_s}.md")
 
+# Owner 2026-12-14 (outside audit found the cloud workflow still starting a reader that publish.sh had switched off): a reader
+# behind a switch file must be behind it on EVERY path that starts it. SWITCHED = {reader script: its switch file}; every line
+# in a shell script or workflow that runs the reader must test the switch on that same line. A new switch gets one line here.
+SWITCHED = {"cos_rates.py": "research/cos-reader-on"}
+for _f in [ROOT / "publish.sh", *sorted(ROOT.glob("*.sh")), *sorted((ROOT / ".github" / "workflows").glob("*.yml"))]:
+    if not _f.exists():
+        continue
+    for _n, _l in enumerate(_f.read_text().splitlines(), 1):
+        for _r, _sw in SWITCHED.items():
+            if re.search(rf"python\S*\s+{re.escape(_r)}", _l) and f"[ ! -f {_sw} ] ||" not in _l:
+                problems.append(f"{_f.relative_to(ROOT)}:{_n}: starts {_r} without its switch ({_sw}); put '[ ! -f {_sw} ] ||' at the start of the line")
 print(f"{len(pages)} pages checked, {len(problems)} problems")
 for x in problems:
     print(" -", x)

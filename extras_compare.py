@@ -297,6 +297,18 @@ def _table(b, store, day, rates, win):
             f'<p class="note">"Usual" is the middle of that site\'s own readings for {e(store)} over the 30 days before, as read by this site each morning.</p>')
 
 
+def _join_strip(b, store, rates, keys):
+    """The join buttons under the answer. Owner 2026-12-14 (outside audit): where no site read that day shows any reward at the
+    store, joining one earns nothing on an order there, so the strip says so and carries no buttons; the offer boxes at the
+    foot of the page stay, for orders at other stores."""
+    e = b.esc
+    if not any(re.search(r"\d", str(v or "")) for v in rates.values()):
+        return (f'<p class="minicta"><span>No site read that day showed a reward at {e(store)}, so joining one earns nothing on a {e(store)} order. '
+                f'The new-member offers at the foot of this page are for orders at other stores.</span></p>')
+    return (f'<p class="minicta"><span>Join the site you want to use before you shop; each box below gives its new-member offer as read.</span> '
+            f'{_buttons(b, keys)}</p>')
+
+
 def _page(b, store):
     e = b.esc
     day, rates = readings()[store]
@@ -323,7 +335,7 @@ def _page(b, store):
     body = f"""
 <p class="disclosure">This page contains referral links. We earn points, cash or rewards if you sign up through one. <a href="{b.BASE}disclosure/">How we earn</a>.</p>
 <div class="answer"><p>{e(s)}</p></div>
-<p class="minicta"><span>Join the site you want to use before you shop; each box below gives its new-member offer as read.</span> {_buttons(b, keys)}</p>
+{_join_strip(b, store, rates, keys)}
 <h2>{e(store)} on {NUM[len(rates)]} cash back sites, {e(long)}</h2>
 {_table(b, store, day, rates, win)}
 <p>Where a rate begins with "up to", that is the site's own wording: the top of a range, not the rate on every item. "No cash back" and "no rewards" mean the site's page for {e(store)} showed no offer that day. A dollar amount is a fixed reward per order and is not ranked against a percentage.{" " + e(_stopped_note()) if len(rates) < len(FILES) else ""}</p>
@@ -414,8 +426,9 @@ def _calculator(b):
 <p><label>Store <select id="fo-store"><option>Loading stores…</option></select></label>
 <label>Order amount ($) <input id="fo-amt" type="number" min="1" step="1" value="100" inputmode="decimal"></label></p>
 <div id="fo-out" aria-live="polite"></div>
-<p class="meta">An estimate from the headline rates read this morning and each program's referral terms as last read; a bonus is counted only
-when this one order meets its terms ({terms}). Rates and offers change. Information, not financial advice.</p>
+<p class="meta">Sorted by the cash back on this order, not by the bonus. An estimate from the headline rates read this morning and each program's
+referral terms as last read; a bonus is a one-time amount for new members and is counted only where the site shows a rate at the store and
+this one order meets its terms ({terms}). Rates and offers change. Information, not financial advice.</p>
 </div>
 <script>
 (function(){{var C={cfg},S=[];
@@ -425,10 +438,12 @@ function draw(){{var st=S[document.getElementById("fo-store").value],a=parseFloa
 if(!st)return;
 for(var k in C.names){{var p=pct(st[k]),cb=p===null?0:a*p/100,b=C.bonus[k]||0,ok=false;
 if(k==="rakuten")ok=a>=50;else if(k==="capitaloneshopping")ok=a>=10;else if(k==="befrugal")ok=cb>=10;
+var pays=p!==null&&p>0;ok=ok&&pays;
 var tot=cb+(ok?b:0);
-rows.push({{k:k,tot:tot,html:"<tr><td>"+C.names[k]+"</td><td>"+(st[k]||"not listed")+"</td><td>"+(p===null?"not counted":money(cb))+"</td><td>"+(b?(ok?money(b):"not on this order ($"+b+" "+(k==="befrugal"?"after $10 earned":"needs more spend")+")"):"none read")+"</td><td><strong>"+money(tot)+"</strong></td><td><a href=\\""+C.pages[k]+"\\">terms</a></td></tr>"}})}}
-rows.sort(function(x,y){{return y.tot-x.tot}});
-document.getElementById("fo-out").innerHTML='<div class="tablewrap"><table><thead><tr><th>Site</th><th>Rate today</th><th>Cash back</th><th>New-member bonus</th><th>First order total</th><th></th></tr></thead><tbody>'+rows.map(function(r){{return r.html}}).join("")+"</tbody></table></div>"}}
+rows.push({{k:k,cb:cb,tot:tot,html:"<tr><td>"+C.names[k]+"</td><td>"+(st[k]||"not listed")+"</td><td>"+(p===null?"not counted":money(cb))+"</td><td>"+(b?(ok?money(b):"not on this order ($"+b+" "+(!pays?"no rate at this store":k==="befrugal"?"after $10 earned":"needs more spend")+")"):"none read")+"</td><td><strong>"+money(tot)+"</strong></td><td><a href=\\""+C.pages[k]+"\\">terms</a></td></tr>"}})}}
+rows.sort(function(x,y){{return (y.cb-x.cb)||(y.tot-x.tot)}});
+var none=rows.every(function(r){{return r.cb===0}});
+document.getElementById("fo-out").innerHTML=(none?"<p><strong>None of these sites showed a percentage rate at "+st.store.replace(/</g,"&lt;")+" in this reading, so an order there earns no cash back and counts toward no bonus.</strong></p>":"")+'<div class="tablewrap"><table><thead><tr><th>Site</th><th>Rate today</th><th>Cash back</th><th>New-member bonus</th><th>First order total</th><th></th></tr></thead><tbody>'+rows.map(function(r){{return r.html}}).join("")+"</tbody></table></div>"}}
 fetch(C.data).then(function(r){{return r.json()}}).then(function(d){{S=d.stores;var sel=document.getElementById("fo-store");
 sel.innerHTML=S.map(function(s,i){{return '<option value="'+i+'">'+s.store.replace(/</g,"&lt;")+"</option>"}}).join("");
 sel.onchange=draw;document.getElementById("fo-amt").oninput=draw;draw()}}).catch(function(){{document.getElementById("fo-out").textContent="The store list could not be loaded; the table below has the same rates."}});
