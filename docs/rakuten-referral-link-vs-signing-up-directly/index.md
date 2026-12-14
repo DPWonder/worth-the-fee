@@ -34,7 +34,7 @@ No source read says you can. The referral bonus comes from joining through a mem
 - **You do not want a browser extension:** the referral link. The rakuten.com/50 offer requires it.
 - **You already have a Rakuten account:** neither. Both are for new members only; see [why a referral bonus may not show](/rakuten-referral-bonus-not-showing-ineligible/).
 
-The link's own page, with the steps in order, is [the Rakuten referral link in December 2026](/rakuten-referral-link-december-2026/). The welcome bonus on Rakuten's own pages is compared on [welcome bonus vs referral bonus](/rakuten-welcome-bonus-vs-referral-bonus/), and how the $50 is paid is on [how the Rakuten $50 bonus works](/rakuten-50-bonus-how-it-works/).
+The link's own page, with the steps in order, is [the Rakuten referral link in December 2026](/rakuten-referral-link-december-2026/). The welcome bonus on Rakuten's own pages is compared on [welcome bonus vs referral bonus](/rakuten-welcome-bonus-vs-referral-bonus/), and how the $50 is paid is on [how the Rakuten $50 bonus works](/rakuten-50-bonus-how-it-works/), and whether the $50 offer is real and still open is on [is the Rakuten $50 bonus real](/is-the-rakuten-50-bonus-real/).
 
 ## Quick answers
 

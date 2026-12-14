@@ -11,7 +11,7 @@ No, not for the referral bonus: read on December 6, 2026, the $50 through a memb
 
 This page is information, not financial advice. The button on this page is this site's own refer-a-friend link. If you join through it and qualify, the person who runs this site also gets a $50 bonus from Rakuten. The offer is for people who do not have a Rakuten account yet.
 
-The two $50 routes side by side, read December 6, 2026: [Rakuten referral link vs signing up directly](/rakuten-referral-link-vs-signing-up-directly/).
+The two $50 routes side by side, read December 6, 2026: [Rakuten referral link vs signing up directly](/rakuten-referral-link-vs-signing-up-directly/). Whether the $50 is a real, open offer: [is the Rakuten $50 bonus real](/is-the-rakuten-50-bonus-real/).
 
 ## The three sign-up offers and the extension, read December 6, 2026
 
