@@ -31,7 +31,7 @@
 - [Amex Platinum or Chase Sapphire Reserve for a once-a-year Hawaii trip?](https://itsworththefee.com/amex-platinum-vs-sapphire-reserve-hawaii/): For one Hawaii trip a year the Sapphire Reserve fits better: lower fee, a simple $300 travel credit and 1:1 Hyatt transfers.
 - [How does the Amex Platinum Walmart+ credit work, and is the membership worth having?](https://itsworththefee.com/amex-platinum-walmart-plus-credit-how-it-works/): The card refunds a monthly Walmart+ membership, $12.95 plus tax, up to $155 a year. The annual plan earns no credit. Worth having if you use it.
 - [What counts toward the Amex Platinum welcome-offer spending requirement, and what does not?](https://itsworththefee.com/amex-platinum-welcome-offer-spending-requirement/): Purchases of goods and services count. The annual fee, gift cards, prepaid cards, person-to-person payments and cash equivalents do not.
-- [What is the Amex Platinum welcome offer right now?](https://itsworththefee.com/amex-platinum-welcome-offer-today/): Read December 12, 2026 on Amex's Platinum referral page: as high as 175,000 points after $12,000 in 6 months; $895 fee. Public page the same on Dec 8.
+- [What is the Amex Platinum welcome offer right now?](https://itsworththefee.com/amex-platinum-welcome-offer-today/): Amex Platinum offer re-read Dec 14, 2026: as high as 175,000 points after $12,000 in 6 months, $895 fee; public check up to 150,000.
 - [How do Amex referral offers work, and why does the page say "as high as" a number?](https://itsworththefee.com/amex-referral-offer-how-it-works/): An Amex referral link opens an application where Amex shows your own offer before you accept. "As high as" is the top figure, not a promise.
 - [Are credit card welcome bonuses and referral bonuses taxable in the US?](https://itsworththefee.com/are-credit-card-welcome-bonuses-taxable/): Welcome bonuses earned by spending are generally treated as rebates, not income. Referral bonuses are generally taxable and can be reported on a 1099.
 - [Fine Hotels + Resorts or The Hotel Collection: which uses the Amex Platinum hotel credit better?](https://itsworththefee.com/fine-hotels-resorts-vs-hotel-collection/): The Hotel Collection is usually cheaper, so $300 covers more of the bill. Fine Hotels + Resorts adds breakfast and a guaranteed late checkout.
@@ -7856,10 +7856,10 @@ Yes. The Points Guy reports that purchases on additional cards count toward the 
 # What is the Amex Platinum welcome offer right now?
 
 Source: https://itsworththefee.com/amex-platinum-welcome-offer-today/
-Facts checked: 2026-12-12
+Facts checked: 2026-12-14
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On the morning of December 12, 2026, American Express's Platinum referral page still said "as high as 175,000" Membership Rewards points after $12,000 of purchases in the first 6 months, with an $895 annual fee; Amex's public Platinum page could not be read signed out that morning, and it said the same on December 8. On December 8, 2026, American Express's own Platinum Card page (read again at 11:19 AM PT) and its referral page both said the same thing: a welcome offer "as high as 175,000" Membership Rewards points after $12,000 of purchases on the new card within the first 6 months, with an $895 annual fee. The pre-qualify check built into the public page, read the night of December 7, said "up to 150,000 points" and named three possible Platinum offers: 100,000, 125,000 or 150,000 points. Amex shows each applicant their own number after applying and before accepting the card, so 175,000 is the top of a range, not a promise.
+The Amex Platinum welcome offer is "as high as 175,000" Membership Rewards points after $12,000 of purchases in the first 6 months, with an $895 annual fee; Amex shows each applicant their own number before they accept, and it can be lower (100,000, 125,000 or 150,000 points). Last read: December 14, 2026 at 11 PM PT, when the pre-qualify check on Amex's public Platinum page still said "up to 150,000 points" (its offer headline did not load signed out); the 175,000 headline was last read on Amex's referral page the morning of December 12 and on Amex's own card page on December 8, and on December 8 the referral page and the public page said the same thing. So 175,000 is the top of a range, not a promise.
 
 This page is information, not financial advice. The button on this page is this site's own Amex referral link. If you are approved through it, the person who runs this site earns Membership Rewards points from Amex.
 
@@ -7867,6 +7867,7 @@ This page is information, not financial advice. The button on this page is this 
 
 | Where it was read | What it said | Spending asked | Read |
 |---|---|---|---|
+| Pre-qualify check on the Platinum Card page (americanexpress.com) | "Up to 150,000 points"; headline offer did not load signed out | Not stated in the check | December 14, 2026, 11 PM PT |
 | Amex referral page for the Platinum Card | "As high as 175,000" Membership Rewards points; $895 fee | $12,000 in the first 6 months | December 12, 2026, morning |
 | Amex Platinum Card page (americanexpress.com) | Not read: the offer did not load in a signed-out fetch | – | December 12, 2026 |
 | Amex Platinum Card page (americanexpress.com) | "As high as 175,000" Membership Rewards points; $895 fee | $12,000 in the first 6 months | December 8, 2026, 11:19 AM PT |
