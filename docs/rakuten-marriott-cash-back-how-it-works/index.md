@@ -1,13 +1,13 @@
 # Rakuten Marriott cash back: does it work, and what is excluded?
 
 Source: https://itsworththefee.com/rakuten-marriott-cash-back-how-it-works/
-Rate read from Rakuten: 2026-12-14
-Facts checked: 2026-12-07
+Rate read from Rakuten: 2026-12-15
+Facts checked: 2026-12-14
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On December 14, 2026, Rakuten's page for Marriott showed 3% cash back (3 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the same on all 19 days we read it since Nov 26). BeFrugal's page for Marriott showed 8% cash back the same morning.
+On December 15, 2026, Rakuten's page for Marriott showed 3% cash back (3 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the same on all 20 days we read it since Nov 26). BeFrugal's page for Marriott showed 8% cash back the same morning.
 
-Yes. On Monday, December 7, 2026, Rakuten's Marriott.com page showed 3% cash back on bookings, the same as on every morning since November 26, paid on the room rate of a completed stay and capped at $100 per order. On November 26, 2026, it showed no "was" label. Rooms paid with points, member-only and negotiated rates, and hotels in Asia or Australia earn nothing.
+Yes. On Monday, December 14, 2026, Rakuten's Marriott.com page showed 3% cash back on bookings, the same as on every morning since November 26, paid on the room rate of a completed stay and capped at $100 per order. On November 26, 2026, it showed no "was" label. Rooms paid with points, member-only and negotiated rates, and hotels in Asia or Australia earn nothing.
 
 This page is information, not financial advice. Rates change daily, so check the store page on Rakuten on the day you book. For this morning's headline rate at other stores, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
@@ -80,7 +80,7 @@ Members with an eligible American Express card can take Membership Rewards point
 ## Quick answers
 
 **What rate does Rakuten pay at Marriott?**
-3% on December 7, 2026, the same as every morning since November 26. Rates change daily.
+3% on December 14, 2026, the same as every morning since November 26. Rates change daily.
 
 **Is there a limit on Marriott cash back?**
 Yes. The terms cap it at $100 per order, reached at a $3,333.33 room rate.

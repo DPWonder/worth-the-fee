@@ -1,13 +1,13 @@
 # Rakuten Ace Hardware cash back: does it work, and what is excluded?
 
 Source: https://itsworththefee.com/rakuten-ace-hardware-cash-back-how-it-works/
-Rate read from Rakuten: 2026-12-14
-Facts checked: 2026-12-07
+Rate read from Rakuten: 2026-12-15
+Facts checked: 2026-12-14
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On December 14, 2026, Rakuten's page for Ace Hardware showed 10% cash back (10 Membership Rewards points per dollar if your Rakuten account is set to Amex points; our 21 daily readings since Nov 24 range from up to 2% to 15%). BeFrugal's page for Ace Hardware showed up to 9% cash back the same morning.
+On December 15, 2026, Rakuten's page for Ace Hardware showed up to 2% cash back (up to 2 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the lowest of our 22 daily readings since Nov 24). BeFrugal's page for Ace Hardware showed up to 9% cash back the same morning.
 
-Yes. On Monday, December 7, 2026, Rakuten's Ace Hardware page showed up to 2% cash back, down from up to 6% on December 5 and 6. On November 25, 2026, it showed up to 6%, raised from a base of 2%: 6% on most items and 3% on snow equipment. Delivery and assembly charges and the purchase or redemption of gift cards earn nothing.
+Yes. On Monday, December 14, 2026, Rakuten's Ace Hardware page showed 10% cash back, after up to 6% on December 11 to 13 and up to 2% on December 7 to 10. On November 25, 2026, it showed up to 6%, raised from a base of 2%: 6% on most items and 3% on snow equipment. Delivery and assembly charges and the purchase or redemption of gift cards earn nothing.
 
 This page is information, not financial advice. Rates change daily, so check the store page on Rakuten on the day you buy. For this morning's headline rate at other stores, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
@@ -67,7 +67,7 @@ The page says cash back is added to the Rakuten account "in a few days". Payment
 ## Quick answers
 
 **What rate does Rakuten pay at Ace Hardware?**
-Up to 2% on December 7, 2026, down from up to 6% on December 5 and 6. On November 25 it was up to 6%, with snow equipment at 3%. Rates change daily.
+10% on December 14, 2026, up from up to 6% on December 11 to 13. On November 25 it was up to 6%, with snow equipment at 3%. Rates change daily.
 
 **Do delivery and assembly earn cash back?**
 No. Both are on the excluded list, along with gift cards.

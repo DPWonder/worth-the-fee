@@ -1,14 +1,14 @@
 # What is BeFrugal's cash back rate at Chewy today?
 
 Source: https://itsworththefee.com/befrugal-chewy-cash-back-today/
-Rates read: 2026-12-14
+Rates read: 2026-12-15
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On December 14, 2026, BeFrugal's Chewy page showed a headline rate of 6%; Rakuten's showed 2% the same morning.
+On December 15, 2026, BeFrugal's Chewy page showed a headline rate of 6%; Rakuten's showed 2% the same morning.
 
-## BeFrugal and Rakuten at Chewy on December 14, 2026
+## BeFrugal and Rakuten at Chewy on December 15, 2026
 
-| Site | Rate on Dec 14 | Rate on Dec 13 |
+| Site | Rate on Dec 15 | Rate on Dec 14 |
 |---|---|---|
 | BeFrugal | 6% | 6% |
 | Rakuten | 2% | 2% |
@@ -17,6 +17,7 @@ BeFrugal's headline rate was the higher of the two that morning, by 4 percentage
 
 ## Every BeFrugal reading on file for Chewy
 
+- 2026-12-15: 6%
 - 2026-12-14: 6%
 - 2026-12-13: 6%
 - 2026-12-12: 6%
@@ -40,13 +41,13 @@ How BeFrugal's sign-up bonus works: https://itsworththefee.com/befrugal-sign-up-
 ## Quick answers
 
 **How much cash back does BeFrugal show at Chewy today?**
-On December 14, 2026, BeFrugal's Chewy page showed a headline rate of 6%; Rakuten's showed 2% the same morning. A rate can change within a day, so the rate BeFrugal shows when you activate is the one that counts.
+On December 15, 2026, BeFrugal's Chewy page showed a headline rate of 6%; Rakuten's showed 2% the same morning. A rate can change within a day, so the rate BeFrugal shows when you activate is the one that counts.
 
 **Does BeFrugal or Rakuten show more cash back at Chewy today?**
-On December 14, 2026, BeFrugal's Chewy page showed 6% and Rakuten's showed 2%. BeFrugal's headline rate was the higher of the two that morning, by 4 percentage points.
+On December 15, 2026, BeFrugal's Chewy page showed 6% and Rakuten's showed 2%. BeFrugal's headline rate was the higher of the two that morning, by 4 percentage points.
 
 **Has BeFrugal's rate at Chewy changed since the reading before?**
-BeFrugal's headline rate at Chewy was 6% on December 13, 2026 and 6% on December 14, 2026. It did not change between those two readings. 14 daily readings are on file for this store.
+BeFrugal's headline rate at Chewy was 6% on December 14, 2026 and 6% on December 15, 2026. It did not change between those two readings. 15 daily readings are on file for this store.
 
 ## Sources
 

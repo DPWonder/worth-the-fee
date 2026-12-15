@@ -1,22 +1,24 @@
 # Which cash back site pays most at Norton today?
 
 Source: https://itsworththefee.com/which-cash-back-site-pays-most-at-norton/
-Rates read: 2026-12-14
+Rates read: 2026-12-15
 Publisher: Worth the Fee (independent; this page carries disclosed referral links)
 
-On December 14, 2026, Rakuten showed the highest headline rate at Norton, 80% against 25% on BeFrugal and 10% on Capital One Shopping.
+On December 15, 2026, of the two sites read that day, BeFrugal showed the higher headline rate at Norton, 25% against 20% on Rakuten. Capital One Shopping has not been read since December 14, 2026 and is not ranked.
 
-| Site | Norton, 2026-12-14 |
+| Site | Norton, 2026-12-15 |
 |---|---|
-| Rakuten | 80% |
+| Rakuten | 20% |
 | BeFrugal | 25% |
-| Capital One Shopping | 10% |
+| Capital One Shopping | Not read since December 14, 2026 |
+
+This site stopped reading Capital One Shopping's pages on December 15, 2026; its last readings are at https://itsworththefee.com/data/capital-one-shopping-rates.csv.
 
 This page is information, not financial advice.
 
 ## Which cash back site pays the most at Norton today?
 
-On December 14, 2026, Rakuten showed the highest headline rate at Norton, 80% against 25% on BeFrugal and 10% on Capital One Shopping.
+On December 15, 2026, of the two sites read that day, BeFrugal showed the higher headline rate at Norton, 25% against 20% on Rakuten. Capital One Shopping has not been read since December 14, 2026 and is not ranked.
 
 ## Do the three sites pay in the same form?
 
@@ -24,5 +26,5 @@ Rakuten pays cash back by check or PayPal, or as Amex or Bilt points. BeFrugal p
 
 ## Is the Norton rate the same on every item?
 
-Each site states its own exclusions on its Norton page, and a rate can change within a day. These are the headline rates read once on December 14, 2026; the rate a site shows when you activate is the one that counts.
+Each site states its own exclusions on its Norton page, and a rate can change within a day. These are the headline rates read once on December 15, 2026; the rate a site shows when you activate is the one that counts.
 

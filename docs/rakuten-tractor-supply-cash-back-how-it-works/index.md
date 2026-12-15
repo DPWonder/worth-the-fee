@@ -1,13 +1,13 @@
 # Rakuten Tractor Supply cash back: does it work, and what is excluded?
 
 Source: https://itsworththefee.com/rakuten-tractor-supply-cash-back-how-it-works/
-Rate read from Rakuten: 2026-12-14
-Facts checked: 2026-12-07
+Rate read from Rakuten: 2026-12-15
+Facts checked: 2026-12-14
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On December 14, 2026, Rakuten's page for Tractor Supply showed 1% cash back (1 Membership Rewards point per dollar if your Rakuten account is set to Amex points; the same on all 20 days we read it since Nov 25). BeFrugal's page for Tractor Supply showed 2% cash back the same morning.
+On December 15, 2026, Rakuten's page for Tractor Supply showed 1% cash back (1 Membership Rewards point per dollar if your Rakuten account is set to Amex points; the same on all 21 days we read it since Nov 25). BeFrugal's page for Tractor Supply showed 2% cash back the same morning.
 
-Yes. On Monday, December 7, 2026, Rakuten's Tractor Supply Company page showed 1% cash back, the same as on every morning since November 25, Black Friday and Cyber Monday included. The one exclusion listed is the redemption of gift cards, and using a coupon code not listed on Rakuten may void the cash back.
+Yes. On Monday, December 14, 2026, Rakuten's Tractor Supply Company page showed 1% cash back, the same as on every morning since November 25, Black Friday and Cyber Monday included. The one exclusion listed is the redemption of gift cards, and using a coupon code not listed on Rakuten may void the cash back.
 
 This page is information, not financial advice. Rates change daily, so check the store page on Rakuten on the day you buy. For this morning's headline rate at other stores, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
@@ -66,7 +66,7 @@ The page says cash back is added to the Rakuten account "in a few days". Payment
 ## Quick answers
 
 **What rate does Rakuten pay at Tractor Supply?**
-1% on December 7, 2026, the same as every morning since November 25. Rates change daily.
+1% on December 14, 2026, the same as every morning since November 25. Rates change daily.
 
 **What is excluded?**
 The terms list one exclusion: the redemption of gift cards.

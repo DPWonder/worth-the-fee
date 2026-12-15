@@ -1,13 +1,13 @@
 ---
 title: Rakuten Lululemon cash back: does it work, and what works instead?
 slug: rakuten-lululemon-cash-back-how-it-works
-description: Not on December 7, 2026: Rakuten's lululemon page read "No Cash Back", as on every morning since Nov 24. eGift cards from Giftcards.com showed 3% on Nov 24.
+description: Not on December 14, 2026: Rakuten's lululemon page read "No Cash Back", as on every morning since Nov 24. eGift cards from Giftcards.com showed 3% on Nov 24.
 topic: rakuten
 cta: rakuten
-checked: 2026-12-07
+checked: 2026-12-14
 ---
 
-Not today. On Monday, December 7, 2026, Rakuten's lululemon page read "No Cash Back", as it did on every morning this site read it since November 24, so a purchase at lululemon.com started from Rakuten earns nothing. On November 24, Rakuten showed 3% on lululemon eGift cards sold by Giftcards.com.
+Not today. On Monday, December 14, 2026, Rakuten's lululemon page read "No Cash Back", as it did on every morning this site read it since November 24, so a purchase at lululemon.com started from Rakuten earns nothing. On November 24, Rakuten showed 3% on lululemon eGift cards sold by Giftcards.com.
 
 This page is information, not financial advice. Store pages change daily, so check the store page on Rakuten on the day you buy. For this morning's headline rate at other stores, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
@@ -78,7 +78,7 @@ Lululemon did not appear in the part of Rakuten's in-store offer list that loade
 ## Quick answers
 
 **Does Rakuten give cash back at lululemon?**
-Not on December 7, 2026, nor on any morning since November 24. The store page read "No Cash Back". Check the page on the day you buy.
+Not on December 14, 2026, nor on any morning since November 24. The store page read "No Cash Back". Check the page on the day you buy.
 
 **Has Rakuten ever paid cash back at lululemon?**
 Yes. The Points Guy listed 15% on Black Friday 2025. No rate is promised for 2026.

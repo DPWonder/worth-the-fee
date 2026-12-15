@@ -1,22 +1,24 @@
 # Which cash back site pays most at Dick's Sporting Goods today?
 
 Source: https://itsworththefee.com/which-cash-back-site-pays-most-at-dicks-sporting-goods/
-Rates read: 2026-12-14
+Rates read: 2026-12-15
 Publisher: Worth the Fee (independent; this page carries disclosed referral links)
 
-On December 14, 2026, BeFrugal showed the highest headline rate at Dick's Sporting Goods, up to 7% against 2% on Rakuten and up to 1% on Capital One Shopping.
+On December 15, 2026, of the two sites read that day, BeFrugal showed the higher headline rate at Dick's Sporting Goods, up to 7% against up to 2% on Rakuten. Capital One Shopping has not been read since December 14, 2026 and is not ranked.
 
-| Site | Dick's Sporting Goods, 2026-12-14 |
+| Site | Dick's Sporting Goods, 2026-12-15 |
 |---|---|
-| Rakuten | 2% |
+| Rakuten | Up to 2% |
 | BeFrugal | Up to 7% |
-| Capital One Shopping | Up to 1% |
+| Capital One Shopping | Not read since December 14, 2026 |
+
+This site stopped reading Capital One Shopping's pages on December 15, 2026; its last readings are at https://itsworththefee.com/data/capital-one-shopping-rates.csv.
 
 This page is information, not financial advice.
 
 ## Which cash back site pays the most at Dick's Sporting Goods today?
 
-On December 14, 2026, BeFrugal showed the highest headline rate at Dick's Sporting Goods, up to 7% against 2% on Rakuten and up to 1% on Capital One Shopping.
+On December 15, 2026, of the two sites read that day, BeFrugal showed the higher headline rate at Dick's Sporting Goods, up to 7% against up to 2% on Rakuten. Capital One Shopping has not been read since December 14, 2026 and is not ranked.
 
 ## Do the three sites pay in the same form?
 
@@ -24,5 +26,5 @@ Rakuten pays cash back by check or PayPal, or as Amex or Bilt points. BeFrugal p
 
 ## Is the Dick's Sporting Goods rate the same on every item?
 
-Each site states its own exclusions on its Dick's Sporting Goods page, and a rate can change within a day. These are the headline rates read once on December 14, 2026; the rate a site shows when you activate is the one that counts.
+Each site states its own exclusions on its Dick's Sporting Goods page, and a rate can change within a day. These are the headline rates read once on December 15, 2026; the rate a site shows when you activate is the one that counts.
 

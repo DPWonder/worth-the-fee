@@ -1,22 +1,24 @@
 # Which cash back site pays most at GameStop today?
 
 Source: https://itsworththefee.com/which-cash-back-site-pays-most-at-gamestop/
-Rates read: 2026-12-14
+Rates read: 2026-12-15
 Publisher: Worth the Fee (independent; this page carries disclosed referral links)
 
-On December 14, 2026, BeFrugal showed the highest headline rate at GameStop, 6% against no cash back on Rakuten. Capital One Shopping showed a dollar amount (Up to $2.50), which is listed and not ranked.
+On December 15, 2026, of the two sites read that day, BeFrugal showed the higher headline rate at GameStop, 6% against no cash back on Rakuten. Capital One Shopping has not been read since December 14, 2026 and is not ranked.
 
-| Site | GameStop, 2026-12-14 |
+| Site | GameStop, 2026-12-15 |
 |---|---|
 | Rakuten | No cash back |
 | BeFrugal | 6% |
-| Capital One Shopping | Up to $2.50 |
+| Capital One Shopping | Not read since December 14, 2026 |
+
+This site stopped reading Capital One Shopping's pages on December 15, 2026; its last readings are at https://itsworththefee.com/data/capital-one-shopping-rates.csv.
 
 This page is information, not financial advice.
 
 ## Which cash back site pays the most at GameStop today?
 
-On December 14, 2026, BeFrugal showed the highest headline rate at GameStop, 6% against no cash back on Rakuten. Capital One Shopping showed a dollar amount (Up to $2.50), which is listed and not ranked.
+On December 15, 2026, of the two sites read that day, BeFrugal showed the higher headline rate at GameStop, 6% against no cash back on Rakuten. Capital One Shopping has not been read since December 14, 2026 and is not ranked.
 
 ## Do the three sites pay in the same form?
 
@@ -24,5 +26,5 @@ Rakuten pays cash back by check or PayPal, or as Amex or Bilt points. BeFrugal p
 
 ## Is the GameStop rate the same on every item?
 
-Each site states its own exclusions on its GameStop page, and a rate can change within a day. These are the headline rates read once on December 14, 2026; the rate a site shows when you activate is the one that counts.
+Each site states its own exclusions on its GameStop page, and a rate can change within a day. These are the headline rates read once on December 15, 2026; the rate a site shows when you activate is the one that counts.
 

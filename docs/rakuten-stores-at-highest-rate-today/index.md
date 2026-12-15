@@ -1,263 +1,266 @@
 # Stores at their highest Rakuten rate today, December 2026
 
 Source: https://itsworththefee.com/rakuten-stores-at-highest-rate-today/
-Rates read: 2026-12-14
+Rates read: 2026-12-15
 Publisher: Worth the Fee (independent; this page ends with a disclosed referral link)
 
-On December 14, 2026, 118 of 489 stores we read daily showed their highest Rakuten rate since Nov 24, 127 were below it and 244 never moved. "Highest" means the highest of our own daily readings since November 24, 2026, not the highest ever.
+On December 15, 2026, 21 of 489 stores we read daily showed their highest Rakuten rate since Nov 24, 227 were below it and 241 never moved. "Highest" means the highest of our own daily readings since November 24, 2026, not the highest ever.
 
-## At their highest reading on December 14, 2026
+## At their highest reading on December 15, 2026
 
 | Store | Rate | Lowest reading |
 |---|---|---|
 | NordVPN | 100% | 20% |
 | McAfee | 95% | 30% |
-| Norton | 80% | 20% |
-| FTD | 20% | 15% |
-| ProFlowers | 20% | 15% |
-| Bergdorf Goodman | Up to 15% | 2% |
-| Stanley | 15% | 2% |
-| Sixt | 12% | 4% |
-| Aeropostale | 10% | 4% |
-| All-Clad | 10% | 3% |
-| Altra | 10% | 2% |
-| American Eagle | 10% | 2% |
-| Asics | 10% | 3% |
-| At Home | 10% | 2% |
-| Athleta | 10% | 2% |
+| 1-800-Flowers | 15% | 2% |
 | Bass Pro Shops | 10% | 3% |
-| BaubleBar | 10% | 2.5% |
-| Benefit Cosmetics | 10% | 2% |
 | Birkenstock | 10% | 2% |
 | Bobbi Brown | 10% | 2% |
-| Bombas | 10% | 2% |
-| Bonobos | 10% | 2% |
-| Brooklinen | 10% | 2% |
-| Brooks Running | 10% | 2% |
-| Cabela's | 10% | 3% |
-| Calvin Klein | 10% | 2% |
-| Canon | 10% | Up to 2.5% |
 | Carhartt | 10% | 2% |
-| Chico's | 10% | 2% |
-| Cricut | 10% | 2% |
-| Design Within Reach | 10% | 2% |
-| Diesel | 10% | 2.5% |
-| Dooney & Bourke | 10% | 2.5% |
-| Dr. Martens | 10% | 2% |
-| Duluth Trading | 10% | 2% |
-| e.l.f. Cosmetics | 10% | 5% |
-| Eileen Fisher | 10% | 2% |
-| EyeBuyDirect | Up to 10% | Up to 5% |
-| Fenty Beauty | 10% | 2% |
-| Gap Factory | 10% | 2% |
-| GlassesUSA | 10% | 2.5% |
-| Godiva | 10% | 2.5% |
-| Hanes | 10% | 3% |
-| Harry & David | 10% | 2.5% |
-| Helly Hansen | 10% | 2.5% |
-| Helzberg Diamonds | 10% | 2% |
-| Hey Dude | 10% | 3% |
-| Hibbett | 10% | 2% |
 | Hugo Boss | 10% | 4% |
-| Hydro Flask | 10% | 3% |
-| iRobot | 10% | 2% |
-| Janie and Jack | 10% | 2% |
-| Jared | 10% | 2% |
-| JBL | 10% | 2% |
-| Kay Jewelers | 10% | 2% |
-| Kendra Scott | 10% | 3% |
-| Keurig | 10% | 2% |
-| Kids Foot Locker | 10% | 3% |
-| KitchenAid | 10% | 3% |
-| L'Occitane | 10% | 4% |
-| La-Z-Boy | 10% | 2% |
 | LG | 10% | 5% |
-| Life is Good | 10% | 2% |
 | Lucky Brand | 10% | 2% |
 | Marc Jacobs | 10% | 2% |
-| Maui Jim | 10% | 7.5% |
 | Maurices | 10% | 2% |
-| Merrell | 10% | 3% |
-| Michael Kors Outlet | 10% | 2% |
 | NARS | 10% | 2% |
 | Nautica | 10% | 2% |
-| Nike | 10% | 2% |
-| Nine West | 10% | 2% |
-| NYX Cosmetics | 10% | 4% |
-| Oriental Trading | 10% | 2% |
 | Origins | 10% | 2% |
-| OtterBox | 10% | 3% |
-| PacSun | 10% | 2% |
-| Pandora | 10% | 2% |
-| PGA Tour Superstore | 10% | 2% |
-| PlayStation Direct | 10% | 1% |
-| prAna | 10% | 2% |
-| Princess Polly | 10% | 2% |
 | Rack Room Shoes | 10% | 2% |
-| Rent the Runway | 10% | 3.5% |
-| Saatva | 10% | 2% |
-| Sally Beauty | 10% | 2% |
-| Salomon | 10% | 3% |
-| Sam Edelman | 10% | 3% |
-| Samsonite | 10% | 2.5% |
-| SanDisk | 10% | 2.5% |
-| SharkNinja | 10% | 2% |
-| Sharper Image | 10% | None |
-| Shipt | Up to 10% | Up to 5% |
-| Sleep Number | 10% | 2% |
-| Snapfish | 10% | 2% |
-| Soma | 10% | 2% |
-| Spanx | 10% | 2% |
-| Sur La Table | 10% | 2% |
-| Swarovski | 10% | 2% |
-| Talbots | 10% | 2% |
-| ThriftBooks | 10% | 2% |
-| Udemy | 10% | 5% |
 | UNTUCKit | 10% | 2.5% |
-| Vineyard Vines | 10% | 2% |
-| Vionic | 10% | 2% |
-| Vitamix | 10% | 4.5% |
-| Vivid Seats | 10% | 2% |
-| White House Black Market | 10% | 2% |
-| Wrangler | 10% | 2% |
-| Zenni Optical | 10% | 2% |
-| Booking.com | Up to 8% | Up to 5% |
-| Agoda | 6% | 3% |
+| Patagonia | 7% | 5% |
 | Arc'teryx | 5% | 2% |
 | Avis | 5% | 2.5% |
-| Away | 5% | 2% |
 | Budget | 5% | 2.5% |
-| Best Western | 4% | 2% |
 
 ## Below their highest reading
 
 | Store | Rate | Highest reading (last seen) |
 |---|---|---|
-| AliExpress | 15% | 18% (Dec 10) |
-| Dyson | 15% | 20% (Dec 13) |
-| Kate Spade | 15% | 20% (Dec 1) |
+| Norton | 20% | 80% (Dec 14) |
+| FTD | 15% | 20% (Dec 14) |
 | Neiman Marcus | Up to 15% | Up to 20% (Dec 2) |
-| Skechers | 15% | 25% (Dec 12) |
-| Stuart Weitzman | 15% | 20% (Dec 2) |
-| 1-800-PetMeds | 10% | 15% (Dec 13) |
-| Ace Hardware | 10% | 15% (Nov 30) |
-| Adidas | Up to 10% | Up to 15% (Nov 30) |
-| Backcountry | 10% | 15% (Nov 30) |
-| Belk | 10% | 15% (Nov 30) |
-| Bloomingdale's | 10% | 15% (Nov 30) |
+| ProFlowers | 15% | 20% (Dec 14) |
+| Bloomingdale's | Up to 10% | 15% (Nov 30) |
 | Bluemercury | 10% | 15% (Nov 30) |
-| Brooks Brothers | 10% | 15% (Nov 30) |
-| Carter's | 10% | 20% (Nov 30) |
-| Champs Sports | 10% | 15% (Nov 30) |
-| Clinique | 10% | 15% (Nov 30) |
-| Cole Haan | 10% | 15% (Nov 30) |
-| Crate & Barrel | Up to 10% | Up to 15% (Nov 30) |
-| Crocs | 10% | 15% (Nov 30) |
 | Dermstore | 10% | 20% (Nov 30) |
-| Disney Store | 10% | 15% (Nov 30) |
-| DSW | 10% | 15% (Nov 30) |
-| Eddie Bauer | 10% | 15% (Nov 30) |
-| Estee Lauder | 10% | 15% (Nov 30) |
-| Expedia | Up to 10% | Up to 15% (Nov 30) |
-| Finish Line | 10% | 15% (Nov 30) |
-| Foot Locker | 10% | 15% (Nov 30) |
-| Gap | 10% | 15% (Nov 30) |
-| Glossier | 10% | 15% (Nov 30) |
-| GNC | 10% | 15% (Nov 30) |
-| Groupon | 10% | 15% (Nov 30) |
-| Hoka | 10% | 15% (Nov 30) |
-| Hollister | 10% | 15% (Nov 30) |
-| Hotels.com | Up to 10% | Up to 15% (Nov 30) |
-| HSN | 10% | 15% (Nov 30) |
+| Dyson | 10% | 20% (Dec 13) |
 | iHerb | 10% | 20% (Dec 6) |
-| IHG | 10% | 15% (Nov 30) |
-| JD Sports | 10% | 15% (Nov 30) |
-| Journeys | 10% | 15% (Nov 30) |
-| Kiehl's | 10% | 15% (Nov 30) |
-| L.L.Bean | 10% | 15% (Nov 30) |
-| Lands' End | 10% | 18% (Dec 11) |
-| LEGO | Up to 10% | Up to 20% (Dec 4) |
-| Lenovo | 10% | 15% (Nov 30) |
 | LensCrafters | 10% | 15% (Nov 30) |
-| Levi's | 10% | 15% (Nov 30) |
-| Loft | 10% | 15% (Nov 30) |
 | MAC Cosmetics | 10% | 15% (Nov 30) |
-| Macy's | 10% | 15% (Nov 30) |
-| Mattress Firm | Up to 10% | Up to 12% (Dec 13) |
-| Men's Wearhouse | 10% | 20% (Nov 30) |
-| Meta | 10% | 20% (Dec 9) |
-| Michael Kors | 10% | 15% (Nov 30) |
 | Mixbook | 10% | 12% (Dec 13) |
-| New Balance | 10% | 15% (Nov 30) |
-| Oakley | Up to 10% | Up to 25% (Nov 30) |
-| Office Depot | Up to 10% | Up to 15% (Nov 30) |
-| Omaha Steaks | 10% | 20% (Dec 13) |
-| Petco | 10% | 25% (Nov 28) |
-| Puma | 10% | 15% (Nov 30) |
-| QVC | 10% | 15% (Nov 30) |
-| Ray-Ban | Up to 10% | Up to 25% (Nov 30) |
-| Saks Fifth Avenue | 10% | 15% (Nov 30) |
-| Sam's Club | 10% | Up to 15% (Nov 30) |
-| Shein | 10% | 15% (Nov 30) |
-| Solo Stove | 10% | 10.5% (Dec 13) |
-| Staples | Up to 10% | Up to 15% (Nov 30) |
-| Steve Madden | 10% | 15% (Nov 30) |
-| Sunglass Hut | Up to 10% | Up to 15% (Nov 30) |
-| Tarte | 10% | 15% (Nov 30) |
-| The North Face | 10% | 15% (Nov 30) |
-| Timberland | 10% | 15% (Nov 30) |
-| Torrid | 10% | 15% (Nov 30) |
-| Tory Burch | 10% | 15% (Nov 30) |
-| UGG | 10% | 15% (Nov 30) |
-| Ulta | 10% | 15% (Nov 30) |
-| Under Armour | 10% | 20% (Dec 3) |
 | Viator | 10% | 15% (Nov 30) |
-| Vistaprint | 10% | 15% (Nov 30) |
-| Vrbo | Up to 10% | Up to 15% (Nov 30) |
-| Walgreens | 10% | 15% (Nov 30) |
-| Woot | Up to 10% | Up to 12% (Dec 6) |
-| Zales | 10% | 15% (Nov 30) |
-| Zappos | 10% | 12% (Nov 30) |
+| Vitamix | 9% | 10% (Dec 14) |
+| Finish Line | 8% | 15% (Nov 30) |
+| Omaha Steaks | 8% | 20% (Dec 13) |
 | Priceline | Up to 8% | Up to 10% (Dec 1) |
+| Ray-Ban | Up to 8% | Up to 25% (Nov 30) |
+| Sunglass Hut | Up to 8% | Up to 15% (Nov 30) |
 | Best Buy | Up to 7.5% | Up to 8% (Nov 24) |
+| LEGO | Up to 7.5% | Up to 20% (Dec 4) |
+| Maui Jim | 7.5% | 10% (Dec 14) |
+| Solo Stove | 7% | 10.5% (Dec 13) |
+| 1-800-PetMeds | 6% | 15% (Dec 13) |
+| Booking.com | Up to 6% | Up to 8% (Dec 14) |
+| Macy's | 6% | 15% (Nov 30) |
+| Nike | 6% | 10% (Dec 14) |
+| Shein | 6% | 15% (Nov 30) |
+| Woot | Up to 6% | Up to 12% (Dec 6) |
+| Agoda | 5% | 6% (Dec 14) |
 | Brilliant Earth | Up to 5% | Up to 10% (Dec 2) |
+| Dooney & Bourke | 5% | 10% (Dec 14) |
+| e.l.f. Cosmetics | 5% | 10% (Dec 14) |
+| EyeBuyDirect | Up to 5% | Up to 10% (Dec 14) |
+| Godiva | 5% | 10% (Dec 14) |
+| IHG | Up to 5% | 15% (Nov 30) |
 | Nectar | 5% | 10% (Dec 7) |
+| Shipt | Up to 5% | Up to 10% (Dec 14) |
+| StubHub | 5% | 7% (Nov 25) |
+| Udemy | 5% | 10% (Dec 14) |
+| Adidas | Up to 4% | Up to 15% (Nov 30) |
+| Aeropostale | 4% | 10% (Dec 14) |
 | Aldo | 4% | 5% (Dec 7) |
+| AliExpress | 4% | 18% (Dec 10) |
+| Calvin Klein | 4% | 10% (Dec 14) |
+| Carter's | 4% | 20% (Nov 30) |
+| CB2 | Up to 4% | Up to 6% (Dec 13) |
+| Crate & Barrel | Up to 4% | Up to 15% (Nov 30) |
+| Cricut | 4% | 10% (Dec 14) |
+| Eileen Fisher | 4% | 10% (Dec 14) |
+| Helzberg Diamonds | 4% | 10% (Dec 14) |
+| J.Jill | 4% | 10% (Dec 7) |
+| Jared | 4% | 10% (Dec 14) |
+| Kay Jewelers | 4% | 10% (Dec 14) |
+| L'Occitane | 4% | 10% (Dec 14) |
+| Mattress Firm | Up to 4% | Up to 12% (Dec 13) |
+| Meta | 4% | 20% (Dec 9) |
+| NYX Cosmetics | 4% | 10% (Dec 14) |
+| Oakley | Up to 4% | Up to 25% (Nov 30) |
 | Philips Home Appliances | 4% | 6% (Dec 5) |
+| SharkNinja | 4% | 10% (Dec 14) |
+| Sixt | 4% | 12% (Dec 14) |
+| Snapfish | 4% | 10% (Dec 14) |
+| Soma | 4% | 10% (Dec 14) |
+| Staples | Up to 4% | Up to 15% (Nov 30) |
+| Stuart Weitzman | 4% | 20% (Dec 2) |
+| Tarte | 4% | 15% (Nov 30) |
+| Under Armour | 4% | 20% (Dec 3) |
+| Vistaprint | 4% | 15% (Nov 30) |
+| Rent the Runway | 3.5% | 10% (Dec 14) |
+| All-Clad | 3% | 10% (Dec 14) |
+| Asics | 3% | 10% (Dec 14) |
+| Backcountry | 3% | 15% (Nov 30) |
+| Cabela's | 3% | 10% (Dec 14) |
 | Casper | 3% | 4% (Dec 4) |
+| Champs Sports | 3% | 15% (Nov 30) |
+| Crocs | 3% | 15% (Nov 30) |
 | CVS | 3% | 12% (Nov 29) |
+| Estee Lauder | 3% | 15% (Nov 30) |
+| Expedia | Up to 3% | Up to 15% (Nov 30) |
+| Foot Locker | 3% | 15% (Nov 30) |
+| Hanes | 3% | 10% (Dec 14) |
+| Hey Dude | 3% | 10% (Dec 14) |
+| Hoka | 3% | 15% (Nov 30) |
+| Hotels.com | Up to 3% | Up to 15% (Nov 30) |
+| Hydro Flask | 3% | 10% (Dec 14) |
+| JD Sports | 3% | 15% (Nov 30) |
+| Journeys | 3% | 15% (Nov 30) |
+| Kendra Scott | 3% | 10% (Dec 14) |
+| Kids Foot Locker | 3% | 10% (Dec 14) |
+| KitchenAid | 3% | 10% (Dec 14) |
+| Merrell | 3% | 10% (Dec 14) |
+| New Balance | 3% | 15% (Nov 30) |
+| OtterBox | 3% | 10% (Dec 14) |
+| Puma | 3% | 15% (Nov 30) |
 | Ross-Simons | 3% | 5% (Dec 4) |
+| Salomon | 3% | 10% (Dec 14) |
+| Sam Edelman | 3% | 10% (Dec 14) |
 | Samsung | Up to 3% | Up to 6% (Dec 6) |
-| 1-800-Flowers | 2% | 5% (Dec 3) |
+| Sharper Image | 3% | 10% (Dec 14) |
+| Skechers | 3% | 25% (Dec 12) |
+| Vrbo | 3% | Up to 15% (Nov 30) |
+| BaubleBar | 2.5% | 10% (Dec 14) |
+| Canon | Up to 2.5% | 10% (Dec 14) |
+| Diesel | 2.5% | 10% (Dec 14) |
+| GlassesUSA | 2.5% | 10% (Dec 14) |
+| Glossier | 2.5% | 15% (Nov 30) |
+| Harry & David | 2.5% | 10% (Dec 14) |
+| Helly Hansen | 2.5% | 10% (Dec 14) |
+| Men's Wearhouse | 2.5% | 20% (Nov 30) |
+| Samsonite | 2.5% | 10% (Dec 14) |
+| SanDisk | 2.5% | 10% (Dec 14) |
 | Academy Sports | 2% | 15% (Nov 30) |
+| Ace Hardware | Up to 2% | 15% (Nov 30) |
+| Allen Edmonds | 2% | 5% (Dec 14) |
+| Altra | 2% | 10% (Dec 14) |
+| American Eagle | 2% | 10% (Dec 14) |
 | Ashley | 2% | 3% (Dec 1) |
+| At Home | 2% | 10% (Dec 14) |
+| Athleta | 2% | 10% (Dec 14) |
+| Away | 2% | 5% (Dec 14) |
 | Banana Republic | 2% | 12% (Nov 27) |
-| CB2 | Up to 2% | Up to 6% (Dec 13) |
+| Belk | 2% | 15% (Nov 30) |
+| Benefit Cosmetics | 2% | 10% (Dec 14) |
+| Bergdorf Goodman | 2% | Up to 15% (Dec 14) |
+| Best Western | 2% | 4% (Dec 14) |
+| Bombas | 2% | 10% (Dec 14) |
+| Bonobos | 2% | 10% (Dec 14) |
+| Brooklinen | 2% | 10% (Dec 14) |
+| Brooks Brothers | 2% | 15% (Nov 30) |
+| Brooks Running | 2% | 10% (Dec 14) |
 | Chewy | 2% | 15% (Nov 30) |
+| Chico's | 2% | 10% (Dec 14) |
+| Clinique | 2% | 15% (Nov 30) |
+| Cole Haan | 2% | 15% (Nov 30) |
 | Columbia | 2% | 22% (Dec 5) |
-| Dick's Sporting Goods | 2% | 12% (Nov 27) |
+| Design Within Reach | 2% | 10% (Dec 14) |
+| Dick's Sporting Goods | Up to 2% | 12% (Nov 27) |
+| Disney Store | 2% | 15% (Nov 30) |
 | DKNY | 2% | 7.5% (Dec 5) |
 | Dollar Tree | 2% | 3.5% (Dec 4) |
+| Dr. Martens | 2% | 10% (Dec 14) |
+| DSW | 2% | 15% (Nov 30) |
+| Duluth Trading | 2% | 10% (Dec 14) |
+| Eddie Bauer | 2% | 15% (Nov 30) |
+| Fenty Beauty | 2% | 10% (Dec 14) |
+| Gap | 2% | 15% (Nov 30) |
+| Gap Factory | 2% | 10% (Dec 14) |
+| GNC | 2% | 15% (Nov 30) |
 | Golf Galaxy | 2% | 10% (Dec 4) |
+| Groupon | 2% | 15% (Nov 30) |
 | H&M | 2% | 6% (Nov 30) |
+| Hibbett | 2% | 10% (Dec 14) |
+| Hollister | 2% | 15% (Nov 30) |
+| HSN | 2% | 15% (Nov 30) |
+| iRobot | 2% | 10% (Dec 14) |
 | J.Crew | 2% | 10% (Nov 24) |
-| J.Jill | 2% | 10% (Dec 7) |
+| Janie and Jack | 2% | 10% (Dec 14) |
+| JBL | 2% | 10% (Dec 14) |
+| Kate Spade | 2% | 20% (Dec 1) |
+| Keurig | 2% | 10% (Dec 14) |
+| Kiehl's | 2% | 15% (Nov 30) |
+| L.L.Bean | 2% | 15% (Nov 30) |
+| La-Z-Boy | 2% | 10% (Dec 14) |
+| Lands' End | 2% | 18% (Dec 11) |
 | Lane Bryant | 2% | 15% (Nov 30) |
+| Lenovo | 2% | 15% (Nov 30) |
+| Levi's | 2% | 15% (Nov 30) |
+| Life is Good | 2% | 10% (Dec 14) |
+| Loft | 2% | 15% (Nov 30) |
 | Logitech | 2% | 5% (Nov 30) |
 | Mango | 2% | 10% (Dec 7) |
+| Michael Kors | 2% | 15% (Nov 30) |
+| Michael Kors Outlet | 2% | 10% (Dec 14) |
 | Minted | 2% | 10% (Dec 7) |
+| Naturalizer | 2% | 3% (Dec 14) |
+| Nine West | 2% | 10% (Dec 14) |
+| Office Depot | 2% | Up to 15% (Nov 30) |
 | Old Navy | 2% | 15% (Nov 30) |
+| Oriental Trading | 2% | 10% (Dec 14) |
 | P.C. Richard & Son | 2% | 6% (Dec 6) |
+| PacSun | 2% | 10% (Dec 14) |
+| Pandora | 2% | 10% (Dec 14) |
+| Petco | 2% | 25% (Nov 28) |
 | PetSmart | 2% | 20% (Nov 30) |
+| PGA Tour Superstore | 2% | 10% (Dec 14) |
+| prAna | 2% | 10% (Dec 14) |
+| Princess Polly | 2% | 10% (Dec 14) |
+| QVC | 2% | 15% (Nov 30) |
 | Rothy's | 2% | 5% (Dec 5) |
+| Saatva | 2% | 10% (Dec 14) |
+| Saks Fifth Avenue | 2% | 15% (Nov 30) |
+| Sally Beauty | 2% | 10% (Dec 14) |
 | Sephora | 2% | 8% (Nov 30) |
 | Shutterfly | 2% | 4% (Dec 10) |
+| Sleep Number | 2% | 10% (Dec 14) |
 | Sonos | 2% | 12% (Nov 29) |
+| Spanx | 2% | 10% (Dec 14) |
 | Sperry | 2% | 4% (Dec 3) |
-| StubHub | 2% | 7% (Nov 25) |
+| Stanley | 2% | 15% (Dec 14) |
+| Steve Madden | 2% | 15% (Nov 30) |
+| Sur La Table | 2% | 10% (Dec 14) |
+| Swarovski | 2% | 10% (Dec 14) |
+| Talbots | 2% | 10% (Dec 14) |
+| The North Face | 2% | 15% (Nov 30) |
+| ThriftBooks | 2% | 10% (Dec 14) |
+| Timberland | 2% | 15% (Nov 30) |
 | Tommy Bahama | 2% | 6% (Dec 6) |
+| Torrid | 2% | 15% (Nov 30) |
+| Tory Burch | 2% | 15% (Nov 30) |
 | True Religion | 2% | 4% (Dec 3) |
+| UGG | 2% | 15% (Nov 30) |
+| Ulta | 2% | 15% (Nov 30) |
+| Vineyard Vines | 2% | 10% (Dec 14) |
+| Vionic | 2% | 10% (Dec 14) |
+| Vivid Seats | 2% | 10% (Dec 14) |
+| Walgreens | 2% | 15% (Nov 30) |
+| White House Black Market | 2% | 10% (Dec 14) |
+| Wrangler | 2% | 10% (Dec 14) |
+| Zales | 2% | 15% (Nov 30) |
+| Zappos | 2% | 12% (Nov 30) |
+| Zenni Optical | 2% | 10% (Dec 14) |
 | Lowe's | 1% | Up to 8% (Nov 30) |
+| PlayStation Direct | 1% | 10% (Dec 14) |
+| Sam's Club | 1% | Up to 15% (Nov 30) |
 | Sweetwater | 1% | 2% (Dec 4) |
 | Clarks | None | 2% (Dec 3) |
 
@@ -269,10 +272,8 @@ On December 14, 2026, 118 of 489 stores we read daily showed their highest Rakut
 | Blue Apron | 20% |
 | DreamCloud | 6% |
 | Florsheim | 6% |
-| Allen Edmonds | 5% |
 | ModCloth | 5% |
 | Mountain Hardwear | 5% |
-| Patagonia | 5% |
 | Trip.com | Up to 5% |
 | TurboTax | 5% |
 | 1-800 Contacts | 4% |
@@ -295,7 +296,6 @@ On December 14, 2026, 118 of 489 stores we read daily showed their highest Rakut
 | HP | Up to 3% |
 | Leesa | 3% |
 | Marriott | 3% |
-| Naturalizer | 3% |
 | Netgear | 3% |
 | Orbitz | Up to 3% |
 | Tempur-Pedic | 3% |

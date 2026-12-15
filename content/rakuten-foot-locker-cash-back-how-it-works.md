@@ -1,13 +1,13 @@
 ---
 title: Rakuten Foot Locker cash back: does it work, and what is excluded?
 slug: rakuten-foot-locker-cash-back-how-it-works
-description: Rakuten's Foot Locker page showed 6% on December 8, 2026, down from 10% on December 7. Jordan Retro, New Balance 550 and several Nike lines earn nothing.
+description: 10% on December 14, 2026, up from 9% on Dec 11 to 13. Jordan Retro, New Balance 550 and several Nike lines earn nothing.
 topic: rakuten
 cta: rakuten
-checked: 2026-12-08
+checked: 2026-12-14
 ---
 
-Yes, Rakuten pays cash back at Foot Locker. On Tuesday, December 8, 2026, Rakuten's Foot Locker page showed 6% cash back, down from 10% on December 7. On November 25, 2026, it showed 9%, marked "was 3%". Jordan Retro, the New Balance 550 and five named Nike lines earn nothing, and neither do gift cards or orders with five or more of the same item.
+Yes, Rakuten pays cash back at Foot Locker. On Monday, December 14, 2026, Rakuten's Foot Locker page showed 10% cash back, after 9% on December 11 to 13 and 10% on December 10. On November 25, 2026, it showed 9%, marked "was 3%". Jordan Retro, the New Balance 550 and five named Nike lines earn nothing, and neither do gift cards or orders with five or more of the same item.
 
 This page is information, not financial advice. Rates change daily, so check the store page on Rakuten on the day you buy. For this morning's headline rate at other stores, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
@@ -88,7 +88,7 @@ The page says cash back is added within one week, after the order is confirmed a
 ## Quick answers
 
 **What rate does Rakuten pay at Foot Locker?**
-6% on December 8, 2026, down from 10% on December 7. It was 9% on November 25, shown as raised from 3%. Rates change daily.
+10% on December 14, 2026, up from 9% on December 11 to 13. It was 9% on November 25, shown as raised from 3%. Rates change daily.
 
 **Do Jordan Retro shoes earn cash back?**
 No. Jordan Retro is on the excluded list, with the New Balance 550 and five Nike lines.

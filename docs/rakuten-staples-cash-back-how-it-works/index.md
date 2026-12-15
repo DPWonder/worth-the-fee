@@ -1,13 +1,13 @@
 # Rakuten Staples cash back: does it work, and what is excluded?
 
 Source: https://itsworththefee.com/rakuten-staples-cash-back-how-it-works/
-Rate read from Rakuten: 2026-12-14
-Facts checked: 2026-12-07
+Rate read from Rakuten: 2026-12-15
+Facts checked: 2026-12-14
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On December 14, 2026, Rakuten's page for Staples showed up to 10% cash back (up to 10 Membership Rewards points per dollar if your Rakuten account is set to Amex points; our 21 daily readings since Nov 24 range from 2% to up to 15%). BeFrugal's page for Staples showed 9% cash back the same morning.
+On December 15, 2026, Rakuten's page for Staples showed up to 4% cash back (up to 4 Membership Rewards points per dollar if your Rakuten account is set to Amex points; our 22 daily readings since Nov 24 range from 2% to up to 15%). BeFrugal's page for Staples showed 9% cash back the same morning.
 
-Yes, Rakuten pays cash back at Staples. On December 7, 2026, Rakuten's Staples page showed 2% cash back, the same on all other items, ink and toner, and tech; on November 25, 2026, it showed up to 6%. Computers, laptops, desktops, tablets, HP printers, e-readers and gift cards earn nothing.
+Yes, Rakuten pays cash back at Staples. On Monday, December 14, 2026, Rakuten's Staples page showed up to 10% cash back, after 2% on December 2 to 13 and up to 10% on December 1. Computers, laptops, desktops, tablets, HP printers, e-readers and gift cards earn nothing.
 
 This page is information, not financial advice. Rates change daily, so check the store page on Rakuten on the day you buy. For this morning's headline rate at other stores, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
@@ -81,7 +81,7 @@ The posting line says cash back is added to the Rakuten account "in a few days".
 ## Quick answers
 
 **What rate does Rakuten pay at Staples?**
-2% on December 7, 2026, on all items including ink, toner and tech. It was up to 6% on November 25. Rates change daily.
+Up to 10% on December 14, 2026, up from 2% on December 2 to 13. It was up to 6% on November 25. Rates change daily.
 
 **Do laptops and tablets earn cash back at Staples?**
 No. Computers, laptops, desktops, tablets, iPads, e-readers and HP printers are on the excluded list.

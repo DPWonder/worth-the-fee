@@ -1,15 +1,16 @@
-# Is Rakuten having a sale today? Rakuten sale December 14, 2026: 10% Cash Back stores
+# Is Rakuten having a sale today? Rakuten sale December 15, 2026: Discover stores with 10% Cash Back
 
 Source: https://itsworththefee.com/is-rakuten-having-a-sale-today/
-Promotions page read: 2026-12-14
+Promotions page read: 2026-12-15
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-172 stores showed a higher rate than the day before: NordVPN (20% to 100%), McAfee (70% to 95%), Bergdorf Goodman (2% to up to 15%), Neiman Marcus (2% to up to 15%) and 168 more. On December 14, 2026, Rakuten's own promotions page is headed "10% Cash Back stores" and counts "600+ Stores", with no end date stated. The heading does not use the words double cash back. Of the 502 stores this site read that morning, 198 (39%) showed 10% cash back or more and 15 (3%) showed 15% or more, against an average of 7% and 2% of stores read over the previous 7 readings.
+5 stores showed a higher rate than the day before: 1-800-Flowers (2% to 15%), StubHub (2% to 5%), CB2 (up to 2% to up to 4%), J.Jill (2% to 4%) and 1 more. On December 15, 2026, Rakuten's own promotions page is headed "Discover stores with 10% Cash Back", with no end date stated. The heading does not use the words double cash back. Of the 502 stores this site read that morning, 32 (6%) showed 10% cash back or more and 9 (2%) showed 15% or more, against an average of 10% and 2% of stores read over the previous 7 readings.
 
-The promotions page headline last changed on December 14, 2026, from "Triple Cash Back stores" to "10% Cash Back stores". In store readings going back to November 24, 2026, the day with the largest share of stores at 15% or more was November 30, 2026 (81 of 170 stores read), and at 10% or more it was November 27, 2026 (41 of 77 stores read).
+The promotions page headline last changed on December 15, 2026, from "10% Cash Back stores" to "Discover stores with 10% Cash Back". In store readings going back to November 24, 2026, the day with the largest share of stores at 15% or more was November 30, 2026 (81 of 170 stores read), and at 10% or more it was November 27, 2026 (41 of 77 stores read).
 
 ## Every day read
 
+- 2026-12-15: headline "Discover stores with 10% Cash Back"; stores at 10% or more 32 of 502; at 15% or more 9 of 502.
 - 2026-12-14: headline "10% Cash Back stores"; stores at 10% or more 198 of 502; at 15% or more 15 of 502.
 - 2026-12-13: headline "Triple Cash Back stores"; stores at 10% or more 31 of 502; at 15% or more 12 of 502.
 - 2026-12-12: headline "Triple Cash Back stores"; stores at 10% or more 31 of 502; at 15% or more 10 of 502.
@@ -48,16 +49,16 @@ The promotions page headline last changed on December 14, 2026, from "Triple Cas
 ## Questions
 
 **Is Rakuten having a sale today?**
-172 stores showed a higher rate than the day before: NordVPN (20% to 100%), McAfee (70% to 95%), Bergdorf Goodman (2% to up to 15%), Neiman Marcus (2% to up to 15%) and 168 more. On December 14, 2026, Rakuten's own promotions page is headed "10% Cash Back stores" and counts "600+ Stores", with no end date stated. The heading does not use the words double cash back. Of the 502 stores this site read that morning, 198 (39%) showed 10% cash back or more and 15 (3%) showed 15% or more, against an average of 7% and 2% of stores read over the previous 7 readings.
+5 stores showed a higher rate than the day before: 1-800-Flowers (2% to 15%), StubHub (2% to 5%), CB2 (up to 2% to up to 4%), J.Jill (2% to 4%) and 1 more. On December 15, 2026, Rakuten's own promotions page is headed "Discover stores with 10% Cash Back", with no end date stated. The heading does not use the words double cash back. Of the 502 stores this site read that morning, 32 (6%) showed 10% cash back or more and 9 (2%) showed 15% or more, against an average of 10% and 2% of stores read over the previous 7 readings.
 
-**Is there a Rakuten sale on December 14, 2026?**
-172 stores showed a higher rate than the day before: NordVPN (20% to 100%), McAfee (70% to 95%), Bergdorf Goodman (2% to up to 15%), Neiman Marcus (2% to up to 15%) and 168 more. On December 14, 2026, Rakuten's own promotions page is headed "10% Cash Back stores" and counts "600+ Stores", with no end date stated. The heading does not use the words double cash back.
+**Is there a Rakuten sale on December 15, 2026?**
+5 stores showed a higher rate than the day before: 1-800-Flowers (2% to 15%), StubHub (2% to 5%), CB2 (up to 2% to up to 4%), J.Jill (2% to 4%) and 1 more. On December 15, 2026, Rakuten's own promotions page is headed "Discover stores with 10% Cash Back", with no end date stated. The heading does not use the words double cash back.
 
 **Is Rakuten having a double cash back or 15% cash back sale today?**
-On December 14, 2026, Rakuten's own promotions page is headed "10% Cash Back stores" and counts "600+ Stores", with no end date stated. The heading does not use the words double cash back. 198 of 502 stores read showed 10% or more and 15 showed 15% or more.
+On December 15, 2026, Rakuten's own promotions page is headed "Discover stores with 10% Cash Back", with no end date stated. The heading does not use the words double cash back. 32 of 502 stores read showed 10% or more and 9 showed 15% or more.
 
 **How many stores are at 10% cash back or more on Rakuten today?**
-Of the 502 stores this site read that morning, 198 (39%) showed 10% cash back or more and 15 (3%) showed 15% or more, against an average of 7% and 2% of stores read over the previous 7 readings.
+Of the 502 stores this site read that morning, 32 (6%) showed 10% cash back or more and 9 (2%) showed 15% or more, against an average of 10% and 2% of stores read over the previous 7 readings.
 
 **When is the next Rakuten Big Give Week or double cash back sale?**
-Rakuten's promotions page gave no date for a coming event on December 14, 2026, and this page does not forecast one. In store readings going back to November 24, 2026, the day with the largest share of stores at 15% or more was November 30, 2026 (81 of 170 stores read), and at 10% or more it was November 27, 2026 (41 of 77 stores read).
+Rakuten's promotions page gave no date for a coming event on December 15, 2026, and this page does not forecast one. In store readings going back to November 24, 2026, the day with the largest share of stores at 15% or more was November 30, 2026 (81 of 170 stores read), and at 10% or more it was November 27, 2026 (41 of 77 stores read).

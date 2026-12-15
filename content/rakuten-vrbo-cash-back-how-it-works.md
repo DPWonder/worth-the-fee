@@ -1,13 +1,13 @@
 ---
 title: Rakuten Vrbo cash back: does it work, and what is excluded?
 slug: rakuten-vrbo-cash-back-how-it-works
-description: Rakuten's Vrbo page showed 6% on December 8, 2026, up from 3% on December 7. Bookings under $20 and "RAF" codes earn nothing; it posts after the stay.
+description: Up to 10% on December 14, 2026, up from 6% on Dec 8 to 13. Bookings under $20 and "RAF" codes earn nothing; it posts after the stay.
 topic: rakuten
 cta: rakuten
-checked: 2026-12-08
+checked: 2026-12-14
 ---
 
-Yes, Rakuten pays cash back on Vrbo bookings. On Tuesday, December 8, 2026, Rakuten's Vrbo page showed 6% cash back, up from 3% on December 7. On November 25, 2026, it showed 3%, marked "was 1%". Bookings below $20, listing renewals and refer-a-friend coupon codes that start with "RAF" are excluded, and the cash back is added only after the trip has been completed.
+Yes, Rakuten pays cash back on Vrbo bookings. On Monday, December 14, 2026, Rakuten's Vrbo page showed up to 10% cash back, after 6% on December 8 to 13 and 3% on December 2 to 7. On November 25, 2026, it showed 3%, marked "was 1%". Bookings below $20, listing renewals and refer-a-friend coupon codes that start with "RAF" are excluded, and the cash back is added only after the trip has been completed.
 
 This page is information, not financial advice. Rates change daily, so check the store page on Rakuten on the day you buy. For this morning's headline rate at other stores, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
@@ -83,7 +83,7 @@ If cash back did not appear a month after the trip, see [what to do when cash ba
 ## Quick answers
 
 **What rate does Rakuten pay at Vrbo?**
-6% on December 8, 2026, up from 3% on December 7. It was also 3% on November 25, shown as raised from 1%. Rates change daily.
+Up to 10% on December 14, 2026, up from 6% on December 8 to 13. It was also 3% on November 25, shown as raised from 1%. Rates change daily.
 
 **When does Vrbo cash back show up?**
 The page says within a month after travel has been completed, not at booking.

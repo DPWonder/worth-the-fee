@@ -1,22 +1,23 @@
 # What is BeFrugal's cash back rate at Kate Spade today?
 
 Source: https://itsworththefee.com/befrugal-kate-spade-cash-back-today/
-Rates read: 2026-12-14
+Rates read: 2026-12-15
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On December 14, 2026, BeFrugal's Kate Spade page showed a headline rate of 25%; Rakuten's showed 15% the same morning.
+On December 15, 2026, BeFrugal's Kate Spade page showed a headline rate of 25%; Rakuten's showed 2% the same morning.
 
-## BeFrugal and Rakuten at Kate Spade on December 14, 2026
+## BeFrugal and Rakuten at Kate Spade on December 15, 2026
 
-| Site | Rate on Dec 14 | Rate on Dec 13 |
+| Site | Rate on Dec 15 | Rate on Dec 14 |
 |---|---|---|
 | BeFrugal | 25% | 25% |
-| Rakuten | 15% | 15% |
+| Rakuten | 2% | 15% |
 
-BeFrugal's headline rate was the higher of the two that morning, by 10 percentage points.
+BeFrugal's headline rate was the higher of the two that morning, by 23 percentage points.
 
 ## Every BeFrugal reading on file for Kate Spade
 
+- 2026-12-15: 25%
 - 2026-12-14: 25%
 - 2026-12-13: 25%
 - 2026-12-12: 25%
@@ -40,13 +41,13 @@ How BeFrugal's sign-up bonus works: https://itsworththefee.com/befrugal-sign-up-
 ## Quick answers
 
 **How much cash back does BeFrugal show at Kate Spade today?**
-On December 14, 2026, BeFrugal's Kate Spade page showed a headline rate of 25%; Rakuten's showed 15% the same morning. A rate can change within a day, so the rate BeFrugal shows when you activate is the one that counts.
+On December 15, 2026, BeFrugal's Kate Spade page showed a headline rate of 25%; Rakuten's showed 2% the same morning. A rate can change within a day, so the rate BeFrugal shows when you activate is the one that counts.
 
 **Does BeFrugal or Rakuten show more cash back at Kate Spade today?**
-On December 14, 2026, BeFrugal's Kate Spade page showed 25% and Rakuten's showed 15%. BeFrugal's headline rate was the higher of the two that morning, by 10 percentage points.
+On December 15, 2026, BeFrugal's Kate Spade page showed 25% and Rakuten's showed 2%. BeFrugal's headline rate was the higher of the two that morning, by 23 percentage points.
 
 **Has BeFrugal's rate at Kate Spade changed since the reading before?**
-BeFrugal's headline rate at Kate Spade was 25% on December 13, 2026 and 25% on December 14, 2026. It did not change between those two readings. 14 daily readings are on file for this store.
+BeFrugal's headline rate at Kate Spade was 25% on December 14, 2026 and 25% on December 15, 2026. It did not change between those two readings. 15 daily readings are on file for this store.
 
 ## Sources
 

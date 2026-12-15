@@ -1,13 +1,13 @@
 # Rakuten and Petco: how the cash back works and what is excluded
 
 Source: https://itsworththefee.com/rakuten-petco-cash-back-how-it-works/
-Rate read from Rakuten: 2026-12-14
-Facts checked: 2026-12-07
+Rate read from Rakuten: 2026-12-15
+Facts checked: 2026-12-14
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On December 14, 2026, Rakuten's page for Petco showed 10% cash back (10 Membership Rewards points per dollar if your Rakuten account is set to Amex points; our 21 daily readings since Nov 24 range from 2% to 25%). BeFrugal's page for Petco showed 7% cash back the same morning.
+On December 15, 2026, Rakuten's page for Petco showed 2% cash back (2 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the lowest of our 22 daily readings since Nov 24). BeFrugal's page for Petco showed 7% cash back the same morning.
 
-Yes. On Monday, December 7, 2026, Rakuten's Petco page showed 2% cash back, the same as on every morning since December 2, after 25% on Black Friday, 20% on Cyber Monday and 10% on December 1. On November 25, 2026, it showed 2% online and 2% in stores. Grooming, training, pharmacy items, Vital Care, gift cards, donations and every repeat delivery after the first earn nothing.
+Yes. On Monday, December 14, 2026, Rakuten's Petco page showed 10% cash back, after 2% on December 2 to 13 and 10% on December 1. On November 25, 2026, it showed 2% online and 2% in stores. Grooming, training, pharmacy items, Vital Care, gift cards, donations and every repeat delivery after the first earn nothing.
 
 This page is information, not financial advice. Rates change daily, so check the store page on Rakuten on the day you buy. For this morning's headline rate at other stores, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
@@ -99,7 +99,7 @@ The posting line says cash back is added to the Rakuten account "tomorrow". That
 ## Quick answers
 
 **What rate does Rakuten pay at Petco?**
-2% on December 7, 2026, the same as every morning since December 2. It was 25% on Black Friday and 20% on Cyber Monday. Rates change daily.
+10% on December 14, 2026, up from 2% on December 2 to 13. It was 25% on Black Friday and 20% on Cyber Monday. Rates change daily.
 
 **Do Petco Repeat Delivery orders earn cash back?**
 The first delivery does. Later deliveries do not.

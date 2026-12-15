@@ -1,13 +1,13 @@
 # Rakuten Hertz cash back: does it work, and what works instead?
 
 Source: https://itsworththefee.com/rakuten-hertz-cash-back-how-it-works/
-Rate read from Rakuten: 2026-12-14
-Facts checked: 2026-12-07
+Rate read from Rakuten: 2026-12-15
+Facts checked: 2026-12-14
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On December 14, 2026, Rakuten's page for Hertz showed no cash back (the same on all 21 days we read it since Nov 24). BeFrugal's page for Hertz showed 6% cash back the same morning.
+On December 15, 2026, Rakuten's page for Hertz showed no cash back (the same on all 22 days we read it since Nov 24). BeFrugal's page for Hertz showed 6% cash back the same morning.
 
-No, not as of Monday, December 7, 2026, the same as on every morning this site has read it since November 24. On November 28, 2026, Rakuten's Hertz page was labeled "No Cash Back", and the two Hertz deals Rakuten listed carried the same label. A Hertz rental booked from Rakuten earns $0; what does work is cash back at other rental companies and travel sites, and Hertz's own free points program.
+No, not as of Monday, December 14, 2026, the same as on every morning this site has read it since November 24. On November 28, 2026, Rakuten's Hertz page was labeled "No Cash Back", and the two Hertz deals Rakuten listed carried the same label. A Hertz rental booked from Rakuten earns $0; what does work is cash back at other rental companies and travel sites, and Hertz's own free points program.
 
 This page is information, not financial advice. Rakuten's listings change, so check the store page on the day you book. For this morning's rates at stores that do pay, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
@@ -88,7 +88,7 @@ TopCashback's Hertz page showed 5% on a completed rental on November 28, 2026. C
 ## Quick answers
 
 **Does Rakuten pay cash back at Hertz?**
-No. On December 7, 2026, the page showed no cash back, as on every morning since November 24. On November 28 the page and both listed deals were marked "No Cash Back".
+No. On December 14, 2026, the page showed no cash back, as on every morning since November 24. On November 28 the page and both listed deals were marked "No Cash Back".
 
 **Which rental companies did pay that day?**
 On December 7, 2026, Avis and Budget showed 5%, Sixt 10% and Enterprise no cash back. On November 28, Avis and Budget showed 2.5%, Thrifty 3% and Sixt 12%.

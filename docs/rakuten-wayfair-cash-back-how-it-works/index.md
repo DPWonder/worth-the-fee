@@ -1,13 +1,13 @@
 # Rakuten Wayfair cash back: is it on Rakuten, and what works instead?
 
 Source: https://itsworththefee.com/rakuten-wayfair-cash-back-how-it-works/
-Rate read from Rakuten: 2026-12-14
-Facts checked: 2026-12-07
+Rate read from Rakuten: 2026-12-15
+Facts checked: 2026-12-14
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On December 14, 2026, Rakuten's page for Wayfair showed no cash back (the same on all 21 days we read it since Nov 24). BeFrugal's page for Wayfair showed no cash back the same morning.
+On December 15, 2026, Rakuten's page for Wayfair showed no cash back (the same on all 22 days we read it since Nov 24). BeFrugal's page for Wayfair showed no cash back the same morning.
 
-No. On Monday, December 7, 2026, Rakuten's Wayfair page showed "No Cash Back", so a Wayfair order started from Rakuten earned 0%, the same as on every morning this site has read it since November 24, including Black Friday and Cyber Monday.
+No. On Monday, December 14, 2026, Rakuten's Wayfair page showed "No Cash Back", so a Wayfair order started from Rakuten earned 0%, the same as on every morning this site has read it since November 24, including Black Friday and Cyber Monday.
 
 This page is information, not financial advice. Rates change daily, so check the store page on Rakuten on the day you buy. For this morning's rates at every store this site reads, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/), and for home stores only, [Rakuten home and furniture cash back today](/rakuten-home-and-furniture-cash-back-today/).
 
@@ -160,7 +160,7 @@ The general rules would apply. Online purchases typically take weeks to move fro
 ## Quick answers
 
 **Is Wayfair on Rakuten?**
-It has a page, but on December 7, 2026 the page showed "No Cash Back", as on every day read since November 24.
+It has a page, but on December 14, 2026 the page showed "No Cash Back", as on every day read since November 24.
 
 **What is excluded at Wayfair?**
 No terms or exclusions are listed, because there is no offer. Every purchase earns nothing.

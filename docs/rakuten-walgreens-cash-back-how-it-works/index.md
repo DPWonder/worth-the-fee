@@ -1,13 +1,13 @@
 # Rakuten Walgreens cash back: does it work, and what is excluded?
 
 Source: https://itsworththefee.com/rakuten-walgreens-cash-back-how-it-works/
-Rate read from Rakuten: 2026-12-14
-Facts checked: 2026-12-08
+Rate read from Rakuten: 2026-12-15
+Facts checked: 2026-12-14
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On December 14, 2026, Rakuten's page for Walgreens showed 10% cash back (10 Membership Rewards points per dollar if your Rakuten account is set to Amex points; our 21 daily readings since Nov 24 range from 2% to 15%). BeFrugal's page for Walgreens showed 8.5% cash back the same morning.
+On December 15, 2026, Rakuten's page for Walgreens showed 2% cash back (2 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the lowest of our 22 daily readings since Nov 24). BeFrugal's page for Walgreens showed 8.5% cash back the same morning.
 
-Yes, Rakuten pays cash back at Walgreens. On Tuesday, December 8, 2026, Rakuten's Walgreens page showed 2% cash back, down from 10% on December 7. On November 25, 2026, it showed 2%, with no raised rate two days before Black Friday. Pharmacy, prescription drugs, gift cards and the part of an order paid with Walgreens rewards earn nothing.
+Yes, Rakuten pays cash back at Walgreens. On Monday, December 14, 2026, Rakuten's Walgreens page showed 10% cash back, after 2% on December 8 to 13 and 10% on December 7. On November 25, 2026, it showed 2%, with no raised rate two days before Black Friday. Pharmacy, prescription drugs, gift cards and the part of an order paid with Walgreens rewards earn nothing.
 
 This page is information, not financial advice. Rates change daily, so check the store page on Rakuten on the day you buy. For this morning's headline rate at other stores, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
@@ -83,7 +83,7 @@ The posting line says cash back is added to the Rakuten account "tomorrow". Raku
 ## Quick answers
 
 **What rate does Rakuten pay at Walgreens?**
-2% on December 8, 2026, down from 10% on December 7. It was 2% on November 25, with no raised rate shown. Rates change daily.
+10% on December 14, 2026, up from 2% on December 8 to 13. It was 2% on November 25, with no raised rate shown. Rates change daily.
 
 **Do prescriptions earn Rakuten cash back at Walgreens?**
 No. Pharmacy and prescription drugs are both on the excluded list.

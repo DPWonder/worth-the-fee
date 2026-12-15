@@ -1,15 +1,16 @@
 # Rakuten Golf Galaxy cash back today: 2%
 
 Source: https://itsworththefee.com/rakuten-golf-galaxy-cash-back-how-it-works/
-Rates read: 2026-12-14
+Rates read: 2026-12-15
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On December 14, 2026, Rakuten's page for Golf Galaxy showed 2% cash back. Rakuten's terms on that page, read December 2, 2026, say gift cards and orders of more than 15 items earn nothing, and only US customers earn. That is the lowest of our 13 daily readings since Dec 2; the highest was 10%, last seen Dec 4. BeFrugal's page for Golf Galaxy showed 9% cash back the same morning. Capital One Shopping's page for Golf Galaxy showed 1% back in Shopping Rewards, redeemed for e-gift cards, the same day.
+On December 15, 2026, Rakuten's page for Golf Galaxy showed 2% cash back. Rakuten's terms on that page, read December 2, 2026, say gift cards and orders of more than 15 items earn nothing, and only US customers earn. That is the lowest of our 14 daily readings since Dec 2; the highest was 10%, last seen Dec 4. BeFrugal's page for Golf Galaxy showed 9% cash back the same morning. Capital One Shopping's page for Golf Galaxy showed 1% back in Shopping Rewards, redeemed for e-gift cards, on December 14, 2026.
 
 ## Every reading of Golf Galaxy
 
 | Day read | Headline rate |
 |---|---|
+| 2026-12-15 | 2% |
 | 2026-12-14 | 2% |
 | 2026-12-13 | 2% |
 | 2026-12-12 | 2% |
@@ -35,13 +36,13 @@ Read 2026-12-02.
 ## Quick answers
 
 **What is the Rakuten cash back rate at Golf Galaxy today?**
-On December 14, 2026, Rakuten's page for Golf Galaxy showed 2% cash back. Rakuten's terms on that page, read December 2, 2026, say gift cards and orders of more than 15 items earn nothing, and only US customers earn. That is the lowest of our 13 daily readings since Dec 2; the highest was 10%, last seen Dec 4. BeFrugal's page for Golf Galaxy showed 9% cash back the same morning. Capital One Shopping's page for Golf Galaxy showed 1% back in Shopping Rewards, redeemed for e-gift cards, the same day.
+On December 15, 2026, Rakuten's page for Golf Galaxy showed 2% cash back. Rakuten's terms on that page, read December 2, 2026, say gift cards and orders of more than 15 items earn nothing, and only US customers earn. That is the lowest of our 14 daily readings since Dec 2; the highest was 10%, last seen Dec 4. BeFrugal's page for Golf Galaxy showed 9% cash back the same morning. Capital One Shopping's page for Golf Galaxy showed 1% back in Shopping Rewards, redeemed for e-gift cards, on December 14, 2026.
 
 **What is the highest Rakuten rate Golf Galaxy has shown?**
-The highest of our 13 daily readings since December 2, 2026 is 10% cash back, last seen December 4, 2026. The lowest is 2% cash back, last seen December 14, 2026.
+The highest of our 14 daily readings since December 2, 2026 is 10% cash back, last seen December 4, 2026. The lowest is 2% cash back, last seen December 15, 2026.
 
 **How often does the Rakuten rate at Golf Galaxy change?**
-In 13 daily readings since December 2, 2026, the headline changed 1 time. It has shown 2% cash back since December 5, 2026.
+In 14 daily readings since December 2, 2026, the headline changed 1 time. It has shown 2% cash back since December 5, 2026.
 
 **What is excluded from Rakuten cash back at Golf Galaxy?**
 As read on December 2, 2026 from the terms on Rakuten's page for Golf Galaxy: Gift cards earn nothing. An order Golf Galaxy treats as for resale earns nothing, and any single order of more than 15 items counts as one. Cash back is for US customers only.

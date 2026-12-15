@@ -1,13 +1,13 @@
 # Rakuten Kate Spade cash back: does it work, and what is excluded?
 
 Source: https://itsworththefee.com/rakuten-kate-spade-cash-back-how-it-works/
-Rate read from Rakuten: 2026-12-14
-Facts checked: 2026-12-08
+Rate read from Rakuten: 2026-12-15
+Facts checked: 2026-12-14
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On December 14, 2026, Rakuten's page for Kate Spade showed 15% cash back (15 Membership Rewards points per dollar if your Rakuten account is set to Amex points; our 16 daily readings since Nov 29 range from 10% to 20%). BeFrugal's page for Kate Spade showed 25% cash back the same morning.
+On December 15, 2026, Rakuten's page for Kate Spade showed 2% cash back (2 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the lowest of our 17 daily readings since Nov 29). BeFrugal's page for Kate Spade showed 25% cash back the same morning.
 
-Yes. On Tuesday, December 8, 2026, Rakuten's kate spade new york page showed 10% cash back, down from 15% on December 6 and 7. On November 30, 2026 (Cyber Monday), it showed 20% with the label "was 2%". The rule that matters most: by the page's terms, an order with 3 or more items earns no cash back at all.
+Yes. On Monday, December 14, 2026, Rakuten's Kate Spade page showed 15% cash back, the same since December 13, after 10% on December 8 to 12 and 15% on December 6 and 7. On November 30, 2026 (Cyber Monday), it showed 20% with the label "was 2%". The rule that matters most: by the page's terms, an order with 3 or more items earns no cash back at all.
 
 This page is information, not financial advice. Rates change daily, so the rate on the store's Rakuten page when you start the trip is the one that counts. Every tracked store's rate this morning is on [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
@@ -71,7 +71,7 @@ Not a member yet? Read [is Rakuten free](/is-rakuten-free/), [how Rakuten works,
 ## Quick answers
 
 **What is Rakuten's Kate Spade rate today?**
-On December 8, 2026, it was 10%, down from 15% on December 6 and 7. On Cyber Monday it was 20%, against a usual 2%. Check the store's Rakuten page on the day you buy.
+On December 14, 2026, it was 15%, the same since December 13, up from 10% on December 8 to 12. On Cyber Monday it was 20%, against a usual 2%. Check the store's Rakuten page on the day you buy.
 
 **Why did my Kate Spade order get no cash back?**
 Three common reasons by the page's terms: the order had 3 or more items, a coupon code not listed on Rakuten was used, or it included gift cards or face masks.

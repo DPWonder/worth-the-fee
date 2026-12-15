@@ -1,13 +1,13 @@
 ---
 title: "Rakuten Priceline cash back: does it work, and what is excluded?"
 slug: rakuten-priceline-cash-back-how-it-works
-description: Up to 8% on December 7, 2026, after up to 10% on Nov 30 and Dec 1. On Nov 25 hotels paid 8% and flights a flat $2. Any coupon code voids cash back.
+description: Up to 8% on December 14, 2026, as every morning since Dec 2. On Nov 25 hotels paid 8% and flights a flat $2. Any coupon code voids cash back.
 topic: rakuten
 cta: rakuten
-checked: 2026-12-07
+checked: 2026-12-14
 ---
 
-Yes, Rakuten pays cash back at Priceline. On Monday, December 7, 2026, Rakuten's Priceline page showed up to 8% cash back, after up to 10% on Cyber Monday and December 1; when this site read the split on November 25, hotels paid 8% and flights a flat $2. The biggest exclusion is coupon codes: the terms say an order placed with any coupon or promotional code earns nothing.
+Yes, Rakuten pays cash back at Priceline. On Monday, December 14, 2026, Rakuten's Priceline page showed up to 8% cash back, the same as every morning since December 2, after up to 10% on Cyber Monday and December 1; when this site read the split on November 25, hotels paid 8% and flights a flat $2. The biggest exclusion is coupon codes: the terms say an order placed with any coupon or promotional code earns nothing.
 
 This page is information, not financial advice. Rates change daily, so check the store page on Rakuten on the day you buy. For this morning's headline rate at other stores, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
@@ -84,7 +84,7 @@ Priceline is an online booking site, and the page showed an online offer only. S
 ## Quick answers
 
 **What rate does Rakuten pay at Priceline?**
-Up to 8% on December 7, 2026. On November 25 the split was 8% on hotels, 4% on rental cars, 2% on cruises and $2 on flights. Rates change daily.
+Up to 8% on December 14, 2026, the same as every morning since December 2. On November 25 the split was 8% on hotels, 4% on rental cars, 2% on cruises and $2 on flights. Rates change daily.
 
 **Can you use a Priceline coupon code and still get cash back?**
 No. The terms say orders placed using a coupon code are not eligible for cash back.

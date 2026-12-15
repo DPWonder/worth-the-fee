@@ -1,11 +1,11 @@
 # Rakuten DSW cash back: does it work, and what is excluded?
 
 Source: https://itsworththefee.com/rakuten-dsw-cash-back-how-it-works/
-Rate read from Rakuten: 2026-12-14
+Rate read from Rakuten: 2026-12-15
 Facts checked: 2026-12-14
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On December 14, 2026, Rakuten's page for DSW showed 10% cash back (10 Membership Rewards points per dollar if your Rakuten account is set to Amex points; our 21 daily readings since Nov 24 range from 2% to 15%). BeFrugal's page for DSW showed up to 7% cash back the same morning.
+On December 15, 2026, Rakuten's page for DSW showed 2% cash back (2 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the lowest of our 22 daily readings since Nov 24). BeFrugal's page for DSW showed up to 7% cash back the same morning.
 
 Yes. On Monday, December 14, 2026, Rakuten's DSW page showed 10% cash back, up from 2% on every morning from December 8 to 13, after 10% on December 7 and 2% on every morning from December 2 to 6. The part of an order paid with rewards, gift cards and purchases made with gift cards, and five named luxury brands earn nothing.
 

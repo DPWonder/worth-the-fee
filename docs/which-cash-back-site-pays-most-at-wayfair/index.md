@@ -1,22 +1,24 @@
 # Which cash back site pays most at Wayfair today?
 
 Source: https://itsworththefee.com/which-cash-back-site-pays-most-at-wayfair/
-Rates read: 2026-12-14
+Rates read: 2026-12-15
 Publisher: Worth the Fee (independent; this page carries disclosed referral links)
 
-On December 14, 2026, none of the three sites showed a percentage rate above zero at Wayfair: Rakuten no cash back, BeFrugal no cash back and Capital One Shopping no rewards.
+On December 15, 2026, none of the two sites read that day showed a percentage rate above zero at Wayfair: Rakuten no cash back and BeFrugal no cash back. Capital One Shopping has not been read since December 14, 2026 and is not ranked.
 
-| Site | Wayfair, 2026-12-14 |
+| Site | Wayfair, 2026-12-15 |
 |---|---|
 | Rakuten | No cash back |
 | BeFrugal | No cash back |
-| Capital One Shopping | No rewards |
+| Capital One Shopping | Not read since December 14, 2026 |
+
+This site stopped reading Capital One Shopping's pages on December 15, 2026; its last readings are at https://itsworththefee.com/data/capital-one-shopping-rates.csv.
 
 This page is information, not financial advice.
 
 ## Which cash back site pays the most at Wayfair today?
 
-On December 14, 2026, none of the three sites showed a percentage rate above zero at Wayfair: Rakuten no cash back, BeFrugal no cash back and Capital One Shopping no rewards.
+On December 15, 2026, none of the two sites read that day showed a percentage rate above zero at Wayfair: Rakuten no cash back and BeFrugal no cash back. Capital One Shopping has not been read since December 14, 2026 and is not ranked.
 
 ## Do the three sites pay in the same form?
 
@@ -24,5 +26,5 @@ Rakuten pays cash back by check or PayPal, or as Amex or Bilt points. BeFrugal p
 
 ## Is the Wayfair rate the same on every item?
 
-Each site states its own exclusions on its Wayfair page, and a rate can change within a day. These are the headline rates read once on December 14, 2026; the rate a site shows when you activate is the one that counts.
+Each site states its own exclusions on its Wayfair page, and a rate can change within a day. These are the headline rates read once on December 15, 2026; the rate a site shows when you activate is the one that counts.
 

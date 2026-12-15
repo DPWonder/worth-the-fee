@@ -1,11 +1,11 @@
 # Rakuten Dyson cash back: does it work, and what is excluded?
 
 Source: https://itsworththefee.com/rakuten-dyson-cash-back-how-it-works/
-Rate read from Rakuten: 2026-12-14
+Rate read from Rakuten: 2026-12-15
 Facts checked: 2026-12-12
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On December 14, 2026, Rakuten's page for Dyson showed 15% cash back (15 Membership Rewards points per dollar if your Rakuten account is set to Amex points; our 21 daily readings since Nov 24 range from 1% to 20%). BeFrugal's page for Dyson showed 7% cash back the same morning.
+On December 15, 2026, Rakuten's page for Dyson showed 10% cash back (10 Membership Rewards points per dollar if your Rakuten account is set to Amex points; our 22 daily readings since Nov 24 range from 1% to 20%). BeFrugal's page for Dyson showed 7% cash back the same morning.
 
 Yes, Rakuten pays cash back on Dyson: 12% online on Saturday, December 12, 2026, the rate it has shown every morning since December 9 (10% on December 7 and 8, 6% on December 5 and 6). On a $400 machine that is $48. BeFrugal showed 7% that morning. The rate was 20% on Cyber Monday and 1% on December 2 to 4. Refurbished machines, spare and replacement parts, accessories and gift cards earn nothing.
 

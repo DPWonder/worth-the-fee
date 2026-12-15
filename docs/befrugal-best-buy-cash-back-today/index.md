@@ -1,22 +1,23 @@
 # What is BeFrugal's cash back rate at Best Buy today?
 
 Source: https://itsworththefee.com/befrugal-best-buy-cash-back-today/
-Rates read: 2026-12-14
+Rates read: 2026-12-15
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On December 14, 2026, BeFrugal's Best Buy page showed a headline rate of up to 16%; Rakuten's showed up to 7.5% the same morning. An "up to" rate is a ceiling: it applies to some items or categories only, and most earn less.
+On December 15, 2026, BeFrugal's Best Buy page showed a headline rate of up to 12%; Rakuten's showed up to 7.5% the same morning. An "up to" rate is a ceiling: it applies to some items or categories only, and most earn less.
 
-## BeFrugal and Rakuten at Best Buy on December 14, 2026
+## BeFrugal and Rakuten at Best Buy on December 15, 2026
 
-| Site | Rate on Dec 14 | Rate on Dec 13 |
+| Site | Rate on Dec 15 | Rate on Dec 14 |
 |---|---|---|
-| BeFrugal | Up to 16% | Up to 13% |
+| BeFrugal | Up to 12% | Up to 16% |
 | Rakuten | Up to 7.5% | Up to 7.5% |
 
-BeFrugal's headline rate was the higher of the two that morning, by 8.5 percentage points. A gap between headline rates is not the gap on a given item.
+BeFrugal's headline rate was the higher of the two that morning, by 4.5 percentage points. A gap between headline rates is not the gap on a given item.
 
 ## Every BeFrugal reading on file for Best Buy
 
+- 2026-12-15: Up to 12%
 - 2026-12-14: Up to 16%
 - 2026-12-13: Up to 13%
 - 2026-12-12: Up to 13%
@@ -40,13 +41,13 @@ How BeFrugal's sign-up bonus works: https://itsworththefee.com/befrugal-sign-up-
 ## Quick answers
 
 **How much cash back does BeFrugal show at Best Buy today?**
-On December 14, 2026, BeFrugal's Best Buy page showed a headline rate of up to 16%; Rakuten's showed up to 7.5% the same morning. An "up to" rate is a ceiling: it applies to some items or categories only, and most earn less. A rate can change within a day, so the rate BeFrugal shows when you activate is the one that counts.
+On December 15, 2026, BeFrugal's Best Buy page showed a headline rate of up to 12%; Rakuten's showed up to 7.5% the same morning. An "up to" rate is a ceiling: it applies to some items or categories only, and most earn less. A rate can change within a day, so the rate BeFrugal shows when you activate is the one that counts.
 
 **Does BeFrugal or Rakuten show more cash back at Best Buy today?**
-On December 14, 2026, BeFrugal's Best Buy page showed up to 16% and Rakuten's showed up to 7.5%. BeFrugal's headline rate was the higher of the two that morning, by 8.5 percentage points. A gap between headline rates is not the gap on a given item.
+On December 15, 2026, BeFrugal's Best Buy page showed up to 12% and Rakuten's showed up to 7.5%. BeFrugal's headline rate was the higher of the two that morning, by 4.5 percentage points. A gap between headline rates is not the gap on a given item.
 
 **Has BeFrugal's rate at Best Buy changed since the reading before?**
-BeFrugal's headline rate at Best Buy was up to 13% on December 13, 2026 and up to 16% on December 14, 2026. That is up 3 percentage points. 14 daily readings are on file for this store.
+BeFrugal's headline rate at Best Buy was up to 16% on December 14, 2026 and up to 12% on December 15, 2026. That is down 4 percentage points. 15 daily readings are on file for this store.
 
 ## Sources
 
