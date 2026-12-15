@@ -179,3 +179,39 @@
     if (D.readyState == 'complete') late(); else addEventListener('load', late);
   }
 })();
+
+/* JOINBAR 2026-12-15 (owner): on a phone the first join button sits below the first screen (y 850 to 1410 of an 812 px
+   screen on every page measured). This shows that same button, with the page's own dated amount, in a slim bar until the
+   real one scrolls into view. It adds no text to any page's HTML. Pages held by an open test are skipped: trim HELD as
+   bets close. Presses arrive in GA as referral_click with position "bar". Undo: delete this block. */
+(function () {
+  try {
+    if (!window.matchMedia || !matchMedia('(max-width:768px)').matches) return;
+    var HELD = 'amex-cards,amex-platinum-digital-entertainment-credit-what-counts,amex-platinum-foreign-transaction-fees-abroad,capital-one-shopping-referral-link-december-2026,capital-one-shopping-sign-up-bonus,cash-back-sign-up-bonuses-compared,chase-checking-referral-link-vs-opening-directly,chase-sapphire,is-rakuten-free,is-rakuten-legit-how-it-makes-money,is-there-a-100-rakuten-sign-up-bonus,rakuten-50-bonus-how-it-works,rakuten-apple-cash-back-how-it-works,rakuten-cash-back-last-minute-gifts-december-2026,rakuten-cash-back-rates-today-by-store,rakuten-christmas-cash-back-2026,rakuten-free-shipping-day-2026,rakuten-green-monday-cash-back-2026,rakuten-in-store-cash-back-how-it-works,rakuten-kitchenaid-mixer-cash-back-kitchen-gifts,rakuten-macys-cash-back-how-it-works,rakuten-mattress-cash-back-nectar-casper-sleep-number,rakuten-missing-cash-back-what-to-do,rakuten-rate-history,rakuten-refer-a-friend-what-both-people-get,rakuten-referral-link-december-2026,rakuten-sign-up-bonus-december-2026,rakuten-smartwatch-cash-back-apple-watch-garmin-samsung,rakuten-stanley-cup-cash-back-vs-yeti,rakuten-super-saturday-cash-back-2026,rakuten-vs-topcashback-vs-capital-one-shopping,rakuten-welcome-bonus-vs-referral-bonus,when-does-the-rakuten-50-bonus-offer-end,which-cash-back-site-pays-the-most-at-best-buy'.split(',');
+    if (HELD.indexOf(location.pathname.replace(/^\/|\/$/g, '')) > -1) return;
+    try { if (sessionStorage.getItem('wtf_bar_x')) return; } catch (e) {}
+    var run = function () {
+      try {
+        var a = document.querySelector('main a[data-go]') || document.querySelector('a[data-go]');
+        if (!a || a.getBoundingClientRect().top < window.innerHeight) return;
+        var st = document.createElement('style');
+        st.textContent = '.joinbar{position:fixed;left:0;right:0;bottom:0;z-index:49;background:#fff;border-top:1px solid #cfcfcf;box-shadow:0 -2px 12px rgba(0,0,0,.1);padding:8px 10px;display:flex;align-items:center;gap:8px;font-size:12px;line-height:1.3;color:#444}.joinbar .btn{flex:0 0 auto;margin:0}.joinbar span{flex:1 1 auto}.joinbar button{flex:0 0 auto;font:inherit;font-size:20px;line-height:1;width:32px;height:32px;border:0;background:none;color:#444;cursor:pointer}';
+        document.head.appendChild(st);
+        var b = document.createElement('div'); b.className = 'joinbar'; b.setAttribute('role', 'region'); b.setAttribute('aria-label', 'Join link');
+        var l = document.createElement('a'); l.className = 'btn small'; l.rel = 'sponsored nofollow'; l.href = a.getAttribute('href');
+        l.textContent = a.textContent; l.setAttribute('data-go', a.getAttribute('data-go')); l.setAttribute('data-pos', 'bar');
+        var s = document.createElement('span'), q = a.closest && a.closest('.quickjoin');
+        var m = q && q.textContent.match(/:\s*(\$\d+[^;,(]{0,45}?)\s+for a new/);
+        s.textContent = (m ? m[1] + '. ' : '') + 'Referral link: we earn.';
+        var x = document.createElement('button'); x.type = 'button'; x.setAttribute('aria-label', 'Close'); x.textContent = '×';
+        x.onclick = function () { b.remove(); try { sessionStorage.setItem('wtf_bar_x', '1'); } catch (e) {} };
+        b.appendChild(l); b.appendChild(s); b.appendChild(x); document.body.appendChild(b);
+        var fit = function () { var c = document.querySelector('.cookiebar:not(.intop)'); b.style.bottom = (c ? Math.round(c.getBoundingClientRect().height) : 0) + 'px'; };
+        fit(); document.addEventListener('click', function () { setTimeout(fit, 60); }); addEventListener('load', fit);
+        if ('IntersectionObserver' in window) new IntersectionObserver(function (es) { b.style.display = es[0].isIntersecting ? 'none' : ''; }).observe(a);
+        if (window.gtag) gtag('event', 'joinbar_shown', { link: a.getAttribute('data-go'), page_path: location.pathname });
+      } catch (e) {}
+    };
+    if (document.readyState == 'loading') document.addEventListener('DOMContentLoaded', run); else run();
+  } catch (e) {}
+})();
