@@ -2,12 +2,12 @@
 
 Source: https://itsworththefee.com/rakuten-new-balance-cash-back-how-it-works/
 Rate read from Rakuten: 2026-12-15
-Facts checked: 2026-12-14
+Facts checked: 2026-12-15
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
 On December 15, 2026, Rakuten's page for New Balance showed 3% cash back (3 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the lowest of our 22 daily readings since Nov 24). BeFrugal's page for New Balance showed 14% cash back the same morning.
 
-Yes. On Monday, December 14, 2026, Rakuten's New Balance page showed 10% cash back, after 9% on December 11 to 13 and 3% on December 8 to 10. On November 25, 2026, it showed 9%, with a "was 3%" label. Limited releases and collaborations earn nothing, and neither do gift card purchases, gift card redemptions or orders judged to be for reselling.
+Yes. On Tuesday, December 15, 2026, Rakuten's New Balance page showed 3% cash back, down from 10% on December 14. On Monday, December 14, it showed 10% cash back, after 9% on December 11 to 13 and 3% on December 8 to 10. On November 25, 2026, it showed 9%, with a "was 3%" label. Limited releases and collaborations earn nothing, and neither do gift card purchases, gift card redemptions or orders judged to be for reselling.
 
 This page is information, not financial advice. Rates change daily, so check the store page on Rakuten on the day you buy. For this morning's headline rate at other stores, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
@@ -73,7 +73,7 @@ The posting line says cash back is added to the Rakuten account "today". Payment
 ## Quick answers
 
 **What rate does Rakuten pay at New Balance?**
-10% on December 14, 2026, up from 9% on December 11 to 13. It was 9% on November 25, with a "was 3%" label. Rates change daily.
+3% on December 15, 2026, down from 10% on December 14. 10% on December 14, 2026, up from 9% on December 11 to 13. It was 9% on November 25, with a "was 3%" label. Rates change daily.
 
 **Do limited releases earn cash back?**
 No. The terms list Limited Releases and Collaborations as earning nothing.

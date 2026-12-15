@@ -1,13 +1,13 @@
 ---
 title: Rakuten Ray-Ban cash back: does it work, and what is excluded?
 slug: rakuten-ray-ban-cash-back-how-it-works
-description: Up to 10% on December 14, 2026, down from up to 12% on Dec 11 to 13. Gift cards are the one listed exclusion.
+description: Up to 8% on December 15, 2026, down from up to 10% on Dec 14. Gift cards are the one listed exclusion.
 topic: rakuten
 cta: rakuten
-checked: 2026-12-14
+checked: 2026-12-15
 ---
 
-Yes. On Monday, December 14, 2026, Rakuten's Ray-Ban page showed up to 10% cash back, after up to 12% on December 11 to 13 and up to 4% on December 8 to 10. On November 25, 2026, it showed up to 12%, with a "was 4%" label: 12% on most items and 4% on Meta glasses. The one exclusion in the terms is gift cards, which earn nothing.
+Yes. On Tuesday, December 15, 2026, Rakuten's Ray-Ban page showed up to 8% cash back, down from up to 10% on December 14. On Monday, December 14, it showed up to 10% cash back, after up to 12% on December 11 to 13 and up to 4% on December 8 to 10. On November 25, 2026, it showed up to 12%, with a "was 4%" label: 12% on most items and 4% on Meta glasses. The one exclusion in the terms is gift cards, which earn nothing.
 
 This page is information, not financial advice. Rates change daily, so check the store page on Rakuten on the day you buy. For this morning's headline rate at other stores, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
@@ -71,7 +71,7 @@ The posting line says cash back is added to the Rakuten account "tomorrow". Paym
 ## Quick answers
 
 **What rate does Rakuten pay at Ray-Ban?**
-Up to 10% on December 14, 2026, down from up to 12% on December 11 to 13. It was up to 12% on November 25, with a "was 4%" label. Rates change daily.
+Up to 8% on December 15, 2026, down from up to 10% on December 14. Up to 10% on December 14, 2026, down from up to 12% on December 11 to 13. It was up to 12% on November 25, with a "was 4%" label. Rates change daily.
 
 **Do Ray-Ban Meta glasses earn the top rate?**
 No. Meta glasses were listed at 4%. All other non-excluded items were at 12%.

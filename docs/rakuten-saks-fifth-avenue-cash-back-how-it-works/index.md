@@ -2,12 +2,12 @@
 
 Source: https://itsworththefee.com/rakuten-saks-fifth-avenue-cash-back-how-it-works/
 Rate read from Rakuten: 2026-12-15
-Facts checked: 2026-12-14
+Facts checked: 2026-12-15
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
 On December 15, 2026, Rakuten's page for Saks Fifth Avenue showed 2% cash back (2 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the lowest of our 22 daily readings since Nov 24). BeFrugal's page for Saks Fifth Avenue showed 15% cash back the same morning.
 
-Yes. On Monday, December 14, 2026, Rakuten's Saks Fifth Avenue page showed 10% cash back, after 2% on December 8 to 13 and 10% on December 7. On November 25, 2026, it showed 12%, with a "was 2%" label. Jewelry is the main exclusion: it earns nothing, and neither do gift cards or orders placed with a Saks associate discount.
+Yes. On Tuesday, December 15, 2026, Rakuten's Saks Fifth Avenue page showed 2% cash back, down from 10% on December 14. On Monday, December 14, it showed 10% cash back, after 2% on December 8 to 13 and 10% on December 7. On November 25, 2026, it showed 12%, with a "was 2%" label. Jewelry is the main exclusion: it earns nothing, and neither do gift cards or orders placed with a Saks associate discount.
 
 This page is information, not financial advice. Rates change daily, so check the store page on Rakuten on the day you buy. For this morning's headline rate at other stores, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
@@ -68,7 +68,7 @@ The posting line says cash back is added to the Rakuten account "in a few days".
 ## Quick answers
 
 **What rate does Rakuten pay at Saks Fifth Avenue?**
-10% on December 14, 2026, up from 2% on December 8 to 13. It was 12% on November 25, with a "was 2%" label. Rates change daily.
+2% on December 15, 2026, down from 10% on December 14. 10% on December 14, 2026, up from 2% on December 8 to 13. It was 12% on November 25, with a "was 2%" label. Rates change daily.
 
 **Does jewelry earn cash back at Saks?**
 No. The terms list jewelry, gift cards and associate-discount orders as earning nothing.

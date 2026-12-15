@@ -1,13 +1,13 @@
 ---
 title: Rakuten Nike cash back: does it work, and what is excluded?
 slug: rakuten-nike-cash-back-how-it-works
-description: Yes: 10% on December 14, 2026 (usual 2%; 4% on Dec 10). New releases, select Jordans, SNKRS app buys and gift cards are excluded.
+description: Yes: 6% on December 15, 2026, down from 10% on Dec 14. New releases, select Jordans, SNKRS app buys and gift cards are excluded.
 topic: rakuten
 cta: rakuten
-checked: 2026-12-14
+checked: 2026-12-15
 ---
 
-Yes. On December 14, 2026, Rakuten's Nike page showed 10% cash back, marked "was 2%", the third morning in a row at 10%. It showed 4% on December 10 and 10% on December 1. New releases, select Jordans, purchases in the SNKRS app, gift cards and orders paid with gift cards are excluded.
+Yes. On Tuesday, December 15, 2026, Rakuten's Nike page showed 6% cash back, down from 10% on December 14. On Monday, December 14, it showed 10% cash back, marked "was 2%", the third morning in a row at 10%. It showed 4% on December 10 and 10% on December 1. New releases, select Jordans, purchases in the SNKRS app, gift cards and orders paid with gift cards are excluded.
 
 This page is information, not financial advice. Rates change daily, so check the store page on Rakuten on the day you buy. For this morning's headline rate here and at other stores, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
@@ -90,7 +90,7 @@ Online purchases typically take 3 to 14 weeks to be confirmed, then are paid on 
 ## Quick answers
 
 **What rate does Rakuten pay at Nike?**
-10% on December 14, 2026, against a usual 2%. It was 10% on December 12 and 13, 8% on December 11 and 4% on December 10. Rates change daily.
+6% on December 15, 2026, down from 10% on December 14. 10% on December 14, 2026, against a usual 2%. It was 10% on December 12 and 13, 8% on December 11 and 4% on December 10. Rates change daily.
 
 **Do new releases and Jordans earn cash back?**
 New releases and select Jordans are excluded. The terms do not list which ones.

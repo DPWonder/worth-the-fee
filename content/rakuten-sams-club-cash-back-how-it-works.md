@@ -1,13 +1,13 @@
 ---
 title: Rakuten Sam's Club cash back: what earns 9%, what earns 3%, and what is excluded?
 slug: rakuten-sams-club-cash-back-how-it-works
-description: 10% on December 14, 2026, up from 3% on Dec 11 to 13. Groceries, renewals and Scan & Go earn nothing.
+description: 1% on December 15, 2026, down from 10% on Dec 14. Groceries, renewals and Scan & Go earn nothing.
 topic: rakuten
 cta: rakuten
-checked: 2026-12-14
+checked: 2026-12-15
 ---
 
-On Monday, December 14, 2026, Rakuten's Sam's Club page showed 10% cash back, after 3% on December 11 to 13 and 2% on December 8 to 10. On December 3, 2026, it showed up to 8%: 8% on new memberships, marked "was 4%", and 2% on all other eligible items, marked "was 1%". On November 24, 2026 the same tiers read 9% and 3%. Groceries, household essentials, membership renewals, Scan & Go purchases, cell phones and iPads earn nothing.
+On Tuesday, December 15, 2026, Rakuten's Sam's Club page showed 1% cash back, down from 10% on December 14. On Monday, December 14, it showed 10% cash back, after 3% on December 11 to 13 and 2% on December 8 to 10. On December 3, 2026, it showed up to 8%: 8% on new memberships, marked "was 4%", and 2% on all other eligible items, marked "was 1%". On November 24, 2026 the same tiers read 9% and 3%. Groceries, household essentials, membership renewals, Scan & Go purchases, cell phones and iPads earn nothing.
 
 | Sam's Club on Rakuten | Nov 24, 2026 | Dec 3, 2026 |
 |---|---|---|
@@ -129,7 +129,7 @@ For every store's rate this morning, see [Rakuten rates today, by store](/rakute
 ## Quick answers
 
 **What rate does Rakuten pay at Sam's Club?**
-10% on December 14, 2026, up from 3% on December 11 to 13. On November 24, 2026, it was 9% on new memberships and 3% on other eligible items; the usual rates shown were 4% and 1%.
+1% on December 15, 2026, down from 10% on December 14. 10% on December 14, 2026, up from 3% on December 11 to 13. On November 24, 2026, it was 9% on new memberships and 3% on other eligible items; the usual rates shown were 4% and 1%.
 
 **Do groceries earn cash back at Sam's Club?**
 No. Groceries, household essentials and select personal care items are excluded.

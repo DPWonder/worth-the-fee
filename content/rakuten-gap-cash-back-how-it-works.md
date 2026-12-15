@@ -1,13 +1,13 @@
 ---
 title: Rakuten and Gap: how the cash back works and what is excluded
 slug: rakuten-gap-cash-back-how-it-works
-description: 10% on December 14, 2026, up from 6% on Dec 11 to 13. Collabs, Gap Home, gift cards and third-party seller items are excluded.
+description: 2% on December 15, 2026, down from 10% on Dec 14. Collabs, Gap Home, gift cards and third-party seller items are excluded.
 topic: rakuten
 cta: rakuten
-checked: 2026-12-14
+checked: 2026-12-15
 ---
 
-Yes. On Monday, December 14, 2026, Rakuten's Gap page showed 10% cash back, up from 6% on December 11 to 13, after 2% on December 7 to 10 and 2% on December 2 to 6, after 12% from November 26 to 29, 15% on Cyber Monday and 10% on December 1. On November 25, 2026, it showed 2%, with no raised rate two days before Black Friday. Collabs, Gap Home, gift cards, items sold and shipped by third-party sellers and the part of an order paid with reward points earn nothing.
+Yes. On Tuesday, December 15, 2026, Rakuten's Gap page showed 2% cash back, down from 10% on December 14. On Monday, December 14, it showed 10% cash back, up from 6% on December 11 to 13, after 2% on December 7 to 10 and 2% on December 2 to 6, after 12% from November 26 to 29, 15% on Cyber Monday and 10% on December 1. On November 25, 2026, it showed 2%, with no raised rate two days before Black Friday. Collabs, Gap Home, gift cards, items sold and shipped by third-party sellers and the part of an order paid with reward points earn nothing.
 
 This page is information, not financial advice. Rates change daily, so check the store page on Rakuten on the day you buy. For this morning's headline rate at other stores, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
@@ -95,7 +95,7 @@ Another clothing store, read December 5, 2026: [Aerie at 2% on Rakuten, and what
 ## Quick answers
 
 **What rate does Rakuten pay at Gap?**
-10% on December 14, 2026, up from 6% on December 11 to 13, after 2% on December 7 to 10. It was 15% on Cyber Monday and 10% on December 1. Rates change daily.
+2% on December 15, 2026, down from 10% on December 14. 10% on December 14, 2026, up from 6% on December 11 to 13, after 2% on December 7 to 10. It was 15% on Cyber Monday and 10% on December 1. Rates change daily.
 
 **Can you use a Gap promo code and still get cash back?**
 Only a code listed on Rakuten. The terms say other codes will void cash back.

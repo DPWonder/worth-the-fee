@@ -1,13 +1,13 @@
 ---
 title: Rakuten Levi's cash back: does it work, and what is excluded?
 slug: rakuten-levis-cash-back-how-it-works
-description: 10% on December 14, 2026, the same since December 12, up from 6% on Dec 11. Gift cards, collaboration collections and bulk orders earn nothing.
+description: 2% on December 15, 2026, down from 10% on Dec 14. Gift cards, collaboration collections and bulk orders earn nothing.
 topic: rakuten
 cta: rakuten
-checked: 2026-12-14
+checked: 2026-12-15
 ---
 
-Yes, Rakuten pays cash back at Levi's. On Monday, December 14, 2026, Rakuten's Levi's page showed 10% cash back, the same since December 12, after 6% on December 11 and 2% on December 8 to 10. On November 25, 2026, it also showed 10%, marked "was 2%". Gift cards, collaboration collections with other brands, bulk or reseller orders and the part of an order paid with rewards earn nothing.
+Yes, Rakuten pays cash back at Levi's. On Tuesday, December 15, 2026, Rakuten's Levi's page showed 2% cash back, down from 10% on December 14. On Monday, December 14, it showed 10% cash back, the same since December 12, after 6% on December 11 and 2% on December 8 to 10. On November 25, 2026, it also showed 10%, marked "was 2%". Gift cards, collaboration collections with other brands, bulk or reseller orders and the part of an order paid with rewards earn nothing.
 
 This page is information, not financial advice. Rates change daily, so check the store page on Rakuten on the day you buy. For this morning's headline rate at other stores, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
@@ -88,7 +88,7 @@ The posting line says cash back is added within one week. Payment follows every 
 ## Quick answers
 
 **What rate does Rakuten pay at Levi's?**
-10% on December 14, 2026, the same since December 12, up from 6% on December 11. It was also 10% on November 25, shown as raised from 2%. Rates change daily.
+2% on December 15, 2026, down from 10% on December 14. 10% on December 14, 2026, the same since December 12, up from 6% on December 11. It was also 10% on November 25, shown as raised from 2%. Rates change daily.
 
 **Can you use the Levi's welcome code and still get cash back?**
 Not safely. The terms say codes not listed on Rakuten may void cash back.
