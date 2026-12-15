@@ -35,7 +35,7 @@ Capital One Shopping's public help center, read the same day, describes the refe
 | Card or bank account needed | No | No; linking a card or bank account may be asked for as verification |
 | What you earn | Cash back, or Amex or Bilt points | Shopping Rewards, which have no cash value |
 | How you are paid | Check, PayPal or points on four set dates | E-gift cards from select stores, on request |
-| Minimum | $5 on the help page; $5.01 in the terms | $5.00 of rewards, per its terms of service |
+| Minimum | $5 on the help page; $5.00 in the terms updated December 10, 2026 | $5.00 of rewards, per its terms of service |
 | Wait | Typically 3 to 14 weeks to confirm, then the next payment date | A few days to show as pending; 60 to 90 days after travel for travel sites; other waits not stated |
 | Idle balance | $5.00 a month fee after more than 12 idle months | Unused rewards on a valid account do not expire |
 

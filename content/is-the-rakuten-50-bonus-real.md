@@ -85,7 +85,7 @@ The full rules on purchases are on [what counts as a qualifying purchase](/rakut
 | Store confirms the purchase | Typically 3 to 14 weeks; travel 45 to 120 days after the booking |
 | Bonus confirmed | At the same time as the related cash back |
 | Payment sent | By the next of February 15, May 15, August 15, November 15 |
-| Minimum balance to be paid | $5 on the help page; $5.01 in the terms |
+| Minimum balance to be paid | $5 on the help page; $5.00 in the terms updated December 10, 2026 |
 
 So a person who joins and buys in early December 2026 should expect the $50 by February 15, 2027 if the store confirms before that date, and by May 15, 2027 if it does not. Whether Rakuten pays a referral sign-up bonus ahead of those dates is not confirmed.
 

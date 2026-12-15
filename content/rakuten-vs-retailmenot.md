@@ -22,7 +22,7 @@ This page is information, not financial advice. The button on this page is this 
 |---|---|---|
 | Main thing it does | Cash back at stores | Coupon codes and deals, plus cash back |
 | How cash back is paid | PayPal or check, or Bilt Points, Samsung Cash, or Amex Membership Rewards points for eligible card members | PayPal or Venmo |
-| Minimum payout | $5 confirmed (help page); $5.01 in its terms | $5.01 approved balance |
+| Minimum payout | $5 confirmed (help page); $5.00 in its terms updated December 10, 2026 | $5.01 approved balance |
 | When you are paid | February 15, May 15, August 15, November 15 | When you redeem; its terms say payment is generally issued within minutes |
 | New-member bonus | Shown on the day you join; its welcome bonus FAQ asks for a $25 qualifying purchase within 90 days | Its terms say it may offer bonus rewards to new members who earn cash back for the first time; no amount was found on the pages read |
 | Monthly limits | None stated on the pages read | 20 online cash back offers a month, and 7 per store a month, unless an offer says otherwise |

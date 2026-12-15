@@ -16,7 +16,7 @@ This page is information, not financial advice. Rates below were read by this si
 | Rule | What Rakuten's pages say |
 |---|---|
 | Cost to join | None; no fee to join or shop |
-| Payout minimum | "$5 or more" on the help page; $5.01 in the terms |
+| Payout minimum | "$5 or more" on the help page; $5.00 in the terms updated December 10, 2026 |
 | Payment dates | February 15, May 15, August 15 and November 15 |
 | Below the minimum | Carries over to the next payment period |
 | Idle account | After 12 months with no shopping or shopping trip, Rakuten may charge $5 a month from the balance; never below zero |
@@ -63,7 +63,7 @@ To see which stores pay the most this morning, see [stores at their highest rate
 ## Quick answers
 
 **Is there a minimum before Rakuten pays?**
-Yes. The help page says $5 or more in confirmed cash back; the terms say $5.01. Less than that carries over to the next quarterly payment.
+Yes. The help page says $5 or more in confirmed cash back; the terms, updated December 10, 2026, say $5.00. Less than that carries over to the next quarterly payment.
 
 **Will Rakuten charge me if I do not use it?**
 Only after 12 months with no shopping or shopping trip, and only from your balance: $5 a month, by the terms. It cannot make the balance negative.

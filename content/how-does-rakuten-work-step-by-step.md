@@ -64,7 +64,7 @@ Other kinds of purchase run on their own clocks. Rakuten's payment page says din
 
 Rakuten pays on February 15, May 15, August 15 and November 15. Each payment covers the cash back confirmed before that date. Bonuses are confirmed together with the purchase that earned them.
 
-The minimum is about $5. Rakuten's help page says $5 or more; its terms say $5.01. A smaller balance carries over to the next date. What that means for someone with one or two orders a year is worked out on [is Rakuten worth it if you rarely shop online](/is-rakuten-worth-it-if-you-rarely-shop-online/).
+The minimum is about $5. Rakuten's help page says $5 or more; its terms, updated December 10, 2026, say $5.00. A smaller balance carries over to the next date. What that means for someone with one or two orders a year is worked out on [is Rakuten worth it if you rarely shop online](/is-rakuten-worth-it-if-you-rarely-shop-online/).
 
 Rakuten's payment page lists PayPal, check, Bilt points and Samsung Cash. Its home page lists PayPal, Bilt points and check. Eligible American Express card members can take Membership Rewards points instead. A check or PayPal payment needs a mailing address on the account. The payment page also offers a faster route: a confirmed balance of at least $5 can be redeemed for a gift card, within limits. Worked dates are in [when Rakuten pays](/rakuten-when-do-you-get-paid/).
 

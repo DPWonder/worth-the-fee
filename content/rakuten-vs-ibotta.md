@@ -22,7 +22,7 @@ New to Rakuten: when checked on December 1, 2026, Rakuten's referral offer was a
 | Stores | 3,500+ online; in-store offers at listed stores; 22,000+ restaurants with a linked card | Over 2,000 retail chains, restaurants, theaters, pharmacies and others |
 | What sets the reward | A percentage of the order, set per store | A set amount per offer, set per item |
 | Cost | Free to join | Free to use |
-| Minimum to get money out | $5 on the help pages; $5.01 in the terms | $20, plus one redeemed offer and a 7-day wait after the first |
+| Minimum to get money out | $5 on the help pages; $5.00 in the terms updated December 10, 2026 | $20, plus one redeemed offer and a 7-day wait after the first |
 | When money moves | February 15, May 15, August 15, November 15 | When you ask, once qualified; 0 to 5 days |
 | Ways to be paid | PayPal, check, Bilt Points, Samsung Cash; Amex points for eligible card members; gift cards from $5 confirmed | Bank account, PayPal, digital gift cards |
 | Inactive account fee | $5.00 a month after more than 12 months without a shopping trip | $3.99 per 30 days after 180 days without activity |

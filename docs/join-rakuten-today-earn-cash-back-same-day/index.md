@@ -91,7 +91,7 @@ Rates change daily, and "up to" rates apply to some categories only. No Rakuten 
 
 Rakuten pays by February 15, May 15, August 15 and November 15, and cash back must be confirmed before the date to be included. Its payment page says a bonus is confirmed at the same time as the cash back on the qualifying order. The status page gives a longer pending range, 3 to 17 weeks, which would run to March 29, 2027.
 
-Rakuten's pages differ on a first payment. Store pages say a new member can be paid by PayPal or check as soon as 15 days after a first purchase, then quarterly; for this order that would be December 15, 2026. The bonus terms say only that the bonus is added to the next cash back payment. Which one applies is not confirmed. Payment needs a method chosen in Account Settings and, for a check or PayPal, a mailing address on file. The minimum is $5 on the help page and $5.01 in the terms; whether a bonus counts toward it is not confirmed. More on [when Rakuten pays](/rakuten-when-do-you-get-paid/).
+Rakuten's pages differ on a first payment. Store pages say a new member can be paid by PayPal or check as soon as 15 days after a first purchase, then quarterly; for this order that would be December 15, 2026. The bonus terms say only that the bonus is added to the next cash back payment. Which one applies is not confirmed. Payment needs a method chosen in Account Settings and, for a check or PayPal, a mailing address on file. The minimum is $5 on the help page and $5.00 in the terms updated December 10, 2026; whether a bonus counts toward it is not confirmed. More on [when Rakuten pays](/rakuten-when-do-you-get-paid/).
 
 ## What can go wrong on day one
 

@@ -9155,7 +9155,7 @@ Rakuten's terms say its rates are personalized and may vary by member, so a sign
 |---|---|---|
 | Cost to join | Free | Free |
 | When you are paid | February 15, May 15, August 15, November 15 | On request; most payouts sent the next business day |
-| Minimum | $5 on the help page; $5.01 in the terms | $0.01 for PayPal, direct deposit, Venmo, Zelle; $25 for a check |
+| Minimum | $5 on the help page; $5.00 in the terms updated December 10, 2026 | $0.01 for PayPal, direct deposit, Venmo, Zelle; $25 for a check |
 | Methods | PayPal, check, Bilt Points, Samsung Cash, Amex Membership Rewards points for eligible card members | PayPal, check, direct deposit, Venmo, Zelle, eCards |
 | Wait before money is yours | Typically 3 to 14 weeks to confirm, then the next date | 30 to 90 days as "Verified"; the same page also says typically payable 15 to 60 days after purchase |
 | How often you can ask | Not applicable | Once every 15 days above $25, once every 30 days at $25 or less |
@@ -15577,7 +15577,7 @@ Rakuten's terms say it "reserves the right" to take the fee; whether it is taken
 
 Two things from Rakuten's own pages:
 
-- **Get paid.** Rakuten pays confirmed cash back on February 15, May 15, August 15 and November 15, once you have $5 or more confirmed, by PayPal or check, or as Bilt Points, Samsung Cash or, for eligible Amex card members, Membership Rewards points. Its terms set the minimum at $5.01; a balance below that stays in the account for the next payment date. More on [when Rakuten pays](/rakuten-when-do-you-get-paid/).
+- **Get paid.** Rakuten pays confirmed cash back on February 15, May 15, August 15 and November 15, once you have $5 or more confirmed, by PayPal or check, or as Bilt Points, Samsung Cash or, for eligible Amex card members, Membership Rewards points. Its terms, updated December 10, 2026, set the minimum at $5.00; a balance below that stays in the account for the next payment date. More on [when Rakuten pays](/rakuten-when-do-you-get-paid/).
 - **Start a shopping trip once a year.** The terms count starting a shopping trip, not only a purchase, as activity.
 
 A check that is never cashed is returned to your Rakuten account, subject to state abandoned property law, per Section 10.2 of the terms.
@@ -15813,7 +15813,7 @@ The terms list four conditions for payment: an active account, a valid email add
 
 No listed method is a direct deposit, so Rakuten does not ask for bank account or routing numbers. A check is deposited at your own bank; a PayPal balance is handled under PayPal's own rules. The trade-offs are on [check or PayPal](/rakuten-big-fat-check-vs-paypal/).
 
-The minimum is small but real. The terms say, "The minimum payout amount for Rewards is $5.01." The help page says $5 or more. A smaller balance carries over to the next payment date.
+The minimum is small but real. The terms say, "The minimum payout amount for Rewards is $5.00." (terms updated December 10, 2026) The help page says $5 or more. A smaller balance carries over to the next payment date.
 
 ## Does joining affect your credit
 
@@ -17142,7 +17142,7 @@ Other kinds of purchase run on their own clocks. Rakuten's payment page says din
 
 Rakuten pays on February 15, May 15, August 15 and November 15. Each payment covers the cash back confirmed before that date. Bonuses are confirmed together with the purchase that earned them.
 
-The minimum is about $5. Rakuten's help page says $5 or more; its terms say $5.01. A smaller balance carries over to the next date. What that means for someone with one or two orders a year is worked out on [is Rakuten worth it if you rarely shop online](/is-rakuten-worth-it-if-you-rarely-shop-online/).
+The minimum is about $5. Rakuten's help page says $5 or more; its terms, updated December 10, 2026, say $5.00. A smaller balance carries over to the next date. What that means for someone with one or two orders a year is worked out on [is Rakuten worth it if you rarely shop online](/is-rakuten-worth-it-if-you-rarely-shop-online/).
 
 Rakuten's payment page lists PayPal, check, Bilt points and Samsung Cash. Its home page lists PayPal, Bilt points and check. Eligible American Express card members can take Membership Rewards points instead. A check or PayPal payment needs a mailing address on the account. The payment page also offers a faster route: a confirmed balance of at least $5 can be redeemed for a gift card, within limits. Worked dates are in [when Rakuten pays](/rakuten-when-do-you-get-paid/).
 
@@ -17696,7 +17696,7 @@ Every account earns cash back unless you change it. Rakuten lists these ways to 
 
 | Choice | What you provide | Minimum to be paid |
 |---|---|---|
-| PayPal | A valid PayPal email, used on only one Rakuten account | $5 on the help page; $5.01 in the terms |
+| PayPal | A valid PayPal email, used on only one Rakuten account | $5 on the help page; $5.00 in the terms updated December 10, 2026 |
 | Check | The name and mailing address in Account Settings | Same |
 | Amex points | The username and password of a US Membership Rewards account | 501 confirmed points |
 
@@ -18690,7 +18690,7 @@ This page is information, not financial advice. Rates below were read by this si
 | Rule | What Rakuten's pages say |
 |---|---|
 | Cost to join | None; no fee to join or shop |
-| Payout minimum | "$5 or more" on the help page; $5.01 in the terms |
+| Payout minimum | "$5 or more" on the help page; $5.00 in the terms updated December 10, 2026 |
 | Payment dates | February 15, May 15, August 15 and November 15 |
 | Below the minimum | Carries over to the next payment period |
 | Idle account | After 12 months with no shopping or shopping trip, Rakuten may charge $5 a month from the balance; never below zero |
@@ -18737,7 +18737,7 @@ To see which stores pay the most this morning, see [stores at their highest rate
 ## Quick answers
 
 **Is there a minimum before Rakuten pays?**
-Yes. The help page says $5 or more in confirmed cash back; the terms say $5.01. Less than that carries over to the next quarterly payment.
+Yes. The help page says $5 or more in confirmed cash back; the terms, updated December 10, 2026, say $5.00. Less than that carries over to the next quarterly payment.
 
 **Will Rakuten charge me if I do not use it?**
 Only after 12 months with no shopping or shopping trip, and only from your balance: $5 a month, by the terms. It cannot make the balance negative.
@@ -18840,7 +18840,7 @@ The full rules on purchases are on [what counts as a qualifying purchase](/rakut
 | Store confirms the purchase | Typically 3 to 14 weeks; travel 45 to 120 days after the booking |
 | Bonus confirmed | At the same time as the related cash back |
 | Payment sent | By the next of February 15, May 15, August 15, November 15 |
-| Minimum balance to be paid | $5 on the help page; $5.01 in the terms |
+| Minimum balance to be paid | $5 on the help page; $5.00 in the terms updated December 10, 2026 |
 
 So a person who joins and buys in early December 2026 should expect the $50 by February 15, 2027 if the store confirms before that date, and by May 15, 2027 if it does not. Whether Rakuten pays a referral sign-up bonus ahead of those dates is not confirmed.
 
@@ -19205,7 +19205,7 @@ Rates change daily, and "up to" rates apply to some categories only. No Rakuten 
 
 Rakuten pays by February 15, May 15, August 15 and November 15, and cash back must be confirmed before the date to be included. Its payment page says a bonus is confirmed at the same time as the cash back on the qualifying order. The status page gives a longer pending range, 3 to 17 weeks, which would run to March 29, 2027.
 
-Rakuten's pages differ on a first payment. Store pages say a new member can be paid by PayPal or check as soon as 15 days after a first purchase, then quarterly; for this order that would be December 15, 2026. The bonus terms say only that the bonus is added to the next cash back payment. Which one applies is not confirmed. Payment needs a method chosen in Account Settings and, for a check or PayPal, a mailing address on file. The minimum is $5 on the help page and $5.01 in the terms; whether a bonus counts toward it is not confirmed. More on [when Rakuten pays](/rakuten-when-do-you-get-paid/).
+Rakuten's pages differ on a first payment. Store pages say a new member can be paid by PayPal or check as soon as 15 days after a first purchase, then quarterly; for this order that would be December 15, 2026. The bonus terms say only that the bonus is added to the next cash back payment. Which one applies is not confirmed. Payment needs a method chosen in Account Settings and, for a check or PayPal, a mailing address on file. The minimum is $5 on the help page and $5.00 in the terms updated December 10, 2026; whether a bonus counts toward it is not confirmed. More on [when Rakuten pays](/rakuten-when-do-you-get-paid/).
 
 ## What can go wrong on day one
 
@@ -19692,7 +19692,7 @@ The 10% version is a separate offer, the Boost Bonus, capped at $50.00 in total;
 | Purchase confirmed by the store | Typically 3 to 14 weeks on the payment page; 3 to 17 weeks on the status page |
 | When a bonus is confirmed | At the same time as the cash back on the qualifying order |
 | Payment dates | February 15, May 15, August 15, November 15 |
-| Minimum balance to be paid | $5 on the help page; $5.01 in the terms |
+| Minimum balance to be paid | $5 on the help page; $5.00 in the terms updated December 10, 2026 |
 
 See also [the sign-up bonus as Amex points](/rakuten-sign-up-bonus-as-amex-points/).
 
@@ -21541,7 +21541,7 @@ Rakuten's help pages do not say how many days a check takes in the mail or how f
 
 ## The dates and the minimum
 
-Only cash back the store has confirmed before a payment date is included. Anything under the minimum carries over. Rakuten's help page says $5 or more; its terms say $5.01. The next date after today is February 15, 2027.
+Only cash back the store has confirmed before a payment date is included. Anything under the minimum carries over. Rakuten's help page says $5 or more; its terms, updated December 10, 2026, say $5.00. The next date after today is February 15, 2027.
 
 The waits before a purchase counts are covered in [when Rakuten pays](/rakuten-when-do-you-get-paid/).
 
@@ -22552,7 +22552,7 @@ Rakuten's help page lists four dates each year without naming a year. Rakuten's 
 | August 15, 2027 | April 1 to June 30, 2027 |
 | November 15, 2027 | July 1 to September 30, 2027 |
 
-The sources differ on the cutoff. The blog says the cash back must be confirmed by the end of the quarter; the help page says it must be confirmed before the payment date. The minimum is $5 on the help page and $5.01 in the terms, and a smaller balance carries over. Rakuten's terms say it may change the schedule. A December gift confirmed in 3 weeks would most likely be paid February 15, 2027; one confirmed in 14 weeks, May 15, 2027. More on [when Rakuten pays](/rakuten-when-do-you-get-paid/).
+The sources differ on the cutoff. The blog says the cash back must be confirmed by the end of the quarter; the help page says it must be confirmed before the payment date. The minimum is $5 on the help page and $5.00 in the terms updated December 10, 2026, and a smaller balance carries over. Rakuten's terms say it may change the schedule. A December gift confirmed in 3 weeks would most likely be paid February 15, 2027; one confirmed in 14 weeks, May 15, 2027. More on [when Rakuten pays](/rakuten-when-do-you-get-paid/).
 
 ## Returns and the $50 new-member bonus
 
@@ -25378,7 +25378,7 @@ Rakuten's page describes Etsy Insider, the store's buyer membership: 5% back in 
 
 Taxes and shipping do not count. On Etsy, shipping can be a large part of the total. An item priced at $30 with $9 shipping earns on $30: $0.30.
 
-Rakuten pays out once the balance reaches about $5. Its help page says $5 or more, and its terms say $5.01. At 1%, Etsy purchases alone would need about $500 to reach that. Cash back from other stores counts toward the same balance.
+Rakuten pays out once the balance reaches about $5. Its help page says $5 or more, and its terms, updated December 10, 2026, say $5.00. At 1%, Etsy purchases alone would need about $500 to reach that. Cash back from other stores counts toward the same balance.
 
 ## How it compares on the same day
 
@@ -35795,7 +35795,7 @@ Capital One Shopping's public help center, read the same day, describes the refe
 | Card or bank account needed | No | No; linking a card or bank account may be asked for as verification |
 | What you earn | Cash back, or Amex or Bilt points | Shopping Rewards, which have no cash value |
 | How you are paid | Check, PayPal or points on four set dates | E-gift cards from select stores, on request |
-| Minimum | $5 on the help page; $5.01 in the terms | $5.00 of rewards, per its terms of service |
+| Minimum | $5 on the help page; $5.00 in the terms updated December 10, 2026 | $5.00 of rewards, per its terms of service |
 | Wait | Typically 3 to 14 weeks to confirm, then the next payment date | A few days to show as pending; 60 to 90 days after travel for travel sites; other waits not stated |
 | Idle balance | $5.00 a month fee after more than 12 idle months | Unused rewards on a valid account do not expire |
 
@@ -35887,7 +35887,7 @@ New to Rakuten: when checked on December 1, 2026, Rakuten's referral offer was a
 | Stores | 3,500+ online; in-store offers at listed stores; 22,000+ restaurants with a linked card | Over 2,000 retail chains, restaurants, theaters, pharmacies and others |
 | What sets the reward | A percentage of the order, set per store | A set amount per offer, set per item |
 | Cost | Free to join | Free to use |
-| Minimum to get money out | $5 on the help pages; $5.01 in the terms | $20, plus one redeemed offer and a 7-day wait after the first |
+| Minimum to get money out | $5 on the help pages; $5.00 in the terms updated December 10, 2026 | $20, plus one redeemed offer and a 7-day wait after the first |
 | When money moves | February 15, May 15, August 15, November 15 | When you ask, once qualified; 0 to 5 days |
 | Ways to be paid | PayPal, check, Bilt Points, Samsung Cash; Amex points for eligible card members; gift cards from $5 confirmed | Bank account, PayPal, digital gift cards |
 | Inactive account fee | $5.00 a month after more than 12 months without a shopping trip | $3.99 per 30 days after 180 days without activity |
@@ -36027,7 +36027,7 @@ This page is information, not financial advice.
 | Main job | Cash back at stores | Tests coupon codes at checkout; points at participating stores |
 | What you earn | Cash back, or Amex or Bilt points | PayPal Rewards points; 100 points = $1 at PayPal checkout |
 | How you are paid | Check, PayPal, Samsung Cash or points | Points used at PayPal checkout, store e-gift cards, or a donation |
-| Minimum | $5 on the help page; $5.01 in the terms | 1,000 points ($10) for a gift card; for PayPal checkout, any minimum is shown when you redeem |
+| Minimum | $5 on the help page; $5.00 in the terms updated December 10, 2026 | 1,000 points ($10) for a gift card; for PayPal checkout, any minimum is shown when you redeem |
 | Wait | Typically 3 to 14 weeks to confirm, then the next of four payment dates | Pending in 2 to 14 days; stays pending about 60 to 90 days; then redeem on request |
 | Sign-up | Email and password, or Facebook, Google or Apple | Google, PayPal or Apple |
 | Do rewards expire | Idle 12 months: a $5 monthly fee may come out of the balance | Points expire unless you earn 10 points every 365 days, or meet PayPal's activity rule |
@@ -36114,7 +36114,7 @@ This page is information, not financial advice. The button on this page is this 
 |---|---|---|
 | Main thing it does | Cash back at stores | Coupon codes and deals, plus cash back |
 | How cash back is paid | PayPal or check, or Bilt Points, Samsung Cash, or Amex Membership Rewards points for eligible card members | PayPal or Venmo |
-| Minimum payout | $5 confirmed (help page); $5.01 in its terms | $5.01 approved balance |
+| Minimum payout | $5 confirmed (help page); $5.00 in its terms updated December 10, 2026 | $5.01 approved balance |
 | When you are paid | February 15, May 15, August 15, November 15 | When you redeem; its terms say payment is generally issued within minutes |
 | New-member bonus | Shown on the day you join; its welcome bonus FAQ asks for a $25 qualifying purchase within 90 days | Its terms say it may offer bonus rewards to new members who earn cash back for the first time; no amount was found on the pages read |
 | Monthly limits | None stated on the pages read | 20 online cash back offers a month, and 7 per store a month, unless an offer says otherwise |
@@ -36219,7 +36219,7 @@ Capital One Shopping pays Shopping Rewards, not cash, so its rate and Rakuten's 
 | | Rakuten | TopCashback | Capital One Shopping |
 |---|---|---|---|
 | Paid as | Cash by PayPal or check, or Bilt Points, Samsung Cash, or Amex Membership Rewards points for eligible card members | Bank account, Venmo or PayPal, or a gift card | Shopping Rewards, redeemed for e-gift cards; no cash value |
-| Minimum payout | $5 confirmed (help page); $5.01 in its terms | Not stated on its payout help page | $5.00 of rewards, per its terms |
+| Minimum payout | $5 confirmed (help page); $5.00 in its terms updated December 10, 2026 | Not stated on its payout help page | $5.00 of rewards, per its terms |
 | When you are paid | February 15, May 15, August 15, November 15 | Any time, once cash back is available; transfer time not stated | When you redeem; digital gift cards can take up to three business days |
 | New-member bonus | Shown on the day you join; its welcome bonus FAQ asks for a $25 qualifying purchase within 90 days, and its referral terms ask for $50 within 90 days | A TopCashback partner join page showed $25 after $10 of cash back earned within 180 days | Its help center mentions sign-up and referral bonuses; amounts are set by the offer you join on |
 | Browser extension | Yes: Chrome, Safari, Firefox, Edge, Opera and Samsung on desktop, plus Safari on iOS | Yes: Chrome, Firefox, Safari and Edge, desktop only | Yes: Chrome, Firefox, Edge and Safari |
@@ -36296,7 +36296,7 @@ Rakuten's target is money spent and TopCashback's is cash back earned, so they a
 |---|---|---|
 | Cost to join | Free | Free |
 | When you are paid | February 15, May 15, August 15, November 15 | Any time, once cash back is "available" |
-| Minimum | About $5 confirmed ($5 on one Rakuten page, $5.01 in its terms) | None, per The Points Guy; some gift cards may have one |
+| Minimum | About $5 confirmed ($5 on its help page, $5.00 in its terms updated December 10, 2026) | None, per The Points Guy; some gift cards may have one |
 | Cash methods | Check, PayPal | Bank transfer, Venmo, PayPal |
 | Other methods | Amex Membership Rewards points, Bilt points, Samsung Cash | Gift cards; prepaid cards |
 | Wait before money is yours | Typically 3 to 14 weeks to confirm, then the next date | Set by each store; up to 90 days, per The Points Guy |
@@ -36932,7 +36932,7 @@ No Rakuten page names the next date for you. Its account FAQ says your confirmed
 
 ## The minimum
 
-Rakuten's own pages disagree by one cent. The help page says you need $5 or more in confirmed cash back. The terms say the minimum payout is $5.01. Either way, a smaller balance is not lost. It carries over to the next date.
+Rakuten's own pages now agree. The help page says you need $5 or more in confirmed cash back. The terms, updated December 10, 2026, say the minimum payout is $5.00 (they said $5.01 before). Either way, a smaller balance is not lost. It carries over to the next date.
 
 ## Three stages before money moves
 
@@ -36990,7 +36990,7 @@ If you hold an eligible Amex card you can take points in place of cash on the sa
 February 15, May 15, August 15 and November 15.
 
 **What is the minimum to be paid?**
-About $5 confirmed. One Rakuten page says $5, its terms say $5.01. Less carries over.
+About $5 confirmed. One Rakuten page says $5, its terms, updated December 10, 2026, say $5.00. Less carries over.
 
 **Why is my cash back still pending?**
 The store's return period is running. Shopping typically takes 3 to 14 weeks; travel takes longer.

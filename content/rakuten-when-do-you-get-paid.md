@@ -26,7 +26,7 @@ No Rakuten page names the next date for you. Its account FAQ says your confirmed
 
 ## The minimum
 
-Rakuten's own pages disagree by one cent. The help page says you need $5 or more in confirmed cash back. The terms say the minimum payout is $5.01. Either way, a smaller balance is not lost. It carries over to the next date.
+Rakuten's own pages now agree. The help page says you need $5 or more in confirmed cash back. The terms, updated December 10, 2026, say the minimum payout is $5.00 (they said $5.01 before). Either way, a smaller balance is not lost. It carries over to the next date.
 
 ## Three stages before money moves
 
@@ -84,7 +84,7 @@ If you hold an eligible Amex card you can take points in place of cash on the sa
 February 15, May 15, August 15 and November 15.
 
 **What is the minimum to be paid?**
-About $5 confirmed. One Rakuten page says $5, its terms say $5.01. Less carries over.
+About $5 confirmed. One Rakuten page says $5, its terms, updated December 10, 2026, say $5.00. Less carries over.
 
 **Why is my cash back still pending?**
 The store's return period is running. Shopping typically takes 3 to 14 weeks; travel takes longer.

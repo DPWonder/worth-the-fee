@@ -29,7 +29,7 @@ Rakuten's target is money spent and TopCashback's is cash back earned, so they a
 |---|---|---|
 | Cost to join | Free | Free |
 | When you are paid | February 15, May 15, August 15, November 15 | Any time, once cash back is "available" |
-| Minimum | About $5 confirmed ($5 on one Rakuten page, $5.01 in its terms) | None, per The Points Guy; some gift cards may have one |
+| Minimum | About $5 confirmed ($5 on its help page, $5.00 in its terms updated December 10, 2026) | None, per The Points Guy; some gift cards may have one |
 | Cash methods | Check, PayPal | Bank transfer, Venmo, PayPal |
 | Other methods | Amex Membership Rewards points, Bilt points, Samsung Cash | Gift cards; prepaid cards |
 | Wait before money is yours | Typically 3 to 14 weeks to confirm, then the next date | Set by each store; up to 90 days, per The Points Guy |

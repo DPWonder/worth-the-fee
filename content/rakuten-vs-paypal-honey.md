@@ -19,7 +19,7 @@ This page is information, not financial advice.
 | Main job | Cash back at stores | Tests coupon codes at checkout; points at participating stores |
 | What you earn | Cash back, or Amex or Bilt points | PayPal Rewards points; 100 points = $1 at PayPal checkout |
 | How you are paid | Check, PayPal, Samsung Cash or points | Points used at PayPal checkout, store e-gift cards, or a donation |
-| Minimum | $5 on the help page; $5.01 in the terms | 1,000 points ($10) for a gift card; for PayPal checkout, any minimum is shown when you redeem |
+| Minimum | $5 on the help page; $5.00 in the terms updated December 10, 2026 | 1,000 points ($10) for a gift card; for PayPal checkout, any minimum is shown when you redeem |
 | Wait | Typically 3 to 14 weeks to confirm, then the next of four payment dates | Pending in 2 to 14 days; stays pending about 60 to 90 days; then redeem on request |
 | Sign-up | Email and password, or Facebook, Google or Apple | Google, PayPal or Apple |
 | Do rewards expire | Idle 12 months: a $5 monthly fee may come out of the balance | Points expire unless you earn 10 points every 365 days, or meet PayPal's activity rule |

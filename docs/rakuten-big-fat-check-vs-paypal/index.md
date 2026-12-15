@@ -25,7 +25,7 @@ Rakuten's help pages do not say how many days a check takes in the mail or how f
 
 ## The dates and the minimum
 
-Only cash back the store has confirmed before a payment date is included. Anything under the minimum carries over. Rakuten's help page says $5 or more; its terms say $5.01. The next date after today is February 15, 2027.
+Only cash back the store has confirmed before a payment date is included. Anything under the minimum carries over. Rakuten's help page says $5 or more; its terms, updated December 10, 2026, say $5.00. The next date after today is February 15, 2027.
 
 The waits before a purchase counts are covered in [when Rakuten pays](/rakuten-when-do-you-get-paid/).
 

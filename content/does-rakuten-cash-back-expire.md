@@ -39,7 +39,7 @@ Rakuten's terms say it "reserves the right" to take the fee; whether it is taken
 
 Two things from Rakuten's own pages:
 
-- **Get paid.** Rakuten pays confirmed cash back on February 15, May 15, August 15 and November 15, once you have $5 or more confirmed, by PayPal or check, or as Bilt Points, Samsung Cash or, for eligible Amex card members, Membership Rewards points. Its terms set the minimum at $5.01; a balance below that stays in the account for the next payment date. More on [when Rakuten pays](/rakuten-when-do-you-get-paid/).
+- **Get paid.** Rakuten pays confirmed cash back on February 15, May 15, August 15 and November 15, once you have $5 or more confirmed, by PayPal or check, or as Bilt Points, Samsung Cash or, for eligible Amex card members, Membership Rewards points. Its terms, updated December 10, 2026, set the minimum at $5.00; a balance below that stays in the account for the next payment date. More on [when Rakuten pays](/rakuten-when-do-you-get-paid/).
 - **Start a shopping trip once a year.** The terms count starting a shopping trip, not only a purchase, as activity.
 
 A check that is never cashed is returned to your Rakuten account, subject to state abandoned property law, per Section 10.2 of the terms.

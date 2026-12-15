@@ -55,7 +55,7 @@ Every account earns cash back unless you change it. Rakuten lists these ways to 
 
 | Choice | What you provide | Minimum to be paid |
 |---|---|---|
-| PayPal | A valid PayPal email, used on only one Rakuten account | $5 on the help page; $5.01 in the terms |
+| PayPal | A valid PayPal email, used on only one Rakuten account | $5 on the help page; $5.00 in the terms updated December 10, 2026 |
 | Check | The name and mailing address in Account Settings | Same |
 | Amex points | The username and password of a US Membership Rewards account | 501 confirmed points |
 

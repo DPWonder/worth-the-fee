@@ -51,7 +51,7 @@ Capital One Shopping pays Shopping Rewards, not cash, so its rate and Rakuten's 
 | | Rakuten | TopCashback | Capital One Shopping |
 |---|---|---|---|
 | Paid as | Cash by PayPal or check, or Bilt Points, Samsung Cash, or Amex Membership Rewards points for eligible card members | Bank account, Venmo or PayPal, or a gift card | Shopping Rewards, redeemed for e-gift cards; no cash value |
-| Minimum payout | $5 confirmed (help page); $5.01 in its terms | Not stated on its payout help page | $5.00 of rewards, per its terms |
+| Minimum payout | $5 confirmed (help page); $5.00 in its terms updated December 10, 2026 | Not stated on its payout help page | $5.00 of rewards, per its terms |
 | When you are paid | February 15, May 15, August 15, November 15 | Any time, once cash back is available; transfer time not stated | When you redeem; digital gift cards can take up to three business days |
 | New-member bonus | Shown on the day you join; its welcome bonus FAQ asks for a $25 qualifying purchase within 90 days, and its referral terms ask for $50 within 90 days | A TopCashback partner join page showed $25 after $10 of cash back earned within 180 days | Its help center mentions sign-up and referral bonuses; amounts are set by the offer you join on |
 | Browser extension | Yes: Chrome, Safari, Firefox, Edge, Opera and Samsung on desktop, plus Safari on iOS | Yes: Chrome, Firefox, Safari and Edge, desktop only | Yes: Chrome, Firefox, Edge and Safari |

@@ -53,7 +53,7 @@ The 10% version is a separate offer, the Boost Bonus, capped at $50.00 in total;
 | Purchase confirmed by the store | Typically 3 to 14 weeks on the payment page; 3 to 17 weeks on the status page |
 | When a bonus is confirmed | At the same time as the cash back on the qualifying order |
 | Payment dates | February 15, May 15, August 15, November 15 |
-| Minimum balance to be paid | $5 on the help page; $5.01 in the terms |
+| Minimum balance to be paid | $5 on the help page; $5.00 in the terms updated December 10, 2026 |
 
 See also [the sign-up bonus as Amex points](/rakuten-sign-up-bonus-as-amex-points/).
 

@@ -61,7 +61,7 @@ Rakuten's page describes Etsy Insider, the store's buyer membership: 5% back in 
 
 Taxes and shipping do not count. On Etsy, shipping can be a large part of the total. An item priced at $30 with $9 shipping earns on $30: $0.30.
 
-Rakuten pays out once the balance reaches about $5. Its help page says $5 or more, and its terms say $5.01. At 1%, Etsy purchases alone would need about $500 to reach that. Cash back from other stores counts toward the same balance.
+Rakuten pays out once the balance reaches about $5. Its help page says $5 or more, and its terms, updated December 10, 2026, say $5.00. At 1%, Etsy purchases alone would need about $500 to reach that. Cash back from other stores counts toward the same balance.
 
 ## How it compares on the same day
 

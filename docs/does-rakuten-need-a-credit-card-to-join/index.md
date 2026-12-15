@@ -41,7 +41,7 @@ The terms list four conditions for payment: an active account, a valid email add
 
 No listed method is a direct deposit, so Rakuten does not ask for bank account or routing numbers. A check is deposited at your own bank; a PayPal balance is handled under PayPal's own rules. The trade-offs are on [check or PayPal](/rakuten-big-fat-check-vs-paypal/).
 
-The minimum is small but real. The terms say, "The minimum payout amount for Rewards is $5.01." The help page says $5 or more. A smaller balance carries over to the next payment date.
+The minimum is small but real. The terms say, "The minimum payout amount for Rewards is $5.00." (terms updated December 10, 2026) The help page says $5 or more. A smaller balance carries over to the next payment date.
 
 ## Does joining affect your credit
 

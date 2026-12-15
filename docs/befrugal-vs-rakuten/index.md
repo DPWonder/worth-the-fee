@@ -78,7 +78,7 @@ Rakuten's terms say its rates are personalized and may vary by member, so a sign
 |---|---|---|
 | Cost to join | Free | Free |
 | When you are paid | February 15, May 15, August 15, November 15 | On request; most payouts sent the next business day |
-| Minimum | $5 on the help page; $5.01 in the terms | $0.01 for PayPal, direct deposit, Venmo, Zelle; $25 for a check |
+| Minimum | $5 on the help page; $5.00 in the terms updated December 10, 2026 | $0.01 for PayPal, direct deposit, Venmo, Zelle; $25 for a check |
 | Methods | PayPal, check, Bilt Points, Samsung Cash, Amex Membership Rewards points for eligible card members | PayPal, check, direct deposit, Venmo, Zelle, eCards |
 | Wait before money is yours | Typically 3 to 14 weeks to confirm, then the next date | 30 to 90 days as "Verified"; the same page also says typically payable 15 to 60 days after purchase |
 | How often you can ask | Not applicable | Once every 15 days above $25, once every 30 days at $25 or less |

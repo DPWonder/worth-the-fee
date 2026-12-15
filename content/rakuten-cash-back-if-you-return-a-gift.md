@@ -80,7 +80,7 @@ Rakuten's help page lists four dates each year without naming a year. Rakuten's 
 | August 15, 2027 | April 1 to June 30, 2027 |
 | November 15, 2027 | July 1 to September 30, 2027 |
 
-The sources differ on the cutoff. The blog says the cash back must be confirmed by the end of the quarter; the help page says it must be confirmed before the payment date. The minimum is $5 on the help page and $5.01 in the terms, and a smaller balance carries over. Rakuten's terms say it may change the schedule. A December gift confirmed in 3 weeks would most likely be paid February 15, 2027; one confirmed in 14 weeks, May 15, 2027. More on [when Rakuten pays](/rakuten-when-do-you-get-paid/).
+The sources differ on the cutoff. The blog says the cash back must be confirmed by the end of the quarter; the help page says it must be confirmed before the payment date. The minimum is $5 on the help page and $5.00 in the terms updated December 10, 2026, and a smaller balance carries over. Rakuten's terms say it may change the schedule. A December gift confirmed in 3 weeks would most likely be paid February 15, 2027; one confirmed in 14 weeks, May 15, 2027. More on [when Rakuten pays](/rakuten-when-do-you-get-paid/).
 
 ## Returns and the $50 new-member bonus
 
