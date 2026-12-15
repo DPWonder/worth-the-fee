@@ -75,6 +75,8 @@ The page said within your first 30 days; the bonus terms it links to said within
 **Can you get the rakuten.com/50 bonus and the referral bonus?**
 No. The bonus terms say it cannot be combined with other offers, including the referral sign-up bonus.
 
+Asking which $50 is the real one? Rakuten's referral $50 (join through a member's link, $50 of purchases within 90 days) was read again on December 14, 2026 and is open until December 31: [Is the Rakuten $50 bonus real?](/is-the-rakuten-50-bonus-real/)
+
 ## Sources
 
 - [Rakuten: the $50 bonus page](https://www.rakuten.com/50)

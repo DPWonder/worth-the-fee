@@ -113,6 +113,8 @@ No. Rakuten's referral FAQ says a purchase or a few, and the offer terms speak o
 **Do gift cards count toward the Rakuten bonus?**
 Mostly no. Rakuten's help page says most gift cards are excluded from cash back, and a purchase must earn cash back to qualify.
 
+Wondering whether the $50 itself is still open? Rakuten's referral page was read again on December 14, 2026: [Is the Rakuten $50 bonus real?](/is-the-rakuten-50-bonus-real/)
+
 ## Sources
 
 - [Rakuten: Refer-a-friend page and current offer terms](https://www.rakuten.com/referral)
