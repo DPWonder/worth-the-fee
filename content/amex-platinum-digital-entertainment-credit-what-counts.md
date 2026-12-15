@@ -9,7 +9,7 @@ checked: 2026-12-08
 
 The credit covers Disney+ (and Disney+ bundles), Hulu, ESPN streaming, Paramount+, standalone Peacock, YouTube Premium, YouTube TV, The New York Times and The Wall Street Journal, when you pay the provider directly with an enrolled Platinum Card. Netflix, Spotify, Apple TV and Amazon Prime Video are not on the list.
 
-This page is information, not financial advice.
+This page is information, not financial advice. Thinking of applying? What a referral link showed on December 15, 2026 (worded "as high as 175,000" points after $12,000 of purchases in six months; Amex shows you your own number first) is on [Amex Platinum referral link, December 2026](/amex-platinum-referral-link-december-2026/).
 
 ## How the credit works
 
