@@ -51,7 +51,7 @@ Rakuten's rate moved from up to 6% to up to 7.5% on December 9, and BeFrugal's f
 On December 13, 2026, BeFrugal, at up to 13%, then Rakuten at up to 7.5% and Capital One Shopping at 0.5%. BeFrugal's headline was the highest on every morning from December 3 to 13.
 
 **How much cash back does Rakuten give at Best Buy today?**
-Up to 7.5% on December 13, 2026, as on every morning since December 9 (up to 6% on December 3 to 8), on select categories only. Laptops, desktops, Apple products and game consoles earn nothing.
+Up to 7.5% on December 13, 2026, as on every morning since December 9 (up to 6% on December 3 to 8), on select categories only. Apple products and game consoles earn nothing. Laptops and desktops are on Rakuten's excluded list, yet its rate list gave 6% for Dell laptops and 5% for Acer on December 12, 2026; which rule wins for a given laptop is not confirmed.
 
 **Is BeFrugal better than Rakuten at Best Buy?**
 On headline rates, yes on all eleven mornings from December 3 to 13, 2026; whether it is better for your purchase depends on whether the product is in a category that earns on either site.

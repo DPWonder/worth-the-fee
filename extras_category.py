@@ -28,9 +28,9 @@ READ = {"Best Buy": "2026-12-12"}
 # (what you are buying, what Rakuten's Best Buy page listed for it on READ, value recorded with an alert request)
 ROWS = {"Best Buy": [
     ("Sonos headphones, an HP printer or a Sony sound bar", "7.5%", "sonos-hp-sony-soundbar"),
-    ("A Dell laptop", "6%", "dell-laptop"),
+    ("A Dell laptop", "6% on the rate list; laptops are also on the excluded list, so not confirmed", "dell-laptop"),
     ("Blink home security", "6%", "blink"),
-    ("An Acer laptop or a Dyson appliance", "5%", "acer-dyson"),
+    ("An Acer laptop or a Dyson appliance", "5% on the rate list; for a laptop not confirmed (laptops are also on the excluded list)", "acer-dyson"),
     ("Ring", "3%", "ring"),
     ("A TCL TV", "2%", "tcl-tv"),
     ("Ninja or Shark", "2%", "ninja-shark"),
@@ -75,7 +75,7 @@ def block(b, store):
             f'<div class="tablewrap"><table><thead><tr><th>What you are buying</th><th>Rakuten at {e(store)}, read {e(date.fromisoformat(READ[store]).strftime("%b %-d"))}</th>'
             f'</tr></thead><tbody>{rows}</tbody></table></div>'
             f'<p>BeFrugal and Capital One Shopping publish their own lists for {e(store)}; this site has not read them, so their headline '
-            f'may not be the rate on your item either. The list a site shows on the day you buy is the one that counts.{more}</p>'
+            f'may not be the rate on your item either. Laptops and desktops are on Rakuten\'s excluded list as well as its rate list, so a laptop\'s rate is not confirmed until the cash back posts. The list a site shows on the day you buy is the one that counts.{more}</p>'
             f'{form}')
 
 

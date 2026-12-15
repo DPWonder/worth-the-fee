@@ -85,7 +85,7 @@ Restated in plain words from each store's own Rakuten page, where the full list 
 
 | Store | What Rakuten's terms say earns nothing |
 |---|---|
-| Best Buy | Only select categories earn; Apple products, laptops and desktops and game consoles earn nothing ([Best Buy on Rakuten](/rakuten-best-buy-cash-back-how-it-works/)) |
+| Best Buy | Only select categories earn; Apple products and game consoles earn nothing; laptops and desktops are on the excluded list, yet the rate list gives rates for some laptop brands, so which rule wins is not confirmed ([Best Buy on Rakuten](/rakuten-best-buy-cash-back-how-it-works/)) |
 | Macy's | Several brands earn nothing; mattresses, furniture, electronics and marketplace items earn 1.5% |
 | Chewy | Pet prescriptions, flea and tick products, and Autoship orders after the first |
 | adidas | Named collaborations such as Y-3, gift cards, and purchases in its Confirmed app |

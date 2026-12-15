@@ -25,6 +25,8 @@ grep -q "^$(date +%F)," research/befrugal-rates.csv 2>/dev/null || .venv/bin/pyt
 [ -f research/private/pages_today.py ] && { .venv/bin/python research/private/pages_today.py || { echo "PAGE LIMIT: today's new pages are over the limit. Move the unpublished new page(s) out of content/ to research/private/held-pages/, add a line to research/private/queue.md to release them tomorrow, and publish again. Fixes and links to existing pages are not limited."; exit 1; }; }
 .venv/bin/python check.py
 .venv/bin/python build.py
+# Owner 2026-12-14: one page must not give the same item a rate and "earns nothing"; the publish stops here if a built page does.
+.venv/bin/python two_answers.py || { echo "TWO ANSWERS ON ONE PAGE: fix the page named above (or add a line to ALLOW in two_answers.py with the reason) and publish again."; exit 1; }
 # The same limit again now that the generators have run: a page a script wrote straight into docs/ counts too.
 [ -f research/private/pages_today.py ] && { .venv/bin/python research/private/pages_today.py >/dev/null || { .venv/bin/python research/private/pages_today.py | tail -1; echo "PAGE LIMIT: with the generated pages, today's new pages are over the limit; nothing published. Hold the generator's new pages for tomorrow (or move unpublished content/ pages to research/private/held-pages/) and publish again. A fix to an existing page adds no page and is never blocked by this."; exit 1; }; }
 # Pages people arrive on must keep their title, address, buttons and place in search (research/private/protected.json).
