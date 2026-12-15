@@ -1,13 +1,13 @@
 ---
 title: Rakuten IHG cash back: does it work, and what is excluded?
 slug: rakuten-ihg-cash-back-how-it-works
-description: 6% on December 8, 2026, up from up to 5% on December 7. Stays paid with points, corporate and group rates, and changes made at the hotel earn nothing.
+description: 10% on December 14, 2026, up from 6% on Dec 8 to 13. Stays paid with points, corporate and group rates, and changes made at the hotel earn nothing.
 topic: rakuten
 cta: rakuten
-checked: 2026-12-08
+checked: 2026-12-14
 ---
 
-Yes. On Tuesday, December 8, 2026, Rakuten's IHG Hotels & Resorts page showed 6% cash back, up from up to 5% on December 7. On November 25, 2026, it showed 9%, raised from a base of 3%, across 18 listed brands. Rooms paid for with points, corporate, group and friends-and-family rates earn nothing, and a change made to the reservation at the hotel voids the cash back.
+Yes. On Monday, December 14, 2026, Rakuten's IHG Hotels & Resorts page showed 10% cash back, up from 6% on December 8 to 13, after up to 5% on December 7. On November 25, 2026, it showed 9%, raised from a base of 3%, across 18 listed brands. Rooms paid for with points, corporate, group and friends-and-family rates earn nothing, and a change made to the reservation at the hotel voids the cash back.
 
 This page is information, not financial advice. Rates change daily, so check the store page on Rakuten on the day you buy. For this morning's headline rate at other stores, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
@@ -71,7 +71,7 @@ Card rewards are separate and come on top; see [stacking with card rewards](/rak
 ## Quick answers
 
 **What rate does Rakuten pay at IHG?**
-6% on December 8, 2026, up from up to 5% on December 7. It was 9% on November 25, with a "was 3%" label. Rates change daily.
+10% on December 14, 2026, up from 6% on December 8 to 13, after up to 5% on December 7. It was 9% on November 25, with a "was 3%" label. Rates change daily.
 
 **Do award nights earn cash back?**
 No. Rooms booked and paid for with points are not eligible.
