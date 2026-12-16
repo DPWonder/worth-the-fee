@@ -1,15 +1,16 @@
-# Rakuten Casper cash back today: 3%
+# Rakuten Casper cash back today: 2%
 
 Source: https://itsworththefee.com/rakuten-casper-cash-back-how-it-works/
-Rates read: 2026-12-15
+Rates read: 2026-12-16
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On December 15, 2026, Rakuten's page for Casper showed 3% cash back. Rakuten's terms on that page, read December 8, 2026, say the Glow Light earns nothing, and cash back on a mattress posts after the 100-night trial ends. That is the lowest of our 14 daily readings since Dec 2; the highest was 4%, last seen Dec 4. BeFrugal's page for Casper showed up to 20% cash back the same morning.
+On December 16, 2026, Rakuten's page for Casper showed 2% cash back. Rakuten's terms on that page, read December 8, 2026, say the Glow Light earns nothing, and cash back on a mattress posts after the 100-night trial ends. That is the lowest of our 15 daily readings since Dec 2; the highest was 4%, last seen Dec 4. BeFrugal's page for Casper showed up to 20% cash back the same morning.
 
 ## Every reading of Casper
 
 | Day read | Headline rate |
 |---|---|
+| 2026-12-16 | 2% |
 | 2026-12-15 | 3% |
 | 2026-12-14 | 3% |
 | 2026-12-13 | 3% |
@@ -35,13 +36,13 @@ Read 2026-12-08.
 ## Quick answers
 
 **What is the Rakuten cash back rate at Casper today?**
-On December 15, 2026, Rakuten's page for Casper showed 3% cash back. Rakuten's terms on that page, read December 8, 2026, say the Glow Light earns nothing, and cash back on a mattress posts after the 100-night trial ends. That is the lowest of our 14 daily readings since Dec 2; the highest was 4%, last seen Dec 4. BeFrugal's page for Casper showed up to 20% cash back the same morning.
+On December 16, 2026, Rakuten's page for Casper showed 2% cash back. Rakuten's terms on that page, read December 8, 2026, say the Glow Light earns nothing, and cash back on a mattress posts after the 100-night trial ends. That is the lowest of our 15 daily readings since Dec 2; the highest was 4%, last seen Dec 4. BeFrugal's page for Casper showed up to 20% cash back the same morning.
 
 **What is the highest Rakuten rate Casper has shown?**
-The highest of our 14 daily readings since December 2, 2026 is 4% cash back, last seen December 4, 2026. The lowest is 3% cash back, last seen December 15, 2026.
+The highest of our 15 daily readings since December 2, 2026 is 4% cash back, last seen December 4, 2026. The lowest is 2% cash back, last seen December 16, 2026.
 
 **How often does the Rakuten rate at Casper change?**
-In 14 daily readings since December 2, 2026, the headline changed 1 time. It has shown 3% cash back since December 5, 2026.
+In 15 daily readings since December 2, 2026, the headline changed 2 times. It has shown 2% cash back since December 16, 2026.
 
 **What is excluded from Rakuten cash back at Casper?**
 As read on December 8, 2026 from the terms on Rakuten's page for Casper: The Glow Light earns nothing. Cash back on a mattress posts only after the 100-night guarantee period is over.

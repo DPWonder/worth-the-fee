@@ -1,13 +1,13 @@
 ---
 title: Rakuten Office Depot cash back: does it work, and what is excluded?
 slug: rakuten-office-depot-cash-back-how-it-works
-description: Up to 10% on December 14, 2026, up from 2% on Dec 10 to 13. Gift cards, postage stamps and Business Services orders earn nothing.
+description: 2% on December 16, 2026, as on Dec 15, down from up to 10% on Dec 14. Gift cards, postage stamps and Business Services orders earn nothing.
 topic: rakuten
 cta: rakuten
-checked: 2026-12-14
+checked: 2026-12-16
 ---
 
-Yes, Rakuten pays cash back at Office Depot and OfficeMax, which share one store page. On Monday, December 14, 2026, that page showed up to 10% cash back, up from 2% on December 10 to 13, after up to 8% on December 7 to 9. On November 25, 2026, it showed 2% with no raised rate. Gift cards, postage stamps and Business Services Division orders earn nothing, and the store's cookie consent must be accepted on its site.
+Yes, Rakuten pays cash back at Office Depot and OfficeMax, which share one store page. On Wednesday, December 16, 2026, Rakuten's Office Depot and OfficeMax page showed 2% cash back, as on December 15, down from up to 10% on December 14. On Monday, December 14, 2026, that page showed up to 10% cash back, up from 2% on December 10 to 13, after up to 8% on December 7 to 9. On November 25, 2026, it showed 2% with no raised rate. Gift cards, postage stamps and Business Services Division orders earn nothing, and the store's cookie consent must be accepted on its site.
 
 This page is information, not financial advice. Rates change daily, so check the store page on Rakuten on the day you buy. For this morning's headline rate at other stores, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
@@ -87,7 +87,7 @@ The posting line says cash back is added to the Rakuten account "tomorrow". Paym
 ## Quick answers
 
 **What rate does Rakuten pay at Office Depot?**
-Up to 10% on December 14, 2026, up from 2% on December 10 to 13. On November 25 it was 2% in every listed category. Rates change daily.
+2% on December 16, 2026, as on December 15, down from up to 10% on December 14. Up to 10% on December 14, 2026, up from 2% on December 10 to 13. On November 25 it was 2% in every listed category. Rates change daily.
 
 **Do gift cards bought there earn cash back?**
 No. Gift card purchases and postage stamps are on the excluded list.

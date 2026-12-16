@@ -1,22 +1,23 @@
 # What is BeFrugal's cash back rate at Ulta today?
 
 Source: https://itsworththefee.com/befrugal-ulta-cash-back-today/
-Rates read: 2026-12-15
+Rates read: 2026-12-16
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On December 15, 2026, BeFrugal's Ulta page showed a headline rate of 7%; Rakuten's showed 2% the same morning.
+On December 16, 2026, BeFrugal's Ulta page showed a headline rate of 7%; Rakuten's showed 2% the same morning.
 
-## BeFrugal and Rakuten at Ulta on December 15, 2026
+## BeFrugal and Rakuten at Ulta on December 16, 2026
 
-| Site | Rate on Dec 15 | Rate on Dec 14 |
+| Site | Rate on Dec 16 | Rate on Dec 15 |
 |---|---|---|
 | BeFrugal | 7% | 7% |
-| Rakuten | 2% | 10% |
+| Rakuten | 2% | 2% |
 
 BeFrugal's headline rate was the higher of the two that morning, by 5 percentage points.
 
 ## Every BeFrugal reading on file for Ulta
 
+- 2026-12-16: 7%
 - 2026-12-15: 7%
 - 2026-12-14: 7%
 - 2026-12-13: 7%
@@ -41,13 +42,13 @@ How BeFrugal's sign-up bonus works: https://itsworththefee.com/befrugal-sign-up-
 ## Quick answers
 
 **How much cash back does BeFrugal show at Ulta today?**
-On December 15, 2026, BeFrugal's Ulta page showed a headline rate of 7%; Rakuten's showed 2% the same morning. A rate can change within a day, so the rate BeFrugal shows when you activate is the one that counts.
+On December 16, 2026, BeFrugal's Ulta page showed a headline rate of 7%; Rakuten's showed 2% the same morning. A rate can change within a day, so the rate BeFrugal shows when you activate is the one that counts.
 
 **Does BeFrugal or Rakuten show more cash back at Ulta today?**
-On December 15, 2026, BeFrugal's Ulta page showed 7% and Rakuten's showed 2%. BeFrugal's headline rate was the higher of the two that morning, by 5 percentage points.
+On December 16, 2026, BeFrugal's Ulta page showed 7% and Rakuten's showed 2%. BeFrugal's headline rate was the higher of the two that morning, by 5 percentage points.
 
 **Has BeFrugal's rate at Ulta changed since the reading before?**
-BeFrugal's headline rate at Ulta was 7% on December 14, 2026 and 7% on December 15, 2026. It did not change between those two readings. 15 daily readings are on file for this store.
+BeFrugal's headline rate at Ulta was 7% on December 15, 2026 and 7% on December 16, 2026. It did not change between those two readings. 16 daily readings are on file for this store.
 
 ## Sources
 

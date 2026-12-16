@@ -1,15 +1,16 @@
-# Rakuten Mixbook cash back today: 10%
+# Rakuten Mixbook cash back today: 4%
 
 Source: https://itsworththefee.com/rakuten-mixbook-cash-back-how-it-works/
-Rates read: 2026-12-15
+Rates read: 2026-12-16
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On December 15, 2026, Rakuten's page for Mixbook showed 10% cash back. Rakuten's terms on that page, read December 5, 2026, say a coupon or promo code not found on Rakuten voids the cash back. In our 14 daily readings since Dec 2 it has ranged from 4% to 12% (the high last seen Dec 13). BeFrugal's page for Mixbook showed up to 13% cash back the same morning.
+On December 16, 2026, Rakuten's page for Mixbook showed 4% cash back. Rakuten's terms on that page, read December 5, 2026, say a coupon or promo code not found on Rakuten voids the cash back. That is the lowest of our 15 daily readings since Dec 2; the highest was 12%, last seen Dec 13. BeFrugal's page for Mixbook showed up to 13% cash back the same morning.
 
 ## Every reading of Mixbook
 
 | Day read | Headline rate |
 |---|---|
+| 2026-12-16 | 4% |
 | 2026-12-15 | 10% |
 | 2026-12-14 | 10% |
 | 2026-12-13 | 12% |
@@ -35,13 +36,13 @@ Read 2026-12-05.
 ## Quick answers
 
 **What is the Rakuten cash back rate at Mixbook today?**
-On December 15, 2026, Rakuten's page for Mixbook showed 10% cash back. Rakuten's terms on that page, read December 5, 2026, say a coupon or promo code not found on Rakuten voids the cash back. In our 14 daily readings since Dec 2 it has ranged from 4% to 12% (the high last seen Dec 13). BeFrugal's page for Mixbook showed up to 13% cash back the same morning.
+On December 16, 2026, Rakuten's page for Mixbook showed 4% cash back. Rakuten's terms on that page, read December 5, 2026, say a coupon or promo code not found on Rakuten voids the cash back. That is the lowest of our 15 daily readings since Dec 2; the highest was 12%, last seen Dec 13. BeFrugal's page for Mixbook showed up to 13% cash back the same morning.
 
 **What is the highest Rakuten rate Mixbook has shown?**
-The highest of our 14 daily readings since December 2, 2026 is 12% cash back, last seen December 13, 2026. The lowest is 4% cash back, last seen December 9, 2026.
+The highest of our 15 daily readings since December 2, 2026 is 12% cash back, last seen December 13, 2026. The lowest is 4% cash back, last seen December 16, 2026.
 
 **How often does the Rakuten rate at Mixbook change?**
-In 14 daily readings since December 2, 2026, the headline changed 5 times. It has shown 10% cash back since December 14, 2026.
+In 15 daily readings since December 2, 2026, the headline changed 6 times. It has shown 4% cash back since December 16, 2026.
 
 **What is excluded from Rakuten cash back at Mixbook?**
 As read on December 5, 2026 from the terms on Rakuten's page for Mixbook: A coupon or promo code not found on Rakuten voids the cash back. Cash back is added to the account within a few days.

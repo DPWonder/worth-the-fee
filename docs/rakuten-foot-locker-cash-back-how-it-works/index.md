@@ -1,11 +1,11 @@
 # Rakuten Foot Locker cash back: does it work, and what is excluded?
 
 Source: https://itsworththefee.com/rakuten-foot-locker-cash-back-how-it-works/
-Rate read from Rakuten: 2026-12-15
+Rate read from Rakuten: 2026-12-16
 Facts checked: 2026-12-15
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On December 15, 2026, Rakuten's page for Foot Locker showed 3% cash back (3 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the lowest of our 22 daily readings since Nov 24). BeFrugal's page for Foot Locker showed 9% cash back the same morning.
+On December 16, 2026, Rakuten's page for Foot Locker showed 3% cash back (3 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the lowest of our 23 daily readings since Nov 24). BeFrugal's page for Foot Locker showed 9% cash back the same morning.
 
 Yes, Rakuten pays cash back at Foot Locker. On Tuesday, December 15, 2026, Rakuten's Foot Locker page showed 3% cash back, down from 10% on December 14. On Monday, December 14, it showed 10% cash back, after 9% on December 11 to 13 and 10% on December 10. On November 25, 2026, it showed 9%, marked "was 3%". Jordan Retro, the New Balance 550 and five named Nike lines earn nothing, and neither do gift cards or orders with five or more of the same item.
 

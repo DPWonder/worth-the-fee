@@ -1,12 +1,12 @@
 # Which cash back site pays most at Hotels.com today?
 
 Source: https://itsworththefee.com/which-cash-back-site-pays-most-at-hotels-com/
-Rates read: 2026-12-15
+Rates read: 2026-12-16
 Publisher: Worth the Fee (independent; this page carries disclosed referral links)
 
-On December 15, 2026, of the two sites read that day, BeFrugal showed the higher headline rate at Hotels.com, up to 9% against up to 3% on Rakuten. Capital One Shopping has not been read since December 14, 2026 and is not ranked.
+On December 16, 2026, of the two sites read that day, BeFrugal showed the higher headline rate at Hotels.com, up to 9% against up to 3% on Rakuten. Capital One Shopping has not been read since December 14, 2026 and is not ranked.
 
-| Site | Hotels.com, 2026-12-15 |
+| Site | Hotels.com, 2026-12-16 |
 |---|---|
 | Rakuten | Up to 3% |
 | BeFrugal | Up to 9% |
@@ -18,7 +18,7 @@ This page is information, not financial advice.
 
 ## Which cash back site pays the most at Hotels.com today?
 
-On December 15, 2026, of the two sites read that day, BeFrugal showed the higher headline rate at Hotels.com, up to 9% against up to 3% on Rakuten. Capital One Shopping has not been read since December 14, 2026 and is not ranked.
+On December 16, 2026, of the two sites read that day, BeFrugal showed the higher headline rate at Hotels.com, up to 9% against up to 3% on Rakuten. Capital One Shopping has not been read since December 14, 2026 and is not ranked.
 
 ## Do the three sites pay in the same form?
 
@@ -26,5 +26,5 @@ Rakuten pays cash back by check or PayPal, or as Amex or Bilt points. BeFrugal p
 
 ## Is the Hotels.com rate the same on every item?
 
-Each site states its own exclusions on its Hotels.com page, and a rate can change within a day. These are the headline rates read once on December 15, 2026; the rate a site shows when you activate is the one that counts.
+Each site states its own exclusions on its Hotels.com page, and a rate can change within a day. These are the headline rates read once on December 16, 2026; the rate a site shows when you activate is the one that counts.
 

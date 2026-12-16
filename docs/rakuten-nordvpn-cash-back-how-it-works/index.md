@@ -1,15 +1,16 @@
 # Rakuten NordVPN cash back today: 100%
 
 Source: https://itsworththefee.com/rakuten-nordvpn-cash-back-how-it-works/
-Rates read: 2026-12-15
+Rates read: 2026-12-16
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On December 15, 2026, Rakuten's page for NordVPN showed 100% cash back. Rakuten's terms on that page, read December 2, 2026, say cash back is for new NordVPN customers only, on the first sign-up, once per Rakuten member. That is the highest of our 14 daily readings since Dec 2; the lowest was 20%, last seen Dec 13. BeFrugal's page for NordVPN showed 45% cash back the same morning. Capital One Shopping's page for NordVPN showed 0.5% back in Shopping Rewards, redeemed for e-gift cards, on December 14, 2026.
+On December 16, 2026, Rakuten's page for NordVPN showed 100% cash back. Rakuten's terms on that page, read December 2, 2026, say cash back is for new NordVPN customers only, on the first sign-up, once per Rakuten member. That is the highest of our 15 daily readings since Dec 2; the lowest was 20%, last seen Dec 13. BeFrugal's page for NordVPN showed 45% cash back the same morning. Capital One Shopping's page for NordVPN showed 0.5% back in Shopping Rewards, redeemed for e-gift cards, on December 14, 2026.
 
 ## Every reading of NordVPN
 
 | Day read | Headline rate |
 |---|---|
+| 2026-12-16 | 100% |
 | 2026-12-15 | 100% |
 | 2026-12-14 | 100% |
 | 2026-12-13 | 20% |
@@ -38,13 +39,13 @@ Read 2026-12-02.
 ## Quick answers
 
 **What is the Rakuten cash back rate at NordVPN today?**
-On December 15, 2026, Rakuten's page for NordVPN showed 100% cash back. Rakuten's terms on that page, read December 2, 2026, say cash back is for new NordVPN customers only, on the first sign-up, once per Rakuten member. That is the highest of our 14 daily readings since Dec 2; the lowest was 20%, last seen Dec 13. BeFrugal's page for NordVPN showed 45% cash back the same morning. Capital One Shopping's page for NordVPN showed 0.5% back in Shopping Rewards, redeemed for e-gift cards, on December 14, 2026.
+On December 16, 2026, Rakuten's page for NordVPN showed 100% cash back. Rakuten's terms on that page, read December 2, 2026, say cash back is for new NordVPN customers only, on the first sign-up, once per Rakuten member. That is the highest of our 15 daily readings since Dec 2; the lowest was 20%, last seen Dec 13. BeFrugal's page for NordVPN showed 45% cash back the same morning. Capital One Shopping's page for NordVPN showed 0.5% back in Shopping Rewards, redeemed for e-gift cards, on December 14, 2026.
 
 **What is the highest Rakuten rate NordVPN has shown?**
-The highest of our 14 daily readings since December 2, 2026 is 100% cash back, last seen December 15, 2026. The lowest is 20% cash back, last seen December 13, 2026.
+The highest of our 15 daily readings since December 2, 2026 is 100% cash back, last seen December 16, 2026. The lowest is 20% cash back, last seen December 13, 2026.
 
 **How often does the Rakuten rate at NordVPN change?**
-In 14 daily readings since December 2, 2026, the headline changed 4 times. It has shown 100% cash back since December 14, 2026.
+In 15 daily readings since December 2, 2026, the headline changed 4 times. It has shown 100% cash back since December 14, 2026.
 
 **What is excluded from Rakuten cash back at NordVPN?**
 As read on December 2, 2026 from the terms on Rakuten's page for NordVPN: New NordVPN customers only, on the first sign-up, one per Rakuten member. On a Plus, Complete or Prime bundle, only the Basic plan part of the price earns. NordPass, NordLocker, Incogni, Dedicated IP, NordLayer, business orders and refunded orders earn nothing. The order has to be completed on NordVPN's US site. A coupon code that is not listed on Rakuten voids the cash back.
