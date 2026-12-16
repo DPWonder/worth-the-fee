@@ -61,15 +61,8 @@ def read():
         o = first_offer(text(url))
         if o:
             rows.append([today, card, "public", *o])
-    ref = json.load(open(ROOT / "links.json")).get("chase", {}).get("url")
-    if ref:
-        t = text(ref)
-        o = first_offer(t, "You’ve been referred!") or first_offer(t, "You've been referred!")
-        if o:
-            rows.append([today, "Chase Sapphire Preferred", "referral", *o])
-        m = re.search(r"Chase Sapphire Reserve\s+([\d]{2,3},000)\s+bonus points", t)
-        if m:
-            rows.append([today, "Chase Sapphire Reserve", "referral", m.group(1), *reserve_terms(t, m.group(1))])
+    # 2026-12-16 (Dom): no automated job opens a referral destination, so the Chase referral page is no longer read here.
+    # Its last reading (2026-12-16) stays in research/card-offers.csv under its own date; build.py says when it was read.
     return rows
 
 

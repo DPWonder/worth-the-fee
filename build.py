@@ -2446,12 +2446,19 @@ def card_offer_page():
     last = max(r["date"] for r in rows)
     first = min(r["date"] for r in rows)
     now = {(r["card"], r["source"]): r for r in rows if r["date"] == last}
+    # Owner 2026-12-16 (Dom: no automated job opens a referral destination): the referral page is no longer read daily.
+    # Where the newest day has no referral row, the newest earlier reading stands in, said with its own date.
+    for _r in sorted((x for x in rows if x["source"] == "referral" and x["points"]), key=lambda x: x["date"]):
+        if (_r["card"], "referral") not in now or now[(_r["card"], "referral")]["date"] != last:
+            now[(_r["card"], "referral")] = _r
     def say(r):
         if not r:
             return "not read"
         t = f'{r["points"]} points'
         if r["spend"]:
             t += f' after {r["spend"]} of purchases in the first {r["months"]} months'
+        if r["date"] != last:
+            t += f' when last read on {long(r["date"])}'
         return t
     cards = ["Chase Sapphire Preferred", "Chase Sapphire Reserve"]
     pp, pr = now.get((cards[0], "public")), now.get((cards[0], "referral"))
@@ -2461,6 +2468,10 @@ def card_offer_page():
         a, b = now.get((card, "public")), now.get((card, "referral"))
         if not a or not b:
             return "Only one of the two pages could be read today."
+        if a["date"] != b["date"]:
+            x, y = int(a["points"].replace(",", "")), int(b["points"].replace(",", ""))
+            return ("The same figure as the referral page at its last reading." if x == y
+                    else "Different from the referral page at its last reading.")
         x, y = int(a["points"].replace(",", "")), int(b["points"].replace(",", ""))
         return "The same on both pages." if x == y else (f"The referral page showed {y - x:,} more points." if y > x else f"The public page showed {x - y:,} more points.")
     lead = pp or pr
