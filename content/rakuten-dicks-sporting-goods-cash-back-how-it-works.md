@@ -1,13 +1,13 @@
 ---
 title: Rakuten Dick's Sporting Goods cash back: does it work, and what is excluded?
 slug: rakuten-dicks-sporting-goods-cash-back-how-it-works
-description: Yes: 2% on December 14, 2026, down from 9% on Dec 9 to 11. Gift cards, warranties, services, three brands and bulk orders are excluded.
+description: Yes: up to 2% on December 16, 2026, as on Dec 15, after 9% on Dec 9 to 11. Gift cards, warranties, services, three brands and bulk orders are excluded.
 topic: rakuten
 cta: rakuten
-checked: 2026-12-14
+checked: 2026-12-16
 ---
 
-Yes. On Monday, December 14, 2026, Rakuten's Dick's Sporting Goods page showed 2% cash back, the same since December 12, after 9% on December 9 to 11 and 2% on December 1 to 8. On November 22, 2026, it showed 9%, raised from a usual 2%. Gift cards, extended warranties, services, three named brands, the part of an order paid with rewards and bulk orders are excluded.
+Yes. On Wednesday, December 16, 2026, Rakuten showed Dick's Sporting Goods at up to 2%, the same label as on December 15. On Monday, December 14, 2026, Rakuten's Dick's Sporting Goods page showed 2% cash back, the same since December 12, after 9% on December 9 to 11 and 2% on December 1 to 8. On November 22, 2026, it showed 9%, raised from a usual 2%. Gift cards, extended warranties, services, three named brands, the part of an order paid with rewards and bulk orders are excluded.
 
 This page is information, not financial advice. Rates change daily, so check the store page on Rakuten on the day you buy. For this morning's headline rate here and at other stores, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
