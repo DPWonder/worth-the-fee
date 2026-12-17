@@ -1,11 +1,11 @@
 # Rakuten Hotels.com cash back: does it work, and what is excluded?
 
 Source: https://itsworththefee.com/rakuten-hotels-com-cash-back-how-it-works/
-Rate read from Rakuten: 2026-12-16
+Rate read from Rakuten: 2026-12-17
 Facts checked: 2026-12-15
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On December 16, 2026, Rakuten's page for Hotels.com showed up to 3% cash back (up to 3 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the lowest of our 22 daily readings since Nov 25). BeFrugal's page for Hotels.com showed up to 9% cash back the same morning.
+On December 17, 2026, Rakuten's page for Hotels.com showed up to 3% cash back (up to 3 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the lowest of our 23 daily readings since Nov 25). BeFrugal's page for Hotels.com showed up to 9% cash back the same morning.
 
 Yes. On Tuesday, December 15, 2026, Rakuten's Hotels.com page showed up to 3% cash back, down from up to 10% on December 14. On Monday, December 14, it showed up to 10% cash back, after up to 6% on December 8 to 13 and up to 3% on December 2 to 7. On November 25, 2026, the page showed up to 3%: 3% on hotel bookings and 1% on cars, raised from a base of 1%. The biggest limit is coupon codes: the terms say cash back is not available when a coupon code is used, and it is credited only for completed hotel stays.
 

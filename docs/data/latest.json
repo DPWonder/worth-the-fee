@@ -6,7 +6,7 @@
  "how_read": "Once a day, at about 5 AM Pacific, a script reads each public page and records what it shows.",
  "date_read": "2026-12-17",
  "rakuten_store_rates": {
-  "date_read": "2026-12-16",
+  "date_read": "2026-12-17",
   "page": "https://itsworththefee.com/rakuten-cash-back-rates-today-by-store/",
   "history": "https://itsworththefee.com/data/rakuten-rates.csv",
   "rates": {
@@ -64,14 +64,14 @@
    "Belk": "2%",
    "Belkin": "None",
    "Benefit Cosmetics": "2%",
-   "Bergdorf Goodman": "Up to 20%",
+   "Bergdorf Goodman": "2%",
    "Best Buy": "Up to 9%",
    "Best Western": "2%",
    "Billabong": "2%",
    "Birkenstock": "2%",
    "Bissell": "2%",
    "Blinds.com": "2%",
-   "Bloomingdale's": "10%",
+   "Bloomingdale's": "2%",
    "Blue Apron": "20%",
    "Blue Nile": "None",
    "Bluemercury": "2%",
@@ -99,7 +99,7 @@
    "Canon": "Up to 2.5%",
    "Caraway": "2%",
    "Carhartt": "2%",
-   "Carter's": "4%",
+   "Carter's": "10%",
    "Casper": "2%",
    "CB2": "Up to 4%",
    "Chaco": "3%",
@@ -137,7 +137,7 @@
    "Disney Store": "2%",
    "Disney+": "Up to $15",
    "DJI": "2%",
-   "DKNY": "2%",
+   "DKNY": "6%",
    "Dollar Tree": "2%",
    "Dooney & Bourke": "5%",
    "DoorDash": "None",
@@ -224,7 +224,7 @@
    "J.Crew Factory": "2%",
    "J.Jill": "4%",
    "Janie and Jack": "2%",
-   "Jared": "4%",
+   "Jared": "10%",
    "JBL": "2%",
    "JCPenney": "None",
    "JD Sports": "3%",
@@ -234,7 +234,7 @@
    "Jos. A. Bank": "2.5%",
    "Journeys": "3%",
    "Kate Spade": "2%",
-   "Kay Jewelers": "4%",
+   "Kay Jewelers": "10%",
    "Kayak": "None",
    "Keds": "2%",
    "Keen": "4%",
@@ -242,7 +242,7 @@
    "Kenneth Cole": "4%",
    "Keurig": "2%",
    "Kids Foot Locker": "3%",
-   "Kiehl's": "2%",
+   "Kiehl's": "4%",
    "Kipling": "None",
    "Kirkland's": "None",
    "KitchenAid": "3%",
@@ -274,7 +274,7 @@
    "Lululemon": "None",
    "Lulus": "2%",
    "MAC Cosmetics": "2%",
-   "Macy's": "6%",
+   "Macy's": "4%",
    "Madewell": "2%",
    "Mango": "2%",
    "Marc Jacobs": "2%",
@@ -293,7 +293,7 @@
    "Michael Kors Outlet": "2%",
    "Mint Mobile": "Up to $10",
    "Minted": "2%",
-   "Mixbook": "4%",
+   "Mixbook": "10%",
    "ModCloth": "5%",
    "Monoprice": "2%",
    "Motorola": "2%",
@@ -306,14 +306,14 @@
    "Nautica": "2%",
    "NBA Store": "2%",
    "Nectar": "5%",
-   "Neiman Marcus": "Up to 15%",
+   "Neiman Marcus": "2%",
    "Nespresso": "None",
    "Net-a-Porter": "2%",
    "Netgear": "3%",
    "New Balance": "3%",
    "Newegg": "1%",
    "NFL Shop": "2%",
-   "Nike": "6%",
+   "Nike": "8%",
    "Nine West": "2%",
    "Nordstrom": "None",
    "Nordstrom Rack": "2%",
@@ -323,7 +323,7 @@
    "Oakley": "Up to 4%",
    "Office Depot": "2%",
    "Old Navy": "2%",
-   "Omaha Steaks": "8%",
+   "Omaha Steaks": "10%",
    "Oofos": "2%",
    "Orbitz": "Up to 3%",
    "Oriental Trading": "2%",
@@ -513,157 +513,72 @@
    "Zwilling": "1.5%"
   },
   "stores_read": 501,
-  "compared_with": "2026-12-15",
+  "compared_with": "2026-12-16",
   "rose": [
    {
-    "store": "Bergdorf Goodman",
-    "from": "2%",
-    "to": "Up to 20%"
-   },
-   {
-    "store": "Estee Lauder",
-    "from": "3%",
+    "store": "Carter's",
+    "from": "4%",
     "to": "10%"
    },
    {
-    "store": "NARS",
-    "from": "10%",
-    "to": "15%"
+    "store": "Jared",
+    "from": "4%",
+    "to": "10%"
    },
    {
-    "store": "Backcountry",
-    "from": "3%",
+    "store": "Kay Jewelers",
+    "from": "4%",
+    "to": "10%"
+   },
+   {
+    "store": "Mixbook",
+    "from": "4%",
+    "to": "10%"
+   },
+   {
+    "store": "DKNY",
+    "from": "2%",
     "to": "6%"
    },
    {
-    "store": "Booking.com",
-    "from": "Up to 6%",
-    "to": "Up to 8%"
+    "store": "Kiehl's",
+    "from": "2%",
+    "to": "4%"
    },
    {
-    "store": "Best Buy",
-    "from": "Up to 7.5%",
-    "to": "Up to 9%"
+    "store": "Nike",
+    "from": "6%",
+    "to": "8%"
+   },
+   {
+    "store": "Omaha Steaks",
+    "from": "8%",
+    "to": "10%"
    }
   ],
   "fell": [
    {
-    "store": "Birkenstock",
+    "store": "Bergdorf Goodman",
+    "from": "Up to 20%",
+    "to": "2%"
+   },
+   {
+    "store": "Neiman Marcus",
+    "from": "Up to 15%",
+    "to": "2%"
+   },
+   {
+    "store": "Bloomingdale's",
     "from": "10%",
     "to": "2%"
    },
    {
-    "store": "Bluemercury",
-    "from": "10%",
-    "to": "2%"
-   },
-   {
-    "store": "Carhartt",
-    "from": "10%",
-    "to": "2%"
-   },
-   {
-    "store": "iHerb",
-    "from": "10%",
-    "to": "2%"
-   },
-   {
-    "store": "MAC Cosmetics",
-    "from": "10%",
-    "to": "2%"
-   },
-   {
-    "store": "Marc Jacobs",
-    "from": "10%",
-    "to": "2%"
-   },
-   {
-    "store": "Maurices",
-    "from": "10%",
-    "to": "2%"
-   },
-   {
-    "store": "Nautica",
-    "from": "10%",
-    "to": "2%"
-   },
-   {
-    "store": "Origins",
-    "from": "10%",
-    "to": "2%"
-   },
-   {
-    "store": "Rack Room Shoes",
-    "from": "10%",
-    "to": "2%"
-   },
-   {
-    "store": "UNTUCKit",
-    "from": "10%",
-    "to": "2.5%"
-   },
-   {
-    "store": "Bass Pro Shops",
-    "from": "10%",
-    "to": "3%"
-   },
-   {
-    "store": "Bobbi Brown",
-    "from": "10%",
+    "store": "Macy's",
+    "from": "6%",
     "to": "4%"
-   },
-   {
-    "store": "Hugo Boss",
-    "from": "10%",
-    "to": "4%"
-   },
-   {
-    "store": "LensCrafters",
-    "from": "10%",
-    "to": "4%"
-   },
-   {
-    "store": "Lucky Brand",
-    "from": "10%",
-    "to": "4%"
-   },
-   {
-    "store": "Mixbook",
-    "from": "10%",
-    "to": "4%"
-   },
-   {
-    "store": "LG",
-    "from": "10%",
-    "to": "5%"
-   },
-   {
-    "store": "Aldo",
-    "from": "4%",
-    "to": "2%"
-   },
-   {
-    "store": "Philips Home Appliances",
-    "from": "4%",
-    "to": "2%"
-   },
-   {
-    "store": "Stuart Weitzman",
-    "from": "4%",
-    "to": "2%"
-   },
-   {
-    "store": "Agoda",
-    "from": "5%",
-    "to": "4%"
-   },
-   {
-    "store": "Casper",
-    "from": "3%",
-    "to": "2%"
    }
   ],
-  "unchanged": 460,
+  "unchanged": 477,
   "changes_page": "https://itsworththefee.com/rakuten-cash-back-rate-changes-today/"
  },
  "rakuten_promotions": {

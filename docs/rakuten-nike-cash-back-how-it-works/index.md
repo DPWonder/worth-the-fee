@@ -1,13 +1,13 @@
 # Rakuten Nike cash back: does it work, and what is excluded?
 
 Source: https://itsworththefee.com/rakuten-nike-cash-back-how-it-works/
-Rate read from Rakuten: 2026-12-16
-Facts checked: 2026-12-15
+Rate read from Rakuten: 2026-12-17
+Facts checked: 2026-12-17
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On December 16, 2026, Rakuten's page for Nike showed 6% cash back (6 Membership Rewards points per dollar if your Rakuten account is set to Amex points; our 23 daily readings since Nov 24 range from 2% to 10%). BeFrugal's page for Nike showed 8% cash back the same morning.
+On December 17, 2026, Rakuten's page for Nike showed 8% cash back (8 Membership Rewards points per dollar if your Rakuten account is set to Amex points; our 24 daily readings since Nov 24 range from 2% to 10%). BeFrugal's page for Nike showed 10% cash back the same morning.
 
-Yes. On Tuesday, December 15, 2026, Rakuten's Nike page showed 6% cash back, down from 10% on December 14. On Monday, December 14, it showed 10% cash back, marked "was 2%", the third morning in a row at 10%. It showed 4% on December 10 and 10% on December 1. New releases, select Jordans, purchases in the SNKRS app, gift cards and orders paid with gift cards are excluded.
+Yes. On Thursday, December 17, 2026, Rakuten's Nike page showed 8% cash back, up from 6% on December 16. Yes. On Tuesday, December 15, 2026, Rakuten's Nike page showed 6% cash back, down from 10% on December 14. On Monday, December 14, it showed 10% cash back, marked "was 2%", the third morning in a row at 10%. It showed 4% on December 10 and 10% on December 1. New releases, select Jordans, purchases in the SNKRS app, gift cards and orders paid with gift cards are excluded.
 
 This page is information, not financial advice. Rates change daily, so check the store page on Rakuten on the day you buy. For this morning's headline rate here and at other stores, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
@@ -90,7 +90,7 @@ Online purchases typically take 3 to 14 weeks to be confirmed, then are paid on 
 ## Quick answers
 
 **What rate does Rakuten pay at Nike?**
-6% on December 15, 2026, down from 10% on December 14. 10% on December 14, 2026, against a usual 2%. It was 10% on December 12 and 13, 8% on December 11 and 4% on December 10. Rates change daily.
+8% on December 17, 2026, up from 6% on December 16. 6% on December 15, 2026, down from 10% on December 14. 10% on December 14, 2026, against a usual 2%. It was 10% on December 12 and 13, 8% on December 11 and 4% on December 10. Rates change daily.
 
 **Do new releases and Jordans earn cash back?**
 New releases and select Jordans are excluded. The terms do not list which ones.

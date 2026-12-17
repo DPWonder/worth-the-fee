@@ -1,15 +1,16 @@
 # Rakuten Shutterfly cash back today: 2%
 
 Source: https://itsworththefee.com/rakuten-shutterfly-cash-back-how-it-works/
-Rates read: 2026-12-16
+Rates read: 2026-12-17
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On December 16, 2026, Rakuten's page for Shutterfly showed 2% cash back. Rakuten's terms on that page, read December 3, 2026, say only Shutterfly.com orders earn; Lifetouch, prepaid plans and gift cards earn nothing. That is the lowest of our 18 daily readings since Nov 29; the highest was 4%, last seen Dec 10. BeFrugal's page for Shutterfly showed up to 8% cash back the same morning.
+On December 17, 2026, Rakuten's page for Shutterfly showed 2% cash back. Rakuten's terms on that page, read December 3, 2026, say only Shutterfly.com orders earn; Lifetouch, prepaid plans and gift cards earn nothing. That is the lowest of our 19 daily readings since Nov 29; the highest was 4%, last seen Dec 10. BeFrugal's page for Shutterfly showed up to 8% cash back the same morning.
 
 ## Every reading of Shutterfly
 
 | Day read | Headline rate |
 |---|---|
+| 2026-12-17 | 2% |
 | 2026-12-16 | 2% |
 | 2026-12-15 | 2% |
 | 2026-12-14 | 2% |
@@ -40,13 +41,13 @@ Read 2026-12-03.
 ## Quick answers
 
 **What is the Rakuten cash back rate at Shutterfly today?**
-On December 16, 2026, Rakuten's page for Shutterfly showed 2% cash back. Rakuten's terms on that page, read December 3, 2026, say only Shutterfly.com orders earn; Lifetouch, prepaid plans and gift cards earn nothing. That is the lowest of our 18 daily readings since Nov 29; the highest was 4%, last seen Dec 10. BeFrugal's page for Shutterfly showed up to 8% cash back the same morning.
+On December 17, 2026, Rakuten's page for Shutterfly showed 2% cash back. Rakuten's terms on that page, read December 3, 2026, say only Shutterfly.com orders earn; Lifetouch, prepaid plans and gift cards earn nothing. That is the lowest of our 19 daily readings since Nov 29; the highest was 4%, last seen Dec 10. BeFrugal's page for Shutterfly showed up to 8% cash back the same morning.
 
 **What is the highest Rakuten rate Shutterfly has shown?**
-The highest of our 18 daily readings since November 29, 2026 is 4% cash back, last seen December 10, 2026. The lowest is 2% cash back, last seen December 16, 2026.
+The highest of our 19 daily readings since November 29, 2026 is 4% cash back, last seen December 10, 2026. The lowest is 2% cash back, last seen December 17, 2026.
 
 **How often does the Rakuten rate at Shutterfly change?**
-In 18 daily readings since November 29, 2026, the headline changed 4 times. It has shown 2% cash back since December 11, 2026.
+In 19 daily readings since November 29, 2026, the headline changed 4 times. It has shown 2% cash back since December 11, 2026.
 
 **What is excluded from Rakuten cash back at Shutterfly?**
 As read on December 3, 2026 from the terms on Rakuten's page for Shutterfly: Only purchases on Shutterfly.com earn. Lifetouch.com purchases earn nothing. Prepaid plans and gift cards earn nothing.

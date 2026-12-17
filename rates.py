@@ -195,7 +195,7 @@ def fetch(store):
             head = r.read(200000).decode("utf-8", "ignore")
     except Exception:
         return None
-    m = re.search(r"<title>([^<]*)</title>", head)
+    m = re.search(r"<title[^>]*>([^<]*)</title>", head)
     if not m:
         return None
     title = html.unescape(m.group(1))

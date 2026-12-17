@@ -1,11 +1,11 @@
 # Rakuten Samsung cash back: does it work, and what is excluded?
 
 Source: https://itsworththefee.com/rakuten-samsung-cash-back-how-it-works/
-Rate read from Rakuten: 2026-12-16
+Rate read from Rakuten: 2026-12-17
 Facts checked: 2026-12-14
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On December 16, 2026, Rakuten's page for Samsung showed up to 3% cash back (up to 3 Membership Rewards points per dollar if your Rakuten account is set to Amex points; our 23 daily readings since Nov 24 range from up to 2% to up to 6%). BeFrugal's page for Samsung showed 7% cash back the same morning.
+On December 17, 2026, Rakuten's page for Samsung showed up to 3% cash back (up to 3 Membership Rewards points per dollar if your Rakuten account is set to Amex points; our 24 daily readings since Nov 24 range from up to 2% to up to 6%). BeFrugal's page for Samsung showed 7% cash back the same morning.
 
 Yes. On Monday, December 14, 2026, Rakuten's Samsung page showed up to 3% cash back, the same since December 9, after up to 2% on December 7 to 8 and up to 6% on December 1 to 6. On November 21, 2026, it showed 2%, with phones, TVs and appliances all listed at that rate. Cash back is paid only on the amount left after trade-in credit or Samsung Rewards, and Employee Perks orders, memory, Samsung Care+ and gift cards earn nothing.
 
