@@ -4,7 +4,7 @@
  "license": "https://creativecommons.org/licenses/by/4.0/",
  "credit_as": "Source: Worth the Fee (itsworththefee.com)",
  "how_read": "Once a day, at about 5 AM Pacific, a script reads each public page and records what it shows.",
- "date_read": "2026-12-16",
+ "date_read": "2026-12-17",
  "rakuten_store_rates": {
   "date_read": "2026-12-16",
   "page": "https://itsworththefee.com/rakuten-cash-back-rates-today-by-store/",
@@ -667,7 +667,7 @@
   "changes_page": "https://itsworththefee.com/rakuten-cash-back-rate-changes-today/"
  },
  "rakuten_promotions": {
-  "date_read": "2026-12-16",
+  "date_read": "2026-12-17",
   "page": "https://itsworththefee.com/is-rakuten-having-a-sale-today/",
   "page_read": "https://www.rakuten.com/f/promotion",
   "headline": "Extra Cash Back stores",
@@ -675,7 +675,7 @@
   "end_date_stated": ""
  },
  "chase_sapphire_welcome_offers": {
-  "date_read": "2026-12-16",
+  "date_read": "2026-12-17",
   "page": "https://itsworththefee.com/chase-sapphire-bonus-today/",
   "offers": [
    {
@@ -691,25 +691,11 @@
     "bonus_points": 100000,
     "after_spending": "$6,000",
     "within_months": "3"
-   },
-   {
-    "card": "Chase Sapphire Preferred",
-    "read_from": "a refer-a-friend page",
-    "bonus_points": 75000,
-    "after_spending": "$5,000",
-    "within_months": "3"
-   },
-   {
-    "card": "Chase Sapphire Reserve",
-    "read_from": "a refer-a-friend page",
-    "bonus_points": 100000,
-    "after_spending": "$6,000",
-    "within_months": "3"
    }
   ]
  },
  "befrugal_store_rates": {
-  "date_read": "2026-12-16",
+  "date_read": "2026-12-17",
   "page": "https://itsworththefee.com/rakuten-vs-befrugal-rates-today/",
   "history": "https://itsworththefee.com/data/befrugal-rates.csv",
   "how_read": "The headline rate on each store's public page on befrugal.com; 'Up to' is recorded when the page says it.",
@@ -873,7 +859,7 @@
    "L'Occitane": "7.5%",
    "L.L.Bean": "8.0%",
    "La-Z-Boy": "9.0%",
-   "Lancome": "2.0%",
+   "Lancome": "1.2%",
    "Lands' End": "9.0%",
    "Lane Bryant": "7.0%",
    "LEGO": "8.0%",
@@ -909,7 +895,7 @@
    "New Balance": "10.0%",
    "Newegg": "6.0%",
    "NFL Shop": "9.0%",
-   "Nike": "8.0%",
+   "Nike": "10.0%",
    "Nordstrom": "None",
    "Nordstrom Rack": "None",
    "NordVPN": "45.0%",
@@ -1002,8 +988,8 @@
    "Tommy Hilfiger": "7.0%",
    "Torrid": "8.0%",
    "Tory Burch": "6.0%",
-   "Tractor Supply": "2.0%",
-   "Travelocity": "Up to 5.0%",
+   "Tractor Supply": "1.2%",
+   "Travelocity": "Up to 3.0%",
    "Trip.com": "Up to 12.0%",
    "Tripadvisor": "None",
    "Tumi": "6.0%",
