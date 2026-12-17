@@ -2486,7 +2486,15 @@ def card_offer_page():
     days = sorted({r["date"] for r in rows}, reverse=True)
     by = {(r["date"], r["card"], r["source"]): r["points"] for r in rows}
     hist = "".join(f"<tr><td>{long(d)}</td>" + "".join(f"<td>{esc(by.get((d, c, s), 'not read'))}</td>" for c in cards for s in ("public", "referral")) + "</tr>" for d in days[:60])
-    changed = [d for i, d in enumerate(days[:-1]) if any(by.get((d, c, s)) != by.get((days[i + 1], c, s)) for c in cards for s in ("public", "referral"))]
+    # Owner 2026-12-17: a figure changed only when two actual readings of the same page differ. Since Dec 17 the referral
+    # page is no longer read (Dom, 12-16), and a day with no reading had counted as a change.
+    changed = []
+    for c in cards:
+        for s in ("public", "referral"):
+            seq = [by[(d, c, s)] for d in sorted(days) if (d, c, s) in by]
+            dts = [d for d in sorted(days) if (d, c, s) in by]
+            changed += [dts[i + 1] for i in range(len(seq) - 1) if seq[i] != seq[i + 1]]
+    changed.sort(reverse=True)
     change_line = (f"The figures last changed on {long(changed[0])}." if changed else
                    f"No figure has changed since the first reading on {long(first)}.")
     faq = [("What is the Chase Sapphire Preferred welcome bonus today?", f"On {long(last)}, Chase's public page showed {say(pp)}."),

@@ -6,7 +6,7 @@ Publisher: Worth the Fee (independent; this page carries a disclosed referral li
 
 On December 17, 2026, Chase's public page for the Sapphire Preferred showed 75,000 points after $5,000 of purchases in the first 3 months, and a refer-a-friend page showed 75,000 points after $5,000 of purchases in the first 3 months when last read on December 16, 2026. The same figure as the referral page at its last reading. For the Sapphire Reserve the public page showed 100,000 points after $6,000 of purchases in the first 3 months and the referral page showed 100,000 points after $6,000 of purchases in the first 3 months when last read on December 16, 2026.
 
-The figures last changed on December 17, 2026.
+No figure has changed since the first reading on December 1, 2026.
 
 - Chase Sapphire Preferred: public 75,000 points after $5,000 of purchases in the first 3 months; referral 75,000 points after $5,000 of purchases in the first 3 months when last read on December 16, 2026. The same figure as the referral page at its last reading.
 - Chase Sapphire Reserve: public 100,000 points after $6,000 of purchases in the first 3 months; referral 100,000 points after $6,000 of purchases in the first 3 months when last read on December 16, 2026. The same figure as the referral page at its last reading.
