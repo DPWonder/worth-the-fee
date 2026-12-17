@@ -497,7 +497,10 @@ ANSWER_PAGES = {
 
 # Questions answered by a page that a desk re-reads by hand: its front-matter description is the dated answer. Named
 # only when the page was checked on the newest reading day or the day before (E071, owner review 2026-12-07).
-PAGE_ANSWERS = [("What is the Amex Platinum welcome offer right now?", "amex-platinum-welcome-offer-today"),
+# Owner 2026-12-17 (founder review): the Rakuten sign-up bonus page lost its llms.txt line in the Dec 8 cut, the week
+# ChatGPT stopped landing people on it; it comes back first. Shown only while the page is re-read (checked) daily.
+PAGE_ANSWERS = [("What is the Rakuten sign-up bonus right now?", "rakuten-sign-up-bonus-december-2026"),
+                ("What is the Amex Platinum welcome offer right now?", "amex-platinum-welcome-offer-today"),
                 ("Is the Chase checking bonus higher with a referral link?", "chase-checking-referral-link-vs-opening-directly"),
                 ("Can I get the Fetch referral bonus without a referral code?", "fetch-referral-code-vs-signing-up-directly")]
 
