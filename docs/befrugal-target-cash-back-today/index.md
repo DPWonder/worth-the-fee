@@ -2,18 +2,18 @@
 
 Source: https://itsworththefee.com/befrugal-target-cash-back-today/
 Rates read: 2026-12-18
-Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
+Publisher: Worth the Fee (independent; this page carries disclosed referral links)
 
-On December 18, 2026, BeFrugal's Target page showed a headline rate of 0.1%; Rakuten's page for the store was not read that morning.
+On December 18, 2026, BeFrugal's Target page showed a headline rate of 0.1%; Rakuten's showed 1% the same morning.
 
 ## BeFrugal and Rakuten at Target on December 18, 2026
 
 | Site | Rate on Dec 18 | Rate on Dec 17 |
 |---|---|---|
 | BeFrugal | 0.1% | 0.1% |
-| Rakuten | Not read | 1% |
+| Rakuten | 1% | 1% |
 
-Only one of the two sites was read for this store that morning, so they are not compared.
+Rakuten's headline rate was the higher of the two that morning, by 0.9 percentage points.
 
 ## Every BeFrugal reading on file for Target
 
@@ -44,10 +44,10 @@ How BeFrugal's sign-up bonus works: https://itsworththefee.com/befrugal-sign-up-
 ## Quick answers
 
 **How much cash back does BeFrugal show at Target today?**
-On December 18, 2026, BeFrugal's Target page showed a headline rate of 0.1%; Rakuten's page for the store was not read that morning. A rate can change within a day, so the rate BeFrugal shows when you activate is the one that counts.
+On December 18, 2026, BeFrugal's Target page showed a headline rate of 0.1%; Rakuten's showed 1% the same morning. A rate can change within a day, so the rate BeFrugal shows when you activate is the one that counts.
 
 **Does BeFrugal or Rakuten show more cash back at Target today?**
-On December 18, 2026, BeFrugal's Target page showed 0.1% and Rakuten's showed no reading. Only one of the two sites was read for this store that morning, so they are not compared.
+On December 18, 2026, BeFrugal's Target page showed 0.1% and Rakuten's showed 1%. Rakuten's headline rate was the higher of the two that morning, by 0.9 percentage points.
 
 **Has BeFrugal's rate at Target changed since the reading before?**
 BeFrugal's headline rate at Target was 0.1% on December 17, 2026 and 0.1% on December 18, 2026. It did not change between those two readings. 18 daily readings are on file for this store.
@@ -55,4 +55,4 @@ BeFrugal's headline rate at Target was 0.1% on December 17, 2026 and 0.1% on Dec
 ## Sources
 
 - BeFrugal's Target store page: https://www.befrugal.com/store/target/
-- Our readings: https://itsworththefee.com/data/befrugal-rates.csv
+- Our readings: https://itsworththefee.com/data/befrugal-rates.csv and https://itsworththefee.com/data/rakuten-rates.csv

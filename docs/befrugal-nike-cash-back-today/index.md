@@ -2,18 +2,18 @@
 
 Source: https://itsworththefee.com/befrugal-nike-cash-back-today/
 Rates read: 2026-12-18
-Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
+Publisher: Worth the Fee (independent; this page carries disclosed referral links)
 
-On December 18, 2026, BeFrugal's Nike page showed a headline rate of 4%; Rakuten's page for the store was not read that morning.
+On December 18, 2026, BeFrugal's Nike page showed a headline rate of 4%; Rakuten's showed 8% the same morning.
 
 ## BeFrugal and Rakuten at Nike on December 18, 2026
 
 | Site | Rate on Dec 18 | Rate on Dec 17 |
 |---|---|---|
 | BeFrugal | 4% | 10% |
-| Rakuten | Not read | 8% |
+| Rakuten | 8% | 8% |
 
-Only one of the two sites was read for this store that morning, so they are not compared.
+Rakuten's headline rate was the higher of the two that morning, by 4 percentage points.
 
 ## Every BeFrugal reading on file for Nike
 
@@ -44,10 +44,10 @@ How BeFrugal's sign-up bonus works: https://itsworththefee.com/befrugal-sign-up-
 ## Quick answers
 
 **How much cash back does BeFrugal show at Nike today?**
-On December 18, 2026, BeFrugal's Nike page showed a headline rate of 4%; Rakuten's page for the store was not read that morning. A rate can change within a day, so the rate BeFrugal shows when you activate is the one that counts.
+On December 18, 2026, BeFrugal's Nike page showed a headline rate of 4%; Rakuten's showed 8% the same morning. A rate can change within a day, so the rate BeFrugal shows when you activate is the one that counts.
 
 **Does BeFrugal or Rakuten show more cash back at Nike today?**
-On December 18, 2026, BeFrugal's Nike page showed 4% and Rakuten's showed no reading. Only one of the two sites was read for this store that morning, so they are not compared.
+On December 18, 2026, BeFrugal's Nike page showed 4% and Rakuten's showed 8%. Rakuten's headline rate was the higher of the two that morning, by 4 percentage points.
 
 **Has BeFrugal's rate at Nike changed since the reading before?**
 BeFrugal's headline rate at Nike was 10% on December 17, 2026 and 4% on December 18, 2026. That is down 6 percentage points. 18 daily readings are on file for this store.
@@ -55,4 +55,4 @@ BeFrugal's headline rate at Nike was 10% on December 17, 2026 and 4% on December
 ## Sources
 
 - BeFrugal's Nike store page: https://www.befrugal.com/store/nike/
-- Our readings: https://itsworththefee.com/data/befrugal-rates.csv
+- Our readings: https://itsworththefee.com/data/befrugal-rates.csv and https://itsworththefee.com/data/rakuten-rates.csv

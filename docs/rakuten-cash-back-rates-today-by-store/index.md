@@ -1,16 +1,16 @@
 # Rakuten cash back rates today, by store: 501 stores, read every morning
 
 Source: https://itsworththefee.com/rakuten-cash-back-rates-today-by-store/
-Facts checked: 2026-12-17
+Facts checked: 2026-12-18
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On December 17, 2026, the highest headline Rakuten rates among 501 large stores read were NordVPN (100%), McAfee (95%), Teleflora (22%), Blue Apron (20%), Norton (20%). The table below lists every store read, the rate shown on its Rakuten page that day, and whether it moved since the last reading. The reading was taken at about 6:35 AM Pacific time.
+On December 18, 2026, the highest headline Rakuten rates among 501 large stores read were NordVPN (100%), McAfee (95%), Teleflora (22%), Blue Apron (20%), Foot Locker (20%). The table below lists every store read, the rate shown on its Rakuten page that day, and whether it moved since the last reading. The reading was taken at about 6:36 AM Pacific time.
 
 This page is information, not financial advice. Rates change daily, and sometimes within a day, so the rate on Rakuten at the moment you activate is the one that counts.
 
 Whether Rakuten is running a double cash back or site-wide sale today, and which stores it covers, is on [is Rakuten having a sale today](/is-rakuten-having-a-sale-today/).
 
-## Rates read on December 17, 2026
+## Rates read on December 18, 2026
 
 "Up to" means the top rate applies to some categories or brands only; most items usually earn less. "None" means the store has a Rakuten page but it showed no cash back that day.
 
@@ -20,25 +20,22 @@ Whether Rakuten is running a double cash back or site-wide sale today, and which
 | [McAfee](/rakuten-mcafee-cash-back-how-it-works/) | 95% | Same |
 | [Teleflora](/rakuten-teleflora-cash-back-how-it-works/) | 22% | Same |
 | [Blue Apron](/rakuten-blue-apron-cash-back-how-it-works/) | 20% | Same |
+| [Foot Locker](/rakuten-foot-locker-cash-back-how-it-works/) | 20% | Was 3% |
 | [Norton](/rakuten-norton-cash-back-how-it-works/) | 20% | Same |
-| 1-800-Flowers | 15% | Same |
 | [FTD](/rakuten-ftd-cash-back-how-it-works/) | 15% | Same |
 | [NARS](/rakuten-nars-cash-back-how-it-works/) | 15% | Same |
 | [ProFlowers](/rakuten-proflowers-cash-back-how-it-works/) | 15% | Same |
-| [Carter's](/rakuten-carters-cash-back-how-it-works/) | 10% | Was 4% |
 | [Dermstore](/rakuten-dermstore-cash-back-how-it-works/) | 10% | Same |
 | [Dyson](/rakuten-dyson-cash-back-how-it-works/) | 10% | Same |
 | [Estee Lauder](/rakuten-estee-lauder-cash-back-how-it-works/) | 10% | Same |
-| [Jared](/rakuten-jared-cash-back-how-it-works/) | 10% | Was 4% |
-| [Kay Jewelers](/rakuten-kay-jewelers-cash-back-how-it-works/) | 10% | Was 4% |
-| [Mixbook](/rakuten-mixbook-cash-back-how-it-works/) | 10% | Was 4% |
-| [Omaha Steaks](/rakuten-omaha-steaks-cash-back-how-it-works/) | 10% | Was 8% |
 | [Viator](/rakuten-viator-cash-back-how-it-works/) | 10% | Same |
 | [Best Buy](/rakuten-best-buy-cash-back-how-it-works/) | Up to 9% | Same |
 | [Vitamix](/rakuten-vitamix-cash-back-how-it-works/) | 9% | Same |
-| [Booking.com](/rakuten-expedia-booking-com-cash-back/) | Up to 8% | Same |
+| The Bouqs | 8.5% | Was 4% |
+| [Clinique](/rakuten-clinique-cash-back-how-it-works/) | 8% | Was 2% |
 | [Finish Line](/rakuten-finish-line-cash-back-how-it-works/) | 8% | Same |
-| [Nike](/rakuten-nike-cash-back-how-it-works/) | 8% | Was 6% |
+| [Nike](/rakuten-nike-cash-back-how-it-works/) | 8% | Same |
+| [Omaha Steaks](/rakuten-omaha-steaks-cash-back-how-it-works/) | 8% | Was 10% |
 | [Priceline](/rakuten-priceline-cash-back-how-it-works/) | Up to 8% | Same |
 | [Ray-Ban](/rakuten-ray-ban-cash-back-how-it-works/) | Up to 8% | Same |
 | [Sunglass Hut](/rakuten-sunglass-hut-cash-back-how-it-works/) | Up to 8% | Same |
@@ -48,10 +45,13 @@ Whether Rakuten is running a double cash back or site-wide sale today, and which
 | Solo Stove | 7% | Same |
 | [1-800-PetMeds](/rakuten-1-800-petmeds-cash-back-how-it-works/) | 6% | Same |
 | [Backcountry](/rakuten-backcountry-cash-back-how-it-works/) | 6% | Same |
-| DKNY | 6% | Was 2% |
+| [Booking.com](/rakuten-expedia-booking-com-cash-back/) | Up to 6% | Was up to 8% |
+| DKNY | 6% | Same |
 | DreamCloud | 6% | Same |
 | Florsheim | 6% | Same |
 | [Shein](/rakuten-shein-cash-back-how-it-works/) | 6% | Same |
+| Soma | 6% | Was 4% |
+| Sperry | 6% | Was 2% |
 | Woot | Up to 6% | Same |
 | Arc'teryx | 5% | Same |
 | [Avis](/rakuten-avis-cash-back-how-it-works/) | 5% | Same |
@@ -74,28 +74,30 @@ Whether Rakuten is running a double cash back or site-wide sale today, and which
 | [1-800 Contacts](/rakuten-1-800-contacts-cash-back-how-it-works/) | 4% | Same |
 | [Adidas](/rakuten-adidas-cash-back-how-it-works/) | Up to 4% | Same |
 | Aeropostale | 4% | Same |
-| Agoda | 4% | Same |
 | [AliExpress](/rakuten-aliexpress-cash-back-how-it-works/) | 4% | Same |
 | Anker | 4% | Same |
 | [Bobbi Brown](/rakuten-bobbi-brown-cash-back-how-it-works/) | 4% | Same |
 | Calvin Klein | 4% | Same |
+| [Carter's](/rakuten-carters-cash-back-how-it-works/) | 4% | Was 10% |
 | CB2 | Up to 4% | Same |
 | [Crate & Barrel](/rakuten-crate-and-barrel-cash-back-how-it-works/) | Up to 4% | Same |
 | Cricut | 4% | Same |
-| Eileen Fisher | 4% | Same |
 | [Grubhub](/rakuten-grubhub-cash-back-how-it-works/) | Up to 4% | Same |
 | Helzberg Diamonds | 4% | Same |
 | Hugo Boss | 4% | Same |
 | J.Jill | 4% | Same |
+| [Jared](/rakuten-jared-cash-back-how-it-works/) | 4% | Was 10% |
+| [Kay Jewelers](/rakuten-kay-jewelers-cash-back-how-it-works/) | 4% | Was 10% |
 | [Keen](/rakuten-keen-cash-back-how-it-works/) | 4% | Same |
 | Kenneth Cole | 4% | Same |
-| Kiehl's | 4% | Was 2% |
+| Kiehl's | 4% | Same |
 | [L'Occitane](/rakuten-loccitane-cash-back-how-it-works/) | 4% | Same |
 | [LensCrafters](/rakuten-lenscrafters-cash-back-how-it-works/) | 4% | Same |
 | Lucky Brand | 4% | Same |
-| [Macy's](/rakuten-macys-cash-back-how-it-works/) | 4% | Was 6% |
+| [Macy's](/rakuten-macys-cash-back-how-it-works/) | 4% | Same |
 | [Mattress Firm](/rakuten-mattress-firm-cash-back-how-it-works/) | Up to 4% | Same |
 | Meta | 4% | Same |
+| [Mixbook](/rakuten-mixbook-cash-back-how-it-works/) | 4% | Was 10% |
 | [NYX Cosmetics](/rakuten-nyx-cosmetics-cash-back-how-it-works/) | 4% | Same |
 | [Oakley](/rakuten-oakley-cash-back-how-it-works/) | Up to 4% | Same |
 | Panasonic | 4% | Same |
@@ -103,11 +105,9 @@ Whether Rakuten is running a double cash back or site-wide sale today, and which
 | SharkNinja | 4% | Same |
 | [Sixt](/rakuten-sixt-cash-back-how-it-works/) | 4% | Same |
 | Snapfish | 4% | Same |
-| Soma | 4% | Same |
 | [Staples](/rakuten-staples-cash-back-how-it-works/) | Up to 4% | Same |
 | [Tarte](/rakuten-tarte-cash-back-how-it-works/) | 4% | Same |
 | The Body Shop | 4% | Same |
-| The Bouqs | 4% | Same |
 | Tripadvisor | 4% | Same |
 | [Under Armour](/rakuten-under-armour-cash-back-how-it-works/) | 4% | Same |
 | Vistaprint | 4% | Same |
@@ -115,6 +115,7 @@ Whether Rakuten is running a double cash back or site-wide sale today, and which
 | Rent the Runway | 3.5% | Same |
 | Tommy John | 3.5% | Same |
 | Acer | 3% | Same |
+| Agoda | 3% | Was 4% |
 | All-Clad | 3% | Same |
 | Asics | 3% | Same |
 | [Bass Pro Shops](/rakuten-bass-pro-shops-cash-back-how-it-works/) | 3% | Same |
@@ -127,7 +128,6 @@ Whether Rakuten is running a double cash back or site-wide sale today, and which
 | [CVS](/rakuten-cvs-cash-back-how-it-works/) | 3% | Same |
 | [Expedia](/rakuten-expedia-booking-com-cash-back/) | Up to 3% | Same |
 | Farfetch | 3% | Same |
-| [Foot Locker](/rakuten-foot-locker-cash-back-how-it-works/) | 3% | Same |
 | Hanes | 3% | Same |
 | [Hey Dude](/rakuten-hey-dude-cash-back-how-it-works/) | 3% | Same |
 | [Hoka](/rakuten-hoka-cash-back-how-it-works/) | 3% | Same |
@@ -162,6 +162,7 @@ Whether Rakuten is running a double cash back or site-wide sale today, and which
 | Volcom | 3% | Same |
 | [Vrbo](/rakuten-vrbo-cash-back-how-it-works/) | 3% | Same |
 | Whirlpool | 3% | Same |
+| Windsor | 3% | Was 2% |
 | BaubleBar | 2.5% | Same |
 | [Canon](/rakuten-canon-cash-back-how-it-works/) | Up to 2.5% | Same |
 | Diesel | 2.5% | Same |
@@ -176,6 +177,7 @@ Whether Rakuten is running a double cash back or site-wide sale today, and which
 | Samsonite | 2.5% | Same |
 | SanDisk | 2.5% | Same |
 | UNTUCKit | 2.5% | Same |
+| 1-800-Flowers | 2% | Was 15% |
 | Abercrombie & Fitch | 2% | Same |
 | Abt | 2% | Same |
 | [Academy Sports](/rakuten-academy-sports-cash-back-how-it-works/) | 2% | Same |
@@ -205,13 +207,13 @@ Whether Rakuten is running a double cash back or site-wide sale today, and which
 | Bed Bath & Beyond | 2% | Same |
 | [Belk](/rakuten-belk-cash-back-how-it-works/) | 2% | Same |
 | Benefit Cosmetics | 2% | Same |
-| Bergdorf Goodman | 2% | Was up to 20% |
+| Bergdorf Goodman | 2% | Same |
 | Best Western | 2% | Same |
 | Billabong | 2% | Same |
 | Birkenstock | 2% | Same |
 | Bissell | 2% | Same |
 | Blinds.com | 2% | Same |
-| [Bloomingdale's](/rakuten-bloomingdales-cash-back-how-it-works/) | 2% | Was 10% |
+| [Bloomingdale's](/rakuten-bloomingdales-cash-back-how-it-works/) | 2% | Same |
 | [Bluemercury](/rakuten-bluemercury-cash-back-how-it-works/) | 2% | Same |
 | Boden | 2% | Same |
 | Bombas | 2% | Same |
@@ -231,7 +233,6 @@ Whether Rakuten is running a double cash back or site-wide sale today, and which
 | Charlotte Tilbury | 2% | Same |
 | [Chewy](/rakuten-chewy-cash-back-how-it-works/) | 2% | Same |
 | Chico's | 2% | Same |
-| [Clinique](/rakuten-clinique-cash-back-how-it-works/) | 2% | Same |
 | Coach | 2% | Same |
 | Coach Outlet | 2% | Same |
 | [Cole Haan](/rakuten-cole-haan-cash-back-how-it-works/) | 2% | Same |
@@ -253,6 +254,7 @@ Whether Rakuten is running a double cash back or site-wide sale today, and which
 | Ecco | 2% | Same |
 | [Eddie Bauer](/rakuten-eddie-bauer-cash-back-how-it-works/) | 2% | Same |
 | Edible Arrangements | 2% | Same |
+| Eileen Fisher | 2% | Was 4% |
 | Epson | 2% | Same |
 | Everlane | 2% | Same |
 | Famous Footwear | 2% | Same |
@@ -321,7 +323,7 @@ Whether Rakuten is running a double cash back or site-wide sale today, and which
 | Naturalizer | 2% | Same |
 | [Nautica](/rakuten-nautica-cash-back-how-it-works/) | 2% | Same |
 | NBA Store | 2% | Same |
-| [Neiman Marcus](/rakuten-neiman-marcus-cash-back-how-it-works/) | 2% | Was up to 15% |
+| [Neiman Marcus](/rakuten-neiman-marcus-cash-back-how-it-works/) | 2% | Same |
 | Net-a-Porter | 2% | Same |
 | NFL Shop | 2% | Same |
 | Nine West | 2% | Same |
@@ -373,7 +375,6 @@ Whether Rakuten is running a double cash back or site-wide sale today, and which
 | Sony | 2% | Same |
 | Sorel | 2% | Same |
 | Spanx | 2% | Same |
-| Sperry | 2% | Same |
 | Stadium Goods | 2% | Same |
 | Stanley | 2% | Same |
 | [Steve Madden](/rakuten-steve-madden-cash-back-how-it-works/) | 2% | Same |
@@ -412,7 +413,6 @@ Whether Rakuten is running a double cash back or site-wide sale today, and which
 | [Walgreens](/rakuten-walgreens-cash-back-how-it-works/) | 2% | Same |
 | Warby Parker | 2% | Same |
 | White House Black Market | 2% | Same |
-| Windsor | 2% | Same |
 | Wrangler | 2% | Same |
 | Yeti | 2% | Same |
 | Zales | 2% | Same |
@@ -520,18 +520,21 @@ Whether Rakuten is running a double cash back or site-wide sale today, and which
 
 ## What changed since the last reading
 
-- **Carter's:** 4% on 12/16, 10% today.
-- **Jared:** 4% on 12/16, 10% today.
-- **Kay Jewelers:** 4% on 12/16, 10% today.
-- **Mixbook:** 4% on 12/16, 10% today.
-- **Omaha Steaks:** 8% on 12/16, 10% today.
-- **Nike:** 6% on 12/16, 8% today.
-- **DKNY:** 2% on 12/16, 6% today.
-- **Kiehl's:** 2% on 12/16, 4% today.
-- **Macy's:** 6% on 12/16, 4% today.
-- **Bergdorf Goodman:** up to 20% on 12/16, 2% today.
-- **Bloomingdale's:** 10% on 12/16, 2% today.
-- **Neiman Marcus:** up to 15% on 12/16, 2% today.
+- **Foot Locker:** 3% on 12/17, 20% today.
+- **The Bouqs:** 4% on 12/17, 8.5% today.
+- **Clinique:** 2% on 12/17, 8% today.
+- **Omaha Steaks:** 10% on 12/17, 8% today.
+- **Booking.com:** up to 8% on 12/17, up to 6% today.
+- **Soma:** 4% on 12/17, 6% today.
+- **Sperry:** 2% on 12/17, 6% today.
+- **Carter's:** 10% on 12/17, 4% today.
+- **Jared:** 10% on 12/17, 4% today.
+- **Kay Jewelers:** 10% on 12/17, 4% today.
+- **Mixbook:** 10% on 12/17, 4% today.
+- **Agoda:** 4% on 12/17, 3% today.
+- **Windsor:** 2% on 12/17, 3% today.
+- **1-800-Flowers:** 15% on 12/17, 2% today.
+- **Eileen Fisher:** 4% on 12/17, 2% today.
 
 Readings on this page started on 11/24/2026. Each reading is the headline rate in the title of the store's own page on Rakuten, taken once a day, usually early in the morning, Pacific time. A store marked "First reading" was added to the list that day.
 
@@ -567,7 +570,7 @@ A purchase usually shows as pending within days, then is confirmed after the sto
 ## Quick answers
 
 **Which store has the highest Rakuten rate today?**
-Among the stores read on December 17, 2026, the highest headline rates were NordVPN (100%), McAfee (95%), Teleflora (22%), Blue Apron (20%), Norton (20%). These are ceilings; most items earn less.
+Among the stores read on December 18, 2026, the highest headline rates were NordVPN (100%), McAfee (95%), Teleflora (22%), Blue Apron (20%), Foot Locker (20%). These are ceilings; most items earn less.
 
 **How often do Rakuten rates change?**
 Daily, and sometimes during the day. This page is read once each morning, so check the store's Rakuten page before buying.

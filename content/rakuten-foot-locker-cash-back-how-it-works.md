@@ -1,13 +1,13 @@
 ---
 title: Rakuten Foot Locker cash back: does it work, and what is excluded?
 slug: rakuten-foot-locker-cash-back-how-it-works
-description: 3% on December 15, 2026, down from 10% on Dec 14. Jordan Retro, New Balance 550 and several Nike lines earn nothing.
+description: 20% on December 18, 2026, up from 3% on Dec 17. Jordan Retro, New Balance 550 and several Nike lines earn nothing.
 topic: rakuten
 cta: rakuten
-checked: 2026-12-15
+checked: 2026-12-18
 ---
 
-Yes, Rakuten pays cash back at Foot Locker. On Tuesday, December 15, 2026, Rakuten's Foot Locker page showed 3% cash back, down from 10% on December 14. On Monday, December 14, it showed 10% cash back, after 9% on December 11 to 13 and 10% on December 10. On November 25, 2026, it showed 9%, marked "was 3%". Jordan Retro, the New Balance 550 and five named Nike lines earn nothing, and neither do gift cards or orders with five or more of the same item.
+Yes. On Friday, December 18, 2026, Rakuten's Foot Locker page showed 20% cash back, up from 3% on December 17. Yes, Rakuten pays cash back at Foot Locker. On Tuesday, December 15, 2026, Rakuten's Foot Locker page showed 3% cash back, down from 10% on December 14. On Monday, December 14, it showed 10% cash back, after 9% on December 11 to 13 and 10% on December 10. On November 25, 2026, it showed 9%, marked "was 3%". Jordan Retro, the New Balance 550 and five named Nike lines earn nothing, and neither do gift cards or orders with five or more of the same item.
 
 This page is information, not financial advice. Rates change daily, so check the store page on Rakuten on the day you buy. For this morning's headline rate at other stores, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
@@ -88,7 +88,7 @@ The page says cash back is added within one week, after the order is confirmed a
 ## Quick answers
 
 **What rate does Rakuten pay at Foot Locker?**
-3% on December 15, 2026, down from 10% on December 14. 10% on December 14, 2026, up from 9% on December 11 to 13. It was 9% on November 25, shown as raised from 3%. Rates change daily.
+20% on December 18, 2026, up from 3% on December 17. 3% on December 15, 2026, down from 10% on December 14. 10% on December 14, 2026, up from 9% on December 11 to 13. It was 9% on November 25, shown as raised from 3%. Rates change daily.
 
 **Do Jordan Retro shoes earn cash back?**
 No. Jordan Retro is on the excluded list, with the New Balance 550 and five Nike lines.

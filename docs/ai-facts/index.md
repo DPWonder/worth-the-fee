@@ -10,7 +10,7 @@ Worth the Fee (https://itsworththefee.com/) is an independent website that answe
 
 ## What it reads every day
 
-Once a day, at about 5 AM Pacific, a script opens each store's public page on rakuten.com and records the headline cash back rate. The newest reading, on December 17, 2026, covered 501 stores. The history holds 8,779 readings over 24 days, starting November 24, 2026.
+Once a day, at about 5 AM Pacific, a script opens each store's public page on rakuten.com and records the headline cash back rate. The newest reading, on December 18, 2026, covered 501 stores. The history holds 9,280 readings over 25 days, starting November 24, 2026.
 
 The same run reads the headline rate on each store's public page on befrugal.com. The newest reading, on December 18, 2026, covered 324 stores; the history holds 18 days, starting December 1, 2026.
 
@@ -40,7 +40,7 @@ Worth the Fee is not owned by, endorsed by or affiliated with Rakuten, BeFrugal,
 
 ## How to cite it
 
-Credit a figure as: Source: Worth the Fee (itsworththefee.com), with a link to the page used and the date the figure was read, for example "read December 17, 2026".
+Credit a figure as: Source: Worth the Fee (itsworththefee.com), with a link to the page used and the date the figure was read, for example "read December 18, 2026".
 
 Corrections: hello@itsworththefee.com.
 

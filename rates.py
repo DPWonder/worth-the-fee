@@ -192,13 +192,20 @@ def fetch(store):
     try:
         req = urllib.request.Request(url, headers={"User-Agent": UA})
         with urllib.request.urlopen(req, timeout=40) as r:
-            head = r.read(200000).decode("utf-8", "ignore")
+            head = r.read().decode("utf-8", "ignore")
     except Exception:
         return None
     m = re.search(r"<title[^>]*>([^<]*)</title>", head)
-    if not m:
-        return None
-    title = html.unescape(m.group(1))
+    title = html.unescape(m.group(1)) if m else ""
+    # 2026-12-18: Rakuten's store-page title became the generic "Rakuten: Shop. Get Cash Back. Repeat.";
+    # the store's headline rate is now in the page data, once per page, as the store's own tile.
+    if not re.search(r"Cash Back|Coupons Only", title, re.I) or title.startswith("Rakuten:"):
+        # Stores with an in-store offer write it as "10% Online"; use it only when every tile agrees.
+        tiles = {re.sub(r"\s+(Online|Cash Back)$", "", html.unescape(t)).strip()
+                 for t in re.findall(r'"onlinecashback_text":"([^"]*)"', head)}
+        if len(tiles) != 1:
+            return None
+        title = "& " + tiles.pop() + " Cash Back"
     r = re.search(r"&\s+((?:Up to\s+)?[\d.]+%\s+Cash Back|No Cash Back|Coupons Only|(?:Up to\s+)?\$[\d.]+\s+Cash Back)", title, re.I)
     if not r:
         return None

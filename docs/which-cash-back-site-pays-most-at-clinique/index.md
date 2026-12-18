@@ -1,14 +1,14 @@
 # Which cash back site pays most at Clinique today?
 
 Source: https://itsworththefee.com/which-cash-back-site-pays-most-at-clinique/
-Rates read: 2026-12-17
+Rates read: 2026-12-18
 Publisher: Worth the Fee (independent; this page carries disclosed referral links)
 
-On December 17, 2026, of the two sites read that day, BeFrugal showed the higher headline rate at Clinique, 7% against 2% on Rakuten. Capital One Shopping has not been read since December 14, 2026 and is not ranked.
+On December 18, 2026, of the two sites read that day, Rakuten showed the higher headline rate at Clinique, 8% against 7% on BeFrugal. Capital One Shopping has not been read since December 14, 2026 and is not ranked.
 
-| Site | Clinique, 2026-12-17 |
+| Site | Clinique, 2026-12-18 |
 |---|---|
-| Rakuten | 2% |
+| Rakuten | 8% |
 | BeFrugal | 7% |
 | Capital One Shopping | Not read since December 14, 2026 |
 
@@ -18,7 +18,7 @@ This page is information, not financial advice.
 
 ## Which cash back site pays the most at Clinique today?
 
-On December 17, 2026, of the two sites read that day, BeFrugal showed the higher headline rate at Clinique, 7% against 2% on Rakuten. Capital One Shopping has not been read since December 14, 2026 and is not ranked.
+On December 18, 2026, of the two sites read that day, Rakuten showed the higher headline rate at Clinique, 8% against 7% on BeFrugal. Capital One Shopping has not been read since December 14, 2026 and is not ranked.
 
 ## Do the three sites pay in the same form?
 
@@ -26,5 +26,5 @@ Rakuten pays cash back by check or PayPal, or as Amex or Bilt points. BeFrugal p
 
 ## Is the Clinique rate the same on every item?
 
-Each site states its own exclusions on its Clinique page, and a rate can change within a day. These are the headline rates read once on December 17, 2026; the rate a site shows when you activate is the one that counts.
+Each site states its own exclusions on its Clinique page, and a rate can change within a day. These are the headline rates read once on December 18, 2026; the rate a site shows when you activate is the one that counts.
 

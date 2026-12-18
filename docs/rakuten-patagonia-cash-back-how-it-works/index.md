@@ -1,15 +1,16 @@
 # Rakuten Patagonia cash back today: 7%
 
 Source: https://itsworththefee.com/rakuten-patagonia-cash-back-how-it-works/
-Rates read: 2026-12-17
+Rates read: 2026-12-18
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On December 17, 2026, Rakuten's page for Patagonia showed 7% cash back. Rakuten's terms on that page, read December 2, 2026, say Worn Wear orders, Pro discount orders, gift cards and orders paid with a gift card earn nothing. That is the highest of our 19 daily readings since Nov 29; the lowest was 5%, last seen Dec 14.
+On December 18, 2026, Rakuten's page for Patagonia showed 7% cash back. Rakuten's terms on that page, read December 2, 2026, say Worn Wear orders, Pro discount orders, gift cards and orders paid with a gift card earn nothing. That is the highest of our 20 daily readings since Nov 29; the lowest was 5%, last seen Dec 14.
 
 ## Every reading of Patagonia
 
 | Day read | Headline rate |
 |---|---|
+| 2026-12-18 | 7% |
 | 2026-12-17 | 7% |
 | 2026-12-16 | 7% |
 | 2026-12-15 | 7% |
@@ -42,13 +43,13 @@ Read 2026-12-02.
 ## Quick answers
 
 **What is the Rakuten cash back rate at Patagonia today?**
-On December 17, 2026, Rakuten's page for Patagonia showed 7% cash back. Rakuten's terms on that page, read December 2, 2026, say Worn Wear orders, Pro discount orders, gift cards and orders paid with a gift card earn nothing. That is the highest of our 19 daily readings since Nov 29; the lowest was 5%, last seen Dec 14.
+On December 18, 2026, Rakuten's page for Patagonia showed 7% cash back. Rakuten's terms on that page, read December 2, 2026, say Worn Wear orders, Pro discount orders, gift cards and orders paid with a gift card earn nothing. That is the highest of our 20 daily readings since Nov 29; the lowest was 5%, last seen Dec 14.
 
 **What is the highest Rakuten rate Patagonia has shown?**
-The highest of our 19 daily readings since November 29, 2026 is 7% cash back, last seen December 17, 2026. The lowest is 5% cash back, last seen December 14, 2026.
+The highest of our 20 daily readings since November 29, 2026 is 7% cash back, last seen December 18, 2026. The lowest is 5% cash back, last seen December 14, 2026.
 
 **How often does the Rakuten rate at Patagonia change?**
-In 19 daily readings since November 29, 2026, the headline changed 1 time. It has shown 7% cash back since December 15, 2026.
+In 20 daily readings since November 29, 2026, the headline changed 1 time. It has shown 7% cash back since December 15, 2026.
 
 **What is excluded from Rakuten cash back at Patagonia?**
 As read on December 2, 2026 from the terms on Rakuten's page for Patagonia: Orders and trade-ins through the Worn Wear program earn nothing. Patagonia Pro discount orders earn nothing. Gift cards and orders where a gift card is used to pay earn nothing. Orders treated as for a reseller or a freight forwarder earn nothing.

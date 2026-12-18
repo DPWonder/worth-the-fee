@@ -7,14 +7,14 @@
  "license_url": "https://creativecommons.org/licenses/by/4.0/",
  "credit_as": "Source: Worth the Fee (itsworththefee.com)",
  "how_read": "Once a day, at about 5 AM Pacific, a script reads each public page and records what it shows.",
- "date_read": "2026-12-17",
- "what": "Stores whose Rakuten headline rate on 2026-12-17 equals the highest recorded for them, among stores read on at least 5 days whose rate has varied. \"None\" (no cash back) counts as 0%; stores that have shown a dollar amount are left out.",
+ "date_read": "2026-12-18",
+ "what": "Stores whose Rakuten headline rate on 2026-12-18 equals the highest recorded for them, among stores read on at least 5 days whose rate has varied. \"None\" (no cash back) counts as 0%; stores that have shown a dollar amount are left out.",
  "stores": 12,
  "highs": [
   {
    "store": "NordVPN",
    "rate": "100%",
-   "days_read": 16,
+   "days_read": 17,
    "first_seen": "2026-12-07",
    "at_this_rate_since": "2026-12-14",
    "page": "https://itsworththefee.com/rakuten-nordvpn-cash-back-how-it-works/"
@@ -22,71 +22,63 @@
   {
    "store": "McAfee",
    "rate": "95%",
-   "days_read": 16,
+   "days_read": 17,
    "first_seen": "2026-12-07",
    "at_this_rate_since": "2026-12-14",
    "page": "https://itsworththefee.com/rakuten-mcafee-cash-back-how-it-works/"
   },
   {
-   "store": "1-800-Flowers",
-   "rate": "15%",
-   "days_read": 18,
-   "first_seen": "2026-12-15",
-   "at_this_rate_since": "2026-12-15",
-   "page": null
+   "store": "Foot Locker",
+   "rate": "20%",
+   "days_read": 25,
+   "first_seen": "2026-12-18",
+   "at_this_rate_since": "2026-12-18",
+   "page": "https://itsworththefee.com/rakuten-foot-locker-cash-back-how-it-works/"
   },
   {
    "store": "NARS",
    "rate": "15%",
-   "days_read": 16,
+   "days_read": 17,
    "first_seen": "2026-12-16",
    "at_this_rate_since": "2026-12-16",
    "page": "https://itsworththefee.com/rakuten-nars-cash-back-how-it-works/"
   },
   {
-   "store": "Jared",
-   "rate": "10%",
-   "days_read": 16,
-   "first_seen": "2026-12-07",
-   "at_this_rate_since": "2026-12-17",
-   "page": "https://itsworththefee.com/rakuten-jared-cash-back-how-it-works/"
-  },
-  {
-   "store": "Kay Jewelers",
-   "rate": "10%",
-   "days_read": 16,
-   "first_seen": "2026-12-07",
-   "at_this_rate_since": "2026-12-17",
-   "page": "https://itsworththefee.com/rakuten-kay-jewelers-cash-back-how-it-works/"
-  },
-  {
    "store": "Best Buy",
    "rate": "Up to 9%",
-   "days_read": 24,
+   "days_read": 25,
    "first_seen": "2026-12-16",
    "at_this_rate_since": "2026-12-16",
    "page": "https://itsworththefee.com/rakuten-best-buy-cash-back-how-it-works/"
   },
   {
-   "store": "Booking.com",
-   "rate": "Up to 8%",
-   "days_read": 24,
-   "first_seen": "2026-11-27",
-   "at_this_rate_since": "2026-12-16",
-   "page": "https://itsworththefee.com/rakuten-expedia-booking-com-cash-back/"
+   "store": "The Bouqs",
+   "rate": "8.5%",
+   "days_read": 17,
+   "first_seen": "2026-12-18",
+   "at_this_rate_since": "2026-12-18",
+   "page": null
   },
   {
    "store": "Patagonia",
    "rate": "7%",
-   "days_read": 19,
+   "days_read": 20,
    "first_seen": "2026-12-15",
    "at_this_rate_since": "2026-12-15",
    "page": "https://itsworththefee.com/rakuten-patagonia-cash-back-how-it-works/"
   },
   {
+   "store": "Sperry",
+   "rate": "6%",
+   "days_read": 17,
+   "first_seen": "2026-12-18",
+   "at_this_rate_since": "2026-12-18",
+   "page": null
+  },
+  {
    "store": "Arc'teryx",
    "rate": "5%",
-   "days_read": 16,
+   "days_read": 17,
    "first_seen": "2026-12-10",
    "at_this_rate_since": "2026-12-10",
    "page": null
@@ -94,7 +86,7 @@
   {
    "store": "Avis",
    "rate": "5%",
-   "days_read": 24,
+   "days_read": 25,
    "first_seen": "2026-12-04",
    "at_this_rate_since": "2026-12-04",
    "page": "https://itsworththefee.com/rakuten-avis-cash-back-how-it-works/"
@@ -102,10 +94,18 @@
   {
    "store": "Budget",
    "rate": "5%",
-   "days_read": 19,
+   "days_read": 20,
    "first_seen": "2026-12-04",
    "at_this_rate_since": "2026-12-04",
    "page": "https://itsworththefee.com/rakuten-budget-cash-back-how-it-works/"
+  },
+  {
+   "store": "Windsor",
+   "rate": "3%",
+   "days_read": 16,
+   "first_seen": "2026-12-18",
+   "at_this_rate_since": "2026-12-18",
+   "page": null
   }
  ]
 }

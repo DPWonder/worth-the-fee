@@ -4,13 +4,13 @@ Source: https://itsworththefee.com/is-rakuten-having-a-sale-today/
 Promotions page read: 2026-12-18
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On December 18, 2026, Rakuten's own promotions page names no cash back rate in its first heading, which reads "Extra Cash Back stores". Store rates were not read that morning, so there is no count of stores at 10% or 15% for the day.
+6 stores showed a higher rate than the day before: Foot Locker (3% to 20%), Clinique (2% to 8%), The Bouqs (4% to 8.5%), Sperry (2% to 6%) and 2 more. On December 18, 2026, Rakuten's own promotions page names no cash back rate in its first heading, which reads "Extra Cash Back stores". Of the 501 stores this site read that morning, 13 (3%) showed 10% cash back or more and 9 (2%) showed 15% or more, against an average of 10% and 2% of stores read over the previous 7 readings.
 
 The promotions page headline last changed on December 16, 2026, from "Discover stores with 10% Cash Back" to "Extra Cash Back stores". In store readings going back to November 24, 2026, the day with the largest share of stores at 15% or more was November 30, 2026 (81 of 170 stores read), and at 10% or more it was November 27, 2026 (41 of 77 stores read).
 
 ## Every day read
 
-- 2026-12-18: headline "Extra Cash Back stores"; stores at 10% or more not read; at 15% or more not read.
+- 2026-12-18: headline "Extra Cash Back stores"; stores at 10% or more 13 of 501; at 15% or more 9 of 501.
 - 2026-12-17: headline "Extra Cash Back stores"; stores at 10% or more 18 of 501; at 15% or more 9 of 501.
 - 2026-12-16: headline "Extra Cash Back stores"; stores at 10% or more 16 of 501; at 15% or more 11 of 501.
 - 2026-12-15: headline "Discover stores with 10% Cash Back"; stores at 10% or more 32 of 502; at 15% or more 9 of 502.
@@ -51,14 +51,17 @@ The promotions page headline last changed on December 16, 2026, from "Discover s
 
 ## Questions
 
+**Is Rakuten having a sale today?**
+6 stores showed a higher rate than the day before: Foot Locker (3% to 20%), Clinique (2% to 8%), The Bouqs (4% to 8.5%), Sperry (2% to 6%) and 2 more. On December 18, 2026, Rakuten's own promotions page names no cash back rate in its first heading, which reads "Extra Cash Back stores". Of the 501 stores this site read that morning, 13 (3%) showed 10% cash back or more and 9 (2%) showed 15% or more, against an average of 10% and 2% of stores read over the previous 7 readings.
+
 **Is there a Rakuten sale on December 18, 2026?**
-On December 18, 2026, Rakuten's own promotions page names no cash back rate in its first heading, which reads "Extra Cash Back stores".
+6 stores showed a higher rate than the day before: Foot Locker (3% to 20%), Clinique (2% to 8%), The Bouqs (4% to 8.5%), Sperry (2% to 6%) and 2 more. On December 18, 2026, Rakuten's own promotions page names no cash back rate in its first heading, which reads "Extra Cash Back stores".
 
 **Is Rakuten having a double cash back or 15% cash back sale today?**
-On December 18, 2026, Rakuten's own promotions page names no cash back rate in its first heading, which reads "Extra Cash Back stores". Store rates were not read that morning.
+On December 18, 2026, Rakuten's own promotions page names no cash back rate in its first heading, which reads "Extra Cash Back stores". 13 of 501 stores read showed 10% or more and 9 showed 15% or more.
 
 **How many stores are at 10% cash back or more on Rakuten today?**
-Store rates were not read that morning.
+Of the 501 stores this site read that morning, 13 (3%) showed 10% cash back or more and 9 (2%) showed 15% or more, against an average of 10% and 2% of stores read over the previous 7 readings.
 
 **When is the next Rakuten Big Give Week or double cash back sale?**
 Rakuten's promotions page gave no date for a coming event on December 18, 2026, and this page does not forecast one. In store readings going back to November 24, 2026, the day with the largest share of stores at 15% or more was November 30, 2026 (81 of 170 stores read), and at 10% or more it was November 27, 2026 (41 of 77 stores read).
