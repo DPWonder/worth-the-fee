@@ -2284,8 +2284,20 @@ def referral_bridge_other(path):
     return ""
 
 
-def layout(title, description, content, path, extra_head="", noindex=False, og_type="website", image="og/default.png"):
-    canonical = SITE + path
+def canonical_target(pg, pages):
+    """The slug a page names in its front matter as `canonical:`, only if that page exists and is not the page itself."""
+    c = str(pg.get("canonical") or "").strip().strip("/")
+    if not c or c == pg["slug"]:
+        return None
+    if c not in {p["slug"] for p in pages}:
+        raise SystemExit(f"{pg['slug']}: canonical names {c}, which is not a page")
+    return c
+
+
+def layout(title, description, content, path, extra_head="", noindex=False, og_type="website", image="og/default.png", canonical_to=None):
+    # Owner 2026-12-18: a near-copy page can name the one page that answers its question (front matter `canonical: <slug>`),
+    # so Bing and Google keep that page instead of choosing none of the copies. The page itself stays open to people.
+    canonical = SITE + (canonical_to.strip("/") + "/" if canonical_to else path)
     if len(description) > 160:
         # pages built from readings: keep the search description to 160 characters, ending on a whole sentence when one fits
         cut = description[:160]
@@ -3631,7 +3643,7 @@ def build():
         )
         write(path + "index.html", layout(f'{seo_title} | {NAME}', page_desc, content, path,
                                           head + f'<link rel="alternate" type="text/markdown" href="{BASE}{path}index.md">',
-                                          og_type="article", image=f'og/{pg["slug"]}.png'))
+                                          og_type="article", image=f'og/{pg["slug"]}.png', canonical_to=canonical_target(pg, pages)))
         md_copy = store_page_md(pg, td) if td else page_md(pg)
         if sr and not td:
             st = standing(pg["slug"])
@@ -3992,6 +4004,9 @@ b.addEventListener('click',function(){{try{{localStorage.setItem('wtf_noga','1')
         f = OUT / u / "index.html"
         return not f.exists() or not re.search(r'<meta name="(robots|googlebot)" content="[^"]*noindex', f.read_text())
     urls = [(u, d) for u, d in urls if _open(u)]
+    # Owner 2026-12-18: a page whose canonical names another page is not listed either (it would say "keep me" and "keep that one").
+    _away = {p["slug"] + "/" for p in pages if canonical_target(p, pages)}
+    urls = [(u, d) for u, d in urls if u not in _away]
     # Traffic Rounds 1-2 (2026-12-06): the sitemap names only the pages worth Google's crawl (see google_keep above).
     import subprocess
     _new7 = {l.split("/")[-1][:-3] for l in subprocess.run(["git", "log", "--since=7.days", "--diff-filter=A", "--name-only", "--format=", "--", "content"],
