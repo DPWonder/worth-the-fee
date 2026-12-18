@@ -4,7 +4,7 @@ Source: https://itsworththefee.com/rakuten-stores-at-highest-rate-today/
 Rates read: 2026-12-17
 Publisher: Worth the Fee (independent; this page ends with a disclosed referral link)
 
-On December 17, 2026, 12 of 489 stores we read daily showed their highest Rakuten rate since Nov 24, 236 were below it and 241 never moved. "Highest" means the highest of our own daily readings since November 24, 2026, not the highest ever.
+On December 17, 2026, 12 of 488 stores we read daily showed their highest Rakuten rate since Nov 24, 235 were below it and 241 never moved. "Highest" means the highest of our own daily readings since November 24, 2026, not the highest ever.
 
 ## At their highest reading on December 17, 2026
 
@@ -120,7 +120,6 @@ On December 17, 2026, 12 of 489 stores we read daily showed their highest Rakute
 | Salomon | 3% | 10% (Dec 14) |
 | Sam Edelman | 3% | 10% (Dec 14) |
 | Samsung | Up to 3% | Up to 6% (Dec 6) |
-| Sharper Image | 3% | 10% (Dec 14) |
 | Skechers | 3% | 25% (Dec 12) |
 | Vrbo | 3% | Up to 15% (Nov 30) |
 | BaubleBar | 2.5% | 10% (Dec 14) |
