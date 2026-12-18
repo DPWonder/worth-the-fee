@@ -5,6 +5,7 @@ description: Read December 1, 2026: yes, with conditions. $80 in rewards for a n
 topic: more
 cta: capitaloneshopping
 checked: 2026-12-01
+canonical: capital-one-shopping-sign-up-bonus
 ---
 
 Yes, the $80 referral bonus is a real offer from Capital One Shopping, but as read on December 1, 2026 it is $80 in Shopping Rewards exchanged for e-gift cards, not $80 in cash, and it is not given for joining alone. A new user has to join through a referral link, install the browser extension within 7 days and spend at least $10 within 30 days, and the public help center adds a verified email and regular use of the extension for 90 days.

@@ -5,6 +5,7 @@ description: It can be higher, lower or the same. Read December 14, 2026, Amex's
 topic: amex
 cta: amex
 checked: 2026-12-14
+canonical: highest-amex-platinum-welcome-offer-how-to-check
 ---
 
 Neither route is reliably higher. In November 2026 the public page and referral links both lead to the same kind of offer, worded as high as 175,000 points, and Amex shows each applicant their own number before they accept. The only way to compare is to look at the number each route gives you.

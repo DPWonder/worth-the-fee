@@ -5,6 +5,7 @@ description: Read December 10, 2026: a Capital One Shopping referral link showed
 topic: more
 cta: capitaloneshopping
 checked: 2026-12-10
+canonical: capital-one-shopping-sign-up-bonus
 ---
 
 On December 10, 2026, as on December 6, a Capital One Shopping referral link opened a page that read "A friend just gifted you an $80 Referral Bonus", while Capital One Shopping's own home page, opened the same day without a link, showed no bonus for joining. On December 6 the home page showed store offers instead, such as $25 back on a $50 Walmart order. So the $80 is tied to the link: an account opened directly does not carry it.
