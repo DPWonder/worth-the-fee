@@ -46,7 +46,9 @@ jobs:
         run: |
           today=$(date +%F)
           if grep -q "^$today," research/rakuten-rates.csv; then echo "Today's reading is already there."; exit 0; fi
-          python rates.py || { echo "Rates could not be read from here."; exit 0; }
+          # Owner 2026-12-18: if Rakuten refused the reader here, rates.py writes research/rakuten-reader-stopped.txt; commit it
+          # so the Mac stops too (a refusal is never worked around from another place).
+          python rates.py || { echo "Rates could not be read from here."; if [ -f research/rakuten-reader-stopped.txt ]; then git config user.name "worth-the-fee-backup"; git config user.email "team@itsworththefee.com"; git add research/rakuten-reader-stopped.txt; git commit -q -m "Rakuten reader stopped: refused in the cloud" && git pull -q --rebase origin main && git push -q; fi; exit 0; }
           grep -q "^$today," research/rakuten-rates.csv || { echo "No reading written."; exit 0; }
           python offers.py || echo "Card offers not read from here."
           python events.py || echo "Rakuten promotions page not read from here."

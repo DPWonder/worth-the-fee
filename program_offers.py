@@ -25,6 +25,8 @@ RAKUTEN = "https://www.rakuten.com/referral"  # Rakuten's own public refer-a-fri
 
 def text(url):
     """The page's visible words on one line, list items closed with "; ". "" when the page cannot be read."""
+    if "rakuten.com" in url and (ROOT / "research" / "rakuten-reader-stopped.txt").exists():
+        return ""  # owner 2026-12-18: Rakuten refused the store reader; nothing reads rakuten.com until the owner clears it
     try:
         req = urllib.request.Request(url, headers={"User-Agent": UA})
         with urllib.request.urlopen(req, timeout=45) as r:

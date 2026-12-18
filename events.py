@@ -17,6 +17,8 @@ FIELDS = ["date", "page", "headline", "stores_stated", "ends", "at10", "at15", "
 
 
 def fetch(url):
+    if "rakuten.com" in url and (ROOT / "research" / "rakuten-reader-stopped.txt").exists():
+        return ""  # owner 2026-12-18: Rakuten refused the store reader; nothing reads rakuten.com until the owner clears it
     try:
         req = urllib.request.Request(url, headers={"User-Agent": UA})
         with urllib.request.urlopen(req, timeout=45) as r:

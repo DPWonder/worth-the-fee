@@ -7,11 +7,32 @@ import datetime
 import html
 import json
 import re
+import time
+import urllib.error
 import urllib.request
-from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 ROOT = Path(__file__).parent
+# Owner 2026-12-18: read like a careful visitor, one page at a time, and never work around a refusal. Three refusals
+# in a row (HTTP 401/403/429 or a block page) write this file; while it exists nothing reads rakuten.com, here, in the
+# cloud or in events.py and program_offers.py. No new User-Agent, headers, address or timing to get past it; the owner
+# looks, logs why, and deletes the file only when it was a one-off. The pages keep showing the last dated reading.
+STOP = ROOT / "research" / "rakuten-reader-stopped.txt"
+GAP = 1.0  # seconds between two store pages
+_refused = 0
+
+
+class Blocked(Exception):
+    pass
+
+
+def _refusal(why):
+    """Count a refusal; slow right down after one, stop the whole reading after three in a row."""
+    global _refused
+    _refused += 1
+    if _refused >= 3:
+        raise Blocked(why)
+    time.sleep(60)
 HIST = ROOT / "research" / "rakuten-rates.csv"
 TIMES = ROOT / "research" / "read-times.json"
 PAGE = ROOT / "content" / "rakuten-cash-back-rates-today-by-store.md"
@@ -187,16 +208,27 @@ STORES = [
 
 
 def fetch(store):
+    global _refused
     name, addr, slug = store
     url = f"https://www.rakuten.com/{addr}"
     try:
         req = urllib.request.Request(url, headers={"User-Agent": UA})
         with urllib.request.urlopen(req, timeout=40) as r:
             head = r.read().decode("utf-8", "ignore")
+    except urllib.error.HTTPError as e:
+        if e.code in (401, 403, 429):
+            _refusal(f"HTTP {e.code} three times in a row, last at {url}")
+        else:
+            _refused = 0
+        return None
     except Exception:
         return None
     m = re.search(r"<title[^>]*>([^<]*)</title>", head)
     title = html.unescape(m.group(1)) if m else ""
+    if title.strip().lower() in ("access denied", "just a moment...", "attention required! | cloudflare", "pardon our interruption"):
+        _refusal(f"block page ({title.strip()}) three times in a row, last at {url}")
+        return None
+    _refused = 0
     # 2026-12-18: Rakuten's store-page title became the generic "Rakuten: Shop. Get Cash Back. Repeat.";
     # the store's headline rate is now in the page data, once per page, as the store's own tile.
     if not re.search(r"Cash Back|Coupons Only", title, re.I) or title.startswith("Rakuten:"):
@@ -222,9 +254,21 @@ def pct(rate):
 
 
 def main():
+    import sys
+    if STOP.exists():
+        raise SystemExit("Rakuten reader stopped: " + STOP.read_text().strip())
+    try:
+        read(sys.argv)
+    except Blocked as b:
+        STOP.write_text(f"{datetime.datetime.now():%Y-%m-%d %H:%M} {b}. Rakuten refused the reader, so it stopped everywhere and "
+                        "is not worked around (no new User-Agent, headers, address or timing). The owner looks, logs why in "
+                        "research/owner-log.md, and deletes this file only if it was a one-off.\n")
+        raise SystemExit(f"STOPPED: {b}; wrote {STOP.name}")
+
+
+def read(argv):
     today = datetime.date.today()
-    import sys, time
-    only_missing = "--missing" in sys.argv
+    only_missing = "--missing" in argv
     old = list(csv.DictReader(HIST.open())) if HIST.exists() else []
     if only_missing:
         # Fill today's gaps only: keep every reading already taken today, and ask again, one store at a time, for stores
@@ -248,11 +292,11 @@ def main():
         if not filled:
             return
     else:
-        with ThreadPoolExecutor(8) as ex:
-            res = list(ex.map(fetch, STORES))
-        # One slower second try for any store that did not answer, so a busy moment does not leave a gap in the history.
-        res = [g or fetch(s) for g, s in zip(res, STORES)]
-        # And a third, one at a time with a pause, when only a few are still silent (Rakuten refuses bursts at times).
+        # One page at a time with a pause (owner 2026-12-18; it was 8 at once, and Rakuten refused bursts at times).
+        res = []
+        for s in STORES:
+            res.append(fetch(s)); time.sleep(GAP)
+        # One slower second try for the few that did not answer, so a busy moment does not leave a gap in the history.
         if sum(1 for g in res if not g) <= 60:
             for i, s in enumerate(STORES):
                 if not res[i]:
