@@ -1,15 +1,16 @@
 # Rakuten Lands' End cash back today: 2%
 
 Source: https://itsworththefee.com/rakuten-lands-end-cash-back-how-it-works/
-Rates read: 2026-12-18
+Rates read: 2026-12-19
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On December 18, 2026, Rakuten's page for Lands' End showed 2% cash back. That is the lowest of our 20 daily readings since Nov 29; the highest was 18%, last seen Dec 11. BeFrugal's page for Lands' End showed 9% cash back the same morning.
+On December 19, 2026, Rakuten's page for Lands' End showed 2% cash back. That is the lowest of our 21 daily readings since Nov 29; the highest was 18%, last seen Dec 11. BeFrugal's page for Lands' End showed 9% cash back the same morning.
 
 ## Every reading of Lands' End
 
 | Day read | Headline rate |
 |---|---|
+| 2026-12-19 | 2% |
 | 2026-12-18 | 2% |
 | 2026-12-17 | 2% |
 | 2026-12-16 | 2% |
@@ -34,13 +35,13 @@ On December 18, 2026, Rakuten's page for Lands' End showed 2% cash back. That is
 ## Quick answers
 
 **What is the Rakuten cash back rate at Lands' End today?**
-On December 18, 2026, Rakuten's page for Lands' End showed 2% cash back. That is the lowest of our 20 daily readings since Nov 29; the highest was 18%, last seen Dec 11. BeFrugal's page for Lands' End showed 9% cash back the same morning.
+On December 19, 2026, Rakuten's page for Lands' End showed 2% cash back. That is the lowest of our 21 daily readings since Nov 29; the highest was 18%, last seen Dec 11. BeFrugal's page for Lands' End showed 9% cash back the same morning.
 
 **What is the highest Rakuten rate Lands' End has shown?**
-The highest of our 20 daily readings since November 29, 2026 is 18% cash back, last seen December 11, 2026. The lowest is 2% cash back, last seen December 18, 2026.
+The highest of our 21 daily readings since November 29, 2026 is 18% cash back, last seen December 11, 2026. The lowest is 2% cash back, last seen December 19, 2026.
 
 **How often does the Rakuten rate at Lands' End change?**
-In 20 daily readings since November 29, 2026, the headline changed 7 times. It has shown 2% cash back since December 15, 2026.
+In 21 daily readings since November 29, 2026, the headline changed 7 times. It has shown 2% cash back since December 15, 2026.
 
 ## Sources
 

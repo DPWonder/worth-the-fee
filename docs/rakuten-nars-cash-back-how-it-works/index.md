@@ -1,15 +1,16 @@
 # Rakuten NARS cash back today: 15%
 
 Source: https://itsworththefee.com/rakuten-nars-cash-back-how-it-works/
-Rates read: 2026-12-18
+Rates read: 2026-12-19
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On December 18, 2026, Rakuten's page for NARS showed 15% cash back. That is the highest of our 17 daily readings since Dec 2; the lowest was 2%, last seen Dec 13. BeFrugal's page for NARS showed 6% cash back the same morning.
+On December 19, 2026, Rakuten's page for NARS showed 15% cash back. That is the highest of our 18 daily readings since Dec 2; the lowest was 2%, last seen Dec 13. BeFrugal's page for NARS showed 6% cash back the same morning.
 
 ## Every reading of NARS
 
 | Day read | Headline rate |
 |---|---|
+| 2026-12-19 | 15% |
 | 2026-12-18 | 15% |
 | 2026-12-17 | 15% |
 | 2026-12-16 | 15% |
@@ -31,13 +32,13 @@ On December 18, 2026, Rakuten's page for NARS showed 15% cash back. That is the 
 ## Quick answers
 
 **What is the Rakuten cash back rate at NARS today?**
-On December 18, 2026, Rakuten's page for NARS showed 15% cash back. That is the highest of our 17 daily readings since Dec 2; the lowest was 2%, last seen Dec 13. BeFrugal's page for NARS showed 6% cash back the same morning.
+On December 19, 2026, Rakuten's page for NARS showed 15% cash back. That is the highest of our 18 daily readings since Dec 2; the lowest was 2%, last seen Dec 13. BeFrugal's page for NARS showed 6% cash back the same morning.
 
 **What is the highest Rakuten rate NARS has shown?**
-The highest of our 17 daily readings since December 2, 2026 is 15% cash back, last seen December 18, 2026. The lowest is 2% cash back, last seen December 13, 2026.
+The highest of our 18 daily readings since December 2, 2026 is 15% cash back, last seen December 19, 2026. The lowest is 2% cash back, last seen December 13, 2026.
 
 **How often does the Rakuten rate at NARS change?**
-In 17 daily readings since December 2, 2026, the headline changed 3 times. It has shown 15% cash back since December 16, 2026.
+In 18 daily readings since December 2, 2026, the headline changed 3 times. It has shown 15% cash back since December 16, 2026.
 
 ## Sources
 

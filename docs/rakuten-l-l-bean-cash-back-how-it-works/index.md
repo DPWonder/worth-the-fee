@@ -1,15 +1,16 @@
 # Rakuten L.L.Bean cash back today: 2%
 
 Source: https://itsworththefee.com/rakuten-l-l-bean-cash-back-how-it-works/
-Rates read: 2026-12-18
+Rates read: 2026-12-19
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On December 18, 2026, Rakuten's page for L.L.Bean showed 2% cash back. Rakuten's terms on that page, read December 7, 2026, say gift cards, the part paid with rewards and personalization fees earn nothing. That is the lowest of our 20 daily readings since Nov 29; the highest was 15%, last seen Nov 30. BeFrugal's page for L.L.Bean showed 8% cash back the same morning.
+On December 19, 2026, Rakuten's page for L.L.Bean showed 2% cash back. Rakuten's terms on that page, read December 7, 2026, say gift cards, the part paid with rewards and personalization fees earn nothing. That is the lowest of our 21 daily readings since Nov 29; the highest was 15%, last seen Nov 30. BeFrugal's page for L.L.Bean showed 8% cash back the same morning.
 
 ## Every reading of L.L.Bean
 
 | Day read | Headline rate |
 |---|---|
+| 2026-12-19 | 2% |
 | 2026-12-18 | 2% |
 | 2026-12-17 | 2% |
 | 2026-12-16 | 2% |
@@ -43,13 +44,13 @@ Read 2026-12-07.
 ## Quick answers
 
 **What is the Rakuten cash back rate at L.L.Bean today?**
-On December 18, 2026, Rakuten's page for L.L.Bean showed 2% cash back. Rakuten's terms on that page, read December 7, 2026, say gift cards, the part paid with rewards and personalization fees earn nothing. That is the lowest of our 20 daily readings since Nov 29; the highest was 15%, last seen Nov 30. BeFrugal's page for L.L.Bean showed 8% cash back the same morning.
+On December 19, 2026, Rakuten's page for L.L.Bean showed 2% cash back. Rakuten's terms on that page, read December 7, 2026, say gift cards, the part paid with rewards and personalization fees earn nothing. That is the lowest of our 21 daily readings since Nov 29; the highest was 15%, last seen Nov 30. BeFrugal's page for L.L.Bean showed 8% cash back the same morning.
 
 **What is the highest Rakuten rate L.L.Bean has shown?**
-The highest of our 20 daily readings since November 29, 2026 is 15% cash back, last seen November 30, 2026. The lowest is 2% cash back, last seen December 18, 2026.
+The highest of our 21 daily readings since November 29, 2026 is 15% cash back, last seen November 30, 2026. The lowest is 2% cash back, last seen December 19, 2026.
 
 **How often does the Rakuten rate at L.L.Bean change?**
-In 20 daily readings since November 29, 2026, the headline changed 7 times. It has shown 2% cash back since December 15, 2026.
+In 21 daily readings since November 29, 2026, the headline changed 7 times. It has shown 2% cash back since December 15, 2026.
 
 **What is excluded from Rakuten cash back at L.L.Bean?**
 As read on December 7, 2026 from the terms on Rakuten's page for L.L.Bean: Gift cards and the part of an order paid with rewards earn nothing. Personalization fees earn nothing. Items already in the L.L.Bean cart before going through Rakuten earn nothing. A coupon code that is not listed on Rakuten voids the cash back.

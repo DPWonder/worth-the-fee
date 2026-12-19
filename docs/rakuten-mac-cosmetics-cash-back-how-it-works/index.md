@@ -1,15 +1,16 @@
-# Rakuten MAC Cosmetics cash back today: 2%
+# Rakuten MAC Cosmetics cash back today: 8%
 
 Source: https://itsworththefee.com/rakuten-mac-cosmetics-cash-back-how-it-works/
-Rates read: 2026-12-18
+Rates read: 2026-12-19
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On December 18, 2026, Rakuten's page for MAC Cosmetics showed 2% cash back. Rakuten's terms on that page, read December 2, 2026, say Viva Glam products, gift cards and orders from MAC PRO member accounts earn nothing. That is the lowest of our 20 daily readings since Nov 29; the highest was 15%, last seen Nov 30. BeFrugal's page for MAC Cosmetics showed 13% cash back the same morning.
+On December 19, 2026, Rakuten's page for MAC Cosmetics showed 8% cash back. Rakuten's terms on that page, read December 2, 2026, say Viva Glam products, gift cards and orders from MAC PRO member accounts earn nothing. In our 21 daily readings since Nov 29 it has ranged from 2% to 15% (the high last seen Nov 30). BeFrugal's page for MAC Cosmetics showed 13% cash back the same morning.
 
 ## Every reading of MAC Cosmetics
 
 | Day read | Headline rate |
 |---|---|
+| 2026-12-19 | 8% |
 | 2026-12-18 | 2% |
 | 2026-12-17 | 2% |
 | 2026-12-16 | 2% |
@@ -43,13 +44,13 @@ Read 2026-12-02.
 ## Quick answers
 
 **What is the Rakuten cash back rate at MAC Cosmetics today?**
-On December 18, 2026, Rakuten's page for MAC Cosmetics showed 2% cash back. Rakuten's terms on that page, read December 2, 2026, say Viva Glam products, gift cards and orders from MAC PRO member accounts earn nothing. That is the lowest of our 20 daily readings since Nov 29; the highest was 15%, last seen Nov 30. BeFrugal's page for MAC Cosmetics showed 13% cash back the same morning.
+On December 19, 2026, Rakuten's page for MAC Cosmetics showed 8% cash back. Rakuten's terms on that page, read December 2, 2026, say Viva Glam products, gift cards and orders from MAC PRO member accounts earn nothing. In our 21 daily readings since Nov 29 it has ranged from 2% to 15% (the high last seen Nov 30). BeFrugal's page for MAC Cosmetics showed 13% cash back the same morning.
 
 **What is the highest Rakuten rate MAC Cosmetics has shown?**
-The highest of our 20 daily readings since November 29, 2026 is 15% cash back, last seen November 30, 2026. The lowest is 2% cash back, last seen December 18, 2026.
+The highest of our 21 daily readings since November 29, 2026 is 15% cash back, last seen November 30, 2026. The lowest is 2% cash back, last seen December 18, 2026.
 
 **How often does the Rakuten rate at MAC Cosmetics change?**
-In 20 daily readings since November 29, 2026, the headline changed 7 times. It has shown 2% cash back since December 16, 2026.
+In 21 daily readings since November 29, 2026, the headline changed 8 times. It has shown 8% cash back since December 19, 2026.
 
 **What is excluded from Rakuten cash back at MAC Cosmetics?**
 As read on December 2, 2026 from the terms on Rakuten's page for MAC Cosmetics: Viva Glam products and gift cards earn nothing. Purchases made from a MAC Cosmetics PRO member account earn nothing. The part of an order paid with rewards earns nothing. A coupon, promo code or discount not listed on Rakuten may void the cash back.

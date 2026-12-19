@@ -1,14 +1,14 @@
 # BeFrugal cash back rates today, by store
 
 Source: https://itsworththefee.com/befrugal-cash-back-rates-today-by-store/
-Rates read: 2026-12-18
+Rates read: 2026-12-19
 Publisher: Worth the Fee (independent; this page carries disclosed referral links)
 
-On December 18, 2026, BeFrugal's own store pages showed a headline cash back rate at 262 of the 324 stores read that morning. The highest was up to 50% at McAfee. BeFrugal's headline rate was higher than Rakuten's at 231 of the 320 stores read at both sites that morning. An "up to" rate is a ceiling: it applies to some items or categories only, and most earn less.
+On December 19, 2026, BeFrugal's own store pages showed a headline cash back rate at 262 of the 324 stores read that morning. The highest was up to 50% at McAfee. BeFrugal's headline rate was higher than Rakuten's at 220 of the 320 stores read at both sites that morning. An "up to" rate is a ceiling: it applies to some items or categories only, and most earn less.
 
 ## Highest BeFrugal cash back rates today
 
-The 10 highest headline rates among the 324 stores read on December 18, 2026, by rate and then by name. "Up to" means the rate applies to some items or categories only.
+The 10 highest headline rates among the 324 stores read on December 19, 2026, by rate and then by name. "Up to" means the rate applies to some items or categories only.
 
 1. McAfee: up to 50%
 2. NordVPN: 45%
@@ -21,48 +21,47 @@ The 10 highest headline rates among the 324 stores read on December 18, 2026, by
 9. Puma: up to 18%
 10. Walmart: up to 18%
 
-## BeFrugal's rate at every store read on December 18, 2026
+## BeFrugal's rate at every store read on December 19, 2026
 
 | Store | BeFrugal | BeFrugal, reading before | Rakuten |
 |---|---|---|---|
-| McAfee | Up to 50% | Up to 50% | 95% |
+| McAfee | Up to 50% | Up to 50% | 70% |
 | NordVPN | 45% | 45% | 100% |
 | Temu | Up to 45% | Up to 45% | 2% |
 | Norton | 25% | 25% | 20% |
 | 1-800-PetMeds | 20% | 20% | 6% |
 | Casper | Up to 20% | Up to 20% | 2% |
 | Kate Spade | 20% | 20% | 2% |
-| Shein | Up to 20% | Up to 20% | 6% |
+| Shein | Up to 20% | Up to 20% | 14% |
 | Puma | Up to 18% | Up to 18% | 3% |
 | Walmart | Up to 18% | Up to 18% | None |
-| EyeBuyDirect | Up to 17% | Up to 17% | Up to 5% |
-| Kiehl's | 17% | 13% | 4% |
+| EyeBuyDirect | Up to 17% | Up to 17% | Up to 15% |
+| Kiehl's | 17% | 17% | 4% |
 | Nectar | Up to 17% | Up to 17% | 5% |
 | NYX Cosmetics | 16% | 16% | 4% |
-| Oakley | Up to 16% | Up to 16% | Up to 4% |
-| Ray-Ban | Up to 16% | Up to 16% | Up to 8% |
-| Sunglass Hut | Up to 16% | Up to 16% | Up to 8% |
+| Oakley | Up to 16% | Up to 16% | Up to 12% |
+| Ray-Ban | Up to 16% | Up to 16% | Up to 12% |
+| Sunglass Hut | Up to 16% | Up to 16% | Up to 4% |
 | Best Buy | Up to 15% | Up to 15% | Up to 9% |
-| Estee Lauder | 15% | 15% | 10% |
+| Estee Lauder | 15% | 15% | 3% |
 | iHerb | Up to 15% | Up to 15% | 2% |
 | OtterBox | 15% | 15% | 3% |
 | Reebok | 15% | 15% | 4% |
-| Saks Fifth Avenue | 15% | 15% | 2% |
 | TurboTax | 15% | 15% | 5% |
 | Udemy | 15% | 15% | 5% |
-| Groupon | Up to 14% | Up to 12% | 2% |
 | Teleflora | Up to 14% | Up to 14% | 22% |
 | 1-800-Flowers | 13% | 13% | 2% |
 | Bloomingdale's | 13% | 13% | 2% |
 | Bluemercury | 13% | 13% | 2% |
 | iRobot | Up to 13% | Up to 13% | 2% |
 | LensCrafters | Up to 13% | Up to 13% | 4% |
-| MAC Cosmetics | 13% | 13% | 2% |
+| MAC Cosmetics | 13% | 13% | 8% |
 | Mixbook | Up to 13% | Up to 13% | 4% |
 | QVC | 13% | 13% | 2% |
-| Under Armour | 13% | 13% | 4% |
+| Under Armour | 13% | 13% | 6% |
 | Eddie Bauer | 12% | 12% | 2% |
 | GetYourGuide | 12% | 12% | 2% |
+| Groupon | Up to 12% | Up to 14% | 2% |
 | Harry's | Up to 12% | Up to 12% | 3.5% |
 | Rosetta Stone | 12% | 12% | 2% |
 | Sam Edelman | Up to 12% | Up to 12% | 3% |
@@ -75,15 +74,16 @@ The 10 highest headline rates among the 324 stores read on December 18, 2026, by
 | Expedia | Up to 11% | Up to 11% | Up to 3% |
 | Fenty Beauty | 11% | 11% | 2% |
 | HSN | 11% | 11% | 2% |
-| LG | 11% | 11% | 5% |
-| Priceline | Up to 11% | Up to 11% | Up to 8% |
+| LG | 11% | 11% | 15% |
+| Priceline | Up to 11% | Up to 11% | Up to 4% |
+| Saks Fifth Avenue | 11% | 15% | 2% |
 | Tarte | Up to 11% | Up to 11% | 4% |
 | Home Depot | Up to 10.1% | Up to 10.1% | None |
 | Blue Apron | Up to 10% | Up to 10% | 20% |
 | Charlotte Tilbury | 10% | 10% | 2% |
 | CVS | 10% | 10% | 3% |
 | e.l.f. Cosmetics | 10% | 10% | 5% |
-| Finish Line | 10% | 10% | 8% |
+| Finish Line | 10% | 10% | 2% |
 | FTD | 10% | 10% | 15% |
 | Hertz | 10% | 10% | None |
 | JD Sports | 10% | 10% | 3% |
@@ -95,14 +95,14 @@ The 10 highest headline rates among the 324 stores read on December 18, 2026, by
 | ProFlowers | 10% | 10% | 15% |
 | Samsonite | 10% | 10% | 2.5% |
 | Sperry | 10% | 10% | 6% |
-| Vitamix | 10% | 10% | 9% |
-| Ace Hardware | Up to 9% | Up to 9% | Up to 2% |
+| Vitamix | 10% | 10% | 4.5% |
+| Ace Hardware | Up to 9% | Up to 9% | Up to 6% |
 | Acer | 9% | 9% | 3% |
 | Advance Auto Parts | 9% | 9% | 2% |
 | American Eagle | 9% | 9% | 2% |
 | Anthropologie | 9% | 9% | Not read |
-| Athleta | 9% | 9% | 2% |
-| Backcountry | Up to 9% | Up to 9% | 6% |
+| Athleta | 9% | 9% | 6% |
+| Backcountry | Up to 9% | Up to 9% | 9% |
 | Banana Republic | 9% | 9% | 2% |
 | Belk | 9% | 9% | 2% |
 | Benefit Cosmetics | 9% | 9% | 2% |
@@ -112,10 +112,10 @@ The 10 highest headline rates among the 324 stores read on December 18, 2026, by
 | Chico's | 9% | 9% | 2% |
 | Cole Haan | 9% | 9% | 2% |
 | Columbia | 9% | 9% | 2% |
-| Cricut | 9% | 9% | 4% |
-| Dermstore | Up to 9% | Up to 9% | 10% |
+| Cricut | 9% | 9% | 6% |
+| Dermstore | Up to 9% | Up to 9% | 9% |
 | Dickies | 9% | 9% | 2% |
-| Foot Locker | 9% | 9% | 20% |
+| Foot Locker | 9% | 9% | 9% |
 | Gap | 9% | 9% | 2% |
 | Gap Factory | 9% | 9% | 2% |
 | Golf Galaxy | 9% | 9% | 2% |
@@ -135,12 +135,12 @@ The 10 highest headline rates among the 324 stores read on December 18, 2026, by
 | Old Navy | 9% | 9% | 2% |
 | Oriental Trading | 9% | 9% | 2% |
 | Rothy's | 9% | 9% | 2% |
-| Shipt | 9% | 9% | Up to 5% |
-| Snapfish | Up to 9% | Up to 9% | 4% |
+| Shipt | 9% | 9% | Up to 15% |
+| Snapfish | Up to 9% | Up to 9% | 2% |
 | Soma | 9% | 9% | 6% |
-| Staples | 9% | 9% | Up to 4% |
+| Staples | 9% | 9% | 2% |
 | Steve Madden | 9% | 9% | 2% |
-| StubHub | 9% | 9% | 5% |
+| StubHub | 9% | 9% | 2% |
 | Sur La Table | 9% | 9% | 2% |
 | Swarovski | 9% | 9% | 2% |
 | The Bouqs | 9% | 9% | 8.5% |
@@ -153,7 +153,7 @@ The 10 highest headline rates among the 324 stores read on December 18, 2026, by
 | Alo Yoga | 8% | 8% | 2% |
 | Asics | 8% | 8% | 3% |
 | ASOS | Up to 8% | Up to 8% | 2% |
-| At Home | 8% | 8% | 2% |
+| At Home | 8% | 8% | 6% |
 | Best Western | 8% | 8% | 2% |
 | Books-A-Million | 8% | 8% | 2% |
 | Cabela's | 8% | 8% | 3% |
@@ -167,13 +167,13 @@ The 10 highest headline rates among the 324 stores read on December 18, 2026, by
 | J.Jill | 8% | 8% | 4% |
 | Jos. A. Bank | 8% | 8% | 2.5% |
 | L.L.Bean | 8% | 8% | 2% |
-| LEGO | 8% | 8% | Up to 7.5% |
+| LEGO | 8% | 8% | Up to 2.5% |
 | Marriott | 8% | 8% | 3% |
-| Mattress Firm | 8% | 8% | Up to 4% |
+| Mattress Firm | 8% | 8% | Up to 12% |
 | NBA Store | 8% | 8% | 2% |
-| Omaha Steaks | 8% | 8% | 8% |
+| Omaha Steaks | 8% | 8% | 12% |
 | Overstock | 8% | 8% | 2% |
-| Saatva | 8% | 8% | 2% |
+| Saatva | 8% | 8% | 10% |
 | Saucony | 8% | 8% | 2% |
 | SeaWorld | 8% | 8% | 2% |
 | Shari's Berries | 8% | 8% | 2% |
@@ -184,27 +184,27 @@ The 10 highest headline rates among the 324 stores read on December 18, 2026, by
 | Torrid | 8% | 8% | 2% |
 | Viator | 8% | 8% | 10% |
 | Zazzle | 8% | 8% | 2% |
-| Canon | Up to 7.5% | Up to 7.5% | Up to 2.5% |
+| Canon | Up to 7.5% | Up to 7.5% | 7.5% |
 | GlassesUSA | 7.5% | 7.5% | 2.5% |
 | L'Occitane | 7.5% | 7.5% | 4% |
 | Academy Sports | 7% | 7% | 2% |
 | Avis | 7% | 7% | 5% |
 | Brooks Brothers | 7% | 7% | 2% |
 | Carhartt | 7% | 7% | 2% |
-| Carter's | 7% | 7% | 4% |
-| Clinique | 7% | 7% | 8% |
-| Crocs | 7% | 7% | 3% |
+| Carter's | 7% | 7% | 2% |
+| Clinique | 7% | 7% | 10% |
+| Crocs | 7% | 7% | 22% |
 | Dick's Sporting Goods | Up to 7% | Up to 7% | Up to 2% |
 | Disney Store | 7% | 7% | 2% |
 | DSW | Up to 7% | Up to 7% | 2% |
-| Dyson | 7% | 7% | 10% |
+| Dyson | 7% | 7% | 15% |
 | Enterprise | 7% | 7% | None |
 | Godiva | 7% | 7% | 5% |
 | Hanna Andersson | 7% | 7% | 2% |
 | Harry & David | 7% | 7% | 2.5% |
 | Hobby Lobby | 7% | 7% | 2% |
 | Hydro Flask | 7% | 7% | 3% |
-| KitchenAid | 7% | 7% | 3% |
+| KitchenAid | 7% | 7% | 9% |
 | Kohl's | 7% | 7% | 2% |
 | Lane Bryant | 7% | 7% | 2% |
 | Levi's | 7% | 7% | 2% |
@@ -215,7 +215,7 @@ The 10 highest headline rates among the 324 stores read on December 18, 2026, by
 | Michaels | 7% | 7% | Not read |
 | National Car Rental | 7% | 7% | None |
 | Neiman Marcus | 7% | 7% | 2% |
-| Petco | 7% | 7% | 2% |
+| Petco | 7% | 7% | 15% |
 | PetSmart | 7% | 7% | 2% |
 | PGA Tour Superstore | Up to 7% | Up to 7% | 2% |
 | Sally Beauty | 7% | 7% | 2% |
@@ -229,12 +229,13 @@ The 10 highest headline rates among the 324 stores read on December 18, 2026, by
 | Ulta | 7% | 7% | 2% |
 | Vans | 7% | 7% | 2% |
 | Vineyard Vines | 7% | 7% | 2% |
-| Vistaprint | 7% | 7% | 4% |
+| Vistaprint | 7% | 7% | 2% |
 | Vrbo | 7% | 7% | 3% |
 | Warby Parker | 7% | 7% | 2% |
 | Wrangler | 7% | 7% | 2% |
 | Zales | 7% | 7% | 2% |
-| Madewell | 6.5% | 6.5% | 2% |
+| Madewell | 6.5% | 6.5% | 10% |
+| Adidas | 6% | 4% | Up to 6% |
 | Adorama | 6% | 6% | 2% |
 | Aerie | 6% | 6% | 2% |
 | Ann Taylor | 6% | 6% | 2% |
@@ -250,7 +251,7 @@ The 10 highest headline rates among the 324 stores read on December 18, 2026, by
 | GNC | 6% | 6% | 2% |
 | Janie and Jack | 6% | 6% | 2% |
 | JBL | 6% | 6% | 2% |
-| Kay Jewelers | 6% | 6% | 4% |
+| Kay Jewelers | 6% | 6% | 6% |
 | Minted | 6% | 6% | 2% |
 | NARS | 6% | 6% | 15% |
 | Newegg | 6% | 6% | 1% |
@@ -263,18 +264,17 @@ The 10 highest headline rates among the 324 stores read on December 18, 2026, by
 | Tory Burch | 6% | 6% | 2% |
 | Tumi | 6% | 6% | 2% |
 | Yankee Candle | 6% | 6% | None |
-| Jared | 5.5% | 5.5% | 4% |
+| Jared | 5.5% | 5.5% | 6% |
 | Loft | 5.5% | 5.5% | 2% |
 | Sephora | 5% | 5% | 2% |
-| Adidas | 4% | 4% | Up to 4% |
-| Nike | 4% | 10% | 8% |
+| Travelocity | Up to 5% | Up to 3% | Up to 3% |
+| Nike | 4% | 4% | 2% |
 | Zappos | 4% | 4% | 2% |
-| JCPenney | 3% | 3% | None |
 | Tempur-Pedic | 3% | 3% | 3% |
-| Travelocity | Up to 3% | Up to 3% | Up to 3% |
-| Sam's Club | 2% | 2% | 1% |
-| Tractor Supply | 2% | 1.2% | 1% |
-| Lancome | 1.2% | 1.2% | 2% |
+| Lancome | 2% | 1.2% | 2% |
+| Sam's Club | 2% | 2% | 3% |
+| JCPenney | 1.8% | 3% | None |
+| Tractor Supply | 1.2% | 2% | 1% |
 | Target | 0.1% | 0.1% | 1% |
 | Verizon | Up to $150 | Up to $150 | Up to $100 |
 | CheapOair | Up to $35 | Up to $35 | Up to $15 |
@@ -302,7 +302,7 @@ The 10 highest headline rates among the 324 stores read on December 18, 2026, by
 | Clarks | None | None | None |
 | Coach | None | None | 2% |
 | Costco | None | None | None |
-| Crate & Barrel | None | None | Up to 4% |
+| Crate & Barrel | None | None | 2% |
 | Dillard's | None | None | None |
 | eBay | None | None | 1% |
 | Etsy | None | None | 1% |
@@ -316,7 +316,7 @@ The 10 highest headline rates among the 324 stores read on December 18, 2026, by
 | Hotwire | None | None | None |
 | IT Cosmetics | None | None | None |
 | JetBlue Vacations | None | None | 1% |
-| Kendra Scott | None | 6% | 3% |
+| Kendra Scott | None | None | 3% |
 | Kirkland's | None | None | None |
 | Lululemon | None | None | None |
 | Nordstrom | None | None | None |
@@ -329,14 +329,14 @@ The 10 highest headline rates among the 324 stores read on December 18, 2026, by
 | Revolve | None | None | None |
 | Saks Off 5th | None | None | None |
 | Sierra | None | None | None |
-| Sixt | None | None | 4% |
+| Sixt | None | None | 12% |
 | Sonos | None | None | 2% |
 | Southwest Airlines | None | None | None |
 | Stanley | None | None | 2% |
 | Sweetwater | None | None | 1% |
 | T-Mobile | None | None | None |
 | The Children's Place | None | None | None |
-| The North Face | None | None | 2% |
+| The North Face | None | None | 6% |
 | The Vitamin Shoppe | None | None | 2% |
 | ThriftBooks | None | None | 2% |
 | Ticketmaster | None | None | Up to 3% |
@@ -391,28 +391,28 @@ The 10 highest headline rates among the 324 stores read on December 18, 2026, by
 - Walmart: BeFrugal up to 18%, Rakuten none
 - Puma: BeFrugal up to 18%, Rakuten 3%
 - 1-800-PetMeds: BeFrugal 20%, Rakuten 6%
-- Shein: BeFrugal up to 20%, Rakuten 6%
 - iHerb: BeFrugal up to 15%, Rakuten 2%
 - Kiehl's: BeFrugal 17%, Rakuten 4%
-- Saks Fifth Avenue: BeFrugal 15%, Rakuten 2%
-- EyeBuyDirect: BeFrugal up to 17%, Rakuten up to 5%
-- Groupon: BeFrugal up to 14%, Rakuten 2%
+- Estee Lauder: BeFrugal 15%, Rakuten 3%
 - Nectar: BeFrugal up to 17%, Rakuten 5%
 - NYX Cosmetics: BeFrugal 16%, Rakuten 4%
-- Oakley: BeFrugal up to 16%, Rakuten up to 4%
+- OtterBox: BeFrugal 15%, Rakuten 3%
+- Sunglass Hut: BeFrugal up to 16%, Rakuten up to 4%
+- 1-800-Flowers: BeFrugal 13%, Rakuten 2%
+- Bloomingdale's: BeFrugal 13%, Rakuten 2%
 
 Every store read at both sites: https://itsworththefee.com/rakuten-vs-befrugal-rates-today/
 
 ## Quick answers
 
 **Which store has the highest BeFrugal cash back rate today?**
-On December 18, 2026, the highest headline rate read on BeFrugal's store pages was up to 50%, at McAfee. "Up to" means that rate applies to some items only. BeFrugal showed a rate at 262 of the 324 stores read; the rest showed no cash back.
+On December 19, 2026, the highest headline rate read on BeFrugal's store pages was up to 50%, at McAfee. "Up to" means that rate applies to some items only. BeFrugal showed a rate at 262 of the 324 stores read; the rest showed no cash back.
 
 **At how many stores does BeFrugal show more cash back than Rakuten today?**
-On December 18, 2026, BeFrugal's headline rate was higher than Rakuten's at 231 of the 320 stores read at both sites. Rakuten's was higher at 46, and 34 were the same; the other 9 showed a dollar amount and were not compared. Many of these are "up to" rates, which apply to some items only.
+On December 19, 2026, BeFrugal's headline rate was higher than Rakuten's at 220 of the 320 stores read at both sites. Rakuten's was higher at 53, and 38 were the same; the other 9 showed a dollar amount and were not compared. Many of these are "up to" rates, which apply to some items only.
 
 **How often are BeFrugal's rates read for this page?**
-Once a day, in the morning Pacific time. A script opens each store's public page on befrugal.com, one page at a time, and records the headline rate it states. The newest reading is from December 18, 2026. A rate can change within a day, so the rate BeFrugal shows when you activate is the one that counts.
+Once a day, in the morning Pacific time. A script opens each store's public page on befrugal.com, one page at a time, and records the headline rate it states. The newest reading is from December 19, 2026. A rate can change within a day, so the rate BeFrugal shows when you activate is the one that counts.
 
 ## Sources
 

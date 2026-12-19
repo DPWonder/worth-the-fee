@@ -1,15 +1,16 @@
-# Rakuten Vitamix cash back today: 9%
+# Rakuten Vitamix cash back today: 4.5%
 
 Source: https://itsworththefee.com/rakuten-vitamix-cash-back-how-it-works/
-Rates read: 2026-12-18
+Rates read: 2026-12-19
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On December 18, 2026, Rakuten's page for Vitamix showed 9% cash back. Rakuten's terms on that page, read December 2, 2026, say commercial blenders, containers and accessories and warranties earn nothing. In our 17 daily readings since Dec 2 it has ranged from 4.5% to 10% (the high last seen Dec 14). BeFrugal's page for Vitamix showed 10% cash back the same morning.
+On December 19, 2026, Rakuten's page for Vitamix showed 4.5% cash back. Rakuten's terms on that page, read December 2, 2026, say commercial blenders, containers and accessories and warranties earn nothing. That is the lowest of our 18 daily readings since Dec 2; the highest was 10%, last seen Dec 14. BeFrugal's page for Vitamix showed 10% cash back the same morning.
 
 ## Every reading of Vitamix
 
 | Day read | Headline rate |
 |---|---|
+| 2026-12-19 | 4.5% |
 | 2026-12-18 | 9% |
 | 2026-12-17 | 9% |
 | 2026-12-16 | 9% |
@@ -39,13 +40,13 @@ Read 2026-12-02.
 ## Quick answers
 
 **What is the Rakuten cash back rate at Vitamix today?**
-On December 18, 2026, Rakuten's page for Vitamix showed 9% cash back. Rakuten's terms on that page, read December 2, 2026, say commercial blenders, containers and accessories and warranties earn nothing. In our 17 daily readings since Dec 2 it has ranged from 4.5% to 10% (the high last seen Dec 14). BeFrugal's page for Vitamix showed 10% cash back the same morning.
+On December 19, 2026, Rakuten's page for Vitamix showed 4.5% cash back. Rakuten's terms on that page, read December 2, 2026, say commercial blenders, containers and accessories and warranties earn nothing. That is the lowest of our 18 daily readings since Dec 2; the highest was 10%, last seen Dec 14. BeFrugal's page for Vitamix showed 10% cash back the same morning.
 
 **What is the highest Rakuten rate Vitamix has shown?**
-The highest of our 17 daily readings since December 2, 2026 is 10% cash back, last seen December 14, 2026. The lowest is 4.5% cash back, last seen December 13, 2026.
+The highest of our 18 daily readings since December 2, 2026 is 10% cash back, last seen December 14, 2026. The lowest is 4.5% cash back, last seen December 19, 2026.
 
 **How often does the Rakuten rate at Vitamix change?**
-In 17 daily readings since December 2, 2026, the headline changed 4 times. It has shown 9% cash back since December 15, 2026.
+In 18 daily readings since December 2, 2026, the headline changed 5 times. It has shown 4.5% cash back since December 19, 2026.
 
 **What is excluded from Rakuten cash back at Vitamix?**
 As read on December 2, 2026 from the terms on Rakuten's page for Vitamix: Commercial blenders, commercial containers and commercial accessories earn nothing. Warranties and resellers' purchases earn nothing. A coupon or code found outside Rakuten may void the cash back.

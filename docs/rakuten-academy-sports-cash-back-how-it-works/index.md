@@ -1,11 +1,11 @@
 # Rakuten Academy Sports cash back: does it work, and what is excluded?
 
 Source: https://itsworththefee.com/rakuten-academy-sports-cash-back-how-it-works/
-Rate read from Rakuten: 2026-12-18
+Rate read from Rakuten: 2026-12-19
 Facts checked: 2026-12-14
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On December 18, 2026, Rakuten's page for Academy Sports showed 2% cash back (2 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the lowest of our 24 daily readings since Nov 25). BeFrugal's page for Academy Sports showed 7% cash back the same morning.
+On December 19, 2026, Rakuten's page for Academy Sports showed 2% cash back (2 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the lowest of our 25 daily readings since Nov 25). BeFrugal's page for Academy Sports showed 7% cash back the same morning.
 
 Yes, but only on part of the store. On Monday, December 14, 2026, Rakuten's Academy Sports & Outdoors page showed 2% cash back, the same since December 8, down from 10% on December 7. On November 25, 2026, it showed 2%, with no raised rate. Clearance and sale items, Hot Deals, firearms, ammunition and gift cards earn nothing.
 

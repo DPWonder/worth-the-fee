@@ -1,22 +1,23 @@
 # What is BeFrugal's cash back rate at Ray-Ban today?
 
 Source: https://itsworththefee.com/befrugal-ray-ban-cash-back-today/
-Rates read: 2026-12-18
+Rates read: 2026-12-19
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On December 18, 2026, BeFrugal's Ray-Ban page showed a headline rate of up to 16%; Rakuten's showed up to 8% the same morning. An "up to" rate is a ceiling: it applies to some items or categories only, and most earn less.
+On December 19, 2026, BeFrugal's Ray-Ban page showed a headline rate of up to 16%; Rakuten's showed up to 12% the same morning. An "up to" rate is a ceiling: it applies to some items or categories only, and most earn less.
 
-## BeFrugal and Rakuten at Ray-Ban on December 18, 2026
+## BeFrugal and Rakuten at Ray-Ban on December 19, 2026
 
-| Site | Rate on Dec 18 | Rate on Dec 17 |
+| Site | Rate on Dec 19 | Rate on Dec 18 |
 |---|---|---|
 | BeFrugal | Up to 16% | Up to 16% |
-| Rakuten | Up to 8% | Up to 8% |
+| Rakuten | Up to 12% | Up to 8% |
 
-BeFrugal's headline rate was the higher of the two that morning, by 8 percentage points. A gap between headline rates is not the gap on a given item.
+BeFrugal's headline rate was the higher of the two that morning, by 4 percentage points. A gap between headline rates is not the gap on a given item.
 
 ## Every BeFrugal reading on file for Ray-Ban
 
+- 2026-12-19: Up to 16%
 - 2026-12-18: Up to 16%
 - 2026-12-17: Up to 16%
 - 2026-12-16: Up to 16%
@@ -44,13 +45,13 @@ How BeFrugal's sign-up bonus works: https://itsworththefee.com/befrugal-sign-up-
 ## Quick answers
 
 **How much cash back does BeFrugal show at Ray-Ban today?**
-On December 18, 2026, BeFrugal's Ray-Ban page showed a headline rate of up to 16%; Rakuten's showed up to 8% the same morning. An "up to" rate is a ceiling: it applies to some items or categories only, and most earn less. A rate can change within a day, so the rate BeFrugal shows when you activate is the one that counts.
+On December 19, 2026, BeFrugal's Ray-Ban page showed a headline rate of up to 16%; Rakuten's showed up to 12% the same morning. An "up to" rate is a ceiling: it applies to some items or categories only, and most earn less. A rate can change within a day, so the rate BeFrugal shows when you activate is the one that counts.
 
 **Does BeFrugal or Rakuten show more cash back at Ray-Ban today?**
-On December 18, 2026, BeFrugal's Ray-Ban page showed up to 16% and Rakuten's showed up to 8%. BeFrugal's headline rate was the higher of the two that morning, by 8 percentage points. A gap between headline rates is not the gap on a given item.
+On December 19, 2026, BeFrugal's Ray-Ban page showed up to 16% and Rakuten's showed up to 12%. BeFrugal's headline rate was the higher of the two that morning, by 4 percentage points. A gap between headline rates is not the gap on a given item.
 
 **Has BeFrugal's rate at Ray-Ban changed since the reading before?**
-BeFrugal's headline rate at Ray-Ban was up to 16% on December 17, 2026 and up to 16% on December 18, 2026. It did not change between those two readings. 18 daily readings are on file for this store.
+BeFrugal's headline rate at Ray-Ban was up to 16% on December 18, 2026 and up to 16% on December 19, 2026. It did not change between those two readings. 19 daily readings are on file for this store.
 
 ## Sources
 

@@ -1,15 +1,15 @@
 # Which cash back site pays most at Saks Fifth Avenue today?
 
 Source: https://itsworththefee.com/which-cash-back-site-pays-most-at-saks-fifth-avenue/
-Rates read: 2026-12-18
+Rates read: 2026-12-19
 Publisher: Worth the Fee (independent; this page carries disclosed referral links)
 
-On December 18, 2026, of the two sites read that day, BeFrugal showed the higher headline rate at Saks Fifth Avenue, 15% against 2% on Rakuten. Capital One Shopping has not been read since December 14, 2026 and is not ranked.
+On December 19, 2026, of the two sites read that day, BeFrugal showed the higher headline rate at Saks Fifth Avenue, 11% against 2% on Rakuten. Capital One Shopping has not been read since December 14, 2026 and is not ranked.
 
-| Site | Saks Fifth Avenue, 2026-12-18 |
+| Site | Saks Fifth Avenue, 2026-12-19 |
 |---|---|
 | Rakuten | 2% |
-| BeFrugal | 15% |
+| BeFrugal | 11% |
 | Capital One Shopping | Not read since December 14, 2026 |
 
 This site stopped reading Capital One Shopping's pages on December 15, 2026; its last readings are at https://itsworththefee.com/data/capital-one-shopping-rates.csv.
@@ -18,7 +18,7 @@ This page is information, not financial advice.
 
 ## Which cash back site pays the most at Saks Fifth Avenue today?
 
-On December 18, 2026, of the two sites read that day, BeFrugal showed the higher headline rate at Saks Fifth Avenue, 15% against 2% on Rakuten. Capital One Shopping has not been read since December 14, 2026 and is not ranked.
+On December 19, 2026, of the two sites read that day, BeFrugal showed the higher headline rate at Saks Fifth Avenue, 11% against 2% on Rakuten. Capital One Shopping has not been read since December 14, 2026 and is not ranked.
 
 ## Do the three sites pay in the same form?
 
@@ -26,5 +26,5 @@ Rakuten pays cash back by check or PayPal, or as Amex or Bilt points. BeFrugal p
 
 ## Is the Saks Fifth Avenue rate the same on every item?
 
-Each site states its own exclusions on its Saks Fifth Avenue page, and a rate can change within a day. These are the headline rates read once on December 18, 2026; the rate a site shows when you activate is the one that counts.
+Each site states its own exclusions on its Saks Fifth Avenue page, and a rate can change within a day. These are the headline rates read once on December 19, 2026; the rate a site shows when you activate is the one that counts.
 

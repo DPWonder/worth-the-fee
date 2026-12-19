@@ -1,11 +1,11 @@
 # Rakuten Crocs cash back: does it work, and what is excluded?
 
 Source: https://itsworththefee.com/rakuten-crocs-cash-back-how-it-works/
-Rate read from Rakuten: 2026-12-18
+Rate read from Rakuten: 2026-12-19
 Facts checked: 2026-12-15
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On December 18, 2026, Rakuten's page for Crocs showed 3% cash back (3 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the lowest of our 25 daily readings since Nov 24). BeFrugal's page for Crocs showed 7% cash back the same morning.
+On December 19, 2026, Rakuten's page for Crocs showed 22% cash back (22 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the highest of our 26 daily readings since Nov 24). BeFrugal's page for Crocs showed 7% cash back the same morning.
 
 Yes, Rakuten pays cash back at Crocs. On Tuesday, December 15, 2026, Rakuten's Crocs page showed 3% cash back, down from 10% on December 14. On Monday, December 14, it showed 10% cash back, up from 3% on December 8 to 13, after 10% on December 7. On November 25, 2026, it showed 9%, marked "was 3%". The offer covers the crocs.com US site only, and orders judged to be for reselling, along with anything paid for by redeeming a gift card, earn nothing.
 
