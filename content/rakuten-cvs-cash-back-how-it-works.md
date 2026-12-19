@@ -1,11 +1,13 @@
 ---
 title: Rakuten CVS cash back: does it work, and what is excluded?
 slug: rakuten-cvs-cash-back-how-it-works
-description: 3% online and 2% in store on December 3, 2026. Prescriptions, CVS app orders, gift cards and the part paid with ExtraBucks earn nothing online.
+description: Yes, CVS is on Rakuten: 3% online on December 19, 2026, as every morning since Dec 2. Prescriptions, app orders, gift cards and ExtraBucks earn nothing.
 topic: rakuten
 cta: rakuten
-checked: 2026-12-03
+checked: 2026-12-19
 ---
+
+Yes, CVS is on Rakuten: on Saturday, December 19, 2026, Rakuten's CVS page showed 3% cash back online, the same as on every morning since December 2, after 12% from November 26 to 29 and 10% on December 1. On a $50 order that is $1.50. BeFrugal's CVS page showed 10% the same morning.
 
 On December 3, 2026, Rakuten's CVS page showed 3% cash back online and, for the first time in this site's readings, a 2% in-store rate. Online, prescriptions, orders placed through the CVS mobile app, gift cards and the part of an order paid with ExtraBucks earn nothing. On November 25, 2026, the page showed the same 3% online, with no raised rate.
 
