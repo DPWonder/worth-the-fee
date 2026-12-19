@@ -2,12 +2,12 @@
 
 Source: https://itsworththefee.com/rakuten-priceline-cash-back-how-it-works/
 Rate read from Rakuten: 2026-12-19
-Facts checked: 2026-12-14
+Facts checked: 2026-12-19
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
 On December 19, 2026, Rakuten's page for Priceline showed up to 4% cash back (up to 4 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the lowest of our 25 daily readings since Nov 24). BeFrugal's page for Priceline showed up to 11% cash back the same morning.
 
-Yes, Rakuten pays cash back at Priceline. On Monday, December 14, 2026, Rakuten's Priceline page showed up to 8% cash back, the same as every morning since December 2, after up to 10% on Cyber Monday and December 1; when this site read the split on November 25, hotels paid 8% and flights a flat $2. The biggest exclusion is coupon codes: the terms say an order placed with any coupon or promotional code earns nothing.
+Yes. On Saturday, December 19, 2026, Rakuten's Priceline page showed up to 4% cash back, down from up to 8% on December 18. Yes, Rakuten pays cash back at Priceline. On Monday, December 14, 2026, Rakuten's Priceline page showed up to 8% cash back, the same as every morning since December 2, after up to 10% on Cyber Monday and December 1; when this site read the split on November 25, hotels paid 8% and flights a flat $2. The biggest exclusion is coupon codes: the terms say an order placed with any coupon or promotional code earns nothing.
 
 This page is information, not financial advice. Rates change daily, so check the store page on Rakuten on the day you buy. For this morning's headline rate at other stores, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
@@ -84,7 +84,7 @@ Priceline is an online booking site, and the page showed an online offer only. S
 ## Quick answers
 
 **What rate does Rakuten pay at Priceline?**
-Up to 8% on December 14, 2026, the same as every morning since December 2. On November 25 the split was 8% on hotels, 4% on rental cars, 2% on cruises and $2 on flights. Rates change daily.
+Up to 4% on December 19, 2026, down from up to 8% on December 18. Up to 8% on December 14, 2026, the same as every morning since December 2. On November 25 the split was 8% on hotels, 4% on rental cars, 2% on cruises and $2 on flights. Rates change daily.
 
 **Can you use a Priceline coupon code and still get cash back?**
 No. The terms say orders placed using a coupon code are not eligible for cash back.
