@@ -1,0 +1,138 @@
+"""Each morning, moves the reading date on the Rakuten bonus pages to today, and only when today's readings still say
+exactly what the page says (owner, 2026-12-19: in the weeks ChatGPT sent people to these pages they carried a reading
+one or two days old; when the date went stale the visits stopped).
+
+What is read: the refer-a-friend offer comes from today's row in research/program-offers.csv (program_offers.py reads
+rakuten.com/referral once a day). The page that also states Rakuten's own $50 offer and the $10 welcome bonus needs two
+more plain requests, one each: rakuten.com/50 and one Rakuten store page as a non-member sees it. No sign-in, no
+referral link, no second try. If a reading is missing, different or refused, nothing changes and the page keeps the
+date of its last reading. Nothing is read while research/rakuten-reader-stopped.txt exists.
+
+What changes: the date in the description, the date in the dated sentence, and `checked:`. No other word, no title,
+no button, no link. A page is changed only when every one of its dated places is found exactly once.
+
+  python redate_bonus.py          -> re-dates what today's readings support; prints one line per page
+  python redate_bonus.py --test   -> prints what it would do and writes nothing
+"""
+import csv, re, sys, urllib.request
+from datetime import date
+from pathlib import Path
+
+import program_offers as po
+import rates
+
+ROOT = Path(__file__).parent
+CONTENT = ROOT / "content"
+STOP = ROOT / "research" / "rakuten-reader-stopped.txt"
+OFFERS = ROOT / "research" / "program-offers.csv"
+TRIED = ROOT / "research" / "bonus-redate-tried.txt"  # the day rakuten.com was last asked by this script
+DATE =r"(?:January|February|March|April|May|June|July|August|September|October|November|December) \d{1,2}, \d{4}"
+
+REFER_BONUS = "$50"
+REFER_CONDITION = "They join and spend $50. Qualifying purchases must be made within 90 days of joining and total $50."
+OWN_50 = "Make 3 purchases of $25 or more within your first 30 days to qualify for a $50 bonus"
+WELCOME_10 = re.compile(r"\$10 Welcome Bonus|a \$10 bonus today", re.I)
+STORE_PAGE = "https://www.rakuten.com/bestbuy.com"
+
+# slug, last day the page's offer period lets it be re-dated, the readings it states, and its dated places
+# (each: text before the date, text after the date; found exactly once or the page is left alone).
+PAGES = [
+    ("rakuten-referral-link-december-2026", date(2026, 12, 31), ("refer",), [
+        ("description: Yes. Re-read ", ": a Rakuten referral link gives a new member a $50 bonus after $50 of purchases in 90 days."),
+        ("and the offer was read again on ", ": Rakuten's refer-a-friend page still stated a $50 bonus for a friend who joins and spends $50"),
+    ]),
+    ("rakuten-sign-up-bonus-december-2026", date(2026, 12, 31), ("refer", "own50", "welcome10"), [
+        ("description: Read ", ": $50 via a member's referral link after $50 spent in 90 days"),
+        ("\nOn ", ", Rakuten's sign-up bonus was $50 for a new member who joined through a member's referral link"),
+    ]),
+]
+
+
+def long(d):
+    return f"{d:%B} {d.day}, {d.year}"
+
+
+def refer_today(today):
+    """True when today's row for Rakuten in program-offers.csv states the $50 bonus and its condition word for word."""
+    if not OFFERS.exists():
+        return False
+    for r in csv.DictReader(OFFERS.open()):
+        if r["date"] == today.isoformat() and r["program"] == "Rakuten":
+            return r["bonus_as_stated"] == REFER_BONUS and r["condition_as_stated"] == REFER_CONDITION
+    return False
+
+
+def own50_today():
+    return OWN_50 in po.text("https://www.rakuten.com/50")  # po.text returns "" when stopped or not read
+
+
+def welcome10_today():
+    if STOP.exists():
+        return False
+    try:
+        req = urllib.request.Request(STORE_PAGE, headers={"User-Agent": rates.UA})
+        with urllib.request.urlopen(req, timeout=40) as r:
+            return bool(WELCOME_10.search(r.read(8_000_000).decode("utf-8", "ignore")))
+    except Exception:
+        return False  # refused or not read: no second try, the page keeps its date
+
+
+READERS = {"refer": None, "own50": own50_today, "welcome10": welcome10_today}
+
+
+def redate(text, places, today):
+    """(new text, how many places already said today). None if any dated place is not found exactly once."""
+    already = 0
+    for before, after in places:
+        pat = re.compile(re.escape(before) + "(" + DATE + ")" + re.escape(after))
+        found = pat.findall(text)
+        if len(found) != 1:
+            return None
+        already += found[0] == long(today)
+        text = pat.sub(lambda m: before + long(today) + after, text)
+    checked = re.findall(r"(?m)^checked: \d{4}-\d\d-\d\d$", text)
+    if len(checked) != 1:
+        return None
+    return re.sub(r"(?m)^checked: \d{4}-\d\d-\d\d$", f"checked: {today.isoformat()}", text), already
+
+
+def main(test=False):
+    today = date.today()
+    read = {"refer": refer_today(today)}
+    asked_before = TRIED.exists() and TRIED.read_text().strip() == today.isoformat()  # an earlier run today already asked
+    for slug, until, needs, places in PAGES:
+        f = CONTENT / f"{slug}.md"
+        if not f.exists() or today > until:
+            print(f"{slug}: left alone (page gone or its offer period is over)")
+            continue
+        old = f.read_text()
+        got = redate(old, places, today)
+        if got is None:
+            print(f"{slug}: left alone (a dated place was not found exactly once)")
+            continue
+        new, already = got
+        if new == old:
+            print(f"{slug}: already dated {long(today)}")
+            continue
+        missing = []
+        for n in needs:  # read only now, stop at the first reading that fails, and ask rakuten.com at most once a day
+            if n not in read:
+                if asked_before:
+                    read[n] = False
+                else:
+                    if not test:
+                        TRIED.write_text(today.isoformat() + "\n")
+                    read[n] = READERS[n]()
+            if not read[n]:
+                missing.append(n)
+                break
+        if missing:
+            print(f"{slug}: left alone, today's reading not confirmed for: {', '.join(missing)}")
+            continue
+        if not test:
+            f.write_text(new)
+        print(f"{slug}: {'would be ' if test else ''}re-dated to {long(today)}")
+
+
+if __name__ == "__main__":
+    main("--test" in sys.argv)
