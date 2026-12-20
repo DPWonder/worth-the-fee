@@ -7,7 +7,7 @@ cta: rakuten
 checked: 2026-12-19
 ---
 
-On Super Saturday, December 19, 2026, Rakuten had no event by that name (rakuten.com/super-saturday went to its "page not found" page), but at about 4:00 PM Pacific its promotions page was headed "Get Triple Cash Back on last-minute gifts", with 36 stores at a raised rate: Crocs 22% (was 3%), Skechers 20% (was 3%), LG 15% (was 5%), Omaha Steaks 12% (was 4%) and Viator 10% (was 2%) among them. The full list is on [Rakuten Triple Cash Back, December 19](/rakuten-triple-cash-back-december-2026/). Gifts you do not have to ship yourself read the same that morning as all week: Teleflora 22%, Blue Apron 20%, FTD and ProFlowers 15%. USPS's lower-48 send-by date for Priority Mail Express is December 19.
+On Super Saturday, December 19, 2026, Rakuten had no event by that name (rakuten.com/super-saturday went to its "page not found" page), but at about 4:00 PM Pacific its promotions page was headed "Get Triple Cash Back on last-minute gifts", with stores at a raised rate: Crocs 22% (was 3%), LG 15% (was 5%), Omaha Steaks 12% (was 4%) and Viator 10% (was 2%) among them. On December 20 the page listed 60 stores to a signed-out visitor: [Rakuten Triple Cash Back, read December 20](/rakuten-triple-cash-back-december-2026/). Gifts you do not have to ship yourself read the same that morning as all week: Teleflora 22%, Blue Apron 20%, FTD and ProFlowers 15%. USPS's lower-48 send-by date for Priority Mail Express is December 19.
 
 Super Saturday 2026 is Saturday, December 19, and as of the morning of December 6, 2026, Rakuten has announced no Super Saturday cash back event: rakuten.com/super-saturday sends visitors to another page instead of an event page. The same morning, gifts that do not have to be mailed by you were among the highest rates this site read on Rakuten: Teleflora at 22%, FTD and ProFlowers at 15%, Blue Apron at 20% and Viator tours at 11%.
 
@@ -113,7 +113,7 @@ A new member who joins through a referral link and spends the amount the offer s
 Saturday, December 19, 2026, the last Saturday before Christmas.
 
 **Does Rakuten have a Super Saturday sale in 2026?**
-Not by that name. On December 19, 2026, rakuten.com/super-saturday went to a "page not found" page, and Rakuten's promotions page was headed "Get Triple Cash Back on last-minute gifts", with 36 stores at a raised rate and 24 of them at exactly three times the "was" rate.
+Not by that name. On December 19, 2026, rakuten.com/super-saturday went to a "page not found" page, and Rakuten's promotions page was headed "Get Triple Cash Back on last-minute gifts", and on December 20 it listed 60 stores at a raised rate, 41 of them at exactly three times the "was" rate.
 
 **Can I still mail a gift on Super Saturday?**
 USPS lists December 19 as its recommended send-by date for Priority Mail Express within the lower 48 states; Priority Mail's date is December 18 and Ground Advantage's is December 17.

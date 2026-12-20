@@ -14,7 +14,7 @@ On December 20, 2026, Rakuten's promotions page was headed "Get Triple Cash Back
 
 What that comes to: a $50 order, before tax and shipping, at a store paying 15% earns $7.50 in cash back and meets the bonus condition by itself, so $57.50 comes back on $50 spent once Rakuten confirms the order. 13 of the 502 stores this site read that morning showed 15% or more. Amazon.com orders, most gift cards and returned orders do not count toward the bonus.
 
-The stores in the event and each one's rate (read December 19, 2026): https://itsworththefee.com/rakuten-triple-cash-back-december-2026/
+The stores in the event and each one's rate (read December 20, 2026): https://itsworththefee.com/rakuten-triple-cash-back-december-2026/
 What counts as a qualifying purchase: https://itsworththefee.com/rakuten-bonus-qualifying-purchase-what-counts/
 
 ## Three ways to get a Rakuten sign-up bonus, read on December 6, 2026

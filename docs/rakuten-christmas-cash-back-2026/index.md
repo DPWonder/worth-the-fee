@@ -4,7 +4,7 @@ Source: https://itsworththefee.com/rakuten-christmas-cash-back-2026/
 Facts checked: 2026-12-19
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On December 19, 2026, six days before Christmas, Rakuten still had no Christmas event page (rakuten.com/christmas goes to its "page not found" page), but that afternoon its promotions page was headed "Get Triple Cash Back on last-minute gifts": [the 36 stores in it](/rakuten-triple-cash-back-december-2026/). Of 384 stores read with a flat rate on the mornings of December 18 and 19, 25 rose and 14 fell: Crocs 3% to 22%, Petco 2% to 15%, LG 5% to 15%; Foot Locker fell from 20% to 9% and Nike from 8% to 2%. 19 stores read a flat 10% or more, against 13.
+On December 19, 2026, six days before Christmas, Rakuten still had no Christmas event page (rakuten.com/christmas goes to its "page not found" page), but that afternoon its promotions page was headed "Get Triple Cash Back on last-minute gifts": [the stores in it, read December 20](/rakuten-triple-cash-back-december-2026/). Of 384 stores read with a flat rate on the mornings of December 18 and 19, 25 rose and 14 fell: Crocs 3% to 22%, Petco 2% to 15%, LG 5% to 15%; Foot Locker fell from 20% to 9% and Nike from 8% to 2%. 19 stores read a flat 10% or more, against 13.
 
 On the morning of December 14, 2026, Green Monday, Rakuten still had no Christmas event (rakuten.com/christmas still goes to its 404 page), but of 384 stores read with a flat rate on December 13 and 14, 159 rose and 6 fell: NordVPN 20% to 100%, Stanley 2% to 15%, Skechers 3% to 15%; Omaha Steaks fell from 20% to 10%. 181 stores read a flat 10% or more, against 25. More: [Rakuten Green Monday 2026](/rakuten-green-monday-cash-back-2026/).
 
@@ -129,7 +129,7 @@ Rakuten's help center says online cash back typically takes 3 to 14 weeks to be 
 ## Quick answers
 
 **Is Rakuten doing a Christmas cash back event in 2026?**
-Not by that name as of December 19, 2026: rakuten.com/christmas goes to a "page not found" page. That day Rakuten's promotions page was headed "Get Triple Cash Back on last-minute gifts", with 36 stores at a raised rate.
+Not by that name as of December 19, 2026: rakuten.com/christmas goes to a "page not found" page. That day Rakuten's promotions page was headed "Get Triple Cash Back on last-minute gifts", and on December 20 it listed 60 stores at a raised rate.
 
 **Which Rakuten stores went up on December 7, 2026?**
 78 tracked stores against the December 6 reading, led by AliExpress (18%), Neiman Marcus, Bergdorf Goodman, Skechers and Stuart Weitzman (15%) and Sam's Club (10%).
