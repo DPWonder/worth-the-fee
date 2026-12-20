@@ -1,11 +1,11 @@
 # Rakuten Dick's Sporting Goods cash back: does it work, and what is excluded?
 
 Source: https://itsworththefee.com/rakuten-dicks-sporting-goods-cash-back-how-it-works/
-Rate read from Rakuten: 2026-12-19
+Rate read from Rakuten: 2026-12-20
 Facts checked: 2026-12-16
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On December 19, 2026, Rakuten's page for Dick's Sporting Goods showed up to 2% cash back (up to 2 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the lowest of our 26 daily readings since Nov 24). BeFrugal's page for Dick's Sporting Goods showed up to 7% cash back the same morning.
+On December 20, 2026, Rakuten's page for Dick's Sporting Goods showed up to 2% cash back (up to 2 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the lowest of our 27 daily readings since Nov 24). BeFrugal's page for Dick's Sporting Goods showed up to 7% cash back the same morning.
 
 Yes. On Wednesday, December 16, 2026, Rakuten showed Dick's Sporting Goods at up to 2%, the same label as on December 15. On Monday, December 14, 2026, Rakuten's Dick's Sporting Goods page showed 2% cash back, the same since December 12, after 9% on December 9 to 11 and 2% on December 1 to 8. On November 22, 2026, it showed 9%, raised from a usual 2%. Gift cards, extended warranties, services, three named brands, the part of an order paid with rewards and bulk orders are excluded.
 

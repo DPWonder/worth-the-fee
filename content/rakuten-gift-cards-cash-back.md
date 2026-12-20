@@ -1,17 +1,28 @@
 ---
 title: Do gift card purchases earn Rakuten cash back?
 slug: rakuten-gift-cards-cash-back
-description: Mostly no. Stores usually exclude gift cards, but gift card sellers listed on Rakuten paid 1% to 3% when checked on November 21, 2026.
+description: "Mostly no. Stores usually exclude gift cards, but on December 20, 2026 Giftcards.com showed 3% (was 1%) and CardCash 1% on Rakuten."
 topic: rakuten
 cta: rakuten
-checked: 2026-12-03
+checked: 2026-12-20
 ---
 
-Mostly no. Rakuten says most gift cards are excluded, and every store listing read for this page excluded them. The exception is a gift card seller with its own Rakuten listing: Giftcards.com showed 3% and CardCash 1% on November 21, 2026.
+Mostly no. Rakuten says most gift cards are excluded, and every store listing read for this page excluded them. The exception is a gift card seller with its own Rakuten listing: on December 20, 2026, Giftcards.com showed 3% (Rakuten's label: "was 1%") and CardCash 1%, the same two figures this page read on November 21.
 
 This page is information, not financial advice. Rates change daily, so check the seller's page on Rakuten on the day you buy.
 
-Last-minute gifts that do not need the mail (flowers, tours, meal kits), with the December 11, 2026 Rakuten rates and what each store's terms leave out: [Rakuten cash back on last-minute gifts, December 2026](/rakuten-cash-back-last-minute-gifts-december-2026/).
+## The week before Christmas: read December 20, 2026
+
+| Seller on Rakuten | December 20, 2026 | November 21, 2026 | Added to your account | Earns nothing |
+|---|---|---|---|---|
+| Giftcards.com | 3% (label: was 1%) | 3% (usual rate listed as 1%) | The next day | The Giftcards.com eGift card, Mastercard gift cards and eGift cards, Giant Eagle and Foot Locker cards, orders over $2,000 |
+| CardCash | 1% | 1% | In a few days | Orders over $1,000; cards for Airbnb, Amazon, Best Buy, Costco, eBay, Google Play, Roblox, Sam's Club and Walmart |
+
+**Does the rate go up closer to Christmas?** Not beyond the 3% it had already shown. Giftcards.com read 3% on November 21, was on Rakuten's "Get Triple Cash Back on last-minute gifts" list at 3% (was 1%) on December 19, and read 3% again on December 20. This site did not read it on the days between, so whether it went back to 1% in that time is not confirmed. Since December 20 both sellers are read every morning with the other stores: [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/). The other stores in the event: [Rakuten Triple Cash Back, December 2026](/rakuten-triple-cash-back-december-2026/).
+
+**A card sent by email.** For a gift needed the same day, read the first exclusion. Rakuten's terms for Giftcards.com, as read on December 20, 2026, say cash back is not available on the "Giftcards.com eGift card" or on Mastercard eGift cards. They do not say whether a store-brand eGift card bought there earns, so that is not confirmed. Cash back is added the next day, so a pending amount in your Rakuten account the day after the order is the check.
+
+Last-minute gifts that do not need the mail (flowers, tours, meal kits), with the December 19, 2026 Rakuten rates and what each store's terms leave out: [Rakuten cash back on last-minute gifts, December 2026](/rakuten-cash-back-last-minute-gifts-december-2026/).
 
 ## The general rule
 
@@ -33,34 +44,46 @@ Each of these listings, read on November 21, 2026, excluded gift card purchases:
 | [Apple](/rakuten-apple-cash-back-how-it-works/) | Gift cards excluded |
 | [Kohl's](/rakuten-kohls-cash-back-how-it-works/) | Gift cards excluded |
 | Ulta Beauty | Any gift card, including e-gift cards |
-| HP | Gift card purchases excluded |
-| Dell | Gift cards excluded |
+| HP | Gift card purchases excluded; an order that comes with a free gift card earns on the order less that card's amount (read again December 20, 2026) |
+| Dell | Gift cards excluded (read again December 20, 2026) |
+| [Nordstrom Rack](/rakuten-nordstrom-cash-back-how-it-works/) | Gift cards excluded (read December 20, 2026) |
 | Amazon | Buying and redeeming gift cards or vouchers excluded |
 
 Assume a store excludes gift cards unless its terms say otherwise.
 
 ## Gift card sellers that did pay
 
-| Seller | Rate seen November 21, 2026 | Notes |
-|---|---|---|
-| Giftcards.com | 3% (usual rate listed as 1%) | Store-brand cards and Visa gift cards from $20 to $100 |
-| CardCash | 1% | Sells cards below face value; a $50 Kohl's card was listed at $48.50 |
+| Seller | November 21, 2026 | December 20, 2026 | Notes |
+|---|---|---|---|
+| Giftcards.com | 3% (usual rate listed as 1%) | 3% (was 1%) | Store-brand cards and Visa gift cards from $20 to $100, as seen November 21 |
+| CardCash | 1% | 1% | Sells cards below face value; a $50 Kohl's card was listed at $48.50 on November 21 |
 
-Giftcards.com's terms on Rakuten exclude:
+Giftcards.com's terms on Rakuten, as read on December 20, 2026, exclude:
 
+- The Giftcards.com eGift card
 - Mastercard gift cards and Mastercard eGift cards
-- Giant Eagle and Foot Locker cards
+- Giant Eagle and Foot Locker gift cards
 - The portion paid for with rewards
 - Purchases over $2,000
+- Orders not placed through the Giftcards.com site
 - Orders using a coupon code not listed on Rakuten (may void cash back)
 
-The terms as read also carry a line excluding the Giftcards.com eGift card. Its scope is unclear, because Visa eGift cards were shown at 3% on another Rakuten page the same day. That point is not confirmed. A physical card is the safer assumption until the pending amount shows.
+The eGift card line was in the terms on November 21 and is still there on December 20. Its scope is unclear, because Visa eGift cards were shown at 3% on another Rakuten page on November 21. That point is not confirmed. A physical card is the safer assumption until the pending amount shows.
 
 Cash back at Giftcards.com is added the next day, per its listing.
 
+CardCash's terms on Rakuten, as read on December 20, 2026, exclude:
+
+- Any order over $1,000
+- Purchases through its B2B or wholesale portal and CardCash Elite
+- Gift cards for Airbnb, Amazon, Best Buy, Costco, eBay, Google Play, Roblox, Sam's Club and Walmart
+- Orders using a coupon code not listed on Rakuten (may void cash back)
+
+Cash back at CardCash is added in a few days, per its listing.
+
 ## The sums
 
-Rakuten's listing gave 1% as the usual rate, so 3% looked like a raised one.
+Rakuten's listing gave 1% as the usual rate on November 21 and labels it "was 1%" on December 20, so 3% is a raised rate.
 
 | Purchase at Giftcards.com | At 3% | At 1% |
 |---|---|---|
@@ -98,15 +121,16 @@ Store pages are stricter than Rakuten's own gift card offers: 54 of 75 store pag
 
 - You want cash back for buying a store's own gift card at that store. It is almost always excluded.
 - You are buying a Mastercard gift card. Giftcards.com's terms exclude it.
+- You are sending the Giftcards.com eGift card. Its terms exclude that too.
 - You plan to pay with the gift card at a store that excludes gift card payment.
 
 ## Quick answers
 
 **Do gift cards earn Rakuten cash back?**
-Usually not at the store itself. Gift card sellers listed on Rakuten paid 1% to 3% on November 21, 2026.
+Usually not at the store itself. On December 20, 2026, the two gift card sellers listed on Rakuten showed 3% (Giftcards.com, was 1%) and 1% (CardCash).
 
-**Do Visa gift cards earn cash back?**
-Giftcards.com showed Visa gift cards at 3% that day. Mastercard gift cards were excluded.
+**Does Rakuten raise the Giftcards.com rate before Christmas?**
+It showed 3% with Rakuten's label "was 1%" on December 19 and 20, 2026, and was on the Triple Cash Back list on December 19. It also showed 3% on November 21, 2026, so the raised rate is not only a Christmas one. The days between were not read.
 
 **Does paying with a gift card void cash back?**
 At some stores, for the part paid with the card. Rakuten names Best Buy, CVS, Lowe's and Old Navy.
@@ -114,7 +138,10 @@ At some stores, for the part paid with the card. Rakuten names Best Buy, CVS, Lo
 ## Sources
 
 - [Rakuten: Why didn't I earn cash back?](https://www.rakuten.com/help/article/why-didnt-i-earn-cash-back-360036367393)
-- [Rakuten: Giftcards.com store page](https://www.rakuten.com/shop/giftcards)
+- [Rakuten: Giftcards.com store page](https://www.rakuten.com/shop/giftcards), read December 20, 2026
+- [Rakuten: CardCash store page](https://www.rakuten.com/shop/cardcash), read December 20, 2026
+- [Rakuten: promotions page](https://www.rakuten.com/f/promotion), read December 19, 2026
+- [Rakuten: HP store page](https://www.rakuten.com/hp.com), [Dell store page](https://www.rakuten.com/delltechnologies.com) and [Nordstrom Rack store page](https://www.rakuten.com/shop/nordstromrack), read December 20, 2026
 - [Rakuten: Visa gift cards](https://www.rakuten.com/mktg/visa-gift-card)
 - [Rakuten: Kohl's gift cards](https://www.rakuten.com/mktg/kohls-gift-cards)
 - [Rakuten: Redeeming cash back for gift cards FAQ](https://www.rakuten.com/help/article/redeeming-cash-back-for-gift-cards-faq-35415901080851)

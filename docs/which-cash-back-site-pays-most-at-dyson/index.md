@@ -1,12 +1,12 @@
 # Which cash back site pays most at Dyson today?
 
 Source: https://itsworththefee.com/which-cash-back-site-pays-most-at-dyson/
-Rates read: 2026-12-19
+Rates read: 2026-12-20
 Publisher: Worth the Fee (independent; this page carries disclosed referral links)
 
-On December 19, 2026, of the two sites read that day, Rakuten showed the higher headline rate at Dyson, 15% against 7% on BeFrugal. Capital One Shopping has not been read since December 14, 2026 and is not ranked.
+On December 20, 2026, of the two sites read that day, Rakuten showed the higher headline rate at Dyson, 15% against 7% on BeFrugal. Capital One Shopping has not been read since December 14, 2026 and is not ranked.
 
-| Site | Dyson, 2026-12-19 |
+| Site | Dyson, 2026-12-20 |
 |---|---|
 | Rakuten | 15% |
 | BeFrugal | 7% |
@@ -18,7 +18,7 @@ This page is information, not financial advice.
 
 ## Which cash back site pays the most at Dyson today?
 
-On December 19, 2026, of the two sites read that day, Rakuten showed the higher headline rate at Dyson, 15% against 7% on BeFrugal. Capital One Shopping has not been read since December 14, 2026 and is not ranked.
+On December 20, 2026, of the two sites read that day, Rakuten showed the higher headline rate at Dyson, 15% against 7% on BeFrugal. Capital One Shopping has not been read since December 14, 2026 and is not ranked.
 
 ## Do the three sites pay in the same form?
 
@@ -26,5 +26,5 @@ Rakuten pays cash back by check or PayPal, or as Amex or Bilt points. BeFrugal p
 
 ## Is the Dyson rate the same on every item?
 
-Each site states its own exclusions on its Dyson page, and a rate can change within a day. These are the headline rates read once on December 19, 2026; the rate a site shows when you activate is the one that counts.
+Each site states its own exclusions on its Dyson page, and a rate can change within a day. These are the headline rates read once on December 20, 2026; the rate a site shows when you activate is the one that counts.
 

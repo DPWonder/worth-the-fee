@@ -1,12 +1,12 @@
 # Rakuten vs BeFrugal cash back rates today, store by store
 
 Source: https://itsworththefee.com/rakuten-vs-befrugal-rates-today/
-Rates read: 2026-12-19
+Rates read: 2026-12-20
 Publisher: Worth the Fee (independent; this page carries disclosed referral links)
 
-On December 19, 2026, we read the headline cash back rate for 320 stores on both Rakuten and BeFrugal: BeFrugal's page showed the higher rate at 220, Rakuten's at 53, and 38 were tied. The other 9 showed a dollar amount in place of a percentage and were not compared. These are headline rates from each site's public store page, and many are "up to" rates that apply to some items only, so the higher headline is not always the higher payout on what you buy.
+On December 20, 2026, we read the headline cash back rate for 320 stores on both Rakuten and BeFrugal: BeFrugal's page showed the higher rate at 222, Rakuten's at 49, and 40 were tied. The other 9 showed a dollar amount in place of a percentage and were not compared. These are headline rates from each site's public store page, and many are "up to" rates that apply to some items only, so the higher headline is not always the higher payout on what you buy.
 
-## Every store read at both sites on December 19, 2026
+## Every store read at both sites on December 20, 2026
 
 | Store | Rakuten | BeFrugal | Higher headline |
 |---|---|---|---|
@@ -16,7 +16,6 @@ On December 19, 2026, we read the headline cash back rate for 320 stores on both
 | Casper | 2% | Up to 20% | BeFrugal |
 | Kate Spade | 2% | 20% | BeFrugal |
 | Walmart | None | Up to 18% | BeFrugal |
-| Crocs | 22% | 7% | Rakuten |
 | Puma | 3% | Up to 18% | BeFrugal |
 | 1-800-PetMeds | 6% | 20% | BeFrugal |
 | iHerb | 2% | Up to 15% | BeFrugal |
@@ -51,14 +50,12 @@ On December 19, 2026, we read the headline cash back rate for 320 stores on both
 | Saks Fifth Avenue | 2% | 11% | BeFrugal |
 | Sam Edelman | 3% | Up to 12% | BeFrugal |
 | Harry's | 3.5% | Up to 12% | BeFrugal |
-| Agoda | 3% | 11% | BeFrugal |
 | Alamo | None | 8% | BeFrugal |
 | Charlotte Tilbury | 2% | 10% | BeFrugal |
 | Dyson | 15% | 7% | Rakuten |
 | Expedia | Up to 3% | Up to 11% | BeFrugal |
 | Finish Line | 2% | 10% | BeFrugal |
 | Office Depot | 2% | Up to 10% | BeFrugal |
-| Petco | 15% | 7% | Rakuten |
 | Teleflora | 22% | Up to 14% | Rakuten |
 | Men's Wearhouse | 2.5% | 10% | BeFrugal |
 | Samsonite | 2.5% | 10% | BeFrugal |
@@ -111,6 +108,7 @@ On December 19, 2026, we read the headline cash back rate for 320 stores on both
 | Walgreens | 2% | 9% | BeFrugal |
 | White House Black Market | 2% | 9% | BeFrugal |
 | Acer | 3% | 9% | BeFrugal |
+| Agoda | 5% | 11% | BeFrugal |
 | Alo Yoga | 2% | 8% | BeFrugal |
 | ASOS | 2% | Up to 8% | BeFrugal |
 | Best Buy | Up to 9% | Up to 15% | BeFrugal |
@@ -128,7 +126,6 @@ On December 19, 2026, we read the headline cash back rate for 320 stores on both
 | Journeys | 3% | 9% | BeFrugal |
 | L.L.Bean | 2% | 8% | BeFrugal |
 | Lowe's | 1% | Up to 7% | BeFrugal |
-| Macy's | 4% | 10% | BeFrugal |
 | NBA Store | 2% | 8% | BeFrugal |
 | Overstock | 2% | 8% | BeFrugal |
 | Saucony | 2% | 8% | BeFrugal |
@@ -175,6 +172,7 @@ On December 19, 2026, we read the headline cash back rate for 320 stores on both
 | Neiman Marcus | 2% | 7% | BeFrugal |
 | Newegg | 1% | 6% | BeFrugal |
 | Norton | 20% | 25% | BeFrugal |
+| Petco | 2% | 7% | BeFrugal |
 | PetSmart | 2% | 7% | BeFrugal |
 | PGA Tour Superstore | 2% | Up to 7% | BeFrugal |
 | ProFlowers | 15% | 10% | Rakuten |
@@ -192,6 +190,7 @@ On December 19, 2026, we read the headline cash back rate for 320 stores on both
 | Wrangler | 2% | 7% | BeFrugal |
 | Zales | 2% | 7% | BeFrugal |
 | Harry & David | 2.5% | 7% | BeFrugal |
+| Madewell | 2% | 6.5% | BeFrugal |
 | Adorama | 2% | 6% | BeFrugal |
 | Aerie | 2% | 6% | BeFrugal |
 | Ann Taylor | 2% | 6% | BeFrugal |
@@ -201,6 +200,7 @@ On December 19, 2026, we read the headline cash back rate for 320 stores on both
 | Calvin Klein | 4% | 8% | BeFrugal |
 | CB2 | Up to 4% | None | Rakuten |
 | Chewy | 2% | 6% | BeFrugal |
+| Crocs | 3% | 7% | BeFrugal |
 | Famous Footwear | 2% | 6% | BeFrugal |
 | GNC | 2% | 6% | BeFrugal |
 | Grubhub | Up to 4% | None | Rakuten |
@@ -228,10 +228,10 @@ On December 19, 2026, we read the headline cash back rate for 320 stores on both
 | Tory Burch | 2% | 6% | BeFrugal |
 | Tripadvisor | 4% | None | Rakuten |
 | Tumi | 2% | 6% | BeFrugal |
+| Viator | 10% | 6% | Rakuten |
 | Vrbo | 3% | 7% | BeFrugal |
 | L'Occitane | 4% | 7.5% | BeFrugal |
 | Loft | 2% | 5.5% | BeFrugal |
-| Madewell | 10% | 6.5% | Rakuten |
 | Ace Hardware | Up to 6% | Up to 9% | BeFrugal |
 | Athleta | 6% | 9% | BeFrugal |
 | Callaway Golf | 3% | 6% | BeFrugal |
@@ -249,13 +249,13 @@ On December 19, 2026, we read the headline cash back rate for 320 stores on both
 | Brooks Running | 2% | None | Rakuten |
 | Build-A-Bear | 2% | None | Rakuten |
 | Coach | 2% | None | Rakuten |
-| Crate & Barrel | 2% | None | Rakuten |
 | EyeBuyDirect | Up to 15% | Up to 17% | BeFrugal |
 | Garmin | 2% | None | Rakuten |
 | Godiva | 5% | 7% | BeFrugal |
 | H&M | 2% | None | Rakuten |
 | Hollister | 2% | None | Rakuten |
 | KitchenAid | 9% | 7% | Rakuten |
+| Macy's | 8% | 10% | BeFrugal |
 | Nike | 2% | 4% | BeFrugal |
 | Nordstrom Rack | 2% | None | Rakuten |
 | Pandora | 2% | None | Rakuten |
@@ -266,9 +266,7 @@ On December 19, 2026, we read the headline cash back rate for 320 stores on both
 | Stanley | 2% | None | Rakuten |
 | The Vitamin Shoppe | 2% | None | Rakuten |
 | ThriftBooks | 2% | None | Rakuten |
-| Travelocity | Up to 3% | Up to 5% | BeFrugal |
 | Uniqlo | 2% | None | Rakuten |
-| Viator | 10% | 8% | Rakuten |
 | Victoria's Secret | 2% | None | Rakuten |
 | Zappos | 2% | 4% | BeFrugal |
 | JCPenney | None | 1.8% | BeFrugal |
@@ -291,6 +289,7 @@ On December 19, 2026, we read the headline cash back rate for 320 stores on both
 | Canon | 7.5% | Up to 7.5% | Same |
 | Clarks | None | None | Same |
 | Costco | None | None | Same |
+| Crate & Barrel | None | None | Same |
 | Dermstore | 9% | Up to 9% | Same |
 | Dillard's | None | None | Same |
 | Foot Locker | 9% | 9% | Same |
@@ -313,6 +312,7 @@ On December 19, 2026, we read the headline cash back rate for 320 stores on both
 | T-Mobile | None | None | Same |
 | Tempur-Pedic | 3% | 3% | Same |
 | The Children's Place | None | None | Same |
+| Travelocity | Up to 3% | Up to 3% | Same |
 | Wayfair | None | None | Same |
 | West Elm | None | None | Same |
 | Williams Sonoma | None | None | Same |
@@ -334,13 +334,13 @@ On December 19, 2026, we read the headline cash back rate for 320 stores on both
 ## Quick answers
 
 **Does Rakuten or BeFrugal pay more cash back today?**
-By headline rate on December 19, 2026, BeFrugal's page showed more at 220 of the 320 stores we read at both sites, Rakuten's showed more at 53, and 38 showed the same (30 of those showed no cash back at either site). 9 were not compared because a site showed a dollar amount in place of a percentage. Many of these are "up to" rates, which apply to some items only.
+By headline rate on December 20, 2026, BeFrugal's page showed more at 222 of the 320 stores we read at both sites, Rakuten's showed more at 49, and 40 showed the same (31 of those showed no cash back at either site). 9 were not compared because a site showed a dollar amount in place of a percentage. Many of these are "up to" rates, which apply to some items only.
 
 **Where is the gap between Rakuten and BeFrugal widest today?**
-In BeFrugal's favor, the widest gap on December 19, 2026 was at Temu (BeFrugal up to 45%, Rakuten 2%). In Rakuten's favor, it was at NordVPN (BeFrugal 45%, Rakuten 100%). The gap is between the two headline figures, not between what a given item earns.
+In BeFrugal's favor, the widest gap on December 20, 2026 was at Temu (BeFrugal up to 45%, Rakuten 2%). In Rakuten's favor, it was at NordVPN (BeFrugal 45%, Rakuten 100%). The gap is between the two headline figures, not between what a given item earns.
 
 **Which stores pay cash back on BeFrugal when Rakuten shows none?**
-On December 19, 2026, 12 stores showed no cash back on Rakuten and a rate on BeFrugal: Walmart (BeFrugal up to 18%, Rakuten none), Home Depot (BeFrugal up to 10.1%, Rakuten none), Hertz (BeFrugal 10%, Rakuten none), Alamo (BeFrugal 8%, Rakuten none), Enterprise (BeFrugal 7%, Rakuten none), National Car Rental (BeFrugal 7%, Rakuten none), Spirit Halloween (BeFrugal 7%, Rakuten none), Express (BeFrugal 6%, Rakuten none) and 4 more. The reverse, a rate on Rakuten and none on BeFrugal, was true at 31 stores.
+On December 20, 2026, 12 stores showed no cash back on Rakuten and a rate on BeFrugal: Walmart (BeFrugal up to 18%, Rakuten none), Home Depot (BeFrugal up to 10.1%, Rakuten none), Hertz (BeFrugal 10%, Rakuten none), Alamo (BeFrugal 8%, Rakuten none), Enterprise (BeFrugal 7%, Rakuten none), National Car Rental (BeFrugal 7%, Rakuten none), Spirit Halloween (BeFrugal 7%, Rakuten none), Express (BeFrugal 6%, Rakuten none) and 4 more. The reverse, a rate on Rakuten and none on BeFrugal, was true at 30 stores.
 
 ## Sources
 

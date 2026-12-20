@@ -1,12 +1,12 @@
 # Which cash back site pays most at Kate Spade today?
 
 Source: https://itsworththefee.com/which-cash-back-site-pays-most-at-kate-spade/
-Rates read: 2026-12-19
+Rates read: 2026-12-20
 Publisher: Worth the Fee (independent; this page carries disclosed referral links)
 
-On December 19, 2026, of the two sites read that day, BeFrugal showed the higher headline rate at Kate Spade, 20% against 2% on Rakuten. Capital One Shopping has not been read since December 14, 2026 and is not ranked.
+On December 20, 2026, of the two sites read that day, BeFrugal showed the higher headline rate at Kate Spade, 20% against 2% on Rakuten. Capital One Shopping has not been read since December 14, 2026 and is not ranked.
 
-| Site | Kate Spade, 2026-12-19 |
+| Site | Kate Spade, 2026-12-20 |
 |---|---|
 | Rakuten | 2% |
 | BeFrugal | 20% |
@@ -18,7 +18,7 @@ This page is information, not financial advice.
 
 ## Which cash back site pays the most at Kate Spade today?
 
-On December 19, 2026, of the two sites read that day, BeFrugal showed the higher headline rate at Kate Spade, 20% against 2% on Rakuten. Capital One Shopping has not been read since December 14, 2026 and is not ranked.
+On December 20, 2026, of the two sites read that day, BeFrugal showed the higher headline rate at Kate Spade, 20% against 2% on Rakuten. Capital One Shopping has not been read since December 14, 2026 and is not ranked.
 
 ## Do the three sites pay in the same form?
 
@@ -26,5 +26,5 @@ Rakuten pays cash back by check or PayPal, or as Amex or Bilt points. BeFrugal p
 
 ## Is the Kate Spade rate the same on every item?
 
-Each site states its own exclusions on its Kate Spade page, and a rate can change within a day. These are the headline rates read once on December 19, 2026; the rate a site shows when you activate is the one that counts.
+Each site states its own exclusions on its Kate Spade page, and a rate can change within a day. These are the headline rates read once on December 20, 2026; the rate a site shows when you activate is the one that counts.
 

@@ -65,6 +65,10 @@ STORES = [
     ("Dell", "delltechnologies.com", "rakuten-laptop-cash-back-dell-hp-lenovo"),
     ("HP", "hp.com", "rakuten-laptop-cash-back-dell-hp-lenovo"),
     ("Lenovo", "lenovo.com", "rakuten-laptop-cash-back-dell-hp-lenovo"),
+    # Owner 2026-12-20: the two gift card sellers with their own Rakuten listing, read each morning with the other stores so
+    # the gift-cards page can state the day's rate. They share that page, as Dell, HP and Lenovo share the laptop page.
+    ("Giftcards.com", "shop/giftcards", "rakuten-gift-cards-cash-back"),
+    ("CardCash", "shop/cardcash", "rakuten-gift-cards-cash-back"),
     ("Gap", "gap.com", "rakuten-gap-cash-back-how-it-works"), ("Lululemon", "lululemon.com", "rakuten-lululemon-cash-back-how-it-works"), ("Etsy", "etsy.com", "rakuten-etsy-cash-back-how-it-works"),
     ("Temu", "temu.com", "rakuten-temu-cash-back-how-it-works"), ("Shein", "shop/sheinside", "rakuten-shein-cash-back-how-it-works"), ("Petco", "petco.com", "rakuten-petco-cash-back-how-it-works"),
     ("PetSmart", "petsmart.com", "rakuten-petsmart-cash-back-how-it-works"), ("Staples", "staples.com", "rakuten-staples-cash-back-how-it-works"),

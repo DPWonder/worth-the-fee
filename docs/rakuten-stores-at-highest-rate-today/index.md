@@ -1,31 +1,28 @@
 # Stores at their highest Rakuten rate today, December 2026
 
 Source: https://itsworththefee.com/rakuten-stores-at-highest-rate-today/
-Rates read: 2026-12-19
+Rates read: 2026-12-20
 Publisher: Worth the Fee (independent; this page ends with a disclosed referral link)
 
-On December 19, 2026, 18 of 488 stores we read daily showed their highest Rakuten rate since Nov 24, 233 were below it and 237 never moved. "Highest" means the highest of our own daily readings since November 24, 2026, not the highest ever.
+On December 20, 2026, 15 of 488 stores we read daily showed their highest Rakuten rate since Nov 24, 236 were below it and 237 never moved. "Highest" means the highest of our own daily readings since November 24, 2026, not the highest ever.
 
-## At their highest reading on December 19, 2026
+## At their highest reading on December 20, 2026
 
 | Store | Rate | Lowest reading |
 |---|---|---|
 | NordVPN | 100% | 20% |
-| Crocs | 22% | 3% |
 | EyeBuyDirect | Up to 15% | Up to 5% |
 | LG | 15% | 5% |
 | NARS | 15% | 2% |
 | Shipt | Up to 15% | Up to 5% |
 | Mattress Firm | Up to 12% | Up to 4% |
 | Sixt | 12% | 4% |
-| Madewell | 10% | 2% |
 | Saatva | 10% | 2% |
 | Best Buy | Up to 9% | Up to 6% |
 | The Bouqs | 8.5% | 4% |
 | Sperry | 6% | 2% |
 | Arc'teryx | 5% | 2% |
 | Avis | 5% | 2.5% |
-| Away | 5% | 2% |
 | Budget | 5% | 2.5% |
 | Windsor | 3% | 2% |
 
@@ -35,9 +32,9 @@ On December 19, 2026, 18 of 488 stores we read daily showed their highest Rakute
 |---|---|---|
 | McAfee | 70% | 95% (Dec 18) |
 | Norton | 20% | 80% (Dec 14) |
+| Bergdorf Goodman | Up to 15% | Up to 20% (Dec 16) |
 | Dyson | 15% | 20% (Dec 13) |
 | FTD | 15% | 20% (Dec 14) |
-| Petco | 15% | 25% (Nov 28) |
 | ProFlowers | 15% | 20% (Dec 14) |
 | Shein | 14% | 15% (Nov 30) |
 | Oakley | Up to 12% | Up to 25% (Nov 30) |
@@ -52,6 +49,7 @@ On December 19, 2026, 18 of 488 stores we read daily showed their highest Rakute
 | Kids Foot Locker | 9% | 10% (Dec 14) |
 | KitchenAid | 9% | 10% (Dec 14) |
 | MAC Cosmetics | 8% | 15% (Nov 30) |
+| Macy's | 8% | 15% (Nov 30) |
 | Canon | 7.5% | 10% (Dec 14) |
 | Maui Jim | 7.5% | 10% (Dec 14) |
 | 1-800-PetMeds | 6% | 15% (Dec 13) |
@@ -61,7 +59,6 @@ On December 19, 2026, 18 of 488 stores we read daily showed their highest Rakute
 | Athleta | 6% | 10% (Dec 14) |
 | Booking.com | Up to 6% | Up to 8% (Dec 17) |
 | Cricut | 6% | 10% (Dec 14) |
-| DKNY | 6% | 7.5% (Dec 5) |
 | Jared | 6% | 10% (Dec 17) |
 | Kay Jewelers | 6% | 10% (Dec 17) |
 | Meta | 6% | 20% (Dec 9) |
@@ -69,6 +66,7 @@ On December 19, 2026, 18 of 488 stores we read daily showed their highest Rakute
 | The North Face | 6% | 15% (Nov 30) |
 | Under Armour | 6% | 20% (Dec 3) |
 | Woot | Up to 6% | Up to 12% (Dec 6) |
+| Agoda | 5% | 6% (Dec 14) |
 | Brilliant Earth | Up to 5% | Up to 10% (Dec 2) |
 | Dooney & Bourke | 5% | 10% (Dec 14) |
 | e.l.f. Cosmetics | 5% | 10% (Dec 14) |
@@ -90,7 +88,6 @@ On December 19, 2026, 18 of 488 stores we read daily showed their highest Rakute
 | L'Occitane | 4% | 10% (Dec 14) |
 | LensCrafters | 4% | 15% (Nov 30) |
 | Lucky Brand | 4% | 10% (Dec 15) |
-| Macy's | 4% | 15% (Nov 30) |
 | Mixbook | 4% | 12% (Dec 13) |
 | NYX Cosmetics | 4% | 10% (Dec 14) |
 | Priceline | Up to 4% | Up to 10% (Dec 1) |
@@ -99,11 +96,11 @@ On December 19, 2026, 18 of 488 stores we read daily showed their highest Rakute
 | Tarte | 4% | 15% (Nov 30) |
 | Rent the Runway | 3.5% | 10% (Dec 14) |
 | Solo Stove | 3.5% | 10.5% (Dec 13) |
-| Agoda | 3% | 6% (Dec 14) |
 | All-Clad | 3% | 10% (Dec 14) |
 | Asics | 3% | 10% (Dec 14) |
 | Cabela's | 3% | 10% (Dec 14) |
 | Champs Sports | 3% | 15% (Nov 30) |
+| Crocs | 3% | 22% (Dec 19) |
 | CVS | 3% | 12% (Nov 29) |
 | Estee Lauder | 3% | 15% (Nov 30) |
 | Expedia | Up to 3% | Up to 15% (Nov 30) |
@@ -145,10 +142,10 @@ On December 19, 2026, 18 of 488 stores we read daily showed their highest Rakute
 | Altra | 2% | 10% (Dec 14) |
 | American Eagle | 2% | 10% (Dec 14) |
 | Ashley | 2% | 3% (Dec 1) |
+| Away | 2% | 5% (Dec 19) |
 | Banana Republic | 2% | 12% (Nov 27) |
 | Belk | 2% | 15% (Nov 30) |
 | Benefit Cosmetics | 2% | 10% (Dec 14) |
-| Bergdorf Goodman | 2% | Up to 20% (Dec 16) |
 | Best Western | 2% | 4% (Dec 14) |
 | Birkenstock | 2% | 10% (Dec 15) |
 | Bloomingdale's | 2% | 15% (Nov 30) |
@@ -165,10 +162,10 @@ On December 19, 2026, 18 of 488 stores we read daily showed their highest Rakute
 | Chico's | 2% | 10% (Dec 14) |
 | Cole Haan | 2% | 15% (Nov 30) |
 | Columbia | 2% | 22% (Dec 5) |
-| Crate & Barrel | 2% | Up to 15% (Nov 30) |
 | Design Within Reach | 2% | 10% (Dec 14) |
 | Dick's Sporting Goods | Up to 2% | 12% (Nov 27) |
 | Disney Store | 2% | 15% (Nov 30) |
+| DKNY | 2% | 7.5% (Dec 5) |
 | Dollar Tree | 2% | 3.5% (Dec 4) |
 | Dr. Martens | 2% | 10% (Dec 14) |
 | DSW | 2% | 15% (Nov 30) |
@@ -202,6 +199,7 @@ On December 19, 2026, 18 of 488 stores we read daily showed their highest Rakute
 | Life is Good | 2% | 10% (Dec 14) |
 | Loft | 2% | 15% (Nov 30) |
 | Logitech | 2% | 5% (Nov 30) |
+| Madewell | 2% | 10% (Dec 19) |
 | Mango | 2% | 10% (Dec 7) |
 | Marc Jacobs | 2% | 10% (Dec 15) |
 | Maurices | 2% | 10% (Dec 15) |
@@ -220,6 +218,7 @@ On December 19, 2026, 18 of 488 stores we read daily showed their highest Rakute
 | P.C. Richard & Son | 2% | 6% (Dec 6) |
 | PacSun | 2% | 10% (Dec 14) |
 | Pandora | 2% | 10% (Dec 14) |
+| Petco | 2% | 25% (Nov 28) |
 | PetSmart | 2% | 20% (Nov 30) |
 | PGA Tour Superstore | 2% | 10% (Dec 14) |
 | Philips Home Appliances | 2% | 6% (Dec 5) |
@@ -266,6 +265,7 @@ On December 19, 2026, 18 of 488 stores we read daily showed their highest Rakute
 | PlayStation Direct | 1% | 10% (Dec 14) |
 | Sweetwater | 1% | 2% (Dec 4) |
 | Clarks | None | 2% (Dec 3) |
+| Crate & Barrel | None | Up to 15% (Nov 30) |
 
 ## The same rate every day
 

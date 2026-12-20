@@ -1,11 +1,11 @@
 # Rakuten Priceline cash back: does it work, and what is excluded?
 
 Source: https://itsworththefee.com/rakuten-priceline-cash-back-how-it-works/
-Rate read from Rakuten: 2026-12-19
+Rate read from Rakuten: 2026-12-20
 Facts checked: 2026-12-19
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On December 19, 2026, Rakuten's page for Priceline showed up to 4% cash back (up to 4 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the lowest of our 25 daily readings since Nov 24). BeFrugal's page for Priceline showed up to 11% cash back the same morning.
+On December 20, 2026, Rakuten's page for Priceline showed up to 4% cash back (up to 4 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the lowest of our 26 daily readings since Nov 24). BeFrugal's page for Priceline showed up to 11% cash back the same morning.
 
 Yes. On Saturday, December 19, 2026, Rakuten's Priceline page showed up to 4% cash back, down from up to 8% on December 18. Yes, Rakuten pays cash back at Priceline. On Monday, December 14, 2026, Rakuten's Priceline page showed up to 8% cash back, the same as every morning since December 2, after up to 10% on Cyber Monday and December 1; when this site read the split on November 25, hotels paid 8% and flights a flat $2. The biggest exclusion is coupon codes: the terms say an order placed with any coupon or promotional code earns nothing.
 
