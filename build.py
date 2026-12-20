@@ -3004,6 +3004,54 @@ def sale_today_page():
     return title, desc
 
 
+def lookup_pitch_js():
+    """Owner chat 2026-12-20 (Dom: "fix the rate pages today, don't wait for tomorrow"): the two rate pages had 36 landings
+    and 0 Rakuten presses in Dec 14-20, and the look-up answer named a rate and stopped. This is the JavaScript of
+    pitch(n, r): one sentence for the store the reader just looked up. A store that showed no cash back gets the plain
+    fact that an order there does not count; any other store gets the new-member offer tied to that purchase and the
+    page's own join button (counted as referral_click with position "lookup"). The amounts come from links.json's dated
+    "top" line, so a changed offer changes this line, and a line that no longer says them leaves the join part out.
+    Nothing is added to the page's HTML until a reader uses the box. Undo: return the function with an empty body."""
+    m = re.search(r"offered \$(\d+) to a new member who joins through a member's link and spends \$(\d+) on qualifying purchases "
+                  r"within (\d+) days", LINKS.get("rakuten", {}).get("top", ""))
+    join = ""
+    if m and LINKS.get("rakuten", {}).get("button"):
+        join = (" <strong>Not a Rakuten member yet?</strong> Join before you buy at '+esc(n)+': an order there that earns cash back "
+                f"also counts toward the ${m.group(1)} new-member bonus (${m.group(2)} of qualifying purchases within {m.group(3)} days "
+                "of joining, as last read; the dated terms are in the box above). Referral link: we earn if you sign up. "
+                f'<a class="btn small" rel="sponsored nofollow" data-go="rakuten" data-pos="lookup" href="{BASE}go/rakuten/">'
+                f'{esc(LINKS["rakuten"]["button"])}</a>')
+    return ("function pitch(n,r){if(/^none$/i.test(r))return ' Rakuten showed no cash back at '+esc(n)+' in this reading, so an order "
+            "there does not count toward its new-member bonus.';return '" + join + "';}")
+
+
+def rt_lookup_html(day):
+    """Owner chat 2026-12-20 (Dom: "fix the rate pages today"): /rakuten-cash-back-rates-today-by-store/ had 17 landings in
+    Dec 14-20, 6 seconds each and 0 presses. A reader comes for one store, and the table is sorted by rate, so Nike at 2%
+    sits several hundred rows down. This box, under the short answer and the join button (neither moved), finds one store
+    in the table on the page itself (no extra data), says its rate in today's reading and what it was before, links the
+    store's own page here when there is one, and ends with lookup_pitch_js(). Hidden without JavaScript; sends
+    'store_lookup'. Undo: return "" here."""
+    return (f'<div id="rt-look" hidden style="margin:1rem 0;padding:.75rem 1rem;border:1px solid #d8dde3;border-radius:8px">'
+            f'<label for="rt-q"><strong>Look up one store:</strong> its Rakuten rate in the reading of {esc(day)}</label>'
+            f'<input id="rt-q" type="search" list="rt-names" autocomplete="off" placeholder="Type a store, e.g. Macy\'s" '
+            f'style="display:block;width:100%;max-width:24rem;margin:.5rem 0;padding:.45rem .6rem;font:inherit;box-sizing:border-box">'
+            f'<datalist id="rt-names"></datalist><p id="rt-out" aria-live="polite" style="margin:.25rem 0 0"></p></div>'
+            "<script>document.addEventListener('DOMContentLoaded',function(){var t=document.getElementById('rt-all'),b=document.getElementById('rt-look');if(!t||!b)return;"
+            "var q=document.getElementById('rt-q'),o=document.getElementById('rt-out'),d=document.getElementById('rt-names'),m={},sent={};"
+            "[].forEach.call(t.tBodies[0].rows,function(r){var c=r.cells,n=c[0].textContent.trim();m[n.toLowerCase()]=r;"
+            "var op=document.createElement('option');op.value=n;d.appendChild(op);});b.hidden=false;"
+            "function esc(x){return x.replace(/[&<>\"]/g,function(ch){return{'&':'&amp;','<':'&lt;','>':'&gt;','\"':'&quot;'}[ch];});}"
+            + lookup_pitch_js() +
+            "function show(){var v=q.value.trim().toLowerCase(),r=m[v];if(!r){var k=Object.keys(m).filter(function(x){return v.length>1&&x.indexOf(v)===0;});"
+            "r=k.length===1?m[k[0]]:null;}if(!r){o.textContent=v.length>1?'Pick a store from the list as you type.':'';return;}"
+            "var c=r.cells,n=c[0].textContent.trim(),a=c[0].querySelector('a'),lt=c[1].textContent.trim(),sn=c[2].textContent.trim();"
+            "o.innerHTML='<strong>'+esc(n)+'</strong>: '+esc(lt)+' in this reading. Since the reading before: '+esc(sn.toLowerCase())+'.'"
+            "+(a?' <a href=\"'+a.getAttribute('href')+'\">What earns and what does not at '+esc(n)+'</a>.':'')+pitch(n,lt);"
+            "if(!sent[n]){sent[n]=1;try{if(window.gtag)gtag('event','store_lookup',{store:n,page_path:location.pathname});}catch(e){}}}"
+            "q.addEventListener('input',show);q.addEventListener('change',show);});</script>")
+
+
 def rh_lookup_html(newest, first):
     """Owner review 2026-12-14: /rakuten-rate-history/ is the page ChatGPT lands the most people on (26 landings Dec 7-13,
     23 s, 0 presses). Readers come for one store, and the 504-row table sits below the swings. This box, under the short
@@ -3020,12 +3068,13 @@ def rh_lookup_html(newest, first):
             "[].forEach.call(t.tBodies[0].rows,function(r){var c=r.cells,n=c[0].textContent.trim();m[n.toLowerCase()]=r;"
             "var op=document.createElement('option');op.value=n;d.appendChild(op);});b.hidden=false;"
             "function esc(x){return x.replace(/[&<>\"]/g,function(ch){return{'&':'&amp;','<':'&lt;','>':'&gt;','\"':'&quot;'}[ch];});}"
+            + lookup_pitch_js() +
             "function show(){var v=q.value.trim().toLowerCase(),r=m[v];if(!r){var k=Object.keys(m).filter(function(x){return v.length>1&&x.indexOf(v)===0;});"
             "r=k.length===1?m[k[0]]:null;}if(!r){o.textContent=v.length>1?'Pick a store from the list as you type.':'';return;}"
             "var c=r.cells,n=c[0].textContent.trim(),a=c[0].querySelector('a'),lt=c[1].textContent.trim(),hi=c[2].textContent.trim(),"
             "hv=hi.replace(/ \\(.*$/,''),at=(lt===hv);"
             "o.innerHTML='<strong>'+esc(n)+'</strong>: '+esc(lt)+' today. Highest we have read: '+esc(hi)+'. '+(at?'Today matches the highest reading so far.':'Today is not its highest reading so far.')"
-            "+' Changed '+esc(c[4].textContent.trim())+' times in '+esc(c[5].textContent.trim())+' days read.'+(a?' <a href=\"'+a.getAttribute('href')+'\">What earns and what does not at '+esc(n)+'</a>.':'');"
+            "+' Changed '+esc(c[4].textContent.trim())+' times in '+esc(c[5].textContent.trim())+' days read.'+(a?' <a href=\"'+a.getAttribute('href')+'\">What earns and what does not at '+esc(n)+'</a>.':'')+pitch(n,lt);"
             "if(!sent[n]){sent[n]=1;try{if(window.gtag)gtag('event','store_lookup',{store:n,at_high:at?'yes':'no',page_path:location.pathname});}catch(e){}}}"
             "q.addEventListener('input',show);q.addEventListener('change',show);});</script>")
 
@@ -3619,6 +3668,11 @@ def build():
         body_html = md.convert(parts[1] if len(parts) > 1 else "")
         body_html = body_html.replace("<table>", '<div class="tablewrap"><table>').replace("</table>", "</table></div>")
         body_html = re.sub(r'<a href="(https?://[^"]+)"', r'<a rel="noopener" target="_blank" href="\1"', body_html)
+        if pg["slug"] == "rakuten-cash-back-rates-today-by-store" and "<table>" in body_html:
+            # Owner chat 2026-12-20 (Dom: "fix the rate pages today"): look up one store in the 502-row table. Undo: rt_lookup_html returns "".
+            _look = rt_lookup_html(date.fromisoformat(str(pg["checked"])).strftime("%B %-d, %Y"))
+            if _look:
+                body_html = _look + body_html.replace("<table>", '<table id="rt-all">', 1)
         hist = history_html(pg["slug"])
         if hist:
             body_html = body_html.replace("<h2>Quick answers</h2>", hist + "<h2>Quick answers</h2>", 1) if "<h2>Quick answers</h2>" in body_html else body_html + hist
