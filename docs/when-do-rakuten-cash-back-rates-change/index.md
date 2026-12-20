@@ -54,11 +54,17 @@ Some rates were raised for one day only: Dick's Sporting Goods read 12% on Black
 
 Every store's readings are in the [rate history table](https://itsworththefee.com/rakuten-rate-history/), and the newest reading is on [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
+## Signed in, the rate can be higher than the one others quote
+
+On December 20, 2026, this site read Rakuten's promotions page twice within a few minutes, once signed out and once signed in to a member account. Both listed 60 stores with a raised rate, but 15 were different. Skechers showed 20% (was 3%) signed in, while its own store page showed 3% to a visitor who was not signed in; Walgreens showed 7% and Groupon 6% signed in, 2% each signed out. So a rate went up for one account without going up for everyone: the two readings were of the same morning, not of a change during the day.
+
+If you expected 20% because you saw it in your account, and a friend or another site says 3%, both can be right. The rate that applies is the one your own account shows on the store's Rakuten page when you activate. Whether every member is shown the same higher rates is **not confirmed**; this site read one member account. The full list of that morning is on [Rakuten Triple Cash Back, December 2026](/rakuten-triple-cash-back-december-2026/).
+
 ## What this data cannot show
 
 - **Changes within a day.** There is one reading a day. A rate that rose at noon and fell by evening would not appear.
 - **Other times of year.** Five days around Black Friday are not a normal week, and this data cannot say what one looks like.
-- **Your own rate.** Readings are signed out. Rakuten says rates can be personalized, so a member may see a different figure.
+- **Your own rate.** Readings are signed out. Rakuten says rates can be personalized, and on December 20, 2026, a member account was shown 20% at Skechers where a signed-out visitor saw 3%.
 - **Category rates.** Only the headline is read. "Up to 12%" can sit above much lower rates for most items.
 
 Which rate applies if a store's rate changes between your click and your order is not confirmed; Rakuten's terms do not say. The sale-week pages are [Rakuten on Black Friday 2026](/rakuten-black-friday-cash-back-2026/) and [Rakuten on Cyber Monday 2026](/rakuten-cyber-monday-cash-back-2026/).
@@ -85,5 +91,6 @@ Rakuten says it is the base percentage set when the store joined, not necessaril
 - [Rakuten: Advertising disclosure](https://www.rakuten.com/help/article/advertising-disclosure-360002117787)
 - [Rakuten: Rakuten+ FAQ](https://www.rakuten.com/help/article/rakuten-faq-32091274607507)
 - [Rakuten: Terms and conditions](https://www.rakuten.com/help/article/terms-conditions)
+- [Rakuten: promotions page](https://www.rakuten.com/f/promotion) and [Skechers store page](https://www.rakuten.com/shop/skechers), read December 20, 2026, signed out and signed in
 - [Rakuten: Why didn't I earn cash back?](https://www.rakuten.com/help/article/why-didnt-i-earn-cash-back-360036367393)
 - [Worth the Fee: Rakuten rate readings (CSV)](https://itsworththefee.com/data/rakuten-rates.csv)
