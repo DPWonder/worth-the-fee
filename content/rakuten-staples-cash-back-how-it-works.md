@@ -7,7 +7,7 @@ cta: rakuten
 checked: 2026-12-19
 ---
 
-Yes. On Saturday, December 19, 2026, Rakuten's Staples page showed 2% cash back, down from up to 4% on December 18. Yes, Rakuten pays cash back at Staples. On Tuesday, December 15, 2026, Rakuten's Staples page showed up to 4% cash back, down from up to 10% on December 14. On Monday, December 14, it showed up to 10% cash back, after 2% on December 2 to 13 and up to 10% on December 1. Computers, laptops, desktops, tablets, HP printers, e-readers and gift cards earn nothing.
+Yes. On Saturday, December 19, 2026, Rakuten's Staples page showed 2% cash back, down from up to 4% on December 18. On Tuesday, December 15, 2026, Rakuten's Staples page showed up to 4% cash back, down from up to 10% on December 14. On Monday, December 14, it showed up to 10% cash back, after 2% on December 2 to 13 and up to 10% on December 1. Computers, laptops, desktops, tablets, HP printers, e-readers and gift cards earn nothing.
 
 This page is information, not financial advice. Rates change daily, so check the store page on Rakuten on the day you buy. For this morning's headline rate at other stores, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 

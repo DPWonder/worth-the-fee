@@ -7,7 +7,7 @@ cta: rakuten
 checked: 2026-12-19
 ---
 
-Yes. On Saturday, December 19, 2026, Rakuten's Foot Locker page showed 9% cash back, down from 20% on December 18. Yes. On Friday, December 18, 2026, Rakuten's Foot Locker page showed 20% cash back, up from 3% on December 17. Yes, Rakuten pays cash back at Foot Locker. On Tuesday, December 15, 2026, Rakuten's Foot Locker page showed 3% cash back, down from 10% on December 14. On Monday, December 14, it showed 10% cash back, after 9% on December 11 to 13 and 10% on December 10. On November 25, 2026, it showed 9%, marked "was 3%". Jordan Retro, the New Balance 550 and five named Nike lines earn nothing, and neither do gift cards or orders with five or more of the same item.
+Yes. On Saturday, December 19, 2026, Rakuten's Foot Locker page showed 9% cash back, down from 20% on December 18. On Friday, December 18, 2026, Rakuten's Foot Locker page showed 20% cash back, up from 3% on December 17. On Tuesday, December 15, 2026, Rakuten's Foot Locker page showed 3% cash back, down from 10% on December 14. On Monday, December 14, it showed 10% cash back, after 9% on December 11 to 13 and 10% on December 10. On November 25, 2026, it showed 9%, marked "was 3%". Jordan Retro, the New Balance 550 and five named Nike lines earn nothing, and neither do gift cards or orders with five or more of the same item.
 
 This page is information, not financial advice. Rates change daily, so check the store page on Rakuten on the day you buy. For this morning's headline rate at other stores, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 

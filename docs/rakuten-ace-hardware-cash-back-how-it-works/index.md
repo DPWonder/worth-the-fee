@@ -7,7 +7,7 @@ Publisher: Worth the Fee (independent; some pages end with a disclosed referral 
 
 On December 20, 2026, Rakuten's page for Ace Hardware showed up to 6% cash back (up to 6 Membership Rewards points per dollar if your Rakuten account is set to Amex points; our 27 daily readings since Nov 24 range from up to 2% to 15%). BeFrugal's page for Ace Hardware showed up to 9% cash back the same morning.
 
-Yes. On Saturday, December 19, 2026, Rakuten's Ace Hardware page showed up to 6% cash back, up from up to 2% on December 18. Yes. On Tuesday, December 15, 2026, Rakuten's Ace Hardware page showed up to 2% cash back, down from 10% on December 14. On Monday, December 14, it showed 10% cash back, after up to 6% on December 11 to 13 and up to 2% on December 7 to 10. On November 25, 2026, it showed up to 6%, raised from a base of 2%: 6% on most items and 3% on snow equipment. Delivery and assembly charges and the purchase or redemption of gift cards earn nothing.
+Yes. On Saturday, December 19, 2026, Rakuten's Ace Hardware page showed up to 6% cash back, up from up to 2% on December 18. On Tuesday, December 15, 2026, Rakuten's Ace Hardware page showed up to 2% cash back, down from 10% on December 14. On Monday, December 14, it showed 10% cash back, after up to 6% on December 11 to 13 and up to 2% on December 7 to 10. On November 25, 2026, it showed up to 6%, raised from a base of 2%: 6% on most items and 3% on snow equipment. Delivery and assembly charges and the purchase or redemption of gift cards earn nothing.
 
 This page is information, not financial advice. Rates change daily, so check the store page on Rakuten on the day you buy. For this morning's headline rate at other stores, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 

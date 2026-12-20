@@ -7,7 +7,7 @@ cta: rakuten
 checked: 2026-12-20
 ---
 
-Yes. On Sunday, December 20, 2026, Rakuten's Crocs page showed 3% cash back, down from 22% on December 19. Yes. On Saturday, December 19, 2026, Rakuten's Crocs page showed 22% cash back, up from 3% on December 18. Yes, Rakuten pays cash back at Crocs. On Tuesday, December 15, 2026, Rakuten's Crocs page showed 3% cash back, down from 10% on December 14. On Monday, December 14, it showed 10% cash back, up from 3% on December 8 to 13, after 10% on December 7. On November 25, 2026, it showed 9%, marked "was 3%". The offer covers the crocs.com US site only, and orders judged to be for reselling, along with anything paid for by redeeming a gift card, earn nothing.
+Yes. On Sunday, December 20, 2026, Rakuten's Crocs page showed 3% cash back, down from 22% on December 19. On Saturday, December 19, 2026, Rakuten's Crocs page showed 22% cash back, up from 3% on December 18. On Tuesday, December 15, 2026, Rakuten's Crocs page showed 3% cash back, down from 10% on December 14. On Monday, December 14, it showed 10% cash back, up from 3% on December 8 to 13, after 10% on December 7. On November 25, 2026, it showed 9%, marked "was 3%". The offer covers the crocs.com US site only, and orders judged to be for reselling, along with anything paid for by redeeming a gift card, earn nothing.
 
 This page is information, not financial advice. Rates change daily, so check the store page on Rakuten on the day you buy. For this morning's headline rate at other stores, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 

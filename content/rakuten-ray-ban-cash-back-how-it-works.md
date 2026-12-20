@@ -7,7 +7,7 @@ cta: rakuten
 checked: 2026-12-19
 ---
 
-Yes. On Saturday, December 19, 2026, Rakuten's Ray-Ban page showed up to 12% cash back, up from up to 8% on December 18. Yes. On Tuesday, December 15, 2026, Rakuten's Ray-Ban page showed up to 8% cash back, down from up to 10% on December 14. On Monday, December 14, it showed up to 10% cash back, after up to 12% on December 11 to 13 and up to 4% on December 8 to 10. On November 25, 2026, it showed up to 12%, with a "was 4%" label: 12% on most items and 4% on Meta glasses. The one exclusion in the terms is gift cards, which earn nothing.
+Yes. On Saturday, December 19, 2026, Rakuten's Ray-Ban page showed up to 12% cash back, up from up to 8% on December 18. On Tuesday, December 15, 2026, Rakuten's Ray-Ban page showed up to 8% cash back, down from up to 10% on December 14. On Monday, December 14, it showed up to 10% cash back, after up to 12% on December 11 to 13 and up to 4% on December 8 to 10. On November 25, 2026, it showed up to 12%, with a "was 4%" label: 12% on most items and 4% on Meta glasses. The one exclusion in the terms is gift cards, which earn nothing.
 
 This page is information, not financial advice. Rates change daily, so check the store page on Rakuten on the day you buy. For this morning's headline rate at other stores, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 

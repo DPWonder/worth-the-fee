@@ -75,6 +75,56 @@ def _chase_offer():
 if "chase" in LINKS and _chase_offer():
     LINKS["chase"]["top"] = _chase_offer()
     LINKS["chase"]["offer"] = _chase_offer() + " Offers change, so read the page."
+
+
+def _rakuten_join_text():
+    """Rakuten's join text ("top" and "offer") with its two dates moved forward to the newest confirmed readings, on every
+    build (owner 2026-12-20: the text beside the button still said December 17 on pages headed December 20).
+    The refer-a-friend date follows research/program-offers.csv, and only when the newest Rakuten row states the bonus and
+    condition redate_bonus.py checks. The $10 welcome-bonus date follows `checked:` on the December sign-up bonus page, which
+    redate_bonus.py moves only on a morning all three readings held. A date only moves forward, never past the last day to
+    join that the text itself names, and a place not found exactly once is left as it is. links.json is not written and its
+    url is not touched: only the text held in memory changes. Returns {"top": ..., "offer": ...}, or {} to leave both alone."""
+    try:
+        import redate_bonus as rb
+        from datetime import datetime
+        day_re = r"((?:January|February|March|April|May|June|July|August|September|October|November|December) \d{1,2}, \d{4})"
+        to_day = lambda s: datetime.strptime(s, "%B %d, %Y").date()
+        r = LINKS["rakuten"]
+        rows = [x for x in csv.DictReader((ROOT / "research" / "program-offers.csv").open()) if x["program"] == "Rakuten"]
+        newest = max(rows, key=lambda x: x["date"])
+        if newest["bonus_as_stated"] != rb.REFER_BONUS or newest["condition_as_stated"] != rb.REFER_CONDITION:
+            return {}  # the offer on Rakuten's page changed: the text is the owner's to rewrite, not a date to move
+        refer = date.fromisoformat(newest["date"])
+        last = re.findall(r"last day to join on this offer is " + day_re, r["top"])
+        if len(last) != 1 or refer > to_day(last[0]):
+            return {}
+        out = {}
+        for k in ("top", "offer"):
+            t, pat = r[k], re.compile(r"When checked on " + day_re + ",")
+            found = pat.findall(t)
+            if len(found) != 1:
+                return {}
+            if refer > to_day(found[0]):
+                t = pat.sub(f"When checked on {refer:%B} {refer.day}, {refer.year},", t)
+            out[k] = t
+        m = re.search(r"^checked: (\d{4}-\d\d-\d\d)$", (ROOT / "content" / "rakuten-sign-up-bonus-december-2026.md").read_text(), re.M)
+        pat = re.compile(r"showed a \$10 welcome bonus on ((?:January|February|March|April|May|June|July|August|September|October|November|December) \d{1,2})\.")
+        found = pat.findall(out["top"])
+        if m and len(found) == 1:
+            welcome = date.fromisoformat(m.group(1))
+            old = datetime.strptime(f"{found[0]}, {welcome.year}", "%B %d, %Y").date()
+            if old < welcome <= to_day(last[0]):
+                out["top"] = pat.sub(f"showed a $10 welcome bonus on {welcome:%B} {welcome.day}.", out["top"])
+        return out
+    except Exception:
+        return {}
+
+
+if "rakuten" in LINKS:
+    _url_before = LINKS["rakuten"]["url"]
+    LINKS["rakuten"].update(_rakuten_join_text())
+    assert LINKS["rakuten"]["url"] == _url_before, "the Rakuten referral link must never change in a build"
 TOPICS = {
     "amex": {"slug": "amex-platinum", "label": "Amex Platinum",
              "blurb": "The $895 card: who gets their money back, and who does not."},

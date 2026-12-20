@@ -7,7 +7,7 @@ cta: rakuten
 checked: 2026-12-19
 ---
 
-Yes. On Saturday, December 19, 2026, Rakuten's Nike page showed 2% cash back, down from 8% on December 18. Yes. On Thursday, December 17, 2026, Rakuten's Nike page showed 8% cash back, up from 6% on December 16. Yes. On Tuesday, December 15, 2026, Rakuten's Nike page showed 6% cash back, down from 10% on December 14. On Monday, December 14, it showed 10% cash back, marked "was 2%", the third morning in a row at 10%. It showed 4% on December 10 and 10% on December 1. New releases, select Jordans, purchases in the SNKRS app, gift cards and orders paid with gift cards are excluded.
+Yes. On Saturday, December 19, 2026, Rakuten's Nike page showed 2% cash back, down from 8% on December 18. On Thursday, December 17, 2026, Rakuten's Nike page showed 8% cash back, up from 6% on December 16. On Tuesday, December 15, 2026, Rakuten's Nike page showed 6% cash back, down from 10% on December 14. On Monday, December 14, it showed 10% cash back, marked "was 2%", the third morning in a row at 10%. It showed 4% on December 10 and 10% on December 1. New releases, select Jordans, purchases in the SNKRS app, gift cards and orders paid with gift cards are excluded.
 
 This page is information, not financial advice. Rates change daily, so check the store page on Rakuten on the day you buy. For this morning's headline rate here and at other stores, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 

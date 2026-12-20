@@ -7,7 +7,7 @@ cta: rakuten
 checked: 2026-12-19
 ---
 
-Yes. On Saturday, December 19, 2026, Rakuten's StubHub page showed 2% cash back, down from 5% on December 18. Yes, Rakuten pays cash back at StubHub. On Tuesday, December 15, 2026, Rakuten's StubHub page showed 5% cash back, up from 2% on December 14. On Monday, December 14, it showed 2% cash back, the same since December 11, after 5% on December 8 to 10 and 2% on December 5 to 7. On November 25, 2026, it showed 7%, marked "was 2%". Buying or redeeming gift cards and orders completed by ticket brokers earn nothing, and the terms say a coupon code not listed on Rakuten will void cash back.
+Yes. On Saturday, December 19, 2026, Rakuten's StubHub page showed 2% cash back, down from 5% on December 18. On Tuesday, December 15, 2026, Rakuten's StubHub page showed 5% cash back, up from 2% on December 14. On Monday, December 14, it showed 2% cash back, the same since December 11, after 5% on December 8 to 10 and 2% on December 5 to 7. On November 25, 2026, it showed 7%, marked "was 2%". Buying or redeeming gift cards and orders completed by ticket brokers earn nothing, and the terms say a coupon code not listed on Rakuten will void cash back.
 
 This page is information, not financial advice. Rates change daily, so check the store page on Rakuten on the day you buy. For this morning's headline rate at other stores, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 

@@ -7,7 +7,7 @@ Publisher: Worth the Fee (independent; some pages end with a disclosed referral 
 
 On December 20, 2026, Rakuten's page for Shein showed 14% cash back (14 Membership Rewards points per dollar if your Rakuten account is set to Amex points; our 26 daily readings since Nov 25 range from 3% to 15%). BeFrugal's page for Shein showed up to 20% cash back the same morning.
 
-Yes. On Saturday, December 19, 2026, Rakuten's Shein page showed 14% cash back, up from 6% on December 18. Yes. On Tuesday, December 15, 2026, Rakuten's SHEIN page showed 6% cash back, down from 10% on December 14. On Monday, December 14, it showed 10% cash back, after 9% on December 12 to 13 and 3% on December 7 to 11. On November 25, 2026, it showed 6%, raised from a usual 2%. Buying or redeeming gift cards, subscriptions and the redemption of SHEIN reward points earn nothing, and a coupon code not listed on Rakuten may void the cash back.
+Yes. On Saturday, December 19, 2026, Rakuten's Shein page showed 14% cash back, up from 6% on December 18. On Tuesday, December 15, 2026, Rakuten's SHEIN page showed 6% cash back, down from 10% on December 14. On Monday, December 14, it showed 10% cash back, after 9% on December 12 to 13 and 3% on December 7 to 11. On November 25, 2026, it showed 6%, raised from a usual 2%. Buying or redeeming gift cards, subscriptions and the redemption of SHEIN reward points earn nothing, and a coupon code not listed on Rakuten may void the cash back.
 
 This page is information, not financial advice. Rates change daily, so check the store page on Rakuten on the day you buy. For this morning's headline rate at other stores, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
