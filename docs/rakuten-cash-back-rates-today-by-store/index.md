@@ -36,7 +36,7 @@ Whether Rakuten is running a double cash back or site-wide sale today, and which
 | [Ray-Ban](/rakuten-ray-ban-cash-back-how-it-works/) | Up to 12% | Same |
 | [Sixt](/rakuten-sixt-cash-back-how-it-works/) | 12% | Same |
 | [Clinique](/rakuten-clinique-cash-back-how-it-works/) | 10% | Same |
-| Saatva | 10% | Same |
+| [Saatva](/rakuten-saatva-cash-back-how-it-works/) | 10% | Same |
 | [Viator](/rakuten-viator-cash-back-how-it-works/) | 10% | Same |
 | [Backcountry](/rakuten-backcountry-cash-back-how-it-works/) | 9% | Same |
 | [Bass Pro Shops](/rakuten-bass-pro-shops-cash-back-how-it-works/) | 9% | Same |
@@ -112,7 +112,7 @@ Whether Rakuten is running a double cash back or site-wide sale today, and which
 | Tripadvisor | 4% | Same |
 | Harry's | 3.5% | Same |
 | Rent the Runway | 3.5% | Same |
-| Solo Stove | 3.5% | Same |
+| [Solo Stove](/rakuten-solo-stove-cash-back-how-it-works/) | 3.5% | Same |
 | Tommy John | 3.5% | Same |
 | Acer | 3% | Same |
 | All-Clad | 3% | Same |
@@ -134,7 +134,7 @@ Whether Rakuten is running a double cash back or site-wide sale today, and which
 | [Hoka](/rakuten-hoka-cash-back-how-it-works/) | 3% | Same |
 | [Hotels.com](/rakuten-hotels-com-cash-back-how-it-works/) | Up to 3% | Same |
 | [HP](/rakuten-laptop-cash-back-dell-hp-lenovo/) | Up to 3% | Same |
-| Hydro Flask | 3% | Same |
+| [Hydro Flask](/rakuten-hydro-flask-cash-back-how-it-works/) | 3% | Same |
 | [JD Sports](/rakuten-jd-sports-cash-back-how-it-works/) | 3% | Same |
 | [Journeys](/rakuten-journeys-cash-back-how-it-works/) | 3% | Same |
 | Kendra Scott | 3% | Same |

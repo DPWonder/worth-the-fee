@@ -4,6 +4,8 @@ Source: https://itsworththefee.com/rakuten-mattress-cash-back-nectar-casper-slee
 Facts checked: 2026-12-08
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
+Headline rates in the reading of December 20, 2026: Nectar 5%, Sleep Number 2% (4% on December 8), Casper 2% (3% on December 8). The rest of this page is as checked on December 8, 2026.
+
 On the morning of December 8, 2026, Rakuten paid 5% cash back at Nectar, 4% at Sleep Number, up to 4% at Mattress Firm, 3% at Casper and Tempur-Pedic, and 2% at Purple, Saatva and Avocado. On a $1,500 mattress, 5% is $75 back and 2% is $30. The day before, December 7, Nectar, Saatva and Mattress Firm had read 10% for one morning; all three were back to their usual rate on December 8.
 
 This page is information, not financial advice. The button on this page is this site's own refer-a-friend link for Rakuten. If you join through it and qualify, the person who runs this site also gets a bonus from Rakuten. Rates change, often overnight, so the store's Rakuten page on the day you buy is the one that counts.

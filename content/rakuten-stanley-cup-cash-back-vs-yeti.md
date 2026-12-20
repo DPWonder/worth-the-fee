@@ -1,13 +1,13 @@
 ---
-title: Does a Stanley cup earn Rakuten cash back? 10% at Stanley today, 2% at YETI, and the collections that earn nothing
+title: "Does a Stanley cup earn Rakuten cash back? {{rate:Stanley}} at Stanley in the newest reading, and the collections that earn nothing"
 slug: rakuten-stanley-cup-cash-back-vs-yeti
-description: Read December 7, 2026: Stanley 1913 pays 10% on Rakuten (2% the five mornings before); YETI pays 2%. Collabs, Last Call and some sale items earn 0.
+description: "Read {{rates_read}}: Stanley 1913 pays {{rate:Stanley}} on Rakuten (10% on December 7, 2% before that). Collabs, Last Call and some sale items earn 0."
 topic: rakuten
 cta: rakuten
 checked: 2026-12-07
 ---
 
-Yes, and today it pays more than usual. On the morning of Monday, December 7, 2026, Stanley 1913's page on Rakuten paid 10% cash back ("was 2%"), after 2% on every morning this site read it from December 2 to December 6. YETI paid 2%. A Quencher bought at stanley1913.com through Rakuten today earns 10%, unless it is one of the collaborations or sale items Stanley's Rakuten terms leave out.
+Yes. On the morning of Monday, December 7, 2026, Stanley 1913's page on Rakuten paid 10% cash back ("was 2%"), after 2% on every morning this site read it from December 2 to December 6. YETI paid 2%. A Quencher bought at stanley1913.com through Rakuten that morning earned 10%, unless it was one of the collaborations or sale items Stanley's Rakuten terms leave out.
 
 This page is information, not financial advice. A raised rate like Stanley's can end on any day, so the store's Rakuten page on the day you buy is the one that counts. Today's readings for every tracked store are on [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 

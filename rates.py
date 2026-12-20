@@ -22,6 +22,27 @@ GAP = 1.0  # seconds between two store pages
 _refused = 0
 
 
+TERMS_RAW = ROOT / "research" / "private" / "terms-raw"
+
+
+def _keep_terms(name, page):
+    """Owner chat 2026-12-20 (Dom: "make sure this is fully automated to compound traffic"): the store page this reader
+    already opens each morning carries the store's Terms & Exclusions in its page data. Keep that text, privately, with the
+    day it was read, so the morning run can restate three stores a day in this site's own words (research/private/
+    store-terms-queue.csv -> release_terms.py -> a new store page) without one more request to Rakuten. The text is raw
+    material: it is never published as it is, and the folder is not in the public repository. Never stops a reading."""
+    try:
+        m = re.search(r'"terms_body_text":"((?:[^"\\]|\\.)*)"', page)
+        text = json.loads('"' + m.group(1) + '"').strip() if m else ""
+        if not text:
+            return
+        TERMS_RAW.mkdir(parents=True, exist_ok=True)
+        f = TERMS_RAW / (re.sub(r"[^a-z0-9]+", "-", name.lower()).strip("-") + ".txt")
+        f.write_text(f"{name}\nread {datetime.date.today()}\n{html.unescape(text)}\n")
+    except Exception:
+        pass
+
+
 class Blocked(Exception):
     pass
 
@@ -233,6 +254,7 @@ def fetch(store):
         _refusal(f"block page ({title.strip()}) three times in a row, last at {url}")
         return None
     _refused = 0
+    _keep_terms(name, head)
     # 2026-12-18: Rakuten's store-page title became the generic "Rakuten: Shop. Get Cash Back. Repeat.";
     # the store's headline rate is now in the page data, once per page, as the store's own tile.
     if not re.search(r"Cash Back|Coupons Only", title, re.I) or title.startswith("Rakuten:"):

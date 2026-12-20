@@ -4,6 +4,8 @@ Source: https://itsworththefee.com/rakuten-pet-store-rates-chewy-petco-petsmart-
 Facts checked: 2026-11-29
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
+Headline rates in the reading of December 20, 2026: Chewy 2% (12% on November 29), Petco 2% (15% on November 29), PetSmart 2% (15% on November 29). The rest of this page is as checked on November 29, 2026.
+
 On the morning of November 29, 2026, Rakuten showed 15% cash back at Petco (online) and at PetSmart, and 12% at Chewy, each against a usual 2%. None of the three was at its highest of the week: Petco showed 25% on Black Friday and the day after, PetSmart 20% on Black Friday, while Chewy's 12% is the highest this site has read for it.
 
 This page is information, not financial advice. Rates change daily and can differ by member, so the rate on the store's Rakuten page when you activate is the one that counts. This morning's readings for every tracked store are on [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).

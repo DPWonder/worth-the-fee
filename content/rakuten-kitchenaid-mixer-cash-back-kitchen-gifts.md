@@ -1,7 +1,7 @@
 ---
-title: Does a KitchenAid stand mixer earn Rakuten cash back? 3% at KitchenAid, 2% at Shark, Le Creuset and Sur La Table, 0% at Williams Sonoma
+title: "Does a KitchenAid stand mixer earn Rakuten cash back? KitchenAid {{rate:KitchenAid}}, Shark {{rate:SharkNinja}}, Le Creuset {{rate:Le Creuset}}, Sur La Table {{rate:Sur La Table}}, Williams Sonoma {{rate:Williams Sonoma}}"
 slug: rakuten-kitchenaid-mixer-cash-back-kitchen-gifts
-description: Read December 7, 2026: KitchenAid pays 3% on Rakuten on countertop appliances like stand mixers; SharkNinja, Le Creuset, Sur La Table 2%; Williams Sonoma 0%.
+description: "Read {{rates_read}}: KitchenAid's headline Rakuten rate is {{rate:KitchenAid}}; its terms pay only on countertop appliances like stand mixers. SharkNinja {{rate:SharkNinja}}."
 topic: rakuten
 cta: rakuten
 checked: 2026-12-07

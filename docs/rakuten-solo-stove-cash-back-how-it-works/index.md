@@ -1,0 +1,57 @@
+# Rakuten Solo Stove cash back today: 3.5%
+
+Source: https://itsworththefee.com/rakuten-solo-stove-cash-back-how-it-works/
+Rates read: 2026-12-20
+Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
+
+On December 20, 2026, Rakuten's page for Solo Stove showed 3.5% cash back. Rakuten's terms on that page, read December 5, 2026, say gift cards and purchases paid with gift cards earn nothing. That is the lowest of our 18 daily readings since Dec 3; the highest was 10.5%, last seen Dec 13.
+
+## Every reading of Solo Stove
+
+| Day read | Headline rate |
+|---|---|
+| 2026-12-20 | 3.5% |
+| 2026-12-19 | 3.5% |
+| 2026-12-18 | 7% |
+| 2026-12-17 | 7% |
+| 2026-12-16 | 7% |
+| 2026-12-15 | 7% |
+| 2026-12-14 | 10% |
+| 2026-12-13 | 10.5% |
+| 2026-12-12 | 10.5% |
+| 2026-12-11 | 10.5% |
+| 2026-12-10 | 3.5% |
+| 2026-12-09 | 3.5% |
+| 2026-12-08 | 3.5% |
+| 2026-12-07 | 3.5% |
+| 2026-12-06 | 10.5% |
+| 2026-12-05 | 10.5% |
+| 2026-12-04 | 3.5% |
+| 2026-12-03 | 3.5% |
+
+## What Rakuten's page says does not earn cash back at Solo Stove
+
+Read 2026-12-05.
+
+- Gift cards earn nothing.
+- Purchases paid with gift cards earn nothing.
+- Cash back is added to the account the same day.
+
+## Quick answers
+
+**What is the Rakuten cash back rate at Solo Stove today?**
+On December 20, 2026, Rakuten's page for Solo Stove showed 3.5% cash back. Rakuten's terms on that page, read December 5, 2026, say gift cards and purchases paid with gift cards earn nothing. That is the lowest of our 18 daily readings since Dec 3; the highest was 10.5%, last seen Dec 13.
+
+**What is the highest Rakuten rate Solo Stove has shown?**
+The highest of our 18 daily readings since December 3, 2026 is 10.5% cash back, last seen December 13, 2026. The lowest is 3.5% cash back, last seen December 20, 2026.
+
+**How often does the Rakuten rate at Solo Stove change?**
+In 18 daily readings since December 3, 2026, the headline changed 6 times. It has shown 3.5% cash back since December 19, 2026.
+
+**What is excluded from Rakuten cash back at Solo Stove?**
+As read on December 5, 2026 from the terms on Rakuten's page for Solo Stove: Gift cards earn nothing. Purchases paid with gift cards earn nothing. Cash back is added to the account the same day.
+
+## Sources
+
+- Rakuten: Solo Stove store page (read daily): https://www.rakuten.com/shop/solostove
+- Our readings: https://itsworththefee.com/data/rakuten-rates.csv

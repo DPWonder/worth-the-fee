@@ -6,7 +6,7 @@ import html
 import json
 import re
 import shutil
-from datetime import date
+from datetime import date, timedelta
 from pathlib import Path
 
 import markdown
@@ -168,6 +168,114 @@ def _store_rates():
 
 
 STORE_RATES = _store_rates()
+
+
+def _readings_by_name():
+    """(store name -> {day: rate}, newest day read) from research/rakuten-rates.csv. ({}, "") when the file cannot be read."""
+    hist, last = {}, ""
+    try:
+        import csv as _csv
+        for r in _csv.DictReader(open(ROOT / "research" / "rakuten-rates.csv")):
+            hist.setdefault(r["store"], {})[r["date"]] = r["rate"]
+            last = max(last, r["date"])
+    except Exception:
+        return {}, ""
+    return hist, last
+
+
+RATE_HIST, RATE_DAY = _readings_by_name()
+
+
+def _plain_rate(rate):
+    """A reading inside a list or a title: 'None' -> 'none', 'Up to 12%' -> 'up to 12%'."""
+    return "none" if rate == "None" else rate[0].lower() + rate[1:]
+
+
+def live_tokens(text, where=""):
+    """Owner chat 2026-12-20 (Dom: "there's a lot of stale data every day ... make sure this is fully automated"): a title,
+    description or sentence that states a store's Rakuten rate writes {{rate:Store}} in place of the number, and
+    {{rates_read}} in place of the day, and every build fills them from the newest reading. A rate written this way
+    cannot go stale. A store name that is not in the readings stops the build, so a typo is seen the same day."""
+    if "{{rate" not in text:
+        return text
+
+    def one(m):
+        h = RATE_HIST.get(m.group(1).strip())
+        if not h:
+            raise SystemExit(f"{{{{rate:{m.group(1)}}}}} names a store that is not in the readings ({where})")
+        return _plain_rate(h[max(h)])
+
+    text = re.sub(r"\{\{rate:([^}]+)\}\}", one, text)
+    if "{{rates_read}}" in text:
+        if not RATE_DAY:
+            raise SystemExit(f"{{{{rates_read}}}} used but there is no reading ({where})")
+        text = text.replace("{{rates_read}}", date.fromisoformat(RATE_DAY).strftime("%B %-d, %Y"))
+    return text
+
+
+def _open_test_pages():
+    """Pages held by a bet with no verdict yet (research/private/experiments.csv). Empty when the file is not there."""
+    out = set()
+    try:
+        import csv as _csv
+        for r in _csv.DictReader(open(ROOT / "research" / "private" / "experiments.csv")):
+            if (r.get("verdict") or "").strip() in ("", "extended"):
+                out.update(x for x in re.split(r"[,;\s]+", r.get("pages") or "") if x)
+    except Exception:
+        pass
+    return out
+
+
+OPEN_TEST_PAGES = _open_test_pages()
+LIVE_ALIASES = {"Kay": "Kay Jewelers"}       # a short name a title uses -> the store as the readings name it
+LIVE_SKIP_WORDS = ("bonus", "referral", "sign-up", "join")   # join pages are never touched by this
+LIVE_MAX = 8
+
+
+def multi_today(pg):
+    """Owner chat 2026-12-20 (Dom: "there's a lot of stale data every day, does this hurt us ... make sure this is fully
+    automated"). On 12-20, 169 of 333 hand-written pages were last checked more than two weeks before, and 23 stated a rate
+    in their title or description that the morning's reading no longer showed; three a day were being re-dated by hand.
+    This is the same thing store pages already do (store_today), for a page about several stores: when the page is older
+    than the newest reading, its short answer opens with one line built from that reading, naming each tracked store in
+    the page's title, its rate today, and what it was on the day the page was last checked when that
+    differs. The hand-written text under it keeps its own dates. Rebuilt on every build, so it is never older than the
+    reading. Not on single-store pages (they have their own line), the holiday pages (their own line), join pages, or a
+    page held by an open test. Returns {"html", "text", "day", "long"} or None. Undo: return None here."""
+    slug = pg["slug"]
+    if not RATE_DAY or pg.get("topic") != "rakuten" or slug in STORE_RATES or slug in OPEN_TEST_PAGES:
+        return None
+    if slug in globals().get("HOLIDAY_SLUGS", {}) or any(w in slug for w in LIVE_SKIP_WORDS) or store_reading(slug):
+        return None
+    if slug.endswith("-how-it-works"):   # a page about one store, or about Rakuten itself: not a list of stores
+        return None
+    checked = str(pg.get("checked") or "")
+    if not re.fullmatch(r"\d{4}-\d\d-\d\d", checked) or checked >= RATE_DAY:
+        return None
+    text = pg["title"]   # the title only: a store named in passing in the description is not what the page is about
+    found, used = [], text
+    for name in sorted((n for n in RATE_HIST if len(n) >= 4 and RATE_DAY in RATE_HIST[n]), key=len, reverse=True):
+        m = re.search(r"(?<![\w.])" + re.escape(name) + r"(?![\w])(?! Pay\b)", used)   # "Apple Pay" is not the Apple store
+        if m:
+            found.append((text.find(name), name))
+            used = used.replace(name, " " * len(name))
+    for short, name in LIVE_ALIASES.items():
+        m = re.search(r"(?<![\w.])" + re.escape(short) + r"(?![\w])", used)
+        if m and name in RATE_HIST and RATE_DAY in RATE_HIST[name] and all(n != name for _, n in found):
+            found.append((m.start(), name))
+    names = [n for _, n in sorted(found)][:LIVE_MAX]
+    if not names:
+        return None
+    then_day = date.fromisoformat(checked)
+    parts = []
+    for n in names:
+        now = RATE_HIST[n][RATE_DAY]
+        was = next((RATE_HIST[n][d] for d in (str(then_day - timedelta(days=k)) for k in range(4)) if d in RATE_HIST[n]), None)
+        parts.append(f"{n} {_plain_rate(now)}" + (f" ({_plain_rate(was)} on {then_day.strftime('%B %-d')})" if was and was != now else ""))
+    long = date.fromisoformat(RATE_DAY).strftime("%B %-d, %Y")
+    lead = f"Headline rates in the reading of {long}:"
+    rest = f" {', '.join(parts)}. The rest of this page is as checked on {then_day.strftime('%B %-d, %Y')}."
+    return {"html": f"<p><strong>{esc(lead)}</strong>{esc(rest)}</p>", "text": lead + rest, "day": RATE_DAY, "long": long}
 
 
 def _tracked():
@@ -695,7 +803,10 @@ def rate_changed_day(slug):
 
 def page_lastmod(pg, today):
     t = store_today(pg)
-    return max(str(pg.get("checked") or ""), rate_changed_day(pg["slug"])) or today if t else pg.get("checked", today)
+    if not t:
+        mt = multi_today(pg)   # a page that opens with today's reading changed today
+        return max(str(pg.get("checked") or ""), mt["day"]) if mt else pg.get("checked", today)
+    return max(str(pg.get("checked") or ""), rate_changed_day(pg["slug"])) or today
 
 
 def page_summary(pg):
@@ -1811,7 +1922,10 @@ def parse(path):
             k, v = line.split(":", 1)
             meta[k.strip()] = v.strip().strip('"')
     meta["cta"] = [c.strip() for c in meta.get("cta", "").split(",") if c.strip()]
-    body = re.sub(r"^# .*\n+", "", m.group(2).strip())
+    for _k in ("title", "description"):
+        if _k in meta:
+            meta[_k] = live_tokens(meta[_k], path.name)
+    body = live_tokens(re.sub(r"^# .*\n+", "", m.group(2).strip()), path.name)
     if "{{cos_counts}}" in body:   # owner 2026-12-08 (D2): today's Rakuten vs Capital One Shopping store count
         body = body.replace("{{cos_counts}}", extras_cos.lead_counts())
     meta["body"] = body
@@ -3046,7 +3160,7 @@ def rt_lookup_html(day):
             "function show(){var v=q.value.trim().toLowerCase(),r=m[v];if(!r){var k=Object.keys(m).filter(function(x){return v.length>1&&x.indexOf(v)===0;});"
             "r=k.length===1?m[k[0]]:null;}if(!r){o.textContent=v.length>1?'Pick a store from the list as you type.':'';return;}"
             "var c=r.cells,n=c[0].textContent.trim(),a=c[0].querySelector('a'),lt=c[1].textContent.trim(),sn=c[2].textContent.trim();"
-            "o.innerHTML='<strong>'+esc(n)+'</strong>: '+esc(lt)+' in this reading. Since the reading before: '+esc(sn.toLowerCase())+'.'"
+            "o.innerHTML='<strong>'+esc(n)+'</strong>: '+(/^none$/i.test(lt)?'no cash back':esc(lt))+' in this reading. Since the reading before: '+esc(sn.toLowerCase())+'.'"
             "+(a?' <a href=\"'+a.getAttribute('href')+'\">What earns and what does not at '+esc(n)+'</a>.':'')+pitch(n,lt);"
             "if(!sent[n]){sent[n]=1;try{if(window.gtag)gtag('event','store_lookup',{store:n,page_path:location.pathname});}catch(e){}}}"
             "q.addEventListener('input',show);q.addEventListener('change',show);});</script>")
@@ -3717,6 +3831,11 @@ def build():
                          f'<a href="{BASE}rakuten-cash-back-rates-today-by-store/">Today\'s rates at every store we track</a>.</p>')
         td = store_today(pg)
         page_desc, modified = (td["description"], td["modified"]) if td else (pg["description"], checked)
+        mt = None if td else multi_today(pg)
+        if mt:
+            # today's reading above an older hand-written answer (owner chat 2026-12-20); see multi_today()
+            answer_html = mt["html"] + answer_html
+            modified = max(modified, mt["day"])
         if td:
             answer_html = f'<p>{esc(td["sentence"])}{" " + esc(td["befrugal"]) if td["befrugal"] else ""}</p>' + answer_html
             two = bf_table_html(td["store"], td["rate"], td["day"])
@@ -3756,6 +3875,8 @@ def build():
         if sr and date.fromisoformat(sr[2]) > date.fromisoformat(str(pg.get("checked", sr[2]))):
             # the rate at the top was read this morning; the rest of the page keeps the day it was last read
             stamp = f'Rate read {date.fromisoformat(sr[2]).strftime("%B %-d, %Y")}. Other facts checked {nice}'
+        if mt:
+            stamp = f'Rates read {mt["long"]}. Other facts checked {nice}'
         content = (
             f'<div class="wrap narrow"><nav class="crumbs" aria-label="Breadcrumb"><a href="{BASE}">Home</a> <span>/</span> '
             f'<a href="{BASE}{topic["slug"]}/">{esc(topic["label"])}</a></nav>'
@@ -3772,6 +3893,8 @@ def build():
                                           head + f'<link rel="alternate" type="text/markdown" href="{BASE}{path}index.md">',
                                           og_type="article", image=f'og/{pg["slug"]}.png', canonical_to=canonical_target(pg, pages)))
         md_copy = store_page_md(pg, td) if td else page_md(pg)
+        if mt:
+            md_copy = md_copy.replace("\n\n" + pg["body"], "\n\n" + mt["text"] + "\n\n" + pg["body"], 1)
         if sr and not td:
             st = standing(pg["slug"])
             md_copy += (f'\nRate read from Rakuten on {sr[2]}: {sr[1]}. {st[1] + " " if st else ""}'

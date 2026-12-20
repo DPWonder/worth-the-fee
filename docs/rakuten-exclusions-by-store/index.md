@@ -1,23 +1,23 @@
-# What is excluded from Rakuten cash back? Exclusions at 103 stores, read from Rakuten's own pages
+# What is excluded from Rakuten cash back? Exclusions at 106 stores, read from Rakuten's own pages
 
 Source: https://itsworththefee.com/rakuten-exclusions-by-store/
 Terms read through: 2026-12-11
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-This site has read the Terms & Exclusions on Rakuten's own page for 103 stores, the newest on December 11, 2026. 77 of 103 stores' terms read mention gift cards; 68 of 103 stores' terms read say a coupon code not listed on Rakuten voids or may void the cash back; 3 of 103 stores' terms read limit cash back to new customers or to a first order or enrollment; 8 of 103 stores' terms read say purchases made in a named app earn nothing.
+This site has read the Terms & Exclusions on Rakuten's own page for 106 stores, the newest on December 11, 2026. 78 of 106 stores' terms read mention gift cards; 70 of 106 stores' terms read say a coupon code not listed on Rakuten voids or may void the cash back; 3 of 106 stores' terms read limit cash back to new customers or to a first order or enrollment; 8 of 106 stores' terms read say purchases made in a named app earn nothing.
 
 This page is information, not financial advice. Each line is this site's plain-word restatement of the Terms & Exclusions on the store's Rakuten page on the day shown. Terms change, and the list on Rakuten's page when the shopping trip is activated is the one that applies.
 
 ## The most common exclusions
 
-- 77 of 103 stores' terms read mention gift cards.
-- 68 of 103 stores' terms read say a coupon code not listed on Rakuten voids or may void the cash back.
-- 3 of 103 stores' terms read limit cash back to new customers or to a first order or enrollment.
-- 8 of 103 stores' terms read say purchases made in a named app earn nothing.
+- 78 of 106 stores' terms read mention gift cards.
+- 70 of 106 stores' terms read say a coupon code not listed on Rakuten voids or may void the cash back.
+- 3 of 106 stores' terms read limit cash back to new customers or to a first order or enrollment.
+- 8 of 106 stores' terms read say purchases made in a named app earn nothing.
 
 ## Exclusions by store
 
-The 103 stores in alphabetical order, each with the day its terms were read and one line from them. A store name that is a link opens that store's page on this site, which carries the full list read.
+The 106 stores in alphabetical order, each with the day its terms were read and one line from them. A store name that is a link opens that store's page on this site, which carries the full list read.
 
 | Store | Read on | What earns nothing |
 |---|---|---|
@@ -63,6 +63,7 @@ The 103 stores in alphabetical order, each with the day its terms were read and 
 | Hollister | Dec 4 | Gift cards and anything paid for with a gift card earn nothing. |
 | Hotels.com | Dec 11 | Using any coupon code, airfare, travel agent bookings and gift cards earn nothing. |
 | HSN | Dec 7 | Gift cards, services, protection plans, warranties and orders for resale earn nothing. |
+| Hydro Flask | Dec 5 | A coupon or promo code not listed on Rakuten may void the cash back. |
 | iHerb | Dec 6 | Orders placed in the iHerb app or with a customer referral code earn nothing. |
 | IHG | Dec 2 | Rooms paid with points and special negotiated rates earn nothing, and a change made at the hotel voids it. |
 | Jared | Dec 10 | Protection plans, Gold Exchange, gift cards and Pandora, Alex and Ani and John Hardy items earn nothing. |
@@ -100,12 +101,14 @@ The 103 stores in alphabetical order, each with the day its terms were read and 
 | ProFlowers | Dec 2 | Same-day Florist Express orders, gift cards and orders with an outside discount earn nothing. |
 | Puma | Dec 3 | New launches such as Speedcat, FENTY and Nitro earn nothing, nor does COBRA PUMA GOLF. |
 | Reebok | Dec 3 | Gift cards and resale orders earn nothing, and an outside code may void it. |
+| Saatva | Dec 8 | Price-adjusted, cancelled or returned orders earn nothing, and only one order per shopping trip counts. |
 | Sam's Club | Dec 2 | Groceries, household essentials, cell phones, iPads, tires, gift cards and Scan & Go earn nothing. |
 | Samsung | Dec 2 | Memory, Samsung Care+, gift cards and 5 or more of one item earn nothing, and only the US site earns. |
 | Sephora | Dec 9 | Gift cards, auto-ship subscription orders and the part paid with rewards earn nothing. |
 | Shipt | Dec 2 | Orders placed in the Shipt mobile app earn nothing, and only completed delivery orders earn. |
 | Shutterfly | Dec 3 | Only Shutterfly.com orders earn; Lifetouch, prepaid plans and gift cards earn nothing. |
 | Sixt | Dec 3 | Only prepaid "Pay Now" rentals earn; "Pay Later" bookings earn nothing. |
+| Solo Stove | Dec 5 | Gift cards and purchases paid with gift cards earn nothing. |
 | Sonos | Dec 2 | Gift cards, dealer orders and orders treated as for resale earn nothing. |
 | Steve Madden | Dec 2 | Gift cards earn nothing, and a coupon code not listed on Rakuten may void the cash back. |
 | Stuart Weitzman | Dec 2 | Gift cards, Disney products and employee purchases earn nothing. |
@@ -127,11 +130,11 @@ The 103 stores in alphabetical order, each with the day its terms were read and 
 
 ## Do gift cards earn Rakuten cash back?
 
-It depends on the store, and the store's page on Rakuten states it under Terms & Exclusions. As of December 11, 2026, 77 of 103 stores' terms read mention gift cards.
+It depends on the store, and the store's page on Rakuten states it under Terms & Exclusions. As of December 11, 2026, 78 of 106 stores' terms read mention gift cards.
 
 ## Does using a coupon code void Rakuten cash back?
 
-It depends on the store, and the store's page on Rakuten states it under Terms & Exclusions. As of December 11, 2026, 68 of 103 stores' terms read say a coupon code not listed on Rakuten voids or may void the cash back.
+It depends on the store, and the store's page on Rakuten states it under Terms & Exclusions. As of December 11, 2026, 70 of 106 stores' terms read say a coupon code not listed on Rakuten voids or may void the cash back.
 
 ## Where does Rakuten list a store's exclusions?
 

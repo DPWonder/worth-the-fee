@@ -1,8 +1,10 @@
-# Rakuten cash back on a vacuum: Dyson and iRobot (Roomba) at 10% today, Shark at 2%
+# Rakuten cash back on a vacuum: Dyson 15%, iRobot (Roomba) 2%, Shark 4% in the newest reading
 
 Source: https://itsworththefee.com/rakuten-vacuum-cash-back-dyson-irobot-shark/
 Facts checked: 2026-12-07
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
+
+Headline rates in the reading of December 20, 2026: Dyson 15% (10% on December 7), iRobot 2% (10% on December 7). The rest of this page is as checked on December 7, 2026.
 
 On the morning of December 7, 2026, Rakuten paid 10% cash back at Dyson and 10% at iRobot, the maker of the Roomba. Both pages showed the rate as raised: Dyson "was 1%" and iRobot "was 2%". SharkNinja read 2%. On a vacuum that costs $500 after discounts, 10% is $50 back, and 2% is $10.
 
@@ -56,7 +58,7 @@ Rakuten's refer-a-friend page, read December 6, 2026, offered a new member $50 a
 
 Store by store: [Rakuten at Dyson](/rakuten-dyson-cash-back-how-it-works/), and the Airwrap on its own: [which store pays most on a Dyson Airwrap](/rakuten-dyson-airwrap-cash-back-which-store/). Other big gifts: [TVs](/rakuten-cash-back-on-tvs-best-buy-lg-samsung/), [laptops](/rakuten-laptop-cash-back-dell-hp-lenovo/), [game consoles](/rakuten-cash-back-on-ps5-switch-xbox-consoles/), [a mattress at Nectar, Sleep Number or Casper](/rakuten-mattress-cash-back-nectar-casper-sleep-number/) (read December 8, 2026).
 
-More gifts, read December 7, 2026: [a Stanley cup at 10% today, or YETI](/rakuten-stanley-cup-cash-back-vs-yeti/), [a KitchenAid mixer and kitchen gifts](/rakuten-kitchenaid-mixer-cash-back-kitchen-gifts/), [an Apple Watch, Garmin or Galaxy Watch](/rakuten-smartwatch-cash-back-apple-watch-garmin-samsung/).
+More gifts, read December 7, 2026: [a Stanley cup, or YETI](/rakuten-stanley-cup-cash-back-vs-yeti/), [a KitchenAid mixer and kitchen gifts](/rakuten-kitchenaid-mixer-cash-back-kitchen-gifts/), [an Apple Watch, Garmin or Galaxy Watch](/rakuten-smartwatch-cash-back-apple-watch-garmin-samsung/).
 
 ## Quick answers
 

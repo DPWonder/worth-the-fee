@@ -1,0 +1,58 @@
+# Rakuten Saatva cash back today: 10%
+
+Source: https://itsworththefee.com/rakuten-saatva-cash-back-how-it-works/
+Rates read: 2026-12-20
+Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
+
+On December 20, 2026, Rakuten's page for Saatva showed 10% cash back. Rakuten's terms on that page, read December 8, 2026, say price-adjusted, cancelled or returned orders earn nothing, and only one order per shopping trip counts. That is the highest of our 19 daily readings since Dec 2; the lowest was 2%, last seen Dec 18. BeFrugal's page for Saatva showed 8% cash back the same morning.
+
+## Every reading of Saatva
+
+| Day read | Headline rate |
+|---|---|
+| 2026-12-20 | 10% |
+| 2026-12-19 | 10% |
+| 2026-12-18 | 2% |
+| 2026-12-17 | 2% |
+| 2026-12-16 | 2% |
+| 2026-12-15 | 2% |
+| 2026-12-14 | 10% |
+| 2026-12-13 | 2% |
+| 2026-12-12 | 2% |
+| 2026-12-11 | 2% |
+| 2026-12-10 | 2% |
+| 2026-12-09 | 2% |
+| 2026-12-08 | 2% |
+| 2026-12-07 | 10% |
+| 2026-12-06 | 2% |
+| 2026-12-05 | 2% |
+| 2026-12-04 | 2% |
+| 2026-12-03 | 2% |
+| 2026-12-02 | 2% |
+
+## What Rakuten's page says does not earn cash back at Saatva
+
+Read 2026-12-08.
+
+- Orders that are price-adjusted, cancelled or returned earn nothing.
+- Only one order per shopping trip earns cash back.
+- A coupon code that is not listed on Rakuten voids the cash back.
+
+## Quick answers
+
+**What is the Rakuten cash back rate at Saatva today?**
+On December 20, 2026, Rakuten's page for Saatva showed 10% cash back. Rakuten's terms on that page, read December 8, 2026, say price-adjusted, cancelled or returned orders earn nothing, and only one order per shopping trip counts. That is the highest of our 19 daily readings since Dec 2; the lowest was 2%, last seen Dec 18. BeFrugal's page for Saatva showed 8% cash back the same morning.
+
+**What is the highest Rakuten rate Saatva has shown?**
+The highest of our 19 daily readings since December 2, 2026 is 10% cash back, last seen December 20, 2026. The lowest is 2% cash back, last seen December 18, 2026.
+
+**How often does the Rakuten rate at Saatva change?**
+In 19 daily readings since December 2, 2026, the headline changed 5 times. It has shown 10% cash back since December 19, 2026.
+
+**What is excluded from Rakuten cash back at Saatva?**
+As read on December 8, 2026 from the terms on Rakuten's page for Saatva: Orders that are price-adjusted, cancelled or returned earn nothing. Only one order per shopping trip earns cash back. A coupon code that is not listed on Rakuten voids the cash back.
+
+## Sources
+
+- Rakuten: Saatva store page (read daily): https://www.rakuten.com/shop/saatva
+- Our readings: https://itsworththefee.com/data/rakuten-rates.csv

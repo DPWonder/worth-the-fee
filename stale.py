@@ -1,0 +1,118 @@
+"""Stale facts, found every publish (owner chat 2026-12-20, Dom: "there's a lot of stale data every day, does this hurt us
+... make sure this is fully automated").
+
+Run by publish.sh after the build; it changes no page and never stops a publish. It reads every hand-written page the way
+build.py reads it (so a {{rate:Store}} token counts as today's number) and writes two private files:
+
+  research/private/stale-today.md   the pages to fix, worst first, for the morning run and the owner review
+  research/private/stale-log.csv    one row a day: how many pages are in each state, so the trend can be read
+
+What counts as stale, in the order it is listed:
+  1. WRONG NOW   the title states a store's Rakuten rate with no date, and the newest reading shows another rate.
+                 Fix: write the number as {{rate:Store}} (build.py live_tokens) so it follows the reading from then on.
+  2. SAYS TODAY  the title says today, right now, this week or tonight and the page was last checked over 2 days ago.
+  3. OLD NUMBER  the description states a rate the newest reading no longer shows (a dated description is history, but it
+                 is the line shown under the title in a search result).
+  4. OLD         last checked more than 14 days ago, oldest first.
+
+A page that build.py opens with the automatic "Headline rates in the reading of ..." line (multi_today) is marked AUTO: its
+top is already today's reading, so it comes after the pages that have nothing fresh on them.
+"""
+import csv
+import re
+import sys
+from datetime import date
+from pathlib import Path
+
+import build as b
+
+ROOT = Path(__file__).parent
+OUT = ROOT / "research" / "private" / "stale-today.md"
+LOG = ROOT / "research" / "private" / "stale-log.csv"
+DATED = re.compile(r"\b(January|February|March|April|May|June|July|August|September|October|November|December) \d{1,2}\b|"
+                   r"Cyber Monday|Black Friday|Thanksgiving|Super Saturday|Free Shipping Day|Green Monday|Big Deal Reveal", re.I)
+TODAYISH = re.compile(r"\b(today|right now|this week|tonight|this morning)\b", re.I)
+OTHER_SITE = re.compile(r"BeFrugal|Capital One|TopCashback", re.I)
+
+
+def num(rate):
+    if rate == "None":
+        return 0.0
+    m = re.search(r"([\d.]+)%", rate or "")
+    return float(m.group(1)) if m else None
+
+
+def wrong_rates(text):
+    """[(store, number stated, newest reading)] for each store rate stated in text that the newest reading does not show."""
+    out = []
+    for name, hist in b.RATE_HIST.items():
+        if len(name) < 4 or b.RATE_DAY not in hist or name not in text:
+            continue
+        now = num(hist[b.RATE_DAY])
+        if now is None:
+            continue
+        n = re.escape(name)
+        for m in re.finditer(rf"(?<![\w.]){n}(?:'s)?(?: is| at| pays| shows| showed| was)?:? (?:up to )?([\d.]+)%|([\d.]+)% at {n}(?![\w])", text):
+            if OTHER_SITE.search(text[max(0, m.start() - 40):m.start()]):
+                continue   # another cash back site's rate for the same store
+            said = float(m.group(1) or m.group(2))
+            if abs(said - now) > 0.01:
+                out.append((name, said, hist[b.RATE_DAY]))
+                break
+    return out
+
+
+def main():
+    if not b.RATE_DAY:
+        print("stale.py: no reading, nothing written")
+        return
+    today = date.today()
+    pages = [b.parse(p) for p in sorted((ROOT / "content").glob("*.md"))]
+    rows, bands = [], {"0-1": 0, "2-7": 0, "8-14": 0, "15+": 0}
+    for pg in pages:
+        try:
+            age = (today - date.fromisoformat(str(pg.get("checked")))).days
+        except Exception:
+            age = 999
+        bands["0-1" if age <= 1 else "2-7" if age <= 7 else "8-14" if age <= 14 else "15+"] += 1
+        fresh_top = bool(b.multi_today(pg) or b.store_today(pg))
+        title_wrong = [] if DATED.search(pg["title"]) else wrong_rates(pg["title"])
+        says_today = bool(TODAYISH.search(pg["title"])) and age > 2 and not fresh_top
+        desc_wrong = wrong_rates(pg.get("description", "")) if not b.store_today(pg) else []
+        kind = "WRONG NOW" if title_wrong else "SAYS TODAY" if says_today else "OLD NUMBER" if desc_wrong else "OLD" if age > 14 else ""
+        if kind:
+            why = "; ".join(f"{s} says {v:g}%, reading {r}" for s, v, r in (title_wrong or desc_wrong)[:4])
+            rows.append((["WRONG NOW", "SAYS TODAY", "OLD NUMBER", "OLD"].index(kind), fresh_top, -age, pg["slug"], kind, age, why))
+    rows.sort()
+    count = lambda k: sum(1 for r in rows if r[4] == k)
+    auto = sum(1 for pg in pages if b.multi_today(pg))
+    lines = [f"# Stale facts, {today} (reading of {b.RATE_DAY})", "",
+             f"{len(pages)} hand-written pages. Last checked: {bands['0-1']} in the last day, {bands['2-7']} in 2 to 7 days, "
+             f"{bands['8-14']} in 8 to 14 days, {bands['15+']} more than 14 days ago.",
+             f"WRONG NOW {count('WRONG NOW')}, SAYS TODAY {count('SAYS TODAY')}, OLD NUMBER {count('OLD NUMBER')}, OLD {count('OLD')}. "
+             f"{auto} older pages open with today's reading by themselves (AUTO).", "",
+             "Fix from the top. WRONG NOW and SAYS TODAY are fixed the day they appear; a rate in a title or description is "
+             "written as {{rate:Store}} so it cannot go stale again.", ""]
+    for _, fresh_top, _, slug, kind, age, why in rows:
+        lines.append(f"- {kind}{' (AUTO)' if fresh_top else ''} | {slug} | checked {age} days ago" + (f" | {why}" if why else ""))
+    OUT.write_text("\n".join(lines) + "\n")
+    new = not LOG.exists()
+    kept = [r for r in csv.reader(LOG.open())][1:] if not new else []
+    kept = [r for r in kept if r and r[0] != str(today)]
+    with LOG.open("w", newline="") as f:
+        w = csv.writer(f)
+        w.writerow(["date", "pages", "checked_0_1", "checked_2_7", "checked_8_14", "checked_15_plus", "wrong_now", "says_today",
+                    "old_number", "old", "auto_today_line"])
+        w.writerows(kept)
+        w.writerow([today, len(pages), bands["0-1"], bands["2-7"], bands["8-14"], bands["15+"], count("WRONG NOW"),
+                    count("SAYS TODAY"), count("OLD NUMBER"), count("OLD"), auto])
+    print(f"stale.py: WRONG NOW {count('WRONG NOW')}, SAYS TODAY {count('SAYS TODAY')}, OLD NUMBER {count('OLD NUMBER')}, "
+          f"OLD {count('OLD')}; {auto} pages carry today's reading by themselves -> {OUT.relative_to(ROOT)}")
+
+
+if __name__ == "__main__":
+    try:
+        main()
+    except Exception as e:   # never stops a publish
+        print("stale.py did not run:", e)
+        sys.exit(0)

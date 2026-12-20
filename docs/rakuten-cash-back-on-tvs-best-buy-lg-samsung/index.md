@@ -4,6 +4,8 @@ Source: https://itsworththefee.com/rakuten-cash-back-on-tvs-best-buy-lg-samsung/
 Facts checked: 2026-12-07
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
+Headline rates in the reading of December 20, 2026: Best Buy up to 9% (up to 6% on December 7), Samsung up to 3% (up to 2% on December 7), Sony 2%, Sam's Club 3% (10% on December 7), Target 1%, Walmart none. The rest of this page is as checked on December 7, 2026.
+
 Yes, at most of the big TV stores, but the rate on a TV is often not the store's headline rate. On the morning of Monday, December 7, 2026, Rakuten showed 10% at LG's own store (up from 5% the day before) and 10% at Sam's Club, while Best Buy's "up to 6%" paid only 2% on LG, TCL, Roku and select TVs, 1.5% on Sony TVs and 1% on Samsung and Hisense TVs. Samsung's own store paid 1% on TVs. Target, Walmart and Costco paid nothing on a TV through Rakuten that day.
 
 This page is information, not financial advice. Rates and terms change, often from one day to the next, so the store's Rakuten page on the day you buy is the one that counts. Every tracked store's reading for today is on [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
@@ -88,7 +90,7 @@ A new member can also earn a sign-up bonus on a first purchase, and a TV usually
 
 A vacuum earns more today: [Dyson and iRobot at 10% on Rakuten, Shark at 2%](/rakuten-vacuum-cash-back-dyson-irobot-shark/), read December 7, 2026.
 
-More gifts, read December 7, 2026: [a Stanley cup at 10% today, or YETI](/rakuten-stanley-cup-cash-back-vs-yeti/), [a KitchenAid mixer and kitchen gifts](/rakuten-kitchenaid-mixer-cash-back-kitchen-gifts/), [an Apple Watch, Garmin or Galaxy Watch](/rakuten-smartwatch-cash-back-apple-watch-garmin-samsung/).
+More gifts, read December 7, 2026: [a Stanley cup, or YETI](/rakuten-stanley-cup-cash-back-vs-yeti/), [a KitchenAid mixer and kitchen gifts](/rakuten-kitchenaid-mixer-cash-back-kitchen-gifts/), [an Apple Watch, Garmin or Galaxy Watch](/rakuten-smartwatch-cash-back-apple-watch-garmin-samsung/).
 
 ## Quick answers
 

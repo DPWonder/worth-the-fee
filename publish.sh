@@ -25,6 +25,8 @@ grep -q "^$(date +%F)," research/befrugal-rates.csv 2>/dev/null || .venv/bin/pyt
 [ ! -f research/cos-reader-on ] || grep -q "^$(date +%F)," research/capital-one-shopping-rates.csv 2>/dev/null || .venv/bin/python cos_rates.py >/dev/null 2>&1 || echo "Capital One Shopping rates not read today."   # owner 2026-12-14: Capital One Shopping is read only while the file research/cos-reader-on exists; without it this line does nothing and the pages show its last readings, dated
 # New pages a day are limited across every desk (Google cut the site's views after it grew too fast in November).
 [ -f research/private/pages_today.py ] && { .venv/bin/python research/private/pages_today.py || { echo "PAGE LIMIT: today's new pages are over the limit. Move the unpublished new page(s) out of content/ to research/private/held-pages/, add a line to research/private/queue.md to release them tomorrow, and publish again. Fixes and links to existing pages are not limited."; exit 1; }; }
+# Owner chat 2026-12-20: store pages release by themselves, as many as the day's new-page limit has room for (never stops a publish).
+[ -f release_terms.py ] && { .venv/bin/python release_terms.py || true; }
 .venv/bin/python check.py
 .venv/bin/python build.py
 # Owner 2026-12-14: one page must not give the same item a rate and "earns nothing"; the publish stops here if a built page does.
@@ -33,6 +35,8 @@ grep -q "^$(date +%F)," research/befrugal-rates.csv 2>/dev/null || .venv/bin/pyt
 [ -f research/private/pages_today.py ] && { .venv/bin/python research/private/pages_today.py >/dev/null || { .venv/bin/python research/private/pages_today.py | tail -1; echo "PAGE LIMIT: with the generated pages, today's new pages are over the limit; nothing published. Hold the generator's new pages for tomorrow (or move unpublished content/ pages to research/private/held-pages/) and publish again. A fix to an existing page adds no page and is never blocked by this."; exit 1; }; }
 # Pages people arrive on must keep their title, address, buttons and place in search (research/private/protected.json).
 [ -f research/private/protected.json ] && .venv/bin/python guard.py
+# Owner chat 2026-12-20: the day's stale facts, worst first, for the morning run (research/private/stale-today.md; never stops a publish).
+[ -f stale.py ] && { .venv/bin/python stale.py || true; }
 git add -A
 git commit -q -m "${1:-Update site}" || echo "Nothing new to commit."
 git push -q origin main

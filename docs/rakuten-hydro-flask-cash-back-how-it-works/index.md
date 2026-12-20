@@ -1,0 +1,57 @@
+# Rakuten Hydro Flask cash back today: 3%
+
+Source: https://itsworththefee.com/rakuten-hydro-flask-cash-back-how-it-works/
+Rates read: 2026-12-20
+Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
+
+On December 20, 2026, Rakuten's page for Hydro Flask showed 3% cash back. Rakuten's terms on that page, read December 5, 2026, say a coupon or promo code not listed on Rakuten may void the cash back. That is the lowest of our 19 daily readings since Dec 2; the highest was 10%, last seen Dec 14. BeFrugal's page for Hydro Flask showed 7% cash back the same morning.
+
+## Every reading of Hydro Flask
+
+| Day read | Headline rate |
+|---|---|
+| 2026-12-20 | 3% |
+| 2026-12-19 | 3% |
+| 2026-12-18 | 3% |
+| 2026-12-17 | 3% |
+| 2026-12-16 | 3% |
+| 2026-12-15 | 3% |
+| 2026-12-14 | 10% |
+| 2026-12-13 | 6% |
+| 2026-12-12 | 6% |
+| 2026-12-11 | 6% |
+| 2026-12-10 | 6% |
+| 2026-12-09 | 6% |
+| 2026-12-08 | 6% |
+| 2026-12-07 | 3% |
+| 2026-12-06 | 9% |
+| 2026-12-05 | 9% |
+| 2026-12-04 | 3% |
+| 2026-12-03 | 3% |
+| 2026-12-02 | 3% |
+
+## What Rakuten's page says does not earn cash back at Hydro Flask
+
+Read 2026-12-05.
+
+- A coupon or promo code not listed on Rakuten may void the cash back.
+- Cash back is added to the account the next day.
+
+## Quick answers
+
+**What is the Rakuten cash back rate at Hydro Flask today?**
+On December 20, 2026, Rakuten's page for Hydro Flask showed 3% cash back. Rakuten's terms on that page, read December 5, 2026, say a coupon or promo code not listed on Rakuten may void the cash back. That is the lowest of our 19 daily readings since Dec 2; the highest was 10%, last seen Dec 14. BeFrugal's page for Hydro Flask showed 7% cash back the same morning.
+
+**What is the highest Rakuten rate Hydro Flask has shown?**
+The highest of our 19 daily readings since December 2, 2026 is 10% cash back, last seen December 14, 2026. The lowest is 3% cash back, last seen December 20, 2026.
+
+**How often does the Rakuten rate at Hydro Flask change?**
+In 19 daily readings since December 2, 2026, the headline changed 5 times. It has shown 3% cash back since December 15, 2026.
+
+**What is excluded from Rakuten cash back at Hydro Flask?**
+As read on December 5, 2026 from the terms on Rakuten's page for Hydro Flask: A coupon or promo code not listed on Rakuten may void the cash back. Cash back is added to the account the next day.
+
+## Sources
+
+- Rakuten: Hydro Flask store page (read daily): https://www.rakuten.com/shop/hydroflask
+- Our readings: https://itsworththefee.com/data/rakuten-rates.csv
