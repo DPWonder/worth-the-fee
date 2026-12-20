@@ -330,6 +330,57 @@ def _three_ways(c, r, BASE):
     return h, m
 
 
+QUALIFY_PAGE = "rakuten-bonus-qualifying-purchase-what-counts"
+
+
+def _event_day(b, c, r):
+    """Rakuten only, and only on a day Rakuten's own promotions heading says Triple Cash Back (research/rakuten-events.csv,
+    the same day as the bonus reading) while this month's hand-read list of the event's stores is fresh
+    (build.triple_list): what a new member's order in the event does for the bonus. Returns (html, markdown, (question,
+    answer)); ("", "", None) on every other day, for every other program, and whenever the bonus read that day is not
+    $50 after $50 of purchases, so the section comes and goes with Rakuten's heading. Owner 2026-12-19 (E102)."""
+    nothing = ("", "", None)
+    if c["key"] != "rakuten":
+        return nothing
+    try:
+        row = next(x for x in csv.DictReader((ROOT / "research" / "rakuten-events.csv").open())
+                   if x.get("date") == r["date"] and x.get("headline"))
+        tl = b.triple_list(r["date"], row["headline"])
+        rule_day = _long(b.parse(ROOT / "content" / (QUALIFY_PAGE + ".md"))["checked"])
+    except Exception:
+        return nothing
+    if not tl or r["bonus_as_stated"].strip() != "$50" or "total $50" not in (r.get("condition_as_stated") or ""):
+        return nothing
+    num = lambda k: int(row[k]) if (row.get(k) or "").isdigit() else 0
+    at10, at15, tracked = num("at10"), num("at15"), num("tracked")
+    pct = 15 if at15 else 10 if at10 else 0
+    day, head, list_day = _long(r["date"]), row["headline"], _long(tl[1])
+    e = lambda x: html.escape(x, quote=False)
+    s1 = (f'On {day}, Rakuten\'s promotions page was headed "{head}". A new member\'s order at a store in that event earns the '
+          f"store's raised rate, and because it earns cash back it also counts toward the $50 of purchases the referral bonus "
+          f"asks for. The rule, as read on {rule_day}: a purchase counts when it earns cash back through Rakuten's site, app or extension.")
+    s2 = ""
+    if pct:
+        cash = 50 * pct / 100
+        s2 = (f"a $50 order, before tax and shipping, at a store paying {pct}% earns ${cash:.2f} in cash back and meets the bonus "
+              f"condition by itself, so ${50 + cash:.2f} comes back on $50 spent once Rakuten confirms the order. "
+              + (f"{at15 if pct == 15 else at10} of the {tracked} stores this site read that morning showed {pct}% or more. " if tracked else "")
+              + "Amazon.com orders, most gift cards and returned orders do not count toward the bonus.")
+    h = (f"<h2>Joining while Rakuten runs Triple Cash Back: {day}</h2><p>{e(s1)}</p>"
+         + (f"<p><strong>What that comes to:</strong> {e(s2)}</p>" if s2 else "")
+         + f'<p><a href="{b.BASE}{tl[0]}">The stores in the event and each one\'s rate</a>, read {list_day}; '
+           f'<a href="{b.BASE}{QUALIFY_PAGE}/">what counts as a qualifying purchase</a>.</p>')
+    m = (f"## Joining while Rakuten runs Triple Cash Back: {day}\n\n{s1}\n\n" + (f"What that comes to: {s2}\n\n" if s2 else "")
+         + f"The stores in the event and each one's rate (read {list_day}): {b.SITE}{tl[0]}\n"
+           f"What counts as a qualifying purchase: {b.SITE}{QUALIFY_PAGE}/\n\n")
+    q = ("Does a Triple Cash Back order count toward the Rakuten $50 sign-up bonus?",
+         f'Yes, when the order earns cash back. On {day} Rakuten\'s promotions page was headed "{head}". As read on {rule_day}, a '
+         f"purchase counts toward the $50 when it earns cash back through Rakuten's site, app or extension, so a new member's order "
+         f"at a store in the event earns the raised rate and counts toward the bonus as well. Amazon.com orders, most gift cards "
+         f"and returned orders do not count.")
+    return h, m, q
+
+
 def _bonus_page(b, c, rows=None):
     """Writes one program's page. Returns (title, the answer sentence, description) or None when it is not written."""
     r, mine = _program(c, rows)
@@ -354,10 +405,14 @@ def _bonus_page(b, c, rows=None):
     faq = _faq(c, r, checked)
     rules_html, rules_md = _rules(c, checked, BASE)
     three_html, three_md = _three_ways(c, r, BASE)
+    ev_html, ev_md, ev_q = _event_day(b, c, r)
+    if ev_q:
+        faq = faq + [ev_q]
     desc = f'Read {long}: {c["program"]}\'s {c["page"]} states the bonus as {r["bonus_as_stated"].strip()}. Every daily reading in one table.'
     body = f"""<div class="answer"><p>{e(s1)} {e(s2)}</p></div>
 <p class="disclosure">This page contains a referral link. We earn points or cash if you sign up through it. <a href="{BASE}disclosure/">How we earn</a>.</p>
 {b.mini_cta([c["key"]])}
+{ev_html}
 {said}
 {three_html}
 <p>This page is information, not financial advice. It repeats what {e(c["program"])}'s public page stated on the day it was read and does not say what any one account will be given. An offer can change within a day, so the figure {e(c["program"])} shows when you join is the one that counts.</p>
@@ -394,7 +449,7 @@ def _bonus_page(b, c, rows=None):
     b.write(path + "index.md",
             f"# {title}\n\nSource: {SITE}{path}\nRead: {day}\nPublisher: {NAME} (independent; this page carries a disclosed referral link)\n\n"
             f"{s1} {s2}\n\n" + (f'The sentence the figure was taken from: "{note}".\n\n' if note else "")
-            + three_md
+            + ev_md + three_md
             + f"## Every reading, newest first\n\nPage read: {src}\n\n| Date read | Bonus as stated | Condition as stated |\n|---|---|---|\n{md_rows}\n\n"
             + f"## The rules behind the figure\n\n{rules_md}\n\nThe sources and the full rules: {SITE}{c['how']}/\n"
               f"The other programs' bonuses: {SITE}{COMPARE_SLUG}/\n\n"

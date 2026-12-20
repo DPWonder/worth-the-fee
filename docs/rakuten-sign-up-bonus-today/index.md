@@ -8,6 +8,15 @@ As read on December 19, 2026, Rakuten's refer-a-friend page stated the bonus for
 
 The sentence the figure was taken from: "Give and get unlimited $50 bonuses".
 
+## Joining while Rakuten runs Triple Cash Back: December 19, 2026
+
+On December 19, 2026, Rakuten's promotions page was headed "Get Triple Cash Back on last-minute gifts". A new member's order at a store in that event earns the store's raised rate, and because it earns cash back it also counts toward the $50 of purchases the referral bonus asks for. The rule, as read on December 4, 2026: a purchase counts when it earns cash back through Rakuten's site, app or extension.
+
+What that comes to: a $50 order, before tax and shipping, at a store paying 15% earns $7.50 in cash back and meets the bonus condition by itself, so $57.50 comes back on $50 spent once Rakuten confirms the order. 14 of the 500 stores this site read that morning showed 15% or more. Amazon.com orders, most gift cards and returned orders do not count toward the bonus.
+
+The stores in the event and each one's rate (read December 19, 2026): https://itsworththefee.com/rakuten-triple-cash-back-december-2026/
+What counts as a qualifying purchase: https://itsworththefee.com/rakuten-bonus-qualifying-purchase-what-counts/
+
 ## Three ways to get a Rakuten sign-up bonus, read on December 6, 2026
 
 |  | Through a member's referral link | Rakuten's own $50 page (rakuten.com/50) | Rakuten's store pages, no referral |
@@ -72,6 +81,9 @@ Join through a member's referral link before you have a Rakuten account, then ma
 
 **When is the Rakuten sign-up bonus paid?**
 As read on December 19, 2026, the bonus is confirmed at the same time as the cash back on the order that earned it, typically 3 to 14 weeks, and is paid with the next cash back payment.
+
+**Does a Triple Cash Back order count toward the Rakuten $50 sign-up bonus?**
+Yes, when the order earns cash back. On December 19, 2026 Rakuten's promotions page was headed "Get Triple Cash Back on last-minute gifts". As read on December 4, 2026, a purchase counts toward the $50 when it earns cash back through Rakuten's site, app or extension, so a new member's order at a store in the event earns the raised rate and counts toward the bonus as well. Amazon.com orders, most gift cards and returned orders do not count.
 
 ## Sources
 
