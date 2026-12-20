@@ -22,6 +22,8 @@ This page is information, not financial advice. Rates change daily, so check the
 
 **A card sent by email.** For a gift needed the same day, read the first exclusion. Rakuten's terms for Giftcards.com, as read on December 20, 2026, say cash back is not available on the "Giftcards.com eGift card" or on Mastercard eGift cards. They do not say whether a store-brand eGift card bought there earns, so that is not confirmed. Cash back is added the next day, so a pending amount in your Rakuten account the day after the order is the check.
 
+**Does a gift card order count toward the $50 sign-up bonus?** Rakuten's referral program terms, read again on December 20, 2026, do not mention gift cards. A purchase counts when it earns cash back through Rakuten's site, app or extension, is not an Amazon.com order, and is paid for by the new member. A Giftcards.com order that earns the 3% meets that wording; a card on the excluded list earns nothing and does not count. No Rakuten page read says a gift card order has been counted toward the bonus, so that part is not confirmed. The whole test, purchase by purchase: [what counts as a qualifying purchase for the Rakuten $50 bonus](/rakuten-bonus-qualifying-purchase-what-counts/).
+
 Last-minute gifts that do not need the mail (flowers, tours, meal kits), with the December 19, 2026 Rakuten rates and what each store's terms leave out: [Rakuten cash back on last-minute gifts, December 2026](/rakuten-cash-back-last-minute-gifts-december-2026/).
 
 ## The general rule

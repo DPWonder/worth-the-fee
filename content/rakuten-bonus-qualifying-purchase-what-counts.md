@@ -51,7 +51,7 @@ Two sellers on Rakuten are gift card stores, and both paid cash back when their 
 | Giftcards.com | 3% (Rakuten's label: was 1%) | The Giftcards.com eGift card, Mastercard gift cards and eGift cards, Giant Eagle and Foot Locker gift cards, any part paid for with rewards, orders over $2,000 | Tomorrow |
 | CardCash | 1% | Gift cards for Airbnb, Amazon, Best Buy, Costco, eBay, Google Play, Roblox, Sam's Club and Walmart; any order over $1,000 | In a few days |
 
-A $50 order of a card not on those lists, started from Rakuten and paid for by the new member, earns cash back, which is what the terms call a qualifying purchase. Not confirmed: no Rakuten page read says a gift card order has been counted toward the $50, a coupon code not listed on Rakuten may void the cash back, and the terms let Rakuten withhold a bonus it judges abusive. The rates and exclusions for both sellers are on [Rakuten cash back on gift cards](/rakuten-gift-cards-cash-back/).
+A $50 order of a card not on those lists, started from Rakuten and paid for by the new member, is listed as earning cash back, which is what the terms call a qualifying purchase. Not confirmed: whether a store-brand card sent by email earns at Giftcards.com, and no Rakuten page read says a gift card order has been counted toward the $50, a coupon code not listed on Rakuten may void the cash back, and the terms let Rakuten withhold a bonus it judges abusive. The rates and exclusions for both sellers are on [Rakuten cash back on gift cards](/rakuten-gift-cards-cash-back/).
 
 ## How the $50 is measured
 
