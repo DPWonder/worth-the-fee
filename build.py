@@ -2733,6 +2733,23 @@ def store_page(slug):
 SALE_PATH = "is-rakuten-having-a-sale-today/"
 
 
+def triple_list(last, head):
+    """(path, day its list was read) for this month's hand-read Triple Cash Back page, only on a day Rakuten's own heading
+    says Triple Cash Back and only while that page's reading is at most 3 days from `last`; otherwise None, so the link
+    goes away by itself when the event ends or the list goes stale (owner, 2026-12-19, with E101)."""
+    if not re.search(r"\btriple cash back\b", head or "", re.I):
+        return None
+    d = date.fromisoformat(last)
+    slug = f"rakuten-triple-cash-back-{d.strftime('%B').lower()}-{d.year}"
+    f = ROOT / "content" / f"{slug}.md"
+    if not f.exists():
+        return None
+    m = re.search(r"(?m)^checked: (\d{4}-\d\d-\d\d)$", f.read_text())
+    if not m or abs((d - date.fromisoformat(m.group(1))).days) > 3:
+        return None
+    return slug + "/", m.group(1)
+
+
 def sale_today_page():
     """Whether Rakuten states a sitewide event today, as read by events.py from Rakuten's public promotions page, with how
     many tracked stores are at 10% and 15% or more against the previous readings. Built from research/rakuten-events.csv
@@ -2887,8 +2904,14 @@ def sale_today_page():
     faq = ([("Is Rakuten having a sale today?", answer)] if lead else []) + [(f"Is there a Rakuten sale on {long(last)}?", (lead + s1) if lead else s1),("Is Rakuten having a double cash back or 15% cash back sale today?", f"{s1} {count_line}"),
            ("How many stores are at 10% cash back or more on Rakuten today?", s2 if today else count_line),
            ("When is the next Rakuten Big Give Week or double cash back sale?", next_line)]
+    # On a Triple Cash Back day, the stores and rates Rakuten listed are one press away, with the day that list was read.
+    tl = triple_list(last, head)
+    stores_html = (f'<p><strong>Which stores:</strong> <a href="{BASE}{tl[0]}">the stores in Rakuten\'s Triple Cash Back and each one\'s rate</a>, '
+                   f'read from Rakuten\'s promotions page on {long(tl[1])}.</p>' if tl else "")
+    stores_md = f"Which stores are in Rakuten's Triple Cash Back and each one's rate (read {long(tl[1])}): {SITE}{tl[0]}\n\n" if tl else ""
     body = f"""
 <div class="answer"><p class="eyebrow">The short answer</p><p>{esc(answer)}</p></div>
+{stores_html}
 <p class="scope">This page is about Rakuten in the US (rakuten.com cash back), read on {long(last)}. Rakuten Ichiba in Japan (rakuten.co.jp) runs its own sales, such as the Rakuten Super Sale; this site does not read those.</p>
 {announced}
 {mini_cta(["rakuten"])}
@@ -2926,7 +2949,7 @@ def sale_today_page():
         f"stores at 10% or more {cell(d, 0)}; at 15% or more {cell(d, 1)}." for d in days[:90])
     write(SALE_PATH + "index.md",
           f"# {title}\n\nSource: {SITE}{SALE_PATH}\nPromotions page read: {last}\nPublisher: {NAME} (independent; this page carries a disclosed referral link)\n\n"
-          f"{answer}\n\n{head_line} {peak_line}\n\n## Every day read\n\n{md_rows}\n\n{named_md}## Questions\n\n"
+          f"{answer}\n\n{stores_md}{head_line} {peak_line}\n\n## Every day read\n\n{md_rows}\n\n{named_md}## Questions\n\n"
           + "\n\n".join(f"**{q}**\n{a}" for q, a in faq) + "\n")
     return title, desc
 
