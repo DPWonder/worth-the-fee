@@ -1,12 +1,10 @@
-# Rakuten cash back on last-minute gifts, December 19, 2026: Teleflora 22%, Blue Apron 20%, flowers 15%
+# Rakuten cash back on last-minute gifts, December 20, 2026: Teleflora 22%, Blue Apron 20%, FTD 15%
 
 Source: https://itsworththefee.com/rakuten-cash-back-last-minute-gifts-december-2026/
 Facts checked: 2026-12-19
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-Headline rates in the reading of December 20, 2026: Teleflora 22%, Blue Apron 20%. The rest of this page is as checked on December 19, 2026.
-
-On the morning of December 19, 2026, the highest Rakuten rates on gifts that do not have to go through the mail were Teleflora at 22%, Blue Apron at 20% (first order only), FTD and ProFlowers at 15%, Omaha Steaks at 12% and Viator tours at 10%, while 1-800-Flowers, Edible Arrangements and Shari's Berries showed 2%. That afternoon Rakuten's promotions page was headed "Get Triple Cash Back on last-minute gifts": [the stores in it, read December 20](/rakuten-triple-cash-back-december-2026/). Several of the easiest last-minute gifts earn nothing under each store's own Rakuten terms: Viator gift vouchers, ProFlowers same-day Florist Express orders, and gift cards at HelloFresh, Hotels.com, StubHub and ProFlowers.
+In the reading of December 20, 2026, Rakuten's rates on gifts that do not have to go through the mail were Teleflora 22%, Blue Apron 20% (first order only), FTD 15%, ProFlowers 15%, Omaha Steaks 12% and Viator tours 10%, with 1-800-Flowers at 2%, Edible Arrangements at 2% and Shari's Berries at 2%. On December 19 and 20 Rakuten's promotions page was headed "Get Triple Cash Back on last-minute gifts": [the stores in it, read December 20](/rakuten-triple-cash-back-december-2026/). Several of the easiest last-minute gifts earn nothing under each store's own Rakuten terms: Viator gift vouchers, ProFlowers same-day Florist Express orders, and gift cards at HelloFresh, Hotels.com, StubHub and ProFlowers.
 
 This page is information, not financial advice. The button on this page is this site's own refer-a-friend link. If you join through it and qualify, the person who runs this site also gets a $50 bonus from Rakuten. The offer is for people who do not have a Rakuten account yet; it does nothing for existing members.
 

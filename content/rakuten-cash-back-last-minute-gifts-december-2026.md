@@ -1,13 +1,13 @@
 ---
-title: "Rakuten cash back on last-minute gifts, December 19, 2026: Teleflora 22%, Blue Apron 20%, flowers 15%"
+title: "Rakuten cash back on last-minute gifts, {{rates_read}}: Teleflora {{rate:Teleflora}}, Blue Apron {{rate:Blue Apron}}, FTD {{rate:FTD}}"
 slug: rakuten-cash-back-last-minute-gifts-december-2026
-description: "Read December 19, 2026: Teleflora 22%, Blue Apron 20%, FTD and ProFlowers 15%, Omaha Steaks 12%, Viator 10% on Rakuten, plus what each store's terms leave out."
+description: "Read {{rates_read}}: Teleflora {{rate:Teleflora}}, Blue Apron {{rate:Blue Apron}}, FTD {{rate:FTD}}, ProFlowers {{rate:ProFlowers}}, Viator {{rate:Viator}} on Rakuten, and what each store's terms leave out."
 topic: rakuten
 cta: rakuten
 checked: 2026-12-19
 ---
 
-On the morning of December 19, 2026, the highest Rakuten rates on gifts that do not have to go through the mail were Teleflora at 22%, Blue Apron at 20% (first order only), FTD and ProFlowers at 15%, Omaha Steaks at 12% and Viator tours at 10%, while 1-800-Flowers, Edible Arrangements and Shari's Berries showed 2%. That afternoon Rakuten's promotions page was headed "Get Triple Cash Back on last-minute gifts": [the stores in it, read December 20](/rakuten-triple-cash-back-december-2026/). Several of the easiest last-minute gifts earn nothing under each store's own Rakuten terms: Viator gift vouchers, ProFlowers same-day Florist Express orders, and gift cards at HelloFresh, Hotels.com, StubHub and ProFlowers.
+In the reading of {{rates_read}}, Rakuten's rates on gifts that do not have to go through the mail were Teleflora {{rate:Teleflora}}, Blue Apron {{rate:Blue Apron}} (first order only), FTD {{rate:FTD}}, ProFlowers {{rate:ProFlowers}}, Omaha Steaks {{rate:Omaha Steaks}} and Viator tours {{rate:Viator}}, with 1-800-Flowers at {{rate:1-800-Flowers}}, Edible Arrangements at {{rate:Edible Arrangements}} and Shari's Berries at {{rate:Shari's Berries}}. On December 19 and 20 Rakuten's promotions page was headed "Get Triple Cash Back on last-minute gifts": [the stores in it, read December 20](/rakuten-triple-cash-back-december-2026/). Several of the easiest last-minute gifts earn nothing under each store's own Rakuten terms: Viator gift vouchers, ProFlowers same-day Florist Express orders, and gift cards at HelloFresh, Hotels.com, StubHub and ProFlowers.
 
 This page is information, not financial advice. The button on this page is this site's own refer-a-friend link. If you join through it and qualify, the person who runs this site also gets a $50 bonus from Rakuten. The offer is for people who do not have a Rakuten account yet; it does nothing for existing members.
 

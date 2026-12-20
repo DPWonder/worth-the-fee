@@ -252,6 +252,8 @@ def multi_today(pg):
     checked = str(pg.get("checked") or "")
     if not re.fullmatch(r"\d{4}-\d\d-\d\d", checked) or checked >= RATE_DAY:
         return None
+    if date.fromisoformat(RATE_DAY).strftime("%B %-d, %Y") in pg["title"]:
+        return None   # the title already gives today's reading itself ({{rates_read}} and {{rate:Store}} tokens)
     text = pg["title"]   # the title only: a store named in passing in the description is not what the page is about
     found, used = [], text
     for name in sorted((n for n in RATE_HIST if len(n) >= 4 and RATE_DAY in RATE_HIST[n]), key=len, reverse=True):
