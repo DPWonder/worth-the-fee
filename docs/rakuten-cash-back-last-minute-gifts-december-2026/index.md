@@ -1,14 +1,14 @@
-# Rakuten cash back on last-minute gifts, December 11, 2026: Teleflora 22%, Blue Apron 20%, flowers 15%
+# Rakuten cash back on last-minute gifts, December 19, 2026: Teleflora 22%, Blue Apron 20%, flowers 15%
 
 Source: https://itsworththefee.com/rakuten-cash-back-last-minute-gifts-december-2026/
-Facts checked: 2026-12-11
+Facts checked: 2026-12-19
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On the morning of December 11, 2026, the highest Rakuten rates on gifts that do not have to go through the mail were Teleflora at 22%, Blue Apron at 20% (first order only), FTD and ProFlowers at 15%, Viator tours at 10% and Booking.com at up to 8%, while 1-800-Flowers, Edible Arrangements and Shari's Berries showed 2%. Several of the easiest last-minute gifts earn nothing under each store's own Rakuten terms: Viator gift vouchers, ProFlowers same-day Florist Express orders, and gift cards at HelloFresh, Hotels.com, StubHub and ProFlowers.
+On the morning of December 19, 2026, the highest Rakuten rates on gifts that do not have to go through the mail were Teleflora at 22%, Blue Apron at 20% (first order only), FTD and ProFlowers at 15%, Omaha Steaks at 12% and Viator tours at 10%, while 1-800-Flowers, Edible Arrangements and Shari's Berries showed 2%. That afternoon Rakuten's promotions page was headed "Get Triple Cash Back on last-minute gifts": [the 36 stores in it](/rakuten-triple-cash-back-december-2026/). Several of the easiest last-minute gifts earn nothing under each store's own Rakuten terms: Viator gift vouchers, ProFlowers same-day Florist Express orders, and gift cards at HelloFresh, Hotels.com, StubHub and ProFlowers.
 
 This page is information, not financial advice. The button on this page is this site's own refer-a-friend link. If you join through it and qualify, the person who runs this site also gets a $50 bonus from Rakuten. The offer is for people who do not have a Rakuten account yet; it does nothing for existing members.
 
-The rate on the store's Rakuten page when you click through is the one that counts; rates on this page are this site's own readings from the morning of December 11. Every store's rate today: [Rakuten cash back rates today, by store](/rakuten-cash-back-rates-today-by-store/). Is anything raised today: [Is Rakuten having a sale today?](/is-rakuten-having-a-sale-today/).
+The rate on the store's Rakuten page when you click through is the one that counts. The tables below are this site's readings from the morning of December 11; on December 19 the same stores read the same, except Booking.com (up to 6%), Vrbo (3%) and Hotels.com (up to 3%). Every store's rate today: [Rakuten cash back rates today, by store](/rakuten-cash-back-rates-today-by-store/). Is anything raised today: [Is Rakuten having a sale today?](/is-rakuten-having-a-sale-today/).
 
 ## The rates on December 11, 2026, and what each store's terms leave out
 
@@ -100,14 +100,14 @@ New to Rakuten and buying one of these gifts: what the $50 referral bonus asks a
 
 ## Quick answers
 
-**Which Rakuten store pays the most on flowers on December 11, 2026?**
+**Which Rakuten store pays the most on flowers on December 19, 2026?**
 Teleflora at 22%, then FTD and ProFlowers at 15% each; 1-800-Flowers showed 2%. Teleflora's sympathy flowers and luxury bouquets earn nothing.
 
 **Do Viator gift vouchers earn Rakuten cash back?**
-No. Viator's Rakuten terms, read December 2, 2026, say gift vouchers and purchases paid with them earn nothing; a tour booked for a date earns 10% (December 11) once it is completed.
+No. Viator's Rakuten terms, read December 2, 2026, say gift vouchers and purchases paid with them earn nothing; a tour booked for a date earns 10% (December 19) once it is completed.
 
 **Does a last-minute ProFlowers same-day order earn Rakuten cash back?**
-No. Same-day orders through ProFlowers' Florist Express service earn nothing under its Rakuten terms; other ProFlowers orders showed 15% on December 11.
+No. Same-day orders through ProFlowers' Florist Express service earn nothing under its Rakuten terms; other ProFlowers orders showed 15% on December 19.
 
 ## Sources
 
