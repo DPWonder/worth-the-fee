@@ -149,9 +149,9 @@ Whether Rakuten is running a double cash back or site-wide sale today, and which
 | [Sam's Club](/rakuten-sams-club-cash-back-how-it-works/) | 3% | Same |
 | [Samsung](/rakuten-samsung-cash-back-how-it-works/) | Up to 3% | Same |
 | [Skechers](/rakuten-skechers-cash-back-how-it-works/) | 3% | Same |
-| Tempur-Pedic | 3% | Same |
+| [Tempur-Pedic](/rakuten-tempur-pedic-cash-back-how-it-works/) | 3% | Same |
 | Teva | 3% | Same |
-| Ticketmaster | Up to 3% | Same |
+| [Ticketmaster](/rakuten-ticketmaster-cash-back-how-it-works/) | Up to 3% | Same |
 | Tire Rack | 3% | Same |
 | Travelocity | Up to 3% | Same |
 | Vince | 3% | Same |
@@ -174,7 +174,7 @@ Whether Rakuten is running a double cash back or site-wide sale today, and which
 | Samsonite | 2.5% | Same |
 | SanDisk | 2.5% | Same |
 | UNTUCKit | 2.5% | Same |
-| 1-800-Flowers | 2% | Same |
+| [1-800-Flowers](/rakuten-1-800-flowers-cash-back-how-it-works/) | 2% | Same |
 | Abercrombie & Fitch | 2% | Same |
 | Abt | 2% | Same |
 | [Academy Sports](/rakuten-academy-sports-cash-back-how-it-works/) | 2% | Same |

@@ -1,27 +1,28 @@
-# What is excluded from Rakuten cash back? Exclusions at 106 stores, read from Rakuten's own pages
+# What is excluded from Rakuten cash back? Exclusions at 109 stores, read from Rakuten's own pages
 
 Source: https://itsworththefee.com/rakuten-exclusions-by-store/
 Terms read through: 2026-12-11
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-This site has read the Terms & Exclusions on Rakuten's own page for 106 stores, the newest on December 11, 2026. 78 of 106 stores' terms read mention gift cards; 70 of 106 stores' terms read say a coupon code not listed on Rakuten voids or may void the cash back; 3 of 106 stores' terms read limit cash back to new customers or to a first order or enrollment; 8 of 106 stores' terms read say purchases made in a named app earn nothing.
+This site has read the Terms & Exclusions on Rakuten's own page for 109 stores, the newest on December 11, 2026. 78 of 109 stores' terms read mention gift cards; 72 of 109 stores' terms read say a coupon code not listed on Rakuten voids or may void the cash back; 3 of 109 stores' terms read limit cash back to new customers or to a first order or enrollment; 8 of 109 stores' terms read say purchases made in a named app earn nothing.
 
 This page is information, not financial advice. Each line is this site's plain-word restatement of the Terms & Exclusions on the store's Rakuten page on the day shown. Terms change, and the list on Rakuten's page when the shopping trip is activated is the one that applies.
 
 ## The most common exclusions
 
-- 78 of 106 stores' terms read mention gift cards.
-- 70 of 106 stores' terms read say a coupon code not listed on Rakuten voids or may void the cash back.
-- 3 of 106 stores' terms read limit cash back to new customers or to a first order or enrollment.
-- 8 of 106 stores' terms read say purchases made in a named app earn nothing.
+- 78 of 109 stores' terms read mention gift cards.
+- 72 of 109 stores' terms read say a coupon code not listed on Rakuten voids or may void the cash back.
+- 3 of 109 stores' terms read limit cash back to new customers or to a first order or enrollment.
+- 8 of 109 stores' terms read say purchases made in a named app earn nothing.
 
 ## Exclusions by store
 
-The 106 stores in alphabetical order, each with the day its terms were read and one line from them. A store name that is a link opens that store's page on this site, which carries the full list read.
+The 109 stores in alphabetical order, each with the day its terms were read and one line from them. A store name that is a link opens that store's page on this site, which carries the full list read.
 
 | Store | Read on | What earns nothing |
 |---|---|---|
 | 1-800 Contacts | Dec 2 | Glasses, eye exams, price-matched orders and the part covered by insurance earn nothing. |
+| 1-800-Flowers | Dec 11 | Popcorn, cookie and wine-list cards, add-ons, anything with alcohol and orders of $900 or more earn nothing. |
 | 1-800-PetMeds | Dec 2 | Prescription items earn nothing, and autoship orders earn on the first order only. |
 | Adidas | Dec 2 | Named collaborations such as Y-3 and Bad Bunny, gift cards and Confirmed app purchases earn nothing. |
 | AliExpress | Dec 2 | Bulk, wholesale and reseller orders and gift cards earn nothing. |
@@ -116,6 +117,8 @@ The 106 stores in alphabetical order, each with the day its terms were read and 
 | Sunglass Hut | Dec 3 | Several Meta smart glasses models, gift cards and employee-discount orders earn nothing. |
 | Tarte | Dec 3 | Gift cards and orders of 6 or more of one item earn nothing. |
 | Teleflora | Dec 2 | Funeral and sympathy flowers earn nothing, and coupon codes are not allowed with cash back. |
+| Tempur-Pedic | Dec 8 | A coupon code not listed on Rakuten may void the cash back, which posts after a few days. |
+| Ticketmaster | Dec 11 | Presales, the first 24 hours of an on-sale, add-ons and season tickets earn nothing, and only one purchase a month counts. |
 | Timberland | Dec 4 | Gift cards and anything paid for with a gift card earn nothing. |
 | Torrid | Dec 4 | Gift packaging, donations, gift cards and anything paid with a gift card earn nothing. |
 | Tory Burch | Dec 4 | Gift cards, face masks and bulk orders earn nothing. |
@@ -130,11 +133,11 @@ The 106 stores in alphabetical order, each with the day its terms were read and 
 
 ## Do gift cards earn Rakuten cash back?
 
-It depends on the store, and the store's page on Rakuten states it under Terms & Exclusions. As of December 11, 2026, 78 of 106 stores' terms read mention gift cards.
+It depends on the store, and the store's page on Rakuten states it under Terms & Exclusions. As of December 11, 2026, 78 of 109 stores' terms read mention gift cards.
 
 ## Does using a coupon code void Rakuten cash back?
 
-It depends on the store, and the store's page on Rakuten states it under Terms & Exclusions. As of December 11, 2026, 70 of 106 stores' terms read say a coupon code not listed on Rakuten voids or may void the cash back.
+It depends on the store, and the store's page on Rakuten states it under Terms & Exclusions. As of December 11, 2026, 72 of 109 stores' terms read say a coupon code not listed on Rakuten voids or may void the cash back.
 
 ## Where does Rakuten list a store's exclusions?
 
