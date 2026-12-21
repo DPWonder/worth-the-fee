@@ -80,6 +80,12 @@ def main():
             w.writerow(COLS)
             w.writerows(first.values())
         print(f"release_terms.py: queue started with {len(first)} stores from the held files")
+    # Owner 2026-12-21: stopped. In the 28 days to Dec 19 ChatGPT sent 113 visits to store pages: 106 to 34 pages written by hand, 5 to
+    # the 85 this script and its template made. Another copy of the template brings nobody; the day's places go to pages holding a fact
+    # nobody else has in one place. Undo: delete research/private/store-pages-stopped.txt.
+    if (PRIV / "store-pages-stopped.txt").exists():
+        print("release_terms.py: no new store pages (stopped 2026-12-21, see research/private/store-pages-stopped.txt)")
+        return
     queue = rows_of(QUEUE)
     if not queue:
         print("release_terms.py: the queue is empty (the morning run adds three stores a day)")

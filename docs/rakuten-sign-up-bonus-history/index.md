@@ -4,7 +4,7 @@ Source: https://itsworththefee.com/rakuten-sign-up-bonus-history/
 Facts checked: 2026-12-21
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-Yes. $50 is the highest new-member bonus in this record, which goes back to May 2020: $30 offers in 2020 and 2021, nine spells at $40 from May 2021 to April 2025, and $50 since September 2025. Read on December 21, 2026, a new member who joins through a member's link gets $50 after $50 of qualifying purchases within 90 days, and has to join by 11:59 PM Pacific time on December 31, 2026.
+Yes. $50 is the highest referral bonus for a new member in this record, which goes back to May 2020: $30 offers in 2020 and 2021, nine spells at $40 from May 2021 to April 2025, and $50 since September 2025. Read on December 21, 2026, a new member who joins through a member's link gets $50 after $50 of qualifying purchases within 90 days, and has to join by 11:59 PM Pacific time on December 31, 2026.
 
 This page is information, not financial advice. The button on this page is this site's own Rakuten refer-a-friend link. If you join through it and qualify, the person who runs this site also gets a bonus from Rakuten.
 

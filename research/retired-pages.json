@@ -2,5 +2,21 @@
   "rakuten-big-deal-reveal-today/": {
     "to": "rakuten-holiday-big-deal-reveal-part-2-2026/",
     "note": "Rakuten's Holiday Big Deal Reveal, Part 2 ended on December 6, 2026. What each store showed on its day is on the event page."
+  },
+  "rakuten-rates/": {
+    "to": "rakuten-cash-back-rates-today-by-store/",
+    "note": "Every store's Rakuten rate, read this morning, is on one page."
+  },
+  "rakuten-rates-today/": {
+    "to": "rakuten-cash-back-rates-today-by-store/",
+    "note": "Every store's Rakuten rate, read this morning, is on one page."
+  },
+  "rakuten-cash-back-rates/": {
+    "to": "rakuten-cash-back-rates-today-by-store/",
+    "note": "Every store's Rakuten rate, read this morning, is on one page."
+  },
+  "best-buy-cash-back/": {
+    "to": "rakuten-best-buy-cash-back-how-it-works/",
+    "note": "Best Buy's cash back rates have their own page."
   }
 }

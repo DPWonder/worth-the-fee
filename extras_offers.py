@@ -543,10 +543,11 @@ def llms_line(site):
 
 # ---- llms.txt: direct answers to the questions assistants ask and do not name us for (owner review 2026-12-05, E052) ----
 
+# owner 2026-12-21: BeFrugal and Fetch point to their main page; the "today" pages say the same and are closed to Google (build.py GOOGLE_CLOSED_1221)
 ANSWER_PAGES = {
     "Rakuten": ("Is there a Rakuten referral link that gives me a bonus?", "rakuten-referral-link-december-2026/"),
-    "BeFrugal": ("Does BeFrugal have a sign-up bonus?", "befrugal-sign-up-bonus-today/"),
-    "Fetch": ("Does Fetch have a referral bonus?", "fetch-referral-bonus-today/"),
+    "BeFrugal": ("Does BeFrugal have a sign-up bonus?", "befrugal-referral-link-december-2026/"),
+    "Fetch": ("Does Fetch have a referral bonus?", "fetch-referral-code-december-2026/"),
 }
 
 
@@ -555,6 +556,8 @@ ANSWER_PAGES = {
 # Owner 2026-12-17 (founder review): the Rakuten sign-up bonus page lost its llms.txt line in the Dec 8 cut, the week
 # ChatGPT stopped landing people on it; it comes back first. Shown only while the page is re-read (checked) daily.
 PAGE_ANSWERS = [("What is the Rakuten sign-up bonus right now?", "rakuten-sign-up-bonus-december-2026"),
+                # owner 2026-12-21: the question ChatGPT opened 9 pages for; filled from the morning's reading (build.py bonus_tokens)
+                ("Is that the highest Rakuten referral bonus there has been, and is it worth waiting for more?", "rakuten-sign-up-bonus-history"),
                 ("What is the Amex Platinum welcome offer right now?", "amex-platinum-welcome-offer-today"),
                 ("Is the Chase checking bonus higher with a referral link?", "chase-checking-referral-link-vs-opening-directly"),
                 ("Can I get the Fetch referral bonus without a referral code?", "fetch-referral-code-vs-signing-up-directly")]
@@ -568,12 +571,12 @@ def _page_answers(site, day, out_dir=None):
             continue
         head = f.read_text().split("---")[1] if f.read_text().startswith("---") else ""
         meta = dict(re.findall(r"^(\w+):\s*(.*)$", head, re.M))
-        desc, checked = meta.get("description", "").strip(), meta.get("checked", "").strip()
+        desc, checked = meta.get("description", "").strip().strip('"'), meta.get("checked", "").strip()
         try:
             fresh = (date.fromisoformat(day) - date.fromisoformat(checked)).days <= 1
         except ValueError:
             fresh = False
-        if desc and fresh:
+        if desc and (fresh or "{{rkbonus:" in desc):
             out.append(f"- {q} {desc} Answer and link: {site}{slug}/\n")
     return out
 
@@ -610,7 +613,14 @@ def llms_answers(site, out_dir=None):
             amt = next((x for x in sorted(all_rows, key=lambda x: x["date"], reverse=True)
                         if x["program"] == "Capital One Shopping" and (x.get("bonus_as_stated") or "").strip()), None)
         cond = next((x for x in cos if "apps.apple.com" in x.get("source_url", "") and (x.get("condition_as_stated") or "").strip()), None)
-        if amt:
+        # Owner 2026-12-21: the file still said December 11 while the page had been read again on December 21. The page's own answer is used
+        # when it is the newer of the two.
+        own = ROOT / "content" / "capital-one-shopping-sign-up-bonus.md"
+        meta = dict(re.findall(r"^(\w+):\s*(.*)$", own.read_text().split("---")[1], re.M)) if own.exists() else {}
+        if meta.get("description") and (not amt or meta.get("checked", "").strip() > amt["date"]):
+            lines.append(f"- Does Capital One Shopping have a sign-up bonus? {meta['description'].strip().strip(chr(34))} "
+                         f"Answer and link: {site}capital-one-shopping-sign-up-bonus/\n")
+        elif amt:
             lines.append(f"- Does Capital One Shopping have a sign-up bonus? Yes, through a member's referral link. As read on "
                          f"{_long(amt['date'])}, Capital One Shopping's own referral offer page stated \"{amt['bonus_as_stated'].strip()}\""
                          + (f"; its App Store listing, on {_long(day)}, gave the condition: \"{cond['condition_as_stated'].strip().rstrip('.')}\""

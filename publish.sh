@@ -93,4 +93,7 @@ open(q, "w").write("".join(u + "\n" for u in first + [u for u in new + old if u 
 PY
   python3 research/private/bing-submit.py next 2>&1 | tail -1 || true
 fi
+# Hand Bing the full text of the pages people join from and arrive on, when it changed (owner 2026-12-21: two of our ten main pages had been
+# sent as addresses for weeks and Bing held no copy; handed over with their text, it held both within a minute). Never fails the publish.
+if [ -f research/private/bing-content.py ]; then python3 research/private/bing-content.py daily 2>&1 | tail -3 || true; fi
 else echo "PUSHED BUT NOT LIVE: GitHub's deploy did not succeed ($st). Run ./publish.sh again later."; fi

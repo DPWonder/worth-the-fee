@@ -1,14 +1,17 @@
 """Daily visibility probe: where does this site show for the questions people ask?
 
-Bing is where ChatGPT and Copilot look pages up; Brave is where Claude does. For each question in
-research/private/probe-queries.txt (one per line, # for notes) this reads the first page of results on both
-and writes the position of the first itsworththefee.com result (0 = not shown) to research/private/probe.csv,
-one row per engine and question per day. It prints a one-line summary per engine and, against the last
-reading, which questions were won and which were lost.
+Bing is where ChatGPT and Copilot look pages up. For each question in research/private/probe-queries.txt (one per line,
+# for notes) this writes our average position in Bing's own report for site owners (Webmaster API, newest week) to
+research/private/probe.csv, one row per question per day, blank when Bing's report does not name the question.
+
+Owner 2026-12-21: no scripted searches any more. This script used to open bing.com/search for 64 questions and
+search.brave.com/search for 5 a day; both sites' robots.txt bar automated visits to those pages (read that day). Whether
+Claude finds a page is checked with Claude's own web search instead (RUNBOOK, "Which pages each search holds").
+SCRIPTED_SEARCH stays False; the old readers are kept only so the past rows can be understood.
 
 Run:  .venv/bin/python aeo_probe.py          (skips if today is already recorded)
       .venv/bin/python aeo_probe.py --force  (reads again)
-Read only: it only fetches public result pages, slowly (a few seconds between requests).
+Read only: one request to Bing's own API with the project's key.
 """
 import csv, html, random, re, sys, time, urllib.error, urllib.parse, urllib.request
 from datetime import date
@@ -19,6 +22,7 @@ PRIV = ROOT / "research" / "private"
 QUERIES = PRIV / "probe-queries.txt"
 OUT = PRIV / "probe.csv"
 SITE = "itsworththefee.com"
+SCRIPTED_SEARCH = False   # owner 2026-12-21: bing.com/search and search.brave.com/search bar automated visits; do not turn on
 UA = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"
 SKIP = ("bing.com", "microsoft.com", "brave.com", "bravesoftware", "imgs.search", "cdn.search", "w3.org", "schema.org")
 
@@ -199,10 +203,11 @@ def main():
     new, brave_fails = [], 0
     start = date.today().toordinal() * BRAVE_MAX % max(1, len(qs))  # a different 5 questions each day
     brave_today = {qs[(start + k) % len(qs)] for k in range(min(BRAVE_MAX, len(qs)))}
-    bing_ok = bing_sees_us(ctrl)
+    bing_ok = bing_sees_us(ctrl) if SCRIPTED_SEARCH else False
     api, api_week = {}, ""
     if not bing_ok:
-        print("bing: BLIND (control questions " + "; ".join(ctrl) + " not shown after 3 tries); Bing rows left blank, not 0")
+        if SCRIPTED_SEARCH:
+            print("bing: BLIND (control questions " + "; ".join(ctrl) + " not shown after 3 tries); Bing rows left blank, not 0")
         api, api_week, tot = bing_api_week()
         if api_week:
             print(f"bing api (week of {api_week}): shown for {tot['queries']} queries, {tot['impressions']} impressions, "
@@ -212,9 +217,11 @@ def main():
         for name, fn in (("bing", bing), ("brave", brave)):
             if name == "bing" and not bing_ok and q.lower() in api:
                 new.append({"date": today, "engine": name, "query": q, "position": round(api[q.lower()]),
-                            "url": f"bing api: avg position, week of {api_week} (browser blind)"}); continue
+                            "url": f"bing api: avg position, week of {api_week}"}); continue
             if name == "bing" and not bing_ok:
-                new.append({"date": today, "engine": name, "query": q, "position": "", "url": "unreadable: bing blind (controls not shown)"}); continue
+                new.append({"date": today, "engine": name, "query": q, "position": "", "url": "not in Bing's own report this week" if not SCRIPTED_SEARCH else "unreadable: bing blind (controls not shown)"}); continue
+            if name == "brave" and not SCRIPTED_SEARCH:
+                continue   # no Brave rows: its results page is not for scripts
             if name == "brave" and q not in brave_today:
                 new.append({"date": today, "engine": name, "query": q, "position": "", "url": "not asked today (5 a day, rotating)"}); continue
             if name == "brave" and brave_fails >= 1:  # one 429 and Brave is refusing for the rest of the run
@@ -255,7 +262,7 @@ def main():
         w = csv.DictWriter(f, ["date", "engine", "query", "position", "url"]); w.writeheader(); w.writerows(rows)
     prev_day = max((r["date"] for r in rows if r["date"] < today), default=None)
     prev = {(r["engine"], r["query"]): r["position"] for r in rows if r["date"] == prev_day}
-    for eng in ("bing", "brave"):
+    for eng in ("bing", "brave") if SCRIPTED_SEARCH else ("bing",):
         mine = [r for r in new if r["engine"] == eng]
         read = [r for r in mine if r["position"] != ""]
         shown = [r for r in read if int(r["position"]) > 0]

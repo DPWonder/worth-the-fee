@@ -1,0 +1,78 @@
+"""Which pages Google is shown, decided by one rule from three readings (research/google-keep.txt; build.py does the rest).
+
+A page stays open to Google when any of these is true:
+  1. a person opened it in the last 28 days (Google Analytics). A page made from a template needs 3 openings to come in; one keeps it in.
+  2. Google itself holds it (Search Console, "Indexed pages"): never hide a page Google chose to keep.
+  3. Google showed it 50 times or more in 28 days (Search Console, "Performance").
+  4. an assistant named it in our own readings.
+Joining pages, hubs, trust pages, protected pages and pages under a week old are open whatever this list says (build.py).
+
+Why (owner, 2026-12-21): the list had stood still since Dec 10, and the trim built on it looked at our visitors only, so it had closed pages
+Google holds and pages Google often shows. The three readings are private files the numbers run saves on Mondays:
+research/private/ga-pages-28d.csv, google-held.csv, google-shown-28d.csv.
+
+Run:  .venv/bin/python refresh_keep.py          prints what would open and close
+      .venv/bin/python refresh_keep.py --write  writes research/google-keep.txt
+Undo: git checkout research/google-keep.txt (or git revert the day's commit).
+"""
+import csv, glob, os, re, sys
+from datetime import date
+from pathlib import Path
+
+ROOT = Path(__file__).parent
+PRIV = ROOT / "research" / "private"
+KEEP = ROOT / "research" / "google-keep.txt"
+SHOWN_MIN, TEMPLATE_MIN = 50, 3
+
+
+def rows(name):
+    f = PRIV / name
+    return list(csv.DictReader(open(f))) if f.exists() else []
+
+
+def template(s):
+    """Pages a script writes from one pattern: BeFrugal and "which site pays most" pages, and the generated store pages."""
+    if re.match(r"befrugal-.+-cash-back-today$|which-cash-back-site-pays-(the-)?most-at-", s):
+        return True
+    return s.endswith("-cash-back-how-it-works") and not (ROOT / "content" / f"{s}.md").exists()
+
+
+def named():
+    out = set()
+    for f in glob.glob(str(PRIV / "ai-answers" / "**" / "*"), recursive=True) + [str(PRIV / "ai_detail.csv")]:
+        if os.path.isfile(f):
+            out |= set(re.findall(r"itsworththefee\.com/([a-z0-9\-]+)/", open(f, errors="ignore").read()))
+    return out
+
+
+def main():
+    ga, held, shown = rows("ga-pages-28d.csv"), rows("google-held.csv"), rows("google-shown-28d.csv")
+    if len(ga) < 40 or len(held) < 5:
+        print("refresh_keep.py: a reading is missing or too short to trust; the list stays as it is."); return 1
+    old = {l.strip().strip("/") for l in KEEP.read_text().splitlines() if l.strip() and not l.startswith("#")}
+    exists = lambda s: (ROOT / "content" / f"{s}.md").exists() or (ROOT / "docs" / s / "index.html").exists()
+    why = {}
+    for r in ga:
+        if int(r["views"]) >= (TEMPLATE_MIN if template(r["page"]) and r["page"] not in old else 1):
+            why[r["page"]] = f"opened {r['views']}x"
+    for r in shown:
+        if int(r["impressions"]) >= SHOWN_MIN:
+            why.setdefault(r["page"], f"shown {r['impressions']}x")
+    for r in held:
+        why.setdefault(r["page"], "Google holds it")
+    for s in named() & old:   # an assistant's mention keeps a page, it does not open one
+        why.setdefault(s, "named by an assistant")
+    new = {s for s in why if s != "HOME" and exists(s)}
+    print(f"google-keep: {len(old)} before, {len(new)} now; opened {len(new - old)}, taken out {len(old - new)}")
+    print("  in :", ", ".join(f"{s} ({why[s]})" for s in sorted(new - old)))
+    print("  out:", ", ".join(sorted(old - new)))
+    if "--write" in sys.argv:
+        KEEP.write_text(f"# Pages open to Google, written by refresh_keep.py on {date.today()} from readings of {ga[0]['read']}: opened by a person in 28 days\n"
+                        f"# ({ga[0]['from']} to {ga[0]['to']}; 3 openings to let a template page in), held by Google, shown {SHOWN_MIN}+ times in 28 days, or named by an assistant.\n"
+                        "# build.py adds joining pages, hubs, trust pages, protected pages and pages under 7 days old. Do not edit by hand: run the script.\n"
+                        + "\n".join(sorted(new)) + "\n")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

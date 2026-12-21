@@ -406,8 +406,8 @@ def bonus_tokens(text, where=""):
             "now": now, "spend": cur[4], "window": window.group(1) if window else "90 days", "day": long(last),
             "by": f", and has to join by {ends.replace(' PT ', ' Pacific time on ')}" if said(ends) >= last else "",
             "yes": "Yes" if high else "No",
-            "short": f"{now} is the highest on record" if high else f"{now} now, {money(top)} at its highest",
-            "open": (f"Yes. {now} is the highest new-member bonus in this record, which goes back to May 2020: $30 offers in 2020 and 2021, "
+            "short": f"{now} is the highest referral bonus on record" if high else f"{now} now, {money(top)} at its highest",
+            "open": (f"Yes. {now} is the highest referral bonus for a new member in this record, which goes back to May 2020: $30 offers in 2020 and 2021, "
                      f"{word(n40)} spells at $40 from May 2021 to April 2025, "
                      + (f"and $50 since September 2025." if now == "$50" else f"$50 from September 2025, and {now} since {long(cur[1])}.") if high else
                      f"No. {now} is not the highest: a new member got {money(top)} through a member's link "
@@ -2987,6 +2987,16 @@ except Exception:
 def google_keep(slug):
     s = slug.strip("/")
     return GOOGLE_KEEP is None or s in GOOGLE_KEEP or s in PROTECTED_SLUGS
+# Owner 2026-12-21 (Dom's order for every project, passed on by the operator: prune thin pages Google does not index): every page with
+# "referral" or "sign-up-bonus" in its address was let off the 28-day test below, so these near-copies stayed open to Google. Nobody
+# opened them from Nov 23 to Dec 20 (Google Analytics, any view), no assistant named them in our readings, and Google showed each under
+# 10 times. Closed to Google only: Bing, ChatGPT and the others still read them, and no page is deleted. One main page per program stays
+# open. Undo: empty this set.
+GOOGLE_CLOSED_1221 = set("""befrugal-referral-link-vs-signing-up-directly befrugal-sign-up-bonus-how-it-works befrugal-sign-up-bonus-today
+can-you-add-a-rakuten-referral-after-signing-up capital-one-shopping-referral-bonus-not-showing chase-checking-referral-link-vs-opening-directly
+chase-sapphire-reserve-credits-real-value does-fetch-have-a-sign-up-bonus fetch-referral-bonus-today fetch-referral-code-how-it-works
+fetch-referral-code-vs-signing-up-directly hawaii-trip-which-card-pays-for-itself hyatt-hotels-hawaii-points-cost
+rakuten-referral-bonus-not-showing-ineligible rakuten-referral-link-vs-signing-up-directly rakuten-sign-up-bonus-without-the-extension""".split())
 GOOGLE_DROP_E022 = {"rakuten-" + s + "-cash-back-how-it-works" for s in (
     "1-800-contacts", "1-800-petmeds", "aliexpress", "backcountry", "blue-apron", "bluemercury", "bobbi-brown", "brilliant-earth", "cabelas", "casper", "champs-sports", "clinique", "crate-and-barrel", "dermstore", "e-l-f-cosmetics", "estee-lauder", "eyebuydirect", "glossier", "golf-galaxy", "grubhub", "hey-dude", "hoka", "hollister", "iherb", "jd-sports")}
 
@@ -3641,24 +3651,47 @@ CC_BY = "https://creativecommons.org/licenses/by/4.0/"
 CREDIT = f"{NAME} ({DOMAIN})"
 LASTMOD_FILE = ROOT / "research" / "static-lastmod.json"
 RATES_TODAY = "rakuten-cash-back-rates-today-by-store/"
-LLMS_CORE = ["rakuten-referral-link-december-2026", "capital-one-shopping-referral-link-december-2026",
-             "amex-platinum-referral-link-december-2026", "chase-sapphire-preferred-referral-link-december-2026",
-             # owner 2026-12-21: the other cards our own links reach; ChatGPT's model named the Gold and Blue Cash pages that day
-             "amex-gold-referral-link-december-2026", "amex-blue-cash-referral-link-december-2026",
-             "chase-sapphire-reserve-referral-link-december-2026", "chase-checking-referral-link-december-2026",
-             "befrugal-referral-link-december-2026", "fetch-referral-code-december-2026",
-             "cash-back-sign-up-bonuses-compared", "how-does-rakuten-work-step-by-step", "rakuten-50-bonus-how-it-works", "is-rakuten-legit-how-it-makes-money",
-             # owner 2026-12-21: the last day to join (re-dated each morning through Dec 31) and the daily BeFrugal count
-             "when-does-the-rakuten-50-bonus-offer-end", "befrugal-vs-rakuten",
-             "when-do-rakuten-cash-back-rates-change", "rakuten-vs-topcashback", "rakuten-amex-points-worth-more-than-cash",
-             "rakuten-stack-with-credit-card-rewards", "how-does-topcashback-work-step-by-step",
-             "topcashback-highest-cash-back-guarantee", "chase-sapphire-referral-vs-public-offer",
-             "chase-sapphire-bonus-eligibility-2026", "chase-sapphire-welcome-bonus-spending-requirement",
-             "chase-5-24-rule-explained", "sapphire-preferred-vs-reserve-light-traveler",
-             "chase-sapphire-preferred-one-trip-a-year", "chase-sapphire-reserve-credits-real-value",
-             "amex-platinum-credits-real-value", "amex-platinum-referral-vs-public-offer",
-             "amex-platinum-worth-it-occasional-flyer", "amex-platinum-vs-chase-sapphire-reserve",
-             "amex-gold-card-worth-the-fee", "amex-points-vs-chase-points-which-are-worth-more"]
+LLMS_CORE = [  # owner 2026-12-21: cut from 36 to 20. Kept: joining a program we refer to, and pages ChatGPT sent people to in the last 30 days
+             "rakuten-referral-link-december-2026", "rakuten-sign-up-bonus-history", "when-does-the-rakuten-50-bonus-offer-end",
+             "rakuten-50-bonus-how-it-works", "how-long-does-the-rakuten-50-bonus-take-to-arrive", "cash-back-sign-up-bonuses-compared",
+             "capital-one-shopping-referral-link-december-2026", "befrugal-vs-rakuten", "befrugal-referral-link-december-2026",
+             "does-topcashback-have-a-sign-up-bonus", "fetch-referral-code-december-2026",
+             # the cards our own links reach; ChatGPT's model named the Gold and Blue Cash pages on 12-21
+             "amex-platinum-referral-link-december-2026", "amex-gold-referral-link-december-2026", "amex-blue-cash-referral-link-december-2026",
+             "chase-sapphire-preferred-referral-link-december-2026", "chase-sapphire-reserve-referral-link-december-2026",
+             "chase-checking-referral-link-december-2026",
+             "how-does-rakuten-work-step-by-step", "rakuten-gift-cards-cash-back", "rakuten-stack-with-credit-card-rewards"]
+
+
+# Owner 2026-12-21 (Dom's order for every project: "keep AI summary files tight and accurate"): llms.txt had grown to 28 KB and 107 lines,
+# half of them a line per kind of store or per page nobody opened. It keeps the direct answers, the referral links, the live pages people
+# and assistants use and the main guides; every other line moves to the page index at the top of llms-full.txt, so nothing is lost.
+# Undo: LLMS_TIGHT = False.
+LLMS_TIGHT = True
+LLMS_LIVE = ["rakuten-cash-back-rates-today-by-store", "rakuten-rate-history", "rakuten-cash-back-rate-changes-today",
+             "rakuten-stores-at-highest-rate-today", "rakuten-stores-at-10-percent-cash-back-today", "rakuten-stores-at-15-percent-cash-back-today",
+             "is-rakuten-having-a-sale-today", "how-long-has-each-rakuten-rate-lasted", "rakuten-vs-befrugal-rates-today",
+             "which-cash-back-site-pays-most-today", "rakuten-exclusions-by-store", "chase-sapphire-bonus-today", "data/latest.json", "data"]
+
+
+def tighten_llms(text, cats):
+    """(the short file, the lines that left it). Works on the finished text, so each line still comes from its own page's reading."""
+    if not LLMS_TIGHT or "## Live daily data" not in text or "## Core guides and tools" not in text:
+        return text, ""
+    top, rest = text.split("## Live daily data", 1)
+    live, core = rest.split("## Core guides and tools", 1)
+    head, lines = [], []
+    for l in live.splitlines():
+        (lines if l.startswith("- ") else head).append(l)
+    at = lambda l: (re.search(r"\]\(" + re.escape(SITE) + r"([^)]*?)/?\)", l) or [0, ""])[1]
+    by = {at(l): l for l in lines if at(l)}
+    kept = [re.sub(r" Readings as CSV: \S+$", "", by[k]) for k in LLMS_LIVE if k in by]
+    kinds = {c[2].strip("/"): re.sub(r"^rakuten-|-cash-back-today$", "", c[2].strip("/")).replace("-", " ") for c in cats}
+    if kinds:
+        kept.insert(len(kept) - 2, "- Rakuten rates today by kind of store: " + ", ".join(f"[{n}]({SITE}{p}/)" for p, n in kinds.items()))
+    gone = [l for l in lines if at(l) and at(l) not in LLMS_LIVE]
+    intro = "\n".join(h for h in head if h.strip())
+    return (top + "## Live daily data\n\n" + intro + "\n\n" + "\n".join(kept) + "\n\n## Core guides and tools" + core), "\n".join(gone) + ("\n" if gone else "")
 
 
 def make_logo():
@@ -4549,6 +4582,8 @@ b.addEventListener('click',function(){{try{{localStorage.setItem('wtf_noga','1')
     _hubs = {"", "offers", "fee-calculator", "about", "how-we-check-facts", "disclosure", "privacy", "cookies", "contact", "ai-facts", "data"} | {t["slug"] for t in TOPICS.values()}
     def _worth(u):
         s = u.strip("/")
+        if s in GOOGLE_CLOSED_1221 and s not in PROTECTED_SLUGS:
+            return False
         return (google_keep(s) or s in _hubs or s in _new7
                 or re.search(r"referral|vs-public|vs-signing-up|sign-up-bonus|welcome-offer", s) is not None)
     # Dom 12-07 ("unhide the store pages from Google now"): every open page is listed again, so Google and IndexNow learn of them today.
@@ -4565,6 +4600,11 @@ b.addEventListener('click',function(){{try{{localStorage.setItem('wtf_noga','1')
                 t = f.read_text()
                 if GOOGLE_NOINDEX not in t:
                     f.write_text(t.replace("<head>", "<head>" + GOOGLE_NOINDEX, 1))
+        # owner 2026-12-21: the Dec 10 trim closed pages Google was holding, and nothing said so for eleven days
+        _held = ROOT / "research" / "private" / "google-held.csv"
+        if _held.exists():
+            _shut = [r["page"] for r in csv.DictReader(open(_held)) if r["page"] != "HOME" and (OUT / r["page"] / "index.html").exists() and not _worth(r["page"])]
+            print("WARNING: Google holds these pages and the build closes them to it: " + ", ".join(_shut) if _shut else "pages Google holds: all open to it")
     urls = [(u, d) for u, d in urls if _worth(u)]
     sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(
         f"<url><loc>{SITE}{u}</loc><lastmod>{d}</lastmod></url>\n" for u, d in urls) + "</urlset>\n"
@@ -4580,7 +4620,7 @@ b.addEventListener('click',function(){{try{{localStorage.setItem('wtf_noga','1')
     llms = (f"# {NAME}\n\n> {TAGLINE} Each page answers one question in its first two sentences, cites its sources and "
             f"gives the date it was checked. Referral links are disclosed: buttons, and on some pages the rates in a table, are this site's own refer-a-friend links, marked sponsored.\n\n"
             f"Every page has a Markdown copy at its URL plus index.md. Readings are free to quote (CC BY 4.0); credit as: Source: {CREDIT}\n\n"
-            + extras_data.llms_facts_line(SITE, NAME) + _with_hilo(extras_offers.llms_answers(SITE, OUT)) +
+            + extras_data.llms_facts_line(SITE, NAME) + _with_hilo(live_tokens(extras_offers.llms_answers(SITE, OUT), "llms.txt")) +
             f"## Live daily data\n\nRead once a day at about 5 AM Pacific and rebuilt after every reading. Newest store reading: {newest_day}.\n\n")
     if card:
         llms += f"- [{card[0]}]({SITE}{CARD_PATH}): {card[1]} Readings as CSV: {SITE}data/card-offers.csv\n"
@@ -4641,6 +4681,8 @@ b.addEventListener('click',function(){{try{{localStorage.setItem('wtf_noga','1')
                 continue
             catalog += (f'- [{p["title"]}]({SITE}{p["slug"]}/): ' + f'{page_summary(p)}\n')
     catalog += "".join(f"- [{r[0]}]({SITE}{sl}/): {r[1]}\n" for _, sl, r in stores)
+    llms, moved_down = tighten_llms(llms, cats)
+    catalog += moved_down
     llms += (f"## Optional\n\n- [Every other page, one line each with today's figure, then the full text of every page]"
              f"({SITE}llms-full.txt): {catalog.count(chr(10))} more pages (store rates, card offers, referral rules).\n")
     if len(llms.encode()) > 30000:
