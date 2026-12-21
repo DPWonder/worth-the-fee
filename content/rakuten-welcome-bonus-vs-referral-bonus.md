@@ -51,7 +51,7 @@ Neither bonus is instant. The store must confirm the purchase first, and the bon
 
 Rakuten's pages did not all show the same welcome offer on December 3, 2026. Store pages such as Best Buy's said $10. The home page description offered an extra 10% cash back for new members and named no fixed dollar bonus. Text built into the same pages also carried a line about a $20 welcome bonus after $25 of purchases. Rakuten's separate boost bonus terms describe the 10% version: the general Boost Bonus terms set seven days and a cap, and the Welcome Boost Bonus terms (updated December 4, read December 7, 2026) set that cap at $50 in total and limit the boost to stores where it is advertised.
 
-Referral amounts move too. The referral page showed $50 after $50, and its sharing text also carried a $30 after $30 message. Rakuten's referral FAQ says the new member gets "the bonus that was available on day of sign up."
+Referral amounts move too: [every dated amount since 2020](/rakuten-sign-up-bonus-history/) shows $30, then $40, then $50. The referral page showed $50 after $50, and its sharing text also carried a $30 after $30 message. Rakuten's referral FAQ says the new member gets "the bonus that was available on day of sign up."
 
 ## Can you get both?
 

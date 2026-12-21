@@ -37,6 +37,11 @@ EMAIL = f"hello@{DOMAIN}"
 TAGLINE = "Straight answers on whether a travel card or program is worth it for you."
 INDEXNOW_KEY = "7c1e5b0a9d4f4e3aa6b2c8d91f0e4a57"
 ANALYTICS = (ROOT / "analytics.html").read_text() if (ROOT / "analytics.html").exists() else ""
+# Owner 2026-12-21: from Dec 14 the operators' checker opened the home page every 4 hours and Google Analytics counted it as 6 new,
+# engaged visitors a day, so the count of real people looked steady while it fell. An automated browser is not a visitor: it is left
+# out of the count on every ordinary page. The /go/ pages keep the block exactly as it was.
+_GPC = "if(navigator.globalPrivacyControl)off=true;"
+PAGE_ANALYTICS = ANALYTICS.replace(_GPC, _GPC + "\nif(navigator.webdriver||/FleetQA|HeadlessChrome/.test(navigator.userAgent))off=true;")
 VERIFY = (ROOT / "verify.html").read_text() if (ROOT / "verify.html").exists() else ""
 
 LINKS = json.loads((ROOT / "links.json").read_text())
@@ -344,6 +349,88 @@ def card_tokens(text, where=""):
     return re.sub(r"\{\{rkcards:([a-z]+)\}\}", one, text)
 
 
+_RKBONUS = {}
+
+
+def bonus_tokens(text, where=""):
+    """Owner 2026-12-21: /rakuten-sign-up-bonus-history/, filled at every build so it cannot go stale, from three files:
+    research/program-offers.csv (this site's own reading of Rakuten's live page, one a day), research/rakuten-offer-period.csv (the
+    last day to join as that page states it) and research/rakuten-bonus-reports.csv (what dated public reports said it was, typed once).
+      {{rkbonus:now}} {{rkbonus:spend}} {{rkbonus:window}} {{rkbonus:day}} {{rkbonus:by}}   today's amount, the purchases it asks for and in
+                                                 how long, the day read, and the last moment to join (nothing once that has passed)
+      {{rkbonus:yes}} {{rkbonus:short}} {{rkbonus:open}} {{rkbonus:wait}}   is today's amount the highest: one word, a phrase, the opening
+                                                 sentence, and what the record says about waiting. True both ways round.
+      {{rkbonus:days}} {{rkbonus:since}} {{rkbonus:same}}   mornings read, the first of them, and whether the amount moved
+      {{rkbonus:moved}} {{rkbonus:table}}   the last days the $50 has outlived; every dated amount, newest first"""
+    if "{{rkbonus:" not in text:
+        return text
+    if not _RKBONUS:
+        from datetime import datetime
+        D = date.fromisoformat
+        long = lambda d: f"{d:%B} {d.day}, {d.year}"
+        said = lambda t: datetime.strptime(re.search(r"[A-Z][a-z]+ \d{1,2}, \d{4}", t).group(0), "%B %d, %Y").date()
+        word = lambda n: ("no", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten", "eleven", "twelve")[n] if n < 13 else str(n)
+        num = lambda v: float(str(v).replace("$", "").replace(",", ""))
+        money = lambda v: f"${num(v):g}"
+        told = list(csv.DictReader((ROOT / "research" / "rakuten-bonus-reports.csv").open()))
+        live = [r for r in csv.DictReader((ROOT / "research" / "program-offers.csv").open())
+                if r["program"] == "Rakuten" and r["bonus_as_stated"].strip()]
+        period = list(csv.DictReader((ROOT / "research" / "rakuten-offer-period.csv").open()))
+        first, last, now = D(live[0]["date"]), D(live[-1]["date"]), money(live[-1]["bonus_as_stated"])
+        asks = lambda r: (re.search(r"spend (\$\d+)", r["condition_as_stated"]) or [0, money(r["bonus_as_stated"])])[1]
+        spells = []   # the live readings grouped by amount: amount, first day, last day, mornings, what it asked for
+        for r in live:
+            if spells and spells[-1][0] == money(r["bonus_as_stated"]):
+                spells[-1][2], spells[-1][3] = D(r["date"]), spells[-1][3] + 1
+            else:
+                spells.append([money(r["bonus_as_stated"]), D(r["date"]), D(r["date"]), 1, asks(r)])
+        cur = spells[-1]
+        top = max([num(r["new_member"]) for r in told] + [num(s[0]) for s in spells])
+        high = num(now) >= top
+        best = [s for s in spells if num(s[0]) == top]
+        n40 = sum(1 for r in told if r["new_member"] == "40")
+        seen = sorted({num(r["new_member"]) for r in told} | {num(s[0]) for s in spells})
+        # the last days the $50 has outlived: two from dated reports, then every last day read on the page itself that a later $50 reading passed
+        fifty = [D(r["date"]) for r in live if money(r["bonus_as_stated"]) == "$50"]
+        gone = [date(2025, 9, 30), date(2026, 9, 30)]
+        gone += sorted({said(p["ends_as_stated"]) for p in period if fifty and said(p["ends_as_stated"]) < fifty[-1]} - set(gone))
+        names = [long(d) for d in gone]
+        window = re.search(r"within (\d+ days)", live[-1]["condition_as_stated"])
+        ends = period[-1]["ends_as_stated"]
+        same = (f"it was {now} on every one of them" if len(spells) == 1 else
+                f"the amount moved {word(len(spells) - 1)} time{'' if len(spells) == 2 else 's'}, most recently from {spells[-2][0]} to {now} on {long(cur[1])}")
+        table = [(f"| {long(s[1])} to {long(s[2])}: read on {s[3]} mornings" if s[3] > 1 else f"| {long(s[1])}")
+                 + f" | {s[0]} | {s[4]} | Rakuten's own page, read by this site |" for s in reversed(spells)]
+        table += [f"| {r['when']} | {money(r['new_member'])} | {money(r['spend'])} | [{r['by']}]({r['url']}) |" for r in told]
+        _RKBONUS.update({
+            "now": now, "spend": cur[4], "window": window.group(1) if window else "90 days", "day": long(last),
+            "by": f", and has to join by {ends.replace(' PT ', ' Pacific time on ')}" if said(ends) >= last else "",
+            "yes": "Yes" if high else "No",
+            "short": f"{now} is the highest on record" if high else f"{now} now, {money(top)} at its highest",
+            "open": (f"Yes. {now} is the highest new-member bonus in this record, which goes back to May 2020: $30 offers in 2020 and 2021, "
+                     f"{word(n40)} spells at $40 from May 2021 to April 2025, "
+                     + (f"and $50 since September 2025." if now == "$50" else f"$50 from September 2025, and {now} since {long(cur[1])}.") if high else
+                     f"No. {now} is not the highest: a new member got {money(top)} through a member's link "
+                     + (f"from September 2025 to {long(best[-1][2])}" if top == 50 else f"in this site's readings up to {long(best[-1][2])}")
+                     + f". In this record, which goes back to May 2020, the amount has been {', '.join(money(a) for a in seen[:-1])} and {money(seen[-1])}; "
+                     f"it has been {now} since {long(cur[1])}."),
+            "wait": (f"Nothing in this record has paid a new member more than today's {now}." if high else
+                     f"This record does hold a higher amount than today's {now}: {money(top)}, last read on {long(best[-1][2]) if best else 'December 31, 2026'}."),
+            "moved": (f"The $50 has outlived at least {word(len(gone))} last days: {', '.join(names[:-1])} and {names[-1]} all passed and it was still on offer afterward."
+                      + ("" if now == "$50" or not fifty else f" The last morning it was read was {long(fifty[-1])}.")),
+            "days": str(len(live)), "since": long(first), "same": same, "iso": last.isoformat(),
+            "table": "| When | New member got | After spending | Who dated it |\n|---|---|---|---|\n" + "\n".join(table)})
+        if len(gone) == 2:
+            _RKBONUS["moved"] = _RKBONUS["moved"].replace(" all passed", " both passed")
+
+    def one(m):
+        if m.group(1) not in _RKBONUS:
+            raise SystemExit(f"{{{{rkbonus:{m.group(1)}}}}} is not a known token ({where})")
+        return _RKBONUS[m.group(1)]
+
+    return re.sub(r"\{\{rkbonus:([a-z]+)\}\}", one, text)
+
+
 def live_tokens(text, where=""):
     """Owner chat 2026-12-20 (Dom: "there's a lot of stale data every day ... make sure this is fully automated"): a title,
     description or sentence that states a store's Rakuten rate writes {{rate:Store}} in place of the number, and
@@ -351,7 +438,7 @@ def live_tokens(text, where=""):
     cannot go stale. A store name that is not in the readings stops the build, so a typo is seen the same day."""
     if "{{" not in text:
         return text
-    text = card_tokens(wait_tokens(bf_tokens(text, where), where), where)
+    text = bonus_tokens(card_tokens(wait_tokens(bf_tokens(text, where), where), where), where)
 
     def one(m):
         h = RATE_HIST.get(m.group(1).strip())
@@ -2082,6 +2169,8 @@ def parse(path):
         if _k in meta:
             meta[_k] = live_tokens(meta[_k], path.name)
     body = live_tokens(re.sub(r"^# .*\n+", "", m.group(2).strip()), path.name)
+    if "{{rkbonus:" in m.group(2):   # owner 2026-12-21: the bonus history is as fresh as the morning's reading of Rakuten's page
+        meta["checked"] = max(str(meta.get("checked") or ""), _RKBONUS["iso"])
     if "{{cos_counts}}" in body:   # owner 2026-12-08 (D2): today's Rakuten vs Capital One Shopping store count
         body = body.replace("{{cos_counts}}", extras_cos.lead_counts())
     meta["body"] = body
@@ -2689,7 +2778,7 @@ def layout(title, description, content, path, extra_head="", noindex=False, og_t
 <p class="legal">The content here is information only and is not financial, tax or legal advice. Offers, fees and rules change. Check the provider's own page before you decide. Opinions are ours alone and have not been reviewed or approved by any company mentioned.</p>
 <p class="legal">&copy; {date.today().year} {NAME}</p>
 </div></footer>
-{ANALYTICS}
+{PAGE_ANALYTICS}
 </body>
 </html>
 """

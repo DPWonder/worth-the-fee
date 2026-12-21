@@ -55,7 +55,7 @@ Three stores in yesterday's table moved overnight: Foot Locker rose from 6% on D
 
 If Rakuten shows you the $100 offer and you will make three separate $35 orders that earn cash back within 45 days, with the extension installed, it pays twice the referral bonus for $55 more spending. If you are not shown it, or you would rather spend $50 once, take as long as 90 days and skip the extension, the referral link's $50 asks least. Read the bonus and its conditions on the screen before you create the account: Rakuten's referral FAQ says the new member gets the bonus that was available on the day of sign-up.
 
-The referral offer, read again on December 21, 2026, runs for sign-ups to 11:59 PM PT on December 31, 2026; see [when the $50 offer ends](/when-does-the-rakuten-50-bonus-offer-end/). All routes this month, day by day: [the Rakuten sign-up bonus, December 2026](/rakuten-sign-up-bonus-december-2026/). Welcome bonus against referral bonus: [which one you get](/rakuten-welcome-bonus-vs-referral-bonus/). Is the $50 real: [checked](/is-the-rakuten-50-bonus-real/).
+The referral offer, read again on December 21, 2026, runs for sign-ups to 11:59 PM PT on December 31, 2026; see [when the $50 offer ends](/when-does-the-rakuten-50-bonus-offer-end/). What the referral bonus has been since 2020, and whether waiting has paid: [the bonus history](/rakuten-sign-up-bonus-history/). All routes this month, day by day: [the Rakuten sign-up bonus, December 2026](/rakuten-sign-up-bonus-december-2026/). Welcome bonus against referral bonus: [which one you get](/rakuten-welcome-bonus-vs-referral-bonus/). Is the $50 real: [checked](/is-the-rakuten-50-bonus-real/).
 
 ## Quick answers
 
