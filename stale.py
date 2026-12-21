@@ -8,6 +8,9 @@ build.py reads it (so a {{rate:Store}} token counts as today's number) and write
   research/private/stale-log.csv    one row a day: how many pages are in each state, so the trend can be read
 
 What counts as stale, in the order it is listed:
+  0. DEAD LINK   a link on this site's own pages to an address of this site that the build no longer writes (added
+                 2026-12-21, after /rakuten-big-deal-reveal-today/ ended and 11 pages still pointed at it).
+                 Fix: one line in research/retired-pages.json (build.py retired_pages) forwards the address.
   1. WRONG NOW   the title states a store's Rakuten rate with no date, and the newest reading shows another rate.
                  Fix: write the number as {{rate:Store}} (build.py live_tokens) so it follows the reading from then on.
   2. SAYS TODAY  the title says today, right now, this week or tonight and the page was last checked over 2 days ago.
@@ -62,6 +65,19 @@ def wrong_rates(text):
     return out
 
 
+def dead_links():
+    """{address: [pages linking to it]} for every link in the built site to an address of this site that has no file."""
+    docs, out = ROOT / "docs", {}
+    for f in docs.rglob("*.html"):
+        for h in set(re.findall(r'href="(/[^"#?]*)', f.read_text(errors="ignore"))):
+            if h.startswith("//") or any(c in h for c in "'+{"):
+                continue   # another host, or an address a script puts together
+            p = docs / h.lstrip("/")
+            if not (p.is_file() or (p / "index.html").is_file()):
+                out.setdefault(h, []).append(str(f.parent.relative_to(docs)))
+    return out
+
+
 def main():
     if not b.RATE_DAY:
         print("stale.py: no reading, nothing written")
@@ -86,13 +102,17 @@ def main():
     rows.sort()
     count = lambda k: sum(1 for r in rows if r[4] == k)
     auto = sum(1 for pg in pages if b.multi_today(pg))
+    dead = dead_links()
     lines = [f"# Stale facts, {today} (reading of {b.RATE_DAY})", "",
              f"{len(pages)} hand-written pages. Last checked: {bands['0-1']} in the last day, {bands['2-7']} in 2 to 7 days, "
              f"{bands['8-14']} in 8 to 14 days, {bands['15+']} more than 14 days ago.",
-             f"WRONG NOW {count('WRONG NOW')}, SAYS TODAY {count('SAYS TODAY')}, OLD NUMBER {count('OLD NUMBER')}, OLD {count('OLD')}. "
+             f"DEAD LINK {len(dead)}, WRONG NOW {count('WRONG NOW')}, SAYS TODAY {count('SAYS TODAY')}, OLD NUMBER {count('OLD NUMBER')}, OLD {count('OLD')}. "
              f"{auto} older pages open with today's reading by themselves (AUTO).", "",
-             "Fix from the top. WRONG NOW and SAYS TODAY are fixed the day they appear; a rate in a title or description is "
-             "written as {{rate:Store}} so it cannot go stale again.", ""]
+             "Fix from the top. DEAD LINK, WRONG NOW and SAYS TODAY are fixed the day they appear; a rate in a title or "
+             "description is written as {{rate:Store}} so it cannot go stale again; a dead address gets one line in "
+             "research/retired-pages.json naming the page that has its facts now.", ""]
+    for h, fs in sorted(dead.items(), key=lambda kv: -len(kv[1])):
+        lines.append(f"- DEAD LINK | {h} | linked from {len(fs)} pages (first: {sorted(fs)[0]})")
     for _, fresh_top, _, slug, kind, age, why in rows:
         lines.append(f"- {kind}{' (AUTO)' if fresh_top else ''} | {slug} | checked {age} days ago" + (f" | {why}" if why else ""))
     OUT.write_text("\n".join(lines) + "\n")
@@ -102,11 +122,11 @@ def main():
     with LOG.open("w", newline="") as f:
         w = csv.writer(f)
         w.writerow(["date", "pages", "checked_0_1", "checked_2_7", "checked_8_14", "checked_15_plus", "wrong_now", "says_today",
-                    "old_number", "old", "auto_today_line"])
-        w.writerows(kept)
+                    "old_number", "old", "auto_today_line", "dead_links"])
+        w.writerows(r + [""] * (12 - len(r)) for r in kept)
         w.writerow([today, len(pages), bands["0-1"], bands["2-7"], bands["8-14"], bands["15+"], count("WRONG NOW"),
-                    count("SAYS TODAY"), count("OLD NUMBER"), count("OLD"), auto])
-    print(f"stale.py: WRONG NOW {count('WRONG NOW')}, SAYS TODAY {count('SAYS TODAY')}, OLD NUMBER {count('OLD NUMBER')}, "
+                    count("SAYS TODAY"), count("OLD NUMBER"), count("OLD"), auto, len(dead)])
+    print(f"stale.py: DEAD LINK {len(dead)}, WRONG NOW {count('WRONG NOW')}, SAYS TODAY {count('SAYS TODAY')}, OLD NUMBER {count('OLD NUMBER')}, "
           f"OLD {count('OLD')}; {auto} pages carry today's reading by themselves -> {OUT.relative_to(ROOT)}")
 
 

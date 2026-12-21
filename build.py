@@ -3702,6 +3702,36 @@ _DATES = re.compile(rb"\d{4}-\d{2}-\d{2}(?:T[\d:.]+Z?)?|\d{8}|(?:Jan|Feb|Mar|Apr
 _ASK = re.compile(rb'<div class="wrap narrow"><div class="ask".*?</script>', re.S)
 
 
+def retired_pages():
+    """Forwarding pages for addresses this site no longer builds (owner chat 2026-12-21: /rakuten-big-deal-reveal-today/ stopped
+    being built 14 days after its event ended and left 11 pages, and whatever an assistant or a search engine had stored,
+    pointing at a 404).
+
+    research/retired-pages.json: {"old-address/": {"to": "new-address/", "note": "one sentence a reader sees"}}. A forward is
+    written only when today's build did not write the old address and did write the target, so a page that comes back takes
+    its address back by itself. A forward is noindex, names the target as its canonical, and is in neither the sitemap nor
+    llms.txt. Returns the addresses forwarded. Undo: delete the line from the file."""
+    f = ROOT / "research" / "retired-pages.json"
+    if not f.exists():
+        return []
+    done = []
+    for old, v in json.loads(f.read_text()).items():
+        to, note = v["to"], v.get("note", "This page has moved.")
+        if (OUT / old / "index.html").exists() or not (OUT / to / "index.html").exists():
+            continue
+        (OUT / old).mkdir(parents=True, exist_ok=True)
+        (OUT / old / "index.html").write_text(f"""<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="robots" content="noindex,follow"><title>{esc(note.split(". ")[0].rstrip("."))} | {NAME}</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="canonical" href="{SITE}{to}">
+<link rel="stylesheet" href="{BASE}style.css">
+<meta http-equiv="refresh" content="0;url={BASE}{to}"></head>
+<body><main><div class="wrap narrow"><p style="margin-top:80px">{esc(note)} <a href="{BASE}{to}">Continue to the page that has it now</a>.</p></div></main></body></html>
+""")
+        done.append(old)
+    return done
+
+
 def static_lastmod(paths, before, today):
     """path -> the day its built page last changed, for pages with no checked date of their own. Kept with each page's
     id in research/static-lastmod.json: a page whose built HTML is the same as last time keeps its day, one that differs
@@ -4243,6 +4273,7 @@ b.addEventListener('click',function(){{try{{localStorage.setItem('wtf_noga','1')
         _line = (f'<section class="all homemore"><div class="wrap narrow"><p>More pages rebuilt from the daily readings: '
                  + ", ".join(_links) + ".</p></div></section>\n")
         _home.write_text(_home.read_text().replace(_mark, _line + _mark, 1))
+    retired_pages()   # after the home line above, which lists a daily page only while its own file exists
     statics += extras_offers.PAGE_PATHS   # one page per program whose bonus was read: Fetch, BeFrugal (extras_offers.py)
     statics += extras_data.write_fact_sheet(write, layout, NAME, SITE, BASE, DOMAIN, EMAIL, CC_BY, CREDIT, LINKS)   # /ai-facts/, and /data/ for the sitemap
     write_open_data()
