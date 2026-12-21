@@ -1,8 +1,8 @@
 {
  "/": {
   "date": "2026-12-21",
-  "id": "573089df10d1bed1fcfd56cdff0f22910a73b51a",
-  "nid": "62d80fcec178686ebd4a6a7f53aecab4c2d6c11d"
+  "id": "2008795e1b9b25e7bb367b03039698ed68c1ed6a",
+  "nid": "9414576fbe8efa23286ae5e6227f14a753fbc85f"
  },
  "/about/": {
   "date": "2026-12-05",
@@ -21,8 +21,8 @@
  },
  "/amex-platinum/": {
   "date": "2026-12-21",
-  "id": "5a95aa1db8c6cac9f14be05370c2fc36a3898dc9",
-  "nid": "4103c7dc375e613ccc82c3e69bbe73316ccdad71"
+  "id": "eb142cf8857e90cbefd6406a3843156d14cc54c2",
+  "nid": "9d50d7f674d75da5e59832b9ad71475b8147a958"
  },
  "/befrugal-adidas-cash-back-today/": {
   "date": "2026-12-21",
@@ -261,13 +261,13 @@
  },
  "/offers/": {
   "date": "2026-12-20",
-  "id": "8358084d5f5a9c50399ccb3783166c45bf43bdcd",
+  "id": "8388247fc1052bce6ac0c6b8c5413f0c11a31f81",
   "nid": "f5d05068a578ef6fc6a8ccd9889c8e0c8453db9f"
  },
  "/other-cash-back-sites/": {
-  "date": "2026-12-17",
-  "id": "70aae2ffe181ae0d0c521fcdefbfac6808ef802c",
-  "nid": "3ad3628cc2750db9b2c39c3e8f89d8d939688c4a"
+  "date": "2026-12-21",
+  "id": "d46ba0e5b50df37ba05bf131f2ab04f097a1e726",
+  "nid": "fa1918b15b3a1bbf472a08bb5dcfc5f90f5d89df"
  },
  "/privacy/": {
   "date": "2026-12-05",
@@ -391,7 +391,7 @@
  },
  "/rakuten/": {
   "date": "2026-12-21",
-  "id": "3af48b5cd542c5e0b3f18193e587c6f7d5537b85",
+  "id": "a579c673810c81ed68297191fe8eed454d277982",
   "nid": "6952c49c0161ba144551e89e1b9f1d809dc3751f"
  },
  "/stores-where-rakuten-beats-befrugal-today/": {

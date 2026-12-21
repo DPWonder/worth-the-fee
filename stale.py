@@ -14,9 +14,14 @@ What counts as stale, in the order it is listed:
   1. WRONG NOW   the title states a store's Rakuten rate with no date, and the newest reading shows another rate.
                  Fix: write the number as {{rate:Store}} (build.py live_tokens) so it follows the reading from then on.
   2. SAYS TODAY  the title says today, right now, this week or tonight and the page was last checked over 2 days ago.
-  3. OLD NUMBER  the description states a rate the newest reading no longer shows (a dated description is history, but it
+  3. EARNER      a page ChatGPT sent people to, or that people pressed a join button from, whose facts were last checked
+                 more than 3 days ago and whose top is not today's reading by itself (added 2026-12-21: when the desks
+                 that re-read these pages daily stopped on Dec 16, their dates went 5 to 15 days old and ChatGPT's visits
+                 to them stopped). The list of earners is research/private/earners.csv, refreshed by the 5 PM numbers run.
+                 Fix: re-read the page at its source the same day (dated facts), most-visited first.
+  4. OLD NUMBER  the description states a rate the newest reading no longer shows (a dated description is history, but it
                  is the line shown under the title in a search result).
-  4. OLD         last checked more than 14 days ago, oldest first.
+  5. OLD         last checked more than 14 days ago, oldest first.
 
 A page that build.py opens with the automatic "Headline rates in the reading of ..." line (multi_today) is marked AUTO: its
 top is already today's reading, so it comes after the pages that have nothing fresh on them.
@@ -65,6 +70,28 @@ def wrong_rates(text):
     return out
 
 
+EARN = ROOT / "research" / "private" / "earners.csv"
+EARN_DAYS = 3   # an earner's facts are re-read at least this often
+
+
+def earners():
+    """slug -> (ChatGPT landings in the last 14 days, join presses in the last 30 days). {} when the file is missing."""
+    out = {}
+    if EARN.exists():
+        for r in csv.DictReader(EARN.open()):
+            try:
+                out[r["slug"]] = (int(r["chatgpt_landings_14d"] or 0), int(r["join_presses_30d"] or 0))
+            except Exception:
+                pass
+    return out
+
+
+def dated_by_itself(path):
+    """True when the page's title, description or opening takes today's reading through a token (build.py live_tokens)."""
+    head = path.read_text()[:2500]
+    return "{{rates_read}}" in head or "{{bf:" in head or "{{offer_read}}" in head
+
+
 def dead_links():
     """{address: [pages linking to it]} for every link in the built site to an address of this site that has no file."""
     docs, out = ROOT / "docs", {}
@@ -78,12 +105,16 @@ def dead_links():
     return out
 
 
+KINDS = ["WRONG NOW", "SAYS TODAY", "EARNER", "OLD NUMBER", "OLD"]
+
+
 def main():
     if not b.RATE_DAY:
         print("stale.py: no reading, nothing written")
         return
     today = date.today()
     pages = [b.parse(p) for p in sorted((ROOT / "content").glob("*.md"))]
+    earn = earners()
     rows, bands = [], {"0-1": 0, "2-7": 0, "8-14": 0, "15+": 0}
     for pg in pages:
         try:
@@ -95,10 +126,17 @@ def main():
         title_wrong = [] if DATED.search(pg["title"]) else wrong_rates(pg["title"])
         says_today = bool(TODAYISH.search(pg["title"])) and age > 2 and not fresh_top
         desc_wrong = wrong_rates(pg.get("description", "")) if not b.store_today(pg) else []
-        kind = "WRONG NOW" if title_wrong else "SAYS TODAY" if says_today else "OLD NUMBER" if desc_wrong else "OLD" if age > 14 else ""
+        e = earn.get(pg["slug"], (0, 0))
+        earner = ((e[0] >= 2 or e[1] >= 1) and age > EARN_DAYS and not fresh_top
+                  and pg["slug"] not in getattr(b, "HOLIDAY_SLUGS", ())   # an event that is over is history, not re-read
+                  and not dated_by_itself(ROOT / "content" / f"{pg['slug']}.md"))
+        kind = ("WRONG NOW" if title_wrong else "SAYS TODAY" if says_today else "EARNER" if earner else "OLD NUMBER" if desc_wrong
+                else "OLD" if age > 14 else "")
         if kind:
             why = "; ".join(f"{s} says {v:g}%, reading {r}" for s, v, r in (title_wrong or desc_wrong)[:4])
-            rows.append((["WRONG NOW", "SAYS TODAY", "OLD NUMBER", "OLD"].index(kind), fresh_top, -age, pg["slug"], kind, age, why))
+            if kind == "EARNER":
+                why = f"ChatGPT landings in 14 days {e[0]}, join presses in 30 days {e[1]}" + (f"; {why}" if why else "")
+            rows.append((KINDS.index(kind), fresh_top, -(e[0] + 3 * e[1]) if kind == "EARNER" else -age, pg["slug"], kind, age, why))
     rows.sort()
     count = lambda k: sum(1 for r in rows if r[4] == k)
     auto = sum(1 for pg in pages if b.multi_today(pg))
@@ -106,9 +144,10 @@ def main():
     lines = [f"# Stale facts, {today} (reading of {b.RATE_DAY})", "",
              f"{len(pages)} hand-written pages. Last checked: {bands['0-1']} in the last day, {bands['2-7']} in 2 to 7 days, "
              f"{bands['8-14']} in 8 to 14 days, {bands['15+']} more than 14 days ago.",
-             f"DEAD LINK {len(dead)}, WRONG NOW {count('WRONG NOW')}, SAYS TODAY {count('SAYS TODAY')}, OLD NUMBER {count('OLD NUMBER')}, OLD {count('OLD')}. "
+             f"DEAD LINK {len(dead)}, WRONG NOW {count('WRONG NOW')}, SAYS TODAY {count('SAYS TODAY')}, EARNER {count('EARNER')}, OLD NUMBER {count('OLD NUMBER')}, OLD {count('OLD')}. "
              f"{auto} older pages open with today's reading by themselves (AUTO).", "",
-             "Fix from the top. DEAD LINK, WRONG NOW and SAYS TODAY are fixed the day they appear; a rate in a title or "
+             "Fix from the top. DEAD LINK, WRONG NOW, SAYS TODAY and EARNER are fixed the day they appear (an EARNER is "
+             "re-read at its source, most-visited first); a rate in a title or "
              "description is written as {{rate:Store}} so it cannot go stale again; a dead address gets one line in "
              "research/retired-pages.json naming the page that has its facts now.", ""]
     for h, fs in sorted(dead.items(), key=lambda kv: -len(kv[1])):
@@ -122,11 +161,11 @@ def main():
     with LOG.open("w", newline="") as f:
         w = csv.writer(f)
         w.writerow(["date", "pages", "checked_0_1", "checked_2_7", "checked_8_14", "checked_15_plus", "wrong_now", "says_today",
-                    "old_number", "old", "auto_today_line", "dead_links"])
-        w.writerows(r + [""] * (12 - len(r)) for r in kept)
+                    "old_number", "old", "auto_today_line", "dead_links", "earners_stale"])
+        w.writerows(r + [""] * (13 - len(r)) for r in kept)
         w.writerow([today, len(pages), bands["0-1"], bands["2-7"], bands["8-14"], bands["15+"], count("WRONG NOW"),
-                    count("SAYS TODAY"), count("OLD NUMBER"), count("OLD"), auto, len(dead)])
-    print(f"stale.py: DEAD LINK {len(dead)}, WRONG NOW {count('WRONG NOW')}, SAYS TODAY {count('SAYS TODAY')}, OLD NUMBER {count('OLD NUMBER')}, "
+                    count("SAYS TODAY"), count("OLD NUMBER"), count("OLD"), auto, len(dead), count("EARNER")])
+    print(f"stale.py: DEAD LINK {len(dead)}, WRONG NOW {count('WRONG NOW')}, SAYS TODAY {count('SAYS TODAY')}, EARNER {count('EARNER')}, OLD NUMBER {count('OLD NUMBER')}, "
           f"OLD {count('OLD')}; {auto} pages carry today's reading by themselves -> {OUT.relative_to(ROOT)}")
 
 

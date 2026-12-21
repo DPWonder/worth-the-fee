@@ -105,10 +105,31 @@ PROGRAMS = [("American Express Platinum Card", AMEX, amex), ("Capital One Shoppi
             ("Rakuten", RAKUTEN, rakuten)]
 
 
+PERIOD = ROOT / "research" / "rakuten-offer-period.csv"   # date,ends_as_stated: the end of the offer period on Rakuten's page
+
+
+def keep_period(t, today):
+    """Owner 2026-12-21: the day Rakuten's refer-a-friend page was read and the end of the offer period it stated, so the
+    page about the last day to join can be re-dated each morning from a reading already made (redate_bonus.py), with no
+    extra request. Never stops a reading."""
+    try:
+        m = re.search(r"and ending (\d{1,2}:\d\d [AP]M PT [A-Z][a-z]+ \d{1,2}, \d{4})", t)
+        if not m:
+            return
+        old = list(csv.reader(PERIOD.open())) if PERIOD.exists() else [["date", "ends_as_stated"]]
+        old = [r for r in old if r and r[0] != today]
+        with PERIOD.open("w", newline="") as f:
+            csv.writer(f).writerows(old + [[today, m.group(1)]])
+    except Exception:
+        pass
+
+
 def read():
     rows, today = [], date.today().isoformat()
     for name, url, find in PROGRAMS:
         t = text(url)
+        if name == "Rakuten" and t:
+            keep_period(t, today)
         got = find(t) if t else None
         if got:
             rows.append([today, name, url, *got])

@@ -1,15 +1,15 @@
 ---
 title: Amex Platinum referral link, December 2026: as high as 175,000 points
 slug: amex-platinum-referral-link-december-2026
-description: Read December 16, 2026: an Amex Platinum referral link said as high as 175,000 points after $12,000 in six months. Amex shows your own number first.
+description: "A referral link read December 16, 2026 said as high as 175,000 points after $12,000. Amex's public page on December 21 said up to 150,000."
 topic: amex
 cta: amex
-checked: 2026-12-16
+checked: 2026-12-21
 ---
 
 An Amex Platinum referral link read on December 16, 2026 led to an offer worded "as high as 175,000" Membership Rewards points after $12,000 of purchases in the first six months, and Amex shows each applicant their own number before they accept the card. The 175,000 is the top of a range, not a promise: the offer Amex shows you is the one that counts, and it may be lower.
 
-This page is information, not financial advice. The button on this page is this site's own refer-a-friend link. If you are approved, the person who runs this site earns Membership Rewards points from Amex. The referral page was read again on December 16, 2026; the public page was last read on December 10, 2026 (on December 12, 14, 15 and 16 it showed a cardmember view with no welcome offer). Offers change without notice.
+This page is information, not financial advice. The button on this page is this site's own refer-a-friend link. If you are approved, the person who runs this site earns Membership Rewards points from Amex. The referral page was last read on December 16, 2026. Amex's public Platinum page, read signed out on December 21, 2026, said "up to 150,000 points" in its pre-qualify check, listed 100,000, 125,000 or 150,000 points as the possible offers and gave the $895 annual fee; the 175,000 headline was not on that page. Offers change without notice.
 
 ## The offer as read
 

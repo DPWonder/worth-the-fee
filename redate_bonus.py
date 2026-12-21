@@ -45,6 +45,12 @@ PAGES = [
         ("description: Read ", ": $50 via a member's referral link after $50 spent in 90 days"),
         ("\nOn ", ", Rakuten's sign-up bonus was $50 for a new member who joined through a member's referral link"),
     ]),
+    # owner 2026-12-21: the page about the last day to join carried its December 6 reading for 15 days, in the weeks the
+    # question matters most. Its date moves only when today's reading still gives the $50 offer and December 31 as the end.
+    ("when-does-the-rakuten-50-bonus-offer-end", date(2026, 12, 31), ("refer", "period"), [
+        ("description: Read ", ": join by 11:59 PM Pacific on December 31, 2026."),
+        ("under the offer terms read again on ", ". That date is the last day to join on this offer"),
+    ]),
 ]
 
 
@@ -77,7 +83,29 @@ def welcome10_today():
         return False  # refused or not read: no second try, the page keeps its date
 
 
-READERS = {"refer": None, "own50": own50_today, "welcome10": welcome10_today}
+PERIOD = ROOT / "research" / "rakuten-offer-period.csv"   # written by program_offers.py when it reads Rakuten's page
+PERIOD_END = "11:59 PM PT December 31, 2026"
+
+
+def period_today():
+    """True when Rakuten's refer-a-friend page, read today, still gave 11:59 PM PT December 31, 2026 as the end of the
+    offer period (owner 2026-12-21). From the row program_offers.py wrote this morning; one plain request only when
+    today has no row."""
+    got = period_from_file()
+    return got if got is not None else ("and ending " + PERIOD_END) in po.text(po.RAKUTEN)
+
+
+def period_from_file():
+    """True or False from today's row in the period file; None when today has no row (then one request may be needed)."""
+    today = date.today().isoformat()
+    if PERIOD.exists():
+        for r in csv.DictReader(PERIOD.open()):
+            if r["date"] == today:
+                return r["ends_as_stated"] == PERIOD_END
+    return None
+
+
+READERS = {"refer": None, "own50": own50_today, "welcome10": welcome10_today, "period": period_today}
 
 
 def redate(text, places, today):
@@ -99,6 +127,8 @@ def redate(text, places, today):
 def main(test=False):
     today = date.today()
     read = {"refer": refer_today(today)}
+    if period_from_file() is not None:   # already read this morning by program_offers.py: no request needed
+        read["period"] = period_from_file()
     asked_before = TRIED.exists() and TRIED.read_text().strip() == today.isoformat()  # an earlier run today already asked
     for slug, until, needs, places in PAGES:
         f = CONTENT / f"{slug}.md"

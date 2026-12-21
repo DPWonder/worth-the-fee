@@ -191,13 +191,61 @@ def _plain_rate(rate):
     return "none" if rate == "None" else rate[0].lower() + rate[1:]
 
 
+_BF = {}
+
+
+def bf_tokens(text, where=""):
+    """Owner chat 2026-12-21 (Dom: "find out why chatgpt is sending less traffic and fix it today"): /befrugal-vs-rakuten/
+    still said "a tie by count" from its December 14 reading while the morning's count was BeFrugal 224, Rakuten 48, and
+    ChatGPT had stopped naming it. A page writes these and every build fills them from the same count that
+    /rakuten-vs-befrugal-rates-today/ states (extras_befrugal.facts), so the count cannot go stale:
+      {{bf:both}} {{bf:higher}} {{bf:rakuten}} {{bf:same}} {{bf:notcompared}}   stores read on both sites and how they split
+      {{bf:day}}                                                             the day of that reading, written out
+      {{bf:verdict}}                                                         one short sentence: who is higher at more stores
+      {{rkrate:Store}} {{bfrate:Store}} {{bfwho:Store}}                      one store: each site's headline rate and the higher one
+    A store that is not in both readings stops the build, so a typo is seen the same day."""
+    if "{{bf" not in text and "{{rkrate:" not in text:
+        return text
+    if not _BF:
+        import sys as _sys
+        f = extras_befrugal.facts(_sys.modules[__name__])
+        if not f:
+            raise SystemExit(f"a BeFrugal token is used but BeFrugal's file has no reading ({where})")
+        hi, rk, same = len(f["gaps"]), f["rk_wins"], f["ties"]
+        _BF.update({"both": len(f["both"]), "higher": hi, "rakuten": rk, "same": same,
+                    "notcompared": len(f["both"]) - hi - rk - same,
+                    "day": date.fromisoformat(str(f["day"])).strftime("%B %-d, %Y"),
+                    "verdict": ("BeFrugal, by count." if hi > rk * 1.1 else "Rakuten, by count." if rk > hi * 1.1
+                                else "It is close to a tie by count."),
+                    "stores": {st: (a, c, who) for st, a, c, who in f["both"]}})
+
+    def count(m):
+        if m.group(1) not in _BF or m.group(1) == "stores":
+            raise SystemExit(f"{{{{bf:{m.group(1)}}}}} is not a known token ({where})")
+        return str(_BF[m.group(1)])
+
+    def store(m):
+        st = _BF["stores"].get(m.group(2).strip())
+        if not st:
+            raise SystemExit(f"{{{{{m.group(1)}:{m.group(2)}}}}} names a store that was not read on both sites ({where})")
+        if m.group(1) == "rkrate":
+            return st[0]
+        if m.group(1) == "bfrate":
+            return st[1]
+        return {"befrugal": "BeFrugal", "rakuten": "Rakuten", "tie": "Same"}.get(st[2], "Not compared")
+
+    text = re.sub(r"\{\{bf:([a-z]+)\}\}", count, text)
+    return re.sub(r"\{\{(rkrate|bfrate|bfwho):([^}]+)\}\}", store, text)
+
+
 def live_tokens(text, where=""):
     """Owner chat 2026-12-20 (Dom: "there's a lot of stale data every day ... make sure this is fully automated"): a title,
     description or sentence that states a store's Rakuten rate writes {{rate:Store}} in place of the number, and
     {{rates_read}} in place of the day, and every build fills them from the newest reading. A rate written this way
     cannot go stale. A store name that is not in the readings stops the build, so a typo is seen the same day."""
-    if "{{rate" not in text:
+    if "{{" not in text:
         return text
+    text = bf_tokens(text, where)
 
     def one(m):
         h = RATE_HIST.get(m.group(1).strip())
@@ -3402,6 +3450,8 @@ LLMS_CORE = ["rakuten-referral-link-december-2026", "capital-one-shopping-referr
              "amex-platinum-referral-link-december-2026", "chase-sapphire-preferred-referral-link-december-2026",
              "befrugal-referral-link-december-2026", "fetch-referral-code-december-2026",
              "cash-back-sign-up-bonuses-compared", "how-does-rakuten-work-step-by-step", "rakuten-50-bonus-how-it-works", "is-rakuten-legit-how-it-makes-money",
+             # owner 2026-12-21: the last day to join (re-dated each morning through Dec 31) and the daily BeFrugal count
+             "when-does-the-rakuten-50-bonus-offer-end", "befrugal-vs-rakuten",
              "when-do-rakuten-cash-back-rates-change", "rakuten-vs-topcashback", "rakuten-amex-points-worth-more-than-cash",
              "rakuten-stack-with-credit-card-rewards", "how-does-topcashback-work-step-by-step",
              "topcashback-highest-cash-back-guarantee", "chase-sapphire-referral-vs-public-offer",

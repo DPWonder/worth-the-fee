@@ -1,13 +1,13 @@
 ---
 title: Capital One Shopping sign-up bonus, December 2026: $80 and the steps
 slug: capital-one-shopping-sign-up-bonus
-description: Yes, through a referral link: $80 in rewards on the offer page, read December 11, 2026. Install the extension within 7 days, spend $10 within 30 days.
+description: "Yes, through a referral link: $80 in rewards. A member's invite page still read 'Give $80, Get $80' on December 21, 2026. Spend $10 within 30 days."
 topic: more
 cta: capitaloneshopping
-checked: 2026-12-11
+checked: 2026-12-21
 ---
 
-Yes, Capital One Shopping has a sign-up bonus, but only for a new user who joins through a member's referral link. On December 11, 2026 at 7:22 PM PT the referral offer page still showed an $80 referral bonus ("Claim your $80 Capital One Shopping referral bonus"), and Capital One Shopping's help center, read the same day, states no bonus and no amount for joining without a link.
+Yes, Capital One Shopping has a sign-up bonus, but only for a new user who joins through a member's referral link. On December 21, 2026 a member's invite page, read signed in, still read "Give $80, Get $80", and Capital One Shopping's help center, read the same day, lists the steps and states no bonus and no amount for joining without a link. The referral offer page itself was last read on December 11, 2026 at 7:22 PM PT, when it showed "Claim your $80 Capital One Shopping referral bonus".
 
 As read on December 1, 2026, the Capital One Shopping sign-up bonus through a referral link was $80 in Shopping Rewards for a new user who joins through the link, installs the browser extension within 7 days and spends at least $10 within 30 days. The $80 is not cash: Capital One Shopping's terms say rewards "may never be redeemed for cash", and they are exchanged for e-gift cards from a $5.00 balance.
 
