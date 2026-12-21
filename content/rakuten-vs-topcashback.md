@@ -18,7 +18,7 @@ This page is information, not financial advice. The buttons on this page are thi
 | Bonus read December 1, 2026 | $50 through a member's referral link | $25 on its partner join pages; none stated on its home page or through a member's link |
 | What you must do | Qualifying purchases totaling at least $50 | Earn $10 in cash back |
 | Time limit | 90 days from joining | 180 days from signing up |
-| Offer end date on the page | December 31, 2026 | December 31, 2026 |
+| Offer end date on the page | December 31, 2026 | December 31, 2027 (read December 21, 2026; it said 2026 on December 1) |
 | Paid as | Cash (check or PayPal), or points | Not stated in the bonus terms |
 
 Rakuten's target is money spent and TopCashback's is cash back earned, so they are not the same size of task: $10 of cash back at a store paying 5% takes $200 of purchases. Which TopCashback pages carry the $25, and what a member's link gives, is set out on [does TopCashback have a sign-up bonus](/does-topcashback-have-a-sign-up-bonus/). More programs are on [cash back sign-up bonuses compared](/cash-back-sign-up-bonuses-compared/).

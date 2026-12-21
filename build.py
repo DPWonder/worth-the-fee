@@ -407,8 +407,8 @@ def bonus_tokens(text, where=""):
             "by": f", and has to join by {ends.replace(' PT ', ' Pacific time on ')}" if said(ends) >= last else "",
             "yes": "Yes" if high else "No",
             "short": f"{now} is the highest referral bonus on record" if high else f"{now} now, {money(top)} at its highest",
-            "open": (f"Yes. {now} is the highest referral bonus for a new member in this record, which goes back to May 2020: $30 offers in 2020 and 2021, "
-                     f"{word(n40)} spells at $40 from May 2021 to April 2025, "
+            "open": (f"Yes. {now} is the highest referral bonus for a new member in this record, which goes back to May 2020: $30 in 2020 and 2021, "
+                     f"$40 {word(n40)} times from May 2021 to April 2025, "
                      + (f"and $50 since September 2025." if now == "$50" else f"$50 from September 2025, and {now} since {long(cur[1])}.") if high else
                      f"No. {now} is not the highest: a new member got {money(top)} through a member's link "
                      + (f"from September 2025 to {long(best[-1][2])}" if top == 50 else f"in this site's readings up to {long(best[-1][2])}")

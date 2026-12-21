@@ -1,22 +1,25 @@
-# Rakuten refer a friend: what both people get, December 2026
+# Is there a $70 Rakuten referral bonus? What both people get, read December 21, 2026
 
 Source: https://itsworththefee.com/rakuten-refer-a-friend-what-both-people-get/
-Facts checked: 2026-12-10
+Facts checked: 2026-12-21
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-Under Rakuten's refer-a-friend offer as read on December 7, 2026, the same as on every day read since December 1, both people get $50: the new member after qualifying purchases totaling at least $50 within 90 days of joining, and the referring member for each new member who qualifies. Neither amount is paid when the friend only opens an account, and the offer terms cover friends who join from October 1 through December 31, 2026.
+Only for some members who refer, and not for the person who joins. Rakuten's public refer-a-friend page, read on 21 mornings since December 1, 2026 and last on December 21, 2026, gives $50 to each side: the new member after $50 of qualifying purchases within 90 days of joining, and the member who refers for each friend who gets there. The $70 comes from a report by Upgraded Points, updated November 30, 2026: members who refer can earn $70 per friend through December 31, 2026, it may be targeted, and the friend still gets $50.
 
 This page is information, not financial advice. The button on this page is this site's own refer-a-friend link. If you join through it and qualify, the person who runs this site also gets a $50 bonus from Rakuten. The offer is for people who do not have a Rakuten account yet; it does nothing for existing members.
 
-Read again on December 10, 2026 at 6:20 AM PT, as on December 8 and December 7, when Rakuten's referral page said "Give and get unlimited $50 bonuses": the offer is unchanged, and yes, a Rakuten referral link still gives the new member a bonus: $50 after joining and spending $50 on qualifying purchases within 90 days. How to use a link, and what does not count, is on [the Rakuten referral link page](/rakuten-referral-link-december-2026/).
+## Which amount is yours
 
-## The two sides, as read on December 7, 2026
+| You are | You get | What has to happen | Where it was read |
+|---|---|---|---|
+| New to Rakuten, joining through a member's link | $50 | $50 of qualifying purchases within 90 days of joining | Rakuten's refer-a-friend page, December 21, 2026 |
+| A member who refers someone | $50 for each friend | The friend joins through your link and reaches the same $50 | The same page, the same day |
+| A member whose own account shows $70 | $70 for each friend | The same; the friend still gets $50 | Upgraded Points, updated November 30, 2026 |
+| Already a member, hoping for a bonus from someone's link | Nothing | Rakuten allows one account per person | Rakuten's terms, read December 1, 2026 |
 
-| | The new member | The referring member |
-|---|---|---|
-| Amount | $50 | $50 for each new member who qualifies |
-| What triggers it | The new member's own qualifying purchases of at least $50 within 90 days | The same purchases by the new member |
-| Who must pay for those purchases | The new member | The new member, not the referrer |
+**If you are the one joining,** the $70 changes nothing for you. Your side is the same through every member's link, so there is no reason to look for a member with a $70 account. A new member who joins through a link gets $50 after $50 of qualifying purchases within 90 days, and has to join by 11:59 PM Pacific time on December 31, 2026. How to use a link, and what does not count, is on [the Rakuten referral link page](/rakuten-referral-link-december-2026/).
+
+**If you are the one referring,** open the refer-a-friend page inside your own Rakuten account: the amount it shows is the one your referrals earn. That the $70 is not for everyone fits what this site sees: in its own member account, every referral that earned a reward in December 2026 was at $50.
 
 ## What makes a referral count
 
@@ -31,20 +34,18 @@ The terms allow one referral sign-up bonus per eligible new member, with no welc
 
 ## Where a new member can make the first $50 today
 
-The new member's $50 only comes after purchases that earn cash back, so a store showing no cash back on Rakuten that day does not move them toward it. Rakuten's store pages, read on the morning of December 10, 2026, showed these flat rates at everyday stores (rates change daily, so check the store's Rakuten page before buying):
+The new member's bonus only comes after purchases that earn cash back, so a store showing no cash back on Rakuten that day does not move them toward it. These are the rates at everyday stores in the reading of December 21, 2026. They change daily, so check the store's Rakuten page before buying.
 
-| Store | Rakuten rate, Dec 10 | Cash back on $50 | Main exclusion on Rakuten's page |
-|---|---|---|---|
-| Foot Locker | 10% | $5.00 | Jordan Retro, New Balance 550 and several Nike lines earn nothing ([Foot Locker](/rakuten-foot-locker-cash-back-how-it-works/)) |
-| Carter's | 10% | $5.00 | Gift cards earn nothing, and only orders on Carter's US site earn ([Carter's](/rakuten-carters-cash-back-how-it-works/)) |
-| Under Armour | 10% | $5.00 | Gift cards earn nothing, and a coupon code not listed on Rakuten earns nothing ([Under Armour](/rakuten-under-armour-cash-back-how-it-works/)) |
-| Dick's Sporting Goods | 9% | $4.50 | Gift cards, warranties and services earn nothing, and neither do 15 or more of one item ([Dick's](/rakuten-dicks-sporting-goods-cash-back-how-it-works/)) |
-| Macy's | 4% | $2.00 | Mattresses, furniture, electronics and marketplace items earn 1.5%; several brands earn nothing ([Macy's](/rakuten-macys-cash-back-how-it-works/)) |
-| Chewy | 4% | $2.00 | Pet prescriptions, flea and tick products and Autoship orders after the first earn nothing ([Chewy](/rakuten-chewy-cash-back-how-it-works/)) |
-| Sephora | 4% | $2.00 | Gift cards, auto-ship subscription orders and the part paid with rewards earn nothing ([Sephora](/rakuten-sephora-cash-back-how-it-works/)) |
-| CVS | 3% | $1.50 | Prescriptions, gift cards and orders placed in the CVS app earn nothing ([CVS](/rakuten-cvs-cash-back-how-it-works/)) |
+| Store | Rakuten rate, December 21, 2026 | Main exclusion on Rakuten's page |
+|---|---|---|
+| Foot Locker | 9% | Jordan Retro, New Balance 550 and several Nike lines earn nothing ([Foot Locker](/rakuten-foot-locker-cash-back-how-it-works/)) |
+| Macy's | 8% | Mattresses, furniture, electronics and marketplace items earn less; several brands earn nothing ([Macy's](/rakuten-macys-cash-back-how-it-works/)) |
+| Under Armour | 6% | Gift cards earn nothing, and a coupon code not listed on Rakuten earns nothing ([Under Armour](/rakuten-under-armour-cash-back-how-it-works/)) |
+| CVS | 3% | Prescriptions, gift cards and orders placed in the CVS app earn nothing ([CVS](/rakuten-cvs-cash-back-how-it-works/)) |
+| Chewy | 2% | Pet prescriptions, flea and tick products and Autoship orders after the first earn nothing ([Chewy](/rakuten-chewy-cash-back-how-it-works/)) |
+| Sephora | 2% | Gift cards, auto-ship subscription orders and the part paid with rewards earn nothing ([Sephora](/rakuten-sephora-cash-back-how-it-works/)) |
 
-Three stores in yesterday's table moved overnight: Foot Locker rose from 6% on December 9 to 10% on December 10, Carter's from 4% to 10%, and Macy's fell from 6% to 4%. On December 10 Home Depot, Walmart, Wayfair, Costco and Nordstrom showed no cash back on Rakuten, and Amazon.com purchases (other than music.amazon.com) never count toward the referral bonus. Every day's rates are on [Rakuten cash back rates today by store](/rakuten-cash-back-rates-today-by-store/).
+Amazon.com purchases, other than music.amazon.com, never count toward the referral bonus. Home Depot, Walmart, Wayfair, Costco and Nordstrom showed no cash back on Rakuten on December 10 and again on December 21, 2026. Every day's rates are on [Rakuten cash back rates today by store](/rakuten-cash-back-rates-today-by-store/).
 
 ## Who can be referred
 
@@ -76,14 +77,14 @@ The steps for the new member are on [the Rakuten referral link in December 2026]
 
 ## Quick answers
 
-**What do both people get from Rakuten refer a friend?**
-On December 7, 2026, as on every day read since December 1: $50 for the new member after $50 of qualifying purchases in 90 days, and $50 for the referring member.
+**Is there a $70 Rakuten referral bonus?**
+For some members who refer, yes. Upgraded Points (updated November 30, 2026) reports $70 per friend through December 31, 2026 and says it may be targeted. Rakuten's public refer-a-friend page, read December 21, 2026, shows $50 for each side. The friend who joins gets the same amount either way.
 
-**Where can a new Rakuten member spend the first $50 to get the referral bonus?**
-At any store that shows cash back on Rakuten that day, Amazon.com excepted. On December 10, 2026 the highest flat rates at everyday stores were Foot Locker, Carter's and Under Armour 10%, Dick's Sporting Goods 9%, and Macy's, Chewy and Sephora 4%; Home Depot, Walmart, Wayfair, Costco and Nordstrom showed none.
+**What do both people get from Rakuten refer a friend?**
+$50 each, read December 21, 2026: the new member after $50 of qualifying purchases within 90 days, and the member who refers for each friend who qualifies.
 
 **Is there a Rakuten referral link that gives me a bonus?**
-Yes. Read on Rakuten's referral page December 8, 2026 at 7:15 PM PT: a new member who joins through a member's referral link and makes qualifying purchases totaling at least $50 within 90 days gets $50, for sign-ups through December 31, 2026. The button on this page is this site's own referral link; it does nothing for someone who already has a Rakuten account. Steps: [the Rakuten referral link in December 2026](/rakuten-referral-link-december-2026/).
+Yes. Read on Rakuten's refer-a-friend page December 21, 2026: a new member who joins through a member's referral link gets $50 after $50 of qualifying purchases within 90 days, and has to join by 11:59 PM Pacific time on December 31, 2026. The button on this page is this site's own referral link; it does nothing for someone who already has a Rakuten account.
 
 ## Sources
 
@@ -91,3 +92,4 @@ Yes. Read on Rakuten's referral page December 8, 2026 at 7:15 PM PT: a new membe
 - [Rakuten: Referral program terms](https://www.rakuten.com/help/article/referral-program-terms-360002101348)
 - [Rakuten: Refer-a-friend program FAQ](https://www.rakuten.com/help/article/referafriend-program-faq-360002117087)
 - [Rakuten: When will I get paid?](https://www.rakuten.com/help/article/when-will-i-get-paid-360002117667)
+- Upgraded Points: article on the $70 referral bonus, updated November 30, 2026

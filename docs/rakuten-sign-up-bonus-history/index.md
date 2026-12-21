@@ -4,7 +4,7 @@ Source: https://itsworththefee.com/rakuten-sign-up-bonus-history/
 Facts checked: 2026-12-21
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-Yes. $50 is the highest referral bonus for a new member in this record, which goes back to May 2020: $30 offers in 2020 and 2021, nine spells at $40 from May 2021 to April 2025, and $50 since September 2025. Read on December 21, 2026, a new member who joins through a member's link gets $50 after $50 of qualifying purchases within 90 days, and has to join by 11:59 PM Pacific time on December 31, 2026.
+Yes. $50 is the highest referral bonus for a new member in this record, which goes back to May 2020: $30 in 2020 and 2021, $40 nine times from May 2021 to April 2025, and $50 since September 2025. A separate $100 offer, which Rakuten shows to some new visitors only, asks for the browser extension and three purchases of $35 or more. Read on December 21, 2026, a new member who joins through a member's link gets $50 after $50 of qualifying purchases within 90 days, and has to join by 11:59 PM Pacific time on December 31, 2026.
 
 This page is information, not financial advice. The button on this page is this site's own Rakuten refer-a-friend link. If you join through it and qualify, the person who runs this site also gets a bonus from Rakuten.
 
@@ -61,7 +61,7 @@ An example: an online order placed on December 21, 2026 would be confirmed betwe
 | Rakuten's $100 offer, only where Rakuten shows it, read December 21, 2026 | $100 | 3 purchases of $35 or more in 45 days | Yes |
 | Joining with no link, read December 21, 2026 | $10 | $25 of purchases in 90 days | No |
 
-One new member gets one of these. Rakuten's $100 terms and its welcome bonus terms both say they cannot be combined with the referral bonus; the full conditions are on [the $100 page](/is-there-a-100-rakuten-sign-up-bonus/). A $70 figure in some headlines is what a referring member was reported to earn per friend in late 2026. The new member's side was $50 [in that report too](/when-does-the-rakuten-50-bonus-offer-end/).
+One new member gets one of these. Rakuten's $100 terms and its welcome bonus terms both say they cannot be combined with the referral bonus; the full conditions are on [the $100 page](/is-there-a-100-rakuten-sign-up-bonus/). A $70 figure in some headlines is what a referring member was reported to earn per friend in late 2026. The new member's side was $50 in that report too: [who gets the $70](/rakuten-refer-a-friend-what-both-people-get/).
 
 ## What this record cannot show
 

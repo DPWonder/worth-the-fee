@@ -111,7 +111,7 @@ It is still available in December 2026. Rakuten's refer-a-friend terms, read on 
 ## Quick answers
 
 **Is the Rakuten $50 bonus real?**
-Yes, and still open: Rakuten's referral terms, re-read December 11, 2026, pay a new member $50 after $50 of qualifying purchases within 90 days, for sign-ups by 11:59 PM PT December 31, 2026.
+Yes, and still open: Rakuten's referral terms, re-read December 21, 2026, pay a new member $50 after $50 of qualifying purchases within 90 days, for sign-ups by 11:59 PM PT December 31, 2026.
 
 **Do you get $50 from Rakuten for signing up?**
 Not for signing up alone. The bonus follows qualifying purchases totaling at least $50 within 90 days of joining through a referral.

@@ -100,7 +100,9 @@ def rakuten(t):
     return m.group(1), (c.group(0) if c else ""), _c(m.group(0))
 
 
-PROGRAMS = [("American Express Platinum Card", AMEX, amex), ("Capital One Shopping", COS, cos),
+# Capital One Shopping is left out since 2026-12-21: this site's rule is that no script asks capitaloneshopping.com (its terms, 4.5, reserve the
+# right to block automated services, and our member account sits there). Its help center and invite page are read by hand; its last row stays.
+PROGRAMS = [("American Express Platinum Card", AMEX, amex),
             ("BeFrugal", BEFRUGAL, befrugal), ("TopCashback", TOPCASHBACK, topcashback), ("Fetch", FETCH, fetch),
             ("Rakuten", RAKUTEN, rakuten)]
 
