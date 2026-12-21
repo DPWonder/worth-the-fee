@@ -1,27 +1,45 @@
-# What is a typical Rakuten cash back rate? 2% at 238 of 503 stores, December 3, 2026
+# Should you wait for a higher Rakuten rate? Typical rate 2%, and how long a raised one lasts (December 21, 2026)
 
 Source: https://itsworththefee.com/average-rakuten-cash-back-rate-today/
-Facts checked: 2026-12-03
+Facts checked: 2026-12-21
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On the morning of December 3, 2026, the middle (median) Rakuten cash back rate across the 418 stores that showed a percentage was 2%, and 238 of the 503 stores read that morning showed exactly 2%. The average was 3.57%, pulled up by a few high rates; only 20 stores paid 10% or more, and 73 showed no cash back at all.
+If a store you need shows 10% or more on Rakuten today, buy today: in this site's daily readings, 61% of rates that high were lower a week later and 16% went higher. If it shows under 5% and the order can wait, look again each morning: 36% of rates that low were higher on at least one of the next seven mornings, often for one morning only. The typical (middle) rate on December 21, 2026 was 2%, across 415 stores showing a percentage.
 
-This page is information, not financial advice. When checked on December 1, 2026, Rakuten's referral offer was a $50 bonus after you join and spend $50 on qualifying purchases within 90 days; Rakuten's terms give December 31, 2026 as the last day to join on this offer. For every store's rate this morning, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
+## How long does a raised Rakuten rate last?
 
-| December 3, 2026 reading | Figure |
+Usually less than two days. This site reads about 500 Rakuten store pages every morning, signed out. From December 5 to December 21, 2026, 413 stores with cash back were read on all 17 mornings:
+
+| What the readings show, December 5 to December 21, 2026 | Count |
 |---|---|
-| Stores read | 503 |
-| Showing a percentage | 418 |
-| Median of those percentages | 2% |
-| Average of those percentages | 3.57% |
-| Stores at exactly 2% | 238 |
-| Stores at 10% or more | 20 |
-| Stores showing a dollar amount instead | 12 |
-| Stores showing no cash back | 73 |
+| Raised rates that started and ended (twice the store's own middle rate or more) | 238 |
+| Seen on one morning and gone the next | 171 (72%) |
+| Lasted three mornings or fewer | 202 |
+| Began on Monday, December 14 | 123 |
+| Began on Monday, December 7 | 51 |
+| Stores whose rate never moved | 181 |
+
+So most raises came together, on two Mondays, and were gone on Tuesday. Monday, December 21 did not repeat it: 2 stores rose that morning and 6 fell. Apple, Target, Kohl's, eBay, Etsy and Lowe's were among the stores that never moved from December 5 to 21, so waiting for a better rate there gained nothing.
+
+These are holiday-season readings, one a day. A rate can rise and fall between two mornings, and January may behave differently: **not confirmed**. One store's own record, day by day, is on [Rakuten rate history](/rakuten-rate-history/).
+
+This page is information, not financial advice. When checked on December 21, 2026, Rakuten's referral offer was a $50 bonus after you join and spend $50 on qualifying purchases within 90 days; Rakuten's terms give December 31, 2026 as the last day to join on this offer. For every store's rate this morning, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
+
+## What a typical rate is
+
+| Reading | December 21, 2026 | December 3, 2026 |
+|---|---|---|
+| Stores read | 502 | 503 |
+| Showing a percentage | 415 | 418 |
+| Median of those percentages | 2% | 2% |
+| Average of those percentages | 3.64% | 3.57% |
+| Stores at exactly 2% | 245 | 238 |
+| Stores at 10% or more | 20 | 20 |
+| Stores showing no cash back | 75 | 73 |
 
 ## How these numbers were read
 
-Each figure is the headline rate on a store's public Rakuten page, read by this site's own tracker at 5:20 AM Pacific on December 3, 2026, while signed out. The tracker reads each store once a morning and keeps every reading in a public file; see [Rakuten rate history](/rakuten-rate-history/). A rate shown as "Up to 5%" is counted at its top number, which flatters the result slightly: 37 of the 503 stores showed an "up to" rate that morning, meaning only some categories at that store earn the top figure.
+The figures from here down are the December 3 reading in full. Each is the headline rate on a store's public Rakuten page, read by this site's own tracker at 5:20 AM Pacific on December 3, 2026, while signed out. The tracker reads each store once a morning and keeps every reading in a public file; see [Rakuten rate history](/rakuten-rate-history/). A rate shown as "Up to 5%" is counted at its top number, which flatters the result slightly: 37 of the 503 stores showed an "up to" rate that morning, meaning only some categories at that store earn the top figure.
 
 Stores that show a fixed dollar amount (for example phone carriers and streaming services) are left out of the median and average, because a dollar amount cannot be put on the same scale as a percentage. Stores that showed no cash back are also left out of the median; counting them as zero would pull the median below 2%.
 
@@ -61,7 +79,7 @@ The high end is mostly software, flowers, food delivery and the day's featured s
 | Viator | 11% |
 | e.l.f. Cosmetics | 10% |
 
-High rates often come with tight rules. Rakuten's pages limit NordVPN and McAfee to a first sign-up, one per member, and Norton to one per member with renewals excluded; Blue Apron's rate is for a first order only. Under Armour was that day's store in Rakuten's [Big Deal Reveal](/rakuten-big-deal-reveal-today/), with a "was 2%" label; see [Rakuten at Under Armour](/rakuten-under-armour-cash-back-how-it-works/) for its exclusions. The full ranked list for today is on [Rakuten stores at their highest rate today](/rakuten-stores-at-highest-rate-today/).
+High rates often come with tight rules. Rakuten's pages limit NordVPN and McAfee to a first sign-up, one per member, and Norton to one per member with renewals excluded; Blue Apron's rate is for a first order only. Under Armour was that day's store in Rakuten's [Big Deal Reveal](/rakuten-holiday-big-deal-reveal-part-2-2026/), with a "was 2%" label; see [Rakuten at Under Armour](/rakuten-under-armour-cash-back-how-it-works/) for its exclusions. The full ranked list for today is on [Rakuten stores at their highest rate today](/rakuten-stores-at-highest-rate-today/).
 
 ## A typical day against a sale week
 
@@ -119,14 +137,14 @@ The rate on an ordinary store is small. For someone joining, the referral bonus 
 
 ## Quick answers
 
+**Should I wait for a higher Rakuten rate?**
+Not when the store shows 10% or more: 61% of such readings were lower a week later. Under 5%, 36% were higher on at least one of the next seven mornings (December 5 to December 21, 2026).
+
+**How long does a raised Rakuten rate last?**
+Of 238 raised rates that ended between December 5 and December 21, 2026, 171 were seen on one morning only and 202 lasted three mornings or fewer.
+
 **What is the average Rakuten cash back rate?**
-On December 3, 2026, the median across 418 stores showing a percentage was 2% and the average was 3.57%.
-
-**How many Rakuten stores pay 10% or more?**
-20 of 503 on December 3, 2026, against 84 of a 143-store set on Cyber Monday.
-
-**Is 2% a low rate on Rakuten?**
-No. It was the most common rate that morning, shown by 238 of 503 stores.
+On December 21, 2026, the median across 415 stores showing a percentage was 2% and the average was 3.64%. 20 of 502 stores showed 10% or more.
 
 ## Sources
 

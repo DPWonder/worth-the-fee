@@ -1,12 +1,12 @@
-# Which cash back site pays the most at Best Buy? BeFrugal up to 15%, Rakuten up to 9% (December 17, 2026)
+# Which cash back site pays the most at Best Buy? BeFrugal Up to 20%, Rakuten Up to 9% (December 21, 2026)
 
 Source: https://itsworththefee.com/which-cash-back-site-pays-the-most-at-best-buy/
-Facts checked: 2026-12-17
+Facts checked: 2026-12-21
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-**Which cash back site pays the most at Best Buy?** On the morning of December 17, 2026, BeFrugal showed up to 15% at Best Buy, the highest headline, against up to 9% on Rakuten, Rakuten's highest since this table began on December 3. Capital One Shopping showed 0.5% when last read, on December 14. "Up to" means the top rate on some product types only: at Best Buy the big-ticket items (laptops, desktops, Apple products, game consoles) are often excluded, so a headline of 15% rarely applies to the thing you came to buy. Read the terms on the day you buy.
+**Which cash back site pays the most at Best Buy?** On the morning of December 21, 2026, BeFrugal showed up to 20% at Best Buy, its highest since this table began on December 3, against up to 9% on Rakuten. Capital One Shopping showed 0.5% when last read, on December 14. "Up to" means the top rate on some product types only: at Best Buy the big-ticket items (laptops, desktops, Apple products, game consoles) are often excluded, so a headline of 20% rarely applies to the thing you came to buy. Read the terms on the day you buy.
 
-This page is information, not financial advice. Each site's rate is the headline figure on its public Best Buy page, read by this site's daily tracker while signed out. The buttons on this page are this site's own referral links; what each pays the person who runs this site is stated beside the button. When checked on December 17, 2026, Rakuten's refer-a-friend page offered $50 after you join through a member's link and spend $50 on qualifying purchases within 90 days, for sign-ups to December 31, 2026.
+This page is information, not financial advice. Each site's rate is the headline figure on its public Best Buy page, read by this site's daily tracker while signed out. The buttons on this page are this site's own referral links; what each pays the person who runs this site is stated beside the button. When checked on December 21, 2026, Rakuten's refer-a-friend page offered $50 after you join through a member's link and spend $50 on qualifying purchases within 90 days, for sign-ups to December 31, 2026.
 
 ## Best Buy headline rate on each site, day by day
 
@@ -27,8 +27,12 @@ This page is information, not financial advice. Each site's rate is the headline
 | December 15 | up to 7.5% | up to 12% | not read | BeFrugal |
 | December 16 | up to 9% | up to 15% | not read | BeFrugal |
 | December 17 | up to 9% | up to 15% | not read | BeFrugal |
+| December 18 | up to 9% | up to 15% | not read | BeFrugal |
+| December 19 | up to 9% | up to 15% | not read | BeFrugal |
+| December 20 | up to 9% | up to 15% | not read | BeFrugal |
+| December 21 | up to 9% | up to 20% | not read | BeFrugal |
 
-BeFrugal's headline was the highest on all fifteen mornings. Capital One Shopping's page has not been read since December 14. Every "up to" figure is the top rate on some products; none is the rate on a whole basket.
+BeFrugal's headline was the highest on all nineteen mornings. Capital One Shopping's page has not been read since December 14. Every "up to" figure is the top rate on some products; none is the rate on a whole basket.
 
 ## What is excluded at Best Buy
 
@@ -44,18 +48,18 @@ All three can be compared across every store on [BeFrugal vs Rakuten](/befrugal-
 
 ## Before you buy
 
-Rakuten's rate moved from up to 6% to up to 7.5% on December 9 and to up to 9% on December 16, and BeFrugal's five times, between 12% and 16%, since December 7, so check the Best Buy page on the day. Read again early on December 17, 2026: up to 15% on BeFrugal and up to 9% on Rakuten, both unchanged from December 16. Ordering for Christmas: Best Buy's own order-by times are on [Christmas 2026 order-by dates by store](/christmas-order-by-dates-2026-by-store/). This site's own morning list for every store is [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/). New to Rakuten: when checked on December 17, 2026, Rakuten's refer-a-friend page offered a $50 bonus after you join and spend $50 on qualifying purchases within 90 days, with December 31, 2026 the last day to join on this offer; the Rakuten button below is this site's referral link, and the Best Buy order is tracked when you open Best Buy from Rakuten after joining. The end date is on [when the $50 offer ends](/when-does-the-rakuten-50-bonus-offer-end/).
+Rakuten's rate moved from up to 6% to up to 7.5% on December 9 and to up to 9% on December 16, and BeFrugal's six times, between 12% and 20%, since December 7, so check the Best Buy page on the day. Read early on December 21, 2026: up to 20% on BeFrugal, from up to 15% on December 20, and up to 9% on Rakuten, unchanged since December 16. Ordering for Christmas: Best Buy's own order-by times are on [Christmas 2026 order-by dates by store](/christmas-order-by-dates-2026-by-store/). This site's own morning list for every store is [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/). New to Rakuten: when checked on December 21, 2026, Rakuten's refer-a-friend page offered a $50 bonus after you join and spend $50 on qualifying purchases within 90 days, with December 31, 2026 the last day to join on this offer; the Rakuten button below is this site's referral link, and the Best Buy order is tracked when you open Best Buy from Rakuten after joining. The end date is on [when the $50 offer ends](/when-does-the-rakuten-50-bonus-offer-end/).
 
 ## Quick answers
 
 **Which cash back site pays the most at Best Buy?**
-On December 17, 2026, BeFrugal, at up to 15%, then Rakuten at up to 9%; Capital One Shopping showed 0.5% when last read, on December 14. BeFrugal's headline was the highest on every morning from December 3 to 17.
+On December 21, 2026, BeFrugal, at up to 20%, then Rakuten at up to 9%; Capital One Shopping showed 0.5% when last read, on December 14. BeFrugal's headline was the highest on every morning from December 3 to 21.
 
 **How much cash back does Rakuten give at Best Buy today?**
-Up to 9% on December 17, 2026, as on December 16 (up to 7.5% on December 9 to 15, up to 6% on December 3 to 8), on select categories only. Apple products and game consoles earn nothing. Laptops and desktops are on Rakuten's excluded list, yet its rate list gave 6% for Dell laptops and 5% for Acer on December 12, 2026; which rule wins for a given laptop is not confirmed.
+Up to 9% on December 21, 2026, as on every morning since December 16 (up to 7.5% on December 9 to 15, up to 6% on December 3 to 8), on select categories only. Apple products and game consoles earn nothing. Laptops and desktops are on Rakuten's excluded list, yet its rate list gave 6% for Dell laptops and 5% for Acer on December 12, 2026; which rule wins for a given laptop is not confirmed.
 
 **Is BeFrugal better than Rakuten at Best Buy?**
-On headline rates, yes on all fifteen mornings from December 3 to 17, 2026; whether it is better for your purchase depends on whether the product is in a category that earns on either site.
+On headline rates, yes on all nineteen mornings from December 3 to 21, 2026; whether it is better for your purchase depends on whether the product is in a category that earns on either site.
 
 ## Sources
 

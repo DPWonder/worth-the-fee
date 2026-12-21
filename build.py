@@ -238,6 +238,77 @@ def bf_tokens(text, where=""):
     return re.sub(r"\{\{(rkrate|bfrate|bfwho):([^}]+)\}\}", store, text)
 
 
+_WAIT = {}
+
+
+def wait_tokens(text, where=""):
+    """Owner review 2026-12-21: 'should I wait for a higher Rakuten rate?' answered from this site's own morning readings,
+    filled on every build so the count cannot go stale. Window: December 5, 2026 (the first morning about 500 stores were
+    read) to the newest reading, stores read on every one of those mornings. A raised spell is a run of mornings at twice
+    the store's own middle rate or more that began after the first morning and had ended by the newest.
+      {{wait:mornings}} {{wait:stores}} {{wait:never}}          mornings, paying stores read on all of them, stores that never moved
+      {{wait:spells}} {{wait:one}} {{wait:onepct}} {{wait:three}}   ended spells, those seen on one morning only (and the share), three or fewer
+      {{wait:dec7}} {{wait:dec14}}                               spells that began on Monday December 7 and Monday December 14
+      {{wait:highobs}} {{wait:highup}} {{wait:highdown}}         at 10% or more: readings, % higher within 7 mornings, % lower a week on
+      {{wait:lowobs}} {{wait:lowup}} {{wait:lowdown}}            the same under 5%
+      {{avg:read}} {{avg:pct}} {{avg:median}} {{avg:mean}} {{avg:at2}} {{avg:high}} {{avg:none}}   the newest morning's middle rate"""
+    if "{{wait:" not in text and "{{avg:" not in text:
+        return text
+    if not _WAIT:
+        import statistics as _st
+
+        def num(v):
+            if v is None:
+                return None
+            m = re.search(r"([\d.]+)%", v)
+            return float(m.group(1)) if m else (0.0 if v == "None" else None)
+
+        days = sorted({d for h in RATE_HIST.values() for d in h if d >= "2026-12-05"})
+        if len(days) < 9:
+            raise SystemExit(f"a wait token is used but there are too few readings ({where})")
+        paying = {}
+        for st, h in RATE_HIST.items():
+            x = [num(h.get(d)) for d in days]
+            if None not in x and max(x) > 0:
+                paying[st] = x
+        spells = []
+        for x in paying.values():
+            b, i = _st.median(x), 0
+            while b > 0 and i < len(x):
+                j = i
+                while j < len(x) and x[j] >= 2 * b:
+                    j += 1
+                if j > i and i > 0 and j < len(x):
+                    spells.append((days[i], j - i))
+                i = max(j, i + 1)
+        w = {"mornings": len(days), "stores": len(paying), "never": sum(len(set(x)) == 1 for x in paying.values()),
+             "spells": len(spells), "one": sum(n == 1 for _, n in spells), "three": sum(n <= 3 for _, n in spells),
+             "dec7": sum(d == "2026-12-07" for d, _ in spells), "dec14": sum(d == "2026-12-14" for d, _ in spells)}
+        w["onepct"] = round(100 * w["one"] / max(1, len(spells)))
+        for key, lo, hi in (("high", 10, 1000), ("low", 0.01, 5)):
+            obs = up = down = 0
+            for x in paying.values():
+                for i in range(len(x) - 7):
+                    if lo <= x[i] < hi:
+                        obs += 1
+                        up += max(x[i + 1:i + 8]) > x[i]
+                        down += x[i + 7] < x[i]
+            w.update({key + "obs": obs, key + "up": round(100 * up / max(1, obs)), key + "down": round(100 * down / max(1, obs))})
+        now = [h[days[-1]] for h in RATE_HIST.values() if days[-1] in h]
+        pct = [num(v) for v in now if num(v)]
+        _WAIT["wait"] = w
+        _WAIT["avg"] = {"read": len(now), "pct": len(pct), "median": f"{_st.median(pct):g}%", "mean": f"{_st.mean(pct):.2f}%",
+                        "at2": pct.count(2.0), "high": sum(v >= 10 for v in pct), "none": sum(v == "None" for v in now)}
+
+    def fill(m):
+        v = _WAIT[m.group(1)].get(m.group(2))
+        if v is None:
+            raise SystemExit(f"{{{{{m.group(1)}:{m.group(2)}}}}} is not a known token ({where})")
+        return f"{v:,}" if isinstance(v, int) else str(v)
+
+    return re.sub(r"\{\{(wait|avg):([a-z0-9]+)\}\}", fill, text)
+
+
 def live_tokens(text, where=""):
     """Owner chat 2026-12-20 (Dom: "there's a lot of stale data every day ... make sure this is fully automated"): a title,
     description or sentence that states a store's Rakuten rate writes {{rate:Store}} in place of the number, and
@@ -245,7 +316,7 @@ def live_tokens(text, where=""):
     cannot go stale. A store name that is not in the readings stops the build, so a typo is seen the same day."""
     if "{{" not in text:
         return text
-    text = bf_tokens(text, where)
+    text = wait_tokens(bf_tokens(text, where), where)
 
     def one(m):
         h = RATE_HIST.get(m.group(1).strip())

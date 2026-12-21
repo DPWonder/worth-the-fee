@@ -89,7 +89,7 @@ def earners():
 def dated_by_itself(path):
     """True when the page's title, description or opening takes today's reading through a token (build.py live_tokens)."""
     head = path.read_text()[:2500]
-    return "{{rates_read}}" in head or "{{bf:" in head or "{{offer_read}}" in head
+    return "{{rates_read}}" in head or "{{bf:" in head or "{{avg:" in head or "{{offer_read}}" in head
 
 
 def dead_links():

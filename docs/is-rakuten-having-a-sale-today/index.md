@@ -6,7 +6,7 @@ Publisher: Worth the Fee (independent; this page carries a disclosed referral li
 
 2 stores showed a higher rate than the day before: Priceline (up to 4% to up to 8%), Booking.com (up to 6% to up to 8%). Yes: on December 21, 2026, Rakuten's own promotions page is headed "Get Triple Cash Back on last-minute gifts", with no end date stated. Of the 502 stores this site read that morning, 20 (4%) showed 10% cash back or more and 12 (2%) showed 15% or more, against an average of 9% and 2% of stores read over the previous 7 readings.
 
-Which stores are in Rakuten's Triple Cash Back and each one's rate (read December 20, 2026): https://itsworththefee.com/rakuten-triple-cash-back-december-2026/
+Which stores are in Rakuten's Triple Cash Back and each one's rate (read December 21, 2026): https://itsworththefee.com/rakuten-triple-cash-back-december-2026/
 
 The promotions page headline last changed on December 19, 2026, from "Extra Cash Back stores" to "Get Triple Cash Back on last-minute gifts". In store readings going back to November 24, 2026, the day with the largest share of stores at 15% or more was November 30, 2026 (81 of 170 stores read), and at 10% or more it was November 27, 2026 (41 of 77 stores read).
 

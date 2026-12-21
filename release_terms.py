@@ -36,6 +36,37 @@ def rows_of(path):
     return out
 
 
+def _read_more(known, b):
+    """Owner review 2026-12-21: the day's rates are read by the cloud run, which has no private folder, so terms-raw/ stayed
+    empty and the queue was running dry. Once a day, on this Mac, the reader opens the 3 highest-rate store pages that have
+    no page, no queue row and no saved terms, one at a time, and keeps their terms text for the morning run to restate.
+    Nothing is asked while the reader is stopped."""
+    import time
+    from datetime import date
+    raw = PRIV / "terms-raw"
+    mark = raw / ".read-on"
+    if (ROOT / "research" / "rakuten-reader-stopped.txt").exists() or (mark.exists() and mark.read_text() == str(date.today())):
+        return
+    import rates
+    want = []
+    for s in rates.STORES:
+        idx, rate = b.STORE_INDEX.get(s[0]), b.RATE_HIST.get(s[0], {}).get(b.RATE_DAY)
+        slug = re.sub(r"[^a-z0-9]+", "-", s[0].lower()).strip("-")
+        if s[2] or not idx or not rate or s[0] in known or idx[0] in known or b._has_content(idx[0]) or (raw / f"{slug}.txt").exists():
+            continue
+        n = b._pct(rate)
+        if n:
+            want.append((-n, s[0], s))
+    raw.mkdir(parents=True, exist_ok=True)
+    mark.write_text(str(date.today()))
+    got = []
+    for _, name, s in sorted(want)[:3]:
+        if rates.fetch(s):
+            got.append(name)
+        time.sleep(3)
+    print(f"release_terms.py: terms read for {', '.join(got) or 'no store'} (research/private/terms-raw/)")
+
+
 def main():
     if not PRIV.exists() or not TERMS.exists():
         return
@@ -71,6 +102,8 @@ def main():
             continue   # not tracked, already has terms or a page, or not read today
         n = b._pct(hist[b.RATE_DAY])
         ready.append((-(0.5 if n is None else n), r[0].lower(), r))
+    if len(ready) < 9:
+        _read_more({r[0] for r in queue} | have | set(released), b)
     move = [r for _, _, r in sorted(ready)[:max(0, room)]]
     if not move:
         print(f"release_terms.py: nothing released ({len(ready)} ready, room for {room} new pages today)")
