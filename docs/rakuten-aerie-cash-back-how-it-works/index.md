@@ -1,10 +1,10 @@
 # Rakuten Aerie cash back: the rate today and on Cyber Monday
 
 Source: https://itsworththefee.com/rakuten-aerie-cash-back-how-it-works/
-Facts checked: 2026-12-05
+Facts checked: 2026-12-21
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On December 5, 2026, Rakuten showed 2% cash back at Aerie, the same rate this site read on December 2, 3 and 4. What Aerie paid on Cyber Monday, November 30, is not confirmed here: this site began reading Aerie's page on December 2, two days after the event, so it has no reading for that day.
+On December 21, 2026, Rakuten showed 2% cash back at Aerie, the same rate this site has read every morning since December 2. What Aerie paid on Cyber Monday, November 30, is not confirmed here: this site began reading Aerie's page on December 2, two days after the event, so it has no reading for that day.
 
 This page is information, not financial advice. Rates change daily, so check Aerie's page on Rakuten on the day you shop. For this morning's headline rate here and at other stores, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
@@ -17,8 +17,9 @@ This page is information, not financial advice. Rates change daily, so check Aer
 | December 3, 2026 | 2% | $1.20 | $2.00 |
 | December 4, 2026 | 2% | $1.20 | $2.00 |
 | December 5, 2026 | 2% | $1.20 | $2.00 |
+| December 6 to 21, 2026, every morning | 2% | $1.20 | $2.00 |
 
-Four readings, one rate. The page title on December 5 read "Aerie Coupons, Promo Codes & 2% Cash Back - December 2026", and no "was" label, Rakuten's mark for a raised rate, appeared in the listing.
+Twenty readings, one rate. The page title on December 5 read "Aerie Coupons, Promo Codes & 2% Cash Back - December 2026", and no "was" label, Rakuten's mark for a raised rate, appeared in the listing.
 
 ## What can be said about Cyber Monday
 
@@ -95,7 +96,7 @@ New to Rakuten? See [is Rakuten free](/is-rakuten-free/), [how to sign up](/how-
 ## Quick answers
 
 **What is Rakuten's cash back at Aerie today?**
-On December 5, 2026, Rakuten's Aerie page showed 2% cash back, the same as on December 2, 3 and 4. Gift cards and the part of an order paid with rewards earn nothing.
+On December 21, 2026, Rakuten's Aerie page showed 2% cash back, the same every morning since December 2. Gift cards and the part of an order paid with rewards earn nothing.
 
 **What was Rakuten's Aerie cash back on Cyber Monday 2026?**
 Not confirmed. This site began reading Aerie on December 2, 2026, so it has no reading for November 30. That day Hollister, Gap and Old Navy read 15% and Victoria's Secret 2%.

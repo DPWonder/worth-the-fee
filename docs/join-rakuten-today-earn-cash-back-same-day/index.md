@@ -1,12 +1,12 @@
 # Can you join Rakuten today and earn cash back on an order the same day?
 
 Source: https://itsworththefee.com/join-rakuten-today-earn-cash-back-same-day/
-Facts checked: 2026-12-05
+Facts checked: 2026-12-21
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-Yes, and on December 5, 2026 that includes Rakuten's Triple Cash Back stores: an account opened that morning could earn 9% at Foot Locker (was 3%) on its first order. Rakuten's join article says that once you sign up "you can start shopping and earning Cash Back on qualifying purchases," and its bonus terms count purchases made within 90 days of signing up, with no waiting period named. An order placed the day you join can earn cash back and count toward the new-member bonus if cash back is activated first and the order tracks; the money arrives months later.
+Yes. On December 21, 2026, Rakuten's referral page again showed $50 after $50 of qualifying purchases made within 90 days of joining, so a December 21 sign-up has to about March 21, 2027, and its promotions page was running Triple Cash Back on last-minute gifts. On December 5, 2026 that included Rakuten's Triple Cash Back stores: an account opened that morning could earn 9% at Foot Locker (was 3%) on its first order. Rakuten's join article says that once you sign up "you can start shopping and earning Cash Back on qualifying purchases," and its bonus terms count purchases made within 90 days of signing up, with no waiting period named. An order placed the day you join can earn cash back and count toward the new-member bonus if cash back is activated first and the order tracks; the money arrives months later.
 
-This page is information, not financial advice. Rakuten's offer pages were re-read on December 5, 2026; the help articles and the payment table below were read on November 29, 2026. Offers and rates change.
+This page is information, not financial advice. The referral offer and the promotions page headline were re-read on December 21, 2026; the other offer pages on December 5, 2026; the help articles and the payment table below were read on November 29, 2026. Offers and rates change.
 
 ## What a December 5, 2026 sign-up gets
 

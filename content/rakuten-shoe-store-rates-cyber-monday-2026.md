@@ -4,12 +4,12 @@ slug: rakuten-shoe-store-rates-cyber-monday-2026
 description: Read November 30, 2026: Skechers 20%, then 15 shoe stores at 15% on Rakuten. Nike 10%, Zappos 12%, Vans 2%, Converse none.
 topic: rakuten
 cta: rakuten
-checked: 2026-11-30
+checked: 2026-12-21
 ---
 
 On the morning of November 30, 2026 (Cyber Monday), Skechers paid the most of the 22 shoe stores this site tracks on Rakuten, at 20%. Fifteen more showed 15%, including Foot Locker, DSW, New Balance, HOKA, UGG and adidas. Nike showed 10%, Zappos 12%, and Vans and Famous Footwear 2%; Converse showed no cash back.
 
-These are the readings of November 30, 2026. For today's rates, see [Rakuten shoe store cash back today](/rakuten-shoes-cash-back-today/).
+These are the readings of November 30, 2026. Three weeks later, on December 21, 2026, Foot Locker showed 9%, Skechers, New Balance, JD Sports, Champs Sports and Journeys 3%, Nike, Zappos, DSW, UGG, Vans, Finish Line and Famous Footwear 2%, and Converse still none. For today's rates, see [Rakuten shoe store cash back today](/rakuten-shoes-cash-back-today/).
 
 This page is information, not financial advice. Rates change daily and the rate on the store's Rakuten page when you start the trip is the one that counts. Every tracked store, not only shoes, is on [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
