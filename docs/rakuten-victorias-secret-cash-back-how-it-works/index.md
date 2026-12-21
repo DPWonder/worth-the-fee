@@ -1,11 +1,11 @@
 # Rakuten Victoria's Secret cash back: does it work, and what is excluded?
 
 Source: https://itsworththefee.com/rakuten-victorias-secret-cash-back-how-it-works/
-Rate read from Rakuten: 2026-12-20
+Rate read from Rakuten: 2026-12-21
 Facts checked: 2026-12-14
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On December 20, 2026, Rakuten's page for Victoria's Secret showed 2% cash back (2 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the same on all 27 days we read it since Nov 24). BeFrugal's page for Victoria's Secret showed no cash back the same morning.
+On December 21, 2026, Rakuten's page for Victoria's Secret showed 2% cash back (2 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the same on all 28 days we read it since Nov 24). BeFrugal's page for Victoria's Secret showed no cash back the same morning.
 
 Yes. On Monday, December 14, 2026, Rakuten's Victoria's Secret page showed 2% cash back, the same as on every morning this site read it since November 24, Black Friday and Cyber Monday included. Gift cards, products sold by third parties, orders judged to be for reselling and orders placed outside the US site earn nothing.
 

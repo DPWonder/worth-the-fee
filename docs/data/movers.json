@@ -1,89 +1,89 @@
 {
  "publisher": "Worth the Fee",
  "site": "https://itsworththefee.com/",
- "generated": "2026-12-20",
+ "generated": "2026-12-21",
  "source": "The headline cash back rate on each store's public page on rakuten.com, as recorded in https://itsworththefee.com/data/rakuten-rates.csv",
  "license": "CC BY 4.0",
  "license_url": "https://creativecommons.org/licenses/by/4.0/",
  "credit_as": "Source: Worth the Fee (itsworththefee.com)",
  "how_read": "Once a day, at about 5 AM Pacific, a script reads each public page and records what it shows.",
- "date_read": "2026-12-20",
- "what": "Stores whose Rakuten headline rate on 2026-12-20 differs from that store's reading before it.",
+ "date_read": "2026-12-21",
+ "what": "Stores whose Rakuten headline rate on 2026-12-21 differs from that store's reading before it.",
  "stores": 9,
- "up": 3,
+ "up": 2,
  "down": 6,
  "movers": [
   {
-   "store": "Agoda",
-   "from": "3%",
-   "to": "5%",
+   "store": "Booking.com",
+   "from": "Up to 6%",
+   "to": "Up to 8%",
    "direction": "up",
-   "previous_reading": "2026-12-19",
+   "previous_reading": "2026-12-20",
+   "page": "https://itsworththefee.com/rakuten-expedia-booking-com-cash-back/"
+  },
+  {
+   "store": "Priceline",
+   "from": "Up to 4%",
+   "to": "Up to 8%",
+   "direction": "up",
+   "previous_reading": "2026-12-20",
+   "page": "https://itsworththefee.com/rakuten-priceline-cash-back-how-it-works/"
+  },
+  {
+   "store": "Agoda",
+   "from": "5%",
+   "to": "4%",
+   "direction": "down",
+   "previous_reading": "2026-12-20",
    "page": null
   },
   {
    "store": "Bergdorf Goodman",
-   "from": "2%",
-   "to": "Up to 15%",
-   "direction": "up",
-   "previous_reading": "2026-12-19",
+   "from": "Up to 15%",
+   "to": "2%",
+   "direction": "down",
+   "previous_reading": "2026-12-20",
    "page": null
   },
   {
-   "store": "Macy's",
+   "store": "Calvin Klein",
    "from": "4%",
-   "to": "8%",
-   "direction": "up",
-   "previous_reading": "2026-12-19",
-   "page": "https://itsworththefee.com/rakuten-macys-cash-back-how-it-works/"
+   "to": "2%",
+   "direction": "down",
+   "previous_reading": "2026-12-20",
+   "page": null
   },
   {
-   "store": "Away",
+   "store": "Clinique",
+   "from": "10%",
+   "to": "6%",
+   "direction": "down",
+   "previous_reading": "2026-12-20",
+   "page": "https://itsworththefee.com/rakuten-clinique-cash-back-how-it-works/"
+  },
+  {
+   "store": "Godiva",
    "from": "5%",
    "to": "2%",
    "direction": "down",
-   "previous_reading": "2026-12-19",
-   "page": null
+   "previous_reading": "2026-12-20",
+   "page": "https://itsworththefee.com/rakuten-godiva-cash-back-how-it-works/"
   },
   {
-   "store": "Crate & Barrel",
-   "from": "2%",
-   "to": "None",
+   "store": "NordVPN",
+   "from": "100%",
+   "to": "90%",
    "direction": "down",
-   "previous_reading": "2026-12-19",
-   "page": "https://itsworththefee.com/rakuten-crate-and-barrel-cash-back-how-it-works/"
+   "previous_reading": "2026-12-20",
+   "page": "https://itsworththefee.com/rakuten-nordvpn-cash-back-how-it-works/"
   },
   {
-   "store": "Crocs",
-   "from": "22%",
-   "to": "3%",
-   "direction": "down",
-   "previous_reading": "2026-12-19",
-   "page": "https://itsworththefee.com/rakuten-crocs-cash-back-how-it-works/"
-  },
-  {
-   "store": "DKNY",
-   "from": "6%",
-   "to": "2%",
-   "direction": "down",
-   "previous_reading": "2026-12-19",
-   "page": null
-  },
-  {
-   "store": "Madewell",
-   "from": "10%",
-   "to": "2%",
-   "direction": "down",
-   "previous_reading": "2026-12-19",
-   "page": null
-  },
-  {
-   "store": "Petco",
-   "from": "15%",
-   "to": "2%",
-   "direction": "down",
-   "previous_reading": "2026-12-19",
-   "page": "https://itsworththefee.com/rakuten-petco-cash-back-how-it-works/"
+   "store": "Men's Wearhouse",
+   "from": "2.5%",
+   "to": "Up to 2.5%",
+   "direction": "changed",
+   "previous_reading": "2026-12-20",
+   "page": "https://itsworththefee.com/rakuten-mens-wearhouse-cash-back-how-it-works/"
   }
  ]
 }

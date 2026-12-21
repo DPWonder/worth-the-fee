@@ -1,11 +1,11 @@
 # Rakuten Best Buy cash back: does it work, and what is excluded?
 
 Source: https://itsworththefee.com/rakuten-best-buy-cash-back-how-it-works/
-Rate read from Rakuten: 2026-12-20
+Rate read from Rakuten: 2026-12-21
 Facts checked: 2026-12-16
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On December 20, 2026, Rakuten's page for Best Buy showed up to 9% cash back (up to 9 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the highest of our 27 daily readings since Nov 24). BeFrugal's page for Best Buy showed up to 15% cash back the same morning.
+On December 21, 2026, Rakuten's page for Best Buy showed up to 9% cash back (up to 9 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the highest of our 28 daily readings since Nov 24). BeFrugal's page for Best Buy showed up to 20% cash back the same morning.
 
 **Yes, Rakuten pays cash back at Best Buy, and on December 16, 2026 its headline was up to 9%, the highest of the 23 mornings this site has read it** (8% on November 24, 6% from November 25 to December 8, 7.5% from December 9 to 15). On Rakuten's list read December 12, most categories earned 1%; Apple products, consoles, gift cards, services and warranties earn nothing.
 

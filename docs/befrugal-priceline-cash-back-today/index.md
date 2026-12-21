@@ -1,22 +1,23 @@
 # What is BeFrugal's cash back rate at Priceline today?
 
 Source: https://itsworththefee.com/befrugal-priceline-cash-back-today/
-Rates read: 2026-12-20
+Rates read: 2026-12-21
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On December 20, 2026, BeFrugal's Priceline page showed a headline rate of up to 11%; Rakuten's showed up to 4% the same morning. An "up to" rate is a ceiling: it applies to some items or categories only, and most earn less.
+On December 21, 2026, BeFrugal's Priceline page showed a headline rate of up to 11%; Rakuten's showed up to 8% the same morning. An "up to" rate is a ceiling: it applies to some items or categories only, and most earn less.
 
-## BeFrugal and Rakuten at Priceline on December 20, 2026
+## BeFrugal and Rakuten at Priceline on December 21, 2026
 
-| Site | Rate on Dec 20 | Rate on Dec 19 |
+| Site | Rate on Dec 21 | Rate on Dec 20 |
 |---|---|---|
 | BeFrugal | Up to 11% | Up to 11% |
-| Rakuten | Up to 4% | Up to 4% |
+| Rakuten | Up to 8% | Up to 4% |
 
-BeFrugal's headline rate was the higher of the two that morning, by 7 percentage points. A gap between headline rates is not the gap on a given item.
+BeFrugal's headline rate was the higher of the two that morning, by 3 percentage points. A gap between headline rates is not the gap on a given item.
 
 ## Every BeFrugal reading on file for Priceline
 
+- 2026-12-21: Up to 11%
 - 2026-12-20: Up to 11%
 - 2026-12-19: Up to 11%
 - 2026-12-18: Up to 11%
@@ -46,13 +47,13 @@ How BeFrugal's sign-up bonus works: https://itsworththefee.com/befrugal-sign-up-
 ## Quick answers
 
 **How much cash back does BeFrugal show at Priceline today?**
-On December 20, 2026, BeFrugal's Priceline page showed a headline rate of up to 11%; Rakuten's showed up to 4% the same morning. An "up to" rate is a ceiling: it applies to some items or categories only, and most earn less. A rate can change within a day, so the rate BeFrugal shows when you activate is the one that counts.
+On December 21, 2026, BeFrugal's Priceline page showed a headline rate of up to 11%; Rakuten's showed up to 8% the same morning. An "up to" rate is a ceiling: it applies to some items or categories only, and most earn less. A rate can change within a day, so the rate BeFrugal shows when you activate is the one that counts.
 
 **Does BeFrugal or Rakuten show more cash back at Priceline today?**
-On December 20, 2026, BeFrugal's Priceline page showed up to 11% and Rakuten's showed up to 4%. BeFrugal's headline rate was the higher of the two that morning, by 7 percentage points. A gap between headline rates is not the gap on a given item.
+On December 21, 2026, BeFrugal's Priceline page showed up to 11% and Rakuten's showed up to 8%. BeFrugal's headline rate was the higher of the two that morning, by 3 percentage points. A gap between headline rates is not the gap on a given item.
 
 **Has BeFrugal's rate at Priceline changed since the reading before?**
-BeFrugal's headline rate at Priceline was up to 11% on December 19, 2026 and up to 11% on December 20, 2026. It did not change between those two readings. 20 daily readings are on file for this store.
+BeFrugal's headline rate at Priceline was up to 11% on December 20, 2026 and up to 11% on December 21, 2026. It did not change between those two readings. 21 daily readings are on file for this store.
 
 ## Sources
 

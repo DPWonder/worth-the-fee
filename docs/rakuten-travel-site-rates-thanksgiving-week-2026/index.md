@@ -4,7 +4,7 @@ Source: https://itsworththefee.com/rakuten-travel-site-rates-thanksgiving-week-2
 Facts checked: 2026-11-29
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-Headline rates in the reading of December 20, 2026: Expedia up to 3%, Booking.com up to 6% (up to 8% on November 29), Priceline up to 4% (up to 8% on November 29), Hotels.com up to 3%, Vrbo 3%. The rest of this page is as checked on November 29, 2026.
+Headline rates in the reading of December 21, 2026: Expedia up to 3%, Booking.com up to 8%, Priceline up to 8%, Hotels.com up to 3%, Vrbo 3%. The rest of this page is as checked on November 29, 2026.
 
 On the morning of November 29, 2026, the highest hotel rates this site read on Rakuten were up to 8% at Booking.com and Priceline; Expedia and Hotels.com showed up to 3% and Vrbo 3%. The raised travel rates were short: Expedia, Hotels.com and Vrbo showed up to 12% on Thanksgiving and Black Friday only, and were back at 3% the next morning.
 

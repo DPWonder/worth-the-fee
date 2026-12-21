@@ -4,7 +4,7 @@ Source: https://itsworththefee.com/rakuten-target-circle-card-stack/
 Facts checked: 2026-11-23
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-Headline rates in the reading of December 20, 2026: Target 1%. The rest of this page is as checked on November 23, 2026.
+Headline rates in the reading of December 21, 2026: Target 1%. The rest of this page is as checked on November 23, 2026.
 
 Yes, in most cases. Rakuten's terms for Target do not exclude paying with a Target Circle Card, and Rakuten's own Target page describes combining Target Circle offers, a rewards card and cash back on one order. The limits are that only some categories earn the 1% seen on November 23, 2026, a coupon code not listed on Rakuten voids the cash back, and Drive Up orders earn nothing.
 

@@ -1,15 +1,16 @@
 # Rakuten EyeBuyDirect cash back today: up to 15%
 
 Source: https://itsworththefee.com/rakuten-eyebuydirect-cash-back-how-it-works/
-Rates read: 2026-12-20
+Rates read: 2026-12-21
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On December 20, 2026, Rakuten's page for EyeBuyDirect showed up to 15% cash back. Rakuten's terms on that page, read December 2, 2026, say the part of an order paid by insurance earns nothing. That is the highest of our 19 daily readings since Dec 2; the lowest was up to 5%, last seen Dec 18. BeFrugal's page for EyeBuyDirect showed up to 17% cash back the same morning.
+On December 21, 2026, Rakuten's page for EyeBuyDirect showed up to 15% cash back. Rakuten's terms on that page, read December 2, 2026, say the part of an order paid by insurance earns nothing. That is the highest of our 20 daily readings since Dec 2; the lowest was up to 5%, last seen Dec 18. BeFrugal's page for EyeBuyDirect showed up to 17% cash back the same morning.
 
 ## Every reading of EyeBuyDirect
 
 | Day read | Headline rate |
 |---|---|
+| 2026-12-21 | Up to 15% |
 | 2026-12-20 | Up to 15% |
 | 2026-12-19 | Up to 15% |
 | 2026-12-18 | Up to 5% |
@@ -40,13 +41,13 @@ Read 2026-12-02.
 ## Quick answers
 
 **What is the Rakuten cash back rate at EyeBuyDirect today?**
-On December 20, 2026, Rakuten's page for EyeBuyDirect showed up to 15% cash back. Rakuten's terms on that page, read December 2, 2026, say the part of an order paid by insurance earns nothing. That is the highest of our 19 daily readings since Dec 2; the lowest was up to 5%, last seen Dec 18. BeFrugal's page for EyeBuyDirect showed up to 17% cash back the same morning.
+On December 21, 2026, Rakuten's page for EyeBuyDirect showed up to 15% cash back. Rakuten's terms on that page, read December 2, 2026, say the part of an order paid by insurance earns nothing. That is the highest of our 20 daily readings since Dec 2; the lowest was up to 5%, last seen Dec 18. BeFrugal's page for EyeBuyDirect showed up to 17% cash back the same morning.
 
 **What is the highest Rakuten rate EyeBuyDirect has shown?**
-The highest of our 19 daily readings since December 2, 2026 is up to 15% cash back, last seen December 20, 2026. The lowest is up to 5% cash back, last seen December 18, 2026.
+The highest of our 20 daily readings since December 2, 2026 is up to 15% cash back, last seen December 21, 2026. The lowest is up to 5% cash back, last seen December 18, 2026.
 
 **How often does the Rakuten rate at EyeBuyDirect change?**
-In 19 daily readings since December 2, 2026, the headline changed 5 times. It has shown up to 15% cash back since December 19, 2026.
+In 20 daily readings since December 2, 2026, the headline changed 5 times. It has shown up to 15% cash back since December 19, 2026.
 
 **What is excluded from Rakuten cash back at EyeBuyDirect?**
 As read on December 2, 2026 from the terms on Rakuten's page for EyeBuyDirect: The part of an order paid by insurance earns nothing. A coupon code not listed on Rakuten may void the cash back.

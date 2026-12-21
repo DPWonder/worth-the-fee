@@ -1,12 +1,12 @@
 # Which cash back site pays most at Adidas today?
 
 Source: https://itsworththefee.com/which-cash-back-site-pays-most-at-adidas/
-Rates read: 2026-12-20
+Rates read: 2026-12-21
 Publisher: Worth the Fee (independent; this page carries disclosed referral links)
 
-On December 20, 2026, the two sites read that day, BeFrugal and Rakuten, showed the same headline rate at Adidas: 6%. Capital One Shopping has not been read since December 14, 2026 and is not ranked.
+On December 21, 2026, the two sites read that day, BeFrugal and Rakuten, showed the same headline rate at Adidas: 6%. Capital One Shopping has not been read since December 14, 2026 and is not ranked.
 
-| Site | Adidas, 2026-12-20 |
+| Site | Adidas, 2026-12-21 |
 |---|---|
 | Rakuten | Up to 6% |
 | BeFrugal | 6% |
@@ -18,7 +18,7 @@ This page is information, not financial advice.
 
 ## Which cash back site pays the most at Adidas today?
 
-On December 20, 2026, the two sites read that day, BeFrugal and Rakuten, showed the same headline rate at Adidas: 6%. Capital One Shopping has not been read since December 14, 2026 and is not ranked.
+On December 21, 2026, the two sites read that day, BeFrugal and Rakuten, showed the same headline rate at Adidas: 6%. Capital One Shopping has not been read since December 14, 2026 and is not ranked.
 
 ## Do the three sites pay in the same form?
 
@@ -26,5 +26,5 @@ Rakuten pays cash back by check or PayPal, or as Amex or Bilt points. BeFrugal p
 
 ## Is the Adidas rate the same on every item?
 
-Each site states its own exclusions on its Adidas page, and a rate can change within a day. These are the headline rates read once on December 20, 2026; the rate a site shows when you activate is the one that counts.
+Each site states its own exclusions on its Adidas page, and a rate can change within a day. These are the headline rates read once on December 21, 2026; the rate a site shows when you activate is the one that counts.
 

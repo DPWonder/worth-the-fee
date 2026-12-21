@@ -1,11 +1,11 @@
 # Rakuten Saks Fifth Avenue cash back: does it work, and what is excluded?
 
 Source: https://itsworththefee.com/rakuten-saks-fifth-avenue-cash-back-how-it-works/
-Rate read from Rakuten: 2026-12-20
+Rate read from Rakuten: 2026-12-21
 Facts checked: 2026-12-15
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On December 20, 2026, Rakuten's page for Saks Fifth Avenue showed 2% cash back (2 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the lowest of our 27 daily readings since Nov 24). BeFrugal's page for Saks Fifth Avenue showed 11% cash back the same morning.
+On December 21, 2026, Rakuten's page for Saks Fifth Avenue showed 2% cash back (2 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the lowest of our 28 daily readings since Nov 24). BeFrugal's page for Saks Fifth Avenue showed 11% cash back the same morning.
 
 Yes. On Tuesday, December 15, 2026, Rakuten's Saks Fifth Avenue page showed 2% cash back, down from 10% on December 14. On Monday, December 14, it showed 10% cash back, after 2% on December 8 to 13 and 10% on December 7. On November 25, 2026, it showed 12%, with a "was 2%" label. Jewelry is the main exclusion: it earns nothing, and neither do gift cards or orders placed with a Saks associate discount.
 

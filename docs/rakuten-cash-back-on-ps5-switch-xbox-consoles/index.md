@@ -4,7 +4,7 @@ Source: https://itsworththefee.com/rakuten-cash-back-on-ps5-switch-xbox-consoles
 Facts checked: 2026-12-14
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-Headline rates in the reading of December 20, 2026: Best Buy up to 9% (up to 7.5% on December 14), Target 1%, PlayStation Direct 1% (10% on December 14), GameStop none, Walmart none. The rest of this page is as checked on December 14, 2026.
+Headline rates in the reading of December 21, 2026: Best Buy up to 9% (up to 7.5% on December 14), Target 1%, PlayStation Direct 1% (10% on December 14), GameStop none, Walmart none. The rest of this page is as checked on December 14, 2026.
 
 No. On the morning of Monday, December 14, 2026, none of the five big console stores on Rakuten paid cash back on a new game console. Best Buy (up to 7.5%), Target (1%) and PlayStation Direct (10% that morning, up from 1%) all name consoles in their exclusions, and GameStop and Walmart showed no cash back at all. A PS5, PS5 Pro, Nintendo Switch or Xbox bought through Rakuten earns $0 at any of them.
 

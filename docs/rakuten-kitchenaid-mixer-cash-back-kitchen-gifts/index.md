@@ -4,7 +4,7 @@ Source: https://itsworththefee.com/rakuten-kitchenaid-mixer-cash-back-kitchen-gi
 Facts checked: 2026-12-07
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-Headline rates in the reading of December 20, 2026: KitchenAid 9% (3% on December 7), Le Creuset 2%, Sur La Table 2%, Williams Sonoma none. The rest of this page is as checked on December 7, 2026.
+Headline rates in the reading of December 21, 2026: KitchenAid 9% (3% on December 7), Le Creuset 2%, Sur La Table 2%, Williams Sonoma none. The rest of this page is as checked on December 7, 2026.
 
 Yes. On the morning of Monday, December 7, 2026, KitchenAid's page on Rakuten paid 3% cash back, and its terms say cash back is "only available on small and countertop appliances", which is where a stand mixer sits. Major appliances (a KitchenAid fridge or range), gift cards, gift wrap and extended warranties earn nothing. SharkNinja, Le Creuset and Sur La Table paid 2%, and Williams Sonoma showed no cash back at all.
 

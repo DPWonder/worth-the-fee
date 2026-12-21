@@ -1,10 +1,10 @@
-# Is Rakuten having a sale today? Rakuten sale December 20, 2026: Get Triple Cash Back on last-minute gifts
+# Is Rakuten having a sale today? Rakuten sale December 21, 2026: Get Triple Cash Back on last-minute gifts
 
 Source: https://itsworththefee.com/is-rakuten-having-a-sale-today/
-Promotions page read: 2026-12-20
+Promotions page read: 2026-12-21
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-3 stores showed a higher rate than the day before: Bergdorf Goodman (2% to up to 15%), Macy's (4% to 8%), Agoda (3% to 5%). Yes: on December 20, 2026, Rakuten's own promotions page is headed "Get Triple Cash Back on last-minute gifts", with no end date stated. Of the 502 stores this site read that morning, 22 (4%) showed 10% cash back or more and 13 (3%) showed 15% or more, against an average of 9% and 2% of stores read over the previous 7 readings.
+2 stores showed a higher rate than the day before: Priceline (up to 4% to up to 8%), Booking.com (up to 6% to up to 8%). Yes: on December 21, 2026, Rakuten's own promotions page is headed "Get Triple Cash Back on last-minute gifts", with no end date stated. Of the 502 stores this site read that morning, 20 (4%) showed 10% cash back or more and 12 (2%) showed 15% or more, against an average of 9% and 2% of stores read over the previous 7 readings.
 
 Which stores are in Rakuten's Triple Cash Back and each one's rate (read December 20, 2026): https://itsworththefee.com/rakuten-triple-cash-back-december-2026/
 
@@ -12,6 +12,7 @@ The promotions page headline last changed on December 19, 2026, from "Extra Cash
 
 ## Every day read
 
+- 2026-12-21: headline "Get Triple Cash Back on last-minute gifts"; stores at 10% or more 20 of 502; at 15% or more 12 of 502.
 - 2026-12-20: headline "Get Triple Cash Back on last-minute gifts"; stores at 10% or more 22 of 502; at 15% or more 13 of 502.
 - 2026-12-19: headline "Get Triple Cash Back on last-minute gifts"; stores at 10% or more 24 of 500; at 15% or more 14 of 500.
 - 2026-12-18: headline "Extra Cash Back stores"; stores at 10% or more 13 of 501; at 15% or more 9 of 501.
@@ -56,16 +57,16 @@ The promotions page headline last changed on December 19, 2026, from "Extra Cash
 ## Questions
 
 **Is Rakuten having a sale today?**
-3 stores showed a higher rate than the day before: Bergdorf Goodman (2% to up to 15%), Macy's (4% to 8%), Agoda (3% to 5%). Yes: on December 20, 2026, Rakuten's own promotions page is headed "Get Triple Cash Back on last-minute gifts", with no end date stated. Of the 502 stores this site read that morning, 22 (4%) showed 10% cash back or more and 13 (3%) showed 15% or more, against an average of 9% and 2% of stores read over the previous 7 readings.
+2 stores showed a higher rate than the day before: Priceline (up to 4% to up to 8%), Booking.com (up to 6% to up to 8%). Yes: on December 21, 2026, Rakuten's own promotions page is headed "Get Triple Cash Back on last-minute gifts", with no end date stated. Of the 502 stores this site read that morning, 20 (4%) showed 10% cash back or more and 12 (2%) showed 15% or more, against an average of 9% and 2% of stores read over the previous 7 readings.
 
-**Is there a Rakuten sale on December 20, 2026?**
-3 stores showed a higher rate than the day before: Bergdorf Goodman (2% to up to 15%), Macy's (4% to 8%), Agoda (3% to 5%). Yes: on December 20, 2026, Rakuten's own promotions page is headed "Get Triple Cash Back on last-minute gifts", with no end date stated.
+**Is there a Rakuten sale on December 21, 2026?**
+2 stores showed a higher rate than the day before: Priceline (up to 4% to up to 8%), Booking.com (up to 6% to up to 8%). Yes: on December 21, 2026, Rakuten's own promotions page is headed "Get Triple Cash Back on last-minute gifts", with no end date stated.
 
 **Is Rakuten having a double cash back or 15% cash back sale today?**
-Yes: on December 20, 2026, Rakuten's own promotions page is headed "Get Triple Cash Back on last-minute gifts", with no end date stated. 22 of 502 stores read showed 10% or more and 13 showed 15% or more.
+Yes: on December 21, 2026, Rakuten's own promotions page is headed "Get Triple Cash Back on last-minute gifts", with no end date stated. 20 of 502 stores read showed 10% or more and 12 showed 15% or more.
 
 **How many stores are at 10% cash back or more on Rakuten today?**
-Of the 502 stores this site read that morning, 22 (4%) showed 10% cash back or more and 13 (3%) showed 15% or more, against an average of 9% and 2% of stores read over the previous 7 readings.
+Of the 502 stores this site read that morning, 20 (4%) showed 10% cash back or more and 12 (2%) showed 15% or more, against an average of 9% and 2% of stores read over the previous 7 readings.
 
 **When is the next Rakuten Big Give Week or double cash back sale?**
-Rakuten's promotions page gave no date for a coming event on December 20, 2026, and this page does not forecast one. In store readings going back to November 24, 2026, the day with the largest share of stores at 15% or more was November 30, 2026 (81 of 170 stores read), and at 10% or more it was November 27, 2026 (41 of 77 stores read).
+Rakuten's promotions page gave no date for a coming event on December 21, 2026, and this page does not forecast one. In store readings going back to November 24, 2026, the day with the largest share of stores at 15% or more was November 30, 2026 (81 of 170 stores read), and at 10% or more it was November 27, 2026 (41 of 77 stores read).

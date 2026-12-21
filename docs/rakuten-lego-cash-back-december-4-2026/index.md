@@ -4,7 +4,7 @@ Source: https://itsworththefee.com/rakuten-lego-cash-back-december-4-2026/
 Facts checked: 2026-12-04
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-Headline rates in the reading of December 20, 2026: LEGO up to 2.5% (up to 20% on December 4). The rest of this page is as checked on December 4, 2026.
+Headline rates in the reading of December 21, 2026: LEGO up to 2.5% (up to 20% on December 4). The rest of this page is as checked on December 4, 2026.
 
 On December 4, 2026, Rakuten's LEGO page showed up to 20% cash back, marked "was 2.5%": 20% on regular LEGO items and 3% on items LEGO lists as exclusives and hard to find. December 4 is LEGO's day in Rakuten's Holiday Big Deal Reveal, Part 2, and this site's 5 AM Pacific reading is the highest LEGO rate it has recorded.
 

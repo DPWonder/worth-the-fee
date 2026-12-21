@@ -1,62 +1,62 @@
 # Rakuten rates at handbag and accessory stores
 
 Source: https://itsworththefee.com/rakuten-handbags-and-accessories-cash-back-today/
-Rates read: 2026-12-20
+Rates read: 2026-12-21
 Publisher: Worth the Fee (independent; this page ends with a disclosed referral link)
 
-On December 20, 2026, EyeBuyDirect shows the highest headline Rakuten rate among the 39 handbag and accessory stores we read, up to 15%. 1 of the 39 is at the highest rate of our own daily readings since November 24, 2026, and 14 have shown the same rate on every day read.
+On December 21, 2026, EyeBuyDirect shows the highest headline Rakuten rate among the 39 handbag and accessory stores we read, up to 15%. 1 of the 39 is at the highest rate of our own daily readings since November 24, 2026, and 14 have shown the same rate on every day read.
 
-## Every handbag and accessory store we read, by rate on December 20, 2026
+## Every handbag and accessory store we read, by rate on December 21, 2026
 
-| Store | Rate on Dec 20 | Rate on Dec 19 | Against our daily readings |
+| Store | Rate on Dec 21 | Rate on Dec 20 | Against our daily readings |
 |---|---|---|---|
-| EyeBuyDirect | Up to 15% | Up to 15% | The highest of our 19 daily readings since Dec 2; the lowest was up to 5%, last seen Dec 18. |
-| Oakley | Up to 12% | Up to 12% | In our 22 daily readings since Nov 29 it has ranged from up to 4% to up to 25% (the high last seen Nov 30). |
-| Ray-Ban | Up to 12% | Up to 12% | In our 27 daily readings since Nov 24 it has ranged from up to 4% to up to 25% (the high last seen Nov 30). |
-| Maui Jim | 7.5% | 7.5% | The lowest of our 18 daily readings since Dec 3; the highest was 10%, last seen Dec 14. |
-| Jared | 6% | 6% | In our 19 daily readings since Dec 2 it has ranged from 2% to 10% (the high last seen Dec 17). |
-| Kay Jewelers | 6% | 6% | In our 19 daily readings since Dec 2 it has ranged from 2% to 10% (the high last seen Dec 17). |
-| Brilliant Earth | Up to 5% | Up to 5% | The lowest of our 19 daily readings since Dec 2; the highest was up to 10%, last seen Dec 2. |
-| Dooney & Bourke | 5% | 5% | In our 18 daily readings since Dec 3 it has ranged from 2.5% to 10% (the high last seen Dec 14). |
-| Helzberg Diamonds | 4% | 4% | In our 18 daily readings since Dec 3 it has ranged from 2% to 10% (the high last seen Dec 14). |
-| Sunglass Hut | Up to 4% | Up to 4% | The lowest of our 22 daily readings since Nov 29; the highest was up to 15%, last seen Nov 30. |
-| Kendra Scott | 3% | 3% | The lowest of our 19 daily readings since Dec 2; the highest was 10%, last seen Dec 14. |
-| Ross-Simons | 3% | 3% | The lowest of our 18 daily readings since Dec 3; the highest was 5%, last seen Dec 4. |
-| BaubleBar | 2.5% | 2.5% | The lowest of our 18 daily readings since Dec 3; the highest was 10%, last seen Dec 14. |
-| GlassesUSA | 2.5% | 2.5% | The lowest of our 18 daily readings since Dec 2; the highest was 10%, last seen Dec 14. |
-| Samsonite | 2.5% | 2.5% | The lowest of our 19 daily readings since Dec 2; the highest was 10%, last seen Dec 14. |
-| Away | 2% | 5% | The lowest of our 19 daily readings since Dec 2; the highest was 5%, last seen Dec 19. |
-| Calpak | 2% | 2% | Showed the same headline rate on all 18 days we read it since Dec 3. |
-| Coach | 2% | 2% | Showed the same headline rate on all 22 days we read it since Nov 29. |
-| Coach Outlet | 2% | 2% | Showed the same headline rate on all 22 days we read it since Nov 29. |
-| Kate Spade | 2% | 2% | The lowest of our 22 daily readings since Nov 29; the highest was 20%, last seen Dec 1. |
-| Marc Jacobs | 2% | 2% | The lowest of our 18 daily readings since Dec 3; the highest was 10%, last seen Dec 15. |
-| Mejuri | 2% | 2% | Showed the same headline rate on all 18 days we read it since Dec 3. |
-| Michael Kors | 2% | 2% | The lowest of our 22 daily readings since Nov 29; the highest was 15%, last seen Nov 30. |
-| Michael Kors Outlet | 2% | 2% | The lowest of our 18 daily readings since Dec 3; the highest was 10%, last seen Dec 14. |
-| Movado | 2% | 2% | Showed the same headline rate on all 18 days we read it since Dec 3. |
-| Pandora | 2% | 2% | The lowest of our 19 daily readings since Dec 2; the highest was 10%, last seen Dec 14. |
-| Rebecca Minkoff | 2% | 2% | Showed the same headline rate on all 18 days we read it since Dec 3. |
-| Swarovski | 2% | 2% | The lowest of our 19 daily readings since Dec 2; the highest was 10%, last seen Dec 14. |
-| Tory Burch | 2% | 2% | The lowest of our 22 daily readings since Nov 29; the highest was 15%, last seen Nov 30. |
-| Tumi | 2% | 2% | Showed the same headline rate on all 19 days we read it since Dec 2. |
-| Vera Bradley | 2% | 2% | Showed the same headline rate on all 18 days we read it since Dec 3. |
-| Warby Parker | 2% | 2% | Showed the same headline rate on all 19 days we read it since Dec 2. |
-| Zales | 2% | 2% | The lowest of our 22 daily readings since Nov 29; the highest was 15%, last seen Nov 30. |
-| Zenni Optical | 2% | 2% | The lowest of our 19 daily readings since Dec 2; the highest was 10%, last seen Dec 14. |
-| Blue Nile | None | None | Showed the same headline rate on all 19 days we read it since Dec 2. |
-| Burberry | None | None | Showed the same headline rate on all 18 days we read it since Dec 3. |
-| Gucci | None | None | Showed the same headline rate on all 18 days we read it since Dec 3. |
-| Herschel | None | None | Showed the same headline rate on all 18 days we read it since Dec 3. |
-| Kipling | None | None | Showed the same headline rate on all 18 days we read it since Dec 3. |
+| EyeBuyDirect | Up to 15% | Up to 15% | The highest of our 20 daily readings since Dec 2; the lowest was up to 5%, last seen Dec 18. |
+| Oakley | Up to 12% | Up to 12% | In our 23 daily readings since Nov 29 it has ranged from up to 4% to up to 25% (the high last seen Nov 30). |
+| Ray-Ban | Up to 12% | Up to 12% | In our 28 daily readings since Nov 24 it has ranged from up to 4% to up to 25% (the high last seen Nov 30). |
+| Maui Jim | 7.5% | 7.5% | The lowest of our 19 daily readings since Dec 3; the highest was 10%, last seen Dec 14. |
+| Jared | 6% | 6% | In our 20 daily readings since Dec 2 it has ranged from 2% to 10% (the high last seen Dec 17). |
+| Kay Jewelers | 6% | 6% | In our 20 daily readings since Dec 2 it has ranged from 2% to 10% (the high last seen Dec 17). |
+| Brilliant Earth | Up to 5% | Up to 5% | The lowest of our 20 daily readings since Dec 2; the highest was up to 10%, last seen Dec 2. |
+| Dooney & Bourke | 5% | 5% | In our 19 daily readings since Dec 3 it has ranged from 2.5% to 10% (the high last seen Dec 14). |
+| Helzberg Diamonds | 4% | 4% | In our 19 daily readings since Dec 3 it has ranged from 2% to 10% (the high last seen Dec 14). |
+| Sunglass Hut | Up to 4% | Up to 4% | The lowest of our 23 daily readings since Nov 29; the highest was up to 15%, last seen Nov 30. |
+| Kendra Scott | 3% | 3% | The lowest of our 20 daily readings since Dec 2; the highest was 10%, last seen Dec 14. |
+| Ross-Simons | 3% | 3% | The lowest of our 19 daily readings since Dec 3; the highest was 5%, last seen Dec 4. |
+| BaubleBar | 2.5% | 2.5% | The lowest of our 19 daily readings since Dec 3; the highest was 10%, last seen Dec 14. |
+| GlassesUSA | 2.5% | 2.5% | The lowest of our 19 daily readings since Dec 2; the highest was 10%, last seen Dec 14. |
+| Samsonite | 2.5% | 2.5% | The lowest of our 20 daily readings since Dec 2; the highest was 10%, last seen Dec 14. |
+| Away | 2% | 2% | The lowest of our 20 daily readings since Dec 2; the highest was 5%, last seen Dec 19. |
+| Calpak | 2% | 2% | Showed the same headline rate on all 19 days we read it since Dec 3. |
+| Coach | 2% | 2% | Showed the same headline rate on all 23 days we read it since Nov 29. |
+| Coach Outlet | 2% | 2% | Showed the same headline rate on all 23 days we read it since Nov 29. |
+| Kate Spade | 2% | 2% | The lowest of our 23 daily readings since Nov 29; the highest was 20%, last seen Dec 1. |
+| Marc Jacobs | 2% | 2% | The lowest of our 19 daily readings since Dec 3; the highest was 10%, last seen Dec 15. |
+| Mejuri | 2% | 2% | Showed the same headline rate on all 19 days we read it since Dec 3. |
+| Michael Kors | 2% | 2% | The lowest of our 23 daily readings since Nov 29; the highest was 15%, last seen Nov 30. |
+| Michael Kors Outlet | 2% | 2% | The lowest of our 19 daily readings since Dec 3; the highest was 10%, last seen Dec 14. |
+| Movado | 2% | 2% | Showed the same headline rate on all 19 days we read it since Dec 3. |
+| Pandora | 2% | 2% | The lowest of our 20 daily readings since Dec 2; the highest was 10%, last seen Dec 14. |
+| Rebecca Minkoff | 2% | 2% | Showed the same headline rate on all 19 days we read it since Dec 3. |
+| Swarovski | 2% | 2% | The lowest of our 20 daily readings since Dec 2; the highest was 10%, last seen Dec 14. |
+| Tory Burch | 2% | 2% | The lowest of our 23 daily readings since Nov 29; the highest was 15%, last seen Nov 30. |
+| Tumi | 2% | 2% | Showed the same headline rate on all 20 days we read it since Dec 2. |
+| Vera Bradley | 2% | 2% | Showed the same headline rate on all 19 days we read it since Dec 3. |
+| Warby Parker | 2% | 2% | Showed the same headline rate on all 20 days we read it since Dec 2. |
+| Zales | 2% | 2% | The lowest of our 23 daily readings since Nov 29; the highest was 15%, last seen Nov 30. |
+| Zenni Optical | 2% | 2% | The lowest of our 20 daily readings since Dec 2; the highest was 10%, last seen Dec 14. |
+| Blue Nile | None | None | Showed the same headline rate on all 20 days we read it since Dec 2. |
+| Burberry | None | None | Showed the same headline rate on all 19 days we read it since Dec 3. |
+| Gucci | None | None | Showed the same headline rate on all 19 days we read it since Dec 3. |
+| Herschel | None | None | Showed the same headline rate on all 19 days we read it since Dec 3. |
+| Kipling | None | None | Showed the same headline rate on all 19 days we read it since Dec 3. |
 
 ## Quick answers
 
 **Which handbag and accessory store has the highest Rakuten cash back today?**
-On December 20, 2026, EyeBuyDirect shows the highest headline Rakuten rate among the 39 handbag and accessory stores we read, up to 15%. "Up to" means the top category at that store; most items earn less.
+On December 21, 2026, EyeBuyDirect shows the highest headline Rakuten rate among the 39 handbag and accessory stores we read, up to 15%. "Up to" means the top category at that store; most items earn less.
 
 **Which handbag and accessory stores are at their highest Rakuten rate today?**
-On December 20, 2026, 1 of the 39 handbag and accessory stores with at least three daily readings showed the highest rate of our daily readings, which began November 24, 2026: EyeBuyDirect (up to 15%). 14 showed the same rate on every day read.
+On December 21, 2026, 1 of the 39 handbag and accessory stores with at least three daily readings showed the highest rate of our daily readings, which began November 24, 2026: EyeBuyDirect (up to 15%). 14 showed the same rate on every day read.
 
 **Did Rakuten rates at handbag and accessory stores change since yesterday?**
-Yes. Between Dec 19 and Dec 20, 1 went down: Away (5% to 2%). The other 38 read on both days did not change.
+No. All 39 of these stores read on both Dec 20 and Dec 21 showed the same headline rate on both days.

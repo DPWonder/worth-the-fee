@@ -4,7 +4,7 @@ Source: https://itsworththefee.com/rakuten-cash-back-on-tvs-best-buy-lg-samsung/
 Facts checked: 2026-12-07
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-Headline rates in the reading of December 20, 2026: Best Buy up to 9% (up to 6% on December 7), Samsung up to 3% (up to 2% on December 7), Sony 2%, Sam's Club 3% (10% on December 7), Target 1%, Walmart none. The rest of this page is as checked on December 7, 2026.
+Headline rates in the reading of December 21, 2026: Best Buy up to 9% (up to 6% on December 7), Samsung up to 3% (up to 2% on December 7), Sony 2%, Sam's Club 3% (10% on December 7), Target 1%, Walmart none. The rest of this page is as checked on December 7, 2026.
 
 Yes, at most of the big TV stores, but the rate on a TV is often not the store's headline rate. On the morning of Monday, December 7, 2026, Rakuten showed 10% at LG's own store (up from 5% the day before) and 10% at Sam's Club, while Best Buy's "up to 6%" paid only 2% on LG, TCL, Roku and select TVs, 1.5% on Sony TVs and 1% on Samsung and Hisense TVs. Samsung's own store paid 1% on TVs. Target, Walmart and Costco paid nothing on a TV through Rakuten that day.
 
