@@ -17,12 +17,16 @@ grep -q "^$(date +%F)," research/rakuten-rates.csv 2>/dev/null || .venv/bin/pyth
 .venv/bin/python rates.py --missing 2>/dev/null | head -1
 grep -q "^$(date +%F)," research/card-offers.csv 2>/dev/null || .venv/bin/python offers.py >/dev/null 2>&1 || echo "Card offers not refreshed today."
 grep -q "^$(date +%F)," research/program-offers.csv 2>/dev/null || .venv/bin/python program_offers.py >/dev/null 2>&1 || echo "Program offers not read today."
+# Owner chat 2026-12-21: what Rakuten pays for opening a card, one request a day; the pages carry the day of the last reading.
+.venv/bin/python rakuten_cards.py 2>/dev/null || echo "Rakuten card offers not read today."
 # Owner 2026-12-19: the Rakuten bonus pages carry today's date once today's readings still say what the page says (dates only; asks rakuten.com at most once a day).
 .venv/bin/python redate_bonus.py 2>/dev/null || echo "Bonus pages not re-dated today."
 grep -q "^$(date +%F)," research/rakuten-events.csv 2>/dev/null || .venv/bin/python events.py >/dev/null 2>&1 || echo "Rakuten promotions page not read today."
 # BeFrugal's store pages, one at a time (about 8 minutes, once a day); the publish goes on without them if they cannot be read.
 grep -q "^$(date +%F)," research/befrugal-rates.csv 2>/dev/null || .venv/bin/python befrugal_rates.py >/dev/null 2>&1 || echo "BeFrugal rates not read today."
 [ ! -f research/cos-reader-on ] || grep -q "^$(date +%F)," research/capital-one-shopping-rates.csv 2>/dev/null || .venv/bin/python cos_rates.py >/dev/null 2>&1 || echo "Capital One Shopping rates not read today."   # owner 2026-12-14: Capital One Shopping is read only while the file research/cos-reader-on exists; without it this line does nothing and the pages show its last readings, dated
+# Owner chat 2026-12-21: a finished draft goes live on its day, ahead of the store pages, inside the same limit (never stops a publish).
+[ ! -d research/private/drafts ] || .venv/bin/python release_draft.py || true
 # New pages a day are limited across every desk (Google cut the site's views after it grew too fast in November).
 [ -f research/private/pages_today.py ] && { .venv/bin/python research/private/pages_today.py || { echo "PAGE LIMIT: today's new pages are over the limit. Move the unpublished new page(s) out of content/ to research/private/held-pages/, add a line to research/private/queue.md to release them tomorrow, and publish again. Fixes and links to existing pages are not limited."; exit 1; }; }
 # Owner chat 2026-12-20: store pages release by themselves, as many as the day's new-page limit has room for (never stops a publish).

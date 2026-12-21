@@ -33231,6 +33231,33 @@ Amex Offers, Chase Offers and similar deals are added to a card in the issuer's 
 
 One limit from Rakuten's side: if you choose Amex Membership Rewards points as your Rakuten payout, its terms say promotions with certain other US card issuers offered through Rakuten will not be available to you. See [Amex points instead of cash](/rakuten-amex-points-instead-of-cash/).
 
+## Does Rakuten pay you to open a credit card?
+
+Yes, for some cards. Rakuten's public credit card page, read signed out on December 21, 2026, listed 13 cards that earn cash back when a new account is approved, and 7 of them stood above the earlier amount Rakuten shows beside them. The highest was Citi Strata Elite, $325. Rakuten pays this itself, so it comes on top of any welcome offer from the bank.
+
+| Card | Rakuten pays | Earlier amount Rakuten shows |
+|---|---|---|
+| Citi Strata Elite | $325 | $50 |
+| Bank of America Travel Rewards | $305 | $75 |
+| Bank of America Premium Rewards | $285 | $75 |
+| Citi Double Cash | $255 | $50 |
+| Citi Strata | $255 | $50 |
+| Citi Strata Premier | $255 | $50 |
+| Chase Freedom Unlimited | up to $100 | $25 |
+
+**Is it high right now?** Doctor of Credit keeps a dated log of these amounts. On December 19, 2026 it put the Citi cards, at $325 for Strata Elite and $255 for the other three, level with or above the highest it had seen; on December 16 the same cards stood at $300 and $225. Bank of America has paid more before: the log has Travel Rewards at $400 on September 28 and Premium Rewards at $425 on October 6. Rakuten gives no end date, and in November readers of Frequent Miler reported Citi amounts dropping from $150 back to $50 overnight. The "earlier amount" in the table is the one Rakuten prints beside the new one, not last week's figure.
+
+What Rakuten's pages for the Citi cards ask, as read on December 21, 2026 (the Bank of America and Chase conditions were not read, so check them on the card's Rakuten page):
+
+- **Start on Rakuten.** Open the card's page there, press through, and finish the whole application in the same browser session. An application through any other link, a friend's referral link included, does not earn this cash back.
+- **New, approved cardholders only,** and the account has to stay open for at least 3 months.
+- **One card bonus per Rakuten account.** Pick the card you would keep without it.
+- **It is not instant.** Rakuten says the cash back is added to the account within a few months.
+
+You need a Rakuten account first. Joining is free, and Thrifty Traveler's July 2026 guide to one of these offers describes joining and then applying. The same guide says a card application does not count as spending toward the [$50 new-member bonus](/rakuten-bonus-qualifying-purchase-what-counts/), which takes $50 of ordinary purchases. Doctor of Credit's December 2026 posts report that amounts differ from one account to another and change within days, so the figure in your own account is the one that counts.
+
+Applying can affect your credit score, and interest on a carried balance would soon cost more than any amount in the table. This site earns nothing from these card applications; its Rakuten link is for joining Rakuten.
+
 ## Steps that keep tracking intact
 
 1. Start at Rakuten, or activate in the extension, before adding items to the cart.
@@ -33264,6 +33291,12 @@ No. Rakuten says a click from another rewards site disables its cash back.
 - [Rakuten: Black Friday](https://www.rakuten.com/black-friday)
 - [Rakuten: Cyber Monday](https://www.rakuten.com/cyber-monday)
 - [Rakuten: Membership Rewards points terms](https://www.rakuten.com/help/article/american-express-membership-rewards-points-at-rakuten-terms-360017609913)
+- [Rakuten: Credit cards](https://www.rakuten.com/banking-finance/credit-cards)
+- [Rakuten: Citi Double Cash Card](https://www.rakuten.com/shop/citidoublecashcard)
+- [Doctor of Credit: Citi cards on Rakuten](https://www.doctorofcredit.com/rakuten-adds-more-citi-cards-to-portal/)
+- [Doctor of Credit: Bank of America cards on Rakuten](https://www.doctorofcredit.com/rakuten-adds-bank-of-america-cards-to-portal-up-to-150/)
+- [Frequent Miler: Rakuten cash back on Citi cards](https://frequentmiler.com/rakuten-offering-cashback-on-citi-cards/)
+- [Thrifty Traveler: Citi Strata Premier through Rakuten](https://thriftytraveler.com/deals/credit-card/citi-strata-premier-rakuten-offer/)
 - [The Points Guy: Maximizing online shopping portals](https://thepointsguy.com/loyalty-programs/maximizing-online-shopping-portals)
 - Rakuten store pages for [Target](https://www.rakuten.com/target.com), [Ulta](https://www.rakuten.com/ulta.com), [Kohl's](https://www.rakuten.com/kohls.com) and [Macy's](https://www.rakuten.com/macys.com)
 

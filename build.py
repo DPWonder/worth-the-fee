@@ -309,6 +309,41 @@ def wait_tokens(text, where=""):
     return re.sub(r"\{\{(wait|avg):([a-z0-9]+)\}\}", fill, text)
 
 
+_RKCARDS = []
+
+
+def card_tokens(text, where=""):
+    """Owner chat 2026-12-21: what Rakuten pays for opening a credit card changes within days, so a page writes these and every
+    build fills them from the newest day in research/rakuten-card-offers.csv (rakuten_cards.py, one reading a day):
+      {{rkcards:day}} {{rkcards:listed}} {{rkcards:raised}}   the day read, cards listed, cards above the earlier amount shown
+      {{rkcards:top}} {{rkcards:second}} {{rkcards:max}}        the two highest, as "Citi Strata Elite, $325", and the top amount
+      {{rkcards:raisedtable}} {{rkcards:table}}               the raised cards (the five highest when none is), and all cards
+    No token names a card: Rakuten can drop one any morning, and that must never stop a publish."""
+    if "{{rkcards:" not in text:
+        return text
+    if not _RKCARDS:
+        rows = list(csv.DictReader((ROOT / "research" / "rakuten-card-offers.csv").open()))
+        last = max(r["date"] for r in rows)
+        _RKCARDS.extend(sorted((r for r in rows if r["date"] == last), key=lambda r: (-float(r["amount"]), r["card"])))
+    rows = _RKCARDS
+    amt = lambda r: ("up to " if r["up_to"] else "") + "$" + r["amount"]
+    was = lambda r: "$" + r["was"] if r["was"] else "none shown"
+    up = [r for r in rows if r["was"] and float(r["amount"]) > float(r["was"])]
+    y, m, d = map(int, rows[0]["date"].split("-"))
+    table = lambda rs: "| Card | Rakuten pays | Earlier amount Rakuten shows |\n|---|---|---|\n" + "\n".join(
+        f"| {r['card']} | {amt(r)} | {was(r)} |" for r in rs)
+    vals = {"day": f"{date(y, m, d):%B} {d}, {y}", "listed": str(len(rows)), "raised": str(len(up)),
+            "top": f"{rows[0]['card']}, {amt(rows[0])}", "second": f"{rows[1]['card']}, {amt(rows[1])}", "max": "$" + rows[0]["amount"],
+            "raisedtable": table(up or rows[:5]), "table": table(rows)}
+
+    def one(m):
+        if m.group(1) not in vals:
+            raise SystemExit(f"{{{{rkcards:{m.group(1)}}}}} is not a known token ({where})")
+        return vals[m.group(1)]
+
+    return re.sub(r"\{\{rkcards:([a-z]+)\}\}", one, text)
+
+
 def live_tokens(text, where=""):
     """Owner chat 2026-12-20 (Dom: "there's a lot of stale data every day ... make sure this is fully automated"): a title,
     description or sentence that states a store's Rakuten rate writes {{rate:Store}} in place of the number, and
@@ -316,7 +351,7 @@ def live_tokens(text, where=""):
     cannot go stale. A store name that is not in the readings stops the build, so a typo is seen the same day."""
     if "{{" not in text:
         return text
-    text = wait_tokens(bf_tokens(text, where), where)
+    text = card_tokens(wait_tokens(bf_tokens(text, where), where), where)
 
     def one(m):
         h = RATE_HIST.get(m.group(1).strip())

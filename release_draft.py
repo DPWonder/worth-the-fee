@@ -1,0 +1,37 @@
+"""Puts a finished page live on its day, inside the day's new-page limit (owner chat 2026-12-21). A draft in
+research/private/drafts/ whose first line is "release: YYYY-MM-DD" moves into content/ on the first publish on or after that
+day, when research/private/pages_today.py still has room; it runs before release_terms.py, so it takes its place ahead of the
+day's store pages. `checked:` becomes the day it goes live, because its figures are filled from that morning's reading.
+One page per publish. It never replaces a page that exists and never stops a publish."""
+import re, subprocess, sys
+from datetime import date
+from pathlib import Path
+
+ROOT = Path(__file__).parent
+DRAFTS = ROOT / "research" / "private" / "drafts"
+
+
+def main():
+    today = date.today().isoformat()
+    for f in sorted(DRAFTS.glob("*.md")) if DRAFTS.exists() else []:
+        first, _, body = f.read_text().partition("\n")
+        m = re.fullmatch(r"release: (\d{4}-\d\d-\d\d)", first.strip())
+        to = ROOT / "content" / f.name
+        if not m or m.group(1) > today or to.exists():
+            continue
+        out = subprocess.run([sys.executable, str(ROOT / "research" / "private" / "pages_today.py")], capture_output=True, text=True, cwd=ROOT).stdout
+        room = re.search(r"(\d+) left of", out)
+        if not room or int(room.group(1)) < 1:
+            print(f"release_draft.py: {f.stem} waits, no new-page room today")
+            return
+        to.write_text(re.sub(r"(?m)^checked: .*$", f"checked: {today}", body, count=1))
+        f.rename(f.with_suffix(".released"))
+        print(f"release_draft.py: {f.stem} goes live today")
+        return
+
+
+if __name__ == "__main__":
+    try:
+        main()
+    except Exception as e:   # never stops a publish
+        print("release_draft.py did not run:", e)
