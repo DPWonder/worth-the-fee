@@ -1,10 +1,10 @@
 # Chase checking referral link, December 2026: $175, $400 or $650
 
 Source: https://itsworththefee.com/chase-checking-referral-link-december-2026/
-Facts checked: 2026-12-03
+Facts checked: 2026-12-21
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-A Chase checking referral link read on December 3, 2026 showed three new-customer bonuses: $175 on Chase Secure Banking after 10 qualifying transactions in 60 days, $400 on Chase Total Checking after $1,000 of direct deposits within 90 days, and $650 on Chase Premier Plus Checking after $15,000 of new money deposited within 30 days and held for 90 days. Chase's own Total Checking page, read the same day, showed no bonus figure, only a line saying existing customers can refer a friend.
+A Chase checking referral link read on December 10, 2026 showed three new-customer bonuses: $175 on Chase Secure Banking after 10 qualifying transactions in 90 days, $400 on Chase Total Checking after $1,000 of direct deposits within 90 days, and $650 on Chase Premier Plus Checking after $15,000 of new money held for 90 days. Chase's public offer page for Total Checking, read on December 21, 2026, showed the same $400 after $1,000 of direct deposits within 90 days.
 
 This page is information, not financial advice. The button on this page is this site's own refer-a-friend link. If you open an eligible account through it, the person who runs this site gets $50 from Chase, up to $500 a year. That money comes from Chase and does not reduce your bonus.
 
@@ -12,7 +12,7 @@ This page is information, not financial advice. The button on this page is this 
 
 | Account | Bonus | What you have to do | Monthly fee | Read |
 |---|---|---|---|---|
-| Chase Secure Banking | $175 | Open the account and make at least 10 qualifying transactions within 60 days of enrolling in the offer (90 days when re-read on December 8, 2026) | $4.95, or $0 with $250+ of qualifying electronic deposits in the statement period, or an owner aged 17 to 24 | December 3, 2026 |
+| Chase Secure Banking | $175 | Open the account and make at least 10 qualifying transactions within 90 days of enrolling in the offer (it was 60 days on December 3, 2026) | $4.95, or $0 with $250+ of qualifying electronic deposits in the statement period, or an owner aged 17 to 24 | December 3, 2026 |
 | Chase Total Checking | $400 | Open the account and receive direct deposits totaling $1,000 or more within 90 days of enrolling | $15, or $0 with any one of: $500+ of qualifying electronic deposits, a $1,500+ balance at the start of each day, a $5,000+ average balance across linked Chase deposits and investments, or a linked qualifying checking account | December 3, 2026 |
 | Chase Premier Plus Checking | $650 | Deposit $15,000 or more in new money within 30 days of enrolling, and keep at least $15,000 for 90 days | $25, or $0 with a $15,000+ average balance across qualifying accounts, a linked qualifying checking account or mortgage, or an owner who is a current servicemember or veteran | December 3, 2026 |
 
@@ -32,7 +32,7 @@ Restated from the terms on Chase's referral page, December 3, 2026:
 
 Chase's terms say the direct deposit must be an electronic deposit of a paycheck, pension or government benefits such as Social Security, from an employer or the government. Zelle and other person-to-person payments do not count, and neither do micro-deposits (the small amounts sent to verify an account). More: [the Chase Total Checking $400 bonus, step by step](/chase-total-checking-400-bonus-how-it-works/).
 
-Re-read on December 8, 2026: the same three amounts, and the Secure Banking offer now gives 90 days for the 10 transactions instead of 60. Chase's public offer page showed the same $400 on Total Checking, open to January 27, 2027; the two routes side by side are on [Chase checking referral link or opening directly](/chase-checking-referral-link-vs-opening-directly/).
+Re-read on December 8 and December 10, 2026: the same three amounts, and the Secure Banking offer gives 90 days for the 10 transactions instead of the 60 read on December 3. Chase's public offer page showed the same $400 on Total Checking, open to January 27, 2027; the two routes side by side are on [Chase checking referral link or opening directly](/chase-checking-referral-link-vs-opening-directly/).
 
 ## Who should skip it
 
@@ -46,7 +46,7 @@ This is a bank account offer. The Chase Sapphire credit card referral is a separ
 ## Quick answers
 
 **What is the Chase checking referral bonus in December 2026?**
-On December 3, 2026 the referral page showed $175 on Secure Banking, $400 on Total Checking after $1,000 of direct deposits within 90 days, and $650 on Premier Plus Checking after $15,000 of new money held for 90 days.
+On December 10, 2026 the referral page showed $175 on Secure Banking, $400 on Total Checking after $1,000 of direct deposits within 90 days, and $650 on Premier Plus Checking after $15,000 of new money held for 90 days.
 
 **Can I get the Chase checking bonus if I already bank with Chase?**
 Not if you have a Chase checking account now. Chase's terms exclude existing checking customers and anyone whose checking account was closed in the last 90 days.

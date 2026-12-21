@@ -55,6 +55,21 @@ PAGES = [
         ("description: Read ", ": join by 11:59 PM Pacific on December 31, 2026."),
         ("under the offer terms read again on ", ". That date is the last day to join on this offer"),
     ]),
+    # owner 2026-12-21: both Sapphire referral pages carried their December 2 reading for 19 days while Chase's public page was
+    # read every morning (research/card-offers.csv). Only the public page's date moves here; the referral page's own reading
+    # stays as last read on December 16, because no job opens our referral links (Dom, 2026-12-16). No request is made.
+    ("chase-sapphire-preferred-referral-link-december-2026", date(2026, 12, 31), ("sapphire_preferred",), [
+        ("description: Chase's public page, read ", ": 75,000 points after $5,000 in 3 months."),
+        ("the same bonus Chase's public page showed that day and again on ", "."),
+        ("75,000 points after $5,000 in 3 months | Every reading from December 1 to ", " |"),
+        ("Chase's public page showed the same on ", "."),
+    ]),
+    ("chase-sapphire-reserve-referral-link-december-2026", date(2026, 12, 31), ("sapphire_reserve",), [
+        ("description: Chase's public page, read ", ": 100,000 points after $6,000 in 3 months."),
+        ("the same bonus Chase's public page showed that day and again on ", "."),
+        ("100,000 points after $6,000 in 3 months | Every reading from December 1 to ", " |"),
+        ("Chase's public page showed the same on ", "."),
+    ]),
 ]
 
 
@@ -109,6 +124,20 @@ def period_from_file():
     return None
 
 
+CARDS = ROOT / "research" / "card-offers.csv"
+CARD_OFFER = {"sapphire_preferred": ("Chase Sapphire Preferred", "75,000", "$5,000", "3"),
+              "sapphire_reserve": ("Chase Sapphire Reserve", "100,000", "$6,000", "3")}
+
+
+def card_today(key, today):
+    """True when this morning's reading of Chase's public page still gives the offer the page states. From the file only."""
+    if not CARDS.exists():
+        return False
+    name, *offer = CARD_OFFER[key]
+    return any(r["date"] == today.isoformat() and r["card"] == name and r["source"] == "public"
+               and [r["points"], r["spend"], r["months"]] == offer for r in csv.DictReader(CARDS.open()))
+
+
 READERS = {"refer": None, "own50": own50_today, "welcome10": welcome10_today, "period": period_today}
 
 
@@ -131,6 +160,7 @@ def redate(text, places, today):
 def main(test=False):
     today = date.today()
     read = {"refer": refer_today(today)}
+    read.update({k: card_today(k, today) for k in CARD_OFFER})
     if period_from_file() is not None:   # already read this morning by program_offers.py: no request needed
         read["period"] = period_from_file()
     asked_before = TRIED.exists() and TRIED.read_text().strip() == today.isoformat()  # an earlier run today already asked

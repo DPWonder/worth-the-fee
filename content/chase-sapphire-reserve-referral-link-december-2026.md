@@ -1,24 +1,24 @@
 ---
 title: Chase Sapphire Reserve referral link, December 2026: 100,000 points
 slug: chase-sapphire-reserve-referral-link-december-2026
-description: Read December 2, 2026: a Chase Sapphire referral page showed 100,000 points on the Reserve after $6,000 of purchases in 3 months, same as the public page.
+description: Chase's public page, read December 21, 2026: 100,000 points after $6,000 in 3 months. A referral page showed the same when last read on December 16.
 topic: chase
 cta: chase
-checked: 2026-12-02
+checked: 2026-12-21
 ---
 
-A Chase Sapphire referral page read on December 2, 2026 showed 100,000 bonus points on the Sapphire Reserve after $6,000 of purchases in the first 3 months, the same bonus Chase's public page showed that day. Chase states one figure on the page for every applicant, so the number on the page you apply from is the one that applies.
+A Chase Sapphire referral page read on December 16, 2026 showed 100,000 bonus points on the Sapphire Reserve after $6,000 of purchases in the first 3 months, the same bonus Chase's public page showed that day and again on December 21, 2026. Chase states one figure on the page for every applicant, so the number on the page you apply from is the one that applies.
 
-This page is information, not financial advice. The button on this page is this site's own refer-a-friend link. It opens Chase's Sapphire referral page, which showed offers for both Sapphire cards when read on December 2, 2026. If you are approved, the person who runs this site earns Chase points. The referrer's points come from Chase, not from the applicant's bonus.
+This page is information, not financial advice. The button on this page is this site's own refer-a-friend link. It opens Chase's Sapphire referral page, which showed offers for both Sapphire cards when read on December 16, 2026. If you are approved, the person who runs this site earns Chase points. The referrer's points come from Chase, not from the applicant's bonus.
 
 ## The offer as read
 
 | Item | What was read | Date read |
 |---|---|---|
-| Reserve bonus on the referral page | 100,000 points | December 2, 2026 |
-| Purchases needed | $6,000 | December 2, 2026 |
-| Time allowed | First 3 months | December 2, 2026 |
-| Reserve bonus on Chase's public page | 100,000 points after $6,000 in 3 months | December 2, 2026 |
+| Reserve bonus on the referral page | 100,000 points | Every reading from December 1 to December 16, 2026 |
+| Purchases needed | $6,000 | December 16, 2026 |
+| Time allowed | First 3 months | December 16, 2026 |
+| Reserve bonus on Chase's public page | 100,000 points after $6,000 in 3 months | Every reading from December 1 to December 21, 2026 |
 | Annual fee | $795 | November 22, 2026 |
 
 How long this offer will stay is not confirmed. Chase's card page says "Offers may vary depending on where you apply." Each morning's reading is kept on [Chase Sapphire bonus today](/chase-sapphire-bonus-today/).
@@ -41,7 +41,7 @@ A referral link changes where the application starts. No source read says it cha
 
 ## Referral link or public page
 
-On December 2, 2026 the two matched for the Reserve. The gaps recorded in sources read, in 2021 and summer 2026, were on the Sapphire Preferred. The comparison is on [referral against public and in-branch offers](/chase-sapphire-referral-vs-public-offer/).
+On December 16, 2026, the last day both were read, the two matched for the Reserve. The gaps recorded in sources read, in 2021 and summer 2026, were on the Sapphire Preferred. The comparison is on [referral against public and in-branch offers](/chase-sapphire-referral-vs-public-offer/).
 
 ## The fee next to the bonus
 
@@ -58,10 +58,10 @@ The Reserve's annual fee is $795, against $95 for the Sapphire Preferred. A trav
 ## Quick answers
 
 **How many points is the Chase Sapphire Reserve referral bonus in December 2026?**
-On December 2, 2026 the referral page showed 100,000 points after $6,000 of purchases in the first 3 months. Offers change, so the page itself is the figure that applies.
+On December 16, 2026 the referral page showed 100,000 points after $6,000 of purchases in the first 3 months. Offers change, so the page itself is the figure that applies.
 
 **Is the Chase Sapphire Reserve referral bonus higher than the public offer?**
-Not on December 2, 2026, when both showed 100,000 points after $6,000 in 3 months.
+Not on December 16, 2026, when both showed 100,000 points after $6,000 in 3 months. Chase's public page showed the same on December 21, 2026.
 
 **Can a Sapphire Preferred cardholder get the Sapphire Reserve bonus?**
 Yes, if they never earned the Reserve bonus and Chase approves them. Holding the Preferred has not blocked it since January 2026.

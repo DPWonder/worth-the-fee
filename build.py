@@ -3519,6 +3519,9 @@ LASTMOD_FILE = ROOT / "research" / "static-lastmod.json"
 RATES_TODAY = "rakuten-cash-back-rates-today-by-store/"
 LLMS_CORE = ["rakuten-referral-link-december-2026", "capital-one-shopping-referral-link-december-2026",
              "amex-platinum-referral-link-december-2026", "chase-sapphire-preferred-referral-link-december-2026",
+             # owner 2026-12-21: the other cards our own links reach; ChatGPT's model named the Gold and Blue Cash pages that day
+             "amex-gold-referral-link-december-2026", "amex-blue-cash-referral-link-december-2026",
+             "chase-sapphire-reserve-referral-link-december-2026", "chase-checking-referral-link-december-2026",
              "befrugal-referral-link-december-2026", "fetch-referral-code-december-2026",
              "cash-back-sign-up-bonuses-compared", "how-does-rakuten-work-step-by-step", "rakuten-50-bonus-how-it-works", "is-rakuten-legit-how-it-makes-money",
              # owner 2026-12-21: the last day to join (re-dated each morning through Dec 31) and the daily BeFrugal count
@@ -4214,7 +4217,7 @@ def build():
 <p class="lede">Every refer-a-friend link on this site, in one place. Each box says what the offer was when we last checked and what we receive.</p>
 <p class="disclosure">These are referral links. We earn points or cash if you sign up through one. Compare with the company's public offer first; it can be higher. <a href="{BASE}disclosure/">How we earn</a>.</p>
 <p>Joining one of the cash back programs for the first time? <a href="{BASE}cash-back-sign-up-bonuses-compared/">The five sign-up bonuses side by side</a>, with what each asks you to do.</p>
-<p>Each referral link or code, with the offer as read this month: <a href="{BASE}rakuten-referral-link-december-2026/">Rakuten</a> &middot; <a href="{BASE}capital-one-shopping-referral-link-december-2026/">Capital One Shopping</a> &middot; <a href="{BASE}amex-platinum-referral-link-december-2026/">Amex Platinum</a> &middot; <a href="{BASE}chase-sapphire-preferred-referral-link-december-2026/">Chase Sapphire Preferred</a> &middot; <a href="{BASE}chase-sapphire-reserve-referral-link-december-2026/">Chase Sapphire Reserve</a> &middot; <a href="{BASE}befrugal-referral-link-december-2026/">BeFrugal</a> &middot; <a href="{BASE}fetch-referral-code-december-2026/">Fetch</a></p>
+<p>Each referral link or code, with the offer as read this month: <a href="{BASE}rakuten-referral-link-december-2026/">Rakuten</a> &middot; <a href="{BASE}capital-one-shopping-referral-link-december-2026/">Capital One Shopping</a> &middot; <a href="{BASE}amex-platinum-referral-link-december-2026/">Amex Platinum</a> &middot; <a href="{BASE}amex-gold-referral-link-december-2026/">Amex Gold</a> &middot; <a href="{BASE}amex-blue-cash-referral-link-december-2026/">Amex Blue Cash</a> &middot; <a href="{BASE}chase-sapphire-preferred-referral-link-december-2026/">Chase Sapphire Preferred</a> &middot; <a href="{BASE}chase-sapphire-reserve-referral-link-december-2026/">Chase Sapphire Reserve</a> &middot; <a href="{BASE}chase-checking-referral-link-december-2026/">Chase checking</a> &middot; <a href="{BASE}befrugal-referral-link-december-2026/">BeFrugal</a> &middot; <a href="{BASE}fetch-referral-code-december-2026/">Fetch</a></p>
 {offer_boxes}
 <h2>Before you use one</h2>
 <ul><li>Offers vary by applicant and change without notice. The company's page is the final word.</li>
