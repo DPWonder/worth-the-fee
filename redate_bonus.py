@@ -47,6 +47,10 @@ PAGES = [
     ]),
     # owner 2026-12-21: the page about the last day to join carried its December 6 reading for 15 days, in the weeks the
     # question matters most. Its date moves only when today's reading still gives the $50 offer and December 31 as the end.
+    ("is-the-rakuten-50-bonus-real", date(2026, 12, 31), ("refer", "period"), [
+        ("description: Yes, and open: re-read ", ", Rakuten pays a new member $50 after $50 of purchases in 90 days, for referral sign-ups by December 31."),
+        ("**Is it open today? Yes, read ", ".** Rakuten's refer-a-friend page still states $50 for a new member who signs up through a member's referral link"),
+    ]),
     ("when-does-the-rakuten-50-bonus-offer-end", date(2026, 12, 31), ("refer", "period"), [
         ("description: Read ", ": join by 11:59 PM Pacific on December 31, 2026."),
         ("under the offer terms read again on ", ". That date is the last day to join on this offer"),
