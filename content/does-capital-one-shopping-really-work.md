@@ -1,13 +1,13 @@
 ---
-title: Does Capital One Shopping really work? What it does, Amazon, in store
+title: "What is the Capital One Shopping extension and app? How it works"
 slug: does-capital-one-shopping-really-work
-description: Read December 4, 2026: yes, online. It compares prices, applies coupons and pays Shopping Rewards as gift cards; in-store orders earn nothing.
+description: "Read December 21, 2026: a free extension and app that compares prices, tries coupons and pays rewards as gift cards. In-store orders earn nothing."
 topic: more
 cta: capitaloneshopping
-checked: 2026-12-04
+checked: 2026-12-21
 ---
 
-Yes, Capital One Shopping works for online shopping: as read on December 4, 2026, its free browser extension and app compare prices, try coupon codes at checkout and pay Shopping Rewards at partner stores, which are redeemed for e-gift cards, not cash. It does not earn rewards on in-store orders, and on Amazon it compares prices but its Amazon page showed no rewards rate.
+The Capital One Shopping extension and phone app are free: they compare prices, try coupon codes at checkout and pay Shopping Rewards at partner stores. You press Activate, finish the order in the same visit, and redeem the rewards for e-gift cards, not cash, from a $5.00 balance. No Capital One card is needed. It works for online orders only: as read on December 21, 2026, in-store orders earn nothing, and its Amazon page showed no rewards rate.
 
 This page is information, not financial advice. The button on this page is this site's own referral link; if you join through it and qualify, the person who runs this site also gets Capital One Shopping rewards. That is a reason to check the claims here against the sources listed at the bottom.
 
@@ -15,13 +15,24 @@ More on it: [is Capital One Shopping worth it](/is-capital-one-shopping-worth-it
 
 ## What it does
 
-Capital One Shopping has three parts. Each is described on its own help center, read December 4, 2026.
+Capital One Shopping has three parts. Each is described on its own help center, read December 21, 2026.
 
 - **Price comparison.** The help center says it looks for lower prices while you shop on Amazon and finds offers from other sellers. Its store pages also describe price-drop alerts.
-- **Coupons.** The extension finds coupon codes and applies them at checkout. Its Amazon page listed 100 coupon codes on December 4, 2026.
+- **Coupons.** The extension finds coupon codes and applies them at checkout. Its Amazon page listed 100 coupon codes on December 21, 2026.
 - **Shopping Rewards.** At partner stores you press the Activate button in the extension, or buy in the app, and earn a percentage back as Shopping Rewards.
 
 It is free to use, per the help center. You do not need a Capital One card or bank account. Capital One's own page, dated November 19, 2026, says it searches more than 100,000 online retailers.
+
+## How it works, step by step
+
+1. Add the extension to Chrome, Firefox, Edge or Safari, or get the app for iPhone or Android, and create an account.
+2. Shop as usual. On an Amazon product page the extension looks for the same item at other sellers; the help center says the lowest match appears within 10 to 15 seconds.
+3. At the cart or checkout of a participating store, press "try codes". It tests the codes it knows and applies the one that saves the most.
+4. Where a rewards rate is offered, press Activate and stay on the page until the order is placed.
+5. Wait. The order shows as pending after a few days, and the help center gives 30 to 90 days for rewards to be confirmed; for travel, as many as 90 days after the stay is over.
+6. From $5.00 of confirmed rewards, choose an e-gift card. A phone number that no other account uses is needed to redeem.
+
+It earns its money from stores: they pay it a commission on orders, and it may share part of that with you as rewards. The full service is for addresses in the United States, without Puerto Rico and the US Virgin Islands; its help center says features are limited elsewhere.
 
 ## What the rewards rates looked like
 
@@ -44,7 +55,7 @@ Three of the ten rates moved in two days. Nike fell from 5% to 1%, Home Depot fr
 
 ## Does it work on Amazon?
 
-Partly. The price comparison works there: the help center says the desktop extension looks for lower prices while you shop on Amazon. Coupons are listed too. But Capital One Shopping's Amazon store page, read December 4, 2026, showed no Shopping Rewards rate. Whether any Amazon order earns rewards is not confirmed.
+Partly. The price comparison works there: the help center says the desktop extension looks for lower prices while you shop on Amazon. Coupons are listed too. But Capital One Shopping's Amazon store page, read December 4 and again December 21, 2026, showed no Shopping Rewards rate. Whether any Amazon order earns rewards is not confirmed.
 
 ## Does it work in store?
 
@@ -61,19 +72,19 @@ The help center names a few causes. Each is a step you control.
 
 ## How the rewards are paid
 
-Shopping Rewards are not money. The help center says they do not have a cash value. The terms of service, last updated November 5, 2026, say they may never be redeemed for cash.
+Shopping Rewards are not money. The help center says they do not have a cash value. The terms of service, read December 21, 2026, say they may never be redeemed for cash.
 
-You redeem them for e-gift cards. The terms set a $5.00 minimum and say all redemptions are final. The help center says gift cards are digital, can take up to three business days to arrive, and cannot be refunded or exchanged. Unused rewards on a valid account do not expire, but a closed account loses them.
+You redeem them for e-gift cards. The terms set a $5.00 minimum. The help center says gift cards are digital, can take up to three business days to arrive, and cannot be refunded or exchanged. Unused rewards on a valid account do not expire, but a closed account loses them.
 
 ## Which gift cards are on offer today
 
-Not confirmed. The redemption catalog sits behind a sign-in, and this site could not read it on December 4, 2026. The help center says you can choose from dozens of retailers and that retailers are added or removed from time to time. An AwardWallet guide dated June 21, 2026 counted roughly 120 gift cards. Whether an Amazon gift card is on the list today is not confirmed. A gift card to a store you already use is close to cash; one to a store you never use is not.
+The full catalog sits behind a sign-in, and this site has not read it. Capital One's own page, dated November 19, 2026, names Ulta, Dick's Sporting Goods and Marriott among more than 120 retailers; the help center says the list changes from time to time. An AwardWallet guide dated June 21, 2026 counted roughly 120 gift cards. Whether an Amazon gift card is on the list today is not confirmed. A gift card to a store you already use is close to cash; one to a store you never use is not.
 
 ## Who should skip it
 
 - Anyone who wants cash in a bank account. Rewards come back as gift cards.
 - Anyone who shops mostly in store.
-- Anyone who wants rewards on Amazon orders. No Amazon rate was shown on December 4, 2026.
+- Anyone who wants rewards on Amazon orders. No Amazon rate was shown on December 21, 2026.
 - Anyone who keeps another rewards extension switched on. Only one can track an order.
 - Anyone not comfortable with what the extension collects. See [is Capital One Shopping safe](/is-capital-one-shopping-safe/).
 
@@ -87,7 +98,7 @@ Read December 6, 2026, a referral link showed an $80 referral bonus while Capita
 Yes, for online orders. It compares prices, applies coupons and pays Shopping Rewards at partner stores, redeemed for e-gift cards from $5.00.
 
 **Does Capital One Shopping work on Amazon?**
-The price comparison and coupons do. Its Amazon store page showed no rewards rate on December 4, 2026.
+The price comparison and coupons do. Its Amazon store page showed no rewards rate on December 21, 2026.
 
 **Does Capital One Shopping work in store?**
 Not for rewards. Its help center lists in-store orders among purchases that do not earn Shopping Rewards.

@@ -6,7 +6,7 @@ One plain request per page: no sign-in, no form, no referral link, no second try
 without the sentence looked for, no line is written for that program that day. A field that is not found is left
 empty. Nothing is guessed, converted or carried over from another day."""
 import csv, html, re, sys, urllib.request
-from datetime import date
+from datetime import date, datetime
 from pathlib import Path
 
 ROOT = Path(__file__).parent
@@ -115,7 +115,7 @@ def keep_period(t, today):
     page about the last day to join can be re-dated each morning from a reading already made (redate_bonus.py), with no
     extra request. Never stops a reading."""
     try:
-        m = re.search(r"and ending (\d{1,2}:\d\d [AP]M PT [A-Z][a-z]+ \d{1,2}, \d{4})", t)
+        m = re.search(r"\bending (\d{1,2}:\d\d [AP]M PT [A-Z][a-z]+ \d{1,2}, \d{4})", t)
         if not m:
             return
         old = list(csv.reader(PERIOD.open())) if PERIOD.exists() else [["date", "ends_as_stated"]]
@@ -138,7 +138,23 @@ def read():
     return rows
 
 
+READ_AT = ROOT / "research" / "program-offers-read-at.txt"   # the moment of the newest reading
+
+
+def fresh():
+    """--daily: today's rows are there and were read at 5 AM or later. A reading made just after midnight (January 1, when Rakuten's offer
+    period turns) is made once more by the first publish of the morning, because the page may have changed since (owner 2026-12-21)."""
+    today = date.today().isoformat()
+    if not OUT.exists() or not any(l.startswith(today + ",") for l in OUT.open()):
+        return False
+    at = READ_AT.read_text().strip() if READ_AT.exists() else ""
+    now = datetime.now()
+    return not (at.startswith(today) and at[11:13] < "05" and now.hour >= 5)
+
+
 if __name__ == "__main__":
+    if "--daily" in sys.argv and fresh():
+        sys.exit(0)
     rows = read()
     if "--test" in sys.argv:
         for r in rows:
@@ -151,4 +167,5 @@ if __name__ == "__main__":
     old = [r for r in old if r and r[0] != today]
     with OUT.open("w", newline="") as f:
         csv.writer(f).writerows(old + rows)
+    READ_AT.write_text(datetime.now().isoformat(timespec="minutes") + "\n")
     print(f"{len(rows)} program offers read: " + ", ".join(r[1] for r in rows))

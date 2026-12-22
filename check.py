@@ -4,6 +4,7 @@ import re
 import sys
 from pathlib import Path
 
+import next_terms
 from build import CATEGORIES, GENERATED, LINKS, TOPICS, faq_pairs, parse
 
 ROOT = Path(__file__).parent
@@ -29,7 +30,7 @@ for p in pages:
         bad("no cta")
     words = len(body.split())
     # the rate tracker is written by rates.py and grows by one table row per tracked store
-    if (words < 430 or words > 2000) and s != "rakuten-cash-back-rates-today-by-store":
+    if (words < 430 or words > (2020 if next_terms.state() else 2000)) and s != "rakuten-cash-back-rates-today-by-store":
         bad(f"{words} words")
     # strip source list and link targets before word checks
     main = body.split("## Sources")[0]
@@ -105,6 +106,9 @@ if long_titles:
     print(f"warning: {len(long_titles)} content titles are over 70 characters")
     for n, s in long_titles:
         print(f" ~ {n} chars: {s}")
+# a warning, not a failure: sentences that name December 31 and would not take their January wording (next_terms.py)
+for x in next_terms.lost() if not next_terms.state() else []:
+    print("warning: January wording no longer finds this sentence:", x)
 # a warning, not a failure: pages that carry a card or cash back offer and were last checked more than 14 days ago, oldest
 # first, so the daily job can refresh them
 from extras_data import STALE_DAYS, stale_offer_pages

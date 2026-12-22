@@ -11,12 +11,14 @@ done
 trap 'rm -rf "$L"' EXIT
 # Take in anything the cloud backup run pushed (it runs only on days this Mac did not publish).
 git pull -q --rebase --autostash origin main 2>/dev/null || echo "Could not pull first; continuing."
+# WTF_QUICK=1 (the January switch, 12:04 AM): the day's long readings are left to the 6:13 AM refresh.
+if [ "${WTF_QUICK:-}" != 1 ]; then
 # Once a day, read today's Rakuten store rates into the tracker page (skipped quietly if Rakuten cannot be read).
 grep -q "^$(date +%F)," research/rakuten-rates.csv 2>/dev/null || .venv/bin/python rates.py >/dev/null 2>&1 || echo "Rate tracker not refreshed today."
 # Stores that did not answer the day's first reading are asked again, one at a time, on every publish until they answer.
 .venv/bin/python rates.py --missing 2>/dev/null | head -1
 grep -q "^$(date +%F)," research/card-offers.csv 2>/dev/null || .venv/bin/python offers.py >/dev/null 2>&1 || echo "Card offers not refreshed today."
-grep -q "^$(date +%F)," research/program-offers.csv 2>/dev/null || .venv/bin/python program_offers.py >/dev/null 2>&1 || echo "Program offers not read today."
+.venv/bin/python program_offers.py --daily >/dev/null 2>&1 || echo "Program offers not read today."
 # Owner chat 2026-12-21: what Rakuten pays for opening a card, one request a day; the pages carry the day of the last reading.
 .venv/bin/python rakuten_cards.py 2>/dev/null || echo "Rakuten card offers not read today."
 # Owner 2026-12-19: the Rakuten bonus pages carry today's date once today's readings still say what the page says (dates only; asks rakuten.com at most once a day).
@@ -25,6 +27,7 @@ grep -q "^$(date +%F)," research/rakuten-events.csv 2>/dev/null || .venv/bin/pyt
 # BeFrugal's store pages, one at a time (about 8 minutes, once a day); the publish goes on without them if they cannot be read.
 grep -q "^$(date +%F)," research/befrugal-rates.csv 2>/dev/null || .venv/bin/python befrugal_rates.py >/dev/null 2>&1 || echo "BeFrugal rates not read today."
 [ ! -f research/cos-reader-on ] || grep -q "^$(date +%F)," research/capital-one-shopping-rates.csv 2>/dev/null || .venv/bin/python cos_rates.py >/dev/null 2>&1 || echo "Capital One Shopping rates not read today."   # owner 2026-12-14: Capital One Shopping is read only while the file research/cos-reader-on exists; without it this line does nothing and the pages show its last readings, dated
+fi
 # Owner chat 2026-12-21: a finished draft goes live on its day, ahead of the store pages, inside the same limit (never stops a publish).
 [ ! -d research/private/drafts ] || .venv/bin/python release_draft.py || true
 # New pages a day are limited across every desk (Google cut the site's views after it grew too fast in November).
@@ -47,7 +50,13 @@ git push -q origin main
 ./private-sync.sh "${1:-Update site}" || true
 # GitHub's deploy sometimes fails with a server error (seen 2026-11-25). Wait for it and ask again, up to 6 times.
 R=DPWonder/worth-the-fee; sha=$(git rev-parse HEAD); tries=0; i=0; live=no
+# GitHub can file a deploy under the commit before it (seen 2026-12-21, 3:47 PM), so the page itself is asked too: the first changed page, as built.
+same_live() {
+  u=$(head -1 changed-urls.txt 2>/dev/null); [ -n "$u" ] || return 1
+  f="docs/${u#https://itsworththefee.com/}index.html"; [ -f "$f" ] && curl -sL --max-time 20 "$u" 2>/dev/null | cmp -s - "$f"
+}
 while [ $i -lt 40 ]; do
+  if [ $i -ge 2 ] && same_live; then live=yes; break; fi
   st=$(gh run list -R $R -w pages-build-deployment -L 1 --json headSha,status,conclusion -q '.[0].headSha+" "+.[0].status+" "+.[0].conclusion' 2>/dev/null || true)
   case "$st" in
     "$sha completed success") live=yes; break;;

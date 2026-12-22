@@ -25,6 +25,7 @@ import extras_streaks
 import extras_reveal
 import extras_search
 import extras_tools
+import next_terms
 import og
 
 ROOT = Path(__file__).parent
@@ -96,6 +97,9 @@ def _rakuten_join_text():
         day_re = r"((?:January|February|March|April|May|June|July|August|September|October|November|December) \d{1,2}, \d{4})"
         to_day = lambda s: datetime.strptime(s, "%B %d, %Y").date()
         r = LINKS["rakuten"]
+        january = next_terms.join_text(r["top"], r["offer"], r["we_get"])
+        if january:
+            return january
         rows = [x for x in csv.DictReader((ROOT / "research" / "program-offers.csv").open()) if x["program"] == "Rakuten"]
         newest = max(rows, key=lambda x: x["date"])
         if newest["bonus_as_stated"] != rb.REFER_BONUS or newest["condition_as_stated"] != rb.REFER_CONDITION:
@@ -357,7 +361,7 @@ def bonus_tokens(text, where=""):
     research/program-offers.csv (this site's own reading of Rakuten's live page, one a day), research/rakuten-offer-period.csv (the
     last day to join as that page states it) and research/rakuten-bonus-reports.csv (what dated public reports said it was, typed once).
       {{rkbonus:now}} {{rkbonus:spend}} {{rkbonus:window}} {{rkbonus:day}} {{rkbonus:by}}   today's amount, the purchases it asks for and in
-                                                 how long, the day read, and the last moment to join (nothing once that has passed)
+                                                 how long, the day read, and the last moment to join (or that it has passed)
       {{rkbonus:yes}} {{rkbonus:short}} {{rkbonus:open}} {{rkbonus:wait}}   is today's amount the highest: one word, a phrase, the opening
                                                  sentence, and what the record says about waiting. True both ways round.
       {{rkbonus:days}} {{rkbonus:since}} {{rkbonus:same}}   mornings read, the first of them, and whether the amount moved
@@ -393,7 +397,9 @@ def bonus_tokens(text, where=""):
         # the last days the $50 has outlived: two from dated reports, then every last day read on the page itself that a later $50 reading passed
         fifty = [D(r["date"]) for r in live if money(r["bonus_as_stated"]) == "$50"]
         gone = [date(2025, 9, 30), date(2026, 9, 30)]
-        gone += sorted({said(p["ends_as_stated"]) for p in period if fifty and said(p["ends_as_stated"]) < fifty[-1]} - set(gone))
+        # the last day the page still names counts only after a week of $50 readings past it: minutes after midnight the page may just be late
+        still = said(period[-1]["ends_as_stated"])
+        gone += sorted({d for d in (said(p["ends_as_stated"]) for p in period) if fifty and d < fifty[-1] and (d != still or (fifty[-1] - d).days >= 7)} - set(gone))
         names = [long(d) for d in gone]
         window = re.search(r"within (\d+ days)", live[-1]["condition_as_stated"])
         ends = period[-1]["ends_as_stated"]
@@ -404,7 +410,8 @@ def bonus_tokens(text, where=""):
         table += [f"| {r['when']} | {money(r['new_member'])} | {money(r['spend'])} | [{r['by']}]({r['url']}) |" for r in told]
         _RKBONUS.update({
             "now": now, "spend": cur[4], "window": window.group(1) if window else "90 days", "day": long(last),
-            "by": f", and has to join by {ends.replace(' PT ', ' Pacific time on ')}" if said(ends) >= last else "",
+            "by": (f", and has to join by {ends.replace(' PT ', ' Pacific time on ')}" if said(ends) >= last else
+                   f"; the joining period in Rakuten's terms ended on {long(said(ends))}, and no new last day was posted when the page was read"),
             "yes": "Yes" if high else "No",
             "short": f"{now} is the highest referral bonus on record" if high else f"{now} now, {money(top)} at its highest",
             "open": (f"Yes. {now} is the highest referral bonus for a new member in this record, which goes back to May 2020: $30 in 2020 and 2021, "
@@ -422,6 +429,7 @@ def bonus_tokens(text, where=""):
             "table": "| When | New member got | After spending | Who dated it |\n|---|---|---|---|\n" + "\n".join(table)})
         if len(gone) == 2:
             _RKBONUS["moved"] = _RKBONUS["moved"].replace(" all passed", " both passed")
+        _RKBONUS.update(next_terms.tokens())
 
     def one(m):
         if m.group(1) not in _RKBONUS:
@@ -660,6 +668,22 @@ def _categories():
 
 
 CATEGORIES = _categories()
+
+
+def _category_away():
+    """The category addresses that are not built today: none on a normal day, all of them once the readings are over 2 days old. Text that
+    links to them then carries the words without the link, so no reader meets a missing page and a publish is not stopped for it (owner
+    2026-12-21, found by the January rehearsal)."""
+    try:
+        names = {r["category"].strip().lower() for r in csv.DictReader((ROOT / "research" / "store-categories.csv").open())}
+    except Exception:
+        return set()
+    every = {f"rakuten-{re.sub(r'[^a-z0-9]+', '-', c).strip('-')}-cash-back-today" for c in names}
+    return {p for p in every - {c["path"].strip("/") for c in CATEGORIES} if not (ROOT / "content" / f"{p}.md").exists()}
+
+
+CATEGORY_AWAY = _category_away()
+CATEGORY_LINK = re.compile(r"\[([^\]\n]+)\]\(/(rakuten-[a-z0-9-]+-cash-back-today)/\)")
 
 
 def category_links_html():
@@ -1165,9 +1189,9 @@ def home_rates_html():
             f'<a href="{BASE}rakuten-rate-history/">Every reading since November 24</a> &middot; '
             f'<a href="{BASE}how-does-rakuten-work-step-by-step/">How Rakuten works, before you join</a> &middot; '
             f'<a href="{BASE}cash-back-sign-up-bonuses-compared/">Sign-up bonuses at five cash back programs, side by side</a> &middot; '
-            f'<a href="{BASE}rakuten-referral-link-december-2026/">Rakuten referral link, December 2026</a> &middot; '
-            f'<a href="{BASE}capital-one-shopping-referral-link-december-2026/">Capital One Shopping referral link, December 2026</a> &middot; '
-            f'<a href="{BASE}rakuten-sign-up-bonus-december-2026/">Rakuten sign-up bonus, December 2026</a></p>'
+            f'<a href="{BASE}rakuten-referral-link-december-2026/">Rakuten referral link, {next_terms.month_of("rakuten-referral-link-december-2026")}</a> &middot; '
+            f'<a href="{BASE}capital-one-shopping-referral-link-december-2026/">Capital One Shopping referral link, {next_terms.month_of("capital-one-shopping-referral-link-december-2026")}</a> &middot; '
+            f'<a href="{BASE}rakuten-sign-up-bonus-december-2026/">Rakuten sign-up bonus, {next_terms.month_of("rakuten-sign-up-bonus-december-2026")}</a></p>'
             f'{category_links_html()}{mini_cta(["rakuten"])}</div></section>')
 
 
@@ -2155,7 +2179,9 @@ def esc(s):
 
 
 def parse(path):
-    text = path.read_text()
+    src = next_terms.file_for(path)   # owner 2026-12-21: the January edition of a join page takes over with the first January reading
+    text = next_terms.ours(src.read_text() if src != path else next_terms.reword(path.stem, path.read_text()))
+    text = CATEGORY_LINK.sub(lambda m: m.group(1) if m.group(2) in CATEGORY_AWAY else m.group(0), text)
     m = re.match(r"^---\n(.*?)\n---\n(.*)$", text, re.S)
     if not m:
         raise SystemExit(f"no frontmatter: {path}")
@@ -2169,10 +2195,13 @@ def parse(path):
         if _k in meta:
             meta[_k] = live_tokens(meta[_k], path.name)
     body = live_tokens(re.sub(r"^# .*\n+", "", m.group(2).strip()), path.name)
-    if "{{rkbonus:" in m.group(2):   # owner 2026-12-21: the bonus history is as fresh as the morning's reading of Rakuten's page
+    # owner 2026-12-21: the bonus history is as fresh as the morning's reading of Rakuten's page. Not a page that says "checked_by: hand":
+    # there one row fills itself and the rest was read by a person on the day named (Microsoft Cashback vs Rakuten).
+    if "{{rkbonus:" in m.group(2) and meta.get("checked_by") != "hand":
         meta["checked"] = max(str(meta.get("checked") or ""), _RKBONUS["iso"])
     if "{{cos_counts}}" in body:   # owner 2026-12-08 (D2): today's Rakuten vs Capital One Shopping store count
         body = body.replace("{{cos_counts}}", extras_cos.lead_counts())
+    meta["title"] = next_terms.title_for(path.stem, meta.get("title", ""), meta.get("checked"))
     meta["body"] = body
     meta["topic"] = meta.get("topic") or (meta["cta"][0] if meta["cta"] else "amex")
     if meta["topic"] not in TOPICS:
@@ -2415,7 +2444,7 @@ def join_line():
     except Exception:
         pass
     return (f'<p class="minicta"><span><strong>Not a Rakuten member yet?</strong> {esc(offer)}{how} This is a referral link: we earn '
-            f'if you sign up. The terms as read this month: <a href="{BASE}{REFERRAL_PAGE}">Rakuten referral link, December 2026</a>.</span> '
+            f'if you sign up. The terms as read this month: <a href="{BASE}{REFERRAL_PAGE}">Rakuten referral link, {next_terms.month_of(REFERRAL_PAGE)}</a>.</span> '
             f'<a class="btn small" rel="sponsored nofollow" data-go="rakuten" data-pos="mid" href="{BASE}go/rakuten/">'
             f'{esc(LINKS["rakuten"]["button"])}</a></p>')
 
@@ -2430,8 +2459,9 @@ QUICK_KEYS = ("capitaloneshopping", "rakuten", "amex", "chase", "chasechecking")
 # Owner 2026-12-08 (huddle, D4): how the bonus turns from pending into paid, from links.json's offer lines and the page's own text.
 QUALIFY_PAGES = {"capital-one-shopping-sign-up-bonus", "rakuten-50-bonus-how-it-works",
                  "rakuten-sign-up-bonus-december-2026", "rakuten-referral-link-vs-signing-up-directly"}
-QUALIFY = {"rakuten": ["Join through the link.", "Spend $50 on qualifying purchases within 90 days of joining.",
-                       "Returned, canceled or exchanged orders and most gift cards do not count toward the $50."],
+_ASKS, _DAYS = next_terms.asks()   # $50 and 90 days, until a January reading says otherwise
+QUALIFY = {"rakuten": ["Join through the link.", f"Spend {_ASKS} on qualifying purchases within {_DAYS} of joining.",
+                       f"Returned, canceled or exchanged orders and most gift cards do not count toward the {_ASKS}."],
            "capitaloneshopping": ["Join through the link (no Capital One card needed).", "Install the browser extension within 7 days.",
                                   "Spend at least $10 within 30 days, verify your email and keep using the extension for 90 days."]}
 
@@ -2474,7 +2504,7 @@ def quick_join():
     screens on the pages that convert. Additive only: nothing already on the page moves, and the full dated offer text stays
     in the box below. Amounts come from links.json; a program whose amount cannot be read is left out."""
     said = {"capitaloneshopping": (_bonus("capitaloneshopping", r"\$(\d+) in rewards"), "Capital One Shopping: ${a} in rewards for a new user who joins through a link"),
-            "rakuten": (_bonus("rakuten", r"\$(\d+) bonus after you join"), "Rakuten: ${a} after $50 of qualifying purchases for a new member who joins through a link" + _rk_end()),
+            "rakuten": (_bonus("rakuten", r"\$(\d+) bonus after you join"), "Rakuten: ${a} after " + _ASKS + " of qualifying purchases for a new member who joins through a link" + _rk_end()),
             # Owner 2026-12-08 (Dom 11:31 AM): the card and bank links had no quick line; Amex pays this site most per press.
             "amex": (_bonus("amex", r'"as high as ([\d,]+)"'), "Amex: its referral page shows a welcome offer as high as {a} Membership Rewards points, and yours before you apply (it may be lower)"),
             "chase": (_bonus("chase", r"showed ([\d,]+) bonus points on Sapphire Preferred"), "Chase Sapphire Preferred: {a} bonus points after $5,000 of purchases in the first 3 months on its referral page"),
@@ -2524,7 +2554,7 @@ def first_order_line():
     rak = _bonus("rakuten", r"\$(\d+) bonus after you join")
     bef = _bonus("befrugal", r"gets a \$(\d+) sign-up bonus")
     parts = [p for p in (cos and f'Capital One Shopping ${cos} in rewards (<a href="{BASE}{COS_BONUS_PAGE}">terms and steps</a>)',
-                         rak and f'Rakuten ${rak} after $50 of qualifying spend (<a href="{BASE}{REFERRAL_PAGE}">terms</a>)',
+                         rak and f'Rakuten ${rak} after {_ASKS} of qualifying spend (<a href="{BASE}{REFERRAL_PAGE}">terms</a>)',
                          bef and f"BeFrugal ${bef} once you earn $10 in cash back") if p]
     if not parts:
         return ""
@@ -2646,7 +2676,7 @@ def referral_bridge(path):
     if "fetch" in path and path != fetch_main:
         # Four Fetch pages split "fetch referral code" (3,600 searches a month); the others point at one (review 6, 2026-12-04)
         return (f'<div class="wrap narrow"><p class="bridge">Looking for the code itself? It is on <a href="{BASE}{fetch_main}">'
-                f'Fetch referral code, December 2026</a>, with the steps to enter it before your first receipt.</p></div>')
+                f'Fetch referral code, {next_terms.month_of("fetch-referral-code-december-2026")}</a>, with the steps to enter it before your first receipt.</p></div>')
     if path.startswith(("rakuten", "is-the-rakuten", "is-there-a-rakuten", "can-you-add-a-rakuten", "how-long-does-the-rakuten",
                         "when-does-the-rakuten")) and any(w in path for w in ("referral", "bonus", "refer-a-friend")):
         # Already-member line (COO audit WTF-1, 2026-12-04): a Rakuten bonus page reader who already has Rakuten earns us
@@ -2681,7 +2711,7 @@ def referral_bridge_rakuten(path):
     if path.startswith("rakuten"):
         return (f'<div class="wrap narrow"><p class="bridge">New to Rakuten? A new member who joins through a member\'s referral link '
                 f'can get a bonus on top of the cash back; this month\'s amount and terms are on <a href="{BASE}{REFERRAL_PAGE}">'
-                f'Rakuten referral link, December 2026</a>.{_bonus_today_link()} Every current sign-up bonus: <a href="{BASE}offers/">current referral offers</a>.</p>'
+                f'Rakuten referral link, {next_terms.month_of(REFERRAL_PAGE)}</a>.{_bonus_today_link()} Every current sign-up bonus: <a href="{BASE}offers/">current referral offers</a>.</p>'
                 f'{first_order_line()}</div>')
     return ""
 

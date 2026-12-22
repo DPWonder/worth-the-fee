@@ -1,0 +1,322 @@
+"""What the site says about Rakuten's referral offer once the December 2026 period is over (owner 2026-12-21, for January 1, 2027).
+
+Nothing here acts before a reading of Rakuten's refer-a-friend page dated START or later is in research/program-offers.csv. From that
+build on: (1) a page with a file of the same name in content-next/ is built from that file; (2) the sentences below, which name December 31
+on other pages, take their January wording; (3) the text beside the join button follows the reading. All of it is filled from the reading,
+so it is right whether the page shows the same amount with a new last day, another amount, or still the period that ended.
+
+  python next_terms.py    lists any sentence below that is no longer found exactly once on its page (check.py runs this too)
+"""
+import csv, re, sys
+from datetime import date, datetime, timedelta
+from pathlib import Path
+
+ROOT = Path(__file__).parent
+START = "2027-01-01"
+NEXT = ROOT / "content-next"
+OFFERS = ROOT / "research" / "program-offers.csv"
+PERIOD = ROOT / "research" / "rakuten-offer-period.csv"
+OTHERS = ROOT / "research" / "rakuten-other-bonuses-read.txt"   # the last day the $10 and rakuten.com/50 were both read as the pages state them
+MONTHS = "January|February|March|April|May|June|July|August|September|October|November|December"
+_STATE = {}
+
+
+def long(d):
+    return f"{d:%B} {d.day}, {d.year}"
+
+
+def said(t):
+    return datetime.strptime(re.search(rf"(?:{MONTHS}) \d{{1,2}}, \d{{4}}", t).group(0), "%B %d, %Y").date()
+
+
+# the ways a page can word the purchases and the days (the first is Rakuten's in December 2026)
+ASKED = (r"spend(?:s|ing)? (?:at least |a total of )?(\$\d+)", r"purchases? (?:that )?(?:of|totaling|total) (?:at least )?(\$\d+)", r"total(?:s|ing)? (?:at least )?(\$\d+)")
+WITHIN = (r"within (?:the |your |their )?(?:first )?(\d+) days", r"in (?:the |your |their )?first (\d+) days", r"(\d+) days (?:of|from|after) (?:joining|signing)")
+
+
+def first(patterns, words):
+    return next((m for m in (re.search(p, words) for p in patterns) if m), None)
+
+
+def state():
+    """The newest reading of Rakuten's page in plain values, or {} while the newest one is from before START."""
+    if _STATE:
+        return _STATE
+    rows = [r for r in csv.DictReader(OFFERS.open()) if r["program"] == "Rakuten" and r["bonus_as_stated"].strip()]
+    if not rows or rows[-1]["date"] < START:
+        return {}
+    r = rows[-1]
+    spend, window = first(ASKED, r["condition_as_stated"]), first(WITHIN, r["condition_as_stated"])
+    if not spend or not window:   # never filled in from December: a page of another shape is for the owner to read
+        raise SystemExit("Rakuten's page no longer states the purchases or the days in the words this site reads; "
+                         "read https://www.rakuten.com/referral by hand and write the January pages from it (january-2027/MIDNIGHT.md).")
+    periods = [p for p in csv.DictReader(PERIOD.open()) if p["date"] <= r["date"]]
+    read, end = date.fromisoformat(r["date"]), said(periods[-1]["ends_as_stated"])
+    same = [r]   # the readings since START that say the same thing: the first of them dates the sentences on other pages, so they do not change daily
+    for x in reversed(rows[:-1]):
+        p = [q for q in periods if q["date"] <= x["date"]]
+        if x["date"] < START or not p or (x["bonus_as_stated"], x["condition_as_stated"], said(p[-1]["ends_as_stated"])) != (
+                r["bonus_as_stated"], r["condition_as_stated"], end) or (said(p[-1]["ends_as_stated"]) >= date.fromisoformat(x["date"])) != (end >= read):
+            break
+        same.append(x)
+    old = [x for x in rows if (x["bonus_as_stated"]) != r["bonus_as_stated"]]
+    _STATE.update(now=r["bonus_as_stated"].strip(), spend=spend.group(1), window=f"{window.group(1)} days", days=int(window.group(1)), read=read,
+                  day=long(read), since=long(date.fromisoformat(same[-1]["date"])), end=end, last=long(end), open=end >= read,
+                  before=(old[-1]["bonus_as_stated"].strip(), long(date.fromisoformat(old[-1]["date"]))) if old else None)
+    return _STATE
+
+
+ROLL = ("amex-blue-cash-referral-link", "amex-gold-referral-link", "amex-platinum-referral-link", "befrugal-referral-link", "capital-one-shopping-referral-link",
+        "chase-checking-referral-link", "chase-sapphire-preferred-referral-link", "chase-sapphire-reserve-referral-link", "fetch-referral-code",
+        "rakuten-referral-link", "rakuten-sign-up-bonus")   # the pages whose address says december-2026 and that go on being read
+
+
+def month_of(slug):
+    """The month such a page speaks about: December 2026 until its own newest reading is from January or later."""
+    slug = slug.strip("/")
+    if (NEXT / f"{slug}.md").exists():
+        s = state()
+        return f"{s['read']:%B} {s['read'].year}" if s else "December 2026"
+    f = ROOT / "content" / f"{slug}.md"
+    m = re.search(r"^checked: (\d{4}-\d\d-\d\d)$", f.read_text(), re.M) if f.exists() else None
+    d = date.fromisoformat(m.group(1)) if m else date(2026, 12, 31)
+    return f"{d:%B} {d.year}" if d.isoformat() >= START else "December 2026"
+
+
+FOLLOW = tuple(f"{r}-december-2026" for r in ROLL) + (
+    "cash-back-sign-up-bonuses-compared", "capital-one-shopping-sign-up-bonus", "does-topcashback-have-a-sign-up-bonus", "does-fetch-have-a-sign-up-bonus",
+    "rakuten-vs-topcashback")   # their titles name the month the terms were last read in; a title that names the month of a count is not here
+
+
+def title_for(slug, title, checked):
+    """The month in such a title follows the page's own reading day (checked:), so nobody has to retype it in January."""
+    if slug not in FOLLOW or str(checked or "") < START:
+        return title
+    d = date.fromisoformat(str(checked))
+    return title.replace("December 2026", f"{d:%B} {d.year}")
+
+
+def asks():
+    """(purchases asked for, days to make them), as last read; December's until January is read."""
+    s = state()
+    return (s["spend"], s["window"]) if s else ("$50", "90 days")
+
+
+def period_words(checked):
+    """The sentence on /rakuten-sign-up-bonus-today/ about the period for joining: December's words until January is read."""
+    s = state()
+    if not s:
+        return "give 11:59 PM Pacific on December 31, 2026 as the end of the period for joining."
+    return (f"give 11:59 PM Pacific on {s['last']} as the last moment to join." if s["open"] else
+            f"named a period for joining that ended on {s['last']}; no new last day was posted when the page was read on {s['day']}.")
+
+
+def file_for(path):
+    """The January edition of a page once a January reading is in; until then, and for every other page, the page itself."""
+    n = NEXT / path.name
+    return n if n.exists() and state() else path
+
+
+def others_read():
+    """The day the $10 welcome bonus and rakuten.com/50 were last read as the pages state them."""
+    if OTHERS.exists():
+        return long(date.fromisoformat(OTHERS.read_text().strip()))
+    m = re.search(r"^checked: (\d{4}-\d\d-\d\d)$", (ROOT / "content" / "rakuten-sign-up-bonus-december-2026.md").read_text(), re.M)
+    return long(date.fromisoformat(m.group(1)))
+
+
+def tokens():
+    """The {{rkbonus:...}} words only the January editions use. {} before START."""
+    s = state()
+    if not s:
+        return {}
+    now, spend, window, day, last = s["now"], s["spend"], s["window"], s["day"], s["last"]
+    was = f" It was {s['before'][0]} when last read on {s['before'][1]}." if s["before"] and s["before"][1].endswith("2026") else ""
+    up = s["open"]
+    return {
+        "month": f"{s['read']:%B} {s['read'].year}", "others": others_read(), "buyby": long(s["read"] + timedelta(days=s["days"])),
+        "offer": f"{now} after {spend} of purchases" if up else f"{now} still shown, no new last day yet",
+        "first": (f"As read on {day}, a Rakuten referral link gives a new member a {now} bonus after qualifying purchases totaling at least {spend} within "
+                  f"{window} of joining, for people who join by 11:59 PM Pacific on {last}.{was}" if up else
+                  f"As read on {day}, Rakuten's refer-a-friend page still shows a {now} bonus for a new member who joins through a member's link and makes "
+                  f"qualifying purchases totaling at least {spend} within {window}; the period it names ended on {last}, and no new last day was posted yet. "
+                  f"The amount on the page a member's link opens, before you give any details, is the one that counts.{was}"),
+        "status": (f"Rakuten's refer-a-friend page, read {day}, states {now} for a friend who joins and spends {spend} within {window} of joining, with "
+                   f"{last} the last day to join.{was}" if up else
+                   f"Rakuten's refer-a-friend page, read {day}, still states {now} for a friend who joins and spends {spend} within {window} of joining; the "
+                   f"period in its terms ended {last}, and no new last day was posted yet.{was}"),
+        "last": f"{last}, 11:59 PM Pacific" if up else f"Not posted yet; the period before ended {last}",
+        "after": f"What Rakuten will offer to people who join after {last} is not confirmed." if up else "Which last day Rakuten sets next is not confirmed.",
+        "ends": (f"The terms on Rakuten's refer-a-friend page, read {day}, give 11:59 PM Pacific on {last} as the last moment to join." if up else
+                 f"The period named in Rakuten's terms ended on {last}; its page still showed the {now} offer when read {day}, with no new last day posted yet."),
+        "endtitle": f"When does the Rakuten {now} bonus offer end? {last}" if up else f"Did the Rakuten {now} bonus end? Its page still shows it, read {day}",
+        "endshort": f"join by 11:59 PM Pacific on {last}." if up else f"Rakuten's page still shows {now}; the period it names ended {last}.",
+        "realshort": "Yes, and open." if up else "Yes, and still shown."}
+
+
+def ours(text):
+    """What this site earns when someone joins. The $50 is Rakuten's December amount; once a reading states another one, no amount is named."""
+    s = state()
+    return text.replace("also gets a $50 bonus from Rakuten", "also gets a bonus from Rakuten") if s and s["now"] != "$50" else text
+
+
+def join_text(top, offer, we_get=""):
+    """The two texts beside the join button (links.json), once January is read. The phrases build.py looks for stay as they are."""
+    s = state()
+    if not s:
+        return {}
+    welcome = f" Without a referral, Rakuten's store pages showed a $10 welcome bonus on {others_read()}."
+    end = (f"; the last day to join on this offer is {s['last']}." if s["open"] else
+           f"; the period its terms name ended {s['last']}, and no new last day was posted yet.")
+    return {"we_get": ours(we_get),
+            "top": f"New to Rakuten? When checked on {s['day']}, Rakuten's refer-a-friend page offered {s['now']} to a new member who joins through a member's link "
+                   f"and spends {s['spend']} on qualifying purchases within {s['window']}{end}{welcome}",
+            "offer": f"When checked on {s['day']}, Rakuten's refer-a-friend page offered a {s['now']} bonus after you join through a member's link and spend {s['spend']} "
+                     f"on qualifying purchases within {s['window']}."
+                     + (f" Rakuten's terms give {s['last']} as the last day to join on this offer." if s["open"] else
+                        f" The period in Rakuten's terms ended {s['last']}, and no new last day was posted yet; the page the link opens shows the amount that applies.")}
+
+
+STANDARD = re.compile(rf"(?P<w>[Ww]hen|[Aa]s) checked on (?:{MONTHS}) \d+, 2026, Rakuten's referral offer was a \$50 bonus after "
+                      r"(?P<who>you join and spend|joining and spending|a new member joins and spends) \$50 on qualifying purchases within 90 days"
+                      rf"(?:[;,]) (?:and )?(?:Rakuten's|its) terms give December 31, 2026 as the last day to join on (?P<t>this|that) offer")
+
+# page, the words on it now, the words when the page read gives a last day still ahead, the words when it does not
+P = [
+ ("are-cash-back-sites-worth-it", "| Rakuten | $50 | $50 of qualifying purchases within 90 days of joining; join by December 31, 2026 |",
+  "| Rakuten | {now} | {spend} of qualifying purchases within {window} of joining; join by {last} |",
+  "| Rakuten | {now} | {spend} of qualifying purchases within {window} of joining; no last day posted when read {day} |"),
+ ("are-cash-back-sites-worth-it", "Rakuten's refer-a-friend page was read again on December 6, 2026 and still showed $50 for the new member, offer period to December 31, 2026.",
+  "Rakuten's refer-a-friend page was read again on {day} and showed {now} for the new member, for people who join by {last}.",
+  "Rakuten's refer-a-friend page was read again on {day} and still showed {now} for the new member, with no new last day posted."),
+ ("befrugal-vs-rakuten", "| Last day to join on this offer | December 31, 2026 | None stated |",
+  "| Last day to join on this offer | {last} | None stated |", "| Last day to join on this offer | Not posted when read {day} | None stated |"),
+ ("can-two-people-in-one-household-have-rakuten-accounts", "The offer on Rakuten's referral page, read again on December 6, 2026, still asks for qualifying purchases totaling at least $50 within 90 days, for sign-ups from October 1 to December 31, 2026.",
+  "The offer on Rakuten's referral page, read again on {day}, asks for qualifying purchases totaling at least {spend} within {window}, for sign-ups by {last}.",
+  "The offer on Rakuten's referral page, read again on {day}, still asks for qualifying purchases totaling at least {spend} within {window}; no new last day to join was posted."),
+ ("cash-back-sign-up-bonuses-compared", "| Rakuten | $50 | Join through a member's link and spend $50 on qualifying purchases | 90 days from joining; December 31, 2026 is the last day to join on this offer |",
+  "| Rakuten | {now} | Join through a member's link and spend {spend} on qualifying purchases | {window} from joining; {last} is the last day to join on this offer |",
+  "| Rakuten | {now} | Join through a member's link and spend {spend} on qualifying purchases | {window} from joining; no last day posted when read {day} |"),
+ ("does-topcashback-have-a-sign-up-bonus", "| Rakuten, member's link | $50 | Spend $50 on qualifying purchases | 90 days; December 31, 2026 is the last day to join on this offer |",
+  "| Rakuten, member's link | {now} | Spend {spend} on qualifying purchases | {window}; {last} is the last day to join on this offer |",
+  "| Rakuten, member's link | {now} | Spend {spend} on qualifying purchases | {window}; no last day posted when read {day} |"),
+ ("how-does-rakuten-work-step-by-step", "Rakuten's referral page said a friend joins and spends $50 within 90 days of joining, for sign-ups from October 1 to December 31, 2026, and the referral link's own page",
+  "Rakuten's referral page said a friend joins and spends $50 within 90 days of joining (read again {day}: {now} after {spend} of purchases, join by {last}), and the referral link's own page",
+  "Rakuten's referral page said a friend joins and spends $50 within 90 days of joining (read again {day}: still {now} after {spend} of purchases, no new last day posted), and the referral link's own page"),
+ ("how-to-sign-up-for-rakuten", "its referral page $50 after $50 of purchases, for people who join by December 31, 2026; on November 29",
+  "its referral page $50 after $50 of purchases (read again {day}: {now} after {spend}, join by {last}); on November 29",
+  "its referral page $50 after $50 of purchases (read again {day}: still {now} after {spend}, no new last day posted); on November 29"),
+ ("is-rakuten-free", "on December 5, its terms gave December 31, 2026 as the last day to join on that offer.",
+  "on {day} it read {now} after {spend} of purchases, with {last} the last day to join.",
+  "on {day} it still read {now} after {spend} of purchases, with no new last day posted."),
+ ("is-rakuten-free", "The referral page showed $50 after $50 of purchases, for members who join by 11:59 PM Pacific on December 31, 2026.",
+  "The referral page, read {day}, showed {now} after {spend} of purchases, for members who join by 11:59 PM Pacific on {last}.",
+  "The referral page, read {day}, still showed {now} after {spend} of purchases, with no new last day posted."),
+ ("is-there-a-100-rakuten-sign-up-bonus", "The referral offer, read again on December 21, 2026, runs for sign-ups to 11:59 PM PT on December 31, 2026;",
+  "The referral offer, read again on {day}, runs for sign-ups to 11:59 PM PT on {last};",
+  "Rakuten's referral page, read again on {day}, still shows {now}, with no new last day posted;"),
+ ("join-rakuten-today-earn-cash-back-same-day", "$50 after $50 in qualifying purchases within 90 days of joining; the referral page says the offer ends 11:59 PM PT, December 31, 2026 |",
+  "{now} after {spend} in qualifying purchases within {window} of joining; the referral page, read {day}, says the offer ends 11:59 PM PT, {last} |",
+  "{now} after {spend} in qualifying purchases within {window} of joining; no new last day posted when read {day} |"),
+ ("rakuten-50-bonus-how-it-works", "The referral offer shown runs from October 1 to December 31, 2026, and may be changed.",
+  "The referral offer, read {day}, runs to {last} and may be changed.",
+  "The referral offer, read {day}, is still {now}, with no new last day posted, and may be changed."),
+ ("rakuten-50-bonus-how-it-works", "At least $50 in purchases that earn cash back, within 90 days of joining, under the offer read on December 21, 2026, for people who join by December 31, 2026.",
+  "At least {spend} in purchases that earn cash back, within {window} of joining, under the offer read on {day}, for people who join by {last}.",
+  "At least {spend} in purchases that earn cash back, within {window} of joining, under the offer read on {day}, which names no new last day to join."),
+ ("rakuten-50-extension-bonus-3-purchases", "| Last day to join | Not stated | December 31, 2026, per the referral terms |",
+  "| Last day to join | Not stated | {last}, per the referral terms |", "| Last day to join | Not stated | Not posted when read {day} |"),
+ ("rakuten-50-extension-bonus-3-purchases", "Rakuten's referral $50 (join through a member's link, $50 of purchases within 90 days) was read again on December 14, 2026 and is open until December 31:",
+  "Rakuten's referral {now} (join through a member's link, {spend} of purchases within {window}) was read again on {day} and is open until {last}:",
+  "Rakuten's referral {now} (join through a member's link, {spend} of purchases within {window}) was still shown on {day}, with no new last day posted:"),
+ ("rakuten-cash-back-if-you-return-a-gift", "One who joins on December 31, 2026, the last day of the current offer, has to March 31, 2027.",
+  "One who joined on December 31, 2026, the last day of the offer read then, has to March 31, 2027.",
+  "One who joined on December 31, 2026, the last day of the offer read then, has to March 31, 2027."),
+ ("rakuten-promo-code-today", "The referral offer shown runs from 12:00 AM PT October 1 to 11:59 PM PT December 31, 2026.",
+  "The referral offer, read {day}, runs to 11:59 PM PT {last}.", "The referral offer was still shown on {day}, with no new last day posted."),
+ ("rakuten-referral-bonus-not-showing-ineligible", "| Offer dates | Sign-ups from October 1 to December 31, 2026 |",
+  "| Offer dates | Sign-ups from October 1 to December 31, 2026; the offer read {day} runs to {last} |",
+  "| Offer dates | Sign-ups from October 1 to December 31, 2026; still shown on {day}, with no new last day posted |"),
+ ("rakuten-referral-link-vs-signing-up-directly", "offered a new member $50 after $50 of qualifying purchases within 90 days, shown through December 31.",
+  "offered a new member $50 after $50 of qualifying purchases within 90 days; read again {day}, it gives {now} after {spend}, join by {last}.",
+  "offered a new member $50 after $50 of qualifying purchases within 90 days; read again {day}, it still gives {now} after {spend}, with no new last day posted."),
+ ("rakuten-referral-link-vs-signing-up-directly", "$50 for a new member who joins through a member's link and spends $50 on qualifying purchases within 90 days, shown through December 31.",
+  "$50 for a new member who joins through a member's link and spends $50 on qualifying purchases within 90 days; read again {day}: {now} after {spend}, join by {last}.",
+  "$50 for a new member who joins through a member's link and spends $50 on qualifying purchases within 90 days; read again {day}: still {now} after {spend}, no new last day posted."),
+ ("rakuten-sign-up-bonus-as-amex-points", "Referral page, December 12: a friend joins and spends $50 within 90 days; sign-ups October 1 to December 31, 2026 |",
+  "Referral page, {day}: a friend joins and spends {spend} within {window}; sign-ups to {last} |",
+  "Referral page, {day}: a friend joins and spends {spend} within {window}; no new last day posted |"),
+ ("rakuten-sign-up-bonus-without-the-extension", "- The referral terms give December 31, 2026 as the last day to join on this offer.",
+  "- The referral terms, read {day}, give {last} as the last day to join on this offer.",
+  "- The referral page, read {day}, still shows {now}; no new last day to join was posted."),
+ ("rakuten-vs-capital-one-shopping", "| Last day to join on this offer | December 31, 2026 | Not stated |",
+  "| Last day to join on this offer | {last} | Not stated |", "| Last day to join on this offer | Not posted when read {day} | Not stated |"),
+ ("rakuten-vs-capital-one-shopping", "$50 after you join and spend $50 on qualifying purchases within 90 days; December 31, 2026 is the last day to join on this offer |",
+  "{now} after you join and spend {spend} on qualifying purchases within {window}; {last} is the last day to join on this offer |",
+  "{now} after you join and spend {spend} on qualifying purchases within {window}; no last day posted when read {day} |"),
+ ("rakuten-vs-topcashback", "| Offer end date on the page | December 31, 2026 | December 31, 2027 (read December 21, 2026; it said 2026 on December 1) |",
+  "| Offer end date on the page | {last} | December 31, 2027 (read December 21, 2026) |", "| Offer end date on the page | Not posted when read {day} | December 31, 2027 (read December 21, 2026) |"),
+ ("rakuten-welcome-bonus-vs-referral-bonus", "($50 after $50 of purchases within 90 days, for sign-ups by December 31, re-read on Rakuten's referral page December 9, 2026)",
+  "({now} after {spend} of purchases within {window}, for sign-ups by {last}, read on Rakuten's referral page {day})",
+  "({now} after {spend} of purchases within {window}, still shown on Rakuten's referral page {day}, with no new last day posted)"),
+ ("rakuten-welcome-bonus-vs-referral-bonus", "| $50 of qualifying purchases within 90 days (join by December 31, 2026) | $50 |",
+  "| {spend} of qualifying purchases within {window} (join by {last}) | {now} |", "| {spend} of qualifying purchases within {window} (no last day posted when read {day}) | {now} |"),
+ ("rakuten-welcome-bonus-vs-referral-bonus", "The current one runs from October 1 to December 31, 2026 and asks for qualifying purchases of at least $50 within 90 days.",
+  "The current one, read {day}, runs to {last} and asks for qualifying purchases of at least {spend} within {window}.",
+  "The one shown on {day} asks for qualifying purchases of at least {spend} within {window}; no new last day was posted."),
+ ("rakuten-welcome-bonus-vs-referral-bonus", "($50 after $50 of purchases in 90 days, join by December 31, re-read December 9, 2026)",
+  "({now} after {spend} of purchases in {window}, join by {last}, read {day})", "({now} after {spend} of purchases in {window}, still shown {day}, no new last day posted)"),
+ ("which-cash-back-site-pays-the-most-at-best-buy", "Rakuten's refer-a-friend page offered $50 after you join through a member's link and spend $50 on qualifying purchases within 90 days, for sign-ups to December 31, 2026.",
+  "Rakuten's refer-a-friend page offered $50 after you join through a member's link and spend $50 on qualifying purchases within 90 days; read again {day}: {now} after {spend}, join by {last}.",
+  "Rakuten's refer-a-friend page offered $50 after you join through a member's link and spend $50 on qualifying purchases within 90 days; read again {day}: still {now} after {spend}, no new last day posted."),
+ ("which-cash-back-site-pays-the-most-at-best-buy", "Rakuten's refer-a-friend page offered a $50 bonus after you join and spend $50 on qualifying purchases within 90 days, with December 31, 2026 the last day to join on this offer;",
+  "Rakuten's refer-a-friend page offered a $50 bonus after you join and spend $50 on qualifying purchases within 90 days (read again {day}: {now} after {spend}, {last} the last day to join);",
+  "Rakuten's refer-a-friend page offered a $50 bonus after you join and spend $50 on qualifying purchases within 90 days (read again {day}: still {now} after {spend}, no new last day posted);"),
+ ("which-cash-back-site-pays-the-most-at-macys", "Rakuten's referral offer was $50 after you join and spend $50 on qualifying purchases within 90 days, for sign-ups to December 31, 2026.",
+  "Rakuten's referral offer was $50 after you join and spend $50 on qualifying purchases within 90 days; read again {day}: {now} after {spend}, join by {last}.",
+  "Rakuten's referral offer was $50 after you join and spend $50 on qualifying purchases within 90 days; read again {day}: still {now} after {spend}, no new last day posted."),
+]
+
+
+MONTH_LINK = re.compile(r"(\[[^\]\n]*?)December 2026([^\]\n]*\]\(/(" + "|".join(ROLL) + r")-december-2026/)")
+
+
+THREE = re.compile(r"What Rakuten's three sign-up offers showed on (December \d+, 2026) \(([^()]*)\) is on \[")
+
+
+def reword(slug, text):
+    """The text of a page outside content-next/, with its December 31 sentences in their January wording. Unchanged before START."""
+    text = MONTH_LINK.sub(lambda m: m.group(1) + month_of(m.group(3) + "-december-2026") + m.group(2), text)
+    if slug.endswith("-december-2026") and slug[:-14] in ROLL and month_of(slug) != "December 2026":
+        text = re.sub(r"(?m)^(title: .*|\*\*.*\?\*\*)$", lambda m: m.group(0).replace("December 2026", month_of(slug)), text)
+    s = state()
+    if not s:
+        return text
+    v = {**s, "day": s["since"]}   # the first day this was read, so a page changes when the offer does and not every morning
+    fill = lambda t: re.sub(r"\{(now|spend|window|last|day)\}", lambda m: str(v[m.group(1)]), t)
+    for page, old, ahead, none in P:
+        if page == slug and len(finder(old).findall(text)) == 1:
+            text = finder(old).sub(lambda m: fill(ahead if s["open"] else none), text)
+
+    def std(m):
+        return (f"{m['w']} checked on {v['day']}, Rakuten's referral offer was a {v['now']} bonus after {m['who']} {v['spend']} on qualifying purchases within "
+                f"{v['window']}" + (f", with {v['last']} the last day to join on {m['t']} offer" if s["open"] else ", with no new last day to join posted yet"))
+    text = THREE.sub(r"What Rakuten's three sign-up offers showed on \1 (\2) and show now is on [", text)
+    return STANDARD.sub(std, text)
+
+
+def finder(old):
+    """The sentence as a pattern: a reading day before December 31 may have been moved forward by hand, everything else is literal."""
+    return re.compile(re.sub(r"December\\ (?!31\b)\d{1,2}(?=,\\ 2026|:)", r"December\\ \\d{1,2}", re.escape(old)))
+
+
+def lost():
+    """Sentences above that are not found exactly once on their page any more: they would stay in December's words."""
+    page = lambda p: (ROOT / "content" / f"{p}.md").read_text() if (ROOT / "content" / f"{p}.md").exists() else ""
+    return [f"{p}: {o[:90]}" for p, o, *_ in P if len(finder(o).findall(page(p))) != 1]
+
+
+if __name__ == "__main__":
+    gone = lost()
+    print("\n".join(gone) if gone else f"All {len(P)} January sentences are in place.")
+    sys.exit(1 if gone else 0)

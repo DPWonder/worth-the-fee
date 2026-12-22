@@ -16,11 +16,23 @@ FILE = ROOT / "research" / "private" / "protected.json"
 BASE = "https://itsworththefee.com/"
 
 
+def plain(title):
+    """A title with its numbers as # and its month as @: both follow the readings (month since 2026-12-21, for the January switch)."""
+    return re.sub(r"\b(January|February|March|April|May|June|July|August|September|October|November|December)\b(?= [#\d])", "@", re.sub(r"\d+", "#", title))
+
+
+def new_edition(slug):
+    """True for a join page that content-next/ replaces once a January reading is in: its title then follows what Rakuten's page shows."""
+    sys.path.insert(0, str(ROOT))
+    import next_terms
+    return bool((ROOT / "content-next" / f"{slug}.md").exists() and next_terms.state())
+
+
 def look(htmltext):
     title = re.search(r"<title>(.*?)</title>", htmltext, re.S)
     canon = re.search(r'<link rel="canonical" href="([^"]+)"', htmltext)
     return {
-        "title": re.sub(r"\d+", "#", title.group(1).strip()) if title else "",
+        "title": plain(title.group(1).strip()) if title else "",
         "canonical": canon.group(1) if canon else "",
         "buttons": len(re.findall(r'href="/go/[a-z]+/"', htmltext)),
         "hidden": bool(re.search(r'<meta name="(robots|googlebot|bingbot)" content="[^"]*noindex', htmltext)),
@@ -38,7 +50,7 @@ def breaches(slug, want, htmltext, where):
     now, out = look(htmltext), []
     if now["hidden"]:
         out.append(f"{slug}: now carries noindex ({where})")
-    if now["title"] != want["title"]:
+    if now["title"] != plain(want["title"]) and not new_edition(slug):
         out.append(f"{slug}: title changed ({where}): {want['title']!r} -> {now['title']!r}")
     if want["canonical"] and now["canonical"] != want["canonical"]:
         out.append(f"{slug}: address changed ({where})")

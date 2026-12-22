@@ -1,8 +1,9 @@
 """Puts a finished page live on its day, inside the day's new-page limit (owner chat 2026-12-21). A draft in
 research/private/drafts/ whose first line is "release: YYYY-MM-DD" moves into content/ on the first publish on or after that
 day, when research/private/pages_today.py still has room; it runs before release_terms.py, so it takes its place ahead of the
-day's store pages. `checked:` becomes the day it goes live, because its figures are filled from that morning's reading.
-One page per publish. It never replaces a page that exists and never stops a publish."""
+day's store pages. `checked:` stays the day the draft names: the day its facts were read. Write the release day there
+only when every figure on the page is filled from that morning's reading (the page says "Facts checked" with that day).
+As many as the day still has room for (one per publish until 2026-12-21). It never replaces a page that exists and never stops a publish."""
 import re, subprocess, sys
 from datetime import date
 from pathlib import Path
@@ -24,10 +25,9 @@ def main():
         if not room or int(room.group(1)) < 1:
             print(f"release_draft.py: {f.stem} waits, no new-page room today")
             return
-        to.write_text(re.sub(r"(?m)^checked: .*$", f"checked: {today}", body, count=1))
+        to.write_text(body)   # its "checked:" day stays the day the facts were read (until 2026-12-21 it became the release day)
         f.rename(f.with_suffix(".released"))
         print(f"release_draft.py: {f.stem} goes live today")
-        return
 
 
 if __name__ == "__main__":

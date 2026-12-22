@@ -18,6 +18,7 @@ research/cos-reader-on exists). From the first day Rakuten and BeFrugal are both
 Shopping keeps its row, which says "Not read since <its last day in the file>"; it is never ranked and never given a rate,
 and every sentence is worded from how many sites were read that day. No store gains or loses a page by this. On a day all
 three were read, nothing here changes."""
+import next_terms
 import csv
 import json
 import re
@@ -412,10 +413,10 @@ def _calculator(b):
            "befrugal": bonus("befrugal", r"gets a \$(\d+) sign-up bonus")}
     # Owner 2026-12-14: a site no longer read has no rate to count, so it is left out of the calculator and of its note.
     gone = unread()
-    terms = ("Rakuten: $50 of qualifying spend; Capital One Shopping: install the extension within 7 days and spend\n"
+    terms = (f"Rakuten: {next_terms.asks()[0]} of qualifying spend; Capital One Shopping: install the extension within 7 days and spend\n"
              "$10 within 30 days; BeFrugal: after $10 of cash back is earned")
     if gone:
-        terms = "Rakuten: $50 of qualifying spend; BeFrugal: after $10 of cash back is earned"
+        terms = f"Rakuten: {next_terms.asks()[0]} of qualifying spend; BeFrugal: after $10 of cash back is earned"
     cfg = json.dumps({"data": f"{b.BASE}{DATA}.json", "names": {k: v for k, v in NAMES.items() if k not in gone},
                       "bonus": {k: int(v) for k, v in amt.items() if v},
                       "pages": {"capitaloneshopping": f"{b.BASE}{getattr(b, 'COS_BONUS_PAGE', 'offers/')}",

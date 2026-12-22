@@ -139,6 +139,20 @@ def card_today(key, today):
                and [r["points"], r["spend"], r["months"]] == offer for r in csv.DictReader(CARDS.open()))
 
 
+OTHERS = ROOT / "research" / "rakuten-other-bonuses-read.txt"
+
+
+def keep_others(read, today, asked_before, test):
+    """Owner 2026-12-21: the day the $10 welcome bonus and rakuten.com/50 were both read as the pages state them (next_terms.py). After
+    December 31 the pages above are left alone, so the two plain requests are made here, once a day, as every morning before."""
+    if today > date(2026, 12, 31) and not asked_before and "own50" not in read and not test and not STOP.exists():
+        TRIED.write_text(today.isoformat() + "\n")
+        read["own50"] = own50_today()
+        read["welcome10"] = read["own50"] and welcome10_today()
+    if read.get("own50") and read.get("welcome10") and not test:
+        OTHERS.write_text(today.isoformat() + "\n")
+
+
 READERS = {"refer": None, "own50": own50_today, "welcome10": welcome10_today, "period": period_today}
 
 
@@ -197,6 +211,7 @@ def main(test=False):
         if not test:
             f.write_text(new)
         print(f"{slug}: {'would be ' if test else ''}re-dated to {long(today)}")
+    keep_others(read, today, asked_before, test)
 
 
 if __name__ == "__main__":

@@ -1,0 +1,68 @@
+# The January switch, safety net (owner, 2026-12-21). At 12:04 AM on January 1, 2027 a run on the Mac reads Rakuten's public refer-a-friend
+# page and publishes only what it shows. If no reading dated January 1 has reached this repository an hour later (the Mac was off or full),
+# this run makes it and publishes. If the page cannot be read, nothing is published. Started by hand it only tests and changes nothing.
+name: January switch, safety net
+on:
+  schedule:
+    - cron: "4 9 1 1 *"
+  workflow_dispatch:
+permissions:
+  contents: write
+  actions: read
+env:
+  TZ: America/Los_Angeles
+jobs:
+  january:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q Markdown pillow
+      - name: Test only (started by hand)
+        if: github.event_name == 'workflow_dispatch'
+        run: |
+          python program_offers.py --test
+          python next_terms.py
+      - name: Read Rakuten's page and publish what it shows
+        if: github.event_name == 'schedule'
+        run: |
+          today=$(date +%F)
+          [ "$today" = 2027-01-01 ] || { echo "Only for January 1, 2027."; exit 0; }
+          if grep -q "^$today,Rakuten," research/program-offers.csv; then echo "The Mac has already published its reading."; exit 0; fi
+          python program_offers.py || { echo "The page could not be read; nothing published."; exit 0; }
+          grep -q "^$today,Rakuten," research/program-offers.csv || { echo "No Rakuten line written; nothing published."; exit 0; }
+          python check.py
+          python build.py
+          python two_answers.py
+          git config user.name "worth-the-fee-backup"
+          git config user.email "team@itsworththefee.com"
+          git add -A
+          git commit -q -m "January switch $today: what Rakuten's page shows (cloud safety net)" || { echo "Nothing new."; exit 0; }
+          git pull -q --rebase origin main
+          git push -q
+          # Tell Bing only once GitHub Pages has deployed this commit, so it never fetches a 404 or an old copy (audit 2026-12-03).
+          sha=$(git rev-parse HEAD); i=0
+          while [ $i -lt 40 ]; do
+            st=$(GH_TOKEN=${{ github.token }} gh run list -R ${{ github.repository }} -w pages-build-deployment -L 5 --json headSha,conclusion -q ".[] | select(.headSha==\"$sha\") | .conclusion" 2>/dev/null | head -1)
+            [ "$st" = success ] && break
+            sleep 15; i=$((i+1))
+          done
+          [ "$st" = success ] || { echo "Deploy not confirmed; search engines not notified."; exit 0; }
+          python - <<'PY'
+          import json, os, urllib.request
+          # Only the pages whose built HTML changed (build.py writes the list); every page if the list is missing.
+          urls = [l.strip() for l in open("changed-urls.txt" if os.path.exists("changed-urls.txt") else "urls.txt") if l.strip()]
+          if not urls:
+              print("No page changed; search engines not notified.")
+              raise SystemExit
+          key = "7c1e5b0a9d4f4e3aa6b2c8d91f0e4a57"
+          body = json.dumps({"host": "itsworththefee.com", "key": key,
+                             "keyLocation": f"https://itsworththefee.com/{key}.txt", "urlList": urls}).encode()
+          req = urllib.request.Request("https://api.indexnow.org/indexnow", data=body,
+                                       headers={"Content-Type": "application/json; charset=utf-8"})
+          print("Search engines notified:", urllib.request.urlopen(req).status, f"({len(urls)} pages)")
+          PY

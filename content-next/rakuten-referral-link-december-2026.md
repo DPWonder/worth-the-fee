@@ -1,0 +1,111 @@
+---
+title: Rakuten referral link, {{rkbonus:month}}: {{rkbonus:offer}}, and why there is no referral code
+slug: rakuten-referral-link-december-2026
+description: Yes. Read {{rkbonus:day}}: a Rakuten referral link gives a new member a {{rkbonus:now}} bonus after {{rkbonus:spend}} of purchases in {{rkbonus:window}}. Links, not codes.
+topic: rakuten
+cta: rakuten
+from: 2027-01-01
+checked: 2026-12-21
+---
+
+{{rkbonus:first}} Rakuten has no referral code to type in: a new member joins through a member's link, or enters that member's Rakuten email on the join form.
+
+This page is information, not financial advice. The button on this page is this site's own refer-a-friend link. If you join through it and qualify, the person who runs this site also gets a {{rkbonus:now}} bonus from Rakuten. The offer is for people who do not have a Rakuten account yet; it does nothing for existing members.
+
+Yes, there is a Rakuten referral link that gives you a bonus. {{rkbonus:status}} The bonus is for new members only and comes from joining through a member's link. The amount, the purchases it asks for and the last day to join are read again each morning; the steps and rules below were read in December 2026.
+
+## The offer as read on {{rkbonus:day}}
+
+| Item | What Rakuten's pages said |
+|---|---|
+| Bonus for the new member | {{rkbonus:now}} |
+| Purchases needed | Qualifying purchases totaling at least {{rkbonus:spend}} |
+| Time limit | {{rkbonus:window}} from joining |
+| Who can get it | New members located in the 50 United States or D.C. |
+| Last day to join | {{rkbonus:last}} |
+| Bonus without a referral | $10 welcome bonus on Rakuten's store pages, as last read {{rkbonus:others}} |
+| Cost to join | None; Rakuten's join article calls joining free |
+
+The page a referral link opens states the amount before you give any details. On December 1, 2026 it said a friend invites you to join and get a $50 bonus when you spend $50, with a footnote giving the 90-day limit and the new-member rule. If the page you land on shows a different amount, that page is the one that applies to you. Rakuten's referral FAQ says the new member gets "the bonus that was available on day of sign up."
+
+{{rkbonus:after}} The terms say the offer may be changed or ended at any time.
+
+## Link, email or code
+
+Rakuten's join article gives two ways to tie a new account to the member who referred you:
+
+1. Use the member's link. The article calls this the easiest way.
+2. On the join form, choose "Did someone refer you?" at the bottom and enter the email that member uses for Rakuten.
+
+No code field is described on Rakuten's help pages. The letters and numbers at the end of a referral link identify the member, and the link carries them for you. This site does not publish an email address for the second method, so the link is the way to use its referral.
+
+Adding a referrer after an account already exists is not confirmed; see [adding a referral after signing up](/can-you-add-a-rakuten-referral-after-signing-up/).
+
+## The steps to actually get the {{rkbonus:now}}
+
+1. Open the referral link and check the amount shown on the page.
+2. Create a new account there with an email and password, or with a Facebook, Google or Apple account. Rakuten's terms set a minimum age of 18 and one account per person.
+3. Within {{rkbonus:window}}, start each purchase at Rakuten's site, app or browser extension, then buy from the store. The purchases must earn cash back and total at least {{rkbonus:spend}}, in one order or several.
+4. Keep the order. The offer terms say a purchase that is canceled, returned or exchanged does not qualify.
+5. Choose how you want to be paid in your account. A check or PayPal needs a mailing address on file.
+6. Wait. Rakuten says online cash back typically takes 3 to 14 weeks to be confirmed, and a bonus is confirmed at the same time as the cash back on the order that earned it.
+
+An account opened on {{rkbonus:day}} has until about {{rkbonus:buyby}} to make the purchases. Whether the day of joining counts as the first of the {{rkbonus:window}} is not confirmed.
+
+## What does not count
+
+- Purchases on Amazon.com. The referral terms exclude them, with music.amazon.com as the one exception.
+- A purchase that earns no cash back, such as an excluded item or a store listed at no cash back that day.
+- Most gift cards. Rakuten's help page says most are excluded and that it offers cash back on select ones.
+- A purchase someone else pays for. The terms say the new member must be the person who pays.
+- Joining and buying nothing. The bonus is not paid for opening the account.
+
+More detail is on [what counts as a qualifying purchase](/rakuten-bonus-qualifying-purchase-what-counts/).
+
+## When the money arrives
+
+Rakuten pays every three months, by February 15, May 15, August 15 and November 15, and only cash back and bonuses confirmed before a payment date are included. Rakuten's blog ties each date to a calendar quarter, and by that rule a purchase made from January 1 to March 31, 2027 is paid by May 15, 2027 if the store has confirmed it by then, or by August 15, 2027 if not. See [when Rakuten pays](/rakuten-when-do-you-get-paid/).
+
+## Who should skip it
+
+- Anyone who already has a Rakuten account, including one opened years ago. The bonus is for new members only.
+- Anyone living outside the 50 states and D.C.
+- Anyone who would buy {{rkbonus:spend}} of things they do not need to reach it.
+- Anyone whose only planned purchases are at Amazon.com.
+
+A plain comparison with the smaller welcome bonus is on [welcome bonus or referral bonus](/rakuten-welcome-bonus-vs-referral-bonus/), and the question of whether the offer is real is on [is the Rakuten $50 bonus real](/is-the-rakuten-50-bonus-real/).
+
+Single questions have their own pages: [the sign-up bonus with and without a referral](/rakuten-sign-up-bonus-december-2026/), [whether there is a referral code](/is-there-a-rakuten-referral-code/), [using a link when you already have an account](/rakuten-referral-link-if-you-already-have-an-account/), [how long the bonus takes to arrive](/how-long-does-the-rakuten-50-bonus-take-to-arrive/), [what both people get](/rakuten-refer-a-friend-what-both-people-get/) and [when the offer ends](/when-does-the-rakuten-50-bonus-offer-end/).
+
+## Is there a Rakuten referral link that gives a bonus?
+
+Yes. Every Rakuten member has a personal referral link, and a new member who joins through one gets a bonus that a plain sign-up does not carry:
+
+| How you join | Bonus Rakuten stated | Condition | Read on |
+|---|---|---|---|
+| Through a member's referral link | {{rkbonus:now}} | Join and spend {{rkbonus:spend}} on qualifying purchases within {{rkbonus:window}} | {{rkbonus:day}} |
+| Without a referral | $10 welcome bonus | As shown on Rakuten's Best Buy store page | {{rkbonus:others}} |
+
+The link does nothing for someone who already has a Rakuten account, and no code is needed: the link itself carries the referral. The amount on the page the link opens is the one that applies to you.
+
+## Quick answers
+
+**Is there a Rakuten referral code?**
+No code is described on Rakuten's help pages. You join through a member's link or enter that member's Rakuten email on the join form.
+
+**How much is the Rakuten referral bonus in {{rkbonus:month}}?**
+{{rkbonus:status}} It is for new members in the 50 states or D.C.
+
+**When does the Rakuten {{rkbonus:now}} referral offer end?**
+{{rkbonus:ends}}
+
+## Sources
+
+- [Rakuten: Refer-a-friend page and current offer terms](https://www.rakuten.com/referral)
+- [Rakuten: Referral program terms](https://www.rakuten.com/help/article/referral-program-terms-360002101348)
+- [Rakuten: Refer-a-friend program FAQ](https://www.rakuten.com/help/article/referafriend-program-faq-360002117087)
+- [Rakuten: How to join Rakuten](https://www.rakuten.com/help/article/how-to-join-rakuten-360002101108)
+- [Rakuten: Best Buy store page (welcome bonus text)](https://www.rakuten.com/bestbuy.com)
+- [Rakuten: Why didn't I earn cash back?](https://www.rakuten.com/help/article/why-didnt-i-earn-cash-back-360036367393)
+- [Rakuten: When will I get paid?](https://www.rakuten.com/help/article/when-will-i-get-paid-360002117667)
+- [Rakuten: Terms and conditions](https://www.rakuten.com/help/article/terms-conditions)
