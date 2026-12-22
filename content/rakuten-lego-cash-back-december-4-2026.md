@@ -29,7 +29,7 @@ Rakuten's blog post for Part 2 of the event, published December 1, names LEGO fo
 
 ## How LEGO's rate moved over the last week
 
-This site reads LEGO's Rakuten page every morning at about 5 AM Pacific. These are its readings:
+This site reads LEGO's Rakuten page every morning; on December 4 that was at about 5 AM Pacific. These are its readings:
 
 | Morning reading (2026) | LEGO on Rakuten |
 |---|---|

@@ -281,6 +281,7 @@ def write_data_index(write, layout, out_dir, name, site, base, cc_by, credit):
     body = (f'<p class="lede">The readings behind this site are published as plain files. They hold figures and page addresses only, and no referral link.</p>'
             f'<div class="tablewrap"><table><thead><tr><th>File</th><th>What it holds</th><th>Columns or fields</th><th>Updated</th></tr></thead><tbody>{trs}</tbody></table></div>'
             f'<h2>How the readings are taken</h2><p>Once a day, at {READ_AT}, a script opens each public page and records what it shows. '
+            f'On some days of 2026 the hour was another one: about 8 to 11 AM from November 24 to 29, about 2:30 AM from December 5 to 16, about 6:30 AM on December 17 and 18. '
             f'A rate is written as the page gives it: a percentage, "Up to" a percentage, a dollar amount, or "None" when the page shows no cash back. '
             f'A store that could not be read on a day has no row for that day.</p>'
             f'<h2>License and credit</h2><p>The files are free to quote, chart or republish under <a rel="noopener" href="{cc_by}">CC BY 4.0</a>. '

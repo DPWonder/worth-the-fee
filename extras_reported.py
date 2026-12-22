@@ -9,7 +9,7 @@ reported it, where, the day of that report and the day this site read it. build.
 Nothing is predicted: a day is there because somebody else names it, and it says who. Beside it stands what this site read
 at the stores of the same report's earlier days (counted from research/rakuten-rates.csv, never typed), so a reader can
 judge the report. On the day itself research/private/later_reading.py reads the named stores a second time (on December 10 only
-5 of 15 showed their rate at 5 AM); that reading, with its hour, then stands here in place of the early one.
+5 of 15 showed their rate at 2:39 AM); that reading, with its hour, then stands here in place of the early one.
 After the day everything here disappears by itself; an empty or missing file means the same."""
 import csv
 import html
@@ -113,6 +113,11 @@ def line(BASE, today=None):
             f'{html.escape(_list(r["names"][:4]))}. <a href="{BASE}{SALE}#reported">Who reports it, and each store\'s rate now</a>.</p>')
 
 
+def _hour(day):
+    """When our early reading was taken on that day: the hour at which research/rakuten-rates.csv was saved. Until 12-22 every day was called "about 5 AM"."""
+    return "2:30 AM" if "2026-12-05" <= day <= "2026-12-16" else "6:30 AM" if day in ("2026-12-17", "2026-12-18") else "5 AM"
+
+
 def block(today=None):
     """(html, markdown, [(question, answer)]) for the sale page, or ('', '', [])."""
     b, r = _b(), coming(today)
@@ -135,8 +140,8 @@ def block(today=None):
     past = [(x, k, m) for x, k, m in past if m]
     s2 = ""
     if past:
-        parts = [f"on {_md(x['day'])}, {k if k < m else 'all'} of the {m} stores it named that this site reads showed {x['rate']} or more" for x, k, m in sorted(past, key=lambda p: -p[1] / p[2])]
-        s2 = f"The same article named {'two earlier days' if len(past) == 2 else 'an earlier day' if len(past) == 1 else str(len(past)) + ' earlier days'}, and this site's readings, taken at about 5 AM Pacific, show how they went: " + "; ".join(parts) + "."
+        parts = [f"on {_md(x['day'])} at about {_hour(x['day'])} Pacific, {k if k < m else 'all'} of the {m} stores it named that this site reads showed {x['rate']} or more" for x, k, m in sorted(past, key=lambda p: -p[1] / p[2])]
+        s2 = f"The same article named {'two earlier days' if len(past) == 2 else 'an earlier day' if len(past) == 1 else str(len(past)) + ' earlier days'}, and this site's early readings show how they went: " + "; ".join(parts) + "."
         if any(k < m / 2 for _, k, m in past):
             s2 += " So a one-day rate can start later in the day than that, or not come at every store: look at the store's page on Rakuten right before you order."
     now = _now(b, r)

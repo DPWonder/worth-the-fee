@@ -17,7 +17,7 @@ This page is information, not financial advice. Rates change daily, so the rate 
 
 ## Read on the morning of Green Monday, December 14, 2026
 
-Read signed out at about 6:45 AM Pacific; the store rates are this site's own reading of each store's Rakuten page that morning (the early reading at about 5 AM Pacific).
+Read signed out at about 6:45 AM Pacific; the store rates are this site's own reading of each store's Rakuten page that morning (the early reading at about 2:30 AM Pacific).
 
 | Store | December 14 | December 13 | December 7 |
 |---|---|---|---|
