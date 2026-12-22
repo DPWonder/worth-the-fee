@@ -150,7 +150,9 @@ def tokens():
                    f"Rakuten's refer-a-friend page, read {day}, still states {now} for a friend who joins and spends {spend} within {window} of joining; the "
                    f"period in its terms ended {last}, and no new last day was posted yet.{was}"),
         "last": f"{last}, 11:59 PM Pacific" if up else f"Not posted yet; the period before ended {last}",
-        "after": f"What Rakuten will offer to people who join after {last} is not confirmed." if up else "Which last day Rakuten sets next is not confirmed.",
+        "after": (f"What Rakuten will offer to people who join after {last} is not confirmed." if up else
+                  "Which last day Rakuten sets next is not confirmed."
+                  + (" After the period that ended September 30, 2026, the extension was reported on October 2, and the new period in Rakuten's terms began on October 1." if now == "$50" else "")),
         "ends": (f"The terms on Rakuten's refer-a-friend page, read {day}, give 11:59 PM Pacific on {last} as the last moment to join." if up else
                  f"The period named in Rakuten's terms ended on {last}; its page still showed the {now} offer when read {day}, with no new last day posted yet."),
         "endtitle": f"When does the Rakuten {now} bonus offer end? {last}" if up else f"Did the Rakuten {now} bonus end? Its page still shows it, read {day}",

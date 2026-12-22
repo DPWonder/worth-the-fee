@@ -14,10 +14,15 @@ This page is information, not financial advice. The button on this page is this 
 |---|---|---|---|
 | December 1, 2026 to December 21, 2026: read on 21 mornings | $50 | $50 | Rakuten's own page, read by this site |
 | October 14, 2026: extended to December 31, 2026 | $50 | $50 | [Doctor of Credit](https://www.doctorofcredit.com/rakuten-50-5000-referral-bonus-highest-ever/) |
+| October 2, 2026: extended to December 31, 2026 | $50 | $50 | [Frequent Miler](https://frequentmiler.com/rakuten-best-ever-5k-membership-rewards-50-referral-bonus-for-both-sides/) |
 | September 26, 2026: last day September 30, 2026 | $50 | $50 | [Deep Arrival](https://deeparrival.com/news/rakuten-50-dollar-new-member-bonus-september-2026/) |
 | July 19, 2026: extended to September 30, 2026 | $50 | $50 | [Miles to Memories](https://milestomemories.com/best-rakuten-bonus-join-now-to-earn-50/) |
 | July 11, 2026: last day September 30, 2026 | $50 | $50 | [Danny the Deal Guru](https://dannydealguru.com/?p=198507) |
+| June 17, 2026: last day June 30, 2026 | $50 | $50 | [Reead](https://www.reead.com/en/rakuten-review-2026-269162026/) |
+| May 29, 2026: joining period April 1 to June 30, 2026 | $50 | $50 | [CouponsForSaving](https://www.couponsforsaving.com/rakuten-referral-bonus-unlock-massive-savings-and-easy-cash-rewards/) |
+| March 29, 2026: last day March 31, 2026 | $50 | not stated | [The Traveler](https://www.thetraveler.org/best-ever-50-rakuten-bonus-is-a-new-member-no-brainer/) |
 | December 31, 2025 | $50 | not stated | [Points Talk Squad](https://pointstalksquad.com/rakuten-best-referral-offer-ever-50/) |
+| November 27, 2025: last day December 31, 2025 | $50 | not stated | [ClaimStacks](https://claimstacks.com/opportunities/rakuten-cashback-guide) |
 | September 2025: last day September 30, 2025 | $50 | $50 | [Particle News](https://particle.news/story/rakuten-launches-best-ever-50-referral-bonus-through-sept-30) |
 | April 23, 2025 | $40 | $40 | [Doctor of Credit](https://www.doctorofcredit.com/rakuten-ebates-refer-a-friend-you-both-get-a-40-4000-membership-rewards-bonus/) |
 | November 27, 2024 | $40 | $40 | [Doctor of Credit](https://www.doctorofcredit.com/rakuten-ebates-refer-a-friend-you-both-get-a-40-4000-membership-rewards-bonus/) |
@@ -41,8 +46,8 @@ The top of the table is this site's own reading: Rakuten's refer-a-friend page h
 Nothing in this record has paid a new member more than today's $50. Three things in the record help with the question:
 
 - **The $40 came back every spring and every November.** The nine dates are May 2021, November 2021, May 2022, November 2022, May 2023, November 2023, April 2024, November 2024 and April 2025. Where both the first and the last day were given, the offer ran 8 or 9 days. In those years, someone who joined a month early could miss $10.
-- **The $50 broke that pattern.** It arrived in September 2025, outside both seasons. The Points Guy's article shows $30 rewards dated as late as August 23, 2025, so the amount rose after that. Reports dated December 2025 and July, September and October 2026 all show the same $50; none was found for January to June 2026.
-- **Its last day has moved before.** The $50 has outlived at least two last days: September 30, 2025 and September 30, 2026 both passed and it was still on offer afterward. That is what happened, not a promise. Rakuten can change or end the offer.
+- **The $50 broke that pattern.** It arrived in September 2025, outside both seasons. The Points Guy's article shows $30 rewards dated as late as August 23, 2025, so the amount rose after that. Reports dated in each of the five quarters since then show the same $50.
+- **Its last day has moved before.** The $50 has outlived five last days in a row, one at the end of each quarter: September 30, 2025, December 31, 2025, March 31, 2026, June 30, 2026 and September 30, 2026 all passed, and it was still on offer afterward. On October 1, 2026 Rakuten's page still showed the $50 above terms that had ended the day before; the extension was reported on October 2, and the new period in the terms began on October 1. That is what happened, not a promise. Rakuten can change or end the offer.
 
 What the next offer period will pay is not known until Rakuten's page shows it. This page takes the new amount the same morning.
 
@@ -93,8 +98,10 @@ Not in this record, which goes back to May 2020, and Doctor of Credit says it ha
 - [Doctor of Credit: the $50 offer](https://www.doctorofcredit.com/rakuten-50-5000-referral-bonus-highest-ever/)
 - [Doctor of Credit: the $40 offer and its dates](https://www.doctorofcredit.com/rakuten-ebates-refer-a-friend-you-both-get-a-40-4000-membership-rewards-bonus/)
 - [Doctor of Credit: the $30 offer and its dates](https://www.doctorofcredit.com/rakuten-ebates-refer-a-friend-you-both-get-a-30-3000-membership-rewards-bonus/)
+- [Frequent Miler: the $50 offer extended to December 31, 2026, dated October 2, 2026](https://frequentmiler.com/rakuten-best-ever-5k-membership-rewards-50-referral-bonus-for-both-sides/)
 - [Particle News: the $50 offer to September 30, 2025](https://particle.news/story/rakuten-launches-best-ever-50-referral-bonus-through-sept-30)
 - [The Points Guy: joining Rakuten, October 6, 2026](https://thepointsguy.com/news/rakuten-referral-bonus-online-shopping/)
+- [Stackable: what Rakuten's page showed on October 1 and October 5, 2026, in its update log](https://stackable.deals/guides/rakuten-referral-bonus)
 - [Travel Binger: the $50 offer, July 11, 2026](https://www.travelbinger.com/rakutens-50-bonus-for-new-members-ends-in-september)
 - [Rakuten: Welcome Bonus Terms](https://www.rakuten.com/help/article/welcome-bonus-terms)
 - [Rakuten: $100 Cash Back Bonus Terms](https://help.ebates.com/hc/en-us/articles/43839664630675-Rakuten-100-Cash-Back-Bonus-Terms)

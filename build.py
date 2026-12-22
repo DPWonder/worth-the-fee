@@ -455,13 +455,14 @@ def bonus_tokens(text, where=""):
         best = [s for s in spells if num(s[0]) == top]
         n40 = sum(1 for r in told if r["new_member"] == "40")
         seen = sorted({num(r["new_member"]) for r in told} | {num(s[0]) for s in spells})
-        # the last days the $50 has outlived: two from dated reports, then every last day read on the page itself that a later $50 reading passed
+        # the last days the $50 has outlived: five from dated reports (all read at their source 12-21), then every last day read on the page itself that a later $50 reading passed
         fifty = [D(r["date"]) for r in live if money(r["bonus_as_stated"]) == "$50"]
-        gone = [date(2025, 9, 30), date(2026, 9, 30)]
+        gone = [date(2025, 9, 30), date(2025, 12, 31), date(2026, 3, 31), date(2026, 6, 30), date(2026, 9, 30)]
         # the last day the page still names counts only after a week of $50 readings past it: minutes after midnight the page may just be late
         still = said(period[-1]["ends_as_stated"])
         gone += sorted({d for d in (said(p["ends_as_stated"]) for p in period) if fifty and d < fifty[-1] and (d != still or (fifty[-1] - d).days >= 7)} - set(gone))
         names = [long(d) for d in gone]
+        quarterly = all(d.month % 3 == 0 and d.day == (31 if d.month in (3, 12) else 30) for d in gone)
         window = re.search(r"within (\d+ days)", live[-1]["condition_as_stated"])
         ends = period[-1]["ends_as_stated"]
         same = (f"it was {now} on every one of them" if len(spells) == 1 else
@@ -484,12 +485,11 @@ def bonus_tokens(text, where=""):
                      f"it has been {now} since {long(cur[1])}."),
             "wait": (f"Nothing in this record has paid a new member more than today's {now}." if high else
                      f"This record does hold a higher amount than today's {now}: {money(top)}, last read on {long(best[-1][2]) if best else 'December 31, 2026'}."),
-            "moved": (f"The $50 has outlived at least {word(len(gone))} last days: {', '.join(names[:-1])} and {names[-1]} all passed and it was still on offer afterward."
+            "moved": (f"The $50 has outlived {word(len(gone))} last days in a row{', one at the end of each quarter' if quarterly else ''}: "
+                      f"{', '.join(names[:-1])} and {names[-1]} all passed, and it was still on offer afterward."
                       + ("" if now == "$50" or not fifty else f" The last morning it was read was {long(fifty[-1])}.")),
             "days": str(len(live)), "since": long(first), "same": same, "iso": last.isoformat(),
             "table": "| When | New member got | After spending | Who dated it |\n|---|---|---|---|\n" + "\n".join(table)})
-        if len(gone) == 2:
-            _RKBONUS["moved"] = _RKBONUS["moved"].replace(" all passed", " both passed")
         _RKBONUS.update(next_terms.tokens())
 
     def one(m):

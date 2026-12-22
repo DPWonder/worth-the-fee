@@ -3,8 +3,9 @@ A page writes {{raise:gone1}} and the like; build.py fills them on every build, 
 
 A raise   = the headline rate is higher than on the morning before (both read; dollar amounts are left out, "none" counts as 0).
 Gone      = the first later morning on which the rate is at or below the rate before the raise.
-Came back = after it was gone, the rate stood above that old rate again on one of the next seven mornings.
-Only raises whose outcome is known are in a percentage: one from this morning says nothing yet about tomorrow.
+Came back = after it was gone, the same store was raised again on one of the next seven mornings; "high" = and the rate got at least as high as the one missed.
+A share after n mornings counts only raises made at least n mornings before the last reading, and "came back" only those that had been over for a full week
+(12-21, after a second reader's recount: counting the quick ones of the last days without the slow ones made 59% look like 66%, and 91% like 92%).
 
   python raises.py     prints every figure"""
 import collections, csv, datetime as dt, re, statistics
@@ -51,30 +52,31 @@ def tokens():
             raises.append({"day": days[i], "store": s, "from": a, "to": b, "life": life, "seen": k - i, "i": i})
 
     def gone(rows, n):
-        known = [r for r in rows if r["life"] or r["seen"] > n]
+        known = [r for r in rows if r["i"] + n < len(days) and (r["life"] or r["seen"] > n)]
         out = sum(1 for r in known if r["life"] and r["life"] <= n)
         return out, len(known), round(100 * out / max(1, len(known)))
 
-    back = known = 0
+    rose = {(r["store"], r["i"]) for r in raises}
+    back = high = known = 0
     for r in raises:
         if not r["life"]:
             continue
         e = r["i"] + r["life"]
-        later = [rate[r["store"]].get(days[k]) for k in range(e + 1, min(e + 8, len(days)))]
-        if any(v is not None and v > r["from"] for v in later):
-            back, known = back + 1, known + 1
-        elif e + 7 < len(days):
-            known += 1
+        if e + 7 >= len(days):
+            continue
+        known += 1
+        back += any((r["store"], k) in rose for k in range(e + 1, e + 8))
+        high += any((rate[r["store"]].get(days[k]) or 0) >= r["to"] for k in range(e + 1, e + 8))
     big = [r for r in raises if r["to"] >= 10]
     g1, g3, g7, b1 = gone(raises, 1), gone(raises, 3), gone(raises, 7), gone(big, 1)
     monday = lambda r: dt.date.fromisoformat(r["day"]).weekday() == 0
     m1, o1 = gone([r for r in raises if monday(r)], 1), gone([r for r in raises if not monday(r)], 1)
     week = collections.Counter(dt.date.fromisoformat(r["day"]).strftime("%A") for r in raises)
     top_day, top_n = week.most_common(1)[0]
-    pct_back = round(100 * back / max(1, known))
+    share = lambda n: f"{round(100 * n / max(1, known))}%"
     plain = lambda v: f"{v:g}%"
     near = lambda p, lo, hi, w: w if lo <= p <= hi else f"{p}%"
-    half, two3 = near(g1[2], 45, 55, "about half"), near(pct_back, 62, 71, "about two in three")
+    half = near(g1[2], 45, 55, "about half")
     cap = lambda s: s[0].upper() + s[1:]
     waves = [d for d, _ in sorted(per_day.items(), key=lambda kv: -kv[1][1])[:6]]
     t = ["| Morning | Stores read | Went up | Down again a day later |", "|---|---|---|---|"]
@@ -87,7 +89,7 @@ def tokens():
         "mornings": str(len(days)), "read_now": str(per_day[days[-1]][0]) if days[-1] in per_day else str(len(rate)),
         "half": half, "Half": cap(half), "gone1": f"{g1[2]}%", "gone1_n": f"{g1[0]} of {g1[1]}", "gone3": f"{g3[2]}%", "gone3_n": f"{g3[0]} of {g3[1]}",
         "gone7": f"{g7[2]}%", "gone7_n": f"{g7[0]} of {g7[1]}", "big1": f"{b1[2]}%", "big1_n": f"{b1[0]} of {b1[1]}",
-        "back": two3, "Back": cap(two3), "back_pct": f"{pct_back}%", "back_n": f"{back} of {known}",
+        "back_of": str(known), "back_pct": share(back), "back_n": f"{back} of {known}", "high_pct": share(high), "high_n": f"{high} of {known}",
         "from": plain(statistics.median(r["from"] for r in raises)), "to": plain(statistics.median(r["to"] for r in raises)),
         "mon1": f"{m1[2]}%", "mon1_n": f"{m1[0]} of {m1[1]}", "other1": f"{o1[2]}%", "other1_n": f"{o1[0]} of {o1[1]}", "other_stay": f"{100 - o1[2]}%",
         "mon_total": str(sum(map(monday, raises))), "mondays": str(sum(1 for d in days if dt.date.fromisoformat(d).weekday() == 0)),
