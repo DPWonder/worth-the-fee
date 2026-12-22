@@ -5483,6 +5483,19 @@ b.addEventListener('click',function(){{try{{localStorage.setItem('wtf_noga','1')
         print(f"{len(quiet)} pages differ only in their scripts, styles or question box: not reported to search engines")
     changed = [u for u in changed if u not in quiet]
     (ROOT / "changed-urls.txt").write_text("".join(SITE + u + "\n" for u in changed))
+    # Owner 2026-12-22: a hand-written page that is closed to Google only (googlebot noindex) is open to Bing and to the assistants, but its news never
+    # reached them: the page on returned gifts was rewritten and IndexNow, which Google does not take part in, was not told. publish.sh sends these too.
+    listed_, moved_ = {u for u, _ in urls}, []
+    for u in (p["slug"] + "/" for p in pages):
+        f = OUT / u / "index.html"
+        if u in listed_ or u in _away or not f.exists() or before.get(u + "index.html") == _blob_id(f.read_bytes()):
+            continue
+        if re.search(r'<meta name="robots" content="[^"]*noindex', f.read_text()):
+            continue   # closed to everybody
+        moved_.append(u)
+    old = published_texts([before[u + "index.html"] for u in moved_ if u + "index.html" in before])
+    moved_ = [u for u in moved_ if not (before.get(u + "index.html") in old and bare(old[before[u + "index.html"]]) == bare((OUT / u / "index.html").read_bytes()))]
+    (ROOT / "changed-closed.txt").write_text("".join(SITE + u + "\n" for u in moved_))
     # Owner 2026-12-08 (huddle): the pages Bing should get first: new pages, protected pages and hand-written pages re-checked today.
     try:
         prot = set(json.loads((ROOT / "research/private/protected.json").read_text()))

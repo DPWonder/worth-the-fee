@@ -77,6 +77,9 @@ if [ $live = yes ]; then echo "Published and live."
 import json, os, urllib.request
 # Only the pages whose built HTML changed (build.py writes the list); every page if the list is missing.
 urls = [l.strip() for l in open("changed-urls.txt" if os.path.exists("changed-urls.txt") else "urls.txt") if l.strip()]
+# Pages closed to Google only are open to Bing and the assistants: IndexNow hears of their changes too (owner 2026-12-22).
+if os.path.exists("changed-closed.txt"):
+    urls += [l.strip() for l in open("changed-closed.txt") if l.strip() and l.strip() not in urls]
 if not urls:
     print("No page changed; search engines not notified.")
     raise SystemExit

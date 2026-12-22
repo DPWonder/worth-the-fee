@@ -79,6 +79,8 @@ jobs:
           import json, os, urllib.request
           # Only the pages whose built HTML changed (build.py writes the list); every page if the list is missing.
           urls = [l.strip() for l in open("changed-urls.txt" if os.path.exists("changed-urls.txt") else "urls.txt") if l.strip()]
+          if os.path.exists("changed-closed.txt"):   # pages closed to Google only: Bing and the assistants may have them (owner 2026-12-22)
+              urls += [l.strip() for l in open("changed-closed.txt") if l.strip() and l.strip() not in urls]
           if not urls:
               print("No page changed; search engines not notified.")
               raise SystemExit
