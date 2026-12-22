@@ -15,9 +15,7 @@ On the morning of December 8, 2026, Rakuten still had not announced a Christmas 
 
 On the morning of December 7, 2026, with no event named, 78 of 417 stores rose overnight and 22 fell; AliExpress went from 2% to 18%, and 75 tracked stores read 10% or "up to 10%", against 8 on December 6. The changes are in the tables below.
 
-**Remind me before the last shopping days:** add [Free Shipping Day, December 14](/remind-free-shipping-day-2026.ics) or [Super Saturday, December 19](/remind-super-saturday-2026.ics) to your calendar. Each is a calendar file with one 9 AM reminder that opens that day's page. No email or sign-up.
-
-This page is read again each day until Christmas, with the date of each reading. Every store's rate today: [is Rakuten having a sale today](/is-rakuten-having-a-sale-today/). Whether another cash back site pays more at a store: [which cash back site pays most today](/which-cash-back-site-pays-most-today/). Dates before Christmas: [Free Shipping Day and Green Monday, December 14](/rakuten-free-shipping-day-2026/) and [Super Saturday, December 19](/rakuten-super-saturday-cash-back-2026/).
+Each reading on this page carries its own date. Every store's rate today: [is Rakuten having a sale today](/is-rakuten-having-a-sale-today/). Whether another cash back site pays more at a store: [which cash back site pays most today](/which-cash-back-site-pays-most-today/). Dates before Christmas: [Free Shipping Day and Green Monday, December 14](/rakuten-free-shipping-day-2026/) and [Super Saturday, December 19](/rakuten-super-saturday-cash-back-2026/).
 
 This page is information, not financial advice. Rates change daily; the rate on the store's Rakuten page when you buy is the one that counts.
 

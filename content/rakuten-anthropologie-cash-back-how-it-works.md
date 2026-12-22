@@ -68,7 +68,7 @@ The rewards on the card you pay with are separate and are earned either way; see
 - **Loyalty program.** Rakuten has no page for the store, so it says nothing about the store's own loyalty program. That program belongs to the store and does not depend on a Rakuten click.
 - **In stores.** Anthropologie did not appear in the part of Rakuten's in-store offer list that loaded on November 27, 2026. The list does not load in full, so this is not confirmed.
 - **Extension.** What the Rakuten browser extension shows on the store's site is not confirmed. With no listing, there is no rate for it to activate.
-- **Cyber Monday.** Cyber Monday is November 30, 2026. Nothing on Rakuten promises a listing by then.
+- **Cyber Monday.** It was November 30, 2026. This site has no reading of Anthropologie at Rakuten from that day.
 
 ## Who should skip it
 

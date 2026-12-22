@@ -1,7 +1,7 @@
 ---
 title: Rakuten Super Saturday 2026 (December 19): is there a cash back boost?
 slug: rakuten-super-saturday-cash-back-2026
-description: Super Saturday is December 19, 2026. Read that day: no Super Saturday page; Rakuten runs Triple Cash Back on last-minute gifts. Crocs 22%, LG 15%.
+description: Super Saturday was December 19, 2026. Read that day: no Super Saturday page; Rakuten ran Triple Cash Back on last-minute gifts. Crocs 22%, LG 15%.
 topic: rakuten
 cta: rakuten
 checked: 2026-12-19
@@ -9,11 +9,9 @@ checked: 2026-12-19
 
 On Super Saturday, December 19, 2026, Rakuten had no event by that name (rakuten.com/super-saturday went to its "page not found" page), but at about 4:00 PM Pacific its promotions page was headed "Get Triple Cash Back on last-minute gifts", with stores at a raised rate: Crocs 22% (was 3%), LG 15% (was 5%), Omaha Steaks 12% (was 4%) and Viator 10% (was 2%) among them. On December 20 the page listed 60 stores to a signed-out visitor: [Rakuten Triple Cash Back, read December 20](/rakuten-triple-cash-back-december-2026/). Gifts you do not have to ship yourself read the same that morning as all week: Teleflora 22%, Blue Apron 20%, FTD and ProFlowers 15%. USPS's lower-48 send-by date for Priority Mail Express is December 19.
 
-Super Saturday 2026 is Saturday, December 19, and as of the morning of December 6, 2026, Rakuten has announced no Super Saturday cash back event: rakuten.com/super-saturday sends visitors to another page instead of an event page. The same morning, gifts that do not have to be mailed by you were among the highest rates this site read on Rakuten: Teleflora at 22%, FTD and ProFlowers at 15%, Blue Apron at 20% and Viator tours at 11%.
+Super Saturday 2026 was Saturday, December 19, and as of the morning of December 6, 2026, Rakuten had announced no Super Saturday cash back event: rakuten.com/super-saturday sent visitors to another page instead of an event page. The same morning, gifts that do not have to be mailed by you were among the highest rates this site read on Rakuten: Teleflora at 22%, FTD and ProFlowers at 15%, Blue Apron at 20% and Viator tours at 11%.
 
-**Remind me on December 19:** [add it to your calendar](/remind-super-saturday-2026.ics). It is a calendar file with one 9 AM reminder that opens this page. No email or sign-up.
-
-This page is read again before December 19, with the date of each reading. Every store's rate today: [is Rakuten having a sale today](/is-rakuten-having-a-sale-today/) and [Rakuten cash back rates today, by store](/rakuten-cash-back-rates-today-by-store/). The events before it: [Green Monday, December 14](/rakuten-green-monday-cash-back-2026/), [Free Shipping Day](/rakuten-free-shipping-day-2026/) and the [Christmas readings](/rakuten-christmas-cash-back-2026/).
+This page stays as the record of that week, with the date of each reading. Every store's rate today: [is Rakuten having a sale today](/is-rakuten-having-a-sale-today/) and [Rakuten cash back rates today, by store](/rakuten-cash-back-rates-today-by-store/). The events before it: [Green Monday, December 14](/rakuten-green-monday-cash-back-2026/), [Free Shipping Day](/rakuten-free-shipping-day-2026/) and the [Christmas readings](/rakuten-christmas-cash-back-2026/).
 
 This page is information, not financial advice. Rates change daily, so the rate on the store's Rakuten page when you buy is the one that counts.
 

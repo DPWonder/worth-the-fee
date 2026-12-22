@@ -21,7 +21,7 @@ This page is information, not financial advice. Rates change daily, so check the
 
 "Was" is Rakuten's own label for the store's usual rate. No category table appears, so the one rate covers all eligible items. Rakuten's Black Friday page for the store showed the same 10% on the same day.
 
-For history only: The Points Guy listed PetSmart at 20% on Rakuten on Black Friday 2025. Black Friday is November 27, 2026. Nothing on the page promises what the rate will be then, or how long 10% lasts.
+For history only: The Points Guy listed PetSmart at 20% on Rakuten on Black Friday 2025; this site's reading showed the same 20% on Black Friday, November 27, 2026. Nothing on the page says how long a raised rate lasts.
 
 ## What is excluded
 

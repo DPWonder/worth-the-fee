@@ -1,13 +1,13 @@
 ---
 title: Rakuten Green Monday cash back 2026: is there a boost on December 14?
 slug: rakuten-green-monday-cash-back-2026
-description: Green Monday 2026 is today, December 14. Read that morning: 198 of 502 tracked Rakuten stores at 10% or more, from 31 on December 13.
+description: Green Monday 2026 was December 14. Read that morning: 198 of 502 tracked Rakuten stores at 10% or more, from 31 on December 13.
 topic: rakuten
 cta: rakuten
 checked: 2026-12-14
 ---
 
-Green Monday 2026 is today, Monday, December 14, and on the morning of December 14 this site's daily reading found 198 of the 502 stores it tracks on Rakuten at 10% cash back or more (including "up to" rates), against 31 the day before; 15 stores read 15% or more. Rakuten's own Green Monday page (rakuten.com/green-monday) still carried the line "Green Monday is coming soon!" and its 2024 title that morning, with no 2026 store count or end time, so Rakuten has not labeled these raised rates as a Green Monday event on its page.
+Green Monday 2026 was Monday, December 14, and on that morning this site's daily reading found 198 of the 502 stores it tracks on Rakuten at 10% cash back or more (including "up to" rates), against 31 the day before; 15 stores read 15% or more. Rakuten's own Green Monday page (rakuten.com/green-monday) still carried the line "Green Monday is coming soon!" and its 2024 title that morning, with no 2026 store count or end time, so Rakuten has not labeled these raised rates as a Green Monday event on its page.
 
 On December 14 the stores at the top of Rakuten's Green Monday page were Best Buy up to 7.5%, Dyson 15% (was 1%), Giftcards.com 3% (was 1%), Athleta 10% (was 2%), Pandora Jewelry 10% (was 2%), Ancestry.com 25% (was 6%), McAfee 95% (was 30%) and Alliant Jumbo High-Rate Checking $400 (was $350). "Was" is Rakuten's own label for the usual rate.
 
@@ -81,7 +81,7 @@ A new member who joins through a referral link and spends the amount Rakuten's o
 Monday, December 14, 2026, the second Monday of December.
 
 **Is Rakuten doing double cash back on Green Monday 2026?**
-Not announced as of December 7, 2026. Rakuten's Green Monday page still says "Green Monday is coming soon!" but shows no 2026 rates; this page is re-read each morning until December 14.
+None was announced. On the morning of December 14, 2026 Rakuten's Green Monday page still said "Green Monday is coming soon!", while 198 of the 502 stores this site tracks showed 10% cash back or more, against 31 the day before.
 
 **Do I need to do anything different to earn on Green Monday?**
 No. Earning works as on any other day: start from the store's Rakuten page or the Rakuten button, and the rate shown when you buy is the one that counts.

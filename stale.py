@@ -14,6 +14,9 @@ What counts as stale, in the order it is listed:
   1. WRONG NOW   the title states a store's Rakuten rate with no date, and the newest reading shows another rate.
                  Fix: write the number as {{rate:Store}} (build.py live_tokens) so it follows the reading from then on.
   2. SAYS TODAY  the title says today, right now, this week or tonight and the page was last checked over 2 days ago.
+  2b. DAY OVER   a sentence still announces a day that has passed: a reminder for it, "this page is read again until ...", or "Black Friday is
+                 November 27" (added 2026-12-22, after a helper found calendar reminders for December 14 and 19 still on offer).
+                 Fix: say what was read on that day (build.py RATE_HIST has it) and drop the reminder.
   3. EARNER      a page ChatGPT sent people to, or that people pressed a join button from, whose facts were last checked
                  more than 3 days ago and whose top is not today's reading by itself (added 2026-12-21: when the desks
                  that re-read these pages daily stopped on Dec 16, their dates went 5 to 15 days old and ChatGPT's visits
@@ -41,6 +44,29 @@ DATED = re.compile(r"\b(January|February|March|April|May|June|July|August|Septem
                    r"Cyber Monday|Black Friday|Thanksgiving|Super Saturday|Free Shipping Day|Green Monday|Big Deal Reveal", re.I)
 TODAYISH = re.compile(r"\b(today|right now|this week|tonight|this morning)\b", re.I)
 OTHER_SITE = re.compile(r"BeFrugal|Capital One|TopCashback", re.I)
+
+
+_MON = "January February March April May June July August September October November December".split()
+_DAY = rf"({'|'.join(_MON)}) (\d{{1,2}})(?:, (20\d\d))?"
+_FEAST = r"(?:Black Friday|Cyber Monday|Green Monday|Free Shipping Day|Super Saturday|Thanksgiving|Christmas Eve|Christmas Day|Presidents'? Day|Valentine's Day|Memorial Day|Prime Day|Labor Day)"
+AHEAD = [re.compile(x, re.I) for x in (rf"\bremind me (?:on|before)[^.\n]{{0,60}}?\b{_DAY}",
+                                       rf"\b(?:is|are) (?:re-?read|read again|checked again)[^.\n]{{0,40}}?\b(?:until|before|through) {_DAY}",
+                                       rf"\b{_FEAST}(?: 20\d\d)? (?:is|falls on|is listed for|is today,?)(?: \w+day,)? {_DAY}")]
+
+
+def day_over(text, today):
+    """The first sentence that still announces a day that has passed, or "". A day without a year is the one nearest to today."""
+    for rx in AHEAD:
+        for m in rx.finditer(text):
+            days = []
+            for y in ([int(m.group(3))] if m.group(3) else [today.year - 1, today.year, today.year + 1]):
+                try:
+                    days.append(date(y, _MON.index(m.group(1).capitalize()) + 1, int(m.group(2))))
+                except ValueError:
+                    pass
+            if days and min(days, key=lambda d: abs((d - today).days)) < today:
+                return re.sub(r"\s+", " ", m.group(0))[:90]
+    return ""
 
 
 def num(rate):
@@ -105,7 +131,7 @@ def dead_links():
     return out
 
 
-KINDS = ["WRONG NOW", "SAYS TODAY", "EARNER", "OLD NUMBER", "OLD"]
+KINDS = ["WRONG NOW", "SAYS TODAY", "DAY OVER", "EARNER", "OLD NUMBER", "OLD"]
 
 
 def main():
@@ -130,10 +156,13 @@ def main():
         earner = ((e[0] >= 2 or e[1] >= 1) and age > EARN_DAYS and not fresh_top
                   and pg["slug"] not in getattr(b, "HOLIDAY_SLUGS", ())   # an event that is over is history, not re-read
                   and not dated_by_itself(ROOT / "content" / f"{pg['slug']}.md"))
-        kind = ("WRONG NOW" if title_wrong else "SAYS TODAY" if says_today else "EARNER" if earner else "OLD NUMBER" if desc_wrong
+        over = day_over((ROOT / "content" / f"{pg['slug']}.md").read_text(), today)
+        kind = ("WRONG NOW" if title_wrong else "SAYS TODAY" if says_today else "DAY OVER" if over else "EARNER" if earner else "OLD NUMBER" if desc_wrong
                 else "OLD" if age > 14 else "")
         if kind:
             why = "; ".join(f"{s} says {v:g}%, reading {r}" for s, v, r in (title_wrong or desc_wrong)[:4])
+            if kind == "DAY OVER":
+                why = f'still says "{over}"'
             if kind == "EARNER":
                 why = f"ChatGPT landings in 14 days {e[0]}, join presses in 30 days {e[1]}" + (f"; {why}" if why else "")
             rows.append((KINDS.index(kind), fresh_top, -(e[0] + 3 * e[1]) if kind == "EARNER" else -age, pg["slug"], kind, age, why))
@@ -144,9 +173,9 @@ def main():
     lines = [f"# Stale facts, {today} (reading of {b.RATE_DAY})", "",
              f"{len(pages)} hand-written pages. Last checked: {bands['0-1']} in the last day, {bands['2-7']} in 2 to 7 days, "
              f"{bands['8-14']} in 8 to 14 days, {bands['15+']} more than 14 days ago.",
-             f"DEAD LINK {len(dead)}, WRONG NOW {count('WRONG NOW')}, SAYS TODAY {count('SAYS TODAY')}, EARNER {count('EARNER')}, OLD NUMBER {count('OLD NUMBER')}, OLD {count('OLD')}. "
+             f"DEAD LINK {len(dead)}, WRONG NOW {count('WRONG NOW')}, SAYS TODAY {count('SAYS TODAY')}, DAY OVER {count('DAY OVER')}, EARNER {count('EARNER')}, OLD NUMBER {count('OLD NUMBER')}, OLD {count('OLD')}. "
              f"{auto} older pages open with today's reading by themselves (AUTO).", "",
-             "Fix from the top. DEAD LINK, WRONG NOW, SAYS TODAY and EARNER are fixed the day they appear (an EARNER is "
+             "Fix from the top. DEAD LINK, WRONG NOW, SAYS TODAY, DAY OVER and EARNER are fixed the day they appear (an EARNER is "
              "re-read at its source, most-visited first); a rate in a title or "
              "description is written as {{rate:Store}} so it cannot go stale again; a dead address gets one line in "
              "research/retired-pages.json naming the page that has its facts now.", ""]
@@ -161,11 +190,11 @@ def main():
     with LOG.open("w", newline="") as f:
         w = csv.writer(f)
         w.writerow(["date", "pages", "checked_0_1", "checked_2_7", "checked_8_14", "checked_15_plus", "wrong_now", "says_today",
-                    "old_number", "old", "auto_today_line", "dead_links", "earners_stale"])
-        w.writerows(r + [""] * (13 - len(r)) for r in kept)
+                    "old_number", "old", "auto_today_line", "dead_links", "earners_stale", "day_over"])
+        w.writerows(r + [""] * (14 - len(r)) for r in kept)
         w.writerow([today, len(pages), bands["0-1"], bands["2-7"], bands["8-14"], bands["15+"], count("WRONG NOW"),
-                    count("SAYS TODAY"), count("OLD NUMBER"), count("OLD"), auto, len(dead), count("EARNER")])
-    print(f"stale.py: DEAD LINK {len(dead)}, WRONG NOW {count('WRONG NOW')}, SAYS TODAY {count('SAYS TODAY')}, EARNER {count('EARNER')}, OLD NUMBER {count('OLD NUMBER')}, "
+                    count("SAYS TODAY"), count("OLD NUMBER"), count("OLD"), auto, len(dead), count("EARNER"), count("DAY OVER")])
+    print(f"stale.py: DEAD LINK {len(dead)}, WRONG NOW {count('WRONG NOW')}, SAYS TODAY {count('SAYS TODAY')}, DAY OVER {count('DAY OVER')}, EARNER {count('EARNER')}, OLD NUMBER {count('OLD NUMBER')}, "
           f"OLD {count('OLD')}; {auto} pages carry today's reading by themselves -> {OUT.relative_to(ROOT)}")
 
 

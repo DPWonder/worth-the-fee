@@ -30,7 +30,7 @@ A missing page at the first two addresses does not mean the store has no offer. 
 |---|---|---|
 | November 25, 2026 | 6% | 2% |
 
-"Was" is Rakuten's own label for the store's base rate. No category table appears, so the one rate covers all eligible items. Rakuten's Black Friday page for the store showed the same 6% on the same day. Black Friday is November 27, 2026. Nothing on the page says how long 6% lasts.
+"Was" is Rakuten's own label for the store's base rate. No category table appears, so the one rate covers all eligible items. Rakuten's Black Friday page for the store showed the same 6% on the same day. This site's readings showed 12% on Black Friday (November 27, 2026) and 15% on Cyber Monday (November 30). Nothing on the page says how long a rate lasts.
 
 ## What is excluded
 

@@ -74,7 +74,7 @@ The rewards on the card you pay with are separate and are earned either way; see
 
 - **In stores.** Michaels did not appear in the part of Rakuten's in-store offer list that loaded on November 27, 2026. The list does not load in full, so this is not confirmed. See [how in-store cash back works](/rakuten-in-store-cash-back-how-it-works/).
 - **Extension.** What the Rakuten browser extension shows on Michaels.com is not confirmed. With no store listing, there is no rate for it to activate.
-- **Cyber Monday.** Cyber Monday is November 30, 2026. Nothing on Rakuten promises a Michaels listing by then.
+- **Cyber Monday.** It was November 30, 2026. This site has no reading of Michaels at Rakuten from that day.
 
 ## Who should skip it
 
