@@ -33,9 +33,9 @@ Dyson's rate has moved six times in twelve days. A 10% reading one morning is no
 
 ## What that is in dollars
 
-Cash back is paid on the price after discounts, before tax and shipping. The prices below are examples, not quotes.
+In the newest reading, {{rates_read}}, Rakuten showed {{rate:Dyson}} at Dyson, {{rate:iRobot}} at iRobot and {{rate:SharkNinja}} at SharkNinja. Cash back is paid on the price after discounts, before tax and shipping. The prices below are examples, not quotes.
 
-| Price paid | At 10% (Dyson or iRobot today) | At 2% (SharkNinja today) |
+| Price paid | At 10% (Dyson and iRobot on December 7) | At 2% (SharkNinja on December 7) |
 |---|---|---|
 | $300 (example price) | $30 | $6 |
 | $500 (example price) | $50 | $10 |

@@ -14,6 +14,8 @@ What counts as stale, in the order it is listed:
   1. WRONG NOW   the title states a store's Rakuten rate with no date, and the newest reading shows another rate.
                  Fix: write the number as {{rate:Store}} (build.py live_tokens) so it follows the reading from then on.
   2. SAYS TODAY  the title says today, right now, this week or tonight and the page was last checked over 2 days ago.
+                 Also (2026-12-22): a typed percentage in the text is called today's and the page was last checked over a day ago (two gift
+                 pages still said "at 10% (Dyson or iRobot today)" two weeks later). Fix: {{rate:Store}}, or the date it was read.
   2b. DAY OVER   a sentence still announces a day that has passed: a reminder for it, "this page is read again until ...", or "Black Friday is
                  November 27" (added 2026-12-22, after a helper found calendar reminders for December 14 and 19 still on offer).
                  Fix: say what was read on that day (build.py RATE_HIST has it) and drop the reminder.
@@ -112,6 +114,16 @@ def earners():
     return out
 
 
+def typed_today(text):
+    """The first sentence or table cell that calls a typed percentage today's, or "". A date, a token or a link beside it makes it fine."""
+    for line in text.split("---", 2)[-1].split("\n"):
+        for c in (line.split("|") if line.startswith("|") else re.split(r"(?<=[.!?]) ", line)):
+            if (re.search(r"\b(today|right now|this morning)\b(?!'s)", c) and re.search(r"\d(\.\d+)?%", c) and "{{" not in c and "](/" not in c
+                    and not re.search(r"\b(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]* \d{1,2}\b|\b20\d\d\b", c)):
+                return c.strip()[:120]
+    return ""
+
+
 def dated_by_itself(path):
     """True when the page's title, description or opening takes today's reading through a token (build.py live_tokens)."""
     head = path.read_text()[:2500]
@@ -156,11 +168,14 @@ def main():
         earner = ((e[0] >= 2 or e[1] >= 1) and age > EARN_DAYS and not fresh_top
                   and pg["slug"] not in getattr(b, "HOLIDAY_SLUGS", ())   # an event that is over is history, not re-read
                   and not dated_by_itself(ROOT / "content" / f"{pg['slug']}.md"))
-        over = day_over((ROOT / "content" / f"{pg['slug']}.md").read_text(), today)
-        kind = ("WRONG NOW" if title_wrong else "SAYS TODAY" if says_today else "DAY OVER" if over else "EARNER" if earner else "OLD NUMBER" if desc_wrong
+        text = (ROOT / "content" / f"{pg['slug']}.md").read_text()
+        over, typed = day_over(text, today), typed_today(text) if age > 1 else ""
+        kind = ("WRONG NOW" if title_wrong else "SAYS TODAY" if says_today or typed else "DAY OVER" if over else "EARNER" if earner else "OLD NUMBER" if desc_wrong
                 else "OLD" if age > 14 else "")
         if kind:
             why = "; ".join(f"{s} says {v:g}%, reading {r}" for s, v, r in (title_wrong or desc_wrong)[:4])
+            if kind == "SAYS TODAY" and typed:
+                why = f'a typed rate is called today\'s: "{typed}"'
             if kind == "DAY OVER":
                 why = f'still says "{over}"'
             if kind == "EARNER":
