@@ -12,21 +12,21 @@ On {{rkbonus:day}}, Rakuten's sign-up bonus was {{rkbonus:now}} for a new member
 
 This page is information, not financial advice. The button on this page is this site's own refer-a-friend link. If you join through it and qualify, the person who runs this site also gets a {{rkbonus:now}} bonus from Rakuten. The offer is for people who do not have a Rakuten account yet; it does nothing for existing members.
 
-## Three ways to get a Rakuten sign-up bonus, read on December 5, 2026
+## Three ways to get a Rakuten sign-up bonus, side by side
 
-All three pages were opened on December 5, 2026: the page this site's referral link opens, Rakuten's page at rakuten.com/50 with its terms, and Rakuten's Best Buy store page as a non-member sees it ("Get Up to 6% Cash Back, coupons, and a $10 bonus today").
+The referral link's column was read on {{rkbonus:day}} on Rakuten's refer-a-friend page. The other two, Rakuten's page at rakuten.com/50 and its store pages as a non-member sees them, were last read on {{rkbonus:others}}.
 
 | | Through a member's referral link | Rakuten's own $50 page (rakuten.com/50) | Rakuten's store pages, no referral |
 |---|---|---|---|
-| Bonus shown | $50 | $50 | $10 (on the Best Buy store page) |
-| What a new member must do | Join through the link, then make qualifying purchases that total at least $50 | Join from that page, install Rakuten's browser extension, then make 3 qualifying purchases of $25 or more each | Join from the store page and make a qualifying purchase |
-| Least you can spend | $50, in any number of orders | $75, in three orders | See the table below (read December 1) |
-| Time limit | 90 days from joining | Your first 30 days | See the table below (read December 1) |
+| Bonus shown | {{rkbonus:now}} | $50 | $10 |
+| What a new member must do | Join through the link, then make qualifying purchases that total at least {{rkbonus:spend}} | Join from that page, install Rakuten's browser extension, then make 3 qualifying purchases of $25 or more each | Join without a link, then make $25 of qualifying purchases |
+| Least you can spend | {{rkbonus:spend}}, in any number of orders | $75, in three orders | $25 |
+| Time limit | {{rkbonus:window}} from joining | Your first 30 days | 90 days from joining |
 | Browser extension needed | No | Yes | No |
 
 Rakuten's terms for its own $50 offer say it is "Not combinable with other offers including the Referral Sign Up Bonus", so a new member gets one of the three, not two.
 
-**Which route asks least for the same $50:** the referral link. It needs $50 of purchases against $75, allows 90 days against 30, counts any number of orders against three of $25 or more, and needs no browser extension. The button on this page is this site's referral link, and it opened that offer when read on December 5, 2026. Whichever page you join from, read the bonus and its conditions on the screen before you create the account, because the offer shown there is the one you get.
+{{rkbonus:least}} The button on this page is this site's referral link. Whichever page you join from, read the bonus and its conditions on the screen before you create the account, because the offer shown there is the one you get.
 
 ## The two sign-up bonuses as read on {{rkbonus:day}}
 

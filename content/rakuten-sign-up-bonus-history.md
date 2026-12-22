@@ -22,7 +22,7 @@ The top of the table is this site's own reading: Rakuten's refer-a-friend page h
 {{rkbonus:wait}} Three things in the record help with the question:
 
 - **The $40 came back every spring and every November.** The nine dates are May 2021, November 2021, May 2022, November 2022, May 2023, November 2023, April 2024, November 2024 and April 2025. Where both the first and the last day were given, the offer ran 8 or 9 days. In those years, someone who joined a month early could miss $10.
-- **The $50 broke that pattern.** It arrived in September 2025, outside both seasons. The Points Guy's article shows $30 rewards dated as late as August 23, 2025, so the amount rose after that.
+- **The $50 broke that pattern.** It arrived in September 2025, outside both seasons. The Points Guy's article shows $30 rewards dated as late as August 23, 2025, so the amount rose after that. Reports dated December 2025 and July, September and October 2026 all show the same $50; none was found for January to June 2026.
 - **Its last day has moved before.** {{rkbonus:moved}} That is what happened, not a promise. Rakuten can change or end the offer.
 
 What the next offer period will pay is not known until Rakuten's page shows it. This page takes the new amount the same morning.

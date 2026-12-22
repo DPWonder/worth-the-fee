@@ -468,7 +468,7 @@ def bonus_tokens(text, where=""):
                 f"the amount moved {word(len(spells) - 1)} time{'' if len(spells) == 2 else 's'}, most recently from {spells[-2][0]} to {now} on {long(cur[1])}")
         table = [(f"| {long(s[1])} to {long(s[2])}: read on {s[3]} mornings" if s[3] > 1 else f"| {long(s[1])}")
                  + f" | {s[0]} | {s[4]} | Rakuten's own page, read by this site |" for s in reversed(spells)]
-        table += [f"| {r['when']} | {money(r['new_member'])} | {money(r['spend'])} | [{r['by']}]({r['url']}) |" for r in told]
+        table += [f"| {r['when']} | {money(r['new_member'])} | {money(r['spend']) if r['spend'].strip() else 'not stated'} | [{r['by']}]({r['url']}) |" for r in told]
         _RKBONUS.update({
             "now": now, "spend": cur[4], "window": window.group(1) if window else "90 days", "day": long(last),
             "by": (f", and has to join by {ends.replace(' PT ', ' Pacific time on ')}" if said(ends) >= last else
@@ -4378,7 +4378,7 @@ def build():
 <h1>Is it worth the fee?</h1>
 {hero_bonus_html(pages) if HERO_ON else ''}
 <p class="lede">Travel cards and programs sell a big number. We work out what it is worth for the way <em>you</em> travel, and we say so when the answer is no.</p>
-<p class="herocta"><a class="btn" href="{BASE}fee-calculator/">Try the annual fee calculator</a> <a class="btn" href="{BASE}rakuten-cash-back-rates-today-by-store/">Today's Rakuten rates at {TRACKED} stores</a> <a class="btn" href="{BASE}rakuten-referral-link-december-2026/">New to Rakuten? The $50 referral bonus, read this month</a></p>
+<p class="herocta"><a class="btn" href="{BASE}fee-calculator/">Try the annual fee calculator</a> <a class="btn" href="{BASE}rakuten-cash-back-rates-today-by-store/">Today's Rakuten rates at {TRACKED} stores</a> <a class="btn" href="{BASE}rakuten-referral-link-december-2026/">New to Rakuten? The {next_terms.state().get("now", "$50")} referral bonus, read this month</a></p>
 </div></section>
 {home_rates_html()}
 <section class="all homejoin"><div class="wrap narrow"><h2>New-member bonuses at the cash back sites</h2>

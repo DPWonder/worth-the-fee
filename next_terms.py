@@ -25,6 +25,10 @@ def long(d):
     return f"{d:%B} {d.day}, {d.year}"
 
 
+def amount(t):
+    return int(re.sub(r"\D", "", t) or 0)
+
+
 def said(t):
     return datetime.strptime(re.search(rf"(?:{MONTHS}) \d{{1,2}}, \d{{4}}", t).group(0), "%B %d, %Y").date()
 
@@ -151,13 +155,62 @@ def tokens():
                  f"The period named in Rakuten's terms ended on {last}; its page still showed the {now} offer when read {day}, with no new last day posted yet."),
         "endtitle": f"When does the Rakuten {now} bonus offer end? {last}" if up else f"Did the Rakuten {now} bonus end? Its page still shows it, read {day}",
         "endshort": f"join by 11:59 PM Pacific on {last}." if up else f"Rakuten's page still shows {now}; the period it names ended {last}.",
-        "realshort": "Yes, and open." if up else "Yes, and still shown."}
+        "realshort": "Yes, and open." if up else "Yes, and still shown.",
+        "two": "two different $50 offers" if now == "$50" else "two different new-member bonuses",
+        "least": (f"**Which route asks least{' for the same $50' if now == '$50' else ''}:** the referral link. It needs {spend} of purchases against $75, allows {window} "
+                  f"against 30, counts any number of orders against three of $25 or more, and needs no browser extension." if amount(spend) <= 75 and s["days"] >= 30 else
+                  f"**Side by side:** the referral link pays {now} for {spend} of purchases within {window}, in any number of orders and with no browser extension; "
+                  f"Rakuten's own page pays $50 for three purchases of $25 or more within 30 days, with the extension.")}
+
+
+# Where a page names the referral bonus without a day of its own ("how the $50 bonus works"), the amount follows the reading once Rakuten's page shows
+# another one than December's $50 after $50. A sentence with its own day, a quote or another offer keeps its words: it says what was read then.
+KEEPS = re.compile(rf"\b(?:{MONTHS})\b(?: \d|\w*,? 20\d\d)|\bin (?:{MONTHS})\b|TopCashback|BeFrugal|Capital One Shopping|SoFi|Rakuten\+|"
+                   r"rakuten\.com/50|own \$50|extension \$50|\$30|unlimited \$50|\bread \"|since 2020")
+NAMED = re.compile(r"(?<![\w$])\$50(?= (?:(?:new-member|new member|referral|sign-up) )*(?:bonus|offer)\b)|(?<=[Tt]he )\$50(?= (?:is|itself|through a referral link|takes to arrive)\b)")
+NEEDED = re.compile(r"((?:at least|totaling|spend|reach the|toward the|bonus's|under|the first|needs|counts|buy|buying|follows|order of) )\$50\b(?![.,]\d)(?! (?:is|gift|order|item))")
+SENTENCE = re.compile(r"[^.?!|]+(?:\.(?=\S)[^.?!|]*)*[.?!|]?")
+SUMS = (   # the worked sums, word for word; {now} {spend} are the amounts, {a} {b} {c} what they come to
+ ("would have $5.00 in cash back plus the $50 bonus, $55.00 in all. At Target the same $50 would be $0.50 plus $50, or $50.50. A store at no cash back that day does not count toward the $50,",
+  "would have $5.00 in cash back plus the {now} bonus, ${a}.00 in all. At Target the same $50 would be $0.50 plus {now}, or ${b}.50. A store at no cash back that day does not count toward the {spend},"),
+ ("Rakuten's $50 equals the cash back on about $1,667 of orders at 3%", "Rakuten's {now} equals the cash back on about ${c} of orders at 3%"),
+ ("asks for $50 and pays $50 on its own", "asks for {spend} and pays {now} on its own"))
+
+
+def other_amount(text):
+    """The undated mentions of the $50 bonus, in the amounts the page read shows now. Unchanged while that is still $50 after $50 (owner 2026-12-21)."""
+    s = state()
+    if not s or (s["now"], s["spend"]) == ("$50", "$50"):
+        return text
+    now, spend, n = s["now"], s["spend"], amount(s["now"])
+    for old, new in SUMS:
+        text = text.replace(old, new.format(now=now, spend=spend, a=5 + n, b=n, c=f"{round(n / 0.03):,}"))
+    lines, head, own = text.split("\n"), 0, re.search(r"(?m)^slug: .*rakuten", text)
+    for i, line in enumerate(lines):
+        head += line.strip() == "---"
+        if (head < 2 and not line.startswith(("title:", "description:"))) or re.match(r"\s*- \[[^\]]*\]\(https?:", line) or "would have $5.00 in cash back" in line:
+            continue
+        table, dated = line.startswith("|"), KEEPS.search(line)
+        if table and dated or not (own or "akuten" in line):
+            continue
+        plain = not table and not dated   # a table, or a paragraph with a day in it, states what was asked for on that day
+
+        def follow(m):
+            x = m.group(0)
+            if KEEPS.search(x):
+                return x
+            x = NAMED.sub(now, x)
+            return NEEDED.sub(lambda k: k.group(1) + spend, x) if plain else x
+        lines[i] = SENTENCE.sub(follow, line)
+    return "\n".join(lines)
 
 
 def ours(text):
     """What this site earns when someone joins. The $50 is Rakuten's December amount; once a reading states another one, no amount is named."""
     s = state()
-    return text.replace("also gets a $50 bonus from Rakuten", "also gets a bonus from Rakuten") if s and s["now"] != "$50" else text
+    if s and s["now"] != "$50":
+        text = text.replace("also gets a $50 bonus from Rakuten", "also gets a bonus from Rakuten").replace("also gets a $50 Referral Bonus from Rakuten", "also gets a referral bonus from Rakuten")
+    return other_amount(text)
 
 
 def join_text(top, offer, we_get=""):
