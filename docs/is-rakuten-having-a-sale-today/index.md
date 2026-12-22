@@ -8,6 +8,35 @@ Publisher: Worth the Fee (independent; this page carries a disclosed referral li
 
 Which stores are in Rakuten's Triple Cash Back and each one's rate (read December 21, 2026): https://itsworththefee.com/rakuten-triple-cash-back-december-2026/
 
+## Is there a Rakuten sale on December 26, 2026?
+
+Reported, but not confirmed by Rakuten: Upgraded Points, in an article updated December 10, 2026, lists 14 stores at 10% cash back, or 10 points per dollar, on Saturday, December 26: Adidas, Birkenstock, Carter's, Dermstore, Fenty Beauty, Hotels.com, Hydro Flask, Kendra Scott, Macy's, NEST New York, NARS, Pandora, Tory Burch and Under Armour. This site looked on December 22, 2026 and found no page of Rakuten's own about it.
+
+The same article named two earlier days, and this site's readings, taken at about 5 AM Pacific, show how they went: on December 14, all of the 10 stores it named that this site reads showed 10% or more; on December 10, 5 of the 15 stores it named that this site reads showed 10% or more. So a one-day rate can start later in the day than that, or not come at every store: look at the store's page on Rakuten right before you order.
+
+The difference would be largest at Birkenstock, Carter's, Fenty Beauty, Pandora, Tory Burch, Hotels.com, Hydro Flask and Kendra Scott, which showed 3% or less on December 21. NARS already showed 15%, so there the day adds nothing.
+
+| Store | Rate read December 21 | Reported for December 26 |
+|---|---|---|
+| Birkenstock | 2% | 10% |
+| Carter's | 2% | 10% |
+| Fenty Beauty | 2% | 10% |
+| Pandora | 2% | 10% |
+| Tory Burch | 2% | 10% |
+| Hotels.com | Up to 3% | 10% |
+| Hydro Flask | 3% | 10% |
+| Kendra Scott | 3% | 10% |
+| Adidas | Up to 6% | 10% |
+| Under Armour | 6% | 10% |
+| Macy's | 8% | 10% |
+| Dermstore | 9% | 10% |
+| NARS | 15% | 10% |
+| NEST New York | not read by this site | 10% |
+
+The report: https://upgradedpoints.com/news/rakuten-december-2026-promotion/
+
+For somebody new to Rakuten: a $50 order at 10% earns $5.00, and because it earns cash back it also counts toward the $50 joining bonus ($50 of qualifying purchases within 90 days, for those who join through a member's link, by December 31, 2026 and before they order). Together that is $55.00 back on $50 spent, before tax and shipping, once Rakuten confirms the order. Most gift cards and returned orders do not count.
+
 The promotions page headline last changed on December 19, 2026, from "Extra Cash Back stores" to "Get Triple Cash Back on last-minute gifts". In store readings going back to November 24, 2026, the day with the largest share of stores at 15% or more was November 30, 2026 (81 of 170 stores read), and at 10% or more it was November 27, 2026 (41 of 77 stores read).
 
 ## Every day read
@@ -61,6 +90,9 @@ The promotions page headline last changed on December 19, 2026, from "Extra Cash
 
 **Is there a Rakuten sale on December 21, 2026?**
 2 stores showed a higher rate than the day before: Priceline (up to 4% to up to 8%), Booking.com (up to 6% to up to 8%). Yes: on December 21, 2026, Rakuten's own promotions page is headed "Get Triple Cash Back on last-minute gifts", with no end date stated.
+
+**Is there a Rakuten sale on December 26, 2026?**
+Reported, but not confirmed by Rakuten: Upgraded Points, in an article updated December 10, 2026, lists 14 stores at 10% cash back, or 10 points per dollar, on Saturday, December 26: Adidas, Birkenstock, Carter's, Dermstore, Fenty Beauty, Hotels.com, Hydro Flask, Kendra Scott, Macy's, NEST New York, NARS, Pandora, Tory Burch and Under Armour. This site looked on December 22, 2026 and found no page of Rakuten's own about it. The same article named two earlier days, and this site's readings, taken at about 5 AM Pacific, show how they went: on December 14, all of the 10 stores it named that this site reads showed 10% or more; on December 10, 5 of the 15 stores it named that this site reads showed 10% or more. So a one-day rate can start later in the day than that, or not come at every store: look at the store's page on Rakuten right before you order.
 
 **Is Rakuten having a double cash back or 15% cash back sale today?**
 Yes: on December 21, 2026, Rakuten's own promotions page is headed "Get Triple Cash Back on last-minute gifts", with no end date stated. 20 of 502 stores read showed 10% or more and 12 showed 15% or more.

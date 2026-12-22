@@ -1,4 +1,4 @@
-# How does Rakuten work, step by step?
+# How does Rakuten cash back work, step by step?
 
 Source: https://itsworththefee.com/how-does-rakuten-work-step-by-step/
 Facts checked: 2026-12-22
