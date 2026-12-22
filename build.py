@@ -753,6 +753,26 @@ def payday_tokens(text):
         f" if the store confirms it in 3 weeks, and by {long(late)} if it takes 14." if soon != late else ", whether the store confirms it in 3 weeks or in 14."))
 
 
+def amex_tokens(text, where=""):
+    """{{amexpub:day}} {{amexpub:platinum}} {{amexpub:gold}}: the welcome offer on Amex's own public card pages in the newest reading of
+    amex_public.py, with the day of that reading (owner review 2026-12-22). The day is the older one when the two cards were last read on different days."""
+    if "{{amexpub:" not in text:
+        return text
+    import csv as _csv
+    new = {}
+    for r in _csv.DictReader((ROOT / "research" / "amex-public-offers.csv").open()):
+        new[r["card"]] = r
+    say = {c: (f'as high as {r["points"]} Membership Rewards points after ${r["spend"]} in purchases in the first {r["months"]} months, '
+               f'with a{"n" if r["fee"].startswith("8") else ""} ${r["fee"]} annual fee') for c, r in new.items()}
+    say["day"] = date.fromisoformat(min(r["date"] for r in new.values())).strftime("%B %-d, %Y")
+
+    def one(m):
+        if m.group(1) not in say:
+            raise SystemExit(f"{{{{amexpub:{m.group(1)}}}}} is not a known token ({where})")
+        return say[m.group(1)]
+    return re.sub(r"\{\{amexpub:([a-z]+)\}\}", one, text)
+
+
 def live_tokens(text, where=""):
     """Owner chat 2026-12-20 (Dom: "there's a lot of stale data every day ... make sure this is fully automated"): a title,
     description or sentence that states a store's Rakuten rate writes {{rate:Store}} in place of the number, and
@@ -760,7 +780,7 @@ def live_tokens(text, where=""):
     cannot go stale. A store name that is not in the readings stops the build, so a typo is seen the same day."""
     if "{{" not in text:
         return text
-    text = item_tokens(text, where)
+    text = item_tokens(amex_tokens(text, where), where)
     text = bonus_tokens(card_tokens(wait_tokens(bf_tokens(text, where), where), where), where)
     text = payday_tokens(raises.fill(text, where))   # owner 2026-12-21: how long raised rates last, counted from every morning's reading
 
@@ -3901,6 +3921,48 @@ def triple_list(last, head):
     return slug + "/", m.group(1)
 
 
+EVENT_OVER_DAYS = 5   # how long the page says that an event has just ended; 0 takes the section away
+
+
+def event_over(ev, last):
+    """For the first days after Rakuten's heading stops saying double or triple cash back: is it over, and what did the stores that went up for
+    it pay afterwards? Counted from our own two files on every build: the stores whose rate rose on the event's first morning, against the
+    newest reading (owner review 2026-12-22). None when an event is running, none ended in the last days, or the mornings needed were not read.
+    Returns (question, answer, rows) with rows = [(store, before, in the event, now)], the ones still above their earlier rate first."""
+    named = lambda d: re.search(r"\b(?:double|triple) cash back\b", ev[d]["headline"], re.I)
+    days = [d for d in sorted(ev) if d <= last]
+    if not days or named(days[-1]):
+        return None
+    end = next((d for d in reversed(days) if named(d)), None)
+    if not end or (date.fromisoformat(last) - date.fromisoformat(end)).days > EVENT_OVER_DAYS:
+        return None
+    run = [end]
+    for d in reversed(days[:days.index(end)]):
+        if not named(d) or (date.fromisoformat(run[-1]) - date.fromisoformat(d)).days != 1:
+            break
+        run.append(d)
+    start = run[-1]
+    eve = (date.fromisoformat(start) - timedelta(days=1)).isoformat()
+    after = next(d for d in days if d > end)
+    rows = []
+    for name, h in RATE_HIST.items():
+        v = [_pct(h[d]) if d in h else None for d in (eve, start, end, last)]
+        if None not in v and v[1] > v[0]:
+            rows.append((name, h[eve], h[start], h[last], v[3] > v[0]))
+    if len(rows) < 8:
+        return None
+    rows.sort(key=lambda r: (not r[4], -(_pct(r[3]) or 0), r[0].lower()))
+    up = [r for r in rows if r[4]]
+    kind = "Triple Cash Back" if re.search("triple", ev[end]["headline"], re.I) else "Double Cash Back"
+    short = lambda d: date.fromisoformat(d).strftime("%B %-d")
+    ran = f"on {short(end)}" if start == end else f"from {short(start)} to {short(end)}"
+    a = (f"Yes, going by Rakuten's promotions page: its heading named {kind} at this site's readings {ran}, and on {short(after)} it read "
+         f'"{ev[after]["headline"]}". Of the {len(rows)} stores this site reads whose rate went up on {short(start)}, {len(rows) - len(up)} were back at '
+         f"their earlier rate or lower on {short(last)}" + (f", and {len(up)} still paid more: " + ", ".join(f"{r[0]} ({_plain_rate(r[3])})" for r in up[:6])
+                                                          + (f" and {len(up) - 6} more" if len(up) > 6 else "") if up else "") + ".")
+    return f"Is Rakuten's {kind} over?", a, [r[:4] for r in rows], (eve, start, last)
+
+
 def sale_today_page():
     """Whether Rakuten states a sitewide event today, as read by events.py from Rakuten's public promotions page, with how
     many tracked stores are at 10% and 15% or more against the previous readings. Built from research/rakuten-events.csv
@@ -4060,6 +4122,18 @@ def sale_today_page():
     rep_html, rep_md, rep_faq = extras_reported.block()
     if rep_faq:
         faq = faq[:2] + rep_faq + faq[2:]
+    # The first days after an event ended: is it over, and what do its stores pay now (event_over above).
+    over, over_html, over_md = event_over(ev, last), "", ""
+    if over:
+        q_, a_, rows_, (d0, d1, d2) = over
+        sh = lambda d: date.fromisoformat(d).strftime("%B %-d")
+        faq = faq[:1] + [(q_, a_)] + faq[1:]
+        over_html = (f'<h2>{esc(q_)}</h2><p>{esc(a_)} An order counts at the rate the store\'s Rakuten page shows when you activate, not at the rate of the day before.</p>'
+                     f'<div class="tablewrap"><table><thead><tr><th>Store</th><th>{sh(d0)}, before</th><th>{sh(d1)}, first day</th><th>{sh(d2)}</th></tr></thead><tbody>'
+                     + "".join(f"<tr><td>{esc(s)}</td><td>{esc(x)}</td><td>{esc(y)}</td><td>{esc(z)}</td></tr>" for s, x, y, z in rows_)
+                     + "</tbody></table></div>")
+        over_md = (f"## {q_}\n\n{a_}\n\n| Store | {sh(d0)}, before | {sh(d1)}, first day | {sh(d2)} |\n|---|---|---|---|\n"
+                   + "\n".join(f"| {s} | {x} | {y} | {z} |" for s, x, y, z in rows_) + "\n\n")
     # On a Triple Cash Back day, the stores and rates Rakuten listed are one press away, with the day that list was read.
     tl = triple_list(last, head)
     stores_html = (f'<p><strong>Which stores:</strong> <a href="{BASE}{tl[0]}">the stores in Rakuten\'s Triple Cash Back and each one\'s rate</a>, '
@@ -4072,6 +4146,7 @@ def sale_today_page():
 {announced}
 {rep_html}
 {mini_cta(["rakuten"])}
+{over_html}
 <p>This page is information, not financial advice. The headline is quoted as Rakuten states it; the store counts cover only the stores this site reads each morning, not every store on Rakuten. Rates can change during the day, so the rate on the store's Rakuten page when you activate is the one that counts.</p>
 <h2>What the readings show so far</h2>
 <p>{esc(head_line)} {esc(peak_line)}</p>
@@ -4106,7 +4181,7 @@ def sale_today_page():
         f"stores at 10% or more {cell(d, 0)}; at 15% or more {cell(d, 1)}." for d in days[:90])
     write(SALE_PATH + "index.md",
           f"# {title}\n\nSource: {SITE}{SALE_PATH}\nPromotions page read: {last}\nPublisher: {NAME} (independent; this page carries a disclosed referral link)\n\n"
-          f"{answer}\n\n{stores_md}{rep_md}{head_line} {peak_line}\n\n## Every day read\n\n{md_rows}\n\n{named_md}## Questions\n\n"
+          f"{answer}\n\n{stores_md}{over_md}{rep_md}{head_line} {peak_line}\n\n## Every day read\n\n{md_rows}\n\n{named_md}## Questions\n\n"
           + "\n\n".join(f"**{q}**\n{a}" for q, a in faq) + "\n")
     return title, desc
 

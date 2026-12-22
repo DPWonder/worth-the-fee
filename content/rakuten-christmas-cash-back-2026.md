@@ -1,13 +1,13 @@
 ---
 title: Rakuten Christmas cash back 2026: which stores are up?
 slug: rakuten-christmas-cash-back-2026
-description: Read December 19, 2026: no Christmas event page; Rakuten runs Triple Cash Back on last-minute gifts, and 25 stores rose and 14 fell overnight.
+description: Read December 19, 2026: no Christmas event page. Triple Cash Back on last-minute gifts ran December 19 to 21; 25 stores rose and 14 fell overnight.
 topic: rakuten
 cta: rakuten
 checked: 2026-12-19
 ---
 
-On December 19, 2026, six days before Christmas, Rakuten still had no Christmas event page (rakuten.com/christmas goes to its "page not found" page), but that afternoon its promotions page was headed "Get Triple Cash Back on last-minute gifts": [the stores in it, read December 20](/rakuten-triple-cash-back-december-2026/). Of 384 stores read with a flat rate on the mornings of December 18 and 19, 25 rose and 14 fell: Crocs 3% to 22%, Petco 2% to 15%, LG 5% to 15%; Foot Locker fell from 20% to 9% and Nike from 8% to 2%. 19 stores read a flat 10% or more, against 13.
+On December 19, 2026, six days before Christmas, Rakuten still had no Christmas event page (rakuten.com/christmas goes to its "page not found" page), but that afternoon its promotions page was headed "Get Triple Cash Back on last-minute gifts". It was gone on the morning of December 22: [what its stores paid then](/rakuten-triple-cash-back-december-2026/). Of 384 stores read with a flat rate on the mornings of December 18 and 19, 25 rose and 14 fell: Crocs 3% to 22%, Petco 2% to 15%, LG 5% to 15%; Foot Locker fell from 20% to 9% and Nike from 8% to 2%. 19 stores read a flat 10% or more, against 13.
 
 On the morning of December 14, 2026, Green Monday, Rakuten still had no Christmas event (rakuten.com/christmas still goes to its 404 page), but of 384 stores read with a flat rate on December 13 and 14, 159 rose and 6 fell: NordVPN 20% to 100%, Stanley 2% to 15%, Skechers 3% to 15%; Omaha Steaks fell from 20% to 10%. 181 stores read a flat 10% or more, against 25. More: [Rakuten Green Monday 2026](/rakuten-green-monday-cash-back-2026/).
 

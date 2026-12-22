@@ -6,6 +6,46 @@ Publisher: Worth the Fee (independent; this page carries a disclosed referral li
 
 12 stores showed a higher rate than the day before: JD Sports (3% to 23%), Meta (6% to 20%), Groupon (2% to 10%), Petco (2% to 10%) and 8 more. On December 22, 2026, Rakuten's own promotions page names no cash back rate in its first heading, which reads "Extra Cash Back stores". Of the 503 stores this site read that morning, 13 (3%) showed 10% cash back or more and 9 (2%) showed 15% or more, against an average of 4% and 2% of stores read over the previous 7 readings.
 
+## Is Rakuten's Triple Cash Back over?
+
+Yes, going by Rakuten's promotions page: its heading named Triple Cash Back at this site's readings from December 19 to December 21, and on December 22 it read "Extra Cash Back stores". Of the 33 stores this site reads whose rate went up on December 19, 28 were back at their earlier rate or lower on December 22, and 5 still paid more: Meta (20%), LG (10%), Petco (10%), Ace Hardware (up to 6%), Canon (5%).
+
+| Store | December 18, before | December 19, first day | December 22 |
+|---|---|---|---|
+| Meta | 4% | 6% | 20% |
+| LG | 5% | 15% | 10% |
+| Petco | 2% | 15% | 10% |
+| Ace Hardware | Up to 2% | Up to 6% | Up to 6% |
+| Canon | Up to 2.5% | 7.5% | 5% |
+| EyeBuyDirect | Up to 5% | Up to 15% | Up to 5% |
+| Shipt | Up to 5% | Up to 15% | Up to 5% |
+| Adidas | Up to 4% | Up to 6% | Up to 4% |
+| Mattress Firm | Up to 4% | Up to 12% | Up to 4% |
+| Oakley | Up to 4% | Up to 12% | Up to 4% |
+| Omaha Steaks | 8% | 12% | 4% |
+| Ray-Ban | Up to 8% | Up to 12% | Up to 4% |
+| Sixt | 4% | 12% | 4% |
+| Backcountry | 6% | 9% | 3% |
+| Bass Pro Shops | 3% | 9% | 3% |
+| Crocs | 3% | 22% | 3% |
+| Kids Foot Locker | 3% | 9% | 3% |
+| KitchenAid | 3% | 9% | 3% |
+| Shein | 6% | 14% | 3% |
+| At Home | 2% | 6% | 2% |
+| Athleta | 2% | 6% | 2% |
+| Away | 2% | 5% | 2% |
+| Clinique | 8% | 10% | 2% |
+| Cricut | 4% | 6% | 2% |
+| Jared | 4% | 6% | 2% |
+| Kay Jewelers | 4% | 6% | 2% |
+| MAC Cosmetics | 2% | 8% | 2% |
+| Madewell | 2% | 10% | 2% |
+| Saatva | 2% | 10% | 2% |
+| The North Face | 2% | 6% | 2% |
+| Under Armour | 4% | 6% | 2% |
+| Dyson | 10% | 15% | 1% |
+| Sam's Club | 1% | 3% | 1% |
+
 ## Is there a Rakuten sale on December 26, 2026?
 
 Reported, but not confirmed by Rakuten: Upgraded Points, in an article updated December 10, 2026, lists 14 stores at 10% cash back, or 10 points per dollar, on Saturday, December 26: Adidas, Birkenstock, Carter's, Dermstore, Fenty Beauty, Hotels.com, Hydro Flask, Kendra Scott, Macy's, NEST New York, NARS, Pandora, Tory Burch and Under Armour. This site looked on December 22, 2026 and found no page of Rakuten's own about it.
@@ -86,6 +126,9 @@ The promotions page headline last changed on December 22, 2026, from "Get Triple
 
 **Is Rakuten having a sale today?**
 12 stores showed a higher rate than the day before: JD Sports (3% to 23%), Meta (6% to 20%), Groupon (2% to 10%), Petco (2% to 10%) and 8 more. On December 22, 2026, Rakuten's own promotions page names no cash back rate in its first heading, which reads "Extra Cash Back stores". Of the 503 stores this site read that morning, 13 (3%) showed 10% cash back or more and 9 (2%) showed 15% or more, against an average of 4% and 2% of stores read over the previous 7 readings.
+
+**Is Rakuten's Triple Cash Back over?**
+Yes, going by Rakuten's promotions page: its heading named Triple Cash Back at this site's readings from December 19 to December 21, and on December 22 it read "Extra Cash Back stores". Of the 33 stores this site reads whose rate went up on December 19, 28 were back at their earlier rate or lower on December 22, and 5 still paid more: Meta (20%), LG (10%), Petco (10%), Ace Hardware (up to 6%), Canon (5%).
 
 **Is there a Rakuten sale on December 22, 2026?**
 12 stores showed a higher rate than the day before: JD Sports (3% to 23%), Meta (6% to 20%), Groupon (2% to 10%), Petco (2% to 10%) and 8 more. On December 22, 2026, Rakuten's own promotions page names no cash back rate in its first heading, which reads "Extra Cash Back stores".

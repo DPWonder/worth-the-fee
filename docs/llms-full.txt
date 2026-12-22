@@ -133,7 +133,7 @@
 - [Does a TV earn Rakuten cash back? Best Buy, LG, Samsung, Sony, Sam's Club, Target and Walmart compared](https://itsworththefee.com/rakuten-cash-back-on-tvs-best-buy-lg-samsung/): Read December 22, 2026: yes at most TV stores. LG.com 10%, Sam's Club 1%, Best Buy by TV brand, Samsung.com 1%; Target $0.
 - [Do you still get Rakuten cash back if you buy through ChatGPT?](https://itsworththefee.com/rakuten-cash-back-when-you-buy-through-chatgpt/): Only if the order starts at Rakuten. What to press when ChatGPT has already opened the store, what is lost once you pay, and today's rates.
 - [Rakuten Chewy cash back: does it work, and what is excluded?](https://itsworththefee.com/rakuten-chewy-cash-back-how-it-works/): On December 22, 2026, Rakuten's page for Chewy showed 2% cash back (the lowest of our 29 daily readings since Nov 24); BeFrugal's showed 6% cash back.
-- [Rakuten Christmas cash back 2026: which stores are up?](https://itsworththefee.com/rakuten-christmas-cash-back-2026/): Read December 19, 2026: no Christmas event page; Rakuten runs Triple Cash Back on last-minute gifts, and 25 stores rose and 14 fell overnight.
+- [Rakuten Christmas cash back 2026: which stores are up?](https://itsworththefee.com/rakuten-christmas-cash-back-2026/): Read December 19, 2026: no Christmas event page. Triple Cash Back on last-minute gifts ran December 19 to 21; 25 stores rose and 14 fell overnight.
 - [Rakuten Columbia cash back today: the rate and what is excluded](https://itsworththefee.com/rakuten-columbia-cash-back-how-it-works/): On December 22, 2026, Rakuten's page for Columbia showed 2% cash back (the lowest of our 28 daily readings since Nov 25); BeFrugal's showed 9% cash back.
 - [Rakuten Costco cash back: does it work, and what works instead?](https://itsworththefee.com/rakuten-costco-cash-back-how-it-works/): On December 22, 2026, Rakuten's page for Costco showed no cash back (the same on all 25 days we read it since Nov 28); BeFrugal's showed no cash back.
 - [Rakuten Crocs cash back: does it work, and what is excluded?](https://itsworththefee.com/rakuten-crocs-cash-back-how-it-works/): On December 22, 2026, Rakuten's page for Crocs showed 3% cash back (the lowest of our 29 daily readings since Nov 24); BeFrugal's showed 7% cash back.
@@ -229,7 +229,7 @@
 - [Rakuten The North Face cash back: does it work, and what is excluded?](https://itsworththefee.com/rakuten-the-north-face-cash-back-how-it-works/): On December 22, 2026, Rakuten's page for The North Face showed 2% cash back (the lowest of our 29 daily readings since Nov 24); BeFrugal's showed no cash back.
 - [Rakuten Tractor Supply cash back: does it work, and what is excluded?](https://itsworththefee.com/rakuten-tractor-supply-cash-back-how-it-works/): On December 22, 2026, Rakuten's page for Tractor Supply showed 1% cash back (the same on all 28 days we read it since Nov 25); BeFrugal's showed 1.2% cash back.
 - [Rakuten travel rates over Thanksgiving week 2026: Expedia, Booking.com, Priceline, Hotels.com and Vrbo, day by day](https://itsworththefee.com/rakuten-travel-site-rates-thanksgiving-week-2026/): Expedia, Hotels.com and Vrbo showed up to 12% on Rakuten for two days, then 3%. Booking.com and Priceline showed up to 8% on November 29, 2026.
-- [Rakuten Triple Cash Back, December 21, 2026: 60 stores listed, 14 others shown only signed in](https://itsworththefee.com/rakuten-triple-cash-back-december-2026/): Read December 21, 2026: Rakuten lists 60 Triple Cash Back stores, 41 at exactly 3x, such as LG 15% (was 5%). Signed in, 14 others showed, such as Skechers 20%.
+- [Rakuten Triple Cash Back, December 22, 2026: over, after December 19 to 21](https://itsworththefee.com/rakuten-triple-cash-back-december-2026/): No, not on December 22, 2026: Rakuten's Triple Cash Back was read December 19 to 21. 28 of 36 stores are back at their usual rate; Meta still showed 20%.
 - [Rakuten TurboTax cash back: does it work, and what is excluded?](https://itsworththefee.com/rakuten-turbotax-cash-back-how-it-works/): On December 22, 2026, Rakuten's page for TurboTax showed 5% cash back (the same on all 29 days we read it since Nov 24); BeFrugal's showed 15% cash back.
 - [Rakuten Uber cash back: does it work, and what is excluded?](https://itsworththefee.com/rakuten-uber-cash-back-how-it-works/): No cash back on Uber or Uber Eats as of November 26, 2026. Rakuten says the store is no longer available. Card-based Uber Cash still works.
 - [Rakuten Ulta cash back: does Rakuten work at Ulta, and what is excluded?](https://itsworththefee.com/rakuten-ulta-cash-back-how-it-works/): On December 22, 2026, Rakuten's page for Ulta showed 2% cash back (the lowest of our 29 daily readings since Nov 24); BeFrugal's showed 7% cash back.
@@ -469,6 +469,46 @@ Publisher: Worth the Fee (independent; this page carries a disclosed referral li
 
 12 stores showed a higher rate than the day before: JD Sports (3% to 23%), Meta (6% to 20%), Groupon (2% to 10%), Petco (2% to 10%) and 8 more. On December 22, 2026, Rakuten's own promotions page names no cash back rate in its first heading, which reads "Extra Cash Back stores". Of the 503 stores this site read that morning, 13 (3%) showed 10% cash back or more and 9 (2%) showed 15% or more, against an average of 4% and 2% of stores read over the previous 7 readings.
 
+## Is Rakuten's Triple Cash Back over?
+
+Yes, going by Rakuten's promotions page: its heading named Triple Cash Back at this site's readings from December 19 to December 21, and on December 22 it read "Extra Cash Back stores". Of the 33 stores this site reads whose rate went up on December 19, 28 were back at their earlier rate or lower on December 22, and 5 still paid more: Meta (20%), LG (10%), Petco (10%), Ace Hardware (up to 6%), Canon (5%).
+
+| Store | December 18, before | December 19, first day | December 22 |
+|---|---|---|---|
+| Meta | 4% | 6% | 20% |
+| LG | 5% | 15% | 10% |
+| Petco | 2% | 15% | 10% |
+| Ace Hardware | Up to 2% | Up to 6% | Up to 6% |
+| Canon | Up to 2.5% | 7.5% | 5% |
+| EyeBuyDirect | Up to 5% | Up to 15% | Up to 5% |
+| Shipt | Up to 5% | Up to 15% | Up to 5% |
+| Adidas | Up to 4% | Up to 6% | Up to 4% |
+| Mattress Firm | Up to 4% | Up to 12% | Up to 4% |
+| Oakley | Up to 4% | Up to 12% | Up to 4% |
+| Omaha Steaks | 8% | 12% | 4% |
+| Ray-Ban | Up to 8% | Up to 12% | Up to 4% |
+| Sixt | 4% | 12% | 4% |
+| Backcountry | 6% | 9% | 3% |
+| Bass Pro Shops | 3% | 9% | 3% |
+| Crocs | 3% | 22% | 3% |
+| Kids Foot Locker | 3% | 9% | 3% |
+| KitchenAid | 3% | 9% | 3% |
+| Shein | 6% | 14% | 3% |
+| At Home | 2% | 6% | 2% |
+| Athleta | 2% | 6% | 2% |
+| Away | 2% | 5% | 2% |
+| Clinique | 8% | 10% | 2% |
+| Cricut | 4% | 6% | 2% |
+| Jared | 4% | 6% | 2% |
+| Kay Jewelers | 4% | 6% | 2% |
+| MAC Cosmetics | 2% | 8% | 2% |
+| Madewell | 2% | 10% | 2% |
+| Saatva | 2% | 10% | 2% |
+| The North Face | 2% | 6% | 2% |
+| Under Armour | 4% | 6% | 2% |
+| Dyson | 10% | 15% | 1% |
+| Sam's Club | 1% | 3% | 1% |
+
 ## Is there a Rakuten sale on December 26, 2026?
 
 Reported, but not confirmed by Rakuten: Upgraded Points, in an article updated December 10, 2026, lists 14 stores at 10% cash back, or 10 points per dollar, on Saturday, December 26: Adidas, Birkenstock, Carter's, Dermstore, Fenty Beauty, Hotels.com, Hydro Flask, Kendra Scott, Macy's, NEST New York, NARS, Pandora, Tory Burch and Under Armour. This site looked on December 22, 2026 and found no page of Rakuten's own about it.
@@ -549,6 +589,9 @@ The promotions page headline last changed on December 22, 2026, from "Get Triple
 
 **Is Rakuten having a sale today?**
 12 stores showed a higher rate than the day before: JD Sports (3% to 23%), Meta (6% to 20%), Groupon (2% to 10%), Petco (2% to 10%) and 8 more. On December 22, 2026, Rakuten's own promotions page names no cash back rate in its first heading, which reads "Extra Cash Back stores". Of the 503 stores this site read that morning, 13 (3%) showed 10% cash back or more and 9 (2%) showed 15% or more, against an average of 4% and 2% of stores read over the previous 7 readings.
+
+**Is Rakuten's Triple Cash Back over?**
+Yes, going by Rakuten's promotions page: its heading named Triple Cash Back at this site's readings from December 19 to December 21, and on December 22 it read "Extra Cash Back stores". Of the 33 stores this site reads whose rate went up on December 19, 28 were back at their earlier rate or lower on December 22, and 5 still paid more: Meta (20%), LG (10%), Petco (10%), Ace Hardware (up to 6%), Canon (5%).
 
 **Is there a Rakuten sale on December 22, 2026?**
 12 stores showed a higher rate than the day before: JD Sports (3% to 23%), Meta (6% to 20%), Groupon (2% to 10%), Petco (2% to 10%) and 8 more. On December 22, 2026, Rakuten's own promotions page names no cash back rate in its first heading, which reads "Extra Cash Back stores".
@@ -3964,7 +4007,7 @@ The Gold Card beside the Platinum Card is on [Platinum or Gold](/amex-platinum-v
 No. On December 8, 2026 (7:27 and 7:28 AM PT) both routes said as high as 100,000 points after $8,000 in 6 months with a $325 fee, and Amex sets each applicant's number. Use whichever route shows you the higher number before you accept.
 
 **What is the Amex Gold referral offer right now?**
-As high as 100,000 Membership Rewards points after $8,000 in purchases in the first 6 months, read on Amex's referral card list on December 8, 2026 at 7:27 AM PT; the public page said the same a minute later.
+Amex's public Gold Card page, read December 22, 2026: as high as 100,000 Membership Rewards points after $8,000 in purchases in the first 6 months, with a $325 annual fee. The referral card list said as high as 100,000 points after $8,000 in 6 months when last read, on December 8, 2026, a minute before the public page said the same.
 
 **Is there an Amex Gold referral link?**
 Yes. A member's referral link leads to a list of cards with referral offers, and the Gold Card was on it on December 8, 2026.
@@ -4094,7 +4137,7 @@ An Amex Membership Rewards point is worth about 0.6 cents when used against card
 
 This page is information, not financial advice.
 
-**What is the Amex Platinum welcome offer right now?** Amex's referral page, read December 6, 2026, said as high as 175,000 Membership Rewards points after $12,000 in purchases in the first 6 months, with an $895 annual fee. At the values on this page, 175,000 points is about $1,050 as a statement credit (0.6 cents each) or $1,750 on flights booked through Amex Travel (1 cent each). Amex shows your own number before you accept, and it may be lower. See [the Amex Platinum referral link in December 2026](/amex-platinum-referral-link-december-2026/).
+**What is the Amex Platinum welcome offer right now?** Read December 22, 2026 on Amex's own public Platinum Card page: as high as 175,000 Membership Rewards points after $12,000 in purchases in the first 6 months, with an $895 annual fee. At the values on this page, 175,000 points is about $1,050 as a statement credit (0.6 cents each) or $1,750 on flights booked through Amex Travel (1 cent each). Amex shows your own number before you accept, and it may be lower. See [the Amex Platinum referral link in December 2026](/amex-platinum-referral-link-december-2026/).
 
 ## Cents per point by use
 
@@ -4919,10 +4962,11 @@ This page is information, not financial advice. Thinking of applying? What a ref
 
 ## What is the Amex Platinum welcome offer right now?
 
-Read December 6, 2026 on American Express's own Platinum Card page: its pre-qualify check says "You may be eligible to earn up to 150,000 points", and lists the possible Platinum offers as 100,000, 125,000 or 150,000 points. Read December 5, 2026 on Amex's referral page: "As high as 175,000" Membership Rewards points after $12,000 of purchases in the first 6 months. The annual fee is $895. Amex shows each applicant their own number before they accept, so the figure you are offered can be lower than either top figure.
+Read December 22, 2026 on Amex's own public Platinum Card page: as high as 175,000 Membership Rewards points after $12,000 in purchases in the first 6 months, with an $895 annual fee. On December 6, 2026 the pre-qualify check on that page said "You may be eligible to earn up to 150,000 points", and listed the possible Platinum offers as 100,000, 125,000 or 150,000 points. Amex shows each applicant their own number before they accept, so the figure you are offered can be lower than either top figure.
 
 | Where it was read | What it said | Read |
 |---|---|---|
+| Amex Platinum Card page, headline | as high as 175,000 Membership Rewards points after $12,000 in purchases in the first 6 months, with an $895 annual fee | December 22, 2026 |
 | Amex Platinum Card page, pre-qualify check | Up to 150,000 points; offers of 100,000, 125,000 or 150,000 | December 6, 2026 |
 | Amex referral page | As high as 175,000 points after $12,000 in 6 months | December 5, 2026 |
 
@@ -6472,7 +6516,7 @@ There is a referral link, but not one that is reliably higher. Read December 5, 
 
 ## What is the Amex Platinum welcome offer right now?
 
-As read December 5, 2026 on Amex's referral page: as high as 175,000 Membership Rewards points after $12,000 of purchases in the first 6 months, on a card with an $895 annual fee. Your own offer appears during the application and may be lower.
+Read December 22, 2026 on Amex's own public Platinum Card page: as high as 175,000 Membership Rewards points after $12,000 in purchases in the first 6 months, with an $895 annual fee. Amex's referral page said as high as 175,000 points after $12,000 in 6 months when last read, on December 16, 2026. Your own offer appears during the application and may be lower.
 
 ## Who should skip it
 
@@ -6919,7 +6963,7 @@ Both cards cost $895 a year and share the same lounge access, hotel status and $
 
 This page is information, not financial advice. Terms change, so check Amex's pages before deciding.
 
-**What is the Amex Platinum welcome offer right now?** For the personal Platinum Card, Amex's referral page read December 6, 2026 said as high as 175,000 Membership Rewards points after $12,000 in purchases in the first 6 months, with an $895 annual fee; Amex shows your own number before you accept. The Business Platinum's welcome offer was not read here. See [the Amex Platinum referral link in December 2026](/amex-platinum-referral-link-december-2026/).
+**What is the Amex Platinum welcome offer right now?** For the personal Platinum Card, read December 22, 2026 on Amex's own public Platinum Card page: as high as 175,000 Membership Rewards points after $12,000 in purchases in the first 6 months, with an $895 annual fee; Amex shows your own number before you accept. The Business Platinum's welcome offer was not read here. See [the Amex Platinum referral link in December 2026](/amex-platinum-referral-link-december-2026/).
 
 ## Side by side
 
@@ -7824,6 +7868,7 @@ This page is information, not financial advice. The button on this page is this 
 
 | Where it was read | What it said | Spending asked | Read |
 |---|---|---|---|
+| Amex Platinum Card page (americanexpress.com), signed out | "As high as 175,000" Membership Rewards points; $895 fee | $12,000 in the first 6 months | December 22, 2026, 1:20 PM PT |
 | Amex referral page for the Platinum Card | "As high as 175,000" Membership Rewards points; $895 fee | $12,000 in the first 6 months | December 16, 2026, morning |
 | Pre-qualify check on the Platinum Card page (americanexpress.com) | "Up to 150,000 points"; headline offer did not load signed out | Not stated in the check | December 14, 2026, 11 PM PT |
 | Amex referral page for the Platinum Card | "As high as 175,000" Membership Rewards points; $895 fee | $12,000 in the first 6 months | December 12, 2026, morning |
@@ -7862,10 +7907,10 @@ Amex's pages say "you may not be eligible for an offer". Someone who has had the
 ## Quick answers
 
 **What is the Amex Platinum welcome offer in December 2026?**
-On December 8, 2026 (11:19 AM PT) Amex's Platinum Card page said as high as 175,000 Membership Rewards points after $12,000 of purchases in the first 6 months, $895 fee. Its pre-qualify check, read December 7, said up to 150,000 points. So yes, the 175,000-point offer is still open today. Many review articles still quote readings from months earlier; this page re-reads Amex's page and its referral page each day, and the table above lists every reading with its date.
+Amex's Platinum Card page, read December 22, 2026: as high as 175,000 Membership Rewards points after $12,000 in purchases in the first 6 months, with an $895 annual fee. Its pre-qualify check, read December 7, said up to 150,000 points. So yes, the 175,000-point offer is still open today. Many review articles still quote readings from months earlier; this page takes the figure from Amex's public page each day it can be read, and the table above lists earlier readings with their dates.
 
 **Is the Amex Platinum referral offer higher than the public offer right now?**
-Not on December 7, 2026: the referral page and the public card page showed the same headline, as high as 175,000 points after $12,000 in 6 months. Amex shows your own number either way.
+Not in the last readings. Amex's public card page, read December 22, 2026: as high as 175,000 Membership Rewards points after $12,000 in purchases in the first 6 months, with an $895 annual fee. Its referral page, last read December 16, 2026: as high as 175,000 points after $12,000 in 6 months. Amex shows your own number either way.
 
 **What is the Amex Platinum annual fee?**
 $895 for the basic card, as read on Amex's Platinum Card page on December 7, 2026.
@@ -14774,7 +14819,7 @@ On December 20, the stores whose gifts are delivered by the store, or not shippe
 
 A gift card sent by email needs no shipping at all. Giftcards.com read 3% on Rakuten on December 20; the cards that earn nothing there, and whether such an order counts toward the $50 new-member bonus, are on [do gift card purchases earn Rakuten cash back](/rakuten-gift-cards-cash-back/). Best Buy's own page points to its e-Gift Card for December 25 itself; on Rakuten's list for Best Buy, gift cards earn nothing.
 
-Rakuten's promotions page was headed "Get Triple Cash Back on last-minute gifts" on December 20. The stores it lists and their rates: [Rakuten Triple Cash Back, December 2026](/rakuten-triple-cash-back-december-2026/).
+Rakuten's promotions page was headed "Get Triple Cash Back on last-minute gifts" on December 19, 20 and 21, and no longer on December 22. What its stores paid the morning after: [Rakuten Triple Cash Back, December 2026](/rakuten-triple-cash-back-december-2026/).
 
 ## Quick answers
 
@@ -16927,7 +16972,7 @@ Publisher: Worth the Fee (independent; some pages end with a disclosed referral 
 
 You see your own Amex Platinum welcome offer by starting an application: Amex shows the points figure before you accept the card, and reviewers report no hard credit check up to that point. People see different numbers because Amex sets the offer for each applicant, so the headline of as high as 175,000 points is a ceiling and not a promise.
 
-**What is the Amex Platinum welcome offer right now?** Read December 5, 2026 on Amex's own referral page: as high as 175,000 Membership Rewards points after $12,000 of purchases in the first 6 months, on a card with an $895 annual fee. The number Amex shows you during the application is your offer, and it may be lower. See [the referral link against the public offer](/amex-platinum-referral-vs-public-offer/).
+**What is the Amex Platinum welcome offer right now?** Read December 22, 2026 on Amex's own public Platinum Card page: as high as 175,000 Membership Rewards points after $12,000 in purchases in the first 6 months, with an $895 annual fee. Amex's referral page said the same when last read, on December 16, 2026. The number Amex shows you during the application is your offer, and it may be lower. See [the referral link against the public offer](/amex-platinum-referral-vs-public-offer/).
 
 This page is information, not financial advice.
 
@@ -22876,7 +22921,7 @@ Source: https://itsworththefee.com/rakuten-cash-back-last-minute-gifts-december-
 Facts checked: 2026-12-19
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-In the reading of December 22, 2026, Rakuten's rates on gifts that do not have to go through the mail were Teleflora 25%, Blue Apron 20% (first order only), FTD 15%, ProFlowers 15%, Omaha Steaks 4% and Viator tours 10%, with 1-800-Flowers at 2%, Edible Arrangements at 2% and Shari's Berries at 2%. On December 19 and 20 Rakuten's promotions page was headed "Get Triple Cash Back on last-minute gifts": [the stores in it, read December 20](/rakuten-triple-cash-back-december-2026/). Several of the easiest last-minute gifts earn nothing under each store's own Rakuten terms: Viator gift vouchers, ProFlowers same-day Florist Express orders, and gift cards at HelloFresh, Hotels.com, StubHub and ProFlowers.
+In the reading of December 22, 2026, Rakuten's rates on gifts that do not have to go through the mail were Teleflora 25%, Blue Apron 20% (first order only), FTD 15%, ProFlowers 15%, Omaha Steaks 4% and Viator tours 10%, with 1-800-Flowers at 2%, Edible Arrangements at 2% and Shari's Berries at 2%. Rakuten's Triple Cash Back on last-minute gifts ran December 19 to 21 and is over: [what its stores pay now](/rakuten-triple-cash-back-december-2026/). Several of the easiest last-minute gifts earn nothing under each store's own Rakuten terms: Viator gift vouchers, ProFlowers same-day Florist Express orders, and gift cards at HelloFresh, Hotels.com, StubHub and ProFlowers.
 
 This page is information, not financial advice. The button on this page is this site's own refer-a-friend link. If you join through it and qualify, the person who runs this site also gets a $50 bonus from Rakuten. The offer is for people who do not have a Rakuten account yet; it does nothing for existing members.
 
@@ -24139,7 +24184,7 @@ Source: https://itsworththefee.com/rakuten-christmas-cash-back-2026/
 Facts checked: 2026-12-19
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On December 19, 2026, six days before Christmas, Rakuten still had no Christmas event page (rakuten.com/christmas goes to its "page not found" page), but that afternoon its promotions page was headed "Get Triple Cash Back on last-minute gifts": [the stores in it, read December 20](/rakuten-triple-cash-back-december-2026/). Of 384 stores read with a flat rate on the mornings of December 18 and 19, 25 rose and 14 fell: Crocs 3% to 22%, Petco 2% to 15%, LG 5% to 15%; Foot Locker fell from 20% to 9% and Nike from 8% to 2%. 19 stores read a flat 10% or more, against 13.
+On December 19, 2026, six days before Christmas, Rakuten still had no Christmas event page (rakuten.com/christmas goes to its "page not found" page), but that afternoon its promotions page was headed "Get Triple Cash Back on last-minute gifts". It was gone on the morning of December 22: [what its stores paid then](/rakuten-triple-cash-back-december-2026/). Of 384 stores read with a flat rate on the mornings of December 18 and 19, 25 rose and 14 fell: Crocs 3% to 22%, Petco 2% to 15%, LG 5% to 15%; Foot Locker fell from 20% to 9% and Nike from 8% to 2%. 19 stores read a flat 10% or more, against 13.
 
 On the morning of December 14, 2026, Green Monday, Rakuten still had no Christmas event (rakuten.com/christmas still goes to its 404 page), but of 384 stores read with a flat rate on December 13 and 14, 159 rose and 6 fell: NordVPN 20% to 100%, Stanley 2% to 15%, Skechers 3% to 15%; Omaha Steaks fell from 20% to 10%. 181 stores read a flat 10% or more, against 25. More: [Rakuten Green Monday 2026](/rakuten-green-monday-cash-back-2026/).
 
@@ -26537,10 +26582,10 @@ Stores at their highest rate today: https://itsworththefee.com/rakuten-stores-at
 # Do gift card purchases earn Rakuten cash back?
 
 Source: https://itsworththefee.com/rakuten-gift-cards-cash-back/
-Facts checked: 2026-12-21
+Facts checked: 2026-12-22
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-Mostly no. Rakuten says most gift cards are excluded, and every store listing read for this page excluded them. The exception is a gift card seller with its own Rakuten listing: on December 21, 2026, Giftcards.com showed 3% (Rakuten's label: "was 1%") and CardCash 1%, the same two figures this page read on November 21.
+Mostly no. Rakuten says most gift cards are excluded, and every store listing read for this page excluded them. The exception is a gift card seller with its own Rakuten listing: on December 22, 2026, Giftcards.com showed 3% (Rakuten's label: "was 1%") and CardCash 1%, the same two figures this page read on November 21.
 
 This page is information, not financial advice. Rates change daily, so check the seller's page on Rakuten on the day you buy.
 
@@ -26551,7 +26596,7 @@ This page is information, not financial advice. Rates change daily, so check the
 | Giftcards.com | 3% (label: was 1%) | 3% (usual rate listed as 1%) | The next day | The Giftcards.com eGift card, Mastercard gift cards and eGift cards, Giant Eagle and Foot Locker cards, orders over $2,000 |
 | CardCash | 1% | 1% | In a few days | Orders over $1,000; cards for Airbnb, Amazon, Best Buy, Costco, eBay, Google Play, Roblox, Sam's Club and Walmart |
 
-**Does the rate go up closer to Christmas?** Not beyond the 3% it had already shown. Giftcards.com read 3% on November 21, was on Rakuten's "Get Triple Cash Back on last-minute gifts" list at 3% (was 1%) on December 19, and has read 3% on both mornings since daily reading began on December 20 (December 20 and 21). This site did not read it on the days between, so whether it went back to 1% in that time is not confirmed. Since December 20 both sellers are read every morning with the other stores: [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/). The other stores in the event: [Rakuten Triple Cash Back, December 2026](/rakuten-triple-cash-back-december-2026/).
+**Does the rate go up closer to Christmas?** Not beyond the 3% it had already shown. Giftcards.com read 3% on November 21, was on Rakuten's "Get Triple Cash Back on last-minute gifts" list at 3% (was 1%) on December 19, and has read 3% on all three mornings since daily reading began on December 20 (December 20, 21 and 22), the last one after the Triple Cash Back heading had gone. This site did not read it on the days between, so whether it went back to 1% in that time is not confirmed. Since December 20 both sellers are read every morning with the other stores: [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/). The event itself, now over: [Rakuten Triple Cash Back, December 2026](/rakuten-triple-cash-back-december-2026/).
 
 **A card sent by email.** For a gift needed the same day, read the first exclusion. Rakuten's terms for Giftcards.com, as read on December 20, 2026, say cash back is not available on the "Giftcards.com eGift card" or on Mastercard eGift cards. They do not say whether a store-brand eGift card bought there earns, so that is not confirmed. Cash back is added the next day, so a pending amount in your Rakuten account the day after the order is the check.
 
@@ -26662,10 +26707,10 @@ Store pages are stricter than Rakuten's own gift card offers: 54 of 75 store pag
 ## Quick answers
 
 **Do gift cards earn Rakuten cash back?**
-Usually not at the store itself. On December 21, 2026, the two gift card sellers listed on Rakuten showed 3% (Giftcards.com, was 1%) and 1% (CardCash).
+Usually not at the store itself. On December 22, 2026, the two gift card sellers listed on Rakuten showed 3% (Giftcards.com, was 1%) and 1% (CardCash).
 
 **Does Rakuten raise the Giftcards.com rate before Christmas?**
-It showed 3% with Rakuten's label "was 1%" on December 19 and 20, 2026, and was on the Triple Cash Back list on December 19. It also showed 3% on November 21, 2026, so the raised rate is not only a Christmas one. The days between were not read.
+It showed 3% with Rakuten's label "was 1%" on December 19 and 20, 2026, was on the Triple Cash Back list on December 19, and still read 3% on December 22. It also showed 3% on November 21, 2026, so the raised rate is not only a Christmas one. The days between were not read.
 
 **Does paying with a gift card void cash back?**
 At some stores, for the part paid with the card. Rakuten names Best Buy, CVS, Lowe's and Old Navy.
@@ -31079,7 +31124,7 @@ Amounts differ from one account to another and change within days, as Doctor of 
 
 ## Is it high right now, or better to wait?
 
-Doctor of Credit keeps a dated log of these amounts. On December 19, 2026 it put the Citi cards, at $325 for Strata Elite and $255 for the other three, level with or above the highest it had seen; on December 16 the same cards stood at $300 and $225. Its highest Bank of America entries include Travel Rewards at $400 on September 28 and Premium Rewards at $425 on October 6. Rakuten gives no end date, and the amounts can fall fast: in November one Frequent Miler reader saw the Citi cards go from $150 back to $50 from one day to the next, and on November 23 Doctor of Credit listed $145 to $175 again. The "earlier amount" in the table is the one Rakuten prints beside the new one, not last week's figure.
+On December 22, 2026 the top of Rakuten's list was Citi Strata Elite, $350. Doctor of Credit keeps a dated log of these amounts: its newest entry, read on December 22, 2026, calls $350 for Citi Strata Elite and $275 for Citi Double Cash new all-time highs. The same cards stood at $325 and $255 in this site's reading of December 21, and at $300 and $225 in the log's entry of December 16. Its highest Bank of America entries include Travel Rewards at $400 on September 28 and Premium Rewards at $425 on October 6. Rakuten gives no end date, and the amounts can fall fast: in November one Frequent Miler reader saw the Citi cards go from $150 back to $50 from one day to the next, and on November 23 Doctor of Credit listed $145 to $175 again. The "earlier amount" in the table is the one Rakuten prints beside the new one, not last week's figure.
 
 ## Can a brand-new Rakuten member get it?
 
@@ -34022,7 +34067,7 @@ Yes, for some cards. Rakuten's public credit card page, read signed out on Decem
 | Chase Freedom Unlimited | up to $100 | $25 |
 | Bank of America Unlimited Cash Rewards | $50 | $25 |
 
-**Is it high right now?** Doctor of Credit keeps a dated log of these amounts. On December 19, 2026 it put the Citi cards, at $325 for Strata Elite and $255 for the other three, level with or above the highest it had seen; on December 16 the same cards stood at $300 and $225. Its highest Bank of America entries include Travel Rewards at $400 on September 28 and Premium Rewards at $425 on October 6. Rakuten gives no end date, and the amounts can fall fast: in November one Frequent Miler reader saw the Citi cards go from $150 back to $50 from one day to the next, and on November 23 Doctor of Credit listed $145 to $175 again. The "earlier amount" in the table is the one Rakuten prints beside the new one, not last week's figure.
+**Is it high right now?** On December 22, 2026 the top of Rakuten's list was Citi Strata Elite, $350. Doctor of Credit keeps a dated log of these amounts: its newest entry, read on December 22, 2026, calls $350 for Citi Strata Elite and $275 for Citi Double Cash new all-time highs. The same cards stood at $325 and $255 in this site's reading of December 21, and at $300 and $225 in the log's entry of December 16. Its highest Bank of America entries include Travel Rewards at $400 on September 28 and Premium Rewards at $425 on October 6. Rakuten gives no end date, and the amounts can fall fast: in November one Frequent Miler reader saw the Citi cards go from $150 back to $50 from one day to the next, and on November 23 Doctor of Credit listed $145 to $175 again. The "earlier amount" in the table is the one Rakuten prints beside the new one, not last week's figure.
 
 What Rakuten's pages for the Citi cards ask, as read on December 21, 2026 (the Bank of America and Chase conditions were not read, so check them on the card's Rakuten page):
 
@@ -35151,19 +35196,35 @@ After the stay. Store pages said within a week after travel for Expedia and with
 
 ---
 
-# Rakuten Triple Cash Back, December 21, 2026: 60 stores listed, 14 others shown only signed in
+# Rakuten Triple Cash Back, December 22, 2026: over, after December 19 to 21
 
 Source: https://itsworththefee.com/rakuten-triple-cash-back-december-2026/
-Facts checked: 2026-12-21
+Facts checked: 2026-12-22
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-Yes, Rakuten is running Triple Cash Back on December 21, 2026: at about 1:10 PM Pacific its promotions page was headed "Get Triple Cash Back on last-minute gifts" for a third day, and to a visitor who is not signed in it listed 60 stores with a raised rate. Of those, 41 paid exactly three times the rate Rakuten labels "was", such as LG at 15% (was 5%), Omaha Steaks at 12% (was 4%) and Foot Locker at 9% (was 3%), while 19 paid more than three times, such as Meta at 20% (was 2%) and Dyson at 15% (was 1%). Signed in to a member account, the same page showed 14 other stores in place of 14 of those, such as Skechers at 20% (was 3%); signed out, Skechers' own page showed 3%. Rakuten's page gave no end date.
+No, not on December 22, 2026: Rakuten's Triple Cash Back on last-minute gifts was read on December 19, 20 and 21, and on the morning of December 22 the heading was "Extra Cash Back stores". Of the 36 stores in the event whose own pages this site reads, 28 were back at the rate Rakuten labels "was", such as Dyson at 1% (15% the day before), Omaha Steaks at 4% (12%) and Foot Locker at 3% (9%). Eight still showed more than that, led by Meta at 20%, LG at 10%, Viator at 10% and Groupon at 10%. The lists further down are the last reading of the event, from December 21, and no longer apply.
 
-Every store's rate this morning: [Rakuten cash back rates today, by store](/rakuten-cash-back-rates-today-by-store/) and [is Rakuten having a sale today](/is-rakuten-having-a-sale-today/). December 19 was Super Saturday, and Rakuten had no event by that name: [Rakuten Super Saturday 2026](/rakuten-super-saturday-cash-back-2026/).
+Every store's rate this morning: [Rakuten cash back rates today, by store](/rakuten-cash-back-rates-today-by-store/) and [is Rakuten having a sale today](/is-rakuten-having-a-sale-today/).
 
 This page is information, not financial advice. Rates change daily; the rate on the store's Rakuten page when you buy is the one that counts.
 
-## What Rakuten's pages show on December 21, 2026
+## The morning after: what the stores paid on December 22
+
+Read signed out on each store's own Rakuten page early on December 22, 2026. "Was" is Rakuten's own label for the usual rate, as shown during the event.
+
+| December 22 | In the event, December 21 | Was | Stores still above the "was" rate |
+|---|---|---|---|
+| 20% | 20% | 2% | Meta |
+| 10% | 15% | 5% | LG Electronics |
+| 10% | 10% | 2% | Viator, Groupon |
+| Up to 6% | Up to 6% | 2% | Ace Hardware |
+| 5% | 7.5% | 2.5% | Canon |
+| Up to 4% | Up to 6% | 2% | adidas |
+| 3% | 3% | 1% | Giftcards.com |
+
+The other 28 were back at the "was" rate: Athleta, At Home, Backcountry.com, Bass Pro Shops, Clinique, Cricut, Dermstore, Dyson, EyeBuyDirect.com, Foot Locker, Jared, Kay Jewelers, Kids Foot Locker, KitchenAid, MAC Cosmetics, Mattress Firm, NordVPN, Oakley, Omaha Steaks, Ray-Ban, Saatva, Sam's Club, SHEIN, Shipt, SIXT, Soma, The North Face and Under Armour. The rate that counts is the one shown when you activate.
+
+## What Rakuten's pages showed on December 21, 2026, the last day it was read
 
 | Point | What was read on December 21, 2026 | Where |
 |---|---|---|
@@ -35172,12 +35233,12 @@ This page is information, not financial advice. Rates change daily; the rate on 
 | Of those, exactly 3x the "was" rate | 41 | Promotions page |
 | More than 3x | 19 (Meta, Dyson, NordVPN and others) | Promotions page |
 | Signed in to a member account | 60 listed, 14 of them not on the signed-out list | Promotions page |
-| Start | Rakuten states none. This site read "Extra Cash Back stores" on December 18 and the new heading on December 19, 20 and 21 | This site's readings |
-| End | Not stated. **Not confirmed** | Promotions page |
+| Start | Rakuten states none. This site read "Extra Cash Back stores" on December 18 and the Triple Cash Back heading on December 19, 20 and 21 | This site's readings |
+| End | Not stated by Rakuten. On the morning of December 22 the heading was "Extra Cash Back stores" again | Promotions page |
 
 ## How long Triple Cash Back has lasted this month
 
-Rakuten's page names no end date. This site reads the heading of Rakuten's promotions page once each morning, and in December 2026 it read "Triple Cash Back stores" on December 5 and 6 (two mornings), then on December 11, 12 and 13 (three mornings), each time a Friday or Saturday start. So the two earlier runs ended within three days; Rakuten's general Triple Cash Back page, read December 5, called it a "3X for 3 Days promo". This run has been read on December 19, 20 and 21 (three days), as long as the longest of the two. Whether it runs through December 22 is **not confirmed**; this page will say so on the day the heading changes.
+Rakuten's page names no end date. This site reads the heading of Rakuten's promotions page once each morning, and in December 2026 it read "Triple Cash Back stores" on December 5 and 6 (two mornings), then on December 11, 12 and 13 (three mornings), each time a Friday or Saturday start. So the two earlier runs ended within three days; Rakuten's general Triple Cash Back page, read December 5, called it a "3X for 3 Days promo". The third run was read on December 19, 20 and 21 (three days) and was gone on the morning of December 22. So all three runs this month ended within three days. Whether another one comes in December is **not confirmed**.
 
 ## The 41 stores at exactly three times the "was" rate, December 21
 
@@ -35226,25 +35287,24 @@ On December 21 this site read Rakuten's promotions page twice within a few minut
 | 7% | 2% | Walgreens (2%), Bombas (2%) |
 | 6% | 2% | SPANX, Zenni Optical and Theory (2% each); Castlery and Wilson Sporting Goods (not read) |
 
-Rakuten does not say who is shown these rates. This site read one member account, so whether every member sees the same 14 is **not confirmed**. Before you buy, sign in, then read the rate on the store's own Rakuten page: a rate read signed out, or quoted on another site, can be lower than the one your account is shown. The rates on this site's store pages, such as [Skechers](/rakuten-skechers-cash-back-how-it-works/) and [Walgreens](/rakuten-walgreens-cash-back-how-it-works/), are the signed-out reading.
+This site read one member account, so whether every member sees the same 14 is **not confirmed**. Before you buy, sign in, then read the rate on the store's own Rakuten page. The rates on this site's store pages are the signed-out reading.
 
 **Correction, December 20.** On December 19 this page said eight stores, Skechers and Walgreens among them, rose during the day. That was wrong: they showed the lower rate signed out and the higher one signed in, minutes apart.
 
 ## "Triple" is measured against Rakuten's "was" label, not against yesterday
 
-This site reads the headline rate on 500 Rakuten store pages each morning, signed out. Set beside the promotions page, the readings of December 18 to 21 show five things:
+This site reads the headline rate on 500 Rakuten store pages each morning, signed out. Set beside the promotions page, the readings of December 18 to 21 show four things:
 
-- **Some "triple" rates are lower than before the event.** Foot Locker read 20% on December 18 and 9% on December 19, 20 and 21 (was 3%). Dermstore read 10%, then 9% on all three days.
+- **Some "triple" rates are lower than before the event.** Foot Locker read 20% on December 18 and 9% during it.
 - **Two rose during the day on December 21.** Signed out, on their own store pages, Meta read 6% early in the morning and 20% at about 1:15 PM Pacific, and Groupon 2% and then 10%.
-- **Some did not move.** Viator read 10% on all four mornings and Soma 6% on all four; both are in the event.
-- **Some left.** [Crocs](/rakuten-crocs-cash-back-how-it-works/) read 22% on December 19 (was 3%) and 3% on December 20 and 21, and is no longer listed.
-- **The store pages agree with the signed-out list.** Of the 60 listed stores this site tracks 36. On December 21, 34 showed the event rate on their own page at the morning reading; the other two are Meta and Groupon, above.
+- **Some did not move.** Viator read 10% on all four mornings and Soma 6% on all four; both were in the event.
+- **Some left.** [Crocs](/rakuten-crocs-cash-back-how-it-works/) read 22% on December 19 (was 3%) and 3% on December 20 and 21, and was no longer listed.
 
-Across all tracked stores, 415 showed a percentage on the mornings of both December 20 and 21: 2 rose, 6 fell and 407 did not change. On the morning of December 21, 20 showed 10% or more and 12 showed 15% or more. The rises were Booking.com from up to 6% to up to 8% and Priceline from up to 4% to up to 8%. The falls were Bergdorf Goodman from up to 15% to 2%, NordVPN from 100% to 90%, Clinique from 10% to 6%, Godiva from 5% to 2%, Calvin Klein from 4% to 2% and Agoda from 5% to 4%. How long raised rates usually last: [should you wait for a higher Rakuten rate](/average-rakuten-cash-back-rate-today/). The full list of the day's changes is on [Rakuten cash back rate changes today](/rakuten-cash-back-rate-changes-today/).
+How long raised rates usually last: [should you wait for a higher Rakuten rate](/average-rakuten-cash-back-rate-today/). The full list of the day's changes is on [Rakuten cash back rate changes today](/rakuten-cash-back-rate-changes-today/).
 
 ## What does not earn the triple rate
 
-The raised rate follows each store's own terms on Rakuten. Exclusions are not lifted for the event. Taxes, shipping and returned or canceled items do not earn cash back, and many stores exclude gift cards: [Rakuten cash back on gift cards](/rakuten-gift-cards-cash-back/). Read the store's terms before a large order.
+Exclusions are not lifted for an event. Taxes, shipping and returned or canceled items do not earn cash back, and many stores exclude gift cards: [Rakuten cash back on gift cards](/rakuten-gift-cards-cash-back/). Read the store's terms before a large order.
 
 ## Tracking, returns and when the money arrives
 
@@ -35255,30 +35315,29 @@ The raised rate follows each store's own terms on Rakuten. Exclusions are not li
 
 ## Who should skip it
 
-- Your gift is at a store not on the list, or in a category its terms exclude.
-- You have a store code that is not listed on Rakuten and saves more than the raised rate; using it can void the cash back.
-- You need the item after the event ends. The end date is not confirmed.
+- Your gift is in a category the store's terms exclude.
+- You have a store code that is not listed on Rakuten and saves more than the cash back; using it can void the cash back.
+- You were counting on a rate from the lists above. They ended with the event.
 
 ## Not a Rakuten member yet
 
-A new member's order at a store in this event earns the raised rate and also counts toward the $50 of purchases Rakuten's referral bonus asks for: [the sign-up bonus today, and what a $50 order comes to](/rakuten-sign-up-bonus-today/). Joining costs nothing: [is Rakuten free](/is-rakuten-free/). How the joining bonus is earned: [how the Rakuten bonus works](/rakuten-50-bonus-how-it-works/). Whether another site pays more at the same store today: [which cash back site pays most today](/which-cash-back-site-pays-most-today/).
+A new member's order at a store that pays cash back earns the rate shown that day and also counts toward the $50 of purchases Rakuten's referral bonus asks for: [the sign-up bonus today, and what a $50 order comes to](/rakuten-sign-up-bonus-today/). Joining costs nothing: [is Rakuten free](/is-rakuten-free/). How the joining bonus is earned: [how the Rakuten bonus works](/rakuten-50-bonus-how-it-works/). Whether another site pays more at the same store today: [which cash back site pays most today](/which-cash-back-site-pays-most-today/).
 
 ## Quick answers
 
 **Is Rakuten doing Triple Cash Back today?**
-Yes on December 21, 2026: its promotions page was headed "Get Triple Cash Back on last-minute gifts" for a third day, with 60 stores listed to a signed-out visitor and 41 of them at exactly three times the "was" rate.
+No, not on December 22, 2026: the promotions page was headed "Extra Cash Back stores" that morning. Triple Cash Back on last-minute gifts was read on December 19, 20 and 21, with 60 stores listed to a signed-out visitor on the last day.
 
 **How long does Rakuten's Triple Cash Back last?**
-Rakuten's page read on December 21, 2026 gave no end date; this run has been read on December 19, 20 and 21. By this site's morning readings, the two earlier runs in December 2026 lasted two mornings (December 5 and 6) and three mornings (December 11 to 13).
+Three days at most in December 2026. By this site's readings the three runs lasted two mornings (December 5 and 6), three mornings (December 11 to 13) and three days (December 19 to 21). Rakuten's page gave no end date for the last one.
 
-**Which store has the highest rate in the event?**
-Signed out on December 21, 2026: NordVPN, Incogni, Coveron and Surfshark at 90% (was 20%). Among gift stores, Meta at 20% (was 2%), then kate spade outlet at 17% (was 2%). Signed in, Skechers showed 20% (was 3%).
+**Which store had the highest rate in the event?**
+Signed out on December 21, 2026, its last day: NordVPN, Incogni, Coveron and Surfshark at 90% (was 20%). Among gift stores, Meta at 20% (was 2%), then kate spade outlet at 17% (was 2%). Signed in, Skechers showed 20% (was 3%).
 
 ## Sources
 
-- [Rakuten: promotions page, "Get Triple Cash Back on last-minute gifts"](https://www.rakuten.com/f/promotion), read December 21, 2026, signed out and signed in (and each morning since December 4)
+- [Rakuten: promotions page, "Get Triple Cash Back on last-minute gifts"](https://www.rakuten.com/f/promotion), read December 21, 2026, signed out and signed in (and each morning since December 4, last on December 22)
 - [Rakuten: Skechers store page](https://www.rakuten.com/shop/skechers), read December 20, 2026: 3% signed out, 20% (was 3%) signed in
-- Rakuten: rakuten.com/super-saturday, "page not found", read December 19, 2026
 - [Rakuten: Triple Cash Back page](https://www.rakuten.com/triple-cash-back), read December 5, 2026
 - [Rakuten: Checking the status of your cash back](https://www.rakuten.com/help/article/tracking-your-cash-back-360002117107), read December 18, 2026
 - [Rakuten: Why didn't I earn cash back?](https://www.rakuten.com/help/article/why-didnt-i-earn-cash-back-360036367393)

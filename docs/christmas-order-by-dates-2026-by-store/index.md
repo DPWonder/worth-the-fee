@@ -43,7 +43,7 @@ On December 20, the stores whose gifts are delivered by the store, or not shippe
 
 A gift card sent by email needs no shipping at all. Giftcards.com read 3% on Rakuten on December 20; the cards that earn nothing there, and whether such an order counts toward the $50 new-member bonus, are on [do gift card purchases earn Rakuten cash back](/rakuten-gift-cards-cash-back/). Best Buy's own page points to its e-Gift Card for December 25 itself; on Rakuten's list for Best Buy, gift cards earn nothing.
 
-Rakuten's promotions page was headed "Get Triple Cash Back on last-minute gifts" on December 20. The stores it lists and their rates: [Rakuten Triple Cash Back, December 2026](/rakuten-triple-cash-back-december-2026/).
+Rakuten's promotions page was headed "Get Triple Cash Back on last-minute gifts" on December 19, 20 and 21, and no longer on December 22. What its stores paid the morning after: [Rakuten Triple Cash Back, December 2026](/rakuten-triple-cash-back-december-2026/).
 
 ## Quick answers
 

@@ -68,7 +68,7 @@ There is a referral link, but not one that is reliably higher. Read December 5, 
 
 ## What is the Amex Platinum welcome offer right now?
 
-As read December 5, 2026 on Amex's referral page: as high as 175,000 Membership Rewards points after $12,000 of purchases in the first 6 months, on a card with an $895 annual fee. Your own offer appears during the application and may be lower.
+Read {{amexpub:day}} on Amex's own public Platinum Card page: {{amexpub:platinum}}. Amex's referral page said as high as 175,000 points after $12,000 in 6 months when last read, on December 16, 2026. Your own offer appears during the application and may be lower.
 
 ## Who should skip it
 

@@ -1,13 +1,13 @@
 ---
 title: Do gift card purchases earn Rakuten cash back?
 slug: rakuten-gift-cards-cash-back
-description: "Mostly no. Stores usually exclude gift cards, but on December 21, 2026 Giftcards.com showed 3% (was 1%) and CardCash 1% on Rakuten."
+description: "Mostly no. Stores usually exclude gift cards, but on December 22, 2026 Giftcards.com showed 3% (was 1%) and CardCash 1% on Rakuten."
 topic: rakuten
 cta: rakuten
-checked: 2026-12-21
+checked: 2026-12-22
 ---
 
-Mostly no. Rakuten says most gift cards are excluded, and every store listing read for this page excluded them. The exception is a gift card seller with its own Rakuten listing: on December 21, 2026, Giftcards.com showed 3% (Rakuten's label: "was 1%") and CardCash 1%, the same two figures this page read on November 21.
+Mostly no. Rakuten says most gift cards are excluded, and every store listing read for this page excluded them. The exception is a gift card seller with its own Rakuten listing: on December 22, 2026, Giftcards.com showed 3% (Rakuten's label: "was 1%") and CardCash 1%, the same two figures this page read on November 21.
 
 This page is information, not financial advice. Rates change daily, so check the seller's page on Rakuten on the day you buy.
 
@@ -18,7 +18,7 @@ This page is information, not financial advice. Rates change daily, so check the
 | Giftcards.com | 3% (label: was 1%) | 3% (usual rate listed as 1%) | The next day | The Giftcards.com eGift card, Mastercard gift cards and eGift cards, Giant Eagle and Foot Locker cards, orders over $2,000 |
 | CardCash | 1% | 1% | In a few days | Orders over $1,000; cards for Airbnb, Amazon, Best Buy, Costco, eBay, Google Play, Roblox, Sam's Club and Walmart |
 
-**Does the rate go up closer to Christmas?** Not beyond the 3% it had already shown. Giftcards.com read 3% on November 21, was on Rakuten's "Get Triple Cash Back on last-minute gifts" list at 3% (was 1%) on December 19, and has read 3% on both mornings since daily reading began on December 20 (December 20 and 21). This site did not read it on the days between, so whether it went back to 1% in that time is not confirmed. Since December 20 both sellers are read every morning with the other stores: [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/). The other stores in the event: [Rakuten Triple Cash Back, December 2026](/rakuten-triple-cash-back-december-2026/).
+**Does the rate go up closer to Christmas?** Not beyond the 3% it had already shown. Giftcards.com read 3% on November 21, was on Rakuten's "Get Triple Cash Back on last-minute gifts" list at 3% (was 1%) on December 19, and has read 3% on all three mornings since daily reading began on December 20 (December 20, 21 and 22), the last one after the Triple Cash Back heading had gone. This site did not read it on the days between, so whether it went back to 1% in that time is not confirmed. Since December 20 both sellers are read every morning with the other stores: [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/). The event itself, now over: [Rakuten Triple Cash Back, December 2026](/rakuten-triple-cash-back-december-2026/).
 
 **A card sent by email.** For a gift needed the same day, read the first exclusion. Rakuten's terms for Giftcards.com, as read on December 20, 2026, say cash back is not available on the "Giftcards.com eGift card" or on Mastercard eGift cards. They do not say whether a store-brand eGift card bought there earns, so that is not confirmed. Cash back is added the next day, so a pending amount in your Rakuten account the day after the order is the check.
 
@@ -129,10 +129,10 @@ Store pages are stricter than Rakuten's own gift card offers: 54 of 75 store pag
 ## Quick answers
 
 **Do gift cards earn Rakuten cash back?**
-Usually not at the store itself. On December 21, 2026, the two gift card sellers listed on Rakuten showed 3% (Giftcards.com, was 1%) and 1% (CardCash).
+Usually not at the store itself. On December 22, 2026, the two gift card sellers listed on Rakuten showed 3% (Giftcards.com, was 1%) and 1% (CardCash).
 
 **Does Rakuten raise the Giftcards.com rate before Christmas?**
-It showed 3% with Rakuten's label "was 1%" on December 19 and 20, 2026, and was on the Triple Cash Back list on December 19. It also showed 3% on November 21, 2026, so the raised rate is not only a Christmas one. The days between were not read.
+It showed 3% with Rakuten's label "was 1%" on December 19 and 20, 2026, was on the Triple Cash Back list on December 19, and still read 3% on December 22. It also showed 3% on November 21, 2026, so the raised rate is not only a Christmas one. The days between were not read.
 
 **Does paying with a gift card void cash back?**
 At some stores, for the part paid with the card. Rakuten names Best Buy, CVS, Lowe's and Old Navy.
