@@ -124,6 +124,28 @@ def typed_today(text):
     return ""
 
 
+ASKS = re.compile(r"(?im)^(?:\*\*|#{2,3} )([^*\n]*\b(?:today|right now|this week)\b[^*\n]*\?)(?:\*\*)?[ \t]*\n*([^\n]{0,260})")
+
+
+def asks_today(text, today):
+    """The first question about today that is answered with a day more than two days old, or "" (owner 2026-12-22: "What is Rakuten's Kate Spade rate
+    today?" was still answered with the 15% of December 14 when the store paid 2%). A token in the answer makes it fine: it fills itself in."""
+    for m in ASKS.finditer(text.split("---", 2)[-1].split("## Sources")[0]):
+        if "{{" in m.group(2) or re.search(r"\b(ended|is over|are over)\b", m.group(2)):
+            continue   # it fills itself in, or it says that the event is over
+        days = []
+        for d in re.finditer(r"\b(" + "|".join(_MON) + r") (\d{1,2})\b(?:, (20\d\d))?", m.group(2)):
+            for y in ([int(d.group(3))] if d.group(3) else [today.year - 1, today.year]):
+                try:
+                    days.append(date(y, _MON.index(d.group(1)) + 1, int(d.group(2))))
+                except ValueError:
+                    pass
+        days = [d for d in days if d <= today]
+        if days and (today - max(days)).days > 2:
+            return f"{m.group(1).strip()[:70]} -> {max(days).strftime('%B %-d')}"
+    return ""
+
+
 def dated_by_itself(path):
     """True when the page's title, description or opening takes today's reading through a token (build.py live_tokens)."""
     head = path.read_text()[:2500]
@@ -169,13 +191,15 @@ def main():
                   and pg["slug"] not in getattr(b, "HOLIDAY_SLUGS", ())   # an event that is over is history, not re-read
                   and not dated_by_itself(ROOT / "content" / f"{pg['slug']}.md"))
         text = (ROOT / "content" / f"{pg['slug']}.md").read_text()
-        over, typed = day_over(text, today), typed_today(text) if age > 1 else ""
-        kind = ("WRONG NOW" if title_wrong else "SAYS TODAY" if says_today or typed else "DAY OVER" if over else "EARNER" if earner else "OLD NUMBER" if desc_wrong
+        over, typed, asked = day_over(text, today), typed_today(text) if age > 1 else "", asks_today(text, today)
+        kind = ("WRONG NOW" if title_wrong else "SAYS TODAY" if says_today or typed or asked else "DAY OVER" if over else "EARNER" if earner else "OLD NUMBER" if desc_wrong
                 else "OLD" if age > 14 else "")
         if kind:
             why = "; ".join(f"{s} says {v:g}%, reading {r}" for s, v, r in (title_wrong or desc_wrong)[:4])
             if kind == "SAYS TODAY" and typed:
                 why = f'a typed rate is called today\'s: "{typed}"'
+            elif kind == "SAYS TODAY" and asked:
+                why = f'asks about today, answers with an older day: "{asked}"'
             if kind == "DAY OVER":
                 why = f'still says "{over}"'
             if kind == "EARNER":

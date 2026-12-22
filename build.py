@@ -360,6 +360,7 @@ def item_rows(rows):
 
 def item_tokens(text, where=""):
     """{{item:rakuten:Best Buy:Dell Laptops}}  one line of a list ("1%"), or "no line of its own"    {{itemsday:rakuten:Best Buy}}  the day the list was read
+    {{raterows:Nike=Nike|Best Buy (not on Apple products)=Best Buy}}   those stores and this morning's rates in two columns, highest first
     {{earnrows:1000|LG.com, an LG TV=LG|Best Buy, a Sony TV=Best Buy/Sony TVs}}  where a purchase of that many dollars earns most on Rakuten this morning, highest first,
       with what a new member's first order comes to; "Store" is its headline, "Store/Item" the line of its list
     {{earnboth:1000|LG.com, an LG TV=LG|Best Buy, a Dell laptop=Best Buy/Dell Laptops/Dell Laptops}}  the same on Rakuten and BeFrugal side by side; the third part is
@@ -411,6 +412,18 @@ def item_tokens(text, where=""):
         head = f"| Where | Rate read {date.fromisoformat(RATE_DAY).strftime('%B %-d')} | Cash back on ${dollars:,} |" + (f" With the ${amt} for a new member |" if amt else "")
         return head + "\n|---|---|---|" + ("---|" if amt else "") + "\n" + "\n".join(
             f"| {label} | {rate} | {cash} |" + (f" {both(n, raw, up)} |" if amt else "") for n, label, rate, cash, raw, up in rows)
+
+    def raterows(m):
+        rows = []
+        for part in m.group(1).split("|"):
+            label, _, store = part.rpartition("=")
+            r = (RATE_HIST.get(store) or {}).get(RATE_DAY)
+            if store not in RATE_HIST:
+                raise SystemExit(f"{{{{raterows}}}} names {store}, which is not in the readings ({where})")
+            if r:   # not read this morning: no row rather than an old one
+                rows.append((-(_pct(r) or 0), label or store, _plain_rate(r)))
+        return (f"| Store | Rakuten's rate, {date.fromisoformat(RATE_DAY).strftime('%B %-d')} |\n|---|---|\n"
+                + "\n".join(f"| {label} | {rate} |" for _, label, rate in sorted(rows)))
 
     def befrugal_for(store, item, line_):
         """BeFrugal's rate for a purchase: its line for the item, or its headline where one rate stands for the whole store; "" when neither says."""
@@ -493,6 +506,7 @@ def item_tokens(text, where=""):
     text = re.sub(r"\{\{item:(rakuten|befrugal):([^}:]+):([^}]+)\}\}", lambda m: line(*m.groups()) or "no line of its own", text)
     text = re.sub(r"\{\{earnrows:(\d+)\|([^}]+)\}\}", earn, text)
     text = re.sub(r"\{\{earnboth:(\d+)\|([^}]+)\}\}", earnboth, text)
+    text = re.sub(r"\{\{raterows:([^}]+)\}\}", raterows, text)
     text = re.sub(r"\{\{nocash:([^}]+)\}\}", nocash, text)
     text = re.sub(r"\{\{rkmoves:([^}]+)\}\}", moves, text)
     text = re.sub(r"\{\{bfruns:([^}:]+)\}\}", runs, text)

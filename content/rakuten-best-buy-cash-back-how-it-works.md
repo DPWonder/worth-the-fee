@@ -140,7 +140,7 @@ The listing says cash back is added to the Rakuten account the same day. Online 
 ## Quick answers
 
 **What is the Rakuten Best Buy cash back rate today?**
-Up to 9% on December 16, 2026 (headline), the highest of 23 mornings read since November 24. Up to 7.5% on every morning from December 9 to 15 (up to 6% from November 25 to December 8), with many general categories at 1%. Rates change daily.
+The headline read on {{rates_read}}: {{rate:Best Buy}}, with many general categories at 1%. Before that it was up to 6% from November 25 to December 8, 2026, up to 7.5% from December 9 to 15 and up to 9% on December 16. Rates change daily.
 
 **Do Apple products earn cash back?**
 No. Apple products are on the excluded list, as are Beats headphones.

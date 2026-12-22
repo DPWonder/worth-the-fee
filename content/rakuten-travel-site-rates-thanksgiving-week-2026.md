@@ -84,7 +84,7 @@ Not a member yet? Read [is Rakuten free](/is-rakuten-free/) and [what the sign-u
 ## Quick answers
 
 **Which travel site pays the most on Rakuten today?**
-On November 29, 2026, Booking.com and Priceline showed up to 8% on stays. Expedia and Hotels.com showed up to 3% and Vrbo 3%.
+Read on {{rates_read}}: Booking.com {{rate:Booking.com}} and Priceline {{rate:Priceline}} on stays, Expedia {{rate:Expedia}}, Hotels.com {{rate:Hotels.com}} and Vrbo {{rate:Vrbo}}.
 
 **Did Rakuten raise travel rates for Black Friday?**
 Yes, briefly. Expedia, Hotels.com and Vrbo showed up to 12% on November 26 and 27, 2026, and 3% on November 28. Priceline showed up to 10% on November 27.

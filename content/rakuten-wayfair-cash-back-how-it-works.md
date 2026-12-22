@@ -61,32 +61,9 @@ Overstock and Bed Bath & Beyond held 2% on every reading. Crate & Barrel went fr
 
 ## Home stores with a rate today
 
-Today's readings, December 2, 2026, for home and furniture stores in this site's daily list:
+Home and furniture stores in this site's daily list, highest rate first:
 
-| Store | Rakuten rate, Dec 2 |
-|---|---|
-| Crate & Barrel | Up to 4% |
-| Casper | 4% |
-| Mattress Firm | Up to 4% |
-| Ace Hardware | Up to 2% |
-| CB2 | Up to 2% |
-| Overstock | 2% |
-| Bed Bath & Beyond | 2% |
-| Ashley | 2% |
-| At Home | 2% |
-| La-Z-Boy | 2% |
-| Ruggable | 2% |
-| Brooklinen | 2% |
-| The Container Store | 2% |
-| Sur La Table | 2% |
-| Lowe's | 1% |
-| Wayfair | None |
-| Home Depot | None |
-| Pottery Barn | None |
-| Williams Sonoma | None |
-| West Elm | None |
-| World Market | None |
-| Kirkland's | None |
+{{raterows:Crate & Barrel=Crate & Barrel|Casper=Casper|Mattress Firm=Mattress Firm|Ace Hardware=Ace Hardware|CB2=CB2|Overstock=Overstock|Bed Bath & Beyond=Bed Bath & Beyond|Ashley=Ashley|At Home=At Home|La-Z-Boy=La-Z-Boy|Ruggable=Ruggable|Brooklinen=Brooklinen|The Container Store=The Container Store|Sur La Table=Sur La Table|Lowe's=Lowe's|Wayfair=Wayfair|Home Depot=Home Depot|Pottery Barn=Pottery Barn|Williams Sonoma=Williams Sonoma|West Elm=West Elm|World Market=World Market|Kirkland's=Kirkland's}}
 
 Each store has its own terms and exclusions. Most were not read for this page; see [Rakuten at Lowe's](/rakuten-lowes-cash-back-how-it-works/), [Rakuten at Home Depot](/rakuten-home-depot-cash-back-how-it-works/), [Rakuten at Pottery Barn](/rakuten-pottery-barn-cash-back-how-it-works/) and [Rakuten at Williams Sonoma](/rakuten-williams-sonoma-cash-back-how-it-works/).
 
@@ -160,7 +137,7 @@ It has a page, but on December 14, 2026 the page showed "No Cash Back", as on ev
 No terms or exclusions are listed, because there is no offer. Every purchase earns nothing.
 
 **Which home stores paid cash back on Rakuten today?**
-On December 2, 2026: Crate & Barrel up to 4%, Casper 4%, Overstock, Ashley and Bed Bath & Beyond 2%, and Lowe's 1%. Home Depot and Pottery Barn showed none.
+Read on {{rates_read}}: Mattress Firm {{rate:Mattress Firm}}, Casper {{rate:Casper}}, Overstock {{rate:Overstock}}, Ashley {{rate:Ashley}}, Bed Bath & Beyond {{rate:Bed Bath & Beyond}} and Lowe's {{rate:Lowe's}}. Home Depot showed {{rate:Home Depot}} and Pottery Barn {{rate:Pottery Barn}}.
 
 ## Not a Rakuten member yet
 

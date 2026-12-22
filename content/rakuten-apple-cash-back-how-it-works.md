@@ -66,28 +66,9 @@ Apple's 2% did not move on any day, including Black Friday and Cyber Monday. The
 
 ## Electronics stores today
 
-Today's readings, December 2, 2026, for electronics stores in this site's daily list:
+Electronics stores in this site's daily list, highest rate first:
 
-| Store | Rakuten rate, Dec 2 |
-|---|---|
-| LG | 10% |
-| Best Buy | Up to 6% (Apple products excluded) |
-| Samsung | Up to 6% |
-| Sonos | 6% |
-| OtterBox | 3% |
-| Acer | 3% |
-| HP | Up to 3% |
-| Canon | Up to 2.5% |
-| Apple | 2% |
-| Sony | 2% |
-| JBL | 2% |
-| Adorama | 2% |
-| Logitech | 2% |
-| Garmin | 2% |
-| Lenovo | 2% |
-| Newegg | 1% |
-| Target | 1% |
-| GameStop | None |
+{{raterows:LG=LG|Best Buy (not on Apple products)=Best Buy|Samsung=Samsung|Sonos=Sonos|OtterBox=OtterBox|Acer=Acer|HP=HP|Canon=Canon|Apple=Apple|Sony=Sony|JBL=JBL|Adorama=Adorama|Logitech=Logitech|Garmin=Garmin|Lenovo=Lenovo|Newegg=Newegg|Target=Target|GameStop=GameStop}}
 
 Rakuten's own Apple page also listed, under "Stores that might interest you" on December 2, Anker at 4%, Tech for Less at 3%, Speck and Case-Mate at 2.5%, and mac of all trades at 2%. Each store has its own terms; most were not read for this page.
 
