@@ -135,6 +135,66 @@ if "rakuten" in LINKS:
     _url_before = LINKS["rakuten"]["url"]
     LINKS["rakuten"].update(_rakuten_join_text())
     assert LINKS["rakuten"]["url"] == _url_before, "the Rakuten referral link must never change in a build"
+
+
+def _cos_join_text():
+    """Capital One Shopping's join text ("top" and "offer") with the offer terms and the day they were last read (owner 2026-12-21: on 404 pages
+    the box beside the button still gave December 16 and December 1, on pages headed December 21). The day is `checked:` on the referral-link
+    page, which moves only when all the offer terms were read again and still hold (research/private/cos_terms.py offer, by hand in the browser
+    pane, never by script). If the amount or a condition changes, this text is the owner's to rewrite. links.json is not written, its url is
+    not touched: only the text held in memory changes. {} leaves both as they are in links.json."""
+    try:
+        m = re.search(r"^checked: (\d{4}-\d\d-\d\d)$", (ROOT / "content" / "capital-one-shopping-referral-link-december-2026.md").read_text(), re.M)
+        if not m or m.group(1) < "2026-12-21":
+            return {}
+        d = date.fromisoformat(m.group(1))
+        said = (f"Capital One Shopping is free and does not need a Capital One card. When checked on {d:%B} {d.day}, {d.year}, its offer terms gave $80 in "
+                "rewards to a new user who joins through a member's link, installs the browser extension within 7 days and spends at least $10 "
+                "within 30 days of installing it")
+        return {"top": said + "; its help center also lists regular use of the extension for 90 days.",
+                "offer": said + ". Its help center also lists a verified email and regular use of the extension for 90 days. "
+                                "Read the terms on the page before you count on it."}
+    except Exception:
+        return {}
+
+
+if "capitaloneshopping" in LINKS:
+    _url_before = LINKS["capitaloneshopping"]["url"]
+    LINKS["capitaloneshopping"].update(_cos_join_text())
+    assert LINKS["capitaloneshopping"]["url"] == _url_before, "the Capital One Shopping referral link must never change in a build"
+
+
+def _follow_reading(key, program, bonus, condition):
+    """The join text of a program whose page program_offers.py reads every morning: its "When checked on <day>," follows the newest reading, and
+    only while that reading states exactly the bonus and condition the text gives (owner 2026-12-21: BeFrugal's box said December 3 and Fetch's
+    December 10 although both pages are read daily). Forward only; a text without exactly one such date is left alone; links.json is not written."""
+    try:
+        from datetime import datetime
+        rows = [x for x in csv.DictReader((ROOT / "research" / "program-offers.csv").open()) if x["program"] == program]
+        newest = max(rows, key=lambda x: x["date"])
+        if (newest["bonus_as_stated"], newest["condition_as_stated"]) != (bonus, condition):
+            return {}
+        day, out = date.fromisoformat(newest["date"]), {}
+        pat = re.compile(r"When checked on ([A-Z][a-z]+ \d{1,2}, \d{4}),")
+        for k in ("top", "offer"):
+            t = LINKS[key][k]
+            found = pat.findall(t)
+            old = datetime.strptime(found[0], "%B %d, %Y").date() if len(found) == 1 else day
+            if old < day:   # what the daily reading does not cover keeps the day it was read on
+                t = t.replace("on its general join form said", f"on its general join form, read {old:%B} {old.day}, said")
+                t = pat.sub(f"When checked on {day:%B} {day.day}, {day.year},", t)
+            out[k] = t
+        return out
+    except Exception:
+        return {}
+
+
+for _key, _program, _bonus, _condition in (("befrugal", "BeFrugal", "$10", "once they earn $10 in Cash Back"),
+                                           ("fetch", "Fetch", "typically 2,000 points", "use your link or enter your unique code before they snap their first receipt")):
+    if _key in LINKS:
+        _url_before = LINKS[_key]["url"]
+        LINKS[_key].update(_follow_reading(_key, _program, _bonus, _condition))
+        assert LINKS[_key]["url"] == _url_before, "a referral link must never change in a build"
 TOPICS = {
     "amex": {"slug": "amex-platinum", "label": "Amex Platinum",
              "blurb": "The $895 card: who gets their money back, and who does not."},

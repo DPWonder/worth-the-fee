@@ -39,13 +39,13 @@ So plan on one to two months, make the purchase early, and leave the extension o
 
 ## What the wait looks like against other programs
 
-These are the conditions each program's own referral page stated on December 21, 2026; more are on [cash back sign-up bonuses compared](/cash-back-sign-up-bonuses-compared/).
+The first row is this page's own reading. The other two are what each program's own referral page said in December 2026; the newest reading of each is on [cash back sign-up bonuses compared](/cash-back-sign-up-bonuses-compared/).
 
 | Program | Bonus for the new member | What you have to do first | Paid as |
 |---|---|---|---|
 | Capital One Shopping | $80 | $10 of purchases within 30 days of installing the extension | E-gift cards, from a $5.00 balance |
-| Rakuten | $50 | $50 of qualifying purchases within 90 days | Cash, on Rakuten's payment schedule |
-| BeFrugal | $10 | $10 of cash back earned | Cash |
+| Rakuten, December 2026 | $50 | $50 of qualifying purchases within 90 days | Cash, on Rakuten's payment schedule |
+| BeFrugal, December 2026 | $10 | $10 of cash back earned | Cash |
 
 Rakuten's and BeFrugal's own waits after the conditions are met are on their pages and are not restated here. Capital One Shopping's amount is the largest of the three and its form is the narrowest: gift cards only.
 
