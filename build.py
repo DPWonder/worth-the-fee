@@ -3407,6 +3407,11 @@ def canonical_target(pg, pages):
     return c
 
 
+# Owner 2026-12-22 (Claude 1's idea): search engines may show an open page's own picture (og/<page>.png, 1200 by 630) at full size beside its result.
+# It stands in every open page, so _CODE leaves it out of the comparison that decides what is reported as changed. Undo: BIG_PICTURE = "".
+BIG_PICTURE = '<meta name="robots" content="max-image-preview:large">'
+
+
 def layout(title, description, content, path, extra_head="", noindex=False, og_type="website", image="og/default.png", canonical_to=None):
     # Owner 2026-12-18: a near-copy page can name the one page that answers its question (front matter `canonical: <slug>`),
     # so Bing and Google keep that page instead of choosing none of the copies. The page itself stays open to people.
@@ -3416,7 +3421,7 @@ def layout(title, description, content, path, extra_head="", noindex=False, og_t
         cut = description[:160]
         end = max(cut.rfind(". "), cut.rfind('." '))
         description = cut[:end + 1] if end >= 70 else cut[:157].rsplit(" ", 1)[0].rstrip(",;:") + "..."
-    robots = '<meta name="robots" content="noindex">' if noindex else ""
+    robots = '<meta name="robots" content="noindex">' if noindex else BIG_PICTURE
     title = short_title(title, path)
     live = [t for k, t in TOPICS.items() if k in LIVE_TOPICS]
     topic_nav = "".join(f'<a href="{BASE}{t["slug"]}/">{esc(t.get("nav", t["label"]))}</a>' for t in live)
@@ -4669,7 +4674,7 @@ def _blob_id(data):
     return hashlib.sha1(b"blob %d\0" % len(data) + data).hexdigest()
 
 
-_CODE = re.compile(rb'<script(?![^>]*application/ld\+json)[^>]*>.*?</script>|<style.*?</style>|<link rel="stylesheet"[^>]*>|<p class="fine firstorder">.*?</p>', re.S)   # the first-order tip stands on every page with a Rakuten button: not news either
+_CODE = re.compile(rb'<script(?![^>]*application/ld\+json)[^>]*>.*?</script>|<style.*?</style>|<link rel="stylesheet"[^>]*>|<meta name="robots" content="max-image-preview:large">|<p class="fine firstorder">.*?</p>', re.S)   # the first-order tip stands on every page with a Rakuten button: not news either
 
 
 def published_texts(ids):
