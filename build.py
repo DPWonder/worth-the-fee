@@ -4105,6 +4105,29 @@ def _blob_id(data):
     return hashlib.sha1(b"blob %d\0" % len(data) + data).hexdigest()
 
 
+_CODE = re.compile(rb'<script(?![^>]*application/ld\+json)[^>]*>.*?</script>|<style.*?</style>|<link rel="stylesheet"[^>]*>', re.S)
+
+
+def published_texts(ids):
+    """git id -> the bytes of that file, all read in one go. An id git does not know is left out."""
+    import subprocess
+    try:
+        raw = subprocess.run(["git", "cat-file", "--batch"], cwd=ROOT, input="".join(i + "\n" for i in ids).encode(), capture_output=True, timeout=60).stdout
+    except Exception:
+        return {}
+    out, at = {}, 0
+    while at < len(raw):
+        nl = raw.index(b"\n", at)
+        head = raw[at:nl].split()
+        if len(head) == 3 and head[2].isdigit():
+            n = int(head[2])
+            out[head[0].decode()] = raw[nl + 1:nl + 1 + n]
+            at = nl + 1 + n + 1
+        else:
+            at = nl + 1
+    return out
+
+
 def published_before():
     """path inside docs/ -> id of the copy that was there before this build. It is taken from the last commit, which is
     what was last published, so a build run twice before publishing still reports every page that changed. Without git,
@@ -4847,6 +4870,15 @@ b.addEventListener('click',function(){{try{{localStorage.setItem('wtf_noga','1')
     home_answers()
     # the pages whose built HTML differs from the copy last published: the only ones search engines are told about
     changed = [u for u, _ in urls if before.get(u + "index.html") != _blob_id((OUT / u / "index.html").read_bytes())]
+    # Owner 2026-12-22: a script or style that sits in every page is not news. Its repair would have told Bing and IndexNow that
+    # 600 pages are new and pushed the pages that did change out of the day's quota. Compared: the page without its code
+    # (structured data stays in). The sitemap has done the same since 2026-12-05 (static_lastmod).
+    old = published_texts([before[u + "index.html"] for u in changed if u + "index.html" in before])
+    quiet = {u for u in changed if before.get(u + "index.html") in old
+             and _CODE.sub(b"", old[before[u + "index.html"]]) == _CODE.sub(b"", (OUT / u / "index.html").read_bytes())}
+    if quiet:
+        print(f"{len(quiet)} pages differ only in their scripts or styles: not reported to search engines")
+    changed = [u for u in changed if u not in quiet]
     (ROOT / "changed-urls.txt").write_text("".join(SITE + u + "\n" for u in changed))
     # Owner 2026-12-08 (huddle): the pages Bing should get first: new pages, protected pages and hand-written pages re-checked today.
     try:
