@@ -83,5 +83,17 @@
     });
     row.hidden = false;
     res.setAttribute('aria-live', 'polite');
+    /* once a page view, when the button under the sums comes into view: which site they recommend at that moment. The presses on it carry the
+       position "calc" (Rakuten) or "calc-bf" (BeFrugal), so the two can be read side by side (research/private/RUNBOOK.md) */
+    var line = box.querySelector('.occta');
+    if (line && 'IntersectionObserver' in window) {
+      var io = new IntersectionObserver(function (es) {
+        if (!es.some(function (e) { return e.isIntersecting; })) return;
+        io.disconnect();
+        var on = [].filter.call(sides, function (x) { return !x.hidden; });
+        try { gtag('event', 'calc_shown', { position: 'calc-' + (on.length > 1 ? 'both' : on.length ? on[0].getAttribute('data-go') : 'none'), page_path: location.pathname }); } catch (e) {}
+      });
+      io.observe(line);
+    }
   });
 })();

@@ -133,7 +133,7 @@ def new_html(amount, rk, bf, new, base):
         row += (" or " if rin else "; or ") + f"<strong>{bup}{_money(s)}</strong> at BeFrugal" + (
             f" ({bup}{_money(d)} and its ${BF_PLUS} bonus)" if sin else f", whose ${BF_PLUS} bonus does not count orders at {e(new['store'])}" if new["bfno"] else
             f", which adds ${BF_PLUS} once you have earned ${BF_FROM} there")
-    btn = lambda k, key, words: (f'<a class="btn small" rel="sponsored nofollow" data-go="{key}" data-pos="calc" data-side="{k}" href="{base}go/{key}/"'
+    btn = lambda k, key, words: (f'<a class="btn small" rel="sponsored nofollow" data-go="{key}" data-pos="calc{"" if k == "rk" else "-bf"}" data-side="{k}" href="{base}go/{key}/"'
                                  + ("" if show[k] else " hidden") + f'>{e(words)}</a>')
     line = f'<strong>New to {"both sites" if both else "Rakuten"}?{do}</strong> If every item earns cash back, this {_usd(amount)} order brings {row}.'
     hide = ""
