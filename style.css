@@ -375,6 +375,8 @@ section.homeqa { padding: 32px 0; }
 .homeqa .qa p { margin: 0; }
 
 .minicta.quickjoin { margin-top: 0 !important; background: #fffaf0; }
+.fine.firstorder { font-size: 14px; line-height: 1.5; color: var(--text); padding: 0 2px; margin: -12px 0 24px !important; }
+.cta .fine.firstorder { margin: 0 0 12px !important; }
 @media (prefers-color-scheme: dark) { .minicta.quickjoin { background: #262010; } } /* 2026-12-21: the light cream left grey words on it nearly unreadable (2.15) */
 /* home first screen: sign-up bonuses read this week (2026-12-07) */
 .herobonus { background: rgba(255,255,255,.06); border: 1px solid rgba(255,255,255,.14); border-radius: 12px; padding: 16px 18px; margin: 0 0 28px; max-width: 760px; }

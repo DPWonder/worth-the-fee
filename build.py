@@ -2657,6 +2657,49 @@ def quick_join():
     return n
 
 
+# Dom 2026-12-22, 5:17 AM: "add a clear qualifying-purchase tip directly under Rakuten buttons so the 46% unspent sign-ups actually settle": 15 of the 33 people on
+# the list had joined and never bought. Every clause stands in Rakuten's own pages, read that morning: the referral program terms (section 2), the offer's terms on
+# rakuten.com/referral and its help page on missing cash back. No amount is typed here: they follow the newest reading, and without one there is no tip.
+# A page whose test is still being read gets it by itself the day after its read day (move the day here when a test is extended). Undo: TIP_ON = False.
+TIP_ON = True
+TIP_PAGE = "rakuten-bonus-qualifying-purchase-what-counts"   # the long answer: it is the tip, so it carries none
+TIP_FROM = {"rakuten-best-buy-cash-back-how-it-works": "2026-12-24", "rakuten-when-do-you-get-paid": "2026-12-26", "rakuten-cvs-cash-back-how-it-works": "2026-12-27",
+            "rakuten-triple-cash-back-december-2026": "2026-12-27", "rakuten-sign-up-bonus-today": "2026-12-27", "rakuten-in-store-cash-back-how-it-works": "2026-12-28",
+            "rakuten-rate-history": "2026-12-28", "rakuten-gift-cards-cash-back": "2026-12-28", "average-rakuten-cash-back-rate-today": "2026-12-29",
+            "when-do-rakuten-cash-back-rates-change": "2026-12-29"}
+_TIP_TOP = re.compile(r'<p class="minicta(?: quickjoin| nopay)?">(?:(?!</p>).)*?<a class="btn small" [^>]*data-go="rakuten"(?:(?!</p>).)*</p>(?:<p class="fine pairnote">(?:(?!</p>).)*</p>)*', re.S)
+_TIP_BOX = re.compile(r'<p><a class="btn" [^>]*data-go="rakuten"(?:(?!</p>).)*</p>', re.S)
+# "(join today: to be safe, by March 21, 2027)" is worked out on the reader's own day, so no page changes because a day has passed. One day less than the
+# terms' 90: they do not say whether the day of joining counts. A second reader checked every clause against the three sources (5:36 AM); "asks for", not "comes after": no promise.
+_TIP_DAY = ("<script>[].forEach.call(document.querySelectorAll('.firstorder [data-by]'),function(s){var d=new Date();d.setDate(d.getDate()+ +s.getAttribute('data-by'));"
+            "s.textContent=' (join today: to be safe, by '+d.toLocaleDateString('en-US',{month:'long',day:'numeric',year:'numeric'})+')'})</script>")
+
+
+def first_order_tip():
+    """What the first purchase has to be, straight under the first Rakuten join button of a page and under the button in the box at its end."""
+    amt, days = _bonus("rakuten", r"\$(\d+) bonus after you join"), re.match(r"(\d+) days$", _DAYS)
+    if not (TIP_ON and amt and days and _has_content(TIP_PAGE)):
+        return 0
+    tip = (f'<p class="fine firstorder"><strong>Just joining Rakuten does not bring the ${amt} bonus.</strong> It asks for at least {_ASKS} of orders that earn cash back, '
+           f'made within {_DAYS} of joining<span data-by="{int(days.group(1)) - 1}"></span>. Start each order at Rakuten\'s site, app or browser extension before you fill the cart, '
+           f'and pay for it yourself. Amazon.com orders, most gift cards, and orders returned, canceled or exchanged do not count toward it. '
+           f'<a href="{BASE}{TIP_PAGE}/">What counts, in full</a>.</p>')
+    today, n = date.today().isoformat(), 0
+    for f in [OUT / "index.html", *OUT.glob("*/index.html")]:
+        slug, page = (f.parent.name if f.parent != OUT else ""), f.read_text()
+        if slug == TIP_PAGE or TIP_FROM.get(slug, "") > today or 'class="fine firstorder"' in page or 'data-go="rakuten"' not in page:
+            continue
+        ends = [m.end() for m in (_TIP_TOP.search(page), _TIP_BOX.search(page)) if m]
+        if not ends:
+            continue
+        last = max(ends)
+        for e in sorted(set(ends), reverse=True):
+            page = page[:e] + tip + (_TIP_DAY if e == last else "") + page[e:]
+        f.write_text(page)
+        n += 1
+    return n
+
+
 def _rk_end():
     """2026-12-11 (Dom: "Keep and fix today"): the quick line says the last day to join on the $50 offer, from Rakuten's terms
     as links.json's dated offer line gives it; nothing is said if the line has no date. Read: /go/rakuten views Dec 11-17."""
@@ -4112,7 +4155,7 @@ def _blob_id(data):
     return hashlib.sha1(b"blob %d\0" % len(data) + data).hexdigest()
 
 
-_CODE = re.compile(rb'<script(?![^>]*application/ld\+json)[^>]*>.*?</script>|<style.*?</style>|<link rel="stylesheet"[^>]*>', re.S)
+_CODE = re.compile(rb'<script(?![^>]*application/ld\+json)[^>]*>.*?</script>|<style.*?</style>|<link rel="stylesheet"[^>]*>|<p class="fine firstorder">.*?</p>', re.S)   # the first-order tip stands on every page with a Rakuten button: not news either
 
 
 def published_texts(ids):
@@ -4158,7 +4201,7 @@ _DATES = re.compile(rb"\d{4}-\d{2}-\d{2}(?:T[\d:.]+Z?)?|\d{8}|(?:Jan|Feb|Mar|Apr
                     rb"|(?:Mon|Tues|Wednes|Thurs|Fri|Satur|Sun)day")
 
 
-_ASK = re.compile(rb'<div class="wrap narrow"><div class="ask".*?</script>', re.S)
+_ASK = re.compile(rb'<div class="wrap narrow"><div class="ask".*?</script>|<p class="fine firstorder">.*?</p>(?:<script>.*?</script>)?', re.S)
 
 
 def retired_pages():
@@ -4876,6 +4919,7 @@ b.addEventListener('click',function(){{try{{localStorage.setItem('wtf_noga','1')
     write("llms-full.txt", f"# {NAME}: full text\n\n> {TAGLINE}\n\n## Page index\n\n{catalog}\n---\n\n" + "\n---\n\n".join(
         daily_md + [(OUT / p["slug"] / "index.md").read_text() for p in pages] + [r[3] for _, _, r in stores]))
     print(f"quick join line on {quick_join()} pages")
+    print(f"first-order tip under the Rakuten button on {first_order_tip()} pages")
     home_answers()
     # the pages whose built HTML differs from the copy last published: the only ones search engines are told about
     changed = [u for u, _ in urls if before.get(u + "index.html") != _blob_id((OUT / u / "index.html").read_bytes())]
