@@ -23,8 +23,9 @@ limit, and its title, heading, description and answers say these are the last re
 site no longer reads them: never "today". On a day the readings are today's, nothing here changes."""
 import csv
 import json
+import re
 import sys
-from datetime import date, timedelta
+from datetime import date, datetime, timedelta
 from pathlib import Path
 
 ROOT = Path(__file__).parent
@@ -108,6 +109,40 @@ def link_label(fresh, stale):
     return stale.format(long=_long(days[-1])) if days else fresh
 
 
+def bonuses(b):
+    """Both new-member bonuses for the page of the last readings, each with the day it was read (owner 2026-12-21: people ask which of the two
+    pays more AND what a new member gets; the rates are from December 14, the bonuses are read again and again). Rakuten's is each morning's
+    reading; Capital One Shopping's is build.py's join text, whose day moves only when its offer terms were read again by hand.
+    {} when either cannot be read: the page then says nothing about bonuses."""
+    try:
+        now, spend, day = b.live_tokens("{{rkbonus:now}}|{{rkbonus:spend}}|{{rkbonus:day}}").split("|")
+        m = re.search(r"When checked on (\w+ \d+, \d{4}), its offer terms gave (\$\d+) in rewards .*?spends at least (\$\d+)", b.LINKS["capitaloneshopping"]["offer"])
+        cday, camt, cask = m.groups()
+        iso = lambda s: datetime.strptime(s, "%B %d, %Y").date().isoformat()
+        return {"both": f"For a new member, Rakuten's referral bonus was {now} in cash or points after {spend} of purchases when read on {day}; "
+                        f"Capital One Shopping's was {camt} in rewards, redeemed for e-gift cards, after installing its browser extension and "
+                        f"spending {cask}, when read on {cday}.",
+                "short": f"New member bonus, last read: {now} cash or {camt} for gift cards.", "day": max(iso(day), iso(cday))}
+    except Exception:
+        return {}
+
+
+def span(b):
+    """One sentence on every day both sites were read, for the page of the last readings (owner 2026-12-21: the last day was a Monday, when
+    Rakuten raises many rates, so that day alone makes Rakuten look better than it usually was). '' with fewer than 5 days."""
+    rk, cos, got = _by_day(RK), _by_day(COS), []
+    for d in sorted(set(rk) & set(cos)):
+        pairs = [(b._pct(rk[d][s]), b._pct(c)) for s, c in cos[d].items() if rk[d].get(s)]
+        pairs = [p for p in pairs if None not in p]
+        got.append((d, sum(x > y for x, y in pairs), sum(y > x for x, y in pairs)))
+    if len(got) < 5:
+        return ""
+    r, c, a, z = [x[1] for x in got], [x[2] for x in got], date.fromisoformat(got[0][0]), date.fromisoformat(got[-1][0])
+    days = f"{a:%B} {a.day} to {z.day}" if a.month == z.month else f"{a:%B} {a.day} to {z:%B} {z.day}"
+    return (f"Over the {len(got)} days both were read, {days}, Rakuten was higher at {min(r)} to {max(r)} stores a day and Capital One Shopping at "
+            f"{min(c)} to {max(c)}.")
+
+
 def readings(b):
     """(day, [(store, Rakuten rate, Capital One Shopping rate, 'rakuten' | 'cos' | 'equal' | None, gap in points or None)])
     for the newest day both sites were read, alphabetical. The last two are None where either rate is a dollar amount.
@@ -157,15 +192,23 @@ def facts(b, day=None, rows=None):
     desc = (f"Read {long}: {n} stores at both sites. Higher headline rate: Rakuten at {len(rkw)}, "
             f"Capital One Shopping at {len(cow)}; {len(eq)} equal" + (f", {len(skip)} not ranked." if skip else "."))
     # Owner 2026-12-14: once the reader is off these are the last readings, and the page says so before anything else.
+    # Owner 2026-12-21: said first, that made the page call itself finished in the two lines a search engine or an assistant sees, and ChatGPT,
+    # which had named it for "Rakuten vs Capital One Shopping, which is better?" in 11 of 42 readings from December 6 to 14, did so in none of the
+    # 5 since. The answer comes first now, with its day; that these are the last readings and not today's rates follows in the next sentence.
     last = stopped()
     note = stopped_note(last) if last else ""
+    new = bonuses(b) if last else {}
+    s1 = " ".join(x for x in (counts, gaps_rk, gaps_co) if x)
     if last:
-        desc = (f"Last read {long}; no longer updated. {n} stores at both sites. Higher rate: Rakuten at {len(rkw)}, "
-                f"Capital One Shopping at {len(cow)}; {len(eq)} equal" + (f", {len(skip)} not ranked." if skip else "."))
+        desc = f"{long}: Rakuten's rate was higher at {len(rkw)} of {n} stores, Capital One Shopping's at {len(cow)}. {new.get('short', '')}".strip()   # 160 at most
+        rest = (f"; the other {len(skip)} showed a dollar amount on one of the two and {'is' if len(skip) == 1 else 'are'} not ranked" if skip else "")
+        s1 = " ".join(x for x in (
+            f"Rakuten showed the higher rate at {len(rkw)} of the {n} stores read on both sites on {long}, Capital One Shopping at {len(cow)}, and they were "
+            f"equal at {len(eq)}{rest}.", span(b), "These are the last readings of the two side by side, not today's rates.", new.get("both", "")) if x)
     return {"day": day, "long": long, "rows": rows, "n": n, "rkw": rkw, "cow": cow, "eq": eq, "skip": skip, "neither": neither,
             "counts": counts, "gaps_rk": gaps_rk, "gaps_co": gaps_co, "desc": desc, "last": last, "note": note,
-            "s1": " ".join(x for x in (f"These are the last readings of the two sites side by side, taken on {long}, not today's rates. {note}"
-                                       if last else "", counts, gaps_rk, gaps_co) if x)}
+            "s1": s1, "both": new.get("both", ""), "modified": max(day, new.get("day", day)),
+            "gaps": " ".join(x for x in (gaps_rk, gaps_co) if x) if last else ""}   # below the box: on a phone the button would sink with them in it
 
 
 def lead_counts():
@@ -192,8 +235,11 @@ def faq(f):
         a2 = f"On {f['long']}, no store read on both sites showed a different percentage on one than on the other."
     if f["last"]:
         # Owner 2026-12-14: the questions carry the day of the last readings, never "today", once the reader is off.
+        # Owner 2026-12-21: the first two are the questions people ask, answered with the day of each reading.
         stop = f["note"].split(";")[0] + "."
-        return [(f"Which paid more on {f['long']}, Rakuten or Capital One Shopping?", a1 + " " + stop),
+        return [("Which is better, Rakuten or Capital One Shopping?", f"It depends on what you want to be paid. {PAID_IN} {a1} {stop}")] + (
+               [("What is the new member bonus at Rakuten and at Capital One Shopping?",
+                 f["both"] + " They are separate programs, and only one of the two can track a given order.")] if f["both"] else []) + [
                 (f"Where was the gap between Rakuten and Capital One Shopping largest on {f['long']}?", a2 + " " + stop),
                 ("Does Capital One Shopping pay cash like Rakuten?", "No. " + PAID_COS + " " + PAID_RK)]
     return [("Which pays more today, Rakuten or Capital One Shopping?", a1),
@@ -239,9 +285,9 @@ def _page(b, f):
         # Owner 2026-12-14: the reader is off. Same address; the title, heading, date line and method say these are the
         # last readings, taken on that day, and nothing on the page says "today" about them.
         # (the title is kept to 65 characters so build.py's short_title() does not cut the date off at the colon)
-        title = f"Rakuten vs Capital One Shopping: last read {long}"
-        h1 = f"Rakuten vs Capital One Shopping at each store: the last readings, taken {long}"
-        meta = f"Last readings, taken {long}"
+        title = f"Rakuten vs Capital One Shopping: {n} stores, {long}"
+        h1 = f"Rakuten vs Capital One Shopping at {n} stores, both read {long}"
+        meta = f"Both sites last read {long}"
         taken = (f"Until {_long(f['last'])}, once a day a script opened each store's public page on rakuten.com and, one page at a time, on capitaloneshopping.com, and recorded the headline rate each page stated. On Capital One Shopping that was the figure in the page's rewards offer, the sentence that begins \"Get\" and ends \"back on purchases when you shop on\" the store, and \"no rewards\" was recorded only when the page showed no rewards offer and its own data gave the reward as $0. A reading was kept only when the page named the store. Nothing was typed in or estimated. {f['note']} Rakuten is still read every day.")
         src_cos = f"Capital One Shopping: store pages (read daily until {_long(f['last'])})"
     desc = f["desc"]
@@ -259,7 +305,8 @@ def _page(b, f):
     body = f"""
 {disclosure}
 <div class="answer"><p>{e(f["s1"])}</p></div>
-<p>{e(differs)} <a href="{b.BASE}{GUIDE}">How Rakuten and Capital One Shopping differ, point by point</a>.</p>
+<p>{e(differs)} <a href="{b.BASE}{GUIDE}">How Rakuten and Capital One Shopping differ, point by point</a>.</p>{f"""
+<p>{e(f["gaps"])}</p>""" if f["gaps"] else ""}
 <p>This page is information, not financial advice. It lists the headline rate read once that day from each store's public page on rakuten.com and on capitaloneshopping.com. A rate can change within a day, and the rate each site shows when you activate is the one that counts.</p>
 <h2>{e(h2)}</h2>
 <p>{e(lead)}</p>
@@ -276,7 +323,7 @@ def _page(b, f):
 <ul><li><a rel="noopener" target="_blank" href="https://www.rakuten.com/stores">Rakuten: store pages (read daily)</a></li><li><a rel="noopener" target="_blank" href="https://capitaloneshopping.com/">{src_cos}</a></li><li><a href="{b.BASE}how-we-check-facts/">How this site checks facts</a></li><li><a href="{b.BASE}data/rakuten-rates.csv">Our readings: rakuten-rates.csv</a></li><li><a href="{b.BASE}data/{FILE}">Our readings: {FILE}</a></li></ul>
 {b.cta_html(keys)}"""
     ld = [{"@context": "https://schema.org", "@type": "Article", "headline": title, "description": desc,
-           "dateModified": day, "datePublished": min(PUBLISHED, day), "mainEntityOfPage": b.SITE + PATH,
+           "dateModified": f["modified"], "datePublished": min(PUBLISHED, day), "mainEntityOfPage": b.SITE + PATH,
            "author": {"@type": "Organization", "name": b.NAME, "url": b.SITE + "about/"},
            "publisher": {"@type": "Organization", "name": b.NAME, "url": b.SITE}},
           {"@context": "https://schema.org", "@type": "FAQPage",
@@ -293,7 +340,7 @@ def _page(b, f):
     b.write(PATH + "index.md",
             f"# {title}\n\nSource: {b.SITE}{PATH}\nRates read: {day}\nPublisher: {b.NAME} (independent; "
             f"{'this page carries disclosed referral links' if keys else 'no referral link on this page'})\n\n"
-            f"{f['s1']}\n\n{differs} More: {b.SITE}{GUIDE}\n\nThis page is information, not financial advice.\n\n"
+            f"{f['s1']}\n\n{differs} More: {b.SITE}{GUIDE}\n\n" + (f["gaps"] + "\n\n" if f["gaps"] else "") + f"This page is information, not financial advice.\n\n"
             f"## {h2}\n\n{lead}\n\n" + _md_table(f["rows"], day) + f"\n{upto}\n\n"
             + "".join(f"## {q}\n\n{a}\n\n" for q, a in qa)
             + f"## Sources\n\n- Rakuten store pages: https://www.rakuten.com/stores\n- Capital One Shopping: https://capitaloneshopping.com/\n"
