@@ -49,6 +49,9 @@ fi
 git add -A
 git commit -q -m "${1:-Update site}" || echo "Nothing new to commit."
 git push -q origin main
+# Owner 2026-12-22: the list of pages whose title, heading and first paragraph may not be reworded follows the visits (guard.py, THE LOCK).
+# Only after a push that went through; never stops a publish.
+[ -f research/private/lock.json ] && { .venv/bin/python guard.py --renew || true; }
 ./private-sync.sh "${1:-Update site}" || true
 # GitHub's deploy sometimes fails with a server error (seen 2026-11-25). Wait for it and ask again, up to 6 times.
 R=DPWonder/worth-the-fee; sha=$(git rev-parse HEAD); tries=0; i=0; live=no

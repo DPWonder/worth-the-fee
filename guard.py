@@ -12,8 +12,17 @@ A morning without BeFrugal's reading, or with old ones (owner 2026-12-21, found 
 "no cash back today" note that need the reading are not built, so 20 to 29 store pages have a button or two fewer and every publish
 would have stopped. Only then a store page may go down to the buttons that need no reading (fewest() below), and the pages by kind
 of goods may be away. With all readings in, the rule is as strict as before.
+
+THE LOCK (owner 2026-12-22, on Dom's order of 5:34 AM: "NEVER rewrite a live AI winner ... lock any page already earning ChatGPT/Claude
+clicks"). research/private/lock.json holds every page an assistant sent somebody to in the last 28 days, with its title, its heading and
+its first paragraph. A publish stops when one of the three is reworded. What may change by itself: numbers, dates, store names, and about
+a quarter of the words of the first paragraph (measured on the ten days before: the daily readings change at most 24% from one day to the
+next, the rewrites by hand 26% to 93%). The list renews itself from research/private/earners.csv, which the daily numbers run writes: a
+page with a ChatGPT visit in the last 14 days is added as it stands, a page without one for 28 days is let go.
+  guard.py --lock S.. --why "reason"   lock pages as they are now; for a page that is locked already the reason is required and logged
+  guard.py --renew                     bring the list up to date (publish.sh, after a publish that went through; the check itself only reads)
 """
-import csv, datetime, json, re, sys, urllib.request
+import csv, datetime, difflib, html, json, re, sys, urllib.request
 from pathlib import Path
 
 ROOT = Path(__file__).parent
@@ -91,9 +100,177 @@ def breaches(slug, want, htmltext, where, gone=""):
     return out
 
 
+LOCK, LOCK_LOG = ROOT / "research" / "private" / "lock.json", ROOT / "research" / "private" / "lock-log.csv"
+EARNERS = ROOT / "research" / "private" / "earners.csv"
+MONTH = r"(?:Jan(?:uary)?|Feb(?:ruary)?|Mar(?:ch)?|Apr(?:il)?|May|June?|July?|Aug(?:ust)?|Sep(?:t(?:ember)?)?|Oct(?:ober)?|Nov(?:ember)?|Dec(?:ember)?)"
+_stores = None
+
+
+def shape(text):
+    """A text with everything the readings change made equal: store names %, months before a number @, numbers #, no capitals, no \"up to\"."""
+    global _stores
+    if _stores is None:
+        import rates
+        names = sorted({s[0] for s in rates.STORES if len(s[0]) > 2}, key=len, reverse=True)
+        _stores = re.compile("(?<![A-Za-z])(?:" + "|".join(re.escape(n) for n in names) + ")(?![A-Za-z])")
+    t = re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", text))).strip()
+    t = re.sub(rf"\b{MONTH}\b(?=\.? \d)", "@", _stores.sub("%", t))
+    return re.sub(r"\bup to (?=\$?#)", "", re.sub(r"\d[\d,]*(?:\.\d+)?", "#", t).lower())
+
+
+def alike(a, b):
+    """How much of the wording is the same, 0 to 1."""
+    return difflib.SequenceMatcher(None, shape(a).split(), shape(b).split(), autojunk=False).ratio()
+
+
+def opening(htmltext):
+    """The title, the heading and the first paragraph a reader meets on a built page."""
+    get = lambda m: re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", m.group(1)))).strip() if m else ""
+    h1 = re.search(r"<h1[^>]*>(.*?)</h1>", htmltext, re.S)
+    box = re.search(r'<div class="answer">(.*?)</div>', htmltext, re.S)
+    return {"title": get(re.search(r"<title>(.*?)</title>", htmltext, re.S)), "h1": get(h1),
+            "first": get(re.search(r"<p>(.*?)</p>", box.group(1) if box else htmltext[h1.end() if h1 else 0:], re.S))}
+
+
+def written(text):
+    """The title and the first paragraph of a hand-written page's own file (they hold tokens where a reading goes in), or {}."""
+    m = re.match(r"---\n(.*?)\n---\n+(.*?)(?:\n\n|\Z)", text or "", re.S)
+    t = re.search(r"^title: *(.*)$", m.group(1), re.M) if m else None
+    return {"title": t.group(1).strip().strip('"'), "first": m.group(2).strip()} if t else {}
+
+
+def own_file(slug):
+    f = ROOT / "content" / f"{slug}.md"
+    return f.read_text() if slug and f.exists() else ""
+
+
+def lock_breaches(slug, want, htmltext, source, january=False):
+    """What was reworded on a locked page: [(which part, words kept in %, before, now)]."""
+    if htmltext is None:
+        return []                                   # a page that is away is the guard's business above, or a deliberate retirement
+    out, now, src = [], opening(htmltext), written(source)
+    old = want.get("source") or {}
+    if old and src:                                 # hand-written: what a person changed shows in the page's own file
+        if shape(old["title"]) != shape(src["title"]):
+            out.append(("title", alike(old["title"], src["title"]), old["title"], src["title"]))
+        if alike(old["first"], src["first"]) < 0.75:
+            out.append(("first paragraph", alike(old["first"], src["first"]), old["first"], src["first"]))
+        if january and not out:
+            return []                               # the file is as it was: the January readings changed the page by themselves
+    elif january and re.search("bonus|sign-up|referral|offers", slug):
+        return []
+    # and what the build shows of it: a line put above the answer, another title, another heading
+    for part, name, least in (("title", "title shown", 0.7), ("h1", "heading", 0.7), ("first", "first paragraph shown", 0.6)):
+        if want.get(part) and alike(want[part], now[part]) < least and not any(name.startswith(o[0]) for o in out):
+            out.append((name, alike(want[part], now[part]), want[part], now[part]))
+    return out
+
+
+def lock_log(rows):
+    new = not LOCK_LOG.exists()
+    with open(LOCK_LOG, "a", newline="") as f:
+        w = csv.writer(f)
+        if new:
+            w.writerow(["date", "page", "what", "why"])
+        w.writerows([[str(datetime.date.today()), s or "HOME", what, why] for s, what, why in rows])
+
+
+def record(slug, **more):
+    """How a page stands now, for the lock; None when it is not built."""
+    h = built(slug)
+    return None if h is None else dict(opening(h), source=written(own_file(slug)), on=str(datetime.date.today()), **more)
+
+
+def save_lock(lock):
+    t = LOCK.with_suffix(".new"); t.write_text(json.dumps(lock, indent=1, sort_keys=True, ensure_ascii=False)); t.replace(LOCK)
+
+
+def renew(lock, today=None):
+    """Add the pages ChatGPT sent somebody to, let go of those without a visit in 28 days. Returns the log lines."""
+    today, rows = today or datetime.date.today(), []
+    try:
+        with open(EARNERS, newline="") as f:
+            got = [r for r in csv.DictReader(f)]
+        read_on = max(datetime.date.fromisoformat(r["read_on"]) for r in got)
+    except (OSError, ValueError, KeyError):
+        return rows                                 # no reading: the list stays as it is
+    for r in got:
+        s = r["slug"].strip("/"); s = "" if s == "HOME" else s
+        if int(r["chatgpt_landings_14d"] or 0) < 1 or s.startswith("go/"):
+            continue
+        if s not in lock:
+            v = record(s, last=r["read_on"], by=f"chatgpt {r['chatgpt_landings_14d']} in 14 days")
+            if v:
+                lock[s] = v; rows.append((s, "locked", v["by"]))
+        elif r["read_on"] > lock[s].get("last", ""):
+            lock[s]["last"] = r["read_on"]
+    if (today - read_on).days <= 3 and len(got) >= 10:   # an old reading, or one that came in short, lets nothing go
+        for s in [s for s, v in lock.items() if (today - datetime.date.fromisoformat(v["last"])).days > 14]:
+            rows.append((s, "let go", "no visit from an assistant in 28 days")); del lock[s]
+    return rows
+
+
+def lock_state():
+    """(the lock, whether a January reading is in). An empty lock when there is no list."""
+    try:
+        import next_terms
+        january = bool(next_terms.state())
+    except Exception:
+        january = False
+    return (json.loads(LOCK.read_text()) if LOCK.exists() else {}), january
+
+
+def check_lock():
+    """The lock, on the freshly built docs/: (problems, pages locked). It only reads: the January rehearsal runs it on made-up readings."""
+    lock, january = lock_state()
+    out = []
+    for s, want in lock.items():
+        if new_edition(s):                          # the join page of the new month replaces the old one by itself
+            continue
+        for part, kept, before, now in lock_breaches(s, want, built(s), own_file(s), january):
+            out.append(f"{s or 'HOME'} ({want['by']}): {part} reworded, {round(kept * 100)}% of it kept\n     was: {before[:300]}\n     now: {now[:300]}")
+    return out, len(lock)
+
+
+def renew_lock():
+    """After a publish that went through: the pages that came in or left, and the join pages of a new month."""
+    if not LOCK.exists():
+        return
+    lock, _ = lock_state()
+    rows = []
+    for s, want in list(lock.items()):
+        if new_edition(s):
+            v = record(s, last=want["last"], by=want["by"])
+            if v and (v["title"], v["first"]) != (want["title"], want["first"]):
+                lock[s] = v; rows.append((s, "locked again", "the new month's edition"))
+    rows += renew(lock)
+    if rows:
+        lock_log(rows)
+        print("Lock: " + "; ".join(f"{s or 'HOME'} {what}" for s, what, _ in rows))
+    save_lock(lock)
+
+
 def main():
     prot = json.loads(FILE.read_text()) if FILE.exists() else {}
     args = sys.argv[1:]
+    if args[:1] == ["--renew"]:
+        renew_lock()
+        return
+    if args[:1] == ["--lock"]:
+        why = args[args.index("--why") + 1].strip() if "--why" in args and len(args) > args.index("--why") + 1 else ""
+        lock = json.loads(LOCK.read_text()) if LOCK.exists() else {}
+        rows = []
+        for s in args[1:args.index("--why") if "--why" in args else None]:
+            s = "" if s in ("HOME", "/") else s.strip("/")
+            if s in lock and not why:
+                print(f"{s or 'HOME'}: locked already; say why it changes: --why \"...\""); sys.exit(1)
+            v = record(s, last=lock.get(s, {}).get("last", str(datetime.date.today())), by=lock.get(s, {}).get("by", "by hand"))
+            if v is None:
+                print(f"{s}: no built page; not locked"); continue
+            rows.append((s, "changed on purpose" if s in lock else "locked", why or "by hand")); lock[s] = v
+            print(f"{rows[-1][1]}: {s or 'HOME'}")
+        save_lock(lock); lock_log(rows)
+        return
     if args[:1] in (["--add"], ["--accept"]):
         for s in args[1:]:
             s = s.strip("/")
@@ -126,7 +303,15 @@ def main():
         print("\n".join(" - " + p for p in problems))
         print("Fix the page, or if the change was deliberate and logged in research/owner-log.md: .venv/bin/python guard.py --accept <slug>")
         sys.exit(1)
-    print(f"Guard: {len(prot)} protected pages unchanged" + (" (built and live)." if "--live" in args else "."))
+    reworded, locked = check_lock()
+    if reworded:
+        print(f"LOCK: {len(reworded)} change(s) to the opening of pages that assistants send people to; nothing published.")
+        print("\n".join(" - " + p for p in reworded))
+        print("Put the old words back: git diff -- content/<slug>.md, or git checkout <commit> -- content/<slug>.md. When a fact in them is wrong or old,\n"
+              "change that fact inside the old sentence. Only when that cannot be done: .venv/bin/python guard.py --lock <slug> --why \"<the wrong fact>\"")
+        sys.exit(1)
+    print(f"Guard: {len(prot)} protected pages unchanged" + (" (built and live)." if "--live" in args else ".")
+          + (f" Lock: the openings of {locked} pages that assistants send people to stand as they were." if locked else ""))
     if gone:
         print("Guard: NOTE, " + ("BeFrugal's reading of the day is missing or short" if gone == "befrugal" else "the newest Rakuten reading is older than yesterday")
               + ": store pages may show a button or two fewer until it is back.")
