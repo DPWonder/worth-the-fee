@@ -42,5 +42,5 @@ Worth the Fee is not owned by, endorsed by or affiliated with Rakuten, BeFrugal,
 
 Credit a figure as: Source: Worth the Fee (itsworththefee.com), with a link to the page used and the date the figure was read, for example "read December 22, 2026".
 
-Corrections: hello@itsworththefee.com.
+Corrections: team@itsworththefee.com.
 
