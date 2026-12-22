@@ -500,6 +500,19 @@ def bonus_tokens(text, where=""):
     return re.sub(r"\{\{rkbonus:([a-z]+)\}\}", one, text)
 
 
+def payday_tokens(text):
+    """{{payday}}: when an order made on the day of the build is paid, from Rakuten's typical 3 to 14 weeks to confirm and its four dates (its help
+    page, read by hand 2026-12-21: cash back has to be confirmed before a payment date to be in it). Follows the calendar, so nobody retypes it."""
+    if "{{payday}}" not in text:
+        return text
+    long = lambda d: f"{d:%B} {d.day}, {d.year}"
+    pays = lambda d: next(x for y in (d.year, d.year + 1) for x in (date(y, 2, 15), date(y, 5, 15), date(y, 8, 15), date(y, 11, 15)) if x > d)
+    t = date.today()
+    soon, late = pays(t + timedelta(weeks=3)), pays(t + timedelta(weeks=14))
+    return text.replace("{{payday}}", f"An order made on {long(t)} is paid by {long(soon)}" + (
+        f" if the store confirms it in 3 weeks, and by {long(late)} if it takes 14." if soon != late else ", whether the store confirms it in 3 weeks or in 14."))
+
+
 def live_tokens(text, where=""):
     """Owner chat 2026-12-20 (Dom: "there's a lot of stale data every day ... make sure this is fully automated"): a title,
     description or sentence that states a store's Rakuten rate writes {{rate:Store}} in place of the number, and
@@ -508,7 +521,7 @@ def live_tokens(text, where=""):
     if "{{" not in text:
         return text
     text = bonus_tokens(card_tokens(wait_tokens(bf_tokens(text, where), where), where), where)
-    text = raises.fill(text, where)   # owner 2026-12-21: how long raised rates last, counted from every morning's reading
+    text = payday_tokens(raises.fill(text, where))   # owner 2026-12-21: how long raised rates last, counted from every morning's reading
 
     def one(m):
         h = RATE_HIST.get(m.group(1).strip())

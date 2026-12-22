@@ -44,6 +44,8 @@ fi
 [ -f research/private/protected.json ] && .venv/bin/python guard.py
 # Owner chat 2026-12-20: the day's stale facts, worst first, for the morning run (research/private/stale-today.md; never stops a publish).
 [ -f stale.py ] && { .venv/bin/python stale.py || true; }
+# Owner 2026-12-21: every page read as on January 1, in seconds; a sentence that would be wrong then goes to the top of that same list (silent from January on, never stops a publish).
+[ -f research/private/january-2027/quick.py ] && { .venv/bin/python -B research/private/january-2027/quick.py --short || true; }
 git add -A
 git commit -q -m "${1:-Update site}" || echo "Nothing new to commit."
 git push -q origin main

@@ -236,11 +236,11 @@
 - [Rakuten Viator cash back: does it work, and what is excluded?](https://itsworththefee.com/rakuten-viator-cash-back-how-it-works/): On December 21, 2026, Rakuten's page for Viator showed 10% cash back (the lowest of our 28 daily readings since Nov 24); BeFrugal's showed 4% cash back.
 - [Rakuten Victoria's Secret cash back: does it work, and what is excluded?](https://itsworththefee.com/rakuten-victorias-secret-cash-back-how-it-works/): On December 21, 2026, Rakuten's page for Victoria's Secret showed 2% cash back; BeFrugal's showed no cash back.
 - [Rakuten Vrbo cash back: does it work, and what is excluded?](https://itsworththefee.com/rakuten-vrbo-cash-back-how-it-works/): On December 21, 2026, Rakuten's page for Vrbo showed 3% cash back (the lowest of our 28 daily readings since Nov 24); BeFrugal's showed 7% cash back.
-- [Rakuten vs Capital One Shopping: what differs, and can you use both?](https://itsworththefee.com/rakuten-vs-capital-one-shopping/): Re-read December 15, 2026: Rakuten's referral bonus is $50 in cash after $50 spent; Capital One Shopping's is $80 in rewards redeemed for e-gift cards.
+- [Rakuten vs Capital One Shopping: what differs, and can you use both?](https://itsworththefee.com/rakuten-vs-capital-one-shopping/): Rakuten's referral bonus, read December 21, 2026, is $50 in cash after $50 spent; Capital One Shopping's is $80 in rewards redeemed for e-gift cards.
 - [Rakuten vs Ibotta: how do they differ, and can you use both?](https://itsworththefee.com/rakuten-vs-ibotta/): Read December 2, 2026: Rakuten pays a percentage of online orders, quarterly from $5. Ibotta pays on listed items, withdrawn on request from $20.
 - [Rakuten or PayPal Honey: which one fits, and can you use both?](https://itsworththefee.com/rakuten-vs-paypal-honey/): Rakuten pays cash or Amex points four times a year. Honey searches coupon codes and pays PayPal Rewards points. Only one is credited per order.
 - [Rakuten vs RetailMeNot: cash back site or coupon site? December 2026](https://itsworththefee.com/rakuten-vs-retailmenot/): Rakuten is a cash back site paying quarterly; RetailMeNot is a coupon site with cash back by PayPal or Venmo from $5.01. Read December 4, 2026.
-- [Rakuten vs TopCashback, December 2026: bonuses, rates and payouts](https://itsworththefee.com/rakuten-vs-topcashback/): Read December 1, 2026: Rakuten's referral bonus was $50 after $50 spent; TopCashback partner pages showed $25. Rakuten pays on 4 dates, TopCashback on request.
+- [Rakuten vs TopCashback, December 2026: bonuses, rates and payouts](https://itsworththefee.com/rakuten-vs-topcashback/): Rakuten's referral bonus, read December 21, 2026: $50 after $50 spent. TopCashback's partner pages: $25. Rakuten pays on 4 dates, TopCashback on request.
 - [Rakuten Walgreens cash back: does it work, and what is excluded?](https://itsworththefee.com/rakuten-walgreens-cash-back-how-it-works/): On December 21, 2026, Rakuten's page for Walgreens showed 2% cash back (the lowest of our 28 daily readings since Nov 24); BeFrugal's showed 8% cash back.
 - [Rakuten Walmart cash back: does it work, and what is excluded?](https://itsworththefee.com/rakuten-walmart-cash-back-how-it-works/): On December 21, 2026, Rakuten's page for Walmart showed no cash back (the same since Nov 25; before that, $5); BeFrugal's showed up to 24% cash back.
 - [Rakuten Wayfair cash back: is it on Rakuten, and what works instead?](https://itsworththefee.com/rakuten-wayfair-cash-back-how-it-works/): On December 21, 2026, Rakuten's page for Wayfair showed no cash back (the same on all 28 days we read it since Nov 24); BeFrugal's showed no cash back.
@@ -17317,10 +17317,10 @@ The help center says a gift card order is confirmed by email within 24 to 72 bus
 # How long does the Rakuten $50 bonus take to arrive?
 
 Source: https://itsworththefee.com/how-long-does-the-rakuten-50-bonus-take-to-arrive/
-Facts checked: 2026-12-01
+Facts checked: 2026-12-21
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-The Rakuten $50 referral bonus takes months, not days: as read on December 1, 2026, it is confirmed at the same time as the cash back on the qualifying order, typically 3 to 14 weeks after the purchase, and is then paid by the next of February 15, May 15, August 15 and November 15. A new member who joins and buys in early December 2026 would be paid by February 15, 2027 if the store confirms before that date, and by May 15, 2027 if it does not.
+The Rakuten $50 referral bonus takes weeks or months, not days: as read on December 21, 2026, it is confirmed at the same time as the cash back on the qualifying order, typically 3 to 14 weeks after the purchase, and is then paid by the next of February 15, May 15, August 15 and November 15. An order made on December 21, 2026 is paid by February 15, 2027 if the store confirms it in 3 weeks, and by May 15, 2027 if it takes 14.
 
 This page is information, not financial advice. The button on this page is this site's own refer-a-friend link. If you join through it and qualify, the person who runs this site also gets a $50 bonus from Rakuten. The offer is for people who do not have a Rakuten account yet; it does nothing for existing members.
 
@@ -17334,22 +17334,24 @@ This page is information, not financial advice. The button on this page is this 
 | Bonus confirmed | At the same time as the cash back on that order |
 | Payment sent | By the next of February 15, May 15, August 15, November 15 |
 
-Two waits stack. The store confirms first, after its return period has run. Then only cash back and bonuses confirmed before a payment date are included in that payment.
+Two waits stack. The store confirms first, after its return period has run. Then only cash back and bonuses confirmed before a payment date are included in that payment, and the confirmed cash back has to come to $5 or more.
+
+A gift card can come sooner. Rakuten's help page, read December 21, 2026, says a confirmed balance can be redeemed for a gift card "within minutes", from $5 of confirmed cash back and within limits it does not list there. Not every account shows that option.
 
 ## Worked out from those ranges
 
-A first purchase in the first week of December 2026 that the store confirms in 3 weeks is paid by February 15, 2027; one confirmed in 14 weeks misses that date and is paid by May 15, 2027. As read on November 23, 2026, an ordinary online order takes roughly 3 to 6 months from checkout to payment. The schedule is laid out on [when Rakuten pays](/rakuten-when-do-you-get-paid/).
+An order made on December 21, 2026 is paid by February 15, 2027 if the store confirms it in 3 weeks, and by May 15, 2027 if it takes 14. Over a whole year, 3 to 14 weeks and four dates make anything from about 3 weeks to a little over 6 months between checkout and payment: shortest when the store confirms just before a payment date, longest when it confirms just after one. The schedule is laid out on [when Rakuten pays](/rakuten-when-do-you-get-paid/).
 
 ## What slows it down
 
-- **A travel booking as the qualifying purchase.** As read on November 23, 2026, Rakuten's payment page gives 45 to 120 days after the booking; its travel article gives 6 to 17 weeks after the trip ends.
+- **A travel booking as the qualifying purchase.** Rakuten's payment page, read December 21, 2026, gives 45 to 120 days after the booking; its travel article, read November 23, gives 6 to 17 weeks after the trip ends.
 - **A return, cancellation or exchange.** The offer terms say that purchase does not qualify.
 - **No payment method chosen.** A check or PayPal needs a mailing address on file.
 - **An order that never tracked.** See [how long until a purchase shows up](/rakuten-how-long-until-purchase-shows-up/).
 
 ## What is not confirmed
 
-- Whether Rakuten pays a referral sign-up bonus ahead of the four dates.
+- Whether a confirmed referral bonus counts toward a gift card ahead of the four dates. The help page speaks of the confirmed balance, and the guide it links to for the details could not be opened on December 21, 2026.
 - How many days a check or PayPal transfer takes to arrive after a payment date; Rakuten's page does not say.
 - Whether an order made inside the 90 days but confirmed after them still counts. The offer terms tie the 90 days to making the purchases.
 
@@ -17371,10 +17373,10 @@ If the wait makes you wonder whether the bonus is paid at all: it is a real offe
 The store must confirm the purchase first, typically 3 to 14 weeks. The bonus then goes out by the next of February 15, May 15, August 15 or November 15.
 
 **Is the Rakuten $50 bonus paid right after the purchase?**
-No. As read on December 1, 2026, a bonus is confirmed at the same time as the cash back on the order, and paid with the next cash back payment.
+No. As read on December 21, 2026, a bonus is confirmed at the same time as the cash back on the order, and paid with the next cash back payment.
 
-**When would a December 2026 sign-up be paid?**
-By February 15, 2027 if the store confirms the purchase before that date; by May 15, 2027 if it confirms later.
+**If I join Rakuten and buy today, when is the $50 paid?**
+An order made on December 21, 2026 is paid by February 15, 2027 if the store confirms it in 3 weeks, and by May 15, 2027 if it takes 14. Both are Rakuten's typical times, and a store can be faster or slower.
 
 Not yet a member? The three ways to get a Rakuten sign-up bonus, and what each asks for, are compared on [Rakuten sign-up bonus, December 2026](/rakuten-sign-up-bonus-december-2026/).
 
@@ -35720,10 +35722,10 @@ Stores at their highest rate today: https://itsworththefee.com/rakuten-stores-at
 # Rakuten vs Capital One Shopping: what differs, and can you use both?
 
 Source: https://itsworththefee.com/rakuten-vs-capital-one-shopping/
-Facts checked: 2026-12-16
+Facts checked: 2026-12-21
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-Which is better depends on what you want paid: Rakuten pays cash back (check, PayPal or points), while Capital One Shopping pays Shopping Rewards that have no cash value and are redeemed for e-gift cards. On December 15, 2026, Rakuten's referral bonus was $50 (cash or points) after $50 of qualifying purchases within 90 days; Capital One Shopping's, read December 16, was $80 in Shopping Rewards, redeemed for e-gift cards. Of 102 stores read on both sites on December 14, 2026, the last day this site read Capital One Shopping, Rakuten's headline rate was higher at 76, Capital One Shopping's at 12 ([store by store](/rakuten-vs-capital-one-shopping-rates-today/)).
+Which is better depends on what you want paid: Rakuten pays cash back (check, PayPal or points), while Capital One Shopping pays Shopping Rewards that have no cash value and are redeemed for e-gift cards. On December 21, 2026, Rakuten's referral bonus was $50 (cash or points) after $50 of qualifying purchases within 90 days; Capital One Shopping's, read December 21, 2026, was $80 in Shopping Rewards, redeemed for e-gift cards. Of 102 stores read on both sites on December 14, 2026, the last day this site read Capital One Shopping, Rakuten's headline rate was higher at 76, Capital One Shopping's at 12 ([store by store](/rakuten-vs-capital-one-shopping-rates-today/)).
 
 Capital One Shopping's offer terms, read December 21, pay the $80 after installing its browser extension within 7 days and spending at least $10 within 30 days. Rakuten pays by check or PayPal four times a year; Capital One Shopping's rewards have no cash value and are redeemed for e-gift cards from a $5.00 balance. Only one of the two can track a given order.
 
@@ -35741,9 +35743,9 @@ This page is information, not financial advice. The buttons on this page are thi
 | Last day to join on this offer | December 31, 2026 | Not stated |
 | What does not count | Amazon.com orders; returns; orders that earn no cash back | Taxes, shipping and items the store excludes, per the help center's bonus rules |
 
-Rakuten's column is from its refer-a-friend page and Capital One Shopping's from its offer terms, both read by this site on December 1, 2026. Rakuten's page on December 15 and Capital One Shopping's offer terms on December 21 showed the same $50 and $80 and the same steps.
+Rakuten's column is from its refer-a-friend page and Capital One Shopping's from its offer terms, both read by this site on December 1, 2026. Both were read again on December 21 and showed the same $50 and $80 and the same steps.
 
-Capital One Shopping's public help center, read the same day, describes the referral steps differently. It lists signing up for the first time through the link, installing the desktop extension or the Safari iOS extension with full permissions, verifying a unique email address, and regularly using the extension for 90 days, with bonuses applied within 30 days after that. The offer terms, read again December 21, say the ones in force when the new user creates the account are the ones that apply. The help center also says a unique phone number must be verified to receive a referral bonus, and that the program is for United States residents aged 18 or over.
+Capital One Shopping's public help center, read December 1 and again on December 21, 2026, describes the referral steps differently. It lists signing up for the first time through the link, installing the desktop extension or the Safari iOS extension with full permissions, verifying a unique email address, and regularly using the extension for 90 days, with bonuses applied within 30 days after that. The offer terms, read again December 21, say the ones in force when the new user creates the account are the ones that apply. The help center also says a unique phone number must be verified to receive a referral bonus, and that the program is for United States residents aged 18 or over.
 
 ## The main differences
 
@@ -35808,7 +35810,7 @@ New to both? Each program's new-member offer and its steps: [Capital One Shoppin
 Of 102 stores read on both sites on December 14, 2026, the last day this site read Capital One Shopping, Rakuten's headline rate was higher at 76, Capital One Shopping's at 12. Which one is higher changes by store and by day; every store this site has read at both is on the store-by-store comparison page, with the day of the reading.
 
 **How does the Rakuten $50 referral bonus work?**
-As read December 8, 2026, a new member who joins through a referral link and makes qualifying purchases totaling at least $50 within 90 days gets $50, as cash by check or PayPal or as Amex or Bilt points. Amazon.com orders do not count.
+As read December 21, 2026, a new member who joins through a referral link and makes qualifying purchases totaling at least $50 within 90 days gets $50, as cash by check or PayPal or as Amex or Bilt points. Amazon.com orders do not count.
 
 **Does Capital One Shopping pay cash?**
 No. Its help page says rewards have no cash value and are redeemed for e-gift cards, and its terms set a $5.00 minimum.
@@ -36228,10 +36230,10 @@ Rakuten pays by PayPal or check, and TopCashback to a bank account, Venmo or Pay
 # Rakuten vs TopCashback, December 2026: bonuses, rates and payouts
 
 Source: https://itsworththefee.com/rakuten-vs-topcashback/
-Facts checked: 2026-12-01
+Facts checked: 2026-12-21
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-As read on December 1, 2026, Rakuten vs TopCashback comes down to this: Rakuten's referral bonus for a new member was $50 after $50 of qualifying purchases within 90 days, TopCashback's partner join pages showed a $25 sign-up bonus after $10 of cash back earned within 180 days, and neither site pays a higher rate at every store. The clearer difference is the payout: Rakuten sends cash on four fixed dates once you have about $5 confirmed, while TopCashback lets you cash out on request once cash back is marked available.
+Rakuten vs TopCashback comes down to this: Rakuten's referral bonus for a new member is $50 after $50 of qualifying purchases within 90 days (read December 21, 2026), TopCashback's partner join pages show a $25 sign-up bonus after $10 of cash back earned within 180 days (read December 21, 2026), and neither site pays a higher rate at every store. The clearer difference is the payout: Rakuten sends cash on four fixed dates once you have about $5 confirmed, while TopCashback lets you cash out on request once cash back is marked available.
 
 This page is information, not financial advice. The buttons on this page are this site's own referral links; what each pays the person who runs this site is stated beside the button. The TopCashback button is a member's refer-a-friend link, and it does not carry the $25: TopCashback's refer-a-friend page and terms state no bonus for a person who joins through a member's link. A reader who wants the $25 should join from a TopCashback page that shows it, not from the button here.
 
@@ -36239,7 +36241,7 @@ This page is information, not financial advice. The buttons on this page are thi
 
 | | Rakuten | TopCashback |
 |---|---|---|
-| Bonus read December 1, 2026 | $50 through a member's referral link | $25 on its partner join pages; none stated on its home page or through a member's link |
+| Bonus | $50 through a member's referral link (read December 21, 2026) | $25 on its partner join pages (read December 21, 2026); none stated on its home page or through a member's link |
 | What you must do | Qualifying purchases totaling at least $50 | Earn $10 in cash back |
 | Time limit | 90 days from joining | 180 days from signing up |
 | Offer end date on the page | December 31, 2026 | December 31, 2027 (read December 21, 2026; it said 2026 on December 1) |
@@ -36316,8 +36318,8 @@ You can hold both accounts. One order can be tracked by only one of them. Rakute
 **Does Rakuten or TopCashback pay out faster?**
 TopCashback pays on request once cash back is marked available, and The Points Guy says it has no minimum. Rakuten pays four times a year: February 15, May 15, August 15 and November 15.
 
-**Is Rakuten or TopCashback better for a sign-up bonus in December 2026?**
-As read on December 1, 2026, Rakuten's referral bonus was $50 after $50 spent in 90 days. TopCashback's partner join pages showed $25 after $10 of cash back earned in 180 days.
+**Is Rakuten or TopCashback better for a sign-up bonus?**
+Rakuten's referral bonus was $50 after $50 spent in 90 days when read on December 21, 2026. TopCashback's partner join pages, read December 21, 2026, showed $25 after $10 of cash back earned in 180 days.
 
 **Can you get cash back from both Rakuten and TopCashback on one order?**
 No. Only one site can track a purchase. Choose one before you shop.
