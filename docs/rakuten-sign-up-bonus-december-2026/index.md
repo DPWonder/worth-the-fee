@@ -39,7 +39,7 @@ The $50 figure was on Rakuten's public refer-a-friend page and on the page a mem
 
 Rakuten's pages did not all show one number on December 1, 2026:
 
-- The home page offered new members an extra 10% cash back, up to $50, in place of a fixed dollar bonus. Rakuten's terms call this the Boost Bonus; the length of its period is not confirmed.
+- The home page offered new members an extra 10% cash back, up to $50, in place of a fixed dollar bonus. Rakuten's terms call this the Boost Bonus. On December 22, 2026 the home page still offered it, for 7 days from joining: [the three offers in dollars](/rakuten-welcome-bonus-vs-referral-bonus/).
 - Text built into Rakuten's pages carried a $20 welcome bonus after $25 of purchases.
 - The American Express page showed 5,000 points after $25 of purchases.
 - The referral page's share text carried a $30 bonus after $30 of purchases.

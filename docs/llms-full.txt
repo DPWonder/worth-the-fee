@@ -33296,7 +33296,7 @@ The $50 figure was on Rakuten's public refer-a-friend page and on the page a mem
 
 Rakuten's pages did not all show one number on December 1, 2026:
 
-- The home page offered new members an extra 10% cash back, up to $50, in place of a fixed dollar bonus. Rakuten's terms call this the Boost Bonus; the length of its period is not confirmed.
+- The home page offered new members an extra 10% cash back, up to $50, in place of a fixed dollar bonus. Rakuten's terms call this the Boost Bonus. On December 22, 2026 the home page still offered it, for 7 days from joining: [the three offers in dollars](/rakuten-welcome-bonus-vs-referral-bonus/).
 - Text built into Rakuten's pages carried a $20 welcome bonus after $25 of purchases.
 - The American Express page showed 5,000 points after $25 of purchases.
 - The referral page's share text carried a $30 bonus after $30 of purchases.
@@ -37272,6 +37272,27 @@ This page is information, not financial advice. Both amounts change, and the pag
 
 Read December 7, 2026: Rakuten's help center also carries a $100 sign-up bonus for some new members, where Rakuten shows it: install the browser extension and make 3 qualifying purchases of $35 or more within 45 days; it cannot be combined with the referral bonus. All three routes side by side: [Rakuten sign-up bonus right now](/rakuten-sign-up-bonus-december-2026/).
 
+## Why does Rakuten's home page show 12% at Apple when the rate is 2%?
+
+Because the home page adds a welcome offer to the rates it shows people without an account. Read signed out on December 22, 2026, at 6:55 AM PT, it showed 12% at Apple, 14% at Macy's and up to 19% at Best Buy. The stores' own Rakuten pages showed 2%, 4% and up to 9% the same morning. We read 41 of the stores on that page one by one every day: 35 stood exactly 10 points higher there, and 6 the same (Samsung, adidas, Expedia, Priceline, Booking.com and Hotels.com).
+
+A note below the stores says so: "Eligible rates include an extra 10% Cash Back as your welcome reward. Earn up to an extra $50!" The text of the page's sign-up window gives the time, "for the next 7 days". Rakuten's terms call the offer the Welcome Boost Bonus.
+
+## Extra 10% for a week, $10, or $50 from a member's link: which pays more?
+
+That depends on how much you will buy. Each of the three is for new members only, comes on top of the store's normal rate, and rules out the other two. You get the one on the page you joined from.
+
+| You buy, in the first 7 days | Home page: extra 10% for 7 days, $50 at most | Store pages: $10 after $25 | A member's link: $50 after $50 |
+|---|---|---|---|
+| $30 | $3 | $10 | Nothing yet; $50 once you reach $50 within 90 days |
+| $50 | $5 | $10 | $50 |
+| $100 | $10 | $10 | $50 |
+| $250 | $25 | $10 | $50 |
+| $500 | $50 | $10 | $50 |
+| $1,000 | $50 | $10 | $50 |
+
+From $50 of purchases on, the member's link pays as much as the other two or more, and it leaves 90 days where the home page leaves 7. The extra 10% only draws level at $500 in the first week, at stores that carry it. If you will buy between $25 and $50 in all, the $10 is the largest of the three. Orders at Amazon.com count toward none of them.
+
 ## Every new-member bonus Rakuten's terms name, read December 7, 2026
 
 Rakuten's help center lists four new-member offers. Each one's terms (all updated December 4, 2026, re-read December 7) say it is for new members only and cannot be combined with the referral sign-up bonus.
@@ -37280,7 +37301,7 @@ Rakuten's help center lists four new-member offers. Each one's terms (all update
 |---|---|---|---|
 | Referral sign-up bonus | A member's referral link | $50 of qualifying purchases within 90 days (join by December 31, 2026) | $50 |
 | Welcome bonus | Rakuten's own pages where offered | $25 of qualifying purchases within 90 days | $10 seen December 21 |
-| Welcome Boost bonus | Rakuten's own pages where offered, in place of a fixed bonus | Buy within the boost period, at stores showing a boost | An extra 10% cash back, capped at $50 in total |
+| Welcome Boost bonus | Rakuten's home page, to visitors without an account (read December 22, 2026) | Buy within the boost period (7 days, December 22), at stores showing the boost | An extra 10% cash back, capped at $50 in total |
 | $100 bonus | Only where Rakuten shows it to some new members | Install the browser extension, then 3 qualifying purchases of $35 or more within 45 days | $100 |
 
 Who gets what: every row above is paid to the new member. The referral row also earns the referring member their own $50 refer-a-friend bonus ("Give and get unlimited $50 bonuses", Rakuten's referral page, December 21, 2026). The boost cap means the 10% extra stops adding up after $50 of boost, which takes $500 of purchases at a store showing the boost; the store's normal rate keeps paying above that. The referral bonus asks for $50 and pays $50 on its own, so for most people joining today it is the larger, simpler one. More on the $100 route: [Rakuten sign-up bonus right now](/rakuten-sign-up-bonus-december-2026/).
@@ -37337,8 +37358,8 @@ Where you join from; both are paid to the new member. The welcome bonus comes fr
 **Can you get the welcome bonus and the referral bonus?**
 No. Rakuten's terms say the two cannot be combined, and each is one per new member.
 
-**Does an existing Rakuten member get either bonus?**
-No. Both are for new members, and the terms allow one account per person.
+**Is Rakuten's extra 10% for new members better than the $50 bonus?**
+Not from $50 of purchases on. The extra 10% on Rakuten's home page runs for 7 days and stops at $50, which takes $500 of purchases in that week. The $50 through a member's link takes $50 of purchases within 90 days. The two cannot be combined (home page and terms read December 22, 2026).
 
 Is the $50 itself real, and what does Rakuten's own page say today? See [Is the Rakuten $50 bonus real?](/is-the-rakuten-50-bonus-real/) (re-read December 10, 2026).
 
@@ -37347,7 +37368,7 @@ Is the $50 itself real, and what does Rakuten's own page say today? See [Is the 
 - [Rakuten: Welcome bonus terms](https://www.rakuten.com/help/article/welcome-bonus-terms)
 - [Rakuten: Welcome bonus and new member FAQs](https://www.rakuten.com/help/article/welcome-bonus-new-member-faqs)
 - [Rakuten: Boost bonus terms](https://www.rakuten.com/help/article/boost-bonus-terms)
-- [Rakuten: Welcome Boost Bonus terms ($50 cap)](https://help.ebates.com/hc/en-us/articles/20416064094355-Welcome-Boost-Bonus)
+- [Rakuten: Welcome Boost Bonus terms ($50 cap)](https://www.rakuten.com/help/article/welcome-boost-bonus-20416064094355)
 - [Rakuten: $100 Cash Back Bonus terms](https://help.ebates.com/hc/en-us/articles/43839664630675-Rakuten-100-Cash-Back-Bonus-Terms)
 - [Rakuten: Refer-a-friend page and current offer terms](https://www.rakuten.com/referral)
 - [Rakuten: Referral program terms](https://www.rakuten.com/help/article/referral-program-terms-360002101348)
