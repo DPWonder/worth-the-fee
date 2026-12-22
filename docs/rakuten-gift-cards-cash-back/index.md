@@ -148,4 +148,4 @@ At some stores, for the part paid with the card. Rakuten names Best Buy, CVS, Lo
 - [Rakuten: Ulta Beauty store page](https://www.rakuten.com/ulta.com)
 - [Rakuten: Titleist store page](https://www.rakuten.com/shop/titleist)
 
-Rate read from Rakuten on 2026-12-21: 1%. Stores at their highest rate today: https://itsworththefee.com/rakuten-stores-at-highest-rate-today/
+Rate read from Rakuten on 2026-12-22: 1%. Stores at their highest rate today: https://itsworththefee.com/rakuten-stores-at-highest-rate-today/

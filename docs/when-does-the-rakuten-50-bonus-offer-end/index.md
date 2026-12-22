@@ -1,18 +1,18 @@
 # When does the Rakuten $50 bonus offer end? December 31, 2026
 
 Source: https://itsworththefee.com/when-does-the-rakuten-50-bonus-offer-end/
-Facts checked: 2026-12-21
+Facts checked: 2026-12-22
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-The Rakuten $50 referral bonus offer ends for new sign-ups at 11:59 PM Pacific on December 31, 2026, under the offer terms read again on December 21, 2026. That date is the last day to join on this offer, not the last day to shop: the qualifying purchases of at least $50 can be made in the 90 days after joining. The offer has been renewed at the end of each of the last five quarters; whether it will be again is not confirmed. Every way to get a Rakuten sign-up bonus this month, side by side and re-read each morning, is on [the Rakuten sign-up bonus, December 2026](/rakuten-sign-up-bonus-december-2026/).
+The Rakuten $50 referral bonus offer ends for new sign-ups at 11:59 PM Pacific on December 31, 2026, under the offer terms read again on December 22, 2026. That date is the last day to join on this offer, not the last day to shop: the qualifying purchases of at least $50 can be made in the 90 days after joining. The offer has been renewed at the end of each of the last five quarters; whether it will be again is not confirmed. Every way to get a Rakuten sign-up bonus this month, side by side and re-read each morning, is on [the Rakuten sign-up bonus, December 2026](/rakuten-sign-up-bonus-december-2026/).
 
 This page is information, not financial advice. The button on this page is this site's own refer-a-friend link. If you join through it and qualify, the person who runs this site also gets a $50 bonus from Rakuten. The offer is for people who do not have a Rakuten account yet; it does nothing for existing members.
 
-Read December 21, 2026: rakuten.com/referral still shows $50 after $50 in 90 days. Whether the offer is real and open today: [Is the Rakuten $50 bonus real?](/is-the-rakuten-50-bonus-real/).
+Read December 22, 2026: rakuten.com/referral still shows $50 after $50 in 90 days. Whether the offer is real and open today: [Is the Rakuten $50 bonus real?](/is-the-rakuten-50-bonus-real/).
 
 ## Is there a $70 Rakuten referral bonus?
 
-Not on Rakuten's public referral page. Read on December 21, 2026, it gives $50 to each side ("Give and get unlimited $50 bonuses"): $50 for a friend who joins and spends $50, and $50 for the member who refers that friend. Upgraded Points (updated November 30, 2026) and PointsNav (November 25, 2026) report $70 per friend for some members who refer, through December 31, 2026. Upgraded Points says it may be targeted and PointsNav that not everyone sees it, so a member has to look at the amount in their own account. The $70 is the referrer's side; the new member's side is $50 in both reports. Who gets which amount: [what both people get](/rakuten-refer-a-friend-what-both-people-get/).
+Not on Rakuten's public referral page. Read on December 22, 2026, it gives $50 to each side ("Give and get unlimited $50 bonuses"): $50 for a friend who joins and spends $50, and $50 for the member who refers that friend. Upgraded Points (updated November 30, 2026) and PointsNav (November 25, 2026) report $70 per friend for some members who refer, through December 31, 2026. Upgraded Points says it may be targeted and PointsNav that not everyone sees it, so a member has to look at the amount in their own account. The $70 is the referrer's side; the new member's side is $50 in both reports. Who gets which amount: [what both people get](/rakuten-refer-a-friend-what-both-people-get/).
 
 ## The dates in the offer terms
 
@@ -57,13 +57,13 @@ The conditions are the same on the first day of the offer period and the last: a
 ## Quick answers
 
 **When does the Rakuten sign-up bonus end?**
-The last day to join on the $50 referral offer is December 31, 2026, 11:59 PM Pacific, by Rakuten's own terms as read on December 21, 2026. It was renewed at the end of each of the last five quarters; whether it will be again is not confirmed.
+The last day to join on the $50 referral offer is December 31, 2026, 11:59 PM Pacific, by Rakuten's own terms as read on December 22, 2026. It was renewed at the end of each of the last five quarters; whether it will be again is not confirmed.
 
 **Do the purchases have to be made by December 31, 2026?**
 No. The date is for joining. The qualifying purchases of at least $50 have 90 days from the day of joining.
 
 **Is the Rakuten referral bonus $70 in December 2026?**
-Not on Rakuten's referral page read December 21, 2026: it shows $50 per friend for the member who refers, and $50 for the new member. Two sites report $70 for some members who refer, through December 31, 2026; the friend who joins still gets $50.
+Not on Rakuten's referral page read December 22, 2026: it shows $50 per friend for the member who refers, and $50 for the new member. Two sites report $70 for some members who refer, through December 31, 2026; the friend who joins still gets $50.
 
 ## Sources
 

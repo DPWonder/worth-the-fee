@@ -28,7 +28,7 @@ Who gets what: every row above is paid to the new member. The referral row also 
 | | Standard welcome bonus | Referral sign-up bonus |
 |---|---|---|
 | How you join | From Rakuten's own site or app | Through a member's link, or by entering the member's email on the join form |
-| Amount seen | $10 (December 22, 2026) | $50 (December 21, 2026) |
+| Amount seen | $10 (December 22, 2026) | $50 (December 22, 2026) |
 | Other amounts in Rakuten's page text | $20; an extra 10% cash back in place of a fixed bonus | $30 |
 | Purchases needed | At least $25 | $50 for the $50 offer ($30 for the $30 version) |
 | Time limit | 90 days from signing up | 90 days from signing up |

@@ -4,7 +4,7 @@ Source: https://itsworththefee.com/rakuten-stanley-cup-cash-back-vs-yeti/
 Facts checked: 2026-12-07
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-Headline rates in the reading of December 21, 2026: Stanley 2% (10% on December 7). The rest of this page is as checked on December 7, 2026.
+Headline rates in the reading of December 22, 2026: Stanley 2% (10% on December 7). The rest of this page is as checked on December 7, 2026.
 
 Yes. On the morning of Monday, December 7, 2026, Stanley 1913's page on Rakuten paid 10% cash back ("was 2%"), after 2% on every morning this site read it from December 2 to December 6. YETI paid 2%. A Quencher bought at stanley1913.com through Rakuten that morning earned 10%, unless it was one of the collaborations or sale items Stanley's Rakuten terms leave out.
 

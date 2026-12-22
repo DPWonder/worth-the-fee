@@ -1,15 +1,16 @@
 # Rakuten UGG cash back today: 2%
 
 Source: https://itsworththefee.com/rakuten-ugg-cash-back-how-it-works/
-Rates read: 2026-12-21
+Rates read: 2026-12-22
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On December 21, 2026, Rakuten's page for UGG showed 2% cash back. Rakuten's terms on that page, read December 4, 2026, say gift cards, employee orders, resale orders and orders outside the US and Canada earn nothing. That is the lowest of our 23 daily readings since Nov 29; the highest was 15%, last seen Nov 30. BeFrugal's page for UGG showed 7% cash back the same morning.
+On December 22, 2026, Rakuten's page for UGG showed 2% cash back. Rakuten's terms on that page, read December 4, 2026, say gift cards, employee orders, resale orders and orders outside the US and Canada earn nothing. That is the lowest of our 24 daily readings since Nov 29; the highest was 15%, last seen Nov 30. BeFrugal's page for UGG showed 7% cash back the same morning.
 
 ## Every reading of UGG
 
 | Day read | Headline rate |
 |---|---|
+| 2026-12-22 | 2% |
 | 2026-12-21 | 2% |
 | 2026-12-20 | 2% |
 | 2026-12-19 | 2% |
@@ -47,13 +48,13 @@ Read 2026-12-04.
 ## Quick answers
 
 **What is the Rakuten cash back rate at UGG today?**
-On December 21, 2026, Rakuten's page for UGG showed 2% cash back. Rakuten's terms on that page, read December 4, 2026, say gift cards, employee orders, resale orders and orders outside the US and Canada earn nothing. That is the lowest of our 23 daily readings since Nov 29; the highest was 15%, last seen Nov 30. BeFrugal's page for UGG showed 7% cash back the same morning.
+On December 22, 2026, Rakuten's page for UGG showed 2% cash back. Rakuten's terms on that page, read December 4, 2026, say gift cards, employee orders, resale orders and orders outside the US and Canada earn nothing. That is the lowest of our 24 daily readings since Nov 29; the highest was 15%, last seen Nov 30. BeFrugal's page for UGG showed 7% cash back the same morning.
 
 **What is the highest Rakuten rate UGG has shown?**
-The highest of our 23 daily readings since November 29, 2026 is 15% cash back, last seen November 30, 2026. The lowest is 2% cash back, last seen December 21, 2026.
+The highest of our 24 daily readings since November 29, 2026 is 15% cash back, last seen November 30, 2026. The lowest is 2% cash back, last seen December 22, 2026.
 
 **How often does the Rakuten rate at UGG change?**
-In 23 daily readings since November 29, 2026, the headline changed 7 times. It has shown 2% cash back since December 15, 2026.
+In 24 daily readings since November 29, 2026, the headline changed 7 times. It has shown 2% cash back since December 15, 2026.
 
 **What is excluded from Rakuten cash back at UGG?**
 As read on December 4, 2026 from the terms on Rakuten's page for UGG: Gift cards and e-gift cards earn nothing. Employee orders and orders judged to be for resale earn nothing. Orders outside the US and Canada earn nothing. A coupon code not listed on Rakuten may void the cash back. In-store cash back is for US stores only, and a debit card has to be run as credit.

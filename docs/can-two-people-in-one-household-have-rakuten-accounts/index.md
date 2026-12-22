@@ -4,7 +4,7 @@ Source: https://itsworththefee.com/can-two-people-in-one-household-have-rakuten-
 Facts checked: 2026-12-22
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-Yes, two adults at one address can each join Rakuten and each qualify for the new-member bonus, $50 after $50 of qualifying purchases within 90 days through a member's link (read December 21, 2026). Rakuten's terms allow one account per person and set no limit per household. But they also say accounts that share an address, a payment method or a name on orders may be flagged as fraudulent referrals, so whether both bonuses are paid at the same address is not confirmed.
+Yes, two adults at one address can each join Rakuten and each qualify for the new-member bonus, $50 after $50 of qualifying purchases within 90 days through a member's link (read December 22, 2026). Rakuten's terms allow one account per person and set no limit per household. But they also say accounts that share an address, a payment method or a name on orders may be flagged as fraudulent referrals, so whether both bonuses are paid at the same address is not confirmed.
 
 This page is information, not financial advice. Rakuten's own pages were read on December 22, 2026. The terms carry the date December 10, 2026, and the referral program terms October 8, 2024. Neither document mentions households, so whether a same-address referral will be paid is not confirmed.
 

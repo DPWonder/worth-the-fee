@@ -1,14 +1,14 @@
 # Which cash back site pays most at Dermstore today?
 
 Source: https://itsworththefee.com/which-cash-back-site-pays-most-at-dermstore/
-Rates read: 2026-12-21
+Rates read: 2026-12-22
 Publisher: Worth the Fee (independent; this page carries disclosed referral links)
 
-On December 21, 2026, the two sites read that day, BeFrugal and Rakuten, showed the same headline rate at Dermstore: Up to 9%. Capital One Shopping has not been read since December 14, 2026 and is not ranked.
+On December 22, 2026, of the two sites read that day, BeFrugal showed the higher headline rate at Dermstore, up to 9% against 3% on Rakuten. Capital One Shopping has not been read since December 14, 2026 and is not ranked.
 
-| Site | Dermstore, 2026-12-21 |
+| Site | Dermstore, 2026-12-22 |
 |---|---|
-| Rakuten | 9% |
+| Rakuten | 3% |
 | BeFrugal | Up to 9% |
 | Capital One Shopping | Not read since December 14, 2026 |
 
@@ -18,7 +18,7 @@ This page is information, not financial advice.
 
 ## Which cash back site pays the most at Dermstore today?
 
-On December 21, 2026, the two sites read that day, BeFrugal and Rakuten, showed the same headline rate at Dermstore: Up to 9%. Capital One Shopping has not been read since December 14, 2026 and is not ranked.
+On December 22, 2026, of the two sites read that day, BeFrugal showed the higher headline rate at Dermstore, up to 9% against 3% on Rakuten. Capital One Shopping has not been read since December 14, 2026 and is not ranked.
 
 ## Do the three sites pay in the same form?
 
@@ -26,5 +26,5 @@ Rakuten pays cash back by check or PayPal, or as Amex or Bilt points. BeFrugal p
 
 ## Is the Dermstore rate the same on every item?
 
-Each site states its own exclusions on its Dermstore page, and a rate can change within a day. These are the headline rates read once on December 21, 2026; the rate a site shows when you activate is the one that counts.
+Each site states its own exclusions on its Dermstore page, and a rate can change within a day. These are the headline rates read once on December 22, 2026; the rate a site shows when you activate is the one that counts.
 

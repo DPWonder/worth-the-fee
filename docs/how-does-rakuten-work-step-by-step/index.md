@@ -67,11 +67,11 @@ Rakuten's payment page lists PayPal, check, Bilt points and Samsung Cash. Its ho
 
 ## What the steps earn now
 
-On December 21, 2026, this site read 502 stores on Rakuten: the middle rate was 2%, and 20 stores showed 10% or more.
+On December 22, 2026, this site read 503 stores on Rakuten: the middle rate was 2%, and 13 stores showed 10% or more.
 
-| Store | Rakuten rate, December 21, 2026 |
+| Store | Rakuten rate, December 22, 2026 |
 |---|---|
-| Macy's | 8% |
+| Macy's | 4% |
 | Best Buy | up to 9% |
 | Booking.com | up to 8% |
 | Nike | 2% |
@@ -79,7 +79,7 @@ On December 21, 2026, this site read 502 stores on Rakuten: the middle rate was 
 
 Cash back is a share of the order before tax and shipping: at 2%, a $100 order earns $2; at 8%, it earns $8. A large purchase shows the spread most clearly: a mattress at Nectar read 5% and at Purple 2%; see [Rakuten cash back on a mattress](/rakuten-mattress-cash-back-nectar-casper-sleep-number/). Rates change daily and each store's exclusions decide what counts, so none of this is a promise. Every store is on [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/), the middle rate on [what a typical Rakuten rate is](/average-rakuten-cash-back-rate-today/), and the exclusions on [what does not earn Rakuten cash back](/what-does-not-earn-rakuten-cash-back/).
 
-For a new member the bonus weighs more than the rates: as read on December 21, 2026, joining through a member's link pays $50 after $50 of qualifying purchases within 90 days. How it is paid is on [how the sign-up and referral bonuses work](/rakuten-50-bonus-how-it-works/), and what to buy for it on [what counts as a qualifying purchase](/rakuten-bonus-qualifying-purchase-what-counts/).
+For a new member the bonus weighs more than the rates: as read on December 22, 2026, joining through a member's link pays $50 after $50 of qualifying purchases within 90 days. How it is paid is on [how the sign-up and referral bonuses work](/rakuten-50-bonus-how-it-works/), and what to buy for it on [what counts as a qualifying purchase](/rakuten-bonus-qualifying-purchase-what-counts/).
 
 ## Who should skip it
 

@@ -1,15 +1,16 @@
 # Rakuten Solo Stove cash back today: 3.5%
 
 Source: https://itsworththefee.com/rakuten-solo-stove-cash-back-how-it-works/
-Rates read: 2026-12-21
+Rates read: 2026-12-22
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On December 21, 2026, Rakuten's page for Solo Stove showed 3.5% cash back. Rakuten's terms on that page, read December 5, 2026, say gift cards and purchases paid with gift cards earn nothing. That is the lowest of our 19 daily readings since Dec 3; the highest was 10.5%, last seen Dec 13.
+On December 22, 2026, Rakuten's page for Solo Stove showed 3.5% cash back. Rakuten's terms on that page, read December 5, 2026, say gift cards and purchases paid with gift cards earn nothing. That is the lowest of our 20 daily readings since Dec 3; the highest was 10.5%, last seen Dec 13.
 
 ## Every reading of Solo Stove
 
 | Day read | Headline rate |
 |---|---|
+| 2026-12-22 | 3.5% |
 | 2026-12-21 | 3.5% |
 | 2026-12-20 | 3.5% |
 | 2026-12-19 | 3.5% |
@@ -41,13 +42,13 @@ Read 2026-12-05.
 ## Quick answers
 
 **What is the Rakuten cash back rate at Solo Stove today?**
-On December 21, 2026, Rakuten's page for Solo Stove showed 3.5% cash back. Rakuten's terms on that page, read December 5, 2026, say gift cards and purchases paid with gift cards earn nothing. That is the lowest of our 19 daily readings since Dec 3; the highest was 10.5%, last seen Dec 13.
+On December 22, 2026, Rakuten's page for Solo Stove showed 3.5% cash back. Rakuten's terms on that page, read December 5, 2026, say gift cards and purchases paid with gift cards earn nothing. That is the lowest of our 20 daily readings since Dec 3; the highest was 10.5%, last seen Dec 13.
 
 **What is the highest Rakuten rate Solo Stove has shown?**
-The highest of our 19 daily readings since December 3, 2026 is 10.5% cash back, last seen December 13, 2026. The lowest is 3.5% cash back, last seen December 21, 2026.
+The highest of our 20 daily readings since December 3, 2026 is 10.5% cash back, last seen December 13, 2026. The lowest is 3.5% cash back, last seen December 22, 2026.
 
 **How often does the Rakuten rate at Solo Stove change?**
-In 19 daily readings since December 3, 2026, the headline changed 6 times. It has shown 3.5% cash back since December 19, 2026.
+In 20 daily readings since December 3, 2026, the headline changed 6 times. It has shown 3.5% cash back since December 19, 2026.
 
 **What is excluded from Rakuten cash back at Solo Stove?**
 As read on December 5, 2026 from the terms on Rakuten's page for Solo Stove: Gift cards earn nothing. Purchases paid with gift cards earn nothing. Cash back is added to the account the same day.

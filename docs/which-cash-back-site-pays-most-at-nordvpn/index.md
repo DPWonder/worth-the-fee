@@ -1,14 +1,14 @@
 # Which cash back site pays most at NordVPN today?
 
 Source: https://itsworththefee.com/which-cash-back-site-pays-most-at-nordvpn/
-Rates read: 2026-12-21
+Rates read: 2026-12-22
 Publisher: Worth the Fee (independent; this page carries disclosed referral links)
 
-On December 21, 2026, of the two sites read that day, Rakuten showed the higher headline rate at NordVPN, 90% against 45% on BeFrugal. Capital One Shopping has not been read since December 14, 2026 and is not ranked.
+On December 22, 2026, of the two sites read that day, BeFrugal showed the higher headline rate at NordVPN, 45% against 20% on Rakuten. Capital One Shopping has not been read since December 14, 2026 and is not ranked.
 
-| Site | NordVPN, 2026-12-21 |
+| Site | NordVPN, 2026-12-22 |
 |---|---|
-| Rakuten | 90% |
+| Rakuten | 20% |
 | BeFrugal | 45% |
 | Capital One Shopping | Not read since December 14, 2026 |
 
@@ -18,7 +18,7 @@ This page is information, not financial advice.
 
 ## Which cash back site pays the most at NordVPN today?
 
-On December 21, 2026, of the two sites read that day, Rakuten showed the higher headline rate at NordVPN, 90% against 45% on BeFrugal. Capital One Shopping has not been read since December 14, 2026 and is not ranked.
+On December 22, 2026, of the two sites read that day, BeFrugal showed the higher headline rate at NordVPN, 45% against 20% on Rakuten. Capital One Shopping has not been read since December 14, 2026 and is not ranked.
 
 ## Do the three sites pay in the same form?
 
@@ -26,5 +26,5 @@ Rakuten pays cash back by check or PayPal, or as Amex or Bilt points. BeFrugal p
 
 ## Is the NordVPN rate the same on every item?
 
-Each site states its own exclusions on its NordVPN page, and a rate can change within a day. These are the headline rates read once on December 21, 2026; the rate a site shows when you activate is the one that counts.
+Each site states its own exclusions on its NordVPN page, and a rate can change within a day. These are the headline rates read once on December 22, 2026; the rate a site shows when you activate is the one that counts.
 

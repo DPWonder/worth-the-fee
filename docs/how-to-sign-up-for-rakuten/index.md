@@ -1,10 +1,10 @@
 # How to sign up for Rakuten, and what the sign-up asks for
 
 Source: https://itsworththefee.com/how-to-sign-up-for-rakuten/
-Facts checked: 2026-12-21
+Facts checked: 2026-12-22
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-To sign up for Rakuten and get the $50 bonus, start from a page that offers it, not from a store page; then give an email address and a password, or join with a Facebook, Google or Apple account. As read December 21, 2026, a new member who joins through a member's link gets $50 after $50 of qualifying purchases within 90 days, and has to join by 11:59 PM Pacific time on December 31, 2026. Rakuten's own page at rakuten.com/50 gives $50 with no member's link, for installing its browser extension and making 3 purchases of $25 or more in the first 30 days; its store pages showed $10, after $25 of purchases (both read December 21, 2026). No payment card or bank account is needed to join; a mailing address and a payment choice are needed later, before Rakuten will pay you.
+To sign up for Rakuten and get the $50 bonus, start from a page that offers it, not from a store page; then give an email address and a password, or join with a Facebook, Google or Apple account. As read December 22, 2026, a new member who joins through a member's link gets $50 after $50 of qualifying purchases within 90 days, and has to join by 11:59 PM Pacific time on December 31, 2026. Rakuten's own page at rakuten.com/50 gives $50 with no member's link, for installing its browser extension and making 3 purchases of $25 or more in the first 30 days; its store pages showed $10, after $25 of purchases (both read December 21, 2026). No payment card or bank account is needed to join; a mailing address and a payment choice are needed later, before Rakuten will pay you.
 
 This page is information, not financial advice. It covers only the joining step, as re-read in Rakuten's join article and new member FAQ on December 21, 2026; no step or number had changed since November 29. The terms and the payment pages were last read on the dates given beside them, or on November 29. Rakuten's help page says the account can be created at Rakuten.com or in its mobile app. What happens after that is on [how Rakuten works, step by step](/how-does-rakuten-work-step-by-step/), and the costs are on [is Rakuten free](/is-rakuten-free/).
 

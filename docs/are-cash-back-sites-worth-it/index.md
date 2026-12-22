@@ -4,7 +4,7 @@ Source: https://itsworththefee.com/are-cash-back-sites-worth-it/
 Facts checked: 2026-12-22
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-Yes, for orders you were already going to place. At the middle headline rate on December 21, 2026, among the stores that paid a percentage of the 320 this site reads on both sites every morning, a $100 online order earned $8.00 through BeFrugal and $2.00 through Rakuten. Both are free to join. What it costs you is time: the money arrives weeks or months after the order, and each site has rules that can void it.
+Yes, for orders you were already going to place. At the middle headline rate on December 22, 2026, among the stores that paid a percentage of the 320 this site reads on both sites every morning, a $100 online order earned $8.00 through BeFrugal and $2.00 through Rakuten. Both are free to join. What it costs you is time: the money arrives weeks or months after the order, and each site has rules that can void it.
 
 This page is information, not financial advice. The buttons on this page are this site's own referral links; what each pays the person who runs this site is stated beside the button.
 
@@ -14,7 +14,7 @@ You start at the cash back site, click through to the store and buy there as usu
 
 ## What an order earns at today's rates
 
-The middle rate is the one with as many stores above it as below it, among the stores that showed a percentage on December 21, 2026: 8% at 249 stores on BeFrugal and 2% at 269 on Rakuten. Rates that say "up to" are counted at their top, so an actual order can earn less.
+The middle rate is the one with as many stores above it as below it, among the stores that showed a percentage on December 22, 2026: 8% at 249 stores on BeFrugal and 2% at 269 on Rakuten. Rates that say "up to" are counted at their top, so an actual order can earn less.
 
 | Order | BeFrugal at 8% | Rakuten at 2% |
 |---|---|---|
@@ -27,16 +27,16 @@ Rakuten pays more on its sale days: [what 500 stores paid, morning by morning](/
 
 ## Which one pays more at your store
 
-Of the 320 stores, the higher headline rate on December 21, 2026 was BeFrugal's at 224 and Rakuten's at 48; 39 were the same, most of them because neither site paid anything, and 9 could not be compared. At 157 stores the same site was ahead on every one of the 15 mornings from December 7 to 21, 2026: BeFrugal at 122, and Rakuten at 35, Apple, Dyson and The North Face among them.
+Of the 320 stores, the higher headline rate on December 22, 2026 was BeFrugal's at 236 and Rakuten's at 39; 36 were the same, most of them because neither site paid anything, and 9 could not be compared. At 157 stores the same site was ahead on every one of the 15 mornings from December 7 to 21, 2026: BeFrugal at 122, and Rakuten at 35, Apple, Dyson and The North Face among them.
 
 | Store | BeFrugal | Rakuten |
 |---|---|---|
 | Apple | None | 2% |
-| Best Buy | Up to 20% | Up to 9% |
-| Dyson | 7% | 15% |
-| Sephora | 8% | 2% |
-| The North Face | None | 6% |
-| Walmart | Up to 24% | None |
+| Best Buy | Up to 15% | Up to 9% |
+| Dyson | 7% | 1% |
+| Sephora | 5% | 2% |
+| The North Face | None | 2% |
+| Walmart | Up to 18% | None |
 
 Every store is on [which cash back site pays most today](/which-cash-back-site-pays-most-today/). With Capital One Shopping counted too, at 100 stores on December 4, 2026, the highest rate was BeFrugal's at 66, Rakuten's at 18 and Capital One Shopping's at 7 (63, 22 and 5 on December 12): [which cash back site pays most, counted](/best-cash-back-site-2026/).
 
@@ -94,7 +94,7 @@ Cash back from a shopping site stacks with your credit card's own rewards, becau
 ## Quick answers
 
 **Are cash back sites worth it?**
-For orders you were already placing, yes: at the middle rates read on December 21, 2026, $100 earned $8.00 on BeFrugal and $2.00 on Rakuten, and joining was free.
+For orders you were already placing, yes: at the middle rates read on December 22, 2026, $100 earned $8.00 on BeFrugal and $2.00 on Rakuten, and joining was free.
 
 **How long does cash back take to arrive?**
 BeFrugal's FAQ says 30 to 90 days after the purchase and a banner says typically 15 to 60; it then pays on request. Rakuten typically confirms online orders in 3 to 14 weeks and pays on four fixed dates a year.

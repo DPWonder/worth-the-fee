@@ -89,7 +89,7 @@ Nothing on the pages read bars holding both accounts and using them on different
 | Smallest payout | None stated | $5.00 |
 | Cap on rewards | $200 a calendar month and $1,000 a year, more only if its support agrees | Set by the store on some offers |
 | Idle account | $4 a month may come out of the balance after 12 months, "only in select markets," which it does not name | $5 a month may come out of the balance after 12 months |
-| New-member bonus | None stated for joining; some customers see one at single stores | $50 through a member's link, after $50 of qualifying purchases within 90 days (read December 21, 2026) |
+| New-member bonus | None stated for joining; some customers see one at single stores | $50 through a member's link, after $50 of qualifying purchases within 90 days (read December 22, 2026) |
 
 Microsoft's written terms, last updated August 26, 2024, still name $5 a month after six idle months. Its help page gives the newer figures, in force since October 1, 2026.
 

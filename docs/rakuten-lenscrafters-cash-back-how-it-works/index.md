@@ -1,15 +1,16 @@
 # Rakuten LensCrafters cash back today: 4%
 
 Source: https://itsworththefee.com/rakuten-lenscrafters-cash-back-how-it-works/
-Rates read: 2026-12-21
+Rates read: 2026-12-22
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On December 21, 2026, Rakuten's page for LensCrafters showed 4% cash back. Rakuten's terms on that page, read December 2, 2026, say a coupon code not listed on Rakuten may void the cash back. In our 23 daily readings since Nov 29 it has ranged from no cash back to 15% (the high last seen Nov 30). BeFrugal's page for LensCrafters showed up to 13% cash back the same morning.
+On December 22, 2026, Rakuten's page for LensCrafters showed 4% cash back. Rakuten's terms on that page, read December 2, 2026, say a coupon code not listed on Rakuten may void the cash back. In our 24 daily readings since Nov 29 it has ranged from no cash back to 15% (the high last seen Nov 30). BeFrugal's page for LensCrafters showed up to 13% cash back the same morning.
 
 ## Every reading of LensCrafters
 
 | Day read | Headline rate |
 |---|---|
+| 2026-12-22 | 4% |
 | 2026-12-21 | 4% |
 | 2026-12-20 | 4% |
 | 2026-12-19 | 4% |
@@ -44,13 +45,13 @@ Read 2026-12-02.
 ## Quick answers
 
 **What is the Rakuten cash back rate at LensCrafters today?**
-On December 21, 2026, Rakuten's page for LensCrafters showed 4% cash back. Rakuten's terms on that page, read December 2, 2026, say a coupon code not listed on Rakuten may void the cash back. In our 23 daily readings since Nov 29 it has ranged from no cash back to 15% (the high last seen Nov 30). BeFrugal's page for LensCrafters showed up to 13% cash back the same morning.
+On December 22, 2026, Rakuten's page for LensCrafters showed 4% cash back. Rakuten's terms on that page, read December 2, 2026, say a coupon code not listed on Rakuten may void the cash back. In our 24 daily readings since Nov 29 it has ranged from no cash back to 15% (the high last seen Nov 30). BeFrugal's page for LensCrafters showed up to 13% cash back the same morning.
 
 **What is the highest Rakuten rate LensCrafters has shown?**
-The highest of our 23 daily readings since November 29, 2026 is 15% cash back, last seen November 30, 2026. The lowest is no cash back, last seen December 1, 2026.
+The highest of our 24 daily readings since November 29, 2026 is 15% cash back, last seen November 30, 2026. The lowest is no cash back, last seen December 1, 2026.
 
 **How often does the Rakuten rate at LensCrafters change?**
-In 23 daily readings since November 29, 2026, the headline changed 6 times. It has shown 4% cash back since December 16, 2026.
+In 24 daily readings since November 29, 2026, the headline changed 6 times. It has shown 4% cash back since December 16, 2026.
 
 **What is excluded from Rakuten cash back at LensCrafters?**
 As read on December 2, 2026 from the terms on Rakuten's page for LensCrafters: A coupon code that is not listed on Rakuten may void the cash back. No other exclusion is listed on Rakuten's page for LensCrafters.

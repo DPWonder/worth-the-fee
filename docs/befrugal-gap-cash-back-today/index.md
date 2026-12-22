@@ -1,14 +1,14 @@
 # What is BeFrugal's cash back rate at Gap today?
 
 Source: https://itsworththefee.com/befrugal-gap-cash-back-today/
-Rates read: 2026-12-21
+Rates read: 2026-12-22
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On December 21, 2026, BeFrugal's Gap page showed a headline rate of 9%; Rakuten's showed 2% the same morning.
+On December 22, 2026, BeFrugal's Gap page showed a headline rate of 9%; Rakuten's showed 2% the same morning.
 
-## BeFrugal and Rakuten at Gap on December 21, 2026
+## BeFrugal and Rakuten at Gap on December 22, 2026
 
-| Site | Rate on Dec 21 | Rate on Dec 20 |
+| Site | Rate on Dec 22 | Rate on Dec 21 |
 |---|---|---|
 | BeFrugal | 9% | 9% |
 | Rakuten | 2% | 2% |
@@ -17,6 +17,7 @@ BeFrugal's headline rate was the higher of the two that morning, by 7 percentage
 
 ## Every BeFrugal reading on file for Gap
 
+- 2026-12-22: 9%
 - 2026-12-21: 9%
 - 2026-12-20: 9%
 - 2026-12-19: 9%
@@ -47,13 +48,13 @@ How BeFrugal's sign-up bonus works: https://itsworththefee.com/befrugal-sign-up-
 ## Quick answers
 
 **How much cash back does BeFrugal show at Gap today?**
-On December 21, 2026, BeFrugal's Gap page showed a headline rate of 9%; Rakuten's showed 2% the same morning. A rate can change within a day, so the rate BeFrugal shows when you activate is the one that counts.
+On December 22, 2026, BeFrugal's Gap page showed a headline rate of 9%; Rakuten's showed 2% the same morning. A rate can change within a day, so the rate BeFrugal shows when you activate is the one that counts.
 
 **Does BeFrugal or Rakuten show more cash back at Gap today?**
-On December 21, 2026, BeFrugal's Gap page showed 9% and Rakuten's showed 2%. BeFrugal's headline rate was the higher of the two that morning, by 7 percentage points.
+On December 22, 2026, BeFrugal's Gap page showed 9% and Rakuten's showed 2%. BeFrugal's headline rate was the higher of the two that morning, by 7 percentage points.
 
 **Has BeFrugal's rate at Gap changed since the reading before?**
-BeFrugal's headline rate at Gap was 9% on December 20, 2026 and 9% on December 21, 2026. It did not change between those two readings. 21 daily readings are on file for this store.
+BeFrugal's headline rate at Gap was 9% on December 21, 2026 and 9% on December 22, 2026. It did not change between those two readings. 22 daily readings are on file for this store.
 
 ## Sources
 

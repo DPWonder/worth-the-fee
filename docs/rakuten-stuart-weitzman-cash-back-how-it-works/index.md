@@ -1,15 +1,16 @@
 # Rakuten Stuart Weitzman cash back today: 2%
 
 Source: https://itsworththefee.com/rakuten-stuart-weitzman-cash-back-how-it-works/
-Rates read: 2026-12-21
+Rates read: 2026-12-22
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On December 21, 2026, Rakuten's page for Stuart Weitzman showed 2% cash back. Rakuten's terms on that page, read December 2, 2026, say gift cards, Disney products and employee purchases earn nothing. That is the lowest of our 20 daily readings since Dec 2; the highest was 20%, last seen Dec 2.
+On December 22, 2026, Rakuten's page for Stuart Weitzman showed 2% cash back. Rakuten's terms on that page, read December 2, 2026, say gift cards, Disney products and employee purchases earn nothing. That is the lowest of our 21 daily readings since Dec 2; the highest was 20%, last seen Dec 2.
 
 ## Every reading of Stuart Weitzman
 
 | Day read | Headline rate |
 |---|---|
+| 2026-12-22 | 2% |
 | 2026-12-21 | 2% |
 | 2026-12-20 | 2% |
 | 2026-12-19 | 2% |
@@ -41,13 +42,13 @@ Read 2026-12-02.
 ## Quick answers
 
 **What is the Rakuten cash back rate at Stuart Weitzman today?**
-On December 21, 2026, Rakuten's page for Stuart Weitzman showed 2% cash back. Rakuten's terms on that page, read December 2, 2026, say gift cards, Disney products and employee purchases earn nothing. That is the lowest of our 20 daily readings since Dec 2; the highest was 20%, last seen Dec 2.
+On December 22, 2026, Rakuten's page for Stuart Weitzman showed 2% cash back. Rakuten's terms on that page, read December 2, 2026, say gift cards, Disney products and employee purchases earn nothing. That is the lowest of our 21 daily readings since Dec 2; the highest was 20%, last seen Dec 2.
 
 **What is the highest Rakuten rate Stuart Weitzman has shown?**
-The highest of our 20 daily readings since December 2, 2026 is 20% cash back, last seen December 2, 2026. The lowest is 2% cash back, last seen December 21, 2026.
+The highest of our 21 daily readings since December 2, 2026 is 20% cash back, last seen December 2, 2026. The lowest is 2% cash back, last seen December 22, 2026.
 
 **How often does the Rakuten rate at Stuart Weitzman change?**
-In 20 daily readings since December 2, 2026, the headline changed 6 times. It has shown 2% cash back since December 16, 2026.
+In 21 daily readings since December 2, 2026, the headline changed 6 times. It has shown 2% cash back since December 16, 2026.
 
 **What is excluded from Rakuten cash back at Stuart Weitzman?**
 As read on December 2, 2026 from the terms on Rakuten's page for Stuart Weitzman: Gift cards, Disney products and employee purchases earn nothing. A coupon or promotional code that is not listed on Rakuten may void the cash back.

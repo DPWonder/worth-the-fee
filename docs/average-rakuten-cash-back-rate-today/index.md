@@ -1,23 +1,23 @@
-# Should you wait for a higher Rakuten rate? Typical rate 2%, and how long a raised one lasts (December 21, 2026)
+# Should you wait for a higher Rakuten rate? Typical rate 2%, and how long a raised one lasts (December 22, 2026)
 
 Source: https://itsworththefee.com/average-rakuten-cash-back-rate-today/
 Facts checked: 2026-12-21
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-If a store you need shows 10% or more on Rakuten today, buy today: in this site's daily readings, 61% of rates that high were lower a week later and 16% went higher. If it shows under 5% and the order can wait, look again each morning: 36% of rates that low were higher on at least one of the next seven mornings, often for one morning only. The typical (middle) rate on December 21, 2026 was 2%, across 415 stores showing a percentage.
+If a store you need shows 10% or more on Rakuten today, buy today: in this site's daily readings, 62% of rates that high were lower a week later and 16% went higher. If it shows under 5% and the order can wait, look again each morning: 34% of rates that low were higher on at least one of the next seven mornings, often for one morning only. The typical (middle) rate on December 22, 2026 was 2%, across 416 stores showing a percentage.
 
 ## How long does a raised Rakuten rate last?
 
-Usually less than two days. This site reads about 500 Rakuten store pages every morning, signed out. From December 5 to December 21, 2026, 413 stores with cash back were read on all 17 mornings:
+Usually less than two days. This site reads about 500 Rakuten store pages every morning, signed out. From December 5 to December 22, 2026, 413 stores with cash back were read on all 18 mornings:
 
-| What the readings show, December 5 to December 21, 2026 | Count |
+| What the readings show, December 5 to December 22, 2026 | Count |
 |---|---|
-| Raised rates that started and ended (twice the store's own middle rate or more) | 238 |
-| Seen on one morning and gone the next | 171 (72%) |
-| Lasted three mornings or fewer | 202 |
-| Began on Monday, December 14 | 123 |
-| Began on Monday, December 7 | 51 |
-| Stores whose rate never moved | 181 |
+| Raised rates that started and ended (twice the store's own middle rate or more) | 265 |
+| Seen on one morning and gone the next | 181 (68%) |
+| Lasted three mornings or fewer | 223 |
+| Began on Monday, December 14 | 133 |
+| Began on Monday, December 7 | 53 |
+| Stores whose rate never moved | 179 |
 
 So most raises came together, on two Mondays, and were gone on Tuesday. Monday, December 21 did not repeat it: 2 stores rose that morning and 6 fell. Apple, Target, Kohl's, eBay, Etsy and Lowe's were among the stores that never moved from December 5 to 21, so waiting for a better rate there gained nothing.
 
@@ -27,14 +27,14 @@ This page is information, not financial advice. When checked on December 21, 202
 
 ## What a typical rate is
 
-| Reading | December 21, 2026 | December 3, 2026 |
+| Reading | December 22, 2026 | December 3, 2026 |
 |---|---|---|
-| Stores read | 502 | 503 |
-| Showing a percentage | 415 | 418 |
+| Stores read | 503 | 503 |
+| Showing a percentage | 416 | 418 |
 | Median of those percentages | 2% | 2% |
-| Average of those percentages | 3.64% | 3.57% |
-| Stores at exactly 2% | 245 | 238 |
-| Stores at 10% or more | 20 | 20 |
+| Average of those percentages | 3.17% | 3.57% |
+| Stores at exactly 2% | 253 | 238 |
+| Stores at 10% or more | 13 | 20 |
 | Stores showing no cash back | 75 | 73 |
 
 ## How these numbers were read
@@ -138,13 +138,13 @@ The rate on an ordinary store is small. For someone joining, the referral bonus 
 ## Quick answers
 
 **Should I wait for a higher Rakuten rate?**
-Not when the store shows 10% or more: 61% of such readings were lower a week later. Under 5%, 36% were higher on at least one of the next seven mornings (December 5 to December 21, 2026).
+Not when the store shows 10% or more: 62% of such readings were lower a week later. Under 5%, 34% were higher on at least one of the next seven mornings (December 5 to December 22, 2026).
 
 **How long does a raised Rakuten rate last?**
-Of 238 raised rates that ended between December 5 and December 21, 2026, 171 were seen on one morning only and 202 lasted three mornings or fewer.
+Of 265 raised rates that ended between December 5 and December 22, 2026, 181 were seen on one morning only and 223 lasted three mornings or fewer.
 
 **What is the average Rakuten cash back rate?**
-On December 21, 2026, the median across 415 stores showing a percentage was 2% and the average was 3.64%. 20 of 502 stores showed 10% or more.
+On December 22, 2026, the median across 416 stores showing a percentage was 2% and the average was 3.17%. 13 of 503 stores showed 10% or more.
 
 ## Sources
 

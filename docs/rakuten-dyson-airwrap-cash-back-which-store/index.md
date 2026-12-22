@@ -4,7 +4,7 @@ Source: https://itsworththefee.com/rakuten-dyson-airwrap-cash-back-which-store/
 Facts checked: 2026-12-05
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-Headline rates in the reading of December 21, 2026: Dyson 15% (6% on December 5), Ulta 2%, Sephora 2%. The rest of this page is as checked on December 5, 2026.
+Headline rates in the reading of December 22, 2026: Dyson 1% (6% on December 5), Ulta 2%, Sephora 2%. The rest of this page is as checked on December 5, 2026.
 
 On the morning of December 5, 2026, Rakuten paid 6% at Dyson's own site, 2% at Ulta and 2% at Sephora. The day before, Dyson read 1%. On Cyber Monday (November 30), the same pages read 20% at Dyson, 15% at Ulta and 8% at Sephora. Ulta's Rakuten page lists Dyson among its beauty-tool brands, including the Airwrap.
 

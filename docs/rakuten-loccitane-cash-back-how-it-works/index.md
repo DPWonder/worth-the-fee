@@ -1,15 +1,16 @@
 # Rakuten L'Occitane cash back today: 4%
 
 Source: https://itsworththefee.com/rakuten-loccitane-cash-back-how-it-works/
-Rates read: 2026-12-21
+Rates read: 2026-12-22
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On December 21, 2026, Rakuten's page for L'Occitane showed 4% cash back. Rakuten's terms on that page, read December 2, 2026, say gift cards and gifts with purchase earn nothing, and a subscription earns on its first payment only. That is the lowest of our 20 daily readings since Dec 2; the highest was 10%, last seen Dec 14. BeFrugal's page for L'Occitane showed 7.5% cash back the same morning.
+On December 22, 2026, Rakuten's page for L'Occitane showed 4% cash back. Rakuten's terms on that page, read December 2, 2026, say gift cards and gifts with purchase earn nothing, and a subscription earns on its first payment only. That is the lowest of our 21 daily readings since Dec 2; the highest was 10%, last seen Dec 14. BeFrugal's page for L'Occitane showed 7.5% cash back the same morning.
 
 ## Every reading of L'Occitane
 
 | Day read | Headline rate |
 |---|---|
+| 2026-12-22 | 4% |
 | 2026-12-21 | 4% |
 | 2026-12-20 | 4% |
 | 2026-12-19 | 4% |
@@ -41,13 +42,13 @@ Read 2026-12-02.
 ## Quick answers
 
 **What is the Rakuten cash back rate at L'Occitane today?**
-On December 21, 2026, Rakuten's page for L'Occitane showed 4% cash back. Rakuten's terms on that page, read December 2, 2026, say gift cards and gifts with purchase earn nothing, and a subscription earns on its first payment only. That is the lowest of our 20 daily readings since Dec 2; the highest was 10%, last seen Dec 14. BeFrugal's page for L'Occitane showed 7.5% cash back the same morning.
+On December 22, 2026, Rakuten's page for L'Occitane showed 4% cash back. Rakuten's terms on that page, read December 2, 2026, say gift cards and gifts with purchase earn nothing, and a subscription earns on its first payment only. That is the lowest of our 21 daily readings since Dec 2; the highest was 10%, last seen Dec 14. BeFrugal's page for L'Occitane showed 7.5% cash back the same morning.
 
 **What is the highest Rakuten rate L'Occitane has shown?**
-The highest of our 20 daily readings since December 2, 2026 is 10% cash back, last seen December 14, 2026. The lowest is 4% cash back, last seen December 21, 2026.
+The highest of our 21 daily readings since December 2, 2026 is 10% cash back, last seen December 14, 2026. The lowest is 4% cash back, last seen December 22, 2026.
 
 **How often does the Rakuten rate at L'Occitane change?**
-In 20 daily readings since December 2, 2026, the headline changed 2 times. It has shown 4% cash back since December 15, 2026.
+In 21 daily readings since December 2, 2026, the headline changed 2 times. It has shown 4% cash back since December 15, 2026.
 
 **What is excluded from Rakuten cash back at L'Occitane?**
 As read on December 2, 2026 from the terms on Rakuten's page for L'Occitane: Gift cards and gifts with purchase earn nothing. On Subscribe & Save orders, only the first payment of the subscription earns.

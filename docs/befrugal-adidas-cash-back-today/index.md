@@ -1,22 +1,23 @@
 # What is BeFrugal's cash back rate at Adidas today?
 
 Source: https://itsworththefee.com/befrugal-adidas-cash-back-today/
-Rates read: 2026-12-21
+Rates read: 2026-12-22
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On December 21, 2026, BeFrugal's Adidas page showed a headline rate of 6%; Rakuten's showed up to 6% the same morning. An "up to" rate is a ceiling: it applies to some items or categories only, and most earn less.
+On December 22, 2026, BeFrugal's Adidas page showed a headline rate of 4%; Rakuten's showed up to 4% the same morning. An "up to" rate is a ceiling: it applies to some items or categories only, and most earn less.
 
-## BeFrugal and Rakuten at Adidas on December 21, 2026
+## BeFrugal and Rakuten at Adidas on December 22, 2026
 
-| Site | Rate on Dec 21 | Rate on Dec 20 |
+| Site | Rate on Dec 22 | Rate on Dec 21 |
 |---|---|---|
-| BeFrugal | 6% | 6% |
-| Rakuten | Up to 6% | Up to 6% |
+| BeFrugal | 4% | 6% |
+| Rakuten | Up to 4% | Up to 6% |
 
-The two headline figures were the same that morning: BeFrugal 6%, Rakuten up to 6%. A gap between headline rates is not the gap on a given item.
+The two headline figures were the same that morning: BeFrugal 4%, Rakuten up to 4%. A gap between headline rates is not the gap on a given item.
 
 ## Every BeFrugal reading on file for Adidas
 
+- 2026-12-22: 4%
 - 2026-12-21: 6%
 - 2026-12-20: 6%
 - 2026-12-19: 6%
@@ -47,13 +48,13 @@ How BeFrugal's sign-up bonus works: https://itsworththefee.com/befrugal-sign-up-
 ## Quick answers
 
 **How much cash back does BeFrugal show at Adidas today?**
-On December 21, 2026, BeFrugal's Adidas page showed a headline rate of 6%; Rakuten's showed up to 6% the same morning. An "up to" rate is a ceiling: it applies to some items or categories only, and most earn less. A rate can change within a day, so the rate BeFrugal shows when you activate is the one that counts.
+On December 22, 2026, BeFrugal's Adidas page showed a headline rate of 4%; Rakuten's showed up to 4% the same morning. An "up to" rate is a ceiling: it applies to some items or categories only, and most earn less. A rate can change within a day, so the rate BeFrugal shows when you activate is the one that counts.
 
 **Does BeFrugal or Rakuten show more cash back at Adidas today?**
-On December 21, 2026, BeFrugal's Adidas page showed 6% and Rakuten's showed up to 6%. The two headline figures were the same that morning: BeFrugal 6%, Rakuten up to 6%. A gap between headline rates is not the gap on a given item.
+On December 22, 2026, BeFrugal's Adidas page showed 4% and Rakuten's showed up to 4%. The two headline figures were the same that morning: BeFrugal 4%, Rakuten up to 4%. A gap between headline rates is not the gap on a given item.
 
 **Has BeFrugal's rate at Adidas changed since the reading before?**
-BeFrugal's headline rate at Adidas was 6% on December 20, 2026 and 6% on December 21, 2026. It did not change between those two readings. 21 daily readings are on file for this store.
+BeFrugal's headline rate at Adidas was 6% on December 21, 2026 and 4% on December 22, 2026. That is down 2 percentage points. 22 daily readings are on file for this store.
 
 ## Sources
 

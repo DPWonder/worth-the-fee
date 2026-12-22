@@ -1,15 +1,16 @@
 # Rakuten Disney Store cash back today: 2%
 
 Source: https://itsworththefee.com/rakuten-disney-store-cash-back-how-it-works/
-Rates read: 2026-12-21
+Rates read: 2026-12-22
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On December 21, 2026, Rakuten's page for Disney Store showed 2% cash back. That is the lowest of our 23 daily readings since Nov 29; the highest was 15%, last seen Nov 30. BeFrugal's page for Disney Store showed 7% cash back the same morning.
+On December 22, 2026, Rakuten's page for Disney Store showed 2% cash back. That is the lowest of our 24 daily readings since Nov 29; the highest was 15%, last seen Nov 30. BeFrugal's page for Disney Store showed 7% cash back the same morning.
 
 ## Every reading of Disney Store
 
 | Day read | Headline rate |
 |---|---|
+| 2026-12-22 | 2% |
 | 2026-12-21 | 2% |
 | 2026-12-20 | 2% |
 | 2026-12-19 | 2% |
@@ -37,13 +38,13 @@ On December 21, 2026, Rakuten's page for Disney Store showed 2% cash back. That 
 ## Quick answers
 
 **What is the Rakuten cash back rate at Disney Store today?**
-On December 21, 2026, Rakuten's page for Disney Store showed 2% cash back. That is the lowest of our 23 daily readings since Nov 29; the highest was 15%, last seen Nov 30. BeFrugal's page for Disney Store showed 7% cash back the same morning.
+On December 22, 2026, Rakuten's page for Disney Store showed 2% cash back. That is the lowest of our 24 daily readings since Nov 29; the highest was 15%, last seen Nov 30. BeFrugal's page for Disney Store showed 7% cash back the same morning.
 
 **What is the highest Rakuten rate Disney Store has shown?**
-The highest of our 23 daily readings since November 29, 2026 is 15% cash back, last seen November 30, 2026. The lowest is 2% cash back, last seen December 21, 2026.
+The highest of our 24 daily readings since November 29, 2026 is 15% cash back, last seen November 30, 2026. The lowest is 2% cash back, last seen December 22, 2026.
 
 **How often does the Rakuten rate at Disney Store change?**
-In 23 daily readings since November 29, 2026, the headline changed 5 times. It has shown 2% cash back since December 15, 2026.
+In 24 daily readings since November 29, 2026, the headline changed 5 times. It has shown 2% cash back since December 15, 2026.
 
 ## Sources
 
