@@ -7,7 +7,7 @@ cta: rakuten
 checked: 2026-12-22
 ---
 
-The difference between the Rakuten welcome bonus and the referral bonus is where you join from, not who gets it: both go to the new member. The welcome bonus is the one Rakuten's own site offers anyone ($10 after $25 of purchases within 90 days; amount seen on its store pages December 21, terms read December 22, 2026), and the referral bonus comes through a member's link ($50 after $50 of purchases within 90 days, for sign-ups by December 31, re-read on Rakuten's referral page December 21, 2026). You get whichever was on the page you joined from, never both, so the referral bonus is the larger one today. The member who sent the link earns a separate $50 refer-a-friend bonus once you qualify.
+The difference between the Rakuten welcome bonus and the referral bonus is where you join from, not who gets it: both go to the new member. The welcome bonus is the one Rakuten's own site offers anyone ($10 after $25 of purchases within 90 days; amount and terms read on its pages December 22, 2026), and the referral bonus comes through a member's link ($50 after $50 of purchases within 90 days, for sign-ups by December 31, re-read on Rakuten's referral page December 21, 2026). You get whichever was on the page you joined from, never both, so the referral bonus is the larger one today. The member who sent the link earns a separate $50 refer-a-friend bonus once you qualify.
 
 This page is information, not financial advice. Both amounts change, and the page you land on shows the amount that applies to you.
 
@@ -31,7 +31,7 @@ Who gets what: every row above is paid to the new member. The referral row also 
 | | Standard welcome bonus | Referral sign-up bonus |
 |---|---|---|
 | How you join | From Rakuten's own site or app | Through a member's link, or by entering the member's email on the join form |
-| Amount seen | $10 (December 21, 2026) | {{rkbonus:now}} ({{rkbonus:day}}) |
+| Amount seen | $10 (December 22, 2026) | {{rkbonus:now}} ({{rkbonus:day}}) |
 | Other amounts in Rakuten's page text | $20; an extra 10% cash back in place of a fixed bonus | $30 |
 | Purchases needed | At least $25 | $50 for the $50 offer ($30 for the $30 version) |
 | Time limit | 90 days from signing up | 90 days from signing up |
