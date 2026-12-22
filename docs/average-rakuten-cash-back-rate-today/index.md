@@ -130,7 +130,7 @@ The rate on an ordinary store is small. For someone joining, the referral bonus 
 
 ## Who should skip it
 
-- You only shop at stores that showed no cash back this morning (73 of the 503, among them Home Depot, Walmart, Costco and Nordstrom). Rates do change, so a store at none today may pay later.
+- You only shop at stores that show no cash back (75 of the 503 read on December 22, 2026). On that day Home Depot, Walmart, Costco and Nordstrom showed no cash back. Rates do change, so a store at none today may pay later.
 - You mostly buy gift cards, which many stores' Rakuten terms exclude.
 - You prefer the store's own coupon codes: many stores' Rakuten terms say a code not listed on Rakuten voids or may void the cash back.
 - You do not want an extra step before each online purchase. Cash back needs the trip to start from Rakuten's site, app or extension.

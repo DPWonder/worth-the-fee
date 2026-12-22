@@ -50,7 +50,7 @@ Capital One Shopping pays Shopping Rewards, not cash, so its rate and Rakuten's 
 | When you are paid | February 15, May 15, August 15, November 15 | Any time, once cash back is available; transfer time not stated | When you redeem; digital gift cards can take up to three business days |
 | New-member bonus | Shown on the day you join; its welcome bonus FAQ asks for a $25 qualifying purchase within 90 days, and its referral terms ask for $50 within 90 days | A TopCashback partner join page showed $25 after $10 of cash back earned within 180 days | Its help center mentions sign-up and referral bonuses; amounts are set by the offer you join on |
 | Browser extension | Yes: Chrome, Safari, Firefox, Edge, Opera and Samsung on desktop, plus Safari on iOS | Yes: Chrome, Firefox, Safari and Edge, desktop only | Yes: Chrome, Firefox, Edge and Safari |
-| In-store | Yes, by linking an eligible card and adding offers before you shop | Not confirmed for the US on the pages read today | Its help center says in-store orders are typically not eligible |
+| In-store | Yes, by linking an eligible card and adding offers before you shop | Not confirmed for the US on the pages read December 4, 2026 | Its help center says in-store orders are typically not eligible |
 
 All rows were read on each company's own help pages, terms or join pages on December 4, 2026. More on the two-way comparisons: [Rakuten vs TopCashback](/rakuten-vs-topcashback/) and [Rakuten vs Capital One Shopping](/rakuten-vs-capital-one-shopping/).
 
@@ -78,7 +78,7 @@ Rakuten pays by PayPal or check, and TopCashback to a bank account, Venmo or Pay
 
 ## Sources
 
-- [Worth the Fee: Which cash back site pays most at each store today (data, December 4, 2026)](https://itsworththefee.com/data/which-cash-back-site-pays-most-today.json)
+- [Worth the Fee: store rates side by side on the cash back sites it reads (data file)](https://itsworththefee.com/data/which-cash-back-site-pays-most-today.json), refreshed every morning; this page used the file of December 4, 2026
 - [TopCashback: Kohl's](https://www.topcashback.com/kohls/), [Old Navy](https://www.topcashback.com/old-navy/), [Chewy](https://www.topcashback.com/chewy/), [Macy's](https://www.topcashback.com/macys/), [Sephora](https://www.topcashback.com/sephora/), [Target](https://www.topcashback.com/target/), [Nike](https://www.topcashback.com/nike/), [Best Buy](https://www.topcashback.com/best-buy/) store pages
 - [Rakuten: When will I get paid?](https://www.rakuten.com/help/article/when-will-i-get-paid-360002117667)
 - [Rakuten: Terms and conditions](https://www.rakuten.com/help/article/terms-conditions)

@@ -57,7 +57,7 @@ The $175 row matches a store offer listed on the Rakuten page the same morning: 
 
 The page said cash back is added to the Rakuten account the same day. It starts as pending and is paid in Rakuten's quarterly payments; see [when Rakuten pays](/rakuten-when-do-you-get-paid/) and [how long a purchase takes to show up](/rakuten-how-long-until-purchase-shows-up/). If an order does not appear, [missing cash back](/rakuten-missing-cash-back-what-to-do/) explains the claim.
 
-Kate Spade Outlet is a separate store on Rakuten with its own page. On November 29, Rakuten's Black Friday page listed it at 20%; its own page gave no readable rate on November 30, so today's outlet rate is not confirmed.
+Kate Spade Outlet is a separate store on Rakuten with its own page. On November 29, Rakuten's Black Friday page listed it at 20%, and on December 21 the Triple Cash Back list had it at 17% (was 2%). This site does not read the outlet's page each morning, so go by the rate that page shows on the day you buy.
 
 ## Who should skip it
 

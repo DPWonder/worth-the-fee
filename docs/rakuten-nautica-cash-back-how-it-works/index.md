@@ -56,7 +56,7 @@ These are this site's 5 AM Pacific readings on December 4, 2026, for brands that
 | Lee | 2% |
 | Ralph Lauren | No cash back shown |
 
-So on this morning Nautica paid double the rate of every other brand in the table. This site has no BeFrugal or Capital One Shopping reading for Nautica.
+So on the morning of December 4 Nautica paid double the rate of every other brand in the table that showed one. This site has no BeFrugal or Capital One Shopping reading for Nautica.
 
 ## What 4% comes to, with and without the code
 

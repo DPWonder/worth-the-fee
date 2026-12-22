@@ -14,14 +14,14 @@ This page is information, not financial advice. Terms change, so check both issu
 |---|---|---|
 | Annual fee | $895 | $795 |
 | Authorized user | $195 each | $195 each |
-| Welcome offer seen today | Up to 175,000 points after $12,000 in 6 months | 100,000 points after $6,000 in 3 months |
+| Public welcome offer | As high as 175,000 points after $12,000 in 6 months (read December 22, 2026) | 100,000 points after $6,000 in 3 months (read December 22, 2026) |
 | Flexible travel credit | None. Up to $200 a year in airline fees on one chosen airline, not tickets | Up to $300 a year on travel in general |
 | Hotel credit | Up to $600 a year: $300 in each half, prepaid Fine Hotels + Resorts, The Hotel Collection or Airbnb Luxe | Up to $500 a year: $250 per prepaid stay at The Edit hotels, two-night minimum |
 | Flights booked direct | 5x | 4x |
 | Hotels booked direct | 1x | 4x |
 | Dining | 1x | 3x |
 
-Welcome offers change and vary by person. Amex states its offer as "up to", so the amount you are shown may be lower.
+Welcome offers change and vary by person. Amex words its offer "as high as", so the amount you are shown may be lower.
 
 ## How the credits fit one trip
 

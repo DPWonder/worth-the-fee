@@ -8,7 +8,7 @@ Yes. On the morning of November 30, 2026 (Cyber Monday), Rakuten's Ray-Ban page 
 
 Headline rates in the reading of December 22, 2026: Ray-Ban up to 4% (up to 25% on November 30), Meta 20%, Oakley up to 4% (up to 25% on November 30). The rest of this page is as checked on November 30, 2026.
 
-**This week, read December 21, 2026:** Meta's own store on Rakuten showed 20% cash back at about 1:15 PM Pacific, up from 6% that morning (Rakuten's label: was 2%), and its terms leave out accessories, VR headsets, gift cards and prescription or replacement lenses. Ray-Ban and Oakley each showed up to 12% that morning; which items get the 12% was not read that day, so check the Meta tier on the store's page. The rest of the event: [Rakuten Triple Cash Back, December 2026](/rakuten-triple-cash-back-december-2026/).
+**Read December 21, 2026:** Meta's own store on Rakuten showed 20% cash back at about 1:15 PM Pacific, up from 6% that morning (Rakuten's label: was 2%); in the newest reading, December 22, 2026, it showed 20%. Its terms leave out accessories, VR headsets, gift cards and prescription or replacement lenses. On the morning of December 21 Ray-Ban and Oakley each showed up to 12% (up to 4% and up to 4% in the newest reading); which items get the 12% was not read that day, so check the Meta tier on the store's page. The rest of the event: [Rakuten Triple Cash Back, December 2026](/rakuten-triple-cash-back-december-2026/).
 
 This page is information, not financial advice. Rates change daily, so the rate on the store's Rakuten page when you start the trip is the one that counts. Today's readings for every tracked store are on [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 

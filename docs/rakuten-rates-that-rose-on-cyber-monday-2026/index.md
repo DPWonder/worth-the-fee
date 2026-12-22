@@ -69,7 +69,7 @@ So a store's Black Friday rate did not predict its Cyber Monday rate in either d
 
 ## What the readings do not say
 
-- How long the Cyber Monday rates last. The store pages read this morning gave end dates for coupons, not for the rates; that is not confirmed.
+- How long the Cyber Monday rates last. The store pages read that morning, November 30, 2026, gave end dates for coupons, not for the rates; that is not confirmed.
 - Rates for signed-in members, which can differ.
 - Exclusions. A 15% headline can still exclude the item you want; each store's Rakuten page lists them, and store pages on this site carry them, for example [Foot Locker](/rakuten-foot-locker-cash-back-how-it-works/) or [Staples](/rakuten-staples-cash-back-how-it-works/).
 

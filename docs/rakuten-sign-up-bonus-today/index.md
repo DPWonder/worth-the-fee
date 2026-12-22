@@ -8,7 +8,7 @@ As read on December 22, 2026, Rakuten's refer-a-friend page stated the bonus for
 
 The sentence the figure was taken from: "Give and get unlimited $50 bonuses".
 
-## Three ways to get a Rakuten sign-up bonus, read on December 6, 2026
+## Three ways to get a Rakuten sign-up bonus, read on December 22, 2026
 
 |  | Through a member's referral link | Rakuten's own $50 page (rakuten.com/50) | Rakuten's store pages, no referral |
 |---|---|---|---|

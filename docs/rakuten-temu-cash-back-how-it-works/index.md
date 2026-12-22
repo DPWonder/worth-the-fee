@@ -23,7 +23,7 @@ This page is information, not financial advice. Rates change daily, so check the
 | Delivery address | United States only, not U.S. territories |
 | Posting | Added to the Rakuten account "today" |
 
-Rakuten's Temu Black Friday page showed the same 2% on the same day. A Rakuten blog post dated March 5, 2026 says the Temu rate varies. What it will be later this week is not confirmed.
+Rakuten's Temu Black Friday page showed the same 2% on the same day. A Rakuten blog post dated March 5, 2026 says the Temu rate varies. In the newest reading, December 22, 2026, it was 2%.
 
 ## The two caps
 

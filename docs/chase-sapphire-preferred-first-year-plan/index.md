@@ -13,7 +13,7 @@ This page is information, not financial advice.
 | Step | What you get back | Deadline or limit |
 |---|---|---|
 | 1. Book one hotel stay through Chase Travel | Up to $100 statement credit | Once each account anniversary year; posts automatically |
-| 2. Meet the spending requirement with normal spending | The welcome offer shown when you applied | Public offer today asks for $5,000 in the first 3 months |
+| 2. Meet the spending requirement with normal spending | The welcome offer shown when you applied | The public offer, read December 22, 2026, asks for $5,000 in the first 3 months |
 | 3. Activate DashPass | DashPass for 12 months (Chase states a $120 value) | Activate by 12/31/2029 |
 | 4. Use the DoorDash monthly promo, if you already order there | $10 off one non-restaurant order a month | Expires each month; non-restaurant orders only |
 | 5. Activate Apple TV | At least 12 months (Chase states a $180 value) | Activate by 12/31/2026 |
@@ -32,7 +32,7 @@ The credit was $50 until a June 2026 refresh raised it to $100, so older article
 
 ## Step 2: the spending requirement
 
-Welcome offers change and vary by applicant, so go by the terms shown on your own application. The public offer today is 75,000 points after $5,000 in purchases in the first three months, with points posting six to eight weeks after you qualify.
+Welcome offers change and vary by applicant, so go by the terms shown on your own application. The public offer, read December 22, 2026, is 75,000 points after $5,000 in purchases in the first 3 months, with points posting six to eight weeks after you qualify.
 
 $5,000 in three months is about $1,667 a month. If that is more than you normally put on a card, the offer is not a reason to spend more.
 

@@ -49,9 +49,9 @@ The two earlier stores of the same week show what the morning after a reveal day
 |---|---|---|---|
 | Neiman Marcus, Dec 2 | Up to 20% | 2% | 2% |
 | Under Armour, Dec 3 | 20% | 10% | 10% |
-| LEGO, Dec 4 | Up to 20% | Read December 5 | Up to 20% |
+| LEGO, Dec 4 | Up to 20% | Up to 2.5% | Up to 20% |
 
-Neiman Marcus went straight back to 2%. Under Armour fell to 10%, which was still above its 2% "was" label. Neither pattern says what LEGO will read on December 5; the next morning's reading will show on [Rakuten rate changes today](/rakuten-cash-back-rate-changes-today/). Rakuten's LEGO page did not say what time the 20% ends.
+Neiman Marcus went straight back to 2%. Under Armour fell to 10%, which was still above its 2% "was" label. LEGO went the way of Neiman Marcus: up to 2.5% on the morning of December 5. In the newest reading, December 22, 2026, it showed up to 2.5%; what moved since the day before is on [Rakuten rate changes today](/rakuten-cash-back-rate-changes-today/). Rakuten's LEGO page did not say what time the 20% would end.
 
 ## What 20% comes to on a LEGO order
 
@@ -136,7 +136,7 @@ Cash back from a December 4 order would normally be paid with Rakuten's quarterl
 Up to 20%, marked "was 2.5%": 20% on regular items and 3% on exclusives and hard-to-find items, read that morning.
 
 **How long does LEGO's 20% last?**
-Rakuten's page did not say. December 4 is LEGO's day in the Big Deal Reveal; the store revealed the day before fell from 20% to 10% the next morning.
+One day, by this site's readings: up to 20% on the morning of December 4, 2026, up to 2.5% on the morning of December 5. Rakuten's page did not say beforehand when it would end.
 
 **What does not earn cash back at LEGO?**
 LEGOLAND tickets, BrickLink items, gift cards, the part paid with Insiders points or a gift card, and orders on non-US LEGO sites.

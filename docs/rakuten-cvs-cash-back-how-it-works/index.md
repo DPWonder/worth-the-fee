@@ -15,7 +15,7 @@ On December 3, 2026, Rakuten's CVS page showed 3% cash back online and, for the 
 |---|---|
 | Online rate | 3%, all non-excluded items |
 | In-store rate | 2% (US stores, card linked) |
-| Raised rate this week | 12% from Nov 26 to 29, 10% on Dec 1 |
+| Raised rate the week before | 12% from Nov 26 to 29, 10% on Dec 1 |
 | Posting line | Added to the account "tomorrow" |
 
 This page is information, not financial advice. Rates change daily, so check the store page on Rakuten on the day you buy. For this morning's headline rate at other stores, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).

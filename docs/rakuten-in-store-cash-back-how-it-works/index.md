@@ -15,7 +15,7 @@ To use Rakuten in store, link a Visa, Mastercard or American Express card to you
 | In-store offers seen | 30, from 2% to 22.5%, plus $10 on $100 or more at Macy's |
 | Highest percentage seen | 22.5% at Total Wireless ("was 7.5%"), then 12% at The Paper Store and Uncharted |
 | Raised in-store rates | 7 stores showed a "was" label, each at three times the usual rate |
-| Macy's $10 offer | Valid through December 16, 2026, on $100 or more, per Rakuten's Macy's page |
+| Macy's $10 offer | Ran through December 16, 2026, on $100 or more, per Rakuten's Macy's page |
 | When it shows | Pending within a few days; confirmed typically 3 to 14 weeks after the purchase |
 
 This page is information, not financial advice. When checked on December 21, 2026, Rakuten's referral offer was a $50 bonus after you join and spend $50 on qualifying purchases within 90 days; Rakuten's terms give December 31, 2026 as the last day to join on this offer.

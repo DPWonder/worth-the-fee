@@ -43,7 +43,7 @@ Before Points Boost, Sapphire Reserve points were worth a flat 1.5 cents on any 
 | Preferred cardholders | Points earned before October 26, 2025 | The higher of the Boost or 1.25 cents | October 26, 2027 |
 | Everyone | Points earned from October 26, 2025 | 1 cent, or the Boost when one is offered | No end date |
 
-Two small points of disagreement: Upgraded Points applies the "approved before June 23, 2025" condition to the Preferred as well, and Doctor of Credit gives the end date as October 25, 2027. This wording was not found on a Chase page checked today, so confirm it in your own account.
+Two small points of disagreement: Upgraded Points applies the "approved before June 23, 2025" condition to the Preferred as well, and Doctor of Credit gives the end date as October 25, 2027. This wording was not found on a Chase page checked on November 20, 2026, so confirm it in your own account.
 
 ## So what is a point worth?
 

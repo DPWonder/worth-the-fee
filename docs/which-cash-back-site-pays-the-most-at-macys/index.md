@@ -1,40 +1,43 @@
-# Which cash back site pays the most at Macy's? BeFrugal 12%, Rakuten 7%, Capital One Shopping up to 5% (December 12, 2026)
+# Which cash back site pays the most at Macy's? BeFrugal 8%, Rakuten 4% (December 22, 2026)
 
 Source: https://itsworththefee.com/which-cash-back-site-pays-the-most-at-macys/
-Facts checked: 2026-12-12
+Facts checked: 2026-12-22
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-**Which cash back site pays the most at Macy's?** On the morning of December 12, 2026, BeFrugal showed 12% at Macy's, the highest rate, against 7% on Rakuten; Capital One Shopping's headline was up to 5%, which applies to some items only. On a $200 order of clothing that is $24.00 on BeFrugal, $14.00 on Rakuten and up to $10.00 on Capital One Shopping. The order has changed from day to day this week, so read the rate on the day you buy.
+**Which cash back site pays the most at Macy's?** On the morning of December 22, 2026, BeFrugal showed 8% at Macy's and Rakuten 4%. The rate is not the whole answer for somebody new to both: Rakuten also pays $50 to a new member who joins through a member's link, once $50 of orders have earned cash back. With that, a newcomer's first $100 order brings more at Rakuten on any day Rakuten pays at Macy's. Capital One Shopping showed up to 7%, on some items only, when last read on December 14.
 
 This page is information, not financial advice. Each site's rate is the headline figure on its public Macy's page, read by this site's daily tracker while signed out. The buttons on this page are this site's own referral links; what each pays the person who runs this site is stated beside the button. When checked on December 21, 2026, Rakuten's referral offer was $50 after you join and spend $50 on qualifying purchases within 90 days, for sign-ups to December 31, 2026.
 
-## Macy's headline rate on each site, day by day
+## What a $100 order at Macy's brings
 
-| Morning read | Rakuten | BeFrugal | Capital One Shopping | Highest |
-|---|---|---|---|---|
-| December 4 | 6% | 7.5% | up to 6% | BeFrugal |
-| December 5 | 8% | 8% | up to 8% | Tie |
-| December 6 | 8% | 8% | up to 8% | Tie |
-| December 7 | 10% | 8% | up to 3% | Rakuten |
-| December 8 | 6% | 8% | up to 6% | BeFrugal |
-| December 9 | 6% | 8% | up to 2% | BeFrugal |
-| December 10 | 4% | 8% | up to 8% | BeFrugal (Capital One Shopping's is an "up to") |
-| December 11 | 7% | 8% | up to 6% | BeFrugal |
-| December 12 | 7% | 12% | up to 5% | BeFrugal |
+| At the rates of December 22 | A new Rakuten member gets | A new BeFrugal member gets |
+|---|---|---|
+| Macy's, most items | $54 (at 4%) | $8 (at 8%) |
 
-Across the nine mornings, BeFrugal's headline was the highest on 6, tied with Rakuten on 2 (December 5 and 6) and behind Rakuten on 1 (December 7).
+The Rakuten figure holds its $50 for a new member who joins through a member's link and spends $50 on orders that earn cash back within 90 days of joining. BeFrugal's own $10 for a member who joins by referral comes only once $10 of cash back has been earned there; the table counts it when this one order reaches that. Already a member of both? Then only the rates count: 8% on BeFrugal, 4% on Rakuten.
 
-"Up to" means the top rate on some items only, not the rate on the whole order. Capital One Shopping's figure is its "up to" headline; the other two sites showed a single rate on most items. Rakuten's usual Macy's rate is 2%, and its page marks the higher rates as raised (7% on December 11 and 12 and 4% on December 10, against its usual 2%).
+Taxes and shipping do not count on either; cash back is figured on what you pay for the goods after discounts.
 
-## What the same order earns on December 12
+## Macy's headline rate on both sites, day by day
 
-| Order, goods only | Rakuten 7% | BeFrugal 12% | Capital One Shopping, up to 5% |
+| Morning read | Rakuten | BeFrugal | Higher |
 |---|---|---|---|
-| $100 shirt and jeans | $7.00 | $12.00 | up to $5.00 |
-| $200 coat | $14.00 | $24.00 | up to $10.00 |
-| $350 cookware set | $24.50 | $42.00 | up to $17.50 |
+| December 22 | 4% | 8% | BeFrugal |
+| December 20 to 21 | 8% | 10% | BeFrugal |
+| December 17 to 19 | 4% | 10% | BeFrugal |
+| December 16 | 6% | 10% | BeFrugal |
+| December 15 | 6% | 8% | BeFrugal |
+| December 14 | 10% | 10% | Same |
+| December 13 | 7% | 8% | BeFrugal |
+| December 12 | 7% | 12% | BeFrugal |
+| December 11 | 7% | 8% | BeFrugal |
+| December 10 | 4% | 8% | BeFrugal |
+| December 8 to 9 | 6% | 8% | BeFrugal |
+| December 7 | 10% | 8% | Rakuten |
+| December 5 to 6 | 8% | 8% | Same |
+| December 3 to 4 | 6% | 7.5% | BeFrugal |
 
-Taxes and shipping do not count on any of the three; cash back is figured on what you pay for the goods after discounts.
+BeFrugal's headline was the higher one on 16 of the 20 mornings since December 3, 2026. Capital One Shopping showed "up to" figures between 2% and 8% from December 2 to 14, 2026 and has not been read there since; "up to" means the top rate on some items, not the rate on the whole order. Rakuten's usual Macy's rate is 2%, and its page marks the higher ones as raised.
 
 ## What is excluded at Macy's
 
@@ -42,26 +45,26 @@ Rakuten's Macy's terms, read December 2, 2026, give 1.5% on mattresses, furnitur
 
 ## How you are paid
 
-- **BeFrugal** pays on request from $0.01 by PayPal, direct deposit, Venmo or Zelle.
 - **Rakuten** pays on four fixed dates a year once at least $5 is confirmed.
+- **BeFrugal** pays on request from $0.01 by PayPal, direct deposit, Venmo or Zelle.
 - **Capital One Shopping** pays Shopping Rewards that are exchanged for e-gift cards, not cash.
 
 A higher rate that pays in gift cards or months later is not the same as the same rate in cash, so the highest headline does not always suit every buyer. All three can be compared across every store on [Rakuten vs BeFrugal rates today](/rakuten-vs-befrugal-rates-today/) and [Rakuten vs Capital One Shopping](/rakuten-vs-capital-one-shopping/).
 
 ## Before you buy
 
-Rakuten's rate changes daily and moved 10% to 6% between December 7 and 8, to 4% by December 10 and back up to 7% on December 11 and 12, so check the Macy's page on the day. This site's own morning list for every store is [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/). New to Rakuten: the $50 offer and its end date are on [when the $50 offer ends](/when-does-the-rakuten-50-bonus-offer-end/).
+Since December 3, 2026 the rate has stood between 4% and 10% on Rakuten and between 7.5% and 12% on BeFrugal, and it can change overnight, so check the Macy's page on the day. This site's own morning list for every store is [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/). New to Rakuten: the $50 offer and its end date are on [when the $50 offer ends](/when-does-the-rakuten-50-bonus-offer-end/).
 
 ## Quick answers
 
 **Which cash back site pays the most at Macy's?**
-On December 12, 2026, BeFrugal at 12%, then Rakuten at 7% and Capital One Shopping at up to 5% (some items only). The order changed on December 7, when Rakuten's 10% was the highest.
+By headline rate on December 22, 2026: BeFrugal 8%, Rakuten 4%. For the first $100 order of somebody who joins through a member's link Rakuten brings more on any day it pays at Macy's, because of its $50 bonus.
 
 **How much cash back does Rakuten give at Macy's today?**
 The rate for most items, read on December 22, 2026: 4%. The usual rate is 2%. Furniture, mattresses, electronics and marketplace items earn 1.5%.
 
 **Is BeFrugal better than Rakuten at Macy's?**
-On December 8 to 12, 2026, yes: BeFrugal 8%, 8%, 8%, 8% and 12% against Rakuten's 6%, 6%, 4%, 7% and 7%. On December 5 and 6 they matched at 8%, and on December 7 Rakuten was higher at 10%.
+By rate, on 16 of the 20 mornings since December 3, 2026. A member of both who starts the order at the higher one each time gets the most; a newcomer gets more from Rakuten's bonus than from the difference in rates on an order of $100.
 
 ## Sources
 
@@ -69,3 +72,4 @@ On December 8 to 12, 2026, yes: BeFrugal 8%, 8%, 8%, 8% and 12% against Rakuten'
 - [BeFrugal: Macy's store page](https://www.befrugal.com/store/macys/)
 - [Capital One Shopping: Macy's](https://capitaloneshopping.com/s/macys.com/coupon)
 - [Rakuten: refer a friend](https://www.rakuten.com/referral)
+- [BeFrugal: Refer-a-Friend program](https://www.befrugal.com/refer-a-friend/)

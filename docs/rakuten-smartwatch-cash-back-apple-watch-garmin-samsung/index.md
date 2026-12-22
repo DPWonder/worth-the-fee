@@ -12,7 +12,7 @@ This page is information, not financial advice. Rates and terms change, so the s
 
 ## The readings
 
-This site reads the headline rate in each store's Rakuten page title once a morning, signed out. Garmin's, Samsung's and Best Buy's exclusions are quoted from their Rakuten terms, read December 7, 2026 at about 1:40 PM Pacific; Apple's are from this site's reading of December 2, 2026, because Apple's Rakuten page did not return its terms to the reader today.
+This site reads the headline rate in each store's Rakuten page title once a morning, signed out. Garmin's, Samsung's and Best Buy's exclusions are quoted from their Rakuten terms, read December 7, 2026 at about 1:40 PM Pacific; Apple's are from this site's reading of December 2, 2026, because Apple's Rakuten page did not return its terms to the reader on December 7.
 
 | Store | Rakuten rate, Mon Dec 7 | Dec 1 to Dec 6 | What it means for a watch |
 |---|---|---|---|

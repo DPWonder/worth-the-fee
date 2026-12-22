@@ -20,7 +20,7 @@ One trip in one half of the year can use one $300 piece, not both.
 |---|---|---|
 | Size | Over 1,900 hotels | More than 1,300 hotels |
 | Price level | Higher | Generally lower |
-| Minimum stay for the credit today | None | 2 nights |
+| Minimum stay for the credit through December 31, 2026 | None | 2 nights |
 | Minimum stay for the credit from January 1, 2027 | 2 nights | 2 nights |
 | Daily breakfast for two | Yes | No |
 | Credit to spend at the hotel | $100 per stay, use varies by hotel | Up to $100 per stay, use varies by hotel |
@@ -34,7 +34,7 @@ Benefit lists are from AwardWallet (August 2026) and The Points Guy (July 2026).
 
 ## The January 2027 change
 
-Today, a single night at a Fine Hotels + Resorts hotel can earn the credit. Amex's hotel credit page states: "Effective January 1, 2027, Fine Hotels + Resorts bookings will require a minimum two-night stay". After that date both programs need two nights.
+Through December 31, 2026, a single night at a Fine Hotels + Resorts hotel can earn the credit. Amex's hotel credit page states: "Effective January 1, 2027, Fine Hotels + Resorts bookings will require a minimum two-night stay". After that date both programs need two nights.
 
 This matters for the sums. At a hotel that charges $500 a night, one night with a $300 credit costs $200 before taxes. Two nights with the same credit cost $700. From 2027 the one-night use is gone.
 

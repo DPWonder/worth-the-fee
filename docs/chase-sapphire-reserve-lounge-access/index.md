@@ -10,7 +10,7 @@ This page is information, not financial advice.
 
 ## Chase Sapphire Lounges by location
 
-Chase's lounge page lists these as open today:
+Chase's lounge page, read November 20, 2026, lists these as open:
 
 | Airport | Where | Hours on Chase's page |
 |---|---|---|

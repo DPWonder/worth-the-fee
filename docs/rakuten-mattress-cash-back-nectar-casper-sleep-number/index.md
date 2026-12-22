@@ -23,7 +23,7 @@ This site reads the headline rate on each store's Rakuten page once a morning, s
 | Tempur-Pedic | 3% | A coupon code not listed on Rakuten may void the cash back |
 | Purple | 2% | Only codes found on Rakuten count. A missing cash back claim for a mattress must be filed within the 100-night sleep trial. |
 | Saatva | 2% | Price-adjusted, canceled or returned orders earn nothing, and only one order per shopping trip counts |
-| Avocado Green Mattress | 2% | Not read this morning |
+| Avocado Green Mattress | 2% | Not read on December 8 |
 
 ## How long the rates have held
 

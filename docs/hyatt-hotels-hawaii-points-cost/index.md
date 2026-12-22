@@ -44,7 +44,7 @@ A news item also reported a new Hyatt Place and Hyatt House on Oahu at 20,000 po
 ## Where the sources conflict most
 
 - **Prices above the chart.** One article cites 66,000 to 90,000 points a night at Grand Hyatt Kauai in July and August 2026. Upgraded Points saw 70,000 shown on a night labeled "Lowest". Both are out of line with a standard-room chart that tops out at 75,000. The likely cause is that only larger room types were left, but that is not confirmed.
-- **Old ranges on current pages.** One guide updated this month still shows three-level prices that predate May 2026.
+- **Old ranges on current pages.** One guide updated in November 2026 still showed three-level prices that predate May 2026.
 - **Resort fees.** One article says Grand Hyatt Kauai's resort fee, given as $55 a night, is waived on award nights but not on Points + Cash stays. Another guide says Hyatt hotels in Hawaii have no resort fees and then describes one at the same hotel. Ask the hotel.
 
 ## What that means in Chase points

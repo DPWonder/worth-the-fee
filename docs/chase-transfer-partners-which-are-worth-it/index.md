@@ -55,7 +55,7 @@ These are one site's estimates of an average, not prices. A single award can com
 
 - **Wyndham.** The Points Guy values a point at 0.55 cents. AwardWallet's users report 1.33 cents on average, and more at some all-inclusive resorts.
 - **Marriott.** The Points Guy says 0.75 cents; AwardWallet's users average 0.93 cents.
-- **Transfer bonuses.** AwardWallet lists bonuses now: 30% to the Avios programs through December 1, 40% to Virgin Atlantic through December 30, 80% to IHG and 30% to Wyndham through December 3, 2026. These were not confirmed on a Chase page. With an 80% bonus, IHG comes to about 1.08 cents per Chase point at The Points Guy's value. Check the transfer screen for the ratio that applies to you.
+- **Transfer bonuses.** As read on December 22, 2026, AwardWallet and Frequent Miler listed one: 40% to Virgin Atlantic, through December 30, 2026. Three others have ended: 30% to the Avios programs on December 1, 80% to IHG and 30% to Wyndham on December 3. None was confirmed on a Chase page. With an 80% bonus, IHG came to about 1.08 cents per Chase point at The Points Guy's value. Check the transfer screen for the ratio that applies to you.
 
 ## Who should skip transfers
 
@@ -83,4 +83,5 @@ No. Sources agree that transfers are final, so find the award seat or room first
 - [The Points Guy: Chase adds Cathay Pacific and Qantas](https://thepointsguy.com/news/chase-cathay-pacific-qantas-transfer-partners)
 - [AwardWallet: Chase adds Qantas and Cathay](https://awardwallet.com/news/chase-ultimate-rewards/chase-adds-qantas-cathay-transfer-partners/)
 - [AwardWallet: Chase transfer partners](https://awardwallet.com/credit-cards/chase-ultimate-rewards/chase-transfer-partners/)
+- [Frequent Miler: transfer bonuses](https://frequentmiler.com/current-point-transfer-bonuses/)
 - [The Points Guy: Flying Blue award fare changes](https://thepointsguy.com/news/flying-blue-award-fare-changes/)
