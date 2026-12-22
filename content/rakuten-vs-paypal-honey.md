@@ -1,28 +1,37 @@
 ---
 title: Rakuten or PayPal Honey: which one fits, and can you use both?
 slug: rakuten-vs-paypal-honey
-description: Rakuten pays cash or Amex points four times a year. Honey searches coupon codes and pays PayPal Rewards points. Only one is credited per order.
+description: New to both? Rakuten gives {{rkbonus:now}} after a first {{rkbonus:spend}} of purchases; Honey names no joining bonus. Cash four times a year or PayPal points: how each pays.
 topic: rakuten
 cta: rakuten
-checked: 2026-11-25
+checked: 2026-12-22
 ---
 
-Rakuten pays cash back by check or PayPal, or as American Express points, on four set dates a year. PayPal Honey is mainly a coupon-code search that also pays PayPal Rewards points at some stores. You can hold both accounts, but both companies say only one rewards program is credited for a given purchase.
+Rakuten vs Honey, for somebody new to both in {{rkbonus:month}}: Rakuten gives {{rkbonus:now}} after {{rkbonus:spend}} of qualifying purchases within {{rkbonus:window}}, and Honey's pages name no joining bonus. After that they do different jobs: Rakuten pays cash back or American Express points on four dates a year, while PayPal Honey mainly tries coupon codes and pays PayPal Rewards points at some stores. You can hold both, but only one is credited for an order.
 
 This page is information, not financial advice.
+
+## What each gives a new member
+
+Rakuten's {{rkbonus:now}} goes to a new member who joins through another member's link and spends {{rkbonus:spend}} on qualifying purchases within {{rkbonus:window}}{{rkbonus:by}}. Without such a link, its store pages offer $10 after a $25 purchase. What counts toward the {{rkbonus:spend}} is on [which purchase qualifies](/rakuten-bonus-qualifying-purchase-what-counts/).
+
+Honey pays the other way round. Its invitation page, read on December 22, 2026, gives 500 points, worth $5, to the member who invites, once the friend has completed a first purchase that earns rewards. For the friend, neither that page, Honey's home page nor its two help articles on joining and inviting name an amount.
+
+So on the first {{rkbonus:spend}} somebody spends online anyway, Rakuten gives back far more. Honey can still find a coupon code for a later order.
 
 ## Side by side
 
 | | Rakuten | PayPal Honey |
 |---|---|---|
 | Cost | Free | Free |
+| For joining | {{rkbonus:now}} after {{rkbonus:spend}} of purchases, through a member's link | No joining bonus named (read December 22, 2026) |
 | Main job | Cash back at stores | Tests coupon codes at checkout; points at participating stores |
 | What you earn | Cash back, or Amex or Bilt points | PayPal Rewards points; 100 points = $1 at PayPal checkout |
 | How you are paid | Check, PayPal, Samsung Cash or points | Points used at PayPal checkout, store e-gift cards, or a donation |
 | Minimum | $5 on the help page; $5.00 in the terms updated December 10, 2026 | 1,000 points ($10) for a gift card; for PayPal checkout, any minimum is shown when you redeem |
 | Wait | Typically 3 to 14 weeks to confirm, then the next of four payment dates | Pending in 2 to 14 days; stays pending about 60 to 90 days; then redeem on request |
 | Sign-up | Email and password, or Facebook, Google or Apple | Google, PayPal or Apple |
-| Do rewards expire | Idle 12 months: a $5 monthly fee may come out of the balance | Points expire unless you earn 10 points every 365 days, or meet PayPal's activity rule |
+| Do rewards expire | Idle 12 months: a $5 monthly fee may come out of the balance | Points expire unless you earn 10 points in every 365 days, or link PayPal and make 3 eligible PayPal payments in that time |
 
 ## How each one pays
 
@@ -32,7 +41,7 @@ This page is information, not financial advice.
 
 Points are redeemed on request, not on a schedule. Honey's and PayPal's help pages list three ways: toward a purchase at PayPal checkout, as a store e-gift card (emailed within 24 hours), or as a donation. Redeeming through PayPal needs a US personal PayPal account in good standing, linked to the Honey account by the same email address.
 
-Sources disagree on one thing. PayPal's program terms, last updated March 17, 2025, also describe redeeming points as cash sent to a PayPal account. PayPal's current help page does not list that option, so whether cash redemption is still open is not confirmed.
+Sources disagree on one thing. PayPal's program terms, as read on November 25, 2026, also describe redeeming points as cash sent to a PayPal account. The help pages of PayPal and Honey, read on December 22, do not list that option, and the terms page did not open for this site that day, so whether cash redemption is still open is not confirmed.
 
 ## Can you use both on one purchase?
 
@@ -47,7 +56,7 @@ To hold both, compare the two before you buy, activate only one for that order, 
 
 ## Which fits
 
-Neither pays more at every store, and rates at both change. Rakuten suits someone who wants a check or a PayPal payment and can wait for a payment date. Honey suits someone who mostly wants a coupon code tried at checkout and already pays with PayPal. See also [Rakuten or Capital One Shopping](/rakuten-vs-capital-one-shopping/).
+Neither pays more at every store, and rates at both change. Rakuten suits someone who wants a check or a PayPal payment and can wait for a payment date. Honey suits someone who mostly wants a coupon code tried at checkout and already pays with PayPal. See also [Rakuten or Capital One Shopping](/rakuten-vs-capital-one-shopping/) and [Microsoft Cashback or Rakuten](/microsoft-cashback-vs-rakuten/).
 
 ## Who should skip it
 
@@ -58,8 +67,8 @@ Neither pays more at every store, and rates at both change. Rakuten suits someon
 
 ## Quick answers
 
-**Does PayPal Honey pay cash like Rakuten?**
-Honey pays PayPal Rewards points. Its help pages list PayPal checkout, gift cards and donations; cash redemption is not confirmed.
+**Rakuten or Honey: which is better for a new member?**
+Rakuten, for the joining bonus: {{rkbonus:now}} after {{rkbonus:spend}} of qualifying purchases within {{rkbonus:window}}, through a member's link. Honey's pages name none. It pays PayPal Rewards points, not cash.
 
 **Can one order earn from both Rakuten and Honey?**
 No. Both companies say only one rewards program is credited for a purchase.
@@ -70,6 +79,8 @@ Not to join; Google or Apple sign-in works. Redeeming points through PayPal need
 ## Sources
 
 - [Honey help: Get to know the Honey browser extension](https://help.joinhoney.com/article/39-what-is-the-honey-extension-and-how-do-i-get-it)
+- [Honey help: Can I refer people to Honey?](https://help.joinhoney.com/article/33-can-i-refer-people-to-honey)
+- [PayPal Honey: invite friends](https://www.joinhoney.com/invite)
 - [Honey help: What are PayPal Rewards?](https://help.joinhoney.com/article/34-what-are-paypal-rewards)
 - [Honey help: Pending PayPal Rewards points](https://help.joinhoney.com/article/13-pending-paypal-rewards)
 - [Honey help: Redeeming PayPal Rewards to PayPal](https://help.joinhoney.com/article/347-redeeming-honey-gold-to-paypal)
