@@ -466,7 +466,8 @@ def item_tokens(text, where=""):
         got = [(s, (RATE_HIST.get(s) or {}).get(RATE_DAY)) for s in m.group(1).split("|")]
         none = [s for s, r in got if r and _pct(r) in (None, 0)]
         some = [f"{s} showed {_plain_rate(r)}" for s, r in got if r and _pct(r)]
-        return " and ".join(some + ([" and ".join(none) + " showed no cash back"] if none else [])) or "neither was read"
+        listed = lambda v: ", ".join(v[:-1]) + " and " + v[-1] if len(v) > 1 else "".join(v)
+        return listed(some + ([listed(none) + " showed no cash back"] if none else [])) or "neither was read"
 
     def moves(m):
         out = []
@@ -764,6 +765,9 @@ def amex_tokens(text, where=""):
         new[r["card"]] = r
     say = {c: (f'as high as {r["points"]} Membership Rewards points after ${r["spend"]} in purchases in the first {r["months"]} months, '
                f'with a{"n" if r["fee"].startswith("8") else ""} ${r["fee"]} annual fee') for c, r in new.items()}
+    for c, r in new.items():   # owner chat 2026-12-22: {{amexpub:platinumshort}} for a table cell, {{amexpub:platinumneed}} for the spending alone
+        say[c + "short"] = f'As high as {r["points"]} points after ${r["spend"]} in {r["months"]} months'
+        say[c + "need"] = f'${r["spend"]} in the first {r["months"]} months'
     say["day"] = date.fromisoformat(min(r["date"] for r in new.values())).strftime("%B %-d, %Y")
 
     def one(m):
@@ -773,6 +777,29 @@ def amex_tokens(text, where=""):
     return re.sub(r"\{\{amexpub:([a-z]+)\}\}", one, text)
 
 
+def chase_tokens(text, where=""):
+    """{{chasepub:day}} {{chasepub:preferred}} {{chasepub:reserve}}: the welcome offer on Chase's own public card pages in the newest reading of
+    research/card-offers.csv, one a day; {{chasepub:preferredshort}} for a table cell, {{chasepub:preferredneed}} for the spending alone. Owner chat
+    2026-12-22: four pages called the offer of November 20 "today's". The day is the older one when the two cards were last read on different days."""
+    if "{{chasepub:" not in text:
+        return text
+    new = {}
+    for r in csv.DictReader((ROOT / "research" / "card-offers.csv").open()):
+        if r["source"] == "public" and r["points"]:
+            new[r["card"].rsplit(" ", 1)[-1].lower()] = r
+    say = {"day": date.fromisoformat(min(r["date"] for r in new.values())).strftime("%B %-d, %Y")}
+    for c, r in new.items():
+        say[c] = f'{r["points"]} points after {r["spend"]} in purchases in the first {r["months"]} months'
+        say[c + "short"] = f'{r["points"]} points after {r["spend"]} in {r["months"]} months'
+        say[c + "need"] = f'{r["spend"]} in the first {r["months"]} months'
+
+    def one(m):
+        if m.group(1) not in say:
+            raise SystemExit(f"{{{{chasepub:{m.group(1)}}}}} is not a known token ({where})")
+        return say[m.group(1)]
+    return re.sub(r"\{\{chasepub:([a-z]+)\}\}", one, text)
+
+
 def live_tokens(text, where=""):
     """Owner chat 2026-12-20 (Dom: "there's a lot of stale data every day ... make sure this is fully automated"): a title,
     description or sentence that states a store's Rakuten rate writes {{rate:Store}} in place of the number, and
@@ -780,7 +807,7 @@ def live_tokens(text, where=""):
     cannot go stale. A store name that is not in the readings stops the build, so a typo is seen the same day."""
     if "{{" not in text:
         return text
-    text = item_tokens(amex_tokens(text, where), where)
+    text = item_tokens(chase_tokens(amex_tokens(text, where), where), where)
     text = bonus_tokens(card_tokens(wait_tokens(bf_tokens(text, where), where), where), where)
     text = payday_tokens(raises.fill(text, where))   # owner 2026-12-21: how long raised rates last, counted from every morning's reading
 
@@ -2423,7 +2450,7 @@ def holiday_today_html(with_join=False):
             f'{n10} of {len(got)} tracked stores were at 10% or more. Every store: '
             f'<a href="{BASE}rakuten-cash-back-rates-today-by-store/">Rakuten rates today, by store</a>.'
             + (f' New to Rakuten: <a href="{BASE}rakuten-referral-link-vs-signing-up-directly/">the referral link vs signing up '
-               f'directly</a>, both $50 when read on December 6, 2026.' if with_join else '') + '</p>')
+               f'directly</a>, both $50 when read on {next_terms.others_read()}.' if with_join else '') + '</p>')
 
 
 def holiday_grid_html():
@@ -2485,7 +2512,7 @@ def holiday_grid_html():
     head = "".join(f"<th>{nice(d)}{labels.get(d, '')}</th>" for d in days)
     return (f'<h2>Every store we track, day by day from November 24</h2>'
             f'<p>We read the headline rate on each store\'s Rakuten page once a day. Of the {len(rows)} stores read on {long(last)}, '
-            f'{up} showed a higher headline rate than on their first reading this week, {down} a lower one and {same} the same. '
+            f'{up} showed a higher headline rate than on their first reading, {down} a lower one and {same} the same. '
             f'{none} showed no cash back.{firsts} A new column is added each day through Cyber Monday, November 30. '
             f'"Up to" rates apply to some categories only; each store\'s page lists them. '
             f'<a href="{BASE}rakuten-rate-history/">Full history and download</a>.</p>'
@@ -5086,8 +5113,7 @@ def build():
         # One dated link line, no button. Undo: PLAT_HUB_LINK = False.
         if PLAT_HUB_LINK and key in ("chase", "amexcards"):
             hubnote += (f'<p class="hubnote">{"Weighing a Sapphire card against the Amex Platinum? " if key == "chase" else ""}'
-                        f'The Amex Platinum referral link, read December 6, 2026, said &ldquo;as high as 175,000&rdquo; points '
-                        f'after $12,000 of purchases in 6 months; Amex shows you your own offer first. '
+                        f'{amex_tokens("The Amex Platinum offer, read {{amexpub:day}} on the public card page: {{amexpub:platinum}}.")} Amex shows you your own offer first. '
                         f'<a href="{BASE}amex-platinum-referral-link-december-2026/">Amex Platinum referral link against the public offer</a></p>')
         content = (f'<div class="wrap"><section class="hubhead"><p class="eyebrow">Topic</p><h1>{esc(t["label"])}</h1>'
                    f'<p class="lede">{esc(t["blurb"])}</p>{hubnote}{daily}</section>'

@@ -70,14 +70,33 @@ for p in pages:
 # Owner 2026-12-22: eight pages called a typed rate "today's". /rakuten-cash-back-if-you-return-a-gift/ said "a $200 Kate Spade gift at today's 10%"
 # on a day the store paid 2%. A rate that is called today's fills itself in ({{rate:Store}}, {{bfrate:Store}}, {{earnrows:100|...}}) or carries its day instead.
 _NOW = re.compile(r"(?i)\b(today['’]s|right now|currently|this morning['’]s|at today)[^.|\n{]{0,70}?(?<![\d{:])\d+(?:\.\d+)?%")
+_NOWISH = re.compile(r"(?i)\b(today|right now|currently|this week|this morning|tonight)\b")
+_READ_ON = re.compile(r"(?i)\b(?:read|checked|on|as of) (?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]*\.? \d{1,2}\b")
+_EACH_MORNING = {"rakuten-cash-back-rates-today-by-store",   # written anew by rates.py every morning
+                 "rakuten-50-bonus-how-it-works"}             # its sums come from build.py with every reading
+_DAYWORD = r"(?:today|this morning|this week|this month)"
+_SAYS_NOW = re.compile(r"(?i)[^.|\n{}]{0,60}(?:"
+                       rf"\b(?:read|checked|updated|loaded)(?: in full| again| for this page)? {_DAYWORD}\b|\bnot (?:read|confirmed) {_DAYWORD}\b(?!:? \[)|\bto the reader {_DAYWORD}\b"
+                       rf"|\boffer(?: on [^.|\n{{]{{0,30}}?| seen)? today\b[^.|\n{{]{{0,60}}|\b(?:pay|pays|lists|open|listed)[^.|\n{{]{{0,24}} today(?= on the same|:(?! ?\[))|\bhas not (?:moved|changed) {_DAYWORD}\b)")
 for _f in [*sorted((ROOT / "content").glob("*.md")), *sorted((ROOT / "content-next").glob("*.md"))]:
     _raw = _f.read_text().split("---", 2)[-1].split("## Sources")[0]   # the text before the numbers are filled in
     for _m in _NOW.finditer(_raw):
         problems.append(f"{_f.stem}: calls a typed number today's: \"{_m.group(0)}\"; write {{{{rate:Store}}}} or name its day")
-    for _m in re.finditer(r"(?im)^##+ .*\btoday['’]?s? rates?\b.*$", _raw):
+    for _m in re.finditer(r"(?im)^##+ .*\btoday['’]?s?(?: [\w'’]+){0,2} rates?\b.*$|^\|[^\n{]*\b(?:today|right now|this week)\b[^\n{]*\|$(?=\n\|[-| :]+\|)", _raw):
         _sec = _raw[_m.end():].split("\n## ")[0]
-        if "{{" not in _sec and re.search(r"(?i)\|\s*(?:up to )?\d+(?:\.\d+)?%\s*\|", _sec):
-            problems.append(f"{_f.stem}: \"{_m.group(0).strip('# ')}\" stands over typed rates; use {{{{earnrows:100|...}}}} or {{{{rate:Store}}}}")
+        if _m.group(0).startswith("|"):
+            _sec = _sec.lstrip("\n").split("\n\n")[0]   # the table under this head
+        if "{{" not in _sec and re.search(r"(?i)\|\s*(?:up to )?\d+(?:\.\d+)?%[^|\n]*\|", _sec):
+            problems.append(f"{_f.stem}: \"{_m.group(0).strip('# ')[:90]}\" stands over typed rates; use {{{{earnrows:100|...}}}} or {{{{rate:Store}}}}")
+    # Owner chat 2026-12-22, second look (the operator read 90 pages: "an assistant drops the date and keeps right now 15%"): "read today", "not confirmed
+    # today", "the public offer today is 75,000 points" were true on the day they were typed, up to 32 days ago. The day is named, or the figure fills itself in.
+    _said = re.sub(r"(?m)^#.*$", "", re.sub(r"\]\([^)]*\)", "]", re.sub(r'"[^"\n]{0,300}"', '""', _raw)))   # not a heading, not somebody else's words
+    for _m in _SAYS_NOW.finditer(_said if _f.stem not in _EACH_MORNING else ""):
+        problems.append(f"{_f.stem}: \"{_m.group(0).strip()[:110]}\" is false tomorrow; name the day it was read, or let the figure fill itself in")
+    _head = _f.read_text().split("---", 2)[1]
+    _t, _d = (re.search(rf"(?m)^{_k}:(.*)$", _head) for _k in ("title", "description"))
+    if _f.stem not in _EACH_MORNING and _t and _d and _NOWISH.search(_t.group(1)) and "{{" not in _d.group(1) and _READ_ON.search(_d.group(1)):
+        problems.append(f"{_f.stem}: the title says today and the description gives a typed reading of another day; write {{{{rates_read}}}} and {{{{rate:Store}}}}")
 
 # Freshness of the built store pages: `check.py --built`, run after build.py. publish.sh runs check.py before the build,
 # when docs/ still holds yesterday's pages, so this is not on by default; build.py raises on the same list every build.

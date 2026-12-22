@@ -16,6 +16,7 @@ What counts as stale, in the order it is listed:
   2. SAYS TODAY  the title says today, right now, this week or tonight and the page was last checked over 2 days ago.
                  Also (2026-12-22): a typed percentage in the text is called today's and the page was last checked over a day ago (two gift
                  pages still said "at 10% (Dyson or iRobot today)" two weeks later). Fix: {{rate:Store}}, or the date it was read.
+                 Also: a question about today, or a sentence that says today, beside a typed day more than two days old (asks_today, day_beside_now).
   2b. DAY OVER   a sentence still announces a day that has passed: a reminder for it, "this page is read again until ...", or "Black Friday is
                  November 27" (added 2026-12-22, after a helper found calendar reminders for December 14 and 19 still on offer).
                  Fix: say what was read on that day (build.py RATE_HIST has it) and drop the reminder.
@@ -54,6 +55,29 @@ _FEAST = r"(?:Black Friday|Cyber Monday|Green Monday|Free Shipping Day|Super Sat
 AHEAD = [re.compile(x, re.I) for x in (rf"\bremind me (?:on|before)[^.\n]{{0,60}}?\b{_DAY}",
                                        rf"\b(?:is|are) (?:re-?read|read again|checked again)[^.\n]{{0,40}}?\b(?:until|before|through) {_DAY}",
                                        rf"\b{_FEAST}(?: 20\d\d)? (?:is|falls on|is listed for|is today,?)(?: \w+day,)? {_DAY}")]
+
+
+_ENDS = re.compile(rf"\b(?:through|until|till|ends(?: on)?|expires(?: on)?|valid to) {_DAY}\b(?!\d)", re.I)
+_RUNS = re.compile(r"\b(?:lists?|runs?|running|valid|offers?|gives?|pays?|takes?|recommends?|earns?|open|lasts?|continues?|available)\b", re.I)
+_RAN = re.compile(r"\b(?:ran|was|were|ended|over|lasted|had|gave|showed|said|closed|listed|stood|paid|passed|did|earned|asked|offered|read|carried|recommended|counted|still count)\b", re.I)
+
+
+def still_running(text, today):
+    """The first sentence that tells an offer as running although its own last day has passed, or "" (owner chat 2026-12-22: a page listed
+    transfer bonuses "now" that had ended on December 1 and 3). A sentence with a word of the past in it is a record and is left alone."""
+    for line in re.sub(r"\]\([^)]*\)", "]", text).split("\n"):
+        for s in re.split(r"(?<=[.!?]) (?=[A-Z\"*\[])", line):
+            if not _RUNS.search(s) or _RAN.search(s):
+                continue
+            for m in _ENDS.finditer(s):
+                try:
+                    days = [date(y, _MON.index(m.group(1).capitalize()) + 1, int(m.group(2))) for y in ([int(m.group(3))] if m.group(3) else [today.year - 1, today.year, today.year + 1])]
+                except ValueError:
+                    continue
+                d = min(days, key=lambda x: abs((x - today).days))
+                if d < today and (today - d).days < 200:
+                    return "still told as running: " + re.sub(r"\s+", " ", s).strip()[:110]
+    return ""
 
 
 def day_over(text, today):
@@ -146,6 +170,27 @@ def asks_today(text, today):
     return ""
 
 
+def day_beside_now(text, today):
+    """A sentence that says today, right now or this week and names a day more than two days old, or "" (owner chat 2026-12-22, the operator's point: an
+    assistant drops the date and keeps "right now 15%"). Somebody else's words, a link's name and a line that only points to today's list do not count."""
+    body = re.sub(r'"[^"\n]{0,300}"', '""', re.sub(r"\[[^\]]*\]\([^)]*\)", "[]", text.split("---", 2)[-1].split("## Sources")[0]))
+    for line in body.split("\n"):
+        for c in (line.split("|") if line.startswith("|") else re.split(r"(?<=[.!?]) |; ", line)):
+            c = c.replace("National Today", "")   # a calendar site's name
+            if "{{" in c or "[]" in c or "not confirmed for today" in c or not re.search(r"\b(today|right now|currently|this week|tonight|this morning)\b", c, re.I):
+                continue
+            days = []
+            for d in re.finditer(r"\b(" + "|".join(_MON) + r") (\d{1,2})\b(?:, (20\d\d))?", c):
+                for y in ([int(d.group(3))] if d.group(3) else [today.year - 1, today.year]):
+                    try:
+                        days.append(date(y, _MON.index(d.group(1)) + 1, int(d.group(2))))
+                    except ValueError:
+                        pass
+            if days and (today - max(days)).days > 2:
+                return c.strip()[:120]
+    return ""
+
+
 def dated_by_itself(path):
     """True when the page's title, description or opening takes today's reading through a token (build.py live_tokens)."""
     head = path.read_text()[:2500]
@@ -191,8 +236,9 @@ def main():
                   and pg["slug"] not in getattr(b, "HOLIDAY_SLUGS", ())   # an event that is over is history, not re-read
                   and not dated_by_itself(ROOT / "content" / f"{pg['slug']}.md"))
         text = (ROOT / "content" / f"{pg['slug']}.md").read_text()
-        over, typed, asked = day_over(text, today), typed_today(text) if age > 1 else "", asks_today(text, today)
-        kind = ("WRONG NOW" if title_wrong else "SAYS TODAY" if says_today or typed or asked else "DAY OVER" if over else "EARNER" if earner else "OLD NUMBER" if desc_wrong
+        over, typed, asked = day_over(text, today) or still_running(text, today), typed_today(text) if age > 1 else "", asks_today(text, today)
+        beside = day_beside_now(text, today) if pg["slug"] not in getattr(b, "HOLIDAY_SLUGS", ()) else ""   # an event's own record keeps its words
+        kind = ("WRONG NOW" if title_wrong else "SAYS TODAY" if says_today or typed or asked or beside else "DAY OVER" if over else "EARNER" if earner else "OLD NUMBER" if desc_wrong
                 else "OLD" if age > 14 else "")
         if kind:
             why = "; ".join(f"{s} says {v:g}%, reading {r}" for s, v, r in (title_wrong or desc_wrong)[:4])
@@ -200,6 +246,8 @@ def main():
                 why = f'a typed rate is called today\'s: "{typed}"'
             elif kind == "SAYS TODAY" and asked:
                 why = f'asks about today, answers with an older day: "{asked}"'
+            elif kind == "SAYS TODAY" and beside:
+                why = f'says today beside an older day: "{beside}"'
             if kind == "DAY OVER":
                 why = f'still says "{over}"'
             if kind == "EARNER":

@@ -336,6 +336,7 @@ def _three_ways(c, r, BASE):
     if c["key"] != "rakuten":
         return "", ""
     rd, sd, td = _long(r["date"]), _long(THREE_WAYS_READ), _long(THREE_WAYS_TERMS)
+    od = next_terms.others_read()   # owner chat 2026-12-22: redate_bonus.py reads both amounts every morning, yet this table said December 6
     bonus = r["bonus_as_stated"].strip()
     rows = [("Bonus shown", bonus, "$50", "$10 (on the Best Buy store page)"),
             ("What a new member must do", f"Join through the link, then make qualifying purchases that total at least {next_terms.asks()[0]}",
@@ -346,9 +347,9 @@ def _three_ways(c, r, BASE):
             ("Browser extension needed", "No", "Yes", "No")]
     heads = ("", "Through a member's referral link", "Rakuten's own $50 page (rakuten.com/50)", "Rakuten's store pages, no referral")
     e = lambda x: html.escape(x, quote=False)
-    h = (f'<h2>Three ways to get a Rakuten sign-up bonus, read on {sd}</h2>'
-         f'<p>The referral column is Rakuten\'s refer-a-friend page as read on {rd}. Rakuten\'s page at rakuten.com/50 and its '
-         f'Best Buy store page as a non-member sees it ("Get Up to 6% Cash Back, coupons, and a $10 bonus today") were opened on {sd}.</p>'
+    h = (f'<h2>Three ways to get a Rakuten sign-up bonus, read on {od}</h2>'
+         f'<p>The referral column is Rakuten\'s refer-a-friend page as read on {rd}. The $50 for three purchases at rakuten.com/50 and the $10 on '
+         f'Rakuten\'s Best Buy store page, as a non-member sees it, were read again on {od}; that rakuten.com/50 also asks for the browser extension was read on {sd}.</p>'
          f'<div class="tablewrap"><table><thead><tr>' + "".join(f"<th>{e(x)}</th>" for x in heads) + '</tr></thead><tbody>'
          + "".join("<tr>" + "".join(f"<td>{e(x)}</td>" for x in row) + "</tr>" for row in rows) + '</tbody></table></div>'
          f'<p>Rakuten\'s terms for its own $50 offer, read on {td}, say it is "Not combinable with other offers including the '
@@ -357,7 +358,7 @@ def _three_ways(c, r, BASE):
          f'in any number of orders within 90 days and no browser extension; rakuten.com/50 needs at least $75 across three '
          f'orders within 30 days and the extension. Full comparison: <a href="{BASE}rakuten-sign-up-bonus-december-2026/">the '
          f'Rakuten sign-up bonus in {next_terms.month_of("rakuten-sign-up-bonus-december-2026")}</a>.</p>')
-    m = ("\n".join([f"## Three ways to get a Rakuten sign-up bonus, read on {sd}", "",
+    m = ("\n".join([f"## Three ways to get a Rakuten sign-up bonus, read on {od}", "",
                     "| " + " | ".join(heads) + " |", "|---|---|---|---|"] + ["| " + " | ".join(row) + " |" for row in rows])
          + f'\n\nRakuten\'s terms for its own $50 offer, read on {td}: "Not combinable with other offers including the Referral Sign Up Bonus".'
          + "\n\nWhich route asks least for the same $50: the referral link ($50 in any number of orders within 90 days, no extension).\n\n")
