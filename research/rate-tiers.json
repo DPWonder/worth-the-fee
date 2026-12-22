@@ -1,0 +1,1481 @@
+{
+"befrugal": {
+"Ace Hardware": {
+"day": "2026-12-22",
+"tiers": [
+[
+"4.5%",
+[
+"Heaters & Winter Goods"
+]
+],
+[
+"9%",
+[
+"Other"
+]
+]
+]
+},
+"Best Buy": {
+"day": "2026-12-22",
+"not": [
+"All Music",
+"All Prepaid Cell Phones",
+"Apple",
+"Appliance Parts & Accessories, Car Installation Parts & Accessories",
+"BBFB",
+"Computer Cards & Components",
+"Consoles",
+"Desktop & All-in-One Computers",
+"Gaming",
+"Gaming Desktops",
+"Gaming Laptops",
+"Geek Squad",
+"Geek Squad Warranties",
+"Gift Cards",
+"Handheld Gaming",
+"Laptops",
+"Movie & TV Collectibles",
+"Music, Movies & TV Shows",
+"Nintendo Switch Digital, Nintendo Switch 2 Digital Games, PS4 Digital, PS5 Digital, Xbox One Digital, Xbox Series X|S Digital",
+"PC Digital, Software, Digital Music, Digital Gaming",
+"Physical Video Games",
+"Pokemon Cards",
+"Prepaid, Mobile Plans, Mobile Broadband",
+"Refurbished Goods",
+"Services",
+"Special Order Items",
+"Subscriptions",
+"TV & Internet Service Providers",
+"Unlocked Cell Phones",
+"Video Game Collectibles",
+"Video Game Hardware"
+],
+"tiers": [
+[
+"15%",
+[
+"ASUS Snapdragon SKUs",
+"Sonos Headphones",
+"Sony Sound Bars"
+]
+],
+[
+"12%",
+[
+"Amazon Tablets",
+"Backbone Handheld Gaming",
+"Blink Home Security & Monitoring",
+"TCL Monitors"
+]
+],
+[
+"10%",
+[
+"JLab Headphones"
+]
+],
+[
+"8%",
+[
+"Dyson Small Appliances, Health, Wellness & Personal Care",
+"Lenovo Tablets",
+"Logitech PC Gaming Accessories",
+"Logitech Video Games"
+]
+],
+[
+"6%",
+[
+"Acer Mini PCs",
+"HP Printers",
+"reMarkable Tablets"
+]
+],
+[
+"4%",
+[
+"Corsair Home Computing Accessories",
+"HP Gaming Laptops",
+"HP Mini PCs",
+"Lenovo Mini PCs",
+"LG Major Appliances",
+"Midea Major Appliances",
+"Nikon Cameras, Camcorders & Drones",
+"Norelco Appliances",
+"Philips Appliances",
+"Polaroid Cameras, Camcorders & Drones",
+"Ring Home Security & Monitoring",
+"Shark | Ninja Brand Small Appliances, Health, Wellness & Personal Care",
+"Sonicare Appliances"
+]
+],
+[
+"2%",
+[
+"Dell Laptops",
+"LG Laptops",
+"Roku Flat-Screen TVs"
+]
+],
+[
+"1%",
+[
+"Other (Exclusions Apply. See Terms)"
+]
+]
+]
+},
+"Booking.com": {
+"day": "2026-12-22",
+"tiers": [
+[
+"7.33%",
+[
+"Attractions",
+"Accommodations",
+"Airport Taxis"
+]
+],
+[
+"6.96%",
+[
+"Cars Pay Local"
+]
+],
+[
+"11%",
+[
+"Cars Pay Now"
+]
+],
+[
+"$3.67",
+[
+"Flights"
+]
+]
+]
+},
+"CheapOair": {
+"day": "2026-12-22",
+"tiers": [
+[
+"$35",
+[
+"Vacation Packages"
+]
+],
+[
+"$10",
+[
+"Flights"
+]
+],
+[
+"$5",
+[
+"Flight Insurance",
+"Rental Car"
+]
+],
+[
+"$15",
+[
+"Hotel"
+]
+]
+]
+},
+"Dick's Sporting Goods": {
+"day": "2026-12-22",
+"tiers": [
+[
+"7%",
+[
+"Other"
+]
+],
+[
+"$157.50",
+[
+"New DICK'S Sporting Goods Customer: Paid ScoreCard+ Membership"
+]
+]
+]
+},
+"Disney+": {
+"day": "2026-12-22",
+"tiers": [
+[
+"$7.50",
+[
+"Disney+, Hulu, ESPN Unlimited Bundle, Disney+, Hulu Bundle Basic, Disney+, Hulu Bundle Premium, Disney+, Hulu, ESPN Bundle Premium, Disney+, Hulu, Max Bundle (No Ads), or Disney+, Hulu, Max Bundle (Wi"
+]
+],
+[
+"$5",
+[
+"Bundle Upgrade",
+"Disney+ Annual"
+]
+],
+[
+"$1",
+[
+"Disney+ Monthly"
+]
+],
+[
+"$15",
+[
+"Hulu Live TV - Paid Subscription"
+]
+]
+]
+},
+"Expedia": {
+"day": "2026-12-22",
+"tiers": [
+[
+"6%",
+[
+"Cruise"
+]
+],
+[
+"5%",
+[
+"Activities"
+]
+],
+[
+"4%",
+[
+"Hotel Or Vacation Rental"
+]
+],
+[
+"2%",
+[
+"Package Booking",
+"Car Rental"
+]
+],
+[
+"$2",
+[
+"Airfare"
+]
+]
+]
+},
+"EyeBuyDirect": {
+"day": "2026-12-22",
+"tiers": [
+[
+"17%",
+[
+"Other"
+]
+],
+[
+"5.66%",
+[
+"Smart Glasses / Electronics"
+]
+]
+]
+},
+"HP": {
+"day": "2026-12-22",
+"tiers": [
+[
+"2.66%",
+[
+"HP Home Laptops & Desktops"
+]
+],
+[
+"8%",
+[
+"Other"
+]
+]
+]
+},
+"Hotels.com": {
+"day": "2026-12-22",
+"tiers": [
+[
+"9%",
+[
+"Hotel Booking"
+]
+],
+[
+"3.37%",
+[
+"Rental Car"
+]
+]
+]
+},
+"IHG": {
+"day": "2026-12-22",
+"tiers": [
+[
+"6.75%",
+[
+"Atwell Suites",
+"Avid Hotels",
+"EVEN Hotels",
+"Garner"
+]
+],
+[
+"9%",
+[
+"Holiday Inn",
+"InterContinental Hotels Group",
+"InterContinental Hotels & Resorts"
+]
+]
+]
+},
+"Men's Wearhouse": {
+"day": "2026-12-22",
+"tiers": [
+[
+"6%",
+[
+"Clearance Items"
+]
+],
+[
+"10%",
+[
+"Other"
+]
+]
+]
+},
+"Oakley": {
+"day": "2026-12-22",
+"tiers": [
+[
+"5.81%",
+[
+"Electronics / Oakley Meta"
+]
+],
+[
+"16%",
+[
+"Other"
+]
+]
+]
+},
+"Orbitz": {
+"day": "2026-12-22",
+"tiers": [
+[
+"8%",
+[
+"Consumed Hotel Booking without Promo Code"
+]
+],
+[
+"10%",
+[
+"Consumed Activities"
+]
+],
+[
+"6%",
+[
+"Consumed Package (Flight Package, Hotel Package, or Activity Package)"
+]
+],
+[
+"4%",
+[
+"Consumed Hotel Booking with Promo Code",
+"Consumed Package with Promo Code",
+"Consumed Rental Car Trip"
+]
+],
+[
+"$60.00",
+[
+"Consumed Cruise Booking (Per reservation)"
+]
+],
+[
+"$4.00",
+[
+"Consumed Flight Transaction (Per transaction not per ticket)"
+]
+]
+]
+},
+"Priceline": {
+"day": "2026-12-22",
+"tiers": [
+[
+"11%",
+[
+"Hotel",
+"Rental Car"
+]
+],
+[
+"5.5%",
+[
+"Cruise"
+]
+],
+[
+"7.33%",
+[
+"Flight Express Deal"
+]
+],
+[
+"$7.33",
+[
+"Flights (per order)"
+]
+]
+]
+},
+"Ray-Ban": {
+"day": "2026-12-22",
+"tiers": [
+[
+"16%",
+[
+"Other"
+]
+],
+[
+"5.81%",
+[
+"Electronics"
+]
+]
+]
+},
+"Stitch Fix": {
+"day": "2026-12-22",
+"tiers": [
+[
+"$25",
+[
+"NewStitch Fix Customer Fix of $50+ Scheduled"
+]
+],
+[
+"4%",
+[
+"New Stitch Fix Customer Regular Checkout"
+]
+]
+]
+},
+"Sunglass Hut": {
+"day": "2026-12-22",
+"tiers": [
+[
+"5.81%",
+[
+"Electronics"
+]
+],
+[
+"16%",
+[
+"Other"
+]
+]
+]
+},
+"Thrive Market": {
+"day": "2026-12-22",
+"tiers": [
+[
+"$10",
+[
+"Membership Plan - 1 Year"
+]
+],
+[
+"$2",
+[
+"Membership Plan - 1 Month"
+]
+]
+]
+},
+"Travelocity": {
+"day": "2026-12-22",
+"tiers": [
+[
+"3%",
+[
+"Activity"
+]
+],
+[
+"2.4%",
+[
+"Hotels Stay without Coupon Code"
+]
+],
+[
+"1.8%",
+[
+"Vacation Package without Coupon Code"
+]
+],
+[
+"1.2%",
+[
+"Hotel Stay with Coupon Code",
+"Vacation Package with Coupon Code",
+"Rental Car"
+]
+],
+[
+"$1.20",
+[
+"Airline Tickets"
+]
+],
+[
+"$18.00",
+[
+"Cruise Trip"
+]
+]
+]
+},
+"Trip.com": {
+"day": "2026-12-22",
+"tiers": [
+[
+"12%",
+[
+"Hotel"
+]
+],
+[
+"9.42%",
+[
+"Tours & Activities"
+]
+],
+[
+"8.57%",
+[
+"Airport Transfer",
+"Car Rental"
+]
+],
+[
+"6.85%",
+[
+"Cruise"
+]
+],
+[
+"4.28%",
+[
+"Tickets Booking",
+"Bundle Booking"
+]
+],
+[
+"3.42%",
+[
+"Train",
+"Flight"
+]
+],
+[
+"$0.86",
+[
+"China Domestic Flight"
+]
+]
+]
+},
+"Verizon": {
+"day": "2026-12-22",
+"tiers": [
+[
+"$150",
+[
+"VerizonONE (New Mobile + Home Activation)"
+]
+],
+[
+"$75",
+[
+"New Service Contracts"
+]
+],
+[
+"$30",
+[
+"Additional Phone Lines"
+]
+]
+]
+}
+},
+"rakuten": {
+"AT&T": {
+"day": "2026-12-22",
+"tiers": [
+[
+"$110",
+[
+"AIA",
+"AT&T Fiber Internet"
+]
+],
+[
+"$5",
+[
+"AT&T Copper Internet"
+]
+]
+]
+},
+"Ace Hardware": {
+"day": "2026-12-22",
+"tiers": [
+[
+"6%",
+[
+"All Other Items"
+]
+],
+[
+"3%",
+[
+"Snow Equipment"
+]
+]
+]
+},
+"Adidas": {
+"day": "2026-12-22",
+"tiers": [
+[
+"4%",
+[
+"All Other Non-Excluded Items"
+]
+],
+[
+"2%",
+[
+"Samba, Gazelle, Spezial, EVO SL"
+]
+]
+]
+},
+"Best Buy": {
+"day": "2026-12-22",
+"tiers": [
+[
+"9%",
+[
+"HP Printers"
+]
+],
+[
+"8%",
+[
+"Amazon Tablets",
+"Backbone Labs Handheld Gaming"
+]
+],
+[
+"7.5%",
+[
+"Sonos Headphones",
+"Lenovo Googlebooks",
+"Select ASUS Computing Products Powered by Snapdragon",
+"Select Sony Video and Projectors",
+"Sony Sound Bars"
+]
+],
+[
+"6%",
+[
+"Blink Home Security and Video",
+"Corsair Computer Cards & Components",
+"Epson EcoTank Printers",
+"HP Mini PCs",
+"JLab Headphones",
+"Lenovo Mini PCs",
+"Logitech Video Games",
+"Sandisk Computer Cards & Components",
+"TCL Home Computing Products",
+"WD Home Computing Products",
+"Western Digital Home Computing Products"
+]
+],
+[
+"5%",
+[
+"Acer Mini PCs",
+"Corsair Computer Accessories & Peripherals",
+"Dyson Health, Wellness & Personal Care",
+"GE Profile Countertop Ice Makers",
+"Select Lenovo Laptops",
+"reMarkable Tablets"
+]
+],
+[
+"4%",
+[
+"LG Appliances",
+"Lenovo Tablets",
+"Norelco Small and Major Appliances",
+"Philips Small and Major Appliances",
+"Polaroid Camcorders & Drones",
+"Sonicare Small and Major Appliances"
+]
+],
+[
+"3%",
+[
+"Best Buy Essentials",
+"Computer Accessories, Tablet Accessories, and Monitors",
+"Dyson Appliances",
+"Frigidaire Appliances",
+"HP Laser Printers",
+"Insignia Products",
+"Rocketfish Accessories",
+"Sonos Home Audio & Speakers"
+]
+],
+[
+"2.5%",
+[
+"JBL Cove Speakers"
+]
+],
+[
+"2%",
+[
+"Acer Laptops",
+"De'longhi Appliances",
+"Dell & Alienware Gaming Laptops",
+"Electrolux Appliances",
+"Energizer Cell Phone Chargers & Cables",
+"Epson Projectors & Screens",
+"LG Home Audio & Speakers",
+"LG Laptops",
+"LG TVs",
+"Laptops Powered by Snapdragon",
+"Lenovo Gaming Laptops",
+"Lexar Memory Cards",
+"Meta Glasses",
+"Ninja Appliances",
+"Ninja Health, Wellness, & Fitness",
+"Oakley Meta Glasses",
+"Ray-Ban Meta Glasses",
+"Roborock Appliances",
+"Roku Brand TVs",
+"Select Google Smartwatches & Headphones",
+"Select TVs",
+"Shark Appliances",
+"Shark Health, Wellness, & Fitness",
+"Sony Headphones",
+"Steel Series PC Gaming & Video Game Accessories"
+]
+],
+[
+"1.5%",
+[
+"Asus PC Gaming Accessories",
+"DJI Camcorders & Drones",
+"GE & GE Profile Appliances",
+"HyperX PC Gaming Accessories",
+"IBUYPOWER brand",
+"Ring Home Security & Monitoring",
+"Sony TVs"
+]
+],
+[
+"1%",
+[
+"All Other Cell Phones (Excluding iPhones)",
+"All Other Non-Excluded Items",
+"Appliances",
+"Audio",
+"Cameras, Camcorders, & Drones",
+"Car Electronics & GPS",
+"Chromebooks",
+"Dell Laptops",
+"Electric Transportation",
+"Epson Printers",
+"Health, Wellness & Fitness",
+"Hisense TVs",
+"Home, Furniture & Office",
+"Insta360 Products",
+"Intel Laptops",
+"Nikon Camcorders & Drones",
+"Outdoor Living",
+"Samsung TVs",
+"Skullcandy Headphones",
+"Smart Home",
+"TV & Home Theater",
+"Therabody",
+"Toys, Games & Collectibles",
+"Video Games (excluding digital downloads)",
+"Wearable Technology"
+]
+]
+]
+},
+"Booking.com": {
+"day": "2026-12-22",
+"tiers": [
+[
+"8%",
+[
+"Accommodations"
+]
+],
+[
+"3%",
+[
+"Rental Cars Pre-Paid"
+]
+],
+[
+"2%",
+[
+"Airport Taxis",
+"Attractions",
+"Rental Cars Pay at Pickup"
+]
+],
+[
+"$1",
+[
+"Flights"
+]
+]
+]
+},
+"Brilliant Earth": {
+"day": "2026-12-22",
+"tiers": [
+[
+"5%",
+[
+"Purchases of $1 - $499"
+]
+],
+[
+"3%",
+[
+"Purchases of $500 - $999"
+]
+],
+[
+"2%",
+[
+"Purchases of $1,000 - $7,999"
+]
+],
+[
+"1%",
+[
+"Purchases of $8,000 - $19,999"
+]
+]
+]
+},
+"CB2": {
+"day": "2026-12-22",
+"tiers": [
+[
+"4%",
+[
+"All Other Non-Excluded Items"
+]
+],
+[
+"2%",
+[
+"Furniture"
+]
+]
+]
+},
+"Dick's Sporting Goods": {
+"day": "2026-12-22",
+"tiers": [
+[
+"2%",
+[
+"Dick's Sporting Goods Purchase"
+]
+],
+[
+"$20",
+[
+"ScoreCard+ Membership Enrollment"
+]
+]
+]
+},
+"Disney+": {
+"day": "2026-12-22",
+"tiers": [
+[
+"$15",
+[
+"Disney+, Hulu Bundle Premium"
+]
+],
+[
+"$9",
+[
+"Disney+, Hulu, ESPN Bundle Premium"
+]
+],
+[
+"$7.5",
+[
+"Disney+, Hulu Bundle Basic",
+"Disney+, Hulu, ESPN Unlimited Bundle",
+"Disney+, Hulu, Max Bundle (No Ads)",
+"Disney+, Hulu, Max Bundle (With Ads)"
+]
+],
+[
+"$6",
+[
+"Bundle Upgrade"
+]
+]
+]
+},
+"Expedia": {
+"day": "2026-12-22",
+"tiers": [
+[
+"3%",
+[
+"Cruises",
+"Hotels and Homes",
+"Things to Do"
+]
+],
+[
+"2%",
+[
+"Packages"
+]
+],
+[
+"1%",
+[
+"Cars"
+]
+],
+[
+"$1.25",
+[
+"Flights"
+]
+]
+]
+},
+"EyeBuyDirect": {
+"day": "2026-12-22",
+"tiers": [
+[
+"5%",
+[
+"All Other Non-Excluded Items"
+]
+],
+[
+"2%",
+[
+"Ray-Ban Meta AI Glasses"
+]
+]
+]
+},
+"Grubhub": {
+"day": "2026-12-22",
+"tiers": [
+[
+"4%",
+[
+"New Customers - First Purchase"
+]
+],
+[
+"1%",
+[
+"Existing Customers"
+]
+]
+]
+},
+"HP": {
+"day": "2026-12-22",
+"tiers": [
+[
+"3%",
+[
+"All Other Non-Excluded Items"
+]
+],
+[
+"1%",
+[
+"HP Home Desktops and Laptops"
+]
+]
+]
+},
+"Hotels.com": {
+"day": "2026-12-22",
+"tiers": [
+[
+"3%",
+[
+"Hotel Bookings"
+]
+],
+[
+"1%",
+[
+"Cars"
+]
+]
+]
+},
+"IHG": {
+"day": "2026-12-22",
+"tiers": [
+[
+"5%",
+[
+"Iberostar Beachfront Resorts"
+]
+],
+[
+"3%",
+[
+"Atwell Suites",
+"Candlewood Suites by IHG",
+"Crowne Plaza by IHG",
+"EVEN Hotels by IHG",
+"Garner Hotels",
+"Holiday Inn Express by IHG",
+"Holiday Inn by IHG",
+"Hotel Indigo by IHG",
+"InterContinental Hotels and Resorts by IHG",
+"Kimpton",
+"Regent",
+"Ruby",
+"Six Senses by IHG",
+"Staybridge Suites by IHG",
+"Vignette",
+"avid hotels by IHG",
+"voco"
+]
+]
+]
+},
+"LEGO": {
+"day": "2026-12-22",
+"tiers": [
+[
+"2.5%",
+[
+"All Other Non-Excluded Items"
+]
+],
+[
+"1.5%",
+[
+"Exclusives & Hard to Find Items"
+]
+]
+]
+},
+"Mattress Firm": {
+"day": "2026-12-22",
+"tiers": [
+[
+"4%",
+[
+"All Other Non-Excluded Items"
+]
+],
+[
+"3%",
+[
+"Tempur-Pedic, Sealy, Stearns & Foster and Purple"
+]
+]
+]
+},
+"Men's Wearhouse": {
+"day": "2026-12-22",
+"tiers": [
+[
+"2.5%",
+[
+"All Other Non-Excluded Items"
+]
+],
+[
+"2%",
+[
+"Clearance Items"
+]
+]
+]
+},
+"Oakley": {
+"day": "2026-12-22",
+"tiers": [
+[
+"4%",
+[
+"All Other Non-Excluded Items"
+]
+],
+[
+"2%",
+[
+"Meta Products"
+]
+]
+]
+},
+"Orbitz": {
+"day": "2026-12-22",
+"tiers": [
+[
+"3%",
+[
+"Hotels"
+]
+],
+[
+"2%",
+[
+"Activities",
+"Packages"
+]
+],
+[
+"1.5%",
+[
+"Car Rentals"
+]
+],
+[
+"$1",
+[
+"Flights"
+]
+]
+]
+},
+"Priceline": {
+"day": "2026-12-22",
+"tiers": [
+[
+"8%",
+[
+"All Other Hotels",
+"Express Deals Hotels"
+]
+],
+[
+"4%",
+[
+"All Other Rental Cars",
+"Express Deals Rental Cars"
+]
+],
+[
+"2%",
+[
+"Cruises"
+]
+],
+[
+"$2",
+[
+"Flights"
+]
+]
+]
+},
+"Ray-Ban": {
+"day": "2026-12-22",
+"tiers": [
+[
+"4%",
+[
+"All Other Non-Excluded Items"
+]
+],
+[
+"2%",
+[
+"Meta Glasses"
+]
+]
+]
+},
+"Samsung": {
+"day": "2026-12-22",
+"tiers": [
+[
+"3%",
+[
+"Home Appliances"
+]
+],
+[
+"2%",
+[
+"All Other Non-Excluded Items",
+"Mobile Phones",
+"Monitors",
+"Tablets & Laptops",
+"Wearables (Watches & Rings)"
+]
+],
+[
+"1%",
+[
+"Home Electronics (TVs)"
+]
+]
+]
+},
+"Shipt": {
+"day": "2026-12-22",
+"tiers": [
+[
+"5%",
+[
+"Membership"
+]
+],
+[
+"2%",
+[
+"First Order",
+"Order Delivered"
+]
+]
+]
+},
+"Staples": {
+"day": "2026-12-22",
+"tiers": [
+[
+"4%",
+[
+"All Other Non-Excluded Items"
+]
+],
+[
+"2%",
+[
+"Ink & Toner",
+"Tech"
+]
+]
+]
+},
+"Stitch Fix": {
+"day": "2026-12-22",
+"tiers": [
+[
+"2%",
+[
+"All Other Freestyle items"
+]
+],
+[
+"$7.5",
+[
+"First Fix"
+]
+]
+]
+},
+"Sunglass Hut": {
+"day": "2026-12-22",
+"tiers": [
+[
+"8%",
+[
+"All Other Non-Excluded Items"
+]
+],
+[
+"4%",
+[
+"Meta Products"
+]
+]
+]
+},
+"Thrive Market": {
+"day": "2026-12-22",
+"tiers": [
+[
+"$7.5",
+[
+"Annual Subscription Purchase"
+]
+],
+[
+"$2.5",
+[
+"Monthly Subscription Purchase"
+]
+]
+]
+},
+"Ticketmaster": {
+"day": "2026-12-22",
+"tiers": [
+[
+"3%",
+[
+"Resale Ticket Purchase"
+]
+],
+[
+"1%",
+[
+"Ticket Purchase"
+]
+]
+]
+},
+"Travelocity": {
+"day": "2026-12-22",
+"tiers": [
+[
+"3%",
+[
+"Hotels"
+]
+],
+[
+"2.5%",
+[
+"Activities"
+]
+],
+[
+"2%",
+[
+"Vacation Packages"
+]
+],
+[
+"1.5%",
+[
+"Car Rentals"
+]
+],
+[
+"$1",
+[
+"Flights"
+]
+]
+]
+},
+"Trip.com": {
+"day": "2026-12-22",
+"tiers": [
+[
+"5%",
+[
+"Car Rentals"
+]
+],
+[
+"3%",
+[
+"Hotels"
+]
+],
+[
+"2.5%",
+[
+"Airport Transfer",
+"Tours & Activities"
+]
+],
+[
+"2%",
+[
+"Cruise"
+]
+],
+[
+"1%",
+[
+"Flights",
+"Trains"
+]
+]
+]
+},
+"Woot": {
+"day": "2026-12-22",
+"tiers": [
+[
+"6%",
+[
+"Shirt Woot!"
+]
+],
+[
+"2%",
+[
+"All Other Non-Excluded Items"
+]
+],
+[
+"1%",
+[
+"Computers and Electronics",
+"Video Games"
+]
+]
+]
+}
+}
+}

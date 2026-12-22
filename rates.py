@@ -12,6 +12,8 @@ import urllib.error
 import urllib.request
 from pathlib import Path
 
+import tiers
+
 ROOT = Path(__file__).parent
 # Owner 2026-12-18: read like a careful visitor, one page at a time, and never work around a refusal. Three refusals
 # in a row (HTTP 401/403/429 or a block page) write this file; while it exists nothing reads rakuten.com, here, in the
@@ -255,6 +257,7 @@ def fetch(store):
         return None
     _refused = 0
     _keep_terms(name, head)
+    tiers.see("rakuten", name, head)   # which kinds of item earn the "up to" rate, from the page just opened (owner 2026-12-22)
     # 2026-12-18: Rakuten's store-page title became the generic "Rakuten: Shop. Get Cash Back. Repeat.";
     # the store's headline rate is now in the page data, once per page, as the store's own tile.
     if not re.search(r"Cash Back|Coupons Only", title, re.I) or title.startswith("Rakuten:"):
@@ -342,6 +345,7 @@ def read(argv):
         w = csv.DictWriter(f, fieldnames=["date", "store", "rate"])
         w.writeheader()
         w.writerows(hist)
+    tiers.save(today)
     # The clock time of each day's reading (Pacific), so pages can say when the rates were read, not only the day.
     times = json.loads(TIMES.read_text()) if TIMES.exists() else {}
     now = datetime.datetime.now()
