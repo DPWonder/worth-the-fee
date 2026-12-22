@@ -8,11 +8,14 @@ build.py calls one thing here and nothing else:
    same readings the page's first sentence uses (store_reading, STORE_HISTORY, bf_reading). Amex points are shown only
    where the page already carries build.py's amex_clause wording, with that clause's one conversion (1 point per cent of
    cash back). With JavaScript off the block shows a worked example for $100 written here.
+   Since 2026-12-22 it also says what the same order brings somebody who is new, on each site with its new-member bonus, and
+   carries the join button of the site that brings more for the amount typed (NEW_ON below).
 2. /rakuten-payout-dates.ics: Rakuten's payment dates as a calendar file, taken only from the table in the content page
    about when Rakuten pays, with one plain link to it under that page's table. If the page no longer lists fixed dates
    the file and the link are left out.
 
-No referral link, no cookie and no outside request is added by any of it."""
+No cookie and no outside request is added by any of it."""
+import csv
 import hashlib
 import html
 import re
@@ -44,6 +47,105 @@ def _b():
 
 # ---- 1. The order calculator on store pages ----
 
+# Owner 2026-12-22, idea of the conversion specialist (its own words: "the calculator leaves the newcomer's $50 out"): for a $100 order at Macy's it said $4 at Rakuten
+# and $8 at BeFrugal, and somebody new to both gets $54 and $8. The bonus and what it asks for come from the day's reading (build.py _bonus, _ASKS, _DAYS); no reading or
+# no open offer, no line. Not at travel sites: a stay or rental is confirmed after the trip, and the terms do not say whether one confirmed after the 90 days still
+# counts; nor at NOT_FIRST. NO_BF_BONUS: BeFrugal's own $10 leaves these stores out. Pages held for a test get it on the day build.py TIP_FROM names, with the tip and the store answer. Undo: NEW_ON = False.
+NEW_ON = True
+NOT_FIRST = {"StubHub", "TurboTax", "Casper",   # their terms: cash back after the event, after the return is filed, after the 100-night trial (read 2026-12-02 and 12-08)
+             "Apple"}   # and what most people buy there (iPhone, iPad, Mac, Apple Watch, AirPods) earns nothing
+ONCE = {"NordVPN", "Norton", "Blue Apron", "McAfee"}   # Rakuten's terms: one per member, or the first enrollment only, so "the next ones at BeFrugal" would be no advice
+# above these amounts Rakuten's terms pay nothing or name no cash back: the result line says that in place of Rakuten's sum, and Rakuten's button stays away
+LIMIT = {"Temu": (250, "Rakuten's terms name a cart of up to $250 at Temu. Above that, neither the cash back nor the bonus is confirmed."),
+         "Skechers": (500, "An order over $500 earns nothing at Skechers through Rakuten, and what earns nothing does not bring the bonus either."),
+         "1-800-Flowers": (899.99, "An order of $900 or more earns nothing at 1-800-Flowers through Rakuten, and what earns nothing does not bring the bonus either.")}
+NO_BF_BONUS = {"Instacart", "NordVPN", "Norton"}   # of our stores, those on befrugal.com/bonus-exclusions/ (110 names, read 2026-12-22; again once a month, RUNBOOK "The buttons")
+BF_PLUS, BF_FROM = 10, 10   # BeFrugal: $10 once $10 of cash back is earned (its own terms, read each morning into links.json; checked in _new)
+
+
+def _new(b, slug, store):
+    """{"bonus": 50, "asks": 50, "days": "90 days", "by": "December 31, 2026", "rk"/"bf": the two buttons' words} or None when the line has to stay away."""
+    if not NEW_ON or b.TIP_FROM.get(slug, "") > date.today().isoformat() or store in b.NEVER_FOR_BONUS or store in NOT_FIRST or _kind(store) in ("travel", ""):
+        return None
+    amt, asks = b._bonus("rakuten", r"\$(\d+) bonus after you join"), re.search(r"\$(\d+)", b._ASKS or "")
+    iso, by, _, over = b.bonus_last_day()
+    if not amt or not asks or over or iso < date.today().isoformat():
+        return None
+    bf = "befrugal" in b.LINKS and re.search(r"\$10\b", b.LINKS["befrugal"].get("offer", ""))
+    return {"bonus": int(amt), "asks": int(asks.group(1)), "days": b._DAYS, "by": by, "rk": b.LINKS["rakuten"]["button"],
+            "bf": b.LINKS["befrugal"]["button"] if bf else "", "bfno": store in NO_BF_BONUS, "store": store, "once": store in ONCE, "note": b.earns_nothing(store)}
+
+
+_KIND = {}
+
+
+def _kind(store):
+    """The store's category in research/store-categories.csv; "" when the file does not know it, and then no sum is given."""
+    if not _KIND:
+        with (ROOT / "research" / "store-categories.csv").open() as fh:
+            _KIND.update({r["store"]: r["category"] for r in csv.DictReader(fh)})
+    return _KIND.get(store, "")
+
+
+def _first(amount, rate, plus, needs):
+    """(cents a new member's first order brings, whether the bonus is in it): plus dollars once `needs(cents)` holds."""
+    c = _cents(amount, rate[0])
+    return (c + plus * 100, True) if needs(c) else (c, False)
+
+
+def _usd(amount):
+    return f"${amount:,.2f}".removesuffix(".00")
+
+
+def not_html(store, note, more=""):
+    """What earns nothing at the store, under the sums."""
+    return f'<p class="ocnot">At {html.escape(store)}, {html.escape(note)}.{more}</p>' if note else ""
+
+
+def new_html(amount, rk, bf, new, base):
+    """What the same order brings somebody new, what to do with it, and the join button of the site that brings more. tools.js (fresh) writes the same for the
+    amount typed; research/private/calc_same.py compares the two. The words are the conversion specialist's, 2026-12-22 ("First order at Rakuten, the next ones at BeFrugal")."""
+    e = html.escape
+    both = bool(bf and new["bf"])
+    c = _cents(amount, rk[0])
+    r, rin = _first(amount, rk, new["bonus"], lambda x: x > 0 and amount >= new["asks"])
+    d = _cents(amount, bf[0]) if both else 0
+    s, sin = _first(amount, bf, BF_PLUS, lambda x: x >= BF_FROM * 100 and not new["bfno"]) if both else (0, False)
+    up, bup = "up to " if rk[1] else "", "up to " if both and bf[1] else ""
+    win = both and rin and s > r   # under the amount the bonus asks for, the bonus is still ahead
+    show = {"rk": not (win and not bf[1]), "bf": win}   # an "up to" sum above Rakuten's: both buttons, the reader knows what is in the basket
+    if not both:
+        do = ""
+    elif win:
+        do = " At this size BeFrugal can bring more."
+    elif new["once"]:
+        do = " Rakuten can bring more on this order." if rin else ""
+    elif bf[0] <= rk[0]:
+        do = " Rakuten first: its headline rate here is at least as high, and its bonus is bigger."
+    elif bf[1]:
+        do = (" First order at Rakuten." if rin else f" The first ${new['asks']} at Rakuten.") + " BeFrugal's top rate here is higher, so compare before the next one."
+    else:
+        do = (" First order at Rakuten, the next ones" if rin else f" The first ${new['asks']} at Rakuten, the orders after that") + " at BeFrugal while its rate is higher."
+    at = "at Rakuten" if both else "there"
+    row = f"<strong>{up}{_money(r)}</strong> {at}" + (f" ({up}{_money(c)} and its ${new['bonus']} new-member bonus)" if rin else
+          f", and its ${new['bonus']} new-member bonus once your orders through Rakuten reach ${new['asks']} within {new['days']}")
+    if both:
+        row += (" or " if rin else "; or ") + f"<strong>{bup}{_money(s)}</strong> at BeFrugal" + (
+            f" ({bup}{_money(d)} and its ${BF_PLUS} bonus)" if sin else f", whose ${BF_PLUS} bonus does not count orders at {e(new['store'])}" if new["bfno"] else
+            f", which adds ${BF_PLUS} once you have earned ${BF_FROM} there")
+    btn = lambda k, key, words: (f'<a class="btn small" rel="sponsored nofollow" data-go="{key}" data-pos="calc" data-side="{k}" href="{base}go/{key}/"'
+                                 + ("" if show[k] else " hidden") + f'>{e(words)}</a>')
+    line = f'<strong>New to {"both sites" if both else "Rakuten"}?{do}</strong> If every item earns cash back, this {_usd(amount)} order brings {row}.'
+    hide = ""
+    if new["store"] in LIMIT and amount > LIMIT[new["store"]][0]:   # the result line has said it already
+        line, hide, show = "", " hidden", {"rk": False, "bf": both}
+    return (f'<p class="ocnew" id="oc-new"{hide}>{line}</p>' + not_html(new["store"], new["note"], " What earns nothing does not bring the bonus either.") +
+            f'<p class="occta">{btn("rk", "rakuten", new["rk"])}{btn("bf", "befrugal", new["bf"]) if both else ""}'
+            f'<span class="fine">Referral link: we earn if you sign up. Rakuten\'s ${new["bonus"]} is for people who join through a member\'s link by {e(new["by"])} and spend ${new["asks"]} '
+            f'within {new["days"]} on items that earn cash back and are kept. Open the store from {"the site you joined" if both else "Rakuten"}. '
+            f'The money comes weeks or months later, not at checkout.</span></p>')
+
+
 def _rate(reading):
     """'10%' -> (10.0, False), 'Up to 8%' -> (8.0, True); None for "None", a dollar amount, 0% or no reading."""
     m = PCT.fullmatch(reading or "")
@@ -67,13 +169,14 @@ def result_html(store, amount, rk, bf, amex):
     n, upto = rk
     up = "up to " if upto else ""
     c = _cents(amount, n)
-    out = (f"A ${amount:,} order at {e(store)}: <strong>{up}{_money(c)}</strong> cash back at Rakuten's headline rate of "
+    over = store in LIMIT and amount > LIMIT[store][0]
+    out = (f"<strong>{e(LIMIT[store][1])}</strong>" if over else f"A ${amount:,} order at {e(store)}: <strong>{up}{_money(c)}</strong> cash back at Rakuten's headline rate of "
            f"{up}{n:g}%")
-    if amex:
+    if amex and not over:
         # 1 Membership Rewards point per cent of cash back: the conversion amex_clause in build.py is built on
         out += (f", or <strong>{up}{c:,}</strong> Membership Rewards point{'' if c == 1 else 's'} if your Rakuten account "
                 f"is set to Amex points")
-    out += "."
+    out += "" if over else "."
     if bf:
         m, bupto = bf
         bup = "up to " if bupto else ""
@@ -81,8 +184,8 @@ def result_html(store, amount, rk, bf, amex):
     return out
 
 
-def calc_html(store, reading, day, bf_reading, amex):
-    """The block for one store page, or '' when the Rakuten reading is not a percentage."""
+def calc_html(store, reading, day, bf_reading, amex, new=None, note=""):
+    """The block for one store page, or '' when the Rakuten reading is not a percentage. note: what earns nothing there, for the stores of NOT_FIRST, which get no new-member line."""
     rk, bf = _rate(reading), _rate(bf_reading)
     if not rk:
         return ""
@@ -93,6 +196,11 @@ def calc_html(store, reading, day, bf_reading, amex):
         data += " data-amex"
     if bf:
         data += f' data-bf="{bf[0]:g}"' + (" data-bf-upto" if bf[1] else "")
+    if new:
+        data += f' data-plus="{new["bonus"]}" data-asks="{new["asks"]}" data-days="{e(new["days"])}"' + (f' data-bfplus="{BF_PLUS}" data-bffrom="{BF_FROM}"' + (" data-bfno" if new["bfno"] else "") if bf and new["bf"] else "")
+        data += " data-once" if new["once"] else ""
+    if store in LIMIT:
+        data += f' data-limit="{LIMIT[store][0]:g}" data-over="{e(LIMIT[store][1])}"'
     quick = "".join(f'<button type="button" data-v="{v}" aria-pressed="{"true" if v == 100 else "false"}">${v}</button>'
                     for v in QUICK)
     read = (f"Headline rates read {long} from each site's public page for {e(store)}." if bf
@@ -101,11 +209,12 @@ def calc_html(store, reading, day, bf_reading, amex):
             if rk[1] or (bf and bf[1]) else "")
     return (f'<div class="ordercalc"{data}>'
             f'<p class="ochead"><strong>What that is worth on your order</strong></p>'
-            f'<div class="ocrow" hidden><label for="oc-amt">Order amount, in dollars</label>'
+            f'<div class="ocrow" hidden><label for="oc-amt">What you pay for the items, without tax and shipping</label>'
             f'<span class="ocin"><span aria-hidden="true">$</span><input id="oc-amt" type="text" inputmode="decimal" '
             f'autocomplete="off" value="100" maxlength="9" aria-describedby="oc-res"></span>'
             f'<span class="ocquick" role="group" aria-label="Quick amounts">{quick}</span></div>'
             f'<p class="ocres" id="oc-res" role="status">{result_html(store, 100, rk, bf, amex)}</p>'
+            f'{new_html(100, rk, bf, new, _b().BASE) if new else not_html(store, note)}'
             f'<p class="fine">{read}{upto} A rate can change within a day, so the store\'s page on '
             f'{"each site" if bf else "Rakuten"} is the one that counts.</p></div>{_js_tag()}')
 
@@ -140,6 +249,9 @@ def _place(page, block):
     return page[:m.end()] + block + page[m.end():] if m else page
 
 
+NEXT_ONES = re.compile(r'(<p class="minicta nopay"><span>)(Referral link: we earn if you sign up\. [^<]*</span> <a class="btn small" rel="sponsored nofollow" data-go="befrugal")')
+
+
 def _calculators(b):
     n = 0
     for sl, store, reading, day in _store_pages(b):
@@ -152,7 +264,11 @@ def _calculators(b):
         clause = b.amex_clause(reading)
         answer = re.search(r'<div class="answer">.*?</div>', page, re.S)
         amex = bool(clause and answer and clause in html.unescape(answer.group(0)))
-        new = _place(page, calc_html(store, reading, day, b.bf_reading(store, day), amex))
+        offer = _new(b, sl, store)
+        note = b.earns_nothing(store) if NEW_ON and store in NOT_FIRST and b.TIP_FROM.get(sl, "") <= date.today().isoformat() else ""
+        new = _place(page, calc_html(store, reading, day, b.bf_reading(store, day), amex, offer, note))
+        if offer and new != page:   # the box right below leads with BeFrugal where its rate is higher: it says whom it is for, beside "First order at Rakuten"
+            new = NEXT_ONES.sub(r"\1<strong>Already use Rakuten? BeFrugal showed the higher headline rate here.</strong> \2", new, count=1)
         if new != page:
             f.write_text(new)
             n += 1

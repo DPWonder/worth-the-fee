@@ -2961,16 +2961,47 @@ def own_card_links():
     return n
 
 
+# Owner 2026-12-22, 10 AM, the conversion specialist's finding: of the 15 who had joined and never bought, Rakuten's list shows no order at all for 14. They lacked an order, not a
+# rule. So the tip names three everyday ones, each with the rate of the newest reading; a store that shows none that morning is passed over. Not on a page about one store.
+EVERYDAY = [("pet food", ("Petco", "PetSmart", "Chewy")), ("contact lenses", ("1-800 Contacts",)), ("makeup", ("Ulta", "Sephora")), ("vitamins", ("GNC", "iHerb")), ("clothes", ("Old Navy", "Gap"))]
+
+
+def everyday_orders(n=3):
+    """"10% at Petco (pet food), 4% at 1-800 Contacts (contact lenses) and 2% at Ulta (makeup)": firm percentages only, the store that pays most for each kind of goods."""
+    out = []
+    for what, stores in EVERYDAY:
+        paid = [(_pct(r), -i, s, r) for i, s in enumerate(stores) if re.fullmatch(r"[\d.]+%", r := RATE_HIST.get(s, {}).get(RATE_DAY, "")) and _pct(r)]
+        if paid:
+            _, _, s, r = max(paid)
+            out.append(f"{r} at {s} ({what})")
+    out = out[:n]
+    return ", ".join(out[:-1]) + " and " + out[-1] if len(out) > 1 else ""
+
+
 def first_order_tip():
     """What the first purchase has to be, straight under the first Rakuten join button of a page and under the button in the box at its end."""
     amt, days = _bonus("rakuten", r"\$(\d+) bonus after you join"), re.match(r"(\d+) days$", _DAYS)
     if not (TIP_ON and amt and days and _has_content(TIP_PAGE)):
         return 0
-    tip = (f'<p class="fine firstorder"><strong>Just joining Rakuten does not bring the ${amt} bonus.</strong> It asks for at least {_ASKS} of orders that earn cash back, '
-           f'made within {_DAYS} of joining<span data-by="{int(days.group(1)) - 1}"></span>. Start each order at Rakuten\'s site, app or browser extension before you fill the cart, '
-           f'and pay for it yourself. Amazon.com orders, most gift cards, and orders returned, canceled or exchanged do not count toward it. '
+    ideas = everyday_orders()
+    plan = (f'<strong>No order planned yet?</strong> Take something you buy anyway: on {date.fromisoformat(RATE_DAY).strftime("%B %-d, %Y")} Rakuten showed {esc(ideas)}. ' if ideas else "")
+    tip = (f'<p class="fine firstorder"><strong>Just joining Rakuten does not bring the ${amt} bonus; one order with {_ASKS} of items that earn cash back can.</strong> You have {_DAYS} from joining'
+           f'<span data-by="{int(days.group(1)) - 1}"></span>. Order early: confirming an order typically takes 3 to 14 weeks. Smaller orders add up. {plan}Start at Rakuten\'s site, app or browser extension before you fill the cart, '
+           f'and pay for it yourself. Amazon.com orders, most gift cards, and orders returned, canceled or exchanged do not count. '
            f'<a href="{BASE}{TIP_PAGE}/">What counts, in full</a>.</p>')
+    short = tip.replace(plan, "") if plan else tip
     today, n = date.today().isoformat(), 0
+    try:
+        travel = {r["store"] for r in csv.DictReader(open(ROOT / "research" / "store-categories.csv")) if r["category"] == "travel"}
+    except Exception:
+        travel = set()
+    def on_store_page(store):
+        """The tip of a page about one store: without the everyday orders where that store's own order counts, with them where it does not or may not (second reader, 2026-12-22)."""
+        rate = RATE_HIST.get(store, {}).get(RATE_DAY, "")
+        lead = (f"Not with an order at {store}." if store in NEVER_FOR_BONUS or rate == "None" else "A trip may not count." if store in travel else f"An order at {store} may not count." if store in LATE_FOR_BONUS else
+                FEW_FOR_BONUS[store][2] if store in FEW_FOR_BONUS else "")
+        return tip.replace("<strong>No order planned yet?</strong> Take", f"<strong>{esc(lead)}</strong> First take") if lead and plan else short
+    page_of = {x[0]: s for s, x in STORE_INDEX.items()}
     for f in [OUT / "index.html", *OUT.glob("*/index.html")]:
         slug, page = (f.parent.name if f.parent != OUT else ""), f.read_text()
         if slug == TIP_PAGE or TIP_FROM.get(slug, "") > today or 'class="fine firstorder"' in page or 'data-go="rakuten"' not in page:
@@ -2980,7 +3011,7 @@ def first_order_tip():
             continue
         last = max(ends)
         for e in sorted(set(ends), reverse=True):
-            page = page[:e] + tip + (_TIP_DAY if e == last else "") + page[e:]
+            page = page[:e] + (on_store_page(page_of[slug]) if slug in page_of else tip) + (_TIP_DAY if e == last else "") + page[e:]
         f.write_text(page)
         n += 1
     return n
@@ -3066,6 +3097,65 @@ def item_rates_on_store_pages():
 
 # stores whose own Rakuten terms say that their orders bring no sign-up bonus, and the words those terms were read in
 NEVER_FOR_BONUS = {"Walmart": ("2026-11-24", "Walmart orders do not count toward the referral bonus or the welcome bonus")}
+# Stores where the cash back comes so late that nobody can say the order still counts (the conversion specialist, 2026-12-22: these three said "Yes, one order is enough"
+# from 9:19 AM on). Each store's own Rakuten terms, on the day in research/store-terms.csv; trips say the same in their own words below.
+LATE_FOR_BONUS = {"StubHub": ("Not confirmed for an event more than a few weeks away, so place another order first.", "StubHub's cash back comes only after the event, and Rakuten's terms do not say whether an order confirmed "
+                              "more than {days} after joining still counts toward the {amt}."),
+                  "TurboTax": ("Not confirmed, so place another order first.", "The cash back comes only once the return is filed, and Rakuten's terms ask for that within 7 days of the "
+                               "click, so a copy bought now and filed later may earn nothing."),
+                  "Casper": ("Not confirmed for a mattress, so place another order first.", "Its cash back comes only after the 100-night trial, and Rakuten gives {days} for the {amt}. "
+                             "Rakuten's terms do not say whether an order confirmed later still counts.")}
+# Apple pays on a short list only: the plain "Yes" stood over a page whose own table gives $249 AirPods $0 (second reader, 2026-12-22)
+FEW_FOR_BONUS = {"Apple": ("Not with a new iPhone, iPad, Mac, Apple Watch or AirPods: they earn nothing.", "What earns nothing does not count toward the {amt}. Accessories, Apple Refurbished products, "
+                           "AppleCare+ paid up front and Beats earn the rate, and one order with {asks} or more of them is enough (Rakuten's terms for Apple, read December 2, 2026).",
+                           "New iPhones, iPads, Macs, Apple Watches and AirPods do not count.")}
+# What earns nothing at the stores that have a page written by hand here and no row in research/store-terms.csv: the clause of that page's own first paragraph, shortened
+# (2026-12-22). Said beside the sums of the order calculator and in the first-order answer. When such a page is read again, change its line here too.
+SHORT_HERE = {
+    "Apple": "a new iPhone, iPad, Mac, Apple Watch or AirPods earns nothing; accessories, Apple Refurbished products, AppleCare+ paid up front and Beats earn the rate",
+    "Target": "clothing, jewelry, beauty, personal care, baby gear, furniture, kitchen, bath and home decor earn; groceries, electronics, toys, medicines, household essentials, small appliances, diapers, gift cards and Drive Up orders earn nothing",
+    "Skechers": "orders over $500, orders with 5 or more of the same item, gift cards and the part paid with loyalty rewards earn nothing",
+    "Temu": "phones, tablets, laptops, orders placed in the Temu app and carts filled before the click from Rakuten earn nothing, and the terms name a cart of at most $250",
+    "Instacart": "orders placed in the Instacart app, memberships, alcohol, gift cards, taxes, delivery fees and tips earn nothing",
+    "Lowe's": "lumber, decking, installation orders and gift cards earn nothing",
+    "Old Navy": "gift cards, Joseph Altuzarra items and the part paid with reward points earn nothing",
+    "Gap": "collabs, Gap Home, gift cards, items from third-party sellers and the part paid with reward points earn nothing",
+    "Kohl's": "gift cards, Apple and Google products, orders paid with Apple Pay and the part paid with Kohl's Cash earn nothing",
+    "Petco": "grooming, training, pharmacy items, Vital Care, gift cards, donations and every repeat delivery after the first earn nothing",
+    "Ulta": "Dior products, Marketplace items, gift cards and the part paid with Ulta rewards earn nothing",
+    "Walgreens": "pharmacy items, prescription drugs, gift cards and the part paid with Walgreens rewards earn nothing",
+    "Newegg": "gift cards and orders with certain coupon codes, such as those that begin with EMC, earn nothing",
+    "Staples": "computers, laptops, tablets, HP printers, e-readers and gift cards earn nothing",
+    "Office Depot": "gift cards, postage stamps and Business Services Division orders earn nothing",
+    "eBay": "only select departments earn; electronics, phones, computers, video games, gift cards and purchases made by sending the seller an offer earn nothing",
+    "Etsy": "gift cards and shipping labels bought by sellers earn nothing",
+    "Victoria's Secret": "gift cards, products sold by third parties, orders for resale and orders outside the US site earn nothing",
+    "The North Face": "\"Icon & Core\" products such as the Nuptse, Denali and Basecamp Duffel earn nothing, and neither does an order with a coupon code",
+    "Levi's": "gift cards, collaboration collections, bulk orders and the part paid with rewards earn nothing",
+    "Crocs": "orders for resale, orders outside the US site and anything paid for with a gift card earn nothing",
+    "DSW": "gift cards, orders paid with a gift card, the part paid with rewards and five named luxury brands earn nothing",
+    "H&M": "sale items, shipping, gift cards and Rabanne items earn nothing",
+    "J.Crew": "gift cards, gift wrapping, monogramming and orders with a 6-digit numeric coupon code earn nothing",
+    "Academy Sports": "clearance and sale items, Hot Deals, firearms, ammunition and gift cards earn nothing",
+    "Ace Hardware": "delivery and assembly charges and gift cards, bought or redeemed, earn nothing",
+    "Banana Republic": "gift cards, the Peter Do Collection, Banana Republic Home and the part paid with reward points earn nothing",
+    "Bloomingdale's": "gift cards, phone orders, orders through a style advisor and orders with 5 or more of the same item earn nothing",
+    "Nautica": "orders treated as resale or bulk orders earn nothing",
+    "New Balance": "limited releases, collaborations, gift cards, bought or redeemed, and orders for resale earn nothing",
+    "Ray-Ban": "gift cards earn nothing",
+    "Saks Fifth Avenue": "jewelry, gift cards and orders placed with an associate discount earn nothing",
+    "Shein": "gift cards, bought or redeemed, subscriptions and the part paid with reward points earn nothing",
+    "Tractor Supply": "the part paid with a gift card earns nothing",
+    "Zappos": "Birkenstock and VRSNL items, gift cards, orders paid with a gift card and Final Sale items more than 50% off earn nothing",
+}
+
+
+def earns_nothing(store):
+    """"gift cards, Apple and Google products and the part paid with Kohl's Cash earn nothing": one clause in our own words, "" where we have read none."""
+    return STORE_TERMS[store][1] if store in STORE_TERMS else SHORT_HERE.get(store, "")
+# Rakuten's help page "Redeeming Cash Back for Gift Cards FAQ", read 2026-12-22, names these as stores that pay nothing on the part paid with a gift card (the conversion
+# specialist: a Christmas gift card can cost a newcomer the bonus). Read it again when a store asks, and in the first days of November.
+GIFT_PAID = {"Athleta", "Best Buy", "CVS", "Dick's Sporting Goods", "Fanatics", "H&M", "Lowe's", "Marriott", "Old Navy", "Petco"}
 # what a shopper of the store beside it would most likely buy, and what earns nothing there (each store's terms, as on its own page here)
 LEFT_OUT = {"Sam's Club": "groceries, household essentials and cell phones", "Target": "groceries, electronics and toys", "Best Buy": "game consoles and Apple products"}
 
@@ -3100,17 +3190,25 @@ def first_order_at_store():
                     + (f" Other stores that paid on {long(RATE_DAY)}: {', '.join(like[:-1]) + ' and ' + like[-1] if len(like) > 1 else like[0]}. One order there is enough if what you "
                        f"pay for items that earn cash back comes to {_ASKS} or more." if like else "")
                     + (f" Some things earn nothing there: {'; '.join(left)}." if left else ""))
+        elif store in LATE_FOR_BONUS or store in travel:
+            tm = STORE_TERMS.get(store)
+            head, why = LATE_FOR_BONUS.get(store) or ("Not confirmed for a trip, so place another order first.", "Rakuten's help page gives 45 to 120 days after the booking for travel "
+                                                     "to be confirmed, and its terms do not say whether one confirmed more than {days} after joining still counts toward the {amt}.")
+            said = (f"<strong>{esc(head)}</strong> {esc(why.format(days=_DAYS, amt=f'${amt}'))} Rakuten showed {esc(_say(rate))} at {S} on {long(RATE_DAY)}."
+                    + (f" Its terms for {S}, read {long(tm[0])}: {esc(tm[1])}." if tm else ""))
+        elif store in FEW_FOR_BONUS:
+            head, why, _ = FEW_FOR_BONUS[store]
+            said = f"<strong>{esc(head)}</strong> {esc(why.format(amt=f'${amt}', asks=_ASKS))} Rakuten showed {esc(_say(rate))} at {S} on {long(RATE_DAY)}."
         else:
             up, tm = rate.startswith("Up to"), STORE_TERMS.get(store)
             part = next((x for x in (tm[2] if tm else []) if re.search(r"(?i)\bpart (of an order )?paid|amount paid after|purchases paid with|redeeming gift cards", x)), "")   # points, gift cards, trade-in credit
             said = (f"<strong>Yes, and one order is enough if what you pay for items that earn cash back comes to {_ASKS} or more.</strong> That is for a new member who joins through a member's link{by}; "
                     f"smaller orders within {_DAYS} of joining add up. Rakuten showed {esc(_say(rate))} at {S} on {long(RATE_DAY)}: a $100 order earns {'at most ' if up else ''}${_pct(rate):.2f} in cash back"
                     + (". " if up else f" and more than covers the {_ASKS} to spend. ")
-                    + (f"Rakuten's terms for {S}, read {long(tm[0])}: {esc(tm[1])}. " if tm else "")
+                    + (f"Rakuten's terms for {S}, read {long(tm[0])}: {esc(tm[1])}. " if tm else f"At {S}, {esc(SHORT_HERE[store])}. " if store in SHORT_HERE else "")
                     + (f"{esc(part)} " if part and "paid with" not in tm[1] else "")
-                    + "What earns nothing does not count toward the bonus."
-                    + (f" Rakuten's help page gives 45 to 120 days after the booking for travel to be confirmed, and the terms do not say whether one confirmed after the {_DAYS} still counts."
-                       if store in travel else ""))
+                    + (f"The part of an order paid with a gift card earns nothing at {S}, by Rakuten's help page read December 22, 2026. " if store in GIFT_PAID and "gift card" not in part and "paid with a gift card" not in earns_nothing(store) else "")
+                    + "What earns nothing does not count toward the bonus.")
         said += (f' Three orders of $25 and the browser extension belong to Rakuten\'s other $50 offer: <a href="{BASE}{TWO_FIFTIES}/">the two side by side</a>.')
         f.write_text(page.replace("<h2>Quick answers</h2>", f'<h2 id="first-order">{esc(ask)}</h2><p>{said}</p><h2>Quick answers</h2>', 1))
         md = OUT / slug / "index.md"
