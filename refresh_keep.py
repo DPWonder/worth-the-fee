@@ -3,7 +3,9 @@
 A page stays open to Google when any of these is true:
   1. a person opened it in the last 28 days (Google Analytics). A page made from a template needs 3 openings to come in; one keeps it in.
   2. Google itself holds it (Search Console, "Indexed pages"): never hide a page Google chose to keep.
-  3. Google showed it 50 times or more in 28 days (Search Console, "Performance").
+  3. Google showed it 50 times or more in 28 days (Search Console, "Performance"). While Google shows the whole site almost nowhere, "not shown"
+     says nothing about one page: then the last reading with 1,000 showings or more stays in force (owner, 2026-12-22; the launch days leave the
+     28-day window on December 28, and 17 pages would have shut that morning for no reason of their own).
   4. an assistant named it in our own readings (this keeps a page, it does not open one).
   5. people ask its question 100 times a month or more (research/private/google-asked.csv, from bought and Bing readings). Added 2026-12-22:
      without it the rule went in a circle. A page was closed because nobody opened it, and nobody from Google could open it because it was
@@ -25,7 +27,7 @@ from pathlib import Path
 ROOT = Path(__file__).parent
 PRIV = ROOT / "research" / "private"
 KEEP = ROOT / "research" / "google-keep.txt"
-SHOWN_MIN, TEMPLATE_MIN, ASKED_MIN = 50, 3, 100
+SHOWN_MIN, TEMPLATE_MIN, ASKED_MIN, SAYS_SOMETHING = 50, 3, 100, 1000
 
 
 def rows(name):
@@ -53,8 +55,18 @@ def named():
     return out
 
 
+def shown_rows():
+    """The newest reading of what Google showed, or the last one that said something (see rule 3)."""
+    new, good = rows("google-shown-28d.csv"), PRIV / "google-shown-last-good.csv"
+    if sum(int(r["impressions"]) for r in new) >= SAYS_SOMETHING:
+        good.write_text((PRIV / "google-shown-28d.csv").read_text()); return new
+    old = rows(good.name)
+    if old: print(f"google-keep: Google showed the whole site under {SAYS_SOMETHING:,} times in 28 days; rule 3 keeps to the reading of {old[0]['read']}")
+    return old or new
+
+
 def main():
-    ga, held, shown = rows("ga-pages-28d.csv"), rows("google-held.csv"), rows("google-shown-28d.csv")
+    ga, held, shown = rows("ga-pages-28d.csv"), rows("google-held.csv"), shown_rows()
     if len(ga) < 40 or len(held) < 5:
         print("refresh_keep.py: a reading is missing or too short to trust; the list stays as it is."); return 1
     old = {l.strip().strip("/") for l in KEEP.read_text().splitlines() if l.strip() and not l.startswith("#")}
