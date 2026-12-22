@@ -82,7 +82,7 @@ A member who joins on December 1, 2026 has until about March 1, 2027 to reach th
 **Problems with the account**
 
 - You already had a Rakuten account. Both bonuses are for new members, and the terms allow one account per person.
-- You referred yourself, or the two accounts share a name, address or email.
+- You referred yourself. The terms add that accounts created with the same name, address or email "may be flagged as fraudulent referrals"; two adults in one home can still [each have an account](/can-two-people-in-one-household-have-rakuten-accounts/).
 - You live outside the 50 states or D.C.
 
 **Problems with the purchase**
