@@ -4,9 +4,9 @@ Source: https://itsworththefee.com/rakuten-cash-back-on-airpods-ipad-apple-gifts
 Facts checked: 2026-12-04
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-Headline rates in the reading of December 22, 2026: Apple 2%, Best Buy up to 9% (up to 6% on December 4), Target 1%, Walmart none. The rest of this page is as checked on December 4, 2026.
-
 Not for a new one. On the morning of December 4, 2026, Rakuten paid 2% at Apple, but Apple's terms limit it to accessories, Apple Refurbished products, AppleCare+ and Beats, so new AirPods, an iPad, an Apple Watch, an iPhone or a Mac earn nothing. Best Buy (up to 6%) and Target (1%) both exclude Apple products, and Walmart showed no cash back. Through Rakuten, a new Apple gift earns $0 at all four.
+
+Headline rates in the reading of December 22, 2026: Apple 2%, Best Buy up to 9% (up to 6% on December 4), Target 1%, Walmart none. The rest of this page is as checked on December 4, 2026.
 
 This page is information, not financial advice. Rates and terms change, so the store's Rakuten page on the day you buy is the one that counts. Today's readings for every tracked store are on [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 

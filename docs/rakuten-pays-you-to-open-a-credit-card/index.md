@@ -1,10 +1,10 @@
-# Does Rakuten pay you to open a credit card? 13 cards, up to $325
+# Does Rakuten pay you to open a credit card? 13 cards, up to $350
 
 Source: https://itsworththefee.com/rakuten-pays-you-to-open-a-credit-card/
 Facts checked: 2026-12-22
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-Yes. Rakuten's public credit card page, read signed out on December 21, 2026, listed 13 cards that earn cash back when a new account is approved. At the top of the list: Citi Strata Elite, $325. Cards above the earlier amount Rakuten shows beside them: 7. Rakuten pays this itself, so on a bank's card it comes on top of the bank's own welcome offer. You need a Rakuten account that pays cash, not points, before you apply.
+Yes. Rakuten's public credit card page, read signed out on December 22, 2026, listed 13 cards that earn cash back when a new account is approved. At the top of the list: Citi Strata Elite, $350. Cards above the earlier amount Rakuten shows beside them: 8. Rakuten pays this itself, so on a bank's card it comes on top of the bank's own welcome offer. You need a Rakuten account that pays cash, not points, before you apply.
 
 This page is information, not financial advice. The button on this page is this site's own refer-a-friend link to Rakuten; if you join through it and qualify, the person who runs this site also gets a $50 bonus from Rakuten. This site earns nothing from the card applications below.
 
@@ -12,19 +12,19 @@ This page is information, not financial advice. The button on this page is this 
 
 | Card | Rakuten pays | Earlier amount Rakuten shows |
 |---|---|---|
-| Citi Strata Elite | $325 | $50 |
-| Bank of America Travel Rewards | $305 | $75 |
-| Bank of America Premium Rewards | $285 | $75 |
-| Citi Double Cash | $255 | $50 |
-| Citi Strata | $255 | $50 |
-| Citi Strata Premier | $255 | $50 |
+| Citi Strata Elite | $350 | $50 |
+| Citi Double Cash | $275 | $50 |
+| Citi Strata | $275 | $50 |
+| Citi Strata Premier | $275 | $50 |
+| Bank of America Premium Rewards | $250 | $75 |
+| Bank of America Customized Cash Rewards | $125 | $50 |
 | Chase Freedom Unlimited | up to $100 | $25 |
 | Chase Ink Business Cash | $100 | none shown |
 | Chase Ink Business Unlimited | $100 | none shown |
 | Rakuten American Express | $100 | none shown |
-| Bank of America Customized Cash Rewards | $50 | none shown |
+| Bank of America Travel Rewards | $75 | none shown |
+| Bank of America Unlimited Cash Rewards | $50 | $25 |
 | SoFi Smart | $30 | none shown |
-| Bank of America Unlimited Cash Rewards | $25 | none shown |
 
 One exception may be Rakuten's own American Express card: The Points Guy's review of October 2025 gives it a welcome offer of $100, the same amount this list showed on December 21, 2026, so the two may be one payment.
 
@@ -73,7 +73,7 @@ Only the Citi conditions were read; the others are on each card's own Rakuten pa
 ## Quick answers
 
 **Does Rakuten really pay for a credit card approval?**
-Yes, for the cards on its credit card page. At the top of the list on December 21, 2026: Citi Strata Elite, $325, then Bank of America Travel Rewards, $305.
+Yes, for the cards on its credit card page. At the top of the list on December 22, 2026: Citi Strata Elite, $350, then Citi Double Cash, $275.
 
 **Do I still get the bank's welcome bonus?**
 Yes, on a bank's card, if you meet the bank's own rules. Rakuten's payment is separate.

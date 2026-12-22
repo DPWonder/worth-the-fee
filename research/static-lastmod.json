@@ -1,912 +1,912 @@
 {
  "/": {
   "date": "2026-12-22",
-  "id": "25fc149d4ca2ecd8e70ff622b4dc7f57934e3e31",
-  "nid": "87948dfa8b72ff5b2232302d11a445be90ee05bf"
+  "id": "f05cdabfed8eed7767aa4492f14347ca50a79cb4",
+  "nid": "921c1e6fde243bca69f7634a9e52cc327467f88e"
  },
  "/about/": {
   "date": "2026-12-05",
-  "id": "9a17c182d6f5fcb79fed6aee345a408546f850b0",
+  "id": "3d9577aaa8ec0f8bc0366f60665c8f2b93e03ecd",
   "nid": "c5ec1b0ffff9eda1b8b42a06ea61978010059de3"
  },
  "/ai-facts/": {
   "date": "2026-12-22",
-  "id": "2ed22afb90ba5b0b2d322d47e983638969a5f67c",
+  "id": "941abf21112e510330dec420876bb5f6518358f6",
   "nid": "ab1ca16f95fa0c2faa3549623cd4815468977c38"
  },
  "/amex-cards/": {
   "date": "2026-12-11",
-  "id": "e21bd10d9c9a5e1ec940be8ac1db189763ed44ee",
+  "id": "97a26b920f57e688590fa2720929a40aab5b16ab",
   "nid": "a132db4a6e8591ffc479eadec4203bdc798403b6"
  },
  "/amex-platinum/": {
   "date": "2026-12-21",
-  "id": "3b297def068a3c996c1c65fa06c41756776933fe",
+  "id": "36737242f2ba506b281ccc114ac8baad27e20b56",
   "nid": "9d50d7f674d75da5e59832b9ad71475b8147a958"
  },
  "/befrugal-adidas-cash-back-today/": {
   "date": "2026-12-22",
-  "id": "31c6e0be2b8091b23f27517ea2aad0e1f1b45154",
+  "id": "7de78351fae9877eba2c2d9275fabfbd14be8205",
   "nid": "47aeffa95365fca0824fd2a4f7c50c71da68fa55"
  },
  "/befrugal-best-buy-cash-back-today/": {
   "date": "2026-12-22",
-  "id": "3bf48e1a35d2076e52446b8900b204f1422850fa",
+  "id": "69e11c0333e9a01441008af8cdcf5362d77bdeae",
   "nid": "58e3c46e07a884fe972d4712f1622bb347ee3163"
  },
  "/befrugal-booking-com-cash-back-today/": {
   "date": "2026-12-22",
-  "id": "5d0782806a9d5009ccd025d7b0d133736ddb2480",
+  "id": "350bde8fe5e67130ba2b1e65f00770322951defa",
   "nid": "2fd510bce5109186afc8fb2cd7ea616c464009a7"
  },
  "/befrugal-cash-back-rates-today-by-store/": {
   "date": "2026-12-22",
-  "id": "6088844ad79d1b29eefc34d6a2511029835f39a7",
+  "id": "ec37647dca7b601232abf9868889173816957d96",
   "nid": "0d829aaa1db15745fe95c820e48d222b3ba8fa8f"
  },
  "/befrugal-chewy-cash-back-today/": {
   "date": "2026-12-22",
-  "id": "829adc0eb7f28dc32feccd5e72ce68ae3ad56250",
+  "id": "23562dc4a7e95fc8bc5b3c69cd40559d02dae668",
   "nid": "4069efd1df55982b45d70e69c69385e911f0679b"
  },
  "/befrugal-cvs-cash-back-today/": {
   "date": "2026-12-22",
-  "id": "dc5f0e37b1b65933e66eefbf01a0d0c3a9e54f1f",
+  "id": "d1d22c8f327657bd91f6f9dfbedb14705932f704",
   "nid": "365da1f9f5bee0c9b822b878d07cf1705ae647c2"
  },
  "/befrugal-expedia-cash-back-today/": {
   "date": "2026-12-22",
-  "id": "9fa632fedc79e586f1d0c6642f18a1e21b89437a",
+  "id": "8dcd9663c2b24e8257a33fdfec8ea79c3d48dc56",
   "nid": "3f0b3669c31beb5e35198bdd1b586f1c8d8b4b5d"
  },
  "/befrugal-gap-cash-back-today/": {
   "date": "2026-12-22",
-  "id": "89b89e72083e20ffe8fe57e9942b22dedc2e6947",
+  "id": "b5de4eebd96cf28178a5a33c3934116194f61e95",
   "nid": "75fbee557b35d47e6f9a0acf4cdea2f3bf80544b"
  },
  "/befrugal-home-depot-cash-back-today/": {
   "date": "2026-12-22",
-  "id": "57ff2a63b29ad844e8af57562c32a68ae4c9e44b",
+  "id": "4b50ac34ab2cabb2bd9c62325861e49143eb975c",
   "nid": "85eafabf0f2a1616f0d1973ed90559b92e455b22"
  },
  "/befrugal-hp-cash-back-today/": {
   "date": "2026-12-22",
-  "id": "def850bffde5462b7666891af1cd0b624a03daf6",
+  "id": "d1cac7cc7f6a7b3ee532a7c68f1e894b05f30165",
   "nid": "2093eca5f3f7a4950e4373c4325f4de157cf175a"
  },
  "/befrugal-kate-spade-cash-back-today/": {
   "date": "2026-12-22",
-  "id": "8107e5e7f42688b57d67c0d41bab522729adf275",
+  "id": "62775941c2353da5e05f45342925644d2c51b04a",
   "nid": "390efb60db85c882c6ec6b339d7521a1906c74d4"
  },
  "/befrugal-kohls-cash-back-today/": {
   "date": "2026-12-22",
-  "id": "838bbea0c97c97d32d677f9cbf8421be6e504287",
+  "id": "7542dad08cc38370374efbaa53d2230072fb15fb",
   "nid": "d87557055e5d985fd598f8f1f51e9074126b6772"
  },
  "/befrugal-lenovo-cash-back-today/": {
   "date": "2026-12-22",
-  "id": "f6b8ad5da4c2d4823e0279ab974e82f04f8478fe",
+  "id": "54df3e8fed155bcb7351040daa62f02cfa9d13fd",
   "nid": "ff24355f42eb7355c7bfdee3e9a5e5a1fe882f8b"
  },
  "/befrugal-lowes-cash-back-today/": {
   "date": "2026-12-22",
-  "id": "ec50f59b0f14d157f577fe7955d37d384acaaf16",
+  "id": "12143af42be85a36f94e3ed13d948e45c31434fe",
   "nid": "753cc74778f0cd0a17429ebf4b216d28a3e11fb4"
  },
  "/befrugal-macys-cash-back-today/": {
   "date": "2026-12-22",
-  "id": "0b57cdca2028114e83722df266b4f56c91f1865e",
+  "id": "70586635f633ea1b897344be6aed6162fc169f91",
   "nid": "d40bc6ce80d8b9e371a4420184e918ad5a1ac805"
  },
  "/befrugal-mens-wearhouse-cash-back-today/": {
   "date": "2026-12-22",
-  "id": "523d529e1e0eb472c615240243ff996286b56014",
+  "id": "745f322e18d008ce879fe851994f476fb72eb284",
   "nid": "920c96b8f2bc4d05caeceb11c3a0bab84f119233"
  },
  "/befrugal-nike-cash-back-today/": {
   "date": "2026-12-22",
-  "id": "cf398464ea01d0a2c962f467b1ff375ac9f7055c",
+  "id": "2b0e270c447ac9b8f20508b4222c6fa3489f7828",
   "nid": "783007826aaa262a1247d4697c16056981598645"
  },
  "/befrugal-old-navy-cash-back-today/": {
   "date": "2026-12-22",
-  "id": "40b91a7d5e45add103f7963daf4a5277e669528e",
+  "id": "8872839447fdf5b4358f1017f8f0d7fcc40309ab",
   "nid": "6333d54beeaa6c38a576a87f8f288c5fdc405a73"
  },
  "/befrugal-petco-cash-back-today/": {
   "date": "2026-12-22",
-  "id": "85e56709312e2d3089509bf69567a90f5bb5d048",
+  "id": "dbd5bd841750cef609502e99a7407ce14260d843",
   "nid": "3bc07f6f1025f62738865ec189a806658dbd48d7"
  },
  "/befrugal-petsmart-cash-back-today/": {
   "date": "2026-12-22",
-  "id": "ed563000a2a6faef8d995ca504d6732c226b390e",
+  "id": "34b7ee0ddb4e2457c4f29ff4e2d0fc4be23d5720",
   "nid": "1919830bda0ff98e02137247f9cacbcea058c657"
  },
  "/befrugal-priceline-cash-back-today/": {
   "date": "2026-12-22",
-  "id": "80d41590f66a9fb6cf80dc03ed510a748fb3314d",
+  "id": "f56f50157805036d1259b51d4c162bbedb97db68",
   "nid": "f319d60ef69db2b6b932fcd551ddbf18010ce89f"
  },
  "/befrugal-ray-ban-cash-back-today/": {
   "date": "2026-12-22",
-  "id": "840dfce9dba7e0ece2d1387e333d313c9721f641",
+  "id": "d221cf68a6db7eed4baa8f50d8a8a850ef305d6f",
   "nid": "5dbc9b9501b95884d9b2b23859ade71f23298513"
  },
  "/befrugal-sams-club-cash-back-today/": {
   "date": "2026-12-22",
-  "id": "c7fc62c0eb75e6de15fe9db9894cca5d936e48a9",
+  "id": "5ef3c66b5fd0bf71e3194cd5a8044ad7c409b02e",
   "nid": "247931c730f3a1d44e7d725da1a246f3c2cd30ee"
  },
  "/befrugal-samsung-cash-back-today/": {
   "date": "2026-12-22",
-  "id": "e44b4a4cd77abcd72709897a15afd52d59ab22ac",
+  "id": "096feb3df703912e88b4ece0ba4949c5de01e5f5",
   "nid": "296a8b7438abbb67e96e4d0cc46c36966ed169ff"
  },
  "/befrugal-sephora-cash-back-today/": {
   "date": "2026-12-22",
-  "id": "e8f78d7bd01f1052262d1290d0e13c39b8e42067",
+  "id": "11bbde8a363b91c38c0ed8867202351b40541084",
   "nid": "b93c91f8ea80ccb4afcbc130225b2443b9d626e5"
  },
  "/befrugal-shein-cash-back-today/": {
   "date": "2026-12-22",
-  "id": "526a0124b3ac6ec28b6209e9492505653bcdfd8d",
+  "id": "cc5f0643466478d87a5aae846064868ae0faf53e",
   "nid": "3f4656db89ecc74937694cbe0939990191d68407"
  },
  "/befrugal-sign-up-bonus-today/": {
   "date": "2026-12-22",
-  "id": "722345a5268ebff034af0ab0c0984304d8cc4848",
+  "id": "7848b9131c3d40e20ffb2fdc9eae2fcd4a36f832",
   "nid": "ce1440fa4eadcfdb9850e78bd2173f49729e7b8c"
  },
  "/befrugal-target-cash-back-today/": {
   "date": "2026-12-22",
-  "id": "cea1898da3153c6f397f5c4cbba375fce054d968",
+  "id": "4fcafcfe5ea51ff87a5558e347e5d2f45c667f96",
   "nid": "867bfb62759abc9eb8e467a0b7ba067be8885db5"
  },
  "/befrugal-temu-cash-back-today/": {
   "date": "2026-12-22",
-  "id": "67940a5b7bcfb458a3168b8d346ac25c70e18f7d",
+  "id": "e3dbc38e270c07d0c3dfa1d51bb455d59c8b0bf3",
   "nid": "3b1f7c6701492a9cc4820789636f8fb550166c76"
  },
  "/befrugal-ulta-cash-back-today/": {
   "date": "2026-12-22",
-  "id": "7f6db3a8467c78526a431010ea7ae960fd3232c5",
+  "id": "8b1d854f53c125ad733146d4c65397b3d75ead1a",
   "nid": "cdc3ebf8fafe3b05f809effd52175eb3caf1db14"
  },
  "/befrugal-walgreens-cash-back-today/": {
   "date": "2026-12-22",
-  "id": "5d9d342e7fcf4f28aab7a465823ce37f425061de",
+  "id": "9098b030ef76264137cc55e9a9514fb4eb9a66cf",
   "nid": "e7861a23fcfee47d81048474bb9615f091c280dd"
  },
  "/befrugal-walmart-cash-back-today/": {
   "date": "2026-12-22",
-  "id": "fc63ddf8f4b07647269af2bb390ba9bf39468054",
+  "id": "d2e5278e1038578ab559226708ac82617d56b8a2",
   "nid": "a13753d4289963766ffc7152e531d492dcf75b97"
  },
  "/card-comparisons/": {
   "date": "2026-12-05",
-  "id": "08350e5ff5df0b913d35bdda43d6b30fe86b8307",
+  "id": "c102b987ecc808e4b9cb7147025b5a69ee4c2582",
   "nid": "b8a00bf226ac54682dc8fced7ae1c07b17f576cd"
  },
  "/chase-sapphire-bonus-today/": {
   "date": "2026-12-22",
-  "id": "501a15d215791d12501ed51c061acf2f42dca302",
+  "id": "7b1b46cb2aa1d415d2031e6fe7e24a918cd0250c",
   "nid": "f57eef3d717db9047dd5967dc084cd21c98302f2"
  },
  "/chase-sapphire-preferred-bonus-today/": {
   "date": "2026-12-22",
-  "id": "299e34e935bf378406f009dd0871b59bd871500b",
+  "id": "4826834af00c515c214d6d4db2ba26365c8b062f",
   "nid": "c6dab6de3b5e479fdf0d327499a32d6b1153a2a7"
  },
  "/chase-sapphire-reserve-bonus-today/": {
   "date": "2026-12-22",
-  "id": "26fa3137c77a0d66e767ac333f0643a2a20aab5d",
+  "id": "da7ad6482e284fa1a8cbb47258a447d9a0b5317b",
   "nid": "7d441713e73081960532e1221dc3f8d169063c4d"
  },
  "/chase-sapphire/": {
   "date": "2026-12-21",
-  "id": "4faed2156ad25ef23291501eceb20ded1fad9875",
+  "id": "49b80b3747e3a7d3aadba01088499b33a98a5526",
   "nid": "1f5ca2c7fd25c9a3e0f3bb9786cb4cc9efbd9c06"
  },
  "/contact/": {
   "date": "2026-12-05",
-  "id": "1430cabc3ff362575665c55802c0bdac879fc98a",
+  "id": "7471182bae028de8d1e3541f11f7bce80e32034c",
   "nid": "f2ba3abec8fcabcb6f7bd98fba1b5e1c48e8a483"
  },
  "/cookies/": {
   "date": "2026-12-05",
-  "id": "b0d4944bc88721fed381b47351b84b3662acd064",
+  "id": "3ef68a65009e4dc2b94776a6d46956869bcc5b62",
   "nid": "72563a88a56c247cf5f2db89006c3767aa5e41ec"
  },
  "/data/": {
   "date": "2026-12-05",
-  "id": "69e0c26841967d105f41b23d03b05cca67bb80f3",
+  "id": "2a5b991c4133c3b073ca1133d208cf99228f927e",
   "nid": "1e0cd1a6d94ec8d5e200ca3cf654f34b35c2fa9d"
  },
  "/disclosure/": {
   "date": "2026-12-05",
-  "id": "576f2ea92cc68f8391dcb236fe1b3994daa599e0",
+  "id": "7f5b3cb09ba8e10b1a29856fe7f3a7427297f6fb",
   "nid": "4683fbb3b03774a1b36747264f0a5de49087f454"
  },
  "/fee-calculator/": {
   "date": "2026-12-05",
-  "id": "7c26fc9b6cb9f40737de0a2cb45bbb86050f8737",
+  "id": "10c16fbe600b2964fe36fad6800ff49437f0e839",
   "nid": "3790fc4a5baf8b505eb50d016fa2d871053be3ca"
  },
  "/fetch-referral-bonus-today/": {
   "date": "2026-12-22",
-  "id": "6757b8362225880d6f26d3c4519522d89e994434",
+  "id": "0c95d46e2025fa77d9af8595050cb6326e4ba329",
   "nid": "6c19cd358be532587c4aedc225450cd69beea59c"
  },
  "/hawaii-and-golf-trips/": {
   "date": "2026-12-05",
-  "id": "9d078afb911e5cbebf0abb86392641c5a058cb66",
+  "id": "748629e0b6ef4d8c39b07435ebed6cf4265de0d4",
   "nid": "6671447efa11cb82b23c3b69c71985d2e5706756"
  },
  "/how-long-has-each-rakuten-rate-lasted/": {
   "date": "2026-12-22",
-  "id": "04d0d72459fe968155ba3678f99ca26985498c43",
+  "id": "482c69f9119903cba3d4d20c548ebda31c654f47",
   "nid": "d3032cb3eb015e254d895f4762a842a55df9756e"
  },
  "/how-we-check-facts/": {
   "date": "2026-12-05",
-  "id": "7804833206b7666e87efb42b018e6c2e176e025b",
+  "id": "060fd61d1902a600efecce722a7864aca932e5dd",
   "nid": "54310de9daacb2232f315410e8bd93c2c28d5f7c"
  },
  "/is-rakuten-having-a-sale-today/": {
   "date": "2026-12-22",
-  "id": "93ce02a063cb414ea8aa6b1e42d750f5b3f189de",
+  "id": "fc22ca6b28c4deb1fbf0f47cc44b48204e671130",
   "nid": "2f22b309886146e54149875b152b79b42b5654f1"
  },
  "/offers/": {
   "date": "2026-12-22",
-  "id": "731d141e4fa3e9efa74eb2fb732b2165df9bdf17",
-  "nid": "28c7bbd99ec183b0b2d361b6e103ce5901f24aec"
+  "id": "3d05f1b27b51e4717bbf012a319f1c9191f0037d",
+  "nid": "c331d49137cca93c25ff5cecefb3b0b26c5206e7"
  },
  "/other-cash-back-sites/": {
   "date": "2026-12-22",
-  "id": "7c0bbd95fa70b824945f038988e0c7c4a87ac008",
+  "id": "49b3abea610349988a86d619f4aefd6ef6a0382b",
   "nid": "b790b3a083224efbd079c9ff64b4fe565ca29a9e"
  },
  "/privacy/": {
   "date": "2026-12-05",
-  "id": "6374787be12c8a93b19dbb44d58befd7675193e2",
+  "id": "9b99f1ed1e60c89e63a686327c6678e760d10860",
   "nid": "dc5002fecda4e88c5058ab49758e75e9be1f2c6e"
  },
  "/rakuten-beauty-cash-back-today/": {
   "date": "2026-12-22",
-  "id": "00fee26ea2a16646e6b6234676e0573afe71c5c0",
+  "id": "41a1be0f677f2fb51d5409b5f6cdb827ed5322f8",
   "nid": "5b170813592a7c9825194782909af30edd9c1744"
  },
  "/rakuten-cash-back-rate-changes-today/": {
   "date": "2026-12-22",
-  "id": "1f85c3e2096373b3e7a13cecc80cfac0696062de",
+  "id": "82ced31cafc3d378e6e4893c60c880636d978c57",
   "nid": "e914371585bdca645f21e83e5afd291e3044e31d"
  },
  "/rakuten-clothing-cash-back-today/": {
   "date": "2026-12-22",
-  "id": "c5f30e049d6f2195cfe9d32c1471afee62d9ef36",
+  "id": "f61e5ce02c17c3a7a82052d8aec1c7e471a671e9",
   "nid": "9fb267e88ce01c60c6d5eb3b4bcb58921ee179c6"
  },
  "/rakuten-department-stores-cash-back-today/": {
   "date": "2026-12-22",
-  "id": "263f53701e354cbd78605ddb1c236e1b1f4783b6",
+  "id": "bfbbe92a780f42ace904504a3c6ed3ebe3ca39d9",
   "nid": "92d33fea6cbee6ba3a59e64052a393509493fc14"
  },
  "/rakuten-electronics-cash-back-today/": {
   "date": "2026-12-22",
-  "id": "c115355e426213813a842cb50be5ff908e605cd1",
+  "id": "f634559f1713364ab671b1c6d8ae1d81f4e771c4",
   "nid": "e815afd1b48b4b8454bbb0511898a0962f8311bc"
  },
  "/rakuten-exclusions-by-store/": {
   "date": "2026-12-22",
-  "id": "e670535aa4f584d43557d0bd23d5a01338c9c531",
+  "id": "767e99be7e4a11cf03e7282f4ff68b69a2bbdde9",
   "nid": "cd29ba62b6763abbb2822a78bf9ac89a04880200"
  },
  "/rakuten-handbags-and-accessories-cash-back-today/": {
   "date": "2026-12-22",
-  "id": "b22efe8b650a49af9d4274b782372eac49db601a",
+  "id": "2bf275704fbeb29499a984a6317574686448130a",
   "nid": "58fe425ca06292d50ad999824744d376ef3e2aaf"
  },
  "/rakuten-health-and-vitamins-cash-back-today/": {
   "date": "2026-12-22",
-  "id": "be6d07159d8c563ffa266f28aa87b2cfa9d27f44",
+  "id": "4bce04f7d012925eb8ebef09d33483140c732364",
   "nid": "0e172d9c296045b5c0c12b2aef084532d61dd53b"
  },
  "/rakuten-home-and-furniture-cash-back-today/": {
   "date": "2026-12-22",
-  "id": "c373373bc591b4d598c9f301c69a56ea3ed65f8e",
+  "id": "ed006c876b2acf422106028d4e92d130f15e7d12",
   "nid": "f89c3f8e0f5fba41165e96debf1073e6a112aa0c"
  },
  "/rakuten-kids-and-toys-cash-back-today/": {
   "date": "2026-12-22",
-  "id": "03fc67abb89bbc35072952b43bdea9e9daf9c9d6",
+  "id": "9c85eec4df8689665ecb5b9be1a5c44727550e64",
   "nid": "c2e1c8dcf99b86451e77c679fe63aacb4ba68ccb"
  },
  "/rakuten-pets-cash-back-today/": {
   "date": "2026-12-22",
-  "id": "7be3a9dea00693319c95a0cd961628644e3934cb",
+  "id": "62abaa6da1377bac006b9fd019855c5ff74648d3",
   "nid": "aac9b694589120bd41c26c8ff5dae9501b2674c8"
  },
  "/rakuten-rate-history/": {
   "date": "2026-12-22",
-  "id": "2876235086ef946d533c895eb5ba966551d43edb",
+  "id": "c2e44a040bc329c2cc21f8aba0b204f499a7756c",
   "nid": "0803d3887767b57f4b6e600eda6adf2bcafda8c8"
  },
  "/rakuten-rates-after-cyber-monday-2026/": {
   "date": "2026-12-22",
-  "id": "45a91b91b74676aa3504469f7147ceb8672e76d7",
+  "id": "dff3176530ebe983c06a8f7a6010e0269735ecaa",
   "nid": "f8caa788ab13f9473c080d686bb581f4c1aa914c"
  },
  "/rakuten-shoes-cash-back-today/": {
   "date": "2026-12-22",
-  "id": "8ea5b4807b1ce9a29873c5fce1e268ee0033cad0",
+  "id": "2171fef4a9ad9c95039fbf2d9bc502eedbf7cb3e",
   "nid": "b1a0963f8f8fa22c49ded766227cf6266151f915"
  },
  "/rakuten-sign-up-bonus-today/": {
   "date": "2026-12-22",
-  "id": "2715fb23999497b87383ecffb8fbc23b7bc9b987",
+  "id": "c704088afc771d81cefb156a57d1d53cb7a99c36",
   "nid": "ea5262618692390d0999ea27390a8356306e9fcb"
  },
  "/rakuten-sporting-goods-and-outdoors-cash-back-today/": {
   "date": "2026-12-22",
-  "id": "f507978cd55bd08d0aee526b5ec8b54ffe6b3681",
+  "id": "ce664a8faf7e6e7bfebefc835c446595971294c9",
   "nid": "62d0b16a662d9c3477a1a4452e15c3e515a5d0bb"
  },
  "/rakuten-stores-at-10-percent-cash-back-today/": {
   "date": "2026-12-22",
-  "id": "9869495acc00f08a02f127353525392861a2632e",
+  "id": "c55e1fe30d8de15a1fb55f7ddbb54fd4692bf523",
   "nid": "8c3f69ebc02945f044aff02e397c0a649acb533a"
  },
  "/rakuten-stores-at-15-percent-cash-back-today/": {
   "date": "2026-12-22",
-  "id": "06a024a7c5c383df4dbbd1abee2418683ae9c17c",
+  "id": "dfce93824f630b5c134b7b12ae3f7b5a40df372b",
   "nid": "af6f1d41815c9cc2bbc8aa28073e87df551e10ea"
  },
  "/rakuten-stores-at-highest-rate-today/": {
   "date": "2026-12-22",
-  "id": "9334e160d58dd0336d2e61330f5667578e78f160",
+  "id": "517e973c719e100704e950952d5f26e269479a8a",
   "nid": "10dd41add1095f5855537030acb7ccc502a320fe"
  },
  "/rakuten-travel-cash-back-today/": {
   "date": "2026-12-22",
-  "id": "2c39fabb804399e76b7b0c973fd8dba680261787",
+  "id": "837f8297149cc7e59cec73193d34a550a50b8485",
   "nid": "0a07cb9d98ac04bb59fac2b293dfc6a866d2972d"
  },
  "/rakuten-travel-sites-10-percent-or-more-today/": {
   "date": "2026-12-22",
-  "id": "ce9504fdabe3d330f2e818bdea5249c801a328d9",
+  "id": "4aeedd908493cc45424f8620270a6d92af1b5e61",
   "nid": "3d1f591f2c501daf151c2f381811d0cf764fa324"
  },
  "/rakuten-vs-befrugal-rates-today/": {
   "date": "2026-12-22",
-  "id": "26176701e0199ddef79c44fdbb91eb6c338bc959",
+  "id": "24ad734704ca97de9b8e4ceac28f32c694672fa0",
   "nid": "0d21e71a0150a46ddd36e570aa013da1d0abc0d0"
  },
  "/rakuten-vs-capital-one-shopping-rates-today/": {
-  "date": "2026-12-21",
-  "id": "d210936ec5a215b40a86cecb0aed2a94e53e2b87",
-  "nid": "aadbf628eb6fcf1d385581103cd013d7af37cca8"
+  "date": "2026-12-22",
+  "id": "dda5b9d9946d22edec46b55c49568429a252f77b",
+  "nid": "657abbb892a249899f6cd564b7323af6606e0864"
  },
  "/rakuten/": {
   "date": "2026-12-22",
-  "id": "3173a1af1b2f99bd6073b9039caf9e74c5487afe",
-  "nid": "bffa12e67a5e6a99b367b0f9ad8ee1d77ae42522"
+  "id": "883a14eb52897d008c07d011084e82ed383391bf",
+  "nid": "42d0057e2ddbf0eb7c6a7409197b9902b5cfb7a5"
  },
  "/stores-where-rakuten-beats-befrugal-today/": {
   "date": "2026-12-22",
-  "id": "d081f6cc1c7bc8d92070b23a7265dedc72236ec1",
+  "id": "6302121c3d3c4c4ef687721dd5853c6d5c72aca8",
   "nid": "5444b90cb1ba0ef063e16d98dfbad5cd3a4b4019"
  },
  "/using-points/": {
   "date": "2026-12-05",
-  "id": "9d8c12113063229cf501bae65ecb5d5ebf261f8b",
+  "id": "6c7f0784cc5f87ac50dcf1a05f77d1315c74440a",
   "nid": "66de9cdaa6c90b67b56006ef748b67baee70d1b9"
  },
  "/which-cash-back-site-pays-most-at-1-800-petmeds/": {
-  "date": "2026-12-21",
-  "id": "a13c2817984ed9a1e8c3a2bbc1f664e2e25981b3",
-  "nid": "4f1efae5ea4a66edcb9b552727c3f00f8cbf8e75"
+  "date": "2026-12-22",
+  "id": "7c44421a56021b9e72f7ca191ee6b7c1a74a8504",
+  "nid": "d0186fcbdf64b580bc6c65a1ab46ac44e49c7a36"
  },
  "/which-cash-back-site-pays-most-at-academy-sports/": {
-  "date": "2026-12-21",
-  "id": "964d8fead8642e016585fd539f776b290e14c1db",
-  "nid": "91125cd709a64e73fc1c8f18850f55da8156fdfc"
+  "date": "2026-12-22",
+  "id": "3133aa594ed7cbc1a7bdcf66f05603633b6361f2",
+  "nid": "9b907c73ab497147488d9365a491fee562dcb037"
  },
  "/which-cash-back-site-pays-most-at-ace-hardware/": {
-  "date": "2026-12-21",
-  "id": "5b91f9aee6fa56a5a2bb04e977c6eb712199c2d4",
-  "nid": "1a02901ec8ce0226fe8fc59f7ed8603d47d7758e"
+  "date": "2026-12-22",
+  "id": "24b6877871f0ec50686c419cd9252bb64b254863",
+  "nid": "b1dfed53ef69f3609b0b41b4dbcabb17d16b6166"
  },
  "/which-cash-back-site-pays-most-at-adidas/": {
   "date": "2026-12-22",
-  "id": "a97251c99752f39934260725d558e973a7cb3570",
-  "nid": "db10a51176f5bca686280881e8a264ca8d1da930"
+  "id": "1c2e8743c6f54be326c5c985c2575742fd239a21",
+  "nid": "230fdb17467e636c289955a4e933083f5b1da765"
  },
  "/which-cash-back-site-pays-most-at-aliexpress/": {
   "date": "2026-12-22",
-  "id": "eefee483766a90eaae41fa16fde1dccce3123ea9",
-  "nid": "bb059aac81414707318ec587332bd0b4ff345a5a"
+  "id": "0a81455a847bf751395c07df23501393240bc6fe",
+  "nid": "745b3012172b8d3badd1bde45171bb0f3da72481"
  },
  "/which-cash-back-site-pays-most-at-apple/": {
-  "date": "2026-12-21",
-  "id": "04c54e4d0288a12b1f6eb1a889318df717e78319",
-  "nid": "ff37267f3862ef90020b16c7af77d36dbdc23946"
+  "date": "2026-12-22",
+  "id": "0b0ac1b79195c595b90c2fa81894030241e79631",
+  "nid": "82a91c878c5120cb45969b27df28e8c152ddd5fe"
  },
  "/which-cash-back-site-pays-most-at-avis/": {
-  "date": "2026-12-21",
-  "id": "626c3587f3645f9e5f7cedbbb6a4368f0f3eca99",
-  "nid": "29a7da62974c4353ce6b49e5bbacd74efe770839"
+  "date": "2026-12-22",
+  "id": "6e629de5a271a1722b39f89603f63e34ccf98020",
+  "nid": "3ef9d2f9f0f225fde31d5a68ed56bd6fedbc0237"
  },
  "/which-cash-back-site-pays-most-at-banana-republic/": {
-  "date": "2026-12-21",
-  "id": "ebc93ea8373d7b045827828cec06bf0a535e62dc",
-  "nid": "971c6d7fa70b2ce407223e0f3ed4e8a052b0c5a3"
+  "date": "2026-12-22",
+  "id": "4654a6af15652982a064d795590ddf049f2f2729",
+  "nid": "c4b2bd570dc0ab2a33b7641815e6914aa184952d"
  },
  "/which-cash-back-site-pays-most-at-bath-and-body-works/": {
-  "date": "2026-12-21",
-  "id": "34835633eebf91197d849124d3056008d8323134",
-  "nid": "3bf06d926ae4df482115471c2551c74e05f9f34c"
+  "date": "2026-12-22",
+  "id": "db6b9692b73a0b64b34f26f25670438caaaaa779",
+  "nid": "7692ccfe82668655d77746167caaee1d448c51ec"
  },
  "/which-cash-back-site-pays-most-at-best-buy/": {
   "date": "2026-12-22",
-  "id": "b7fd94ae1d90bce0c9f5958646af8d69c1fdc9a1",
-  "nid": "9a7f1902919feebcd00ce1ab558eafc8d496326f"
+  "id": "dad03c4a7d1a26146352e5a056edd4a2b24411f5",
+  "nid": "3647e5535152c461d62059fed49b0558c4e101f6"
  },
  "/which-cash-back-site-pays-most-at-bloomingdales/": {
   "date": "2026-12-22",
-  "id": "a0d3634677baf4c70e78f9545e295382eaf9b44b",
-  "nid": "b718af9e2e809ec72c5a31f69e491641c9ae26ed"
+  "id": "46df74c4621f42b9de33d5bb10deb653033eaddb",
+  "nid": "570af362b2162e8d8c532e5c926b84c4b800998e"
  },
  "/which-cash-back-site-pays-most-at-blue-apron/": {
-  "date": "2026-12-21",
-  "id": "2f947e4dc5963d068745e470bda53f51396365f0",
-  "nid": "fd212680c92d9f9c826c59c8c0a3fad56c6c96a0"
+  "date": "2026-12-22",
+  "id": "04a90012dbd2d59634e271793e071369eb9cfca9",
+  "nid": "7ab2b3cd88623135d8e2a78e3ef60d1d988ff797"
  },
  "/which-cash-back-site-pays-most-at-bobbi-brown/": {
-  "date": "2026-12-21",
-  "id": "d861109cd3e5f35f0b609870e7836f295ca79c77",
-  "nid": "f35467ccf670125cba4d5ebd4b5a695f6db57175"
+  "date": "2026-12-22",
+  "id": "5200b7b967ab1451e2f245506486bec5e7d5307a",
+  "nid": "22012ed2fbb1f6df16debd4b1efcd5665a324898"
  },
  "/which-cash-back-site-pays-most-at-carters/": {
-  "date": "2026-12-21",
-  "id": "609c3c6118ebe90136290c5d36bdaa57c1ed0e75",
-  "nid": "057340dd12842558516c435f0f2f105ec12303fb"
+  "date": "2026-12-22",
+  "id": "a3f376aa72d5dab199ee84b8cf6f4b4b1c4f37e7",
+  "nid": "2470060757793fe101ef30669db98db9159718b2"
  },
  "/which-cash-back-site-pays-most-at-chewy/": {
-  "date": "2026-12-21",
-  "id": "52720702d376e6c9464a85219f68213bab255df6",
-  "nid": "bad9af6a5c49a1e61ccb364f5d343d20252ef025"
+  "date": "2026-12-22",
+  "id": "c4515aad9d121e16db0ad67ae180d94d32d9082d",
+  "nid": "0843770922c8cb76887106de10acfe0f18abc6af"
  },
  "/which-cash-back-site-pays-most-at-clinique/": {
   "date": "2026-12-22",
-  "id": "0dcef18b1cabb037e8180b985992771e274e064b",
-  "nid": "af93392973d261532dcd4e8d1f69d27bf3ba699b"
+  "id": "0d55daf73bfc9aa5053220864161732eedb468e5",
+  "nid": "35fdec16dbf78aac687267143e4636574c2b0dd2"
  },
  "/which-cash-back-site-pays-most-at-columbia/": {
-  "date": "2026-12-21",
-  "id": "79ec40b4f414804cdc1295ab87d6f2a1d8939081",
-  "nid": "d7614168aa89d250fac9c286c33f19d7424885ae"
+  "date": "2026-12-22",
+  "id": "53a6fb38c8365166cdfeb3bd77b0663c22a4f39c",
+  "nid": "4728fa4fc4cc253a77fcf3a65b8d47b7b423637d"
  },
  "/which-cash-back-site-pays-most-at-costco/": {
-  "date": "2026-12-21",
-  "id": "8e8e54f130ff8a56105d885c28acf7b6e2969972",
-  "nid": "6139421540ed0e8c4b432ec94730ca9b5c1fe814"
+  "date": "2026-12-22",
+  "id": "d86df24ce673c94a5cc97f900284be857c7879eb",
+  "nid": "b01f63fce562c73e1376ab950c35baa332086f97"
  },
  "/which-cash-back-site-pays-most-at-crocs/": {
-  "date": "2026-12-21",
-  "id": "976063f8dcc75abb3c020a0a6a3ead469827829e",
-  "nid": "87f69019c4cc6ea949b7c6fbf0f62869c1b0450f"
+  "date": "2026-12-22",
+  "id": "95a94a548aef65cca62eb6eb1254e3ac68a4acee",
+  "nid": "df7a21d32ce894062f4035bf3cd47c2315a37347"
  },
  "/which-cash-back-site-pays-most-at-cvs/": {
-  "date": "2026-12-21",
-  "id": "df5b81d280c87b92f35265182d76ee8cd875576d",
-  "nid": "a20c846783a4cb4322229f87360fa8324e9adb8b"
+  "date": "2026-12-22",
+  "id": "5c37b8a40aba3f45158260ecfeac3b9262a29c7e",
+  "nid": "1990e3b74115ecf6ec3456cceab439cff2a85fa7"
  },
  "/which-cash-back-site-pays-most-at-dermstore/": {
   "date": "2026-12-22",
-  "id": "a0fa408ddd99fa38589fabfaa5cf32b4ec6c916b",
-  "nid": "88077f2046d3cbe6ced480fe686a209c54508c7f"
+  "id": "3198699384325ba1bff8c5aeb46cb3a9a8079277",
+  "nid": "057ded0666afa5f4151535e25bee10038ecda718"
  },
  "/which-cash-back-site-pays-most-at-dicks-sporting-goods/": {
   "date": "2026-12-22",
-  "id": "ec2e82c894e6a0800efa356ce328d7c991bec3da",
-  "nid": "016a6ec6b13b51eb6c8dd10f5c4583e0fc220544"
+  "id": "8cbca96a02da7ddaf7026d54a9ec14f61fcf7247",
+  "nid": "b58d7d62f5c8b53b33308f9509b1c55ddcebb907"
  },
  "/which-cash-back-site-pays-most-at-doordash/": {
-  "date": "2026-12-21",
-  "id": "8f664c6011c355073b8f2acd7bd1d640004cea1b",
-  "nid": "43afdefdfc7348bf6980d1296f09a49329dcd9fb"
+  "date": "2026-12-22",
+  "id": "bcc9fae06f1c9b8c27782a617ea6e7cf80f7077a",
+  "nid": "1c2b15d4d3be65683d5dce35391de7bc02b35aff"
  },
  "/which-cash-back-site-pays-most-at-dsw/": {
-  "date": "2026-12-21",
-  "id": "55c2fcd60db5decfafa352bf7e307dd1e07d3414",
-  "nid": "d5813b6a9a142e37b6634880ea099475164033fb"
+  "date": "2026-12-22",
+  "id": "5ebbd2f03b38c2b99c9ce70f73890a3dc1e5da4e",
+  "nid": "c56d8e3cb275a445ca7bcd8c2a47308f15459cca"
  },
  "/which-cash-back-site-pays-most-at-dyson/": {
   "date": "2026-12-22",
-  "id": "d1d24953c9b376a8fb8444ebab2dfb52ced51d1e",
-  "nid": "da021d698c4e8fa8b6de7235d747aeb7f7b615fe"
+  "id": "6c60b1b81724760e7327744a1a46acd0b3bafbd5",
+  "nid": "421b80f566ac931253106541b51aac369e07b35e"
  },
  "/which-cash-back-site-pays-most-at-e-l-f-cosmetics/": {
-  "date": "2026-12-21",
-  "id": "942a877d4b04ed5ce6ca085281a42fb4f6f79f09",
-  "nid": "9f7c91c8eb6af4e1983a347bafc101bf44714224"
+  "date": "2026-12-22",
+  "id": "9eeba9763f00053ca9da58a818d2ffec5ba72d88",
+  "nid": "83ec96a9529de25723be7c692d55e17f4a2909df"
  },
  "/which-cash-back-site-pays-most-at-ebay/": {
-  "date": "2026-12-21",
-  "id": "4870d969d2b2a8147f61453f1cefce5377d0e660",
-  "nid": "95d5eda82f2978a10f5c1344c8178f2da3cf9be4"
+  "date": "2026-12-22",
+  "id": "91fce059a2d2bab9d19e55fd25af3e20e87d5985",
+  "nid": "38b160ae7996a346f67a09aceb1a419e62758559"
  },
  "/which-cash-back-site-pays-most-at-etsy/": {
-  "date": "2026-12-21",
-  "id": "a36d39de83c8e149e2401729d6fcaef4210c4f1c",
-  "nid": "3ab3154b53a295e69a25dc9a4b04578f463ac195"
+  "date": "2026-12-22",
+  "id": "cb9feff7939d01d730a934e2caac4872fad0f971",
+  "nid": "198bcd1bd2bc24e502355b8525564ffe84ca9678"
  },
  "/which-cash-back-site-pays-most-at-finish-line/": {
   "date": "2026-12-22",
-  "id": "996f964325161469bc4b4d5edf4efa74cd4e4242",
-  "nid": "010b0a7081d7350a8000d9ab21018628cd2ba4ca"
+  "id": "954c0be3ea4ef9e79784806f833e9ca4a9821910",
+  "nid": "f620ecda7ac43358a70e8a23d558ea06b5b91526"
  },
  "/which-cash-back-site-pays-most-at-foot-locker/": {
   "date": "2026-12-22",
-  "id": "bfc22332a96d9e287eb9db3c35ae0d123d373eb8",
-  "nid": "60ef1fd22d35bc6b2bdc960a59e066b199d9db80"
+  "id": "9bf21ce011a4288410e9bbc6846d9a59a991c30f",
+  "nid": "6288c502bd9767d61e560baa90c1751b000580ac"
  },
  "/which-cash-back-site-pays-most-at-ftd/": {
-  "date": "2026-12-21",
-  "id": "d05453e98488d0e0749298946e852f4f073d10d9",
-  "nid": "31dbf3149f4f584ec163a541ce269f75bdf64c0c"
+  "date": "2026-12-22",
+  "id": "f5d428a84c54db3d8e856f1b27242994ca32fa4d",
+  "nid": "aa59ed69a198ac93c7da020d324db9bdb16dc41f"
  },
  "/which-cash-back-site-pays-most-at-gamestop/": {
-  "date": "2026-12-21",
-  "id": "39b0e214041e1a76d8fe6d3443e5cb708fa29e42",
-  "nid": "970f683733c9f4fda3364e242814d658f7cc1e16"
+  "date": "2026-12-22",
+  "id": "4212be653cae53b6904c9cf633f7c1d929d3c5b1",
+  "nid": "3d4a917bdb75450e2d14f3d3aa4cbc56bf3e234a"
  },
  "/which-cash-back-site-pays-most-at-gap/": {
-  "date": "2026-12-21",
-  "id": "91eb16d872ab6f28cd2e1f5b14b2bba52d21a26e",
-  "nid": "090e20c22a1ce2da63cfd06e25cb3a008851e59a"
+  "date": "2026-12-22",
+  "id": "696636d53645020b569b520085a331267fef01b2",
+  "nid": "19cb08dd8f2b6814ad4c8caa18d3b01254bbaf05"
  },
  "/which-cash-back-site-pays-most-at-godiva/": {
   "date": "2026-12-22",
-  "id": "8bf99f1ff67ed26fa1b3f01fee27a3f9e56110f3",
-  "nid": "d8d2128e9e3f535494b836ef277f465d8019a464"
+  "id": "9e007dbacc131ca82c632f278dcc61409945554f",
+  "nid": "edd49e0fc07b23e1c7a7b4e949399341da11430d"
  },
  "/which-cash-back-site-pays-most-at-golf-galaxy/": {
-  "date": "2026-12-21",
-  "id": "5c09914305b7ab469e835e4acf45cdb2ee8f13fc",
-  "nid": "c35f6d8a35068aea78fdcccc95890de8e6b789df"
+  "date": "2026-12-22",
+  "id": "7fa869bbfdafd6fd1289c4878f233ae59b39d791",
+  "nid": "99b6ffb42c2013abfa2d6b30182daa43e8cec396"
  },
  "/which-cash-back-site-pays-most-at-hertz/": {
-  "date": "2026-12-21",
-  "id": "24e920a2a4b4f9051af0e212a701aa0a26085628",
-  "nid": "2626805ae5cc0a0cdf819f1c6e47a79d55bcb91a"
+  "date": "2026-12-22",
+  "id": "01b29dcaddd59c2a36c8153ad664ef39d53d613e",
+  "nid": "450cec1662f55c797155f1a01e48c76086fcece6"
  },
  "/which-cash-back-site-pays-most-at-hey-dude/": {
-  "date": "2026-12-21",
-  "id": "15c3cae24500a5f17a037b8a323ca8aa27b02f58",
-  "nid": "09809fee393d682106c3608edc7670f7373ec71b"
+  "date": "2026-12-22",
+  "id": "cc3619c6391f1c5eee21c4c07f75f26766957677",
+  "nid": "7a209b0a3de42bec8bd042630af8f29281af8892"
  },
  "/which-cash-back-site-pays-most-at-hm/": {
-  "date": "2026-12-21",
-  "id": "5b6defc53c84203b1d81098807591090c479e3a3",
-  "nid": "096a0e2aab8a3ff5b80824d32dfbb83856462d2f"
+  "date": "2026-12-22",
+  "id": "de67cf1f02f84ee4aef0cc48ac7e04f0ffe0b97a",
+  "nid": "8a132efb81ee31d98e20bf4ab30909eba392dcdb"
  },
  "/which-cash-back-site-pays-most-at-home-depot/": {
-  "date": "2026-12-21",
-  "id": "94a7b51b452f77fff1ac6481a6f86bfddedd46fe",
-  "nid": "2f2e3bdd3fc55932f7ed716abf17b13aa293c217"
+  "date": "2026-12-22",
+  "id": "cc42cab0db90d50d3d67e5b72d86038ee2b36d17",
+  "nid": "d4c4237b0a8caa330f24f9cd3563b54258b78e45"
  },
  "/which-cash-back-site-pays-most-at-hotels-com/": {
-  "date": "2026-12-21",
-  "id": "d63c6a136492817093c360f704f2113e0c8145d1",
-  "nid": "6c81ce1a331a7830f86ab4760436e467fd034046"
+  "date": "2026-12-22",
+  "id": "db6c291eb005a6a15bb7c9293ec29e1ab87e9777",
+  "nid": "f37c8807150e1c45a8a5b41ed3a97f8027d6eccc"
  },
  "/which-cash-back-site-pays-most-at-ihg/": {
-  "date": "2026-12-21",
-  "id": "ad048a76471d6ed22aff3ea54430fae570430777",
-  "nid": "08efc67378da72af55ec627287dbb3c0eb317c4e"
+  "date": "2026-12-22",
+  "id": "48ef9d68ee3729bb7b0d7e231316f5786ebd149a",
+  "nid": "d0c63c6087ac05be39afbe26b19505b90ff636c2"
  },
  "/which-cash-back-site-pays-most-at-instacart/": {
-  "date": "2026-12-21",
-  "id": "5fffdcc642fd7429810dafc24edf1ad4f90d5faa",
-  "nid": "87897a8df448d3fc2b8e0418d51f7e4167eda1a9"
+  "date": "2026-12-22",
+  "id": "f39aeed629866b307d57bbfa93521a257524b924",
+  "nid": "120d6f8cf96167260f71217ca546a79b46d2df24"
  },
  "/which-cash-back-site-pays-most-at-j-crew/": {
-  "date": "2026-12-21",
-  "id": "18a48be66f511213ceb709a7a3a77eda29c78232",
-  "nid": "65748080130c09444962b674a68e02db0ca15674"
+  "date": "2026-12-22",
+  "id": "f794810aff7b62a3bf80f2ecc73b46c42fe0f3a8",
+  "nid": "d495d91b2408ea64c995289130a428860744923f"
  },
  "/which-cash-back-site-pays-most-at-jcpenney/": {
   "date": "2026-12-22",
-  "id": "2ac5eb7f50671359fd3bc072a77e13844bdda25a",
-  "nid": "e30242d5b90691b66e311835b4075da59237e6b7"
+  "id": "53fbc8664ed8f0dbf265ac32c2cc366b063a88d6",
+  "nid": "e874513fbc7ce4132d66146ddd3a6f5ac1c83805"
  },
  "/which-cash-back-site-pays-most-at-kate-spade/": {
-  "date": "2026-12-21",
-  "id": "b3b09a58893fe8cf381a001517b6cfb3bd9b0e71",
-  "nid": "5ca86d006a3da7d3242cc0533ca226790684a96e"
+  "date": "2026-12-22",
+  "id": "aaf33fc559149e51c120790fb07b469042969e15",
+  "nid": "1182010652402df88ed9d07701c3e2f8f087830f"
  },
  "/which-cash-back-site-pays-most-at-kohls/": {
   "date": "2026-12-22",
-  "id": "a7d768d7a3a4cb94946469351398ddee1134b82c",
-  "nid": "6864823a5e6760344bbd5f8bdb2d91c063d239a8"
+  "id": "2a510ceacee4db655dd33f47435de90a422519c7",
+  "nid": "8c728045aed00e90e6f239a179d4e05fdce01a54"
  },
  "/which-cash-back-site-pays-most-at-lenscrafters/": {
-  "date": "2026-12-21",
-  "id": "579d35dc077e5a4c0b41e6ab7ee34d5c13b30dad",
-  "nid": "ea2373f19dff56cf9dbf998181747534658f7874"
+  "date": "2026-12-22",
+  "id": "9ade698742788953ce58e15e11769301100ca212",
+  "nid": "999219511c9da7e71dde8f911720e816c67a7964"
  },
  "/which-cash-back-site-pays-most-at-levis/": {
-  "date": "2026-12-21",
-  "id": "b975d5ad1b5cf08d0f4b8554d63d5737de2ab331",
-  "nid": "0d687a7d6511c895ac48eacef344e8827758c13e"
+  "date": "2026-12-22",
+  "id": "d37e781e06a052bdeb4c0c5ffaca295f2d5dbfad",
+  "nid": "c6a3d27c06ff1db0fcc1f9d0d3c7e58349a07ef7"
  },
  "/which-cash-back-site-pays-most-at-lg/": {
   "date": "2026-12-22",
-  "id": "f345d02214ed3bfce4abda76a9e58aed96db3b83",
-  "nid": "bd91ba90b10f4b14daf30f780ea3218b8ce5c60f"
+  "id": "f1a537074b1abc6b7b20229ede4e13da7931607d",
+  "nid": "1d9e0816e910f50441da54de425d0ef5c68f6a99"
  },
  "/which-cash-back-site-pays-most-at-lowes/": {
-  "date": "2026-12-21",
-  "id": "eae12c8e763e569216a7738877f9e6ffd6042e59",
-  "nid": "3b963fa0d092001670d0f0e34e76c49765f8cd40"
+  "date": "2026-12-22",
+  "id": "bb0c41811b2cc82d9986ce66deb948cde90f26a1",
+  "nid": "132472a4b7fed0443efe30051f79661db7ebb5d7"
  },
  "/which-cash-back-site-pays-most-at-lululemon/": {
-  "date": "2026-12-21",
-  "id": "13cb2e2b2966d74510cb16f6b84dcfcea0681209",
-  "nid": "05f0d3bd98b4305a4e81ad29a6d0d3a004677c8e"
+  "date": "2026-12-22",
+  "id": "253c69bfd4441eeb2552747898c7d3372b4c3c54",
+  "nid": "b197729ba71aa67617055c44baf340ac27cfe0db"
  },
  "/which-cash-back-site-pays-most-at-mac-cosmetics/": {
   "date": "2026-12-22",
-  "id": "bd2cb96b1912115abc3a6f459f5e348f04823af8",
-  "nid": "4e6b274fd29df367f9f1271c9a6dc84f10882249"
+  "id": "cc22546574789bda072a3e946325163414823c1e",
+  "nid": "23f5cab416493afd712d16557850cd16697cd1d4"
  },
  "/which-cash-back-site-pays-most-at-macys/": {
   "date": "2026-12-22",
-  "id": "ac3ad04b43c0f6487536515fa7b45a810e06718b",
-  "nid": "7fd5be9186f5f2522b5ecd808bc8a802aeda1c85"
+  "id": "71c418869d3f500a3c33683f82ea836739a6e217",
+  "nid": "f94e9dd00f49d5f67fc7147ca0b086cd8c6a2bac"
  },
  "/which-cash-back-site-pays-most-at-marriott/": {
-  "date": "2026-12-21",
-  "id": "b55f2452351506f992e6a89cf36d0c5917432214",
-  "nid": "2309b0b1d2cbe8173c973d3caae53ebc766789cd"
+  "date": "2026-12-22",
+  "id": "d7dc0c944fa5ee81db82c1f02a550626604ac229",
+  "nid": "81f81ec5c9e64c67f01e4ae163732781ec5475f1"
  },
  "/which-cash-back-site-pays-most-at-mcafee/": {
-  "date": "2026-12-21",
-  "id": "a0aa51fcb0259d5a9741445e5dc545b4b94dcfd1",
-  "nid": "1fb6e9c515b14894a05b84b3f936ff83b5e6ad3d"
+  "date": "2026-12-22",
+  "id": "a40f72a8a5f7fe1addb144d1567db4a52bfec136",
+  "nid": "22697037ce84de61b0629ea8ddb33639148e82de"
  },
  "/which-cash-back-site-pays-most-at-michael-kors/": {
-  "date": "2026-12-21",
-  "id": "957c9ca866936d18b3ec7f5508582c3c23bdf79d",
-  "nid": "37916ab5ac7157f1ef703209865dcbc853c4c6b3"
+  "date": "2026-12-22",
+  "id": "25207249850719166814d0b3d2dd308f495f3a8d",
+  "nid": "ff6739b023898f2d95e2aca9d75e87b0e71eab6e"
  },
  "/which-cash-back-site-pays-most-at-neiman-marcus/": {
-  "date": "2026-12-21",
-  "id": "6cb1bdb9ace63f07b14d41fdccb56f5ce5441066",
-  "nid": "f3decf333a46fe1cb774d8b33f22cd04a16865cc"
+  "date": "2026-12-22",
+  "id": "08e110271b795c03caa197c445d5de24160d1f3f",
+  "nid": "2b8ba69a88b67fbb7b96ba0f3ce2be41280e990b"
  },
  "/which-cash-back-site-pays-most-at-new-balance/": {
-  "date": "2026-12-21",
-  "id": "ee77238827cd3005a2d245695d523dde9627ac14",
-  "nid": "a5b860f8d2941e13cbd8f80628c69f796fe9f6d5"
+  "date": "2026-12-22",
+  "id": "355ca169bca4920017fc2e1f40267cab17c82ba6",
+  "nid": "4073d22af5c6c5de4e25adbd809d11073d8bdad4"
  },
  "/which-cash-back-site-pays-most-at-newegg/": {
-  "date": "2026-12-21",
-  "id": "8e03f59df76f26461ce8a6acab22f70031d3d414",
-  "nid": "bfc81034b62f7eb77b529d395b7fa5d9994d4348"
+  "date": "2026-12-22",
+  "id": "2c5833430e820d67959d996294ebc0b27bb19bb9",
+  "nid": "d3cbe63ae6fc1bc1b39ae76c953a162f14e3bf1c"
  },
  "/which-cash-back-site-pays-most-at-nike/": {
   "date": "2026-12-22",
-  "id": "2b1a6fe73418e60d945ac4abe51a503d3523631a",
-  "nid": "0132f65b037ad46220c2b595d8ebe95580c1045a"
+  "id": "6523403080be9255e24631592708df5db01d554c",
+  "nid": "058ce3e1bd45ddc943cccb31d326116036dbc1bb"
  },
  "/which-cash-back-site-pays-most-at-nordstrom/": {
-  "date": "2026-12-21",
-  "id": "4ccc6d155d114ab34846258d091bb0c268c1179f",
-  "nid": "fcbdf42769a380af81acb33cbe6bad71612242ff"
+  "date": "2026-12-22",
+  "id": "558981ebf1198ec082e0989439fef7a5bb4527fc",
+  "nid": "038f9232e8f32ac58c76df4eb77ccf67772863a1"
  },
  "/which-cash-back-site-pays-most-at-nordvpn/": {
   "date": "2026-12-22",
-  "id": "2e82c99555c1deff956d01c7beec2a8e9f404c41",
-  "nid": "d91b045f93b6c47221454f38161e2bdeba62595a"
+  "id": "905107efe83aba8b85fb6ec0335e37cbeb6c4731",
+  "nid": "78ff2e618369bfb9ceabb54a043b073867439d1e"
  },
  "/which-cash-back-site-pays-most-at-norton/": {
-  "date": "2026-12-21",
-  "id": "84ad05c9b554f8ff96bf4ed8f1b61ca64abb4fcd",
-  "nid": "fc0e4e697bc61d5b61c64e02433d10e93c5c4804"
+  "date": "2026-12-22",
+  "id": "246518aa11d1bfebc04d49af36fb05e42253560b",
+  "nid": "463e2ce4a9f3c53735cdf985d32bc467271bdd77"
  },
  "/which-cash-back-site-pays-most-at-office-depot/": {
-  "date": "2026-12-21",
-  "id": "0944f104eec9ed0f853681100338804721926ebf",
-  "nid": "02163981ff63c227d3079a90971fdead35d2aef8"
+  "date": "2026-12-22",
+  "id": "e6ca29b3c8068a29fefa235b9b9206f558bbaa2f",
+  "nid": "6fbf6ab08bd4c932fb3d006e35d13ae96186157c"
  },
  "/which-cash-back-site-pays-most-at-old-navy/": {
   "date": "2026-12-22",
-  "id": "f9a4f772eb1ef7c61fde0087f70ce9bc2ef6f83d",
-  "nid": "1dd781247cce00b73a45a5279a5705aea31ce06b"
+  "id": "de823fdacc215533eba14c6bced7dc53b44b31dd",
+  "nid": "3fed0c90d63df4e8ffaac0cffd5fdca0e24a728b"
  },
  "/which-cash-back-site-pays-most-at-origins/": {
-  "date": "2026-12-21",
-  "id": "cc5aae7a12c9c7ee62e5df081c40962e02d10b31",
-  "nid": "1c20d0cd6f650fd35209d54f4ba545b59c57c232"
+  "date": "2026-12-22",
+  "id": "a7c7f81f9c13479aa593b0af3742f49068ca58e3",
+  "nid": "a6c8769a5ddbad09386c8db08594ea1e6140e427"
  },
  "/which-cash-back-site-pays-most-at-petco/": {
   "date": "2026-12-22",
-  "id": "4e64b593735aae9bf85f71df243935a788e8671c",
-  "nid": "317bbee96a775c7498b9fe8c3cedc8a2aecc7bb8"
+  "id": "4f169674abac8b1181637756122709d299f1ecf4",
+  "nid": "7ba45a425974d9300f399310dbf9487df8f689db"
  },
  "/which-cash-back-site-pays-most-at-petsmart/": {
-  "date": "2026-12-21",
-  "id": "ad63f74efee627015d3164685468bc52815d9fd6",
-  "nid": "a7b48bd05e3766735ce1cdb0bd7781fdbacae216"
+  "date": "2026-12-22",
+  "id": "3f172f7444a32d80450d43eecbfc632e27ac674e",
+  "nid": "d4f8b8b48f4fd67d736d8c220b3fa00b48ed9abf"
  },
  "/which-cash-back-site-pays-most-at-pottery-barn/": {
-  "date": "2026-12-21",
-  "id": "93fb91144f32f2d1cf5d91b63561c8e3c3bcd881",
-  "nid": "bf4e90206383f4c6aea14927c12e375e5b780026"
+  "date": "2026-12-22",
+  "id": "fd184c3707be0fc74046a73c93ca73342688f7a3",
+  "nid": "16a0044554a770ffe6a510a4a3e2e6ae28e7b297"
  },
  "/which-cash-back-site-pays-most-at-priceline/": {
-  "date": "2026-12-21",
-  "id": "410ee2fd9844dd7920185b2ae8b3673b6026ac3e",
-  "nid": "7d77096849479939cee722a2d50671852b811ab6"
+  "date": "2026-12-22",
+  "id": "830ce9a4920bcf036d29fa58aaeadb55c75e6b7b",
+  "nid": "9d3129dec1407bd255f9ff06d55baacc41581152"
  },
  "/which-cash-back-site-pays-most-at-proflowers/": {
-  "date": "2026-12-21",
-  "id": "bc437ddc3113c23fdecce428a590b1ddb644713a",
-  "nid": "1765a0444cda6df7135513906bcdccd132fa8934"
+  "date": "2026-12-22",
+  "id": "1dd7a92abc4509115541987deb570b4c97a16a58",
+  "nid": "d3760a96c23cbd97ab883608b23c7bbd31dc3fa9"
  },
  "/which-cash-back-site-pays-most-at-ray-ban/": {
   "date": "2026-12-22",
-  "id": "b400615b76a2da8b97afa8f2fcc8fe06cf2109bf",
-  "nid": "d5430654c70a6a02865d1ab7032a55637bacf86b"
+  "id": "89bbdcb9228ac27f031bb50372167c5e7983df96",
+  "nid": "9dca49993f4dda7c054aa81756b84dcd0ee73d44"
  },
  "/which-cash-back-site-pays-most-at-saks-fifth-avenue/": {
-  "date": "2026-12-21",
-  "id": "7a8f10454d726270cd7b91dbba828acef1355529",
-  "nid": "20f7418655db89d0d826f9ed29fee0af6c34985e"
+  "date": "2026-12-22",
+  "id": "2122e38619a551b3ceabbc8c95b663bc11f12272",
+  "nid": "1b6121260c793cf9be31c2aa29670f38fe9458f3"
  },
  "/which-cash-back-site-pays-most-at-sams-club/": {
   "date": "2026-12-22",
-  "id": "59e8a672173519312331b20cfa78718faca17bae",
-  "nid": "583004750542381e7bb8ef179d4faa2ab408f533"
+  "id": "15aba924a37799dfb20d8688f603a0b4f3e2ae9a",
+  "nid": "5e335441ebd5205d1cb8b961c94b60c179a55501"
  },
  "/which-cash-back-site-pays-most-at-samsung/": {
-  "date": "2026-12-21",
-  "id": "ca4f15171a9e7496b6f6993aefeed954a14c2752",
-  "nid": "4cc93b505361f9f3e6173b137223e53bc342437a"
+  "date": "2026-12-22",
+  "id": "848d3f32b08450ba714f12d3d6fa1ff1ea972bfa",
+  "nid": "0f42c48483370a9b66f729757b1964d729db9b93"
  },
  "/which-cash-back-site-pays-most-at-sephora/": {
   "date": "2026-12-22",
-  "id": "eb84ec4a4f4d165b12e9f6a8fd23af6bc0f29586",
-  "nid": "2b1e31776f501b7cdd145683e678145aa362acc1"
+  "id": "6d594dda3d5caafb399a35f773ec2004ce15a51d",
+  "nid": "1c9f94cd070e96cae3783bcca465a4c0f764aad3"
  },
  "/which-cash-back-site-pays-most-at-shein/": {
   "date": "2026-12-22",
-  "id": "3b41e76d8bf81f935c95cce539665c4dcbcf088f",
-  "nid": "cf0e02bda1b8abfd90a46b12c72b8c55c4df9e9c"
+  "id": "e38ede8712153fee20a1265765de18a18ce5a23e",
+  "nid": "4114012bb91a50a2a35b8941689d77d545bda88d"
  },
  "/which-cash-back-site-pays-most-at-skechers/": {
-  "date": "2026-12-21",
-  "id": "e0a63c743a6fc68c4383f029ad3001e79eca5645",
-  "nid": "436d56b1d940c6368e4a1cc14fe7c1bf4c6a5aca"
+  "date": "2026-12-22",
+  "id": "7b1e1fb68056d138db7c1e0e7005e4bfb108ee8a",
+  "nid": "ba7751daf16070f3eec6a8d418184325a91bf59f"
  },
  "/which-cash-back-site-pays-most-at-sonos/": {
-  "date": "2026-12-21",
-  "id": "ad4e820d68e9ac37b4df174109e97f4e77d0beab",
-  "nid": "a7e73f442bcd845087740f198e823c11cdaf4596"
+  "date": "2026-12-22",
+  "id": "5198f4fa3f94e6ea16aa6359f13abfc2c2ddfead",
+  "nid": "d164a8a66aeecf847fdc366cab8d8377fbce54ef"
  },
  "/which-cash-back-site-pays-most-at-staples/": {
   "date": "2026-12-22",
-  "id": "37cf3d9c3b6501aebe2e456c66cae6a65248d712",
-  "nid": "89a8744f2408a7235cce4c7eb51bd94740453e15"
+  "id": "85345f455f601616429b0d5c4089f010bfb41cf6",
+  "nid": "f20ec7df47dcb6d0f211e9fe4abd784a3b451601"
  },
  "/which-cash-back-site-pays-most-at-steve-madden/": {
-  "date": "2026-12-21",
-  "id": "ea61a3fb143e55d448654b308171ff2b2865461d",
-  "nid": "f2122baab44e38907e0af8ed87afadf007e43670"
+  "date": "2026-12-22",
+  "id": "2e401d43b8582a34537f01a668746a7642c144dc",
+  "nid": "f09cef456c2f8bcd64e3de784458ea39e7dd481c"
  },
  "/which-cash-back-site-pays-most-at-stubhub/": {
   "date": "2026-12-22",
-  "id": "ee68fdafd442c79c579c42bbfbf5d8fbc6c1dd33",
-  "nid": "17b8173e806535a2e197f5110ea305086714ffd5"
+  "id": "cfe0fa0d9f6ebc596856debfbcc1b1d23c865a45",
+  "nid": "57792d99bf5b25e9f645ab829cc8b268bff6b1a4"
  },
  "/which-cash-back-site-pays-most-at-target/": {
   "date": "2026-12-22",
-  "id": "01363d946d6d549e237fdf3b5e0f5602cf8b0df0",
-  "nid": "5cfc659a22c1bb0d1062b62355b493de25b0e8b5"
+  "id": "42568e578464fd86940758c4b635eaedf5767416",
+  "nid": "89ce4e6dc7f251e7867388fd3c636322de10871e"
  },
  "/which-cash-back-site-pays-most-at-teleflora/": {
   "date": "2026-12-22",
-  "id": "80172233c93eb560ce3b2a9803c94ec9a5681dbe",
-  "nid": "f4076d57e54f14ba772a05be4b6646eab2beaf8e"
+  "id": "783298afa33a089f5841b37511b8e151e8d83aee",
+  "nid": "9b9785b2360494daf0c50225830b8dd05abf2240"
  },
  "/which-cash-back-site-pays-most-at-temu/": {
   "date": "2026-12-22",
-  "id": "6a13914f762997fa17f80ca73fe60ba5b6e17bcc",
-  "nid": "608bdd99fe2d3aa5e9f8a2ea8878fb1b5adf23a8"
+  "id": "09fc78da65f94142ed36015450e1fc965ad36c0b",
+  "nid": "9db7f181834122347dcf96b98d0fd2b8255593cf"
  },
  "/which-cash-back-site-pays-most-at-the-north-face/": {
   "date": "2026-12-22",
-  "id": "3b31155b4938acf9d3d0fb354ff486479d940915",
-  "nid": "1a001cbc1cf4363931cd1191471fca53b602ba4e"
+  "id": "cb10d5efcbb76b2e2312153c30293c8df6913766",
+  "nid": "4eff48921cb9a1825cc2e72fbbe1ce4009a85101"
  },
  "/which-cash-back-site-pays-most-at-tractor-supply/": {
-  "date": "2026-12-21",
-  "id": "ccb32c89ed305db67839a125c194591412e83305",
-  "nid": "dd52facd7e5f4454ef6744ccdda96d3bc01075d5"
+  "date": "2026-12-22",
+  "id": "ba591aa2f50b61016f2b17deeb0fb2cc69b95b4b",
+  "nid": "7406d0cad885361dc8532842fcbf3f48cef32122"
  },
  "/which-cash-back-site-pays-most-at-turbotax/": {
-  "date": "2026-12-21",
-  "id": "5e249cc75ca2027e96bf115df99b9743ee98849e",
-  "nid": "4036ba2e0794403ad4cc56fda2e559bf6f49b6ef"
+  "date": "2026-12-22",
+  "id": "5f564138da204ec69d790deb53bd2d951bc58e4a",
+  "nid": "192f3229c345abfe1555261b0e707e3b52a01f92"
  },
  "/which-cash-back-site-pays-most-at-udemy/": {
-  "date": "2026-12-21",
-  "id": "edd594d067ba1f7867269d08dfcd0c2a2af3b071",
-  "nid": "6cb4567cbb024c50c554f13c640ed3892bee94b9"
+  "date": "2026-12-22",
+  "id": "a50d206ac883e5cac47460b5e34fd7dae98ddd31",
+  "nid": "90c97efbd12ea5cd25a160c2255deccd0a286efc"
  },
  "/which-cash-back-site-pays-most-at-ulta/": {
-  "date": "2026-12-21",
-  "id": "9966d60788b696b6fd66bbaae23b68fa172a1d49",
-  "nid": "eea59e25602752346f85d4819b358aaf8c4693b7"
+  "date": "2026-12-22",
+  "id": "dd8d0c74b65e7394a4bf9e49e5ccd8f6d5533e1d",
+  "nid": "a56dc42e3de0fcc96ae4d6f88507fafdde1336be"
  },
  "/which-cash-back-site-pays-most-at-under-armour/": {
   "date": "2026-12-22",
-  "id": "96880624eb4bca83559013c611c287395e61202d",
-  "nid": "45b9ede5fbbb39105dd9b9f64bdd7deb499ac4c1"
+  "id": "2e57eb5d1475e44db0bffd4c61f1813e0469b7e7",
+  "nid": "7cac8b3fc4869b77a2376aebb9eb80f6ffc503d0"
  },
  "/which-cash-back-site-pays-most-at-verizon/": {
-  "date": "2026-12-21",
-  "id": "af5e1e5b7fe75e6b4aed00dd5a99ba8df3657e0f",
-  "nid": "cbee1cf8b199be9ed0e539a4583b2f468b5f90c8"
+  "date": "2026-12-22",
+  "id": "271c141bd4773dedd961385f0dfb72838e8a02ea",
+  "nid": "22366540bad777bb5f05fb89a5aa22c4d26a39b9"
  },
  "/which-cash-back-site-pays-most-at-viator/": {
-  "date": "2026-12-21",
-  "id": "78694c580474ead043eb188bf3b963f10e25e1f5",
-  "nid": "a457ef57a4c090d5bc30862f4c9f93a1c0521e20"
+  "date": "2026-12-22",
+  "id": "3aa548e46fe3d1e8dec9c217344dd588351e8007",
+  "nid": "95fe9979ba47bd80b25e877749fc5ee631e7d966"
  },
  "/which-cash-back-site-pays-most-at-victorias-secret/": {
-  "date": "2026-12-21",
-  "id": "e3e65e45ffdb3125b02c1dbc0375689f82a5145c",
-  "nid": "e49047ca92c0a31dd107610dae44866ac3748b7e"
+  "date": "2026-12-22",
+  "id": "a092ee4cfe60b8e31ab7aca06b746cf808a7b63b",
+  "nid": "a559fe1e6135977ae2cc82b4e0fd94d7512ff293"
  },
  "/which-cash-back-site-pays-most-at-vrbo/": {
-  "date": "2026-12-21",
-  "id": "8cb6800d2a3d55fad380d0f0eebb707d07adf80a",
-  "nid": "8612b370d77c92320ac8dfa53bed741b7e561219"
+  "date": "2026-12-22",
+  "id": "aa744fcced813ca846ab2b63dda66701c67ea115",
+  "nid": "215ff4d3f89e1307c68d8881ecf492c107bf4eba"
  },
  "/which-cash-back-site-pays-most-at-walgreens/": {
   "date": "2026-12-22",
-  "id": "bf852b131db2e8dfe5bf0d34e3c513d1b8ee707c",
-  "nid": "d8c0e01d7e912b73a06ef70c63f43423860d33c5"
+  "id": "ddddbd360fd6975e1aec3773aa6d489198b743c2",
+  "nid": "1813458f2b5d01d8ea315207a5629dda5713fbae"
  },
  "/which-cash-back-site-pays-most-at-walmart/": {
   "date": "2026-12-22",
-  "id": "5330e6acb3a8685bdb291b846fbb65ad5daa904f",
-  "nid": "4ab81712329feb6372e9731e39b7f4d62792aceb"
+  "id": "2a41d9502738e024bad63317eb1ff0651aa9f5da",
+  "nid": "4575ade1384d9090087c21b859b3223f3ad68a6b"
  },
  "/which-cash-back-site-pays-most-at-wayfair/": {
-  "date": "2026-12-21",
-  "id": "9e0f30248703ff6a2ae427baeed9c4c11ab96934",
-  "nid": "8d63a1d11d90bc481823207d77263203eab8ff8e"
+  "date": "2026-12-22",
+  "id": "668f6dcef66a1c17136b2bc27b5ae5b8a6201dc8",
+  "nid": "8ceba8bbd6ef5f773a26f24b00c9dbff89f25122"
  },
  "/which-cash-back-site-pays-most-at-williams-sonoma/": {
-  "date": "2026-12-21",
-  "id": "caddc43f87bf79c8052ebf2e8966ca137429bb09",
-  "nid": "4b0fa3690ad7e3f6629f25a2e83cafdf90d85f9b"
+  "date": "2026-12-22",
+  "id": "2aba29644968d6d190495eab7ca8150da58de4dc",
+  "nid": "192ceb25ad2a31c1b548f48589771ebeb28bd076"
  },
  "/which-cash-back-site-pays-most-at-zappos/": {
   "date": "2026-12-22",
-  "id": "45f3eeedaec9270932117fdc6ca08def46b8a920",
-  "nid": "063f9a9d3823de2e40c66797f9d9c28f86a9bfa8"
+  "id": "8db3738f5ec5e8f4b5b23d9d75d7502864c414cd",
+  "nid": "14c171a3666af7c3527e95760b8de2428bd6ef10"
  },
  "/which-cash-back-site-pays-most-today/": {
   "date": "2026-12-22",
-  "id": "48f33dec26375145ffc3cf114596df1d9c5bd1b2",
-  "nid": "cbdd37e001fc279bdb8b3b4bb75ac9e3a8ce35a4"
+  "id": "211a6ad8e004c511de18ba54f66ffa42dd4b495d",
+  "nid": "9e844b5583e669e67cbfac3410e647179c2ef74c"
  }
 }

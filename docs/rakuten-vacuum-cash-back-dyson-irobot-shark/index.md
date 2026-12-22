@@ -4,9 +4,9 @@ Source: https://itsworththefee.com/rakuten-vacuum-cash-back-dyson-irobot-shark/
 Facts checked: 2026-12-07
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-Headline rates in the reading of December 22, 2026: Dyson 1% (10% on December 7), iRobot 2% (10% on December 7). The rest of this page is as checked on December 7, 2026.
-
 On the morning of December 7, 2026, Rakuten paid 10% cash back at Dyson and 10% at iRobot, the maker of the Roomba. Both pages showed the rate as raised: Dyson "was 1%" and iRobot "was 2%". SharkNinja read 2%. On a vacuum that costs $500 after discounts, 10% is $50 back, and 2% is $10.
+
+Headline rates in the reading of December 22, 2026: Dyson 1% (10% on December 7), iRobot 2% (10% on December 7). The rest of this page is as checked on December 7, 2026.
 
 This page is information, not financial advice. The button on this page is this site's own refer-a-friend link for Rakuten. If you join through it and qualify, the person who runs this site also gets a bonus from Rakuten. Rates change, often overnight, so the store's Rakuten page on the day you buy is the one that counts.
 

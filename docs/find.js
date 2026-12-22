@@ -200,7 +200,7 @@
         var a = document.querySelector('main a.btn[data-go]');   /* a join button only, never a rate link */
         if (!a || a.getBoundingClientRect().top < window.innerHeight) return;
         var st = document.createElement('style');
-        st.textContent = '.joinbar{position:fixed;left:0;right:0;bottom:0;z-index:49;background:#fff;border-top:1px solid #cfcfcf;box-shadow:0 -2px 12px rgba(0,0,0,.1);padding:8px 10px;display:flex;align-items:center;gap:8px;font-size:12px;line-height:1.3;color:#444}.joinbar .btn{flex:0 0 auto;margin:0}.joinbar span{flex:1 1 auto}.joinbar button{flex:0 0 auto;font:inherit;font-size:20px;line-height:1;width:32px;height:32px;border:0;background:none;color:#444;cursor:pointer}';
+        st.textContent = '.joinbar{position:fixed;left:0;right:0;bottom:0;z-index:49;background:#fff;border-top:1px solid #cfcfcf;box-shadow:0 -2px 12px rgba(0,0,0,.1);padding:8px 10px;display:flex;align-items:center;gap:8px;font-size:12px;line-height:1.3;color:#444}.joinbar .btn{flex:0 1 auto;min-width:0;margin:0;white-space:normal;text-align:center}.joinbar span{flex:1 1 84px;min-width:0}.joinbar button{flex:0 0 32px;padding:0;font:inherit;font-size:20px;line-height:1;width:32px;height:32px;border:0;background:none;color:#444;cursor:pointer}@media(max-width:480px){.joinbar{flex-wrap:wrap;gap:6px 8px}.joinbar span{order:-2;flex:1 1 200px}.joinbar button{order:-1}.joinbar .btn{flex:1 1 100%}}';
         document.head.appendChild(st);
         var b = document.createElement('div'); b.className = 'joinbar'; b.setAttribute('role', 'region'); b.setAttribute('aria-label', 'Join link');
         var l = document.createElement('a'); l.className = 'btn small'; l.rel = 'sponsored nofollow'; l.href = a.getAttribute('href');
@@ -216,15 +216,36 @@
             : k == 'capitaloneshopping' ? w.match(/gave (\$\d+ in rewards) to a new user [^;]*?spends at least (\$\d+) /) : null;
           if (m) say = m[1] + ' after ' + m[2] + (k == 'rakuten' ? ' of qualifying purchases' : ' of purchases');
         }
-        /* Capital One Shopping pays nothing without its browser extension (owner 2026-12-22): the bar names that step too */
-        if (a.getAttribute('data-go') == 'capitaloneshopping') say = say.replace(/^(\$\d+ in rewards) after (\$\d+) of purchases$/, '$1: add its extension, spend $2');
+        /* Capital One Shopping pays nothing without its browser extension (owner 2026-12-22): the bar names that step too, and that no Android phone can add it */
+        if (a.getAttribute('data-go') == 'capitaloneshopping') say = say.replace(/^(\$\d+ in rewards) after (\$\d+) of purchases$/, '$1: add its extension (computer or iPhone), spend $2');
         s.textContent = (say ? say + '. ' : '') + 'Referral link: we earn.';
         var x = document.createElement('button'); x.type = 'button'; x.setAttribute('aria-label', 'Close'); x.textContent = '×';
-        x.onclick = function () { b.remove(); try { sessionStorage.setItem('wtf_bar_x', '1'); } catch (e) {} };
+        x.onclick = function () { b.remove(); fit(); try { sessionStorage.setItem('wtf_bar_x', '1'); } catch (e) {} };
         b.appendChild(l); b.appendChild(s); b.appendChild(x); document.body.appendChild(b);
-        var fit = function () { var c = document.querySelector('.cookiebar:not(.intop)'); b.style.bottom = (c ? Math.round(c.getBoundingClientRect().height) : 0) + 'px'; };
-        fit(); document.addEventListener('click', function () { setTimeout(fit, 60); }); addEventListener('load', fit);
-        if ('IntersectionObserver' in window) new IntersectionObserver(function (es) { b.style.display = es[0].isIntersecting ? 'none' : ''; }).observe(a);
+        /* Owner 2026-12-22 (a helper pressed everything on a small phone): at 320 px half the cross was off the screen; the last lines of a page could not be
+           scrolled out from under the bars; a phone turned on its side, or back, left the bar over the headline or under the cookie notice; and it covered
+           the store list while somebody typed. fit() now runs at every such moment: where the bar sits, whether it shows, and the room below the page. */
+        var seen = false, typing = false;
+        var fit = function () {
+          var c = document.querySelector('.cookiebar:not(.intop)'), h = c ? Math.ceil(c.getBoundingClientRect().height) : 0, on = document.body.contains(b);
+          b.style.bottom = h + 'px';
+          b.style.display = seen || typing || innerHeight < 420 ? 'none' : '';
+          tall = Math.max(tall, b.offsetHeight);
+          document.body.style.paddingBottom = h + (on ? tall : 0) ? h + (on ? tall : 0) + 'px' : '';
+        }, tall = 0;
+        fit(); document.addEventListener('click', function () { setTimeout(fit, 60); }); addEventListener('load', fit); addEventListener('resize', fit);
+        var field = function (e) { return /^(INPUT|TEXTAREA|SELECT)$/.test(e.target.tagName); };
+        document.addEventListener('focusin', function (e) { if (field(e)) { typing = true; fit(); } });
+        document.addEventListener('focusout', function (e) { if (field(e)) setTimeout(function () { typing = false; fit(); }, 250); });
+        /* away while one of the page's own buttons to the same place is on the screen (until 2026-12-22 only the first one counted) */
+        var same = [].slice.call(document.querySelectorAll('main a.btn[data-go="' + a.getAttribute('data-go') + '"]'));
+        if ('IntersectionObserver' in window) {
+          var io = new IntersectionObserver(function (es) {
+            es.forEach(function (e) { e.target.wtfSeen = e.isIntersecting; });
+            seen = same.some(function (e) { return e.wtfSeen; }); fit();
+          });
+          same.forEach(function (e) { io.observe(e); });
+        }
         if (window.gtag) gtag('event', 'joinbar_shown', { link: a.getAttribute('data-go'), page_path: location.pathname });
       } catch (e) {}
     };

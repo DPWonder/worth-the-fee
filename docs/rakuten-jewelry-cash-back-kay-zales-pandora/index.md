@@ -4,9 +4,9 @@ Source: https://itsworththefee.com/rakuten-jewelry-cash-back-kay-zales-pandora/
 Facts checked: 2026-12-10
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-Headline rates in the reading of December 22, 2026: Kay Jewelers 2% (10% on December 10), Jared 2% (10% on December 10), Zales 2%, Pandora 2%. The rest of this page is as checked on December 10, 2026.
-
 On the morning of December 10, 2026, Rakuten paid 10% at Kay Jewelers and 10% at Jared, up from 2% at both the morning before. Zales stayed at 2% and Pandora at 2%. The last time Kay, Jared and Zales were at 10% (December 7), the rate lasted one day and was back to 2% on December 8, so a raised jewelry rate here has not lasted.
+
+Headline rates in the reading of December 22, 2026: Kay Jewelers 2% (10% on December 10), Jared 2% (10% on December 10), Zales 2%, Pandora 2%. The rest of this page is as checked on December 10, 2026.
 
 This page is information, not financial advice. Rates change daily, so the rate on the store's Rakuten page when you start the trip is the one that counts. Today's readings for every tracked store are on [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
