@@ -2912,6 +2912,10 @@ def quick_join():
 # A page whose test is still being read gets it by itself the day after its read day (move the day here when a test is extended). Undo: TIP_ON = False.
 TIP_ON = True
 TIP_PAGE = "rakuten-bonus-qualifying-purchase-what-counts"   # the long answer: it is the tip, so it carries none
+# Owner 2026-12-22, 12:30 PM: most of our visitors come from ChatGPT, and 14 of 15 people who joined and never bought show no order at all. A member who lets
+# ChatGPT open the store has no click at Rakuten, so that order brings neither cash back nor the bonus. The tip says so and names the page with the steps.
+# Without that page the clause goes by itself.
+TIP_CHAT = "rakuten-cash-back-when-you-buy-through-chatgpt"
 TIP_FROM = {"rakuten-best-buy-cash-back-how-it-works": "2026-12-24", "rakuten-when-do-you-get-paid": "2026-12-26", "rakuten-cvs-cash-back-how-it-works": "2026-12-27",
             "rakuten-triple-cash-back-december-2026": "2026-12-27", "rakuten-sign-up-bonus-today": "2026-12-27", "rakuten-in-store-cash-back-how-it-works": "2026-12-28",
             "rakuten-rate-history": "2026-12-28", "rakuten-gift-cards-cash-back": "2026-12-28", "average-rakuten-cash-back-rate-today": "2026-12-29",
@@ -2985,8 +2989,10 @@ def first_order_tip():
         return 0
     ideas = everyday_orders()
     plan = (f'<strong>No order planned yet?</strong> Take something you buy anyway: on {date.fromisoformat(RATE_DAY).strftime("%B %-d, %Y")} Rakuten showed {esc(ideas)}. ' if ideas else "")
+    said = "even when ChatGPT has already opened the store for you"
+    chat = f'<a href="{BASE}{TIP_CHAT}/">{said}</a>, ' if _has_content(TIP_CHAT) else ""
     tip = (f'<p class="fine firstorder"><strong>Just joining Rakuten does not bring the ${amt} bonus; one order with {_ASKS} of items that earn cash back can.</strong> You have {_DAYS} from joining'
-           f'<span data-by="{int(days.group(1)) - 1}"></span>. Order early: confirming an order typically takes 3 to 14 weeks. Smaller orders add up. {plan}Start at Rakuten\'s site, app or browser extension before you fill the cart, '
+           f'<span data-by="{int(days.group(1)) - 1}"></span>. Order early: confirming an order typically takes 3 to 14 weeks. Smaller orders add up. {plan}Start at Rakuten\'s site, app or browser extension before you fill the cart, {chat}'
            f'and pay for it yourself. Amazon.com orders, most gift cards, and orders returned, canceled or exchanged do not count. '
            f'<a href="{BASE}{TIP_PAGE}/">What counts, in full</a>.</p>')
     short = tip.replace(plan, "") if plan else tip
@@ -3011,7 +3017,8 @@ def first_order_tip():
             continue
         last = max(ends)
         for e in sorted(set(ends), reverse=True):
-            page = page[:e] + (on_store_page(page_of[slug]) if slug in page_of else tip) + (_TIP_DAY if e == last else "") + page[e:]
+            words = on_store_page(page_of[slug]) if slug in page_of else tip
+            page = page[:e] + (words.replace(chat, said + ", ") if slug == TIP_CHAT and chat else words) + (_TIP_DAY if e == last else "") + page[e:]
         f.write_text(page)
         n += 1
     return n
