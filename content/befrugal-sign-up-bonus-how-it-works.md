@@ -1,13 +1,13 @@
 ---
 title: How does the BeFrugal $10 sign-up bonus work, and what counts?
 slug: befrugal-sign-up-bonus-how-it-works
-description: Read December 1, 2026: BeFrugal's sign-up bonus is $10, paid after you earn $10 in cash back (referred) or $20 (join form) within a year. 112 stores excluded.
+description: Read December 1, 2026: BeFrugal's sign-up bonus is $10, paid after you earn $10 in cash back (referred) or $20 (join form) within a year. 110 stores excluded.
 topic: more
 cta: befrugal
 checked: 2026-12-01
 ---
 
-BeFrugal's sign-up bonus is $10, and it is earned by cash back, not by joining: as read on December 1, 2026, its refer-a-friend page says a referred new member gets the $10 once they earn $10 in cash back, and the bonus terms on its general join form say $20 in cash back within one year. Cash back from 112 listed stores, from its Gift Card Mall and from BeFrugal Rewards does not count toward either figure.
+BeFrugal's sign-up bonus is $10, and it is earned by cash back, not by joining: as read on December 1, 2026, its refer-a-friend page says a referred new member gets the $10 once they earn $10 in cash back, and the bonus terms on its general join form say $20 in cash back within one year. Cash back from 110 listed stores (the list of December 22, 2026), from its Gift Card Mall and from BeFrugal Rewards does not count toward either figure.
 
 This page is information, not financial advice. The button on this page is this site's own refer-a-friend link; if you join through it and earn $10 or more in cash back within 365 days, the person who runs this site gets a $15 bonus from BeFrugal (its refer-a-friend page, read December 4, 2026).
 
@@ -53,7 +53,7 @@ Rates change daily. A store shown as "up to" a rate pays less in some categories
 
 | Does not count toward the bonus | Where BeFrugal says so |
 |---|---|
-| Cash back from the 112 stores on its exclusions list, effective December 1, 2026 | Bonus exclusions page |
+| Cash back from the 110 stores on its exclusions list, effective December 22, 2026 | Bonus exclusions page |
 | Earnings from the BeFrugal Gift Card Mall | Bonus exclusions page and terms |
 | Earnings from BeFrugal Rewards | Bonus exclusions page |
 | Bonuses and earnings from non-purchase activity | Refer-a-friend terms, in the rule for the referrer's $15; for the new member's $10, not confirmed |
@@ -61,7 +61,7 @@ Rates change daily. A store shown as "up to" a rate pays less in some categories
 | An order paid with a gift card, at most stores | Cash Back FAQ |
 | An order using a coupon not posted on BeFrugal | Cash Back FAQ: cash back is not guaranteed |
 
-The excluded stores are mostly subscriptions and services. The list read on December 1, 2026 included Instacart, DoorDash, Uber Eats, HelloFresh, Factor, AT&T Wireless, Xfinity Mobile, Visible, DIRECTV, NordVPN, ExpressVPN, Norton, Grammarly, QuickBooks, Stitch Fix, Thrive Market, WeightWatchers and Western Union. Large store chains such as those in the table above were not on it that day.
+The excluded stores are mostly subscriptions and services. The list read on December 22, 2026 has 110 names, two fewer than on December 1, and includes Instacart, DoorDash, Uber Eats, HelloFresh, Factor, AT&T Wireless, Xfinity Mobile, Visible, DIRECTV, NordVPN, ExpressVPN, Norton, Grammarly, QuickBooks, Stitch Fix, Thrive Market, WeightWatchers and Western Union. Large store chains such as those in the table above are not on it.
 
 ## The steps
 
@@ -102,7 +102,7 @@ $10, as shown on BeFrugal's home page, store pages and refer-a-friend page on De
 No. The refer-a-friend page asks a referred member to earn $10 in cash back first, and the join form's bonus terms ask for $20 within one year.
 
 **Which stores do not count toward the BeFrugal bonus?**
-The 112 on its bonus exclusions list dated December 1, 2026, including Instacart, DoorDash and Uber Eats, plus its Gift Card Mall and BeFrugal Rewards.
+The 110 on its bonus exclusions list dated December 22, 2026, including Instacart, DoorDash and Uber Eats, plus its Gift Card Mall and BeFrugal Rewards.
 
 Comparing programs: [which cash back site has the biggest sign-up bonus, read December 13, 2026](/cash-back-sign-up-bonuses-compared/) puts BeFrugal's $10 beside Capital One Shopping, Rakuten and Fetch.
 
