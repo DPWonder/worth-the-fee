@@ -596,6 +596,33 @@ def _open_test_pages():
 
 
 OPEN_TEST_PAGES = _open_test_pages()
+
+
+def fingerprint(text):
+    return hashlib.sha256(text.encode()).hexdigest()[:16]
+
+
+def _build_lists():
+    """What the build needs from the private files: the protected pages with the shape of their titles, and the pages a running test holds.
+    The cloud's morning build has no private files. Until 2026-12-22 it therefore shortened no title: on each morning it read first
+    (December 19, 21 and 22) about 320 pages showed another title for some 40 minutes, and the search engines were told twice that these
+    pages had changed. Now every build on the Mac writes both lists as fingerprints into research/build-lists.json, and a build without
+    the private files reads them there; both go through the same comparison. None: no list at all, and no title is shortened."""
+    try:
+        prot = json.loads((ROOT / "research" / "private" / "protected.json").read_text())
+        return {"titles": {fingerprint(k): fingerprint((v or {}).get("title", "")) for k, v in sorted(prot.items())},
+                "held": sorted(fingerprint(s) for s in OPEN_TEST_PAGES)}
+    except Exception:
+        pass
+    try:
+        got = json.loads(BUILD_LISTS_FILE.read_text())
+        return {"titles": dict(got["titles"]), "held": list(got["held"])}
+    except Exception:
+        return None
+
+
+BUILD_LISTS_FILE = ROOT / "research" / "build-lists.json"
+BUILD_LISTS = _build_lists()
 LIVE_ALIASES = {"Kay": "Kay Jewelers"}       # a short name a title uses -> the store as the readings name it
 LIVE_SKIP_WORDS = ("bonus", "referral", "sign-up", "join")   # join pages are never touched by this
 LIVE_MAX = 8
@@ -612,7 +639,7 @@ def multi_today(pg):
     reading. Not on single-store pages (they have their own line), the holiday pages (their own line), join pages, or a
     page held by an open test. Returns {"html", "text", "day", "long"} or None. Undo: return None here."""
     slug = pg["slug"]
-    if not RATE_DAY or pg.get("topic") != "rakuten" or slug in STORE_RATES or slug in OPEN_TEST_PAGES:
+    if not RATE_DAY or pg.get("topic") != "rakuten" or slug in STORE_RATES or fingerprint(slug) in (BUILD_LISTS or {}).get("held", ()):
         return None
     if slug in globals().get("HOLIDAY_SLUGS", {}) or any(w in slug for w in LIVE_SKIP_WORDS) or store_reading(slug):
         return None
@@ -2742,32 +2769,25 @@ def first_order_line():
             f'<a href="{BASE}{BONUSES_PAGE}">cash back sign-up bonuses compared</a>.</p>')
 
 
-try:
-    PROTECTED_TITLES = {k: (v or {}).get("title", "") for k, v in
-                        json.loads((ROOT / "research" / "private" / "protected.json").read_text()).items()}
-    PROTECTED = set(PROTECTED_TITLES)
-except Exception:
-    PROTECTED, PROTECTED_TITLES = None, {}   # without the list, no title is shortened
-
-
 def short_title(title, path):
     """The <title> search engines show, at most about 65 characters, on pages that are NOT protected (outside review 6,
     2026-12-04: 361 of 559 titles were cut off in results). The page's H1 is untouched. First the " | Worth the Fee"
     ending goes; if still too long, the question before a colon or dash is kept when it is at least 25 characters."""
     slug = path.strip("/")
-    if PROTECTED is None or not slug or len(title) <= 65:
+    if BUILD_LISTS is None or not slug or len(title) <= 65:
         return title
-    if slug in PROTECTED:
+    want = BUILD_LISTS["titles"].get(fingerprint(slug))
+    if want is not None:
         # A page protected after its title was shortened keeps the shortened title it had (pulse 2026-12-06: the
         # Capital One Shopping referral link page regained " | Worth the Fee" the moment it was protected).
         # The same holds for a title cut at its colon before protection (owner review 2026-12-07: the Capital One
         # Shopping vs-directly page was protected with its colon-cut title).
-        want = PROTECTED_TITLES.get(slug, "")
+        shape = lambda x: fingerprint(re.sub(r"\d+", "#", x))
         t = title.removesuffix(f" | {NAME}")
         cands = [t] + [t.split(sep, 1)[0] for sep in (": ", " - ", " — ") if 25 <= len(t.split(sep, 1)[0]) <= 65]
-        if want and re.sub(r"\d+", "#", title) != want:
+        if want != fingerprint("") and shape(title) != want:
             for c in cands:
-                if re.sub(r"\d+", "#", c) == want:
+                if shape(c) == want:
                     return c
         return title
     t = title.removesuffix(f" | {NAME}")
@@ -3189,10 +3209,11 @@ def _keep_list():
     except Exception:
         return None   # no list: nothing is trimmed
 GOOGLE_KEEP = _keep_list()
-try:
-    PROTECTED_SLUGS = set(json.loads((ROOT / "research" / "private" / "protected.json").read_text()))
-except Exception:
-    PROTECTED_SLUGS = set()
+class _Protected:
+    """The protected pages, asked by address; known as fingerprints, so the cloud's build answers the same (see _build_lists)."""
+    def __contains__(self, slug):
+        return fingerprint(slug) in (BUILD_LISTS or {}).get("titles", {})
+PROTECTED_SLUGS = _Protected()
 def google_keep(slug):
     s = slug.strip("/")
     return GOOGLE_KEEP is None or s in GOOGLE_KEEP or s in PROTECTED_SLUGS
@@ -4958,6 +4979,10 @@ b.addEventListener('click',function(){{try{{localStorage.setItem('wtf_noga','1')
     fresh = {p["slug"] + "/" for p in pages if str(p.get("checked", "")) == str(date.today())}
     first = [u for u in changed if (u + "index.html") not in before or u.rstrip("/") in prot or u in fresh]
     (ROOT / "changed-first.txt").write_text("".join(SITE + u + "\n" for u in first))
+    if (ROOT / "research" / "private" / "protected.json").exists() and BUILD_LISTS:
+        lists = json.dumps(BUILD_LISTS, indent=0, sort_keys=True) + "\n"
+        if not BUILD_LISTS_FILE.exists() or BUILD_LISTS_FILE.read_text() != lists:
+            BUILD_LISTS_FILE.write_text(lists)
     (ROOT / "urls.txt").write_text("\n".join(SITE + u for u, _ in urls) + "\n")
     stale = store_freshness_problems(pages)
     if stale:
