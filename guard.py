@@ -23,6 +23,7 @@ page with a ChatGPT visit in the last 14 days is added as it stands, a page with
   guard.py --renew                     bring the list up to date (publish.sh, after a publish that went through; the check itself only reads)
 """
 import csv, datetime, difflib, html, json, re, sys, urllib.request
+import subprocess
 from pathlib import Path
 
 ROOT = Path(__file__).parent
@@ -220,6 +221,21 @@ def lock_state():
     return (json.loads(LOCK.read_text()) if LOCK.exists() else {}), january
 
 
+PUBLISHED = "origin/main"
+
+
+def by_hand(slug, want):
+    """Did a person change what writes this page's opening since the last publish? Yes when its own file no longer carries the locked title or first paragraph, when
+    that file, the code, the link texts or the next month's pages differ from what is published, or when git cannot say. No: then the other words come from the
+    morning's readings (a day on which no rate went up, a store that stopped paying), and stopping the publish would leave the whole site a day old for nothing."""
+    old, src = want.get("source") or {}, written(own_file(slug))
+    if old and src and (shape(old["title"]) != shape(src["title"]) or alike(old["first"], src["first"]) < 0.75):
+        return True
+    files = sorted(p.name for p in ROOT.glob("*.py")) + ["links.json", "content-next", f"content/{slug}.md"]
+    r = subprocess.run(["git", "diff", "--name-only", PUBLISHED, "--", *files], cwd=ROOT, capture_output=True, text=True)
+    return r.returncode != 0 or bool(r.stdout.strip())
+
+
 def check_lock():
     """The lock, on the freshly built docs/: (problems, pages locked). It only reads: the January rehearsal runs it on made-up readings."""
     lock, january = lock_state()
@@ -227,7 +243,11 @@ def check_lock():
     for s, want in lock.items():
         if new_edition(s):                          # the join page of the new month replaces the old one by itself
             continue
-        for part, kept, before, now in lock_breaches(s, want, built(s), own_file(s), january):
+        found = lock_breaches(s, want, built(s), own_file(s), january)
+        if found and not by_hand(s, want):
+            print(f"Lock: {s or 'HOME'} opens with other words this morning ({', '.join(f[0] for f in found)}); nobody changed the page or the code, so they come from the readings. Not stopped.")
+            continue
+        for part, kept, before, now in found:
             out.append(f"{s or 'HOME'} ({want['by']}): {part} reworded, {round(kept * 100)}% of it kept\n     was: {before[:300]}\n     now: {now[:300]}")
     return out, len(lock)
 
