@@ -12,7 +12,7 @@ This page is information, not financial advice. The button on this page is this 
 
 | Where it was read | What it said | Spending asked | Read |
 |---|---|---|---|
-| Amex Platinum Card page (americanexpress.com), signed out | "As high as 175,000" Membership Rewards points; $895 fee | $12,000 in the first 6 months | December 22, 2026, 1:20 PM PT |
+| Amex Platinum Card page (americanexpress.com), signed out | "As high as 175,000" Membership Rewards points; $895 fee | $12,000 in the first 6 months | December 22, 2026, 1:11 PM PT |
 | Amex referral page for the Platinum Card | "As high as 175,000" Membership Rewards points; $895 fee | $12,000 in the first 6 months | December 16, 2026, morning |
 | Pre-qualify check on the Platinum Card page (americanexpress.com) | "Up to 150,000 points"; headline offer did not load signed out | Not stated in the check | December 14, 2026, 11 PM PT |
 | Amex referral page for the Platinum Card | "As high as 175,000" Membership Rewards points; $895 fee | $12,000 in the first 6 months | December 12, 2026, morning |
