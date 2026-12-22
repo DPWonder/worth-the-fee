@@ -49,7 +49,7 @@ A TV does earn: [what a TV earns on Rakuten at Best Buy, LG, Samsung, Sony and S
 
 Best Buy on three cash back sites, read every morning since December 3: [which cash back site pays the most at Best Buy](/which-cash-back-site-pays-the-most-at-best-buy/).
 
-A vacuum earns more today: [Dyson and iRobot at 10% on Rakuten, Shark at 2%](/rakuten-vacuum-cash-back-dyson-irobot-shark/), read December 7, 2026.
+A vacuum, read {{rates_read}}: [Dyson {{rate:Dyson}}, iRobot {{rate:iRobot}}, Shark {{rate:SharkNinja}} on Rakuten](/rakuten-vacuum-cash-back-dyson-irobot-shark/).
 
 More gifts, read December 7, 2026: [a Stanley cup, or YETI](/rakuten-stanley-cup-cash-back-vs-yeti/), [a KitchenAid mixer and kitchen gifts](/rakuten-kitchenaid-mixer-cash-back-kitchen-gifts/), [an Apple Watch, Garmin or Galaxy Watch](/rakuten-smartwatch-cash-back-apple-watch-garmin-samsung/).
 

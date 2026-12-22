@@ -54,7 +54,7 @@ Dyson's own exclusions cover accessories and spare parts, so a replacement attac
 
 More on each store: [Rakuten at Dyson](/rakuten-dyson-cash-back-how-it-works/), [at Ulta](/rakuten-ulta-cash-back-how-it-works/), [at Sephora](/rakuten-sephora-cash-back-how-it-works/). Other gifts: [AirPods, iPad and Apple gifts](/rakuten-cash-back-on-airpods-ipad-apple-gifts/), [PS5, Switch and Xbox](/rakuten-cash-back-on-ps5-switch-xbox-consoles/), [Ray-Ban and Oakley Meta glasses](/rakuten-ray-ban-oakley-meta-glasses-cash-back/).
 
-A vacuum earns more today: [Dyson and iRobot at 10% on Rakuten, Shark at 2%](/rakuten-vacuum-cash-back-dyson-irobot-shark/), read December 7, 2026.
+A vacuum, read {{rates_read}}: [Dyson {{rate:Dyson}}, iRobot {{rate:iRobot}}, Shark {{rate:SharkNinja}} on Rakuten](/rakuten-vacuum-cash-back-dyson-irobot-shark/).
 
 ## Quick answers
 

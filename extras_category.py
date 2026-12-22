@@ -20,24 +20,35 @@ The alert is the site's existing one (build.alert_box's form, same Apps Script, 
 HEADLINE rate at the store rises. The category question is optional and is recorded with the request (the form's "src"
 field, e.g. "cat:dell-laptop"; the site script's own "src", the referrer, comes second and is ignored by the Apps Script)
 and as a GA event "alert_category". It promises nothing more than that: a category gets its own daily reading only when
-readers ask for it. Sign read on 2026-12-17: 2 category choices sent with an alert request. Undo: SLUGS = {}."""
+readers ask for it. Sign read on 2026-12-17: 2 category choices sent with an alert request. Undo: SLUGS = {}.
+
+Owner 2026-12-22: the table still gave the reading typed by hand on December 12 (a Dell laptop 6%; it stood at 1% ten days later). Both sites' own lists are now read
+with the morning's rates (tiers.py), so the rows below name the lines and build.item_list() fills them, with BeFrugal's beside them. A line gone from a list says so."""
 from datetime import date
 
 SLUGS = {"which-cash-back-site-pays-the-most-at-best-buy": "Best Buy"}
-READ = {"Best Buy": "2026-12-12"}
-# (what you are buying, what Rakuten's Best Buy page listed for it on READ, value recorded with an alert request)
+# (what you are buying, the line on Rakuten's list, BeFrugal's: a line of its list, "+" for its line of all other items, "-Laptops" for nothing while
+# "Laptops" stands on its list of what earns nothing; the value recorded with an alert request)
 ROWS = {"Best Buy": [
-    ("Sonos headphones, an HP printer or a Sony sound bar", "7.5%", "sonos-hp-sony-soundbar"),
-    ("A Dell laptop", "6% on the rate list; laptops are also on the excluded list, so not confirmed", "dell-laptop"),
-    ("Blink home security", "6%", "blink"),
-    ("An Acer laptop or a Dyson appliance", "5% on the rate list; for a laptop not confirmed (laptops are also on the excluded list)", "acer-dyson"),
-    ("Ring", "3%", "ring"),
-    ("A TCL TV", "2%", "tcl-tv"),
-    ("Ninja or Shark", "2%", "ninja-shark"),
-    ("A GE or GE Profile appliance", "1.5%", "ge-appliance"),
-    ("Most other categories", "1%", "other-category"),
-    ("An Apple product, a game console, a gift card, a service or a warranty", "Nothing", "apple-console-giftcard"),
+    ("HP printers, except laser", "HP Printers", "HP Printers", "hp-printer"),
+    ("HP laser printers", "HP Laser Printers", "HP Printers", ""),
+    ("Amazon tablets", "Amazon Tablets", "Amazon Tablets", "amazon-tablet"),
+    ("Sonos headphones", "Sonos Headphones", "Sonos Headphones", "sonos"),
+    ("Sony sound bars", "Sony Sound Bars", "Sony Sound Bars", "sony-soundbar"),
+    ("Blink home security*", "Blink Home Security and Video", "Blink Home Security & Monitoring", "blink"),
+    ("Dyson appliances", "Dyson Appliances", "Dyson Small Appliances, Health, Wellness & Personal Care", "dyson"),
+    ("Ninja or Shark appliances", "Ninja Appliances", "Shark | Ninja Brand Small Appliances, Health, Wellness & Personal Care", "ninja-shark"),
+    ("Dell laptops*", "Dell Laptops", "Dell Laptops", "dell-laptop"),
+    ("LG laptops*", "LG Laptops", "LG Laptops", "lg-laptop"),
+    ("Select Lenovo laptops*", "Select Lenovo Laptops", "-Laptops", "lenovo-laptop"),
+    ("Acer laptops*", "Acer Laptops", "-Laptops", "acer-laptop"),
+    ("LG TVs", "LG TVs", "+", "lg-tv"),
+    ("Roku TVs", "Roku Brand TVs", "Roku Flat-Screen TVs", "roku-tv"),
+    ("Samsung TVs", "Samsung TVs", "+", "samsung-tv"),
+    ("Items neither list names, if not excluded", "All other items that are not excluded", "+", "other-category"),
 ]}
+NOTHING = {"Best Buy": ("Apple products, game consoles, gift cards, services", "apple-console-giftcard", ("Apple", "Consoles", "Gift Cards", "Services"))}
+STAR = {"Best Buy": "Both sites also name laptops in general among the items that earn nothing there, and Rakuten names security products, so these rates are not confirmed until the cash back posts."}
 MORE = {"Best Buy": ("rakuten-best-buy-cash-back-how-it-works/", "Rakuten at Best Buy: every reading and the full exclusions")}
 
 
@@ -45,16 +56,37 @@ def _long(d):
     return date.fromisoformat(d).strftime("%B %-d, %Y")
 
 
+def _table(b, store):
+    """(day the lists were read, [(what, Rakuten's rate, BeFrugal's rate)]) or None when Rakuten's list was never read."""
+    rk, bf = b.item_list("rakuten", store), b.item_list("befrugal", store)
+    if store not in ROWS or not rk:
+        return None
+    gone = b.item_nothing(store)
+    line = lambda got, hit: next((r for r, items in (got[1] if got else []) if any(hit(i) for i in items)), "not on its list")
+
+    def befrugal(z):
+        if z.startswith("-") and z[1:] in gone:
+            return "nothing"
+        return line(bf, lambda i: i.startswith("All other items")) if z[:1] in "+-" else line(bf, lambda i: i == z)
+    rows = [(what, line(rk, lambda i: i == a), befrugal(z)) for what, a, z, _ in ROWS[store]]
+    if store in NOTHING:
+        rows.append((NOTHING[store][0], "nothing", "nothing" if all(x in gone for x in NOTHING[store][2]) else "see its terms"))
+    return _long(rk[0]), rows
+
+
 def block(b, store):
-    if store not in ROWS:
+    got = _table(b, store)
+    if not got:
         return ""
-    e, day = b.esc, _long(READ[store])
-    rows = "".join(f"<tr><td>{e(what)}</td><td>{e(rate)}</td></tr>" for what, rate, _ in ROWS[store])
+    e, (day, rows) = b.esc, got
+    trs = "".join(f"<tr><td>{e(what)}</td><td>{e(a)}</td><td>{e(z)}</td></tr>" for what, a, z in rows)
     more = (f' <a href="{b.BASE}{MORE[store][0]}">{e(MORE[store][1])}</a>.' if store in MORE else "")
     form = ""
     url = getattr(b, "ALERTS_URL", "")
     if url:
-        opts = "".join(f'<option value="cat:{e(v)}">{e(what)}</option>' for what, _, v in ROWS[store])
+        opts = "".join(f'<option value="cat:{e(v)}">{e(what.strip("*"))}</option>' for what, _, _, v in ROWS[store] if v)
+        if store in NOTHING:
+            opts += f'<option value="cat:{e(NOTHING[store][1])}">{e(NOTHING[store][0])}</option>'
         form = (f'<form class="minicta alertbox" data-alert action="{e(url)}" method="post">'
                 f'<span><strong>Get one email when Rakuten\'s headline rate at {e(store)} goes up.</strong> '
                 f'We read it every morning. One email per rise, nothing else; stop it in one press.</span>'
@@ -67,22 +99,19 @@ def block(b, store):
                 f'<input type="email" name="email" required placeholder="you@example.com" aria-label="Your email">'
                 f'<button class="btn small" type="submit">Email me when it rises</button>'
                 f'<span class="alertok" hidden>Check your inbox and press Confirm in our email to start the alert.</span></form>'
-                f'<p class="note">The alert is for the headline rate. Your answer to "what are you buying" is kept with your request, '
-                f'and a line gets its own daily reading when readers ask for it.</p>')
+                f'<p class="note">The alert is for the headline rate. Your answer to "what are you buying" is kept with your request.</p>')
     return (f'<h2>What your item earns at {e(store)}, and what earns nothing</h2>'
-            f'<p>A headline that begins with "up to" is the top line of a list. This is the list on Rakuten\'s {e(store)} page as this site '
-            f'read it in full on {e(day)}, when the headline was up to 7.5%:</p>'
-            f'<div class="tablewrap"><table><thead><tr><th>What you are buying</th><th>Rakuten at {e(store)}, read {e(date.fromisoformat(READ[store]).strftime("%b %-d"))}</th>'
-            f'</tr></thead><tbody>{rows}</tbody></table></div>'
-            f'<p>BeFrugal and Capital One Shopping publish their own lists for {e(store)}; this site has not read them, so their headline '
-            f'may not be the rate on your item either. Laptops and desktops are on Rakuten\'s excluded list as well as its rate list, so a laptop\'s rate is not confirmed until the cash back posts. The list a site shows on the day you buy is the one that counts.{more}</p>'
+            f'<p>A headline that begins with "up to" is the top line of a list. These are lines from both sites\' own lists for {e(store)}, read {e(day)}:</p>'
+            f'<div class="tablewrap"><table><thead><tr><th>What you are buying</th><th>Rakuten</th><th>BeFrugal</th>'
+            f'</tr></thead><tbody>{trs}</tbody></table></div>'
+            f'<p>* {e(STAR[store])} Capital One Shopping\'s list is not read by this site. The list a site shows on the day you buy is the one that counts.{more}</p>'
             f'{form}')
 
 
 def md(store):
-    if store not in ROWS:
+    import build as b
+    got = _table(b, store)
+    if not got:
         return ""
-    return (f"## What your item earns at {store}, and what earns nothing\n\nRakuten's {store} page as read in full on {READ[store]} "
-            f"(headline up to 7.5% that day):\n\n| What you are buying | Rakuten at {store} |\n|---|---|\n"
-            + "".join(f"| {what} | {rate} |\n" for what, rate, _ in ROWS[store])
-            + f"\nBeFrugal's and Capital One Shopping's category lists for {store} have not been read by this site.\n\n")
+    return (f"## What your item earns at {store}, and what earns nothing\n\nLines from both sites' own lists for {store}, read {got[0]}:\n\n"
+            f"| What you are buying | Rakuten | BeFrugal |\n|---|---|---|\n" + "".join(f"| {what} | {a} | {z} |\n" for what, a, z in got[1]) + f"\n* {STAR.get(store, '')}\n\n")

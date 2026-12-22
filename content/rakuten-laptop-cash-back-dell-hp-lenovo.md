@@ -1,27 +1,33 @@
 ---
 title: Does Rakuten give cash back on a laptop from Dell, HP or Lenovo?
 slug: rakuten-laptop-cash-back-dell-hp-lenovo
-description: Yes at all three. Read December 16, 2026: Dell 2%, Lenovo 2% (10% for one day, Dec 14), HP up to 3%. Outlet stores are mostly excluded.
+description: "Yes at all three. Read {{rates_read}}: Dell {{rate:Dell}}, Lenovo {{rate:Lenovo}}, HP {{rate:HP}}. Outlet stores are mostly excluded."
 topic: rakuten
 cta: rakuten
-checked: 2026-12-16
+checked: 2026-12-22
 ---
 
-Yes, all three are listed. On December 16, 2026, Rakuten's morning headlines were Dell 2%, Lenovo 2% and HP up to 3%, the same as every morning since December 7 except Lenovo, which showed 10% on December 14 only and was back at 2% on December 15. Read again on December 7, 2026: Dell (listed as Dell Technologies) 2%, Lenovo 2%, and HP 1% on home desktops and laptops with up to 3% on other items, the same as on November 21; Dell Outlet showed no cash back. Acer read 3% and Asus 2% the same morning. On November 21, 2026 Rakuten showed 2% at Dell, 2% at Lenovo and 1% on HP home laptops (3% on other HP items). Outlet stores, business stores, warranties and orders using an outside coupon code are mostly excluded.
+Yes, all three are listed. On {{rates_read}}, Rakuten's morning headlines were Dell {{rate:Dell}}, Lenovo {{rate:Lenovo}} and HP {{rate:HP}}; HP's home desktops and laptops have a line of their own on its list, {{item:rakuten:HP:HP Home Desktops and Laptops}}. Lenovo is the one that moves: 15% on November 30 and 10% on December 14, 2026, and back at 2% within two days each time. Outlet stores, business stores, warranties and orders using an outside coupon code are mostly excluded.
 
 This page is information, not financial advice. Rates change daily, so check each store's page on Rakuten on the day you buy.
 
-## Rates seen on November 21, 2026
+## Where a $700 laptop earns the most this morning
 
-| Store | Laptop rate | On a $1,000 laptop | Added to account |
-|---|---|---|---|
-| Dell (listed as Dell Technologies) | 2% | $20 | Same day |
-| HP | 1% on home desktops and laptops | $10 | Not read |
-| Lenovo | 2% | $20 | Not read |
+{{earnboth:700|Dell.com=Dell|Lenovo.com=Lenovo|HP.com, a home laptop=HP/HP Home Desktops and Laptops/HP Home Laptops & Desktops|Samsung.com, a Samsung laptop=Samsung/Tablets & Laptops|Acer's own store=Acer|Asus's own store=Asus|Staples, tech=Staples/Tech|Newegg=Newegg|Best Buy, a Dell laptop*=Best Buy/Dell Laptops/Dell Laptops|Best Buy, a Dell or Alienware gaming laptop*=Best Buy/Dell & Alienware Gaming Laptops/-Gaming Laptops|Best Buy, a select Lenovo laptop*=Best Buy/Select Lenovo Laptops/-Laptops|Best Buy, an Acer laptop*=Best Buy/Acer Laptops/-Laptops|Best Buy, an LG laptop*=Best Buy/LG Laptops/LG Laptops|Best Buy, a select ASUS Snapdragon laptop*=Best Buy/Select ASUS Computing Products Powered by Snapdragon/ASUS Snapdragon SKUs|Walmart=Walmart}}
 
-HP's headline rate is up to 3%. The 3% applies to other non-excluded items, such as monitors and accessories. A home laptop is in the 1% line. Whether an HP business laptop falls under the 3% line is not confirmed; the page names only home desktops and laptops at 1%.
+The $700 is an example. "A new member gets" is the cash back on that price plus the sign-up bonus of somebody who joins through a member's link: {{rkbonus:now}} on Rakuten, where one order of {{rkbonus:spend}} or more that earns cash back is enough, and $10 on BeFrugal once $10 of cash back is earned. Already a member? Take the bonus off. An order earns on one site only, the one you opened the store from. BeFrugal's figure is its headline for the store or, at Best Buy and HP, its line for the item, and its list of what earns nothing was read for Best Buy only.
 
-None of the three showed a "was" label, so these looked like ordinary rates. Electronics stores often get raised rates in sale weeks; see [Black Friday on Rakuten](/rakuten-black-friday-cash-back-2026/).
+\* Not confirmed: both sites also name laptops in general among the items that earn nothing at Best Buy, and which rule wins is not known until the cash back posts. If the exclusion wins, the laptop earns $0 and does not bring the bonus either, so any figure in these rows could be $0. More on that in [what each site pays at Best Buy](/which-cash-back-site-pays-the-most-at-best-buy/), and on the bonus in [what counts toward the Rakuten bonus](/rakuten-bonus-qualifying-purchase-what-counts/).
+
+## How far each store's Rakuten rate has moved
+
+{{rkmoves:Dell|HP|Lenovo|Acer|Asus|Best Buy|Newegg}}
+
+## HP's headline is not the laptop rate
+
+HP's headline is {{rate:HP}}, and its list gives home desktops and laptops {{item:rakuten:HP:HP Home Desktops and Laptops}}. The higher line is for other items that are not excluded, such as monitors and accessories. Whether an HP business laptop falls under it is not confirmed; the page names only home desktops and laptops at the lower rate.
+
+Up to December 22, 2026, Dell and HP had not moved on any morning this site read them. Lenovo had: 10% to 15% from November 26 to December 1 and 10% on December 14, against 2% on every other morning since November 24. Electronics stores often get raised rates in sale weeks; see [Black Friday on Rakuten](/rakuten-black-friday-cash-back-2026/).
 
 ## What each store excludes
 
@@ -79,16 +85,16 @@ A coupon or outlet price that beats the regular price by more than 2% is the lar
 - You plan to order by phone or chat with a sales agent.
 - You may return part of an HP order.
 
-Buying a TV too? [What a TV earns on Rakuten at Best Buy, LG, Samsung, Sony and Sam's Club](/rakuten-cash-back-on-tvs-best-buy-lg-samsung/), read December 7, 2026.
+Buying a TV too? [What a TV earns this morning at LG, Sony, Samsung, Best Buy and Sam's Club](/rakuten-cash-back-on-tvs-best-buy-lg-samsung/).
 
-A vacuum earns more today: [Dyson and iRobot at 10% on Rakuten, Shark at 2%](/rakuten-vacuum-cash-back-dyson-irobot-shark/), read December 7, 2026.
+A vacuum, read {{rates_read}}: [Dyson {{rate:Dyson}}, iRobot {{rate:iRobot}}, Shark {{rate:SharkNinja}} on Rakuten](/rakuten-vacuum-cash-back-dyson-irobot-shark/).
 
-A mattress, read December 8, 2026: [Nectar 5%, Sleep Number 4%, Casper 3% on Rakuten](/rakuten-mattress-cash-back-nectar-casper-sleep-number/).
+A mattress, read {{rates_read}}: [Nectar {{rate:Nectar}}, Sleep Number {{rate:Sleep Number}}, Casper {{rate:Casper}} on Rakuten](/rakuten-mattress-cash-back-nectar-casper-sleep-number/).
 
 ## Quick answers
 
 **Which of the three paid the most on a laptop?**
-Dell and Lenovo showed 2% and HP showed 1% on home laptops on November 21, 2026. Rates change daily.
+On {{rates_read}}: Dell {{rate:Dell}}, Lenovo {{rate:Lenovo}} and HP {{item:rakuten:HP:HP Home Desktops and Laptops}} on home laptops. Rates change daily.
 
 **Does Dell Outlet earn Rakuten cash back?**
 Not on November 21, 2026. Its listing showed no cash back that day.

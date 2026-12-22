@@ -17,7 +17,7 @@ This page is information, not financial advice. Rates change daily, so check the
 |---|---|---|
 | November 21, 2026 | 2% | None shown |
 
-No "was" label appeared, so 2% was the store's usual rate that day, not a raised one. The page lists these categories, all at 2%:
+No "was" label appeared, so 2% was the store's usual rate that day, not a raised one. On November 21 the page listed these categories, all at 2%:
 
 - Mobile phones
 - Tablets and laptops
@@ -60,11 +60,11 @@ The terms add that ineligible orders may be canceled. They do not define "memory
 
 ## What it comes to
 
-| Purchase | Price | Trade-in credit | Amount that counts | Cash back at 2% |
+| Purchase | Price | Trade-in credit | Amount that counts | Cash back at the rates of December 22, 2026 |
 |---|---|---|---|---|
-| Phone, no trade-in | $1,300 | $0 | $1,300 | $26.00 |
-| Same phone with trade-in | $1,300 | $500 | $800 | $16.00 |
-| TV | $1,000 | $0 | $1,000 | $20.00 |
+| Phone, no trade-in | $1,300 | $0 | $1,300 | $26.00 (2%) |
+| Same phone with trade-in | $1,300 | $500 | $800 | $16.00 (2%) |
+| TV | $1,000 | $0 | $1,000 | $10.00 (1%) |
 | Employee Perks order | Any | n/a | $0 | $0 |
 
 The prices and the trade-in credit are examples, not Samsung's figures. Taxes and shipping do not count.

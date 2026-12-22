@@ -62,7 +62,7 @@ The posting line says cash back is added to the Rakuten account "tomorrow". Paym
 
 ## Who should skip it
 
-- You are buying Meta glasses and expected the headline rate. They earn 4%.
+- You are buying Meta glasses and expected the headline rate. They earned {{item:rakuten:Ray-Ban:Meta Glasses}} on {{itemsday:rakuten:Ray-Ban}}.
 - You are buying a gift card.
 - You have a referral or email code that is not on Rakuten and it saves more than the cash back.
 - Most of the order is paid by vision insurance. How that part is treated is not confirmed.
@@ -74,7 +74,7 @@ The posting line says cash back is added to the Rakuten account "tomorrow". Paym
 Up to 4% on December 22, 2026, down from up to 12% on December 21. Up to 12% on December 19, 2026, up from up to 8% on December 18. Up to 8% on December 15, 2026, down from up to 10% on December 14. Up to 10% on December 14, 2026, down from up to 12% on December 11 to 13. It was up to 12% on November 25, with a "was 4%" label. Rates change daily.
 
 **Do Ray-Ban Meta glasses earn the top rate?**
-No. Meta glasses were listed at 4%. All other non-excluded items were at 12%.
+No. On {{itemsday:rakuten:Ray-Ban}} Meta glasses were listed at {{item:rakuten:Ray-Ban:Meta Glasses}} and all other items that are not excluded at {{item:rakuten:Ray-Ban:All other items that are not excluded}}. On November 25 it was 4% and 12%.
 
 **Do prescription lenses earn cash back?**
 The terms exclude only gift cards. Prescription lenses are not named as excluded.

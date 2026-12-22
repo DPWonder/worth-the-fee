@@ -74,7 +74,7 @@ Online purchases typically take 3 to 14 weeks to be confirmed, then are paid on 
 - You use auto-ship for regular orders. Those are excluded.
 - You pay mostly with rewards or gift cards.
 - You order in the store's own app and do not want to start from Rakuten.
-- You buy beauty products a few times a year and nothing else through Rakuten. A payment needs about $5 confirmed.
+- You are already a member, buy beauty products a few times a year and use Rakuten for nothing else. A payment needs about $5 confirmed.
 
 ## Quick answers
 

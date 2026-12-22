@@ -44,9 +44,9 @@ Cash back is paid on the price after discounts, before tax and shipping. These a
 
 More on each store: [Rakuten at Apple](/rakuten-apple-cash-back-how-it-works/), [at Best Buy](/rakuten-best-buy-cash-back-how-it-works/), [at Target](/rakuten-target-cash-back-how-it-works/), [at Walmart](/rakuten-walmart-cash-back-how-it-works/). Other gifts: [PS5, Switch and Xbox](/rakuten-cash-back-on-ps5-switch-xbox-consoles/), [Dyson Airwrap](/rakuten-dyson-airwrap-cash-back-which-store/), [Ray-Ban and Oakley Meta glasses](/rakuten-ray-ban-oakley-meta-glasses-cash-back/).
 
-For a bigger gift: [what a TV earns on Rakuten, store by store](/rakuten-cash-back-on-tvs-best-buy-lg-samsung/) (LG.com and Sam's Club 10%, Best Buy 1% to 2%, read December 7, 2026).
+For a bigger gift: [what a TV earns on Rakuten, store by store](/rakuten-cash-back-on-tvs-best-buy-lg-samsung/) (LG.com {{rate:LG}} and Sam's Club {{rate:Sam's Club}}, read {{rates_read}}; Best Buy by brand).
 
-A vacuum earns more today: [Dyson and iRobot at 10% on Rakuten, Shark at 2%](/rakuten-vacuum-cash-back-dyson-irobot-shark/), read December 7, 2026.
+A vacuum, read {{rates_read}}: [Dyson {{rate:Dyson}}, iRobot {{rate:iRobot}}, Shark {{rate:SharkNinja}} on Rakuten](/rakuten-vacuum-cash-back-dyson-irobot-shark/).
 
 More gifts, read December 7, 2026: [a Stanley cup, or YETI](/rakuten-stanley-cup-cash-back-vs-yeti/), [a KitchenAid mixer and kitchen gifts](/rakuten-kitchenaid-mixer-cash-back-kitchen-gifts/), [an Apple Watch, Garmin or Galaxy Watch](/rakuten-smartwatch-cash-back-apple-watch-garmin-samsung/).
 

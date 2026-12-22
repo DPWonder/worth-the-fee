@@ -315,11 +315,188 @@ def bf_tokens(text, where=""):
             return st[0]
         if m.group(1) == "bfrate":
             return st[1]
+        if m.group(1) == "bflow":   # the same inside a sentence: "up to 15%"
+            return _plain_rate(st[1])
         return {"befrugal": "BeFrugal", "rakuten": "Rakuten", "tie": "Same"}.get(st[2], "Not compared")
 
     text = re.sub(r"\{\{bf:([a-z]+)\}\}", count, text)
     text = re.sub(r"\{\{(bf|rk)earn:(\d+)\}\}", lambda m: f"${int(m.group(2)) * _BF['_' + m.group(1)] / 100:,.2f}", text)
-    return re.sub(r"\{\{(rkrate|bfrate|bfwho):([^}]+)\}\}", store, text)
+    return re.sub(r"\{\{(rkrate|bfrate|bflow|bfwho):([^}]+)\}\}", store, text)
+
+
+# Owner 2026-12-22 (a person asked ChatGPT about a laptop at Best Buy; "up to 9%" says nothing about laptops, which stood at 1% that morning, and our own page still typed
+# the rates of the day before): what each kind of item earns, from the lists on the two sites' own store pages (tiers.py, read with the morning's rates).
+_LISTS, _BFDAYS = {}, {}
+ITEM_NAMES = {"All Other Non-Excluded Items": "All other items that are not excluded", "All Other Items": "All other items", "Other": "All other items",
+              "Other (Exclusions Apply. See Terms)": "All other items (exclusions apply)", "Select Categories 4%": "Select categories", "Select Categories 2%": "Select categories"}
+
+
+def item_list(site, store):
+    """(day read, [(rate, [items]), ...]) of a store's own list, percentages first and highest first; None when no list with two rates has been read."""
+    if not _LISTS:
+        try:
+            _LISTS.update(json.loads((ROOT / "research" / "rate-tiers.json").read_text()))
+        except Exception:
+            _LISTS["_"] = {}
+    got = _LISTS.get(site, {}).get(store)
+    if not got:
+        return None
+    rows = {}
+    for r, items in got["tiers"]:
+        rows.setdefault(r, []).extend(ITEM_NAMES.get(i, i) for i in items)
+    return got["day"], sorted(rows.items(), key=lambda x: (not x[0].endswith("%"), -float(re.sub(r"[^\d.]", "", x[0]) or 0)))
+
+
+def item_nothing(store):
+    """What BeFrugal's terms box names as earning nothing at a store ([] when that box was not read)."""
+    item_list("befrugal", store)
+    return _LISTS.get("befrugal", {}).get(store, {}).get("not", [])
+
+
+def item_rows(rows):
+    """[(rate, what a $100 order of it earns, the items), ...] as text."""
+    return [(r, f"${float(r[:-1]):.2f}" if r.endswith("%") else "a flat amount", "; ".join(dict.fromkeys(i)).replace(" | ", " / ").replace("ASUS Snapdragon SKUs", "ASUS Snapdragon laptops (nine, listed by SKU, the store's item number)")) for r, i in rows]
+
+
+def item_tokens(text, where=""):
+    """{{item:rakuten:Best Buy:Dell Laptops}}  one line of a list ("1%"), or "no line of its own"    {{itemsday:rakuten:Best Buy}}  the day the list was read
+    {{earnrows:1000|LG.com, an LG TV=LG|Best Buy, a Sony TV=Best Buy/Sony TVs}}  where a purchase of that many dollars earns most on Rakuten this morning, highest first,
+      with what a new member's first order comes to; "Store" is its headline, "Store/Item" the line of its list
+    {{earnboth:1000|LG.com, an LG TV=LG|Best Buy, a Dell laptop=Best Buy/Dell Laptops/Dell Laptops}}  the same on Rakuten and BeFrugal side by side; the third part is
+      BeFrugal's line, "+" for its line of all other items, "-Laptops" for nothing while "Laptops" stands on its list of what earns nothing
+    {{nocash:Walmart|Costco}}  "Walmart and Costco showed no cash back", or their rates once they have one
+    {{rkmoves:LG|Sony}}  how far the rate of each store named has moved on Rakuten since this site began to read it
+    {{bfruns:Best Buy}}  every morning both sites were read, equal mornings folded into one row; {{bfstat:Best Buy:mornings|bfhigher|bfrange|rkrange|first}}"""
+    if not re.search(r"\{\{(item|earnrows|earnboth|nocash|rkmoves|bfruns|bfstat)", text):
+        return text
+    long = lambda d: date.fromisoformat(d).strftime("%B %-d, %Y")
+
+    def day(m):
+        got = item_list(m.group(1), m.group(2))
+        return long(got[0]) if got else "the last reading"
+
+    def days(store):
+        if store not in _BFDAYS:
+            if "_" not in _BFDAYS:
+                _BFDAYS["_"] = {}
+                for r in csv.DictReader(open(ROOT / "research" / "befrugal-rates.csv")):
+                    _BFDAYS["_"].setdefault(r["store"], {})[r["date"]] = re.sub(r"(\d)\.0(?=%)", r"\1", r["rate"])
+            bf, rk = _BFDAYS["_"].get(store, {}), RATE_HIST.get(store, {})
+            _BFDAYS[store] = [(d, rk[d], bf[d]) for d in sorted(set(bf) & set(rk)) if d >= "2026-12-03"]
+            if not _BFDAYS[store]:
+                raise SystemExit(f"{store} was never read on both sites ({where})")
+        return _BFDAYS[store]
+
+    def line(site, store, item):
+        got = item_list(site, store)
+        return next((r for r, items in (got[1] if got else []) if item in items), "")
+
+    def earn(m):
+        dollars, rows = int(m.group(1)), []
+        amt = _bonus("rakuten", r"\$(\d+) bonus after you join")
+        for part in m.group(2).split("|"):
+            label, what = part.rsplit("=", 1)
+            store, _, item = what.partition("/")
+            if not RATE_HIST.get(store):
+                raise SystemExit(f"{{{{earnrows}}}} names {store}, which is not in the readings ({where})")
+            day_ = max(RATE_HIST[store])
+            rate = line("rakuten", store, item) if item else RATE_HIST[store][day_]
+            if day_ != RATE_DAY or not rate:
+                continue   # not read this morning, or no longer on the store's list: no row rather than an old one
+            n = _pct(rate)
+            if n is not None:
+                rows.append((n, label, _plain_rate(rate), ("up to " if rate.startswith("Up to") else "") + f"${dollars * n / 100:,.2f}".replace(".00", ""), dollars * n / 100, rate.startswith("Up to")))
+        rows.sort(key=lambda x: (-x[0], x[1]))
+        both = lambda n, cash, up: "no bonus: nothing earned" if not n else ("up to " if up else "") + f"${cash + int(amt):,.2f}".replace(".00", "")
+        head = f"| Where | Rate read {date.fromisoformat(RATE_DAY).strftime('%B %-d')} | Cash back on ${dollars:,} |" + (f" With the ${amt} for a new member |" if amt else "")
+        return head + "\n|---|---|---|" + ("---|" if amt else "") + "\n" + "\n".join(
+            f"| {label} | {rate} | {cash} |" + (f" {both(n, raw, up)} |" if amt else "") for n, label, rate, cash, raw, up in rows)
+
+    def befrugal_for(store, item, line_):
+        """BeFrugal's rate for a purchase: its line for the item, or its headline where one rate stands for the whole store; "" when neither says."""
+        head = bf_reading(store, RATE_DAY) or ""
+        if line_.startswith("-"):
+            return "None" if line_[1:] in item_nothing(store) else ""
+        if line_ == "+":
+            got = item_list("befrugal", store)
+            return next((r for r, items in (got[1] if got else []) if any(i.startswith("All other items") for i in items)), "")
+        if line_:
+            return line("befrugal", store, line_)
+        return head if not item or not head.startswith("Up to") else ""
+
+    def earnboth(m):
+        dollars, rows = int(m.group(1)), []
+        rk50, bf10 = int(_bonus("rakuten", r"\$(\d+) bonus after you join") or 0), 10
+        def cell(rate, plus):
+            """(what the table says, the amount it is sorted by)"""
+            if not rate or _pct(rate) is None:
+                return ("not known", 0) if not (rate or "").startswith("None") else ("$0 (no cash back)", 0)
+            if rate.startswith("Up to"):   # a headline says nothing about one item
+                return f"depends on the item ({_plain_rate(rate)})", 0
+            c = dollars * _pct(rate) / 100
+            return (f"${c + plus(c):,.2f}".replace(".00", "") + f" (at {rate})", c + plus(c)) if c else ("$0 (no cash back)", 0)
+        for part in m.group(2).split("|"):
+            label, what = part.rsplit("=", 1)
+            store, item, line_ = (what.split("/") + ["", ""])[:3]
+            if not RATE_HIST.get(store):
+                raise SystemExit(f"{{{{earnboth}}}} names {store}, which is not in the readings ({where})")
+            rate = line("rakuten", store, item) if item else RATE_HIST[store].get(RATE_DAY)
+            if RATE_DAY not in RATE_HIST[store] or not rate:
+                continue   # no reading this morning, or the line has left the store's list: no row rather than an old one
+            a, b = cell(rate, lambda c: rk50 if c > 0 else 0), cell(befrugal_for(store, item, line_), lambda c: bf10 if c >= 10 else 0)
+            rows.append((max(a[1], b[1]), label, a[0], b[0]))
+        rows.sort(key=lambda x: (x[1].endswith("*"), -x[0], x[1]))   # a label with a star is a rate the page calls doubtful: below the others
+        return (f"| At the rates of {date.fromisoformat(RATE_DAY).strftime('%B %-d')} | A new Rakuten member gets | A new BeFrugal member gets |\n|---|---|---|\n"
+                + "\n".join(f"| {label} | {a} | {b} |" for _, label, a, b in rows))
+
+    def nocash(m):
+        got = [(s, (RATE_HIST.get(s) or {}).get(RATE_DAY)) for s in m.group(1).split("|")]
+        none = [s for s, r in got if r and _pct(r) in (None, 0)]
+        some = [f"{s} showed {_plain_rate(r)}" for s, r in got if r and _pct(r)]
+        return " and ".join(some + ([" and ".join(none) + " showed no cash back"] if none else [])) or "neither was read"
+
+    def moves(m):
+        out = []
+        for store in m.group(1).split("|"):
+            h = RATE_HIST.get(store)
+            if not h:
+                raise SystemExit(f"{{{{rkmoves}}}} names {store}, which is not in the readings ({where})")
+            v = [(_pct(h[d]) or 0.0, d) for d in sorted(h)]
+            lo, hi, last = min(v)[0], max(v)[0], v[-1]
+            top = [d for x, d in v if x == hi]
+            out.append((store, _plain_rate(h[last[1]]) if last[1] == RATE_DAY else "not read", f"{lo:g}%" if lo else "none", f"{hi:g}%", f"{len(top)} of {len(v)}",
+                        date.fromisoformat(top[-1]).strftime("%B %-d")))
+        first = min(min(RATE_HIST[s]) for s in m.group(1).split("|"))
+        return (f"| Store | {date.fromisoformat(RATE_DAY).strftime('%B %-d')} | Lowest read | Highest read | Mornings at the highest | Last seen there |\n"
+                "|---|---|---|---|---|---|\n" + "\n".join("| " + " | ".join(r) + " |" for r in out))
+
+    higher = lambda a, b: {"befrugal": "BeFrugal", "rakuten": "Rakuten", "tie": "Same"}.get(bf_higher(a, b), "Not compared")
+
+    def runs(m):
+        out = []
+        for d, a, b in days(m.group(1)):
+            if out and out[-1][2:] == [a, b]:
+                out[-1][1] = d
+            else:
+                out.append([d, d, a, b])
+        nice = lambda d: date.fromisoformat(d).strftime("%B %-d")
+        span = lambda x, y: nice(x) if x == y else f"{nice(x)} to {nice(y) if x[:7] != y[:7] else date.fromisoformat(y).day}"
+        return "| Morning read | Rakuten | BeFrugal | Higher |\n|---|---|---|---|\n" + "\n".join(
+            f"| {span(x, y)} | {_plain_rate(a)} | {_plain_rate(b)} | {higher(a, b)} |" for x, y, a, b in reversed(out))
+
+    def stat(m):
+        h, what = days(m.group(1)), m.group(2)
+        rng = lambda k: (lambda v: f"{min(v):g}% and {max(v):g}%" if min(v) != max(v) else f"{v[0]:g}% throughout")([_pct(x[k]) or 0.0 for x in h])
+        return {"mornings": str(len(h)), "bfhigher": str(sum(1 for _, a, b in h if higher(a, b) == "BeFrugal")), "bfrange": rng(2), "rkrange": rng(1), "first": long(h[0][0])}[what]
+
+    text = re.sub(r"\{\{itemsday:(rakuten|befrugal):([^}:]+)\}\}", day, text)
+    text = re.sub(r"\{\{item:(rakuten|befrugal):([^}:]+):([^}]+)\}\}", lambda m: line(*m.groups()) or "no line of its own", text)
+    text = re.sub(r"\{\{earnrows:(\d+)\|([^}]+)\}\}", earn, text)
+    text = re.sub(r"\{\{earnboth:(\d+)\|([^}]+)\}\}", earnboth, text)
+    text = re.sub(r"\{\{nocash:([^}]+)\}\}", nocash, text)
+    text = re.sub(r"\{\{rkmoves:([^}]+)\}\}", moves, text)
+    text = re.sub(r"\{\{bfruns:([^}:]+)\}\}", runs, text)
+    return re.sub(r"\{\{bfstat:([^}:]+):(mornings|bfhigher|bfrange|rkrange|first)\}\}", stat, text)
 
 
 _WAIT = {}
@@ -569,6 +746,7 @@ def live_tokens(text, where=""):
     cannot go stale. A store name that is not in the readings stops the build, so a typo is seen the same day."""
     if "{{" not in text:
         return text
+    text = item_tokens(text, where)
     text = bonus_tokens(card_tokens(wait_tokens(bf_tokens(text, where), where), where), where)
     text = payday_tokens(raises.fill(text, where))   # owner 2026-12-21: how long raised rates last, counted from every morning's reading
 
@@ -2808,6 +2986,141 @@ def first_order_tip():
     return n
 
 
+# Owner 2026-12-22, morning. Asked "first order at Nike, Sephora or Old Navy: do I still get the $50?", ChatGPT answered "one order alone isn't enough": it had read the
+# terms of Rakuten's other $50 offer (rakuten.com/50: three orders of $25 and the extension). A real person asked Bing the same about Sephora the week before. So every
+# store page answers it for its own store, from that morning's rate and the exclusions read. Part of the first-purchase tip and read with it on December 29: the pages held
+# for a test get it on the same day as the tip. No button, nothing above it moves. Undo: STORE_ASK_ON = False.
+STORE_ASK_ON = True
+TWO_FIFTIES = "rakuten-50-extension-bonus-3-purchases"
+# Where a person who wanted that store would look next, tried first when Rakuten shows nothing there; stores of the same category fill the rest.
+NEXT_DOOR = {"Walmart": ["Target", "Sam's Club", "Kohl's"], "Costco": ["Sam's Club", "Target", "Kohl's"], "Home Depot": ["Lowe's", "Ace Hardware", "Tractor Supply"],
+             "Nordstrom": ["Nordstrom Rack", "Macy's", "Bloomingdale's"], "JCPenney": ["Kohl's", "Macy's", "Belk"], "Lululemon": ["Nike", "Adidas", "Under Armour"],
+             "DoorDash": ["Grubhub", "Instacart", "Shipt"], "GameStop": ["Best Buy", "Newegg", "Target"], "Bath & Body Works": ["Ulta", "Sephora", "L'Occitane"],
+             "Wayfair": ["Macy's", "Target", "Kohl's"], "Williams Sonoma": ["Macy's", "Target", "Kohl's"], "Pottery Barn": ["Macy's", "Target", "Kohl's"],
+             "Crate & Barrel": ["Macy's", "Target", "Kohl's"], "Hertz": ["Avis", "Budget", "Sixt"], "Hilton": ["Marriott", "IHG", "Hotels.com"]}
+
+
+def _paying_like(store, n=3):
+    """Up to n stores with a page here that paid a percentage at the newest reading: NEXT_DOOR first, then the same category, highest first, then department stores."""
+    try:
+        kind = {r["store"]: r["category"] for r in csv.DictReader(open(ROOT / "research" / "store-categories.csv"))}
+    except Exception:
+        return []
+    def paid(names):
+        got = [(_pct(r), s, r) for s in names if s != store and page_slug(s) and (r := RATE_HIST.get(s, {}).get(RATE_DAY)) and _pct(r)]
+        return sorted(got, key=lambda x: (-x[0], x[1].lower()))
+    of, mine = (lambda c: [s for s, k in kind.items() if k == c]), kind.get(store, "")
+    out = []
+    for names in (NEXT_DOOR.get(store, []), of(mine) if mine != "other" else [], of("department stores")):
+        out += [x for x in paid(names) if x[1] not in {y[1] for y in out}]
+    return sorted(out[:n], key=lambda x: (-x[0], x[1].lower()))
+
+
+ITEM_LISTS_ON = True
+# what a store's terms take back from the list above them, in our words; said only while each of these stands on BeFrugal's list of what earns nothing there
+TAKEN_BACK = {"Best Buy": (("Laptops", "Desktop & All-in-One Computers", "Consoles", "Apple", "Gift Cards", "Refurbished Goods"),
+              "Its terms also name laptops in general, desktops, game consoles, Apple products, gift cards and refurbished goods as earning nothing there, so a laptop's rate is not "
+              "confirmed until the cash back posts.")}
+
+
+def item_rates_on_store_pages():
+    """"What earns the top rate at <store>?" above the first heading of every Rakuten and BeFrugal store page whose headline says "up to", when the list was read on
+    the same day and holds that headline. Additive: nothing already on the page is touched. A page held for a test gets it with the first-purchase tip. Undo: ITEM_LISTS_ON = False."""
+    if not ITEM_LISTS_ON:
+        return 0
+    today, n = date.today().isoformat(), 0
+    long = lambda d: date.fromisoformat(d).strftime("%B %-d, %Y")
+    bf = {}
+    for r in csv.DictReader(open(ROOT / "research" / "befrugal-rates.csv")):
+        bf.setdefault(r["date"], {})[r["store"]] = re.sub(r"(\d)\.0(?=%)", r"\1", r["rate"])
+    bf_day = max(bf, default="")
+    jobs = [("rakuten", s, x[0], RATE_HIST.get(s, {}).get(RATE_DAY, ""), RATE_DAY) for s, x in STORE_INDEX.items() if x[0].endswith("-cash-back-how-it-works")]
+    jobs += [("befrugal", s, extras_befrugal.store_path(s).strip("/"), r, bf_day) for s, r in bf.get(bf_day, {}).items()]
+    for site, store, slug, rate, day in jobs:
+        f, got = OUT / slug / "index.html", item_list(site, store)
+        if not (rate or "").startswith("Up to") or not got or got[0] != day or rate[6:] not in {r for r, _ in got[1]} or TIP_FROM.get(slug, "") > today or not f.exists():
+            continue
+        page = f.read_text()
+        at = page.find("<h2", page.find("</h1>"))
+        if at < 0 or 'id="by-item"' in page:
+            continue
+        name = {"rakuten": "Rakuten", "befrugal": "BeFrugal"}[site]
+        ask = f"What earns the top {name} rate at {store}?"
+        said = f"{name}'s headline for {store}, {_say(rate)}, is one line of a longer list. Read {long(day)}, its page for the store gave these rates:"
+        after = (f"The names in the table are {name}'s own. Its terms on the same page can leave an item out as well, and a rate can change within a day, so what the page shows when "
+                 f"you activate is what counts.")
+        if site == "befrugal" and store in TAKEN_BACK and set(TAKEN_BACK[store][0]) <= set(item_nothing(store)):
+            after = f"The names in the table are {name}'s own. {TAKEN_BACK[store][1]} A rate can change within a day, so what the page shows when you activate is what counts."
+        rows = item_rows(got[1])
+        block = (f'<h2 id="by-item">{esc(ask)}</h2><p>{esc(said)}</p><div class="tablewrap"><table><thead><tr><th>Rate</th><th>On a $100 order</th><th>What earns it</th></tr></thead><tbody>'
+                 + "".join(f"<tr><td>{esc(r)}</td><td>{esc(e)}</td><td>{esc(i)}</td></tr>" for r, e, i in rows) + f"</tbody></table></div><p>{esc(after)}</p>")
+        f.write_text(page[:at] + block + page[at:])
+        md = OUT / slug / "index.md"
+        if md.exists() and "\n## " in md.read_text():
+            a, b = md.read_text().split("\n## ", 1)
+            md.write_text(f"{a}\n## {ask}\n\n{said}\n\n| Rate | On a $100 order | What earns it |\n|---|---|---|\n" + "\n".join(f"| {r} | {e} | {i} |" for r, e, i in rows)
+                          + f"\n\n{after}\n\n## {b}")
+        n += 1
+    return n
+
+
+# stores whose own Rakuten terms say that their orders bring no sign-up bonus, and the words those terms were read in
+NEVER_FOR_BONUS = {"Walmart": ("2026-11-24", "Walmart orders do not count toward the referral bonus or the welcome bonus")}
+# what a shopper of the store beside it would most likely buy, and what earns nothing there (each store's terms, as on its own page here)
+LEFT_OUT = {"Sam's Club": "groceries, household essentials and cell phones", "Target": "groceries, electronics and toys", "Best Buy": "game consoles and Apple products"}
+
+
+def first_order_at_store():
+    """"Does a first order at <store> count toward Rakuten's $50 bonus?" above the quick answers of every store page with a reading of the newest day."""
+    amt, asks = _bonus("rakuten", r"\$(\d+) bonus after you join"), re.match(r"\$(\d+)$", _ASKS)
+    if not (STORE_ASK_ON and amt and asks and _has_content(TWO_FIFTIES)):
+        return 0
+    long = lambda d: date.fromisoformat(d).strftime("%B %-d, %Y")
+    _, last_day, _, passed = bonus_last_day()
+    by = "" if passed else f" by {last_day}"
+    try:
+        travel = {r["store"] for r in csv.DictReader(open(ROOT / "research" / "store-categories.csv")) if r["category"] == "travel"}
+    except Exception:
+        travel = set()
+    today, n = date.today().isoformat(), 0
+    for store, (slug, _, _) in STORE_INDEX.items():
+        f, rate = OUT / slug / "index.html", RATE_HIST.get(store, {}).get(RATE_DAY, "")
+        if not re.match(r"rakuten-.+-cash-back-how-it-works$", slug) or TIP_FROM.get(slug, "") > today or not f.exists() or (_pct(rate) is None and store not in NEVER_FOR_BONUS):
+            continue
+        page, S, never = f.read_text(), esc(store), NEVER_FOR_BONUS.get(store)
+        if page.count("<h2>Quick answers</h2>") != 1 or 'id="first-order"' in page:
+            continue
+        ask = f"Does a first order at {store} count toward Rakuten's ${amt} bonus?"
+        if rate == "None" or never:
+            like = [f'<a href="{BASE}{page_slug(s)}/">{esc(s)}</a> ({esc(_say(r))})' for _, s, r in _paying_like(store)]
+            left = [f"at {esc(s)}, {LEFT_OUT[s]}" for _, s, _ in _paying_like(store) if s in LEFT_OUT]
+            said = ((f"<strong>No, not even on a day when Rakuten pays there.</strong> Rakuten's {S} terms, read {long(never[0])}, said that {never[1]}." if never else
+                     f"<strong>No, not while Rakuten shows no cash back there.</strong> Only orders that earn cash back count toward the {_ASKS} a new member has to spend within {_DAYS} "
+                     f"of joining, and Rakuten showed none at {S} on {long(RATE_DAY)}.")
+                    + (f" Other stores that paid on {long(RATE_DAY)}: {', '.join(like[:-1]) + ' and ' + like[-1] if len(like) > 1 else like[0]}. One order there is enough if what you "
+                       f"pay for items that earn cash back comes to {_ASKS} or more." if like else "")
+                    + (f" Some things earn nothing there: {'; '.join(left)}." if left else ""))
+        else:
+            up, tm = rate.startswith("Up to"), STORE_TERMS.get(store)
+            part = next((x for x in (tm[2] if tm else []) if re.search(r"(?i)\bpart (of an order )?paid|amount paid after|purchases paid with|redeeming gift cards", x)), "")   # points, gift cards, trade-in credit
+            said = (f"<strong>Yes, and one order is enough if what you pay for items that earn cash back comes to {_ASKS} or more.</strong> That is for a new member who joins through a member's link{by}; "
+                    f"smaller orders within {_DAYS} of joining add up. Rakuten showed {esc(_say(rate))} at {S} on {long(RATE_DAY)}: a $100 order earns {'at most ' if up else ''}${_pct(rate):.2f} in cash back"
+                    + (". " if up else f" and more than covers the {_ASKS} to spend. ")
+                    + (f"Rakuten's terms for {S}, read {long(tm[0])}: {esc(tm[1])}. " if tm else "")
+                    + (f"{esc(part)} " if part and "paid with" not in tm[1] else "")
+                    + "What earns nothing does not count toward the bonus."
+                    + (f" Rakuten's help page gives 45 to 120 days after the booking for travel to be confirmed, and the terms do not say whether one confirmed after the {_DAYS} still counts."
+                       if store in travel else ""))
+        said += (f' Three orders of $25 and the browser extension belong to Rakuten\'s other $50 offer: <a href="{BASE}{TWO_FIFTIES}/">the two side by side</a>.')
+        f.write_text(page.replace("<h2>Quick answers</h2>", f'<h2 id="first-order">{esc(ask)}</h2><p>{said}</p><h2>Quick answers</h2>', 1))
+        md = OUT / slug / "index.md"
+        if md.exists() and md.read_text().count("\n## Quick answers\n") == 1:
+            plain = html.unescape(re.sub(r'<a href="([^"]+)">(.*?)</a>', r"[\2](\1)", said).replace("<strong>", "**").replace("</strong>", "**"))
+            md.write_text(md.read_text().replace("\n## Quick answers\n", f"\n## {ask}\n\n{plain}\n\n## Quick answers\n", 1))
+        n += 1
+    return n
+
+
 def _rk_end():
     """2026-12-11 (Dom: "Keep and fix today"): the quick line says the last day to join on the $50 offer, from Rakuten's terms
     as links.json's dated offer line gives it; nothing is said if the line has no date. Read: /go/rakuten views Dec 11-17."""
@@ -3393,7 +3706,7 @@ def store_page(slug):
                else "The headline is a single figure, but Rakuten can list a different rate for some categories.")
         how = (f"<ul><li><strong>Activate first.</strong> Start from {esc(store)}'s page on Rakuten before you buy, then check out in the same visit. "
                f'The steps are on <a href="{BASE}how-does-rakuten-work-step-by-step/">how Rakuten works, step by step</a>.</li>'
-               f"<li><strong>The rate can differ by category.</strong> {cat} We record the headline only.</li>"
+               f"<li><strong>The rate can differ by category.</strong> {cat} Our daily history records the headline only.</li>"
                f"<li><strong>The store's page on Rakuten is the one that counts.</strong> We read it once a day and a rate can change within a day, "
                f"so the rate shown there when you activate is the one that applies.</li></ul>")
     body = f"""
@@ -4430,7 +4743,7 @@ def build():
         if pg["slug"] in extras_category.SLUGS:
             # owner 2026-12-14 (one move, one page): what each kind of item earns and what earns nothing, with the rate alert
             # and "what are you buying", directly under the short answer and the join buttons. Undo: extras_category.SLUGS = {}.
-            body_html = extras_category.block(type("B", (), {"esc": staticmethod(esc), "BASE": BASE, "ALERTS_URL": ALERTS_URL}), extras_category.SLUGS[pg["slug"]]) + body_html
+            body_html = extras_category.block(type("B", (), {"esc": staticmethod(esc), "BASE": BASE, "ALERTS_URL": ALERTS_URL, "item_list": staticmethod(item_list), "item_nothing": staticmethod(item_nothing)}), extras_category.SLUGS[pg["slug"]]) + body_html
         # engine desk 2026-12-15 (Perplexity): a date calculator, the one thing a summary cannot give. Undo: extras_payday.SLUGS = {}.
         body_html = extras_payday.put(pg["slug"], body_html, esc, *bonus_last_day())
         if pg["slug"] in HOLIDAY_SLUGS:
@@ -4463,7 +4776,8 @@ def build():
             stand = standing(pg["slug"])
             # The title test of 2026-11-28 (a dated rate in the search title for stores N to Z) ended 2026-12-01:
             # every hand-written page keeps its own title, the same as its <h1> and its Article headline.
-            rate_line = (f'<p class="ratenow"><strong>Rate read from Rakuten on {d.strftime("%B %-d, %Y")}: {esc(low)}.</strong> '
+            named = "" if re.match(r"rakuten-.+-cash-back-how-it-works$", pg["slug"]) else f" at {esc(store)}"   # a page about several stores says whose rate it is
+            rate_line = (f'<p class="ratenow"><strong>Rate read from Rakuten{named} on {d.strftime("%B %-d, %Y")}: {esc(low)}.</strong> '
                          f'{esc(stand[1]) + " " if stand else ""}It can change within a day. '
                          f'<a href="{BASE}{HILO_PATH}">Which stores are at their highest rate today</a>. '
                          f'<a href="{BASE}rakuten-cash-back-rates-today-by-store/">Today\'s rates at every store we track</a>.</p>')
@@ -5027,6 +5341,8 @@ b.addEventListener('click',function(){{try{{localStorage.setItem('wtf_noga','1')
         daily_md + [(OUT / p["slug"] / "index.md").read_text() for p in pages] + [r[3] for _, _, r in stores]))
     print(f"quick join line on {quick_join()} pages")
     print(f"first-order tip under the Rakuten button on {first_order_tip()} pages")
+    print(f"first order at this store answered on {first_order_at_store()} store pages")
+    print(f"rates by kind of item on {item_rates_on_store_pages()} store pages")
     print(f"card offer, public page and calculator set to the page's own card on {own_card_links()} pages")
     home_answers()
     # the pages whose built HTML differs from the copy last published: the only ones search engines are told about
