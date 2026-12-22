@@ -368,7 +368,7 @@ def item_tokens(text, where=""):
     {{nocash:Walmart|Costco}}  "Walmart and Costco showed no cash back", or their rates once they have one
     {{rkmoves:LG|Sony}}  how far the rate of each store named has moved on Rakuten since this site began to read it
     {{bfruns:Best Buy}}  every morning both sites were read, equal mornings folded into one row; {{bfstat:Best Buy:mornings|bfhigher|bfrange|rkrange|first}}"""
-    if not re.search(r"\{\{(item|earnrows|earnboth|nocash|rkmoves|bfruns|bfstat)", text):
+    if not re.search(r"\{\{(item|raterows|earnrows|earnboth|nocash|rkmoves|bfruns|bfstat)", text):
         return text
     long = lambda d: date.fromisoformat(d).strftime("%B %-d, %Y")
 
