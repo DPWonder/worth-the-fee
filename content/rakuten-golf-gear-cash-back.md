@@ -26,7 +26,7 @@ This page is information, not financial advice. Rates change daily, so check the
 | Rock Bottom Golf | 2% | Buying or redeeming gift cards |
 | Dick's Sporting Goods | 2% | Warranties, services, gift cards, 15 or more of one item, the part paid with rewards |
 
-Not confirmed today: GlobalGolf (its page did not load) and smaller shops such as Carl's Golfland, Fairway Golf and Golf Avenue. No Rakuten page for PING was found.
+Not confirmed on November 20, 2026: GlobalGolf (its page did not load) and smaller shops such as Carl's Golfland, Fairway Golf and Golf Avenue. No Rakuten page for PING was found.
 
 Sources also differ on PGA TOUR Superstore. An older Rakuten page showed 4%, while the two pages read on November 20 showed 10%. Rates move, which is why the date matters.
 

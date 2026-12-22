@@ -80,7 +80,7 @@ Welcome offers on both cards vary and change. Both issuers also limit repeat bon
 The Venture, at 2x. The Preferred gives 3x only on online grocery orders, and 1x in the store.
 
 **Does either card include lounge access?**
-No. Neither card has airport lounge access today.
+No. Neither card comes with airport lounge access.
 
 **Is the Venture's rental car cover primary?**
 Not confirmed in the sources read. The Sapphire Preferred's cover is primary.

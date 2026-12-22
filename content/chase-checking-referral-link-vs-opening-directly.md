@@ -73,7 +73,7 @@ A paycheck of $500 or more landing by direct deposit each month would both earn 
 
 ## Which route fits whom
 
-- **Total Checking only:** both routes pay $400 today on the same terms. The public page has a stated end date of January 27, 2027; the referral page showed none.
+- **Total Checking only:** both routes paid $400 on the same terms when read on December 8, 2026. The public page has a stated end date of January 27, 2027; the referral page showed none.
 - **No regular direct deposit:** only the referral page showed the $175 Secure Banking offer, which asks for transactions instead of a paycheck.
 - **$15,000 to move:** only the referral page showed the $650 Premier Plus offer.
 

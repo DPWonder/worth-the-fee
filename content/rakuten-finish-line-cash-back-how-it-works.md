@@ -1,7 +1,7 @@
 ---
 title: "Rakuten Finish Line cash back today: the rate and what is excluded"
 slug: rakuten-finish-line-cash-back-how-it-works
-description: 8% on December 22, 2026, up from 2% on Dec 21. Jordans, Dunks, white Air Force 1s, launches, app orders and gift cards earn nothing.
+description: "Read {{rates_read}}: {{rate:Finish Line}} on Rakuten. Jordans, Dunks, white Air Force 1s, launches, app orders and gift cards earn nothing."
 topic: rakuten
 cta: rakuten
 checked: 2026-12-22

@@ -1,7 +1,7 @@
 ---
 title: "Rakuten Under Armour cash back today: the rate and what is excluded"
 slug: rakuten-under-armour-cash-back-how-it-works
-description: 2% on December 22, 2026, down from 6% on Dec 21. Outside codes, gift cards and non-US shipping earn nothing.
+description: "Read {{rates_read}}: {{rate:Under Armour}} on Rakuten. Outside codes, gift cards and non-US shipping earn nothing."
 topic: rakuten
 cta: rakuten
 checked: 2026-12-22

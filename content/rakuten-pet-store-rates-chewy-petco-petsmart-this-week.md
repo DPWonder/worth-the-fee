@@ -1,7 +1,7 @@
 ---
 title: Chewy, Petco or PetSmart: which pays the most on Rakuten right now, and how the rates moved this week
 slug: rakuten-pet-store-rates-chewy-petco-petsmart-this-week
-description: Read November 29, 2026: Petco and PetSmart 15%, Chewy 12% on Rakuten. Petco showed 25% on Black Friday and 2% three days before it.
+description: "Read {{rates_read}}: Petco {{rate:Petco}}, PetSmart {{rate:PetSmart}}, Chewy {{rate:Chewy}} on Rakuten. Petco showed 25% on Black Friday and 2% three days before it."
 topic: rakuten
 cta: rakuten
 checked: 2026-11-29

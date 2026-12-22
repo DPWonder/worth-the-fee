@@ -101,7 +101,7 @@ No. Check the store's own page on the day, read any "up to" category list, and w
 
 ## Sources
 
-- [Worth the Fee: Which cash back site pays most at each store today (data, December 4, 2026)](https://itsworththefee.com/data/which-cash-back-site-pays-most-today.json)
+- [Worth the Fee: store rates side by side on the cash back sites it reads (data file)](https://itsworththefee.com/data/which-cash-back-site-pays-most-today.json), refreshed every morning; this page used the file of December 4, 2026
 - [Rakuten: When will I get paid?](https://www.rakuten.com/help/article/when-will-i-get-paid-360002117667)
 - [Rakuten: Refer-a-friend page and current offer terms](https://www.rakuten.com/referral)
 - [BeFrugal: Payouts FAQ](https://www.befrugal.com/help/payments/)

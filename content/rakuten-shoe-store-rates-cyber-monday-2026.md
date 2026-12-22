@@ -1,7 +1,7 @@
 ---
 title: Which shoe stores pay the most on Rakuten today? Cyber Monday 2026 readings for 22 stores
 slug: rakuten-shoe-store-rates-cyber-monday-2026
-description: Read November 30, 2026: Skechers 20%, then 15 shoe stores at 15% on Rakuten. Nike 10%, Zappos 12%, Vans 2%, Converse none.
+description: "Five of 22 shoe stores, read {{rates_read}}: JD Sports {{rate:JD Sports}}, Finish Line {{rate:Finish Line}}, Foot Locker {{rate:Foot Locker}}, Skechers {{rate:Skechers}}, Nike {{rate:Nike}}. On Cyber Monday Skechers showed 20%."
 topic: rakuten
 cta: rakuten
 checked: 2026-12-21

@@ -1,7 +1,7 @@
 ---
 title: Rakuten Aerie cash back: the rate today and on Cyber Monday
 slug: rakuten-aerie-cash-back-how-it-works
-description: Rakuten showed 2% cash back at Aerie on December 21, 2026, the same every morning since December 2. Its Cyber Monday rate was not read by this site.
+description: "Read {{rates_read}}: Rakuten's rate at Aerie was {{rate:Aerie}}. Its Cyber Monday rate was not read by this site."
 topic: rakuten
 cta: rakuten
 checked: 2026-12-21

@@ -9,7 +9,7 @@ checked: 2026-12-02
 
 Yes, in most cases: as read on December 2, 2026, Rakuten pays on a purchase it tracks through a click or a linked card (at Macy's {{rate:Macy's}} when read on {{rates_read}}), while Fetch pays points on the receipt you photograph afterward (at least 25 points for any physical receipt, per Fetch's help center), and neither company's pages bar using both. The one clash is online: an order started from Fetch Shop inside the Fetch app is a second click, and Rakuten says a later click from another rewards site turns its cash back off.
 
-This page is information, not financial advice. Rakuten rates below are this site's own readings of Rakuten's store pages on December 2, 2026; for this morning's figures see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
+This page is information, not financial advice. The online rates below are this site's own readings of Rakuten's store pages on {{rates_read}}; for every other store see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
 New to Rakuten: when checked on December 21, 2026, Rakuten's referral offer was a $50 bonus after you join and spend $50 on qualifying purchases within 90 days, and its terms give December 31, 2026 as the last day to join on this offer. New to Fetch: when checked on December 1, 2026, Fetch's own referral guide said a new user who enters a member's code and snaps a first receipt typically gets 2,000 points, sometimes more during promotions; the code must go in before the first receipt, and the app shows the amount on the day you join.
 
@@ -20,7 +20,7 @@ The two programs see different things.
 - **Rakuten** sees the start of the purchase. Online, it is the shopping trip you start from its site, app or extension. In a physical store, it is the card network reporting a payment on a card linked to your Rakuten account, after you added that store's in-store offer. Rakuten's in-store FAQ says there is no need to upload receipts.
 - **Fetch** sees the end of the purchase. You photograph a paper receipt, or connect an email or Amazon account so Fetch can read eReceipts for online orders. Fetch's FAQ says no credit card is needed.
 
-So the same purchase can be reported to both. Fetch's FAQ, referral guide, earning help article and terms, all read today, do not mention cash back portals, and Rakuten's help pages and terms do not mention receipt apps. No rule on either side forbids it; neither company promises it.
+So the same purchase can be reported to both. Fetch's FAQ, referral guide, earning help article and terms, all read December 2, 2026, do not mention cash back portals, and Rakuten's help pages and terms do not mention receipt apps. No rule on either side forbids it; neither company promises it.
 
 ## Where it works and where it clashes
 
@@ -34,28 +34,27 @@ So the same purchase can be reported to both. Fetch's FAQ, referral guide, earni
 
 Rakuten's terms add that coupons not provided by Rakuten may send the credit elsewhere. Rakuten's Macy's in-store terms say the offer cannot be combined with other offers; whether Rakuten reads a Fetch receipt as another offer is not confirmed, and its pages do not say so.
 
-## Worked examples at today's Rakuten rates
+## Worked examples
 
-Online rates are from Rakuten's store pages read December 2, 2026. In-store rates are from Rakuten's in-store page read the same day, signed out. Fetch's column holds only what Fetch's own pages state.
+Online, a $100 order started from Rakuten earns this at the rates read on {{rates_read}}. The last column is a new member's first order, with the {{rkbonus:now}} joining bonus:
 
-| Purchase | Rakuten rate today | Rakuten pays | What Fetch's pages say it gives |
-|---|---|---|---|
-| $100 online at Macy's | 6% (was 2%) | $6.00 | Points on eligible eReceipts; amount for a given order not stated |
-| $100 online at Nike | 6% | $6.00 | Same; not stated |
-| $100 online at PetSmart | 10% | $10.00 | Same; not stated |
-| $100 online at Chewy | 4% | $4.00 | Same; not stated |
-| $100 online at Kohl's | 2% | $2.00 | Same; not stated |
-| $100 online at Target | 1% | $1.00 | Same; not stated |
-| $100 online at Walmart | None listed | $0.00 | Same; not stated |
-| $100 in store at Macy's, linked card | $10 in-store offer, $100 minimum, through December 13, 2026 | $10.00 | Paper receipt: at least 25 points, plus any offers |
-| $100 in store at CVS, linked card | 2% in store | $2.00 | Paper receipt: at least 25 points, plus any offers |
-| $100 in store at Sephora, linked card | 2% in store | $2.00 | Paper receipt: at least 25 points, plus any offers |
-| $150 grocery receipt at a supermarket with no Rakuten in-store offer | None | $0.00 | Paper receipt: at least 25 points, plus points on any featured items bought |
-| $60 dinner at a participating restaurant, linked card | 5% | $3.00 | Receipt: at least 25 points |
+{{earnrows:100|Macy's=Macy's|Nike=Nike|PetSmart=PetSmart|Chewy=Chewy|Kohl's=Kohl's|Target=Target|Walmart=Walmart}}
+
+Fetch can add points for the emailed receipt of such an order; its pages do not state how many.
+
+In a store it takes a card linked to Rakuten. Rakuten's side below is its in-store page as read on December 2, 2026, signed out; Fetch's column holds only what Fetch's own pages state.
+
+| Purchase in person | Rakuten pays | What Fetch's pages say it gives |
+|---|---|---|
+| $100 at Macy's | $10.00, from an in-store offer with a $100 minimum that ran through December 13, 2026 | At least 25 points, plus any offers |
+| $100 at CVS | $2.00 (2% in store) | At least 25 points, plus any offers |
+| $100 at Sephora | $2.00 (2% in store) | At least 25 points, plus any offers |
+| $150 at a supermarket with no Rakuten in-store offer | $0.00 | At least 25 points, plus points on any featured items bought |
+| $60 dinner at a participating restaurant | $3.00 (5%) | At least 25 points |
 
 Rakuten's figures are its posted rate times the order; exclusions and returns can lower them, and cash back is typically confirmed 3 to 14 weeks later. Fetch offer points depend on offers shown only in the app, so none is listed.
 
-**What the Fetch points are worth in dollars: not confirmed.** No Fetch page read today states how many points equal $1. Fetch's terms say points have no cash value and can only be used for rewards and are redeemed at the rate the app shows at the time. Its FAQ says most rewards need at least 3,000 points, and a first redemption can only be a $10, $25 or $50 reward. Read the reward prices in the app before putting a dollar figure on a receipt.
+**What the Fetch points are worth in dollars: not confirmed.** No Fetch page read on December 2, 2026 states how many points equal $1. Fetch's terms say points have no cash value and can only be used for rewards and are redeemed at the rate the app shows at the time. Its FAQ says most rewards need at least 3,000 points, and a first redemption can only be a $10, $25 or $50 reward. Read the reward prices in the app before putting a dollar figure on a receipt.
 
 ## How the two differ, for someone about to join one
 

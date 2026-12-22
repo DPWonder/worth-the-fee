@@ -69,7 +69,7 @@ Holding both costs $245 a year from the second year. Chase's 5/24 rule applies t
 - Skip the Preferred if all you want is cheaper United flights with bags. It has no United benefit beyond points.
 - Skip both if you carry a balance. Interest costs more than either card returns.
 
-Welcome offers vary by applicant and change, so they are left out of the sums. Sources disagree on the Explorer's public offer today: Chase's own page showed one figure in its headline and another in its terms.
+Welcome offers vary by applicant and change, so they are left out of the sums. Sources disagreed on the Explorer's public offer on November 21, 2026: Chase's own page showed one figure in its headline and another in its terms.
 
 ## Quick answers
 

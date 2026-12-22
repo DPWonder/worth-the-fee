@@ -88,7 +88,7 @@ No. Sources report referral offers that were higher, lower and identical. In Nov
 Reviewers report that seeing your offer uses a soft check, and a hard inquiry comes only if you accept the card.
 
 **Is the spending requirement different through a referral link?**
-Usually not. Both routes currently state $12,000 in the first six months, but read the terms on your own offer screen.
+Usually not. The public page asked for {{amexpub:platinumneed}} when read on {{amexpub:day}}, and the referral page for $12,000 in the first 6 months when last read, on December 16, 2026. Go by the terms on your own offer screen.
 
 ## Sources
 

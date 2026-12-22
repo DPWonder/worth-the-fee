@@ -22,7 +22,7 @@ Amex's agreement does not give a posting date. Doctor of Credit's guide to issue
 
 This timing comes from one source and was not confirmed on a US Amex page.
 
-The fee is due with that statement's balance. It does not count toward a welcome offer's spending requirement, because a fee is not a purchase. See [what counts toward the spending requirement](/amex-platinum-welcome-offer-spending-requirement/). The offer itself, as read on Amex's public and referral pages December 8, 2026 (as high as 175,000 points after $12,000 in 6 months), is on [the Amex Platinum welcome offer right now](/amex-platinum-welcome-offer-today/).
+The fee is due with that statement's balance. It does not count toward a welcome offer's spending requirement, because a fee is not a purchase. See [what counts toward the spending requirement](/amex-platinum-welcome-offer-spending-requirement/). The offer itself, read {{amexpub:day}} on Amex's own public Platinum Card page ({{amexpub:platinum}}), is on [the Amex Platinum welcome offer right now](/amex-platinum-welcome-offer-today/).
 
 ## The refund rule, in Amex's words
 
@@ -58,7 +58,7 @@ The agreement applies the same refund policy to an additional card's fee: the 30
 
 ## Closing in the first year
 
-The Points Guy (2020) and One Mile at a Time (2017) quote Amex welcome offer terms that name canceling or downgrading within 12 months of opening as a reason Amex may withhold or take back welcome points, and may close your other Amex accounts. The current Platinum Card offer terms could not be read for this page, so whether today's offer carries that wording is not confirmed.
+The Points Guy (2020) and One Mile at a Time (2017) quote Amex welcome offer terms that name canceling or downgrading within 12 months of opening as a reason Amex may withhold or take back welcome points, and may close your other Amex accounts. The Platinum Card's own offer terms could not be read for this page on November 22, 2026, so whether the offer carries that wording is not confirmed.
 
 A new cardholder who closes inside the first 30-day window gets the fee back under the agreement but falls inside the 12-month wording. Welcome offers vary by applicant and change; see [the once-per-lifetime rule](/amex-once-per-lifetime-welcome-offer-rule/).
 

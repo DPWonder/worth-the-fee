@@ -1,7 +1,7 @@
 ---
 title: "Rakuten Columbia cash back today: the rate and what is excluded"
 slug: rakuten-columbia-cash-back-how-it-works
-description: 2% on December 14, 2026, back from 22% on Dec 5, Rakuten's Big Deal Reveal day for Columbia. Gift cards, pro and employee orders, Star Wars items earn nothing.
+description: "Read {{rates_read}}: {{rate:Columbia}} on Rakuten. It was 22% on Dec 5, its Big Deal Reveal day. Gift cards, pro and employee orders and Star Wars items earn nothing."
 topic: rakuten
 cta: rakuten
 checked: 2026-12-14

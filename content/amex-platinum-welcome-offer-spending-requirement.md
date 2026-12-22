@@ -7,7 +7,7 @@ cta: amex
 checked: 2026-11-20
 ---
 
-Ordinary purchases of goods and services count toward the Amex Platinum spending requirement, which is currently $12,000 in the first six months. The $895 annual fee, interest, gift cards, prepaid cards, person-to-person payments and other cash equivalents do not count, and refunds are taken back off your total.
+Ordinary purchases of goods and services count toward the Amex Platinum spending requirement: {{amexpub:platinumneed}}, as read on Amex's public page on {{amexpub:day}}. The $895 annual fee, interest, gift cards, prepaid cards, person-to-person payments and other cash equivalents do not count, and refunds are taken back off your total.
 
 This page is information, not financial advice.
 
@@ -15,7 +15,7 @@ Read December 5, 2026: Amex's referral page worded the Platinum offer "as high a
 
 ## The requirement in numbers
 
-| Item | Figure |
+| Item | Figure, as read in December 2026 |
 |---|---|
 | Spending needed | $12,000 in eligible purchases |
 | Time allowed | First six months of card membership |
@@ -56,7 +56,7 @@ A margin helps with both: aim a few hundred dollars over $12,000 so one return d
 ## When the six months start, and when points arrive
 
 - Amex's Gold Card terms, seen in a search result, count the six months from the date the account is opened. The Platinum terms were not read, so the exact start is not confirmed. Upgraded Points says the tracker in your account shows the deadline.
-- The same Gold Card terms say points are credited within 8 to 12 weeks after the requirement is met. Upgraded Points reports that Membership Rewards welcome points tend to post within a few days. Neither timing is confirmed for the Platinum Card on an Amex page read today.
+- The same Gold Card terms say points are credited within 8 to 12 weeks after the requirement is met. Upgraded Points reports that Membership Rewards welcome points tend to post within a few days. No Amex page read here confirms either timing for the Platinum Card.
 - A welcome offer tracker usually appears in the online account and the app, showing spending so far. Upgraded Points notes it can lag a few days and may not appear for every card.
 
 ## The sum to do first

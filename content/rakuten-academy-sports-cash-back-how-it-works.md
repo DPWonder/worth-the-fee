@@ -32,7 +32,7 @@ Rakuten's terms for Academy list these as earning nothing:
 - Gift cards
 - Orders Academy deems to be for reselling
 
-The first two lines matter most this week. On November 25, 2026, the offers on Rakuten's own Academy page were nearly all discounts: up to 25% off Nike, 20% off select drinkware, up to 50% off game tables, and doorbusters. Each was shown with a "2% Cash Back" label beside it. The terms say sale items do not earn.
+The first two lines matter most during a sale. On November 25, 2026, the offers on Rakuten's own Academy page were nearly all discounts: up to 25% off Nike, 20% off select drinkware, up to 50% off game tables, and doorbusters. Each was shown with a "2% Cash Back" label beside it. The terms say sale items do not earn.
 
 The page does not explain how the two fit together. Whether a marked-down item in one of those offers earns the 2% is not confirmed. The terms are the stricter reading. One member review shown on the page describes placing an order and then finding the exclusions meant no cash back.
 

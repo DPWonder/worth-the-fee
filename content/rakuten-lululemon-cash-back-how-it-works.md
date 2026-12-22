@@ -70,7 +70,7 @@ Lululemon did not appear in the part of Rakuten's in-store offer list that loade
 
 ## Who should skip it
 
-- You are buying at lululemon.com today and expect Rakuten cash back. There is none.
+- You are buying at lululemon.com on a day its Rakuten page shows no cash back ({{rate:Lululemon}} in the reading of {{rates_read}}).
 - You may return the order. A gift card ties the money to the store.
 - You hold the Platinum Card and have this quarter's credit unused. That is worth more than 3%.
 - You are waiting on a rate to return. Nothing confirms that it will.

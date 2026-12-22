@@ -107,7 +107,7 @@ Cash back on your own purchases is generally treated as a rebate that lowers the
 
 ## Sources
 
-- [Worth the Fee: Which cash back site pays most at each store today (data, December 12, 2026)](https://itsworththefee.com/data/which-cash-back-site-pays-most-today.json)
+- [Worth the Fee: store rates side by side on the cash back sites it reads (data file)](https://itsworththefee.com/data/which-cash-back-site-pays-most-today.json), refreshed every morning; this page used the file of December 12, 2026
 - [BeFrugal: Payouts FAQ](https://www.befrugal.com/help/payments/)
 - [BeFrugal: Refer-a-Friend program and terms](https://www.befrugal.com/refer-a-friend/)
 - [BeFrugal: Cash Back FAQ](https://www.befrugal.com/help/cashback/)

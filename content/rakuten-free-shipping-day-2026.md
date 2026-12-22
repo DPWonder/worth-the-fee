@@ -93,7 +93,7 @@ Free shipping itself does not change cash back: Rakuten's help page says taxes a
 
 ## Will a December 14 order arrive by Christmas?
 
-That depends on the store's own order-by date, which each store sets and which this page does not list. The postal dates give a frame: USPS recommends sending by December 17 for Ground Advantage, December 18 for Priority Mail and December 19 for Priority Mail Express, within the lower 48 states, and notes that actual delivery dates may vary. Rakuten's blog adds that packages to Alaska, Hawaii and US territories can take 10 days or more by Ground Advantage.
+That depends on the store's own order-by date, which each store sets and which this page does not list. The postal dates gave a frame: USPS recommended sending by December 17 for Ground Advantage, December 18 for Priority Mail and December 19 for Priority Mail Express, within the lower 48 states, and noted that actual delivery dates may vary. Rakuten's blog adds that packages to Alaska, Hawaii and US territories can take 10 days or more by Ground Advantage.
 
 ## Who should skip it
 

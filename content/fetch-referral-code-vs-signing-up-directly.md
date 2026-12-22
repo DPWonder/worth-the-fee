@@ -25,11 +25,11 @@ Read the morning of December 9, 2026 from Fetch's referral page (fetch.com/refer
 | Where the points show | In the point breakdown of the first receipt | Not described | Not applicable |
 | Can it be added later | Yes, before the first receipt only | Before the first receipt only | No: after the first receipt no code can be entered |
 
-The amount under a member's code is Fetch's own word, "typically". This site has read the same line on fetch.com/referral every morning from December 7 to December 9, 2026, and the app shows the number on the day a person joins. The in-app amount for December 9 was not read here, so it is not confirmed.
+The amount under a member's code is Fetch's own word, "typically". This site has read the same line on fetch.com/referral every morning from December 1 to December 22, 2026, and the app shows the number on the day a person joins. The in-app amount for December 9 was not read here, so it is not confirmed.
 
 ## What the daily readings show
 
-This site reads Fetch's referral page each morning along with the other programs it follows. The Fetch line has not moved this month.
+This site reads Fetch's referral page each morning along with the other programs it follows. The Fetch line was the same on every morning from December 1 to December 22, 2026.
 
 | Morning read | Page | Amount shown | Step named on the page |
 |---|---|---|---|
@@ -104,11 +104,11 @@ Neither route gives money on day one. The FAQ, read December 9, 2026, says most 
 
 ## How this compares with the cash back sites
 
-The other programs this site follows also pay a sign-up bonus only through one route. The Fetch row is today's reading; the others are each program's own comparison page.
+The other programs this site follows also pay a sign-up bonus only through one route. The Fetch row was read on December 22, 2026; the others are each program's own comparison page.
 
 | Program | Through a member's link or code | Signing up directly | Page |
 |---|---|---|---|
-| Fetch | Typically 2,000 points (December 9) | Code SUPPORT for "extra points", or nothing with no code | This page |
+| Fetch | Typically 2,000 points (December 22) | Code SUPPORT for "extra points", or nothing with no code | This page |
 | Rakuten | $50 after $50 in 90 days (re-read December 21) | rakuten.com/50 showed $50 after $75 in 30 days (December 21) | [Rakuten referral link or signing up directly](/rakuten-referral-link-vs-signing-up-directly/) |
 | Capital One Shopping | $80 referral bonus (December 6) | No joining bonus shown | [Capital One Shopping referral link or signing up directly](/capital-one-shopping-referral-link-vs-signing-up-directly/) |
 | BeFrugal | $10 once the new member earns $10 in cash back (December 9) | $10 after $20 in cash back (December 7) | [BeFrugal referral link or signing up directly](/befrugal-referral-link-vs-signing-up-directly/) |

@@ -11,7 +11,7 @@ No. On Monday, December 14, 2026, Rakuten's Wayfair page showed "No Cash Back", 
 
 This page is information, not financial advice. Rates change daily, so check the store page on Rakuten on the day you buy. For this morning's rates at every store this site reads, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/), and for home stores only, [Rakuten home and furniture cash back today](/rakuten-home-and-furniture-cash-back-today/).
 
-For a new Rakuten member, the joining offer is separate from any store rate: when checked on December 21, 2026, Rakuten's referral offer was a $50 bonus after joining and spending $50 on qualifying purchases within 90 days, and Rakuten's terms give December 31, 2026 as the last day to join on this offer. A Wayfair order does not count toward it today, because a qualifying purchase has to earn cash back.
+For a new Rakuten member, the joining offer is separate from any store rate: when checked on December 21, 2026, Rakuten's referral offer was a $50 bonus after joining and spending $50 on qualifying purchases within 90 days, and Rakuten's terms give December 31, 2026 as the last day to join on this offer. While Wayfair shows no cash back, an order there does not count toward it, because a qualifying purchase has to earn cash back.
 
 ## What Rakuten's Wayfair page shows today
 
@@ -123,7 +123,7 @@ The general rules would apply. Online purchases typically take weeks to move fro
 
 ## Who should skip it
 
-- You are buying from Wayfair today and expect cash back. The page shows none, and has on every day read.
+- You are buying from Wayfair on a day its Rakuten page shows no cash back ({{rate:Wayfair}} in the reading of {{rates_read}}).
 - You are delaying a purchase in the hope of a Rakuten rate at Wayfair. None is promised, and sale prices can end.
 - You would pay more at another store only to earn 1% or 2%. On $800, 2% is $16.
 - You plan to use a Wayfair order to meet a new member's qualifying purchase. With no cash back, it does not count.

@@ -50,7 +50,7 @@ A referral link leads to the same kind of application, and its number can match,
 
 CardMatch is a third-party tool that asks for your name, address and the last four digits of your Social Security number, then lists card offers you may be matched with. One Mile at a Time reports it uses only a soft check.
 
-Its limits: that page was last updated in 2022, when it showed no targeted Platinum offer. No source read confirms a Platinum offer in CardMatch this month.
+Its limits: that page was last updated in 2022, when it showed no targeted Platinum offer. No source read for this page on November 20, 2026 confirms a Platinum offer in CardMatch.
 
 ## Mail and email offers
 

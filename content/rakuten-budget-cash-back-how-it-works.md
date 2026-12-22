@@ -1,7 +1,7 @@
 ---
 title: "Rakuten Budget car rental cash back: the rate today and what is excluded"
 slug: rakuten-budget-cash-back-how-it-works
-description: "Read December 4, 2026: Rakuten's Budget page shows 5%, was 2.5%. Only gift cards are excluded, and cash back posts up to six weeks after the rental ends."
+description: "Read {{rates_read}}: Rakuten's Budget page shows {{rate:Budget}}. Only gift cards are excluded, and cash back posts up to six weeks after the rental ends."
 topic: rakuten
 cta: rakuten
 checked: 2026-12-04

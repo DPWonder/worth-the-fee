@@ -1,7 +1,7 @@
 ---
 title: "Rakuten Omaha Steaks cash back today: the rate and what is excluded"
 slug: rakuten-omaha-steaks-cash-back-how-it-works
-description: 4% on December 22, 2026, down from 12% on Dec 21. Only gift cards are excluded, and cash back posts the same day.
+description: "Read {{rates_read}}: {{rate:Omaha Steaks}} on Rakuten. Only gift cards are excluded, and cash back posts the same day."
 topic: rakuten
 cta: rakuten
 checked: 2026-12-22
