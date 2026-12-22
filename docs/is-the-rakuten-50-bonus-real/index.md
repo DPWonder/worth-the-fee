@@ -4,7 +4,7 @@ Source: https://itsworththefee.com/is-the-rakuten-50-bonus-real/
 Facts checked: 2026-12-21
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-Yes, the $50 bonus is a real offer written into Rakuten's own referral terms, but it is conditional and it is not paid for joining alone. As read on December 1, 2026, a new member who joins through a member's referral link gets $50 after qualifying purchases totaling at least $50 within 90 days, and the money comes with a later cash back payment, not on the day of the purchase.
+Yes, the $50 bonus is a real offer written into Rakuten's own referral terms, but it is conditional and it is not paid for joining alone. As read on December 21, 2026, a new member who joins through a member's referral link gets $50 after qualifying purchases totaling at least $50 within 90 days, and the money comes with a later cash back payment, not on the day of the purchase.
 
 **Is it open today? Yes, read December 21, 2026.** Rakuten's refer-a-friend page still states $50 for a new member who signs up through a member's referral link between 12:00 AM PT October 1, 2026 and 11:59 PM PT December 31, 2026 and makes qualifying purchases totaling at least $50 within 90 days of signing up. Reports of a $50 referral bonus that "ended September 30" describe the previous offer period, not this one; the current offer period began October 1, 2026 (an earlier period began July 1) and ends December 31, 2026, as Rakuten's terms print it.
 

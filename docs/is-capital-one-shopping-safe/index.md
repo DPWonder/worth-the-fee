@@ -12,7 +12,7 @@ See also: [is Capital One Shopping worth it](/is-capital-one-shopping-worth-it/)
 
 ## Who runs it
 
-- **The company.** The terms of service, last updated November 5, 2026, are an agreement between you and Capital One Shopping Holdings, LLC. The privacy policy, effective July 31, 2026, names the same company for the United States.
+- **The company.** The terms of service, last updated December 17, 2026, are an agreement between you and Capital One Shopping Holdings, LLC. The privacy policy, effective July 31, 2026, names the same company for the United States.
 - **Where it came from.** CNBC reported that Capital One bought Wikibuy, an Austin, Texas startup, on November 17, 2018, for an amount not disclosed. Wikibuy was later renamed Capital One Shopping; the Chrome extension link in the help center still carries the Wikibuy name.
 - **The app seller.** Apple's App Store listed the seller of the iPhone app as Wikibuy, LLC on December 4, 2026.
 - **Cost.** The help center says it is free to everyone. No Capital One card or bank account is needed.

@@ -40,7 +40,7 @@ Each carried a limit of one offer of its type per user. The help center says suc
 
 ## Can you have both
 
-Not confirmed either way. The terms of service, last updated November 5, 2026, say that when a user takes up several bonus offers whose requirements overlap, rewards may be given only for the most recent one. A referral bonus that needs no purchase and a store offer that needs one do not plainly overlap, but Capital One Shopping's pages do not say they stack.
+Not confirmed either way. The terms of service, last updated December 17, 2026, say that when a user takes up several bonus offers whose requirements overlap, rewards may be given only for the most recent one. A referral bonus that needs no purchase and a store offer that needs one do not plainly overlap, but Capital One Shopping's pages do not say they stack.
 
 ## Can you add the referral later
 

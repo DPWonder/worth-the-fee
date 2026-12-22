@@ -87,6 +87,12 @@ You need a Rakuten account first. Joining is free, and Thrifty Traveler's July 2
 
 Applying can affect your credit score, and interest on a carried balance would soon cost more than any amount in the table. This site earns nothing from these card applications; its Rakuten link is for joining Rakuten.
 
+## What does Rakuten's own credit card add?
+
+The Rakuten American Express Card pays an extra 4% on eligible Rakuten purchases, on top of the store's rate, on up to $10,000 a calendar year, then 1%. That is $400 a year at most. The yearly limit was $7,000 until July 15, 2026. The card's rewards terms, effective July 1, 2026 and read on December 21, 2026, still print $7,000 in their list of rates and give the new $10,000 in the paragraph below it, so both figures are in circulation.
+
+Two kinds of purchase earn 1% on the card instead of 4%: anything paid with a "buy now, pay later" plan, and travel, except tickets bought directly from an airline and prepaid hotel stays. The card is a separate application and is not needed to use Rakuten. This site earns nothing from it.
+
 ## Steps that keep tracking intact
 
 1. Start at Rakuten, or activate in the extension, before adding items to the cart.
@@ -125,6 +131,7 @@ No. Rakuten says a click from another rewards site disables its cash back.
 - [Doctor of Credit: Citi cards on Rakuten](https://www.doctorofcredit.com/rakuten-adds-more-citi-cards-to-portal/)
 - [Doctor of Credit: Bank of America cards on Rakuten](https://www.doctorofcredit.com/rakuten-adds-bank-of-america-cards-to-portal-up-to-150/)
 - [Frequent Miler: Rakuten cash back on Citi cards](https://frequentmiler.com/rakuten-offering-cashback-on-citi-cards/)
+- [Imprint: rewards terms of the Rakuten American Express Card](https://media-assets.imprint.co/partners/rak/legal/rewards-terms-en)
 - [Thrifty Traveler: Citi Strata Premier through Rakuten](https://thriftytraveler.com/deals/credit-card/citi-strata-premier-rakuten-offer/)
 - [The Points Guy: Maximizing online shopping portals](https://thepointsguy.com/loyalty-programs/maximizing-online-shopping-portals)
 - Rakuten store pages for [Target](https://www.rakuten.com/target.com), [Ulta](https://www.rakuten.com/ulta.com), [Kohl's](https://www.rakuten.com/kohls.com) and [Macy's](https://www.rakuten.com/macys.com)

@@ -1,23 +1,23 @@
 ---
 title: Capital One Shopping gift card options: which cards, $5 min, delivery
 slug: capital-one-shopping-gift-card-options
-description: Read December 4, 2026: Shopping Rewards buy e-gift cards from over 120 retailers, Ulta, Dick's and Marriott among them, from a $5.00 balance.
+description: Read December 21, 2026: Shopping Rewards buy e-gift cards from over 120 retailers, Ulta, Dick's and Marriott among them, from a $5.00 balance.
 topic: more
 cta: capitaloneshopping
-checked: 2026-12-04
+checked: 2026-12-21
 ---
 
-Capital One Shopping Rewards can be redeemed only for e-gift cards: as read on December 4, 2026, Capital One's own page names Ulta, Dick's Sporting Goods and Marriott among "over 120 other retailers," the terms set a $5.00 minimum balance, and the help center says a card can take up to three business days to reach your account. No redemption fee is stated in the terms or the help center.
+Capital One Shopping Rewards can be redeemed only for e-gift cards: as read on December 21, 2026, Capital One's own page names Ulta, Dick's Sporting Goods and Marriott among "over 120 other retailers," the terms set a $5.00 minimum balance, and the help center says a card can take up to three business days to reach your account. No redemption fee is stated in the terms or the help center.
 
-This page is information, not financial advice. The button on this page is this site's own referral link; if you join through it and qualify, the person who runs this site also gets Capital One Shopping rewards. That is a reason to check the claims here against the sources listed at the bottom. What a Capital One Shopping referral link gave a new user when this site read it (the referral terms on December 1, 2026: $80 in Shopping Rewards after installing the extension within 7 days and spending at least $10 within 30 days; the offer page read "$80 Referral Bonus" on December 5, 2026), with the steps to get it, is on [Capital One Shopping referral link, December 2026](/capital-one-shopping-referral-link-december-2026/).
+This page is information, not financial advice. The button on this page is this site's own referral link; if you join through it and qualify, the person who runs this site also gets Capital One Shopping rewards. That is a reason to check the claims here against the sources listed at the bottom. What a Capital One Shopping referral link gave a new user when this site read it (the referral terms on December 1, 2026: $80 in Shopping Rewards after installing the extension within 7 days and spending at least $10 within 30 days; a member's invite page still read "Give $80, Get $80" on December 21, 2026), with the steps to get it, is on [Capital One Shopping referral link, December 2026](/capital-one-shopping-referral-link-december-2026/).
 
 ## Which gift cards are on the list
 
 Only three brands are named in public by Capital One itself. Its page on Capital One Shopping, dated November 19, 2026, says Ulta, Dick's Sporting Goods and Marriott "and over 120 other retailers" are available for gift card redemption. It adds that availability is not guaranteed and may change.
 
-The full list sits behind a sign-in. This site opened the redemption page on December 4, 2026 and was shown only a sign-in screen. The help center says you can "choose from dozens of retailers" and that retailers are added or removed from time to time.
+The full list sits behind a sign-in. This site opened the redemption page on December 21, 2026 and was shown only a sign-in screen. The help center says you can "choose from dozens of retailers" and that retailers are added or removed from time to time.
 
-Whether an Amazon, Walmart or Target gift card is on the list today is not confirmed. No Capital One Shopping page read on December 4, 2026 named them.
+Whether an Amazon, Walmart or Target gift card is on the list today is not confirmed. No Capital One Shopping page read on December 21, 2026 named them.
 
 ## The rules for redeeming
 
@@ -32,11 +32,11 @@ Whether an Amazon, Walmart or Target gift card is on the list today is not confi
 | Amount per card | No maximum in the terms; stores or gift card suppliers may set their own limits |
 | Gift card expiry | Not stated |
 
-The terms are dated November 5, 2026. After redeeming, you find the card codes under gift card purchases in your account settings, per the help center.
+The terms are dated December 17, 2026. After redeeming, you find the card codes under gift card purchases in your account settings, per the help center.
 
 ## What you need before your first redemption
 
-The terms list several checks. Your account must be in good standing. You must pass its verification and fraud checks, give a working United States phone number and verify your email. It may also ask you to connect an eligible credit card or bank account, which you can disconnect later. The terms also say rewards may be subject to tax.
+The terms list several checks. Your account must be in good standing. You must pass its verification and fraud checks, give a working United States phone number and verify your email. It may also ask you to connect an eligible credit card or bank account, which you can disconnect later. The terms also say rewards may be subject to tax: the help center asks for a Form W-9 once a year's rewards that did not come from purchases, such as bonuses, reach $1,900.
 
 ## How to pick a card
 

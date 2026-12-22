@@ -25,7 +25,7 @@ This page is information, not financial advice. The button on this page is this 
 
 The help center says the refer-a-friend program gives bonus incentives to "a limited number of users", so an amount seen through one link may differ from another; the offer page a link opens shows it.
 
-Read December 21, 2026, the help center lists the same steps, and a member's invite page, read signed in, says "Give $80, Get $80". Read on December 6, 2026: the page this link opens showed an $80 Referral Bonus and two steps, create an account and install the browser extension; the help center listed the same four steps as before; the terms of service carried a last update of November 5, 2026. The offer terms with the 7 days and the $10 were not shown on the page that day.
+Read December 21, 2026, the help center lists the same steps, a member's invite page, read signed in, says "Give $80, Get $80", and the terms of service, last updated December 17, 2026, still ask for a first-time user who installs through a member's link. Read on December 6, 2026: the page this link opens showed an $80 Referral Bonus and two steps, create an account and install the browser extension. The offer terms with the 7 days and the $10 were not shown on the page that day.
 
 Two sets of wording exist. The referral offer terms give the $80, the 7 days and the $10 within 30 days. The help center, read the same day, lists the email check and the 90 days of use, and says "Purchases are not required in order to be eligible to receive a referral bonus." Which wording governs a given account is not confirmed.
 

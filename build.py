@@ -26,6 +26,7 @@ import extras_reveal
 import extras_search
 import extras_tools
 import next_terms
+import raises
 import og
 
 ROOT = Path(__file__).parent
@@ -447,6 +448,7 @@ def live_tokens(text, where=""):
     if "{{" not in text:
         return text
     text = bonus_tokens(card_tokens(wait_tokens(bf_tokens(text, where), where), where), where)
+    text = raises.fill(text, where)   # owner 2026-12-21: how long raised rates last, counted from every morning's reading
 
     def one(m):
         h = RATE_HIST.get(m.group(1).strip())

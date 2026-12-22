@@ -50,7 +50,10 @@ def main():
     if len(ga) < 40 or len(held) < 5:
         print("refresh_keep.py: a reading is missing or too short to trust; the list stays as it is."); return 1
     old = {l.strip().strip("/") for l in KEEP.read_text().splitlines() if l.strip() and not l.startswith("#")}
-    exists = lambda s: (ROOT / "content" / f"{s}.md").exists() or (ROOT / "docs" / s / "index.html").exists()
+    def exists(s):      # a page of ours, not one of the small files that only lead an old address on (12-21: three of those had come in)
+        f = ROOT / "docs" / s / "index.html"
+        return (ROOT / "content" / f"{s}.md").exists() or (f.exists() and 'http-equiv="refresh"' not in f.read_text()[:3000])
+
     why = {}
     for r in ga:
         if int(r["views"]) >= (TEMPLATE_MIN if template(r["page"]) and r["page"] not in old else 1):

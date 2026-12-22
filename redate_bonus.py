@@ -40,6 +40,7 @@ PAGES = [
     ("rakuten-referral-link-december-2026", date(2026, 12, 31), ("refer",), [
         ("description: Yes. Re-read ", ": a Rakuten referral link gives a new member a $50 bonus after $50 of purchases in 90 days."),
         ("and the offer was read again on ", ": Rakuten's refer-a-friend page still stated a $50 bonus for a friend who joins and spends $50"),
+        ("\nAs read on ", ", a Rakuten referral link gives a new member a $50 bonus after qualifying purchases totaling at least $50 within 90 days of joining."),
     ]),
     ("rakuten-sign-up-bonus-december-2026", date(2026, 12, 31), ("refer", "own50", "welcome10"), [
         ("description: Read ", ": $50 via a member's referral link after $50 spent in 90 days"),
@@ -50,6 +51,7 @@ PAGES = [
     ("is-the-rakuten-50-bonus-real", date(2026, 12, 31), ("refer", "period"), [
         ("description: Yes, and open: re-read ", ", Rakuten pays a new member $50 after $50 of purchases in 90 days, for referral sign-ups by December 31."),
         ("**Is it open today? Yes, read ", ".** Rakuten's refer-a-friend page still states $50 for a new member who signs up through a member's referral link"),
+        ("it is not paid for joining alone. As read on ", ", a new member who joins through a member's referral link gets $50 after qualifying purchases totaling at least $50 within 90 days,"),
         ("Yes, and still open: Rakuten's referral terms, re-read ", ", pay a new member $50 after $50 of qualifying purchases within 90 days, for sign-ups by 11:59 PM PT December 31, 2026."),
     ]),
     ("when-does-the-rakuten-50-bonus-offer-end", date(2026, 12, 31), ("refer", "period"), [

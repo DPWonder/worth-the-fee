@@ -43,7 +43,7 @@ So the only route with a stated amount on December 21, 2026 is the referral link
 | Where | United States residents aged 18 or over |
 | Capital One card needed | No |
 
-Two sets of wording exist, and they do not match in every line. The $80, the 7 days and the $10 within 30 days come from the referral offer terms shown with a referral link, as this site read them on December 1, 2026. The public help center, read the same day and again on December 21, 2026, lists the email check and the 90 days of regular use, and does not require a purchase. The terms of service, last updated November 5, 2026, state no dollar amount at all. Which wording governs a given account is not confirmed, so the offer page you join from is the one to read, and meeting both sets of steps is the careful course.
+Two sets of wording exist, and they do not match in every line. The $80, the 7 days and the $10 within 30 days come from the referral offer terms shown with a referral link, as this site read them on December 1, 2026. The public help center, read the same day and again on December 21, 2026, lists the email check and the 90 days of regular use, and does not require a purchase. The terms of service, last updated December 17, 2026, state no dollar amount at all. Which wording governs a given account is not confirmed, so the offer page you join from is the one to read, and meeting both sets of steps is the careful course.
 
 ## The steps in order
 

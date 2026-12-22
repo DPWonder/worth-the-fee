@@ -54,7 +54,7 @@ Nothing. Capital One's page, dated November 19, 2026, says there is no fee and i
 
 ## What it pays in
 
-Shopping Rewards, which are not money. The help center says they "do not have a cash value," and the terms, last updated November 5, 2026, say they may never be redeemed for cash. You spend them on e-gift cards from a $5.00 balance, and every redemption is final.
+Shopping Rewards, which are not money. The help center says they "do not have a cash value," and the terms, last updated December 17, 2026, say they may never be redeemed for cash. You spend them on e-gift cards from a $5.00 balance, and every redemption is final.
 
 Capital One names Ulta, Dick's Sporting Goods and Marriott among over 120 retailers on its gift card list; the rest of the list needs a sign-in. See [Capital One Shopping gift card options](/capital-one-shopping-gift-card-options/). Unused rewards on a valid account do not expire, per the terms; see [do Capital One Shopping rewards expire](/do-capital-one-shopping-rewards-expire/).
 
