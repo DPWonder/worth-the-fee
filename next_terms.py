@@ -273,6 +273,9 @@ P = [
  ("is-rakuten-free", "The referral page showed $50 after $50 of purchases, for members who join by 11:59 PM Pacific on December 31, 2026.",
   "The referral page, read {day}, showed {now} after {spend} of purchases, for members who join by 11:59 PM Pacific on {last}.",
   "The referral page, read {day}, still showed {now} after {spend} of purchases, with no new last day posted."),
+ ("is-rakuten-free", "A member who joins on December 12, 2026 has to March 12, 2027 to reach the total; one who joins on December 31 has to March 31, 2027.",
+  "A member who joins on {day} has to {until} to reach the total; one who joins on {last} has to {lastuntil}.",
+  "A member who joins on {day} has to {until} to reach the total."),
  ("is-there-a-100-rakuten-sign-up-bonus", "The referral offer, read again on December 21, 2026, runs for sign-ups to 11:59 PM PT on December 31, 2026;",
   "The referral offer, read again on {day}, runs for sign-ups to 11:59 PM PT on {last};",
   "Rakuten's referral page, read again on {day}, still shows {now}, with no new last day posted;"),
@@ -285,6 +288,9 @@ P = [
  ("rakuten-50-bonus-how-it-works", "At least $50 in purchases that earn cash back, within 90 days of joining, under the offer read on December 21, 2026, for people who join by December 31, 2026.",
   "At least {spend} in purchases that earn cash back, within {window} of joining, under the offer read on {day}, for people who join by {last}.",
   "At least {spend} in purchases that earn cash back, within {window} of joining, under the offer read on {day}, which names no new last day to join."),
+ ("rakuten-50-bonus-how-it-works", "A member who joins on December 1, 2026 has until about March 1, 2027 to reach the $50; one who joins on the offer's last day, December 31, 2026, has until about March 31, 2027.",
+  "A member who joins on {day} has until about {until} to reach the {spend}; one who joins on the offer's last day, {last}, has until about {lastuntil}.",
+  "A member who joins on {day} has until about {until} to reach the {spend}."),
  ("rakuten-50-extension-bonus-3-purchases", "| Last day to join | Not stated | December 31, 2026, per the referral terms |",
   "| Last day to join | Not stated | {last}, per the referral terms |", "| Last day to join | Not stated | Not posted when read {day} |"),
  ("rakuten-50-extension-bonus-3-purchases", "Rakuten's referral $50 (join through a member's link, $50 of purchases within 90 days) was read again on December 14, 2026 and is open until December 31:",
@@ -354,7 +360,8 @@ def reword(slug, text):
     if not s:
         return text
     v = {**s, "day": s["since"]}   # the first day this was read, so a page changes when the offer does and not every morning
-    fill = lambda t: re.sub(r"\{(now|spend|window|last|day)\}", lambda m: str(v[m.group(1)]), t)
+    v.update(until=long(said(v["day"]) + timedelta(days=s["days"])), lastuntil=long(s["end"] + timedelta(days=s["days"])))   # the last day to make the purchases
+    fill = lambda t: re.sub(r"\{(now|spend|window|last|day|until|lastuntil)\}", lambda m: str(v[m.group(1)]), t)
     for page, old, ahead, none in P:
         if page == slug and len(finder(old).findall(text)) == 1:
             text = finder(old).sub(lambda m: fill(ahead if s["open"] else none), text)
