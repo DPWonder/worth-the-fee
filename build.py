@@ -2602,7 +2602,9 @@ def quick_join():
         if gap < 700:   # the button is already within about a screen and a half of the answer
             continue
         top = re.findall(r'data-go="([a-z]+)" data-pos="top"', rest)
-        keys = [k for k in (QUICK_KEYS if QUICK_WIDE_ON else ("capitaloneshopping", "rakuten")) if k in top and said[k][0]][:2]
+        # Owner 2026-12-21, night: in the order of the page's own box. A fixed order (Capital One Shopping first) stood here, so on 7 of the 21 pages
+        # with both, "Rakuten vs Capital One Shopping" among them, the short line and the phone bar led with the offer the page itself puts second.
+        keys = [k for k in dict.fromkeys(top) if k in (QUICK_KEYS if QUICK_WIDE_ON else ("capitaloneshopping", "rakuten")) and said[k][0]][:2]
         if not keys:
             continue
         line = "; ".join(said[k][1].replace("{a}", said[k][0]) for k in keys)

@@ -97,6 +97,19 @@ for _f in [ROOT / "publish.sh", *sorted(ROOT.glob("*.sh")), *sorted((ROOT / ".gi
         for _r, _sw in SWITCHED.items():
             if re.search(rf"python\S*\s+{re.escape(_r)}", _l) and f"[ ! -f {_sw} ] ||" not in _l:
                 problems.append(f"{_f.relative_to(ROOT)}:{_n}: starts {_r} without its switch ({_sw}); put '[ ! -f {_sw} ] ||' at the start of the line")
+
+# Owner 2026-12-21: the offer box beside the join buttons kept its light cream in dark mode, so the pale grey words on it could hardly be read, on 193
+# pages from December 5 on. In style.css a rule with a fixed background names its words' colour too, and the other way round, or has a partner of the
+# same name in a dark-mode block. (research/private/contrast.py reads the built pages themselves, in both modes.)
+READABLE = {".calctabs button.on", ".ask button"}   # looked at: white on the dark header blue in both modes; the browser's own black on white
+_css = re.sub(r"/\*.*?\*/", "", (ROOT / "style.css").read_text(), flags=re.S)
+_dark = " ".join(re.findall(r"@media \(prefers-color-scheme: dark\) \{((?:[^{}]*\{[^{}]*\})*)\s*\}", _css))
+_fixed = r"\s*:\s*(?:#[0-9a-fA-F]{3,8}|white|black|rgb\()"
+for _sel, _rule in re.findall(r"([^{}]+)\{([^{}]*)\}", _css):
+    _sel = " ".join(_sel.split())
+    if (bool(re.search(r"background(?:-color)?" + _fixed, _rule)) != bool(re.search(r"(?<![-\w])color" + _fixed, _rule))
+            and _sel not in READABLE and not re.search(r"(?:^|[}\s])" + re.escape(_sel) + r"\s*\{", _dark)):
+        problems.append(f"style.css: '{_sel}' fixes only its background or only its words; in dark mode they can come too close to read")
 print(f"{len(pages)} pages checked, {len(problems)} problems")
 for x in problems:
     print(" -", x)
