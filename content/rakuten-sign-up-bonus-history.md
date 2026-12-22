@@ -1,15 +1,17 @@
 ---
-title: "Rakuten sign-up bonus history: is {{rkbonus:now}} the highest it has been?"
+title: "{{rkbonus:asktitle}}"
 slug: rakuten-sign-up-bonus-history
-description: "{{rkbonus:yes}}: {{rkbonus:short}} since May 2020. Every dated amount: $30, then $40 each spring and November, then $50 from September 2025."
+description: "{{rkbonus:askdesc}}"
 topic: rakuten
 cta: rakuten
-checked: 2026-12-21
+checked: 2026-12-22
 ---
 
-{{rkbonus:open}} A separate $100 offer, which Rakuten shows to some new visitors only, asks for the browser extension and three purchases of $35 or more. Read on {{rkbonus:day}}, a new member who joins through a member's link gets {{rkbonus:now}} after {{rkbonus:spend}} of qualifying purchases within {{rkbonus:window}}{{rkbonus:by}}.
+{{rkbonus:next}} Read on {{rkbonus:day}}, a new member who joins through a member's link gets {{rkbonus:now}} after {{rkbonus:spend}} of qualifying purchases within {{rkbonus:window}}{{rkbonus:by}}. Rakuten's page says a new member gets the bonus that was available on the day of signing up.
 
 This page is information, not financial advice. The button on this page is this site's own Rakuten refer-a-friend link. If you join through it and qualify, the person who runs this site also gets a bonus from Rakuten.
+
+{{rkbonus:record}}
 
 ## Every dated amount since May 2020
 

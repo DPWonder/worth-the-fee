@@ -438,7 +438,10 @@ def bonus_tokens(text, where=""):
       {{rkbonus:days}} {{rkbonus:since}} {{rkbonus:same}}   mornings read, the first of them, and whether the amount moved
       {{rkbonus:month}}   the month and year of the newest reading ("December 2026")
       {{rkbonus:late}}    whether purchases after the last day to join count (owner 12-22: Claude told people they may not)
-      {{rkbonus:moved}} {{rkbonus:table}}   the last days the $50 has outlived; every dated amount, newest first"""
+      {{rkbonus:moved}} {{rkbonus:table}}   the last days the $50 has outlived; every dated amount, newest first
+      {{rkbonus:asktitle}} {{rkbonus:askdesc}} {{rkbonus:next}} {{rkbonus:record}}   owner 12-22: until January's terms are read the history page
+                                                 asks and answers "will it go down in January 2027?"; from the first January reading on it is the
+                                                 record page it was, by itself. When the page names a later last day in December, it says so."""
     if "{{rkbonus:" not in text:
         return text
     if not _RKBONUS:
@@ -506,6 +509,20 @@ def bonus_tokens(text, where=""):
                       + ("" if now == "$50" or not fifty else f" The last morning it was read was {long(fifty[-1])}.")),
             "days": str(len(live)), "since": long(first), "same": same, "iso": last.isoformat(), "month": f"{last:%B} {last.year}",
             "table": "| When | New member got | After spending | Who dated it |\n|---|---|---|---|\n" + "\n".join(table)})
+        hundred = " A separate $100 offer, which Rakuten shows to some new visitors only, asks for the browser extension and three purchases of $35 or more."
+        ask = last < date(2027, 1, 1)
+        kept = (f"The {now} has outlived its last day {word(len(gone))} times in a row" + (", at the end of every quarter since September 2025" if quarterly else "")
+                + (", and no referral bonus in this record, which goes back to May 2020, has been higher." if high else ".")) if now == "$50" else ""
+        said_next = (f"Rakuten has not said. Its terms name {long(said(ends))} as the last day to join for the {now} and nothing after it. " if said(ends) <= date(2026, 12, 31) else
+                     f"Not by Rakuten's own terms: read on {long(last)}, they name {long(said(ends))} as the last day to join for the {now}. ")
+        _RKBONUS.update({
+            "asktitle": (f"Will the Rakuten {now} sign-up bonus go down in January 2027? History since 2020" if ask else
+                         f"Rakuten sign-up bonus history: is {now} the highest it has been?"),
+            "askdesc": (f"{'Rakuten has not said' if said(ends) <= date(2026, 12, 31) else 'Not by its own terms'}: the last day to join for the {now} is {long(said(ends))}. "
+                        f"It was renewed {word(len(gone))} quarters in a row. Every dated amount since May 2020." if ask else
+                        f"{'Yes' if high else 'No'}: {_RKBONUS['short']} since May 2020. Every dated amount: $30, then $40 each spring and November, then $50 from September 2025."),
+            "next": (said_next + kept).strip() if ask else _RKBONUS["open"] + hundred,
+            "record": f"## Is {now} the highest it has been?\n\n{_RKBONUS['open']}{hundred}" if ask else ""})
         _RKBONUS.update(next_terms.tokens())
         _RKBONUS["_last"] = (said(ends).isoformat(), long(said(ends)), long(last), said(ends) < last)
 
