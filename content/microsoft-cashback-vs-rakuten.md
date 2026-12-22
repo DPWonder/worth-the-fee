@@ -1,5 +1,5 @@
 ---
-title: "Microsoft Cashback vs Rakuten: 70 stores compared. Can you use both?"
+title: "Microsoft Cashback vs Rakuten: which pays more at 70 stores?"
 slug: microsoft-cashback-vs-rakuten
 description: "Read December 21: Microsoft Cashback (Bing cash back) had the higher top rate at 37 of 70 stores, Rakuten at 17. Plan on one per order."
 topic: rakuten
