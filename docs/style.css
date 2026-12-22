@@ -329,6 +329,11 @@ header .find.open .findopen { visibility: hidden; }
 .ocquick button[aria-pressed="true"] { background: var(--tint); border-color: var(--link); }
 .ordercalc .ocres { font-size: 17px; line-height: 1.5; }
 .ordercalc .fine { margin: 0; }
+.ordercalc .ocnew { font-size: 17px; line-height: 1.5; padding-top: 10px; border-top: 1px solid var(--line); }
+.ordercalc .ocnot { font-size: 15px; line-height: 1.5; margin: -4px 0 12px; }
+.ordercalc .occta .btn { margin: 0 8px 8px 0; }
+.ordercalc .occta .btn[hidden] { display: none; }
+.ordercalc .occta .fine { display: block; }
 .icslink { margin: -8px 0 22px; }
 /* ---- Home page, footer and fee calculator (phone-first pass, 2026-12-01). Keep this block last. ---- */
 /* home: the question cards and the line under them */

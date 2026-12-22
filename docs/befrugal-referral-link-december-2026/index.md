@@ -36,7 +36,7 @@ The spending needed depends on the store's rate. BeFrugal's terms work out cash 
 
 ## What does not count
 
-- Cash back from the 112 stores on BeFrugal's bonus exclusions list, effective December 1, 2026. They are mostly subscriptions and services, such as Instacart, DoorDash and Uber Eats.
+- Cash back from the 110 stores on BeFrugal's bonus exclusions list, effective December 22, 2026. They are mostly subscriptions and services, such as Instacart, DoorDash and Uber Eats.
 - Earnings from the BeFrugal Gift Card Mall and from BeFrugal Rewards.
 - An order that is returned, exchanged or changed after it is placed. The Cash Back FAQ says this "may void" the cash back.
 - An order paid with a gift card, at most stores.

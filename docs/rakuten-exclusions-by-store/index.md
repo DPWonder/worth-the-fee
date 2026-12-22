@@ -42,7 +42,7 @@ The 109 stores in alphabetical order, each with the day its terms were read and 
 | Casper | Dec 8 | The Glow Light earns nothing, and cash back on a mattress posts after the 100-night trial ends. |
 | Champs Sports | Dec 4 | 5 or more of one item, resale orders and several Nike, Jordan and New Balance lines earn nothing. |
 | Chewy | Dec 2 | Pet prescriptions, flea and tick products and Autoship orders after the first earn nothing. |
-| Clinique | Dec 2 | Gift cards and the part paid with rewards earn nothing, and an outside coupon voids it. |
+| Clinique | Dec 2 | Gift cards and the part paid with rewards earn nothing, and an outside coupon voids the cash back. |
 | Columbia | Dec 5 | Star Wars items, Citadell and Saudan jackets, gift cards and pro or employee orders earn nothing. |
 | Crate & Barrel | Dec 2 | Furniture earns 2.5% with no promotional rate increases, and gift cards earn nothing. |
 | CVS | Dec 9 | Prescriptions, gift cards, CarePass sign-ups and orders placed in the CVS app earn nothing. |
@@ -66,7 +66,7 @@ The 109 stores in alphabetical order, each with the day its terms were read and 
 | HSN | Dec 7 | Gift cards, services, protection plans, warranties and orders for resale earn nothing. |
 | Hydro Flask | Dec 5 | A coupon or promo code not listed on Rakuten may void the cash back. |
 | iHerb | Dec 6 | Orders placed in the iHerb app or with a customer referral code earn nothing. |
-| IHG | Dec 2 | Rooms paid with points and special negotiated rates earn nothing, and a change made at the hotel voids it. |
+| IHG | Dec 2 | Rooms paid with points and special negotiated rates earn nothing, and a change made at the hotel voids the cash back. |
 | Jared | Dec 10 | Protection plans, Gold Exchange, gift cards and Pandora, Alex and Ani and John Hardy items earn nothing. |
 | JD Sports | Dec 3 | Jordan, Dunk, new releases, gift cards and app orders earn nothing. |
 | Journeys | Dec 3 | A list of popular shoes, including UGG Tasman and PUMA Speedcat styles, earns nothing. |
@@ -91,17 +91,17 @@ The 109 stores in alphabetical order, each with the day its terms were read and 
 | Neiman Marcus | Dec 2 | Jewelry, watches, Prada, gift cards and orders placed in the Neiman Marcus app earn nothing. |
 | Nike | Dec 2 | A return or cancellation on any part of an order voids all of it, and new releases earn nothing. |
 | NordVPN | Dec 2 | Cash back is for new NordVPN customers only, on the first sign-up, once per Rakuten member. |
-| Norton | Dec 2 | Free trials, auto-renewals and re-orders earn nothing, and it is one per member. |
-| NYX Cosmetics | Dec 3 | Gift cards earn nothing, and an outside code may void it. |
+| Norton | Dec 2 | Free trials, auto-renewals and re-orders earn nothing, and cash back is paid once per member. |
+| NYX Cosmetics | Dec 3 | Gift cards earn nothing, and an outside code may void the cash back. |
 | Oakley | Dec 3 | Gift cards and the part paid with insurance benefits earn nothing. |
 | Omaha Steaks | Dec 3 | Buying or paying with gift cards earns nothing. |
-| Origins | Dec 2 | Gift cards and influencer codes earn nothing, and an outside coupon may void it. |
+| Origins | Dec 2 | Gift cards and influencer codes earn nothing, and an outside coupon may void the cash back. |
 | Patagonia | Dec 2 | Worn Wear orders, Pro discount orders, gift cards and orders paid with a gift card earn nothing. |
 | PetSmart | Dec 2 | Pharmacy items, vet care, gift cards and Autoship orders after the first earn nothing. |
 | Priceline | Dec 2 | Any coupon code voids the cash back, and taxes, fees, insurance and experiences earn nothing. |
 | ProFlowers | Dec 2 | Same-day Florist Express orders, gift cards and orders with an outside discount earn nothing. |
 | Puma | Dec 3 | New launches such as Speedcat, FENTY and Nitro earn nothing, nor does COBRA PUMA GOLF. |
-| Reebok | Dec 3 | Gift cards and resale orders earn nothing, and an outside code may void it. |
+| Reebok | Dec 3 | Gift cards and resale orders earn nothing, and an outside code may void the cash back. |
 | Saatva | Dec 8 | Price-adjusted, cancelled or returned orders earn nothing, and only one order per shopping trip counts. |
 | Sam's Club | Dec 2 | Groceries, household essentials, cell phones, iPads, tires, gift cards and Scan & Go earn nothing. |
 | Samsung | Dec 2 | Memory, Samsung Care+, gift cards and 5 or more of one item earn nothing, and only the US site earns. |

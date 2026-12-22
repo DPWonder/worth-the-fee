@@ -10,7 +10,7 @@ This page is information, not financial advice. The button on this page is this 
 
 ## Is $50 the highest it has been?
 
-Yes. $50 is the highest referral bonus for a new member in this record, which goes back to May 2020: $30 in 2020 and 2021, $40 nine times from May 2021 to April 2025, and $50 since September 2025. A separate $100 offer, which Rakuten shows to some new visitors only, asks for the browser extension and three purchases of $35 or more.
+Yes. $50 is the highest referral bonus for a new member in this record, which goes back to May 2020: $20 to $30 in 2020 and 2021, $40 nine times from May 2021 to April 2025, and $50 since September 2025. A separate $100 offer, which Rakuten shows to some new visitors only, asks for the browser extension and three purchases of $35 or more.
 
 ## Every dated amount since May 2020
 
@@ -39,6 +39,7 @@ Yes. $50 is the highest referral bonus for a new member in this record, which go
 | August 27, 2021: last day September 30, 2021 | $30 | $30 | [Doctor of Credit](https://www.doctorofcredit.com/rakuten-ebates-refer-a-friend-you-both-get-a-30-3000-membership-rewards-bonus/) |
 | May 14, 2021 | $40 | $40 | [Doctor of Credit](https://www.doctorofcredit.com/rakuten-ebates-refer-a-friend-you-both-get-a-40-4000-membership-rewards-bonus/) |
 | May 8, 2021 | $30 | $30 | [Doctor of Credit](https://www.doctorofcredit.com/rakuten-ebates-refer-a-friend-you-both-get-a-30-3000-membership-rewards-bonus/) |
+| December 21, 2020 | $20 | $20 | [Time in the Market](https://timeinthemarket.com/rakuten-review-is-this-cash-back-website-legitimate/) |
 | August 13, 2020: on some links only | $30 | $30 | [Doctor of Credit](https://www.doctorofcredit.com/rakuten-ebates-refer-a-friend-you-both-get-a-30-3000-membership-rewards-bonus/) |
 | July 23, 2020 | $30 | $30 | [Doctor of Credit](https://www.doctorofcredit.com/rakuten-ebates-refer-a-friend-you-both-get-a-30-3000-membership-rewards-bonus/) |
 | May 2, 2020: last day May 11, 2020 | $30 | $30 | [Doctor of Credit](https://www.doctorofcredit.com/rakuten-ebates-refer-a-friend-you-both-get-a-30-3000-membership-rewards-bonus/) |

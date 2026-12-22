@@ -105,7 +105,7 @@ Online purchases typically take 3 to 14 weeks to be confirmed, then are paid on 
 
 ## Does a first order at Temu count toward Rakuten's $50 bonus?
 
-**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed 2% at Temu on December 22, 2026: a $100 order earns $2.00 in cash back and more than covers the $50 to spend. What earns nothing does not count toward the bonus. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
+**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed 2% at Temu on December 22, 2026: a $100 order earns $2.00 in cash back and more than covers the $50 to spend. At Temu, phones, tablets, laptops, orders placed in the Temu app and carts filled before the click from Rakuten earn nothing, and the terms name a cart of at most $250. What earns nothing does not count toward the bonus. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
 
 ## Quick answers
 

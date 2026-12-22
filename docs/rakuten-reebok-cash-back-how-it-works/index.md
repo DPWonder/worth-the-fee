@@ -4,7 +4,7 @@ Source: https://itsworththefee.com/rakuten-reebok-cash-back-how-it-works/
 Rates read: 2026-12-22
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On December 22, 2026, Rakuten's page for Reebok showed 4% cash back. Rakuten's terms on that page, read December 3, 2026, say gift cards and resale orders earn nothing, and an outside code may void it. It showed the same headline rate on all 24 days we read it since Nov 29. BeFrugal's page for Reebok showed 15% cash back the same morning.
+On December 22, 2026, Rakuten's page for Reebok showed 4% cash back. Rakuten's terms on that page, read December 3, 2026, say gift cards and resale orders earn nothing, and an outside code may void the cash back. It showed the same headline rate on all 24 days we read it since Nov 29. BeFrugal's page for Reebok showed 15% cash back the same morning.
 
 ## Every reading of Reebok
 
@@ -45,12 +45,12 @@ Read 2026-12-03.
 
 ## Does a first order at Reebok count toward Rakuten's $50 bonus?
 
-**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed 4% at Reebok on December 22, 2026: a $100 order earns $4.00 in cash back and more than covers the $50 to spend. Rakuten's terms for Reebok, read December 3, 2026: gift cards and resale orders earn nothing, and an outside code may void it. What earns nothing does not count toward the bonus. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
+**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed 4% at Reebok on December 22, 2026: a $100 order earns $4.00 in cash back and more than covers the $50 to spend. Rakuten's terms for Reebok, read December 3, 2026: gift cards and resale orders earn nothing, and an outside code may void the cash back. What earns nothing does not count toward the bonus. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
 
 ## Quick answers
 
 **What is the Rakuten cash back rate at Reebok today?**
-On December 22, 2026, Rakuten's page for Reebok showed 4% cash back. Rakuten's terms on that page, read December 3, 2026, say gift cards and resale orders earn nothing, and an outside code may void it. It showed the same headline rate on all 24 days we read it since Nov 29. BeFrugal's page for Reebok showed 15% cash back the same morning.
+On December 22, 2026, Rakuten's page for Reebok showed 4% cash back. Rakuten's terms on that page, read December 3, 2026, say gift cards and resale orders earn nothing, and an outside code may void the cash back. It showed the same headline rate on all 24 days we read it since Nov 29. BeFrugal's page for Reebok showed 15% cash back the same morning.
 
 **What is the highest Rakuten rate Reebok has shown?**
 Every one of our 24 daily readings since November 29, 2026 showed 4% cash back, so there is no higher or lower reading to compare.

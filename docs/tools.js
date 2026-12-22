@@ -18,23 +18,58 @@
       var a = parseFloat(inp.value.replace(/[$,\s]/g, '')), c;
       [].forEach.call(btns, function (b) { b.setAttribute('aria-pressed', parseFloat(b.getAttribute('data-v')) === a); });
       res.textContent = '';
-      if (!(a > 0) || a > 1e7) { add(res, 'Type an order amount, such as 100.'); return; }
+      if (!(a > 0) || a > 1e7) { add(res, 'Type an amount, such as 100.'); if (out) { out.hidden = true; [].forEach.call(sides, function (x) { x.hidden = x.getAttribute('data-side') === 'bf'; }); } return; }
       a = Math.round(a * 100) / 100;
       c = cents(a, rk);
-      add(res, 'A ' + money(a * 100).replace(/\.00$/, '') + ' order at ' + store + ': ');
-      add(res, up + money(c), 1);
-      add(res, " cash back at Rakuten's headline rate of " + up + rk + '%');
-      if (box.hasAttribute('data-amex')) {
+      var over = limit && a > limit;   /* above this amount the store's terms name no cash back */
+      if (over) add(res, box.getAttribute('data-over'), 1);
+      else {
+        add(res, 'A ' + money(a * 100).replace(/\.00$/, '') + ' order at ' + store + ': ');
+        add(res, up + money(c), 1);
+        add(res, " cash back at Rakuten's headline rate of " + up + rk + '%');
+      }
+      if (box.hasAttribute('data-amex') && !over) {
         add(res, ', or ');
         add(res, up + num(c), 1);
         add(res, ' Membership Rewards point' + (c == 1 ? '' : 's') + ' if your Rakuten account is set to Amex points');
       }
-      add(res, '.');
+      if (!over) add(res, '.');
       if (bf > 0) {
         add(res, " At BeFrugal's headline rate of " + bup + bf + '%: ');
         add(res, bup + money(cents(a, bf)), 1);
         add(res, '.');
       }
+      fresh(a, c, over);
+    }
+    /* what the same order brings a new member, what to do with it, and the button of the site that brings more (extras_tools.py new_html writes the same for $100;
+       research/private/calc_same.py compares the two) */
+    var out = box.querySelector('#oc-new'), has = function (k) { return box.hasAttribute(k); }, plus = +box.getAttribute('data-plus'), asks = +box.getAttribute('data-asks'),
+      bplus = +box.getAttribute('data-bfplus'), bfrom = +box.getAttribute('data-bffrom'), no = has('data-bfno'), once = has('data-once'), limit = +box.getAttribute('data-limit'), sides = box.querySelectorAll('.occta a[data-side]');
+    function fresh(a, c, over) {
+      if (!out || !plus) return;
+      var ok = c > 0 && a >= asks, r = c + (ok ? plus * 100 : 0), e = bplus ? cents(a, bf) : 0, eok = bplus && !no && e >= bfrom * 100, s = e + (eok ? bplus * 100 : 0),
+        win = bplus && ok && s > r;   /* under the amount the bonus asks for, the bonus is still ahead */
+      out.textContent = '';
+      out.hidden = !!over;
+      if (over) { [].forEach.call(sides, function (x) { x.hidden = x.getAttribute('data-side') !== 'bf'; }); return; }   /* the result line has said it */
+      add(out, 'New to ' + (bplus ? 'both sites' : 'Rakuten') + '?' + (!bplus ? '' : win ? ' At this size BeFrugal can bring more.'
+        : once ? (ok ? ' Rakuten can bring more on this order.' : '')
+        : bf <= rk ? ' Rakuten first: its headline rate here is at least as high, and its bonus is bigger.'
+        : bup ? (ok ? ' First order at Rakuten.' : ' The first $' + asks + ' at Rakuten.') + " BeFrugal's top rate here is higher, so compare before the next one."
+        : (ok ? ' First order at Rakuten, the next ones' : ' The first $' + asks + ' at Rakuten, the orders after that') + ' at BeFrugal while its rate is higher.'), 1);
+      add(out, ' If every item earns cash back, this ' + money(a * 100).replace(/\.00$/, '') + ' order brings ');
+      add(out, up + money(r), 1);
+      add(out, (bplus ? ' at Rakuten' : ' there') + (ok ? ' (' + up + money(c) + ' and its $' + plus + ' new-member bonus)'
+        : ', and its $' + plus + ' new-member bonus once your orders through Rakuten reach $' + asks + ' within ' + box.getAttribute('data-days')));
+      if (bplus) {
+        add(out, ok ? ' or ' : '; or ');
+        add(out, bup + money(s), 1);
+        add(out, ' at BeFrugal' + (eok ? ' (' + bup + money(e) + ' and its $' + bplus + ' bonus)' : no ? ', whose $' + bplus + ' bonus does not count orders at ' + store
+          : ', which adds $' + bplus + ' once you have earned $' + bfrom + ' there'));
+      }
+      add(out, '.');
+      /* an "up to" sum above Rakuten's shows both buttons */
+      [].forEach.call(sides, function (x) { x.hidden = x.getAttribute('data-side') === 'bf' ? !win : !!(win && !bup); });
     }
     /* sent the way the site's other events are: nothing goes out for a visitor who turned analytics off */
     function first() {

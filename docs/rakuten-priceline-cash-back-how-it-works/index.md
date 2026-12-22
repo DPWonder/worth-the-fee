@@ -96,7 +96,7 @@ Priceline is an online booking site, and the page showed an online offer only. S
 
 ## Does a first order at Priceline count toward Rakuten's $50 bonus?
 
-**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed up to 8% at Priceline on December 22, 2026: a $100 order earns at most $8.00 in cash back. Rakuten's terms for Priceline, read December 2, 2026: any coupon code voids the cash back, and taxes, fees, insurance and experiences earn nothing. What earns nothing does not count toward the bonus. Rakuten's help page gives 45 to 120 days after the booking for travel to be confirmed, and the terms do not say whether one confirmed after the 90 days still counts. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
+**Not confirmed for a trip, so place another order first.** Rakuten's help page gives 45 to 120 days after the booking for travel to be confirmed, and its terms do not say whether one confirmed more than 90 days after joining still counts toward the $50. Rakuten showed up to 8% at Priceline on December 22, 2026. Its terms for Priceline, read December 2, 2026: any coupon code voids the cash back, and taxes, fees, insurance and experiences earn nothing. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
 
 ## Quick answers
 

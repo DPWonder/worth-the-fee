@@ -2,7 +2,7 @@
 
 Source: https://itsworththefee.com/rakuten-walgreens-cash-back-how-it-works/
 Rate read from Rakuten: 2026-12-22
-Facts checked: 2026-12-15
+Facts checked: 2026-12-22
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
 On December 22, 2026, Rakuten's page for Walgreens showed 2% cash back (2 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the lowest of our 29 daily readings since Nov 24). BeFrugal's page for Walgreens showed 9% cash back the same morning.
@@ -50,6 +50,12 @@ The Walgreens terms say that using coupon codes not listed on Rakuten may void c
 
 The page also says Walgreens has digital coupons in its own app. The terms do not say whether a digital coupon clipped in the Walgreens app counts as a code not listed on Rakuten. Not confirmed.
 
+## FSA money that expires on December 31
+
+Walgreens' own FSA page, read December 22, 2026, says that an order paid with an FSA debit card has to be placed by December 28, 2026 when the money expires on December 31, because the card is charged only once the order has shipped. The same page gave 25% off regular priced eligible items with the code FSA25.
+
+For the cash back, two things follow. Rakuten's terms for Walgreens, as read on December 22, 2026, do not mention FSA cards, so whether an order paid with one earns is not confirmed. And a code that Rakuten does not list may void the cash back, and with it a new member's $50 bonus. 25% off is worth more than 2% back, so use the code here and start the bonus with another order. Pharmacy items earn nothing.
+
 ## Pickup, app and stores
 
 - **Pickup.** The page describes same-day pickup for photo orders. The cash back terms do not mention pickup. Not confirmed.
@@ -82,7 +88,7 @@ The posting line says cash back is added to the Rakuten account "tomorrow". Raku
 
 ## Does a first order at Walgreens count toward Rakuten's $50 bonus?
 
-**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed 2% at Walgreens on December 22, 2026: a $100 order earns $2.00 in cash back and more than covers the $50 to spend. What earns nothing does not count toward the bonus. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
+**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed 2% at Walgreens on December 22, 2026: a $100 order earns $2.00 in cash back and more than covers the $50 to spend. At Walgreens, pharmacy items, prescription drugs, gift cards and the part paid with Walgreens rewards earn nothing. What earns nothing does not count toward the bonus. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
 
 ## Quick answers
 
@@ -104,5 +110,6 @@ Joining costs nothing; the one fee in the terms is covered in [is Rakuten free](
 - [Rakuten: Walgreens store page](https://www.rakuten.com/walgreens.com)
 - [Rakuten: Why didn't I earn cash back?](https://www.rakuten.com/help/article/why-didnt-i-earn-cash-back-360036367393)
 - [Rakuten: In-store offers](https://www.rakuten.com/in-store)
+- [Walgreens: FSA and HSA eligible items](https://www.walgreens.com/topic/store/fsa/shop_fsa.jsp)
 
 Stores at their highest rate today: https://itsworththefee.com/rakuten-stores-at-highest-rate-today/

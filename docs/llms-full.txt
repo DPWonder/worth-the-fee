@@ -282,7 +282,7 @@
 - [Rakuten vs TopCashback vs Capital One Shopping: which pays more?](https://itsworththefee.com/rakuten-vs-topcashback-vs-capital-one-shopping/): Read December 4, 2026: TopCashback's rate was highest at 6 of 8 stores where all three showed one, Rakuten's at 1, with 1 tie. Payouts differ too.
 - [Are cash back sites worth it? What $100 earns, read every morning](https://itsworththefee.com/are-cash-back-sites-worth-it/): Yes for orders you already plan. On December 22, 2026, $100 earned $8.00 on BeFrugal and $2.00 on Rakuten at the middle rate. When you are paid.
 - [BeFrugal referral link vs signing up directly: which gets the $10 for less?](https://itsworththefee.com/befrugal-referral-link-vs-signing-up-directly/): Read December 10, 2026: both routes showed a $10 bonus. Through a referral link it asked $10 in cash back; joining at befrugal.com asked $20.
-- [How does the BeFrugal $10 sign-up bonus work, and what counts?](https://itsworththefee.com/befrugal-sign-up-bonus-how-it-works/): Read December 1, 2026: BeFrugal's sign-up bonus is $10, paid after you earn $10 in cash back (referred) or $20 (join form) within a year. 112 stores excluded.
+- [How does the BeFrugal $10 sign-up bonus work, and what counts?](https://itsworththefee.com/befrugal-sign-up-bonus-how-it-works/): Read December 1, 2026: BeFrugal's sign-up bonus is $10, paid after you earn $10 in cash back (referred) or $20 (join form) within a year. 110 stores excluded.
 - [BeFrugal vs TopCashback: which pays more? 11 stores read December 4, 2026](https://itsworththefee.com/befrugal-vs-topcashback/): Read December 4, 2026 at 11 stores: BeFrugal's rate was higher at 5, TopCashback's at 4, equal at 2. Payouts and guarantees differ too.
 - [Which cash back site is best? Counted at 100 stores, December 2026](https://itsworththefee.com/best-cash-back-site-2026/): Read December 4, 2026 at 100 stores: BeFrugal's rate was highest at 66, Rakuten's at 18, Capital One Shopping's at 7. It depends on the store.
 - [Can you use Fetch and Rakuten on the same purchase?](https://itsworththefee.com/can-you-use-fetch-and-rakuten-on-the-same-purchase/): Read December 2, 2026: yes in most cases. Rakuten tracks the click or linked card; Fetch reads the receipt, at least 25 points a receipt.
@@ -8857,7 +8857,7 @@ The spending needed depends on the store's rate. BeFrugal's terms work out cash 
 
 ## What does not count
 
-- Cash back from the 112 stores on BeFrugal's bonus exclusions list, effective December 1, 2026. They are mostly subscriptions and services, such as Instacart, DoorDash and Uber Eats.
+- Cash back from the 110 stores on BeFrugal's bonus exclusions list, effective December 22, 2026. They are mostly subscriptions and services, such as Instacart, DoorDash and Uber Eats.
 - Earnings from the BeFrugal Gift Card Mall and from BeFrugal Rewards.
 - An order that is returned, exchanged or changed after it is placed. The Cash Back FAQ says this "may void" the cash back.
 - An order paid with a gift card, at most stores.
@@ -8970,7 +8970,7 @@ Source: https://itsworththefee.com/befrugal-sign-up-bonus-how-it-works/
 Facts checked: 2026-12-01
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-BeFrugal's sign-up bonus is $10, and it is earned by cash back, not by joining: as read on December 1, 2026, its refer-a-friend page says a referred new member gets the $10 once they earn $10 in cash back, and the bonus terms on its general join form say $20 in cash back within one year. Cash back from 112 listed stores, from its Gift Card Mall and from BeFrugal Rewards does not count toward either figure.
+BeFrugal's sign-up bonus is $10, and it is earned by cash back, not by joining: as read on December 1, 2026, its refer-a-friend page says a referred new member gets the $10 once they earn $10 in cash back, and the bonus terms on its general join form say $20 in cash back within one year. Cash back from 110 listed stores (the list of December 22, 2026), from its Gift Card Mall and from BeFrugal Rewards does not count toward either figure.
 
 This page is information, not financial advice. The button on this page is this site's own refer-a-friend link; if you join through it and earn $10 or more in cash back within 365 days, the person who runs this site gets a $15 bonus from BeFrugal (its refer-a-friend page, read December 4, 2026).
 
@@ -9016,7 +9016,7 @@ Rates change daily. A store shown as "up to" a rate pays less in some categories
 
 | Does not count toward the bonus | Where BeFrugal says so |
 |---|---|
-| Cash back from the 112 stores on its exclusions list, effective December 1, 2026 | Bonus exclusions page |
+| Cash back from the 110 stores on its exclusions list, effective December 22, 2026 | Bonus exclusions page |
 | Earnings from the BeFrugal Gift Card Mall | Bonus exclusions page and terms |
 | Earnings from BeFrugal Rewards | Bonus exclusions page |
 | Bonuses and earnings from non-purchase activity | Refer-a-friend terms, in the rule for the referrer's $15; for the new member's $10, not confirmed |
@@ -9024,7 +9024,7 @@ Rates change daily. A store shown as "up to" a rate pays less in some categories
 | An order paid with a gift card, at most stores | Cash Back FAQ |
 | An order using a coupon not posted on BeFrugal | Cash Back FAQ: cash back is not guaranteed |
 
-The excluded stores are mostly subscriptions and services. The list read on December 1, 2026 included Instacart, DoorDash, Uber Eats, HelloFresh, Factor, AT&T Wireless, Xfinity Mobile, Visible, DIRECTV, NordVPN, ExpressVPN, Norton, Grammarly, QuickBooks, Stitch Fix, Thrive Market, WeightWatchers and Western Union. Large store chains such as those in the table above were not on it that day.
+The excluded stores are mostly subscriptions and services. The list read on December 22, 2026 has 110 names, two fewer than on December 1, and includes Instacart, DoorDash, Uber Eats, HelloFresh, Factor, AT&T Wireless, Xfinity Mobile, Visible, DIRECTV, NordVPN, ExpressVPN, Norton, Grammarly, QuickBooks, Stitch Fix, Thrive Market, WeightWatchers and Western Union. Large store chains such as those in the table above are not on it.
 
 ## The steps
 
@@ -9065,7 +9065,7 @@ $10, as shown on BeFrugal's home page, store pages and refer-a-friend page on De
 No. The refer-a-friend page asks a referred member to earn $10 in cash back first, and the join form's bonus terms ask for $20 within one year.
 
 **Which stores do not count toward the BeFrugal bonus?**
-The 112 on its bonus exclusions list dated December 1, 2026, including Instacart, DoorDash and Uber Eats, plus its Gift Card Mall and BeFrugal Rewards.
+The 110 on its bonus exclusions list dated December 22, 2026, including Instacart, DoorDash and Uber Eats, plus its Gift Card Mall and BeFrugal Rewards.
 
 Comparing programs: [which cash back site has the biggest sign-up bonus, read December 13, 2026](/cash-back-sign-up-bonuses-compared/) puts BeFrugal's $10 beside Capital One Shopping, Rakuten and Fetch.
 
@@ -28868,7 +28868,7 @@ A LEGO order is one of the more common first purchases in December, so two thing
 
 | Question | What the terms say |
 |---|---|
-| Does a LEGO order count toward the $50 referral bonus? | A qualifying purchase is one that earns cash back through Rakuten; LEGO's regular items earn 20% today, so an order of $50 or more of them would count, if it tracks and is not returned |
+| Does a LEGO order count toward the $50 referral bonus? | A qualifying purchase is one that earns cash back through Rakuten; LEGO's regular items earned 20% on December 4, 2026, so an order of $50 or more of them would count, if it tracks and is not returned |
 | What amount counts? | Qualifying purchases totaling $50 within 90 days of joining, per the referral offer checked December 21, 2026 |
 | Is the amount the same for everyone? | Rakuten's pages showed more than one amount on the same day in early December; which one a given new member is offered is not confirmed |
 | Do gift cards or Insiders points count? | They earn nothing at LEGO, so that part of an order should not be counted toward the $50 |
@@ -28889,7 +28889,7 @@ Cash back from a December 4 order would normally be paid with Rakuten's quarterl
 
 ## Who should skip it
 
-- Anyone buying mostly LEGO exclusives: those earn 3% at Rakuten today, and BeFrugal read 8% for LEGO that morning (BeFrugal's terms for LEGO were not read here).
+- Anyone buying mostly LEGO exclusives: those earned 3% at Rakuten on December 4, 2026, and BeFrugal read 8% for LEGO that morning (BeFrugal's terms for LEGO were not read here).
 - Anyone paying with LEGO Insiders points or a LEGO gift card: that part earns nothing.
 - Anyone who wants LEGOLAND tickets or BrickLink pieces: neither earns.
 - Anyone outside the US ordering from another LEGO country site.
@@ -33405,7 +33405,7 @@ This page is information, not financial advice. The button on this page is this 
 
 ## Is $50 the highest it has been?
 
-Yes. $50 is the highest referral bonus for a new member in this record, which goes back to May 2020: $30 in 2020 and 2021, $40 nine times from May 2021 to April 2025, and $50 since September 2025. A separate $100 offer, which Rakuten shows to some new visitors only, asks for the browser extension and three purchases of $35 or more.
+Yes. $50 is the highest referral bonus for a new member in this record, which goes back to May 2020: $20 to $30 in 2020 and 2021, $40 nine times from May 2021 to April 2025, and $50 since September 2025. A separate $100 offer, which Rakuten shows to some new visitors only, asks for the browser extension and three purchases of $35 or more.
 
 ## Every dated amount since May 2020
 
@@ -33434,6 +33434,7 @@ Yes. $50 is the highest referral bonus for a new member in this record, which go
 | August 27, 2021: last day September 30, 2021 | $30 | $30 | [Doctor of Credit](https://www.doctorofcredit.com/rakuten-ebates-refer-a-friend-you-both-get-a-30-3000-membership-rewards-bonus/) |
 | May 14, 2021 | $40 | $40 | [Doctor of Credit](https://www.doctorofcredit.com/rakuten-ebates-refer-a-friend-you-both-get-a-40-4000-membership-rewards-bonus/) |
 | May 8, 2021 | $30 | $30 | [Doctor of Credit](https://www.doctorofcredit.com/rakuten-ebates-refer-a-friend-you-both-get-a-30-3000-membership-rewards-bonus/) |
+| December 21, 2020 | $20 | $20 | [Time in the Market](https://timeinthemarket.com/rakuten-review-is-this-cash-back-website-legitimate/) |
 | August 13, 2020: on some links only | $30 | $30 | [Doctor of Credit](https://www.doctorofcredit.com/rakuten-ebates-refer-a-friend-you-both-get-a-30-3000-membership-rewards-bonus/) |
 | July 23, 2020 | $30 | $30 | [Doctor of Credit](https://www.doctorofcredit.com/rakuten-ebates-refer-a-friend-you-both-get-a-30-3000-membership-rewards-bonus/) |
 | May 2, 2020: last day May 11, 2020 | $30 | $30 | [Doctor of Credit](https://www.doctorofcredit.com/rakuten-ebates-refer-a-friend-you-both-get-a-30-3000-membership-rewards-bonus/) |
@@ -35712,9 +35713,9 @@ Dyson's rate has moved six times in twelve days. A 10% reading one morning is no
 
 ## What that is in dollars
 
-Cash back is paid on the price after discounts, before tax and shipping. The prices below are examples, not quotes.
+In the newest reading, December 22, 2026, Rakuten showed 1% at Dyson, 2% at iRobot and 2% at SharkNinja. Cash back is paid on the price after discounts, before tax and shipping. The prices below are examples, not quotes.
 
-| Price paid | At 10% (Dyson or iRobot today) | At 2% (SharkNinja today) |
+| Price paid | At 10% (Dyson and iRobot on December 7) | At 2% (SharkNinja on December 7) |
 |---|---|---|
 | $300 (example price) | $30 | $6 |
 | $500 (example price) | $50 | $10 |
@@ -36894,7 +36895,7 @@ More on TopCashback: [how its 110% rate match works](/topcashback-highest-cash-b
 
 Source: https://itsworththefee.com/rakuten-walgreens-cash-back-how-it-works/
 Rate read from Rakuten: 2026-12-22
-Facts checked: 2026-12-15
+Facts checked: 2026-12-22
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
 On December 22, 2026, Rakuten's page for Walgreens showed 2% cash back (2 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the lowest of our 29 daily readings since Nov 24). BeFrugal's page for Walgreens showed 9% cash back the same morning.
@@ -36941,6 +36942,12 @@ The Walgreens terms say that using coupon codes not listed on Rakuten may void c
 - 25% off contact lenses with free shipping
 
 The page also says Walgreens has digital coupons in its own app. The terms do not say whether a digital coupon clipped in the Walgreens app counts as a code not listed on Rakuten. Not confirmed.
+
+## FSA money that expires on December 31
+
+Walgreens' own FSA page, read December 22, 2026, says that an order paid with an FSA debit card has to be placed by December 28, 2026 when the money expires on December 31, because the card is charged only once the order has shipped. The same page gave 25% off regular priced eligible items with the code FSA25.
+
+For the cash back, two things follow. Rakuten's terms for Walgreens, as read on December 22, 2026, do not mention FSA cards, so whether an order paid with one earns is not confirmed. And a code that Rakuten does not list may void the cash back, and with it a new member's $50 bonus. 25% off is worth more than 2% back, so use the code here and start the bonus with another order. Pharmacy items earn nothing.
 
 ## Pickup, app and stores
 
@@ -36992,6 +36999,7 @@ Joining costs nothing; the one fee in the terms is covered in [is Rakuten free](
 - [Rakuten: Walgreens store page](https://www.rakuten.com/walgreens.com)
 - [Rakuten: Why didn't I earn cash back?](https://www.rakuten.com/help/article/why-didnt-i-earn-cash-back-360036367393)
 - [Rakuten: In-store offers](https://www.rakuten.com/in-store)
+- [Walgreens: FSA and HSA eligible items](https://www.walgreens.com/topic/store/fsa/shop_fsa.jsp)
 
 Stores at their highest rate today: https://itsworththefee.com/rakuten-stores-at-highest-rate-today/
 
@@ -37382,7 +37390,7 @@ Neither bonus is instant. The store must confirm the purchase first, and the bon
 
 Rakuten's pages did not all show the same welcome offer on December 3, 2026. Store pages such as Best Buy's said $10. The home page description offered an extra 10% cash back for new members and named no fixed dollar bonus. Text built into the same pages also carried a line about a $20 welcome bonus after $25 of purchases. Rakuten's separate boost bonus terms describe the 10% version: the general Boost Bonus terms set seven days and a cap, and the Welcome Boost Bonus terms (updated December 4, read December 7, 2026) set that cap at $50 in total and limit the boost to stores where it is advertised.
 
-Referral amounts move too: [every dated amount since 2020](/rakuten-sign-up-bonus-history/) shows $30, then $40, then $50. The referral page showed $50 after $50, and its sharing text also carried a $30 after $30 message. Rakuten's referral FAQ says the new member gets "the bonus that was available on day of sign up."
+Referral amounts move too: [every dated amount since 2020](/rakuten-sign-up-bonus-history/) shows $20 to $30, then $40, then $50. The referral page showed $50 after $50, and its sharing text also carried a $30 after $30 message. Rakuten's referral FAQ says the new member gets "the bonus that was available on day of sign up."
 
 ## Can you get both?
 
@@ -37456,7 +37464,7 @@ No Rakuten page names the next date for you. Its account FAQ says your confirmed
 
 ## The minimum
 
-Rakuten's own pages now agree. The help page says you need $5 or more in confirmed cash back. The terms, updated December 10, 2026, say the minimum payout is $5.00 (they said $5.01 before). Either way, a smaller balance is not lost. It carries over to the next date.
+Rakuten's help page and its terms now agree. The help page says you need $5 or more in confirmed cash back. The terms, updated December 10, 2026, say the minimum payout is $5.00 (they said $5.01 before). Rakuten's blog article on the payment dates still says "at least $5.01", as read on December 22, 2026. Either way, a smaller balance is not lost. It carries over to the next date.
 
 ## Three stages before money moves
 
@@ -37512,7 +37520,7 @@ If you hold an eligible Amex card you can take points in place of cash on the sa
 February 15, May 15, August 15 and November 15.
 
 **What is the minimum to be paid?**
-About $5 confirmed. One Rakuten page says $5, its terms, updated December 10, 2026, say $5.00. Less carries over.
+$5.00 confirmed, by Rakuten's help page and its terms (updated December 10, 2026); its blog still says $5.01. Less carries over.
 
 **Why is my cash back still pending?**
 The store's return period is running. Shopping typically takes 3 to 14 weeks; travel takes longer.
@@ -39927,7 +39935,7 @@ Source: https://itsworththefee.com/rakuten-clinique-cash-back-how-it-works/
 Rates read: 2026-12-22
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On December 22, 2026, Rakuten's page for Clinique showed 2% cash back. Rakuten's terms on that page, read December 2, 2026, say gift cards and the part paid with rewards earn nothing, and an outside coupon voids it. That is the lowest of our 24 daily readings since Nov 29; the highest was 15%, last seen Nov 30. BeFrugal's page for Clinique showed 7% cash back the same morning.
+On December 22, 2026, Rakuten's page for Clinique showed 2% cash back. Rakuten's terms on that page, read December 2, 2026, say gift cards and the part paid with rewards earn nothing, and an outside coupon voids the cash back. That is the lowest of our 24 daily readings since Nov 29; the highest was 15%, last seen Nov 30. BeFrugal's page for Clinique showed 7% cash back the same morning.
 
 ## Every reading of Clinique
 
@@ -39969,7 +39977,7 @@ Read 2026-12-02.
 ## Quick answers
 
 **What is the Rakuten cash back rate at Clinique today?**
-On December 22, 2026, Rakuten's page for Clinique showed 2% cash back. Rakuten's terms on that page, read December 2, 2026, say gift cards and the part paid with rewards earn nothing, and an outside coupon voids it. That is the lowest of our 24 daily readings since Nov 29; the highest was 15%, last seen Nov 30. BeFrugal's page for Clinique showed 7% cash back the same morning.
+On December 22, 2026, Rakuten's page for Clinique showed 2% cash back. Rakuten's terms on that page, read December 2, 2026, say gift cards and the part paid with rewards earn nothing, and an outside coupon voids the cash back. That is the lowest of our 24 daily readings since Nov 29; the highest was 15%, last seen Nov 30. BeFrugal's page for Clinique showed 7% cash back the same morning.
 
 **What is the highest Rakuten rate Clinique has shown?**
 The highest of our 24 daily readings since November 29, 2026 is 15% cash back, last seen November 30, 2026. The lowest is 2% cash back, last seen December 22, 2026.
@@ -42765,7 +42773,7 @@ Source: https://itsworththefee.com/rakuten-norton-cash-back-how-it-works/
 Rates read: 2026-12-22
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On December 22, 2026, Rakuten's page for Norton showed 20% cash back. Rakuten's terms on that page, read December 2, 2026, say free trials, auto-renewals and re-orders earn nothing, and it is one per member. That is the lowest of our 21 daily readings since Dec 2; the highest was 80%, last seen Dec 14. BeFrugal's page for Norton showed 25% cash back the same morning.
+On December 22, 2026, Rakuten's page for Norton showed 20% cash back. Rakuten's terms on that page, read December 2, 2026, say free trials, auto-renewals and re-orders earn nothing, and cash back is paid once per member. That is the lowest of our 21 daily readings since Dec 2; the highest was 80%, last seen Dec 14. BeFrugal's page for Norton showed 25% cash back the same morning.
 
 ## Every reading of Norton
 
@@ -42804,7 +42812,7 @@ Read 2026-12-02.
 ## Quick answers
 
 **What is the Rakuten cash back rate at Norton today?**
-On December 22, 2026, Rakuten's page for Norton showed 20% cash back. Rakuten's terms on that page, read December 2, 2026, say free trials, auto-renewals and re-orders earn nothing, and it is one per member. That is the lowest of our 21 daily readings since Dec 2; the highest was 80%, last seen Dec 14. BeFrugal's page for Norton showed 25% cash back the same morning.
+On December 22, 2026, Rakuten's page for Norton showed 20% cash back. Rakuten's terms on that page, read December 2, 2026, say free trials, auto-renewals and re-orders earn nothing, and cash back is paid once per member. That is the lowest of our 21 daily readings since Dec 2; the highest was 80%, last seen Dec 14. BeFrugal's page for Norton showed 25% cash back the same morning.
 
 **What is the highest Rakuten rate Norton has shown?**
 The highest of our 21 daily readings since December 2, 2026 is 80% cash back, last seen December 14, 2026. The lowest is 20% cash back, last seen December 22, 2026.
@@ -42828,7 +42836,7 @@ Source: https://itsworththefee.com/rakuten-nyx-cosmetics-cash-back-how-it-works/
 Rates read: 2026-12-22
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On December 22, 2026, Rakuten's page for NYX Cosmetics showed 4% cash back. Rakuten's terms on that page, read December 3, 2026, say gift cards earn nothing, and an outside code may void it. That is the lowest of our 21 daily readings since Dec 2; the highest was 10%, last seen Dec 14. BeFrugal's page for NYX Cosmetics showed 16% cash back the same morning.
+On December 22, 2026, Rakuten's page for NYX Cosmetics showed 4% cash back. Rakuten's terms on that page, read December 3, 2026, say gift cards earn nothing, and an outside code may void the cash back. That is the lowest of our 21 daily readings since Dec 2; the highest was 10%, last seen Dec 14. BeFrugal's page for NYX Cosmetics showed 16% cash back the same morning.
 
 ## Every reading of NYX Cosmetics
 
@@ -42866,7 +42874,7 @@ Read 2026-12-03.
 ## Quick answers
 
 **What is the Rakuten cash back rate at NYX Cosmetics today?**
-On December 22, 2026, Rakuten's page for NYX Cosmetics showed 4% cash back. Rakuten's terms on that page, read December 3, 2026, say gift cards earn nothing, and an outside code may void it. That is the lowest of our 21 daily readings since Dec 2; the highest was 10%, last seen Dec 14. BeFrugal's page for NYX Cosmetics showed 16% cash back the same morning.
+On December 22, 2026, Rakuten's page for NYX Cosmetics showed 4% cash back. Rakuten's terms on that page, read December 3, 2026, say gift cards earn nothing, and an outside code may void the cash back. That is the lowest of our 21 daily readings since Dec 2; the highest was 10%, last seen Dec 14. BeFrugal's page for NYX Cosmetics showed 16% cash back the same morning.
 
 **What is the highest Rakuten rate NYX Cosmetics has shown?**
 The highest of our 21 daily readings since December 2, 2026 is 10% cash back, last seen December 14, 2026. The lowest is 4% cash back, last seen December 22, 2026.
@@ -42956,7 +42964,7 @@ Source: https://itsworththefee.com/rakuten-origins-cash-back-how-it-works/
 Rates read: 2026-12-22
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On December 22, 2026, Rakuten's page for Origins showed 2% cash back. Rakuten's terms on that page, read December 2, 2026, say gift cards and influencer codes earn nothing, and an outside coupon may void it. That is the lowest of our 21 daily readings since Dec 2; the highest was 10%, last seen Dec 15. BeFrugal's page for Origins showed 6% cash back the same morning.
+On December 22, 2026, Rakuten's page for Origins showed 2% cash back. Rakuten's terms on that page, read December 2, 2026, say gift cards and influencer codes earn nothing, and an outside coupon may void the cash back. That is the lowest of our 21 daily readings since Dec 2; the highest was 10%, last seen Dec 15. BeFrugal's page for Origins showed 6% cash back the same morning.
 
 ## Every reading of Origins
 
@@ -42996,7 +43004,7 @@ Read 2026-12-02.
 ## Quick answers
 
 **What is the Rakuten cash back rate at Origins today?**
-On December 22, 2026, Rakuten's page for Origins showed 2% cash back. Rakuten's terms on that page, read December 2, 2026, say gift cards and influencer codes earn nothing, and an outside coupon may void it. That is the lowest of our 21 daily readings since Dec 2; the highest was 10%, last seen Dec 15. BeFrugal's page for Origins showed 6% cash back the same morning.
+On December 22, 2026, Rakuten's page for Origins showed 2% cash back. Rakuten's terms on that page, read December 2, 2026, say gift cards and influencer codes earn nothing, and an outside coupon may void the cash back. That is the lowest of our 21 daily readings since Dec 2; the highest was 10%, last seen Dec 15. BeFrugal's page for Origins showed 6% cash back the same morning.
 
 **What is the highest Rakuten rate Origins has shown?**
 The highest of our 21 daily readings since December 2, 2026 is 10% cash back, last seen December 15, 2026. The lowest is 2% cash back, last seen December 22, 2026.
@@ -43218,7 +43226,7 @@ Source: https://itsworththefee.com/rakuten-reebok-cash-back-how-it-works/
 Rates read: 2026-12-22
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On December 22, 2026, Rakuten's page for Reebok showed 4% cash back. Rakuten's terms on that page, read December 3, 2026, say gift cards and resale orders earn nothing, and an outside code may void it. It showed the same headline rate on all 24 days we read it since Nov 29. BeFrugal's page for Reebok showed 15% cash back the same morning.
+On December 22, 2026, Rakuten's page for Reebok showed 4% cash back. Rakuten's terms on that page, read December 3, 2026, say gift cards and resale orders earn nothing, and an outside code may void the cash back. It showed the same headline rate on all 24 days we read it since Nov 29. BeFrugal's page for Reebok showed 15% cash back the same morning.
 
 ## Every reading of Reebok
 
@@ -43260,7 +43268,7 @@ Read 2026-12-03.
 ## Quick answers
 
 **What is the Rakuten cash back rate at Reebok today?**
-On December 22, 2026, Rakuten's page for Reebok showed 4% cash back. Rakuten's terms on that page, read December 3, 2026, say gift cards and resale orders earn nothing, and an outside code may void it. It showed the same headline rate on all 24 days we read it since Nov 29. BeFrugal's page for Reebok showed 15% cash back the same morning.
+On December 22, 2026, Rakuten's page for Reebok showed 4% cash back. Rakuten's terms on that page, read December 3, 2026, say gift cards and resale orders earn nothing, and an outside code may void the cash back. It showed the same headline rate on all 24 days we read it since Nov 29. BeFrugal's page for Reebok showed 15% cash back the same morning.
 
 **What is the highest Rakuten rate Reebok has shown?**
 Every one of our 24 daily readings since November 29, 2026 showed 4% cash back, so there is no higher or lower reading to compare.
