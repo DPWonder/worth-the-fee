@@ -4,10 +4,10 @@ slug: rakuten-when-do-you-get-paid
 description: Rakuten pays on February 15, May 15, August 15 and November 15. The next payout is February 15, 2027, if you have about $5 confirmed.
 topic: rakuten
 cta: rakuten
-checked: 2026-11-23
+checked: 2026-12-22
 ---
 
-Rakuten pays four times a year, on February 15, May 15, August 15 and November 15, as long as you have about $5 in confirmed cash back. The next payout after November 15, 2026 is February 15, 2027. A purchase can take months to be paid because the store must confirm it first, and only then does it wait for the next date.
+Rakuten pays four times a year, on February 15, May 15, August 15 and November 15, as long as you have about $5 in confirmed cash back. The next payout after November 15, 2026 is February 15, 2027. A purchase can take months to be paid because the store must confirm it first, and only then does it wait for the next date. {{payday}}
 
 This page is information, not financial advice.
 
@@ -43,16 +43,14 @@ Rakuten's payment page gives a different travel figure: 45 to 120 days after boo
 
 ## Why a purchase can take months
 
-Two waits stack. First the store confirms, then the calendar decides.
+Two waits stack. First the store confirms, then the calendar decides. For an ordinary online order, 3 to 14 weeks and four dates make anything from about 3 weeks to a little over 6 months between checkout and payment: shortest when the store confirms just before a payment date, longest when it confirms just after one. A trip takes longer, because the wait only starts when the trip is over:
 
 | Example | Confirmed | Paid |
 |---|---|---|
-| Online order on November 20, 2026, confirmed in 3 weeks | About December 11, 2026 | February 15, 2027 |
-| Same order, confirmed in 14 weeks | About February 26, 2027 | May 15, 2027 |
 | Hotel booked today for a stay ending March 15, 2027, confirmed 6 weeks after | About April 26, 2027 | May 15, 2027 |
 | Same stay, confirmed 17 weeks after | About July 12, 2027 | August 15, 2027 |
 
-These dates are worked out from Rakuten's typical ranges; a store can be faster or slower. An ordinary online order takes roughly 3 to 6 months from checkout to payment. A trip booked well ahead can take most of a year.
+These dates are worked out from Rakuten's typical ranges; a store can be faster or slower. A trip booked well ahead can take most of a year.
 
 ## How you are paid
 
