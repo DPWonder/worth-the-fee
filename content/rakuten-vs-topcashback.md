@@ -1,5 +1,5 @@
 ---
-title: Rakuten vs TopCashback, December 2026: bonuses, rates and payouts
+title: "Rakuten vs TopCashback: which is better for a new member?"
 slug: rakuten-vs-topcashback
 description: "Rakuten's referral bonus, read {{rkbonus:day}}: {{rkbonus:now}} after {{rkbonus:spend}} spent. TopCashback's partner pages: $25. Rakuten pays on 4 dates, TopCashback on request."
 topic: rakuten
@@ -8,7 +8,7 @@ checked: 2026-12-21
 checked_by: hand
 ---
 
-Rakuten vs TopCashback comes down to this: Rakuten's referral bonus for a new member is {{rkbonus:now}} after {{rkbonus:spend}} of qualifying purchases within {{rkbonus:window}} (read {{rkbonus:day}}), TopCashback's partner join pages show a $25 sign-up bonus after $10 of cash back earned within 180 days (read December 21, 2026), and neither site pays a higher rate at every store. The clearer difference is the payout: Rakuten sends cash on four fixed dates once you have about $5 confirmed, while TopCashback lets you cash out on request once cash back is marked available.
+For a new member the bonus is {{rkbonus:now}} at Rakuten against $25 at TopCashback, while TopCashback does not make you wait for a payment date. Rakuten's {{rkbonus:now}} comes through a member's link after {{rkbonus:spend}} of qualifying purchases within {{rkbonus:window}} (read {{rkbonus:day}}). TopCashback's $25 comes after $10 of cash back earned within 180 days if you join from one of its partners' pages; a member's link does not bring it (read December 21, 2026). Neither site pays the higher rate at every store. Rakuten sends cash on four fixed dates once you have about $5 confirmed, and TopCashback lets you cash out on request once cash back is marked available.
 
 This page is information, not financial advice. The buttons on this page are this site's own referral links; what each pays the person who runs this site is stated beside the button. The TopCashback button is a member's refer-a-friend link, and it does not carry the $25: TopCashback's refer-a-friend page and terms state no bonus for a person who joins through a member's link. A reader who wants the $25 should join from a TopCashback page that shows it, not from the button here.
 
