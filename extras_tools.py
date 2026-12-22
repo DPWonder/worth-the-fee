@@ -59,7 +59,7 @@ ONCE = {"NordVPN", "Norton", "Blue Apron", "McAfee"}   # Rakuten's terms: one pe
 LIMIT = {"Temu": (250, "Rakuten's terms name a cart of up to $250 at Temu. Above that, neither the cash back nor the bonus is confirmed."),
          "Skechers": (500, "An order over $500 earns nothing at Skechers through Rakuten, and what earns nothing does not bring the bonus either."),
          "1-800-Flowers": (899.99, "An order of $900 or more earns nothing at 1-800-Flowers through Rakuten, and what earns nothing does not bring the bonus either.")}
-NO_BF_BONUS = {"Instacart", "NordVPN", "Norton"}   # of our stores, those on befrugal.com/bonus-exclusions/ (110 names, read 2026-12-22; again once a month, RUNBOOK "The buttons")
+NO_BF_BONUS = {"Instacart", "NordVPN", "Norton", "Stitch Fix", "HelloFresh", "Thrive Market", "Visible", "DoorDash"}   # of our stores, those on befrugal.com/bonus-exclusions/ (110 names, read 2026-12-22; again once a month, RUNBOOK "The buttons")
 BF_PLUS, BF_FROM = 10, 10   # BeFrugal: $10 once $10 of cash back is earned (its own terms, read each morning into links.json; checked in _new)
 
 
