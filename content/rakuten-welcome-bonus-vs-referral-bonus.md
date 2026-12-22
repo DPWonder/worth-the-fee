@@ -1,13 +1,13 @@
 ---
-title: Rakuten welcome bonus vs referral bonus: the difference, which is bigger, and can you get both?
+title: Rakuten welcome bonus vs referral bonus: terms, {{rkbonus:month}}
 slug: rakuten-welcome-bonus-vs-referral-bonus
-description: Read December 9, 2026: both go to the new member. Welcome bonus on Rakuten's pages; referral bonus via a member's link, $50 after $50. One, not both.
+description: Both go to the new member: a $10 welcome bonus on Rakuten's own pages, or {{rkbonus:now}} through a member's link. One of the two, never both. Read {{rkbonus:day}}.
 topic: rakuten
 cta: rakuten
-checked: 2026-12-09
+checked: 2026-12-22
 ---
 
-The difference between the Rakuten welcome bonus and the referral bonus is where you join from, not who gets it: both go to the new member. The welcome bonus is the one Rakuten's own site offers anyone ($10 after $25 of purchases within 90 days; amount seen on its store pages December 21, terms re-read December 7, 2026), and the referral bonus comes through a member's link ($50 after $50 of purchases within 90 days, for sign-ups by December 31, re-read on Rakuten's referral page December 21, 2026). You get whichever was on the page you joined from, never both, so the referral bonus is the larger one today. The member who sent the link earns a separate $50 refer-a-friend bonus once you qualify.
+The difference between the Rakuten welcome bonus and the referral bonus is where you join from, not who gets it: both go to the new member. The welcome bonus is the one Rakuten's own site offers anyone ($10 after $25 of purchases within 90 days; amount seen on its store pages December 21, terms read December 22, 2026), and the referral bonus comes through a member's link ($50 after $50 of purchases within 90 days, for sign-ups by December 31, re-read on Rakuten's referral page December 21, 2026). You get whichever was on the page you joined from, never both, so the referral bonus is the larger one today. The member who sent the link earns a separate $50 refer-a-friend bonus once you qualify.
 
 This page is information, not financial advice. Both amounts change, and the page you land on shows the amount that applies to you.
 
@@ -20,7 +20,7 @@ Rakuten's help center lists four new-member offers. Each one's terms (all update
 | Offer | Where it shows | What you do | What you get |
 |---|---|---|---|
 | Referral sign-up bonus | A member's referral link | $50 of qualifying purchases within 90 days (join by December 31, 2026) | $50 |
-| Welcome bonus | Rakuten's own pages where offered | $25 of qualifying purchases within 90 days | $10 seen December 3 |
+| Welcome bonus | Rakuten's own pages where offered | $25 of qualifying purchases within 90 days | $10 seen December 21 |
 | Welcome Boost bonus | Rakuten's own pages where offered, in place of a fixed bonus | Buy within the boost period, at stores showing a boost | An extra 10% cash back, capped at $50 in total |
 | $100 bonus | Only where Rakuten shows it to some new members | Install the browser extension, then 3 qualifying purchases of $35 or more within 45 days | $100 |
 
@@ -31,7 +31,7 @@ Who gets what: every row above is paid to the new member. The referral row also 
 | | Standard welcome bonus | Referral sign-up bonus |
 |---|---|---|
 | How you join | From Rakuten's own site or app | Through a member's link, or by entering the member's email on the join form |
-| Amount seen | $10 (December 3, 2026) | $50 (December 1 to 4, 2026) |
+| Amount seen | $10 (December 21, 2026) | {{rkbonus:now}} ({{rkbonus:day}}) |
 | Other amounts in Rakuten's page text | $20; an extra 10% cash back in place of a fixed bonus | $30 |
 | Purchases needed | At least $25 | $50 for the $50 offer ($30 for the $30 version) |
 | Time limit | 90 days from signing up | 90 days from signing up |
@@ -73,7 +73,7 @@ Whether a member who joined from Rakuten's own site can add a friend's email aft
 ## Quick answers
 
 **What's the difference between the Rakuten welcome bonus and the referral bonus?**
-Where you join from; both are paid to the new member. The welcome bonus comes from Rakuten's own site or app ($10 after $25 of purchases, seen December 3, 2026; some pages offer a 10% boost capped at $50 instead). The referral bonus comes through a member's link or their email on the join form ($50 after $50 of purchases in 90 days, join by December 31, re-read December 21, 2026), and the member who referred you earns their own $50. One per new member, never both; the referral bonus is the bigger one today.
+Where you join from; both are paid to the new member. The welcome bonus comes from Rakuten's own site or app ($10 after $25 of purchases, seen December 21, 2026; some pages offered a 10% boost capped at $50 instead). The referral bonus comes through a member's link or their email on the join form ($50 after $50 of purchases in 90 days, join by December 31, re-read December 21, 2026), and the member who referred you earns their own $50. One per new member, never both; the referral bonus is the bigger one today.
 
 **Can you get the welcome bonus and the referral bonus?**
 No. Rakuten's terms say the two cannot be combined, and each is one per new member.
