@@ -1,5 +1,5 @@
-# Pages open to Google, written by refresh_keep.py on 2026-12-21 from readings of 2026-12-21: opened by a person in 28 days
-# (2026-11-23 to 2026-12-20; 3 openings to let a template page in), held by Google, shown 50+ times in 28 days, or named by an assistant.
+# Pages open to Google, written by refresh_keep.py on 2026-12-22 from readings of 2026-12-21: opened by a person in 28 days
+# (2026-11-23 to 2026-12-20; 3 openings to let a template page in), held by Google, shown 50+ times in 28 days, asked for 100+ times a month, or named by an assistant.
 # build.py adds joining pages, hubs, trust pages, protected pages and pages under 7 days old. Do not edit by hand: run the script.
 about
 ai-facts
@@ -35,6 +35,7 @@ amex-transfer-partners-which-are-worth-it
 are-cash-back-sites-worth-it
 befrugal-cash-back-rates-today-by-store
 befrugal-referral-link-december-2026
+befrugal-vs-rakuten
 best-cash-back-site-2026
 can-two-people-in-one-household-have-rakuten-accounts
 capital-one-shopping-gift-card-options
@@ -81,6 +82,7 @@ does-rakuten-cash-back-work-with-apple-pay-or-paypal
 does-rakuten-work-on-amazon
 does-topcashback-have-a-sign-up-bonus
 fee-calculator
+fetch-referral-code-december-2026
 flying-with-golf-clubs-airline-fees
 golf-trip-travel-insurance-credit-card
 hawaii-airport-lounges-by-card
@@ -95,12 +97,15 @@ how-many-points-for-a-flight-to-japan
 how-to-sign-up-for-rakuten
 how-we-check-facts
 is-befrugal-legit
+is-capital-one-shopping-safe
 is-capital-one-shopping-worth-it
 is-rakuten-free
 is-rakuten-having-a-sale-today
 is-rakuten-legit-how-it-makes-money
+is-rakuten-worth-it-if-you-rarely-shop-online
 is-the-rakuten-50-bonus-real
 is-there-a-100-rakuten-sign-up-bonus
+is-topcashback-legit-how-it-makes-money
 my-stores
 offers
 other-cash-back-sites

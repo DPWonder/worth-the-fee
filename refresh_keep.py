@@ -4,7 +4,10 @@ A page stays open to Google when any of these is true:
   1. a person opened it in the last 28 days (Google Analytics). A page made from a template needs 3 openings to come in; one keeps it in.
   2. Google itself holds it (Search Console, "Indexed pages"): never hide a page Google chose to keep.
   3. Google showed it 50 times or more in 28 days (Search Console, "Performance").
-  4. an assistant named it in our own readings.
+  4. an assistant named it in our own readings (this keeps a page, it does not open one).
+  5. people ask its question 100 times a month or more (research/private/google-asked.csv, from bought and Bing readings). Added 2026-12-22:
+     without it the rule went in a circle. A page was closed because nobody opened it, and nobody from Google could open it because it was
+     closed; "is rakuten worth it" (390 a month) and "is topcashback legit" (320) were shut that way.
 Joining pages, hubs, trust pages, protected pages and pages under a week old are open whatever this list says (build.py).
 
 Why (owner, 2026-12-21): the list had stood still since Dec 10, and the trim built on it looked at our visitors only, so it had closed pages
@@ -15,14 +18,14 @@ Run:  .venv/bin/python refresh_keep.py          prints what would open and close
       .venv/bin/python refresh_keep.py --write  writes research/google-keep.txt
 Undo: git checkout research/google-keep.txt (or git revert the day's commit).
 """
-import csv, glob, os, re, sys
+import csv, glob, json, os, re, sys
 from datetime import date
 from pathlib import Path
 
 ROOT = Path(__file__).parent
 PRIV = ROOT / "research" / "private"
 KEEP = ROOT / "research" / "google-keep.txt"
-SHOWN_MIN, TEMPLATE_MIN = 50, 3
+SHOWN_MIN, TEMPLATE_MIN, ASKED_MIN = 50, 3, 100
 
 
 def rows(name):
@@ -41,7 +44,12 @@ def named():
     out = set()
     for f in glob.glob(str(PRIV / "ai-answers" / "**" / "*"), recursive=True) + [str(PRIV / "ai_detail.csv")]:
         if os.path.isfile(f):
-            out |= set(re.findall(r"itsworththefee\.com/([a-z0-9\-]+)/", open(f, errors="ignore").read()))
+            t = open(f, errors="ignore").read()
+            if f.endswith("gpt-search.jsonl"):   # gpt_search.py: a search for a page's own title is no mention; only answers to a question count
+                t = json.dumps([r.get("answer") for r in map(json.loads, t.splitlines()) if r.get("kind") == "ask"])
+            if f.endswith("-app-raw.json"):   # ChatGPT's whole reply also lists pages it found and did not use: only the used ones count
+                t = json.dumps([[a.get("sources"), a.get("markdown")] for a in json.loads(t)])
+            out |= set(re.findall(r"itsworththefee\.com/([a-z0-9\-]+)/", t))
     return out
 
 
@@ -63,6 +71,9 @@ def main():
             why.setdefault(r["page"], f"shown {r['impressions']}x")
     for r in held:
         why.setdefault(r["page"], "Google holds it")
+    for r in rows("google-asked.csv"):
+        if int(r["a_month"]) >= ASKED_MIN:
+            why.setdefault(r["page"], f"asked {r['a_month']}x a month")
     for s in named() & old:   # an assistant's mention keeps a page, it does not open one
         why.setdefault(s, "named by an assistant")
     new = {s for s in why if s != "HOME" and exists(s)}
@@ -71,7 +82,7 @@ def main():
     print("  out:", ", ".join(sorted(old - new)))
     if "--write" in sys.argv:
         KEEP.write_text(f"# Pages open to Google, written by refresh_keep.py on {date.today()} from readings of {ga[0]['read']}: opened by a person in 28 days\n"
-                        f"# ({ga[0]['from']} to {ga[0]['to']}; 3 openings to let a template page in), held by Google, shown {SHOWN_MIN}+ times in 28 days, or named by an assistant.\n"
+                        f"# ({ga[0]['from']} to {ga[0]['to']}; 3 openings to let a template page in), held by Google, shown {SHOWN_MIN}+ times in 28 days, asked for {ASKED_MIN}+ times a month, or named by an assistant.\n"
                         "# build.py adds joining pages, hubs, trust pages, protected pages and pages under 7 days old. Do not edit by hand: run the script.\n"
                         + "\n".join(sorted(new)) + "\n")
     return 0
