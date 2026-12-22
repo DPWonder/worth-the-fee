@@ -1177,8 +1177,8 @@ def store_today(pg):
     desc = next((c for c in (*with_terms, *with_bf, sentence + tail, sentence, bare + ".") if len(c) <= 160), bare + ".")
     notes = [x for x in (amex_clause(rate), short) if x]
     sentence = bare + (f" ({'; '.join(notes)})." if notes else ".")
-    sentence += big_deal_note(store)
-    return {"store": store, "rate": rate, "day": day, "sentence": sentence, "description": desc,
+    # a reported day is a paragraph of its own under the first one, which stays as it is (2026-12-22: pages ChatGPT sends people to)
+    return {"store": store, "rate": rate, "day": day, "sentence": sentence, "description": desc, "reported": big_deal_note(store).strip(),
             "modified": max(checked, day), "befrugal": bf_sentence(store, day).strip()}
 
 
@@ -1200,7 +1200,8 @@ def store_page_md(pg, t):
     return (f'# {pg["title"]}\n\nSource: {SITE}{pg["slug"]}/\nRate read from Rakuten: {t["day"]}\n'
             f'Facts checked: {pg.get("checked", "")}\n'
             f'Publisher: {NAME} (independent; some pages end with a disclosed referral link)\n\n'
-            f'{t["sentence"]}{" " + t["befrugal"] if t.get("befrugal") else ""}\n\n{pg["body"]}\n\n'
+            f'{t["sentence"]}{" " + t["befrugal"] if t.get("befrugal") else ""}\n\n'
+            + (t["reported"] + "\n\n" if t.get("reported") else "") + f'{pg["body"]}\n\n'
             f'Stores at their highest rate today: {SITE}{HILO_PATH}\n')
 
 
@@ -3283,7 +3284,8 @@ def store_page(slug):
             f"with the highest and the lowest.")
     terms = STORE_TERMS.get(store)
     terms_note = (f" Rakuten's terms on that page, read {long(terms[0])}, say {terms[1]}." if terms and rate != "None" else "")
-    answer = f"On {long(last)}, Rakuten's page for {store} showed {shown(rate)}.{terms_note} {stand}{big_deal_note(store)} {bf_sentence(store, last)}".strip() + cos_sentence(store, last)
+    answer = f"On {long(last)}, Rakuten's page for {store} showed {shown(rate)}.{terms_note} {stand} {bf_sentence(store, last)}".strip() + cos_sentence(store, last)
+    reported = big_deal_note(store).strip()   # a paragraph of its own under the answer, see store_today()
     terms_html = ""
     if terms:
         terms_html = (f"<h2>What Rakuten's page says does not earn cash back at {esc(store)}</h2>"
@@ -3333,7 +3335,7 @@ def store_page(slug):
                f"so the rate shown there when you activate is the one that applies.</li></ul>")
     body = f"""
 <p class="disclosure">This page contains a referral link. We earn points or cash if you sign up through it. <a href="{BASE}disclosure/">How we earn</a>.</p>
-<div class="answer"><p class="eyebrow">The short answer</p><p>{esc(answer)}</p></div>
+<div class="answer"><p class="eyebrow">The short answer</p><p>{esc(answer)}</p>{f"<p>{esc(reported)}</p>" if reported else ""}</div>
 {mini_cta(["rakuten"], store=(store, rate, last))}
 {alert_box(store, rate)}
 <p>This page is information, not financial advice. It is built from our own daily readings of the headline rate on Rakuten's page for {esc(store)} and {"on the terms on that page read on the day stated below" if terms else "says nothing else about the store"}. "Highest" and "lowest" mean among those readings, the first of which was {long(first)}.</p>
@@ -3370,7 +3372,7 @@ def store_page(slug):
                                       + ('' if terms and slug not in GOOGLE_DROP_E022 and google_keep(slug) else GOOGLE_NOINDEX),   # open to Google only with exclusions read and a visit in GA (2026-12-06)
                                        og_type="article"))
     md_text = (f"# {title}\n\nSource: {SITE}{path}\nRates read: {last}\nPublisher: {NAME} (independent; this page carries a disclosed referral link)\n\n"
-               f"{answer}\n\n## Every reading of {store}\n\n| Day read | Headline rate |\n|---|---|\n"
+               f"{answer}\n\n{reported + chr(10) * 2 if reported else str()}## Every reading of {store}\n\n| Day read | Headline rate |\n|---|---|\n"
                + "\n".join(f"| {d} | {r} |" for d, r in reversed(h))
                + (f"\n\n## What Rakuten's page says does not earn cash back at {store}\n\nRead {terms[0]}.\n\n" + "\n".join("- " + x for x in terms[2]) if terms else "")
                + "\n\n## Quick answers\n\n" + "\n\n".join(f"**{q}**\n{a}" for q, a in faq)
@@ -4408,10 +4410,14 @@ def build():
         mt = None if td else multi_today(pg)
         if mt:
             # today's reading above an older hand-written answer (owner chat 2026-12-20); see multi_today()
-            answer_html = mt["html"] + answer_html
+            # Since 2026-12-22 the page's own answer comes first and the day's reading right under it: above it, the line had taken the place of
+            # the sentence that answers the question, on 16 pages, three of which ChatGPT was sending people to.
+            i = answer_html.find("</p>") + 4
+            answer_html = answer_html[:i] + mt["html"] + answer_html[i:] if i > 3 else mt["html"] + answer_html
             modified = max(modified, mt["day"])
         if td:
-            answer_html = f'<p>{esc(td["sentence"])}{" " + esc(td["befrugal"]) if td["befrugal"] else ""}</p>' + answer_html
+            answer_html = (f'<p>{esc(td["sentence"])}{" " + esc(td["befrugal"]) if td["befrugal"] else ""}</p>'
+                           + (f'<p>{esc(td["reported"])}</p>' if td["reported"] else "") + answer_html)
             two = bf_table_html(td["store"], td["rate"], td["day"])
             if two:
                 body_html = body_html.replace("<h2>Quick answers</h2>", two + "<h2>Quick answers</h2>", 1) if "<h2>Quick answers</h2>" in body_html else body_html + two
@@ -4468,7 +4474,8 @@ def build():
                                           og_type="article", image=f'og/{pg["slug"]}.png', canonical_to=canonical_target(pg, pages)))
         md_copy = store_page_md(pg, td) if td else page_md(pg)
         if mt:
-            md_copy = md_copy.replace("\n\n" + pg["body"], "\n\n" + mt["text"] + "\n\n" + pg["body"], 1)
+            first, sep, rest = pg["body"].lstrip("\n").partition("\n\n")
+            md_copy = md_copy.replace("\n\n" + pg["body"], "\n\n" + first + "\n\n" + mt["text"] + sep + rest, 1)
         if sr and not td:
             st = standing(pg["slug"])
             md_copy += (f'\nRate read from Rakuten on {sr[2]}: {sr[1]}. {st[1] + " " if st else ""}'
