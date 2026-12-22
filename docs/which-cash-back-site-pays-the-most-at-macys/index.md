@@ -58,7 +58,7 @@ Rakuten's rate changes daily and moved 10% to 6% between December 7 and 8, to 4%
 On December 12, 2026, BeFrugal at 12%, then Rakuten at 7% and Capital One Shopping at up to 5% (some items only). The order changed on December 7, when Rakuten's 10% was the highest.
 
 **How much cash back does Rakuten give at Macy's today?**
-7% on most items on December 12, 2026 (also 7% on December 11 and 4% on December 10), usually 2%. Furniture, mattresses, electronics and marketplace items earn 1.5%.
+The rate for most items, read on December 22, 2026: 4%. The usual rate is 2%. Furniture, mattresses, electronics and marketplace items earn 1.5%.
 
 **Is BeFrugal better than Rakuten at Macy's?**
 On December 8 to 12, 2026, yes: BeFrugal 8%, 8%, 8%, 8% and 12% against Rakuten's 6%, 6%, 4%, 7% and 7%. On December 5 and 6 they matched at 8%, and on December 7 Rakuten was higher at 10%.

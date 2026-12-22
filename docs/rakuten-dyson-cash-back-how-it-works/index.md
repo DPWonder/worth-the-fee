@@ -9,15 +9,15 @@ On December 22, 2026, Rakuten's page for Dyson showed 1% cash back (1 Membership
 
 Yes. On Tuesday, December 22, 2026, Rakuten's Dyson page showed 1% cash back, down from 15% on December 21. On Saturday, December 19, 2026, Rakuten's Dyson page showed 15% cash back, up from 10% on December 18. The rate was 10% online on Wednesday, December 16, 2026, the same as December 15 and down from 15% on December 14 and 20% on December 13. On a $400 machine that is $40. BeFrugal showed 7% that morning. The rate was 12% every morning from December 9 to 12, and 1% on December 2 to 4. Refurbished machines, spare and replacement parts, accessories and gift cards earn nothing.
 
-**Does Rakuten give cash back on Dyson today?** Yes, 10% online as of the December 16 morning reading, against 7% at BeFrugal. The in-store rate was 1% on the last page read in full (December 3). The rate has moved every day since December 12, so the number to plan on is the one on Rakuten's Dyson page when you check out. Capital One Shopping was at 2.5% on December 5; see [which cash back site pays most at Dyson today](/which-cash-back-site-pays-most-at-dyson/).
+**Does Rakuten give cash back on Dyson today?** The online rate read on December 22, 2026: 1% at Rakuten, 7% at BeFrugal. In Dyson's own stores Rakuten showed 1% on the last page read in full (December 3). The online rate has run from 1% to 20% since November 24, so the number to plan on is the one on Rakuten's Dyson page when you check out. Capital One Shopping was at 2.5% on December 5; see [which cash back site pays most at Dyson today](/which-cash-back-site-pays-most-at-dyson/).
 
-| Dyson on Rakuten, December 16, 2026 | Reading |
+| Dyson, read December 22, 2026 | Reading |
 |---|---|
-| Online rate (Dec 16) | 10% |
-| In-store rate | 1% (read Dec 3) |
-| Highest this season | 20% on November 30 and December 13 |
-| On a $400 machine | $40 at 10%, $4 at 1%, $80 at 20% |
-| BeFrugal, same morning | 7% |
+| Rakuten, online | 1% |
+| BeFrugal, online | 7% |
+| Rakuten, in store | 1% (read December 3) |
+| Rakuten's highest since November 24 | 20% on November 30 and December 13 |
+| On a $400 machine | $4 at 1%, $40 at 10%, $80 at 20% |
 
 This page is information, not financial advice. Rates change daily, so check the store page on Rakuten on the day you buy. For this morning's headline rate here and at other stores, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 

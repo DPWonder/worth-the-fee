@@ -75,7 +75,7 @@ Not a member yet? Read [is Rakuten free](/is-rakuten-free/), [how Rakuten works,
 ## Quick answers
 
 **What is Rakuten's Kate Spade rate today?**
-On December 14, 2026, it was 15%, the same since December 13, up from 10% on December 8 to 12. On Cyber Monday it was 20%, against a usual 2%. Check the store's Rakuten page on the day you buy.
+The rate read on December 22, 2026: 2%. The usual rate is 2%; it was 15% on December 13 and 14, 2026, and 20% on Cyber Monday, November 30. Check the store's Rakuten page on the day you buy.
 
 **Why did my Kate Spade order get no cash back?**
 Three common reasons by the page's terms: the order had 3 or more items, a coupon code not listed on Rakuten was used, or it included gift cards or face masks.

@@ -63,9 +63,9 @@ Two details are easy to miss. Petco's 15% was the online rate; the same page lis
 
 For the full terms of each store, see [Rakuten at Chewy](/rakuten-chewy-cash-back-how-it-works/), [Rakuten at Petco](/rakuten-petco-cash-back-how-it-works/) and [Rakuten at PetSmart](/rakuten-petsmart-cash-back-how-it-works/).
 
-## Is today's rate a high one?
+## Were the rates of November 29 high ones?
 
-For Chewy, yes by this site's record: 12% is the highest of the six readings. For Petco and PetSmart, no: each paid more on an earlier day in the same week. Whether a past rate returns is not confirmed, and Rakuten publishes no schedule. The page [which stores are at their highest rate today](/rakuten-stores-at-highest-rate-today/) makes the same comparison for every tracked store each morning, and [when Rakuten rates change](/when-do-rakuten-cash-back-rates-change/) shows on which days most of them moved.
+For Chewy, yes by this site's record: 12% was the highest of the six readings. For Petco and PetSmart, no: each paid more on an earlier day in the same week. Whether a past rate returns is not confirmed, and Rakuten publishes no schedule. The page [which stores are at their highest rate today](/rakuten-stores-at-highest-rate-today/) makes the same comparison for every tracked store each morning, and [when Rakuten rates change](/when-do-rakuten-cash-back-rates-change/) shows on which days most of them moved.
 
 ## Who should skip it
 
@@ -79,7 +79,7 @@ Not a member yet? Read [is Rakuten free](/is-rakuten-free/) and [what the sign-u
 ## Quick answers
 
 **Which pet store pays the most on Rakuten today?**
-On November 29, 2026, Petco (online) and PetSmart both showed 15% and Chewy showed 12%. Tractor Supply showed 1%.
+Read on December 22, 2026: Petco (online) 10%, PetSmart 2%, Chewy 2% and Tractor Supply 1%.
 
 **Did pet store rates go up for Black Friday?**
 Yes. Petco showed 25% and PetSmart 20% on November 27, 2026, against 2% and 10% three days earlier. Chewy showed 8% that day and 12% the next.

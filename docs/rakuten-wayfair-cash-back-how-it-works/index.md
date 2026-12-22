@@ -61,32 +61,32 @@ Overstock and Bed Bath & Beyond held 2% on every reading. Crate & Barrel went fr
 
 ## Home stores with a rate today
 
-Today's readings, December 2, 2026, for home and furniture stores in this site's daily list:
+Home and furniture stores in this site's daily list, highest rate first:
 
-| Store | Rakuten rate, Dec 2 |
+| Store | Rakuten's rate, December 22 |
 |---|---|
-| Crate & Barrel | Up to 4% |
-| Casper | 4% |
-| Mattress Firm | Up to 4% |
-| Ace Hardware | Up to 2% |
-| CB2 | Up to 2% |
-| Overstock | 2% |
-| Bed Bath & Beyond | 2% |
+| Ace Hardware | up to 6% |
+| CB2 | up to 4% |
+| Mattress Firm | up to 4% |
 | Ashley | 2% |
 | At Home | 2% |
-| La-Z-Boy | 2% |
-| Ruggable | 2% |
+| Bed Bath & Beyond | 2% |
 | Brooklinen | 2% |
-| The Container Store | 2% |
+| Casper | 2% |
+| La-Z-Boy | 2% |
+| Overstock | 2% |
+| Ruggable | 2% |
 | Sur La Table | 2% |
+| The Container Store | 2% |
 | Lowe's | 1% |
-| Wayfair | None |
-| Home Depot | None |
-| Pottery Barn | None |
-| Williams Sonoma | None |
-| West Elm | None |
-| World Market | None |
-| Kirkland's | None |
+| Crate & Barrel | none |
+| Home Depot | none |
+| Kirkland's | none |
+| Pottery Barn | none |
+| Wayfair | none |
+| West Elm | none |
+| Williams Sonoma | none |
+| World Market | none |
 
 Each store has its own terms and exclusions. Most were not read for this page; see [Rakuten at Lowe's](/rakuten-lowes-cash-back-how-it-works/), [Rakuten at Home Depot](/rakuten-home-depot-cash-back-how-it-works/), [Rakuten at Pottery Barn](/rakuten-pottery-barn-cash-back-how-it-works/) and [Rakuten at Williams Sonoma](/rakuten-williams-sonoma-cash-back-how-it-works/).
 
@@ -130,17 +130,17 @@ Neither site paid on Wayfair on either day read, so switching sites does not cha
 
 ## Worked example at today's rates
 
-Take the same $800 sofa and a $200 rug, each priced the same at every store, before tax and shipping:
+Take the same $800 sofa, priced the same at every store, before tax and shipping, or an $800 mattress at Casper:
 
-| Where | Rate, Dec 2 | $800 sofa | $200 rug |
+| Where | Rate read December 22 | Cash back on $800 | With the $50 for a new member |
 |---|---|---|---|
-| Wayfair via Rakuten | None | $0 | $0 |
-| Lowe's via Rakuten | 1% | $8.00 | $2.00 |
-| Overstock via Rakuten | 2% | $16.00 | $4.00 |
-| Ashley via Rakuten | 2% | $16.00 | $4.00 |
-| Casper via Rakuten (mattress) | 4% | $32.00 | not applicable |
+| Ashley | 2% | $16 | $66 |
+| Casper (mattress) | 2% | $16 | $66 |
+| Overstock | 2% | $16 | $66 |
+| Lowe's | 1% | $8 | $58 |
+| Wayfair | none | $0 | no bonus: nothing earned |
 
-So at today's rates the gap between Wayfair and a 2% store on an $800 sofa is $16. A delivery fee, a price difference or a sale price at Wayfair can easily be larger than that. Taxes and shipping do not earn cash back. "Up to" rates such as Crate & Barrel's up to 4% apply only to the top category, so a worked example at 4% would overstate most items there.
+At a store that pays 2%, an $800 sofa earns $16. A delivery fee, a price difference or a sale price at Wayfair can easily be larger than that. Taxes and shipping do not earn cash back. "Up to" rates such as Crate & Barrel's up to 4% apply only to the top category, so a worked example at 4% would overstate most items there.
 
 ## What still works at Wayfair itself
 
@@ -170,7 +170,7 @@ It has a page, but on December 14, 2026 the page showed "No Cash Back", as on ev
 No terms or exclusions are listed, because there is no offer. Every purchase earns nothing.
 
 **Which home stores paid cash back on Rakuten today?**
-On December 2, 2026: Crate & Barrel up to 4%, Casper 4%, Overstock, Ashley and Bed Bath & Beyond 2%, and Lowe's 1%. Home Depot and Pottery Barn showed none.
+Read on December 22, 2026: Mattress Firm up to 4%, Casper 2%, Overstock 2%, Ashley 2%, Bed Bath & Beyond 2% and Lowe's 1%. Home Depot showed none and Pottery Barn none.
 
 ## Not a Rakuten member yet
 

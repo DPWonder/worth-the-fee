@@ -66,28 +66,28 @@ Apple's 2% did not move on any day, including Black Friday and Cyber Monday. The
 
 ## Electronics stores today
 
-Today's readings, December 2, 2026, for electronics stores in this site's daily list:
+Electronics stores in this site's daily list, highest rate first:
 
-| Store | Rakuten rate, Dec 2 |
+| Store | Rakuten's rate, December 22 |
 |---|---|
 | LG | 10% |
-| Best Buy | Up to 6% (Apple products excluded) |
-| Samsung | Up to 6% |
-| Sonos | 6% |
-| OtterBox | 3% |
+| Best Buy (not on Apple products) | up to 9% |
+| Canon | 5% |
 | Acer | 3% |
-| HP | Up to 3% |
-| Canon | Up to 2.5% |
-| Apple | 2% |
-| Sony | 2% |
-| JBL | 2% |
+| HP | up to 3% |
+| OtterBox | 3% |
+| Samsung | up to 3% |
 | Adorama | 2% |
-| Logitech | 2% |
+| Apple | 2% |
 | Garmin | 2% |
+| JBL | 2% |
 | Lenovo | 2% |
+| Logitech | 2% |
+| Sonos | 2% |
+| Sony | 2% |
 | Newegg | 1% |
 | Target | 1% |
-| GameStop | None |
+| GameStop | none |
 
 Rakuten's own Apple page also listed, under "Stores that might interest you" on December 2, Anker at 4%, Tech for Less at 3%, Speck and Case-Mate at 2.5%, and mac of all trades at 2%. Each store has its own terms; most were not read for this page.
 
@@ -103,7 +103,7 @@ On November 28, 2026, the Rakuten listings for [Target](/rakuten-target-cash-bac
 
 BeFrugal, another cash back site, showed no cash back for Apple on December 1 and December 2, 2026, the two days this site read it. On Apple's own store, Rakuten's 2% was the only rate of the two.
 
-## Worked examples at today's 2%
+## Worked examples at 2%
 
 | Purchase at Apple | Eligible? | Cash back at 2% |
 |---|---|---|

@@ -29,22 +29,22 @@ The one fee in the terms is for an inactive account. If you have not shopped or 
 
 ## What a first $50 earns at today's rates
 
-A free account is worth what it pays back. This table uses the rates Rakuten showed on December 12, 2026, read by this site's daily tracker, on a $50 order in a category that earns the full rate. Many stores list some categories at lower rates; Macy's, for example, showed 1.5% on mattresses, furniture, electronics and marketplace items on December 2.
+A free account is worth what it pays back. This table uses the rates this site's daily tracker read on Rakuten's store pages, on a $50 order of items that earn the full rate. Many stores list some categories at lower rates; Macy's, for example, showed 1.5% on mattresses, furniture, electronics and marketplace items on December 2.
 
-| Store | Rate on Dec 12, 2026 | Cash back on $50 | Counts toward the $50 bonus? |
+| Where | Rate read December 22 | Cash back on $50 | With the $50 for a new member |
 |---|---|---|---|
-| Under Armour | 10% | $5.00 | Yes, if kept |
-| Kate Spade | 10% | $5.00 | Yes, if kept |
-| Nike | 10% | $5.00 | Yes, if kept |
-| Macy's | 7% | $3.50 | Yes, if kept |
-| PetSmart | 6% | $3.00 | Yes, if kept |
-| Clinique | 6% | $3.00 | Yes, if kept |
-| Sephora | 2% | $1.00 | Yes, if kept |
-| Target | 1% | $0.50 | Yes, if kept |
-| Walmart | None | $0.00 | No, it earns no cash back that day |
-| Home Depot | None | $0.00 | No, it earns no cash back that day |
+| Macy's | 4% | $2 | $52 |
+| Clinique | 2% | $1 | $51 |
+| Kate Spade | 2% | $1 | $51 |
+| Nike | 2% | $1 | $51 |
+| PetSmart | 2% | $1 | $51 |
+| Sephora | 2% | $1 | $51 |
+| Under Armour | 2% | $1 | $51 |
+| Target | 1% | $0.50 | $50.50 |
+| Home Depot | none | $0 | no bonus: nothing earned |
+| Walmart | none | $0 | no bonus: nothing earned |
 
-On the referral offer as stated above, a new member who keeps a $50 Under Armour order would have $5.00 in cash back plus the $50 bonus, $55.00 in all. At Target the same $50 would be $0.50 plus $50, or $50.50. A store at no cash back that day does not count toward the $50, because a qualifying purchase must earn cash back; see [what counts as a qualifying purchase](/rakuten-bonus-qualifying-purchase-what-counts/). Every tracked store's rate is on [Rakuten cash back rates today by store](/rakuten-cash-back-rates-today-by-store/), and the stores at their top rate are on [stores at their highest rate today](/rakuten-stores-at-highest-rate-today/).
+The last column adds the bonus of the referral offer as stated above, for a new member who keeps the order. A store at no cash back that day does not count toward the $50, because a qualifying purchase must earn cash back; see [what counts as a qualifying purchase](/rakuten-bonus-qualifying-purchase-what-counts/). Every tracked store's rate is on [Rakuten cash back rates today by store](/rakuten-cash-back-rates-today-by-store/), and the stores at their top rate are on [stores at their highest rate today](/rakuten-stores-at-highest-rate-today/).
 
 Both bonus amounts need money spent to reach them. The free part is the account; the purchase is yours to pay for, and cash back on it arrives months later.
 

@@ -119,7 +119,7 @@ The full test is on [what counts as a qualifying purchase](/rakuten-bonus-qualif
 ## Quick answers
 
 **What is Rakuten's Budget rate today?**
-5% on December 4, 2026, marked "was 2.5%". It read 2.5% every morning from November 29 to December 3.
+The rate read on December 22, 2026: 5%. It read 2.5% every morning from November 29 to December 3, and 5% on December 4, 2026, marked "was 2.5%".
 
 **What does not earn cash back at Budget?**
 Rakuten's page lists gift cards, bought or redeemed, and says a coupon code not listed on Rakuten may void the cash back.

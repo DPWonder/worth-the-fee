@@ -49,7 +49,7 @@ Running on December 5, 2026 alongside it: [Rakuten Triple Cash Back](/rakuten-tr
 ## Quick answers
 
 **What is the Rakuten Big Deal Reveal brand today?**
-By Rakuten's blog, read December 1, 2026: Neiman Marcus on December 2, Under Armour on December 3, Lego on December 4, Columbia on December 5 and iHerb on December 6.
+None from this list: the five days ended on December 6, 2026. The brands were Neiman Marcus on December 2, Under Armour on December 3, Lego on December 4, Columbia on December 5 and iHerb on December 6. For now, see [Rakuten's Big Deal Reveal today](/rakuten-big-deal-reveal-today/).
 
 **Which day has the highest rate?**
 Columbia on December 5, announced at 22% cash back. The other four are announced at 20% or up to 20%.

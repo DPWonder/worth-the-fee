@@ -129,7 +129,7 @@ The full test is on [what counts as a qualifying purchase](/rakuten-bonus-qualif
 ## Quick answers
 
 **What is Rakuten's Nautica rate today?**
-2% on December 16, 2026, down from 10% on December 14 and 15. 10% on December 14, 2026, up from 4% on December 8 to 13, after 10% on December 7. On December 4 to 6 it read 4%, marked "was 2%", and on December 3 it read 2%.
+The rate read on December 22, 2026: 2%. Earlier in December 2026 it moved between 2% and 10%: 2% on December 3, 4% on December 4 to 6, marked "was 2%", 10% on December 7, 4% on December 8 to 13, 10% on December 14 and 15, and 2% on December 16.
 
 **What does not earn cash back at Nautica?**
 Rakuten's page lists only orders Nautica deems resale or bulk orders.
