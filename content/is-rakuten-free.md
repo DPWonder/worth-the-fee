@@ -84,7 +84,7 @@ The bonus for new members costs nothing, but it is not paid for joining alone. A
 |---|---|---|
 | Referral bonus | $50 of qualifying purchases | 90 days from joining |
 | Welcome bonus (store pages) | $25 of qualifying purchases, per the welcome bonus terms | 90 days from joining |
-| Home page welcome reward | Extra 10% on eligible rates, up to an extra $50; other conditions not read | Not confirmed |
+| Home page welcome reward (read again December 22, 2026) | None named; an extra 10% on eligible rates, up to an extra $50 | 7 days from joining |
 
 A member who joins on December 12, 2026 has to March 12, 2027 to reach the total; one who joins on December 31 has to March 31, 2027. An order placed the day you join can count; see [joining today and earning the same day](/join-rakuten-today-earn-cash-back-same-day/). See also [how the sign-up and referral bonuses work](/rakuten-50-bonus-how-it-works/) and [welcome bonus or referral bonus](/rakuten-welcome-bonus-vs-referral-bonus/).
 
