@@ -2565,7 +2565,9 @@ def quick_join():
     their first button 2.45 and 3.0 screens down and turned 4 ChatGPT landings into 0 presses on 12-04, against 1.3 to 1.46
     screens on the pages that convert. Additive only: nothing already on the page moves, and the full dated offer text stays
     in the box below. Amounts come from links.json; a program whose amount cannot be read is left out."""
-    said = {"capitaloneshopping": (_bonus("capitaloneshopping", r"\$(\d+) in rewards"), "Capital One Shopping: ${a} in rewards for a new user who joins through a link"),
+    # Owner 2026-12-21: 4 of the first 16 friends had made the $10 purchase the $80 asks for; this line had left it out.
+    _cos_ask = _bonus("capitaloneshopping", r"spends at least \$(\d+)")
+    said = {"capitaloneshopping": (_bonus("capitaloneshopping", r"\$(\d+) in rewards"), "Capital One Shopping: ${a} in rewards" + (f" after ${_cos_ask} of purchases" if _cos_ask else "") + " for a new user who joins through a link"),
             "rakuten": (_bonus("rakuten", r"\$(\d+) bonus after you join"), "Rakuten: ${a} after " + _ASKS + " of qualifying purchases for a new member who joins through a link" + _rk_end()),
             # Owner 2026-12-08 (Dom 11:31 AM): the card and bank links had no quick line; Amex pays this site most per press.
             "amex": (_bonus("amex", r'"as high as ([\d,]+)"'), "Amex: its referral page shows a welcome offer as high as {a} Membership Rewards points, and yours before you apply (it may be lower)"),

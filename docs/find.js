@@ -182,14 +182,18 @@
 
 /* JOINBAR 2026-12-15 (owner): on a phone the first join button sits below the first screen (y 850 to 1410 of an 812 px
    screen on every page measured). This shows that same button, with the page's own dated amount, in a slim bar until the
-   real one scrolls into view. It adds no text to any page's HTML. Pages held by an open test are skipped: trim HELD as
-   bets close. Owner chat 2026-12-20 (Dom: "fix the rate pages today"): the two rate pages (rates today by store,
+   real one scrolls into view. It adds no text to any page's HTML. Pages held by an open test are skipped until
+   that test's last day (HELD). Owner chat 2026-12-20 (Dom: "fix the rate pages today"): the two rate pages (rates today by store,
    rate history) left HELD, so the bar shows on them too. Presses arrive in GA as referral_click with position "bar". Undo: delete this block. */
 (function () {
   try {
     if (!window.matchMedia || !matchMedia('(max-width:768px)').matches) return;
-    var HELD = 'amex-cards,amex-platinum-digital-entertainment-credit-what-counts,amex-platinum-foreign-transaction-fees-abroad,capital-one-shopping-referral-link-december-2026,capital-one-shopping-sign-up-bonus,cash-back-sign-up-bonuses-compared,chase-checking-referral-link-vs-opening-directly,chase-sapphire,is-rakuten-free,is-rakuten-legit-how-it-makes-money,is-there-a-100-rakuten-sign-up-bonus,rakuten-50-bonus-how-it-works,rakuten-apple-cash-back-how-it-works,rakuten-cash-back-last-minute-gifts-december-2026,rakuten-christmas-cash-back-2026,rakuten-free-shipping-day-2026,rakuten-green-monday-cash-back-2026,rakuten-in-store-cash-back-how-it-works,rakuten-kitchenaid-mixer-cash-back-kitchen-gifts,rakuten-macys-cash-back-how-it-works,rakuten-mattress-cash-back-nectar-casper-sleep-number,rakuten-missing-cash-back-what-to-do,rakuten-refer-a-friend-what-both-people-get,rakuten-referral-link-december-2026,rakuten-sign-up-bonus-december-2026,rakuten-smartwatch-cash-back-apple-watch-garmin-samsung,rakuten-stanley-cup-cash-back-vs-yeti,rakuten-super-saturday-cash-back-2026,rakuten-vs-topcashback-vs-capital-one-shopping,rakuten-welcome-bonus-vs-referral-bonus,when-does-the-rakuten-50-bonus-offer-end,which-cash-back-site-pays-the-most-at-best-buy'.split(',');
-    if (HELD.indexOf(location.pathname.replace(/^\/|\/$/g, '')) > -1) return;
+    /* a page: the last day its test is read. The day after, the bar shows there by itself (owner 2026-12-21: 28 pages, the join pages among
+       them, were still held for tests that had ended, because nobody trimmed the list). A new test adds its page with its read day. */
+    var HELD = {'amex-platinum-digital-entertainment-credit-what-counts': '2026-12-22', 'amex-platinum-foreign-transaction-fees-abroad': '2026-12-22',
+      'which-cash-back-site-pays-the-most-at-best-buy': '2026-12-22', 'rakuten-in-store-cash-back-how-it-works': '2026-12-27'};
+    var until = HELD[location.pathname.replace(/^\/|\/$/g, '')];
+    if (until && Date.now() < Date.parse(until + 'T23:59:59-08:00')) return;
     try { if (sessionStorage.getItem('wtf_bar_x')) return; } catch (e) {}
     var run = function () {
       try {
@@ -202,8 +206,14 @@
         var l = document.createElement('a'); l.className = 'btn small'; l.rel = 'sponsored nofollow'; l.href = a.getAttribute('href');
         l.textContent = a.textContent; l.setAttribute('data-go', a.getAttribute('data-go')); l.setAttribute('data-pos', 'bar');
         var s = document.createElement('span'), q = a.closest && a.closest('.quickjoin');
-        var m = q && q.textContent.match(/:\s*(\$\d+[^;,(]{0,45}?)\s+for a new/);
-        s.textContent = (m ? m[1] + '. ' : '') + 'Referral link: we earn.';
+        var m = q && q.textContent.match(/:\s*(\$\d+[^;,(]{0,45}?)\s+for a new/), say = m ? m[1] : '';
+        if (!say) {   /* no quick line above this button: the amount and what it asks for, from the dated terms beside the button itself */
+          var k = a.getAttribute('data-go'), w = ((a.closest && a.closest('.minicta')) || a.parentElement).textContent;
+          m = k == 'rakuten' ? w.match(/offered (\$\d+) to a new member [^;]*?spends (\$\d+) on qualifying/)
+            : k == 'capitaloneshopping' ? w.match(/gave (\$\d+ in rewards) to a new user [^;]*?spends at least (\$\d+) /) : null;
+          if (m) say = m[1] + ' after ' + m[2] + (k == 'rakuten' ? ' of qualifying purchases' : ' of purchases');
+        }
+        s.textContent = (say ? say + '. ' : '') + 'Referral link: we earn.';
         var x = document.createElement('button'); x.type = 'button'; x.setAttribute('aria-label', 'Close'); x.textContent = '×';
         x.onclick = function () { b.remove(); try { sessionStorage.setItem('wtf_bar_x', '1'); } catch (e) {} };
         b.appendChild(l); b.appendChild(s); b.appendChild(x); document.body.appendChild(b);
