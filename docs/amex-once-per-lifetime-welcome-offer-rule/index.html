@@ -184,7 +184,7 @@ It can. The Gold Card terms name the Platinum Card as a reason you may not be el
 (function(){var off=false;try{off=!!(localStorage.getItem('wtf_internal')||localStorage.getItem('wtf_noga'));}catch(e){}
 if(navigator.globalPrivacyControl)off=true;
 if(navigator.webdriver||/FleetQA|HeadlessChrome/.test(navigator.userAgent))off=true;
-if(off){window['ga-disable-G-RQB06CSYNM']=true;}
+if(off||/^(localhost|127\.0\.0\.1|\[::1\]|)$/.test(location.hostname)){window['ga-disable-G-RQB06CSYNM']=true;}
 else{var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-RQB06CSYNM';document.head.appendChild(s);}
 window.dataLayer=window.dataLayer||[];window.gtag=function(){dataLayer.push(arguments);};
 gtag('js',new Date());gtag('config','G-RQB06CSYNM');
