@@ -1,19 +1,26 @@
 ---
 title: Rakuten's own $50 bonus (rakuten.com/50): the extension and 3 purchases of $25
 slug: rakuten-50-extension-bonus-3-purchases
-description: Read December 6, 2026: Rakuten's page at rakuten.com/50 offered $50 after installing its extension and making 3 purchases of $25 or more.
+description: Read December 22, 2026: rakuten.com/50 gives $50 for the extension and 3 purchases of $25 or more. Through a member's link one $50 order is enough.
 topic: rakuten
 cta: rakuten
-checked: 2026-12-06
+checked: 2026-12-22
 ---
 
-On December 6, 2026, Rakuten's own page at rakuten.com/50 offered a new member a $50 bonus for installing the Rakuten browser extension and making 3 purchases of $25 or more, which is at least $75 of spending. The page gave the first 30 days as the time limit; the bonus terms it links to gave 45 days. It is a separate offer from the $50 through a member's referral link, and Rakuten's terms say the two cannot be combined.
+On December 22, 2026, as on December 6, Rakuten's own page at rakuten.com/50 offered a new member a $50 bonus for installing the Rakuten browser extension and making 3 purchases of $25 or more, which is at least $75 of spending. The page gives the first 30 days as the time limit; the bonus terms it links to give 45 days. It is a separate offer from the $50 through a member's referral link, which has no number of orders to reach, and Rakuten's terms say the two cannot be combined.
 
 This page is information, not financial advice. The button on this page is this site's own refer-a-friend link, which opens the referral offer, not the rakuten.com/50 offer. If you join through it and qualify, the person who runs this site also gets a $50 bonus from Rakuten. Both offers are for people with no Rakuten account yet.
 
-The two $50 routes side by side, read December 6, 2026: [Rakuten referral link vs signing up directly](/rakuten-referral-link-vs-signing-up-directly/).
+## Is one order enough for the Rakuten $50 bonus?
 
-## The rakuten.com/50 offer as read on December 6, 2026
+It depends on the page you join from, because two offers are both called Rakuten's $50 bonus.
+
+- **Through a member's link: yes.** One order is enough if the items in it that earn cash back come to $50 or more. Smaller orders within 90 days of joining add up.
+- **From rakuten.com/50: no.** It takes three orders of $25 or more each, with the browser extension installed.
+
+Either way, an order that earns no cash back, was returned, or was made at Amazon.com does not count. The two routes are also compared on [Rakuten referral link vs signing up directly](/rakuten-referral-link-vs-signing-up-directly/).
+
+## The rakuten.com/50 offer as read on December 22, 2026
 
 | Item | What Rakuten's page and its bonus terms said |
 |---|---|
@@ -26,7 +33,7 @@ The two $50 routes side by side, read December 6, 2026: [Rakuten referral link v
 | Purchases that do not count | Travel, in-store and dining, per the terms; Amazon.com orders other than Amazon Music |
 | What loses the bonus | Uninstalling the extension before the bonus is received |
 
-The page and its terms disagreed on the number of days on December 6. Which one Rakuten applies is not confirmed. Three purchases inside the first 30 days meet both.
+The page and its terms still disagree on the number of days. Which one Rakuten applies is not confirmed. Three purchases inside the first 30 days meet both.
 
 ## Against the referral link, read the same day
 
@@ -36,7 +43,7 @@ The page and its terms disagreed on the number of days on December 6. Which one 
 | Least you can spend | $75, in three orders of $25 or more | $50, in one order or several |
 | Time limit | 30 days on the page, 45 in the terms | 90 days |
 | Browser extension | Required, and must stay installed | Not required |
-| Travel, in-store and dining orders | Excluded by the terms | Not excluded in the referral offer wording |
+| Travel, in-store and dining orders | Excluded by the terms | Not confirmed: the terms name only orders through Rakuten's site, app or extension, and travel may earn only after the 90 days |
 | Last day to join | Not stated | December 31, 2026, per the referral terms |
 
 Rakuten's refer-a-friend page, read December 21, 2026, offers $50 for spending $50, with qualifying orders totaling at least $50 within 90 days of becoming a member.
@@ -49,7 +56,7 @@ The bonus terms for the rakuten.com/50 offer say it is "Not combinable with othe
 
 It fits a person who already plans three separate online orders of $25 or more at stores Rakuten carries within a month, and who wants the browser extension anyway. What the extension can see is on [is the Rakuten extension safe](/rakuten-browser-extension-safe-privacy/).
 
-It does not fit a person whose next purchase is one larger order, a trip, a restaurant bill or an in-store purchase. One $60 order meets the referral offer's $50 and counts as only one of three purchases here.
+It does not fit a person whose next purchase is one larger order, a trip, a restaurant bill or an in-store purchase. One $60 online order that earns cash back meets the referral offer's $50 and counts as only one of three purchases here.
 
 ## When the bonus is paid
 
@@ -67,10 +74,10 @@ All three ways to get a Rakuten sign-up bonus are side by side on [the Rakuten s
 ## Quick answers
 
 **What is the rakuten.com/50 offer?**
-Read December 6, 2026: a $50 bonus for a new member who installs Rakuten's browser extension and makes 3 purchases of $25 or more.
+Read December 22, 2026: a $50 bonus for a new member who installs Rakuten's browser extension and makes 3 purchases of $25 or more.
 
 **How long do you have to make the 3 purchases?**
-The page said within your first 30 days; the bonus terms it links to said within 45 days of sign up. Which applies is not confirmed.
+The page says within your first 30 days; the bonus terms it links to say within 45 days of sign up. Which applies is not confirmed.
 
 **Can you get the rakuten.com/50 bonus and the referral bonus?**
 No. The bonus terms say it cannot be combined with other offers, including the referral sign-up bonus.
