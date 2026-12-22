@@ -1,15 +1,15 @@
 ---
-title: Can two people in the same household each have a Rakuten account, and can one refer the other?
+title: "Can a husband and wife both join Rakuten and each get {{rkbonus:now}}?"
 slug: can-two-people-in-one-household-have-rakuten-accounts
-description: Rakuten's limit is one account per person, not per household. Its terms do not bar referring a family member, but shared details can be flagged.
+description: "Yes: Rakuten's limit is one account per person, not per household. But accounts that share an address can be flagged, so a second bonus is not certain."
 topic: rakuten
 cta: rakuten
-checked: 2026-11-27
+checked: 2026-12-22
 ---
 
-Rakuten's terms limit each person to one account; they set no limit per household, so two adults at one address can each have their own. The referral terms describe referring friends and family and do not name household members as barred, but they ban self-referral and say accounts that share a name, address or email may be flagged.
+Yes, two adults at one address can each join Rakuten and each qualify for the new-member bonus, {{rkbonus:now}} after {{rkbonus:spend}} of qualifying purchases within {{rkbonus:window}} through a member's link (read {{rkbonus:day}}). Rakuten's terms allow one account per person and set no limit per household. But they also say accounts that share an address, a payment method or a name on orders may be flagged as fraudulent referrals, so whether both bonuses are paid at the same address is not confirmed.
 
-This page is information, not financial advice. It was read on Rakuten's own pages on November 27, 2026. The terms carry the date October 23, 2026, and the referral program terms October 8, 2024. Neither document mentions households, so whether a same-address referral will be paid is not confirmed.
+This page is information, not financial advice. Rakuten's own pages were read on December 22, 2026. The terms carry the date December 10, 2026, and the referral program terms October 8, 2024. Neither document mentions households, so whether a same-address referral will be paid is not confirmed.
 
 ## What the terms say about accounts
 
@@ -28,6 +28,10 @@ Rakuten's program terms describe the program as a bonus for referring friends an
 4. Be the individual who pays for those purchases.
 
 The offer on Rakuten's referral page, read again on December 21, 2026, still asks for qualifying purchases totaling at least $50 within 90 days, for sign-ups to December 31, 2026. Amounts and requirements vary and change; the details are on [how the sign-up and referral bonuses work](/rakuten-50-bonus-how-it-works/).
+
+## Who should join first
+
+The order matters more than the page you join from. When the first person has joined and is a member, that person has a referral link of their own, and Rakuten's terms name family among the people a member may refer. If the second person joins through it, the bonus a member gets for a referral goes to your home instead of to a stranger, or to this site. Both accounts still share an address either way, so the caution below applies to both routes.
 
 ## Where a shared home can cause trouble
 
