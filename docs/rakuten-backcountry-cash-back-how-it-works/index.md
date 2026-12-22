@@ -45,6 +45,10 @@ Read 2026-12-04.
 - Only 3 orders per member per day earn, and a missing order can be looked into for 60 days.
 - A coupon code that is not listed on Rakuten voids the cash back.
 
+## Does a first order at Backcountry count toward Rakuten's $50 bonus?
+
+**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed 3% at Backcountry on December 22, 2026: a $100 order earns $3.00 in cash back and more than covers the $50 to spend. Rakuten's terms for Backcountry, read December 4, 2026: bikes, frames, gift cards, Gearhead-placed orders and five named bike brands earn nothing. Gift cards, donations, orders placed through a Gearhead and any part paid with rewards earn nothing. What earns nothing does not count toward the bonus. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
+
 ## Quick answers
 
 **What is the Rakuten cash back rate at Backcountry today?**

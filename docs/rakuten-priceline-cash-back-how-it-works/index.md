@@ -11,6 +11,19 @@ Yes. On Monday, December 21, 2026, Rakuten's Priceline page showed up to 8% cash
 
 This page is information, not financial advice. Rates change daily, so check the store page on Rakuten on the day you buy. For this morning's headline rate at other stores, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
+## What earns the top Rakuten rate at Priceline?
+
+Rakuten's headline for Priceline, up to 8%, is one line of a longer list. Read December 22, 2026, its page for the store gave these rates:
+
+| Rate | On a $100 order | What earns it |
+|---|---|---|
+| 8% | $8.00 | All Other Hotels; Express Deals Hotels |
+| 4% | $4.00 | All Other Rental Cars; Express Deals Rental Cars |
+| 2% | $2.00 | Cruises |
+| $2 | a flat amount | Flights |
+
+The names in the table are Rakuten's own. Its terms on the same page can leave an item out as well, and a rate can change within a day, so what the page shows when you activate is what counts.
+
 ## Rates seen on November 25, 2026
 
 | What is booked | Rate shown |
@@ -80,6 +93,10 @@ Priceline is an online booking site, and the page showed an online offer only. S
 - A large share of the bill is taxes and resort fees. They do not count.
 - You may cancel. Canceled orders earn nothing.
 - You need the money soon. It posts after the trip, not after booking.
+
+## Does a first order at Priceline count toward Rakuten's $50 bonus?
+
+**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed up to 8% at Priceline on December 22, 2026: a $100 order earns at most $8.00 in cash back. Rakuten's terms for Priceline, read December 2, 2026: any coupon code voids the cash back, and taxes, fees, insurance and experiences earn nothing. What earns nothing does not count toward the bonus. Rakuten's help page gives 45 to 120 days after the booking for travel to be confirmed, and the terms do not say whether one confirmed after the 90 days still counts. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
 
 ## Quick answers
 

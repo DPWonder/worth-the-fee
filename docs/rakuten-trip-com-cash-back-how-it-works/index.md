@@ -6,6 +6,20 @@ Publisher: Worth the Fee (independent; this page carries a disclosed referral li
 
 On December 22, 2026, Rakuten's page for Trip.com showed up to 5% cash back. Rakuten's terms on that page, read December 2, 2026, say domestic flights, taxes and oil fees earn nothing. It showed the same headline rate on all 21 days we read it since Dec 2. BeFrugal's page for Trip.com showed up to 12% cash back the same morning.
 
+## What earns the top Rakuten rate at Trip.com?
+
+Rakuten's headline for Trip.com, up to 5%, is one line of a longer list. Read December 22, 2026, its page for the store gave these rates:
+
+| Rate | On a $100 order | What earns it |
+|---|---|---|
+| 5% | $5.00 | Car Rentals |
+| 3% | $3.00 | Hotels |
+| 2.5% | $2.50 | Airport Transfer; Tours & Activities |
+| 2% | $2.00 | Cruise |
+| 1% | $1.00 | Flights; Trains |
+
+The names in the table are Rakuten's own. Its terms on the same page can leave an item out as well, and a rate can change within a day, so what the page shows when you activate is what counts.
+
 ## Every reading of Trip.com
 
 | Day read | Headline rate |
@@ -39,6 +53,10 @@ Read 2026-12-02.
 - Domestic flights earn nothing.
 - Oil fees, taxes and gift cards (bought or redeemed) earn nothing.
 - A coupon code not listed on Rakuten voids the cash back.
+
+## Does a first order at Trip.com count toward Rakuten's $50 bonus?
+
+**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed up to 5% at Trip.com on December 22, 2026: a $100 order earns at most $5.00 in cash back. Rakuten's terms for Trip.com, read December 2, 2026: domestic flights, taxes and oil fees earn nothing. What earns nothing does not count toward the bonus. Rakuten's help page gives 45 to 120 days after the booking for travel to be confirmed, and the terms do not say whether one confirmed after the 90 days still counts. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
 
 ## Quick answers
 

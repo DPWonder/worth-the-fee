@@ -6,6 +6,17 @@ Publisher: Worth the Fee (independent; this page carries a disclosed referral li
 
 On December 22, 2026, BeFrugal's HP page showed a headline rate of up to 8%; Rakuten's showed up to 3% the same morning. An "up to" rate is a ceiling: it applies to some items or categories only, and most earn less.
 
+## What earns the top BeFrugal rate at HP?
+
+BeFrugal's headline for HP, up to 8%, is one line of a longer list. Read December 22, 2026, its page for the store gave these rates:
+
+| Rate | On a $100 order | What earns it |
+|---|---|---|
+| 8% | $8.00 | All other items |
+| 2.66% | $2.66 | HP Home Laptops & Desktops |
+
+The names in the table are BeFrugal's own. Its terms on the same page can leave an item out as well, and a rate can change within a day, so what the page shows when you activate is what counts.
+
 ## BeFrugal and Rakuten at HP on December 22, 2026
 
 | Site | Rate on Dec 22 | Rate on Dec 21 |

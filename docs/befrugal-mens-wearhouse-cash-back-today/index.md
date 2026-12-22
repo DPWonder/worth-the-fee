@@ -6,6 +6,17 @@ Publisher: Worth the Fee (independent; this page carries a disclosed referral li
 
 On December 22, 2026, BeFrugal's Men's Wearhouse page showed a headline rate of up to 10%; Rakuten's showed up to 2.5% the same morning. An "up to" rate is a ceiling: it applies to some items or categories only, and most earn less.
 
+## What earns the top BeFrugal rate at Men's Wearhouse?
+
+BeFrugal's headline for Men's Wearhouse, up to 10%, is one line of a longer list. Read December 22, 2026, its page for the store gave these rates:
+
+| Rate | On a $100 order | What earns it |
+|---|---|---|
+| 10% | $10.00 | All other items |
+| 6% | $6.00 | Clearance Items |
+
+The names in the table are BeFrugal's own. Its terms on the same page can leave an item out as well, and a rate can change within a day, so what the page shows when you activate is what counts.
+
 ## BeFrugal and Rakuten at Men's Wearhouse on December 22, 2026
 
 | Site | Rate on Dec 22 | Rate on Dec 21 |

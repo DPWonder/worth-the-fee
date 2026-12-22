@@ -6,6 +6,17 @@ Publisher: Worth the Fee (independent; this page carries a disclosed referral li
 
 On December 22, 2026, Rakuten's page for Oakley showed up to 4% cash back. Rakuten's terms on that page, read December 3, 2026, say gift cards and the part paid with insurance benefits earn nothing. That is the lowest of our 24 daily readings since Nov 29; the highest was up to 25%, last seen Nov 30. BeFrugal's page for Oakley showed up to 16% cash back the same morning.
 
+## What earns the top Rakuten rate at Oakley?
+
+Rakuten's headline for Oakley, up to 4%, is one line of a longer list. Read December 22, 2026, its page for the store gave these rates:
+
+| Rate | On a $100 order | What earns it |
+|---|---|---|
+| 4% | $4.00 | All other items that are not excluded |
+| 2% | $2.00 | Meta Products |
+
+The names in the table are Rakuten's own. Its terms on the same page can leave an item out as well, and a rate can change within a day, so what the page shows when you activate is what counts.
+
 ## Every reading of Oakley
 
 | Day read | Headline rate |
@@ -42,6 +53,10 @@ Read 2026-12-03.
 - Buying gift cards earns nothing.
 - The part of an order paid with insurance benefits or gift cards earns nothing.
 - A coupon or promo code not listed on Rakuten may void the cash back.
+
+## Does a first order at Oakley count toward Rakuten's $50 bonus?
+
+**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed up to 4% at Oakley on December 22, 2026: a $100 order earns at most $4.00 in cash back. Rakuten's terms for Oakley, read December 3, 2026: gift cards and the part paid with insurance benefits earn nothing. What earns nothing does not count toward the bonus. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
 
 ## Quick answers
 

@@ -11,6 +11,17 @@ Yes. On Tuesday, December 22, 2026, Rakuten's Staples page showed up to 4% cash 
 
 This page is information, not financial advice. Rates change daily, so check the store page on Rakuten on the day you buy. For this morning's headline rate at other stores, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
+## What earns the top Rakuten rate at Staples?
+
+Rakuten's headline for Staples, up to 4%, is one line of a longer list. Read December 22, 2026, its page for the store gave these rates:
+
+| Rate | On a $100 order | What earns it |
+|---|---|---|
+| 4% | $4.00 | All other items that are not excluded |
+| 2% | $2.00 | Ink & Toner; Tech |
+
+The names in the table are Rakuten's own. Its terms on the same page can leave an item out as well, and a rate can change within a day, so what the page shows when you activate is what counts.
+
 ## Rates seen on Rakuten's Staples page
 
 | Category on Rakuten's list | November 25, 2026 | December 7, 2026 |
@@ -77,6 +88,10 @@ The posting line says cash back is added to the Rakuten account "in a few days".
 - You order through Staples Business Advantage.
 - You are paying most of the order with Staples Rewards or a gift card.
 - You expect the 6% seen on November 25. The rate was 2% on December 7.
+
+## Does a first order at Staples count toward Rakuten's $50 bonus?
+
+**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed up to 4% at Staples on December 22, 2026: a $100 order earns at most $4.00 in cash back. What earns nothing does not count toward the bonus. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
 
 ## Quick answers
 

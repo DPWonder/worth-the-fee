@@ -97,6 +97,10 @@ CashbackMonitor, which compares portals, listed two offers for Pottery Barn in i
 - You planned to make a Pottery Barn order your qualifying purchase for a Rakuten joining bonus. It earns no cash back.
 - You would change stores only for 1.5% to 2.5% on furniture. Delivery charges can be larger than that.
 
+## Does a first order at Pottery Barn count toward Rakuten's $50 bonus?
+
+**No, not while Rakuten shows no cash back there.** Only orders that earn cash back count toward the $50 a new member has to spend within 90 days of joining, and Rakuten showed none at Pottery Barn on December 22, 2026. Other stores that paid on December 22, 2026: [Macy's](/rakuten-macys-cash-back-how-it-works/) (4%), [Kohl's](/rakuten-kohls-cash-back-how-it-works/) (2%) and [Target](/rakuten-target-cash-back-how-it-works/) (1%). One order there is enough if what you pay for items that earn cash back comes to $50 or more. Some things earn nothing there: at Target, groceries, electronics and toys. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
+
 ## Quick answers
 
 **Does Rakuten pay cash back at Pottery Barn?**

@@ -73,6 +73,10 @@ The Instacart sum assumes the full $60 is eligible groceries; fees, tax and tip 
 - You order groceries in the Instacart app. Rakuten's Instacart terms exclude app orders.
 - You are not planning to deliver for DoorDash. The $15 listing is for new drivers only.
 
+## Does a first order at DoorDash count toward Rakuten's $50 bonus?
+
+**No, not while Rakuten shows no cash back there.** Only orders that earn cash back count toward the $50 a new member has to spend within 90 days of joining, and Rakuten showed none at DoorDash on December 22, 2026. Other stores that paid on December 22, 2026: [Shipt](/rakuten-shipt-cash-back-how-it-works/) (up to 5%), [Grubhub](/rakuten-grubhub-cash-back-how-it-works/) (up to 4%) and [Instacart](/rakuten-instacart-cash-back-how-it-works/) (1%). One order there is enough if what you pay for items that earn cash back comes to $50 or more. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
+
 ## Quick answers
 
 **Does Rakuten pay cash back on DoorDash orders?**

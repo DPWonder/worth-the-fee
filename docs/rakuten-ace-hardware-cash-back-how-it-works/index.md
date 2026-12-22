@@ -11,6 +11,17 @@ Yes. On Saturday, December 19, 2026, Rakuten's Ace Hardware page showed up to 6%
 
 This page is information, not financial advice. Rates change daily, so check the store page on Rakuten on the day you buy. For this morning's headline rate at other stores, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
+## What earns the top Rakuten rate at Ace Hardware?
+
+Rakuten's headline for Ace Hardware, up to 6%, is one line of a longer list. Read December 22, 2026, its page for the store gave these rates:
+
+| Rate | On a $100 order | What earns it |
+|---|---|---|
+| 6% | $6.00 | All other items |
+| 3% | $3.00 | Snow Equipment |
+
+The names in the table are Rakuten's own. Its terms on the same page can leave an item out as well, and a rate can change within a day, so what the page shows when you activate is what counts.
+
 ## Rates seen on November 25, 2026
 
 | Category, as listed | Rate shown |
@@ -63,6 +74,10 @@ The page says cash back is added to the Rakuten account "in a few days". Payment
 - A large share of the bill is delivery or assembly.
 - You have a coupon from the store's emails that is not on Rakuten and saves more than the cash back.
 - You are waiting for the 6% to hold. It is a raised rate, and none is promised.
+
+## Does a first order at Ace Hardware count toward Rakuten's $50 bonus?
+
+**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed up to 6% at Ace Hardware on December 22, 2026: a $100 order earns at most $6.00 in cash back. What earns nothing does not count toward the bonus. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
 
 ## Quick answers
 

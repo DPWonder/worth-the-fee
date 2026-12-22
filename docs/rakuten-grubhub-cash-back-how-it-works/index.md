@@ -6,6 +6,17 @@ Publisher: Worth the Fee (independent; this page carries a disclosed referral li
 
 On December 22, 2026, Rakuten's page for Grubhub showed up to 4% cash back. Rakuten's terms on that page, read December 2, 2026, say gift cards, corporate account orders and stores powered by Instacart earn nothing. It showed the same headline rate on all 21 days we read it since Dec 2. BeFrugal's page for Grubhub showed no cash back the same morning.
 
+## What earns the top Rakuten rate at Grubhub?
+
+Rakuten's headline for Grubhub, up to 4%, is one line of a longer list. Read December 22, 2026, its page for the store gave these rates:
+
+| Rate | On a $100 order | What earns it |
+|---|---|---|
+| 4% | $4.00 | New Customers - First Purchase |
+| 1% | $1.00 | Existing Customers |
+
+The names in the table are Rakuten's own. Its terms on the same page can leave an item out as well, and a rate can change within a day, so what the page shows when you activate is what counts.
+
 ## Every reading of Grubhub
 
 | Day read | Headline rate |
@@ -39,6 +50,10 @@ Read 2026-12-02.
 - Gift cards earn nothing.
 - Orders placed with a self-service Grubhub Corporate Account earn nothing.
 - Orders from stores that are powered by Instacart earn nothing.
+
+## Does a first order at Grubhub count toward Rakuten's $50 bonus?
+
+**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed up to 4% at Grubhub on December 22, 2026: a $100 order earns at most $4.00 in cash back. Rakuten's terms for Grubhub, read December 2, 2026: gift cards, corporate account orders and stores powered by Instacart earn nothing. What earns nothing does not count toward the bonus. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
 
 ## Quick answers
 

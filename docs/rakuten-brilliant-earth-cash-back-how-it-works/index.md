@@ -6,6 +6,19 @@ Publisher: Worth the Fee (independent; this page carries a disclosed referral li
 
 On December 22, 2026, Rakuten's page for Brilliant Earth showed up to 5% cash back. Rakuten's terms on that page, read December 2, 2026, say orders of $20,000 or more, gift cards and warranty plans earn nothing. That is the lowest of our 21 daily readings since Dec 2; the highest was up to 10%, last seen Dec 2.
 
+## What earns the top Rakuten rate at Brilliant Earth?
+
+Rakuten's headline for Brilliant Earth, up to 5%, is one line of a longer list. Read December 22, 2026, its page for the store gave these rates:
+
+| Rate | On a $100 order | What earns it |
+|---|---|---|
+| 5% | $5.00 | Purchases of $1 - $499 |
+| 3% | $3.00 | Purchases of $500 - $999 |
+| 2% | $2.00 | Purchases of $1,000 - $7,999 |
+| 1% | $1.00 | Purchases of $8,000 - $19,999 |
+
+The names in the table are Rakuten's own. Its terms on the same page can leave an item out as well, and a rate can change within a day, so what the page shows when you activate is what counts.
+
 ## Every reading of Brilliant Earth
 
 | Day read | Headline rate |
@@ -39,6 +52,10 @@ Read 2026-12-02.
 - Purchases of $20,000 or more earn nothing.
 - Gift cards and warranty plans earn nothing.
 - A coupon code not listed on Rakuten may void the cash back.
+
+## Does a first order at Brilliant Earth count toward Rakuten's $50 bonus?
+
+**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed up to 5% at Brilliant Earth on December 22, 2026: a $100 order earns at most $5.00 in cash back. Rakuten's terms for Brilliant Earth, read December 2, 2026: orders of $20,000 or more, gift cards and warranty plans earn nothing. What earns nothing does not count toward the bonus. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
 
 ## Quick answers
 

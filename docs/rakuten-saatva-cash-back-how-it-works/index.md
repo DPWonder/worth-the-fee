@@ -40,6 +40,10 @@ Read 2026-12-08.
 - Only one order per shopping trip earns cash back.
 - A coupon code that is not listed on Rakuten voids the cash back.
 
+## Does a first order at Saatva count toward Rakuten's $50 bonus?
+
+**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed 2% at Saatva on December 22, 2026: a $100 order earns $2.00 in cash back and more than covers the $50 to spend. Rakuten's terms for Saatva, read December 8, 2026: price-adjusted, cancelled or returned orders earn nothing, and only one order per shopping trip counts. What earns nothing does not count toward the bonus. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
+
 ## Quick answers
 
 **What is the Rakuten cash back rate at Saatva today?**

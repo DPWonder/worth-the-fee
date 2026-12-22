@@ -67,6 +67,10 @@ These sums only help if the other store sells the same item at the same price, a
 - You planned to make a JCPenney order your qualifying purchase for a Rakuten joining bonus. A purchase has to earn cash back to count, and this one earns none.
 - You would switch stores only for the rate. The item, its price and the other store's exclusions decide whether that pays.
 
+## Does a first order at JCPenney count toward Rakuten's $50 bonus?
+
+**No, not while Rakuten shows no cash back there.** Only orders that earn cash back count toward the $50 a new member has to spend within 90 days of joining, and Rakuten showed none at JCPenney on December 22, 2026. Other stores that paid on December 22, 2026: [Macy's](/rakuten-macys-cash-back-how-it-works/) (4%), [Belk](/rakuten-belk-cash-back-how-it-works/) (2%) and [Kohl's](/rakuten-kohls-cash-back-how-it-works/) (2%). One order there is enough if what you pay for items that earn cash back comes to $50 or more. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
+
 ## Quick answers
 
 **Does Rakuten pay cash back at JCPenney?**

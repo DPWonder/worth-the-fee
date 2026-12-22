@@ -40,6 +40,10 @@ Read 2026-12-05.
 - Boating Centers products, Tracker Off Road, and Bass Pro resorts, hotels and restaurants earn nothing.
 - Business orders and orders for resale or commercial use earn nothing.
 
+## Does a first order at Bass Pro Shops count toward Rakuten's $50 bonus?
+
+**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed 3% at Bass Pro Shops on December 22, 2026: a $100 order earns $3.00 in cash back and more than covers the $50 to spend. Rakuten's terms for Bass Pro Shops, read December 5, 2026: gift cards, firearms and ammunition, boating centers, resorts and business orders earn nothing. Gift cards and the part of an order paid with rewards earn nothing. What earns nothing does not count toward the bonus. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
+
 ## Quick answers
 
 **What is the Rakuten cash back rate at Bass Pro Shops today?**

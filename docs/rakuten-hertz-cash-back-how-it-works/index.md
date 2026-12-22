@@ -85,6 +85,10 @@ TopCashback's Hertz page showed 5% on a completed rental on November 28, 2026. C
 - You hold Hertz status and would lose its perks by renting elsewhere for 2.5% or 3%.
 - You use a corporate or membership discount code. Several of the stores that pay say outside codes can void cash back.
 
+## Does a first order at Hertz count toward Rakuten's $50 bonus?
+
+**No, not while Rakuten shows no cash back there.** Only orders that earn cash back count toward the $50 a new member has to spend within 90 days of joining, and Rakuten showed none at Hertz on December 22, 2026. Other stores that paid on December 22, 2026: [Avis](/rakuten-avis-cash-back-how-it-works/) (5%), [Budget](/rakuten-budget-cash-back-how-it-works/) (5%) and [Sixt](/rakuten-sixt-cash-back-how-it-works/) (4%). One order there is enough if what you pay for items that earn cash back comes to $50 or more. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
+
 ## Quick answers
 
 **Does Rakuten pay cash back at Hertz?**

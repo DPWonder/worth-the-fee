@@ -11,6 +11,17 @@ Yes, but only for home internet and only for new subscribers. On Wednesday, Dece
 
 This page is information, not financial advice. Rates change daily, so check the store page on Rakuten on the day you buy. For this morning's headline rate at other stores, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
+## What earns the top Rakuten rate at AT&T?
+
+Rakuten's headline for AT&T, up to $110, is one line of a longer list. Read December 22, 2026, its page for the store gave these rates:
+
+| Rate | On a $100 order | What earns it |
+|---|---|---|
+| $110 | a flat amount | AIA; AT&T Fiber Internet |
+| $5 | a flat amount | AT&T Copper Internet |
+
+The names in the table are Rakuten's own. Its terms on the same page can leave an item out as well, and a rate can change within a day, so what the page shows when you activate is what counts.
+
 ## Amounts seen on November 25, 2026
 
 | Service, as listed | Cash back shown |

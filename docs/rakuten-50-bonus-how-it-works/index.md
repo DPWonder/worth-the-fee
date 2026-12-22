@@ -1,7 +1,7 @@
 # Rakuten sign-up bonus: how the welcome and referral bonuses work, what to spend, and what makes one fail
 
 Source: https://itsworththefee.com/rakuten-50-bonus-how-it-works/
-Facts checked: 2026-12-21
+Facts checked: 2026-12-22
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
 A new Rakuten member gets one sign-up bonus, not two: the referral bonus for joining through a member's link, or the welcome bonus for joining from Rakuten's own pages. As read on December 21, 2026, the same as on every day read since December 1, the referral offer was $50 after purchases that earn cash back totaling at least $50 within 90 days of signing up, and the welcome bonus asks for $25. Neither is paid for joining alone, and offers change.
@@ -13,11 +13,17 @@ All the routes to a Rakuten sign-up bonus this month ($50 by referral, $50 at ra
 | Orders started at Rakuten.com, the Rakuten app or the extension that earn cash back | Amazon.com orders, except music.amazon.com |
 | Several orders that total at least $50 within 90 days of joining | Orders returned, canceled or exchanged |
 | Orders the new member pays for | Orders someone else pays for |
-| Tax and shipping toward the $50: not confirmed | Orders that earn no cash back, such as a store showing none that day |
+| | Orders that earn no cash back, such as a store showing none that day |
 | | Most gift cards |
 | | Orders made after the 90 days |
 
+Not confirmed: whether tax and shipping count toward the $50. Items that come to $50 on their own avoid the question.
+
 Each row is explained on [what counts as a qualifying purchase for the bonus](/rakuten-bonus-qualifying-purchase-what-counts/).
+
+## Is one order enough, or does it take three?
+
+Through a member's link one order is enough, if the items in it that earn cash back come to $50 or more; smaller orders within the 90 days add up. Three orders of $25 or more, with the browser extension installed, are what a different Rakuten offer asks for, the one at rakuten.com/50. It also pays $50, and the two cannot be combined. Read December 22, 2026, both are [side by side here](/rakuten-50-extension-bonus-3-purchases/).
 
 This page is information, not financial advice. The referral offer shown runs from October 1 to December 31, 2026, and may be changed. See also [welcome bonus or referral bonus](/rakuten-welcome-bonus-vs-referral-bonus/), [how to sign up](/how-to-sign-up-for-rakuten/) and [is Rakuten free](/is-rakuten-free/).
 
@@ -35,7 +41,7 @@ This page is information, not financial advice. The referral offer shown runs fr
 
 Rakuten's pages show more than one amount on the same day; which one a given new member is offered is not confirmed. Rakuten's referral FAQ says the new member gets "the bonus that was available on day of sign up."
 
-The 10% version is a separate offer, the Boost Bonus, capped at $50.00 in total; the length of its period is not confirmed.
+The 10% version is a separate offer, the Boost Bonus, capped at $50.00 in total; it runs 7 days from joining, as Rakuten's home page read on December 22, 2026.
 
 ## The steps
 
@@ -59,20 +65,29 @@ See also [the sign-up bonus as Amex points](/rakuten-sign-up-bonus-as-amex-point
 
 A purchase made in the first week of December and confirmed in three weeks is paid on February 15, 2027; one confirmed in 14 weeks misses that date and is paid on May 15, 2027. More in [when Rakuten pays](/rakuten-when-do-you-get-paid/).
 
-## What a $50 purchase earns on December 1, 2026
+## What a first $50 order earns at 15 well-known stores this morning
 
-The $50 of purchases has to earn cash back, so the store matters. This site reads the headline rate on 170 Rakuten store pages every morning. On December 1, 2026, the morning after Cyber Monday, 144 of the 170 showed cash back and 26 showed none. The sums use that morning's headline rates on a $50 order before tax and shipping.
+The $50 of purchases has to earn cash back, so the store matters. The sums use the headline rates read this morning on Rakuten's store pages, on a $50 order before tax and shipping. An order at a store that shows none does not count toward the bonus.
 
-| Store | Rate read December 1 | Cash back on $50 | Counts toward the $50? |
+| Where | Rate read December 22 | Cash back on $50 | With the $50 for a new member |
 |---|---|---|---|
-| Kate Spade | 20% | $10.00 | Yes |
-| Under Armour | 15% | $7.50 | Yes |
-| Macy's, Nike, Ulta | 10% | $5.00 | Yes |
-| Kohl's | 2% | $1.00 | Yes |
-| Target, eBay | 1% | $0.50 | Yes, in the categories that earn |
-| Home Depot, Walmart, Wayfair, Nordstrom, Costco | No cash back | $0.00 | No |
+| Macy's | 4% | $2 | $52 |
+| Kate Spade | 2% | $1 | $51 |
+| Kohl's | 2% | $1 | $51 |
+| Nike | 2% | $1 | $51 |
+| Old Navy | 2% | $1 | $51 |
+| Sephora | 2% | $1 | $51 |
+| Ulta | 2% | $1 | $51 |
+| Under Armour | 2% | $1 | $51 |
+| Target | 1% | $0.50 | $50.50 |
+| eBay | 1% | $0.50 | $50.50 |
+| Costco | none | $0 | no bonus: nothing earned |
+| Home Depot | none | $0 | no bonus: nothing earned |
+| Nordstrom | none | $0 | no bonus: nothing earned |
+| Walmart | none | $0 | no bonus: nothing earned |
+| Wayfair | none | $0 | no bonus: nothing earned |
 
-A headline rate is the store's highest; some categories earn less or nothing. Rates fell at 84 of the 170 stores between Cyber Monday and December 1; see [which stores kept their Cyber Monday rate](/rakuten-rates-after-cyber-monday-2026/) and [the stores at their highest rate today](/rakuten-stores-at-highest-rate-today/).
+A headline rate is the store's highest; some categories earn less or nothing, and rates change within days. Every store read this morning is on [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/), and [the stores at their highest rate today](/rakuten-stores-at-highest-rate-today/) shows which ones stand above their usual.
 
 A member who joins on December 1, 2026 has until about March 1, 2027 to reach the $50; one who joins on the offer's last day, December 31, 2026, has until about March 31, 2027.
 

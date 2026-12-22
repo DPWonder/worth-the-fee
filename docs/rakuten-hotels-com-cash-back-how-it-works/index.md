@@ -13,6 +13,17 @@ Yes. On Tuesday, December 15, 2026, Rakuten's Hotels.com page showed up to 3% ca
 
 This page is information, not financial advice. Rates change daily, so check the store page on Rakuten on the day you buy. For this morning's headline rate at other stores, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
+## What earns the top Rakuten rate at Hotels.com?
+
+Rakuten's headline for Hotels.com, up to 3%, is one line of a longer list. Read December 22, 2026, its page for the store gave these rates:
+
+| Rate | On a $100 order | What earns it |
+|---|---|---|
+| 3% | $3.00 | Hotel Bookings |
+| 1% | $1.00 | Cars |
+
+The names in the table are Rakuten's own. Its terms on the same page can leave an item out as well, and a rate can change within a day, so what the page shows when you activate is what counts.
+
 ## Rates seen on November 25, 2026
 
 | Booking type | Rate shown |
@@ -67,6 +78,10 @@ The page says cash back is added to the Rakuten account within 3 months after tr
 - You may cancel. A canceled stay earns nothing.
 - You are located outside the United States and Canada.
 - You need the money soon. It can take up to 3 months after the stay to be added.
+
+## Does a first order at Hotels.com count toward Rakuten's $50 bonus?
+
+**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed up to 3% at Hotels.com on December 22, 2026: a $100 order earns at most $3.00 in cash back. Rakuten's terms for Hotels.com, read December 11, 2026: using any coupon code, airfare, travel agent bookings and gift cards earn nothing. Airfare, bookings made through a travel agent, and buying or redeeming gift cards earn nothing. What earns nothing does not count toward the bonus. Rakuten's help page gives 45 to 120 days after the booking for travel to be confirmed, and the terms do not say whether one confirmed after the 90 days still counts. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
 
 ## Quick answers
 

@@ -11,13 +11,25 @@ Yes. On Monday, December 14, 2026, Rakuten's Samsung page showed up to 3% cash b
 
 This page is information, not financial advice. Rates change daily, so check the store page on Rakuten on the day you buy. For this morning's headline rate here and at other stores, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
+## What earns the top Rakuten rate at Samsung?
+
+Rakuten's headline for Samsung, up to 3%, is one line of a longer list. Read December 22, 2026, its page for the store gave these rates:
+
+| Rate | On a $100 order | What earns it |
+|---|---|---|
+| 3% | $3.00 | Home Appliances |
+| 2% | $2.00 | All other items that are not excluded; Mobile Phones; Monitors; Tablets & Laptops; Wearables (Watches & Rings) |
+| 1% | $1.00 | Home Electronics (TVs) |
+
+The names in the table are Rakuten's own. Its terms on the same page can leave an item out as well, and a rate can change within a day, so what the page shows when you activate is what counts.
+
 ## The rate, and how it moves
 
 | Date checked | Rate shown | Rakuten's "was" label |
 |---|---|---|
 | November 21, 2026 | 2% | None shown |
 
-No "was" label appeared, so 2% was the store's usual rate that day, not a raised one. The page lists these categories, all at 2%:
+No "was" label appeared, so 2% was the store's usual rate that day, not a raised one. On November 21 the page listed these categories, all at 2%:
 
 - Mobile phones
 - Tablets and laptops
@@ -60,11 +72,11 @@ The terms add that ineligible orders may be canceled. They do not define "memory
 
 ## What it comes to
 
-| Purchase | Price | Trade-in credit | Amount that counts | Cash back at 2% |
+| Purchase | Price | Trade-in credit | Amount that counts | Cash back at the rates of December 22, 2026 |
 |---|---|---|---|---|
-| Phone, no trade-in | $1,300 | $0 | $1,300 | $26.00 |
-| Same phone with trade-in | $1,300 | $500 | $800 | $16.00 |
-| TV | $1,000 | $0 | $1,000 | $20.00 |
+| Phone, no trade-in | $1,300 | $0 | $1,300 | $26.00 (2%) |
+| Same phone with trade-in | $1,300 | $500 | $800 | $16.00 (2%) |
+| TV | $1,000 | $0 | $1,000 | $10.00 (1%) |
 | Employee Perks order | Any | n/a | $0 | $0 |
 
 The prices and the trade-in credit are examples, not Samsung's figures. Taxes and shipping do not count.
@@ -88,6 +100,10 @@ The Samsung page says cash back is added to a Rakuten account within one week. I
 - You buy for a business or to resell.
 
 On December 7, 2026, Samsung TVs earned 1% on Samsung's own store against 10% for LG TVs at LG's store: [what a TV earns on Rakuten, store by store](/rakuten-cash-back-on-tvs-best-buy-lg-samsung/).
+
+## Does a first order at Samsung count toward Rakuten's $50 bonus?
+
+**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed up to 3% at Samsung on December 22, 2026: a $100 order earns at most $3.00 in cash back. Rakuten's terms for Samsung, read December 2, 2026: memory, Samsung Care+, gift cards and 5 or more of one item earn nothing, and only the US site earns. Only Samsung's US site earns, and only on the amount paid after trade-in credit or Samsung Rewards. What earns nothing does not count toward the bonus. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
 
 ## Quick answers
 

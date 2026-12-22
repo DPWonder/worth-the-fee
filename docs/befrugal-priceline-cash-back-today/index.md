@@ -6,6 +6,19 @@ Publisher: Worth the Fee (independent; this page carries a disclosed referral li
 
 On December 22, 2026, BeFrugal's Priceline page showed a headline rate of up to 11%; Rakuten's showed up to 8% the same morning. An "up to" rate is a ceiling: it applies to some items or categories only, and most earn less.
 
+## What earns the top BeFrugal rate at Priceline?
+
+BeFrugal's headline for Priceline, up to 11%, is one line of a longer list. Read December 22, 2026, its page for the store gave these rates:
+
+| Rate | On a $100 order | What earns it |
+|---|---|---|
+| 11% | $11.00 | Hotel; Rental Car |
+| 7.33% | $7.33 | Flight Express Deal |
+| 5.5% | $5.50 | Cruise |
+| $7.33 | a flat amount | Flights (per order) |
+
+The names in the table are BeFrugal's own. Its terms on the same page can leave an item out as well, and a rate can change within a day, so what the page shows when you activate is what counts.
+
 ## BeFrugal and Rakuten at Priceline on December 22, 2026
 
 | Site | Rate on Dec 22 | Rate on Dec 21 |

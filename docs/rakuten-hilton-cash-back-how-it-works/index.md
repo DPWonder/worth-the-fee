@@ -66,6 +66,10 @@ Rakuten members with an eligible American Express card can take Membership Rewar
 - You want Hilton Honors points and elite credit and are thinking of a travel agency listing for the higher rate. Read the chain's rules on third-party bookings first.
 - You are counting on the rate coming back by a certain date. Nothing on the page says it will.
 
+## Does a first order at Hilton count toward Rakuten's $50 bonus?
+
+**No, not while Rakuten shows no cash back there.** Only orders that earn cash back count toward the $50 a new member has to spend within 90 days of joining, and Rakuten showed none at Hilton on December 22, 2026. Other stores that paid on December 22, 2026: [IHG](/rakuten-ihg-cash-back-how-it-works/) (up to 5%), [Hotels.com](/rakuten-hotels-com-cash-back-how-it-works/) (up to 3%) and [Marriott](/rakuten-marriott-cash-back-how-it-works/) (3%). One order there is enough if what you pay for items that earn cash back comes to $50 or more. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
+
 ## Quick answers
 
 **Does Rakuten pay cash back at Hilton?**

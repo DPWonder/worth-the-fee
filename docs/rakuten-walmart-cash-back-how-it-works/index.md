@@ -99,6 +99,10 @@ Online purchases typically take 3 to 14 weeks to be confirmed, then are paid on 
 
 Shopping for a TV? Walmart showed no cash back on December 7, 2026; [these stores paid 1% to 10% on a TV that day](/rakuten-cash-back-on-tvs-best-buy-lg-samsung/).
 
+## Does a first order at Walmart count toward Rakuten's $50 bonus?
+
+**No, not even on a day when Rakuten pays there.** Rakuten's Walmart terms, read November 24, 2026, said that Walmart orders do not count toward the referral bonus or the welcome bonus. Other stores that paid on December 22, 2026: [Kohl's](/rakuten-kohls-cash-back-how-it-works/) (2%), [Sam's Club](/rakuten-sams-club-cash-back-how-it-works/) (1%) and [Target](/rakuten-target-cash-back-how-it-works/) (1%). One order there is enough if what you pay for items that earn cash back comes to $50 or more. Some things earn nothing there: at Sam's Club, groceries, household essentials and cell phones; at Target, groceries, electronics and toys. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
+
 ## Quick answers
 
 **Does Rakuten pay a percentage at Walmart?**

@@ -11,6 +11,17 @@ Yes. On Wednesday, December 16, 2026, Rakuten showed Dick's Sporting Goods at up
 
 This page is information, not financial advice. Rates change daily, so check the store page on Rakuten on the day you buy. For this morning's headline rate here and at other stores, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
+## What earns the top Rakuten rate at Dick's Sporting Goods?
+
+Rakuten's headline for Dick's Sporting Goods, up to 2%, is one line of a longer list. Read December 22, 2026, its page for the store gave these rates:
+
+| Rate | On a $100 order | What earns it |
+|---|---|---|
+| 2% | $2.00 | Dick's Sporting Goods Purchase |
+| $20 | a flat amount | ScoreCard+ Membership Enrollment |
+
+The names in the table are Rakuten's own. Its terms on the same page can leave an item out as well, and a rate can change within a day, so what the page shows when you activate is what counts.
+
 ## The rate, and how it moves
 
 | Date checked | Rate shown | Rakuten's "was" label |
@@ -72,6 +83,10 @@ The page says cash back is added to the Rakuten account the same day, as pending
 - You order 15 or more of one item for a team or league.
 - You have a coupon code from somewhere other than Rakuten that is worth more than the cash back.
 - You buy in the store rather than online.
+
+## Does a first order at Dick's Sporting Goods count toward Rakuten's $50 bonus?
+
+**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed up to 2% at Dick's Sporting Goods on December 22, 2026: a $100 order earns at most $2.00 in cash back. Rakuten's terms for Dick's Sporting Goods, read December 9, 2026: gift cards, warranties, services and Huckberry or Yeezy items earn nothing, and neither do 15 or more of one item. What earns nothing does not count toward the bonus. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
 
 ## Quick answers
 

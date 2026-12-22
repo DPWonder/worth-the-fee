@@ -6,6 +6,23 @@ Publisher: Worth the Fee (independent; this page carries a disclosed referral li
 
 On December 22, 2026, BeFrugal's Best Buy page showed a headline rate of up to 15%; Rakuten's showed up to 9% the same morning. An "up to" rate is a ceiling: it applies to some items or categories only, and most earn less.
 
+## What earns the top BeFrugal rate at Best Buy?
+
+BeFrugal's headline for Best Buy, up to 15%, is one line of a longer list. Read December 22, 2026, its page for the store gave these rates:
+
+| Rate | On a $100 order | What earns it |
+|---|---|---|
+| 15% | $15.00 | ASUS Snapdragon laptops (nine, listed by SKU, the store's item number); Sonos Headphones; Sony Sound Bars |
+| 12% | $12.00 | Amazon Tablets; Backbone Handheld Gaming; Blink Home Security & Monitoring; TCL Monitors |
+| 10% | $10.00 | JLab Headphones |
+| 8% | $8.00 | Dyson Small Appliances, Health, Wellness & Personal Care; Lenovo Tablets; Logitech PC Gaming Accessories; Logitech Video Games |
+| 6% | $6.00 | Acer Mini PCs; HP Printers; reMarkable Tablets |
+| 4% | $4.00 | Corsair Home Computing Accessories; HP Gaming Laptops; HP Mini PCs; Lenovo Mini PCs; LG Major Appliances; Midea Major Appliances; Nikon Cameras, Camcorders & Drones; Norelco Appliances; Philips Appliances; Polaroid Cameras, Camcorders & Drones; Ring Home Security & Monitoring; Shark / Ninja Brand Small Appliances, Health, Wellness & Personal Care; Sonicare Appliances |
+| 2% | $2.00 | Dell Laptops; LG Laptops; Roku Flat-Screen TVs |
+| 1% | $1.00 | All other items (exclusions apply) |
+
+The names in the table are BeFrugal's own. Its terms also name laptops in general, desktops, game consoles, Apple products, gift cards and refurbished goods as earning nothing there, so a laptop's rate is not confirmed until the cash back posts. A rate can change within a day, so what the page shows when you activate is what counts.
+
 ## BeFrugal and Rakuten at Best Buy on December 22, 2026
 
 | Site | Rate on Dec 22 | Rate on Dec 21 |

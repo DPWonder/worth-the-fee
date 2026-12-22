@@ -118,6 +118,10 @@ Rakuten's in-store cash back works only at stores that show an in-store offer on
 
 Joining costs nothing; the one fee in the terms is covered in [is Rakuten free](/is-rakuten-free/). The joining bonus needs $50 of qualifying purchases within 90 days, and a Finish Line order that is not on the excluded list counts toward it; see [how the Rakuten bonus works](/rakuten-50-bonus-how-it-works/) and [what counts toward the bonus](/rakuten-bonus-qualifying-purchase-what-counts/). A pair of Jordans would not count, because it earns no cash back.
 
+## Does a first order at Finish Line count toward Rakuten's $50 bonus?
+
+**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed 8% at Finish Line on December 22, 2026: a $100 order earns $8.00 in cash back and more than covers the $50 to spend. Rakuten's terms for Finish Line, read December 2, 2026: Jordans, Dunks, white Air Force 1s, select launches and app orders earn nothing. Status Exclusive Access purchases, gift cards and the part paid with Status points earn nothing. What earns nothing does not count toward the bonus. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
+
 ## Quick answers
 
 **What rate does Rakuten pay at Finish Line?**

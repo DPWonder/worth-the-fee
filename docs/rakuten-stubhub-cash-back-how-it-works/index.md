@@ -81,6 +81,10 @@ Card rewards are separate and come on top; see [stacking with card rewards](/rak
 - The event is many months away and you want the money soon.
 - You tend to finish the purchase in another tab or app. Tracking is tied to the tab Rakuten opened.
 
+## Does a first order at StubHub count toward Rakuten's $50 bonus?
+
+**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed 5% at StubHub on December 22, 2026: a $100 order earns $5.00 in cash back and more than covers the $50 to spend. Rakuten's terms for StubHub, read December 2, 2026: gift cards and ticket broker orders earn nothing, and cash back is added after the event. What earns nothing does not count toward the bonus. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
+
 ## Quick answers
 
 **What rate does Rakuten pay at StubHub?**

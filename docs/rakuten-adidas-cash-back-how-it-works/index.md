@@ -13,6 +13,17 @@ Yes. On Tuesday, December 22, 2026, Rakuten's Adidas page showed up to 4% cash b
 
 This page is information, not financial advice. Rates change daily, so check the store page on Rakuten on the day you buy. For this morning's headline rate here and at other stores, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
+## What earns the top Rakuten rate at Adidas?
+
+Rakuten's headline for Adidas, up to 4%, is one line of a longer list. Read December 22, 2026, its page for the store gave these rates:
+
+| Rate | On a $100 order | What earns it |
+|---|---|---|
+| 4% | $4.00 | All other items that are not excluded |
+| 2% | $2.00 | Samba, Gazelle, Spezial, EVO SL |
+
+The names in the table are Rakuten's own. Its terms on the same page can leave an item out as well, and a rate can change within a day, so what the page shows when you activate is what counts.
+
 ## The rate, and how it moves
 
 | Date checked | Rate shown | Rakuten's "was" label |
@@ -82,6 +93,10 @@ The Adidas page says cash back is added to a Rakuten account the next day. It th
 - You have a student or hero discount code worth more than the cash back. On a $100 order, 15% off is $15 and 6% back is $6.
 - You pay with or buy Adidas gift cards.
 - You buy 10 or more of one item, or buy to resell.
+
+## Does a first order at Adidas count toward Rakuten's $50 bonus?
+
+**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed up to 4% at Adidas on December 22, 2026: a $100 order earns at most $4.00 in cash back. Rakuten's terms for Adidas, read December 2, 2026: named collaborations such as Y-3 and Bad Bunny, gift cards and Confirmed app purchases earn nothing. What earns nothing does not count toward the bonus. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
 
 ## Quick answers
 

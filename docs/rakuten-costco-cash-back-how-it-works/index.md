@@ -86,6 +86,10 @@ Rakuten lists Sam's Club with cash back, with its own tiers and a long exclusion
 - Members who mostly buy gasoline, tobacco or Shop Cards. Those do not count toward the 2% Reward.
 - Anyone who would carry a balance on a card. Interest costs more than 2%.
 
+## Does a first order at Costco count toward Rakuten's $50 bonus?
+
+**No, not while Rakuten shows no cash back there.** Only orders that earn cash back count toward the $50 a new member has to spend within 90 days of joining, and Rakuten showed none at Costco on December 22, 2026. Other stores that paid on December 22, 2026: [Kohl's](/rakuten-kohls-cash-back-how-it-works/) (2%), [Sam's Club](/rakuten-sams-club-cash-back-how-it-works/) (1%) and [Target](/rakuten-target-cash-back-how-it-works/) (1%). One order there is enough if what you pay for items that earn cash back comes to $50 or more. Some things earn nothing there: at Sam's Club, groceries, household essentials and cell phones; at Target, groceries, electronics and toys. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
+
 ## Quick answers
 
 **Does Rakuten give cash back at Costco?**

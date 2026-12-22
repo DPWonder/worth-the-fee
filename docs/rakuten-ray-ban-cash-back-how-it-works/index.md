@@ -11,6 +11,17 @@ Yes. On Tuesday, December 22, 2026, Rakuten's Ray-Ban page showed up to 4% cash 
 
 This page is information, not financial advice. Rates change daily, so check the store page on Rakuten on the day you buy. For this morning's headline rate at other stores, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
+## What earns the top Rakuten rate at Ray-Ban?
+
+Rakuten's headline for Ray-Ban, up to 4%, is one line of a longer list. Read December 22, 2026, its page for the store gave these rates:
+
+| Rate | On a $100 order | What earns it |
+|---|---|---|
+| 4% | $4.00 | All other items that are not excluded |
+| 2% | $2.00 | Meta Glasses |
+
+The names in the table are Rakuten's own. Its terms on the same page can leave an item out as well, and a rate can change within a day, so what the page shows when you activate is what counts.
+
 ## Rates seen on November 25, 2026
 
 | Category on Rakuten's list | Rate |
@@ -62,11 +73,15 @@ The posting line says cash back is added to the Rakuten account "tomorrow". Paym
 
 ## Who should skip it
 
-- You are buying Meta glasses and expected the headline rate. They earn 4%.
+- You are buying Meta glasses and expected the headline rate. They earned 2% on December 22, 2026.
 - You are buying a gift card.
 - You have a referral or email code that is not on Rakuten and it saves more than the cash back.
 - Most of the order is paid by vision insurance. How that part is treated is not confirmed.
 - You are counting on 12% for a later date. The usual rate shown is 4%.
+
+## Does a first order at Ray-Ban count toward Rakuten's $50 bonus?
+
+**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed up to 4% at Ray-Ban on December 22, 2026: a $100 order earns at most $4.00 in cash back. What earns nothing does not count toward the bonus. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
 
 ## Quick answers
 
@@ -74,7 +89,7 @@ The posting line says cash back is added to the Rakuten account "tomorrow". Paym
 Up to 4% on December 22, 2026, down from up to 12% on December 21. Up to 12% on December 19, 2026, up from up to 8% on December 18. Up to 8% on December 15, 2026, down from up to 10% on December 14. Up to 10% on December 14, 2026, down from up to 12% on December 11 to 13. It was up to 12% on November 25, with a "was 4%" label. Rates change daily.
 
 **Do Ray-Ban Meta glasses earn the top rate?**
-No. Meta glasses were listed at 4%. All other non-excluded items were at 12%.
+No. On December 22, 2026 Meta glasses were listed at 2% and all other items that are not excluded at 4%. On November 25 it was 4% and 12%.
 
 **Do prescription lenses earn cash back?**
 The terms exclude only gift cards. Prescription lenses are not named as excluded.

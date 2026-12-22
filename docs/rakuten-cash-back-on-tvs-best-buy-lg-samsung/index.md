@@ -1,68 +1,67 @@
 # Does a TV earn Rakuten cash back? Best Buy, LG, Samsung, Sony, Sam's Club, Target and Walmart compared
 
 Source: https://itsworththefee.com/rakuten-cash-back-on-tvs-best-buy-lg-samsung/
-Facts checked: 2026-12-07
+Facts checked: 2026-12-22
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-Yes, at most of the big TV stores, but the rate on a TV is often not the store's headline rate. On the morning of Monday, December 7, 2026, Rakuten showed 10% at LG's own store (up from 5% the day before) and 10% at Sam's Club, while Best Buy's "up to 6%" paid only 2% on LG, TCL, Roku and select TVs, 1.5% on Sony TVs and 1% on Samsung and Hisense TVs. Samsung's own store paid 1% on TVs. Target, Walmart and Costco paid nothing on a TV through Rakuten that day.
-
-Headline rates in the reading of December 22, 2026: Best Buy up to 9% (up to 6% on December 7), Samsung up to 3% (up to 2% on December 7), Sony 2%, Sam's Club 1% (10% on December 7), Target 1%, Walmart none. The rest of this page is as checked on December 7, 2026.
+Yes, at most of the big TV stores, but the rate on a TV is often not the store's headline rate. On the morning of December 22, 2026, Rakuten showed 10% at LG's own store and 1% at Sam's Club, while Best Buy's headline of up to 9% stood for 2% on LG TVs, 1.5% on Sony TVs and 1% on Samsung TVs. Samsung's own store listed 1% for TVs. Target's terms leave home electronics out, and Walmart and Costco showed no cash back.
 
 This page is information, not financial advice. Rates and terms change, often from one day to the next, so the store's Rakuten page on the day you buy is the one that counts. Every tracked store's reading for today is on [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
-## The readings, store by store
+## Where a $1,000 TV earns the most this morning
 
-This site reads each store's Rakuten page once a morning, signed out. The TV rate is the one Rakuten lists for TVs on that store's page (Best Buy and Samsung split their rate by category); the conditions are from each store's own Rakuten exclusions, put in plain words.
-
-| Store | Headline rate, Mon Dec 7 | What a TV earns | TV conditions in the store's Rakuten terms |
-|---|---|---|---|
-| LG (lg.com) | 10% (was 5%) | 10% on LG TVs | LG-brand products only; soundbars, projectors and other brands earn nothing; US site only |
-| Sam's Club | 10% | 10% (TVs are not in the exclusions) | New memberships, renewals, gift cards, cell phones, iPads and Scan & Go earn nothing; the part paid with Sam's Cash or a gift card earns nothing |
-| Best Buy | Up to 6% | 2% LG, TCL, Roku-brand and "Select TVs"; 1.5% Sony TVs; 1% Samsung, Hisense and the "TV & Home Theater" category | Only listed categories earn; Magnolia Home Theater, installation, delivery and Geek Squad earn nothing; flat-screen TVs from third-party sellers earn nothing |
-| Sony (electronics.sony.com) | 2% | 2% | US site only; PlayStation orders and eGift cards earn nothing |
-| Abt | 2% | 2% (TVs are not in the exclusions) | Computers, Apple products, consoles, in-store orders, warranties and recycling fees earn nothing |
-| P.C. Richard & Son | 2% (was 6% on Dec 5 and 6) | 2% (TVs are not in the exclusions) | Warranties, service contracts, recycling fees, Apple products, tablets and consoles earn nothing |
-| Samsung (samsung.com) | Up to 2% | 1% on "Home Electronics (TVs)" | Only the US site; only the part paid after trade-in credit or Samsung Rewards; 5 or more of one item earns nothing; Samsung Care+ and installation earn nothing |
-| Newegg | 1% | 1% | Gift cards and some coupon-code prefixes earn nothing |
-| Target | 1% | $0 | "Home Electronics" is on Target's excluded list |
-| Walmart | No cash back | $0 | Rakuten showed no cash back at all |
-| Costco | No cash back | $0 | Rakuten showed no cash back at all |
-
-Two of these numbers moved in the last week: LG read 10% from December 2 to 4, 5% on December 5 and 6, and 10% again on December 7; Samsung read "up to 6%" every morning from November 28 to December 6 and "up to 2%" on December 7.
-
-## How the rate moved this past week
-
-| Store | Dec 2 | Dec 3 | Dec 4 | Dec 5 | Dec 6 | Dec 7 |
-|---|---|---|---|---|---|---|
-| LG | 10% | 10% | 10% | 5% | 5% | 10% |
-| Sam's Club | Up to 8% | Up to 8% | 2% | 1% | 1% | 10% |
-| Best Buy (headline) | Up to 6% | Up to 6% | Up to 6% | Up to 6% | Up to 6% | Up to 6% |
-| Samsung (headline) | Up to 6% | Up to 6% | Up to 6% | Up to 6% | Up to 6% | Up to 2% |
-| Sony | 2% | 2% | 2% | 2% | 2% | 2% |
-| Abt | not read | 2% | 2% | 2% | 2% | 2% |
-| P.C. Richard & Son | not read | 2% | 2% | 6% | 6% | 2% |
-| Newegg | 1% | 1% | 1% | 1% | 1% | 1% |
-| Target | 1% | 1% | 1% | 1% | 1% | 1% |
-
-These are headline rates from the store's Rakuten page title. Best Buy's and Samsung's TV tiers were read only on December 7, so their TV rate on earlier days is not confirmed here. Sam's Club went from 1% to 10% in a day, and P.C. Richard & Son from 2% to 6% and back within three days: a TV bought a day early or late can earn several times more or less.
-
-## What that is in dollars on a $1,000 TV
-
-Rakuten pays on the price after discounts, before tax, shipping and installation. The $1,000 price is an example, not a quote from any store.
-
-| Where | Rate on the TV, Dec 7 | Cash back on $1,000 |
+| At the rates of December 22 | A new Rakuten member gets | A new BeFrugal member gets |
 |---|---|---|
-| LG.com, LG TV | 10% | $100 |
-| Sam's Club | 10% | $100 |
-| Best Buy, LG, TCL or Roku TV | 2% | $20 |
-| Sony, Abt or P.C. Richard & Son | 2% | $20 |
-| Best Buy, Sony TV | 1.5% | $15 |
-| Best Buy, Samsung or Hisense TV | 1% | $10 |
-| Samsung.com, Samsung TV | 1% | $10 |
-| Newegg | 1% | $10 |
-| Target, Walmart or Costco | 0% | $0 |
+| LG.com, an LG TV | $150 (at 10%) | $120 (at 11%) |
+| Sony's own store | $70 (at 2%) | $90 (at 8%) |
+| Samsung.com, a Samsung TV | $60 (at 1%) | $80 (at 7%) |
+| Abt | $70 (at 2%) | not known |
+| Best Buy, a Roku TV | $70 (at 2%) | $30 (at 2%) |
+| Best Buy, an LG TV | $70 (at 2%) | $20 (at 1%) |
+| Newegg | $60 (at 1%) | $70 (at 6%) |
+| P.C. Richard & Son | $70 (at 2%) | not known |
+| Best Buy, a Sony TV | $65 (at 1.5%) | $20 (at 1%) |
+| Best Buy, a Hisense TV | $60 (at 1%) | $20 (at 1%) |
+| Best Buy, a Samsung TV | $60 (at 1%) | $20 (at 1%) |
+| Sam's Club | $60 (at 1%) | $30 (at 2%) |
+| Costco | $0 (no cash back) | $0 (no cash back) |
+| Walmart | $0 (no cash back) | depends on the item (up to 18%) |
 
-The same LG TV can earn $100 at LG's own store and $20 at Best Buy on the same morning, so the store you buy from matters more than the TV. The price can differ between stores too, so compare the price after cash back, not the rate alone. On this example, LG.com pays $80 more cash back than Best Buy, so Best Buy comes out ahead only if its price is more than $80 lower.
+The $1,000 is an example, not a quote from any store, and it is the price after discounts, before tax, shipping and installation. "A new member gets" is the cash back on that price plus the sign-up bonus of somebody who joins through a member's link: $50 on Rakuten, where one order of $50 or more that earns cash back is enough, and $10 on BeFrugal once $10 of cash back is earned. Already a member? Take the bonus off. An order earns on one site only, the one you opened the store from. BeFrugal's figure is its headline for the store or, at Best Buy, its line for the item, and its list of what earns nothing was read for Best Buy only. See [what counts toward the Rakuten bonus](/rakuten-bonus-qualifying-purchase-what-counts/).
+
+## How far each store's rate has moved
+
+| Store | December 22 | Lowest read | Highest read | Mornings at the highest | Last seen there |
+|---|---|---|---|---|---|
+| LG | 10% | 5% | 15% | 3 of 21 | December 21 |
+| Sam's Club | 1% | 1% | 15% | 1 of 29 | November 30 |
+| Best Buy | up to 9% | 6% | 9% | 7 of 29 | December 22 |
+| Samsung | up to 3% | 2% | 6% | 13 of 29 | December 6 |
+| Sony | 2% | 2% | 2% | 21 of 21 | December 22 |
+| Abt | 2% | 2% | 2% | 20 of 20 | December 22 |
+| P.C. Richard & Son | 2% | 2% | 6% | 2 of 20 | December 6 |
+| Newegg | 1% | 1% | 1% | 29 of 29 | December 22 |
+| Target | 1% | 1% | 1% | 29 of 29 | December 22 |
+
+These are Rakuten's headline rates, read once a morning while signed out. Between December 2 and 22, 2026 LG's own store stood at 5%, at 10% and at 15%, so the day you buy can double or halve what a TV earns.
+
+## What each store's Rakuten terms say about a TV
+
+The terms were read on December 7, 2026, and are put in plain words. Best Buy and Samsung split their rate by kind of item; the lines for TVs are in the first table.
+
+| Store | TV conditions in the store's Rakuten terms |
+|---|---|
+| LG (lg.com) | LG-brand products only; soundbars, projectors and other brands earn nothing; US site only |
+| Sam's Club | New memberships, renewals, gift cards, cell phones, iPads and Scan & Go earn nothing; the part paid with Sam's Cash or a gift card earns nothing |
+| Best Buy | Only listed categories earn; Magnolia Home Theater, installation, delivery and Geek Squad earn nothing; flat-screen TVs from third-party sellers earn nothing |
+| Sony (electronics.sony.com) | US site only; PlayStation orders and eGift cards earn nothing |
+| Abt | Computers, Apple products, consoles, in-store orders, warranties and recycling fees earn nothing |
+| P.C. Richard & Son | Warranties, service contracts, recycling fees, Apple products, tablets and consoles earn nothing |
+| Samsung (samsung.com) | Only the US site; only the part paid after trade-in credit or Samsung Rewards; 5 or more of one item earns nothing; Samsung Care+ and installation earn nothing |
+| Newegg | Gift cards and some coupon-code prefixes earn nothing |
+| Target | "Home Electronics" is on Target's excluded list |
+
+The same LG TV earned $100 per $1,000 at LG's own store and $20 at Best Buy on December 7 and again on December 22, 2026, so the store matters more than the TV. The price can differ between stores too: compare the price after cash back, not the rate alone.
 
 ## Things that shrink the cash back
 
@@ -79,7 +78,7 @@ Cash back first shows as pending, then is paid with Rakuten's quarterly payment 
 
 ## Who should skip it
 
-- You are buying at Target, Walmart or Costco. Rakuten paid $0 on a TV there on December 7.
+- You are buying at Target, Walmart or Costco. Rakuten paid $0 on a TV there on December 7 and December 22, 2026.
 - The only store with your TV in stock is a third-party seller on Best Buy's site.
 - Most of the price will be covered by trade-in credit or store rewards; the part that earns may be small.
 - You would pay more for the TV at a higher-rate store than the extra cash back is worth.
@@ -88,20 +87,20 @@ Cash back first shows as pending, then is paid with Rakuten's quarterly payment 
 
 A new member can also earn a sign-up bonus on a first purchase, and a TV usually clears the spending it asks for. What the bonus is, what counts toward it and how long it takes are on [the Rakuten referral link page](/rakuten-referral-link-december-2026/) and [what counts toward the Rakuten bonus](/rakuten-bonus-qualifying-purchase-what-counts/). Other big purchases, read the same way: [PS5, Switch and Xbox](/rakuten-cash-back-on-ps5-switch-xbox-consoles/), [laptops at Dell, HP and Lenovo](/rakuten-laptop-cash-back-dell-hp-lenovo/), [AirPods, iPad and Apple gifts](/rakuten-cash-back-on-airpods-ipad-apple-gifts/), [Dyson](/rakuten-dyson-cash-back-how-it-works/), [a mattress at Nectar, Sleep Number or Casper](/rakuten-mattress-cash-back-nectar-casper-sleep-number/) (read December 8, 2026). Store by store: [Best Buy](/rakuten-best-buy-cash-back-how-it-works/), [Samsung](/rakuten-samsung-cash-back-how-it-works/), [Sam's Club](/rakuten-sams-club-cash-back-how-it-works/), [LG](/rakuten-lg-cash-back-how-it-works/), [Target](/rakuten-target-cash-back-how-it-works/), [Walmart](/rakuten-walmart-cash-back-how-it-works/). Is there a sale today? See [is Rakuten having a sale today](/is-rakuten-having-a-sale-today/).
 
-A vacuum earns more today: [Dyson and iRobot at 10% on Rakuten, Shark at 2%](/rakuten-vacuum-cash-back-dyson-irobot-shark/), read December 7, 2026.
+A vacuum, read December 22, 2026: [Dyson 1%, iRobot 2%, Shark 2% on Rakuten](/rakuten-vacuum-cash-back-dyson-irobot-shark/).
 
 More gifts, read December 7, 2026: [a Stanley cup, or YETI](/rakuten-stanley-cup-cash-back-vs-yeti/), [a KitchenAid mixer and kitchen gifts](/rakuten-kitchenaid-mixer-cash-back-kitchen-gifts/), [an Apple Watch, Garmin or Galaxy Watch](/rakuten-smartwatch-cash-back-apple-watch-garmin-samsung/).
 
 ## Quick answers
 
 **Does a TV earn Rakuten cash back at Best Buy?**
-Yes, on December 7, 2026: 2% on LG, TCL, Roku-brand and select TVs, 1.5% on Sony TVs and 1% on Samsung and Hisense TVs; third-party seller TVs earn nothing.
+Yes. Rakuten's list for Best Buy, read December 22, 2026, gave 2% on LG TVs, 2% on Roku TVs, 1.5% on Sony TVs and 1% on Samsung TVs. TVs from third-party sellers earn nothing.
 
 **Where does a TV earn the most Rakuten cash back today?**
-On December 7, 2026, LG's own store and Sam's Club both read 10%; on a $1,000 TV that is $100.
+On December 22, 2026, LG's own store showed 10%, Sony's own store 2% and Abt 2%; the table at the top of this page puts these stores, Best Buy and nine others side by side. On a $1,000 TV each 1% is $10.
 
 **Does a TV bought at Walmart or Target earn Rakuten cash back?**
-No. On December 7, 2026, Walmart showed no cash back and Target's terms exclude home electronics.
+No. Walmart showed no cash back on December 7 and December 22, 2026, and Target's terms, read December 7, leave out home electronics.
 
 ## Sources
 

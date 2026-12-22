@@ -6,6 +6,17 @@ Publisher: Worth the Fee (independent; this page carries a disclosed referral li
 
 On December 22, 2026, Rakuten's page for Men's Wearhouse showed up to 2.5% cash back. Rakuten's terms on that page, read December 4, 2026, say clearance items, tuxedo rentals and gift cards earn nothing. That is the lowest of our 24 daily readings since Nov 29; the highest was 20%, last seen Nov 30. BeFrugal's page for Men's Wearhouse showed up to 10% cash back the same morning.
 
+## What earns the top Rakuten rate at Men's Wearhouse?
+
+Rakuten's headline for Men's Wearhouse, up to 2.5%, is one line of a longer list. Read December 22, 2026, its page for the store gave these rates:
+
+| Rate | On a $100 order | What earns it |
+|---|---|---|
+| 2.5% | $2.50 | All other items that are not excluded |
+| 2% | $2.00 | Clearance Items |
+
+The names in the table are Rakuten's own. Its terms on the same page can leave an item out as well, and a rate can change within a day, so what the page shows when you activate is what counts.
+
 ## Every reading of Men's Wearhouse
 
 | Day read | Headline rate |
@@ -44,6 +55,10 @@ Read 2026-12-04.
 - Buying or redeeming gift cards, and any part paid with rewards, earns nothing.
 - A coupon code not listed on Rakuten may void the cash back.
 - In-store cash back is for US stores only, and a debit card has to be run as credit.
+
+## Does a first order at Men's Wearhouse count toward Rakuten's $50 bonus?
+
+**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed up to 2.5% at Men's Wearhouse on December 22, 2026: a $100 order earns at most $2.50 in cash back. Rakuten's terms for Men's Wearhouse, read December 4, 2026: clearance items, tuxedo rentals and gift cards earn nothing. Buying or redeeming gift cards, and any part paid with rewards, earns nothing. What earns nothing does not count toward the bonus. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
 
 ## Quick answers
 

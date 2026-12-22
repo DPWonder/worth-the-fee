@@ -6,6 +6,17 @@ Publisher: Worth the Fee (independent; this page carries a disclosed referral li
 
 On December 22, 2026, Rakuten's page for Sunglass Hut showed up to 8% cash back. Rakuten's terms on that page, read December 3, 2026, say several Meta smart glasses models, gift cards and employee-discount orders earn nothing. In our 24 daily readings since Nov 29 it has ranged from up to 4% to up to 15% (the high last seen Nov 30). BeFrugal's page for Sunglass Hut showed up to 16% cash back the same morning.
 
+## What earns the top Rakuten rate at Sunglass Hut?
+
+Rakuten's headline for Sunglass Hut, up to 8%, is one line of a longer list. Read December 22, 2026, its page for the store gave these rates:
+
+| Rate | On a $100 order | What earns it |
+|---|---|---|
+| 8% | $8.00 | All other items that are not excluded |
+| 4% | $4.00 | Meta Products |
+
+The names in the table are Rakuten's own. Its terms on the same page can leave an item out as well, and a rate can change within a day, so what the page shows when you activate is what counts.
+
 ## Every reading of Sunglass Hut
 
 | Day read | Headline rate |
@@ -43,6 +54,10 @@ Read 2026-12-03.
 - Gift cards earn nothing.
 - Orders that use an employee discount earn nothing.
 - A coupon or promo code not listed on Rakuten may void the cash back.
+
+## Does a first order at Sunglass Hut count toward Rakuten's $50 bonus?
+
+**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed up to 8% at Sunglass Hut on December 22, 2026: a $100 order earns at most $8.00 in cash back. Rakuten's terms for Sunglass Hut, read December 3, 2026: several Meta smart glasses models, gift cards and employee-discount orders earn nothing. What earns nothing does not count toward the bonus. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
 
 ## Quick answers
 

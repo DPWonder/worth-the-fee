@@ -39,6 +39,10 @@ Read 2026-12-08.
 - A coupon code that is not listed on Rakuten may void the cash back.
 - Rakuten says the cash back is added to the account the day after the order.
 
+## Does a first order at Nectar count toward Rakuten's $50 bonus?
+
+**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed 5% at Nectar on December 22, 2026: a $100 order earns $5.00 in cash back and more than covers the $50 to spend. Rakuten's terms for Nectar, read December 8, 2026: only coupon codes listed on Rakuten are safe to use, and cash back is added the next day. What earns nothing does not count toward the bonus. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
+
 ## Quick answers
 
 **What is the Rakuten cash back rate at Nectar today?**

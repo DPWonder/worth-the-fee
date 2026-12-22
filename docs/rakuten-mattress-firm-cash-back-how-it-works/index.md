@@ -6,6 +6,17 @@ Publisher: Worth the Fee (independent; this page carries a disclosed referral li
 
 On December 22, 2026, Rakuten's page for Mattress Firm showed up to 4% cash back. Rakuten's terms on that page, read December 8, 2026, say orders by phone, by chat, through a Sleep Expert's email or made in store with DreamHUB earn nothing. That is the lowest of our 21 daily readings since Dec 2; the highest was up to 12%, last seen Dec 21. BeFrugal's page for Mattress Firm showed 8% cash back the same morning.
 
+## What earns the top Rakuten rate at Mattress Firm?
+
+Rakuten's headline for Mattress Firm, up to 4%, is one line of a longer list. Read December 22, 2026, its page for the store gave these rates:
+
+| Rate | On a $100 order | What earns it |
+|---|---|---|
+| 4% | $4.00 | All other items that are not excluded |
+| 3% | $3.00 | Tempur-Pedic, Sealy, Stearns & Foster and Purple |
+
+The names in the table are Rakuten's own. Its terms on the same page can leave an item out as well, and a rate can change within a day, so what the page shows when you activate is what counts.
+
 ## Every reading of Mattress Firm
 
 | Day read | Headline rate |
@@ -40,6 +51,10 @@ Read 2026-12-08.
 - Orders created in a store with DreamHUB, and orders placed through an email from a Sleep Expert, earn nothing.
 - Cash back counts only once the product is delivered and the order is confirmed as fulfilled.
 - A coupon code not listed on Rakuten may void the cash back.
+
+## Does a first order at Mattress Firm count toward Rakuten's $50 bonus?
+
+**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed up to 4% at Mattress Firm on December 22, 2026: a $100 order earns at most $4.00 in cash back. Rakuten's terms for Mattress Firm, read December 8, 2026: orders by phone, by chat, through a Sleep Expert's email or made in store with DreamHUB earn nothing. What earns nothing does not count toward the bonus. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
 
 ## Quick answers
 

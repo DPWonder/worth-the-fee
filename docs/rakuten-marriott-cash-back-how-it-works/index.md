@@ -77,6 +77,10 @@ Members with an eligible American Express card can take Membership Rewards point
 - Your room rate is far above $3,333. The cash back stops at $100.
 - You are booking a package with flights or a car. Those are excluded.
 
+## Does a first order at Marriott count toward Rakuten's $50 bonus?
+
+**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed 3% at Marriott on December 22, 2026: a $100 order earns $3.00 in cash back and more than covers the $50 to spend. What earns nothing does not count toward the bonus. Rakuten's help page gives 45 to 120 days after the booking for travel to be confirmed, and the terms do not say whether one confirmed after the 90 days still counts. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
+
 ## Quick answers
 
 **What rate does Rakuten pay at Marriott?**

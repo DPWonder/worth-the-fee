@@ -75,6 +75,10 @@ Lululemon did not appear in the part of Rakuten's in-store offer list that loade
 - You hold the Platinum Card and have this quarter's credit unused. That is worth more than 3%.
 - You are waiting on a rate to return. Nothing confirms that it will.
 
+## Does a first order at Lululemon count toward Rakuten's $50 bonus?
+
+**No, not while Rakuten shows no cash back there.** Only orders that earn cash back count toward the $50 a new member has to spend within 90 days of joining, and Rakuten showed none at Lululemon on December 22, 2026. Other stores that paid on December 22, 2026: [Adidas](/rakuten-adidas-cash-back-how-it-works/) (up to 4%), [Nike](/rakuten-nike-cash-back-how-it-works/) (2%) and [Under Armour](/rakuten-under-armour-cash-back-how-it-works/) (2%). One order there is enough if what you pay for items that earn cash back comes to $50 or more. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
+
 ## Quick answers
 
 **Does Rakuten give cash back at lululemon?**

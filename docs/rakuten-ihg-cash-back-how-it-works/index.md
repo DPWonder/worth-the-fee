@@ -11,6 +11,17 @@ Yes. On Wednesday, December 16, 2026, Rakuten's IHG Hotels & Resorts page showed
 
 This page is information, not financial advice. Rates change daily, so check the store page on Rakuten on the day you buy. For this morning's headline rate at other stores, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
+## What earns the top Rakuten rate at IHG?
+
+Rakuten's headline for IHG, up to 5%, is one line of a longer list. Read December 22, 2026, its page for the store gave these rates:
+
+| Rate | On a $100 order | What earns it |
+|---|---|---|
+| 5% | $5.00 | Iberostar Beachfront Resorts |
+| 3% | $3.00 | Atwell Suites; Candlewood Suites by IHG; Crowne Plaza by IHG; EVEN Hotels by IHG; Garner Hotels; Holiday Inn Express by IHG; Holiday Inn by IHG; Hotel Indigo by IHG; InterContinental Hotels and Resorts by IHG; Kimpton; Regent; Ruby; Six Senses by IHG; Staybridge Suites by IHG; Vignette; avid hotels by IHG; voco |
+
+The names in the table are Rakuten's own. Its terms on the same page can leave an item out as well, and a rate can change within a day, so what the page shows when you activate is what counts.
+
 ## The rate seen on November 25, 2026
 
 The page listed the same 9% for every brand in its rate list, each with a "was 3%" label.
@@ -67,6 +78,10 @@ Card rewards are separate and come on top; see [stacking with card rewards](/rak
 - You expect to change dates or room type at the front desk. That voids the cash back.
 - Your Kimpton or Six Senses hotel is not on the named list.
 - You have a code from outside Rakuten that saves more than the cash back.
+
+## Does a first order at IHG count toward Rakuten's $50 bonus?
+
+**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed up to 5% at IHG on December 22, 2026: a $100 order earns at most $5.00 in cash back. Rakuten's terms for IHG, read December 2, 2026: rooms paid with points and special negotiated rates earn nothing, and a change made at the hotel voids it. What earns nothing does not count toward the bonus. Rakuten's help page gives 45 to 120 days after the booking for travel to be confirmed, and the terms do not say whether one confirmed after the 90 days still counts. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
 
 ## Quick answers
 

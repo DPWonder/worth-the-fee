@@ -83,6 +83,10 @@ A rate that starts with "up to" is the top tier, not the rate for games. On Best
 - Buyers who would take a discounted gift card only for the 1%. On a $50 card that is about $0.49, and the seller's terms govern the card.
 - Console buyers comparing other stores. Read that store's exclusions first.
 
+## Does a first order at GameStop count toward Rakuten's $50 bonus?
+
+**No, not while Rakuten shows no cash back there.** Only orders that earn cash back count toward the $50 a new member has to spend within 90 days of joining, and Rakuten showed none at GameStop on December 22, 2026. Other stores that paid on December 22, 2026: [Best Buy](/rakuten-best-buy-cash-back-how-it-works/) (up to 9%), [Newegg](/rakuten-newegg-cash-back-how-it-works/) (1%) and [Target](/rakuten-target-cash-back-how-it-works/) (1%). One order there is enough if what you pay for items that earn cash back comes to $50 or more. Some things earn nothing there: at Best Buy, game consoles and Apple products; at Target, groceries, electronics and toys. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
+
 ## Quick answers
 
 **Does Rakuten give cash back at GameStop?**

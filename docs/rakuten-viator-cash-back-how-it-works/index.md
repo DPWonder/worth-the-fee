@@ -73,6 +73,10 @@ Viator sells online. The page showed an online rate only. See [how in-store cash
 - You tend to cancel and rebook the same tour. A canceled tour earns nothing, and the rebooking rule can void the new booking too.
 - You want the money soon. Nothing posts until after the travel date.
 
+## Does a first order at Viator count toward Rakuten's $50 bonus?
+
+**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed 10% at Viator on December 22, 2026: a $100 order earns $10.00 in cash back and more than covers the $50 to spend. Rakuten's terms for Viator, read December 2, 2026: theme park tickets and virtual tours earn nothing, and so does a booking that uses a discount code. Theme park purchases, virtual tours, gift vouchers and purchases paid with gift vouchers earn nothing. What earns nothing does not count toward the bonus. Rakuten's help page gives 45 to 120 days after the booking for travel to be confirmed, and the terms do not say whether one confirmed after the 90 days still counts. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
+
 ## Quick answers
 
 **What rate does Rakuten pay at Viator?**

@@ -74,7 +74,11 @@ Online purchases typically take 3 to 14 weeks to be confirmed, then are paid on 
 - You use auto-ship for regular orders. Those are excluded.
 - You pay mostly with rewards or gift cards.
 - You order in the store's own app and do not want to start from Rakuten.
-- You buy beauty products a few times a year and nothing else through Rakuten. A payment needs about $5 confirmed.
+- You are already a member, buy beauty products a few times a year and use Rakuten for nothing else. A payment needs about $5 confirmed.
+
+## Does a first order at Sephora count toward Rakuten's $50 bonus?
+
+**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed 2% at Sephora on December 22, 2026: a $100 order earns $2.00 in cash back and more than covers the $50 to spend. Rakuten's terms for Sephora, read December 9, 2026: gift cards, auto-ship subscription orders and the part paid with rewards earn nothing. What earns nothing does not count toward the bonus. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
 
 ## Quick answers
 
