@@ -8,34 +8,13 @@ As read on December 22, 2026, BeFrugal's refer-a-friend page stated the sign-up 
 
 The sentence the figure was taken from: "They get a $10 sign-up bonus once they earn $10 in Cash Back".
 
-## Every reading, newest first
+## Every reading since December 1, 2026
 
 Page read: https://www.befrugal.com/refer-a-friend/
 
-| Date read | Bonus as stated | Condition as stated |
-|---|---|---|
-| 2026-12-22 | $10 | once they earn $10 in Cash Back |
-| 2026-12-21 | $10 | once they earn $10 in Cash Back |
-| 2026-12-20 | $10 | once they earn $10 in Cash Back |
-| 2026-12-19 | $10 | once they earn $10 in Cash Back |
-| 2026-12-18 | $10 | once they earn $10 in Cash Back |
-| 2026-12-17 | $10 | once they earn $10 in Cash Back |
-| 2026-12-16 | $10 | once they earn $10 in Cash Back |
-| 2026-12-15 | $10 | once they earn $10 in Cash Back |
-| 2026-12-14 | $10 | once they earn $10 in Cash Back |
-| 2026-12-13 | $10 | once they earn $10 in Cash Back |
-| 2026-12-12 | $10 | once they earn $10 in Cash Back |
-| 2026-12-11 | $10 | once they earn $10 in Cash Back |
-| 2026-12-10 | $10 | once they earn $10 in Cash Back |
-| 2026-12-09 | $10 | once they earn $10 in Cash Back |
-| 2026-12-08 | $10 | once they earn $10 in Cash Back |
-| 2026-12-07 | $10 | once they earn $10 in Cash Back |
-| 2026-12-06 | $10 | once they earn $10 in Cash Back |
-| 2026-12-05 | $10 | once they earn $10 in Cash Back |
-| 2026-12-04 | $10 | once they earn $10 in Cash Back |
-| 2026-12-03 | $10 | once they earn $10 in Cash Back |
-| 2026-12-02 | $10 | once they earn $10 in Cash Back |
-| 2026-12-01 | $10 | once they earn $10 in Cash Back |
+| When | Days read | Bonus as stated | Condition as stated |
+|---|---|---|---|
+| 2026-12-01 to 2026-12-22 | 22 | $10 | once they earn $10 in Cash Back |
 
 ## The rules behind the figure
 

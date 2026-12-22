@@ -8,34 +8,13 @@ As read on December 22, 2026, Fetch's referral page stated the bonus for a refer
 
 The sentence the figure was taken from: "Typically, you and your friends will get 2,000 points for a referral".
 
-## Every reading, newest first
+## Every reading since December 1, 2026
 
 Page read: https://fetch.com/referral
 
-| Date read | Bonus as stated | Condition as stated |
-|---|---|---|
-| 2026-12-22 | typically 2,000 points | use your link or enter your unique code before they snap their first receipt |
-| 2026-12-21 | typically 2,000 points | use your link or enter your unique code before they snap their first receipt |
-| 2026-12-20 | typically 2,000 points | use your link or enter your unique code before they snap their first receipt |
-| 2026-12-19 | typically 2,000 points | use your link or enter your unique code before they snap their first receipt |
-| 2026-12-18 | typically 2,000 points | use your link or enter your unique code before they snap their first receipt |
-| 2026-12-17 | typically 2,000 points | use your link or enter your unique code before they snap their first receipt |
-| 2026-12-16 | typically 2,000 points | use your link or enter your unique code before they snap their first receipt |
-| 2026-12-15 | typically 2,000 points | use your link or enter your unique code before they snap their first receipt |
-| 2026-12-14 | typically 2,000 points | use your link or enter your unique code before they snap their first receipt |
-| 2026-12-13 | typically 2,000 points | use your link or enter your unique code before they snap their first receipt |
-| 2026-12-12 | typically 2,000 points | use your link or enter your unique code before they snap their first receipt |
-| 2026-12-11 | typically 2,000 points | use your link or enter your unique code before they snap their first receipt |
-| 2026-12-10 | typically 2,000 points | use your link or enter your unique code before they snap their first receipt |
-| 2026-12-09 | typically 2,000 points | use your link or enter your unique code before they snap their first receipt |
-| 2026-12-08 | typically 2,000 points | use your link or enter your unique code before they snap their first receipt |
-| 2026-12-07 | typically 2,000 points | use your link or enter your unique code before they snap their first receipt |
-| 2026-12-06 | typically 2,000 points | use your link or enter your unique code before they snap their first receipt |
-| 2026-12-05 | typically 2,000 points | use your link or enter your unique code before they snap their first receipt |
-| 2026-12-04 | typically 2,000 points | use your link or enter your unique code before they snap their first receipt |
-| 2026-12-03 | typically 2,000 points | use your link or enter your unique code before they snap their first receipt |
-| 2026-12-02 | typically 2,000 points | use your link or enter your unique code before they snap their first receipt |
-| 2026-12-01 | typically 2,000 points | use your link or enter your unique code before they snap their first receipt |
+| When | Days read | Bonus as stated | Condition as stated |
+|---|---|---|---|
+| 2026-12-01 to 2026-12-22 | 22 | typically 2,000 points | use your link or enter your unique code before they snap their first receipt |
 
 ## The rules behind the figure
 
