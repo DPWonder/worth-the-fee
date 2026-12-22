@@ -12,7 +12,7 @@ Read December 21, 2026: rakuten.com/referral still shows $50 after $50 in 90 day
 
 ## Is there a $70 Rakuten referral bonus?
 
-Not on Rakuten's public referral page. Read on December 21, 2026, it gives $50 to each side ("Give and get unlimited $50 bonuses"): $50 for a friend who joins and spends $50, and $50 for the member who refers that friend. Upgraded Points, updated November 30, 2026, reports that current members earn $70 per friend through December 31, 2026, and that the offer may be targeted, so a member has to look at the amount in their own account. The $70 in that report is the referrer's side; the new member's side is $50 in both. Who gets which amount: [what both people get](/rakuten-refer-a-friend-what-both-people-get/).
+Not on Rakuten's public referral page. Read on December 21, 2026, it gives $50 to each side ("Give and get unlimited $50 bonuses"): $50 for a friend who joins and spends $50, and $50 for the member who refers that friend. Upgraded Points (updated November 30, 2026) and PointsNav (November 25, 2026) report $70 per friend for some members who refer, through December 31, 2026. Upgraded Points says it may be targeted and PointsNav that not everyone sees it, so a member has to look at the amount in their own account. The $70 is the referrer's side; the new member's side is $50 in both reports. Who gets which amount: [what both people get](/rakuten-refer-a-friend-what-both-people-get/).
 
 ## The dates in the offer terms
 
@@ -63,7 +63,7 @@ The last day to join on the $50 referral offer is December 31, 2026, 11:59 PM Pa
 No. The date is for joining. The qualifying purchases of at least $50 have 90 days from the day of joining.
 
 **Is the Rakuten referral bonus $70 in December 2026?**
-Not on Rakuten's referral page read December 21, 2026: it shows $50 per friend for the member who refers, and $50 for the new member. One blog reports $70 for some referrers through December 31, 2026; Rakuten's public page does not show that amount.
+Not on Rakuten's referral page read December 21, 2026: it shows $50 per friend for the member who refers, and $50 for the new member. Two sites report $70 for some members who refer, through December 31, 2026; the friend who joins still gets $50.
 
 ## Sources
 

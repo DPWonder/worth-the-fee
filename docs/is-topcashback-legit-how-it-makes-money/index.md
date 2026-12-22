@@ -1,12 +1,25 @@
-# Is TopCashback legit and free, and how does it make money?
+# Is TopCashback legit? BBB rating, reviews and how it makes money
 
 Source: https://itsworththefee.com/is-topcashback-legit-how-it-makes-money/
-Facts checked: 2026-11-25
+Facts checked: 2026-12-22
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-TopCashback is a real cash back site that has run since 2005 and charges no fee to join or to be paid. It says it passes the whole store commission to the member and earns its own money from bonuses stores pay for sending many shoppers, plus advertising on its site.
+Yes, TopCashback is a real, free cash back site that has run since 2005, but its two public ratings disagree. As read on December 22, 2026, the Better Business Bureau (BBB) rates its US company F, with 170 complaints in the last three years, while Trustpilot shows 4.5 from 14,045 reviews. It charges no fee to join or to be paid, and it says it passes the whole store commission to the member.
 
-This page is information, not financial advice.
+This page is information, not financial advice. TopCashback's own pages were last read on November 25, 2026; the BBB and Trustpilot on December 22.
+
+## What the BBB and Trustpilot showed on December 22, 2026
+
+| What was read | TopCashback |
+|---|---|
+| BBB rating | F; not accredited |
+| The BBB's reasons | 170 complaints filed, and no response to 5 of them |
+| BBB complaints | 170 in the last three years; 53 in the last 12 months |
+| How they ended | 52 resolved, 112 answered, 1 unresolved, 5 without a response |
+| Trustpilot | 4.5 from 14,045 reviews; 82% five-star, 6% one-star |
+| Replies on Trustpilot | TopCashback had answered 96% of the negative reviews, typically within a week |
+
+The BBB gives two reasons for the F: the number of complaints and the 5 without a response. On December 4 the same page showed D-. The complaints on its first page were about accounts closed or blocked, payouts or gift cards that did not arrive, purchases that did not track, and claims that were refused. Trustpilot's own summary of recent reviews names easy use, payout options and rates on the good side, and on the bad side purchases that were not credited, delays, and account blocks when withdrawing. Rakuten, BeFrugal and Capital One Shopping are set beside it on [is Rakuten legit](/is-rakuten-legit-how-it-makes-money/).
 
 ## How the money moves
 
@@ -66,10 +79,12 @@ Yes. Its help page says there are no fees and no deductions from cash back.
 It says stores pay it bonuses for sending many shoppers, and it sells advertising and sponsored content on its site.
 
 **Is TopCashback a scam?**
-No. It is a cash back company operating since 2005 with published terms. Purchases can still fail to track, for the reasons its help page lists.
+No. It is a cash back company operating since 2005 with published terms; the BBB dates its US company to 2013. The BBB rates that company F for two reasons: 170 complaints filed, and no response to 5 of them (read December 22, 2026).
 
 ## Sources
 
+- [BBB: TopCashBack USA Inc.](https://www.bbb.org/us/nj/rochelle-park/profile/coupon-service/topcashback-usa-inc-0221-90167456)
+- [Trustpilot: TopCashback USA reviews](https://www.trustpilot.com/review/topcashback.com)
 - [TopCashback: How does TopCashback work?](https://www.topcashback.com/help/how-we-work/)
 - [TopCashback: How does TopCashback make money?](https://www.topcashback.com/help/how-we-make-money/)
 - [TopCashback: Are you the only 100% free Cash Back site?](https://www.topcashback.com/help/completely-free-cash-back/)

@@ -1,12 +1,12 @@
-# Is Capital One Shopping worth it? Who it suits, what it costs
+# Is Capital One Shopping worth it? Review of rewards and privacy
 
 Source: https://itsworththefee.com/is-capital-one-shopping-worth-it/
-Facts checked: 2026-12-13
+Facts checked: 2026-12-22
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-Yes, Capital One Shopping is worth it if you shop online and would use gift cards from its list: as read on December 13, 2026, it is free, it compares prices and applies coupons, and it pays Shopping Rewards that are redeemed for e-gift cards, not cash. The trade is data: its privacy policy says the extension collects pages you view and your purchase history on other websites.
+Yes, Capital One Shopping is worth it if you shop online and would use gift cards from its list: as read on December 13, 2026, it is free, it compares prices and applies coupons, and it pays Shopping Rewards that are redeemed for e-gift cards, not cash. The trade is data: its privacy policy says the extension collects pages you view and your purchase history on other websites. Reviews are split: on Trustpilot 92% of 523 give one star, most of them, by its own summary, over rewards that disappeared or were marked ineligible after the purchase (read December 22, 2026), while Apple's App Store showed 4.9 of 5 on December 4. [Reviews and complaints side by side](/is-capital-one-shopping-safe/).
 
-On this site's own readings of December 13, 2026, Capital One Shopping's headline rate was higher than Rakuten's at 11 of the 86 stores listed on both with a percentage rate, equal at 13 and lower at 62. So it is worth adding for the stores where it wins, not as a replacement for Rakuten everywhere. The store-by-store table is on [which cash back site pays most today](/which-cash-back-site-pays-most-today/).
+On this site's own readings of December 13, 2026, Capital One Shopping's headline rate was higher than Rakuten's at 11 of the 86 stores listed on both with a percentage rate, equal at 13 and lower at 62. So it is worth adding for the stores where it wins, not as a replacement for Rakuten everywhere. The store-by-store table is on [Rakuten vs Capital One Shopping, store by store](/rakuten-vs-capital-one-shopping-rates-today/).
 
 What a new member gets: through a member's referral link, $80 in Shopping Rewards, not cash. The offer terms, read December 21, 2026, ask you to install the extension within 7 days and spend at least $10 within 30 days of installing it. The link is on [the Capital One Shopping referral link, December 2026](/capital-one-shopping-referral-link-december-2026/).
 
@@ -25,7 +25,7 @@ This page is information, not financial advice. The button on this page is this 
 
 ## Is it worth it next to Rakuten? Our readings, December 13, 2026
 
-We read the headline rate at the same stores on Capital One Shopping and Rakuten each morning. On December 13, 2026, of 86 stores listed on both with a percentage rate:
+From December 2 to 14, 2026, we read the headline rate at the same stores on Capital One Shopping and Rakuten each morning. On December 13, of 86 stores listed on both with a percentage rate:
 
 | Result | Stores |
 |---|---|
@@ -72,7 +72,7 @@ Rates change from day to day, so check the store's rate on the day you buy. What
 ## Quick answers
 
 **Is Capital One Shopping worth it?**
-Yes, for online shoppers who would use its gift cards. It is free, and on December 4, 2026 its rate beat Rakuten's at 17 of 84 stores we read; it pays in e-gift cards, not cash, and its extension collects browsing data.
+Yes, for online shoppers who would use its gift cards. It is free, and on December 13, 2026 its rate beat Rakuten's at 11 of the 86 stores we read; it pays in e-gift cards, not cash, and its extension collects browsing data.
 
 **Does Capital One Shopping cost anything?**
 No. Capital One says there is no fee and it is free for everyone, including people who are not Capital One customers.
@@ -86,3 +86,4 @@ No. Its terms say Shopping Rewards may never be redeemed for cash; they are rede
 - [Capital One Shopping: Privacy policy](https://capitaloneshopping.com/our-terms/privacy-policy)
 - [Capital One Shopping: Terms of service](https://capitaloneshopping.com/our-terms/terms-of-service)
 - [Capital One Shopping: Help center](https://capitaloneshopping.com/help)
+- [Trustpilot: capitaloneshopping.com](https://www.trustpilot.com/review/capitaloneshopping.com)

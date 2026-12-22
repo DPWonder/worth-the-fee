@@ -1,8 +1,8 @@
 {
  "/": {
-  "date": "2026-12-21",
-  "id": "1c22b7408dd3468838ef4a8b6012e897501d4e0c",
-  "nid": "262f0375494be09edafdd0ef54eb184d26afd32f"
+  "date": "2026-12-22",
+  "id": "f4b09b4d558350f6bc6f6ae590ba4d0c9479a658",
+  "nid": "b1717145d6d8ba2d210a54107540536a27ee127b"
  },
  "/about/": {
   "date": "2026-12-05",
@@ -231,7 +231,7 @@
  },
  "/fee-calculator/": {
   "date": "2026-12-05",
-  "id": "f1ef7400423c56485f9669e7469cbe9ede397ac2",
+  "id": "3611418bc9d7d427d469128d44a16e85645c80f0",
   "nid": "3790fc4a5baf8b505eb50d016fa2d871053be3ca"
  },
  "/fetch-referral-bonus-today/": {
@@ -260,14 +260,14 @@
   "nid": "9839f0806191cf8822ce6ef60ead9b7984e20082"
  },
  "/offers/": {
-  "date": "2026-12-21",
-  "id": "00d4e9b197a09c3ff6407946ecf530357f644f83",
-  "nid": "6a9d141aee9989dd3627ef2992297f70e17e292e"
+  "date": "2026-12-22",
+  "id": "440716d1e92a63136b6e17ba2480b6f748539bb2",
+  "nid": "e93aea44e29067ee33e4c259837d22ae8e34f900"
  },
  "/other-cash-back-sites/": {
-  "date": "2026-12-21",
-  "id": "d22c258597f63adc148b84ff77187cc01ec1e83d",
-  "nid": "53bf31514a5716dc34a55a0bb5c2419f8f3a6171"
+  "date": "2026-12-22",
+  "id": "ee02f71babd71577126ec6b903f62e3e15c4ee0d",
+  "nid": "9faa665ed8859f35f85b7802fbc3fa984decde6e"
  },
  "/privacy/": {
   "date": "2026-12-05",
@@ -390,9 +390,9 @@
   "nid": "aadbf628eb6fcf1d385581103cd013d7af37cca8"
  },
  "/rakuten/": {
-  "date": "2026-12-21",
-  "id": "671b82d3d686fa820b16c4cf8bfe858f2ce51053",
-  "nid": "3dec3a64ad1390072fa2eae596f7a73a6af68064"
+  "date": "2026-12-22",
+  "id": "0a8f30c51e5b34588dfff82e4fcb49d17cd39c5b",
+  "nid": "51e704f35dc50b72e223a6e5b43516ead585fd94"
  },
  "/stores-where-rakuten-beats-befrugal-today/": {
   "date": "2026-12-21",

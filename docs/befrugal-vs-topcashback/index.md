@@ -4,7 +4,7 @@ Source: https://itsworththefee.com/befrugal-vs-topcashback/
 Facts checked: 2026-12-04
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-Neither pays more everywhere: at 11 well-known stores read on December 4, 2026, BeFrugal's headline rate was higher at 5 (including Kohl's, Old Navy and Walmart), TopCashback's at 4 (including Sephora, Target and Home Depot), and 2 were equal (Nike and Best Buy). Both are free to join and pay on request; BeFrugal states a $0.01 minimum, while TopCashback's help pages and terms read today state no minimum.
+Neither pays more everywhere: at 11 well-known stores read on December 4, 2026, BeFrugal's headline rate was higher at 5 (including Kohl's, Old Navy and Walmart), TopCashback's at 4 (including Sephora, Target and Home Depot), and 2 were equal (Nike and Best Buy). Both are free to join and pay on request; BeFrugal states a $0.01 minimum, while TopCashback's help pages and terms, read the same day, state no minimum.
 
 This page is information, not financial advice. The button on this page is this site's own BeFrugal refer-a-friend link; what it pays the person who runs this site is stated beside the button.
 
@@ -52,7 +52,7 @@ An "up to" rate is the top category only. The category lists read December 4 sho
 | Cost to join | Free | Free |
 | Methods | PayPal, direct deposit, Venmo, Zelle, check, eCards | Bank transfer, Venmo, PayPal, gift cards |
 | Minimum | $0.01 (cash methods); $25 by check | Not stated; terms say you can request any payable funds |
-| Speed after you ask | Most sent the next business day | Not stated on the pages read today |
+| Speed after you ask | Most sent the next business day | Not stated on the pages read December 4 |
 | Wait before payable | 30 to 90 days (FAQ); a banner says 15 to 60 | Set by each store; travel waits until the stay ends |
 | Inactive accounts | Up to $2.00 a month after 365 inactive days | Log in once every six months, or the account may be closed as dormant |
 
@@ -71,16 +71,16 @@ Both sites promise to beat a higher rate found elsewhere. The terms differ.
 
 Whether BeFrugal matches a TopCashback rate is not confirmed; its terms do not name the sites. TopCashback's list names BeFrugal. More: [TopCashback's guarantee](/topcashback-highest-cash-back-guarantee/).
 
-## Outside ratings, read December 4, 2026
+## Outside ratings, read December 22, 2026
 
 | | BeFrugal | TopCashback USA |
 |---|---|---|
-| Trustpilot | 4.1 from 2,481 reviews | 4.5 from 14,023 reviews |
-| BBB rating | A, accredited since 2011 | D-, not accredited |
-| BBB complaints, last 3 years | 104 | 167 |
-| BBB complaints, last 12 months | 33 | 53 |
+| Trustpilot | 4.1 from 2,487 reviews | 4.5 from 14,045 reviews |
+| BBB rating | A, accredited since 2011 | F, not accredited (D- on December 4) |
+| BBB complaints, last 3 years | 104 | 170 |
+| BBB complaints, last 12 months | 30 | 53 |
 
-Complaint counts also depend on how many people use a site. More: [is BeFrugal legit](/is-befrugal-legit/) and [is TopCashback legit](/is-topcashback-legit-how-it-makes-money/).
+The BBB's reasons for the F are the number of complaints and 5 left without a response. Complaint counts also depend on how many people use a site. More: [is BeFrugal legit](/is-befrugal-legit/) and [is TopCashback legit](/is-topcashback-legit-how-it-makes-money/).
 
 ## New-member bonus
 
@@ -115,6 +115,6 @@ No. A purchase is tracked by one site only.
 - [TopCashback: Terms](https://www.topcashback.com/terms/)
 - [TopCashback: Kohl's](https://www.topcashback.com/kohls/), [Old Navy](https://www.topcashback.com/old-navy/), [Chewy](https://www.topcashback.com/chewy/), [Macy's](https://www.topcashback.com/macys/), [Walmart](https://www.topcashback.com/walmart/), [Sephora](https://www.topcashback.com/sephora/), [Target](https://www.topcashback.com/target/), [Home Depot](https://www.topcashback.com/home-depot/), [Expedia](https://www.topcashback.com/expedia/), [Nike](https://www.topcashback.com/nike/), [Best Buy](https://www.topcashback.com/best-buy/) store pages
 - [Trustpilot: BeFrugal](https://www.trustpilot.com/review/befrugal.com)
-- [Trustpilot: TopCashback USA](https://www.trustpilot.com/review/www.topcashback.com)
+- [Trustpilot: TopCashback USA](https://www.trustpilot.com/review/topcashback.com)
 - [BBB: BeFrugal](https://www.bbb.org/us/ma/boston/profile/coupon-service/befrugal-0021-124609)
 - [BBB: TopCashBack USA Inc.](https://www.bbb.org/us/nj/rochelle-park/profile/coupon-service/topcashback-usa-inc-0221-90167456)
