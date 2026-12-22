@@ -70,10 +70,10 @@ The rate is only half of it. The three pay in different forms and on different s
 |---|---|---|---|
 | Paid as | Cash by check or PayPal, Samsung Cash, Bilt Points, or Amex Membership Rewards points for eligible card members | Cash by PayPal, direct deposit, Venmo, Zelle or check, or eCards | Shopping Rewards, redeemed for e-gift cards |
 | When | February 15, May 15, August 15, November 15 | On request; most payouts sent the next business day | When you redeem for an e-gift card |
-| Minimum | $5 confirmed | $0.01 (PayPal, direct deposit, Venmo, Zelle); $25 by check | Not confirmed |
-| Wait before it counts | Typically 3 to 14 weeks to confirm | Typically payable 15 to 60 days after purchase | A few days to appear as pending; travel 60 to 90 days after the trip |
+| Minimum | $5 confirmed | $0.01 (PayPal, direct deposit, Venmo, Zelle); $25 by check | $5.00 of confirmed rewards |
+| Wait before it counts | Typically 3 to 14 weeks to confirm | 30 to 90 days after purchase per its FAQ; typically 15 to 60 per a banner on its site | A few days to appear as pending, 30 to 90 days to be confirmed; travel up to 90 days after the stay |
 
-Read on each program's help pages on December 4, 2026. Capital One Shopping's help center says Shopping Rewards "do not have a cash value". If you collect Amex or Bilt points, only Rakuten offers them: [whether Amex points beat cash at Rakuten](/rakuten-amex-points-worth-more-than-cash/). More on [when Rakuten pays](/rakuten-when-do-you-get-paid/).
+Read on each program's help pages on December 4, 2026; Capital One Shopping's minimum and wait on December 21. Its help center says Shopping Rewards "do not have a cash value". If you collect Amex or Bilt points, only Rakuten offers them: [whether Amex points beat cash at Rakuten](/rakuten-amex-points-worth-more-than-cash/). More on [when Rakuten pays](/rakuten-when-do-you-get-paid/).
 
 ## What about TopCashback?
 

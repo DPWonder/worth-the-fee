@@ -273,8 +273,10 @@ def bf_tokens(text, where=""):
       {{bf:day}}                                                             the day of that reading, written out
       {{bf:verdict}}                                                         one short sentence: who is higher at more stores
       {{rkrate:Store}} {{bfrate:Store}} {{bfwho:Store}}                      one store: each site's headline rate and the higher one
+      {{bf:bfmid}} {{bf:bfmidn}} {{bf:rkmid}} {{bf:rkmidn}}                  each site's middle rate at those stores, and at how many it shows a percentage
+      {{bfearn:100}} {{rkearn:100}}                                          what an order of that many dollars earns at the middle rate
     A store that is not in both readings stops the build, so a typo is seen the same day."""
-    if "{{bf" not in text and "{{rkrate:" not in text:
+    if "{{bf" not in text and "{{rkrate:" not in text and "{{rkearn:" not in text:
         return text
     if not _BF:
         import sys as _sys
@@ -282,6 +284,12 @@ def bf_tokens(text, where=""):
         if not f:
             raise SystemExit(f"a BeFrugal token is used but BeFrugal's file has no reading ({where})")
         hi, rk, same = len(f["gaps"]), f["rk_wins"], f["ties"]
+        import statistics as _st
+        top = lambda v: float(re.search(r"([\d.]+)%", v).group(1)) if v and "%" in v else 0.0
+        mine = {"bf": [top(c) for _, _, c, _ in f["both"] if top(c)], "rk": [top(a) for _, a, _, _ in f["both"] if top(a)]}
+        for k, v in mine.items():
+            _BF["_" + k] = _st.median(v)
+            _BF.update({k + "mid": f"{_st.median(v):g}%", k + "midn": len(v)})
         _BF.update({"both": len(f["both"]), "higher": hi, "rakuten": rk, "same": same,
                     "notcompared": len(f["both"]) - hi - rk - same,
                     "day": date.fromisoformat(str(f["day"])).strftime("%B %-d, %Y"),
@@ -290,7 +298,7 @@ def bf_tokens(text, where=""):
                     "stores": {st: (a, c, who) for st, a, c, who in f["both"]}})
 
     def count(m):
-        if m.group(1) not in _BF or m.group(1) == "stores":
+        if m.group(1) not in _BF or m.group(1) == "stores":  # the raw middle rates begin with an underscore: not reachable from a page
             raise SystemExit(f"{{{{bf:{m.group(1)}}}}} is not a known token ({where})")
         return str(_BF[m.group(1)])
 
@@ -305,6 +313,7 @@ def bf_tokens(text, where=""):
         return {"befrugal": "BeFrugal", "rakuten": "Rakuten", "tie": "Same"}.get(st[2], "Not compared")
 
     text = re.sub(r"\{\{bf:([a-z]+)\}\}", count, text)
+    text = re.sub(r"\{\{(bf|rk)earn:(\d+)\}\}", lambda m: f"${int(m.group(2)) * _BF['_' + m.group(1)] / 100:,.2f}", text)
     return re.sub(r"\{\{(rkrate|bfrate|bfwho):([^}]+)\}\}", store, text)
 
 
