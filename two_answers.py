@@ -61,8 +61,22 @@ def problems(root=ROOT / "docs"):
     return out
 
 
+def join_lines(root=ROOT / "docs"):
+    """The short line beside the first join button says what its bonus asks for (owner 2026-12-22: for weeks it offered Capital One Shopping's $80 without the
+    browser extension, the step nobody can leave out, on 22 pages; a helper reading every button as a stranger found it)."""
+    out = []
+    for f in sorted(root.glob("*/index.html")):
+        m = re.search(r'<p class="minicta quickjoin">.*?</p>', f.read_text(), re.S)
+        line = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", m.group(0))) if m else ""
+        if re.search(r"Capital One Shopping: \$\d+ in rewards", line) and not re.search(r"\bbrowser extension\b", line):
+            out.append(f"{f.parent.name}: the short join line offers Capital One Shopping's reward without naming its browser extension")
+        if "{" in line:
+            out.append(f"{f.parent.name}: an unfilled mark in the short join line")
+    return out
+
+
 if __name__ == "__main__":
-    p = problems()
+    p = problems() + join_lines()
     for x in p:
         print(" -", x)
     print(f"two answers on one page: {len(p)}")

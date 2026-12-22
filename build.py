@@ -2606,8 +2606,15 @@ def quick_join():
     screens on the pages that convert. Additive only: nothing already on the page moves, and the full dated offer text stays
     in the box below. Amounts come from links.json; a program whose amount cannot be read is left out."""
     # Owner 2026-12-21: 4 of the first 16 friends had made the $10 purchase the $80 asks for; this line had left it out.
-    _cos_ask = _bonus("capitaloneshopping", r"spends at least \$(\d+)")
-    said = {"capitaloneshopping": (_bonus("capitaloneshopping", r"\$(\d+) in rewards"), "Capital One Shopping: ${a} in rewards" + (f" after ${_cos_ask} of purchases" if _cos_ask else "") + " for a new user who joins through a link"),
+    # Owner 2026-12-22 (a helper read every button as a stranger): it still left out the browser extension, without which nobody gets the $80, and on 13 store pages
+    # it sent people to "the box below" for terms that stood nowhere on the page. The words up to "for a new user" stay as they are: the phone bar reads its own text
+    # from them (extras_search.js). two_answers.py stops a publish when the step is missing.
+    _cos_ask, _cos_ext, _cos_win = (_bonus("capitaloneshopping", p) for p in (r"spends at least \$(\d+)", r"installs the browser extension within (\d+) days",
+                                                                             r"spends at least \$\d+ within (\d+) days"))
+    _cos_steps = (f"add its browser extension within {_cos_ext} days and spend the ${_cos_ask} within {_cos_win} days" if _cos_ask and _cos_ext and _cos_win
+                  else "its browser extension has to be added as well")
+    said = {"capitaloneshopping": (_bonus("capitaloneshopping", r"\$(\d+) in rewards"), "Capital One Shopping: ${a} in rewards" + (f" after ${_cos_ask} of purchases" if _cos_ask else "")
+                                   + f" for a new user who joins through a link ({_cos_steps}{{more}})"),
             "rakuten": (_bonus("rakuten", r"\$(\d+) bonus after you join"), "Rakuten: ${a} after " + _ASKS + " of qualifying purchases for a new member who joins through a link" + _rk_end()),
             # Owner 2026-12-08 (Dom 11:31 AM): the card and bank links had no quick line; Amex pays this site most per press.
             "amex": (_bonus("amex", r'"as high as ([\d,]+)"'), "Amex: its referral page shows a welcome offer as high as {a} Membership Rewards points, and yours before you apply (it may be lower)"),
@@ -2634,11 +2641,16 @@ def quick_join():
         keys = [k for k in dict.fromkeys(top) if k in (QUICK_KEYS if QUICK_WIDE_ON else ("capitaloneshopping", "rakuten")) and said[k][0]][:2]
         if not keys:
             continue
-        line = "; ".join(said[k][1].replace("{a}", said[k][0]) for k in keys)
+        # A program's dated terms stand further down only where the page's own box has them; only then does the line point there.
+        boxed = [k for k in keys if any(esc(LINKS[k].get(w) or "-")[:90] in rest for w in ("offer", "top") if LINKS[k].get(w))]
+        more = "" if "capitaloneshopping" in boxed else f': <a href="{BASE}{COS_BONUS_PAGE}">all its terms</a>'
+        line = "; ".join(said[k][1].replace("{a}", said[k][0]).replace("{more}", more) for k in keys)
+        below = ("; the dated terms are in the box below" if len(boxed) == len(keys) else
+                 f"; {LINKS[boxed[0]]['name']}'s dated terms are in the box below" if boxed else "")
         btns = " ".join(f'<a class="btn small" rel="sponsored nofollow" data-go="{k}" data-pos="quick" href="{BASE}go/{k}/">'
                         f'{esc(LINKS[k]["button"])}</a>' for k in keys)
-        block = (f'<p class="minicta quickjoin"><span><strong>New here?</strong> {line}, as last checked; the dated terms are in the box '
-                 f'below. Referral link{"s" if len(keys) > 1 else ""}: we earn if you sign up.</span> {btns}</p>')
+        block = (f'<p class="minicta quickjoin"><span><strong>New here?</strong> {line}, as last checked{below}. '
+                 f'Referral link{"s" if len(keys) > 1 else ""}: we earn if you sign up.</span> {btns}</p>')
         f.write_text(page[:ans.end()] + block + page[ans.end():])
         n += 1
     return n

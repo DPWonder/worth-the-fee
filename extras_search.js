@@ -206,13 +206,18 @@
         var l = document.createElement('a'); l.className = 'btn small'; l.rel = 'sponsored nofollow'; l.href = a.getAttribute('href');
         l.textContent = a.textContent; l.setAttribute('data-go', a.getAttribute('data-go')); l.setAttribute('data-pos', 'bar');
         var s = document.createElement('span'), q = a.closest && a.closest('.quickjoin');
-        var m = q && q.textContent.match(/:\s*(\$\d+[^;,(]{0,45}?)\s+for a new/), say = m ? m[1] : '';
+        /* only the part of the short line that belongs to this button's own program (a helper, 2026-12-22: another wording of the line
+           would have put Rakuten's $50 beside the Capital One Shopping button) */
+        var own = {rakuten: 'Rakuten: ', capitaloneshopping: 'Capital One Shopping: '}[a.getAttribute('data-go')], qt = q && own ? q.textContent : '', at = qt.indexOf(own);
+        var m = at >= 0 && qt.slice(at + own.length).match(/^(\$\d+[^;,(]{0,45}?)\s+for a new/), say = m ? m[1] : '';
         if (!say) {   /* no quick line above this button: the amount and what it asks for, from the dated terms beside the button itself */
           var k = a.getAttribute('data-go'), w = ((a.closest && a.closest('.minicta')) || a.parentElement).textContent;
           m = k == 'rakuten' ? w.match(/offered (\$\d+) to a new member [^;]*?spends (\$\d+) on qualifying/)
             : k == 'capitaloneshopping' ? w.match(/gave (\$\d+ in rewards) to a new user [^;]*?spends at least (\$\d+) /) : null;
           if (m) say = m[1] + ' after ' + m[2] + (k == 'rakuten' ? ' of qualifying purchases' : ' of purchases');
         }
+        /* Capital One Shopping pays nothing without its browser extension (owner 2026-12-22): the bar names that step too */
+        if (a.getAttribute('data-go') == 'capitaloneshopping') say = say.replace(/^(\$\d+ in rewards) after (\$\d+) of purchases$/, '$1: add its extension, spend $2');
         s.textContent = (say ? say + '. ' : '') + 'Referral link: we earn.';
         var x = document.createElement('button'); x.type = 'button'; x.setAttribute('aria-label', 'Close'); x.textContent = '×';
         x.onclick = function () { b.remove(); try { sessionStorage.setItem('wtf_bar_x', '1'); } catch (e) {} };
