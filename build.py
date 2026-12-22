@@ -48,6 +48,10 @@ PAGE_ANALYTICS = ANALYTICS.replace(_GPC, _GPC + "\nif(navigator.webdriver||/Flee
 VERIFY = (ROOT / "verify.html").read_text() if (ROOT / "verify.html").exists() else ""
 
 LINKS = json.loads((ROOT / "links.json").read_text())
+# Owner 2026-12-22 (a helper read all 274 Capital One Shopping buttons as a stranger): nothing beside them said that the extension the $80 asks for cannot
+# be added on an Android phone, which our own page on phones does say (/capital-one-shopping-referral-bonus-on-a-phone/, terms read December 21).
+COS_WHERE = "on a computer or an iPhone"
+COS_ANDROID = f" The extension can be added {COS_WHERE}; no page we read names one for Android phones."
 
 
 def _chase_offer():
@@ -152,9 +156,9 @@ def _cos_join_text():
         said = (f"Capital One Shopping is free and does not need a Capital One card. When checked on {d:%B} {d.day}, {d.year}, its offer terms gave $80 in "
                 "rewards to a new user who joins through a member's link, installs the browser extension within 7 days and spends at least $10 "
                 "within 30 days of installing it")
-        return {"top": said + "; its help center also lists regular use of the extension for 90 days.",
-                "offer": said + ". Its help center also lists a verified email and regular use of the extension for 90 days. "
-                                "Read the terms on the page before you count on it."}
+        return {"top": said + "; its help center also lists regular use of the extension for 90 days." + COS_ANDROID,
+                "offer": said + ". Its help center also lists a verified email and regular use of the extension for 90 days."
+                                + COS_ANDROID + " Read the terms on the page before you count on it."}
     except Exception:
         return {}
 
@@ -1357,7 +1361,8 @@ def alert_box(store, rate):
     """One email when Rakuten's headline rate at this store goes up. Posts to the team@ Apps Script; double opt-in there."""
     if not ALERTS_URL or not store:
         return ""
-    now = f" It showed {esc(rate)} this morning." if rate and rate != "None" else ""
+    day = max((d for d, r in RATE_HIST.get(store, {}).items() if r == rate), default="")   # between midnight and the morning's reading "this morning" was yesterday
+    now = f" It showed {esc(_say(rate))} on {date.fromisoformat(day).strftime('%B %-d')}." if rate and rate != "None" and day else ""
     return (f'<form class="minicta alertbox" data-alert action="{esc(ALERTS_URL)}" method="post">'
             f'<span><strong>Get one email when Rakuten\'s rate at {esc(store)} goes up.</strong>{now} '
             f'We read it every morning. One email per rise, nothing else; stop it in one press.</span>'
@@ -2502,6 +2507,16 @@ def newest_reading(slug):
         return None
 
 
+def last_seen(k, name, day):
+    """What cash back site k showed at this store when it was last read: (day, words) for the boxes at a store where Rakuten pays nothing, or None when we never
+    read it there. BeFrugal: that morning's reading. Capital One Shopping: COS_LATEST (read until December 14, since then by hand only)."""
+    d, r = (day, bf_reading(name, day)) if k == "befrugal" else COS_LATEST.get(name, ("", "")) if k == "capitaloneshopping" else ("", "")
+    if not r:
+        return None
+    on = f"on {date.fromisoformat(d).strftime('%B %-d')}" + ("" if d == day else ", the last day we read it,")
+    return d, r, f"{on} {LINKS[k]['name']}'s page for this store showed {_shown(r)}"
+
+
 def mini_cta(keys, store=None):
     """store is optional: (store name, newest headline rate, day read as YYYY-MM-DD) on a Rakuten store page."""
     if not keys:
@@ -2515,12 +2530,23 @@ def mini_cta(keys, store=None):
             for k in ["befrugal"] + rest)
         btns += (f' <a class="btn small minor" rel="sponsored nofollow" data-go="rakuten" data-pos="top" href="{BASE}go/rakuten/">'
                  f'{esc(LINKS["rakuten"]["button"])}</a>')
-        unread = (f' We have not read the rates at {" or ".join(LINKS[k]["name"] for k in rest)} for this store.' if rest else "")
+        seen = [last_seen(k, store[0], store[2]) for k in rest]
+        unread = "".join(f" {s[2][0].upper()}{s[2][1:]}." if s else f" We have not read {LINKS[k]['name']}'s rate for this store." for k, s in zip(rest, seen))
         return (f'<p class="minicta nopay"><span>{esc(bft[1])}{esc(unread)} Referral links: we earn if you sign up.</span> {btns}</p>')
     if store and store[1] == "None" and list(keys) == ["rakuten"] and others:
         # Rakuten showed no cash back at this store, so the top line does not lead with joining Rakuten.
         day = date.fromisoformat(store[2]).strftime("%B %-d, %Y")
+        # Owner 2026-12-22 (the same helper): the box said "we have not read their rates for this store" under an answer that gave BeFrugal's. It says now what each
+        # of them showed when it was last read, and a site that showed nothing here stands behind the other one.
+        seen = {k: last_seen(k, store[0], store[2]) for k in others}
+        nothing = [k for k in others if seen[k] and seen[k][1] == "None"]
+        others = [k for k in others if k not in nothing] + nothing
         names = [LINKS[k]["name"] for k in others]
+        read = ", and ".join(s[2] for s in sorted((s for s in seen.values() if s), key=lambda s: s[0], reverse=True))
+        unread = " and ".join(f"{LINKS[k]['name']}'s" for k in others if not seen[k])
+        read = "; ".join(x for x in (read, f"we have not read {unread} rate for this store" if unread else "") if x) + "."
+        if len(nothing) == len(others):
+            read += " All three show cash back at other stores."
         btns = " ".join(
             f'<a class="btn small" rel="sponsored nofollow" data-go="{k}" data-pos="top" href="{BASE}go/{k}/">{esc(LINKS[k]["button"])}</a>'
             for k in others)
@@ -2529,8 +2555,8 @@ def mini_cta(keys, store=None):
         return (f'<p class="minicta nopay"><span>Rakuten\'s page for {esc(store[0])} showed no cash back on {day}, so a purchase there earns '
                 f'nothing through Rakuten and does not count toward its sign-up bonus. '
                 f'{esc(", ".join(names[:-1]) + " and " + names[-1] if len(names) > 1 else names[0])} '
-                f'{"are separate cash back sites" if len(names) > 1 else "is a separate cash back site"} you can join and check before you buy; '
-                f'we have not read their rates for this store. Referral links: we earn if you sign up.</span> {btns}</p>')
+                f'{"are separate cash back sites" if len(names) > 1 else "is a separate cash back site"} you can join and check before you buy. '
+                f'{esc(read[0].upper() + read[1:])} Referral links: we earn if you sign up.</span> {btns}</p>')
     links = " ".join(
         f'<a class="btn small" rel="sponsored nofollow" data-go="{k}" data-pos="top" href="{BASE}go/{k}/">{esc(LINKS[k]["button"])}</a>'
         + public_link(k) for k in keys)
@@ -2657,7 +2683,7 @@ def quick_join():
     # from them (extras_search.js). two_answers.py stops a publish when the step is missing.
     _cos_ask, _cos_ext, _cos_win = (_bonus("capitaloneshopping", p) for p in (r"spends at least \$(\d+)", r"installs the browser extension within (\d+) days",
                                                                              r"spends at least \$\d+ within (\d+) days"))
-    _cos_steps = (f"add its browser extension within {_cos_ext} days and spend the ${_cos_ask} within {_cos_win} days" if _cos_ask and _cos_ext and _cos_win
+    _cos_steps = (f"add its browser extension {COS_WHERE} within {_cos_ext} days and spend the ${_cos_ask} within {_cos_win} days" if _cos_ask and _cos_ext and _cos_win
                   else "its browser extension has to be added as well")
     said = {"capitaloneshopping": (_bonus("capitaloneshopping", r"\$(\d+) in rewards"), "Capital One Shopping: ${a} in rewards" + (f" after ${_cos_ask} of purchases" if _cos_ask else "")
                                    + f" for a new user who joins through a link ({_cos_steps}{{more}})"),
