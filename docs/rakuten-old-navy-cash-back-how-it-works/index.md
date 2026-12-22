@@ -20,7 +20,7 @@ This page is information, not financial advice. Rates change daily, so check the
 
 "Was" is Rakuten's own label for a store's usual rate, shown when the rate has been raised. Neither page showed one, so 2% reads as the usual rate at both. No category table appears on the Old Navy page, so the one rate covers all eligible items.
 
-Old Navy and Gap are listed as separate stores on Rakuten, each with its own terms. Black Friday is November 27, 2026. Rates often move that week, and nothing on the page promises a change.
+Old Navy and Gap are listed as separate stores on Rakuten, each with its own terms. This site's readings showed 12% on Black Friday (November 27, 2026), 15% on Cyber Monday (November 30) and 2% the day after it.
 
 ## What is excluded
 

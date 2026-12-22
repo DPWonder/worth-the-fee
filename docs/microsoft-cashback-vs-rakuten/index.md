@@ -1,4 +1,4 @@
-# Microsoft Cashback vs Rakuten: 70 stores compared. Can you use both?
+# Microsoft Cashback vs Rakuten: which pays more at 70 stores?
 
 Source: https://itsworththefee.com/microsoft-cashback-vs-rakuten/
 Facts checked: 2026-12-21

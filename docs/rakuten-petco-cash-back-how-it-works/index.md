@@ -19,7 +19,7 @@ This page is information, not financial advice. Rates change daily, so check the
 | November 25, 2026 | Petco store page | 2% online, 2% in-store |
 | November 25, 2026 | Petco Black Friday page | 2% |
 
-The raised rate seen on November 21 was not on the page four days later. No category table appears, so the one rate covers all eligible items. Black Friday is November 27, 2026. Nothing on the page says whether a raised rate returns.
+The raised rate seen on November 21 was not on the page four days later. No category table appears, so the one rate covers all eligible items. This site's readings showed 25% on Black Friday (November 27, 2026) and 20% on Cyber Monday (November 30). Nothing on the page says whether a raised rate returns.
 
 ## What is excluded
 

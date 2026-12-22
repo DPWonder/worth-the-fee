@@ -26,7 +26,7 @@ This page is information, not financial advice. Store listings change, so check 
 
 Rakuten's page says: "GameStop doesn't offer Cash Back on Rakuten." With no terms section there is no exclusion list; the whole store is outside cash back for now. Whether it paid in the past, and at what rate, is not confirmed. Some member reviews on the page speak of cash back, without dates.
 
-Rakuten's GameStop Black Friday page and Cyber Monday page were read the same day. Neither showed a rate for GameStop, and the Cyber Monday title also says coupons only. Cyber Monday is November 30, 2026; no rate is promised for it.
+Rakuten's GameStop Black Friday page and Cyber Monday page were read the same day. Neither showed a rate for GameStop, and the Cyber Monday title also says coupons only. This site's reading on Cyber Monday, November 30, 2026, showed no cash back for the store.
 
 ## What the page says about GameStop's own coupons
 

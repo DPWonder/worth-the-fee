@@ -58,7 +58,7 @@ The brand page prints a dollar amount beside some products. Prices and amounts a
 
 Prices differ by store too. QuietComfort Headphones (2nd Gen) were $219.00 at Dell Technologies and $199.00 at Best Buy, in different colors. After cash back that is $192.72 at Dell, against $197.01 at Best Buy if its 1% tier applies. Compare the price after cash back, not the rate alone.
 
-Dell's 12% carried a "was 2%" label, so it is a raised rate. Nothing on the page says how long it lasts. Cyber Monday is November 30, 2026.
+Dell's 12% carried a "was 2%" label, so it is a raised rate. Nothing on the page says how long it lasts.
 
 ## Other audio brands with their own store page
 

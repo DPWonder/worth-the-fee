@@ -19,7 +19,7 @@ This page is information, not financial advice. Rates change daily, so check the
 
 "Was" is Rakuten's own label for the store's usual rate. The page shows one row, "Dick's Sporting Goods Purchase", so the one rate covers all eligible items. A check of the same page earlier in November 2026 showed 2%, so the 9% is a recent raise. The page does not say how long it lasts.
 
-Black Friday is November 27, 2026. Rates often move that week, in either direction, and nothing on the page promises what the rate will be.
+This site's readings showed 12% on Black Friday (November 27, 2026), and 2% the day before and the day after. Nothing on the page says in advance what the rate will be.
 
 ## What is excluded
 

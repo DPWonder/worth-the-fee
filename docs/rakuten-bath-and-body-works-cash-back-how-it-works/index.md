@@ -33,7 +33,7 @@ Because the page has no terms section, there is no list of excluded items to rep
 
 Rakuten keeps a Black Friday page and a Cyber Monday page for the store. Both were read on November 27, 2026. The Cyber Monday page title also says coupons only. Neither page listed a deal or a code for Bath & Body Works itself.
 
-The rates printed on those pages sit under a heading for similar stores. They belong to other stores, not to Bath & Body Works. Cyber Monday is November 30, 2026; nothing on either page says the store will pay cash back that day.
+The rates printed on those pages sit under a heading for similar stores. They belong to other stores, not to Bath & Body Works. On Cyber Monday, November 30, 2026, this site's reading showed no cash back for the store.
 
 ## The reviews on the page mention cash back
 

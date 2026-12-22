@@ -6,11 +6,9 @@ Publisher: Worth the Fee (independent; some pages end with a disclosed referral 
 
 Free Shipping Day, December 14, has passed; on December 21, 2026, Rakuten showed Dyson at 15%, Jared 6%, Sam's Club 3% and Shutterfly 2%. On the morning of December 10, 2026, four days before Free Shipping Day (listed for Monday, December 14), Rakuten still had no Free Shipping Day event: rakuten.com/free-shipping-day sent visitors to its 404 page, and the organizer's site, freeshippingday.com, did not answer. Rakuten's Green Monday page, for the same day, still said "Green Monday is coming soon!" but its top row that morning showed Dyson 12% (was 1%), Jared 10% (was 2%), Shutterfly 4% (was 2%) and Sam's Club 2% (was 1%). USPS's send-by dates for Christmas in the lower 48 are a week away: December 17 for Ground Advantage, 18 for Priority Mail.
 
-Free Shipping Day 2026 is listed for Monday, December 14, the same day as Green Monday, and as of the morning of December 6, 2026, Rakuten has announced no Free Shipping Day cash back event: rakuten.com/free-shipping-day sends visitors to another page. The rates that morning on Rakuten's Green Monday page were the day's raised rates, such as Chewy 6% (was 2%), adidas up to 8% (was 2%) and HSN 6% (was 2%).
+Free Shipping Day 2026 was listed for Monday, December 14, the same day as Green Monday, and as of the morning of December 6, 2026, Rakuten had announced no Free Shipping Day cash back event: rakuten.com/free-shipping-day sent visitors to another page. The rates that morning on Rakuten's Green Monday page were the day's raised rates, such as Chewy 6% (was 2%), adidas up to 8% (was 2%) and HSN 6% (was 2%).
 
-**Remind me on December 14:** [add it to your calendar](/remind-free-shipping-day-2026.ics). It is a calendar file with one 9 AM reminder that opens this page. No email or sign-up.
-
-This page is read again each morning until December 14, with the date of each reading. Every store's rate today: [is Rakuten having a sale today](/is-rakuten-having-a-sale-today/) and [Rakuten cash back rates today, by store](/rakuten-cash-back-rates-today-by-store/). The same day's other event: [Rakuten Green Monday 2026](/rakuten-green-monday-cash-back-2026/). The next one: [Super Saturday, December 19](/rakuten-super-saturday-cash-back-2026/).
+This page stays as the record of that week, with the date of each reading. Every store's rate today: [is Rakuten having a sale today](/is-rakuten-having-a-sale-today/) and [Rakuten cash back rates today, by store](/rakuten-cash-back-rates-today-by-store/). The same day's other event: [Rakuten Green Monday 2026](/rakuten-green-monday-cash-back-2026/). Five days later: [Super Saturday, December 19](/rakuten-super-saturday-cash-back-2026/).
 
 This page is information, not financial advice. Rates change daily, so the rate on the store's Rakuten page when you buy is the one that counts.
 
@@ -36,7 +34,7 @@ For 2026, the calendar site National Today lists Monday, December 14 (its page r
 
 Not as an announced event, as of December 6, 2026. Rakuten keeps a standing "Free Shipping" deals page (rakuten.com/free-shipping) that collects stores' free-shipping offers; it is a list of coupons, not a one-day event with raised rates, and cash back on it is each store's ordinary rate.
 
-Rakuten does have a Green Monday page, and Green Monday falls on December 14 too. On December 6 that page showed the same twelve stores and rates as on December 5, still under the line "Green Monday is coming soon!", with no 2026 store count or end time.
+Rakuten does have a Green Monday page, and Green Monday fell on December 14 too. On December 6 that page showed the same twelve stores and rates as on December 5, still under the line "Green Monday is coming soon!", with no 2026 store count or end time.
 
 ## Rates on Rakuten's Green Monday page, December 6, 2026
 

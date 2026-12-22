@@ -27,7 +27,7 @@ This page is information, not financial advice. Rates change daily, so check the
 
 "Was" is Rakuten's own label for the store's usual rate. No category table appears, so the one rate covers all eligible items.
 
-Black Friday is November 27, 2026. Rates often move that week, in either direction, and nothing on the page promises what the rate will be.
+This site's readings showed 8% on Black Friday (November 27, 2026) and 15% on Cyber Monday (November 30). Rates often move that week, and nothing on the page says in advance what the rate will be.
 
 ## What is excluded
 
