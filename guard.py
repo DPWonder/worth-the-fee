@@ -161,8 +161,10 @@ def lock_breaches(slug, want, htmltext, source, january=False):
     elif january and re.search("bonus|sign-up|referral|offers", slug):
         return []
     # and what the build shows of it: a line put above the answer, another title, another heading
+    # "also": the other first sentences a page writes by itself (no rate changed since yesterday; the readings are old). Known ones are no rewrite, whoever changed what
     for part, name, least in (("title", "title shown", 0.7), ("h1", "heading", 0.7), ("first", "first paragraph shown", 0.6)):
-        if want.get(part) and alike(want[part], now[part]) < least and not any(name.startswith(o[0]) for o in out):
+        known = [want.get(part)] + (want.get("also") or [] if part == "first" else [])
+        if want.get(part) and max(alike(k, now[part]) for k in known) < least and not any(name.startswith(o[0]) for o in out):
             out.append((name, alike(want[part], now[part]), want[part], now[part]))
     return out
 
@@ -263,6 +265,10 @@ def renew_lock():
             v = record(s, last=want["last"], by=want["by"])
             if v and (v["title"], v["first"]) != (want["title"], want["first"]):
                 lock[s] = v; rows.append((s, "locked again", "the new month's edition"))
+    for s, want in lock.items():                    # the publish went through, so another first sentence came from the readings: from now on it is a known one
+        for part, _, _, now in lock_breaches(s, want, built(s), own_file(s)):
+            if part == "first paragraph shown" and len(want.get("also") or []) < 5:
+                want.setdefault("also", []).append(now); rows.append((s, "another first sentence learned", now[:120]))
     rows += renew(lock)
     if rows:
         lock_log(rows)
@@ -287,9 +293,16 @@ def main():
             v = record(s, last=lock.get(s, {}).get("last", str(datetime.date.today())), by=lock.get(s, {}).get("by", "by hand"))
             if v is None:
                 print(f"{s}: no built page; not locked"); continue
+            if lock.get(s, {}).get("also"):
+                v["also"] = lock[s]["also"]
             rows.append((s, "changed on purpose" if s in lock else "locked", why or "by hand")); lock[s] = v
             print(f"{rows[-1][1]}: {s or 'HOME'}")
         save_lock(lock); lock_log(rows)
+        return
+    if args[:1] == ["--also"]:                      # guard.py --also <slug> "<another first sentence the page writes by itself>"
+        lock = json.loads(LOCK.read_text()); s = "" if args[1] in ("HOME", "/") else args[1].strip("/")
+        lock[s].setdefault("also", []).append(args[2]); save_lock(lock); lock_log([(s, "another first sentence known", args[2][:120])])
+        print(f"known now: {s or 'HOME'}, {len(lock[s]['also'])} other first sentence(s)")
         return
     if args[:1] in (["--add"], ["--accept"]):
         for s in args[1:]:
