@@ -2746,6 +2746,43 @@ _TIP_DAY = ("<script>[].forEach.call(document.querySelectorAll('.firstorder [dat
             "s.textContent=' (join today: to be safe, by '+d.toLocaleDateString('en-US',{month:'long',day:'numeric',year:'numeric'})+')'})</script>")
 
 
+# Owner 2026-12-22 (a helper pressed and read every button as a stranger). The Amex link opens the Platinum Card's referral page, so on a page about another Amex
+# card "as high as 175,000" stood beside the button without saying whose offer that is; and on pages about the Sapphire Reserve the link to Chase's public page and
+# the calculator both opened on the Preferred. Page address -> what its links should open. Undo: empty both lists.
+OWN_CARD = [(r"^amex-gold", "Amex's public page", "Amex's public Gold Card page", "https://www.americanexpress.com/us/credit-cards/card/gold-card/"),
+            (r"^amex-blue-cash", "Amex's public page", "Amex's public Blue Cash Everyday page", "https://www.americanexpress.com/us/credit-cards/card/blue-cash-everyday/"),
+            (r"^(?!.*preferred).*sapphire-reserve", "Chase's public page", "Chase's public Sapphire Reserve page", "https://creditcards.chase.com/rewards-credit-cards/sapphire/reserve")]
+OTHER_AMEX = [(' says "as high as', ' opens on the Platinum Card and says "as high as'),
+              ("Membership Rewards points; yours may be lower.", "Membership Rewards points for that card; yours may be lower, and another Amex card chosen from there has an offer of its own.")]
+
+
+def own_card_links():
+    """The offer text, the public page and the calculator beside a card's button name and open the card the page is about."""
+    n = 0
+    for f in OUT.glob("*/index.html"):
+        slug, page = f.parent.name, f.read_text()
+        new = page
+        if 'data-go="amex"' in page and "platinum" not in slug:
+            for w in ("top", "offer"):
+                text = LINKS["amex"].get(w, "")
+                said = text
+                for a, b in OTHER_AMEX:
+                    said = said.replace(a, b, 1)
+                if text:
+                    new = new.replace(esc(text), esc(said))
+            new = new.replace('Not sure the fee pays off? <a href="' + BASE + 'fee-calculator/#amex">Run your own numbers in the annual fee calculator</a>.',
+                              'Not sure the Platinum\'s fee pays off? <a href="' + BASE + 'fee-calculator/#amex">Run your own numbers in the annual fee calculator</a>.')
+        for where, old, name, url in OWN_CARD:
+            if re.search(where, slug):
+                new = re.sub(r'(<a class="pubcompare"[^>]* href=")[^"]*(">Compare on )(?:' + re.escape(old) + "|" + re.escape(esc(old)) + ")</a>",
+                             lambda m: m.group(1) + esc(url) + m.group(2) + name + "</a>", new)
+                if "reserve" in where:
+                    new = new.replace(f'{BASE}fee-calculator/#preferred"', f'{BASE}fee-calculator/#reserve"')
+        if new != page:
+            f.write_text(new); n += 1
+    return n
+
+
 def first_order_tip():
     """What the first purchase has to be, straight under the first Rakuten join button of a page and under the button in the box at its end."""
     amt, days = _bonus("rakuten", r"\$(\d+) bonus after you join"), re.match(r"(\d+) days$", _DAYS)
@@ -4991,6 +5028,7 @@ b.addEventListener('click',function(){{try{{localStorage.setItem('wtf_noga','1')
         daily_md + [(OUT / p["slug"] / "index.md").read_text() for p in pages] + [r[3] for _, _, r in stores]))
     print(f"quick join line on {quick_join()} pages")
     print(f"first-order tip under the Rakuten button on {first_order_tip()} pages")
+    print(f"card offer, public page and calculator set to the page's own card on {own_card_links()} pages")
     home_answers()
     # the pages whose built HTML differs from the copy last published: the only ones search engines are told about
     changed = [u for u, _ in urls if before.get(u + "index.html") != _blob_id((OUT / u / "index.html").read_bytes())]
