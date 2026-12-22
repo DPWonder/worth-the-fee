@@ -21,9 +21,9 @@ A note below the stores says so: "Eligible rates include an extra 10% Cash Back 
 
 ## Extra 10% for a week, $10, or $50 from a member's link: which pays more?
 
-That depends on how much you will buy. Each of the three is for new members only, comes on top of the store's normal rate, and rules out the other two. You get the one on the page you joined from.
+That depends on how much you will buy (offers as read December 22, 2026). Each of the three is for new members only, comes on top of the store's normal rate, and rules out the other two. You get the one on the page you joined from.
 
-| You buy, in the first 7 days | Home page: extra 10% for 7 days, $50 at most | Store pages: $10 after $25 | A member's link: $50 after $50 |
+| You buy, in the first 7 days | Home page: extra 10% for 7 days, $50 at most | Store pages: $10 after $25 | A member's link, read December 22, 2026: $50 after $50 |
 |---|---|---|---|
 | $30 | $3 | $10 | Nothing yet; $50 once you reach $50 within 90 days |
 | $50 | $5 | $10 | $50 |
