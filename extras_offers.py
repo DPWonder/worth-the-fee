@@ -201,6 +201,36 @@ def history_sentence(mine):
             f'{z["bonus_as_stated"].strip()} on {_long(z["date"])}.')
 
 
+LEAD_FROM = "2026-12-26"   # a test on this page (E102) is read that day; until then its first line stays as it was
+
+
+def lead(c, r, mine):
+    """Rakuten's page only: how much, for whom, until when and for what, in one sentence a person or an assistant can take whole, then the
+    reading behind it. None = the old first line (owner 2026-12-21: it took 60 words to say $50 and never named the last day to join).
+    Returns (first sentences, the reading, the description)."""
+    if c["key"] != "rakuten" or r["date"] < LEAD_FROM:
+        return None
+    cond = r.get("condition_as_stated") or ""
+    spend, window = next_terms.first(next_terms.ASKED, cond), next_terms.first(next_terms.WITHIN, cond)
+    ends = [p for p in csv.DictReader(next_terms.PERIOD.open()) if p["date"] <= r["date"]]
+    if not spend or not window or not ends:
+        return None
+    now, spend, days, day = r["bonus_as_stated"].strip(), spend.group(1), f"{window.group(1)} days", _long(r["date"])
+    end = next_terms.said(ends[-1]["ends_as_stated"])
+    last, runs = next_terms.long(end), end >= date.fromisoformat(r["date"])
+    s1 = (f"The Rakuten sign-up bonus is {now} for a new member who joins through a member's referral link by {last} and spends {spend} on "
+          f"qualifying purchases within {days}." if runs else
+          f"The Rakuten sign-up bonus is {now} for a new member who joins through a member's referral link and spends {spend} on qualifying "
+          f"purchases within {days}. The last day to join in Rakuten's terms was {last}, and no new one was posted yet on {day}.")
+    got = [x for x in mine if (x.get("bonus_as_stated") or "").strip()]
+    same = len(got) > 1 and all(x["bonus_as_stated"].strip() == now for x in got)
+    s2 = (f"Read on Rakuten's own refer-a-friend page on {day}; it was {now} on all {len(got)} days read since {_long(got[0]['date'])}." if same else
+          f"Read on Rakuten's own refer-a-friend page on {day}. {history_sentence(mine)}")
+    desc = (f"Read {day}: {now} through a member's link, for joining by {last} and spending {spend} within {days}. Every daily reading in one table." if runs else
+            f"Read {day}: {now} through a member's link after {spend} spent within {days}; no new last day posted yet. Every daily reading in one table.")
+    return s1, s2, desc
+
+
 def _checked(b, c):
     """The day the program's fact-checked "how it works" page was last checked, long form; '' when it is not there."""
     try:
@@ -394,10 +424,13 @@ def _bonus_page(b, c, rows=None):
     e = lambda x: html.escape(x or "", quote=False)
     BASE, SITE, NAME, path, title = b.BASE, b.SITE, b.NAME, c["path"], c["title"]
     day, long = r["date"], _long(r["date"])
-    s1, s2 = answer_sentence(c, r), history_sentence(mine)
-    note, src = (r.get("note") or "").strip(), r["source_url"]
+    s1, s2, short = answer_sentence(c, r), history_sentence(mine), lead(c, r, mine)
+    note, src, words = (r.get("note") or "").strip(), r["source_url"], ""
+    if short:   # the condition in the page's own words leaves the first line and stands with the sentence the figure was taken from
+        s1, s2 = short[:2]
+        words = f' Its condition, word for word: "{(r.get("condition_as_stated") or "").strip().rstrip(".")}".'
     host = re.sub(r"^https?://(www[.])?", "", src).rstrip("/")
-    said = (f'<p>The sentence the figure was taken from, word for word: "{e(note)}".'
+    said = (f'<p>The sentence the figure was taken from, word for word: "{e(note)}".{e(words)}'
             + (' The page is written for the member who shares a code, so "you" is that member and "your friends" are the new users.'
                if c["key"] == "fetch" else ' The page is written for the member who shares a link, so "they" in its condition is the new member.'
                if c["key"] == "rakuten" else "") + "</p>") if note else ""
@@ -413,6 +446,7 @@ def _bonus_page(b, c, rows=None):
     if ev_q:
         faq = faq + [ev_q]
     desc = f'Read {long}: {c["program"]}\'s {c["page"]} states the bonus as {r["bonus_as_stated"].strip()}. Every daily reading in one table.'
+    desc = short[2] if short else desc
     body = f"""<div class="answer"><p>{e(s1)} {e(s2)}</p></div>
 <p class="disclosure">This page contains a referral link. We earn points or cash if you sign up through it. <a href="{BASE}disclosure/">How we earn</a>.</p>
 {b.mini_cta([c["key"]])}
@@ -452,7 +486,7 @@ def _bonus_page(b, c, rows=None):
     md_rows = "\n".join(f'| {x["date"]} | {(x["bonus_as_stated"] or "").strip() or none} | {(x["condition_as_stated"] or "").strip() or nocond} |' for x in shown)
     b.write(path + "index.md",
             f"# {title}\n\nSource: {SITE}{path}\nRead: {day}\nPublisher: {NAME} (independent; this page carries a disclosed referral link)\n\n"
-            f"{s1} {s2}\n\n" + (f'The sentence the figure was taken from: "{note}".\n\n' if note else "")
+            f"{s1} {s2}\n\n" + (f'The sentence the figure was taken from: "{note}".{words}\n\n' if note else "")
             + ev_md + three_md
             + f"## Every reading, newest first\n\nPage read: {src}\n\n| Date read | Bonus as stated | Condition as stated |\n|---|---|---|\n{md_rows}\n\n"
             + f"## The rules behind the figure\n\n{rules_md}\n\nThe sources and the full rules: {SITE}{c['how']}/\n"
