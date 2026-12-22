@@ -1,5 +1,5 @@
 ---
-title: How does Rakuten work, step by step?
+title: How does Rakuten cash back work, step by step?
 slug: how-does-rakuten-work-step-by-step
 description: How Rakuten works: join free, click through to a store, buy as usual. The store pays Rakuten, and Rakuten pays you part of it four times a year.
 topic: rakuten
