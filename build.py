@@ -4431,9 +4431,8 @@ def build():
             # owner 2026-12-14 (one move, one page): what each kind of item earns and what earns nothing, with the rate alert
             # and "what are you buying", directly under the short answer and the join buttons. Undo: extras_category.SLUGS = {}.
             body_html = extras_category.block(type("B", (), {"esc": staticmethod(esc), "BASE": BASE, "ALERTS_URL": ALERTS_URL}), extras_category.SLUGS[pg["slug"]]) + body_html
-        if pg["slug"] in extras_payday.SLUGS and "<h2>The honest sum</h2>" in body_html:
-            # engine desk 2026-12-15 (Perplexity): a date calculator, the one thing a summary cannot give. Undo: extras_payday.SLUGS = set().
-            body_html = body_html.replace("<h2>The honest sum</h2>", extras_payday.block(esc, *bonus_last_day()) + "<h2>The honest sum</h2>", 1)
+        # engine desk 2026-12-15 (Perplexity): a date calculator, the one thing a summary cannot give. Undo: extras_payday.SLUGS = {}.
+        body_html = extras_payday.put(pg["slug"], body_html, esc, *bonus_last_day())
         if pg["slug"] in HOLIDAY_SLUGS:
             # Outside review, Traffic Round 3: route Copilot's readers to a converting page. Cyber Monday is under E025 until 12-11.
             answer_html += holiday_today_html(with_join=pg["slug"] == "rakuten-black-friday-cash-back-2026")

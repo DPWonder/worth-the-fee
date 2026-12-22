@@ -7,7 +7,7 @@ cta: rakuten
 checked: 2026-12-21
 ---
 
-The Rakuten {{rkbonus:now}} bonus for joining through a member's link is paid weeks or months after you have made {{rkbonus:spend}} of qualifying purchases (orders that earn cash back), not on the day you join. {{payday}} The bonus goes out with that order's cash back. You have {{rkbonus:window}} from the day you join to make those purchases; buy later in that time and the payment comes later too. {{rkbonus:late}}
+The Rakuten {{rkbonus:now}} bonus for joining through a member's link is paid weeks or months after you have made {{rkbonus:spend}} of qualifying purchases (orders that earn cash back), not on the day you join. {{payday}} The calculator further down gives the last day to buy and the payment date for your own two dates. The bonus goes out with that order's cash back. You have {{rkbonus:window}} from the day you join to make those purchases; buy later in that time and the payment comes later too. {{rkbonus:late}}
 
 As read on December 21, 2026, the bonus is confirmed at the same time as the cash back on the qualifying order, typically 3 to 14 weeks after the purchase, and is then paid by the next of February 15, May 15, August 15 and November 15.
 
