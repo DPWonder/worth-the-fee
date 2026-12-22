@@ -36,7 +36,7 @@ DOMAIN = "itsworththefee.com"
 BASE = "/"
 SITE = f"https://{DOMAIN}/"
 NAME = "Worth the Fee"
-EMAIL = f"hello@{DOMAIN}"
+EMAIL = f"team@{DOMAIN}"   # owner 2026-12-22: the one mailbox we have. hello@ stood here from 2026-11-20 and never took mail ("Address not found"); test an address by a mail to it before it is printed
 TAGLINE = "Straight answers on whether a travel card or program is worth it for you."
 INDEXNOW_KEY = "7c1e5b0a9d4f4e3aa6b2c8d91f0e4a57"
 ANALYTICS = (ROOT / "analytics.html").read_text() if (ROOT / "analytics.html").exists() else ""
@@ -5447,12 +5447,14 @@ b.addEventListener('click',function(){{try{{localStorage.setItem('wtf_noga','1')
     changed = [u for u, _ in urls if before.get(u + "index.html") != _blob_id((OUT / u / "index.html").read_bytes())]
     # Owner 2026-12-22: a script or style that sits in every page is not news. Its repair would have told Bing and IndexNow that
     # 600 pages are new and pushed the pages that did change out of the day's quota. Compared: the page without its code
-    # (structured data stays in). The sitemap has done the same since 2026-12-05 (static_lastmod).
+    # (structured data stays in). The sitemap has done the same since 2026-12-05 (static_lastmod). The question box at the foot
+    # is left out too: a new contact address in it would have reported 600 pages (owner 2026-12-22).
+    bare = lambda x: _CODE.sub(b"", _ASK.sub(b"", x))
     old = published_texts([before[u + "index.html"] for u in changed if u + "index.html" in before])
     quiet = {u for u in changed if before.get(u + "index.html") in old
-             and _CODE.sub(b"", old[before[u + "index.html"]]) == _CODE.sub(b"", (OUT / u / "index.html").read_bytes())}
+             and bare(old[before[u + "index.html"]]) == bare((OUT / u / "index.html").read_bytes())}
     if quiet:
-        print(f"{len(quiet)} pages differ only in their scripts or styles: not reported to search engines")
+        print(f"{len(quiet)} pages differ only in their scripts, styles or question box: not reported to search engines")
     changed = [u for u in changed if u not in quiet]
     (ROOT / "changed-urls.txt").write_text("".join(SITE + u + "\n" for u in changed))
     # Owner 2026-12-08 (huddle): the pages Bing should get first: new pages, protected pages and hand-written pages re-checked today.

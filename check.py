@@ -110,6 +110,13 @@ for _sel, _rule in re.findall(r"([^{}]+)\{([^{}]*)\}", _css):
     if (bool(re.search(r"background(?:-color)?" + _fixed, _rule)) != bool(re.search(r"(?<![-\w])color" + _fixed, _rule))
             and _sel not in READABLE and not re.search(r"(?:^|[}\s])" + re.escape(_sel) + r"\s*\{", _dark)):
         problems.append(f"style.css: '{_sel}' fixes only its background or only its words; in dark mode they can come too close to read")
+
+# Owner 2026-12-22: the contact page and the question box gave an address of ours that did not exist, for 32 days; every mail to it went back.
+# A mail server says yes to any name at first, so only a mail that arrived proves an address. Send one, see it arrive, then add the name here.
+MAILBOXES = {"team"}
+for _f in [*(ROOT / "content").glob("*.md"), *(ROOT / "static").rglob("*.txt"), *(ROOT / "static").rglob("*.html"), *ROOT.glob("*.py"), *ROOT.glob("*.js"), *ROOT.glob("*.html")]:
+    for _a in sorted(set(re.findall(r"([\w.+-]+)@(?:itsworththefee\.com|\{DOMAIN\})", _f.read_text(errors="replace"))) - MAILBOXES):
+        problems.append(f"{_f.relative_to(ROOT)}: prints {_a}@, an address nobody has shown to take mail (MAILBOXES in check.py)")
 print(f"{len(pages)} pages checked, {len(problems)} problems")
 for x in problems:
     print(" -", x)
