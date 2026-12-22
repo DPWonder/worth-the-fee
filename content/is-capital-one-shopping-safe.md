@@ -1,13 +1,15 @@
 ---
-title: Is Capital One Shopping legit and safe? Who runs it, what it collects
+title: "Is Capital One Shopping legit? Reviews, complaints and privacy"
 slug: is-capital-one-shopping-safe
-description: Read December 4, 2026: it is legit, run by a Capital One company. Its extension collects pages viewed, prices and purchases, per its privacy policy.
+description: "Yes, a Capital One company runs it. App Store 4.9 of 5; Trustpilot 1.1, with 92% of 523 reviews one-star (December 22). What it collects about you."
 topic: more
 cta: capitaloneshopping
-checked: 2026-12-04
+checked: 2026-12-22
 ---
 
-Yes, Capital One Shopping is a legitimate service run by Capital One Shopping Holdings, LLC, part of Capital One, which bought it as Wikibuy in 2018; as read on December 4, 2026, its privacy policy says the browser extension may collect the pages you view, prices, your purchase history and the coupons you use. Whether that is safe for you depends on whether you accept that collection in exchange for coupons and rewards.
+Yes, Capital One Shopping is legit: it is run by Capital One Shopping Holdings, LLC, part of Capital One, which bought it as Wikibuy in 2018. Its reviews are split. Apple's App Store showed 4.9 of 5 from 1.8 million ratings on December 4, 2026; Trustpilot showed 1.1 of 5 on December 22, with 92% of 523 reviews one-star. By Trustpilot's own summary, most describe rewards or discounts that disappeared or were marked ineligible after the purchase.
+
+Is it safe? Its privacy policy says the browser extension may collect the pages you view, prices, your purchase history and the coupons you use. Whether that is safe for you depends on whether you accept that collection in exchange for coupons and rewards.
 
 This page is information, not financial advice. The button on this page is this site's own referral link; if you join through it and qualify, the person who runs this site also gets Capital One Shopping rewards. That is a reason to check the claims here against the sources listed at the bottom.
 
@@ -49,16 +51,18 @@ The privacy policy lists these options:
 
 The policy says the service does not respond to Do Not Track signals.
 
-## Ratings, with counts and the date read
+## Reviews and complaints, with counts and the date read
 
-| Where | Rating | Count | Read |
-|---|---|---|---|
-| Chrome Web Store (extension) | 4.1 of 5 | 18.2K ratings; 11,000,000 users | December 4, 2026 |
-| Apple App Store (iPhone app) | 4.9 of 5 | 1.8M ratings | December 4, 2026 |
-| Trustpilot (capitaloneshopping.com) | TrustScore 1.1 of 5 | 511 reviews; 92% one-star; profile unclaimed | December 4, 2026 |
-| Better Business Bureau | No profile found | A search for "Capital One Shopping" and for capitaloneshopping.com returned no business profile | December 4, 2026 |
+| Where | Rating | Count and day read |
+|---|---|---|
+| Apple App Store (iPhone app) | 4.9 of 5 | 1.8M ratings; December 4, 2026 |
+| Chrome Web Store (extension) | 4.1 of 5 | 18.2K ratings, 11,000,000 users; December 4, 2026 |
+| Trustpilot | 1.1 of 5 | 523 reviews, 92% one-star, profile not claimed by the company; December 22, 2026 |
+| Better Business Bureau | No profile found | The first page of a search showed Capital One's bank and other companies, not this service; December 22, 2026 |
 
-The stores and Trustpilot draw from different groups of people. Store ratings come from people who installed the tool. Trustpilot reviews are written by people who chose to post there, and its profile had not been claimed by the company. A BBB rating for Capital One Shopping is not confirmed; the BBB says a missing profile is not a rating.
+The app stores and Trustpilot draw from different groups of people. Store ratings come from people who installed the tool. Trustpilot reviews are written by people who chose to post there. The BBB says a missing profile is not a rating.
+
+What the complaints on Trustpilot are about, by its own summary of recent reviews: mostly rewards or discounts that disappeared or were marked ineligible after the purchase; also support that did not help, website problems, and gift cards that showed no balance. To keep a purchase from being marked ineligible, activate the offer, turn other extensions off and finish the order in the same visit; the causes are listed on [does Capital One Shopping really work](/does-capital-one-shopping-really-work/). Rakuten, BeFrugal and TopCashback are compared the same way on [is Rakuten legit](/is-rakuten-legit-how-it-makes-money/).
 
 ## Legit is not the same as cash
 
@@ -79,7 +83,7 @@ On a phone the extension is the Safari one: read December 6, 2026, a referral li
 ## Quick answers
 
 **Is Capital One Shopping legit?**
-Yes. Its terms name Capital One Shopping Holdings, LLC, and CNBC reported Capital One bought it, as Wikibuy, in November 2018.
+Yes. Its terms name Capital One Shopping Holdings, LLC, and CNBC reported Capital One bought it, as Wikibuy, in November 2018. Its Trustpilot score is 1.1 of 5 from 523 reviews (read December 22, 2026).
 
 **What data does the Capital One Shopping extension collect?**
 Per its privacy policy: pages you view, prices, purchase history and prices paid, coupons used, redemptions, general location and technical data.
