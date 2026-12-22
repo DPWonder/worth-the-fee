@@ -11,6 +11,7 @@ A page stays open to Google when any of these is true:
      without it the rule went in a circle. A page was closed because nobody opened it, and nobody from Google could open it because it was
      closed; "is rakuten worth it" (390 a month) and "is topcashback legit" (320) were shut that way.
 Joining pages, hubs, trust pages, protected pages and pages under a week old are open whatever this list says (build.py).
+A page listed in research/google-close.txt stays out until a person opens it or an assistant names it, whatever rules 2 and 3 say (prepared 2026-12-22; no such file, no effect).
 
 Why (owner, 2026-12-21): the list had stood still since Dec 10, and the trim built on it looked at our visitors only, so it had closed pages
 Google holds and pages Google often shows. The three readings are private files the numbers run saves on Mondays:
@@ -88,6 +89,11 @@ def main():
             why.setdefault(r["page"], f"asked {r['a_month']}x a month")
     for s in named() & old:   # an assistant's mention keeps a page, it does not open one
         why.setdefault(s, "named by an assistant")
+    shut = ROOT / "research" / "google-close.txt"
+    if shut.exists():
+        back = {r["page"] for r in ga if int(r["views"])} | named()
+        for s in {l.strip() for l in shut.read_text().splitlines() if l.strip() and not l.startswith("#")} - back:
+            why.pop(s, None)
     new = {s for s in why if s != "HOME" and exists(s)}
     print(f"google-keep: {len(old)} before, {len(new)} now; opened {len(new - old)}, taken out {len(old - new)}")
     print("  in :", ", ".join(f"{s} ({why[s]})" for s in sorted(new - old)))
