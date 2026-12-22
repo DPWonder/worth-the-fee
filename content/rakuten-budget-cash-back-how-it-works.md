@@ -24,7 +24,7 @@ This page is information, not financial advice. Rates change daily, so check Bud
 
 ## How Budget's rate moved
 
-This site added Budget to its 5 AM Pacific reading on November 29.
+This site added Budget to its morning reading on November 29.
 
 | Morning reading (2026) | Budget on Rakuten |
 |---|---|
