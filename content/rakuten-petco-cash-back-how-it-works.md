@@ -1,13 +1,13 @@
 ---
 title: Rakuten and Petco: how the cash back works and what is excluded
 slug: rakuten-petco-cash-back-how-it-works
-description: 2% on December 20, 2026, down from 15% on Dec 19. Grooming, training, pharmacy, gift cards and repeat deliveries after the first are excluded.
+description: 10% on December 22, 2026, up from 2% on Dec 21. Grooming, training, pharmacy, gift cards and repeat deliveries after the first are excluded.
 topic: rakuten
 cta: rakuten
-checked: 2026-12-20
+checked: 2026-12-22
 ---
 
-Yes. On Sunday, December 20, 2026, Rakuten's Petco page showed 2% cash back, down from 15% on December 19. On Saturday, December 19, 2026, Rakuten's Petco page showed 15% cash back, up from 2% on December 18. On Tuesday, December 15, 2026, Rakuten's Petco page showed 2% cash back, down from 10% on December 14. On Monday, December 14, it showed 10% cash back, after 2% on December 2 to 13 and 10% on December 1. On November 25, 2026, it showed 2% online and 2% in stores. Grooming, training, pharmacy items, Vital Care, gift cards, donations and every repeat delivery after the first earn nothing.
+Yes. On Tuesday, December 22, 2026, Rakuten's Petco page showed 10% cash back, up from 2% on December 21. On Sunday, December 20, 2026, Rakuten's Petco page showed 2% cash back, down from 15% on December 19. On Saturday, December 19, 2026, Rakuten's Petco page showed 15% cash back, up from 2% on December 18. On Tuesday, December 15, 2026, Rakuten's Petco page showed 2% cash back, down from 10% on December 14. On Monday, December 14, it showed 10% cash back, after 2% on December 2 to 13 and 10% on December 1. On November 25, 2026, it showed 2% online and 2% in stores. Grooming, training, pharmacy items, Vital Care, gift cards, donations and every repeat delivery after the first earn nothing.
 
 This page is information, not financial advice. Rates change daily, so check the store page on Rakuten on the day you buy. For this morning's headline rate at other stores, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
@@ -99,7 +99,7 @@ The posting line says cash back is added to the Rakuten account "tomorrow". That
 ## Quick answers
 
 **What rate does Rakuten pay at Petco?**
-2% on December 20, 2026, down from 15% on December 19. 15% on December 19, 2026, up from 2% on December 18. 2% on December 15, 2026, down from 10% on December 14. 10% on December 14, 2026, up from 2% on December 2 to 13. It was 25% on Black Friday and 20% on Cyber Monday. Rates change daily.
+10% on December 22, 2026, up from 2% on December 21. 2% on December 20, 2026, down from 15% on December 19. 15% on December 19, 2026, up from 2% on December 18. 2% on December 15, 2026, down from 10% on December 14. 10% on December 14, 2026, up from 2% on December 2 to 13. It was 25% on Black Friday and 20% on Cyber Monday. Rates change daily.
 
 **Do Petco Repeat Delivery orders earn cash back?**
 The first delivery does. Later deliveries do not.

@@ -1,13 +1,13 @@
 ---
 title: Free Shipping Day 2026 and Rakuten: December 14, and is there extra cash back?
 slug: rakuten-free-shipping-day-2026
-description: Read December 10, 2026: Free Shipping Day was listed for Monday, December 14. Rakuten has no event page for it; Dyson 12%, Jared 10% on Green Monday's.
+description: "Free Shipping Day was listed for Monday, December 14, 2026; Rakuten had no event page for it. Read {{rates_read}}: Dyson {{rate:Dyson}}, Jared {{rate:Jared}}."
 topic: rakuten
 cta: rakuten
-checked: 2026-12-21
+checked: 2026-12-22
 ---
 
-Free Shipping Day, December 14, has passed; on December 21, 2026, Rakuten showed Dyson at 15%, Jared 6%, Sam's Club 3% and Shutterfly 2%. On the morning of December 10, 2026, four days before Free Shipping Day (listed for Monday, December 14), Rakuten still had no Free Shipping Day event: rakuten.com/free-shipping-day sent visitors to its 404 page, and the organizer's site, freeshippingday.com, did not answer. Rakuten's Green Monday page, for the same day, still said "Green Monday is coming soon!" but its top row that morning showed Dyson 12% (was 1%), Jared 10% (was 2%), Shutterfly 4% (was 2%) and Sam's Club 2% (was 1%). USPS's send-by dates for Christmas in the lower 48 are a week away: December 17 for Ground Advantage, 18 for Priority Mail.
+Free Shipping Day, December 14, has passed; on {{rates_read}}, Rakuten showed Dyson at {{rate:Dyson}}, Jared {{rate:Jared}}, Sam's Club {{rate:Sam's Club}} and Shutterfly {{rate:Shutterfly}}. On the morning of December 10, 2026, four days before Free Shipping Day (listed for Monday, December 14), Rakuten still had no Free Shipping Day event: rakuten.com/free-shipping-day sent visitors to its 404 page, and the organizer's site, freeshippingday.com, did not answer. Rakuten's Green Monday page, for the same day, still said "Green Monday is coming soon!" but its top row that morning showed Dyson 12% (was 1%), Jared 10% (was 2%), Shutterfly 4% (was 2%) and Sam's Club 2% (was 1%). USPS's send-by dates for Christmas in the lower 48 have passed: December 17 for Ground Advantage, 18 for Priority Mail.
 
 Free Shipping Day 2026 was listed for Monday, December 14, the same day as Green Monday, and as of the morning of December 6, 2026, Rakuten had announced no Free Shipping Day cash back event: rakuten.com/free-shipping-day sent visitors to another page. The rates that morning on Rakuten's Green Monday page were the day's raised rates, such as Chewy 6% (was 2%), adidas up to 8% (was 2%) and HSN 6% (was 2%).
 
@@ -19,7 +19,7 @@ This page is information, not financial advice. Rates change daily, so the rate 
 
 | Question | Answer, as read December 6, 2026 |
 |---|---|
-| Date | Monday, December 14, 2026, as listed by the calendar site National Today. **Not confirmed** by the event's own site, which could not be read |
+| Date | Monday, December 14, 2026, as listed by the calendar site National Today (read again December 22). **Not confirmed** by the event's own site, which could not be read |
 | Same day as | Green Monday, which Rakuten's blog dates to December 14 |
 | Rakuten Free Shipping Day event | Not announced; rakuten.com/free-shipping-day redirects |
 | Rakuten Green Monday event | Not announced; its page reads "Green Monday is coming soon!" |
@@ -122,6 +122,6 @@ Yes, by the calendar listings: both fall on Monday, December 14, 2026.
 - [Rakuten blog: Green Monday 2026](https://www.rakuten.com/blog/green-monday-deals/), dated December 4, 2026, read December 6
 - [Rakuten: Free Shipping deals](https://www.rakuten.com/free-shipping), read December 6, 2026
 - [Rakuten: Promotions page](https://www.rakuten.com/f/promotion), read December 6, 2026
-- [National Today: Free Shipping Day](https://nationaltoday.com/free-shipping-day/), read December 6, 2026
-- [USPS: 2026 holiday shipping deadlines](https://www.usps.com/holiday/holiday-shipping-dates.htm)
+- [National Today: Free Shipping Day](https://nationaltoday.com/free-shipping-day/), read December 6 and 22, 2026
+- [USPS: 2026 holiday shipping deadlines](https://www.usps.com/holiday/holiday-shipping-dates.htm), read December 22, 2026
 - This site's daily readings of Rakuten store pages: [Rakuten rate history](/rakuten-rate-history/)

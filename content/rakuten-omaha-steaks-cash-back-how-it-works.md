@@ -1,13 +1,13 @@
 ---
 title: "Rakuten Omaha Steaks cash back today: the rate and what is excluded"
 slug: rakuten-omaha-steaks-cash-back-how-it-works
-description: 12% on December 19, 2026, up from 8% on Dec 18. Only gift cards are excluded, and cash back posts the same day.
+description: 4% on December 22, 2026, down from 12% on Dec 21. Only gift cards are excluded, and cash back posts the same day.
 topic: rakuten
 cta: rakuten
-checked: 2026-12-19
+checked: 2026-12-22
 ---
 
-Yes. On Saturday, December 19, 2026, Rakuten's Omaha Steaks page showed 12% cash back, up from 8% on December 18. On Friday, December 18, 2026, Rakuten's Omaha Steaks page showed 8% cash back, down from 10% on December 17. On Thursday, December 17, 2026, Rakuten's Omaha Steaks page showed 10% cash back, up from 8% on December 16. On Tuesday, December 15, 2026, Rakuten's Omaha Steaks page showed 8% cash back, down from 10% on December 14. On Monday, December 14, it showed 10% cash back, after 20% on December 13 and 12% on December 11 to 12. At midday on December 3, 2026, Rakuten's Omaha Steaks page showed 10% cash back, marked "was 4%"; the same page had read 4% at 5 AM Pacific that morning, so the rate rose during the day. The only exclusion listed is gift cards, bought or used, and the page says cash back is added to the Rakuten account the same day.
+Yes. On Tuesday, December 22, 2026, Rakuten's Omaha Steaks page showed 4% cash back, down from 12% on December 21. On Saturday, December 19, 2026, Rakuten's Omaha Steaks page showed 12% cash back, up from 8% on December 18. On Friday, December 18, 2026, Rakuten's Omaha Steaks page showed 8% cash back, down from 10% on December 17. On Thursday, December 17, 2026, Rakuten's Omaha Steaks page showed 10% cash back, up from 8% on December 16. On Tuesday, December 15, 2026, Rakuten's Omaha Steaks page showed 8% cash back, down from 10% on December 14. On Monday, December 14, it showed 10% cash back, after 20% on December 13 and 12% on December 11 to 12. At midday on December 3, 2026, Rakuten's Omaha Steaks page showed 10% cash back, marked "was 4%"; the same page had read 4% at 5 AM Pacific that morning, so the rate rose during the day. The only exclusion listed is gift cards, bought or used, and the page says cash back is added to the Rakuten account the same day.
 
 This page is information, not financial advice. Rates change daily and, as this one shows, sometimes during the day, so check Omaha Steaks' page on Rakuten when you buy. For this morning's rate at every store this site reads, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
@@ -120,7 +120,7 @@ Joining costs nothing; the one fee in the terms is covered in [is Rakuten free](
 ## Quick answers
 
 **What rate does Rakuten pay at Omaha Steaks?**
-12% on December 19, 2026, up from 8% on December 18. 8% on December 18, 2026, down from 10% on December 17. 10% on December 17, 2026, up from 8% on December 16. 8% on December 15, 2026, down from 10% on December 14. 10% on December 14, 2026, down from 20% on December 13. On December 3 it rose from 4% in the morning to 10% at midday, marked "was 4%".
+4% on December 22, 2026, down from 12% on December 21. 12% on December 19, 2026, up from 8% on December 18. 8% on December 18, 2026, down from 10% on December 17. 10% on December 17, 2026, up from 8% on December 16. 8% on December 15, 2026, down from 10% on December 14. 10% on December 14, 2026, down from 20% on December 13. On December 3 it rose from 4% in the morning to 10% at midday, marked "was 4%".
 
 **What is excluded at Omaha Steaks?**
 Only gift cards: buying one, or paying with one, earns nothing.
