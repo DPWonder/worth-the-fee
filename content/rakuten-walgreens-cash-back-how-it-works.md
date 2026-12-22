@@ -50,6 +50,12 @@ The Walgreens terms say that using coupon codes not listed on Rakuten may void c
 
 The page also says Walgreens has digital coupons in its own app. The terms do not say whether a digital coupon clipped in the Walgreens app counts as a code not listed on Rakuten. Not confirmed.
 
+## FSA money that expires on December 31
+
+Walgreens' own FSA page, read December 22, 2026, says that an order paid with an FSA debit card has to be placed by December 28, 2026 when the money expires on December 31, because the card is charged only once the order has shipped. The same page gave 25% off regular priced eligible items with the code FSA25.
+
+For the cash back, two things follow. Rakuten's terms for Walgreens, as read on December 22, 2026, do not mention FSA cards, so whether an order paid with one earns is not confirmed. And a code that Rakuten does not list may void the cash back, and with it a new member's {{rkbonus:now}} bonus. 25% off is worth more than {{rate:Walgreens}} back, so use the code here and start the bonus with another order. Pharmacy items earn nothing.
+
 ## Pickup, app and stores
 
 - **Pickup.** The page describes same-day pickup for photo orders. The cash back terms do not mention pickup. Not confirmed.
@@ -100,3 +106,4 @@ Joining costs nothing; the one fee in the terms is covered in [is Rakuten free](
 - [Rakuten: Walgreens store page](https://www.rakuten.com/walgreens.com)
 - [Rakuten: Why didn't I earn cash back?](https://www.rakuten.com/help/article/why-didnt-i-earn-cash-back-360036367393)
 - [Rakuten: In-store offers](https://www.rakuten.com/in-store)
+- [Walgreens: FSA and HSA eligible items](https://www.walgreens.com/topic/store/fsa/shop_fsa.jsp)
