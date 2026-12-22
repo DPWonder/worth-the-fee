@@ -8,28 +8,28 @@ from: 2027-01-01
 checked: 2026-12-21
 ---
 
-Yes, the {{rkbonus:now}} bonus is a real offer written into Rakuten's own referral terms, but it is conditional and it is not paid for joining alone. As read on {{rkbonus:day}}, a new member who joins through a member's referral link gets {{rkbonus:now}} after qualifying purchases totaling at least {{rkbonus:spend}} within {{rkbonus:window}}, and the money comes with a later cash back payment, not on the day of the purchase.
+Yes, the Rakuten {{rkbonus:now}} bonus is real and legitimate: an offer for new members in Rakuten's official referral terms. It is conditional, and it is not paid for joining alone. As read on {{rkbonus:day}}, a new member who joins through a member's referral link gets {{rkbonus:now}} after qualifying purchases totaling at least {{rkbonus:spend}} within {{rkbonus:window}}, and the money comes with a later cash back payment, not on the day of the purchase.
 
 **Is it open today?** {{rkbonus:status}} {{rkbonus:moved}}
 
 
+**What this site's own account shows.** The button on this page is a member's link, so this site sees the referring side of the same offer. Read on December 21, 2026, its Rakuten account lists new members who joined through the link and met the conditions, at $50 each. The first of those $50 rewards are confirmed; none is paid out yet, because the next payment date is February 15, 2027. What Rakuten credits to the new members themselves is not visible there.
+
 Read December 7, 2026: Rakuten's help center also carries a $100 sign-up bonus for some new members, where Rakuten shows it: install the browser extension and make 3 qualifying purchases of $35 or more within 45 days; it cannot be combined with the referral bonus. All three routes side by side: [Rakuten sign-up bonus right now](/rakuten-sign-up-bonus-december-2026/).
 
-Read December 8, 2026 at 11:30 PM PT on SoFi's own promotion page: there is a fourth, narrower $50 Welcome Bonus, only for SoFi Plus members who create a new Rakuten account from the link in a marketing message sent to them directly by SoFi; it pays after $50 of qualifying purchases within 90 days and is not combinable with the referral bonus.
+SoFi Plus members may also be sent a separate $50 Welcome Bonus link by SoFi; it too asks for $50 of purchases within 90 days, and it does not combine with the referral bonus (SoFi's promotion page, read December 8, 2026).
 
 This page is information, not financial advice. The button on this page is this site's own refer-a-friend link, and if you join through it and qualify, the person who runs this site also gets a {{rkbonus:now}} bonus from Rakuten. That is a reason to check the claims here against Rakuten's pages, which are listed at the bottom.
 
 ## Rakuten has {{rkbonus:two}}: which one you are looking at
 
-The referral link's column was read on {{rkbonus:day}}, the other two on {{rkbonus:others}}. All are real, they have different conditions, and a new member gets only one. People who ask whether "the $50" is real have often seen one and been told the conditions of the other.
+The referral link's row was read on {{rkbonus:day}}, the other two on {{rkbonus:others}}. All are real, they have different conditions, and a new member gets only one. People who ask whether "the $50" is real have often seen one and been told the conditions of the other.
 
-| | Through a member's referral link | Rakuten's own $50 page (rakuten.com/50) | Rakuten's store pages, no referral |
-|---|---|---|---|
-| Bonus shown | {{rkbonus:now}} | $50 | $10 |
-| What a new member must do | Join through the link, then make qualifying purchases that total at least {{rkbonus:spend}} | Join from that page, install Rakuten's browser extension, then make 3 qualifying purchases of $25 or more each | Join without a link, then make $25 of qualifying purchases |
-| Least you can spend | {{rkbonus:spend}}, in any number of orders | $75, in three orders | $25 |
-| Time limit | {{rkbonus:window}} from joining | Your first 30 days | 90 days from joining |
-| Browser extension needed | No | Yes | No |
+| Where you join | You get | What a new member must do |
+|---|---|---|
+| A member's referral link | {{rkbonus:now}} | Qualifying purchases that total at least {{rkbonus:spend}}, in any number of orders, within {{rkbonus:window}} of joining. No browser extension needed |
+| Rakuten's own $50 page (rakuten.com/50) | $50 | Install Rakuten's browser extension, then make 3 qualifying purchases of $25 or more each ($75 in all) in the first 30 days |
+| Rakuten's store pages, no referral | $10 | Qualifying purchases of at least $25 within 90 days of joining. No browser extension needed |
 
 Read December 7, 2026: Rakuten's help-center terms for its own $50 Cash Back Bonus (article updated December 4, 2026) say 3 qualifying purchases of $25 or more "within 45 days of sign up", with the browser extension installed and kept until the bonus is paid, while the rakuten.com/50 page read on December 5 said 30 days. If the two differ on the day you join, plan on the shorter one.
 

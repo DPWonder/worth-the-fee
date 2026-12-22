@@ -426,6 +426,7 @@ def bonus_tokens(text, where=""):
       {{rkbonus:yes}} {{rkbonus:short}} {{rkbonus:open}} {{rkbonus:wait}}   is today's amount the highest: one word, a phrase, the opening
                                                  sentence, and what the record says about waiting. True both ways round.
       {{rkbonus:days}} {{rkbonus:since}} {{rkbonus:same}}   mornings read, the first of them, and whether the amount moved
+      {{rkbonus:month}}   the month and year of the newest reading ("December 2026")
       {{rkbonus:moved}} {{rkbonus:table}}   the last days the $50 has outlived; every dated amount, newest first"""
     if "{{rkbonus:" not in text:
         return text
@@ -488,7 +489,7 @@ def bonus_tokens(text, where=""):
             "moved": (f"The $50 has outlived {word(len(gone))} last days in a row{', one at the end of each quarter' if quarterly else ''}: "
                       f"{', '.join(names[:-1])} and {names[-1]} all passed, and it was still on offer afterward."
                       + ("" if now == "$50" or not fifty else f" The last morning it was read was {long(fifty[-1])}.")),
-            "days": str(len(live)), "since": long(first), "same": same, "iso": last.isoformat(),
+            "days": str(len(live)), "since": long(first), "same": same, "iso": last.isoformat(), "month": f"{last:%B} {last.year}",
             "table": "| When | New member got | After spending | Who dated it |\n|---|---|---|---|\n" + "\n".join(table)})
         _RKBONUS.update(next_terms.tokens())
 
