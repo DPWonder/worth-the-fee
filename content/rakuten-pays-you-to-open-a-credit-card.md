@@ -1,0 +1,82 @@
+---
+title: "Does Rakuten pay you to open a credit card? {{rkcards:listed}} cards, up to {{rkcards:max}}"
+slug: rakuten-pays-you-to-open-a-credit-card
+description: "Yes. Read {{rkcards:day}}: Rakuten pays up to {{rkcards:max}} for a new, approved card from its list of {{rkcards:listed}}, usually on top of the bank's own welcome offer."
+topic: rakuten
+cta: rakuten
+checked: 2026-12-21
+---
+
+Yes. Rakuten's public credit card page, read signed out on {{rkcards:day}}, listed {{rkcards:listed}} cards that earn cash back when a new account is approved. At the top of the list: {{rkcards:top}}. Cards above the earlier amount Rakuten shows beside them: {{rkcards:raised}}. Rakuten pays this itself, so on a bank's card it comes on top of the bank's own welcome offer. You need a Rakuten account that pays cash, not points, before you apply.
+
+This page is information, not financial advice. The button on this page is this site's own refer-a-friend link to Rakuten; if you join through it and qualify, the person who runs this site also gets a $50 bonus from Rakuten. This site earns nothing from the card applications below.
+
+## What Rakuten pays, card by card
+
+{{rkcards:table}}
+
+One exception may be Rakuten's own American Express card: The Points Guy's review of October 2025 gives it a welcome offer of $100, the same amount this list showed on December 21, 2026, so the two may be one payment.
+
+Amounts differ from one account to another and change within days, as Doctor of Credit's December 2026 posts report. The figure in your own Rakuten account when you press through is the one that counts.
+
+## Is it high right now, or better to wait?
+
+Doctor of Credit keeps a dated log of these amounts. On December 19, 2026 it put the Citi cards, at $325 for Strata Elite and $255 for the other three, level with or above the highest it had seen; on December 16 the same cards stood at $300 and $225. Its highest Bank of America entries include Travel Rewards at $400 on September 28 and Premium Rewards at $425 on October 6. Rakuten gives no end date, and the amounts can fall fast: in November one Frequent Miler reader saw the Citi cards go from $150 back to $50 from one day to the next, and on November 23 Doctor of Credit listed $145 to $175 again. The "earlier amount" in the table is the one Rakuten prints beside the new one, not last week's figure.
+
+## Can a brand-new Rakuten member get it?
+
+Thrifty Traveler's July 2026 guide to one of the Citi offers counts both the $50 and the card payment for someone new to Rakuten. Rakuten's pages for the Citi cards ask for a new, approved cardholder and one card bonus per Rakuten account; they set no minimum time as a member. A first-hand report from a brand-new member was not found.
+
+For someone who has already decided to apply, the order matters:
+
+1. Join Rakuten and stay signed in.
+2. Leave your payout set to cash. Rakuten's terms say members paid in Membership Rewards points do not get promotions from certain other US card issuers, and Doctor of Credit reports that since October 28, 2026 the Bank of America cards pay on cash accounts only, not Bilt.
+3. Open the card's page on Rakuten and check the amount shown to you.
+4. Press through and finish the whole application in the same browser session.
+5. Keep the card open for at least 3 months. Rakuten says the cash back is added within a few months.
+
+## Three payments, three sets of rules
+
+| Payment | Who pays | What it takes |
+|---|---|---|
+| Card bonus on Rakuten | Rakuten | A new, approved account applied for through Rakuten |
+| The bank's welcome offer | The bank | The bank's own spending requirement and eligibility rules |
+| {{rkbonus:now}} new-member bonus | Rakuten | Joining through a member's link and {{rkbonus:spend}} of qualifying purchases within {{rkbonus:window}} (read {{rkbonus:day}}) |
+
+Thrifty Traveler says a card application does not count as spending toward the $50 bonus. What does count is on [qualifying purchases](/rakuten-bonus-qualifying-purchase-what-counts/).
+
+## What it does not combine with
+
+- **Another application link.** An application through a friend's referral link or the bank's own page does not earn Rakuten's cash back.
+- **A second card.** Rakuten's Citi pages say one card bonus per member account, so a second one may not pay.
+- **A card you already have.** Using an existing card does not qualify.
+
+Only the Citi conditions were read; the others are on each card's own Rakuten page.
+
+## Who should skip it
+
+- Anyone who would carry a balance. Interest would soon cost more than the bonus.
+- Anyone about to apply for a mortgage or another large loan; a new application can affect your credit score.
+- Anyone who would open a card with an annual fee only for this payment.
+
+## Quick answers
+
+**Does Rakuten really pay for a credit card approval?**
+Yes, for the cards on its credit card page. At the top of the list on {{rkcards:day}}: {{rkcards:top}}, then {{rkcards:second}}.
+
+**Do I still get the bank's welcome bonus?**
+Yes, on a bank's card, if you meet the bank's own rules. Rakuten's payment is separate.
+
+**How long does Rakuten take to pay it?**
+Rakuten's Citi pages say within a few months, and the card has to stay open for at least 3 months.
+
+## Sources
+
+- [Rakuten: Credit cards](https://www.rakuten.com/banking-finance/credit-cards)
+- [Rakuten: Citi Double Cash Card](https://www.rakuten.com/shop/citidoublecashcard)
+- [Rakuten: Membership Rewards points terms](https://www.rakuten.com/help/article/american-express-membership-rewards-points-at-rakuten-terms-360017609913)
+- [Doctor of Credit: Citi cards on Rakuten](https://www.doctorofcredit.com/rakuten-adds-more-citi-cards-to-portal/)
+- [Doctor of Credit: Bank of America cards on Rakuten](https://www.doctorofcredit.com/rakuten-adds-bank-of-america-cards-to-portal-up-to-150/)
+- [Frequent Miler: Rakuten cash back on Citi cards](https://frequentmiler.com/rakuten-offering-cashback-on-citi-cards/)
+- [The Points Guy: Rakuten American Express card review](https://thepointsguy.com/credit-cards/reviews/rakuten-american-express-review/)
+- [Thrifty Traveler: Citi Strata Premier through Rakuten](https://thriftytraveler.com/deals/credit-card/citi-strata-premier-rakuten-offer/)
