@@ -34,20 +34,20 @@ The FAQ says the wait depends on the store's return policy and payment cycle. Th
 
 ## A worked example at today's rates
 
-The rates below are BeFrugal's headline store rates read on December 4, 2026. Of 324 stores this site read on BeFrugal that day, 264 showed cash back and 52 showed an "up to" figure. The sums are this site's arithmetic on a $100 order before tax and shipping.
+These are the headline rates BeFrugal's store pages showed on the morning of {{bf:day}}. On $100 before tax and shipping, each percent is a dollar.
 
-| Store | Rate read December 4 | Cash back on $100 |
-|---|---|---|
-| Old Navy | 9% | $9.00 |
-| Lenovo | 9% | $9.00 |
-| Macy's | 7.5% | $7.50 |
-| Kohl's | 7% | $7.00 |
-| Ulta | 7% | $7.00 |
-| Chewy | 6% | $6.00 |
-| Nike | 6% | $6.00 |
-| Sephora | 5% | $5.00 |
-| Target | 0.1% | $0.10 |
-| Walmart | Up to 18% | Depends on the category |
+| Store | BeFrugal's rate |
+|---|---|
+| Old Navy | {{bfrate:Old Navy}} |
+| Lenovo | {{bfrate:Lenovo}} |
+| Macy's | {{bfrate:Macy's}} |
+| Kohl's | {{bfrate:Kohl's}} |
+| Ulta | {{bfrate:Ulta}} |
+| Chewy | {{bfrate:Chewy}} |
+| Nike | {{bfrate:Nike}} |
+| Sephora | {{bfrate:Sephora}} |
+| Target | {{bfrate:Target}} |
+| Walmart | {{bfrate:Walmart}} |
 
 BeFrugal's terms work cash back out on the net sale: the total less tax, shipping and other fees. An "up to" rate is the top category only. Which site paid most at each store today is on [which cash back site pays most today](/which-cash-back-site-pays-most-today/).
 

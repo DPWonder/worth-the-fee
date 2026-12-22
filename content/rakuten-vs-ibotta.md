@@ -7,7 +7,7 @@ cta: rakuten, fetch
 checked: 2026-12-02
 ---
 
-As read on December 2, 2026, Rakuten pays a percentage of an order you start from its site (a $100 Macy's order at today's 6% rate earns $6), sent four times a year once you have $5, while Ibotta pays fixed amounts on specific items you add to a list, proven with a receipt or a linked store loyalty account and withdrawn on request once you have $20. You can hold both accounts; they compete only on online orders, where one tracked click gets the credit.
+As read on December 2, 2026, Rakuten pays a percentage of an order you start from its site (at Macy's {{rate:Macy's}} when read on {{rates_read}}), sent four times a year once you have $5, while Ibotta pays fixed amounts on specific items you add to a list, proven with a receipt or a linked store loyalty account and withdrawn on request once you have $20. You can hold both accounts; they compete only on online orders, where one tracked click gets the credit.
 
 This page is information, not financial advice. Every figure below was read on each company's own pages on December 2, 2026; Rakuten rates are this site's own readings of Rakuten's store pages that day. For this morning's rates see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 

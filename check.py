@@ -67,6 +67,18 @@ for p in pages:
     if first.startswith("#") or len(first.split()) < 12:
         bad("first paragraph is not a standalone answer")
 
+# Owner 2026-12-22: eight pages called a typed rate "today's". /rakuten-cash-back-if-you-return-a-gift/ said "a $200 Kate Spade gift at today's 10%"
+# on a day the store paid 2%. A rate that is called today's fills itself in ({{rate:Store}}, {{bfrate:Store}}, {{earnrows:100|...}}) or carries its day instead.
+_NOW = re.compile(r"(?i)\b(today['’]s|right now|currently|this morning['’]s|at today)[^.|\n{]{0,70}?(?<![\d{:])\d+(?:\.\d+)?%")
+for _f in [*sorted((ROOT / "content").glob("*.md")), *sorted((ROOT / "content-next").glob("*.md"))]:
+    _raw = _f.read_text().split("---", 2)[-1].split("## Sources")[0]   # the text before the numbers are filled in
+    for _m in _NOW.finditer(_raw):
+        problems.append(f"{_f.stem}: calls a typed number today's: \"{_m.group(0)}\"; write {{{{rate:Store}}}} or name its day")
+    for _m in re.finditer(r"(?im)^##+ .*\btoday['’]?s? rates?\b.*$", _raw):
+        _sec = _raw[_m.end():].split("\n## ")[0]
+        if "{{" not in _sec and re.search(r"(?i)\|\s*(?:up to )?\d+(?:\.\d+)?%\s*\|", _sec):
+            problems.append(f"{_f.stem}: \"{_m.group(0).strip('# ')}\" stands over typed rates; use {{{{earnrows:100|...}}}} or {{{{rate:Store}}}}")
+
 # Freshness of the built store pages: `check.py --built`, run after build.py. publish.sh runs check.py before the build,
 # when docs/ still holds yesterday's pages, so this is not on by default; build.py raises on the same list every build.
 if "--built" in sys.argv:

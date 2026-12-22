@@ -30,15 +30,11 @@ Rakuten is paid by the store for sending you there, and shares part of that with
 
 ## Worked examples at today's rates
 
-The Rakuten rates below are the ones its store pages showed when we read them on the morning of December 1, 2026. They change, sometimes daily; the live figures are on [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/), and each store's past readings are in the [rate history](/rakuten-rate-history/). The card rate is an assumed 2%, to show the arithmetic; use your own card's rate.
+The Rakuten rates below are the ones its store pages showed on the morning of {{rates_read}}, on a $200 order. A card adds its own layer on top: at an assumed 2%, $4.00 on the same $200, whatever the store. Use your own card's rate.
 
-| Store | Rakuten rate read December 1 | Rakuten on a $200 order | Card at an assumed 2% | Total back |
-|---|---|---|---|---|
-| [Macy's](/rakuten-macys-cash-back-how-it-works/) | 10% | $20.00 | $4.00 | $24.00, or 12% |
-| [Ulta](/rakuten-ulta-cash-back-how-it-works/) | 10% | $20.00 | $4.00 | $24.00, or 12% |
-| [Nike](/rakuten-nike-cash-back-how-it-works/) | 10% | $20.00 | $4.00 | $24.00, or 12% |
-| [Kohl's](/rakuten-kohls-cash-back-how-it-works/) | 2% | $4.00 | $4.00 | $8.00, or 4% |
-| [Target](/rakuten-target-cash-back-how-it-works/) | 1% | $2.00 | $4.00 | $6.00, or 3% |
+{{earnrows:200|Macy's=Macy's|Ulta=Ulta|Nike=Nike|Kohl's=Kohl's|Target=Target}}
+
+Each store's own page: [Macy's](/rakuten-macys-cash-back-how-it-works/), [Ulta](/rakuten-ulta-cash-back-how-it-works/), [Nike](/rakuten-nike-cash-back-how-it-works/), [Kohl's](/rakuten-kohls-cash-back-how-it-works/), [Target](/rakuten-target-cash-back-how-it-works/). All stores are on [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/), and past readings in the [rate history](/rakuten-rate-history/).
 
 The $200 is the order after the store's sale price and any coupon listed on Rakuten. At a low Rakuten rate the card is the larger layer, so the stack is worth the extra click mainly when the store's rate is up; [which stores are at their highest tracked rate today](/rakuten-stores-at-highest-rate-today/) and [whether Rakuten is running a sale today](/is-rakuten-having-a-sale-today/) are rebuilt every morning from the same readings.
 

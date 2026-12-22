@@ -103,7 +103,7 @@ On November 28, 2026, the Rakuten listings for [Target](/rakuten-target-cash-bac
 
 BeFrugal, another cash back site, showed no cash back for Apple on December 1 and December 2, 2026, the two days this site read it. On Apple's own store, Rakuten's 2% was the only rate of the two.
 
-## Worked examples at today's 2%
+## Worked examples at 2%
 
 | Purchase at Apple | Eligible? | Cash back at 2% |
 |---|---|---|

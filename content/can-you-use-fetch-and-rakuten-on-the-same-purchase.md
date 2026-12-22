@@ -7,7 +7,7 @@ cta: rakuten, fetch
 checked: 2026-12-02
 ---
 
-Yes, in most cases: as read on December 2, 2026, Rakuten pays on a purchase it tracks through a click or a linked card (a $100 Macy's order at today's 6% rate earns $6), while Fetch pays points on the receipt you photograph afterward (at least 25 points for any physical receipt, per Fetch's help center), and neither company's pages bar using both. The one clash is online: an order started from Fetch Shop inside the Fetch app is a second click, and Rakuten says a later click from another rewards site turns its cash back off.
+Yes, in most cases: as read on December 2, 2026, Rakuten pays on a purchase it tracks through a click or a linked card (at Macy's {{rate:Macy's}} when read on {{rates_read}}), while Fetch pays points on the receipt you photograph afterward (at least 25 points for any physical receipt, per Fetch's help center), and neither company's pages bar using both. The one clash is online: an order started from Fetch Shop inside the Fetch app is a second click, and Rakuten says a later click from another rewards site turns its cash back off.
 
 This page is information, not financial advice. Rakuten rates below are this site's own readings of Rakuten's store pages on December 2, 2026; for this morning's figures see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 

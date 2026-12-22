@@ -130,17 +130,11 @@ Neither site paid on Wayfair on either day read, so switching sites does not cha
 
 ## Worked example at today's rates
 
-Take the same $800 sofa and a $200 rug, each priced the same at every store, before tax and shipping:
+Take the same $800 sofa, priced the same at every store, before tax and shipping, or an $800 mattress at Casper:
 
-| Where | Rate, Dec 2 | $800 sofa | $200 rug |
-|---|---|---|---|
-| Wayfair via Rakuten | None | $0 | $0 |
-| Lowe's via Rakuten | 1% | $8.00 | $2.00 |
-| Overstock via Rakuten | 2% | $16.00 | $4.00 |
-| Ashley via Rakuten | 2% | $16.00 | $4.00 |
-| Casper via Rakuten (mattress) | 4% | $32.00 | not applicable |
+{{earnrows:800|Wayfair=Wayfair|Lowe's=Lowe's|Overstock=Overstock|Ashley=Ashley|Casper (mattress)=Casper}}
 
-So at today's rates the gap between Wayfair and a 2% store on an $800 sofa is $16. A delivery fee, a price difference or a sale price at Wayfair can easily be larger than that. Taxes and shipping do not earn cash back. "Up to" rates such as Crate & Barrel's up to 4% apply only to the top category, so a worked example at 4% would overstate most items there.
+At a store that pays 2%, an $800 sofa earns $16. A delivery fee, a price difference or a sale price at Wayfair can easily be larger than that. Taxes and shipping do not earn cash back. "Up to" rates such as Crate & Barrel's up to 4% apply only to the top category, so a worked example at 4% would overstate most items there.
 
 ## What still works at Wayfair itself
 
