@@ -14,6 +14,10 @@ This page is information, not financial advice. The button on this page is this 
 
 Whether the offer is real and open today: [Is the Rakuten $50 bonus real?](/is-the-rakuten-50-bonus-real/).
 
+## Is there a Rakuten sign-up bonus in {{rkbonus:month}}?
+
+{{rkbonus:status}} Without a referral, Rakuten's own store pages showed a $10 welcome bonus when last read {{rkbonus:others}}.
+
 ## Is there a $70 Rakuten referral bonus?
 
 Not on Rakuten's own referral page: read {{rkbonus:day}}, it shows {{rkbonus:now}} for each side. Upgraded Points, updated November 30, 2026, reported that members who refer could earn $70 per friend through December 31, 2026, while the new member's side stayed $50. Who gets which amount: [what both people get](/rakuten-refer-a-friend-what-both-people-get/).
@@ -58,7 +62,7 @@ The conditions are the same on the first day of the offer period and the last: a
 
 ## Quick answers
 
-**When does the Rakuten {{rkbonus:now}} referral offer end?**
+**When does the Rakuten sign-up bonus end?**
 {{rkbonus:ends}}
 
 **Do the purchases have to be made by the last day?**

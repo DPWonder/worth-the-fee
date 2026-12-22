@@ -62,7 +62,7 @@ PAGES = [
         # owner 12-21 night: assistants quote this page for the $70 question, and its answer still said December 6
         ("\nRead ", ": rakuten.com/referral still shows $50 after $50 in 90 days."),
         ("Not on Rakuten's public referral page. Read on ", ", it gives $50 to each side"),
-        ("\nThe terms read on ", " give an offer period for joining that ends December 31, 2026 at 11:59 PM Pacific."),
+        ("\nThe last day to join on the $50 referral offer is December 31, 2026, 11:59 PM Pacific, by Rakuten's own terms as read on ", ". It was renewed at the end of each"),
         ("\nNot on Rakuten's referral page read ", ": it shows $50 per friend for the member who refers, and $50 for the new member."),
     ]),
     # owner 12-21 night: this page has the first of the five join questions word for word and compares three offers that are all read each
