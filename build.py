@@ -676,7 +676,7 @@ def bonus_tokens(text, where=""):
                      "the amount on the page you join from is the one that counts."),
             "yes": "Yes" if high else "No",
             "short": f"{now} is the highest referral bonus on record" if high else f"{now} now, {money(top)} at its highest",
-            "open": (f"Yes. {now} is the highest referral bonus for a new member in this record, which goes back to May 2020: $30 in 2020 and 2021, "
+            "open": (f"Yes. {now} is the highest referral bonus for a new member in this record, which goes back to May 2020: $20 to $30 in 2020 and 2021, "
                      f"$40 {word(n40)} times from May 2021 to April 2025, "
                      + (f"and $50 since September 2025." if now == "$50" else f"$50 from September 2025, and {now} since {long(cur[1])}.") if high else
                      f"No. {now} is not the highest: a new member got {money(top)} through a member's link "
@@ -701,7 +701,7 @@ def bonus_tokens(text, where=""):
                          f"Rakuten sign-up bonus history: is {now} the highest it has been?"),
             "askdesc": (f"{'Rakuten has not said' if said(ends) <= date(2026, 12, 31) else 'Not by its own terms'}: the last day to join for the {now} is {long(said(ends))}. "
                         f"It was renewed {word(len(gone))} quarters in a row. Every dated amount since May 2020." if ask else
-                        f"{'Yes' if high else 'No'}: {_RKBONUS['short']} since May 2020. Every dated amount: $30, then $40 each spring and November, then $50 from September 2025."),
+                        f"{'Yes' if high else 'No'}: {_RKBONUS['short']} since May 2020. Every dated amount: $20 to $30, $40 each spring and November, $50 from September 2025."),
             "next": (said_next + kept).strip() if ask else _RKBONUS["open"] + hundred,
             "record": f"## Is {now} the highest it has been?\n\n{_RKBONUS['open']}{hundred}" if ask else ""})
         _RKBONUS.update(next_terms.tokens())
