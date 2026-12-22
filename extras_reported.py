@@ -1,0 +1,162 @@
+"""Raised-rate days at Rakuten that another site has reported and Rakuten itself has not confirmed on a page of its own.
+
+research/rakuten-reported-days.csv holds one row per day: the day, the rate, the stores as the report names them, who
+reported it, where, the day of that report and the day this site read it. build.py uses four things here:
+  note(store)     one sentence for a named store's page, until the day has passed
+  line(BASE)      one sentence with a link, for the page of every store's rate
+  block()         (html, md, [(question, answer)]) for /is-rakuten-having-a-sale-today/, until the day has passed
+  source_html()   the report as a line of that page's list of sources
+Nothing is predicted: a day is there because somebody else names it, and it says who. Beside it stands what this site read
+at the stores of the same report's earlier days (counted from research/rakuten-rates.csv, never typed), so a reader can
+judge the report. After the day everything here disappears by itself; an empty or missing file means the same."""
+import csv
+import html
+import re
+import sys
+from datetime import date, timedelta
+from pathlib import Path
+
+ROOT = Path(__file__).parent
+FILE = ROOT / "research" / "rakuten-reported-days.csv"
+AHEAD = 14          # a day is shown from this many days before it
+SALE = "is-rakuten-having-a-sale-today/"
+
+
+def _b():
+    """build.py as it is running: the script itself when it was started as `python build.py`, else the imported module."""
+    m = sys.modules.get("__main__")
+    if m is not None and hasattr(m, "RATE_HIST") and hasattr(m, "layout"):
+        return m
+    import build
+    return build
+
+
+def _long(d):
+    return date.fromisoformat(d).strftime("%B %-d, %Y")
+
+
+def _md(d):
+    return date.fromisoformat(d).strftime("%B %-d")
+
+
+def _list(items):
+    items = list(items)
+    return "".join(items) if len(items) < 2 else ", ".join(items[:-1]) + " and " + items[-1]
+
+
+def rows():
+    """Every complete row, oldest first. A row with a missing field is left out."""
+    out = []
+    try:
+        for r in csv.DictReader(FILE.open()):
+            if all((r.get(k) or "").strip() for k in ("day", "rate", "stores", "who", "source", "updated", "read")):
+                r["names"] = [s.strip() for s in r["stores"].split("|") if s.strip()]
+                out.append(r)
+    except Exception:
+        return []
+    return sorted(out, key=lambda r: r["day"])
+
+
+def coming(today=None):
+    """The next reported day (today counts), at most AHEAD days away, or None."""
+    t = today or _b().date.today().isoformat()
+    lim = (date.fromisoformat(t) + timedelta(days=AHEAD)).isoformat()
+    return next((r for r in rows() if t <= r["day"] <= lim), None)
+
+
+def _seen(b, r):
+    """(stores of that row at its rate or more that morning, stores of it read that morning)."""
+    want = b._pct(r["rate"]) or 10.0
+    got = [b.RATE_HIST[s][r["day"]] for s in r["names"] if b.RATE_HIST.get(s, {}).get(r["day"])]
+    return sum((b._pct(x) or 0) >= want for x in got), len(got)
+
+
+def _now(b, r):
+    """[(store, newest rate or None)] in the row's order."""
+    return [(s, b.RATE_HIST.get(s, {}).get(b.RATE_DAY)) for s in r["names"]]
+
+
+def note(store, today=None):
+    """One sentence for a named store's page, or '': only while the store's own rate is below the reported one."""
+    b, r = _b(), coming(today)
+    if not r or store not in r["names"]:
+        return ""
+    now = b.RATE_HIST.get(store, {}).get(b.RATE_DAY)
+    if now is None or (b._pct(now) or 0) >= (b._pct(r["rate"]) or 0):
+        return ""
+    return (f" For {_long(r['day'])}, {r['who']} lists {store} among {len(r['names'])} stores at {r['rate']} cash back on Rakuten; "
+            f"this site looked on {_md(r['read'])} and found no page of Rakuten's own about it.")
+
+
+def line(BASE, today=None):
+    """One paragraph for the page of every store's rate, or ''."""
+    r = coming(today)
+    if not r:
+        return ""
+    return (f'<p>Reported for {_long(r["day"])}: {html.escape(r["rate"])} cash back at {len(r["names"])} stores, among them '
+            f'{html.escape(_list(r["names"][:4]))}. <a href="{BASE}{SALE}#reported">Who reports it, and each store\'s rate now</a>.</p>')
+
+
+def block(today=None):
+    """(html, markdown, [(question, answer)]) for the sale page, or ('', '', [])."""
+    b, r = _b(), coming(today)
+    if not r:
+        return "", "", []
+    e, day, n = b.esc, r["day"], len(r["names"])
+    wd = date.fromisoformat(day).strftime("%A")
+    here = day == b.RATE_DAY          # this morning's reading is the reading of the day itself
+    q = f"Is there a Rakuten sale on {_long(day)}?"
+    s1 = (f"Reported, but not confirmed by Rakuten: {r['who']}, in an article updated {_long(r['updated'])}, lists {n} stores at {r['rate']} cash back, "
+          f"or 10 points per dollar, on {wd}, {_md(day)}: {_list(r['names'])}. This site looked on {_long(r['read'])} and found no page of Rakuten's own about it.")
+    if here:
+        k, m = _seen(b, r)
+        s1 += f" At this site's reading that morning, {k} of the {m} it reads showed {r['rate']} or more."
+    past = [(x, *_seen(b, x)) for x in rows() if x["day"] < day and x["source"] == r["source"]]
+    past = [(x, k, m) for x, k, m in past if m]
+    s2 = ""
+    if past:
+        parts = [f"on {_md(x['day'])}, {k if k < m else 'all'} of the {m} stores it named that this site reads showed {x['rate']} or more" for x, k, m in sorted(past, key=lambda p: -p[1] / p[2])]
+        s2 = f"The same article named {'two earlier days' if len(past) == 2 else 'an earlier day' if len(past) == 1 else str(len(past)) + ' earlier days'}, and this site's readings, taken at about 5 AM Pacific, show how they went: " + "; ".join(parts) + "."
+        if any(k < m / 2 for _, k, m in past):
+            s2 += " So a one-day rate can start later in the day than that, or not come at every store: look at the store's page on Rakuten right before you order."
+    now = _now(b, r)
+    pct = lambda x: (b._pct(x) if x else None)
+    want = pct(r["rate"]) or 10.0
+    read = sorted([(s, x) for s, x in now if x], key=lambda t: (pct(t[1]) if pct(t[1]) is not None else 999, t[0].lower()))
+    unread = [s for s, x in now if not x]
+    low = [s for s, x in read if (pct(x) or 0) <= 3]
+    high = [s for s, x in read if (pct(x) or 0) >= want]
+    s3 = ""
+    if not here:
+        if low:
+            s3 = f"The difference would be largest at {_list(low)}, which showed {'3% or less' if any((pct(x) or 0) > 2 for s, x in read if s in low) else '2% or less'} on {_md(b.RATE_DAY)}."
+        if high:
+            s3 += f" {_list(high)} already showed {_list(b._say(x) for s, x in read if s in high)}, so there the day adds nothing."
+    bon = b.live_tokens("{{rkbonus:now}}|{{rkbonus:spend}}|{{rkbonus:window}}", "extras_reported").split("|") + [b.bonus_last_day()[1]]
+    amt, need = (float(re.sub(r"[^\d.]", "", x) or 0) for x in bon[:2])
+    back = need * want / 100
+    s4 = ""
+    if amt and need and all(bon):
+        s4 = (f"For somebody new to Rakuten: a {bon[1]} order at {r['rate']} earns ${back:.2f}, and because it earns cash back it also counts toward the {bon[0]} joining bonus "
+              f"({bon[1]} of qualifying purchases within {bon[2]}, for those who join through a member's link, by {bon[3]} and before they order). Together that is ${amt + back:.2f} back on {bon[1]} spent, "
+              f"before tax and shipping, once Rakuten confirms the order. Most gift cards and returned orders do not count.")
+    link = lambda s: (f'<a href="{b.BASE}{b.page_slug(s)}/">{e(s)}</a>' if b.page_slug(s) else e(s))
+    trs = "".join(f"<tr><td>{link(s)}</td><td>{e(x)}</td><td>{e(r['rate'])}</td></tr>" for s, x in read)
+    trs += "".join(f"<tr><td>{e(s)}</td><td>not read by this site</td><td>{e(r['rate'])}</td></tr>" for s in unread)
+    counts = (f' <a href="{b.BASE}rakuten-bonus-qualifying-purchase-what-counts/">What counts as a qualifying purchase</a>.' if b._has_content("rakuten-bonus-qualifying-purchase-what-counts") else "")
+    out = (f'<h2 id="reported">{e(q)}</h2><p>{e(s1).replace(e(r["who"]), chr(60) + "a rel=" + chr(34) + "nofollow noopener" + chr(34) + " target=" + chr(34) + "_blank" + chr(34) + " href=" + chr(34) + e(r["source"]) + chr(34) + ">" + e(r["who"]) + "</a>", 1)}</p>'
+           + (f"<p>{e(s2)}</p>" if s2 else "") + (f"<p>{e(s3.strip())}</p>" if s3 else "")
+           + f'<div class="tablewrap"><table><thead><tr><th>Store</th><th>Rakuten\'s rate read {_md(b.RATE_DAY)}</th><th>Reported for {_md(day)}</th></tr></thead><tbody>{trs}</tbody></table></div>'
+           + (f"<p>{e(s4)}{counts}</p>" if s4 else ""))
+    md = (f"## {q}\n\n{s1}\n\n" + (f"{s2}\n\n" if s2 else "") + (f"{s3.strip()}\n\n" if s3 else "")
+          + f"| Store | Rate read {_md(b.RATE_DAY)} | Reported for {_md(day)} |\n|---|---|---|\n"
+          + "\n".join(f"| {s} | {x} | {r['rate']} |" for s, x in read) + "".join(f"\n| {s} | not read by this site | {r['rate']} |" for s in unread)
+          + f"\n\nThe report: {r['source']}\n\n" + (f"{s4}\n\n" if s4 else ""))
+    return out, md, [(q, s1 + (" " + s2 if s2 else ""))]
+
+
+def source_html(today=None):
+    r = coming(today)
+    if not r:
+        return ""
+    return f'<li><a rel="nofollow noopener" target="_blank" href="{html.escape(r["source"], quote=True)}">{html.escape(r["who"])}: Rakuten\'s December promotions, updated {_long(r["updated"])}</a></li>'

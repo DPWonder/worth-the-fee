@@ -23,6 +23,7 @@ import extras_cos
 import extras_compare
 import extras_streaks
 import extras_reveal
+import extras_reported
 import extras_search
 import extras_tools
 import next_terms
@@ -1098,7 +1099,7 @@ def big_deal_note(store):
     """One sentence on a named store's page until its day has passed: what Rakuten's blog announced, with a link. Else ''."""
     d = BIG_DEAL.get(store)
     if not d or str(date.today()) > d[0]:
-        return ""
+        return extras_reported.note(store)   # a day another site has reported and Rakuten has not confirmed (owner 12-22: December 26)
     when = date.fromisoformat(d[0]).strftime("%B %-d, %Y")
     return (f" Rakuten's blog, read December 1, 2026, names {store} at {d[1]} cash back for {when} in its "
             f"Holiday Big Deal Reveal, Part 2.")
@@ -3471,6 +3472,11 @@ def sale_today_page():
     faq = ([("Is Rakuten having a sale today?", answer)] if lead else []) + [(f"Is there a Rakuten sale on {long(last)}?", (lead + s1) if lead else s1),("Is Rakuten having a double cash back or 15% cash back sale today?", f"{s1} {count_line}"),
            ("How many stores are at 10% cash back or more on Rakuten today?", s2 if today else count_line),
            ("When is the next Rakuten Big Give Week or double cash back sale?", next_line)]
+    # A raised-rate day another site has reported (owner 12-22): who says so, what our readings showed on the same report's earlier days,
+    # each store's rate now. Gone by itself after the day. Undo: empty research/rakuten-reported-days.csv.
+    rep_html, rep_md, rep_faq = extras_reported.block()
+    if rep_faq:
+        faq = faq[:2] + rep_faq + faq[2:]
     # On a Triple Cash Back day, the stores and rates Rakuten listed are one press away, with the day that list was read.
     tl = triple_list(last, head)
     stores_html = (f'<p><strong>Which stores:</strong> <a href="{BASE}{tl[0]}">the stores in Rakuten\'s Triple Cash Back and each one\'s rate</a>, '
@@ -3481,6 +3487,7 @@ def sale_today_page():
 {stores_html}
 <p class="scope">This page is about Rakuten in the US (rakuten.com cash back), read on {long(last)}. Rakuten Ichiba in Japan (rakuten.co.jp) runs its own sales, such as the Rakuten Super Sale; this site does not read those.</p>
 {announced}
+{rep_html}
 {mini_cta(["rakuten"])}
 <p>This page is information, not financial advice. The headline is quoted as Rakuten states it; the store counts cover only the stores this site reads each morning, not every store on Rakuten. Rates can change during the day, so the rate on the store's Rakuten page when you activate is the one that counts.</p>
 <h2>What the readings show so far</h2>
@@ -3494,7 +3501,7 @@ def sale_today_page():
 <h2>Questions</h2>
 {"".join(f"<h3>{esc(q)}</h3><p>{esc(a)}</p>" for q, a in faq)}
 <h2>Sources</h2>
-<ul><li><a rel="nofollow" href="{esc(e.get('page') or 'https://www.rakuten.com/f/promotion')}">Rakuten: latest cash back deals and promotions</a></li><li><a rel="nofollow" href="https://www.rakuten.com/stores/all">Rakuten: all stores</a></li><li><a href="{BASE}rakuten-rate-history/">This site's daily store readings</a></li></ul>
+<ul><li><a rel="nofollow" href="{esc(e.get('page') or 'https://www.rakuten.com/f/promotion')}">Rakuten: latest cash back deals and promotions</a></li><li><a rel="nofollow" href="https://www.rakuten.com/stores/all">Rakuten: all stores</a></li>{extras_reported.source_html()}<li><a href="{BASE}rakuten-rate-history/">This site's daily store readings</a></li></ul>
 {cta_html(["rakuten"])}"""
     ld = [{"@context": "https://schema.org", "@type": "Article", "headline": title, "description": desc,
            "dateModified": last, "datePublished": first, "mainEntityOfPage": SITE + SALE_PATH,
@@ -3516,7 +3523,7 @@ def sale_today_page():
         f"stores at 10% or more {cell(d, 0)}; at 15% or more {cell(d, 1)}." for d in days[:90])
     write(SALE_PATH + "index.md",
           f"# {title}\n\nSource: {SITE}{SALE_PATH}\nPromotions page read: {last}\nPublisher: {NAME} (independent; this page carries a disclosed referral link)\n\n"
-          f"{answer}\n\n{stores_md}{head_line} {peak_line}\n\n## Every day read\n\n{md_rows}\n\n{named_md}## Questions\n\n"
+          f"{answer}\n\n{stores_md}{rep_md}{head_line} {peak_line}\n\n## Every day read\n\n{md_rows}\n\n{named_md}## Questions\n\n"
           + "\n\n".join(f"**{q}**\n{a}" for q, a in faq) + "\n")
     return title, desc
 
@@ -4284,6 +4291,8 @@ def build():
         if pg["slug"] in HOLIDAY_SLUGS:
             # Outside review, Traffic Round 3: route Copilot's readers to a converting page. Cyber Monday is under E025 until 12-11.
             answer_html += holiday_today_html(with_join=pg["slug"] == "rakuten-black-friday-cash-back-2026")
+        if pg["slug"] in HOLIDAY_SLUGS or pg["slug"] == "rakuten-cash-back-rates-today-by-store":
+            answer_html += extras_reported.line(BASE)
         if pg["slug"] in HOLIDAY_SLUGS or pg["slug"] in ("rakuten-cash-back-rates-today-by-store", "when-do-rakuten-cash-back-rates-change"):
             answer_html += (f'<p><a href="{BASE}{HILO_PATH}">Which stores are at their highest Rakuten rate today, '
                             f'and which paid more earlier this week</a>.</p>')
