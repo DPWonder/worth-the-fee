@@ -415,6 +415,22 @@ def _event_day(b, c, r):
     return h, m, q
 
 
+def _runs(mine):
+    """Days in a row that read the same, as one entry, newest first (owner 2026-12-22: 21 equal rows under one another told a reader nothing, and
+    Claude's search called the Rakuten page "a templated table"). mine = one program's rows, oldest first."""
+    out = []
+    for x in mine:
+        words = ((x["bonus_as_stated"] or "").strip(), (x["condition_as_stated"] or "").strip())
+        if out and out[-1]["words"] == words:
+            out[-1]["last"], out[-1]["n"] = x["date"], out[-1]["n"] + 1
+        else:
+            out.append({"words": words, "first": x["date"], "last": x["date"], "n": 1})
+    for r in out:
+        span = (date.fromisoformat(r["last"]) - date.fromisoformat(r["first"])).days + 1
+        r["days"] = str(r["n"]) if r["n"] == span else f'{r["n"]} of {span}'
+    return out[::-1]
+
+
 def _bonus_page(b, c, rows=None):
     """Writes one program's page. Returns (title, the answer sentence, description) or None when it is not written."""
     r, mine = _program(c, rows)
@@ -434,11 +450,22 @@ def _bonus_page(b, c, rows=None):
             + (' The page is written for the member who shares a code, so "you" is that member and "your friends" are the new users.'
                if c["key"] == "fetch" else ' The page is written for the member who shares a link, so "they" in its condition is the new member.'
                if c["key"] == "rakuten" else "") + "</p>") if note else ""
-    shown = list(reversed(mine))[:MAX_ROWS]
     none, nocond = "No figure read", "Not stated in the sentence read"
-    trs = "".join(f'<tr><td>{_long(x["date"])}</td><td>{e((x["bonus_as_stated"] or "").strip()) or none}</td>'
-                  f'<td>{e((x["condition_as_stated"] or "").strip()) or nocond}</td></tr>' for x in shown)
-    capped = f" The table shows the newest {MAX_ROWS} days; the file below holds every one." if len(mine) > MAX_ROWS else ""
+    fold = c["key"] != "rakuten" or day >= LEAD_FROM   # the Rakuten page has a test on it until then
+    shown = _runs(mine)[:MAX_ROWS] if fold else list(reversed(mine))[:MAX_ROWS]
+    if fold:
+        when = lambda x: _long(x["first"]) if x["first"] == x["last"] else f'{_long(x["first"])} to {_long(x["last"])}'
+        trs = "".join(f'<tr><td>{when(x)}</td><td>{x["days"]}</td><td>{e(x["words"][0]) or none}</td><td>{e(x["words"][1]) or nocond}</td></tr>' for x in shown)
+        md_rows = "\n".join(f'| {x["first"]} to {x["last"]} | {x["days"]} | {x["words"][0] or none} | {x["words"][1] or nocond} |' for x in shown)
+        head, cols = f'Every reading since {_long(mine[0]["date"])}', ["When", "Days read", "Bonus as stated", "Condition as stated"]
+        capped = " Days in a row that read the same share one row; the file below holds each day."
+    else:
+        trs = "".join(f'<tr><td>{_long(x["date"])}</td><td>{e((x["bonus_as_stated"] or "").strip()) or none}</td>'
+                      f'<td>{e((x["condition_as_stated"] or "").strip()) or nocond}</td></tr>' for x in shown)
+        md_rows = "\n".join(f'| {x["date"]} | {(x["bonus_as_stated"] or "").strip() or none} | {(x["condition_as_stated"] or "").strip() or nocond} |' for x in shown)
+        head, cols = "Every reading, newest first", ["Date read", "Bonus as stated", "Condition as stated"]
+        capped = f" The table shows the newest {MAX_ROWS} days; the file below holds every one." if len(mine) > MAX_ROWS else ""
+    ths = "".join(f"<th>{x}</th>" for x in cols)
     faq = _faq(c, r, checked)
     rules_html, rules_md = _rules(c, checked, BASE)
     three_html, three_md = _three_ways(c, r, BASE)
@@ -454,9 +481,9 @@ def _bonus_page(b, c, rows=None):
 {said}
 {three_html}
 <p>This page is information, not financial advice. It repeats what {e(c["program"])}'s public page stated on the day it was read and does not say what any one account will be given. An offer can change within a day, so the figure {e(c["program"])} shows when you join is the one that counts.</p>
-<h2>Every reading, newest first</h2>
+<h2>{head}</h2>
 <p>Once a day a script opens <a rel="nofollow noopener" target="_blank" href="{html.escape(src, quote=True)}">{e(host)}</a> with one plain request, with no sign-in and no referral link, and records the bonus and the condition in the page's own words. A day is missing when the page could not be read.{capped}</p>
-<div class="tablewrap"><table><thead><tr><th>Date read</th><th>Bonus as stated</th><th>Condition as stated</th></tr></thead><tbody>{trs}</tbody></table></div>
+<div class="tablewrap"><table><thead><tr>{ths}</tr></thead><tbody>{trs}</tbody></table></div>
 <h2>The rules behind the figure</h2>
 {rules_html}
 <h2>Quick answers</h2>
@@ -483,12 +510,11 @@ def _bonus_page(b, c, rows=None):
     b.write(path + "index.html", b.layout(f"{title} | {NAME}", desc, content, path,
                                           "".join(f'<script type="application/ld+json">{json.dumps(x)}</script>' for x in ld)
                                           + f'<link rel="alternate" type="text/markdown" href="{BASE}{path}index.md">', og_type="article"))
-    md_rows = "\n".join(f'| {x["date"]} | {(x["bonus_as_stated"] or "").strip() or none} | {(x["condition_as_stated"] or "").strip() or nocond} |' for x in shown)
     b.write(path + "index.md",
             f"# {title}\n\nSource: {SITE}{path}\nRead: {day}\nPublisher: {NAME} (independent; this page carries a disclosed referral link)\n\n"
             f"{s1} {s2}\n\n" + (f'The sentence the figure was taken from: "{note}".{words}\n\n' if note else "")
             + ev_md + three_md
-            + f"## Every reading, newest first\n\nPage read: {src}\n\n| Date read | Bonus as stated | Condition as stated |\n|---|---|---|\n{md_rows}\n\n"
+            + f"## {head}\n\nPage read: {src}\n\n| {' | '.join(cols)} |\n{'|---' * len(cols)}|\n{md_rows}\n\n"
             + f"## The rules behind the figure\n\n{rules_md}\n\nThe sources and the full rules: {SITE}{c['how']}/\n"
               f"The other programs' bonuses: {SITE}{COMPARE_SLUG}/\n\n"
             + "## Quick answers\n\n" + "\n\n".join(f"**{q}**\n{a}" for q, a in faq)
