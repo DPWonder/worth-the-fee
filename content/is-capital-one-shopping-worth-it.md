@@ -11,7 +11,7 @@ Yes, Capital One Shopping is worth it if you shop online and would use gift card
 
 On this site's own readings of December 13, 2026, Capital One Shopping's headline rate was higher than Rakuten's at 11 of the 86 stores listed on both with a percentage rate, equal at 13 and lower at 62. So it is worth adding for the stores where it wins, not as a replacement for Rakuten everywhere. The store-by-store table is on [which cash back site pays most today](/which-cash-back-site-pays-most-today/).
 
-What a new member gets: through a member's referral link, the offer page read "A friend just gifted you an $80 Referral Bonus" on December 4, 2026; the $80 is Shopping Rewards, not cash, and the offer terms, read December 1, 2026, ask you to install the extension within 7 days and spend at least $10 within 30 days. The link is on [the Capital One Shopping referral link, December 2026](/capital-one-shopping-referral-link-december-2026/).
+What a new member gets: through a member's referral link, $80 in Shopping Rewards, not cash. The offer terms, read December 21, 2026, ask you to install the extension within 7 days and spend at least $10 within 30 days of installing it. The link is on [the Capital One Shopping referral link, December 2026](/capital-one-shopping-referral-link-december-2026/).
 
 Joining without a link is a different offer: read December 6, 2026, Capital One Shopping's home page showed no bonus for joining, while a referral link showed $80. The two are side by side on [referral link or signing up directly](/capital-one-shopping-referral-link-vs-signing-up-directly/).
 

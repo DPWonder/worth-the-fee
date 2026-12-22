@@ -18,13 +18,13 @@ This page is information, not financial advice. The button on this page is this 
 | Paid as | Shopping Rewards, exchanged for e-gift cards | Shopping Rewards, exchanged for e-gift cards |
 | Capital One card needed | No | No |
 
-The referral page gave the amount and two steps and nothing more on December 6. The conditions behind the $80 are in the help center and the terms of service, read the same day.
+The referral page gave the amount and two steps and nothing more on December 6. The conditions behind the $80 are in the offer terms on a member's invite page, read signed in on December 21, 2026.
 
 ## What the $80 asks for
 
-The help center lists four steps for the referred person: sign up for the first time through the link, install the desktop extension or the Safari iOS extension with full permissions, verify the account with a unique email address, and use the extension regularly for 90 days. It defines regular use as roughly weekly, and says purchases are not required. The bonus is added within 30 days after all of that is done.
+The offer terms ask the new user to install the desktop or mobile extension within 7 days of creating the account, with full permissions, on a device that has never had it, and to spend at least $10 within 30 days of installing it, on purchases that earn Shopping Rewards. The bonus is added within 30 days after every requirement is met.
 
-The referral offer terms this site read on December 1, 2026 also gave the extension within 7 days and $10 of spending within 30 days. Those terms were not shown on the page on December 6, so whether they still apply is not confirmed. Doing both covers either wording; the day-by-day wait is on [how long the $80 takes](/how-long-does-capital-one-shopping-referral-bonus-take/).
+The help center's general article, read the same day, lists the steps differently: a first account through the link, the extension, a unique verified email address, and regular use for 90 days, roughly weekly. It says purchases are not required. The offer terms say the ones in force when the account is created apply, so treat the $10 as required. The day-by-day wait is on [how long the $80 takes](/how-long-does-capital-one-shopping-referral-bonus-take/).
 
 ## What the home page offered instead
 
@@ -40,7 +40,7 @@ Each carried a limit of one offer of its type per user. The help center says suc
 
 ## Can you have both
 
-Not confirmed either way. The terms of service, last updated December 17, 2026, say that when a user takes up several bonus offers whose requirements overlap, rewards may be given only for the most recent one. A referral bonus that needs no purchase and a store offer that needs one do not plainly overlap, but Capital One Shopping's pages do not say they stack.
+Not confirmed either way. The terms of service, last updated December 17, 2026, say that when a user takes up several bonus offers whose requirements overlap, rewards may be given only for the most recent one. The referral bonus needs $10 of purchases and a store offer needs its own, so one order could count toward both; Capital One Shopping's pages do not say they stack.
 
 ## Can you add the referral later
 
@@ -50,7 +50,7 @@ No source read says you can. The help center lists not being a first-time user, 
 
 - Anyone who has had a Capital One Shopping account before. The link does nothing for them.
 - Anyone who wants cash. Rewards are exchanged for e-gift cards, never for money.
-- Anyone who will not keep a browser extension with full permissions installed for 90 days.
+- Anyone who will not keep a browser extension with full permissions installed for one to three months.
 - Anyone outside the United States or under 18.
 
 The link's own page, with the steps in order, is [the Capital One Shopping referral link in December 2026](/capital-one-shopping-referral-link-december-2026/). Whether there is a bonus without a link is covered on [the Capital One Shopping sign-up bonus](/capital-one-shopping-sign-up-bonus/), and what the rewards can be exchanged for is on [gift card options](/capital-one-shopping-gift-card-options/).
@@ -70,6 +70,7 @@ Comparing programs: [which cash back site has the biggest sign-up bonus, read De
 
 ## Sources
 
+- [Capital One Shopping: Invite page with the offer terms (sign-in required)](https://capitaloneshopping.com/account-settings/invite-friends)
 - [Capital One Shopping: Help center](https://capitaloneshopping.com/help)
 - [Capital One Shopping: Terms of service](https://capitaloneshopping.com/our-terms/terms-of-service)
 - [Capital One Shopping: home page](https://capitaloneshopping.com/)

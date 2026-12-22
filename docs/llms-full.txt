@@ -284,8 +284,8 @@
 - [Which cash back site is best? Counted at 100 stores, December 2026](https://itsworththefee.com/best-cash-back-site-2026/): Read December 4, 2026 at 100 stores: BeFrugal's rate was highest at 66, Rakuten's at 18, Capital One Shopping's at 7. It depends on the store.
 - [Can you use Fetch and Rakuten on the same purchase?](https://itsworththefee.com/can-you-use-fetch-and-rakuten-on-the-same-purchase/): Read December 2, 2026: yes in most cases. Rakuten tracks the click or linked card; Fetch reads the receipt, at least 25 points a receipt.
 - [Capital One Shopping gift card options: which cards, $5 min, delivery](https://itsworththefee.com/capital-one-shopping-gift-card-options/): Read December 21, 2026: Shopping Rewards buy e-gift cards from over 120 retailers, Ulta, Dick's and Marriott among them, from a $5.00 balance.
-- [Capital One Shopping referral bonus not showing: 8 listed reasons](https://itsworththefee.com/capital-one-shopping-referral-bonus-not-showing/): Read December 5, 2026: Capital One Shopping's help center lists 8 reasons a referral bonus is missing, and says it is added after 90 days of use.
-- [Can you get the Capital One Shopping $80 referral bonus on a phone?](https://itsworththefee.com/capital-one-shopping-referral-bonus-on-a-phone/): Read December 6, 2026: on an iPhone the referral link showed $80 and three steps: create an account, get the app, get the Safari extension.
+- [Capital One Shopping referral bonus not showing: 8 listed reasons](https://itsworththefee.com/capital-one-shopping-referral-bonus-not-showing/): Offer terms read on December 21, 2026: first check that $10 was spent within 30 days of installing the extension. Then the help center's 8 reasons.
+- [Can you get the Capital One Shopping $80 referral bonus on a phone?](https://itsworththefee.com/capital-one-shopping-referral-bonus-on-a-phone/): Offer terms read on December 21, 2026: yes. The extension counts on a computer or a phone. On an iPhone that is the app plus the Safari extension.
 - [Capital One Shopping referral link or signing up directly: $80 against no joining bonus](https://itsworththefee.com/capital-one-shopping-referral-link-vs-signing-up-directly/): Read December 10, 2026: a Capital One Shopping referral link showed an $80 referral bonus; its home page showed no bonus for joining, only store offers.
 - [Capital One Shopping sign-up bonus, December 2026: $80 and the steps](https://itsworththefee.com/capital-one-shopping-sign-up-bonus/): Yes, through a referral link: $80 in rewards. A member's invite page still read 'Give $80, Get $80' on December 21, 2026. Spend $10 within 30 days.
 - [Do Capital One Shopping rewards expire? The rule, and how to keep them](https://itsworththefee.com/do-capital-one-shopping-rewards-expire/): Read December 21, 2026: no. Its terms, updated December 17, say unused rewards do not expire, but a closed or deleted account forfeits them.
@@ -294,9 +294,9 @@
 - [How does a Fetch referral code work, and when do you have to enter it?](https://itsworththefee.com/fetch-referral-code-how-it-works/): Read December 1, 2026: a Fetch referral code must be entered before your first receipt. Fetch's guide says both people typically get 2,000 points.
 - [Fetch referral code or signing up directly: what each gives, December 9, 2026](https://itsworththefee.com/fetch-referral-code-vs-signing-up-directly/): Read December 9, 2026: a member's Fetch code typically gives 2,000 points; Fetch's help center offers code SUPPORT for extra points; no code, no referral bonus.
 - [How does TopCashback work, step by step, for a first purchase?](https://itsworththefee.com/how-does-topcashback-work-step-by-step/): Search for the store on TopCashback, click Get Cash Back, buy as usual. It shows within about 7 days and takes 1 to 3 months to become available.
-- [How long does the Capital One Shopping $80 referral bonus take?](https://itsworththefee.com/how-long-does-capital-one-shopping-referral-bonus-take/): Read December 5, 2026: about 90 to 120 days. The help center asks for 90 days of extension use, then adds the $80 within 30 days.
+- [How long does the Capital One Shopping $80 referral bonus take?](https://itsworththefee.com/how-long-does-capital-one-shopping-referral-bonus-take/): Offer terms read on December 21, 2026: about 1 to 2 months. You have 30 days to spend $10; the $80 is added within 30 days after every step is done.
 - [Is BeFrugal legit? What its BBB, Trustpilot and payout pages show](https://itsworththefee.com/is-befrugal-legit/): Yes. BBB-rated A, accredited since 2011 (read December 4, 2026); on December 14 its rate beat Rakuten's at 122 of 239 stores.
-- [Is the Capital One Shopping $80 referral bonus real?](https://itsworththefee.com/is-capital-one-shopping-80-bonus-real/): Read December 1, 2026: yes, with conditions. $80 in rewards for a new user by referral link, paid as e-gift cards, not cash, after steps with deadlines.
+- [Is the Capital One Shopping $80 referral bonus real?](https://itsworththefee.com/is-capital-one-shopping-80-bonus-real/): Read December 21, 2026: yes, with conditions. $80 in rewards for a new user by referral link, paid as e-gift cards, not cash, after a $10 purchase.
 - [Is Capital One Shopping legit and safe? Who runs it, what it collects](https://itsworththefee.com/is-capital-one-shopping-safe/): Read December 4, 2026: it is legit, run by a Capital One company. Its extension collects pages viewed, prices and purchases, per its privacy policy.
 - [Is Capital One Shopping worth it? Who it suits, what it costs](https://itsworththefee.com/is-capital-one-shopping-worth-it/): Yes, if you shop online and use gift cards. Read December 13, 2026: free, pays e-gift cards, beat Rakuten at 11 of 86 stores.
 - [Is TopCashback legit and free, and how does it make money?](https://itsworththefee.com/is-topcashback-legit-how-it-makes-money/): TopCashback is a real cash back site with no fee. It says it passes on 100% of store commissions and earns from store bonuses and ads.
@@ -8416,7 +8416,7 @@ Worked through for an order placed December 4: on BeFrugal, typically payable be
 |---|---|---|
 | Rakuten | $50 | $50 of qualifying purchases within 90 days of joining; join by December 31, 2026 |
 | BeFrugal | $10 | Earn $10 in cash back, per its refer-a-friend page; the bonus terms on the same page say $20 in cash back within one year |
-| Capital One Shopping | $80 in rewards; the referral offer page read "$80 Referral Bonus" on December 4 and December 5, 2026 | Install the extension, verify your email, use the extension regularly for 90 days; [how long it takes](/how-long-does-capital-one-shopping-referral-bonus-take/) |
+| Capital One Shopping | $80 in rewards; read again December 21, 2026 | Install the extension within 7 days, verify your email, spend $10 within 30 days; [how long it takes](/how-long-does-capital-one-shopping-referral-bonus-take/) |
 
 Rakuten's and BeFrugal's terms were read on December 4, 2026; Rakuten's refer-a-friend page was read again on December 6, 2026 and still showed $50 for the new member, offer period to December 31, 2026. Which BeFrugal figure applies to a referred account is not confirmed. Each program says it can change or end its offer. A bonus can be worth more than months of cash back at the median rates above: Rakuten's $50 equals the cash back on about $1,667 of orders at 3%. More: [every sign-up bonus compared](/cash-back-sign-up-bonuses-compared/) and [how BeFrugal's bonus works](/befrugal-sign-up-bonus-how-it-works/).
 
@@ -9245,7 +9245,7 @@ Publisher: Worth the Fee (independent; some pages end with a disclosed referral 
 
 Of 100 stores read on December 4, 2026, BeFrugal showed the highest headline cash back rate at 66, Rakuten at 18 and Capital One Shopping at 7; BeFrugal and Rakuten tied at 2, and 7 could not be ranked. So no one site paid the most everywhere: the answer depends on the store, and on whether you want cash, points or gift cards.
 
-This page is information, not financial advice. The buttons on this page are this site's own referral links; what each pays the person who runs this site is stated beside the button. What a Capital One Shopping referral link gave a new user when this site read it (the referral terms on December 1, 2026: $80 in Shopping Rewards after installing the extension within 7 days and spending at least $10 within 30 days; the offer page read "$80 Referral Bonus" on December 5, 2026), with the steps to get it, is on [Capital One Shopping referral link, December 2026](/capital-one-shopping-referral-link-december-2026/).
+This page is information, not financial advice. The buttons on this page are this site's own referral links; what each pays the person who runs this site is stated beside the button. What a Capital One Shopping referral link gave a new user when this site read it (the offer terms on December 21, 2026: $80 in Shopping Rewards after installing the extension within 7 days and spending at least $10 within 30 days of installing it), with the steps to get it, is on [Capital One Shopping referral link, December 2026](/capital-one-shopping-referral-link-december-2026/).
 
 Three sites side by side, with a count of who paid most: [Rakuten vs TopCashback vs Capital One Shopping](/rakuten-vs-topcashback-vs-capital-one-shopping/).
 
@@ -9653,7 +9653,7 @@ Publisher: Worth the Fee (independent; some pages end with a disclosed referral 
 
 Capital One Shopping Rewards can be redeemed only for e-gift cards: as read on December 21, 2026, Capital One's own page names Ulta, Dick's Sporting Goods and Marriott among "over 120 other retailers," the terms set a $5.00 minimum balance, and the help center says a card can take up to three business days to reach your account. No redemption fee is stated in the terms or the help center.
 
-This page is information, not financial advice. The button on this page is this site's own referral link; if you join through it and qualify, the person who runs this site also gets Capital One Shopping rewards. That is a reason to check the claims here against the sources listed at the bottom. What a Capital One Shopping referral link gave a new user when this site read it (the referral terms on December 1, 2026: $80 in Shopping Rewards after installing the extension within 7 days and spending at least $10 within 30 days; a member's invite page still read "Give $80, Get $80" on December 21, 2026), with the steps to get it, is on [Capital One Shopping referral link, December 2026](/capital-one-shopping-referral-link-december-2026/).
+This page is information, not financial advice. The button on this page is this site's own referral link; if you join through it and qualify, the person who runs this site also gets Capital One Shopping rewards. That is a reason to check the claims here against the sources listed at the bottom. What a Capital One Shopping referral link gave a new user when this site read it (the offer terms on December 21, 2026: $80 in Shopping Rewards after installing the extension within 7 days and spending at least $10 within 30 days of installing it), with the steps to get it, is on [Capital One Shopping referral link, December 2026](/capital-one-shopping-referral-link-december-2026/).
 
 ## Which gift cards are on the list
 
@@ -9714,36 +9714,36 @@ Up to three business days to show in your account, per its help center; the conf
 # Capital One Shopping referral bonus not showing: 8 listed reasons
 
 Source: https://itsworththefee.com/capital-one-shopping-referral-bonus-not-showing/
-Facts checked: 2026-12-05
+Facts checked: 2026-12-21
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On December 5, 2026, Capital One Shopping's help center listed 8 reasons a referral bonus may not arrive, and the most common one is time: the bonus is added within 30 days after every requirement is met, and one requirement is 90 days of regular use of the extension. For a new user who joined less than about four months ago, on that wording the $80 is not yet due.
+Check the $10 purchase first. The offer terms read on December 21, 2026 ask a new user to spend at least $10 through Capital One Shopping, on purchases that earn Shopping Rewards, within 30 days of installing the extension. If that is done, it is mostly time: the bonus is added within 30 days after every requirement is met, so about one to two months after joining. The help center lists 8 reasons it may not arrive at all.
 
 This page is information, not financial advice. The button on this page is this site's own referral link. If you join through it and qualify, the person who runs this site also gets $80 in Capital One Shopping rewards. The offer is for first-time users; it does nothing for anyone who has had an account before.
 
 ## First, count the days
 
-The referral offer page read on December 5, 2026 said "A friend just gifted you an $80 Referral Bonus". The help center, read the same day, gives the timing in two sentences: bonuses are applied "within 30 days after all program requirements have been satisfied", and the requirements include the new user's 90 days of regular use.
+The 7 days, the 30 days and the $10 are in the offer terms on a member's invite page. The review at the end of the 30 days is what the referral page of this site's own account shows for a friend who has made the purchase. Both were read signed in on December 21, 2026.
 
-| Days since you joined | What the help center's wording means |
+| Days since you joined | Where the bonus stands |
 |---|---|
-| 0 to 7 | The extension has to be installed with full permissions. The referral offer terms this site read on December 1 gave 7 days for it |
-| 8 to 30 | The offer terms read on December 1 asked for at least $10 spent in this window. The help center says purchases are not required. Which wording governs an account is not confirmed |
-| 31 to 90 | The 90 days of regular use are still running, so no bonus is due under the help center's wording |
-| 91 to 120 | All steps can be complete; the bonus is added within 30 days of that |
-| After 120 | The window the help center gives has passed. This is the point to check the list below and write to support |
+| 0 to 7 | The extension has to be installed with full permissions, on a computer or a phone that never had it |
+| Up to 30 days after installing it | At least $10 has to be spent on purchases that earn Shopping Rewards. A purchase can take a few days to show |
+| About day 30 | The qualifying period ends and the bonus goes to a payout review |
+| About 30 to 67 | All steps can be complete; the bonus is added within 30 days of that |
+| After about day 67 | The time in the offer terms has passed. Check the list below and write to support |
 
-The terms of service add a wider range: rewards "typically post approximately 30 to 90 days" after the conditions of a bonus offer are met, and may take longer in some cases.
+The help center's general article gives a longer wait: 90 days of regular use of the extension, then up to 30 days, which would be day 120. The terms of service say bonus rewards "typically post approximately 30 to 90 days" after the conditions are met, and may take longer.
 
 ## Where the status is shown
 
-The help center says a referred customer can check referral status on the Rewards & Savings page of the account. The member who shared the link sees it on a Referrals History page under account settings. If that page shows no referral at all, reason 1 below is the first to check: whether the account was created through a link.
+The help center says a referred customer can check referral status on the Rewards & Savings page of the account. The member who shared the link sees each friend's steps on a referral page under account settings, with the days left to spend the $10. If that page shows no referral at all, reason 1 below is the first to check: whether the account was created through a link.
 
 A second thing to check on the same visit: the email address on the account. The help center notes that people with more than one Capital One Shopping account sometimes find their rewards pending on the other one. The address is under Account Settings on a computer or under More in the phone app.
 
 ## The 8 reasons, as the help center lists them
 
-| # | Reason listed on December 5, 2026 | Can it be fixed after the fact? |
+| # | Reason listed on December 21, 2026 | Can it be fixed after the fact? |
 |---|---|---|
 | 1 | The new user did not sign up through a referral link | Not stated. The help center gives no way to add a link to an account that already exists |
 | 2 | The new user is not a first-time Capital One Shopping user | No. The terms say the new user is checked for a previous account |
@@ -9754,44 +9754,30 @@ A second thing to check on the same visit: the email address on the account. The
 | 7 | The member who shared the link had already reached their referral bonus limit | Does not affect the new user. The help center says the referred customer still gets the full amount |
 | 8 | Conduct the terms of service prohibit, by either person | No |
 
-The help center says the list is not complete: these are "common reasons", and other terms apply.
+The help center says the list is not complete: these are "common reasons", and other terms apply. The one it leaves out is the $10 purchase, which only the offer terms name.
+
+## What counts as the $10 purchase
+
+The offer terms define it: "a purchase via Capital One Shopping that earns Capital One Shopping Rewards". So the store has to be one that pays rewards that day, and the offer has to be activated in the extension or the app before you pay.
+
+- The help center counts the order subtotal only. Taxes, shipping and items the store excludes are left out.
+- Gift cards, subscription renewals, orders placed in a store or by phone, and canceled orders are on its list of purchases that typically earn nothing.
+- Several smaller orders can add up; the terms speak of purchases "totaling at least $10".
 
 ## Two more checks from the same pages
 
-**A phone number.** A separate help article says a unique phone number has to be verified on the account "to receive any referral bonuses and to redeem Shopping Rewards", and that it cannot be a number already verified on another person's account. A household sharing one phone number across two accounts can fail here.
+**A phone number.** A separate help article says a unique phone number has to be verified on the account to receive a referral bonus and to redeem rewards, and that it cannot be a number already verified on another person's account. A household sharing one phone number across two accounts can fail here.
 
 **Other extensions and browser settings.** The terms of service say that clearing cookies or browsing history, an ad blocker other than Capital One Shopping's own, a VPN, private or incognito mode, or another cash back site or extension can keep a purchase from being confirmed and cause a new user to miss a bonus. They also say that when two bonus offers with overlapping requirements are both started, rewards may be given only for the one started most recently.
 
-## What "regular use" means
+## If the time has passed
 
-The help center's answer, read December 5, 2026: the new user must use the extension "roughly on a weekly basis" through the first 90 days. It gives three examples that count.
-
-| Counts as use, per the help center | Needs a purchase? |
-|---|---|
-| Visiting a store's website with the extension installed | No |
-| Using the extension to look for coupons or turn on savings | No |
-| Making a purchase that earns Shopping Rewards | Yes |
-
-So a shopper who installed the extension, bought once and then stopped opening that browser for a month may fall under reason 6. How many missed weeks cost the bonus is not stated.
-
-## What the offer page showed on the days this site read it
-
-| Date read | Headline on the referral offer page |
-|---|---|
-| December 1, 2026 | $80 in Shopping Rewards, per the referral offer terms |
-| December 4, 2026 | "A friend just gifted you an $80 Referral Bonus" |
-| December 5, 2026 | "A friend just gifted you an $80 Referral Bonus" |
-
-The help center says bonus incentives go to "a limited number of users", so the amount on one link can differ from another. The amount on the page a person joined from is the one that applies to them.
-
-## If the window has passed
-
-The help center points to a "get help" contact page, and its referral articles point to section 9e of the terms of service for the full rules. Useful things to have before writing: the date the account was created, the email address on it, whether the link was opened before the account was made, and the date the extension was installed. Whether support will add a bonus that did not track is not confirmed, and the terms say all rewards are subject to review.
+The help center points to a "get help" contact page. Useful things to have before writing: the date the account was created, the email address on it, whether the link was opened before the account was made, the date the extension was installed, and the date and store of the $10 purchase. Whether support will add a bonus that did not track is not confirmed, and the terms say all rewards are subject to review.
 
 ## Who should skip it
 
 - Anyone who has had a Capital One Shopping account before. Reason 2 has no fix.
-- Anyone who does not want a browser extension with full permissions installed and used weekly for 90 days.
+- Anyone who does not want to keep a browser extension with full permissions for one to three months.
 - Anyone who wants cash. The rewards are exchanged for e-gift cards from a $5.00 balance; the terms say they "may never be redeemed for cash".
 - Anyone who already runs another cash back extension and will not turn it off.
 
@@ -9800,16 +9786,17 @@ The steps in order are on [the Capital One Shopping referral link, December 2026
 ## Quick answers
 
 **Why is my Capital One Shopping referral bonus not showing?**
-Most often because it is not due yet. The help center, read December 5, 2026, says the bonus is added within 30 days after all requirements are met, including 90 days of regular use of the extension.
+Most often because the $10 purchase is missing or the bonus is not due yet. The offer terms read on December 21, 2026 give 30 days from installing the extension to spend $10, and add the bonus within 30 days after all requirements are met.
 
 **Where do I check my Capital One Shopping referral status?**
-The help center says a referred customer sees referral status on the Rewards & Savings page, and the member who shared the link sees it on the Referrals History page under account settings.
+The help center says a referred customer sees referral status on the Rewards & Savings page. The member who shared the link sees each friend's steps on a referral page under account settings.
 
 **Do I need to buy something to get the Capital One Shopping referral bonus?**
-The help center says purchases are not required and asks for roughly weekly use of the extension for 90 days. Referral offer terms read on December 1, 2026 asked for $10 spent within 30 days. Which governs an account is not confirmed.
+Yes, by the offer terms read on December 21, 2026: at least $10 within 30 days of installing the extension, on purchases that earn Shopping Rewards. The help center's general article says purchases are not required, but the offer terms are the ones tied to the account.
 
 ## Sources
 
+- [Capital One Shopping: Invite page with the offer terms (sign-in required)](https://capitaloneshopping.com/account-settings/invite-friends)
 - [Capital One Shopping: Help center](https://capitaloneshopping.com/help)
 - [Capital One Shopping: Terms of service](https://capitaloneshopping.com/our-terms/terms-of-service)
 
@@ -9818,12 +9805,24 @@ The help center says purchases are not required and asks for roughly weekly use 
 # Can you get the Capital One Shopping $80 referral bonus on a phone?
 
 Source: https://itsworththefee.com/capital-one-shopping-referral-bonus-on-a-phone/
-Facts checked: 2026-12-06
+Facts checked: 2026-12-21
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-Yes, on an iPhone: read on December 6, 2026, a Capital One Shopping referral link opened the way an iPhone's Safari requests it showed an $80 Referral Bonus and three steps: create an account, get the app, get the extension. The help center, read the same day, accepts the Safari iOS browser extension in place of the desktop one. The app alone is not listed as enough, and an extension for Android phones is not named.
+Yes. The offer terms read on December 21, 2026 accept "either the Shopping desktop or mobile extension", so a phone is enough. On an iPhone, a referral link read on December 6, 2026 showed the $80 and three steps: create an account, get the app, get the Safari extension. The app alone is not listed as enough, and no page read names an extension for Android phones.
 
 This page is information, not financial advice. The button on this page is this site's own referral link. If you join through it and qualify, the person who runs this site also gets $80 in Capital One Shopping rewards. The offer is for first-time users only.
+
+## What Capital One Shopping's pages say about phones
+
+| Source, read December 21, 2026 | Wording about the device |
+|---|---|
+| Offer terms on a member's invite page | Install the desktop or mobile extension in your primary browser, with full permissions, on a device that has never had it |
+| The same page, in its three steps | "install our browser extension on desktop or mobile" |
+| Help center, referral steps | Install the desktop extension or the Safari iOS browser extension, and enable full permissions |
+| Terms of service, section 6.4 | Use the referral link to install the desktop browser extension, or the mobile app and the mobile browser extension |
+| Help center, reasons a bonus is not paid | The referred person did not correctly install the desktop or mobile browser extension |
+
+Read together: on a phone the extension is the part that counts, and the terms of service pair it with the app.
 
 ## The same link on a computer and on an iPhone, December 6, 2026
 
@@ -9835,42 +9834,33 @@ This page is information, not financial advice. The button on this page is this 
 | Step 3 | None shown | Get Extension |
 | Button | Create Account & Open Extension Store | Create Account & Open App Store |
 
-Both pages were opened without an account, from a computer; the iPhone column is the page Capital One Shopping serves to a browser that identifies itself as Safari on an iPhone. Neither page listed the conditions; those are in the help center and the terms of service.
-
-## What the help center and the terms say about phones
-
-| Source, read December 6, 2026 | Wording about the device |
-|---|---|
-| Help center, referral steps | Install the desktop extension or the Safari iOS browser extension, and enable full permissions |
-| Terms of service, section 6.4 | Use the referral link to install the desktop browser extension, or the mobile app and the mobile browser extension |
-| Help center, reasons a bonus is not paid | The referred person did not correctly install the desktop or mobile browser extension |
-
-Read together: on a phone the extension is the part that counts, and the terms pair it with the app. The help center also says the referred person must use the extension about weekly for the first 90 days, so the Safari extension has to stay switched on with full permissions for that time.
+Both pages were opened without an account, from a computer; the iPhone column is the page Capital One Shopping serves to a browser that identifies itself as Safari on an iPhone.
 
 ## On an iPhone, in order
 
 1. Open the referral link in Safari and read the amount on the page.
 2. Create the account with an email address not used for Capital One Shopping before.
 3. Install the app from the App Store when the page sends you there.
-4. Turn on the Capital One Shopping extension in Safari and allow the permissions it asks for.
+4. Within 7 days, turn on the Capital One Shopping extension in Safari and allow the permissions it asks for.
 5. Verify the email address, and the phone number when asked. The help center requires a phone number not used on another account.
-6. Visit a store's site in Safari with the extension on about once a week for 90 days. The help center counts a visit to a store's site as use and says purchases are not required.
+6. Within 30 days of turning the extension on, spend at least $10 at a store that pays Shopping Rewards, in Safari, with the offer activated.
+7. Leave the extension on until the bonus arrives. The help center asks for use about once a week for 90 days, and a visit to a store's site counts.
 
-The referral offer terms this site read on December 1, 2026 also asked for the extension within 7 days and $10 of spending within 30 days. They were not shown on the page on December 6, and whether they still apply is not confirmed.
+The 7 days and the $10 within 30 days are in the offer terms. The help center's general article names neither and says purchases are not required; the offer terms are the ones tied to the account, so treat the $10 as required.
 
 ## Android
 
-Not confirmed. The help center names the desktop extension and the Safari iOS extension, and no Android browser extension. The referral page was not opened on an Android phone for this reading. Someone with an Android phone and a computer can meet the steps on the computer, where the page asks for the Chrome extension.
+Not confirmed. The offer terms say "mobile extension" without naming a phone, the help center names the desktop extension and the Safari iOS extension, and no page read names an Android browser extension. The referral page was not opened on an Android phone for this reading. Someone with an Android phone and a computer can meet the steps on the computer, where the page asks for the Chrome extension.
 
 ## When the $80 arrives
 
-The help center says the bonus is added within 30 days after every requirement is met, which includes the 90 days of use. That makes it roughly 90 to 120 days from joining, the same on a phone as on a computer. The days are laid out on [how long the $80 takes](/how-long-does-capital-one-shopping-referral-bonus-take/). The $80 comes as Shopping Rewards, which are exchanged for e-gift cards and never for cash; see [gift card options](/capital-one-shopping-gift-card-options/).
+The offer terms add the bonus within 30 days after every requirement is met, and a member's referral page says it is finalized at the end of a 30-day qualifying period. That makes it about one to two months from joining, the same on a phone as on a computer. The days are laid out on [how long the $80 takes](/how-long-does-capital-one-shopping-referral-bonus-take/). The $80 comes as Shopping Rewards, which are exchanged for e-gift cards and never for cash; see [gift card options](/capital-one-shopping-gift-card-options/).
 
 ## Who should skip it
 
-- Anyone who would install only the app. The help center lists an extension, not the app alone.
-- Anyone who does not want a Safari extension with full permissions switched on for 90 days. What it can read is on [is Capital One Shopping safe](/is-capital-one-shopping-safe/).
-- Anyone who has had a Capital One Shopping account before.
+- Anyone who would install only the app. The offer terms and the help center ask for an extension.
+- Anyone who does not want a Safari extension with full permissions switched on for one to three months. What it can read is on [is Capital One Shopping safe](/is-capital-one-shopping-safe/).
+- Anyone who has had a Capital One Shopping account before, or a phone that already had the extension.
 - Anyone outside the United States or under 18.
 
 Joining without a link is a different offer: read December 6, 2026, Capital One Shopping's home page showed no bonus for joining, while a referral link showed $80. The two are side by side on [referral link or signing up directly](/capital-one-shopping-referral-link-vs-signing-up-directly/).
@@ -9880,16 +9870,17 @@ The offer and the steps on a computer are on [the Capital One Shopping referral 
 ## Quick answers
 
 **Can you get the Capital One Shopping referral bonus without a computer?**
-On an iPhone, yes by the help center's wording read December 6, 2026: it accepts the Safari iOS browser extension in place of the desktop extension.
+On an iPhone, yes. The offer terms read on December 21, 2026 accept the mobile extension in place of the desktop one, and the help center names the Safari iOS extension.
 
 **Is the Capital One Shopping app enough for the referral bonus?**
-Not by itself. The help center lists an extension, and the terms pair the mobile app with the mobile browser extension.
+Not by itself. The offer terms and the help center ask for an extension, and the terms of service pair the mobile app with the mobile browser extension.
 
 **Does the Capital One Shopping referral bonus work on Android?**
-Not confirmed. The help center names the desktop extension and the Safari iOS extension only.
+Not confirmed. The offer terms say "mobile extension" without naming a phone, and the help center names the desktop extension and the Safari iOS extension only.
 
 ## Sources
 
+- [Capital One Shopping: Invite page with the offer terms (sign-in required)](https://capitaloneshopping.com/account-settings/invite-friends)
 - [Capital One Shopping: Help center](https://capitaloneshopping.com/help)
 - [Capital One Shopping: Terms of service](https://capitaloneshopping.com/our-terms/terms-of-service)
 
@@ -9901,17 +9892,18 @@ Source: https://itsworththefee.com/capital-one-shopping-referral-link-december-2
 Facts checked: 2026-12-21
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-A Capital One Shopping referral link read on December 13, 2026 showed a new user an $80 Referral Bonus in Shopping Rewards for two steps: create an account through the link and install the browser extension; a member's invite page still read "Give $80, Get $80" on December 21, 2026. The referral offer terms read on December 1, 2026 also ask for the extension within 7 days and at least $10 spent within 30 days. The $80 is not cash: Capital One Shopping's terms say rewards "may never be redeemed for cash", and they are exchanged for e-gift cards from a $5.00 balance.
+As read on December 21, 2026, a Capital One Shopping referral link gives a new user an $80 Referral Bonus in Shopping Rewards for three steps: create an account through the link, install the browser extension within 7 days, and spend at least $10 within 30 days of installing it. A member's invite page, read the same day, says "Give $80, Get $80". The $80 is not cash: Capital One Shopping's terms say rewards "may never be redeemed for cash", and they are exchanged for e-gift cards from a $5.00 balance.
 
 This page is information, not financial advice. The button on this page is this site's own referral link. If you join through it and qualify, the person who runs this site also gets $80 in Capital One Shopping rewards. The offer is for first-time users; it does nothing for anyone who has had an account before.
 
-## The offer as read on December 1, 2026
+## The offer as read on December 21, 2026
 
 | Item | What Capital One Shopping's pages said |
 |---|---|
-| Bonus for the new user | $80 in Shopping Rewards, per the referral offer terms; the offer page read "$80 Referral Bonus" on December 4, December 5 and December 6, 2026 |
-| Install | The browser extension, within 7 days of joining |
-| Spend | At least $10 within 30 days; taxes and shipping do not count |
+| Bonus for the new user | $80 in Shopping Rewards; a member's invite page reads "Give $80, Get $80" |
+| Install | The browser extension on a computer or a phone, within 7 days of joining, on a device that has never had it |
+| Spend | At least $10 within 30 days of installing the extension, on purchases that earn Shopping Rewards; taxes and shipping do not count |
+| Bonus added | Within 30 days after all requirements are met |
 | Also listed by the help center | A verified, unique email address, a unique phone number, and regular use of the extension, roughly weekly, for 90 days |
 | Who can get it | First-time users who are United States residents aged 18 or over |
 | Last day to join on this offer | Not stated |
@@ -9919,9 +9911,9 @@ This page is information, not financial advice. The button on this page is this 
 
 The help center says the refer-a-friend program gives bonus incentives to "a limited number of users", so an amount seen through one link may differ from another; the offer page a link opens shows it.
 
-Read December 21, 2026, the help center lists the same steps, a member's invite page, read signed in, says "Give $80, Get $80", and the terms of service, last updated December 17, 2026, still ask for a first-time user who installs through a member's link. Read on December 6, 2026: the page this link opens showed an $80 Referral Bonus and two steps, create an account and install the browser extension. The offer terms with the 7 days and the $10 were not shown on the page that day.
+The 7 days and the $10 are in the offer terms on a member's invite page, read signed in on December 21, 2026. The page this link opens shows less: on December 6 and December 13, 2026 it read "$80 Referral Bonus" with two steps, create an account and install the browser extension, and it did not mention the $10. The terms of service, last updated December 17, 2026, ask for a first-time user who installs through a member's link.
 
-Two sets of wording exist. The referral offer terms give the $80, the 7 days and the $10 within 30 days. The help center, read the same day, lists the email check and the 90 days of use, and says "Purchases are not required in order to be eligible to receive a referral bonus." Which wording governs a given account is not confirmed.
+Two sets of wording exist. The offer terms give the $80, the 7 days and the $10 within 30 days, and say the terms in force when the new user creates the account are the ones that apply. The help center, read the same day, lists the email check and 90 days of use, and says "Purchases are not required in order to be eligible to receive a referral bonus." Treat the $10 as required: it is in the terms tied to the account.
 
 ## Link or code
 
@@ -9938,16 +9930,16 @@ Capital One Shopping's pages describe a link: the help center says the referred 
 
 ## When the rewards arrive
 
-The help center says the bonus is added within 30 days after the requirements are met, and one requirement it lists is 90 days of use, so not on the day you join. The rewards are exchanged for an e-gift card on the redemption page, and a gift card order is confirmed by email within 24 to 72 business hours. No PayPal or bank payout is listed.
+By the offer terms the bonus is added within 30 days after all requirements are met, and the $10 purchase has 30 days of its own, so about one to two months after joining. The help center's general article lists 90 days of use first. The rewards are exchanged for an e-gift card on the redemption page, and a gift card order is confirmed by email within 24 to 72 business hours. No PayPal or bank payout is listed.
 
 ## Who should skip it
 
 - Anyone who has had a Capital One Shopping account before.
 - Anyone who wants money in a bank account or PayPal.
-- Anyone who does not want a browser extension with full permissions installed for 90 days.
+- Anyone who does not want a browser extension with full permissions installed for one to three months.
 - Anyone outside the United States or under 18.
 
-The rules in full are on [the Capital One Shopping sign-up bonus](/capital-one-shopping-sign-up-bonus/), and whether the offer holds up to a skeptical reading is on [is the $80 referral bonus real](/is-capital-one-shopping-80-bonus-real/). Five programs are side by side on [cash back sign-up bonuses compared](/cash-back-sign-up-bonuses-compared/). The wait, about 90 to 120 days on the help center's wording read December 5, 2026, is laid out day by day on [how long the $80 takes](/how-long-does-capital-one-shopping-referral-bonus-take/), and the 8 reasons the help center lists for a missing bonus are on [referral bonus not showing](/capital-one-shopping-referral-bonus-not-showing/).
+The rules in full are on [the Capital One Shopping sign-up bonus](/capital-one-shopping-sign-up-bonus/), and whether the offer holds up to a skeptical reading is on [is the $80 referral bonus real](/is-capital-one-shopping-80-bonus-real/). Five programs are side by side on [cash back sign-up bonuses compared](/cash-back-sign-up-bonuses-compared/). The wait, about one to two months by the offer terms read December 21, 2026, is laid out day by day on [how long the $80 takes](/how-long-does-capital-one-shopping-referral-bonus-take/), and the 8 reasons the help center lists for a missing bonus are on [referral bonus not showing](/capital-one-shopping-referral-bonus-not-showing/).
 
 ## Quick answers
 
@@ -9955,13 +9947,14 @@ The rules in full are on [the Capital One Shopping sign-up bonus](/capital-one-s
 Capital One Shopping's help center and terms describe joining through a member's referral link. Whether a code that can be typed in exists is not confirmed.
 
 **How much is the Capital One Shopping referral bonus in December 2026?**
-On December 1, 2026 the referral offer terms said $80 in Shopping Rewards for a new user who installs the extension within 7 days and spends at least $10 within 30 days.
+$80 in Shopping Rewards, as read on December 21, 2026, for a new user who joins through a member's link, installs the extension within 7 days and spends at least $10 within 30 days of installing it.
 
 **Does the Capital One Shopping referral bonus need a Capital One card?**
 No. The help center says you do not need to be a Capital One bank customer or card holder to use Capital One Shopping.
 
 ## Sources
 
+- [Capital One Shopping: Invite page with the offer terms (sign-in required)](https://capitaloneshopping.com/account-settings/invite-friends)
 - [Capital One Shopping: Help center](https://capitaloneshopping.com/help)
 - [Capital One Shopping: Terms of service](https://capitaloneshopping.com/our-terms/terms-of-service)
 
@@ -9987,13 +9980,13 @@ This page is information, not financial advice. The button on this page is this 
 | Paid as | Shopping Rewards, exchanged for e-gift cards | Shopping Rewards, exchanged for e-gift cards |
 | Capital One card needed | No | No |
 
-The referral page gave the amount and two steps and nothing more on December 6. The conditions behind the $80 are in the help center and the terms of service, read the same day.
+The referral page gave the amount and two steps and nothing more on December 6. The conditions behind the $80 are in the offer terms on a member's invite page, read signed in on December 21, 2026.
 
 ## What the $80 asks for
 
-The help center lists four steps for the referred person: sign up for the first time through the link, install the desktop extension or the Safari iOS extension with full permissions, verify the account with a unique email address, and use the extension regularly for 90 days. It defines regular use as roughly weekly, and says purchases are not required. The bonus is added within 30 days after all of that is done.
+The offer terms ask the new user to install the desktop or mobile extension within 7 days of creating the account, with full permissions, on a device that has never had it, and to spend at least $10 within 30 days of installing it, on purchases that earn Shopping Rewards. The bonus is added within 30 days after every requirement is met.
 
-The referral offer terms this site read on December 1, 2026 also gave the extension within 7 days and $10 of spending within 30 days. Those terms were not shown on the page on December 6, so whether they still apply is not confirmed. Doing both covers either wording; the day-by-day wait is on [how long the $80 takes](/how-long-does-capital-one-shopping-referral-bonus-take/).
+The help center's general article, read the same day, lists the steps differently: a first account through the link, the extension, a unique verified email address, and regular use for 90 days, roughly weekly. It says purchases are not required. The offer terms say the ones in force when the account is created apply, so treat the $10 as required. The day-by-day wait is on [how long the $80 takes](/how-long-does-capital-one-shopping-referral-bonus-take/).
 
 ## What the home page offered instead
 
@@ -10009,7 +10002,7 @@ Each carried a limit of one offer of its type per user. The help center says suc
 
 ## Can you have both
 
-Not confirmed either way. The terms of service, last updated December 17, 2026, say that when a user takes up several bonus offers whose requirements overlap, rewards may be given only for the most recent one. A referral bonus that needs no purchase and a store offer that needs one do not plainly overlap, but Capital One Shopping's pages do not say they stack.
+Not confirmed either way. The terms of service, last updated December 17, 2026, say that when a user takes up several bonus offers whose requirements overlap, rewards may be given only for the most recent one. The referral bonus needs $10 of purchases and a store offer needs its own, so one order could count toward both; Capital One Shopping's pages do not say they stack.
 
 ## Can you add the referral later
 
@@ -10019,7 +10012,7 @@ No source read says you can. The help center lists not being a first-time user, 
 
 - Anyone who has had a Capital One Shopping account before. The link does nothing for them.
 - Anyone who wants cash. Rewards are exchanged for e-gift cards, never for money.
-- Anyone who will not keep a browser extension with full permissions installed for 90 days.
+- Anyone who will not keep a browser extension with full permissions installed for one to three months.
 - Anyone outside the United States or under 18.
 
 The link's own page, with the steps in order, is [the Capital One Shopping referral link in December 2026](/capital-one-shopping-referral-link-december-2026/). Whether there is a bonus without a link is covered on [the Capital One Shopping sign-up bonus](/capital-one-shopping-sign-up-bonus/), and what the rewards can be exchanged for is on [gift card options](/capital-one-shopping-gift-card-options/).
@@ -10039,6 +10032,7 @@ Comparing programs: [which cash back site has the biggest sign-up bonus, read De
 
 ## Sources
 
+- [Capital One Shopping: Invite page with the offer terms (sign-in required)](https://capitaloneshopping.com/account-settings/invite-friends)
 - [Capital One Shopping: Help center](https://capitaloneshopping.com/help)
 - [Capital One Shopping: Terms of service](https://capitaloneshopping.com/our-terms/terms-of-service)
 - [Capital One Shopping: home page](https://capitaloneshopping.com/)
@@ -10053,7 +10047,7 @@ Publisher: Worth the Fee (independent; some pages end with a disclosed referral 
 
 Yes, Capital One Shopping has a sign-up bonus, but only for a new user who joins through a member's referral link. On December 21, 2026 a member's invite page, read signed in, still read "Give $80, Get $80", and Capital One Shopping's help center, read the same day, lists the steps and states no bonus and no amount for joining without a link. The referral offer page itself was last read on December 11, 2026 at 7:22 PM PT, when it showed "Claim your $80 Capital One Shopping referral bonus".
 
-As read on December 1, 2026, the Capital One Shopping sign-up bonus through a referral link was $80 in Shopping Rewards for a new user who joins through the link, installs the browser extension within 7 days and spends at least $10 within 30 days. Upgraded Points, updated December 20, 2026, gives the same $80, the same 7 days and a $10 purchase. The $80 is not cash: Capital One Shopping's terms say rewards "may never be redeemed for cash", and they are exchanged for e-gift cards from a $5.00 balance.
+As read on December 21, 2026, the offer terms behind that invite page give $80 in Shopping Rewards to a new user who joins through the link, installs the browser extension on a computer or a phone within 7 days, and spends at least $10 within 30 days of installing it. Upgraded Points, updated December 20, 2026, gives the same $80, the same 7 days and a $10 purchase. The $80 is not cash: Capital One Shopping's terms say rewards "may never be redeemed for cash", and they are exchanged for e-gift cards from a $5.00 balance.
 
 This page is information, not financial advice. The button on this page is this site's own referral link; if you join through it and qualify, the person who runs this site also gets $80 in Capital One Shopping rewards.
 
@@ -10065,32 +10059,32 @@ The amount depends on where you join. This site read all three on December 21, 2
 
 | Where you join | What was on the page on December 21, 2026 | Amount shown |
 |---|---|---|
-| A member's referral link | A member's invite page reads "Give $80, Get $80". The help center asks for a first account made through the link, the extension with full permissions, a verified email and roughly weekly use for 90 days. The offer terms read December 1 add 7 days to install and $10 of spending within 30 days | $80 in Shopping Rewards |
+| A member's referral link | A member's invite page reads "Give $80, Get $80". Its offer terms ask for a first account made through the link, the extension within 7 days with full permissions, a verified email, and $10 of purchases that earn rewards within 30 days of installing it. The help center adds roughly weekly use for 90 days | $80 in Shopping Rewards |
 | The iPhone app, from the App Store | "spend $10 in 21 days to be eligible for your bonus", after adding the Safari extension and verifying your email; rewards "within 30 days" of finishing | No amount stated |
 | capitaloneshopping.com, no link | The help center names sign-up bonuses as a kind of reward but lists none that is open now | None stated |
 
 So the only route with a stated amount on December 21, 2026 is the referral link, at $80. The iPhone listing gives a shorter window (21 days, not 30) and no figure. Either way the bonus is paid as Shopping Rewards for e-gift cards, not cash, and no Capital One card is needed.
 
-**Do you have to spend $10?** The sources differ. The offer terms and Upgraded Points ask for a $10 purchase; the help center, read December 21, 2026, says "Purchases are not required in order to be eligible to receive a referral bonus", and Doctor of Credit, updated September 17, 2026, lists no spending. One order of $10 or more in the first 30 days, before tax and shipping, meets every version.
+**Do you have to spend $10?** Yes, by the offer terms read December 21, 2026: purchases "totaling at least $10 within 30 days of installing the extension", at stores that pay Shopping Rewards. Upgraded Points says the same. The help center's general article, read the same day, says "Purchases are not required in order to be eligible to receive a referral bonus", and Doctor of Credit, updated September 17, 2026, lists no spending; the offer terms are the ones tied to the account, so treat the $10 as required. Taxes and shipping do not count toward it.
 
-## The rules as read on December 1, 2026
+## The rules as read on December 21, 2026
 
 | Point | What Capital One Shopping's pages said |
 |---|---|
-| Bonus | $80 in Shopping Rewards, per the referral offer terms; the offer page still read "$80 Referral Bonus" on December 4, 2026 |
+| Bonus | $80 in Shopping Rewards; a member's invite page reads "Give $80, Get $80" |
 | Who qualifies | A person who has not had a Capital One Shopping account before |
 | How to join | Through a member's referral link |
-| Install | The desktop browser extension or the Safari iOS extension, with full permissions; the offer terms give 7 days |
-| Spend | At least $10 within 30 days, per the offer terms. Taxes and shipping do not count toward a spend threshold |
+| Install | The desktop or mobile browser extension, with full permissions, within 7 days of creating the account, on a device that has never had it |
+| Spend | At least $10 within 30 days of installing the extension, on purchases that earn Shopping Rewards. Taxes and shipping do not count toward a spend threshold |
 | Verify | A valid, unique email address and a unique phone number |
-| Keep using it | The help center lists regular use of the extension, roughly weekly, for 90 days |
-| When it is added | Within 30 days after the requirements are met, per the help center |
+| Keep it on | Removing the extension or changing its permissions during the trial period ends the bonus for both people. The help center lists regular use, roughly weekly, for 90 days |
+| When it is added | Within 30 days after all requirements are met, per the offer terms and the help center |
 | Paid as | Shopping Rewards, exchanged for e-gift cards |
 | Minimum to redeem | $5.00 of rewards |
 | Where | United States residents aged 18 or over |
 | Capital One card needed | No |
 
-Two sets of wording exist, and they do not match in every line. The $80, the 7 days and the $10 within 30 days come from the referral offer terms shown with a referral link, as this site read them on December 1, 2026. The public help center, read the same day and again on December 21, 2026, lists the email check and the 90 days of regular use, and does not require a purchase. The terms of service, last updated December 17, 2026, state no dollar amount at all. Which wording governs a given account is not confirmed, so the offer page you join from is the one to read, and meeting both sets of steps is the careful course.
+Two sets of wording exist, and they do not match in every line. The $80, the 7 days and the $10 within 30 days are in the offer terms on a member's invite page, read signed in on December 21, 2026. Those terms say the ones in force when the new user creates the account are the ones that apply. The public help center, read the same day, lists the email check and 90 days of regular use, and does not require a purchase. The terms of service, last updated December 17, 2026, state no dollar amount at all. Meeting both sets of steps is the careful course.
 
 ## The steps in order
 
@@ -10098,15 +10092,15 @@ Two sets of wording exist, and they do not match in every line. The $80, the 7 d
 2. Create the account with an email address that has not been used for Capital One Shopping before.
 3. Install the browser extension within 7 days and allow the permissions it asks for.
 4. Verify the email address, and the phone number when asked.
-5. Place an order of at least $10 before tax and shipping within 30 days, with the extension active on the store's site.
-6. Leave the extension installed and use it about once a week for 90 days.
+5. Place an order of at least $10 before tax and shipping within 30 days, at a store that shows a reward, with the extension active on the store's site.
+6. Leave the extension installed until the bonus arrives, and use it about once a week; the help center names 90 days.
 7. When the rewards appear, exchange them for an e-gift card on the redemption page.
 
 ## What you receive, and when
 
 The help center says rewards "are not equivalent to money and do not have a cash value." They are exchanged for e-gift cards from the stores Capital One Shopping lists. A gift card order is confirmed by email within 24 to 72 business hours, and the help center says redeemed gift cards are nonrefundable and cannot be exchanged.
 
-The bonus does not arrive on the day you join. On the help center's wording, it is added within 30 days after the requirements are met, and one requirement is 90 days of use. The terms of service say bonus rewards typically post approximately 30 to 90 days after the conditions of an offer are completed. Plan on months, not days.
+The bonus does not arrive on the day you join. By the offer terms it is added within 30 days after all requirements are met, and a member's referral page says it is finalized at the end of the 30-day qualifying period, so about one to two months after joining. The help center's general article, with its 90 days of use, would make it three to four. The terms of service say bonus rewards typically post approximately 30 to 90 days after the conditions of an offer are completed.
 
 Unused rewards on a valid account do not expire, per the terms. A closed or terminated account loses its balance.
 
@@ -10116,13 +10110,13 @@ The help center, read again on December 21, 2026, describes bonus offers as limi
 
 ## How it compares
 
-Capital One Shopping's $80 was the largest of the five referral bonuses this site read on December 1, 2026, and the only one of the cash back sites paid as gift cards. Rakuten's was $50 in cash after $50 of purchases. The table is on [cash back sign-up bonuses compared](/cash-back-sign-up-bonuses-compared/), and the two programs are set side by side on [Rakuten vs Capital One Shopping](/rakuten-vs-capital-one-shopping/). Whether the bonus holds up to a skeptical reading is on [is the $80 referral bonus real](/is-capital-one-shopping-80-bonus-real/). Read December 5, 2026: [how long the $80 takes, about 90 to 120 days](/how-long-does-capital-one-shopping-referral-bonus-take/) and [the 8 reasons a referral bonus does not show](/capital-one-shopping-referral-bonus-not-showing/).
+Capital One Shopping's $80 was the largest of the five referral bonuses this site read on December 1, 2026, and the only one of the cash back sites paid as gift cards. Rakuten's was $50 in cash after $50 of purchases. The table is on [cash back sign-up bonuses compared](/cash-back-sign-up-bonuses-compared/), and the two programs are set side by side on [Rakuten vs Capital One Shopping](/rakuten-vs-capital-one-shopping/). Whether the bonus holds up to a skeptical reading is on [is the $80 referral bonus real](/is-capital-one-shopping-80-bonus-real/). Read December 21, 2026: [how long the $80 takes, about one to two months](/how-long-does-capital-one-shopping-referral-bonus-take/) and [the 8 reasons a referral bonus does not show](/capital-one-shopping-referral-bonus-not-showing/).
 
 ## Who should skip it
 
 - Anyone who has had a Capital One Shopping account before. The bonus is for first-time users.
 - Anyone who wants money in a bank account or PayPal. The rewards become e-gift cards only.
-- Anyone who does not want a browser extension with full permissions installed for 90 days.
+- Anyone who does not want a browser extension with full permissions installed for one to three months.
 - Anyone who shops online with a second rewards extension running. The help center says other shopping extensions may interfere with earning.
 - Anyone outside the United States or under 18.
 
@@ -10132,13 +10126,14 @@ Capital One Shopping's $80 was the largest of the five referral bonuses this sit
 Yes, through a referral link. On December 21, 2026 a member's invite page still read "Give $80, Get $80", paid as Shopping Rewards that are exchanged for e-gift cards, not cash. The help center, read the same day, lists no open sign-up bonus for joining without a link, and no Capital One card is needed.
 
 **What is the Capital One Shopping sign-up bonus in December 2026?**
-$80 in Shopping Rewards through a member's referral link, still shown on December 21, 2026. The offer terms read December 1 ask a new user to install the extension within 7 days and spend at least $10 within 30 days, and the help center adds roughly weekly use for 90 days.
+$80 in Shopping Rewards through a member's referral link, still shown on December 21, 2026. The offer terms, read the same day, ask a new user to install the extension within 7 days and spend at least $10 within 30 days of installing it, and the help center adds roughly weekly use for 90 days.
 
 **Is the Capital One Shopping $80 bonus paid in cash?**
 No. It is paid as Shopping Rewards, which the terms say may never be redeemed for cash. They are exchanged for e-gift cards from a $5.00 balance.
 
 ## Sources
 
+- [Capital One Shopping: Invite page with the offer terms (sign-in required)](https://capitaloneshopping.com/account-settings/invite-friends)
 - [Capital One Shopping: Help center](https://capitaloneshopping.com/help)
 - [Capital One Shopping: Terms of service](https://capitaloneshopping.com/our-terms/terms-of-service)
 - [Capital One Shopping on the App Store](https://apps.apple.com/us/app/capital-one-shopping-save-now/id1089294040)
@@ -10159,7 +10154,7 @@ This page is information, not financial advice. The buttons on this page are thi
 
 Each program's own page was read on December 21, 2026 (the bullets below keep the wording each page showed). Among the pages that could be read, nothing had changed since December 1:
 
-- **Capital One Shopping:** a member's invite page, read signed in, read "Give $80, Get $80". The page this site's referral link opens was last read on December 13, when it read "A friend just gifted you an $80 Referral Bonus".
+- **Capital One Shopping:** a member's invite page, read signed in, read "Give $80, Get $80"; its offer terms gave 7 days to install the extension and 30 days from then to spend $10. The page this site's referral link opens was last read on December 13, when it read "A friend just gifted you an $80 Referral Bonus".
 - **Rakuten:** the refer-a-friend page read "Give and get unlimited $50 bonuses", with the condition "They join and spend $50. Qualifying purchases must be made within 90 days of joining and total $50." Rakuten's Best Buy store page told non-members "Join now for a free $10 Welcome Bonus." Rakuten's own page at rakuten.com/50 offered $50 a second way the same day: install its browser extension and make 3 purchases of $25 or more in the first 30 days, at least $75 in all, against $50 of purchases in 90 days through a referral link. Its terms say the two are "Not combinable", so the referral link is the route to Rakuten's $50 that asks least; the three routes are side by side on [the Rakuten sign-up bonus page](/rakuten-sign-up-bonus-december-2026/).
 - **BeFrugal:** the refer-a-friend page read "They get a $10 sign-up bonus once they earn $10 in Cash Back". The general join form was not read again.
 - **Fetch:** the referral page read "Typically, you and your friends will get 2,000 points for a referral."
@@ -10183,7 +10178,7 @@ Every figure is the program's own statement on the day it was read. Offers chang
 
 The spending needed differs more than the bonus does.
 
-- **Capital One Shopping:** $10 of purchases through it within 30 days, plus keeping the extension installed. A Capital One card is not needed.
+- **Capital One Shopping:** $10 of purchases that earn its rewards within 30 days, plus keeping the extension installed. A Capital One card is not needed.
 - **Rakuten:** $50 of qualifying purchases within 90 days. Rakuten's terms list purchases that do not count: [what counts as a qualifying purchase](/rakuten-bonus-qualifying-purchase-what-counts/).
 - **BeFrugal:** the test is cash back earned, not money spent. Earning $10 in cash back at a 5% store takes $200 of purchases; at a 10% store it takes $100. BeFrugal lists stores that do not count toward the bonus.
 - **Fetch:** one receipt from any store. No spending target.
@@ -14976,7 +14971,7 @@ Publisher: Worth the Fee (independent; some pages end with a disclosed referral 
 
 No, Capital One Shopping Rewards do not expire: as read on December 21, 2026, its terms of service, updated December 17, say unused rewards on a valid account do not expire, and Capital One's own page says they won't expire as long as the account is active and in good standing. They are lost if the account is terminated, canceled or deleted, so the safe step is to redeem a balance once it reaches $5.00.
 
-This page is information, not financial advice. The button on this page is this site's own referral link; if you join through it and qualify, the person who runs this site also gets Capital One Shopping rewards. That is a reason to check the claims here against the sources listed at the bottom. What a Capital One Shopping referral link gave a new user when this site read it (the referral terms on December 1, 2026: $80 in Shopping Rewards after installing the extension within 7 days and spending at least $10 within 30 days; a member's invite page still read "Give $80, Get $80" on December 21, 2026), with the steps to get it, is on [Capital One Shopping referral link, December 2026](/capital-one-shopping-referral-link-december-2026/).
+This page is information, not financial advice. The button on this page is this site's own referral link; if you join through it and qualify, the person who runs this site also gets Capital One Shopping rewards. That is a reason to check the claims here against the sources listed at the bottom. What a Capital One Shopping referral link gave a new user when this site read it (the offer terms on December 21, 2026: $80 in Shopping Rewards after installing the extension within 7 days and spending at least $10 within 30 days of installing it), with the steps to get it, is on [Capital One Shopping referral link, December 2026](/capital-one-shopping-referral-link-december-2026/).
 
 New to it? The [Capital One Shopping sign-up bonus](/capital-one-shopping-sign-up-bonus/) explains what a new member gets and what it asks.
 
@@ -17224,62 +17219,64 @@ Only codes listed on TopCashback's own page for that store. Other codes can canc
 # How long does the Capital One Shopping $80 referral bonus take?
 
 Source: https://itsworththefee.com/how-long-does-capital-one-shopping-referral-bonus-take/
-Facts checked: 2026-12-05
+Facts checked: 2026-12-21
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-About 90 to 120 days from the day you join. On December 5, 2026, Capital One Shopping's help center said the referral bonus is added within 30 days after all requirements are met, and one requirement is 90 days of regular use of the extension. Someone who joined on December 5, 2026 would reach day 90 on March 5, 2027 and the end of the 30-day window on April 4, 2027.
+About one to two months from the day you join. By the offer terms read on December 21, 2026, a new user has 30 days from installing the extension to spend $10, and the bonus is added within 30 days after every requirement is met. Someone who joins and installs the extension on December 21, 2026 has until January 20, 2027 for the purchase, and the 30 days after that end on February 19, 2027.
+
+The first of those clocks is the one to watch. The $10 purchase has to fall inside the 30 days, so a person who waits for the bonus without buying anything loses it.
 
 This page is information, not financial advice. The button on this page is this site's own referral link. If you join through it and qualify, the person who runs this site also gets $80 in Capital One Shopping rewards. The offer is for first-time users; it does nothing for anyone who has had an account before.
 
 ## The timeline, from Capital One Shopping's own pages
 
-The referral offer page read on December 5, 2026 said "A friend just gifted you an $80 Referral Bonus". The waiting periods below come from the help center and terms of service read the same day, and from the referral offer terms this site read on December 1, 2026.
+The steps come from the offer terms on a member's invite page and from the referral page of this site's own account, both read signed in on December 21, 2026, and from the help center, read the same day.
 
-| Step | Deadline or wait | Where it is stated | If you join December 5, 2026 |
+| Step | Deadline or wait | Where it is stated | If you join December 21, 2026 |
 |---|---|---|---|
-| Create the account through the link | Day 0 | Help center | December 5, 2026 |
-| Install the extension with full permissions | Within 7 days | Referral offer terms, read December 1 | By December 12, 2026 |
-| Verify the email address, and a unique phone number | No deadline stated | Help center | Not stated |
-| Spend at least $10, before tax and shipping | Within 30 days | Referral offer terms, read December 1 | By January 4, 2027 |
-| Use the extension about once a week | For the first 90 days | Help center | Through March 5, 2027 |
-| Bonus added to the account | Within 30 days after all steps | Help center | By April 4, 2027 |
+| Create the account through the link | Day 0 | Offer terms | December 21, 2026 |
+| Install the extension, on a computer or a phone, with full permissions | Within 7 days of creating the account | Offer terms | By December 28, 2026 |
+| Verify the email address | No deadline stated | Offer terms; the help center also asks for a unique phone number | Not stated |
+| Spend at least $10, before tax and shipping, on purchases that earn Shopping Rewards | Within 30 days of installing the extension | Offer terms | By January 20, 2027, if installed on day 0 |
+| Payout review | At the end of the 30-day qualifying period | A member's referral page | About January 20, 2027 |
+| Bonus added to the account | Within 30 days after all requirements are met | Offer terms and help center | By February 19, 2027 |
 | Gift card order confirmed by email | 24 to 72 business hours after you redeem | Help center | Not stated |
 
-Two sets of wording exist. The help center says "Purchases are not required in order to be eligible to receive a referral bonus"; the offer terms read on December 1 asked for the $10. Which governs a given account is not confirmed, so doing both covers either.
+## Why other answers say 90 to 120 days
 
-## Why the answer is a range
+This page used to say so too. The help center's general article on referrals lists 90 days of regular use of the extension as a step and adds the bonus within 30 days after that. The offer terms name no 90 days. They name the 7 days, the 30 days and the $10, and they say the terms in force when the new user creates the account are the ones that apply.
 
-Three statements on Capital One Shopping's pages give three different waits.
-
-| Source, read December 5, 2026 | What it says | Earliest to latest from joining |
+| Source, read December 21, 2026 | What it says | Counted from joining |
 |---|---|---|
-| Help center, "When will I receive my referral bonus?" | Within 30 days after all requirements, including the 90 days of use | Day 90 to day 120 |
-| Help center, "What is the Refer a Friend program" | Within 30 days of completing the steps | Day 90 to day 120 |
-| Terms of service, section 6.5 | Rewards typically post about 30 to 90 days after the conditions of a bonus offer are met, and may take longer | Not stated as a day count from joining |
+| Offer terms on a member's invite page | $10 within 30 days of installing the extension; bonus within 30 days after all requirements | About day 30 to day 67 |
+| A member's referral page, for a friend who has spent the $10 | "Your bonus will be finalized at the end of the 30-day qualifying period", with the days left "until payout review" | About day 30 |
+| Help center, refer-a-friend article | 90 days of regular use, then within 30 days; "Purchases are not required" | Day 90 to day 120 |
+| Terms of service, section 6.5 | Bonus rewards typically post about 30 to 90 days after the conditions are met, and may take longer | Not stated as a count from joining |
 
-The help center's figure is the one written for the referral bonus itself. The terms of service line covers every kind of bonus and says plainly that posting "may take longer in certain circumstances". A fixed payout date is not stated anywhere on the pages read.
+So plan on one to two months, make the purchase early, and leave the extension on until the bonus is there. The offer terms say that uninstalling it or changing its permissions during the trial period ends the bonus for both people, and they do not say how long that period is. This site has not yet seen a bonus paid under these terms.
 
 ## What the wait looks like against other programs
 
-These are the conditions each program's own referral or bonus page stated on the day this site last read it. The Capital One Shopping row is today's reading; the others are from the readings behind [cash back sign-up bonuses compared](/cash-back-sign-up-bonuses-compared/).
+These are the conditions each program's own referral page stated on December 21, 2026; more are on [cash back sign-up bonuses compared](/cash-back-sign-up-bonuses-compared/).
 
-| Program | Bonus for the new member, as read | What starts the clock | Paid as |
+| Program | Bonus for the new member | What you have to do first | Paid as |
 |---|---|---|---|
-| Capital One Shopping | $80, offer page read December 5, 2026 | 90 days of extension use, then up to 30 days | E-gift cards, from a $5.00 balance |
-| Rakuten | $50, referral offer read December 3, 2026 | $50 of qualifying purchases within 90 days | Cash, on Rakuten's payment schedule |
-| BeFrugal | $10, refer-a-friend page read December 3, 2026 | $10 of cash back earned | Cash |
+| Capital One Shopping | $80 | $10 of purchases within 30 days of installing the extension | E-gift cards, from a $5.00 balance |
+| Rakuten | $50 | $50 of qualifying purchases within 90 days | Cash, on Rakuten's payment schedule |
+| BeFrugal | $10 | $10 of cash back earned | Cash |
 
 Rakuten's and BeFrugal's own waits after the conditions are met are on their pages and are not restated here. Capital One Shopping's amount is the largest of the three and its form is the narrowest: gift cards only.
 
 ## Can it be made faster?
 
-Nothing on Capital One Shopping's pages offers a shorter route. The 90 days are counted from the new user's first day, and the help center describes them as use "roughly on a weekly basis throughout the duration of their first 90 days". Three things it counts as use:
+Not by much. Spending the $10 on the first day does not bring the bonus forward: a member's referral page says it is finalized at the end of the 30-day period. What can stop it, by the offer terms and the help center:
 
-- Visiting a store's website with the extension installed
-- Using the extension to look for coupons or turn on savings
-- Making a purchase that earns Shopping Rewards
+- No purchase of $10 that earns Shopping Rewards inside the 30 days
+- The extension removed, or its permissions changed
+- A device that had the extension before
+- An email address that was never verified
 
-What can make it slower, or stop it, is on the help center's list of reasons a bonus was not received: removing the extension or changing its permissions during the 90 days, an unverified email address, or not using the extension regularly. Each is set out on [referral bonus not showing](/capital-one-shopping-referral-bonus-not-showing/).
+Each is set out on [referral bonus not showing](/capital-one-shopping-referral-bonus-not-showing/).
 
 ## From bonus to something you can spend
 
@@ -17287,13 +17284,13 @@ The $80 arrives as Shopping Rewards, not money. The terms of service say rewards
 
 ## How to watch it
 
-The help center says a referred customer can check referral status on the Rewards & Savings page of the account. Purchase rewards are a separate line there: they "generally take a few days to appear as pending" after an eligible order. A $10 order showing as pending is a sign the purchase tracked; it is not the bonus.
+The help center says a referred customer can check referral status on the Rewards & Savings page of the account. The member who shared the link sees each step for each friend: extension installed, email verified, and the days left to spend the $10. A recent purchase "may take a few days" to show there. A $10 order showing as pending is a sign the purchase tracked; it is not the bonus.
 
 ## Who should skip it
 
-- Anyone who needs the money this month. The earliest date on the help center's wording is about three months out.
+- Anyone who needs the money this month. The review comes about 30 days after joining, at the earliest.
 - Anyone who wants cash in a bank account or PayPal.
-- Anyone who will not keep a browser extension with full permissions for 90 days.
+- Anyone who does not want to keep a browser extension with full permissions for one to three months.
 - Anyone who has had a Capital One Shopping account before.
 
 The steps in order are on [the Capital One Shopping referral link, December 2026](/capital-one-shopping-referral-link-december-2026/), and the rules in full on [the Capital One Shopping sign-up bonus](/capital-one-shopping-sign-up-bonus/).
@@ -17301,16 +17298,17 @@ The steps in order are on [the Capital One Shopping referral link, December 2026
 ## Quick answers
 
 **How long does the Capital One Shopping $80 bonus take?**
-About 90 to 120 days from joining. The help center, read December 5, 2026, asks for 90 days of regular extension use and says the bonus is added within 30 days after all requirements are met.
+About one to two months from joining. The offer terms read on December 21, 2026 give 30 days to spend $10 and add the bonus within 30 days after all requirements are met; the help center's general article describes 90 days of use first.
 
 **Does the Capital One Shopping bonus arrive the day I spend $10?**
-No. A purchase reward can show as pending within a few days, but the help center ties the referral bonus to 90 days of regular use of the extension.
+No. A member's referral page, read December 21, 2026, says a friend's bonus is finalized at the end of the 30-day qualifying period.
 
 **How fast can I spend the Capital One Shopping bonus once it arrives?**
 The help center says a gift card order is confirmed by email within 24 to 72 business hours. Rewards are exchanged for e-gift cards from a $5.00 balance and are never paid as cash.
 
 ## Sources
 
+- [Capital One Shopping: Invite page with the offer terms (sign-in required)](https://capitaloneshopping.com/account-settings/invite-friends)
 - [Capital One Shopping: Help center](https://capitaloneshopping.com/help)
 - [Capital One Shopping: Terms of service](https://capitaloneshopping.com/our-terms/terms-of-service)
 
@@ -17898,10 +17896,10 @@ Yes, $10, but it is earned: on December 9, 2026 BeFrugal's refer-a-friend page s
 # Is the Capital One Shopping $80 referral bonus real?
 
 Source: https://itsworththefee.com/is-capital-one-shopping-80-bonus-real/
-Facts checked: 2026-12-01
+Facts checked: 2026-12-21
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-Yes, the $80 referral bonus is a real offer from Capital One Shopping, but as read on December 1, 2026 it is $80 in Shopping Rewards exchanged for e-gift cards, not $80 in cash, and it is not given for joining alone. A new user has to join through a referral link, install the browser extension within 7 days and spend at least $10 within 30 days, and the public help center adds a verified email and regular use of the extension for 90 days.
+Yes, the $80 referral bonus is a real offer from Capital One Shopping, but as read on December 21, 2026 it is $80 in Shopping Rewards exchanged for e-gift cards, not $80 in cash, and it is not given for joining alone. A new user has to join through a referral link, install the browser extension within 7 days, verify an email address and spend at least $10 within 30 days of installing it. The public help center adds regular use of the extension for 90 days.
 
 Joining without a link is a different offer: read December 6, 2026, Capital One Shopping's home page showed no bonus for joining, while a referral link showed $80. The two are side by side on [referral link or signing up directly](/capital-one-shopping-referral-link-vs-signing-up-directly/).
 
@@ -17909,12 +17907,12 @@ This page is information, not financial advice. The button on this page is this 
 
 ## What is true and what is not
 
-| Claim you may have seen | What Capital One Shopping's pages said on December 1, 2026 |
+| Claim you may have seen | What Capital One Shopping's pages said on December 21, 2026 |
 |---|---|
 | "Free $80 for signing up" | Not as stated. The offer terms ask for the extension within 7 days and at least $10 spent within 30 days |
 | "$80 cash" | No. The terms say rewards "may never be redeemed for cash". They are exchanged for e-gift cards |
 | "Anyone can get it" | No. First-time users only, United States residents aged 18 or over |
-| "You get it right away" | No. The help center says bonuses are added within 30 days after the requirements are met, and lists 90 days of use as a requirement |
+| "You get it right away" | No. The offer terms add it within 30 days after all requirements are met, so about one to two months after joining. The help center's general article also lists 90 days of use |
 | "You need a Capital One card" | No. The help center says no Capital One bank or card account is needed |
 | "The amount is always $80" | Not confirmed. The help center says bonus incentives go to "a limited number of users", and the terms of service state no amount |
 | "It is made up" | No. Capital One Shopping describes the program in its public help center and its terms of service |
@@ -17923,11 +17921,11 @@ This page is information, not financial advice. The button on this page is this 
 
 Three of Capital One Shopping's own texts cover the bonus, and each says something different.
 
-- **The referral offer terms**, shown with a referral link and read by this site on December 1, 2026: $80 in rewards for a new user who joins through the link, installs the browser extension within 7 days and spends at least $10 within 30 days.
-- **The help center**, read December 1, 2026: the referred person must sign up for the first time through the link, install the desktop extension or the Safari iOS extension with full permissions, verify a valid, unique email address, and regularly use the extension for 90 days, which it describes as roughly weekly. It says "Purchases are not required in order to be eligible to receive a referral bonus." It also asks for a unique phone number.
+- **The offer terms**, on a member's invite page and read signed in on December 21, 2026: $80 in rewards for a new user who joins through the link, installs the desktop or mobile extension within 7 days, on a device that has never had it, and spends at least $10 within 30 days of installing it, on purchases that earn Shopping Rewards.
+- **The help center**, read December 21, 2026: the referred person must sign up for the first time through the link, install the desktop extension or the Safari iOS extension with full permissions, verify a valid, unique email address, and regularly use the extension for 90 days, which it describes as roughly weekly. It says "Purchases are not required in order to be eligible to receive a referral bonus." It also asks for a unique phone number.
 - **The terms of service**, last updated December 17, 2026: the referred person must be a qualifying new user who has not previously had an account, and must use the referrer's link to install the desktop browser extension, or the mobile app and the mobile browser extension. No dollar amount is stated. Capital One Shopping may change or end the rewards program at any time without notice.
 
-The help center and the offer terms disagree on whether a purchase is needed. Which governs a given account is not confirmed. Doing both, the $10 order and the 90 days of use, covers either reading.
+The help center and the offer terms disagree on whether a purchase is needed. The offer terms say the ones in force when the new user creates the account are the ones that apply, so treat the $10 as required. Doing both, the $10 order and the 90 days of use, covers either reading.
 
 ## How it is paid
 
@@ -17937,14 +17935,15 @@ So the worth of the $80 depends on the stores on the gift card list on the day y
 
 ## How people miss it
 
-Each of these comes from the help center or the terms of service as read on December 1, 2026:
+Each of these comes from the offer terms, the help center or the terms of service as read on December 21, 2026:
 
 - **Already had an account.** The terms say Capital One Shopping checks that the referred person has not previously had an account.
 - **Joined some other way.** The account was opened without a member's referral link.
 - **Extension installed late, or not at all.** The offer terms give 7 days.
-- **Extension removed or its permissions changed.** The help center says a bonus may be withheld if the referred person uninstalled the extension or changed its permissions during the 90 days.
+- **Extension installed on a device that had it before.** The offer terms ask for a device on which it was never installed.
+- **Extension removed or its permissions changed.** The offer terms end the bonus for both people if that happens during the trial period; the help center names the first 90 days.
 - **Not used.** The help center asks for use roughly on a weekly basis through the first 90 days.
-- **Order under $10, or after 30 days.** Taxes and shipping do not count toward a spend threshold.
+- **Order under $10, after 30 days, or at a store that pays no reward.** Only purchases that earn Shopping Rewards count. Taxes and shipping do not count toward a spend threshold.
 - **Email or phone not verified,** or already used on another account.
 - **Another rewards tool took the order.** The terms list other cash back sites, VPNs, private browsing and other extensions among the things that can interfere with rewards.
 - **Account closed.** A terminated or canceled account forfeits its rewards balance.
@@ -17955,13 +17954,13 @@ The member who referred you gets a bonus as well. That is why referral links are
 
 ## What it costs you
 
-The stated spending is $10. The other cost is the extension itself: the help center asks for it to be installed with full permissions and used through the first 90 days. What it collects is covered under "Data" on [Rakuten vs Capital One Shopping](/rakuten-vs-capital-one-shopping/). A person who is not comfortable with that for 90 days should not join for the bonus.
+The stated spending is $10. The other cost is the extension itself: the help center asks for it to be installed with full permissions and used through the first 90 days. What it collects is covered under "Data" on [Rakuten vs Capital One Shopping](/rakuten-vs-capital-one-shopping/). A person who is not comfortable with that should not join for the bonus.
 
 ## Who should skip it
 
 - Anyone who has had a Capital One Shopping account before.
 - Anyone who wants cash. Rakuten's referral bonus, $50 as read on December 1, 2026, is paid by check or PayPal: see [Rakuten vs Capital One Shopping](/rakuten-vs-capital-one-shopping/).
-- Anyone who will not keep a browser extension installed and in use for 90 days.
+- Anyone who will not keep a browser extension installed and in use for one to three months.
 - Anyone who expects the rewards in the first week.
 - Anyone outside the United States or under 18.
 
@@ -17972,16 +17971,17 @@ The steps in order are on [the Capital One Shopping sign-up bonus](/capital-one-
 ## Quick answers
 
 **Is the Capital One Shopping $80 referral bonus real?**
-Yes. As read on December 1, 2026, the referral offer terms gave $80 in Shopping Rewards to a new user who installs the extension within 7 days and spends at least $10 within 30 days.
+Yes. As read on December 21, 2026, the offer terms give $80 in Shopping Rewards to a new user who joins through a member's link, installs the extension within 7 days and spends at least $10 within 30 days of installing it.
 
 **Is the Capital One Shopping $80 bonus cash?**
 No. It is paid as Shopping Rewards, which the terms say may never be redeemed for cash. They are exchanged for e-gift cards.
 
 **Why didn't I get my Capital One Shopping referral bonus?**
-The reasons the help center gives are a previous account, an extension that was uninstalled or had its permissions changed, and not using it through the first 90 days.
+By the offer terms, most often because the $10 purchase was not made within 30 days of installing the extension, or earned no reward. The help center adds a previous account, an extension that was removed or had its permissions changed, and not using it through the first 90 days.
 
 ## Sources
 
+- [Capital One Shopping: Invite page with the offer terms (sign-in required)](https://capitaloneshopping.com/account-settings/invite-friends)
 - [Capital One Shopping: Help center](https://capitaloneshopping.com/help)
 - [Capital One Shopping: Terms of service](https://capitaloneshopping.com/our-terms/terms-of-service)
 
@@ -18096,7 +18096,7 @@ Yes, Capital One Shopping is worth it if you shop online and would use gift card
 
 On this site's own readings of December 13, 2026, Capital One Shopping's headline rate was higher than Rakuten's at 11 of the 86 stores listed on both with a percentage rate, equal at 13 and lower at 62. So it is worth adding for the stores where it wins, not as a replacement for Rakuten everywhere. The store-by-store table is on [which cash back site pays most today](/which-cash-back-site-pays-most-today/).
 
-What a new member gets: through a member's referral link, the offer page read "A friend just gifted you an $80 Referral Bonus" on December 4, 2026; the $80 is Shopping Rewards, not cash, and the offer terms, read December 1, 2026, ask you to install the extension within 7 days and spend at least $10 within 30 days. The link is on [the Capital One Shopping referral link, December 2026](/capital-one-shopping-referral-link-december-2026/).
+What a new member gets: through a member's referral link, $80 in Shopping Rewards, not cash. The offer terms, read December 21, 2026, ask you to install the extension within 7 days and spend at least $10 within 30 days of installing it. The link is on [the Capital One Shopping referral link, December 2026](/capital-one-shopping-referral-link-december-2026/).
 
 Joining without a link is a different offer: read December 6, 2026, Capital One Shopping's home page showed no bonus for joining, while a referral link showed $80. The two are side by side on [referral link or signing up directly](/capital-one-shopping-referral-link-vs-signing-up-directly/).
 
@@ -21330,7 +21330,7 @@ Publisher: Worth the Fee (independent; some pages end with a disclosed referral 
 
 On the morning of December 3, 2026, Under Armour, that day's store in Rakuten's Holiday Big Deal Reveal, showed 20% cash back on Rakuten, 16% on BeFrugal and 25% on Capital One Shopping, which pays in Shopping Rewards redeemed for e-gift cards rather than cash. The day before's store, Neiman Marcus, showed up to 20% on Rakuten on its day (December 2) and 2% the next morning, while BeFrugal showed 7%.
 
-This page is information, not financial advice. When checked on December 1, 2026, Rakuten's referral offer was a $50 bonus after you join and spend $50 on qualifying purchases within 90 days; BeFrugal's refer-a-friend page said $10 once a referred member earns $10 in cash back; Capital One Shopping's referral terms said $80 in rewards after installing its extension within 7 days and spending at least $10 within 30 days. The buttons on this page are this site's own referral links; what each pays the person who runs this site is stated beside the button. Only one of these sites can track a given order. The steps to get Capital One Shopping's $80, as its referral terms read on December 1, 2026, are on [Capital One Shopping referral link, December 2026](/capital-one-shopping-referral-link-december-2026/).
+This page is information, not financial advice. When checked on December 1, 2026, Rakuten's referral offer was a $50 bonus after you join and spend $50 on qualifying purchases within 90 days; BeFrugal's refer-a-friend page said $10 once a referred member earns $10 in cash back; Capital One Shopping's referral terms said $80 in rewards after installing its extension within 7 days and spending at least $10 within 30 days. The buttons on this page are this site's own referral links; what each pays the person who runs this site is stated beside the button. Only one of these sites can track a given order. The steps to get Capital One Shopping's $80, read again December 21, 2026, are on [Capital One Shopping referral link, December 2026](/capital-one-shopping-referral-link-december-2026/).
 
 ## The five stores on December 3, 2026
 
@@ -35713,7 +35713,7 @@ Publisher: Worth the Fee (independent; some pages end with a disclosed referral 
 
 Which is better depends on what you want paid: Rakuten pays cash back (check, PayPal or points), while Capital One Shopping pays Shopping Rewards that have no cash value and are redeemed for e-gift cards. On December 15, 2026, Rakuten's referral bonus was $50 (cash or points) after $50 of qualifying purchases within 90 days; Capital One Shopping's, read December 16, was $80 in Shopping Rewards, redeemed for e-gift cards. Of 102 stores read on both sites on December 14, 2026, the last day this site read Capital One Shopping, Rakuten's headline rate was higher at 76, Capital One Shopping's at 12 ([store by store](/rakuten-vs-capital-one-shopping-rates-today/)).
 
-Capital One Shopping's referral terms, read December 1, pay the $80 after installing its browser extension within 7 days and spending at least $10 within 30 days. Rakuten pays by check or PayPal four times a year; Capital One Shopping's rewards have no cash value and are redeemed for e-gift cards from a $5.00 balance. Only one of the two can track a given order.
+Capital One Shopping's offer terms, read December 21, pay the $80 after installing its browser extension within 7 days and spending at least $10 within 30 days. Rakuten pays by check or PayPal four times a year; Capital One Shopping's rewards have no cash value and are redeemed for e-gift cards from a $5.00 balance. Only one of the two can track a given order.
 
 This page is information, not financial advice. The buttons on this page are this site's own referral links; what each pays the person who runs this site is stated beside the button.
 
@@ -35729,9 +35729,9 @@ This page is information, not financial advice. The buttons on this page are thi
 | Last day to join on this offer | December 31, 2026 | Not stated |
 | What does not count | Amazon.com orders; returns; orders that earn no cash back | Taxes, shipping and items the store excludes, per the help center's bonus rules |
 
-Rakuten's column is from its refer-a-friend page and Capital One Shopping's from its referral offer terms, both read by this site on December 1, 2026. Rakuten's page again on December 15 and Capital One Shopping's offer page on December 16 showed the same $50 and $80.
+Rakuten's column is from its refer-a-friend page and Capital One Shopping's from its offer terms, both read by this site on December 1, 2026. Rakuten's page on December 15 and Capital One Shopping's offer terms on December 21 showed the same $50 and $80 and the same steps.
 
-Capital One Shopping's public help center, read the same day, describes the referral steps differently. It lists signing up for the first time through the link, installing the desktop extension or the Safari iOS extension with full permissions, verifying a unique email address, and regularly using the extension for 90 days, with bonuses applied within 30 days after that. Which wording governs a given referral is not confirmed; the offer page shown when you join is the one to read. The help center also says a unique phone number must be verified to receive a referral bonus, and that the program is for United States residents aged 18 or over.
+Capital One Shopping's public help center, read the same day, describes the referral steps differently. It lists signing up for the first time through the link, installing the desktop extension or the Safari iOS extension with full permissions, verifying a unique email address, and regularly using the extension for 90 days, with bonuses applied within 30 days after that. The offer terms, read again December 21, say the ones in force when the new user creates the account are the ones that apply. The help center also says a unique phone number must be verified to receive a referral bonus, and that the program is for United States residents aged 18 or over.
 
 ## The main differences
 
