@@ -506,6 +506,7 @@ def bonus_tokens(text, where=""):
             "days": str(len(live)), "since": long(first), "same": same, "iso": last.isoformat(), "month": f"{last:%B} {last.year}",
             "table": "| When | New member got | After spending | Who dated it |\n|---|---|---|---|\n" + "\n".join(table)})
         _RKBONUS.update(next_terms.tokens())
+        _RKBONUS["_last"] = (said(ends).isoformat(), long(said(ends)), long(last), said(ends) < last)
 
     def one(m):
         if m.group(1) not in _RKBONUS:
@@ -515,15 +516,26 @@ def bonus_tokens(text, where=""):
     return re.sub(r"\{\{rkbonus:([a-z]+)\}\}", one, text)
 
 
+def bonus_last_day():
+    """(last day to join as 2026-12-31, the same written out, the day of the newest reading written out, whether it has passed with no new one posted)."""
+    bonus_tokens("{{rkbonus:now}}")
+    return _RKBONUS["_last"]
+
+
 def payday_tokens(text):
     """{{payday}}: when an order made on the day of the build is paid, from Rakuten's typical 3 to 14 weeks to confirm and its four dates (its help
-    page, read by hand 2026-12-21: cash back has to be confirmed before a payment date to be in it). Follows the calendar, so nobody retypes it."""
+    page, read by hand 2026-12-21: cash back has to be confirmed before a payment date to be in it). Follows the calendar, so nobody retypes it.
+    In the first weeks of a quarter the two rules Rakuten gives do not agree (owner 2026-12-22): by the help page an order of January 2 confirmed in
+    3 weeks is in the February 15 payment, by its blog that payment is for cash back earned October 1 to December 31. Then the later date stands first."""
     if "{{payday}}" not in text:
         return text
     long = lambda d: f"{d:%B} {d.day}, {d.year}"
     pays = lambda d: next(x for y in (d.year, d.year + 1) for x in (date(y, 2, 15), date(y, 5, 15), date(y, 8, 15), date(y, 11, 15)) if x > d)
     t = date.today()
     soon, late = pays(t + timedelta(weeks=3)), pays(t + timedelta(weeks=14))
+    if (t.year, (t.month - 1) // 3) == (soon.year, (soon.month - 1) // 3):
+        return text.replace("{{payday}}", f"An order made on {long(t)} is paid by {long(late)} if the store confirms it in the typical 3 to 14 weeks. "
+                            f"One confirmed in 3 weeks could be in time for {long(soon)}, but Rakuten's blog ties that payment to orders of the quarter before.")
     return text.replace("{{payday}}", f"An order made on {long(t)} is paid by {long(soon)}" + (
         f" if the store confirms it in 3 weeks, and by {long(late)} if it takes 14." if soon != late else ", whether the store confirms it in 3 weeks or in 14."))
 
@@ -4233,7 +4245,7 @@ def build():
             body_html = extras_category.block(type("B", (), {"esc": staticmethod(esc), "BASE": BASE, "ALERTS_URL": ALERTS_URL}), extras_category.SLUGS[pg["slug"]]) + body_html
         if pg["slug"] in extras_payday.SLUGS and "<h2>The honest sum</h2>" in body_html:
             # engine desk 2026-12-15 (Perplexity): a date calculator, the one thing a summary cannot give. Undo: extras_payday.SLUGS = set().
-            body_html = body_html.replace("<h2>The honest sum</h2>", extras_payday.block(esc) + "<h2>The honest sum</h2>", 1)
+            body_html = body_html.replace("<h2>The honest sum</h2>", extras_payday.block(esc, *bonus_last_day()) + "<h2>The honest sum</h2>", 1)
         if pg["slug"] in HOLIDAY_SLUGS:
             # Outside review, Traffic Round 3: route Copilot's readers to a converting page. Cyber Monday is under E025 until 12-11.
             answer_html += holiday_today_html(with_join=pg["slug"] == "rakuten-black-friday-cash-back-2026")

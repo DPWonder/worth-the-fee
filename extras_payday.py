@@ -8,12 +8,18 @@ paid by the next of Feb 15, May 15, Aug 15, Nov 15) into two dates. Nothing here
 
 build.py's article loop calls block() for SLUGS only, in front of "The honest sum". Hidden without JavaScript. Sends the
 GA event 'payday_calc'. Whether Rakuten pays a referral bonus ahead of the quarterly dates is not confirmed, and the block says so.
+Owner 2026-12-22: in the first weeks of a quarter Rakuten's help page and its blog do not agree on the payment; then the later date stands first,
+as in build.py's payday_tokens.
 Undo: SLUGS = {}."""
 
 SLUGS = {"is-the-rakuten-50-bonus-real"}
 
 
-def block(esc):
+def block(esc, last_iso, last_text, read_text, passed):
+    """last_*: the last day to join as Rakuten's page stated it at the newest reading; passed: that day is behind the reading and no new one was posted.
+    Until 2026-12-22 the day stood here by hand and would have told every visitor of January 1 that the offer "ends December 31, 2026"."""
+    say = (f"Rakuten\\'s terms named {last_text} as the last day to join, and no new last day was posted when its page was read on {read_text}; the amount on the page you join from is the one that counts. "
+           if passed else f"Rakuten\\'s current referral offer period ends {last_text}; a later join falls under whatever offer Rakuten shows that day. ")
     return (
         '<div id="pd" hidden style="margin:1.2rem 0;padding:.75rem 1rem;border:1px solid #d8dde3;border-radius:8px">'
         '<p style="margin:0 0 .4rem"><strong>When would your $50 arrive? Put in your own two dates.</strong></p>'
@@ -32,11 +38,11 @@ def block(esc):
         "function mk(s){var a=s.split('-');return new Date(+a[0],+a[1]-1,+a[2]);}"
         "function add(d,n){var x=new Date(d.getTime());x.setDate(x.getDate()+n);return x;}"
         "var t=new Date();j.value=iso(t);p.value=iso(t);b.hidden=false;"
-        "function go(u){if(!j.value||!p.value){o.textContent='';return;}var J=mk(j.value),P=mk(p.value),last=add(J,90),end=new Date(2026,11,31),m='';"
-        "if(J>end)m+='Rakuten\\'s current referral offer period ends December 31, 2026; a later join falls under whatever offer Rakuten shows that day. ';"
+        "function go(u){if(!j.value||!p.value){o.textContent='';return;}var J=mk(j.value),P=mk(p.value),last=add(J,90),end=mk('@LAST'),m='';"
+        "if(J>end)m+='@SAY';"
         "if(P<J){o.textContent='Your orders cannot reach $50 before the day you join.';return;}"
         "if(P>last){o.innerHTML=m+'Too late: the 90 days that start on '+fmt(J)+' end on <strong>'+fmt(last)+'</strong>, before '+fmt(P)+'.';return;}"
         "var e1=pd(add(P,21)),e2=pd(add(P,98));"
-        "o.innerHTML=m+'Last day to reach $50 of qualifying orders: <strong>'+fmt(last)+'</strong>. If the store confirms your orders in 3 weeks, the bonus goes out with the <strong>'+fmt(e1)+'</strong> payment; if it takes 14 weeks, with the <strong>'+fmt(e2)+'</strong> payment. Whether a referral bonus is paid ahead of those dates is not confirmed.';"
+        "var sq=Math.floor(P.getMonth()/3)===Math.floor(e1.getMonth()/3)&&P.getFullYear()===e1.getFullYear();o.innerHTML=m+'Last day to reach $50 of qualifying orders: <strong>'+fmt(last)+'</strong>. '+(sq?'If the store confirms your orders in the typical 3 to 14 weeks, the bonus goes out with the <strong>'+fmt(e2)+'</strong> payment. Orders confirmed in 3 weeks could be in time for '+fmt(e1)+', but Rakuten\\'s blog ties that payment to orders of the quarter before.':'If the store confirms your orders in 3 weeks, the bonus goes out with the <strong>'+fmt(e1)+'</strong> payment; if it takes 14 weeks, with the <strong>'+fmt(e2)+'</strong> payment.')+' Whether a referral bonus is paid ahead of those dates is not confirmed.';"
         "if(u&&!sent){sent=1;try{if(window.gtag)gtag('event','payday_calc',{page_path:location.pathname});}catch(e){}}}"
-        "j.addEventListener('change',function(){go(1)});p.addEventListener('change',function(){go(1)});go(0);});</script>")
+        "j.addEventListener('change',function(){go(1)});p.addEventListener('change',function(){go(1)});go(0);});</script>").replace('@LAST', last_iso).replace('@SAY', say)
