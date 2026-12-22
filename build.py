@@ -436,6 +436,7 @@ def bonus_tokens(text, where=""):
                                                  sentence, and what the record says about waiting. True both ways round.
       {{rkbonus:days}} {{rkbonus:since}} {{rkbonus:same}}   mornings read, the first of them, and whether the amount moved
       {{rkbonus:month}}   the month and year of the newest reading ("December 2026")
+      {{rkbonus:late}}    whether purchases after the last day to join count (owner 12-22: Claude told people they may not)
       {{rkbonus:moved}} {{rkbonus:table}}   the last days the $50 has outlived; every dated amount, newest first"""
     if "{{rkbonus:" not in text:
         return text
@@ -484,6 +485,10 @@ def bonus_tokens(text, where=""):
             "now": now, "spend": cur[4], "window": window.group(1) if window else "90 days", "day": long(last),
             "by": (f", and has to join by {ends.replace(' PT ', ' Pacific time on ')}" if said(ends) >= last else
                    f"; the joining period in Rakuten's terms ended on {long(said(ends))}, and no new last day was posted when the page was read"),
+            "late": (f"Purchases made after {long(said(ends))} count too, as long as they fall within the {window.group(1) if window else '90 days'}: "
+                     "it is the last day to join, not the last day to shop." if said(ends) >= last else
+                     f"The joining period in Rakuten's terms ended on {long(said(ends))}, and no new last day was posted when its page was read on {long(last)}; "
+                     "the amount on the page you join from is the one that counts."),
             "yes": "Yes" if high else "No",
             "short": f"{now} is the highest referral bonus on record" if high else f"{now} now, {money(top)} at its highest",
             "open": (f"Yes. {now} is the highest referral bonus for a new member in this record, which goes back to May 2020: $30 in 2020 and 2021, "
