@@ -27,7 +27,7 @@ Rakuten runs several sign-up offers at once, and each page shows its own:
 
 - **The $50** is the referral offer. On December 4 the referral link page read "Your friend invites you to join and get a $50 bonus when you spend $50." Rakuten's own Refer-A-Friend page showed $50 too.
 - **The $10 and $20** are the standard Welcome Bonus. On December 10, 2026, as on December 5 to 8, the home page's join banner text read "a $20 Welcome Bonus when you spend $25", and its page description named "an extra 10% Cash Back boost" instead of a dollar amount. On December 4 the home page and the Best Buy store page described "a $10 Welcome Bonus" in their page descriptions, while text built into the same pages said "a $20 Welcome Bonus when you spend $25." Which of the two a given visitor sees is not confirmed.
-- **The extra 10%** is the Boost Bonus, shown on the home page on December 4, 5, 6 and 7 as "an extra 10% Cash Back as your welcome reward. Earn up to an extra $50!"
+- **The extra 10%** is the Boost Bonus, shown on the home page on December 4, 5, 6 and 7, and again on December 22, as "an extra 10% Cash Back as your welcome reward. Earn up to an extra $50!" It runs for 7 days: [what it pays next to the $50](/rakuten-welcome-bonus-vs-referral-bonus/).
 - **A second $50** is the extension offer at rakuten.com/50, read again early on December 11 (6:17 AM PT): three purchases of $25 or more with the Rakuten browser extension. Its page says 30 days and its terms say 45 days, so the shorter window is the safe one to plan on. More: [the Rakuten extension $50 offer](/rakuten-50-extension-bonus-3-purchases/).
 - **A $30 amount** still appears in the referral page's share-message text: "get $30 after you spend $30." The offer terms on the same page name $50.
 
