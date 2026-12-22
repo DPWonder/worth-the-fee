@@ -1,10 +1,10 @@
 # How does Rakuten work, step by step?
 
 Source: https://itsworththefee.com/how-does-rakuten-work-step-by-step/
-Facts checked: 2026-12-12
+Facts checked: 2026-12-22
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-Rakuten works in six steps: you create a free account, click through Rakuten to a store, and buy as usual; the store pays Rakuten a commission, Rakuten passes part of it to you as cash back, and confirmed cash back is paid four times a year once you have about $5. Every step below was re-read on Rakuten's help pages on November 30, 2026 (Cyber Monday), and none had changed since November 27.
+Rakuten works in six steps: you create a free account, click through Rakuten to a store, and buy as usual; the store pays Rakuten a commission, Rakuten passes part of it to you as cash back, and confirmed cash back is paid four times a year once you have about $5. Every step below was read again on Rakuten's help pages on December 22, 2026.
 
 This page is information, not financial advice. Still deciding? See [is Rakuten free](/is-rakuten-free/) and [is Rakuten legit, and how it makes money](/is-rakuten-legit-how-it-makes-money/). What each bonus asks you to spend is on [how the sign-up and referral bonuses work](/rakuten-50-bonus-how-it-works/). Shop only a few times a year? See [is Rakuten worth it if you rarely shop online](/is-rakuten-worth-it-if-you-rarely-shop-online/).
 
@@ -24,7 +24,7 @@ There are five ways to earn; the first three start a trip with a click, and the 
 | Browser extension | Click the activate button when it appears on a store's site | Desktop Chrome, Edge, Firefox and Safari; Safari on iPhone |
 | Mobile app | Tap the store in the app | iOS and Android |
 | In a physical store | Link a payment card, add the store's offer, pay with that card | Participating stores |
-| At a restaurant | Link a card once and pay with it | 22,000+ restaurants, at 5%, per Rakuten |
+| At a restaurant | Link a card once and pay with it | Thousands of restaurants, at 5%, per Rakuten |
 
 A pop-up confirms that cash back is active. You need a new trip for every purchase, and the browser window you buy in must be the one that opened from Rakuten. Rakuten's pages differ on how many stores take part: its main help page says 3,500+, its extension page over 3,700. Rates differ by store and change daily; this morning's are on [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
@@ -65,29 +65,21 @@ The minimum is about $5. Rakuten's help page says $5 or more; its terms, updated
 
 Rakuten's payment page lists PayPal, check, Bilt points and Samsung Cash. Its home page lists PayPal, Bilt points and check. Eligible American Express card members can take Membership Rewards points instead. A check or PayPal payment needs a mailing address on the account. The payment page also offers a faster route: a confirmed balance of at least $5 can be redeemed for a gift card, within limits. Worked dates are in [when Rakuten pays](/rakuten-when-do-you-get-paid/).
 
-## What the steps earned on December 12, 2026
+## What the steps earn now
 
-On the morning of Saturday, December 12, 2026, 227 of the 502 stores this site read on Rakuten showed 2% (or up to 2%), and 31 showed 10% or more, up from 20 on December 8. The two highest were antivirus software, Norton at 80% and McAfee at 70%. Among shops: Skechers at 25%, Teleflora 22%, Blue Apron 20%, FTD and ProFlowers 15%, Dyson and Omaha Steaks 12%, and Nike, Zappos and Under Armour 10%. Nectar still read 5%.
+On December 21, 2026, this site read 502 stores on Rakuten: the middle rate was 2%, and 20 stores showed 10% or more.
 
-| Store | Rakuten rate, December 8 | Rakuten rate, December 12 | On a $100 order, December 12 |
-|---|---|---|---|
-| Teleflora | 22% | 22% | $22.00 |
-| FTD | 15% | 15% | $15.00 |
-| Under Armour | 10% | 10% | $10.00 |
-| Nike | 4% | 10% | $10.00 |
-| Nectar | 5% | 5% | $5.00 |
+| Store | Rakuten rate, December 21, 2026 |
+|---|---|
+| Macy's | 8% |
+| Best Buy | up to 9% |
+| Booking.com | up to 8% |
+| Nike | 2% |
+| Old Navy | 2% |
 
-Sums are before tax and shipping and before each store's exclusions; they are not a promise. Every store read that morning is on [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
+Cash back is a share of the order before tax and shipping: at 2%, a $100 order earns $2; at 8%, it earns $8. A large purchase shows the spread most clearly: a mattress at Nectar read 5% and at Purple 2%; see [Rakuten cash back on a mattress](/rakuten-mattress-cash-back-nectar-casper-sleep-number/). Rates change daily and each store's exclusions decide what counts, so none of this is a promise. Every store is on [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/), the middle rate on [what a typical Rakuten rate is](/average-rakuten-cash-back-rate-today/), and the exclusions on [what does not earn Rakuten cash back](/what-does-not-earn-rakuten-cash-back/).
 
-The join step, read the same morning: Rakuten's referral page said a friend joins and spends $50 within 90 days of joining, for sign-ups from October 1 to December 31, 2026, and the referral link's own page asked a new member for qualifying orders totaling at least $50 within 90 days. How the bonus is paid is on [how the sign-up and referral bonuses work](/rakuten-50-bonus-how-it-works/).
-
-## What the steps earned on December 8, 2026
-
-On December 8, 2026, 245 of the 504 stores this site read on Rakuten showed 2% (or up to 2%), and 20 showed 10% or more, among them Under Armour at 10%, FTD and ProFlowers at 15%, and Teleflora at 22%. A large purchase shows the spread most clearly: a mattress at Nectar read 5% that morning and at Purple 2%, which on a $1,500 bed is $75 against $30; see [Rakuten cash back on a mattress](/rakuten-mattress-cash-back-nectar-casper-sleep-number/).
-
-On December 4, 2026, 238 of the 498 stores this site read on Rakuten showed exactly 2%, and 20 showed 10% or more. That day's Big Deal Reveal store, LEGO, showed up to 20% (20% on regular sets, 3% on exclusives); see [Rakuten LEGO cash back, December 4](/rakuten-lego-cash-back-december-4-2026/). For a new member, an order like that is also the kind of purchase that counts toward the referral bonus's $50: see [what counts as a qualifying purchase](/rakuten-bonus-qualifying-purchase-what-counts/).
-
-The day before, on December 3, 2026, 238 of the 503 stores this site read on Rakuten showed exactly 2%, the middle rate, and 20 showed 10% or more. That day's featured store in the Big Deal Reveal, Under Armour, showed 20%. The store's own terms still decide what counts: see [what a typical Rakuten rate is](/average-rakuten-cash-back-rate-today/), [what does not earn Rakuten cash back](/what-does-not-earn-rakuten-cash-back/) and [the Big Deal Reveal stores on three sites](/rakuten-big-deal-reveal-stores-vs-befrugal-capital-one-shopping/).
+For a new member the bonus weighs more than the rates: as read on December 21, 2026, joining through a member's link pays $50 after $50 of qualifying purchases within 90 days. How it is paid is on [how the sign-up and referral bonuses work](/rakuten-50-bonus-how-it-works/), and what to buy for it on [what counts as a qualifying purchase](/rakuten-bonus-qualifying-purchase-what-counts/).
 
 ## Who should skip it
 
