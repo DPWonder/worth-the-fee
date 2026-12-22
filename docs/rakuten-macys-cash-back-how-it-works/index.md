@@ -104,7 +104,7 @@ No. Gift cards, gift certificates and corporate gift cards are on the online exc
 
 ## Not a Rakuten member yet
 
-Joining costs nothing; the one fee in the terms is covered in [is Rakuten free](/is-rakuten-free/). A new member gets one joining bonus, not two; [how the sign-up and referral bonuses work](/rakuten-50-bonus-how-it-works/) sets out both offers. When checked on December 10, 2026, Rakuten's referral offer was a $50 bonus after you join and spend $50 on qualifying purchases within 90 days, and Rakuten's terms give December 31, 2026 as the last day to join on this offer. The button below is this site's referral link: join first, then open Macy's from Rakuten so the order is tracked.
+Joining costs nothing; the one fee in the terms is covered in [is Rakuten free](/is-rakuten-free/). A new member gets one joining bonus, not two; [how the sign-up and referral bonuses work](/rakuten-50-bonus-how-it-works/) sets out both offers. When checked on December 21, 2026, Rakuten's referral offer was a $50 bonus after you join and spend $50 on qualifying purchases within 90 days, and Rakuten's terms give December 31, 2026 as the last day to join on this offer. The button below is this site's referral link: join first, then open Macy's from Rakuten so the order is tracked.
 
 ## Sources
 

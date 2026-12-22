@@ -9,7 +9,7 @@ checked: 2026-12-02
 
 As Rakuten's help pages read on December 2, 2026, a returned or canceled order earns no cash back and a partial return reduces it, so a $200 Kate Spade gift at today's 10% loses its $20.00 if it goes back. The cash back is usually removed while it is still pending, which Rakuten says typically lasts 3 to 14 weeks, and a new member who returns or exchanges the purchase that met the $50 bonus requirement does not qualify for the referral bonus.
 
-This page is information, not financial advice. As checked on December 1, 2026, Rakuten's referral offer was a $50 bonus after a new member joins and spends $50 on qualifying purchases within 90 days, and Rakuten's terms give December 31, 2026 as the last day to join on that offer.
+This page is information, not financial advice. As checked on December 21, 2026, Rakuten's referral offer was a $50 bonus after a new member joins and spends $50 on qualifying purchases within 90 days, and Rakuten's terms give December 31, 2026 as the last day to join on that offer.
 
 ## The rules in one table
 

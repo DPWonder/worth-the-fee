@@ -36,7 +36,7 @@ The page and its terms disagreed on the number of days on December 6. Which one 
 | Travel, in-store and dining orders | Excluded by the terms | Not excluded in the referral offer wording |
 | Last day to join | Not stated | December 31, 2026, per the referral terms |
 
-The referral page this site's link opens offered $50 for spending $50 on December 6, 2026, with qualifying orders totaling at least $50 within 90 days of becoming a member.
+Rakuten's refer-a-friend page, read December 21, 2026, offers $50 for spending $50, with qualifying orders totaling at least $50 within 90 days of becoming a member.
 
 ## One or the other
 

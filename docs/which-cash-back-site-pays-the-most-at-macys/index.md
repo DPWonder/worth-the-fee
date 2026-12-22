@@ -6,7 +6,7 @@ Publisher: Worth the Fee (independent; some pages end with a disclosed referral 
 
 **Which cash back site pays the most at Macy's?** On the morning of December 12, 2026, BeFrugal showed 12% at Macy's, the highest rate, against 7% on Rakuten; Capital One Shopping's headline was up to 5%, which applies to some items only. On a $200 order of clothing that is $24.00 on BeFrugal, $14.00 on Rakuten and up to $10.00 on Capital One Shopping. The order has changed from day to day this week, so read the rate on the day you buy.
 
-This page is information, not financial advice. Each site's rate is the headline figure on its public Macy's page, read by this site's daily tracker while signed out. The buttons on this page are this site's own referral links; what each pays the person who runs this site is stated beside the button. When checked on December 10, 2026, Rakuten's referral offer was $50 after you join and spend $50 on qualifying purchases within 90 days, for sign-ups to December 31, 2026.
+This page is information, not financial advice. Each site's rate is the headline figure on its public Macy's page, read by this site's daily tracker while signed out. The buttons on this page are this site's own referral links; what each pays the person who runs this site is stated beside the button. When checked on December 21, 2026, Rakuten's referral offer was $50 after you join and spend $50 on qualifying purchases within 90 days, for sign-ups to December 31, 2026.
 
 ## Macy's headline rate on each site, day by day
 

@@ -109,7 +109,7 @@ Cash back is paid with Rakuten's quarterly payment once Nautica confirms the ord
 | Question | What the terms say |
 |---|---|
 | Does a Nautica order count toward the $50 referral bonus? | A qualifying purchase is one that earns cash back; a Nautica order that tracks and is not returned would count toward the $50 |
-| How much has to be spent? | Qualifying purchases totaling $50 within 90 days of joining, per the referral offer checked December 3, 2026 |
+| How much has to be spent? | Qualifying purchases totaling $50 within 90 days of joining, per the referral offer checked December 21, 2026 |
 | Does the code lower the amount that counts? | The bonus test uses qualifying purchase amounts; whether that is the price after the code is not confirmed, so a $150 cart at 20% off ($120 paid) is safely above $50 either way |
 | Is joining free? | Yes; see [is Rakuten free](/is-rakuten-free/) |
 

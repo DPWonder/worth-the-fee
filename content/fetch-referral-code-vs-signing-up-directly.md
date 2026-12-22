@@ -109,7 +109,7 @@ The other programs this site follows also pay a sign-up bonus only through one r
 | Program | Through a member's link or code | Signing up directly | Page |
 |---|---|---|---|
 | Fetch | Typically 2,000 points (December 9) | Code SUPPORT for "extra points", or nothing with no code | This page |
-| Rakuten | $50 after $50 in 90 days (re-read December 9) | rakuten.com/50 showed $50 after $75 in 30 days (December 8) | [Rakuten referral link or signing up directly](/rakuten-referral-link-vs-signing-up-directly/) |
+| Rakuten | $50 after $50 in 90 days (re-read December 21) | rakuten.com/50 showed $50 after $75 in 30 days (December 21) | [Rakuten referral link or signing up directly](/rakuten-referral-link-vs-signing-up-directly/) |
 | Capital One Shopping | $80 referral bonus (December 6) | No joining bonus shown | [Capital One Shopping referral link or signing up directly](/capital-one-shopping-referral-link-vs-signing-up-directly/) |
 | BeFrugal | $10 once the new member earns $10 in cash back (December 9) | $10 after $20 in cash back (December 7) | [BeFrugal referral link or signing up directly](/befrugal-referral-link-vs-signing-up-directly/) |
 

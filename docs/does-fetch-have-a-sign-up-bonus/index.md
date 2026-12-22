@@ -35,8 +35,8 @@ Fetch is a receipt app, not a cash back site, so its bonus is points, not dollar
 |---|---|---|---|
 | Fetch | Typically 2,000 points (December 5, 2026) | Enter a code before the first receipt, then snap one receipt | Fetch points |
 | Capital One Shopping | $80 referral bonus on the offer page (December 4, 2026) | Install the extension within 7 days, spend $10 within 30 days | Shopping Rewards for gift cards |
-| BeFrugal | $10 (December 5, 2026, refer-a-friend page) | Earn $10 in cash back when referred | Cash back balance |
-| Rakuten | $50 (December 5, 2026, referral page) | Qualifying purchases totaling $50 within 90 days of joining | Cash back or Amex points |
+| BeFrugal | $10 (December 21, 2026, refer-a-friend page) | Earn $10 in cash back when referred | Cash back balance |
+| Rakuten | $50 (December 21, 2026, referral page) | Qualifying purchases totaling $50 within 90 days of joining | Cash back or Amex points |
 
 All four sign-up offers side by side, with the newest readings, are on [cash back sign-up bonuses compared](/cash-back-sign-up-bonuses-compared/). The Capital One Shopping row in detail is on [the Capital One Shopping sign-up bonus](/capital-one-shopping-sign-up-bonus/), and BeFrugal's on [how the BeFrugal sign-up bonus works](/befrugal-sign-up-bonus-how-it-works/).
 

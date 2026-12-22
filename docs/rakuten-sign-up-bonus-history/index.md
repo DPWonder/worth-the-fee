@@ -20,7 +20,7 @@ This page is information, not financial advice. The button on this page is this 
 | July 11, 2026: last day September 30, 2026 | $50 | $50 | [Danny the Deal Guru](https://dannydealguru.com/?p=198507) |
 | June 17, 2026: last day June 30, 2026 | $50 | $50 | [Reead](https://www.reead.com/en/rakuten-review-2026-269162026/) |
 | May 29, 2026: joining period April 1 to June 30, 2026 | $50 | $50 | [CouponsForSaving](https://www.couponsforsaving.com/rakuten-referral-bonus-unlock-massive-savings-and-easy-cash-rewards/) |
-| March 29, 2026: last day March 31, 2026 | $50 | not stated | [The Traveler](https://www.thetraveler.org/best-ever-50-rakuten-bonus-is-a-new-member-no-brainer/) |
+| March 29, 2026: last day March 31, 2026 | $50 | 'often' $50 or more | [The Traveler](https://www.thetraveler.org/best-ever-50-rakuten-bonus-is-a-new-member-no-brainer/) |
 | December 31, 2025 | $50 | not stated | [Points Talk Squad](https://pointstalksquad.com/rakuten-best-referral-offer-ever-50/) |
 | November 27, 2025: last day December 31, 2025 | $50 | not stated | [ClaimStacks](https://claimstacks.com/opportunities/rakuten-cashback-guide) |
 | September 2025: last day September 30, 2025 | $50 | $50 | [Particle News](https://particle.news/story/rakuten-launches-best-ever-50-referral-bonus-through-sept-30) |

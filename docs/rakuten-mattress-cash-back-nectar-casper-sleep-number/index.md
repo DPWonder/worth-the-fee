@@ -77,7 +77,7 @@ BeFrugal, read the same morning, showed Casper at up to 20%, Nectar at up to 17%
 
 ## If you are new to Rakuten
 
-Rakuten's refer-a-friend page, read December 8, 2026, said a new member gets $50 after $50 of qualifying purchases within 90 days of joining. A mattress that costs more than $50 and earns cash back would cover that spend on its own. One caution for mattresses: if the bed goes back within the trial, the purchase no longer counts. Both ways to join are compared on [the referral link vs signing up directly](/rakuten-referral-link-vs-signing-up-directly/). The bonus is for people who do not have a Rakuten account yet.
+Rakuten's refer-a-friend page, read December 21, 2026, said a new member gets $50 after $50 of qualifying purchases within 90 days of joining. A mattress that costs more than $50 and earns cash back would cover that spend on its own. One caution for mattresses: if the bed goes back within the trial, the purchase no longer counts. Both ways to join are compared on [the referral link vs signing up directly](/rakuten-referral-link-vs-signing-up-directly/). The bonus is for people who do not have a Rakuten account yet.
 
 ## Who should skip it
 

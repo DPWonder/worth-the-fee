@@ -11,7 +11,7 @@ Yes, the $50 bonus is a real offer written into Rakuten's own referral terms, bu
 Since September 2025 five last days in a row have passed, and the $50 was renewed each time: [every dated report](/rakuten-sign-up-bonus-history/).
 
 
-Read December 7, 2026: Rakuten's help center also carries a $100 sign-up bonus for some new members, where Rakuten shows it: install the browser extension and make 3 qualifying purchases of $35 or more within 45 days; it cannot be combined with the referral bonus. All three routes side by side: [Rakuten sign-up bonus right now](/rakuten-sign-up-bonus-december-2026/).
+Read December 21, 2026: Rakuten's help center also carries a $100 sign-up bonus for some new members, where Rakuten shows it: install the browser extension and make 3 qualifying purchases of $35 or more within 45 days; it cannot be combined with the referral bonus. All three routes side by side: [Rakuten sign-up bonus right now](/rakuten-sign-up-bonus-december-2026/).
 
 Read December 8, 2026 at 11:30 PM PT on SoFi's own promotion page: there is a fourth, narrower $50 Welcome Bonus, only for SoFi Plus members who create a new Rakuten account from the link in a marketing message sent to them directly by SoFi; it pays after $50 of qualifying purchases within 90 days and is not combinable with the referral bonus.
 
@@ -51,7 +51,7 @@ Rakuten's terms for its own $50 offer say it is "Not combinable with other offer
 
 Rakuten's new member FAQ gives the reason in its own words: "Stores pay us a commission for sending you their way." Rakuten passes part of that commission to the member as cash back, and it pays bonuses to bring in new members who will shop through it. More on the business is on [is Rakuten legit](/is-rakuten-legit-how-it-makes-money/).
 
-The member who referred you is paid too. The offer terms read on December 1, 2026 give the referring member a $50 bonus for each new member who qualifies. That is why referral links are shared widely, and why a page that offers one, including this page, should say so.
+The member who referred you is paid too. The offer read on December 21, 2026 gives the referring member a $50 bonus for each new member who qualifies. That is why referral links are shared widely, and why a page that offers one, including this page, should say so.
 
 ## How to check the offer yourself before joining
 
@@ -103,7 +103,7 @@ The steps for joining are on [the Rakuten referral link in December 2026](/rakut
 
 ## Is the Rakuten $50 bonus legit or a scam, and is it still on offer?
 
-It is legit: the $50 is Rakuten's own referral offer, on its refer-a-friend page and in its terms when read on December 4, 2026. It is not free money for joining; it follows $50 of qualifying purchases within 90 days.
+It is legit: the $50 is Rakuten's own referral offer, on its refer-a-friend page and in the terms under it, read December 21, 2026. It is not free money for joining; it follows $50 of qualifying purchases within 90 days.
 
 It is still available in December 2026. Rakuten's refer-a-friend terms, read on December 4, 2026, give the offer period as October 1 to December 31, 2026, and say the offer may be modified or canceled at any time. The last day is covered on [when the Rakuten $50 bonus offer ends](/when-does-the-rakuten-50-bonus-offer-end/).
 

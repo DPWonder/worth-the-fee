@@ -11,7 +11,7 @@ No. On Monday, December 14, 2026, Rakuten's Wayfair page showed "No Cash Back", 
 
 This page is information, not financial advice. Rates change daily, so check the store page on Rakuten on the day you buy. For this morning's rates at every store this site reads, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/), and for home stores only, [Rakuten home and furniture cash back today](/rakuten-home-and-furniture-cash-back-today/).
 
-For a new Rakuten member, the joining offer is separate from any store rate: when checked on December 1, 2026, Rakuten's referral offer was a $50 bonus after joining and spending $50 on qualifying purchases within 90 days, and Rakuten's terms give December 31, 2026 as the last day to join on this offer. A Wayfair order does not count toward it today, because a qualifying purchase has to earn cash back.
+For a new Rakuten member, the joining offer is separate from any store rate: when checked on December 21, 2026, Rakuten's referral offer was a $50 bonus after joining and spending $50 on qualifying purchases within 90 days, and Rakuten's terms give December 31, 2026 as the last day to join on this offer. A Wayfair order does not count toward it today, because a qualifying purchase has to earn cash back.
 
 ## What Rakuten's Wayfair page shows today
 

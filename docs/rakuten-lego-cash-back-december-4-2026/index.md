@@ -104,7 +104,7 @@ A LEGO order is one of the more common first purchases in December, so two thing
 | Question | What the terms say |
 |---|---|
 | Does a LEGO order count toward the $50 referral bonus? | A qualifying purchase is one that earns cash back through Rakuten; LEGO's regular items earn 20% today, so an order of $50 or more of them would count, if it tracks and is not returned |
-| What amount counts? | Qualifying purchases totaling $50 within 90 days of joining, per the referral offer checked December 3, 2026 |
+| What amount counts? | Qualifying purchases totaling $50 within 90 days of joining, per the referral offer checked December 21, 2026 |
 | Is the amount the same for everyone? | Rakuten's pages showed more than one amount on the same day in early December; which one a given new member is offered is not confirmed |
 | Do gift cards or Insiders points count? | They earn nothing at LEGO, so that part of an order should not be counted toward the $50 |
 | Is there a cost to join? | No membership fee; see [is Rakuten free](/is-rakuten-free/) |

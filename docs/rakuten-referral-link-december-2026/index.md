@@ -93,7 +93,7 @@ No code is described on Rakuten's help pages. You join through a member's link o
 On December 1, 2026 a referral link showed $50 after $50 of qualifying purchases within 90 days, for new members in the 50 states or D.C.
 
 **When does the Rakuten $50 referral offer end?**
-The terms read on December 1, 2026 give an offer period ending December 31, 2026 at 11:59 PM Pacific. What follows is not confirmed.
+The terms read on December 21, 2026 give an offer period ending December 31, 2026 at 11:59 PM Pacific. What follows is not confirmed.
 
 ## Sources
 

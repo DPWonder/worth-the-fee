@@ -469,7 +469,7 @@ def bonus_tokens(text, where=""):
                 f"the amount moved {word(len(spells) - 1)} time{'' if len(spells) == 2 else 's'}, most recently from {spells[-2][0]} to {now} on {long(cur[1])}")
         table = [(f"| {long(s[1])} to {long(s[2])}: read on {s[3]} mornings" if s[3] > 1 else f"| {long(s[1])}")
                  + f" | {s[0]} | {s[4]} | Rakuten's own page, read by this site |" for s in reversed(spells)]
-        table += [f"| {r['when']} | {money(r['new_member'])} | {money(r['spend']) if r['spend'].strip() else 'not stated'} | [{r['by']}]({r['url']}) |" for r in told]
+        table += [f"| {r['when']} | {money(r['new_member'])} | {money(r['spend']) if re.fullmatch(r'[0-9.]+', r['spend'].strip()) else r['spend'].strip() or 'not stated'} | [{r['by']}]({r['url']}) |" for r in told]
         _RKBONUS.update({
             "now": now, "spend": cur[4], "window": window.group(1) if window else "90 days", "day": long(last),
             "by": (f", and has to join by {ends.replace(' PT ', ' Pacific time on ')}" if said(ends) >= last else

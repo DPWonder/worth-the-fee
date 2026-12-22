@@ -8,7 +8,7 @@ Publisher: Worth the Fee (independent; some pages end with a disclosed referral 
 
 The December 5 reading was itself a swing. On December 2 the same 320 stores split 158 for BeFrugal and 103 for Rakuten. Between the December 2 and December 3 readings BeFrugal's headline rate rose at 209 stores, at 177 of them by 5 points (Kohl's 2% to 7%, Old Navy 4% to 9%, Chewy 1% to 6%), while Rakuten's moved at 9. BeFrugal's own Kohl's page, read on the evening of December 5, showed "7.1% Cash Back" marked "was 2%", so BeFrugal presents these as raised rates; how long they last is not stated there and is not confirmed. The steadier difference is the payout: BeFrugal pays on request from $0.01 by PayPal, direct deposit, Venmo or Zelle, while Rakuten pays on four fixed dates a year once at least $5 is confirmed.
 
-This page is information, not financial advice. When checked on December 5, 2026, Rakuten's referral offer was a $50 bonus after you join and spend $50 on qualifying purchases within 90 days; Rakuten's terms give December 31, 2026 as the last day to join on this offer. The buttons on this page are this site's own refer-a-friend links; what each pays the person who runs this site is stated beside the button.
+This page is information, not financial advice. When checked on December 21, 2026, Rakuten's referral offer was a $50 bonus after you join and spend $50 on qualifying purchases within 90 days; Rakuten's terms give December 31, 2026 as the last day to join on this offer. The buttons on this page are this site's own refer-a-friend links; what each pays the person who runs this site is stated beside the button.
 
 ## The count by morning, from December 3
 

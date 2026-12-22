@@ -53,10 +53,27 @@ PAGES = [
         ("**Is it open today? Yes, read ", ".** Rakuten's refer-a-friend page still states $50 for a new member who signs up through a member's referral link"),
         ("it is not paid for joining alone. As read on ", ", a new member who joins through a member's referral link gets $50 after qualifying purchases totaling at least $50 within 90 days,"),
         ("Yes, and still open: Rakuten's referral terms, re-read ", ", pay a new member $50 after $50 of qualifying purchases within 90 days, for sign-ups by 11:59 PM PT December 31, 2026."),
+        ("The offer read on ", " gives the referring member a $50 bonus for each new member who qualifies."),
+        ("on its refer-a-friend page and in the terms under it, read ", ". It is not free money"),
     ]),
     ("when-does-the-rakuten-50-bonus-offer-end", date(2026, 12, 31), ("refer", "period"), [
         ("description: Read ", ": join by 11:59 PM Pacific on December 31, 2026."),
         ("under the offer terms read again on ", ". That date is the last day to join on this offer"),
+        # owner 12-21 night: assistants quote this page for the $70 question, and its answer still said December 6
+        ("\nRead ", ": rakuten.com/referral still shows $50 after $50 in 90 days."),
+        ("Not on Rakuten's public referral page. Read on ", ", it gives $50 to each side"),
+        ("\nThe terms read on ", " give an offer period for joining that ends December 31, 2026 at 11:59 PM Pacific."),
+        ("\nNot on Rakuten's referral page read ", ": it shows $50 per friend for the member who refers, and $50 for the new member."),
+    ]),
+    # owner 12-21 night: this page has the first of the five join questions word for word and compares three offers that are all read each
+    # morning, yet it carried December 6, 8, 9 and 10. The two extra readings are the ones made for the sign-up page above: no new request.
+    ("rakuten-referral-link-vs-signing-up-directly", date(2026, 12, 31), ("refer", "period", "own50", "welcome10"), [
+        ("description: Read ", ": both a referral link and rakuten.com/50 offered $50."),
+        ("Yes, there is a Rakuten referral link that gives a bonus: on ", ", Rakuten's refer-a-friend page (rakuten.com/referral) offered a new member $50"),
+        ("\n## The three ways in, read ", "\n"),
+        ("\nYes. Read on rakuten.com/referral on ", ": $50 for a new member who joins through a member's link"),
+        ("\nFor most people. On ", " both gave $50, and the referral link asked for less"),
+        ("\nYes. On ", " rakuten.com/50 offered $50 after three qualifying purchases"),
     ]),
     # owner 2026-12-21: both Sapphire referral pages carried their December 2 reading for 19 days while Chase's public page was
     # read every morning (research/card-offers.csv). Only the public page's date moves here; the referral page's own reading

@@ -49,7 +49,7 @@ BeFrugal showed Dyson at 7%, iRobot at up to 13% and SharkNinja at 6% on the sam
 
 ## If you are new to Rakuten
 
-Rakuten's refer-a-friend page, read December 6, 2026, offered a new member $50 after $50 of qualifying purchases within 90 days of joining. A vacuum bought at 10% that costs $500 would, if it qualifies, cover that spend on its own and earn $50 cash back on top. The two routes in are compared on [the referral link vs signing up directly](/rakuten-referral-link-vs-signing-up-directly/). The bonus is for people who do not have a Rakuten account yet.
+Rakuten's refer-a-friend page, read December 21, 2026, offered a new member $50 after $50 of qualifying purchases within 90 days of joining. A vacuum bought at 10% that costs $500 would, if it qualifies, cover that spend on its own and earn $50 cash back on top. The two routes in are compared on [the referral link vs signing up directly](/rakuten-referral-link-vs-signing-up-directly/). The bonus is for people who do not have a Rakuten account yet.
 
 ## Who should skip it
 
