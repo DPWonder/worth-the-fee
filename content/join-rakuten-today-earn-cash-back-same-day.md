@@ -1,7 +1,7 @@
 ---
 title: Can you join Rakuten today and earn cash back on an order the same day?
 slug: join-rakuten-today-earn-cash-back-same-day
-description: Yes, read December 21, 2026: a new member can shop and earn the day they join, during Triple Cash Back too, and a same-day order counts toward the $50 bonus.
+description: Yes, read December 21, 2026: a new member can shop and earn the day they join, during Triple Cash Back too, and a same-day order counts toward the {{rkbonus:now}} bonus.
 topic: rakuten
 cta: rakuten
 checked: 2026-12-21

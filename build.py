@@ -2930,7 +2930,7 @@ def home_answers():
         pg = OUT / row["slug"] / "index.html"
         m = re.search(r'<meta name="description" content="([^"]*)"', pg.read_text()) if pg.exists() else None
         if m and m.group(1).strip():
-            qa.append((row["question"], html.unescape(m.group(1).strip()), row["slug"]))
+            qa.append((next_terms.named(row["question"]), html.unescape(m.group(1).strip()), row["slug"]))
     if not qa:
         return
     items = "".join(f'<div class="qa"><h3><a href="{BASE}{sl}/">{esc(q)}</a></h3><p>{esc(a)} <a href="{BASE}{sl}/">Full answer and sources</a></p></div>'

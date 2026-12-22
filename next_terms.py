@@ -207,6 +207,12 @@ def other_amount(text):
     return "\n".join(lines)
 
 
+def named(text):
+    """A short text outside the pages (a question on the home page) in the amount the page read shows now; one with a day of its own keeps its words."""
+    s = state()
+    return NAMED.sub(s["now"], text) if s and s["now"] != "$50" and not KEEPS.search(text) else text
+
+
 def ours(text):
     """What this site earns when someone joins. The $50 is Rakuten's December amount; once a reading states another one, no amount is named."""
     s = state()

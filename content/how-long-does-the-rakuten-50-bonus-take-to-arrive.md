@@ -1,7 +1,7 @@
 ---
 title: How long does the Rakuten $50 bonus take to arrive?
 slug: how-long-does-the-rakuten-50-bonus-take-to-arrive
-description: Read December 21, 2026: the $50 bonus is confirmed with the order's cash back, typically 3 to 14 weeks, then paid on Rakuten's next quarterly date.
+description: Read December 21, 2026: the {{rkbonus:now}} bonus is confirmed with the order's cash back, typically 3 to 14 weeks, then paid on Rakuten's next quarterly date.
 topic: rakuten
 cta: rakuten
 checked: 2026-12-21

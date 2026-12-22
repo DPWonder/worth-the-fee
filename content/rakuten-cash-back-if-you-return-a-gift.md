@@ -1,7 +1,7 @@
 ---
 title: What happens to Rakuten cash back if you return or exchange a gift?
 slug: rakuten-cash-back-if-you-return-a-gift
-description: Read December 2, 2026: a returned gift loses its Rakuten cash back, a partial return cuts it, and returning the purchase can cost a new member the $50 bonus.
+description: Read December 2, 2026: a returned gift loses its Rakuten cash back, a partial return cuts it, and returning the purchase can cost a new member the {{rkbonus:now}} bonus.
 topic: rakuten
 cta: rakuten
 checked: 2026-12-02
