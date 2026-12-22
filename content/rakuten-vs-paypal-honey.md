@@ -52,7 +52,7 @@ Neither pays more at every store, and rates at both change. Rakuten suits someon
 ## Who should skip it
 
 - Skip Honey's points if you do not use PayPal checkout and do not want store gift cards.
-- Skip Rakuten if you want a small balance paid out right away. It pays on four fixed dates.
+- Skip Rakuten if you want cash right away. It pays cash on four fixed dates; only a gift card can come sooner, from a confirmed $5, if your account shows that option (Rakuten's help page, read December 21, 2026).
 - Skip running both extensions at checkout. One order, one credit.
 - Skip both if you do not want a browser extension active while you shop.
 

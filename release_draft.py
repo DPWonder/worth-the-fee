@@ -3,7 +3,10 @@ research/private/drafts/ whose first line is "release: YYYY-MM-DD" moves into co
 day, when research/private/pages_today.py still has room; it runs before release_terms.py, so it takes its place ahead of the
 day's store pages. `checked:` stays the day the draft names: the day its facts were read. Write the release day there
 only when every figure on the page is filled from that morning's reading (the page says "Facts checked" with that day).
-As many as the day still has room for (one per publish until 2026-12-21). It never replaces a page that exists and never stops a publish."""
+As many as the day still has room for (one per publish until 2026-12-21). It never replaces a page that exists and never stops a publish.
+Since 2026-12-21 the first line also names the day somebody who did not write the page read it against its sources: "release: YYYY-MM-DD, second reader
+YYYY-MM-DD". Without it the draft waits. (That day three pages out of three had faults only a second reader saw: a wrong share, a limit told for one side
+only, "readers reported" for one reader.)"""
 import re, subprocess, sys
 from datetime import date
 from pathlib import Path
@@ -16,9 +19,12 @@ def main():
     today = date.today().isoformat()
     for f in sorted(DRAFTS.glob("*.md")) if DRAFTS.exists() else []:
         first, _, body = f.read_text().partition("\n")
-        m = re.fullmatch(r"release: (\d{4}-\d\d-\d\d)", first.strip())
+        m = re.fullmatch(r"release: (\d{4}-\d\d-\d\d)(?:, second reader (\d{4}-\d\d-\d\d))?", first.strip())
         to = ROOT / "content" / f.name
         if not m or m.group(1) > today or to.exists():
+            continue
+        if not m.group(2):
+            print(f"release_draft.py: {f.stem} waits for a second reader (first line: release: {m.group(1)}, second reader <day>)")
             continue
         out = subprocess.run([sys.executable, str(ROOT / "research" / "private" / "pages_today.py")], capture_output=True, text=True, cwd=ROOT).stdout
         room = re.search(r"(\d+) left of", out)

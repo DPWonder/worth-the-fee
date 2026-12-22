@@ -4,7 +4,7 @@ Source: https://itsworththefee.com/rakuten-vs-topcashback/
 Facts checked: 2026-12-01
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-As read on December 1, 2026, Rakuten vs TopCashback comes down to this: Rakuten's referral bonus for a new member was $50 after $50 of qualifying purchases within 90 days, TopCashback's partner join pages showed a $25 sign-up bonus after $10 of cash back earned within 180 days, and neither site pays a higher rate at every store. The clearer difference is the payout: Rakuten pays on four fixed dates once you have about $5 confirmed, while TopCashback lets you cash out on request once cash back is marked available.
+As read on December 1, 2026, Rakuten vs TopCashback comes down to this: Rakuten's referral bonus for a new member was $50 after $50 of qualifying purchases within 90 days, TopCashback's partner join pages showed a $25 sign-up bonus after $10 of cash back earned within 180 days, and neither site pays a higher rate at every store. The clearer difference is the payout: Rakuten sends cash on four fixed dates once you have about $5 confirmed, while TopCashback lets you cash out on request once cash back is marked available.
 
 This page is information, not financial advice. The buttons on this page are this site's own referral links; what each pays the person who runs this site is stated beside the button. The TopCashback button is a member's refer-a-friend link, and it does not carry the $25: TopCashback's refer-a-friend page and terms state no bonus for a person who joins through a member's link. A reader who wants the $25 should join from a TopCashback page that shows it, not from the button here.
 

@@ -79,7 +79,7 @@ Capital One Shopping says its extension monitors products you view and buy and p
 ## Who should skip it
 
 - Skip Capital One Shopping if you want money in a bank account. Its rewards are redeemed as gift cards.
-- Skip Rakuten if you want to redeem a small balance right away. It pays on four fixed dates.
+- Skip Rakuten if you want cash right away. It pays cash on four fixed dates; only a gift card can come sooner, from a confirmed $5, if your account shows that option (Rakuten's help page, read December 21, 2026).
 
 New to both? Each program's new-member offer and its steps: [Capital One Shopping referral link, December 2026](/capital-one-shopping-referral-link-december-2026/) and [Rakuten referral link, December 2026](/rakuten-referral-link-december-2026/).
 

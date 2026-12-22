@@ -65,11 +65,11 @@ One limit from Rakuten's side: if you choose Amex Membership Rewards points as y
 
 ## Does Rakuten pay you to open a credit card?
 
-Yes, for some cards. Rakuten's public credit card page, read signed out on {{rkcards:day}}, listed {{rkcards:listed}} cards that earn cash back when a new account is approved, and {{rkcards:raised}} of them stood above the earlier amount Rakuten shows beside them. The highest was {{rkcards:top}}. Rakuten pays this itself, so it comes on top of any welcome offer from the bank.
+Yes, for some cards. Rakuten's public credit card page, read signed out on {{rkcards:day}}, listed {{rkcards:listed}} cards that earn cash back when a new account is approved, and {{rkcards:raised}} of them stood above the earlier amount Rakuten shows beside them. The highest was {{rkcards:top}}. Rakuten pays this itself, so on a bank's card it comes on top of any welcome offer from the bank.
 
 {{rkcards:raisedtable}}
 
-**Is it high right now?** Doctor of Credit keeps a dated log of these amounts. On December 19, 2026 it put the Citi cards, at $325 for Strata Elite and $255 for the other three, level with or above the highest it had seen; on December 16 the same cards stood at $300 and $225. Bank of America has paid more before: the log has Travel Rewards at $400 on September 28 and Premium Rewards at $425 on October 6. Rakuten gives no end date, and in November readers of Frequent Miler reported Citi amounts dropping from $150 back to $50 overnight. The "earlier amount" in the table is the one Rakuten prints beside the new one, not last week's figure.
+**Is it high right now?** Doctor of Credit keeps a dated log of these amounts. On December 19, 2026 it put the Citi cards, at $325 for Strata Elite and $255 for the other three, level with or above the highest it had seen; on December 16 the same cards stood at $300 and $225. Its highest Bank of America entries include Travel Rewards at $400 on September 28 and Premium Rewards at $425 on October 6. Rakuten gives no end date, and the amounts can fall fast: in November one Frequent Miler reader saw the Citi cards go from $150 back to $50 from one day to the next, and on November 23 Doctor of Credit listed $145 to $175 again. The "earlier amount" in the table is the one Rakuten prints beside the new one, not last week's figure.
 
 What Rakuten's pages for the Citi cards ask, as read on December 21, 2026 (the Bank of America and Chase conditions were not read, so check them on the card's Rakuten page):
 
