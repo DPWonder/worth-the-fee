@@ -2582,7 +2582,10 @@ def parse(path):
         if ":" in line:
             k, v = line.split(":", 1)
             meta[k.strip()] = v.strip().strip('"')
-    meta["cta"] = [c.strip() for c in meta.get("cta", "").split(",") if c.strip()]
+    # "cta: none" (owner 2026-12-22): on purpose no link on the page that pays us, neither a button nor the tip nor the box at the end. For a page we ask other people's sites to name:
+    # an editor can link to it, and the letter can say that nothing on it earns. check.py lets no /go/ link onto such a page. Undo on a page: cta: rakuten.
+    meta["no_cta"] = meta.get("cta", "").strip().lower() == "none"
+    meta["cta"] = [] if meta["no_cta"] else [c.strip() for c in meta.get("cta", "").split(",") if c.strip()]
     for _k in ("title", "description"):
         if _k in meta:
             meta[_k] = live_tokens(meta[_k], path.name)
