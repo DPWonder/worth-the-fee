@@ -5149,8 +5149,10 @@ def build():
             hubnote += (f'<p class="hubnote">{"Weighing a Sapphire card against the Amex Platinum? " if key == "chase" else ""}'
                         f'{amex_tokens("The Amex Platinum offer, read {{amexpub:day}} on the public card page: {{amexpub:platinum}}.")} Amex shows you your own offer first. '
                         f'<a href="{BASE}amex-platinum-referral-link-december-2026/">Amex Platinum referral link against the public offer</a></p>')
+        # the join block stands above the daily pages, its paragraph for people who are members already below them
+        join, line, member = (mini_cta(["rakuten"]) if key == "rakuten" and RK_FIRST else "").partition('<p class="fine member">')
         content = (f'<div class="wrap"><section class="hubhead"><p class="eyebrow">Topic</p><h1>{esc(t["label"])}</h1>'
-                   f'<p class="lede">{esc(t["blurb"])}</p>{mini_cta(["rakuten"]) if key == "rakuten" and RK_FIRST else ""}{hubnote}{daily}</section>'
+                   f'<p class="lede">{esc(t["blurb"])}</p>{join}{hubnote}{daily}{line}{member}</section>'
                    f'<div class="qgrid">{"".join(qcard(p) for p in items)}</div></div>')
         write(t["slug"] + "/index.html", layout(f'{t["label"]}: is it worth it? | {NAME}', t["blurb"], content, t["slug"] + "/",
                                                 f'<script type="application/ld+json">{json.dumps(ld)}</script>'))
