@@ -76,7 +76,7 @@ def facts(b=None):
     day: the newest day in BeFrugal's file. rows: (store, BeFrugal rate, rate at the reading before or None, Rakuten rate
     the same day or None), percentages first from the highest, then dollar amounts, then "None", each by name."""
     b = b or _b()
-    bf = _csv_by_day("befrugal-rates.csv")
+    bf = b.BF_BY_DAY      # what every order earns (owner 2026-12-23); the figure on BeFrugal's page is b.bf_shown()
     if not bf:
         return None
     days = sorted(bf)
@@ -97,7 +97,7 @@ def facts(b=None):
         return (1, -(d or 0), r[0].lower())
 
     rows.sort(key=order)
-    pct_rows = [r for r in rows if r[1] != "None" and b._pct(r[1]) is not None]
+    pct_rows = [r for r in rows if r[1] != "None" and b._pct(r[1]) is not None and not (b.bf_on(r[0], day) or {}).get("only")]   # a rate for the store's new customers only is no rate for every order
     top = [r for r in pct_rows if b._pct(r[1]) == b._pct(pct_rows[0][1])] if pct_rows else []
     # the comparison is the one the comparison page makes: a percentage against a percentage, anything beats "None",
     # and a dollar amount is never ranked against a percentage
@@ -180,7 +180,8 @@ def _store_page(b, f, store, bf_days, rk_days):
     d = date.fromisoformat(day)
     long, nice = d.strftime("%B %-d, %Y"), d.strftime("%b %-d")
     raw = bf_days[day].get(store)
-    bf = b._trim(raw) if raw else None          # None: BeFrugal's page for the store was not read today
+    bf = b._trim(raw) if raw else None          # None: BeFrugal's page for the store was not read today; this is the page's own figure
+    every, cond = b.bf_reading(store, day), b.bf_who(store, day, False)   # what every order earns, and whom the page's figure is for
     rk = rk_days.get(day, {}).get(store)        # None: Rakuten's page was not read today
     hist = [(x, b._trim(bf_days[x][store])) for x in sorted(bf_days) if store in bf_days[x]]
     say = lambda r: "no cash back" if r == "None" else _low(r)
@@ -196,29 +197,33 @@ def _store_page(b, f, store, bf_days, rk_days):
                else f"Rakuten's showed {say(rk)} the same morning")
     s1 = f"On {long}, BeFrugal's {store} page {bf_part}; {rk_part}."
 
-    who = b.bf_higher(rk, bf) if bf and rk else None
-    pa, pb = (b._pct(rk), b._pct(bf)) if bf and rk else (None, None)
+    who = b.bf_higher(rk, every) if bf and rk else None
+    pa, pb = (b._pct(rk), b._pct(every)) if bf and rk else (None, None)
+    mine = "BeFrugal's rate for every order" if every != bf else "BeFrugal's headline rate"
     if not bf or not rk:
         versus = "Only one of the two sites was read for this store that morning, so they are not compared."
     elif bf == "None" and rk == "None":
         versus = f"Neither site showed cash back at {store} that morning."
     elif who == "befrugal":
-        versus = (f"BeFrugal's headline rate was the higher of the two that morning, by {_points(pb - pa)}"
+        versus = (f"{mine} was the higher of the two that morning, by {_points(pb - pa)}"
                   + (", because Rakuten showed no cash back." if rk == "None" else ".")
                   if pa is not None and pb is not None
-                  else f"BeFrugal showed {_low(bf)} and Rakuten showed no cash back, so BeFrugal showed more that morning.")
+                  else f"BeFrugal showed {_low(every)} and Rakuten showed no cash back, so BeFrugal showed more that morning.")
     elif who == "rakuten":
-        versus = (f"Rakuten's headline rate was the higher of the two that morning, by {_points(pa - pb)}"
+        versus = (f"Rakuten's rate was the higher of the two that morning{', for every order,' if every != bf else ''} by {_points(pa - pb)}"
                   + (", because BeFrugal showed no cash back." if bf == "None" else ".")
                   if pa is not None and pb is not None
                   else f"Rakuten showed {_low(rk)} and BeFrugal showed no cash back, so Rakuten showed more that morning.")
     elif who == "tie":
-        versus = (f"The two sites showed the same headline rate that morning, {_low(bf)}." if bf == rk
-                  else f"The two headline figures were the same that morning: BeFrugal {_low(bf)}, Rakuten {_low(rk)}.")
+        versus = (f"For every order the two sites paid the same rate that morning, {_low(every)}." if every == rk
+                  else f"The two rates for every order were the same that morning: BeFrugal {_low(every)}, Rakuten {_low(rk)}.")
     else:
         versus = "One site showed a dollar amount and the other a percentage, so the two are not ranked against each other."
     if upto and who in ("befrugal", "rakuten", "tie") and not (bf == "None" and rk == "None"):
-        versus += " A gap between headline rates is not the gap on a given item."
+        versus += " A gap between two top rates is not the gap on a given item."
+    ceiling = (f"BeFrugal's figure is {cond}." if cond else "") + (" " if cond and upto and not b.bf_split(store, day) else "") + (UP_TO if upto and not b.bf_split(store, day) else "")   # owner 2026-12-23
+    if every != bf and pa is not None and b._pct(bf) is not None and who != "befrugal" and b._pct(bf) > pa:
+        versus += f" On {'an order of a new ' + store + ' customer' if b.bf_split(store, day) else chr(97) + ' new member' + chr(39) + 's first BeFrugal order'} BeFrugal showed more, {_low(bf)}."
     none_note = (f" With no cash back shown, there was no BeFrugal rate to earn at {store} at the time of the reading."
                  if bf == "None" else "")
 
@@ -240,7 +245,8 @@ def _store_page(b, f, store, bf_days, rk_days):
     before_nice = date.fromisoformat(before_day).strftime("%b %-d") if has_before else ""
     table = ('<div class="tablewrap"><table class="twosites"><thead><tr><th>Site</th>' + f"<th>Rate on {nice}</th>"
              + (f"<th>Rate on {before_nice}</th>" if has_before else "") + "</tr></thead><tbody>"
-             + f"<tr><td>BeFrugal</td><td>{cell(bf)}</td>" + (f"<td>{cell(bf_before)}</td>" if has_before else "") + "</tr>"
+             + f"<tr><td>{'BeFrugal, the figure on its page' if cond else 'BeFrugal'}</td><td>{cell(bf)}</td>" + (f"<td>{cell(bf_before)}</td>" if has_before else "") + "</tr>"
+             + (f"<tr><td>BeFrugal, every order</td><td>{cell(every)}</td>" + (f"<td>{cell(b.bf_reading(store, before_day))}</td>" if has_before else "") + "</tr>" if every != bf else "")
              + f"<tr><td>Rakuten</td><td>{cell(rk)}</td>" + (f"<td>{cell(rk_before)}</td>" if has_before else "") + "</tr>"
              + "</tbody></table></div>")
     fmt = lambda x: date.fromisoformat(x).strftime("%B %-d, %Y")
@@ -251,7 +257,7 @@ def _store_page(b, f, store, bf_days, rk_days):
                      '<div class="tablewrap"><table><thead><tr><th>Day read</th><th>Headline rate</th></tr></thead><tbody>'
                      + "".join(f"<tr><td>{fmt(x)}</td><td>{esc(r)}</td></tr>" for x, r in reversed(hist)) + "</tbody></table></div>")
 
-    a1 = s1 + (" " + UP_TO if upto else "") + " A rate can change within a day, so the rate BeFrugal shows when you activate is the one that counts."
+    a1 = s1 + (" " + ceiling if ceiling else "") + " A rate can change within a day, so the rate BeFrugal shows when you activate is the one that counts."
     a2 = (f"On {long}, BeFrugal's {store} page showed {say(bf) if bf else 'no reading'} and Rakuten's showed "
           f"{say(rk) if rk else 'no reading'}. {versus}")
     if len(hist) < 2:
@@ -279,7 +285,7 @@ def _store_page(b, f, store, bf_days, rk_days):
                   f'if you sign up through {"it" if one else "them"}. <a href="{BASE}disclosure/">How we earn</a>.</p>')
     rk_slug = b.page_slug(store)
     links = [f'BeFrugal\'s rate at every store read that morning: <a href="{BASE}{PATH}">{esc(TITLE)}</a>.',
-             f'Every store read at both sites, with the higher headline marked: <a href="{BASE}{b.BF_PATH}">Rakuten vs BeFrugal rates today, store by store</a>.']
+             f'Every store read at both sites, with the higher rate marked: <a href="{BASE}{b.BF_PATH}">Rakuten vs BeFrugal rates today, store by store</a>.']
     if rk_slug:
         links.append(f'Rakuten\'s rate at {esc(store)} and how its cash back works there: <a href="{BASE}{rk_slug}/">Rakuten at {esc(store)}</a>.')
     links.append(f'What a new member has to do for BeFrugal\'s bonus: <a href="{BASE}befrugal-sign-up-bonus-how-it-works/">how BeFrugal\'s sign-up bonus works</a>.')
@@ -290,8 +296,8 @@ def _store_page(b, f, store, bf_days, rk_days):
     not_read = bf is None or rk is None or (has_before and (bf_before is None or rk_before is None))
     body = f"""
 {disclosure}
-<div class="answer"><p class="eyebrow">The short answer</p><p>{esc(s1)}{(" " + esc(UP_TO)) if upto else ""}{esc(none_note)}</p></div>
-<p>This page is information, not financial advice. It gives headline rates as each site's public page stated them and says nothing about how reliably a purchase tracks or how soon it pays. A rate can change within a day, and the rate BeFrugal shows when you activate is the one that counts.</p>
+<div class="answer"><p class="eyebrow">The short answer</p><p>{esc(s1)}{(" " + esc(ceiling)) if ceiling else ""}{esc(none_note)}</p></div>
+<p>This page is information, not financial advice. It gives rates as each site's public pages stated them and says nothing about how reliably a purchase tracks or how soon it pays. A rate can change within a day, and the rate BeFrugal shows when you activate is the one that counts.</p>
 <h2>BeFrugal and Rakuten at {esc(store)} on {long}</h2>
 {table}
 <p>{esc(versus)}{' "Not read" means there was no reading for that site on that day.' if not_read else ''}</p>
@@ -299,7 +305,7 @@ def _store_page(b, f, store, bf_days, rk_days):
 <h2>Where to go from here</h2>
 <ul>{"".join(f"<li>{x}</li>" for x in links)}</ul>
 <h2>How the reading is taken</h2>
-<p>Once a day, in the morning Pacific time, a script opens the store's public page on befrugal.com and records the headline rate the page states. BeFrugal's page title gives the figure, and its rate box says whether that figure is an "up to" rate. The Rakuten figure is the headline rate on Rakuten's page for the same store, read the same morning. One cash back site is credited per order: the store credits the last cash back link you came through.</p>
+<p>Once a day, in the morning Pacific time, a script opens the store's public page on befrugal.com and records the headline rate the page states. BeFrugal's page title gives the figure, its rate box says whether that figure is an "up to" rate, and the terms behind the page say whom it is for and what every other order earns. The Rakuten figure is the headline rate on Rakuten's page for the same store, read the same morning. One cash back site is credited per order: the store credits the last cash back link you came through.</p>
 <h2>Quick answers</h2>
 {"".join(f"<p><strong>{esc(q)}</strong><br>{esc(a)}</p>" for q, a in faq)}
 {b.data_note_html("befrugal-rates.csv", "date, store, rate")}
@@ -326,13 +332,14 @@ def _store_page(b, f, store, bf_days, rk_days):
                                           + f'<link rel="alternate" type="text/markdown" href="{BASE}{path}index.md">'
                                           + ("" if getattr(b, "google_keep", lambda s: False)(path.strip("/")) else getattr(b, "GOOGLE_NOINDEX", "")), og_type="article"))
     md_table = ("| Site | Rate on " + nice + " |" + (f" Rate on {before_nice} |" if has_before else "") + "\n|---|---|" + ("---|" if has_before else "")
-                + f"\n| BeFrugal | {bf or 'Not read'} |" + (f" {bf_before or 'Not read'} |" if has_before else "")
+                + f"\n| BeFrugal{', the figure on its page' if cond else ''} | {bf or 'Not read'} |" + (f" {bf_before or 'Not read'} |" if has_before else "")
+                + (f"\n| BeFrugal, every order | {every} |" + (f" {b.bf_reading(store, before_day) or 'Not read'} |" if has_before else "") if every != bf else "")
                 + f"\n| Rakuten | {rk or 'Not read'} |" + (f" {rk_before or 'Not read'} |" if has_before else ""))
     md_hist = (f"\n\n## Every BeFrugal reading on file for {store}\n\n" + "\n".join(f"- {x}: {r}" for x, r in reversed(hist))
                if len(hist) > 1 else "")
     b.write(path + "index.md",
             f"# {h1}\n\nSource: {SITE}{path}\nRates read: {day}\nPublisher: {NAME} (independent; this page carries {'a disclosed referral link' if one else 'disclosed referral links'})\n\n"
-            f"{s1}{' ' + UP_TO if upto else ''}{none_note}\n\n## BeFrugal and Rakuten at {store} on {long}\n\n{md_table}\n\n{versus}{md_hist}"
+            f"{s1}{' ' + ceiling if ceiling else ''}{none_note}\n\n## BeFrugal and Rakuten at {store} on {long}\n\n{md_table}\n\n{versus}{md_hist}"
             f"\n\nBeFrugal's rate at every store: {SITE}{PATH}\nEvery store read at both sites: {SITE}{b.BF_PATH}"
             + (f"\nRakuten at {store}: {SITE}{rk_slug}/" if rk_slug else "")
             + f"\nHow BeFrugal's sign-up bonus works: {SITE}befrugal-sign-up-bonus-how-it-works/"
@@ -362,21 +369,24 @@ def write_pages(build=None):
     was = lambda k: "was" if k == 1 else "were"
     top_rate = _low(top[0][1]) if top else ""
     top_names = _names([r[0] for r in top]) if top else ""
-    high = f"The highest was {top_rate} at {top_names}." if top else "None of them showed a percentage rate."
+    high = f"The highest rate for every order was {top_rate} at {top_names}." if top else "None of them showed a percentage rate."
+    first = b.first_order_facts(day, [(s, a, c, w) for s, a, c, w in both]) if both else {}
     if both:
-        versus = (f"BeFrugal's headline rate was higher than Rakuten's at {len(gaps)} of the {stores(len(both))} "
+        versus = (f"BeFrugal's rate for every order was higher than Rakuten's at {len(gaps)} of the {stores(len(both))} "
                   f"read at both sites that morning.")
     else:
         versus = "Rakuten's rates were not read that day, so the two sites are not compared here."
-    s1 = (f"On {long}, BeFrugal's own store pages showed a headline cash back rate at {f['paying']} of the {stores(n)} "
+    s1 = (f"On {long}, BeFrugal's own store pages showed cash back at {f['paying']} of the {stores(n)} "
           f"read that morning. {high} {versus}")
-    s2 = ('An "up to" rate is a ceiling: it applies to some items or categories only, and most earn less.')
-    summary = (f"Read {long}: BeFrugal's headline rate at {stores(n)}. "
+    more = b.first_order_facts(day, [(r[0], r[3] or "None", r[1], None) for r in rows])   # among all stores of this page, not only those read at both sites
+    s2 = ((f"At {more['n']} of the {stores(n)} its page shows a higher figure, mostly {more['gap']} points more: that is for a new member's first order, usually on up to $120 of it. " if more else "")
+          + 'An "up to" rate is a ceiling: it applies to some items or categories only, and most earn less.')
+    summary = (f"Read {long}: BeFrugal's rate for every order at {stores(n)}, and what a first order earns. "
                + (f"Highest: {top_rate} at {top_names}. " if top else "")
                + (f"Higher than Rakuten's at {len(gaps)} of {len(both)} read at both." if both else ""))
     desc = summary.strip()
     if len(desc) > 160:
-        desc = (f"Read {long}: BeFrugal's headline rate at {stores(n)}. "
+        desc = (f"Read {long}: BeFrugal's rate for every order at {stores(n)}, and what a first order earns. "
                 + (f"Highest: {top_rate} at {top[0][0]}." if top else "")).strip()
 
     def link(store):
@@ -389,17 +399,25 @@ def write_pages(build=None):
     has_before = bool(f["before_day"])
     before_nice = date.fromisoformat(f["before_day"]).strftime("%b %-d") if has_before else ""
     cell = lambda v: esc(v) if v else "Not read"
+
+    def page_fig(store):
+        """The third column: what BeFrugal's page shows where that is not the rate of every order, and whom it is for."""
+        x, r = b.bf_on(store, day), b.bf_shown(store, day)
+        if not x or not b.bf_who(store, day):
+            return "the same"
+        return (f"{x['own'][0]:g}%, new customers" if x["own"] else r + (f", up to ${x['cap']:,}" if x["cap"] else "") + (", new customers" if x["only"] else "") if x["first"] else
+                f"{r}, that day" + (f", up to ${x['cap']:,}" if x["cap"] else "") + f"; standard {x['rest']:g}%" if x["rest"] is not None else f"{r}, new customers only")
+
     trs = "".join(
         f'<tr><td>{link(r[0])}</td><td>{esc(r[1])}</td>'
-        + (f"<td>{cell(r[2])}</td>" if has_before else "")
+        + f"<td>{esc(page_fig(r[0]))}</td>"
         + f"<td>{cell(r[3])}</td></tr>" for r in rows)
-    head = ("<th>Store</th>" + f"<th>BeFrugal on {nice}</th>"
-            + (f"<th>BeFrugal on {before_nice}</th>" if has_before else "") + f"<th>Rakuten on {nice}</th>")
+    head = f"<th>Store</th><th>BeFrugal, every order</th><th>New member's first order</th><th>Rakuten on {nice}</th>"
 
-    pct_rows = [r for r in rows if r[1] != "None" and b._pct(r[1])]
+    pct_rows = [r for r in rows if r[1] != "None" and b._pct(r[1]) and not (b.bf_on(r[0], day) or {}).get("only")]
     highest = pct_rows[:TOP_RATES]
     more_tied = sum(1 for r in pct_rows[TOP_RATES:] if b._pct(r[1]) == b._pct(highest[-1][1])) if highest else 0
-    high_note = ((f"The {len(highest)} highest headline rates among the {stores(n)} read on {long}, by rate and then by name."
+    high_note = ((f"The {len(highest)} highest rates for every order among the {stores(n)} read on {long}, by rate and then by name."
                   if len(pct_rows) > len(highest) else f"Every percentage rate read on {long}, highest first.")
                  + (f" {more_tied} more store{'' if more_tied == 1 else 's'} showed the same figure as the last one listed; the full table below has them."
                     if more_tied else "")
@@ -409,29 +427,30 @@ def write_pages(build=None):
     shown = gaps[:TOP_GAPS]
     if shown:
         gap_trs = "".join(f'<tr><td>{link(g[0])}</td><td>{b.go_rate("befrugal", g[2])}</td><td>{esc(g[1])}</td></tr>' for g in shown)
-        gap_block = (f'<p>By headline rate on {long}, BeFrugal showed more than Rakuten at {stores(len(gaps))}. '
+        gap_block = (f'<p>By the rate for every order on {long}, BeFrugal paid more than Rakuten at {stores(len(gaps))}. '
                      + (f'These are the {len(shown)} with the widest gap between the two figures.' if len(gaps) > len(shown)
                         else 'They are listed by the gap between the two figures, widest first.')
-                     + ' Where Rakuten showed "None", any rate on BeFrugal counts as more. A headline gap is not the gap on a given item.</p>'
+                     + ' Where Rakuten showed "None", any rate on BeFrugal counts as more. A gap between two top rates is not the gap on a given item.</p>'
                      f'{b.TABLE_NOTE}<div class="tablewrap"><table class="twosites"><thead><tr><th>Store</th><th>BeFrugal on {nice}</th>'
                      f'<th>Rakuten on {nice}</th></tr></thead><tbody>{gap_trs}</tbody></table></div>')
     elif both:
-        gap_block = f"<p>On {long}, no store read at both sites showed a higher headline rate on BeFrugal than on Rakuten.</p>"
+        gap_block = f"<p>On {long}, no store read at both sites had a higher rate on BeFrugal than on Rakuten.</p>"
     else:
         gap_block = f"<p>Rakuten's rates were not read on {long}, so there is nothing to compare for that day.</p>"
 
-    a1 = ((f"On {long}, the highest headline rate read on BeFrugal's store pages was {top_rate}, at {top_names}."
+    a1 = ((f"On {long}, the highest BeFrugal rate that holds for every order was {top_rate}, at {top_names}."
            if top else f"On {long}, no BeFrugal store page we read showed a percentage rate.")
           + (' "Up to" means that rate applies to some items only.' if top and top[0][1].startswith("Up to") else "")
           + f" BeFrugal showed a rate at {f['paying']} of the {stores(n)} read; the rest showed no cash back.")
-    a2 = ((f"On {long}, BeFrugal's headline rate was higher than Rakuten's at {len(gaps)} of the {stores(len(both))} read at both sites. "
+    a2 = ((f"On {long}, BeFrugal's rate for every order was higher than Rakuten's at {len(gaps)} of the {stores(len(both))} read at both sites. "
            f"Rakuten's was higher at {f['rk_wins']}, and {f['ties']} {was(f['ties'])} the same"
            + (f"; the other {len(both) - len(gaps) - f['rk_wins'] - f['ties']} showed a dollar amount and were not compared."
               if len(both) - len(gaps) - f['rk_wins'] - f['ties'] else ".")
+           + (f" By the figure on BeFrugal's pages, which is mostly for a new member's first order, it would be {first['ahead']}." if first else "")
            + ' Many of these are "up to" rates, which apply to some items only.') if both
           else f"Rakuten's rates were not read on {long}, so the two sites are not compared for that day.")
     a3 = (f"Once a day, in the morning Pacific time. A script opens each store's public page on befrugal.com, one page at a time, "
-          f"and records the headline rate it states. The newest reading is from {long}. A rate can change within a day, "
+          f"and records the rate it states; the terms behind the page give the rate for every order. The newest reading is from {long}. A rate can change within a day, "
           f"so the rate BeFrugal shows when you activate is the one that counts.")
     faq = [("Which store has the highest BeFrugal cash back rate today?", a1),
            ("At how many stores does BeFrugal show more cash back than Rakuten today?", a2),
@@ -441,20 +460,21 @@ def write_pages(build=None):
 <p class="disclosure">This page contains referral links. We earn points or cash if you sign up through them. <a href="{BASE}disclosure/">How we earn</a>.</p>
 <div class="answer"><p class="eyebrow">The short answer</p><p>{esc(s1)} {esc(s2)}</p></div>
 {b.mini_cta(["befrugal"])}
-<p>This page is information, not financial advice. It lists headline rates as BeFrugal's pages stated them and says nothing about how reliably a purchase tracks or how soon it pays. A rate can change within a day, and the rate BeFrugal shows when you activate is the one that counts.</p>
+<p>This page is information, not financial advice. It lists rates as BeFrugal's pages stated them and says nothing about how reliably a purchase tracks or how soon it pays. A rate can change within a day, and the rate BeFrugal shows when you activate is the one that counts.</p>
 {high_block}
 <h2>BeFrugal's rate at every store read on {long}</h2>
-<p>Sorted by BeFrugal's headline rate, highest first, then by name. "Up to" means the top rate applies to some items or categories only; most earn less. "None" means the store's page showed no cash back. Dollar amounts come after the percentages because the two are not ranked against each other.{' "Not read" means there was no reading for that store on that day.' if any(r[3] is None or (has_before and r[2] is None) for r in rows) else ''}{f" A store name links to that store's own BeFrugal page where there is one ({len(own)} of them)." if own else ""}</p>
+<p>Sorted by the rate every order earns at BeFrugal, highest first, then by name. The third column is what a new member's first order earns, as the store's page on BeFrugal shows it, on how much of that order, and for whom ("new customers" are people who have never ordered at the store). "Up to" means the top rate applies to some items or categories only; most earn less. "None" means the store's page showed no cash back. Dollar amounts come after the percentages because the two are not ranked against each other.{' "Not read" means there was no reading for that store on that day.' if any(r[3] is None for r in rows) else ''}{f" A store name links to that store's own BeFrugal page where there is one ({len(own)} of them)." if own else ""}</p>
 <div class="tablewrap"><table class="twosites"><thead><tr>{head}</tr></thead><tbody>{trs}</tbody></table></div>
 <h2>Stores where BeFrugal shows more than Rakuten today</h2>
 {gap_block}
-<p>Every store read at both sites, with the higher headline marked: <a href="{BASE}{b.BF_PATH}">Rakuten vs BeFrugal rates today, store by store</a>. How the two sites differ on payouts and bonuses: <a href="{BASE}befrugal-vs-rakuten/">BeFrugal vs Rakuten</a>. What a new member has to do for BeFrugal's bonus: <a href="{BASE}befrugal-sign-up-bonus-how-it-works/">how BeFrugal's sign-up bonus works</a>.</p>
+<p>Every store read at both sites, with the higher rate marked: <a href="{BASE}{b.BF_PATH}">Rakuten vs BeFrugal rates today, store by store</a>. How the two sites differ on payouts and bonuses: <a href="{BASE}befrugal-vs-rakuten/">BeFrugal vs Rakuten</a>. What a new member has to do for BeFrugal's bonus: <a href="{BASE}befrugal-sign-up-bonus-how-it-works/">how BeFrugal's sign-up bonus works</a>.</p>
 <h2>How to use these rates</h2>
-<ul><li><strong>The headline is a ceiling when it says "up to".</strong> BeFrugal lists a rate for each category on its own store page, and the one for your item can be far below the headline.</li>
+<ul><li><strong>The first order is a case of its own.</strong> The higher "New Member" rate holds for the first order you place through BeFrugal, at most stores on up to $120 of it. The rest of that order and every later one earn the "Standard Rate", the second column here.</li>
+<li><strong>A rate is a ceiling when it says "up to".</strong> BeFrugal lists a rate for each category on its own store page, and the one for your item can be far below the top one.</li>
 <li><strong>One cash back site per order.</strong> The store credits the last cash back link you came through, so pick one before you check out.</li>
 <li><strong>BeFrugal is free to join.</strong> It is a separate site from Rakuten, with its own account and its own payout.</li></ul>
 <h2>How the readings are taken</h2>
-<p>Once a day, in the morning Pacific time, a script opens each store's public page on befrugal.com, one page at a time, and records the headline rate the page states. BeFrugal's page title gives the figure, and its rate box says whether that figure is an "up to" rate. The Rakuten column is the headline rate on Rakuten's page for the same store, read the same morning; every Rakuten reading is on <a href="{BASE}{b.RATES_TODAY}">Rakuten rates today, by store</a>.</p>
+<p>Once a day, in the morning Pacific time, a script opens each store's public page on befrugal.com, one page at a time, and records the rate the page states. BeFrugal's page title gives the figure, its rate box says whether that figure is an "up to" rate, and the terms behind the page give the standard rate; those are opened again when the page's figure changes, and at least once a week. The Rakuten column is the headline rate on Rakuten's page for the same store, read the same morning; every Rakuten reading is on <a href="{BASE}{b.RATES_TODAY}">Rakuten rates today, by store</a>.</p>
 <h2>Quick answers</h2>
 {"".join(f"<p><strong>{esc(q)}</strong><br>{esc(a)}</p>" for q, a in faq)}
 {b.data_note_html("befrugal-rates.csv", "date, store, rate")}
@@ -468,7 +488,7 @@ def write_pages(build=None):
           {"@context": "https://schema.org", "@type": "FAQPage",
            "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faq]},
           b.dataset_ld("BeFrugal headline cash back rates by store, read daily",
-                       "The headline cash back rate on each store's public page on befrugal.com, one row per store per day.",
+                       "The cash back rate on each store's public page on befrugal.com, one row per store per day. At most stores that is the rate for a new member's first order.",
                        PATH, "befrugal-rates.csv", min(_csv_by_day("befrugal-rates.csv")), day)]
     ld = b.gen_ld(ld, "rakuten")
     content = (f'<div class="wrap narrow"><nav class="crumbs" aria-label="Breadcrumb"><a href="{BASE}">Home</a> <span>/</span> '
@@ -478,11 +498,10 @@ def write_pages(build=None):
     b.write(PATH + "index.html", b.layout(f"{TITLE} | {NAME}", desc, content, PATH,
                                           "".join(f'<script type="application/ld+json">{json.dumps(x)}</script>' for x in ld)
                                           + f'<link rel="alternate" type="text/markdown" href="{BASE}{PATH}index.md">', og_type="article"))
-    md_head = ("| Store | BeFrugal | " + ("BeFrugal, reading before | " if has_before else "") + "Rakuten |\n|---|---|"
-               + ("---|" if has_before else "") + "---|\n")
-    md_rows = "\n".join(f"| {r[0]} | {r[1]} | " + (f"{r[2] or 'Not read'} | " if has_before else "") + f"{r[3] or 'Not read'} |" for r in rows)
+    md_head = "| Store | BeFrugal, every order | A new member's first order | Rakuten |\n|---|---|---|---|\n"
+    md_rows = "\n".join(f"| {r[0]} | {r[1]} | {page_fig(r[0])} | {r[3] or 'Not read'} |" for r in rows)
     md_gaps = ("\n".join(f"- {g[0]}: BeFrugal {_low(g[2])}, Rakuten {_low(g[1])}" for g in shown) if shown
-               else "No store read at both sites showed a higher headline rate on BeFrugal.")
+               else "No store read at both sites had a higher rate on BeFrugal.")
     b.write(PATH + "index.md",
             f"# {TITLE}\n\nSource: {SITE}{PATH}\nRates read: {day}\nPublisher: {NAME} (independent; this page carries disclosed referral links)\n\n"
             f"{s1} {s2}\n\n"

@@ -4,7 +4,7 @@ Source: https://itsworththefee.com/rakuten-vitamix-cash-back-how-it-works/
 Rates read: 2026-12-23
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On December 23, 2026, Rakuten's page for Vitamix showed 4.5% cash back. Rakuten's terms on that page, read December 2, 2026, say commercial blenders, containers and accessories and warranties earn nothing. That is the lowest of our 22 daily readings since Dec 2; the highest was 10%, last seen Dec 14. BeFrugal's page for Vitamix showed 10% cash back the same morning.
+On December 23, 2026, Rakuten's page for Vitamix showed 4.5% cash back. Rakuten's terms on that page, read December 2, 2026, say commercial blenders, containers and accessories and warranties earn nothing. That is the lowest of our 22 daily readings since Dec 2; the highest was 10%, last seen Dec 14. BeFrugal's page for Vitamix showed 10% cash back the same morning, for up to $120 of a new member's first order, then 5%.
 
 ## Every reading of Vitamix
 
@@ -48,7 +48,7 @@ Read 2026-12-02.
 ## Quick answers
 
 **What is the Rakuten cash back rate at Vitamix today?**
-On December 23, 2026, Rakuten's page for Vitamix showed 4.5% cash back. Rakuten's terms on that page, read December 2, 2026, say commercial blenders, containers and accessories and warranties earn nothing. That is the lowest of our 22 daily readings since Dec 2; the highest was 10%, last seen Dec 14. BeFrugal's page for Vitamix showed 10% cash back the same morning.
+On December 23, 2026, Rakuten's page for Vitamix showed 4.5% cash back. Rakuten's terms on that page, read December 2, 2026, say commercial blenders, containers and accessories and warranties earn nothing. That is the lowest of our 22 daily readings since Dec 2; the highest was 10%, last seen Dec 14. BeFrugal's page for Vitamix showed 10% cash back the same morning, for up to $120 of a new member's first order, then 5%.
 
 **What is the highest Rakuten rate Vitamix has shown?**
 The highest of our 22 daily readings since December 2, 2026 is 10% cash back, last seen December 14, 2026. The lowest is 4.5% cash back, last seen December 23, 2026.

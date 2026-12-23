@@ -12,15 +12,15 @@ This page is information, not financial advice. Rates change daily, so check eac
 
 | At the rates of December 23 | A new Rakuten member gets | A new BeFrugal member gets |
 |---|---|---|
-| Acer's own store | $71 (at 3%) | $73 (at 9%) |
-| Lenovo.com | $64 (at 2%) | $73 (at 9%) |
-| Staples, tech | $64 (at 2%) | $73 (at 9%) |
+| Acer's own store | $71 (at 3%) | $44 (9% on $120, then 4%) |
 | Asus's own store | $64 (at 2%) | not known |
 | Dell.com | $64 (at 2%) | not known |
-| Samsung.com, a Samsung laptop | $64 (at 2%) | $59 (at 7%) |
-| HP.com, a home laptop | $57 (at 1%) | $28.62 (at 2.66%) |
-| Newegg | $57 (at 1%) | $52 (at 6%) |
-| Walmart | $0 (no cash back) | depends on the item (up to 18%) |
+| Lenovo.com | $64 (at 2%) | $44 (9% on $120, then 4%) |
+| Samsung.com, a Samsung laptop | $64 (at 2%) | $30 (7% on $120, then 2%) |
+| Staples, tech | $64 (at 2%) | $44 (9% on $120, then 4%) |
+| HP.com, a home laptop | $57 (at 1%) | $28.69 (at 2.67%) |
+| Newegg | $57 (at 1%) | $23 (6% on $120, then 1%) |
+| Walmart | $0 (no cash back) | depends on the item (up to 12%) |
 | Best Buy, a select ASUS Snapdragon laptop* | $120 (at 10%) | $150 (at 20%) |
 | Best Buy, a select Lenovo laptop* | $85 (at 5%) | $0 (no cash back) |
 | Best Buy, a Dell or Alienware gaming laptop* | $64 (at 2%) | $0 (no cash back) |
@@ -28,7 +28,7 @@ This page is information, not financial advice. Rates change daily, so check eac
 | Best Buy, a Dell laptop* | $57 (at 1%) | $24 (at 2%) |
 | Best Buy, an Acer laptop* | $57 (at 1%) | $0 (no cash back) |
 
-The $700 is an example. "A new member gets" is the cash back on that price plus the sign-up bonus of somebody who joins through a member's link: $50 on Rakuten, where one order of $50 or more that earns cash back is enough, and $10 on BeFrugal once $10 of cash back is earned. Already a member? Take the bonus off. An order earns on one site only, the one you opened the store from. BeFrugal's figure is its headline for the store or, at Best Buy and HP, its line for the item, and its list of what earns nothing was read for Best Buy only.
+The $700 is an example. "A new member gets" is the cash back on that price plus the sign-up bonus of somebody who joins through a member's link: $50 on Rakuten, where one order of $50 or more that earns cash back is enough, and $10 on BeFrugal once $10 of cash back is earned. Already a member? Take the bonus off, and at BeFrugal count the lower of its two rates on the whole order. An order earns on one site only, the one you opened the store from. BeFrugal's figure is for a first order: its new-member rate on so much of the order as its terms allow, its standard rate on the rest (at Best Buy and HP its line for the item). Its list of what earns nothing was read for Best Buy only.
 
 \* Not confirmed: both sites also name laptops in general among the items that earn nothing at Best Buy, and which rule wins is not known until the cash back posts. If the exclusion wins, the laptop earns $0 and does not bring the bonus either, so any figure in these rows could be $0. More on that in [what each site pays at Best Buy](/which-cash-back-site-pays-the-most-at-best-buy/), and on the bonus in [what counts toward the Rakuten bonus](/rakuten-bonus-qualifying-purchase-what-counts/).
 

@@ -5,7 +5,7 @@ Rate read from Rakuten: 2026-12-23
 Facts checked: 2026-12-17
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On December 23, 2026, Rakuten's page for Bloomingdale's showed 2% cash back (2 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the lowest of our 30 daily readings since Nov 24). BeFrugal's page for Bloomingdale's showed 7% cash back the same morning.
+On December 23, 2026, Rakuten's page for Bloomingdale's showed 2% cash back (2 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the lowest of our 30 daily readings since Nov 24). BeFrugal's page for Bloomingdale's showed 7% cash back the same morning, for up to $120 of a new member's first order, then 2%.
 
 Yes. On Thursday, December 17, 2026, Rakuten's Bloomingdale's page showed 2% cash back, down from 10% on December 16. On Monday, December 14, 2026, Rakuten's Bloomingdale's page showed 10% cash back, the same as December 13, after 2% on December 12, up to 10% on December 11 and 2% on December 9 and 10. Yes, Rakuten pays at Bloomingdale's: gift cards, phone orders, orders placed through a style advisor or customer service, and orders with five or more of the same item earn nothing.
 

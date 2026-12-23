@@ -5,7 +5,7 @@ Rate read from Rakuten: 2026-12-23
 Facts checked: 2026-12-23
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On December 23, 2026, Rakuten's page for Macy's showed 7% cash back (7 Membership Rewards points per dollar if your Rakuten account is set to Amex points; our 30 daily readings since Nov 24 range from 4% to 15%). BeFrugal's page for Macy's showed 8% cash back the same morning.
+On December 23, 2026, Rakuten's page for Macy's showed 7% cash back (7 Membership Rewards points per dollar if your Rakuten account is set to Amex points; our 30 daily readings since Nov 24 range from 4% to 15%). BeFrugal's page for Macy's showed 8% cash back the same morning, for that day only and on up to $150 of an order; its standard rate is 5%.
 
 For December 26, 2026, Upgraded Points lists Macy's among 14 stores at 10% cash back on Rakuten; this site looked on December 23 and found no page of Rakuten's own about it.
 
@@ -13,7 +13,7 @@ Yes. On Wednesday, December 23, 2026, Rakuten's Macy's page showed 7% cash back,
 
 This page is information, not financial advice. Rates change daily, so check the store page on Rakuten on the day you buy. For this morning's headline rate here and at other stores, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
-**Read December 4, 2026:** Rakuten's Macy's page showed 6% on most categories, still marked "was 2%", with furniture, mattresses, electronics and marketplace items at 1.5% and the $10 in-store offer on $100 or more still listed through December 13. This site's morning readings since Cyber Monday: 15% (Nov 30), 10% (Dec 1), 6% (Dec 2), 6% (Dec 3), 6% (Dec 4). On a $200 order of clothing, 6% is $12.00, against $20.00 on December 1 and $4.00 at the usual 2%. The same morning BeFrugal read 7.5% for Macy's and Capital One Shopping up to 6%; see [which cash back site pays most at Macy's](/which-cash-back-site-pays-the-most-at-macys/). Today's rate at other department stores is on [Rakuten department stores cash back today](/rakuten-department-stores-cash-back-today/).
+**Read December 4, 2026:** Rakuten's Macy's page showed 6% on most categories, still marked "was 2%", with furniture, mattresses, electronics and marketplace items at 1.5% and the $10 in-store offer on $100 or more still listed through December 13. This site's morning readings since Cyber Monday: 15% (Nov 30), 10% (Dec 1), 6% (Dec 2), 6% (Dec 3), 6% (Dec 4). On a $200 order of clothing, 6% is $12.00, against $20.00 on December 1 and $4.00 at the usual 2%. The same morning BeFrugal's page showed 7.5% for Macy's and Capital One Shopping's up to 6%; see [which cash back site pays most at Macy's](/which-cash-back-site-pays-the-most-at-macys/). Today's rate at other department stores is on [Rakuten department stores cash back today](/rakuten-department-stores-cash-back-today/).
 
 ## The morning after Cyber Monday: 15% became 10%
 

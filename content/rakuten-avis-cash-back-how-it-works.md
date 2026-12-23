@@ -20,7 +20,7 @@ This page is information, not financial advice. Rates change daily, so check the
 | Nov 24 to Dec 3 (11 readings) | 2.5% every day, including Black Friday and Cyber Monday |
 | Dec 4 | 5%, "was 2.5%" |
 
-On December 4 every Avis deal on Rakuten's page showed 5%, including a code for 25% off at more locations and the pay-now price guarantee of up to 35% off. Budget, which belongs to the same company, rose from 2.5% to 5% the same morning; see [Rakuten Budget cash back](/rakuten-budget-cash-back-how-it-works/). The exclusions and the six-week posting line read the same as on November 25. On a $450 one-week base rental, 5% is $22.50, against $11.25 at 2.5%. The page did not say when 5% ends; the next morning shows on [rate changes today](/rakuten-cash-back-rate-changes-today/). On the same morning BeFrugal read 7% for Avis and Capital One Shopping 2%; see [which cash back site pays most at Avis](/which-cash-back-site-pays-most-at-avis/).
+On December 4 every Avis deal on Rakuten's page showed 5%, including a code for 25% off at more locations and the pay-now price guarantee of up to 35% off. Budget, which belongs to the same company, rose from 2.5% to 5% the same morning; see [Rakuten Budget cash back](/rakuten-budget-cash-back-how-it-works/). The exclusions and the six-week posting line read the same as on November 25. On a $450 one-week base rental, 5% is $22.50, against $11.25 at 2.5%. The page did not say when 5% ends; the next morning shows on [rate changes today](/rakuten-cash-back-rate-changes-today/). On the same morning BeFrugal paid 2% for Avis (7% on up to $120 of a new member's first order) and Capital One Shopping 2%; see [which cash back site pays most at Avis](/which-cash-back-site-pays-most-at-avis/).
 
 ### Read November 25, 2026
 

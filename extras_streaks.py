@@ -322,16 +322,18 @@ def beats_facts(b):
     lead = sorted((r for r in rkw if r[1] != "None" and r[2] != "None" and b._pct(r[1]) is not None and b._pct(r[2]) is not None),
                   key=lambda r: (-r[4], r[0].lower()))
     nobf = [r for r in rkw if r[2] == "None"]
-    s1 = (f"On {long}, Rakuten showed a higher rate than BeFrugal at {len(rkw)} of the {n} stores this site reads on both; "
+    s1 = (f"On {long}, Rakuten paid a higher rate than BeFrugal at {len(rkw)} of the {n} stores this site reads on both; "
           f"BeFrugal was higher at {len(bfw)} and {len(ties)} {'was' if len(ties) == 1 else 'were'} equal.")
     if skipped:
-        s1 += (f" The other {len(skipped)} showed a dollar amount on one of the two sites and "
+        s1 += (f" The other {len(skipped)} showed a dollar amount on one site or both and "
                f"{'was' if len(skipped) == 1 else 'were'} not compared.")
     s2 = (f"At {len(lead)} of those {len(rkw)}, both sites showed a percentage, and they are listed below by the size of "
           f"Rakuten's lead; at the other {len(nobf)}, BeFrugal's page showed no cash back."
           if nobf else f"All {len(lead)} are listed below by the size of Rakuten's lead." if lead else "")
-    desc = (f"Read {long}: Rakuten's headline rate was higher than BeFrugal's at {len(rkw)} of {n} stores read on both; "
+    desc = (f"Read {long}: Rakuten's rate was higher than BeFrugal's for every order at {len(rkw)} of {n} stores read on both; "
             f"BeFrugal higher at {len(bfw)}, {len(ties)} equal.")
+    first = b.first_order_facts(day, rows)   # owner 2026-12-23: BeFrugal's pages mostly show what a new member's first order earns
+    s2 += (f" BeFrugal is counted at the rate every order earns; at {first['n']} of the {n} stores its page shows more, for a new member's first order only." if first else "")
     return {"day": day, "long": long, "n": n, "rkw": rkw, "bfw": bfw, "ties": ties, "skipped": skipped, "lead": lead,
             "nobf": nobf, "s1": s1, "s2": s2, "desc": desc}
 
@@ -346,16 +348,16 @@ def beats_faq(b, f):
     a1 = f["s1"] + (" " + f["s2"] if f["s2"] else "") + ' Many of these are "up to" rates, which apply to some items only.'
     if lead:
         a2 = (f"On {long}, among stores where both sites showed a percentage, Rakuten's lead was largest at "
-              f"{_listing(pair(r) for r in lead[:3])}. The lead is between the two headline figures, not between what a given item earns.")
+              f"{_listing(pair(r) for r in lead[:3])}. The lead is between the two sites' rates for every order, not between what a given item earns.")
     else:
         a2 = f"On {long}, no store read on both sites showed a percentage on each with Rakuten's the higher number."
     upto = sum(1 for r in lead if r[1].startswith("Up to"))
-    a3 = ("No. It means Rakuten's headline figure was the higher of the two that morning. "
+    a3 = ("No. It means Rakuten's rate was the higher of the two that morning. "
           + (f"Of the {len(lead)} stores in the table, Rakuten's rate was stated with \"up to\" at {upto}, so the top rate applies "
              f"to some items only. " if lead else "")
           + "Each site's own page for the store states its rate for each category and its conditions.")
     return [(BEATS_Q, a1), ("Where is Rakuten's lead over BeFrugal largest today?", a2),
-            ("Does a higher headline rate on Rakuten mean more cash back on my order?", a3)]
+            ("Does a higher rate on Rakuten mean more cash back on my order?", a3)]
 
 
 def _beats_page(b, f):
@@ -393,7 +395,7 @@ def _beats_page(b, f):
     body = f"""
 {disclosure}
 <div class="answer"><p>{e(f["s1"])}{" " + e(f["s2"]) if f["s2"] else ""}</p></div>
-<p>This page is information, not financial advice. It sets two headline rates side by side, each read once that morning from the store's public page on rakuten.com and on befrugal.com, and says nothing about which site tracks purchases more reliably or pays sooner. A rate can change within a day, and the rate each site shows when you activate is the one that counts. {e(skip)}</p>
+<p>This page is information, not financial advice. It sets two rates side by side, each read once that morning on rakuten.com and on befrugal.com, and says nothing about which site tracks purchases more reliably or pays sooner. A rate can change within a day, and the rate each site shows when you activate is the one that counts. {e(skip)}</p>
 <h2>{e(h2)}</h2>
 <p>{e(lead_p)}</p>
 <p class="fine tablenote">The rates in this table are plain text, not links.</p>

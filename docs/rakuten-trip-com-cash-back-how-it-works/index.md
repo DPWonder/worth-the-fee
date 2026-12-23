@@ -4,7 +4,7 @@ Source: https://itsworththefee.com/rakuten-trip-com-cash-back-how-it-works/
 Rates read: 2026-12-23
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On December 23, 2026, Rakuten's page for Trip.com showed up to 5% cash back. Rakuten's terms on that page, read December 23, 2026, say domestic flights, taxes, oil fees and gift cards (bought or used to pay) earn nothing, and a coupon code not listed on Rakuten voids the cash back. It showed the same headline rate on all 22 days we read it since Dec 2. BeFrugal's page for Trip.com showed up to 12% cash back the same morning.
+On December 23, 2026, Rakuten's page for Trip.com showed up to 5% cash back. Rakuten's terms on that page, read December 23, 2026, say domestic flights, taxes, oil fees and gift cards (bought or used to pay) earn nothing, and a coupon code not listed on Rakuten voids the cash back. It showed the same headline rate on all 22 days we read it since Dec 2. BeFrugal's page for Trip.com showed up to 12% cash back the same morning, for a new member's first order, then up to 7%.
 
 ## What earns the top Rakuten rate at Trip.com?
 
@@ -62,7 +62,7 @@ Read 2026-12-23.
 ## Quick answers
 
 **What is the Rakuten cash back rate at Trip.com today?**
-On December 23, 2026, Rakuten's page for Trip.com showed up to 5% cash back. Rakuten's terms on that page, read December 23, 2026, say domestic flights, taxes, oil fees and gift cards (bought or used to pay) earn nothing, and a coupon code not listed on Rakuten voids the cash back. It showed the same headline rate on all 22 days we read it since Dec 2. BeFrugal's page for Trip.com showed up to 12% cash back the same morning.
+On December 23, 2026, Rakuten's page for Trip.com showed up to 5% cash back. Rakuten's terms on that page, read December 23, 2026, say domestic flights, taxes, oil fees and gift cards (bought or used to pay) earn nothing, and a coupon code not listed on Rakuten voids the cash back. It showed the same headline rate on all 22 days we read it since Dec 2. BeFrugal's page for Trip.com showed up to 12% cash back the same morning, for a new member's first order, then up to 7%.
 
 **What is the highest Rakuten rate Trip.com has shown?**
 Every one of our 22 daily readings since December 2, 2026 showed up to 5% cash back, so there is no higher or lower reading to compare.

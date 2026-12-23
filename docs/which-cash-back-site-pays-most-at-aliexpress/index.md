@@ -4,12 +4,12 @@ Source: https://itsworththefee.com/which-cash-back-site-pays-most-at-aliexpress/
 Rates read: 2026-12-23
 Publisher: Worth the Fee (independent; this page carries disclosed referral links)
 
-On December 23, 2026, of the two sites read that day, BeFrugal showed the higher headline rate at AliExpress, up to 11% against 4% on Rakuten. Capital One Shopping has not been read since December 14, 2026 and is not ranked.
+On December 23, 2026, of the two sites read that day, BeFrugal had the higher rate at AliExpress, up to 6% against 4% on Rakuten. BeFrugal's page shows up to 11%: for a new member's first order, then up to 6%. Capital One Shopping has not been read since December 14, 2026 and is not ranked.
 
 | Site | AliExpress, 2026-12-23 |
 |---|---|
 | Rakuten | 4% |
-| BeFrugal | Up to 11% |
+| BeFrugal | Up to 6% |
 | Capital One Shopping | Not read since December 14, 2026 |
 
 This site stopped reading Capital One Shopping's pages on December 15, 2026; its last readings are at https://itsworththefee.com/data/capital-one-shopping-rates.csv.
@@ -18,7 +18,7 @@ This page is information, not financial advice.
 
 ## Which cash back site pays the most at AliExpress today?
 
-On December 23, 2026, of the two sites read that day, BeFrugal showed the higher headline rate at AliExpress, up to 11% against 4% on Rakuten. Capital One Shopping has not been read since December 14, 2026 and is not ranked.
+On December 23, 2026, of the two sites read that day, BeFrugal had the higher rate at AliExpress, up to 6% against 4% on Rakuten. BeFrugal's page shows up to 11%: for a new member's first order, then up to 6%. Capital One Shopping has not been read since December 14, 2026 and is not ranked.
 
 ## Do the three sites pay in the same form?
 
@@ -26,5 +26,5 @@ Rakuten pays cash back by check or PayPal, or as Amex or Bilt points. BeFrugal p
 
 ## Is the AliExpress rate the same on every item?
 
-Each site states its own exclusions on its AliExpress page, and a rate can change within a day. These are the headline rates read once on December 23, 2026; the rate a site shows when you activate is the one that counts.
+Each site states its own exclusions on its AliExpress page, and a rate can change within a day. These are the rates read once on December 23, 2026; the rate a site shows when you activate is the one that counts. BeFrugal's page shows up to 11%: for a new member's first order, then up to 6%.
 

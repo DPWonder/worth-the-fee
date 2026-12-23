@@ -36,18 +36,11 @@ The terms add three limits:
 
 The requirement is a cash back total, so the spending needed depends on the store's rate. BeFrugal's terms work out cash back on the net sale amount: the total adjusted for taxes, shipping and other fees, multiplied by the store's rate.
 
-The rates below are the headline rates on BeFrugal's public store pages, read at about 10:40 AM Pacific on December 1, 2026. The sums are this site's arithmetic.
+The table takes what a new member's first order earns, on so much of it as BeFrugal's terms allow, and the standard rate for everything after that, as read on {{bf:day}}. The sums are this site's arithmetic.
 
-| Store | Rate read December 1 | Spend to earn $10 | Spend to earn $20 |
-|---|---|---|---|
-| Nike | 10% | $100 | $200 |
-| Old Navy | 9% | About $111 | About $222 |
-| Sephora | 7.5% | About $133 | About $267 |
-| Ulta | 7% | About $143 | About $286 |
-| Kohl's | 5% | $200 | $400 |
-| Target | 0.1% | $10,000 | $20,000 |
+{{bfspend:Nike|Old Navy|Walgreens|Kohl's|Ulta}}
 
-Rates change daily. A store shown as "up to" a rate pays less in some categories: on the same morning Home Depot showed up to 10.1%, with 10.1% on home decor categories and 1.26% on appliances, tools and building materials. How BeFrugal's rates compared with Rakuten's that morning is on [BeFrugal vs Rakuten](/befrugal-vs-rakuten/).
+Rates change daily. A store shown as "up to" a rate pays less in some categories: on December 23, 2026 Home Depot showed up to 10.1%, with 10.1% on home decor categories and 1.26% on appliances, tools and building materials, for that day only. How BeFrugal's rates compare with Rakuten's is on [BeFrugal vs Rakuten](/befrugal-vs-rakuten/).
 
 ## What does not count
 
@@ -79,7 +72,7 @@ BeFrugal's terms say the bonus becomes payable within 30 to 90 days after the pu
 
 BeFrugal's Cash Back FAQ, read December 1, 2026, names another coupon or cash back extension or an ad blocker left on, third-party cookies turned off, Safari on an iPhone handing the visit to the store's app, items in the cart before the click, and contacting the store to change the order. A missing-cash-back inquiry must be sent within 60 days of the purchase.
 
-Is BeFrugal legit? Yes: the BBB rates it A and has accredited it since 2011 (read December 22, 2026), and on {{bf:day}} its rate was higher than Rakuten's at {{bf:higher}} of the {{bf:both}} stores this site reads on both. The reviews, complaints and payout rules are on [is BeFrugal legit](/is-befrugal-legit/).
+Is BeFrugal legit? Yes: the BBB rates it A and has accredited it since 2011 (read December 22, 2026), and on {{bf:day}} its rate for every order was higher than Rakuten's at {{bf:higher}} of the {{bf:both}} stores this site reads on both. The reviews, complaints and payout rules are on [is BeFrugal legit](/is-befrugal-legit/).
 
 ## How it compares with Rakuten's bonus
 
@@ -89,7 +82,7 @@ Rakuten's referral offer, read December 21, 2026, is $50 after qualifying purcha
 
 - Anyone who already has a BeFrugal account. The terms say existing members are not eligible as new referrals.
 - Anyone whose planned shopping is mainly at the excluded services, such as grocery delivery or a phone plan.
-- Anyone who would spend $100 to $400 on things they do not need in order to collect $10.
+- Anyone who would spend $100 or more on things they do not need in order to collect $10.
 
 The same question for a receipt app, read December 5, 2026: [does Fetch have a sign-up bonus](/does-fetch-have-a-sign-up-bonus/).
 

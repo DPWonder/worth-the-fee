@@ -10,7 +10,7 @@ Every order has to start on Rakuten's site, in its app or with its browser exten
 
 Upgraded Points' article also named two earlier days, and this site's early readings show how they went: on December 14 at about 2:30 AM Pacific, all of the 10 stores it named that this site reads showed 10% or more, 7 of them raised since the morning before; on December 10 at about 2:30 AM Pacific, 5 of the 15 stores it named that this site reads showed 10% or more, 1 of them raised since the morning before. So a one-day rate can start later in the day than that, or not come at every store: look at the store's page on Rakuten right before you order.
 
-BeFrugal, another cash back site, already showed 13% at Under Armour and 11% at Fenty Beauty on December 23, 2026: there nobody has to wait for Rakuten's 10%. Macy's own after-Christmas sale [usually starts online on Christmas Day](https://thekrazycouponlady.com/tips/money/holiday-clearance-schedules), a day before the reported rate: an order on December 25 would miss it.
+ Macy's own after-Christmas sale [usually starts online on Christmas Day](https://thekrazycouponlady.com/tips/money/holiday-clearance-schedules), a day before the reported rate: an order on December 25 would miss it.
 
 This page is information, not financial advice.
 
@@ -19,17 +19,17 @@ This page is information, not financial advice.
 | Store | Rakuten, December 23 | BeFrugal, December 23 |
 |---|---|---|
 | Birkenstock | 2% | not read |
-| [Carter's](/rakuten-carters-cash-back-how-it-works/) | 2% | 7% |
-| Fenty Beauty | 2% | 11% |
+| [Carter's](/rakuten-carters-cash-back-how-it-works/) | 2% | 2% |
+| Fenty Beauty | 2% | 6% |
 | Kendra Scott | 2% | no cash back |
 | Pandora | 2% | no cash back |
-| [Tory Burch](/rakuten-tory-burch-cash-back-how-it-works/) | 2% | 6% |
-| [Under Armour](/rakuten-under-armour-cash-back-how-it-works/) | 2% | 13% |
-| [Dermstore](/rakuten-dermstore-cash-back-how-it-works/) | 3% | Up to 9% |
-| [Hotels.com](/rakuten-hotels-com-cash-back-how-it-works/) | Up to 3% | Up to 9% |
-| [Hydro Flask](/rakuten-hydro-flask-cash-back-how-it-works/) | 3% | 7% |
+| [Tory Burch](/rakuten-tory-burch-cash-back-how-it-works/) | 2% | 1% |
+| [Under Armour](/rakuten-under-armour-cash-back-how-it-works/) | 2% | 8% |
+| [Dermstore](/rakuten-dermstore-cash-back-how-it-works/) | 3% | Up to 4% |
+| [Hotels.com](/rakuten-hotels-com-cash-back-how-it-works/) | Up to 3% | Up to 4% |
+| [Hydro Flask](/rakuten-hydro-flask-cash-back-how-it-works/) | 3% | 2% |
 | [Adidas](/rakuten-adidas-cash-back-how-it-works/) | Up to 4% | 4% |
-| [NARS](/rakuten-nars-cash-back-how-it-works/) | 6% | 6% |
+| [NARS](/rakuten-nars-cash-back-how-it-works/) | 6% | 1% |
 | [Macy's](/rakuten-macys-cash-back-how-it-works/) | 7% | 8% |
 | NEST New York | not read | not read |
 
@@ -56,17 +56,17 @@ Not at Birkenstock, Carter's, Hotels.com and Pandora: their terms give nothing o
 
 The dates are the ones The Krazy Coupon Lady expects from last season ([its schedule](https://thekrazycouponlady.com/tips/money/holiday-clearance-schedules), updated December 23, 2026); the rates are of December 23, 2026.
 
-| Store and sale | Rakuten | BeFrugal |
+| Store and sale | Rakuten | BeFrugal, standard rate |
 |---|---|---|
-| Kohl's: 30% to 70% off from December 26 | 2% | 7% |
-| Target: holiday items 50% off from December 26 | 1% | 0.1% |
-| Walmart: 50% off from December 26, 75% from December 29 | None | Up to 18% |
-| Walgreens: 50% off from December 26 | 2% | 9% |
-| CVS: 50% off, starting between December 26 and 29 | 3% | 15% |
-| Lowe's: up to 75% off already | 1% | Up to 7% |
-| Home Depot: 50% to 75% off from December 26 | None | Up to 10.1% |
-| Hobby Lobby: 80% off about December 30, 90% on January 2 | 2% | 7% |
-| Yankee Candle: semi-annual sale from about December 26 | None | 6% |
+| Kohl's: 30% to 70% off from December 26 | 2% | 2% |
+| Target: holiday items 50% off from December 26 | 1% | 0.01% |
+| Walmart: 50% off from December 26, 75% from December 29 | None | Up to 12% |
+| Walgreens: 50% off from December 26 | 2% | 4% |
+| CVS: 50% off, starting between December 26 and 29 | 3% | 6% |
+| Lowe's: up to 75% off already | 1% | Up to 2% |
+| Home Depot: 50% to 75% off from December 26 | None | Up to 8% |
+| Hobby Lobby: 80% off about December 30, 90% on January 2 | 2% | 2% |
+| Yankee Candle: semi-annual sale from about December 26 | None | 1% |
 | Bath & Body Works: semi-annual sale from December 26 | None | None |
 
 "None" means the site showed no cash back at that store. The same schedule says holiday clearance is largely on the shelves. Online cash back needs an order on the store's website; what is bought in the store counts only with one of Rakuten's separate [in-store offers](/rakuten-in-store-cash-back-how-it-works/). The lowest prices are expected in the first week of January, with the least left to choose from. Three catches:

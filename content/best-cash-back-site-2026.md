@@ -1,32 +1,33 @@
 ---
 title: Which cash back site is best? Counted at 100 stores, December 2026
 slug: best-cash-back-site-2026
-description: Read December 4, 2026 at 100 stores: BeFrugal's rate was highest at 66, Rakuten's at 18, Capital One Shopping's at 7. It depends on the store.
+description: Read December 12, 2026 at 100 stores: Rakuten's rate was highest at 39, BeFrugal's at 35, Capital One Shopping's at 10. It depends on the store.
 topic: more
 cta: rakuten, befrugal, capitaloneshopping
-checked: 2026-12-04
+checked: 2026-12-23
 ---
 
-Of 100 stores read on December 4, 2026, BeFrugal showed the highest headline cash back rate at 66, Rakuten at 18 and Capital One Shopping at 7; BeFrugal and Rakuten tied at 2, and 7 could not be ranked. So no one site paid the most everywhere: the answer depends on the store, and on whether you want cash, points or gift cards.
+Of 100 stores read on December 12, 2026, Rakuten had the highest cash back rate at 39, BeFrugal at 35 and Capital One Shopping at 10; at 9 two of them tied, and 7 could not be ranked. BeFrugal is counted at the rate every order earns: its pages show more, but mostly for a new member's first order. So no one site paid the most everywhere: the answer depends on the store, and on whether you want cash, points or gift cards.
 
 This page is information, not financial advice. The buttons on this page are this site's own referral links; what each pays the person who runs this site is stated beside the button. What a Capital One Shopping referral link gave a new user when this site read it (the offer terms on December 21, 2026: $80 in Shopping Rewards after installing the extension within 7 days and spending at least $10 within 30 days of installing it), with the steps to get it, is on [Capital One Shopping referral link, December 2026](/capital-one-shopping-referral-link-december-2026/).
 
 Three sites side by side, with a count of who paid most: [Rakuten vs TopCashback vs Capital One Shopping](/rakuten-vs-topcashback-vs-capital-one-shopping/).
 
-## The count for December 4, 2026
+## The count for December 12, 2026
 
-Headline rates on each store's public page, read signed out that morning. Only percentages are ranked; an "up to" figure is ranked on its top number, and a dollar amount is listed but not ranked.
+Rates read signed out that morning on each store's public pages. Only percentages are ranked; an "up to" figure is ranked on its top number, and a dollar amount is listed but not ranked. BeFrugal's rate is the one every order earned, worked out from its page and from the terms behind it as read on December 23. At five stores, Macy's and Home Depot among them, its rate can hold for one day only; there it is that day's.
 
-| Result on December 4 | Stores out of 100 |
+| Result on December 12 | Stores out of 100 |
 |---|---|
-| BeFrugal's rate highest | 66 |
-| Rakuten's rate highest | 18 |
-| Capital One Shopping's rate highest | 7 |
-| BeFrugal and Rakuten tied for highest | 2 |
+| Rakuten's rate highest | 39 |
+| BeFrugal's rate highest | 35 |
+| Capital One Shopping's rate highest | 10 |
+| Rakuten and BeFrugal tied for highest | 7 |
+| Rakuten and Capital One Shopping tied for highest | 2 |
 | No cash back on any of the three | 6 |
 | Dollar amounts only, not ranked (Verizon) | 1 |
 
-The six with no cash back on any of the three that morning were Bath & Body Works, Costco, Nordstrom, Pottery Barn, Wayfair and Williams Sonoma. The two ties were Adidas (4% on both) and e.l.f. Cosmetics (10% on both).
+It moves with sales. Of 99 stores read on December 4 it was 33 for Rakuten, 31 for BeFrugal and 15 for Capital One Shopping; of 99 on December 14, Rakuten's Green Monday, 54, 21 and 8.
 
 ## The middle rate on each site
 
@@ -34,27 +35,27 @@ The median is the middle rate among the stores where that site showed a percenta
 
 | Site | Stores showing a percentage | Median rate | Stores with "up to" | Stores with no cash back |
 |---|---|---|---|---|
-| BeFrugal | 83 | 9% | 22 | 14 |
-| Rakuten | 86 | 3% | 9 | 13 |
-| Capital One Shopping | 90 | 2% | 21 | 8 |
+| Rakuten | 86 | 4.5% | 7 | 13 |
+| BeFrugal | 83 | 4% | 13 | 14 |
+| Capital One Shopping | 90 | 2% | 19 | 8 |
 
-BeFrugal's median was the highest, but 22 of its figures were "up to" rates, which apply to the top category only, such as Walmart's up to 18%.
+Read December 12, 2026. A new member's first order at BeFrugal earned more: the figures on its pages had a median of 9%, usually on up to $120 of that order.
 
-## Popular stores on December 4
+## Popular stores on December 12
 
 | Store | Rakuten | BeFrugal | Capital One Shopping | Highest |
 |---|---|---|---|---|
-| Walmart | None | Up to 18% | 2% | BeFrugal |
+| Walmart | None | Up to 12% | 2% | BeFrugal |
 | Target | 1% | 0.1% | 0.5% | Rakuten |
-| Best Buy | Up to 6% | Up to 12% | 0.5% | BeFrugal |
-| Nike | 4% | 6% | 1% | BeFrugal |
+| Best Buy | Up to 7.5% | Up to 13% | 0.5% | BeFrugal |
+| Nike | 10% | 10% | 2% | Rakuten and BeFrugal |
 | Sephora | 2% | 5% | 2% | BeFrugal |
-| Macy's | 6% | 7.5% | Up to 6% | BeFrugal |
+| Macy's | 7% | 12% | Up to 5% | BeFrugal |
 | Home Depot | None | Up to 10.1% | 0.5% | BeFrugal |
-| PetSmart | 15% | 7% | 2% | Rakuten |
-| Under Armour | 10% | 16% | 25% | Capital One Shopping |
+| PetSmart | 6% | 2% | 2% | Rakuten |
+| Under Armour | 10% | 6% | 25% | Capital One Shopping |
 
-Capital One Shopping's 7 were AliExpress, DoorDash, eBay, Instacart, Lululemon, The North Face and Under Armour.
+Capital One Shopping's 10 were Chewy, DoorDash, e.l.f. Cosmetics, eBay, Hertz, Instacart, Lululemon, Neiman Marcus, Temu and Under Armour.
 
 Because the answer changes by store and by day, check the store's own page before an order: [Walmart](/which-cash-back-site-pays-most-at-walmart/), [Target](/which-cash-back-site-pays-most-at-target/), [Best Buy](/which-cash-back-site-pays-most-at-best-buy/), [Nike](/which-cash-back-site-pays-most-at-nike/), [Sephora](/which-cash-back-site-pays-most-at-sephora/) and [Macy's](/which-cash-back-site-pays-most-at-macys/). All 100 stores are on [which cash back site pays most today](/which-cash-back-site-pays-most-today/).
 
@@ -77,12 +78,12 @@ Read on each program's help pages on December 4, 2026; Capital One Shopping's mi
 
 ## What about TopCashback?
 
-TopCashback's rates were not read by this site on December 4, so it is not in the count and no claim is made here about its rates. It is free to join and, per its own pages read on December 1, 2026, pays on request to a bank account, Venmo or PayPal, or as a gift card. More on [Rakuten against TopCashback](/rakuten-vs-topcashback/) and [how TopCashback pays](/topcashback-how-to-cash-out-and-when/).
+TopCashback's rates are not part of these readings, so it is not in the count and no claim is made here about its rates. It is free to join and, per its own pages read on December 1, 2026, pays on request to a bank account, Venmo or PayPal, or as a gift card. More on [Rakuten against TopCashback](/rakuten-vs-topcashback/) and [how TopCashback pays](/topcashback-how-to-cash-out-and-when/).
 
 ## Who should skip which
 
 - Skip BeFrugal for an order if you want Amex or Bilt points; its payout list has no points option.
-- Skip Rakuten for a store where it shows no cash back, as at Walmart and Home Depot on December 4.
+- Skip Rakuten for a store where it shows no cash back, as at Walmart and Home Depot on December 12.
 - Skip Capital One Shopping if e-gift cards are no use to you.
 - Skip any "up to" rate as a reason to switch until you have read the category list for what you are buying.
 
@@ -90,18 +91,18 @@ You can hold all three accounts, but one order is tracked by only one site.
 
 ## Quick answers
 
-**Which cash back site paid the most on December 4, 2026?**
-BeFrugal's headline rate was highest at 66 of 100 stores read, Rakuten's at 18 and Capital One Shopping's at 7, with 2 ties and 7 not ranked.
+**Which cash back site paid the most on December 12, 2026?**
+Rakuten's rate was highest at 39 of 100 stores read, BeFrugal's rate for every order at 35 and Capital One Shopping's at 10, with 9 ties and 7 not ranked.
 
 **What was the typical rate on each site?**
-The median among stores showing a percentage was 9% on BeFrugal, 3% on Rakuten and 2% on Capital One Shopping, with "up to" figures counted at their top number.
+On December 12, 2026 the median among stores showing a percentage was 4.5% on Rakuten, 4% on BeFrugal and 2% on Capital One Shopping, with "up to" figures counted at their top number.
 
 **Is the highest rate always the one to use?**
 No. Check the store's own page on the day, read any "up to" category list, and weigh how each site pays: cash or points at Rakuten, cash on request at BeFrugal, e-gift cards at Capital One Shopping.
 
 ## Sources
 
-- [Worth the Fee: store rates side by side on the cash back sites it reads (data file)](https://itsworththefee.com/data/which-cash-back-site-pays-most-today.json), refreshed every morning; this page used the file of December 4, 2026
+- [Worth the Fee: store rates side by side on the cash back sites it reads (data file)](https://itsworththefee.com/data/which-cash-back-site-pays-most-today.json), refreshed every morning; this page used the readings of December 4, 12 and 14, 2026
 - [Rakuten: When will I get paid?](https://www.rakuten.com/help/article/when-will-i-get-paid-360002117667)
 - [Rakuten: Refer-a-friend page and current offer terms](https://www.rakuten.com/referral)
 - [BeFrugal: Payouts FAQ](https://www.befrugal.com/help/payments/)

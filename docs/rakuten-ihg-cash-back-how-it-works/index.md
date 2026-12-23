@@ -5,7 +5,7 @@ Rate read from Rakuten: 2026-12-23
 Facts checked: 2026-12-16
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On December 23, 2026, Rakuten's page for IHG showed up to 5% cash back (up to 5 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the lowest of our 30 daily readings since Nov 24). BeFrugal's page for IHG showed up to 9% cash back the same morning.
+On December 23, 2026, Rakuten's page for IHG showed up to 5% cash back (up to 5 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the lowest of our 30 daily readings since Nov 24). BeFrugal's page for IHG showed up to 9% cash back the same morning, for a new member's first order, then up to 4%.
 
 Yes. On Wednesday, December 16, 2026, Rakuten's IHG Hotels & Resorts page showed up to 5% cash back, as on December 15, down from 10% on December 14. On Monday, December 14, 2026, Rakuten's IHG Hotels & Resorts page showed 10% cash back, up from 6% on December 8 to 13, after up to 5% on December 7. On November 25, 2026, it showed 9%, raised from a base of 3%, across 18 listed brands. Rooms paid for with points, corporate, group and friends-and-family rates earn nothing, and a change made to the reservation at the hotel voids the cash back.
 

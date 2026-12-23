@@ -4,7 +4,7 @@ Source: https://itsworththefee.com/rakuten-nars-cash-back-how-it-works/
 Rates read: 2026-12-23
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On December 23, 2026, Rakuten's page for NARS showed 6% cash back. In our 22 daily readings since Dec 2 it has ranged from 2% to 15% (the high last seen Dec 21). BeFrugal's page for NARS showed 6% cash back the same morning.
+On December 23, 2026, Rakuten's page for NARS showed 6% cash back. In our 22 daily readings since Dec 2 it has ranged from 2% to 15% (the high last seen Dec 21). BeFrugal's page for NARS showed 6% cash back the same morning, for up to $120 of a new member's first order, then 1%.
 
 For December 26, 2026, Upgraded Points lists NARS among 14 stores at 10% cash back on Rakuten; this site looked on December 23 and found no page of Rakuten's own about it.
 
@@ -42,7 +42,7 @@ For December 26, 2026, Upgraded Points lists NARS among 14 stores at 10% cash ba
 ## Quick answers
 
 **What is the Rakuten cash back rate at NARS today?**
-On December 23, 2026, Rakuten's page for NARS showed 6% cash back. In our 22 daily readings since Dec 2 it has ranged from 2% to 15% (the high last seen Dec 21). BeFrugal's page for NARS showed 6% cash back the same morning.
+On December 23, 2026, Rakuten's page for NARS showed 6% cash back. In our 22 daily readings since Dec 2 it has ranged from 2% to 15% (the high last seen Dec 21). BeFrugal's page for NARS showed 6% cash back the same morning, for up to $120 of a new member's first order, then 1%.
 
 **What is the highest Rakuten rate NARS has shown?**
 The highest of our 22 daily readings since December 2, 2026 is 15% cash back, last seen December 21, 2026. The lowest is 2% cash back, last seen December 13, 2026.

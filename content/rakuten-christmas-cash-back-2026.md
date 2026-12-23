@@ -44,18 +44,18 @@ Not at Birkenstock, Carter's, Hotels.com and Pandora: their terms give nothing o
 
 The dates are the ones The Krazy Coupon Lady expects from last season ([its schedule](https://thekrazycouponlady.com/tips/money/holiday-clearance-schedules), updated December 23, 2026); the rates are of {{rates_read}}.
 
-| Store and sale | Rakuten | BeFrugal |
+| Store and sale | Rakuten | BeFrugal, standard rate |
 |---|---|---|
-| Kohl's: 30% to 70% off from December 26 | {{rkrate:Kohl's}} | {{bfrate:Kohl's}} |
-| Target: holiday items 50% off from December 26 | {{rkrate:Target}} | {{bfrate:Target}} |
-| Walmart: 50% off from December 26, 75% from December 29 | {{rkrate:Walmart}} | {{bfrate:Walmart}} |
-| Walgreens: 50% off from December 26 | {{rkrate:Walgreens}} | {{bfrate:Walgreens}} |
-| CVS: 50% off, starting between December 26 and 29 | {{rkrate:CVS}} | {{bfrate:CVS}} |
-| Lowe's: up to 75% off already | {{rkrate:Lowe's}} | {{bfrate:Lowe's}} |
-| Home Depot: 50% to 75% off from December 26 | {{rkrate:Home Depot}} | {{bfrate:Home Depot}} |
-| Hobby Lobby: 80% off about December 30, 90% on January 2 | {{rkrate:Hobby Lobby}} | {{bfrate:Hobby Lobby}} |
-| Yankee Candle: semi-annual sale from about December 26 | {{rkrate:Yankee Candle}} | {{bfrate:Yankee Candle}} |
-| Bath & Body Works: semi-annual sale from December 26 | {{rkrate:Bath & Body Works}} | {{bfrate:Bath & Body Works}} |
+| Kohl's: 30% to 70% off from December 26 | {{rkrate:Kohl's}} | {{bfstd:Kohl's}} |
+| Target: holiday items 50% off from December 26 | {{rkrate:Target}} | {{bfstd:Target}} |
+| Walmart: 50% off from December 26, 75% from December 29 | {{rkrate:Walmart}} | {{bfstd:Walmart}} |
+| Walgreens: 50% off from December 26 | {{rkrate:Walgreens}} | {{bfstd:Walgreens}} |
+| CVS: 50% off, starting between December 26 and 29 | {{rkrate:CVS}} | {{bfstd:CVS}} |
+| Lowe's: up to 75% off already | {{rkrate:Lowe's}} | {{bfstd:Lowe's}} |
+| Home Depot: 50% to 75% off from December 26 | {{rkrate:Home Depot}} | {{bfstd:Home Depot}} |
+| Hobby Lobby: 80% off about December 30, 90% on January 2 | {{rkrate:Hobby Lobby}} | {{bfstd:Hobby Lobby}} |
+| Yankee Candle: semi-annual sale from about December 26 | {{rkrate:Yankee Candle}} | {{bfstd:Yankee Candle}} |
+| Bath & Body Works: semi-annual sale from December 26 | {{rkrate:Bath & Body Works}} | {{bfstd:Bath & Body Works}} |
 
 "None" means the site showed no cash back at that store. The same schedule says holiday clearance is largely on the shelves. Online cash back needs an order on the store's website; what is bought in the store counts only with one of Rakuten's separate [in-store offers](/rakuten-in-store-cash-back-how-it-works/). The lowest prices are expected in the first week of January, with the least left to choose from. Three catches:
 

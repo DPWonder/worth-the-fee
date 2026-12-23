@@ -171,15 +171,14 @@ Somebody who joins through a member's link gets one bonus at each site: at Rakut
 
 | At the rates of December 23 | A new Rakuten member gets | A new BeFrugal member gets |
 |---|---|---|
-| 1-800 Contacts, contact lenses | $58 (at 4%) | depends on the item (up to 11%) |
-| LensCrafters | $58 (at 4%) | depends on the item (up to 13%) |
-| CVS | $56 (at 3%) | $40 (at 15%) |
-| GlassesUSA | $55 (at 2.5%) | $25 (at 7.5%) |
-| Sephora | $54 (at 2%) | $20 (at 5%) |
-| Walgreens | $54 (at 2%) | $28 (at 9%) |
-| Warby Parker | $54 (at 2%) | $24 (at 7%) |
+| 1-800 Contacts, contact lenses | $58 (at 4%) | $2 (at 1%) |
+| LensCrafters | $58 (at 4%) | depends on the item (up to 8%) |
+| CVS | $56 (at 3%) | $35.50 (15% on $150, then 6%) |
+| GlassesUSA | $55 (at 2.5%) | $21 (7.5% on $120, then 2.5%) |
+| Sephora | $54 (at 2%) | $9.50 (5% on $150, then 4%) |
+| Walgreens | $54 (at 2%) | $24 (9% on $120, then 4%) |
+| Warby Parker | $54 (at 2%) | $20 (7% on $120, then 2%) |
 | Zenni | $54 (at 2%) | not known |
-| EyeBuyDirect | depends on the item (up to 5%) | depends on the item (up to 17%) |
 
 Prescriptions earn nothing at CVS and Walgreens through Rakuten, nor do COVID-19 tests at CVS. Whether an order paid with an FSA card counts toward a bonus is not confirmed. What counts at Rakuten is laid out in [what a qualifying purchase is](/rakuten-bonus-qualifying-purchase-what-counts/).
 

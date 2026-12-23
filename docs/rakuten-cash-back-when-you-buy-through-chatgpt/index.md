@@ -38,18 +38,18 @@ The third step is the one that is easy to miss. The link in the chat leads back 
 
 In its March 24 announcement OpenAI named seven stores that feed their products into ChatGPT, and Walmart, which has an app of its own there. These are the rates at those eight on the morning of December 23, 2026, for an order that starts at the cash back site. On $100, each percent is a dollar.
 
-| Store | Rakuten | BeFrugal |
+| Store | Rakuten | BeFrugal, every order |
 |---|---|---|
 | Best Buy | Up to 10% | Up to 20% |
 | Home Depot | None | Up to 10.1% |
-| Lowe's | 1% | Up to 7% |
+| Lowe's | 1% | Up to 2% |
 | Nordstrom | None | None |
 | Sephora | 2% | 5% |
 | Target | 1% | 0.1% |
-| Walmart | None | Up to 18% |
+| Walmart | None | Up to 12% |
 | Wayfair | None | None |
 
-"Up to" is the top rate, on some items only, and every rate leaves items out. On December 22, 2026, Best Buy's 9% at Rakuten was for HP printers only. Apple products and game consoles earn nothing there on either site (Rakuten's terms read December 2, 2026): [Best Buy by item](/which-cash-back-site-pays-the-most-at-best-buy/).
+"Up to" is the top rate, on some items only, and every rate leaves items out. At Home Depot, Sephora and Target BeFrugal's rate was for that day only; its standard rates there are up to 8%, 4% and 0.01%. On December 22, 2026, Best Buy's 9% at Rakuten was for HP printers only. Apple products and game consoles earn nothing there on either site (Rakuten's terms read December 2, 2026): [Best Buy by item](/which-cash-back-site-pays-the-most-at-best-buy/).
 
 BeFrugal needs the same kind of start, a click on its own site, app or extension. Use one of the two for an order, never both: Rakuten says a second rewards site can void its cash back. At a low rate the gain is small, and a better price at another store can beat it. More stores: [Rakuten rates today](/rakuten-cash-back-rates-today-by-store/) and [which site pays most today](/which-cash-back-site-pays-most-today/).
 

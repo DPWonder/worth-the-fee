@@ -73,9 +73,9 @@ The listing on December 5 said cash back "will be automatically added to your Ra
 
 ## How Aerie compared with another cash back site
 
-This site also reads BeFrugal each morning. Its headline rate at Aerie moved more than Rakuten's over the same days.
+This site also reads BeFrugal each morning. From December 3 on, the 6% on its Aerie page was for a new member's first order, on up to $120 of it; other orders earned 1%, by its terms read December 23, 2026.
 
-| Date read | Rakuten at Aerie | BeFrugal at Aerie |
+| Date read | Rakuten at Aerie | BeFrugal's page for Aerie |
 |---|---|---|
 | December 1, 2026 | Not read | 2.5% |
 | December 2, 2026 | 2% | 1.11% |

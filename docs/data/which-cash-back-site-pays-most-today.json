@@ -5,21 +5,26 @@
  "license": "CC BY 4.0",
  "credit": "Source: Worth the Fee (itsworththefee.com)",
  "read_on": "2026-12-23",
- "note": "Headline rates as shown on each site that morning. Only percentages are ranked; a dollar amount is listed, not ranked. Capital One Shopping pays Shopping Rewards, not cash. This site stopped reading Capital One Shopping's pages on December 15, 2026; its last readings are at https://itsworththefee.com/data/capital-one-shopping-rates.csv.",
+ "note": "Rates read on each site that morning. BeFrugal's is the rate every order earned that day; its pages mostly show a higher one for a new member's first order: befrugal_first_order has it, with the dollars of the order it holds for. Only percentages are ranked; a dollar amount is listed, not ranked. Capital One Shopping pays Shopping Rewards, not cash. This site stopped reading Capital One Shopping's pages on December 15, 2026; its last readings are at https://itsworththefee.com/data/capital-one-shopping-rates.csv.",
  "stores": [
   {
    "store": "1-800-PetMeds",
    "read_on": "2026-12-23",
    "rakuten": "6%",
-   "befrugal": "13%",
+   "befrugal": "8%",
    "capitaloneshopping": "Not read since December 14, 2026",
+   "befrugal_first_order": {
+    "percent": 13.0,
+    "on_up_to": 120,
+    "then": 8.0
+   },
    "highest": [
     "BeFrugal"
    ],
    "page": "https://itsworththefee.com/which-cash-back-site-pays-most-at-1-800-petmeds/",
    "against_usual": {
     "rakuten": "Its usual rate / usual 6%",
-    "befrugal": "Below its usual / usual 20%",
+    "befrugal": "Below its usual / usual 15%",
     "capitaloneshopping": ""
    }
   },
@@ -27,15 +32,21 @@
    "store": "Academy Sports",
    "read_on": "2026-12-23",
    "rakuten": "2%",
-   "befrugal": "7%",
+   "befrugal": "2%",
    "capitaloneshopping": "Not read since December 14, 2026",
+   "befrugal_first_order": {
+    "percent": 7.0,
+    "on_up_to": 120,
+    "then": 2.0
+   },
    "highest": [
-    "BeFrugal"
+    "BeFrugal",
+    "Rakuten"
    ],
    "page": "https://itsworththefee.com/which-cash-back-site-pays-most-at-academy-sports/",
    "against_usual": {
     "rakuten": "Its usual rate / usual 2%",
-    "befrugal": "Its usual rate / usual 7%",
+    "befrugal": "Its usual rate / usual 2%",
     "capitaloneshopping": ""
    }
   },
@@ -43,15 +54,20 @@
    "store": "Ace Hardware",
    "read_on": "2026-12-23",
    "rakuten": "Up to 6%",
-   "befrugal": "Up to 9%",
+   "befrugal": "Up to 4%",
    "capitaloneshopping": "Not read since December 14, 2026",
+   "befrugal_first_order": {
+    "percent": 9.0,
+    "on_up_to": null,
+    "then": 4.0
+   },
    "highest": [
-    "BeFrugal"
+    "Rakuten"
    ],
    "page": "https://itsworththefee.com/which-cash-back-site-pays-most-at-ace-hardware/",
    "against_usual": {
     "rakuten": "Its usual rate / usual 6%",
-    "befrugal": "Its usual rate / usual 9%",
+    "befrugal": "Its usual rate / usual 4%",
     "capitaloneshopping": ""
    }
   },
@@ -76,15 +92,20 @@
    "store": "AliExpress",
    "read_on": "2026-12-23",
    "rakuten": "4%",
-   "befrugal": "Up to 11%",
+   "befrugal": "Up to 6%",
    "capitaloneshopping": "Not read since December 14, 2026",
+   "befrugal_first_order": {
+    "percent": 11.0,
+    "on_up_to": null,
+    "then": 6.0
+   },
    "highest": [
     "BeFrugal"
    ],
    "page": "https://itsworththefee.com/which-cash-back-site-pays-most-at-aliexpress/",
    "against_usual": {
     "rakuten": "Its usual rate / usual 4%",
-    "befrugal": "Its usual rate / usual 11%",
+    "befrugal": "Its usual rate / usual 6%",
     "capitaloneshopping": ""
    }
   },
@@ -108,15 +129,20 @@
    "store": "Avis",
    "read_on": "2026-12-23",
    "rakuten": "5%",
-   "befrugal": "7%",
+   "befrugal": "2%",
    "capitaloneshopping": "Not read since December 14, 2026",
+   "befrugal_first_order": {
+    "percent": 7.0,
+    "on_up_to": 120,
+    "then": 2.0
+   },
    "highest": [
-    "BeFrugal"
+    "Rakuten"
    ],
    "page": "https://itsworththefee.com/which-cash-back-site-pays-most-at-avis/",
    "against_usual": {
     "rakuten": "Its usual rate / usual 5%",
-    "befrugal": "Its usual rate / usual 7%",
+    "befrugal": "Its usual rate / usual 2%",
     "capitaloneshopping": ""
    }
   },
@@ -124,15 +150,20 @@
    "store": "Banana Republic",
    "read_on": "2026-12-23",
    "rakuten": "2%",
-   "befrugal": "9%",
+   "befrugal": "4%",
    "capitaloneshopping": "Not read since December 14, 2026",
+   "befrugal_first_order": {
+    "percent": 9.0,
+    "on_up_to": 120,
+    "then": 4.0
+   },
    "highest": [
     "BeFrugal"
    ],
    "page": "https://itsworththefee.com/which-cash-back-site-pays-most-at-banana-republic/",
    "against_usual": {
     "rakuten": "Its usual rate / usual 2%",
-    "befrugal": "Its usual rate / usual 9%",
+    "befrugal": "Its usual rate / usual 4%",
     "capitaloneshopping": ""
    }
   },
@@ -170,15 +201,21 @@
    "store": "Bloomingdale's",
    "read_on": "2026-12-23",
    "rakuten": "2%",
-   "befrugal": "7%",
+   "befrugal": "2%",
    "capitaloneshopping": "Not read since December 14, 2026",
+   "befrugal_first_order": {
+    "percent": 7.0,
+    "on_up_to": 120,
+    "then": 2.0
+   },
    "highest": [
-    "BeFrugal"
+    "BeFrugal",
+    "Rakuten"
    ],
    "page": "https://itsworththefee.com/which-cash-back-site-pays-most-at-bloomingdales/",
    "against_usual": {
     "rakuten": "Its usual rate / usual 2%",
-    "befrugal": "Below its usual / usual 13%",
+    "befrugal": "Below its usual / usual 8%",
     "capitaloneshopping": ""
    }
   },
@@ -186,15 +223,20 @@
    "store": "Blue Apron",
    "read_on": "2026-12-23",
    "rakuten": "20%",
-   "befrugal": "Up to 10%",
+   "befrugal": "3%",
    "capitaloneshopping": "Not read since December 14, 2026",
+   "befrugal_first_order": {
+    "percent": 6.0,
+    "on_up_to": null,
+    "then": 3.0
+   },
    "highest": [
     "Rakuten"
    ],
    "page": "https://itsworththefee.com/which-cash-back-site-pays-most-at-blue-apron/",
    "against_usual": {
     "rakuten": "Its usual rate / usual 20%",
-    "befrugal": "Its usual rate / usual 10%",
+    "befrugal": "Its usual rate / usual 3%",
     "capitaloneshopping": ""
    }
   },
@@ -202,15 +244,21 @@
    "store": "Bobbi Brown",
    "read_on": "2026-12-23",
    "rakuten": "4%",
-   "befrugal": "9%",
+   "befrugal": "4%",
    "capitaloneshopping": "Not read since December 14, 2026",
+   "befrugal_first_order": {
+    "percent": 9.0,
+    "on_up_to": 120,
+    "then": 4.0
+   },
    "highest": [
-    "BeFrugal"
+    "BeFrugal",
+    "Rakuten"
    ],
    "page": "https://itsworththefee.com/which-cash-back-site-pays-most-at-bobbi-brown/",
    "against_usual": {
     "rakuten": "Its usual rate / usual 4%",
-    "befrugal": "Its usual rate / usual 9%",
+    "befrugal": "Its usual rate / usual 4%",
     "capitaloneshopping": ""
    }
   },
@@ -218,15 +266,21 @@
    "store": "Carter's",
    "read_on": "2026-12-23",
    "rakuten": "2%",
-   "befrugal": "7%",
+   "befrugal": "2%",
    "capitaloneshopping": "Not read since December 14, 2026",
+   "befrugal_first_order": {
+    "percent": 7.0,
+    "on_up_to": 120,
+    "then": 2.0
+   },
    "highest": [
-    "BeFrugal"
+    "BeFrugal",
+    "Rakuten"
    ],
    "page": "https://itsworththefee.com/which-cash-back-site-pays-most-at-carters/",
    "against_usual": {
     "rakuten": "Below its usual / usual 6%",
-    "befrugal": "Its usual rate / usual 7%",
+    "befrugal": "Its usual rate / usual 2%",
     "capitaloneshopping": ""
    }
   },
@@ -234,15 +288,20 @@
    "store": "Chewy",
    "read_on": "2026-12-23",
    "rakuten": "2%",
-   "befrugal": "6%",
+   "befrugal": "1%",
    "capitaloneshopping": "Not read since December 14, 2026",
+   "befrugal_first_order": {
+    "percent": 6.0,
+    "on_up_to": 120,
+    "then": 1.0
+   },
    "highest": [
-    "BeFrugal"
+    "Rakuten"
    ],
    "page": "https://itsworththefee.com/which-cash-back-site-pays-most-at-chewy/",
    "against_usual": {
     "rakuten": "Below its usual / usual 4%",
-    "befrugal": "Its usual rate / usual 6%",
+    "befrugal": "Its usual rate / usual 1%",
     "capitaloneshopping": ""
    }
   },
@@ -250,15 +309,21 @@
    "store": "Clinique",
    "read_on": "2026-12-23",
    "rakuten": "2%",
-   "befrugal": "7%",
+   "befrugal": "2%",
    "capitaloneshopping": "Not read since December 14, 2026",
+   "befrugal_first_order": {
+    "percent": 7.0,
+    "on_up_to": 120,
+    "then": 2.0
+   },
    "highest": [
-    "BeFrugal"
+    "BeFrugal",
+    "Rakuten"
    ],
    "page": "https://itsworththefee.com/which-cash-back-site-pays-most-at-clinique/",
    "against_usual": {
     "rakuten": "Below its usual / usual 8%",
-    "befrugal": "Its usual rate / usual 7%",
+    "befrugal": "Its usual rate / usual 2%",
     "capitaloneshopping": ""
    }
   },
@@ -266,15 +331,20 @@
    "store": "Columbia",
    "read_on": "2026-12-23",
    "rakuten": "2%",
-   "befrugal": "9%",
+   "befrugal": "4%",
    "capitaloneshopping": "Not read since December 14, 2026",
+   "befrugal_first_order": {
+    "percent": 9.0,
+    "on_up_to": 120,
+    "then": 4.0
+   },
    "highest": [
     "BeFrugal"
    ],
    "page": "https://itsworththefee.com/which-cash-back-site-pays-most-at-columbia/",
    "against_usual": {
     "rakuten": "Its usual rate / usual 2%",
-    "befrugal": "Its usual rate / usual 9%",
+    "befrugal": "Its usual rate / usual 4%",
     "capitaloneshopping": ""
    }
   },
@@ -296,15 +366,20 @@
    "store": "Crocs",
    "read_on": "2026-12-23",
    "rakuten": "3%",
-   "befrugal": "7%",
+   "befrugal": "2%",
    "capitaloneshopping": "Not read since December 14, 2026",
+   "befrugal_first_order": {
+    "percent": 7.0,
+    "on_up_to": 120,
+    "then": 2.0
+   },
    "highest": [
-    "BeFrugal"
+    "Rakuten"
    ],
    "page": "https://itsworththefee.com/which-cash-back-site-pays-most-at-crocs/",
    "against_usual": {
     "rakuten": "Its usual rate / usual 3%",
-    "befrugal": "Its usual rate / usual 7%",
+    "befrugal": "Its usual rate / usual 2%",
     "capitaloneshopping": ""
    }
   },
@@ -314,6 +389,11 @@
    "rakuten": "3%",
    "befrugal": "15%",
    "capitaloneshopping": "Not read since December 14, 2026",
+   "befrugal_first_order": {
+    "percent": 15.0,
+    "on_up_to": 150,
+    "then": 6.0
+   },
    "highest": [
     "BeFrugal"
    ],
@@ -328,15 +408,20 @@
    "store": "Dermstore",
    "read_on": "2026-12-23",
    "rakuten": "3%",
-   "befrugal": "Up to 9%",
+   "befrugal": "Up to 4%",
    "capitaloneshopping": "Not read since December 14, 2026",
+   "befrugal_first_order": {
+    "percent": 9.0,
+    "on_up_to": 120,
+    "then": 4.0
+   },
    "highest": [
     "BeFrugal"
    ],
    "page": "https://itsworththefee.com/which-cash-back-site-pays-most-at-dermstore/",
    "against_usual": {
     "rakuten": "Below its usual / usual 9%",
-    "befrugal": "Its usual rate / usual 9%",
+    "befrugal": "Its usual rate / usual 4%",
     "capitaloneshopping": ""
    }
   },
@@ -344,15 +429,21 @@
    "store": "Dick's Sporting Goods",
    "read_on": "2026-12-23",
    "rakuten": "Up to 2%",
-   "befrugal": "Up to 7%",
+   "befrugal": "Up to 2%",
    "capitaloneshopping": "Not read since December 14, 2026",
+   "befrugal_first_order": {
+    "percent": 7.0,
+    "on_up_to": 120,
+    "then": 2.0
+   },
    "highest": [
-    "BeFrugal"
+    "BeFrugal",
+    "Rakuten"
    ],
    "page": "https://itsworththefee.com/which-cash-back-site-pays-most-at-dicks-sporting-goods/",
    "against_usual": {
     "rakuten": "Its usual rate / usual 2%",
-    "befrugal": "Its usual rate / usual 7%",
+    "befrugal": "Its usual rate / usual 2%",
     "capitaloneshopping": ""
    }
   },
@@ -374,15 +465,21 @@
    "store": "DSW",
    "read_on": "2026-12-23",
    "rakuten": "2%",
-   "befrugal": "Up to 7%",
+   "befrugal": "Up to 2%",
    "capitaloneshopping": "Not read since December 14, 2026",
+   "befrugal_first_order": {
+    "percent": 7.0,
+    "on_up_to": null,
+    "then": 2.0
+   },
    "highest": [
-    "BeFrugal"
+    "BeFrugal",
+    "Rakuten"
    ],
    "page": "https://itsworththefee.com/which-cash-back-site-pays-most-at-dsw/",
    "against_usual": {
     "rakuten": "Its usual rate / usual 2%",
-    "befrugal": "Its usual rate / usual 7%",
+    "befrugal": "Its usual rate / usual 2%",
     "capitaloneshopping": ""
    }
   },
@@ -390,15 +487,20 @@
    "store": "Dyson",
    "read_on": "2026-12-23",
    "rakuten": "1%",
-   "befrugal": "7%",
+   "befrugal": "2%",
    "capitaloneshopping": "Not read since December 14, 2026",
+   "befrugal_first_order": {
+    "percent": 7.0,
+    "on_up_to": 120,
+    "then": 2.0
+   },
    "highest": [
     "BeFrugal"
    ],
    "page": "https://itsworththefee.com/which-cash-back-site-pays-most-at-dyson/",
    "against_usual": {
     "rakuten": "Below its usual / usual 12%",
-    "befrugal": "Its usual rate / usual 7%",
+    "befrugal": "Its usual rate / usual 2%",
     "capitaloneshopping": ""
    }
   },
@@ -406,15 +508,21 @@
    "store": "e.l.f. Cosmetics",
    "read_on": "2026-12-23",
    "rakuten": "5%",
-   "befrugal": "10%",
+   "befrugal": "5%",
    "capitaloneshopping": "Not read since December 14, 2026",
+   "befrugal_first_order": {
+    "percent": 10.0,
+    "on_up_to": 120,
+    "then": 5.0
+   },
    "highest": [
-    "BeFrugal"
+    "BeFrugal",
+    "Rakuten"
    ],
    "page": "https://itsworththefee.com/which-cash-back-site-pays-most-at-e-l-f-cosmetics/",
    "against_usual": {
     "rakuten": "Its usual rate / usual 5%",
-    "befrugal": "Its usual rate / usual 10%",
+    "befrugal": "Its usual rate / usual 5%",
     "capitaloneshopping": ""
    }
   },
@@ -454,15 +562,20 @@
    "store": "Finish Line",
    "read_on": "2026-12-23",
    "rakuten": "8%",
-   "befrugal": "10%",
+   "befrugal": "5%",
    "capitaloneshopping": "Not read since December 14, 2026",
+   "befrugal_first_order": {
+    "percent": 10.0,
+    "on_up_to": 120,
+    "then": 5.0
+   },
    "highest": [
-    "BeFrugal"
+    "Rakuten"
    ],
    "page": "https://itsworththefee.com/which-cash-back-site-pays-most-at-finish-line/",
    "against_usual": {
     "rakuten": "Its usual rate / usual 8%",
-    "befrugal": "Its usual rate / usual 10%",
+    "befrugal": "Its usual rate / usual 5%",
     "capitaloneshopping": ""
    }
   },
@@ -470,15 +583,20 @@
    "store": "Foot Locker",
    "read_on": "2026-12-23",
    "rakuten": "3%",
-   "befrugal": "9%",
+   "befrugal": "4%",
    "capitaloneshopping": "Not read since December 14, 2026",
+   "befrugal_first_order": {
+    "percent": 9.0,
+    "on_up_to": 120,
+    "then": 4.0
+   },
    "highest": [
     "BeFrugal"
    ],
    "page": "https://itsworththefee.com/which-cash-back-site-pays-most-at-foot-locker/",
    "against_usual": {
     "rakuten": "Below its usual / usual 9%",
-    "befrugal": "Its usual rate / usual 9%",
+    "befrugal": "Its usual rate / usual 4%",
     "capitaloneshopping": ""
    }
   },
@@ -486,15 +604,20 @@
    "store": "FTD",
    "read_on": "2026-12-23",
    "rakuten": "15%",
-   "befrugal": "10%",
+   "befrugal": "5%",
    "capitaloneshopping": "Not read since December 14, 2026",
+   "befrugal_first_order": {
+    "percent": 10.0,
+    "on_up_to": 120,
+    "then": 5.0
+   },
    "highest": [
     "Rakuten"
    ],
    "page": "https://itsworththefee.com/which-cash-back-site-pays-most-at-ftd/",
    "against_usual": {
     "rakuten": "Its usual rate / usual 15%",
-    "befrugal": "Its usual rate / usual 10%",
+    "befrugal": "Its usual rate / usual 5%",
     "capitaloneshopping": ""
    }
   },
@@ -502,15 +625,20 @@
    "store": "GameStop",
    "read_on": "2026-12-23",
    "rakuten": "None",
-   "befrugal": "6%",
+   "befrugal": "1%",
    "capitaloneshopping": "Not read since December 14, 2026",
+   "befrugal_first_order": {
+    "percent": 6.0,
+    "on_up_to": 120,
+    "then": 1.0
+   },
    "highest": [
     "BeFrugal"
    ],
    "page": "https://itsworththefee.com/which-cash-back-site-pays-most-at-gamestop/",
    "against_usual": {
     "rakuten": "Its usual rate / usual none",
-    "befrugal": "Its usual rate / usual 6%",
+    "befrugal": "Its usual rate / usual 1%",
     "capitaloneshopping": ""
    }
   },
@@ -518,15 +646,20 @@
    "store": "Gap",
    "read_on": "2026-12-23",
    "rakuten": "2%",
-   "befrugal": "9%",
+   "befrugal": "4%",
    "capitaloneshopping": "Not read since December 14, 2026",
+   "befrugal_first_order": {
+    "percent": 9.0,
+    "on_up_to": 120,
+    "then": 4.0
+   },
    "highest": [
     "BeFrugal"
    ],
    "page": "https://itsworththefee.com/which-cash-back-site-pays-most-at-gap/",
    "against_usual": {
     "rakuten": "Its usual rate / usual 2%",
-    "befrugal": "Its usual rate / usual 9%",
+    "befrugal": "Its usual rate / usual 4%",
     "capitaloneshopping": ""
    }
   },
@@ -534,15 +667,21 @@
    "store": "Godiva",
    "read_on": "2026-12-23",
    "rakuten": "2%",
-   "befrugal": "7%",
+   "befrugal": "2%",
    "capitaloneshopping": "Not read since December 14, 2026",
+   "befrugal_first_order": {
+    "percent": 7.0,
+    "on_up_to": 120,
+    "then": 2.0
+   },
    "highest": [
-    "BeFrugal"
+    "BeFrugal",
+    "Rakuten"
    ],
    "page": "https://itsworththefee.com/which-cash-back-site-pays-most-at-godiva/",
    "against_usual": {
     "rakuten": "Below its usual / usual 2.5%",
-    "befrugal": "Its usual rate / usual 7%",
+    "befrugal": "Its usual rate / usual 2%",
     "capitaloneshopping": ""
    }
   },
@@ -550,15 +689,20 @@
    "store": "Golf Galaxy",
    "read_on": "2026-12-23",
    "rakuten": "2%",
-   "befrugal": "9%",
+   "befrugal": "4%",
    "capitaloneshopping": "Not read since December 14, 2026",
+   "befrugal_first_order": {
+    "percent": 9.0,
+    "on_up_to": 120,
+    "then": 4.0
+   },
    "highest": [
     "BeFrugal"
    ],
    "page": "https://itsworththefee.com/which-cash-back-site-pays-most-at-golf-galaxy/",
    "against_usual": {
     "rakuten": "Its usual rate / usual 2%",
-    "befrugal": "Its usual rate / usual 9%",
+    "befrugal": "Its usual rate / usual 4%",
     "capitaloneshopping": ""
    }
   },
@@ -582,15 +726,20 @@
    "store": "Hertz",
    "read_on": "2026-12-23",
    "rakuten": "None",
-   "befrugal": "10%",
+   "befrugal": "5%",
    "capitaloneshopping": "Not read since December 14, 2026",
+   "befrugal_first_order": {
+    "percent": 10.0,
+    "on_up_to": 120,
+    "then": 5.0
+   },
    "highest": [
     "BeFrugal"
    ],
    "page": "https://itsworththefee.com/which-cash-back-site-pays-most-at-hertz/",
    "against_usual": {
     "rakuten": "Its usual rate / usual none",
-    "befrugal": "Above its usual / usual 6%",
+    "befrugal": "Above its usual / usual 1%",
     "capitaloneshopping": ""
    }
   },
@@ -598,15 +747,20 @@
    "store": "Hey Dude",
    "read_on": "2026-12-23",
    "rakuten": "3%",
-   "befrugal": "9%",
+   "befrugal": "4%",
    "capitaloneshopping": "Not read since December 14, 2026",
+   "befrugal_first_order": {
+    "percent": 9.0,
+    "on_up_to": 120,
+    "then": 4.0
+   },
    "highest": [
     "BeFrugal"
    ],
    "page": "https://itsworththefee.com/which-cash-back-site-pays-most-at-hey-dude/",
    "against_usual": {
     "rakuten": "Its usual rate / usual 3%",
-    "befrugal": "Its usual rate / usual 9%",
+    "befrugal": "Its usual rate / usual 4%",
     "capitaloneshopping": ""
    }
   },
@@ -616,6 +770,11 @@
    "rakuten": "None",
    "befrugal": "Up to 10.1%",
    "capitaloneshopping": "Not read since December 14, 2026",
+   "befrugal_first_order": {
+    "percent": 10.1,
+    "on_up_to": null,
+    "then": 8.0
+   },
    "highest": [
     "BeFrugal"
    ],
@@ -630,15 +789,20 @@
    "store": "Hotels.com",
    "read_on": "2026-12-23",
    "rakuten": "Up to 3%",
-   "befrugal": "Up to 9%",
+   "befrugal": "Up to 4%",
    "capitaloneshopping": "Not read since December 14, 2026",
+   "befrugal_first_order": {
+    "percent": 9.0,
+    "on_up_to": null,
+    "then": 4.0
+   },
    "highest": [
     "BeFrugal"
    ],
    "page": "https://itsworththefee.com/which-cash-back-site-pays-most-at-hotels-com/",
    "against_usual": {
     "rakuten": "Its usual rate / usual 3%",
-    "befrugal": "Its usual rate / usual 9%",
+    "befrugal": "Its usual rate / usual 4%",
     "capitaloneshopping": ""
    }
   },
@@ -646,15 +810,20 @@
    "store": "IHG",
    "read_on": "2026-12-23",
    "rakuten": "Up to 5%",
-   "befrugal": "Up to 9%",
+   "befrugal": "Up to 4%",
    "capitaloneshopping": "Not read since December 14, 2026",
+   "befrugal_first_order": {
+    "percent": 9.0,
+    "on_up_to": null,
+    "then": 4.0
+   },
    "highest": [
-    "BeFrugal"
+    "Rakuten"
    ],
    "page": "https://itsworththefee.com/which-cash-back-site-pays-most-at-ihg/",
    "against_usual": {
     "rakuten": "Its usual rate / usual 5%",
-    "befrugal": "Its usual rate / usual 9%",
+    "befrugal": "Its usual rate / usual 4%",
     "capitaloneshopping": ""
    }
   },
@@ -678,15 +847,20 @@
    "store": "J.Crew",
    "read_on": "2026-12-23",
    "rakuten": "2%",
-   "befrugal": "8%",
+   "befrugal": "3%",
    "capitaloneshopping": "Not read since December 14, 2026",
+   "befrugal_first_order": {
+    "percent": 8.0,
+    "on_up_to": 120,
+    "then": 3.0
+   },
    "highest": [
     "BeFrugal"
    ],
    "page": "https://itsworththefee.com/which-cash-back-site-pays-most-at-j-crew/",
    "against_usual": {
     "rakuten": "Its usual rate / usual 2%",
-    "befrugal": "Its usual rate / usual 8%",
+    "befrugal": "Below its usual / usual 3.1%",
     "capitaloneshopping": ""
    }
   },
@@ -710,15 +884,20 @@
    "store": "Kate Spade",
    "read_on": "2026-12-23",
    "rakuten": "2%",
-   "befrugal": "20%",
+   "befrugal": "15%",
    "capitaloneshopping": "Not read since December 14, 2026",
+   "befrugal_first_order": {
+    "percent": 20.0,
+    "on_up_to": 120,
+    "then": 15.0
+   },
    "highest": [
     "BeFrugal"
    ],
    "page": "https://itsworththefee.com/which-cash-back-site-pays-most-at-kate-spade/",
    "against_usual": {
     "rakuten": "Below its usual / usual 10%",
-    "befrugal": "Below its usual / usual 25%",
+    "befrugal": "Below its usual / usual 20%",
     "capitaloneshopping": ""
    }
   },
@@ -726,15 +905,21 @@
    "store": "Kohl's",
    "read_on": "2026-12-23",
    "rakuten": "2%",
-   "befrugal": "7%",
+   "befrugal": "2%",
    "capitaloneshopping": "Not read since December 14, 2026",
+   "befrugal_first_order": {
+    "percent": 7.0,
+    "on_up_to": 120,
+    "then": 2.0
+   },
    "highest": [
-    "BeFrugal"
+    "BeFrugal",
+    "Rakuten"
    ],
    "page": "https://itsworththefee.com/which-cash-back-site-pays-most-at-kohls/",
    "against_usual": {
     "rakuten": "Its usual rate / usual 2%",
-    "befrugal": "Its usual rate / usual 7%",
+    "befrugal": "Below its usual / usual 2.1%",
     "capitaloneshopping": ""
    }
   },
@@ -742,15 +927,20 @@
    "store": "LensCrafters",
    "read_on": "2026-12-23",
    "rakuten": "4%",
-   "befrugal": "Up to 13%",
+   "befrugal": "Up to 8%",
    "capitaloneshopping": "Not read since December 14, 2026",
+   "befrugal_first_order": {
+    "percent": 13.0,
+    "on_up_to": null,
+    "then": 8.0
+   },
    "highest": [
     "BeFrugal"
    ],
    "page": "https://itsworththefee.com/which-cash-back-site-pays-most-at-lenscrafters/",
    "against_usual": {
     "rakuten": "Its usual rate / usual 4%",
-    "befrugal": "Its usual rate / usual 13%",
+    "befrugal": "Its usual rate / usual 8%",
     "capitaloneshopping": ""
    }
   },
@@ -758,15 +948,21 @@
    "store": "Levi's",
    "read_on": "2026-12-23",
    "rakuten": "2%",
-   "befrugal": "7%",
+   "befrugal": "2%",
    "capitaloneshopping": "Not read since December 14, 2026",
+   "befrugal_first_order": {
+    "percent": 7.0,
+    "on_up_to": 120,
+    "then": 2.0
+   },
    "highest": [
-    "BeFrugal"
+    "BeFrugal",
+    "Rakuten"
    ],
    "page": "https://itsworththefee.com/which-cash-back-site-pays-most-at-levis/",
    "against_usual": {
     "rakuten": "Its usual rate / usual 2%",
-    "befrugal": "Its usual rate / usual 7%",
+    "befrugal": "Its usual rate / usual 2%",
     "capitaloneshopping": ""
    }
   },
@@ -774,15 +970,20 @@
    "store": "LG",
    "read_on": "2026-12-23",
    "rakuten": "10%",
-   "befrugal": "11%",
+   "befrugal": "6%",
    "capitaloneshopping": "Not read since December 14, 2026",
+   "befrugal_first_order": {
+    "percent": 11.0,
+    "on_up_to": 120,
+    "then": 6.0
+   },
    "highest": [
-    "BeFrugal"
+    "Rakuten"
    ],
    "page": "https://itsworththefee.com/which-cash-back-site-pays-most-at-lg/",
    "against_usual": {
     "rakuten": "Above its usual / usual 5%",
-    "befrugal": "Its usual rate / usual 11%",
+    "befrugal": "Its usual rate / usual 6%",
     "capitaloneshopping": ""
    }
   },
@@ -790,15 +991,20 @@
    "store": "Lowe's",
    "read_on": "2026-12-23",
    "rakuten": "1%",
-   "befrugal": "Up to 7%",
+   "befrugal": "Up to 2%",
    "capitaloneshopping": "Not read since December 14, 2026",
+   "befrugal_first_order": {
+    "percent": 7.0,
+    "on_up_to": null,
+    "then": 2.0
+   },
    "highest": [
     "BeFrugal"
    ],
    "page": "https://itsworththefee.com/which-cash-back-site-pays-most-at-lowes/",
    "against_usual": {
     "rakuten": "Its usual rate / usual 1%",
-    "befrugal": "Its usual rate / usual 7%",
+    "befrugal": "Its usual rate / usual 2%",
     "capitaloneshopping": ""
    }
   },
@@ -820,15 +1026,21 @@
    "store": "MAC Cosmetics",
    "read_on": "2026-12-23",
    "rakuten": "2%",
-   "befrugal": "7%",
+   "befrugal": "2%",
    "capitaloneshopping": "Not read since December 14, 2026",
+   "befrugal_first_order": {
+    "percent": 7.0,
+    "on_up_to": 120,
+    "then": 2.0
+   },
    "highest": [
-    "BeFrugal"
+    "BeFrugal",
+    "Rakuten"
    ],
    "page": "https://itsworththefee.com/which-cash-back-site-pays-most-at-mac-cosmetics/",
    "against_usual": {
     "rakuten": "Below its usual / usual 8%",
-    "befrugal": "Below its usual / usual 11%",
+    "befrugal": "Below its usual / usual 6%",
     "capitaloneshopping": ""
    }
   },
@@ -838,6 +1050,11 @@
    "rakuten": "7%",
    "befrugal": "8%",
    "capitaloneshopping": "Not read since December 14, 2026",
+   "befrugal_first_order": {
+    "percent": 8.0,
+    "on_up_to": 150,
+    "then": 5.0
+   },
    "highest": [
     "BeFrugal"
    ],
@@ -852,15 +1069,21 @@
    "store": "Marriott",
    "read_on": "2026-12-23",
    "rakuten": "3%",
-   "befrugal": "8%",
+   "befrugal": "3%",
    "capitaloneshopping": "Not read since December 14, 2026",
+   "befrugal_first_order": {
+    "percent": 8.0,
+    "on_up_to": 120,
+    "then": 3.0
+   },
    "highest": [
-    "BeFrugal"
+    "BeFrugal",
+    "Rakuten"
    ],
    "page": "https://itsworththefee.com/which-cash-back-site-pays-most-at-marriott/",
    "against_usual": {
     "rakuten": "Its usual rate / usual 3%",
-    "befrugal": "Its usual rate / usual 8%",
+    "befrugal": "Its usual rate / usual 3%",
     "capitaloneshopping": ""
    }
   },
@@ -868,15 +1091,20 @@
    "store": "McAfee",
    "read_on": "2026-12-23",
    "rakuten": "70%",
-   "befrugal": "Up to 50%",
+   "befrugal": "Up to 45%",
    "capitaloneshopping": "Not read since December 14, 2026",
+   "befrugal_first_order": {
+    "percent": 50.0,
+    "on_up_to": 120,
+    "then": 45.0
+   },
    "highest": [
     "Rakuten"
    ],
    "page": "https://itsworththefee.com/which-cash-back-site-pays-most-at-mcafee/",
    "against_usual": {
     "rakuten": "Its usual rate / usual 70%",
-    "befrugal": "Its usual rate / usual 50%",
+    "befrugal": "Its usual rate / usual 45%",
     "capitaloneshopping": ""
    }
   },
@@ -884,15 +1112,20 @@
    "store": "Michael Kors",
    "read_on": "2026-12-23",
    "rakuten": "2%",
-   "befrugal": "9%",
+   "befrugal": "4%",
    "capitaloneshopping": "Not read since December 14, 2026",
+   "befrugal_first_order": {
+    "percent": 9.0,
+    "on_up_to": 120,
+    "then": 4.0
+   },
    "highest": [
     "BeFrugal"
    ],
    "page": "https://itsworththefee.com/which-cash-back-site-pays-most-at-michael-kors/",
    "against_usual": {
     "rakuten": "Below its usual / usual 10%",
-    "befrugal": "Its usual rate / usual 9%",
+    "befrugal": "Its usual rate / usual 4%",
     "capitaloneshopping": ""
    }
   },
@@ -900,15 +1133,21 @@
    "store": "Neiman Marcus",
    "read_on": "2026-12-23",
    "rakuten": "2%",
-   "befrugal": "7%",
+   "befrugal": "2%",
    "capitaloneshopping": "Not read since December 14, 2026",
+   "befrugal_first_order": {
+    "percent": 7.0,
+    "on_up_to": 120,
+    "then": 2.0
+   },
    "highest": [
-    "BeFrugal"
+    "BeFrugal",
+    "Rakuten"
    ],
    "page": "https://itsworththefee.com/which-cash-back-site-pays-most-at-neiman-marcus/",
    "against_usual": {
     "rakuten": "Its usual rate / usual 2%",
-    "befrugal": "Its usual rate / usual 7%",
+    "befrugal": "Its usual rate / usual 2%",
     "capitaloneshopping": ""
    }
   },
@@ -916,15 +1155,20 @@
    "store": "New Balance",
    "read_on": "2026-12-23",
    "rakuten": "3%",
-   "befrugal": "10%",
+   "befrugal": "5%",
    "capitaloneshopping": "Not read since December 14, 2026",
+   "befrugal_first_order": {
+    "percent": 10.0,
+    "on_up_to": 120,
+    "then": 5.0
+   },
    "highest": [
     "BeFrugal"
    ],
    "page": "https://itsworththefee.com/which-cash-back-site-pays-most-at-new-balance/",
    "against_usual": {
     "rakuten": "Its usual rate / usual 3%",
-    "befrugal": "Above its usual / usual 7%",
+    "befrugal": "Above its usual / usual 2%",
     "capitaloneshopping": ""
    }
   },
@@ -932,15 +1176,21 @@
    "store": "Newegg",
    "read_on": "2026-12-23",
    "rakuten": "1%",
-   "befrugal": "6%",
+   "befrugal": "1%",
    "capitaloneshopping": "Not read since December 14, 2026",
+   "befrugal_first_order": {
+    "percent": 6.0,
+    "on_up_to": 120,
+    "then": 1.0
+   },
    "highest": [
-    "BeFrugal"
+    "BeFrugal",
+    "Rakuten"
    ],
    "page": "https://itsworththefee.com/which-cash-back-site-pays-most-at-newegg/",
    "against_usual": {
     "rakuten": "Its usual rate / usual 1%",
-    "befrugal": "Its usual rate / usual 6%",
+    "befrugal": "Below its usual / usual 1.1%",
     "capitaloneshopping": ""
    }
   },
@@ -978,15 +1228,20 @@
    "store": "NordVPN",
    "read_on": "2026-12-23",
    "rakuten": "20%",
-   "befrugal": "45%",
+   "befrugal": "40%",
    "capitaloneshopping": "Not read since December 14, 2026",
+   "befrugal_first_order": {
+    "percent": 45.0,
+    "on_up_to": 120,
+    "then": 40.0
+   },
    "highest": [
     "BeFrugal"
    ],
    "page": "https://itsworththefee.com/which-cash-back-site-pays-most-at-nordvpn/",
    "against_usual": {
     "rakuten": "Below its usual / usual 95%",
-    "befrugal": "Its usual rate / usual 45%",
+    "befrugal": "Its usual rate / usual 40%",
     "capitaloneshopping": ""
    }
   },
@@ -994,15 +1249,21 @@
    "store": "Norton",
    "read_on": "2026-12-23",
    "rakuten": "20%",
-   "befrugal": "25%",
+   "befrugal": "20%",
    "capitaloneshopping": "Not read since December 14, 2026",
+   "befrugal_first_order": {
+    "percent": 25.0,
+    "on_up_to": 120,
+    "then": 20.0
+   },
    "highest": [
-    "BeFrugal"
+    "BeFrugal",
+    "Rakuten"
    ],
    "page": "https://itsworththefee.com/which-cash-back-site-pays-most-at-norton/",
    "against_usual": {
     "rakuten": "Its usual rate / usual 20%",
-    "befrugal": "Its usual rate / usual 25%",
+    "befrugal": "Its usual rate / usual 20%",
     "capitaloneshopping": ""
    }
   },
@@ -1010,15 +1271,20 @@
    "store": "Office Depot",
    "read_on": "2026-12-23",
    "rakuten": "2%",
-   "befrugal": "Up to 10%",
+   "befrugal": "Up to 5%",
    "capitaloneshopping": "Not read since December 14, 2026",
+   "befrugal_first_order": {
+    "percent": 10.0,
+    "on_up_to": null,
+    "then": 5.0
+   },
    "highest": [
     "BeFrugal"
    ],
    "page": "https://itsworththefee.com/which-cash-back-site-pays-most-at-office-depot/",
    "against_usual": {
     "rakuten": "Its usual rate / usual 2%",
-    "befrugal": "Its usual rate / usual 10%",
+    "befrugal": "Its usual rate / usual 5%",
     "capitaloneshopping": ""
    }
   },
@@ -1026,15 +1292,20 @@
    "store": "Old Navy",
    "read_on": "2026-12-23",
    "rakuten": "2%",
-   "befrugal": "9%",
+   "befrugal": "4%",
    "capitaloneshopping": "Not read since December 14, 2026",
+   "befrugal_first_order": {
+    "percent": 9.0,
+    "on_up_to": 120,
+    "then": 4.0
+   },
    "highest": [
     "BeFrugal"
    ],
    "page": "https://itsworththefee.com/which-cash-back-site-pays-most-at-old-navy/",
    "against_usual": {
     "rakuten": "Its usual rate / usual 2%",
-    "befrugal": "Its usual rate / usual 9%",
+    "befrugal": "Its usual rate / usual 4%",
     "capitaloneshopping": ""
    }
   },
@@ -1042,15 +1313,20 @@
    "store": "Origins",
    "read_on": "2026-12-23",
    "rakuten": "2%",
-   "befrugal": "6%",
+   "befrugal": "1%",
    "capitaloneshopping": "Not read since December 14, 2026",
+   "befrugal_first_order": {
+    "percent": 6.0,
+    "on_up_to": 120,
+    "then": 1.0
+   },
    "highest": [
-    "BeFrugal"
+    "Rakuten"
    ],
    "page": "https://itsworththefee.com/which-cash-back-site-pays-most-at-origins/",
    "against_usual": {
     "rakuten": "Its usual rate / usual 2%",
-    "befrugal": "Its usual rate / usual 6%",
+    "befrugal": "Its usual rate / usual 1%",
     "capitaloneshopping": ""
    }
   },
@@ -1058,15 +1334,20 @@
    "store": "Petco",
    "read_on": "2026-12-23",
    "rakuten": "10%",
-   "befrugal": "7%",
+   "befrugal": "2%",
    "capitaloneshopping": "Not read since December 14, 2026",
+   "befrugal_first_order": {
+    "percent": 7.0,
+    "on_up_to": 120,
+    "then": 2.0
+   },
    "highest": [
     "Rakuten"
    ],
    "page": "https://itsworththefee.com/which-cash-back-site-pays-most-at-petco/",
    "against_usual": {
     "rakuten": "Above its usual / usual 2%",
-    "befrugal": "Its usual rate / usual 7%",
+    "befrugal": "Its usual rate / usual 2%",
     "capitaloneshopping": ""
    }
   },
@@ -1074,15 +1355,21 @@
    "store": "PetSmart",
    "read_on": "2026-12-23",
    "rakuten": "2%",
-   "befrugal": "7%",
+   "befrugal": "2%",
    "capitaloneshopping": "Not read since December 14, 2026",
+   "befrugal_first_order": {
+    "percent": 7.0,
+    "on_up_to": 120,
+    "then": 2.0
+   },
    "highest": [
-    "BeFrugal"
+    "BeFrugal",
+    "Rakuten"
    ],
    "page": "https://itsworththefee.com/which-cash-back-site-pays-most-at-petsmart/",
    "against_usual": {
     "rakuten": "Below its usual / usual 10%",
-    "befrugal": "Its usual rate / usual 7%",
+    "befrugal": "Its usual rate / usual 2%",
     "capitaloneshopping": ""
    }
   },
@@ -1104,15 +1391,20 @@
    "store": "Priceline",
    "read_on": "2026-12-23",
    "rakuten": "Up to 4%",
-   "befrugal": "Up to 11%",
+   "befrugal": "Up to 6%",
    "capitaloneshopping": "Not read since December 14, 2026",
+   "befrugal_first_order": {
+    "percent": 11.0,
+    "on_up_to": null,
+    "then": 6.0
+   },
    "highest": [
     "BeFrugal"
    ],
    "page": "https://itsworththefee.com/which-cash-back-site-pays-most-at-priceline/",
    "against_usual": {
     "rakuten": "Below its usual / usual 8%",
-    "befrugal": "Its usual rate / usual 11%",
+    "befrugal": "Its usual rate / usual 6%",
     "capitaloneshopping": ""
    }
   },
@@ -1120,15 +1412,20 @@
    "store": "ProFlowers",
    "read_on": "2026-12-23",
    "rakuten": "15%",
-   "befrugal": "10%",
+   "befrugal": "5%",
    "capitaloneshopping": "Not read since December 14, 2026",
+   "befrugal_first_order": {
+    "percent": 10.0,
+    "on_up_to": 120,
+    "then": 5.0
+   },
    "highest": [
     "Rakuten"
    ],
    "page": "https://itsworththefee.com/which-cash-back-site-pays-most-at-proflowers/",
    "against_usual": {
     "rakuten": "Its usual rate / usual 15%",
-    "befrugal": "Its usual rate / usual 10%",
+    "befrugal": "Its usual rate / usual 5%",
     "capitaloneshopping": ""
    }
   },
@@ -1136,15 +1433,20 @@
    "store": "Ray-Ban",
    "read_on": "2026-12-23",
    "rakuten": "Up to 4%",
-   "befrugal": "Up to 16%",
+   "befrugal": "Up to 11%",
    "capitaloneshopping": "Not read since December 14, 2026",
+   "befrugal_first_order": {
+    "percent": 16.0,
+    "on_up_to": null,
+    "then": 11.0
+   },
    "highest": [
     "BeFrugal"
    ],
    "page": "https://itsworththefee.com/which-cash-back-site-pays-most-at-ray-ban/",
    "against_usual": {
     "rakuten": "Below its usual / usual 10%",
-    "befrugal": "Below its usual / usual 21%",
+    "befrugal": "Below its usual / usual 16%",
     "capitaloneshopping": ""
    }
   },
@@ -1152,15 +1454,20 @@
    "store": "Saks Fifth Avenue",
    "read_on": "2026-12-23",
    "rakuten": "2%",
-   "befrugal": "11%",
+   "befrugal": "6%",
    "capitaloneshopping": "Not read since December 14, 2026",
+   "befrugal_first_order": {
+    "percent": 11.0,
+    "on_up_to": 120,
+    "then": 6.0
+   },
    "highest": [
     "BeFrugal"
    ],
    "page": "https://itsworththefee.com/which-cash-back-site-pays-most-at-saks-fifth-avenue/",
    "against_usual": {
     "rakuten": "Its usual rate / usual 2%",
-    "befrugal": "Its usual rate / usual 11%",
+    "befrugal": "Its usual rate / usual 6%",
     "capitaloneshopping": ""
    }
   },
@@ -1184,15 +1491,20 @@
    "store": "Samsung",
    "read_on": "2026-12-23",
    "rakuten": "Up to 3%",
-   "befrugal": "7%",
+   "befrugal": "2%",
    "capitaloneshopping": "Not read since December 14, 2026",
+   "befrugal_first_order": {
+    "percent": 7.0,
+    "on_up_to": 120,
+    "then": 2.0
+   },
    "highest": [
-    "BeFrugal"
+    "Rakuten"
    ],
    "page": "https://itsworththefee.com/which-cash-back-site-pays-most-at-samsung/",
    "against_usual": {
     "rakuten": "Its usual rate / usual 3%",
-    "befrugal": "Its usual rate / usual 7%",
+    "befrugal": "Its usual rate / usual 2%",
     "capitaloneshopping": ""
    }
   },
@@ -1202,6 +1514,11 @@
    "rakuten": "2%",
    "befrugal": "5%",
    "capitaloneshopping": "Not read since December 14, 2026",
+   "befrugal_first_order": {
+    "percent": 5.0,
+    "on_up_to": 150,
+    "then": 4.0
+   },
    "highest": [
     "BeFrugal"
    ],
@@ -1216,15 +1533,20 @@
    "store": "Shein",
    "read_on": "2026-12-23",
    "rakuten": "3%",
-   "befrugal": "Up to 20%",
+   "befrugal": "1%",
    "capitaloneshopping": "Not read since December 14, 2026",
+   "befrugal_first_order": {
+    "percent": 1.33,
+    "on_up_to": null,
+    "then": 1.0
+   },
    "highest": [
-    "BeFrugal"
+    "Rakuten"
    ],
    "page": "https://itsworththefee.com/which-cash-back-site-pays-most-at-shein/",
    "against_usual": {
     "rakuten": "Below its usual / usual 6%",
-    "befrugal": "Its usual rate / usual 20%",
+    "befrugal": "Its usual rate / usual 1%",
     "capitaloneshopping": ""
    }
   },
@@ -1232,15 +1554,20 @@
    "store": "Skechers",
    "read_on": "2026-12-23",
    "rakuten": "3%",
-   "befrugal": "7%",
+   "befrugal": "2%",
    "capitaloneshopping": "Not read since December 14, 2026",
+   "befrugal_first_order": {
+    "percent": 7.0,
+    "on_up_to": 120,
+    "then": 2.0
+   },
    "highest": [
-    "BeFrugal"
+    "Rakuten"
    ],
    "page": "https://itsworththefee.com/which-cash-back-site-pays-most-at-skechers/",
    "against_usual": {
     "rakuten": "Its usual rate / usual 3%",
-    "befrugal": "Its usual rate / usual 7%",
+    "befrugal": "Its usual rate / usual 2%",
     "capitaloneshopping": ""
    }
   },
@@ -1264,15 +1591,21 @@
    "store": "Staples",
    "read_on": "2026-12-23",
    "rakuten": "Up to 4%",
-   "befrugal": "9%",
+   "befrugal": "4%",
    "capitaloneshopping": "Not read since December 14, 2026",
+   "befrugal_first_order": {
+    "percent": 9.0,
+    "on_up_to": 120,
+    "then": 4.0
+   },
    "highest": [
-    "BeFrugal"
+    "BeFrugal",
+    "Rakuten"
    ],
    "page": "https://itsworththefee.com/which-cash-back-site-pays-most-at-staples/",
    "against_usual": {
     "rakuten": "Above its usual / usual 2%",
-    "befrugal": "Its usual rate / usual 9%",
+    "befrugal": "Its usual rate / usual 4%",
     "capitaloneshopping": ""
    }
   },
@@ -1280,15 +1613,20 @@
    "store": "Steve Madden",
    "read_on": "2026-12-23",
    "rakuten": "2%",
-   "befrugal": "9%",
+   "befrugal": "4%",
    "capitaloneshopping": "Not read since December 14, 2026",
+   "befrugal_first_order": {
+    "percent": 9.0,
+    "on_up_to": 120,
+    "then": 4.0
+   },
    "highest": [
     "BeFrugal"
    ],
    "page": "https://itsworththefee.com/which-cash-back-site-pays-most-at-steve-madden/",
    "against_usual": {
     "rakuten": "Below its usual / usual 3%",
-    "befrugal": "Its usual rate / usual 9%",
+    "befrugal": "Its usual rate / usual 4%",
     "capitaloneshopping": ""
    }
   },
@@ -1296,15 +1634,20 @@
    "store": "StubHub",
    "read_on": "2026-12-23",
    "rakuten": "5%",
-   "befrugal": "9%",
+   "befrugal": "4%",
    "capitaloneshopping": "Not read since December 14, 2026",
+   "befrugal_first_order": {
+    "percent": 9.0,
+    "on_up_to": 120,
+    "then": 4.0
+   },
    "highest": [
-    "BeFrugal"
+    "Rakuten"
    ],
    "page": "https://itsworththefee.com/which-cash-back-site-pays-most-at-stubhub/",
    "against_usual": {
     "rakuten": "Above its usual / usual 2%",
-    "befrugal": "Its usual rate / usual 9%",
+    "befrugal": "Its usual rate / usual 4%",
     "capitaloneshopping": ""
    }
   },
@@ -1314,6 +1657,11 @@
    "rakuten": "1%",
    "befrugal": "0.1%",
    "capitaloneshopping": "Not read since December 14, 2026",
+   "befrugal_first_order": {
+    "percent": 0.1,
+    "on_up_to": 1000,
+    "then": 0.01
+   },
    "highest": [
     "Rakuten"
    ],
@@ -1328,15 +1676,20 @@
    "store": "Teleflora",
    "read_on": "2026-12-23",
    "rakuten": "25%",
-   "befrugal": "Up to 14%",
+   "befrugal": "5%",
    "capitaloneshopping": "Not read since December 14, 2026",
+   "befrugal_first_order": {
+    "percent": 7.77,
+    "on_up_to": null,
+    "then": 5.0
+   },
    "highest": [
     "Rakuten"
    ],
    "page": "https://itsworththefee.com/which-cash-back-site-pays-most-at-teleflora/",
    "against_usual": {
     "rakuten": "Above its usual / usual 22%",
-    "befrugal": "Its usual rate / usual 14%",
+    "befrugal": "Its usual rate / usual 5%",
     "capitaloneshopping": ""
    }
   },
@@ -1344,7 +1697,7 @@
    "store": "Temu",
    "read_on": "2026-12-23",
    "rakuten": "2%",
-   "befrugal": "Up to 45%",
+   "befrugal": "6%",
    "capitaloneshopping": "Not read since December 14, 2026",
    "highest": [
     "BeFrugal"
@@ -1352,7 +1705,7 @@
    "page": "https://itsworththefee.com/which-cash-back-site-pays-most-at-temu/",
    "against_usual": {
     "rakuten": "Its usual rate / usual 2%",
-    "befrugal": "Its usual rate / usual 45%",
+    "befrugal": "Its usual rate / usual 6%",
     "capitaloneshopping": ""
    }
   },
@@ -1392,15 +1745,20 @@
    "store": "TurboTax",
    "read_on": "2026-12-23",
    "rakuten": "5%",
-   "befrugal": "15%",
+   "befrugal": "10%",
    "capitaloneshopping": "Not read since December 14, 2026",
+   "befrugal_first_order": {
+    "percent": 15.0,
+    "on_up_to": 120,
+    "then": 10.0
+   },
    "highest": [
     "BeFrugal"
    ],
    "page": "https://itsworththefee.com/which-cash-back-site-pays-most-at-turbotax/",
    "against_usual": {
     "rakuten": "Its usual rate / usual 5%",
-    "befrugal": "Its usual rate / usual 15%",
+    "befrugal": "Its usual rate / usual 10%",
     "capitaloneshopping": ""
    }
   },
@@ -1408,15 +1766,20 @@
    "store": "Udemy",
    "read_on": "2026-12-23",
    "rakuten": "5%",
-   "befrugal": "15%",
+   "befrugal": "10%",
    "capitaloneshopping": "Not read since December 14, 2026",
+   "befrugal_first_order": {
+    "percent": 15.0,
+    "on_up_to": 120,
+    "then": 10.0
+   },
    "highest": [
     "BeFrugal"
    ],
    "page": "https://itsworththefee.com/which-cash-back-site-pays-most-at-udemy/",
    "against_usual": {
     "rakuten": "Its usual rate / usual 5%",
-    "befrugal": "Its usual rate / usual 15%",
+    "befrugal": "Its usual rate / usual 10%",
     "capitaloneshopping": ""
    }
   },
@@ -1424,15 +1787,20 @@
    "store": "Ulta",
    "read_on": "2026-12-23",
    "rakuten": "Up to 10%",
-   "befrugal": "7%",
+   "befrugal": "2%",
    "capitaloneshopping": "Not read since December 14, 2026",
+   "befrugal_first_order": {
+    "percent": 7.0,
+    "on_up_to": 120,
+    "then": 2.0
+   },
    "highest": [
     "Rakuten"
    ],
    "page": "https://itsworththefee.com/which-cash-back-site-pays-most-at-ulta/",
    "against_usual": {
     "rakuten": "Above its usual / usual 2%",
-    "befrugal": "Its usual rate / usual 7%",
+    "befrugal": "Its usual rate / usual 2%",
     "capitaloneshopping": ""
    }
   },
@@ -1440,15 +1808,20 @@
    "store": "Under Armour",
    "read_on": "2026-12-23",
    "rakuten": "2%",
-   "befrugal": "13%",
+   "befrugal": "8%",
    "capitaloneshopping": "Not read since December 14, 2026",
+   "befrugal_first_order": {
+    "percent": 13.0,
+    "on_up_to": 120,
+    "then": 8.0
+   },
    "highest": [
     "BeFrugal"
    ],
    "page": "https://itsworththefee.com/which-cash-back-site-pays-most-at-under-armour/",
    "against_usual": {
     "rakuten": "Below its usual / usual 10%",
-    "befrugal": "Its usual rate / usual 13%",
+    "befrugal": "Its usual rate / usual 8%",
     "capitaloneshopping": ""
    }
   },
@@ -1502,15 +1875,20 @@
    "store": "Vrbo",
    "read_on": "2026-12-23",
    "rakuten": "3%",
-   "befrugal": "7%",
+   "befrugal": "2%",
    "capitaloneshopping": "Not read since December 14, 2026",
+   "befrugal_first_order": {
+    "percent": 7.0,
+    "on_up_to": 120,
+    "then": 2.0
+   },
    "highest": [
-    "BeFrugal"
+    "Rakuten"
    ],
    "page": "https://itsworththefee.com/which-cash-back-site-pays-most-at-vrbo/",
    "against_usual": {
     "rakuten": "Its usual rate / usual 3%",
-    "befrugal": "Its usual rate / usual 7%",
+    "befrugal": "Its usual rate / usual 2%",
     "capitaloneshopping": ""
    }
   },
@@ -1518,15 +1896,20 @@
    "store": "Walgreens",
    "read_on": "2026-12-23",
    "rakuten": "2%",
-   "befrugal": "9%",
+   "befrugal": "4%",
    "capitaloneshopping": "Not read since December 14, 2026",
+   "befrugal_first_order": {
+    "percent": 9.0,
+    "on_up_to": 120,
+    "then": 4.0
+   },
    "highest": [
     "BeFrugal"
    ],
    "page": "https://itsworththefee.com/which-cash-back-site-pays-most-at-walgreens/",
    "against_usual": {
     "rakuten": "Its usual rate / usual 2%",
-    "befrugal": "Above its usual / usual 8.5%",
+    "befrugal": "Above its usual / usual 3.5%",
     "capitaloneshopping": ""
    }
   },
@@ -1534,15 +1917,20 @@
    "store": "Walmart",
    "read_on": "2026-12-23",
    "rakuten": "None",
-   "befrugal": "Up to 18%",
+   "befrugal": "Up to 12%",
    "capitaloneshopping": "Not read since December 14, 2026",
+   "befrugal_first_order": {
+    "percent": 18.0,
+    "on_up_to": null,
+    "then": 12.0
+   },
    "highest": [
     "BeFrugal"
    ],
    "page": "https://itsworththefee.com/which-cash-back-site-pays-most-at-walmart/",
    "against_usual": {
     "rakuten": "Its usual rate / usual none",
-    "befrugal": "Its usual rate / usual 18%",
+    "befrugal": "Its usual rate / usual 12%",
     "capitaloneshopping": ""
    }
   },

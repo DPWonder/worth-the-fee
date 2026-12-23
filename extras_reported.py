@@ -306,10 +306,10 @@ def _t_befrugal(b, r):
     bf = {s: flat(b.bf_reading(s, new)) for s in r["names"]}
     if new < day:
         hit = sorted(((v, s) for s, v in bf.items() if v and v >= want), reverse=True)
-        return (f"BeFrugal, another cash back site, already showed {_list(f'{v:g}% at {s}' for v, s in hit)} on {_long(new)}: "
+        return (f"BeFrugal, another cash back site, already paid {_list(f'{v:g}% at {s}' for v, s in hit)} on {_long(new)}, on every order: "
                 f"there nobody has to wait for Rakuten's {r['rate']}.") if hit else ""
     hit = sorted(((v, s) for s, v in bf.items() if v and flat(rk.get(s)) is not None and v > flat(rk[s])), reverse=True)
-    return f"BeFrugal, another cash back site, showed more than Rakuten that morning at {_list(f'{s} ({v:g}%)' for v, s in hit)}." if hit else ""
+    return f"BeFrugal, another cash back site, paid more than Rakuten that morning at {_list(f'{s} ({v:g}%)' for v, s in hit)}." if hit else ""
 
 
 def _ahead(b, r):

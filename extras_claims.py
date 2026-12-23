@@ -222,7 +222,7 @@ def next_order(d, store):
         return "", False
     say = lambda r: "no cash back" if r == "None" else r[0].lower() + r[1:]
     one, two = ("BeFrugal", "Rakuten") if m["higher"] == "befrugal" else ("Rakuten", "BeFrugal")
-    return f"Next order at {store}: on {_long(d['befrugal_read'])} {one}'s page showed {say(m[one.lower()])}, {two}'s {say(m[two.lower()])}.", m["higher"] == "befrugal"
+    return f"Next order at {store}: on {_long(d['befrugal_read'])} the rate was {say(m[one.lower()])} at {one} and {say(m[two.lower()])} at {two}.", m["higher"] == "befrugal"
 
 
 def box(b):

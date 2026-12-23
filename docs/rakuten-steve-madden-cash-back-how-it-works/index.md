@@ -4,7 +4,7 @@ Source: https://itsworththefee.com/rakuten-steve-madden-cash-back-how-it-works/
 Rates read: 2026-12-23
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On December 23, 2026, Rakuten's page for Steve Madden showed 2% cash back. Rakuten's terms on that page, read December 23, 2026, say gift cards earn nothing, and a coupon code not listed on Rakuten may void the cash back. That is the lowest of our 25 daily readings since Nov 29; the highest was 15%, last seen Nov 30. BeFrugal's page for Steve Madden showed 9% cash back the same morning.
+On December 23, 2026, Rakuten's page for Steve Madden showed 2% cash back. Rakuten's terms on that page, read December 23, 2026, say gift cards earn nothing, and a coupon code not listed on Rakuten may void the cash back. That is the lowest of our 25 daily readings since Nov 29; the highest was 15%, last seen Nov 30. BeFrugal's page for Steve Madden showed 9% cash back the same morning, for up to $120 of a new member's first order, then 4%.
 
 ## Every reading of Steve Madden
 
@@ -50,7 +50,7 @@ Read 2026-12-23.
 ## Quick answers
 
 **What is the Rakuten cash back rate at Steve Madden today?**
-On December 23, 2026, Rakuten's page for Steve Madden showed 2% cash back. Rakuten's terms on that page, read December 23, 2026, say gift cards earn nothing, and a coupon code not listed on Rakuten may void the cash back. That is the lowest of our 25 daily readings since Nov 29; the highest was 15%, last seen Nov 30. BeFrugal's page for Steve Madden showed 9% cash back the same morning.
+On December 23, 2026, Rakuten's page for Steve Madden showed 2% cash back. Rakuten's terms on that page, read December 23, 2026, say gift cards earn nothing, and a coupon code not listed on Rakuten may void the cash back. That is the lowest of our 25 daily readings since Nov 29; the highest was 15%, last seen Nov 30. BeFrugal's page for Steve Madden showed 9% cash back the same morning, for up to $120 of a new member's first order, then 4%.
 
 **What is the highest Rakuten rate Steve Madden has shown?**
 The highest of our 25 daily readings since November 29, 2026 is 15% cash back, last seen November 30, 2026. The lowest is 2% cash back, last seen December 23, 2026.

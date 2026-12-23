@@ -23,6 +23,7 @@ import time
 import urllib.request
 from pathlib import Path
 
+import befrugal_terms
 import tiers
 from rates import UA
 
@@ -161,7 +162,9 @@ def fetch(slug):
             page = r.read(3_000_000).decode("utf-8", "ignore")
     except Exception:
         return None
-    tiers.see("befrugal", next((s[0] for s in STORES if s[1] == slug), slug), page)   # its "Cash Back Categories" (owner 2026-12-22)
+    name = next((s[0] for s in STORES if s[1] == slug), slug)
+    tiers.see("befrugal", name, page)   # its "Cash Back Categories" (owner 2026-12-22)
+    befrugal_terms.see(name, page, lambda url: tiers._get(url, UA))   # what every order earns, behind the rate of a new member's first one (owner 2026-12-23)
     m = re.search(r"<title>([^<]*)</title>", page)
     if not m:
         return None
@@ -248,6 +251,7 @@ def main():
         return
     write_day(rows, today)
     tiers.save()
+    print(f"BeFrugal's terms: {befrugal_terms.save()} boxes read")
     none = sum(1 for _, r in rows if r == "None")
     print(f"{len(rows)} of {len(STORES)} BeFrugal store pages read; {none} with no cash back")
     for name, rate in rows:

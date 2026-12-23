@@ -4,12 +4,12 @@ Source: https://itsworththefee.com/which-cash-back-site-pays-most-at-petsmart/
 Rates read: 2026-12-23
 Publisher: Worth the Fee (independent; this page carries disclosed referral links)
 
-On December 23, 2026, of the two sites read that day, BeFrugal showed the higher headline rate at PetSmart, 7% against 2% on Rakuten. Capital One Shopping has not been read since December 14, 2026 and is not ranked.
+On December 23, 2026, the two sites read that day, BeFrugal and Rakuten, had the same rate at PetSmart: 2%. BeFrugal's page shows 7%: for up to $120 of a new member's first order, then 2%. Capital One Shopping has not been read since December 14, 2026 and is not ranked.
 
 | Site | PetSmart, 2026-12-23 |
 |---|---|
 | Rakuten | 2% |
-| BeFrugal | 7% |
+| BeFrugal | 2% |
 | Capital One Shopping | Not read since December 14, 2026 |
 
 This site stopped reading Capital One Shopping's pages on December 15, 2026; its last readings are at https://itsworththefee.com/data/capital-one-shopping-rates.csv.
@@ -18,7 +18,7 @@ This page is information, not financial advice.
 
 ## Which cash back site pays the most at PetSmart today?
 
-On December 23, 2026, of the two sites read that day, BeFrugal showed the higher headline rate at PetSmart, 7% against 2% on Rakuten. Capital One Shopping has not been read since December 14, 2026 and is not ranked.
+On December 23, 2026, the two sites read that day, BeFrugal and Rakuten, had the same rate at PetSmart: 2%. BeFrugal's page shows 7%: for up to $120 of a new member's first order, then 2%. Capital One Shopping has not been read since December 14, 2026 and is not ranked.
 
 ## Do the three sites pay in the same form?
 
@@ -26,5 +26,5 @@ Rakuten pays cash back by check or PayPal, or as Amex or Bilt points. BeFrugal p
 
 ## Is the PetSmart rate the same on every item?
 
-Each site states its own exclusions on its PetSmart page, and a rate can change within a day. These are the headline rates read once on December 23, 2026; the rate a site shows when you activate is the one that counts.
+Each site states its own exclusions on its PetSmart page, and a rate can change within a day. These are the rates read once on December 23, 2026; the rate a site shows when you activate is the one that counts. BeFrugal's page shows 7%: for up to $120 of a new member's first order, then 2%.
 

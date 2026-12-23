@@ -5,7 +5,7 @@ Rate read from Rakuten: 2026-12-23
 Facts checked: 2026-12-22
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On December 23, 2026, Rakuten's page for Staples showed up to 4% cash back (up to 4 Membership Rewards points per dollar if your Rakuten account is set to Amex points; our 30 daily readings since Nov 24 range from 2% to up to 15%). BeFrugal's page for Staples showed 9% cash back the same morning.
+On December 23, 2026, Rakuten's page for Staples showed up to 4% cash back (up to 4 Membership Rewards points per dollar if your Rakuten account is set to Amex points; our 30 daily readings since Nov 24 range from 2% to up to 15%). BeFrugal's page for Staples showed 9% cash back the same morning, for up to $120 of a new member's first order, then 4%.
 
 Yes. On Tuesday, December 22, 2026, Rakuten's Staples page showed up to 4% cash back, up from 2% on December 21. On Saturday, December 19, 2026, Rakuten's Staples page showed 2% cash back, down from up to 4% on December 18. On Tuesday, December 15, 2026, Rakuten's Staples page showed up to 4% cash back, down from up to 10% on December 14. On Monday, December 14, it showed up to 10% cash back, after 2% on December 2 to 13 and up to 10% on December 1. Computers, laptops, desktops, tablets, HP printers, e-readers and gift cards earn nothing.
 

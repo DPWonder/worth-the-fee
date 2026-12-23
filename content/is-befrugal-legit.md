@@ -4,12 +4,12 @@ slug: is-befrugal-legit
 description: "Yes. BBB: A, accredited since 2011, 104 complaints in three years. Trustpilot: 4.1 from 2,487 reviews. Read December 22, 2026; it pays out from $0.01."
 topic: more
 cta: befrugal
-checked: 2026-12-22
+checked: 2026-12-23
 ---
 
 Yes, BeFrugal is legit. The Better Business Bureau (BBB) rates it A and has accredited it since July 18, 2011; as read on December 22, 2026, it lists 104 complaints in the last three years, 30 of them in the last 12 months. On Trustpilot it scores 4.1 from 2,487 reviews, and 12% of those are one-star. It pays members on request, from $0.01 by PayPal, direct deposit, Venmo or Zelle.
 
-A real site can still pay less than another one. On the reading of {{bf:day}}, BeFrugal's headline rate was higher than Rakuten's at {{bf:higher}} of the {{bf:both}} stores read on both sites, lower at {{bf:rakuten}} and equal at {{bf:same}}, with {{bf:notcompared}} not comparable: [every store side by side](/rakuten-vs-befrugal-rates-today/).
+A real site can still pay less than another one. On the reading of {{bf:day}}, BeFrugal's rate for every order was higher than Rakuten's at {{bf:higher}} of the {{bf:both}} stores read on both sites, lower at {{bf:rakuten}} and equal at {{bf:same}}, with {{bf:notcompared}} not comparable: [every store side by side](/rakuten-vs-befrugal-rates-today/). The higher figure on most of its store pages is for a new member's first order only, usually on up to $120 of it.
 
 What a new member gets: BeFrugal's refer-a-friend page, read December 21, 2026, says a member referred by link gets "a $10 sign-up bonus once they earn $10 in Cash Back". The link and its rules are on [the BeFrugal referral link, December 2026](/befrugal-referral-link-december-2026/).
 
@@ -45,7 +45,7 @@ A missing purchase can be reported after 7 days, and must be reported within 60 
 
 ## Does it really pay more?
 
-This site reads the headline rate of the same stores on BeFrugal and Rakuten every morning. On {{bf:day}}:
+This site reads the rates of the same stores on BeFrugal and Rakuten every morning. On {{bf:day}}, by the rate that every order earns:
 
 | BeFrugal against Rakuten | Stores |
 |---|---|
@@ -53,7 +53,7 @@ This site reads the headline rate of the same stores on BeFrugal and Rakuten eve
 | Same rate | {{bf:same}} |
 | Rakuten's rate higher | {{bf:rakuten}} |
 
-The count moves with Rakuten's sales. On December 5, 2026 BeFrugal was higher at 229 stores and Rakuten at 44; on December 14, after Rakuten had raised many rates, they were level at 134 each. These are headline rates; some say "up to", and a higher rate only counts if the purchase tracks. At one big store, Macy's, the daily readings are on [which cash back site pays the most at Macy's](/which-cash-back-site-pays-the-most-at-macys/); the full comparison is on [BeFrugal vs Rakuten](/befrugal-vs-rakuten/).
+BeFrugal's own pages show more at {{bf:first}} of these stores, mostly {{bf:firstgap}} points. The terms behind them give that rate to a new member's first order, usually on up to $120 of it, and a lower "Standard Rate" to everything after it. The count also moves with sales: on December 14, 2026, after Rakuten had raised many rates, Rakuten was higher at 184 stores and BeFrugal at 70. Some rates say "up to", and a higher rate only counts if the purchase tracks. At one big store, Macy's, the daily readings are on [which cash back site pays the most at Macy's](/which-cash-back-site-pays-the-most-at-macys/); the full comparison is on [BeFrugal vs Rakuten](/befrugal-vs-rakuten/).
 
 ## How you get paid
 

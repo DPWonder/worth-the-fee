@@ -4,16 +4,17 @@ Source: https://itsworththefee.com/befrugal-kohls-cash-back-today/
 Rates read: 2026-12-23
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On December 23, 2026, BeFrugal's Kohl's page showed a headline rate of 7%; Rakuten's showed 2% the same morning.
+On December 23, 2026, BeFrugal's Kohl's page showed a headline rate of 7%; Rakuten's showed 2% the same morning. BeFrugal's figure is for up to $120 of a new member's first order, then 2%.
 
 ## BeFrugal and Rakuten at Kohl's on December 23, 2026
 
 | Site | Rate on Dec 23 | Rate on Dec 22 |
 |---|---|---|
-| BeFrugal | 7% | 7% |
+| BeFrugal, the figure on its page | 7% | 7% |
+| BeFrugal, every order | 2% | 2% |
 | Rakuten | 2% | 2% |
 
-BeFrugal's headline rate was the higher of the two that morning, by 5 percentage points.
+For every order the two sites paid the same rate that morning, 2%. On a new member's first BeFrugal order BeFrugal showed more, 7%.
 
 ## Every BeFrugal reading on file for Kohl's
 
@@ -49,10 +50,10 @@ How BeFrugal's sign-up bonus works: https://itsworththefee.com/befrugal-sign-up-
 ## Quick answers
 
 **How much cash back does BeFrugal show at Kohl's today?**
-On December 23, 2026, BeFrugal's Kohl's page showed a headline rate of 7%; Rakuten's showed 2% the same morning. A rate can change within a day, so the rate BeFrugal shows when you activate is the one that counts.
+On December 23, 2026, BeFrugal's Kohl's page showed a headline rate of 7%; Rakuten's showed 2% the same morning. BeFrugal's figure is for up to $120 of a new member's first order, then 2%. A rate can change within a day, so the rate BeFrugal shows when you activate is the one that counts.
 
 **Does BeFrugal or Rakuten show more cash back at Kohl's today?**
-On December 23, 2026, BeFrugal's Kohl's page showed 7% and Rakuten's showed 2%. BeFrugal's headline rate was the higher of the two that morning, by 5 percentage points.
+On December 23, 2026, BeFrugal's Kohl's page showed 7% and Rakuten's showed 2%. For every order the two sites paid the same rate that morning, 2%. On a new member's first BeFrugal order BeFrugal showed more, 7%.
 
 **Has BeFrugal's rate at Kohl's changed since the reading before?**
 BeFrugal's headline rate at Kohl's was 7% on December 22, 2026 and 7% on December 23, 2026. It did not change between those two readings. 23 daily readings are on file for this store.

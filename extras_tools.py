@@ -74,7 +74,7 @@ def _new(b, slug, store):
         return None
     bf = "befrugal" in b.LINKS and re.search(r"\$10\b", b.LINKS["befrugal"].get("offer", ""))
     return {"bonus": int(amt), "asks": int(asks.group(1)), "days": b._DAYS, "by": by, "rk": b.LINKS["rakuten"]["button"],
-            "bf": b.LINKS["befrugal"]["button"] if bf else "", "bfno": store in NO_BF_BONUS, "store": store, "once": store in ONCE, "note": b.earns_nothing(store)}
+            "bf": b.LINKS["befrugal"]["button"] if bf else "", "bfno": store in NO_BF_BONUS, "store": store, "once": store in ONCE or bool((b.bf_on(store, b.RATE_DAY) or {}).get("only")), "note": b.earns_nothing(store)}   # only: after one order there nobody is a new customer any more
 
 
 _KIND = {}
@@ -88,6 +88,45 @@ def _kind(store):
     return _KIND.get(store, "")
 
 
+# How the sums call BeFrugal's rate. Owner 2026-12-23: its pages mostly show what a new member's first order earns (on up to $120 of it); the terms behind them give the standard rate.
+SAYS = ("headline rate", "standard rate", "repeat-customer rate", "one-day rate", "new-customer rate")
+
+
+def bf_for(b, store, day, reading=None):
+    """BeFrugal at the store as the sums use it: (percent every order earns, "up to"?, what to call it (SAYS), percent of a new member's first order or None, dollars of an order
+    that this first-order rate or a one-day rate holds for (0: all of it), percent above them on a one-day rate or None); None where it showed no percentage. At a store whose list
+    has a rate for people who have never ordered there (build.py bf_split) the sums hold for everybody else, and first_line() tells the others."""
+    x = b.bf_on(store, day)
+    if not x or not _rate(b.bf_reading(store, day)):
+        return None
+    k = 2 if x["own"] else 4 if x["only"] else 3 if x["rest"] is not None else 1 if x["first"] else 0
+    return x["base"], x["upto"], SAYS[k], x["first"], x["cap"], x["rest"]
+
+
+def bf_cents(amount, bf, first=False):
+    """What an order brings at BeFrugal, in cents; first: the first one a new member places there."""
+    base, _, _, new, cap, rest = bf
+    if first and new:
+        on = min(amount, cap or amount)
+        return _round(on * new + (amount - on) * base)
+    return _round(cap * base + (amount - cap) * rest) if rest is not None and cap and amount > cap else _round(amount * base)
+
+
+def first_words(bf):
+    """"7% on up to $120 of a first order"; "" where a first order earns what every other does."""
+    return f"{'up to ' if bf[1] else ''}{bf[3]:g}% on {f'up to ${bf[4]:,} of ' if bf[4] else ''}a first order" if bf[3] else ""
+
+
+def first_line(b, store, day, rk):
+    """For somebody's first order ever at such a store; '' elsewhere. rk: Rakuten's percentage."""
+    x = b.bf_split(store, day)
+    if not x:
+        return f"BeFrugal's rate here is for new {store} customers; it lists none for repeat ones." if (b.bf_on(store, day) or {}).get("only") else ""
+    late = b.bf_on(store, day)["own"][1]   # what a new customer of the store earns who has used BeFrugal before
+    return (f"First {store} order ever? BeFrugal showed {x[0]} for new {store} customers{f' on their first BeFrugal order ({late:g}% on a later one)' if late < float(x[0][:-1]) else ''}, so compare both sites before you buy." if float(x[0][:-1]) > rk
+            else f"BeFrugal's top rate, {x[0]}, is for new {store} customers; the sum here uses the one for repeat customers.")
+
+
 def _first(amount, rate, plus, needs):
     """(cents a new member's first order brings, whether the bonus is in it): plus dollars once `needs(cents)` holds."""
     c = _cents(amount, rate[0])
@@ -98,9 +137,10 @@ def _usd(amount):
     return f"${amount:,.2f}".removesuffix(".00")
 
 
-def not_html(store, note, more=""):
-    """What earns nothing at the store, under the sums."""
-    return f'<p class="ocnot">At {html.escape(store)}, {html.escape(note)}.{more}</p>' if note else ""
+def not_html(store, note, more="", first=""):
+    """What earns nothing at the store, under the sums; first: BeFrugal's rate for the store's new customers."""
+    said = " ".join(x for x in (f"At {html.escape(store)}, {html.escape(note)}.{more}" if note else "", html.escape(first)) if x)
+    return f'<p class="ocnot">{said}</p>' if said else ""
 
 
 def new_html(amount, rk, bf, new, base):
@@ -110,8 +150,11 @@ def new_html(amount, rk, bf, new, base):
     both = bool(bf and new["bf"])
     c = _cents(amount, rk[0])
     r, rin = _first(amount, rk, new["bonus"], lambda x: x > 0 and amount >= new["asks"])
-    d = _cents(amount, bf[0]) if both else 0
-    s, sin = _first(amount, bf, BF_PLUS, lambda x: x >= BF_FROM * 100 and not new["bfno"]) if both else (0, False)
+    d = bf_cents(amount, bf, True) if both else 0
+    sin = both and d >= BF_FROM * 100 and not new["bfno"]
+    s = d + BF_PLUS * 100 if sin else d
+    later = (bf[0] if bf[5] is None else bf[5]) if both else 0      # what the orders after the first one earn, on another day
+    more = "" if not both else "order" if (bf[3] or 0) > rk[0] else "day" if bf[0] > rk[0] else ""
     up, bup = "up to " if rk[1] else "", "up to " if both and bf[1] else ""
     win = both and rin and s > r   # under the amount the bonus asks for, the bonus is still ahead
     show = {"rk": not (win and not bf[1]), "bf": win}   # an "up to" sum above Rakuten's: both buttons, the reader knows what is in the basket
@@ -121,8 +164,9 @@ def new_html(amount, rk, bf, new, base):
         do = " At this size BeFrugal can bring more."
     elif new["once"]:
         do = " Rakuten can bring more on this order." if rin else ""
-    elif bf[0] <= rk[0]:
-        do = " Rakuten first: its headline rate here is at least as high, and its bonus is bigger."
+    elif later <= rk[0]:
+        do = (f" Rakuten first: its bonus is bigger, and BeFrugal's higher rate holds for one {more} only." if more else
+              f" Rakuten first: its {'top ' if rk[1] else 'headline ' if bf[2] == SAYS[0] else ''}rate here is at least as high, and its bonus is bigger.")
     elif bf[1]:
         do = (" First order at Rakuten." if rin else f" The first ${new['asks']} at Rakuten.") + " BeFrugal's top rate here is higher, so compare before the next one."
     else:
@@ -131,16 +175,17 @@ def new_html(amount, rk, bf, new, base):
     row = f"<strong>{up}{_money(r)}</strong> {at}" + (f" ({up}{_money(c)} and its ${new['bonus']} new-member bonus)" if rin else
           f", and its ${new['bonus']} new-member bonus once your orders through Rakuten reach ${new['asks']} within {new['days']}")
     if both:
+        w = first_words(bf)
         row += (" or " if rin else "; or ") + f"<strong>{bup}{_money(s)}</strong> at BeFrugal" + (
-            f" ({bup}{_money(d)} and its ${BF_PLUS} bonus)" if sin else f", whose ${BF_PLUS} bonus does not count orders at {e(new['store'])}" if new["bfno"] else
-            f", which adds ${BF_PLUS} once you have earned ${BF_FROM} there")
+            f" ({bup}{_money(d)}{', ' + w + ',' if w else ''} and its ${BF_PLUS} bonus)" if sin else (f" ({w})" if w else "") + (
+            f", whose ${BF_PLUS} bonus does not count orders at {e(new['store'])}" if new["bfno"] else f", which adds ${BF_PLUS} once you have earned ${BF_FROM} there"))
     btn = lambda k, key, words: (f'<a class="btn small" rel="sponsored nofollow" data-go="{key}" data-pos="calc{"" if k == "rk" else "-bf"}" data-side="{k}" href="{base}go/{key}/"'
                                  + ("" if show[k] else " hidden") + f'>{e(words)}</a>')
     line = f'<strong>New to {"both sites" if both else "Rakuten"}?{do}</strong> If every item earns cash back, this {_usd(amount)} order brings {row}.'
     hide = ""
     if new["store"] in LIMIT and amount > LIMIT[new["store"]][0]:   # the result line has said it already
         line, hide, show = "", " hidden", {"rk": False, "bf": both}
-    return (f'<p class="ocnew" id="oc-new"{hide}>{line}</p>' + not_html(new["store"], new["note"], " What earns nothing does not bring the bonus either.") +
+    return (f'<p class="ocnew" id="oc-new"{hide}>{line}</p>' + not_html(new["store"], new["note"], " What earns nothing does not bring the bonus either.", new.get("first", "")) +
             f'<p class="occta">{btn("rk", "rakuten", new["rk"])}{btn("bf", "befrugal", new["bf"]) if both else ""}'
             f'<span class="fine">Referral link: we earn if you sign up. Rakuten\'s ${new["bonus"]} is for people who join through a member\'s link by {e(new["by"])} and spend ${new["asks"]} '
             f'within {new["days"]} on items that earn cash back and are kept. Open the store from {"the site you joined" if both else "Rakuten"}. '
@@ -161,7 +206,11 @@ def _money(cents):
 
 def _cents(amount, pct):
     """Cash back in cents on an order of `amount` dollars at `pct` percent, rounded half up (tools.js does the same)."""
-    return int(amount * pct + 0.5)
+    return _round(amount * pct)
+
+
+def _round(cents):
+    return int(cents + 0.5 + 1e-9)
 
 
 def result_html(store, amount, rk, bf, amex):
@@ -179,15 +228,16 @@ def result_html(store, amount, rk, bf, amex):
                 f"is set to Amex points")
     out += "" if over else "."
     if bf:
-        m, bupto = bf
+        m, bupto, say, _, cap, rest = bf
         bup = "up to " if bupto else ""
-        out += f" At BeFrugal's headline rate of {bup}{m:g}%: <strong>{bup}{_money(_cents(amount, m))}</strong>."
+        out += f" At BeFrugal's {say} of {bup}{m:g}%{f' ({rest:g}% above ${cap:,})' if rest is not None and cap and amount > cap else ''}: <strong>{bup}{_money(bf_cents(amount, bf))}</strong>."
     return out
 
 
-def calc_html(store, reading, day, bf_reading, amex, new=None, note=""):
-    """The block for one store page, or '' when the Rakuten reading is not a percentage. note: what earns nothing there, for the stores of NOT_FIRST, which get no new-member line."""
-    rk, bf = _rate(reading), _rate(bf_reading)
+def calc_html(store, reading, day, bf_reading, amex, new=None, note="", first=""):
+    """The block for one store page, or '' when the Rakuten reading is not a percentage. bf_reading: what bf_for() gives. note: what earns nothing there,
+    for the stores of NOT_FIRST, which get no new-member line. first: first_line()."""
+    rk, bf = _rate(reading), bf_reading
     if not rk:
         return ""
     e = html.escape
@@ -196,7 +246,8 @@ def calc_html(store, reading, day, bf_reading, amex, new=None, note=""):
     if amex:
         data += " data-amex"
     if bf:
-        data += f' data-bf="{bf[0]:g}"' + (" data-bf-upto" if bf[1] else "")
+        data += (f' data-bf="{bf[0]:g}"' + (" data-bf-upto" if bf[1] else "") + (f' data-bf-say="{bf[2]}"' if bf[2] != SAYS[0] else "") + (f' data-bf-first="{bf[3]:g}"' if bf[3] else "")
+                 + (f' data-bf-cap="{bf[4]}"' if bf[4] else "") + (f' data-bf-rest="{bf[5]:g}"' if bf[5] is not None else ""))
     if new:
         data += f' data-plus="{new["bonus"]}" data-asks="{new["asks"]}" data-days="{e(new["days"])}"' + (f' data-bfplus="{BF_PLUS}" data-bffrom="{BF_FROM}"' + (" data-bfno" if new["bfno"] else "") if bf and new["bf"] else "")
         data += " data-once" if new["once"] else ""
@@ -204,7 +255,7 @@ def calc_html(store, reading, day, bf_reading, amex, new=None, note=""):
         data += f' data-limit="{LIMIT[store][0]:g}" data-over="{e(LIMIT[store][1])}"'
     quick = "".join(f'<button type="button" data-v="{v}" aria-pressed="{"true" if v == 100 else "false"}">${v}</button>'
                     for v in QUICK)
-    read = (f"Headline rates read {long} from each site's public page for {e(store)}." if bf
+    read = (f"{'Rates' if bf[2] != SAYS[0] else 'Headline rates'} read {long} from each site's public page for {e(store)}." if bf
             else f"Headline rate read {long} from Rakuten's public page for {e(store)}.")
     upto = (' "Up to" means the top rate applies to some items only and most earn less.'
             if rk[1] or (bf and bf[1]) else "")
@@ -215,7 +266,7 @@ def calc_html(store, reading, day, bf_reading, amex, new=None, note=""):
             f'autocomplete="off" value="100" maxlength="9" aria-describedby="oc-res"></span>'
             f'<span class="ocquick" role="group" aria-label="Quick amounts">{quick}</span></div>'
             f'<p class="ocres" id="oc-res" role="status">{result_html(store, 100, rk, bf, amex)}</p>'
-            f'{new_html(100, rk, bf, new, _b().BASE) if new else not_html(store, note)}'
+            f'{new_html(100, rk, bf, dict(new, first=first), _b().BASE) if new else not_html(store, note, "", first)}'
             f'<p class="fine">{read}{upto} A rate can change within a day, so the store\'s page on '
             f'{"each site" if bf else "Rakuten"} is the one that counts.</p></div>{_js_tag()}')
 
@@ -267,9 +318,13 @@ def _calculators(b):
         amex = bool(clause and answer and clause in html.unescape(answer.group(0)))
         offer = _new(b, sl, store)
         note = b.earns_nothing(store) if NEW_ON and store in NOT_FIRST and b.TIP_FROM.get(sl, "") <= date.today().isoformat() else ""
-        new = _place(page, calc_html(store, reading, day, b.bf_reading(store, day), amex, offer, note))
+        new = _place(page, calc_html(store, reading, day, bf_for(b, store, day), amex, offer, note, first_line(b, store, day, _rate(reading)[0])))
         if offer and new != page:   # the box right below leads with BeFrugal where its rate is higher: it says whom it is for, beside "First order at Rakuten"
-            new = NEXT_ONES.sub(r"\1<strong>Already use Rakuten? BeFrugal showed the higher headline rate here.</strong> \2", new, count=1)
+            x, n0 = b.bf_on(store, day) or {}, _rate(reading)[0]
+            more = ("BeFrugal showed the higher rate here." if not x or (x["base"] if x["rest"] is None else x["rest"]) > n0 else
+                    f"BeFrugal showed more only for new {html.escape(store)} customers." if x["own"] or x["only"] else
+                    "BeFrugal showed more for that day only." if x["rest"] is not None else "BeFrugal showed more only for a new member's first order.")
+            new = NEXT_ONES.sub(lambda m: f"{m.group(1)}<strong>Already use Rakuten? {more}</strong> {m.group(2)}", new, count=1)
         if new != page:
             f.write_text(new)
             n += 1
@@ -300,24 +355,45 @@ def pick_note(b, store, offer, new):
     if offer and not new:
         out = f"Rakuten's ${offer['bonus']} new-member bonus is not in this sum"
         if store in NOT_FIRST and note:
-            return f"{out}, because through Rakuten {note}{terms}."
+            first = first_line(b, store, b.RATE_DAY, (_rate(b.RATE_HIST.get(store, {}).get(b.RATE_DAY)) or (0,))[0])
+            return f"{out}, because through Rakuten {note}{terms}." + (" " + first if first else "")
         out += f": a booking is confirmed only after the trip, and its terms do not say whether one confirmed after the {offer['days']} still counts. "
+    first = b.RATE_HIST.get(store, {}).get(b.RATE_DAY) and _rate(b.RATE_HIST[store][b.RATE_DAY])
+    first = first_line(b, store, b.RATE_DAY, first[0]) if first else ""
+    first = " " + first if first else ""
     if not note:
-        return out + f"What earns nothing at {store} is not listed here. Each site's store page says so, so read it before you buy."
-    return out + f"Through Rakuten, {note}{terms}." + (" What earns nothing does not bring the bonus either." if new else "")
+        return out + f"What earns nothing at {store} is not listed here. Each site's store page says so, so read it before you buy." + first
+    return out + f"Through Rakuten, {note}{terms}." + (" What earns nothing does not bring the bonus either." if new else "") + first
 
 
 def first_orders(b, slug, rows, amount):
-    """(stores where somebody new to both sites gets more at Rakuten, stores where both sums can be worked out) for a first order of `amount` dollars at the day's headline rates."""
+    """(stores where somebody new to both sites gets more at Rakuten, stores where both sums can be worked out) for a first order of `amount` dollars at the day's rates, BeFrugal's
+    first-order rate included."""
     more = n = 0
-    for store, rk, bf, *_ in rows:
-        a, c = _rate(rk), _rate(bf)
+    for store, rk, *_ in rows:
+        a, c = _rate(rk), bf_for(b, store, b.RATE_DAY)
         new = _new(b, slug, store) if a and c else None
         if not new or not new["bf"] or (store in LIMIT and amount > LIMIT[store][0]):
             continue
         n += 1
-        more += _first(amount, a, new["bonus"], lambda x: x > 0 and amount >= new["asks"])[0] > _first(amount, c, BF_PLUS, lambda x: x >= BF_FROM * 100 and not new["bfno"])[0]
+        d = bf_cents(amount, c, True)
+        more += _first(amount, a, new["bonus"], lambda x: x > 0 and amount >= new["asks"])[0] > d + (BF_PLUS * 100 if d >= BF_FROM * 100 and not new["bfno"] else 0)
     return more, n
+
+
+def new_there(b, slug, rows, amount):
+    """Stores where somebody who has never ordered there, and is new to both sites, gets more at BeFrugal: [(store, cents at BeFrugal, cents at Rakuten)]."""
+    out = []
+    for store, rk, *_ in rows:
+        a, x = _rate(rk), b.bf_on(store, b.RATE_DAY)
+        new = _new(b, slug, store) if a and x and x["own"] else None
+        if new and new["bf"]:
+            d = _round(amount * x["own"][0])
+            d += BF_PLUS * 100 if d >= BF_FROM * 100 and not new["bfno"] else 0
+            r = _first(amount, a, new["bonus"], lambda c: c > 0 and amount >= new["asks"])[0]
+            if d > r:
+                out.append((store, d, r))
+    return sorted(out, key=lambda t: t[2] - t[1])
 
 
 def newcomer(b):
@@ -330,11 +406,24 @@ def newcomer(b):
     offer = next((x for x in (_new(b, slug, s) for s in PICK_FIRST) if x), None)
     if not offer or n1 < 50 or m1 * 2 < n1:
         return {}
+    at = lambda m, n: f"all {n}" if m == n else f"{m} of the {n}"
+    other = new_there(b, slug, both[1], 100)[:3]
+    never = ("" if not other else f" For somebody who has never ordered from {other[0][0]}, BeFrugal brings more there (${other[0][1] / 100:,.0f} against ${other[0][2] / 100:,.0f})." if len(other) == 1 else
+             f" For somebody who has never ordered there, BeFrugal brings more at {', '.join(o[0] for o in other[:-1])} and {other[-1][0]}.")
     how = f"${offer['bonus']} bonus for people who join through a member's link and spend ${offer['asks']} within {offer['days']}"
-    return {"p": f"A first $100 order brings more at Rakuten at {m1} of the {n1} stores where both sums can be worked out, because of its ${offer['bonus']} bonus for joining through a member's link, "
-                 f"if every item earns cash back. On a first $500 order it is {m5} of {n5}.",
-            "a": f"By the headline rates read on {_long(both[0])}, a first $100 order brings somebody new more at Rakuten at {m1} of {n1} stores, and a first $500 order at {m5} of {n5}. Rakuten adds a {how}; "
+    return {"p": f"A first $100 order brings more at Rakuten at {at(m1, n1)} stores where both sums can be worked out, because of its ${offer['bonus']} bonus for joining through a member's link, "
+                 f"if every item earns cash back. BeFrugal's higher first-order rate is counted in. On a first $500 order it is {m5} of {n5}.{never}",
+            "a": f"By the rates read on {_long(both[0])}, BeFrugal's higher first-order rate included, a first $100 order brings somebody new more at Rakuten at {at(m1, n1)} stores where both sums can be worked out, and a first $500 order at {m5} of {n5}.{never} Rakuten adds a {how}; "
                  f"BeFrugal, by its refer-a-friend page, adds ${BF_PLUS} once you have earned ${BF_FROM} there. The sums hold only if every item earns cash back. After the first order, compare the two rates store by store."}
+
+
+def _short(x):
+    """bf_for() as the page's script reads it: [every order, "up to", number in SAYS, first order, dollars it holds for, what holds above them], the empty end cut off."""
+    v = [round(x[0], 2), int(x[1]), SAYS.index(x[2]), x[3] or 0, x[4], x[5] or 0]
+    v = [int(n) if n == int(n) else n for n in v]
+    while len(v) > 3 and not v[-1]:
+        v.pop()
+    return v
 
 
 def pick_html(b, slug, day, rows):
@@ -349,9 +438,11 @@ def pick_html(b, slug, day, rows):
     paid = [s for s in by if _rate(by[s][0])]
     new = {s: _new(b, slug, s) for s in paid if offer}   # between two offers there is no sum for somebody new, and the rest stays
     flags = {"n": [s for s, x in new.items() if not x], "b": [s for s, x in new.items() if x and x["bfno"]], "o": [s for s, x in new.items() if x and x["once"]],
-             "l": {s: LIMIT[s] for s in paid if s in LIMIT}, "t": {s: pick_note(b, s, offer, new.get(s)) for s in paid if b.earns_nothing(s)},
+             "l": {s: LIMIT[s] for s in paid if s in LIMIT}, "t": {s: pick_note(b, s, offer, new.get(s)) for s in paid if b.earns_nothing(s) or b.bf_split(s, day) or (b.bf_on(s, day) or {}).get("only")},
+             "c": {s: _short(x) for s in by if (x := bf_for(b, s, day)) and x[2] != SAYS[0]},   # BeFrugal's rates where one does not hold for every order
+             "w": SAYS,
              "r": pick_note(b, "{s}", offer, None), "u": pick_note(b, "{s}", None, None), "all": b.BASE + b.RATES_TODAY}   # t: a store's own note; r: a travel site without one; u: any other store without one
-    calc, tag = calc_html(first, by[first][0], day, by[first][1], False, offer), _js_tag()
+    calc, tag = calc_html(first, by[first][0], day, bf_for(b, first, day), False, offer), _js_tag()
     calc = re.sub(r'<p class="ocnot">.*?</p>', "", calc.removesuffix(tag), flags=re.S).replace("What that is worth on your order", f"Example: an order at {e(first)}", 1)
     calc = calc.replace('data-pos="calc', 'data-pos="pick')   # presses here are counted apart from the store pages' (referral_click: pick, pick-bf)
     at = calc.index('<p class="occta">') if '<p class="occta">' in calc else calc.rindex('<p class="fine">')

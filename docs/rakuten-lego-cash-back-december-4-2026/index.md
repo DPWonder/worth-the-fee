@@ -78,7 +78,7 @@ This site also reads BeFrugal's and Capital One Shopping's pages for many stores
 | Site | LEGO, read December 4, 2026 |
 |---|---|
 | Rakuten | Up to 20% (20% regular items, 3% exclusives) |
-| BeFrugal | 8% |
+| BeFrugal | 3%; 8% on up to $120 of a new member's first order |
 | Capital One Shopping | Not read for LEGO |
 
 Each site has its own terms and its own exclusions, and one purchase is tracked by one site, the last one clicked through. BeFrugal's LEGO exclusions were not read here. For other stores read on all three sites, see [which cash back site pays most today](/which-cash-back-site-pays-most-today/).
@@ -124,7 +124,7 @@ Cash back from a December 4 order would normally be paid with Rakuten's quarterl
 
 ## Who should skip it
 
-- Anyone buying mostly LEGO exclusives: those earned 3% at Rakuten on December 4, 2026, and BeFrugal read 8% for LEGO that morning (BeFrugal's terms for LEGO were not read here).
+- Anyone buying mostly LEGO exclusives: those earned 3% at Rakuten on December 4, 2026, and BeFrugal paid 3% at LEGO that morning, 8% on up to $120 of a new member's first order.
 - Anyone paying with LEGO Insiders points or a LEGO gift card: that part earns nothing.
 - Anyone who wants LEGOLAND tickets or BrickLink pieces: neither earns.
 - Anyone outside the US ordering from another LEGO country site.

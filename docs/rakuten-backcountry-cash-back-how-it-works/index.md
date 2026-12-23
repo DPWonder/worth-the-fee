@@ -4,7 +4,7 @@ Source: https://itsworththefee.com/rakuten-backcountry-cash-back-how-it-works/
 Rates read: 2026-12-23
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On December 23, 2026, Rakuten's page for Backcountry showed 3% cash back. Rakuten's terms on that page, read December 23, 2026, say bikes, frames, gift cards, Gearhead-placed orders and five named bike brands earn nothing. That is the lowest of our 25 daily readings since Nov 29; the highest was 15%, last seen Nov 30. BeFrugal's page for Backcountry showed up to 9% cash back the same morning.
+On December 23, 2026, Rakuten's page for Backcountry showed 3% cash back. Rakuten's terms on that page, read December 23, 2026, say bikes, frames, gift cards, Gearhead-placed orders and five named bike brands earn nothing. That is the lowest of our 25 daily readings since Nov 29; the highest was 15%, last seen Nov 30. BeFrugal's page for Backcountry showed up to 9% cash back the same morning, for new Backcountry customers on a new member's first BeFrugal order, 4% on a later one, 2% for repeat customers (4.5% on a new member's first order).
 
 ## Every reading of Backcountry
 
@@ -53,7 +53,7 @@ Read 2026-12-23.
 ## Quick answers
 
 **What is the Rakuten cash back rate at Backcountry today?**
-On December 23, 2026, Rakuten's page for Backcountry showed 3% cash back. Rakuten's terms on that page, read December 23, 2026, say bikes, frames, gift cards, Gearhead-placed orders and five named bike brands earn nothing. That is the lowest of our 25 daily readings since Nov 29; the highest was 15%, last seen Nov 30. BeFrugal's page for Backcountry showed up to 9% cash back the same morning.
+On December 23, 2026, Rakuten's page for Backcountry showed 3% cash back. Rakuten's terms on that page, read December 23, 2026, say bikes, frames, gift cards, Gearhead-placed orders and five named bike brands earn nothing. That is the lowest of our 25 daily readings since Nov 29; the highest was 15%, last seen Nov 30. BeFrugal's page for Backcountry showed up to 9% cash back the same morning, for new Backcountry customers on a new member's first BeFrugal order, 4% on a later one, 2% for repeat customers (4.5% on a new member's first order).
 
 **What is the highest Rakuten rate Backcountry has shown?**
 The highest of our 25 daily readings since November 29, 2026 is 15% cash back, last seen November 30, 2026. The lowest is 3% cash back, last seen December 23, 2026.

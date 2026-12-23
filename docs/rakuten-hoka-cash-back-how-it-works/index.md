@@ -4,7 +4,7 @@ Source: https://itsworththefee.com/rakuten-hoka-cash-back-how-it-works/
 Rates read: 2026-12-23
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On December 23, 2026, Rakuten's page for Hoka showed 3% cash back. Rakuten's terms on that page, read December 23, 2026, say buying or paying with gift cards and e-gift cards earns nothing. That is the lowest of our 25 daily readings since Nov 29; the highest was 15%, last seen Nov 30. BeFrugal's page for Hoka showed 8% cash back the same morning.
+On December 23, 2026, Rakuten's page for Hoka showed 3% cash back. Rakuten's terms on that page, read December 23, 2026, say buying or paying with gift cards and e-gift cards earns nothing. That is the lowest of our 25 daily readings since Nov 29; the highest was 15%, last seen Nov 30. BeFrugal's page for Hoka showed 8% cash back the same morning, for up to $120 of a new member's first order, then 3%.
 
 ## Every reading of Hoka
 
@@ -51,7 +51,7 @@ Read 2026-12-23.
 ## Quick answers
 
 **What is the Rakuten cash back rate at Hoka today?**
-On December 23, 2026, Rakuten's page for Hoka showed 3% cash back. Rakuten's terms on that page, read December 23, 2026, say buying or paying with gift cards and e-gift cards earns nothing. That is the lowest of our 25 daily readings since Nov 29; the highest was 15%, last seen Nov 30. BeFrugal's page for Hoka showed 8% cash back the same morning.
+On December 23, 2026, Rakuten's page for Hoka showed 3% cash back. Rakuten's terms on that page, read December 23, 2026, say buying or paying with gift cards and e-gift cards earns nothing. That is the lowest of our 25 daily readings since Nov 29; the highest was 15%, last seen Nov 30. BeFrugal's page for Hoka showed 8% cash back the same morning, for up to $120 of a new member's first order, then 3%.
 
 **What is the highest Rakuten rate Hoka has shown?**
 The highest of our 25 daily readings since November 29, 2026 is 15% cash back, last seen November 30, 2026. The lowest is 3% cash back, last seen December 23, 2026.

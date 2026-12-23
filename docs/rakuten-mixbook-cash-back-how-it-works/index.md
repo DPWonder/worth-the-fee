@@ -4,7 +4,7 @@ Source: https://itsworththefee.com/rakuten-mixbook-cash-back-how-it-works/
 Rates read: 2026-12-23
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On December 23, 2026, Rakuten's page for Mixbook showed 4% cash back. Rakuten's terms on that page, read December 23, 2026, say a coupon or promo code not found on Rakuten voids the cash back. That is the lowest of our 22 daily readings since Dec 2; the highest was 12%, last seen Dec 13. BeFrugal's page for Mixbook showed up to 13% cash back the same morning.
+On December 23, 2026, Rakuten's page for Mixbook showed 4% cash back. Rakuten's terms on that page, read December 23, 2026, say a coupon or promo code not found on Rakuten voids the cash back. That is the lowest of our 22 daily readings since Dec 2; the highest was 12%, last seen Dec 13. BeFrugal's page for Mixbook showed up to 13% cash back the same morning, for new Mixbook customers on a new member's first BeFrugal order, 8% on a later one, 4% for repeat customers (6.5% on a new member's first order).
 
 ## Every reading of Mixbook
 
@@ -47,7 +47,7 @@ Read 2026-12-23.
 ## Quick answers
 
 **What is the Rakuten cash back rate at Mixbook today?**
-On December 23, 2026, Rakuten's page for Mixbook showed 4% cash back. Rakuten's terms on that page, read December 23, 2026, say a coupon or promo code not found on Rakuten voids the cash back. That is the lowest of our 22 daily readings since Dec 2; the highest was 12%, last seen Dec 13. BeFrugal's page for Mixbook showed up to 13% cash back the same morning.
+On December 23, 2026, Rakuten's page for Mixbook showed 4% cash back. Rakuten's terms on that page, read December 23, 2026, say a coupon or promo code not found on Rakuten voids the cash back. That is the lowest of our 22 daily readings since Dec 2; the highest was 12%, last seen Dec 13. BeFrugal's page for Mixbook showed up to 13% cash back the same morning, for new Mixbook customers on a new member's first BeFrugal order, 8% on a later one, 4% for repeat customers (6.5% on a new member's first order).
 
 **What is the highest Rakuten rate Mixbook has shown?**
 The highest of our 22 daily readings since December 2, 2026 is 12% cash back, last seen December 13, 2026. The lowest is 4% cash back, last seen December 23, 2026.

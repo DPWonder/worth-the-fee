@@ -82,7 +82,7 @@ An order paid with your own card, and claimed from the FSA afterwards if the pla
 
 Somebody who joins through a member's link gets one bonus at each site: at Rakuten {{rkbonus:now}} after {{rkbonus:spend}} of qualifying purchases within {{rkbonus:window}}, at BeFrugal $10 once $10 of cash back is earned within 365 days. The table adds it to the cash back on a $200 order paid with your own card. An order can go through one site only, and either bonus is paid weeks or months later. How each works: [Rakuten's bonus](/rakuten-50-bonus-how-it-works/) and [BeFrugal's](/befrugal-sign-up-bonus-how-it-works/).
 
-{{earnboth:200|1-800 Contacts, contact lenses=1-800 Contacts|LensCrafters=LensCrafters|Warby Parker=Warby Parker|GlassesUSA=GlassesUSA|EyeBuyDirect=EyeBuyDirect|Zenni=Zenni Optical|CVS=CVS|Walgreens=Walgreens|Sephora=Sephora}}
+{{earnboth:200|1-800 Contacts, contact lenses=1-800 Contacts|LensCrafters=LensCrafters|Warby Parker=Warby Parker|GlassesUSA=GlassesUSA|Zenni=Zenni Optical|CVS=CVS|Walgreens=Walgreens|Sephora=Sephora}}
 
 Prescriptions earn nothing at CVS and Walgreens through Rakuten, nor do COVID-19 tests at CVS. Whether an order paid with an FSA card counts toward a bonus is not confirmed. What counts at Rakuten is laid out in [what a qualifying purchase is](/rakuten-bonus-qualifying-purchase-what-counts/).
 

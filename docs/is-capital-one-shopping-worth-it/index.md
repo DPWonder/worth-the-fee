@@ -43,7 +43,7 @@ Where Capital One Shopping was furthest ahead that day (percentage rates only):
 | e.l.f. Cosmetics | 7.5% | 5% |
 | Instacart | Up to 3.5% | 1% |
 
-Counting BeFrugal as well, on December 4, 2026 Capital One Shopping had the highest rate of the three at 7 of 100 stores: AliExpress, DoorDash, eBay, Instacart, Lululemon, The North Face and Under Armour. These are headline rates and they change daily; Capital One Shopping's is paid in rewards for e-gift cards, Rakuten's in cash. The daily file is free on [the data page](/data/).
+Counting BeFrugal as well, at the rate every order earns there, on December 12, 2026 Capital One Shopping had the highest rate of the three at 10 of 100 stores: Chewy, DoorDash, e.l.f. Cosmetics, eBay, Hertz, Instacart, Lululemon, Neiman Marcus, Temu and Under Armour. Rates change daily; Capital One Shopping's is paid in rewards for e-gift cards, Rakuten's in cash. The daily file is free on [the data page](/data/).
 
 ## What it costs
 

@@ -5,7 +5,7 @@ Rate read from Rakuten: 2026-12-23
 Facts checked: 2026-12-23
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On December 23, 2026, Rakuten's page for Ulta showed up to 10% cash back (up to 10 Membership Rewards points per dollar if your Rakuten account is set to Amex points; our 30 daily readings since Nov 24 range from 2% to 15%). BeFrugal's page for Ulta showed 7% cash back the same morning.
+On December 23, 2026, Rakuten's page for Ulta showed up to 10% cash back (up to 10 Membership Rewards points per dollar if your Rakuten account is set to Amex points; our 30 daily readings since Nov 24 range from 2% to 15%). BeFrugal's page for Ulta showed 7% cash back the same morning, for up to $120 of a new member's first order, then 2%.
 
 Yes. On Wednesday, December 23, 2026, Rakuten's Ulta page showed up to 10% cash back, up from 2% on December 22. On Tuesday, December 15, 2026, Rakuten showed 2% cash back at Ulta Beauty, down from 10% on December 14 (no reading on the morning of December 16). On Monday, December 14, 2026, Rakuten showed 10% cash back at Ulta Beauty, up from 6% on December 11 to 13 and its usual 2% on December 2 to 10, after 10% on December 1 and 15% on Cyber Monday. Dior products, Marketplace items, gift cards and the part of an order paid with Ulta rewards earn nothing.
 

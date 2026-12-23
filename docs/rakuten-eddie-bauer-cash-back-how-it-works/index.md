@@ -4,7 +4,7 @@ Source: https://itsworththefee.com/rakuten-eddie-bauer-cash-back-how-it-works/
 Rates read: 2026-12-23
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On December 23, 2026, Rakuten's page for Eddie Bauer showed 2% cash back. That is the lowest of our 25 daily readings since Nov 29; the highest was 15%, last seen Nov 30. BeFrugal's page for Eddie Bauer showed 12% cash back the same morning.
+On December 23, 2026, Rakuten's page for Eddie Bauer showed 2% cash back. That is the lowest of our 25 daily readings since Nov 29; the highest was 15%, last seen Nov 30. BeFrugal's page for Eddie Bauer showed 12% cash back the same morning, for up to $120 of a new member's first order, then 7%.
 
 ## Every reading of Eddie Bauer
 
@@ -43,7 +43,7 @@ On December 23, 2026, Rakuten's page for Eddie Bauer showed 2% cash back. That i
 ## Quick answers
 
 **What is the Rakuten cash back rate at Eddie Bauer today?**
-On December 23, 2026, Rakuten's page for Eddie Bauer showed 2% cash back. That is the lowest of our 25 daily readings since Nov 29; the highest was 15%, last seen Nov 30. BeFrugal's page for Eddie Bauer showed 12% cash back the same morning.
+On December 23, 2026, Rakuten's page for Eddie Bauer showed 2% cash back. That is the lowest of our 25 daily readings since Nov 29; the highest was 15%, last seen Nov 30. BeFrugal's page for Eddie Bauer showed 12% cash back the same morning, for up to $120 of a new member's first order, then 7%.
 
 **What is the highest Rakuten rate Eddie Bauer has shown?**
 The highest of our 25 daily readings since November 29, 2026 is 15% cash back, last seen November 30, 2026. The lowest is 2% cash back, last seen December 23, 2026.

@@ -2,7 +2,8 @@
   var D = document, used;
   function money(c) { return '$' + (c / 100).toFixed(2).replace(/\B(?=(\d{3})+(?!\d))/g, ','); }
   function num(n) { return String(n).replace(/\B(?=(\d{3})+(?!\d))/g, ','); }
-  function cents(a, p) { return Math.floor(a * p + 0.5 + 1e-9); }
+  function round(x) { return Math.floor(x + 0.5 + 1e-9); }
+  function cents(a, p) { return round(a * p); }
   function add(p, t, strong) {
     if (strong) { var s = D.createElement('strong'); s.textContent = t; p.appendChild(s); } else p.appendChild(D.createTextNode(t));
   }
@@ -10,8 +11,12 @@
     var inp = box.querySelector('input'), res = box.querySelector('.ocres'), row = box.querySelector('.ocrow'),
       btns = box.querySelectorAll('.ocquick button'), store = box.getAttribute('data-store'),
       rk = parseFloat(box.getAttribute('data-rk')), bf = parseFloat(box.getAttribute('data-bf')),
-      up = box.hasAttribute('data-rk-upto') ? 'up to ' : '', bup = box.hasAttribute('data-bf-upto') ? 'up to ' : '';
+      say = box.getAttribute('data-bf-say') || '', bnew = +box.getAttribute('data-bf-first'), bcap = +box.getAttribute('data-bf-cap'), brest = box.hasAttribute('data-bf-rest') ? +box.getAttribute('data-bf-rest') : null, up = box.hasAttribute('data-rk-upto') ? 'up to ' : '', bup = box.hasAttribute('data-bf-upto') ? 'up to ' : '';
     if (!inp || !res || !(rk > 0)) return;
+    function bcents(a, first) {
+      var on = bcap ? Math.min(a, bcap) : a;
+      return first && bnew ? round(on * bnew + (a - on) * bf) : brest !== null && bcap && a > bcap ? round(bcap * bf + (a - bcap) * brest) : round(a * bf);
+    }
     function show() {
       var a = parseFloat(inp.value.replace(/[$,\s]/g, '')), c;
       [].forEach.call(btns, function (b) { b.setAttribute('aria-pressed', parseFloat(b.getAttribute('data-v')) === a); });
@@ -33,8 +38,8 @@
       }
       if (!over) add(res, '.');
       if (bf > 0) {
-        add(res, " At BeFrugal's headline rate of " + bup + bf + '%: ');
-        add(res, bup + money(cents(a, bf)), 1);
+        add(res, " At BeFrugal's " + (say || 'headline rate') + ' of ' + bup + bf + '%' + (brest !== null && bcap && a > bcap ? ' (' + brest + '% above $' + num(bcap) + ')' : '') + ': ');
+        add(res, bup + money(bcents(a)), 1);
         add(res, '.');
       }
       fresh(a, c, over);
@@ -43,14 +48,17 @@
       bplus = +box.getAttribute('data-bfplus'), bfrom = +box.getAttribute('data-bffrom'), no = has('data-bfno'), once = has('data-once'), limit = +box.getAttribute('data-limit'), sides = box.querySelectorAll('.occta a[data-side]');
     function fresh(a, c, over) {
       if (!out || !plus) return;
-      var ok = c > 0 && a >= asks, r = c + (ok ? plus * 100 : 0), e = bplus ? cents(a, bf) : 0, eok = bplus && !no && e >= bfrom * 100, s = e + (eok ? bplus * 100 : 0),
-        win = bplus && ok && s > r;
+      var ok = c > 0 && a >= asks, r = c + (ok ? plus * 100 : 0), e = bplus ? bcents(a, 1) : 0, eok = bplus && !no && e >= bfrom * 100, s = e + (eok ? bplus * 100 : 0),
+        win = bplus && ok && s > r,
+        later = brest !== null ? brest : bf, more = bnew > rk ? 'order' : bf > rk ? 'day' : '',
+        words = bnew ? bup + bnew + '% on ' + (bcap ? 'up to $' + num(bcap) + ' of ' : '') + 'a first order' : '';
       out.textContent = '';
       out.hidden = !!over;
       if (over) { [].forEach.call(sides, function (x) { x.hidden = x.getAttribute('data-side') !== 'bf'; }); return; }
       add(out, 'New to ' + (bplus ? 'both sites' : 'Rakuten') + '?' + (!bplus ? '' : win ? ' At this size BeFrugal can bring more.'
         : once ? (ok ? ' Rakuten can bring more on this order.' : '')
-        : bf <= rk ? ' Rakuten first: its headline rate here is at least as high, and its bonus is bigger.'
+        : later <= rk ? (more ? " Rakuten first: its bonus is bigger, and BeFrugal's higher rate holds for one " + more + ' only.'
+          : ' Rakuten first: its ' + (up ? 'top ' : say ? '' : 'headline ') + 'rate here is at least as high, and its bonus is bigger.')
         : bup ? (ok ? ' First order at Rakuten.' : ' The first $' + asks + ' at Rakuten.') + " BeFrugal's top rate here is higher, so compare before the next one."
         : (ok ? ' First order at Rakuten, the next ones' : ' The first $' + asks + ' at Rakuten, the orders after that') + ' at BeFrugal while its rate is higher.'), 1);
       add(out, ' If every item earns cash back, this ' + money(a * 100).replace(/\.00$/, '') + ' order brings ');
@@ -60,8 +68,8 @@
       if (bplus) {
         add(out, ok ? ' or ' : '; or ');
         add(out, bup + money(s), 1);
-        add(out, ' at BeFrugal' + (eok ? ' (' + bup + money(e) + ' and its $' + bplus + ' bonus)' : no ? ', whose $' + bplus + ' bonus does not count orders at ' + store
-          : ', which adds $' + bplus + ' once you have earned $' + bfrom + ' there'));
+        add(out, ' at BeFrugal' + (eok ? ' (' + bup + money(e) + (words ? ', ' + words + ',' : '') + ' and its $' + bplus + ' bonus)' : (words ? ' (' + words + ')' : '')
+          + (no ? ', whose $' + bplus + ' bonus does not count orders at ' + store : ', which adds $' + bplus + ' once you have earned $' + bfrom + ' there')));
       }
       add(out, '.');
       [].forEach.call(sides, function (x) { x.hidden = x.getAttribute('data-side') === 'bf' ? !win : !!(win && !bup); });

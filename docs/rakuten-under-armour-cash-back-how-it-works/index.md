@@ -5,7 +5,7 @@ Rate read from Rakuten: 2026-12-23
 Facts checked: 2026-12-22
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On December 23, 2026, Rakuten's page for Under Armour showed 2% cash back (2 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the lowest of our 30 daily readings since Nov 24). BeFrugal's page for Under Armour showed 13% cash back the same morning.
+On December 23, 2026, Rakuten's page for Under Armour showed 2% cash back (2 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the lowest of our 30 daily readings since Nov 24). BeFrugal's page for Under Armour showed 13% cash back the same morning, for up to $120 of a new member's first order, then 8%.
 
 For December 26, 2026, Upgraded Points lists Under Armour among 14 stores at 10% cash back on Rakuten; this site looked on December 23 and found no page of Rakuten's own about it.
 
@@ -13,7 +13,7 @@ Yes. On Tuesday, December 22, 2026, Rakuten's Under Armour page showed 2% cash b
 
 This page is information, not financial advice. Rates change daily, so check the store page on Rakuten on the day you buy. For this morning's headline rate at other stores, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
-**Read December 4, 2026:** the morning after its Big Deal Reveal day, this site's 5 AM Pacific reading of Rakuten's Under Armour page showed 10%, down from 20% on December 3 and still five times the 2% "was" rate. On a $120 order, 10% is $12.00, against $24.00 on December 3. The same morning BeFrugal read 16% for Under Armour and Capital One Shopping 25% in rewards; see [which cash back site pays most at Under Armour](/which-cash-back-site-pays-most-at-under-armour/). The next Big Deal Reveal store, LEGO, is on [Rakuten LEGO cash back, December 4](/rakuten-lego-cash-back-december-4-2026/).
+**Read December 4, 2026:** the morning after its Big Deal Reveal day, this site's 5 AM Pacific reading of Rakuten's Under Armour page showed 10%, down from 20% on December 3 and still five times the 2% "was" rate. On a $120 order, 10% is $12.00, against $24.00 on December 3. The same morning BeFrugal paid 11% at Under Armour (16% on up to $120 of a new member's first order) and Capital One Shopping 25% in rewards; see [which cash back site pays most at Under Armour](/which-cash-back-site-pays-most-at-under-armour/). The next Big Deal Reveal store, LEGO, is on [Rakuten LEGO cash back, December 4](/rakuten-lego-cash-back-december-4-2026/).
 
 ## The rate seen on December 3, 2026
 
@@ -25,7 +25,7 @@ This page is information, not financial advice. Rates change daily, so check the
 | Exclusions | Same list as on November 25 (below) |
 | Posting time | Added to the Rakuten account within one week |
 
-The page does not say when 20% ends. At 20%, a $65.00 pair of UA Motion Women's Joggers, a price shown on Rakuten's page that morning, would earn $13.00; at the 2% base it would earn $1.30. Taxes and shipping do not count. For every store's reading this morning, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/). What is raised today: [is Rakuten having a sale today](/is-rakuten-having-a-sale-today/).
+It was 10% the next morning, December 4. At 20%, a $65.00 pair of UA Motion Women's Joggers, a price shown on Rakuten's page that morning, would earn $13.00; at the 2% base it would earn $1.30. Taxes and shipping do not count. For every store's reading this morning, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/). What is raised today: [is Rakuten having a sale today](/is-rakuten-having-a-sale-today/).
 
 ### Daily readings
 
@@ -94,7 +94,7 @@ Prices shown on Rakuten's page that day put this in dollars: the UA Rival Fleece
 
 The page says cash back is added to the Rakuten account within one week, after the order is confirmed. Payment follows on Rakuten's four dates a year; see [when Rakuten pays](/rakuten-when-do-you-get-paid/). For another sportswear brand, see [Rakuten at Nike](/rakuten-nike-cash-back-how-it-works/).
 
-The same December 3 reading on BeFrugal (16%) and Capital One Shopping (25% in rewards) is in [the Big Deal Reveal stores on three sites](/rakuten-big-deal-reveal-stores-vs-befrugal-capital-one-shopping/). How Under Armour's coupon rule compares with 74 other stores is in [what does not earn Rakuten cash back](/what-does-not-earn-rakuten-cash-back/).
+The same December 3 reading on BeFrugal (11%) and Capital One Shopping (25% in rewards) is in [the Big Deal Reveal stores on three sites](/rakuten-big-deal-reveal-stores-vs-befrugal-capital-one-shopping/). How Under Armour's coupon rule compares with 74 other stores is in [what does not earn Rakuten cash back](/what-does-not-earn-rakuten-cash-back/).
 
 ## Who should skip it
 

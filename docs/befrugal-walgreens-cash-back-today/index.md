@@ -4,16 +4,17 @@ Source: https://itsworththefee.com/befrugal-walgreens-cash-back-today/
 Rates read: 2026-12-23
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On December 23, 2026, BeFrugal's Walgreens page showed a headline rate of 9%; Rakuten's showed 2% the same morning.
+On December 23, 2026, BeFrugal's Walgreens page showed a headline rate of 9%; Rakuten's showed 2% the same morning. BeFrugal's figure is for up to $120 of a new member's first order, then 4%.
 
 ## BeFrugal and Rakuten at Walgreens on December 23, 2026
 
 | Site | Rate on Dec 23 | Rate on Dec 22 |
 |---|---|---|
-| BeFrugal | 9% | 9% |
+| BeFrugal, the figure on its page | 9% | 9% |
+| BeFrugal, every order | 4% | 4% |
 | Rakuten | 2% | 2% |
 
-BeFrugal's headline rate was the higher of the two that morning, by 7 percentage points.
+BeFrugal's rate for every order was the higher of the two that morning, by 2 percentage points.
 
 ## Every BeFrugal reading on file for Walgreens
 
@@ -49,10 +50,10 @@ How BeFrugal's sign-up bonus works: https://itsworththefee.com/befrugal-sign-up-
 ## Quick answers
 
 **How much cash back does BeFrugal show at Walgreens today?**
-On December 23, 2026, BeFrugal's Walgreens page showed a headline rate of 9%; Rakuten's showed 2% the same morning. A rate can change within a day, so the rate BeFrugal shows when you activate is the one that counts.
+On December 23, 2026, BeFrugal's Walgreens page showed a headline rate of 9%; Rakuten's showed 2% the same morning. BeFrugal's figure is for up to $120 of a new member's first order, then 4%. A rate can change within a day, so the rate BeFrugal shows when you activate is the one that counts.
 
 **Does BeFrugal or Rakuten show more cash back at Walgreens today?**
-On December 23, 2026, BeFrugal's Walgreens page showed 9% and Rakuten's showed 2%. BeFrugal's headline rate was the higher of the two that morning, by 7 percentage points.
+On December 23, 2026, BeFrugal's Walgreens page showed 9% and Rakuten's showed 2%. BeFrugal's rate for every order was the higher of the two that morning, by 2 percentage points.
 
 **Has BeFrugal's rate at Walgreens changed since the reading before?**
 BeFrugal's headline rate at Walgreens was 9% on December 22, 2026 and 9% on December 23, 2026. It did not change between those two readings. 23 daily readings are on file for this store.

@@ -17,13 +17,15 @@
   });
   /* the calculator of the store pages, for this store */
   function draw(n, a, b) {
-    var old = D.getElementById('oc-amt'), amt = old ? old.value : '100', c, s, x, inp, line, note, over = F.l[n];
+    var old = D.getElementById('oc-amt'), amt = old ? old.value : '100', c, s, x, inp, line, note, over = F.l[n], rep = F.c[n];
+    if (rep) b = rep;   /* BeFrugal's rate for every order, and beside it what a first order or that one day earns (extras_tools.py _short) */
     hold.innerHTML = tpl;
     c = hold.querySelector('.ordercalc');
     function set(k, v) { if (v === null) c.removeAttribute(k); else c.setAttribute(k, v); }
     set('data-store', n);
     set('data-rk', a[0]); set('data-rk-upto', a[1] ? '' : null);
-    set('data-bf', b ? b[0] : null); set('data-bf-upto', b && b[1] ? '' : null);
+    set('data-bf', b ? b[0] : null); set('data-bf-upto', b && b[1] ? '' : null); set('data-bf-say', rep ? F.w[rep[2]] : null);
+    ['first', 'cap', 'rest'].forEach(function (k, i) { set('data-bf-' + k, rep && rep[3 + i] ? rep[3 + i] : null); });
     set('data-bfno', F.b.indexOf(n) >= 0 ? '' : null); set('data-once', F.o.indexOf(n) >= 0 ? '' : null);
     set('data-limit', over ? over[0] : null); set('data-over', over ? over[1] : null);
     if (!b) {
@@ -42,7 +44,7 @@
     /* what this store's terms leave out, never the example's (extras_tools.py pick_note writes the words) */
     c.querySelector('.ocnot').textContent = F.t[n] || (F.n.indexOf(n) >= 0 ? F.r : F.u).split('{s}').join(n);
     note = c.lastElementChild;
-    note.textContent = 'Headline rate' + (b ? 's' : '') + ' read ' + DAY + ' from ' + (b ? "each site's" : "Rakuten's") + ' public page for ' + n + '.' +
+    note.textContent = (rep ? 'Rates' : 'Headline rate' + (b ? 's' : '')) + ' read ' + DAY + ' from ' + (b ? "each site's" : "Rakuten's") + ' public page for ' + n + '.' +
       (a[1] || (b && b[1]) ? ' "Up to" means the top rate applies to some items only and most earn less.' : '') +
       " A rate can change within a day, so the store's page on " + (b ? 'each site' : 'Rakuten') + ' is the one that counts.';
     inp = c.querySelector('input');
@@ -71,15 +73,15 @@
       }
       return;
     }
-    var n = r.cells[0].textContent.trim(), rk = r.cells[1].firstChild.textContent.trim(), bf = r.cells[2].textContent.trim(), a = pct(rk), b = pct(bf), link = r.cells[0].querySelector('a');
+    var n = r.cells[0].textContent.trim(), rk = r.cells[1].firstChild.textContent.trim(), bf = r.cells[2].firstChild.textContent.trim(), small = r.cells[2].querySelector('small'), a = pct(rk), b = pct(bf), link = r.cells[0].querySelector('a');
     if (now == n) return;
     now = n;
     out.textContent = '';
     put(out, n, 1);
     put(out, ', read ' + DAY + ': ' + (rk == 'None' && bf == 'None' ? 'neither site showed cash back, so an order there earns nothing through either.'
-      : say(rk) + ' at Rakuten, ' + say(bf) + ' at BeFrugal.'));
+      : say(rk) + ' at Rakuten, ' + say(bf) + ' at BeFrugal' + (small ? ' (' + small.textContent + ')' : '') + '.'));
     if (rk == 'None' && bf != 'None') put(out, ' An order there earns nothing through Rakuten and does not count toward its new-member bonus.' +
-      (b ? " At BeFrugal's headline rate every $100 that earns cash back brings " + (b[1] ? 'up to ' : '') + money(+b[0]) + '.' + (b[1] ? ' "Up to" means the top rate applies to some items only and most earn less.' : '') : ''));
+      (b ? " At BeFrugal's " + (F.c[n] ? F.w[F.c[n][2]] : 'headline rate') + ' every $100 that earns cash back brings ' + (b[1] ? 'up to ' : '') + money(+b[0]) + '.' + (b[1] ? ' "Up to" means the top rate applies to some items only and most earn less.' : '') : ''));
     else if (!a && rk != 'None' || !b && bf != 'None') put(out, ' A dollar amount comes with conditions of its own, so read them on that site\'s store page; it is not in a sum here.');
     if (link) {
       put(out, ' ');

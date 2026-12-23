@@ -5,7 +5,7 @@ Rate read from Rakuten: 2026-12-23
 Facts checked: 2026-12-14
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On December 23, 2026, Rakuten's page for J.Crew showed 2% cash back (2 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the lowest of our 30 daily readings since Nov 24). BeFrugal's page for J.Crew showed 8% cash back the same morning.
+On December 23, 2026, Rakuten's page for J.Crew showed 2% cash back (2 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the lowest of our 30 daily readings since Nov 24). BeFrugal's page for J.Crew showed 8% cash back the same morning, for up to $120 of a new member's first order, then 3%.
 
 Yes, Rakuten pays cash back at J.Crew. On Monday, December 14, 2026, Rakuten's J.Crew page showed 2% cash back, the same as on every morning since November 25, when it showed no raised rate two days before Black Friday. On November 24 it showed 10%. Gift cards, gift wrapping, monogramming and "critters" earn nothing, and an order that uses a 6-digit numeric coupon code earns nothing.
 

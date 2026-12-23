@@ -2,20 +2,20 @@
 
 Source: https://itsworththefee.com/befrugal-booking-com-cash-back-today/
 Rates read: 2026-12-23
-Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
+Publisher: Worth the Fee (independent; this page carries disclosed referral links)
 
-On December 23, 2026, BeFrugal's Booking.com page showed a headline rate of up to 11%; Rakuten's showed up to 8% the same morning. An "up to" rate is a ceiling: it applies to some items or categories only, and most earn less.
+On December 23, 2026, BeFrugal's Booking.com page showed a headline rate of up to 11%; Rakuten's showed up to 8% the same morning. BeFrugal's figure is for a new member's first order, then up to 6%. An "up to" rate is a ceiling: it applies to some items or categories only, and most earn less.
 
 ## What earns the top BeFrugal rate at Booking.com?
 
-BeFrugal's headline for Booking.com, up to 11%, is one line of a longer list. Read December 23, 2026, its page for the store gave these rates:
+BeFrugal's standard rate for Booking.com, up to 6%, is one line of a longer list. Read December 23, 2026, its page and the terms behind it gave these rates for every order; a new member's first order earns more, up to 11% for a new member's first order, then up to 6%:
 
 | Rate | On a $100 order | What earns it |
 |---|---|---|
-| 11% | $11.00 | Cars Pay Now |
-| 7.33% | $7.33 | Attractions; Accommodations; Airport Taxis |
-| 6.96% | $6.96 | Cars Pay Local |
-| $3.67 | a flat amount | Flights |
+| 6% | $6.00 | Cars Pay Now |
+| 4% | $4.00 | Attractions; Accommodations; Airport Taxis |
+| 3.8% | $3.80 | Cars Pay Local |
+| $2 | a flat amount | Flights |
 
 The names in the table are BeFrugal's own. Its terms on the same page can leave an item out as well, and a rate can change within a day, so what the page shows when you activate is what counts.
 
@@ -23,10 +23,11 @@ The names in the table are BeFrugal's own. Its terms on the same page can leave 
 
 | Site | Rate on Dec 23 | Rate on Dec 22 |
 |---|---|---|
-| BeFrugal | Up to 11% | Up to 11% |
+| BeFrugal, the figure on its page | Up to 11% | Up to 11% |
+| BeFrugal, every order | Up to 6% | Up to 6% |
 | Rakuten | Up to 8% | Up to 8% |
 
-BeFrugal's headline rate was the higher of the two that morning, by 3 percentage points. A gap between headline rates is not the gap on a given item.
+Rakuten's rate was the higher of the two that morning, for every order, by 2 percentage points. A gap between two top rates is not the gap on a given item. On a new member's first BeFrugal order BeFrugal showed more, up to 11%.
 
 ## Every BeFrugal reading on file for Booking.com
 
@@ -62,10 +63,10 @@ How BeFrugal's sign-up bonus works: https://itsworththefee.com/befrugal-sign-up-
 ## Quick answers
 
 **How much cash back does BeFrugal show at Booking.com today?**
-On December 23, 2026, BeFrugal's Booking.com page showed a headline rate of up to 11%; Rakuten's showed up to 8% the same morning. An "up to" rate is a ceiling: it applies to some items or categories only, and most earn less. A rate can change within a day, so the rate BeFrugal shows when you activate is the one that counts.
+On December 23, 2026, BeFrugal's Booking.com page showed a headline rate of up to 11%; Rakuten's showed up to 8% the same morning. BeFrugal's figure is for a new member's first order, then up to 6%. An "up to" rate is a ceiling: it applies to some items or categories only, and most earn less. A rate can change within a day, so the rate BeFrugal shows when you activate is the one that counts.
 
 **Does BeFrugal or Rakuten show more cash back at Booking.com today?**
-On December 23, 2026, BeFrugal's Booking.com page showed up to 11% and Rakuten's showed up to 8%. BeFrugal's headline rate was the higher of the two that morning, by 3 percentage points. A gap between headline rates is not the gap on a given item.
+On December 23, 2026, BeFrugal's Booking.com page showed up to 11% and Rakuten's showed up to 8%. Rakuten's rate was the higher of the two that morning, for every order, by 2 percentage points. A gap between two top rates is not the gap on a given item. On a new member's first BeFrugal order BeFrugal showed more, up to 11%.
 
 **Has BeFrugal's rate at Booking.com changed since the reading before?**
 BeFrugal's headline rate at Booking.com was up to 11% on December 22, 2026 and up to 11% on December 23, 2026. It did not change between those two readings. 23 daily readings are on file for this store.

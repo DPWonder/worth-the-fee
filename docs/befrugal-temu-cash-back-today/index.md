@@ -4,27 +4,17 @@ Source: https://itsworththefee.com/befrugal-temu-cash-back-today/
 Rates read: 2026-12-23
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On December 23, 2026, BeFrugal's Temu page showed a headline rate of up to 45%; Rakuten's showed 2% the same morning. An "up to" rate is a ceiling: it applies to some items or categories only, and most earn less.
-
-## What earns the top BeFrugal rate at Temu?
-
-BeFrugal's headline for Temu, up to 45%, is one line of a longer list. Read December 23, 2026, its page for the store gave these rates:
-
-| Rate | On a $100 order | What earns it |
-|---|---|---|
-| 45% | $45.00 | New Temu Customer Order |
-| 6% | $6.00 | Existing Temu Customer Order |
-
-The names in the table are BeFrugal's own. Its terms on the same page can leave an item out as well, and a rate can change within a day, so what the page shows when you activate is what counts.
+On December 23, 2026, BeFrugal's Temu page showed a headline rate of up to 45%; Rakuten's showed 2% the same morning. BeFrugal's figure is for new Temu customers, 6% for repeat customers.
 
 ## BeFrugal and Rakuten at Temu on December 23, 2026
 
 | Site | Rate on Dec 23 | Rate on Dec 22 |
 |---|---|---|
-| BeFrugal | Up to 45% | Up to 45% |
+| BeFrugal, the figure on its page | Up to 45% | Up to 45% |
+| BeFrugal, every order | 6% | 6% |
 | Rakuten | 2% | 2% |
 
-BeFrugal's headline rate was the higher of the two that morning, by 43 percentage points. A gap between headline rates is not the gap on a given item.
+BeFrugal's rate for every order was the higher of the two that morning, by 4 percentage points. A gap between two top rates is not the gap on a given item.
 
 ## Every BeFrugal reading on file for Temu
 
@@ -60,10 +50,10 @@ How BeFrugal's sign-up bonus works: https://itsworththefee.com/befrugal-sign-up-
 ## Quick answers
 
 **How much cash back does BeFrugal show at Temu today?**
-On December 23, 2026, BeFrugal's Temu page showed a headline rate of up to 45%; Rakuten's showed 2% the same morning. An "up to" rate is a ceiling: it applies to some items or categories only, and most earn less. A rate can change within a day, so the rate BeFrugal shows when you activate is the one that counts.
+On December 23, 2026, BeFrugal's Temu page showed a headline rate of up to 45%; Rakuten's showed 2% the same morning. BeFrugal's figure is for new Temu customers, 6% for repeat customers. A rate can change within a day, so the rate BeFrugal shows when you activate is the one that counts.
 
 **Does BeFrugal or Rakuten show more cash back at Temu today?**
-On December 23, 2026, BeFrugal's Temu page showed up to 45% and Rakuten's showed 2%. BeFrugal's headline rate was the higher of the two that morning, by 43 percentage points. A gap between headline rates is not the gap on a given item.
+On December 23, 2026, BeFrugal's Temu page showed up to 45% and Rakuten's showed 2%. BeFrugal's rate for every order was the higher of the two that morning, by 4 percentage points. A gap between two top rates is not the gap on a given item.
 
 **Has BeFrugal's rate at Temu changed since the reading before?**
 BeFrugal's headline rate at Temu was up to 45% on December 22, 2026 and up to 45% on December 23, 2026. It did not change between those two readings. 23 daily readings are on file for this store.

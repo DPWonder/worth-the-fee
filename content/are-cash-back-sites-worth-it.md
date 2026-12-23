@@ -4,10 +4,10 @@ slug: are-cash-back-sites-worth-it
 description: "Yes for orders you already plan. On {{bf:day}}, $100 earned {{bfearn:100}} on BeFrugal and {{rkearn:100}} on Rakuten at the middle rate. When you are paid."
 topic: more
 cta: befrugal, rakuten, capitaloneshopping
-checked: 2026-12-22
+checked: 2026-12-23
 ---
 
-Yes, for orders you were already going to place. At the middle headline rate on {{bf:day}}, among the stores that paid a percentage of the {{bf:both}} this site reads on both sites every morning, a $100 online order earned {{bfearn:100}} through BeFrugal and {{rkearn:100}} through Rakuten. Both are free to join. What it costs you is time: the money arrives weeks or months after the order, and each site has rules that can void it.
+Yes, for orders you were already going to place. At the middle rate for every order on {{bf:day}}, among the stores that paid a percentage of the {{bf:both}} this site reads on both sites every morning, a $100 online order earned {{bfearn:100}} through BeFrugal and {{rkearn:100}} through Rakuten. Both are free to join. What it costs you is time: the money arrives weeks or months after the order, and each site has rules that can void it.
 
 This page is information, not financial advice. The buttons on this page are this site's own referral links; what each pays the person who runs this site is stated beside the button.
 
@@ -17,7 +17,7 @@ You start at the cash back site, click through to the store and buy there as usu
 
 ## What an order earns at today's rates
 
-The middle rate is the one with as many stores above it as below it, among the stores that showed a percentage on {{bf:day}}: {{bf:bfmid}} at {{bf:bfmidn}} stores on BeFrugal and {{bf:rkmid}} at {{bf:rkmidn}} on Rakuten. Rates that say "up to" are counted at their top, so an actual order can earn less.
+The middle rate is the one with as many stores above it as below it, among the stores that showed a percentage on {{bf:day}}: {{bf:bfmid}} at {{bf:bfmidn}} stores on BeFrugal and {{bf:rkmid}} at {{bf:rkmidn}} on Rakuten. BeFrugal is counted at the rate every order earns; a new member's first order there earns more, usually on up to $120 of it. Rates that say "up to" are counted at their top, so an actual order can earn less.
 
 | Order | BeFrugal at {{bf:bfmid}} | Rakuten at {{bf:rkmid}} |
 |---|---|---|
@@ -30,9 +30,9 @@ Rakuten pays more on its sale days: [what 500 stores paid, morning by morning](/
 
 ## Which one pays more at your store
 
-Of the {{bf:both}} stores, the higher headline rate on {{bf:day}} was BeFrugal's at {{bf:higher}} and Rakuten's at {{bf:rakuten}}; {{bf:same}} were the same, most of them because neither site paid anything, and {{bf:notcompared}} could not be compared. At 157 stores the same site was ahead on every one of the 15 mornings from December 7 to 21, 2026: BeFrugal at 122, and Rakuten at 35, Apple, Dyson and The North Face among them.
+Of the {{bf:both}} stores, the higher rate for every order on {{bf:day}} was BeFrugal's at {{bf:higher}} and Rakuten's at {{bf:rakuten}}; {{bf:same}} were the same, at about 30 of them because neither site paid anything, and {{bf:notcompared}} could not be compared. At 139 stores the same site was ahead on every one of the 15 mornings from December 7 to 21, 2026: Rakuten at 82, Apple, Dyson and The North Face among them, and BeFrugal at 57.
 
-| Store | BeFrugal | Rakuten |
+| Store | BeFrugal, every order | Rakuten |
 |---|---|---|
 | Apple | {{bfrate:Apple}} | {{rkrate:Apple}} |
 | Best Buy | {{bfrate:Best Buy}} | {{rkrate:Best Buy}} |
@@ -41,7 +41,7 @@ Of the {{bf:both}} stores, the higher headline rate on {{bf:day}} was BeFrugal's
 | The North Face | {{bfrate:The North Face}} | {{rkrate:The North Face}} |
 | Walmart | {{bfrate:Walmart}} | {{rkrate:Walmart}} |
 
-Every store is on [which cash back site pays most today](/which-cash-back-site-pays-most-today/). With Capital One Shopping counted too, at 100 stores on December 4, 2026, the highest rate was BeFrugal's at 66, Rakuten's at 18 and Capital One Shopping's at 7 (63, 22 and 5 on December 12): [which cash back site pays most, counted](/best-cash-back-site-2026/).
+Every store is on [which cash back site pays most today](/which-cash-back-site-pays-most-today/).{{bfday:Apple|Best Buy|Dyson|Sephora|The North Face|Walmart}} With Capital One Shopping counted too, at 100 stores on December 12, 2026, the highest rate was Rakuten's at 39, BeFrugal's at 35 and Capital One Shopping's at 10: [which cash back site pays most, counted](/best-cash-back-site-2026/).
 
 ## How long until you are paid
 

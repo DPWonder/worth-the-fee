@@ -4,7 +4,7 @@ Source: https://itsworththefee.com/rakuten-reebok-cash-back-how-it-works/
 Rates read: 2026-12-23
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On December 23, 2026, Rakuten's page for Reebok showed 4% cash back. Rakuten's terms on that page, read December 3, 2026, say gift cards and resale orders earn nothing, and an outside code may void the cash back. It showed the same headline rate on all 25 days we read it since Nov 29. BeFrugal's page for Reebok showed 15% cash back the same morning.
+On December 23, 2026, Rakuten's page for Reebok showed 4% cash back. Rakuten's terms on that page, read December 3, 2026, say gift cards and resale orders earn nothing, and an outside code may void the cash back. It showed the same headline rate on all 25 days we read it since Nov 29. BeFrugal's page for Reebok showed 15% cash back the same morning, for up to $120 of a new member's first order, then 10%.
 
 ## Every reading of Reebok
 
@@ -51,7 +51,7 @@ Read 2026-12-03.
 ## Quick answers
 
 **What is the Rakuten cash back rate at Reebok today?**
-On December 23, 2026, Rakuten's page for Reebok showed 4% cash back. Rakuten's terms on that page, read December 3, 2026, say gift cards and resale orders earn nothing, and an outside code may void the cash back. It showed the same headline rate on all 25 days we read it since Nov 29. BeFrugal's page for Reebok showed 15% cash back the same morning.
+On December 23, 2026, Rakuten's page for Reebok showed 4% cash back. Rakuten's terms on that page, read December 3, 2026, say gift cards and resale orders earn nothing, and an outside code may void the cash back. It showed the same headline rate on all 25 days we read it since Nov 29. BeFrugal's page for Reebok showed 15% cash back the same morning, for up to $120 of a new member's first order, then 10%.
 
 **What is the highest Rakuten rate Reebok has shown?**
 Every one of our 25 daily readings since November 29, 2026 showed 4% cash back, so there is no higher or lower reading to compare.

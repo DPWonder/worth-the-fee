@@ -4,7 +4,7 @@ Source: https://itsworththefee.com/rakuten-groupon-cash-back-how-it-works/
 Rates read: 2026-12-23
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On December 23, 2026, Rakuten's page for Groupon showed 17% cash back. That is the highest of our 25 daily readings since Nov 29; the lowest was 2%, last seen Dec 21. BeFrugal's page for Groupon showed up to 12% cash back the same morning.
+On December 23, 2026, Rakuten's page for Groupon showed 17% cash back. That is the highest of our 25 daily readings since Nov 29; the lowest was 2%, last seen Dec 21. BeFrugal's page for Groupon showed up to 12% cash back the same morning, for new Groupon customers on a new member's first BeFrugal order, 7% on a later one, up to 4% for repeat customers (up to 6.85% on a new member's first order).
 
 ## Every reading of Groupon
 
@@ -43,7 +43,7 @@ On December 23, 2026, Rakuten's page for Groupon showed 17% cash back. That is t
 ## Quick answers
 
 **What is the Rakuten cash back rate at Groupon today?**
-On December 23, 2026, Rakuten's page for Groupon showed 17% cash back. That is the highest of our 25 daily readings since Nov 29; the lowest was 2%, last seen Dec 21. BeFrugal's page for Groupon showed up to 12% cash back the same morning.
+On December 23, 2026, Rakuten's page for Groupon showed 17% cash back. That is the highest of our 25 daily readings since Nov 29; the lowest was 2%, last seen Dec 21. BeFrugal's page for Groupon showed up to 12% cash back the same morning, for new Groupon customers on a new member's first BeFrugal order, 7% on a later one, up to 4% for repeat customers (up to 6.85% on a new member's first order).
 
 **What is the highest Rakuten rate Groupon has shown?**
 The highest of our 25 daily readings since November 29, 2026 is 17% cash back, last seen December 23, 2026. The lowest is 2% cash back, last seen December 21, 2026.

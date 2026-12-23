@@ -13,7 +13,7 @@ On {{rates_read}}, Rakuten's pages showed {{rate:Dyson}} cash back at Dyson's ow
 
 A line that is missing had no rate of its own this morning. Rakuten's list for Best Buy does not say which of its two Dyson lines a hair tool falls under, so plan with the lower one. Ulta's page at Rakuten named Dyson and the Airwrap among its beauty tools when it was read on December 5.
 
-BeFrugal, another cash back site, showed {{bfrate:Dyson}} at Dyson, {{bfrate:Ulta}} at Ulta and {{bfrate:Sephora}} at Sephora in its newest reading. An order can earn on one cash back site only; [which site pays most at Dyson](/which-cash-back-site-pays-most-at-dyson/) sets them side by side.
+BeFrugal, another cash back site, had a standard rate of {{bfstd:Dyson}} at Dyson, {{bfstd:Ulta}} at Ulta and {{bfstd:Sephora}} at Sephora in the newest reading; a new member's first order there can earn more, and so can an order on a day with a raised rate. An order can earn on one cash back site only; [which site pays most at Dyson](/which-cash-back-site-pays-most-at-dyson/) sets them side by side.
 
 This page is information, not financial advice. The rate on the store's Rakuten page when you start the trip is the one that counts. Cash back is paid on the price after discounts, before tax and shipping.
 

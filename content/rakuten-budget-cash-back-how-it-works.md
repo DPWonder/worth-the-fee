@@ -50,7 +50,7 @@ This site reads several car rental pages on Rakuten every morning. Here is how t
 | Enterprise | No cash back shown | Not applicable |
 | Alamo | No cash back shown | Not applicable |
 
-The Avis details are on [Rakuten Avis cash back](/rakuten-avis-cash-back-how-it-works/). On the same morning, BeFrugal's page for Budget showed no cash back, while BeFrugal read 7% for Avis. Capital One Shopping was not read for Budget.
+The Avis details are on [Rakuten Avis cash back](/rakuten-avis-cash-back-how-it-works/). On the same morning, BeFrugal's page for Budget showed no cash back, while its page for Avis showed 7% for up to $120 of a new member's first order, then 2%. Capital One Shopping was not read for Budget.
 
 ## What 5% comes to on a rental
 

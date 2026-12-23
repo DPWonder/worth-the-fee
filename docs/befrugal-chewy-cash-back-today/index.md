@@ -2,18 +2,19 @@
 
 Source: https://itsworththefee.com/befrugal-chewy-cash-back-today/
 Rates read: 2026-12-23
-Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
+Publisher: Worth the Fee (independent; this page carries disclosed referral links)
 
-On December 23, 2026, BeFrugal's Chewy page showed a headline rate of 6%; Rakuten's showed 2% the same morning.
+On December 23, 2026, BeFrugal's Chewy page showed a headline rate of 6%; Rakuten's showed 2% the same morning. BeFrugal's figure is for up to $120 of a new member's first order, then 1%.
 
 ## BeFrugal and Rakuten at Chewy on December 23, 2026
 
 | Site | Rate on Dec 23 | Rate on Dec 22 |
 |---|---|---|
-| BeFrugal | 6% | 6% |
+| BeFrugal, the figure on its page | 6% | 6% |
+| BeFrugal, every order | 1% | 1% |
 | Rakuten | 2% | 2% |
 
-BeFrugal's headline rate was the higher of the two that morning, by 4 percentage points.
+Rakuten's rate was the higher of the two that morning, for every order, by 1 percentage point. On a new member's first BeFrugal order BeFrugal showed more, 6%.
 
 ## Every BeFrugal reading on file for Chewy
 
@@ -49,10 +50,10 @@ How BeFrugal's sign-up bonus works: https://itsworththefee.com/befrugal-sign-up-
 ## Quick answers
 
 **How much cash back does BeFrugal show at Chewy today?**
-On December 23, 2026, BeFrugal's Chewy page showed a headline rate of 6%; Rakuten's showed 2% the same morning. A rate can change within a day, so the rate BeFrugal shows when you activate is the one that counts.
+On December 23, 2026, BeFrugal's Chewy page showed a headline rate of 6%; Rakuten's showed 2% the same morning. BeFrugal's figure is for up to $120 of a new member's first order, then 1%. A rate can change within a day, so the rate BeFrugal shows when you activate is the one that counts.
 
 **Does BeFrugal or Rakuten show more cash back at Chewy today?**
-On December 23, 2026, BeFrugal's Chewy page showed 6% and Rakuten's showed 2%. BeFrugal's headline rate was the higher of the two that morning, by 4 percentage points.
+On December 23, 2026, BeFrugal's Chewy page showed 6% and Rakuten's showed 2%. Rakuten's rate was the higher of the two that morning, for every order, by 1 percentage point. On a new member's first BeFrugal order BeFrugal showed more, 6%.
 
 **Has BeFrugal's rate at Chewy changed since the reading before?**
 BeFrugal's headline rate at Chewy was 6% on December 22, 2026 and 6% on December 23, 2026. It did not change between those two readings. 23 daily readings are on file for this store.

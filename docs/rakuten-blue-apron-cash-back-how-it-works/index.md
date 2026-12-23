@@ -4,7 +4,7 @@ Source: https://itsworththefee.com/rakuten-blue-apron-cash-back-how-it-works/
 Rates read: 2026-12-23
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On December 23, 2026, Rakuten's page for Blue Apron showed 20% cash back. Rakuten's terms on that page, read December 23, 2026, say cash back is for first-time orders only, one per member. It showed the same headline rate on all 22 days we read it since Dec 2. BeFrugal's page for Blue Apron showed up to 10% cash back the same morning.
+On December 23, 2026, Rakuten's page for Blue Apron showed 20% cash back. Rakuten's terms on that page, read December 23, 2026, say cash back is for first-time orders only, one per member. It showed the same headline rate on all 22 days we read it since Dec 2. BeFrugal's page for Blue Apron showed up to 10% cash back the same morning, for new Blue Apron customers on a new member's first BeFrugal order, 5% on a later one, 3% for repeat customers (6% on a new member's first order).
 
 ## Every reading of Blue Apron
 
@@ -49,7 +49,7 @@ Read 2026-12-23.
 ## Quick answers
 
 **What is the Rakuten cash back rate at Blue Apron today?**
-On December 23, 2026, Rakuten's page for Blue Apron showed 20% cash back. Rakuten's terms on that page, read December 23, 2026, say cash back is for first-time orders only, one per member. It showed the same headline rate on all 22 days we read it since Dec 2. BeFrugal's page for Blue Apron showed up to 10% cash back the same morning.
+On December 23, 2026, Rakuten's page for Blue Apron showed 20% cash back. Rakuten's terms on that page, read December 23, 2026, say cash back is for first-time orders only, one per member. It showed the same headline rate on all 22 days we read it since Dec 2. BeFrugal's page for Blue Apron showed up to 10% cash back the same morning, for new Blue Apron customers on a new member's first BeFrugal order, 5% on a later one, 3% for repeat customers (6% on a new member's first order).
 
 **What is the highest Rakuten rate Blue Apron has shown?**
 Every one of our 22 daily readings since December 2, 2026 showed 20% cash back, so there is no higher or lower reading to compare.

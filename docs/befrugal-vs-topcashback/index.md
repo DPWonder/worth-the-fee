@@ -1,28 +1,28 @@
 # BeFrugal vs TopCashback: which pays more? 11 stores read December 4, 2026
 
 Source: https://itsworththefee.com/befrugal-vs-topcashback/
-Facts checked: 2026-12-04
+Facts checked: 2026-12-23
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-Neither pays more everywhere: at 11 well-known stores read on December 4, 2026, BeFrugal's headline rate was higher at 5 (including Kohl's, Old Navy and Walmart), TopCashback's at 4 (including Sephora, Target and Home Depot), and 2 were equal (Nike and Best Buy). Both are free to join and pay on request; BeFrugal states a $0.01 minimum, while TopCashback's help pages and terms, read the same day, state no minimum.
+Neither pays more everywhere: at 11 well-known stores read on December 4, 2026, TopCashback's rate was higher at 4 (Expedia, Home Depot, Sephora and Target), BeFrugal's at 2 (Macy's and Walmart), and 5 were equal (Best Buy, Chewy, Kohl's, Nike and Old Navy). A new member's first BeFrugal order earned more than that at five stores: Kohl's, Old Navy, Chewy, Walmart and Expedia, 5 or 6 points on top, at the first three on up to $120. Both are free to join and pay on request; BeFrugal states a $0.01 minimum, while TopCashback's help pages and terms, read the same day, state no minimum.
 
 This page is information, not financial advice. The button on this page is this site's own BeFrugal refer-a-friend link; what it pays the person who runs this site is stated beside the button.
 
 ## Rates at 11 stores, December 4, 2026
 
-BeFrugal and Rakuten figures are this site's daily readings of each site's public store page on December 4, 2026. TopCashback figures were read on its public store pages later the same day, signed out. Rates can change within a day, and a signed-in member may see other figures.
+BeFrugal and Rakuten figures are this site's daily readings of each site's public store page on December 4, 2026. BeFrugal's column has the rate for every order (at Macy's, Sephora, Home Depot and Target that can be a rate for one day only); what its page showed for a new member's first order stands in brackets, split as its terms gave the two on December 23. TopCashback figures were read on its public store pages later the same day, signed out. Rates can change within a day, and a signed-in member may see other figures.
 
 | Store | BeFrugal | TopCashback | Rakuten | Higher of BeFrugal and TopCashback |
 |---|---|---|---|---|
-| Kohl's | 7% | 2% | 2% | BeFrugal |
-| Old Navy | 9% | 4% | 2% | BeFrugal |
-| Chewy | 6% | 1% | 4% | BeFrugal |
+| Kohl's | 2% (first order 7%) | 2% | 2% | Equal |
+| Old Navy | 4% (first order 9%) | 4% | 2% | Equal |
+| Chewy | 1% (first order 6%) | 1% | 4% | Equal |
 | Macy's | 7.5% | 7% | 6% | BeFrugal |
-| Walmart | Up to 18% | Up to 8% | None | BeFrugal |
+| Walmart | Up to 12% (first order up to 18%) | Up to 8% | None | BeFrugal |
 | Sephora | 5% | 7% | 2% | TopCashback |
 | Target | 0.1% | 2% | 1% | TopCashback |
 | Home Depot | Up to 10.1% | Up to 16% | None | TopCashback |
-| Expedia | Up to 11% | Up to 12% | Up to 3% | TopCashback |
+| Expedia | Up to 6% (first order up to 11%) | Up to 12% | Up to 3% | TopCashback |
 | Nike | 6% | 6% | 4% | Equal |
 | Best Buy | Up to 12% | Up to 12% | Up to 6% | Equal |
 
@@ -30,7 +30,7 @@ Eleven stores is a small sample. For a wider daily count, see [which cash back s
 
 Worked at these rates, on a $100 order before tax and shipping:
 
-- Kohl's: $7.00 on BeFrugal, $2.00 on TopCashback.
+- Kohl's: $2.00 on either site, and $7.00 on BeFrugal if it is the first order you place through BeFrugal.
 - Sephora: $7.00 on TopCashback, $5.00 on BeFrugal.
 - Target: $2.00 on TopCashback, $0.10 on BeFrugal.
 
@@ -89,13 +89,13 @@ BeFrugal's refer-a-friend page, read December 4, 2026, gives a new member $10 af
 ## Who should skip it
 
 - Skip BeFrugal for an order where TopCashback's rate is higher, as at Sephora and Target on December 4.
-- Skip TopCashback for an order where BeFrugal's rate is higher, as at Kohl's and Old Navy.
+- Skip TopCashback for an order where BeFrugal's rate is higher, as at Walmart, or for your first BeFrugal order at Kohl's or Old Navy.
 - Skip both for one order at the same time. Only one site can track a purchase, and BeFrugal's FAQ says other cash back extensions remove its tracking.
 
 ## Quick answers
 
 **Does BeFrugal or TopCashback pay more?**
-Neither everywhere. At 11 stores read December 4, 2026, BeFrugal was higher at 5, TopCashback at 4, and 2 were equal.
+Neither everywhere. At 11 stores read December 4, 2026, TopCashback was higher at 4, BeFrugal at 2, and 5 were equal. A new member's first BeFrugal order earned more at five stores: Kohl's, Old Navy, Chewy, Walmart and Expedia.
 
 **Which has the bigger rate guarantee?**
 BeFrugal's terms match 125% of a higher rate, claimed within 24 hours, capped at $25 per transaction; TopCashback's pay 110%, claimed within 7 days.

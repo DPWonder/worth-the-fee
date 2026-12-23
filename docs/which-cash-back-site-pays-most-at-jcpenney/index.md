@@ -4,7 +4,7 @@ Source: https://itsworththefee.com/which-cash-back-site-pays-most-at-jcpenney/
 Rates read: 2026-12-23
 Publisher: Worth the Fee (independent; this page carries disclosed referral links)
 
-On December 23, 2026, of the two sites read that day, BeFrugal showed the higher headline rate at JCPenney, 1.8% against no cash back on Rakuten. Capital One Shopping has not been read since December 14, 2026 and is not ranked.
+On December 23, 2026, of the two sites read that day, BeFrugal had the higher rate at JCPenney, 1.8% against no cash back on Rakuten. Capital One Shopping has not been read since December 14, 2026 and is not ranked.
 
 | Site | JCPenney, 2026-12-23 |
 |---|---|
@@ -18,7 +18,7 @@ This page is information, not financial advice.
 
 ## Which cash back site pays the most at JCPenney today?
 
-On December 23, 2026, of the two sites read that day, BeFrugal showed the higher headline rate at JCPenney, 1.8% against no cash back on Rakuten. Capital One Shopping has not been read since December 14, 2026 and is not ranked.
+On December 23, 2026, of the two sites read that day, BeFrugal had the higher rate at JCPenney, 1.8% against no cash back on Rakuten. Capital One Shopping has not been read since December 14, 2026 and is not ranked.
 
 ## Do the three sites pay in the same form?
 
@@ -26,5 +26,5 @@ Rakuten pays cash back by check or PayPal, or as Amex or Bilt points. BeFrugal p
 
 ## Is the JCPenney rate the same on every item?
 
-Each site states its own exclusions on its JCPenney page, and a rate can change within a day. These are the headline rates read once on December 23, 2026; the rate a site shows when you activate is the one that counts.
+Each site states its own exclusions on its JCPenney page, and a rate can change within a day. These are the rates read once on December 23, 2026; the rate a site shows when you activate is the one that counts.
 

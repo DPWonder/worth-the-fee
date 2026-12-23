@@ -50,6 +50,9 @@ def _b():
 
 
 def _by_day(name):
+    """{day: {store: rate}}. BeFrugal's is the rate every order earns (build.py BF_BY_DAY), not the one on its page, which at most stores is for a new member's first order (owner 2026-12-23)."""
+    if name == FILES["befrugal"]:
+        return _b().BF_BY_DAY
     out = {}
     try:
         for r in csv.DictReader(open(ROOT / "research" / name)):
@@ -190,6 +193,16 @@ def _list(items):
     return items[0] if len(items) == 1 else ", ".join(items[:-1]) + " and " + items[-1]
 
 
+def _repeat(b, store, day, rates, win):
+    """What BeFrugal's own page showed and for whom, where that is not the rate every order earns (build.py bf_who); '' elsewhere."""
+    who, x = (b.bf_who(store, day, False), b.bf_on(store, day)) if "befrugal" in rates else ("", None)
+    if not who:
+        return ""
+    if x["rest"] is not None:
+        return f" BeFrugal's {b.bf_shown(store, day)[0].lower() + b.bf_shown(store, day)[1:]} is {who}."
+    return f" BeFrugal's page shows {b._plain_rate(b.bf_shown(store, day))}: {who}."
+
+
 def answer(b, store, day, rates):
     long = date.fromisoformat(day).strftime("%B %-d, %Y")
     win, ranked = rank(b, rates)
@@ -204,13 +217,14 @@ def answer(b, store, day, rates):
         elif len(win) == 1:
             rest = [t for t in ranked if t[0] != win[0]]
             gap = f", {rates[win[0]].replace('Up to ', 'up to ')} against {_list(f'{_say(k, rates[k])} on {NAMES[k]}' for k, _ in rest)}" if rest else ""
-            s = f"On {long}, of the {n} sites read that day, {NAMES[win[0]]} showed the {'higher' if len(read) == 2 else 'highest'} headline rate at {store}{gap}."
+            s = f"On {long}, of the {n} sites read that day, {NAMES[win[0]]} had the {'higher' if len(read) == 2 else 'highest'} rate at {store}{gap}."
         elif len(win) == len(read):
-            s = f"On {long}, the {n} sites read that day, {_list(NAMES[k] for k in win)}, showed the same headline rate at {store}: {rates[win[0]]}."
+            s = f"On {long}, the {n} sites read that day, {_list(NAMES[k] for k in win)}, had the same rate at {store}: {rates[win[0]]}."
         else:
-            s = f"On {long}, {_list(NAMES[k] for k in win)} showed the same highest headline rate at {store}: {rates[win[0]]}. The {n} sites read that day: {each}."
+            s = f"On {long}, {_list(NAMES[k] for k in win)} had the same highest rate at {store}: {rates[win[0]]}. The {n} sites read that day: {each}."
         if dollars:
             s += f" {_list(NAMES[k] for k in dollars)} showed a dollar amount ({_list(rates[k] for k in dollars)}), which is listed and not ranked."
+        s += _repeat(b, store, day, rates, win)
         s += "".join(f" {NAMES[k]} has not been read since {_not_read(store, k)[15:]} and is not ranked." for k in gone)
         return s, long, win
     if not win:
@@ -218,12 +232,12 @@ def answer(b, store, day, rates):
     elif len(win) == 1:
         rest = [t for t in ranked if t[0] != win[0]]
         gap = f", {rates[win[0]].replace('Up to ', 'up to ')} against {_list(f'{_say(k, rates[k])} on {NAMES[k]}' for k, _ in rest)}" if rest else ""
-        s = f"On {long}, {NAMES[win[0]]} showed the highest headline rate at {store}{gap}."
+        s = f"On {long}, {NAMES[win[0]]} had the highest rate at {store}{gap}."
     else:
-        s = f"On {long}, {_list(NAMES[k] for k in win)} showed the same highest headline rate at {store}: {rates[win[0]]}. All three: {each}."
+        s = f"On {long}, {_list(NAMES[k] for k in win)} had the same highest rate at {store}: {rates[win[0]]}. All three: {each}."
     if dollars:
         s += f" {_list(NAMES[k] for k in dollars)} showed a dollar amount ({_list(rates[k] for k in dollars)}), which is listed and not ranked."
-    return s, long, win
+    return s + _repeat(b, store, day, rates, win), long, win
 
 
 def _faq(b, store, day, rates, s, win):
@@ -231,8 +245,9 @@ def _faq(b, store, day, rates, s, win):
     a2 = (f"Rakuten pays cash back by check or PayPal, or as Amex or Bilt points. BeFrugal pays cash back on request; its "
           f"payout page lists the methods. Capital One Shopping pays Shopping Rewards, which have no cash value and are redeemed for "
           f"e-gift cards. Only the site you start from can track an order, so one purchase earns on one site.")
-    a3 = (f"Each site states its own exclusions on its {store} page, and a rate can change within a day. These are the headline "
-          f"rates read once on {long}; the rate a site shows when you activate is the one that counts.")
+    a3 = (f"Each site states its own exclusions on its {store} page, and a rate can change within a day. These are the "
+          f"rates read once on {long}; the rate a site shows when you activate is the one that counts."
+          + (_repeat(b, store, day, rates, win) if "befrugal" in rates and b.bf_who(store, day) else ""))
     if len(rates) < len(FILES) and store in DATED_TITLE:   # owner 2026-12-14: count the rates on the page, not the sites
         qa = [(f"Which cash back site pays the most at {store} today?", s),
               ("Do the three sites pay in the same form?", a2),
@@ -293,9 +308,12 @@ def _table(b, store, day, rates, win):
                    f"<td>{e(vs(k))}</td></tr>" if k in rates else
                    # owner 2026-12-14: a site no longer read keeps its row; it has no rate and is not ranked
                    f"<tr><td>{e(NAMES[k])}</td><td>{e(_not_read(store, k))}</td><td></td><td>Not ranked</td></tr>" for k in FILES)
+    x = (b.bf_on(store, day) or {}) if "befrugal" in rates else {}
+    whose = (f" BeFrugal's figure is the one for repeat {e(store)} customers." if x.get("own") else f" BeFrugal's figure is for new {e(store)} customers only." if x.get("only") else
+             " BeFrugal's figure is the rate every order earns." if x.get("first") else " BeFrugal's figure is for that day only." if x.get("rest") is not None else "")
     return (f'<div class="tablewrap"><table><thead><tr><th>Site</th><th>{e(store)}, {nice}</th><th></th>'
             f'<th>Against its own last 30 days</th></tr></thead><tbody>{rows}</tbody></table></div>'
-            f'<p class="note">"Usual" is the middle of that site\'s own readings for {e(store)} over the 30 days before, as read by this site each morning.</p>')
+            f'<p class="note">"Usual" is the middle of that site\'s own readings for {e(store)} over the 30 days before, as read by this site each morning.{whose}</p>')
 
 
 def _join_strip(b, store, rates, keys):
@@ -340,7 +358,7 @@ def _page(b, store):
 <h2>{e(store)} on {NUM[len(rates)]} cash back sites, {e(long)}</h2>
 {_table(b, store, day, rates, win)}
 <p>Where a rate begins with "up to", that is the site's own wording: the top of a range, not the rate on every item. "No cash back" and "no rewards" mean the site's page for {e(store)} showed no offer that day. A dollar amount is a fixed reward per order and is not ranked against a percentage.{" " + e(_stopped_note()) if len(rates) < len(FILES) else ""}</p>
-{_week(b, store, day) if store in DATED_TITLE else ""}<p>This page is information, not financial advice. It lists the headline rate read once that day from the public {e(store)} page on {_list(DOMAINS[k] for k in FILES if k in rates)}.</p>
+{_week(b, store, day) if store in DATED_TITLE else ""}<p>This page is information, not financial advice. It lists the rate read once that day from the public {e(store)} page on {_list(DOMAINS[k] for k in FILES if k in rates)}.</p>
 <h2>Related pages</h2>
 <ul>{"".join(more)}</ul>
 <h2>Quick answers</h2>
@@ -427,7 +445,7 @@ def _calculator(b):
 <p><label>Store <select id="fo-store"><option>Loading stores…</option></select></label>
 <label>Order amount ($) <input id="fo-amt" type="number" min="1" step="1" value="100" inputmode="decimal"></label></p>
 <div id="fo-out" aria-live="polite"></div>
-<p class="meta">Sorted by the cash back on this order, not by the bonus. An estimate from the headline rates read this morning and each program's
+<p class="meta">Sorted by the cash back on this order, not by the bonus. An estimate from the rates read this morning (BeFrugal's sum is for a new member's first order: the higher rate on as much of it as its terms allow, its standard rate on the rest) and each program's
 referral terms as last read; a bonus is a one-time amount for new members and is counted only where the site shows a rate at the store and
 this one order meets its terms ({terms}). Rates and offers change. Information, not financial advice.</p>
 </div>
@@ -437,11 +455,12 @@ function pct(v){{var m=/([\\d.]+)%/.exec(v||"");return m?parseFloat(m[1]):null}}
 function money(x){{return "$"+x.toFixed(2)}}
 function draw(){{var st=S[document.getElementById("fo-store").value],a=parseFloat(document.getElementById("fo-amt").value)||0,rows=[];
 if(!st)return;
-for(var k in C.names){{var p=pct(st[k]),cb=p===null?0:a*p/100,b=C.bonus[k]||0,ok=false;
+for(var k in C.names){{var p=pct(st[k]),cb=p===null?0:a*p/100,b=C.bonus[k]||0,ok=false,x=k==="befrugal"&&p!==null&&st.befrugal_first_order,says=st[k];
+if(x){{var on=x.on_up_to?Math.min(a,x.on_up_to):a;cb=(on*x.percent+(a-on)*x.then)/100;says=(/^Up to/.test(st[k])?"Up to ":"")+x.percent+"%"+(x.on_up_to?" on up to $"+x.on_up_to+", then "+x.then+"%":" on a first order")}}
 if(k==="rakuten")ok=a>=50;else if(k==="capitaloneshopping")ok=a>=10;else if(k==="befrugal")ok=cb>=10;
 var pays=p!==null&&p>0;ok=ok&&pays;
 var tot=cb+(ok?b:0);
-rows.push({{k:k,cb:cb,tot:tot,html:"<tr><td>"+C.names[k]+"</td><td>"+(st[k]||"not listed")+"</td><td>"+(p===null?"not counted":money(cb))+"</td><td>"+(b?(ok?money(b):"not on this order ($"+b+" "+(!pays?"no rate at this store":k==="befrugal"?"after $10 earned":"needs more spend")+")"):"none read")+"</td><td><strong>"+money(tot)+"</strong></td><td><a href=\\""+C.pages[k]+"\\">terms</a></td></tr>"}})}}
+rows.push({{k:k,cb:cb,tot:tot,html:"<tr><td>"+C.names[k]+"</td><td>"+(says||"not listed")+"</td><td>"+(p===null?"not counted":money(cb))+"</td><td>"+(b?(ok?money(b):"not on this order ($"+b+" "+(!pays?"no rate at this store":k==="befrugal"?"after $10 earned":"needs more spend")+")"):"none read")+"</td><td><strong>"+money(tot)+"</strong></td><td><a href=\\""+C.pages[k]+"\\">terms</a></td></tr>"}})}}
 rows.sort(function(x,y){{return (y.cb-x.cb)||(y.tot-x.tot)}});
 var none=rows.every(function(r){{return r.cb===0}});
 document.getElementById("fo-out").innerHTML=(none?"<p><strong>None of these sites showed a percentage rate at "+st.store.replace(/</g,"&lt;")+" in this reading, so an order there earns no cash back and counts toward no bonus.</strong></p>":"")+'<div class="tablewrap"><table><thead><tr><th>Site</th><th>Rate today</th><th>Cash back</th><th>New-member bonus</th><th>First order total</th><th></th></tr></thead><tbody>'+rows.map(function(r){{return r.html}}).join("")+"</tbody></table></div>"}}
@@ -458,7 +477,7 @@ def _hub(b, rows):
     long = date.fromisoformat(newest).strftime("%B %-d, %Y")
     count = {k: sum(1 for _, _, w in rows if w == [k]) for k in FILES}
     s = (f"Of the {len(rows)} stores read on Rakuten, BeFrugal and Capital One Shopping on the same day (newest {long}), the highest "
-         f"headline rate was on Rakuten at {count['rakuten']}, BeFrugal at {count['befrugal']} and Capital One Shopping at "
+         f"rate was on Rakuten at {count['rakuten']}, BeFrugal at {count['befrugal']} and Capital One Shopping at "
          f"{count['capitaloneshopping']}; the rest were equal at the top or not ranked. No one site was highest everywhere.")
     gone = unread()
     stopped = ""
@@ -466,13 +485,15 @@ def _hub(b, rows):
         # Owner 2026-12-14: counted over the sites still read; the site no longer read is named with its last day.
         live = [k for k in FILES if k not in gone]
         s = (f"Of the {len(rows)} stores read on {_list(NAMES[k] for k in live)} on the same day (newest {long}), the {'higher' if len(live) == 2 else 'highest'} "
-             f"headline rate was on {_list(f'{NAMES[k]} at {count[k]}' for k in live)}; the rest were equal at the top or not ranked. "
+             f"rate was on {_list(f'{NAMES[k]} at {count[k]}' for k in live)}; the rest were equal at the top or not ranked. BeFrugal is counted at the rate every order earns, "
+             "not at the higher one its pages show for a new member's first order. "
              + " ".join(f"{NAMES[k]} has not been read since {_long(d)} and is not ranked." for k, d in gone.items()))
         stopped = (f'<p>{e(_stopped_note())} <a href="{b.BASE}data/{FILES["capitaloneshopping"]}">{FILES["capitaloneshopping"]}</a></p>')
     cos_link = getattr(getattr(b, "extras_cos", None), "link_label", lambda fresh, stale: fresh)(
         "Rakuten vs Capital One Shopping at each store today", "Rakuten vs Capital One Shopping at each store: the last readings, {long}")
+    cols = [k for k in FILES if k not in gone]   # owner 2026-12-23: "Not read since December 14, 2026" in a hundred cells made every row five lines high on a phone; the sentence above the table says it once
     trs = "".join(f'<tr><td><a href="{b.BASE}{path_for(st)}">{e(st)}</a></td>'
-                  + "".join(f"<td>{e(_cell(k, readings()[st][1][k]) if k in readings()[st][1] else _not_read(st, k))}</td>" for k in FILES)
+                  + "".join(f"<td>{e(_cell(k, readings()[st][1][k]) if k in readings()[st][1] else _not_read(st, k))}</td>" for k in cols)
                   + f"<td>{e(_list(NAMES[k] for k in w) if w else 'None above zero')}</td></tr>" for st, d, w in rows)
     body = f"""
 <p class="disclosure">This page contains referral links. We earn points, cash or rewards if you sign up through one. <a href="{b.BASE}disclosure/">How we earn</a>.</p>
@@ -482,7 +503,7 @@ def _hub(b, rows):
 {_calculator(b)}
 <p>Each store links to its own page with the day it was read and each site's new-member offer. Only percentages are ranked; a dollar amount is listed, never ranked. This page is information, not financial advice.</p>
 <p>The same readings are free to reuse as <a href="{b.BASE}{DATA}.json">JSON</a> or <a href="{b.BASE}{DATA}.csv">CSV</a> (CC BY 4.0; credit "Source: Worth the Fee (itsworththefee.com)").</p>
-{stopped}<div class="tablewrap"><table><thead><tr><th>Store</th><th>Rakuten</th><th>BeFrugal</th><th>Capital One Shopping</th><th>Highest</th></tr></thead><tbody>{trs}</tbody></table></div>
+{stopped}<div class="tablewrap"><table><thead><tr><th>Store</th>{"".join(f"<th>{e(NAMES[k])}</th>" for k in cols)}<th>{"Higher" if len(cols) == 2 else "Highest"}</th></tr></thead><tbody>{trs}</tbody></table></div>
 <h2>Related pages</h2>
 <ul><li><a href="{b.BASE}rakuten-vs-capital-one-shopping-rates-today/">{e(cos_link)}</a></li><li><a href="{b.BASE}rakuten-cash-back-rates-today-by-store/">Rakuten cash back rates today, by store</a></li><li><a href="{b.BASE}offers/">Every current sign-up bonus</a></li></ul>
 {b.cta_html([k for k in FILES if k in b.LINKS])}"""
@@ -526,14 +547,17 @@ def _data(b):
         day, rates = r[st]
         win, _ = rank(b, rates)
         # owner 2026-12-14: a site no longer read carries "Not read since <day>" in place of a rate, and no "usual"
-        items.append({"store": st, "read_on": day, **{k: rates[k] if k in rates else _not_read(st, k) for k in FILES},
+        x = (b.bf_on(st, day) or {}) if "befrugal" in rates else {}
+        top, then = (x["first"], x["base"]) if x.get("first") else (x["base"], x["rest"]) if x.get("rest") is not None else (0, 0)
+        first = {"befrugal_first_order": {"percent": round(top, 2), "on_up_to": x["cap"] or None, "then": round(then, 2)}} if top else {}   # a new member's first order, or a rate for that day only
+        items.append({"store": st, "read_on": day, **{k: rates[k] if k in rates else _not_read(st, k) for k in FILES}, **first,
                       "highest": [NAMES[k] for k in win], "page": b.SITE + path_for(st),
                       "against_usual": {k: " / usual ".join(x for x in usual(b, st, k, day) if x) if k in rates else "" for k in FILES}})
     newest = max((i["read_on"] for i in items), default="")
     b.write(DATA + ".json", json.dumps({
         "title": "Which cash back site pays most at each store today", "publisher": b.NAME, "source": b.SITE + HUB,
         "license": "CC BY 4.0", "credit": "Source: Worth the Fee (itsworththefee.com)", "read_on": newest,
-        "note": "Headline rates as shown on each site that morning. Only percentages are ranked; a dollar amount is listed, "
+        "note": "Rates read on each site that morning. BeFrugal's is the rate every order earned that day; its pages mostly show a higher one for a new member's first order: befrugal_first_order has it, with the dollars of the order it holds for. Only percentages are ranked; a dollar amount is listed, "
                 "not ranked. Capital One Shopping pays Shopping Rewards, not cash."
                 + (" " + _stopped_note().replace("in the file below", "at " + b.SITE + "data/" + FILES["capitaloneshopping"]) if unread() else ""),
         "stores": items}, indent=1) + "\n")

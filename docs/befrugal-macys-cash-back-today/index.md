@@ -4,13 +4,13 @@ Source: https://itsworththefee.com/befrugal-macys-cash-back-today/
 Rates read: 2026-12-23
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On December 23, 2026, BeFrugal's Macy's page showed a headline rate of 8%; Rakuten's showed 7% the same morning.
+On December 23, 2026, BeFrugal's Macy's page showed a headline rate of 8%; Rakuten's showed 7% the same morning. BeFrugal's figure is for that day only and on up to $150 of an order; its standard rate is 5%.
 
 ## BeFrugal and Rakuten at Macy's on December 23, 2026
 
 | Site | Rate on Dec 23 | Rate on Dec 22 |
 |---|---|---|
-| BeFrugal | 8% | 8% |
+| BeFrugal, the figure on its page | 8% | 8% |
 | Rakuten | 7% | 4% |
 
 BeFrugal's headline rate was the higher of the two that morning, by 1 percentage point.
@@ -49,7 +49,7 @@ How BeFrugal's sign-up bonus works: https://itsworththefee.com/befrugal-sign-up-
 ## Quick answers
 
 **How much cash back does BeFrugal show at Macy's today?**
-On December 23, 2026, BeFrugal's Macy's page showed a headline rate of 8%; Rakuten's showed 7% the same morning. A rate can change within a day, so the rate BeFrugal shows when you activate is the one that counts.
+On December 23, 2026, BeFrugal's Macy's page showed a headline rate of 8%; Rakuten's showed 7% the same morning. BeFrugal's figure is for that day only and on up to $150 of an order; its standard rate is 5%. A rate can change within a day, so the rate BeFrugal shows when you activate is the one that counts.
 
 **Does BeFrugal or Rakuten show more cash back at Macy's today?**
 On December 23, 2026, BeFrugal's Macy's page showed 8% and Rakuten's showed 7%. BeFrugal's headline rate was the higher of the two that morning, by 1 percentage point.

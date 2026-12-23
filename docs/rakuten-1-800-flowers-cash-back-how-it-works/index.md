@@ -4,7 +4,7 @@ Source: https://itsworththefee.com/rakuten-1-800-flowers-cash-back-how-it-works/
 Rates read: 2026-12-23
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On December 23, 2026, Rakuten's page for 1-800-Flowers showed 2% cash back. Rakuten's terms on that page, read December 23, 2026, say popcorn, cookie and wine-list cards, add-ons, anything with alcohol and orders of $900 or more earn nothing. That is the lowest of our 24 daily readings since Nov 29; the highest was 15%, last seen Dec 17. BeFrugal's page for 1-800-Flowers showed 13% cash back the same morning.
+On December 23, 2026, Rakuten's page for 1-800-Flowers showed 2% cash back. Rakuten's terms on that page, read December 23, 2026, say popcorn, cookie and wine-list cards, add-ons, anything with alcohol and orders of $900 or more earn nothing. That is the lowest of our 24 daily readings since Nov 29; the highest was 15%, last seen Dec 17. BeFrugal's page for 1-800-Flowers showed 13% cash back the same morning, for up to $120 of a new member's first order, then 8%.
 
 ## Every reading of 1-800-Flowers
 
@@ -51,7 +51,7 @@ Read 2026-12-23.
 ## Quick answers
 
 **What is the Rakuten cash back rate at 1-800-Flowers today?**
-On December 23, 2026, Rakuten's page for 1-800-Flowers showed 2% cash back. Rakuten's terms on that page, read December 23, 2026, say popcorn, cookie and wine-list cards, add-ons, anything with alcohol and orders of $900 or more earn nothing. That is the lowest of our 24 daily readings since Nov 29; the highest was 15%, last seen Dec 17. BeFrugal's page for 1-800-Flowers showed 13% cash back the same morning.
+On December 23, 2026, Rakuten's page for 1-800-Flowers showed 2% cash back. Rakuten's terms on that page, read December 23, 2026, say popcorn, cookie and wine-list cards, add-ons, anything with alcohol and orders of $900 or more earn nothing. That is the lowest of our 24 daily readings since Nov 29; the highest was 15%, last seen Dec 17. BeFrugal's page for 1-800-Flowers showed 13% cash back the same morning, for up to $120 of a new member's first order, then 8%.
 
 **What is the highest Rakuten rate 1-800-Flowers has shown?**
 The highest of our 24 daily readings since November 29, 2026 is 15% cash back, last seen December 17, 2026. The lowest is 2% cash back, last seen December 23, 2026.

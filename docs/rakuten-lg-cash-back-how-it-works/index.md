@@ -4,7 +4,7 @@ Source: https://itsworththefee.com/rakuten-lg-cash-back-how-it-works/
 Rates read: 2026-12-23
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On December 23, 2026, Rakuten's page for LG showed 10% cash back. Rakuten's terms on that page, read December 2, 2026, say projectors, air conditioners, soundbars, non-LG products and orders outside LG's US site earn nothing. In our 22 daily readings since Dec 2 it has ranged from 5% to 15% (the high last seen Dec 21). BeFrugal's page for LG showed 11% cash back the same morning.
+On December 23, 2026, Rakuten's page for LG showed 10% cash back. Rakuten's terms on that page, read December 2, 2026, say projectors, air conditioners, soundbars, non-LG products and orders outside LG's US site earn nothing. In our 22 daily readings since Dec 2 it has ranged from 5% to 15% (the high last seen Dec 21). BeFrugal's page for LG showed 11% cash back the same morning, for up to $120 of a new member's first order, then 6%.
 
 ## Every reading of LG
 
@@ -50,7 +50,7 @@ Read 2026-12-02.
 ## Quick answers
 
 **What is the Rakuten cash back rate at LG today?**
-On December 23, 2026, Rakuten's page for LG showed 10% cash back. Rakuten's terms on that page, read December 2, 2026, say projectors, air conditioners, soundbars, non-LG products and orders outside LG's US site earn nothing. In our 22 daily readings since Dec 2 it has ranged from 5% to 15% (the high last seen Dec 21). BeFrugal's page for LG showed 11% cash back the same morning.
+On December 23, 2026, Rakuten's page for LG showed 10% cash back. Rakuten's terms on that page, read December 2, 2026, say projectors, air conditioners, soundbars, non-LG products and orders outside LG's US site earn nothing. In our 22 daily readings since Dec 2 it has ranged from 5% to 15% (the high last seen Dec 21). BeFrugal's page for LG showed 11% cash back the same morning, for up to $120 of a new member's first order, then 6%.
 
 **What is the highest Rakuten rate LG has shown?**
 The highest of our 22 daily readings since December 2, 2026 is 15% cash back, last seen December 21, 2026. The lowest is 5% cash back, last seen December 18, 2026.

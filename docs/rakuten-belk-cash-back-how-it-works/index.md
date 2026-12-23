@@ -4,7 +4,7 @@ Source: https://itsworththefee.com/rakuten-belk-cash-back-how-it-works/
 Rates read: 2026-12-23
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On December 23, 2026, Rakuten's page for Belk showed 2% cash back. Rakuten's terms on that page, read December 23, 2026, say PlayStation 5 consoles, Conn's and gift cards (bought or used to pay) earn nothing. That is the lowest of our 25 daily readings since Nov 29; the highest was 15%, last seen Nov 30. BeFrugal's page for Belk showed 9% cash back the same morning.
+On December 23, 2026, Rakuten's page for Belk showed 2% cash back. Rakuten's terms on that page, read December 23, 2026, say PlayStation 5 consoles, Conn's and gift cards (bought or used to pay) earn nothing. That is the lowest of our 25 daily readings since Nov 29; the highest was 15%, last seen Nov 30. BeFrugal's page for Belk showed 9% cash back the same morning, for up to $120 of a new member's first order, then 4%.
 
 ## Every reading of Belk
 
@@ -51,7 +51,7 @@ Read 2026-12-23.
 ## Quick answers
 
 **What is the Rakuten cash back rate at Belk today?**
-On December 23, 2026, Rakuten's page for Belk showed 2% cash back. Rakuten's terms on that page, read December 23, 2026, say PlayStation 5 consoles, Conn's and gift cards (bought or used to pay) earn nothing. That is the lowest of our 25 daily readings since Nov 29; the highest was 15%, last seen Nov 30. BeFrugal's page for Belk showed 9% cash back the same morning.
+On December 23, 2026, Rakuten's page for Belk showed 2% cash back. Rakuten's terms on that page, read December 23, 2026, say PlayStation 5 consoles, Conn's and gift cards (bought or used to pay) earn nothing. That is the lowest of our 25 daily readings since Nov 29; the highest was 15%, last seen Nov 30. BeFrugal's page for Belk showed 9% cash back the same morning, for up to $120 of a new member's first order, then 4%.
 
 **What is the highest Rakuten rate Belk has shown?**
 The highest of our 25 daily readings since November 29, 2026 is 15% cash back, last seen November 30, 2026. The lowest is 2% cash back, last seen December 23, 2026.

@@ -4,7 +4,7 @@ Source: https://itsworththefee.com/rakuten-aliexpress-cash-back-how-it-works/
 Rates read: 2026-12-23
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On December 23, 2026, Rakuten's page for AliExpress showed 4% cash back. Rakuten's terms on that page, read December 23, 2026, say bulk, wholesale and reseller orders and gift cards earn nothing. In our 22 daily readings since Dec 2 it has ranged from 2% to 18% (the high last seen Dec 10). BeFrugal's page for AliExpress showed up to 11% cash back the same morning.
+On December 23, 2026, Rakuten's page for AliExpress showed 4% cash back. Rakuten's terms on that page, read December 23, 2026, say bulk, wholesale and reseller orders and gift cards earn nothing. In our 22 daily readings since Dec 2 it has ranged from 2% to 18% (the high last seen Dec 10). BeFrugal's page for AliExpress showed up to 11% cash back the same morning, for a new member's first order, then up to 6%.
 
 ## Every reading of AliExpress
 
@@ -48,7 +48,7 @@ Read 2026-12-23.
 ## Quick answers
 
 **What is the Rakuten cash back rate at AliExpress today?**
-On December 23, 2026, Rakuten's page for AliExpress showed 4% cash back. Rakuten's terms on that page, read December 23, 2026, say bulk, wholesale and reseller orders and gift cards earn nothing. In our 22 daily readings since Dec 2 it has ranged from 2% to 18% (the high last seen Dec 10). BeFrugal's page for AliExpress showed up to 11% cash back the same morning.
+On December 23, 2026, Rakuten's page for AliExpress showed 4% cash back. Rakuten's terms on that page, read December 23, 2026, say bulk, wholesale and reseller orders and gift cards earn nothing. In our 22 daily readings since Dec 2 it has ranged from 2% to 18% (the high last seen Dec 10). BeFrugal's page for AliExpress showed up to 11% cash back the same morning, for a new member's first order, then up to 6%.
 
 **What is the highest Rakuten rate AliExpress has shown?**
 The highest of our 22 daily readings since December 2, 2026 is 18% cash back, last seen December 10, 2026. The lowest is 2% cash back, last seen December 6, 2026.

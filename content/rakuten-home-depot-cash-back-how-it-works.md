@@ -7,7 +7,7 @@ cta: rakuten, befrugal, capitaloneshopping
 checked: 2026-12-14
 ---
 
-No. The Home Depot has a page on Rakuten, but on December 14, 2026 that page showed "No Cash Back", as it did on every day this site read it from November 21 to December 14, 2026, Black Friday and Cyber Monday included. An order started there earned nothing, in any category; on the same day BeFrugal's Home Depot page showed up to 10.1% and Capital One Shopping's showed 1%.
+No. The Home Depot has a page on Rakuten, but on December 14, 2026 that page showed "No Cash Back", as it did on every day this site read it from November 21 to December 14, 2026, Black Friday and Cyber Monday included. An order started there earned nothing, in any category; on the same day BeFrugal's Home Depot page showed up to 12% and Capital One Shopping's showed 0.5%.
 
 This page is information, not financial advice. Rates change daily, so check the store page on the day you buy. For this morning's headline rate here and at other stores, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
@@ -45,11 +45,11 @@ Each row is what that portal's public Home Depot page showed, signed out, at abo
 | Portal | Shown for Home Depot | Notes from the same page |
 |---|---|---|
 | Rakuten | No cash back | Coupons only |
-| BeFrugal | Up to 10.1% cash back | 10.1% on housewares, luggage, tabletop, bedding, wallpaper, interior furniture, mattresses, area rugs and home decor; 1.26% on appliances, power tools, hardware, building materials, flooring, paint, lighting, bath, kitchen, storage, patio and grills, lawn and garden, and other |
+| BeFrugal, December 1 | Up to 10.1% cash back | 10.1% on housewares, luggage, tabletop, bedding, wallpaper, interior furniture, mattresses, area rugs and home decor; 1.26% on appliances, power tools, hardware, building materials, flooring, paint, lighting, bath, kitchen, storage, patio and grills, lawn and garden, and other |
 | Capital One Shopping | 1% back in Shopping Rewards | Not eligible: installation services, custom products, delivery fees, protection plans, special orders requiring installation, gift cards |
 | TopCashback | Could not be read | Its page returned an access-denied response to this site's reader |
 
-Two cautions. BeFrugal's top rate covers decor and furnishings; a drill or a refrigerator was in the 1.26% group. Capital One Shopping's rewards are not cash; its help page says they have no cash value and are redeemed for e-gift cards. See [BeFrugal vs Rakuten](/befrugal-vs-rakuten/), [Rakuten vs Capital One Shopping](/rakuten-vs-capital-one-shopping/) and [Rakuten compared with TopCashback](/rakuten-vs-topcashback/).
+Three cautions. BeFrugal's top rate covers decor and furnishings; a drill or a refrigerator was in the 1.26% group. By its terms, read December 23, 2026, the 10.1% and 1.26% hold for that day only, and its standard rates are 8% and 1%. Capital One Shopping's rewards are not cash; its help page says they have no cash value and are redeemed for e-gift cards. See [BeFrugal vs Rakuten](/befrugal-vs-rakuten/), [Rakuten vs Capital One Shopping](/rakuten-vs-capital-one-shopping/) and [Rakuten compared with TopCashback](/rakuten-vs-topcashback/).
 
 On a $1,000 appliance, 1.26% is $12.60 and 1% is $10. On $300 of rugs or bedding, 10.1% is $30.30.
 

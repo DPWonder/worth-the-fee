@@ -5,7 +5,7 @@ Rate read from Rakuten: 2026-12-23
 Facts checked: 2026-12-19
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On December 23, 2026, Rakuten's page for CVS showed 3% cash back (3 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the lowest of our 30 daily readings since Nov 24). BeFrugal's page for CVS showed 15% cash back the same morning.
+On December 23, 2026, Rakuten's page for CVS showed 3% cash back (3 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the lowest of our 30 daily readings since Nov 24). BeFrugal's page for CVS showed 15% cash back the same morning, for that day only and on up to $150 of an order; its standard rate is 6%.
 
 Yes, CVS is on Rakuten: on Saturday, December 19, 2026, Rakuten's CVS page showed 3% cash back online, the same as on every morning since December 2, after 12% from November 26 to 29 and 10% on December 1. On a $50 order that is $1.50. BeFrugal's CVS page showed 10% the same morning.
 

@@ -8,7 +8,7 @@ Updated: each morning, after the reading at about 5 AM Pacific; capital-one-shop
 
 | File | What it holds | Columns or fields | Newest reading |
 |---|---|---|---|
-| https://itsworththefee.com/data/befrugal-rates.csv | Every daily reading of BeFrugal's headline rate at the stores it lists. | date, store, rate | 2026-12-23 |
+| https://itsworththefee.com/data/befrugal-rates.csv | Every daily reading of the rate on BeFrugal's store pages. At most stores that is the rate for a new member's first order, usually on up to $120 of it; latest.json also gives the rate that every order earns. | date, store, rate | 2026-12-23 |
 | https://itsworththefee.com/data/capital-one-shopping-rates.csv | Every daily reading of Capital One Shopping's headline rewards rate at the stores read there. | date, store, rate | 2026-12-14 |
 | https://itsworththefee.com/data/card-offers.csv | Chase Sapphire welcome offers, by day. | date, card, source, points, spend, months | 2026-12-23 |
 | https://itsworththefee.com/data/fsa-plans.json | For each FSA plan or plan company: which day counts for an online order by its own page, until when the money can be spent and claimed, for whom the rest moves into the next year; for each store, when it charges the card. | plans (which day, grace period, carryover, claims, page, day read), stores (charged, card, last day, page, day read) |  |

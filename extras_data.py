@@ -226,7 +226,7 @@ def write_feeds(write, name, site, cc_by, credit, page_url):
 # What each file in data/ holds. A file that is not named here is still listed, with its columns read from its first line.
 DATA_FILES = {
     "rakuten-rates.csv": ("Every daily reading of Rakuten's headline rate at every store.", "date, store, rate"),
-    "befrugal-rates.csv": ("Every daily reading of BeFrugal's headline rate at the stores it lists.", "date, store, rate"),
+    "befrugal-rates.csv": ("Every daily reading of the rate on BeFrugal's store pages. At most stores that is the rate for a new member's first order, usually on up to $120 of it; latest.json also gives the rate that every order earns.", "date, store, rate"),
     "rakuten-events.csv": ("The headline on Rakuten's promotions page, by day.", None),
     "card-offers.csv": ("Chase Sapphire welcome offers, by day.", None),
     "program-offers.csv": ("Sign-up and referral bonuses as each program's own public page states them, by day.", None),
@@ -351,7 +351,7 @@ def write_fact_sheet(write, layout, name, site, base, domain, email, cc_by, cred
                     f"cash back rate. The newest reading, on {_long(rk['last'])}, covered {rk['stores']} stores. The history holds "
                     f"{rk['readings']:,} readings over {rk['days']} days, starting {_long(rk['first'])}.")
     if bf:
-        read.append(f"The same run reads the headline rate on each store's public page on befrugal.com. The newest reading, on "
+        read.append(f"The same run reads the rate on each store's public page on befrugal.com, which at most stores is the one for a new member's first order, and the terms behind the page. The newest reading, on "
                     f"{_long(bf['last'])}, covered {bf['stores']} stores; the history holds {bf['days']} day{'' if bf['days'] == 1 else 's'}, "
                     f"starting {_long(bf['first'])}.")
     read.append("It also records the headline on Rakuten's promotions page and the Chase Sapphire welcome offers shown on Chase's own pages. "

@@ -56,7 +56,7 @@
   /* the next order: the higher of the two sites first, whichever it is; BeFrugal's button only where BeFrugal's rate is the higher one */
   function nextOrder(n, m) {
     var say = function (r) { return r == 'None' ? 'no cash back' : low(r); }, A = m.higher == 'befrugal' ? ['BeFrugal', 'Rakuten'] : ['Rakuten', 'BeFrugal'];
-    return 'Next order at ' + n + ': on ' + long(num(J.befrugal_read)) + ' ' + A[0] + "'s page showed " + say(m[A[0].toLowerCase()]) + ', ' + A[1] + "'s " + say(m[A[1].toLowerCase()]) + '.';
+    return 'Next order at ' + n + ': on ' + long(num(J.befrugal_read)) + ' the rate was ' + say(m[A[0].toLowerCase()]) + ' at ' + A[0] + ' and ' + say(m[A[1].toLowerCase()]) + ' at ' + A[1] + '.';
   }
   function para(x) {   /* the form's address becomes a link, the words stay the same */
     var p = D.createElement('p'), i = x.indexOf(FORM), a;
