@@ -18,7 +18,7 @@ This page is information, not financial advice. Rates change daily, so check the
 | November 22, 2026 | 2% | None |
 | November 25, 2026 | 2% | None |
 
-A "was" label appears when a rate has been raised above the store's base rate. Gap's page has none, so 2% is the plain rate. No category table appears. Rakuten's Black Friday page for Gap showed the same 2% on November 25, 2026. Nothing on the page promises a higher rate on Black Friday (November 27, 2026) or Cyber Monday (November 30, 2026).
+A "was" label appears when a rate has been raised above the store's base rate. Gap's page has none, so 2% is the plain rate. No category table appears. Rakuten's Black Friday page for Gap showed the same 2% on November 25, 2026. Gap's page showed 12% on Black Friday and 15% on Cyber Monday.
 
 Rakuten's page gives one more figure: the average cash back earned per Gap shopper was $19.88 as of the end of 2025. It does not say over what period.
 
@@ -90,7 +90,7 @@ Another clothing store, read December 5, 2026: [Aerie at 2% on Rakuten, and what
 - You are buying a collab item, Gap Home or a gift card.
 - The item is sold and shipped by a third-party seller.
 - You are paying most of the order with Encore points.
-- You are waiting for a raised rate. None was shown, and none is promised.
+- You are waiting for a raised rate. It showed 15% on Cyber Monday; no next one is announced.
 
 ## Quick answers
 

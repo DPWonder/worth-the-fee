@@ -13,7 +13,7 @@ This page is information, not financial advice. Rates change daily, so check the
 
 ## The rate
 
-The page showed 12% with a "was 2%" label and no rate by category. A "was" label means the rate has been raised above the store's usual rate. The page does not say when 12% ends, and nothing on it promises the rate for Black Friday (November 27, 2026) or Cyber Monday (November 30, 2026).
+The page showed 12% with a "was 2%" label and no rate by category. A "was" label means the rate has been raised above the store's usual rate. The page does not say when 12% ends. It showed 15% on Black Friday and on Cyber Monday.
 
 ## What is excluded
 

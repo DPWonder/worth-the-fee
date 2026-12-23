@@ -44,7 +44,7 @@ Cash back is paid on the order amount after discounts and before tax and shippin
 | 20% | $16.00 | PetSmart on Black Friday |
 | 25% | $20.00 | Petco on Black Friday and November 28 |
 
-These are sums, not a forecast. No Rakuten page says what any of these stores will pay on Cyber Monday, November 30; that is not confirmed.
+These are sums, not a forecast. On Cyber Monday Petco and PetSmart showed 20%, Chewy 15%.
 
 ## The terms differ more than the rates
 

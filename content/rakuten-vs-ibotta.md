@@ -62,11 +62,11 @@ These are online rates from Rakuten's store pages, as tracked by this site each 
 
 Five of these twelve stores paid less on December 2 than on December 1, and none paid more. Which stores moved most is on [Rakuten rate changes today](/rakuten-cash-back-rate-changes-today/).
 
-**In store, the same day.** Rakuten's in-store page showed Macy's at $10 on a $100 minimum spend through December 13, 2026, and CVS and Sephora at 2% each. Grocery chains were not in the part of the in-store list that loaded. 
+**In store, the same day.** Rakuten's in-store page showed CVS and Sephora at 2% each. Grocery chains were not in the part of the in-store list that loaded.
+
 | Example purchase on December 2 | Rakuten | Ibotta |
 |---|---|---|
 | $100 online at Macy's from Rakuten | $6.00 at 6% | Only if started from Ibotta instead; rate not confirmed |
-| $100 in store at Macy's, linked card, offer added | $10.00 in-store offer | Only on items with an Ibotta offer added first |
 | $100 in store at CVS, linked card, offer added | $2.00 at 2% | Only on items with an Ibotta offer added first |
 | $150 grocery run, no Rakuten in-store offer | $0.00 | The listed amount on each offer item bought; amounts not confirmed |
 

@@ -4,11 +4,11 @@ Source: https://itsworththefee.com/befrugal-hp-cash-back-today/
 Rates read: 2026-12-23
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On December 23, 2026, BeFrugal's HP page showed a headline rate of up to 8%; Rakuten's showed up to 3% the same morning. BeFrugal's figure is for a new member's first order, then up to 3%. An "up to" rate is a ceiling: it applies to some items or categories only, and most earn less.
+On December 23, 2026, BeFrugal's HP page showed a headline rate of up to 8%; Rakuten's showed up to 3% the same morning. BeFrugal's figure is for a new member's first order (at most $6 extra), then up to 3%. An "up to" rate is a ceiling: it applies to some items or categories only, and most earn less.
 
 ## What earns the top BeFrugal rate at HP?
 
-BeFrugal's standard rate for HP, up to 3%, is one line of a longer list. Read December 23, 2026, its page and the terms behind it gave these rates for every order; a new member's first order earns more, up to 8% for a new member's first order, then up to 3%:
+BeFrugal's standard rate for HP, up to 3%, is one line of a longer list. Read December 23, 2026, its page and the terms behind it gave these rates for every order; a new member's first order earns more, up to 8% for a new member's first order (at most $6 extra), then up to 3%:
 
 | Rate | On a $100 order | What earns it |
 |---|---|---|
@@ -61,7 +61,7 @@ How BeFrugal's sign-up bonus works: https://itsworththefee.com/befrugal-sign-up-
 ## Quick answers
 
 **How much cash back does BeFrugal show at HP today?**
-On December 23, 2026, BeFrugal's HP page showed a headline rate of up to 8%; Rakuten's showed up to 3% the same morning. BeFrugal's figure is for a new member's first order, then up to 3%. An "up to" rate is a ceiling: it applies to some items or categories only, and most earn less. A rate can change within a day, so the rate BeFrugal shows when you activate is the one that counts.
+On December 23, 2026, BeFrugal's HP page showed a headline rate of up to 8%; Rakuten's showed up to 3% the same morning. BeFrugal's figure is for a new member's first order (at most $6 extra), then up to 3%. An "up to" rate is a ceiling: it applies to some items or categories only, and most earn less. A rate can change within a day, so the rate BeFrugal shows when you activate is the one that counts.
 
 **Does BeFrugal or Rakuten show more cash back at HP today?**
 On December 23, 2026, BeFrugal's HP page showed up to 8% and Rakuten's showed up to 3%. For every order the two sites paid the same rate that morning, up to 3%. A gap between two top rates is not the gap on a given item. On a new member's first BeFrugal order BeFrugal showed more, up to 8%.

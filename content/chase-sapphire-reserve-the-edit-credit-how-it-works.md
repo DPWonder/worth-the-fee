@@ -1,13 +1,13 @@
 ---
 title: How does the Sapphire Reserve credit for The Edit hotels work, and what are the catches?
 slug: chase-sapphire-reserve-the-edit-credit-how-it-works
-description: Read Dec 8, 2026: up to $250 back on each of two prepaid 2-night stays at The Edit hotels a calendar year. 2026's $500 ends Dec 31.
+description: Read Dec 8, 2026: up to $250 back on each of two prepaid 2-night stays at The Edit hotels a calendar year. {{until:2026-12-31|2026's $500 ends Dec 31.|2027's $500 runs to Dec 31, 2027.}}
 topic: chase
 cta: chase
 checked: 2026-12-08
 ---
 
-The Sapphire Reserve gives up to $250 back on a prepaid stay of two nights or more at a hotel in Chase's The Edit collection, on up to two separate bookings per calendar year, for $500 in total; what is left of 2026's $500 has to be booked by 11:59 PM ET on December 31, 2026 (Chase's terms, re-read December 8, 2026). The catches are the two-night minimum, the need to prepay, hotel prices that often run $500 a night or more, and the fact that one booking can never earn more than $250.
+The Sapphire Reserve gives up to $250 back on a prepaid stay of two nights or more at a hotel in Chase's The Edit collection, on up to two separate bookings per calendar year, for $500 in total; {{until:2026-12-31|what is left of 2026's $500 has to be booked by 11:59 PM ET on December 31, 2026|2027's $500 runs to December 31, 2027}} (Chase's terms, re-read December 8, 2026). The catches are the two-night minimum, the need to prepay, hotel prices that often run $500 a night or more, and the fact that one booking can never earn more than $250.
 
 This page is information, not financial advice. The Reserve's other credits are on [the full credits page](/chase-sapphire-reserve-credits-real-value/); this page covers only The Edit. Not a cardholder yet? The welcome bonus a referral page showed on December 2, 2026 (100,000 points after $6,000 of purchases in the first 3 months) is set out on [Chase Sapphire Reserve referral link, December 2026](/chase-sapphire-reserve-referral-link-december-2026/).
 
@@ -62,7 +62,7 @@ If you would have paid $900 for that hotel anyway, the credit is worth the full 
 
 ## Stacking in 2026
 
-Through December 31, 2026, the Reserve also has a one-time credit of up to $250 for prepaid stays of two nights or more at selected brands in Chase Travel: IHG, Montage, Pendry, Omni, Virgin Hotels, Minor Hotels and Pan Pacific. The Points Guy reports both credits can apply to one reservation when a hotel qualifies for each. Upgraded Points describes that second credit as annual; the other sources say it is one-time and ends this year.
+{{until:2026-12-31|Through December 31, 2026, the Reserve also has|Until December 31, 2026, the Reserve also had}} a one-time credit of up to $250 for prepaid stays of two nights or more at selected brands in Chase Travel: IHG, Montage, Pendry, Omni, Virgin Hotels, Minor Hotels and Pan Pacific. The Points Guy reports both credits can apply to one reservation when a hotel qualifies for each. Upgraded Points describes that second credit as annual; the other sources say it is one-time and {{until:2026-12-31|ends this year|ended with 2026}}.
 
 ## Who should skip it
 

@@ -73,7 +73,7 @@ The exact cut-off before each payment date is not confirmed here. Rakuten's gene
 **Expedia**
 
 - Only orders completed through Expedia.com count. Bookings through the travel agent portal do not.
-- Event tickets and cruises are excluded.
+- Event tickets are excluded. The terms of December 3, 2026 excluded cruises too, but Rakuten's list of December 23, 2026 shows 3% for them, so check the page before you book one.
 - Coupon codes: the page is not consistent. One line excludes any booking made with a coupon code. Another says only codes not listed on Rakuten void cash back. The cautious reading is to use no code.
 - The page says Rakuten cash back can be combined with One Key member prices and OneKeyCash on eligible bookings.
 
@@ -137,10 +137,10 @@ For every store's rate this morning, see [Rakuten rates today, by store](/rakute
 ## Quick answers
 
 **Does Rakuten work with Expedia?**
-Booking.com up to 8% on December 21, 2026, up from up to 6% on December 20. Yes. The headline was up to 3% on December 16, 2026, after up to 10% on December 14. On December 3, 2026 it showed 3% on hotels and homes and things to do, 2% on packages, 1% on cars and $1.25 on flights.
+Yes. Expedia's headline on Rakuten was up to 3% on December 23, 2026. It was up to 3% on December 16, 2026, after up to 10% on December 14. On December 3, 2026 it showed 3% on hotels and homes and things to do, 2% on packages, 1% on cars and $1.25 on flights.
 
 **Does Rakuten work with Booking.com?**
-Up to 6% on December 18, 2026, down from up to 8% on December 17. Yes. The headline was up to 8% on December 16, 2026, after up to 6% on December 15. On December 3, 2026 it showed 5% on accommodations (8% on November 21) and $1 on flights, on the U.S. site only.
+Yes, on the U.S. site only. Booking.com showed up to 8% on December 23, 2026. The headline was up to 8% on December 16, 2026, after up to 6% on December 15. On December 3, 2026 it showed 5% on accommodations (8% on November 21) and $1 on flights.
 
 **When is travel cash back paid?**
 After the trip. Expedia adds it within a week of travel, Booking.com within three months, then it goes out on the next quarterly payment date.

@@ -16,7 +16,7 @@ For a new member the bonus weighs more than the rates: as read on December 23, 2
 | Green Monday, December 14, 2026 | 5% | 198 of 502 |
 | Cyber Monday, November 30, 2026 | 15% | 84 of 170 |
 
-The middle rate is the one with as many stores above it as below it, among stores that pay a percentage; rates that say "up to" are counted at their top. On November 30 this site read 170 stores; on those same stores the middle rate was 10% on December 14 and 2% on December 18. On three of the last four Mondays Rakuten raised many rates at once, and most of those raises were gone the next morning; on December 21 almost none went up: [how long raised rates last](/how-long-do-rakuten-raised-rates-last/).
+The middle rate is the one with as many stores above it as below it, among stores that pay a percentage; rates that say "up to" are counted at their top. On November 30 this site read 170 stores; on those same stores the middle rate was 10% on December 14 and 2% on December 18. On the Mondays of November 30, December 7 and December 14 Rakuten raised many rates at once, and most of those raises were gone the next morning; on December 21 almost none went up: [how long raised rates last](/how-long-do-rakuten-raised-rates-last/).
 
 On December 18, 74 of the 501 stores showed no cash back at all, among them Walmart, Home Depot, Costco and Wayfair. If those are your stores, Rakuten's online rates are worth nothing to you. The rate of every store this morning is on [Rakuten rates by store](/rakuten-cash-back-rates-today-by-store/).
 

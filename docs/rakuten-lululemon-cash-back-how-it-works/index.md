@@ -23,7 +23,7 @@ Two Rakuten addresses for the store led to the same page. It had no "Shop Now" b
 
 ## It has paid before
 
-The Points Guy listed lululemon at 15% on Rakuten on Black Friday 2025 (November 28, 2025). So the store has had a rate in the past. Whether a rate returns for Black Friday (November 27, 2026) or Cyber Monday (November 30, 2026) is not confirmed, and nothing on Rakuten's page promises one. Why the offer is off is not confirmed either.
+The Points Guy listed lululemon at 15% on Rakuten on Black Friday 2025 (November 28, 2025). So the store has had a rate in the past. It did not come back for Black Friday or Cyber Monday 2026: as of December 23, Rakuten showed no cash back there on any of 30 mornings since November 24. Why the offer is off is not confirmed.
 
 ## What works instead
 

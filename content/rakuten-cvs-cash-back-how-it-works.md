@@ -27,7 +27,7 @@ This page is information, not financial advice. Rates change daily, so check the
 | 3% | All CVS non-excluded items |
 | 0% | Excluded items and orders (see below) |
 
-No "was" label appeared. That label marks a rate raised above the store's base rate, so 3% is the plain rate. Nothing on the page promises a higher rate on Black Friday (November 27, 2026).
+No "was" label appeared. That label marks a rate raised above the store's base rate, so 3% is the plain rate. The page showed 12% on Black Friday and 3% on Cyber Monday.
 
 ## What earns and what does not
 

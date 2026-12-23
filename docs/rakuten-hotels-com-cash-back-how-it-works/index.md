@@ -5,7 +5,7 @@ Rate read from Rakuten: 2026-12-23
 Facts checked: 2026-12-15
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On December 23, 2026, Rakuten's page for Hotels.com showed up to 3% cash back (up to 3 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the lowest of our 29 daily readings since Nov 25). BeFrugal's page for Hotels.com showed up to 9% cash back the same morning, for a new member's first order, then up to 4%.
+On December 23, 2026, Rakuten's page for Hotels.com showed up to 3% cash back (up to 3 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the lowest of our 29 daily readings since Nov 25). BeFrugal's page for Hotels.com showed up to 9% cash back the same morning, for a new member's first order (at most $6 extra), then up to 4%.
 
 For December 26, 2026, Upgraded Points lists Hotels.com among 14 stores at 10% cash back on Rakuten; this site looked on December 23 and found no page of Rakuten's own about it.
 

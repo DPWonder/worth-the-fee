@@ -19,7 +19,7 @@ This page is information, not financial advice. Rates change daily, so check the
 | Rakuten's "was" label | None |
 | Rate by category | No category list |
 
-A "was" label appears when a rate has been raised above the store's base rate. Academy's page has none, so 2% is the plain rate. Nothing on the page promises a higher rate on Black Friday (November 27, 2026).
+A "was" label appears when a rate has been raised above the store's base rate. Academy's page has none, so 2% is the plain rate. It showed 12% on Black Friday and 15% on Cyber Monday.
 
 ## What is excluded
 

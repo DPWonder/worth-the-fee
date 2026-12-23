@@ -29,6 +29,8 @@ This site reads the headline rate in each store's Rakuten page title once a morn
 
 Both pages carried the label "was 4%" on November 30. The tier split was read on November 25 and November 30 only; on the other days only the headline was read, so which tier the 12% and the Black Friday 25% applied to is not confirmed.
 
+BeFrugal, another cash back site, on {{itemsday:befrugal:Oakley}}, for every order: at Oakley {{item:befrugal:Oakley:Electronics / Oakley Meta}} on Meta glasses and {{item:befrugal:Oakley:Other}} on other items; at Ray-Ban {{item:befrugal:Ray-Ban:Electronics}} on electronics and {{item:befrugal:Ray-Ban:Other}} on other items.{{bfday:Oakley|Ray-Ban}}
+
 Ray-Ban and Oakley were two of the 77 stores whose rate rose overnight into Cyber Monday; see [which rates went up on Cyber Monday](/rakuten-rates-that-rose-on-cyber-monday-2026/).
 
 ## What that is in dollars

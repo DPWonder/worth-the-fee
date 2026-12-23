@@ -25,6 +25,8 @@ This site reads the headline rate in each store's Rakuten page title once a morn
 
 The Sur La Table row matters if you are choosing where to buy a Le Creuset pot: Le Creuset's own site paid 2% with only the Star Wars Collection left out, while Sur La Table's terms say select Le Creuset products may earn nothing there.
 
+BeFrugal, another cash back site, on {{bf:day}}: KitchenAid {{bfcond:KitchenAid}}; Sur La Table, where Le Creuset, Breville, All-Clad, Staub and other brands earn nothing, {{bfcond:Sur La Table}}. Rakuten on {{rates_read}}, for every order: {{rate:KitchenAid}} and {{rate:Sur La Table}}.
+
 ## What that is in dollars
 
 Cash back is paid on the price after discounts, before tax and shipping.
@@ -43,7 +45,7 @@ These are sums, not a promise. KitchenAid's page says its cash back posts within
 - You are buying a full-size KitchenAid appliance. Major appliances earn nothing.
 - You found a coupon code somewhere else. KitchenAid, SharkNinja and Le Creuset all say a code not listed on Rakuten may void the cash back.
 
-New to Rakuten? Its bonus for new members is on [the Rakuten referral link page](/rakuten-referral-link-december-2026/), read December 7, 2026. Other gifts: [a Stanley cup or YETI](/rakuten-stanley-cup-cash-back-vs-yeti/), [smartwatches](/rakuten-smartwatch-cash-back-apple-watch-garmin-samsung/), [a vacuum: Dyson, iRobot and Shark](/rakuten-vacuum-cash-back-dyson-irobot-shark/), [a TV](/rakuten-cash-back-on-tvs-best-buy-lg-samsung/), [a PS5, Switch or Xbox](/rakuten-cash-back-on-ps5-switch-xbox-consoles/).
+New to Rakuten? Its bonus for new members is on [the Rakuten referral link page](/rakuten-referral-link-december-2026/). Other gifts: [a Stanley cup or YETI](/rakuten-stanley-cup-cash-back-vs-yeti/), [smartwatches](/rakuten-smartwatch-cash-back-apple-watch-garmin-samsung/), [a vacuum: Dyson, iRobot and Shark](/rakuten-vacuum-cash-back-dyson-irobot-shark/), [a TV](/rakuten-cash-back-on-tvs-best-buy-lg-samsung/), [a PS5, Switch or Xbox](/rakuten-cash-back-on-ps5-switch-xbox-consoles/).
 
 ## Quick answers
 

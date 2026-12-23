@@ -39,7 +39,7 @@ The median is the middle rate among the stores where that site showed a percenta
 | BeFrugal | 83 | 4% | 13 | 14 |
 | Capital One Shopping | 90 | 2% | 19 | 8 |
 
-Read December 12, 2026. A new member's first order at BeFrugal earned more: the figures on its pages had a median of 9%, usually on up to $120 of that order.
+Read December 12, 2026. A new member's first order at BeFrugal earned more: the figures on its pages had a median of 9%, but by its terms of December 23 the extra is at most $6.
 
 ## Popular stores on December 12
 

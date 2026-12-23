@@ -21,6 +21,8 @@ This site reads the headline rate in each store's Rakuten page title once a morn
 | Garmin | 2% | 2% each morning | Fenix, epix, MARQ, Descent, Enduro and Tactix series, the D2 Mach 2, the Approach R50, maps, and any product in its first 60 days earn nothing |
 | Samsung | up to 2% | up to 6% each morning | the US site only; memory, Samsung Care+, gift cards and 5 or more of the same item earn nothing; paid only on what you pay after trade-in credit |
 
+BeFrugal, another cash back site, on December 23, 2026: nothing on the models on its Samsung exclusion list, otherwise 7% for up to $120 of a new member's first order, then 2%. Rakuten's list of December 23, 2026 gave 2% on Samsung watches, for every order.
+
 ## What that is in dollars
 
 Cash back is paid on the price after discounts, before tax and shipping.
@@ -41,7 +43,7 @@ These are sums, not a promise. Garmin's and Samsung's pages say their cash back 
 - You want a Fenix, epix or MARQ. Garmin's terms exclude those series.
 - You are buying a Garmin watch that came out in the last 60 days. New products earn nothing for at least 60 days.
 
-New to Rakuten? Its bonus for new members is on [the Rakuten referral link page](/rakuten-referral-link-december-2026/), read December 7, 2026. Store by store: [Rakuten at Apple](/rakuten-apple-cash-back-how-it-works/), [at Best Buy](/rakuten-best-buy-cash-back-how-it-works/), [at Samsung](/rakuten-samsung-cash-back-how-it-works/). Other gifts: [AirPods, iPad and Apple gifts](/rakuten-cash-back-on-airpods-ipad-apple-gifts/), [a Stanley cup or YETI](/rakuten-stanley-cup-cash-back-vs-yeti/), [a KitchenAid mixer and kitchen gifts](/rakuten-kitchenaid-mixer-cash-back-kitchen-gifts/), [a TV](/rakuten-cash-back-on-tvs-best-buy-lg-samsung/).
+New to Rakuten? Its bonus for new members is on [the Rakuten referral link page](/rakuten-referral-link-december-2026/). Store by store: [Rakuten at Apple](/rakuten-apple-cash-back-how-it-works/), [at Best Buy](/rakuten-best-buy-cash-back-how-it-works/), [at Samsung](/rakuten-samsung-cash-back-how-it-works/). Other gifts: [AirPods, iPad and Apple gifts](/rakuten-cash-back-on-airpods-ipad-apple-gifts/), [a Stanley cup or YETI](/rakuten-stanley-cup-cash-back-vs-yeti/), [a KitchenAid mixer and kitchen gifts](/rakuten-kitchenaid-mixer-cash-back-kitchen-gifts/), [a TV](/rakuten-cash-back-on-tvs-best-buy-lg-samsung/).
 
 ## Quick answers
 

@@ -4,7 +4,7 @@ Source: https://itsworththefee.com/befrugal-cash-back-rates-today-by-store/
 Rates read: 2026-12-23
 Publisher: Worth the Fee (independent; this page carries disclosed referral links)
 
-On December 23, 2026, BeFrugal's own store pages showed cash back at 262 of the 324 stores read that morning. The highest rate for every order was up to 45% at McAfee. BeFrugal's rate for every order was higher than Rakuten's at 133 of the 320 stores read at both sites that morning. At 234 of the 324 stores its page shows a higher figure, mostly 5 points more: that is for a new member's first order, usually on up to $120 of it. An "up to" rate is a ceiling: it applies to some items or categories only, and most earn less.
+On December 23, 2026, BeFrugal's own store pages showed cash back at 262 of the 324 stores read that morning. The highest rate for every order was up to 45% at McAfee. BeFrugal's rate for every order was higher than Rakuten's at 133 of the 320 stores read at both sites that morning. At 234 of the 324 stores its page shows a higher figure, mostly 5 points more: that is for a new member's first order, where it adds at most $6. An "up to" rate is a ceiling: it applies to some items or categories only, and most earn less.
 
 ## Highest BeFrugal cash back rates today
 
@@ -31,16 +31,16 @@ The 10 highest rates for every order among the 324 stores read on December 23, 2
 | Norton | 20% | 25%, up to $120 | 20% |
 | CVS | 15% | 15%, that day, up to $150; standard 6% | 3% |
 | Kate Spade | 15% | 20%, up to $120, new customers | 2% |
-| Puma | Up to 13% | Up to 18% | 3% |
-| EyeBuyDirect | Up to 12% | Up to 17% | Up to 5% |
+| Puma | Up to 13% | Up to 18%, at most $6 extra | 3% |
+| EyeBuyDirect | Up to 12% | Up to 17%, at most $6 extra | Up to 5% |
 | Kiehl's | 12% | 17%, up to $120 | 5% |
-| Nectar | Up to 12% | Up to 17% | 5% |
-| Walmart | Up to 12% | Up to 18% | None |
+| Nectar | Up to 12% | Up to 17%, at most $6 extra | 5% |
+| Walmart | Up to 12% | Up to 18%, at most $6 extra | None |
 | NYX Cosmetics | 11% | 16%, up to $120 | 4% |
-| Oakley | Up to 11% | Up to 16% | Up to 4% |
-| Ray-Ban | Up to 11% | Up to 16% | Up to 4% |
-| Sunglass Hut | Up to 11% | Up to 16% | Up to 8% |
-| Home Depot | Up to 10.1% | Up to 10.1%, that day; standard 8% | None |
+| Oakley | Up to 11% | Up to 16%, at most $6 extra | Up to 4% |
+| Ray-Ban | Up to 11% | Up to 16%, at most $6 extra | Up to 4% |
+| Sunglass Hut | Up to 11% | Up to 16%, at most $6 extra | Up to 8% |
+| Home Depot | Up to 10.1% | Up to 10.1%, that day, at most $6 extra; standard 8% | None |
 | Estee Lauder | 10% | 15%, up to $120 | 3% |
 | OtterBox | 10% | 15%, up to $120 | 3% |
 | Reebok | 10% | 15%, up to $120 | 4% |
@@ -49,8 +49,8 @@ The 10 highest rates for every order among the 324 stores read on December 23, 2
 | 1-800-Flowers | 8% | 13%, up to $120 | 2% |
 | 1-800-PetMeds | 8% | 13%, up to $120 | 6% |
 | Bluemercury | 8% | 13%, up to $120 | 2% |
-| iRobot | Up to 8% | Up to 13% | 2% |
-| LensCrafters | Up to 8% | Up to 13% | 4% |
+| iRobot | Up to 8% | Up to 13%, at most $6 extra | 2% |
+| LensCrafters | Up to 8% | Up to 13%, at most $6 extra | 4% |
 | Macy's | 8% | 8%, that day, up to $150; standard 5% | 7% |
 | QVC | 8% | 13%, up to $120 | 2% |
 | Under Armour | 8% | 13%, up to $120 | 2% |
@@ -58,19 +58,19 @@ The 10 highest rates for every order among the 324 stores read on December 23, 2
 | Eddie Bauer | 7% | 12%, up to $120 | 2% |
 | GetYourGuide | 7% | 12%, up to $120 | 2% |
 | Rosetta Stone | 7% | 12%, up to $120 | 2% |
-| Sam Edelman | Up to 7% | Up to 12% | 3% |
-| Trip.com | Up to 7% | Up to 12% | Up to 5% |
+| Sam Edelman | Up to 7% | Up to 12%, at most $6 extra | 3% |
+| Trip.com | Up to 7% | Up to 12%, at most $6 extra | Up to 5% |
 | Agoda | 6% | 11%, up to $120 | 3% |
 | Aldo | 6% | 11%, up to $120 | 2% |
-| AliExpress | Up to 6% | Up to 11% | 4% |
-| Booking.com | Up to 6% | Up to 11% | Up to 8% |
-| Expedia | Up to 6% | Up to 11% | Up to 3% |
+| AliExpress | Up to 6% | Up to 11%, at most $6 extra | 4% |
+| Booking.com | Up to 6% | Up to 11%, at most $6 extra | Up to 8% |
+| Expedia | Up to 6% | Up to 11%, at most $6 extra | Up to 3% |
 | Fenty Beauty | 6% | 11%, up to $120 | 2% |
 | HSN | 6% | 11%, up to $120 | 2% |
 | LG | 6% | 11%, up to $120 | 10% |
-| Priceline | Up to 6% | Up to 11% | Up to 4% |
+| Priceline | Up to 6% | Up to 11%, at most $6 extra | Up to 4% |
 | Saks Fifth Avenue | 6% | 11%, up to $120 | 2% |
-| Tarte | Up to 6% | Up to 11% | 4% |
+| Tarte | Up to 6% | Up to 11%, at most $6 extra | 4% |
 | Temu | 6% | 45%, new customers | 2% |
 | Viator | 6% | the same | 10% |
 | Charlotte Tilbury | 5% | 10%, up to $120 | 2% |
@@ -79,17 +79,17 @@ The 10 highest rates for every order among the 324 stores read on December 23, 2
 | FTD | 5% | 10%, up to $120 | 15% |
 | Hertz | 5% | 10%, up to $120 | None |
 | JD Sports | 5% | 10%, up to $120 | 8% |
-| Men's Wearhouse | Up to 5% | Up to 10% | Up to 2.5% |
+| Men's Wearhouse | Up to 5% | Up to 10%, at most $6 extra | Up to 2.5% |
 | New Balance | 5% | 10%, up to $120 | 3% |
-| Office Depot | Up to 5% | Up to 10% | 2% |
-| Orbitz | Up to 5% | Up to 10% | Up to 3% |
+| Office Depot | Up to 5% | Up to 10%, at most $6 extra | 2% |
+| Orbitz | Up to 5% | Up to 10%, at most $6 extra | Up to 3% |
 | ProFlowers | 5% | 10%, up to $120 | 15% |
 | Samsonite | 5% | 10%, up to $120 | 2.5% |
 | Sephora | 5% | 5%, that day, up to $150; standard 4% | 2% |
 | Sperry | 5% | 10%, up to $120 | 6% |
 | Teleflora | 5% | 14%, new customers | 25% |
 | Vitamix | 5% | 10%, up to $120 | 4.5% |
-| Ace Hardware | Up to 4% | Up to 9% | Up to 6% |
+| Ace Hardware | Up to 4% | Up to 9%, at most $6 extra | Up to 6% |
 | Acer | 4% | 9%, up to $120 | 3% |
 | Adidas | 4% | the same | Up to 4% |
 | Advance Auto Parts | 4% | 9%, up to $120 | 2% |
@@ -115,9 +115,9 @@ The 10 highest rates for every order among the 324 stores read on December 23, 2
 | Groupon | Up to 4% | 12%, new customers | 17% |
 | Guess | 4% | 9%, up to $120 | 2% |
 | Hey Dude | 4% | 9%, up to $120 | 3% |
-| Hotels.com | Up to 4% | Up to 9% | Up to 3% |
+| Hotels.com | Up to 4% | Up to 9%, at most $6 extra | Up to 3% |
 | iHerb | 4% | 9%, up to $120 | 2% |
-| IHG | Up to 4% | Up to 9% | Up to 5% |
+| IHG | Up to 4% | Up to 9%, at most $6 extra | Up to 5% |
 | Journeys | 4% | 9%, up to $120 | 3% |
 | Keurig | 4% | 9%, up to $120 | 2% |
 | La-Z-Boy | 4% | 9%, up to $120 | 2% |
@@ -142,7 +142,7 @@ The 10 highest rates for every order among the 324 stores read on December 23, 2
 | The Bouqs | 4% | 9%, up to $120 | 8.5% |
 | Tillys | 4% | 9%, up to $120 | 2% |
 | Tommy Bahama | 4% | 9%, up to $120 | 2% |
-| Vivid Seats | Up to 4% | Up to 9% | 2% |
+| Vivid Seats | Up to 4% | Up to 9%, at most $6 extra | 2% |
 | Walgreens | 4% | 9%, up to $120 | 2% |
 | White House Black Market | 4% | 9%, up to $120 | 2% |
 | Zappos | 4% | the same | 2% |
@@ -158,7 +158,7 @@ The 10 highest rates for every order among the 324 stores read on December 23, 2
 | Edible Arrangements | 3% | 8%, up to $120 | 2% |
 | Fanatics | 3% | 8%, up to $120 | 2% |
 | Hoka | 3% | 8%, up to $120 | 3% |
-| HP | Up to 3% | Up to 8% | Up to 3% |
+| HP | Up to 3% | Up to 8%, at most $6 extra | Up to 3% |
 | J.Crew | 3% | 8%, up to $120 | 2% |
 | J.Crew Factory | 3% | 8%, up to $120 | 2% |
 | J.Jill | 3% | 8%, up to $120 | 2% |
@@ -181,7 +181,7 @@ The 10 highest rates for every order among the 324 stores read on December 23, 2
 | Torrid | 3% | 8%, up to $120 | 2% |
 | Travelocity | Up to 3% | the same | Up to 3% |
 | Zazzle | 3% | 8%, up to $120 | 2% |
-| Canon | Up to 2.5% | Up to 7.5% | 5% |
+| Canon | Up to 2.5% | Up to 7.5%, at most $6 extra | 5% |
 | GlassesUSA | 2.5% | 7.5%, up to $120 | 2.5% |
 | L'Occitane | 2.5% | 7.5%, up to $120 | 4% |
 | Academy Sports | 2% | 7%, up to $120 | 2% |
@@ -196,7 +196,7 @@ The 10 highest rates for every order among the 324 stores read on December 23, 2
 | Crocs | 2% | 7%, up to $120 | 3% |
 | Dick's Sporting Goods | Up to 2% | Up to 7%, up to $120 | Up to 2% |
 | Disney Store | 2% | 7%, up to $120 | 2% |
-| DSW | Up to 2% | Up to 7% | 2% |
+| DSW | Up to 2% | Up to 7%, at most $6 extra | 2% |
 | Dyson | 2% | 7%, up to $120 | 1% |
 | Enterprise | 2% | 7%, up to $120 | None |
 | Godiva | 2% | 7%, up to $120 | 2% |
@@ -209,7 +209,7 @@ The 10 highest rates for every order among the 324 stores read on December 23, 2
 | Lane Bryant | 2% | 7%, up to $120 | 2% |
 | Levi's | 2% | 7%, up to $120 | 2% |
 | Lids | 2% | 7%, up to $120 | 2% |
-| Lowe's | Up to 2% | Up to 7% | 1% |
+| Lowe's | Up to 2% | Up to 7%, at most $6 extra | 1% |
 | MAC Cosmetics | 2% | 7%, up to $120 | 2% |
 | Maurices | 2% | 7%, up to $120 | 2% |
 | Merrell | 2% | 7%, up to $120 | 3% |

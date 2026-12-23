@@ -20,7 +20,7 @@ This page is information, not financial advice. Rates change daily, so check the
 | Category rates | None listed |
 | Coupon listings | Six deals, all at the same 3% |
 
-A "was" label means the rate has been raised above the store's usual rate. The page does not say how long 3% will last. One of the listed deals is for Black Friday, but nothing on the page promises a different rate on that day.
+A "was" label means the rate has been raised above the store's usual rate. The page does not say how long 3% will last. It showed up to 12% on Black Friday and up to 15% on Cyber Monday.
 
 ## What is excluded
 

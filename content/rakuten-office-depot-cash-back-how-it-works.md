@@ -23,7 +23,7 @@ The page has a category list. Every line was at the same rate that day.
 | Furniture | 2% |
 | All other non-excluded items | 2% |
 
-No "was" label was shown, so 2% is the plain rate. The page's Black Friday product list carried the same 2%. Nothing on the page promises a higher rate later in the week.
+No "was" label was shown, so 2% is the plain rate. The page's Black Friday product list carried the same 2%. The page showed 2% on Black Friday and up to 15% on Cyber Monday.
 
 ## What is excluded
 

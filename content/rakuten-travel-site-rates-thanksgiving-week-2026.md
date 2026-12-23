@@ -70,7 +70,7 @@ On a $600 hotel booking that qualifies, 3% is $18, 8% is $48 and 12% is $72. So 
 
 The posting times on the store pages on November 29 were: Expedia within a week after travel is completed, Vrbo within a month, and Booking.com, Hotels.com and Priceline within 3 months. So the rate is set when you book, but the money follows the trip. A stay booked now for July would not show as confirmed until after July. Rakuten then pays on its quarterly dates; see [when Rakuten pays](/rakuten-when-do-you-get-paid/). For how hotel and flight cash back works in general, see [Rakuten on hotels and flights](/rakuten-hotels-flights-cash-back/) and [Expedia and Booking.com on Rakuten](/rakuten-expedia-booking-com-cash-back/).
 
-Whether any of these sites will show a raised rate on Cyber Monday, November 30, is not confirmed. Rakuten publishes no schedule. The page [which stores are at their highest rate today](/rakuten-stores-at-highest-rate-today/) compares each morning's rate with every earlier reading.
+On Cyber Monday Expedia, Hotels.com and Vrbo showed up to 15%, Priceline up to 10%, Booking.com up to 8%. Rakuten publishes no schedule. The page [which stores are at their highest rate today](/rakuten-stores-at-highest-rate-today/) compares each morning's rate with every earlier reading.
 
 ## Who should skip it
 

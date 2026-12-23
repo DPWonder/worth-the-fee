@@ -4,7 +4,7 @@ Source: https://itsworththefee.com/which-cash-back-site-pays-most-at-shein/
 Rates read: 2026-12-23
 Publisher: Worth the Fee (independent; this page carries disclosed referral links)
 
-On December 23, 2026, of the two sites read that day, Rakuten had the higher rate at Shein, 3% against 1% on BeFrugal. BeFrugal's page shows up to 20%: for new Shein customers on a new member's first BeFrugal order, 15% on a later one, 1% for repeat customers (1.33% on a new member's first order). Capital One Shopping has not been read since December 14, 2026 and is not ranked.
+On December 23, 2026, of the two sites read that day, Rakuten had the higher rate at Shein, 3% against 1% on BeFrugal. BeFrugal's page shows up to 20%: for new Shein customers on a new member's first BeFrugal order (at most $6 extra), 15% on a later one, 1% for repeat customers (1.33% on a new member's first order). Capital One Shopping has not been read since December 14, 2026 and is not ranked.
 
 | Site | Shein, 2026-12-23 |
 |---|---|
@@ -18,7 +18,7 @@ This page is information, not financial advice.
 
 ## Which cash back site pays the most at Shein today?
 
-On December 23, 2026, of the two sites read that day, Rakuten had the higher rate at Shein, 3% against 1% on BeFrugal. BeFrugal's page shows up to 20%: for new Shein customers on a new member's first BeFrugal order, 15% on a later one, 1% for repeat customers (1.33% on a new member's first order). Capital One Shopping has not been read since December 14, 2026 and is not ranked.
+On December 23, 2026, of the two sites read that day, Rakuten had the higher rate at Shein, 3% against 1% on BeFrugal. BeFrugal's page shows up to 20%: for new Shein customers on a new member's first BeFrugal order (at most $6 extra), 15% on a later one, 1% for repeat customers (1.33% on a new member's first order). Capital One Shopping has not been read since December 14, 2026 and is not ranked.
 
 ## Do the three sites pay in the same form?
 
@@ -26,5 +26,5 @@ Rakuten pays cash back by check or PayPal, or as Amex or Bilt points. BeFrugal p
 
 ## Is the Shein rate the same on every item?
 
-Each site states its own exclusions on its Shein page, and a rate can change within a day. These are the rates read once on December 23, 2026; the rate a site shows when you activate is the one that counts. BeFrugal's page shows up to 20%: for new Shein customers on a new member's first BeFrugal order, 15% on a later one, 1% for repeat customers (1.33% on a new member's first order).
+Each site states its own exclusions on its Shein page, and a rate can change within a day. These are the rates read once on December 23, 2026; the rate a site shows when you activate is the one that counts. BeFrugal's page shows up to 20%: for new Shein customers on a new member's first BeFrugal order (at most $6 extra), 15% on a later one, 1% for repeat customers (1.33% on a new member's first order).
 

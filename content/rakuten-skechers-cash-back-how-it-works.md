@@ -19,7 +19,7 @@ This page is information, not financial advice. Rates change daily, so check the
 | Rakuten's "was" label | None |
 | Rate by category | No category list |
 
-A "was" label appears when a rate has been raised above the store's base rate. This page has none, so 3% is the plain rate. The page listed the store's Black Friday sale at the same 3%. Nothing on the page promises a higher rate on Black Friday (November 27, 2026).
+A "was" label appears when a rate has been raised above the store's base rate. This page has none, so 3% is the plain rate. The page listed the store's Black Friday sale at the same 3%. It showed 15% on Black Friday and 20% on Cyber Monday.
 
 Rakuten's page gives one more figure: the average cash back earned per Skechers shopper was $11.37 as of the end of 2025. It does not say over what period.
 

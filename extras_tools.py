@@ -94,27 +94,31 @@ SAYS = ("headline rate", "standard rate", "repeat-customer rate", "one-day rate"
 
 def bf_for(b, store, day, reading=None):
     """BeFrugal at the store as the sums use it: (percent every order earns, "up to"?, what to call it (SAYS), percent of a new member's first order or None, dollars of an order
-    that this first-order rate or a one-day rate holds for (0: all of it), percent above them on a one-day rate or None); None where it showed no percentage. At a store whose list
+    that this first-order rate or a one-day rate holds for (0: all of it), percent above them on a one-day rate or None, dollars of cash back that the higher rate adds at most
+    (0: no such limit)); None where it showed no percentage. At a store whose list
     has a rate for people who have never ordered there (build.py bf_split) the sums hold for everybody else, and first_line() tells the others."""
     x = b.bf_on(store, day)
     if not x or not _rate(b.bf_reading(store, day)):
         return None
     k = 2 if x["own"] else 4 if x["only"] else 3 if x["rest"] is not None else 1 if x["first"] else 0
-    return x["base"], x["upto"], SAYS[k], x["first"], x["cap"], x["rest"]
+    return x["base"], x["upto"], SAYS[k], x["first"], x["cap"], x["rest"], x["extra"]
 
 
 def bf_cents(amount, bf, first=False):
     """What an order brings at BeFrugal, in cents; first: the first one a new member places there."""
-    base, _, _, new, cap, rest = bf
-    if first and new:
-        on = min(amount, cap or amount)
-        return _round(on * new + (amount - on) * base)
-    return _round(cap * base + (amount - cap) * rest) if rest is not None and cap and amount > cap else _round(amount * base)
+    base, _, _, new, cap, rest, extra = bf
+    hi, lo = (new, base) if first and new else (base, rest)
+    if lo is None:
+        return _round(amount * base)
+    if extra:      # "Maximum $6 extra Cash Back can be earned": the terms of the stores with several lines
+        return _round(amount * lo + min(amount * (hi - lo), extra * 100))
+    on = min(amount, cap or amount)
+    return _round(on * hi + (amount - on) * lo)
 
 
 def first_words(bf):
-    """"7% on up to $120 of a first order"; "" where a first order earns what every other does."""
-    return f"{'up to ' if bf[1] else ''}{bf[3]:g}% on {f'up to ${bf[4]:,} of ' if bf[4] else ''}a first order" if bf[3] else ""
+    """"7% on up to $120 of a first order" or "up to 7% on a first order, at most $6 extra"; "" where a first order earns what every other does."""
+    return f"{'up to ' if bf[1] else ''}{bf[3]:g}% on {f'up to ${bf[4]:,} of ' if bf[4] else ''}a first order{f', at most ${bf[6]:g} extra' if bf[6] else ''}" if bf[3] else ""
 
 
 def first_line(b, store, day, rk):
@@ -228,9 +232,9 @@ def result_html(store, amount, rk, bf, amex):
                 f"is set to Amex points")
     out += "" if over else "."
     if bf:
-        m, bupto, say, _, cap, rest = bf
+        m, bupto, say, _, cap, rest, extra = bf
         bup = "up to " if bupto else ""
-        out += f" At BeFrugal's {say} of {bup}{m:g}%{f' ({rest:g}% above ${cap:,})' if rest is not None and cap and amount > cap else ''}: <strong>{bup}{_money(bf_cents(amount, bf))}</strong>."
+        out += f" At BeFrugal's {say} of {bup}{m:g}%{f' ({rest:g}% above ${cap:,})' if rest is not None and cap and amount > cap else f' (at most ${extra:g} more than at {rest:g}%)' if rest is not None and extra and amount * (m - rest) > extra * 100 else ''}: <strong>{bup}{_money(bf_cents(amount, bf))}</strong>."
     return out
 
 
@@ -247,7 +251,7 @@ def calc_html(store, reading, day, bf_reading, amex, new=None, note="", first=""
         data += " data-amex"
     if bf:
         data += (f' data-bf="{bf[0]:g}"' + (" data-bf-upto" if bf[1] else "") + (f' data-bf-say="{bf[2]}"' if bf[2] != SAYS[0] else "") + (f' data-bf-first="{bf[3]:g}"' if bf[3] else "")
-                 + (f' data-bf-cap="{bf[4]}"' if bf[4] else "") + (f' data-bf-rest="{bf[5]:g}"' if bf[5] is not None else ""))
+                 + (f' data-bf-cap="{bf[4]}"' if bf[4] else "") + (f' data-bf-rest="{bf[5]:g}"' if bf[5] is not None else "") + (f' data-bf-extra="{bf[6]:g}"' if bf[6] else ""))
     if new:
         data += f' data-plus="{new["bonus"]}" data-asks="{new["asks"]}" data-days="{e(new["days"])}"' + (f' data-bfplus="{BF_PLUS}" data-bffrom="{BF_FROM}"' + (" data-bfno" if new["bfno"] else "") if bf and new["bf"] else "")
         data += " data-once" if new["once"] else ""
@@ -388,7 +392,7 @@ def new_there(b, slug, rows, amount):
         a, x = _rate(rk), b.bf_on(store, b.RATE_DAY)
         new = _new(b, slug, store) if a and x and x["own"] else None
         if new and new["bf"]:
-            d = _round(amount * x["own"][0])
+            d = _round(amount * x["own"][1] + min(amount * (x["own"][0] - x["own"][1]), x["extra"] * 100)) if x["extra"] else _round(amount * x["own"][0])
             d += BF_PLUS * 100 if d >= BF_FROM * 100 and not new["bfno"] else 0
             r = _first(amount, a, new["bonus"], lambda c: c > 0 and amount >= new["asks"])[0]
             if d > r:
@@ -418,8 +422,8 @@ def newcomer(b):
 
 
 def _short(x):
-    """bf_for() as the page's script reads it: [every order, "up to", number in SAYS, first order, dollars it holds for, what holds above them], the empty end cut off."""
-    v = [round(x[0], 2), int(x[1]), SAYS.index(x[2]), x[3] or 0, x[4], x[5] or 0]
+    """bf_for() as the page's script reads it: [every order, "up to", number in SAYS, first order, dollars it holds for, what holds above them, dollars it adds at most], the empty end cut off."""
+    v = [round(x[0], 2), int(x[1]), SAYS.index(x[2]), x[3] or 0, x[4], x[5] or 0, x[6]]
     v = [int(n) if n == int(n) else n for n in v]
     while len(v) > 3 and not v[-1]:
         v.pop()

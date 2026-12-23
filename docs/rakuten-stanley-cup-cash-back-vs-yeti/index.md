@@ -39,7 +39,7 @@ These are sums, not a promise. Stanley's cash back posts to the Rakuten account 
 - You are buying 20 or more for a team or an office. Stanley calls that high volume and pays nothing on it.
 - You found a coupon code somewhere else. A code not listed on Rakuten can void the cash back.
 
-New to Rakuten? Its bonus for new members is on [the Rakuten referral link page](/rakuten-referral-link-december-2026/), read December 7, 2026. Other gifts: [a KitchenAid mixer and other kitchen gifts](/rakuten-kitchenaid-mixer-cash-back-kitchen-gifts/), [smartwatches](/rakuten-smartwatch-cash-back-apple-watch-garmin-samsung/), [a PS5, Switch or Xbox](/rakuten-cash-back-on-ps5-switch-xbox-consoles/), [a vacuum](/rakuten-vacuum-cash-back-dyson-irobot-shark/), [gift cards](/rakuten-gift-cards-cash-back/).
+New to Rakuten? Its bonus for new members is on [the Rakuten referral link page](/rakuten-referral-link-december-2026/). Other gifts: [a KitchenAid mixer and other kitchen gifts](/rakuten-kitchenaid-mixer-cash-back-kitchen-gifts/), [smartwatches](/rakuten-smartwatch-cash-back-apple-watch-garmin-samsung/), [a PS5, Switch or Xbox](/rakuten-cash-back-on-ps5-switch-xbox-consoles/), [a vacuum](/rakuten-vacuum-cash-back-dyson-irobot-shark/), [gift cards](/rakuten-gift-cards-cash-back/).
 
 ## Quick answers
 

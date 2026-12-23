@@ -19,7 +19,7 @@ This page is information, not financial advice. Rates change daily, so check the
 | Rakuten's "was" label | None |
 | Rate by category | No category list |
 
-A "was" label appears when a rate has been raised above the store's base rate. Newegg's page has none, so 1% is the plain rate. The page listed Newegg's Black Friday sale at the same 1%. Nothing on the page promises a higher rate on Black Friday (November 27, 2026).
+A "was" label appears when a rate has been raised above the store's base rate. Newegg's page has none, so 1% is the plain rate. The page listed Newegg's Black Friday sale at the same 1%.
 
 ## What is excluded
 

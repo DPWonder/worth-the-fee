@@ -26,7 +26,7 @@ Apple has read 2% on every morning from November 24 to December 4, Best Buy "up 
 
 ## What earns, and what that is in dollars
 
-Cash back is paid on the price after discounts, before tax and shipping. These are sums, not a promise; the prices are examples.
+Cash back is paid on the price after discounts, before tax and shipping. What you pay with an Apple gift card earns nothing. These are sums, not a promise; the prices are examples.
 
 | Gift | Where it can earn | At 2% |
 |---|---|---|
@@ -48,7 +48,7 @@ For a bigger gift: [what a TV earns on Rakuten, store by store](/rakuten-cash-ba
 
 A vacuum, read {{rates_read}}: [Dyson {{rate:Dyson}}, iRobot {{rate:iRobot}}, Shark {{rate:SharkNinja}} on Rakuten](/rakuten-vacuum-cash-back-dyson-irobot-shark/).
 
-More gifts, read December 7, 2026: [a Stanley cup, or YETI](/rakuten-stanley-cup-cash-back-vs-yeti/), [a KitchenAid mixer and kitchen gifts](/rakuten-kitchenaid-mixer-cash-back-kitchen-gifts/), [an Apple Watch, Garmin or Galaxy Watch](/rakuten-smartwatch-cash-back-apple-watch-garmin-samsung/).
+More gifts: [a Stanley cup, or YETI](/rakuten-stanley-cup-cash-back-vs-yeti/), [a KitchenAid mixer and kitchen gifts](/rakuten-kitchenaid-mixer-cash-back-kitchen-gifts/), [an Apple Watch, Garmin or Galaxy Watch](/rakuten-smartwatch-cash-back-apple-watch-garmin-samsung/).
 
 ## Quick answers
 

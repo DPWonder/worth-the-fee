@@ -5,7 +5,7 @@
  "license": "CC BY 4.0",
  "credit": "Source: Worth the Fee (itsworththefee.com)",
  "read_on": "2026-12-23",
- "note": "Rates read on each site that morning. BeFrugal's is the rate every order earned that day; its pages mostly show a higher one for a new member's first order: befrugal_first_order has it, with the dollars of the order it holds for. Only percentages are ranked; a dollar amount is listed, not ranked. Capital One Shopping pays Shopping Rewards, not cash. This site stopped reading Capital One Shopping's pages on December 15, 2026; its last readings are at https://itsworththefee.com/data/capital-one-shopping-rates.csv.",
+ "note": "Rates read on each site that morning. BeFrugal's is the rate every order earned that day; its pages mostly show a higher one for a new member's first order: befrugal_first_order has it, with the dollars of the order it holds for (on_up_to) or the dollars of cash back it adds at most (extra_at_most). Only percentages are ranked; a dollar amount is listed, not ranked. Capital One Shopping pays Shopping Rewards, not cash. This site stopped reading Capital One Shopping's pages on December 15, 2026; its last readings are at https://itsworththefee.com/data/capital-one-shopping-rates.csv.",
  "stores": [
   {
    "store": "1-800-PetMeds",
@@ -59,7 +59,8 @@
    "befrugal_first_order": {
     "percent": 9.0,
     "on_up_to": null,
-    "then": 4.0
+    "then": 4.0,
+    "extra_at_most": 6
    },
    "highest": [
     "Rakuten"
@@ -97,7 +98,8 @@
    "befrugal_first_order": {
     "percent": 11.0,
     "on_up_to": null,
-    "then": 6.0
+    "then": 6.0,
+    "extra_at_most": 6
    },
    "highest": [
     "BeFrugal"
@@ -228,7 +230,8 @@
    "befrugal_first_order": {
     "percent": 6.0,
     "on_up_to": null,
-    "then": 3.0
+    "then": 3.0,
+    "extra_at_most": 6
    },
    "highest": [
     "Rakuten"
@@ -470,7 +473,8 @@
    "befrugal_first_order": {
     "percent": 7.0,
     "on_up_to": null,
-    "then": 2.0
+    "then": 2.0,
+    "extra_at_most": 6
    },
    "highest": [
     "BeFrugal",
@@ -773,7 +777,8 @@
    "befrugal_first_order": {
     "percent": 10.1,
     "on_up_to": null,
-    "then": 8.0
+    "then": 8.0,
+    "extra_at_most": 6
    },
    "highest": [
     "BeFrugal"
@@ -794,7 +799,8 @@
    "befrugal_first_order": {
     "percent": 9.0,
     "on_up_to": null,
-    "then": 4.0
+    "then": 4.0,
+    "extra_at_most": 6
    },
    "highest": [
     "BeFrugal"
@@ -815,7 +821,8 @@
    "befrugal_first_order": {
     "percent": 9.0,
     "on_up_to": null,
-    "then": 4.0
+    "then": 4.0,
+    "extra_at_most": 6
    },
    "highest": [
     "Rakuten"
@@ -932,7 +939,8 @@
    "befrugal_first_order": {
     "percent": 13.0,
     "on_up_to": null,
-    "then": 8.0
+    "then": 8.0,
+    "extra_at_most": 6
    },
    "highest": [
     "BeFrugal"
@@ -996,7 +1004,8 @@
    "befrugal_first_order": {
     "percent": 7.0,
     "on_up_to": null,
-    "then": 2.0
+    "then": 2.0,
+    "extra_at_most": 6
    },
    "highest": [
     "BeFrugal"
@@ -1276,7 +1285,8 @@
    "befrugal_first_order": {
     "percent": 10.0,
     "on_up_to": null,
-    "then": 5.0
+    "then": 5.0,
+    "extra_at_most": 6
    },
    "highest": [
     "BeFrugal"
@@ -1396,7 +1406,8 @@
    "befrugal_first_order": {
     "percent": 11.0,
     "on_up_to": null,
-    "then": 6.0
+    "then": 6.0,
+    "extra_at_most": 6
    },
    "highest": [
     "BeFrugal"
@@ -1438,7 +1449,8 @@
    "befrugal_first_order": {
     "percent": 16.0,
     "on_up_to": null,
-    "then": 11.0
+    "then": 11.0,
+    "extra_at_most": 6
    },
    "highest": [
     "BeFrugal"
@@ -1538,7 +1550,8 @@
    "befrugal_first_order": {
     "percent": 1.33,
     "on_up_to": null,
-    "then": 1.0
+    "then": 1.0,
+    "extra_at_most": 6
    },
    "highest": [
     "Rakuten"
@@ -1681,7 +1694,8 @@
    "befrugal_first_order": {
     "percent": 7.77,
     "on_up_to": null,
-    "then": 5.0
+    "then": 5.0,
+    "extra_at_most": 6
    },
    "highest": [
     "Rakuten"
@@ -1922,7 +1936,8 @@
    "befrugal_first_order": {
     "percent": 18.0,
     "on_up_to": null,
-    "then": 12.0
+    "then": 12.0,
+    "extra_at_most": 6
    },
    "highest": [
     "BeFrugal"

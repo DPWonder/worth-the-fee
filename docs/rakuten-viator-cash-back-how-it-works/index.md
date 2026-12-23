@@ -15,7 +15,7 @@ Last-minute gifts that do not need the mail (flowers, tours, meal kits), with th
 
 ## The rate
 
-The page showed 11% with a "was 2%" label and no rate by category. A "was" label means the rate has been raised above the store's usual rate. The page does not say how long 11% lasts, and nothing on it promises this rate on Black Friday (November 27, 2026) or after.
+The page showed 11% with a "was 2%" label and no rate by category. A "was" label means the rate has been raised above the store's usual rate. The page does not say how long 11% lasts. It showed 12% on Black Friday and 15% on Cyber Monday.
 
 ## What earns and what does not
 

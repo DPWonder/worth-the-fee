@@ -31,7 +31,7 @@ The FAQ says the wait depends on the store's return policy and payment cycle. Th
 
 ## A worked example at today's rates
 
-BeFrugal at ten stores on the morning of December 23, 2026. Most of its store pages show the rate of a new member's first order; the terms behind them give the standard rate, which other orders earn. On $100 before tax and shipping, each percent is a dollar.
+BeFrugal at ten stores on the morning of December 23, 2026. Most of its store pages show the rate of a new member's first order, where it adds at most $6; the terms behind them give the standard rate, which other orders earn. On $100 before tax and shipping, each percent is a dollar.
 
 | Store | Standard rate | What BeFrugal's page shows, and for whom |
 |---|---|---|
@@ -44,7 +44,7 @@ BeFrugal at ten stores on the morning of December 23, 2026. Most of its store pa
 | Nike | 4% | 4% |
 | Sephora | 4% | 5% for that day only and on up to $150 of an order; its standard rate is 4% |
 | Target | 0.01% | 0.1% for that day only and on up to $1,000 of an order; its standard rate is 0.01% |
-| Walmart | Up to 12% | up to 18% for a new member's first order, then up to 12% |
+| Walmart | Up to 12% | up to 18% for a new member's first order (at most $6 extra), then up to 12% |
 
 BeFrugal's terms work cash back out on the net sale: the total less tax, shipping and other fees. An "up to" rate is the top category only. Which site paid most at each store today is on [which cash back site pays most today](/which-cash-back-site-pays-most-today/).
 

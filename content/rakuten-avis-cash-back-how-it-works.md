@@ -24,7 +24,7 @@ On December 4 every Avis deal on Rakuten's page showed 5%, including a code for 
 
 ### Read November 25, 2026
 
-The page showed 2.5% with no "was" label and no rate by category or car class. With no "was" label, 2.5% is the plain rate. Nothing on the page promises a higher rate on Black Friday (November 27, 2026) or after.
+The page showed 2.5% with no "was" label and no rate by category or car class. With no "was" label, 2.5% is the plain rate.
 
 The page does not say which part of a rental bill the 2.5% is counted on. Whether it covers only the base rate, or also extras such as added drivers, fuel or insurance, is not confirmed. Rakuten's general help page says taxes never earn cash back.
 

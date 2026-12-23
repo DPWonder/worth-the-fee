@@ -17,7 +17,7 @@ You start at the cash back site, click through to the store and buy there as usu
 
 ## What an order earns at today's rates
 
-The middle rate is the one with as many stores above it as below it, among the stores that showed a percentage on {{bf:day}}: {{bf:bfmid}} at {{bf:bfmidn}} stores on BeFrugal and {{bf:rkmid}} at {{bf:rkmidn}} on Rakuten. BeFrugal is counted at the rate every order earns; a new member's first order there earns more, usually on up to $120 of it. Rates that say "up to" are counted at their top, so an actual order can earn less.
+The middle rate is the one with as many stores above it as below it, among the stores that showed a percentage on {{bf:day}}: {{bf:bfmid}} at {{bf:bfmidn}} stores on BeFrugal and {{bf:rkmid}} at {{bf:rkmidn}} on Rakuten. BeFrugal is counted at the rate every order earns; a new member's first order there earns more, {{bf:most}}. Rates that say "up to" are counted at their top, so an actual order can earn less.
 
 | Order | BeFrugal at {{bf:bfmid}} | Rakuten at {{bf:rkmid}} |
 |---|---|---|
@@ -73,7 +73,7 @@ BeFrugal's pages were read on December 21, 2026, and Rakuten's terms on December
 - **Another site got the last click.** Only one site can track an order. BeFrugal's help page says another coupon or cash back toolbar can redirect the credit. Start each order from one site, with an empty cart.
 - **A code from somewhere else.** Rakuten, BeFrugal and TopCashback each name coupon codes they do not list as a reason for missing cash back.
 - **An ad blocker, blocked cookies or a second tab.** Rakuten, BeFrugal and TopCashback each name the ad blocker. Finish the order in the tab the site opened, and report a missing one in time: within 60 days at BeFrugal, and within 90 days at Rakuten or sooner where the store says so.
-- **Gift cards and store credit.** Most gift cards are excluded on Rakuten. BeFrugal's help page says not to pay with one, and Capital One Shopping's help center lists gift cards and store credit as ineligible ways to pay.
+- **Gift cards and store credit.** Most gift cards are excluded on Rakuten. At {{gift:n}} stores there, what you pay with a gift card earns nothing: [the list](/does-rakuten-cash-back-work-with-apple-pay-or-paypal/). BeFrugal's help page says not to pay with one, and Capital One Shopping's help center lists gift cards and store credit as ineligible ways to pay.
 - **An excluded item, tax or shipping.** Taxes and shipping do not earn cash back on Rakuten, and each store lists what it leaves out: [what does not earn Rakuten cash back](/what-does-not-earn-rakuten-cash-back/).
 - **A return or a cancellation.**
 

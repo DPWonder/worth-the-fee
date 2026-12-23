@@ -21,7 +21,7 @@ This site reads the headline rate in the title of each store's Rakuten page once
 | Sun, November 29 | 20% (was 2%) | Store page title |
 | Mon, November 30 (Cyber Monday) | 20% (was 2%) | Store page title |
 
-On November 30, 20% put Kate Spade among the 11 of 170 tracked stores at 20% or more. Whether it stays there after Cyber Monday is not confirmed; Rakuten publishes no schedule. The page [which stores are at their highest rate today](/rakuten-stores-at-highest-rate-today/) shows each morning where every store stands against its own readings.
+On November 30, 20% put Kate Spade among the 11 of 170 tracked stores at 20% or more. It fell to 10% on December 2 and was 2% on every morning from December 15 to 23. Rakuten publishes no schedule. The page [which stores are at their highest rate today](/rakuten-stores-at-highest-rate-today/) shows each morning where every store stands against its own readings.
 
 ## What earns and what does not
 

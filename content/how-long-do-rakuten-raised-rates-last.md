@@ -42,7 +42,7 @@ So a rate you missed is not a reason to pay for something at once. If the purcha
 ## How to use this
 
 - **Raised on a Monday, and you were going to buy anyway:** order that day. By the next morning most of these rates were gone.
-- **Raised on another day:** {{raise:other_stay}} were still up a day later, so there was usually time to compare prices.
+- **Raised on another day:** {{raise:other_stay}} were still up a day later, so there was usually time to compare prices. {{until:2026-12-26|Another site reports 10% at [14 stores](/rakuten-christmas-cash-back-2026/) for one day, Saturday, December 26.|}}
 - **The rate that counts** is the one Rakuten shows when you activate it, not the one on this page.
 - **A small order gains little.** On $40, a rate of {{raise:to}} in place of {{raise:from}} is a difference of a few dollars.
 

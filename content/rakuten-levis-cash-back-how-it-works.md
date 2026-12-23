@@ -20,7 +20,7 @@ This page is information, not financial advice. Rates change daily, so check the
 | Category rates | None listed |
 | Posting line | Added to the Rakuten account within one week |
 
-A "was" label means the rate has been raised above the store's usual rate. Here the usual rate is 2%. The page does not say when 10% ends. Nothing on the page promises the rate for Black Friday or Cyber Monday.
+A "was" label means the rate has been raised above the store's usual rate. Here the usual rate is 2%. The page does not say when 10% ends. It showed 12% on Black Friday and 15% on Cyber Monday.
 
 ## What is excluded
 

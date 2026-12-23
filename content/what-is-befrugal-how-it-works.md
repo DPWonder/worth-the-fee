@@ -34,7 +34,7 @@ The FAQ says the wait depends on the store's return policy and payment cycle. Th
 
 ## A worked example at today's rates
 
-BeFrugal at ten stores on the morning of {{bf:day}}. Most of its store pages show the rate of a new member's first order; the terms behind them give the standard rate, which other orders earn. On $100 before tax and shipping, each percent is a dollar.
+BeFrugal at ten stores on the morning of {{bf:day}}. Most of its store pages show the rate of a new member's first order, where it adds {{bf:most}}; the terms behind them give the standard rate, which other orders earn. On $100 before tax and shipping, each percent is a dollar.
 
 | Store | Standard rate | What BeFrugal's page shows, and for whom |
 |---|---|---|

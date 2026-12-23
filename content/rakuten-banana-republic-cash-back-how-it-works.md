@@ -19,7 +19,7 @@ This page is information, not financial advice. Rates change daily, so check the
 | Rakuten's "was" label | None |
 | Rate by category | No category list |
 
-A "was" label appears when a rate has been raised above the store's base rate. This page has none, so 2% is the plain rate. The page listed a Black Friday offer from the store, 40% off regular-price items, at the same 2%. Nothing on the page promises a higher rate on Black Friday (November 27, 2026).
+A "was" label appears when a rate has been raised above the store's base rate. This page has none, so 2% is the plain rate. The page listed a Black Friday offer from the store, 40% off regular-price items, at the same 2%. It showed 12% on Black Friday and 2% on Cyber Monday.
 
 ## What is excluded
 
@@ -76,7 +76,7 @@ The posting line says cash back is added to the Rakuten account "tomorrow". Paym
 - You are buying from the Peter Do Collection or Banana Republic Home.
 - You are buying a gift card or paying with one.
 - You are paying most of the order with reward points.
-- You are waiting for a raised rate. None was shown, and none is promised.
+- You are waiting for a raised rate. It showed 12% on Black Friday; no next one is announced.
 
 ## Quick answers
 

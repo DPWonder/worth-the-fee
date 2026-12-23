@@ -20,7 +20,7 @@ This page is information, not financial advice. Rates change daily, so check the
 | Category rates | None listed |
 | Posting line | Added to the Rakuten account "tomorrow" |
 
-A "was" label appears when a rate has been raised. This page had none, two days before Black Friday. The Black Friday deals listed on the page (30% off select styles) carried the same 2%. Nothing on the page promises a higher rate later in the week.
+A "was" label appears when a rate has been raised. This page had none, two days before Black Friday. The Black Friday deals listed on the page (30% off select styles) carried the same 2%. The page showed 12% on Black Friday and 15% on Cyber Monday.
 
 ## What is excluded
 

@@ -13,12 +13,12 @@
     var inp = box.querySelector('input'), res = box.querySelector('.ocres'), row = box.querySelector('.ocrow'),
       btns = box.querySelectorAll('.ocquick button'), store = box.getAttribute('data-store'),
       rk = parseFloat(box.getAttribute('data-rk')), bf = parseFloat(box.getAttribute('data-bf')),
-      say = box.getAttribute('data-bf-say') || '', bnew = +box.getAttribute('data-bf-first'), bcap = +box.getAttribute('data-bf-cap'), brest = box.hasAttribute('data-bf-rest') ? +box.getAttribute('data-bf-rest') : null, up = box.hasAttribute('data-rk-upto') ? 'up to ' : '', bup = box.hasAttribute('data-bf-upto') ? 'up to ' : '';
+      say = box.getAttribute('data-bf-say') || '', bnew = +box.getAttribute('data-bf-first'), bcap = +box.getAttribute('data-bf-cap'), brest = box.hasAttribute('data-bf-rest') ? +box.getAttribute('data-bf-rest') : null, bextra = +box.getAttribute('data-bf-extra'), up = box.hasAttribute('data-rk-upto') ? 'up to ' : '', bup = box.hasAttribute('data-bf-upto') ? 'up to ' : '';
     if (!inp || !res || !(rk > 0)) return;
-    /* what an order brings at BeFrugal; first: a new member's first one, which earns more there, at most stores on up to $120 of it */
+    /* what an order brings at BeFrugal; first: a new member's first one, which earns more there: at most stores on up to $120 of it, at the others at most $6 extra (bextra) */
     function bcents(a, first) {
-      var on = bcap ? Math.min(a, bcap) : a;
-      return first && bnew ? round(on * bnew + (a - on) * bf) : brest !== null && bcap && a > bcap ? round(bcap * bf + (a - bcap) * brest) : round(a * bf);
+      var on = bcap ? Math.min(a, bcap) : a, hi = first && bnew ? bnew : bf, lo = first && bnew ? bf : brest;
+      return lo === null ? round(a * bf) : bextra ? round(a * lo + Math.min(a * (hi - lo), bextra * 100)) : round(on * hi + (a - on) * lo);
     }
     function show() {
       var a = parseFloat(inp.value.replace(/[$,\s]/g, '')), c;
@@ -41,7 +41,7 @@
       }
       if (!over) add(res, '.');
       if (bf > 0) {
-        add(res, " At BeFrugal's " + (say || 'headline rate') + ' of ' + bup + bf + '%' + (brest !== null && bcap && a > bcap ? ' (' + brest + '% above $' + num(bcap) + ')' : '') + ': ');
+        add(res, " At BeFrugal's " + (say || 'headline rate') + ' of ' + bup + bf + '%' + (brest !== null && bcap && a > bcap ? ' (' + brest + '% above $' + num(bcap) + ')' : brest !== null && bextra && a * (bf - brest) > bextra * 100 ? ' (at most $' + bextra + ' more than at ' + brest + '%)' : '') + ': ');
         add(res, bup + money(bcents(a)), 1);
         add(res, '.');
       }
@@ -56,7 +56,7 @@
       var ok = c > 0 && a >= asks, r = c + (ok ? plus * 100 : 0), e = bplus ? bcents(a, 1) : 0, eok = bplus && !no && e >= bfrom * 100, s = e + (eok ? bplus * 100 : 0),
         win = bplus && ok && s > r,   /* under the amount the bonus asks for, the bonus is still ahead */
         later = brest !== null ? brest : bf, more = bnew > rk ? 'order' : bf > rk ? 'day' : '',   /* the orders after the first one, on another day */
-        words = bnew ? bup + bnew + '% on ' + (bcap ? 'up to $' + num(bcap) + ' of ' : '') + 'a first order' : '';
+        words = bnew ? bup + bnew + '% on ' + (bcap ? 'up to $' + num(bcap) + ' of ' : '') + 'a first order' + (bextra ? ', at most $' + bextra + ' extra' : '') : '';
       out.textContent = '';
       out.hidden = !!over;
       if (over) { [].forEach.call(sides, function (x) { x.hidden = x.getAttribute('data-side') !== 'bf'; }); return; }   /* the result line has said it */

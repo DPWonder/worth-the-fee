@@ -45,7 +45,7 @@ The same LG TV earned $100 per $1,000 at LG's own store and $20 at Best Buy on D
 
 - **Installation, delivery and protection plans.** Best Buy, Samsung, Abt and P.C. Richard & Son each exclude some of these in their Rakuten terms. On a $1,000 TV with a $200 protection plan, the plan earns nothing.
 - **Trade-in credit and store rewards.** Samsung's terms say only the part paid after trade-in credit or Samsung Rewards earns. A $1,000 TV with $300 of trade-in credit earns 1% on $700, or $7.
-- **Gift cards and store cash.** Sam's Club excludes the part paid with a gift card or Sam's Cash; LG excludes the part paid with rewards.
+- **Gift cards and store cash.** Sam's Club excludes the part paid with a gift card or Sam's Cash; LG excludes the part paid with rewards. At Best Buy the part paid with a gift card earns nothing, by Rakuten's help page.
 - **Third-party sellers.** Best Buy lists "All Flat Screen TVs" among the items that earn nothing when sold by a third-party seller on its site.
 - **Coupon codes not listed on Rakuten.** LG, Sony, Samsung and Newegg all say a code not shown on Rakuten may void the cash back.
 - **Buying in bulk.** Best Buy excludes 6 or more of the same item in 30 days; Samsung, 5 or more of one item.
@@ -63,11 +63,11 @@ Cash back first shows as pending, then is paid with Rakuten's quarterly payment 
 
 ## New to Rakuten
 
-A new member can also earn a sign-up bonus on a first purchase, and a TV usually clears the spending it asks for. What the bonus is, what counts toward it and how long it takes are on [the Rakuten referral link page](/rakuten-referral-link-december-2026/) and [what counts toward the Rakuten bonus](/rakuten-bonus-qualifying-purchase-what-counts/). Other big purchases, read the same way: [PS5, Switch and Xbox](/rakuten-cash-back-on-ps5-switch-xbox-consoles/), [laptops at Dell, HP and Lenovo](/rakuten-laptop-cash-back-dell-hp-lenovo/), [AirPods, iPad and Apple gifts](/rakuten-cash-back-on-airpods-ipad-apple-gifts/), [Dyson](/rakuten-dyson-cash-back-how-it-works/), [a mattress at Nectar, Sleep Number or Casper](/rakuten-mattress-cash-back-nectar-casper-sleep-number/) (read December 8, 2026). Store by store: [Best Buy](/rakuten-best-buy-cash-back-how-it-works/), [Samsung](/rakuten-samsung-cash-back-how-it-works/), [Sam's Club](/rakuten-sams-club-cash-back-how-it-works/), [LG](/rakuten-lg-cash-back-how-it-works/), [Target](/rakuten-target-cash-back-how-it-works/), [Walmart](/rakuten-walmart-cash-back-how-it-works/). Is there a sale today? See [is Rakuten having a sale today](/is-rakuten-having-a-sale-today/).
+A new member can also earn a sign-up bonus on a first purchase, and a TV usually clears the spending it asks for. What the bonus is, what counts toward it and how long it takes are on [the Rakuten referral link page](/rakuten-referral-link-december-2026/) and [what counts toward the Rakuten bonus](/rakuten-bonus-qualifying-purchase-what-counts/). Other big purchases, read the same way: [PS5, Switch and Xbox](/rakuten-cash-back-on-ps5-switch-xbox-consoles/), [laptops at Dell, HP and Lenovo](/rakuten-laptop-cash-back-dell-hp-lenovo/), [AirPods, iPad and Apple gifts](/rakuten-cash-back-on-airpods-ipad-apple-gifts/), [Dyson](/rakuten-dyson-cash-back-how-it-works/), [a mattress at Nectar, Sleep Number or Casper](/rakuten-mattress-cash-back-nectar-casper-sleep-number/). Store by store: [Best Buy](/rakuten-best-buy-cash-back-how-it-works/), [Samsung](/rakuten-samsung-cash-back-how-it-works/), [Sam's Club](/rakuten-sams-club-cash-back-how-it-works/), [LG](/rakuten-lg-cash-back-how-it-works/), [Target](/rakuten-target-cash-back-how-it-works/), [Walmart](/rakuten-walmart-cash-back-how-it-works/). Is there a sale today? See [is Rakuten having a sale today](/is-rakuten-having-a-sale-today/).
 
 A vacuum, read {{rates_read}}: [Dyson {{rate:Dyson}}, iRobot {{rate:iRobot}}, Shark {{rate:SharkNinja}} on Rakuten](/rakuten-vacuum-cash-back-dyson-irobot-shark/).
 
-More gifts, read December 7, 2026: [a Stanley cup, or YETI](/rakuten-stanley-cup-cash-back-vs-yeti/), [a KitchenAid mixer and kitchen gifts](/rakuten-kitchenaid-mixer-cash-back-kitchen-gifts/), [an Apple Watch, Garmin or Galaxy Watch](/rakuten-smartwatch-cash-back-apple-watch-garmin-samsung/).
+More gifts: [a Stanley cup, or YETI](/rakuten-stanley-cup-cash-back-vs-yeti/), [a KitchenAid mixer and kitchen gifts](/rakuten-kitchenaid-mixer-cash-back-kitchen-gifts/), [an Apple Watch, Garmin or Galaxy Watch](/rakuten-smartwatch-cash-back-apple-watch-garmin-samsung/).
 
 ## Quick answers
 

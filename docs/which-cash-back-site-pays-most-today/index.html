@@ -56,7 +56,7 @@ function money(x){return "$"+x.toFixed(2)}
 function draw(){var st=S[document.getElementById("fo-store").value],a=parseFloat(document.getElementById("fo-amt").value)||0,rows=[];
 if(!st)return;
 for(var k in C.names){var p=pct(st[k]),cb=p===null?0:a*p/100,b=C.bonus[k]||0,ok=false,x=k==="befrugal"&&p!==null&&st.befrugal_first_order,says=st[k];
-if(x){var on=x.on_up_to?Math.min(a,x.on_up_to):a;cb=(on*x.percent+(a-on)*x.then)/100;says=(/^Up to/.test(st[k])?"Up to ":"")+x.percent+"%"+(x.on_up_to?" on up to $"+x.on_up_to+", then "+x.then+"%":" on a first order")}
+if(x){var on=x.on_up_to?Math.min(a,x.on_up_to):a;cb=x.extra_at_most?Math.min(a*x.percent/100,a*x.then/100+x.extra_at_most):(on*x.percent+(a-on)*x.then)/100;says=(/^Up to/.test(st[k])?"Up to ":"")+x.percent+"%"+(x.on_up_to?" on up to $"+x.on_up_to+", then "+x.then+"%":" on a first order"+(x.extra_at_most?", at most $"+x.extra_at_most+" extra":""))}
 if(k==="rakuten")ok=a>=50;else if(k==="capitaloneshopping")ok=a>=10;else if(k==="befrugal")ok=cb>=10;
 var pays=p!==null&&p>0;ok=ok&&pays;
 var tot=cb+(ok?b:0);

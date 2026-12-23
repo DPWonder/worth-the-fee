@@ -379,7 +379,7 @@ def write_pages(build=None):
     s1 = (f"On {long}, BeFrugal's own store pages showed cash back at {f['paying']} of the {stores(n)} "
           f"read that morning. {high} {versus}")
     more = b.first_order_facts(day, [(r[0], r[3] or "None", r[1], None) for r in rows])   # among all stores of this page, not only those read at both sites
-    s2 = ((f"At {more['n']} of the {stores(n)} its page shows a higher figure, mostly {more['gap']} points more: that is for a new member's first order, usually on up to $120 of it. " if more else "")
+    s2 = ((f"At {more['n']} of the {stores(n)} its page shows a higher figure, mostly {more['gap']} points more: that is for a new member's first order, where it adds {more['most']}. " if more else "")
           + 'An "up to" rate is a ceiling: it applies to some items or categories only, and most earn less.')
     summary = (f"Read {long}: BeFrugal's rate for every order at {stores(n)}, and what a first order earns. "
                + (f"Highest: {top_rate} at {top_names}. " if top else "")
@@ -405,8 +405,9 @@ def write_pages(build=None):
         x, r = b.bf_on(store, day), b.bf_shown(store, day)
         if not x or not b.bf_who(store, day):
             return "the same"
-        return (f"{x['own'][0]:g}%, new customers" if x["own"] else r + (f", up to ${x['cap']:,}" if x["cap"] else "") + (", new customers" if x["only"] else "") if x["first"] else
-                f"{r}, that day" + (f", up to ${x['cap']:,}" if x["cap"] else "") + f"; standard {x['rest']:g}%" if x["rest"] is not None else f"{r}, new customers only")
+        most = f", at most ${x['extra']:g} extra" if x["extra"] else ""
+        return (f"{x['own'][0]:g}%, new customers" if x["own"] else r + (f", up to ${x['cap']:,}" if x["cap"] else most) + (", new customers" if x["only"] else "") if x["first"] else
+                f"{r}, that day" + (f", up to ${x['cap']:,}" if x["cap"] else most) + f"; standard {x['rest']:g}%" if x["rest"] is not None else f"{r}, new customers only")
 
     trs = "".join(
         f'<tr><td>{link(r[0])}</td><td>{esc(r[1])}</td>'
@@ -469,7 +470,7 @@ def write_pages(build=None):
 {gap_block}
 <p>Every store read at both sites, with the higher rate marked: <a href="{BASE}{b.BF_PATH}">Rakuten vs BeFrugal rates today, store by store</a>. How the two sites differ on payouts and bonuses: <a href="{BASE}befrugal-vs-rakuten/">BeFrugal vs Rakuten</a>. What a new member has to do for BeFrugal's bonus: <a href="{BASE}befrugal-sign-up-bonus-how-it-works/">how BeFrugal's sign-up bonus works</a>.</p>
 <h2>How to use these rates</h2>
-<ul><li><strong>The first order is a case of its own.</strong> The higher "New Member" rate holds for the first order you place through BeFrugal, at most stores on up to $120 of it. The rest of that order and every later one earn the "Standard Rate", the second column here.</li>
+<ul><li><strong>The first order is a case of its own.</strong> The higher "New Member" rate holds for the first order you place through BeFrugal and adds {more['most'] if more else 'at most $6'} to it: at most stores it stops at $120 of the order, at the others the terms cap the extra. The rest of that order and every later one earn the "Standard Rate", the second column here.</li>
 <li><strong>A rate is a ceiling when it says "up to".</strong> BeFrugal lists a rate for each category on its own store page, and the one for your item can be far below the top one.</li>
 <li><strong>One cash back site per order.</strong> The store credits the last cash back link you came through, so pick one before you check out.</li>
 <li><strong>BeFrugal is free to join.</strong> It is a separate site from Rakuten, with its own account and its own payout.</li></ul>

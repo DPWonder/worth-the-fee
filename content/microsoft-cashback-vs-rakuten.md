@@ -46,6 +46,8 @@ Where Rakuten showed the higher top rate (10 of the 17):
 | Samsung | 2% | up to 3% |
 | Kohl's | 1% | 2% |
 
+Rakuten on {{rates_read}}: Dyson {{rate:Dyson}}, LG {{rate:LG}}, Mattress Firm {{rate:Mattress Firm}}, Foot Locker {{rate:Foot Locker}}, Sam's Club {{rate:Sam's Club}}, Canon {{rate:Canon}}.
+
 Where the two were level (5 of the 16):
 
 | Store | Microsoft, up to | Rakuten |

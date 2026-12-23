@@ -1,7 +1,7 @@
 ---
 title: "Can you use Rakuten in store? Yes: 30 offers seen December 13, 2026"
 slug: rakuten-in-store-cash-back-how-it-works
-description: "Link a Visa, Mastercard or Amex card, add the store's offer, pay with that card. December 13, 2026: 30 in-store offers, 2% to 22.5%, Macy's $10."
+description: "Link a Visa, Mastercard or Amex card, add the store's offer, pay with that card. December 13, 2026: 30 in-store offers, 2% to 22.5%."
 topic: rakuten
 cta: rakuten, fetch
 checked: 2026-12-13
@@ -75,11 +75,9 @@ Rakuten's Macy's page gave the Macy's in-store terms that morning as $10 back on
 | $100 at ASICS | 9% | $9.00 |
 | $100 at Carhartt | 9% | $9.00 |
 | $40 at Sally Beauty | 6% | $2.40 |
-| $100 at Macy's | $10 on $100 or more | $10.00 |
-| $250 at Macy's | $10 on $100 or more | $10.00 |
 | $50 at CVS | 2% | $1.00 |
 
-Online the same $100 would be $3.00 at ASICS; at Macy's, the online 7% on $250 is $17.50 against the in-store $10.
+Online the same $100 would be $3.00 at ASICS.
 
 ## Earlier reading, December 2, 2026
 
@@ -151,7 +149,7 @@ Joining costs nothing; the one fee in the terms is covered in [is Rakuten free](
 ## Quick answers
 
 **How do you use Rakuten in store?**
-Link an eligible card, add the store's in-store offer, then pay in the physical store with that card. On December 13, 2026, 30 offers showed, from 2% to 22.5% plus $10 at Macy's on $100 or more.
+Link an eligible card, add the store's in-store offer, then pay in the physical store with that card. On December 13, 2026, 30 offers showed, from 2% to 22.5%. Macy's $10 offer ended December 16.
 
 **Which credit card can you link for in-store Rakuten?**
 Most Visa and Mastercard cards and American Express cards. Discover, Apple Card and Wells Fargo Mastercards cannot be linked.

@@ -1,12 +1,12 @@
 """What BeFrugal pays on every order, and not only on a new member's first one (owner 2026-12-23).
 
 BeFrugal's store pages show one rate. The "Cash Back Terms" box behind them often has two: "BeFrugal New Member" (the figure on the page: for the first BeFrugal order, at most
-stores on up to $120 of it) and "Standard Rate" (every other order, and the rest of the first one). At some stores a "Plus Rate" holds for one day, for everybody, mostly on up to
+stores on up to $120 of it; where the store has several lines the box says "Maximum $6 extra Cash Back can be earned") and "Standard Rate" (every other order, and the rest of the first one). At some stores a "Plus Rate" holds for one day, for everybody, mostly on up to
 $150 of an order. Rakuten's rate holds for every order, so the two sites are compared by the standard rate, or by the Plus Rate on a day that has one. One of our own readers found
 it on December 23, 2026; until then this site had compared the rate of a first order.
 
 research/befrugal-standard.json: {store: {"day": the morning the box was read, "shown": the page's figure then, "kind": "new" | "plus" | "", "cap": 120, "rows": [[item, shown,
-standard], ...]}}. befrugal_rates.py calls see() with every store page it opens; the box is opened when the page shows another figure than at the last look, on a day after a Plus
+standard], ...], "extra": 6}} ("extra" only where the box gives the limit in dollars of cash back). befrugal_rates.py calls see() with every store page it opens; the box is opened when the page shows another figure than at the last look, on a day after a Plus
 Rate, and once a week. A day's figure that no box was read for is worked out from the last one (the same number of points below the page's figure).
 Run by itself it prints what it knows. It never stops a reading."""
 import datetime
@@ -37,7 +37,8 @@ def pct(v):
 
 
 def parse(box):
-    """(kind, cap, [[item, rate shown on the page, standard rate], ...]) of one box; None when it has no table of rates."""
+    """(kind, cap, [[item, rate shown on the page, standard rate], ...], extra) of one box; None when it has no table of rates. cap: dollars of the order the higher rate holds for;
+    extra: dollars of cash back it adds at most (one of the two, or 0 and 0)."""
     box = re.sub(r"<(style|script)[^>]*>.*?</\1>", " ", box, flags=re.S)
     rows = [[_text(c) for c in re.findall(r"<t[dh][^>]*>(.*?)</t[dh]>", r, re.S)] for r in re.findall(r"<tr[^>]*>(.*?)</tr>", box, re.S)]
     rows = [r for r in rows if len(r) >= 2]
@@ -54,8 +55,9 @@ def parse(box):
             out.append([r[0], v[-1], v[-1]])
     if not out:
         return None
-    m = re.search(r"on sales up to \$([\d,]+)", _text(box))
-    return kind, int(m.group(1).replace(",", "")) if m and kind else 0, out
+    m, x = (re.search(p, _text(box)) if kind else None for p in (r"on sales up to \$([\d,]+)", r"Maximum \$([\d,.]*\d) extra Cash Back"))
+    x = float(x.group(1).replace(",", "")) if x else 0
+    return kind, int(m.group(1).replace(",", "")) if m else 0, out, int(x) if x == int(x) else x
 
 
 def load():
@@ -67,7 +69,7 @@ def load():
 
 def record(shown, box, day):
     x = parse(box)
-    return {"day": day, "shown": shown, "kind": x[0], "cap": x[1], "rows": x[2]} if x else None
+    return dict({"day": day, "shown": shown, "kind": x[0], "cap": x[1], "rows": x[2]}, **({"extra": x[3]} if x[3] else {})) if x else None
 
 
 def see(store, page, get, today=None):
@@ -112,7 +114,7 @@ def save():
 
 
 def facts(rec):
-    """One box in figures: {"kind", "cap", "base": percent every order earns, "first": percent of a new member's first order (or the one-day Plus Rate), "rest": what holds above
+    """One box in figures: {"kind", "cap", "extra", "base": percent every order earns, "first": percent of a new member's first order (or the one-day Plus Rate), "rest": what holds above
     the cap on a Plus Rate day, "upto": do some items earn less, "own": (first, standard) for people who have never ordered at the store, where that is more, "only": nothing is
     listed for anybody else}. None when no line is a percentage. On a Plus Rate day "base" is the Plus Rate: everybody gets it."""
     rows = [(n, pct(a), pct(b)) for n, a, b in rec["rows"] if pct(a) and pct(b)]
@@ -124,26 +126,26 @@ def facts(rec):
     top = max(own, key=lambda r: r[2]) if own and not only else None
     plus = rec["kind"] == "plus"
     first, std = max(r[1] for r in rest), max(r[2] for r in rest)
-    return {"kind": rec["kind"], "cap": rec["cap"], "base": first if plus else std, "first": first, "rest": std if plus else None, "upto": len({r[2] for r in rest}) > 1 or any(not pct(a) for _, a, _ in rec["rows"]),
+    return {"kind": rec["kind"], "cap": rec["cap"], "extra": rec.get("extra", 0), "base": first if plus else std, "first": first, "rest": std if plus else None, "upto": len({r[2] for r in rest}) > 1 or any(not pct(a) for _, a, _ in rec["rows"]),
             "own": (top[1], top[2]) if top and top[2] > std else None, "only": only}
 
 
 def on(shown, rec, day, after=None):
     """What BeFrugal pays on that day: {"shown": the page's figure, "base": percent of every order, "upto", "first": percent of a new member's first order (None where there is one
-    rate for all), "cap", "rest", "kind", "own", "only"}; None where the page showed no percentage. after: the page's figure one day later, needed for December 2 only."""
+    rate for all), "cap", "extra", "rest", "kind", "own", "only"}; None where the page showed no percentage. after: the page's figure one day later, needed for December 2 only."""
     p = pct(shown)
     if not p:
         return None
     f = facts(rec) if rec else None
     if not f:
-        return {"shown": p, "base": p, "upto": shown.startswith("Up to"), "first": None, "cap": 0, "rest": None, "kind": "", "own": None, "only": False}
+        return {"shown": p, "base": p, "upto": shown.startswith("Up to"), "first": None, "cap": 0, "extra": 0, "rest": None, "kind": "", "own": None, "only": False}
     top = max(pct(a) or 0 for _, a, _ in rec["rows"])      # what the page showed when the box was read
     std = max(pct(b) or 0 for _, _, b in rec["rows"])
     out = dict(f, shown=p)
     if f["kind"] != "new":
         out["first"] = None
         if p != top:      # another day, another figure: a rate for one day is not known to have held then, and the store's own list may have been another one
-            return {"shown": p, "base": p, "upto": shown.startswith("Up to"), "first": None, "cap": 0, "rest": None, "kind": "", "own": None, "only": False}
+            return {"shown": p, "base": p, "upto": shown.startswith("Up to"), "first": None, "cap": 0, "extra": 0, "rest": None, "kind": "", "own": None, "only": False}
         return out
     if p == top:
         return out
@@ -154,8 +156,16 @@ def on(shown, rec, day, after=None):
     share = (p - gap) / std if std else 0
     base = round(f["base"] * share, 2) if f["base"] != std else round(p - gap, 2)
     if base <= 0:
-        return {"shown": p, "base": p, "upto": shown.startswith("Up to"), "first": None, "cap": 0, "rest": None, "kind": "", "own": None, "only": False}
+        return {"shown": p, "base": p, "upto": shown.startswith("Up to"), "first": None, "cap": 0, "extra": 0, "rest": None, "kind": "", "own": None, "only": False}
     return dict(out, base=base, first=p if f["first"] == top else round(f["first"] * p / top, 2), own=(p, round(p - gap, 2)) if f["own"] else None)
+
+
+def most(rec):
+    """Dollars of cash back that the rate of a new member's first order adds at most at this store; None where the box gives no limit."""
+    if rec.get("extra"):
+        return float(rec["extra"])
+    gaps = [pct(a) - pct(b) for _, a, b in rec["rows"] if pct(a) and pct(b)]
+    return round(max(gaps) * rec["cap"] / 100, 2) if rec["cap"] and gaps else None
 
 
 def standard(shown, rec, day, after=None):

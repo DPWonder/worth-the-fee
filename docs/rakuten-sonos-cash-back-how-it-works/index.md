@@ -19,7 +19,7 @@ This page is information, not financial advice. Rates change daily, so check the
 | Rakuten's "was" label | None |
 | Rate by category | No category list |
 
-A "was" label appears when a rate has been raised above the store's base rate. This page has none, so 2% is the plain rate. The page listed the store's Black Friday offer, up to 25% off, at the same 2%. Nothing on the page promises a higher rate on Black Friday (November 27, 2026).
+A "was" label appears when a rate has been raised above the store's base rate. This page has none, so 2% is the plain rate. The page listed the store's Black Friday offer, up to 25% off, at the same 2%. It showed 12% on Black Friday and 2% on Cyber Monday.
 
 ## What is excluded
 
@@ -85,7 +85,7 @@ The posting line says cash back is added to the Rakuten account "within one week
 - You have a code that is not on Rakuten. Using it voids the 2%.
 - You are buying a gift card.
 - You order as a dealer or through the dealer portal.
-- You are waiting for a raised rate. None was shown, and none is promised.
+- You are waiting for a raised rate. It showed 12% on Black Friday; no next one is announced.
 
 ## Does a first order at Sonos count toward Rakuten's $50 bonus?
 

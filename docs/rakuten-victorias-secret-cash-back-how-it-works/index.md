@@ -13,7 +13,7 @@ This page is information, not financial advice. Rates change daily, so check the
 
 ## The rate
 
-The page showed 2% with no "was" label and no rate by category. With no "was" label, 2% is the plain rate. The Black Friday offers on the page, for Victoria's Secret and for Pink, carried the same 2%. Nothing on the page promises a higher rate on Black Friday (November 27, 2026) or Cyber Monday (November 30, 2026).
+The page showed 2% with no "was" label and no rate by category. With no "was" label, 2% is the plain rate. The Black Friday offers on the page, for Victoria's Secret and for Pink, carried the same 2%.
 
 ## What earns and what does not
 

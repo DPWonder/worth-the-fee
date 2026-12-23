@@ -70,7 +70,7 @@ Each of these comes from Rakuten's terms or help pages as read on December 23, 2
 
 - **Already a member.** The bonus is for people new to Rakuten, and the terms allow one account per person.
 - **Joined some other way.** The account was opened from Rakuten's own pages, not from a member's link or with a member's email on the join form. Rakuten's Best Buy store page offers a $10 welcome bonus in place of the $50.
-- **Purchases that earn no cash back.** Amazon.com orders are excluded by the terms. Most gift cards, excluded items, and orders placed by phone, chat or customer service earn nothing.
+- **Purchases that earn no cash back.** Amazon.com orders are excluded by the terms. Most gift cards, excluded items, and orders placed by phone, chat or customer service earn nothing. At {{gift:n}} stores, what you pay with a gift card earns nothing: [the list](/does-rakuten-cash-back-work-with-apple-pay-or-paypal/).
 - **Tracking was lost.** Rakuten's help page lists ad blockers, VPNs, declined cookies, other coupon extensions, coupon codes not listed on Rakuten, and checking out in a different tab.
 - **The order was returned, canceled or exchanged.**
 - **Under $50, or after the 90 days.**

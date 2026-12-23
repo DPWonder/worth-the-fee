@@ -32,7 +32,7 @@ For how the two main tools differ, see [the app and the extension compared](/rak
 
 ## Step 3: Buy at the store
 
-You check out on the store's own website and pay the store, not Rakuten. Rakuten's example: spend $100 at a store offering 5% and you earn $5. Taxes and shipping do not earn cash back, most gift cards are excluded, and each store lists its excluded items. Orders finished by phone or chat do not qualify.
+You check out on the store's own website and pay the store, not Rakuten. Rakuten's example: spend $100 at a store offering 5% and you earn $5. Taxes and shipping do not earn cash back, most gift cards are excluded, and each store lists its excluded items. At 108 stores, what you pay with a gift card earns nothing: [the list](/does-rakuten-cash-back-work-with-apple-pay-or-paypal/). Orders finished by phone or chat do not qualify.
 
 Rakuten's checklist for an order that tracks:
 

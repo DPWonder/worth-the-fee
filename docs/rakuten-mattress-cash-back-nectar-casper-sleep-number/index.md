@@ -1,10 +1,10 @@
-# Rakuten cash back on a mattress: Nectar 5%, Sleep Number 4%, Casper 3% (December 8, 2026)
+# Rakuten mattress cash back: Nectar 5%, Sleep Number 2%, Casper 2%
 
 Source: https://itsworththefee.com/rakuten-mattress-cash-back-nectar-casper-sleep-number/
 Facts checked: 2026-12-08
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On the morning of December 8, 2026, Rakuten paid 5% cash back at Nectar, 4% at Sleep Number, up to 4% at Mattress Firm, 3% at Casper and Tempur-Pedic, and 2% at Purple, Saatva and Avocado. On a $1,500 mattress, 5% is $75 back and 2% is $30. The day before, December 7, Nectar, Saatva and Mattress Firm had read 10% for one morning; all three were back to their usual rate on December 8.
+On the morning of December 23, 2026, Rakuten paid 5% cash back at Nectar, 2% at Sleep Number, up to 4% at Mattress Firm, 2% at Casper, 3% at Tempur-Pedic, 2% at Purple, 2% at Saatva and 2% at Avocado. On a $1,500 mattress, 5% is $75 back and 2% is $30. In this site's readings from December 2 to 23, 2026, Nectar showed 10% on one morning (December 7), Sleep Number on one (December 14), Saatva on five (December 7, 14 and 19 to 21) and Casper on none. Mattress Firm showed up to 10% or 12% on eight (December 7, 11 to 14 and 19 to 21).
 
 Headline rates in the reading of December 23, 2026: Nectar 5%, Sleep Number 2% (4% on December 8), Casper 2% (3% on December 8). The rest of this page is as checked on December 8, 2026.
 
@@ -42,7 +42,7 @@ Three stores paid 10% for a single morning on December 7 and dropped back the ne
 
 ## What that is in dollars
 
-Cash back is paid on the price after discounts, before tax, shipping and delivery fees. The prices below are examples, not quotes.
+Cash back is paid on the price after discounts, before tax, shipping and delivery fees. The prices below are examples, not quotes, and each store stands at its rate of December 8, 2026.
 
 | Price paid | At 5% (Nectar) | At 4% (Sleep Number) | At 3% (Casper, Tempur-Pedic) | At 2% (Purple, Saatva) | At 10% (Dec 7, one morning) |
 |---|---|---|---|---|---|
@@ -62,7 +62,7 @@ Mattress stores sell with long home trials, and Rakuten's terms follow them:
 - **Mattress Firm:** the cash back counts only once the bed is delivered and the order is fulfilled.
 - **Saatva:** a returned order earns nothing, which is the rule for any store, but its terms say it out loud.
 
-A bed returned within the trial earns $0 at every store. After the cash back posts, Rakuten pays it on its quarterly schedule; the dates are on [when Rakuten pays](/rakuten-when-do-you-get-paid/). A mattress bought in December, with a 100-night trial at Casper, would post after mid-March 2027, which places the payment in a later quarter than a gift bought the same day.
+A bed returned within the trial earns $0 at every store. After the cash back posts, Rakuten pays it on its quarterly schedule; the dates are on [when Rakuten pays](/rakuten-when-do-you-get-paid/). A Casper mattress bought on December 26 posts after April 5, 2027 at the earliest, which places the payment in a later quarter than a gift bought the same day.
 
 ## How to keep the cash back
 
@@ -71,9 +71,9 @@ A bed returned within the trial earns $0 at every store. After the cash back pos
 - Keep the order email until the cash back shows as paid. It is what a missing cash back claim asks for; see [missing cash back, what to do](/rakuten-missing-cash-back-what-to-do/).
 - At Sleep Number, the bed's base, frame or headboard may earn nothing even when the mattress does.
 
-## The same stores on BeFrugal this morning
+## The same stores on BeFrugal
 
-BeFrugal, read the same morning, showed Casper at up to 20%, Nectar at up to 17%, Saatva at 8%, Mattress Firm at 8% and Tempur-Pedic at 3%, and showed no rate for Purple. An "up to" headline may apply to only part of a store's range. A site pays only for the trip you start from it, so pick one before you click through. Today's figures for both are on [Rakuten rates today](/rakuten-cash-back-rates-today-by-store/) and [BeFrugal rates today](/befrugal-cash-back-rates-today-by-store/).
+At BeFrugal, Casper's clearance items earn nothing, and neither do Tempur-Pedic, Stearns & Foster and some Sealy beds bought at Mattress Firm (its terms, December 23, 2026). For every order of a mattress it showed on December 23, 2026: Nectar 8%, Casper 15% for a new Casper customer and 7% for a repeat one, Saatva 3%, Mattress Firm 3%, Tempur-Pedic 3%, Purple none. Nectar's top rate there is for accessories only. By those terms a new member's first BeFrugal order earned more, but at most $6 more: Casper 20% for new Casper customers, Nectar 11.33%, Saatva and Mattress Firm 8%. A site pays only for the trip you start from it, so pick one before you click through. Today's figures for both are on [Rakuten rates today](/rakuten-cash-back-rates-today-by-store/) and [BeFrugal rates today](/befrugal-cash-back-rates-today-by-store/).
 
 ## If you are new to Rakuten
 
@@ -91,7 +91,7 @@ Store by store: [Rakuten at Casper](/rakuten-casper-cash-back-how-it-works/), [R
 ## Quick answers
 
 **Does a mattress earn Rakuten cash back?**
-Yes, when bought online after starting from Rakuten. On December 8, 2026 Rakuten showed Nectar 5%, Sleep Number 4%, Casper and Tempur-Pedic 3%, Purple and Saatva 2%.
+Yes, when bought online after starting from Rakuten. On December 23, 2026 Rakuten showed Nectar 5%, Sleep Number 2%, Casper 2%, Tempur-Pedic 3%, Purple 2% and Saatva 2%.
 
 **When does Rakuten cash back on a Casper mattress post?**
 After the 100-night trial ends, per Casper's Rakuten terms read December 8, 2026. A return within the trial earns nothing.

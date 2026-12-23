@@ -18,7 +18,7 @@ This page is information, not financial advice. Rates change daily, so check eac
 | Lenovo.com | $64 (at 2%) | $44 (9% on $120, then 4%) |
 | Samsung.com, a Samsung laptop | $64 (at 2%) | $30 (7% on $120, then 2%) |
 | Staples, tech | $64 (at 2%) | $44 (9% on $120, then 4%) |
-| HP.com, a home laptop | $57 (at 1%) | $28.69 (at 2.67%) |
+| HP.com, a home laptop | $57 (at 1%) | $23 (1% and $6 extra) |
 | Newegg | $57 (at 1%) | $23 (6% on $120, then 1%) |
 | Walmart | $0 (no cash back) | depends on the item (up to 12%) |
 | Best Buy, a select ASUS Snapdragon laptop* | $120 (at 10%) | $150 (at 20%) |

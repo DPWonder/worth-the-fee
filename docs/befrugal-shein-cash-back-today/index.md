@@ -4,7 +4,7 @@ Source: https://itsworththefee.com/befrugal-shein-cash-back-today/
 Rates read: 2026-12-23
 Publisher: Worth the Fee (independent; this page carries disclosed referral links)
 
-On December 23, 2026, BeFrugal's Shein page showed a headline rate of up to 20%; Rakuten's showed 3% the same morning. BeFrugal's figure is for new Shein customers on a new member's first BeFrugal order, 15% on a later one, 1% for repeat customers (1.33% on a new member's first order).
+On December 23, 2026, BeFrugal's Shein page showed a headline rate of up to 20%; Rakuten's showed 3% the same morning. BeFrugal's figure is for new Shein customers on a new member's first BeFrugal order (at most $6 extra), 15% on a later one, 1% for repeat customers (1.33% on a new member's first order).
 
 ## BeFrugal and Rakuten at Shein on December 23, 2026
 
@@ -50,7 +50,7 @@ How BeFrugal's sign-up bonus works: https://itsworththefee.com/befrugal-sign-up-
 ## Quick answers
 
 **How much cash back does BeFrugal show at Shein today?**
-On December 23, 2026, BeFrugal's Shein page showed a headline rate of up to 20%; Rakuten's showed 3% the same morning. BeFrugal's figure is for new Shein customers on a new member's first BeFrugal order, 15% on a later one, 1% for repeat customers (1.33% on a new member's first order). A rate can change within a day, so the rate BeFrugal shows when you activate is the one that counts.
+On December 23, 2026, BeFrugal's Shein page showed a headline rate of up to 20%; Rakuten's showed 3% the same morning. BeFrugal's figure is for new Shein customers on a new member's first BeFrugal order (at most $6 extra), 15% on a later one, 1% for repeat customers (1.33% on a new member's first order). A rate can change within a day, so the rate BeFrugal shows when you activate is the one that counts.
 
 **Does BeFrugal or Rakuten show more cash back at Shein today?**
 On December 23, 2026, BeFrugal's Shein page showed up to 20% and Rakuten's showed 3%. Rakuten's rate was the higher of the two that morning, for every order, by 2 percentage points. A gap between two top rates is not the gap on a given item. On an order of a new Shein customer BeFrugal showed more, up to 20%.

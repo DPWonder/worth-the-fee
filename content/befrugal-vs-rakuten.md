@@ -8,7 +8,7 @@ checked: 2026-12-23
 checked_by: hand
 ---
 
-**Rakuten vs BeFrugal, which pays more?** {{bf:verdict}} On {{bf:day}}, BeFrugal's rate for every order was higher at {{bf:higher}} of the {{bf:both}} stores this site reads on both, Rakuten's at {{bf:rakuten}}, and {{bf:same}} were the same. The other {{bf:notcompared}} showed a dollar amount on one site or both and were not compared. BeFrugal's own pages show a higher figure at {{bf:first}} of these stores, mostly {{bf:firstgap}} points more, but by its terms that one is only for a new member's first order, usually on up to $120 of it. The count swings with sales: on December 14, with Rakuten's rate raised at many stores, Rakuten was ahead at 184 stores and BeFrugal at 70.
+**Rakuten vs BeFrugal, which pays more?** {{bf:verdict}} On {{bf:day}}, BeFrugal's rate for every order was higher at {{bf:higher}} of the {{bf:both}} stores this site reads on both, Rakuten's at {{bf:rakuten}}, and {{bf:same}} were the same. The other {{bf:notcompared}} showed a dollar amount on one site or both and were not compared. BeFrugal's own pages show a higher figure at {{bf:first}} of these stores, mostly {{bf:firstgap}} points more, but by its terms that one is only for a new member's first order, where it adds {{bf:most}}. The count swings with sales: on December 14, with Rakuten's rate raised at many stores, Rakuten was ahead at 184 stores and BeFrugal at 70.
 
 {{bf:new}}
 

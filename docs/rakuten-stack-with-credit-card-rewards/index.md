@@ -23,7 +23,7 @@ Rakuten is paid by the store for sending you there, and shares part of that with
 | Coupon codes listed on Rakuten | Often | Rakuten: "Many coupons and promo codes can be used together with Rakuten Cash Back" |
 | Coupon codes from other sites | Risky | Rakuten says codes not listed with it may void cash back |
 | A second cash back site or extension | No | Rakuten says a click from another rewards site disables its cash back |
-| Paying with a store gift card | Depends on the store | Some stores exclude purchases made with gift cards |
+| Paying with a store gift card | Depends on the store | At 108 stores, what you pay with a gift card earns nothing: [the list](/does-rakuten-cash-back-work-with-apple-pay-or-paypal/). |
 
 ## Worked examples at today's rates
 

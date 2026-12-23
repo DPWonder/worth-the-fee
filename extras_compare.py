@@ -456,7 +456,7 @@ function money(x){{return "$"+x.toFixed(2)}}
 function draw(){{var st=S[document.getElementById("fo-store").value],a=parseFloat(document.getElementById("fo-amt").value)||0,rows=[];
 if(!st)return;
 for(var k in C.names){{var p=pct(st[k]),cb=p===null?0:a*p/100,b=C.bonus[k]||0,ok=false,x=k==="befrugal"&&p!==null&&st.befrugal_first_order,says=st[k];
-if(x){{var on=x.on_up_to?Math.min(a,x.on_up_to):a;cb=(on*x.percent+(a-on)*x.then)/100;says=(/^Up to/.test(st[k])?"Up to ":"")+x.percent+"%"+(x.on_up_to?" on up to $"+x.on_up_to+", then "+x.then+"%":" on a first order")}}
+if(x){{var on=x.on_up_to?Math.min(a,x.on_up_to):a;cb=x.extra_at_most?Math.min(a*x.percent/100,a*x.then/100+x.extra_at_most):(on*x.percent+(a-on)*x.then)/100;says=(/^Up to/.test(st[k])?"Up to ":"")+x.percent+"%"+(x.on_up_to?" on up to $"+x.on_up_to+", then "+x.then+"%":" on a first order"+(x.extra_at_most?", at most $"+x.extra_at_most+" extra":""))}}
 if(k==="rakuten")ok=a>=50;else if(k==="capitaloneshopping")ok=a>=10;else if(k==="befrugal")ok=cb>=10;
 var pays=p!==null&&p>0;ok=ok&&pays;
 var tot=cb+(ok?b:0);
@@ -549,7 +549,7 @@ def _data(b):
         # owner 2026-12-14: a site no longer read carries "Not read since <day>" in place of a rate, and no "usual"
         x = (b.bf_on(st, day) or {}) if "befrugal" in rates else {}
         top, then = (x["first"], x["base"]) if x.get("first") else (x["base"], x["rest"]) if x.get("rest") is not None else (0, 0)
-        first = {"befrugal_first_order": {"percent": round(top, 2), "on_up_to": x["cap"] or None, "then": round(then, 2)}} if top else {}   # a new member's first order, or a rate for that day only
+        first = {"befrugal_first_order": {"percent": round(top, 2), "on_up_to": x["cap"] or None, "then": round(then, 2), **({"extra_at_most": x["extra"]} if x["extra"] else {})}} if top else {}   # a new member's first order, or a rate for that day only
         items.append({"store": st, "read_on": day, **{k: rates[k] if k in rates else _not_read(st, k) for k in FILES}, **first,
                       "highest": [NAMES[k] for k in win], "page": b.SITE + path_for(st),
                       "against_usual": {k: " / usual ".join(x for x in usual(b, st, k, day) if x) if k in rates else "" for k in FILES}})
@@ -557,7 +557,7 @@ def _data(b):
     b.write(DATA + ".json", json.dumps({
         "title": "Which cash back site pays most at each store today", "publisher": b.NAME, "source": b.SITE + HUB,
         "license": "CC BY 4.0", "credit": "Source: Worth the Fee (itsworththefee.com)", "read_on": newest,
-        "note": "Rates read on each site that morning. BeFrugal's is the rate every order earned that day; its pages mostly show a higher one for a new member's first order: befrugal_first_order has it, with the dollars of the order it holds for. Only percentages are ranked; a dollar amount is listed, "
+        "note": "Rates read on each site that morning. BeFrugal's is the rate every order earned that day; its pages mostly show a higher one for a new member's first order: befrugal_first_order has it, with the dollars of the order it holds for (on_up_to) or the dollars of cash back it adds at most (extra_at_most). Only percentages are ranked; a dollar amount is listed, "
                 "not ranked. Capital One Shopping pays Shopping Rewards, not cash."
                 + (" " + _stopped_note().replace("in the file below", "at " + b.SITE + "data/" + FILES["capitaloneshopping"]) if unread() else ""),
         "stores": items}, indent=1) + "\n")

@@ -18,7 +18,7 @@ This page is information, not financial advice. Rates change daily, so check the
 | Meta glasses | 4% |
 | All other non-excluded items | 12% |
 
-The headline says "up to" because of the two tiers. The "was 4%" label means the top rate has been raised above the store's usual rate. The page does not say when 12% ends, and nothing on it promises the rate for Black Friday (November 27, 2026) or Cyber Monday (November 30, 2026).
+The headline says "up to" because of the two tiers. The "was 4%" label means the top rate has been raised above the store's usual rate. The page does not say when 12% ends. It showed up to 25% on Black Friday and on Cyber Monday.
 
 The page does not show a "was" figure for each tier. What the Meta glasses rate is when the headline rate is back at 4% is not confirmed.
 

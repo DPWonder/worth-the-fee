@@ -34,9 +34,9 @@ Rakuten's own help page says many coupons and promo codes can be used together w
 
 | What the page says about a code not listed on Rakuten | Stores | Examples |
 |---|---|---|
-| It voids the cash back, or the order earns nothing | 23 | NordVPN, Norton, AliExpress, Under Armour, Neiman Marcus, Kate Spade, Sonos, StubHub, JD Sports |
-| It may void the cash back | 32 | Adidas, Columbia, Foot Locker, Samsung, Steve Madden, Puma, Tarte, Oakley |
-| Nothing about codes | 20 | Best Buy, Macy's, Nike, Sam's Club, Dyson, Chewy, LEGO |
+| It voids the cash back, or the order earns nothing | 23 | NordVPN, Norton, AliExpress, Under Armour, Neiman Marcus, Kate Spade, Sonos, StubHub, JD Sports; also Dyson, read December 23, 2026 |
+| It may void the cash back | 32 | Adidas, Columbia, Samsung, Steve Madden, Puma, Tarte, Oakley |
+| Nothing about codes | 20 | Best Buy, Macy's, Nike, Sam's Club, Chewy, LEGO |
 
 A few go further. Priceline's box says orders placed with any coupon or promotional code earn nothing. Teleflora's says coupon codes, promotional codes and membership discounts are not allowed with cash back. ProFlowers excludes an order that used another promotion, naming codes from Groupon and LivingSocial. Viator excludes bookings with a discount code or a staff or student code. iHerb excludes orders that use a customer referral code.
 

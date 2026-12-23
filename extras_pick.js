@@ -25,7 +25,7 @@
     set('data-store', n);
     set('data-rk', a[0]); set('data-rk-upto', a[1] ? '' : null);
     set('data-bf', b ? b[0] : null); set('data-bf-upto', b && b[1] ? '' : null); set('data-bf-say', rep ? F.w[rep[2]] : null);
-    ['first', 'cap', 'rest'].forEach(function (k, i) { set('data-bf-' + k, rep && rep[3 + i] ? rep[3 + i] : null); });
+    ['first', 'cap', 'rest', 'extra'].forEach(function (k, i) { set('data-bf-' + k, rep && rep[3 + i] ? rep[3 + i] : null); });
     set('data-bfno', F.b.indexOf(n) >= 0 ? '' : null); set('data-once', F.o.indexOf(n) >= 0 ? '' : null);
     set('data-limit', over ? over[0] : null); set('data-over', over ? over[1] : null);
     if (!b) {

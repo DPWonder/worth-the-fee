@@ -28,6 +28,8 @@ This site reads the headline rate in each store's Rakuten page title once a morn
 
 1-800-Flowers also read 2% on November 29, 30 and December 1. Every reading is in the [rate history](/rakuten-rate-history/).
 
+BeFrugal, another cash back site, on {{bf:day}}: 1-800-Flowers {{bfcond:1-800-Flowers}}; Edible Arrangements {{bfcond:Edible Arrangements}}; Godiva {{bfcond:Godiva}}. Rakuten on {{rates_read}}, for every order: {{rate:1-800-Flowers}}, {{rate:Edible Arrangements}} and {{rate:Godiva}}.
+
 ## What that is in dollars
 
 Cash back is paid on the price after discounts, before tax and shipping. The prices are examples; these are sums, not a promise.

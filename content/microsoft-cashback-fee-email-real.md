@@ -10,6 +10,8 @@ checked_by: hand
 
 Yes, the fee behind the email is real. Since October 1, 2026, Microsoft can take $4 a month from a Microsoft Cashback balance that has been idle for 12 months; before that it was $5 after six months. It comes out of the cashback balance only, never from a bank card, and it stops when you move the balance out or earn cashback again. A single email can still be a fake, so open the account yourself and leave the links in the message alone.
 
+{{until:2026-12-31|Last used in December 2025? Move the balance out by December 31: the first $4 can come on January 1, 2027.|}}
+
 This page is information, not financial advice. No link on it pays this site, and the site earns nothing from Microsoft. Other pages here, some of them linked below, have referral links: the person who runs this site gets a bonus when somebody joins Rakuten or another cash back site through them.
 
 ## What to do now, in this order
