@@ -6,6 +6,8 @@ no chat has in one place: the store's time, the rate on the morning of the order
 
   {{claim:less}}    "30 days at Best Buy, 45 at Lenovo and 60 at Nike, ..."     {{claim:few}}   the same for FEW alone, short enough for a description
   {{claim:list}}    a line for each length with all its stores                 {{claim:count}} {{claim:day}}   stores whose terms were read, newest day
+  {{claim:season}}  a section of its own: the last day to report an order of Black Friday and of Cyber Monday, store by store (demand specialist, 2026-12-23: people
+                    look for a missing order weeks later, and Best Buy's last day is December 27); a line goes when its days are over, the section with the last line
   write_data(b)     data/rakuten-claims.json                                    place(b)   the look-up, straight under the short answer
 
 The look-up's words are written twice, here (lines()) and in extras_claim.js; research/private/claim_same.py types every store and compares them.
@@ -24,6 +26,7 @@ ROOT = Path(__file__).parent
 PAGE, DATA, JS = "rakuten-missing-cash-back-what-to-do", "data/rakuten-claims.json", ROOT / "extras_claim.js"
 GENERAL = 90            # Rakuten's terms, section 10.4, read again 2026-12-22 (terms updated December 10, 2026): report it within ninety days of the transaction
 SEASON = date(2026, 11, 27)   # Black Friday: the list works that order out as an example until its last day has passed
+MONDAY = SEASON + timedelta(days=3)   # Cyber Monday
 LISTED = 12             # names in a line of the list; the look-up has them all, and a page may have 2,000 words
 FEW = ["Best Buy", "Lenovo", "Nike", "Lowe's"]
 
@@ -79,17 +82,32 @@ def tokens(text, where=""):
     def listed():
         out = []
         for days, start, stores in _groups():
-            end = last_day(SEASON, days, start)
-            out.append(f"- **{days} days " + ("from the order" if start == "order" else "after the end of the order's month") + f":** {', '.join(stores[:LISTED] if len(stores) > LISTED + 1 else stores)}{f' and {len(stores) - LISTED} more' if len(stores) > LISTED + 1 else ''}."
-                       + (f" For a Black Friday order ({_long(SEASON)}) the last day is {_long(end)}." if date.today() <= end else ""))
+            out.append(f"- **{days} days " + ("from the order" if start == "order" else "after the end of the order's month") + f":** {', '.join(stores[:LISTED] if len(stores) > LISTED + 1 else stores)}{f' and {len(stores) - LISTED} more' if len(stores) > LISTED + 1 else ''}.")
         return "\n".join(out)
+
+    def season():
+        def cell(end):
+            return f"{end:%B %-d}" + (f", {end:%Y}" if end.year != SEASON.year else "") if date.today() <= end else "over"
+        out = []
+        for days, start, stores in _groups() + [(GENERAL, "order", ["Stores that name no time of their own"])]:
+            ends = [last_day(d, days, start) for d in (SEASON, MONDAY)]
+            if date.today() <= ends[1]:
+                out.append(f"| {', '.join(stores)} | {cell(ends[0])} | {cell(ends[1])} |")
+        if not out:
+            return ""
+        looked = [s for s in (x for _, _, g in _groups() for x in g) if rows[s]["kind"] == "research"]   # their terms limit how long an order can be looked into, not the report
+        late = f" At {_and(looked)} it is the last day on which the order can still be looked into, so report it well before." if looked else ""
+        return ("\n".join(["## Black Friday and Cyber Monday orders: the last day to report one", "",
+                           f"An order from that weekend that your Rakuten account still does not show is long past the 24 to 48 hours. By each store's own time, or Rakuten's {GENERAL} days where a store names none, these are the last days to report it:", "",
+                           f"| Store | Ordered on Black Friday, {SEASON:%B %-d} | Ordered on Cyber Monday, {MONDAY:%B %-d} |", "|---|---|---|"] + out)
+                + "\n\nThe day itself still counts, but do not wait for it." + late + " Two kinds of order can take longer to show: a trip may appear only after you have traveled, and a preorder earns when it ships. For any other day, type it into the box at the top of this page.")
 
     def few():
         by = {s: (d, start) for d, start, x in _groups() for s in x}
         have = [(d, [s for s in FEW if by.get(s) == (d, "order")]) for d in sorted({v[0] for v in by.values()})]
         return _and([f"{d} at {_and(x)}" for d, x in have if x]) or "less at some stores"
 
-    made = {"less": lambda: _said(5), "few": few, "list": listed, "count": lambda: str(sum(r["days"] != "look" for r in rows.values())), "day": lambda: _long(max(r["read"] for r in rows.values()))}
+    made = {"less": lambda: _said(5), "few": few, "list": listed, "season": season, "count": lambda: str(sum(r["days"] != "look" for r in rows.values())), "day": lambda: _long(max(r["read"] for r in rows.values()))}
 
     def one(m):
         if m.group(1) not in made:

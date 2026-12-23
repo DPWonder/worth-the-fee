@@ -1,7 +1,7 @@
 ---
 title: "Rakuten missing cash back: why it happens and how to claim it"
 slug: rakuten-missing-cash-back-what-to-do
-description: "Rakuten cash back missing? 90 days to report it, but {{claim:few}}. Type your store and order day to see your last day."
+description: "Rakuten cash back missing? {{until:2026-12-27|Report a Black Friday order at Best Buy by December 27, at most stores by February 25. Type your store and day for yours.|90 days to report it, but {{claim:few}}. Type your store and order day to see your last day.}}"
 topic: rakuten
 cta: rakuten
 checked: 2026-12-22
@@ -18,6 +18,8 @@ If your Rakuten cash back is missing, wait 48 hours, check the store's exclusion
 | Is a claim guaranteed? | No. Rakuten checks the order with the store and decides |
 
 This page is information, not financial advice. The wait, the 90 days, the statuses and the list of causes were read again on Rakuten's pages on December 22, 2026 (the terms, updated December 10, 2026, give the 90 days in section 10.4). Each store's own time is read on its Rakuten page, newest reading {{claim:day}}. The rest was read on November 25, 2026.
+
+{{claim:season}}
 
 ## First, give it two days
 

@@ -18,6 +18,21 @@ For one store and one order: type the store and the day at https://itsworththefe
 
 This page is information, not financial advice. The wait, the 90 days, the statuses and the list of causes were read again on Rakuten's pages on December 22, 2026 (the terms, updated December 10, 2026, give the 90 days in section 10.4). Each store's own time is read on its Rakuten page, newest reading December 23, 2026. The rest was read on November 25, 2026.
 
+## Black Friday and Cyber Monday orders: the last day to report one
+
+An order from that weekend that your Rakuten account still does not show is long past the 24 to 48 hours. By each store's own time, or Rakuten's 90 days where a store names none, these are the last days to report it:
+
+| Store | Ordered on Black Friday, November 27 | Ordered on Cyber Monday, November 30 |
+|---|---|---|
+| Best Buy | December 27 | December 30 |
+| Lenovo, Quill | January 11, 2027 | January 14, 2027 |
+| QVC | January 14, 2027 | January 14, 2027 |
+| Lowe's, Nike, HP, Backcountry, iHerb | January 26, 2027 | January 29, 2027 |
+| HSN | January 29, 2027 | January 29, 2027 |
+| Stores that name no time of their own | February 25, 2027 | February 28, 2027 |
+
+The day itself still counts, but do not wait for it. At QVC, Nike, Backcountry, iHerb and HSN it is the last day on which the order can still be looked into, so report it well before. Two kinds of order can take longer to show: a trip may appear only after you have traveled, and a preorder earns when it ships. For any other day, type it into the box at the top of this page.
+
 ## First, give it two days
 
 Rakuten says a new order shows as "processing" while it waits for the store, which typically takes 24 to 48 hours. Travel is slower: Rakuten says a booking may not show as pending until the trip is over, except at Expedia, where it shows within 5 days of the reservation. The usual waits by type of purchase are on [how long a purchase takes to show up](/rakuten-how-long-until-purchase-shows-up/).
@@ -78,11 +93,11 @@ What the form asks for and how long a review takes are not confirmed; the form s
 
 Rakuten's terms and conditions (section 10.4) tell members to report missing cash back within 90 days of the transaction. Its help articles state no deadline. A store can set a shorter time in its own terms on Rakuten, under "See all Terms & Exclusions". This site reads those terms; of the 416 stores read by December 23, 2026, these give less than 90 days:
 
-- **30 days from the order:** Best Buy. For a Black Friday order (November 27, 2026) the last day is December 27, 2026.
-- **45 days from the order:** Lenovo, Quill. For a Black Friday order (November 27, 2026) the last day is January 11, 2027.
-- **45 days after the end of the order's month:** QVC. For a Black Friday order (November 27, 2026) the last day is January 14, 2027.
-- **60 days from the order:** Lowe's, Nike, HP, Backcountry, iHerb. For a Black Friday order (November 27, 2026) the last day is January 26, 2027.
-- **60 days after the end of the order's month:** HSN. For a Black Friday order (November 27, 2026) the last day is January 29, 2027.
+- **30 days from the order:** Best Buy.
+- **45 days from the order:** Lenovo, Quill.
+- **45 days after the end of the order's month:** QVC.
+- **60 days from the order:** Lowe's, Nike, HP, Backcountry, iHerb.
+- **60 days after the end of the order's month:** HSN.
 
 Every store read so far is in the box at the top of this page. Submit soon after the 48 hours, and treat the last day as the outer limit.
 
