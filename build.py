@@ -3482,16 +3482,24 @@ BIG_PICTURE = '<meta name="robots" content="max-image-preview:large">'
 
 # Owner 2026-12-22 (measured by the operator at 3:49 PM): on a phone 390 wide the menu showed three card topics, cut "Rakuten" at the edge of the screen and
 # had "Offers" out of sight, and nearly everybody who comes here comes for Rakuten. From MENU_FROM on Rakuten stands first; on a phone Offers and More cash
-# back stand beside it (style.css, nav.rkfirst). The five join pages follow on the day test E110 has been read. Undo: MENU_FROM = MENU_JOIN_FROM = "9999".
-MENU_FROM, MENU_JOIN_FROM = "2026-12-23", "2026-12-29"
-MENU_JOIN = {"rakuten-referral-link-december-2026", "rakuten-sign-up-bonus-december-2026", "capital-one-shopping-referral-link-december-2026",
-             "capital-one-shopping-sign-up-bonus", "cash-back-sign-up-bonuses-compared"}
+# back stand beside it (style.css, nav.rkfirst). Pages with a running test on their join presses follow when it has been read: the Best Buy page (E098) on
+# December 23, the five join pages (E110) on December 29. Undo: MENU_FROM = "9999" and MENU_LATER = {}.
+MENU_FROM = "2026-12-22"
+MENU_LATER = {"rakuten-best-buy-cash-back-how-it-works": "2026-12-23",
+              **{s: "2026-12-29" for s in ("rakuten-referral-link-december-2026", "rakuten-sign-up-bonus-december-2026", "capital-one-shopping-referral-link-december-2026",
+                                           "capital-one-shopping-sign-up-bonus", "cash-back-sign-up-bonuses-compared")}}
+# Owner 2026-12-22: the two pages that menu leads to. The Rakuten hub was 54,000 pixels of links on a phone and none of them joined Rakuten: the standard
+# button with the offer as read stands at its top now, the pages people join from are its first cards (RK_HUB_FIRST, order only), and among its daily pages
+# the Chase one comes last. On /offers/ the box of Rakuten comes first (it was third, after Amex and Chase). Undo: RK_FIRST = False.
+RK_FIRST = True
+RK_HUB_FIRST = [r"rakuten-referral-link-[a-z]+-20\d\d", r"rakuten-sign-up-bonus-[a-z]+-20\d\d", "is-the-rakuten-50-bonus-real", "how-to-sign-up-for-rakuten",
+                "rakuten-bonus-qualifying-purchase-what-counts", "rakuten-when-do-you-get-paid"]
 
 
 def topic_menu(path):
     """The row of topics under the site's name, for the page at this path."""
     live = [(k, t) for k, t in TOPICS.items() if k in LIVE_TOPICS]
-    first = date.today().isoformat() >= (MENU_JOIN_FROM if path.strip("/") in MENU_JOIN else MENU_FROM) and "rakuten" in LIVE_TOPICS
+    first = date.today().isoformat() >= max(MENU_FROM, MENU_LATER.get(path.strip("/"), "")) and "rakuten" in LIVE_TOPICS
     if first:
         live.sort(key=lambda kt: kt[0] != "rakuten")   # the others keep their order
     links = ""
@@ -4627,11 +4635,13 @@ def daily_pages():
     return out
 
 
-def daily_block_html(chase_only=False):
-    """The "Updated every morning" block of links to the daily pages: all of them, or the Chase one alone."""
+def daily_block_html(chase_only=False, chase_last=False):
+    """The "Updated every morning" block of links to the daily pages: all of them, or the Chase one alone. chase_last: the Rakuten hub names Rakuten's own first."""
     links = [(p, t) for p, t in daily_pages() if p == CARD_PATH or not chase_only]
     if not links:
         return ""
+    if chase_last:
+        links.sort(key=lambda pt: pt[0] == CARD_PATH)
     return ('<div class="daily"><p class="eyebrow">Updated every morning</p><p>'
             + " &middot; ".join(f'<a href="{BASE}{p}">{esc(t)}</a>' for p, t in links) + "</p>"
             + ("" if chase_only else category_links_html()) + "</div>")
@@ -5117,7 +5127,9 @@ def build():
         # E023 reads views of its referral page.
         if key in ("amex", "chase", "more"):
             items = sorted(items, key=lambda p: 0 if re.search(r"-referral-link-[a-z]+-20\d\d$", p["slug"]) else 1)
-        daily = daily_block_html() if key == "rakuten" else daily_block_html(chase_only=True) if key == "chase" else ""
+        if key == "rakuten" and RK_FIRST:
+            items = sorted(items, key=lambda p: next((i for i, s in enumerate(RK_HUB_FIRST) if re.fullmatch(s, p["slug"])), 99))
+        daily = daily_block_html(chase_last=RK_FIRST) if key == "rakuten" else daily_block_html(chase_only=True) if key == "chase" else ""
         ld = {"@context": "https://schema.org", "@type": "ItemList", "name": t["label"],
               "itemListElement": [{"@type": "ListItem", "position": i + 1, "name": p["title"], "url": SITE + p["slug"] + "/"}
                                   for i, p in enumerate(items)]}
@@ -5138,7 +5150,7 @@ def build():
                         f'{amex_tokens("The Amex Platinum offer, read {{amexpub:day}} on the public card page: {{amexpub:platinum}}.")} Amex shows you your own offer first. '
                         f'<a href="{BASE}amex-platinum-referral-link-december-2026/">Amex Platinum referral link against the public offer</a></p>')
         content = (f'<div class="wrap"><section class="hubhead"><p class="eyebrow">Topic</p><h1>{esc(t["label"])}</h1>'
-                   f'<p class="lede">{esc(t["blurb"])}</p>{hubnote}{daily}</section>'
+                   f'<p class="lede">{esc(t["blurb"])}</p>{mini_cta(["rakuten"]) if key == "rakuten" and RK_FIRST else ""}{hubnote}{daily}</section>'
                    f'<div class="qgrid">{"".join(qcard(p) for p in items)}</div></div>')
         write(t["slug"] + "/index.html", layout(f'{t["label"]}: is it worth it? | {NAME}', t["blurb"], content, t["slug"] + "/",
                                                 f'<script type="application/ld+json">{json.dumps(ld)}</script>'))
@@ -5259,7 +5271,7 @@ def build():
         if not out:
             return ""
         return '<p class="fine">Related reading: ' + ", ".join(f'<a href="{BASE}{s}/">{esc(t)}</a>' for s, t in out[:4]) + "</p>"
-    offer_boxes = "".join(cta_html([k]) + offer_related(k) for k in LINKS)
+    offer_boxes = "".join(cta_html([k]) + offer_related(k) for k in sorted(LINKS, key=lambda k: RK_FIRST and k != "rakuten"))
     simple_page("offers/", "Current referral offers",
                 "Every referral link on Worth the Fee in one place, with what you get and what we get.", f"""
 <p class="lede">Every refer-a-friend link on this site, in one place. Each box says what the offer was when we last checked and what we receive.</p>
