@@ -18,6 +18,7 @@ No cookie and no outside request is added by any of it."""
 import csv
 import hashlib
 import html
+import json
 import re
 import sys
 from datetime import date, timedelta
@@ -275,6 +276,117 @@ def _calculators(b):
     return n
 
 
+# ---- 1b. The look-up on the page that sets both sites side by side ----
+
+# Owner 2026-12-22, from the demand specialist's reading: in 43 of 138 test answers to "Rakuten vs BeFrugal, which pays more?" an assistant linked /rakuten-vs-befrugal-rates-today/,
+# and three people came in 28 days, because the answer was in the chat already. What no chat can say is what the reader's own order brings today: the page now asks for the store and the
+# amount, and its description says so (build.py befrugal_page). The sums and their words are the store pages' calculator (tools.js); extras_pick.js only puts the chosen store into it.
+# The title, the heading and the first paragraph stay as they are (guard.py's lock). Undo: PICK_ON = False.
+PICK_ON = True
+PICK_JS = ROOT / "extras_pick.js"
+PICK_FIRST = ("Macy's", "Nike", "Sephora", "Kohl's", "Old Navy", "Ulta", "Gap", "Adidas")   # the example the box opens with: the first of these with a percentage at both sites and a sum for somebody new
+
+
+def _long(day):
+    return date.fromisoformat(day).strftime("%B %-d, %Y")
+
+
+def pick_note(b, store, offer, new):
+    """What the box says about the store's terms. They are Rakuten's, and the box names both sites, so the line says whose they are and when they were read (a second reader, 2026-12-22:
+    "At Macy's, mattresses earn 1.5%" read as both sites' rule of today). offer: is there a bonus for somebody new at all; new: this store's sum for somebody new, None where it is left out."""
+    note, read = b.earns_nothing(store), b.STORE_TERMS.get(store, ("",))[0]
+    terms = f" (its terms for {store}, read {_long(read)})" if read else f" (its terms for {store})"
+    out = ""
+    if offer and not new:
+        out = f"Rakuten's ${offer['bonus']} new-member bonus is not in this sum"
+        if store in NOT_FIRST and note:
+            return f"{out}, because through Rakuten {note}{terms}."
+        out += f": a booking is confirmed only after the trip, and its terms do not say whether one confirmed after the {offer['days']} still counts. "
+    if not note:
+        return out + f"What earns nothing at {store} is not listed here. Each site's store page says so, so read it before you buy."
+    return out + f"Through Rakuten, {note}{terms}." + (" What earns nothing does not bring the bonus either." if new else "")
+
+
+def first_orders(b, slug, rows, amount):
+    """(stores where somebody new to both sites gets more at Rakuten, stores where both sums can be worked out) for a first order of `amount` dollars at the day's headline rates."""
+    more = n = 0
+    for store, rk, bf, *_ in rows:
+        a, c = _rate(rk), _rate(bf)
+        new = _new(b, slug, store) if a and c else None
+        if not new or not new["bf"] or (store in LIMIT and amount > LIMIT[store][0]):
+            continue
+        n += 1
+        more += _first(amount, a, new["bonus"], lambda x: x > 0 and amount >= new["asks"])[0] > _first(amount, c, BF_PLUS, lambda x: x >= BF_FROM * 100 and not new["bfno"])[0]
+    return more, n
+
+
+def newcomer(b):
+    """{"p": the sentence for somebody who is new to both sites, "a": the answer to the quick question}, or {} between two offers or when too few stores can be compared.
+    The conversion specialist, 2026-12-22: the page said that BeFrugal pays more at most stores and left out that a first order brings more at Rakuten nearly everywhere."""
+    both, slug = b._both_sites() if PICK_ON else None, b.BF_PATH.strip("/")
+    if not both:
+        return {}
+    (m1, n1), (m5, n5) = (first_orders(b, slug, both[1], v) for v in (100, 500))
+    offer = next((x for x in (_new(b, slug, s) for s in PICK_FIRST) if x), None)
+    if not offer or n1 < 50 or m1 * 2 < n1:
+        return {}
+    how = f"${offer['bonus']} bonus for people who join through a member's link and spend ${offer['asks']} within {offer['days']}"
+    return {"p": f"A first $100 order brings more at Rakuten at {m1} of the {n1} stores where both sums can be worked out, because of its ${offer['bonus']} bonus for joining through a member's link, "
+                 f"if every item earns cash back. On a first $500 order it is {m5} of {n5}.",
+            "a": f"By the headline rates read on {_long(both[0])}, a first $100 order brings somebody new more at Rakuten at {m1} of {n1} stores, and a first $500 order at {m5} of {n5}. Rakuten adds a {how}; "
+                 f"BeFrugal adds ${BF_PLUS} once you have earned ${BF_FROM} there. The sums hold only if every item earns cash back. After the first order, compare the two rates store by store."}
+
+
+def pick_html(b, slug, day, rows):
+    """The box: a field for the store, and under it the calculator with one store as the example. rows: build.py _both_sites(). '' when no store can be the example."""
+    by, e = {r[0]: (r[1], r[2]) for r in rows}, html.escape
+    long = _long(day)
+    pays = [s for s in PICK_FIRST if s in by and _rate(by[s][0]) and _rate(by[s][1])]
+    first = next((s for s in pays if _new(b, slug, s)), pays[0] if pays else None)
+    if not first or not PICK_JS.exists():
+        return ""
+    offer = _new(b, slug, first)
+    paid = [s for s in by if _rate(by[s][0])]
+    new = {s: _new(b, slug, s) for s in paid if offer}   # between two offers there is no sum for somebody new, and the rest stays
+    flags = {"n": [s for s, x in new.items() if not x], "b": [s for s, x in new.items() if x and x["bfno"]], "o": [s for s, x in new.items() if x and x["once"]],
+             "l": {s: LIMIT[s] for s in paid if s in LIMIT}, "t": {s: pick_note(b, s, offer, new.get(s)) for s in paid if b.earns_nothing(s)},
+             "r": pick_note(b, "{s}", offer, None), "u": pick_note(b, "{s}", None, None), "all": b.BASE + b.RATES_TODAY}   # t: a store's own note; r: a travel site without one; u: any other store without one
+    calc, tag = calc_html(first, by[first][0], day, by[first][1], False, offer), _js_tag()
+    calc = re.sub(r'<p class="ocnot">.*?</p>', "", calc.removesuffix(tag), flags=re.S).replace("What that is worth on your order", f"Example: an order at {e(first)}", 1)
+    calc = calc.replace('data-pos="calc', 'data-pos="pick')   # presses here are counted apart from the store pages' (referral_click: pick, pick-bf)
+    at = calc.index('<p class="occta">') if '<p class="occta">' in calc else calc.rindex('<p class="fine">')
+    calc = calc[:at] + f'<p class="ocnot">{e(pick_note(b, first, offer, offer))}</p>' + calc[at:]
+    bf = b.LINKS.get("befrugal", {}).get("button", "")
+    only = (f'<p class="occta" id="pk-bf" hidden><a class="btn small" rel="sponsored nofollow" data-go="befrugal" data-pos="pick-bf" href="{b.BASE}go/befrugal/">{e(bf)}</a>'
+            f'<span class="fine">Referral link: we earn if you join and earn cash back. BeFrugal is free to join; open the store from its site or extension.</span></p>') if bf else '<p id="pk-bf" hidden></p>'
+    return ('<style>.pick{scroll-margin-top:84px;margin:0 0 24px;padding:14px 16px;border:1px solid var(--line);border-radius:14px;background:var(--card)}.pick .ordercalc{margin:14px 0 0;padding:14px 0 0;border:0;'
+            'border-top:1px solid var(--line);border-radius:0;background:none}.pick label{display:block}.pick #pk-q{display:block;width:100%;max-width:24rem;margin:8px 0 0;padding:10px 12px;font:inherit;'
+            'box-sizing:border-box;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--text)}.pick #pk-out{margin:10px 0 0}.pick #pk-out:empty{display:none}.pick>.occta{margin:12px 0 0}'
+            '.pick .occta .fine{display:block;margin-top:8px}.pick [hidden]{display:none}</style>'
+            f'<div class="pick" id="look-up"><div id="pick" data-day="{long}" hidden><label for="pk-q"><strong>What would your order bring at each site?</strong> '
+            f'Type the store, then the amount.</label><input id="pk-q" type="search" list="pk-names" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Store name, e.g. Nike">'
+            f'<datalist id="pk-names"></datalist><p id="pk-out" aria-live="polite"></p></div>{only}<div id="pk-calc">{calc}</div></div>'
+            f'<script type="application/json" id="pk-f">{json.dumps(flags, ensure_ascii=False, separators=(",", ":")).replace("</", "<" + chr(92) + "/")}</script>{tag}'
+            f'<script>document.addEventListener("DOMContentLoaded",function(){{{b.served(PICK_JS.read_text()).strip()}}});</script>')
+
+
+def _picker(b):
+    """Puts the look-up under the short answer of the page that lists every store read at both sites. Returns 1 when it is there."""
+    f, both = b.OUT / b.BF_PATH / "index.html", b._both_sites()
+    if not PICK_ON or not both or not f.exists():
+        return 0
+    page = f.read_text()
+    block = pick_html(b, b.BF_PATH.strip("/"), *both)
+    m = re.search(r'<div class="answer">.*?</div>', page, re.S)
+    if not block or not m or 'id="pick"' in page:
+        return 0
+    page = page[:m.end()] + block + page[m.end():]
+    # on a phone the box begins under the first screen (the join line and the tip stand above it), so the line under the heading leads to it
+    page = re.sub(r'(<p class="meta"><span>[^<]*</span>)', r'\1<span><a href="#look-up">What your order brings at each site</a></span>', page, count=1)
+    f.write_text(page)
+    return 1
+
+
 # ---- 2. The calendar file of Rakuten's payment dates ----
 
 def payout_dates(body):
@@ -365,4 +477,5 @@ def write_pages(build=None):
     store pages are written. Returns (store pages given a calculator, dates in the calendar file)."""
     b = build or _b()
     b.write(JS_OUT, b.served(JS_FILE.read_text()))
+    _picker(b)
     return _calculators(b), _calendar(b)

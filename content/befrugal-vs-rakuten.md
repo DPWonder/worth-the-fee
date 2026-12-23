@@ -9,6 +9,8 @@ checked: 2026-12-21
 
 **Rakuten vs BeFrugal, which pays more?** {{bf:verdict}} On {{bf:day}}, BeFrugal showed the higher headline cash back rate at {{bf:higher}} of the {{bf:both}} stores this site reads on both, Rakuten at {{bf:rakuten}}, and {{bf:same}} were the same. The other {{bf:notcompared}} showed a dollar amount on one site and were not compared. The count swings with each site's promotions: on December 14 the two were level at 134 stores each, after Rakuten's headline rate had risen at many stores (Nike 4% to 10%, Ulta 2% to 10%, Macy's 8% to 10%), and on December 5 BeFrugal led at 229 stores against 44. These are headline rates and many are "up to" rates, so the higher headline is not always the higher payout.
 
+{{bf:new}}
+
 Much of BeFrugal's lead comes from a raise of about 5 points at some 200 stores. On one morning, December 2, it was missing (Old Navy 4%, Petco 2%, Chewy 1%), and the same 320 stores split 158 for BeFrugal and 103 for Rakuten. The next morning it was back (9%, 7% and 6%), and it has held: of the 206 stores that gained about 5 points that day, 203 showed that rate or a higher one on December 22. Without those 5 points BeFrugal would still have led on December 22, at 151 stores against 86. BeFrugal's own Kohl's page, read on the evening of December 5, showed "7.1% Cash Back" marked "was 2%", so BeFrugal presents these as raised rates; when the raise ends is not stated there, so look at the rate on the day you order. The steadier difference is the payout: BeFrugal pays on request from $0.01 by PayPal, direct deposit, Venmo or Zelle, while Rakuten pays on four fixed dates a year once at least $5 is confirmed.
 
 This page is information, not financial advice. When checked on December 21, 2026, Rakuten's referral offer was a $50 bonus after you join and spend $50 on qualifying purchases within 90 days; Rakuten's terms give December 31, 2026 as the last day to join on this offer. The buttons on this page are this site's own refer-a-friend links; what each pays the person who runs this site is stated beside the button.
@@ -45,9 +47,9 @@ Well-known stores in the reading of {{bf:day}} (headline rates, read that mornin
 | Ulta | {{rkrate:Ulta}} | {{bfrate:Ulta}} | {{bfwho:Ulta}} |
 | Walmart | {{rkrate:Walmart}} | {{bfrate:Walmart}} | {{bfwho:Walmart}} |
 
-Worked at December 14 rates: a $100 order at Kohl's earns $5.00 on BeFrugal and $2.00 on Rakuten; $100 at Ulta earns $10.00 on Rakuten and $7.00 on BeFrugal; $100 at Macy's earns $10.00 on either. An "up to" rate applies to some items only. Today's full list, every store, is on [Rakuten vs BeFrugal rates today](/rakuten-vs-befrugal-rates-today/).
+An "up to" rate applies to some items only. For your own store and order, type both on [Rakuten vs BeFrugal rates today](/rakuten-vs-befrugal-rates-today/#look-up): it shows in dollars what each site pays on it.
 
-A new member's bonus is counted apart from the rate: Rakuten's is $50 after $50 of qualifying purchases within 90 days of joining through a member's link (read December 5, 2026), and BeFrugal's is $10 after earning $10 in cash back; the table further down has both.
+A new member's bonus is not part of these rates; the table further down has both.
 
 ## The count for December 2, 2026
 
@@ -61,7 +63,7 @@ Each site's rate is the headline figure on its public store page, read by this s
 | Neither showed cash back | 29 | 9% |
 | Not comparable (% against $) | 2 | 1% |
 
-The full store-by-store list for today is on [Rakuten vs BeFrugal rates today](/rakuten-vs-befrugal-rates-today/), and each site's own list is on [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/) and [BeFrugal rates today, by store](/befrugal-cash-back-rates-today-by-store/).
+Today's rates at every store: [both sites side by side](/rakuten-vs-befrugal-rates-today/), [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/) and [BeFrugal rates today, by store](/befrugal-cash-back-rates-today-by-store/).
 
 One store read daily: at Macy's, BeFrugal's headline was the highest or tied on 6 of the 7 mornings from December 4 to 10, 2026 (Rakuten led on December 7); see [which cash back site pays the most at Macy's](/which-cash-back-site-pays-the-most-at-macys/).
 

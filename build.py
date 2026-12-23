@@ -277,6 +277,7 @@ def bf_tokens(text, where=""):
       {{bf:both}} {{bf:higher}} {{bf:rakuten}} {{bf:same}} {{bf:notcompared}}   stores read on both sites and how they split
       {{bf:day}}                                                             the day of that reading, written out
       {{bf:verdict}}                                                         one short sentence: who is higher at more stores
+      {{bf:new}}                                                             a paragraph for somebody new to both sites: where a first order brings more (extras_tools.newcomer); empty between two offers
       {{rkrate:Store}} {{bfrate:Store}} {{bfwho:Store}}                      one store: each site's headline rate and the higher one
       {{bf:bfmid}} {{bf:bfmidn}} {{bf:rkmid}} {{bf:rkmidn}}                  each site's middle rate at those stores, and at how many it shows a percentage
       {{bfearn:100}} {{rkearn:100}}                                          what an order of that many dollars earns at the middle rate
@@ -300,6 +301,7 @@ def bf_tokens(text, where=""):
                     "day": date.fromisoformat(str(f["day"])).strftime("%B %-d, %Y"),
                     "verdict": ("BeFrugal, by count." if hi > rk * 1.1 else "Rakuten, by count." if rk > hi * 1.1
                                 else "It is close to a tie by count."),
+                    "new": (lambda n: f"**New to both sites?** {n['p']}" if n else "")(extras_tools.newcomer(extras_tools._b())),
                     "stores": {st: (a, c, who) for st, a, c, who in f["both"]}})
 
     def count(m):
@@ -2053,6 +2055,11 @@ def befrugal_page():
             f"Rakuten at {len(rkw)}, {len(ties)} tied" + (f", {len(skipped)} not compared" if skipped else "") + ". Sorted by the gap.")   # owner 2026-12-14: the three counts did not add up to the total
     if len(desc) > 160:
         desc = f"Read {long}: {_stores(n)} at both. Higher headline rate: BeFrugal at {len(bfw)}, Rakuten at {len(rkw)}; {len(ties)} tied" + (f", {len(skipped)} not compared." if skipped else ".")
+    if extras_tools.PICK_ON:   # what a reader can only get by opening the page comes into the sentence search engines and assistants show; one count out of all, so nothing has to add up
+        lead = f"BeFrugal's rate higher at {len(bfw)}" if len(bfw) > len(rkw) else f"Rakuten's rate higher at {len(rkw)}" if len(rkw) > len(bfw) else f"each site's rate higher at {len(bfw)}"
+        last, _by, _w, ended = bonus_last_day()
+        bonus = ", new-member bonus included" if not ended and last >= date.today().isoformat() else ""   # between two offers the box has no such sum (extras_tools.py _new)
+        desc = f"Read {long}: {lead} of {_stores(n)}. Type a store and an amount: what each site pays in dollars{bonus}."
     label = {"befrugal": "BeFrugal", "rakuten": "Rakuten", "tie": "Same", None: "Not compared"}
 
     def link(store):
@@ -2062,7 +2069,7 @@ def befrugal_page():
     # the higher headline rate is the link; both when they tie or are not compared; never a site that showed no rate
     # only the first BF_LINK_ROWS rows carry referral links; the rest of a long table is plain text
     BF_LINK_ROWS = 0   # owner's instruction 2026-12-02: no referral links in the rows; the page's labeled buttons carry them
-    go = lambda key, rate, i: go_rate(key, rate) if i < BF_LINK_ROWS else esc(rate if rate and rate != "None" else "")
+    go = lambda key, rate, i: go_rate(key, rate) if i < BF_LINK_ROWS else esc(rate or "")   # "None" is written out: until 2026-12-22 the 31 stores with no cash back at either site had two empty cells
     rk_cell = lambda r, i: (go("rakuten", r[1], i) if r[3] != "befrugal" else esc(r[1])) + rate_badges(STORE_INDEX.get(r[0], ("", ""))[1], day)
     bf_cell = lambda r, i: go("befrugal", r[2], i) if r[3] != "rakuten" else esc(r[2])
     trs = "".join(f"<tr><td>{link(r[0])}</td><td>{rk_cell(r, i)}</td><td>{bf_cell(r, i)}</td><td>{label[r[3]]}</td></tr>" for i, r in enumerate(rows))
@@ -2079,12 +2086,14 @@ def befrugal_page():
     a3 = ((f"On {long}, {_stores(len(only_bf))} showed no cash back on Rakuten and a rate on BeFrugal: {names(only_bf)}." if only_bf
            else f"On {long}, no store we read at both sites showed no cash back on Rakuten and a rate on BeFrugal.")
           + (f" The reverse, a rate on Rakuten and none on BeFrugal, was true at {_stores(len(only_rk))}." if only_rk else ""))
+    fresh = extras_tools.newcomer(extras_tools._b())   # what a first order brings somebody new to both, counted over the same stores
     faq = [("Does Rakuten or BeFrugal pay more cash back today?", a1),
+           *([("New to both: does a first order bring more at Rakuten or at BeFrugal?", fresh["a"])] if fresh else []),
            ("Where is the gap between Rakuten and BeFrugal widest today?", a2),
            ("Which stores pay cash back on BeFrugal when Rakuten shows none?", a3)]
     body = f"""
 <p class="disclosure">This page contains referral links. We earn points or cash if you sign up through them. <a href="{BASE}disclosure/">How we earn</a>.</p>
-<div class="answer"><p class="eyebrow">The short answer</p><p>{esc(s1)} {esc(s2)}</p></div>
+<div class="answer"><section><p class="eyebrow">The short answer</p><p>{esc(s1)} {esc(s2)}</p></section>{f"""<p style="margin-top:14px;font-size:inherit;font-weight:inherit"><strong>New to both sites?</strong> {esc(fresh['p'])}</p>""" if fresh else ""}</div>
 {mini_cta(["rakuten", "befrugal"])}
 <p>This page is information, not financial advice. It sets two headline rates side by side and says nothing about which site tracks purchases more reliably or pays sooner. A rate can change within a day, and the rate each site shows when you activate is the one that counts.</p>
 <h2>Every store read at both sites on {long}</h2>
@@ -2120,7 +2129,10 @@ def befrugal_page():
                                          + f'<link rel="alternate" type="text/markdown" href="{BASE}{BF_PATH}index.md">', og_type="article"))
     write(BF_PATH + "index.md",
           f"# {title}\n\nSource: {SITE}{BF_PATH}\nRates read: {day}\nPublisher: {NAME} (independent; this page carries disclosed referral links)\n\n"
-          f"{s1} {s2}\n\n## Every store read at both sites on {long}\n\n"
+          f"{s1} {s2}\n\n"
+          + (f"New to both sites? {fresh['p']}\n\n" if fresh else "")
+          + (f"For one store and one order: type both at {SITE}{BF_PATH}#look-up and the page shows what each site's rate pays on it in dollars{bonus}.\n\n"
+             if extras_tools.PICK_ON else "") + f"## Every store read at both sites on {long}\n\n"
           f"| Store | Rakuten | BeFrugal | Higher headline |\n|---|---|---|---|\n"
           + "\n".join(f"| {r[0]} | {r[1]} | {r[2]} | {label[r[3]]} |" for r in rows)
           + "\n\n## Quick answers\n\n" + "\n\n".join(f"**{q}**\n{a}" for q, a in faq)
