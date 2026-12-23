@@ -3480,6 +3480,29 @@ def canonical_target(pg, pages):
 BIG_PICTURE = '<meta name="robots" content="max-image-preview:large">'
 
 
+# Owner 2026-12-22 (measured by the operator at 3:49 PM): on a phone 390 wide the menu showed three card topics, cut "Rakuten" at the edge of the screen and
+# had "Offers" out of sight, and nearly everybody who comes here comes for Rakuten. From MENU_FROM on Rakuten stands first; on a phone Offers and More cash
+# back stand beside it (style.css, nav.rkfirst). The five join pages follow on the day test E110 has been read. Undo: MENU_FROM = MENU_JOIN_FROM = "9999".
+MENU_FROM, MENU_JOIN_FROM = "2026-12-23", "2026-12-29"
+MENU_JOIN = {"rakuten-referral-link-december-2026", "rakuten-sign-up-bonus-december-2026", "capital-one-shopping-referral-link-december-2026",
+             "capital-one-shopping-sign-up-bonus", "cash-back-sign-up-bonuses-compared"}
+
+
+def topic_menu(path):
+    """The row of topics under the site's name, for the page at this path."""
+    live = [(k, t) for k, t in TOPICS.items() if k in LIVE_TOPICS]
+    first = date.today().isoformat() >= (MENU_JOIN_FROM if path.strip("/") in MENU_JOIN else MENU_FROM) and "rakuten" in LIVE_TOPICS
+    if first:
+        live.sort(key=lambda kt: kt[0] != "rakuten")   # the others keep their order
+    links = ""
+    for k, t in live:
+        name, cls = esc(t.get("nav", t["label"])), ""
+        if first and k == "more":
+            name, cls = name + "<span> cash back</span>", ' class="navmore"'
+        links += f'<a{cls} href="{BASE}{t["slug"]}/">{name}</a>'
+    return f'<nav aria-label="Topics"{" class=" + chr(34) + "rkfirst" + chr(34) if first else ""}>{links}<a class="navoffers" href="{BASE}offers/">Offers</a></nav>'
+
+
 def layout(title, description, content, path, extra_head="", noindex=False, og_type="website", image="og/default.png", canonical_to=None):
     # Owner 2026-12-18: a near-copy page can name the one page that answers its question (front matter `canonical: <slug>`),
     # so Bing and Google keep that page instead of choosing none of the copies. The page itself stays open to people.
@@ -3492,7 +3515,6 @@ def layout(title, description, content, path, extra_head="", noindex=False, og_t
     robots = '<meta name="robots" content="noindex">' if noindex else BIG_PICTURE
     title = short_title(title, path)
     live = [t for k, t in TOPICS.items() if k in LIVE_TOPICS]
-    topic_nav = "".join(f'<a href="{BASE}{t["slug"]}/">{esc(t.get("nav", t["label"]))}</a>' for t in live)
     topic_foot = "".join(f'<li><a href="{BASE}{t["slug"]}/">{esc(t["label"])}</a></li>' for t in live)
     return f"""<!doctype html>
 <html lang="en">
@@ -3526,7 +3548,7 @@ def layout(title, description, content, path, extra_head="", noindex=False, og_t
 <a class="skip" href="#main">Skip to content</a>
 <header class="site"><div class="wrap bar">
 <a class="brand" href="{BASE}">{LOGO}<span>{NAME}</span></a>
-<nav aria-label="Topics">{topic_nav}<a class="navoffers" href="{BASE}offers/">Offers</a></nav>
+{topic_menu(path)}
 {extras_search.header_html(path)}
 </div></header>
 <main id="main">
@@ -4797,7 +4819,7 @@ def _blob_id(data):
     return hashlib.sha1(b"blob %d\0" % len(data) + data).hexdigest()
 
 
-_CODE = re.compile(rb'<script(?![^>]*application/ld\+json)[^>]*>.*?</script>|<style.*?</style>|<link rel="stylesheet"[^>]*>|<meta name="robots" content="max-image-preview:large">|<p class="fine firstorder">.*?</p>', re.S)   # the first-order tip stands on every page with a Rakuten button: not news either
+_CODE = re.compile(rb'<script(?![^>]*application/ld\+json)[^>]*>.*?</script>|<style.*?</style>|<link rel="stylesheet"[^>]*>|<meta name="robots" content="max-image-preview:large">|<p class="fine firstorder">.*?</p>|<nav aria-label="Topics"[^>]*>.*?</nav>', re.S)   # the first-order tip stands on every page with a Rakuten button: not news either
 
 
 def published_texts(ids):
