@@ -5346,7 +5346,8 @@ def build():
 <ul><li>You pay nothing extra. The company pays the reward.</li>
 <li>You can always skip the link and go to the company's own site.</li>
 <li>The offer you see through a referral link can be higher or lower than the public one. Compare both.</li>
-<li>A referral link never decides what a page says. Several pages tell most readers not to sign up.</li></ul>
+<li>A referral link never decides what a page says. Several pages tell most readers not to sign up.</li>
+<li>Which offer stands first on a page is our choice, and some pay us more than others.</li></ul>
 <h2>What we do not do</h2>
 <p>We are not paid by any company to write about it, and no company reviews or approves our pages. We do not sell placement, rankings or ratings.</p>""")
     def offer_related(k):
@@ -5442,14 +5443,15 @@ var h=location.hash.replace('#','');draw(D[h]?h:'amex');
 <p class="lede">Short version: we do not ask for your name, we do not run ads, and we do not sell data.</p>
 <h2>What this site collects</h2>
 <ul><li><strong>Visit statistics.</strong> We count page views and clicks on referral buttons so we know which pages are useful. If an analytics service is in use, it is named below.</li>
-<li><strong>Email you send us.</strong> If you write to {EMAIL}, we keep your message so we can reply.</li></ul>
+<li><strong>Email you send us.</strong> If you write to {EMAIL}, we keep your message so we can reply.</li>
+<li><strong>Rate alerts, if you ask for one.</strong> Many store pages can send you an email when Rakuten's rate at that store goes up. We then keep your email address, the store, the page and the day you asked, what you said you are buying if you chose something, and the last rate we wrote to you about. Nothing else is sent before you press Confirm in our first email. The address is used for these alerts only and given to nobody. Every alert has a link that stops it. Stopping it keeps the entry, so that we do not write again; to have it deleted, write to {EMAIL}.</li></ul>
 <p>We have no accounts, no comment forms and no newsletter.</p>
 <h2>Analytics</h2>
 <p>{analytics_note}</p>
 <h2>When you click a referral link</h2>
 <p>You leave this site and go to the company's own website. That company's privacy policy applies from then on. The company can tell that you arrived through our link; we are not told who you are, only (in some programs) that a referral succeeded.</p>
 <h2>Other services</h2>
-<p>The site is hosted on GitHub Pages and loads its typeface from Google Fonts. Both receive your IP address as part of delivering the page.</p>
+<p>The site is hosted on GitHub Pages and loads its typeface from Google Fonts. Both receive your IP address as part of delivering the page. Requests for a rate alert are kept in a Google spreadsheet in this site's own account.</p>
 <h2>Contact</h2>
 <p>Questions about privacy: <a href="mailto:{EMAIL}">{EMAIL}</a>.</p>""")
     simple_page("cookies/", "Cookies",
