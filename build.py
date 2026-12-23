@@ -2520,9 +2520,11 @@ def holiday_grid_html():
             f'<tbody>{"".join(r[2] for r in rows)}</tbody></table></div>')
 
 
-# Fee calculator data: (credit, dollars per year at face value, note). Sources: the credit pages in content/.
+# Fee calculator data: (credit, dollars per year at face value, note). Sources: the credit pages in content/, and the banks' own card pages on the day in "read".
+# "read" is the day somebody compared every amount with the bank's page (owner 2026-12-22: the page took the day of the build and so said "checked on <today>" on every
+# day since November 21). Change it only with such a reading; stale.py names a card whose reading is older than 30 days.
 CALC = {
-    "amex": {"card": "Amex Platinum", "fee": 895, "more": "amex-platinum-credits-real-value",
+    "amex": {"card": "Amex Platinum", "fee": 895, "read": "2026-12-22", "more": "amex-platinum-credits-real-value",
              "extras": "lounges, hotel status, travel protections and points", "credits": [
         ("Hotel credit (prepaid Fine Hotels + Resorts, The Hotel Collection or Airbnb Luxe via Amex Travel)", 600, "$300 each half-year"),
         ("Resy restaurants", 400, "$100 per quarter"),
@@ -2537,7 +2539,7 @@ CALC = {
         ("Uber One membership", 120, "yearly"),
         ("Global Entry or TSA PreCheck", 30, "$120 once every 4 years"),
     ]},
-    "reserve": {"card": "Chase Sapphire Reserve", "fee": 795, "cta": "chase", "more": "chase-sapphire-reserve-credits-real-value",
+    "reserve": {"card": "Chase Sapphire Reserve", "fee": 795, "read": "2026-12-22", "cta": "chase", "more": "chase-sapphire-reserve-credits-real-value",
                 "extras": "airport lounge access, the higher earning rates and points", "credits": [
         ("Travel credit", 300, "any travel purchase, each account year"),
         ("The Edit hotels", 500, "$250 per prepaid stay of two nights or more"),
@@ -2550,12 +2552,25 @@ CALC = {
         ("Apple TV and Apple Music", 324, "Chase's stated value"),
         ("Global Entry, TSA PreCheck or NEXUS", 30, "$120 once every 4 years"),
     ]},
-    "preferred": {"card": "Chase Sapphire Preferred", "fee": 95, "cta": "chase", "more": "chase-sapphire-preferred-one-trip-a-year",
+    "preferred": {"card": "Chase Sapphire Preferred", "fee": 95, "read": "2026-12-22", "cta": "chase", "more": "chase-sapphire-preferred-one-trip-a-year",
                   "extras": "trip and rental car cover, transfers to airline and hotel programs, and the points you earn", "credits": [
         ("Hotel credit (hotel stays bought through Chase Travel)", 100, "each account year"),
         ("DashPass membership", 120, "only if you would pay for it"),
+        ("DoorDash promo", 120, "$10 a month off one non-restaurant order, with DashPass"),
+        ("Global Entry, TSA PreCheck or NEXUS", 30, "$120 once every 4 years"),
     ]},
 }
+
+
+def calc_read():
+    """One sentence: when the calculator's amounts were read, card by card where the days differ."""
+    days = {}
+    for v in CALC.values():
+        days.setdefault(v["read"], []).append(v["card"])
+    nice = lambda d: date.fromisoformat(d).strftime("%B %-d, %Y")
+    if len(days) == 1:
+        return f"The fees and credit amounts were read on the banks' own card pages on {nice(min(days))}; issuers change them."
+    return "The fees and credit amounts were read on the banks' own card pages: " + "; ".join(f"{' and '.join(c)} on {nice(d)}" for d, c in sorted(days.items())) + ". Issuers change them."
 
 LOGO = ('<svg class="mark" viewBox="0 0 32 32" width="28" height="28" aria-hidden="true">'
         '<rect width="32" height="32" rx="9" fill="var(--ink)"/>'
@@ -5307,7 +5322,7 @@ def build():
     simple_page("fee-calculator/", "Annual fee calculator: is the card worth it for you?",
                 "Tick the credits you would really use on the Amex Platinum, Sapphire Reserve or Sapphire Preferred and see what the fee costs you.", f"""
 <p class="lede">Pick a card, then score each credit by how much of it you would spend anyway. The calculator shows what the annual fee really costs you.</p>
-<p class="disclosure">This page contains referral links. We earn points or cash if you sign up through one. <a href="{BASE}disclosure/">How we earn</a>. Amounts were checked on {date.today().strftime("%B %-d, %Y")}; issuers change them.</p>
+<p class="disclosure">This page contains referral links. We earn points or cash if you sign up through one. <a href="{BASE}disclosure/">How we earn</a>. {calc_read()}</p>
 <div class="calc" id="calc">
 <div class="calctabs" role="tablist">{"".join(f'<button type="button" data-card="{k}">{esc(v["card"])}</button>' for k, v in CALC.items())}</div>
 <div id="calcrows"></div>

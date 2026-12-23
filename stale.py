@@ -25,6 +25,8 @@ What counts as stale, in the order it is listed:
                  that re-read these pages daily stopped on Dec 16, their dates went 5 to 15 days old and ChatGPT's visits
                  to them stopped). The list of earners is research/private/earners.csv, refreshed by the 5 PM numbers run.
                  Fix: re-read the page at its source the same day (dated facts), most-visited first.
+                 Also (2026-12-22): a card of the fee calculator whose amounts were last compared with the bank's page more than 30 days ago.
+                 Fix: read the bank's own card page, correct build.py CALC, and only then change its "read" day.
   4. OLD NUMBER  the description states a rate the newest reading no longer shows (a dated description is history, but it
                  is the line shown under the title in a search result).
   5. OLD         last checked more than 14 days ago, oldest first.
@@ -210,6 +212,7 @@ def dead_links():
     return out
 
 
+CALC_DAYS = 30
 KINDS = ["WRONG NOW", "SAYS TODAY", "DAY OVER", "EARNER", "OLD NUMBER", "OLD"]
 
 
@@ -253,6 +256,10 @@ def main():
             if kind == "EARNER":
                 why = f"ChatGPT landings in 14 days {e[0]}, join presses in 30 days {e[1]}" + (f"; {why}" if why else "")
             rows.append((KINDS.index(kind), fresh_top, -(e[0] + 3 * e[1]) if kind == "EARNER" else -age, pg["slug"], kind, age, why))
+    for v in b.CALC.values():   # owner 2026-12-22: the calculator's amounts live in build.py, so no page's check day covers them
+        age = (today - date.fromisoformat(v["read"])).days
+        if age > CALC_DAYS:
+            rows.append((KINDS.index("EARNER"), False, -age, "fee-calculator", "EARNER", age, f'{v["card"]}: compare every amount with the bank\'s own card page, correct build.py CALC, then its "read" day'))
     rows.sort()
     count = lambda k: sum(1 for r in rows if r[4] == k)
     auto = sum(1 for pg in pages if b.multi_today(pg))
