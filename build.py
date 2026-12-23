@@ -988,11 +988,25 @@ def _say(rate):
     return "no cash back" if rate == "None" else rate[0].lower() + rate[1:]
 
 
-def standing(slug):
+OLD_READINGS = True   # False = the rule until 2026-12-22: no category page and no page of highest rates once the newest reading is over 2 days old
+
+
+def _reading_day():
+    """The day the age of a reading is counted from on pages that must stay: today, or the newest reading's own day once every reading is over 2 days
+    old. Such a page then shows the last readings there are and names their day, instead of going away (owner 2026-12-22: people and assistants open
+    these addresses, and all_ran.py stops a publish that would lose one)."""
+    days = [h[-1][0] for h in STORE_HISTORY.values() if h]
+    if OLD_READINGS and days and (date.today() - date.fromisoformat(max(days))).days > 2:
+        return date.fromisoformat(max(days))
+    return date.today()
+
+
+def standing(slug, on=None, upto=None):
     """Where a store's newest reading stands among all of its daily readings: (kind, plain sentence), or None.
-    kind is 'high', 'low', 'mid' or 'flat'. Needs 3 readings, all percentages, the newest at most 2 days old."""
-    h = STORE_HISTORY.get(slug, [])
-    if len(h) < 3 or (date.today() - date.fromisoformat(h[-1][0])).days > 2:
+    kind is 'high', 'low', 'mid' or 'flat'. Needs 3 readings, all percentages, the newest at most 2 days old: counted from today, or from the day
+    `on` on a page that stays when readings are missing (_reading_day). upto: only the readings up to that day count."""
+    h = [x for x in STORE_HISTORY.get(slug, []) if not upto or x[0] <= upto]
+    if len(h) < 3 or ((on or date.today()) - date.fromisoformat(h[-1][0])).days > 2:
         return None
     nums = [_pct(r) for _, r in h]
     if any(n is None for n in nums):
@@ -1023,8 +1037,8 @@ CAT_PUBLISHED = "2026-12-01"
 def _categories():
     """One entry per category page: {cat, path, phrase, last, prev, stores}. stores is a list of
     (store, page slug, today's rate, yesterday's rate or None, history key) for every store of the category read on
-    the newest day. Read from research/store-categories.csv and the readings; empty when the readings are over
-    2 days old. A category needs 3 stores read today, and a path no content page already uses."""
+    the newest day. Read from research/store-categories.csv and the readings. A category needs 3 stores read on one day, and a path no content page
+    already uses; when the newest morning read fewer, or none for days, it shows the last day that has 3 and names it (OLD_READINGS)."""
     out = []
     try:
         import csv as _csv
@@ -1032,19 +1046,21 @@ def _categories():
         shared = {s[2] for s in _rates.STORES if sum(1 for x in _rates.STORES if x[2] == s[2]) > 1}
         info = {s[0]: (s[2], s[2] + "#" + s[0] if s[2] in shared else s[2]) for s in _rates.STORES}
         days = sorted({d for h in STORE_HISTORY.values() for d, _ in h})
-        if not days or (date.today() - date.fromisoformat(days[-1])).days > 2:
+        if not days or (not OLD_READINGS and (date.today() - date.fromisoformat(days[-1])).days > 2):
             return out
-        last, prev = days[-1], (days[-2] if len(days) > 1 else None)
         cats = {}
         for r in _csv.DictReader(open(ROOT / "research" / "store-categories.csv")):
             cat, store = r["category"].strip().lower(), r["store"]
             if cat == "other" or store not in info:
                 continue
             sl, key = info[store]
-            h = dict(STORE_HISTORY.get(key, []))
-            if last in h:
-                cats.setdefault(cat, []).append((store, sl, h[last], h.get(prev), key))
-        for cat, stores in cats.items():
+            cats.setdefault(cat, []).append((store, sl, dict(STORE_HISTORY.get(key, [])), key))
+        for cat, every in cats.items():
+            for i in range(len(days) - 1, -1, -1):
+                last, prev = days[i], (days[i - 1] if i else None)
+                stores = [(s, sl, h[last], h.get(prev), key) for s, sl, h, key in every if last in h]
+                if len(stores) >= 3 or not OLD_READINGS:
+                    break
             path = f"rakuten-{re.sub(r'[^a-z0-9]+', '-', cat).strip('-')}-cash-back-today/"
             if len(stores) < 3 or (ROOT / "content" / (path[:-1] + ".md")).exists():
                 continue
@@ -1061,7 +1077,7 @@ CATEGORIES = _categories()
 
 
 def _category_away():
-    """The category addresses that are not built today: none on a normal day, all of them once the readings are over 2 days old. Text that
+    """The category addresses that are not built today: none (until 2026-12-22 all of them once the readings were over 2 days old). Text that
     links to them then carries the words without the link, so no reader meets a missing page and a publish is not stopped for it (owner
     2026-12-21, found by the January rehearsal)."""
     try:
@@ -1101,7 +1117,7 @@ def category_pages():
         cat, path, phrase, last, prev, stores = c["cat"], c["path"], c["phrase"], c["last"], c["prev"], c["stores"]
         n = len(stores)
         ranked = [s for s in stores if _pct(s[2])]
-        st = {s[0]: standing(s[4]) for s in stores}
+        st = {s[0]: standing(s[4], date.fromisoformat(last), last) for s in stores}   # judged on the day the page shows
         highs = [s for s in stores if st[s[0]] and st[s[0]][0] == "high"]
         flats = [s for s in stores if st[s[0]] and st[s[0]][0] == "flat"]
         judged = [s for s in stores if st[s[0]]]
@@ -1163,7 +1179,7 @@ def category_pages():
 <div class="answer"><p class="eyebrow">The short answer</p><p>{esc(s1)} {esc(s2)}</p></div>
 <p>This page is information, not financial advice. "Highest" here means the highest of our own daily readings, not the highest the store has ever paid. A rate can change within a day, "up to" rates apply to some categories only, and the rate shown when you activate is the one that counts.</p>
 <h2>Every {one} we read, by rate on {long(last)}</h2>
-<p>Sorted by today's headline rate, highest first. "None" means the store's Rakuten page showed no cash back that day.</p>
+<p>Sorted by {"today's headline rate" if (date.today() - date.fromisoformat(last)).days <= 1 else "the headline rate of that day"}, highest first. "None" means the store's Rakuten page showed no cash back that day.</p>
 {TABLE_NOTE}
 <div class="tablewrap"><table><thead><tr><th>Store</th><th>Rate on {nice(last)}</th><th>{'Rate on ' + nice(prev) if prev else 'Day before'}</th><th>Against our daily readings</th></tr></thead><tbody>{trs}</tbody></table></div>
 <h2>How the readings are taken</h2>
@@ -1670,8 +1686,9 @@ def hilo_page():
         return False
     groups = {"high": [], "low": [], "mid": [], "flat": []}
     last = first = None
+    on = _reading_day()
     for key, h in STORE_HISTORY.items():
-        st = standing(key)
+        st = standing(key, on)
         if not st:
             continue
         sl = key.split("#")[0]
@@ -4651,7 +4668,8 @@ def daily_pages():
         out.append((BF_PATH, "Rakuten vs BeFrugal, store by store"))
     if extras_befrugal.ready():
         out.append((extras_befrugal.PATH, extras_befrugal.LINK_TEXT))
-    if sum(1 for k in STORE_HISTORY if standing(k)) >= 10:
+    on = _reading_day()
+    if sum(1 for k in STORE_HISTORY if standing(k, on)) >= 10:
         out.append((HILO_PATH, "Stores at their highest rate today"))
     if sum(1 for h in STORE_HISTORY.values() if "2026-11-30" in dict(h)) >= 10:
         out.append((AFTER_PATH, "Rates after Cyber Monday"))

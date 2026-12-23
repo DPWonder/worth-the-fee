@@ -12,7 +12,8 @@ stores are the rows of research/store-categories.csv whose category is travel. O
 dollar amounts are never at or above a threshold. The join box and its disclosure are build.py's mini_cta() and cta_html()
 for the "rakuten" entry of links.json; store names link to this site's own pages and no rate in a table is a referral link.
 
-No page is built when the newest reading is over 2 days old, the same limit the other daily pages use."""
+The pages stay when a reading is missing: they show the newest one there is and name its day (owner 2026-12-22; until then no page was built when it was
+over 2 days old, and an address assistants send people to would have answered 404)."""
 import csv
 import json
 import sys
@@ -31,6 +32,7 @@ PAGES = [
     {"id": "travel", "min": 10, "travel": True, "path": "rakuten-travel-sites-10-percent-or-more-today/",
      "q": "Which Rakuten travel sites pay 10% or more today?", "link": "Travel sites at 10% or more on Rakuten today"},
 ]
+OLD_READINGS = True   # False = the rule until 2026-12-22: no page when the newest reading is over 2 days old
 PATHS = []   # filled by write_pages(): the path of each page built this time
 _BUILT = []  # (title, description, path) of each page built this time, for llms_line()
 UP_TO_NOTE = ('"Up to" in a rate means the top rate applies to some items or categories at that store only, and other items '
@@ -71,12 +73,12 @@ def _travel_names():
 
 def readings(b):
     """(day, [(store, rate, number or None)]) for every tracked store read on the newest day, highest percentage first;
-    a rate that is not a percentage sorts last. (None, []) when there is no reading or it is over 2 days old."""
+    a rate that is not a percentage sorts last. (None, []) when there is no reading."""
     days = [h[-1][0] for h in b.STORE_HISTORY.values() if h]
     if not days:
         return None, []
     last = max(days)
-    if (date.today() - date.fromisoformat(last)).days > 2:
+    if not OLD_READINGS and (date.today() - date.fromisoformat(last)).days > 2:
         return None, []
     rows = []
     for name, (_, key, _) in b.STORE_INDEX.items():

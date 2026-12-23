@@ -19,7 +19,8 @@ Rakuten's was the higher number.
 Store names link to this site's own pages (page_slug) and no rate in a table is a referral link. The join boxes and their
 disclosure are build.py's mini_cta() and cta_html().
 
-No page is built when the newest reading is over 2 days old, the same limit the other daily pages use."""
+Both pages stay when a reading is missing: they show the newest one there is and name its day (owner 2026-12-22; until then neither was built when it was
+over 2 days old, and an address assistants send people to would have answered 404)."""
 import csv
 import json
 import sys
@@ -40,6 +41,7 @@ BF_FULL = "rakuten-vs-befrugal-rates-today/"
 COS_FULL = "rakuten-vs-capital-one-shopping-rates-today/"
 MIN_RATE = 10     # the first table lists percentage rates at or above this
 RECENT = 25       # the second table lists this many of the newest changes
+OLD_READINGS = True   # False = the rule until 2026-12-22: no page when the newest reading is over 2 days old
 PATHS = []   # filled by write_pages(): the path of each page built this time
 _BUILT = []  # (title, description, path, data file) of each page built this time, for llms_line()
 UP_TO_NOTE = ('"Up to" in a rate means the top rate applies to some items or categories at that store only, and other items '
@@ -76,7 +78,12 @@ def _days(n):
 
 
 def _fresh(day):
-    return bool(day) and (date.today() - date.fromisoformat(day)).days <= 2
+    return bool(day) and (OLD_READINGS or (date.today() - date.fromisoformat(day)).days <= 2)
+
+
+def _rate_head(day):
+    """The heading of the rate column: 'Rate today', or the day itself once the newest reading is older than yesterday's."""
+    return "Rate today" if (date.today() - date.fromisoformat(day)).days <= 1 else f"Rate on {date.fromisoformat(day).strftime('%b %-d')}"
 
 
 # ---------------------------------------------------------------- page 1: how long each rate has lasted
@@ -85,7 +92,7 @@ def runs(b):
     """(day, [run]) for every tracked store read on the newest day. A run is a dict: store, rate, num (the percentage or
     None), since (first day of the unbroken row of readings showing today's rate), days (since to the newest day, both
     counted), open (True when the row reaches the store's first reading, so the real start is not known), before (the
-    rate read just before the run, or None). (None, []) when there is no reading or it is over 2 days old."""
+    rate read just before the run, or None). (None, []) when there is no reading."""
     days = [h[-1][0] for h in b.STORE_HISTORY.values() if h]
     if not days:
         return None, []
@@ -227,17 +234,17 @@ def _lasted_page(b, f):
               f"our first reading of that store, so the rate may be older than our readings."
               if high else f"No store read that day showed a percentage rate of {MIN_RATE}% or more, so there is nothing to list.")
     h2b = f"The {len(newest)} most recent rate changes in our readings" if len(newest) != 1 else "The most recent rate change in our readings"
-    lead_b = ("Each row is a store whose rate today differs from an earlier reading, newest change first. A store appears once, "
+    lead_b = ("Each row is a store whose newest rate differs from an earlier reading, newest change first. A store appears once, "
               "with its latest change. The date is the first morning we read the new rate; the change itself may have come "
               "any time after the reading before."
               if newest else "No store read that day has shown more than one rate in our readings yet.")
     t1 = ("" if not high else
-          '<div class="tablewrap"><table><thead><tr><th>Store</th><th>Rate today</th><th>Same rate since</th><th>Days</th>'
+          '<div class="tablewrap"><table><thead><tr><th>Store</th><th>' + _rate_head(day) + '</th><th>Same rate since</th><th>Days</th>'
           '<th>Rate before</th></tr></thead><tbody>'
           + "".join(f"<tr><td>{_name(b, r['store'])}</td><td>{e(r['rate'])}</td><td>{e(_since(r))}</td><td>{e(_len(r))}</td>"
                     f"<td>{e(_before(r))}</td></tr>" for r in high) + "</tbody></table></div>")
     t2 = ("" if not newest else
-          '<div class="tablewrap"><table><thead><tr><th>Store</th><th>Rate today</th><th>First read at this rate</th>'
+          '<div class="tablewrap"><table><thead><tr><th>Store</th><th>' + _rate_head(day) + '</th><th>First read at this rate</th>'
           '<th>Rate before</th></tr></thead><tbody>'
           + "".join(f"<tr><td>{_name(b, r['store'])}</td><td>{e('No cash back' if r['rate'] == 'None' else r['rate'])}</td>"
                     f"<td>{e(_nice(r['since']))}</td><td>{e(_before(r))}</td></tr>" for r in newest) + "</tbody></table></div>")
@@ -278,9 +285,9 @@ def _lasted_page(b, f):
 <h2>Sources</h2>
 <ul><li><a rel="noopener" target="_blank" href="https://www.rakuten.com/stores">Rakuten: store pages (read daily)</a></li>{"".join(f'<li><a rel="noopener" target="_blank" href="{e(u)}">Rakuten: the post that states the event dates</a></li>' for _, u in f["announced"])}<li><a href="{b.BASE}how-we-check-facts/">How this site checks facts</a></li><li><a href="{b.BASE}data/">Every data file this site publishes</a></li><li><a href="{b.BASE}data/rakuten-rates.csv">Every reading as a file: rakuten-rates.csv</a></li></ul>
 {b.cta_html(["rakuten"]) if has_link else ""}"""
-    md_t1 = ("" if not high else "| Store | Rate today | Same rate since | Days | Rate before |\n|---|---|---|---|---|\n"
+    md_t1 = ("" if not high else f"| Store | {_rate_head(day)} | Same rate since | Days | Rate before |\n|---|---|---|---|---|\n"
              + "\n".join(f"| {r['store']} | {r['rate']} | {_since(r)} | {_len(r)} | {_before(r)} |" for r in high) + "\n\n")
-    md_t2 = ("" if not newest else "| Store | Rate today | First read at this rate | Rate before |\n|---|---|---|---|\n"
+    md_t2 = ("" if not newest else f"| Store | {_rate_head(day)} | First read at this rate | Rate before |\n|---|---|---|---|\n"
              + "\n".join(f"| {r['store']} | {'No cash back' if r['rate'] == 'None' else r['rate']} | {_nice(r['since'])} | {_before(r)} |"
                          for r in newest) + "\n\n")
     md = (f"# {title}\n\nSource: {b.SITE}{path}\nRates read: {day}\nPublisher: {b.NAME} (independent; "
