@@ -13,6 +13,7 @@ import markdown
 
 import extras_befrugal
 import extras_chase
+import extras_claims
 import extras_data
 import extras_payday
 import extras_offers
@@ -828,6 +829,7 @@ def live_tokens(text, where=""):
     cannot go stale. A store name that is not in the readings stops the build, so a typo is seen the same day."""
     if "{{" not in text:
         return text
+    text = extras_claims.tokens(text, where)   # how long each store lets a member report missing cash back (owner 2026-12-22)
     text = item_tokens(chase_tokens(amex_tokens(until_tokens(text, where), where), where), where)
     text = bonus_tokens(card_tokens(wait_tokens(bf_tokens(text, where), where), where), where)
     text = payday_tokens(raises.fill(text, where))   # owner 2026-12-21: how long raised rates last, counted from every morning's reading
@@ -5549,6 +5551,7 @@ b.addEventListener('click',function(){{try{{localStorage.setItem('wtf_noga','1')
     changes_feed()
     extras_search.write_pages()
     stores = sorted((g["store"].lower(), sl, r) for sl, g in GENERATED.items() if (r := store_page(sl)))
+    extras_claims.write_data(extras_tools._b())   # data/rakuten-claims.json; its look-up is placed last, below (extras_claims.py)
     extras_tools.write_pages()   # the order calculator on store pages, tools.js and the payout dates calendar file (extras_tools.py)
     statics = ([SALE_PATH] if sale else []) + ([CHANGES_PATH] if changes else []) + ([BF_PATH] if bfpage else []) + [c[2] for c in cats] + (["rakuten-rate-history/"] if has_hist else []) + ([HILO_PATH] if hilo else []) + ([AFTER_PATH] if after else []) + ([CARD_PATH] if card else []) + ["", "offers/", "fee-calculator/", "about/", "how-we-check-facts/", "disclosure/", "privacy/", "cookies/", "contact/"] + [t["slug"] + "/" for k, t in TOPICS.items() if k in LIVE_TOPICS]
     bfstores = extras_befrugal.write_pages()   # BeFrugal's rate at every store today (extras_befrugal.py)
@@ -5725,6 +5728,7 @@ b.addEventListener('click',function(){{try{{localStorage.setItem('wtf_noga','1')
         daily_md + [(OUT / p["slug"] / "index.md").read_text() for p in pages] + [r[3] for _, _, r in stores]))
     print(f"quick join line on {quick_join()} pages")
     print(f"first-order tip under the Rakuten button on {first_order_tip()} pages")
+    print(f"claim look-up on {extras_claims.place(extras_tools._b())} page")   # after the join line, whose place depends on how far the first button is from the answer
     print(f"first order at this store answered on {first_order_at_store()} store pages")
     print(f"rates by kind of item on {item_rates_on_store_pages()} store pages")
     print(f"card offer, public page and calculator set to the page's own card on {own_card_links()} pages")

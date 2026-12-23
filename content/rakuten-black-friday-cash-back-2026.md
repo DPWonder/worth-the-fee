@@ -78,7 +78,7 @@ Rakuten lists these reasons an order fails to track:
 - Another rewards or coupon site or extension taking over the click.
 - A long idle session, or checking out in a different tab.
 
-Rakuten says an order typically shows in the account within 24 to 48 hours. Its terms give 90 days from the purchase to report missing cash back. For a November 27 order that is February 25, 2027. A store can set a shorter limit; Best Buy's listing says 30 days. See [what to do when cash back did not track](/rakuten-missing-cash-back-what-to-do/).
+Rakuten says an order typically shows in the account within 24 to 48 hours. Its terms give 90 days from the purchase to report missing cash back. For a November 27 order that is February 25, 2027. A store can set a shorter limit: {{claim:few}}. For your own order, [type the store and the day](/rakuten-missing-cash-back-what-to-do/#claim) to see the last day.
 
 In-store rates need a linked card and an offer added first; see [how in-store cash back works](/rakuten-in-store-cash-back-how-it-works/).
 

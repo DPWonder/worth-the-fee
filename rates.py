@@ -12,6 +12,7 @@ import urllib.error
 import urllib.request
 from pathlib import Path
 
+import claims
 import tiers
 
 ROOT = Path(__file__).parent
@@ -257,6 +258,7 @@ def fetch(store):
         return None
     _refused = 0
     _keep_terms(name, head)
+    claims.see(name, head)   # how long the store lets a member report missing cash back, from the same page (owner 2026-12-22)
     tiers.see("rakuten", name, head)   # which kinds of item earn the "up to" rate, from the page just opened (owner 2026-12-22)
     # 2026-12-18: Rakuten's store-page title became the generic "Rakuten: Shop. Get Cash Back. Repeat.";
     # the store's headline rate is now in the page data, once per page, as the store's own tile.
@@ -346,6 +348,7 @@ def read(argv):
         w.writeheader()
         w.writerows(hist)
     tiers.save(today)
+    claims.save(today)
     # The clock time of each day's reading (Pacific), so pages can say when the rates were read, not only the day.
     times = json.loads(TIMES.read_text()) if TIMES.exists() else {}
     now = datetime.datetime.now()

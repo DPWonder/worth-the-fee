@@ -234,6 +234,8 @@ DATA_FILES = {
                     "rakuten_store_rates, rakuten_promotions, chase_sapphire_welcome_offers, befrugal_store_rates"),
     "highs.json": (f"Stores whose Rakuten rate today equals the highest recorded for them (at least {CHART_MIN} readings, and the rate has varied).",
                    "store, rate, days_read, first_seen, at_this_rate_since, page"),
+    "rakuten-claims.json": ("For each store: how many days its Rakuten terms give to report missing cash back, what earns nothing there in our words, and its rate on each morning.",
+                            "date_read, general_days, days, stores (rates, days, from, terms_read, not_earning, travel, page, same_morning)"),
     "movers.json": ("Stores whose Rakuten rate today differs from the reading before it.",
                     "store, from, to, direction, previous_reading, page"),
 }

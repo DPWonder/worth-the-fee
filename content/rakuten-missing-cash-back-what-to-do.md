@@ -1,23 +1,23 @@
 ---
 title: "Rakuten missing cash back: why it happens and how to claim it"
 slug: rakuten-missing-cash-back-what-to-do
-description: "Rakuten cash back missing? Wait 48 hours, check the exclusions, then file the Missing Cash Back form: 90 days under Rakuten's terms, 30 at Best Buy (Dec 13)."
+description: "Rakuten cash back missing? 90 days to report it, but {{claim:few}}. Type your store and order day to see your last day."
 topic: rakuten
 cta: rakuten
-checked: 2026-12-13
+checked: 2026-12-22
 ---
 
 If your Rakuten cash back is missing, wait 48 hours, check the store's exclusions, then file Rakuten's Missing Cash Back form: as read on December 13, 2026, Rakuten's terms give you 90 days from the purchase, and Best Buy's listing gives only 30. It usually goes missing for one of two reasons: the click from Rakuten to the store was lost, or the item or order was excluded.
 
-| Question | Answer, as read on Rakuten's pages on December 13, 2026 |
+| Question | Answer, as read on Rakuten's pages on December 22, 2026 |
 |---|---|
 | How long before it should show? | 24 to 48 hours as "processing"; travel can wait until the trip is over |
-| How long do you have to report it? | 90 days from the purchase (terms, section 10.4); 30 days from the order at Best Buy |
+| How long do you have to report it? | 90 days from the purchase (terms, section 10.4); less at some stores: {{claim:less}} |
 | Where do you report it? | The Missing Cash Back form at rakuten.com/help/missing-cash-back, signed in |
 | Most common causes Rakuten lists | An excluded item, a coupon code not listed on Rakuten, an ad blocker or VPN, checkout in a different tab |
 | Is a claim guaranteed? | No. Rakuten checks the order with the store and decides |
 
-This page is information, not financial advice. The wait, the 90-day and 30-day windows and the list of causes were re-read on Rakuten's pages on December 13, 2026 (the terms, updated December 10, 2026, still give 90 days in section 10.4); the rest on November 25, 2026.
+This page is information, not financial advice. The wait, the 90 days, the statuses and the list of causes were read again on Rakuten's pages on December 22, 2026 (the terms, updated December 10, 2026, give the 90 days in section 10.4). Each store's own time is read on its Rakuten page, newest reading {{claim:day}}. The rest was read on November 25, 2026.
 
 ## First, give it two days
 
@@ -63,7 +63,7 @@ Rakuten separates two cases.
 
 A preorder earns when the item ships, not when it is ordered, and an order that ships in parts may show as separate amounts, according to Rakuten's blog.
 
-Taxes and shipping never earn cash back, and a category may pay less than the headline "up to" rate, so a smaller amount is not always an error. The rate can also have changed since you looked: our [rate history](/rakuten-rate-history/) keeps each store's morning reading since late November 2026, so you can compare the rate on the day you ordered with [today's rates](/rakuten-cash-back-rates-today-by-store/) before you claim.
+Taxes and shipping never earn cash back, and a category may pay less than the headline "up to" rate, so a smaller amount is not always an error. The rate can also have changed since you looked: the box at the top of this page shows the rate we read on the morning of your order, and our [rate history](/rakuten-rate-history/) keeps every reading since late November 2026.
 
 ## How to submit a claim, step by step
 
@@ -77,13 +77,11 @@ What the form asks for and how long a review takes are not confirmed; the form s
 
 ## The claim window
 
-| Source | Deadline to report missing cash back |
-|---|---|
-| Rakuten's terms and conditions (section 10.4) | Within 90 days of the transaction |
-| Rakuten's help articles | No deadline stated |
-| Best Buy's listing on Rakuten | Within 30 days from the order date |
+Rakuten's terms and conditions (section 10.4) tell members to report missing cash back within 90 days of the transaction. Its help articles state no deadline. A store can set a shorter time in its own terms on Rakuten, under "See all Terms & Exclusions". This site reads those terms; of the {{claim:count}} stores read by {{claim:day}}, these give less than 90 days:
 
-A store can set a shorter window than the general one, so read the store's special terms. Submit soon after the 48 hours, and treat 90 days as the outer limit.
+{{claim:list}}
+
+Every store read so far is in the box at the top of this page. Submit soon after the 48 hours, and treat the last day as the outer limit.
 
 This matters for travel. A stay booked four months ahead may not show as pending until after checkout, when 90 days from the booking have passed. Ask Rakuten early.
 
@@ -106,7 +104,7 @@ If the missing order was the one meant to earn your $50 new-member bonus, [when 
 ## Quick answers
 
 **How long do you have to submit missing Rakuten cash back?**
-Rakuten's terms say within 90 days of the transaction. Its help pages give no deadline, and a store can set less.
+Rakuten's terms say within 90 days of the transaction. Some stores give less: {{claim:less}}. Rakuten's help pages state no deadline.
 
 **Where do you submit missing cash back on Rakuten?**
 On the Missing Cash Back form at rakuten.com/help/missing-cash-back, after you sign in.

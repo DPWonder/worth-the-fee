@@ -59,7 +59,7 @@ BeFrugal needs the same kind of start, a click on its own site, app or extension
 
 ## Already bought through ChatGPT?
 
-1. **Look for a trip first.** Rakuten keeps your shopping trips in your account for up to three months. If one to that store shows the day of the order, you did click through, and the cash back can still appear; Rakuten says that takes from a few hours to several days. If it does not, send Rakuten's missing cash back form within 90 days of the purchase, 30 at Best Buy.
+1. **Look for a trip first.** Rakuten keeps your shopping trips in your account for up to three months. If one to that store shows the day of the order, you did click through, and the cash back can still appear; Rakuten says that takes from a few hours to several days. If it does not, send Rakuten's missing cash back form within 90 days of the purchase, sooner at some stores ({{claim:few}}).
 2. **No trip: expect no cash back for this order.** Rakuten has no click to show the store, and no help page read for this answer says the form covers orders without a trip. More on that: [forgot to activate Rakuten](/rakuten-forgot-to-activate-cash-back/).
 3. **Think before you order again.** A new order that starts at Rakuten can earn. Check the price, the stock and the delivery date first, and make sure the first order is really canceled, or you pay twice. Close to a holiday, the date can be worth more than the cash back.
 

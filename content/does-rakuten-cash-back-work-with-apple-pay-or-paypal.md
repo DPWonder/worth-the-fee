@@ -26,7 +26,7 @@ For someone deciding whether to join: when checked on December 21, 2026, Rakuten
 | A gift card, as payment | Some stores exclude the part paid with one | Excluded in 8 listings' own words |
 | Store rewards or store cash | Not covered in general | The part paid with them excluded at 11 stores |
 
-Two different things can go wrong. An **exclusion** means the store's terms say that payment does not earn, and there is nothing to claim. **Lost tracking** means the payment is allowed but the pop-up or app switch broke the link to the Rakuten click; that can be claimed, within 90 days under Rakuten's terms, through [the missing cash back form](/rakuten-missing-cash-back-what-to-do/).
+Two different things can go wrong. An **exclusion** means the store's terms say that payment does not earn, and there is nothing to claim. **Lost tracking** means the payment is allowed but the pop-up or app switch broke the link to the Rakuten click; that can be claimed, within 90 days under Rakuten's terms and sooner at some stores ({{claim:few}}), through [the missing cash back form](/rakuten-missing-cash-back-what-to-do/).
 
 ## Store by store: what 30 Rakuten listings say
 

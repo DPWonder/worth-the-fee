@@ -62,9 +62,9 @@ Rakuten's help article gives no set number of days to wait. It says to run throu
 - Expedia booking: after 5 days.
 - Other travel: before 90 days from the booking, even if the trip has not happened.
 
-The last line matters because of the deadline. Rakuten's terms say you must contact Member Services within 90 days of the transaction if cash back was not credited correctly. A trip booked four months ahead can pass that mark before the pending amount would normally appear.
+The last line matters because of the deadline. Rakuten's terms say you must contact Member Services within 90 days of the transaction if cash back was not credited correctly. Some stores give less: {{claim:few}}. A trip booked four months ahead can pass that mark before the pending amount would normally appear.
 
-Rakuten's help articles state no deadline; the 90 days is in its terms. How soon the form will accept a request is not confirmed, because it sits behind sign-in. The steps are in [the missing cash back guide](/rakuten-missing-cash-back-what-to-do/).
+Rakuten's help articles state no deadline; the 90 days is in its terms. How soon the form will accept a request is not confirmed, because it sits behind sign-in. The steps are in [the missing cash back guide](/rakuten-missing-cash-back-what-to-do/); it also shows the last day for your own store and order day.
 
 ## Who should skip it
 

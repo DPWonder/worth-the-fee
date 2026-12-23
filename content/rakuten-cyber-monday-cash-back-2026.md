@@ -77,7 +77,7 @@ Rakuten says shopping orders typically take 3 to 14 weeks to be confirmed, then 
 | Confirmed in 3 weeks | December 21, 2026 | February 15, 2027 |
 | Confirmed in 14 weeks | March 8, 2027 | May 15, 2027 |
 
-These dates are worked out from Rakuten's typical range. Rakuten's terms give 90 days from the purchase to report missing cash back, which for a November 30 order is February 28, 2027. See [when Rakuten pays](/rakuten-when-do-you-get-paid/) and [what to do when cash back did not track](/rakuten-missing-cash-back-what-to-do/).
+These dates are worked out from Rakuten's typical range. Rakuten's terms give 90 days from the purchase to report missing cash back, which for a November 30 order is February 28, 2027. Some stores give less: {{claim:few}}. For your own order, [type the store and the day](/rakuten-missing-cash-back-what-to-do/#claim) to see the last day. See also [when Rakuten pays](/rakuten-when-do-you-get-paid/).
 
 ## Who should skip it
 

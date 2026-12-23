@@ -72,7 +72,7 @@ Is your first order a gift that may come back? Then meet the {{rkbonus:spend}} w
 
 ## If nothing was returned and the cash back is gone
 
-"Ineligible" on an item you kept can mean an excluded product or a coupon code from outside Rakuten. The terms give 90 days from the purchase to report it, for an order of December 22, 2026 until March 22, 2027, even if the cash back is still pending then: [missing cash back, what to do](/rakuten-missing-cash-back-what-to-do/).
+"Ineligible" on an item you kept can mean an excluded product or a coupon code from outside Rakuten. The terms give 90 days from the purchase to report it, for an order of December 22, 2026 until March 22, 2027, even if the cash back is still pending then, and some stores give less ({{claim:few}}): [missing cash back, what to do](/rakuten-missing-cash-back-what-to-do/).
 
 ## Quick answers
 
