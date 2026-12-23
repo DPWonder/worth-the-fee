@@ -126,7 +126,13 @@ def _record(b, r):
     past = [(x, k, m) for x, k, m in past if m]
     if not past:
         return ""
-    parts = [f"on {_md(x['day'])} at about {_hour(x['day'])} Pacific, {k if k < m else 'all'} of the {m} stores it named that this site reads showed {x['rate']} or more" for x, k, m in sorted(past, key=lambda p: -p[1] / p[2])]
+    def fresh(x):
+        """How many of them had been below the rate the morning before (a second reader, 12-23: on December 10 four of the five had shown it already)."""
+        eve, want = (date.fromisoformat(x["day"]) - timedelta(days=1)).isoformat(), b._pct(x["rate"]) or 10.0
+        h = [b.RATE_HIST.get(s, {}) for s in x["names"]]
+        return sum((b._pct(v.get(x["day"]) or "") or 0) >= want and v.get(eve) is not None and (b._pct(v[eve]) or 0) < want for v in h)
+    parts = [f"on {_md(x['day'])} at about {_hour(x['day'])} Pacific, {k if k < m else 'all'} of the {m} stores it named that this site reads showed {x['rate']} or more, "
+             f"{fresh(x) or 'none'} of them raised since the morning before" for x, k, m in sorted(past, key=lambda p: -p[1] / p[2])]
     s = f"The same article named {'two earlier days' if len(past) == 2 else 'an earlier day' if len(past) == 1 else str(len(past)) + ' earlier days'}, and this site's early readings show how they went: " + "; ".join(parts) + "."
     if any(k < m / 2 for _, k, m in past):
         s += " So a one-day rate can start later in the day than that, or not come at every store: look at the store's page on Rakuten right before you order."
@@ -303,6 +309,11 @@ def _t_befrugal(b, r):
     return f"BeFrugal, another cash back site, showed more than Rakuten that morning at {_list(f'{s} ({v:g}%)' for v, s in hit)}." if hit else ""
 
 
-SAY = {"now": _t_now, "table": _t_table, "befrugal": _t_befrugal, "record": lambda b, r: _record(b, r) if b.RATE_DAY <= r["day"] else "",
-       "new": lambda b, r: _newcomer(b, r) if b.RATE_DAY <= r["day"] else "",
+def _ahead(b, r):
+    """The day is still to come or is today, by the calendar and by the newest reading (a week without a reading must not keep it alive)."""
+    return b.RATE_DAY <= r["day"] and b.date.today().isoformat() <= r["day"]
+
+
+SAY = {"now": _t_now, "table": _t_table, "befrugal": lambda b, r: _t_befrugal(b, r) if _ahead(b, r) else "", "record": lambda b, r: _record(b, r).replace("The same article named", f"{r['who']}' article also named" if r['who'].endswith("s") else f"{r['who']}'s article also named", 1) if _ahead(b, r) else "",
+       "new": lambda b, r: _newcomer(b, r) if _ahead(b, r) else "",
        "stores": lambda b, r: _list(sorted(r["names"], key=str.lower)), "n": lambda b, r: str(len(r["names"])), "read": lambda b, r: _long(r["read"])}

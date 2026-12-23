@@ -1,5 +1,5 @@
 ---
-title: Rakuten after Christmas sale 2026: {{until:2026-12-26|10% cash back at 14 stores on December 26?|what 14 stores paid on December 26}}
+title: Rakuten after Christmas sale 2026: {{until:2026-12-26|10% at 14 stores, December 26?|what 14 stores paid}}
 slug: rakuten-christmas-cash-back-2026
 description: {{until:2026-12-26|Reported for Saturday, December 26, 2026: 10% cash back at 14 stores, Macy's and Adidas among them. Their rates on {{rates_read}}, and what earns nothing.|What the 14 stores reported at 10% cash back on Rakuten showed on December 26, 2026, what they show now, and what earns nothing at each.}}
 topic: rakuten
@@ -9,7 +9,9 @@ checked: 2026-12-23
 
 {{until:2026-12-26|Rakuten's after-Christmas sale is reported for|An after-Christmas sale at Rakuten was reported for}} Saturday, December 26, 2026, with 10% cash back at {{reported:2026-12-26:n}} stores: {{reported:2026-12-26:stores}}. The store list is from [Upgraded Points](https://upgradedpoints.com/news/rakuten-december-2026-promotion/), updated December 10; [Danny the Deal Guru](https://dannydealguru.com/rakuten-offers-december-deals/) names the same day and rate; this site found no page of Rakuten's own about it on {{reported:2026-12-26:read}}. {{reported:2026-12-26:now}}
 
-{{until:2026-12-26|The rate on the store's own Rakuten page at the moment of the click is the one that counts. |}}{{reported:2026-12-26:record}}
+{{until:2026-12-26|Every order has to start on Rakuten's site, in its app or with its browser extension, and the rate on the store's Rakuten page at that click is the one that counts. |}}On Green Monday, December 14, all 13 of these stores that this site reads showed 10% or "up to 10%", 11 of them raised since the morning before; a day later 3 were left.
+
+{{reported:2026-12-26:record}}
 
 {{reported:2026-12-26:befrugal}}{{until:2026-12-26| Macy's own after-Christmas sale [usually starts online on Christmas Day](https://thekrazycouponlady.com/tips/money/holiday-clearance-schedules), a day before the reported rate: an order on December 25 would miss it.|}}
 
@@ -26,17 +28,17 @@ All of them {{until:2026-12-26|are|were}} reported at 10% on Rakuten for Decembe
 From each store's own terms on its Rakuten page, as they stood on {{terms:Adidas|Birkenstock|Carter's|Dermstore|Fenty Beauty|Hotels.com|Hydro Flask|Kendra Scott|Macy's|Pandora|Tory Burch|Under Armour}}:
 
 - **Last-chance items:** at Pandora, Limited Time, Last Chance and Final Sale items earn nothing; at Birkenstock, Last Chance items. In a sale after Christmas, look for these words on the item's page.
-- **Birkenstock and Pandora at Macy's:** both brands earn nothing there, and so do Apple, Hugo Boss, Marc Jacobs and a few more. Their own stores are on the list. Furniture, mattresses, electronics and marketplace items at Macy's earn 1.5%.
-- **Coupon codes:** at Hotels.com any code takes the cash back away. At Carter's and Under Armour a code that is not listed on Rakuten does; at Adidas, Birkenstock, Hydro Flask, Kendra Scott, Pandora and Tory Burch it may.
+- **Birkenstock and Pandora at Macy's:** both brands earn nothing there; their own stores are on the list. Apple, Hugo Boss, Marc Jacobs, shoes by Finish Line, sunglasses, books and fitness items earn nothing at Macy's either. Furniture, mattresses, electronics and marketplace items at Macy's earn 1.5%.
+- **Coupon codes:** at Hotels.com any code takes the cash back away. At Carter's and Under Armour a code that is not listed on Rakuten does; at Adidas, Birkenstock, Hydro Flask, Kendra Scott, Pandora and Tory Burch it may. Codes with UNI, STUB or MIL in them always do at Pandora.
 - **Rewards:** at Dermstore the part paid with rewards earns nothing; at Birkenstock an order on which rewards are redeemed; at Macy's the part paid with Star Dollars.
-- **Adidas:** named collaborations such as Y-3 and Bad Bunny, and purchases in the Confirmed app.
+- **Adidas:** Samba, Gazelle, Spezial and EVO SL have a line of their own, {{item:rakuten:Adidas:Samba, Gazelle, Spezial, EVO SL}} on {{itemsday:rakuten:Adidas}}. Named collaborations such as Y-3 and Bad Bunny and purchases in the Confirmed app earn nothing.
 - **Where it ships:** Adidas and Under Armour pay only on orders within the United States, Carter's only on its US site. Hotels.com pays only after a completed stay.
 
 NARS shows no terms of its own on Rakuten, and NEST New York was not read.
 
 ## Can you pay with a Christmas gift card and still earn cash back?
 
-Not at Birkenstock, Carter's, Hotels.com and Pandora: by their terms, what is paid with a gift card earns nothing. Rakuten's help page says the same of Athleta, Best Buy, CVS, Dick's Sporting Goods, Fanatics, H&M, Lowe's, Marriott, Old Navy and Petco. The terms of the other stores on the list do not say what happens to an order paid with one; they name gift cards only as something you buy, if at all. The longer answer: [gift cards and Rakuten](/rakuten-gift-cards-cash-back/).
+Not at Birkenstock, Carter's, Hotels.com and Pandora: their terms give nothing on an order, or the part of it, that is paid with a gift card. Rakuten's help page says the same of Athleta, Best Buy, CVS, Dick's Sporting Goods, Fanatics, H&M, Lowe's, Marriott, Old Navy and Petco. The terms of the other stores on the list do not say what happens to an order paid with one; they name gift cards only as something you buy, if at all. The longer answer: [gift cards and Rakuten](/rakuten-gift-cards-cash-back/).
 
 ## The other sales after Christmas, and what they pay back
 
@@ -48,14 +50,18 @@ The dates are the ones The Krazy Coupon Lady expects from last season ([its sche
 | Target: holiday items 50% off from December 26 | {{rkrate:Target}} | {{bfrate:Target}} |
 | Walmart: 50% off from December 26, 75% from December 29 | {{rkrate:Walmart}} | {{bfrate:Walmart}} |
 | Walgreens: 50% off from December 26 | {{rkrate:Walgreens}} | {{bfrate:Walgreens}} |
-| CVS: 50% off between December 26 and 29 | {{rkrate:CVS}} | {{bfrate:CVS}} |
+| CVS: 50% off, starting between December 26 and 29 | {{rkrate:CVS}} | {{bfrate:CVS}} |
 | Lowe's: up to 75% off already | {{rkrate:Lowe's}} | {{bfrate:Lowe's}} |
 | Home Depot: 50% to 75% off from December 26 | {{rkrate:Home Depot}} | {{bfrate:Home Depot}} |
 | Hobby Lobby: 80% off about December 30, 90% on January 2 | {{rkrate:Hobby Lobby}} | {{bfrate:Hobby Lobby}} |
 | Yankee Candle: semi-annual sale from about December 26 | {{rkrate:Yankee Candle}} | {{bfrate:Yankee Candle}} |
 | Bath & Body Works: semi-annual sale from December 26 | {{rkrate:Bath & Body Works}} | {{bfrate:Bath & Body Works}} |
 
-"None" means the site showed no cash back at that store. The same schedule says holiday clearance is largely on the shelves. Online cash back needs an order on the store's website; what is bought in the store counts only with one of Rakuten's separate [in-store offers](/rakuten-in-store-cash-back-how-it-works/). Three catches at these stores: the part paid with Kohl's Cash earns nothing at [Kohl's](/rakuten-kohls-cash-back-how-it-works/), toys and electronics earn nothing at [Target](/rakuten-target-cash-back-how-it-works/), and orders in the CVS app earn nothing at [CVS](/rakuten-cvs-cash-back-how-it-works/).
+"None" means the site showed no cash back at that store. The same schedule says holiday clearance is largely on the shelves. Online cash back needs an order on the store's website; what is bought in the store counts only with one of Rakuten's separate [in-store offers](/rakuten-in-store-cash-back-how-it-works/). The lowest prices are expected in the first week of January, with the least left to choose from. Three catches:
+
+- **[Kohl's](/rakuten-kohls-cash-back-how-it-works/):** the part paid with Kohl's Cash earns nothing, and neither does an order paid with Apple Pay. Kohl's Cash from holiday shopping usually expires January 1.
+- **[Target](/rakuten-target-cash-back-how-it-works/):** only orders that are shipped earn, and only in some categories (clothing, home decor, kitchen, beauty and furniture among them). Toys, electronics, groceries and Drive Up earn nothing.
+- **[CVS](/rakuten-cvs-cash-back-how-it-works/):** orders in its app and the part paid with ExtraBucks earn nothing.
 
 ## How long does a raised rate last?
 
@@ -64,9 +70,9 @@ About as long as the event behind it. This site compares each store's rate with 
 | Morning | Stores that rose | Back at the old rate or lower the next morning |
 |---|---|---|
 | Cyber Monday, November 30 | 77 of 168 | 55 (76 a day later) |
-| Monday, December 7, no event named | 78 of 491 | 67 |
+| "10% Cash Back stores", Monday, December 7 | 78 of 491 | 67 |
 | [Green Monday](/rakuten-green-monday-cash-back-2026/), December 14 | 172 of 490 | 139 |
-| [Triple Cash Back](/rakuten-triple-cash-back-december-2026/), December 19 to 21 | 33 of 488 | 4 (28 by December 22) |
+| [Triple Cash Back](/rakuten-triple-cash-back-december-2026/), first day, December 19 | 33 of 488 | 4 (28 by December 22, the day after it ended) |
 
 {{until:2026-12-26|December 26 is reported as a single day, so an order on December 27 may well earn the old rate again.|}} More: [how long raised rates last](/how-long-do-rakuten-raised-rates-last/).
 
@@ -76,7 +82,7 @@ About as long as the event behind it. This site compares each store's rate with 
 
 ## When is an order after Christmas paid?
 
-{{payday}} Rakuten pays four times a year, once the balance is at least $5; [the payment dates](/rakuten-when-do-you-get-paid/). A return takes the cash back away again: [if you return a gift](/rakuten-cash-back-if-you-return-a-gift/).
+{{payday}} Rakuten pays four times a year, once the balance is at least $5; [the payment dates](/rakuten-when-do-you-get-paid/). For Hotels.com the wait starts after the stay. A return takes the cash back away again: [if you return a gift](/rakuten-cash-back-if-you-return-a-gift/).
 
 ## Who should skip it
 
@@ -86,7 +92,7 @@ About as long as the event behind it. This site compares each store's rate with 
 ## Quick answers
 
 **Is Rakuten having an after Christmas sale in 2026?**
-{{until:2026-12-26|Two other sites report one for Saturday, December 26, 2026: 10% cash back at 14 stores. This site found no page of Rakuten's own about it on {{reported:2026-12-26:read}}.|One was reported for Saturday, December 26, 2026.}} {{reported:2026-12-26:now}}
+{{until:2026-12-26|Upgraded Points reports one for Saturday, December 26, 2026: 10% cash back at 14 stores. Danny the Deal Guru names the same day and rate. This site found no page of Rakuten's own about it on {{reported:2026-12-26:read}}.|One was reported for Saturday, December 26, 2026. {{reported:2026-12-26:now}}}}
 
 **Which stores have 10% cash back on Rakuten on December 26?**
 By the report of Upgraded Points: {{reported:2026-12-26:stores}}. The rate on the store's Rakuten page at the moment of the click decides.
