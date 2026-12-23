@@ -1,4 +1,4 @@
-"""Stale facts, found every publish (owner chat 2026-12-20, Dom: "there's a lot of stale data every day, does this hurt us
+"""Stale facts, found every publish (owner chat 2026-12-20, the owner: "there's a lot of stale data every day, does this hurt us
 ... make sure this is fully automated").
 
 Run by publish.sh after the build; it changes no page and never stops a publish. It reads every hand-written page the way

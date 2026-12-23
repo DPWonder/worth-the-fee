@@ -108,7 +108,7 @@ if "--built" in sys.argv:
     problems += stale
     print(f"{sum(1 for p in pages if store_reading(p['slug']))} built store pages compared with the newest reading, {len(stale)} stale")
 
-# 2026-12-11 (Dom: "yes i approve and execute"): the four pages that took last week's sign-ups stay at their Dec 6 text
+# 2026-12-11 (the owner: "yes i approve and execute"): the four pages that took last week's sign-ups stay at their Dec 6 text
 # (commit 2e9a08c0) through 2026-12-13, so the read of that build is clean. No re-dating, no new lines. Ends by itself on 12-14.
 # A desk that meets this: leave the page alone (git checkout 2e9a08c0 -- content/<slug>.md) and do other work.
 import datetime as _dt, subprocess as _sp
@@ -117,7 +117,7 @@ if _dt.datetime.now() < _dt.datetime(2026, 12, 13, 17, 0):  # ends 5 PM Sunday 1
                "rakuten-sign-up-bonus-december-2026", "cash-back-sign-up-bonuses-compared"):
         _was = _sp.run(["git", "show", f"2e9a08c0:content/{_s}.md"], capture_output=True, text=True, cwd=ROOT).stdout
         if _was and _was != (ROOT / "content" / f"{_s}.md").read_text():
-            problems.append(f"{_s}: FROZEN at its Dec 6 text until 2026-12-14 (Dom's rescue plan); restore with: git checkout 2e9a08c0 -- content/{_s}.md")
+            problems.append(f"{_s}: FROZEN at its Dec 6 text until 2026-12-14 (the owner's rescue plan); restore with: git checkout 2e9a08c0 -- content/{_s}.md")
 
 # Owner 2026-12-14 (outside audit found the cloud workflow still starting a reader that publish.sh had switched off): a reader
 # behind a switch file must be behind it on EVERY path that starts it. SWITCHED = {reader script: its switch file}; every line
@@ -150,6 +150,9 @@ MAILBOXES = {"team"}
 for _f in [*(ROOT / "content").glob("*.md"), *(ROOT / "static").rglob("*.txt"), *(ROOT / "static").rglob("*.html"), *ROOT.glob("*.py"), *ROOT.glob("*.js"), *ROOT.glob("*.html")]:
     for _a in sorted(set(re.findall(r"([\w.+-]+)@(?:itsworththefee\.com|\{DOMAIN\})", _f.read_text(errors="replace"))) - MAILBOXES):
         problems.append(f"{_f.relative_to(ROOT)}: prints {_a}@, an address nobody has shown to take mail (MAILBOXES in check.py)")
+# Owner chat 2026-12-22: our own numbers, the owner's name and the like never go into this public project (public_words.py; docs/ is looked at after the build, all_ran.py).
+import public_words
+problems += public_words.find("source")
 # Owner 2026-12-22: three rows of the public bonus file held a Capital One Shopping invitation address, while /data/ says the files hold no referral link.
 for _f in sorted((ROOT / "research").glob("*.csv")):
     _n = len(re.findall(r"https?://[a-z0-9.-]+/(?:r|invite|ref|refer)/[A-Za-z0-9-]{8,}|referralCode=\w", _f.read_text(errors="replace")))

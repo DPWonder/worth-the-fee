@@ -1,44 +1,32 @@
 # Worth the Fee
 
-The site https://itsworththefee.com: cash back rates, sign-up bonuses and card fees, each with its source and the day it was read.
+The site https://itsworththefee.com: cash back rates, sign-up bonuses and card fees, each with its source and the day it was read. Small and independent; not affiliated with Rakuten, BeFrugal, Capital One, American Express or Chase. Most pages have referral links that pay us, and each of them says so. The data files below hold none.
 
-## Open data: daily cash back rates (CC BY 4.0)
+## Open data (CC BY 4.0)
 
-Headline cash back rates read each morning on each site's own store pages, free to reuse with the credit "Source: Worth the Fee (itsworththefee.com)". No referral links in the files. Updated daily; the files below are always the newest.
+Free to reuse with the credit "Source: Worth the Fee (itsworththefee.com)".
 
-| File | What | Since |
-|---|---|---|
-| [`docs/data/rakuten-rates.csv`](docs/data/rakuten-rates.csv) | Rakuten rate per store per day (`date,store,rate`) | 2026-11-24 |
-| [`docs/data/befrugal-rates.csv`](docs/data/befrugal-rates.csv) | BeFrugal rate per store per day | 2026-12-01 |
-| [`docs/data/capital-one-shopping-rates.csv`](docs/data/capital-one-shopping-rates.csv) | Capital One Shopping rate per store per day | 2026-12-02 |
-| [`docs/data/which-cash-back-site-pays-most-today.csv`](docs/data/which-cash-back-site-pays-most-today.csv) ([JSON](docs/data/which-cash-back-site-pays-most-today.json)) | 100 stores read on all three the same day, and which pays most | daily |
-| [`docs/data/rakuten-events.csv`](docs/data/rakuten-events.csv) | Rakuten sale events: headline, stores stated, end date | 2026-12-01 |
+| File | What it holds | Since | Read |
+|---|---|---|---|
+| [`docs/data/rakuten-rates.csv`](docs/data/rakuten-rates.csv) | Rakuten's headline rate per store and day (`date,store,rate`) | 2026-11-24, about 500 stores since 2026-12-03 | every morning |
+| [`docs/data/befrugal-rates.csv`](docs/data/befrugal-rates.csv) | BeFrugal's headline rate per store and day | 2026-12-01 | every morning |
+| [`docs/data/capital-one-shopping-rates.csv`](docs/data/capital-one-shopping-rates.csv) | Capital One Shopping's headline rate per store and day | 2026-12-02 | by hand, now and then; the last day in the file is the newest |
+| [`docs/data/which-cash-back-site-pays-most-today.csv`](docs/data/which-cash-back-site-pays-most-today.csv) ([JSON](docs/data/which-cash-back-site-pays-most-today.json)) | 100 stores side by side, and which site showed the highest rate | | rebuilt every morning; a site that was not read that day is marked in the row |
+| [`docs/data/program-offers.csv`](docs/data/program-offers.csv) | Sign-up and referral bonuses as each program's own public page states them | 2026-12-01 | every morning; Capital One Shopping's by hand |
+| [`docs/data/rakuten-events.csv`](docs/data/rakuten-events.csv) | The headline on Rakuten's promotions page, stores stated, end date | 2026-12-01 | every morning |
+| [`docs/data/card-offers.csv`](docs/data/card-offers.csv) | Chase Sapphire welcome offers | 2026-12-01 | every morning |
 
-Read on the site: [which cash back site pays most at each store today](https://itsworththefee.com/which-cash-back-site-pays-most-today/), [Rakuten rate history](https://itsworththefee.com/rakuten-rate-history/). Rates are as shown on each site that morning; "Up to" rates are kept as written. Capital One Shopping pays Shopping Rewards, not cash.
+- Rates are the headline rates a visitor who is not signed in sees at that hour. "Up to" is kept as written. A member's own rate can differ.
+- Rakuten and BeFrugal pay cash; Capital One Shopping pays rewards that turn into gift cards.
+- A store that is missing on a day was not on the list yet, or could not be read that day. "Highest" means highest since the first reading.
+- The Rakuten file alone, for people who want just that: [DPWonder/rakuten-cash-back-rates](https://github.com/DPWonder/rakuten-cash-back-rates).
 
-- Build: `python3 -m venv .venv && .venv/bin/pip install markdown && .venv/bin/python build.py` (writes `docs/`, served by GitHub Pages).
-- Pages: `content/*.md` (frontmatter: title, slug, description, cta, checked). Referral links: `links.json` (a link's optional `top` line is shown beside the first button on each page; when an offer check changes `offer`, re-check and re-date `top` too).
-- Unpublished drafts: `drafts/`. Fact sheets behind the pages: `research/`.
-- Visit counting: `analytics.html` (Google Analytics 4). Events: `referral_click` (button on a page), `referral_redirect` (the /go/ page).
-- After adding pages: build, push, then ping IndexNow with the list in `urls.txt`.
+The same readings as pages: [which cash back site pays most today](https://itsworththefee.com/which-cash-back-site-pays-most-today/), [Rakuten's rate history](https://itsworththefee.com/rakuten-rate-history/), [all data files](https://itsworththefee.com/data/).
 
-Rules the referral programs set:
-- Chase: fewer than 10 applications a month through the link, or Chase may pay nothing that month.
-- Rakuten: link only on pages we own; no paid ads to it; nothing disparaging about Rakuten.
-- Airbnb: referral links must not be published on commercial websites. Keep it off this site.
-- Amex: sharing by email must use Amex's own "Refer by Email" form.
-- Amex, public posting (read 2026-12-09): the US terms sit behind the cardmember login and were not read. Amex's UK terms forbid promoting the referral offer "to the public at large", naming blogs, search engines and sponsored ads ([UK terms](https://www.americanexpress.com/uk/legal/refer-a-friend/terms-and-conditions.html)); [NerdWallet](https://www.nerdwallet.com/article/credit-cards/american-express-refer-a-friend) describes the US program as sharing through Amex's own tools; [The Points Guy](https://thepointsguy.com/credit-cards/refer-friends-american-express-cards/) and [Finder](https://www.finder.com.au/credit-cards/american-express-credit-cards/your-guide-to-the-american-express-referral-program) say public sharing may break the terms. Until the US terms are read in the account, Amex is not listed in llms.txt's "Referral links" block and gets no new public placements; existing pages stay as they are.
+## A mistake? A question?
 
-## Add a referral link
+team@itsworththefee.com. How a fact gets onto a page, and how it is corrected: [how we check facts](https://itsworththefee.com/how-we-check-facts/).
 
-1. `.venv/bin/python add_link.py` and answer five questions (key, name, link, what the reader gets, what you get).
-2. To show it at the end of pages, add its key to the `cta:` line of those pages in `content/`.
-3. `./publish.sh "Add <name> link"` checks every page, rebuilds, publishes and notifies search engines.
+## How it is built
 
-The link appears on `/offers/` and "How we earn" without step 2. Read the program's terms first: some (Airbnb) do not allow links on public websites.
-
-## Program rules found 2026-11-24
-
-- **TopCashback** (referral terms, section 7): a link on our own website needs a cookie notice, a Cookies page and a Privacy page (all in place: `analytics.html`, `/cookies/`, `/privacy/`); say we are in the Refer a Friend program and get a reward; no paid ads; never show the link beside any other TopCashback new-member incentive. Its general terms cap bonuses "earned through commercial means" at $5 per referral without written consent, so expect $5, not the advertised amount.
-- **Chase checking refer-a-friend: back on the site 2026-12-03** on the owner's yes, after Chase's offer page stopped greeting visitors with the referrer's name. If a name ever shows on it again, move the entry back to `links.paused.json` the same day. ($50 per account opened, up to $500 a year.)
-- **Ibotta: NOT on the site.** Its Terms of Use (section 6 and the conduct rules) bar publishing a referral code on a public website and any commercial use of the referral program; breach can close the account. Dom's code is for people he knows only.
+`python3 -m venv .venv && .venv/bin/pip install markdown && .venv/bin/python build.py` writes the site into `docs/`, which GitHub Pages serves. Pages: `content/*.md`. Readings: `research/*.csv`. `check.py`, `two_answers.py`, `guard.py` and `all_ran.py` have to pass before anything is published.

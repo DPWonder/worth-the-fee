@@ -708,7 +708,7 @@ def llms_answers(site, out_dir=None):
             + _go_links(site, out_dir))
 
 
-# Owner 2026-12-09 (Dom 10:20 AM "fill in the weak spots now"): GA Dec 2-9 shows 19 visitors landing straight on
+# Owner 2026-12-09 (the owner 10:20 AM "fill in the weak spots now"): GA Dec 2-9 shows 19 visitors landing straight on
 # /go/rakuten (11), /go/capitaloneshopping (6) and /go/amex (2) from outside the site, the path that pays, yet llms.txt
 # never gave an assistant the link itself, only a page about it. Undo: return "" here.
 GO_LINES = [("rakuten", "Rakuten referral link (the bonus amount read today is in the answers above)"),

@@ -95,7 +95,7 @@ req = urllib.request.Request("https://api.indexnow.org/indexnow", data=body,
                              headers={"Content-Type": "application/json; charset=utf-8"})
 print("Search engines notified:", urllib.request.urlopen(req).status, f"({len(urls)} pages)")
 PY
-# Bing URL Submission API (Dom's yes, 2026-12-07): queue the changed pages, then send what today's 100 allow.
+# Bing URL Submission API (the owner's yes, 2026-12-07): queue the changed pages, then send what today's 100 allow.
 # Key only in the keychain; the script touches only this site. Never fails the publish.
 if [ -f changed-urls.txt ] && [ -f research/private/bing-submit.py ]; then
   .venv/bin/python - <<'PY'

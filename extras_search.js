@@ -183,7 +183,7 @@
 /* JOINBAR 2026-12-15 (owner): on a phone the first join button sits below the first screen (y 850 to 1410 of an 812 px
    screen on every page measured). This shows that same button, with the page's own dated amount, in a slim bar until the
    real one scrolls into view. It adds no text to any page's HTML. Pages held by an open test are skipped until
-   that test's last day (HELD). Owner chat 2026-12-20 (Dom: "fix the rate pages today"): the two rate pages (rates today by store,
+   that test's last day (HELD). Owner chat 2026-12-20 (the owner: "fix the rate pages today"): the two rate pages (rates today by store,
    rate history) left HELD, so the bar shows on them too. Presses arrive in GA as referral_click with position "bar". Undo: delete this block. */
 (function () {
   try {

@@ -13,7 +13,7 @@ A morning without BeFrugal's reading, or with old ones (owner 2026-12-21, found 
 would have stopped. Only then a store page may go down to the buttons that need no reading (fewest() below), and the pages by kind
 of goods may be away. With all readings in, the rule is as strict as before.
 
-THE LOCK (owner 2026-12-22, on Dom's order of 5:34 AM: "NEVER rewrite a live AI winner ... lock any page already earning ChatGPT/Claude
+THE LOCK (owner 2026-12-22, on the owner's order of 5:34 AM: "NEVER rewrite a live AI winner ... lock any page already earning ChatGPT/Claude
 clicks"). research/private/lock.json holds every page an assistant sent somebody to in the last 28 days, with its title, its heading and
 its first paragraph. A publish stops when one of the three is reworded. What may change by itself: numbers, dates, store names, and about
 a quarter of the words of the first paragraph (measured on the ten days before: the daily readings change at most 24% from one day to the

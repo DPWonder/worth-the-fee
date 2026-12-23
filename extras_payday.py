@@ -10,7 +10,7 @@ build.py's article loop calls block() for SLUGS only, in front of "The honest su
 GA event 'payday_calc'. Whether Rakuten pays a referral bonus ahead of the quarterly dates is not confirmed, and the block says so.
 Owner 2026-12-22: in the first weeks of a quarter Rakuten's help page and its blog do not agree on the payment; then the later date stands first,
 as in build.py's payday_tokens.
-Owner 2026-12-22 (Dom, 5:34 AM: "force the click ... calculators, tools"): the page whose title asks "When is the Rakuten bonus paid if you join in ...?"
+Owner 2026-12-22 (the owner, 5:34 AM: "force the click ... calculators, tools"): the page whose title asks "When is the Rakuten bonus paid if you join in ...?"
 did not have it. And the last day to buy is counted as everywhere else on the site: the day of joining is day 1 of the 90, so 89 days are added, not 90
 (the line under the button said March 21 and this block March 22 on the same page).
 Undo: SLUGS = {}."""

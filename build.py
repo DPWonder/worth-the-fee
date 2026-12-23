@@ -270,7 +270,7 @@ _BF = {}
 
 
 def bf_tokens(text, where=""):
-    """Owner chat 2026-12-21 (Dom: "find out why chatgpt is sending less traffic and fix it today"): /befrugal-vs-rakuten/
+    """Owner chat 2026-12-21 (the owner: "find out why chatgpt is sending less traffic and fix it today"): /befrugal-vs-rakuten/
     still said "a tie by count" from its December 14 reading while the morning's count was BeFrugal 224, Rakuten 48, and
     ChatGPT had stopped naming it. A page writes these and every build fills them from the same count that
     /rakuten-vs-befrugal-rates-today/ states (extras_befrugal.facts), so the count cannot go stale:
@@ -754,6 +754,12 @@ def payday_tokens(text):
         f" if the store confirms it in 3 weeks, and by {long(late)} if it takes 14." if soon != late else ", whether the store confirms it in 3 weeks or in 14."))
 
 
+def served(text):
+    """A script or a style file as a visitor's browser gets it: the same code without our notes (owner chat 2026-12-22: find.js
+    carried our working notes to every visitor). Only /* ... */ is taken out; none of our files has these signs inside a string."""
+    return re.sub(r"\n(?:[ \t]*\n)+", "\n", re.sub(r"[ \t]*/\*.*?\*/", "", text, flags=re.S)).lstrip("\n")
+
+
 def until_tokens(text, where=""):
     """{{until:2026-12-28|<words up to the end of that day>|<words from the next day on>}}: a sentence about a last day changes by itself with the first
     build after it (owner chat 2026-12-22: the FSA page gives Walgreens' last day, and nobody should have to retype it on December 29). The calendar
@@ -814,7 +820,7 @@ def chase_tokens(text, where=""):
 
 
 def live_tokens(text, where=""):
-    """Owner chat 2026-12-20 (Dom: "there's a lot of stale data every day ... make sure this is fully automated"): a title,
+    """Owner chat 2026-12-20 (the owner: "there's a lot of stale data every day ... make sure this is fully automated"): a title,
     description or sentence that states a store's Rakuten rate writes {{rate:Store}} in place of the number, and
     {{rates_read}} in place of the day, and every build fills them from the newest reading. A rate written this way
     cannot go stale. A store name that is not in the readings stops the build, so a typo is seen the same day."""
@@ -885,7 +891,7 @@ LIVE_MAX = 8
 
 
 def multi_today(pg):
-    """Owner chat 2026-12-20 (Dom: "there's a lot of stale data every day, does this hurt us ... make sure this is fully
+    """Owner chat 2026-12-20 (the owner: "there's a lot of stale data every day, does this hurt us ... make sure this is fully
     automated"). On 12-20, 169 of 333 hand-written pages were last checked more than two weeks before, and 23 stated a rate
     in their title or description that the morning's reading no longer showed; three a day were being re-dated by hand.
     This is the same thing store pages already do (store_today), for a page about several stores: when the page is older
@@ -1615,12 +1621,12 @@ def home_rates_html():
             f'{category_links_html()}{mini_cta(["rakuten"])}</div></section>')
 
 
-# 2026-12-11 (Dom: "Keep and fix today"): the Dec 7 box came in the week the home page's time on page fell 34 s -> 2 s and
+# 2026-12-11 (the owner: "Keep and fix today"): the Dec 7 box came in the week the home page's time on page fell 34 s -> 2 s and
 # presses stopped (Dec 8-10 vs Dec 1-7). Off, so the first screen is the one that had the presses. Undo: HERO_ON = True.
 HERO_ON = False
 HERO_BONUS_SLUGS = ("rakuten-referral-link-december-2026", "capital-one-shopping-referral-link-december-2026",
                     "amex-platinum-referral-link-december-2026")
-# Rate alerts (Dom, 2026-12-10: "Build alerts"). The team@ Apps Script web app's /exec URL; empty hides every alert box.
+# Rate alerts (the owner, 2026-12-10: "Build alerts"). The team@ Apps Script web app's /exec URL; empty hides every alert box.
 # Undo: ALERTS_URL = "".
 ALERTS_URL = "https://script.google.com/macros/s/AKfycbyvrpX4txho9xT07ZhlpY-zg20zrr7i3mIEUOslsIG6bWc41MC9Q1xxxtiVq09Cp-RG/exec"
 
@@ -1650,7 +1656,7 @@ def hero_bonus_html(pages):
     twice, then one line naming the stores that are at the highest Rakuten rate we have read, from this morning's reading.
     Why: home took the most landings and kept readers 0 to 6 seconds with no press; its first screen spoke about travel cards."""
     by = {p["slug"]: p for p in pages}
-    # 2026-12-10 (Dom: "how do we increase the presses"): the first screen linked only to our own pages, two clicks from a
+    # 2026-12-10 (the owner: "how do we increase the presses"): the first screen linked only to our own pages, two clicks from a
     # press; Rakuten and Capital One Shopping now carry their button on the same line. Amex left out (README: its terms).
     # Read: home presses (data-pos="hero") Dec 10-16 against 0 such presses before. Undo: HERO_GO = {}.
     go = lambda sl: (f' <a class="btn small" rel="sponsored nofollow" data-go="{HERO_GO[sl]}" data-pos="hero" href="{BASE}go/{HERO_GO[sl]}/">'
@@ -2910,7 +2916,7 @@ def join_line():
             f'{esc(LINKS["rakuten"]["button"])}</a></p>')
 
 
-# 2026-12-11 (Dom: "yes i approve and execute"): back to the Dec 6 build on the pages people land on. Referral-link page
+# 2026-12-11 (the owner: "yes i approve and execute"): back to the Dec 6 build on the pages people land on. Referral-link page
 # arrivals went 13 (Dec 1-7) -> 0 (Dec 8-10) and presses 42 -> 4. Turned off the Dec 8 pending-to-paid checklist and the Dec 8
 # widening of the quick join line to Amex/Chase. Undo: QUALIFY_ON = True; QUICK_WIDE_ON = True.
 QUALIFY_ON = False
@@ -2975,7 +2981,7 @@ def quick_join():
     said = {"capitaloneshopping": (_bonus("capitaloneshopping", r"\$(\d+) in rewards"), "Capital One Shopping: ${a} in rewards" + (f" after ${_cos_ask} of purchases" if _cos_ask else "")
                                    + f" for a new user who joins through a link ({_cos_steps}{{more}})"),
             "rakuten": (_bonus("rakuten", r"\$(\d+) bonus after you join"), "Rakuten: ${a} after " + _ASKS + " of qualifying purchases for a new member who joins through a link" + _rk_end()),
-            # Owner 2026-12-08 (Dom 11:31 AM): the card and bank links had no quick line; Amex pays this site most per press.
+            # Owner 2026-12-08 (the owner 11:31 AM): the card and bank links had no quick line; Amex pays this site most per press.
             "amex": (_bonus("amex", r'"as high as ([\d,]+)"'), "Amex: its referral page shows a welcome offer as high as {a} Membership Rewards points, and yours before you apply (it may be lower)"),
             "chase": (_bonus("chase", r"showed ([\d,]+) bonus points on Sapphire Preferred"), "Chase Sapphire Preferred: {a} bonus points after $5,000 of purchases in the first 3 months on its referral page"),
             "chasechecking": (_bonus("chasechecking", r"bonuses of \$(\d+) on Chase Secure Banking"), "Chase checking: new-customer bonuses from ${a}, each after its own qualifying steps")}
@@ -3015,7 +3021,7 @@ def quick_join():
     return n
 
 
-# Dom 2026-12-22, 5:17 AM: "add a clear qualifying-purchase tip directly under Rakuten buttons so the 46% unspent sign-ups actually settle": 15 of the 33 people on
+# The owner 2026-12-22, 5:17 AM: "add a clear qualifying-purchase tip directly under Rakuten buttons so the 46% unspent sign-ups actually settle": 15 of the 33 people on
 # the list had joined and never bought. Every clause stands in Rakuten's own pages, read that morning: the referral program terms (section 2), the offer's terms on
 # rakuten.com/referral and its help page on missing cash back. No amount is typed here: they follow the newest reading, and without one there is no tip.
 # A page whose test is still being read gets it by itself the day after its read day (move the day here when a test is extended). Undo: TIP_ON = False.
@@ -3336,7 +3342,7 @@ def first_order_at_store():
 
 
 def _rk_end():
-    """2026-12-11 (Dom: "Keep and fix today"): the quick line says the last day to join on the $50 offer, from Rakuten's terms
+    """2026-12-11 (the owner: "Keep and fix today"): the quick line says the last day to join on the $50 offer, from Rakuten's terms
     as links.json's dated offer line gives it; nothing is said if the line has no date. Read: /go/rakuten views Dec 11-17."""
     m = re.search(r"give (\w+ \d+), (\d{4}) as the last day to join", LINKS.get("rakuten", {}).get("offer", ""))
     return f" (Rakuten's terms give {m.group(1)} as the last day to join on it)" if m else ""
@@ -3729,7 +3735,7 @@ def card_offer_page():
     last = max(r["date"] for r in rows)
     first = min(r["date"] for r in rows)
     now = {(r["card"], r["source"]): r for r in rows if r["date"] == last}
-    # Owner 2026-12-16 (Dom: no automated job opens a referral destination): the referral page is no longer read daily.
+    # Owner 2026-12-16 (the owner: no automated job opens a referral destination): the referral page is no longer read daily.
     # Where the newest day has no referral row, the newest earlier reading stands in, said with its own date.
     for _r in sorted((x for x in rows if x["source"] == "referral" and x["points"]), key=lambda x: x["date"]):
         if (_r["card"], "referral") not in now or now[(_r["card"], "referral")]["date"] != last:
@@ -3770,7 +3776,7 @@ def card_offer_page():
     by = {(r["date"], r["card"], r["source"]): r["points"] for r in rows}
     hist = "".join(f"<tr><td>{long(d)}</td>" + "".join(f"<td>{esc(by.get((d, c, s), 'not read'))}</td>" for c in cards for s in ("public", "referral")) + "</tr>" for d in days[:60])
     # Owner 2026-12-17: a figure changed only when two actual readings of the same page differ. Since Dec 17 the referral
-    # page is no longer read (Dom, 12-16), and a day with no reading had counted as a change.
+    # page is no longer read (the owner, 12-16), and a day with no reading had counted as a change.
     changed = []
     for c in cards:
         for s in ("public", "referral"):
@@ -3822,10 +3828,10 @@ def card_offer_page():
 
 
 # Generated store pages only: Google was asked not to index them (E015, E022, Traffic Rounds 1-2).
-# Dom, 2026-12-07 11:15 AM: "unhide the store pages from Google now, don't wait". Every store page is open to Google again,
+# The owner, 2026-12-07 11:15 AM: "unhide the store pages from Google now, don't wait". Every store page is open to Google again,
 # so Gemini and AI Overviews can use them as ChatGPT, Claude, Perplexity and Copilot already do. Set it back to the meta tag to close them.
 GOOGLE_NOINDEX = '<meta name="googlebot" content="noindex">'
-# Dom, 2026-12-08 12:05 PM ("yes you need to execute now"): Google indexes 26 of 590 pages and held back 143 it read, with
+# The owner, 2026-12-08 12:05 PM ("yes you need to execute now"): Google indexes 26 of 590 pages and held back 143 it read, with
 # about 300 near-copy generated pages diluting the site. Generated store pages (Rakuten store, which-site-pays-most-at, BeFrugal)
 # that no one reached in GA are closed to Google again; pages with a visit, protected pages and hand-written pages stay open.
 # Bing, ChatGPT, Claude and Perplexity still read every page. To reopen: set this back to ''.
@@ -3833,7 +3839,7 @@ GOOGLE_NOINDEX = '<meta name="googlebot" content="noindex">'
 
 # E022 (2026-12-04): 25 generated store pages with no landing in GA over Nov 6 - Dec 3 and open to Google. Google is asked
 # not to index them, as E015 did, so its crawl goes to the pages people land on; Bing and the AI readers keep them. Read 12-18.
-# Outside review, Traffic Rounds 1-2 (2026-12-06; owner did it the same evening on Dom's "do now"): Google indexes 26 of ~580
+# Outside review, Traffic Rounds 1-2 (2026-12-06; owner did it the same evening on the owner's "do now"): Google indexes 26 of ~580
 # pages. The sitemap lists only pages people reached (research/google-keep.txt, from GA), hubs and trust pages, protected pages,
 # referral and sign-up-bonus pages, and pages added in the last 7 days; a generated store page nobody reached is closed to Google.
 def _keep_list():
@@ -3850,7 +3856,7 @@ PROTECTED_SLUGS = _Protected()
 def google_keep(slug):
     s = slug.strip("/")
     return GOOGLE_KEEP is None or s in GOOGLE_KEEP or s in PROTECTED_SLUGS
-# Owner 2026-12-21 (Dom's order for every project, passed on by the operator: prune thin pages Google does not index): every page with
+# Owner 2026-12-21 (the owner's order for every project, passed on by the operator: prune thin pages Google does not index): every page with
 # "referral" or "sign-up-bonus" in its address was let off the 28-day test below, so these near-copies stayed open to Google. Nobody
 # opened them from Nov 23 to Dec 20 (Google Analytics, any view), no assistant named them in our readings, and Google showed each under
 # 10 times. Closed to Google only: Bing, ChatGPT and the others still read them, and no page is deleted. One main page per program stays
@@ -4299,7 +4305,7 @@ def sale_today_page():
 
 
 def lookup_pitch_js():
-    """Owner chat 2026-12-20 (Dom: "fix the rate pages today, don't wait for tomorrow"): the two rate pages had 36 landings
+    """Owner chat 2026-12-20 (the owner: "fix the rate pages today, don't wait for tomorrow"): the two rate pages had 36 landings
     and 0 Rakuten presses in Dec 14-20, and the look-up answer named a rate and stopped. This is the JavaScript of
     pitch(n, r): one sentence for the store the reader just looked up. A store that showed no cash back gets the plain
     fact that an order there does not count; any other store gets the new-member offer tied to that purchase and the
@@ -4320,7 +4326,7 @@ def lookup_pitch_js():
 
 
 def rt_lookup_html(day):
-    """Owner chat 2026-12-20 (Dom: "fix the rate pages today"): /rakuten-cash-back-rates-today-by-store/ had 17 landings in
+    """Owner chat 2026-12-20 (the owner: "fix the rate pages today"): /rakuten-cash-back-rates-today-by-store/ had 17 landings in
     Dec 14-20, 6 seconds each and 0 presses. A reader comes for one store, and the table is sorted by rate, so Nike at 2%
     sits several hundred rows down. This box, under the short answer and the join button (neither moved), finds one store
     in the table on the page itself (no extra data), says its rate in today's reading and what it was before, links the
@@ -4588,7 +4594,7 @@ LLMS_CORE = [  # owner 2026-12-21: cut from 36 to 20. Kept: joining a program we
              "how-does-rakuten-work-step-by-step", "rakuten-gift-cards-cash-back", "rakuten-stack-with-credit-card-rewards"]
 
 
-# Owner 2026-12-21 (Dom's order for every project: "keep AI summary files tight and accurate"): llms.txt had grown to 28 KB and 107 lines,
+# Owner 2026-12-21 (the owner's order for every project: "keep AI summary files tight and accurate"): llms.txt had grown to 28 KB and 107 lines,
 # half of them a line per kind of store or per page nobody opened. It keeps the direct answers, the referral links, the live pages people
 # and assistants use and the main guides; every other line moves to the page index at the top of llms-full.txt, so nothing is lost.
 # Undo: LLMS_TIGHT = False.
@@ -5041,7 +5047,7 @@ def build():
     if OUT.exists():
         shutil.rmtree(OUT)
     OUT.mkdir()
-    shutil.copy(ROOT / "style.css", OUT / "style.css")
+    write("style.css", served((ROOT / "style.css").read_text()))
     (OUT / ".nojekyll").write_text("")
     (OUT / "CNAME").write_text(DOMAIN + "\n")
     (OUT / "favicon.svg").write_text(FAVICON)
@@ -5081,7 +5087,7 @@ def build():
         body_html = body_html.replace("<table>", '<div class="tablewrap"><table>').replace("</table>", "</table></div>")
         body_html = re.sub(r'<a href="(https?://[^"]+)"', r'<a rel="noopener" target="_blank" href="\1"', body_html)
         if pg["slug"] == "rakuten-cash-back-rates-today-by-store" and "<table>" in body_html:
-            # Owner chat 2026-12-20 (Dom: "fix the rate pages today"): look up one store in the 502-row table. Undo: rt_lookup_html returns "".
+            # Owner chat 2026-12-20 (the owner: "fix the rate pages today"): look up one store in the 502-row table. Undo: rt_lookup_html returns "".
             _look = rt_lookup_html(date.fromisoformat(str(pg["checked"])).strftime("%B %-d, %Y"))
             if _look:
                 body_html = _look + body_html.replace("<table>", '<table id="rt-all">', 1)
@@ -5596,9 +5602,9 @@ b.addEventListener('click',function(){{try{{localStorage.setItem('wtf_noga','1')
             return False
         return (google_keep(s) or s in _hubs or s in _new7
                 or re.search(r"referral|vs-public|vs-signing-up|sign-up-bonus|welcome-offer", s) is not None)
-    # Dom 12-07 ("unhide the store pages from Google now"): every open page is listed again, so Google and IndexNow learn of them today.
-    # Dom 12-08 12:05 PM: trimmed again, with the Google-only noindex above.
-    # Dom 2026-12-10 ("Yes, do it"): Google has shown the site 0-2 times a day since 11-29 and indexes 26 pages. Every open
+    # The owner 12-07 ("unhide the store pages from Google now"): every open page is listed again, so Google and IndexNow learn of them today.
+    # The owner 12-08 12:05 PM: trimmed again, with the Google-only noindex above.
+    # The owner 2026-12-10 ("Yes, do it"): Google has shown the site 0-2 times a day since 11-29 and indexes 26 pages. Every open
     # page that fails the same test as the sitemap (no GA visit in 28 days, not a hub, not protected, not a referral or bonus
     # page, not new this week) is closed to Google too, hand-written card and store pages included, so Google judges the
     # site by the pages people use. Bing and the AI readers still read every page. Undo: CLOSE_UNREACHED = False. Read 12-24.
@@ -5681,7 +5687,7 @@ b.addEventListener('click',function(){{try{{localStorage.setItem('wtf_noga','1')
              f"- [Current referral offers]({SITE}offers/): every referral link on the site, with what you get and what we get.\n"
              + "".join(f'- [{p["title"]}]({SITE}{p["slug"]}/): {p["description"]}\n' for p in core)
              + f"- [How we check facts]({SITE}how-we-check-facts/)\n- [How we earn]({SITE}disclosure/)\n- [About]({SITE}about/)\n\n")
-    # Owner 2026-12-08 (D2, Dom 11:22 AM): llms.txt stays at or under 30 KB so the answers and the main guides are what an
+    # Owner 2026-12-08 (D2, the owner 11:22 AM): llms.txt stays at or under 30 KB so the answers and the main guides are what an
     # assistant reads; the one-line catalog of every other page moves to the top of llms-full.txt ("## Page index").
     listed = {p["slug"] for p in core} | {RATES_TODAY[:-1]}
     catalog = ""

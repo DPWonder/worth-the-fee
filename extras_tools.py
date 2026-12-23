@@ -364,5 +364,5 @@ def write_pages(build=None):
     """For build(): everything this module adds to the built site. Call it after the hand-written pages and the generated
     store pages are written. Returns (store pages given a calculator, dates in the calendar file)."""
     b = build or _b()
-    b.write(JS_OUT, JS_FILE.read_text())
+    b.write(JS_OUT, b.served(JS_FILE.read_text()))
     return _calculators(b), _calendar(b)

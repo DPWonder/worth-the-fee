@@ -28,7 +28,7 @@ TERMS_RAW = ROOT / "research" / "private" / "terms-raw"
 
 
 def _keep_terms(name, page):
-    """Owner chat 2026-12-20 (Dom: "make sure this is fully automated to compound traffic"): the store page this reader
+    """Owner chat 2026-12-20 (the owner: "make sure this is fully automated to compound traffic"): the store page this reader
     already opens each morning carries the store's Terms & Exclusions in its page data. Keep that text, privately, with the
     day it was read, so the morning run can restate three stores a day in this site's own words (research/private/
     store-terms-queue.csv -> release_terms.py -> a new store page) without one more request to Rakuten. The text is raw
@@ -390,7 +390,7 @@ def read(argv):
 
     # New-member line near the top (owner review 2026-12-09): this page is read longest (2 min, 21 people Dec 2-8) but
     # showed the referral offer only at the bottom of a 500-row table. The wording is links.json's dated "top" line.
-    # Off 2026-12-11 (Dom: "Keep and fix today"): came in with the Dec 8-10 drop (time on this page 70 s -> 7 s). Undo: NEW_MEMBER_ON = True.
+    # Off 2026-12-11 (the owner: "Keep and fix today"): came in with the Dec 8-10 drop (time on this page 70 s -> 7 s). Undo: NEW_MEMBER_ON = True.
     NEW_MEMBER_ON = False
     try:
         if not NEW_MEMBER_ON:

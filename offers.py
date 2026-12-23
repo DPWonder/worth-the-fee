@@ -61,7 +61,7 @@ def read():
         o = first_offer(text(url))
         if o:
             rows.append([today, card, "public", *o])
-    # 2026-12-16 (Dom): no automated job opens a referral destination, so the Chase referral page is no longer read here.
+    # 2026-12-16 (the owner): no automated job opens a referral destination, so the Chase referral page is no longer read here.
     # Its last reading (2026-12-16) stays in research/card-offers.csv under its own date; build.py says when it was read.
     return rows
 

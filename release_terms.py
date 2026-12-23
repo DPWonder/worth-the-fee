@@ -1,4 +1,4 @@
-"""Releases store pages by themselves, a few a day (owner chat 2026-12-20, Dom: "make sure this is fully automated to
+"""Releases store pages by themselves, a few a day (owner chat 2026-12-20, the owner: "make sure this is fully automated to
 compound traffic").
 
 A store gets a page here once Rakuten's own exclusions for it have been read and restated in this site's words

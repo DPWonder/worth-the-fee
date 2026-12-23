@@ -83,7 +83,7 @@ def _watchable():
 
 def _js_tag():
     if "tag" not in _cache:
-        v = hashlib.sha1(JS_FILE.read_bytes()).hexdigest()[:8] if JS_FILE.exists() else "0"
+        v = hashlib.sha1(_b().served(JS_FILE.read_text()).encode()).hexdigest()[:8] if JS_FILE.exists() else "0"
         _cache["tag"] = f'<script defer src="{_b().BASE}find.js?v={v}"></script>'
     return _cache["tag"]
 
@@ -176,6 +176,6 @@ def write_pages(build=None):
     rows, newest = stores()
     read = date.fromisoformat(newest).strftime("%B %-d, %Y") if newest else ""
     b.write("data/search.json", json.dumps({"day": newest, "read": read, "stores": rows}, ensure_ascii=False, separators=(",", ":")) + "\n")
-    b.write("find.js", JS_FILE.read_text())
+    b.write("find.js", b.served(JS_FILE.read_text()))
     _my_page(b)
     _home_box(b)

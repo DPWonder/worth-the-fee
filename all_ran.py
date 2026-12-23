@@ -7,7 +7,8 @@ This is the last step before the commit. It compares what was built with what th
      forward at the old address, so nothing is missing (this rule would have stopped the one that vanished on December 21);
   2. a page of content/ was not built;
   3. a built page is cut off (it does not end with </html>) or is empty;
-  4. the lists guard.py reads (protected pages, locked openings) lost more than a tenth since the last run (private lists, on the Mac only).
+  4. the lists guard.py reads (protected pages, locked openings) lost more than a tenth since the last run (private lists, on the Mac only);
+  5. a finished page or file holds our own numbers or a word that is not for the public (public_words.py).
 
 It says, without stopping, when the newest reading holds fewer than nine tenths of the stores of the reading before.
 
@@ -21,6 +22,8 @@ import subprocess
 import sys
 from collections import Counter
 from pathlib import Path
+
+import public_words
 
 ROOT = Path(__file__).resolve().parent
 DOCS, PRIVATE = ROOT / "docs", ROOT / "research" / "private"
@@ -63,8 +66,9 @@ def main():
             bad.append(f"cut off or empty: /{p[:-len('index.html')]} ({len(t)} bytes)")
     n, old = lists(), json.loads(NOTE.read_text()) if NOTE.exists() else {}
     bad += [f"the list {k}.json holds {n.get(k, 0)} pages, {old[k]} at the last publish" for k in old if n.get(k, 0) < 0.9 * old[k]]
+    bad += public_words.find("docs")
     if bad:
-        print(f"NOT ALL OF IT RAN: {len(bad)} thing(s) missing; nothing published.")
+        print(f"NOT ALL OF IT RAN, or something is not for the public: {len(bad)} thing(s); nothing published.")
         print("\n".join(" - " + b for b in bad[:20]) + (f"\n   and {len(bad) - 20} more" if len(bad) > 20 else ""))
         sys.exit(1)
     if "--note" in sys.argv and n:

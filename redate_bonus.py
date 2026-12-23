@@ -77,7 +77,7 @@ PAGES = [
     ]),
     # owner 2026-12-21: both Sapphire referral pages carried their December 2 reading for 19 days while Chase's public page was
     # read every morning (research/card-offers.csv). Only the public page's date moves here; the referral page's own reading
-    # stays as last read on December 16, because no job opens our referral links (Dom, 2026-12-16). No request is made.
+    # stays as last read on December 16, because no job opens our referral links (the owner, 2026-12-16). No request is made.
     ("chase-sapphire-preferred-referral-link-december-2026", date(2026, 12, 31), ("sapphire_preferred",), [
         ("description: Chase's public page, read ", ": 75,000 points after $5,000 in 3 months."),
         ("the same bonus Chase's public page showed that day and again on ", "."),
