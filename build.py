@@ -2602,7 +2602,7 @@ def holiday_grid_html():
     return (f'<h2>Every store we track, day by day from November 24</h2>'
             f'<p>We read the headline rate on each store\'s Rakuten page once a day. Of the {len(rows)} stores read on {long(last)}, '
             f'{up} showed a higher headline rate than on their first reading, {down} a lower one and {same} the same. '
-            f'{none} showed no cash back.{firsts} A new column is added each day through Cyber Monday, November 30. '
+            f'{none} showed no cash back.{firsts} A column was added each day through Cyber Monday, November 30. '
             f'"Up to" rates apply to some categories only; each store\'s page lists them. '
             f'<a href="{BASE}rakuten-rate-history/">Full history and download</a>.</p>'
             f'<div class="tablewrap"><table><thead><tr><th>Store</th>{head}<th>Against first reading</th></tr></thead>'

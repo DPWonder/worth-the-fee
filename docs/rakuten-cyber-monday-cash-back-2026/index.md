@@ -6,7 +6,7 @@ Publisher: Worth the Fee (independent; some pages end with a disclosed referral 
 
 On the morning of Cyber Monday, November 30, 2026, Rakuten's Cyber Monday page showed 15% cash back at 600+ stores, up from 12% at 200+ the day before. Macy's, Old Navy, Gap, Levi's, Ulta and Walgreens showed 15%, and Dermstore, Bluemercury, Dyson, Petco and PetSmart 20%. Of the 170 stores this site reads each morning, 77 rose overnight, 2 fell and 91 held. How long the rates last is not stated on Rakuten's pages; that is not confirmed.
 
-These are the readings of November 30, 2026. In the newest reading, December 22, 2026, Macy's showed 4%, Dyson 1%, Old Navy 2%, Gap 2%, Levi's 2%, Ulta 2% and Walgreens 2%. Today: [is Rakuten having a sale today](/is-rakuten-having-a-sale-today/). Next, by Rakuten's blog: [five brands at 20% to 22%, one a day from December 2 to 6](/rakuten-holiday-big-deal-reveal-part-2-2026/). After that: [is there a Rakuten Green Monday boost on December 14](/rakuten-green-monday-cash-back-2026/). Aerie and American Eagle were not among the stores read on November 30; what this site can say is on [Rakuten Aerie cash back](/rakuten-aerie-cash-back-how-it-works/).
+These are the readings of November 30, 2026. In the newest reading, December 22, 2026, Macy's showed 4%, Dyson 1%, Old Navy 2%, Gap 2%, Levi's 2%, Ulta 2% and Walgreens 2%. Today: [is Rakuten having a sale today](/is-rakuten-having-a-sale-today/). What became of those rates: of 142 stores with a percentage on both mornings, 83 paid less on Tuesday, December 1, 55 the same and 4 more; [how long raised rates last](/how-long-do-rakuten-raised-rates-last/) counts every raise since. The sales after it: [five brands at 20% to 22%, one a day from December 2 to 6](/rakuten-holiday-big-deal-reveal-part-2-2026/), and [Green Monday, December 14](/rakuten-green-monday-cash-back-2026/). Aerie and American Eagle were not among the stores read on November 30; what this site can say is on [Rakuten Aerie cash back](/rakuten-aerie-cash-back-how-it-works/).
 
 This page is information, not financial advice. Rates change daily, so the rate on the store's Rakuten page when you buy is the one that counts. The table lower on this page shows each tracked store's rate day by day, and [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/) has this morning's readings. New to Rakuten? See [is Rakuten free](/is-rakuten-free/), [how to sign up](/how-to-sign-up-for-rakuten/) and [what the sign-up bonus asks you to spend](/rakuten-50-bonus-how-it-works/).
 
@@ -18,7 +18,7 @@ This page is information, not financial advice. Rates change daily, so the rate 
 - Some stores extend their sales to a whole Cyber Week. Asked whether deals are extended through Cyber Week, the page answers "Often, yes."
 - Limited-time offers can end, and items can sell out.
 
-**Not confirmed:** whether the 15% rates shown on the morning of November 30 continue past Monday or through Cyber Week, and an end date for the event. Neither is stated on Rakuten's Cyber Monday page or Black Friday page.
+**How it ended.** Neither page gave an end date. On Tuesday morning, December 1, 83 of 142 stores with a percentage on both days paid less than on Monday, and 55 paid the same.
 
 ## Rates on Cyber Monday morning, November 30, 2026
 

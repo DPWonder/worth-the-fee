@@ -12,7 +12,7 @@ The rest of this page is the record of Black Friday weekend 2026, kept as read o
 
 Yes, and three days later Rakuten's raised rates were higher, not lower. On the morning of Monday, November 30, 2026 (Cyber Monday), Rakuten's Black Friday page carried the Cyber Monday offer: 15% cash back at 600+ stores, up from 12% at 200+ on November 29. Macy's was back at its Black Friday 15%, and of 75 stores this site read on both mornings, 27 paid more on Cyber Monday than on Black Friday, 43 the same and 5 less.
 
-These are the readings of November 30, 2026; today: [is Rakuten having a sale today](/is-rakuten-having-a-sale-today/). Next, by Rakuten's blog: [five brands at 20% to 22%, one a day from December 2 to 6](/rakuten-holiday-big-deal-reveal-part-2-2026/).
+These are the readings of November 30, 2026; today: [is Rakuten having a sale today](/is-rakuten-having-a-sale-today/). After them, by Rakuten's blog, came [five brands at 20% to 22%, one a day from December 2 to 6](/rakuten-holiday-big-deal-reveal-part-2-2026/).
 
 This page is information, not financial advice. The table lower on this page shows each tracked store's rate day by day, and [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/) has this morning's readings. Not a member yet? Read [is Rakuten free](/is-rakuten-free/), [how to sign up](/how-to-sign-up-for-rakuten/) and [what the sign-up bonus asks you to spend](/rakuten-50-bonus-how-it-works/) before a first order.
 
@@ -24,7 +24,7 @@ This page is information, not financial advice. The table lower on this page sho
 | Black Friday | Friday, November 27 |
 | Cyber Monday | Monday, November 30 |
 
-Rakuten's Black Friday page says earning that day "works exactly the same as it does every other day." An end date for the 12% rates is not confirmed; none is printed on the Black Friday page.
+Rakuten's Black Friday page says earning that day "works exactly the same as it does every other day." The page printed no end date for the 12% rates; by the next morning 24 of the 77 stores read paid less.
 
 ## Rates on Cyber Monday morning, November 30, 2026
 
@@ -52,7 +52,7 @@ Between the mornings of November 29 and 30, 77 of the 170 stores this site track
 
 Kept as a record. On November 29 the page showed 12% at 200+ stores, and 77 of 81 tracked stores were unchanged from the day before. On Black Friday, November 27: Macy's 15% (was 2%), Petco 25%, PetSmart 20%, Walgreens 15%, Dermstore 20%, Dyson 15%, Expedia and Hotels.com up to 12%; the page's store count read 600+. Rates can move within a day: Chewy's page read 8% in the morning and 12% later that day. On November 28, 24 of 77 tracked stores fell, 2 rose and 51 were unchanged: Nike went from 10% to 2%, Dick's Sporting Goods and Banana Republic from 12% to 2%, Expedia and Hotels.com from up to 12% to up to 3%, and Macy's, Walgreens and Dyson from 15% to 12%.
 
-**Not confirmed:** how long the Cyber Monday rates read on November 30 last, which rate applies if a store's rate changes between your click and your order, and whether Rakuten adjusts an order when the rate changes later. Rakuten's pages and terms do not say.
+**Not confirmed:** which rate applies if a store's rate changes between your click and your order, and whether Rakuten adjusts an order when the rate changes later. Rakuten's pages and terms do not say. How long the Cyber Monday rates of November 30 lasted is known now: of 142 stores with a percentage on both mornings, 83 paid less on Tuesday, December 1, 55 the same and 4 more; [how long raised rates last](/how-long-do-rakuten-raised-rates-last/) counts every raise since.
 
 ## Exclusions
 
