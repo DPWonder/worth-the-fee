@@ -1,19 +1,19 @@
 ---
 title: Which cash back site has the biggest sign-up bonus? December 2026
 slug: cash-back-sign-up-bonuses-compared
-description: Read December 21, 2026: $80 at Capital One Shopping, $50 at Rakuten, $10 at BeFrugal, 2,000 points at Fetch. TopCashback: $25 on two of its own pages.
+description: Read December 23, 2026: $80 at Capital One Shopping, $50 at Rakuten, $10 at BeFrugal, 2,000 points at Fetch. TopCashback: $25 on two of its own pages.
 topic: more
 cta: capitaloneshopping, rakuten, befrugal, fetch
-checked: 2026-12-21
+checked: 2026-12-23
 ---
 
-As read on December 21, 2026, the sign-up bonus for a new member who joins through a referral link was $80 in rewards at Capital One Shopping, $50 at Rakuten, $10 at BeFrugal and typically 2,000 points at Fetch; TopCashback's refer-a-friend page, last read on December 21, stated no bonus for a person who joins through a member's link, while two of its own partner join pages showed $25. The largest number is not the easiest to get: each bonus has its own steps, deadline and form of payment, set out in the table below.
+As read on December 23, 2026, the sign-up bonus for a new member who joins through a referral link was $80 in rewards at Capital One Shopping, $50 at Rakuten, $10 at BeFrugal and typically 2,000 points at Fetch; TopCashback's refer-a-friend page, last read on December 21, stated no bonus for a person who joins through a member's link, while two of its own partner join pages showed $25. The largest number is not the easiest to get: each bonus has its own steps, deadline and form of payment, set out in the table below.
 
 This page is information, not financial advice. The buttons on this page are this site's own referral links; what each pays the person who runs this site is stated beside the button.
 
-## Read again on December 21, 2026
+## Read again on December 23, 2026
 
-Each program's own page was read on December 21, 2026 (the bullets below keep the wording each page showed). Apart from TopCashback's end date, nothing had changed since December 1:
+Each program's own page was read on December 23, 2026, TopCashback's on December 21 (the bullets below keep the wording each page showed). Apart from TopCashback's end date, nothing had changed since December 1:
 
 - **Capital One Shopping:** a member's invite page, read signed in, read "Give $80, Get $80"; its offer terms gave 7 days to install the extension and 30 days from then to spend $10. The page this site's referral link opens was last read on December 13, when it read "A friend just gifted you an $80 Referral Bonus".
 - **Rakuten:** the refer-a-friend page read "Give and get unlimited $50 bonuses", with the condition "They join and spend $50. Qualifying purchases must be made within 90 days of joining and total $50." Rakuten's Best Buy store page told non-members "Join now for a free $10 Welcome Bonus." Rakuten's own page at rakuten.com/50 offered $50 a second way the same day: install its browser extension and make 3 purchases of $25 or more in the first 30 days, at least $75 in all, against $50 of purchases in 90 days through a referral link. Its terms say the two are "Not combinable", so the referral link is the route to Rakuten's $50 that asks least; the three routes are side by side on [the Rakuten sign-up bonus page](/rakuten-sign-up-bonus-december-2026/).
@@ -69,7 +69,7 @@ The referral link or code for each, December 2026: [Capital One Shopping](/capit
 ## Quick answers
 
 **Which cash back site has the biggest sign-up bonus?**
-As read on December 21, 2026, Capital One Shopping's referral offer was the largest at $80 in rewards, paid as e-gift cards. Rakuten's $50 was the largest paid as cash.
+As read on December 23, 2026, Capital One Shopping's referral offer was the largest at $80 in rewards, paid as e-gift cards. Rakuten's $50 was the largest paid as cash.
 
 **Which sign-up bonus is easiest to get?**
 Fetch asks for one receipt. Among the cash back sites, Capital One Shopping asks for $10 of spending within 30 days plus the extension, and Rakuten asks for $50 of spending within 90 days.

@@ -22,7 +22,7 @@ Amex's agreement does not give a posting date. Doctor of Credit's guide to issue
 
 This timing comes from one source and was not confirmed on a US Amex page.
 
-The fee is due with that statement's balance. It does not count toward a welcome offer's spending requirement, because a fee is not a purchase. See [what counts toward the spending requirement](/amex-platinum-welcome-offer-spending-requirement/). The offer itself, read {{amexpub:day}} on Amex's own public Platinum Card page ({{amexpub:platinum}}), is on [the Amex Platinum welcome offer right now](/amex-platinum-welcome-offer-today/).
+The fee is due with that statement's balance. It does not count toward a welcome offer's spending requirement, because a fee is not a purchase. See [what counts toward the spending requirement](/amex-platinum-welcome-offer-spending-requirement/). The offer itself, read {{amexpub:platinumday}} on Amex's own public Platinum Card page ({{amexpub:platinum}}), is on [the Amex Platinum welcome offer right now](/amex-platinum-welcome-offer-today/).
 
 ## The refund rule, in Amex's words
 

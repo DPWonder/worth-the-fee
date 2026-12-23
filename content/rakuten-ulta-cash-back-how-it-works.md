@@ -1,7 +1,7 @@
 ---
 title: Rakuten Ulta cash back: does Rakuten work at Ulta, and what is excluded?
 slug: rakuten-ulta-cash-back-how-it-works
-description: 2% on December 15, 2026, down from 10% on Dec 14. Dior, Marketplace items and gift cards earn nothing.
+description: "Read {{rates_read}}: Rakuten's rate at Ulta was {{rate:Ulta}}. Dior, Marketplace items, gift cards and what is paid with Ulta rewards earn nothing."
 topic: rakuten
 cta: rakuten
 checked: 2026-12-15

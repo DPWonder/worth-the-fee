@@ -6,7 +6,7 @@ Publisher: Worth the Fee (independent; some pages end with a disclosed referral 
 
 You see your own Amex Platinum welcome offer by starting an application: Amex shows the points figure before you accept the card, and reviewers report no hard credit check up to that point. People see different numbers because Amex sets the offer for each applicant, so the headline of as high as 175,000 points is a ceiling and not a promise.
 
-**What is the Amex Platinum welcome offer right now?** Read December 22, 2026 on Amex's own public Platinum Card page: as high as 175,000 Membership Rewards points after $12,000 in purchases in the first 6 months, with an $895 annual fee. Amex's referral page said the same when last read, on December 16, 2026. The number Amex shows you during the application is your offer, and it may be lower. See [the referral link against the public offer](/amex-platinum-referral-vs-public-offer/).
+**What is the Amex Platinum welcome offer right now?** Read December 22, 2026 on Amex's own public Platinum Card page: as high as 175,000 Membership Rewards points after $12,000 in purchases in the first 6 months, with an $895 annual fee. Amex's referral page said as high as 175,000 points after $12,000 in 6 months when last read, on December 16, 2026. The number Amex shows you during the application is your offer, and it may be lower. See [the referral link against the public offer](/amex-platinum-referral-vs-public-offer/).
 
 This page is information, not financial advice.
 

@@ -26,6 +26,28 @@ def parse(t):
     return [points, spend, months, fee.group(1)] if ok else None
 
 
+# The offer that sentences typed by hand carry (titles and first paragraphs, which no token may stand in). Changed only together with those pages.
+TYPED = {"platinum": ["175,000", "12,000", "6", "895"], "gold": ["100,000", "8,000", "6", "325"]}
+
+
+def moved():
+    """[(card, typed, read, day, pages)] for each card whose newest public reading is no longer the typed offer: pages are the ones whose text still holds the old number of points
+    beside the card's name. all_ran.py prints it at every publish (second reader, 2026-12-23)."""
+    new = {}
+    if OUT.exists():
+        for r in csv.DictReader(OUT.open()):
+            new[r["card"]] = r
+    say = lambda x: f"{x[0]} points after ${x[1]} in {x[2]} months, ${x[3]} fee"
+    out = []
+    for card, was in TYPED.items():
+        r = new.get(card)
+        now = [str(r[k]) for k in ("points", "spend", "months", "fee")] if r else was
+        if now != was:
+            pages = [p.stem for p in sorted((Path(__file__).parent / "content").glob("*.md")) if was[0] in (x := p.read_text(encoding="utf-8")) and card in x.lower() and "amex" in p.stem]
+            out.append((card, say(was), say(now), r["date"], pages))
+    return out
+
+
 def main():
     today = date.today().isoformat()
     have = {(r["date"], r["card"]) for r in csv.DictReader(OUT.open())} if OUT.exists() else set()

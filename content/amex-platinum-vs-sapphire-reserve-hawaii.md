@@ -16,7 +16,7 @@ This page is information, not financial advice. Terms change, so check both issu
 |---|---|---|
 | Annual fee | $895 | $795 |
 | Authorized user | $195 each | $195 each |
-| Public welcome offer | {{amexpub:platinumshort}} (read {{amexpub:day}}) | {{chasepub:reserveshort}} (read {{chasepub:day}}) |
+| Public welcome offer | {{amexpub:platinumshort}} (read {{amexpub:platinumday}}) | {{chasepub:reserveshort}} (read {{chasepub:day}}) |
 | Flexible travel credit | None. Up to $200 a year in airline fees on one chosen airline, not tickets | Up to $300 a year on travel in general |
 | Hotel credit | Up to $600 a year: $300 in each half, prepaid Fine Hotels + Resorts, The Hotel Collection or Airbnb Luxe | Up to $500 a year: $250 per prepaid stay at The Edit hotels, two-night minimum |
 | Flights booked direct | 5x | 4x |

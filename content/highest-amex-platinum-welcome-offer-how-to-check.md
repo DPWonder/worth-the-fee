@@ -9,7 +9,7 @@ checked: 2026-12-05
 
 You see your own Amex Platinum welcome offer by starting an application: Amex shows the points figure before you accept the card, and reviewers report no hard credit check up to that point. People see different numbers because Amex sets the offer for each applicant, so the headline of as high as 175,000 points is a ceiling and not a promise.
 
-**What is the Amex Platinum welcome offer right now?** Read {{amexpub:day}} on Amex's own public Platinum Card page: {{amexpub:platinum}}. Amex's referral page said the same when last read, on December 16, 2026. The number Amex shows you during the application is your offer, and it may be lower. See [the referral link against the public offer](/amex-platinum-referral-vs-public-offer/).
+**What is the Amex Platinum welcome offer right now?** Read {{amexpub:platinumday}} on Amex's own public Platinum Card page: {{amexpub:platinum}}. Amex's referral page said as high as 175,000 points after $12,000 in 6 months when last read, on December 16, 2026. The number Amex shows you during the application is your offer, and it may be lower. See [the referral link against the public offer](/amex-platinum-referral-vs-public-offer/).
 
 This page is information, not financial advice.
 

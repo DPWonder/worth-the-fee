@@ -11,7 +11,7 @@ An Amex Membership Rewards point is worth about 0.6 cents when used against card
 
 This page is information, not financial advice.
 
-**What is the Amex Platinum welcome offer right now?** Read {{amexpub:day}} on Amex's own public Platinum Card page: {{amexpub:platinum}}. At the values on this page, 175,000 points is about $1,050 as a statement credit (0.6 cents each) or $1,750 on flights booked through Amex Travel (1 cent each). Amex shows your own number before you accept, and it may be lower. See [the Amex Platinum referral link in December 2026](/amex-platinum-referral-link-december-2026/).
+**What is the Amex Platinum welcome offer right now?** Read {{amexpub:platinumday}} on Amex's own public Platinum Card page: {{amexpub:platinum}}. At the values on this page, 175,000 points is about $1,050 as a statement credit (0.6 cents each) or $1,750 on flights booked through Amex Travel (1 cent each). Amex shows your own number before you accept, and it may be lower. See [the Amex Platinum referral link in December 2026](/amex-platinum-referral-link-december-2026/).
 
 ## Cents per point by use
 

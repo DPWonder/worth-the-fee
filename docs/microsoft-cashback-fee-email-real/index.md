@@ -11,17 +11,17 @@ This page is information, not financial advice. No link on it pays this site, an
 ## What to do now, in this order
 
 1. **Leave the links in the email alone.** Even the right sender address proves nothing, because a sender line can be copied.
-2. **Open the account yourself.** Type bing.com/shop/deals/cashback and sign in with the personal Microsoft account you shopped with.
+2. **Open the account yourself.** Type bing.com/shop/deals/cashback into the address bar, not into a search box, and sign in with the personal Microsoft account you shopped with.
 3. **Look at the balance.** At zero there is nothing to take. The fee is never more than what is left.
 4. **Move it out.** Microsoft pays through PayPal, or by gift card in the United States. A transfer ends the idle time. So does a new purchase that earns cashback, but by Microsoft's terms a reward can take up to 90 days to appear, so with the fee near, a transfer is the quicker way.
 5. **Do not close the account first.** Microsoft's help page says that closing it forfeits what is in it and what is still pending, and takes you out of Microsoft Rewards as well. By the terms, leaving Rewards closes the cashback account too. So move the money out first, and wait for pending rewards.
-6. **Pay nobody.** Microsoft's help page says it never charges another account or payment method for this fee and never asks for a payment. A message that wants a card number is not about this fee.
+6. **Pay nobody.** Microsoft's help page says it never charges another account or payment method for this fee and never asks for a payment. A message that wants a card number is not about this fee. One that wants none can still be a fake.
 
 ## What the email says
 
 The version of October 2026, as a member quoted it in Microsoft's forum, says four things:
 
-- you still have cashback in your Microsoft Cashback account;
+- you still have cashback in your Microsoft Cashback account (the program that pays back part of a purchase made through Bing or the Edge browser);
 - this is a one-time reminder, and no further notice about an idle account will come;
 - if the account stays idle, "a monthly account maintenance fee of up to $4.00" begins 30 days from the date of the notice;
 - redeeming the cashback or earning more avoids the fee, and it never takes more than the balance.

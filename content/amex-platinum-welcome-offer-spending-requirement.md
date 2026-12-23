@@ -7,7 +7,7 @@ cta: amex
 checked: 2026-11-20
 ---
 
-Ordinary purchases of goods and services count toward the Amex Platinum spending requirement: {{amexpub:platinumneed}}, as read on Amex's public page on {{amexpub:day}}. The $895 annual fee, interest, gift cards, prepaid cards, person-to-person payments and other cash equivalents do not count, and refunds are taken back off your total.
+Ordinary purchases of goods and services count toward the Amex Platinum spending requirement: {{amexpub:platinumneed}}, as read on Amex's public page on {{amexpub:platinumday}}. The $895 annual fee, interest, gift cards, prepaid cards, person-to-person payments and other cash equivalents do not count, and refunds are taken back off your total.
 
 This page is information, not financial advice.
 

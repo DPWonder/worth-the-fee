@@ -442,7 +442,8 @@ def item_tokens(text, where=""):
                 rows.append((n, label, _plain_rate(rate), ("up to " if rate.startswith("Up to") else "") + f"${dollars * n / 100:,.2f}".replace(".00", ""), dollars * n / 100, rate.startswith("Up to")))
         rows.sort(key=lambda x: (-x[0], x[1]))
         both = lambda n, cash, up: "no bonus: nothing earned" if not n else ("up to " if up else "") + f"${cash + int(amt):,.2f}".replace(".00", "")
-        head = f"| Where | Rate read {date.fromisoformat(RATE_DAY).strftime('%B %-d')} | Cash back on ${dollars:,} |" + (f" With the ${amt} for a new member |" if amt else "")
+        what = "Item" if all("/" in part.rsplit("=", 1)[1] for part in m.group(2).split("|")) else "Where"   # lines of one store's list are items, not places
+        head = f"| {what} | Rate read {date.fromisoformat(RATE_DAY).strftime('%B %-d')} | Cash back on ${dollars:,} |" + (f" With the ${amt} for a new member |" if amt else "")
         return head + "\n|---|---|---|" + ("---|" if amt else "") + "\n" + "\n".join(
             f"| {label} | {rate} | {cash} |" + (f" {both(n, raw, up)} |" if amt else "") for n, label, rate, cash, raw, up in rows)
 
@@ -825,6 +826,7 @@ def amex_tokens(text, where=""):
     for c, r in new.items():   # owner chat 2026-12-22: {{amexpub:platinumshort}} for a table cell, {{amexpub:platinumneed}} for the spending alone
         say[c + "short"] = f'As high as {r["points"]} points after ${r["spend"]} in {r["months"]} months'
         say[c + "need"] = f'${r["spend"]} in the first {r["months"]} months'
+        say[c + "day"] = date.fromisoformat(r["date"]).strftime("%B %-d, %Y")   # a card's own day (second reader 2026-12-23): "day" is the older of the two
     say["day"] = date.fromisoformat(min(r["date"] for r in new.values())).strftime("%B %-d, %Y")
 
     def one(m):
@@ -3084,7 +3086,7 @@ TIP_PAGE = "rakuten-bonus-qualifying-purchase-what-counts"   # the long answer: 
 # ChatGPT open the store has no click at Rakuten, so that order brings neither cash back nor the bonus. The tip says so and names the page with the steps.
 # Without that page the clause goes by itself.
 TIP_CHAT = "rakuten-cash-back-when-you-buy-through-chatgpt"
-TIP_FROM = {"rakuten-best-buy-cash-back-how-it-works": "2026-12-24", "rakuten-when-do-you-get-paid": "2026-12-26", "rakuten-cvs-cash-back-how-it-works": "2026-12-27",
+TIP_FROM = {"rakuten-best-buy-cash-back-how-it-works": "2026-12-23", "rakuten-when-do-you-get-paid": "2026-12-26", "rakuten-cvs-cash-back-how-it-works": "2026-12-27",
             "rakuten-triple-cash-back-december-2026": "2026-12-27", "rakuten-sign-up-bonus-today": "2026-12-27", "rakuten-in-store-cash-back-how-it-works": "2026-12-28",
             "rakuten-rate-history": "2026-12-28", "rakuten-gift-cards-cash-back": "2026-12-28", "average-rakuten-cash-back-rate-today": "2026-12-29",
             "when-do-rakuten-cash-back-rates-change": "2026-12-29"}
@@ -3227,6 +3229,10 @@ ITEM_LISTS_ON = True
 TAKEN_BACK = {"Best Buy": (("Laptops", "Desktop & All-in-One Computers", "Consoles", "Apple", "Gift Cards", "Refurbished Goods"),
               "Its terms also name laptops in general, desktops, game consoles, Apple products, gift cards and refurbished goods as earning nothing there, so a laptop's rate is not "
               "confirmed until the cash back posts.")}
+# The same for Rakuten's list, by the terms a person has compared (research/terms-read.csv; its day fills itself in). A second reader, 2026-12-23: the table over the page's first
+# heading showed laptops, mini PCs and security with rates and said nothing about the terms that leave them out.
+RK_TAKEN_BACK = {"Best Buy": "Rakuten's terms for Best Buy, read {day}, name laptops, desktops, networking and security as earning nothing, although the table lists some of them. "
+                             "Which rule wins is not confirmed, so do not count on those rates."}
 
 
 def item_rates_on_store_pages():
@@ -3257,6 +3263,8 @@ def item_rates_on_store_pages():
                  f"you activate is what counts.")
         if site == "befrugal" and store in TAKEN_BACK and set(TAKEN_BACK[store][0]) <= set(item_nothing(store)):
             after = f"The names in the table are {name}'s own. {TAKEN_BACK[store][1]} A rate can change within a day, so what the page shows when you activate is what counts."
+        if site == "rakuten" and store in RK_TAKEN_BACK:
+            after = f"The names in the table are {name}'s own. " + RK_TAKEN_BACK[store].format(day=long(terms_seen.day(store).isoformat())) + " A rate can change within a day, so what the page shows when you activate is what counts."
         rows = item_rows(got[1])
         block = (f'<h2 id="by-item">{esc(ask)}</h2><p>{esc(said)}</p><div class="tablewrap"><table><thead><tr><th>Rate</th><th>On a $100 order</th><th>What earns it</th></tr></thead><tbody>'
                  + "".join(f"<tr><td>{esc(r)}</td><td>{esc(e)}</td><td>{esc(i)}</td></tr>" for r, e, i in rows) + f"</tbody></table></div><p>{esc(after)}</p>")
@@ -3332,7 +3340,7 @@ def earns_nothing(store):
 # specialist: a Christmas gift card can cost a newcomer the bonus). Read it again when a store asks, and in the first days of November.
 GIFT_PAID = {"Athleta", "Best Buy", "CVS", "Dick's Sporting Goods", "Fanatics", "H&M", "Lowe's", "Marriott", "Old Navy", "Petco"}
 # what a shopper of the store beside it would most likely buy, and what earns nothing there (each store's terms, as on its own page here)
-LEFT_OUT = {"Sam's Club": "groceries, household essentials and cell phones", "Target": "groceries, electronics and toys", "Best Buy": "game consoles and Apple products"}
+LEFT_OUT = {"Sam's Club": "groceries, household essentials and cell phones", "Target": "groceries, electronics and toys", "Best Buy": "laptops, game consoles and Apple products"}
 
 
 def first_order_at_store():
@@ -3592,12 +3600,12 @@ BIG_PICTURE = '<meta name="robots" content="max-image-preview:large">'
 
 # Owner 2026-12-22 (measured by the operator at 3:49 PM): on a phone 390 wide the menu showed three card topics, cut "Rakuten" at the edge of the screen and
 # had "Offers" out of sight, and nearly everybody who comes here comes for Rakuten. From MENU_FROM on Rakuten stands first; on a phone Offers and More cash
-# back stand beside it (style.css, nav.rkfirst). Pages with a running test on their join presses follow when it has been read: the Best Buy page (E098) on
-# December 24, the five join pages (E110) on December 30: the day after the day the test is read, as in TIP_FROM (a second reader, 10:20 PM: the first build of the
+# back stand beside it (style.css, nav.rkfirst). Pages with a running test on their join presses follow when it has been read: the Best Buy page (E098, read 12-23 in
+# the morning, so its day is that day), the five join pages (E110) on December 30: the day after the day the test is read, as in TIP_FROM (a second reader, 10:20 PM: the first build of the
 # read day runs at 5:05 AM, hours before the verdict, so an extended test would have gone on under another menu). Extended: move the day here as well. Ended: the day
 # may be set to today right after the verdict. Undo: MENU_FROM = "9999" and MENU_LATER = {}.
 MENU_FROM = "2026-12-22"
-MENU_LATER = {"rakuten-best-buy-cash-back-how-it-works": "2026-12-24",
+MENU_LATER = {"rakuten-best-buy-cash-back-how-it-works": "2026-12-23",
               **{s: "2026-12-30" for s in ("rakuten-referral-link-december-2026", "rakuten-sign-up-bonus-december-2026", "capital-one-shopping-referral-link-december-2026",
                                            "capital-one-shopping-sign-up-bonus", "cash-back-sign-up-bonuses-compared")}}
 # Owner 2026-12-22: the two pages that menu leads to. The Rakuten hub was 54,000 pixels of links on a phone and none of them joined Rakuten: the standard
@@ -5333,7 +5341,7 @@ def build():
         # One dated link line, no button. Undo: PLAT_HUB_LINK = False.
         if PLAT_HUB_LINK and key in ("chase", "amexcards"):
             hubnote += (f'<p class="hubnote">{"Weighing a Sapphire card against the Amex Platinum? " if key == "chase" else ""}'
-                        f'{amex_tokens("The Amex Platinum offer, read {{amexpub:day}} on the public card page: {{amexpub:platinum}}.")} Amex shows you your own offer first. '
+                        f'{amex_tokens("The Amex Platinum offer, read {{amexpub:platinumday}} on the public card page: {{amexpub:platinum}}.")} Amex shows you your own offer first. '
                         f'<a href="{BASE}amex-platinum-referral-link-december-2026/">Amex Platinum referral link against the public offer</a></p>')
         # the join block stands above the daily pages, its paragraph for people who are members already below them
         join, line, member = (mini_cta(["rakuten"]) if key == "rakuten" and RK_FIRST else mini_cta(["capitaloneshopping", "befrugal"]) if key == "more" and MORE_FIRST

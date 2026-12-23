@@ -98,6 +98,13 @@ def main():
                   + "; ".join(f"{s} {'/' + p + '/ ' if p else ''}since {d}" for s, p, d in wait[:8]) + ". Read the new text, mend the page, then: terms_seen.py read \"<store>\" <page>")
     except Exception as e:
         print("NOTE: the stores' terms could not be compared:", type(e).__name__)
+    try:
+        import amex_public
+        for card, was, now, day, pages in amex_public.moved():
+            print(f"NOTE: Amex's public page gave another {card} offer on {day}: {now}. Sentences typed by hand still say {was}, on {len(pages)} page(s), first: {', '.join(pages[:8])}. "
+                  "Lines that fill themselves in are right already; mend the others, then change TYPED in amex_public.py.")
+    except Exception as e:
+        print("NOTE: the typed Amex offers could not be compared:", type(e).__name__)
 
 
 if __name__ == "__main__":

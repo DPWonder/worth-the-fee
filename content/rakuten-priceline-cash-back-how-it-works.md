@@ -1,7 +1,7 @@
 ---
 title: "Rakuten Priceline cash back: does it work, and what is excluded?"
 slug: rakuten-priceline-cash-back-how-it-works
-description: Up to 8% on December 21, 2026, up from up to 4% on Dec 20. On Nov 25 hotels paid 8% and flights a flat $2. Any coupon code voids cash back.
+description: "Read {{rates_read}}: Rakuten's rate at Priceline was {{rate:Priceline}}. On Nov 25 hotels paid 8% and flights a flat $2. Any coupon code voids cash back."
 topic: rakuten
 cta: rakuten
 checked: 2026-12-21

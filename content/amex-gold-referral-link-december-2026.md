@@ -68,7 +68,7 @@ The Gold Card beside the Platinum Card is on [Platinum or Gold](/amex-platinum-v
 No. On December 8, 2026 (7:27 and 7:28 AM PT) both routes said as high as 100,000 points after $8,000 in 6 months with a $325 fee, and Amex sets each applicant's number. Use whichever route shows you the higher number before you accept.
 
 **What is the Amex Gold referral offer right now?**
-Amex's public Gold Card page, read {{amexpub:day}}: {{amexpub:gold}}. The referral card list said as high as 100,000 points after $8,000 in 6 months when last read, on December 8, 2026, a minute before the public page said the same.
+Amex's public Gold Card page, read {{amexpub:goldday}}: {{amexpub:gold}}. The referral card list said as high as 100,000 points after $8,000 in 6 months when last read, on December 8, 2026, a minute before the public page said the same.
 
 **Is there an Amex Gold referral link?**
 Yes. A member's referral link leads to a list of cards with referral offers, and the Gold Card was on it on December 8, 2026.
