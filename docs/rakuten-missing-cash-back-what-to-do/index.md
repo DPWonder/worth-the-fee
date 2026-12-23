@@ -1,20 +1,22 @@
 # Rakuten missing cash back: why it happens and how to claim it
 
 Source: https://itsworththefee.com/rakuten-missing-cash-back-what-to-do/
-Facts checked: 2026-12-13
+Facts checked: 2026-12-22
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
 If your Rakuten cash back is missing, wait 48 hours, check the store's exclusions, then file Rakuten's Missing Cash Back form: as read on December 13, 2026, Rakuten's terms give you 90 days from the purchase, and Best Buy's listing gives only 30. It usually goes missing for one of two reasons: the click from Rakuten to the store was lost, or the item or order was excluded.
 
-| Question | Answer, as read on Rakuten's pages on December 13, 2026 |
+For one store and one order: type the store and the day at https://itsworththefee.com/rakuten-missing-cash-back-what-to-do/#claim and the page shows the last day to report it, the rate on that morning and what earns nothing there.
+
+| Question | Answer, as read on Rakuten's pages on December 22, 2026 |
 |---|---|
 | How long before it should show? | 24 to 48 hours as "processing"; travel can wait until the trip is over |
-| How long do you have to report it? | 90 days from the purchase (terms, section 10.4); 30 days from the order at Best Buy |
+| How long do you have to report it? | 90 days from the purchase (terms, section 10.4); less at some stores: 30 days at Best Buy, 45 at Lenovo and 60 at Lowe's, Nike, HP, Backcountry and iHerb |
 | Where do you report it? | The Missing Cash Back form at rakuten.com/help/missing-cash-back, signed in |
 | Most common causes Rakuten lists | An excluded item, a coupon code not listed on Rakuten, an ad blocker or VPN, checkout in a different tab |
 | Is a claim guaranteed? | No. Rakuten checks the order with the store and decides |
 
-This page is information, not financial advice. The wait, the 90-day and 30-day windows and the list of causes were re-read on Rakuten's pages on December 13, 2026 (the terms, updated December 10, 2026, still give 90 days in section 10.4); the rest on November 25, 2026.
+This page is information, not financial advice. The wait, the 90 days, the statuses and the list of causes were read again on Rakuten's pages on December 22, 2026 (the terms, updated December 10, 2026, give the 90 days in section 10.4). Each store's own time is read on its Rakuten page, newest reading December 22, 2026. The rest was read on November 25, 2026.
 
 ## First, give it two days
 
@@ -54,17 +56,17 @@ Rakuten separates two cases.
 
 - The item, category or brand is excluded at that store. Each store's rate this morning is on [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/); a store showing no cash back that day pays nothing on any item.
 - You used a coupon code that Rakuten did not list.
-- The order was returned or canceled. A partial return is adjusted.
+- The order was returned or canceled. A partial return is adjusted, or voids the cash back of the whole order at some stores, Nike and HP among them.
 - It was a gift card purchase. Most are excluded, and some stores exclude orders paid with a gift card.
 - For travel, the booking was changed after it was made. Rakuten says any change voids the cash back.
 
 A preorder earns when the item ships, not when it is ordered, and an order that ships in parts may show as separate amounts, according to Rakuten's blog.
 
-Taxes and shipping never earn cash back, and a category may pay less than the headline "up to" rate, so a smaller amount is not always an error. The rate can also have changed since you looked: our [rate history](/rakuten-rate-history/) keeps each store's morning reading since late November 2026, so you can compare the rate on the day you ordered with [today's rates](/rakuten-cash-back-rates-today-by-store/) before you claim.
+Taxes and shipping never earn cash back, and a category may pay less than the headline "up to" rate, so a smaller amount is not always an error. The rate can also have changed since you looked: for orders since November 24, 2026 the box at the top of this page shows the rate read that morning, and our [rate history](/rakuten-rate-history/) keeps every reading.
 
 ## How to submit a claim, step by step
 
-1. Wait 48 hours after the order. For travel, wait until after the trip unless you booked at Expedia.
+1. Wait 48 hours after the order. For travel, wait until after the trip (5 days at Expedia), but never past your last day: if the trip ends later, contact Rakuten before that day.
 2. Open the store's page on Rakuten and read "See all Terms & Exclusions". If your item or payment type is excluded there, there is nothing to claim.
 3. Check your Rakuten account for a shopping trip on that date. In the iOS and Android apps the page is called Shopping Trips, and Rakuten says it lists every place you activated cash back, whether or not you bought.
 4. Gather the order confirmation email. Rakuten's blog lists what to keep: retailer name, order number, date, items purchased and total amount, plus the full itinerary for travel.
@@ -74,13 +76,14 @@ What the form asks for and how long a review takes are not confirmed; the form s
 
 ## The claim window
 
-| Source | Deadline to report missing cash back |
-|---|---|
-| Rakuten's terms and conditions (section 10.4) | Within 90 days of the transaction |
-| Rakuten's help articles | No deadline stated |
-| Best Buy's listing on Rakuten | Within 30 days from the order date |
+Rakuten's terms and conditions (section 10.4) tell members to report missing cash back within 90 days of the transaction. Its help articles state no deadline. A store can set a shorter time in its own terms on Rakuten, under "See all Terms & Exclusions". This site reads those terms; of the 24 stores read by December 22, 2026, these give less than 90 days:
 
-A store can set a shorter window than the general one, so read the store's special terms. Submit soon after the 48 hours, and treat 90 days as the outer limit.
+- **30 days from the order:** Best Buy. For a Black Friday order (November 27, 2026) the last day is December 27, 2026.
+- **45 days from the order:** Lenovo. For a Black Friday order (November 27, 2026) the last day is January 11, 2027.
+- **60 days from the order:** Lowe's, Nike, HP, Backcountry, iHerb. For a Black Friday order (November 27, 2026) the last day is January 26, 2027.
+- **60 days after the end of the order's month:** HSN. For a Black Friday order (November 27, 2026) the last day is January 29, 2027.
+
+Every store read so far is in the box at the top of this page. Submit soon after the 48 hours, and treat the last day as the outer limit.
 
 This matters for travel. A stay booked four months ahead may not show as pending until after checkout, when 90 days from the booking have passed. Ask Rakuten early.
 
@@ -103,7 +106,7 @@ If the missing order was the one meant to earn your $50 new-member bonus, [when 
 ## Quick answers
 
 **How long do you have to submit missing Rakuten cash back?**
-Rakuten's terms say within 90 days of the transaction. Its help pages give no deadline, and a store can set less.
+Rakuten's terms say within 90 days of the transaction. Some stores give less: 30 days at Best Buy, 45 at Lenovo and 60 at Lowe's, Nike, HP, Backcountry and iHerb. Rakuten's help pages state no deadline.
 
 **Where do you submit missing cash back on Rakuten?**
 On the Missing Cash Back form at rakuten.com/help/missing-cash-back, after you sign in.

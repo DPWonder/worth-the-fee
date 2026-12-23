@@ -52,7 +52,7 @@ The page also says Walgreens has digital coupons in its own app. The terms do no
 
 ## FSA money that expires on December 31
 
-Walgreens' own FSA page, read December 22, 2026, says that an order paid with an FSA debit card has to be placed by December 28, 2026 when the money expires on December 31, because the card is charged only once the order has shipped. The same page gave 25% off regular priced eligible items with the code FSA25.
+Walgreens' own FSA page, read December 22, 2026, says that an order paid with an FSA debit card has to be placed by December 28, 2026 when the money expires on December 31. The card is charged only once the order has shipped. The same page gave 25% off regular priced eligible items with the code FSA25. What six stores say about a last day, and when each one charges the card: [FSA orders at the end of the year](/fsa-deadline-last-day-to-order/).
 
 For the cash back, two things follow. Rakuten's terms for Walgreens, as read on December 22, 2026, do not mention FSA cards, so whether an order paid with one earns is not confirmed. And a code that Rakuten does not list may void the cash back, and with it a new member's $50 bonus. 25% off is worth more than 2% back, so use the code here and start the bonus with another order. Pharmacy items earn nothing.
 

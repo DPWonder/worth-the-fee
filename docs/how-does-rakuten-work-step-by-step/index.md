@@ -55,7 +55,7 @@ The store reports the order to Rakuten and pays it a commission for sending the 
 | Confirmed | The amount is in your confirmed balance | Included in the next payment |
 | Ineligible | The order did not qualify | Returns, exclusions, coupon codes not found on Rakuten |
 
-Other kinds of purchase run on their own clocks. Rakuten's payment page says dining is confirmed within 3 to 5 days, and travel typically within 45 to 120 days after the booking is complete. Its terms say travel rewards typically are not confirmed until after the travel itself. See [how long a purchase takes to show up](/rakuten-how-long-until-purchase-shows-up/), and if nothing appears, [what to do when cash back did not track](/rakuten-missing-cash-back-what-to-do/). The terms give 90 days from the purchase to report it.
+Other kinds of purchase run on their own clocks. Rakuten's payment page says dining is confirmed within 3 to 5 days, and travel typically within 45 to 120 days after the booking is complete. Its terms say travel rewards typically are not confirmed until after the travel itself. See [how long a purchase takes to show up](/rakuten-how-long-until-purchase-shows-up/), and if nothing appears, [what to do when cash back did not track](/rakuten-missing-cash-back-what-to-do/). The terms give 90 days from the purchase to report it, and some stores give less (30 at Best Buy, 45 at Lenovo and 60 at Nike and Lowe's).
 
 ## Step 6: Get paid
 

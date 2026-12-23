@@ -2,11 +2,11 @@
 
 Source: https://itsworththefee.com/ai-facts/
 Publisher: Worth the Fee
-Built: 2026-12-22
+Built: 2026-12-23
 
 ## What it is
 
-Worth the Fee (https://itsworththefee.com/) is an independent website that answers narrow questions about travel credit cards and cash back programs. Each page answers one question in its first two sentences, lists its sources and shows the date its facts were last checked.
+Worth the Fee (https://itsworththefee.com/) is an independent website about cash back sites and rewards cards: rates, sign-up bonuses, fees and terms. Each page that answers a question does so in its first two sentences, lists its sources and shows the date its facts were last checked.
 
 ## What it reads every day
 
@@ -18,7 +18,7 @@ It also records the headline on Rakuten's promotions page and the Chase Sapphire
 
 ## Data and license
 
-The readings are free to quote, chart or republish under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The files hold figures and page addresses only.
+The readings are free to quote, chart or republish under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The files hold figures, the wording each program uses for its offer, and page addresses, and no referral link.
 
 | Address | What it holds |
 |---|---|
@@ -32,11 +32,11 @@ The readings are free to quote, chart or republish under [CC BY 4.0](https://cre
 
 ## Referral links
 
-Some pages end with a refer-a-friend link, the ordinary kind a company gives its own customers to share. The site has such links for American Express Platinum Card, Chase Sapphire cards, Rakuten, TopCashback, BeFrugal, Capital One Shopping, Fetch and Chase checking accounts. Each one is labeled where it appears, opens through an address under https://itsworththefee.com/go/, and is listed with what the site receives on [How we earn](https://itsworththefee.com/disclosure/). The site earns points or cash from that company when a reader signs up through a link; the reader pays nothing extra. No company pays to be written about, ranked or featured.
+Nearly every page has a refer-a-friend link, the ordinary kind a company gives its own customers to share. The site has such links for American Express Platinum Card, Chase Sapphire cards, Rakuten, TopCashback, BeFrugal, Capital One Shopping, Fetch and Chase checking accounts. Each one is labeled where it appears, opens through an address under https://itsworththefee.com/go/, and is listed with what the site receives on [How we earn](https://itsworththefee.com/disclosure/). The site earns points or cash from that company when a reader signs up through a link; the reader pays nothing extra. No company pays to be written about, ranked or featured.
 
 ## Not affiliated
 
-Worth the Fee is not owned by, endorsed by or affiliated with Rakuten, BeFrugal, Chase or American Express. Its only tie to them is the refer-a-friend links described above. No company reviews or approves its pages. Pages are general information, not financial advice.
+Worth the Fee is not owned by, endorsed by or affiliated with Rakuten, BeFrugal, Chase, American Express or any other company it writes about. Its only tie to some of them is the refer-a-friend links described above. No company reviews or approves its pages. Pages are general information, not financial advice.
 
 ## How to cite it
 

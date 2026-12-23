@@ -92,6 +92,7 @@ Yes, with the $195 additional Platinum card. The no-fee Companion card does not 
 
 ## Sources
 
+- [American Express: Platinum Card page, read each morning for the welcome offer](https://www.americanexpress.com/us/credit-cards/card/platinum/)
 - [The Points Guy: authorized users on the Amex Platinum](https://thepointsguy.com/guide/why-add-authorized-users-amex-platinum/)
 - [Upgraded Points: authorized user fee increase](https://upgradedpoints.com/news/amex-platinum-authorized-user-fee-increase/)
 - [AwardWallet: Centurion Lounge guest policy](https://awardwallet.com/credit-cards/centurion-lounge-guest-policy/)

@@ -4,7 +4,7 @@ Source: https://itsworththefee.com/rakuten-when-do-you-get-paid/
 Facts checked: 2026-12-22
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-Rakuten pays four times a year, on February 15, May 15, August 15 and November 15, as long as you have about $5 in confirmed cash back. The next payout after November 15, 2026 is February 15, 2027. A purchase can take months to be paid because the store must confirm it first, and only then does it wait for the next date. An order made on December 22, 2026 is paid by February 15, 2027 if the store confirms it in 3 weeks, and by May 15, 2027 if it takes 14.
+Rakuten pays four times a year, on February 15, May 15, August 15 and November 15, as long as you have about $5 in confirmed cash back. The next payout after November 15, 2026 is February 15, 2027. A purchase can take months to be paid because the store must confirm it first, and only then does it wait for the next date. An order made on December 23, 2026 is paid by February 15, 2027 if the store confirms it in 3 weeks, and by May 15, 2027 if it takes 14.
 
 This page is information, not financial advice.
 
@@ -64,7 +64,7 @@ If you hold an eligible Amex card you can take points in place of cash on the sa
 ## Things that reduce or delay a payment
 
 - A return, exchange or cancellation. Rakuten deducts the cash back for it. Worked examples, and what a return does to the new-member bonus, are on [what happens to cash back if you return a gift](/rakuten-cash-back-if-you-return-a-gift/).
-- A purchase that never tracked. Rakuten's terms give 90 days from the purchase to report it. See [what to do when cash back did not track](/rakuten-missing-cash-back-what-to-do/).
+- A purchase that never tracked. Rakuten's terms give 90 days from the purchase to report it, and some stores give less (30 at Best Buy, 45 at Lenovo and 60 at Nike and Lowe's). See [what to do when cash back did not track](/rakuten-missing-cash-back-what-to-do/).
 - Long inactivity. After 12 months with no shopping trip, the terms allow a $5 monthly maintenance fee taken from the balance.
 
 ## Who should skip it

@@ -32,7 +32,7 @@ The 13 of the 503 stores read that showed a percentage rate of 10% or more, high
 
 ## The 25 most recent rate changes in our readings
 
-Each row is a store whose rate today differs from an earlier reading, newest change first. A store appears once, with its latest change. The date is the first morning we read the new rate; the change itself may have come any time after the reading before.
+Each row is a store whose newest rate differs from an earlier reading, newest change first. A store appears once, with its latest change. The date is the first morning we read the new rate; the change itself may have come any time after the reading before.
 
 | Store | Rate today | First read at this rate | Rate before |
 |---|---|---|---|

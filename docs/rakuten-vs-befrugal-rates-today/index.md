@@ -6,6 +6,10 @@ Publisher: Worth the Fee (independent; this page carries disclosed referral link
 
 On December 22, 2026, we read the headline cash back rate for 320 stores on both Rakuten and BeFrugal: BeFrugal's page showed the higher rate at 236, Rakuten's at 39, and 36 were tied. The other 9 showed a dollar amount in place of a percentage and were not compared. These are headline rates from each site's public store page, and many are "up to" rates that apply to some items only, so the higher headline is not always the higher payout on what you buy.
 
+New to both sites? A first $100 order brings more at Rakuten at 218 of the 219 stores where both sums can be worked out, because of its $50 bonus for joining through a member's link, if every item earns cash back. On a first $500 order it is 182 of 218.
+
+For one store and one order: type both at https://itsworththefee.com/rakuten-vs-befrugal-rates-today/#look-up and the page shows what each site's rate pays on it in dollars, new-member bonus included.
+
 ## Every store read at both sites on December 22, 2026
 
 | Store | Rakuten | BeFrugal | Higher headline |
@@ -335,6 +339,9 @@ On December 22, 2026, we read the headline cash back rate for 320 stores on both
 
 **Does Rakuten or BeFrugal pay more cash back today?**
 By headline rate on December 22, 2026, BeFrugal's page showed more at 236 of the 320 stores we read at both sites, Rakuten's showed more at 39, and 36 showed the same (31 of those showed no cash back at either site). 9 were not compared because a site showed a dollar amount in place of a percentage. Many of these are "up to" rates, which apply to some items only.
+
+**New to both: does a first order bring more at Rakuten or at BeFrugal?**
+By the headline rates read on December 22, 2026, a first $100 order brings somebody new more at Rakuten at 218 of 219 stores, and a first $500 order at 182 of 218. Rakuten adds a $50 bonus for people who join through a member's link and spend $50 within 90 days; BeFrugal, by its refer-a-friend page, adds $10 once you have earned $10 there. The sums hold only if every item earns cash back. After the first order, compare the two rates store by store.
 
 **Where is the gap between Rakuten and BeFrugal widest today?**
 In BeFrugal's favor, the widest gap on December 22, 2026 was at Temu (BeFrugal up to 45%, Rakuten 2%). In Rakuten's favor, it was at McAfee (BeFrugal up to 50%, Rakuten 70%). The gap is between the two headline figures, not between what a given item earns.

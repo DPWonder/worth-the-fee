@@ -1,11 +1,8 @@
-/* Store search and My stores (extras_search.py writes this to /find.js). No library, cookie or outside request.
-   The saved list lives in this browser's localStorage and in the page address after "#"; neither is sent to us. */
 (function () {
   var D = document, KEY = 'wtf_stores', data, wait, onAdd;
   function get(k) { try { return JSON.parse(localStorage.getItem(k)); } catch (e) {} }
   function set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); return 1; } catch (e) {} }
   function saved() { var a = get(KEY); return Array.isArray(a) ? a.map(String) : []; }
-  /* sent the way the site's other events are: nothing goes out for a visitor who turned analytics off */
   function ev(n, s) { try { gtag('event', n, { store: s, page_path: location.pathname, transport_type: 'beacon' }); } catch (e) {} }
   function el(t, c, x) { var e = D.createElement(t); e.className = c || ''; e.textContent = x || ''; return e; }
   function each(q, f) { [].forEach.call(D.querySelectorAll(q), f); }
@@ -28,8 +25,6 @@
     var n = saved().length;
     each('.mylink', function (a) { a.hidden = !n; a.title = 'My stores (' + n + ')'; a.setAttribute('aria-label', a.title); });
   }
-
-  /* search boxes */
   each('.find', function (box) {
     var inp = box.querySelector('input'), pan = box.querySelector('.findpanel'), ul = pan.firstChild, msg = pan.children[1],
       btn = box.querySelector('.findopen'), hits = [], cur = -1;
@@ -76,15 +71,12 @@
         if (inp.value) { inp.value = ''; show(); } else if (btn) { fold(); btn.focus(); }
       }
     };
-    /* a press inside the list must not take focus from the box, or the list would close before the click lands */
     pan.onmousedown = function (e) { e.preventDefault(); };
     inp.onblur = function () { open(0); mark(-1); if (!inp.value) fold(); };
     if (btn) btn.onclick = function () { box.classList.add('open'); btn.setAttribute('aria-expanded', true); inp.focus(); };
     box.classList.add('on');
   });
   badge();
-
-  /* "Watch this store" on a page about one store */
   var w = D.querySelector('[data-watch]'), meta = D.querySelector('.prose .meta'),
     slot = D.querySelector('span.watch') || (w && meta && meta.appendChild(el('span', 'watch')));
   if (w && slot) {
@@ -101,14 +93,11 @@
     b.onclick = function () {
       var l = saved(), i = l.indexOf(id);
       if (i < 0) { l.push(id); ev('watch_store', name); } else l.splice(i, 1);
-      /* no storage in this browser: the store is carried in the address of the My stores page */
       if (!set(KEY, l) && i < 0) location.href = go.href + '#stores=' + id;
       paint();
     };
     slot.appendChild(b);
     slot.appendChild(go);
-    /* Owner 2026-12-08: email rate alerts. The visitor sends one email from their own mailbox (that is the opt-in);
-       Worth the Fee writes back only when this store's Rakuten rate changes. No form, no password, no tracking. */
     var m = el('a', 'mailalert', 'Email me when it changes');
     m.href = 'mailto:team@itsworththefee.com?subject=' + encodeURIComponent('Rate alert: ' + name + ' [' + id + ']') +
       '&body=' + encodeURIComponent('Please email me when the Rakuten cash back rate at ' + name +
@@ -117,14 +106,11 @@
     slot.appendChild(m);
     paint();
   }
-
-  /* the My stores page */
   var page = D.getElementById('mylist');
   if (page) {
-    /* extras_search.py's script in the head took the list out of the address before the visit was counted */
     var mine = saved(), by = {}, shown = 0;
     if (!mine[0]) mine = (/stores=([^&]*)/.exec(window.wtfHash || location.hash) || ['', ''])[1].split(',');
-    var num = function (r) {   /* '4%' -> ['%', 4]; 'Up to $50' -> ['$', 50]; 'None' -> ['%', 0]; anything else -> null */
+    var num = function (r) {
       var m = /^(?:Up to )?(\$?)([\d.]+)(%?)$/.exec(r == 'None' ? '0%' : r);
       return m && [m[1] + m[3], +m[2]];
     };
@@ -132,7 +118,6 @@
       if (shown) try { history.replaceState(null, '', mine[0] ? '#stores=' + mine : location.pathname); } catch (e) {}
     };
     var draw = function () {
-      /* seen.r: what each store showed the last time the page was opened; seen.p: the same for the last earlier day */
       var seen = get('wtf_seen') || {}, old = (seen.d == data.day ? seen.p : seen.r) || {}, now = {}, t = el('table'),
         head = t.createTHead().insertRow(), body = t.createTBody();
       mine = mine.filter(function (x, i) { return by[x] && mine.indexOf(x) == i; });
@@ -163,10 +148,6 @@
     onAdd = function (s) { if (mine.indexOf(s[0]) < 0) { mine.push(s[0]); ev('watch_store', s[1]); } draw(); };
     load().then(function () { data.stores.forEach(function (s) { by[s[0]] = s; }); draw(); },
       function () { page.hidden = false; page.textContent = 'Could not load the rates. Try again in a moment.'; });
-    /* once the page has loaded, analytics is switched off for the rest of this page view, and only then does the list go
-       into the address: the list is never part of anything sent */
-    /* owner 2026-12-08: a returning watcher is counted once per visit (a yes, with no store names and no list) before
-       analytics is switched off, so return visits to My stores can be read */
     var back = !!get('wtf_seen');
     var late = function () {
       if (back) ev('mystores_return', 'returning');
@@ -179,17 +160,9 @@
     if (D.readyState == 'complete') late(); else addEventListener('load', late);
   }
 })();
-
-/* JOINBAR 2026-12-15 (owner): on a phone the first join button sits below the first screen (y 850 to 1410 of an 812 px
-   screen on every page measured). This shows that same button, with the page's own dated amount, in a slim bar until the
-   real one scrolls into view. It adds no text to any page's HTML. Pages held by an open test are skipped until
-   that test's last day (HELD). Owner chat 2026-12-20 (Dom: "fix the rate pages today"): the two rate pages (rates today by store,
-   rate history) left HELD, so the bar shows on them too. Presses arrive in GA as referral_click with position "bar". Undo: delete this block. */
 (function () {
   try {
     if (!window.matchMedia || !matchMedia('(max-width:768px)').matches) return;
-    /* a page: the last day its test is read. The day after, the bar shows there by itself (owner 2026-12-21: 28 pages, the join pages among
-       them, were still held for tests that had ended, because nobody trimmed the list). A new test adds its page with its read day. */
     var HELD = {'amex-platinum-digital-entertainment-credit-what-counts': '2026-12-22', 'amex-platinum-foreign-transaction-fees-abroad': '2026-12-22',
       'which-cash-back-site-pays-the-most-at-best-buy': '2026-12-22', 'rakuten-in-store-cash-back-how-it-works': '2026-12-27'};
     var until = HELD[location.pathname.replace(/^\/|\/$/g, '')];
@@ -197,7 +170,7 @@
     try { if (sessionStorage.getItem('wtf_bar_x')) return; } catch (e) {}
     var run = function () {
       try {
-        var a = document.querySelector('main a.btn[data-go]');   /* a join button only, never a rate link */
+        var a = document.querySelector('main a.btn[data-go]');
         if (!a || a.getBoundingClientRect().top < window.innerHeight) return;
         var st = document.createElement('style');
         st.textContent = '.joinbar{position:fixed;left:0;right:0;bottom:0;z-index:49;background:#fff;border-top:1px solid #cfcfcf;box-shadow:0 -2px 12px rgba(0,0,0,.1);padding:8px 10px;display:flex;align-items:center;gap:8px;font-size:12px;line-height:1.3;color:#444}.joinbar .btn{flex:0 1 auto;min-width:0;margin:0;white-space:normal;text-align:center}.joinbar span{flex:1 1 84px;min-width:0}.joinbar button{flex:0 0 32px;padding:0;font:inherit;font-size:20px;line-height:1;width:32px;height:32px;border:0;background:none;color:#444;cursor:pointer}@media(max-width:480px){.joinbar{flex-wrap:wrap;gap:6px 8px}.joinbar span{order:-2;flex:1 1 200px}.joinbar button{order:-1}.joinbar .btn{flex:1 1 100%}}';
@@ -206,25 +179,19 @@
         var l = document.createElement('a'); l.className = 'btn small'; l.rel = 'sponsored nofollow'; l.href = a.getAttribute('href');
         l.textContent = a.textContent; l.setAttribute('data-go', a.getAttribute('data-go')); l.setAttribute('data-pos', 'bar');
         var s = document.createElement('span'), q = a.closest && a.closest('.quickjoin');
-        /* only the part of the short line that belongs to this button's own program (a helper, 2026-12-22: another wording of the line
-           would have put Rakuten's $50 beside the Capital One Shopping button) */
         var own = {rakuten: 'Rakuten: ', capitaloneshopping: 'Capital One Shopping: '}[a.getAttribute('data-go')], qt = q && own ? q.textContent : '', at = qt.indexOf(own);
         var m = at >= 0 && qt.slice(at + own.length).match(/^(\$\d+[^;,(]{0,45}?)\s+for a new/), say = m ? m[1] : '';
-        if (!say) {   /* no quick line above this button: the amount and what it asks for, from the dated terms beside the button itself */
+        if (!say) {
           var k = a.getAttribute('data-go'), w = ((a.closest && a.closest('.minicta')) || a.parentElement).textContent;
           m = k == 'rakuten' ? w.match(/offered (\$\d+) to a new member [^;]*?spends (\$\d+) on qualifying/)
             : k == 'capitaloneshopping' ? w.match(/gave (\$\d+ in rewards) to a new user [^;]*?spends at least (\$\d+) /) : null;
           if (m) say = m[1] + ' after ' + m[2] + (k == 'rakuten' ? ' of qualifying purchases' : ' of purchases');
         }
-        /* Capital One Shopping pays nothing without its browser extension (owner 2026-12-22): the bar names that step too, and that no Android phone can add it */
         if (a.getAttribute('data-go') == 'capitaloneshopping') say = say.replace(/^(\$\d+ in rewards) after (\$\d+) of purchases$/, '$1: add its extension (computer or iPhone), spend $2');
         s.textContent = (say ? say + '. ' : '') + 'Referral link: we earn.';
         var x = document.createElement('button'); x.type = 'button'; x.setAttribute('aria-label', 'Close'); x.textContent = '×';
         x.onclick = function () { b.remove(); fit(); try { sessionStorage.setItem('wtf_bar_x', '1'); } catch (e) {} };
         b.appendChild(l); b.appendChild(s); b.appendChild(x); document.body.appendChild(b);
-        /* Owner 2026-12-22 (a helper pressed everything on a small phone): at 320 px half the cross was off the screen; the last lines of a page could not be
-           scrolled out from under the bars; a phone turned on its side, or back, left the bar over the headline or under the cookie notice; and it covered
-           the store list while somebody typed. fit() now runs at every such moment: where the bar sits, whether it shows, and the room below the page. */
         var seen = false, typing = false;
         var fit = function () {
           var c = document.querySelector('.cookiebar:not(.intop)'), h = c ? Math.ceil(c.getBoundingClientRect().height) : 0, on = document.body.contains(b);
@@ -237,7 +204,6 @@
         var field = function (e) { return /^(INPUT|TEXTAREA|SELECT)$/.test(e.target.tagName); };
         document.addEventListener('focusin', function (e) { if (field(e)) { typing = true; fit(); } });
         document.addEventListener('focusout', function (e) { if (field(e)) setTimeout(function () { typing = false; fit(); }, 250); });
-        /* away while one of the page's own buttons to the same place is on the screen (until 2026-12-22 only the first one counted) */
         var same = [].slice.call(document.querySelectorAll('main a.btn[data-go="' + a.getAttribute('data-go') + '"]'));
         if ('IntersectionObserver' in window) {
           var io = new IntersectionObserver(function (es) {

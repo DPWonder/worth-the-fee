@@ -89,6 +89,7 @@ No. Fees are not purchases, so the $895 does not count.
 
 ## Sources
 
+- [American Express: Platinum Card page, read each morning for the welcome offer](https://www.americanexpress.com/us/credit-cards/card/platinum/)
 - [American Express: Platinum Card cardmember agreement (PDF)](https://www.americanexpress.com/content/dam/amex/en-us/company/legal/cardmember-agreements/public-site-adhoc-2025-09-18/platinum-card-09-18-2025.pdf)
 - [Doctor of Credit: when issuers charge annual fees](https://www.doctorofcredit.com/issuers-charge-annual-fees-guide/)
 - [Doctor of Credit: annual fee refund rules by issuer](https://www.doctorofcredit.com/annual-fee-refund-rules-for-each-card-issuer/)

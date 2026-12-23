@@ -34,7 +34,7 @@ All read on December 22, 2026; the complaints are those of the last three years.
 
 ## What people complain about, and how to stay out of it
 
-- **Cash back that went missing or was canceled.** It is not final until the store confirms it, typically 3 to 14 weeks after the order (longer for travel), and a return or cancellation takes it away. Another coupon extension, or a code from elsewhere, can stop an order from tracking. Start each order at Rakuten, keep the confirmation email, and report a missing one within 90 days of the purchase: [what to do when cash back did not track](/rakuten-missing-cash-back-what-to-do/).
+- **Cash back that went missing or was canceled.** It is not final until the store confirms it, typically 3 to 14 weeks after the order (longer for travel), and a return or cancellation takes it away. Another coupon extension, or a code from elsewhere, can stop an order from tracking. Start each order at Rakuten, keep the confirmation email, and report a missing one within 90 days of the purchase, sooner at some stores (30 at Best Buy, 45 at Lenovo and 60 at Nike and Lowe's): [what to do when cash back did not track](/rakuten-missing-cash-back-what-to-do/).
 - **Accounts that were restricted.** The terms allow one account per person. Several accounts with the same name, address, payment method or PayPal account may be flagged as fraudulent referrals, and Rakuten may withhold bonuses or close them. An old Ebates account still counts as yours: sign in to that one.
 - **A bonus that did not arrive.** The new-member bonus is confirmed together with the cash back on the order that earned it, and returned orders do not count toward it. The conditions are on [how the sign-up and referral bonuses work](/rakuten-50-bonus-how-it-works/).
 

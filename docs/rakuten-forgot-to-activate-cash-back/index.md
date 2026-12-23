@@ -37,7 +37,7 @@ People sometimes click through and forget they did, or the extension was activat
 
 Rakuten separates two cases. A missing shopping trip means it has no record of the click. Missing cash back means the trip was recorded but the order shows $0 or ineligible.
 
-The help page points to the form for members who have gone through its checklist and still believe they should have earned. The first question on that checklist is whether cash back was activated before items went in the cart. Rakuten's terms set the deadline: contact Member Services within 90 days of the transaction. The terms also say that whether a purchase qualifies is at Rakuten's sole discretion.
+The help page points to the form for members who have gone through its checklist and still believe they should have earned. The first question on that checklist is whether cash back was activated before items went in the cart. Rakuten's terms set the deadline: contact Member Services within 90 days of the transaction. Some stores give less (30 at Best Buy, 45 at Lenovo and 60 at Nike and Lowe's). The terms also say that whether a purchase qualifies is at Rakuten's sole discretion.
 
 The form sits behind sign-in. Whether it accepts an order with no shopping trip, and whether Rakuten ever credits one as a courtesy, is not confirmed. Nothing in the help pages says it does.
 

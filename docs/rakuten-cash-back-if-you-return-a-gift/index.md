@@ -54,7 +54,7 @@ If the whole order is returned, the cash back in the third column is gone. The l
 | Sephora | 2% | $2 | $52 |
 | Target | 1% | $1 | $51 |
 
-The sums count items that earn the full rate, before tax and shipping. If only a part goes back, the terms pay on what you kept (section 7.1), but the help page says a partial return "may void Cash Back." Every store is on [Rakuten rates today](/rakuten-cash-back-rates-today-by-store/).
+The sums count items that earn the full rate, before tax and shipping. If only a part goes back, the terms pay on what you kept (section 7.1), but the help page says a partial return "may void Cash Back." At Nike and HP it does, for the whole order (their terms on Rakuten, read December 22, 2026). Every store is on [Rakuten rates today](/rakuten-cash-back-rates-today-by-store/).
 
 ## Why an exchange can cost more than a return
 
@@ -76,7 +76,7 @@ Is your first order a gift that may come back? Then meet the $50 with an order y
 
 ## If nothing was returned and the cash back is gone
 
-"Ineligible" on an item you kept can mean an excluded product or a coupon code from outside Rakuten. The terms give 90 days from the purchase to report it, for an order of December 22, 2026 until March 22, 2027, even if the cash back is still pending then: [missing cash back, what to do](/rakuten-missing-cash-back-what-to-do/).
+"Ineligible" on an item you kept can mean an excluded product or a coupon code from outside Rakuten. The terms give 90 days from the purchase to report it, for an order of December 22, 2026 until March 22, 2027, even if the cash back is still pending then, and some stores give less (30 at Best Buy, 45 at Lenovo and 60 at Nike and Lowe's): [missing cash back, what to do](/rakuten-missing-cash-back-what-to-do/).
 
 ## Quick answers
 

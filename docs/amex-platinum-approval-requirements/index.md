@@ -96,6 +96,7 @@ Not under Apply With Confidence. Amex runs a soft check first, and a hard inquir
 
 ## Sources
 
+- [American Express: Platinum Card page, read each morning for the welcome offer](https://www.americanexpress.com/us/credit-cards/card/platinum/)
 - [Upgraded Points: Amex Platinum credit score requirements](https://upgradedpoints.com/credit-cards/reviews/american-express-platinum-card/credit-score-requirements/)
 - [CNBC Select: Amex Platinum credit score](https://www.cnbc.com/select/amex-platinum-credit-score/)
 - [Bankrate: Amex Apply With Confidence](https://www.bankrate.com/credit-cards/issuers/amex-apply-with-confidence/)
