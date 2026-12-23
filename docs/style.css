@@ -218,6 +218,17 @@ nav[aria-label="Topics"] a { flex: none; white-space: nowrap; }
   nav[aria-label="Topics"] a { padding: 4px 9px; font-size: 14px; line-height: 20px; }
 }
 
+/* 2026-12-22: Rakuten first in the menu (build.py, topic_menu); on a phone Offers and More cash back stand beside it, so that all
+   three are seen without moving the row */
+nav.rkfirst .navmore span { display: none; }
+@media (max-width: 720px) {
+  nav.rkfirst a:first-child { order: -3; }
+  nav.rkfirst a.navoffers { order: -2; }
+  nav.rkfirst a.navmore { order: -1; }
+  nav.rkfirst .navmore span { display: inline; white-space: pre; }
+}
+.hubhead .daily + .member { margin-top: 16px; }   /* the Rakuten page: the members' paragraph below its daily pages */
+
 /* ---- Referral links inside rate tables, row badges, and the public-page link beside a card button (2026-12-01) ---- */
 a.tgo { font-weight: 700; white-space: nowrap; }
 .tbadge { display: inline-block; margin: 1px 0 1px 6px; padding: 1px 7px; border: 1px solid var(--line); border-radius: 999px; font-size: 11.5px; line-height: 1.5; font-weight: 600; color: var(--muted); white-space: nowrap; vertical-align: middle; }
