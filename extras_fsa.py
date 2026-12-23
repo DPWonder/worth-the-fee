@@ -179,8 +179,8 @@ def moving(g, c, end):
         return (f"Up to ${c} moves into 2027 if you stay in the job and signed up for 2027. Not signed up? Then at least ${n} must be left. Less than that, or more than ${c}? Spend by {e} what would be lost.",
                 f"Up to ${c} of what was left moves into 2027 if you still work there and signed up for 2027. Not signed up? Then at least ${n} must have been left.")
     if n and again == "no":
-        return (f"Up to ${c} moves into 2027 if you stay in the job and at least ${n} is left, even if you did not sign up for 2027. Less than ${n} left, or more than ${c}? Spend by {e} what would be lost.",
-                f"Up to ${c} of what was left moves into 2027 if you still work there and it was at least ${n}, even if you did not sign up for 2027.")
+        return (f"Up to ${c} moves into 2027 if you stay in the job and at least ${n} is left, even if you did not sign up for 2027. Less than ${n} left? Spend all of it by {e}. More than ${c}? Spend what is above that.",
+                f"Up to ${c} of what was left moves into 2027 if at least ${n} was left and you still work there, even if you did not sign up for 2027.")
     if n:
         return (f"Up to ${c} can move into 2027 if you stay in the job and at least ${n} is left. Not signed up for 2027?{more} Ask, or spend it by {e}, like anything above ${c} or under ${n}.",
                 f"Up to ${c} of what was left can move into 2027 if you still work there and it was at least ${n}. Not signed up for 2027?{more} Ask before you count on it.")
@@ -211,6 +211,10 @@ def data():
             x["again"] = f"{g['least']} {g['again']}".strip()      # "must", "no", "50 no", "50 or", "25 ask", "25", ""
             if g["note"].startswith("once"):
                 x["once"] = 1
+            if g["url"] not in (x["url"], x.get("dates")):
+                x["paper"] = [g["url"], g["read_at"][:10]]      # the page that says for whom the rest moves, when it is not one of the two linked already
+            if g["note"].endswith("canceled? ask"):
+                x["unless"] = "canceled for the new year? ask"
         w = notes.pop(r["name"], None)
         if w:
             x["notice"] = [w["text"], w["until"], w["url"]]
@@ -409,7 +413,7 @@ def _dates(x):
     if isinstance(x["carry"], int):
         a = x.get("again", "")
         n = re.match(r"\d*", a).group()
-        out.append((f"${n} to" if n else "up to") + f" ${x['carry']} " + ("can move on (ask whether you have to sign up again)" if own and (not a or a.endswith("ask")) else "moves on" + (", only if you sign up again" if a == "must" else ", or less if you sign up again" if a.endswith("or") else ", once" if x.get("once") else "")))
+        out.append((f"${n} to" if n else "up to") + f" ${x['carry']} " + ("can move on (ask whether you have to sign up again)" if own and (not a or a.endswith("ask")) else "moves on" + (", only if you sign up again" if a == "must" else ", or less if you sign up again" if a.endswith("or") else ", once" if x.get("once") else f" ({x['unless']})" if x.get("unless") else "")))
     if not own:
         return "Set by your employer" + (f" (its page names: {'; '.join(out)})" if out else "")
     t = "; ".join(out) or "not stated"
@@ -537,7 +541,7 @@ def box(b, d=None):
             'Money in an HSA does not expire, and a dependent care FSA has other rules.</p><datalist id="fs-plans"></datalist><datalist id="fs-stores"></datalist><div id="fs-out" aria-live="polite"></div>'
             '<button type="button" id="fs-print" hidden>Print with the questions to ask</button></div>'
             f'{lists(d)}<p class="fsfine">Read on public pages, nearly all of them the plans\' and stores\' own. The papers of your own plan decide. Keep the receipt: it has to show the day, the item and the price. '
-            'An item cancelled or sent back after the last day can cost you that money. What you type stays on your screen.</p></div>'
+            'An item canceled or sent back after the last day can cost you that money. What you type stays on your screen.</p></div>'
             f'<script>document.addEventListener("DOMContentLoaded",function(){{{b.served(JS.read_text()).strip()}}});</script>')
 
 

@@ -154,6 +154,7 @@
       q = para(['', 'Read it there: '], out);
       if (x) link(q, x.url, x.runs && x.kind != 'company' ? n.split(':')[0] : n);
       if (x && x.dates) link(q, x.dates, x.day == 'split' ? 'its other paper' : 'its dates');
+      if (x && x.paper) link(q, x.paper[0], 'on the money left over (read ' + long(num(x.paper[1])) + ')');
       if (x && x.notice && now <= num(x.notice[1])) link(q, x.notice[2], 'about the closed system');
       if (y) link(q, y.url, m);
     }
