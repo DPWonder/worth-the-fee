@@ -31,7 +31,7 @@ Each 175,000 in this table was worded "as high as" and asked for $12,000 in the 
 
 Both pages list the same four steps after approval: find out your offer amount, accept the card with that offer, spend $12,000 in 6 months, receive the points. Both also carry the line "Welcome offers vary and you may not be eligible for an offer."
 
-The Gold Card on Amex's public page, read December 22, 2026: as high as 100,000 Membership Rewards points after $8,000 in purchases in the first 6 months, with a $325 annual fee. How its referral route compares is on [Amex Gold referral offer vs public offer](/amex-gold-referral-link-december-2026/).
+The Gold Card on Amex's public page, read December 23, 2026: as high as 100,000 Membership Rewards points after $8,000 in purchases in the first 6 months, with a $325 annual fee. How its referral route compares is on [Amex Gold referral offer vs public offer](/amex-gold-referral-link-december-2026/).
 
 ## Why the two numbers differ
 
@@ -54,10 +54,10 @@ Amex's pages say "you may not be eligible for an offer". Someone who has had the
 ## Quick answers
 
 **What is the Amex Platinum welcome offer in December 2026?**
-Amex's Platinum Card page, read December 22, 2026: as high as 175,000 Membership Rewards points after $12,000 in purchases in the first 6 months, with an $895 annual fee. Its pre-qualify check, read December 21, said up to 150,000 points. Your own number is shown before you accept, and it can be lower. Many review articles still quote readings from months earlier; this page takes the figure from Amex's public page each day it can be read, and the table above lists earlier readings with their dates.
+Amex's Platinum Card page, read December 23, 2026: as high as 175,000 Membership Rewards points after $12,000 in purchases in the first 6 months, with an $895 annual fee. Its pre-qualify check, read December 21, said up to 150,000 points. Your own number is shown before you accept, and it can be lower. Many review articles still quote readings from months earlier; this page takes the figure from Amex's public page each day it can be read, and the table above lists earlier readings with their dates.
 
 **Is the Amex Platinum referral offer higher than the public offer right now?**
-The last two readings, side by side: Amex's public card page, read December 22, 2026: as high as 175,000 Membership Rewards points after $12,000 in purchases in the first 6 months, with an $895 annual fee. Its referral page, last read December 16, 2026: as high as 175,000 points after $12,000 in 6 months. Amex shows your own number either way.
+The last two readings, side by side: Amex's public card page, read December 23, 2026: as high as 175,000 Membership Rewards points after $12,000 in purchases in the first 6 months, with an $895 annual fee. Its referral page, last read December 16, 2026: as high as 175,000 points after $12,000 in 6 months. Amex shows your own number either way.
 
 **What is the Amex Platinum annual fee?**
 $895 for the basic card, as read on Amex's Platinum Card page on December 22, 2026.
