@@ -110,8 +110,8 @@ def day(store):
 
 
 def tokens(text):
-    """{{terms:Store}} -> December 23, 2026"""
-    return re.sub(r"\{\{terms:([^}]+)\}\}", lambda m: f"{day(m.group(1).strip()):%B %-d, %Y}", text) if "{{terms:" in text else text
+    """{{terms:Store}} -> December 23, 2026; {{terms:Store|Store|Store}} -> the oldest of their days, for a sentence about several stores"""
+    return re.sub(r"\{\{terms:([^}]+)\}\}", lambda m: f"{min(day(s.strip()) for s in m.group(1).split('|')):%B %-d, %Y}", text) if "{{terms:" in text else text
 
 
 def for_page(page):

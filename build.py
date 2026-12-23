@@ -866,6 +866,7 @@ def live_tokens(text, where=""):
     cannot go stale. A store name that is not in the readings stops the build, so a typo is seen the same day."""
     if "{{" not in text:
         return text
+    text = extras_reported.tokens(text, where)   # a raised-rate day another site has reported, before, on and after it (owner 2026-12-23); first, because {{until:}} may hold one
     text = extras_claims.tokens(text, where)   # how long each store lets a member report missing cash back (owner 2026-12-22)
     text = extras_fsa.tokens(text)   # how many FSA plans name which day (owner 2026-12-23)
     text = terms_seen.tokens(text)   # the newest morning on which a store's terms were still the text a person compared with the page (owner 2026-12-23)
@@ -3346,6 +3347,9 @@ SHORT_HERE = {
     "Budget": "gift cards, bought or redeemed, earn nothing",
     "Verizon": "upgrades, bring-your-own-device and prepaid orders, accessories, subscriptions, orders by phone or chat and gift cards earn nothing",
     "Aerie": "gift cards, bought or redeemed, and the part paid with rewards earn nothing, and a coupon code that is not on Rakuten voids the cash back",
+    "Fenty Beauty": "gift cards and donations earn nothing",
+    "Kendra Scott": "gift cards earn nothing, and a code not listed on Rakuten may void the cash back",
+    "Pandora": "Limited Time, Last Chance and Final Sale items, gift cards bought or redeemed, and codes containing UNI, STUB or MIL earn nothing",
 }
 
 
@@ -3486,8 +3490,9 @@ def season_line(path):
     links = []
     if today <= "2026-12-15":
         links.append(f'<a href="{BASE}rakuten-green-monday-cash-back-2026/">Green Monday, December 14</a>')
-    if today <= "2026-12-25":
-        links.append(f'<a href="{BASE}rakuten-christmas-cash-back-2026/">Christmas cash back: which stores are up</a>')
+    if today <= "2027-01-03":   # owner 2026-12-23: that page answers "after Christmas" now
+        links.append(f'<a href="{BASE}rakuten-christmas-cash-back-2026/">' + ("after Christmas: 14 stores reported at 10% on Rakuten for December 26"
+                     if today <= "2026-12-26" else "after Christmas: what 14 stores paid on Rakuten on December 26") + "</a>")
     if today <= "2026-12-31":
         links.append(f'<a href="{BASE}when-does-the-rakuten-50-bonus-offer-end/">when the Rakuten $50 bonus offer ends (December 31)</a>')
     if not path and today <= "2027-03-31":   # owner 2026-12-23: the home page is the one page Google holds, and nothing there led to this one
@@ -3777,6 +3782,8 @@ def home_answers():
         return
     qa = []
     for row in csv.DictReader(f.open()):
+        if EVENT_ENDS.get(row["slug"], "9999") < date.today().isoformat():   # owner 2026-12-23: a question about an event leaves this page with the event
+            continue
         pg = OUT / row["slug"] / "index.html"
         page = pg.read_text() if pg.exists() else ""
         m = re.search(r'<meta name="description" content="([^"]*)"', page)
@@ -4854,7 +4861,7 @@ EVENT_ENDS = {"rakuten-black-friday-cash-back-2026": "2026-11-27", "rakuten-trav
               "rakuten-big-deal-reveal-stores-vs-befrugal-capital-one-shopping": "2026-12-06", "rakuten-green-monday-cash-back-2026": "2026-12-14",
               "rakuten-free-shipping-day-2026": "2026-12-14", "rakuten-super-saturday-cash-back-2026": "2026-12-19",
               "rakuten-triple-cash-back-december-2026": "2026-12-21", "christmas-order-by-dates-2026-by-store": "2026-12-24",
-              "rakuten-cash-back-last-minute-gifts-december-2026": "2026-12-25", "rakuten-christmas-cash-back-2026": "2026-12-25"}
+              "rakuten-cash-back-last-minute-gifts-december-2026": "2026-12-25", "rakuten-christmas-cash-back-2026": "2027-01-03"}
 
 
 def related_html(pg, pages, k=6):

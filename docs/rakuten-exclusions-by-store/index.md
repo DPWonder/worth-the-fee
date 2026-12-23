@@ -46,7 +46,7 @@ The 109 stores in alphabetical order, each with the day its terms were read and 
 | Columbia | Dec 23 | Star Wars items, gift cards and pro or employee orders earn nothing. |
 | Crate & Barrel | Dec 2 | Furniture earns 2.5% with no promotional rate increases, and gift cards earn nothing. |
 | CVS | Dec 23 | Prescriptions, gift cards, CarePass sign-ups and orders placed in the CVS app earn nothing. |
-| Dermstore | Dec 2 | Gift cards, high-volume orders and orders for resale earn nothing. |
+| Dermstore | Dec 23 | Gift cards, high-volume orders and orders for resale earn nothing. |
 | Dick's Sporting Goods | Dec 23 | Gift cards, warranties, services and Huckberry or Yeezy items earn nothing, and neither do 15 or more of one item. |
 | Dyson | Dec 23 | Refurbished items, spare parts, accessories and gift cards earn nothing, and only the US site earns. |
 | e.l.f. Cosmetics | Dec 2 | A coupon or promo code not listed on Rakuten may void the cash back. |
@@ -64,7 +64,7 @@ The 109 stores in alphabetical order, each with the day its terms were read and 
 | Hollister | Dec 4 | Gift cards and anything paid for with a gift card earn nothing. |
 | Hotels.com | Dec 23 | Using any coupon code, airfare, travel agent bookings and gift cards earn nothing. |
 | HSN | Dec 23 | Gift cards, services, protection plans, warranties and orders for resale earn nothing. |
-| Hydro Flask | Dec 5 | A coupon or promo code not listed on Rakuten may void the cash back. |
+| Hydro Flask | Dec 23 | A coupon or promo code not listed on Rakuten may void the cash back. |
 | iHerb | Dec 23 | Orders placed in the iHerb app or with a customer referral code earn nothing. |
 | IHG | Dec 23 | Rooms paid with points and special negotiated rates earn nothing, and a change made at the hotel voids the cash back. |
 | Jared | Dec 10 | Protection plans, Gold Exchange, gift cards and Pandora, Alex and Ani and John Hardy items earn nothing. |
@@ -121,12 +121,12 @@ The 109 stores in alphabetical order, each with the day its terms were read and 
 | Ticketmaster | Dec 11 | Presales, the first 24 hours of an on-sale, add-ons and season tickets earn nothing, and only one purchase a month counts. |
 | Timberland | Dec 4 | Gift cards and anything paid for with a gift card earn nothing. |
 | Torrid | Dec 4 | Gift packaging, donations, gift cards and anything paid with a gift card earn nothing. |
-| Tory Burch | Dec 4 | Gift cards, face masks and bulk orders earn nothing. |
+| Tory Burch | Dec 23 | Gift cards, face masks and bulk orders earn nothing. |
 | Trip.com | Dec 2 | Domestic flights, taxes and oil fees earn nothing. |
 | TurboTax | Dec 2 | Free and state filings earn nothing, and the return has to be filed within 7 days of the click. |
 | Udemy | Dec 2 | Free courses, including ones made free by a coupon, and Udemy for Business enrollments earn nothing. |
 | UGG | Dec 4 | Gift cards, employee orders, resale orders and orders outside the US and Canada earn nothing. |
-| Under Armour | Dec 2 | Only orders shipped to the United States earn, and a coupon code not listed on Rakuten earns nothing. |
+| Under Armour | Dec 23 | Only orders shipped to the United States earn, and a coupon code not listed on Rakuten earns nothing. |
 | Viator | Dec 23 | Theme park tickets and virtual tours earn nothing, and so does a booking that uses a discount code. |
 | Vitamix | Dec 2 | Commercial blenders, containers and accessories and warranties earn nothing. |
 | Vrbo | Dec 23 | Bookings under $20, listing renewals and refer-a-friend codes starting with RAF earn nothing. |

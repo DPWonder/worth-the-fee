@@ -6,7 +6,7 @@ Publisher: Worth the Fee (independent; this page carries a disclosed referral li
 
 On December 23, 2026, Rakuten's page for NARS showed 6% cash back. In our 22 daily readings since Dec 2 it has ranged from 2% to 15% (the high last seen Dec 21). BeFrugal's page for NARS showed 6% cash back the same morning.
 
-For December 26, 2026, Upgraded Points lists NARS among 14 stores at 10% cash back on Rakuten; this site looked on December 22 and found no page of Rakuten's own about it.
+For December 26, 2026, Upgraded Points lists NARS among 14 stores at 10% cash back on Rakuten; this site looked on December 23 and found no page of Rakuten's own about it.
 
 ## Every reading of NARS
 
