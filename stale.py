@@ -232,7 +232,9 @@ def main():
         bands["0-1" if age <= 1 else "2-7" if age <= 7 else "8-14" if age <= 14 else "15+"] += 1
         fresh_top = bool(b.multi_today(pg) or b.store_today(pg))
         title_wrong = [] if DATED.search(pg["title"]) else wrong_rates(pg["title"])
-        says_today = bool(TODAYISH.search(pg["title"])) and age > 2 and not fresh_top
+        # a description that takes its day from the morning's reading answers the title by itself (12-22: the Cyber Monday shoe page would have been called every day)
+        fills = bool(re.search(r"\{\{(?:rates_read|rkbonus:day|bf:day)\}\}", (ROOT / "content" / f"{pg['slug']}.md").read_text().split("---", 2)[1]))
+        says_today = bool(TODAYISH.search(pg["title"])) and age > 2 and not fresh_top and not fills
         desc_wrong = wrong_rates(pg.get("description", "")) if not b.store_today(pg) else []
         e = earn.get(pg["slug"], (0, 0))
         earner = ((e[0] >= 2 or e[1] >= 1) and age > EARN_DAYS and not fresh_top

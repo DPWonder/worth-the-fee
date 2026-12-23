@@ -1,15 +1,15 @@
 ---
 title: Can you join Rakuten today and earn cash back on an order the same day?
 slug: join-rakuten-today-earn-cash-back-same-day
-description: Yes, read December 21, 2026: a new member can shop and earn the day they join, during Triple Cash Back too, and a same-day order counts toward the {{rkbonus:now}} bonus.
+description: "Yes, read {{rkbonus:day}}: a new member can shop and earn the day they join, and a same-day order counts toward the {{rkbonus:now}} bonus."
 topic: rakuten
 cta: rakuten
 checked: 2026-12-21
 ---
 
-Yes. On December 21, 2026, Rakuten's referral page again showed $50 after $50 of qualifying purchases made within 90 days of joining, so a December 21 sign-up has to about March 21, 2027, and its promotions page was running Triple Cash Back on last-minute gifts. On December 5, 2026 that included Rakuten's Triple Cash Back stores: an account opened that morning could earn 9% at Foot Locker (was 3%) on its first order. Rakuten's join article says that once you sign up "you can start shopping and earning Cash Back on qualifying purchases," and its bonus terms count purchases made within 90 days of signing up, with no waiting period named. An order placed the day you join can earn cash back and count toward the new-member bonus if cash back is activated first and the order tracks; the money arrives months later.
+Yes. An order placed the day you join Rakuten can earn cash back and count toward the new-member bonus, if cash back is activated first and the order tracks. The money arrives months later. Rakuten's join article says that once you sign up "you can start shopping and earning Cash Back on qualifying purchases," and its bonus terms name no waiting period. Read {{rkbonus:day}}, its referral page showed {{rkbonus:now}} for a new member who joins through a member's link and makes {{rkbonus:spend}} of qualifying purchases within {{rkbonus:window}}.
 
-This page is information, not financial advice. The referral offer and the promotions page headline were re-read on December 21, 2026; the other offer pages on December 5, 2026; the help articles and the payment table below were read on November 29, 2026. Offers and rates change.
+This page is information, not financial advice. The referral offer is read every morning; the other offer pages were read on December 5, 2026; the help articles and the payment table below were read on November 29, 2026. Offers and rates change.
 
 ## What a December 5, 2026 sign-up gets
 
