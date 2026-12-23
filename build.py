@@ -5059,7 +5059,7 @@ def build():
                 p["body"] = p["body"].replace(f'\n| {g["store"]} | ', f'\n| [{g["store"]}](/{sl}/) | ', 1)
     (OUT / "og").mkdir()
     (OUT / "pin").mkdir()
-    shutil.copy(og.make("default", "Cash back rates and card fees, read at the source", "Independent. Sourced. Dated."), OUT / "og" / "default.png")
+    shutil.copy(og.make("default", "Cash back rates, bonuses and card fees, each with its source", "Independent. Sourced. Dated."), OUT / "og" / "default.png")
     for p in pages:
         shutil.copy(og.make(p["slug"], p["title"], TOPICS[p["topic"]]["label"]), OUT / "og" / (p["slug"] + ".png"))
         shutil.copy(og.make_pin(p["slug"], p["title"], TOPICS[p["topic"]]["label"], p["description"]), OUT / "pin" / (p["slug"] + ".png"))

@@ -1,6 +1,6 @@
 # Worth the Fee
 
-The site https://itsworththefee.com: cash back rates, sign-up bonuses and card fees, read on each company's own pages and dated.
+The site https://itsworththefee.com: cash back rates, sign-up bonuses and card fees, each with its source and the day it was read.
 
 ## Open data: daily cash back rates (CC BY 4.0)
 
