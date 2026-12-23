@@ -364,3 +364,17 @@ nav[aria-label="Topics"] a.navoffers { font-weight: 600; }
 th { text-transform: none; letter-spacing: 0; font-size: 14px; }
 .fcols h4 { text-transform: none; letter-spacing: 0; font-size: 15px; }
 a.tgo, .tag, .num { font-weight: 600; }
+:root { --edge: rgba(18, 35, 63, .24); }
+@media (prefers-color-scheme: dark) { :root { --edge: rgba(143, 182, 245, .32); } }
+@media (max-width: 480px) {
+  .tablewrap table { font-size: 14px; }
+  .tablewrap th { font-size: 13px; }
+  .tablewrap th, .tablewrap td { padding: 9px 7px; }
+  .prose > .tablewrap, .readtoday > .tablewrap {
+    background: linear-gradient(to right, var(--bg) 60%, transparent) 0 0, linear-gradient(to left, var(--bg) 60%, transparent) 100% 0,
+      linear-gradient(to right, var(--edge), transparent) 0 0, linear-gradient(to left, var(--edge), transparent) 100% 0;
+    background-repeat: no-repeat; background-size: 24px 100%, 24px 100%, 14px 100%, 14px 100%; background-attachment: local, local, scroll, scroll;
+  }
+}
+.prose pre { white-space: pre-wrap; }
+.prose code { overflow-wrap: anywhere; }
