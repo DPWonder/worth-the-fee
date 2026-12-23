@@ -754,6 +754,19 @@ def payday_tokens(text):
         f" if the store confirms it in 3 weeks, and by {long(late)} if it takes 14." if soon != late else ", whether the store confirms it in 3 weeks or in 14."))
 
 
+def until_tokens(text, where=""):
+    """{{until:2026-12-28|<words up to the end of that day>|<words from the next day on>}}: a sentence about a last day changes by itself with the first
+    build after it (owner chat 2026-12-22: the FSA page gives Walgreens' last day, and nobody should have to retype it on December 29). The calendar
+    decides, as with {{payday}}. Either wording may be empty and may hold another mark ({{rate:Store}}), never a bar."""
+    if "{{until:" not in text:
+        return text
+    today, part = date.today().isoformat(), r"((?:[^|{}]|\{\{[^{}|]*\}\})*)"
+    text = re.sub(r"\{\{until:(20\d\d-\d\d-\d\d)\|" + part + r"\|" + part + r"\}\}", lambda m: m.group(3 if today > m.group(1) else 2), text)
+    if "{{until:" in text:
+        raise SystemExit(f"a {{{{until:day|before|after}}}} mark is not written right ({where})")
+    return text
+
+
 def amex_tokens(text, where=""):
     """{{amexpub:day}} {{amexpub:platinum}} {{amexpub:gold}}: the welcome offer on Amex's own public card pages in the newest reading of
     amex_public.py, with the day of that reading (owner review 2026-12-22). The day is the older one when the two cards were last read on different days."""
@@ -807,7 +820,7 @@ def live_tokens(text, where=""):
     cannot go stale. A store name that is not in the readings stops the build, so a typo is seen the same day."""
     if "{{" not in text:
         return text
-    text = item_tokens(chase_tokens(amex_tokens(text, where), where), where)
+    text = item_tokens(chase_tokens(amex_tokens(until_tokens(text, where), where), where), where)
     text = bonus_tokens(card_tokens(wait_tokens(bf_tokens(text, where), where), where), where)
     text = payday_tokens(raises.fill(text, where))   # owner 2026-12-21: how long raised rates last, counted from every morning's reading
 

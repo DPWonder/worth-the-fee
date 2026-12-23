@@ -26,14 +26,14 @@ The Wells Fargo Bilt Mastercard ended on February 6, 2026. Three cards replaced 
 | Everything else | 1x; 3x on gas, streaming, online grocery | 1x | 1x |
 | Main credit | Up to $100 a year on Chase Travel hotels | None | Up to $100 a year on Bilt Travel hotels, $50 each half-year, two-night stays |
 | Lounge access | None | None | None |
-| Transfer partners | 16 programs: United, Southwest, Hyatt at 4:3 | 18 airlines and 7 hotel programs: United, Southwest, Alaska's Atmos Rewards, Hyatt at 1:1 until December 31, 2026 | Same as Blue |
+| Transfer partners | 16 programs: United, Southwest, Hyatt at 4:3 | 18 airlines and 7 hotel programs: United, Southwest, Alaska's Atmos Rewards, Hyatt at 1:1 until December 31, 2026{{until:2026-12-31||, then 4:3}} | Same as Blue |
 | Foreign transaction fee | None | None | None |
 
 The $495 Palladium earns 2x on everyday purchases and adds Priority Pass, a $400 hotel credit and $200 of Bilt Cash a year. From January 15, 2027 Bilt replaces those two with $600 of Bilt Cash, and the Obsidian's hotel credit becomes $100 of Bilt Cash.
 
 ## How rent earns points
 
-Bilt gives two options, and a cardholder can switch between them month to month.
+{{until:2026-12-31|Bilt gives two options, and a cardholder can switch between them month to month.|Cards opened by December 31, 2026 have two options, and their holders can switch between them month to month. Newer cards have only the first.}}
 
 **Housing-only.** The rate on rent depends on other card spending that month, as a share of the rent:
 
@@ -71,7 +71,7 @@ The Preferred figures leave out gas, streaming and Chase Travel bonuses, which w
 
 - **Card spending near or above the rent each month:** a Bilt card. Rent earns 1 to 1.25 points per dollar, on a $0 card if wanted.
 - **Card spending under a quarter of the rent:** the Preferred, or no change. Bilt pays 250 points a month at that level.
-- **Wants Hyatt at 1:1:** Bilt, but only through December 31, 2026. From January 1, 2027 Bilt moves to 4:3, the same as the Preferred.
+- **Wants Hyatt at 1:1:** {{until:2026-12-31|Bilt, but only through December 31, 2026. From January 1, 2027 Bilt moves to 4:3, the same as the Preferred.|Neither. Bilt gave 1:1 through December 31, 2026. From January 1, 2027 it is 4:3 by The Points Guy's report, the same as the Preferred.}}
 - **Wants Alaska or Hawaiian miles:** Bilt. Chase has no Atmos Rewards transfer.
 - **Wants trip cancellation cover of up to $10,000 per traveler and primary rental car cover:** the Preferred. See its [travel insurance](/chase-sapphire-preferred-travel-insurance/). The Bilt pages read list trip delay cover on the Obsidian and rental cover on the Blue without amounts.
 - **Does not want to track tiers, Bilt Cash and yearly rule changes:** the Preferred. Its rates do not depend on a monthly ratio.
@@ -94,7 +94,7 @@ It has no rent reward. Whether a landlord takes cards, and at what fee, depends 
 Yes. The Bilt Blue has no annual fee and earns up to 1.25 points per dollar on rent, depending on other spending.
 
 **Do Bilt points transfer to Hyatt at 1:1?**
-Yes until December 31, 2026. The Points Guy reports the rate drops to 4:3 on January 1, 2027.
+{{until:2026-12-31|Yes until December 31, 2026. The Points Guy reports the rate drops to 4:3 on January 1, 2027.|Not anymore. They did until December 31, 2026. The Points Guy reported 4:3 from January 1, 2027.}}
 
 ## Sources
 

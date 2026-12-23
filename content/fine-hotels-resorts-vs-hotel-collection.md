@@ -7,7 +7,7 @@ cta: amex
 checked: 2026-11-20
 ---
 
-The Hotel Collection usually costs less, so the $300 half-year credit covers a larger share of the bill. Fine Hotels + Resorts gives more at the hotel, mainly daily breakfast for two and a guaranteed 4 p.m. checkout, and until January 1, 2027 it is the only one of the two that works for a one-night stay.
+The Hotel Collection usually costs less, so the $300 half-year credit covers a larger share of the bill. Fine Hotels + Resorts gives more at the hotel, mainly daily breakfast for two and a guaranteed 4 p.m. checkout{{until:2026-12-31|, and until January 1, 2027 it is the only one of the two that works for a one-night stay.|. Since January 1, 2027 both need two nights for the credit.}}
 
 This page is information, not financial advice.
 
@@ -37,7 +37,7 @@ Benefit lists are from AwardWallet (August 2026) and The Points Guy (July 2026).
 
 ## The January 2027 change
 
-Through December 31, 2026, a single night at a Fine Hotels + Resorts hotel can earn the credit. Amex's hotel credit page states: "Effective January 1, 2027, Fine Hotels + Resorts bookings will require a minimum two-night stay". After that date both programs need two nights.
+{{until:2026-12-31|Through December 31, 2026, a single night at a Fine Hotels + Resorts hotel can earn the credit. Amex's hotel credit page states|Until December 31, 2026, a single night at a Fine Hotels + Resorts hotel could earn the credit. Amex's hotel credit page gave notice of the change}}: "Effective January 1, 2027, Fine Hotels + Resorts bookings will require a minimum two-night stay". {{until:2026-12-31|After that date both programs need two nights.|Now both programs need two nights.}}
 
 This matters for the sums. At a hotel that charges $500 a night, one night with a $300 credit costs $200 before taxes. Two nights with the same credit cost $700. From 2027 the one-night use is gone.
 
@@ -51,7 +51,7 @@ It depends on what you want the credit to do.
 
 **To get the most at the hotel.** Fine Hotels + Resorts gives breakfast for two each morning and a checkout you can count on. Amex puts the average value of the program's benefits at $550 per stay, based on two-night stays. That is Amex's own figure, and it assumes you would have paid for those things.
 
-**For one night, through December 31, 2026.** Only Fine Hotels + Resorts works.
+{{until:2026-12-31|**For one night, through December 31, 2026.** Only Fine Hotels + Resorts works.|**For one night.** Neither earns the credit on a booking made since January 1, 2027.}}
 
 Before booking, compare the Amex Travel price with the price elsewhere. AwardWallet notes that Amex Travel prices can differ from the hotel's own price, sometimes by a lot. A $300 credit on a rate that is $150 higher is a $150 credit.
 
@@ -77,7 +77,7 @@ For a worked example on one destination, see [the Hawaii trip page](/amex-platin
 No. Breakfast for two is a Fine Hotels + Resorts benefit. The Hotel Collection gives up to $100 to spend at the hotel.
 
 **Can a one-night stay earn the Amex Platinum hotel credit?**
-Only at Fine Hotels + Resorts, and only until January 1, 2027. After that both programs need two nights.
+{{until:2026-12-31|Only at Fine Hotels + Resorts, and only until January 1, 2027. After that both programs need two nights.|Not on a booking made since January 1, 2027: both programs need two nights. Until then one night was enough at Fine Hotels + Resorts.}}
 
 **Can you use the whole $600 on one stay?**
 No. It comes as up to $300 in each half of the year, so one stay uses one piece.

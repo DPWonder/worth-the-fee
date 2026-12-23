@@ -58,7 +58,7 @@ These are one site's estimates of an average, not prices. A single award can com
 
 - **Wyndham.** The Points Guy values a point at 0.55 cents. AwardWallet's users report 1.33 cents on average, and more at some all-inclusive resorts.
 - **Marriott.** The Points Guy says 0.75 cents; AwardWallet's users average 0.93 cents.
-- **Transfer bonuses.** As read on December 22, 2026, AwardWallet and Frequent Miler listed one: 40% to Virgin Atlantic, through December 30, 2026. Three others have ended: 30% to the Avios programs on December 1, 80% to IHG and 30% to Wyndham on December 3. None was confirmed on a Chase page. With an 80% bonus, IHG came to about 1.08 cents per Chase point at The Points Guy's value. Check the transfer screen for the ratio that applies to you.
+- **Transfer bonuses.** As read on December 22, 2026, AwardWallet and Frequent Miler listed one: 40% to Virgin Atlantic, {{until:2026-12-30|through December 30, 2026. Three others have ended|set to end on December 30, 2026. Three others had ended before}}: 30% to the Avios programs on December 1, 80% to IHG and 30% to Wyndham on December 3. None was confirmed on a Chase page. With an 80% bonus, IHG came to about 1.08 cents per Chase point at The Points Guy's value. Check the transfer screen for the ratio that applies to you.
 
 ## Who should skip transfers
 

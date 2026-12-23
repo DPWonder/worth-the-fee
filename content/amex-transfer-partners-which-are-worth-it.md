@@ -64,7 +64,7 @@ These are one site's averages, not prices. A single award can land well above or
 - **Aer Lingus.** Valued with the other Avios programs, but AwardWallet does not recommend transfers to it for now because of booking problems.
 - **Iberia's price.** One AwardWallet page still prints 34,000 Avios for the Madrid business award; The Points Guy and a newer AwardWallet page say 40,500.
 - **Partner count.** CNBC Select counts 21, point.me 20. AwardWallet's table has 16 airline programs and four hotel programs.
-- **Bonuses.** As read on December 22, 2026, AwardWallet and Frequent Miler listed one: 30% to Hilton, through December 31, 2026. With it, 1,000 Amex points become 2,600 Hilton points, about 1 cent per Amex point at The Points Guy's 0.4 cents. Three others have ended: 30% to Virgin Atlantic on November 30, 35% to Marriott on December 10 and 10% to Avianca on December 16. None was confirmed on an Amex page.
+- **Bonuses.** As read on December 22, 2026, AwardWallet and Frequent Miler listed one: 30% to Hilton, {{until:2026-12-31|through December 31, 2026. With it, 1,000 Amex points become|set to end on December 31, 2026. With it, 1,000 Amex points became}} 2,600 Hilton points, about 1 cent per Amex point at The Points Guy's 0.4 cents. Three others {{until:2026-12-31|have ended|had ended before}}: 30% to Virgin Atlantic on November 30, 35% to Marriott on December 10 and 10% to Avianca on December 16. None was confirmed on an Amex page.
 
 ## Who should skip transfers
 

@@ -48,7 +48,7 @@ The terms show no end date and say the offer can change without notice. The Sapp
 
 Mastercard's Priceless Golf page listed two kinds of offer on November 23, 2026.
 
-**TPC courses.** World Elite Mastercard holders can have a concierge book a round at TPC courses, with 20% off green fees at select courses. The listing runs until December 31, 2026, with one visit per course per year. Whether it continues in 2027 is not confirmed.
+**TPC courses.** World Elite Mastercard holders {{until:2026-12-31|can|could}} have a concierge book a round at TPC courses, with 20% off green fees at select courses. The listing {{until:2026-12-31|runs|ran}} until December 31, 2026, with one visit per course per year. Whether it continues in 2027 {{until:2026-12-31|is not confirmed.|was not confirmed when this page was last checked.}}
 
 **Packaged trips.** The page listed golf trips in Scotland, England and Northern Ireland sold by a golf tour operator, priced from about $3,261 to $6,522 per person. One example, in Troon, includes four hotel nights, three rounds and private transfers. Airfare is not included. It is for four golfers, is non-refundable unless noted, and names no card tier.
 

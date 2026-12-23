@@ -27,7 +27,7 @@ Upgraded Points says the Amex discount code with Hertz adds a four-hour grace pe
 
 ### Hertz deadline: December 31, 2026
 
-Amex told cardholders on July 13, 2026 that they must enroll again for Hertz President's Circle by December 31, 2026, according to Upgraded Points. Those who do not could lose the status and the Amex discount with Hertz. It is done under Car Rental Privileges in the Amex account and can take up to 72 hours.
+Amex told cardholders on July 13, 2026 that they {{until:2026-12-31|must|had to}} enroll again for Hertz President's Circle by December 31, 2026, according to Upgraded Points. Those who {{until:2026-12-31|do|did}} not could lose the status and the Amex discount with Hertz. {{until:2026-12-31|It is done under Car Rental Privileges in the Amex account and can take up to 72 hours.|It was done under Car Rental Privileges in the Amex account. Whether a later enrollment brings the status back is not confirmed.}}
 
 Whether Avis and National need the same step is not confirmed. The notice named only Hertz.
 
@@ -92,7 +92,7 @@ Secondary, up to $75,000 for theft or damage. Your own auto insurance pays first
 In most states, $19.95 or $24.95 per rental, not per day. California and Florida residents pay less.
 
 **Is rental car status automatic with the Amex Platinum?**
-No. You enroll for Hertz, Avis and National separately, and Hertz needs a new enrollment by December 31, 2026.
+No. You enroll for Hertz, Avis and National separately, and Hertz {{until:2026-12-31|needs|needed}} a new enrollment by December 31, 2026.
 
 ## Sources
 

@@ -240,7 +240,7 @@ def main():
         earner = ((e[0] >= 2 or e[1] >= 1) and age > EARN_DAYS and not fresh_top
                   and pg["slug"] not in getattr(b, "HOLIDAY_SLUGS", ())   # an event that is over is history, not re-read
                   and not dated_by_itself(ROOT / "content" / f"{pg['slug']}.md"))
-        text = (ROOT / "content" / f"{pg['slug']}.md").read_text()
+        text = b.until_tokens((ROOT / "content" / f"{pg['slug']}.md").read_text(), pg["slug"])   # a sentence with {{until:day|...|...}} is read in the wording that stands on the page today
         over, typed, asked = day_over(text, today) or still_running(text, today), typed_today(text) if age > 1 else "", asks_today(text, today)
         beside = day_beside_now(text, today) if pg["slug"] not in getattr(b, "HOLIDAY_SLUGS", ()) else ""   # an event's own record keeps its words
         kind = ("WRONG NOW" if title_wrong else "SAYS TODAY" if says_today or typed or asked or beside else "DAY OVER" if over else "EARNER" if earner else "OLD NUMBER" if desc_wrong

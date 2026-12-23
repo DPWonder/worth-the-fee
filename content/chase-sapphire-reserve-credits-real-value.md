@@ -1,13 +1,13 @@
 ---
 title: What are the Sapphire Reserve credits really worth if you only count the ones you would use anyway?
 slug: chase-sapphire-reserve-credits-real-value
-description: Read Dec 8, 2026: about $2,400 a year in Reserve credits, most people use $300 to $900. Two credits reset Dec 31; add yours against $795.
+description: Read Dec 8, 2026: about $2,400 a year in Reserve credits, most people use $300 to $900. Two credits {{until:2026-12-31|reset Dec 31|reset every half-year}}; add yours against $795.
 topic: chase
 cta: chase
 checked: 2026-12-08
 ---
 
-At face value the Sapphire Reserve's recurring credits add up to about $2,384 a year against a $795 fee, before counting the DashPass membership and the Global Entry credit. Count only what you would have paid for anyway and most people land far lower, often between $300 and $900, so the card pays for itself only for those who already spend in several of its categories. Re-read from Chase's terms on December 8, 2026: The Edit's $500, the July to December halves of the dining and StubHub credits, and the one-time 2026 select-hotels credit all end December 31, 2026.
+At face value the Sapphire Reserve's recurring credits add up to about $2,384 a year against a $795 fee, before counting the DashPass membership and the Global Entry credit. Count only what you would have paid for anyway and most people land far lower, often between $300 and $900, so the card pays for itself only for those who already spend in several of its categories. Re-read from Chase's terms on December 8, 2026: The Edit's $500{{until:2026-12-31|| for 2026}}, the July to December halves of the dining and StubHub credits, and the one-time 2026 select-hotels credit all {{until:2026-12-31|end|ended}} December 31, 2026.
 
 This page is information, not financial advice.
 
@@ -26,7 +26,7 @@ This page is information, not financial advice.
 | Apple TV and Apple Music | Chase's stated value $324 | Yearly | Activate by 6/22/2027 |
 | Global Entry, TSA PreCheck or NEXUS | Up to $120 | Once every four years | About $30 a year |
 
-Chase's offer terms, read December 8, 2026, also list a one-time credit of up to $250 in calendar year 2026 for stays booked through Chase Travel at select hotels (IHG, Montage, Pendry, Omni, Virgin Hotels, Minor Hotels and Pan Pacific), for purchases made January 1 through December 31, 2026. It is left out of the totals here because it ends this year.
+Chase's offer terms, read December 8, 2026, also list a one-time credit of up to $250 in calendar year 2026 for stays booked through Chase Travel at select hotels (IHG, Montage, Pendry, Omni, Virgin Hotels, Minor Hotels and Pan Pacific), for purchases made January 1 through December 31, 2026. It is left out of the totals here because it {{until:2026-12-31|ends this year|ended with 2026}}.
 
 ## Why face value is the wrong number
 
@@ -72,7 +72,7 @@ Points and [airport lounge access](/chase-sapphire-reserve-lounge-access/) are s
 ## Quick answers
 
 **Do the credits roll over if I miss one?**
-No. Monthly and half-year credits expire at the end of each period. As read in Chase's terms on December 8, 2026, the July to December $150 dining and $150 StubHub credits and what is left of The Edit's 2026 $500 end December 31, 2026.
+No. Monthly and half-year credits expire at the end of each period. As read in Chase's terms on December 8, 2026, the July to December $150 dining and $150 StubHub credits and what {{until:2026-12-31|is left of The Edit's 2026 $500 end|was left of The Edit's 2026 $500 ended}} December 31, 2026.
 
 **Does the $300 travel credit alone justify the fee?**
 No. It brings the cost down to $495. The remaining credits, points and lounges have to cover that.
