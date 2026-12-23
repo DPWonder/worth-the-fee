@@ -50,7 +50,7 @@ NARS shows no terms of its own on Rakuten, and NEST New York was not read.
 
 ## Can you pay with a Christmas gift card and still earn cash back?
 
-Not at Birkenstock, Carter's, Hotels.com and Pandora: their terms give nothing on an order, or the part of it, that is paid with a gift card. Rakuten's help page says the same of Athleta, Best Buy, CVS, Dick's Sporting Goods, Fanatics, H&M, Lowe's, Marriott, Old Navy and Petco. The terms of the other stores on the list do not say what happens to an order paid with one. All 107 stores where a gift card costs the cash back: [paying with a gift card](/does-rakuten-cash-back-work-with-apple-pay-or-paypal/).
+Not at Birkenstock, Carter's, Hotels.com and Pandora: their terms give nothing on an order, or the part of it, that is paid with a gift card. Rakuten's help page says the same of Athleta, Best Buy, CVS, Dick's Sporting Goods, Fanatics, H&M, Lowe's, Marriott, Old Navy and Petco. The terms of the other stores on the list do not say what happens to an order paid with one. All 108 stores where a gift card costs the cash back: [paying with a gift card](/does-rakuten-cash-back-work-with-apple-pay-or-paypal/).
 
 ## The other sales after Christmas, and what they pay back
 
@@ -90,7 +90,7 @@ December 26 is reported as a single day, so an order on December 27 may well ear
 
 ## New to Rakuten? Join before the order
 
-For somebody new to Rakuten: a $50 order at 10% earns $5.00, and because it earns cash back it also counts toward the $50 joining bonus ($50 of qualifying purchases within 90 days, for those who join through a member's link, by December 31, 2026 and before they order). Together that is $55.00 back on $50 spent, before tax and shipping, once Rakuten confirms the order. Most gift cards and returned orders do not count. The terms on Rakuten's refer-a-friend page, read December 23, 2026, give 11:59 PM Pacific on December 31, 2026 as the last moment to join. [What counts as a qualifying purchase](/rakuten-bonus-qualifying-purchase-what-counts/).
+For somebody new to Rakuten: a $50 order at 10% earns $5.00, and because it earns cash back it also counts toward the $50 joining bonus ($50 of qualifying purchases within 90 days, for those who join through a member's link, by December 31, 2026 and before they order). Together that is $55.00 back on $50 spent, before tax and shipping, once Rakuten confirms the order. Most gift cards and returned orders do not count, and at Birkenstock, Carter's, Hotels.com and Pandora what you pay for with a gift card earns nothing. The terms on Rakuten's refer-a-friend page, read December 23, 2026, give 11:59 PM Pacific on December 31, 2026 as the last moment to join. [What counts as a qualifying purchase](/rakuten-bonus-qualifying-purchase-what-counts/).
 
 ## When is an order after Christmas paid?
 

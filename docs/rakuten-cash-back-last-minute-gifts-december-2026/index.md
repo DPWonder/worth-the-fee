@@ -4,7 +4,7 @@ Source: https://itsworththefee.com/rakuten-cash-back-last-minute-gifts-december-
 Facts checked: 2026-12-23
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On December 23, 2026 Rakuten's rates on last-minute gifts were, for flowers, 25% at Teleflora, 15% at FTD, 15% at ProFlowers and 2% at 1-800-Flowers; 10% on Viator tours; 20% at Blue Apron (first order only); and 4% at Omaha Steaks. Flowers a local florist brings and a booked tour need no parcel; meal kits and steaks do. Several of the easiest gifts earn nothing under each store's own Rakuten terms: Viator gift vouchers, ProFlowers same-day Florist Express orders, and gift cards at HelloFresh, Hotels.com, StubHub and ProFlowers. Rakuten's Triple Cash Back on last-minute gifts ran December 19 to 21 and is over: [what its stores pay now](/rakuten-triple-cash-back-december-2026/).
+On December 23, 2026 Rakuten's rates on last-minute gifts were, for flowers, 25% at Teleflora, 15% at FTD, 15% at ProFlowers and 2% at 1-800-Flowers; 10% on Viator tours; 20% at Blue Apron (first order only); and 4% at Omaha Steaks. Flowers a local florist brings and a booked tour need no parcel; meal kits and steaks do. Several of the easiest gifts earn nothing under the store's own Rakuten terms: same-day orders at ProFlowers (Florist Express) and Shari's Berries (Fruit Basket Today), Viator gift vouchers, and gift cards at HelloFresh, Hotels.com, StubHub, Harry & David and ProFlowers. Rakuten's Triple Cash Back on last-minute gifts ran December 19 to 21 and is over: [what its stores pay now](/rakuten-triple-cash-back-december-2026/).
 
 This page is information, not financial advice. The button on this page is this site's own refer-a-friend link. If you join through it and qualify, the person who runs this site also gets a $50 bonus from Rakuten. The offer is for people who do not have a Rakuten account yet; it does nothing for existing members.
 
@@ -12,34 +12,34 @@ The rate on the store's Rakuten page when you click through is the one that coun
 
 ## The rates, and what each store's terms leave out
 
-Rates are from this site's reading of each store's page on rakuten.com on December 23, 2026. "What earns nothing" is our plain summary of the Exclusions and Special Terms text on that store's Rakuten page, read on the date shown.
+Rates are from this site's reading of each store's page on rakuten.com on December 23, 2026. "What earns nothing" is our plain summary of the Exclusions and Special Terms text on that store's Rakuten page as it stood on December 23, 2026.
 
-| Store | Kind of gift | Rakuten rate, December 23, 2026 | What earns nothing (terms read) |
-|---|---|---|---|
-| Teleflora | Flowers delivered by a local florist | 25% | Funeral and sympathy flowers, Luxury Bouquets & Gifts; coupon codes and membership discounts are not allowed (Dec 23) |
-| Blue Apron | Meal kit | 20% | Only a first-time order, one per member; free trials and gift card redemptions (Dec 23) |
-| FTD | Flowers | 15% | The Gold free-shipping membership and orders using it; checkout add-ons (Dec 23) |
-| ProFlowers | Flowers | 15% | Same-day Florist Express orders; gift cards (bought or used to pay); orders using another discount (Dec 23) |
-| Omaha Steaks | Food, shipped | 4% | Buying gift cards or paying with them (Dec 3) |
-| Viator | Tours and activities | 10% | Gift vouchers, theme park tickets, virtual tours; only completed tours earn (Dec 2) |
-| Booking.com | Hotel stay | up to 8% | Booking.com for Business, Partner Offers; only completed bookings on the US site (Dec 11) |
-| Vrbo | Vacation rental | 3% | Bookings under $20, listing renewals, refer-a-friend codes starting "RAF" (Dec 11) |
-| Hotels.com | Hotel stay | up to 3% | Any coupon code, airfare, travel agent bookings, gift cards (bought or used to pay); only completed stays (Dec 11) |
-| HelloFresh | Meal kit | $15 | Free trials, wine, gift cards; one time per member, first box within 14 days (Dec 11) |
-| Ticketmaster | Event tickets | up to 3% | Presales and the first 24 hours of an on-sale, add-ons such as insurance, season tickets; one purchase a month (Dec 11) |
-| Harry & David | Food gifts | 2.5% | Not read here |
-| StubHub | Event tickets | 5% | Gift cards (bought or used to pay); orders completed by ticket brokers (Dec 2) |
-| 1-800-Flowers | Flowers and gifts | 2% | Popcorn, cookie and wine-list cards, add-ons, anything with alcohol, orders of $900 or more (Dec 11) |
-| Edible Arrangements | Fruit gifts | 2% | Nothing named; a coupon code not listed on Rakuten may void it (Dec 23) |
-| Shari's Berries | Chocolate-dipped fruit | 2% | Not read here |
+| Store and gift | Rakuten rate, December 23, 2026 | What earns nothing |
+|---|---|---|
+| **Teleflora**, flowers brought by a local florist | 25% | Funeral and sympathy flowers, Luxury Bouquets & Gifts; coupon codes and membership discounts are not allowed |
+| **FTD**, flowers | 15% | The Gold free-shipping membership and orders using it; checkout add-ons |
+| **ProFlowers**, flowers | 15% | Same-day Florist Express orders; gift cards (bought or used to pay); orders using another discount |
+| **1-800-Flowers**, flowers and gifts | 2% | Popcorn, cookie and wine-list cards, add-ons, anything with alcohol, orders of $900 or more |
+| **Shari's Berries**, dipped fruit | 2% | Same-day Fruit Basket Today orders; gift cards; orders using a code or discount from elsewhere |
+| **Edible Arrangements**, fruit gifts | 2% | Nothing named; a code not listed on Rakuten may void it |
+| **Viator**, tours and activities | 10% | Gift vouchers, theme park tickets, virtual tours; only completed tours earn |
+| **StubHub**, event tickets | 5% | Gift cards (bought or used to pay); orders completed by ticket brokers |
+| **Ticketmaster**, event tickets | up to 3% | Presales and the first 24 hours of an on-sale, add-ons such as insurance, season tickets; one purchase a month |
+| **Booking.com**, hotel stay | up to 8% | Booking.com for Business, Partner Offers; only completed bookings on the US site |
+| **Hotels.com**, hotel stay | up to 3% | Any coupon code, airfare, travel agent bookings, gift cards (bought or used to pay); only completed stays |
+| **Vrbo**, vacation rental | 3% | Bookings under $20, listing renewals, refer-a-friend codes starting "RAF" |
+| **Harry & David**, food gifts | 2.5% | Gift cards, alcohol, some cookie cards, orders of $2,500 or more; a code not listed on Rakuten may void it |
+| **Omaha Steaks**, steaks, shipped | 4% | Buying gift cards or paying with them |
+| **Blue Apron**, meal kit | 20% | Anything after the first order; free trials and gift card redemptions |
+| **HelloFresh**, meal kit | $15 | Free trials, wine, gift cards (bought or used to pay); one time per member, first box within 14 days |
 
 A flower rate can move inside a day: FTD and ProFlowers were both at 20% on December 7 and back at 15% the next morning. The record for every store is on [Rakuten cash back rate history by store](/rakuten-rate-history/).
 
 ## The gift card and voucher trap
 
-**Were you given a gift card?** At 107 stores, [paying with a gift card](/does-rakuten-cash-back-work-with-apple-pay-or-paypal/) earns no Rakuten cash back.
+**Were you given a gift card?** At 108 stores, [paying with a gift card](/does-rakuten-cash-back-work-with-apple-pay-or-paypal/) earns no Rakuten cash back.
 
-The quickest last-minute gift is a gift card or voucher, and that is where most of these stores pay nothing. On the terms read here, gift cards or gift certificates earn nothing at ProFlowers, HelloFresh, Hotels.com, StubHub and Omaha Steaks, and Viator gift vouchers earn nothing (nor do purchases paid with one). Teleflora's luxury bouquets and FTD's checkout add-ons are also left out. If the gift you want is a card, see [Rakuten cash back on gift cards](/rakuten-gift-cards-cash-back/) for which kinds of gift card purchases Rakuten pays on at all.
+The quickest last-minute gift is a gift card or voucher, and that is where most of these stores pay nothing. On the terms read here, gift cards or gift certificates earn nothing at ProFlowers, Shari's Berries, HelloFresh, Hotels.com, StubHub, Harry & David and Omaha Steaks, and Viator gift vouchers earn nothing (nor do purchases paid with one). Teleflora's luxury bouquets and FTD's checkout add-ons are also left out. If the gift you want is a card, see [Rakuten cash back on gift cards](/rakuten-gift-cards-cash-back/) for which kinds of gift card purchases Rakuten pays on at all.
 
 A booked experience is different from a voucher. A Viator tour booked for a set date earns the rate only once the tour has taken place: the terms say only completed tours earn and canceled or refunded tours earn nothing. Hotels.com and Booking.com also pay only for completed stays, and Vrbo adds cash back within about a month after the travel. StubHub adds it within a week after the event. So cash back on these gifts arrives after the date of the experience, not after the purchase.
 
@@ -60,7 +60,7 @@ An order made on December 23, 2026 is paid by February 15, 2027 if the store con
 - Anyone buying a gift card or voucher at these stores: on the terms above it earns nothing, so the rate shown does not apply.
 - Anyone who wants to use a coupon from another site: at Teleflora, ProFlowers and 1-800-Flowers an outside code or Groupon payment code removes or may void the cash back.
 - Repeat meal-kit customers: Blue Apron and HelloFresh pay once per member.
-- Anyone who needs flowers delivered today through ProFlowers' Florist Express: those orders earn nothing.
+- Anyone who needs a gift delivered the same day through ProFlowers' Florist Express or Shari's Berries' Fruit Basket Today: those orders earn nothing.
 - Existing Rakuten members: the referral bonus above is for new members only; the rates are the same either way.
 
 New to Rakuten and buying one of these gifts: what the $50 referral bonus asks and how both people get it is on [Rakuten $50 bonus: how it works](/rakuten-50-bonus-how-it-works/), and whether it is real today is on [Is the Rakuten $50 bonus real?](/is-the-rakuten-50-bonus-real/).
@@ -71,10 +71,10 @@ New to Rakuten and buying one of these gifts: what the $50 referral bonus asks a
 On December 23, 2026: 25% at Teleflora, 15% at FTD, 15% at ProFlowers and 2% at 1-800-Flowers. Teleflora's sympathy flowers and luxury bouquets earn nothing.
 
 **Do Viator gift vouchers earn Rakuten cash back?**
-No. Viator's Rakuten terms, read December 2, 2026, say gift vouchers and purchases paid with them earn nothing; a tour booked for a date earns the rate (10% on December 23, 2026) once it is completed.
+No. Viator's Rakuten terms, read December 23, 2026, say gift vouchers and purchases paid with them earn nothing; a tour booked for a date earns the rate (10% on December 23, 2026) once it is completed.
 
 **Does a last-minute ProFlowers same-day order earn Rakuten cash back?**
-No. Same-day orders through ProFlowers' Florist Express service earn nothing under its Rakuten terms; other ProFlowers orders showed 15% on December 19.
+No. Same-day orders through ProFlowers' Florist Express service earn nothing under its Rakuten terms, read December 23, 2026; other ProFlowers orders showed 15% on December 23, 2026.
 
 ## Sources
 
@@ -89,4 +89,6 @@ No. Same-day orders through ProFlowers' Florist Express service earn nothing und
 - [Rakuten: HelloFresh](https://www.rakuten.com/shop/hellofresh)
 - [Rakuten: Ticketmaster](https://www.rakuten.com/shop/ticketmaster)
 - [Rakuten: 1-800-Flowers](https://www.rakuten.com/shop/1800flowers)
+- [Rakuten: Shari's Berries](https://www.rakuten.com/shop/sharisberries)
+- [Rakuten: Harry & David](https://www.rakuten.com/shop/harryanddavid)
 - [Worth the Fee: Rakuten rate readings (CSV)](https://itsworththefee.com/data/rakuten-rates.csv)

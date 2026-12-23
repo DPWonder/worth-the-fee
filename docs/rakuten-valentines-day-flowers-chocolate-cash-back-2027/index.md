@@ -4,7 +4,7 @@ Source: https://itsworththefee.com/rakuten-valentines-day-flowers-chocolate-cash
 Facts checked: 2026-12-22
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-Valentine's Day 2027 is Sunday, February 14. On the morning of December 4, 2026, Rakuten paid 22% at Teleflora, 15% at FTD and 15% at ProFlowers, the three highest flower rates this site tracks; 1-800-Flowers showed 5% on December 3. Chocolate and gift baskets were lower: Godiva 2.5% (10% two days earlier), Harry & David 2.5%, Shari's Berries 2%.
+Valentine's Day 2027 is Sunday, February 14. On December 23, 2026 Rakuten showed 25% at Teleflora, 15% at FTD, 15% at ProFlowers and 2% at 1-800-Flowers. For chocolate and gift baskets it showed 2% at Godiva, 2.5% at Harry & David and 2% at Shari's Berries. Same-day orders are the trap: at ProFlowers (Florist Express) and Shari's Berries (Fruit Basket Today) they earn nothing.
 
 Headline rates in the reading of December 23, 2026: Teleflora 25%, ProFlowers 15%. The rest of this page is as checked on December 22, 2026.
 
@@ -38,20 +38,22 @@ Cash back is paid on the price after discounts, before tax and shipping. The pri
 
 ## The terms
 
-As read on December 4, 2026.
+As they stood on December 23, 2026.
 
 | Store | What earns nothing |
 |---|---|
 | Teleflora | funeral and sympathy flowers, Luxury Bouquets & Gifts; coupon, promo and membership discounts are not allowed with cash back; canceled or returned orders |
 | FTD | the Gold free-shipping membership and orders that use it; add-ons picked at checkout; a code not listed on Rakuten may void it |
-| ProFlowers | gift cards; same-day Florist Express orders; items sold by another company; international delivery; replacement orders |
+| ProFlowers | gift cards (bought or used to pay); same-day Florist Express orders; items sold by another company; international delivery; replacement orders |
 | Godiva | orders outside Godiva's US site; a code not listed on Rakuten may void it |
+| Harry & David | gift cards; alcohol; some cookie cards; orders of $2,500 or more; a code not listed on Rakuten may void it |
+| Shari's Berries | same-day Fruit Basket Today orders; gift cards; items sold by another company; replacement orders; orders using a code or discount from elsewhere |
 
 The flower sites' high rates come with the strictest code rules: at Teleflora, using any coupon at all means no cash back.
 
 ## Who should skip it
 
-- You want same-day delivery from ProFlowers. Florist Express orders earn nothing.
+- You want same-day delivery from ProFlowers or Shari's Berries. Florist Express and Fruit Basket Today orders earn nothing.
 - You found a coupon worth more than the cash back. At Teleflora you get one or the other.
 - You need the money soon. Cash back is paid quarterly; see [when Rakuten pays](/rakuten-when-do-you-get-paid/).
 
@@ -60,7 +62,7 @@ Other gifts: [jewelry](/rakuten-jewelry-cash-back-kay-zales-pandora/), [Dyson Ai
 ## Quick answers
 
 **Which flower site pays the most Rakuten cash back?**
-Teleflora, at 25% on December 22, 2026, ahead of FTD and ProFlowers at 15%. It was 22% on December 4.
+On December 23, 2026 Rakuten showed 25% at Teleflora, 15% at FTD and 15% at ProFlowers. Teleflora had the highest of the three on every morning from December 2 to 22, 2026.
 
 **Can you use a coupon at Teleflora with Rakuten?**
 No. Teleflora's Rakuten terms say coupon, promo and membership discounts are not allowed with cash back.

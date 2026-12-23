@@ -256,8 +256,8 @@
  },
  "/is-rakuten-having-a-sale-today/": {
   "date": "2026-12-23",
-  "id": "8f83b05e0d87fff0ef36449649e2423639dbfb15",
-  "nid": "0438fbba7b4093cd91c0f05d103be3cbb86f63bb"
+  "id": "be6cdc3eba0e9095b5e774d26ab59c248c8af191",
+  "nid": "9053bff5c8fcceaccde3d5bbb5bbbeace12d047e"
  },
  "/offers/": {
   "date": "2026-12-23",
@@ -301,7 +301,7 @@
  },
  "/rakuten-exclusions-by-store/": {
   "date": "2026-12-23",
-  "id": "2fac7de8c966bc34d086215934e6df1819484adf",
+  "id": "73b445d1209e69f474c5c58d9a743a19ab73755f",
   "nid": "52a29b28e0040b1dca574cb673a1f6a04809ecc7"
  },
  "/rakuten-handbags-and-accessories-cash-back-today/": {
@@ -381,7 +381,7 @@
  },
  "/rakuten-vs-befrugal-rates-today/": {
   "date": "2026-12-23",
-  "id": "1f601c02254c7c4eda846e5e6e628dfbbf4a2595",
+  "id": "83ab978b1ff65ed0a0bd1a1bddb305d89b401fdd",
   "nid": "3c4a5395cee97e26bcaeeb9acc9b677fdb30e5ad"
  },
  "/rakuten-vs-capital-one-shopping-rates-today/": {
@@ -391,8 +391,8 @@
  },
  "/rakuten/": {
   "date": "2026-12-23",
-  "id": "71d030300425f3dea34759954c0f062a5dd557c4",
-  "nid": "5bc3615cd7ffd324675dde30e7f955c81cd41f96"
+  "id": "f65b1b8491d033d02b4c1d00113716c46afc3b9a",
+  "nid": "103b08bfb3c4b345e9650cb14e27d14e00ea6648"
  },
  "/stores-where-rakuten-beats-befrugal-today/": {
   "date": "2026-12-23",

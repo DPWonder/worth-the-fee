@@ -1,6 +1,6 @@
 store,rule,part,read,since,how
 1-800 Contacts,pay,,2026-12-22,2026-12-22,
-1-800-Flowers,none,,2026-12-11,2026-12-11,ours
+1-800-Flowers,none,,2026-12-23,2026-12-11,
 1-800-PetMeds,pay,,2026-12-02,2026-12-02,ours
 Abercrombie & Fitch,pay,,2026-12-23,2026-12-23,
 Ace Hardware,pay,,2026-12-19,2026-12-19,ours
@@ -33,7 +33,7 @@ Bluemercury,pay,,2026-12-02,2026-12-02,ours
 Bobbi Brown,named,,2026-12-02,2026-12-02,ours
 Bombas,none,,2026-12-23,2026-12-23,
 Boohoo,none,,2026-12-23,2026-12-23,
-Booking.com,none,,2026-12-11,2026-12-11,ours
+Booking.com,none,,2026-12-23,2026-12-11,
 Brilliant Earth,named,,2026-12-23,2026-12-23,
 Brooklinen,pay,,2026-12-23,2026-12-23,
 Brooks Brothers,named,,2026-12-23,2026-12-23,
@@ -91,6 +91,8 @@ Groupon,named,,2026-12-21,2026-12-21,
 Grubhub,named,,2026-12-02,2026-12-02,ours
 Gymshark,pay,order,2026-12-23,2026-12-23,
 H&M,pay,,2026-12-14,2026-12-14,ours
+Harry & David,named,,2026-12-23,2026-12-23,
+HelloFresh,pay,,2026-12-23,2026-12-23,
 Helzberg Diamonds,named,,2026-12-23,2026-12-23,
 Hey Dude,pay,,2026-12-02,2026-12-02,ours
 Hobby Lobby,named,,2026-12-23,2026-12-23,
@@ -189,6 +191,7 @@ Samsonite,none,,2026-12-23,2026-12-23,
 Samsung,named,,2026-12-23,2026-12-23,
 Sennheiser,pay,,2026-12-23,2026-12-23,
 Sephora,named,,2026-12-23,2026-12-23,
+Shari's Berries,named,,2026-12-23,2026-12-23,
 Shein,pay,,2026-12-22,2026-12-22,ours
 Shipt,none,,2026-12-02,2026-12-02,ours
 Shutterfly,named,,2026-12-03,2026-12-03,ours
@@ -202,7 +205,7 @@ Sperry,named,,2026-12-23,2026-12-23,
 Staples,pay,part,2026-12-23,2026-12-23,
 Steve Madden,named,,2026-12-23,2026-12-23,
 Stuart Weitzman,named,,2026-12-23,2026-12-23,
-StubHub,pay,,2026-12-02,2026-12-02,ours
+StubHub,pay,,2026-12-23,2026-12-02,
 Sunglass Hut,named,,2026-12-03,2026-12-03,ours
 Talbots,pay,,2026-12-23,2026-12-23,
 Target,named,,2026-12-23,2026-12-23,
@@ -215,7 +218,7 @@ Temu,none,,2026-12-23,2026-12-23,
 Teva,named,,2026-12-23,2026-12-23,
 The Bouqs,none,,2026-12-21,2026-12-21,
 The North Face,named,,2026-12-23,2026-12-23,
-Ticketmaster,none,,2026-12-11,2026-12-11,ours
+Ticketmaster,none,,2026-12-23,2026-12-11,
 Timberland,pay,order,2026-12-23,2026-12-23,
 Tire Rack,pay,,2026-12-23,2026-12-23,
 Tommy Bahama,pay,,2026-12-23,2026-12-23,

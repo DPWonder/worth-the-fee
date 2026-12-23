@@ -25,7 +25,7 @@ This page is information, not financial advice. Rates change daily, so check the
 | December 11, 2026 | 8% | not read |
 | December 12 to 14, 2026 | 10% | 2% (read December 13 and 14) |
 
-The December rates are the headline rate read on Rakuten's Nike page each morning by this site's own tracker; the "was" label was read on December 7, 13 and 14. Rakuten's Nike terms and exclusions read the same on December 14.
+The December rates are the headline rate read on Rakuten's Nike page each morning by this site's own tracker; the "was" label was read on December 7, 13 and 14. Rakuten's terms for Nike were compared with this page, and they were still the same text on {{terms:Nike}}.
 
 "Was" is Rakuten's own label for the store's usual rate. The page's FAQ says rates may change daily. No category table appears, so the one rate covers all eligible items.
 

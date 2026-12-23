@@ -75,7 +75,7 @@ The report: https://upgradedpoints.com/news/rakuten-december-2026-promotion/
 
 What earns nothing at these stores, BeFrugal's rates beside Rakuten's, and the other sales after Christmas: https://itsworththefee.com/rakuten-christmas-cash-back-2026/
 
-For somebody new to Rakuten: a $50 order at 10% earns $5.00, and because it earns cash back it also counts toward the $50 joining bonus ($50 of qualifying purchases within 90 days, for those who join through a member's link, by December 31, 2026 and before they order). Together that is $55.00 back on $50 spent, before tax and shipping, once Rakuten confirms the order. Most gift cards and returned orders do not count.
+For somebody new to Rakuten: a $50 order at 10% earns $5.00, and because it earns cash back it also counts toward the $50 joining bonus ($50 of qualifying purchases within 90 days, for those who join through a member's link, by December 31, 2026 and before they order). Together that is $55.00 back on $50 spent, before tax and shipping, once Rakuten confirms the order. Most gift cards and returned orders do not count, and at Birkenstock, Carter's, Hotels.com and Pandora what you pay for with a gift card earns nothing.
 
 The promotions page headline last changed on December 22, 2026, from "Get Triple Cash Back on last-minute gifts" to "Extra Cash Back stores". In store readings going back to November 24, 2026, the day with the largest share of stores at 15% or more was November 30, 2026 (81 of 170 stores read), and at 10% or more it was November 27, 2026 (41 of 77 stores read).
 

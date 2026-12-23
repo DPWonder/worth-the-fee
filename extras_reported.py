@@ -146,9 +146,12 @@ def _newcomer(b, r):
     back = need * (b._pct(r["rate"]) or 10.0) / 100
     if not (amt and need and all(bon)):
         return ""
+    import giftcards
+    paid = [s for s in r["names"] if (giftcards.rule(s) or ("",))[0] == "pay"]   # people hold gift cards in these days: say where paying with one earns nothing
+    paid = f", and at {', '.join(paid[:-1]) + ' and ' + paid[-1] if len(paid) > 1 else paid[0]} what you pay for with a gift card earns nothing" if paid else ""
     return (f"For somebody new to Rakuten: a {bon[1]} order at {r['rate']} earns ${back:.2f}, and because it earns cash back it also counts toward the {bon[0]} joining bonus "
             f"({bon[1]} of qualifying purchases within {bon[2]}, for those who join through a member's link, by {bon[3]} and before they order). Together that is ${amt + back:.2f} back on {bon[1]} spent, "
-            f"before tax and shipping, once Rakuten confirms the order. Most gift cards and returned orders do not count.")
+            f"before tax and shipping, once Rakuten confirms the order. Most gift cards and returned orders do not count{paid}.")
 
 
 def block(today=None):

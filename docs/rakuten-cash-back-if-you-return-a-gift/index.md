@@ -20,7 +20,7 @@ This page is information, not financial advice. The Rakuten button on this page 
 
 Rakuten says the loss depends on the store's policy. In the account, such an order can show as "Ineligible."
 
-Rakuten's pages do not mention gift receipts. The cash back belongs to the member who placed the order, so a return matters when the store reports it against that order. Whether a store links a gift-receipt return to the original order is not confirmed. Refunded on a gift card? At 107 stores, what you then pay with it earns no Rakuten cash back: [paying with a gift card](/does-rakuten-cash-back-work-with-apple-pay-or-paypal/).
+Rakuten's pages do not mention gift receipts. The cash back belongs to the member who placed the order, so a return matters when the store reports it against that order. Whether a store links a gift-receipt return to the original order is not confirmed. Refunded on a gift card? At 108 stores, what you then pay with it earns no Rakuten cash back: [paying with a gift card](/does-rakuten-cash-back-work-with-apple-pay-or-paypal/).
 
 ## Confirmed, and then you returned it
 

@@ -4,7 +4,7 @@ Source: https://itsworththefee.com/rakuten-1-800-flowers-cash-back-how-it-works/
 Rates read: 2026-12-23
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On December 23, 2026, Rakuten's page for 1-800-Flowers showed 2% cash back. Rakuten's terms on that page, read December 11, 2026, say popcorn, cookie and wine-list cards, add-ons, anything with alcohol and orders of $900 or more earn nothing. That is the lowest of our 24 daily readings since Nov 29; the highest was 15%, last seen Dec 17. BeFrugal's page for 1-800-Flowers showed 13% cash back the same morning.
+On December 23, 2026, Rakuten's page for 1-800-Flowers showed 2% cash back. Rakuten's terms on that page, read December 23, 2026, say popcorn, cookie and wine-list cards, add-ons, anything with alcohol and orders of $900 or more earn nothing. That is the lowest of our 24 daily readings since Nov 29; the highest was 15%, last seen Dec 17. BeFrugal's page for 1-800-Flowers showed 13% cash back the same morning.
 
 ## Every reading of 1-800-Flowers
 
@@ -37,7 +37,7 @@ On December 23, 2026, Rakuten's page for 1-800-Flowers showed 2% cash back. Raku
 
 ## What Rakuten's page says does not earn cash back at 1-800-Flowers
 
-Read 2026-12-11.
+Read 2026-12-23.
 
 - Popcorn cards, cookie cards, the Wine List, add-on items and products with alcohol earn nothing.
 - Orders of $900 or more earn nothing.
@@ -46,12 +46,12 @@ Read 2026-12-11.
 
 ## Does a first order at 1-800-Flowers count toward Rakuten's $50 bonus?
 
-**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed 2% at 1-800-Flowers on December 23, 2026: a $100 order earns $2.00 in cash back and more than covers the $50 to spend. Rakuten's terms for 1-800-Flowers, read December 11, 2026: popcorn, cookie and wine-list cards, add-ons, anything with alcohol and orders of $900 or more earn nothing. What earns nothing does not count toward the bonus. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
+**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed 2% at 1-800-Flowers on December 23, 2026: a $100 order earns $2.00 in cash back and more than covers the $50 to spend. Rakuten's terms for 1-800-Flowers, read December 23, 2026: popcorn, cookie and wine-list cards, add-ons, anything with alcohol and orders of $900 or more earn nothing. What earns nothing does not count toward the bonus. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
 
 ## Quick answers
 
 **What is the Rakuten cash back rate at 1-800-Flowers today?**
-On December 23, 2026, Rakuten's page for 1-800-Flowers showed 2% cash back. Rakuten's terms on that page, read December 11, 2026, say popcorn, cookie and wine-list cards, add-ons, anything with alcohol and orders of $900 or more earn nothing. That is the lowest of our 24 daily readings since Nov 29; the highest was 15%, last seen Dec 17. BeFrugal's page for 1-800-Flowers showed 13% cash back the same morning.
+On December 23, 2026, Rakuten's page for 1-800-Flowers showed 2% cash back. Rakuten's terms on that page, read December 23, 2026, say popcorn, cookie and wine-list cards, add-ons, anything with alcohol and orders of $900 or more earn nothing. That is the lowest of our 24 daily readings since Nov 29; the highest was 15%, last seen Dec 17. BeFrugal's page for 1-800-Flowers showed 13% cash back the same morning.
 
 **What is the highest Rakuten rate 1-800-Flowers has shown?**
 The highest of our 24 daily readings since November 29, 2026 is 15% cash back, last seen December 17, 2026. The lowest is 2% cash back, last seen December 23, 2026.
@@ -60,7 +60,7 @@ The highest of our 24 daily readings since November 29, 2026 is 15% cash back, l
 In 24 daily readings since November 29, 2026, the headline changed 4 times. It has shown 2% cash back since December 18, 2026.
 
 **What is excluded from Rakuten cash back at 1-800-Flowers?**
-As read on December 11, 2026 from the terms on Rakuten's page for 1-800-Flowers: Popcorn cards, cookie cards, the Wine List, add-on items and products with alcohol earn nothing. Orders of $900 or more earn nothing. Paying with a Groupon payment code voids the cash back. A coupon or promo code not listed on Rakuten may void the cash back.
+As read on December 23, 2026 from the terms on Rakuten's page for 1-800-Flowers: Popcorn cards, cookie cards, the Wine List, add-on items and products with alcohol earn nothing. Orders of $900 or more earn nothing. Paying with a Groupon payment code voids the cash back. A coupon or promo code not listed on Rakuten may void the cash back.
 
 ## Sources
 

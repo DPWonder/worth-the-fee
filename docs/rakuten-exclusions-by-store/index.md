@@ -22,7 +22,7 @@ The 112 stores in alphabetical order, each with the day its terms were read and 
 | Store | Read on | What earns nothing |
 |---|---|---|
 | 1-800 Contacts | Dec 23 | Glasses, eye exams, price-matched orders and the part covered by insurance earn nothing. |
-| 1-800-Flowers | Dec 11 | Popcorn, cookie and wine-list cards, add-ons, anything with alcohol and orders of $900 or more earn nothing. |
+| 1-800-Flowers | Dec 23 | Popcorn, cookie and wine-list cards, add-ons, anything with alcohol and orders of $900 or more earn nothing. |
 | 1-800-PetMeds | Dec 2 | Prescription items earn nothing, and autoship orders earn on the first order only. |
 | Adidas | Dec 23 | Named collaborations such as Y-3 and Bad Bunny, gift cards and Confirmed app purchases earn nothing. |
 | AliExpress | Dec 23 | Bulk, wholesale and reseller orders and gift cards earn nothing. |
@@ -33,7 +33,7 @@ The 112 stores in alphabetical order, each with the day its terms were read and 
 | Blue Apron | Dec 23 | Cash back is for first-time orders only, one per member. |
 | Bluemercury | Dec 2 | Gift cards, samples, bulk purchases and employee-discount orders earn nothing. |
 | Bobbi Brown | Dec 2 | The BBU Palette, the Artist Palette for Lips and gift cards earn nothing. |
-| Booking.com | Dec 11 | Booking.com for Business and Partner Offers earn nothing, and only completed US-site bookings count. |
+| Booking.com | Dec 23 | Booking.com for Business and Partner Offers earn nothing, and only completed US-site bookings count. |
 | Brilliant Earth | Dec 23 | Orders of $20,000 or more, gift cards and warranty plans earn nothing, and a code not listed on Rakuten may void the cash back. |
 | Brooks Brothers | Dec 23 | Gift cards and e-gift cards earn nothing. |
 | Cabela's | Dec 4 | Firearms, ammunition, gift cards, business orders and boating center items earn nothing. |
@@ -116,12 +116,12 @@ The 112 stores in alphabetical order, each with the day its terms were read and 
 | Sonos | Dec 2 | Gift cards, dealer orders and orders treated as for resale earn nothing. |
 | Steve Madden | Dec 23 | Gift cards earn nothing, and a coupon code not listed on Rakuten may void the cash back. |
 | Stuart Weitzman | Dec 23 | Gift cards, Disney products and employee purchases earn nothing, and a code not listed on Rakuten may void the cash back. |
-| StubHub | Dec 2 | Gift cards and ticket broker orders earn nothing, and cash back is added after the event. |
+| StubHub | Dec 23 | Gift cards and ticket broker orders earn nothing, and cash back is added after the event. |
 | Sunglass Hut | Dec 3 | Several Meta smart glasses models, gift cards and employee-discount orders earn nothing. |
 | Tarte | Dec 3 | Gift cards and orders of 6 or more of one item earn nothing. |
 | Teleflora | Dec 23 | Funeral and sympathy flowers and Luxury Bouquets & Gifts earn nothing, and coupon codes are not allowed with cash back. |
 | Tempur-Pedic | Dec 23 | A coupon code not listed on Rakuten may void the cash back, which posts after a few days. |
-| Ticketmaster | Dec 11 | Presales, the first 24 hours of an on-sale, add-ons and season tickets earn nothing, and only one purchase a month counts. |
+| Ticketmaster | Dec 23 | Presales, the first 24 hours of an on-sale, add-ons and season tickets earn nothing, and only one purchase a month counts. |
 | Timberland | Dec 23 | Gift cards and anything paid for with a gift card earn nothing, and a code not listed on Rakuten may void the cash back. |
 | Torrid | Dec 23 | Gift packaging, donations, gift cards and anything paid with a gift card earn nothing, and a code not listed on Rakuten may void the cash back. |
 | Tory Burch | Dec 23 | Gift cards, face masks and bulk orders earn nothing. |

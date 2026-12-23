@@ -105,7 +105,7 @@ On {{rates_read}}, Rakuten's Aerie page showed {{rate:Aerie}} cash back. On ever
 Not confirmed. This site began reading Aerie on December 2, 2026, so it has no reading for November 30. That day Hollister, Gap and Old Navy read 15% and Victoria's Secret 2%.
 
 **Does an Aerie promo code cancel Rakuten cash back?**
-It can. Rakuten's terms on the Aerie page, read December 5, 2026, say coupon codes not listed on Rakuten will void cash back. Codes shown on Aerie's Rakuten page are the ones the terms allow.
+It can. Rakuten's terms on the Aerie page, read {{terms:Aerie}}, say coupon codes not listed on Rakuten will void cash back. Codes shown on Aerie's Rakuten page are the ones the terms allow.
 
 ## Sources
 
