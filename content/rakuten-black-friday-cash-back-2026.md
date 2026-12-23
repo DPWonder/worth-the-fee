@@ -9,7 +9,7 @@ checked: 2026-12-05
 
 Black Friday's rates have ended. On December 5, 2026, of 65 stores this site read on Rakuten both on Black Friday morning (November 27) and this morning, 45 pay less than they did on Black Friday, 18 pay the same and 2 pay more: [Columbia](/rakuten-columbia-cash-back-how-it-works/) at 22% (15% on Black Friday) and [Avis](/rakuten-avis-cash-back-how-it-works/) at 5% (2.5%), both read again on their Rakuten store pages at 11:31 AM Pacific. Macy's, 15% on Black Friday, was at 8% at the same time.
 
-Rakuten's sale on December 5 is a different one: its promotions page is headed "Triple Cash Back stores". Which stores are raised: [Rakuten Triple Cash Back, December 2026](/rakuten-triple-cash-back-december-2026/). Every store's rate this morning: [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
+Rakuten's sale of December 5 was a different one: its promotions page was headed "Triple Cash Back stores". What its stores pay now: [Rakuten Triple Cash Back, December 2026](/rakuten-triple-cash-back-december-2026/). Every store's rate this morning: [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
 The rest of this page is the record of Black Friday weekend 2026, kept as read on each day.
 

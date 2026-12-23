@@ -4,12 +4,12 @@ slug: rakuten-who-can-join-age-and-country-rules
 description: Rakuten.com is for people 18 or older who live in the 50 states or Washington D.C., one account each. Canada has its own site, Rakuten.ca.
 topic: rakuten
 cta: rakuten
-checked: 2026-11-28
+checked: 2026-12-23
 ---
 
 Rakuten.com is open to people who are at least 18 and live in the 50 United States or Washington D.C., with one account per person. Residents of Canada have a separate site, Rakuten.ca, with its own terms; other countries are not covered by the US site.
 
-This page is information, not financial advice. The rules below were read on November 28, 2026 in Rakuten's Terms and Conditions, which carry the date October 23, 2026, and on its help pages.
+This page is information, not financial advice. The US rules on age, residence, the one-account limit, sanctions and payment were read again on December 23, 2026 in Rakuten's Terms and Conditions, which carry the date December 10, 2026; the other US points, the Canadian terms and the help pages were read on November 28, 2026.
 
 ## The rules side by side
 
@@ -20,7 +20,7 @@ This page is information, not financial advice. The rules below were read on Nov
 | Accounts per person | One | One |
 | Needed to open an account | Email address and password | Email address and password |
 | Operator named in the terms | Ebates Performance Marketing, Inc., doing business as Rakuten Rewards | Ebates Canada, Inc., doing business as Rakuten Rewards Canada |
-| Terms last updated | October 23, 2026 | September 22, 2026 |
+| Terms last updated | December 10, 2026 | September 22, 2026, when read on November 28 |
 
 ## Age
 
@@ -30,7 +30,7 @@ Section 2.1 of the US terms says a member must be at least 18 years old. The ter
 
 The same section says the services are not available to, and should not be used by, residents outside the 50 states or Washington D.C. A few points follow from the wording.
 
-- **US territories.** The terms name the 50 states and Washington D.C. only. Puerto Rico, Guam and other territories are not named, so whether a resident there may hold an account is not confirmed.
+- **US territories.** The terms name the 50 states and Washington D.C. only. By that wording a resident of Puerto Rico, Guam or another territory is outside; no page read names the territories.
 - **Bonuses.** The terms say that to be eligible for bonuses you must be both located in and a resident of the 50 states or Washington D.C.
 - **Sanctions.** As a condition of payment, a member must not be a resident of a country under US economic or trade sanctions.
 - **Traveling abroad.** Whether cash back tracks on orders placed from another country on a US account is not confirmed.
@@ -53,7 +53,7 @@ Joining takes an email and password. Being paid takes more. The terms list four 
 |---|---|
 | Check | A mailing address in Account Settings; the check is issued to that name and address |
 | PayPal | A mailing address, plus a valid PayPal email that is not used on another Rakuten account |
-| Membership Rewards points or Bilt Points | No mailing address needed, per the help page |
+| Membership Rewards points or Bilt Points | No mailing address needed, per the help page; the terms list a physical address for every payment |
 
 The terms say Rakuten pays in US dollars. No payment card is required to join; see [does Rakuten need a credit card to join](/does-rakuten-need-a-credit-card-to-join/). The two cash methods are compared on [Big Fat Check or PayPal](/rakuten-big-fat-check-vs-paypal/), and the join steps are on [how to sign up for Rakuten](/how-to-sign-up-for-rakuten/).
 

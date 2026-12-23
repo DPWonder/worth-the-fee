@@ -1,19 +1,19 @@
 ---
 title: Can you get the Capital One Shopping $80 referral bonus on a phone?
 slug: capital-one-shopping-referral-bonus-on-a-phone
-description: Offer terms read on December 21, 2026: yes. The extension counts on a computer or a phone. On an iPhone that is the app plus the Safari extension.
+description: Offer terms read on December 23, 2026: yes. The extension counts on a computer or a phone. On an iPhone that is the app plus the Safari extension.
 topic: more
 cta: capitaloneshopping
-checked: 2026-12-21
+checked: 2026-12-23
 ---
 
-Yes. The offer terms read on December 21, 2026 accept "either the Shopping desktop or mobile extension", so a phone is enough. On an iPhone, a referral link read on December 6, 2026 showed the $80 and three steps: create an account, get the app, get the Safari extension. The app alone is not listed as enough, and no page read names an extension for Android phones.
+Yes. The offer terms read on December 23, 2026 accept "either the Shopping desktop or mobile extension", so a phone is enough. On an iPhone, a referral link read on December 6, 2026 showed the $80 and three steps: create an account, get the app, get the Safari extension. The app alone is not listed as enough, and no page read names an extension for Android phones.
 
 This page is information, not financial advice. The button on this page is this site's own referral link. If you join through it and qualify, the person who runs this site also gets $80 in Capital One Shopping rewards. The offer is for first-time users only.
 
 ## What Capital One Shopping's pages say about phones
 
-| Source, read December 21, 2026 | Wording about the device |
+| Source, read December 23, 2026 | Wording about the device |
 |---|---|
 | Offer terms on a member's invite page | Install the desktop or mobile extension in your primary browser, with full permissions, on a device that has never had it |
 | The same page, in its three steps | "install our browser extension on desktop or mobile" |
@@ -69,7 +69,7 @@ The offer and the steps on a computer are on [the Capital One Shopping referral 
 ## Quick answers
 
 **Can you get the Capital One Shopping referral bonus without a computer?**
-On an iPhone, yes. The offer terms read on December 21, 2026 accept the mobile extension in place of the desktop one, and the help center names the Safari iOS extension.
+On an iPhone, yes. The offer terms read on December 23, 2026 accept the mobile extension in place of the desktop one, and the help center names the Safari iOS extension.
 
 **Is the Capital One Shopping app enough for the referral bonus?**
 Not by itself. The offer terms and the help center ask for an extension, and the terms of service pair the mobile app with the mobile browser extension.

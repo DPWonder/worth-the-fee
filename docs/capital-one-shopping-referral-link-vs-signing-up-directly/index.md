@@ -18,7 +18,7 @@ This page is information, not financial advice. The button on this page is this 
 | Paid as | Shopping Rewards, exchanged for e-gift cards | Shopping Rewards, exchanged for e-gift cards |
 | Capital One card needed | No | No |
 
-The referral page gave the amount and two steps and nothing more on December 6. The conditions behind the $80 are in the offer terms on a member's invite page, read signed in on December 21, 2026.
+The referral page gave the amount and two steps and nothing more on December 6. The conditions behind the $80 are in the offer terms on a member's invite page, read signed in on December 23, 2026.
 
 ## What the $80 asks for
 

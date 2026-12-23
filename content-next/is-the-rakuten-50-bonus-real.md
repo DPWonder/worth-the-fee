@@ -13,9 +13,9 @@ Yes, the Rakuten {{rkbonus:now}} bonus is real and legitimate: an offer for new 
 **Is it open today?** {{rkbonus:status}} {{rkbonus:moved}}
 
 
-**What this site's own account shows.** The button on this page is a member's link, so this site sees the referring side of the same offer. Read on December 21, 2026, its Rakuten account lists new members who joined through the link and met the conditions, at $50 each. The first of those $50 rewards are confirmed; none is paid out yet, because the next payment date is February 15, 2027. What Rakuten credits to the new members themselves is not visible there.
+**What this site's own account shows.** The button on this page is a member's link, so this site sees the referring side of the same offer. Read on December 22, 2026, its Rakuten account lists new members who joined through the link and met the conditions, at $50 each. The first of those $50 rewards are confirmed; none is paid out yet, because the next payment date is February 15, 2027. What Rakuten credits to the new members themselves is not visible there.
 
-Read December 7, 2026: Rakuten's help center also carries a $100 sign-up bonus for some new members, where Rakuten shows it: install the browser extension and make 3 qualifying purchases of $35 or more within 45 days; it cannot be combined with the referral bonus. All three routes side by side: [Rakuten sign-up bonus right now](/rakuten-sign-up-bonus-december-2026/).
+Read December 23, 2026: Rakuten's help center also carries a $100 sign-up bonus for some new members, where Rakuten shows it: install the browser extension and make 3 qualifying purchases of $35 or more within 45 days; it cannot be combined with the referral bonus. The other routes side by side: [Rakuten sign-up bonus right now](/rakuten-sign-up-bonus-december-2026/).
 
 SoFi Plus members may also be sent a separate $50 Welcome Bonus link by SoFi; it too asks for $50 of purchases within 90 days, and it does not combine with the referral bonus (SoFi's promotion page, read December 8, 2026).
 
@@ -31,7 +31,7 @@ The referral link's row was read on {{rkbonus:day}}, the other two on {{rkbonus:
 | Rakuten's own $50 page (rakuten.com/50) | $50 | Install Rakuten's browser extension, then make 3 qualifying purchases of $25 or more each (at least $75 of spending) in the first 30 days |
 | Rakuten's store pages, no referral | $10 | Qualifying purchases of at least $25 within 90 days of joining. No browser extension needed |
 
-Read December 7, 2026: Rakuten's help-center terms for its own $50 Cash Back Bonus (article updated December 4, 2026) say 3 qualifying purchases of $25 or more "within 45 days of sign up", with the browser extension installed and kept until the bonus is paid, while the rakuten.com/50 page read on December 5 said 30 days. If the two differ on the day you join, plan on the shorter one.
+Read December 23, 2026: Rakuten's help-center terms for its own $50 Cash Back Bonus say 3 qualifying purchases of $25 or more "within 45 days of sign up", with the browser extension installed and kept until the bonus is paid, while the rakuten.com/50 page, last read on {{rkbonus:others}}, says 30 days. If the two differ on the day you join, plan on the shorter one.
 
 Rakuten's terms for its own $50 offer say it is "Not combinable with other offers including the Referral Sign Up Bonus", so a new member gets one of the three, not two.
 
@@ -39,7 +39,7 @@ Rakuten's terms for its own $50 offer say it is "Not combinable with other offer
 
 ## What is true and what is not
 
-| Claim you may have seen | What Rakuten's pages said when read (December 1, 2026; the amounts {{rkbonus:day}}) |
+| Claim you may have seen | What Rakuten's pages said when read (December 23, 2026; the amounts {{rkbonus:day}}) |
 |---|---|
 | "Free {{rkbonus:now}} for signing up" | Not as stated. The {{rkbonus:now}} follows at least {{rkbonus:spend}} of qualifying purchases within {{rkbonus:window}} |
 | "Anyone can get it" | No. New members only, located in the 50 United States or D.C. |
@@ -53,7 +53,7 @@ Rakuten's terms for its own $50 offer say it is "Not combinable with other offer
 
 Rakuten's new member FAQ gives the reason in its own words: "Stores pay us a commission for sending you their way." Rakuten passes part of that commission to the member as cash back, and it pays bonuses to bring in new members who will shop through it. More on the business is on [is Rakuten legit](/is-rakuten-legit-how-it-makes-money/).
 
-The member who referred you is paid too. The offer terms read on December 1, 2026 give the referring member a $50 bonus for each new member who qualifies. That is why referral links are shared widely, and why a page that offers one, including this page, should say so.
+The member who referred you is paid too. The offer terms read on December 23, 2026 give the referring member a $50 bonus for each new member who qualifies. That is why referral links are shared widely, and why a page that offers one, including this page, should say so.
 
 ## How to check the offer yourself before joining
 
@@ -65,10 +65,10 @@ If the amount on the page you land on is different, that page is the one that ap
 
 ## Why some people never receive it
 
-Each of these comes from Rakuten's terms or help pages as read on December 1, 2026:
+Each of these comes from Rakuten's terms or help pages as read on December 23, 2026:
 
 - **Already a member.** The bonus is for people new to Rakuten, and the terms allow one account per person.
-- **Joined some other way.** The account was opened from Rakuten's own pages, not from a member's link or with a member's email on the join form. Rakuten's Best Buy store page offered a $10 welcome bonus that day in place of the $50.
+- **Joined some other way.** The account was opened from Rakuten's own pages, not from a member's link or with a member's email on the join form. Rakuten's Best Buy store page offers a $10 welcome bonus in place of it (last read {{rkbonus:others}}).
 - **Purchases that earn no cash back.** Amazon.com orders are excluded by the terms. Most gift cards, excluded items, and orders placed by phone, chat or customer service earn nothing.
 - **Tracking was lost.** Rakuten's help page lists ad blockers, VPNs, declined cookies, other coupon extensions, coupon codes not listed on Rakuten, and checking out in a different tab.
 - **The order was returned, canceled or exchanged.**
@@ -83,7 +83,7 @@ The full rules on purchases are on [what counts as a qualifying purchase](/rakut
 | Step | Timing on Rakuten's pages |
 |---|---|
 | Make the qualifying purchases | Within {{rkbonus:window}} of joining |
-| Store confirms the purchase | Typically 3 to 14 weeks; travel 45 to 120 days after the booking |
+| Store confirms the purchase | Typically 3 to 14 weeks; travel 45 to 120 days after completing the booking |
 | Bonus confirmed | At the same time as the related cash back |
 | Payment sent | By the next of February 15, May 15, August 15, November 15 |
 | Minimum balance to be paid | $5 on the help page; $5.00 in the terms updated December 10, 2026 |
@@ -92,7 +92,7 @@ So a person who joins and buys in early January 2027 should expect the bonus by 
 
 ## The honest sum
 
-The bonus returns {{rkbonus:now}} on {{rkbonus:spend}} of spending only if that spending was going to happen anyway. On December 1, 2026 the title of Rakuten's Best Buy page read "Up to 6% Cash Back", so a $50 order there would add at most $3.00 in cash back on top of the bonus, and less in categories with lower rates. Buying something unneeded to reach {{rkbonus:spend}} leaves you with the item and no gain.
+The bonus returns {{rkbonus:now}} on {{rkbonus:spend}} of spending only if that spending was going to happen anyway. The cash back on the order itself adds little: at a rate of 5%, a $50 order brings $2.50 on top of the bonus. Buying something unneeded to reach {{rkbonus:spend}} leaves you with the item and no gain.
 
 ## Who should skip it
 
@@ -123,7 +123,7 @@ The store must confirm the purchase first, typically 3 to 14 weeks. The bonus th
 ## Sources
 
 - [Rakuten: Refer-a-friend page and current offer terms](https://www.rakuten.com/referral)
-- [Rakuten: $50 Cash Back Bonus terms](https://help.ebates.com/hc/en-us/articles/43682228165139-Rakuten-50-Cash-Back-Bonus-Terms)
+- [Rakuten: $50 Cash Back Bonus terms](https://www.rakuten.com/help/article/rakuten-50-cash-back-bonus-terms-43682228165139)
 - [Rakuten: Referral program terms](https://www.rakuten.com/help/article/referral-program-terms-360002101348)
 - [Rakuten: Refer-a-friend program FAQ](https://www.rakuten.com/help/article/referafriend-program-faq-360002117087)
 - [Rakuten: Welcome bonus and new member FAQs](https://www.rakuten.com/help/article/welcome-bonus-new-member-faqs)

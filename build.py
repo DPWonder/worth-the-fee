@@ -156,7 +156,7 @@ def _cos_join_text():
             return {}
         d = date.fromisoformat(m.group(1))
         said = (f"Capital One Shopping is free and does not need a Capital One card. When checked on {d:%B} {d.day}, {d.year}, its offer terms gave $80 in "
-                "rewards to a new user who joins through a member's link, installs the browser extension within 7 days and spends at least $10 "
+                "rewards to a new user who joins through a member's link, installs the browser extension within 7 days on a device that has never had it and spends at least $10 "
                 "within 30 days of installing it")
         return {"top": said + "; its help center also lists regular use of the extension for 90 days." + COS_ANDROID,
                 "offer": said + ". Its help center also lists a verified email and regular use of the extension for 90 days."
@@ -169,6 +169,34 @@ if "capitaloneshopping" in LINKS:
     _url_before = LINKS["capitaloneshopping"]["url"]
     LINKS["capitaloneshopping"].update(_cos_join_text())
     assert LINKS["capitaloneshopping"]["url"] == _url_before, "the Capital One Shopping referral link must never change in a build"
+
+
+def _tcb_join_text():
+    """TopCashback's join text with the day its own pages were last read (owner 2026-12-23: the box still gave December 1, on pages that say December 21).
+    The day is taken from two sentences on /does-topcashback-have-a-sign-up-bonus/ that state the same facts, and only while both are there word for
+    word with one and the same day; they move only when somebody read those pages again. links.json is not written, its url is not touched."""
+    try:
+        from datetime import datetime
+        t, day = (ROOT / "content" / "does-topcashback-have-a-sign-up-bonus.md").read_text(), r"([A-Z][a-z]+ \d{1,2}, \d{4})"
+        a = re.findall(r"TopCashback's refer-a-friend page and terms, read " + day + r", give \$10 to the member who refers and name no bonus for the friend\.", t)
+        b = re.findall(r"As read on " + day + r", two TopCashback partner join pages offered new members \$25 after earning \$10 in cash back within 180 days\.", t)
+        if len(a) != 1 or a != b:
+            return {}
+        out, pat, on = {}, re.compile(r"When read on " + day + ", TopCashback's refer-a-friend page and terms stated none"), lambda s: datetime.strptime(s, "%B %d, %Y")
+        for k in ("top", "offer"):
+            found = pat.findall(LINKS["topcashback"][k])
+            if len(found) != 1:
+                return {}
+            out[k] = LINKS["topcashback"][k].replace(f"When read on {found[0]},", f"When read on {a[0]},") if on(found[0]) < on(a[0]) else LINKS["topcashback"][k]
+        return out
+    except Exception:
+        return {}
+
+
+if "topcashback" in LINKS:
+    _url_before = LINKS["topcashback"]["url"]
+    LINKS["topcashback"].update(_tcb_join_text())
+    assert LINKS["topcashback"]["url"] == _url_before, "a referral link must never change in a build"
 
 
 def _follow_reading(key, program, bonus, condition):
@@ -639,6 +667,7 @@ def bonus_tokens(text, where=""):
       {{rkbonus:month}}   the month and year of the newest reading ("December 2026")
       {{rkbonus:late}}    whether purchases after the last day to join count (owner 12-22: Claude told people they may not)
       {{rkbonus:moved}} {{rkbonus:table}}   the last days the $50 has outlived; every dated amount, newest first
+      {{rkbonus:ends}} {{rkbonus:last}} {{rkbonus:others}}   the last moment to join with the day it was read; the same as a table cell; the day the $10 and rakuten.com/50 were read
       {{rkbonus:asktitle}} {{rkbonus:askdesc}} {{rkbonus:next}} {{rkbonus:record}}   owner 12-22: until January's terms are read the history page
                                                  asks and answers "will it go down in January 2027?"; from the first January reading on it is the
                                                  record page it was, by itself. When the page names a later last day in December, it says so."""
@@ -723,6 +752,10 @@ def bonus_tokens(text, where=""):
                         f"{'Yes' if high else 'No'}: {_RKBONUS['short']} since May 2020. Every dated amount: $20 to $30, $40 each spring and November, $50 from September 2025."),
             "next": (said_next + kept).strip() if ask else _RKBONUS["open"] + hundred,
             "record": f"## Is {now} the highest it has been?\n\n{_RKBONUS['open']}{hundred}" if ask else ""})
+        # owner 12-23: ChatGPT's search showed passages of the join pages that still said "December 5", although the offer is read every morning. Three of the words the
+        # January editions use work in December too: the last day to join with the day it was read, and the day the $10 and rakuten.com/50 were last read.
+        _RKBONUS.update({"others": next_terms.others_read(), "last": f"{long(said(ends))}, 11:59 PM Pacific",
+                         "ends": f"The terms on Rakuten's refer-a-friend page, read {long(D(period[-1]['date']))}, give {ends.replace(' PT ', ' Pacific on ')} as the last moment to join."})
         _RKBONUS.update(next_terms.tokens())
         _RKBONUS["_last"] = (said(ends).isoformat(), long(said(ends)), long(last), said(ends) < last)
 

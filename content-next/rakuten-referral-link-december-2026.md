@@ -24,7 +24,7 @@ Yes, there is a Rakuten referral link that gives you a bonus. {{rkbonus:status}}
 | Who can get it | New members located in the 50 United States or D.C. |
 | Last day to join | {{rkbonus:last}} |
 | Bonus without a referral | $10 welcome bonus on Rakuten's store pages, as last read {{rkbonus:others}} |
-| Cost to join | None; Rakuten's join article calls joining free |
+| Cost to join | None; Rakuten's join article, read December 23, 2026, calls joining free |
 
 The page a referral link opens states the amount before you give any details. On December 1, 2026 it said a friend invites you to join and get a $50 bonus when you spend $50, with a footnote giving the 90-day limit and the new-member rule. If the page you land on shows a different amount, that page is the one that applies to you. Rakuten's referral FAQ says the new member gets "the bonus that was available on day of sign up."
 

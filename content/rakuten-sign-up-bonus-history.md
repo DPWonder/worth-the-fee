@@ -42,10 +42,10 @@ An example: an online order placed on December 21, 2026 would be confirmed betwe
 
 | Offer | New member gets | What it asks | Extension needed |
 |---|---|---|---|
-| A member's link, read {{rkbonus:day}} | {{rkbonus:now}} | {{rkbonus:spend}} of purchases in {{rkbonus:window}} | No |
-| Rakuten's own page, rakuten.com/50, read December 21, 2026 | $50 | 3 purchases of $25 or more in 30 days | Yes |
-| Rakuten's $100 offer, only where Rakuten shows it, read December 21, 2026 | $100 | 3 purchases of $35 or more in 45 days | Yes |
-| Joining with no link, read December 21, 2026 | $10 | $25 of purchases in 90 days | No |
+| A member's link (Rakuten's referral page, read {{rkbonus:day}}) | {{rkbonus:now}} | {{rkbonus:spend}} of purchases in {{rkbonus:window}} | No |
+| Rakuten's own page, rakuten.com/50, read {{rkbonus:others}} | $50 | 3 purchases of $25 or more in 30 days | Yes |
+| Rakuten's $100 offer, only where Rakuten shows it, read December 23, 2026 | $100 | 3 purchases of $35 or more in 45 days | Yes |
+| Joining from a Rakuten store page, no link (Best Buy's page, read {{rkbonus:others}}) | $10 | $25 of purchases in 90 days, by its terms read December 23, 2026 | No |
 
 One new member gets one of these. Rakuten's $100 terms and its welcome bonus terms both say they cannot be combined with the referral bonus; the full conditions are on [the $100 page](/is-there-a-100-rakuten-sign-up-bonus/). A $70 figure in some headlines is what a referring member was reported to earn per friend in late 2026. The new member's side was $50 in that report too: [who gets the $70](/rakuten-refer-a-friend-what-both-people-get/).
 
@@ -82,4 +82,4 @@ Not in this record, which goes back to May 2020, and Doctor of Credit says it ha
 - [Stackable: what Rakuten's page showed on October 1 and October 5, 2026, in its update log](https://stackable.deals/guides/rakuten-referral-bonus)
 - [Travel Binger: the $50 offer, July 11, 2026](https://www.travelbinger.com/rakutens-50-bonus-for-new-members-ends-in-september)
 - [Rakuten: Welcome Bonus Terms](https://www.rakuten.com/help/article/welcome-bonus-terms)
-- [Rakuten: $100 Cash Back Bonus Terms](https://help.ebates.com/hc/en-us/articles/43839664630675-Rakuten-100-Cash-Back-Bonus-Terms)
+- [Rakuten: $100 Cash Back Bonus Terms](https://www.rakuten.com/help/article/rakuten-100-cash-back-bonus-terms-43839664630675)

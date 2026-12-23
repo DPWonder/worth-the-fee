@@ -1,24 +1,23 @@
 # Can you join Rakuten today and earn cash back on an order the same day?
 
 Source: https://itsworththefee.com/join-rakuten-today-earn-cash-back-same-day/
-Facts checked: 2026-12-22
+Facts checked: 2026-12-23
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
 Yes. An order placed the day you join Rakuten can earn cash back and count toward the new-member bonus, if cash back is activated first and the order tracks. The money arrives months later. Rakuten's join article says that once you sign up "you can start shopping and earning Cash Back on qualifying purchases," and its bonus terms name no waiting period. Read December 22, 2026, its referral page showed $50 for a new member who joins through a member's link and makes $50 of qualifying purchases within 90 days.
 
-This page is information, not financial advice. The referral offer is read every morning; the other offer pages were read on December 5, 2026; the help articles and the payment table below were read on November 29, 2026. Offers and rates change.
+This page is information, not financial advice. The referral offer and the rates below are read every morning. Rakuten's join article, bonus terms and payment page were read again on December 23, 2026; its article on tracking an order was read on November 29. Offers and rates change.
 
-## What a December 5, 2026 sign-up gets
+## What you get if you join today
 
-| | What was read on December 5, 2026 |
-|---|---|
-| Referral bonus | $50 after $50 in qualifying purchases within 90 days of joining; the referral page says the offer ends 11:59 PM PT, December 31, 2026 |
-| Welcome banner on Rakuten's home page | $20 Welcome Bonus when you spend $25 |
-| Boost Bonus | An extra 10% cash back, up to $50, at stores where a boost is shown |
-| Window for a December 5 sign-up | To about March 5, 2027 (this site's count of 90 days) |
-| Event running that day | Triple Cash Back: 42 stores at exactly three times their usual rate; end date not confirmed |
+| Where you join | Bonus | What it asks |
+|---|---|---|
+| A member's referral link | $50 | $50 of qualifying purchases within 90 days, in one order or several |
+| Rakuten's page at rakuten.com/50 | $50 | Its browser extension and 3 qualifying purchases of $25 or more within 30 days (its terms say 45) |
+| Rakuten's store pages | $10 | $25 of qualifying purchases within 90 days |
+| Rakuten's home page | An extra 10% cash back, up to $50 in all | Purchases in the next 7 days at stores that show the boost |
 
-A new member gets one bonus, not several. The stores in the event are on [Rakuten Triple Cash Back, December 2026](/rakuten-triple-cash-back-december-2026/), and the bonus offers read each morning are on [the Rakuten sign-up bonus, December 2026](/rakuten-sign-up-bonus-december-2026/).
+The first is from Rakuten's refer-a-friend page, read December 22, 2026; the second and third were last read on December 22, 2026. The conditions of the $10 are in its terms, read December 23, 2026; the home page and its 7 days were read December 22, 2026. Some new members are shown [a $100 offer](/is-there-a-100-rakuten-sign-up-bonus/) instead. A new member gets one of these, the one on the page the account was opened from. The terms on Rakuten's refer-a-friend page, read December 22, 2026, give 11:59 PM Pacific on December 31, 2026 as the last moment to join. The first three are compared on [the Rakuten sign-up bonus page](/rakuten-sign-up-bonus-december-2026/), and the extra 10% against the referral bonus is on [welcome bonus or referral bonus](/rakuten-welcome-bonus-vs-referral-bonus/).
 
 ## What a new account can do on day one
 
@@ -26,19 +25,7 @@ No Rakuten help page read names a wait between creating an account and starting 
 
 A same-day order will not show in the account at once. Rakuten says an order is "processing" for typically 24 to 48 hours while the store reports it.
 
-## What the new-member bonus asked on November 29, 2026
-
-| | Welcome bonus | Referral bonus |
-|---|---|---|
-| How the account is opened | From Rakuten's own pages | Through a member's link, or the member's email on the join form |
-| Amount shown that day | $10 on store pages; an extra 10% cash back, up to $50, on the home page | $50 on the referral page |
-| Purchases needed | At least $25 | At least $50 |
-| Window | 90 days from signing up | 90 days from signing up |
-| Window for a November 29 sign-up | To about February 27, 2027 | To about February 27, 2027 |
-
-A new member gets one of these, not both, and which welcome version a given person is shown is not confirmed. The 10% version has its own terms: one Rakuten page limits it to purchases within seven days of signing up, and another to stores where a boost is advertised, up to $50.00 in total. The February date is this site's count; whether Rakuten counts the sign-up day itself is not confirmed. More detail is on [how the sign-up bonuses work](/rakuten-50-bonus-how-it-works/) and [welcome bonus or referral bonus](/rakuten-welcome-bonus-vs-referral-bonus/).
-
-## Does a same-day order count toward it
+## Does a same-day order count toward the bonus
 
 The terms define a qualifying purchase as one that earns cash back or points through Rakuten.com, the app or the extension. Nothing in them excludes the first day. What does not count:
 
@@ -46,52 +33,31 @@ The terms define a qualifying purchase as one that earns cash back or points thr
 - An order at a store that shows no cash back.
 - An order that is canceled or returned. The referral offer also names exchanges.
 
-## Rates this site read on the morning of December 5, 2026
+## What a first order of $50 earns today
 
-| Store | Rate shown December 5 | Cash back on $25 | November 29 |
+At the headline rates on Rakuten's store pages, read December 22, 2026, before tax and shipping. An order at a store that shows no cash back does not count toward the bonus.
+
+| Where | Rate read December 22 | Cash back on $50 | With the $50 for a new member |
 |---|---|---|---|
-| Foot Locker | 9% | $2.25 | not in this table |
-| Macy's | 8% | $2.00 | 12% |
-| Chewy | 6% | $1.50 | not in this table |
-| Best Buy | Up to 6% | Up to $1.50 | Up to 6% |
-| Nike | 4% | $1.00 | 10% |
-| Old Navy | 2% | $0.50 | 12% |
-| Ulta | 2% | $0.50 | 12% |
-| Target | 1% | $0.25 | 1% |
-| Walmart | None | $0 | None |
-| Home Depot | None | $0 | None |
+| Best Buy | up to 9% | up to $4.50 | up to $54.50 |
+| Macy's | 4% | $2 | $52 |
+| Foot Locker | 3% | $1.50 | $51.50 |
+| Kohl's | 2% | $1 | $51 |
+| Nike | 2% | $1 | $51 |
+| Old Navy | 2% | $1 | $51 |
+| Sephora | 2% | $1 | $51 |
+| Ulta | 2% | $1 | $51 |
+| Target | 1% | $0.50 | $50.50 |
+| Home Depot | none | $0 | no bonus: nothing earned |
+| Walmart | none | $0 | no bonus: nothing earned |
 
-Several stores that were raised for Cyber Monday are back at their usual rate, and the Triple Cash Back stores are up. The dollar column is arithmetic on a $25 order before tax and shipping.
+An "up to" rate applies to some categories only, and rates change within days. Every store is on [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/), and the ones above their usual are on [stores at their highest rate today](/rakuten-stores-at-highest-rate-today/).
 
-## Rates this site read on the morning of November 29, 2026
+## When an order placed today is paid
 
-From each store's Rakuten page title, read signed out. The dollar column is arithmetic on a $25 order before tax and shipping.
+An order made on December 23, 2026 is paid by February 15, 2027 if the store confirms it in 3 weeks, and by May 15, 2027 if it takes 14. Rakuten's payment page gives four payment dates, February 15, May 15, August 15 and November 15, and says a bonus is confirmed at the same time as the cash back on the qualifying order. Travel takes longer: 45 to 120 days after completing the booking.
 
-| Store | Rate shown | Cash back on $25 | Can count toward the bonus |
-|---|---|---|---|
-| Macy's | 12% | $3.00 | Yes |
-| Ulta | 12% | $3.00 | Yes |
-| Old Navy | 12% | $3.00 | Yes |
-| Nike | 10% | $2.50 | Yes |
-| Best Buy | Up to 6% | Up to $1.50 | Yes, on items that earn |
-| Target | 1% | $0.25 | Yes |
-| Walmart | None | $0 | No |
-| Home Depot | None | $0 | No |
-
-Rates change daily, and "up to" rates apply to some categories only. No Rakuten page promises a rate for Cyber Monday. See [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/) and [which stores are at their highest rate today](/rakuten-stores-at-highest-rate-today/).
-
-## When an order placed on November 30, 2026 is paid
-
-| Step | Rakuten's typical range | Date for this order |
-|---|---|---|
-| Shows in the account | 24 to 48 hours | About December 1 or 2, 2026 |
-| Confirmed by the store | 3 to 14 weeks | December 21, 2026 to March 8, 2027 |
-| Paid, if confirmed within 11 weeks | By the next payment date | February 15, 2027 |
-| Paid, if confirmed later | By the following date | May 15, 2027 |
-
-Rakuten pays by February 15, May 15, August 15 and November 15, and cash back must be confirmed before the date to be included. Its payment page says a bonus is confirmed at the same time as the cash back on the qualifying order. The status page gives a longer pending range, 3 to 17 weeks, which would run to March 29, 2027.
-
-Rakuten's pages differ on a first payment. Store pages say a new member can be paid by PayPal or check as soon as 15 days after a first purchase, then quarterly; for this order that would be December 15, 2026. The bonus terms say only that the bonus is added to the next cash back payment. Which one applies is not confirmed. Payment needs a method chosen in Account Settings and, for a check or PayPal, a mailing address on file. The minimum is $5 on the help page and $5.00 in the terms updated December 10, 2026; whether a bonus counts toward it is not confirmed. More on [when Rakuten pays](/rakuten-when-do-you-get-paid/).
+Rakuten's pages differ on a first payment. Its store pages, as read on November 29, 2026, said a new member can be paid by PayPal or check as soon as 15 days after a first purchase, then quarterly; its payment page, read again on December 23, 2026, gives only the four dates. The bonus terms say only that the bonus is added to the next cash back payment. Count on the four dates. Payment needs a method chosen in Account Settings and, for a check or PayPal, a mailing address on file. The minimum is $5 on the help page and $5.00 in the terms updated December 10, 2026; whether a bonus counts toward it is not confirmed. More on [when Rakuten pays](/rakuten-when-do-you-get-paid/).
 
 ## What can go wrong on day one
 
@@ -118,10 +84,10 @@ Rakuten's help page lists these reasons an order does not earn:
 Yes. Rakuten's join article says you can shop and earn once you sign up. No waiting period is named.
 
 **Does an order on the day you join count toward the Rakuten bonus?**
-Yes, if it earns cash back. The terms count qualifying purchases within 90 days of signing up.
+Yes, if it earns cash back. For the referral bonus and the $10, the terms count qualifying purchases within 90 days of signing up.
 
-**Can a new account earn the Triple Cash Back rate on its first order?**
-Yes, if the store's Rakuten page shows the raised rate when cash back is activated. On December 5, 2026, 42 stores showed exactly three times their usual rate.
+**Can you join now and buy later?**
+Yes. The purchases for the referral bonus can follow within 90 days of joining. The terms on Rakuten's refer-a-friend page, read December 22, 2026, give 11:59 PM Pacific on December 31, 2026 as the last moment to join.
 
 ## Sources
 
@@ -131,8 +97,8 @@ Yes, if the store's Rakuten page shows the raised rate when cash back is activat
 - [Rakuten: Welcome bonus and new member FAQs](https://www.rakuten.com/help/article/welcome-bonus-new-member-faqs)
 - [Rakuten: Boost bonus terms](https://www.rakuten.com/help/article/boost-bonus-terms)
 - [Rakuten: Welcome Boost Bonus terms](https://www.rakuten.com/help/article/welcome-boost-bonus-20416064094355)
-- [Rakuten: Refer-a-friend page and current offer terms](https://www.rakuten.com/referral), read December 5, 2026
-- [Rakuten: promotions page, "Triple Cash Back stores"](https://www.rakuten.com/f/promotion), read December 5, 2026
+- [Rakuten: Refer-a-friend page and current offer terms](https://www.rakuten.com/referral)
+- [Rakuten: its own $50 offer](https://www.rakuten.com/50)
 - [Rakuten: When will I get paid?](https://www.rakuten.com/help/article/when-will-i-get-paid-360002117667)
 - [Rakuten: Checking the status of your cash back](https://www.rakuten.com/help/article/tracking-your-cash-back-360002117107)
 - [Rakuten: Why didn't I earn cash back?](https://www.rakuten.com/help/article/why-didnt-i-earn-cash-back-360036367393)

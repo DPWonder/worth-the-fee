@@ -1,10 +1,10 @@
 # How long does the Capital One Shopping $80 referral bonus take?
 
 Source: https://itsworththefee.com/how-long-does-capital-one-shopping-referral-bonus-take/
-Facts checked: 2026-12-21
+Facts checked: 2026-12-23
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-About one to two months from the day you join. By the offer terms read on December 21, 2026, a new user has 30 days from installing the extension to spend $10, and the bonus is added within 30 days after every requirement is met. Someone who joins and installs the extension on December 21, 2026 has until January 20, 2027 for the purchase, and the 30 days after that end on February 19, 2027.
+About one to two months from the day you join. By the offer terms read on December 23, 2026, a new user has 30 days from installing the extension to spend $10, and the bonus is added within 30 days after every requirement is met. Someone who joins and installs the extension on December 23, 2026 has until January 22, 2027 for the purchase, and the 30 days after that end on February 21, 2027.
 
 The first of those clocks is the one to watch. The $10 purchase has to fall inside the 30 days, so a person who waits for the bonus without buying anything loses it.
 
@@ -12,23 +12,23 @@ This page is information, not financial advice. The button on this page is this 
 
 ## The timeline, from Capital One Shopping's own pages
 
-The steps come from the offer terms on a member's invite page and from the referral page of this site's own account, both read signed in on December 21, 2026, and from the help center, read the same day.
+The steps come from the offer terms on a member's invite page and from the referral page of this site's own account, both read signed in on December 23, 2026, and from the help center, read the same day.
 
-| Step | Deadline or wait | Where it is stated | If you join December 21, 2026 |
+| Step | Deadline or wait | Where it is stated | If you join December 23, 2026 |
 |---|---|---|---|
-| Create the account through the link | Day 0 | Offer terms | December 21, 2026 |
-| Install the extension, on a computer or a phone, with full permissions | Within 7 days of creating the account | Offer terms | By December 28, 2026 |
+| Create the account through the link | Day 0 | Offer terms | December 23, 2026 |
+| Install the extension, on a computer or a phone, with full permissions | Within 7 days of creating the account | Offer terms | By December 30, 2026 |
 | Verify the email address | No deadline stated | Offer terms; the help center also asks for a unique phone number | Not stated |
-| Spend at least $10, before tax and shipping, on purchases that earn Shopping Rewards | Within 30 days of installing the extension | Offer terms | By January 20, 2027, if installed on day 0 |
-| Payout review | At the end of the 30-day qualifying period | A member's referral page | About January 20, 2027 |
-| Bonus added to the account | Within 30 days after all requirements are met | Offer terms and help center | By February 19, 2027 |
+| Spend at least $10, before tax and shipping, on purchases that earn Shopping Rewards | Within 30 days of installing the extension | Offer terms | By January 22, 2027, if installed on day 0 |
+| Payout review | At the end of the 30-day qualifying period | A member's referral page | About January 22, 2027 |
+| Bonus added to the account | Within 30 days after all requirements are met | Offer terms and help center | By February 21, 2027 |
 | Gift card order confirmed by email | 24 to 72 business hours after you redeem | Help center | Not stated |
 
 ## Why other answers say 90 to 120 days
 
 This page used to say so too. The help center's general article on referrals lists 90 days of regular use of the extension as a step and adds the bonus within 30 days after that. The offer terms name no 90 days. They name the 7 days, the 30 days and the $10, and they say the terms in force when the new user creates the account are the ones that apply.
 
-| Source, read December 21, 2026 | What it says | Counted from joining |
+| Source, read December 23, 2026 | What it says | Counted from joining |
 |---|---|---|
 | Offer terms on a member's invite page | $10 within 30 days of installing the extension; bonus within 30 days after all requirements | About day 30 to day 67 |
 | A member's referral page, for a friend who has spent the $10 | "Your bonus will be finalized at the end of the 30-day qualifying period", with the days left "until payout review" | About day 30 |
@@ -80,10 +80,10 @@ The steps in order are on [the Capital One Shopping referral link, December 2026
 ## Quick answers
 
 **How long does the Capital One Shopping $80 bonus take?**
-About one to two months from joining. The offer terms read on December 21, 2026 give 30 days to spend $10 and add the bonus within 30 days after all requirements are met; the help center's general article describes 90 days of use first.
+About one to two months from joining. The offer terms read on December 23, 2026 give 30 days to spend $10 and add the bonus within 30 days after all requirements are met; the help center's general article describes 90 days of use first.
 
 **Does the Capital One Shopping bonus arrive the day I spend $10?**
-No. A member's referral page, read December 21, 2026, says a friend's bonus is finalized at the end of the 30-day qualifying period.
+No. A member's referral page, read December 23, 2026, says a friend's bonus is finalized at the end of the 30-day qualifying period.
 
 **How fast can I spend the Capital One Shopping bonus once it arrives?**
 The help center says a gift card order is confirmed by email within 24 to 72 business hours. Rewards are exchanged for e-gift cards from a $5.00 balance and are never paid as cash.

@@ -1,14 +1,14 @@
 ---
 title: Is the Capital One Shopping $80 referral bonus real?
 slug: is-capital-one-shopping-80-bonus-real
-description: Read December 21, 2026: yes, with conditions. $80 in rewards for a new user by referral link, paid as e-gift cards, not cash, after a $10 purchase.
+description: Read December 23, 2026: yes, with conditions. $80 in rewards for a new user by referral link, paid as e-gift cards, not cash, after a $10 purchase.
 topic: more
 cta: capitaloneshopping
-checked: 2026-12-21
+checked: 2026-12-23
 canonical: capital-one-shopping-sign-up-bonus
 ---
 
-Yes, the $80 referral bonus is a real offer from Capital One Shopping, but as read on December 21, 2026 it is $80 in Shopping Rewards exchanged for e-gift cards, not $80 in cash, and it is not given for joining alone. A new user has to join through a referral link, install the browser extension within 7 days, verify an email address and spend at least $10 within 30 days of installing it. The public help center adds regular use of the extension for 90 days.
+Yes, the $80 referral bonus is a real offer from Capital One Shopping, but as read on December 23, 2026 it is $80 in Shopping Rewards exchanged for e-gift cards, not $80 in cash, and it is not given for joining alone. A new user has to join through a referral link, install the browser extension within 7 days, verify an email address and spend at least $10 within 30 days of installing it. The public help center adds regular use of the extension for 90 days.
 
 Joining without a link is a different offer: read December 6, 2026, Capital One Shopping's home page showed no bonus for joining, while a referral link showed $80. The two are side by side on [referral link or signing up directly](/capital-one-shopping-referral-link-vs-signing-up-directly/).
 
@@ -16,7 +16,7 @@ This page is information, not financial advice. The button on this page is this 
 
 ## What is true and what is not
 
-| Claim you may have seen | What Capital One Shopping's pages said on December 21, 2026 |
+| Claim you may have seen | What Capital One Shopping's pages said on December 23, 2026 |
 |---|---|
 | "Free $80 for signing up" | Not as stated. The offer terms ask for the extension within 7 days and at least $10 spent within 30 days |
 | "$80 cash" | No. The terms say rewards "may never be redeemed for cash". They are exchanged for e-gift cards |
@@ -30,8 +30,8 @@ This page is information, not financial advice. The button on this page is this 
 
 Three of Capital One Shopping's own texts cover the bonus, and each says something different.
 
-- **The offer terms**, on a member's invite page and read signed in on December 21, 2026: $80 in rewards for a new user who joins through the link, installs the desktop or mobile extension within 7 days, on a device that has never had it, and spends at least $10 within 30 days of installing it, on purchases that earn Shopping Rewards.
-- **The help center**, read December 21, 2026: the referred person must sign up for the first time through the link, install the desktop extension or the Safari iOS extension with full permissions, verify a valid, unique email address, and regularly use the extension for 90 days, which it describes as roughly weekly. It says "Purchases are not required in order to be eligible to receive a referral bonus." It also asks for a unique phone number.
+- **The offer terms**, on a member's invite page and read signed in on December 23, 2026: $80 in rewards for a new user who joins through the link, installs the desktop or mobile extension within 7 days, on a device that has never had it, and spends at least $10 within 30 days of installing it, on purchases that earn Shopping Rewards.
+- **The help center**, read December 23, 2026: the referred person must sign up for the first time through the link, install the desktop extension or the Safari iOS extension with full permissions, verify a valid, unique email address, and regularly use the extension for 90 days, which it describes as roughly weekly. It says "Purchases are not required in order to be eligible to receive a referral bonus." It also asks for a unique phone number.
 - **The terms of service**, last updated December 17, 2026: the referred person must be a qualifying new user who has not previously had an account, and must use the referrer's link to install the desktop browser extension, or the mobile app and the mobile browser extension. No dollar amount is stated. Capital One Shopping may change or end the rewards program at any time without notice.
 
 The help center and the offer terms disagree on whether a purchase is needed. The offer terms say the ones in force when the new user creates the account are the ones that apply, so treat the $10 as required. Doing both, the $10 order and the 90 days of use, covers either reading.
@@ -44,7 +44,7 @@ So the worth of the $80 depends on the stores on the gift card list on the day y
 
 ## How people miss it
 
-Each of these comes from the offer terms, the help center or the terms of service as read on December 21, 2026:
+Each of these comes from the offer terms, the help center or the terms of service as read on December 23, 2026:
 
 - **Already had an account.** The terms say Capital One Shopping checks that the referred person has not previously had an account.
 - **Joined some other way.** The account was opened without a member's referral link.
@@ -80,7 +80,7 @@ The steps in order are on [the Capital One Shopping sign-up bonus](/capital-one-
 ## Quick answers
 
 **Is the Capital One Shopping $80 referral bonus real?**
-Yes. As read on December 21, 2026, the offer terms give $80 in Shopping Rewards to a new user who joins through a member's link, installs the extension within 7 days and spends at least $10 within 30 days of installing it.
+Yes. As read on December 23, 2026, the offer terms give $80 in Shopping Rewards to a new user who joins through a member's link, installs the extension within 7 days and spends at least $10 within 30 days of installing it.
 
 **Is the Capital One Shopping $80 bonus cash?**
 No. It is paid as Shopping Rewards, which the terms say may never be redeemed for cash. They are exchanged for e-gift cards.

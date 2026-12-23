@@ -12,7 +12,7 @@ checked: 2026-12-21
 
 This page is information, not financial advice. The button on this page is this site's own refer-a-friend link. If you join through it and qualify, the person who runs this site also gets a {{rkbonus:now}} bonus from Rakuten. The offer is for people who do not have a Rakuten account yet; it does nothing for existing members.
 
-Whether the offer is real and open today: [Is the Rakuten $50 bonus real?](/is-the-rakuten-50-bonus-real/).
+Whether the offer is real and open today: [is the Rakuten $50 bonus real](/is-the-rakuten-50-bonus-real/).
 
 ## Is there a Rakuten sign-up bonus in {{rkbonus:month}}?
 

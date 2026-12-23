@@ -1,14 +1,14 @@
 # Is there a Rakuten referral code? No: how the link and email work
 
 Source: https://itsworththefee.com/is-there-a-rakuten-referral-code/
-Facts checked: 2026-12-01
+Facts checked: 2026-12-23
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-No: Rakuten has no referral code to type in, and no code field is described on Rakuten's help pages as read on December 1, 2026. A referral is recorded in one of two ways while the account is being created: the new member joins through a member's link, or enters the email that member uses for Rakuten on the join form.
+No: Rakuten has no referral code to type in, and no code field is described on Rakuten's help pages as read on December 23, 2026. A referral is recorded in one of two ways while the account is being created: the new member joins through a member's link, or enters the email that member uses for Rakuten on the join form.
 
 This page is information, not financial advice. The button on this page is this site's own refer-a-friend link. If you join through it and qualify, the person who runs this site also gets a $50 bonus from Rakuten. The offer is for people who do not have a Rakuten account yet; it does nothing for existing members.
 
-There is a referral link that gives a bonus, though: read again on December 21, 2026, Rakuten's refer-a-friend page still stated $50 for a new member who joins through a member's link and spends $50 on qualifying purchases within 90 days. The full offer is on [the Rakuten referral link page](/rakuten-referral-link-december-2026/).
+There is a referral link that gives a bonus, though: read again on December 23, 2026, Rakuten's refer-a-friend page still stated $50 for a new member who joins through a member's link and spends $50 on qualifying purchases within 90 days. The full offer is on [the Rakuten referral link page](/rakuten-referral-link-december-2026/).
 
 ## The two methods Rakuten describes
 
@@ -35,7 +35,7 @@ This site does not publish an email address for the second method, so the link i
 
 ## If the account already exists
 
-Both methods happen at sign-up. No Rakuten page read on November 28, 2026 describes adding a referral to an account that has already been opened, so whether it can be done afterward is not confirmed; see [adding a referral after signing up](/can-you-add-a-rakuten-referral-after-signing-up/). An account opened from Rakuten's own pages with neither method gets the welcome bonus shown there instead; the two are compared on [welcome bonus or referral bonus](/rakuten-welcome-bonus-vs-referral-bonus/).
+Both methods happen at sign-up. No Rakuten page read on December 23, 2026 describes adding a referral to an account that has already been opened, so whether it can be done afterward is not confirmed; see [adding a referral after signing up](/can-you-add-a-rakuten-referral-after-signing-up/). An account opened from Rakuten's own pages with neither method gets the welcome bonus shown there instead; the two are compared on [welcome bonus or referral bonus](/rakuten-welcome-bonus-vs-referral-bonus/).
 
 The offer behind the link, and the steps after joining, are on [the Rakuten referral link in December 2026](/rakuten-referral-link-december-2026/).
 
@@ -48,7 +48,7 @@ The offer behind the link, and the steps after joining, are on [the Rakuten refe
 ## Quick answers
 
 **Is there a Rakuten referral code?**
-No. Rakuten's help pages, read December 1, 2026, describe no code field. A new member joins through a member's link or enters that member's Rakuten email.
+No. Rakuten's help pages, read December 23, 2026, describe no code field. A new member joins through a member's link or enters that member's Rakuten email.
 
 **Where do you enter a Rakuten referral?**
 On the join form. Choose "Did someone refer you?" at the bottom and enter the member's Rakuten email, or open the member's link first.

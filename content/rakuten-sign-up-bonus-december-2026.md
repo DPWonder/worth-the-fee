@@ -11,34 +11,37 @@ On December 22, 2026, Rakuten's sign-up bonus was $50 for a new member who joine
 
 This page is information, not financial advice. The button on this page is this site's own refer-a-friend link. If you join through it and qualify, the person who runs this site also gets a $50 bonus from Rakuten. The offer is for people who do not have a Rakuten account yet; it does nothing for existing members.
 
-## Three ways to get a Rakuten sign-up bonus, read on December 5, 2026
+## Three ways to get a Rakuten sign-up bonus, read on {{rkbonus:others}}
 
-All three pages were opened on December 5, 2026: the page this site's referral link opens, Rakuten's page at rakuten.com/50 with its terms, and Rakuten's Best Buy store page as a non-member sees it ("Get Up to 6% Cash Back, coupons, and a $10 bonus today").
+All three offers are read again each morning, last on {{rkbonus:others}}: on Rakuten's refer-a-friend page, on its page at rakuten.com/50, and on its Best Buy store page as a non-member sees it. The conditions of the $10 and of the second $50 are from Rakuten's bonus terms, read on December 23, 2026.
 
 | | Through a member's referral link | Rakuten's own $50 page (rakuten.com/50) | Rakuten's store pages, no referral |
 |---|---|---|---|
-| Bonus shown | $50 | $50 | $10 (on the Best Buy store page) |
-| What a new member must do | Join through the link, then make qualifying purchases that total at least $50 | Join from that page, install Rakuten's browser extension, then make 3 qualifying purchases of $25 or more each | Join from the store page and make a qualifying purchase |
-| Least you can spend | $50, in any number of orders | $75, in three orders | See the table below (read December 1) |
-| Time limit | 90 days from joining | Your first 30 days | See the table below (read December 1) |
+| Bonus shown | {{rkbonus:now}} | $50 | $10 (on the Best Buy store page) |
+| What a new member must do | Join through the link, then make qualifying purchases that total at least {{rkbonus:spend}} | Join from that page, install Rakuten's browser extension, then make 3 qualifying purchases of $25 or more each | Join from the store page, then make qualifying purchases that total at least $25 |
+| Least you can spend | {{rkbonus:spend}}, in any number of orders | $75, in three orders | $25, in any number of orders |
+| Time limit | {{rkbonus:window}} from joining | Your first 30 days (its terms say 45) | 90 days from joining |
 | Browser extension needed | No | Yes | No |
 
-Rakuten's terms for its own $50 offer say it is "Not combinable with other offers including the Referral Sign Up Bonus", so a new member gets one of the three, not two.
+Rakuten's terms for its own $50 offer say it is "Not combinable with other offers including the Referral Sign Up Bonus", so a new member gets one of the three, not two. A fourth offer, $100 for the extension and 3 purchases of $35 or more within 45 days, goes only to new members Rakuten shows it to (terms read December 23, 2026): [the $100 bonus](/is-there-a-100-rakuten-sign-up-bonus/).
 
-**Which route asks least for the same $50:** the referral link. It needs $50 of purchases against $75, allows 90 days against 30, counts any number of orders against three of $25 or more, and needs no browser extension. The button on this page is this site's referral link, and it opened that offer when read on December 5, 2026. Whichever page you join from, read the bonus and its conditions on the screen before you create the account, because the offer shown there is the one you get.
+**Which route asks least for the same $50:** the referral link. It needs $50 of purchases against $75, allows 90 days against 30, counts any number of orders against three of $25 or more, and needs no browser extension. The button on this page is this site's referral link; the site's Rakuten account, read on December 22, 2026, lists a $50 reward to the site for each new member who joined through it and met the conditions, the first of them due by February 15, 2027. Whichever page you join from, read the bonus and its conditions on the screen before you create the account, because the offer shown there is the one you get.
 
-## The two sign-up bonuses as read on December 1, 2026
+## The two sign-up bonuses side by side
+
+The amounts were read on {{rkbonus:others}}; the $25 and its 90 days are from Rakuten's welcome bonus terms, read December 23, 2026.
 
 | | With a referral | Without a referral |
 |---|---|---|
-| Amount shown | $50 | $10 on Rakuten's Best Buy store page |
+| Amount shown | {{rkbonus:now}} | $10 on Rakuten's Best Buy store page |
 | How the account is opened | A member's link, or that member's Rakuten email on the join form | Rakuten's own site, app or extension, where the welcome bonus is offered |
-| Purchases needed | At least $50 that earn cash back | At least $25 that earn cash back or points |
-| Time limit | 90 days from signing up | 90 days from signing up |
+| Purchases needed | At least {{rkbonus:spend}} that earn cash back | At least $25 that earn cash back or points |
+| Time limit | {{rkbonus:window}} from signing up | 90 days from signing up |
+| Last day to join | {{rkbonus:last}} | None stated |
 
-The $50 figure was on Rakuten's public refer-a-friend page and on the page a member's link opens. The offer terms give a period for joining of October 1, 2026 through 11:59 PM Pacific on December 31, 2026, and limit the bonus to new members located in the 50 United States or D.C.
+The {{rkbonus:now}} is on Rakuten's public refer-a-friend page. {{rkbonus:ends}} They limit the bonus to new members located in the 50 United States or D.C.
 
-## Other amounts on Rakuten's pages the same day
+## Other amounts on Rakuten's pages on December 1, 2026
 
 Rakuten's pages did not all show one number on December 1, 2026:
 
@@ -64,12 +67,12 @@ The bonus is confirmed at the same time as the cash back on the order that earne
 - Anyone who would buy $50 of things they do not need to reach the larger bonus.
 - Anyone whose first purchases will be at Amazon.com. Those orders count toward neither bonus.
 
-The difference between the Rakuten welcome bonus and the referral bonus is where you join from: the welcome bonus is Rakuten's own ($10 after $25 of purchases on its store pages); the referral bonus comes through a member's link ($50 after $50 of purchases, read again on December 4, 2026). Side by side: [Rakuten welcome bonus vs referral bonus](/rakuten-welcome-bonus-vs-referral-bonus/).
+The difference between the Rakuten welcome bonus and the referral bonus is where you join from: the welcome bonus is Rakuten's own ($10 after $25 of purchases on its store pages); the referral bonus comes through a member's link ({{rkbonus:now}} after {{rkbonus:spend}} of purchases, read again on {{rkbonus:day}}). Side by side: [Rakuten welcome bonus vs referral bonus](/rakuten-welcome-bonus-vs-referral-bonus/).
 
 ## Quick answers
 
 **How much is the Rakuten sign-up bonus in December 2026?**
-On December 1, 2026 it was $50 through a member's referral link after $50 of qualifying purchases in 90 days, or $10 from Rakuten's own store pages.
+{{rkbonus:now}} through a member's referral link after {{rkbonus:spend}} of qualifying purchases in {{rkbonus:window}}, as read on {{rkbonus:day}}; or $10 from Rakuten's own store pages, last read {{rkbonus:others}}, after $25 of purchases (terms read December 23, 2026).
 
 **Can you get both the $50 and the $10?**
 No. Rakuten's welcome bonus terms say it cannot be combined with the referral sign-up bonus, and each is one per new member.
@@ -80,6 +83,8 @@ No. The referral bonus follows at least $50 of qualifying purchases within 90 da
 ## Sources
 
 - [Rakuten: Refer-a-friend page and current offer terms](https://www.rakuten.com/referral)
+- [Rakuten: its own $50 offer](https://www.rakuten.com/50)
+- [Rakuten: $50 Cash Back Bonus terms](https://www.rakuten.com/help/article/rakuten-50-cash-back-bonus-terms-43682228165139)
 - [Rakuten: Welcome bonus terms](https://www.rakuten.com/help/article/welcome-bonus-terms)
 - [Rakuten: Welcome Boost Bonus terms](https://www.rakuten.com/help/article/welcome-boost-bonus-20416064094355)
 - [Rakuten: Best Buy store page (welcome bonus text)](https://www.rakuten.com/bestbuy.com)

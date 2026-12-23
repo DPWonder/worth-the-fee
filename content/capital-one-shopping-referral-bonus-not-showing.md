@@ -1,19 +1,19 @@
 ---
 title: Capital One Shopping referral bonus not showing: 8 listed reasons
 slug: capital-one-shopping-referral-bonus-not-showing
-description: Offer terms read on December 21, 2026: first check that $10 was spent within 30 days of installing the extension. Then the help center's 8 reasons.
+description: Offer terms read on December 23, 2026: first check that $10 was spent within 30 days of installing the extension. Then the help center's 8 reasons.
 topic: more
 cta: capitaloneshopping
-checked: 2026-12-21
+checked: 2026-12-23
 ---
 
-Check the $10 purchase first. The offer terms read on December 21, 2026 ask a new user to spend at least $10 through Capital One Shopping, on purchases that earn Shopping Rewards, within 30 days of installing the extension. If that is done, it is mostly time: the bonus is added within 30 days after every requirement is met, so about one to two months after joining. The help center lists 8 reasons it may not arrive at all.
+Check the $10 purchase first. The offer terms read on December 23, 2026 ask a new user to spend at least $10 through Capital One Shopping, on purchases that earn Shopping Rewards, within 30 days of installing the extension. If that is done, it is mostly time: the bonus is added within 30 days after every requirement is met, so about one to two months after joining. The help center lists 8 reasons it may not arrive at all.
 
 This page is information, not financial advice. The button on this page is this site's own referral link. If you join through it and qualify, the person who runs this site also gets $80 in Capital One Shopping rewards. The offer is for first-time users; it does nothing for anyone who has had an account before.
 
 ## First, count the days
 
-The 7 days, the 30 days and the $10 are in the offer terms on a member's invite page. The review at the end of the 30 days is what the referral page of this site's own account shows for a friend who has made the purchase. Both were read signed in on December 21, 2026.
+The 7 days, the 30 days and the $10 are in the offer terms on a member's invite page. The review at the end of the 30 days is what the referral page of this site's own account shows for a friend who has made the purchase. Both were read signed in on December 23, 2026.
 
 | Days since you joined | Where the bonus stands |
 |---|---|
@@ -33,7 +33,7 @@ A second thing to check on the same visit: the email address on the account. The
 
 ## The 8 reasons, as the help center lists them
 
-| # | Reason listed on December 21, 2026 | Can it be fixed after the fact? |
+| # | Reason listed on December 23, 2026 | Can it be fixed after the fact? |
 |---|---|---|
 | 1 | The new user did not sign up through a referral link | Not stated. The help center gives no way to add a link to an account that already exists |
 | 2 | The new user is not a first-time Capital One Shopping user | No. The terms say the new user is checked for a previous account |
@@ -76,13 +76,13 @@ The steps in order are on [the Capital One Shopping referral link, December 2026
 ## Quick answers
 
 **Why is my Capital One Shopping referral bonus not showing?**
-Most often because the $10 purchase is missing or the bonus is not due yet. The offer terms read on December 21, 2026 give 30 days from installing the extension to spend $10, and add the bonus within 30 days after all requirements are met.
+Most often because the $10 purchase is missing or the bonus is not due yet. The offer terms read on December 23, 2026 give 30 days from installing the extension to spend $10, and add the bonus within 30 days after all requirements are met.
 
 **Where do I check my Capital One Shopping referral status?**
 The help center says a referred customer sees referral status on the Rewards & Savings page. The member who shared the link sees each friend's steps on a referral page under account settings.
 
 **Do I need to buy something to get the Capital One Shopping referral bonus?**
-Yes, by the offer terms read on December 21, 2026: at least $10 within 30 days of installing the extension, on purchases that earn Shopping Rewards. The help center's general article says purchases are not required, but the offer terms are the ones tied to the account.
+Yes, by the offer terms read on December 23, 2026: at least $10 within 30 days of installing the extension, on purchases that earn Shopping Rewards. The help center's general article says purchases are not required, but the offer terms are the ones tied to the account.
 
 ## Sources
 

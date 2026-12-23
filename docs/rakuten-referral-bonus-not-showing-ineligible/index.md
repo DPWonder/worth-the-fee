@@ -1,14 +1,14 @@
 # Why is my Rakuten referral bonus not showing or marked ineligible?
 
 Source: https://itsworththefee.com/rakuten-referral-bonus-not-showing-ineligible/
-Facts checked: 2026-12-04
+Facts checked: 2026-12-23
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-A Rakuten referral bonus usually is not missing: Rakuten's help center, read December 4, 2026, says referral bonuses are confirmed only once the friend makes a purchase and that purchase's cash back is confirmed, which typically takes 3 to 14 weeks. A referral does not count at all if the new member was not new to Rakuten, did not reach the qualifying total within 90 days, or returned, canceled or exchanged the purchase.
+A Rakuten referral bonus usually is not missing: Rakuten's help center, read December 23, 2026, says referral bonuses are confirmed only once the friend makes a purchase and that purchase's cash back is confirmed, which typically takes 3 to 14 weeks. A referral does not count at all if the new member was not new to Rakuten, did not reach the qualifying total within 90 days, or returned, canceled or exchanged the purchase.
 
-This page is information, not financial advice. The button on this page is this site's own refer-a-friend link; if you join through it and qualify, this site also gets a $50 Referral Bonus from Rakuten. What Rakuten's three sign-up offers showed on December 5, 2026 ($50 through a member's referral link after $50 of purchases in 90 days; $50 from its own page at rakuten.com/50 after installing its extension and 3 purchases of $25 or more in 30 days; $10 from its store pages with no referral) is on [Rakuten sign-up bonus, December 2026](/rakuten-sign-up-bonus-december-2026/).
+This page is information, not financial advice. The button on this page is this site's own refer-a-friend link; if you join through it and qualify, this site also gets a $50 Referral Bonus from Rakuten. What Rakuten's three sign-up offers showed on December 23, 2026 ($50 through a member's referral link after $50 of purchases in 90 days; $50 from its own page at rakuten.com/50 after installing its extension and 3 purchases of $25 or more in 30 days; $10 from its store pages with no referral) is on [Rakuten sign-up bonus, December 2026](/rakuten-sign-up-bonus-december-2026/).
 
-## What the referral offer asks, as read December 4, 2026
+## What the referral offer asks, as read December 23, 2026
 
 | Rule | What Rakuten's referral pages say |
 |---|---|
@@ -87,7 +87,7 @@ Rakuten's help center, through its Contact Us page; for a missing order behind i
 
 ## Sources
 
-- [Rakuten: Refer-A-Friend page and offer terms](https://www.rakuten.com/referral), read December 4, 2026
+- [Rakuten: Refer-A-Friend page and offer terms](https://www.rakuten.com/referral), read December 23, 2026
 - [Rakuten: Referral program terms](https://www.rakuten.com/help/article/referral-program-terms-360002101348)
 - [Rakuten: Refer-a-Friend program FAQ](https://www.rakuten.com/help/article/referafriend-program-faq-360002117087)
 - [Rakuten: Why didn't I earn cash back?](https://www.rakuten.com/help/article/why-didnt-i-earn-cash-back-360036367393)

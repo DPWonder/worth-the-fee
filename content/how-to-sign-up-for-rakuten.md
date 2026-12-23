@@ -4,12 +4,12 @@ slug: how-to-sign-up-for-rakuten
 description: "Join with an email and a password, or Facebook, Google or Apple; no card needed. A member's link pays {{rkbonus:now}} after {{rkbonus:spend}} of purchases; a store page showed $10."
 topic: rakuten
 cta: rakuten
-checked: 2026-12-21
+checked: 2026-12-23
 ---
 
-To sign up for Rakuten and get the {{rkbonus:now}} bonus, start from a page that offers it, not from a store page; then give an email address and a password, or join with a Facebook, Google or Apple account. As read {{rkbonus:day}}, a new member who joins through a member's link gets {{rkbonus:now}} after {{rkbonus:spend}} of qualifying purchases within {{rkbonus:window}}{{rkbonus:by}}. Rakuten's own page at rakuten.com/50 gives $50 with no member's link, for installing its browser extension and making 3 purchases of $25 or more in the first 30 days; its store pages showed $10, after $25 of purchases (both read December 21, 2026). No payment card or bank account is needed to join; a mailing address and a payment choice are needed later, before Rakuten will pay you.
+To sign up for Rakuten and get the {{rkbonus:now}} bonus, start from a page that offers it, not from a store page; then give an email address and a password, or join with a Facebook, Google or Apple account. As read {{rkbonus:day}}, a new member who joins through a member's link gets {{rkbonus:now}} after {{rkbonus:spend}} of qualifying purchases within {{rkbonus:window}}{{rkbonus:by}}. Rakuten's own page at rakuten.com/50 gives $50 with no member's link, for installing its browser extension and making 3 purchases of $25 or more in the first 30 days; its store pages showed $10, after $25 of purchases (both read {{rkbonus:others}}). No payment card or bank account is needed to join; a mailing address and a payment choice are needed later, before Rakuten will pay you.
 
-This page is information, not financial advice. It covers only the joining step, as re-read in Rakuten's join article and new member FAQ on December 21, 2026; no step or number had changed since November 29. The terms and the payment pages were last read on the dates given beside them, or on November 29. Rakuten's help page says the account can be created at Rakuten.com or in its mobile app. What happens after that is on [how Rakuten works, step by step](/how-does-rakuten-work-step-by-step/), and the costs are on [is Rakuten free](/is-rakuten-free/).
+This page is information, not financial advice. It covers only the joining step, as re-read in Rakuten's join article and new member FAQ on December 23, 2026; no step or number had changed since November 29. Rakuten's terms and its page on when you get paid were read the same day, the pages on payment choice and Amex points on November 29. Rakuten's help page says the account can be created at Rakuten.com or in its mobile app. What happens after that is on [how Rakuten works, step by step](/how-does-rakuten-work-step-by-step/), and the costs are on [is Rakuten free](/is-rakuten-free/).
 
 ## What the sign-up asks for
 
@@ -37,17 +37,17 @@ Rakuten's terms set three limits:
 
 Rakuten gives a new member one joining bonus, tied to how the account was opened. Join from Rakuten's own pages and the welcome bonus shown there applies. Join through a member's link, or pick "Did someone refer you?" at the bottom of the join form and enter that member's Rakuten email, and the referral bonus applies instead. The join article describes the referral choice only on the join form; adding a referrer after the account exists is not confirmed.
 
-On December 21, 2026, signed out, Rakuten's store pages showed a $10 welcome bonus and its referral page $50 after $50 of purchases, for people who join by December 31, 2026; on November 29 its home page showed an extra 10% cash back for new members. Rakuten also has a $50 offer of its own that needs no member's link: its page at rakuten.com/50, read December 21, 2026, asks a new member to install the browser extension and make 3 purchases of $25 or more in the first 30 days. Some new members are shown [a $100 offer](/is-there-a-100-rakuten-sign-up-bonus/), for the extension and 3 purchases of $35 or more within 45 days (read December 21, 2026). Bonus amounts vary and change, and only one applies per new member. The comparison is on [welcome bonus or referral bonus](/rakuten-welcome-bonus-vs-referral-bonus/).
+On December 23, 2026, signed out, Rakuten's Best Buy store page showed a $10 welcome bonus and its referral page $50 after $50 of purchases, for people who join by December 31, 2026. Its home page, read December 23, 2026, showed new members an extra 10% cash back instead, up to $50. Rakuten also has a $50 offer of its own that needs no member's link: its page at rakuten.com/50, read {{rkbonus:others}}, asks a new member to install the browser extension and make 3 purchases of $25 or more in the first 30 days (its terms say 45). Some new members are shown [a $100 offer](/is-there-a-100-rakuten-sign-up-bonus/), for the extension and 3 purchases of $35 or more within 45 days (read December 23, 2026). Bonus amounts vary and change, and only one applies per new member. The comparison is on [welcome bonus or referral bonus](/rakuten-welcome-bonus-vs-referral-bonus/).
 
 ## What has to happen after you join
 
 Opening the account does not pay a bonus by itself. Rakuten's new member FAQ lists three steps:
 
 1. Sign up for a new account.
-2. Shop through Rakuten and make a qualifying purchase of at least $25 within 90 days of becoming a member.
+2. Shop through Rakuten and make a qualifying purchase of at least $25, or several that total it, within 90 days of becoming a member.
 3. Choose how you want to be paid in Account Settings, with a mailing address on file.
 
-That $25 figure is the welcome bonus requirement as read on December 21, 2026. Through a member's link the purchases have to total {{rkbonus:spend}}; either can change. Rakuten's join article says you can shop and earn once you sign up, so a purchase on the first day can count; see [joining today and earning the same day](/join-rakuten-today-earn-cash-back-same-day/). The rules on what counts as a qualifying purchase, and what makes a bonus fail, are on [how the sign-up and referral bonuses work](/rakuten-50-bonus-how-it-works/).
+That $25 figure is the welcome bonus requirement as read on December 23, 2026. Through a member's link the purchases have to total {{rkbonus:spend}}; either can change. Rakuten's join article says you can shop and earn once you sign up, so a purchase on the first day can count; see [joining today and earning the same day](/join-rakuten-today-earn-cash-back-same-day/). The rules on what counts as a qualifying purchase, and what makes a bonus fail, are on [how the sign-up and referral bonuses work](/rakuten-50-bonus-how-it-works/).
 
 ## Choosing cash or Amex points
 

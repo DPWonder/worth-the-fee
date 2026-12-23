@@ -24,7 +24,7 @@ The referral link's column was read on {{rkbonus:day}} on Rakuten's refer-a-frie
 | Time limit | {{rkbonus:window}} from joining | Your first 30 days | 90 days from joining |
 | Browser extension needed | No | Yes | No |
 
-Rakuten's terms for its own $50 offer say it is "Not combinable with other offers including the Referral Sign Up Bonus", so a new member gets one of the three, not two.
+Rakuten's terms for its own $50 offer say it is "Not combinable with other offers including the Referral Sign Up Bonus", so a new member gets one of the three, not two. A fourth offer, $100 for the extension and 3 purchases of $35 or more within 45 days, goes only to new members Rakuten shows it to (terms read December 23, 2026): [the $100 bonus](/is-there-a-100-rakuten-sign-up-bonus/).
 
 {{rkbonus:least}} The button on this page is this site's referral link. Whichever page you join from, read the bonus and its conditions on the screen before you create the account, because the offer shown there is the one you get.
 
@@ -82,6 +82,8 @@ No. The referral bonus follows at least {{rkbonus:spend}} of qualifying purchase
 ## Sources
 
 - [Rakuten: Refer-a-friend page and current offer terms](https://www.rakuten.com/referral)
+- [Rakuten: its own $50 offer](https://www.rakuten.com/50)
+- [Rakuten: $50 Cash Back Bonus terms](https://www.rakuten.com/help/article/rakuten-50-cash-back-bonus-terms-43682228165139)
 - [Rakuten: Welcome bonus terms](https://www.rakuten.com/help/article/welcome-bonus-terms)
 - [Rakuten: Welcome Boost Bonus terms](https://www.rakuten.com/help/article/welcome-boost-bonus-20416064094355)
 - [Rakuten: Best Buy store page (welcome bonus text)](https://www.rakuten.com/bestbuy.com)

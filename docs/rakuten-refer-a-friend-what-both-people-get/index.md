@@ -1,7 +1,7 @@
 # Rakuten referral bonus, December 2026: $50 each, $70 for some
 
 Source: https://itsworththefee.com/rakuten-refer-a-friend-what-both-people-get/
-Facts checked: 2026-12-22
+Facts checked: 2026-12-23
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
 $50 for each person: that is the current bonus in Rakuten's referral program, read December 22, 2026 on its official refer-a-friend page. A new member who joins through a member's referral link gets $50 after $50 of qualifying purchases within 90 days, and has to join by 11:59 PM Pacific time on December 31, 2026. The member who refers gets $50 for each friend who gets there. The $70 is a targeted offer for some members who refer, reported through December 31, 2026; the friend still gets $50.
@@ -15,7 +15,7 @@ This page is information, not financial advice. The button on this page is this 
 | New to Rakuten, joining through a member's link | $50 | $50 of qualifying purchases within 90 days of joining (Rakuten's refer-a-friend page, December 22, 2026) |
 | A member who refers someone | $50 for each friend | The friend joins through your link and reaches the same $50 (same page, same day) |
 | A member whose own account shows $70 | $70 for each friend | The same; the friend still gets $50 (Upgraded Points, updated November 30, 2026; PointsNav, November 25, 2026) |
-| Already a member, hoping for a bonus from someone's link | Nothing | Rakuten allows one account per person (its terms, read December 1, 2026) |
+| Already a member, hoping for a bonus from someone's link | Nothing | Rakuten allows one account per person (its terms, read December 23, 2026) |
 
 ## Is there a $70 Rakuten referral bonus?
 
@@ -49,11 +49,11 @@ The new member's bonus only comes after purchases that earn cash back, so a stor
 | Chewy | 2% | Pet prescriptions, flea and tick products and Autoship orders after the first earn nothing ([Chewy](/rakuten-chewy-cash-back-how-it-works/)) |
 | Sephora | 2% | Gift cards, auto-ship subscription orders and the part paid with rewards earn nothing ([Sephora](/rakuten-sephora-cash-back-how-it-works/)) |
 
-Amazon.com purchases, other than music.amazon.com, never count toward the referral bonus. Home Depot, Walmart, Wayfair, Costco and Nordstrom showed no cash back on Rakuten on December 10 and again on December 21, 2026. Every day's rates are on [Rakuten cash back rates today by store](/rakuten-cash-back-rates-today-by-store/).
+Amazon.com purchases, other than music.amazon.com, never count toward the referral bonus. Home Depot, Walmart, Wayfair, Costco and Nordstrom showed no cash back on Rakuten in the reading of December 22, 2026. Every day's rates are on [Rakuten cash back rates today by store](/rakuten-cash-back-rates-today-by-store/).
 
 ## Who can be referred
 
-Rakuten's program terms describe referring friends and family, and its FAQ adds coworkers, as read on November 27, 2026. A person in the same home is not barred by name, but accounts that share a name, address or email "may be flagged as fraudulent referrals", so whether a same-address referral is paid is not confirmed. See [two people in one household](/can-two-people-in-one-household-have-rakuten-accounts/).
+Rakuten's program terms describe referring friends and family, and its FAQ adds coworkers, as read on December 23, 2026. A person in the same home is not barred by name, but accounts that share a name, address or email "may be flagged as fraudulent referrals", so whether a same-address referral is paid is not confirmed. See [two people in one household](/can-two-people-in-one-household-have-rakuten-accounts/).
 
 ## What the terms do not allow
 
@@ -65,7 +65,7 @@ The terms let Rakuten withhold or cancel a bonus and close an account.
 
 ## When each person is paid
 
-For the new member, the bonus is confirmed at the same time as the cash back on the qualifying order, typically 3 to 14 weeks, and is paid with the next cash back payment: February 15, May 15, August 15 or November 15. When the referring member's $50 is confirmed and paid is not confirmed on this page.
+For the new member, the bonus is confirmed at the same time as the cash back on the qualifying order, typically 3 to 14 weeks, and is paid with the next cash back payment: February 15, May 15, August 15 or November 15. For the referring member, Rakuten's help center says the bonus is confirmed once the friend's cash back is; its FAQ says generally within 60 days of the friend's purchase. More on [a referral bonus that does not show](/rakuten-referral-bonus-not-showing-ineligible/).
 
 ## Where Rakuten's pages disagree
 

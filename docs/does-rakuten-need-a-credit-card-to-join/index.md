@@ -1,12 +1,12 @@
 # Do you need a credit card or bank account to join Rakuten?
 
 Source: https://itsworththefee.com/does-rakuten-need-a-credit-card-to-join/
-Facts checked: 2026-12-05
+Facts checked: 2026-12-23
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-No. Rakuten's terms, re-read on December 5, 2026 and still dated October 23, 2026, ask for an email address and a password to open an account, and no credit card, debit card or bank account. A card is asked for only if you choose to link one for in-store offers, and a mailing address is asked for before Rakuten will pay you.
+No. Rakuten's terms, re-read on December 23, 2026 and dated December 10, 2026, ask for an email address and a password to open an account, and no credit card, debit card or bank account. A card is asked for only if you choose to link one for in-store offers, and a mailing address is asked for before Rakuten will pay you.
 
-This page is information, not financial advice. It covers what Rakuten asks for and when, as read on its own pages on November 27, 2026; the terms were read again on December 5, 2026 and carry the date October 23, 2026, so nothing below changed. A new account opened on December 5 needed no card to earn the [Triple Cash Back rates](/rakuten-triple-cash-back-december-2026/) or to work toward the $50 bonus on [the Rakuten sign-up bonus, December 2026](/rakuten-sign-up-bonus-december-2026/). The joining steps are on [how to sign up for Rakuten](/how-to-sign-up-for-rakuten/) and the costs are on [is Rakuten free](/is-rakuten-free/).
+This page is information, not financial advice. It covers what Rakuten asks for and when, as read on its own pages on November 27, 2026; the terms, updated on December 10, 2026, were read again on December 23, 2026, and what they ask for to join is the same. A new account needs no card to earn [the day's cash back rates](/rakuten-cash-back-rates-today-by-store/) or to work toward the $50 bonus on [the Rakuten sign-up bonus, December 2026](/rakuten-sign-up-bonus-december-2026/). The joining steps are on [how to sign up for Rakuten](/how-to-sign-up-for-rakuten/) and the costs are on [is Rakuten free](/is-rakuten-free/).
 
 ## What Rakuten asks for, and when
 
@@ -15,7 +15,7 @@ This page is information, not financial advice. It covers what Rakuten asks for 
 | Email and password, or a Facebook, Google or Apple sign-in | Yes | Yes | |
 | Credit or debit card | No | No | Yes, to link a card for in-store and dining offers |
 | Bank account | No | No | Not asked for on the pages read |
-| Mailing address | No | Yes | |
+| Mailing address | No | Yes, by the terms; for Membership Rewards or Bilt points the help page asks for none | |
 | PayPal email | No | Only if you pick PayPal | |
 | Social Security number | Not mentioned | Not mentioned | Not mentioned |
 

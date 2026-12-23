@@ -16,8 +16,8 @@ did not have it. And the last day to buy is counted as everywhere else on the si
 Undo: SLUGS = {}."""
 
 # page -> (the heading it stands in front of, the day its timings were read)
-SLUGS = {"is-the-rakuten-50-bonus-real": ("The honest sum", "read December 1 and 4, 2026"),
-         "how-long-does-the-rakuten-50-bonus-take-to-arrive": ("Worked out from those ranges", "read December 21, 2026")}
+SLUGS = {"is-the-rakuten-50-bonus-real": ("The honest sum", "read December 23, 2026"),
+         "how-long-does-the-rakuten-50-bonus-take-to-arrive": ("Worked out from those ranges", "read December 23, 2026")}
 
 
 def put(slug, body, *args):

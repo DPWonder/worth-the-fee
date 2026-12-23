@@ -11,7 +11,7 @@ The Rakuten $50 referral bonus offer ends for new sign-ups at 11:59 PM Pacific o
 
 This page is information, not financial advice. The button on this page is this site's own refer-a-friend link. If you join through it and qualify, the person who runs this site also gets a $50 bonus from Rakuten. The offer is for people who do not have a Rakuten account yet; it does nothing for existing members.
 
-Read December 22, 2026: rakuten.com/referral still shows $50 after $50 in 90 days. Whether the offer is real and open today: [Is the Rakuten $50 bonus real?](/is-the-rakuten-50-bonus-real/).
+Read December 22, 2026: rakuten.com/referral still shows $50 after $50 in 90 days. Whether the offer is real and open today: [is the Rakuten $50 bonus real](/is-the-rakuten-50-bonus-real/).
 
 ## Is there a $70 Rakuten referral bonus?
 
@@ -24,7 +24,7 @@ Not on Rakuten's public referral page. Read on December 22, 2026, it gives $50 t
 | October 1, 2026 | Start of the offer period for joining |
 | December 31, 2026, 11:59 PM Pacific | End of the offer period for joining |
 | 90 days from joining | Time to make qualifying purchases totaling at least $50 |
-| About March 1, 2027 | End of the 90 days for an account opened December 1, 2026 |
+| About March 23, 2027 | End of the 90 days for an account opened December 23, 2026 |
 | About March 31, 2027 | End of the 90 days for an account opened December 31, 2026 |
 
 Whether the day of joining counts as the first of the 90 days is not confirmed.
@@ -45,7 +45,7 @@ That is not confirmed. The last day to join on the $50 offer is December 31, 202
 
 {{rkbonus:moved}} The move to December 31 was reported on October 2, 2026, two days after the old last day, and the new period in Rakuten's terms began on October 1. That is what happened, not a promise. The amount stayed at $50 each time, so waiting has not paid more so far. Every dated amount since 2020 is in [the history of the Rakuten sign-up bonus](/rakuten-sign-up-bonus-history/).
 
-A person who joins with no referral gets the welcome bonus shown on Rakuten's own pages that day. On December 21, 2026 Rakuten's Best Buy store page showed it as $10; its terms ask for at least $25 of qualifying purchases within 90 days. That bonus has its own terms; whether it will be the same in January 2027 is not confirmed. The two are compared on [welcome bonus or referral bonus](/rakuten-welcome-bonus-vs-referral-bonus/).
+A person who joins with no referral gets the welcome bonus shown on Rakuten's own pages that day. On {{rkbonus:others}} Rakuten's Best Buy store page showed it as $10; its terms ask for at least $25 of qualifying purchases within 90 days. That bonus has its own terms; whether it will be the same in January 2027 is not confirmed. The two are compared on [welcome bonus or referral bonus](/rakuten-welcome-bonus-vs-referral-bonus/).
 
 ## What the date does not change
 

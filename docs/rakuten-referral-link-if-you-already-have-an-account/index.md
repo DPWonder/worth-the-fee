@@ -25,7 +25,7 @@ A second account breaks the one-account rule. The program terms list self-referr
 
 ## An account opened recently without a referral
 
-This is a different case from a long-standing account, and the answer is less certain. Rakuten's join article describes a referral only on the join form, through a member's link or the member's Rakuten email. No Rakuten page read on November 28, 2026 describes adding a referral to an account that exists, so it is not confirmed either way. See [adding a referral after signing up](/can-you-add-a-rakuten-referral-after-signing-up/).
+This is a different case from a long-standing account, and the answer is less certain. Rakuten's join article describes a referral only on the join form, through a member's link or the member's Rakuten email. No Rakuten page read on December 23, 2026 describes adding a referral to an account that exists, so it is not confirmed either way. See [adding a referral after signing up](/can-you-add-a-rakuten-referral-after-signing-up/).
 
 An account opened from Rakuten's own pages gets the welcome bonus shown there, which is also for new members and cannot be combined with the referral one; see [welcome bonus or referral bonus](/rakuten-welcome-bonus-vs-referral-bonus/).
 
@@ -43,7 +43,7 @@ Who gets which amount, side by side: [what both people get](/rakuten-refer-a-fri
 ## What an existing member can do
 
 - **Refer someone else.** Rakuten's refer-a-friend page, read December 22, 2026, gives the referring member $50 for each new member who qualifies. The new member must be a real person who is new to Rakuten and who pays for their own purchases.
-- **A different person in the same home can join.** The limit is one account per person, not per household, as the terms read on November 27, 2026. Accounts that share an address or payment method may be flagged, so whether a same-address referral is paid is not confirmed; see [two people in one household](/can-two-people-in-one-household-have-rakuten-accounts/).
+- **A different person in the same home can join.** The limit is one account per person, not per household, as the terms read on December 23, 2026. Accounts that share an address or payment method may be flagged, so whether a same-address referral is paid is not confirmed; see [two people in one household](/can-two-people-in-one-household-have-rakuten-accounts/).
 
 What the link offers a person who has never joined is on [the Rakuten referral link in December 2026](/rakuten-referral-link-december-2026/).
 

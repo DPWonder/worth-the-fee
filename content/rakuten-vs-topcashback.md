@@ -49,7 +49,7 @@ There is no fixed answer. Three things are known:
 - One personal finance blog, in an article dated January 30, 2026, tracked 15 stores over six months of 2025. It found TopCashback higher at 10, Rakuten higher at 4, and one tie. That is one writer's unverified test.
 - Rakuten often raises a store's rate for a short time. In early November 2026 it ran ten one-day offers at rates from 12% to 30%, according to Upgraded Points.
 
-Rakuten's terms, updated October 23, 2026, also say rates are personalized and may differ between members. The practical step is to look at both sites on the day you buy.
+Rakuten's terms, updated December 10, 2026, also say rates are personalized and may differ between members. The practical step is to look at both sites on the day you buy.
 
 ## TopCashback's rate guarantee
 

@@ -1,15 +1,15 @@
 ---
 title: "When is the Rakuten {{rkbonus:now}} bonus paid if you join in {{rkbonus:month}}?"
 slug: how-long-does-the-rakuten-50-bonus-take-to-arrive
-description: Read December 21, 2026: the {{rkbonus:now}} bonus is confirmed with the order's cash back, typically 3 to 14 weeks, then paid on Rakuten's next quarterly date.
+description: Read December 23, 2026: the {{rkbonus:now}} bonus is confirmed with the order's cash back, typically 3 to 14 weeks, then paid on Rakuten's next quarterly date.
 topic: rakuten
 cta: rakuten
-checked: 2026-12-21
+checked: 2026-12-23
 ---
 
 The Rakuten {{rkbonus:now}} bonus for joining through a member's link is paid weeks or months after you have made {{rkbonus:spend}} of qualifying purchases (orders that earn cash back), not on the day you join. {{payday}} The calculator further down gives the last day to buy and the payment date for your own two dates. The bonus goes out with that order's cash back. You have {{rkbonus:window}} from the day you join to make those purchases; buy later in that time and the payment comes later too. {{rkbonus:late}}
 
-As read on December 21, 2026, the bonus is confirmed at the same time as the cash back on the qualifying order, typically 3 to 14 weeks after the purchase, and is then paid by the next of February 15, May 15, August 15 and November 15.
+As read on December 23, 2026, the bonus is confirmed at the same time as the cash back on the qualifying order, typically 3 to 14 weeks after the purchase, and is then paid by the next of February 15, May 15, August 15 and November 15.
 
 This page is information, not financial advice. The button on this page is this site's own refer-a-friend link. If you join through it and qualify, the person who runs this site also gets a $50 bonus from Rakuten. The offer is for people who do not have a Rakuten account yet; it does nothing for existing members.
 
@@ -25,7 +25,7 @@ This page is information, not financial advice. The button on this page is this 
 
 Two waits stack. The store confirms first, after its return period has run. Then only cash back and bonuses confirmed before a payment date are included in that payment, and the confirmed cash back has to come to $5 or more.
 
-A gift card can come sooner. Rakuten's help page, read December 21, 2026, says a confirmed balance can be redeemed for a gift card "within minutes", from $5 of confirmed cash back and within limits it does not list there. Not every account shows that option.
+A gift card can come sooner. Rakuten's help page, read December 23, 2026, says a confirmed balance can be redeemed for a gift card "within minutes", from $5 of confirmed cash back and within limits it does not list there. Not every account shows that option.
 
 ## Worked out from those ranges
 
@@ -33,7 +33,7 @@ A gift card can come sooner. Rakuten's help page, read December 21, 2026, says a
 
 ## What slows it down
 
-- **A travel booking as the qualifying purchase.** Rakuten's payment page, read December 21, 2026, gives 45 to 120 days after the booking; its travel article, read November 23, gives 6 to 17 weeks after the trip ends.
+- **A travel booking as the qualifying purchase.** Rakuten's payment page, read December 23, 2026, gives 45 to 120 days after completing the booking; its travel article, read November 23, gives 6 to 17 weeks after the trip ends.
 - **A return, cancellation or exchange.** The offer terms say that purchase does not qualify.
 - **No payment method chosen.** A check or PayPal needs a mailing address on file.
 - **An order that never tracked.** See [how long until a purchase shows up](/rakuten-how-long-until-purchase-shows-up/).
@@ -54,7 +54,7 @@ The purchases must earn cash back and be started at Rakuten's site, app or brows
 - Anyone who already has a Rakuten account. The bonus is for new members only.
 - Anyone living outside the 50 states and D.C.
 
-If the wait makes you wonder whether the bonus is paid at all: it is a real offer on Rakuten's refer-a-friend page (re-read December 21, 2026), and the claims about it are checked one by one on [is the Rakuten $50 bonus real](/is-the-rakuten-50-bonus-real/).
+If the wait makes you wonder whether the bonus is paid at all: it is a real offer on Rakuten's refer-a-friend page (re-read {{rkbonus:day}}), and the claims about it are checked one by one on [is the Rakuten $50 bonus real](/is-the-rakuten-50-bonus-real/).
 
 ## Quick answers
 
@@ -62,7 +62,7 @@ If the wait makes you wonder whether the bonus is paid at all: it is a real offe
 The store must confirm the purchase first, typically 3 to 14 weeks. The bonus then goes out by the next of February 15, May 15, August 15 or November 15.
 
 **Is the Rakuten $50 bonus paid right after the purchase?**
-No. As read on December 21, 2026, a bonus is confirmed at the same time as the cash back on the order, and paid with the next cash back payment.
+No. As read on December 23, 2026, a bonus is confirmed at the same time as the cash back on the order, and paid with the next cash back payment.
 
 **If I join Rakuten and buy today, when is the {{rkbonus:now}} bonus paid?**
 {{payday}} Both are Rakuten's typical times, and a store can be faster or slower.

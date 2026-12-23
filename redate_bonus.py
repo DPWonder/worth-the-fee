@@ -75,6 +75,54 @@ PAGES = [
         ("\nFor most people. On ", " both gave $50, and the referral link asked for less"),
         ("\nYes. On ", " rakuten.com/50 offered $50 after three qualifying purchases"),
     ]),
+    # owner 2026-12-23: the lower passages of these pages kept the day somebody last typed (December 1 to 21) while the offer they state is read every morning, and
+    # ChatGPT's search shows such passages. Word for word as they stand; a changed offer leaves them at their last true day.
+    ("is-there-a-rakuten-referral-code", date(2026, 12, 31), ("refer",), [
+        ("There is a referral link that gives a bonus, though: read again on ", ", Rakuten's refer-a-friend page still stated $50 for a new member who joins through a member's link and spends $50"),
+    ]),
+    ("rakuten-50-bonus-how-it-works", date(2026, 12, 31), ("refer", "period"), [
+        ("description: Rakuten sign-up bonus, read ", ": $50 through a member's link after $50 of purchases in 90 days"),
+        ("As read on ", ", the same as on every day read since December 1, the referral offer was $50 after purchases that earn cash back totaling at least $50 within 90 days"),
+        ("the offer was still on Rakuten's referral page when re-read on ", "."),
+        ("under the offer read on ", ", for people who join by December 31, 2026."),
+    ]),
+    ("rakuten-50-extension-bonus-3-purchases", date(2026, 12, 31), ("refer", "period", "own50"), [
+        ("description: Read ", ": rakuten.com/50 gives $50 for the extension and 3 purchases of $25 or more."),
+        ("\nOn ", ", as on December 6, Rakuten's own page at rakuten.com/50 offered a new member a $50 bonus"),
+        ("Rakuten's refer-a-friend page, read ", ", offers $50 for spending $50, with qualifying orders totaling at least $50 within 90 days"),
+        ("was read again on ", " and is open until December 31:"),
+    ]),
+    ("rakuten-welcome-bonus-vs-referral-bonus", date(2026, 12, 31), ("refer", "period"), [
+        ("for sign-ups by December 31, re-read on Rakuten's referral page ", "). You get whichever was on the page you joined from"),
+        ("Rakuten's referral page, ", "). The boost cap"),
+        ("($50 after $50 of purchases in 90 days, join by December 31, re-read ", "), and the member who referred you earns their own $50."),
+    ]),
+    ("how-to-sign-up-for-rakuten", date(2026, 12, 31), ("refer", "period", "welcome10"), [
+        ("\nOn ", ", signed out, Rakuten's Best Buy store page showed a $10 welcome bonus and its referral page $50 after $50 of purchases, for people who join by December 31, 2026."),
+    ]),
+    ("rakuten-promo-code-today", date(2026, 12, 31), ("refer",), [
+        ("depending on the page. On ", ", Rakuten's referral page again showed $50 for a new member after $50 of qualifying purchases within 90 days of joining;"),
+    ]),
+    ("is-there-a-100-rakuten-sign-up-bonus", date(2026, 12, 31), ("refer", "period"), [
+        ("The referral offer, read again on ", ", runs for sign-ups to 11:59 PM PT on December 31, 2026;"),
+    ]),
+    ("can-you-add-a-rakuten-referral-after-signing-up", date(2026, 12, 31), ("refer", "own50", "welcome10"), [
+        ("What Rakuten's three sign-up offers showed on ", " ($50 through a member's referral link after $50 of purchases in 90 days; $50 from its own page at rakuten.com/50 after installing its extension and 3 purchases of $25 or more in 30 days; $10 from its store pages with no referral)"),
+    ]),
+    ("rakuten-referral-bonus-not-showing-ineligible", date(2026, 12, 31), ("refer", "own50", "welcome10"), [
+        ("What Rakuten's three sign-up offers showed on ", " ($50 through a member's referral link after $50 of purchases in 90 days; $50 from its own page at rakuten.com/50 after installing its extension and 3 purchases of $25 or more in 30 days; $10 from its store pages with no referral)"),
+    ]),
+    ("rakuten-bonus-qualifying-purchase-what-counts", date(2026, 12, 31), ("refer", "own50", "welcome10"), [
+        ("What Rakuten's three sign-up offers showed on ", " ($50 through a member's referral link after $50 of purchases in 90 days; $50 from its own page at rakuten.com/50 after installing its extension and 3 purchases of $25 or more in 30 days; $10 from its store pages with no referral)"),
+        ("Rakuten's referral page was read again on ", ": [Is the Rakuten $50 bonus real?]"),
+    ]),
+    ("rakuten-sign-up-bonus-without-the-extension", date(2026, 12, 31), ("refer", "own50", "welcome10"), [
+        ("description: Read ", ": no for the $50 through a referral link and the $10 welcome bonus; yes for Rakuten's own $50 offer at rakuten.com/50."),
+        ("No, not for the referral bonus: read on ", ", the $50 through a member's referral link asked only for qualifying orders totaling at least $50 within 90 days"),
+    ]),
+    ("can-two-people-in-one-household-have-rakuten-accounts", date(2026, 12, 31), ("refer", "period"), [
+        ("The offer on Rakuten's referral page, read again on ", ", still asks for qualifying purchases totaling at least $50 within 90 days, for sign-ups to December 31, 2026."),
+    ]),
     # owner 2026-12-21: both Sapphire referral pages carried their December 2 reading for 19 days while Chase's public page was
     # read every morning (research/card-offers.csv). Only the public page's date moves here; the referral page's own reading
     # stays as last read on December 16, because no job opens our referral links (the owner, 2026-12-16). No request is made.
@@ -93,6 +141,12 @@ PAGES = [
 ]
 
 
+# Pages whose main claim a person reads (is there a code, are the $100 terms still there): their "Facts checked" day stays the day a person looked.
+BY_HAND = {"is-there-a-rakuten-referral-code", "rakuten-promo-code-today", "is-there-a-100-rakuten-sign-up-bonus", "how-to-sign-up-for-rakuten",
+           "can-you-add-a-rakuten-referral-after-signing-up", "rakuten-referral-bonus-not-showing-ineligible", "rakuten-bonus-qualifying-purchase-what-counts",
+           "rakuten-sign-up-bonus-without-the-extension", "can-two-people-in-one-household-have-rakuten-accounts"}
+
+
 def long(d):
     return f"{d:%B} {d.day}, {d.year}"
 
@@ -108,7 +162,8 @@ def refer_today(today):
 
 
 def own50_today():
-    return OWN_50 in po.text("https://www.rakuten.com/50")  # po.text returns "" when stopped or not read
+    t = po.text("https://www.rakuten.com/50")  # "" when stopped or not read
+    return OWN_50 in t and "browser extension" in t.lower()  # owner 12-23: our pages say that it needs the extension, so the same reading looks for that too
 
 
 def welcome10_today():
@@ -175,7 +230,7 @@ def keep_others(read, today, asked_before, test):
 READERS = {"refer": None, "own50": own50_today, "welcome10": welcome10_today, "period": period_today}
 
 
-def redate(text, places, today):
+def redate(text, places, today, by_hand=False):
     """(new text, how many places already said today). None if any dated place is not found exactly once."""
     already = 0
     for before, after in places:
@@ -188,6 +243,8 @@ def redate(text, places, today):
     checked = re.findall(r"(?m)^checked: \d{4}-\d\d-\d\d$", text)
     if len(checked) != 1:
         return None
+    if by_hand:
+        return text, already
     return re.sub(r"(?m)^checked: \d{4}-\d\d-\d\d$", f"checked: {today.isoformat()}", text), already
 
 
@@ -204,7 +261,7 @@ def main(test=False):
             print(f"{slug}: left alone (page gone or its offer period is over)")
             continue
         old = f.read_text()
-        got = redate(old, places, today)
+        got = redate(old, places, today, slug in BY_HAND)
         if got is None:
             print(f"{slug}: left alone (a dated place was not found exactly once)")
             continue
