@@ -87,7 +87,7 @@ If cash back did not appear a month after the trip, see [what to do when cash ba
 ## Quick answers
 
 **What rate does Rakuten pay at Vrbo?**
-3% on December 23, 2026. It was higher on 11 of 30 mornings read since November 24: at most 15% (November 30), most recently 10% (December 14).
+3% on December 23, 2026. It was higher on 11 of 30 mornings read since November 24: the highest was up to 15% (November 30), the most recent up to 10% (December 14).
 
 **When does Vrbo cash back show up?**
 The page says within a month after travel has been completed, not at booking.

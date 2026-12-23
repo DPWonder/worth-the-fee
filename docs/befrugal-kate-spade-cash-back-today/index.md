@@ -11,10 +11,10 @@ On December 23, 2026, BeFrugal's Kate Spade page showed a headline rate of 20%; 
 | Site | Rate on Dec 23 | Rate on Dec 22 |
 |---|---|---|
 | BeFrugal, the figure on its page | 20% | 20% |
-| BeFrugal, every order | 15% | 15% |
+| BeFrugal, new Kate Spade customers, later orders | 15% | 15% |
 | Rakuten | 2% | 2% |
 
-BeFrugal's rate for every order was the higher of the two that morning, by 13 percentage points.
+For people who have never ordered from Kate Spade, BeFrugal's rate was the higher one: 15% at BeFrugal, 2% at Rakuten. BeFrugal lists no rate for anyone else, so a repeat customer gets more at Rakuten, 2%.
 
 ## Every BeFrugal reading on file for Kate Spade
 
@@ -53,7 +53,7 @@ How BeFrugal's sign-up bonus works: https://itsworththefee.com/befrugal-sign-up-
 On December 23, 2026, BeFrugal's Kate Spade page showed a headline rate of 20%; Rakuten's showed 2% the same morning. BeFrugal's figure is for up to $120 of a new member's first order, then 15%, both for new Kate Spade customers only. A rate can change within a day, so the rate BeFrugal shows when you activate is the one that counts.
 
 **Does BeFrugal or Rakuten show more cash back at Kate Spade today?**
-On December 23, 2026, BeFrugal's Kate Spade page showed 20% and Rakuten's showed 2%. BeFrugal's rate for every order was the higher of the two that morning, by 13 percentage points.
+On December 23, 2026, BeFrugal's Kate Spade page showed 20% and Rakuten's showed 2%. For people who have never ordered from Kate Spade, BeFrugal's rate was the higher one: 15% at BeFrugal, 2% at Rakuten. BeFrugal lists no rate for anyone else, so a repeat customer gets more at Rakuten, 2%.
 
 **Has BeFrugal's rate at Kate Spade changed since the reading before?**
 BeFrugal's headline rate at Kate Spade was 20% on December 22, 2026 and 20% on December 23, 2026. It did not change between those two readings. 23 daily readings are on file for this store.

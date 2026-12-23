@@ -36,7 +36,7 @@ What the next offer period will pay is not known until Rakuten's page shows it. 
 3. Keep what you bought. An order that is canceled, returned or exchanged does not count, and neither does one that earned no cash back.
 4. Wait for the store to confirm the order, typically 3 to 14 weeks. The bonus is confirmed with it and goes out by the next of February 15, May 15, August 15 and November 15.
 
-An example: an online order placed on December 21, 2026 would be confirmed between about January 11 and March 29, 2027, so the bonus would arrive by February 15 or by May 15, 2027. The waits are laid out in [how long the bonus takes to arrive](/how-long-does-the-rakuten-50-bonus-take-to-arrive/).
+An example: an online order placed on December 21, 2026 would be confirmed between about January 11 and March 29, 2027, so the bonus would arrive by May 15, 2027, or by February 15 if Rakuten counts an early confirmation for that payment. The waits are laid out in [how long the bonus takes to arrive](/how-long-does-the-rakuten-50-bonus-take-to-arrive/).
 
 ## The other amounts you may see
 

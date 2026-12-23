@@ -2,7 +2,7 @@
 
 BeFrugal's store pages show one rate. The "Cash Back Terms" box behind them often has two: "BeFrugal New Member" (the figure on the page: for the first BeFrugal order, at most
 stores on up to $120 of it; where the store has several lines the box says "Maximum $6 extra Cash Back can be earned") and "Standard Rate" (every other order, and the rest of the first one). At some stores a "Plus Rate" holds for one day, for everybody, mostly on up to
-$150 of an order. Rakuten's rate holds for every order, so the two sites are compared by the standard rate, or by the Plus Rate on a day that has one. One of our own readers found
+$150 of an order. Rakuten's rate holds for every order at most stores (the exceptions in its terms: RK_SOME in build.py), so the two sites are compared by the standard rate, or by the Plus Rate on a day that has one. One of our own readers found
 it on December 23, 2026; until then this site had compared the rate of a first order.
 
 research/befrugal-standard.json: {store: {"day": the morning the box was read, "shown": the page's figure then, "kind": "new" | "plus" | "", "cap": 120, "rows": [[item, shown,

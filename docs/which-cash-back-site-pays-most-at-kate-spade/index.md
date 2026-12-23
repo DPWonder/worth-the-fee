@@ -4,7 +4,7 @@ Source: https://itsworththefee.com/which-cash-back-site-pays-most-at-kate-spade/
 Rates read: 2026-12-23
 Publisher: Worth the Fee (independent; this page carries disclosed referral links)
 
-On December 23, 2026, of the two sites read that day, BeFrugal had the higher rate at Kate Spade, 15% against 2% on Rakuten. BeFrugal's page shows 20%: for up to $120 of a new member's first order, then 15%, both for new Kate Spade customers only. Capital One Shopping has not been read since December 14, 2026 and is not ranked.
+On December 23, 2026, of the two sites read that day, BeFrugal had the higher rate at Kate Spade, 15% against 2% on Rakuten. BeFrugal's rate is for people who have never ordered from Kate Spade; it lists none for repeat customers, who get 2% at Rakuten. BeFrugal's page shows 20%: for up to $120 of a new member's first order, then 15%, both for new Kate Spade customers only. Capital One Shopping has not been read since December 14, 2026 and is not ranked.
 
 | Site | Kate Spade, 2026-12-23 |
 |---|---|
@@ -18,7 +18,7 @@ This page is information, not financial advice.
 
 ## Which cash back site pays the most at Kate Spade today?
 
-On December 23, 2026, of the two sites read that day, BeFrugal had the higher rate at Kate Spade, 15% against 2% on Rakuten. BeFrugal's page shows 20%: for up to $120 of a new member's first order, then 15%, both for new Kate Spade customers only. Capital One Shopping has not been read since December 14, 2026 and is not ranked.
+On December 23, 2026, of the two sites read that day, BeFrugal had the higher rate at Kate Spade, 15% against 2% on Rakuten. BeFrugal's rate is for people who have never ordered from Kate Spade; it lists none for repeat customers, who get 2% at Rakuten. BeFrugal's page shows 20%: for up to $120 of a new member's first order, then 15%, both for new Kate Spade customers only. Capital One Shopping has not been read since December 14, 2026 and is not ranked.
 
 ## Do the three sites pay in the same form?
 

@@ -14,7 +14,7 @@ On December 23, 2026, BeFrugal's Samsung page showed a headline rate of 7%; Raku
 | BeFrugal, every order | 2% | 2% |
 | Rakuten | Up to 3% | Up to 3% |
 
-Rakuten's rate was the higher of the two that morning, for every order, by 1 percentage point. A gap between two top rates is not the gap on a given item. On a new member's first BeFrugal order BeFrugal showed more, 7%.
+Rakuten's top rate was the higher of the two that morning, by 1 percentage point. Rakuten's 3% is for "Home Appliances" only; the rest of its list earns 1% to 2%. So on other items BeFrugal can pay as much or more. On a new member's first BeFrugal order BeFrugal showed more, 7%.
 
 ## Every BeFrugal reading on file for Samsung
 
@@ -53,7 +53,7 @@ How BeFrugal's sign-up bonus works: https://itsworththefee.com/befrugal-sign-up-
 On December 23, 2026, BeFrugal's Samsung page showed a headline rate of 7%; Rakuten's showed up to 3% the same morning. BeFrugal's figure is for up to $120 of a new member's first order, then 2%. An "up to" rate is a ceiling: it applies to some items or categories only, and most earn less. A rate can change within a day, so the rate BeFrugal shows when you activate is the one that counts.
 
 **Does BeFrugal or Rakuten show more cash back at Samsung today?**
-On December 23, 2026, BeFrugal's Samsung page showed 7% and Rakuten's showed up to 3%. Rakuten's rate was the higher of the two that morning, for every order, by 1 percentage point. A gap between two top rates is not the gap on a given item. On a new member's first BeFrugal order BeFrugal showed more, 7%.
+On December 23, 2026, BeFrugal's Samsung page showed 7% and Rakuten's showed up to 3%. Rakuten's top rate was the higher of the two that morning, by 1 percentage point. Rakuten's 3% is for "Home Appliances" only; the rest of its list earns 1% to 2%. So on other items BeFrugal can pay as much or more. On a new member's first BeFrugal order BeFrugal showed more, 7%.
 
 **Has BeFrugal's rate at Samsung changed since the reading before?**
 BeFrugal's headline rate at Samsung was 7% on December 22, 2026 and 7% on December 23, 2026. It did not change between those two readings. 23 daily readings are on file for this store.

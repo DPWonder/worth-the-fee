@@ -4,7 +4,7 @@ Source: https://itsworththefee.com/which-cash-back-site-pays-most-at-office-depo
 Rates read: 2026-12-23
 Publisher: Worth the Fee (independent; this page carries disclosed referral links)
 
-On December 23, 2026, of the two sites read that day, BeFrugal had the higher rate at Office Depot, up to 5% against 2% on Rakuten. BeFrugal's page shows up to 10%: for a new member's first order (at most $6 extra), then up to 5%. Capital One Shopping has not been read since December 14, 2026 and is not ranked.
+On December 23, 2026, of the two sites read that day, BeFrugal had the higher rate at Office Depot, up to 5% against 2% on Rakuten. BeFrugal's 5% is for "Supplies" only; the rest of its list earns 0.5% to 4%. So on other items Rakuten can pay as much or more. BeFrugal's page shows up to 10%: for a new member's first order (at most $6 extra), then up to 5%. Capital One Shopping has not been read since December 14, 2026 and is not ranked.
 
 | Site | Office Depot, 2026-12-23 |
 |---|---|
@@ -18,7 +18,7 @@ This page is information, not financial advice.
 
 ## Which cash back site pays the most at Office Depot today?
 
-On December 23, 2026, of the two sites read that day, BeFrugal had the higher rate at Office Depot, up to 5% against 2% on Rakuten. BeFrugal's page shows up to 10%: for a new member's first order (at most $6 extra), then up to 5%. Capital One Shopping has not been read since December 14, 2026 and is not ranked.
+On December 23, 2026, of the two sites read that day, BeFrugal had the higher rate at Office Depot, up to 5% against 2% on Rakuten. BeFrugal's 5% is for "Supplies" only; the rest of its list earns 0.5% to 4%. So on other items Rakuten can pay as much or more. BeFrugal's page shows up to 10%: for a new member's first order (at most $6 extra), then up to 5%. Capital One Shopping has not been read since December 14, 2026 and is not ranked.
 
 ## Do the three sites pay in the same form?
 

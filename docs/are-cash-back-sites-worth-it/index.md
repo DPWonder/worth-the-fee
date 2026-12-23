@@ -53,7 +53,7 @@ The store confirms the order first, to allow for returns.
 
 Read on each program's help pages and terms: Rakuten's and Capital One Shopping's on December 21, 2026, BeFrugal's on December 4, TopCashback's on November 25.
 
-Worked through for an order placed on December 26, 2026: BeFrugal's is payable between January 25 and March 26 by its FAQ, or between January 10 and February 24 by its banner. Rakuten's is paid on February 15 if the store has confirmed it by then, or on May 15 if it takes the full 14 weeks, to April 3. At 2%, reaching Rakuten's $5 minimum takes $250 of orders; a smaller balance carries over to the next date.
+Worked through for an order placed on December 26, 2026: BeFrugal's is payable between January 25 and March 26 by its FAQ, or between January 10 and February 24 by its banner. Rakuten's is paid on May 15 if the store confirms it by March 31, or on August 15 if it takes the full 14 weeks, to April 3, by the quarters in Rakuten's blog; by its help page each could be one date earlier. At 2%, reaching Rakuten's $5 minimum takes $250 of orders; a smaller balance carries over to the next date.
 
 ## Sign-up bonuses, with the day each was read
 

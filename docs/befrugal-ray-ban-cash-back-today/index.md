@@ -22,10 +22,10 @@ The names in the table are BeFrugal's own. Its terms on the same page can leave 
 | Site | Rate on Dec 23 | Rate on Dec 22 |
 |---|---|---|
 | BeFrugal, the figure on its page | Up to 16% | Up to 16% |
-| BeFrugal, every order | Up to 11% | Up to 11% |
+| BeFrugal, every order (top rate) | Up to 11% | Up to 11% |
 | Rakuten | Up to 4% | Up to 4% |
 
-BeFrugal's rate for every order was the higher of the two that morning, by 7 percentage points. A gap between two top rates is not the gap on a given item.
+BeFrugal's top rate was the higher of the two that morning, by 7 percentage points. A gap between two top rates is not the gap on a given item.
 
 ## Every BeFrugal reading on file for Ray-Ban
 
@@ -64,7 +64,7 @@ How BeFrugal's sign-up bonus works: https://itsworththefee.com/befrugal-sign-up-
 On December 23, 2026, BeFrugal's Ray-Ban page showed a headline rate of up to 16%; Rakuten's showed up to 4% the same morning. BeFrugal's figure is for a new member's first order (at most $6 extra), then up to 11%. An "up to" rate is a ceiling: it applies to some items or categories only, and most earn less. A rate can change within a day, so the rate BeFrugal shows when you activate is the one that counts.
 
 **Does BeFrugal or Rakuten show more cash back at Ray-Ban today?**
-On December 23, 2026, BeFrugal's Ray-Ban page showed up to 16% and Rakuten's showed up to 4%. BeFrugal's rate for every order was the higher of the two that morning, by 7 percentage points. A gap between two top rates is not the gap on a given item.
+On December 23, 2026, BeFrugal's Ray-Ban page showed up to 16% and Rakuten's showed up to 4%. BeFrugal's top rate was the higher of the two that morning, by 7 percentage points. A gap between two top rates is not the gap on a given item.
 
 **Has BeFrugal's rate at Ray-Ban changed since the reading before?**
 BeFrugal's headline rate at Ray-Ban was up to 16% on December 22, 2026 and up to 16% on December 23, 2026. It did not change between those two readings. 23 daily readings are on file for this store.

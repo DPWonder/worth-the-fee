@@ -84,7 +84,7 @@ The posting line says cash back is added to the Rakuten account "in a few days",
 ## Quick answers
 
 **What rate does Rakuten pay at Neiman Marcus?**
-2% on December 23, 2026. It was higher on 13 of 30 mornings read since November 24: at most 20% (December 2), most recently 15% (December 16).
+2% on December 23, 2026. It was higher on 13 of 30 mornings read since November 24: the highest was up to 20% (December 2), the most recent up to 15% (December 16).
 
 **Does jewelry earn cash back at Neiman Marcus?**
 No. Jewelry, watches, gift cards and Prada are excluded in the terms.

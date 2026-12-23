@@ -4,7 +4,7 @@ Source: https://itsworththefee.com/which-cash-back-site-pays-most-at-nordvpn/
 Rates read: 2026-12-23
 Publisher: Worth the Fee (independent; this page carries disclosed referral links)
 
-On December 23, 2026, of the two sites read that day, BeFrugal had the higher rate at NordVPN, 40% against 20% on Rakuten. BeFrugal's page shows 45%: for up to $120 of a new member's first order, then 40%. Capital One Shopping has not been read since December 14, 2026 and is not ranked.
+On December 23, 2026, of the two sites read that day, BeFrugal had the higher rate at NordVPN, 40% against 20% on Rakuten. Rakuten pays it once per member. BeFrugal's page shows 45%: for up to $120 of a new member's first order, then 40%. Capital One Shopping has not been read since December 14, 2026 and is not ranked.
 
 | Site | NordVPN, 2026-12-23 |
 |---|---|
@@ -18,7 +18,7 @@ This page is information, not financial advice.
 
 ## Which cash back site pays the most at NordVPN today?
 
-On December 23, 2026, of the two sites read that day, BeFrugal had the higher rate at NordVPN, 40% against 20% on Rakuten. BeFrugal's page shows 45%: for up to $120 of a new member's first order, then 40%. Capital One Shopping has not been read since December 14, 2026 and is not ranked.
+On December 23, 2026, of the two sites read that day, BeFrugal had the higher rate at NordVPN, 40% against 20% on Rakuten. Rakuten pays it once per member. BeFrugal's page shows 45%: for up to $120 of a new member's first order, then 40%. Capital One Shopping has not been read since December 14, 2026 and is not ranked.
 
 ## Do the three sites pay in the same form?
 

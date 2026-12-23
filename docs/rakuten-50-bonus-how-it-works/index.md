@@ -63,7 +63,7 @@ See also [the sign-up bonus as Amex points](/rakuten-sign-up-bonus-as-amex-point
 
 ## When the money really arrives
 
-An order made on December 23, 2026 is paid by February 15, 2027 if the store confirms it in 3 weeks, and by May 15, 2027 if it takes 14. More in [when Rakuten pays](/rakuten-when-do-you-get-paid/).
+An order made on December 23, 2026 is paid by May 15, 2027, whether the store confirms it in 3 weeks or in 14. By Rakuten's help page one confirmed in 3 weeks could be in the payment of February 15, 2027; its blog counts only what is confirmed by December 31 for that one. More in [when Rakuten pays](/rakuten-when-do-you-get-paid/).
 
 ## What a first $50 order earns at 15 well-known stores this morning
 

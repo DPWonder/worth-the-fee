@@ -24,7 +24,7 @@ The names in the table are BeFrugal's own. Its terms on the same page can leave 
 | BeFrugal, the figure on its page | Up to 10.1% | Up to 10.1% |
 | Rakuten | None | None |
 
-BeFrugal's headline rate was the higher of the two that morning, by 10.1 percentage points, because Rakuten showed no cash back. A gap between two top rates is not the gap on a given item.
+BeFrugal's top rate was the higher of the two that morning, by 10.1 percentage points, because Rakuten showed no cash back. BeFrugal's 10.1% is for "Housewares", "Luggage" and 7 more lines of its list only; the rest of its list earns 1.26%.
 
 ## Every BeFrugal reading on file for Home Depot
 
@@ -63,7 +63,7 @@ How BeFrugal's sign-up bonus works: https://itsworththefee.com/befrugal-sign-up-
 On December 23, 2026, BeFrugal's Home Depot page showed a headline rate of up to 10.1%; Rakuten's showed no cash back the same morning. BeFrugal's figure is for that day only (at most $6 extra); its standard rate is up to 8%. An "up to" rate is a ceiling: it applies to some items or categories only, and most earn less. A rate can change within a day, so the rate BeFrugal shows when you activate is the one that counts.
 
 **Does BeFrugal or Rakuten show more cash back at Home Depot today?**
-On December 23, 2026, BeFrugal's Home Depot page showed up to 10.1% and Rakuten's showed no cash back. BeFrugal's headline rate was the higher of the two that morning, by 10.1 percentage points, because Rakuten showed no cash back. A gap between two top rates is not the gap on a given item.
+On December 23, 2026, BeFrugal's Home Depot page showed up to 10.1% and Rakuten's showed no cash back. BeFrugal's top rate was the higher of the two that morning, by 10.1 percentage points, because Rakuten showed no cash back. BeFrugal's 10.1% is for "Housewares", "Luggage" and 7 more lines of its list only; the rest of its list earns 1.26%.
 
 **Has BeFrugal's rate at Home Depot changed since the reading before?**
 BeFrugal's headline rate at Home Depot was up to 10.1% on December 22, 2026 and up to 10.1% on December 23, 2026. It did not change between those two readings. 23 daily readings are on file for this store.

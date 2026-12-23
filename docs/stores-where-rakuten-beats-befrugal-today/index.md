@@ -91,7 +91,7 @@ On December 23, 2026, Rakuten paid a higher rate than BeFrugal at 98 of the 320 
 
 ## Where is Rakuten's lead over BeFrugal largest today?
 
-On December 23, 2026, among stores where both sites showed a percentage, Rakuten's lead was largest at McAfee (70% on Rakuten, up to 45% on BeFrugal), Teleflora (25% on Rakuten, 5% on BeFrugal) and Blue Apron (20% on Rakuten, 3% on BeFrugal). The lead is between the two sites' rates for every order, not between what a given item earns.
+On December 23, 2026, among stores where both sites showed a percentage, Rakuten's lead was largest at McAfee (70% on Rakuten, up to 45% on BeFrugal), Teleflora (25% on Rakuten, 5% on BeFrugal) and Blue Apron (20% on Rakuten, first order only, 3% on BeFrugal). The lead is between the two rates as read, not between what a given item earns.
 
 ## Does a higher rate on Rakuten mean more cash back on my order?
 

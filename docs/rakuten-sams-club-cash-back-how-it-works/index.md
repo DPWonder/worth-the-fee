@@ -135,7 +135,7 @@ For every store's rate this morning, see [Rakuten rates today, by store](/rakute
 ## Quick answers
 
 **What rate does Rakuten pay at Sam's Club?**
-1% on December 23, 2026. It was higher on 22 of 30 mornings read since November 24: at most 15% (November 30), most recently 3% (December 21). New memberships and renewals earn nothing.
+1% on December 23, 2026. It was higher on 22 of 30 mornings read since November 24: the highest was up to 15% (November 30), the most recent 3% (December 21). New memberships and renewals earn nothing.
 
 **Do groceries earn cash back at Sam's Club?**
 No. Groceries, household essentials and select personal care items are excluded.

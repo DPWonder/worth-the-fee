@@ -48,6 +48,7 @@ def block(esc, last_iso, last_text, read_text, passed, timings="read December 1 
         "function iso(d){return d.getFullYear()+'-'+('0'+(d.getMonth()+1)).slice(-2)+'-'+('0'+d.getDate()).slice(-2);}"
         "function fmt(d){return d.toLocaleDateString('en-US',{month:'long',day:'numeric',year:'numeric'});}"
         "function pd(d){var y=d.getFullYear(),c=[[1,15],[4,15],[7,15],[10,15]],i,t;for(i=0;i<4;i++){t=new Date(y,c[i][0],c[i][1]);if(t>=d)return t;}return new Date(y+1,1,15);}"
+        "function pb(d){return new Date(d.getFullYear(),Math.floor(d.getMonth()/3)*3+4,15);}"
         "function mk(s){var a=s.split('-');return new Date(+a[0],+a[1]-1,+a[2]);}"
         "function add(d,n){var x=new Date(d.getTime());x.setDate(x.getDate()+n);return x;}"
         "var t=new Date();j.value=iso(t);p.value=iso(t);b.hidden=false;"
@@ -55,7 +56,7 @@ def block(esc, last_iso, last_text, read_text, passed, timings="read December 1 
         "if(J>end)m+='@SAY';"
         "if(P<J){o.textContent='Your orders cannot reach $50 before the day you join.';return;}"
         "if(P>last){o.innerHTML=m+'Too late: the 90 days that start on '+fmt(J)+' end on <strong>'+fmt(last)+'</strong>, before '+fmt(P)+'.';return;}"
-        "var e1=pd(add(P,21)),e2=pd(add(P,98));"
-        "var sq=Math.floor(P.getMonth()/3)===Math.floor(e1.getMonth()/3)&&P.getFullYear()===e1.getFullYear();o.innerHTML=m+'Last day to reach $50 of qualifying orders: <strong>'+fmt(last)+'</strong>. '+(sq?'If the store confirms your orders in the typical 3 to 14 weeks, the bonus goes out with the <strong>'+fmt(e2)+'</strong> payment. Orders confirmed in 3 weeks could be in time for '+fmt(e1)+', but Rakuten\\'s blog ties that payment to orders of the quarter before.':'If the store confirms your orders in 3 weeks, the bonus goes out with the <strong>'+fmt(e1)+'</strong> payment; if it takes 14 weeks, with the <strong>'+fmt(e2)+'</strong> payment.')+' Whether a referral bonus is paid ahead of those dates is not confirmed.';"
+        "var e1=pb(add(P,21)),e2=pb(add(P,98)),h=pd(add(P,21));"
+        "o.innerHTML=m+'Last day to reach $50 of qualifying orders: <strong>'+fmt(last)+'</strong>. If the store confirms your orders in 3 weeks, the bonus goes out with the <strong>'+fmt(e1)+'</strong> payment'+(+e1===+e2?', and also if it takes 14.':'; if it takes 14 weeks, with the <strong>'+fmt(e2)+'</strong> payment.')+(h<e1?' By Rakuten\\'s help page orders confirmed in 3 weeks could be in time for '+fmt(h)+'; its blog counts only what is confirmed by the end of the quarter before.':'')+' Whether a referral bonus is paid ahead of those dates is not confirmed.';"
         "if(u&&!sent){sent=1;try{if(window.gtag)gtag('event','payday_calc',{page_path:location.pathname});}catch(e){}}}"
         "j.addEventListener('change',function(){go(1)});p.addEventListener('change',function(){go(1)});go(0);});</script>").replace('@LAST', last_iso).replace('@SAY', say)

@@ -81,7 +81,7 @@ Blue Apron ({{rate:Blue Apron}}) and HelloFresh ({{rate:HelloFresh}}) both pay o
 - Anyone buying a gift card or voucher at these stores: on the terms above it earns nothing, so the rate shown does not apply.
 - Existing Rakuten members: the referral bonus above is for new members only; the rates are the same either way.
 
-New to Rakuten and buying one of these gifts: what the $50 referral bonus asks and how both people get it is on [Rakuten $50 bonus: how it works](/rakuten-50-bonus-how-it-works/), and whether it is real today is on [Is the Rakuten $50 bonus real?](/is-the-rakuten-50-bonus-real/).
+New to Rakuten: [how the $50 bonus works](/rakuten-50-bonus-how-it-works/) and [whether it is real](/is-the-rakuten-50-bonus-real/).
 
 ## Quick answers
 

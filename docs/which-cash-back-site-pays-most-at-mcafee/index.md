@@ -4,7 +4,7 @@ Source: https://itsworththefee.com/which-cash-back-site-pays-most-at-mcafee/
 Rates read: 2026-12-23
 Publisher: Worth the Fee (independent; this page carries disclosed referral links)
 
-On December 23, 2026, of the two sites read that day, Rakuten had the higher rate at McAfee, 70% against up to 45% on BeFrugal. BeFrugal's page shows up to 50%: for up to $120 of a new member's first order, then up to 45%. Capital One Shopping has not been read since December 14, 2026 and is not ranked.
+On December 23, 2026, of the two sites read that day, Rakuten had the higher rate at McAfee, 70% against up to 45% on BeFrugal. Rakuten pays it once per member. BeFrugal's page shows up to 50%: for up to $120 of a new member's first order, then up to 45%. Capital One Shopping has not been read since December 14, 2026 and is not ranked.
 
 | Site | McAfee, 2026-12-23 |
 |---|---|
@@ -18,7 +18,7 @@ This page is information, not financial advice.
 
 ## Which cash back site pays the most at McAfee today?
 
-On December 23, 2026, of the two sites read that day, Rakuten had the higher rate at McAfee, 70% against up to 45% on BeFrugal. BeFrugal's page shows up to 50%: for up to $120 of a new member's first order, then up to 45%. Capital One Shopping has not been read since December 14, 2026 and is not ranked.
+On December 23, 2026, of the two sites read that day, Rakuten had the higher rate at McAfee, 70% against up to 45% on BeFrugal. Rakuten pays it once per member. BeFrugal's page shows up to 50%: for up to $120 of a new member's first order, then up to 45%. Capital One Shopping has not been read since December 14, 2026 and is not ranked.
 
 ## Do the three sites pay in the same form?
 

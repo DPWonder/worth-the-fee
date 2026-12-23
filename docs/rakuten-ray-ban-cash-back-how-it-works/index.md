@@ -86,7 +86,7 @@ The posting line says cash back is added to the Rakuten account "tomorrow". Paym
 ## Quick answers
 
 **What rate does Rakuten pay at Ray-Ban?**
-Up to 4% on December 23, 2026. It was higher on 20 of 30 mornings read since November 24: at most 25% (November 30), most recently 12% (December 21).
+Up to 4% on December 23, 2026. It was higher on 20 of 30 mornings read since November 24: the highest was up to 25% (November 30), the most recent up to 12% (December 21).
 
 **Do Ray-Ban Meta glasses earn the top rate?**
 No. On December 23, 2026 Meta glasses were listed at 2% and all other items that are not excluded at 4%. On November 25 it was 4% and 12%.

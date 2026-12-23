@@ -199,28 +199,37 @@ def _store_page(b, f, store, bf_days, rk_days):
 
     who = b.bf_higher(rk, every) if bf and rk else None
     pa, pb = (b._pct(rk), b._pct(every)) if bf and rk else (None, None)
-    mine = "BeFrugal's rate for every order" if every != bf else "BeFrugal's headline rate"
+    # owner 2026-12-23, second reader: "for every order" stood beside top rates that hold for a few items, and beside a rate for the store's new customers only
+    alone, top, rk_top = (b.bf_on(store, day) or {}).get("only"), (every or "").startswith("Up to"), (rk or "").startswith("Up to")
+    row = f"BeFrugal, new {store} customers, later orders" if alone else "BeFrugal, every order" + (" (top rate)" if top else "")
+    mine = "BeFrugal's top rate" if top else "BeFrugal's rate for every order" if every != bf else "BeFrugal's headline rate"
     if not bf or not rk:
         versus = "Only one of the two sites was read for this store that morning, so they are not compared."
     elif bf == "None" and rk == "None":
         versus = f"Neither site showed cash back at {store} that morning."
+    elif alone and pa is not None and pb is not None:
+        versus = (f"For people who have never ordered from {store}, " + ("BeFrugal's rate was the higher one" if pb > pa else "Rakuten's rate was the higher one" if pa > pb else "the two rates were the same")
+                  + f": {_low(every)} at BeFrugal, {say(rk)} at Rakuten. BeFrugal lists no rate for anyone else, so a repeat customer "
+                  + (f"gets more at Rakuten, {_low(rk)}." if rk != "None" else "gets no cash back at either site."))
     elif who == "befrugal":
         versus = (f"{mine} was the higher of the two that morning, by {_points(pb - pa)}"
                   + (", because Rakuten showed no cash back." if rk == "None" else ".")
                   if pa is not None and pb is not None
                   else f"BeFrugal showed {_low(every)} and Rakuten showed no cash back, so BeFrugal showed more that morning.")
     elif who == "rakuten":
-        versus = (f"Rakuten's rate was the higher of the two that morning{', for every order,' if every != bf else ''} by {_points(pa - pb)}"
+        versus = (f"Rakuten's {'top rate' if rk_top else 'rate'} was the higher of the two that morning{', for every order,' if every != bf and not rk_top and store not in b.RK_SOME else ','} by {_points(pa - pb)}"
                   + (", because BeFrugal showed no cash back." if bf == "None" else ".")
                   if pa is not None and pb is not None
                   else f"Rakuten showed {_low(rk)} and BeFrugal showed no cash back, so Rakuten showed more that morning.")
     elif who == "tie":
-        versus = (f"For every order the two sites paid the same rate that morning, {_low(every)}." if every == rk
+        versus = (f"The two top rates were the same that morning, {_low(every)}." if top and rk_top and pa == pb else
+                  f"For every order the two sites paid the same rate that morning, {_low(every)}." if every == rk
+                  else f"The two sites' rates were the same number that morning: BeFrugal {_low(every)}, Rakuten {_low(rk)}." if top or rk_top
                   else f"The two rates for every order were the same that morning: BeFrugal {_low(every)}, Rakuten {_low(rk)}.")
     else:
         versus = "One site showed a dollar amount and the other a percentage, so the two are not ranked against each other."
     if upto and who in ("befrugal", "rakuten", "tie") and not (bf == "None" and rk == "None"):
-        versus += " A gap between two top rates is not the gap on a given item."
+        versus += b.rate_scope(store, day, who if who != "tie" else "") or " A gap between two top rates is not the gap on a given item."
     ceiling = (f"BeFrugal's figure is {cond}." if cond else "") + (" " if cond and upto and not b.bf_split(store, day) else "") + (UP_TO if upto and not b.bf_split(store, day) else "")   # owner 2026-12-23
     if every != bf and pa is not None and b._pct(bf) is not None and who != "befrugal" and b._pct(bf) > pa:
         versus += f" On {'an order of a new ' + store + ' customer' if b.bf_split(store, day) else chr(97) + ' new member' + chr(39) + 's first BeFrugal order'} BeFrugal showed more, {_low(bf)}."
@@ -246,7 +255,7 @@ def _store_page(b, f, store, bf_days, rk_days):
     table = ('<div class="tablewrap"><table class="twosites"><thead><tr><th>Site</th>' + f"<th>Rate on {nice}</th>"
              + (f"<th>Rate on {before_nice}</th>" if has_before else "") + "</tr></thead><tbody>"
              + f"<tr><td>{'BeFrugal, the figure on its page' if cond else 'BeFrugal'}</td><td>{cell(bf)}</td>" + (f"<td>{cell(bf_before)}</td>" if has_before else "") + "</tr>"
-             + (f"<tr><td>BeFrugal, every order</td><td>{cell(every)}</td>" + (f"<td>{cell(b.bf_reading(store, before_day))}</td>" if has_before else "") + "</tr>" if every != bf else "")
+             + (f"<tr><td>{esc(row)}</td><td>{cell(every)}</td>" + (f"<td>{cell(b.bf_reading(store, before_day))}</td>" if has_before else "") + "</tr>" if every != bf else "")
              + f"<tr><td>Rakuten</td><td>{cell(rk)}</td>" + (f"<td>{cell(rk_before)}</td>" if has_before else "") + "</tr>"
              + "</tbody></table></div>")
     fmt = lambda x: date.fromisoformat(x).strftime("%B %-d, %Y")
@@ -333,7 +342,7 @@ def _store_page(b, f, store, bf_days, rk_days):
                                           + ("" if getattr(b, "google_keep", lambda s: False)(path.strip("/")) else getattr(b, "GOOGLE_NOINDEX", "")), og_type="article"))
     md_table = ("| Site | Rate on " + nice + " |" + (f" Rate on {before_nice} |" if has_before else "") + "\n|---|---|" + ("---|" if has_before else "")
                 + f"\n| BeFrugal{', the figure on its page' if cond else ''} | {bf or 'Not read'} |" + (f" {bf_before or 'Not read'} |" if has_before else "")
-                + (f"\n| BeFrugal, every order | {every} |" + (f" {b.bf_reading(store, before_day) or 'Not read'} |" if has_before else "") if every != bf else "")
+                + (f"\n| {row} | {every} |" + (f" {b.bf_reading(store, before_day) or 'Not read'} |" if has_before else "") if every != bf else "")
                 + f"\n| Rakuten | {rk or 'Not read'} |" + (f" {rk_before or 'Not read'} |" if has_before else ""))
     md_hist = (f"\n\n## Every BeFrugal reading on file for {store}\n\n" + "\n".join(f"- {x}: {r}" for x, r in reversed(hist))
                if len(hist) > 1 else "")

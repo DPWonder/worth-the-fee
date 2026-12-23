@@ -30,7 +30,7 @@ This page is information, not financial advice.
 | [Hydro Flask](/rakuten-hydro-flask-cash-back-how-it-works/) | 3% | 2% |
 | [Adidas](/rakuten-adidas-cash-back-how-it-works/) | Up to 4% | 4% |
 | [NARS](/rakuten-nars-cash-back-how-it-works/) | 6% | 1% |
-| [Macy's](/rakuten-macys-cash-back-how-it-works/) | 7% | 8% |
+| [Macy's](/rakuten-macys-cash-back-how-it-works/) | 7% | 8% (that day, up to $150; then 5%) |
 | NEST New York | not read | not read |
 
 All of them are reported at 10% on Rakuten for December 26, or 10 points per dollar for members who collect points. The rates in the table are those shown to a visitor who is not signed in; a member can see another. "Not read" means this site has no reading of that store there. Other stores: [is Rakuten having a sale today](/is-rakuten-having-a-sale-today/).
@@ -94,7 +94,7 @@ For somebody new to Rakuten: a $50 order at 10% earns $5.00, and because it earn
 
 ## When is an order after Christmas paid?
 
-An order made on December 23, 2026 is paid by February 15, 2027 if the store confirms it in 3 weeks, and by May 15, 2027 if it takes 14. Rakuten pays four times a year, once the balance is at least $5; [the payment dates](/rakuten-when-do-you-get-paid/). For Hotels.com the wait starts after the stay. A return takes the cash back away again: [if you return a gift](/rakuten-cash-back-if-you-return-a-gift/).
+An order made on December 23, 2026 is paid by May 15, 2027, whether the store confirms it in 3 weeks or in 14. By Rakuten's help page one confirmed in 3 weeks could be in the payment of February 15, 2027; its blog counts only what is confirmed by December 31 for that one. Rakuten pays four times a year, once the balance is at least $5; [the payment dates](/rakuten-when-do-you-get-paid/). For Hotels.com the wait starts after the stay. A return takes the cash back away again: [if you return a gift](/rakuten-cash-back-if-you-return-a-gift/).
 
 ## Who should skip it
 

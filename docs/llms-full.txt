@@ -162,7 +162,7 @@
 - [Does Rakuten work at Home Depot? No cash back, and what pays instead](https://itsworththefee.com/rakuten-home-depot-cash-back-how-it-works/): On December 23, 2026, Rakuten's page for Home Depot showed no cash back; BeFrugal's showed up to 10.1% cash back.
 - [Rakuten Hotels.com cash back: does it work, and what is excluded?](https://itsworththefee.com/rakuten-hotels-com-cash-back-how-it-works/): On December 23, 2026, Rakuten's page for Hotels.com showed up to 3% cash back; BeFrugal's standard rate was up to 4%.
 - [Does Rakuten give cash back on hotels and flights?](https://itsworththefee.com/rakuten-hotels-flights-cash-back/): Yes on hotels: up to 8% at Booking.com, 3% at Vrbo on December 23, 2026. Paid months after the trip, so do not count on a booking for the $50 bonus.
-- [How long does Rakuten take to show pending cash back after a purchase?](https://itsworththefee.com/rakuten-how-long-until-purchase-shows-up/): Rakuten says a new order typically shows as pending in 24 to 48 hours. Travel can wait until after the trip. You have 90 days to report a miss.
+- [How long does Rakuten take to show pending cash back after a purchase?](https://itsworththefee.com/rakuten-how-long-until-purchase-shows-up/): Rakuten says a new order typically shows as pending in 24 to 48 hours, travel often after the trip. You have 90 days to report a miss, only 30 at Best Buy.
 - [How do you switch Rakuten from cash back to Amex points, and can you switch back?](https://itsworththefee.com/rakuten-how-to-switch-to-amex-points/): Change the payment method in Account Settings and link your Membership Rewards login. Sources disagree on whether you can switch back.
 - [Rakuten IHG cash back: does it work, and what is excluded?](https://itsworththefee.com/rakuten-ihg-cash-back-how-it-works/): On December 23, 2026, Rakuten's page for IHG showed up to 5% cash back; BeFrugal's standard rate was up to 4%.
 - [Can you use Rakuten in store? Yes: 30 offers seen December 13, 2026](https://itsworththefee.com/rakuten-in-store-cash-back-how-it-works/): Link a Visa, Mastercard or Amex card, add the store's offer, pay with that card. December 13, 2026: 30 in-store offers, 2% to 22.5%.
@@ -1011,7 +1011,7 @@ By the rate that holds for every order, read on December 23, 2026, BeFrugal paid
 By the rates read on December 23, 2026, BeFrugal's higher first-order rate included, a first $100 order brings somebody new more at Rakuten at all 219 stores where both sums can be worked out, and a first $500 order at 206 of 218. For somebody who has never ordered from Temu, BeFrugal brings more there ($55 against $52). Rakuten adds a $50 bonus for people who join through a member's link and spend $50 within 90 days; BeFrugal, by its refer-a-friend page, adds $10 once you have earned $10 there. The sums hold only if every item earns cash back. After the first order, compare the two rates store by store.
 
 **Where is the gap between Rakuten and BeFrugal widest today?**
-In BeFrugal's favor, the widest gap on December 23, 2026 was at NordVPN (BeFrugal 40%, Rakuten 20%). In Rakuten's favor, it was at McAfee (BeFrugal up to 45%, Rakuten 70%). The gap is between the two sites' rates for every order, not between what a given item earns.
+In BeFrugal's favor, the widest gap on December 23, 2026 was at NordVPN (BeFrugal 40%, Rakuten 20%). In Rakuten's favor, it was at McAfee (BeFrugal up to 45%, Rakuten 70%). The gap is between the two rates as read, not between what a given item earns.
 
 **Which stores pay cash back on BeFrugal when Rakuten shows none?**
 On December 23, 2026, 12 stores showed no cash back on Rakuten and a rate on BeFrugal: Walmart (BeFrugal up to 12%, Rakuten none), Home Depot (BeFrugal up to 10.1%, Rakuten none), Hertz (BeFrugal 5%, Rakuten none), Alamo (BeFrugal 3%, Rakuten none), Enterprise (BeFrugal 2%, Rakuten none), National Car Rental (BeFrugal 2%, Rakuten none), Spirit Halloween (BeFrugal 2%, Rakuten none), JCPenney (BeFrugal 1.8%, Rakuten none) and 4 more. The reverse, a rate on Rakuten and none on BeFrugal, was true at 30 stores.
@@ -8537,7 +8537,7 @@ The store confirms the order first, to allow for returns.
 
 Read on each program's help pages and terms: Rakuten's and Capital One Shopping's on December 21, 2026, BeFrugal's on December 4, TopCashback's on November 25.
 
-Worked through for an order placed on December 26, 2026: BeFrugal's is payable between January 25 and March 26 by its FAQ, or between January 10 and February 24 by its banner. Rakuten's is paid on February 15 if the store has confirmed it by then, or on May 15 if it takes the full 14 weeks, to April 3. At 2%, reaching Rakuten's $5 minimum takes $250 of orders; a smaller balance carries over to the next date.
+Worked through for an order placed on December 26, 2026: BeFrugal's is payable between January 25 and March 26 by its FAQ, or between January 10 and February 24 by its banner. Rakuten's is paid on May 15 if the store confirms it by March 31, or on August 15 if it takes the full 14 weeks, to April 3, by the quarters in Rakuten's blog; by its help page each could be one date earlier. At 2%, reaching Rakuten's $5 minimum takes $250 of orders; a smaller balance carries over to the next date.
 
 ## Sign-up bonuses, with the day each was read
 
@@ -17663,7 +17663,7 @@ Source: https://itsworththefee.com/how-long-does-the-rakuten-50-bonus-take-to-ar
 Facts checked: 2026-12-23
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-The Rakuten $50 bonus for joining through a member's link is paid weeks or months after you have made $50 of qualifying purchases (orders that earn cash back), not on the day you join. An order made on December 23, 2026 is paid by February 15, 2027 if the store confirms it in 3 weeks, and by May 15, 2027 if it takes 14. The calculator further down gives the last day to buy and the payment date for your own two dates. The bonus goes out with that order's cash back. You have 90 days from the day you join to make those purchases; buy later in that time and the payment comes later too. Purchases made after December 31, 2026 count too, as long as they fall within the 90 days: it is the last day to join, not the last day to shop.
+The Rakuten $50 bonus for joining through a member's link is paid weeks or months after you have made $50 of qualifying purchases (orders that earn cash back), not on the day you join. An order made on December 23, 2026 is paid by May 15, 2027, whether the store confirms it in 3 weeks or in 14. By Rakuten's help page one confirmed in 3 weeks could be in the payment of February 15, 2027; its blog counts only what is confirmed by December 31 for that one. The calculator further down gives the last day to buy and the payment date for your own two dates. The bonus goes out with that order's cash back. You have 90 days from the day you join to make those purchases; buy later in that time and the payment comes later too. Purchases made after December 31, 2026 count too, as long as they fall within the 90 days: it is the last day to join, not the last day to shop.
 
 As read on December 23, 2026, the bonus is confirmed at the same time as the cash back on the qualifying order, typically 3 to 14 weeks after the purchase, and is then paid by the next of February 15, May 15, August 15 and November 15.
 
@@ -17685,7 +17685,7 @@ A gift card can come sooner. Rakuten's help page, read December 23, 2026, says a
 
 ## Worked out from those ranges
 
-An order made on December 23, 2026 is paid by February 15, 2027 if the store confirms it in 3 weeks, and by May 15, 2027 if it takes 14. Over a whole year, 3 to 14 weeks and four dates make anything from about 3 weeks to a little over 6 months between checkout and payment: shortest when the store confirms just before a payment date, longest when it confirms just after one. The schedule is laid out on [when Rakuten pays](/rakuten-when-do-you-get-paid/).
+An order made on December 23, 2026 is paid by May 15, 2027, whether the store confirms it in 3 weeks or in 14. By Rakuten's help page one confirmed in 3 weeks could be in the payment of February 15, 2027; its blog counts only what is confirmed by December 31 for that one. Over a whole year, 3 to 14 weeks and four dates make anything from about 3 weeks to a little over 6 months between checkout and payment by the help page's rule, and from about 9 weeks to almost 8 months by the blog's: shortest when the store confirms just before a cutoff, longest when it confirms just after one. The schedule is laid out on [when Rakuten pays](/rakuten-when-do-you-get-paid/).
 
 ## What slows it down
 
@@ -17721,7 +17721,7 @@ The store must confirm the purchase first, typically 3 to 14 weeks. The bonus th
 No. As read on December 23, 2026, a bonus is confirmed at the same time as the cash back on the order, and paid with the next cash back payment.
 
 **If I join Rakuten and buy today, when is the $50 bonus paid?**
-An order made on December 23, 2026 is paid by February 15, 2027 if the store confirms it in 3 weeks, and by May 15, 2027 if it takes 14. Both are Rakuten's typical times, and a store can be faster or slower.
+An order made on December 23, 2026 is paid by May 15, 2027, whether the store confirms it in 3 weeks or in 14. By Rakuten's help page one confirmed in 3 weeks could be in the payment of February 15, 2027; its blog counts only what is confirmed by December 31 for that one. Both are Rakuten's typical times, and a store can be faster or slower.
 
 Not yet a member? The three ways to get a Rakuten sign-up bonus, and what each asks for, are compared on [Rakuten sign-up bonus, December 2026](/rakuten-sign-up-bonus-december-2026/).
 
@@ -18736,7 +18736,7 @@ Stores pay Rakuten a commission when it sends them a shopper who buys. Rakuten k
 
 **Your data.** Rakuten's terms say the browser extension collects information on the pages you visit and on search results pages, whether or not you are interacting with it. That is how it shows offers. What is collected and how to limit it is covered on [the extension and your privacy](/rakuten-browser-extension-safe-privacy/). Rakuten's home page says it does not sell personal data to data brokers, may share limited information with advertising partners, and lets you opt out of that sharing. You can earn without the extension by starting at Rakuten.com each time.
 
-**The wait.** Cash back starts as pending. Rakuten's confirmation and payment pages say online and in-store cash back typically takes 3 to 14 weeks to be confirmed; its tracking page says 3 to 17 weeks. Confirmed cash back is sent on February 15, May 15, August 15 and November 15. An order made on December 23, 2026 is paid by February 15, 2027 if the store confirms it in 3 weeks, and by May 15, 2027 if it takes 14. See [when Rakuten pays](/rakuten-when-do-you-get-paid/). Rakuten also lets members redeem a confirmed balance of at least $5 for a gift card without waiting for a payment date.
+**The wait.** Cash back starts as pending. Rakuten's confirmation and payment pages say online and in-store cash back typically takes 3 to 14 weeks to be confirmed; its tracking page says 3 to 17 weeks. Confirmed cash back is sent on February 15, May 15, August 15 and November 15. An order made on December 23, 2026 is paid by May 15, 2027, whether the store confirms it in 3 weeks or in 14. By Rakuten's help page one confirmed in 3 weeks could be in the payment of February 15, 2027; its blog counts only what is confirmed by December 31 for that one. See [when Rakuten pays](/rakuten-when-do-you-get-paid/). Rakuten also lets members redeem a confirmed balance of at least $5 for a gift card without waiting for a payment date.
 
 **The minimum.** The help page says you need $5 or more in confirmed cash back to be paid. The terms put the minimum at $5.00 since their December 10, 2026 update (it was $5.01). Either way, a smaller balance is not lost: it carries over to the next payment date.
 
@@ -19084,7 +19084,7 @@ The full rules on purchases are on [what counts as a qualifying purchase](/rakut
 | Payment sent | By the next of February 15, May 15, August 15, November 15 |
 | Minimum balance to be paid | $5 on the help page; $5.00 in the terms updated December 10, 2026 |
 
-So a person who joins and buys in late December 2026 should expect the $50 by February 15, 2027 if the store confirms before that date, and by May 15, 2027 if it does not. Whether Rakuten pays a referral sign-up bonus ahead of those dates is not confirmed.
+So a person who joins and buys in late December 2026 should expect the $50 by May 15, 2027. If the store confirms before February 15, that payment is possible by Rakuten's help page; its blog counts only what is confirmed by December 31 for it. Whether Rakuten pays a referral sign-up bonus ahead of those dates is not confirmed.
 
 ## The honest sum
 
@@ -19423,7 +19423,7 @@ An "up to" rate applies to some categories only, and rates change within days. E
 
 ## When an order placed today is paid
 
-An order made on December 23, 2026 is paid by February 15, 2027 if the store confirms it in 3 weeks, and by May 15, 2027 if it takes 14. Rakuten's payment page gives four payment dates, February 15, May 15, August 15 and November 15, and says a bonus is confirmed at the same time as the cash back on the qualifying order. Travel takes longer: 45 to 120 days after completing the booking.
+An order made on December 23, 2026 is paid by May 15, 2027, whether the store confirms it in 3 weeks or in 14. By Rakuten's help page one confirmed in 3 weeks could be in the payment of February 15, 2027; its blog counts only what is confirmed by December 31 for that one. Rakuten's payment page gives four payment dates, February 15, May 15, August 15 and November 15, and says a bonus is confirmed at the same time as the cash back on the qualifying order. Travel takes longer: 45 to 120 days after completing the booking.
 
 Rakuten's pages differ on a first payment. Its store pages, as read on November 29, 2026, said a new member can be paid by PayPal or check as soon as 15 days after a first purchase, then quarterly; its payment page, read again on December 23, 2026, gives only the four dates. The bonus terms say only that the bonus is added to the next cash back payment. Count on the four dates. Payment needs a method chosen in Account Settings and, for a check or PayPal, a mailing address on file. The minimum is $5 on the help page and $5.00 in the terms updated December 10, 2026; whether a bonus counts toward it is not confirmed. More on [when Rakuten pays](/rakuten-when-do-you-get-paid/).
 
@@ -20184,7 +20184,7 @@ See also [the sign-up bonus as Amex points](/rakuten-sign-up-bonus-as-amex-point
 
 ## When the money really arrives
 
-An order made on December 23, 2026 is paid by February 15, 2027 if the store confirms it in 3 weeks, and by May 15, 2027 if it takes 14. More in [when Rakuten pays](/rakuten-when-do-you-get-paid/).
+An order made on December 23, 2026 is paid by May 15, 2027, whether the store confirms it in 3 weeks or in 14. By Rakuten's help page one confirmed in 3 weeks could be in the payment of February 15, 2027; its blog counts only what is confirmed by December 31 for that one. More in [when Rakuten pays](/rakuten-when-do-you-get-paid/).
 
 ## What a first $50 order earns at 15 well-known stores this morning
 
@@ -20566,7 +20566,7 @@ On December 23, 2026, Rakuten's page for Adidas showed up to 4% cash back (up to
 
 For December 26, 2026, Upgraded Points lists Adidas among 14 stores at 10% cash back on Rakuten; this site looked on December 23 and found no page of Rakuten's own about it.
 
-Yes. Samba, Gazelle, Spezial and EVO SL shoes earn 2%, and named collaborations, gift cards and purchases in the Confirmed app earn nothing. On 21 of 30 mornings read since November 24, the rate was higher than on December 23, 2026 (up to 4%): at most 15% (November 30), most recently 6% (December 21).
+Yes. Samba, Gazelle, Spezial and EVO SL shoes earn 2%, and named collaborations, gift cards and purchases in the Confirmed app earn nothing. On 21 of 30 mornings read since November 24, the rate was higher than on December 23, 2026 (up to 4%): the highest was up to 15% (November 30), the most recent up to 6% (December 21).
 
 This page is information, not financial advice. Rates change daily, so check the store page on Rakuten on the day you buy. For this morning's headline rate here and at other stores, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
@@ -20643,7 +20643,7 @@ The Adidas page says cash back is added to a Rakuten account the next day. It th
 ## Quick answers
 
 **What rate does Rakuten pay at Adidas?**
-Up to 4% on December 23, 2026. It was higher on 21 of 30 mornings read since November 24: at most 15% (November 30), most recently 6% (December 21).
+Up to 4% on December 23, 2026. It was higher on 21 of 30 mornings read since November 24: the highest was up to 15% (November 30), the most recent up to 6% (December 21).
 
 **Do Sambas earn cash back?**
 Yes, at 2% on that date. Samba, Gazelle, Spezial and EVO SL were held at 2% while other items earned 6%.
@@ -21332,7 +21332,7 @@ Publisher: Worth the Fee (independent; some pages end with a disclosed referral 
 
 On December 23, 2026, Rakuten's page for AT&T showed up to $110 cash back (the same since Dec 16; before that, up to $80).
 
-Yes, but only for home internet and only for new subscribers. It is limited to one per member and is earned only after the service has been active for at least 60 days. On 7 of 30 mornings read since November 24, the rate was higher than on December 23, 2026 (up to $110): at most $150, last on November 30.
+Yes, but only for home internet and only for new subscribers. It is limited to one per member and is earned only after the service has been active for at least 60 days. On 7 of 30 mornings read since November 24, the rate was higher than on December 23, 2026 (up to $110): the highest was up to $150, last on November 30.
 
 This page is information, not financial advice. Rates change daily, so check the store page on Rakuten on the day you buy. For this morning's headline rate at other stores, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
@@ -21401,7 +21401,7 @@ After the 60 days and the confirmed payment, the cash back becomes payable on th
 ## Quick answers
 
 **How much does Rakuten pay for AT&T Internet?**
-Up to $110 on December 23, 2026. It was higher on 7 of 30 mornings read since November 24: at most $150, last on November 30. It is a flat amount for new home internet service.
+Up to $110 on December 23, 2026. It was higher on 7 of 30 mornings read since November 24: the highest was up to $150, last on November 30. It is a flat amount for new home internet service.
 
 **Do existing customers qualify?**
 No. The terms say cash back is only available for new subscribers.
@@ -23156,14 +23156,14 @@ Blue Apron (20%) and HelloFresh ($15) both pay only once per member: Blue Apron 
 
 ## When the money arrives
 
-An order made on December 23, 2026 is paid by February 15, 2027 if the store confirms it in 3 weeks, and by May 15, 2027 if it takes 14. More: [when do you get paid by Rakuten](/rakuten-when-do-you-get-paid/). Cash back on a tour, a hotel stay or a ticket only posts after the date has passed, so a booking for January would count toward a later payment.
+An order made on December 23, 2026 is paid by May 15, 2027, whether the store confirms it in 3 weeks or in 14. By Rakuten's help page one confirmed in 3 weeks could be in the payment of February 15, 2027; its blog counts only what is confirmed by December 31 for that one. More: [when do you get paid by Rakuten](/rakuten-when-do-you-get-paid/). Cash back on a tour, a hotel stay or a ticket only posts after the date has passed, so a booking for January would count toward a later payment.
 
 ## Who should skip it
 
 - Anyone buying a gift card or voucher at these stores: on the terms above it earns nothing, so the rate shown does not apply.
 - Existing Rakuten members: the referral bonus above is for new members only; the rates are the same either way.
 
-New to Rakuten and buying one of these gifts: what the $50 referral bonus asks and how both people get it is on [Rakuten $50 bonus: how it works](/rakuten-50-bonus-how-it-works/), and whether it is real today is on [Is the Rakuten $50 bonus real?](/is-the-rakuten-50-bonus-real/).
+New to Rakuten: [how the $50 bonus works](/rakuten-50-bonus-how-it-works/) and [whether it is real](/is-the-rakuten-50-bonus-real/).
 
 ## Quick answers
 
@@ -24326,7 +24326,7 @@ This page is information, not financial advice.
 | [Hydro Flask](/rakuten-hydro-flask-cash-back-how-it-works/) | 3% | 2% |
 | [Adidas](/rakuten-adidas-cash-back-how-it-works/) | Up to 4% | 4% |
 | [NARS](/rakuten-nars-cash-back-how-it-works/) | 6% | 1% |
-| [Macy's](/rakuten-macys-cash-back-how-it-works/) | 7% | 8% |
+| [Macy's](/rakuten-macys-cash-back-how-it-works/) | 7% | 8% (that day, up to $150; then 5%) |
 | NEST New York | not read | not read |
 
 All of them are reported at 10% on Rakuten for December 26, or 10 points per dollar for members who collect points. The rates in the table are those shown to a visitor who is not signed in; a member can see another. "Not read" means this site has no reading of that store there. Other stores: [is Rakuten having a sale today](/is-rakuten-having-a-sale-today/).
@@ -24390,7 +24390,7 @@ For somebody new to Rakuten: a $50 order at 10% earns $5.00, and because it earn
 
 ## When is an order after Christmas paid?
 
-An order made on December 23, 2026 is paid by February 15, 2027 if the store confirms it in 3 weeks, and by May 15, 2027 if it takes 14. Rakuten pays four times a year, once the balance is at least $5; [the payment dates](/rakuten-when-do-you-get-paid/). For Hotels.com the wait starts after the stay. A return takes the cash back away again: [if you return a gift](/rakuten-cash-back-if-you-return-a-gift/).
+An order made on December 23, 2026 is paid by May 15, 2027, whether the store confirms it in 3 weeks or in 14. By Rakuten's help page one confirmed in 3 weeks could be in the payment of February 15, 2027; its blog counts only what is confirmed by December 31 for that one. Rakuten pays four times a year, once the balance is at least $5; [the payment dates](/rakuten-when-do-you-get-paid/). For Hotels.com the wait starts after the stay. A return takes the cash back away again: [if you return a gift](/rakuten-cash-back-if-you-return-a-gift/).
 
 ## Who should skip it
 
@@ -27579,7 +27579,7 @@ The page says cash back is added to the Rakuten account within 3 months after tr
 ## Quick answers
 
 **What rate does Rakuten pay at Hotels.com?**
-Up to 3% on December 23, 2026. It was higher on 11 of 29 mornings read since November 25: at most 15% (November 30), most recently 10% (December 14).
+Up to 3% on December 23, 2026. It was higher on 11 of 29 mornings read since November 25: the highest was up to 15% (November 30), the most recent up to 10% (December 14).
 
 **Can you use a coupon code and still get cash back?**
 No. The terms say cash back is not available when a coupon code is used.
@@ -27714,7 +27714,7 @@ Source: https://itsworththefee.com/rakuten-how-long-until-purchase-shows-up/
 Facts checked: 2026-11-30
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-Rakuten says a new order is typically "processing" for 24 to 48 hours and then shows as pending cash back in your account. Travel bookings can take until after the trip, and Rakuten's terms give you 90 days from the purchase to report cash back that never appeared.
+Rakuten says a new order is typically "processing" for 24 to 48 hours and then shows as pending cash back in your account. Travel bookings can take until after the trip, and Rakuten's terms give you 90 days from the purchase to report cash back that never appeared; some stores give less, Best Buy only 30.
 
 This page is information, not financial advice.
 
@@ -27788,7 +27788,7 @@ Typically 24 to 48 hours, Rakuten says. Another of its pages says a few hours to
 Outside Expedia, Rakuten says travel may not show as pending until the trip is complete.
 
 **What is the deadline to report missing cash back?**
-Rakuten's terms say within 90 days of the transaction.
+Within 90 days of the transaction by Rakuten's terms, sooner at some stores: 30 days at Best Buy, 45 at Lenovo, 60 at Nike and Lowe's.
 
 ## Sources
 
@@ -29362,7 +29362,7 @@ Publisher: Worth the Fee (independent; some pages end with a disclosed referral 
 
 On December 23, 2026, Rakuten's page for Lowe's showed 1% cash back (1 Membership Rewards point per dollar if your Rakuten account is set to Amex points; the lowest of our 30 daily readings since Nov 24). BeFrugal's page for Lowe's showed up to 7% cash back the same morning, for a new member's first order (at most $6 extra), then up to 2%.
 
-Yes. Appliances earn 1%, and lumber, decking, installation orders and gift cards earn nothing. On 8 of 30 mornings read since November 24, the rate was higher than on December 23, 2026 (1%): at most 8% (November 30), most recently 6% (December 1).
+Yes. Appliances earn 1%, and lumber, decking, installation orders and gift cards earn nothing. On 8 of 30 mornings read since November 24, the rate was higher than on December 23, 2026 (1%): the highest was up to 8% (November 30), the most recent up to 6% (December 1).
 
 This page is information, not financial advice. Rates change daily, so check the store page on Rakuten on the day you buy. For this morning's headline rate here and at other stores, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
@@ -29440,7 +29440,7 @@ Online purchases typically take 3 to 14 weeks to be confirmed, then are paid on 
 ## Quick answers
 
 **What rate does Rakuten pay at Lowe's?**
-1% on December 23, 2026. It was higher on 8 of 30 mornings read since November 24: at most 8% (November 30), most recently 6% (December 1). Appliances earn 1%.
+1% on December 23, 2026. It was higher on 8 of 30 mornings read since November 24: the highest was up to 8% (November 30), the most recent up to 6% (December 1). Appliances earn 1%.
 
 **Does lumber earn cash back?**
 No. Lumber, decking, installation purchases and gift cards are excluded.
@@ -30398,7 +30398,7 @@ The posting line says cash back is added to the Rakuten account "in a few days",
 ## Quick answers
 
 **What rate does Rakuten pay at Neiman Marcus?**
-2% on December 23, 2026. It was higher on 13 of 30 mornings read since November 24: at most 20% (December 2), most recently 15% (December 16).
+2% on December 23, 2026. It was higher on 13 of 30 mornings read since November 24: the highest was up to 20% (December 2), the most recent up to 15% (December 16).
 
 **Does jewelry earn cash back at Neiman Marcus?**
 No. Jewelry, watches, gift cards and Prada are excluded in the terms.
@@ -30967,7 +30967,7 @@ The posting line says cash back is added to the Rakuten account "tomorrow". Paym
 ## Quick answers
 
 **What rate does Rakuten pay at Office Depot?**
-2% on December 23, 2026. It was higher on 6 of 30 mornings read since November 24: at most 15% (November 30), most recently 10% (December 14).
+2% on December 23, 2026. It was higher on 6 of 30 mornings read since November 24: the highest was up to 15% (November 30), the most recent up to 10% (December 14).
 
 **Do gift cards bought there earn cash back?**
 No. Gift card purchases and postage stamps are on the excluded list.
@@ -31813,7 +31813,7 @@ Publisher: Worth the Fee (independent; some pages end with a disclosed referral 
 
 On December 23, 2026, Rakuten's page for Priceline showed up to 4% cash back (up to 4 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the lowest of our 29 daily readings since Nov 24). BeFrugal's page for Priceline showed up to 11% cash back the same morning, for a new member's first order (at most $6 extra), then up to 6%.
 
-Yes. The biggest exclusion is coupon codes: the terms say an order placed with any coupon or promotional code earns nothing. On 25 of 29 mornings read since November 24, the rate was higher than on December 23, 2026 (up to 4%): at most 10% (December 1), most recently 8% (December 22).
+Yes. The biggest exclusion is coupon codes: the terms say an order placed with any coupon or promotional code earns nothing. On 25 of 29 mornings read since November 24, the rate was higher than on December 23, 2026 (up to 4%): the highest was up to 10% (December 1), the most recent up to 8% (December 22).
 
 This page is information, not financial advice. Rates change daily, so check the store page on Rakuten on the day you buy. For this morning's headline rate at other stores, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
@@ -31890,7 +31890,7 @@ Priceline is an online booking site, and the page showed an online offer only. S
 ## Quick answers
 
 **What rate does Rakuten pay at Priceline?**
-Up to 4% on December 23, 2026. It was higher on 25 of 29 mornings read since November 24: at most 10% (December 1), most recently 8% (December 22). The rate depends on what you book: hotels, cars, cruises and flights each have their own.
+Up to 4% on December 23, 2026. It was higher on 25 of 29 mornings read since November 24: the highest was up to 10% (December 1), the most recent up to 8% (December 22). The rate depends on what you book: hotels, cars, cruises and flights each have their own.
 
 **Can you use a Priceline coupon code and still get cash back?**
 No. The terms say orders placed using a coupon code are not eligible for cash back.
@@ -32178,7 +32178,7 @@ The posting line says cash back is added to the Rakuten account "tomorrow". Paym
 ## Quick answers
 
 **What rate does Rakuten pay at Ray-Ban?**
-Up to 4% on December 23, 2026. It was higher on 20 of 30 mornings read since November 24: at most 25% (November 30), most recently 12% (December 21).
+Up to 4% on December 23, 2026. It was higher on 20 of 30 mornings read since November 24: the highest was up to 25% (November 30), the most recent up to 12% (December 21).
 
 **Do Ray-Ban Meta glasses earn the top rate?**
 No. On December 23, 2026 Meta glasses were listed at 2% and all other items that are not excluded at 4%. On November 25 it was 4% and 12%.
@@ -32556,7 +32556,7 @@ More detail is on [what counts as a qualifying purchase](/rakuten-bonus-qualifyi
 
 ## When the money arrives
 
-Rakuten pays every three months, by February 15, May 15, August 15 and November 15, and only cash back and bonuses confirmed before a payment date are included. A December purchase confirmed in three weeks would go out by February 15, 2027; one confirmed in 14 weeks would go out by May 15, 2027. See [when Rakuten pays](/rakuten-when-do-you-get-paid/).
+Rakuten pays every three months, by February 15, May 15, August 15 and November 15, and only cash back and bonuses confirmed before a payment date are included. A December purchase confirmed by December 31 would go out by February 15, 2027; one confirmed from January to March by May 15, 2027 (by Rakuten's help page an early one of these could still be in the February payment). See [when Rakuten pays](/rakuten-when-do-you-get-paid/).
 
 ## Who should skip it
 
@@ -32965,7 +32965,7 @@ For every store's rate this morning, see [Rakuten rates today, by store](/rakute
 ## Quick answers
 
 **What rate does Rakuten pay at Sam's Club?**
-1% on December 23, 2026. It was higher on 22 of 30 mornings read since November 24: at most 15% (November 30), most recently 3% (December 21). New memberships and renewals earn nothing.
+1% on December 23, 2026. It was higher on 22 of 30 mornings read since November 24: the highest was up to 15% (November 30), the most recent 3% (December 21). New memberships and renewals earn nothing.
 
 **Do groceries earn cash back at Sam's Club?**
 No. Groceries, household essentials and select personal care items are excluded.
@@ -33000,7 +33000,7 @@ Publisher: Worth the Fee (independent; some pages end with a disclosed referral 
 
 On December 23, 2026, Rakuten's page for Samsung showed up to 3% cash back (up to 3 Membership Rewards points per dollar if your Rakuten account is set to Amex points; our 30 daily readings since Nov 24 range from up to 2% to up to 6%). BeFrugal's page for Samsung showed 7% cash back the same morning, for up to $120 of a new member's first order, then 2%.
 
-Yes. Cash back is paid only on the amount left after trade-in credit or Samsung Rewards, and Employee Perks orders, memory, Samsung Care+ and gift cards earn nothing. On 13 of 30 mornings read since November 24, the rate was higher than on December 23, 2026 (up to 3%): at most 6%, last on December 6.
+Yes. Cash back is paid only on the amount left after trade-in credit or Samsung Rewards, and Employee Perks orders, memory, Samsung Care+ and gift cards earn nothing. On 13 of 30 mornings read since November 24, the rate was higher than on December 23, 2026 (up to 3%): the highest was up to 6%, last on December 6.
 
 This page is information, not financial advice. Rates change daily, so check the store page on Rakuten on the day you buy. For this morning's headline rate here and at other stores, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
@@ -33086,7 +33086,7 @@ On December 7, 2026, Samsung TVs earned 1% on Samsung's own store against 10% fo
 ## Quick answers
 
 **What rate does Rakuten pay at Samsung.com?**
-Up to 3% on December 23, 2026. It was higher on 13 of 30 mornings read since November 24: at most 6%, last on December 6.
+Up to 3% on December 23, 2026. It was higher on 13 of 30 mornings read since November 24: the highest was up to 6%, last on December 6.
 
 **Do Galaxy phones earn cash back?**
 Mobile phones are listed at 2%. With a trade-in, cash back counts only the amount paid after the credit.
@@ -33723,7 +33723,7 @@ What the next offer period will pay is not known until Rakuten's page shows it. 
 3. Keep what you bought. An order that is canceled, returned or exchanged does not count, and neither does one that earned no cash back.
 4. Wait for the store to confirm the order, typically 3 to 14 weeks. The bonus is confirmed with it and goes out by the next of February 15, May 15, August 15 and November 15.
 
-An example: an online order placed on December 21, 2026 would be confirmed between about January 11 and March 29, 2027, so the bonus would arrive by February 15 or by May 15, 2027. The waits are laid out in [how long the bonus takes to arrive](/how-long-does-the-rakuten-50-bonus-take-to-arrive/).
+An example: an online order placed on December 21, 2026 would be confirmed between about January 11 and March 29, 2027, so the bonus would arrive by May 15, 2027, or by February 15 if Rakuten counts an early confirmation for that payment. The waits are laid out in [how long the bonus takes to arrive](/how-long-does-the-rakuten-50-bonus-take-to-arrive/).
 
 ## The other amounts you may see
 
@@ -34430,7 +34430,7 @@ The posting line says cash back is added to the Rakuten account "in a few days".
 ## Quick answers
 
 **What rate does Rakuten pay at Staples?**
-Up to 4% on December 23, 2026. It was higher on 7 of 30 mornings read since November 24: at most 15% (November 30), most recently 10% (December 14).
+Up to 4% on December 23, 2026. It was higher on 7 of 30 mornings read since November 24: the highest was up to 15% (November 30), the most recent up to 10% (December 14).
 
 **Do laptops and tablets earn cash back at Staples?**
 No. Computers, laptops, desktops, tablets, iPads, e-readers and HP printers are on the excluded list.
@@ -36149,7 +36149,7 @@ Publisher: Worth the Fee (independent; some pages end with a disclosed referral 
 
 On December 23, 2026, Rakuten's page for Verizon showed up to $100 cash back (the same since Dec 15; before that, up to $75). BeFrugal's page for Verizon showed up to $150 cash back the same morning.
 
-Yes, but only for certain orders. Upgrades, bring-your-own-device orders, prepaid service, accessories and orders placed by phone or chat earn nothing. On 6 of 30 mornings read since November 24, the rate was higher than on December 23, 2026 (up to $100): at most $150, last on November 30.
+Yes, but only for certain orders. Upgrades, bring-your-own-device orders, prepaid service, accessories and orders placed by phone or chat earn nothing. On 6 of 30 mornings read since November 24, the rate was higher than on December 23, 2026 (up to $100): the highest was up to $150, last on November 30.
 
 This page is information, not financial advice. Rates change daily, so check the store page on Rakuten on the day you buy. For this morning's headline rate at other stores, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
@@ -36228,7 +36228,7 @@ The page also describes Verizon's trade-in program and switching offers. The ter
 ## Quick answers
 
 **How much does Rakuten pay at Verizon?**
-Up to $100 on December 23, 2026. It was higher on 6 of 30 mornings read since November 24: at most $150, last on November 30. It is a flat amount per order for new phone service, not a percentage.
+Up to $100 on December 23, 2026. It was higher on 6 of 30 mornings read since November 24: the highest was up to $150, last on November 30. It is a flat amount per order for new phone service, not a percentage.
 
 **Do phone upgrades earn Rakuten cash back at Verizon?**
 No. Contract renewals, which the terms call upgrades, are on the excluded list.
@@ -36534,7 +36534,7 @@ If cash back did not appear a month after the trip, see [what to do when cash ba
 ## Quick answers
 
 **What rate does Rakuten pay at Vrbo?**
-3% on December 23, 2026. It was higher on 11 of 30 mornings read since November 24: at most 15% (November 30), most recently 10% (December 14).
+3% on December 23, 2026. It was higher on 11 of 30 mornings read since November 24: the highest was up to 15% (November 30), the most recent up to 10% (December 14).
 
 **When does Vrbo cash back show up?**
 The page says within a month after travel has been completed, not at booking.
@@ -37746,7 +37746,7 @@ Source: https://itsworththefee.com/rakuten-when-do-you-get-paid/
 Facts checked: 2026-12-22
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-Rakuten pays four times a year, on February 15, May 15, August 15 and November 15, as long as you have about $5 in confirmed cash back. The next payout after November 15, 2026 is February 15, 2027. A purchase can take months to be paid because the store must confirm it first, and only then does it wait for the next date. An order made on December 23, 2026 is paid by February 15, 2027 if the store confirms it in 3 weeks, and by May 15, 2027 if it takes 14.
+Rakuten pays four times a year, on February 15, May 15, August 15 and November 15, as long as you have about $5 in confirmed cash back. The next payout after November 15, 2026 is February 15, 2027. A purchase can take months to be paid because the store must confirm it first, and only then does it wait for the next date. An order made on December 23, 2026 is paid by May 15, 2027, whether the store confirms it in 3 weeks or in 14. By Rakuten's help page one confirmed in 3 weeks could be in the payment of February 15, 2027; its blog counts only what is confirmed by December 31 for that one.
 
 This page is information, not financial advice.
 

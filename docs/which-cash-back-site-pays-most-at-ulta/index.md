@@ -4,7 +4,7 @@ Source: https://itsworththefee.com/which-cash-back-site-pays-most-at-ulta/
 Rates read: 2026-12-23
 Publisher: Worth the Fee (independent; this page carries disclosed referral links)
 
-On December 23, 2026, of the two sites read that day, Rakuten had the higher rate at Ulta, up to 10% against 2% on BeFrugal. BeFrugal's page shows 7%: for up to $120 of a new member's first order, then 2%. Capital One Shopping has not been read since December 14, 2026 and is not ranked.
+On December 23, 2026, of the two sites read that day, Rakuten had the higher rate at Ulta, up to 10% against 2% on BeFrugal. Rakuten's 10% is for orders you pick up in the store; orders shipped to you earn 2%. So on other orders BeFrugal can pay as much or more. BeFrugal's page shows 7%: for up to $120 of a new member's first order, then 2%. Capital One Shopping has not been read since December 14, 2026 and is not ranked.
 
 | Site | Ulta, 2026-12-23 |
 |---|---|
@@ -18,7 +18,7 @@ This page is information, not financial advice.
 
 ## Which cash back site pays the most at Ulta today?
 
-On December 23, 2026, of the two sites read that day, Rakuten had the higher rate at Ulta, up to 10% against 2% on BeFrugal. BeFrugal's page shows 7%: for up to $120 of a new member's first order, then 2%. Capital One Shopping has not been read since December 14, 2026 and is not ranked.
+On December 23, 2026, of the two sites read that day, Rakuten had the higher rate at Ulta, up to 10% against 2% on BeFrugal. Rakuten's 10% is for orders you pick up in the store; orders shipped to you earn 2%. So on other orders BeFrugal can pay as much or more. BeFrugal's page shows 7%: for up to $120 of a new member's first order, then 2%. Capital One Shopping has not been read since December 14, 2026 and is not ranked.
 
 ## Do the three sites pay in the same form?
 

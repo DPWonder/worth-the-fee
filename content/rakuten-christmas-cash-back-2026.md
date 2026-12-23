@@ -86,8 +86,8 @@ About as long as the event behind it. This site compares each store's rate with 
 
 ## Who should skip it
 
-- What you want may be gone by Saturday: at a store that shows 2%, waiting is worth $8 on a $100 order.
-- You buy clearance off the shelf, or pay with a gift card at one of the stores above.
+{{until:2026-12-25|- What you want may be gone by Saturday: at a store that shows 2%, waiting is worth $8 on a $100 order.
+|}}- You buy clearance off the shelf, or pay with a gift card at one of the stores above.
 
 ## Quick answers
 

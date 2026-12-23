@@ -203,6 +203,28 @@ def _repeat(b, store, day, rates, win):
     return f" BeFrugal's page shows {b._plain_rate(b.bf_shown(store, day))}: {who}."
 
 
+# Pages assistants send people to: their first paragraph keeps its words (the owner: never rewrite a page that brings people), so what a rate is for stands under the table there.
+KEEPS_FIRST = {"bloomingdales", "home-depot", "lowes", "saks-fifth-avenue", "under-armour", "walmart", "williams-sonoma"}
+
+
+def _keeps(store):
+    return path_for(store).strip("/").split("-at-", 1)[-1] in KEEPS_FIRST
+
+
+def _scope(b, store, day, rates, win):
+    """What the rates in the first sentence are for, said beside it and not three sentences later (owner 2026-12-23, second reader)."""
+    x, some, out = (b.bf_on(store, day) or {}) if "befrugal" in rates else {}, b.RK_SOME.get(store, "") if "rakuten" in rates and b._pct(rates["rakuten"]) else "", ""
+    if x.get("only"):
+        rk = rates.get("rakuten", "None")
+        out += f" BeFrugal's rate is for people who have never ordered from {store}; it lists none for repeat customers" + (f", who get {_say('rakuten', rk)} at Rakuten." if rk != "None" else ".")
+    if some == "first order only":
+        bf = rates.get("befrugal", "None")
+        out += f" Rakuten pays for a first {store} order only: a repeat customer gets nothing there" + (f" and {_say('befrugal', bf)} at BeFrugal." if bf != "None" and not x.get("only") else ".")
+    elif some:
+        out += " Rakuten pays it once per member."
+    return out + b.rate_scope(store, day, win[0] if len(win) == 1 else "")
+
+
 def answer(b, store, day, rates):
     long = date.fromisoformat(day).strftime("%B %-d, %Y")
     win, ranked = rank(b, rates)
@@ -224,7 +246,7 @@ def answer(b, store, day, rates):
             s = f"On {long}, {_list(NAMES[k] for k in win)} had the same highest rate at {store}: {rates[win[0]]}. The {n} sites read that day: {each}."
         if dollars:
             s += f" {_list(NAMES[k] for k in dollars)} showed a dollar amount ({_list(rates[k] for k in dollars)}), which is listed and not ranked."
-        s += _repeat(b, store, day, rates, win)
+        s += ("" if _keeps(store) else _scope(b, store, day, rates, win)) + _repeat(b, store, day, rates, win)
         s += "".join(f" {NAMES[k]} has not been read since {_not_read(store, k)[15:]} and is not ranked." for k in gone)
         return s, long, win
     if not win:
@@ -237,7 +259,7 @@ def answer(b, store, day, rates):
         s = f"On {long}, {_list(NAMES[k] for k in win)} had the same highest rate at {store}: {rates[win[0]]}. All three: {each}."
     if dollars:
         s += f" {_list(NAMES[k] for k in dollars)} showed a dollar amount ({_list(rates[k] for k in dollars)}), which is listed and not ranked."
-    return s + _repeat(b, store, day, rates, win), long, win
+    return s + ("" if _keeps(store) else _scope(b, store, day, rates, win)) + _repeat(b, store, day, rates, win), long, win
 
 
 def _faq(b, store, day, rates, s, win):
@@ -310,7 +332,10 @@ def _table(b, store, day, rates, win):
                    f"<tr><td>{e(NAMES[k])}</td><td>{e(_not_read(store, k))}</td><td></td><td>Not ranked</td></tr>" for k in FILES)
     x = (b.bf_on(store, day) or {}) if "befrugal" in rates else {}
     whose = (f" BeFrugal's figure is the one for repeat {e(store)} customers." if x.get("own") else f" BeFrugal's figure is for new {e(store)} customers only." if x.get("only") else
+             " BeFrugal's figure is the top rate of its list, for later orders too; other items on it earn less." if x.get("upto") else
              " BeFrugal's figure is the rate every order earns." if x.get("first") else " BeFrugal's figure is for that day only." if x.get("rest") is not None else "")
+    if _keeps(store):
+        whose += e(_scope(b, store, day, rates, win))
     return (f'<div class="tablewrap"><table><thead><tr><th>Site</th><th>{e(store)}, {nice}</th><th></th>'
             f'<th>Against its own last 30 days</th></tr></thead><tbody>{rows}</tbody></table></div>'
             f'<p class="note">"Usual" is the middle of that site\'s own readings for {e(store)} over the 30 days before, as read by this site each morning.{whose}</p>')

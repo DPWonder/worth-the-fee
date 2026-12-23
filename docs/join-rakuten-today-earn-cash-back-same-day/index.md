@@ -55,7 +55,7 @@ An "up to" rate applies to some categories only, and rates change within days. E
 
 ## When an order placed today is paid
 
-An order made on December 23, 2026 is paid by February 15, 2027 if the store confirms it in 3 weeks, and by May 15, 2027 if it takes 14. Rakuten's payment page gives four payment dates, February 15, May 15, August 15 and November 15, and says a bonus is confirmed at the same time as the cash back on the qualifying order. Travel takes longer: 45 to 120 days after completing the booking.
+An order made on December 23, 2026 is paid by May 15, 2027, whether the store confirms it in 3 weeks or in 14. By Rakuten's help page one confirmed in 3 weeks could be in the payment of February 15, 2027; its blog counts only what is confirmed by December 31 for that one. Rakuten's payment page gives four payment dates, February 15, May 15, August 15 and November 15, and says a bonus is confirmed at the same time as the cash back on the qualifying order. Travel takes longer: 45 to 120 days after completing the booking.
 
 Rakuten's pages differ on a first payment. Its store pages, as read on November 29, 2026, said a new member can be paid by PayPal or check as soon as 15 days after a first purchase, then quarterly; its payment page, read again on December 23, 2026, gives only the four dates. The bonus terms say only that the bonus is added to the next cash back payment. Count on the four dates. Payment needs a method chosen in Account Settings and, for a check or PayPal, a mailing address on file. The minimum is $5 on the help page and $5.00 in the terms updated December 10, 2026; whether a bonus counts toward it is not confirmed. More on [when Rakuten pays](/rakuten-when-do-you-get-paid/).
 

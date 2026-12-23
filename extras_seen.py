@@ -79,6 +79,9 @@ def sentence(rows, short=False):
     again = [(d, r) for (d, r), v in zip(rows, vals) if v[1] > cur][-1:]
     best = (f"at most {_bare(peak[1])}, last on {_day(peak[0], last)}" if not again or again[0][0] == peak[0] else
             f"at most {_bare(peak[1])} ({_day(peak[0], last)}), most recently {_bare(again[0][1])} ({_day(again[0][0], last)})")
+    if "Up to" in peak[1] or (again and "Up to" in again[0][1]):   # the words "up to" belong to the reading: most items never earned it (owner 2026-12-23, second reader)
+        best = (f"the highest was {_low(peak[1])}, last on {_day(peak[0], last)}" if not again or again[0][0] == peak[0] else
+                f"the highest was {_low(peak[1])} ({_day(peak[0], last)}), the most recent {_low(again[0][1])} ({_day(again[0][0], last)})")
     if short:
         return (f"On {above} of {n} mornings read since {first} there was some: {best}." if now == "None" else
                 f"It was higher on {above} of {n} mornings read since {first}: {best}." if above else

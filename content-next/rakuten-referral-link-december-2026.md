@@ -64,7 +64,7 @@ More detail is on [what counts as a qualifying purchase](/rakuten-bonus-qualifyi
 
 ## When the money arrives
 
-Rakuten pays every three months, by February 15, May 15, August 15 and November 15, and only cash back and bonuses confirmed before a payment date are included. Rakuten's blog ties each date to a calendar quarter, and by that rule a purchase made from January 1 to March 31, 2027 is paid by May 15, 2027 if the store has confirmed it by then, or by August 15, 2027 if not. See [when Rakuten pays](/rakuten-when-do-you-get-paid/).
+Rakuten pays every three months, by February 15, May 15, August 15 and November 15, and only cash back and bonuses confirmed before a payment date are included. Rakuten's blog ties each date to a calendar quarter, and by that rule a purchase made from January 1 to March 31, 2027 is paid by May 15, 2027 if the store has confirmed it by March 31, or by August 15, 2027 if not. See [when Rakuten pays](/rakuten-when-do-you-get-paid/).
 
 ## Who should skip it
 

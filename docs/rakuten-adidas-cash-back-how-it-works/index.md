@@ -9,7 +9,7 @@ On December 23, 2026, Rakuten's page for Adidas showed up to 4% cash back (up to
 
 For December 26, 2026, Upgraded Points lists Adidas among 14 stores at 10% cash back on Rakuten; this site looked on December 23 and found no page of Rakuten's own about it.
 
-Yes. Samba, Gazelle, Spezial and EVO SL shoes earn 2%, and named collaborations, gift cards and purchases in the Confirmed app earn nothing. On 21 of 30 mornings read since November 24, the rate was higher than on December 23, 2026 (up to 4%): at most 15% (November 30), most recently 6% (December 21).
+Yes. Samba, Gazelle, Spezial and EVO SL shoes earn 2%, and named collaborations, gift cards and purchases in the Confirmed app earn nothing. On 21 of 30 mornings read since November 24, the rate was higher than on December 23, 2026 (up to 4%): the highest was up to 15% (November 30), the most recent up to 6% (December 21).
 
 This page is information, not financial advice. Rates change daily, so check the store page on Rakuten on the day you buy. For this morning's headline rate here and at other stores, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
@@ -101,7 +101,7 @@ The Adidas page says cash back is added to a Rakuten account the next day. It th
 ## Quick answers
 
 **What rate does Rakuten pay at Adidas?**
-Up to 4% on December 23, 2026. It was higher on 21 of 30 mornings read since November 24: at most 15% (November 30), most recently 6% (December 21).
+Up to 4% on December 23, 2026. It was higher on 21 of 30 mornings read since November 24: the highest was up to 15% (November 30), the most recent up to 6% (December 21).
 
 **Do Sambas earn cash back?**
 Yes, at 2% on that date. Samba, Gazelle, Spezial and EVO SL were held at 2% while other items earned 6%.

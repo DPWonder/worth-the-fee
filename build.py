@@ -876,21 +876,23 @@ def bonus_last_day():
 
 
 def payday_tokens(text):
-    """{{payday}}: when an order made on the day of the build is paid, from Rakuten's typical 3 to 14 weeks to confirm and its four dates (its help
-    page, read by hand 2026-12-21: cash back has to be confirmed before a payment date to be in it). Follows the calendar, so nobody retypes it.
-    In the first weeks of a quarter the two rules Rakuten gives do not agree (owner 2026-12-22): by the help page an order of January 2 confirmed in
-    3 weeks is in the February 15 payment, by its blog that payment is for cash back earned October 1 to December 31. Then the later date stands first."""
+    """{{payday}}: when an order made on the day of the build is paid, from Rakuten's typical 3 to 14 weeks to confirm and its four dates. Follows the
+    calendar, so nobody retypes it. The two rules Rakuten gives do not agree: by its help page (read by hand 2026-12-21) a payment takes in what is confirmed
+    before its day, by its blog what is confirmed by the end of the quarter before it. The later date stands first and the earlier one is named as possible
+    (owner 2026-12-22; until a second reader found it on 12-23 that held only for orders of a quarter's first weeks, and an order of December 23 "was paid by February 15")."""
     if "{{payday}}" not in text:
         return text
     long = lambda d: f"{d:%B} {d.day}, {d.year}"
     pays = lambda d: next(x for y in (d.year, d.year + 1) for x in (date(y, 2, 15), date(y, 5, 15), date(y, 8, 15), date(y, 11, 15)) if x > d)
+    ends = lambda d: date(d.year + (d.month > 9), (d.month - 1) // 3 * 3 % 12 + 5 if d.month < 10 else 2, 15)   # the payment day of the quarter in which it was confirmed: May, August, November, February 15
     t = date.today()
-    soon, late = pays(t + timedelta(weeks=3)), pays(t + timedelta(weeks=14))
-    if (t.year, (t.month - 1) // 3) == (soon.year, (soon.month - 1) // 3):
-        return text.replace("{{payday}}", f"An order made on {long(t)} is paid by {long(late)} if the store confirms it in the typical 3 to 14 weeks. "
-                            f"One confirmed in 3 weeks could be in time for {long(soon)}, but Rakuten's blog ties that payment to orders of the quarter before.")
-    return text.replace("{{payday}}", f"An order made on {long(t)} is paid by {long(soon)}" + (
-        f" if the store confirms it in 3 weeks, and by {long(late)} if it takes 14." if soon != late else ", whether the store confirms it in 3 weeks or in 14."))
+    soon, late, early = ends(t + timedelta(weeks=3)), ends(t + timedelta(weeks=14)), pays(t + timedelta(weeks=3))
+    text2 = f"An order made on {long(t)} is paid by {long(soon)}" + (
+        f" if the store confirms it in 3 weeks, and by {long(late)} if it takes 14." if soon != late else ", whether the store confirms it in 3 weeks or in 14.")
+    if early < soon:
+        last = date(early.year, early.month - 1, 1) - timedelta(days=1)
+        text2 += f" By Rakuten's help page one confirmed in 3 weeks could be in the payment of {long(early)}; its blog counts only what is confirmed by {last:%B} {last.day} for that one."
+    return text.replace("{{payday}}", text2)
 
 
 def served(text):
@@ -2072,6 +2074,47 @@ def bf_small(store, day):
     return ("that day" + (f", up to ${x['cap']:,}" if x["cap"] else "")) if x["rest"] is not None else ""
 
 
+# Where Rakuten's own terms pay for some orders only (all 235 saved texts searched, December 23, 2026). A second reader found that our tables called every rate of
+# Rakuten's one for every order: at Blue Apron a repeat customer was sent to the site that pays nothing.
+RK_SOME = {"Blue Apron": "first order only", "HelloFresh": "once per member", "McAfee": "once per member", "NordVPN": "once per member", "AT&T": "new subscribers, once per member"}
+
+
+def rk_small(store, day):
+    """What stands small under Rakuten's rate in a table: "first order only", or "picked up in the store; shipped 2%" where its list has a line for pickup; "" where it holds for every order."""
+    x = next((o for o in extras_pickup.own() if o[0] == store), None) if day == RATE_DAY else None
+    return RK_SOME.get(store) or (f"picked up in the store; shipped {x[2]}" if x else "")
+
+
+def rate_scope(store, day, winner=""):
+    """What a site's top rate is for, where its list names it: ' Rakuten's 3% is for "Home Appliances" only; the rest of its list earns 1% to 2%.' (with the space before it), and
+    whether the other site can pay as much on the rest. "" where the top rate is the one for all other items, or no list was read that day (owner 2026-12-23, second reader)."""
+    rates = {"rakuten": RATE_HIST.get(store, {}).get(day) or "", "befrugal": bf_reading(store, day) or ""}
+    names, out, least = {"rakuten": "Rakuten", "befrugal": "BeFrugal"}, "", {}
+    for site, rate in rates.items():
+        got = item_list(site, store)
+        if not rate.startswith("Up to") or not got or got[0] != day:
+            continue
+        rows = [(r, items) for r, items in got[1] if r.endswith("%")]
+        at = next((i for i, (r, _) in enumerate(rows) if r == rate[6:]), None)
+        if at is None or at + 1 == len(rows) or any(re.match(r"(?i)all other items|default$", i) for i in rows[at][1]):
+            continue
+        below = [r for r, _ in rows[at + 1:]]
+        least[site] = _pct(below[-1])
+        picked = next((o for o in extras_pickup.own() if o[0] == store), None) if site == "rakuten" and day == RATE_DAY else None
+        if picked and picked[1] == rate[6:]:
+            out += f" Rakuten's {picked[1]} is for orders you pick up in the store; orders shipped to you earn {picked[2]}."
+            continue
+        items = rows[at][1]
+        said = [f'"{i}"' for i in items if len(i) <= 48][:2]
+        more = len(items) - len(said)
+        what = " and ".join(said) if said and not more else ", ".join(said) + f" and {more} more line{'s' if more > 1 else ''} of its list" if said else "part of its list"
+        out += f" {names[site]}'s {rate[6:]} is for {what} only; the rest of its list earns {below[0] if len(below) == 1 else f'{below[-1]} to {below[0]}'}."
+    other = {"rakuten": "befrugal", "befrugal": "rakuten"}.get(winner)
+    if other and winner in least and 0 < (_pct(rates[other]) or 0) and least[winner] <= _pct(rates[other]):
+        out += f" So on other {'orders' if store in {o[0] for o in extras_pickup.own()} else 'items'} {names[other]} can pay as much or more."
+    return out
+
+
 def bf_said(store, day):
     """For a description: "BeFrugal's showed 4% cash back" where one rate holds for every order, else "BeFrugal's standard rate was 2%"."""
     r, x = bf_reading(store, day), bf_on(store, day)
@@ -2137,7 +2180,7 @@ def bf_table_html(store, rk, day):
     more = (f"<tr><td>BeFrugal, new {esc(store)} customers</td><td>{x['own'][1]:g}%{f"; {x['own'][0]:g}% on a new member's first order{cap}" if x['own'][1] < x['own'][0] else ""}</td></tr>" if x.get("own") else
             f"<tr><td>BeFrugal, a new member's first order</td><td>{(up + format(x['first'], 'g')).capitalize()}%{cap}</td></tr>" if x.get("first") else
             f"<tr><td>BeFrugal, standard rate{f' and above ${x["cap"]:,}' if x.get('cap') else ''}</td><td>{(up + format(x['rest'], 'g')).capitalize()}%</td></tr>" if x.get("rest") is not None else "")
-    name = f"BeFrugal, new {esc(store)} customers only" if x.get("only") else "BeFrugal, every order" if x.get("first") and not x.get("own") else f"BeFrugal, repeat {esc(store)} customers" if x.get("own") else f"BeFrugal, that day{cap}" if x.get("rest") is not None else "BeFrugal"
+    name = f"BeFrugal, new {esc(store)} customers only" if x.get("only") else "BeFrugal, every order" + (" (top rate)" if x.get("upto") else "") if x.get("first") and not x.get("own") else f"BeFrugal, repeat {esc(store)} customers" if x.get("own") else f"BeFrugal, that day{cap}" if x.get("rest") is not None else "BeFrugal"
     read = (f"Rakuten's figure is the headline rate on its public page for {esc(store)}, read once that morning; BeFrugal's page and the terms behind it were read too, because its page shows "
             f"{esc(bf_shown(store, day))}, {esc(bf_who(store, day, False))}." if more else f"Each figure is the headline rate on that site's own public page for {esc(store)}, read once that morning.")
     return (f'<h2>Rakuten and BeFrugal at {esc(store)}</h2>{note}'
@@ -2321,7 +2364,8 @@ def befrugal_page():
     # only the first BF_LINK_ROWS rows carry referral links; the rest of a long table is plain text
     BF_LINK_ROWS = 0   # owner's instruction 2026-12-02: no referral links in the rows; the page's labeled buttons carry them
     go = lambda key, rate, i: go_rate(key, rate) if i < BF_LINK_ROWS else esc(rate or "")   # "None" is written out: until 2026-12-22 the 31 stores with no cash back at either site had two empty cells
-    rk_cell = lambda r, i: (go("rakuten", r[1], i) if r[3] != "befrugal" else esc(r[1])) + rate_badges(STORE_INDEX.get(r[0], ("", ""))[1], day)
+    rk_cell = lambda r, i: (go("rakuten", r[1], i) if r[3] != "befrugal" else esc(r[1])) + rate_badges(STORE_INDEX.get(r[0], ("", ""))[1], day) + (
+        f'<br><small class="cond">{esc(rk_small(r[0], day))}</small>' if rk_small(r[0], day) else "")
     small = lambda s: (lambda x: f'<br><small class="cond">{esc(x)}</small>' if x else "")(bf_small(s, day))   # what the page's own figure is for; extras_pick.js reads both parts
     bf_cell = lambda r, i: (go("befrugal", r[2], i) if r[3] != "rakuten" else esc(r[2])) + small(r[0])
     trs = "".join(f"<tr><td>{link(r[0])}</td><td>{rk_cell(r, i)}</td><td>{bf_cell(r, i)}</td><td>{label[r[3]]}</td></tr>" for i, r in enumerate(rows))
@@ -2335,15 +2379,17 @@ def befrugal_page():
           + ' Many of these are "up to" rates, which apply to some items only.')
     a2 = ((f"In BeFrugal's favor, the widest gap on {long} was at {pair(bfw[0])}." if bfw else f"No store had a higher rate on BeFrugal on {long}.")
           + (f" In Rakuten's favor, it was at {pair(rkw[0])}." if rkw else " No store had a higher rate on Rakuten.")
-          + " The gap is between the two sites' rates for every order, not between what a given item earns.")
+          + " The gap is between the two rates as read, not between what a given item earns.")
     a3 = ((f"On {long}, {_stores(len(only_bf))} showed no cash back on Rakuten and a rate on BeFrugal: {names(only_bf)}." if only_bf
            else f"On {long}, no store we read at both sites showed no cash back on Rakuten and a rate on BeFrugal.")
           + (f" The reverse, a rate on Rakuten and none on BeFrugal, was true at {_stores(len(only_rk))}." if only_rk else ""))
     fresh = extras_tools.newcomer(extras_tools._b())   # what a first order brings somebody new to both, counted over the same stores
     cond = [(r[0], r[1], bf_split(r[0], day)) for r in rows]
     cond = sorted((c for c in cond if c[2]), key=lambda c: c[0].lower())   # where BeFrugal's top rate is for the store's own new customers only
+    alone = sorted((esc(r[0]) for r in rows if (bf_on(r[0], day) or {}).get("only")), key=str.lower)
     only_new = (f"<p><strong>New customers only:</strong> at {len(cond)} of these stores BeFrugal's top rate is for people who have never ordered there. For everybody else it showed "
-                + ", ".join(f"{x[2]}{x[1]} at {esc(s)} (Rakuten {rk[0].lower() + rk[1:] if rk != 'None' else 'none'})" for s, rk, x in cond) + ".</p>") if len(cond) > 1 else ""
+                + ", ".join(f"{x[2]}{x[1]} at {esc(s)} (Rakuten {'pays for a first order only, ' if RK_SOME.get(s) == 'first order only' else ''}{rk[0].lower() + rk[1:] if rk != 'None' else 'none'})" for s, rk, x in cond) + "."
+                + (f" At {' and '.join(alone) if len(alone) < 3 else ', '.join(alone[:-1]) + ' and ' + alone[-1]} it lists a rate for new customers only and none for anyone else." if alone else "") + "</p>") if len(cond) > 1 else ""
     faq = [("Does Rakuten or BeFrugal pay more cash back today?", a1),
            *([("New to both: does a first order bring more at Rakuten or at BeFrugal?", fresh["a"])] if fresh else []),
            ("Where is the gap between Rakuten and BeFrugal widest today?", a2),
@@ -2354,7 +2400,7 @@ def befrugal_page():
 {mini_cta(["rakuten", "befrugal"])}
 <p>This page is information, not financial advice. It sets two rates side by side and says nothing about which site tracks purchases more reliably or pays sooner. A rate can change within a day, and the rate each site shows when you activate is the one that counts.</p>
 <h2>Every store read at both sites on {long}</h2>
-<p>Sorted by the gap between the two rates, widest first. BeFrugal's column has the rate that every order earns, which is how Rakuten's works; the small line under it says when BeFrugal's page shows a rate for some orders only: a new member's first, a new customer's, or one day's. "Up to" means the top rate applies to some items or categories only; most earn less. "None" means the store's page on that site showed no cash back. "Not compared" means a site showed a dollar amount, which is not ranked against a percentage.</p>
+<p>Sorted by the gap between the two rates, widest first. BeFrugal's column has the rate that later orders earn too, not only a new member's first. Rakuten's rate holds for first and later orders alike at most stores. The small line under a rate names the exceptions: a first order only, once per member, new customers, or one day. "Up to" means the top rate applies to some items or categories only; most earn less. "None" means the store's page on that site showed no cash back. "Not compared" means a site showed a dollar amount, which is not ranked against a percentage.</p>
 <p class="fine tablenote">The rates in this table are plain text, not links. A rate can carry conditions, such as new customers only or certain plans or items; each site's store page states them, so read it before you buy.</p>
 <div class="tablewrap"><table class="twosites"><thead><tr><th>Store</th><th>Rakuten on {nice}</th><th>BeFrugal on {nice}</th><th>Higher rate</th></tr></thead><tbody>{trs}</tbody></table></div>
 {only_new}

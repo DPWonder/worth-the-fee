@@ -1,13 +1,13 @@
 ---
 title: How long does Rakuten take to show pending cash back after a purchase?
 slug: rakuten-how-long-until-purchase-shows-up
-description: Rakuten says a new order typically shows as pending in 24 to 48 hours. Travel can wait until after the trip. You have 90 days to report a miss.
+description: Rakuten says a new order typically shows as pending in 24 to 48 hours, travel often after the trip. You have 90 days to report a miss, only 30 at Best Buy.
 topic: rakuten
 cta: rakuten
 checked: 2026-11-30
 ---
 
-Rakuten says a new order is typically "processing" for 24 to 48 hours and then shows as pending cash back in your account. Travel bookings can take until after the trip, and Rakuten's terms give you 90 days from the purchase to report cash back that never appeared.
+Rakuten says a new order is typically "processing" for 24 to 48 hours and then shows as pending cash back in your account. Travel bookings can take until after the trip, and Rakuten's terms give you 90 days from the purchase to report cash back that never appeared; some stores give less, Best Buy only 30.
 
 This page is information, not financial advice.
 
@@ -81,7 +81,7 @@ Typically 24 to 48 hours, Rakuten says. Another of its pages says a few hours to
 Outside Expedia, Rakuten says travel may not show as pending until the trip is complete.
 
 **What is the deadline to report missing cash back?**
-Rakuten's terms say within 90 days of the transaction.
+Within 90 days of the transaction by Rakuten's terms, sooner at some stores: 30 days at Best Buy, 45 at Lenovo, 60 at Nike and Lowe's.
 
 ## Sources
 

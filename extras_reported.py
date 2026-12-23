@@ -289,9 +289,12 @@ def _t_table(b, r):
         return (f"| Store | Rakuten, {_md(day)} | Rakuten, {_md(new)} |\n|---|---|---|\n"
                 + "\n".join(f"| {name(s)} | {say(then.get(s))} | {say(now.get(s))} |" for s in order))
     rk = then if new == day else now
+    def cond(s):   # a rate for that day or for new customers only does not stand there bare (owner 2026-12-23, second reader)
+        x = b.bf_on(s, new) or {}
+        return f" ({b.bf_small(s, new)}; then {x['rest']:g}%)" if x.get("rest") is not None else " (new customers only)" if x.get("only") else ""
     order = sorted(r["names"], key=lambda s: ((pct(rk.get(s)) if rk.get(s) else 999) if new < day else -pct(rk.get(s)), s.lower()))
     return (f"| Store | Rakuten, {_md(new)}{', ' + at if new == day and at else ''} | BeFrugal, {_md(new)} |\n|---|---|---|\n"
-            + "\n".join(f"| {name(s)} | {say(rk.get(s))} | {say(b.bf_reading(s, new))} |" for s in order))
+            + "\n".join(f"| {name(s)} | {say(rk.get(s))} | {say(b.bf_reading(s, new))}{cond(s)} |" for s in order))
 
 
 def _t_befrugal(b, r):
@@ -303,7 +306,7 @@ def _t_befrugal(b, r):
         rk.update(later(day)[0])
     want = b._pct(r["rate"]) or 10.0
     flat = lambda x: b._pct(x) if x and not x.startswith("Up to") and b._pct(x) else None      # a headline "up to" says nothing about one item
-    bf = {s: flat(b.bf_reading(s, new)) for s in r["names"]}
+    bf = {s: flat(b.bf_reading(s, new)) for s in r["names"] if not (b.bf_on(s, new) or {}).get("only") and (b.bf_on(s, new) or {}).get("rest") is None}   # "on every order"
     if new < day:
         hit = sorted(((v, s) for s, v in bf.items() if v and v >= want), reverse=True)
         return (f"BeFrugal, another cash back site, already paid {_list(f'{v:g}% at {s}' for v, s in hit)} on {_long(new)}, on every order: "

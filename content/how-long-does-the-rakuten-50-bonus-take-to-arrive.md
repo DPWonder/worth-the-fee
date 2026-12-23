@@ -29,7 +29,7 @@ A gift card can come sooner. Rakuten's help page, read December 23, 2026, says a
 
 ## Worked out from those ranges
 
-{{payday}} Over a whole year, 3 to 14 weeks and four dates make anything from about 3 weeks to a little over 6 months between checkout and payment: shortest when the store confirms just before a payment date, longest when it confirms just after one. The schedule is laid out on [when Rakuten pays](/rakuten-when-do-you-get-paid/).
+{{payday}} Over a whole year, 3 to 14 weeks and four dates make anything from about 3 weeks to a little over 6 months between checkout and payment by the help page's rule, and from about 9 weeks to almost 8 months by the blog's: shortest when the store confirms just before a cutoff, longest when it confirms just after one. The schedule is laid out on [when Rakuten pays](/rakuten-when-do-you-get-paid/).
 
 ## What slows it down
 

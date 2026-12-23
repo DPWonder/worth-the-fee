@@ -344,11 +344,11 @@ def _pts(x):
 
 def beats_faq(b, f):
     long, lead = f["long"], f["lead"]
-    pair = lambda r: f"{r[0]} ({b._say(r[1])} on Rakuten, {b._say(r[2])} on BeFrugal)"
+    pair = lambda r: f"{r[0]} ({b._say(r[1])} on Rakuten{', first order only' if b.RK_SOME.get(r[0]) == 'first order only' else ''}, {b._say(r[2])} on BeFrugal)"
     a1 = f["s1"] + (" " + f["s2"] if f["s2"] else "") + ' Many of these are "up to" rates, which apply to some items only.'
     if lead:
         a2 = (f"On {long}, among stores where both sites showed a percentage, Rakuten's lead was largest at "
-              f"{_listing(pair(r) for r in lead[:3])}. The lead is between the two sites' rates for every order, not between what a given item earns.")
+              f"{_listing(pair(r) for r in lead[:3])}. The lead is between the two rates as read, not between what a given item earns.")
     else:
         a2 = f"On {long}, no store read on both sites showed a percentage on each with Rakuten's the higher number."
     upto = sum(1 for r in lead if r[1].startswith("Up to"))
@@ -374,10 +374,11 @@ def _beats_page(b, f):
               f"Rakuten's was the higher number, largest lead first. The lead is in percentage points: 10% against 4% is a "
               f"lead of 6 points. Stores where either site showed no cash back or a dollar amount are left out of this table."
               if lead else "No store read on both sites that morning showed a percentage on each with Rakuten's the higher number.")
+    small = lambda s: f'<br><small class="cond">{e(b.rk_small(s, day))}</small>' if b.rk_small(s, day) else ""
     table = ("" if not lead else
              f'<div class="tablewrap"><table><thead><tr><th>Store</th><th>Rakuten, {nice}</th><th>BeFrugal, {nice}</th>'
              f'<th>Rakuten higher by</th></tr></thead><tbody>'
-             + "".join(f"<tr><td>{_name(b, r[0])}</td><td>{e(r[1])}</td><td>{e(r[2])}</td><td>{e(_pts(r[4]))}</td></tr>" for r in lead)
+             + "".join(f"<tr><td>{_name(b, r[0])}</td><td>{e(r[1])}{small(r[0])}</td><td>{e(r[2])}</td><td>{e(_pts(r[4]))}</td></tr>" for r in lead)
              + "</tbody></table></div>")
     cos_built = COS_FULL in getattr(getattr(b, "extras_cos", None), "PATHS", [])
     # owner 2026-12-14: once the Capital One Shopping reader is off that page holds its last readings, and the link says so

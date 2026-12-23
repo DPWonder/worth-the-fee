@@ -24,10 +24,10 @@ The names in the table are BeFrugal's own. Its terms on the same page can leave 
 | Site | Rate on Dec 23 | Rate on Dec 22 |
 |---|---|---|
 | BeFrugal, the figure on its page | Up to 18% | Up to 18% |
-| BeFrugal, every order | Up to 12% | Up to 12% |
+| BeFrugal, every order (top rate) | Up to 12% | Up to 12% |
 | Rakuten | None | None |
 
-BeFrugal's rate for every order was the higher of the two that morning, by 12 percentage points, because Rakuten showed no cash back. A gap between two top rates is not the gap on a given item.
+BeFrugal's top rate was the higher of the two that morning, by 12 percentage points, because Rakuten showed no cash back. BeFrugal's 12% is for "Flash Deals" and "Extra Savings Deals" only; the rest of its list earns 0% to 3%.
 
 ## Every BeFrugal reading on file for Walmart
 
@@ -66,7 +66,7 @@ How BeFrugal's sign-up bonus works: https://itsworththefee.com/befrugal-sign-up-
 On December 23, 2026, BeFrugal's Walmart page showed a headline rate of up to 18%; Rakuten's showed no cash back the same morning. BeFrugal's figure is for a new member's first order (at most $6 extra), then up to 12%. An "up to" rate is a ceiling: it applies to some items or categories only, and most earn less. A rate can change within a day, so the rate BeFrugal shows when you activate is the one that counts.
 
 **Does BeFrugal or Rakuten show more cash back at Walmart today?**
-On December 23, 2026, BeFrugal's Walmart page showed up to 18% and Rakuten's showed no cash back. BeFrugal's rate for every order was the higher of the two that morning, by 12 percentage points, because Rakuten showed no cash back. A gap between two top rates is not the gap on a given item.
+On December 23, 2026, BeFrugal's Walmart page showed up to 18% and Rakuten's showed no cash back. BeFrugal's top rate was the higher of the two that morning, by 12 percentage points, because Rakuten showed no cash back. BeFrugal's 12% is for "Flash Deals" and "Extra Savings Deals" only; the rest of its list earns 0% to 3%.
 
 **Has BeFrugal's rate at Walmart changed since the reading before?**
 BeFrugal's headline rate at Walmart was up to 18% on December 22, 2026 and up to 18% on December 23, 2026. It did not change between those two readings. 23 daily readings are on file for this store.

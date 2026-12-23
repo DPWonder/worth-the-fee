@@ -22,10 +22,10 @@ The names in the table are BeFrugal's own. Its terms on the same page can leave 
 | Site | Rate on Dec 23 | Rate on Dec 22 |
 |---|---|---|
 | BeFrugal, the figure on its page | Up to 7% | Up to 7% |
-| BeFrugal, every order | Up to 2% | Up to 2% |
+| BeFrugal, every order (top rate) | Up to 2% | Up to 2% |
 | Rakuten | 1% | 1% |
 
-BeFrugal's rate for every order was the higher of the two that morning, by 1 percentage point. A gap between two top rates is not the gap on a given item.
+BeFrugal's top rate was the higher of the two that morning, by 1 percentage point. BeFrugal's 2% is for "Decor", "Lawn & Garden" and 2 more lines of its list only; the rest of its list earns 1%. So on other items Rakuten can pay as much or more.
 
 ## Every BeFrugal reading on file for Lowe's
 
@@ -64,7 +64,7 @@ How BeFrugal's sign-up bonus works: https://itsworththefee.com/befrugal-sign-up-
 On December 23, 2026, BeFrugal's Lowe's page showed a headline rate of up to 7%; Rakuten's showed 1% the same morning. BeFrugal's figure is for a new member's first order (at most $6 extra), then up to 2%. An "up to" rate is a ceiling: it applies to some items or categories only, and most earn less. A rate can change within a day, so the rate BeFrugal shows when you activate is the one that counts.
 
 **Does BeFrugal or Rakuten show more cash back at Lowe's today?**
-On December 23, 2026, BeFrugal's Lowe's page showed up to 7% and Rakuten's showed 1%. BeFrugal's rate for every order was the higher of the two that morning, by 1 percentage point. A gap between two top rates is not the gap on a given item.
+On December 23, 2026, BeFrugal's Lowe's page showed up to 7% and Rakuten's showed 1%. BeFrugal's top rate was the higher of the two that morning, by 1 percentage point. BeFrugal's 2% is for "Decor", "Lawn & Garden" and 2 more lines of its list only; the rest of its list earns 1%. So on other items Rakuten can pay as much or more.
 
 **Has BeFrugal's rate at Lowe's changed since the reading before?**
 BeFrugal's headline rate at Lowe's was up to 7% on December 22, 2026 and up to 7% on December 23, 2026. It did not change between those two readings. 23 daily readings are on file for this store.
