@@ -67,7 +67,7 @@ All read on December 1, 2026.
 - **Free gift card promotions.** If an order comes with a free Target gift card, the amount that earns is reduced by the value of that card.
 - **Resale.** Orders Target judges to be for reselling do not earn.
 - **US site only.** Orders placed through Target sites for other countries void the cash back.
-- **Pickup.** Drive Up orders are excluded. The terms do not mention in-store Order Pickup, so that is not confirmed.
+- **Pickup.** Drive Up orders are excluded, and the terms pay only on orders "completed and shipped" through Target's US site. Order Pickup is not named, so do not count on it: have the order shipped.
 - **App.** The terms do not mention the Target app. Rakuten's general rule is that a purchase only earns if it starts from a Rakuten link, in the Rakuten app or with the extension.
 - **Target Circle earnings.** These appear on the excluded list. Whether that means the part of an order paid with them is not confirmed. Paying with the store's own card is a separate question; see [Rakuten and the Target Circle Card](/rakuten-target-circle-card-stack/).
 - **Shipping.** The page says Target ships free on orders of $35 or more.
@@ -103,7 +103,7 @@ The listing says cash back is added to the Rakuten account the same day. Online 
 No. Every morning reading from November 24 to December 1, 2026, was 1%.
 
 **Do Drive Up orders count?**
-No. Rakuten's terms for Target exclude Drive Up orders. In-store Order Pickup is not mentioned.
+No. Rakuten's terms for Target exclude Drive Up orders. They pay only on orders "completed and shipped" through Target's US site, so do not count on Order Pickup either.
 
 ## Not a Rakuten member yet
 

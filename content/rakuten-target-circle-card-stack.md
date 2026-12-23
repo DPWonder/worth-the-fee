@@ -22,7 +22,7 @@ This page is information, not financial advice. Rates change daily. Which catego
 | Buying gift cards | Earns nothing | Rakuten's Target terms |
 | Paying with a Target gift card | Not confirmed | Terms are silent |
 | Drive Up | Earns nothing | Rakuten's Target terms |
-| Order Pickup inside the store | Not confirmed | Terms are silent |
+| Order Pickup inside the store | Do not count on it | Rakuten's Target terms pay only on orders "completed and shipped" |
 
 ## The Circle Card 5%
 
@@ -59,7 +59,7 @@ More in [gift cards and Rakuten](/rakuten-gift-cards-cash-back/).
 
 ## Pickup, Drive Up and the app
 
-Drive Up items and orders are excluded. Order Pickup at the counter is not mentioned. The Target app is not mentioned either; Rakuten's general rule is that an order earns only if it starts from a Rakuten link, its app or its extension. See [app or browser extension](/rakuten-app-vs-browser-extension/).
+Drive Up items and orders are excluded. Order Pickup at the counter is not named, but the terms pay only on orders "completed and shipped" through Target's US site, so do not count on it. The Target app is not mentioned either; Rakuten's general rule is that an order earns only if it starts from a Rakuten link, its app or its extension. See [app or browser extension](/rakuten-app-vs-browser-extension/).
 
 ## What it comes to
 

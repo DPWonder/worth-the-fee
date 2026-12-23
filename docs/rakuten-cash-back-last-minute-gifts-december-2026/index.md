@@ -28,7 +28,7 @@ Yes, at stores that show cash back and whose terms do not rule it out. Rakuten h
 - **[Macy's](/rakuten-macys-cash-back-how-it-works/)** pays 1.5% on electronics, furniture and mattresses, and nothing on gift cards, sunglasses, Finish Line shoes and brands such as Apple, Pandora, Hugo Boss and Birkenstock.
 - **[Best Buy](/rakuten-best-buy-cash-back-how-it-works/)** pays 1% on most categories, and nothing on Apple products, consoles and gift cards.
 - **[Kohl's](/rakuten-kohls-cash-back-how-it-works/)** pays nothing on gift cards, Crocs, Apple and Google products, video games, or orders paid with Apple Pay.
-- **[Target](/rakuten-target-cash-back-how-it-works/)** pays nothing on Drive Up orders. Its terms do not mention Order Pickup.
+- **[Target](/rakuten-target-cash-back-how-it-works/)** is different: its terms pay only on orders "completed and shipped", and nothing on Drive Up. Do not count on a pickup order there.
 
 On December 24 Best Buy takes pickup orders until 5 p.m. local time. The times at Ulta, Macy's and Kohl's were not read here; their checkout gives the pickup time before you pay. More times: [order-by dates by store](/christmas-order-by-dates-2026-by-store/).
 
