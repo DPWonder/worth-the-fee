@@ -4,7 +4,7 @@ Source: https://itsworththefee.com/rakuten-casper-cash-back-how-it-works/
 Rates read: 2026-12-23
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On December 23, 2026, Rakuten's page for Casper showed 2% cash back. Rakuten's terms on that page, read December 8, 2026, say the Glow Light earns nothing, and cash back on a mattress posts after the 100-night trial ends. That is the lowest of our 22 daily readings since Dec 2; the highest was 4%, last seen Dec 4. BeFrugal's page for Casper showed up to 11% cash back the same morning.
+On December 23, 2026, Rakuten's page for Casper showed 2% cash back. Rakuten's terms on that page, read December 8, 2026, say the Glow Light earns nothing, and cash back on a mattress posts after the 100-night trial ends. That is the lowest of our 22 daily readings since Dec 2; the highest was 4%, last seen Dec 4. BeFrugal's page for Casper showed up to 20% cash back the same morning.
 
 ## Every reading of Casper
 
@@ -47,7 +47,7 @@ Read 2026-12-08.
 ## Quick answers
 
 **What is the Rakuten cash back rate at Casper today?**
-On December 23, 2026, Rakuten's page for Casper showed 2% cash back. Rakuten's terms on that page, read December 8, 2026, say the Glow Light earns nothing, and cash back on a mattress posts after the 100-night trial ends. That is the lowest of our 22 daily readings since Dec 2; the highest was 4%, last seen Dec 4. BeFrugal's page for Casper showed up to 11% cash back the same morning.
+On December 23, 2026, Rakuten's page for Casper showed 2% cash back. Rakuten's terms on that page, read December 8, 2026, say the Glow Light earns nothing, and cash back on a mattress posts after the 100-night trial ends. That is the lowest of our 22 daily readings since Dec 2; the highest was 4%, last seen Dec 4. BeFrugal's page for Casper showed up to 20% cash back the same morning.
 
 **What is the highest Rakuten rate Casper has shown?**
 The highest of our 22 daily readings since December 2, 2026 is 4% cash back, last seen December 4, 2026. The lowest is 2% cash back, last seen December 23, 2026.

@@ -5,7 +5,7 @@ Rate read from Rakuten: 2026-12-23
 Facts checked: 2026-12-14
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On December 23, 2026, Rakuten's page for Old Navy showed 2% cash back (2 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the lowest of our 30 daily readings since Nov 24). BeFrugal's page for Old Navy showed 2.4% cash back the same morning.
+On December 23, 2026, Rakuten's page for Old Navy showed 2% cash back (2 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the lowest of our 30 daily readings since Nov 24). BeFrugal's page for Old Navy showed 9% cash back the same morning.
 
 Yes. On Monday, December 14, 2026, Rakuten's Old Navy page showed 2% cash back, the same as on every morning since December 1, after 12% from November 26 to 29 and 15% on Cyber Monday. On November 22, 2026, it showed 2%, with no raised rate. Gift cards, e-gift cards, Joseph Altuzarra items and the part of an order paid for with reward points are excluded.
 

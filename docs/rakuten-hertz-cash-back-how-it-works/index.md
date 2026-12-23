@@ -5,7 +5,7 @@ Rate read from Rakuten: 2026-12-23
 Facts checked: 2026-12-14
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On December 23, 2026, Rakuten's page for Hertz showed no cash back (the same on all 30 days we read it since Nov 24). BeFrugal's page for Hertz showed 3% cash back the same morning.
+On December 23, 2026, Rakuten's page for Hertz showed no cash back (the same on all 30 days we read it since Nov 24). BeFrugal's page for Hertz showed 10% cash back the same morning.
 
 No, not as of Monday, December 14, 2026, the same as on every morning this site has read it since November 24. On November 28, 2026, Rakuten's Hertz page was labeled "No Cash Back", and the two Hertz deals Rakuten listed carried the same label. A Hertz rental booked from Rakuten earns $0; what does work is cash back at other rental companies and travel sites, and Hertz's own free points program.
 

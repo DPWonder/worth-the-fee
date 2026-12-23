@@ -4,7 +4,7 @@ Source: https://itsworththefee.com/rakuten-hydro-flask-cash-back-how-it-works/
 Rates read: 2026-12-23
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On December 23, 2026, Rakuten's page for Hydro Flask showed 3% cash back. Rakuten's terms on that page, read December 5, 2026, say a coupon or promo code not listed on Rakuten may void the cash back. That is the lowest of our 22 daily readings since Dec 2; the highest was 10%, last seen Dec 14. BeFrugal's page for Hydro Flask showed 2% cash back the same morning.
+On December 23, 2026, Rakuten's page for Hydro Flask showed 3% cash back. Rakuten's terms on that page, read December 5, 2026, say a coupon or promo code not listed on Rakuten may void the cash back. That is the lowest of our 22 daily readings since Dec 2; the highest was 10%, last seen Dec 14. BeFrugal's page for Hydro Flask showed 7% cash back the same morning.
 
 For December 26, 2026, Upgraded Points lists Hydro Flask among 14 stores at 10% cash back on Rakuten; this site looked on December 22 and found no page of Rakuten's own about it.
 
@@ -49,7 +49,7 @@ Read 2026-12-05.
 ## Quick answers
 
 **What is the Rakuten cash back rate at Hydro Flask today?**
-On December 23, 2026, Rakuten's page for Hydro Flask showed 3% cash back. Rakuten's terms on that page, read December 5, 2026, say a coupon or promo code not listed on Rakuten may void the cash back. That is the lowest of our 22 daily readings since Dec 2; the highest was 10%, last seen Dec 14. BeFrugal's page for Hydro Flask showed 2% cash back the same morning.
+On December 23, 2026, Rakuten's page for Hydro Flask showed 3% cash back. Rakuten's terms on that page, read December 5, 2026, say a coupon or promo code not listed on Rakuten may void the cash back. That is the lowest of our 22 daily readings since Dec 2; the highest was 10%, last seen Dec 14. BeFrugal's page for Hydro Flask showed 7% cash back the same morning.
 
 **What is the highest Rakuten rate Hydro Flask has shown?**
 The highest of our 22 daily readings since December 2, 2026 is 10% cash back, last seen December 14, 2026. The lowest is 3% cash back, last seen December 23, 2026.

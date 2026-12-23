@@ -35,6 +35,7 @@ _LIMIT = re.compile(r"\b(must|only|please|have to|need to)\b.*\b(within|no(t)? l
                     rf"\b(over|older than|more than)\b.*{_NO}|{_NO}.*\b(over|older than|more than)\b", re.I)   # a last day, never a waiting time
 _WAIT = re.compile(r"\ballow|\bwait|\btakes?\b|\bbefore\b|\bafter\b|\bprocess|(can ?not|not) be (reported|submitted|requested|made)|\b(post|appear|pending|answered|resolved|completed|credited)\b", re.I)
 _NOT_THE_ORDER = re.compile(r"night|trial|travel|stay|check-?out|deliver|ship|arriv|receipt|invoice|return|\btrip|flight|depart|rental|event|pick(ed|ing)?[ -]?up|install|fulfil|complet|activat", re.I)   # counted from something else
+_LATE = re.compile(r"\b(not|n't)\s+(appear|post|track|show|be (added|credited|visible))\b.{0,80}\b(until|for)\b", re.I)   # "may not appear until up to 10 days after the purchase": it shows late, no last day
 _NO_NUMBER = re.compile(r"\bby the (end|last day)\b|\bsame (calendar )?month\b|\bwithin (a|an|the)\b", re.I)   # a time without a number: a person looks
 
 
@@ -46,6 +47,8 @@ def window(text):
         s = re.sub(r"<[^>]+>|\s+", " ", s or "").strip()
         s = re.sub(r"\s+", " ", s)
         times = _TIME.findall(s)
+        if _LATE.search(s) and not _CLAIM.search(s):
+            continue
         if not times or not _CLAIM.search(s):
             maybe += [s] if (times and _MAYBE.search(s)) or (_CLAIM.search(s) and _NO_NUMBER.search(s)) else []
             continue

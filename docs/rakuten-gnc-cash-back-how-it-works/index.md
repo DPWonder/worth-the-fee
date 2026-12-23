@@ -4,7 +4,7 @@ Source: https://itsworththefee.com/rakuten-gnc-cash-back-how-it-works/
 Rates read: 2026-12-23
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On December 23, 2026, Rakuten's page for GNC showed 2% cash back. That is the lowest of our 25 daily readings since Nov 29; the highest was 15%, last seen Nov 30. BeFrugal's page for GNC showed 1% cash back the same morning.
+On December 23, 2026, Rakuten's page for GNC showed 2% cash back. That is the lowest of our 25 daily readings since Nov 29; the highest was 15%, last seen Nov 30. BeFrugal's page for GNC showed 6% cash back the same morning.
 
 ## Every reading of GNC
 
@@ -43,7 +43,7 @@ On December 23, 2026, Rakuten's page for GNC showed 2% cash back. That is the lo
 ## Quick answers
 
 **What is the Rakuten cash back rate at GNC today?**
-On December 23, 2026, Rakuten's page for GNC showed 2% cash back. That is the lowest of our 25 daily readings since Nov 29; the highest was 15%, last seen Nov 30. BeFrugal's page for GNC showed 1% cash back the same morning.
+On December 23, 2026, Rakuten's page for GNC showed 2% cash back. That is the lowest of our 25 daily readings since Nov 29; the highest was 15%, last seen Nov 30. BeFrugal's page for GNC showed 6% cash back the same morning.
 
 **What is the highest Rakuten rate GNC has shown?**
 The highest of our 25 daily readings since November 29, 2026 is 15% cash back, last seen November 30, 2026. The lowest is 2% cash back, last seen December 23, 2026.

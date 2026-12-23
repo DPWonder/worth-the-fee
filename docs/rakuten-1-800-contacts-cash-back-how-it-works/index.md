@@ -4,7 +4,7 @@ Source: https://itsworththefee.com/rakuten-1-800-contacts-cash-back-how-it-works
 Rates read: 2026-12-23
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On December 23, 2026, Rakuten's page for 1-800 Contacts showed 4% cash back. Rakuten's terms on that page, read December 23, 2026, say glasses, eye exams, price-matched orders and the part covered by insurance earn nothing. It showed the same headline rate on all 25 days we read it since Nov 29. BeFrugal's page for 1-800 Contacts showed up to 4% cash back the same morning.
+On December 23, 2026, Rakuten's page for 1-800 Contacts showed 4% cash back. Rakuten's terms on that page, read December 23, 2026, say glasses, eye exams, price-matched orders and the part covered by insurance earn nothing. It showed the same headline rate on all 25 days we read it since Nov 29. BeFrugal's page for 1-800 Contacts showed up to 11% cash back the same morning.
 
 ## Every reading of 1-800 Contacts
 
@@ -53,7 +53,7 @@ Read 2026-12-23.
 ## Quick answers
 
 **What is the Rakuten cash back rate at 1-800 Contacts today?**
-On December 23, 2026, Rakuten's page for 1-800 Contacts showed 4% cash back. Rakuten's terms on that page, read December 23, 2026, say glasses, eye exams, price-matched orders and the part covered by insurance earn nothing. It showed the same headline rate on all 25 days we read it since Nov 29. BeFrugal's page for 1-800 Contacts showed up to 4% cash back the same morning.
+On December 23, 2026, Rakuten's page for 1-800 Contacts showed 4% cash back. Rakuten's terms on that page, read December 23, 2026, say glasses, eye exams, price-matched orders and the part covered by insurance earn nothing. It showed the same headline rate on all 25 days we read it since Nov 29. BeFrugal's page for 1-800 Contacts showed up to 11% cash back the same morning.
 
 **What is the highest Rakuten rate 1-800 Contacts has shown?**
 Every one of our 25 daily readings since November 29, 2026 showed 4% cash back, so there is no higher or lower reading to compare.

@@ -4,7 +4,7 @@ Source: https://itsworththefee.com/rakuten-timberland-cash-back-how-it-works/
 Rates read: 2026-12-23
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On December 23, 2026, Rakuten's page for Timberland showed 2% cash back. Rakuten's terms on that page, read December 4, 2026, say gift cards and anything paid for with a gift card earn nothing. That is the lowest of our 25 daily readings since Nov 29; the highest was 15%, last seen Nov 30. BeFrugal's page for Timberland showed 1% cash back the same morning.
+On December 23, 2026, Rakuten's page for Timberland showed 2% cash back. Rakuten's terms on that page, read December 4, 2026, say gift cards and anything paid for with a gift card earn nothing. That is the lowest of our 25 daily readings since Nov 29; the highest was 15%, last seen Nov 30. BeFrugal's page for Timberland showed 6% cash back the same morning.
 
 ## Every reading of Timberland
 
@@ -51,7 +51,7 @@ Read 2026-12-04.
 ## Quick answers
 
 **What is the Rakuten cash back rate at Timberland today?**
-On December 23, 2026, Rakuten's page for Timberland showed 2% cash back. Rakuten's terms on that page, read December 4, 2026, say gift cards and anything paid for with a gift card earn nothing. That is the lowest of our 25 daily readings since Nov 29; the highest was 15%, last seen Nov 30. BeFrugal's page for Timberland showed 1% cash back the same morning.
+On December 23, 2026, Rakuten's page for Timberland showed 2% cash back. Rakuten's terms on that page, read December 4, 2026, say gift cards and anything paid for with a gift card earn nothing. That is the lowest of our 25 daily readings since Nov 29; the highest was 15%, last seen Nov 30. BeFrugal's page for Timberland showed 6% cash back the same morning.
 
 **What is the highest Rakuten rate Timberland has shown?**
 The highest of our 25 daily readings since November 29, 2026 is 15% cash back, last seen November 30, 2026. The lowest is 2% cash back, last seen December 23, 2026.

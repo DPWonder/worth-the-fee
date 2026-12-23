@@ -5,7 +5,7 @@ Rate read from Rakuten: 2026-12-23
 Facts checked: 2026-12-15
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On December 23, 2026, Rakuten's page for Kate Spade showed 2% cash back (2 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the lowest of our 25 daily readings since Nov 29). BeFrugal's page for Kate Spade showed 15% cash back the same morning.
+On December 23, 2026, Rakuten's page for Kate Spade showed 2% cash back (2 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the lowest of our 25 daily readings since Nov 29). BeFrugal's page for Kate Spade showed 20% cash back the same morning.
 
 Yes. On Tuesday, December 15, 2026, Rakuten's Kate Spade page showed 2% cash back, down from 15% on December 14. On Monday, December 14, it showed 15% cash back, the same since December 13, after 10% on December 8 to 12 and 15% on December 6 and 7. On November 30, 2026 (Cyber Monday), it showed 20% with the label "was 2%". The rule that matters most: by the page's terms, an order with 3 or more items earns no cash back at all.
 

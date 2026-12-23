@@ -1,55 +1,43 @@
 ---
-title: Dyson Airwrap Rakuten cash back: Dyson 6%, Ulta 2%, Sephora 2% on December 5, and up to 20% on Cyber Monday
+title: Dyson Airwrap cash back at Rakuten: which store pays the most today
 slug: rakuten-dyson-airwrap-cash-back-which-store
-description: Read December 5, 2026: on Rakuten Dyson paid 6%, Ulta and Sephora 2%. On Cyber Monday Dyson paid 20% and Ulta 15%. The daily readings and the terms.
+description: Read {{rates_read}} on Rakuten: Dyson's own site {{rate:Dyson}}, Ulta {{rate:Ulta}}, Sephora {{rate:Sephora}}. The sums on a $500 purchase and what each store leaves out.
 topic: rakuten
 cta: rakuten
-checked: 2026-12-05
+checked: 2026-12-23
 ---
 
-On the morning of December 5, 2026, Rakuten paid 6% at Dyson's own site, 2% at Ulta and 2% at Sephora. The day before, Dyson read 1%. On Cyber Monday (November 30), the same pages read 20% at Dyson, 15% at Ulta and 8% at Sephora. Ulta's Rakuten page lists Dyson among its beauty-tool brands, including the Airwrap.
+On {{rates_read}}, Rakuten's pages showed {{rate:Dyson}} cash back at Dyson's own site, {{rate:Ulta}} at Ulta and {{rate:Sephora}} at Sephora. The order changes often: on Cyber Monday, November 30, 2026, it was 20% at Dyson, 15% at Ulta and 8% at Sephora. The table below is filled in again every morning.
 
-This page is information, not financial advice. Rates change daily, so the rate on the store's Rakuten page when you start the trip is the one that counts. Today's readings for every tracked store are on [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
+{{earnrows:500|Dyson's own site=Dyson|Best Buy, Dyson health and personal care=Best Buy/Dyson Health, Wellness & Personal Care|Best Buy, Dyson appliances=Best Buy/Dyson Appliances|Ulta, picked up in the store=Ulta/In Store Pick-Up|Ulta, all other orders=Ulta/All Other Non-Excluded Items|Sephora=Sephora}}
 
-## The readings
+A line that is missing had no rate of its own this morning. Rakuten's list for Best Buy does not say which of its two Dyson lines a hair tool falls under, so plan with the lower one. Ulta's page at Rakuten named Dyson and the Airwrap among its beauty tools when it was read on December 5.
 
-This site reads the headline rate in each store's Rakuten page title once a morning, signed out.
+BeFrugal, another cash back site, showed {{bfrate:Dyson}} at Dyson, {{bfrate:Ulta}} at Ulta and {{bfrate:Sephora}} at Sephora in its newest reading. An order can earn on one cash back site only; [which site pays most at Dyson](/which-cash-back-site-pays-most-at-dyson/) sets them side by side.
 
-| Date read | Dyson | Ulta | Sephora |
-|---|---|---|---|
-| Sat, November 28 | 12% | 12% | 6% |
-| Sun, November 29 | 12% | 12% | 6% |
-| Mon, November 30 (Cyber Monday) | 20% | 15% | 8% |
-| Tue, December 1 | 10% | 10% | 2% |
-| Wed, December 2 | 1% | 2% | 2% |
-| Thu, December 3 | 1% | 2% | 2% |
-| Fri, December 4 | 1% | 2% | 2% |
-| Sat, December 5 | 6% | 2% | 2% |
+This page is information, not financial advice. The rate on the store's Rakuten page when you start the trip is the one that counts. Cash back is paid on the price after discounts, before tax and shipping.
 
-All three fell back after Cyber Monday; Dyson rose again to 6% on December 5. The store's terms and every reading are on [Rakuten at Dyson](/rakuten-dyson-cash-back-how-it-works/). When a store's rate rises again, it shows on [Rakuten rate changes today](/rakuten-cash-back-rate-changes-today/).
+## How the rates moved
 
-## What that is in dollars
+This site reads the headline rate on each store's Rakuten page every morning, signed out. How far each has moved since it began:
 
-Cash back is paid on the price after discounts, before tax and shipping. The prices are examples; these are sums, not a promise.
+{{rkmoves:Dyson|Ulta|Sephora}}
 
-| Price paid | At 6% (Dyson, Dec 5) | At 2% (Ulta or Sephora, Dec 5) | At 15% (Ulta, Nov 30) | At 20% (Dyson, Nov 30) |
-|---|---|---|---|---|
-| $499.99 | $30.00 | $10.00 | $75.00 | $100.00 |
-| $599.99 | $36.00 | $12.00 | $90.00 | $120.00 |
+At Dyson 1% is the plain rate, and the raised ones ended overnight, from 10% on December 1 to 1% on December 2 and from 15% on December 21 to 1% on December 22. All its readings are on [Rakuten at Dyson](/rakuten-dyson-cash-back-how-it-works/). When a store's rate rises, it shows on [Rakuten rate changes today](/rakuten-cash-back-rate-changes-today/).
 
 ## The terms
 
 | | Dyson | Ulta | Sephora |
 |---|---|---|---|
-| Excluded | refurbished items, spare and replacement parts, accessories, gift cards; HushJet Mini, The Robot and Chitosan products (read {{terms:Dyson}}) | gift cards, including e-gift cards | orders at Sephora locations inside JCPenney and Kohl's |
-| Other limits | more than 10 of the same product earns nothing; US site only; a code not listed on Rakuten voids the cash back | | |
+| Excluded | refurbished items, spare and replacement parts, accessories, gift cards; HushJet Mini, The Robot and Chitosan products (read {{terms:Dyson}}) | Marketplace items; Dior; gift cards (read {{terms:Ulta}}) | gift cards; auto-ship orders; Sephora's Canada, Hong Kong and Singapore sites (read {{terms:Sephora}}) |
+| Other limits | more than 10 of the same product earns nothing; US site only; a code not listed on Rakuten voids the cash back | the part paid with Ulta rewards earns nothing; a code not listed on Rakuten may void the cash back | the part paid with rewards earns nothing; a code not listed on Rakuten may void the cash back |
 
 Dyson's own exclusions cover accessories and spare parts, so a replacement attachment bought from Dyson earns nothing even when the rate is high.
 
 ## Who should skip it
 
 - You want a refurbished Airwrap from Dyson. Refurbished items earn nothing there.
-- You are paying with a gift card at Ulta or buying a gift card. Gift cards are excluded.
+- You are buying a gift card, or paying mostly with the store's rewards points. Neither earns at Ulta or Sephora.
 - You need the money soon. Cash back is paid quarterly; see [when Rakuten pays](/rakuten-when-do-you-get-paid/).
 
 More on each store: [Rakuten at Dyson](/rakuten-dyson-cash-back-how-it-works/), [at Ulta](/rakuten-ulta-cash-back-how-it-works/), [at Sephora](/rakuten-sephora-cash-back-how-it-works/). Other gifts: [AirPods, iPad and Apple gifts](/rakuten-cash-back-on-airpods-ipad-apple-gifts/), [PS5, Switch and Xbox](/rakuten-cash-back-on-ps5-switch-xbox-consoles/), [Ray-Ban and Oakley Meta glasses](/rakuten-ray-ban-oakley-meta-glasses-cash-back/).
@@ -59,10 +47,10 @@ A vacuum, read {{rates_read}}: [Dyson {{rate:Dyson}}, iRobot {{rate:iRobot}}, Sh
 ## Quick answers
 
 **Does a Dyson Airwrap earn Rakuten cash back?**
-Yes, at the store's rate: on December 5, 2026, Dyson paid 6%, Ulta 2% and Sephora 2% on Rakuten.
+Yes, at the store's rate. Read {{rates_read}} on Rakuten: Dyson's own site {{rate:Dyson}}, Ulta {{rate:Ulta}}, Sephora {{rate:Sephora}}.
 
 **What was Rakuten's Dyson rate on Cyber Monday 2026?**
-20% on November 30, 2026, down to 10% on December 1, 1% from December 2 to 4, and 6% on December 5.
+20% on November 30, 2026. It fell to 10% on December 1 and to 1% on December 2.
 
 **Does a refurbished Dyson earn Rakuten cash back?**
 No. Dyson's Rakuten terms exclude refurbished items, spare parts, accessories and gift cards.

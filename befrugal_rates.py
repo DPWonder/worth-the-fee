@@ -28,6 +28,7 @@ from rates import UA
 
 ROOT = Path(__file__).parent
 HIST = ROOT / "research" / "befrugal-rates.csv"
+LOOK = ROOT / "research" / "befrugal-second-look.txt"   # the day and hour of a reading that was not believed, see main()
 GAP = 1.1  # seconds between requests
 NO_CASH_BACK = "Cash Back is currently not available for"  # the sentence BeFrugal shows on a store it pays nothing at
 
@@ -226,9 +227,26 @@ def write_day(rows, today=None):
         w.writerows(hist)
 
 
+def moved(rows, today):
+    """(stores with another rate than on the last recorded day before today, stores that can be compared)"""
+    hist = [h for h in csv.DictReader(HIST.open())] if HIST.exists() else []
+    last = max((h["date"] for h in hist if h["date"] < today), default="")
+    before = {h["store"]: h["rate"] for h in hist if h["date"] == last}
+    both = [(before[s], r) for s, r in rows if s in before]
+    return sum(a != b for a, b in both), len(both)
+
+
 def main():
-    rows = read_all()
-    write_day(rows)
+    rows, today = read_all(), datetime.date.today().isoformat()
+    # owner 2026-12-23: at about 5:20 AM BeFrugal showed 236 of 324 stores lower than the day before, most by exactly 5 points; at 6:09 AM the old rates
+    # stood there again. Our pages had told every reader the wrong rates for an hour. On an ordinary day at most 18 stores move. So when more than a fifth
+    # move at once, the first reading of the day is not recorded: the next run (the Mac at 6:13 AM, the cloud at 11:05) reads again, and what it finds counts.
+    n, of = moved(rows, today)
+    if of and n > 0.2 * of and not (LOOK.exists() and LOOK.read_text().startswith(today)):
+        LOOK.write_text(f"{today} {datetime.datetime.now():%H:%M} (the machine's own clock): {n} of {of} stores had another rate than on the last day. Not recorded; the next run reads again.\n")
+        print(f"BeFrugal: {n} of {of} stores moved at once; not recorded, the next run reads again")
+        return
+    write_day(rows, today)
     tiers.save()
     none = sum(1 for _, r in rows if r == "None")
     print(f"{len(rows)} of {len(STORES)} BeFrugal store pages read; {none} with no cash back")

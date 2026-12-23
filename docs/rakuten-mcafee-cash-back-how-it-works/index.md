@@ -4,7 +4,7 @@ Source: https://itsworththefee.com/rakuten-mcafee-cash-back-how-it-works/
 Rates read: 2026-12-23
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On December 23, 2026, Rakuten's page for McAfee showed 70% cash back. Rakuten's terms on that page, read December 2, 2026, say cash back is paid on the first enrollment only, and renewals earn nothing. In our 22 daily readings since Dec 2 it has ranged from 30% to 95% (the high last seen Dec 18). BeFrugal's page for McAfee showed up to 45% cash back the same morning.
+On December 23, 2026, Rakuten's page for McAfee showed 70% cash back. Rakuten's terms on that page, read December 2, 2026, say cash back is paid on the first enrollment only, and renewals earn nothing. In our 22 daily readings since Dec 2 it has ranged from 30% to 95% (the high last seen Dec 18). BeFrugal's page for McAfee showed up to 50% cash back the same morning.
 
 ## Every reading of McAfee
 
@@ -49,7 +49,7 @@ Read 2026-12-02.
 ## Quick answers
 
 **What is the Rakuten cash back rate at McAfee today?**
-On December 23, 2026, Rakuten's page for McAfee showed 70% cash back. Rakuten's terms on that page, read December 2, 2026, say cash back is paid on the first enrollment only, and renewals earn nothing. In our 22 daily readings since Dec 2 it has ranged from 30% to 95% (the high last seen Dec 18). BeFrugal's page for McAfee showed up to 45% cash back the same morning.
+On December 23, 2026, Rakuten's page for McAfee showed 70% cash back. Rakuten's terms on that page, read December 2, 2026, say cash back is paid on the first enrollment only, and renewals earn nothing. In our 22 daily readings since Dec 2 it has ranged from 30% to 95% (the high last seen Dec 18). BeFrugal's page for McAfee showed up to 50% cash back the same morning.
 
 **What is the highest Rakuten rate McAfee has shown?**
 The highest of our 22 daily readings since December 2, 2026 is 95% cash back, last seen December 18, 2026. The lowest is 30% cash back, last seen December 6, 2026.

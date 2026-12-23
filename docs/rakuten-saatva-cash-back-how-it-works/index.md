@@ -4,7 +4,7 @@ Source: https://itsworththefee.com/rakuten-saatva-cash-back-how-it-works/
 Rates read: 2026-12-23
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On December 23, 2026, Rakuten's page for Saatva showed 2% cash back. Rakuten's terms on that page, read December 23, 2026, say price-adjusted, cancelled or returned orders earn nothing, and only one order per shopping trip counts. That is the lowest of our 22 daily readings since Dec 2; the highest was 10%, last seen Dec 21. BeFrugal's page for Saatva showed 3% cash back the same morning.
+On December 23, 2026, Rakuten's page for Saatva showed 2% cash back. Rakuten's terms on that page, read December 23, 2026, say price-adjusted, cancelled or returned orders earn nothing, and only one order per shopping trip counts. That is the lowest of our 22 daily readings since Dec 2; the highest was 10%, last seen Dec 21. BeFrugal's page for Saatva showed 8% cash back the same morning.
 
 ## Every reading of Saatva
 
@@ -48,7 +48,7 @@ Read 2026-12-23.
 ## Quick answers
 
 **What is the Rakuten cash back rate at Saatva today?**
-On December 23, 2026, Rakuten's page for Saatva showed 2% cash back. Rakuten's terms on that page, read December 23, 2026, say price-adjusted, cancelled or returned orders earn nothing, and only one order per shopping trip counts. That is the lowest of our 22 daily readings since Dec 2; the highest was 10%, last seen Dec 21. BeFrugal's page for Saatva showed 3% cash back the same morning.
+On December 23, 2026, Rakuten's page for Saatva showed 2% cash back. Rakuten's terms on that page, read December 23, 2026, say price-adjusted, cancelled or returned orders earn nothing, and only one order per shopping trip counts. That is the lowest of our 22 daily readings since Dec 2; the highest was 10%, last seen Dec 21. BeFrugal's page for Saatva showed 8% cash back the same morning.
 
 **What is the highest Rakuten rate Saatva has shown?**
 The highest of our 22 daily readings since December 2, 2026 is 10% cash back, last seen December 21, 2026. The lowest is 2% cash back, last seen December 23, 2026.

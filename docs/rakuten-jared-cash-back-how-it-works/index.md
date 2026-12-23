@@ -4,7 +4,7 @@ Source: https://itsworththefee.com/rakuten-jared-cash-back-how-it-works/
 Rates read: 2026-12-23
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On December 23, 2026, Rakuten's page for Jared showed 2% cash back. Rakuten's terms on that page, read December 10, 2026, say protection plans, Gold Exchange, gift cards and Pandora, Alex and Ani and John Hardy items earn nothing. That is the lowest of our 22 daily readings since Dec 2; the highest was 10%, last seen Dec 17. BeFrugal's page for Jared showed 0.5% cash back the same morning.
+On December 23, 2026, Rakuten's page for Jared showed 2% cash back. Rakuten's terms on that page, read December 10, 2026, say protection plans, Gold Exchange, gift cards and Pandora, Alex and Ani and John Hardy items earn nothing. That is the lowest of our 22 daily readings since Dec 2; the highest was 10%, last seen Dec 17. BeFrugal's page for Jared showed 5.5% cash back the same morning.
 
 ## Every reading of Jared
 
@@ -49,7 +49,7 @@ Read 2026-12-10.
 ## Quick answers
 
 **What is the Rakuten cash back rate at Jared today?**
-On December 23, 2026, Rakuten's page for Jared showed 2% cash back. Rakuten's terms on that page, read December 10, 2026, say protection plans, Gold Exchange, gift cards and Pandora, Alex and Ani and John Hardy items earn nothing. That is the lowest of our 22 daily readings since Dec 2; the highest was 10%, last seen Dec 17. BeFrugal's page for Jared showed 0.5% cash back the same morning.
+On December 23, 2026, Rakuten's page for Jared showed 2% cash back. Rakuten's terms on that page, read December 10, 2026, say protection plans, Gold Exchange, gift cards and Pandora, Alex and Ani and John Hardy items earn nothing. That is the lowest of our 22 daily readings since Dec 2; the highest was 10%, last seen Dec 17. BeFrugal's page for Jared showed 5.5% cash back the same morning.
 
 **What is the highest Rakuten rate Jared has shown?**
 The highest of our 22 daily readings since December 2, 2026 is 10% cash back, last seen December 17, 2026. The lowest is 2% cash back, last seen December 23, 2026.

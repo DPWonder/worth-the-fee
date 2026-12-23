@@ -101,7 +101,7 @@ Cash back also comes on top of what your credit card earns; see [stacking with c
 ## Quick answers
 
 **Does Rakuten work at Ulta?**
-Yes. 2% on December 15, 2026, down from 10% on December 14. Ulta showed 10% on December 14, 2026, up from 6% on December 11 to 13 and its usual 2% on December 2 to 10. It was 15% on Cyber Monday. Rates change daily.
+Yes. Read {{rates_read}}: {{rate:Ulta}}. Its usual rate in December 2026 was 2%, with raised days in between: 10% on December 1 and 14, 6% on December 11 to 13. It was 15% on Cyber Monday. When the figure says "up to", only the items or orders named in the list on this page earn the top rate.
 
 **Which brands are excluded at Ulta?**
 Dior is the only brand named in the terms, read {{terms:Ulta}}. Marketplace items are also excluded.

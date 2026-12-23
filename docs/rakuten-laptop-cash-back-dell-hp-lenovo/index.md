@@ -12,15 +12,15 @@ This page is information, not financial advice. Rates change daily, so check eac
 
 | At the rates of December 23 | A new Rakuten member gets | A new BeFrugal member gets |
 |---|---|---|
-| Acer's own store | $71 (at 3%) | $26.80 (at 2.4%) |
+| Acer's own store | $71 (at 3%) | $73 (at 9%) |
+| Lenovo.com | $64 (at 2%) | $73 (at 9%) |
+| Staples, tech | $64 (at 2%) | $73 (at 9%) |
 | Asus's own store | $64 (at 2%) | not known |
 | Dell.com | $64 (at 2%) | not known |
-| Lenovo.com | $64 (at 2%) | $38 (at 4%) |
-| Samsung.com, a Samsung laptop | $64 (at 2%) | $24 (at 2%) |
-| Staples, tech | $64 (at 2%) | $26.80 (at 2.4%) |
-| HP.com, a home laptop | $57 (at 1%) | $7 (at 1%) |
-| Newegg | $57 (at 1%) | $7 (at 1%) |
-| Walmart | $0 (no cash back) | depends on the item (up to 12%) |
+| Samsung.com, a Samsung laptop | $64 (at 2%) | $59 (at 7%) |
+| HP.com, a home laptop | $57 (at 1%) | $28.62 (at 2.66%) |
+| Newegg | $57 (at 1%) | $52 (at 6%) |
+| Walmart | $0 (no cash back) | depends on the item (up to 18%) |
 | Best Buy, a select ASUS Snapdragon laptop* | $120 (at 10%) | $150 (at 20%) |
 | Best Buy, a select Lenovo laptop* | $85 (at 5%) | $0 (no cash back) |
 | Best Buy, a Dell or Alienware gaming laptop* | $64 (at 2%) | $0 (no cash back) |

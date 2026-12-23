@@ -12,63 +12,9 @@ day,site,store,item,rate,before
 2026-12-23,rakuten,Priceline,All Other Hotels,4%,8%
 2026-12-23,rakuten,Priceline,Express Deals Hotels,4%,8%
 2026-12-23,befrugal,Best Buy,ASUS Snapdragon SKUs,20%,15%
-2026-12-23,befrugal,Dick's Sporting Goods,Other,2%,7%
-2026-12-23,befrugal,Dick's Sporting Goods,New DICK'S Sporting Goods Customer: Paid ScoreCard+ Membership,$45,$157.50
-2026-12-23,befrugal,Expedia,Cruise,4%,6%
-2026-12-23,befrugal,Expedia,Activities,3.33%,5%
-2026-12-23,befrugal,Expedia,Hotel Or Vacation Rental,2.67%,4%
-2026-12-23,befrugal,Expedia,Package Booking,1.33%,2%
-2026-12-23,befrugal,Expedia,Car Rental,1.33%,2%
-2026-12-23,befrugal,Expedia,Airfare,$1.33,$2
-2026-12-23,befrugal,Booking.com,Attractions,4%,7.33%
-2026-12-23,befrugal,Booking.com,Accommodations,4%,7.33%
-2026-12-23,befrugal,Booking.com,Airport Taxis,4%,7.33%
-2026-12-23,befrugal,Booking.com,Cars Pay Local,3.8%,6.96%
-2026-12-23,befrugal,Booking.com,Cars Pay Now,6%,11%
-2026-12-23,befrugal,Booking.com,Flights,$2,$3.67
-2026-12-23,befrugal,HP,HP Home Laptops & Desktops,1%,2.66%
-2026-12-23,befrugal,HP,Other,3%,8%
-2026-12-23,befrugal,Priceline,Hotel,4%,11%
-2026-12-23,befrugal,Priceline,Rental Car,4%,11%
-2026-12-23,befrugal,Priceline,Cruise,2%,5.5%
-2026-12-23,befrugal,Priceline,Flight Express Deal,2.67%,7.33%
-2026-12-23,befrugal,Priceline,Flights (per order),$2.67,$7.33
-2026-12-23,befrugal,Hotels.com,Hotel Booking,2.4%,9%
-2026-12-23,befrugal,Hotels.com,Rental Car,0.9%,3.37%
-2026-12-23,befrugal,Ace Hardware,Heaters & Winter Goods,1.2%,4.5%
-2026-12-23,befrugal,Ace Hardware,Other,2.4%,9%
-2026-12-23,befrugal,Ray-Ban,Other,11%,16%
-2026-12-23,befrugal,Ray-Ban,Electronics,4%,5.81%
-2026-12-23,befrugal,IHG,Atwell Suites,3%,6.75%
-2026-12-23,befrugal,IHG,Avid Hotels,3%,6.75%
-2026-12-23,befrugal,IHG,EVEN Hotels,3%,6.75%
-2026-12-23,befrugal,IHG,Garner,3%,6.75%
-2026-12-23,befrugal,IHG,Holiday Inn,4%,9%
-2026-12-23,befrugal,IHG,InterContinental Hotels Group,4%,9%
-2026-12-23,befrugal,IHG,InterContinental Hotels & Resorts,4%,9%
-2026-12-23,befrugal,Sunglass Hut,Electronics,4%,5.81%
-2026-12-23,befrugal,Sunglass Hut,Other,11%,16%
-2026-12-23,befrugal,Orbitz,Consumed Hotel Booking without Promo Code,2.4%,8%
-2026-12-23,befrugal,Orbitz,Consumed Activities,3%,10%
-2026-12-23,befrugal,Orbitz,"Consumed Package (Flight Package, Hotel Package, or Activity Package)",1.8%,6%
-2026-12-23,befrugal,Orbitz,Consumed Hotel Booking with Promo Code,1.2%,4%
-2026-12-23,befrugal,Orbitz,Consumed Package with Promo Code,1.2%,4%
-2026-12-23,befrugal,Orbitz,Consumed Rental Car Trip,1.2%,4%
-2026-12-23,befrugal,Orbitz,Consumed Cruise Booking (Per reservation),$18.00,$60.00
-2026-12-23,befrugal,Orbitz,Consumed Flight Transaction (Per transaction not per ticket),$1.20,$4.00
-2026-12-23,befrugal,Men's Wearhouse,Clearance Items,3%,6%
-2026-12-23,befrugal,Men's Wearhouse,Other,5%,10%
-2026-12-23,befrugal,Oakley,Electronics / Oakley Meta,4%,5.81%
-2026-12-23,befrugal,Oakley,Other,11%,16%
-2026-12-23,befrugal,Trip.com,Hotel,7%,12%
-2026-12-23,befrugal,Trip.com,Tours & Activities,5.5%,9.42%
-2026-12-23,befrugal,Trip.com,Airport Transfer,5%,8.57%
-2026-12-23,befrugal,Trip.com,Car Rental,5%,8.57%
-2026-12-23,befrugal,Trip.com,Cruise,4%,6.85%
-2026-12-23,befrugal,Trip.com,Tickets Booking,2.5%,4.28%
-2026-12-23,befrugal,Trip.com,Bundle Booking,2.5%,4.28%
-2026-12-23,befrugal,Trip.com,Train,2%,3.42%
-2026-12-23,befrugal,Trip.com,Flight,2%,3.42%
-2026-12-23,befrugal,Trip.com,China Domestic Flight,$0.50,$0.86
-2026-12-23,befrugal,EyeBuyDirect,Other,12%,17%
-2026-12-23,befrugal,EyeBuyDirect,Smart Glasses / Electronics,4%,5.66%
+2026-12-23,befrugal,Expedia,Cruise,11%,6%
+2026-12-23,befrugal,Expedia,Activities,9.16%,5%
+2026-12-23,befrugal,Expedia,Hotel Or Vacation Rental,7.33%,4%
+2026-12-23,befrugal,Expedia,Package Booking,3.66%,2%
+2026-12-23,befrugal,Expedia,Car Rental,3.66%,2%
+2026-12-23,befrugal,Expedia,Airfare,$3.67,$2

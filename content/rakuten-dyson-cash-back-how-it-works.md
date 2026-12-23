@@ -23,15 +23,17 @@ This page is information, not financial advice. Rates change daily, so check the
 
 ## The rate, and how it moves
 
-| Date checked | Online rate | Rakuten's "was" label | In-store rate |
-|---|---|---|---|
-| November 21, 2026 | 10% | 1% | Not checked |
-| November 23, 2026 | 10% | 1% | Not checked |
-| November 24, 2026 | 10% | 1% | 1% |
+Rakuten's plain rate at Dyson is 1%: on December 3, 2026 the page showed 1% without a "was" label, and "was" is Rakuten's own sign for a raised rate. The page has no table of item rates, so the one online rate covers everything that earns. Raised rates came often and ended overnight:
 
-"Was" is Rakuten's own label for the store's usual rate. No category table appears, so the one online rate covers all eligible items. The first two rows come from Rakuten's Black Friday and Cyber Monday pages; the third is the Dyson store page.
+| In 2026 | Rakuten at Dyson, online |
+|---|---|
+| November 24 to December 1 | 10% to 15%, and 20% on Cyber Monday |
+| December 2 to 4 | 1% |
+| December 5 to 21 | 6% to 15%, and 20% on December 13 |
+| December 22 | 1% |
+| Newest reading, {{rates_read}} | {{rate:Dyson}} |
 
-The gap between 1% and 10% is wide. On a $400 machine it is $4 against $40. How long 10% lasts is not confirmed, and nothing on the page promises a rate for Black Friday (November 27, 2026).
+When this site read the page with a raised rate on December 5, it gave no end date. Every change since November 24 is in the rate history further down.
 
 ## What is excluded
 
@@ -84,7 +86,13 @@ Rakuten's general help page says most in-store offers expire after 75 days. The 
 
 ## Buying a Dyson somewhere else
 
-The terms cover Dyson's US site only. A Dyson bought from another retailer earns that retailer's rate. On November 21, 2026, Rakuten's Best Buy page listed Dyson appliances at 5%; see [Rakuten at Best Buy](/rakuten-best-buy-cash-back-how-it-works/). Rakuten's page says Dyson has a Price Match Promise covering the same model at authorized US retailers within 30 days, with exclusions such as hair care machines. That is the store's policy and can change.
+The terms cover Dyson's US site only. A Dyson bought from another store earns that store's rate, under that store's rules. Places Rakuten lists that sell Dyson, highest rate first:
+
+{{earnrows:500|Dyson's own site=Dyson|Best Buy, Dyson health and personal care=Best Buy/Dyson Health, Wellness & Personal Care|Best Buy, Dyson appliances=Best Buy/Dyson Appliances|Ulta, picked up in the store=Ulta/In Store Pick-Up|Ulta, all other orders=Ulta/All Other Non-Excluded Items|Sephora=Sephora}}
+
+A line that is missing had no rate of its own this morning. Rakuten's list for Best Buy does not say which of its two Dyson lines a hair tool falls under, so plan with the lower one. What each store leaves out: [Best Buy](/rakuten-best-buy-cash-back-how-it-works/), [Ulta](/rakuten-ulta-cash-back-how-it-works/), [Sephora](/rakuten-sephora-cash-back-how-it-works/).
+
+Rakuten's page says Dyson has a Price Match Promise covering the same model at authorized US retailers within 30 days, with exclusions such as hair care machines. That is the store's policy and can change.
 
 ## Returns
 
@@ -94,54 +102,22 @@ Rakuten's page says Dyson accepts returns within 30 days of delivery and that re
 
 The page says cash back is added to the Rakuten account in a few days, as pending. Online purchases typically take 3 to 14 weeks to be confirmed, then are paid on the next of four dates a year. See [when Rakuten pays](/rakuten-when-do-you-get-paid/) and [what to do when cash back did not track](/rakuten-missing-cash-back-what-to-do/). Card rewards are separate; see [stacking with card rewards](/rakuten-stack-with-credit-card-rewards/).
 
-## Daily readings, November 24 to December 16, 2026
+## Other stores this morning
 
-This site's tracker reads Dyson's headline online rate on Rakuten every morning:
-
-| Morning (2026) | Online rate on Rakuten |
-|---|---|
-| November 24 | 10% |
-| November 25 | 12% |
-| November 26 | 15% |
-| November 27 (Black Friday) | 15% |
-| November 28 | 12% |
-| November 29 | 12% |
-| November 30 (Cyber Monday) | 20% |
-| December 1 | 10% |
-| December 2 | 1% |
-| December 3 | 1% |
-| December 4 | 1% |
-| December 5 | 6% |
-| December 6 | 6% |
-| December 7 | 10% |
-| December 8 | 10% |
-| December 9 | 12% |
-| December 10 | 12% |
-| December 11 | 12% |
-| December 12 | 12% |
-| December 13 | 20% |
-| December 14 | 15% |
-| December 15 | 10% |
-| December 16 | 10% |
-
-The raised rate that started before November 21 ended overnight between December 1 and 2. On December 3 the page showed no "was" label, so 1% is the plain rate. On December 5 the page showed 6% with the label "was 1%": a raised rate again, with no end date on the page. The gap is the widest of the stores this site follows closely: on a $400 machine, $80 on Cyber Monday against $4 on December 3.
-
-The in-store terms on the page, read December 3, say US stores only, not US territories, gift card purchases excluded, and debit cards run as credit without a PIN.
-
-For every store's rate this morning, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/); the stores paying the most are on [Rakuten stores at their highest rate today](/rakuten-stores-at-highest-rate-today/), and what moved overnight on [Rakuten rate changes today](/rakuten-cash-back-rate-changes-today/). Which raised rates outlasted the holiday weekend is tracked on [Rakuten rates after Cyber Monday](/rakuten-rates-after-cyber-monday-2026/), and today's featured store on [Rakuten's Big Deal Reveal today](/rakuten-big-deal-reveal-today/). For scale, the middle rate across all stores on December 3 was 2%; see [what a typical Rakuten rate is](/average-rakuten-cash-back-rate-today/). How this store's rules compare with 74 others is counted in [what does not earn Rakuten cash back](/what-does-not-earn-rakuten-cash-back/).
+For every store's rate, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/); the stores paying the most are on [Rakuten stores at their highest rate today](/rakuten-stores-at-highest-rate-today/), and what moved overnight on [Rakuten rate changes today](/rakuten-cash-back-rate-changes-today/). A typical rate is worked out in [what a typical Rakuten rate is](/average-rakuten-cash-back-rate-today/). How this store's rules compare with 74 others is counted in [what does not earn Rakuten cash back](/what-does-not-earn-rakuten-cash-back/).
 
 ## Who should skip it
 
 - You are buying a refurbished machine. It is excluded.
 - You need a filter, battery, attachment or other part. Those are excluded.
 - Another retailer's price is lower by more than the day's rate.
-- You are buying in a Dyson store and the online rate is 10%. In store it is 1%.
+- You are buying in a Dyson store on a day with a raised online rate. In store it was 1% when last read, on December 3.
 - You want the saving at checkout. Cash back arrives months later.
 
 ## Quick answers
 
 **What rate does Rakuten pay at Dyson?**
-1% on December 22, 2026, down from 15% on December 21. 15% on December 19, 2026, up from 10% on December 18. 10% online on December 16, 2026 (also 10% on December 15), after 15% on December 14, 20% on December 13 and 12% on December 9 to 12. It was 20% on Cyber Monday, November 30, and 1% on December 2 to 4.
+Read {{rates_read}}: {{rate:Dyson}}. The plain rate is 1%. From December 5 to 21, 2026 it was raised, 6% to 15% and once 20%, and on December 22 it was back at 1%. On Cyber Monday, November 30, it was 20%.
 
 **Do refurbished Dyson machines earn cash back?**
 No. Refurbished items, spare parts, replacement parts and accessories are excluded.

@@ -4,12 +4,12 @@ Source: https://itsworththefee.com/which-cash-back-site-pays-most-at-blue-apron/
 Rates read: 2026-12-23
 Publisher: Worth the Fee (independent; this page carries disclosed referral links)
 
-On December 23, 2026, of the two sites read that day, Rakuten showed the higher headline rate at Blue Apron, 20% against up to 5% on BeFrugal. Capital One Shopping has not been read since December 14, 2026 and is not ranked.
+On December 23, 2026, of the two sites read that day, Rakuten showed the higher headline rate at Blue Apron, 20% against up to 10% on BeFrugal. Capital One Shopping has not been read since December 14, 2026 and is not ranked.
 
 | Site | Blue Apron, 2026-12-23 |
 |---|---|
 | Rakuten | 20% |
-| BeFrugal | Up to 5% |
+| BeFrugal | Up to 10% |
 | Capital One Shopping | Not read since December 14, 2026 |
 
 This site stopped reading Capital One Shopping's pages on December 15, 2026; its last readings are at https://itsworththefee.com/data/capital-one-shopping-rates.csv.
@@ -18,7 +18,7 @@ This page is information, not financial advice.
 
 ## Which cash back site pays the most at Blue Apron today?
 
-On December 23, 2026, of the two sites read that day, Rakuten showed the higher headline rate at Blue Apron, 20% against up to 5% on BeFrugal. Capital One Shopping has not been read since December 14, 2026 and is not ranked.
+On December 23, 2026, of the two sites read that day, Rakuten showed the higher headline rate at Blue Apron, 20% against up to 10% on BeFrugal. Capital One Shopping has not been read since December 14, 2026 and is not ranked.
 
 ## Do the three sites pay in the same form?
 

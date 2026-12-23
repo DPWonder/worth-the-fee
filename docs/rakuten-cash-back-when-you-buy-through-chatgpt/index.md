@@ -42,11 +42,11 @@ In its March 24 announcement OpenAI named seven stores that feed their products 
 |---|---|---|
 | Best Buy | Up to 10% | Up to 20% |
 | Home Depot | None | Up to 10.1% |
-| Lowe's | 1% | Up to 2% |
+| Lowe's | 1% | Up to 7% |
 | Nordstrom | None | None |
 | Sephora | 2% | 5% |
 | Target | 1% | 0.1% |
-| Walmart | None | Up to 12% |
+| Walmart | None | Up to 18% |
 | Wayfair | None | None |
 
 "Up to" is the top rate, on some items only, and every rate leaves items out. On December 22, 2026, Best Buy's 9% at Rakuten was for HP printers only. Apple products and game consoles earn nothing there on either site (Rakuten's terms read December 2, 2026): [Best Buy by item](/which-cash-back-site-pays-the-most-at-best-buy/).

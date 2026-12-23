@@ -12,20 +12,20 @@ This page is information, not financial advice. Rates and terms change, often fr
 
 | At the rates of December 23 | A new Rakuten member gets | A new BeFrugal member gets |
 |---|---|---|
-| LG.com, an LG TV | $150 (at 10%) | $50 (at 4%) |
+| LG.com, an LG TV | $150 (at 10%) | $120 (at 11%) |
+| Sony's own store | $70 (at 2%) | $90 (at 8%) |
 | Best Buy, a Hisense TV | $80 (at 3%) | $20 (at 1%) |
+| Samsung.com, a Samsung TV | $60 (at 1%) | $80 (at 7%) |
 | Abt | $70 (at 2%) | not known |
 | Best Buy, a Roku TV | $70 (at 2%) | $30 (at 2%) |
 | Best Buy, an LG TV | $70 (at 2%) | $20 (at 1%) |
+| Newegg | $60 (at 1%) | $70 (at 6%) |
 | P.C. Richard & Son | $70 (at 2%) | not known |
-| Sony's own store | $70 (at 2%) | $40 (at 3%) |
 | Best Buy, a Sony TV | $65 (at 1.5%) | $20 (at 1%) |
 | Best Buy, a Samsung TV | $60 (at 1%) | $20 (at 1%) |
-| Newegg | $60 (at 1%) | $20 (at 1%) |
 | Sam's Club | $60 (at 1%) | $30 (at 2%) |
-| Samsung.com, a Samsung TV | $60 (at 1%) | $30 (at 2%) |
 | Costco | $0 (no cash back) | $0 (no cash back) |
-| Walmart | $0 (no cash back) | depends on the item (up to 12%) |
+| Walmart | $0 (no cash back) | depends on the item (up to 18%) |
 
 The $1,000 is an example, not a quote from any store, and it is the price after discounts, before tax, shipping and installation. "A new member gets" is the cash back on that price plus the sign-up bonus of somebody who joins through a member's link: $50 on Rakuten, where one order of $50 or more that earns cash back is enough, and $10 on BeFrugal once $10 of cash back is earned. Already a member? Take the bonus off. An order earns on one site only, the one you opened the store from. BeFrugal's figure is its headline for the store or, at Best Buy, its line for the item, and its list of what earns nothing was read for Best Buy only. See [what counts toward the Rakuten bonus](/rakuten-bonus-qualifying-purchase-what-counts/).
 

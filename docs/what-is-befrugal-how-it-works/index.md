@@ -35,16 +35,16 @@ These are the headline rates BeFrugal's store pages showed on the morning of Dec
 
 | Store | BeFrugal's rate |
 |---|---|
-| Old Navy | 2.4% |
-| Lenovo | 4% |
+| Old Navy | 9% |
+| Lenovo | 9% |
 | Macy's | 8% |
-| Kohl's | 2% |
-| Ulta | 2% |
-| Chewy | 1% |
+| Kohl's | 7% |
+| Ulta | 7% |
+| Chewy | 6% |
 | Nike | 4% |
 | Sephora | 5% |
 | Target | 0.1% |
-| Walmart | Up to 12% |
+| Walmart | Up to 18% |
 
 BeFrugal's terms work cash back out on the net sale: the total less tax, shipping and other fees. An "up to" rate is the top category only. Which site paid most at each store today is on [which cash back site pays most today](/which-cash-back-site-pays-most-today/).
 
@@ -67,7 +67,7 @@ BeFrugal's terms allow a payout request once every 15 days for amounts above $25
 
 **Highest Cash Back Guarantee.** If you buy through BeFrugal and find a higher rate at another cash back site, its terms say it matches 125% of that rate. The claim must go in within 24 hours of the purchase, with at most $25 of credit per transaction and one claim per store per member. Rates from paid membership sites are not matched.
 
-**Is it legit?** Yes: the BBB rates BeFrugal A and has accredited it since 2011 (read December 22, 2026), and on December 23, 2026 its headline rate was higher than Rakuten's at 115 of the 320 stores read on both sites, lower at 142 and equal at 54. The reviews, complaints and payout rules are on [is BeFrugal legit](/is-befrugal-legit/).
+**Is it legit?** Yes: the BBB rates BeFrugal A and has accredited it since 2011 (read December 22, 2026), and on December 23, 2026 its headline rate was higher than Rakuten's at 235 of the 320 stores read on both sites, lower at 41 and equal at 35. The reviews, complaints and payout rules are on [is BeFrugal legit](/is-befrugal-legit/).
 
 ## What stops a purchase from tracking
 

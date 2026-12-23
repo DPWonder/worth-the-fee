@@ -4,7 +4,7 @@ Source: https://itsworththefee.com/rakuten-1-800-petmeds-cash-back-how-it-works/
 Rates read: 2026-12-23
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On December 23, 2026, Rakuten's page for 1-800-PetMeds showed 6% cash back. Rakuten's terms on that page, read December 2, 2026, say prescription items earn nothing, and autoship orders earn on the first order only. That is the lowest of our 22 daily readings since Dec 2; the highest was 15%, last seen Dec 13. BeFrugal's page for 1-800-PetMeds showed 5.2% cash back the same morning.
+On December 23, 2026, Rakuten's page for 1-800-PetMeds showed 6% cash back. Rakuten's terms on that page, read December 2, 2026, say prescription items earn nothing, and autoship orders earn on the first order only. That is the lowest of our 22 daily readings since Dec 2; the highest was 15%, last seen Dec 13. BeFrugal's page for 1-800-PetMeds showed 13% cash back the same morning.
 
 ## Every reading of 1-800-PetMeds
 
@@ -49,7 +49,7 @@ Read 2026-12-02.
 ## Quick answers
 
 **What is the Rakuten cash back rate at 1-800-PetMeds today?**
-On December 23, 2026, Rakuten's page for 1-800-PetMeds showed 6% cash back. Rakuten's terms on that page, read December 2, 2026, say prescription items earn nothing, and autoship orders earn on the first order only. That is the lowest of our 22 daily readings since Dec 2; the highest was 15%, last seen Dec 13. BeFrugal's page for 1-800-PetMeds showed 5.2% cash back the same morning.
+On December 23, 2026, Rakuten's page for 1-800-PetMeds showed 6% cash back. Rakuten's terms on that page, read December 2, 2026, say prescription items earn nothing, and autoship orders earn on the first order only. That is the lowest of our 22 daily readings since Dec 2; the highest was 15%, last seen Dec 13. BeFrugal's page for 1-800-PetMeds showed 13% cash back the same morning.
 
 **What is the highest Rakuten rate 1-800-PetMeds has shown?**
 The highest of our 22 daily readings since December 2, 2026 is 15% cash back, last seen December 13, 2026. The lowest is 6% cash back, last seen December 23, 2026.

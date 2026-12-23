@@ -4,7 +4,7 @@ Source: https://itsworththefee.com/rakuten-nordvpn-cash-back-how-it-works/
 Rates read: 2026-12-23
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On December 23, 2026, Rakuten's page for NordVPN showed 20% cash back. Rakuten's terms on that page, read December 2, 2026, say cash back is for new NordVPN customers only, on the first sign-up, once per Rakuten member. That is the lowest of our 22 daily readings since Dec 2; the highest was 100%, last seen Dec 20. BeFrugal's page for NordVPN showed 25% cash back the same morning.
+On December 23, 2026, Rakuten's page for NordVPN showed 20% cash back. Rakuten's terms on that page, read December 2, 2026, say cash back is for new NordVPN customers only, on the first sign-up, once per Rakuten member. That is the lowest of our 22 daily readings since Dec 2; the highest was 100%, last seen Dec 20. BeFrugal's page for NordVPN showed 45% cash back the same morning.
 
 ## Every reading of NordVPN
 
@@ -50,7 +50,7 @@ Read 2026-12-02.
 ## Quick answers
 
 **What is the Rakuten cash back rate at NordVPN today?**
-On December 23, 2026, Rakuten's page for NordVPN showed 20% cash back. Rakuten's terms on that page, read December 2, 2026, say cash back is for new NordVPN customers only, on the first sign-up, once per Rakuten member. That is the lowest of our 22 daily readings since Dec 2; the highest was 100%, last seen Dec 20. BeFrugal's page for NordVPN showed 25% cash back the same morning.
+On December 23, 2026, Rakuten's page for NordVPN showed 20% cash back. Rakuten's terms on that page, read December 2, 2026, say cash back is for new NordVPN customers only, on the first sign-up, once per Rakuten member. That is the lowest of our 22 daily readings since Dec 2; the highest was 100%, last seen Dec 20. BeFrugal's page for NordVPN showed 45% cash back the same morning.
 
 **What is the highest Rakuten rate NordVPN has shown?**
 The highest of our 22 daily readings since December 2, 2026 is 100% cash back, last seen December 20, 2026. The lowest is 20% cash back, last seen December 23, 2026.

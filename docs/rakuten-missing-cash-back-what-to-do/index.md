@@ -76,7 +76,7 @@ What the form asks for and how long a review takes are not confirmed; the form s
 
 ## The claim window
 
-Rakuten's terms and conditions (section 10.4) tell members to report missing cash back within 90 days of the transaction. Its help articles state no deadline. A store can set a shorter time in its own terms on Rakuten, under "See all Terms & Exclusions". This site reads those terms; of the 415 stores read by December 23, 2026, these give less than 90 days:
+Rakuten's terms and conditions (section 10.4) tell members to report missing cash back within 90 days of the transaction. Its help articles state no deadline. A store can set a shorter time in its own terms on Rakuten, under "See all Terms & Exclusions". This site reads those terms; of the 416 stores read by December 23, 2026, these give less than 90 days:
 
 - **30 days from the order:** Best Buy. For a Black Friday order (November 27, 2026) the last day is December 27, 2026.
 - **45 days from the order:** Lenovo, Quill. For a Black Friday order (November 27, 2026) the last day is January 11, 2027.
