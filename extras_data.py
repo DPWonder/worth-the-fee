@@ -236,6 +236,8 @@ DATA_FILES = {
                    "store, rate, days_read, first_seen, at_this_rate_since, page"),
     "rakuten-claims.json": ("For each store: how many days its Rakuten terms give to report missing cash back, what earns nothing there in our words, and its rate on each morning.",
                             "date_read, general_days, days, stores (rates, days, from, terms_read, not_earning, travel, page, same_morning)"),
+    "fsa-plans.json": ("For each FSA plan or plan company: which day counts for an online order by its own page, until when the money can be spent and claimed; for each store, when it charges the card.",
+                       "plans (which day, grace period, carryover, claims, page, day read), stores (charged, card, last day, page, day read)"),
     "movers.json": ("Stores whose Rakuten rate today differs from the reading before it.",
                     "store, from, to, direction, previous_reading, page"),
 }
