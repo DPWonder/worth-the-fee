@@ -24,8 +24,6 @@ ROOT = Path(__file__).parent
 PAGE, DATA, JS = "rakuten-missing-cash-back-what-to-do", "data/rakuten-claims.json", ROOT / "extras_claim.js"
 GENERAL = 90            # Rakuten's terms, section 10.4, read again 2026-12-22 (terms updated December 10, 2026): report it within ninety days of the transaction
 SEASON = date(2026, 11, 27)   # Black Friday: the list works that order out as an example until its last day has passed
-TRAVEL = "Rakuten says a booking may not show as pending until the trip is over. If your trip ends after your last day, ask Rakuten before it."
-TRAVEL_EXPEDIA = "Rakuten says an Expedia booking shows as pending within 5 days of the reservation."
 LISTED = 12             # names in a line of the list; the look-up has them all, and a page may have 2,000 words
 FEW = ["Best Buy", "Lenovo", "Nike", "Lowe's"]
 
@@ -108,7 +106,7 @@ def data(b):
         travel = {r["store"] for r in csv.DictReader((ROOT / "research" / "store-categories.csv").open()) if r["category"] == "travel"}
     except Exception:
         travel = set()
-    bf = {r[0]: (r[1], r[2]) for r in both[1]} if both else {}
+    bf = {r[0]: (r[1], r[2], r[3]) for r in both[1]} if both else {}
     for store, h in b.RATE_HIST.items():
         if days[-1] not in h:
             continue
@@ -120,66 +118,98 @@ def data(b):
                 runs.append([n, v])
         x = {"rates": runs}
         if c:
-            x.update({"days": int(c["days"]) if c["days"].isdigit() else c["days"] or None, "from": c["from"] or None, "terms_read": c["read"]})
+            x.update({"days": int(c["days"]) if c["days"].isdigit() else c["days"] or None, "from": c["from"] or None, "kind": c["kind"] or None, "terms_read": c["read"]})
         note, read = b.earns_nothing(store), b.STORE_TERMS.get(store, ("",))[0]
         if note:
             x.update({"not_earning": note, **({"not_earning_read": read} if read else {})})
         if store in travel:
-            x["travel"] = TRAVEL_EXPEDIA if store == "Expedia" else TRAVEL
+            x["travel"] = "within 5 days of booking" if store == "Expedia" else "after the trip"
         if b.page_slug(store):
             x["page"] = b.page_slug(store)
-        pct = lambda r: float(re.search(r"([\d.]+)%", r).group(1)) if r and "%" in r else 0
-        if store in bf and pct(bf[store][1]) > pct(bf[store][0]) and "$" not in (bf[store][0] or ""):
-            x["same_morning"] = {"rakuten": bf[store][0], "befrugal": bf[store][1]}
+        rk, bfr, who = bf.get(store, ("", "", ""))
+        if who in ("rakuten", "befrugal"):
+            x["same_morning"] = {"rakuten": rk, "befrugal": bfr, "higher": who}
         out[store] = x
     return {"date_read": days[-1], "befrugal_read": both[0] if both else None, "general_days": GENERAL, "days": days, "stores": dict(sorted(out.items(), key=lambda s: s[0].lower()))}
 
 
+FORM = "rakuten.com/help/missing-cash-back"
+
+
 def lines(d, store, order, today):
-    """The look-up's answer as plain lines: the same words extras_claim.js writes. store: a name of the list; order and today: dates (order may be None)."""
+    """The look-up's answer as plain lines: the same words extras_claim.js writes. store: a name of the list; order and today: dates (order may be None).
+    A firm last day only where the store's terms were read and name one, or name none; everywhere else Rakuten's general limit and where to look (second reader, 2026-12-22)."""
     x, g, out = d["stores"][store], d["general_days"], []
-    own, start = x.get("days"), x.get("from")
+    own, start, trip = x.get("days"), x.get("from"), x.get("travel")
+    sure = isinstance(own, int)
+    known = sure or ("terms_read" in x and own != "?")
+    at = f"the terms for {store} on Rakuten, read {_long(x['terms_read'])}" if "terms_read" in x else ""
+    over = False
     if order:
-        end = last_day(order, g, "order")
-        end = min(end, last_day(order, own, start)) if isinstance(own, int) else end   # never later than Rakuten's general terms allow
-        left, last = (end - today).days, _long(end)
         if order > today:
             return ["That day is still to come."]
-        out.append(f"The last day was {last}." if left < 0 else f"Report it today, {last}: it is the last day." if left == 0 else f"Report it by {last}: {left} day{'' if left == 1 else 's'} left.")
-        if left < 0:
-            out.append("That day has passed, and the terms give no longer time.")
-        elif (today - order).days < 2:
+        general = last_day(order, g, "order")
+        last = last_day(order, own, start) if sure else general
+        end = min(general, last)   # never later than Rakuten's general terms allow
+        left = (end - today).days
+        early = trip == "after the trip" or (today - order).days < (5 if trip else 2)   # too soon to call it missing
+        if left >= 0 and known:
+            out.append(f"Report it today, {_long(end)}: it is the last day." if left == 0 else f"Report it by {_long(end)}: {left} day{'' if left == 1 else 's'} left.")
+        elif left >= 0:
+            out.append(("" if early else "Report it now. ") + f"Rakuten's general limit is {_long(general)}; {store} " + ("sets a time of its own." if own == "?" else "may set an earlier one."))
+        elif sure and last >= today:
+            out.append(f"Report it today. Rakuten's general limit was {_long(general)}, but the terms for {store} run until {_long(last)}.")
+        elif trip == "after the trip":
+            out.append(f"Ask Rakuten today. Its general limit, {g} days from the booking, was {_long(general)}, but a booking may not show until the trip is over.")
+        elif not known:
+            out.append(f"Report it today. Rakuten's general limit was {_long(general)}, but this order may have longer.")
+        else:
+            out.append(f"The last day was {_long(end)}. A late report may be refused, but asking costs nothing.")
+        over = left < 0
+        out.append(f"Where: the Missing Cash Back form, {FORM}, signed in.")
+        if left >= 0 and early and not trip:
             out.append(f"Wait until {_long(order + timedelta(days=2))} first: Rakuten says a new order shows as processing for 24 to 48 hours.")
-    at = f"the terms for {store} on Rakuten, read {_long(x['terms_read'])}," if "terms_read" in x else ""
-    if isinstance(own, int):
-        out.append(f"{at[0].upper()}{at[1:]} give {own} days " + ("after the end of the order's month" if start == "month" else "from the order date") + (f"; Rakuten's general terms give {g} from the purchase." if own != g else "."))
+    if sure:
+        since = "after the end of the order's month" if start == "month" else "from the order date"
+        looked = x.get("kind") == "research"   # the terms limit how long an order can be looked into, not the report
+        out.append(f"{at[0].upper()}{at[1:]}, " + (f"say an order can be looked into only for {own} days {since}" + ("" if over else ", so report it well before the last day") if looked else f"give {own} days {since}")
+                   + (f"; Rakuten's general terms give {g} from the purchase." if own != g else "."))
     elif own == "?":
-        out.append(f"Rakuten's general terms give {g} days from the purchase. {at[0].upper()}{at[1:]} set a time of their own for some orders: read it there.")
-    elif at:
-        out.append(f"Rakuten's general terms give {g} days from the purchase; {at} name no other time.")
+        out.append(f"Rakuten's general terms give {g} days from the purchase. {at[0].upper()}{at[1:]}, set a time of their own: look there first.")
+    elif known:
+        out.append(f"Rakuten's general terms give {g} days from the purchase; no other time was found in {at}.")
     else:
         out.append(f"Rakuten's general terms give {g} days from the purchase. Whether {store} sets a shorter time is not on this list yet: look under Terms & Exclusions on its Rakuten page.")
-    if "travel" in x:
-        out.append(x["travel"])
+    if trip == "after the trip" and not over:
+        out.append("Rakuten says a booking may not show as pending until the trip is over. If your trip ends after the last day, contact Rakuten before that day.")
+    elif trip and trip != "after the trip":
+        out.append(f"Rakuten says a booking at {store} shows as pending {trip}.")
     if order and str(order) in d["days"]:
         n = d["days"].index(str(order))
         r = [v for k, v in x["rates"] if k <= n][-1]
         if r:
-            out.append(f"On the morning of {_long(order)}, Rakuten's page for {store} showed " + ("no cash back." if r == "None" else f"{r[0].lower() + r[1:]} cash back."))
+            out.append(f"On the morning of {_long(order)}, Rakuten's page for {store} showed " + ("no cash back, so there may be nothing to claim." if r == "None" else f"{r[0].lower() + r[1:]} cash back."))
     if "not_earning" in x:
         read = f", read {_long(x['not_earning_read'])}" if "not_earning_read" in x else ""
-        out.append(f"Through Rakuten, {x['not_earning']} (terms for {store}{read}). If that is your order, there may be nothing to claim.")
-    if "same_morning" in x:
-        rk, bf = x["same_morning"]["rakuten"], x["same_morning"]["befrugal"]
-        out.append(f"Next order at {store}: on {_long(d['befrugal_read'])} BeFrugal's page showed {bf[0].lower() + bf[1:]}, Rakuten's " + ("no cash back." if rk == "None" else f"{rk[0].lower() + rk[1:]}."))
+        out.append(f"Through Rakuten, {x['not_earning']} (terms for {store}{read}). If your order is one that earns nothing, there may be nothing to claim.")
     return out
+
+
+def next_order(d, store):
+    """(the line about the next order at that store, whether BeFrugal's button stands under it): the higher of the two sites first, whichever it is."""
+    m = d["stores"][store].get("same_morning")
+    if not m:
+        return "", False
+    say = lambda r: "no cash back" if r == "None" else r[0].lower() + r[1:]
+    one, two = ("BeFrugal", "Rakuten") if m["higher"] == "befrugal" else ("Rakuten", "BeFrugal")
+    return f"Next order at {store}: on {_long(d['befrugal_read'])} {one}'s page showed {say(m[one.lower()])}, {two}'s {say(m[two.lower()])}.", m["higher"] == "befrugal"
 
 
 def box(b):
     """The look-up as it stands in the page. Without JavaScript nothing shows: the list further down says the same."""
     bf = b.LINKS.get("befrugal", {}).get("button", "")
-    join = (f'<div class="clnext" id="cl-bf" hidden><p id="cl-next"></p><p><a class="btn small" rel="sponsored nofollow" data-go="befrugal" data-pos="claim-bf" href="{b.BASE}go/befrugal/">{html.escape(bf)}</a>'
-            '<span class="fine">Referral link: we earn if you join and earn cash back. BeFrugal is a separate cash back site, free to join.</span></p></div>') if bf else ""
+    join = (f'<p id="cl-bf" hidden><a class="btn small" rel="sponsored nofollow" data-go="befrugal" data-pos="claim-bf" href="{b.BASE}go/befrugal/">{html.escape(bf)}</a>'
+            '<span class="fine">Referral link: we earn if you join and earn cash back. BeFrugal is a separate cash back site, free to join.</span></p>') if bf else ""
     return ('<style>.claim{margin:0 0 24px;padding:14px 16px;border:1px solid var(--line);border-radius:14px;background:var(--card)}.claim [hidden]{display:none}.claim .clq{margin:0 0 10px}'
             '.claim .clrow{display:flex;flex-wrap:wrap;gap:10px 14px}.claim label{display:block;flex:1 1 12rem;font-size:15px;font-weight:600}.claim input{display:block;width:100%;min-height:46px;margin:6px 0 0;'
             'padding:10px 12px;font:inherit;font-weight:400;box-sizing:border-box;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--text);color-scheme:light dark}.claim #cl-out p{margin:12px 0 0}'
@@ -188,9 +218,9 @@ def box(b):
             '.clpaper{display:none}@media print{body.clsheet>*{display:none!important}body.clsheet>.clpaper{display:block!important;font-size:15px;line-height:1.6;color:#000}.clpaper p{margin:0 0 10px}.clpaper .clwrite{line-height:2.6}}</style>'
             f'<div class="claim" id="claim"><div id="cl" data-src="{b.BASE}{DATA}" data-base="{b.BASE}" hidden><p class="clq"><strong>What is your last day to claim?</strong> Type the store and pick the day you ordered.</p>'
             '<div class="clrow"><label for="cl-s">Store<input id="cl-s" type="search" list="cl-names" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="e.g. Nike"></label>'
-            '<label for="cl-d">Day of the order<input id="cl-d" type="date"></label></div><datalist id="cl-names"></datalist><div id="cl-out" aria-live="polite"></div>'
+            '<label for="cl-d">Day of the order (travel: the day you booked)<input id="cl-d" type="date"></label></div><datalist id="cl-names"></datalist><div id="cl-out" aria-live="polite"></div>'
             '<div id="cl-more" hidden><p class="clready"><strong>Have ready for the form:</strong> the order number, the day, the items, the total and the confirmation email; for travel, the full itinerary.</p>'
-            f'<button type="button" id="cl-print">Print this as a sheet</button></div>{join}</div></div>'
+            f'<button type="button" id="cl-print">Print this as a sheet</button></div><div class="clnext" id="cl-nextbox" hidden><p id="cl-next"></p>{join}</div></div></div>'
             f'<script>document.addEventListener("DOMContentLoaded",function(){{{b.served(JS.read_text()).strip()}}});</script>')
 
 

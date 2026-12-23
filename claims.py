@@ -2,10 +2,11 @@
 """How long a store gives a Rakuten member to report missing cash back. A store page on Rakuten carries the store's Terms & Exclusions in its page data, and the
 morning reader (rates.py) opens that page anyway: it hands each one to see() and calls save() once at the end. Not one request more.
 
-  research/claim-windows.csv   store,days,from,read,since
+  research/claim-windows.csv   store,days,from,kind,read,since
       days    60; "" when the store's terms name no time (Rakuten's general 90 days hold); "?" when they name one that is not a plain number of days for every order;
               "look" when a sentence may be about it and nobody has looked yet (the page then says only that the store is not on the list yet)
       from    "order" (counted from the order date) or "month" (from the end of the month of the order)
+      kind    "report": the order has to be reported by then; "research": it can only be looked into until then, so the report has to come earlier
       read    the newest day the terms were read; since: the first day they said this
 
 Owner 2026-12-22: the page on missing cash back named Best Buy alone, while Nike, Lowe's, HP, Lenovo, iHerb and Backcountry set shorter times too. Only the number
@@ -23,33 +24,40 @@ from pathlib import Path
 
 ROOT = Path(__file__).parent
 FILE = ROOT / "research" / "claim-windows.csv"
-COLS = ["store", "days", "from", "read", "since"]
+COLS = ["store", "days", "from", "kind", "read", "since"]
 _new = {}
-_CLAIM = re.compile(r"missing\s+cash\s*back|\bresearch(ed)?\b|investigat|inquir", re.I)
-_MAYBE = re.compile(r"\bclaim(s|ed)?\b|\breport(ed|ing)?\b|\bsubmit(ted)?\b|\bdisput|\brequest(s|ed)?\b|\bappeal|\bcontact|\bnotif|\bsupport\b|not (post|track|credit|appear)", re.I)
+_CLAIM = re.compile(r"missing[\s-]+cash[\s-]*back|\bresearch(ed)?\b|investigat|inquir", re.I)
+_MAYBE = re.compile(r"\bmissing\b|\bclaim(s|ed)?\b|\breport(ed|ing)?\b|\bsubmit(ted)?\b|\bdisput|\brequest(s|ed)?\b|\bappeal|\bcontact|\bnotif|\bsupport\b|not (post|track|credit|appear)", re.I)
 _WORDS = "one|two|three|four|five|six|seven|ten|fourteen|fifteen|twenty|thirty|forty|forty-five|sixty|ninety"
-_TIME = re.compile(rf"\b(\d{{1,3}}|{_WORDS})\)?\s*-?\s*((?:calendar\s+)?days?|business\s+days?|nights?|weeks?|months?|hours?)\b", re.I)
+_TIME = re.compile(rf"\b(\d{{1,3}}|{_WORDS})\)?\s*-?\s*((?:calendar\s+)?days?|(?:business|working)\s+days?|nights?|weeks?|months?|hours?)\b", re.I)
+_LIMIT = re.compile(r"\bwithin\b|\bno(t)? later than\b|\bup to\b|\bpast the\b|\bover\b|\bolder than\b|\bmore than\b", re.I)   # a last day, never a waiting time
+_WAIT = re.compile(r"\ballow|\bwait|\btakes?\b|\bbefore\b|\bafter\b|\bprocess|(can ?not|not) be (reported|submitted|requested|made)", re.I)
 _NOT_THE_ORDER = re.compile(r"night|trial|travel|stay|check-?out|deliver|ship|arriv|receipt|invoice|return", re.I)   # counted from something else than the order
 
 
 def window(text):
-    """(days, from, sentence) of a store's terms, see above. Two different times, a time not in days, or one counted from something else than the order: "?"."""
+    """(days, from, kind, sentence) of a store's terms, see above. Two different times, a time not in days, a waiting time or one counted from something else than
+    the order: "?". (Second reader, 2026-12-22: "allow 30 days before reporting" had been taken for a last day.)"""
     found, maybe = [], []
-    for s in re.split(r"(?<=[.!;])\s+|<br\s*/?>|</p>|</li>|[\r\n\u2022|]+", re.sub(r"[ \t\u00a0]+", " ", text)):
-        s = re.sub(r"<[^>]+>|\s+", " ", s).strip()
+    for s in re.split(r"(?<=[.!;])\s+|<br\s*/?>|</?(?:p|li|ul|ol|div)[^>]*>|[\r\n\u2022|]+", re.sub(r"[ \t\u00a0]+", " ", text), flags=re.I):
+        s = re.sub(r"<[^>]+>|\s+", " ", s or "").strip()
+        s = re.sub(r"\s+", " ", s)
         times = _TIME.findall(s)
         if not times or not _CLAIM.search(s):
             maybe += [s] if times and _MAYBE.search(s) else []
             continue
+        kind = "research" if re.search(r"research|investigat", s, re.I) and not re.search(r"report|submit|must be made", s, re.I) else "report"
+        plain = re.sub(r"(within (?:\w+ )?\(?\d+\)? (?:calendar )?days?) after\b", r"\1 of", s, flags=re.I)
         for n, unit in times:
             start = "month" if re.search(r"order\s+month|month\s+of\s+(the\s+|your\s+)?(order|purchase)", s, re.I) else "order" if re.search(r"\border|\bpurchase|\btransaction", s, re.I) else ""
-            sure = n.isdigit() and 7 <= int(n) <= 180 and re.search(r"^(calendar )?days?$", unit, re.I) and start and not _NOT_THE_ORDER.search(s)
-            found.append((str(int(n)) if sure else "?", start, s))
+            sure = (n.isdigit() and 7 <= int(n) <= 180 and re.search(r"^(calendar )?days?$", unit, re.I) and start and _LIMIT.search(plain)
+                    and not _WAIT.search(plain) and not _NOT_THE_ORDER.search(s))
+            found.append((str(int(n)) if sure else "?", start, kind, s))
     if not found:
-        return ("look", "", " / ".join(maybe)) if maybe else ("", "", "")
-    if len({f[:2] for f in found}) > 1:
-        return "?", "", " / ".join(f[2] for f in found)
-    return found[0] if found[0][0] != "?" else ("?", "", found[0][2])
+        return ("look", "", "", " / ".join(maybe)) if maybe else ("", "", "", "")
+    if len({f[:2] for f in found}) > 1 or found[0][0] == "?":
+        return "?", "", "", " / ".join(f[3] for f in found)
+    return found[0]
 
 
 def see(store, page):
@@ -58,7 +66,7 @@ def see(store, page):
         m = re.search(r'"terms_body_text":"((?:[^"\\]|\\.)*)"', page)
         text = html.unescape(json.loads('"' + m.group(1) + '"')).strip() if m else ""
         if text:
-            _new[store] = window(text)[:2]
+            _new[store] = window(text)[:3]
     except Exception:
         pass
 
@@ -72,10 +80,10 @@ def save(day=None):
     """Write what see() has gathered. Never raises; returns how many stores were read."""
     try:
         day, all_, n = str(day or datetime.date.today()), load(), len(_new)
-        for store, (days, start) in _new.items():
+        for store, (days, start, kind) in _new.items():
             old = all_.get(store)
             same = old and (old["days"], old["from"]) == (days, start)
-            all_[store] = {"store": store, "days": days, "from": start, "read": day, "since": old["since"] if same else day}
+            all_[store] = {"store": store, "days": days, "from": start, "kind": kind, "read": day, "since": old["since"] if same else day}
         if n:
             tmp = FILE.with_suffix(".new")
             with tmp.open("w", newline="") as f:
@@ -93,8 +101,8 @@ def save(day=None):
 def main():
     if sys.argv[1:]:
         for f in sys.argv[1:]:
-            d, start, s = window(Path(f).read_text())
-            print(f"{Path(f).stem:24} {d or '-':>3} {start:6} {s[:200]}")
+            d, start, kind, s = window(Path(f).read_text())
+            print(f"{Path(f).stem:24} {d or '-':>4} {start:6} {kind:9} {s[:200]}")
         return
     rows = list(load().values())
     less = sorted((r for r in rows if r["days"].isdigit() and int(r["days"]) < 90), key=lambda r: (int(r["days"]), r["store"].lower()))

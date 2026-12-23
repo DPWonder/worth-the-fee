@@ -57,17 +57,17 @@ Rakuten separates two cases.
 
 - The item, category or brand is excluded at that store. Each store's rate this morning is on [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/); a store showing no cash back that day pays nothing on any item.
 - You used a coupon code that Rakuten did not list.
-- The order was returned or canceled. A partial return is adjusted.
+- The order was returned or canceled. A partial return is adjusted, or voids the cash back of the whole order at some stores, Nike and HP among them.
 - It was a gift card purchase. Most are excluded, and some stores exclude orders paid with a gift card.
 - For travel, the booking was changed after it was made. Rakuten says any change voids the cash back.
 
 A preorder earns when the item ships, not when it is ordered, and an order that ships in parts may show as separate amounts, according to Rakuten's blog.
 
-Taxes and shipping never earn cash back, and a category may pay less than the headline "up to" rate, so a smaller amount is not always an error. The rate can also have changed since you looked: the box at the top of this page shows the rate we read on the morning of your order, and our [rate history](/rakuten-rate-history/) keeps every reading since late November 2026.
+Taxes and shipping never earn cash back, and a category may pay less than the headline "up to" rate, so a smaller amount is not always an error. The rate can also have changed since you looked: for orders since November 24, 2026 the box at the top of this page shows the rate read that morning, and our [rate history](/rakuten-rate-history/) keeps every reading.
 
 ## How to submit a claim, step by step
 
-1. Wait 48 hours after the order. For travel, wait until after the trip unless you booked at Expedia.
+1. Wait 48 hours after the order. For travel, wait until after the trip (5 days at Expedia), but never past your last day: if the trip ends later, contact Rakuten before that day.
 2. Open the store's page on Rakuten and read "See all Terms & Exclusions". If your item or payment type is excluded there, there is nothing to claim.
 3. Check your Rakuten account for a shopping trip on that date. In the iOS and Android apps the page is called Shopping Trips, and Rakuten says it lists every place you activated cash back, whether or not you bought.
 4. Gather the order confirmation email. Rakuten's blog lists what to keep: retailer name, order number, date, items purchased and total amount, plus the full itinerary for travel.

@@ -50,7 +50,7 @@ If the whole order is returned, the cash back in the third column is gone. The l
 
 {{earnrows:100|Macy's=Macy's|Nike=Nike|Sephora=Sephora|LEGO=LEGO|Kate Spade=Kate Spade|Apple=Apple|Target=Target}}
 
-The sums count items that earn the full rate, before tax and shipping. If only a part goes back, the terms pay on what you kept (section 7.1), but the help page says a partial return "may void Cash Back." Every store is on [Rakuten rates today](/rakuten-cash-back-rates-today-by-store/).
+The sums count items that earn the full rate, before tax and shipping. If only a part goes back, the terms pay on what you kept (section 7.1), but the help page says a partial return "may void Cash Back." At Nike and HP it does, for the whole order (their terms on Rakuten, read December 22, 2026). Every store is on [Rakuten rates today](/rakuten-cash-back-rates-today-by-store/).
 
 ## Why an exchange can cost more than a return
 
