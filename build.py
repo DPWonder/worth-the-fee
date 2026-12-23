@@ -2967,6 +2967,31 @@ CALC = {
 }
 
 
+# What each Amex Platinum credit still has in 2026 for a card opened in the last days of December (periods read on Amex's own card page, December 23, 2026).
+# Memberships and the ring are left out: paying for them twice within days is not something a reader would do anyway.
+CALC_DEC = {"Hotel credit (prepaid Fine Hotels + Resorts, The Hotel Collection or Airbnb Luxe via Amex Travel)": 300, "Resy restaurants": 100,
+            "Digital entertainment (streaming)": 25, "lululemon": 75, "Airline incidental fees": 200, "Uber Cash": 35}
+CALC_DEC_LAST = "2026-12-31"   # the section leaves the page with the first build after this day; the script hides it at midnight
+
+
+def calc_december():
+    """The fee calculator's answer to "December or January?", gone by itself on January 1."""
+    if date.today().isoformat() > CALC_DEC_LAST:
+        return ""
+    assert set(CALC_DEC) <= {c[0] for c in CALC["amex"]["credits"]}, "CALC_DEC names a credit the calculator does not have"
+    return f"""<section id="decjan"><h2>Open the Amex Platinum in December or in January?</h2>
+<p>December pays only if you would use some of these six credits by December 31 anyway. They run by month, quarter, half-year or calendar year, so a card opened now may still use the end of 2026, and they start again on January 1. At most that is ${sum(CALC_DEC.values())} more; the ${CALC["amex"]["fee"]} fee is the same in either month.</p>
+<p id="decsum" aria-live="polite"><strong>Score the credits above</strong> and your own December figure shows here.</p>
+<table><thead><tr><th>Credit</th><th>Left in 2026, at most</th><th>What it asks</th></tr></thead><tbody>
+<tr><td>Hotel</td><td>$300</td><td>A prepaid booking through Amex Travel. The day you book counts, not the day you stay</td></tr>
+<tr><td>Airline fees</td><td>$200</td><td>Pick one airline first. Bags and seats, not tickets</td></tr>
+<tr><td>Resy</td><td>$100</td><td>Enroll first, then pay at a US Resy restaurant</td></tr>
+<tr><td>lululemon</td><td>$75</td><td>Enroll first. US stores and lululemon.com, no outlets</td></tr>
+<tr><td>Uber Cash</td><td>$35</td><td>Add the card to your Uber account. US rides and orders</td></tr>
+<tr><td>Streaming</td><td>$25</td><td>Enroll first. Only the services Amex names</td></tr></tbody></table>
+<p>What can spoil it: you need the card number in time. Amex's page says approved applicants who are eligible can use an instant card number the same day; it does not promise one to everybody. Whether a charge made on December 31 that posts in January still counts for 2026 is not confirmed, so leave a few days. Would use none of the six by then? Waiting loses nothing here. Amounts and periods read on Amex's own Platinum page on December 23, 2026; the hotel booking rule is reported by One Mile at a Time. Memberships and the Oura ring are left out.</p></section>"""
+
+
 def calc_read():
     """One sentence: when the calculator's amounts were read, card by card where the days differ."""
     days = {}
@@ -5878,6 +5903,7 @@ def build():
 <p id="calccta"></p><p class="fine" id="calcmore"></p></div>
 </div>
 <noscript><p>The calculator needs JavaScript. The same sums are on <a href="{BASE}amex-platinum-credits-real-value/">the Amex Platinum credits page</a> and <a href="{BASE}chase-sapphire-reserve-credits-real-value/">the Sapphire Reserve credits page</a>.</p></noscript>
+{calc_december()}
 <h2>How to score a credit</h2>
 <ul><li><strong>All of it:</strong> you already pay for this, in the pieces the credit comes in.</li>
 <li><strong>Half:</strong> you would use it sometimes, or would pay less for it yourself.</li>
@@ -5886,7 +5912,9 @@ def build():
 <p>Lounges and hotel status (on the cards that have them), travel insurance, points earned and any welcome offer are not counted, because their value depends on how you travel. If the result is below zero, the gap is what you would pay each year for those. This page is information, not financial advice.</p>
 <script>
 (function(){{
-var D={calc_js},cur=null,state={{}},used=false;
+var D={calc_js},cur=null,state={{}},used=false,DEC={json.dumps(CALC_DEC)},ds=document.getElementById('decjan');
+function dec(){{if(!ds)return;ds.hidden=cur!=='amex'||new Date()>=new Date(2027,0,1);var t=0;D.amex.credits.forEach(function(r,i){{if(DEC[r[0]])t+=DEC[r[0]]*state[i];}});
+ document.getElementById('decsum').innerHTML=!used?'<strong>Score the credits above</strong> and your own December figure shows here.':t>0?'On your scores: up to <strong>'+money(t)+'</strong> before January 1, if every charge is made in time.':'On your scores none of the six would be used by December 31: <strong>waiting until January loses nothing here</strong>.';}}
 var rows=document.getElementById('calcrows'),run=document.getElementById('calcrun');
 if(window.IntersectionObserver)new IntersectionObserver(function(e){{run.classList.toggle('off',e[e.length-1].isIntersecting);}},{{threshold:0.3}}).observe(document.getElementById('calcout'));
 run.addEventListener('click',function(){{document.getElementById('calcout').scrollIntoView({{block:'center'}});}});
@@ -5900,6 +5928,7 @@ function draw(k){{cur=k;state={{}};used=false;var c=D[k],h='';
  sum();}}
 function sum(){{var c=D[cur],tot=0;c.credits.forEach(function(r,i){{tot+=r[1]*state[i];}});
  if(tot>0)used=true;
+ if(cur==='amex')dec();else if(ds)ds.hidden=true;
  var net=tot-c.fee,box=document.getElementById('calcout');
  var go=function(cls,pos){{return '<a class="'+cls+'" rel="sponsored nofollow" data-go="'+c.cta+'" data-pos="'+pos+'" href="{BASE}go/'+c.cta+'/">'+c.button+'</a>';}};
  var more='Referral link: we earn if you are approved. <a href="'+c.more+'">How these credits work and who should skip the card</a>.';
