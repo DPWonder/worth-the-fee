@@ -24,7 +24,7 @@ A "was" label appears when a rate has been raised. This page had none, two days 
 
 ## What is excluded
 
-Rakuten's terms for The North Face list these:
+Rakuten's terms for The North Face, read {{terms:The North Face}}, list these:
 
 | Earns nothing | Detail given in the terms |
 |---|---|
@@ -33,7 +33,7 @@ Rakuten's terms for The North Face list these:
 | Gift cards | No further detail |
 | Orders over $2,000 | No further detail |
 | The North Face Renewed | Purchases made through the resale program |
-| Orders combined with coupon codes | See below |
+| Orders combined with coupon codes, promotional discounts or employee discounts | See below |
 | Orders outside the US site | Orders placed through other countries void cash back |
 
 The terms give the Icon & Core names as examples. They do not give a full list, so which other products fall in that group is not confirmed. The activation page on the day of purchase is the place to look.
@@ -42,7 +42,7 @@ The terms give the Icon & Core names as examples. They do not give a full list, 
 
 Many store pages on Rakuten say that codes not listed on Rakuten may void cash back. The North Face terms go further: cash back is not available when combined with coupon codes. No exception for codes listed on Rakuten is given.
 
-On November 25, 2026, the same page listed offers at 2% cash back that look like discounts: 10% off for students, 10% off for teachers, and 30% off a $250 order for XPLR Pass members. Whether those discounts count as coupon codes under the terms is not confirmed.
+On November 25, 2026, the same page listed offers at 2% cash back that look like discounts: 10% off for students, 10% off for teachers, and 30% off a $250 order for XPLR Pass members. The terms rule out "promotional discounts" as well as codes, so do not count on cash back with one of them; no program is named.
 
 ## XPLR Pass
 

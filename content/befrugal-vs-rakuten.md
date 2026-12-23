@@ -5,6 +5,7 @@ description: "Rakuten vs BeFrugal at {{bf:both}} stores on {{bf:day}}: BeFrugal'
 topic: more
 cta: rakuten, befrugal
 checked: 2026-12-21
+checked_by: hand
 ---
 
 **Rakuten vs BeFrugal, which pays more?** {{bf:verdict}} On {{bf:day}}, BeFrugal showed the higher headline cash back rate at {{bf:higher}} of the {{bf:both}} stores this site reads on both, Rakuten at {{bf:rakuten}}, and {{bf:same}} were the same. The other {{bf:notcompared}} showed a dollar amount on one site and were not compared. The count swings with each site's promotions: on December 14 the two were level at 134 stores each, after Rakuten's headline rate had risen at many stores (Nike 4% to 10%, Ulta 2% to 10%, Macy's 8% to 10%), and on December 5 BeFrugal led at 229 stores against 44. These are headline rates and many are "up to" rates, so the higher headline is not always the higher payout.
@@ -13,7 +14,7 @@ checked: 2026-12-21
 
 Much of BeFrugal's lead comes from a raise of about 5 points at some 200 stores. On one morning, December 2, it was missing (Old Navy 4%, Petco 2%, Chewy 1%), and the same 320 stores split 158 for BeFrugal and 103 for Rakuten. The next morning it was back (9%, 7% and 6%), and it has held: of the 206 stores that gained about 5 points that day, 203 showed that rate or a higher one on December 22. Without those 5 points BeFrugal would still have led on December 22, at 151 stores against 86. BeFrugal's own Kohl's page, read on the evening of December 5, showed "7.1% Cash Back" marked "was 2%", so BeFrugal presents these as raised rates; when the raise ends is not stated there, so look at the rate on the day you order. The steadier difference is the payout: BeFrugal pays on request from $0.01 by PayPal, direct deposit, Venmo or Zelle, while Rakuten pays on four fixed dates a year once at least $5 is confirmed.
 
-This page is information, not financial advice. When checked on December 21, 2026, Rakuten's referral offer was a $50 bonus after you join and spend $50 on qualifying purchases within 90 days; Rakuten's terms give December 31, 2026 as the last day to join on this offer. The buttons on this page are this site's own refer-a-friend links; what each pays the person who runs this site is stated beside the button.
+This page is information, not financial advice. When checked on {{rkbonus:day}}, Rakuten's referral offer was a {{rkbonus:now}} bonus after you join and spend {{rkbonus:spend}} on qualifying purchases within {{rkbonus:window}}. {{rkbonus:ends}} The buttons on this page are this site's own refer-a-friend links; what each pays the person who runs this site is stated beside the button.
 
 ## The count by morning, from December 3
 

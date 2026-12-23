@@ -5,6 +5,7 @@ description: "Middle Rakuten rate on {{rates_read}}: {{avg:median}}. Of {{wait:s
 topic: rakuten
 cta: rakuten
 checked: 2026-12-21
+checked_by: hand
 ---
 
 If a store you need shows 10% or more on Rakuten today, buy today: in this site's daily readings, {{wait:highdown}}% of rates that high were lower a week later and {{wait:highup}}% went higher. If it shows under 5% and the order can wait, look again each morning: {{wait:lowup}}% of rates that low were higher on at least one of the next seven mornings, often for one morning only. The typical (middle) rate on {{rates_read}} was {{avg:median}}, across {{avg:pct}} stores showing a percentage.
@@ -26,7 +27,7 @@ So most raises came together, on two Mondays, and were gone on Tuesday. Monday, 
 
 These are holiday-season readings, one a day. A rate can rise and fall between two mornings, and January may behave differently: **not confirmed**. One store's own record, day by day, is on [Rakuten rate history](/rakuten-rate-history/).
 
-This page is information, not financial advice. When checked on December 21, 2026, Rakuten's referral offer was a $50 bonus after you join and spend $50 on qualifying purchases within 90 days; Rakuten's terms give December 31, 2026 as the last day to join on this offer. For every store's rate this morning, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
+This page is information, not financial advice. When checked on {{rkbonus:day}}, Rakuten's referral offer was a {{rkbonus:now}} bonus after you join and spend {{rkbonus:spend}} on qualifying purchases within {{rkbonus:window}}. {{rkbonus:ends}} For every store's rate this morning, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
 ## What a typical rate is
 

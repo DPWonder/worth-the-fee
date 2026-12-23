@@ -23,7 +23,7 @@ So most raises came together, on two Mondays, and were gone on Tuesday. Monday, 
 
 These are holiday-season readings, one a day. A rate can rise and fall between two mornings, and January may behave differently: **not confirmed**. One store's own record, day by day, is on [Rakuten rate history](/rakuten-rate-history/).
 
-This page is information, not financial advice. When checked on December 21, 2026, Rakuten's referral offer was a $50 bonus after you join and spend $50 on qualifying purchases within 90 days; Rakuten's terms give December 31, 2026 as the last day to join on this offer. For every store's rate this morning, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
+This page is information, not financial advice. When checked on December 22, 2026, Rakuten's referral offer was a $50 bonus after you join and spend $50 on qualifying purchases within 90 days. The terms on Rakuten's refer-a-friend page, read December 22, 2026, give 11:59 PM Pacific on December 31, 2026 as the last moment to join. For every store's rate this morning, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
 ## What a typical rate is
 

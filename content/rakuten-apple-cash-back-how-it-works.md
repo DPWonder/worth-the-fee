@@ -5,17 +5,16 @@ description: Yes: 2% on December 13, 2026, as on all 20 mornings read since Nov 
 topic: rakuten
 cta: rakuten
 checked: 2026-12-13
+checked_by: hand
 ---
 
-Yes, Apple is on Rakuten: 2% cash back on Sunday, December 13, 2026, the same as on all 20 mornings this site has read it since November 24, and only on accessories, Apple Refurbished products, AppleCare+ and Beats (terms read December 2). A new iPhone, Mac, iPad, Apple Watch or AirPods earns nothing.
+Yes, Apple is on Rakuten: 2% cash back on Sunday, December 13, 2026, the same as on all 20 mornings this site has read it since November 24, and only on accessories, Apple Refurbished products, AppleCare+ and Beats (terms read December 23). A new iPhone, Mac, iPad, Apple Watch or AirPods earns nothing.
 
-This page is information, not financial advice. Rates change daily, so check Apple's page on Rakuten on the day you buy. For this morning's rates at every store this site reads, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/), and for electronics stores only, [Rakuten electronics cash back today](/rakuten-electronics-cash-back-today/). On December 8, 2026, the three sites this site reads each morning showed Apple at 2% on Rakuten, 0.5% on Capital One Shopping and no cash back on BeFrugal; every store side by side is on [which cash back site pays most today](/which-cash-back-site-pays-most-today/).
+This page is information, not financial advice. Rates change daily, so check Apple's page on Rakuten on the day you buy. For this morning's rates at every store this site reads, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/), and for electronics stores only, [Rakuten electronics cash back today](/rakuten-electronics-cash-back-today/). On December 8, 2026, the three sites compared that morning showed Apple at 2% on Rakuten, 0.5% on Capital One Shopping and no cash back on BeFrugal; every store side by side is on [which cash back site pays most today](/which-cash-back-site-pays-most-today/).
 
-For a new Rakuten member, the joining offer is separate from Apple's rate: when checked on December 21, 2026, Rakuten's referral offer was a $50 bonus after joining and spending $50 on qualifying purchases within 90 days, and Rakuten's terms give December 31, 2026 as the last day to join on this offer.
+For a new Rakuten member, the joining offer is separate from Apple's rate: when checked on {{rkbonus:day}}, Rakuten's referral offer was a {{rkbonus:now}} bonus after joining and spending {{rkbonus:spend}} on qualifying purchases within {{rkbonus:window}}. {{rkbonus:ends}}
 
-## What Rakuten's Apple page shows today
-
-Read on December 2, 2026:
+## What Rakuten's Apple page showed on December 2, 2026
 
 | Point | Apple on December 2, 2026 |
 |---|---|
@@ -44,7 +43,7 @@ Rakuten's terms for Apple say cash back "is only available on Accessories, Apple
 | Beats by Dre | Apple Vision Pro and its accessories |
 | AppleCare+ (paid up front) | Gift cards (buying or redeeming) and gift wrap |
 
-Also excluded: Apple displays (Pro Display XDR and Studio Display), Apple Developer Programs, AppleCare+ paid as a monthly subscription, AppleCare One subscriptions, resale orders, and orders through Apple's Employee Purchase Program or its Government or Veterans and Military stores. The terms and categories were the same as on November 28, 2026, when this page last read them in full.
+Also excluded: Apple displays (Pro Display XDR and Studio Display), Apple Developer Programs, AppleCare+ paid as a monthly subscription, AppleCare One subscriptions, resale orders, and orders through Apple's Employee Purchase Program or its Government or Veterans and Military stores. The terms, read again on {{terms:Apple}}, say what they said on November 28 and December 2, 2026.
 
 ## Every reading of Apple, next to other electronics stores
 
@@ -122,7 +121,7 @@ Rakuten cash back comes on top of whatever the card earns; see [stacking with ca
 ## Quick answers
 
 **Is Apple on Rakuten?**
-Yes. Apple was listed at 2% on December 13, 2026, for accessories, Apple Refurbished products, AppleCare+ and Beats only (terms read December 2).
+Yes. Apple was listed at 2% on December 13, 2026, for accessories, Apple Refurbished products, AppleCare+ and Beats only (terms read December 23).
 
 **Does a new iPhone earn Rakuten cash back at Apple?**
 No. iPhone was on the excluded list on December 2, 2026, and Best Buy's terms excluded iPhones too.

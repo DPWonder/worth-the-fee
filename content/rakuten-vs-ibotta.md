@@ -5,13 +5,14 @@ description: Read December 2, 2026: Rakuten pays a percentage of online orders, 
 topic: rakuten
 cta: rakuten, fetch
 checked: 2026-12-02
+checked_by: hand
 ---
 
 As read on December 2, 2026, Rakuten pays a percentage of an order you start from its site (at Macy's {{rate:Macy's}} when read on {{rates_read}}), sent four times a year once you have $5, while Ibotta pays fixed amounts on specific items you add to a list, proven with a receipt or a linked store loyalty account and withdrawn on request once you have $20. You can hold both accounts; they compete only on online orders, where one tracked click gets the credit.
 
 This page is information, not financial advice. Every figure below was read on each company's own pages on December 2, 2026; Rakuten rates are this site's own readings of Rakuten's store pages that day. For this morning's rates see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
-New to Rakuten: when checked on December 21, 2026, Rakuten's referral offer was a $50 bonus after you join and spend $50 on qualifying purchases within 90 days, and its terms give December 31, 2026 as the last day to join on this offer.
+New to Rakuten: when checked on {{rkbonus:day}}, Rakuten's referral offer was a {{rkbonus:now}} bonus after you join and spend {{rkbonus:spend}} on qualifying purchases within {{rkbonus:window}}. {{rkbonus:ends}}
 
 ## Side by side
 

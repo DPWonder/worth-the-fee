@@ -90,6 +90,14 @@ def main():
             print(f"NOTE: {len(look)} store(s) have a sentence about a time that nobody has looked at yet (claims.py): {', '.join(look[:8])}.")
     except Exception as e:
         print("NOTE: the times to report missing cash back could not be looked at:", type(e).__name__)
+    try:
+        import terms_seen
+        wait = terms_seen.changed()
+        if wait:
+            print(f"NOTE: {len(wait)} store(s) changed their terms since a person compared our page with them (terms_seen.py): "
+                  + "; ".join(f"{s} {'/' + p + '/ ' if p else ''}since {d}" for s, p, d in wait[:8]) + ". Read the new text, mend the page, then: terms_seen.py read \"<store>\" <page>")
+    except Exception as e:
+        print("NOTE: the stores' terms could not be compared:", type(e).__name__)
 
 
 if __name__ == "__main__":

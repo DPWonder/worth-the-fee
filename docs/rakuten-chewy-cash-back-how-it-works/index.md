@@ -96,7 +96,7 @@ This site's tracker reads Chewy's headline rate on Rakuten every morning:
 | December 2 | 4% |
 | December 3 | 4% |
 
-The rate fell to its usual 2% for one morning, November 26, then climbed to 15% by Cyber Monday. On the $80 food order above, 15% would have been $12.00, more than the repeat Autoship discount; at the December 3 rate of 4% it is $3.20. The exclusion list read on December 3 was the same as on November 22: pet prescriptions, flea and tick products, Chewy+, gift cards and Autoship after the first order. The terms still carry no coupon-code line.
+The rate fell to its usual 2% for one morning, November 26, then climbed to 15% by Cyber Monday. On the $80 food order above, 15% would have been $12.00, more than the repeat Autoship discount; at the December 3 rate of 4% it is $3.20. The exclusion list read on December 23, 2026 was the same as on November 22 and December 3: pet prescriptions, flea and tick products, Chewy+, gift cards and Autoship after the first order. The terms still carry no coupon-code line.
 
 How Chewy compared with Petco and PetSmart over the same week is on [Chewy, Petco or PetSmart on Rakuten](/rakuten-pet-store-rates-chewy-petco-petsmart-this-week/).
 
@@ -112,7 +112,7 @@ For every store's rate this morning, see [Rakuten rates today, by store](/rakute
 
 ## Does a first order at Chewy count toward Rakuten's $50 bonus?
 
-**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed 2% at Chewy on December 22, 2026: a $100 order earns $2.00 in cash back and more than covers the $50 to spend. Rakuten's terms for Chewy, read December 2, 2026: pet prescriptions, flea and tick products and Autoship orders after the first earn nothing. What earns nothing does not count toward the bonus. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
+**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed 2% at Chewy on December 22, 2026: a $100 order earns $2.00 in cash back and more than covers the $50 to spend. Rakuten's terms for Chewy, read December 23, 2026: pet prescriptions, flea and tick products and Autoship orders after the first earn nothing. What earns nothing does not count toward the bonus. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
 
 ## Quick answers
 

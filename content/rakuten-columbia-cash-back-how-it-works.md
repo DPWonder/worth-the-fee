@@ -25,15 +25,16 @@ On November 25, 2026, the page showed 2% with no "was" label and no rate by cate
 
 ## What is excluded
 
-Rakuten's terms for Columbia list these as earning nothing:
+Rakuten's terms for Columbia, read {{terms:Columbia}}, list these as earning nothing:
 
 - Gift cards
 - The part of an order paid for with gift cards
 - Prodeal and Pro Purchase orders
 - Partner, employee and friends-and-family discounted portal purchases
 - The Star Wars Collection
-- Citadell Shell and Saudan jackets (first seen in the terms on December 5, 2026)
 - Orders deemed to be placed by resellers
+
+Citadell Shell and Saudan jackets were on this list on December 5, 2026, the day of the 22% rate. The newest terms no longer name them.
 
 The terms do not say how an order is judged to be from a reseller. That is not confirmed.
 
@@ -61,7 +62,7 @@ Prices are those shown on Rakuten's Columbia page on the day named. The 22% colu
 | Women's Karis Gale Hooded Jacket (November 25) | $45.00 | $0.90 | $9.90 |
 | Men's Cascadian Peaks Insulated Jacket (November 25) | $72.00 | $1.44 | $15.84 |
 | Men's Alpine Action II Jacket (November 25) | $90.00 | $1.80 | $19.80 |
-| Star Wars Collection item, Citadell or Saudan jacket, or gift card | Any | $0 | $0 |
+| Star Wars Collection item or gift card | Any | $0 | $0 |
 
 Taxes and shipping do not count, under Rakuten's general rules.
 

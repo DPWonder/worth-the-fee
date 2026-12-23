@@ -40,7 +40,7 @@ The listing says cash back is added to the Rakuten account in a few days.
 
 ## What is excluded
 
-Rakuten's terms for Ulta, read on December 1, 2026:
+Rakuten's terms for Ulta, read December 23, 2026:
 
 | Excluded | What it means in practice |
 |---|---|
@@ -108,7 +108,7 @@ Cash back also comes on top of what your credit card earns; see [stacking with c
 Yes. 2% on December 15, 2026, down from 10% on December 14. Ulta showed 10% on December 14, 2026, up from 6% on December 11 to 13 and its usual 2% on December 2 to 10. It was 15% on Cyber Monday. Rates change daily.
 
 **Which brands are excluded at Ulta?**
-Dior was the only brand named in the terms read on December 1, 2026. Marketplace items are also excluded.
+Dior is the only brand named in the terms, read December 23, 2026. Marketplace items are also excluded.
 
 **Do Ulta gift cards earn cash back?**
 No. The terms exclude any gift card, including e-gift cards.

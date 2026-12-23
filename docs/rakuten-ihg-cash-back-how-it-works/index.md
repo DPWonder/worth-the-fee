@@ -81,7 +81,7 @@ Card rewards are separate and come on top; see [stacking with card rewards](/rak
 
 ## Does a first order at IHG count toward Rakuten's $50 bonus?
 
-**Not confirmed for a trip, so place another order first.** Rakuten's help page gives 45 to 120 days after the booking for travel to be confirmed, and its terms do not say whether one confirmed more than 90 days after joining still counts toward the $50. Rakuten showed up to 5% at IHG on December 22, 2026. Its terms for IHG, read December 2, 2026: rooms paid with points and special negotiated rates earn nothing, and a change made at the hotel voids the cash back. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
+**Not confirmed for a trip, so place another order first.** Rakuten's help page gives 45 to 120 days after the booking for travel to be confirmed, and its terms do not say whether one confirmed more than 90 days after joining still counts toward the $50. Rakuten showed up to 5% at IHG on December 22, 2026. Its terms for IHG, read December 23, 2026: rooms paid with points and special negotiated rates earn nothing, and a change made at the hotel voids the cash back. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
 
 ## Quick answers
 

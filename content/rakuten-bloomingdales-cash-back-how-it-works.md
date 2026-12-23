@@ -31,7 +31,7 @@ A "was" label means the rate has been raised above the store's usual rate. Here 
 
 ## What is excluded
 
-Rakuten's terms for Bloomingdale's list these as earning nothing:
+Rakuten's terms for Bloomingdale's, read {{terms:Bloomingdale's}}, list these as earning nothing:
 
 | Earns nothing | Note |
 |---|---|
@@ -41,6 +41,7 @@ Rakuten's terms for Bloomingdale's list these as earning nothing:
 | Phone orders | Also orders through a style advisor or customer service |
 | Five or more of the same item | Counted per order |
 | Reselling | Orders the store deems to be for resale |
+| Orders outside the US site | An order placed through another country voids the cash back; this line was not in the terms on December 3 |
 
 The terms name no excluded brands or departments. Whether every brand sold on the site earns the full rate is not confirmed beyond that.
 

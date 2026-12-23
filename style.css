@@ -104,7 +104,9 @@ section h2, .related h2 { font-size: 28px; margin: 0 0 24px; }
 .meta a { color: var(--muted); }
 .disclosure { background: var(--fog); border-radius: 10px; padding: 10px 14px; font-size: 14px; color: var(--muted); }
 .answer { background: var(--tint); border-radius: 14px; padding: 20px 22px; margin: 20px 0 24px; }
-.answer p:last-child { margin-bottom: 0; font-size: 19px; line-height: 1.55; font-weight: 500; }
+.answer p:last-child { margin-bottom: 0; }
+/* The first paragraph is the answer and is set larger; what follows it (the record of earlier days, a link) is not. Until December 23 the LAST paragraph was the large one: on store pages an old day stood larger than the newest reading. */
+.answer .eyebrow + p, .answer > p:first-child:not(.eyebrow) { font-size: 19px; line-height: 1.55; font-weight: 500; }
 .tablewrap { overflow-x: auto; margin: 0 0 22px; border: 1px solid var(--line); border-radius: 12px; }
 table { border-collapse: collapse; width: 100%; font-size: 15px; }
 th, td { text-align: left; padding: 10px 14px; border-bottom: 1px solid var(--line); vertical-align: top; }

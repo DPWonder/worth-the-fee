@@ -16,6 +16,7 @@ import extras_chase
 import extras_claims
 import extras_data
 import extras_fsa
+import terms_seen
 import extras_payday
 import extras_offers
 import extras_exclusions
@@ -865,6 +866,7 @@ def live_tokens(text, where=""):
         return text
     text = extras_claims.tokens(text, where)   # how long each store lets a member report missing cash back (owner 2026-12-22)
     text = extras_fsa.tokens(text)   # how many FSA plans name which day (owner 2026-12-23)
+    text = terms_seen.tokens(text)   # the newest morning on which a store's terms were still the text a person compared with the page (owner 2026-12-23)
     text = item_tokens(chase_tokens(amex_tokens(until_tokens(text, where), where), where), where)
     text = bonus_tokens(card_tokens(wait_tokens(bf_tokens(text, where), where), where), where)
     text = payday_tokens(raises.fill(text, where))   # owner 2026-12-21: how long raised rates last, counted from every morning's reading
@@ -1329,8 +1331,11 @@ def _store_terms():
     if not p.exists():
         return {}
     with open(p, newline="", encoding="utf-8") as f:
-        return {r["store"]: (r["read"], r["short"].strip(), [x.strip() for x in r["items"].split("|") if x.strip()])
-                for r in csv.DictReader(f)}
+        rows = list(csv.DictReader(f))
+    # owner 2026-12-23: a row that a person has compared with the text of the store's terms carries the newest morning on which that text was still the same (terms_seen.py)
+    same = terms_seen.read()
+    return {r["store"]: (max(r["read"], terms_seen.day(r["store"]).isoformat()) if r["store"] in same else r["read"],
+                         r["short"].strip(), [x.strip() for x in r["items"].split("|") if x.strip()]) for r in rows}
 
 
 STORE_TERMS = _store_terms()
@@ -5261,6 +5266,11 @@ def build():
         if sr and date.fromisoformat(sr[2]) > date.fromisoformat(str(pg.get("checked", sr[2]))):
             # the rate at the top was read this morning; the rest of the page keeps the day it was last read
             stamp = f'Rate read {date.fromisoformat(sr[2]).strftime("%B %-d, %Y")}. Other facts checked {nice}'
+            seen = terms_seen.for_page(pg["slug"])
+            if seen:   # owner 2026-12-23: the store's terms have a day of their own, moved by every morning on which their text was the same
+                rate_day, terms_day = date.fromisoformat(sr[2]).strftime("%B %-d, %Y"), seen.strftime("%B %-d, %Y")
+                stamp = (f'Rate and store terms read {rate_day}. Other facts checked {nice}' if rate_day == terms_day else
+                         f'Rate read {rate_day}, store terms {terms_day}. Other facts checked {nice}')
         if mt:
             stamp = f'Rates read {mt["long"]}. Other facts checked {nice}'
         content = (

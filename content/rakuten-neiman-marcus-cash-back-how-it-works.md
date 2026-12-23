@@ -42,7 +42,7 @@ The terms do not define "jewelry". Whether fashion jewelry is treated differentl
 
 The terms say that using coupon or promo codes not listed on Rakuten "will void" cash back. Many store pages say "may void"; this one is firmer.
 
-The page does not fully agree with itself. Its summary section says Neiman Marcus coupons can be combined with cash back. Its question-and-answer section says outside codes can void it. The terms are the stricter reading: one code from outside Rakuten is enough to lose the 15%.
+The page does not fully agree with itself. Its summary section says Neiman Marcus coupons can be combined with cash back. Its question-and-answer section says outside codes can void it. The terms are the stricter reading: one code from outside Rakuten is enough to lose the cash back.
 
 ## InCircle points
 

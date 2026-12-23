@@ -5,6 +5,7 @@ description: "Link a Visa, Mastercard or Amex card, add the store's offer, pay w
 topic: rakuten
 cta: rakuten, fetch
 checked: 2026-12-13
+checked_by: hand
 ---
 
 To use Rakuten in store, link a Visa, Mastercard or American Express card to your Rakuten account, add the store's in-store offer before you shop, and pay at the register with that card; on December 13, 2026, Rakuten's in-store page showed 30 store offers in the part of the list that loaded, from 2% to 22.5% back plus $10 back at Macy's on a purchase of $100 or more. No receipt is scanned.
@@ -21,7 +22,7 @@ To use Rakuten in store, link a Visa, Mastercard or American Express card to you
 | Macy's $10 offer | Ran through December 16, 2026, on $100 or more, per Rakuten's Macy's page |
 | When it shows | Pending within a few days; confirmed typically 3 to 14 weeks after the purchase |
 
-This page is information, not financial advice. When checked on December 21, 2026, Rakuten's referral offer was a $50 bonus after you join and spend $50 on qualifying purchases within 90 days; Rakuten's terms give December 31, 2026 as the last day to join on this offer.
+This page is information, not financial advice. When checked on {{rkbonus:day}}, Rakuten's referral offer was a {{rkbonus:now}} bonus after {{rkbonus:spend}} of qualifying purchases within {{rkbonus:window}}. {{rkbonus:ends}}
 
 In-store offers change often; trust the figure in the Rakuten app on the day you shop. Online rates are read every morning on [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/), with the day's moves on [Rakuten rate changes today](/rakuten-cash-back-rate-changes-today/) and the top online figures on [stores at their highest rate today](/rakuten-stores-at-highest-rate-today/). New to Rakuten? [How Rakuten works, step by step](/how-does-rakuten-work-step-by-step/) covers the online side.
 

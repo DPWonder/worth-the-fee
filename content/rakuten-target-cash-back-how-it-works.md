@@ -57,7 +57,7 @@ Rakuten's terms for Target work as an allow list. Only the named categories earn
 | | Target Circle 360, contract mobile, SweetJOJO |
 | | Drive Up items and orders |
 
-The terms carry one limited-time exception: select Procter & Gamble products in otherwise excluded categories are eligible. The products named on December 1 were two diaper brands, Venus, Gillette, Braun and Swiffer. How long the exception lasts is not confirmed.
+On December 1 the terms carried one limited-time exception: select Procter & Gamble products in otherwise excluded categories were eligible, among them two diaper brands, Venus, Gillette, Braun and Swiffer. That exception is gone from the terms read {{terms:Target}}. Diapers and household goods earn nothing again; the rest of the list is the same.
 
 ## Other terms on the page
 

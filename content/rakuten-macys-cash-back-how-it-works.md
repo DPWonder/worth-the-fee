@@ -5,6 +5,7 @@ description: 4% on December 22, 2026, down from 8% on Dec 21. Furniture and elec
 topic: rakuten
 cta: rakuten
 checked: 2026-12-22
+checked_by: hand
 ---
 
 Yes. On Tuesday, December 22, 2026, Rakuten's Macy's page showed 4% cash back, down from 8% on December 21. On Sunday, December 20, 2026, Rakuten's Macy's page showed 8% cash back, up from 4% on December 19. On Thursday, December 17, 2026, Rakuten's Macy's page showed 4% cash back, down from 6% on December 16. On Wednesday, December 16, 2026, Rakuten showed 6% cash back at Macy's, as on December 15, down from 10% on December 14. On Monday, December 14, 2026, Rakuten showed 10% cash back at Macy's, up from 7% on December 11, 12 and 13, after 4% on December 10, 6% on December 8 and 9, 10% on December 7 and 8% on December 5 and 6, and 15% on Cyber Monday; the usual rate is 2%. Furniture, mattresses, electronics and marketplace seller items earn 1.5%, and gift cards and a list of brands earn nothing.
@@ -42,11 +43,12 @@ Each tracked store's newest reading against its Cyber Monday reading is in [Raku
 
 ## What is excluded
 
-Rakuten's terms for Macy's, read on December 1, 2026, list these as earning nothing:
+Rakuten's terms for Macy's, read {{terms:Macy's}}, list these as earning nothing:
 
 - Gift cards, gift certificates and corporate gift cards
 - Brands: Apple, Birkenstock, BCBG, Motherhood Maternity, Hugo Boss, Mango, Pandora, Marc Jacobs
-- Shops inside the site: Sports Fan Shop by Lids, shoes by Finish Line, Sunglass Hut sunglasses, LensCrafters glasses
+- Sunglasses, those from Sunglass Hut included
+- Shops inside the site: Sports Fan Shop by Lids, shoes by Finish Line, LensCrafters glasses
 - Books, health and fitness items, leased brand items
 - Orders through macyswineshop.com
 - Adjustments, reorders and orders by store employees
@@ -104,7 +106,7 @@ No. Gift cards, gift certificates and corporate gift cards are on the online exc
 
 ## Not a Rakuten member yet
 
-Joining costs nothing; the one fee in the terms is covered in [is Rakuten free](/is-rakuten-free/). A new member gets one joining bonus, not two; [how the sign-up and referral bonuses work](/rakuten-50-bonus-how-it-works/) sets out both offers. When checked on December 21, 2026, Rakuten's referral offer was a $50 bonus after you join and spend $50 on qualifying purchases within 90 days, and Rakuten's terms give December 31, 2026 as the last day to join on this offer. The button below is this site's referral link: join first, then open Macy's from Rakuten so the order is tracked.
+Joining costs nothing; the one fee in the terms is covered in [is Rakuten free](/is-rakuten-free/). A new member gets one joining bonus, not two; [how the sign-up and referral bonuses work](/rakuten-50-bonus-how-it-works/) sets out both offers. When checked on {{rkbonus:day}}, Rakuten's referral offer was a {{rkbonus:now}} bonus after you join and spend {{rkbonus:spend}} on qualifying purchases within {{rkbonus:window}}. {{rkbonus:ends}} The button below is this site's referral link: join first, then open Macy's from Rakuten so the order is tracked.
 
 ## Sources
 

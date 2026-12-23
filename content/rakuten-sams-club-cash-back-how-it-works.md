@@ -9,6 +9,8 @@ checked: 2026-12-22
 
 Yes. On Tuesday, December 22, 2026, Rakuten's Sam's Club page showed 1% cash back, down from 3% on December 21. On Saturday, December 19, 2026, Rakuten's Sam's Club page showed 3% cash back, up from 1% on December 18. On Tuesday, December 15, 2026, Rakuten's Sam's Club page showed 1% cash back, down from 10% on December 14. On Monday, December 14, it showed 10% cash back, after 3% on December 11 to 13 and 2% on December 8 to 10. On December 3, 2026, it showed up to 8%: 8% on new memberships, marked "was 4%", and 2% on all other eligible items, marked "was 1%". On November 24, 2026 the same tiers read 9% and 3%. Groceries, household essentials, membership renewals, Scan & Go purchases, cell phones and iPads earn nothing.
 
+**New memberships no longer earn.** Rakuten's terms for Sam's Club, read {{terms:Sam's Club}}, put them on the list of what earns nothing, next to renewals, as they did on December 7. On December 3 they still earned 8%.
+
 | Sam's Club on Rakuten | Nov 24, 2026 | Dec 3, 2026 |
 |---|---|---|
 | New memberships | 9% (was 4%) | 8% (was 4%) |
@@ -31,10 +33,10 @@ The page names 17 departments at 3%, among them appliances, electronics, mattres
 
 ## What is excluded
 
-Rakuten's terms for Sam's Club list these as earning nothing:
+Rakuten's terms for Sam's Club, read {{terms:Sam's Club}}, list these as earning nothing:
 
 - Consumables: groceries, household essentials and select personal care
-- Membership renewals
+- Memberships, new ones as well as renewals (new ones earned up to December 3 at least)
 - Scan & Go purchases
 - Cell phones and iPads
 - Tires, fuel, pharmacy, travel and Sam's Services
@@ -48,16 +50,16 @@ Three of these matter more than the rest. Groceries and household essentials are
 
 The terms do not say which personal care items are "select", or how large an order must be to count as high volume. Both are not confirmed. Whether tablets other than iPads earn is not stated.
 
-## The membership tier
+## The membership tier, while it lasted
 
-Sam's Club's own membership page listed two plans on November 24, 2026:
+In November and early December a new membership earned the highest rate on the page. The terms read on {{terms:Sam's Club}} exclude new memberships, so either plan below earns nothing through Rakuten. Sam's Club's own membership page listed two plans on November 24, 2026:
 
-| Plan | Price a year | 9% cash back | At the usual 4% |
+| Plan | Price a year | At 9%, November 24 | December 23, 2026 |
 |---|---|---|---|
-| Club | $60 | $5.40 | $2.40 |
-| Plus (now includes Walmart+) | $120 | $10.80 | $4.80 |
+| Club | $60 | $5.40 | $0 |
+| Plus (now includes Walmart+) | $120 | $10.80 | $0 |
 
-Rakuten's terms say new memberships and do not name a plan. Whether both plans earn 9%, whether an upgrade from Club to Plus counts as new, and whether a discounted membership offer earns on the reduced price are not confirmed. Renewals are excluded by name.
+Whether an upgrade from Club to Plus counts as a new membership is not stated. The change came between December 3, when the terms had only renewals on the list, and December 7.
 
 A membership bought at the club counter is an in-person purchase. Rakuten's cash back here is for orders that start from a Rakuten link, the Rakuten app or the extension.
 
@@ -75,17 +77,17 @@ Sam's Club's page lists up to 2% back in Sam's Cash as a Plus benefit. That is t
 
 ## What it comes to
 
-| Purchase | Price | Rate | Cash back |
+| Purchase | Price | At 3% (a raised day) | At 1% (a plain day) |
 |---|---|---|---|
-| New Club membership | $60 | 9% | $5.40 |
-| Television | $500 | 3% | $15.00 |
-| Patio set | $900 | 3% | $27.00 |
-| Same patio set at the usual 1% | $900 | 1% | $9.00 |
-| Groceries and paper goods | $200 | 0% | $0 |
-| iPad or cell phone | Any | 0% | $0 |
-| Membership renewal | Any | 0% | $0 |
+| Television | $500 | $15.00 | $5.00 |
+| Patio set | $900 | $27.00 | $9.00 |
+| Groceries and paper goods | $200 | $0 | $0 |
+| iPad or cell phone | Any | $0 | $0 |
+| Membership, new or renewed | Any | $0 | $0 |
 
-Taxes and shipping do not count. On an order of $500 for a television and $200 in groceries, only the television earns: $15. Whether an excluded item in the cart affects the rest of the order is not stated in the terms.
+The rate read on {{rates_read}} was {{rate:Sam's Club}}.
+
+Taxes and shipping do not count. On an order of $500 for a television and $200 in groceries, only the television earns: $15 at 3%, $5 at 1%. Whether an excluded item in the cart affects the rest of the order is not stated in the terms.
 
 ## Costco and Walmart
 
@@ -114,14 +116,14 @@ This site's tracker reads the headline ("up to") rate every morning; it is the m
 
 On December 3 the page listed 2% (was 1%) for the merchandise departments read that morning, among them appliances, electronics, mattresses, bedding, gaming, home, kitchen and dining, Member's Mark Home, office, outdoor and patio, and savings and clearance, plus Pickup and Delivery from Club on eligible items. The merchandise rates on the earlier days were not read by department, so only the headline is in the table.
 
-The exclusions read on December 3 match the list above: consumables, gift cards, alcohol, fuel, renewals, My Pillow, pharmacy, Scan & Go, tires, tobacco, stamps, travel, Sam's Services, cell phones and iPads, resale and high-volume orders, and the part paid by gift card or Sam's Cash. The title above keeps the November 24 figures; the rates in force on December 3 are 8% and 2%.
+The exclusions read on December 3 were the list above without new memberships: consumables, gift cards, alcohol, fuel, renewals, My Pillow, pharmacy, Scan & Go, tires, tobacco, stamps, travel, Sam's Services, cell phones and iPads, resale and high-volume orders, and the part paid by gift card or Sam's Cash. The title above keeps the November 24 figures; the rates in force on December 3 are 8% and 2%.
 
 For every store's rate this morning, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/); the stores paying the most are on [Rakuten stores at their highest rate today](/rakuten-stores-at-highest-rate-today/), and what moved overnight on [Rakuten rate changes today](/rakuten-cash-back-rate-changes-today/). Which raised rates outlasted the holiday weekend is tracked on [Rakuten rates after Cyber Monday](/rakuten-rates-after-cyber-monday-2026/), and today's featured store on [Rakuten's Big Deal Reveal today](/rakuten-big-deal-reveal-today/). For scale, the middle rate across all stores on December 3 was 2%; see [what a typical Rakuten rate is](/average-rakuten-cash-back-rate-today/). How this store's rules compare with 74 others is counted in [what does not earn Rakuten cash back](/what-does-not-earn-rakuten-cash-back/).
 
 ## Who should skip it
 
 - Your order is mostly groceries and household essentials. Those are excluded.
-- You are renewing a membership. Only new memberships earn.
+- You are buying or renewing a membership. Neither earns.
 - You check out in the club with Scan & Go.
 - You are buying a cell phone, an iPad or tires.
 - You pay mostly with Sam's Cash or a gift card.
@@ -135,7 +137,7 @@ For every store's rate this morning, see [Rakuten rates today, by store](/rakute
 No. Groceries, household essentials and select personal care items are excluded.
 
 **Does a membership renewal earn cash back?**
-No. Renewals are excluded. New memberships earned 9% on November 24, 2026.
+No, and a new membership does not either: the terms read on {{terms:Sam's Club}} exclude both. New ones earned 9% on November 24, 2026 and 8% on December 3.
 
 ## Not a Rakuten member yet
 

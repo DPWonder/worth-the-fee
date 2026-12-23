@@ -5,13 +5,14 @@ description: Read December 2, 2026: yes in most cases. Rakuten tracks the click 
 topic: more
 cta: rakuten, fetch
 checked: 2026-12-02
+checked_by: hand
 ---
 
 Yes, in most cases: as read on December 2, 2026, Rakuten pays on a purchase it tracks through a click or a linked card (at Macy's {{rate:Macy's}} when read on {{rates_read}}), while Fetch pays points on the receipt you photograph afterward (at least 25 points for any physical receipt, per Fetch's help center), and neither company's pages bar using both. The one clash is online: an order started from Fetch Shop inside the Fetch app is a second click, and Rakuten says a later click from another rewards site turns its cash back off.
 
 This page is information, not financial advice. The online rates below are this site's own readings of Rakuten's store pages on {{rates_read}}; for every other store see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
-New to Rakuten: when checked on December 21, 2026, Rakuten's referral offer was a $50 bonus after you join and spend $50 on qualifying purchases within 90 days, and its terms give December 31, 2026 as the last day to join on this offer. New to Fetch: when checked on December 1, 2026, Fetch's own referral guide said a new user who enters a member's code and snaps a first receipt typically gets 2,000 points, sometimes more during promotions; the code must go in before the first receipt, and the app shows the amount on the day you join.
+New to Rakuten: when checked on {{rkbonus:day}}, Rakuten's referral offer was a {{rkbonus:now}} bonus after you join and spend {{rkbonus:spend}} on qualifying purchases within {{rkbonus:window}}. {{rkbonus:ends}} New to Fetch: when checked on December 1, 2026, Fetch's own referral guide said a new user who enters a member's code and snaps a first receipt typically gets 2,000 points, sometimes more during promotions; the code must go in before the first receipt, and the app shows the amount on the day you join.
 
 ## Why both can pay on one purchase
 

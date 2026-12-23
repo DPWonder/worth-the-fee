@@ -8,7 +8,7 @@ Usually yes, but it is the most common way to lose tracking: on December 2, 2026
 
 This page is information, not financial advice. Store terms change; read the store's Rakuten terms on the day you buy.
 
-For someone deciding whether to join: when checked on December 21, 2026, Rakuten's referral offer was a $50 bonus after you join and spend $50 on qualifying purchases within 90 days, and Rakuten's terms give December 31, 2026 as the last day to join on this offer.
+Not a member yet? When checked on December 22, 2026, Rakuten's referral offer was a $50 bonus after you join and spend $50 on qualifying purchases within 90 days. The terms on Rakuten's refer-a-friend page, read December 22, 2026, give 11:59 PM Pacific on December 31, 2026 as the last moment to join.
 
 ## The short version, by payment method
 
@@ -23,7 +23,7 @@ For someone deciding whether to join: when checked on December 21, 2026, Rakuten
 | A gift card, as payment | Some stores exclude the part paid with one | Excluded in 8 listings' own words |
 | Store rewards or store cash | Not covered in general | The part paid with them excluded at 11 stores |
 
-Two different things can go wrong. An **exclusion** means the store's terms say that payment does not earn, and there is nothing to claim. **Lost tracking** means the payment is allowed but the pop-up or app switch broke the link to the Rakuten click; that can be claimed, within 90 days under Rakuten's terms and sooner at some stores (30 at Best Buy, 45 at Lenovo and 60 at Nike and Lowe's), through [the missing cash back form](/rakuten-missing-cash-back-what-to-do/).
+An **exclusion** means the store's terms say that payment does not earn, and there is nothing to claim. **Lost tracking** means the payment is allowed but the pop-up or app switch broke the link to the Rakuten click; that can be claimed, within 90 days under Rakuten's terms and sooner at some stores (30 at Best Buy, 45 at Lenovo and 60 at Nike and Lowe's), through [the missing cash back form](/rakuten-missing-cash-back-what-to-do/).
 
 ## Store by store: what 30 Rakuten listings say
 

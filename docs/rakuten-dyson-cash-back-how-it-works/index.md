@@ -35,9 +35,9 @@ The gap between 1% and 10% is wide. On a $400 machine it is $4 against $40. How 
 
 ## What is excluded
 
-Rakuten's terms for Dyson list these as earning nothing:
+Rakuten's terms for Dyson, read December 23, 2026, list these as earning nothing:
 
-- Camerajet toothbrush
+- HushJet Mini (on December 3 the list named the Camerajet toothbrush in its place)
 - The Robot
 - Chitosan products
 - Refurbished items
@@ -46,6 +46,7 @@ Rakuten's terms for Dyson list these as earning nothing:
 - Orders deemed as reselling, defined as more than 10 of the same product
 - Gift cards
 - Orders placed through a Dyson site outside the US
+- Orders with a coupon code that is not listed on Rakuten
 
 The product names are given as Rakuten's terms spell them. The terms do not define "accessories". Whether a machine bundled with extra tools is affected is not confirmed.
 
@@ -53,7 +54,7 @@ The product names are given as Rakuten's terms spell them. The terms do not defi
 
 Dyson Owner Rewards gives registered owners a one-time code for 20% off select products, as described on Rakuten's page. The page's FAQ says purchases made with Owner Rewards can earn cash back.
 
-The same answer says to use only coupon codes listed on Rakuten, because outside codes can void cash back. The Owner Rewards code comes from Dyson, not from Rakuten's list. The page does not settle how the two statements fit together, so treat cash back on an Owner Rewards order as not confirmed. Note too that the 20% code covers spares and accessories, which earn no cash back in any case.
+The same answer says to use only coupon codes listed on Rakuten, because outside codes can void cash back. The Owner Rewards code comes from Dyson, not from Rakuten's list. The page does not settle how the two statements fit together, so treat cash back on an Owner Rewards order as not confirmed. The terms are the firmer of the two: they say a code not listed on Rakuten will void it. Note too that the 20% code covers spares and accessories, which earn no cash back in any case.
 
 ## What it comes to
 
@@ -125,7 +126,7 @@ This site's tracker reads Dyson's headline online rate on Rakuten every morning:
 
 The raised rate that started before November 21 ended overnight between December 1 and 2. On December 3 the page showed no "was" label, so 1% is the plain rate. On December 5 the page showed 6% with the label "was 1%": a raised rate again, with no end date on the page. The gap is the widest of the stores this site follows closely: on a $400 machine, $80 on Cyber Monday against $4 on December 3.
 
-The terms read on December 3 match the list above: Camerajet toothbrush, The Robot, Chitosan products, refurbished items, spare and replacement parts, accessories, more than 10 of one product, gift cards, and any order outside the Dyson US site. The in-store terms on the page say US stores only, not US territories, gift card purchases excluded, and debit cards run as credit without a PIN.
+The in-store terms on the page, read December 3, say US stores only, not US territories, gift card purchases excluded, and debit cards run as credit without a PIN.
 
 For every store's rate this morning, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/); the stores paying the most are on [Rakuten stores at their highest rate today](/rakuten-stores-at-highest-rate-today/), and what moved overnight on [Rakuten rate changes today](/rakuten-cash-back-rate-changes-today/). Which raised rates outlasted the holiday weekend is tracked on [Rakuten rates after Cyber Monday](/rakuten-rates-after-cyber-monday-2026/), and today's featured store on [Rakuten's Big Deal Reveal today](/rakuten-big-deal-reveal-today/). For scale, the middle rate across all stores on December 3 was 2%; see [what a typical Rakuten rate is](/average-rakuten-cash-back-rate-today/). How this store's rules compare with 74 others is counted in [what does not earn Rakuten cash back](/what-does-not-earn-rakuten-cash-back/).
 
@@ -139,7 +140,7 @@ For every store's rate this morning, see [Rakuten rates today, by store](/rakute
 
 ## Does a first order at Dyson count toward Rakuten's $50 bonus?
 
-**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed 1% at Dyson on December 22, 2026: a $100 order earns $1.00 in cash back and more than covers the $50 to spend. Rakuten's terms for Dyson, read December 2, 2026: refurbished items, spare parts, accessories and gift cards earn nothing, and only the US site earns. What earns nothing does not count toward the bonus. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
+**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed 1% at Dyson on December 22, 2026: a $100 order earns $1.00 in cash back and more than covers the $50 to spend. Rakuten's terms for Dyson, read December 23, 2026: refurbished items, spare parts, accessories and gift cards earn nothing, and only the US site earns. What earns nothing does not count toward the bonus. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
 
 ## Quick answers
 
@@ -150,7 +151,7 @@ For every store's rate this morning, see [Rakuten rates today, by store](/rakute
 No. Refurbished items, spare parts, replacement parts and accessories are excluded.
 
 **Can you use Dyson Owner Rewards with Rakuten?**
-Rakuten's page says yes, but also says codes not listed on Rakuten can void cash back. Not confirmed.
+Not confirmed. Rakuten's page says yes, but its terms for Dyson say a code not listed on Rakuten will void the cash back, and the Owner Rewards code comes from Dyson.
 
 ## Not a Rakuten member yet
 

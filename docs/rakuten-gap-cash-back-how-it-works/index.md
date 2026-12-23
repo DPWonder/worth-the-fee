@@ -38,7 +38,7 @@ The terms do not define "collabs". Which product lines count is not confirmed.
 
 The Gap terms say that using codes not listed on Rakuten "will void" cash back, and to keep to codes Rakuten provides. Many store pages say "may void"; this one is firmer. On November 25, 2026, Rakuten's page listed one Gap code, for an extra 15% off a purchase.
 
-Rakuten's page also says Gap accepts up to five coupon codes on one online order. That is the store's rule. Under the cash back terms, one code from outside Rakuten is enough to lose the 2%.
+Rakuten's page also says Gap accepts up to five coupon codes on one online order. That is the store's rule. Under the cash back terms, one code from outside Rakuten is enough to lose the cash back.
 
 The page does not fully agree with itself here. Its terms say outside codes will void cash back; its question-and-answer section says they can void it. The terms are the stricter reading.
 

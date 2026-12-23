@@ -29,10 +29,11 @@ No "was" label appeared, so 2% was the store's usual rate that day, not a raised
 
 ## What is excluded
 
-Rakuten's terms for Samsung list these as earning nothing:
+Rakuten's terms for Samsung, read {{terms:Samsung}}, list these as earning nothing:
 
 - Business (B2B) purchases
 - Employee Perks orders
+- Samsung Education orders, the store's program for students and educators (not on the list this site read on December 2)
 - Memory
 - Samsung Care+ and insurance
 - Installation and setup
@@ -48,7 +49,7 @@ The terms add that ineligible orders may be canceled. They do not define "memory
 - **Phones.** Mobile phones are on the 2% list. Apple's listing on Rakuten works differently: iPhones are excluded there. See [how Rakuten works at Apple](/rakuten-apple-cash-back-how-it-works/).
 - **Trade-ins.** The terms say cash back applies only to the portion paid after trade-in credit or Samsung Rewards have been applied. A large trade-in credit shrinks the cash back with it.
 - **Carrier activations.** The terms do not mention carriers, activations or installment plans billed by a carrier. Whether a phone bought on Samsung.com with a carrier activation earns is not confirmed.
-- **Discount programs.** Employee Perks orders are excluded by name. The exclusion list does not name Samsung's student, educator, military or first responder programs, so whether an order placed in one of those program stores earns is not confirmed.
+- **Discount programs.** Employee Perks and Samsung Education orders are excluded by name. The list does not name Samsung's military or first responder programs, so whether an order placed in one of those program stores earns is not confirmed.
 - **Samsung financing.** The terms do not say whether a financed order earns. Not confirmed.
 
 ## App, pickup and coupon codes

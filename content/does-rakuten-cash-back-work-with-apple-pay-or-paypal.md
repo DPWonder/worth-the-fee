@@ -5,13 +5,14 @@ description: Usually yes, if tracking holds. On December 2, 2026, 1 of 30 store 
 topic: rakuten
 cta: rakuten
 checked: 2026-12-02
+checked_by: hand
 ---
 
 Usually yes, but it is the most common way to lose tracking: on December 2, 2026, only 1 of the 30 Rakuten store listings read for this page (Kohl's, at 2%) excluded a wallet, naming Apple Pay, Masterpass and Visa Checkout, while 8 of 30 excluded the part of an order paid with a gift card. Rakuten's own blog says PayPal, Apple Pay, Shop Pay, Google Pay and Samsung Pay can open a new window or app that may interrupt tracking, so a wallet that is allowed can still leave the order unrecorded.
 
 This page is information, not financial advice. Store terms change; read the store's Rakuten terms on the day you buy.
 
-For someone deciding whether to join: when checked on December 21, 2026, Rakuten's referral offer was a $50 bonus after you join and spend $50 on qualifying purchases within 90 days, and Rakuten's terms give December 31, 2026 as the last day to join on this offer.
+Not a member yet? When checked on {{rkbonus:day}}, Rakuten's referral offer was a {{rkbonus:now}} bonus after you join and spend {{rkbonus:spend}} on qualifying purchases within {{rkbonus:window}}. {{rkbonus:ends}}
 
 ## The short version, by payment method
 
@@ -26,7 +27,7 @@ For someone deciding whether to join: when checked on December 21, 2026, Rakuten
 | A gift card, as payment | Some stores exclude the part paid with one | Excluded in 8 listings' own words |
 | Store rewards or store cash | Not covered in general | The part paid with them excluded at 11 stores |
 
-Two different things can go wrong. An **exclusion** means the store's terms say that payment does not earn, and there is nothing to claim. **Lost tracking** means the payment is allowed but the pop-up or app switch broke the link to the Rakuten click; that can be claimed, within 90 days under Rakuten's terms and sooner at some stores ({{claim:few}}), through [the missing cash back form](/rakuten-missing-cash-back-what-to-do/).
+An **exclusion** means the store's terms say that payment does not earn, and there is nothing to claim. **Lost tracking** means the payment is allowed but the pop-up or app switch broke the link to the Rakuten click; that can be claimed, within 90 days under Rakuten's terms and sooner at some stores ({{claim:few}}), through [the missing cash back form](/rakuten-missing-cash-back-what-to-do/).
 
 ## Store by store: what 30 Rakuten listings say
 

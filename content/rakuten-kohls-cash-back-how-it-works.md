@@ -63,7 +63,7 @@ The page describes Kohl's Rewards as 5% back on every purchase, paid as a $5 rew
 
 ## What is excluded
 
-Rakuten's terms for Kohl's, read on December 1, 2026, exclude:
+Rakuten's terms for Kohl's, read {{terms:Kohl's}}, exclude:
 
 - Gift cards
 - Amazon products

@@ -96,7 +96,7 @@ This site's tracker reads Chewy's headline rate on Rakuten every morning:
 | December 2 | 4% |
 | December 3 | 4% |
 
-The rate fell to its usual 2% for one morning, November 26, then climbed to 15% by Cyber Monday. On the $80 food order above, 15% would have been $12.00, more than the repeat Autoship discount; at the December 3 rate of 4% it is $3.20. The exclusion list read on December 3 was the same as on November 22: pet prescriptions, flea and tick products, Chewy+, gift cards and Autoship after the first order. The terms still carry no coupon-code line.
+The rate fell to its usual 2% for one morning, November 26, then climbed to 15% by Cyber Monday. On the $80 food order above, 15% would have been $12.00, more than the repeat Autoship discount; at the December 3 rate of 4% it is $3.20. The exclusion list read on {{terms:Chewy}} was the same as on November 22 and December 3: pet prescriptions, flea and tick products, Chewy+, gift cards and Autoship after the first order. The terms still carry no coupon-code line.
 
 How Chewy compared with Petco and PetSmart over the same week is on [Chewy, Petco or PetSmart on Rakuten](/rakuten-pet-store-rates-chewy-petco-petsmart-this-week/).
 

@@ -4,7 +4,7 @@ Source: https://itsworththefee.com/rakuten-iherb-cash-back-how-it-works/
 Rates read: 2026-12-22
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On December 22, 2026, Rakuten's page for iHerb showed 2% cash back. Rakuten's terms on that page, read December 6, 2026, say orders placed in the iHerb app or with a customer referral code earn nothing. That is the lowest of our 24 daily readings since Nov 29; the highest was 20%, last seen Dec 6. BeFrugal's page for iHerb showed up to 15% cash back the same morning.
+On December 22, 2026, Rakuten's page for iHerb showed 2% cash back. Rakuten's terms on that page, read December 22, 2026, say orders placed in the iHerb app or with a customer referral code earn nothing. That is the lowest of our 24 daily readings since Nov 29; the highest was 20%, last seen Dec 6. BeFrugal's page for iHerb showed up to 15% cash back the same morning.
 
 ## Every reading of iHerb
 
@@ -37,7 +37,7 @@ On December 22, 2026, Rakuten's page for iHerb showed 2% cash back. Rakuten's te
 
 ## What Rakuten's page says does not earn cash back at iHerb
 
-Read 2026-12-06.
+Read 2026-12-22.
 
 - Orders placed in the iHerb app earn nothing.
 - Orders that use a customer referral code earn nothing.
@@ -47,12 +47,12 @@ Read 2026-12-06.
 
 ## Does a first order at iHerb count toward Rakuten's $50 bonus?
 
-**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed 2% at iHerb on December 22, 2026: a $100 order earns $2.00 in cash back and more than covers the $50 to spend. Rakuten's terms for iHerb, read December 6, 2026: orders placed in the iHerb app or with a customer referral code earn nothing. What earns nothing does not count toward the bonus. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
+**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed 2% at iHerb on December 22, 2026: a $100 order earns $2.00 in cash back and more than covers the $50 to spend. Rakuten's terms for iHerb, read December 22, 2026: orders placed in the iHerb app or with a customer referral code earn nothing. What earns nothing does not count toward the bonus. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
 
 ## Quick answers
 
 **What is the Rakuten cash back rate at iHerb today?**
-On December 22, 2026, Rakuten's page for iHerb showed 2% cash back. Rakuten's terms on that page, read December 6, 2026, say orders placed in the iHerb app or with a customer referral code earn nothing. That is the lowest of our 24 daily readings since Nov 29; the highest was 20%, last seen Dec 6. BeFrugal's page for iHerb showed up to 15% cash back the same morning.
+On December 22, 2026, Rakuten's page for iHerb showed 2% cash back. Rakuten's terms on that page, read December 22, 2026, say orders placed in the iHerb app or with a customer referral code earn nothing. That is the lowest of our 24 daily readings since Nov 29; the highest was 20%, last seen Dec 6. BeFrugal's page for iHerb showed up to 15% cash back the same morning.
 
 **What is the highest Rakuten rate iHerb has shown?**
 The highest of our 24 daily readings since November 29, 2026 is 20% cash back, last seen December 6, 2026. The lowest is 2% cash back, last seen December 22, 2026.
@@ -61,7 +61,7 @@ The highest of our 24 daily readings since November 29, 2026 is 20% cash back, l
 In 24 daily readings since November 29, 2026, the headline changed 8 times. It has shown 2% cash back since December 16, 2026.
 
 **What is excluded from Rakuten cash back at iHerb?**
-As read on December 6, 2026 from the terms on Rakuten's page for iHerb: Orders placed in the iHerb app earn nothing. Orders that use a customer referral code earn nothing. Orders shipping to South Korea, Japan, Egypt or Jordan earn nothing. A coupon code that is not listed on Rakuten voids the cash back. Orders placed more than 60 days ago cannot be investigated.
+As read on December 22, 2026 from the terms on Rakuten's page for iHerb: Orders placed in the iHerb app earn nothing. Orders that use a customer referral code earn nothing. Orders shipping to South Korea, Japan, Egypt or Jordan earn nothing. A coupon code that is not listed on Rakuten voids the cash back. Orders placed more than 60 days ago cannot be investigated.
 
 ## Sources
 

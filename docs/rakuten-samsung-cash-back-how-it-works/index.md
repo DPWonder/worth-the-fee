@@ -41,10 +41,11 @@ No "was" label appeared, so 2% was the store's usual rate that day, not a raised
 
 ## What is excluded
 
-Rakuten's terms for Samsung list these as earning nothing:
+Rakuten's terms for Samsung, read December 23, 2026, list these as earning nothing:
 
 - Business (B2B) purchases
 - Employee Perks orders
+- Samsung Education orders, the store's program for students and educators (not on the list this site read on December 2)
 - Memory
 - Samsung Care+ and insurance
 - Installation and setup
@@ -60,7 +61,7 @@ The terms add that ineligible orders may be canceled. They do not define "memory
 - **Phones.** Mobile phones are on the 2% list. Apple's listing on Rakuten works differently: iPhones are excluded there. See [how Rakuten works at Apple](/rakuten-apple-cash-back-how-it-works/).
 - **Trade-ins.** The terms say cash back applies only to the portion paid after trade-in credit or Samsung Rewards have been applied. A large trade-in credit shrinks the cash back with it.
 - **Carrier activations.** The terms do not mention carriers, activations or installment plans billed by a carrier. Whether a phone bought on Samsung.com with a carrier activation earns is not confirmed.
-- **Discount programs.** Employee Perks orders are excluded by name. The exclusion list does not name Samsung's student, educator, military or first responder programs, so whether an order placed in one of those program stores earns is not confirmed.
+- **Discount programs.** Employee Perks and Samsung Education orders are excluded by name. The list does not name Samsung's military or first responder programs, so whether an order placed in one of those program stores earns is not confirmed.
 - **Samsung financing.** The terms do not say whether a financed order earns. Not confirmed.
 
 ## App, pickup and coupon codes
@@ -103,7 +104,7 @@ On December 7, 2026, Samsung TVs earned 1% on Samsung's own store against 10% fo
 
 ## Does a first order at Samsung count toward Rakuten's $50 bonus?
 
-**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed up to 3% at Samsung on December 22, 2026: a $100 order earns at most $3.00 in cash back. Rakuten's terms for Samsung, read December 2, 2026: memory, Samsung Care+, gift cards and 5 or more of one item earn nothing, and only the US site earns. Only Samsung's US site earns, and only on the amount paid after trade-in credit or Samsung Rewards. What earns nothing does not count toward the bonus. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
+**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed up to 3% at Samsung on December 22, 2026: a $100 order earns at most $3.00 in cash back. Rakuten's terms for Samsung, read December 23, 2026: memory, Samsung Care+, gift cards and 5 or more of one item earn nothing, and only the US site earns. Only Samsung's US site earns, and only on the amount paid after trade-in credit or Samsung Rewards. What earns nothing does not count toward the bonus. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
 
 ## Quick answers
 

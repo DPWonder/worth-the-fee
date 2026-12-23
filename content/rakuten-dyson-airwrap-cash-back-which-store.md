@@ -41,8 +41,8 @@ Cash back is paid on the price after discounts, before tax and shipping. The pri
 
 | | Dyson | Ulta | Sephora |
 |---|---|---|---|
-| Excluded | refurbished items, spare and replacement parts, accessories, gift cards; the Camerajet toothbrush, The Robot and Chitosan products | gift cards, including e-gift cards | orders at Sephora locations inside JCPenney and Kohl's |
-| Other limits | more than 10 of the same product earns nothing; US site only | | |
+| Excluded | refurbished items, spare and replacement parts, accessories, gift cards; HushJet Mini, The Robot and Chitosan products (read {{terms:Dyson}}) | gift cards, including e-gift cards | orders at Sephora locations inside JCPenney and Kohl's |
+| Other limits | more than 10 of the same product earns nothing; US site only; a code not listed on Rakuten voids the cash back | | |
 
 Dyson's own exclusions cover accessories and spare parts, so a replacement attachment bought from Dyson earns nothing even when the rate is high.
 

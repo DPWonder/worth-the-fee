@@ -42,7 +42,7 @@ The terms do not define "jewelry". Whether fashion jewelry is treated differentl
 
 The terms say that using coupon or promo codes not listed on Rakuten "will void" cash back. Many store pages say "may void"; this one is firmer.
 
-The page does not fully agree with itself. Its summary section says Neiman Marcus coupons can be combined with cash back. Its question-and-answer section says outside codes can void it. The terms are the stricter reading: one code from outside Rakuten is enough to lose the 15%.
+The page does not fully agree with itself. Its summary section says Neiman Marcus coupons can be combined with cash back. Its question-and-answer section says outside codes can void it. The terms are the stricter reading: one code from outside Rakuten is enough to lose the cash back.
 
 ## InCircle points
 
@@ -79,7 +79,7 @@ The posting line says cash back is added to the Rakuten account "in a few days",
 
 ## Does a first order at Neiman Marcus count toward Rakuten's $50 bonus?
 
-**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed 2% at Neiman Marcus on December 22, 2026: a $100 order earns $2.00 in cash back and more than covers the $50 to spend. Rakuten's terms for Neiman Marcus, read December 2, 2026: jewelry, watches, Prada, gift cards and orders placed in the Neiman Marcus app earn nothing. What earns nothing does not count toward the bonus. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
+**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed 2% at Neiman Marcus on December 22, 2026: a $100 order earns $2.00 in cash back and more than covers the $50 to spend. Rakuten's terms for Neiman Marcus, read December 23, 2026: jewelry, watches, Prada, gift cards and orders placed in the Neiman Marcus app earn nothing. What earns nothing does not count toward the bonus. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
 
 ## Quick answers
 
