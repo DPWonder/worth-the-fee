@@ -41,6 +41,7 @@
 <div class="calc" id="calc">
 <div class="calctabs" role="tablist"><button type="button" data-card="amex">Amex Platinum</button><button type="button" data-card="reserve">Chase Sapphire Reserve</button><button type="button" data-card="preferred">Chase Sapphire Preferred</button></div>
 <div id="calcrows"></div>
+<button type="button" class="calcrun" id="calcrun" tabindex="-1" aria-hidden="true" hidden></button>
 <div class="calcout" id="calcout" aria-live="polite"><p class="eyebrow">Your number</p><p id="calcsum"></p><p id="calcverdict"></p>
 <p id="calccta"></p><p class="fine" id="calcmore"></p></div>
 </div>
@@ -54,7 +55,9 @@
 <script>
 (function(){
 var D={"amex": {"card": "Amex Platinum", "fee": 895, "cta": "amex", "button": "See your Amex offer", "pub": " <a class=\"pubcompare\" rel=\"nofollow noopener\" target=\"_blank\" href=\"https://www.americanexpress.com/us/credit-cards/card/platinum/\">Compare on Amex's public page</a>", "more": "/amex-platinum-credits-real-value/", "extras": "lounges, hotel status, travel protections and points", "credits": [["Hotel credit (prepaid Fine Hotels + Resorts, The Hotel Collection or Airbnb Luxe via Amex Travel)", 600, "$300 each half-year"], ["Resy restaurants", 400, "$100 per quarter"], ["Digital entertainment (streaming)", 300, "$25 per month"], ["lululemon", 300, "$75 per quarter"], ["Equinox membership", 300, "yearly"], ["CLEAR+ membership", 219, "yearly"], ["Airline incidental fees", 200, "one airline you pick; not tickets"], ["Uber Cash", 200, "$15 per month, $35 in December"], ["Oura ring", 200, "hardware only"], ["Walmart+ membership", 155, "$12.95 per month plus tax"], ["Uber One membership", 120, "yearly"], ["Global Entry or TSA PreCheck", 30, "$120 once every 4 years"]]}, "reserve": {"card": "Chase Sapphire Reserve", "fee": 795, "cta": "chase", "button": "See the Chase Sapphire offer", "pub": "", "more": "/chase-sapphire-reserve-credits-real-value/", "extras": "airport lounge access, the higher earning rates and points", "credits": [["Travel credit", 300, "any travel purchase, each account year"], ["The Edit hotels", 500, "$250 per prepaid stay of two nights or more"], ["Dining (Exclusive Tables restaurants on OpenTable)", 300, "$150 each half-year"], ["StubHub and viagogo", 300, "$150 each half-year, through 2027"], ["DoorDash promos", 420, "$35 a month in three separate promos"], ["DashPass membership", 120, "Chase's stated value"], ["Lyft", 120, "$10 a month, through September 2027"], ["Peloton membership", 120, "$10 a month, through 2027"], ["Apple TV and Apple Music", 324, "Chase's stated value"], ["Global Entry, TSA PreCheck or NEXUS", 30, "$120 once every 4 years"]]}, "preferred": {"card": "Chase Sapphire Preferred", "fee": 95, "cta": "chase", "button": "See the Chase Sapphire offer", "pub": " <a class=\"pubcompare\" rel=\"nofollow noopener\" target=\"_blank\" href=\"https://creditcards.chase.com/rewards-credit-cards/sapphire/preferred\">Compare on Chase's public page</a>", "more": "/chase-sapphire-preferred-one-trip-a-year/", "extras": "trip and rental car cover, transfers to airline and hotel programs, and the points you earn", "credits": [["Hotel credit (hotel stays bought through Chase Travel)", 100, "each account year"], ["DashPass membership", 120, "only if you would pay for it"], ["DoorDash promo", 120, "$10 a month off one non-restaurant order, with DashPass"], ["Global Entry, TSA PreCheck or NEXUS", 30, "$120 once every 4 years"]]}},cur=null,state={},used=false;
-var rows=document.getElementById('calcrows');
+var rows=document.getElementById('calcrows'),run=document.getElementById('calcrun');
+if(window.IntersectionObserver)new IntersectionObserver(function(e){run.classList.toggle('off',e[e.length-1].isIntersecting);},{threshold:0.3}).observe(document.getElementById('calcout'));
+run.addEventListener('click',function(){document.getElementById('calcout').scrollIntoView({block:'center'});});
 function money(n){return (n<0?'-':'')+'$'+Math.abs(Math.round(n)).toLocaleString('en-US');}
 function draw(k){cur=k;state={};used=false;var c=D[k],h='';
  c.credits.forEach(function(r,i){state[i]=0;
@@ -69,8 +72,9 @@ function sum(){var c=D[cur],tot=0;c.credits.forEach(function(r,i){tot+=r[1]*stat
  var go=function(cls,pos){return '<a class="'+cls+'" rel="sponsored nofollow" data-go="'+c.cta+'" data-pos="'+pos+'" href="/go/'+c.cta+'/">'+c.button+'</a>';};
  var more='Referral link: we earn if you are approved. <a href="'+c.more+'">How these credits work and who should skip the card</a>.';
  box.setAttribute('data-state',!used?'start':net>=0?'covers':'costs');
+ run.hidden=!used;run.innerHTML='Credits '+money(tot)+': <strong>'+(net>=0?money(net)+' over the fee':'the card costs you '+money(-net))+'</strong>';
  if(!used){
-  document.getElementById('calcsum').innerHTML='Tick the credits you would use anyway.';
+  document.getElementById('calcsum').innerHTML='Score the credits you would use anyway.';
   document.getElementById('calcverdict').textContent='The '+c.card+' has an annual fee of '+money(c.fee)+'. Your own number shows here as soon as you score a credit.';
   document.getElementById('calccta').innerHTML=go('calcquiet','calculator-start');
   document.getElementById('calcmore').innerHTML=more;return;}

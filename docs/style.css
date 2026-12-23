@@ -322,6 +322,9 @@ section.homeq { padding: 40px 0; }
   .fcols ul { columns: 2; column-gap: 20px; }
   .fcols li { break-inside: avoid; }
 }
+.calcrun { display: block; width: 100%; position: sticky; bottom: 8px; z-index: 3; font: inherit; font-size: 14px; text-align: left; border: 0; border-radius: 10px; padding: 11px 14px; background: var(--hero-bg); color: var(--hero-text); cursor: pointer; box-shadow: var(--shadow); }
+.calcrun[hidden] { display: none; }
+.calcrun.off { visibility: hidden; }
 a.calcquiet { font-size: 14px; font-weight: 400; color: var(--muted); text-decoration: underline; }
 .calcout[data-state="start"] #calcsum { font-weight: 600; }
 .calcout[data-state="start"] #calccta, .calcout[data-state="costs"] #calccta { font-size: 14px; color: var(--muted); }

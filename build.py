@@ -5873,6 +5873,7 @@ def build():
 <div class="calc" id="calc">
 <div class="calctabs" role="tablist">{"".join(f'<button type="button" data-card="{k}">{esc(v["card"])}</button>' for k, v in CALC.items())}</div>
 <div id="calcrows"></div>
+<button type="button" class="calcrun" id="calcrun" tabindex="-1" aria-hidden="true" hidden></button>
 <div class="calcout" id="calcout" aria-live="polite"><p class="eyebrow">Your number</p><p id="calcsum"></p><p id="calcverdict"></p>
 <p id="calccta"></p><p class="fine" id="calcmore"></p></div>
 </div>
@@ -5886,7 +5887,9 @@ def build():
 <script>
 (function(){{
 var D={calc_js},cur=null,state={{}},used=false;
-var rows=document.getElementById('calcrows');
+var rows=document.getElementById('calcrows'),run=document.getElementById('calcrun');
+if(window.IntersectionObserver)new IntersectionObserver(function(e){{run.classList.toggle('off',e[e.length-1].isIntersecting);}},{{threshold:0.3}}).observe(document.getElementById('calcout'));
+run.addEventListener('click',function(){{document.getElementById('calcout').scrollIntoView({{block:'center'}});}});
 function money(n){{return (n<0?'-':'')+'$'+Math.abs(Math.round(n)).toLocaleString('en-US');}}
 function draw(k){{cur=k;state={{}};used=false;var c=D[k],h='';
  c.credits.forEach(function(r,i){{state[i]=0;
@@ -5901,8 +5904,9 @@ function sum(){{var c=D[cur],tot=0;c.credits.forEach(function(r,i){{tot+=r[1]*st
  var go=function(cls,pos){{return '<a class="'+cls+'" rel="sponsored nofollow" data-go="'+c.cta+'" data-pos="'+pos+'" href="{BASE}go/'+c.cta+'/">'+c.button+'</a>';}};
  var more='Referral link: we earn if you are approved. <a href="'+c.more+'">How these credits work and who should skip the card</a>.';
  box.setAttribute('data-state',!used?'start':net>=0?'covers':'costs');
+ run.hidden=!used;run.innerHTML='Credits '+money(tot)+': <strong>'+(net>=0?money(net)+' over the fee':'the card costs you '+money(-net))+'</strong>';
  if(!used){{
-  document.getElementById('calcsum').innerHTML='Tick the credits you would use anyway.';
+  document.getElementById('calcsum').innerHTML='Score the credits you would use anyway.';
   document.getElementById('calcverdict').textContent='The '+c.card+' has an annual fee of '+money(c.fee)+'. Your own number shows here as soon as you score a credit.';
   document.getElementById('calccta').innerHTML=go('calcquiet','calculator-start');
   document.getElementById('calcmore').innerHTML=more;return;}}

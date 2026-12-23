@@ -4,10 +4,10 @@ slug: christmas-order-by-dates-2026-by-store
 description: "{{until:2026-12-24|Still in time on Dec 24: Best Buy pickup until 5 p.m., same-day orders at Best Buy and Walmart until noon, Target pickup.|The last order times before Christmas 2026 have passed: Best Buy, Target and Walmart took same-day orders until Dec 24.}} Rakuten rates of {{rates_read}}."
 topic: rakuten
 cta: rakuten
-checked: 2026-12-22
+checked: 2026-12-23
 ---
 
-{{until:2026-12-24|The last order times before Christmas 2026 are on Thursday, December 24, as read on the stores' own pages on December 22. Best Buy takes same-day delivery orders on select gifts until 12 p.m. local time and store pickup orders until 5 p.m. Walmart takes same-day pickup and delivery orders until 12 p.m. local time and Express Delivery orders until 4 p.m., and does not guarantee delivery by December 25. Target says Order Pickup, Drive Up and Same-Day Delivery run up to Christmas Eve. For free next-day delivery on select gifts Best Buy's order time was set at 10:30 a.m. CST on December 23. Walmart's for standard shipping, December 21, and the USPS send-by dates, December 17, 18 and 19, have passed.|The last order times before Christmas 2026 have passed. As read on the stores' own pages on December 22, they were: at Best Buy 10:30 a.m. CST on December 23 for free next-day delivery on select gifts, 12 p.m. local time on December 24 for same-day delivery on select gifts, and 5 p.m. that day for store pickup; at Walmart 12 p.m. local time on December 24 for same-day pickup and delivery, and 4 p.m. for Express Delivery. Target had Order Pickup, Drive Up and Same-Day Delivery up to Christmas Eve. The USPS send-by dates were December 17, 18 and 19.}} Below, each time is listed only if this site read it on the store's or the carrier's own website, next to that store's Rakuten cash back rate of {{rates_read}}.
+{{until:2026-12-24|The last order times before Christmas 2026 are on Thursday, December 24, as read on the stores' own pages on December 23. Best Buy takes same-day delivery orders on select gifts until 12 p.m. local time and store pickup orders until 5 p.m. Walmart takes same-day pickup and delivery orders until 12 p.m. local time and Express Delivery orders until 4 p.m., and does not guarantee delivery by December 25. Target says Order Pickup, Drive Up and Same-Day Delivery run up to Christmas Eve. For free next-day delivery on select gifts Best Buy's order time was set at 10:30 a.m. CST on December 23. Walmart's for standard shipping, December 21, and the USPS send-by dates, December 17, 18 and 19, have passed.|The last order times before Christmas 2026 have passed. As read on the stores' own pages on December 23, they were: at Best Buy 10:30 a.m. CST on December 23 for free next-day delivery on select gifts, 12 p.m. local time on December 24 for same-day delivery on select gifts, and 5 p.m. that day for store pickup; at Walmart 12 p.m. local time on December 24 for same-day pickup and delivery, and 4 p.m. for Express Delivery. Target had Order Pickup, Drive Up and Same-Day Delivery up to Christmas Eve. The USPS send-by dates were December 17, 18 and 19.}} Below, each time is listed only if this site read it on the store's or the carrier's own website, next to that store's Rakuten cash back rate of {{rates_read}}.
 
 This page is information, not financial advice. Stores change cut-offs as the day gets close, so the date in the store's own checkout is the one that counts, and so is the rate on the store's Rakuten page when you buy. Every store's rate today: [Rakuten cash back rates today, by store](/rakuten-cash-back-rates-today-by-store/). Buying at Best Buy: Rakuten, BeFrugal and Capital One Shopping side by side, day by day, on [which cash back site pays the most at Best Buy](/which-cash-back-site-pays-the-most-at-best-buy/).
 
@@ -15,7 +15,7 @@ New to Rakuten: an order that earns cash back is also the kind of purchase its {
 
 ## Stores: what their own sites say
 
-Best Buy's, Target's and Walmart's own pages were read again on December 22, 2026 and give the same times as on December 20; Nike's was last read on December 20. The rates in the last column are this site's own readings of Rakuten's store pages.
+Best Buy's, Target's and Walmart's own pages were read again on December 23, 2026 and give the same times as on December 20; Nike's was last read on December 20. The rates in the last column are this site's own readings of Rakuten's store pages.
 
 | Store | Last day, as the store's own site says | Rakuten rate, {{rates_read}} |
 |---|---|---|
@@ -52,10 +52,10 @@ USPS calls its dates recommended send-by dates and says the actual delivery date
 For the lower 48 the recommended send-by dates were December 17 for Ground Advantage, December 18 for Priority Mail and December 19 for Priority Mail Express, as read on usps.com on December 10, 12 and 20, 2026. All three have passed.
 
 **What is Best Buy's last day to order for Christmas 2026?**
-December 24: store pickup on orders by 5 p.m. local time and same-day delivery on select gifts ordered by 12 p.m. Free next-day delivery on select gifts {{until:2026-12-23|is|was}} for orders by 10:30 a.m. CST on December 23. Read on Best Buy's own holiday page on December 22. Rakuten showed {{rate:Best Buy}} at Best Buy on {{rates_read}}.
+December 24: store pickup on orders by 5 p.m. local time and same-day delivery on select gifts ordered by 12 p.m. Free next-day delivery on select gifts {{until:2026-12-23|is|was}} for orders by 10:30 a.m. CST on December 23. Read on Best Buy's own holiday page on December 23. Rakuten showed {{rate:Best Buy}} at Best Buy on {{rates_read}}.
 
 **Does Walmart guarantee Christmas delivery in 2026?**
-No. Walmart's own page says it does not guarantee delivery by Friday, December 25, 2026. Its order-by time for standard shipping before Christmas, 12:30 p.m. local time on December 21, has passed; the same page, read December 22, {{until:2026-12-24|takes|took}} same-day pickup and delivery orders until 12 p.m. local time on December 24 and Express Delivery orders until 4 p.m. Rakuten's rate at Walmart on {{rates_read}}: {{rate:Walmart}}.
+No. Walmart's own page says it does not guarantee delivery by Friday, December 25, 2026. Its order-by time for standard shipping before Christmas, 12:30 p.m. local time on December 21, has passed; the same page, read December 23, {{until:2026-12-24|takes|took}} same-day pickup and delivery orders until 12 p.m. local time on December 24 and Express Delivery orders until 4 p.m. Rakuten's rate at Walmart on {{rates_read}}: {{rate:Walmart}}.
 
 ## Sources
 
