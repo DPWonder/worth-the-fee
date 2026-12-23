@@ -61,6 +61,8 @@ A higher rate is worth less if the shoe is excluded. These were on each Rakuten 
 | Zappos | Final Sale items more than 50% off; Birkenstock |
 | DSW | Gucci, Bottega Veneta, Ferragamo, Off-White, Versace; the part paid with rewards |
 
+Read again on December 23, 2026: DSW's list also names Valentino, and [New Balance](/rakuten-new-balance-cash-back-how-it-works/) pays nothing on the models 204L, 327, 530, 574, 574 Core, 9060 and 9060R.
+
 Gift cards earn nothing at all of these except Crocs, where buying one earns and spending one does not. Coupon codes not listed on Rakuten can void cash back at most of them.
 
 Two practical notes: the most-searched sneakers (Jordan, Dunk, Samba, Speedcat) are the ones most often excluded, and Nike's rule means returning one item from a two-item order can cost the cash back on both.

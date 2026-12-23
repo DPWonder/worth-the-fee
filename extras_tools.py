@@ -323,6 +323,9 @@ def _calculators(b):
         offer = _new(b, sl, store)
         note = b.earns_nothing(store) if NEW_ON and store in NOT_FIRST and b.TIP_FROM.get(sl, "") <= date.today().isoformat() else ""
         new = _place(page, calc_html(store, reading, day, bf_for(b, store, day), amex, offer, note, first_line(b, store, day, _rate(reading)[0])))
+        picked = next((x for x in b.extras_pickup.own() if x[0] == store), None)
+        if picked:   # said here and not in calc_html(): the look-up on the page about both sites is compared with that word for word
+            new = new.replace(' "Up to" means the top rate applies to some items only and most earn less.', f" The {picked[1]} is for orders you pick up in the store; orders shipped to you earn {picked[2]}.", 1)
         if offer and new != page:   # the box right below leads with BeFrugal where its rate is higher: it says whom it is for, beside "First order at Rakuten"
             x, n0 = b.bf_on(store, day) or {}, _rate(reading)[0]
             more = ("BeFrugal showed the higher rate here." if not x or (x["base"] if x["rest"] is None else x["rest"]) > n0 else

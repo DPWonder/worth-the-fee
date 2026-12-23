@@ -87,7 +87,7 @@ Buying a gift card at Kohl's earns nothing. Rakuten separately listed Kohl's gif
 
 ## Orders you pick up in the store
 
-Rakuten's own [page on pickup orders](https://www.rakuten.com/buy-online-pickup-in-store), read {{pickup:day}}, names Kohl's among six stores and shows its rate there. The terms for Kohl's do not mention pickup. The order has to start at Rakuten and be paid online, and not with Apple Pay.
+Rakuten's own [page on pickup orders](https://www.rakuten.com/buy-online-pickup-in-store), read {{pickup:day}}, names Kohl's among six stores and shows its rate there. The terms for Kohl's do not mention pickup, and Rakuten's [guide to shopping with an AI assistant](/rakuten-cash-back-when-you-buy-through-chatgpt/) says to have the order shipped, so it may earn but is not promised. The order has to start at Rakuten and be paid online, and not with Apple Pay.
 
 ## Who should skip it
 

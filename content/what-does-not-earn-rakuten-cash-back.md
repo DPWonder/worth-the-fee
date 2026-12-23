@@ -92,17 +92,20 @@ Outlet and refurbished goods, same reading:
 
 Beyond the common rules, many pages name products. These are the lines most likely to surprise a shopper, and they change:
 
-| Store | Named as earning nothing (read December 2 or 3, 2026) |
+| Store | Named as earning nothing (read between December 2 and 23, 2026) |
 |---|---|
 | Best Buy | Apple products, video game consoles and more; laptops are listed both as excluded and with brand rates; only select categories earn |
 | Macy's | Apple, Birkenstock, Hugo Boss, Pandora and other brands; some categories earn 1.5% |
 | Nike | New releases, select Jordans, refurbished shoes |
 | Foot Locker | New Balance 550, Jordan Retro and several Nike lines |
+| [New Balance](/rakuten-new-balance-cash-back-how-it-works/) | The models 204L, 327, 530, 574, 574 Core, 9060 and 9060R, limited releases, collaborations |
 | JD Sports | Jordan products, Dunk, select new releases |
 | Puma | New launches, among them Speedcat, FENTY and Nitro |
 | Journeys | A list of named shoe styles and colors, including some UGG Tasman styles |
 | Sunglass Hut | Several Meta smart glasses models |
 | LG | Projectors, air conditioners, soundbars and personal audio |
+| [Target](/rakuten-target-cash-back-how-it-works/) | Toys, electronics, groceries and Drive Up orders; only orders that are shipped earn |
+| Dell | Dell Outlet and refurbished computers, preorders, warranties; the code Dell sends for joining its emails voids the cash back |
 | Sam's Club | Groceries and household essentials, fuel, tires, phones, memberships (renewals, and since December new ones too) |
 
 Each store's page on this site carries its own list, read from Rakuten; for example [Rakuten at Best Buy](/rakuten-best-buy-cash-back-how-it-works/) and [Rakuten at Macy's](/rakuten-macys-cash-back-how-it-works/).

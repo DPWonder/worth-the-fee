@@ -1,13 +1,17 @@
 """Orders bought online and picked up in the store (owner 2026-12-23).
 
-On the last day before Christmas a parcel comes too late, and some forty store pages said "Pickup: not confirmed". Two readings say more:
-Rakuten's own page on pickup orders names six stores (URL and NAMED below, read by a person on the day in READ), and the rate list on a store's
-own Rakuten page can have a line for pickup (Ulta on December 23: 10% picked up, 2% on everything else). The second comes from
-research/rate-tiers.json at every build, so a line that has gone from the store's page is gone here the same morning.
-  {{pickup:own}}     "Ulta showed 10% on orders picked up in the store and 2% on all others", for a sentence that has named the day
-  {{pickup:short}}   "10% at Ulta and 7% at Macy's": the two highest firm rates for such orders
-  {{pickup:Ulta}}    the same about one store as a sentence with its day; it stays true when the line has gone
-  {{pickup:day}}     the day Rakuten's page was read
+On the last day before Christmas a parcel comes too late, and some forty store pages said "Pickup: not confirmed". What the readings say:
+- The rate list on a store's own Rakuten page can have a line for pickup (Ulta on December 23: 10% picked up, 2% on everything else). That is
+  the only place where Rakuten promises it. It comes from research/rate-tiers.json at every build, so a line that has gone is gone here too.
+- Rakuten's page on pickup orders names six stores (URL and NAMED below, read by a person on the day in READ), and its guide to shopping with an
+  AI assistant tells the shopper to "ship rather than pick up in store". The two do not agree: at these stores it may earn, and we say so.
+  (The first text of 10:47 AM said that it earns there. A second reader found the guide's sentence told wrongly; corrected the same morning.)
+  {{pickup:lead}}    a whole sentence on the stores with a line of their own, or nothing
+  {{pickup:desc}}    the same for a description: "10% at Ulta on orders you pick up in the store, ", or nothing
+  {{pickup:answer}}  "At Ulta, yes: ... Elsewhere it may, but Rakuten does not promise it, and its own pages do not agree."
+  {{pickup:table}}   store, rate, "Is pickup promised?"
+  {{pickup:Ulta}}    one store's list as a sentence with its day; it stays true when the line has gone
+  {{pickup:day}}     the day Rakuten's page on pickup orders was read
 Until the evening of December 24 the note under the Rakuten buttons and the line of dates on the most visited pages say it too (LAST)."""
 import re
 import sys
@@ -48,24 +52,34 @@ def own():
     return out
 
 
-def rates():
-    """[(number, store, rate)] of firm percentages on pickup orders this morning, highest first."""
-    b, mine = _b(), {s: r for s, r, _ in own()}
-    for s in NAMED:
-        r = b.RATE_HIST.get(s, {}).get(b.RATE_DAY, "")
-        if s not in mine and re.fullmatch(r"[\d.]+%", r):
-            mine[s] = r
-    return sorted(((b._pct(r), s, r) for s, r in mine.items()), key=lambda x: (-x[0], x[1]))
-
-
 def short():
-    top = rates()[:2]
-    return " and ".join(f"{r} at {s}" for _, s, r in top)
+    return " and ".join(f"{r} at {s}" for s, r, _ in own())
 
 
 def dated(today):
-    """True while a gift can still be picked up before Christmas and one of the rates is worth the way."""
-    return today <= LAST and bool(rates()) and rates()[0][0] >= 3
+    """True while a gift can still be picked up before Christmas and a store's own list pays well for it."""
+    return today <= LAST and any(_b()._pct(r) >= 3 for _, r, _ in own())
+
+
+def _page(b, store):
+    slug = b.page_slug(store)
+    return f"[{store}](/{slug}/)" if slug else store
+
+
+def table():
+    b, mine = _b(), {s: (r, o) for s, r, o in own()}
+    rows = [f"| {_page(b, s)} | {r} picked up, {o} shipped | Yes: its rate list names it |" for s, (r, o) in mine.items()]
+    rest = []
+    for s in NAMED:
+        rate = b.RATE_HIST.get(s, {}).get(b.RATE_DAY, "")
+        if s in mine or s == "Verizon" or rate in ("", "None"):   # Verizon: a sum for a new phone line, no gift
+            continue
+        got = b.item_list("rakuten", s)
+        most = next((r for r, items in got[1] if any(re.match(r"(?i)all other", i) for i in items)), "") if got and got[0] == b.RATE_DAY else ""
+        said = f"{most} on most items, {b._shown(rate).replace(' cash back', '')} on a few" if most and most.lower() != rate.lower() else rate[0].lower() + rate[1:]
+        rest.append((-b._pct(most or rate), s, f"| {_page(b, s)} | {said} | No: only named on its page about pickup |"))
+    rows += [x[2] for x in sorted(rest)]
+    return "\n".join([f"| Store | Rakuten rate, {_said(b.RATE_DAY)} | Does Rakuten promise it for pickup? |", "|---|---|---|", *rows])
 
 
 def tokens(text, where=""):
@@ -77,11 +91,17 @@ def tokens(text, where=""):
         what = m.group(1)
         if what == "day":
             return _said(READ)
-        if what == "short":
-            return short()
-        if what == "own":
-            got = [f"{s} showed {r} on orders picked up in the store and {o} on all others" for s, r, o in own()]
-            return " and ".join(got) or "no store's own rate list had a line for pickup orders"
+        if what == "lead":
+            return "".join(f"An order at {s} that you place online and pick up in the store showed {r} on {_said(b.RATE_DAY)} ({o} when it is shipped). " for s, r, o in own())
+        if what == "desc":
+            return f"{short()} on orders you pick up in the store, " if own() else ""
+        if what == "answer":
+            if not own():
+                return f"It may, but Rakuten does not promise it: its own pages do not agree, and on {_said(b.RATE_DAY)} no store's rate list had a line for pickup."
+            return "At " + " and ".join(f"{s}, yes: on {_said(b.RATE_DAY)} Rakuten's rate list for {s} had two lines, {r} on orders picked up in the store and {o} on everything else that earns" for s, r, o in own()) \
+                + ". Elsewhere it may, but Rakuten does not promise it, and its own pages do not agree."
+        if what == "table":
+            return table()
         if what not in b.RATE_HIST:
             raise SystemExit(f"{{{{pickup:{what}}}}} names a store that is not in the readings ({where})")
         for s, r, o in own():

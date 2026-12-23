@@ -1606,6 +1606,10 @@ def store_today(pg):
     desc = next((c for c in (*with_terms, *with_bf, sentence + tail, sentence, bare + ".") if len(c) <= 160), bare + ".")
     notes = [x for x in (amex_clause(rate), short) if x]
     sentence = bare + (f" ({'; '.join(notes)})." if notes else ".")
+    picked = next((x for x in extras_pickup.own() if x[0] == store), None)   # the headline is for one kind of order only: said at once, not five screens down (owner 2026-12-23)
+    if picked:
+        sentence += f" The {picked[1]} is for orders you pick up in the store; orders shipped to you earn {picked[2]}."
+        desc = f"On {long}, Rakuten's page for {store} showed {_shown(rate)}: {picked[1]} on orders picked up in the store, {picked[2]} on all others."
     # a reported day is a paragraph of its own under the first one, which stays as it is (2026-12-22: pages ChatGPT sends people to)
     return {"store": store, "rate": rate, "day": day, "sentence": sentence, "description": desc, "reported": big_deal_note(store).strip(),
             "modified": max(checked, day), "befrugal": bf_sentence(store, day).strip()}
@@ -3375,18 +3379,20 @@ def first_order_tip():
     said = "even when ChatGPT has already opened the store for you"
     chat = f'<a href="{BASE}{TIP_CHAT}/">{said}</a>, ' if _has_content(TIP_CHAT) else ""
     # the owner 2026-12-23: at more than a hundred stores what is paid with a gift card earns nothing, and a newcomer with a Christmas gift card was not told
-    paid = f'at <a href="{BASE}does-rakuten-cash-back-work-with-apple-pay-or-paypal/">many stores</a> what is paid with a gift card earns nothing. '
+    # and at many a coupon code that Rakuten does not list voids it: said nowhere under the button until a second reader missed it (the same day)
+    paid = f'at <a href="{BASE}does-rakuten-cash-back-work-with-apple-pay-or-paypal/">many stores</a> a gift card or a coupon code from elsewhere can cost you the cash back. '
     tip = (f'<p class="fine firstorder"><strong>Just joining Rakuten does not bring the ${amt} bonus; one order with {_ASKS} of items that earn cash back can.</strong> You have {_DAYS} from joining'
            f'<span data-by="{int(days.group(1)) - 1}"></span>. Order early: confirming an order typically takes 3 to 14 weeks. Smaller orders add up. {plan}Start at Rakuten\'s site, app or browser extension before you fill the cart, {chat}'
            f'and pay for it yourself, with your own card: {paid}Amazon.com orders, most gift cards, and orders returned, canceled or exchanged do not count. '
            f'<a href="{BASE}{TIP_PAGE}/">What counts, in full</a>.</p>')
     short = tip.replace(plan, "") if plan else tip
     today, n = date.today().isoformat(), 0
-    # Owner 2026-12-23: until the evening of December 24 the order that can still be made and used is one picked up in the store. It stands in place of the everyday
-    # orders, on pages about no single store; the four join pages keep their words. Undo: LAST in extras_pickup.py.
-    gift = (f'<strong>Need a gift by Christmas?</strong> Order online and <a href="{BASE}{extras_pickup.PAGE}/">pick it up in the store</a>: for such orders Rakuten showed '
-            f'{esc(extras_pickup.short())} on {date.fromisoformat(RATE_DAY).strftime("%B %-d, %Y")}. ' if plan and extras_pickup.dated(today) else "")
-    as_before = {extras_pickup.PAGE, "rakuten-referral-link-december-2026", "rakuten-sign-up-bonus-december-2026", "cash-back-sign-up-bonuses-compared", "capital-one-shopping-referral-link-december-2026"}
+    # Owner 2026-12-23: until the evening of December 24 the order that can still be made and used is one picked up in the store, where the store's own rate list pays for
+    # it. It stands in place of the everyday orders, on pages about no single store; the four join pages keep their words, and so does the page on buying through
+    # ChatGPT, whose steps say to have the order shipped. Undo: LAST in extras_pickup.py.
+    gift = (f'<strong>Need a gift by Christmas?</strong> Until stores close on December 24 you can <a href="{BASE}{extras_pickup.PAGE}/">order online and pick it up in the store</a>: '
+            f'on {date.fromisoformat(RATE_DAY).strftime("%B %-d, %Y")} Rakuten showed {esc(extras_pickup.short())} for such orders. ' if plan and extras_pickup.dated(today) else "")
+    as_before = {extras_pickup.PAGE, TIP_CHAT, "rakuten-referral-link-december-2026", "rakuten-sign-up-bonus-december-2026", "cash-back-sign-up-bonuses-compared", "capital-one-shopping-referral-link-december-2026"}
     try:
         travel = {r["store"] for r in csv.DictReader(open(ROOT / "research" / "store-categories.csv")) if r["category"] == "travel"}
     except Exception:
@@ -3517,7 +3523,7 @@ FEW_FOR_BONUS = {"Apple": ("Not with a new iPhone, iPad, Mac, Apple Watch or Air
 # (2026-12-22). Said beside the sums of the order calculator and in the first-order answer. When such a page is read again, change its line here too.
 SHORT_HERE = {
     "Apple": "a new iPhone, iPad, Mac, Apple Watch or AirPods earns nothing; accessories, Apple Refurbished products, AppleCare+ paid up front and Beats earn the rate",
-    "Target": "clothing, jewelry, beauty, personal care, baby gear, furniture, kitchen, bath and home decor earn; groceries, electronics, toys, medicines, household essentials, small appliances, diapers, gift cards and Drive Up orders earn nothing",
+    "Target": "clothing, jewelry, beauty, personal care, baby gear, furniture, kitchen, bath and home decor earn; groceries, electronics, toys, medicines, household essentials, small appliances, diapers, gift cards and Drive Up orders earn nothing, and only orders that are shipped earn",
     "Skechers": "orders over $500, orders with 5 or more of the same item, gift cards and the part paid with loyalty rewards earn nothing",
     "Temu": "phones, tablets, laptops, orders placed in the Temu app and carts filled before the click from Rakuten earn nothing, and the terms name a cart of at most $250",
     "Instacart": "orders placed in the Instacart app or at stores powered by Instacart, memberships, alcohol, gift cards, taxes, delivery fees and tips earn nothing",

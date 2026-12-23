@@ -34,7 +34,7 @@ Cash back is paid on the price after discounts, before tax and shipping.
 | Price paid (example prices) | KitchenAid at 3% | At a store showing 2% |
 |---|---|---|
 | $450 stand mixer | $13.50 | $9.00 if the item is not excluded |
-| $100 accessory or attachment | $3.00 | $2.00; nothing at SharkNinja, which leaves accessories out |
+| $100 attachment | not confirmed: only small and countertop appliances earn | $2.00; nothing at SharkNinja, which leaves accessories out |
 | $350 Dutch oven | – | $7.00 at Le Creuset |
 
 On a morning like December 14, when KitchenAid showed 10%, the $450 mixer came to $45. SharkNinja and Sur La Table showed 10% that day, too.

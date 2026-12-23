@@ -44,7 +44,7 @@ No sport or category is named as excluded. Golf clubs, fitness equipment and tea
 - **Coupon codes.** The terms say codes not listed on Rakuten may void cash back, and limit an order to one coupon.
 - **ScoreCard points.** The page's FAQ says ScoreCard points and Rakuten cash back can be earned on the same eligible purchase. The part of an order paid with ScoreCard rewards earns nothing.
 - **Returns.** The terms have no store rule. Rakuten's general help page says returned and canceled items lose their cash back.
-- **App and pickup.** Rakuten's own [page on pickup orders](https://www.rakuten.com/buy-online-pickup-in-store), read {{pickup:day}}, names Dick's among six stores. The terms do not mention pickup or the Dick's app. A purchase earns only if it starts from a Rakuten link, the Rakuten app or the extension.
+- **App and pickup.** Rakuten's own [page on pickup orders](https://www.rakuten.com/buy-online-pickup-in-store), read {{pickup:day}}, names Dick's among six stores. The terms do not mention pickup or the Dick's app, and Rakuten's [guide to shopping with an AI assistant](/rakuten-cash-back-when-you-buy-through-chatgpt/) says to have the order shipped, so pickup may earn but is not promised. A purchase earns only if it starts from a Rakuten link, the Rakuten app or the extension.
 - **Golf Galaxy and other sister stores.** The terms cover Dick's Sporting Goods only. Whether orders on sister sites earn under this offer is not confirmed.
 
 ## What it comes to
