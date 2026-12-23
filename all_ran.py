@@ -1,0 +1,80 @@
+"""Did every part of this publish really run? (owner chat 2026-12-22, on a hint of the operators': "green means all of them ran".)
+
+check.py, two_answers.py and guard.py judge whatever they are given: with half the pages missing they would say "0 problems" just the same.
+This is the last step before the commit. It compares what was built with what the last commit holds and exits 1, so that nothing is published, when
+
+  1. an address that is live has no page any more. A page that ends on purpose gets a line in research/retired-pages.json; build.py then writes a
+     forward at the old address, so nothing is missing (this rule would have stopped the one that vanished on December 21);
+  2. a page of content/ was not built;
+  3. a built page is cut off (it does not end with </html>) or is empty;
+  4. the lists guard.py reads (protected pages, locked openings) lost more than a tenth since the last run (private lists, on the Mac only).
+
+It says, without stopping, when the newest reading holds fewer than nine tenths of the stores of the reading before.
+
+  all_ran.py            against the last commit (HEAD); publish.sh and the cloud runs call it after the build
+  all_ran.py --note     also remember the lengths of the private lists (publish.sh, once everything else has passed)
+Undo: take its line out of publish.sh and the two workflow files.
+"""
+import csv
+import json
+import subprocess
+import sys
+from collections import Counter
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent
+DOCS, PRIVATE = ROOT / "docs", ROOT / "research" / "private"
+NOTE = PRIVATE / "all-ran.json"
+
+
+def live_before():
+    """Every address the last commit answers at."""
+    out = subprocess.run(["git", "ls-tree", "-r", "--name-only", "-z", "HEAD", "docs"], cwd=ROOT, capture_output=True, text=True, check=True).stdout
+    return {p[len("docs/"):] for p in out.split("\0") if p.endswith("index.html")}
+
+
+def lists():
+    n = {}
+    for name in ("protected", "lock"):
+        f = PRIVATE / f"{name}.json"
+        if f.exists():
+            n[name] = len(json.loads(f.read_text()))
+    return n
+
+
+def stores_read():
+    """How many stores the last two readings hold: [(day, stores), ...], newest first."""
+    f = ROOT / "research" / "rakuten-rates.csv"
+    if not f.exists():
+        return []
+    days = Counter(r[0] for r in csv.reader(f.open()) if r and r[0][:2] == "20")
+    return sorted(days.items(), reverse=True)[:2]
+
+
+def main():
+    before = live_before()
+    now = {str(p.relative_to(DOCS)) for p in DOCS.rglob("index.html")}
+    bad = [f"no page any more at /{p[:-len('index.html')]}" for p in sorted(before - now)]
+    sources = [p.stem for p in (ROOT / "content").glob("*.md")]
+    bad += [f"content/{s}.md was not built" for s in sorted(sources) if f"{s}/index.html" not in now]
+    for p in sorted(now):
+        t = (DOCS / p).read_bytes()
+        if not t.rstrip().endswith(b"</html>") or b"<title>" not in t:
+            bad.append(f"cut off or empty: /{p[:-len('index.html')]} ({len(t)} bytes)")
+    n, old = lists(), json.loads(NOTE.read_text()) if NOTE.exists() else {}
+    bad += [f"the list {k}.json holds {n.get(k, 0)} pages, {old[k]} at the last publish" for k in old if n.get(k, 0) < 0.9 * old[k]]
+    if bad:
+        print(f"NOT ALL OF IT RAN: {len(bad)} thing(s) missing; nothing published.")
+        print("\n".join(" - " + b for b in bad[:20]) + (f"\n   and {len(bad) - 20} more" if len(bad) > 20 else ""))
+        sys.exit(1)
+    if "--note" in sys.argv and n:
+        NOTE.write_text(json.dumps(n) + "\n")
+    print(f"All of it ran: {len(before)} addresses live, {len(now)} built, none lost; all {len(sources)} pages of content/ built and whole"
+          + (f"; {n.get('protected', 0)} protected and {n.get('lock', 0)} locked pages on the lists" if n else "") + ".")
+    r = stores_read()
+    if len(r) == 2 and r[0][1] < 0.9 * r[1][1]:
+        print(f"NOTE: the reading of {r[0][0]} holds {r[0][1]} stores, the one before {r[1][1]}; the missing stores show their last reading.")
+
+
+if __name__ == "__main__":
+    main()

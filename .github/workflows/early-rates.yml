@@ -61,6 +61,7 @@ jobs:
           python check.py
           python build.py
           python two_answers.py
+          python all_ran.py   # owner 2026-12-22: no live address may lose its page
           git config user.name "worth-the-fee-backup"
           git config user.email "team@itsworththefee.com"
           git add -A
