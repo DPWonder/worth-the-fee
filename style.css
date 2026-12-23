@@ -227,6 +227,7 @@ nav.rkfirst .navmore span { display: none; }
   nav.rkfirst a.navmore { order: -1; }
   nav.rkfirst .navmore span { display: inline; white-space: pre; }
 }
+.hubhead .daily + .member { margin-top: 16px; }   /* the Rakuten page: the members' paragraph below its daily pages */
 
 /* ---- Referral links inside rate tables, row badges, and the public-page link beside a card button (2026-12-01) ---- */
 a.tgo { font-weight: 700; white-space: nowrap; }
