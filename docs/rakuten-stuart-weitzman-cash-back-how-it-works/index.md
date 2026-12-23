@@ -4,7 +4,7 @@ Source: https://itsworththefee.com/rakuten-stuart-weitzman-cash-back-how-it-work
 Rates read: 2026-12-23
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On December 23, 2026, Rakuten's page for Stuart Weitzman showed 2% cash back. Rakuten's terms on that page, read December 2, 2026, say gift cards, Disney products and employee purchases earn nothing. That is the lowest of our 22 daily readings since Dec 2; the highest was 20%, last seen Dec 2.
+On December 23, 2026, Rakuten's page for Stuart Weitzman showed 2% cash back. Rakuten's terms on that page, read December 23, 2026, say gift cards, Disney products and employee purchases earn nothing, and a code not listed on Rakuten may void the cash back. That is the lowest of our 22 daily readings since Dec 2; the highest was 20%, last seen Dec 2.
 
 ## Every reading of Stuart Weitzman
 
@@ -35,19 +35,19 @@ On December 23, 2026, Rakuten's page for Stuart Weitzman showed 2% cash back. Ra
 
 ## What Rakuten's page says does not earn cash back at Stuart Weitzman
 
-Read 2026-12-02.
+Read 2026-12-23.
 
 - Gift cards, Disney products and employee purchases earn nothing.
 - A coupon or promotional code that is not listed on Rakuten may void the cash back.
 
 ## Does a first order at Stuart Weitzman count toward Rakuten's $50 bonus?
 
-**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed 2% at Stuart Weitzman on December 23, 2026: a $100 order earns $2.00 in cash back and more than covers the $50 to spend. Rakuten's terms for Stuart Weitzman, read December 2, 2026: gift cards, Disney products and employee purchases earn nothing. What earns nothing does not count toward the bonus. Its terms do not say what happens to an order paid with a gift card, so use a card of your own for this one. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
+**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed 2% at Stuart Weitzman on December 23, 2026: a $100 order earns $2.00 in cash back and more than covers the $50 to spend. Rakuten's terms for Stuart Weitzman, read December 23, 2026: gift cards, Disney products and employee purchases earn nothing, and a code not listed on Rakuten may void the cash back. What earns nothing does not count toward the bonus. Its terms do not say what happens to an order paid with a gift card, so use a card of your own for this one. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
 
 ## Quick answers
 
 **What is the Rakuten cash back rate at Stuart Weitzman today?**
-On December 23, 2026, Rakuten's page for Stuart Weitzman showed 2% cash back. Rakuten's terms on that page, read December 2, 2026, say gift cards, Disney products and employee purchases earn nothing. That is the lowest of our 22 daily readings since Dec 2; the highest was 20%, last seen Dec 2.
+On December 23, 2026, Rakuten's page for Stuart Weitzman showed 2% cash back. Rakuten's terms on that page, read December 23, 2026, say gift cards, Disney products and employee purchases earn nothing, and a code not listed on Rakuten may void the cash back. That is the lowest of our 22 daily readings since Dec 2; the highest was 20%, last seen Dec 2.
 
 **What is the highest Rakuten rate Stuart Weitzman has shown?**
 The highest of our 22 daily readings since December 2, 2026 is 20% cash back, last seen December 2, 2026. The lowest is 2% cash back, last seen December 23, 2026.
@@ -56,7 +56,7 @@ The highest of our 22 daily readings since December 2, 2026 is 20% cash back, la
 In 22 daily readings since December 2, 2026, the headline changed 6 times. It has shown 2% cash back since December 16, 2026.
 
 **What is excluded from Rakuten cash back at Stuart Weitzman?**
-As read on December 2, 2026 from the terms on Rakuten's page for Stuart Weitzman: Gift cards, Disney products and employee purchases earn nothing. A coupon or promotional code that is not listed on Rakuten may void the cash back.
+As read on December 23, 2026 from the terms on Rakuten's page for Stuart Weitzman: Gift cards, Disney products and employee purchases earn nothing. A coupon or promotional code that is not listed on Rakuten may void the cash back.
 
 ## Sources
 

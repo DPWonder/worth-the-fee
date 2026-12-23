@@ -26,7 +26,9 @@ A Visa or Mastercard gift card is typed in like any other card number, and none 
 
 **Is this the order that is to bring you the {{rkbonus:now}} for joining?** Then leave the gift card out of it: within {{rkbonus:window}} of joining, make one order of {{rkbonus:spend}} or more, before tax and shipping, with a card of your own, and keep what you bought. Use the gift card in a separate order. Only purchases that earn cash back count, some stores refuse the whole order, and Rakuten's referral terms do not mention gift cards.
 
-**The {{gift:n}} stores where what you pay with a gift card earns nothing, by their terms on Rakuten, {{gift:span}}:** {{gift:list}}.
+**The {{gift:n}} stores where what you pay with a gift card earns nothing, by their terms on Rakuten, {{gift:span}}:**
+
+{{gift:list}}
 
 At {{gift:silent}} other stores the terms were read and do not say. A store named nowhere here was not read for this page: look at "Exclusions" on its Rakuten page.
 

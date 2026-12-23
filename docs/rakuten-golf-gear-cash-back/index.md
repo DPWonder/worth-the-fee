@@ -14,8 +14,8 @@ This page is information, not financial advice. Rates change daily, so check the
 
 | Store | Rate seen | Exclusions listed on Rakuten's page |
 |---|---|---|
-| PGA TOUR Superstore | 10% (was 2%) | Not confirmed; the terms did not load |
-| Callaway Golf | 3% | Redeeming gift cards; coupon codes not found on Rakuten |
+| PGA TOUR Superstore | 10% (was 2%) | Gift cards and purchases made with gift cards |
+| Callaway Golf | 3% | Redeeming gift cards; a code not found on Rakuten may void it |
 | Golf Galaxy | 2% | Gift cards; orders judged to be for resale (over 15 items); US customers only |
 | TaylorMade Golf | 2% | Coupon codes not listed on Rakuten may void it |
 | Titleist | 2% | Gift cards and purchases made with gift cards |

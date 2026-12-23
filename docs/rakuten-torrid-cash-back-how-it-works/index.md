@@ -4,7 +4,7 @@ Source: https://itsworththefee.com/rakuten-torrid-cash-back-how-it-works/
 Rates read: 2026-12-23
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On December 23, 2026, Rakuten's page for Torrid showed 2% cash back. Rakuten's terms on that page, read December 4, 2026, say gift packaging, donations, gift cards and anything paid with a gift card earn nothing. That is the lowest of our 25 daily readings since Nov 29; the highest was 15%, last seen Nov 30. BeFrugal's page for Torrid showed 8% cash back the same morning.
+On December 23, 2026, Rakuten's page for Torrid showed 2% cash back. Rakuten's terms on that page, read December 23, 2026, say gift packaging, donations, gift cards and anything paid with a gift card earn nothing, and a code not listed on Rakuten may void the cash back. That is the lowest of our 25 daily readings since Nov 29; the highest was 15%, last seen Nov 30. BeFrugal's page for Torrid showed 8% cash back the same morning.
 
 ## Every reading of Torrid
 
@@ -38,7 +38,7 @@ On December 23, 2026, Rakuten's page for Torrid showed 2% cash back. Rakuten's t
 
 ## What Rakuten's page says does not earn cash back at Torrid
 
-Read 2026-12-04.
+Read 2026-12-23.
 
 - Gift packaging and donations earn nothing.
 - Buying gift cards, or paying with one, earns nothing.
@@ -47,12 +47,12 @@ Read 2026-12-04.
 
 ## Does a first order at Torrid count toward Rakuten's $50 bonus?
 
-**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed 2% at Torrid on December 23, 2026: a $100 order earns $2.00 in cash back and more than covers the $50 to spend. Rakuten's terms for Torrid, read December 4, 2026: gift packaging, donations, gift cards and anything paid with a gift card earn nothing. What earns nothing does not count toward the bonus. The same goes for an order paid with a gift card, so use a card of your own for this order. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
+**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed 2% at Torrid on December 23, 2026: a $100 order earns $2.00 in cash back and more than covers the $50 to spend. Rakuten's terms for Torrid, read December 23, 2026: gift packaging, donations, gift cards and anything paid with a gift card earn nothing, and a code not listed on Rakuten may void the cash back. What earns nothing does not count toward the bonus. The same goes for an order paid with a gift card, so use a card of your own for this order. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
 
 ## Quick answers
 
 **What is the Rakuten cash back rate at Torrid today?**
-On December 23, 2026, Rakuten's page for Torrid showed 2% cash back. Rakuten's terms on that page, read December 4, 2026, say gift packaging, donations, gift cards and anything paid with a gift card earn nothing. That is the lowest of our 25 daily readings since Nov 29; the highest was 15%, last seen Nov 30. BeFrugal's page for Torrid showed 8% cash back the same morning.
+On December 23, 2026, Rakuten's page for Torrid showed 2% cash back. Rakuten's terms on that page, read December 23, 2026, say gift packaging, donations, gift cards and anything paid with a gift card earn nothing, and a code not listed on Rakuten may void the cash back. That is the lowest of our 25 daily readings since Nov 29; the highest was 15%, last seen Nov 30. BeFrugal's page for Torrid showed 8% cash back the same morning.
 
 **What is the highest Rakuten rate Torrid has shown?**
 The highest of our 25 daily readings since November 29, 2026 is 15% cash back, last seen November 30, 2026. The lowest is 2% cash back, last seen December 23, 2026.
@@ -61,7 +61,7 @@ The highest of our 25 daily readings since November 29, 2026 is 15% cash back, l
 In 25 daily readings since November 29, 2026, the headline changed 5 times. It has shown 2% cash back since December 15, 2026.
 
 **What is excluded from Rakuten cash back at Torrid?**
-As read on December 4, 2026 from the terms on Rakuten's page for Torrid: Gift packaging and donations earn nothing. Buying gift cards, or paying with one, earns nothing. A coupon code that is not listed on Rakuten may void the cash back. In-store cash back is for US stores only, and a debit card has to be run as credit.
+As read on December 23, 2026 from the terms on Rakuten's page for Torrid: Gift packaging and donations earn nothing. Buying gift cards, or paying with one, earns nothing. A coupon code that is not listed on Rakuten may void the cash back. In-store cash back is for US stores only, and a debit card has to be run as credit.
 
 ## Sources
 

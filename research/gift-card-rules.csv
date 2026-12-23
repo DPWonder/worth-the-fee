@@ -20,7 +20,7 @@ At Home,pay,order,2026-12-23,2026-12-23,
 Athleta,pay,,2026-12-23,2026-12-23,
 Avis,none,,2026-12-23,2026-12-23,
 Backcountry,named,,2026-12-22,2026-12-22,
-Banana Republic,pay,,2026-12-14,2026-12-14,ours
+Banana Republic,pay,,2026-12-23,2026-12-14,
 Bass Pro Shops,named,,2026-12-05,2026-12-05,ours
 BaubleBar,none,,2026-12-23,2026-12-23,
 Belk,pay,,2026-12-23,2026-12-23,
@@ -28,7 +28,7 @@ Best Buy,named,,2026-12-22,2026-12-22,
 Billabong,pay,order,2026-12-23,2026-12-23,
 Birkenstock,pay,order,2026-12-23,2026-12-23,
 Bloomingdale's,named,,2026-12-23,2026-12-23,
-Blue Apron,pay,,2026-12-02,2026-12-02,ours
+Blue Apron,pay,,2026-12-23,2026-12-02,
 Bluemercury,pay,,2026-12-02,2026-12-02,ours
 Bobbi Brown,named,,2026-12-02,2026-12-02,ours
 Bombas,none,,2026-12-23,2026-12-23,
@@ -79,7 +79,7 @@ EyeBuyDirect,none,,2026-12-02,2026-12-02,ours
 Fenty Beauty,named,,2026-12-23,2026-12-23,
 Finish Line,pay,,2026-12-22,2026-12-22,
 Foot Locker,named,,2026-12-23,2026-12-23,
-FTD,none,,2026-12-02,2026-12-02,ours
+FTD,none,,2026-12-23,2026-12-02,
 Gap,named,,2026-12-23,2026-12-23,
 Garnet Hill,pay,order,2026-12-23,2026-12-23,
 GetYourGuide,pay,order,2026-12-23,2026-12-23,
@@ -109,7 +109,7 @@ JD Sports,pay,,2026-12-23,2026-12-23,
 Jockey,none,,2026-12-23,2026-12-23,
 Jos. A. Bank,named,,2026-12-23,2026-12-23,
 Journeys,none,,2026-12-03,2026-12-03,ours
-Kate Spade,named,,2026-12-02,2026-12-02,ours
+Kate Spade,named,,2026-12-23,2026-12-02,
 Kay Jewelers,named,,2026-12-23,2026-12-23,
 Keds,named,,2026-12-23,2026-12-23,
 Keen,pay,,2026-12-23,2026-12-23,
@@ -137,7 +137,7 @@ Marmot,pay,,2026-12-23,2026-12-23,
 Marriott,named,,2026-12-23,2026-12-23,
 Mattress Firm,none,,2026-12-08,2026-12-08,ours
 Maui Jim,named,,2026-12-21,2026-12-21,
-McAfee,pay,order,2026-12-02,2026-12-02,ours
+McAfee,pay,order,2026-12-23,2026-12-02,
 Mejuri,pay,,2026-12-23,2026-12-23,
 Men's Wearhouse,pay,,2026-12-23,2026-12-23,
 Merrell,named,,2026-12-23,2026-12-23,
@@ -157,6 +157,7 @@ Norton,none,,2026-12-02,2026-12-02,ours
 NYX Cosmetics,pay,,2026-12-23,2026-12-23,
 Oakley,pay,part,2026-12-23,2026-12-23,
 Office Depot,named,,2026-12-23,2026-12-23,
+Old Navy,named,,2026-12-23,2026-12-23,
 Omaha Steaks,pay,,2026-12-23,2026-12-23,
 Oofos,pay,order,2026-12-23,2026-12-23,
 Origins,named,,2026-12-02,2026-12-02,ours
@@ -164,6 +165,7 @@ OtterBox,none,,2026-12-23,2026-12-23,
 Panasonic,pay,order,2026-12-23,2026-12-23,
 Pandora,pay,,2026-12-23,2026-12-23,
 Patagonia,pay,order,2026-12-02,2026-12-02,ours
+Petco,named,,2026-12-23,2026-12-23,
 PetSmart,named,,2026-12-23,2026-12-23,
 PGA Tour Superstore,pay,order,2026-12-23,2026-12-23,
 PlayStation Direct,none,,2026-12-23,2026-12-23,
@@ -171,7 +173,7 @@ prAna,named,,2026-12-23,2026-12-23,
 PrettyLittleThing,none,,2026-12-23,2026-12-23,
 Priceline,none,,2026-12-02,2026-12-02,ours
 Princess Polly,pay,,2026-12-23,2026-12-23,
-ProFlowers,named,,2026-12-02,2026-12-02,ours
+ProFlowers,pay,,2026-12-23,2026-12-23,
 Puma,none,,2026-12-03,2026-12-03,ours
 Purple,none,,2026-12-22,2026-12-22,
 Quiksilver,pay,order,2026-12-23,2026-12-23,
@@ -207,7 +209,7 @@ Target,named,,2026-12-23,2026-12-23,
 Tarte,pay,,2026-12-03,2026-12-03,ours
 TaylorMade,none,,2026-12-23,2026-12-23,
 Tecovas,pay,order,2026-12-23,2026-12-23,
-Teleflora,none,,2026-12-02,2026-12-02,ours
+Teleflora,none,,2026-12-23,2026-12-02,
 Tempur-Pedic,none,,2026-12-23,2026-12-23,
 Temu,none,,2026-12-23,2026-12-23,
 Teva,named,,2026-12-23,2026-12-23,
@@ -239,6 +241,7 @@ Vineyard Vines,pay,,2026-12-23,2026-12-23,
 Vionic,pay,,2026-12-23,2026-12-23,
 Vitamix,none,,2026-12-02,2026-12-02,ours
 Vrbo,none,,2026-12-23,2026-12-23,
+Walgreens,named,,2026-12-23,2026-12-23,
 Whirlpool,pay,,2026-12-23,2026-12-23,
 Windsor,none,,2026-12-23,2026-12-23,
 Wrangler,none,,2026-12-23,2026-12-23,

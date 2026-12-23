@@ -4,7 +4,7 @@ Source: https://itsworththefee.com/rakuten-loft-cash-back-how-it-works/
 Rates read: 2026-12-23
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On December 23, 2026, Rakuten's page for Loft showed 2% cash back. Rakuten's terms on that page, read December 4, 2026, say gift cards earn nothing, and an outside coupon code may void the cash back. That is the lowest of our 25 daily readings since Nov 29; the highest was 15%, last seen Nov 30. BeFrugal's page for Loft showed 5.5% cash back the same morning.
+On December 23, 2026, Rakuten's page for Loft showed 2% cash back. Rakuten's terms on that page, read December 23, 2026, say gift cards earn nothing, and an outside coupon code may void the cash back. That is the lowest of our 25 daily readings since Nov 29; the highest was 15%, last seen Nov 30. BeFrugal's page for Loft showed 5.5% cash back the same morning.
 
 ## Every reading of Loft
 
@@ -38,7 +38,7 @@ On December 23, 2026, Rakuten's page for Loft showed 2% cash back. Rakuten's ter
 
 ## What Rakuten's page says does not earn cash back at Loft
 
-Read 2026-12-04.
+Read 2026-12-23.
 
 - Gift cards earn nothing.
 - A coupon code that is not listed on Rakuten may void the cash back.
@@ -46,12 +46,12 @@ Read 2026-12-04.
 
 ## Does a first order at Loft count toward Rakuten's $50 bonus?
 
-**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed 2% at Loft on December 23, 2026: a $100 order earns $2.00 in cash back and more than covers the $50 to spend. Rakuten's terms for Loft, read December 4, 2026: gift cards earn nothing, and an outside coupon code may void the cash back. What earns nothing does not count toward the bonus. Its terms do not say what happens to an order paid with a gift card, so use a card of your own for this one. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
+**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed 2% at Loft on December 23, 2026: a $100 order earns $2.00 in cash back and more than covers the $50 to spend. Rakuten's terms for Loft, read December 23, 2026: gift cards earn nothing, and an outside coupon code may void the cash back. What earns nothing does not count toward the bonus. Its terms do not say what happens to an order paid with a gift card, so use a card of your own for this one. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
 
 ## Quick answers
 
 **What is the Rakuten cash back rate at Loft today?**
-On December 23, 2026, Rakuten's page for Loft showed 2% cash back. Rakuten's terms on that page, read December 4, 2026, say gift cards earn nothing, and an outside coupon code may void the cash back. That is the lowest of our 25 daily readings since Nov 29; the highest was 15%, last seen Nov 30. BeFrugal's page for Loft showed 5.5% cash back the same morning.
+On December 23, 2026, Rakuten's page for Loft showed 2% cash back. Rakuten's terms on that page, read December 23, 2026, say gift cards earn nothing, and an outside coupon code may void the cash back. That is the lowest of our 25 daily readings since Nov 29; the highest was 15%, last seen Nov 30. BeFrugal's page for Loft showed 5.5% cash back the same morning.
 
 **What is the highest Rakuten rate Loft has shown?**
 The highest of our 25 daily readings since November 29, 2026 is 15% cash back, last seen November 30, 2026. The lowest is 2% cash back, last seen December 23, 2026.
@@ -60,7 +60,7 @@ The highest of our 25 daily readings since November 29, 2026 is 15% cash back, l
 In 25 daily readings since November 29, 2026, the headline changed 5 times. It has shown 2% cash back since December 15, 2026.
 
 **What is excluded from Rakuten cash back at Loft?**
-As read on December 4, 2026 from the terms on Rakuten's page for Loft: Gift cards earn nothing. A coupon code that is not listed on Rakuten may void the cash back. Cash back is added to the Rakuten account the next day.
+As read on December 23, 2026 from the terms on Rakuten's page for Loft: Gift cards earn nothing. A coupon code that is not listed on Rakuten may void the cash back. Cash back is added to the Rakuten account the next day.
 
 ## Sources
 

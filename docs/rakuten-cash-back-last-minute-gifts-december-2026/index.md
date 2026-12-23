@@ -16,10 +16,10 @@ Rates are from this site's reading of each store's page on rakuten.com on Decemb
 
 | Store | Kind of gift | Rakuten rate, December 23, 2026 | What earns nothing (terms read) |
 |---|---|---|---|
-| Teleflora | Flowers delivered by a local florist | 25% | Funeral and sympathy flowers, Luxury Bouquets & Gifts; coupon codes and membership discounts are not allowed (Dec 2) |
-| Blue Apron | Meal kit | 20% | Only a first-time order, one per member; free trials and gift card redemptions (Dec 2) |
-| FTD | Flowers | 15% | The Gold free-shipping membership and orders using it; checkout add-ons (Dec 2) |
-| ProFlowers | Flowers | 15% | Gift cards; same-day Florist Express orders; orders using another discount (Dec 2) |
+| Teleflora | Flowers delivered by a local florist | 25% | Funeral and sympathy flowers, Luxury Bouquets & Gifts; coupon codes and membership discounts are not allowed (Dec 23) |
+| Blue Apron | Meal kit | 20% | Only a first-time order, one per member; free trials and gift card redemptions (Dec 23) |
+| FTD | Flowers | 15% | The Gold free-shipping membership and orders using it; checkout add-ons (Dec 23) |
+| ProFlowers | Flowers | 15% | Same-day Florist Express orders; gift cards (bought or used to pay); orders using another discount (Dec 23) |
 | Omaha Steaks | Food, shipped | 4% | Buying gift cards or paying with them (Dec 3) |
 | Viator | Tours and activities | 10% | Gift vouchers, theme park tickets, virtual tours; only completed tours earn (Dec 2) |
 | Booking.com | Hotel stay | up to 8% | Booking.com for Business, Partner Offers; only completed bookings on the US site (Dec 11) |
@@ -30,14 +30,14 @@ Rates are from this site's reading of each store's page on rakuten.com on Decemb
 | Harry & David | Food gifts | 2.5% | Not read here |
 | StubHub | Event tickets | 5% | Gift cards (bought or used to pay); orders completed by ticket brokers (Dec 2) |
 | 1-800-Flowers | Flowers and gifts | 2% | Popcorn, cookie and wine-list cards, add-ons, anything with alcohol, orders of $900 or more (Dec 11) |
-| Edible Arrangements | Fruit gifts | 2% | Not read here |
+| Edible Arrangements | Fruit gifts | 2% | Nothing named; a coupon code not listed on Rakuten may void it (Dec 23) |
 | Shari's Berries | Chocolate-dipped fruit | 2% | Not read here |
 
 A flower rate can move inside a day: FTD and ProFlowers were both at 20% on December 7 and back at 15% the next morning. The record for every store is on [Rakuten cash back rate history by store](/rakuten-rate-history/).
 
 ## The gift card and voucher trap
 
-**Were you given a gift card?** At 106 stores, [paying with a gift card](/does-rakuten-cash-back-work-with-apple-pay-or-paypal/) earns no Rakuten cash back.
+**Were you given a gift card?** At 107 stores, [paying with a gift card](/does-rakuten-cash-back-work-with-apple-pay-or-paypal/) earns no Rakuten cash back.
 
 The quickest last-minute gift is a gift card or voucher, and that is where most of these stores pay nothing. On the terms read here, gift cards or gift certificates earn nothing at ProFlowers, HelloFresh, Hotels.com, StubHub and Omaha Steaks, and Viator gift vouchers earn nothing (nor do purchases paid with one). Teleflora's luxury bouquets and FTD's checkout add-ons are also left out. If the gift you want is a card, see [Rakuten cash back on gift cards](/rakuten-gift-cards-cash-back/) for which kinds of gift card purchases Rakuten pays on at all.
 
@@ -45,7 +45,7 @@ A booked experience is different from a voucher. A Viator tour booked for a set 
 
 ## Flowers: why the rates differ so much
 
-On December 23, 2026 an $80 order had 25% at Teleflora against 2% at 1-800-Flowers, before tax and delivery, which usually do not earn. Each florist has a different catch. Teleflora's terms leave out sympathy flowers and its Luxury Bouquets & Gifts line, and do not allow coupon codes or membership discounts with cash back. FTD leaves out its Gold free-shipping membership and any order placed with it. ProFlowers leaves out same-day Florist Express orders, which is the option a last-minute buyer is most likely to pick. 1-800-Flowers leaves out add-ons, products with alcohol and orders of $900 or more. Paying with a Groupon payment code voids the cash back at Teleflora, FTD, ProFlowers and 1-800-Flowers.
+On December 23, 2026 an $80 order had 25% at Teleflora against 2% at 1-800-Flowers, before tax and delivery, which usually do not earn. Each florist has a different catch, and for flowers on December 24 the first one counts most: ProFlowers pays nothing on same-day Florist Express orders. Teleflora's terms leave out sympathy flowers and its Luxury Bouquets & Gifts line, and do not allow coupon codes or membership discounts with cash back. FTD leaves out its Gold free-shipping membership and any order placed with it. 1-800-Flowers leaves out add-ons, products with alcohol and orders of $900 or more. Paying with a Groupon payment code voids the cash back at Teleflora, FTD, ProFlowers and 1-800-Flowers.
 
 ## Meal kits and food
 

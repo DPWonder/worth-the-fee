@@ -7,7 +7,7 @@ Publisher: Worth the Fee (independent; some pages end with a disclosed referral 
 
 On December 23, 2026, Rakuten's page for Petco showed 10% cash back (10 Membership Rewards points per dollar if your Rakuten account is set to Amex points; our 30 daily readings since Nov 24 range from 2% to 25%). BeFrugal's page for Petco showed 7% cash back the same morning.
 
-Yes. On Tuesday, December 22, 2026, Rakuten's Petco page showed 10% cash back, up from 2% on December 21. On Sunday, December 20, 2026, Rakuten's Petco page showed 2% cash back, down from 15% on December 19. On Saturday, December 19, 2026, Rakuten's Petco page showed 15% cash back, up from 2% on December 18. On Tuesday, December 15, 2026, Rakuten's Petco page showed 2% cash back, down from 10% on December 14. On Monday, December 14, it showed 10% cash back, after 2% on December 2 to 13 and 10% on December 1. On November 25, 2026, it showed 2% online and 2% in stores. Grooming, training, pharmacy items, Vital Care, gift cards, donations and every repeat delivery after the first earn nothing.
+Yes. On Tuesday, December 22, 2026, Rakuten's Petco page showed 10% cash back, up from 2% on December 21. On Sunday, December 20, 2026, Rakuten's Petco page showed 2% cash back, down from 15% on December 19. On Saturday, December 19, 2026, Rakuten's Petco page showed 15% cash back, up from 2% on December 18. On Tuesday, December 15, 2026, Rakuten's Petco page showed 2% cash back, down from 10% on December 14. On Monday, December 14, it showed 10% cash back, after 2% on December 2 to 13 and 10% on December 1. On November 25, 2026, it showed 2% online and 2% in stores. Grooming, training, pharmacy items, Petco Perks, gift cards, donations and every repeat delivery after the first earn nothing.
 
 This page is information, not financial advice. Rates change daily, so check the store page on Rakuten on the day you buy. For this morning's headline rate at other stores, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
@@ -23,15 +23,15 @@ The raised rate seen on November 21 was not on the page four days later. No cate
 
 ## What is excluded
 
-Rakuten's terms for Petco list these as earning nothing:
+Rakuten's terms for Petco, read December 23, 2026, list these as earning nothing:
 
 - Grooming services
 - Training
 - Pharmacy items
-- Petco Vital Care
+- Petco Perks, the store's rewards program
 - Gift cards
 - Donations
-- The part of an order paid with Vital Care Rewards
+- The part of an order paid with Petco Perks Premier rewards
 - Repeat delivery subscriptions after the first delivery
 
 Veterinary services are not named in the terms. Not confirmed. A separate Rakuten help page names Petco among stores that pay no cash back on the part of an order paid with a gift card.
@@ -42,12 +42,12 @@ The services rule differs by store. PetSmart's terms on Rakuten pay cash back on
 
 Repeat Delivery is the store's subscription for regular orders. The first delivery earns cash back and later ones do not. Rakuten's page says the first qualifying Repeat Delivery order gets 30% off; that is the store's discount and can change. [Chewy's terms](/rakuten-chewy-cash-back-how-it-works/) have a similar rule for repeat orders.
 
-## Vital Care
+## Petco Perks and Vital Care
 
-Rakuten's page describes the Vital Care Core level as earning 5 Reward Dollars for every $100 spent. Two rules touch it:
+Where the terms read on November 25, 2026 said Vital Care, they now say Petco Perks. The two rules are the same:
 
-- Buying Petco Vital Care itself earns no cash back.
-- The part of an order paid with Vital Care Rewards earns no cash back.
+- What you pay for the program itself earns no cash back.
+- The part of an order paid with its rewards (Petco Perks Premier) earns no cash back.
 
 Earning rewards on an order is not named as a problem.
 
@@ -92,13 +92,13 @@ The posting line says cash back is added to the Rakuten account "tomorrow". That
 
 - Your orders are repeat deliveries. Only the first one earns.
 - You are paying for grooming, training or pharmacy items.
-- You pay with Vital Care Rewards or a gift card.
+- You pay with Petco Perks Premier rewards or a gift card.
 - You shop at a Petco in a US territory and planned on the in-store rate.
 - You have a discount elsewhere worth more than 2% on the same item.
 
 ## Does a first order at Petco count toward Rakuten's $50 bonus?
 
-**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed 10% at Petco on December 23, 2026: a $100 order earns $10.00 in cash back and more than covers the $50 to spend. At Petco, grooming, training, pharmacy items, Vital Care, gift cards, donations and every repeat delivery after the first earn nothing. What earns nothing does not count toward the bonus. The same goes for the part you pay with a gift card (Rakuten's help page, read December 22, 2026), so use a card of your own for this order. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
+**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed 10% at Petco on December 23, 2026: a $100 order earns $10.00 in cash back and more than covers the $50 to spend. At Petco, grooming, training, pharmacy items, Petco Perks, gift cards, donations, the part paid with its rewards and every repeat delivery after the first earn nothing. What earns nothing does not count toward the bonus. The same goes for the part you pay with a gift card (Rakuten's help page, read December 22, 2026), so use a card of your own for this order. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
 
 ## Quick answers
 

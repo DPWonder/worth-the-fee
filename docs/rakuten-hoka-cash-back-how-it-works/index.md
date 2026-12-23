@@ -41,7 +41,7 @@ On December 23, 2026, Rakuten's page for Hoka showed 3% cash back. Rakuten's ter
 Read 2026-12-23.
 
 - Buying gift cards or e-gift cards earns nothing.
-- Paying with a gift card or e-gift card earns nothing on that part.
+- Paying with a gift card or e-gift card earns nothing.
 - Cash back is added to the Rakuten account the same day.
 
 ## Does a first order at Hoka count toward Rakuten's $50 bonus?
@@ -60,7 +60,7 @@ The highest of our 25 daily readings since November 29, 2026 is 15% cash back, l
 In 25 daily readings since November 29, 2026, the headline changed 7 times. It has shown 3% cash back since December 15, 2026.
 
 **What is excluded from Rakuten cash back at Hoka?**
-As read on December 23, 2026 from the terms on Rakuten's page for Hoka: Buying gift cards or e-gift cards earns nothing. Paying with a gift card or e-gift card earns nothing on that part. Cash back is added to the Rakuten account the same day.
+As read on December 23, 2026 from the terms on Rakuten's page for Hoka: Buying gift cards or e-gift cards earns nothing. Paying with a gift card or e-gift card earns nothing. Cash back is added to the Rakuten account the same day.
 
 ## Sources
 

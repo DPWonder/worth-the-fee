@@ -44,12 +44,12 @@ Rates were read from each store's Rakuten page or Rakuten's search results on No
 |---|---|---|---|
 | Crate and Barrel | Up to 4% | Was 2% | 2.5%, and the terms say furniture is not eligible for promotional increases |
 | CB2 | Up to 3% | Was 2% | 1.5% |
-| Raymour & Flanigan | 3% | Was 2% | Terms not read |
+| Raymour & Flanigan | 3% | Was 2% | Nothing about furniture; gift cards (bought or used to pay) earn nothing |
 | Ballard Designs | 2% | None | Terms not read |
 | Design Within Reach | 2% | None | Terms not read |
 | Wayfair | None | None | "No Cash Back"; see [Rakuten at Wayfair](/rakuten-wayfair-cash-back-how-it-works/) |
 
-Note the pattern at the two stores whose terms were read: the headline rate is for smaller items, and furniture earns less.
+Note the pattern at Crate and Barrel and CB2: the headline rate is for smaller items, and furniture earns less.
 
 ## What it comes to
 

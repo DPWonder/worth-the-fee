@@ -34,7 +34,7 @@ All rates were read from each store's Rakuten page on November 28, 2026.
 | Williams Sonoma | None | None | No terms listed |
 | Sur La Table | 2% | None | No gift cards or registry items; select products from brands such as Le Creuset, All-Clad, Staub, Breville and Jura are excluded |
 | Le Creuset (own site) | 2% | None | No cash back on the Star Wars Collection |
-| All-Clad (own site) | 3% | None | No gift cards or purchases made with gift cards |
+| All-Clad (own site) | 3% | None | No gift cards or purchases made with gift cards; a code not listed on Rakuten may void it |
 | Crate and Barrel | Up to 4% | Was 2% | 4% on non-furniture items; furniture 2.5%; no registry or gift cards |
 | Zwilling | 1.5% | None | Not read |
 

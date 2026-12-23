@@ -4,7 +4,7 @@ Source: https://itsworththefee.com/rakuten-estee-lauder-cash-back-how-it-works/
 Rates read: 2026-12-23
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On December 23, 2026, Rakuten's page for Estee Lauder showed 3% cash back. Rakuten's terms on that page, read December 3, 2026, say gift cards, the part paid with rewards and orders with an outside code earn nothing. That is the lowest of our 25 daily readings since Nov 29; the highest was 15%, last seen Nov 30. BeFrugal's page for Estee Lauder showed 15% cash back the same morning.
+On December 23, 2026, Rakuten's page for Estee Lauder showed 3% cash back. Rakuten's terms on that page, read December 23, 2026, say gift cards (bought or used to pay), the part paid with rewards and orders combined with a deal site's promotion earn nothing, and a code not listed on Rakuten voids the cash back. That is the lowest of our 25 daily readings since Nov 29; the highest was 15%, last seen Nov 30. BeFrugal's page for Estee Lauder showed 15% cash back the same morning.
 
 ## Every reading of Estee Lauder
 
@@ -38,7 +38,7 @@ On December 23, 2026, Rakuten's page for Estee Lauder showed 3% cash back. Rakut
 
 ## What Rakuten's page says does not earn cash back at Estee Lauder
 
-Read 2026-12-03.
+Read 2026-12-23.
 
 - Buying or paying with gift cards earns nothing.
 - The part of an order paid with rewards earns nothing.
@@ -47,12 +47,12 @@ Read 2026-12-03.
 
 ## Does a first order at Estee Lauder count toward Rakuten's $50 bonus?
 
-**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed 3% at Estee Lauder on December 23, 2026: a $100 order earns $3.00 in cash back and more than covers the $50 to spend. Rakuten's terms for Estee Lauder, read December 3, 2026: gift cards, the part paid with rewards and orders with an outside code earn nothing. What earns nothing does not count toward the bonus. The same goes for what you pay with a gift card, so use a card of your own for this order. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
+**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed 3% at Estee Lauder on December 23, 2026: a $100 order earns $3.00 in cash back and more than covers the $50 to spend. Rakuten's terms for Estee Lauder, read December 23, 2026: gift cards (bought or used to pay), the part paid with rewards and orders combined with a deal site's promotion earn nothing, and a code not listed on Rakuten voids the cash back. What earns nothing does not count toward the bonus. The same goes for what you pay with a gift card, so use a card of your own for this order. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
 
 ## Quick answers
 
 **What is the Rakuten cash back rate at Estee Lauder today?**
-On December 23, 2026, Rakuten's page for Estee Lauder showed 3% cash back. Rakuten's terms on that page, read December 3, 2026, say gift cards, the part paid with rewards and orders with an outside code earn nothing. That is the lowest of our 25 daily readings since Nov 29; the highest was 15%, last seen Nov 30. BeFrugal's page for Estee Lauder showed 15% cash back the same morning.
+On December 23, 2026, Rakuten's page for Estee Lauder showed 3% cash back. Rakuten's terms on that page, read December 23, 2026, say gift cards (bought or used to pay), the part paid with rewards and orders combined with a deal site's promotion earn nothing, and a code not listed on Rakuten voids the cash back. That is the lowest of our 25 daily readings since Nov 29; the highest was 15%, last seen Nov 30. BeFrugal's page for Estee Lauder showed 15% cash back the same morning.
 
 **What is the highest Rakuten rate Estee Lauder has shown?**
 The highest of our 25 daily readings since November 29, 2026 is 15% cash back, last seen November 30, 2026. The lowest is 3% cash back, last seen December 23, 2026.
@@ -61,7 +61,7 @@ The highest of our 25 daily readings since November 29, 2026 is 15% cash back, l
 In 25 daily readings since November 29, 2026, the headline changed 8 times. It has shown 3% cash back since December 19, 2026.
 
 **What is excluded from Rakuten cash back at Estee Lauder?**
-As read on December 3, 2026 from the terms on Rakuten's page for Estee Lauder: Buying or paying with gift cards earns nothing. The part of an order paid with rewards earns nothing. Combining the order with a promotion from a third-party deal site earns nothing. A coupon, code or discount not listed on Rakuten voids the cash back.
+As read on December 23, 2026 from the terms on Rakuten's page for Estee Lauder: Buying or paying with gift cards earns nothing. The part of an order paid with rewards earns nothing. Combining the order with a promotion from a third-party deal site earns nothing. A coupon, code or discount not listed on Rakuten voids the cash back.
 
 ## Sources
 

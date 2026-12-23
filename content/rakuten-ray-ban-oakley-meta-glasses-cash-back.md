@@ -15,7 +15,7 @@ This page is information, not financial advice. Rates change daily, so the rate 
 
 ## The readings
 
-This site reads the headline rate in each store's Rakuten page title once a morning, signed out. The headline is the top tier, so "up to 25%" means the Meta tier.
+This site reads the headline rate in each store's Rakuten page title once a morning, signed out. The headline is the highest tier. At 25% that was the Meta tier; it is not always. Read {{itemsday:rakuten:Oakley}}: at Oakley, Meta products earned {{item:rakuten:Oakley:Meta Products}} and all other items {{item:rakuten:Oakley:All Other Non-Excluded Items}}; at Ray-Ban, Meta glasses earned {{item:rakuten:Ray-Ban:Meta Glasses}} and all other items {{item:rakuten:Ray-Ban:All Other Non-Excluded Items}}.
 
 | Date read | Ray-Ban headline | Oakley headline |
 |---|---|---|

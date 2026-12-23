@@ -19,10 +19,10 @@ Rates are from this site's reading of each store's page on rakuten.com on {{rate
 
 | Store | Kind of gift | Rakuten rate, {{rates_read}} | What earns nothing (terms read) |
 |---|---|---|---|
-| Teleflora | Flowers delivered by a local florist | {{rate:Teleflora}} | Funeral and sympathy flowers, Luxury Bouquets & Gifts; coupon codes and membership discounts are not allowed (Dec 2) |
-| Blue Apron | Meal kit | {{rate:Blue Apron}} | Only a first-time order, one per member; free trials and gift card redemptions (Dec 2) |
-| FTD | Flowers | {{rate:FTD}} | The Gold free-shipping membership and orders using it; checkout add-ons (Dec 2) |
-| ProFlowers | Flowers | {{rate:ProFlowers}} | Gift cards; same-day Florist Express orders; orders using another discount (Dec 2) |
+| Teleflora | Flowers delivered by a local florist | {{rate:Teleflora}} | Funeral and sympathy flowers, Luxury Bouquets & Gifts; coupon codes and membership discounts are not allowed (Dec 23) |
+| Blue Apron | Meal kit | {{rate:Blue Apron}} | Only a first-time order, one per member; free trials and gift card redemptions (Dec 23) |
+| FTD | Flowers | {{rate:FTD}} | The Gold free-shipping membership and orders using it; checkout add-ons (Dec 23) |
+| ProFlowers | Flowers | {{rate:ProFlowers}} | Same-day Florist Express orders; gift cards (bought or used to pay); orders using another discount (Dec 23) |
 | Omaha Steaks | Food, shipped | {{rate:Omaha Steaks}} | Buying gift cards or paying with them (Dec 3) |
 | Viator | Tours and activities | {{rate:Viator}} | Gift vouchers, theme park tickets, virtual tours; only completed tours earn (Dec 2) |
 | Booking.com | Hotel stay | {{rate:Booking.com}} | Booking.com for Business, Partner Offers; only completed bookings on the US site (Dec 11) |
@@ -33,7 +33,7 @@ Rates are from this site's reading of each store's page on rakuten.com on {{rate
 | Harry & David | Food gifts | {{rate:Harry & David}} | Not read here |
 | StubHub | Event tickets | {{rate:StubHub}} | Gift cards (bought or used to pay); orders completed by ticket brokers (Dec 2) |
 | 1-800-Flowers | Flowers and gifts | {{rate:1-800-Flowers}} | Popcorn, cookie and wine-list cards, add-ons, anything with alcohol, orders of $900 or more (Dec 11) |
-| Edible Arrangements | Fruit gifts | {{rate:Edible Arrangements}} | Not read here |
+| Edible Arrangements | Fruit gifts | {{rate:Edible Arrangements}} | Nothing named; a coupon code not listed on Rakuten may void it (Dec 23) |
 | Shari's Berries | Chocolate-dipped fruit | {{rate:Shari's Berries}} | Not read here |
 
 A flower rate can move inside a day: FTD and ProFlowers were both at 20% on December 7 and back at 15% the next morning. The record for every store is on [Rakuten cash back rate history by store](/rakuten-rate-history/).
@@ -48,7 +48,7 @@ A booked experience is different from a voucher. A Viator tour booked for a set 
 
 ## Flowers: why the rates differ so much
 
-On {{rates_read}} an $80 order had {{rate:Teleflora}} at Teleflora against {{rate:1-800-Flowers}} at 1-800-Flowers, before tax and delivery, which usually do not earn. Each florist has a different catch. Teleflora's terms leave out sympathy flowers and its Luxury Bouquets & Gifts line, and do not allow coupon codes or membership discounts with cash back. FTD leaves out its Gold free-shipping membership and any order placed with it. ProFlowers leaves out same-day Florist Express orders, which is the option a last-minute buyer is most likely to pick. 1-800-Flowers leaves out add-ons, products with alcohol and orders of $900 or more. Paying with a Groupon payment code voids the cash back at Teleflora, FTD, ProFlowers and 1-800-Flowers.
+On {{rates_read}} an $80 order had {{rate:Teleflora}} at Teleflora against {{rate:1-800-Flowers}} at 1-800-Flowers, before tax and delivery, which usually do not earn. Each florist has a different catch, and for flowers on December 24 the first one counts most: ProFlowers pays nothing on same-day Florist Express orders. Teleflora's terms leave out sympathy flowers and its Luxury Bouquets & Gifts line, and do not allow coupon codes or membership discounts with cash back. FTD leaves out its Gold free-shipping membership and any order placed with it. 1-800-Flowers leaves out add-ons, products with alcohol and orders of $900 or more. Paying with a Groupon payment code voids the cash back at Teleflora, FTD, ProFlowers and 1-800-Flowers.
 
 ## Meal kits and food
 

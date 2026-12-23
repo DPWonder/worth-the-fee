@@ -7,7 +7,7 @@ cta: rakuten
 checked: 2026-12-22
 ---
 
-Yes. On Tuesday, December 22, 2026, Rakuten's Petco page showed 10% cash back, up from 2% on December 21. On Sunday, December 20, 2026, Rakuten's Petco page showed 2% cash back, down from 15% on December 19. On Saturday, December 19, 2026, Rakuten's Petco page showed 15% cash back, up from 2% on December 18. On Tuesday, December 15, 2026, Rakuten's Petco page showed 2% cash back, down from 10% on December 14. On Monday, December 14, it showed 10% cash back, after 2% on December 2 to 13 and 10% on December 1. On November 25, 2026, it showed 2% online and 2% in stores. Grooming, training, pharmacy items, Vital Care, gift cards, donations and every repeat delivery after the first earn nothing.
+Yes. On Tuesday, December 22, 2026, Rakuten's Petco page showed 10% cash back, up from 2% on December 21. On Sunday, December 20, 2026, Rakuten's Petco page showed 2% cash back, down from 15% on December 19. On Saturday, December 19, 2026, Rakuten's Petco page showed 15% cash back, up from 2% on December 18. On Tuesday, December 15, 2026, Rakuten's Petco page showed 2% cash back, down from 10% on December 14. On Monday, December 14, it showed 10% cash back, after 2% on December 2 to 13 and 10% on December 1. On November 25, 2026, it showed 2% online and 2% in stores. Grooming, training, pharmacy items, Petco Perks, gift cards, donations and every repeat delivery after the first earn nothing.
 
 This page is information, not financial advice. Rates change daily, so check the store page on Rakuten on the day you buy. For this morning's headline rate at other stores, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
@@ -23,15 +23,15 @@ The raised rate seen on November 21 was not on the page four days later. No cate
 
 ## What is excluded
 
-Rakuten's terms for Petco list these as earning nothing:
+Rakuten's terms for Petco, read {{terms:Petco}}, list these as earning nothing:
 
 - Grooming services
 - Training
 - Pharmacy items
-- Petco Vital Care
+- Petco Perks, the store's rewards program
 - Gift cards
 - Donations
-- The part of an order paid with Vital Care Rewards
+- The part of an order paid with Petco Perks Premier rewards
 - Repeat delivery subscriptions after the first delivery
 
 Veterinary services are not named in the terms. Not confirmed. A separate Rakuten help page names Petco among stores that pay no cash back on the part of an order paid with a gift card.
@@ -42,12 +42,12 @@ The services rule differs by store. PetSmart's terms on Rakuten pay cash back on
 
 Repeat Delivery is the store's subscription for regular orders. The first delivery earns cash back and later ones do not. Rakuten's page says the first qualifying Repeat Delivery order gets 30% off; that is the store's discount and can change. [Chewy's terms](/rakuten-chewy-cash-back-how-it-works/) have a similar rule for repeat orders.
 
-## Vital Care
+## Petco Perks and Vital Care
 
-Rakuten's page describes the Vital Care Core level as earning 5 Reward Dollars for every $100 spent. Two rules touch it:
+Where the terms read on November 25, 2026 said Vital Care, they now say Petco Perks. The two rules are the same:
 
-- Buying Petco Vital Care itself earns no cash back.
-- The part of an order paid with Vital Care Rewards earns no cash back.
+- What you pay for the program itself earns no cash back.
+- The part of an order paid with its rewards (Petco Perks Premier) earns no cash back.
 
 Earning rewards on an order is not named as a problem.
 
@@ -92,7 +92,7 @@ The posting line says cash back is added to the Rakuten account "tomorrow". That
 
 - Your orders are repeat deliveries. Only the first one earns.
 - You are paying for grooming, training or pharmacy items.
-- You pay with Vital Care Rewards or a gift card.
+- You pay with Petco Perks Premier rewards or a gift card.
 - You shop at a Petco in a US territory and planned on the in-store rate.
 - You have a discount elsewhere worth more than 2% on the same item.
 

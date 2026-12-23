@@ -30,7 +30,7 @@ for p in pages:
         bad("no cta")
     if p.get("no_cta") and (re.search(r"/go/|HEYITS|data-go=", body) or re.search(r"button on this page|through the (?:link|button) (?:on|above|below)", body, re.I)):
         bad("cta: none, but the text carries or names a link that pays us")   # owner 2026-12-22
-    words = len(re.sub(r"(?m)^\| (?:The day (?:you|the card|it)|Two different days|Moves (?:only|even|if)) [^\n]*\n?", "", body).split())   # without the FSA page's two tables of plans, which fill themselves (extras_fsa.rules, again_table)
+    words = len(re.sub(r"(?m)^(?:\| (?:The day (?:you|the card|it)|Two different days|Moves (?:only|even|if)) |- \*\*(?:1|[A-Z])(?: to [A-Z])?:\*\* )[^\n]*\n?", "", body).split())   # without the FSA page's two tables of plans, which fill themselves (extras_fsa.rules, again_table), and without the list of stores by letter (extras_gift.by_letter): it grows with a morning's reading and must never stop that morning's publish
     # the rate tracker is written by rates.py and grows by one table row per tracked store
     if (words < 430 or words > (2020 if next_terms.state() else 2000)) and s != "rakuten-cash-back-rates-today-by-store":
         bad(f"{words} words")

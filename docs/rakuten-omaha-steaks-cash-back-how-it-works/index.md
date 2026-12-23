@@ -95,7 +95,7 @@ Stores at their highest reading are on [Rakuten stores at their highest rate tod
 
 ## What earns nothing
 
-The terms on the Omaha Steaks page list one exclusion, restated here: buying a gift card earns no cash back, and the part of an order paid with a gift card earns none either. That matters in December, because an Omaha Steaks gift card is itself a common present. If you are giving one, the order earns nothing; if you are spending one, only the amount beyond the card's value can earn.
+The terms on the Omaha Steaks page list one exclusion, restated here: buying a gift card earns no cash back, and neither does paying with one. That matters in December, because an Omaha Steaks gift card is itself a common present. If you are giving one, the order earns nothing; if you are spending one, the terms do not say whether the rest of the order earns.
 
 The page lists no coupon-code warning, unlike many store pages, and gives no time limit for reporting missing cash back. If an order does not show up, see [what to do when cash back did not track](/rakuten-missing-cash-back-what-to-do/).
 
@@ -119,7 +119,7 @@ Joining costs nothing; the one fee in the terms is covered in [is Rakuten free](
 
 ## Does a first order at Omaha Steaks count toward Rakuten's $50 bonus?
 
-**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed 4% at Omaha Steaks on December 23, 2026: a $100 order earns $4.00 in cash back and more than covers the $50 to spend. Rakuten's terms for Omaha Steaks, read December 3, 2026: buying or paying with gift cards earns nothing. What earns nothing does not count toward the bonus. The same goes for what you pay with a gift card, so use a card of your own for this order. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
+**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed 4% at Omaha Steaks on December 23, 2026: a $100 order earns $4.00 in cash back and more than covers the $50 to spend. Rakuten's terms for Omaha Steaks, read December 23, 2026: buying or paying with gift cards earns nothing. What earns nothing does not count toward the bonus. The same goes for what you pay with a gift card, so use a card of your own for this order. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
 
 ## Quick answers
 

@@ -56,7 +56,7 @@ A higher rate matters less if the order is excluded. These terms were on each st
 | Pharmacy and prescriptions | Excluded, with flea and tick products | Pharmacy items excluded | Pharmacy items excluded |
 | Grooming | Not applicable | Excluded, with training | Earns after the service; grooming packages excluded |
 | Gift cards | Excluded | Excluded | Excluded |
-| Paid with store rewards | Not stated | Part paid with Vital Care Rewards excluded | Part paid with Treats Rewards points excluded |
+| Paid with store rewards | Not stated | Part paid with Petco Perks Premier rewards excluded | Part paid with Treats Rewards points excluded |
 | Coupon codes | Not stated | Not stated | Codes not listed on Rakuten void cash back |
 | In-store rate | None listed | 2% with a linked card | None listed |
 

@@ -1,6 +1,6 @@
 """Can I pay with a gift card and still get Rakuten cash back? The answer store by store, from research/gift-card-rules.csv (giftcards.py reads it each morning).
 
-  {{gift:n}}        stores with a rate at Rakuten this morning whose own terms say that what is paid with a gift card earns nothing        {{gift:list}}   their names
+  {{gift:n}}        stores with a rate at Rakuten this morning whose own terms say that what is paid with a gift card earns nothing        {{gift:list}}   their names, a line for each few letters
   {{gift:silent}}   stores with a rate whose terms were read and do not say what happens to an order paid with one
   {{gift:help}}     the stores Rakuten's help page adds to them         {{gift:span}}   "read December 24, 2026" or "read between December 2 and December 23, 2026"
   {{gift:rows:Target|Walmart|Nike}}   a table: the card you hold, Rakuten's rate this morning, an order paid with that card
@@ -34,6 +34,18 @@ def _and(x):
 ALSO = {"Kohl's": "the part paid with Kohl's Cash earns nothing", "Macy's": "the part paid with Star Dollars earns nothing", "Ulta": "the part paid with Ulta rewards earns nothing",
         "Sephora": "the part paid with rewards earns nothing", "Gap": "the part paid with reward points earns nothing", "PetSmart": "the part paid with Treats Rewards earns nothing",
         "Foot Locker": "the part paid with FLX cash earns nothing", "Dermstore": "the part paid with rewards earns nothing", "HP": "the part paid with rewards earns nothing"}
+
+
+def by_letter(names, most=24):
+    """The names as a short list a person can run down: "- **C to D:** Cabela's, ...". A new line begins with a new first letter once a line holds `most` names."""
+    lines = []
+    for s in names:
+        k = s[0].upper() if s[0].isalpha() else "1"
+        if not lines or (k != lines[-1][1] and len(lines[-1][2]) + sum(1 for x in names if (x[0].upper() if x[0].isalpha() else "1") == k) > most):
+            lines.append([k, k, []])
+        lines[-1][1] = k
+        lines[-1][2].append(s)
+    return "\n".join(f"- **{a if a == z else a + ' to ' + z}:** {', '.join(n)}" for a, z, n in lines)
 
 
 def paying(b, rows):
@@ -89,7 +101,7 @@ def tokens(text, where=""):
         return f"read {_long(d[-1])}" if d[0] == d[-1] else f"read between {date.fromisoformat(d[0]):%B %-d} and {_long(d[-1])}"
 
     silent = lambda: str(sum(1 for s, r in rows.items() if r["rule"] != "pay" and s not in giftcards.HELP and b.RATE_HIST.get(s, {}).get(b.RATE_DAY, "None") != "None"))
-    made = {"n": lambda: str(len(pay)), "silent": silent, "list": lambda: _and(pay), "span": span,
+    made = {"n": lambda: str(len(pay)), "silent": silent, "list": lambda: by_letter(pay), "span": span,
             "help": lambda: _and(sorted(s for s in giftcards.HELP if s not in pay))}
 
     def one(m):

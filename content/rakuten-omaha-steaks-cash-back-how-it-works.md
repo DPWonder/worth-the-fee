@@ -95,7 +95,7 @@ Stores at their highest reading are on [Rakuten stores at their highest rate tod
 
 ## What earns nothing
 
-The terms on the Omaha Steaks page list one exclusion, restated here: buying a gift card earns no cash back, and the part of an order paid with a gift card earns none either. That matters in December, because an Omaha Steaks gift card is itself a common present. If you are giving one, the order earns nothing; if you are spending one, only the amount beyond the card's value can earn.
+The terms on the Omaha Steaks page list one exclusion, restated here: buying a gift card earns no cash back, and neither does paying with one. That matters in December, because an Omaha Steaks gift card is itself a common present. If you are giving one, the order earns nothing; if you are spending one, the terms do not say whether the rest of the order earns.
 
 The page lists no coupon-code warning, unlike many store pages, and gives no time limit for reporting missing cash back. If an order does not show up, see [what to do when cash back did not track](/rakuten-missing-cash-back-what-to-do/).
 

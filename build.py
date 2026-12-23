@@ -1519,7 +1519,8 @@ def store_today(pg):
     if tm and rate != "None":
         t1 = f"{bare}. Rakuten's terms say {tm[1]}."
         t2 = f"{bare}. Terms: {tm[1]}."   # keeps the long date and "showed", which store_checks() looks for
-        with_terms = ([t1[:-1] + f"; BeFrugal's showed {_shown(bf)}."] if bf else []) + [t1, t2]
+        main = re.split(r", and (?:a|an) (?:coupon |outside |promo )?(?:code|coupon)\b", tm[1])[0]   # what earns nothing goes before the word about codes when both do not fit (owner 2026-12-23)
+        with_terms = ([t1[:-1] + f"; BeFrugal's showed {_shown(bf)}."] if bf else []) + [t1, t2] + ([f"{bare}. Rakuten's terms say {main}.", f"{bare}. Terms: {main}."] if main != tm[1] else [])
     desc = next((c for c in (*with_terms, *with_bf, sentence + tail, sentence, bare + ".") if len(c) <= 160), bare + ".")
     notes = [x for x in (amex_clause(rate), short) if x]
     sentence = bare + (f" ({'; '.join(notes)})." if notes else ".")
@@ -3328,7 +3329,7 @@ SHORT_HERE = {
     "Old Navy": "gift cards, Joseph Altuzarra items and the part paid with reward points earn nothing",
     "Gap": "collabs, Gap Home, gift cards, items from third-party sellers and the part paid with reward points earn nothing",
     "Kohl's": "gift cards, Apple and Google products, orders paid with Apple Pay and the part paid with Kohl's Cash earn nothing",
-    "Petco": "grooming, training, pharmacy items, Vital Care, gift cards, donations and every repeat delivery after the first earn nothing",
+    "Petco": "grooming, training, pharmacy items, Petco Perks, gift cards, donations, the part paid with its rewards and every repeat delivery after the first earn nothing",
     "Ulta": "Dior products, Marketplace items, gift cards and the part paid with Ulta rewards earn nothing",
     "Walgreens": "pharmacy items, prescription drugs, gift cards and the part paid with Walgreens rewards earn nothing",
     "Newegg": "gift cards and orders with certain coupon codes, such as those that begin with EMC, earn nothing",

@@ -29,7 +29,7 @@ This site reads the headline rate in each store's Rakuten page title once a morn
 | Wed, December 9 | 2% | 2% | 2% | 2% |
 | **Thu, December 10** | **10%** | **10%** | 2% | 2% |
 
-Other jewelry stores on December 10: Brilliant Earth up to 5%, Ross-Simons 3%, Kendra Scott 3%, BaubleBar 2.5%, Helzberg Diamonds 2%, Mejuri 2%, Swarovski 2%. Blue Nile showed no Rakuten cash back. When a rate rises again, it shows on [Rakuten rate changes today](/rakuten-cash-back-rate-changes-today/).
+Other jewelry stores on December 10: Brilliant Earth up to 5%, Ross-Simons 3%, Kendra Scott 3%, BaubleBar 2.5%, Helzberg Diamonds 2%, Mejuri 2%, Swarovski 2%. Blue Nile showed no Rakuten cash back. Brilliant Earth's top rate is for small orders: by its list of {{itemsday:rakuten:Brilliant Earth}} an order under $500 earns {{item:rakuten:Brilliant Earth:Purchases of $1 - $499}}, one of $1,500 earns {{item:rakuten:Brilliant Earth:Purchases of $1,000 - $7,999}}. When a rate rises again, it shows on [Rakuten rate changes today](/rakuten-cash-back-rate-changes-today/).
 
 
 Giving it by December 25: the stores' own order-by dates and the USPS send-by dates, read December 10, are on [Christmas 2026 order-by dates by store](/christmas-order-by-dates-2026-by-store/).
@@ -45,12 +45,16 @@ Cash back is paid on the price after discounts, before tax and shipping. The pri
 
 ## The terms
 
-Kay's Rakuten terms, read December 2, 2026: Gold Exchange, credit applications and gift cards earn nothing, and a coupon code not listed on Rakuten may void the cash back. For Jared, Zales and Pandora, read the terms on the store's Rakuten page before you buy; this site has not recorded them yet.
+Kay's Rakuten terms, read {{terms:Kay Jewelers}}: Gold Exchange, credit applications and gift cards earn nothing, and a coupon code not listed on Rakuten may void the cash back. The other three, read {{terms:Jared|Zales|Pandora}}:
+
+- **Jared:** protection plans, Gold Exchange, gift cards and everything by Pandora, Alex and Ani, and John Hardy earn nothing.
+- **Zales:** gift cards (bought or used to pay), warranties and protection plans earn nothing, and a coupon code not listed on Rakuten voids the cash back.
+- **Pandora, its own store:** limited-time, last-chance and final-sale items, gift cards (bought or used to pay) and orders with a code containing UNI, STUB or MIL earn nothing; another code not listed on Rakuten may void the cash back.
 
 ## Who should skip it
 
-- You are trading in gold at Kay. Gold Exchange earns nothing.
-- You found a code away from Rakuten. At Kay it may void the cash back.
+- You are trading in gold at Kay or Jared. Gold Exchange earns nothing.
+- You found a code away from Rakuten. At Kay it may void the cash back; at Zales it voids it.
 - You need the money soon. Cash back is paid quarterly; see [when Rakuten pays](/rakuten-when-do-you-get-paid/).
 
 Other gifts: [Valentine's flowers and chocolate](/rakuten-valentines-day-flowers-chocolate-cash-back-2027/), [Dyson Airwrap](/rakuten-dyson-airwrap-cash-back-which-store/), [AirPods and Apple gifts](/rakuten-cash-back-on-airpods-ipad-apple-gifts/), [PS5, Switch and Xbox](/rakuten-cash-back-on-ps5-switch-xbox-consoles/).
@@ -58,13 +62,13 @@ Other gifts: [Valentine's flowers and chocolate](/rakuten-valentines-day-flowers
 ## Quick answers
 
 **Do Kay Jewelers and Jared have Rakuten cash back?**
-Yes: both 10% on December 10, 2026, up from 2% on December 9. Both were also 10% on December 7 and back to 2% the next morning. At Kay, Gold Exchange, credit applications and gift cards earn nothing.
+Yes: both 10% on December 10, 2026, up from 2% on December 9. Both were also 10% on December 7 and back to 2% the next morning. At Kay, Gold Exchange, credit applications and gift cards earn nothing. At Jared, protection plans, Gold Exchange, gift cards and everything by Pandora, Alex and Ani, and John Hardy earn nothing.
 
 **What was Zales' Rakuten rate on Cyber Monday 2026?**
 15% on November 30, 2026, then 10% on December 1 and 2% from December 2.
 
 **Does Pandora have Rakuten cash back?**
-Yes: 2% on December 10, 2026, the same every morning since December 2.
+Yes: 2% on December 10, 2026, the same every morning since December 2. That is Pandora's own store; Pandora bought at Jared earns nothing.
 
 ## Sources
 

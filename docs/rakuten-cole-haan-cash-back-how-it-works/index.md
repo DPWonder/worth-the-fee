@@ -4,7 +4,7 @@ Source: https://itsworththefee.com/rakuten-cole-haan-cash-back-how-it-works/
 Rates read: 2026-12-23
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On December 23, 2026, Rakuten's page for Cole Haan showed 2% cash back. That is the lowest of our 25 daily readings since Nov 29; the highest was 15%, last seen Nov 30. BeFrugal's page for Cole Haan showed 9% cash back the same morning.
+On December 23, 2026, Rakuten's page for Cole Haan showed 2% cash back. Rakuten's terms on that page, read December 23, 2026, say gift cards and orders outside Cole Haan's US site earn nothing, and a code not listed on Rakuten may void the cash back. That is the lowest of our 25 daily readings since Nov 29; the highest was 15%, last seen Nov 30. BeFrugal's page for Cole Haan showed 9% cash back the same morning.
 
 ## Every reading of Cole Haan
 
@@ -36,20 +36,31 @@ On December 23, 2026, Rakuten's page for Cole Haan showed 2% cash back. That is 
 | 2026-11-30 | 15% |
 | 2026-11-29 | 12% |
 
+## What Rakuten's page says does not earn cash back at Cole Haan
+
+Read 2026-12-23.
+
+- Gift cards earn nothing.
+- Only orders completed on Cole Haan's US site earn; orders placed through other countries' sites earn nothing.
+- A coupon or promo code not listed on Rakuten may void the cash back.
+
 ## Does a first order at Cole Haan count toward Rakuten's $50 bonus?
 
-**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed 2% at Cole Haan on December 23, 2026: a $100 order earns $2.00 in cash back and more than covers the $50 to spend. What earns nothing does not count toward the bonus. Its terms do not say what happens to an order paid with a gift card, so use a card of your own for this one. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
+**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed 2% at Cole Haan on December 23, 2026: a $100 order earns $2.00 in cash back and more than covers the $50 to spend. Rakuten's terms for Cole Haan, read December 23, 2026: gift cards and orders outside Cole Haan's US site earn nothing, and a code not listed on Rakuten may void the cash back. What earns nothing does not count toward the bonus. Its terms do not say what happens to an order paid with a gift card, so use a card of your own for this one. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
 
 ## Quick answers
 
 **What is the Rakuten cash back rate at Cole Haan today?**
-On December 23, 2026, Rakuten's page for Cole Haan showed 2% cash back. That is the lowest of our 25 daily readings since Nov 29; the highest was 15%, last seen Nov 30. BeFrugal's page for Cole Haan showed 9% cash back the same morning.
+On December 23, 2026, Rakuten's page for Cole Haan showed 2% cash back. Rakuten's terms on that page, read December 23, 2026, say gift cards and orders outside Cole Haan's US site earn nothing, and a code not listed on Rakuten may void the cash back. That is the lowest of our 25 daily readings since Nov 29; the highest was 15%, last seen Nov 30. BeFrugal's page for Cole Haan showed 9% cash back the same morning.
 
 **What is the highest Rakuten rate Cole Haan has shown?**
 The highest of our 25 daily readings since November 29, 2026 is 15% cash back, last seen November 30, 2026. The lowest is 2% cash back, last seen December 23, 2026.
 
 **How often does the Rakuten rate at Cole Haan change?**
 In 25 daily readings since November 29, 2026, the headline changed 5 times. It has shown 2% cash back since December 15, 2026.
+
+**What is excluded from Rakuten cash back at Cole Haan?**
+As read on December 23, 2026 from the terms on Rakuten's page for Cole Haan: Gift cards earn nothing. Only orders completed on Cole Haan's US site earn; orders placed through other countries' sites earn nothing. A coupon or promo code not listed on Rakuten may void the cash back.
 
 ## Sources
 
