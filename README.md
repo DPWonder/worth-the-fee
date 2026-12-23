@@ -1,6 +1,6 @@
 # Worth the Fee
 
-Static site at https://itsworththefee.com answering narrow questions about travel cards and programs.
+The site https://itsworththefee.com: cash back rates, sign-up bonuses and card fees, read on each company's own pages and dated.
 
 ## Open data: daily cash back rates (CC BY 4.0)
 
