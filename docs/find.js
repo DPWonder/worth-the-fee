@@ -163,10 +163,9 @@
 (function () {
   try {
     if (!window.matchMedia || !matchMedia('(max-width:768px)').matches) return;
-    var HELD = {'amex-platinum-digital-entertainment-credit-what-counts': '2026-12-22', 'amex-platinum-foreign-transaction-fees-abroad': '2026-12-22',
-      'which-cash-back-site-pays-the-most-at-best-buy': '2026-12-22', 'rakuten-in-store-cash-back-how-it-works': '2026-12-27'};
-    var until = HELD[location.pathname.replace(/^\/|\/$/g, '')];
-    if (until && Date.now() < Date.parse(until + 'T23:59:59-08:00')) return;
+    var ONLY = ['rakuten-referral-link-december-2026', 'rakuten-sign-up-bonus-december-2026', 'capital-one-shopping-referral-link-december-2026',
+      'capital-one-shopping-sign-up-bonus', 'cash-back-sign-up-bonuses-compared'];
+    if (ONLY.indexOf(location.pathname.replace(/^\/|\/$/g, '')) < 0) return;
     try { if (sessionStorage.getItem('wtf_bar_x')) return; } catch (e) {}
     var run = function () {
       try {

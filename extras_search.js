@@ -182,18 +182,15 @@
 
 /* JOINBAR 2026-12-15 (owner): on a phone the first join button sits below the first screen (y 850 to 1410 of an 812 px
    screen on every page measured). This shows that same button, with the page's own dated amount, in a slim bar until the
-   real one scrolls into view. It adds no text to any page's HTML. Pages held by an open test are skipped until
-   that test's last day (HELD). Owner chat 2026-12-20 (the owner: "fix the rate pages today"): the two rate pages (rates today by store,
-   rate history) left HELD, so the bar shows on them too. Presses arrive in GA as referral_click with position "bar". Undo: delete this block. */
+   real one scrolls into view. It adds no text to any page's HTML. It shows on the pages in ONLY. Presses arrive in GA as referral_click with position "bar". Undo: delete this block. */
 (function () {
   try {
     if (!window.matchMedia || !matchMedia('(max-width:768px)').matches) return;
-    /* a page: the last day its test is read. The day after, the bar shows there by itself (owner 2026-12-21: 28 pages, the join pages among
-       them, were still held for tests that had ended, because nobody trimmed the list). A new test adds its page with its read day. */
-    var HELD = {'amex-platinum-digital-entertainment-credit-what-counts': '2026-12-22', 'amex-platinum-foreign-transaction-fees-abroad': '2026-12-22',
-      'which-cash-back-site-pays-the-most-at-best-buy': '2026-12-22', 'rakuten-in-store-cash-back-how-it-works': '2026-12-27'};
-    var until = HELD[location.pathname.replace(/^\/|\/$/g, '')];
-    if (until && Date.now() < Date.parse(until + 'T23:59:59-08:00')) return;
+    /* Owner 2026-12-23 (E097, dropped): on the pages that answer a question the bar brought nothing, every press came from a button in the page. So it shows only on
+       the five pages people open to join (E110, read December 29; nothing there either: this block goes). Undo: git revert. */
+    var ONLY = ['rakuten-referral-link-december-2026', 'rakuten-sign-up-bonus-december-2026', 'capital-one-shopping-referral-link-december-2026',
+      'capital-one-shopping-sign-up-bonus', 'cash-back-sign-up-bonuses-compared'];
+    if (ONLY.indexOf(location.pathname.replace(/^\/|\/$/g, '')) < 0) return;
     try { if (sessionStorage.getItem('wtf_bar_x')) return; } catch (e) {}
     var run = function () {
       try {
