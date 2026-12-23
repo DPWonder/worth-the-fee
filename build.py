@@ -4659,7 +4659,9 @@ LLMS_CORE = [  # owner 2026-12-21: cut from 36 to 20. Kept: joining a program we
              "amex-platinum-referral-link-december-2026", "amex-gold-referral-link-december-2026", "amex-blue-cash-referral-link-december-2026",
              "chase-sapphire-preferred-referral-link-december-2026", "chase-sapphire-reserve-referral-link-december-2026",
              "chase-checking-referral-link-december-2026",
-             "how-does-rakuten-work-step-by-step", "rakuten-gift-cards-cash-back", "rakuten-stack-with-credit-card-rewards"]
+             "how-does-rakuten-work-step-by-step", "rakuten-gift-cards-cash-back", "rakuten-stack-with-credit-card-rewards",
+             # owner 2026-12-23: pages with a look-up for the reader's own case, and the one new question of the season (they stood only in the index of llms-full.txt)
+             "fsa-deadline-last-day-to-order", "rakuten-missing-cash-back-what-to-do", "microsoft-cashback-fee-email-real"]
 
 
 # Owner 2026-12-21 (the owner's order for every project: "keep AI summary files tight and accurate"): llms.txt had grown to 28 KB and 107 lines,

@@ -73,10 +73,13 @@ Read once a day at about 5 AM Pacific and rebuilt after every reading. Newest st
 - [How does Rakuten cash back work, step by step?](https://itsworththefee.com/how-does-rakuten-work-step-by-step/): How Rakuten works: join free, click through to a store, buy as usual. The store pays Rakuten, and Rakuten pays you part of it four times a year.
 - [Do gift card purchases earn Rakuten cash back?](https://itsworththefee.com/rakuten-gift-cards-cash-back/): Mostly no. Stores usually exclude gift cards, but on December 22, 2026 Giftcards.com showed 3% (was 1%) and CardCash 1% on Rakuten.
 - [Can you stack Rakuten with credit card rewards and coupons?](https://itsworththefee.com/rakuten-stack-with-credit-card-rewards/): Yes, they stack. On December 7, 2026 a $200 Macy's order showed $20 from Rakuten (10%) plus your card's rewards. A code not listed on Rakuten can void it.
+- [FSA deadline 2026: the last day to order online, store by store](https://itsworththefee.com/fsa-deadline-last-day-to-order/): Type who runs your FSA: which day counts for an online order, the last day to buy, and if the rest rolls over into 2027. Walgreens: order by December 28.
+- [Rakuten missing cash back: why it happens and how to claim it](https://itsworththefee.com/rakuten-missing-cash-back-what-to-do/): Rakuten cash back missing? 90 days to report it, but 30 at Best Buy, 45 at Lenovo and 60 at Nike and Lowe's. Type your store and order day to see your last day.
+- [Is the Microsoft Cashback fee email real? When the $4 a month starts](https://itsworththefee.com/microsoft-cashback-fee-email-real/): Yes. Since October 1, 2026 Microsoft can take $4 a month from a Cashback balance idle for 12 months, never from a card. First-fee dates and how to stop it.
 - [How we check facts](https://itsworththefee.com/how-we-check-facts/)
 - [How we earn](https://itsworththefee.com/disclosure/)
 - [About](https://itsworththefee.com/about/)
 
 ## Optional
 
-- [Every other page, one line each with today's figure, then the full text of every page](https://itsworththefee.com/llms-full.txt): 436 more pages (store rates, card offers, referral rules).
+- [Every other page, one line each with today's figure, then the full text of every page](https://itsworththefee.com/llms-full.txt): 433 more pages (store rates, card offers, referral rules).
