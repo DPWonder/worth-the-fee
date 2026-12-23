@@ -21,6 +21,17 @@ This page is information, not financial advice. No link on it pays this site, an
 5. **Do not close the account first.** Microsoft's help page says that closing it forfeits what is in it and what is still pending, and takes you out of Microsoft Rewards as well. By the terms, leaving Rewards closes the cashback account too. So move the money out first, and wait for pending rewards.
 6. **Pay nobody.** Microsoft's help page says it never charges another account or payment method for this fee and never asks for a payment. A message that wants a card number is not about this fee.
 
+## What the email says
+
+The version of October 2026, as a member quoted it in Microsoft's forum, says four things:
+
+- you still have cashback in your Microsoft Cashback account;
+- this is a one-time reminder, and no further notice about an idle account will come;
+- if the account stays idle, "a monthly account maintenance fee of up to $4.00" begins 30 days from the date of the notice;
+- redeeming the cashback or earning more avoids the fee, and it never takes more than the balance.
+
+Its sender line showed maccount@microsoft.com, the only address from which official Cashback emails come, by Microsoft's public page. That alone proves nothing: a sender line and a wording can both be copied. Go by what your own account shows.
+
 ## When would the first fee come?
 
 Count from the last time you earned cashback or moved the balance out. Those are the two things that count as use; signing in is not one of them. The account is inactive after 12 months without either, and the fee begins on the first day of the month after that. Not sure when a reward was counted as earned? Go by the day of the purchase, which is earlier.
@@ -38,18 +49,19 @@ Count from the last time you earned cashback or moved the balance out. Those are
 
 The dates are this site's arithmetic from Microsoft's help page, read December 23, 2026. The page adds that the fee applies "only in select markets" and does not name them. At $4 a month a forgotten $30 is gone in eight months.
 
-Two things can make it earlier. Under the older rule, $5 after six months, a balance last used before March 2026 may already have lost money by October. And an email of October 2026, quoted in Microsoft's forum, names another start, 30 days from the date of the notice: if yours says so, go by that date. It also calls itself a one-time reminder and says that no further notice about an idle account follows.
+Two things can make it earlier. Under the older rule, $5 after six months, a balance last used before March 2026 may already have lost money by October. And the email of October 2026 names another start, 30 days from the date of the notice: if yours says so, go by that date.
 
 ## Why some emails say $5 and others $4
 
-| | Until September 30, 2026 | Since October 1, 2026 |
-|---|---|---|
-| Fee | $5 a month | $4 a month |
-| Idle for | 6 months | 12 months |
-| Begins | First day of the next month | First day of the next month |
-| Taken from | The cashback balance | The cashback balance |
+Because the rule changed on October 1, 2026, and only one of Microsoft's pages shows the change. These three were read on December 23, 2026:
 
-Members who described the emails of August 2026 in Microsoft's forum were told of $5, and one in October of up to $4, so the emails fit the rule of their day. Microsoft's written terms, last updated August 26, 2024, still show the older figures. The help page is the newer text.
+| Microsoft's page | What it says about a fee |
+|---|---|
+| The public page that presents Cashback | "no fees and no credit card required", in its answer to "Is Microsoft Cashback real?"; the monthly fee is not mentioned |
+| The written terms, last updated August 26, 2024 | $5 a month after 6 idle months |
+| The help page on the Cashback dashboard | Since October 1, 2026: $4 a month after 12 idle months; before that, $5 after 6 |
+
+The emails fit the help page: members who described those of August 2026 were told of $5, one in October of up to $4. By the old rule and the new one, the fee begins on the first day of the month after the account turns idle, and it comes out of the cashback balance.
 
 ## What Microsoft's own forum told people who asked
 
@@ -63,7 +75,7 @@ When emails about the fee arrived in August 2026, people asked about them on Mic
 | Idle accounts can be charged, according to Microsoft's own AI | A member in the first thread, August 13 | 5 people |
 | The terms allow a fee of up to $5 a month, taken from the cashback balance | A moderator in the second thread, marked as Microsoft External Staff, August 11 | No count shown |
 
-Both threads were read on December 23, 2026. Under the first, 40+ people had pressed "Same question", and a volunteer moderator had added "about a 99.9% chance" of phishing or a scam; a day later the same moderator thanked the member who had found otherwise. The moderator in the second thread is right: section 10 of Microsoft's terms has allowed the fee since August 26, 2024 at the latest, and the help page now puts it at $4 after 12 idle months. One piece of the other advice still holds: leave the links in the email alone and open the account yourself.
+Both threads were read on December 23, 2026. In the first, the email had come from the official address by the asker's account, 40+ people had pressed "Same question", and a volunteer moderator had added "about a 99.9% chance" of phishing or a scam; a day later the same moderator thanked the member who had found otherwise. The moderator in the second thread is right: section 10 of Microsoft's terms has allowed the fee since August 26, 2024 at the latest, and the help page now puts it at $4 after 12 idle months. One piece of the other advice still holds: leave the links in the email alone and open the account yourself.
 
 In October a member who wanted out was told to opt out of Microsoft Rewards, and that answer is marked as accepted. It warned about the Rewards points, but not about the cashback. By section 15 of the terms this closes the cashback account, and a balance still in it can no longer be moved. So the money comes first, then the exit.
 
@@ -97,6 +109,7 @@ Move the balance to PayPal or, in the United States, to a gift card. Cashback on
 
 - [Microsoft: Cashback account and questions, "What is account maintenance fees?"](https://www.bing.com/shop/deals/cashback)
 - [Microsoft: Cashback terms and conditions, sections 10 and 15](https://www.microsoft.com/bing/rebates-terms)
+- [Microsoft: Cashback, the public page ("Official emails only come from", "no fees")](https://explore.microsoft.com/en-us/edge/features/shopping-cashback)
 - [Microsoft Q&A, August 2026: the $5 email](https://learn.microsoft.com/en-us/answers/questions/5972186/microsoft-bing-rewards-account)
 - [Microsoft Q&A, August 2026: the answer that called it phishing](https://learn.microsoft.com/en-us/answers/questions/5971922/received-an-email-about-a-monthly-fee-for-cashback)
 - [Microsoft Q&A, August 2026: a moderator on the terms](https://learn.microsoft.com/en-us/answers/questions/5971688/does-cashback-expire)

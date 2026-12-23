@@ -38,7 +38,7 @@ More about each store:
 
 **Sephora takes no FSA cards.** Its own FAQ says so, as [Crates Health](https://www.crateshealth.com/blog/hsa-fsa-eligibility/sephora/) quoted it on November 20, 2026. You pay with your own card and send the receipt to your plan, so there the plan's rule alone decides which day counts. By the same article, whose publisher helps people get such letters, some creams and light masks also need a letter of medical necessity.
 
-## Which day counts: the order, the charge or the delivery?
+## Order date, delivery date or charge date: which counts for an FSA?
 
 By IRS rules an FSA pays for expenses incurred during the period it covers. Its proposed rules say that means when the care is provided, not when it is billed, charged or paid ([IRS bulletin 2007-39](https://www.irs.gov/irb/2007-39_IRB)). They name no day for an online order, and two tax firms give different days for products. One writes: "For products, it is the date you buy them" ([TS CPA](https://tscpatax.com/articles/health-fsa-year-end-deadline-2026), December 4, 2026). The other writes that the item has to be received within the plan year ([Elevated Tax Strategies](https://elevatedtaxstrategies.com/tax-planning/fsa-use-it-or-lose-it-deadline/), November 6, 2026).
 
