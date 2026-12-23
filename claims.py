@@ -27,12 +27,15 @@ FILE = ROOT / "research" / "claim-windows.csv"
 COLS = ["store", "days", "from", "kind", "read", "since"]
 _new = {}
 _CLAIM = re.compile(r"missing[\s-]+cash[\s-]*back|\bresearch(ed)?\b|investigat|inquir", re.I)
-_MAYBE = re.compile(r"\bmissing\b|\bclaim(s|ed)?\b|\breport(ed|ing)?\b|\bsubmit(ted)?\b|\bdisput|\brequest(s|ed)?\b|\bappeal|\bcontact|\bnotif|\bsupport\b|not (post|track|credit|appear)", re.I)
+_MAYBE = re.compile(r"\bmissing\b|\bclaim(s|ed)?\b|\breport(ed|ing)?\b|\bsubmit(ted)?\b|\bdisput|\brequest(s|ed)?\b|\bappeal|\bcontact|\bnotif|\bsupport\b|not (post|track|credit|appear)|\b(can ?not|can't|unable)\b", re.I)
 _WORDS = "one|two|three|four|five|six|seven|ten|fourteen|fifteen|twenty|thirty|forty|forty-five|sixty|ninety"
 _TIME = re.compile(rf"\b(\d{{1,3}}|{_WORDS})\)?\s*-?\s*((?:calendar\s+)?days?|(?:business|working)\s+days?|nights?|weeks?|months?|hours?)\b", re.I)
-_LIMIT = re.compile(r"\bwithin\b|\bno(t)? later than\b|\bup to\b|\bpast the\b|\bover\b|\bolder than\b|\bmore than\b", re.I)   # a last day, never a waiting time
-_WAIT = re.compile(r"\ballow|\bwait|\btakes?\b|\bbefore\b|\bafter\b|\bprocess|(can ?not|not) be (reported|submitted|requested|made)", re.I)
-_NOT_THE_ORDER = re.compile(r"night|trial|travel|stay|check-?out|deliver|ship|arriv|receipt|invoice|return", re.I)   # counted from something else than the order
+_NO = r"\b(can ?not|can't|not|unable|no longer)\b"
+_LIMIT = re.compile(r"\b(must|only|please|have to|need to)\b.*\b(within|no(t)? later than)\b|\b(research|investigat)\w*\b.*\bfor up to\b|\bpast the order month\b|"
+                    rf"\b(over|older than|more than)\b.*{_NO}|{_NO}.*\b(over|older than|more than)\b", re.I)   # a last day, never a waiting time
+_WAIT = re.compile(r"\ballow|\bwait|\btakes?\b|\bbefore\b|\bafter\b|\bprocess|(can ?not|not) be (reported|submitted|requested|made)|\b(post|appear|pending|answered|resolved|completed|credited)\b", re.I)
+_NOT_THE_ORDER = re.compile(r"night|trial|travel|stay|check-?out|deliver|ship|arriv|receipt|invoice|return|\btrip|flight|depart|rental|event|pick(ed|ing)?[ -]?up|install|fulfil|complet|activat", re.I)   # counted from something else
+_NO_NUMBER = re.compile(r"\bby the (end|last day)\b|\bsame (calendar )?month\b|\bwithin (a|an|the)\b", re.I)   # a time without a number: a person looks
 
 
 def window(text):
@@ -44,7 +47,7 @@ def window(text):
         s = re.sub(r"\s+", " ", s)
         times = _TIME.findall(s)
         if not times or not _CLAIM.search(s):
-            maybe += [s] if times and _MAYBE.search(s) else []
+            maybe += [s] if (times and _MAYBE.search(s)) or (_CLAIM.search(s) and _NO_NUMBER.search(s)) else []
             continue
         kind = "research" if re.search(r"research|investigat", s, re.I) and not re.search(r"report|submit|must be made", s, re.I) else "report"
         plain = re.sub(r"(within (?:\w+ )?\(?\d+\)? (?:calendar )?days?) after\b", r"\1 of", s, flags=re.I)

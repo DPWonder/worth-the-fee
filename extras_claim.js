@@ -28,8 +28,9 @@
       early = trip == 'after the trip' || now - o < (trip ? 5 : 2);   /* too soon to call it missing */
       over = left < 0;
       if (left >= 0 && known) L.push(left === 0 ? 'Report it today, ' + long(end) + ': it is the last day.' : 'Report it by ' + long(end) + ': ' + left + days(left) + ' left.');
-      else if (left >= 0) L.push((early ? '' : 'Report it now. ') + "Rakuten's general limit is " + long(general) + '; ' + n + (own == '?' ? ' sets a time of its own.' : ' may set an earlier one.'));
+      else if (left >= 0) L.push((trip == 'after the trip' ? 'If the trip is over, report it now. ' : early ? '' : 'Report it now. ') + "Rakuten's general limit is " + long(general) + '; ' + n + (own == '?' ? ' sets a time of its own.' : ' may set an earlier one.'));
       else if (sure && to >= now) L.push("Report it today. Rakuten's general limit was " + long(general) + ', but the terms for ' + n + ' run until ' + long(to) + '.');
+      else if (trip == 'after the trip' && general >= now) L.push('Ask Rakuten today. The terms for ' + n + ' gave until ' + long(end) + ", but Rakuten's general limit is " + long(general) + ', and a booking may not show until the trip is over.');
       else if (trip == 'after the trip') L.push('Ask Rakuten today. Its general limit, ' + g + ' days from the booking, was ' + long(general) + ', but a booking may not show until the trip is over.');
       else if (!known) L.push("Report it today. Rakuten's general limit was " + long(general) + ', but this order may have longer.');
       else L.push('The last day was ' + long(end) + '. A late report may be refused, but asking costs nothing.');
@@ -47,7 +48,7 @@
     if (o !== null) {
       k = J.days.indexOf(iso(o));
       for (i = 0, r = ''; k >= 0 && i < x.rates.length && x.rates[i][0] <= k; i++) r = x.rates[i][1];
-      if (r) L.push('On the morning of ' + long(o) + ", Rakuten's page for " + n + ' showed ' + (r == 'None' ? 'no cash back, so there may be nothing to claim.' : low(r) + ' cash back.'));
+      if (r) L.push('On the morning of ' + long(o) + ", Rakuten's page for " + n + ' showed ' + (r == 'None' ? 'no cash back. If it showed a rate when you ordered, still report it.' : low(r) + ' cash back.'));
     }
     if (x.not_earning) L.push('Through Rakuten, ' + x.not_earning + ' (terms for ' + n + (x.not_earning_read ? ', read ' + long(num(x.not_earning_read)) : '') + '). If your order is one that earns nothing, there may be nothing to claim.');
     return L;

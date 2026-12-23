@@ -10,7 +10,8 @@ This is the last step before the commit. It compares what was built with what th
   4. the lists guard.py reads (protected pages, locked openings) lost more than a tenth since the last run (private lists, on the Mac only);
   5. a finished page or file holds our own numbers or a word that is not for the public (public_words.py).
 
-It says, without stopping, when the newest reading holds fewer than nine tenths of the stores of the reading before.
+It says, without stopping, when the newest reading holds fewer than nine tenths of the stores of the reading before, and when the times stores give to report
+missing cash back (claims.py) have not been read for three days or hold sentences a person has to look at.
 
   all_ran.py            against the last commit (HEAD); publish.sh and the cloud runs call it after the build
   all_ran.py --note     also remember the lengths of the private lists (publish.sh, once everything else has passed)
@@ -78,6 +79,17 @@ def main():
     r = stores_read()
     if len(r) == 2 and r[0][1] < 0.9 * r[1][1]:
         print(f"NOTE: the reading of {r[0][0]} holds {r[0][1]} stores, the one before {r[1][1]}; the missing stores show their last reading.")
+    try:
+        import claims
+        from datetime import date, timedelta
+        rows = list(claims.load().values())
+        fresh, look = sum(x["read"] >= str(date.today() - timedelta(days=3)) for x in rows), [x["store"] for x in rows if x["days"] == "look"]
+        if fresh < 0.9 * len(rows):
+            print(f"NOTE: the time to report missing cash back was read in the last three days at {fresh} of {len(rows)} stores (claims.py; did Rakuten's page change?).")
+        if look:
+            print(f"NOTE: {len(look)} store(s) have a sentence about a time that nobody has looked at yet (claims.py): {', '.join(look[:8])}.")
+    except Exception as e:
+        print("NOTE: the times to report missing cash back could not be looked at:", type(e).__name__)
 
 
 if __name__ == "__main__":

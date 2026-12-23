@@ -156,9 +156,11 @@ def lines(d, store, order, today):
         if left >= 0 and known:
             out.append(f"Report it today, {_long(end)}: it is the last day." if left == 0 else f"Report it by {_long(end)}: {left} day{'' if left == 1 else 's'} left.")
         elif left >= 0:
-            out.append(("" if early else "Report it now. ") + f"Rakuten's general limit is {_long(general)}; {store} " + ("sets a time of its own." if own == "?" else "may set an earlier one."))
+            out.append(("If the trip is over, report it now. " if trip == "after the trip" else "" if early else "Report it now. ") + f"Rakuten's general limit is {_long(general)}; {store} " + ("sets a time of its own." if own == "?" else "may set an earlier one."))
         elif sure and last >= today:
             out.append(f"Report it today. Rakuten's general limit was {_long(general)}, but the terms for {store} run until {_long(last)}.")
+        elif trip == "after the trip" and general >= today:   # the store's shorter time is over, Rakuten's own is not
+            out.append(f"Ask Rakuten today. The terms for {store} gave until {_long(end)}, but Rakuten's general limit is {_long(general)}, and a booking may not show until the trip is over.")
         elif trip == "after the trip":
             out.append(f"Ask Rakuten today. Its general limit, {g} days from the booking, was {_long(general)}, but a booking may not show until the trip is over.")
         elif not known:
@@ -188,7 +190,7 @@ def lines(d, store, order, today):
         n = d["days"].index(str(order))
         r = [v for k, v in x["rates"] if k <= n][-1]
         if r:
-            out.append(f"On the morning of {_long(order)}, Rakuten's page for {store} showed " + ("no cash back, so there may be nothing to claim." if r == "None" else f"{r[0].lower() + r[1:]} cash back."))
+            out.append(f"On the morning of {_long(order)}, Rakuten's page for {store} showed " + ("no cash back. If it showed a rate when you ordered, still report it." if r == "None" else f"{r[0].lower() + r[1:]} cash back."))
     if "not_earning" in x:
         read = f", read {_long(x['not_earning_read'])}" if "not_earning_read" in x else ""
         out.append(f"Through Rakuten, {x['not_earning']} (terms for {store}{read}). If your order is one that earns nothing, there may be nothing to claim.")
@@ -210,7 +212,7 @@ def box(b):
     bf = b.LINKS.get("befrugal", {}).get("button", "")
     join = (f'<p id="cl-bf" hidden><a class="btn small" rel="sponsored nofollow" data-go="befrugal" data-pos="claim-bf" href="{b.BASE}go/befrugal/">{html.escape(bf)}</a>'
             '<span class="fine">Referral link: we earn if you join and earn cash back. BeFrugal is a separate cash back site, free to join.</span></p>') if bf else ""
-    return ('<style>.claim{margin:0 0 24px;padding:14px 16px;border:1px solid var(--line);border-radius:14px;background:var(--card)}.claim [hidden]{display:none}.claim .clq{margin:0 0 10px}'
+    return ('<style>.claim{scroll-margin-top:84px;margin:0 0 24px;padding:14px 16px;border:1px solid var(--line);border-radius:14px;background:var(--card)}.claim [hidden]{display:none}.claim .clq{margin:0 0 10px}'
             '.claim .clrow{display:flex;flex-wrap:wrap;gap:10px 14px}.claim label{display:block;flex:1 1 12rem;font-size:15px;font-weight:600}.claim input{display:block;width:100%;min-height:46px;margin:6px 0 0;'
             'padding:10px 12px;font:inherit;font-weight:400;box-sizing:border-box;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--text);color-scheme:light dark}.claim #cl-out p{margin:12px 0 0}'
             '.claim #cl-out p:first-child{font-size:19px;font-weight:600}.claim .clready{margin:12px 0 0}.claim .clnext{margin:16px 0 0;padding:14px 0 0;border-top:1px solid var(--line)}.claim .clnext p{margin:0 0 10px}.claim .clnext p:last-child{margin:0}.claim .clnext .fine{display:block;margin-top:8px}'
