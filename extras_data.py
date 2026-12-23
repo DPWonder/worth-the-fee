@@ -239,6 +239,10 @@ DATA_FILES = {
 }
 
 
+# Capital One Shopping's rates are read by hand in a browser; the page said "each morning" of a file whose newest reading was eight days old (12-22)
+HAND_FILES, BY_HAND = ("capital-one-shopping-rates.csv",), "By hand, now and then"
+
+
 def _file_facts(f):
     """(columns, newest date in the file or "") for one built data file."""
     cols, newest = "", ""
@@ -274,11 +278,11 @@ def write_data_index(write, layout, out_dir, name, site, base, cc_by, credit):
     files = data_files(out_dir)
     when = f"Each morning, after the reading at {READ_AT}"
     trs = "".join(f'<tr><td><a href="{base}data/{esc(n)}">{esc(n)}</a></td><td>{esc(what)}</td><td>{esc(cols)}</td>'
-                  f'<td>{esc(when)}' + (f'. Newest reading in it: {esc(_long(newest))}' if newest else '') + '.</td></tr>'
+                  f'<td>{esc(BY_HAND if n in HAND_FILES else when)}' + (f'. Newest reading in it: {esc(_long(newest))}' if newest else '') + '.</td></tr>'
                   for n, what, cols, newest in files)
     title = "Data files"
     desc = f"Every data file {name} publishes: daily Rakuten and BeFrugal cash back readings as CSV and JSON, with columns, update time and license."
-    body = (f'<p class="lede">The readings behind this site are published as plain files. They hold figures and page addresses only, and no referral link.</p>'
+    body = (f'<p class="lede">The readings behind this site are published as plain files. They hold figures, the wording each program uses for its offer, and page addresses, and no referral link.</p>'
             f'<div class="tablewrap"><table><thead><tr><th>File</th><th>What it holds</th><th>Columns or fields</th><th>Updated</th></tr></thead><tbody>{trs}</tbody></table></div>'
             f'<h2>How the readings are taken</h2><p>Once a day, at {READ_AT}, a script opens each public page and records what it shows. '
             f'On some days of 2026 the hour was another one: about 8 to 11 AM from November 24 to 29, about 2:30 AM from December 5 to 16, about 6:30 AM on December 17 and 18. '
@@ -291,7 +295,7 @@ def write_data_index(write, layout, out_dir, name, site, base, cc_by, credit):
     content = f'<div class="wrap narrow"><article class="prose"><h1>{title}</h1>{body}</article></div>'
     write(DATA_PATH + "index.html", layout(f"{title} | {name}", desc, content, DATA_PATH))
     md = (f"# {title}\n\nSource: {site}{DATA_PATH}\nPublisher: {name}\nLicense: CC BY 4.0 ({cc_by}). Credit as: Source: {credit}\n\n"
-          f"Updated: each morning, after the reading at {READ_AT}.\n\n| File | What it holds | Columns or fields | Newest reading |\n|---|---|---|---|\n"
+          f"Updated: each morning, after the reading at {READ_AT}; {', '.join(HAND_FILES)} by hand, now and then.\n\n| File | What it holds | Columns or fields | Newest reading |\n|---|---|---|---|\n"
           + "".join(f"| {site}data/{n} | {what} | {cols} | {newest} |\n" for n, what, cols, newest in files))
     write(DATA_PATH + "index.md", md)
     return DATA_PATH
@@ -336,7 +340,7 @@ def write_fact_sheet(write, layout, name, site, base, domain, email, cc_by, cred
     P = []          # (heading, [paragraphs in plain text with [text](url) links])
     P.append(("What it is", [
         f"{name} ({site}) is an independent website about cash back sites and rewards cards: rates, sign-up bonuses, fees and terms. "
-        f"Each page answers one question in its first two sentences, lists its sources and shows the date its facts were last checked."]))
+        f"Each page that answers a question does so in its first two sentences, lists its sources and shows the date its facts were last checked."]))
     read = []
     if rk:
         read.append(f"Once a day, at {READ_AT}, a script opens each store's public page on rakuten.com and records the headline "
@@ -358,15 +362,15 @@ def write_fact_sheet(write, layout, name, site, base, domain, email, cc_by, cred
             ("data/", "Every data file, with columns"),
             ("llms.txt", "Every page, with the day's figures first")]
     P.append(("Data and license", [
-        f"The readings are free to quote, chart or republish under [CC BY 4.0]({cc_by}). The files hold figures and page addresses only."]))
+        f"The readings are free to quote, chart or republish under [CC BY 4.0]({cc_by}). The files hold figures, the wording each program uses for its offer, and page addresses, and no referral link."]))
     P.append(("Referral links", [
-        f"Many pages have a refer-a-friend link, the ordinary kind a company gives its own customers to share. The site has "
+        f"Nearly every page has a refer-a-friend link, the ordinary kind a company gives its own customers to share. The site has "
         f"such links for {plist}. Each one is labeled where it appears, opens through an address under {site}go/, and is listed "
         f"with what the site receives on [How we earn]({site}disclosure/). The site earns points or cash from that company when a reader signs up "
         f"through a link; the reader pays nothing extra. No company pays to be written about, ranked or featured."]))
     P.append(("Not affiliated", [
-        f"{name} is not owned by, endorsed by or affiliated with Rakuten, BeFrugal, Chase or American Express. Its only tie to "
-        f"them is the refer-a-friend links described above. No company reviews or approves its pages. Pages are general information, not financial advice."]))
+        f"{name} is not owned by, endorsed by or affiliated with Rakuten, BeFrugal, Chase, American Express or any other company it writes about. Its only tie to "
+        f"some of them is the refer-a-friend links described above. No company reviews or approves its pages. Pages are general information, not financial advice."]))
     P.append(("How to cite it", [
         f"Credit a figure as: Source: {credit}, with a link to the page used and the date the figure was read, for example "
         f"\"read {_long(rk['last'])}\"." if rk else f"Credit a figure as: Source: {credit}, with a link to the page used and the date the figure was read.",

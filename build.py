@@ -37,7 +37,7 @@ BASE = "/"
 SITE = f"https://{DOMAIN}/"
 NAME = "Worth the Fee"
 EMAIL = f"team@{DOMAIN}"   # owner 2026-12-22: the one mailbox we have. hello@ stood here from 2026-11-20 and never took mail ("Address not found"); test an address by a mail to it before it is printed
-TAGLINE = "Cash back rates, sign-up bonuses and card fees, read on each company's own pages and dated."   # owner chat 2026-12-22; it was "Straight answers on whether a travel card or program is worth it for you."
+TAGLINE = "Cash back rates, sign-up bonuses and card fees, each with its source and the day it was read."   # owner chat 2026-12-22; it was "Straight answers on whether a travel card or program is worth it for you."
 INDEXNOW_KEY = "7c1e5b0a9d4f4e3aa6b2c8d91f0e4a57"
 ANALYTICS = (ROOT / "analytics.html").read_text() if (ROOT / "analytics.html").exists() else ""
 # Owner 2026-12-21: from Dec 14 the operators' checker opened the home page every 4 hours and Google Analytics counted it as 6 new,
@@ -3623,7 +3623,7 @@ def layout(title, description, content, path, extra_head="", noindex=False, og_t
 {extras_befrugal.footer_li(BASE)}<li><a href="{BASE}data/">Data</a></li>
 <li><a href="{BASE}ai-facts/">About the data</a></li></ul></div>
 </div>
-<p class="legal"><strong>Disclosure:</strong> {NAME} is independent and is not a bank or card issuer. Some pages contain referral links. If you sign up through one, we earn points or cash from that company. It does not change what a page says, and it costs you nothing extra.</p>
+<p class="legal"><strong>Disclosure:</strong> {NAME} is independent and is not a bank or card issuer. Nearly every page contains referral links. If you sign up through one, we earn points or cash from that company. It does not change what a page says, and it costs you nothing extra.</p>
 <p class="legal">The content here is information only and is not financial, tax or legal advice. Offers, fees and rules change. Check the provider's own page before you decide. Opinions are ours alone and have not been reviewed or approved by any company mentioned.</p>
 <p class="legal">&copy; {date.today().year} {NAME}</p>
 </div></footer>
@@ -4805,6 +4805,12 @@ def data_note_html(file, columns):
             f'(columns: {columns}). You may quote or chart it (CC BY 4.0); please credit it as {CREDIT} and link to this page.</p>')
 
 
+def _mornings(days):
+    """"every morning since December 1, 2026", or "on 20 of 22 mornings since ..." when one is missing: said only as far as the readings bear it out"""
+    a, b = date.fromisoformat(min(days)), date.fromisoformat(max(days)); n, k = (b - a).days + 1, len(set(days))
+    return (f"every morning since {a:%B} {a.day}, {a.year}" if k >= n else f"on {k} of the {n} mornings since {a:%B} {a.day}, {a.year}")
+
+
 def what_is_read_html():
     """The list "What is read, and when" on /about/ (owner chat 2026-12-22: on the evening before ten letters to editors the page still said that this site answers
     questions about travel cards). Counts and days come from the readings themselves, so the list is right every morning."""
@@ -4820,10 +4826,15 @@ def what_is_read_html():
         rows.append(f"Rakuten's cash back rate at {per[last]} stores, every morning, from each store's own Rakuten page. The first reading is from {say(first)}, with {per[first]} stores"
                     + (f"; since {say(many)} it has been about 500." if many else "."))
     if BF_BY_DAY:
-        rows.append(f"BeFrugal's rate at {len(BF_BY_DAY[max(BF_BY_DAY)])} stores, every morning since {say(min(BF_BY_DAY))}.")
-    rows.append("The bonuses cash back sites offer to new members, with the spending they ask for and the day they end. Rakuten's is read every morning.")
-    rows.append("Single questions, such as a store's last day for an order paid with FSA money. The answer comes from the company's own page and names the day it was read.")
-    return "<h2>What is read, and when</h2><ul>" + "".join(f"<li>{r}</li>" for r in rows) + "</ul><p>Rates are read signed out, as anybody without an account sees them. No order is placed to test one.</p>"
+        rows.append(f"BeFrugal's rate at {len(BF_BY_DAY[max(BF_BY_DAY)])} stores, {_mornings(BF_BY_DAY)}.")
+    bonus = {k: {r["date"] for r in extras_offers._rows(extras_offers.PROGRAMS) if r["program"] == k} for k in ("Rakuten", "BeFrugal")}
+    both = bonus["Rakuten"] & bonus["BeFrugal"]
+    rows.append("The bonuses cash back sites offer to new members, with the spending they ask for and the day they end."
+                + (f" Rakuten's and BeFrugal's have been read {_mornings(both)}." if both else ""))
+    rows.append("Single questions, such as a store's last day for an order paid with FSA money. It comes from the company's own page, or from another source the page names, with the day it was read.")
+    return ("<h2>What is read, and when</h2><ul>" + "".join(f"<li>{r}</li>" for r in rows) + "</ul><p>Rates are read signed out, on the store's own page at Rakuten or BeFrugal. "
+            "Rakuten can show a member or a new visitor more: on December 20, 2026 one member saw 20% at Skechers, where the store's page showed 3% signed out. "
+            "We place no orders to test whether a rate is paid.</p>")
 
 
 def press_note_html():
@@ -4834,6 +4845,7 @@ def press_note_html():
             f'<a href="{BASE}data/latest.json">today\'s readings in one file (JSON)</a>, '
             f'<a href="{BASE}data/rakuten-events.csv">Rakuten\'s promotions headline by day (CSV)</a> and '
             f'<a href="{BASE}data/card-offers.csv">Chase Sapphire welcome offers by day (CSV)</a>. '
+            f'Anything else on this site may be quoted with a link to its page. '
             f'Questions about the data: <a href="mailto:{EMAIL}">{EMAIL}</a>.</p>')
 
 
@@ -5287,16 +5299,18 @@ def build():
 
     # static pages
     rows = "".join(f'<tr><td>{esc(v["name"])}</td><td>{esc(v["we_get"])}</td></tr>' for v in LINKS.values())
+    fsa_none = (f' The page on <a href="{BASE}fsa-deadline-last-day-to-order/">FSA deadlines</a> has none, on purpose.'
+                if (ROOT / "content" / "fsa-deadline-last-day-to-order.md").exists() else "")
     simple_page("about/", "About Worth the Fee",
                 "Who runs Worth the Fee, what it reads every morning, how its pages are made and how it earns.", f"""
-<p class="lede">{NAME} reads what cash back sites, stores and card companies say on their own pages, and writes it down with the day it was read. Each page answers one question, and the answer is sometimes "no, skip it".</p>
+<p class="lede">{NAME} reads what cash back sites and stores say on their own pages, and writes it down with the day it was read. For cards it uses the card company's page where that can be read, and otherwise travel and finance publications, named on the page. Most pages answer one question, and the answer is sometimes "no, skip it".</p>
 {what_is_read_html()}
 <h2>Who runs it</h2>
-<p>{NAME} is a small independent site run by a cardholder who has paid the annual fees of travel cards and wanted clearer sums than the marketing gives. It is not owned by a bank, a card issuer, a store, a cash back site or a comparison company, and it does not take payment to feature or rank any product.</p>
+<p>{NAME} is a small independent site, online since November 2026. One person runs it: a cardholder and a member of cash back sites it writes about, who wanted clearer math than the marketing gives. The name is not published here. What you can check is the work: the pages list their sources, and the daily readings are open files. The site is not owned by a bank, a card issuer, a store, a cash back site or a comparison company, and it does not take payment to feature or rank any product.</p>
 <h2>How pages are made</h2>
-<p>Pages are researched and drafted with the help of AI tools, then checked against the sources listed at the bottom of each page. Every number should trace to a named source. <a href="{BASE}how-we-check-facts/">How we check facts</a> explains the rules.</p>
+<p>Pages are researched, drafted and checked with the help of AI tools, against the sources listed at the bottom of each page. Every number has to trace to a named source. <a href="{BASE}how-we-check-facts/">How we check facts</a> explains the rules.</p>
 <h2>How it earns</h2>
-<p>Many pages have an ordinary refer-a-friend link. When somebody joins Rakuten or another cash back site, or gets a card, through one of them, that company pays the person who runs this site a bonus. Every such link is labeled, and some pages have none on purpose. <a href="{BASE}disclosure/">How we earn</a> lists them all and what we get.</p>
+<p>Nearly every page has an ordinary refer-a-friend link. When somebody joins Rakuten or another cash back site, or gets a card, through one of them, that company pays the person who runs this site a bonus. Every such link is labeled.{fsa_none} Which offer stands first on a page is our choice, and some pay us more than others. <a href="{BASE}disclosure/">How we earn</a> lists them all and what we get.</p>
 {press_note_html()}
 <h2>Get in touch</h2>
 <p>Found a mistake or an out-of-date number? Write to <a href="mailto:{EMAIL}">{EMAIL}</a>. Corrections are the most useful mail we get.</p>""")
@@ -5305,19 +5319,19 @@ def build():
 <p class="lede">Cash back rates change every day, and card terms several times a year. These are the rules every page follows.</p>
 <h2>Sources</h2>
 <ul><li>The provider's own page comes first: the cash back site, the store, the card issuer, the program's terms, or its help center.</li>
-<li>When the provider's page does not state something, we use established travel and finance publications and name them.</li>
+<li>When the provider's page does not state something, or cannot be read, we use travel and finance publications and name them.</li>
 <li>If two sources disagree, the page says so and does not pick one silently.</li>
 <li>If we could not confirm something, the page says "not confirmed" or leaves it out.</li></ul>
 <h2>Dates</h2>
-<p>Every page shows the date its facts were last checked. A page that has not been checked recently may be out of date, so always confirm on the provider's site before you apply or sign up.</p>
+<p>Every page that answers a question shows the date its facts were last checked. A page that has not been checked recently may be out of date, so always confirm on the provider's site before you apply or sign up.</p>
 <h2>Daily readings</h2>
-<ul><li>Rakuten's and BeFrugal's rates are read every morning, signed out. The page gives the day of the reading.</li>
+<ul><li>Rakuten's and BeFrugal's rates are read every morning, signed out. The page gives the day of the reading. A signed-in member may be shown a higher rate.</li>
 <li>A missing morning is not filled in: the page keeps the last reading and its day.</li>
 <li>"Up to" stays "up to": the full rate may hold for some items only.</li>
-<li>No order is placed to test a rate. What is paid in the end is the cash back site's decision.</li></ul>
+<li>We place no orders to test a rate. Whether an order earns it is up to the cash back site and its terms.</li></ul>
 <h2>What we will not do</h2>
 <ul><li>Promise a welcome offer amount. Issuers set offers per applicant and change them often.</li>
-<li>Tell you to apply. We lay out the sums and say who a product does not suit.</li>
+<li>Tell you to apply. We lay out the math and say who a product does not suit.</li>
 <li>Hide a referral link. Every one is labeled where it appears.</li>
 <li>Publish invented reviews, ratings or testimonials.</li></ul>
 <h2>Corrections</h2>
@@ -5459,7 +5473,7 @@ b.addEventListener('click',function(){{try{{localStorage.setItem('wtf_noga','1')
                 "How to reach Worth the Fee about a correction or a question.", f"""
 <p class="lede">Write to <a href="mailto:{EMAIL}">{EMAIL}</a>.</p>
 <p>We read everything, and corrections come first. If a rate, fee or rule on a page is out of date, tell us which page and where you saw the new one.</p>
-<p>Writing an article? The readings are free to quote: <a href="{BASE}about/">what is read, and the one-line credit</a>.</p>
+<p>Writing an article? You may quote the readings for free. What we read, and the one-line credit, are on <a href="{BASE}about/">About {NAME}</a>.</p>
 <p>We cannot give personal financial advice or tell you whether you will be approved for a card.</p>""")
 
     # redirects
@@ -5598,7 +5612,7 @@ b.addEventListener('click',function(){{try{{localStorage.setItem('wtf_noga','1')
     # then every other page under "Optional", which a reader short of room may skip.
     by_slug = {p["slug"]: p for p in pages}
     newest_day = max((h[-1][0] for h in STORE_HISTORY.values() if h), default=today)
-    llms = (f"# {NAME}\n\n> {TAGLINE} Each page answers one question in its first two sentences, cites its sources and "
+    llms = (f"# {NAME}\n\n> {TAGLINE} Each page that answers a question does so in its first two sentences, cites its sources and "
             f"gives the date it was checked. Referral links are disclosed: buttons, and on some pages the rates in a table, are this site's own refer-a-friend links, marked sponsored.\n\n"
             f"Every page has a Markdown copy at its URL plus index.md. Readings are free to quote (CC BY 4.0); credit as: Source: {CREDIT}\n\n"
             + extras_data.llms_facts_line(SITE, NAME) + _with_hilo(live_tokens(extras_offers.llms_answers(SITE, OUT), "llms.txt")) +
