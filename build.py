@@ -3551,10 +3551,12 @@ BIG_PICTURE = '<meta name="robots" content="max-image-preview:large">'
 # Owner 2026-12-22 (measured by the operator at 3:49 PM): on a phone 390 wide the menu showed three card topics, cut "Rakuten" at the edge of the screen and
 # had "Offers" out of sight, and nearly everybody who comes here comes for Rakuten. From MENU_FROM on Rakuten stands first; on a phone Offers and More cash
 # back stand beside it (style.css, nav.rkfirst). Pages with a running test on their join presses follow when it has been read: the Best Buy page (E098) on
-# December 23, the five join pages (E110) on December 29. Undo: MENU_FROM = "9999" and MENU_LATER = {}.
+# December 24, the five join pages (E110) on December 30: the day after the day the test is read, as in TIP_FROM (a second reader, 10:20 PM: the first build of the
+# read day runs at 5:05 AM, hours before the verdict, so an extended test would have gone on under another menu). Extended: move the day here as well. Ended: the day
+# may be set to today right after the verdict. Undo: MENU_FROM = "9999" and MENU_LATER = {}.
 MENU_FROM = "2026-12-22"
-MENU_LATER = {"rakuten-best-buy-cash-back-how-it-works": "2026-12-23",
-              **{s: "2026-12-29" for s in ("rakuten-referral-link-december-2026", "rakuten-sign-up-bonus-december-2026", "capital-one-shopping-referral-link-december-2026",
+MENU_LATER = {"rakuten-best-buy-cash-back-how-it-works": "2026-12-24",
+              **{s: "2026-12-30" for s in ("rakuten-referral-link-december-2026", "rakuten-sign-up-bonus-december-2026", "capital-one-shopping-referral-link-december-2026",
                                            "capital-one-shopping-sign-up-bonus", "cash-back-sign-up-bonuses-compared")}}
 # Owner 2026-12-22: the two pages that menu leads to. The Rakuten hub was 54,000 pixels of links on a phone and none of them joined Rakuten: the standard
 # button with the offer as read stands at its top now, the pages people join from are its first cards (RK_HUB_FIRST, order only), and among its daily pages
