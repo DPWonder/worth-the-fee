@@ -1,11 +1,11 @@
 # Rakuten Academy Sports cash back: does it work, and what is excluded?
 
 Source: https://itsworththefee.com/rakuten-academy-sports-cash-back-how-it-works/
-Rate read from Rakuten: 2026-12-22
+Rate read from Rakuten: 2026-12-23
 Facts checked: 2026-12-14
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On December 22, 2026, Rakuten's page for Academy Sports showed 2% cash back (2 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the lowest of our 28 daily readings since Nov 25). BeFrugal's page for Academy Sports showed 7% cash back the same morning.
+On December 23, 2026, Rakuten's page for Academy Sports showed 2% cash back (2 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the lowest of our 29 daily readings since Nov 25). BeFrugal's page for Academy Sports showed 1.2% cash back the same morning.
 
 Yes, but only on part of the store. On Monday, December 14, 2026, Rakuten's Academy Sports & Outdoors page showed 2% cash back, the same since December 8, down from 10% on December 7. On November 25, 2026, it showed 2%, with no raised rate. Clearance and sale items, Hot Deals, firearms, ammunition and gift cards earn nothing.
 
@@ -78,7 +78,7 @@ The posting line says cash back is added to the Rakuten account "tomorrow". Paym
 
 ## Does a first order at Academy Sports count toward Rakuten's $50 bonus?
 
-**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed 2% at Academy Sports on December 22, 2026: a $100 order earns $2.00 in cash back and more than covers the $50 to spend. At Academy Sports, clearance and sale items, Hot Deals, firearms, ammunition and gift cards earn nothing. What earns nothing does not count toward the bonus. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
+**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed 2% at Academy Sports on December 23, 2026: a $100 order earns $2.00 in cash back and more than covers the $50 to spend. At Academy Sports, clearance and sale items, Hot Deals, firearms, ammunition and gift cards earn nothing. What earns nothing does not count toward the bonus. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
 
 ## Quick answers
 

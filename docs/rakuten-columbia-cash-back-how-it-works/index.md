@@ -1,11 +1,11 @@
 # Rakuten Columbia cash back today: the rate and what is excluded
 
 Source: https://itsworththefee.com/rakuten-columbia-cash-back-how-it-works/
-Rate read from Rakuten: 2026-12-22
+Rate read from Rakuten: 2026-12-23
 Facts checked: 2026-12-14
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On December 22, 2026, Rakuten's page for Columbia showed 2% cash back (2 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the lowest of our 28 daily readings since Nov 25). BeFrugal's page for Columbia showed 9% cash back the same morning.
+On December 23, 2026, Rakuten's page for Columbia showed 2% cash back (2 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the lowest of our 29 daily readings since Nov 25). BeFrugal's page for Columbia showed 4% cash back the same morning.
 
 Yes. On Monday, December 14, 2026, Rakuten's Columbia Sportswear page showed 2% cash back, the same as every morning since December 6. At 6:15 AM Pacific on December 5, 2026, it showed 22% cash back, "was 2%", on the day Rakuten's blog named Columbia for its Holiday Big Deal Reveal. The page showed no end time for the 22%, and it read 2% again the next morning. On November 25, 2026 the same page showed a plain 2%. Gift cards, the part of an order paid with a gift card, pro, partner and employee discount orders, the Star Wars Collection and, since this reading, Citadell Shell and Saudan jackets earn nothing.
 
@@ -87,7 +87,7 @@ The posting line says cash back is added to the Rakuten account "tomorrow". Paym
 
 ## Does a first order at Columbia count toward Rakuten's $50 bonus?
 
-**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed 2% at Columbia on December 22, 2026: a $100 order earns $2.00 in cash back and more than covers the $50 to spend. Rakuten's terms for Columbia, read December 23, 2026: Star Wars items, gift cards and pro or employee orders earn nothing. Gift cards and the part of an order paid with gift cards earn nothing. What earns nothing does not count toward the bonus. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
+**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed 2% at Columbia on December 23, 2026: a $100 order earns $2.00 in cash back and more than covers the $50 to spend. Rakuten's terms for Columbia, read December 23, 2026: Star Wars items, gift cards and pro or employee orders earn nothing. Gift cards and the part of an order paid with gift cards earn nothing. What earns nothing does not count toward the bonus. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
 
 ## Quick answers
 

@@ -31,9 +31,9 @@ The one fee in the terms is for an inactive account. If you have not shopped or 
 
 A free account is worth what it pays back. This table uses the rates this site's daily tracker read on Rakuten's store pages, on a $50 order of items that earn the full rate. Many stores list some categories at lower rates; Macy's, for example, showed 1.5% on mattresses, furniture, electronics and marketplace items on December 2.
 
-| Where | Rate read December 22 | Cash back on $50 | With the $50 for a new member |
+| Where | Rate read December 23 | Cash back on $50 | With the $50 for a new member |
 |---|---|---|---|
-| Macy's | 4% | $2 | $52 |
+| Macy's | 7% | $3.50 | $53.50 |
 | Clinique | 2% | $1 | $51 |
 | Kate Spade | 2% | $1 | $51 |
 | Nike | 2% | $1 | $51 |

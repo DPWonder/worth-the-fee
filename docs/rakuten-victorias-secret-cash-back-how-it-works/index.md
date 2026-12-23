@@ -1,11 +1,11 @@
 # Rakuten Victoria's Secret cash back: does it work, and what is excluded?
 
 Source: https://itsworththefee.com/rakuten-victorias-secret-cash-back-how-it-works/
-Rate read from Rakuten: 2026-12-22
+Rate read from Rakuten: 2026-12-23
 Facts checked: 2026-12-14
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On December 22, 2026, Rakuten's page for Victoria's Secret showed 2% cash back (2 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the same on all 29 days we read it since Nov 24). BeFrugal's page for Victoria's Secret showed no cash back the same morning.
+On December 23, 2026, Rakuten's page for Victoria's Secret showed 2% cash back (2 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the same on all 30 days we read it since Nov 24). BeFrugal's page for Victoria's Secret showed no cash back the same morning.
 
 Yes. On Monday, December 14, 2026, Rakuten's Victoria's Secret page showed 2% cash back, the same as on every morning this site read it since November 24, Black Friday and Cyber Monday included. Gift cards, products sold by third parties, orders judged to be for reselling and orders placed outside the US site earn nothing.
 
@@ -73,7 +73,7 @@ A neighboring store, read December 5, 2026: [Aerie at 2% on Rakuten, with its co
 
 ## Does a first order at Victoria's Secret count toward Rakuten's $50 bonus?
 
-**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed 2% at Victoria's Secret on December 22, 2026: a $100 order earns $2.00 in cash back and more than covers the $50 to spend. At Victoria's Secret, gift cards, products sold by third parties, orders for resale and orders outside the US site earn nothing. What earns nothing does not count toward the bonus. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
+**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed 2% at Victoria's Secret on December 23, 2026: a $100 order earns $2.00 in cash back and more than covers the $50 to spend. At Victoria's Secret, gift cards, products sold by third parties, orders for resale and orders outside the US site earn nothing. What earns nothing does not count toward the bonus. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
 
 ## Quick answers
 

@@ -34,7 +34,7 @@ This page is information, not financial advice. The referral offer shown runs fr
 | How you join | A member's link, or the member's email entered on the join form | Rakuten's own site, app or extension, where the bonus is offered |
 | Purchases needed | At least $50 that earn cash back | At least $25 that earn cash back or points |
 | Time limit | 90 days from signing up | 90 days from signing up |
-| Amount shown | $50 on the referral page, read December 22, 2026 | $10 on the Best Buy store page, read December 22, 2026; an extra 10% cash back, up to $50, on the home page, read December 23, 2026 |
+| Amount shown | $50 on the referral page, read December 23, 2026 | $10 on the Best Buy store page, read December 23, 2026; an extra 10% cash back, up to $50, on the home page, read December 23, 2026 |
 | Other amounts seen | $30 after $30, in the referral page's share text (December 4, 2026) | $20 after $25, in the home page's text (December 10, 2026); 5,000 points after $25, on the American Express page (December 12, 2026) |
 | Amazon.com orders | Do not count | Do not count |
 | Combined with the other bonus | No | No |
@@ -69,15 +69,15 @@ An order made on December 23, 2026 is paid by February 15, 2027 if the store con
 
 The $50 of purchases has to earn cash back, so the store matters. The sums use the headline rates read this morning on Rakuten's store pages, on a $50 order before tax and shipping. An order at a store that shows none does not count toward the bonus.
 
-| Where | Rate read December 22 | Cash back on $50 | With the $50 for a new member |
+| Where | Rate read December 23 | Cash back on $50 | With the $50 for a new member |
 |---|---|---|---|
-| Macy's | 4% | $2 | $52 |
+| Ulta | up to 10% | up to $5 | up to $55 |
+| Macy's | 7% | $3.50 | $53.50 |
 | Kate Spade | 2% | $1 | $51 |
 | Kohl's | 2% | $1 | $51 |
 | Nike | 2% | $1 | $51 |
 | Old Navy | 2% | $1 | $51 |
 | Sephora | 2% | $1 | $51 |
-| Ulta | 2% | $1 | $51 |
 | Under Armour | 2% | $1 | $51 |
 | Target | 1% | $0.50 | $50.50 |
 | eBay | 1% | $0.50 | $50.50 |

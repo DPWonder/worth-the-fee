@@ -1,11 +1,11 @@
 # Rakuten Adidas cash back: does it work, and what is excluded?
 
 Source: https://itsworththefee.com/rakuten-adidas-cash-back-how-it-works/
-Rate read from Rakuten: 2026-12-22
+Rate read from Rakuten: 2026-12-23
 Facts checked: 2026-12-22
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On December 22, 2026, Rakuten's page for Adidas showed up to 4% cash back (up to 4 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the lowest of our 29 daily readings since Nov 24). BeFrugal's page for Adidas showed 4% cash back the same morning.
+On December 23, 2026, Rakuten's page for Adidas showed up to 4% cash back (up to 4 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the lowest of our 30 daily readings since Nov 24). BeFrugal's page for Adidas showed 4% cash back the same morning.
 
 For December 26, 2026, Upgraded Points lists Adidas among 14 stores at 10% cash back on Rakuten; this site looked on December 22 and found no page of Rakuten's own about it.
 
@@ -15,7 +15,7 @@ This page is information, not financial advice. Rates change daily, so check the
 
 ## What earns the top Rakuten rate at Adidas?
 
-Rakuten's headline for Adidas, up to 4%, is one line of a longer list. Read December 22, 2026, its page for the store gave these rates:
+Rakuten's headline for Adidas, up to 4%, is one line of a longer list. Read December 23, 2026, its page for the store gave these rates:
 
 | Rate | On a $100 order | What earns it |
 |---|---|---|
@@ -96,7 +96,7 @@ The Adidas page says cash back is added to a Rakuten account the next day. It th
 
 ## Does a first order at Adidas count toward Rakuten's $50 bonus?
 
-**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed up to 4% at Adidas on December 22, 2026: a $100 order earns at most $4.00 in cash back. Rakuten's terms for Adidas, read December 22, 2026: named collaborations such as Y-3 and Bad Bunny, gift cards and Confirmed app purchases earn nothing. What earns nothing does not count toward the bonus. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
+**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed up to 4% at Adidas on December 23, 2026: a $100 order earns at most $4.00 in cash back. Rakuten's terms for Adidas, read December 23, 2026: named collaborations such as Y-3 and Bad Bunny, gift cards and Confirmed app purchases earn nothing. What earns nothing does not count toward the bonus. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
 
 ## Quick answers
 

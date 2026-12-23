@@ -80,7 +80,7 @@ New to Rakuten? [Is Rakuten free](/is-rakuten-free/) and [how the sign-up bonus 
 ## Quick answers
 
 **Which shoe store has the highest Rakuten rate today?**
-Read on December 22, 2026: JD Sports 23%, Foot Locker 3%, Skechers 3%, New Balance 3%, Nike 2% and Zappos 2%. On Cyber Monday, November 30, 2026, it was Skechers at 20%, with fifteen others at 15%.
+Read on December 23, 2026: JD Sports 8%, Foot Locker 3%, Skechers 3%, New Balance 3%, Nike 2% and Zappos 2%. On Cyber Monday, November 30, 2026, it was Skechers at 20%, with fifteen others at 15%.
 
 **Does Rakuten pay on Jordans?**
 Often not. Foot Locker, Champs Sports, Finish Line, JD Sports and Nike each excluded Jordans in whole or in part on November 30, 2026.

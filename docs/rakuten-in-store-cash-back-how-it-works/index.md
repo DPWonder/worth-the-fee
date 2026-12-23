@@ -18,7 +18,7 @@ To use Rakuten in store, link a Visa, Mastercard or American Express card to you
 | Macy's $10 offer | Ran through December 16, 2026, on $100 or more, per Rakuten's Macy's page |
 | When it shows | Pending within a few days; confirmed typically 3 to 14 weeks after the purchase |
 
-This page is information, not financial advice. When checked on December 22, 2026, Rakuten's referral offer was a $50 bonus after $50 of qualifying purchases within 90 days. The terms on Rakuten's refer-a-friend page, read December 22, 2026, give 11:59 PM Pacific on December 31, 2026 as the last moment to join.
+This page is information, not financial advice. When checked on December 23, 2026, Rakuten's referral offer was a $50 bonus after $50 of qualifying purchases within 90 days. The terms on Rakuten's refer-a-friend page, read December 23, 2026, give 11:59 PM Pacific on December 31, 2026 as the last moment to join.
 
 In-store offers change often; trust the figure in the Rakuten app on the day you shop. Online rates are read every morning on [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/), with the day's moves on [Rakuten rate changes today](/rakuten-cash-back-rate-changes-today/) and the top online figures on [stores at their highest rate today](/rakuten-stores-at-highest-rate-today/). New to Rakuten? [How Rakuten works, step by step](/how-does-rakuten-work-step-by-step/) covers the online side.
 

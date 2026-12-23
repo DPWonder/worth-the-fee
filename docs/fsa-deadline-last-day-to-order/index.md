@@ -169,17 +169,17 @@ An order paid with your own card, and claimed from the FSA afterwards if the pla
 
 Somebody who joins through a member's link gets one bonus at each site: at Rakuten $50 after $50 of qualifying purchases within 90 days, at BeFrugal $10 once $10 of cash back is earned within 365 days. The table adds it to the cash back on a $200 order paid with your own card. An order can go through one site only, and either bonus is paid weeks or months later. How each works: [Rakuten's bonus](/rakuten-50-bonus-how-it-works/) and [BeFrugal's](/befrugal-sign-up-bonus-how-it-works/).
 
-| At the rates of December 22 | A new Rakuten member gets | A new BeFrugal member gets |
+| At the rates of December 23 | A new Rakuten member gets | A new BeFrugal member gets |
 |---|---|---|
-| 1-800 Contacts, contact lenses | $58 (at 4%) | depends on the item (up to 11%) |
-| LensCrafters | $58 (at 4%) | depends on the item (up to 13%) |
-| CVS | $56 (at 3%) | $30 (at 10%) |
-| GlassesUSA | $55 (at 2.5%) | $25 (at 7.5%) |
+| 1-800 Contacts, contact lenses | $58 (at 4%) | depends on the item (up to 4%) |
+| LensCrafters | $58 (at 4%) | depends on the item (up to 5.2%) |
+| CVS | $56 (at 3%) | $40 (at 15%) |
+| GlassesUSA | $55 (at 2.5%) | $3.40 (at 1.7%) |
 | Sephora | $54 (at 2%) | $20 (at 5%) |
-| Walgreens | $54 (at 2%) | $28 (at 9%) |
-| Warby Parker | $54 (at 2%) | $24 (at 7%) |
+| Walgreens | $54 (at 2%) | $8 (at 4%) |
+| Warby Parker | $54 (at 2%) | $2.40 (at 1.2%) |
 | Zenni | $54 (at 2%) | not known |
-| EyeBuyDirect | depends on the item (up to 5%) | depends on the item (up to 17%) |
+| EyeBuyDirect | depends on the item (up to 5%) | depends on the item (up to 12%) |
 
 Prescriptions earn nothing at CVS and Walgreens through Rakuten, nor do COVID-19 tests at CVS. Whether an order paid with an FSA card counts toward a bonus is not confirmed. What counts at Rakuten is laid out in [what a qualifying purchase is](/rakuten-bonus-qualifying-purchase-what-counts/).
 

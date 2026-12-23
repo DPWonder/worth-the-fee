@@ -1,11 +1,11 @@
 # Rakuten Sam's Club cash back: what earns 9%, what earns 3%, and what is excluded?
 
 Source: https://itsworththefee.com/rakuten-sams-club-cash-back-how-it-works/
-Rate read from Rakuten: 2026-12-22
+Rate read from Rakuten: 2026-12-23
 Facts checked: 2026-12-22
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On December 22, 2026, Rakuten's page for Sam's Club showed 1% cash back (1 Membership Rewards point per dollar if your Rakuten account is set to Amex points; the lowest of our 29 daily readings since Nov 24). BeFrugal's page for Sam's Club showed 2% cash back the same morning.
+On December 23, 2026, Rakuten's page for Sam's Club showed 1% cash back (1 Membership Rewards point per dollar if your Rakuten account is set to Amex points; the lowest of our 30 daily readings since Nov 24). BeFrugal's page for Sam's Club showed 2% cash back the same morning.
 
 Yes. On Tuesday, December 22, 2026, Rakuten's Sam's Club page showed 1% cash back, down from 3% on December 21. On Saturday, December 19, 2026, Rakuten's Sam's Club page showed 3% cash back, up from 1% on December 18. On Tuesday, December 15, 2026, Rakuten's Sam's Club page showed 1% cash back, down from 10% on December 14. On Monday, December 14, it showed 10% cash back, after 3% on December 11 to 13 and 2% on December 8 to 10. On December 3, 2026, it showed up to 8%: 8% on new memberships, marked "was 4%", and 2% on all other eligible items, marked "was 1%". On November 24, 2026 the same tiers read 9% and 3%. Groceries, household essentials, membership renewals, Scan & Go purchases, cell phones and iPads earn nothing.
 
@@ -85,7 +85,7 @@ Sam's Club's page lists up to 2% back in Sam's Cash as a Plus benefit. That is t
 | iPad or cell phone | Any | $0 | $0 |
 | Membership, new or renewed | Any | $0 | $0 |
 
-The rate read on December 22, 2026 was 1%.
+The rate read on December 23, 2026 was 1%.
 
 Taxes and shipping do not count. On an order of $500 for a television and $200 in groceries, only the television earns: $15 at 3%, $5 at 1%. Whether an excluded item in the cart affects the rest of the order is not stated in the terms.
 
@@ -130,7 +130,7 @@ For every store's rate this morning, see [Rakuten rates today, by store](/rakute
 
 ## Does a first order at Sam's Club count toward Rakuten's $50 bonus?
 
-**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed 1% at Sam's Club on December 22, 2026: a $100 order earns $1.00 in cash back and more than covers the $50 to spend. Rakuten's terms for Sam's Club, read December 23, 2026: groceries, household essentials, memberships, cell phones, iPads, tires, gift cards and Scan & Go earn nothing. The part of an order paid with a gift card or Sam's Cash earns nothing. What earns nothing does not count toward the bonus. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
+**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed 1% at Sam's Club on December 23, 2026: a $100 order earns $1.00 in cash back and more than covers the $50 to spend. Rakuten's terms for Sam's Club, read December 23, 2026: groceries, household essentials, memberships, cell phones, iPads, tires, gift cards and Scan & Go earn nothing. The part of an order paid with a gift card or Sam's Cash earns nothing. What earns nothing does not count toward the bonus. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
 
 ## Quick answers
 

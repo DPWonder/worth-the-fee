@@ -1,15 +1,16 @@
 # Rakuten 1-800-PetMeds cash back today: 6%
 
 Source: https://itsworththefee.com/rakuten-1-800-petmeds-cash-back-how-it-works/
-Rates read: 2026-12-22
+Rates read: 2026-12-23
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On December 22, 2026, Rakuten's page for 1-800-PetMeds showed 6% cash back. Rakuten's terms on that page, read December 2, 2026, say prescription items earn nothing, and autoship orders earn on the first order only. That is the lowest of our 21 daily readings since Dec 2; the highest was 15%, last seen Dec 13. BeFrugal's page for 1-800-PetMeds showed 20% cash back the same morning.
+On December 23, 2026, Rakuten's page for 1-800-PetMeds showed 6% cash back. Rakuten's terms on that page, read December 2, 2026, say prescription items earn nothing, and autoship orders earn on the first order only. That is the lowest of our 22 daily readings since Dec 2; the highest was 15%, last seen Dec 13. BeFrugal's page for 1-800-PetMeds showed 5.2% cash back the same morning.
 
 ## Every reading of 1-800-PetMeds
 
 | Day read | Headline rate |
 |---|---|
+| 2026-12-23 | 6% |
 | 2026-12-22 | 6% |
 | 2026-12-21 | 6% |
 | 2026-12-20 | 6% |
@@ -43,18 +44,18 @@ Read 2026-12-02.
 
 ## Does a first order at 1-800-PetMeds count toward Rakuten's $50 bonus?
 
-**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed 6% at 1-800-PetMeds on December 22, 2026: a $100 order earns $6.00 in cash back and more than covers the $50 to spend. Rakuten's terms for 1-800-PetMeds, read December 2, 2026: prescription items earn nothing, and autoship orders earn on the first order only. What earns nothing does not count toward the bonus. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
+**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed 6% at 1-800-PetMeds on December 23, 2026: a $100 order earns $6.00 in cash back and more than covers the $50 to spend. Rakuten's terms for 1-800-PetMeds, read December 2, 2026: prescription items earn nothing, and autoship orders earn on the first order only. What earns nothing does not count toward the bonus. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
 
 ## Quick answers
 
 **What is the Rakuten cash back rate at 1-800-PetMeds today?**
-On December 22, 2026, Rakuten's page for 1-800-PetMeds showed 6% cash back. Rakuten's terms on that page, read December 2, 2026, say prescription items earn nothing, and autoship orders earn on the first order only. That is the lowest of our 21 daily readings since Dec 2; the highest was 15%, last seen Dec 13. BeFrugal's page for 1-800-PetMeds showed 20% cash back the same morning.
+On December 23, 2026, Rakuten's page for 1-800-PetMeds showed 6% cash back. Rakuten's terms on that page, read December 2, 2026, say prescription items earn nothing, and autoship orders earn on the first order only. That is the lowest of our 22 daily readings since Dec 2; the highest was 15%, last seen Dec 13. BeFrugal's page for 1-800-PetMeds showed 5.2% cash back the same morning.
 
 **What is the highest Rakuten rate 1-800-PetMeds has shown?**
-The highest of our 21 daily readings since December 2, 2026 is 15% cash back, last seen December 13, 2026. The lowest is 6% cash back, last seen December 22, 2026.
+The highest of our 22 daily readings since December 2, 2026 is 15% cash back, last seen December 13, 2026. The lowest is 6% cash back, last seen December 23, 2026.
 
 **How often does the Rakuten rate at 1-800-PetMeds change?**
-In 21 daily readings since December 2, 2026, the headline changed 3 times. It has shown 6% cash back since December 15, 2026.
+In 22 daily readings since December 2, 2026, the headline changed 3 times. It has shown 6% cash back since December 15, 2026.
 
 **What is excluded from Rakuten cash back at 1-800-PetMeds?**
 As read on December 2, 2026 from the terms on Rakuten's page for 1-800-PetMeds: Prescription items earn nothing. Gift cards, bought or redeemed, earn nothing. Autoship orders after the first one earn nothing. A coupon code not listed on Rakuten may void the cash back.

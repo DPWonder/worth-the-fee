@@ -44,9 +44,9 @@ For an order made on December 22, 2026, 3 to 14 weeks means about January 12 to 
 
 If the whole order is returned, the cash back in the third column is gone. The last column is for somebody whose first order it is.
 
-| Where | Rate read December 22 | Cash back on $100 | With the $50 for a new member |
+| Where | Rate read December 23 | Cash back on $100 | With the $50 for a new member |
 |---|---|---|---|
-| Macy's | 4% | $4 | $54 |
+| Macy's | 7% | $7 | $57 |
 | LEGO | up to 2.5% | up to $2.50 | up to $52.50 |
 | Apple | 2% | $2 | $52 |
 | Kate Spade | 2% | $2 | $52 |

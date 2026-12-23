@@ -1,15 +1,16 @@
 # Rakuten Shutterfly cash back today: 2%
 
 Source: https://itsworththefee.com/rakuten-shutterfly-cash-back-how-it-works/
-Rates read: 2026-12-22
+Rates read: 2026-12-23
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On December 22, 2026, Rakuten's page for Shutterfly showed 2% cash back. Rakuten's terms on that page, read December 3, 2026, say only Shutterfly.com orders earn; Lifetouch, prepaid plans and gift cards earn nothing. That is the lowest of our 24 daily readings since Nov 29; the highest was 4%, last seen Dec 10. BeFrugal's page for Shutterfly showed up to 8% cash back the same morning.
+On December 23, 2026, Rakuten's page for Shutterfly showed 2% cash back. Rakuten's terms on that page, read December 3, 2026, say only Shutterfly.com orders earn; Lifetouch, prepaid plans and gift cards earn nothing. That is the lowest of our 25 daily readings since Nov 29; the highest was 4%, last seen Dec 10. BeFrugal's page for Shutterfly showed up to 1.8% cash back the same morning.
 
 ## Every reading of Shutterfly
 
 | Day read | Headline rate |
 |---|---|
+| 2026-12-23 | 2% |
 | 2026-12-22 | 2% |
 | 2026-12-21 | 2% |
 | 2026-12-20 | 2% |
@@ -45,18 +46,18 @@ Read 2026-12-03.
 
 ## Does a first order at Shutterfly count toward Rakuten's $50 bonus?
 
-**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed 2% at Shutterfly on December 22, 2026: a $100 order earns $2.00 in cash back and more than covers the $50 to spend. Rakuten's terms for Shutterfly, read December 3, 2026: only Shutterfly.com orders earn; Lifetouch, prepaid plans and gift cards earn nothing. What earns nothing does not count toward the bonus. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
+**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed 2% at Shutterfly on December 23, 2026: a $100 order earns $2.00 in cash back and more than covers the $50 to spend. Rakuten's terms for Shutterfly, read December 3, 2026: only Shutterfly.com orders earn; Lifetouch, prepaid plans and gift cards earn nothing. What earns nothing does not count toward the bonus. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
 
 ## Quick answers
 
 **What is the Rakuten cash back rate at Shutterfly today?**
-On December 22, 2026, Rakuten's page for Shutterfly showed 2% cash back. Rakuten's terms on that page, read December 3, 2026, say only Shutterfly.com orders earn; Lifetouch, prepaid plans and gift cards earn nothing. That is the lowest of our 24 daily readings since Nov 29; the highest was 4%, last seen Dec 10. BeFrugal's page for Shutterfly showed up to 8% cash back the same morning.
+On December 23, 2026, Rakuten's page for Shutterfly showed 2% cash back. Rakuten's terms on that page, read December 3, 2026, say only Shutterfly.com orders earn; Lifetouch, prepaid plans and gift cards earn nothing. That is the lowest of our 25 daily readings since Nov 29; the highest was 4%, last seen Dec 10. BeFrugal's page for Shutterfly showed up to 1.8% cash back the same morning.
 
 **What is the highest Rakuten rate Shutterfly has shown?**
-The highest of our 24 daily readings since November 29, 2026 is 4% cash back, last seen December 10, 2026. The lowest is 2% cash back, last seen December 22, 2026.
+The highest of our 25 daily readings since November 29, 2026 is 4% cash back, last seen December 10, 2026. The lowest is 2% cash back, last seen December 23, 2026.
 
 **How often does the Rakuten rate at Shutterfly change?**
-In 24 daily readings since November 29, 2026, the headline changed 4 times. It has shown 2% cash back since December 11, 2026.
+In 25 daily readings since November 29, 2026, the headline changed 4 times. It has shown 2% cash back since December 11, 2026.
 
 **What is excluded from Rakuten cash back at Shutterfly?**
 As read on December 3, 2026 from the terms on Rakuten's page for Shutterfly: Only purchases on Shutterfly.com earn. Lifetouch.com purchases earn nothing. Prepaid plans and gift cards earn nothing.

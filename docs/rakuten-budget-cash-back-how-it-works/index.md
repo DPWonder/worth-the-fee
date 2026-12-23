@@ -1,11 +1,11 @@
 # Rakuten Budget car rental cash back: the rate today and what is excluded
 
 Source: https://itsworththefee.com/rakuten-budget-cash-back-how-it-works/
-Rate read from Rakuten: 2026-12-22
+Rate read from Rakuten: 2026-12-23
 Facts checked: 2026-12-04
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On December 22, 2026, Rakuten's page for Budget showed 5% cash back (5 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the highest of our 24 daily readings since Nov 29). BeFrugal's page for Budget showed no cash back the same morning.
+On December 23, 2026, Rakuten's page for Budget showed 5% cash back (5 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the highest of our 25 daily readings since Nov 29). BeFrugal's page for Budget showed no cash back the same morning.
 
 On December 4, 2026, Rakuten's Budget Rent-A-Car page showed 5% cash back, marked "was 2.5%", after five straight morning readings of 2.5%. The only exclusion it lists is gift cards, and the page says cash back is added within six weeks after the rental is completed, not when you book.
 
@@ -114,12 +114,12 @@ The full test is on [what counts as a qualifying purchase](/rakuten-bonus-qualif
 
 ## Does a first order at Budget count toward Rakuten's $50 bonus?
 
-**Not confirmed for a trip, so place another order first.** Rakuten's help page gives 45 to 120 days after the booking for travel to be confirmed, and its terms do not say whether one confirmed more than 90 days after joining still counts toward the $50. Rakuten showed 5% at Budget on December 22, 2026. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
+**Not confirmed for a trip, so place another order first.** Rakuten's help page gives 45 to 120 days after the booking for travel to be confirmed, and its terms do not say whether one confirmed more than 90 days after joining still counts toward the $50. Rakuten showed 5% at Budget on December 23, 2026. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
 
 ## Quick answers
 
 **What is Rakuten's Budget rate today?**
-The rate read on December 22, 2026: 5%. It read 2.5% every morning from November 29 to December 3, and 5% on December 4, 2026, marked "was 2.5%".
+The rate read on December 23, 2026: 5%. It read 2.5% every morning from November 29 to December 3, and 5% on December 4, 2026, marked "was 2.5%".
 
 **What does not earn cash back at Budget?**
 Rakuten's page lists gift cards, bought or redeemed, and says a coupon code not listed on Rakuten may void the cash back.

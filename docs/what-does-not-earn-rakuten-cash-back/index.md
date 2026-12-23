@@ -6,7 +6,7 @@ Publisher: Worth the Fee (independent; some pages end with a disclosed referral 
 
 On December 2 and 3, 2026, this site read the exclusions on 75 stores' Rakuten pages: 54 exclude gift cards, 55 say a coupon code from outside Rakuten voids or may void the cash back (23 say it does, 32 say it may), 21 exclude orders treated as for resale, and 9 exclude orders placed in the store's own app. The rest of the rules differ store by store, which is why the store page on Rakuten is worth reading on the day you buy.
 
-This page is information, not financial advice. When checked on December 22, 2026, Rakuten's referral offer was a $50 bonus after you join and spend $50 on qualifying purchases within 90 days. The terms on Rakuten's refer-a-friend page, read December 22, 2026, give 11:59 PM Pacific on December 31, 2026 as the last moment to join.
+This page is information, not financial advice. When checked on December 23, 2026, Rakuten's referral offer was a $50 bonus after you join and spend $50 on qualifying purchases within 90 days. The terms on Rakuten's refer-a-friend page, read December 23, 2026, give 11:59 PM Pacific on December 31, 2026 as the last moment to join.
 
 | Rule on the store's Rakuten page | Stores of 75 |
 |---|---|

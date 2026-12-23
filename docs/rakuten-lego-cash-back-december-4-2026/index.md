@@ -6,7 +6,7 @@ Publisher: Worth the Fee (independent; some pages end with a disclosed referral 
 
 On December 4, 2026, Rakuten's LEGO page showed up to 20% cash back, marked "was 2.5%": 20% on regular LEGO items and 3% on items LEGO lists as exclusives and hard to find. December 4 is LEGO's day in Rakuten's Holiday Big Deal Reveal, Part 2, and this site's 5 AM Pacific reading is the highest LEGO rate it has recorded.
 
-Headline rates in the reading of December 22, 2026: LEGO up to 2.5% (up to 20% on December 4). The rest of this page is as checked on December 4, 2026.
+Headline rates in the reading of December 23, 2026: LEGO up to 2.5% (up to 20% on December 4). The rest of this page is as checked on December 4, 2026.
 
 This page is information, not financial advice. Rates on Rakuten change daily, so check LEGO's page on Rakuten at the moment you buy. For today's rate at every store this site reads, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/), and for whether any store has a raised rate today, see [is Rakuten having a sale today](/is-rakuten-having-a-sale-today/).
 
@@ -51,7 +51,7 @@ The two earlier stores of the same week show what the morning after a reveal day
 | Under Armour, Dec 3 | 20% | 10% | 10% |
 | LEGO, Dec 4 | Up to 20% | Up to 2.5% | Up to 20% |
 
-Neiman Marcus went straight back to 2%. Under Armour fell to 10%, which was still above its 2% "was" label. LEGO went the way of Neiman Marcus: up to 2.5% on the morning of December 5. In the newest reading, December 22, 2026, it showed up to 2.5%; what moved since the day before is on [Rakuten rate changes today](/rakuten-cash-back-rate-changes-today/). Rakuten's LEGO page did not say what time the 20% would end.
+Neiman Marcus went straight back to 2%. Under Armour fell to 10%, which was still above its 2% "was" label. LEGO went the way of Neiman Marcus: up to 2.5% on the morning of December 5. In the newest reading, December 23, 2026, it showed up to 2.5%; what moved since the day before is on [Rakuten rate changes today](/rakuten-cash-back-rate-changes-today/). Rakuten's LEGO page did not say what time the 20% would end.
 
 ## What 20% comes to on a LEGO order
 

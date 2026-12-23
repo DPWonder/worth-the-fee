@@ -6,7 +6,7 @@ Publisher: Worth the Fee (independent; some pages end with a disclosed referral 
 
 On the morning of December 7, 2026, Rakuten paid 10% cash back at Dyson and 10% at iRobot, the maker of the Roomba. Both pages showed the rate as raised: Dyson "was 1%" and iRobot "was 2%". SharkNinja read 2%. On a vacuum that costs $500 after discounts, 10% is $50 back, and 2% is $10.
 
-Headline rates in the reading of December 22, 2026: Dyson 1% (10% on December 7), iRobot 2% (10% on December 7). The rest of this page is as checked on December 7, 2026.
+Headline rates in the reading of December 23, 2026: Dyson 1% (10% on December 7), iRobot 2% (10% on December 7). The rest of this page is as checked on December 7, 2026.
 
 This page is information, not financial advice. The button on this page is this site's own refer-a-friend link for Rakuten. If you join through it and qualify, the person who runs this site also gets a bonus from Rakuten. Rates change, often overnight, so the store's Rakuten page on the day you buy is the one that counts.
 
@@ -32,7 +32,7 @@ Dyson's rate has moved six times in twelve days. A 10% reading one morning is no
 
 ## What that is in dollars
 
-In the newest reading, December 22, 2026, Rakuten showed 1% at Dyson, 2% at iRobot and 2% at SharkNinja. Cash back is paid on the price after discounts, before tax and shipping. The prices below are examples, not quotes.
+In the newest reading, December 23, 2026, Rakuten showed 1% at Dyson, 2% at iRobot and 2% at SharkNinja. Cash back is paid on the price after discounts, before tax and shipping. The prices below are examples, not quotes.
 
 | Price paid | At 10% (Dyson and iRobot on December 7) | At 2% (SharkNinja on December 7) |
 |---|---|---|

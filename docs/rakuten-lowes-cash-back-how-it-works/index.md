@@ -1,11 +1,11 @@
 # Rakuten Lowe's cash back: does it work, and what is excluded?
 
 Source: https://itsworththefee.com/rakuten-lowes-cash-back-how-it-works/
-Rate read from Rakuten: 2026-12-22
+Rate read from Rakuten: 2026-12-23
 Facts checked: 2026-12-14
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On December 22, 2026, Rakuten's page for Lowe's showed 1% cash back (1 Membership Rewards point per dollar if your Rakuten account is set to Amex points; the lowest of our 29 daily readings since Nov 24). BeFrugal's page for Lowe's showed up to 7% cash back the same morning.
+On December 23, 2026, Rakuten's page for Lowe's showed 1% cash back (1 Membership Rewards point per dollar if your Rakuten account is set to Amex points; the lowest of our 30 daily readings since Nov 24). BeFrugal's page for Lowe's showed up to 2% cash back the same morning.
 
 Yes. On Monday, December 14, 2026, Rakuten's Lowe's page showed 1% cash back, the same as on every morning since December 2, after up to 8% on Cyber Monday and up to 6% on December 1. On November 21, 2026, it showed up to 2%, raised from a usual 1%. Appliances earn 1%, and lumber, decking, installation orders and gift cards earn nothing.
 
@@ -84,7 +84,7 @@ Online purchases typically take 3 to 14 weeks to be confirmed, then are paid on 
 
 ## Does a first order at Lowe's count toward Rakuten's $50 bonus?
 
-**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed 1% at Lowe's on December 22, 2026: a $100 order earns $1.00 in cash back and more than covers the $50 to spend. At Lowe's, lumber, decking, installation orders and gift cards earn nothing. The part of an order paid with a gift card earns nothing at Lowe's, by Rakuten's help page read December 22, 2026. What earns nothing does not count toward the bonus. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
+**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed 1% at Lowe's on December 23, 2026: a $100 order earns $1.00 in cash back and more than covers the $50 to spend. At Lowe's, lumber, decking, installation orders and gift cards earn nothing. The part of an order paid with a gift card earns nothing at Lowe's, by Rakuten's help page read December 22, 2026. What earns nothing does not count toward the bonus. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
 
 ## Quick answers
 

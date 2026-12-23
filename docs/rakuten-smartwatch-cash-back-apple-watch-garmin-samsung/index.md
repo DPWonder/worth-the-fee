@@ -6,7 +6,7 @@ Publisher: Worth the Fee (independent; some pages end with a disclosed referral 
 
 Not if it is a new Apple Watch. On Monday, December 7, 2026, Apple's page on Rakuten paid 2%, but this site's earlier readings of its terms found that only accessories, Apple Refurbished products, AppleCare+ and Beats earn, and Best Buy's Rakuten terms exclude "Apple Watch" by name. Garmin paid 2%, except on its Fenix, epix, MARQ, Descent, Enduro and Tactix watches and on any product in its first 60 days. Samsung paid "up to 2%", down from "up to 6%" on every morning from December 1 to December 6.
 
-Headline rates in the reading of December 22, 2026: Apple 2%, Garmin 2%. The rest of this page is as checked on December 7, 2026.
+Headline rates in the reading of December 23, 2026: Apple 2%, Garmin 2%. The rest of this page is as checked on December 7, 2026.
 
 This page is information, not financial advice. Rates and terms change, so the store's Rakuten page on the day you buy is the one that counts. Today's readings for every tracked store are on [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 

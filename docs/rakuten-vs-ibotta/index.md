@@ -4,11 +4,11 @@ Source: https://itsworththefee.com/rakuten-vs-ibotta/
 Facts checked: 2026-12-02
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-As read on December 2, 2026, Rakuten pays a percentage of an order you start from its site (at Macy's 4% when read on December 22, 2026), sent four times a year once you have $5, while Ibotta pays fixed amounts on specific items you add to a list, proven with a receipt or a linked store loyalty account and withdrawn on request once you have $20. You can hold both accounts; they compete only on online orders, where one tracked click gets the credit.
+As read on December 2, 2026, Rakuten pays a percentage of an order you start from its site (at Macy's 7% when read on December 23, 2026), sent four times a year once you have $5, while Ibotta pays fixed amounts on specific items you add to a list, proven with a receipt or a linked store loyalty account and withdrawn on request once you have $20. You can hold both accounts; they compete only on online orders, where one tracked click gets the credit.
 
 This page is information, not financial advice. Every figure below was read on each company's own pages on December 2, 2026; Rakuten rates are this site's own readings of Rakuten's store pages that day. For this morning's rates see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
-New to Rakuten: when checked on December 22, 2026, Rakuten's referral offer was a $50 bonus after you join and spend $50 on qualifying purchases within 90 days. The terms on Rakuten's refer-a-friend page, read December 22, 2026, give 11:59 PM Pacific on December 31, 2026 as the last moment to join.
+New to Rakuten: when checked on December 23, 2026, Rakuten's referral offer was a $50 bonus after you join and spend $50 on qualifying purchases within 90 days. The terms on Rakuten's refer-a-friend page, read December 23, 2026, give 11:59 PM Pacific on December 31, 2026 as the last moment to join.
 
 ## Side by side
 

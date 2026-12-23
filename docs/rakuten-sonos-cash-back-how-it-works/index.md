@@ -1,11 +1,11 @@
 # Rakuten Sonos cash back: does it work, and what is excluded?
 
 Source: https://itsworththefee.com/rakuten-sonos-cash-back-how-it-works/
-Rate read from Rakuten: 2026-12-22
+Rate read from Rakuten: 2026-12-23
 Facts checked: 2026-12-14
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On December 22, 2026, Rakuten's page for Sonos showed 2% cash back (2 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the lowest of our 29 daily readings since Nov 24). BeFrugal's page for Sonos showed no cash back the same morning.
+On December 23, 2026, Rakuten's page for Sonos showed 2% cash back (2 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the lowest of our 30 daily readings since Nov 24). BeFrugal's page for Sonos showed no cash back the same morning.
 
 Yes, Rakuten pays cash back at Sonos. On Monday, December 14, 2026, Rakuten's Sonos page showed 2% cash back, the same as every morning since December 5, after 6% on December 2 and 4% on December 3 and 4. Gift cards, dealer orders and orders deemed for reselling earn nothing, and a coupon code not listed on Rakuten voids the cash back.
 
@@ -89,7 +89,7 @@ The posting line says cash back is added to the Rakuten account "within one week
 
 ## Does a first order at Sonos count toward Rakuten's $50 bonus?
 
-**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed 2% at Sonos on December 22, 2026: a $100 order earns $2.00 in cash back and more than covers the $50 to spend. Rakuten's terms for Sonos, read December 2, 2026: gift cards, dealer orders and orders treated as for resale earn nothing. What earns nothing does not count toward the bonus. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
+**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed 2% at Sonos on December 23, 2026: a $100 order earns $2.00 in cash back and more than covers the $50 to spend. Rakuten's terms for Sonos, read December 2, 2026: gift cards, dealer orders and orders treated as for resale earn nothing. What earns nothing does not count toward the bonus. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
 
 ## Quick answers
 

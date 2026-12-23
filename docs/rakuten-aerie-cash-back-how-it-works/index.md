@@ -95,12 +95,12 @@ New to Rakuten? See [is Rakuten free](/is-rakuten-free/), [how to sign up](/how-
 
 ## Does a first order at Aerie count toward Rakuten's $50 bonus?
 
-**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed 2% at Aerie on December 22, 2026: a $100 order earns $2.00 in cash back and more than covers the $50 to spend. What earns nothing does not count toward the bonus. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
+**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed 2% at Aerie on December 23, 2026: a $100 order earns $2.00 in cash back and more than covers the $50 to spend. What earns nothing does not count toward the bonus. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
 
 ## Quick answers
 
 **What is Rakuten's cash back at Aerie today?**
-On December 22, 2026, Rakuten's Aerie page showed 2% cash back. On every morning from December 2 to December 22, 2026 it was 2%. Gift cards and the part of an order paid with rewards earn nothing.
+On December 23, 2026, Rakuten's Aerie page showed 2% cash back. On every morning from December 2 to December 22, 2026 it was 2%. Gift cards and the part of an order paid with rewards earn nothing.
 
 **What was Rakuten's Aerie cash back on Cyber Monday 2026?**
 Not confirmed. This site began reading Aerie on December 2, 2026, so it has no reading for November 30. That day Hollister, Gap and Old Navy read 15% and Victoria's Secret 2%.

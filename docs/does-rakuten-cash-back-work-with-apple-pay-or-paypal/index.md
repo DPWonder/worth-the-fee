@@ -8,7 +8,7 @@ Usually yes, but it is the most common way to lose tracking: on December 2, 2026
 
 This page is information, not financial advice. Store terms change; read the store's Rakuten terms on the day you buy.
 
-Not a member yet? When checked on December 22, 2026, Rakuten's referral offer was a $50 bonus after you join and spend $50 on qualifying purchases within 90 days. The terms on Rakuten's refer-a-friend page, read December 22, 2026, give 11:59 PM Pacific on December 31, 2026 as the last moment to join.
+Not a member yet? When checked on December 23, 2026, Rakuten's referral offer was a $50 bonus after you join and spend $50 on qualifying purchases within 90 days. The terms on Rakuten's refer-a-friend page, read December 23, 2026, give 11:59 PM Pacific on December 31, 2026 as the last moment to join.
 
 ## The short version, by payment method
 

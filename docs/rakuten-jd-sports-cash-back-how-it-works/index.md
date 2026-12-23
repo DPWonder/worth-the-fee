@@ -1,15 +1,16 @@
-# Rakuten JD Sports cash back today: 23%
+# Rakuten JD Sports cash back today: 8%
 
 Source: https://itsworththefee.com/rakuten-jd-sports-cash-back-how-it-works/
-Rates read: 2026-12-22
+Rates read: 2026-12-23
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On December 22, 2026, Rakuten's page for JD Sports showed 23% cash back. Rakuten's terms on that page, read December 3, 2026, say Jordan, Dunk, new releases, gift cards and app orders earn nothing. That is the highest of our 24 daily readings since Nov 29; the lowest was 3%, last seen Dec 21. BeFrugal's page for JD Sports showed 10% cash back the same morning.
+On December 23, 2026, Rakuten's page for JD Sports showed 8% cash back. Rakuten's terms on that page, read December 3, 2026, say Jordan, Dunk, new releases, gift cards and app orders earn nothing. In our 25 daily readings since Nov 29 it has ranged from 3% to 23% (the high last seen Dec 22). BeFrugal's page for JD Sports showed 3% cash back the same morning.
 
 ## Every reading of JD Sports
 
 | Day read | Headline rate |
 |---|---|
+| 2026-12-23 | 8% |
 | 2026-12-22 | 23% |
 | 2026-12-21 | 3% |
 | 2026-12-20 | 3% |
@@ -46,18 +47,18 @@ Read 2026-12-03.
 
 ## Does a first order at JD Sports count toward Rakuten's $50 bonus?
 
-**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed 23% at JD Sports on December 22, 2026: a $100 order earns $23.00 in cash back and more than covers the $50 to spend. Rakuten's terms for JD Sports, read December 3, 2026: Jordan, Dunk, new releases, gift cards and app orders earn nothing. Gift cards, Status Exclusive Access purchases and the part paid with Status points earn nothing. What earns nothing does not count toward the bonus. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
+**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed 8% at JD Sports on December 23, 2026: a $100 order earns $8.00 in cash back and more than covers the $50 to spend. Rakuten's terms for JD Sports, read December 3, 2026: Jordan, Dunk, new releases, gift cards and app orders earn nothing. Gift cards, Status Exclusive Access purchases and the part paid with Status points earn nothing. What earns nothing does not count toward the bonus. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
 
 ## Quick answers
 
 **What is the Rakuten cash back rate at JD Sports today?**
-On December 22, 2026, Rakuten's page for JD Sports showed 23% cash back. Rakuten's terms on that page, read December 3, 2026, say Jordan, Dunk, new releases, gift cards and app orders earn nothing. That is the highest of our 24 daily readings since Nov 29; the lowest was 3%, last seen Dec 21. BeFrugal's page for JD Sports showed 10% cash back the same morning.
+On December 23, 2026, Rakuten's page for JD Sports showed 8% cash back. Rakuten's terms on that page, read December 3, 2026, say Jordan, Dunk, new releases, gift cards and app orders earn nothing. In our 25 daily readings since Nov 29 it has ranged from 3% to 23% (the high last seen Dec 22). BeFrugal's page for JD Sports showed 3% cash back the same morning.
 
 **What is the highest Rakuten rate JD Sports has shown?**
-The highest of our 24 daily readings since November 29, 2026 is 23% cash back, last seen December 22, 2026. The lowest is 3% cash back, last seen December 21, 2026.
+The highest of our 25 daily readings since November 29, 2026 is 23% cash back, last seen December 22, 2026. The lowest is 3% cash back, last seen December 21, 2026.
 
 **How often does the Rakuten rate at JD Sports change?**
-In 24 daily readings since November 29, 2026, the headline changed 10 times. It has shown 23% cash back since December 22, 2026.
+In 25 daily readings since November 29, 2026, the headline changed 11 times. It has shown 8% cash back since December 23, 2026.
 
 **What is excluded from Rakuten cash back at JD Sports?**
 As read on December 3, 2026 from the terms on Rakuten's page for JD Sports: Jordan products, Dunk, select new releases and ReJD products earn nothing. Gift cards, Status Exclusive Access purchases and the part paid with Status points earn nothing. Orders in the JD Sports app earn nothing; only the JD Sports US site counts. A coupon code not listed on Rakuten voids the cash back.

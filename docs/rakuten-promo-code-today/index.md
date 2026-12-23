@@ -66,7 +66,7 @@ Rakuten's terms say "Each person is limited to one Account." An existing member 
 ## Quick answers
 
 **Is there a Rakuten promo code for new members today?**
-No. Rakuten's own pages, last read for a code on December 23, 2026, showed none, and none is needed. Rakuten's refer-a-friend page, read December 22, 2026, states $50 after $50 of purchases for a new member who joins through a member's link. A store page showed a $10 welcome bonus, and the home page an extra 10%, up to $50; a $20 text was last seen on December 10.
+No. Rakuten's own pages, last read for a code on December 23, 2026, showed none, and none is needed. Rakuten's refer-a-friend page, read December 23, 2026, states $50 after $50 of purchases for a new member who joins through a member's link. A store page showed a $10 welcome bonus, and the home page an extra 10%, up to $50; a $20 text was last seen on December 10.
 
 **Can existing Rakuten members get a sign-up bonus?**
 No. Rakuten's bonus terms say only new members are eligible, and each person is limited to one account.

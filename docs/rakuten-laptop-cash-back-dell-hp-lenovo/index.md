@@ -1,32 +1,32 @@
 # Does Rakuten give cash back on a laptop from Dell, HP or Lenovo?
 
 Source: https://itsworththefee.com/rakuten-laptop-cash-back-dell-hp-lenovo/
-Facts checked: 2026-12-22
+Facts checked: 2026-12-23
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-Yes, all three are listed. On December 22, 2026, Rakuten's morning headlines were Dell 2%, Lenovo 2% and HP up to 3%; HP's home desktops and laptops have a line of their own on its list, 1%. Lenovo is the one that moves: 15% on November 30 and 10% on December 14, 2026, and back at 2% within two days each time. Outlet stores, business stores, warranties and orders using an outside coupon code are mostly excluded.
+Yes, all three are listed. On December 23, 2026, Rakuten's morning headlines were Dell 2%, Lenovo 2% and HP up to 3%; HP's home desktops and laptops have a line of their own on its list, 1%. Lenovo is the one that moves: 15% on November 30 and 10% on December 14, 2026, and back at 2% within two days each time. Outlet stores, business stores, warranties and orders using an outside coupon code are mostly excluded.
 
 This page is information, not financial advice. Rates change daily, so check each store's page on Rakuten on the day you buy.
 
 ## Where a $700 laptop earns the most this morning
 
-| At the rates of December 22 | A new Rakuten member gets | A new BeFrugal member gets |
+| At the rates of December 23 | A new Rakuten member gets | A new BeFrugal member gets |
 |---|---|---|
-| Acer's own store | $71 (at 3%) | $73 (at 9%) |
-| Lenovo.com | $64 (at 2%) | $73 (at 9%) |
-| Staples, tech | $64 (at 2%) | $73 (at 9%) |
+| Acer's own store | $71 (at 3%) | $26.80 (at 2.4%) |
 | Asus's own store | $64 (at 2%) | not known |
 | Dell.com | $64 (at 2%) | not known |
-| Samsung.com, a Samsung laptop | $64 (at 2%) | $59 (at 7%) |
-| HP.com, a home laptop | $57 (at 1%) | $28.62 (at 2.66%) |
-| Newegg | $57 (at 1%) | $52 (at 6%) |
-| Walmart | $0 (no cash back) | depends on the item (up to 18%) |
-| Best Buy, a select ASUS Snapdragon laptop* | $102.50 (at 7.5%) | $115 (at 15%) |
+| Lenovo.com | $64 (at 2%) | $38 (at 4%) |
+| Samsung.com, a Samsung laptop | $64 (at 2%) | $24 (at 2%) |
+| Staples, tech | $64 (at 2%) | $26.80 (at 2.4%) |
+| HP.com, a home laptop | $57 (at 1%) | $7 (at 1%) |
+| Newegg | $57 (at 1%) | $7 (at 1%) |
+| Walmart | $0 (no cash back) | depends on the item (up to 12%) |
+| Best Buy, a select ASUS Snapdragon laptop* | $120 (at 10%) | $150 (at 20%) |
 | Best Buy, a select Lenovo laptop* | $85 (at 5%) | $0 (no cash back) |
 | Best Buy, a Dell or Alienware gaming laptop* | $64 (at 2%) | $0 (no cash back) |
-| Best Buy, an Acer laptop* | $64 (at 2%) | $0 (no cash back) |
 | Best Buy, an LG laptop* | $64 (at 2%) | $24 (at 2%) |
 | Best Buy, a Dell laptop* | $57 (at 1%) | $24 (at 2%) |
+| Best Buy, an Acer laptop* | $57 (at 1%) | $0 (no cash back) |
 
 The $700 is an example. "A new member gets" is the cash back on that price plus the sign-up bonus of somebody who joins through a member's link: $50 on Rakuten, where one order of $50 or more that earns cash back is enough, and $10 on BeFrugal once $10 of cash back is earned. Already a member? Take the bonus off. An order earns on one site only, the one you opened the store from. BeFrugal's figure is its headline for the store or, at Best Buy and HP, its line for the item, and its list of what earns nothing was read for Best Buy only.
 
@@ -34,15 +34,15 @@ The $700 is an example. "A new member gets" is the cash back on that price plus 
 
 ## How far each store's Rakuten rate has moved
 
-| Store | December 22 | Lowest read | Highest read | Mornings at the highest | Last seen there |
+| Store | December 23 | Lowest read | Highest read | Mornings at the highest | Last seen there |
 |---|---|---|---|---|---|
-| Dell | 2% | 2% | 2% | 15 of 15 | December 22 |
-| HP | up to 3% | 3% | 3% | 29 of 29 | December 22 |
-| Lenovo | 2% | 2% | 15% | 1 of 29 | November 30 |
-| Acer | 3% | 3% | 3% | 24 of 24 | December 22 |
-| Asus | 2% | 2% | 2% | 20 of 20 | December 22 |
-| Best Buy | up to 9% | 6% | 9% | 7 of 29 | December 22 |
-| Newegg | 1% | 1% | 1% | 29 of 29 | December 22 |
+| Dell | 2% | 2% | 2% | 16 of 16 | December 23 |
+| HP | up to 3% | 3% | 3% | 30 of 30 | December 23 |
+| Lenovo | 2% | 2% | 15% | 1 of 30 | November 30 |
+| Acer | 3% | 3% | 3% | 25 of 25 | December 23 |
+| Asus | 2% | 2% | 2% | 21 of 21 | December 23 |
+| Best Buy | up to 10% | 6% | 10% | 1 of 30 | December 23 |
+| Newegg | 1% | 1% | 1% | 30 of 30 | December 23 |
 
 ## HP's headline is not the laptop rate
 
@@ -108,14 +108,14 @@ A coupon or outlet price that beats the regular price by more than 2% is the lar
 
 Buying a TV too? [What a TV earns this morning at LG, Sony, Samsung, Best Buy and Sam's Club](/rakuten-cash-back-on-tvs-best-buy-lg-samsung/).
 
-A vacuum, read December 22, 2026: [Dyson 1%, iRobot 2%, Shark 2% on Rakuten](/rakuten-vacuum-cash-back-dyson-irobot-shark/).
+A vacuum, read December 23, 2026: [Dyson 1%, iRobot 2%, Shark 2% on Rakuten](/rakuten-vacuum-cash-back-dyson-irobot-shark/).
 
-A mattress, read December 22, 2026: [Nectar 5%, Sleep Number 2%, Casper 2% on Rakuten](/rakuten-mattress-cash-back-nectar-casper-sleep-number/).
+A mattress, read December 23, 2026: [Nectar 5%, Sleep Number 2%, Casper 2% on Rakuten](/rakuten-mattress-cash-back-nectar-casper-sleep-number/).
 
 ## Quick answers
 
 **Which of the three paid the most on a laptop?**
-On December 22, 2026: Dell 2%, Lenovo 2% and HP 1% on home laptops. Rates change daily.
+On December 23, 2026: Dell 2%, Lenovo 2% and HP 1% on home laptops. Rates change daily.
 
 **Does Dell Outlet earn Rakuten cash back?**
 Not on November 21, 2026. Its listing showed no cash back that day.
@@ -131,4 +131,4 @@ Not at Dell or Lenovo. Both exclude warranties; HP's terms do not mention them.
 - [Rakuten: Lenovo store page](https://www.rakuten.com/lenovo.com)
 - [Rakuten: Terms and conditions](https://www.rakuten.com/help/article/terms-conditions)
 
-Rate read from Rakuten on 2026-12-22: 2%. Stores at their highest rate today: https://itsworththefee.com/rakuten-stores-at-highest-rate-today/
+Rate read from Rakuten on 2026-12-23: 2%. Stores at their highest rate today: https://itsworththefee.com/rakuten-stores-at-highest-rate-today/

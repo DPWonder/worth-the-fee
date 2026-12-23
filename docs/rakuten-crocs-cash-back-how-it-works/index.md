@@ -1,11 +1,11 @@
 # Rakuten Crocs cash back: does it work, and what is excluded?
 
 Source: https://itsworththefee.com/rakuten-crocs-cash-back-how-it-works/
-Rate read from Rakuten: 2026-12-22
+Rate read from Rakuten: 2026-12-23
 Facts checked: 2026-12-20
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On December 22, 2026, Rakuten's page for Crocs showed 3% cash back (3 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the lowest of our 29 daily readings since Nov 24). BeFrugal's page for Crocs showed 7% cash back the same morning.
+On December 23, 2026, Rakuten's page for Crocs showed 3% cash back (3 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the lowest of our 30 daily readings since Nov 24). BeFrugal's page for Crocs showed 1.2% cash back the same morning.
 
 Yes. On Sunday, December 20, 2026, Rakuten's Crocs page showed 3% cash back, down from 22% on December 19. On Saturday, December 19, 2026, Rakuten's Crocs page showed 22% cash back, up from 3% on December 18. On Tuesday, December 15, 2026, Rakuten's Crocs page showed 3% cash back, down from 10% on December 14. On Monday, December 14, it showed 10% cash back, up from 3% on December 8 to 13, after 10% on December 7. On November 25, 2026, it showed 9%, marked "was 3%". The offer covers the crocs.com US site only, and orders judged to be for reselling, along with anything paid for by redeeming a gift card, earn nothing.
 
@@ -89,7 +89,7 @@ The posting line says cash back is added to the Rakuten account "today". Rakuten
 
 ## Does a first order at Crocs count toward Rakuten's $50 bonus?
 
-**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed 3% at Crocs on December 22, 2026: a $100 order earns $3.00 in cash back and more than covers the $50 to spend. At Crocs, orders for resale, orders outside the US site and anything paid for with a gift card earn nothing. What earns nothing does not count toward the bonus. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
+**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed 3% at Crocs on December 23, 2026: a $100 order earns $3.00 in cash back and more than covers the $50 to spend. At Crocs, orders for resale, orders outside the US site and anything paid for with a gift card earn nothing. What earns nothing does not count toward the bonus. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
 
 ## Quick answers
 

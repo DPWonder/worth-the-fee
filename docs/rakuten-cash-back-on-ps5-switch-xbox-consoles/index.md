@@ -6,7 +6,7 @@ Publisher: Worth the Fee (independent; some pages end with a disclosed referral 
 
 No. On the morning of Monday, December 14, 2026, none of the five big console stores on Rakuten paid cash back on a new game console. Best Buy (up to 7.5%), Target (1%) and PlayStation Direct (10% that morning, up from 1%) all name consoles in their exclusions, and GameStop and Walmart showed no cash back at all. A PS5, PS5 Pro, Nintendo Switch or Xbox bought through Rakuten earns $0 at any of them.
 
-Headline rates in the reading of December 22, 2026: Best Buy up to 9% (up to 7.5% on December 14), Target 1%, PlayStation Direct 1% (10% on December 14), GameStop none, Walmart none. The rest of this page is as checked on December 14, 2026.
+Headline rates in the reading of December 23, 2026: Best Buy up to 10% (up to 7.5% on December 14), Target 1%, PlayStation Direct 1% (10% on December 14), GameStop none, Walmart none. The rest of this page is as checked on December 14, 2026.
 
 This page is information, not financial advice. Rates and terms change, so the store's Rakuten page on the day you buy is the one that counts. Today's readings for every tracked store are on [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
@@ -48,7 +48,7 @@ A TV does earn: [what a TV earns on Rakuten at Best Buy, LG, Samsung, Sony and S
 
 Best Buy on three cash back sites, read every morning since December 3: [which cash back site pays the most at Best Buy](/which-cash-back-site-pays-the-most-at-best-buy/).
 
-A vacuum, read December 22, 2026: [Dyson 1%, iRobot 2%, Shark 2% on Rakuten](/rakuten-vacuum-cash-back-dyson-irobot-shark/).
+A vacuum, read December 23, 2026: [Dyson 1%, iRobot 2%, Shark 2% on Rakuten](/rakuten-vacuum-cash-back-dyson-irobot-shark/).
 
 More gifts, read December 7, 2026: [a Stanley cup, or YETI](/rakuten-stanley-cup-cash-back-vs-yeti/), [a KitchenAid mixer and kitchen gifts](/rakuten-kitchenaid-mixer-cash-back-kitchen-gifts/), [an Apple Watch, Garmin or Galaxy Watch](/rakuten-smartwatch-cash-back-apple-watch-garmin-samsung/).
 

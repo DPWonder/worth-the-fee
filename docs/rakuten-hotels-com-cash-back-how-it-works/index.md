@@ -1,11 +1,11 @@
 # Rakuten Hotels.com cash back: does it work, and what is excluded?
 
 Source: https://itsworththefee.com/rakuten-hotels-com-cash-back-how-it-works/
-Rate read from Rakuten: 2026-12-22
+Rate read from Rakuten: 2026-12-23
 Facts checked: 2026-12-15
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On December 22, 2026, Rakuten's page for Hotels.com showed up to 3% cash back (up to 3 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the lowest of our 28 daily readings since Nov 25). BeFrugal's page for Hotels.com showed up to 9% cash back the same morning.
+On December 23, 2026, Rakuten's page for Hotels.com showed up to 3% cash back (up to 3 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the lowest of our 29 daily readings since Nov 25). BeFrugal's page for Hotels.com showed up to 2.4% cash back the same morning.
 
 For December 26, 2026, Upgraded Points lists Hotels.com among 14 stores at 10% cash back on Rakuten; this site looked on December 22 and found no page of Rakuten's own about it.
 
@@ -15,7 +15,7 @@ This page is information, not financial advice. Rates change daily, so check the
 
 ## What earns the top Rakuten rate at Hotels.com?
 
-Rakuten's headline for Hotels.com, up to 3%, is one line of a longer list. Read December 22, 2026, its page for the store gave these rates:
+Rakuten's headline for Hotels.com, up to 3%, is one line of a longer list. Read December 23, 2026, its page for the store gave these rates:
 
 | Rate | On a $100 order | What earns it |
 |---|---|---|
@@ -81,7 +81,7 @@ The page says cash back is added to the Rakuten account within 3 months after tr
 
 ## Does a first order at Hotels.com count toward Rakuten's $50 bonus?
 
-**Not confirmed for a trip, so place another order first.** Rakuten's help page gives 45 to 120 days after the booking for travel to be confirmed, and its terms do not say whether one confirmed more than 90 days after joining still counts toward the $50. Rakuten showed up to 3% at Hotels.com on December 22, 2026. Its terms for Hotels.com, read December 23, 2026: using any coupon code, airfare, travel agent bookings and gift cards earn nothing. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
+**Not confirmed for a trip, so place another order first.** Rakuten's help page gives 45 to 120 days after the booking for travel to be confirmed, and its terms do not say whether one confirmed more than 90 days after joining still counts toward the $50. Rakuten showed up to 3% at Hotels.com on December 23, 2026. Its terms for Hotels.com, read December 23, 2026: using any coupon code, airfare, travel agent bookings and gift cards earn nothing. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
 
 ## Quick answers
 

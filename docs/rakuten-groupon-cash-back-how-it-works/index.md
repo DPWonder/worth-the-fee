@@ -1,15 +1,16 @@
-# Rakuten Groupon cash back today: 10%
+# Rakuten Groupon cash back today: 17%
 
 Source: https://itsworththefee.com/rakuten-groupon-cash-back-how-it-works/
-Rates read: 2026-12-22
+Rates read: 2026-12-23
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On December 22, 2026, Rakuten's page for Groupon showed 10% cash back. In our 24 daily readings since Nov 29 it has ranged from 2% to 15% (the high last seen Nov 30). BeFrugal's page for Groupon showed up to 12% cash back the same morning.
+On December 23, 2026, Rakuten's page for Groupon showed 17% cash back. That is the highest of our 25 daily readings since Nov 29; the lowest was 2%, last seen Dec 21. BeFrugal's page for Groupon showed up to 7% cash back the same morning.
 
 ## Every reading of Groupon
 
 | Day read | Headline rate |
 |---|---|
+| 2026-12-23 | 17% |
 | 2026-12-22 | 10% |
 | 2026-12-21 | 2% |
 | 2026-12-20 | 2% |
@@ -37,18 +38,18 @@ On December 22, 2026, Rakuten's page for Groupon showed 10% cash back. In our 24
 
 ## Does a first order at Groupon count toward Rakuten's $50 bonus?
 
-**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed 10% at Groupon on December 22, 2026: a $100 order earns $10.00 in cash back and more than covers the $50 to spend. What earns nothing does not count toward the bonus. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
+**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed 17% at Groupon on December 23, 2026: a $100 order earns $17.00 in cash back and more than covers the $50 to spend. What earns nothing does not count toward the bonus. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
 
 ## Quick answers
 
 **What is the Rakuten cash back rate at Groupon today?**
-On December 22, 2026, Rakuten's page for Groupon showed 10% cash back. In our 24 daily readings since Nov 29 it has ranged from 2% to 15% (the high last seen Nov 30). BeFrugal's page for Groupon showed up to 12% cash back the same morning.
+On December 23, 2026, Rakuten's page for Groupon showed 17% cash back. That is the highest of our 25 daily readings since Nov 29; the lowest was 2%, last seen Dec 21. BeFrugal's page for Groupon showed up to 7% cash back the same morning.
 
 **What is the highest Rakuten rate Groupon has shown?**
-The highest of our 24 daily readings since November 29, 2026 is 15% cash back, last seen November 30, 2026. The lowest is 2% cash back, last seen December 21, 2026.
+The highest of our 25 daily readings since November 29, 2026 is 17% cash back, last seen December 23, 2026. The lowest is 2% cash back, last seen December 21, 2026.
 
 **How often does the Rakuten rate at Groupon change?**
-In 24 daily readings since November 29, 2026, the headline changed 6 times. It has shown 10% cash back since December 22, 2026.
+In 25 daily readings since November 29, 2026, the headline changed 7 times. It has shown 17% cash back since December 23, 2026.
 
 ## Sources
 

@@ -4,11 +4,11 @@ Source: https://itsworththefee.com/can-you-use-fetch-and-rakuten-on-the-same-pur
 Facts checked: 2026-12-02
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-Yes, in most cases: as read on December 2, 2026, Rakuten pays on a purchase it tracks through a click or a linked card (at Macy's 4% when read on December 22, 2026), while Fetch pays points on the receipt you photograph afterward (at least 25 points for any physical receipt, per Fetch's help center), and neither company's pages bar using both. The one clash is online: an order started from Fetch Shop inside the Fetch app is a second click, and Rakuten says a later click from another rewards site turns its cash back off.
+Yes, in most cases: as read on December 2, 2026, Rakuten pays on a purchase it tracks through a click or a linked card (at Macy's 7% when read on December 23, 2026), while Fetch pays points on the receipt you photograph afterward (at least 25 points for any physical receipt, per Fetch's help center), and neither company's pages bar using both. The one clash is online: an order started from Fetch Shop inside the Fetch app is a second click, and Rakuten says a later click from another rewards site turns its cash back off.
 
-This page is information, not financial advice. The online rates below are this site's own readings of Rakuten's store pages on December 22, 2026; for every other store see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
+This page is information, not financial advice. The online rates below are this site's own readings of Rakuten's store pages on December 23, 2026; for every other store see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
-New to Rakuten: when checked on December 22, 2026, Rakuten's referral offer was a $50 bonus after you join and spend $50 on qualifying purchases within 90 days. The terms on Rakuten's refer-a-friend page, read December 22, 2026, give 11:59 PM Pacific on December 31, 2026 as the last moment to join. New to Fetch: when checked on December 1, 2026, Fetch's own referral guide said a new user who enters a member's code and snaps a first receipt typically gets 2,000 points, sometimes more during promotions; the code must go in before the first receipt, and the app shows the amount on the day you join.
+New to Rakuten: when checked on December 23, 2026, Rakuten's referral offer was a $50 bonus after you join and spend $50 on qualifying purchases within 90 days. The terms on Rakuten's refer-a-friend page, read December 23, 2026, give 11:59 PM Pacific on December 31, 2026 as the last moment to join. New to Fetch: when checked on December 1, 2026, Fetch's own referral guide said a new user who enters a member's code and snaps a first receipt typically gets 2,000 points, sometimes more during promotions; the code must go in before the first receipt, and the app shows the amount on the day you join.
 
 ## Why both can pay on one purchase
 
@@ -33,11 +33,11 @@ Rakuten's terms add that coupons not provided by Rakuten may send the credit els
 
 ## Worked examples
 
-Online, a $100 order started from Rakuten earns this at the rates read on December 22, 2026. The last column is a new member's first order, with the $50 joining bonus:
+Online, a $100 order started from Rakuten earns this at the rates read on December 23, 2026. The last column is a new member's first order, with the $50 joining bonus:
 
-| Where | Rate read December 22 | Cash back on $100 | With the $50 for a new member |
+| Where | Rate read December 23 | Cash back on $100 | With the $50 for a new member |
 |---|---|---|---|
-| Macy's | 4% | $4 | $54 |
+| Macy's | 7% | $7 | $57 |
 | Chewy | 2% | $2 | $52 |
 | Kohl's | 2% | $2 | $52 |
 | Nike | 2% | $2 | $52 |

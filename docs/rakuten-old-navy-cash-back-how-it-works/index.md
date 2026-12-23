@@ -1,11 +1,11 @@
 # Rakuten Old Navy cash back: does it work, and what is excluded?
 
 Source: https://itsworththefee.com/rakuten-old-navy-cash-back-how-it-works/
-Rate read from Rakuten: 2026-12-22
+Rate read from Rakuten: 2026-12-23
 Facts checked: 2026-12-14
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On December 22, 2026, Rakuten's page for Old Navy showed 2% cash back (2 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the lowest of our 29 daily readings since Nov 24). BeFrugal's page for Old Navy showed 9% cash back the same morning.
+On December 23, 2026, Rakuten's page for Old Navy showed 2% cash back (2 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the lowest of our 30 daily readings since Nov 24). BeFrugal's page for Old Navy showed 2.4% cash back the same morning.
 
 Yes. On Monday, December 14, 2026, Rakuten's Old Navy page showed 2% cash back, the same as on every morning since December 1, after 12% from November 26 to 29 and 15% on Cyber Monday. On November 22, 2026, it showed 2%, with no raised rate. Gift cards, e-gift cards, Joseph Altuzarra items and the part of an order paid for with reward points are excluded.
 
@@ -70,7 +70,7 @@ The page says cash back is added to the Rakuten account the next day, as pending
 
 ## Does a first order at Old Navy count toward Rakuten's $50 bonus?
 
-**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed 2% at Old Navy on December 22, 2026: a $100 order earns $2.00 in cash back and more than covers the $50 to spend. At Old Navy, gift cards, Joseph Altuzarra items and the part paid with reward points earn nothing. The part of an order paid with a gift card earns nothing at Old Navy, by Rakuten's help page read December 22, 2026. What earns nothing does not count toward the bonus. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
+**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed 2% at Old Navy on December 23, 2026: a $100 order earns $2.00 in cash back and more than covers the $50 to spend. At Old Navy, gift cards, Joseph Altuzarra items and the part paid with reward points earn nothing. The part of an order paid with a gift card earns nothing at Old Navy, by Rakuten's help page read December 22, 2026. What earns nothing does not count toward the bonus. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
 
 ## Quick answers
 

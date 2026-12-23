@@ -1,11 +1,11 @@
 # Rakuten StubHub cash back: does it work, and what is excluded?
 
 Source: https://itsworththefee.com/rakuten-stubhub-cash-back-how-it-works/
-Rate read from Rakuten: 2026-12-22
+Rate read from Rakuten: 2026-12-23
 Facts checked: 2026-12-22
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On December 22, 2026, Rakuten's page for StubHub showed 5% cash back (5 Membership Rewards points per dollar if your Rakuten account is set to Amex points; our 29 daily readings since Nov 24 range from 2% to 7%). BeFrugal's page for StubHub showed 9% cash back the same morning.
+On December 23, 2026, Rakuten's page for StubHub showed 5% cash back (5 Membership Rewards points per dollar if your Rakuten account is set to Amex points; our 30 daily readings since Nov 24 range from 2% to 7%). BeFrugal's page for StubHub showed 2.4% cash back the same morning.
 
 Yes. On Tuesday, December 22, 2026, Rakuten's StubHub page showed 5% cash back, up from 2% on December 21. On Saturday, December 19, 2026, Rakuten's StubHub page showed 2% cash back, down from 5% on December 18. On Tuesday, December 15, 2026, Rakuten's StubHub page showed 5% cash back, up from 2% on December 14. On Monday, December 14, it showed 2% cash back, the same since December 11, after 5% on December 8 to 10 and 2% on December 5 to 7. On November 25, 2026, it showed 7%, marked "was 2%". Buying or redeeming gift cards and orders completed by ticket brokers earn nothing, and the terms say a coupon code not listed on Rakuten will void cash back.
 
@@ -83,7 +83,7 @@ Card rewards are separate and come on top; see [stacking with card rewards](/rak
 
 ## Does a first order at StubHub count toward Rakuten's $50 bonus?
 
-**Not confirmed for an event more than a few weeks away, so place another order first.** StubHub's cash back comes only after the event, and Rakuten's terms do not say whether an order confirmed more than 90 days after joining still counts toward the $50. Rakuten showed 5% at StubHub on December 22, 2026. Its terms for StubHub, read December 2, 2026: gift cards and ticket broker orders earn nothing, and cash back is added after the event. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
+**Not confirmed for an event more than a few weeks away, so place another order first.** StubHub's cash back comes only after the event, and Rakuten's terms do not say whether an order confirmed more than 90 days after joining still counts toward the $50. Rakuten showed 5% at StubHub on December 23, 2026. Its terms for StubHub, read December 2, 2026: gift cards and ticket broker orders earn nothing, and cash back is added after the event. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
 
 ## Quick answers
 

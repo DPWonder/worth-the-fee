@@ -1,10 +1,10 @@
 # Will the Rakuten $50 sign-up bonus go down in January 2027? History since 2020
 
 Source: https://itsworththefee.com/rakuten-sign-up-bonus-history/
-Facts checked: 2026-12-22
+Facts checked: 2026-12-23
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-Rakuten has not said. Its terms name December 31, 2026 as the last day to join for the $50 and nothing after it. The $50 has outlived its last day five times in a row, at the end of every quarter since September 2025, and no referral bonus in this record, which goes back to May 2020, has been higher. Read on December 22, 2026, a new member who joins through a member's link gets $50 after $50 of qualifying purchases within 90 days, and has to join by 11:59 PM Pacific time on December 31, 2026. Rakuten's page says a new member gets the bonus that was available on the day of signing up.
+Rakuten has not said. Its terms name December 31, 2026 as the last day to join for the $50 and nothing after it. The $50 has outlived its last day five times in a row, at the end of every quarter since September 2025, and no referral bonus in this record, which goes back to May 2020, has been higher. Read on December 23, 2026, a new member who joins through a member's link gets $50 after $50 of qualifying purchases within 90 days, and has to join by 11:59 PM Pacific time on December 31, 2026. Rakuten's page says a new member gets the bonus that was available on the day of signing up.
 
 This page is information, not financial advice. The button on this page is this site's own Rakuten refer-a-friend link. If you join through it and qualify, the person who runs this site also gets a bonus from Rakuten.
 
@@ -16,7 +16,7 @@ Yes. $50 is the highest referral bonus for a new member in this record, which go
 
 | When | New member got | After spending | Who dated it |
 |---|---|---|---|
-| December 1, 2026 to December 22, 2026: read on 22 mornings | $50 | $50 | Rakuten's own page, read by this site |
+| December 1, 2026 to December 23, 2026: read on 23 mornings | $50 | $50 | Rakuten's own page, read by this site |
 | October 14, 2026: extended to December 31, 2026 | $50 | $50 | [Doctor of Credit](https://www.doctorofcredit.com/rakuten-50-5000-referral-bonus-highest-ever/) |
 | October 2, 2026: extended to December 31, 2026 | $50 | $50 | [Frequent Miler](https://frequentmiler.com/rakuten-best-ever-5k-membership-rewards-50-referral-bonus-for-both-sides/) |
 | September 26, 2026: last day September 30, 2026 | $50 | $50 | [Deep Arrival](https://deeparrival.com/news/rakuten-50-dollar-new-member-bonus-september-2026/) |
@@ -44,7 +44,7 @@ Yes. $50 is the highest referral bonus for a new member in this record, which go
 | July 23, 2020 | $30 | $30 | [Doctor of Credit](https://www.doctorofcredit.com/rakuten-ebates-refer-a-friend-you-both-get-a-30-3000-membership-rewards-bonus/) |
 | May 2, 2020: last day May 11, 2020 | $30 | $30 | [Doctor of Credit](https://www.doctorofcredit.com/rakuten-ebates-refer-a-friend-you-both-get-a-30-3000-membership-rewards-bonus/) |
 
-The top of the table is this site's own reading: Rakuten's refer-a-friend page has been read on 22 mornings since December 1, 2026, and it was $50 on every one of them. The older rows are the days other sites reported an offer, which is not always its first day. Between those spells the amount was lower. Doctor of Credit's 2020 post gives $10 as the new member's standard amount at that time, and Travel Binger wrote in July 2026 that earlier referral offers typically ranged from $30 to $40.
+The top of the table is this site's own reading: Rakuten's refer-a-friend page has been read on 23 mornings since December 1, 2026, and it was $50 on every one of them. The older rows are the days other sites reported an offer, which is not always its first day. Between those spells the amount was lower. Doctor of Credit's 2020 post gives $10 as the new member's standard amount at that time, and Travel Binger wrote in July 2026 that earlier referral offers typically ranged from $30 to $40.
 
 ## Is it worth waiting for a higher bonus?
 
@@ -69,10 +69,10 @@ An example: an online order placed on December 21, 2026 would be confirmed betwe
 
 | Offer | New member gets | What it asks | Extension needed |
 |---|---|---|---|
-| A member's link (Rakuten's referral page, read December 22, 2026) | $50 | $50 of purchases in 90 days | No |
-| Rakuten's own page, rakuten.com/50, read December 22, 2026 | $50 | 3 purchases of $25 or more in 30 days | Yes |
+| A member's link (Rakuten's referral page, read December 23, 2026) | $50 | $50 of purchases in 90 days | No |
+| Rakuten's own page, rakuten.com/50, read December 23, 2026 | $50 | 3 purchases of $25 or more in 30 days | Yes |
 | Rakuten's $100 offer, only where Rakuten shows it, read December 23, 2026 | $100 | 3 purchases of $35 or more in 45 days | Yes |
-| Joining from a Rakuten store page, no link (Best Buy's page, read December 22, 2026) | $10 | $25 of purchases in 90 days, by its terms read December 23, 2026 | No |
+| Joining from a Rakuten store page, no link (Best Buy's page, read December 23, 2026) | $10 | $25 of purchases in 90 days, by its terms read December 23, 2026 | No |
 
 One new member gets one of these. Rakuten's $100 terms and its welcome bonus terms both say they cannot be combined with the referral bonus; the full conditions are on [the $100 page](/is-there-a-100-rakuten-sign-up-bonus/). A $70 figure in some headlines is what a referring member was reported to earn per friend in late 2026. The new member's side was $50 in that report too: [who gets the $70](/rakuten-refer-a-friend-what-both-people-get/).
 

@@ -36,17 +36,17 @@ The third step is the one that is easy to miss. The link in the chat leads back 
 
 ## What the switch is worth today
 
-In its March 24 announcement OpenAI named seven stores that feed their products into ChatGPT, and Walmart, which has an app of its own there. These are the rates at those eight on the morning of December 22, 2026, for an order that starts at the cash back site. On $100, each percent is a dollar.
+In its March 24 announcement OpenAI named seven stores that feed their products into ChatGPT, and Walmart, which has an app of its own there. These are the rates at those eight on the morning of December 23, 2026, for an order that starts at the cash back site. On $100, each percent is a dollar.
 
 | Store | Rakuten | BeFrugal |
 |---|---|---|
-| Best Buy | Up to 9% | Up to 15% |
+| Best Buy | Up to 10% | Up to 20% |
 | Home Depot | None | Up to 10.1% |
-| Lowe's | 1% | Up to 7% |
+| Lowe's | 1% | Up to 2% |
 | Nordstrom | None | None |
 | Sephora | 2% | 5% |
 | Target | 1% | 0.1% |
-| Walmart | None | Up to 18% |
+| Walmart | None | Up to 12% |
 | Wayfair | None | None |
 
 "Up to" is the top rate, on some items only, and every rate leaves items out. On December 22, 2026, Best Buy's 9% at Rakuten was for HP printers only. Apple products and game consoles earn nothing there on either site (Rakuten's terms read December 2, 2026): [Best Buy by item](/which-cash-back-site-pays-the-most-at-best-buy/).

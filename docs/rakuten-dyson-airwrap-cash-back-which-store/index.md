@@ -6,7 +6,7 @@ Publisher: Worth the Fee (independent; some pages end with a disclosed referral 
 
 On the morning of December 5, 2026, Rakuten paid 6% at Dyson's own site, 2% at Ulta and 2% at Sephora. The day before, Dyson read 1%. On Cyber Monday (November 30), the same pages read 20% at Dyson, 15% at Ulta and 8% at Sephora. Ulta's Rakuten page lists Dyson among its beauty-tool brands, including the Airwrap.
 
-Headline rates in the reading of December 22, 2026: Dyson 1% (6% on December 5), Ulta 2%, Sephora 2%. The rest of this page is as checked on December 5, 2026.
+Headline rates in the reading of December 23, 2026: Dyson 1% (6% on December 5), Ulta up to 10% (2% on December 5), Sephora 2%. The rest of this page is as checked on December 5, 2026.
 
 This page is information, not financial advice. Rates change daily, so the rate on the store's Rakuten page when you start the trip is the one that counts. Today's readings for every tracked store are on [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
@@ -53,7 +53,7 @@ Dyson's own exclusions cover accessories and spare parts, so a replacement attac
 
 More on each store: [Rakuten at Dyson](/rakuten-dyson-cash-back-how-it-works/), [at Ulta](/rakuten-ulta-cash-back-how-it-works/), [at Sephora](/rakuten-sephora-cash-back-how-it-works/). Other gifts: [AirPods, iPad and Apple gifts](/rakuten-cash-back-on-airpods-ipad-apple-gifts/), [PS5, Switch and Xbox](/rakuten-cash-back-on-ps5-switch-xbox-consoles/), [Ray-Ban and Oakley Meta glasses](/rakuten-ray-ban-oakley-meta-glasses-cash-back/).
 
-A vacuum, read December 22, 2026: [Dyson 1%, iRobot 2%, Shark 2% on Rakuten](/rakuten-vacuum-cash-back-dyson-irobot-shark/).
+A vacuum, read December 23, 2026: [Dyson 1%, iRobot 2%, Shark 2% on Rakuten](/rakuten-vacuum-cash-back-dyson-irobot-shark/).
 
 ## Quick answers
 

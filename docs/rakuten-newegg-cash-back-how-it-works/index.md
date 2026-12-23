@@ -1,11 +1,11 @@
 # Rakuten Newegg cash back: does it work, and what is excluded?
 
 Source: https://itsworththefee.com/rakuten-newegg-cash-back-how-it-works/
-Rate read from Rakuten: 2026-12-22
+Rate read from Rakuten: 2026-12-23
 Facts checked: 2026-12-14
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On December 22, 2026, Rakuten's page for Newegg showed 1% cash back (1 Membership Rewards point per dollar if your Rakuten account is set to Amex points; the same on all 29 days we read it since Nov 24). BeFrugal's page for Newegg showed 6% cash back the same morning.
+On December 23, 2026, Rakuten's page for Newegg showed 1% cash back (1 Membership Rewards point per dollar if your Rakuten account is set to Amex points; the same on all 30 days we read it since Nov 24). BeFrugal's page for Newegg showed 1% cash back the same morning.
 
 Yes, Rakuten pays cash back at Newegg. On Monday, December 14, 2026, Rakuten's Newegg page showed 1% cash back, the same as on every morning since November 24, with no raised rate on November 25. Gift cards earn nothing, and orders using coupon codes that begin with any of seven named prefixes, such as EMC, earn nothing.
 
@@ -80,7 +80,7 @@ The posting line says cash back is added to the Rakuten account "in a few days".
 
 ## Does a first order at Newegg count toward Rakuten's $50 bonus?
 
-**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed 1% at Newegg on December 22, 2026: a $100 order earns $1.00 in cash back and more than covers the $50 to spend. At Newegg, gift cards and orders with certain coupon codes, such as those that begin with EMC, earn nothing. What earns nothing does not count toward the bonus. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
+**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed 1% at Newegg on December 23, 2026: a $100 order earns $1.00 in cash back and more than covers the $50 to spend. At Newegg, gift cards and orders with certain coupon codes, such as those that begin with EMC, earn nothing. What earns nothing does not count toward the bonus. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
 
 ## Quick answers
 

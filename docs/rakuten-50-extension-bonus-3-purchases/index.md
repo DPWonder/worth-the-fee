@@ -71,7 +71,7 @@ All three ways to get a Rakuten sign-up bonus are side by side on [the Rakuten s
 ## Quick answers
 
 **What is the rakuten.com/50 offer?**
-Read December 22, 2026: a $50 bonus for a new member who installs Rakuten's browser extension and makes 3 purchases of $25 or more.
+Read December 23, 2026: a $50 bonus for a new member who installs Rakuten's browser extension and makes 3 purchases of $25 or more.
 
 **How long do you have to make the 3 purchases?**
 The page says within your first 30 days; the bonus terms it links to say within 45 days of sign up. Which applies is not confirmed.

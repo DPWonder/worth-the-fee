@@ -1,11 +1,11 @@
 # Rakuten and GameStop: how the cash back works and what is excluded
 
 Source: https://itsworththefee.com/rakuten-gamestop-cash-back-how-it-works/
-Rate read from Rakuten: 2026-12-22
+Rate read from Rakuten: 2026-12-23
 Facts checked: 2026-12-14
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On December 22, 2026, Rakuten's page for GameStop showed no cash back (the same on all 25 days we read it since Nov 28). BeFrugal's page for GameStop showed 6% cash back the same morning.
+On December 23, 2026, Rakuten's page for GameStop showed no cash back (the same on all 26 days we read it since Nov 28). BeFrugal's page for GameStop showed 1% cash back the same morning.
 
 No. On Monday, December 14, 2026, Rakuten showed no cash back at GameStop, as on every morning since November 28. On November 27, 2026 (Black Friday), its GameStop page carried the label Coupons Only and no cash back rate, with no "was" label. Games, consoles, pre-owned items, collectibles and trade-ins earn nothing; the one related listing with a rate was GameStop gift cards from a separate seller, at 1%.
 
@@ -85,7 +85,7 @@ A rate that starts with "up to" is the top tier, not the rate for games. On Best
 
 ## Does a first order at GameStop count toward Rakuten's $50 bonus?
 
-**No, not while Rakuten shows no cash back there.** Only orders that earn cash back count toward the $50 a new member has to spend within 90 days of joining, and Rakuten showed none at GameStop on December 22, 2026. Other stores that paid on December 22, 2026: [Best Buy](/rakuten-best-buy-cash-back-how-it-works/) (up to 9%), [Newegg](/rakuten-newegg-cash-back-how-it-works/) (1%) and [Target](/rakuten-target-cash-back-how-it-works/) (1%). One order there is enough if what you pay for items that earn cash back comes to $50 or more. Some things earn nothing there: at Best Buy, game consoles and Apple products; at Target, groceries, electronics and toys. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
+**No, not while Rakuten shows no cash back there.** Only orders that earn cash back count toward the $50 a new member has to spend within 90 days of joining, and Rakuten showed none at GameStop on December 23, 2026. Other stores that paid on December 23, 2026: [Best Buy](/rakuten-best-buy-cash-back-how-it-works/) (up to 10%), [Newegg](/rakuten-newegg-cash-back-how-it-works/) (1%) and [Target](/rakuten-target-cash-back-how-it-works/) (1%). One order there is enough if what you pay for items that earn cash back comes to $50 or more. Some things earn nothing there: at Best Buy, game consoles and Apple products; at Target, groceries, electronics and toys. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
 
 ## Quick answers
 

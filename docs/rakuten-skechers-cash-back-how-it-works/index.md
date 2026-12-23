@@ -1,11 +1,11 @@
 # Rakuten Skechers cash back: does it work, and what is excluded?
 
 Source: https://itsworththefee.com/rakuten-skechers-cash-back-how-it-works/
-Rate read from Rakuten: 2026-12-22
+Rate read from Rakuten: 2026-12-23
 Facts checked: 2026-12-15
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On December 22, 2026, Rakuten's page for Skechers showed 3% cash back (3 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the lowest of our 29 daily readings since Nov 24). BeFrugal's page for Skechers showed 7% cash back the same morning.
+On December 23, 2026, Rakuten's page for Skechers showed 3% cash back (3 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the lowest of our 30 daily readings since Nov 24). BeFrugal's page for Skechers showed 2% cash back the same morning.
 
 Yes, Rakuten pays cash back at Skechers. On Tuesday, December 15, 2026, Rakuten's Skechers page showed 3% cash back, down from 15% on December 14. On Monday, December 14, it showed 15% cash back, after 3% on December 13 and 25% on December 12. On November 25, 2026, it showed 3%, with no raised rate. Orders greater than $500, orders with five or more of the same item, gift cards and the part of an order paid with loyalty rewards earn nothing.
 
@@ -83,7 +83,7 @@ The page says cash back is added to the Rakuten account "tomorrow", after the or
 
 ## Does a first order at Skechers count toward Rakuten's $50 bonus?
 
-**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed 3% at Skechers on December 22, 2026: a $100 order earns $3.00 in cash back and more than covers the $50 to spend. At Skechers, orders over $500, orders with 5 or more of the same item, gift cards and the part paid with loyalty rewards earn nothing. What earns nothing does not count toward the bonus. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
+**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed 3% at Skechers on December 23, 2026: a $100 order earns $3.00 in cash back and more than covers the $50 to spend. At Skechers, orders over $500, orders with 5 or more of the same item, gift cards and the part paid with loyalty rewards earn nothing. What earns nothing does not count toward the bonus. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
 
 ## Quick answers
 

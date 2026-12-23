@@ -1,11 +1,11 @@
 # Rakuten Marriott cash back: does it work, and what is excluded?
 
 Source: https://itsworththefee.com/rakuten-marriott-cash-back-how-it-works/
-Rate read from Rakuten: 2026-12-22
+Rate read from Rakuten: 2026-12-23
 Facts checked: 2026-12-14
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On December 22, 2026, Rakuten's page for Marriott showed 3% cash back (3 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the same on all 27 days we read it since Nov 26). BeFrugal's page for Marriott showed 8% cash back the same morning.
+On December 23, 2026, Rakuten's page for Marriott showed 3% cash back (3 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the same on all 28 days we read it since Nov 26). BeFrugal's page for Marriott showed 3% cash back the same morning.
 
 Yes. On Monday, December 14, 2026, Rakuten's Marriott.com page showed 3% cash back on bookings, the same as on every morning since November 26, paid on the room rate of a completed stay and capped at $100 per order. On November 26, 2026, it showed no "was" label. Rooms paid with points, member-only and negotiated rates, and hotels in Asia or Australia earn nothing.
 
@@ -79,7 +79,7 @@ Members with an eligible American Express card can take Membership Rewards point
 
 ## Does a first order at Marriott count toward Rakuten's $50 bonus?
 
-**Not confirmed for a trip, so place another order first.** Rakuten's help page gives 45 to 120 days after the booking for travel to be confirmed, and its terms do not say whether one confirmed more than 90 days after joining still counts toward the $50. Rakuten showed 3% at Marriott on December 22, 2026. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
+**Not confirmed for a trip, so place another order first.** Rakuten's help page gives 45 to 120 days after the booking for travel to be confirmed, and its terms do not say whether one confirmed more than 90 days after joining still counts toward the $50. Rakuten showed 3% at Marriott on December 23, 2026. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
 
 ## Quick answers
 

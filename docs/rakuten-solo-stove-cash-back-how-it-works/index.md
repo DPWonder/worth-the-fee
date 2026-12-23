@@ -1,15 +1,16 @@
 # Rakuten Solo Stove cash back today: 3.5%
 
 Source: https://itsworththefee.com/rakuten-solo-stove-cash-back-how-it-works/
-Rates read: 2026-12-22
+Rates read: 2026-12-23
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On December 22, 2026, Rakuten's page for Solo Stove showed 3.5% cash back. Rakuten's terms on that page, read December 5, 2026, say gift cards and purchases paid with gift cards earn nothing. That is the lowest of our 20 daily readings since Dec 3; the highest was 10.5%, last seen Dec 13.
+On December 23, 2026, Rakuten's page for Solo Stove showed 3.5% cash back. Rakuten's terms on that page, read December 5, 2026, say gift cards and purchases paid with gift cards earn nothing. That is the lowest of our 21 daily readings since Dec 3; the highest was 10.5%, last seen Dec 13.
 
 ## Every reading of Solo Stove
 
 | Day read | Headline rate |
 |---|---|
+| 2026-12-23 | 3.5% |
 | 2026-12-22 | 3.5% |
 | 2026-12-21 | 3.5% |
 | 2026-12-20 | 3.5% |
@@ -41,18 +42,18 @@ Read 2026-12-05.
 
 ## Does a first order at Solo Stove count toward Rakuten's $50 bonus?
 
-**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed 3.5% at Solo Stove on December 22, 2026: a $100 order earns $3.50 in cash back and more than covers the $50 to spend. Rakuten's terms for Solo Stove, read December 5, 2026: gift cards and purchases paid with gift cards earn nothing. What earns nothing does not count toward the bonus. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
+**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed 3.5% at Solo Stove on December 23, 2026: a $100 order earns $3.50 in cash back and more than covers the $50 to spend. Rakuten's terms for Solo Stove, read December 5, 2026: gift cards and purchases paid with gift cards earn nothing. What earns nothing does not count toward the bonus. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
 
 ## Quick answers
 
 **What is the Rakuten cash back rate at Solo Stove today?**
-On December 22, 2026, Rakuten's page for Solo Stove showed 3.5% cash back. Rakuten's terms on that page, read December 5, 2026, say gift cards and purchases paid with gift cards earn nothing. That is the lowest of our 20 daily readings since Dec 3; the highest was 10.5%, last seen Dec 13.
+On December 23, 2026, Rakuten's page for Solo Stove showed 3.5% cash back. Rakuten's terms on that page, read December 5, 2026, say gift cards and purchases paid with gift cards earn nothing. That is the lowest of our 21 daily readings since Dec 3; the highest was 10.5%, last seen Dec 13.
 
 **What is the highest Rakuten rate Solo Stove has shown?**
-The highest of our 20 daily readings since December 3, 2026 is 10.5% cash back, last seen December 13, 2026. The lowest is 3.5% cash back, last seen December 22, 2026.
+The highest of our 21 daily readings since December 3, 2026 is 10.5% cash back, last seen December 13, 2026. The lowest is 3.5% cash back, last seen December 23, 2026.
 
 **How often does the Rakuten rate at Solo Stove change?**
-In 20 daily readings since December 3, 2026, the headline changed 6 times. It has shown 3.5% cash back since December 19, 2026.
+In 21 daily readings since December 3, 2026, the headline changed 6 times. It has shown 3.5% cash back since December 19, 2026.
 
 **What is excluded from Rakuten cash back at Solo Stove?**
 As read on December 5, 2026 from the terms on Rakuten's page for Solo Stove: Gift cards earn nothing. Purchases paid with gift cards earn nothing. Cash back is added to the account the same day.

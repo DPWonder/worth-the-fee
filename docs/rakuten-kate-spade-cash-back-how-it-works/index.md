@@ -1,11 +1,11 @@
 # Rakuten Kate Spade cash back: does it work, and what is excluded?
 
 Source: https://itsworththefee.com/rakuten-kate-spade-cash-back-how-it-works/
-Rate read from Rakuten: 2026-12-22
+Rate read from Rakuten: 2026-12-23
 Facts checked: 2026-12-15
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On December 22, 2026, Rakuten's page for Kate Spade showed 2% cash back (2 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the lowest of our 24 daily readings since Nov 29). BeFrugal's page for Kate Spade showed 20% cash back the same morning.
+On December 23, 2026, Rakuten's page for Kate Spade showed 2% cash back (2 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the lowest of our 25 daily readings since Nov 29). BeFrugal's page for Kate Spade showed 15% cash back the same morning.
 
 Yes. On Tuesday, December 15, 2026, Rakuten's Kate Spade page showed 2% cash back, down from 15% on December 14. On Monday, December 14, it showed 15% cash back, the same since December 13, after 10% on December 8 to 12 and 15% on December 6 and 7. On November 30, 2026 (Cyber Monday), it showed 20% with the label "was 2%". The rule that matters most: by the page's terms, an order with 3 or more items earns no cash back at all.
 
@@ -70,12 +70,12 @@ Not a member yet? Read [is Rakuten free](/is-rakuten-free/), [how Rakuten works,
 
 ## Does a first order at Kate Spade count toward Rakuten's $50 bonus?
 
-**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed 2% at Kate Spade on December 22, 2026: a $100 order earns $2.00 in cash back and more than covers the $50 to spend. Rakuten's terms for Kate Spade, read December 2, 2026: orders with 3 or more items earn nothing, and so do gift cards and face masks. What earns nothing does not count toward the bonus. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
+**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed 2% at Kate Spade on December 23, 2026: a $100 order earns $2.00 in cash back and more than covers the $50 to spend. Rakuten's terms for Kate Spade, read December 2, 2026: orders with 3 or more items earn nothing, and so do gift cards and face masks. What earns nothing does not count toward the bonus. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
 
 ## Quick answers
 
 **What is Rakuten's Kate Spade rate today?**
-The rate read on December 22, 2026: 2%. The usual rate is 2%; it was 15% on December 13 and 14, 2026, and 20% on Cyber Monday, November 30. Check the store's Rakuten page on the day you buy.
+The rate read on December 23, 2026: 2%. The usual rate is 2%; it was 15% on December 13 and 14, 2026, and 20% on Cyber Monday, November 30. Check the store's Rakuten page on the day you buy.
 
 **Why did my Kate Spade order get no cash back?**
 Three common reasons by the page's terms: the order had 3 or more items, a coupon code not listed on Rakuten was used, or it included gift cards or face masks.

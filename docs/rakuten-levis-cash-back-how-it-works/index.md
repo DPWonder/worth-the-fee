@@ -1,11 +1,11 @@
 # Rakuten Levi's cash back: does it work, and what is excluded?
 
 Source: https://itsworththefee.com/rakuten-levis-cash-back-how-it-works/
-Rate read from Rakuten: 2026-12-22
+Rate read from Rakuten: 2026-12-23
 Facts checked: 2026-12-15
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On December 22, 2026, Rakuten's page for Levi's showed 2% cash back (2 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the lowest of our 28 daily readings since Nov 25). BeFrugal's page for Levi's showed 7% cash back the same morning.
+On December 23, 2026, Rakuten's page for Levi's showed 2% cash back (2 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the lowest of our 29 daily readings since Nov 25). BeFrugal's page for Levi's showed 1.2% cash back the same morning.
 
 Yes, Rakuten pays cash back at Levi's. On Tuesday, December 15, 2026, Rakuten's Levi's page showed 2% cash back, down from 10% on December 14. On Monday, December 14, it showed 10% cash back, the same since December 12, after 6% on December 11 and 2% on December 8 to 10. On November 25, 2026, it also showed 10%, marked "was 2%". Gift cards, collaboration collections with other brands, bulk or reseller orders and the part of an order paid with rewards earn nothing.
 
@@ -87,7 +87,7 @@ The posting line says cash back is added within one week. Payment follows every 
 
 ## Does a first order at Levi's count toward Rakuten's $50 bonus?
 
-**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed 2% at Levi's on December 22, 2026: a $100 order earns $2.00 in cash back and more than covers the $50 to spend. At Levi's, gift cards, collaboration collections, bulk orders and the part paid with rewards earn nothing. What earns nothing does not count toward the bonus. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
+**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed 2% at Levi's on December 23, 2026: a $100 order earns $2.00 in cash back and more than covers the $50 to spend. At Levi's, gift cards, collaboration collections, bulk orders and the part paid with rewards earn nothing. What earns nothing does not count toward the bonus. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
 
 ## Quick answers
 

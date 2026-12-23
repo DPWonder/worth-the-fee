@@ -1,11 +1,11 @@
 # Rakuten Hertz cash back: does it work, and what works instead?
 
 Source: https://itsworththefee.com/rakuten-hertz-cash-back-how-it-works/
-Rate read from Rakuten: 2026-12-22
+Rate read from Rakuten: 2026-12-23
 Facts checked: 2026-12-14
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On December 22, 2026, Rakuten's page for Hertz showed no cash back (the same on all 29 days we read it since Nov 24). BeFrugal's page for Hertz showed 10% cash back the same morning.
+On December 23, 2026, Rakuten's page for Hertz showed no cash back (the same on all 30 days we read it since Nov 24). BeFrugal's page for Hertz showed 3% cash back the same morning.
 
 No, not as of Monday, December 14, 2026, the same as on every morning this site has read it since November 24. On November 28, 2026, Rakuten's Hertz page was labeled "No Cash Back", and the two Hertz deals Rakuten listed carried the same label. A Hertz rental booked from Rakuten earns $0; what does work is cash back at other rental companies and travel sites, and Hertz's own free points program.
 
@@ -87,7 +87,7 @@ TopCashback's Hertz page showed 5% on a completed rental on November 28, 2026. C
 
 ## Does a first order at Hertz count toward Rakuten's $50 bonus?
 
-**No, not while Rakuten shows no cash back there.** Only orders that earn cash back count toward the $50 a new member has to spend within 90 days of joining, and Rakuten showed none at Hertz on December 22, 2026. Other stores that paid on December 22, 2026: [Avis](/rakuten-avis-cash-back-how-it-works/) (5%), [Budget](/rakuten-budget-cash-back-how-it-works/) (5%) and [Sixt](/rakuten-sixt-cash-back-how-it-works/) (4%). One order there is enough if what you pay for items that earn cash back comes to $50 or more. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
+**No, not while Rakuten shows no cash back there.** Only orders that earn cash back count toward the $50 a new member has to spend within 90 days of joining, and Rakuten showed none at Hertz on December 23, 2026. Other stores that paid on December 23, 2026: [Avis](/rakuten-avis-cash-back-how-it-works/) (5%), [Budget](/rakuten-budget-cash-back-how-it-works/) (5%) and [Sixt](/rakuten-sixt-cash-back-how-it-works/) (4%). One order there is enough if what you pay for items that earn cash back comes to $50 or more. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
 
 ## Quick answers
 

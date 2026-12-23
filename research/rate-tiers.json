@@ -1,24 +1,105 @@
 {
 "befrugal": {
-"Ace Hardware": {
-"day": "2026-12-22",
+"1-800 Contacts": {
+"day": "2026-12-23",
 "tiers": [
 [
-"4.5%",
+"4%",
+[
+"New 1-800 CONTACTS Customer Order"
+]
+],
+[
+"0.67%",
+[
+"Existing 1-800 CONTACTS Customer Order"
+]
+]
+]
+},
+"ASOS": {
+"day": "2026-12-23",
+"tiers": [
+[
+"0.6%",
+[
+"ASOS iOS",
+"ASOS Android"
+]
+],
+[
+"1.8%",
+[
+"New ASOS Customer Desktop Order"
+]
+],
+[
+"1.2%",
+[
+"Existing ASOS Customer Desktop Order"
+]
+]
+]
+},
+"Ace Hardware": {
+"day": "2026-12-23",
+"tiers": [
+[
+"1.2%",
 [
 "Heaters & Winter Goods"
 ]
 ],
 [
-"9%",
+"2.4%",
 [
 "Other"
 ]
 ]
 ]
 },
+"AliExpress": {
+"day": "2026-12-23",
+"tiers": [
+[
+"6%",
+[
+"Womens/Mens Clothing, Garden Supplies"
+]
+],
+[
+"5%",
+[
+"Other"
+]
+],
+[
+"3%",
+[
+"Home/Garden, Hair/Wigs, Appliances"
+]
+]
+]
+},
+"Backcountry": {
+"day": "2026-12-23",
+"tiers": [
+[
+"2.4%",
+[
+"New Backcountry Customer Order"
+]
+],
+[
+"1.2%",
+[
+"Existing Backcountry Customer Order"
+]
+]
+]
+},
 "Best Buy": {
-"day": "2026-12-22",
+"day": "2026-12-23",
 "not": [
 "All Music",
 "All Prepaid Cell Phones",
@@ -54,9 +135,14 @@
 ],
 "tiers": [
 [
+"20%",
+[
+"ASUS Snapdragon SKUs"
+]
+],
+[
 "15%",
 [
-"ASUS Snapdragon SKUs",
 "Sonos Headphones",
 "Sony Sound Bars"
 ]
@@ -127,11 +213,28 @@
 ]
 ]
 },
-"Booking.com": {
-"day": "2026-12-22",
+"Blue Apron": {
+"day": "2026-12-23",
 "tiers": [
 [
-"7.33%",
+"5%",
+[
+"New Blue Apron Customer Order"
+]
+],
+[
+"3%",
+[
+"Existing Blue Apron Customer Order"
+]
+]
+]
+},
+"Booking.com": {
+"day": "2026-12-23",
+"tiers": [
+[
+"4%",
 [
 "Attractions",
 "Accommodations",
@@ -139,27 +242,68 @@
 ]
 ],
 [
-"6.96%",
+"3.8%",
 [
 "Cars Pay Local"
 ]
 ],
 [
-"11%",
+"6%",
 [
 "Cars Pay Now"
 ]
 ],
 [
-"$3.67",
+"$2",
 [
 "Flights"
 ]
 ]
 ]
 },
+"Canon": {
+"day": "2026-12-23",
+"tiers": [
+[
+"1.02%",
+[
+"Refurbished Products"
+]
+],
+[
+"1.7%",
+[
+"Default"
+]
+]
+]
+},
+"Casper": {
+"day": "2026-12-23",
+"tiers": [
+[
+"11%",
+[
+"Mattress - New Casper Customer"
+]
+],
+[
+"5.13%",
+[
+"Mattress - Existing Casper Customer",
+"Non-Mattress - New Casper Customer"
+]
+],
+[
+"3.67%",
+[
+"Non-Mattress - Existing Casper Customer"
+]
+]
+]
+},
 "CheapOair": {
-"day": "2026-12-22",
+"day": "2026-12-23",
 "tiers": [
 [
 "$35",
@@ -188,17 +332,69 @@
 ]
 ]
 },
-"Dick's Sporting Goods": {
-"day": "2026-12-22",
+"DSW": {
+"day": "2026-12-23",
 "tiers": [
 [
-"7%",
+"1%",
+[
+"Valentino; Gucci; Bottega Veneta; Tod's; Versace; Off-White; Ferragamo; Balenciaga; Burberry; Alexander McQueen"
+]
+],
+[
+"2%",
+[
+"Other"
+]
+]
+]
+},
+"Dermstore": {
+"day": "2026-12-23",
+"tiers": [
+[
+"2.4%",
 [
 "Other"
 ]
 ],
 [
-"$157.50",
+"$2.40",
+[
+"1 Month Beauty Fix"
+]
+],
+[
+"$5.40",
+[
+"3 Month Beauty Fix"
+]
+],
+[
+"$9.00",
+[
+"6 Month Beauty Fix"
+]
+],
+[
+"$18.00",
+[
+"12 Month Beauty Fix"
+]
+]
+]
+},
+"Dick's Sporting Goods": {
+"day": "2026-12-23",
+"tiers": [
+[
+"2%",
+[
+"Other"
+]
+],
+[
+"$45",
 [
 "New DICK'S Sporting Goods Customer: Paid ScoreCard+ Membership"
 ]
@@ -206,7 +402,7 @@
 ]
 },
 "Disney+": {
-"day": "2026-12-22",
+"day": "2026-12-23",
 "tiers": [
 [
 "$7.50",
@@ -236,35 +432,35 @@
 ]
 },
 "Expedia": {
-"day": "2026-12-22",
+"day": "2026-12-23",
 "tiers": [
 [
-"6%",
+"4%",
 [
 "Cruise"
 ]
 ],
 [
-"5%",
+"3.33%",
 [
 "Activities"
 ]
 ],
 [
-"4%",
+"2.67%",
 [
 "Hotel Or Vacation Rental"
 ]
 ],
 [
-"2%",
+"1.33%",
 [
 "Package Booking",
 "Car Rental"
 ]
 ],
 [
-"$2",
+"$1.33",
 [
 "Airfare"
 ]
@@ -272,50 +468,134 @@
 ]
 },
 "EyeBuyDirect": {
-"day": "2026-12-22",
+"day": "2026-12-23",
 "tiers": [
 [
-"17%",
+"12%",
 [
 "Other"
 ]
 ],
 [
-"5.66%",
+"4%",
 [
 "Smart Glasses / Electronics"
 ]
 ]
 ]
 },
-"HP": {
-"day": "2026-12-22",
+"Groupon": {
+"day": "2026-12-23",
 "tiers": [
 [
-"2.66%",
+"7%",
+[
+"New Groupon Customer Local Order"
+]
+],
+[
+"3%",
+[
+"New Groupon Customer Goods Order"
+]
+],
+[
+"1%",
+[
+"Existing Groupon Customer Local Or Goods Order",
+"Getaways (Hotels & Travel)"
+]
+],
+[
+"4%",
+[
+"Amusement Parks, Cruise Royal Caribbean & Carnival Cruise"
+]
+]
+]
+},
+"HP": {
+"day": "2026-12-23",
+"tiers": [
+[
+"1%",
 [
 "HP Home Laptops & Desktops"
 ]
 ],
 [
-"8%",
+"3%",
 [
 "Other"
 ]
 ]
 ]
 },
-"Hotels.com": {
-"day": "2026-12-22",
+"Harry's": {
+"day": "2026-12-23",
 "tiers": [
 [
-"9%",
+"4.2%",
+[
+"New Harry's Customer Order"
+]
+],
+[
+"0.6%",
+[
+"Existing Harry's Customer Order"
+]
+]
+]
+},
+"Home Depot": {
+"day": "2026-12-23",
+"tiers": [
+[
+"10.1%",
+[
+"Housewares",
+"Luggage",
+"Tabletop",
+"Bedding & Textiles",
+"Wallpaper",
+"Interior Furniture",
+"Mattresses",
+"Area Rugs",
+"Home Decor"
+]
+],
+[
+"1.26%",
+[
+"Building Materials - Building Materials, Lumber, Plumbing, Elecrical, Window & Doors",
+"Flooring",
+"Paint",
+"Lighting",
+"Appliances",
+"Bath",
+"Kitchen & Blinds",
+"Hardware",
+"Power Tools",
+"Storage & Organization",
+"Patio & Grills",
+"Lawn & Garden",
+"Other"
+]
+]
+]
+},
+"Hotels.com": {
+"day": "2026-12-23",
+"tiers": [
+[
+"2.4%",
 [
 "Hotel Booking"
 ]
 ],
 [
-"3.37%",
+"0.9%",
 [
 "Rental Car"
 ]
@@ -323,10 +603,10 @@
 ]
 },
 "IHG": {
-"day": "2026-12-22",
+"day": "2026-12-23",
 "tiers": [
 [
-"6.75%",
+"3%",
 [
 "Atwell Suites",
 "Avid Hotels",
@@ -335,7 +615,7 @@
 ]
 ],
 [
-"9%",
+"4%",
 [
 "Holiday Inn",
 "InterContinental Hotels Group",
@@ -344,34 +624,168 @@
 ]
 ]
 },
-"Men's Wearhouse": {
-"day": "2026-12-22",
+"LensCrafters": {
+"day": "2026-12-23",
 "tiers": [
 [
-"6%",
+"1.3%",
 [
-"Clearance Items"
+"Electronics & Cnotact Lenses"
 ]
 ],
 [
-"10%",
+"5.2%",
 [
 "Other"
 ]
 ]
 ]
 },
-"Oakley": {
-"day": "2026-12-22",
+"Lowe's": {
+"day": "2026-12-23",
 "tiers": [
 [
-"5.81%",
+"2%",
+[
+"Decor",
+"Lawn & Garden",
+"Tools & Hardware",
+"Seasonal & Cleaning"
+]
+],
+[
+"1%",
+[
+"Other"
+]
+]
+]
+},
+"McAfee": {
+"day": "2026-12-23",
+"tiers": [
+[
+"$30",
+[
+"MMS Plus 1 Year"
+]
+],
+[
+"$10",
+[
+"MMS iOS",
+"McAfee Assist 1 Year",
+"MMS Standard 1 Year"
+]
+],
+[
+"45%",
+[
+"Other"
+]
+]
+]
+},
+"Men's Wearhouse": {
+"day": "2026-12-23",
+"tiers": [
+[
+"3%",
+[
+"Clearance Items"
+]
+],
+[
+"5%",
+[
+"Other"
+]
+]
+]
+},
+"Mixbook": {
+"day": "2026-12-23",
+"tiers": [
+[
+"8%",
+[
+"New Mixbook Customer Order"
+]
+],
+[
+"4%",
+[
+"Existing Mixbook Customer Order"
+]
+]
+]
+},
+"Nectar": {
+"day": "2026-12-23",
+"tiers": [
+[
+"6.13%",
+[
+"Mattresses"
+]
+],
+[
+"9.2%",
+[
+"Accessories"
+]
+]
+]
+},
+"Oakley": {
+"day": "2026-12-23",
+"tiers": [
+[
+"4%",
 [
 "Electronics / Oakley Meta"
 ]
 ],
 [
-"16%",
+"11%",
+[
+"Other"
+]
+]
+]
+},
+"Office Depot": {
+"day": "2026-12-23",
+"tiers": [
+[
+"3%",
+[
+"Supplies"
+]
+],
+[
+"2.4%",
+[
+"Cleaning, Breakroom & Storage",
+"Copy & Print Services"
+]
+],
+[
+"1.2%",
+[
+"Printers & Paper",
+"Chairs & Seating",
+"Furniture"
+]
+],
+[
+"0.6%",
+[
+"Computers & Electronics Accessories"
+]
+],
+[
+"0.3%",
 [
 "Other"
 ]
@@ -379,28 +793,28 @@
 ]
 },
 "Orbitz": {
-"day": "2026-12-22",
+"day": "2026-12-23",
 "tiers": [
 [
-"8%",
+"2.4%",
 [
 "Consumed Hotel Booking without Promo Code"
 ]
 ],
 [
-"10%",
+"3%",
 [
 "Consumed Activities"
 ]
 ],
 [
-"6%",
+"1.8%",
 [
 "Consumed Package (Flight Package, Hotel Package, or Activity Package)"
 ]
 ],
 [
-"4%",
+"1.2%",
 [
 "Consumed Hotel Booking with Promo Code",
 "Consumed Package with Promo Code",
@@ -408,68 +822,176 @@
 ]
 ],
 [
-"$60.00",
+"$18.00",
 [
 "Consumed Cruise Booking (Per reservation)"
 ]
 ],
 [
-"$4.00",
+"$1.20",
 [
 "Consumed Flight Transaction (Per transaction not per ticket)"
 ]
 ]
 ]
 },
-"Priceline": {
-"day": "2026-12-22",
+"PGA Tour Superstore": {
+"day": "2026-12-23",
 "tiers": [
 [
-"11%",
+"1.2%",
+[
+"New Customer"
+]
+],
+[
+"0.6%",
+[
+"Existing Customer"
+]
+]
+]
+},
+"Priceline": {
+"day": "2026-12-23",
+"tiers": [
+[
+"4%",
 [
 "Hotel",
 "Rental Car"
 ]
 ],
 [
-"5.5%",
+"2%",
 [
 "Cruise"
 ]
 ],
 [
-"7.33%",
+"2.67%",
 [
 "Flight Express Deal"
 ]
 ],
 [
-"$7.33",
+"$2.67",
 [
 "Flights (per order)"
 ]
 ]
 ]
 },
-"Ray-Ban": {
-"day": "2026-12-22",
+"Puma": {
+"day": "2026-12-23",
 "tiers": [
 [
-"16%",
+"10%",
+[
+"Sale Items"
+]
+],
+[
+"13%",
+[
+"Other"
+]
+]
+]
+},
+"Ray-Ban": {
+"day": "2026-12-23",
+"tiers": [
+[
+"11%",
 [
 "Other"
 ]
 ],
 [
-"5.81%",
+"4%",
 [
 "Electronics"
 ]
 ]
 ]
 },
+"Sam Edelman": {
+"day": "2026-12-23",
+"tiers": [
+[
+"5%",
+[
+"Markdowns"
+]
+],
+[
+"7%",
+[
+"Other"
+]
+]
+]
+},
+"Shein": {
+"day": "2026-12-23",
+"tiers": [
+[
+"11%",
+[
+"New SHEIN Customer Order"
+]
+],
+[
+"0.73%",
+[
+"Existing SHEIN Customer Order"
+]
+]
+]
+},
+"Shutterfly": {
+"day": "2026-12-23",
+"tiers": [
+[
+"1.8%",
+[
+"New Shutterfly Customer Order"
+]
+],
+[
+"0.6%",
+[
+"Existing Shutterfly Customer Order"
+]
+]
+]
+},
+"Snapfish": {
+"day": "2026-12-23",
+"tiers": [
+[
+"2.4%",
+[
+"New Snapfish Customer Order"
+]
+],
+[
+"1.2%",
+[
+"Guest Order"
+]
+],
+[
+"0.6%",
+[
+"Existing Snapfish Customer Order"
+]
+]
+]
+},
 "Stitch Fix": {
-"day": "2026-12-22",
+"day": "2026-12-23",
 "tiers": [
 [
 "$25",
@@ -486,24 +1008,75 @@
 ]
 },
 "Sunglass Hut": {
-"day": "2026-12-22",
+"day": "2026-12-23",
 "tiers": [
 [
-"5.81%",
+"4%",
 [
 "Electronics"
 ]
 ],
 [
-"16%",
+"11%",
 [
 "Other"
 ]
 ]
 ]
 },
+"Tarte": {
+"day": "2026-12-23",
+"tiers": [
+[
+"2%",
+[
+"Sale Items"
+]
+],
+[
+"6%",
+[
+"Other"
+]
+]
+]
+},
+"Teleflora": {
+"day": "2026-12-23",
+"tiers": [
+[
+"9%",
+[
+"New Teleflora Flowers Customer Order"
+]
+],
+[
+"5%",
+[
+"Existing Teleflora Flowers Customer Order"
+]
+]
+]
+},
+"Temu": {
+"day": "2026-12-23",
+"tiers": [
+[
+"45%",
+[
+"New Temu Customer Order"
+]
+],
+[
+"6%",
+[
+"Existing Temu Customer Order"
+]
+]
+]
+},
 "Thrive Market": {
-"day": "2026-12-22",
+"day": "2026-12-23",
 "tiers": [
 [
 "$10",
@@ -520,7 +1093,7 @@
 ]
 },
 "Travelocity": {
-"day": "2026-12-22",
+"day": "2026-12-23",
 "tiers": [
 [
 "3%",
@@ -563,49 +1136,49 @@
 ]
 },
 "Trip.com": {
-"day": "2026-12-22",
+"day": "2026-12-23",
 "tiers": [
 [
-"12%",
+"7%",
 [
 "Hotel"
 ]
 ],
 [
-"9.42%",
+"5.5%",
 [
 "Tours & Activities"
 ]
 ],
 [
-"8.57%",
+"5%",
 [
 "Airport Transfer",
 "Car Rental"
 ]
 ],
 [
-"6.85%",
+"4%",
 [
 "Cruise"
 ]
 ],
 [
-"4.28%",
+"2.5%",
 [
 "Tickets Booking",
 "Bundle Booking"
 ]
 ],
 [
-"3.42%",
+"2%",
 [
 "Train",
 "Flight"
 ]
 ],
 [
-"$0.86",
+"$0.50",
 [
 "China Domestic Flight"
 ]
@@ -613,7 +1186,7 @@
 ]
 },
 "Verizon": {
-"day": "2026-12-22",
+"day": "2026-12-23",
 "tiers": [
 [
 "$150",
@@ -634,11 +1207,85 @@
 ]
 ]
 ]
+},
+"Vivid Seats": {
+"day": "2026-12-23",
+"tiers": [
+[
+"1.2%",
+[
+"MLB Tickets"
+]
+],
+[
+"2.4%",
+[
+"Other"
+]
+]
+]
+},
+"Walmart": {
+"day": "2026-12-23",
+"tiers": [
+[
+"12%",
+[
+"Flash Deals",
+"Extra Savings Deals"
+]
+],
+[
+"3%",
+[
+"Apparel, Accessories, Shoes, & Jewelry",
+"Sports & Outdoors",
+"Automotive",
+"Home Improvement, Hardware & Tools, DIY",
+"Cook & Dine (Kitchen)",
+"Bed & Bath",
+"Smart Home Management",
+"Furniture",
+"Patio & Garden",
+"Toys",
+"Books & Magazines"
+]
+],
+[
+"1%",
+[
+"Media, Gaming, & Electronics"
+]
+],
+[
+"0%",
+[
+"Other"
+]
+]
+]
+},
+"iRobot": {
+"day": "2026-12-23",
+"tiers": [
+[
+"8%",
+[
+"Robots"
+]
+],
+[
+"4%",
+[
+"Accessories"
+]
+]
+]
 }
 },
 "rakuten": {
 "AT&T": {
-"day": "2026-12-22",
+"day": "2026-12-23",
 "tiers": [
 [
 "$110",
@@ -656,7 +1303,7 @@
 ]
 },
 "Ace Hardware": {
-"day": "2026-12-22",
+"day": "2026-12-23",
 "tiers": [
 [
 "6%",
@@ -673,7 +1320,7 @@
 ]
 },
 "Adidas": {
-"day": "2026-12-22",
+"day": "2026-12-23",
 "tiers": [
 [
 "4%",
@@ -690,8 +1337,15 @@
 ]
 },
 "Best Buy": {
-"day": "2026-12-22",
+"day": "2026-12-23",
 "tiers": [
+[
+"10%",
+[
+"Backbone Labs Handheld Gaming",
+"Select ASUS Computing Products Powered by Snapdragon"
+]
+],
 [
 "9%",
 [
@@ -701,8 +1355,7 @@
 [
 "8%",
 [
-"Amazon Tablets",
-"Backbone Labs Handheld Gaming"
+"Amazon Tablets"
 ]
 ],
 [
@@ -710,7 +1363,6 @@
 [
 "Sonos Headphones",
 "Lenovo Googlebooks",
-"Select ASUS Computing Products Powered by Snapdragon",
 "Select Sony Video and Projectors",
 "Sony Sound Bars"
 ]
@@ -739,6 +1391,7 @@
 "Dyson Health, Wellness & Personal Care",
 "GE Profile Countertop Ice Makers",
 "Select Lenovo Laptops",
+"Select Vivitar Digital Cameras",
 "reMarkable Tablets"
 ]
 ],
@@ -758,10 +1411,10 @@
 [
 "Best Buy Essentials",
 "Computer Accessories, Tablet Accessories, and Monitors",
-"Dyson Appliances",
 "Frigidaire Appliances",
-"HP Laser Printers",
+"Hisense TVs",
 "Insignia Products",
+"Lenovo Gaming Laptops",
 "Rocketfish Accessories",
 "Sonos Home Audio & Speakers"
 ]
@@ -775,22 +1428,20 @@
 [
 "2%",
 [
-"Acer Laptops",
 "De'longhi Appliances",
 "Dell & Alienware Gaming Laptops",
+"Dyson Appliances",
 "Electrolux Appliances",
 "Energizer Cell Phone Chargers & Cables",
 "Epson Projectors & Screens",
+"HP Laser Printers",
 "LG Home Audio & Speakers",
 "LG Laptops",
 "LG TVs",
 "Laptops Powered by Snapdragon",
-"Lenovo Gaming Laptops",
 "Lexar Memory Cards",
-"Meta Glasses",
 "Ninja Appliances",
 "Ninja Health, Wellness, & Fitness",
-"Oakley Meta Glasses",
 "Ray-Ban Meta Glasses",
 "Roborock Appliances",
 "Roku Brand TVs",
@@ -817,6 +1468,7 @@
 [
 "1%",
 [
+"Acer Laptops",
 "All Other Cell Phones (Excluding iPhones)",
 "All Other Non-Excluded Items",
 "Appliances",
@@ -828,7 +1480,6 @@
 "Electric Transportation",
 "Epson Printers",
 "Health, Wellness & Fitness",
-"Hisense TVs",
 "Home, Furniture & Office",
 "Insta360 Products",
 "Intel Laptops",
@@ -847,7 +1498,7 @@
 ]
 },
 "Booking.com": {
-"day": "2026-12-22",
+"day": "2026-12-23",
 "tiers": [
 [
 "8%",
@@ -878,7 +1529,7 @@
 ]
 },
 "Brilliant Earth": {
-"day": "2026-12-22",
+"day": "2026-12-23",
 "tiers": [
 [
 "5%",
@@ -907,7 +1558,7 @@
 ]
 },
 "CB2": {
-"day": "2026-12-22",
+"day": "2026-12-23",
 "tiers": [
 [
 "4%",
@@ -924,7 +1575,7 @@
 ]
 },
 "Dick's Sporting Goods": {
-"day": "2026-12-22",
+"day": "2026-12-23",
 "tiers": [
 [
 "2%",
@@ -941,7 +1592,7 @@
 ]
 },
 "Disney+": {
-"day": "2026-12-22",
+"day": "2026-12-23",
 "tiers": [
 [
 "$15",
@@ -973,7 +1624,7 @@
 ]
 },
 "Expedia": {
-"day": "2026-12-22",
+"day": "2026-12-23",
 "tiers": [
 [
 "3%",
@@ -1004,7 +1655,7 @@
 ]
 },
 "EyeBuyDirect": {
-"day": "2026-12-22",
+"day": "2026-12-23",
 "tiers": [
 [
 "5%",
@@ -1021,7 +1672,7 @@
 ]
 },
 "Grubhub": {
-"day": "2026-12-22",
+"day": "2026-12-23",
 "tiers": [
 [
 "4%",
@@ -1038,7 +1689,7 @@
 ]
 },
 "HP": {
-"day": "2026-12-22",
+"day": "2026-12-23",
 "tiers": [
 [
 "3%",
@@ -1055,7 +1706,7 @@
 ]
 },
 "Hotels.com": {
-"day": "2026-12-22",
+"day": "2026-12-23",
 "tiers": [
 [
 "3%",
@@ -1072,7 +1723,7 @@
 ]
 },
 "IHG": {
-"day": "2026-12-22",
+"day": "2026-12-23",
 "tiers": [
 [
 "5%",
@@ -1105,7 +1756,7 @@
 ]
 },
 "LEGO": {
-"day": "2026-12-22",
+"day": "2026-12-23",
 "tiers": [
 [
 "2.5%",
@@ -1122,7 +1773,7 @@
 ]
 },
 "Mattress Firm": {
-"day": "2026-12-22",
+"day": "2026-12-23",
 "tiers": [
 [
 "4%",
@@ -1139,7 +1790,7 @@
 ]
 },
 "Men's Wearhouse": {
-"day": "2026-12-22",
+"day": "2026-12-23",
 "tiers": [
 [
 "2.5%",
@@ -1156,7 +1807,7 @@
 ]
 },
 "Oakley": {
-"day": "2026-12-22",
+"day": "2026-12-23",
 "tiers": [
 [
 "4%",
@@ -1173,7 +1824,7 @@
 ]
 },
 "Orbitz": {
-"day": "2026-12-22",
+"day": "2026-12-23",
 "tiers": [
 [
 "3%",
@@ -1203,19 +1854,14 @@
 ]
 },
 "Priceline": {
-"day": "2026-12-22",
+"day": "2026-12-23",
 "tiers": [
-[
-"8%",
-[
-"All Other Hotels",
-"Express Deals Hotels"
-]
-],
 [
 "4%",
 [
+"All Other Hotels",
 "All Other Rental Cars",
+"Express Deals Hotels",
 "Express Deals Rental Cars"
 ]
 ],
@@ -1234,7 +1880,7 @@
 ]
 },
 "Ray-Ban": {
-"day": "2026-12-22",
+"day": "2026-12-23",
 "tiers": [
 [
 "4%",
@@ -1251,7 +1897,7 @@
 ]
 },
 "Samsung": {
-"day": "2026-12-22",
+"day": "2026-12-23",
 "tiers": [
 [
 "3%",
@@ -1278,7 +1924,7 @@
 ]
 },
 "Shipt": {
-"day": "2026-12-22",
+"day": "2026-12-23",
 "tiers": [
 [
 "5%",
@@ -1296,7 +1942,7 @@
 ]
 },
 "Staples": {
-"day": "2026-12-22",
+"day": "2026-12-23",
 "tiers": [
 [
 "4%",
@@ -1314,7 +1960,7 @@
 ]
 },
 "Stitch Fix": {
-"day": "2026-12-22",
+"day": "2026-12-23",
 "tiers": [
 [
 "2%",
@@ -1331,7 +1977,7 @@
 ]
 },
 "Sunglass Hut": {
-"day": "2026-12-22",
+"day": "2026-12-23",
 "tiers": [
 [
 "8%",
@@ -1348,7 +1994,7 @@
 ]
 },
 "Thrive Market": {
-"day": "2026-12-22",
+"day": "2026-12-23",
 "tiers": [
 [
 "$7.5",
@@ -1365,7 +2011,7 @@
 ]
 },
 "Ticketmaster": {
-"day": "2026-12-22",
+"day": "2026-12-23",
 "tiers": [
 [
 "3%",
@@ -1382,7 +2028,7 @@
 ]
 },
 "Travelocity": {
-"day": "2026-12-22",
+"day": "2026-12-23",
 "tiers": [
 [
 "3%",
@@ -1417,7 +2063,7 @@
 ]
 },
 "Trip.com": {
-"day": "2026-12-22",
+"day": "2026-12-23",
 "tiers": [
 [
 "5%",
@@ -1453,8 +2099,25 @@
 ]
 ]
 },
+"Ulta": {
+"day": "2026-12-23",
+"tiers": [
+[
+"10%",
+[
+"In Store Pick-Up"
+]
+],
+[
+"2%",
+[
+"All Other Non-Excluded Items"
+]
+]
+]
+},
 "Woot": {
-"day": "2026-12-22",
+"day": "2026-12-23",
 "tiers": [
 [
 "6%",

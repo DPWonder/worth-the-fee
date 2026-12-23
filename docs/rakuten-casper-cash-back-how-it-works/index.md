@@ -1,15 +1,16 @@
 # Rakuten Casper cash back today: 2%
 
 Source: https://itsworththefee.com/rakuten-casper-cash-back-how-it-works/
-Rates read: 2026-12-22
+Rates read: 2026-12-23
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On December 22, 2026, Rakuten's page for Casper showed 2% cash back. Rakuten's terms on that page, read December 8, 2026, say the Glow Light earns nothing, and cash back on a mattress posts after the 100-night trial ends. That is the lowest of our 21 daily readings since Dec 2; the highest was 4%, last seen Dec 4. BeFrugal's page for Casper showed up to 20% cash back the same morning.
+On December 23, 2026, Rakuten's page for Casper showed 2% cash back. Rakuten's terms on that page, read December 8, 2026, say the Glow Light earns nothing, and cash back on a mattress posts after the 100-night trial ends. That is the lowest of our 22 daily readings since Dec 2; the highest was 4%, last seen Dec 4. BeFrugal's page for Casper showed up to 11% cash back the same morning.
 
 ## Every reading of Casper
 
 | Day read | Headline rate |
 |---|---|
+| 2026-12-23 | 2% |
 | 2026-12-22 | 2% |
 | 2026-12-21 | 2% |
 | 2026-12-20 | 2% |
@@ -41,18 +42,18 @@ Read 2026-12-08.
 
 ## Does a first order at Casper count toward Rakuten's $50 bonus?
 
-**Not confirmed for a mattress, so place another order first.** Its cash back comes only after the 100-night trial, and Rakuten gives 90 days for the $50. Rakuten's terms do not say whether an order confirmed later still counts. Rakuten showed 2% at Casper on December 22, 2026. Its terms for Casper, read December 8, 2026: the Glow Light earns nothing, and cash back on a mattress posts after the 100-night trial ends. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
+**Not confirmed for a mattress, so place another order first.** Its cash back comes only after the 100-night trial, and Rakuten gives 90 days for the $50. Rakuten's terms do not say whether an order confirmed later still counts. Rakuten showed 2% at Casper on December 23, 2026. Its terms for Casper, read December 8, 2026: the Glow Light earns nothing, and cash back on a mattress posts after the 100-night trial ends. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
 
 ## Quick answers
 
 **What is the Rakuten cash back rate at Casper today?**
-On December 22, 2026, Rakuten's page for Casper showed 2% cash back. Rakuten's terms on that page, read December 8, 2026, say the Glow Light earns nothing, and cash back on a mattress posts after the 100-night trial ends. That is the lowest of our 21 daily readings since Dec 2; the highest was 4%, last seen Dec 4. BeFrugal's page for Casper showed up to 20% cash back the same morning.
+On December 23, 2026, Rakuten's page for Casper showed 2% cash back. Rakuten's terms on that page, read December 8, 2026, say the Glow Light earns nothing, and cash back on a mattress posts after the 100-night trial ends. That is the lowest of our 22 daily readings since Dec 2; the highest was 4%, last seen Dec 4. BeFrugal's page for Casper showed up to 11% cash back the same morning.
 
 **What is the highest Rakuten rate Casper has shown?**
-The highest of our 21 daily readings since December 2, 2026 is 4% cash back, last seen December 4, 2026. The lowest is 2% cash back, last seen December 22, 2026.
+The highest of our 22 daily readings since December 2, 2026 is 4% cash back, last seen December 4, 2026. The lowest is 2% cash back, last seen December 23, 2026.
 
 **How often does the Rakuten rate at Casper change?**
-In 21 daily readings since December 2, 2026, the headline changed 2 times. It has shown 2% cash back since December 16, 2026.
+In 22 daily readings since December 2, 2026, the headline changed 2 times. It has shown 2% cash back since December 16, 2026.
 
 **What is excluded from Rakuten cash back at Casper?**
 As read on December 8, 2026 from the terms on Rakuten's page for Casper: The Glow Light earns nothing. Cash back on a mattress posts only after the 100-night guarantee period is over.

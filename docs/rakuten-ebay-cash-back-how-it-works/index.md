@@ -1,11 +1,11 @@
 # Rakuten eBay cash back: does it work, and what is excluded?
 
 Source: https://itsworththefee.com/rakuten-ebay-cash-back-how-it-works/
-Rate read from Rakuten: 2026-12-22
+Rate read from Rakuten: 2026-12-23
 Facts checked: 2026-12-14
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On December 22, 2026, Rakuten's page for eBay showed 1% cash back (1 Membership Rewards point per dollar if your Rakuten account is set to Amex points; the same on all 29 days we read it since Nov 24). BeFrugal's page for eBay showed no cash back the same morning.
+On December 23, 2026, Rakuten's page for eBay showed 1% cash back (1 Membership Rewards point per dollar if your Rakuten account is set to Amex points; the same on all 30 days we read it since Nov 24). BeFrugal's page for eBay showed no cash back the same morning.
 
 Yes, in select departments. On Monday, December 14, 2026, Rakuten's eBay page showed 1% cash back, the same as on every morning since November 24. On November 30, 2026, it was capped at $50 on any single purchase. Electronics, phones, computers, video games, gift cards and purchases made by sending the seller an offer are excluded.
 
@@ -84,7 +84,7 @@ Online purchases typically take 3 to 14 weeks to be confirmed, then are paid on 
 
 ## Does a first order at eBay count toward Rakuten's $50 bonus?
 
-**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed 1% at eBay on December 22, 2026: a $100 order earns $1.00 in cash back and more than covers the $50 to spend. At eBay, only select departments earn; electronics, phones, computers, video games, gift cards and purchases made by sending the seller an offer earn nothing. What earns nothing does not count toward the bonus. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
+**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed 1% at eBay on December 23, 2026: a $100 order earns $1.00 in cash back and more than covers the $50 to spend. At eBay, only select departments earn; electronics, phones, computers, video games, gift cards and purchases made by sending the seller an offer earn nothing. What earns nothing does not count toward the bonus. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
 
 ## Quick answers
 

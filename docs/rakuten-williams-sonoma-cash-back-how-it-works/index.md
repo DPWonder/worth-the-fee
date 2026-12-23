@@ -1,11 +1,11 @@
 # Rakuten Williams Sonoma cash back: does it work, and what works instead?
 
 Source: https://itsworththefee.com/rakuten-williams-sonoma-cash-back-how-it-works/
-Rate read from Rakuten: 2026-12-22
+Rate read from Rakuten: 2026-12-23
 Facts checked: 2026-12-14
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On December 22, 2026, Rakuten's page for Williams Sonoma showed no cash back (the same on all 29 days we read it since Nov 24). BeFrugal's page for Williams Sonoma showed no cash back the same morning.
+On December 23, 2026, Rakuten's page for Williams Sonoma showed no cash back (the same on all 30 days we read it since Nov 24). BeFrugal's page for Williams Sonoma showed no cash back the same morning.
 
 No, not as of Monday, December 14, 2026, the same as on every morning this site has read it since November 24. Rakuten has a Williams Sonoma page, but its label reads "No Cash Back" and it lists no rate, no terms and no coupons. An order started from Rakuten earns $0 there; what does work is cash back at other kitchen stores, a discounted gift card, and Williams Sonoma's own rewards program.
 
@@ -84,7 +84,7 @@ CashbackMonitor, which compares portals, listed two offers for Williams-Sonoma i
 
 ## Does a first order at Williams Sonoma count toward Rakuten's $50 bonus?
 
-**No, not while Rakuten shows no cash back there.** Only orders that earn cash back count toward the $50 a new member has to spend within 90 days of joining, and Rakuten showed none at Williams Sonoma on December 22, 2026. Other stores that paid on December 22, 2026: [Macy's](/rakuten-macys-cash-back-how-it-works/) (4%), [Kohl's](/rakuten-kohls-cash-back-how-it-works/) (2%) and [Target](/rakuten-target-cash-back-how-it-works/) (1%). One order there is enough if what you pay for items that earn cash back comes to $50 or more. Some things earn nothing there: at Target, groceries, electronics and toys. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
+**No, not while Rakuten shows no cash back there.** Only orders that earn cash back count toward the $50 a new member has to spend within 90 days of joining, and Rakuten showed none at Williams Sonoma on December 23, 2026. Other stores that paid on December 23, 2026: [Macy's](/rakuten-macys-cash-back-how-it-works/) (7%), [Kohl's](/rakuten-kohls-cash-back-how-it-works/) (2%) and [Target](/rakuten-target-cash-back-how-it-works/) (1%). One order there is enough if what you pay for items that earn cash back comes to $50 or more. Some things earn nothing there: at Target, groceries, electronics and toys. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
 
 ## Quick answers
 

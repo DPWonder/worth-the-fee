@@ -1,7 +1,7 @@
 # What counts as a qualifying purchase for the Rakuten $50 bonus?
 
 Source: https://itsworththefee.com/rakuten-bonus-qualifying-purchase-what-counts/
-Facts checked: 2026-12-22
+Facts checked: 2026-12-23
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
 A qualifying purchase is a purchase that earns cash back through Rakuten.com, the Rakuten app or the Rakuten browser extension, as Rakuten's referral program terms read on December 1, 2026 and again, word for word, on December 23, 2026 (the terms carry the date October 8, 2024). For the $50 referral bonus a new member needs qualifying purchases totaling at least $50 within 90 days of joining, and Amazon.com orders, returned orders and purchases that earn no cash back do not count.
@@ -101,7 +101,7 @@ For an account opened on December 23, 2026, 90 days runs to about March 23, 2027
 
 ## The welcome bonus uses a different number
 
-A person who joins from Rakuten's own pages, with no referral, gets the welcome bonus terms instead: qualifying purchases totaling at least $25 within 90 days, with the same Amazon.com exclusion. On December 22, 2026 Rakuten's Best Buy store page showed that bonus as $10. The two cannot be combined; see [welcome bonus or referral bonus](/rakuten-welcome-bonus-vs-referral-bonus/).
+A person who joins from Rakuten's own pages, with no referral, gets the welcome bonus terms instead: qualifying purchases totaling at least $25 within 90 days, with the same Amazon.com exclusion. On December 23, 2026 Rakuten's Best Buy store page showed that bonus as $10. The two cannot be combined; see [welcome bonus or referral bonus](/rakuten-welcome-bonus-vs-referral-bonus/).
 
 How often each store rule appears, counted across 75 store pages on December 2 and 3, 2026, is in [what does not earn Rakuten cash back](/what-does-not-earn-rakuten-cash-back/).
 

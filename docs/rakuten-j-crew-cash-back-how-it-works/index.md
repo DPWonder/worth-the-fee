@@ -1,11 +1,11 @@
 # Rakuten J.Crew cash back: does it work, and what is excluded?
 
 Source: https://itsworththefee.com/rakuten-j-crew-cash-back-how-it-works/
-Rate read from Rakuten: 2026-12-22
+Rate read from Rakuten: 2026-12-23
 Facts checked: 2026-12-14
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On December 22, 2026, Rakuten's page for J.Crew showed 2% cash back (2 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the lowest of our 29 daily readings since Nov 24). BeFrugal's page for J.Crew showed 8% cash back the same morning.
+On December 23, 2026, Rakuten's page for J.Crew showed 2% cash back (2 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the lowest of our 30 daily readings since Nov 24). BeFrugal's page for J.Crew showed 1.8% cash back the same morning.
 
 Yes, Rakuten pays cash back at J.Crew. On Monday, December 14, 2026, Rakuten's J.Crew page showed 2% cash back, the same as on every morning since November 25, when it showed no raised rate two days before Black Friday. On November 24 it showed 10%. Gift cards, gift wrapping, monogramming and "critters" earn nothing, and an order that uses a 6-digit numeric coupon code earns nothing.
 
@@ -81,7 +81,7 @@ The posting line says cash back is added to the Rakuten account "today". Rakuten
 
 ## Does a first order at J.Crew count toward Rakuten's $50 bonus?
 
-**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed 2% at J.Crew on December 22, 2026: a $100 order earns $2.00 in cash back and more than covers the $50 to spend. At J.Crew, gift cards, gift wrapping, monogramming and orders with a 6-digit numeric coupon code earn nothing. What earns nothing does not count toward the bonus. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
+**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed 2% at J.Crew on December 23, 2026: a $100 order earns $2.00 in cash back and more than covers the $50 to spend. At J.Crew, gift cards, gift wrapping, monogramming and orders with a 6-digit numeric coupon code earn nothing. What earns nothing does not count toward the bonus. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
 
 ## Quick answers
 

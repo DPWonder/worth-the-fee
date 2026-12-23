@@ -1,11 +1,11 @@
 # Rakuten Ace Hardware cash back: does it work, and what is excluded?
 
 Source: https://itsworththefee.com/rakuten-ace-hardware-cash-back-how-it-works/
-Rate read from Rakuten: 2026-12-22
+Rate read from Rakuten: 2026-12-23
 Facts checked: 2026-12-19
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On December 22, 2026, Rakuten's page for Ace Hardware showed up to 6% cash back (up to 6 Membership Rewards points per dollar if your Rakuten account is set to Amex points; our 29 daily readings since Nov 24 range from up to 2% to 15%). BeFrugal's page for Ace Hardware showed up to 9% cash back the same morning.
+On December 23, 2026, Rakuten's page for Ace Hardware showed up to 6% cash back (up to 6 Membership Rewards points per dollar if your Rakuten account is set to Amex points; our 30 daily readings since Nov 24 range from up to 2% to 15%). BeFrugal's page for Ace Hardware showed up to 2.4% cash back the same morning.
 
 Yes. On Saturday, December 19, 2026, Rakuten's Ace Hardware page showed up to 6% cash back, up from up to 2% on December 18. On Tuesday, December 15, 2026, Rakuten's Ace Hardware page showed up to 2% cash back, down from 10% on December 14. On Monday, December 14, it showed 10% cash back, after up to 6% on December 11 to 13 and up to 2% on December 7 to 10. On November 25, 2026, it showed up to 6%, raised from a base of 2%: 6% on most items and 3% on snow equipment. Delivery and assembly charges and the purchase or redemption of gift cards earn nothing.
 
@@ -13,7 +13,7 @@ This page is information, not financial advice. Rates change daily, so check the
 
 ## What earns the top Rakuten rate at Ace Hardware?
 
-Rakuten's headline for Ace Hardware, up to 6%, is one line of a longer list. Read December 22, 2026, its page for the store gave these rates:
+Rakuten's headline for Ace Hardware, up to 6%, is one line of a longer list. Read December 23, 2026, its page for the store gave these rates:
 
 | Rate | On a $100 order | What earns it |
 |---|---|---|
@@ -77,7 +77,7 @@ The page says cash back is added to the Rakuten account "in a few days". Payment
 
 ## Does a first order at Ace Hardware count toward Rakuten's $50 bonus?
 
-**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed up to 6% at Ace Hardware on December 22, 2026: a $100 order earns at most $6.00 in cash back. At Ace Hardware, delivery and assembly charges and gift cards, bought or redeemed, earn nothing. What earns nothing does not count toward the bonus. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
+**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed up to 6% at Ace Hardware on December 23, 2026: a $100 order earns at most $6.00 in cash back. At Ace Hardware, delivery and assembly charges and gift cards, bought or redeemed, earn nothing. What earns nothing does not count toward the bonus. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
 
 ## Quick answers
 

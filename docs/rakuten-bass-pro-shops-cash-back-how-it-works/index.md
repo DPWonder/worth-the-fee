@@ -1,15 +1,16 @@
 # Rakuten Bass Pro Shops cash back today: 3%
 
 Source: https://itsworththefee.com/rakuten-bass-pro-shops-cash-back-how-it-works/
-Rates read: 2026-12-22
+Rates read: 2026-12-23
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On December 22, 2026, Rakuten's page for Bass Pro Shops showed 3% cash back. Rakuten's terms on that page, read December 5, 2026, say gift cards, firearms and ammunition, boating centers, resorts and business orders earn nothing. That is the lowest of our 20 daily readings since Dec 3; the highest was 10%, last seen Dec 15.
+On December 23, 2026, Rakuten's page for Bass Pro Shops showed 3% cash back. Rakuten's terms on that page, read December 5, 2026, say gift cards, firearms and ammunition, boating centers, resorts and business orders earn nothing. That is the lowest of our 21 daily readings since Dec 3; the highest was 10%, last seen Dec 15.
 
 ## Every reading of Bass Pro Shops
 
 | Day read | Headline rate |
 |---|---|
+| 2026-12-23 | 3% |
 | 2026-12-22 | 3% |
 | 2026-12-21 | 9% |
 | 2026-12-20 | 9% |
@@ -42,18 +43,18 @@ Read 2026-12-05.
 
 ## Does a first order at Bass Pro Shops count toward Rakuten's $50 bonus?
 
-**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed 3% at Bass Pro Shops on December 22, 2026: a $100 order earns $3.00 in cash back and more than covers the $50 to spend. Rakuten's terms for Bass Pro Shops, read December 5, 2026: gift cards, firearms and ammunition, boating centers, resorts and business orders earn nothing. Gift cards and the part of an order paid with rewards earn nothing. What earns nothing does not count toward the bonus. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
+**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed 3% at Bass Pro Shops on December 23, 2026: a $100 order earns $3.00 in cash back and more than covers the $50 to spend. Rakuten's terms for Bass Pro Shops, read December 5, 2026: gift cards, firearms and ammunition, boating centers, resorts and business orders earn nothing. Gift cards and the part of an order paid with rewards earn nothing. What earns nothing does not count toward the bonus. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
 
 ## Quick answers
 
 **What is the Rakuten cash back rate at Bass Pro Shops today?**
-On December 22, 2026, Rakuten's page for Bass Pro Shops showed 3% cash back. Rakuten's terms on that page, read December 5, 2026, say gift cards, firearms and ammunition, boating centers, resorts and business orders earn nothing. That is the lowest of our 20 daily readings since Dec 3; the highest was 10%, last seen Dec 15.
+On December 23, 2026, Rakuten's page for Bass Pro Shops showed 3% cash back. Rakuten's terms on that page, read December 5, 2026, say gift cards, firearms and ammunition, boating centers, resorts and business orders earn nothing. That is the lowest of our 21 daily readings since Dec 3; the highest was 10%, last seen Dec 15.
 
 **What is the highest Rakuten rate Bass Pro Shops has shown?**
-The highest of our 20 daily readings since December 3, 2026 is 10% cash back, last seen December 15, 2026. The lowest is 3% cash back, last seen December 22, 2026.
+The highest of our 21 daily readings since December 3, 2026 is 10% cash back, last seen December 15, 2026. The lowest is 3% cash back, last seen December 23, 2026.
 
 **How often does the Rakuten rate at Bass Pro Shops change?**
-In 20 daily readings since December 3, 2026, the headline changed 6 times. It has shown 3% cash back since December 22, 2026.
+In 21 daily readings since December 3, 2026, the headline changed 6 times. It has shown 3% cash back since December 22, 2026.
 
 **What is excluded from Rakuten cash back at Bass Pro Shops?**
 As read on December 5, 2026 from the terms on Rakuten's page for Bass Pro Shops: Gift cards and the part of an order paid with rewards earn nothing. Firearms, guns and ammunition earn nothing. Boating Centers products, Tracker Off Road, and Bass Pro resorts, hotels and restaurants earn nothing. Business orders and orders for resale or commercial use earn nothing.

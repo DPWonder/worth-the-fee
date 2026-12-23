@@ -1,12 +1,12 @@
 # Which cash back site pays most at Costco today?
 
 Source: https://itsworththefee.com/which-cash-back-site-pays-most-at-costco/
-Rates read: 2026-12-22
+Rates read: 2026-12-23
 Publisher: Worth the Fee (independent; this page carries disclosed referral links)
 
-On December 22, 2026, none of the two sites read that day showed a percentage rate above zero at Costco: Rakuten no cash back and BeFrugal no cash back. Capital One Shopping has not been read since December 14, 2026 and is not ranked.
+On December 23, 2026, none of the two sites read that day showed a percentage rate above zero at Costco: Rakuten no cash back and BeFrugal no cash back. Capital One Shopping has not been read since December 14, 2026 and is not ranked.
 
-| Site | Costco, 2026-12-22 |
+| Site | Costco, 2026-12-23 |
 |---|---|
 | Rakuten | No cash back |
 | BeFrugal | No cash back |
@@ -18,7 +18,7 @@ This page is information, not financial advice.
 
 ## Which cash back site pays the most at Costco today?
 
-On December 22, 2026, none of the two sites read that day showed a percentage rate above zero at Costco: Rakuten no cash back and BeFrugal no cash back. Capital One Shopping has not been read since December 14, 2026 and is not ranked.
+On December 23, 2026, none of the two sites read that day showed a percentage rate above zero at Costco: Rakuten no cash back and BeFrugal no cash back. Capital One Shopping has not been read since December 14, 2026 and is not ranked.
 
 ## Do the three sites pay in the same form?
 
@@ -26,5 +26,5 @@ Rakuten pays cash back by check or PayPal, or as Amex or Bilt points. BeFrugal p
 
 ## Is the Costco rate the same on every item?
 
-Each site states its own exclusions on its Costco page, and a rate can change within a day. These are the headline rates read once on December 22, 2026; the rate a site shows when you activate is the one that counts.
+Each site states its own exclusions on its Costco page, and a rate can change within a day. These are the headline rates read once on December 23, 2026; the rate a site shows when you activate is the one that counts.
 

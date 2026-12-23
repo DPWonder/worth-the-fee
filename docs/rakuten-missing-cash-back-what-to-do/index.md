@@ -11,12 +11,12 @@ For one store and one order: type the store and the day at https://itsworththefe
 | Question | Answer, as read on Rakuten's pages on December 22, 2026 |
 |---|---|
 | How long before it should show? | 24 to 48 hours as "processing"; travel can wait until the trip is over |
-| How long do you have to report it? | 90 days from the purchase (terms, section 10.4); less at some stores: 30 days at Best Buy, 45 at Lenovo and 60 at Lowe's, Nike, HP, Backcountry and iHerb |
+| How long do you have to report it? | 90 days from the purchase (terms, section 10.4); less at some stores: 30 days at Best Buy, 45 at Lenovo and Quill and 60 at Lowe's, Nike, HP, Backcountry and iHerb |
 | Where do you report it? | The Missing Cash Back form at rakuten.com/help/missing-cash-back, signed in |
 | Most common causes Rakuten lists | An excluded item, a coupon code not listed on Rakuten, an ad blocker or VPN, checkout in a different tab |
 | Is a claim guaranteed? | No. Rakuten checks the order with the store and decides |
 
-This page is information, not financial advice. The wait, the 90 days, the statuses and the list of causes were read again on Rakuten's pages on December 22, 2026 (the terms, updated December 10, 2026, give the 90 days in section 10.4). Each store's own time is read on its Rakuten page, newest reading December 22, 2026. The rest was read on November 25, 2026.
+This page is information, not financial advice. The wait, the 90 days, the statuses and the list of causes were read again on Rakuten's pages on December 22, 2026 (the terms, updated December 10, 2026, give the 90 days in section 10.4). Each store's own time is read on its Rakuten page, newest reading December 23, 2026. The rest was read on November 25, 2026.
 
 ## First, give it two days
 
@@ -76,10 +76,11 @@ What the form asks for and how long a review takes are not confirmed; the form s
 
 ## The claim window
 
-Rakuten's terms and conditions (section 10.4) tell members to report missing cash back within 90 days of the transaction. Its help articles state no deadline. A store can set a shorter time in its own terms on Rakuten, under "See all Terms & Exclusions". This site reads those terms; of the 24 stores read by December 22, 2026, these give less than 90 days:
+Rakuten's terms and conditions (section 10.4) tell members to report missing cash back within 90 days of the transaction. Its help articles state no deadline. A store can set a shorter time in its own terms on Rakuten, under "See all Terms & Exclusions". This site reads those terms; of the 415 stores read by December 23, 2026, these give less than 90 days:
 
 - **30 days from the order:** Best Buy. For a Black Friday order (November 27, 2026) the last day is December 27, 2026.
-- **45 days from the order:** Lenovo. For a Black Friday order (November 27, 2026) the last day is January 11, 2027.
+- **45 days from the order:** Lenovo, Quill. For a Black Friday order (November 27, 2026) the last day is January 11, 2027.
+- **45 days after the end of the order's month:** QVC. For a Black Friday order (November 27, 2026) the last day is January 14, 2027.
 - **60 days from the order:** Lowe's, Nike, HP, Backcountry, iHerb. For a Black Friday order (November 27, 2026) the last day is January 26, 2027.
 - **60 days after the end of the order's month:** HSN. For a Black Friday order (November 27, 2026) the last day is January 29, 2027.
 
@@ -106,7 +107,7 @@ If the missing order was the one meant to earn your $50 new-member bonus, [when 
 ## Quick answers
 
 **How long do you have to submit missing Rakuten cash back?**
-Rakuten's terms say within 90 days of the transaction. Some stores give less: 30 days at Best Buy, 45 at Lenovo and 60 at Lowe's, Nike, HP, Backcountry and iHerb. Rakuten's help pages state no deadline.
+Rakuten's terms say within 90 days of the transaction. Some stores give less: 30 days at Best Buy, 45 at Lenovo and Quill and 60 at Lowe's, Nike, HP, Backcountry and iHerb. Rakuten's help pages state no deadline.
 
 **Where do you submit missing cash back on Rakuten?**
 On the Missing Cash Back form at rakuten.com/help/missing-cash-back, after you sign in.

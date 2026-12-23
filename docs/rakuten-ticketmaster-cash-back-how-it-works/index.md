@@ -1,14 +1,14 @@
 # Rakuten Ticketmaster cash back today: up to 3%
 
 Source: https://itsworththefee.com/rakuten-ticketmaster-cash-back-how-it-works/
-Rates read: 2026-12-22
+Rates read: 2026-12-23
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On December 22, 2026, Rakuten's page for Ticketmaster showed up to 3% cash back. Rakuten's terms on that page, read December 11, 2026, say presales, the first 24 hours of an on-sale, add-ons and season tickets earn nothing, and only one purchase a month counts. It showed the same headline rate on all 24 days we read it since Nov 29. BeFrugal's page for Ticketmaster showed no cash back the same morning.
+On December 23, 2026, Rakuten's page for Ticketmaster showed up to 3% cash back. Rakuten's terms on that page, read December 11, 2026, say presales, the first 24 hours of an on-sale, add-ons and season tickets earn nothing, and only one purchase a month counts. It showed the same headline rate on all 25 days we read it since Nov 29. BeFrugal's page for Ticketmaster showed no cash back the same morning.
 
 ## What earns the top Rakuten rate at Ticketmaster?
 
-Rakuten's headline for Ticketmaster, up to 3%, is one line of a longer list. Read December 22, 2026, its page for the store gave these rates:
+Rakuten's headline for Ticketmaster, up to 3%, is one line of a longer list. Read December 23, 2026, its page for the store gave these rates:
 
 | Rate | On a $100 order | What earns it |
 |---|---|---|
@@ -21,6 +21,7 @@ The names in the table are Rakuten's own. Its terms on the same page can leave a
 
 | Day read | Headline rate |
 |---|---|
+| 2026-12-23 | Up to 3% |
 | 2026-12-22 | Up to 3% |
 | 2026-12-21 | Up to 3% |
 | 2026-12-20 | Up to 3% |
@@ -57,18 +58,18 @@ Read 2026-12-11.
 
 ## Does a first order at Ticketmaster count toward Rakuten's $50 bonus?
 
-**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed up to 3% at Ticketmaster on December 22, 2026: a $100 order earns at most $3.00 in cash back. Rakuten's terms for Ticketmaster, read December 11, 2026: presales, the first 24 hours of an on-sale, add-ons and season tickets earn nothing, and only one purchase a month counts. What earns nothing does not count toward the bonus. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
+**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed up to 3% at Ticketmaster on December 23, 2026: a $100 order earns at most $3.00 in cash back. Rakuten's terms for Ticketmaster, read December 11, 2026: presales, the first 24 hours of an on-sale, add-ons and season tickets earn nothing, and only one purchase a month counts. What earns nothing does not count toward the bonus. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
 
 ## Quick answers
 
 **What is the Rakuten cash back rate at Ticketmaster today?**
-On December 22, 2026, Rakuten's page for Ticketmaster showed up to 3% cash back. Rakuten's terms on that page, read December 11, 2026, say presales, the first 24 hours of an on-sale, add-ons and season tickets earn nothing, and only one purchase a month counts. It showed the same headline rate on all 24 days we read it since Nov 29. BeFrugal's page for Ticketmaster showed no cash back the same morning.
+On December 23, 2026, Rakuten's page for Ticketmaster showed up to 3% cash back. Rakuten's terms on that page, read December 11, 2026, say presales, the first 24 hours of an on-sale, add-ons and season tickets earn nothing, and only one purchase a month counts. It showed the same headline rate on all 25 days we read it since Nov 29. BeFrugal's page for Ticketmaster showed no cash back the same morning.
 
 **What is the highest Rakuten rate Ticketmaster has shown?**
-Every one of our 24 daily readings since November 29, 2026 showed up to 3% cash back, so there is no higher or lower reading to compare.
+Every one of our 25 daily readings since November 29, 2026 showed up to 3% cash back, so there is no higher or lower reading to compare.
 
 **How often does the Rakuten rate at Ticketmaster change?**
-In 24 daily readings since November 29, 2026, the headline changed 0 times. It has shown up to 3% cash back on every reading.
+In 25 daily readings since November 29, 2026, the headline changed 0 times. It has shown up to 3% cash back on every reading.
 
 **What is excluded from Rakuten cash back at Ticketmaster?**
 As read on December 11, 2026 from the terms on Rakuten's page for Ticketmaster: Purchases during a presale or in the first 24 hours of a public on-sale earn nothing. Add-ons such as ticket insurance, season tickets and Account Manager purchases earn nothing. Only one purchase per calendar month earns. Only US orders on the Ticketmaster US site, for standard or verified resale tickets.

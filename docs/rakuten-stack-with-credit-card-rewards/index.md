@@ -27,14 +27,14 @@ Rakuten is paid by the store for sending you there, and shares part of that with
 
 ## Worked examples at today's rates
 
-The Rakuten rates below are the ones its store pages showed on the morning of December 22, 2026, on a $200 order. A card adds its own layer on top: at an assumed 2%, $4.00 on the same $200, whatever the store. Use your own card's rate.
+The Rakuten rates below are the ones its store pages showed on the morning of December 23, 2026, on a $200 order. A card adds its own layer on top: at an assumed 2%, $4.00 on the same $200, whatever the store. Use your own card's rate.
 
-| Where | Rate read December 22 | Cash back on $200 | With the $50 for a new member |
+| Where | Rate read December 23 | Cash back on $200 | With the $50 for a new member |
 |---|---|---|---|
-| Macy's | 4% | $8 | $58 |
+| Ulta | up to 10% | up to $20 | up to $70 |
+| Macy's | 7% | $14 | $64 |
 | Kohl's | 2% | $4 | $54 |
 | Nike | 2% | $4 | $54 |
-| Ulta | 2% | $4 | $54 |
 | Target | 1% | $2 | $52 |
 
 Each store's own page: [Macy's](/rakuten-macys-cash-back-how-it-works/), [Ulta](/rakuten-ulta-cash-back-how-it-works/), [Nike](/rakuten-nike-cash-back-how-it-works/), [Kohl's](/rakuten-kohls-cash-back-how-it-works/), [Target](/rakuten-target-cash-back-how-it-works/). All stores are on [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/), and past readings in the [rate history](/rakuten-rate-history/).

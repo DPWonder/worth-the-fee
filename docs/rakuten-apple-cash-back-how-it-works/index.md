@@ -1,17 +1,17 @@
 # Rakuten Apple cash back: is Apple on Rakuten, and what is excluded?
 
 Source: https://itsworththefee.com/rakuten-apple-cash-back-how-it-works/
-Rate read from Rakuten: 2026-12-22
+Rate read from Rakuten: 2026-12-23
 Facts checked: 2026-12-13
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On December 22, 2026, Rakuten's page for Apple showed 2% cash back (2 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the same on all 29 days we read it since Nov 24). BeFrugal's page for Apple showed no cash back the same morning.
+On December 23, 2026, Rakuten's page for Apple showed 2% cash back (2 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the same on all 30 days we read it since Nov 24). BeFrugal's page for Apple showed no cash back the same morning.
 
 Yes, Apple is on Rakuten: 2% cash back on Sunday, December 13, 2026, the same as on all 20 mornings this site has read it since November 24, and only on accessories, Apple Refurbished products, AppleCare+ and Beats (terms read December 23). A new iPhone, Mac, iPad, Apple Watch or AirPods earns nothing.
 
 This page is information, not financial advice. Rates change daily, so check Apple's page on Rakuten on the day you buy. For this morning's rates at every store this site reads, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/), and for electronics stores only, [Rakuten electronics cash back today](/rakuten-electronics-cash-back-today/). On December 8, 2026, the three sites compared that morning showed Apple at 2% on Rakuten, 0.5% on Capital One Shopping and no cash back on BeFrugal; every store side by side is on [which cash back site pays most today](/which-cash-back-site-pays-most-today/).
 
-For a new Rakuten member, the joining offer is separate from Apple's rate: when checked on December 22, 2026, Rakuten's referral offer was a $50 bonus after joining and spending $50 on qualifying purchases within 90 days. The terms on Rakuten's refer-a-friend page, read December 22, 2026, give 11:59 PM Pacific on December 31, 2026 as the last moment to join.
+For a new Rakuten member, the joining offer is separate from Apple's rate: when checked on December 23, 2026, Rakuten's referral offer was a $50 bonus after joining and spending $50 on qualifying purchases within 90 days. The terms on Rakuten's refer-a-friend page, read December 23, 2026, give 11:59 PM Pacific on December 31, 2026 as the last moment to join.
 
 ## What Rakuten's Apple page showed on December 2, 2026
 
@@ -66,10 +66,10 @@ Apple's 2% did not move on any day, including Black Friday and Cyber Monday. The
 
 Electronics stores in this site's daily list, highest rate first:
 
-| Store | Rakuten's rate, December 22 |
+| Store | Rakuten's rate, December 23 |
 |---|---|
+| Best Buy (not on Apple products) | up to 10% |
 | LG | 10% |
-| Best Buy (not on Apple products) | up to 9% |
 | Canon | 5% |
 | Acer | 3% |
 | HP | up to 3% |
@@ -138,7 +138,7 @@ Rakuten cash back comes on top of whatever the card earns; see [stacking with ca
 
 ## Does a first order at Apple count toward Rakuten's $50 bonus?
 
-**Not with a new iPhone, iPad, Mac, Apple Watch or AirPods: they earn nothing.** What earns nothing does not count toward the $50. Accessories, Apple Refurbished products, AppleCare+ paid up front and Beats earn the rate, and one order with $50 or more of them is enough (Rakuten's terms for Apple, read December 2, 2026). Rakuten showed 2% at Apple on December 22, 2026. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
+**Not with a new iPhone, iPad, Mac, Apple Watch or AirPods: they earn nothing.** What earns nothing does not count toward the $50. Accessories, Apple Refurbished products, AppleCare+ paid up front and Beats earn the rate, and one order with $50 or more of them is enough (Rakuten's terms for Apple, read December 2, 2026). Rakuten showed 2% at Apple on December 23, 2026. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
 
 ## Quick answers
 

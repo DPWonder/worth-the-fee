@@ -1,11 +1,11 @@
 # Rakuten Staples cash back: does it work, and what is excluded?
 
 Source: https://itsworththefee.com/rakuten-staples-cash-back-how-it-works/
-Rate read from Rakuten: 2026-12-22
+Rate read from Rakuten: 2026-12-23
 Facts checked: 2026-12-22
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On December 22, 2026, Rakuten's page for Staples showed up to 4% cash back (up to 4 Membership Rewards points per dollar if your Rakuten account is set to Amex points; our 29 daily readings since Nov 24 range from 2% to up to 15%). BeFrugal's page for Staples showed 9% cash back the same morning.
+On December 23, 2026, Rakuten's page for Staples showed up to 4% cash back (up to 4 Membership Rewards points per dollar if your Rakuten account is set to Amex points; our 30 daily readings since Nov 24 range from 2% to up to 15%). BeFrugal's page for Staples showed 2.4% cash back the same morning.
 
 Yes. On Tuesday, December 22, 2026, Rakuten's Staples page showed up to 4% cash back, up from 2% on December 21. On Saturday, December 19, 2026, Rakuten's Staples page showed 2% cash back, down from up to 4% on December 18. On Tuesday, December 15, 2026, Rakuten's Staples page showed up to 4% cash back, down from up to 10% on December 14. On Monday, December 14, it showed up to 10% cash back, after 2% on December 2 to 13 and up to 10% on December 1. Computers, laptops, desktops, tablets, HP printers, e-readers and gift cards earn nothing.
 
@@ -13,7 +13,7 @@ This page is information, not financial advice. Rates change daily, so check the
 
 ## What earns the top Rakuten rate at Staples?
 
-Rakuten's headline for Staples, up to 4%, is one line of a longer list. Read December 22, 2026, its page for the store gave these rates:
+Rakuten's headline for Staples, up to 4%, is one line of a longer list. Read December 23, 2026, its page for the store gave these rates:
 
 | Rate | On a $100 order | What earns it |
 |---|---|---|
@@ -91,7 +91,7 @@ The posting line says cash back is added to the Rakuten account "in a few days".
 
 ## Does a first order at Staples count toward Rakuten's $50 bonus?
 
-**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed up to 4% at Staples on December 22, 2026: a $100 order earns at most $4.00 in cash back. At Staples, computers, laptops, tablets, HP printers, e-readers and gift cards earn nothing. What earns nothing does not count toward the bonus. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
+**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed up to 4% at Staples on December 23, 2026: a $100 order earns at most $4.00 in cash back. At Staples, computers, laptops, tablets, HP printers, e-readers and gift cards earn nothing. What earns nothing does not count toward the bonus. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
 
 ## Quick answers
 

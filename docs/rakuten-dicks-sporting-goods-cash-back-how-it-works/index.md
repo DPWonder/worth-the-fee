@@ -1,11 +1,11 @@
 # Rakuten Dick's Sporting Goods cash back: does it work, and what is excluded?
 
 Source: https://itsworththefee.com/rakuten-dicks-sporting-goods-cash-back-how-it-works/
-Rate read from Rakuten: 2026-12-22
+Rate read from Rakuten: 2026-12-23
 Facts checked: 2026-12-16
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On December 22, 2026, Rakuten's page for Dick's Sporting Goods showed up to 2% cash back (up to 2 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the lowest of our 29 daily readings since Nov 24). BeFrugal's page for Dick's Sporting Goods showed up to 7% cash back the same morning.
+On December 23, 2026, Rakuten's page for Dick's Sporting Goods showed up to 2% cash back (up to 2 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the lowest of our 30 daily readings since Nov 24). BeFrugal's page for Dick's Sporting Goods showed up to 2% cash back the same morning.
 
 Yes. On Wednesday, December 16, 2026, Rakuten showed Dick's Sporting Goods at up to 2%, the same label as on December 15. On Monday, December 14, 2026, Rakuten's Dick's Sporting Goods page showed 2% cash back, the same since December 12, after 9% on December 9 to 11 and 2% on December 1 to 8. On November 22, 2026, it showed 9%, raised from a usual 2%. Gift cards, extended warranties, services, three named brands, the part of an order paid with rewards and bulk orders are excluded.
 
@@ -13,7 +13,7 @@ This page is information, not financial advice. Rates change daily, so check the
 
 ## What earns the top Rakuten rate at Dick's Sporting Goods?
 
-Rakuten's headline for Dick's Sporting Goods, up to 2%, is one line of a longer list. Read December 22, 2026, its page for the store gave these rates:
+Rakuten's headline for Dick's Sporting Goods, up to 2%, is one line of a longer list. Read December 23, 2026, its page for the store gave these rates:
 
 | Rate | On a $100 order | What earns it |
 |---|---|---|
@@ -86,7 +86,7 @@ The page says cash back is added to the Rakuten account the same day, as pending
 
 ## Does a first order at Dick's Sporting Goods count toward Rakuten's $50 bonus?
 
-**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed up to 2% at Dick's Sporting Goods on December 22, 2026: a $100 order earns at most $2.00 in cash back. Rakuten's terms for Dick's Sporting Goods, read December 23, 2026: gift cards, warranties, services and Huckberry or Yeezy items earn nothing, and neither do 15 or more of one item. The part of an order paid with a gift card earns nothing at Dick's Sporting Goods, by Rakuten's help page read December 22, 2026. What earns nothing does not count toward the bonus. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
+**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed up to 2% at Dick's Sporting Goods on December 23, 2026: a $100 order earns at most $2.00 in cash back. Rakuten's terms for Dick's Sporting Goods, read December 23, 2026: gift cards, warranties, services and Huckberry or Yeezy items earn nothing, and neither do 15 or more of one item. The part of an order paid with a gift card earns nothing at Dick's Sporting Goods, by Rakuten's help page read December 22, 2026. What earns nothing does not count toward the bonus. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
 
 ## Quick answers
 

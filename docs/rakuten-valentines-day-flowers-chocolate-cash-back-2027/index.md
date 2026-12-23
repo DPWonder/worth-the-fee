@@ -6,6 +6,8 @@ Publisher: Worth the Fee (independent; some pages end with a disclosed referral 
 
 Valentine's Day 2027 is Sunday, February 14. On the morning of December 4, 2026, Rakuten paid 22% at Teleflora, 15% at FTD and 15% at ProFlowers, the three highest flower rates this site tracks; 1-800-Flowers showed 5% on December 3. Chocolate and gift baskets were lower: Godiva 2.5% (10% two days earlier), Harry & David 2.5%, Shari's Berries 2%.
 
+Headline rates in the reading of December 23, 2026: Teleflora 25%, ProFlowers 15%. The rest of this page is as checked on December 22, 2026.
+
 This page is information, not financial advice. These are December readings; February rates will differ, and the rate on the store's Rakuten page when you start the trip is the one that counts. Today's readings for every tracked store are on [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
 ## The readings

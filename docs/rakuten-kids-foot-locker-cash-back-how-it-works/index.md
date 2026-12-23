@@ -1,15 +1,16 @@
 # Rakuten Kids Foot Locker cash back today: 3%
 
 Source: https://itsworththefee.com/rakuten-kids-foot-locker-cash-back-how-it-works/
-Rates read: 2026-12-22
+Rates read: 2026-12-23
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On December 22, 2026, Rakuten's page for Kids Foot Locker showed 3% cash back. Rakuten's terms on that page, read December 10, 2026, say Jordan Retro, New Balance 550 and several Nike lines earn nothing, and so do 5 or more of one item. That is the lowest of our 20 daily readings since Dec 3; the highest was 10%, last seen Dec 14.
+On December 23, 2026, Rakuten's page for Kids Foot Locker showed 3% cash back. Rakuten's terms on that page, read December 10, 2026, say Jordan Retro, New Balance 550 and several Nike lines earn nothing, and so do 5 or more of one item. That is the lowest of our 21 daily readings since Dec 3; the highest was 10%, last seen Dec 14.
 
 ## Every reading of Kids Foot Locker
 
 | Day read | Headline rate |
 |---|---|
+| 2026-12-23 | 3% |
 | 2026-12-22 | 3% |
 | 2026-12-21 | 9% |
 | 2026-12-20 | 9% |
@@ -42,18 +43,18 @@ Read 2026-12-10.
 
 ## Does a first order at Kids Foot Locker count toward Rakuten's $50 bonus?
 
-**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed 3% at Kids Foot Locker on December 22, 2026: a $100 order earns $3.00 in cash back and more than covers the $50 to spend. Rakuten's terms for Kids Foot Locker, read December 10, 2026: Jordan Retro, New Balance 550 and several Nike lines earn nothing, and so do 5 or more of one item. What earns nothing does not count toward the bonus. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
+**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed 3% at Kids Foot Locker on December 23, 2026: a $100 order earns $3.00 in cash back and more than covers the $50 to spend. Rakuten's terms for Kids Foot Locker, read December 10, 2026: Jordan Retro, New Balance 550 and several Nike lines earn nothing, and so do 5 or more of one item. What earns nothing does not count toward the bonus. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
 
 ## Quick answers
 
 **What is the Rakuten cash back rate at Kids Foot Locker today?**
-On December 22, 2026, Rakuten's page for Kids Foot Locker showed 3% cash back. Rakuten's terms on that page, read December 10, 2026, say Jordan Retro, New Balance 550 and several Nike lines earn nothing, and so do 5 or more of one item. That is the lowest of our 20 daily readings since Dec 3; the highest was 10%, last seen Dec 14.
+On December 23, 2026, Rakuten's page for Kids Foot Locker showed 3% cash back. Rakuten's terms on that page, read December 10, 2026, say Jordan Retro, New Balance 550 and several Nike lines earn nothing, and so do 5 or more of one item. That is the lowest of our 21 daily readings since Dec 3; the highest was 10%, last seen Dec 14.
 
 **What is the highest Rakuten rate Kids Foot Locker has shown?**
-The highest of our 20 daily readings since December 3, 2026 is 10% cash back, last seen December 14, 2026. The lowest is 3% cash back, last seen December 22, 2026.
+The highest of our 21 daily readings since December 3, 2026 is 10% cash back, last seen December 14, 2026. The lowest is 3% cash back, last seen December 23, 2026.
 
 **How often does the Rakuten rate at Kids Foot Locker change?**
-In 20 daily readings since December 3, 2026, the headline changed 9 times. It has shown 3% cash back since December 22, 2026.
+In 21 daily readings since December 3, 2026, the headline changed 9 times. It has shown 3% cash back since December 22, 2026.
 
 **What is excluded from Rakuten cash back at Kids Foot Locker?**
 As read on December 10, 2026 from the terms on Rakuten's page for Kids Foot Locker: New Balance 550, Jordan Retro, Nike LeBron, Nike Kyrie, Nike Foamposite, Nike Kobe and Nike PG shoes earn nothing. Most gift card purchases earn nothing. Five or more of the same item in one order earn nothing, and neither do orders the store treats as for resale. A coupon code not listed on Rakuten may void the cash back.
