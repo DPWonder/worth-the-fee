@@ -539,13 +539,16 @@ def _link_in(b, built):
         f = b.OUT / hubslug / "index.html"
         if not f.exists():
             continue
-        page, mark = f.read_text(), '<div class="qgrid">'
+        page = f.read_text()
+        mark = '<div class="qgrid">'
         cards = "".join(
             f'<a class="qcard" href="{b.BASE}{c["path"]}"><span class="tag">Read daily</span><strong>{b.esc(title)}</strong>'
             f'<span class="desc">{b.esc(desc)}</span><span class="more">Read the answer &rarr;</span></a>'
             for c, (title, s1, desc) in built
             if b.TOPICS[c.get("topic", "more")]["slug"] == hubslug and f'href="{b.BASE}{c["path"]}"' not in page)
-        if mark in page and cards:
+        if b.DAILY_CARDS in page:   # behind the cards that come first on that page (12-22)
+            f.write_text(page.replace(b.DAILY_CARDS, cards, 1))
+        elif mark in page and cards:
             f.write_text(page.replace(mark, mark + cards, 1))
 
 

@@ -3494,6 +3494,13 @@ MENU_LATER = {"rakuten-best-buy-cash-back-how-it-works": "2026-12-23",
 RK_FIRST = True
 RK_HUB_FIRST = [r"rakuten-referral-link-[a-z]+-20\d\d", r"rakuten-sign-up-bonus-[a-z]+-20\d\d", "is-the-rakuten-50-bonus-real", "how-to-sign-up-for-rakuten",
                 "rakuten-bonus-qualifying-purchase-what-counts", "rakuten-when-do-you-get-paid"]
+# Owner 2026-12-22: "More cash back" stands third in the phone menu since 4:20 PM, and the page behind it had no way to join anything, opened with a receipt
+# app and showed the comparison of the five sign-up bonuses as its 17th card. It gets the standard join block of the two other sites, and that comparison is
+# its first card; the two cards read daily follow behind these (extras_offers.py puts them where DAILY_CARDS stands). Undo: MORE_FIRST = False.
+MORE_FIRST = True
+MORE_HUB_FIRST = ["cash-back-sign-up-bonuses-compared", r"capital-one-shopping-referral-link-[a-z]+-20\d\d", r"befrugal-referral-link-[a-z]+-20\d\d", "befrugal-vs-rakuten",
+                  r"best-cash-back-site-20\d\d"]
+DAILY_CARDS = "<!--daily cards-->"
 
 
 def topic_menu(path):
@@ -5129,6 +5136,8 @@ def build():
             items = sorted(items, key=lambda p: 0 if re.search(r"-referral-link-[a-z]+-20\d\d$", p["slug"]) else 1)
         if key == "rakuten" and RK_FIRST:
             items = sorted(items, key=lambda p: next((i for i, s in enumerate(RK_HUB_FIRST) if re.fullmatch(s, p["slug"])), 99))
+        if key == "more" and MORE_FIRST:
+            items = sorted(items, key=lambda p: next((i for i, s in enumerate(MORE_HUB_FIRST) if re.fullmatch(s, p["slug"])), 99))
         daily = daily_block_html(chase_last=RK_FIRST) if key == "rakuten" else daily_block_html(chase_only=True) if key == "chase" else ""
         ld = {"@context": "https://schema.org", "@type": "ItemList", "name": t["label"],
               "itemListElement": [{"@type": "ListItem", "position": i + 1, "name": p["title"], "url": SITE + p["slug"] + "/"}
@@ -5150,10 +5159,12 @@ def build():
                         f'{amex_tokens("The Amex Platinum offer, read {{amexpub:day}} on the public card page: {{amexpub:platinum}}.")} Amex shows you your own offer first. '
                         f'<a href="{BASE}amex-platinum-referral-link-december-2026/">Amex Platinum referral link against the public offer</a></p>')
         # the join block stands above the daily pages, its paragraph for people who are members already below them
-        join, line, member = (mini_cta(["rakuten"]) if key == "rakuten" and RK_FIRST else "").partition('<p class="fine member">')
+        join, line, member = (mini_cta(["rakuten"]) if key == "rakuten" and RK_FIRST else mini_cta(["capitaloneshopping", "befrugal"]) if key == "more" and MORE_FIRST
+                              else "").partition('<p class="fine member">')
+        lead = sum(1 for p in items if any(re.fullmatch(s, p["slug"]) for s in MORE_HUB_FIRST)) if key == "more" and MORE_FIRST else 0
         content = (f'<div class="wrap"><section class="hubhead"><p class="eyebrow">Topic</p><h1>{esc(t["label"])}</h1>'
                    f'<p class="lede">{esc(t["blurb"])}</p>{join}{hubnote}{daily}{line}{member}</section>'
-                   f'<div class="qgrid">{"".join(qcard(p) for p in items)}</div></div>')
+                   f'<div class="qgrid">{"".join(qcard(p) for p in items[:lead])}{DAILY_CARDS if lead else ""}{"".join(qcard(p) for p in items[lead:])}</div></div>')
         write(t["slug"] + "/index.html", layout(f'{t["label"]}: is it worth it? | {NAME}', t["blurb"], content, t["slug"] + "/",
                                                 f'<script type="application/ld+json">{json.dumps(ld)}</script>'))
 
