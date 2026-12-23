@@ -5343,7 +5343,7 @@ var rows=document.getElementById('calcrows');
 function money(n){{return (n<0?'-':'')+'$'+Math.abs(Math.round(n)).toLocaleString('en-US');}}
 function draw(k){{cur=k;state={{}};used=false;var c=D[k],h='';
  c.credits.forEach(function(r,i){{state[i]=0;
-  h+='<div class="calcrow"><div><strong>'+r[0]+'</strong><span>Up to $'+r[1]+' a year. '+r[2]+'</span></div><div class="seg" data-i="'+i+'">'+
+  h+='<div class="calcrow"><div><strong>'+r[0]+'</strong><span>Up to $'+r[1]+' a year. '+r[2].charAt(0).toUpperCase()+r[2].slice(1)+'</span></div><div class="seg" data-i="'+i+'">'+
    '<button type="button" data-v="0" class="on">None</button><button type="button" data-v="0.5">Half</button><button type="button" data-v="1">All</button></div></div>';}});
  rows.innerHTML=h;
  document.querySelectorAll('.calctabs button').forEach(function(b){{b.classList.toggle('on',b.getAttribute('data-card')===k);}});
