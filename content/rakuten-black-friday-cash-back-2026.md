@@ -13,7 +13,7 @@ Rakuten's sale of December 5 was a different one: its promotions page was headed
 
 The rest of this page is the record of Black Friday weekend 2026, kept as read on each day.
 
-Yes, and three days later Rakuten's raised rates were higher, not lower. On the morning of Monday, November 30, 2026 (Cyber Monday), Rakuten's Black Friday page carried the Cyber Monday offer: 15% cash back at 600+ stores, up from 12% at 200+ on November 29. Macy's was back at its Black Friday 15%, and of 75 stores this site read on both mornings, 27 paid more on Cyber Monday than on Black Friday, 43 the same and 5 less.
+Yes, and three days later Rakuten's raised rates were higher, not lower. On the morning of Monday, November 30, 2026 (Cyber Monday), Rakuten's Black Friday page carried the Cyber Monday offer: 15% cash back at 600+ stores, up from 12% at 200+ on November 29. Macy's was back at its Black Friday 15%, and of 77 stores this site read on both mornings, 27 paid more on Cyber Monday than on Black Friday, 45 the same and 5 less.
 
 These are the readings of November 30, 2026; today: [is Rakuten having a sale today](/is-rakuten-having-a-sale-today/). After them, by Rakuten's blog, came [five brands at 20% to 22%, one a day from December 2 to 6](/rakuten-holiday-big-deal-reveal-part-2-2026/).
 
@@ -110,7 +110,7 @@ These dates are worked out from Rakuten's typical range. More in [when Rakuten p
 Yes. On Black Friday, November 27, 2026, its Black Friday page showed 12% at more than 600 stores; on November 28 and 29 the count read 200+.
 
 **Do Rakuten Black Friday rates last all weekend?**
-Not at every store. On November 28, 24 of 77 tracked stores paid less than on Black Friday. On Cyber Monday, November 30, of 75 stores read both days, 27 paid more than on Black Friday, 43 the same and 5 less.
+Not at every store. On November 28, 24 of 77 tracked stores paid less than on Black Friday. On Cyber Monday, November 30, of 77 stores read both days, 27 paid more than on Black Friday, 45 the same and 5 less.
 
 **When will Black Friday cash back be paid?**
 On February 15 or May 15, 2027, depending on when the store confirms the order.

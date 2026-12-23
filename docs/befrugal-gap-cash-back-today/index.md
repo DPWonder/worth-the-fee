@@ -16,6 +16,8 @@ On December 23, 2026, BeFrugal's Gap page showed a headline rate of 9%; Rakuten'
 
 BeFrugal's rate for every order was the higher of the two that morning, by 2 percentage points.
 
+By BeFrugal's terms, read December 23, 2026, gift cards, baby gear, designer collaborations and items of other sellers earn nothing.
+
 ## Every BeFrugal reading on file for Gap
 
 - 2026-12-23: 9%

@@ -15,6 +15,8 @@ On December 23, 2026, BeFrugal's CVS page showed a headline rate of 15%; Rakuten
 
 BeFrugal's headline rate was the higher of the two that morning, by 12 percentage points.
 
+By BeFrugal's terms, read December 23, 2026, gift cards, pharmacy orders, orders in the CVS app and orders on which ExtraBucks Rewards are used earn nothing.
+
 ## Every BeFrugal reading on file for CVS
 
 - 2026-12-23: 15%

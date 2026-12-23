@@ -70,6 +70,8 @@ At most stores yes, by their terms. It earns nothing at eight of the 235 stores 
 
 The other 227 do not name clearance or final sale. Cash back is then figured on the price after the discount, unless a store rules discounted orders out, as The North Face does. Men's Wearhouse contradicts itself: its rate list gave clearance 2% on December 23. An outside coupon code may void cash back anywhere.
 
+BeFrugal, another cash back site, is stricter about it. By its terms, read December 23, 2026, clearance earns nothing at American Eagle, Casper, Fanatics, GameStop, Lids, the NBA Store and the NFL Shop, clearance and sale items at Neiman Marcus, sale items at Anthropologie, items marked down by half or more at Foot Locker, Champs Sports and Shopbop, and by 40% or more at Skechers.
+
 Outlet and refurbished goods, same reading:
 
 | Store | Earns nothing |

@@ -4,14 +4,14 @@ Source: https://itsworththefee.com/rakuten-missing-cash-back-what-to-do/
 Facts checked: 2026-12-22
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-If your Rakuten cash back is missing, wait 48 hours, check the store's exclusions, then file Rakuten's Missing Cash Back form: as read on December 13, 2026, Rakuten's terms give you 90 days from the purchase, and Best Buy's listing gives only 30. It usually goes missing for one of two reasons: the click from Rakuten to the store was lost, or the item or order was excluded.
+If your Rakuten cash back is missing, wait 48 hours, check the store's exclusions, then file Rakuten's Missing Cash Back form: as read on December 22, 2026, Rakuten's terms give you 90 days from the purchase, and Best Buy's listing gives only 30. It usually goes missing for one of two reasons: the click from Rakuten to the store was lost, or the item or order was excluded.
 
 For one store and one order: type the store and the day at https://itsworththefee.com/rakuten-missing-cash-back-what-to-do/#claim and the page shows the last day to report it, the rate on that morning and what earns nothing there.
 
 | Question | Answer, as read on Rakuten's pages on December 22, 2026 |
 |---|---|
 | How long before it should show? | 24 to 48 hours as "processing"; travel can wait until the trip is over |
-| How long do you have to report it? | 90 days from the purchase (terms, section 10.4); less at some stores: 30 days at Best Buy, 45 at Lenovo and Quill and 60 at Lowe's, Nike, HP, Backcountry and iHerb |
+| How long do you have to report it? | 90 days from the purchase (terms, section 10.4); less at some stores: 30 days at Best Buy, 45 at Lenovo and Quill, 60 at Lowe's, Nike, HP, Backcountry and iHerb, and from the end of the month of the order 45 at QVC and 60 at HSN |
 | Where do you report it? | The Missing Cash Back form at rakuten.com/help/missing-cash-back, signed in |
 | Most common causes Rakuten lists | An excluded item, a coupon code not listed on Rakuten, an ad blocker or VPN, checkout in a different tab |
 | Is a claim guaranteed? | No. Rakuten checks the order with the store and decides |
@@ -122,7 +122,7 @@ If the missing order was the one meant to earn your $50 new-member bonus, [when 
 ## Quick answers
 
 **How long do you have to submit missing Rakuten cash back?**
-Rakuten's terms say within 90 days of the transaction. Some stores give less: 30 days at Best Buy, 45 at Lenovo and Quill and 60 at Lowe's, Nike, HP, Backcountry and iHerb. Rakuten's help pages state no deadline.
+Rakuten's terms say within 90 days of the transaction. Some stores give less: 30 days at Best Buy, 45 at Lenovo and Quill, 60 at Lowe's, Nike, HP, Backcountry and iHerb, and from the end of the month of the order 45 at QVC and 60 at HSN. Rakuten's help pages state no deadline.
 
 **Where do you submit missing cash back on Rakuten?**
 On the Missing Cash Back form at rakuten.com/help/missing-cash-back, after you sign in.

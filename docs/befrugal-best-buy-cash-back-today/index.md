@@ -31,7 +31,7 @@ The names in the table are BeFrugal's own. Its terms also name laptops in genera
 | BeFrugal | Up to 20% | Up to 15% |
 | Rakuten | Up to 10% | Up to 9% |
 
-BeFrugal's top rate was the higher of the two that morning, by 10 percentage points. Rakuten's 10% is for "Backbone Labs Handheld Gaming" and 1 more line of its list only; the rest of its list earns 1% to 9%. BeFrugal's 20% is for "ASUS Snapdragon SKUs" only; the rest of its list earns 1% to 15%. So on other items Rakuten can pay as much or more.
+BeFrugal's top rate was the higher of the two that morning, by 10 percentage points. Rakuten's 10% is for "Backbone Labs Handheld Gaming" and 1 more line of its list only; the rest of its list earns 1% to 9%. BeFrugal's 20% is for "ASUS Snapdragon SKUs" only; the rest of its list earns 1% to 15%. So on other items Rakuten can pay more.
 
 ## Every BeFrugal reading on file for Best Buy
 
@@ -70,7 +70,7 @@ How BeFrugal's sign-up bonus works: https://itsworththefee.com/befrugal-sign-up-
 On December 23, 2026, BeFrugal's Best Buy page showed a headline rate of up to 20%; Rakuten's showed up to 10% the same morning. An "up to" rate is a ceiling: it applies to some items or categories only, and most earn less. A rate can change within a day, so the rate BeFrugal shows when you activate is the one that counts.
 
 **Does BeFrugal or Rakuten show more cash back at Best Buy today?**
-On December 23, 2026, BeFrugal's Best Buy page showed up to 20% and Rakuten's showed up to 10%. BeFrugal's top rate was the higher of the two that morning, by 10 percentage points. Rakuten's 10% is for "Backbone Labs Handheld Gaming" and 1 more line of its list only; the rest of its list earns 1% to 9%. BeFrugal's 20% is for "ASUS Snapdragon SKUs" only; the rest of its list earns 1% to 15%. So on other items Rakuten can pay as much or more.
+On December 23, 2026, BeFrugal's Best Buy page showed up to 20% and Rakuten's showed up to 10%. BeFrugal's top rate was the higher of the two that morning, by 10 percentage points. Rakuten's 10% is for "Backbone Labs Handheld Gaming" and 1 more line of its list only; the rest of its list earns 1% to 9%. BeFrugal's 20% is for "ASUS Snapdragon SKUs" only; the rest of its list earns 1% to 15%. So on other items Rakuten can pay more.
 
 **Has BeFrugal's rate at Best Buy changed since the reading before?**
 BeFrugal's headline rate at Best Buy was up to 15% on December 22, 2026 and up to 20% on December 23, 2026. That is up 5 percentage points. 23 daily readings are on file for this store.

@@ -69,7 +69,10 @@ def _said(most):
         if start == "order":
             more = len(stores) - most
             parts.append(f"{days}{'' if parts else ' days'} at {_and(stores[:most] + ([f'{more} more stores'] if more > 1 else stores[most:]))}")
-    return _and(parts) if parts else ""
+    late = [f"{days} at {_and(stores)}" for days, start, stores in _groups() if start == "month"]      # owner 2026-12-23: these two count from the end of the order's month and were left out
+    if not late:
+        return _and(parts) if parts else ""
+    return (", ".join(parts) + ", and " if parts else "days: ") + f"from the end of the month of the order {_and(late)}"
 
 
 def tokens(text, where=""):

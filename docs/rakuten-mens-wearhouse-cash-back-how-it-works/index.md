@@ -15,7 +15,7 @@ Rakuten's headline for Men's Wearhouse, up to 2.5%, is one line of a longer list
 | 2.5% | $2.50 | All other items that are not excluded |
 | 2% | $2.00 | Clearance Items |
 
-The names in the table are Rakuten's own. Its terms on the same page can leave an item out as well, and a rate can change within a day, so what the page shows when you activate is what counts.
+The names in the table are Rakuten's own. Rakuten's terms for Men's Wearhouse, read December 23, 2026, say that clearance items earn nothing, although the table gives them a rate, so do not count on it. BeFrugal's list gives them 3%. A rate can change within a day, so what the page shows when you activate is what counts.
 
 ## Every reading of Men's Wearhouse
 

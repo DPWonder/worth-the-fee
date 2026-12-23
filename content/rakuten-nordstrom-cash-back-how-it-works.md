@@ -65,7 +65,7 @@ Taxes and shipping do not count.
 
 ## Do outlet stores earn Rakuten cash back too?
 
-Many outlet stores do, at rates of their own: on {{rates_read}}, Rakuten showed {{rate:Nordstrom Rack}} at Nordstrom Rack, {{rate:Coach Outlet}} at Coach Outlet, {{rate:Michael Kors Outlet}} at Michael Kors Outlet, {{rate:Gap Factory}} at Gap Factory and {{rate:Banana Republic Factory}} at Banana Republic Factory, while {{nocash:Saks Off 5th}}. Each leaves something out, by its Rakuten terms of December 23, 2026:
+Many outlet stores do, at rates of their own: on {{rates_read}}, Rakuten showed {{rate:Nordstrom Rack}} at Nordstrom Rack, {{rate:Coach Outlet}} at Coach Outlet, {{rate:Michael Kors Outlet}} at Michael Kors Outlet, {{rate:Gap Factory}} at Gap Factory and {{rate:Banana Republic Factory}} at Banana Republic Factory, while {{nocash:Saks Off 5th}}. Four of them name what they leave out, in their Rakuten terms of December 23, 2026:
 
 | Outlet | Earns nothing |
 |---|---|

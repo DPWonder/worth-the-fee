@@ -50,7 +50,7 @@ def problems(root=ROOT / "docs"):
                         rated.setdefault(n, f'sentence "{s[:70]}"')
         for s in sents:
             mm = re.search(r"([^.;:]*?)\s(?:all )?earns? (?:nothing|no cash back)\b", s)
-            if not mm or HEDGE.search(s):
+            if not mm or HEDGE.search(s) or s.startswith("By BeFrugal") and not f.parent.name.startswith("befrugal-"):      # another site's rule beside Rakuten's rates is no contradiction (owner 2026-12-23)
                 continue
             # Only an item named bare in the list ("Laptops, desktops, ... earn nothing") is a flat statement about it;
             # "Beats headphones" or "hotels in Asia" is a narrower thing and is not compared.

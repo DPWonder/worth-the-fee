@@ -8,7 +8,7 @@ On December 23, 2026, BeFrugal's Expedia page showed a headline rate of up to 11
 
 ## What earns the top BeFrugal rate at Expedia?
 
-BeFrugal's standard rate for Expedia, up to 6%, is one line of a longer list. Read December 23, 2026, its page and the terms behind it gave these rates for every order; a new member's first order earns more, up to 11% for a new member's first order (at most $6 extra), then up to 6%:
+BeFrugal's standard rate for Expedia, up to 6%, is one line of a longer list. Its page shows up to 11% for a new member's first order (at most $6 extra), then up to 6%. Read December 23, 2026, the page and the terms behind it gave these standard rates:
 
 | Rate | On a $100 order | What earns it |
 |---|---|---|
@@ -18,17 +18,17 @@ BeFrugal's standard rate for Expedia, up to 6%, is one line of a longer list. Re
 | 2% | $2.00 | Package Booking; Car Rental |
 | $2 | a flat amount | Airfare |
 
-The names in the table are BeFrugal's own. Its terms on the same page can leave an item out as well, and a rate can change within a day, so what the page shows when you activate is what counts.
+The names in the table are BeFrugal's own. By BeFrugal's terms, read December 23, 2026, orders with a coupon code and orders in the Expedia app earn nothing, and a cruise earns on a part of its fare only. A rate can change within a day, so what the page shows when you activate is what counts.
 
 ## BeFrugal and Rakuten at Expedia on December 23, 2026
 
 | Site | Rate on Dec 23 | Rate on Dec 22 |
 |---|---|---|
 | BeFrugal, the figure on its page | Up to 11% | Up to 11% |
-| BeFrugal, every order (top rate) | Up to 6% | Up to 6% |
+| BeFrugal, top rate (some orders only) | Up to 6% | Up to 6% |
 | Rakuten | Up to 3% | Up to 3% |
 
-BeFrugal's top rate was the higher of the two that morning, by 3 percentage points. Rakuten's 3% is for "Cruises", "Hotels and Homes" and 1 more line of its list only; the rest of its list earns 1% to 2%. BeFrugal's 6% is for "Cruise" only; the rest of its list earns 2% to 5%. So on other items Rakuten can pay as much or more.
+BeFrugal's top rate was the higher of the two that morning, by 3 percentage points. Rakuten's 3% is for "Hotels and Homes" and "Things to Do" only; the rest of its list earns 1% to 2%. Its list shows 3% for cruises too, but its terms leave them out. BeFrugal's 6% is for "Cruise" only; the rest of its list earns 2% to 5%.
 
 ## Every BeFrugal reading on file for Expedia
 
@@ -67,7 +67,7 @@ How BeFrugal's sign-up bonus works: https://itsworththefee.com/befrugal-sign-up-
 On December 23, 2026, BeFrugal's Expedia page showed a headline rate of up to 11%; Rakuten's showed up to 3% the same morning. BeFrugal's figure is for a new member's first order (at most $6 extra), then up to 6%. An "up to" rate is a ceiling: it applies to some items or categories only, and most earn less. A rate can change within a day, so the rate BeFrugal shows when you activate is the one that counts.
 
 **Does BeFrugal or Rakuten show more cash back at Expedia today?**
-On December 23, 2026, BeFrugal's Expedia page showed up to 11% and Rakuten's showed up to 3%. BeFrugal's top rate was the higher of the two that morning, by 3 percentage points. Rakuten's 3% is for "Cruises", "Hotels and Homes" and 1 more line of its list only; the rest of its list earns 1% to 2%. BeFrugal's 6% is for "Cruise" only; the rest of its list earns 2% to 5%. So on other items Rakuten can pay as much or more.
+On December 23, 2026, BeFrugal's Expedia page showed up to 11% and Rakuten's showed up to 3%. BeFrugal's top rate was the higher of the two that morning, by 3 percentage points. Rakuten's 3% is for "Hotels and Homes" and "Things to Do" only; the rest of its list earns 1% to 2%. Its list shows 3% for cruises too, but its terms leave them out. BeFrugal's 6% is for "Cruise" only; the rest of its list earns 2% to 5%.
 
 **Has BeFrugal's rate at Expedia changed since the reading before?**
 BeFrugal's headline rate at Expedia was up to 11% on December 22, 2026 and up to 11% on December 23, 2026. It did not change between those two readings. 23 daily readings are on file for this store.

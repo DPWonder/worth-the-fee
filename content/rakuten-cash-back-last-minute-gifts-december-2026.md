@@ -19,7 +19,7 @@ The rate on the store's Rakuten page when you click through is the one that coun
 
 {{pickup:table}}
 
-**Joining for the bonus?** Let an order that surely earns carry it: flowers, a pickup order at a store marked "Yes", or something shipped to you, also after Christmas.
+**Joining for the bonus?** Let an order that surely earns carry it: flowers, a pickup order at a store marked "Yes", or something shipped to you{{until:2026-12-24|, also after Christmas|}}.
 
 - **How to order.** Open the store from Rakuten's site, app or extension before you fill the cart, stay in that window, pay online and choose pickup at checkout. Do not switch to the store's own app, and use only coupon codes shown on Rakuten: one from elsewhere may void the cash back, and at PetSmart it does.
 - **Ulta** pays nothing on Dior, Marketplace items, gift cards and the part paid with Ulta rewards.
@@ -60,7 +60,7 @@ A flower rate can move inside a day: FTD and ProFlowers were both at 20% on Dece
 
 **Were you given a gift card?** At {{gift:n}} stores, [paying with a gift card](/does-rakuten-cash-back-work-with-apple-pay-or-paypal/) earns no Rakuten cash back.
 
-The quickest last-minute gift is a gift card or voucher, and that is where most of these stores pay nothing. On the terms read here, gift cards or gift certificates earn nothing at ProFlowers, Shari's Berries, HelloFresh, Hotels.com, StubHub, Harry & David and Omaha Steaks, and Viator gift vouchers earn nothing (nor do purchases paid with one). If the gift you want is a card, see [Rakuten cash back on gift cards](/rakuten-gift-cards-cash-back/) for which kinds of gift card purchases Rakuten pays on at all.
+{{until:2026-12-24|The quickest last-minute gift is a gift card or voucher, and that is where most of these stores pay nothing. |}}On the terms read here, gift cards or gift certificates earn nothing at ProFlowers, Shari's Berries, HelloFresh, Hotels.com, StubHub, Harry & David and Omaha Steaks, and Viator gift vouchers earn nothing (nor do purchases paid with one). If the gift you want is a card, see [Rakuten cash back on gift cards](/rakuten-gift-cards-cash-back/) for which kinds of gift card purchases Rakuten pays on at all.
 
 A booked experience is different from a voucher. A Viator tour booked for a set date earns the rate only once the tour has taken place: the terms say only completed tours earn and canceled or refunded tours earn nothing. Hotels.com and Booking.com also pay only for completed stays, and Vrbo adds cash back within about a month after the travel. StubHub adds it within a week after the event.
 
@@ -70,7 +70,7 @@ On {{rates_read}} an $80 order had {{rate:Teleflora}} at Teleflora against {{rat
 
 ## Meal kits and food
 
-Blue Apron ({{rate:Blue Apron}}) and HelloFresh ({{rate:HelloFresh}}) both pay only once per member: Blue Apron on a first-time order, HelloFresh on the first box, delivered within 14 days of the subscription start. HelloFresh also leaves out people who are already customers of Green Chef, Factor or EveryPlate. Omaha Steaks ({{rate:Omaha Steaks}} on {{rates_read}}, 12% on December 11) ships its orders, so it belongs on a carrier deadline; the carrier send-by dates and each big store's own cut-off are on [Christmas 2026 order-by dates by store](/christmas-order-by-dates-2026-by-store/). Omaha Steaks' own holiday cut-off was not confirmed here.
+Blue Apron ({{rate:Blue Apron}}) and HelloFresh ({{rate:HelloFresh}}) both pay only once per member: Blue Apron on a first-time order, HelloFresh on the first box, delivered within 14 days of the subscription start. HelloFresh also leaves out people who are already customers of Green Chef, Factor or EveryPlate. Omaha Steaks ({{rate:Omaha Steaks}} on {{rates_read}}, 12% on December 11) ships its orders{{until:2026-12-24|, so it belongs on a carrier deadline; the carrier send-by dates and each big store's own cut-off are on [Christmas 2026 order-by dates by store](/christmas-order-by-dates-2026-by-store/). Omaha Steaks' own holiday cut-off was not confirmed here|}}.
 
 ## When the money arrives
 

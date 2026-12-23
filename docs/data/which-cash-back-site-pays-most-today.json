@@ -5,7 +5,7 @@
  "license": "CC BY 4.0",
  "credit": "Source: Worth the Fee (itsworththefee.com)",
  "read_on": "2026-12-23",
- "note": "Rates read on each site that morning. BeFrugal's is the rate every order earned that day; its pages mostly show a higher one for a new member's first order: befrugal_first_order has it, with the dollars of the order it holds for (on_up_to) or the dollars of cash back it adds at most (extra_at_most). Only percentages are ranked; a dollar amount is listed, not ranked. Capital One Shopping pays Shopping Rewards, not cash. This site stopped reading Capital One Shopping's pages on December 15, 2026; its last readings are at https://itsworththefee.com/data/capital-one-shopping-rates.csv.",
+ "note": "Rates read on each site that morning. BeFrugal's is what later orders earned that day, without the extra for a new member's first order (for the store's new customers only where befrugal_new_customers_only is true); its pages mostly show a higher one for a new member's first order: befrugal_first_order has it, with the dollars of the order it holds for (on_up_to) or the dollars of cash back it adds at most (extra_at_most). Only percentages are ranked; a dollar amount is listed, not ranked. Capital One Shopping pays Shopping Rewards, not cash. This site stopped reading Capital One Shopping's pages on December 15, 2026; its last readings are at https://itsworththefee.com/data/capital-one-shopping-rates.csv.",
  "stores": [
   {
    "store": "1-800-PetMeds",
@@ -456,6 +456,7 @@
    "rakuten": "None",
    "befrugal": "$3.00",
    "capitaloneshopping": "Not read since December 14, 2026",
+   "befrugal_new_customers_only": true,
    "highest": [],
    "page": "https://itsworththefee.com/which-cash-back-site-pays-most-at-doordash/",
    "against_usual": {
@@ -840,6 +841,7 @@
    "rakuten": "1%",
    "befrugal": "$5.00",
    "capitaloneshopping": "Not read since December 14, 2026",
+   "befrugal_new_customers_only": true,
    "highest": [
     "Rakuten"
    ],
@@ -867,7 +869,7 @@
    "page": "https://itsworththefee.com/which-cash-back-site-pays-most-at-j-crew/",
    "against_usual": {
     "rakuten": "Its usual rate / usual 2%",
-    "befrugal": "Below its usual / usual 3.1%",
+    "befrugal": "Its usual rate / usual 3%",
     "capitaloneshopping": ""
    }
   },
@@ -898,6 +900,7 @@
     "on_up_to": 120,
     "then": 15.0
    },
+   "befrugal_new_customers_only": true,
    "highest": [
     "BeFrugal"
    ],
@@ -926,7 +929,7 @@
    "page": "https://itsworththefee.com/which-cash-back-site-pays-most-at-kohls/",
    "against_usual": {
     "rakuten": "Its usual rate / usual 2%",
-    "befrugal": "Below its usual / usual 2.1%",
+    "befrugal": "Its usual rate / usual 2%",
     "capitaloneshopping": ""
    }
   },
@@ -1199,7 +1202,7 @@
    "page": "https://itsworththefee.com/which-cash-back-site-pays-most-at-newegg/",
    "against_usual": {
     "rakuten": "Its usual rate / usual 1%",
-    "befrugal": "Below its usual / usual 1.1%",
+    "befrugal": "Its usual rate / usual 1%",
     "capitaloneshopping": ""
    }
   },
@@ -1244,6 +1247,7 @@
     "on_up_to": 120,
     "then": 40.0
    },
+   "befrugal_new_customers_only": true,
    "highest": [
     "BeFrugal"
    ],

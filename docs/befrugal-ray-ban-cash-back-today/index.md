@@ -8,7 +8,7 @@ On December 23, 2026, BeFrugal's Ray-Ban page showed a headline rate of up to 16
 
 ## What earns the top BeFrugal rate at Ray-Ban?
 
-BeFrugal's standard rate for Ray-Ban, up to 11%, is one line of a longer list. Read December 23, 2026, its page and the terms behind it gave these rates for every order; a new member's first order earns more, up to 16% for a new member's first order (at most $6 extra), then up to 11%:
+BeFrugal's standard rate for Ray-Ban, up to 11%, is one line of a longer list. Its page shows up to 16% for a new member's first order (at most $6 extra), then up to 11%. Read December 23, 2026, the page and the terms behind it gave these standard rates:
 
 | Rate | On a $100 order | What earns it |
 |---|---|---|
@@ -22,7 +22,7 @@ The names in the table are BeFrugal's own. Its terms on the same page can leave 
 | Site | Rate on Dec 23 | Rate on Dec 22 |
 |---|---|---|
 | BeFrugal, the figure on its page | Up to 16% | Up to 16% |
-| BeFrugal, every order (top rate) | Up to 11% | Up to 11% |
+| BeFrugal, top rate (some orders only) | Up to 11% | Up to 11% |
 | Rakuten | Up to 4% | Up to 4% |
 
 BeFrugal's top rate was the higher of the two that morning, by 7 percentage points. A gap between two top rates is not the gap on a given item.

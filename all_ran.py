@@ -119,6 +119,14 @@ def main():
                   + "; ".join(f"{s} {'/' + p + '/ ' if p else ''}since {d}" for s, p, d in wait[:8]) + ". Read the new text, mend the page, then: terms_seen.py read \"<store>\" <page>")
     except Exception as e:
         print("NOTE: the stores' terms could not be compared:", type(e).__name__)
+    try:
+        import befrugal_terms
+        new = befrugal_terms.changed()
+        if new:
+            print(f"NOTE: BeFrugal's terms are no longer the text our words were written from at {len(new)} store(s): " + ", ".join(f"{s} (since {d})" for s, d in new[:8])
+                  + ". Read the box (befrugal_terms.py), mend the row in research/befrugal-not.csv: words, read_on and mark.")
+    except Exception as e:
+        print("NOTE: BeFrugal's terms could not be compared:", type(e).__name__)
     try:   # owner 2026-12-23: a page that tells what works instead of cash back must be read again on the day the store has some
         import extras_seen
         for store, page, was, now_ in extras_seen.turned():

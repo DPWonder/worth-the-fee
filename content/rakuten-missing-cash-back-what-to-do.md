@@ -7,7 +7,7 @@ cta: rakuten
 checked: 2026-12-22
 ---
 
-If your Rakuten cash back is missing, wait 48 hours, check the store's exclusions, then file Rakuten's Missing Cash Back form: as read on December 13, 2026, Rakuten's terms give you 90 days from the purchase, and Best Buy's listing gives only 30. It usually goes missing for one of two reasons: the click from Rakuten to the store was lost, or the item or order was excluded.
+If your Rakuten cash back is missing, wait 48 hours, check the store's exclusions, then file Rakuten's Missing Cash Back form: as read on December 22, 2026, Rakuten's terms give you 90 days from the purchase, and Best Buy's listing gives only 30. It usually goes missing for one of two reasons: the click from Rakuten to the store was lost, or the item or order was excluded.
 
 | Question | Answer, as read on Rakuten's pages on December 22, 2026 |
 |---|---|

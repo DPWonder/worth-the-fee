@@ -15,6 +15,8 @@ On December 23, 2026, BeFrugal's Sam's Club page showed a headline rate of 2%; R
 
 BeFrugal's headline rate was the higher of the two that morning, by 1 percentage point.
 
+By BeFrugal's terms, read December 23, 2026, memberships, consumables, alcohol, tobacco, fuel, tires, pharmacy orders, video games and services earn nothing.
+
 ## Every BeFrugal reading on file for Sam's Club
 
 - 2026-12-23: 2%

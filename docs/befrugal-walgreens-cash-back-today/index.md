@@ -16,6 +16,8 @@ On December 23, 2026, BeFrugal's Walgreens page showed a headline rate of 9%; Ra
 
 BeFrugal's rate for every order was the higher of the two that morning, by 2 percentage points.
 
+By BeFrugal's terms, read December 23, 2026, pharmacy orders, prescriptions and membership cards earn nothing.
+
 ## Every BeFrugal reading on file for Walgreens
 
 - 2026-12-23: 9%

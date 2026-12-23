@@ -15,7 +15,7 @@ BeFrugal's headline for Home Depot, up to 10.1%, is one line of a longer list. R
 | 10.1% | $10.10 | Housewares; Luggage; Tabletop; Bedding & Textiles; Wallpaper; Interior Furniture; Mattresses; Area Rugs; Home Decor |
 | 1.26% | $1.26 | Building Materials - Building Materials, Lumber, Plumbing, Elecrical, Window & Doors; Flooring; Paint; Lighting; Appliances; Bath; Kitchen & Blinds; Hardware; Power Tools; Storage & Organization; Patio & Grills; Lawn & Garden; All other items |
 
-The names in the table are BeFrugal's own. Its terms on the same page can leave an item out as well, and a rate can change within a day, so what the page shows when you activate is what counts.
+The names in the table are BeFrugal's own. By BeFrugal's terms, read December 23, 2026, orders for a business or for resale earn nothing, and some items are left out without being named. A rate can change within a day, so what the page shows when you activate is what counts.
 
 ## BeFrugal and Rakuten at Home Depot on December 23, 2026
 

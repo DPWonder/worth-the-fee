@@ -26,5 +26,5 @@ Rakuten pays cash back by check or PayPal, or as Amex or Bilt points. BeFrugal p
 
 ## Is the Sam's Club rate the same on every item?
 
-Each site states its own exclusions on its Sam's Club page, and a rate can change within a day. These are the rates read once on December 23, 2026; the rate a site shows when you activate is the one that counts.
+Each site states its own exclusions on its Sam's Club page, and a rate can change within a day. These are the rates read once on December 23, 2026; the rate a site shows when you activate is the one that counts. By BeFrugal's terms, read December 23, 2026, memberships, consumables, alcohol, tobacco, fuel, tires, pharmacy orders, video games and services earn nothing.
 

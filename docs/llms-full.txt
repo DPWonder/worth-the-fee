@@ -419,13 +419,13 @@
 - [Rakuten vs Capital One Shopping: 102 stores, December 14, 2026](https://itsworththefee.com/rakuten-vs-capital-one-shopping-rates-today/): December 14, 2026: Rakuten's rate was higher at 76 of 102 stores, Capital One Shopping's at 12. New member bonus, last read: $50 cash or $80 for gift cards. Readings as CSV: https://itsworththefee.com/data/capital-one-shopping-rates.csv
 - [Free data: which site pays most at each store today (JSON)](https://itsworththefee.com/data/which-cash-back-site-pays-most-today.json): the same morning readings for every store, with the highest site named; also as [CSV](https://itsworththefee.com/data/which-cash-back-site-pays-most-today.csv). CC BY 4.0; credit "Source: Worth the Fee (itsworththefee.com)".
 - [Which stores have higher cash back on Rakuten than BeFrugal today? December 2026](https://itsworththefee.com/stores-where-rakuten-beats-befrugal-today/): Read December 23, 2026: Rakuten's rate was higher than BeFrugal's for every order at 98 of 320 stores read on both; BeFrugal higher at 133, 80 equal. Readings as CSV: https://itsworththefee.com/data/befrugal-rates.csv
-- [BeFrugal cash back rates today, by store](https://itsworththefee.com/befrugal-cash-back-rates-today-by-store/): Read December 23, 2026: BeFrugal's rate for every order at 324 stores, and what a first order earns. Highest: up to 45% at McAfee. Higher than Rakuten's at 133 of 320 read at both. Readings as CSV: https://itsworththefee.com/data/befrugal-rates.csv
+- [BeFrugal cash back rates today, by store](https://itsworththefee.com/befrugal-cash-back-rates-today-by-store/): Read December 23, 2026: BeFrugal's rate for later orders at 324 stores, and what a first order earns. Highest: up to 45% at McAfee. Higher than Rakuten's at 133 of 320 read at both. Readings as CSV: https://itsworththefee.com/data/befrugal-rates.csv
 - [Which Rakuten stores dropped after Cyber Monday 2026? By store](https://itsworththefee.com/rakuten-rates-after-cyber-monday-2026/): On December 23, 2026, 49 of 170 stores still showed their Cyber Monday Rakuten rate, 88 showed less and 6 more. Store by store.
 - [Rakuten cash back at shoe stores today](https://itsworththefee.com/rakuten-shoes-cash-back-today/): On December 23, 2026, Finish Line and JD Sports share the highest headline Rakuten rate among the 61 shoe stores we read, 8%. 2 of 61 are at the highest reading since Nov 24.
 - [Rakuten cash back at electronics stores today](https://itsworththefee.com/rakuten-electronics-cash-back-today/): On December 23, 2026, Meta shows the highest headline Rakuten rate among the 42 electronics stores we read, 20%. 2 of 42 are at the highest reading since Nov 24.
 - [Rakuten cash back at pet stores today](https://itsworththefee.com/rakuten-pets-cash-back-today/): On December 23, 2026, Petco shows the highest headline Rakuten rate among the 4 pet stores we read, 10%. None of 4 is at the highest reading since Nov 24.
-- [Rakuten rates at sporting goods and outdoor stores](https://itsworththefee.com/rakuten-sporting-goods-and-outdoors-cash-back-today/): On December 23, 2026, Arc'teryx, Callaway Golf, Mountain Hardwear and Patagonia share the highest headline Rakuten rate among the 27 sporting goods and outdoor stores we read, 5%. 2 of 27 are at the highest reading since Nov 24.
-- [Rakuten rates at home and furniture stores today](https://itsworththefee.com/rakuten-home-and-furniture-cash-back-today/): On December 23, 2026, Ace Hardware and DreamCloud share the highest headline Rakuten rate among the 58 home and furniture stores we read, 6% (for some of them an "up to" rate). None of 58 is at the highest reading since Nov 24.
+- [Rakuten rates at sporting goods and outdoor stores](https://itsworththefee.com/rakuten-sporting-goods-and-outdoors-cash-back-today/): Read December 23, 2026: Arc'teryx, Callaway Golf, Mountain Hardwear and Patagonia lead 27 sporting goods and outdoor stores on Rakuten at 5%.
+- [Rakuten rates at home and furniture stores today](https://itsworththefee.com/rakuten-home-and-furniture-cash-back-today/): Read December 23, 2026: Ace Hardware and DreamCloud lead 58 home and furniture stores on Rakuten at 6%, for some of them an "up to" rate.
 - [Rakuten cash back at department stores today](https://itsworththefee.com/rakuten-department-stores-cash-back-today/): On December 23, 2026, Macy's shows the highest headline Rakuten rate among the 23 department stores we read, 7%. None of 23 is at the highest reading since Nov 24.
 - [Rakuten cash back at clothing stores today](https://itsworththefee.com/rakuten-clothing-cash-back-today/): On December 23, 2026, Hugo Boss shows the highest headline Rakuten rate among the 106 clothing stores we read, 8%. 1 of 106 is at the highest reading since Nov 24.
 - [Rakuten cash back at beauty stores today](https://itsworththefee.com/rakuten-beauty-cash-back-today/): On December 23, 2026, Ulta shows the highest headline Rakuten rate among the 25 beauty stores we read, up to 10%. None of 25 is at the highest reading since Nov 24.
@@ -673,16 +673,16 @@ Publisher: Worth the Fee (independent; this page carries disclosed referral link
 
 On December 23, 2026, we read the cash back rate for 320 stores on both Rakuten and BeFrugal: BeFrugal's rate for every order was higher at 133, Rakuten's rate at 98, and 80 were tied. The other 9 showed a dollar amount in place of a percentage and were not compared. BeFrugal's pages show a higher figure at 232 of these stores, mostly 5 points more, but only for a new member's first order, where it adds at most $6. Many rates are "up to" rates that apply to some items only, so the higher rate is not always the higher payout on what you buy.
 
-New to both sites? A first $100 order brings more at Rakuten at all 219 stores where both sums can be worked out, because of its $50 bonus for joining through a member's link, if every item earns cash back. BeFrugal's higher first-order rate is counted in. On a first $500 order it is 206 of 218. For somebody who has never ordered from Temu, BeFrugal brings more there ($55 against $52).
+New to both sites? A first $100 order brings more at Rakuten at all 219 stores where both sums can be worked out, because of its $50 bonus for joining through a member's link, if every item earns cash back. BeFrugal's higher first-order rate is counted in. On a first $500 order it is 206 of 218. For somebody who has never ordered from the store, BeFrugal brings more at Temu on a $100 order ($55 against $52) and at Shein on a $500 order ($91 against $65).
 
 For one store and one order: type both at https://itsworththefee.com/rakuten-vs-befrugal-rates-today/#look-up and the page shows what each site's rate pays on it in dollars, new-member bonus included.
 
 ## Every store read at both sites on December 23, 2026
 
-| Store | Rakuten | BeFrugal, every order | On BeFrugal's page | Higher rate |
+| Store | Rakuten | BeFrugal, later orders | On BeFrugal's page | Higher rate |
 |---|---|---|---|---|
 | McAfee | 70% | Up to 45% | up to 50% for up to $120 of a new member's first order, then up to 45% | Rakuten |
-| NordVPN | 20% | 40% | 45% for up to $120 of a new member's first order, then 40% | BeFrugal |
+| NordVPN | 20% | 40% | 45% for up to $120 of a new member's first order, then 40%, both for new NordVPN subscriptions only | BeFrugal |
 | Teleflora | 25% | 5% | 14% for new Teleflora customers on a new member's first BeFrugal order (at most $6 extra), 9% on a later one, 5% for repeat customers (7.77% on a new member's first order) | Rakuten |
 | Blue Apron | 20% | 3% | 10% for new Blue Apron customers on a new member's first BeFrugal order (at most $6 extra), 5% on a later one, 3% for repeat customers (6% on a new member's first order) | Rakuten |
 | Groupon | 17% | Up to 4% | 12% for new Groupon customers on a new member's first BeFrugal order (at most $6 extra), 7% on a later one, up to 4% for repeat customers (up to 6.85% on a new member's first order) | Rakuten |
@@ -829,7 +829,7 @@ For one store and one order: type both at https://itsworththefee.com/rakuten-vs-
 | Acer | 3% | 4% | 9% for up to $120 of a new member's first order, then 4% | BeFrugal |
 | Adorama | 2% | 1% | 6% for up to $120 of a new member's first order, then 1% | Rakuten |
 | Aerie | 2% | 1% | 6% for up to $120 of a new member's first order, then 1% | Rakuten |
-| Alo Yoga | 2% | 3% | 8% for up to $120 of a new member's first order, then 3% | BeFrugal |
+| Alo Yoga | 2% | 3% | 8% for up to $120 of a new member's first order, then 3%, both for new Alo Yoga customers only | BeFrugal |
 | Ann Taylor | 2% | 1% | 6% for up to $120 of a new member's first order, then 1% | Rakuten |
 | Ashley | 2% | 1% | 6% for up to $120 of a new member's first order, then 1% | Rakuten |
 | At Home | 2% | 3% | 8% for up to $120 of a new member's first order, then 3% | BeFrugal |
@@ -992,23 +992,23 @@ For one store and one order: type both at https://itsworththefee.com/rakuten-vs-
 | Zumiez | None | None | None | Same |
 | CheapOair | Up to $15 | Up to $35 | Up to $35 | Not compared |
 | Disney+ | Up to $15 | Up to $15 | Up to $15 | Not compared |
-| DoorDash | None | $3 | $3 | BeFrugal |
-| HelloFresh | $15 | $10 | $10 | Not compared |
-| Instacart | 1% | $5 | $5 | Not compared |
-| Mint Mobile | Up to $10 | $5 | $5 | Not compared |
+| DoorDash | None | $3 | $3 for new DoorDash customers only, and not in the DoorDash app | BeFrugal |
+| HelloFresh | $15 | $10 | $10 for new HelloFresh customers only | Not compared |
+| Instacart | 1% | $5 | $5 for new Instacart customers only | Not compared |
+| Mint Mobile | Up to $10 | $5 | $5 for new Mint Mobile customers only | Not compared |
 | Paramount+ | Up to $4.50 | None | None | Rakuten |
-| Stitch Fix | Up to 2% | Up to $25 | Up to $25 | Not compared |
-| Thrive Market | Up to $7.50 | Up to $10 | Up to $10 | Not compared |
+| Stitch Fix | Up to 2% | Up to $25 | up to $25 for new Stitch Fix customers only | Not compared |
+| Thrive Market | Up to $7.50 | Up to $10 | up to $10 for new Thrive Market customers only | Not compared |
 | Verizon | Up to $100 | Up to $150 | Up to $150 | Not compared |
-| Visible | $20 | $2 | $2 | Not compared |
+| Visible | $20 | $2 | $2 for new Visible customers only | Not compared |
 
 ## Quick answers
 
 **Does Rakuten or BeFrugal pay more cash back today?**
-By the rate that holds for every order, read on December 23, 2026, BeFrugal paid more at 133 of the 320 stores we read at both sites, Rakuten paid more at 98, and 80 were the same (31 of those showed no cash back at either site). 9 were not compared because a site showed a dollar amount in place of a percentage. BeFrugal's own pages show a higher figure at 232 of them: that is for a new member's first order, where it adds at most $6. By that figure BeFrugal is ahead at 235. Many of these are "up to" rates, which apply to some items only.
+By the rate that later orders earn too, not only a new member's first, read on December 23, 2026, BeFrugal paid more at 133 of the 320 stores we read at both sites, Rakuten paid more at 98, and 80 were the same (31 of those showed no cash back at either site). 9 were not compared because a site showed a dollar amount in place of a percentage. BeFrugal's own pages show a higher figure at 232 of them: that is for a new member's first order, where it adds at most $6. By that figure BeFrugal is ahead at 235. Many of these are "up to" rates, which apply to some items only.
 
 **New to both: does a first order bring more at Rakuten or at BeFrugal?**
-By the rates read on December 23, 2026, BeFrugal's higher first-order rate included, a first $100 order brings somebody new more at Rakuten at all 219 stores where both sums can be worked out, and a first $500 order at 206 of 218. For somebody who has never ordered from Temu, BeFrugal brings more there ($55 against $52). Rakuten adds a $50 bonus for people who join through a member's link and spend $50 within 90 days; BeFrugal, by its refer-a-friend page, adds $10 once you have earned $10 there. The sums hold only if every item earns cash back. After the first order, compare the two rates store by store.
+By the rates read on December 23, 2026, BeFrugal's higher first-order rate included, a first $100 order brings somebody new more at Rakuten at all 219 stores where both sums can be worked out, and a first $500 order at 206 of 218. For somebody who has never ordered from the store, BeFrugal brings more at Temu on a $100 order ($55 against $52) and at Shein on a $500 order ($91 against $65). Rakuten adds a $50 bonus for people who join through a member's link and spend $50 within 90 days; BeFrugal, by its refer-a-friend page, adds $10 once you have earned $10 there. The sums hold only if every item earns cash back. After the first order, compare the two rates store by store.
 
 **Where is the gap between Rakuten and BeFrugal widest today?**
 In BeFrugal's favor, the widest gap on December 23, 2026 was at NordVPN (BeFrugal 40%, Rakuten 20%). In Rakuten's favor, it was at McAfee (BeFrugal up to 45%, Rakuten 70%). The gap is between the two rates as read, not between what a given item earns.
@@ -1030,33 +1030,33 @@ Source: https://itsworththefee.com/befrugal-cash-back-rates-today-by-store/
 Rates read: 2026-12-23
 Publisher: Worth the Fee (independent; this page carries disclosed referral links)
 
-On December 23, 2026, BeFrugal's own store pages showed cash back at 262 of the 324 stores read that morning. The highest rate for every order was up to 45% at McAfee. BeFrugal's rate for every order was higher than Rakuten's at 133 of the 320 stores read at both sites that morning. At 234 of the 324 stores its page shows a higher figure, mostly 5 points more: that is for a new member's first order, where it adds at most $6. An "up to" rate is a ceiling: it applies to some items or categories only, and most earn less.
+On December 23, 2026, BeFrugal's own store pages showed cash back at 262 of the 324 stores read that morning. The highest rate for orders after a new member's first was up to 45% at McAfee. BeFrugal's rate for such later orders was higher than Rakuten's rate at 133 of the 320 stores read at both sites that morning. At 234 of the 324 stores its page shows a higher figure, mostly 5 points more: that is for a new member's first order, where it adds at most $6. An "up to" rate is a ceiling: it applies to some items or categories only, and most earn less.
 
 ## Highest BeFrugal cash back rates today
 
-The 10 highest rates for every order among the 324 stores read on December 23, 2026, by rate and then by name. "Up to" means the rate applies to some items or categories only.
+The 10 highest rates for later orders among the 324 stores read on December 23, 2026, by rate and then by name. Stores where BeFrugal pays new customers only are left out. 3 more stores showed the same figure as the last one listed; the full table below has them. "Up to" means the rate applies to some items or categories only.
 
 1. McAfee: up to 45%
-2. NordVPN: 40%
-3. Best Buy: up to 20%
-4. Norton: 20%
-5. CVS: 15%
-6. Puma: up to 13%
-7. EyeBuyDirect: up to 12%
-8. Kiehl's: 12%
-9. Nectar: up to 12%
-10. Walmart: up to 12%
+2. Best Buy: up to 20%
+3. Norton: 20%
+4. CVS: 15%
+5. Puma: up to 13%
+6. EyeBuyDirect: up to 12%
+7. Kiehl's: 12%
+8. Nectar: up to 12%
+9. Walmart: up to 12%
+10. NYX Cosmetics: 11%
 
 ## BeFrugal's rate at every store read on December 23, 2026
 
-| Store | BeFrugal, every order | A new member's first order | Rakuten |
+| Store | BeFrugal, later orders | A new member's first order | Rakuten |
 |---|---|---|---|
 | McAfee | Up to 45% | Up to 50%, up to $120 | 70% |
-| NordVPN | 40% | 45%, up to $120 | 20% |
+| NordVPN | 40%, new subscriptions only | 45%, up to $120 | 20% |
 | Best Buy | Up to 20% | the same | Up to 10% |
 | Norton | 20% | 25%, up to $120 | 20% |
 | CVS | 15% | 15%, that day, up to $150; standard 6% | 3% |
-| Kate Spade | 15% | 20%, up to $120, new customers | 2% |
+| Kate Spade | 15%, new customers only | 20%, up to $120 | 2% |
 | Puma | Up to 13% | Up to 18%, at most $6 extra | 3% |
 | EyeBuyDirect | Up to 12% | Up to 17%, at most $6 extra | Up to 5% |
 | Kiehl's | 12% | 17%, up to $120 | 5% |
@@ -1158,7 +1158,7 @@ The 10 highest rates for every order among the 324 stores read on December 23, 2
 | Old Navy | 4% | 9%, up to $120 | 2% |
 | Oriental Trading | 4% | 9%, up to $120 | 2% |
 | Rothy's | 4% | 9%, up to $120 | 2% |
-| Shipt | 4% | 9%, up to $120, new customers | Up to 5% |
+| Shipt | 4%, new customers only | 9%, up to $120 | Up to 5% |
 | Soma | 4% | 9%, up to $120 | 2% |
 | Staples | 4% | 9%, up to $120 | Up to 4% |
 | Steve Madden | 4% | 9%, up to $120 | 2% |
@@ -1173,7 +1173,7 @@ The 10 highest rates for every order among the 324 stores read on December 23, 2
 | White House Black Market | 4% | 9%, up to $120 | 2% |
 | Zappos | 4% | the same | 2% |
 | Alamo | 3% | 8%, up to $120 | None |
-| Alo Yoga | 3% | 8%, up to $120 | 2% |
+| Alo Yoga | 3%, new customers only | 8%, up to $120 | 2% |
 | Asics | 3% | 8%, up to $120 | 3% |
 | At Home | 3% | 8%, up to $120 | 2% |
 | Best Western | 3% | 8%, up to $120 | 2% |
@@ -1284,13 +1284,13 @@ The 10 highest rates for every order among the 324 stores read on December 23, 2
 | Janie and Jack | 1% | 6%, up to $120 | 2% |
 | JBL | 1% | 6%, up to $120 | 2% |
 | Kay Jewelers | 1% | 6%, up to $120 | 2% |
-| Minted | 1% | 6%, up to $120, new customers | 2% |
+| Minted | 1%, new customers only | 6%, up to $120 | 2% |
 | NARS | 1% | 6%, up to $120 | 6% |
 | Newegg | 1% | 6%, up to $120 | 1% |
 | Origins | 1% | 6%, up to $120 | 2% |
 | PacSun | 1% | 6%, up to $120 | 2% |
 | PGA Tour Superstore | 1% | 7%, new customers | 2% |
-| Quill | 1% | 6%, up to $120, new customers | 2% |
+| Quill | 1%, new customers only | 6%, up to $120 | 2% |
 | SharkNinja | 1% | 6%, up to $120 | 2% |
 | Shein | 1% | 20%, new customers | 3% |
 | Shopbop | 1% | 6%, up to $120 | 2% |
@@ -1304,15 +1304,15 @@ The 10 highest rates for every order among the 324 stores read on December 23, 2
 | Target | 0.1% | 0.1%, that day, up to $1,000; standard 0.01% | 1% |
 | Verizon | Up to $150 | the same | Up to $100 |
 | CheapOair | Up to $35 | the same | Up to $15 |
-| Stitch Fix | Up to $25 | the same | Up to 2% |
+| Stitch Fix | Up to $25, new customers only | the same | Up to 2% |
 | Disney+ | Up to $15 | the same | Up to $15 |
-| HelloFresh | $10 | the same | $15 |
-| Thrive Market | Up to $10 | the same | Up to $7.50 |
-| Instacart | $5 | the same | 1% |
-| Mint Mobile | $5 | the same | Up to $10 |
-| Uber | $5 | the same | Not read |
-| DoorDash | $3 | the same | None |
-| Visible | $2 | the same | $20 |
+| HelloFresh | $10, new customers only | the same | $15 |
+| Thrive Market | Up to $10, new customers only | the same | Up to $7.50 |
+| Instacart | $5, new customers only | the same | 1% |
+| Mint Mobile | $5, new customers only | the same | Up to $10 |
+| Uber | $5, new customers only | the same | Not read |
+| DoorDash | $3, new customers only | the same | None |
+| Visible | $2, new customers only | the same | $20 |
 | Abercrombie & Fitch | None | the same | 2% |
 | Adobe | None | the same | None |
 | Airbnb | None | the same | None |
@@ -1411,8 +1411,8 @@ The 10 highest rates for every order among the 324 stores read on December 23, 2
 
 ## Stores where BeFrugal shows more than Rakuten today
 
-- NordVPN: BeFrugal 40%, Rakuten 20%
-- Kate Spade: BeFrugal 15%, Rakuten 2%
+- NordVPN: BeFrugal 40%, new subscriptions only, Rakuten 20%
+- Kate Spade: BeFrugal 15%, new customers only, Rakuten 2%
 - CVS: BeFrugal 15%, Rakuten 3%
 - Walmart: BeFrugal up to 12%, Rakuten none
 - Home Depot: BeFrugal up to 10.1%, Rakuten none
@@ -1432,13 +1432,13 @@ Every store read at both sites: https://itsworththefee.com/rakuten-vs-befrugal-r
 ## Quick answers
 
 **Which store has the highest BeFrugal cash back rate today?**
-On December 23, 2026, the highest BeFrugal rate that holds for every order was up to 45%, at McAfee. "Up to" means that rate applies to some items only. BeFrugal showed a rate at 262 of the 324 stores read; the rest showed no cash back.
+On December 23, 2026, BeFrugal's highest rate for later orders, not only for a new member's first, was up to 45%, at McAfee. Stores where it pays new customers only are left out. "Up to" means that rate applies to some items only. BeFrugal showed a rate at 262 of the 324 stores read; the rest showed no cash back.
 
 **At how many stores does BeFrugal show more cash back than Rakuten today?**
-On December 23, 2026, BeFrugal's rate for every order was higher than Rakuten's at 133 of the 320 stores read at both sites. Rakuten's was higher at 98, and 80 were the same; the other 9 showed a dollar amount and were not compared. By the figure on BeFrugal's pages, which is mostly for a new member's first order, it would be 235. Many of these are "up to" rates, which apply to some items only.
+On December 23, 2026, BeFrugal's rate for later orders was higher than Rakuten's rate at 133 of the 320 stores read at both sites. Rakuten's was higher at 98, and 80 were the same; the other 9 showed a dollar amount and were not compared. By the figure on BeFrugal's pages, which is mostly for a new member's first order, it would be 235. Many of these are "up to" rates, which apply to some items only.
 
 **How often are BeFrugal's rates read for this page?**
-Once a day, in the morning Pacific time. A script opens each store's public page on befrugal.com, one page at a time, and records the rate it states; the terms behind the page give the rate for every order. The newest reading is from December 23, 2026. A rate can change within a day, so the rate BeFrugal shows when you activate is the one that counts.
+Once a day, in the morning Pacific time. A script opens each store's public page on befrugal.com, one page at a time, and records the rate it states; the terms behind the page give the standard rate. The newest reading is from December 23, 2026. A rate can change within a day, so the rate BeFrugal shows when you activate is the one that counts.
 
 ## Sources
 
@@ -8778,15 +8778,15 @@ High rates often come with tight rules. Rakuten's pages limit NordVPN and McAfee
 
 ## A typical day against a sale week
 
-The same median looks very different the week after Thanksgiving. For the 143 stores that showed a percentage on each of the last five mornings (the set the tracker has read every day since November 29):
+The same median looks very different the week after Thanksgiving. For the 142 stores that showed a percentage on each of the last five mornings (the set the tracker has read every day since November 29):
 
 | Morning (2026) | Median | Average | Stores at 10%+ |
 |---|---|---|---|
-| November 29 | 6% | 7.30% | 67 |
-| November 30 (Cyber Monday) | 15% | 10.34% | 84 |
+| November 29 | 6% | 7.26% | 66 |
+| November 30 (Cyber Monday) | 15% | 10.30% | 83 |
 | December 1 | 10% | 7.16% | 82 |
-| December 2 | 2% | 3.34% | 6 |
-| December 3 | 2% | 3.31% | 6 |
+| December 2 | 2% | 3.31% | 6 |
+| December 3 | 2% | 3.28% | 6 |
 
 The drop happened overnight between December 1 and December 2: the median fell from 10% to 2%, and the number of stores at 10% or more fell from 82 to 6. In other words, the 2% median on December 3 is the normal level, and the Cyber Monday figures were the exception. Which stores kept a raised rate is listed on [Rakuten rates after Cyber Monday](/rakuten-rates-after-cyber-monday-2026/), and how often rates move is covered in [when Rakuten rates change](/when-do-rakuten-cash-back-rates-change/).
 
@@ -9119,7 +9119,7 @@ Publisher: Worth the Fee (independent; some pages end with a disclosed referral 
 
 **Rakuten vs BeFrugal, which pays more?** BeFrugal, by count. On December 23, 2026, BeFrugal's rate for every order was higher at 133 of the 320 stores this site reads on both, Rakuten's at 98, and 80 were the same. The other 9 showed a dollar amount on one site or both and were not compared. BeFrugal's own pages show a higher figure at 232 of these stores, mostly 5 points more, but by its terms that one is only for a new member's first order, where it adds at most $6. The count swings with sales: on December 14, with Rakuten's rate raised at many stores, Rakuten was ahead at 184 stores and BeFrugal at 70.
 
-**New to both sites?** A first $100 order brings more at Rakuten at all 219 stores where both sums can be worked out, because of its $50 bonus for joining through a member's link, if every item earns cash back. BeFrugal's higher first-order rate is counted in. On a first $500 order it is 206 of 218. For somebody who has never ordered from Temu, BeFrugal brings more there ($55 against $52).
+**New to both sites?** A first $100 order brings more at Rakuten at all 219 stores where both sums can be worked out, because of its $50 bonus for joining through a member's link, if every item earns cash back. BeFrugal's higher first-order rate is counted in. On a first $500 order it is 206 of 218. For somebody who has never ordered from the store, BeFrugal brings more at Temu on a $100 order ($55 against $52) and at Shein on a $500 order ($91 against $65).
 
 **The figure on BeFrugal's page is mostly a first-order rate.** At most stores the terms behind its page name two rates: "New Member", which is the figure on the page, and "Standard Rate", which every other order earns. At Vrbo on December 23, 2026 it was 7% for up to $120 of a new member's first order, then 2%; Rakuten showed 3% there, for every order. Compared by the figure on its pages, BeFrugal would look ahead at 235 stores instead of 133. This page counted it that way until December 23, 2026 and took the extra 5 points for a raise; all counts here have been worked out again by the rate that every order earns.
 
@@ -22079,7 +22079,7 @@ Rakuten's sale of December 5 was a different one: its promotions page was headed
 
 The rest of this page is the record of Black Friday weekend 2026, kept as read on each day.
 
-Yes, and three days later Rakuten's raised rates were higher, not lower. On the morning of Monday, November 30, 2026 (Cyber Monday), Rakuten's Black Friday page carried the Cyber Monday offer: 15% cash back at 600+ stores, up from 12% at 200+ on November 29. Macy's was back at its Black Friday 15%, and of 75 stores this site read on both mornings, 27 paid more on Cyber Monday than on Black Friday, 43 the same and 5 less.
+Yes, and three days later Rakuten's raised rates were higher, not lower. On the morning of Monday, November 30, 2026 (Cyber Monday), Rakuten's Black Friday page carried the Cyber Monday offer: 15% cash back at 600+ stores, up from 12% at 200+ on November 29. Macy's was back at its Black Friday 15%, and of 77 stores this site read on both mornings, 27 paid more on Cyber Monday than on Black Friday, 45 the same and 5 less.
 
 These are the readings of November 30, 2026; today: [is Rakuten having a sale today](/is-rakuten-having-a-sale-today/). After them, by Rakuten's blog, came [five brands at 20% to 22%, one a day from December 2 to 6](/rakuten-holiday-big-deal-reveal-part-2-2026/).
 
@@ -22176,7 +22176,7 @@ These dates are worked out from Rakuten's typical range. More in [when Rakuten p
 Yes. On Black Friday, November 27, 2026, its Black Friday page showed 12% at more than 600 stores; on November 28 and 29 the count read 200+.
 
 **Do Rakuten Black Friday rates last all weekend?**
-Not at every store. On November 28, 24 of 77 tracked stores paid less than on Black Friday. On Cyber Monday, November 30, of 75 stores read both days, 27 paid more than on Black Friday, 43 the same and 5 less.
+Not at every store. On November 28, 24 of 77 tracked stores paid less than on Black Friday. On Cyber Monday, November 30, of 77 stores read both days, 27 paid more than on Black Friday, 45 the same and 5 less.
 
 **When will Black Friday cash back be paid?**
 On February 15 or May 15, 2027, depending on when the store confirms the order.
@@ -24406,7 +24406,7 @@ Upgraded Points reports one for Saturday, December 26, 2026: 10% cash back at 14
 By the report of Upgraded Points: Adidas, Birkenstock, Carter's, Dermstore, Fenty Beauty, Hotels.com, Hydro Flask, Kendra Scott, Macy's, NARS, NEST New York, Pandora, Tory Burch and Under Armour. The rate on the store's Rakuten page at the moment of the click decides.
 
 **Do clearance items earn Rakuten cash back after Christmas?**
-That is up to each store's terms. Of the 12 stores on the list whose terms were read, two leave such items out: Pandora (Limited Time, Last Chance and Final Sale items) and Birkenstock (Last Chance items).
+That is up to each store's terms. Of the 12 stores on the list whose terms were read, two leave such items out: Pandora (Limited Time, Last Chance and Final Sale items) and Birkenstock (Last Chance items). BeFrugal is stricter: by its terms, clearance earns nothing at American Eagle, Fanatics, GameStop, the NBA Store and the NFL Shop, among others, and items marked down by half or more earn nothing at Foot Locker and Champs Sports.
 
 ## Sources
 
@@ -24948,7 +24948,7 @@ Read on Rakuten's Cyber Monday page on November 30, signed out. The headline: "1
 
 One store differed: Bluemercury stood at 20% on that page, while its own store page showed 15% the same morning. Some coupon lines on the page were labeled "ENDS TODAY"; those dates are for the coupons, not the cash back rates. Not every store was raised: on this site's tracker, Nike held at 10%, [Apple](/rakuten-apple-cash-back-how-it-works/) and [Kohl's](/rakuten-kohls-cash-back-how-it-works/) at 2%, [Target](/rakuten-target-cash-back-how-it-works/) at 1%, and [Wayfair](/rakuten-wayfair-cash-back-how-it-works/) and Walmart showed no cash back.
 
-Against Black Friday, for the 75 stores read both mornings: 27 paid more on Cyber Monday, 43 the same and 5 less (Dick's Sporting Goods, Banana Republic, Sonos, CVS and Petco). The full lists are on [which rates went up on Cyber Monday](/rakuten-rates-that-rose-on-cyber-monday-2026/) and [shoe store rates on Cyber Monday](/rakuten-shoe-store-rates-cyber-monday-2026/). Smart glasses had their own jump: [Ray-Ban and Oakley Meta at 25%](/rakuten-ray-ban-oakley-meta-glasses-cash-back/).
+Against Black Friday, for the 77 stores read both mornings: 27 paid more on Cyber Monday, 45 the same and 5 less (Dick's Sporting Goods, Banana Republic, Sonos, CVS and Petco). The full lists are on [which rates went up on Cyber Monday](/rakuten-rates-that-rose-on-cyber-monday-2026/) and [shoe store rates on Cyber Monday](/rakuten-shoe-store-rates-cyber-monday-2026/). Smart glasses had their own jump: [Ray-Ban and Oakley Meta at 25%](/rakuten-ray-ban-oakley-meta-glasses-cash-back/).
 
 ## The day before, November 29
 
@@ -24963,7 +24963,7 @@ Kept as a record. On November 29 the Cyber Monday page featured 45 stores, 20 of
 | How Rakuten cash back is earned | Activate, then buy | The same |
 | Rates published in advance | None found | None found |
 
-Rakuten's Cyber Monday page says the two events now overlap, with many stores running sales through the whole weekend. Its Black Friday page says many retailers offer similar deals on both days. No Rakuten page says cash back rates are higher on one day than the other. In 2026 the answer differed by store: 27 of 75 tracked stores paid more on Monday and 5 paid less.
+Rakuten's Cyber Monday page says the two events now overlap, with many stores running sales through the whole weekend. Its Black Friday page says many retailers offer similar deals on both days. No Rakuten page says cash back rates are higher on one day than the other. In 2026 the answer differed by store: 27 of 77 tracked stores paid more on Monday and 5 paid less.
 
 The mechanics that apply to both days (exclusions, tracking and returns) are in [how cash back works on Black Friday](/rakuten-black-friday-cash-back-2026/), and the general sequence is in [how Rakuten works, step by step](/how-does-rakuten-work-step-by-step/).
 
@@ -25003,7 +25003,7 @@ These dates are worked out from Rakuten's typical range. Rakuten's terms give 90
 Monday, November 30, 2026, three days after Black Friday on November 27.
 
 **Are Rakuten rates higher on Cyber Monday than on Black Friday?**
-At some stores. Of 75 stores this site read on both mornings in 2026, 27 paid more on Cyber Monday, 43 the same and 5 less. The headline went from 12% at 600+ stores on Black Friday to 15% at 600+ on Cyber Monday.
+At some stores. Of 77 stores this site read on both mornings in 2026, 27 paid more on Cyber Monday, 45 the same and 5 less. The headline went from 12% at 600+ stores on Black Friday to 15% at 600+ on Cyber Monday.
 
 **Do Cyber Monday rates last all week?**
 Often, by Rakuten's account: some stores extend sales through Cyber Week and some deals last one day. It varies by store.
@@ -25132,7 +25132,7 @@ Rate read from Rakuten: 2026-12-23
 Facts checked: 2026-12-14
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On December 23, 2026, Rakuten's page for DoorDash showed no cash back (the same on all 30 days we read it since Nov 24). BeFrugal's page for DoorDash showed $3 cash back the same morning.
+On December 23, 2026, Rakuten's page for DoorDash showed no cash back (the same on all 30 days we read it since Nov 24). BeFrugal's page for DoorDash showed $3 cash back the same morning, for new DoorDash customers only, and not in the DoorDash app.
 
 No. No cash back on any of 30 mornings read from November 24 to December 23, 2026. With no rate, food and grocery orders on DoorDash earn $0 through Rakuten; what does work is Rakuten's listings for Grubhub and Instacart, and the DoorDash benefits attached to some credit cards.
 
@@ -26271,7 +26271,7 @@ Rakuten's help pages say a purchase earns only if it started from a Rakuten link
 Yes, before checkout. Some stores cannot link the purchase, so empty the cart and add the items again.
 
 **How long do you have to report missing cash back?**
-Rakuten's terms say within 90 days of the transaction. That applies where a shopping trip was started.
+Within 90 days of the transaction by Rakuten's terms, and within 30 at Best Buy. That applies where a shopping trip was started.
 
 ## Sources
 
@@ -28166,7 +28166,7 @@ Rate read from Rakuten: 2026-12-23
 Facts checked: 2026-12-14
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On December 23, 2026, Rakuten's page for Instacart showed 1% cash back (1 Membership Rewards point per dollar if your Rakuten account is set to Amex points; the same on all 30 days we read it since Nov 24). BeFrugal's page for Instacart showed $5 cash back the same morning.
+On December 23, 2026, Rakuten's page for Instacart showed 1% cash back (1 Membership Rewards point per dollar if your Rakuten account is set to Amex points; the same on all 30 days we read it since Nov 24). BeFrugal's page for Instacart showed $5 cash back the same morning, for new Instacart customers only.
 
 Yes, but not in the Instacart app. The biggest exclusion is how the order is placed: purchases made directly through the Instacart mobile app earn nothing, and alcohol, gift cards, taxes, delivery fees and tips are excluded too. The rate was the same, 1%, on all 30 mornings read from November 24 to December 23, 2026.
 
@@ -30032,12 +30032,12 @@ Source: https://itsworththefee.com/rakuten-missing-cash-back-what-to-do/
 Facts checked: 2026-12-22
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-If your Rakuten cash back is missing, wait 48 hours, check the store's exclusions, then file Rakuten's Missing Cash Back form: as read on December 13, 2026, Rakuten's terms give you 90 days from the purchase, and Best Buy's listing gives only 30. It usually goes missing for one of two reasons: the click from Rakuten to the store was lost, or the item or order was excluded.
+If your Rakuten cash back is missing, wait 48 hours, check the store's exclusions, then file Rakuten's Missing Cash Back form: as read on December 22, 2026, Rakuten's terms give you 90 days from the purchase, and Best Buy's listing gives only 30. It usually goes missing for one of two reasons: the click from Rakuten to the store was lost, or the item or order was excluded.
 
 | Question | Answer, as read on Rakuten's pages on December 22, 2026 |
 |---|---|
 | How long before it should show? | 24 to 48 hours as "processing"; travel can wait until the trip is over |
-| How long do you have to report it? | 90 days from the purchase (terms, section 10.4); less at some stores: 30 days at Best Buy, 45 at Lenovo and Quill and 60 at Lowe's, Nike, HP, Backcountry and iHerb |
+| How long do you have to report it? | 90 days from the purchase (terms, section 10.4); less at some stores: 30 days at Best Buy, 45 at Lenovo and Quill, 60 at Lowe's, Nike, HP, Backcountry and iHerb, and from the end of the month of the order 45 at QVC and 60 at HSN |
 | Where do you report it? | The Missing Cash Back form at rakuten.com/help/missing-cash-back, signed in |
 | Most common causes Rakuten lists | An excluded item, a coupon code not listed on Rakuten, an ad blocker or VPN, checkout in a different tab |
 | Is a claim guaranteed? | No. Rakuten checks the order with the store and decides |
@@ -30148,7 +30148,7 @@ If the missing order was the one meant to earn your $50 new-member bonus, [when 
 ## Quick answers
 
 **How long do you have to submit missing Rakuten cash back?**
-Rakuten's terms say within 90 days of the transaction. Some stores give less: 30 days at Best Buy, 45 at Lenovo and Quill and 60 at Lowe's, Nike, HP, Backcountry and iHerb. Rakuten's help pages state no deadline.
+Rakuten's terms say within 90 days of the transaction. Some stores give less: 30 days at Best Buy, 45 at Lenovo and Quill, 60 at Lowe's, Nike, HP, Backcountry and iHerb, and from the end of the month of the order 45 at QVC and 60 at HSN. Rakuten's help pages state no deadline.
 
 **Where do you submit missing cash back on Rakuten?**
 On the Missing Cash Back form at rakuten.com/help/missing-cash-back, after you sign in.
@@ -30805,7 +30805,7 @@ Taxes and shipping do not count.
 
 ## Do outlet stores earn Rakuten cash back too?
 
-Many outlet stores do, at rates of their own: on December 23, 2026, Rakuten showed 2% at Nordstrom Rack, 2% at Coach Outlet, 2% at Michael Kors Outlet, 2% at Gap Factory and 2% at Banana Republic Factory, while Saks Off 5th showed no cash back. Each leaves something out, by its Rakuten terms of December 23, 2026:
+Many outlet stores do, at rates of their own: on December 23, 2026, Rakuten showed 2% at Nordstrom Rack, 2% at Coach Outlet, 2% at Michael Kors Outlet, 2% at Gap Factory and 2% at Banana Republic Factory, while Saks Off 5th showed no cash back. Four of them name what they leave out, in their Rakuten terms of December 23, 2026:
 
 | Outlet | Earns nothing |
 |---|---|
@@ -32060,12 +32060,12 @@ Both had held 12% from Thanksgiving through Sunday. For these two, the higher ra
 
 ## Cyber Monday against Black Friday
 
-The tracker read 75 stores on Black Friday (November 27). Comparing that morning with Cyber Monday morning:
+The tracker read 77 stores on both Black Friday (November 27) and Cyber Monday. Comparing that morning with Cyber Monday morning:
 
 | Compared with Black Friday | Stores |
 |---|---|
 | Higher on Cyber Monday | 27 |
-| The same | 43 |
+| The same | 45 |
 | Lower on Cyber Monday | 5 |
 
 The five lower: Dick's Sporting Goods (12% to 2%), Banana Republic (12% to 2%), Sonos (12% to 2%), CVS (12% to 3%) and Petco (25% to 20%). Higher included Chewy (8% to 15%), Office Depot (2% to up to 15%), Skechers, Dyson and Carter's (15% to 20%) and Neiman Marcus (up to 15% to up to 20%).
@@ -32093,7 +32093,7 @@ For 77 of 170 tracked stores, yes, between the mornings of November 29 and 30. T
 Among percentage rates, Ray-Ban and Oakley at up to 25%, on Meta glasses. Eleven stores showed 20% or more.
 
 **Were Cyber Monday rates higher than Black Friday's?**
-For 27 of 75 stores read both days, yes; 43 were the same and 5 were lower.
+For 27 of 77 stores read both days, yes; 45 were the same and 5 were lower.
 
 ## Sources
 
@@ -38657,6 +38657,8 @@ At most stores yes, by their terms. It earns nothing at eight of the 235 stores 
 
 The other 227 do not name clearance or final sale. Cash back is then figured on the price after the discount, unless a store rules discounted orders out, as The North Face does. Men's Wearhouse contradicts itself: its rate list gave clearance 2% on December 23. An outside coupon code may void cash back anywhere.
 
+BeFrugal, another cash back site, is stricter about it. By its terms, read December 23, 2026, clearance earns nothing at American Eagle, Casper, Fanatics, GameStop, Lids, the NBA Store and the NFL Shop, clearance and sale items at Neiman Marcus, sale items at Anthropologie, items marked down by half or more at Foot Locker, Champs Sports and Shopbop, and by 40% or more at Skechers.
+
 Outlet and refurbished goods, same reading:
 
 | Store | Earns nothing |
@@ -43136,7 +43138,7 @@ Source: https://itsworththefee.com/rakuten-nordvpn-cash-back-how-it-works/
 Rates read: 2026-12-23
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On December 23, 2026, Rakuten's page for NordVPN showed 20% cash back. Rakuten's terms on that page, read December 23, 2026, say cash back is for new NordVPN customers only, on the first sign-up, once per Rakuten member. That is the lowest of our 22 daily readings since Dec 2; the highest was 100%, last seen Dec 20. BeFrugal's page for NordVPN showed 45% cash back the same morning, for up to $120 of a new member's first order, then 40%.
+On December 23, 2026, Rakuten's page for NordVPN showed 20% cash back. Rakuten's terms on that page, read December 23, 2026, say cash back is for new NordVPN customers only, on the first sign-up, once per Rakuten member. That is the lowest of our 22 daily readings since Dec 2; the highest was 100%, last seen Dec 20. BeFrugal's page for NordVPN showed 45% cash back the same morning, for up to $120 of a new member's first order, then 40%, both for new NordVPN subscriptions only.
 
 ## Every reading of NordVPN
 
@@ -43178,7 +43180,7 @@ Read 2026-12-23.
 ## Quick answers
 
 **What is the Rakuten cash back rate at NordVPN today?**
-On December 23, 2026, Rakuten's page for NordVPN showed 20% cash back. Rakuten's terms on that page, read December 23, 2026, say cash back is for new NordVPN customers only, on the first sign-up, once per Rakuten member. That is the lowest of our 22 daily readings since Dec 2; the highest was 100%, last seen Dec 20. BeFrugal's page for NordVPN showed 45% cash back the same morning, for up to $120 of a new member's first order, then 40%.
+On December 23, 2026, Rakuten's page for NordVPN showed 20% cash back. Rakuten's terms on that page, read December 23, 2026, say cash back is for new NordVPN customers only, on the first sign-up, once per Rakuten member. That is the lowest of our 22 daily readings since Dec 2; the highest was 100%, last seen Dec 20. BeFrugal's page for NordVPN showed 45% cash back the same morning, for up to $120 of a new member's first order, then 40%, both for new NordVPN subscriptions only.
 
 **What is the highest Rakuten rate NordVPN has shown?**
 The highest of our 22 daily readings since December 2, 2026 is 100% cash back, last seen December 20, 2026. The lowest is 20% cash back, last seen December 23, 2026.

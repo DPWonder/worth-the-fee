@@ -58,12 +58,12 @@ Both had held 12% from Thanksgiving through Sunday. For these two, the higher ra
 
 ## Cyber Monday against Black Friday
 
-The tracker read 75 stores on Black Friday (November 27). Comparing that morning with Cyber Monday morning:
+The tracker read 77 stores on both Black Friday (November 27) and Cyber Monday. Comparing that morning with Cyber Monday morning:
 
 | Compared with Black Friday | Stores |
 |---|---|
 | Higher on Cyber Monday | 27 |
-| The same | 43 |
+| The same | 45 |
 | Lower on Cyber Monday | 5 |
 
 The five lower: Dick's Sporting Goods (12% to 2%), Banana Republic (12% to 2%), Sonos (12% to 2%), CVS (12% to 3%) and Petco (25% to 20%). Higher included Chewy (8% to 15%), Office Depot (2% to up to 15%), Skechers, Dyson and Carter's (15% to 20%) and Neiman Marcus (up to 15% to up to 20%).
@@ -91,7 +91,7 @@ For 77 of 170 tracked stores, yes, between the mornings of November 29 and 30. T
 Among percentage rates, Ray-Ban and Oakley at up to 25%, on Meta glasses. Eleven stores showed 20% or more.
 
 **Were Cyber Monday rates higher than Black Friday's?**
-For 27 of 75 stores read both days, yes; 43 were the same and 5 were lower.
+For 27 of 77 stores read both days, yes; 45 were the same and 5 were lower.
 
 ## Sources
 

@@ -87,7 +87,7 @@ Rakuten's help pages say a purchase earns only if it started from a Rakuten link
 Yes, before checkout. Some stores cannot link the purchase, so empty the cart and add the items again.
 
 **How long do you have to report missing cash back?**
-Rakuten's terms say within 90 days of the transaction. That applies where a shopping trip was started.
+Within 90 days of the transaction by Rakuten's terms, and within 30 at Best Buy. That applies where a shopping trip was started.
 
 ## Sources
 

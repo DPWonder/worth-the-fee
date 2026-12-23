@@ -16,6 +16,8 @@ On December 23, 2026, BeFrugal's Chewy page showed a headline rate of 6%; Rakute
 
 Rakuten's rate was the higher of the two that morning, for every order, by 1 percentage point. On a new member's first BeFrugal order BeFrugal showed more, 6%.
 
+By BeFrugal's terms, read December 23, 2026, gift cards, prescription items and Autoship orders after the first shipment earn nothing, and a missing order has to be reported within 30 days.
+
 ## Every BeFrugal reading on file for Chewy
 
 - 2026-12-23: 6%

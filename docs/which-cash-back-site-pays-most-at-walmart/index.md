@@ -26,5 +26,5 @@ Rakuten pays cash back by check or PayPal, or as Amex or Bilt points. BeFrugal p
 
 ## Is the Walmart rate the same on every item?
 
-Each site states its own exclusions on its Walmart page, and a rate can change within a day. These are the rates read once on December 23, 2026; the rate a site shows when you activate is the one that counts. BeFrugal's page shows up to 18%: for a new member's first order (at most $6 extra), then up to 12%.
+Each site states its own exclusions on its Walmart page, and a rate can change within a day. These are the rates read once on December 23, 2026; the rate a site shows when you activate is the one that counts. BeFrugal's page shows up to 18%: for a new member's first order (at most $6 extra), then up to 12%. By BeFrugal's terms, read December 23, 2026, groceries, household supplies, personal care, beauty, baby items, pet supplies, pharmacy orders, game consoles, cameras, wireless, tires, Apple and Beats earn nothing.
 

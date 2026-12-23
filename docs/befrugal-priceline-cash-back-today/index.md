@@ -8,7 +8,7 @@ On December 23, 2026, BeFrugal's Priceline page showed a headline rate of up to 
 
 ## What earns the top BeFrugal rate at Priceline?
 
-BeFrugal's standard rate for Priceline, up to 6%, is one line of a longer list. Read December 23, 2026, its page and the terms behind it gave these rates for every order; a new member's first order earns more, up to 11% for a new member's first order (at most $6 extra), then up to 6%:
+BeFrugal's standard rate for Priceline, up to 6%, is one line of a longer list. Its page shows up to 11% for a new member's first order (at most $6 extra), then up to 6%. Read December 23, 2026, the page and the terms behind it gave these standard rates:
 
 | Rate | On a $100 order | What earns it |
 |---|---|---|
@@ -17,17 +17,17 @@ BeFrugal's standard rate for Priceline, up to 6%, is one line of a longer list. 
 | 3% | $3.00 | Cruise |
 | $4 | a flat amount | Flights (per order) |
 
-The names in the table are BeFrugal's own. Its terms on the same page can leave an item out as well, and a rate can change within a day, so what the page shows when you activate is what counts.
+The names in the table are BeFrugal's own. By BeFrugal's terms, read December 23, 2026, taxes, carrier fees, insurance and hotel bookings with a coupon code earn nothing. A rate can change within a day, so what the page shows when you activate is what counts.
 
 ## BeFrugal and Rakuten at Priceline on December 23, 2026
 
 | Site | Rate on Dec 23 | Rate on Dec 22 |
 |---|---|---|
 | BeFrugal, the figure on its page | Up to 11% | Up to 11% |
-| BeFrugal, every order (top rate) | Up to 6% | Up to 6% |
+| BeFrugal, top rate (some orders only) | Up to 6% | Up to 6% |
 | Rakuten | Up to 4% | Up to 8% |
 
-BeFrugal's top rate was the higher of the two that morning, by 2 percentage points. Rakuten's 4% is for "All Other Hotels", "All Other Rental Cars" and 2 more lines of its list only; the rest of its list earns 2%. BeFrugal's 6% is for "Hotel" and "Rental Car" only; the rest of its list earns 3% to 4%. So on other items Rakuten can pay as much or more.
+BeFrugal's top rate was the higher of the two that morning, by 2 percentage points. Rakuten's 4% is for "All Other Hotels", "All Other Rental Cars" and 2 more lines of its list only; the rest of its list earns 2%. BeFrugal's 6% is for "Hotel" and "Rental Car" only; the rest of its list earns 3% to 4%.
 
 ## Every BeFrugal reading on file for Priceline
 
@@ -66,7 +66,7 @@ How BeFrugal's sign-up bonus works: https://itsworththefee.com/befrugal-sign-up-
 On December 23, 2026, BeFrugal's Priceline page showed a headline rate of up to 11%; Rakuten's showed up to 4% the same morning. BeFrugal's figure is for a new member's first order (at most $6 extra), then up to 6%. An "up to" rate is a ceiling: it applies to some items or categories only, and most earn less. A rate can change within a day, so the rate BeFrugal shows when you activate is the one that counts.
 
 **Does BeFrugal or Rakuten show more cash back at Priceline today?**
-On December 23, 2026, BeFrugal's Priceline page showed up to 11% and Rakuten's showed up to 4%. BeFrugal's top rate was the higher of the two that morning, by 2 percentage points. Rakuten's 4% is for "All Other Hotels", "All Other Rental Cars" and 2 more lines of its list only; the rest of its list earns 2%. BeFrugal's 6% is for "Hotel" and "Rental Car" only; the rest of its list earns 3% to 4%. So on other items Rakuten can pay as much or more.
+On December 23, 2026, BeFrugal's Priceline page showed up to 11% and Rakuten's showed up to 4%. BeFrugal's top rate was the higher of the two that morning, by 2 percentage points. Rakuten's 4% is for "All Other Hotels", "All Other Rental Cars" and 2 more lines of its list only; the rest of its list earns 2%. BeFrugal's 6% is for "Hotel" and "Rental Car" only; the rest of its list earns 3% to 4%.
 
 **Has BeFrugal's rate at Priceline changed since the reading before?**
 BeFrugal's headline rate at Priceline was up to 11% on December 22, 2026 and up to 11% on December 23, 2026. It did not change between those two readings. 23 daily readings are on file for this store.

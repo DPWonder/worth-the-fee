@@ -26,7 +26,7 @@ Rakuten pays cash back by check or PayPal, or as Amex or Bilt points. BeFrugal p
 
 ## Is the Macy's rate the same on every item?
 
-Each site states its own exclusions on its Macy's page, and a rate can change within a day. These are the rates read once on December 23, 2026; the rate a site shows when you activate is the one that counts. BeFrugal's 8% is for that day only and on up to $150 of an order; its standard rate is 5%.
+Each site states its own exclusions on its Macy's page, and a rate can change within a day. These are the rates read once on December 23, 2026; the rate a site shows when you activate is the one that counts. BeFrugal's 8% is for that day only and on up to $150 of an order; its standard rate is 5%. By BeFrugal's terms, read December 23, 2026, furniture, mattresses and beds earn 3%. Items of other sellers, Apple products, shoes by Finish Line and sunglasses by Sunglass Hut earn nothing.
 
 ## What about TopCashback or RetailMeNot at Macy's?
 

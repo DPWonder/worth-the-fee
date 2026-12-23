@@ -74,7 +74,7 @@ def _new(b, slug, store):
         return None
     bf = "befrugal" in b.LINKS and re.search(r"\$10\b", b.LINKS["befrugal"].get("offer", ""))
     return {"bonus": int(amt), "asks": int(asks.group(1)), "days": b._DAYS, "by": by, "rk": b.LINKS["rakuten"]["button"],
-            "bf": b.LINKS["befrugal"]["button"] if bf else "", "bfno": store in NO_BF_BONUS, "store": store, "once": store in ONCE or bool((b.bf_on(store, b.RATE_DAY) or {}).get("only")), "note": b.earns_nothing(store)}   # only: after one order there nobody is a new customer any more
+            "bf": b.LINKS["befrugal"]["button"] if bf else "", "bfno": store in NO_BF_BONUS, "store": store, "once": store in ONCE or b.bf_only(store, b.RATE_DAY), "note": b.earns_nothing(store)}   # only: after one order there nobody is a new customer any more
 
 
 _KIND = {}
@@ -125,7 +125,12 @@ def first_line(b, store, day, rk):
     """For somebody's first order ever at such a store; '' elsewhere. rk: Rakuten's percentage."""
     x = b.bf_split(store, day)
     if not x:
-        return f"BeFrugal's rate here is for new {store} customers; it lists none for repeat ones." if (b.bf_on(store, day) or {}).get("only") else ""
+        if not b.bf_only(store, day):
+            return ""
+        if not b.bf_on(store, day):
+            return f"BeFrugal pays {b._say(b.bf_shown(store, day))} here, {b.bf_who(store, day, False)}."
+        return (f"BeFrugal's rate here is for {b.new_ones(store, True)}, not for renewals." if store in b.NEW_ONES else
+                f"BeFrugal's rate here is for new {store} customers; it lists none for repeat ones.")
     late = b.bf_on(store, day)["own"][1]   # what a new customer of the store earns who has used BeFrugal before
     return (f"First {store} order ever? BeFrugal showed {x[0]} for new {store} customers{f' on their first BeFrugal order ({late:g}% on a later one)' if late < float(x[0][:-1]) else ''}, so compare both sites before you buy." if float(x[0][:-1]) > rk
             else f"BeFrugal's top rate, {x[0]}, is for new {store} customers; the sum here uses the one for repeat customers.")
@@ -143,7 +148,8 @@ def _usd(amount):
 
 def not_html(store, note, more="", first=""):
     """What earns nothing at the store, under the sums; first: BeFrugal's rate for the store's new customers."""
-    said = " ".join(x for x in (f"At {html.escape(store)}, {html.escape(note)}.{more}" if note else "", html.escape(first)) if x)
+    whose = "" if "Rakuten" in note else "by Rakuten's terms, "      # the sums above hold both sites (owner 2026-12-23)
+    said = " ".join(x for x in (f"At {html.escape(store)}, {whose}{html.escape(note)}.{more}" if note else "", html.escape(first)) if x)
     return f'<p class="ocnot">{said}</p>' if said else ""
 
 
@@ -322,7 +328,7 @@ def _calculators(b):
         amex = bool(clause and answer and clause in html.unescape(answer.group(0)))
         offer = _new(b, sl, store)
         note = b.earns_nothing(store) if NEW_ON and store in NOT_FIRST and b.TIP_FROM.get(sl, "") <= date.today().isoformat() else ""
-        new = _place(page, calc_html(store, reading, day, bf_for(b, store, day), amex, offer, note, first_line(b, store, day, _rate(reading)[0])))
+        new = _place(page, calc_html(store, reading, day, bf_for(b, store, day), amex, offer, note, " ".join(x for x in (b.bf_nothing(store) if bf_for(b, store, day) else "", first_line(b, store, day, _rate(reading)[0])) if x)))
         picked = next((x for x in b.extras_pickup.own() if x[0] == store), None)
         if picked:   # said here and not in calc_html(): the look-up on the page about both sites is compared with that word for word
             new = new.replace(' "Up to" means the top rate applies to some items only and most earn less.', f" The {picked[1]} is for orders you pick up in the store; orders shipped to you earn {picked[2]}.", 1)
@@ -362,12 +368,12 @@ def pick_note(b, store, offer, new):
     if offer and not new:
         out = f"Rakuten's ${offer['bonus']} new-member bonus is not in this sum"
         if store in NOT_FIRST and note:
-            first = first_line(b, store, b.RATE_DAY, (_rate(b.RATE_HIST.get(store, {}).get(b.RATE_DAY)) or (0,))[0])
+            first = " ".join(x for x in (b.bf_nothing(store) if bf_for(b, store, b.RATE_DAY) else "", first_line(b, store, b.RATE_DAY, (_rate(b.RATE_HIST.get(store, {}).get(b.RATE_DAY)) or (0,))[0])) if x)
             return f"{out}, because through Rakuten {note}{terms}." + (" " + first if first else "")
         out += f": a booking is confirmed only after the trip, and its terms do not say whether one confirmed after the {offer['days']} still counts. "
     first = b.RATE_HIST.get(store, {}).get(b.RATE_DAY) and _rate(b.RATE_HIST[store][b.RATE_DAY])
     first = first_line(b, store, b.RATE_DAY, first[0]) if first else ""
-    first = " " + first if first else ""
+    first = "".join(" " + x for x in (b.bf_nothing(store) if bf_for(b, store, b.RATE_DAY) else "", first) if x)
     if not note:
         return out + f"What earns nothing at {store} is not listed here. Each site's store page says so, so read it before you buy." + first
     return out + f"Through Rakuten, {note}{terms}." + (" What earns nothing does not bring the bonus either." if new else "") + first
@@ -414,9 +420,11 @@ def newcomer(b):
     if not offer or n1 < 50 or m1 * 2 < n1:
         return {}
     at = lambda m, n: f"all {n}" if m == n else f"{m} of the {n}"
-    other = new_there(b, slug, both[1], 100)[:3]
-    never = ("" if not other else f" For somebody who has never ordered from {other[0][0]}, BeFrugal brings more there (${other[0][1] / 100:,.0f} against ${other[0][2] / 100:,.0f})." if len(other) == 1 else
-             f" For somebody who has never ordered there, BeFrugal brings more at {', '.join(o[0] for o in other[:-1])} and {other[-1][0]}.")
+    # owner 2026-12-23: the $100 sum stood right after the $500 one and was read as its own; Shein turns only at the larger order
+    other = [(v, x) for v in (100, 500) for x in new_there(b, slug, both[1], v)[:3] if v == 100 or x[0] not in LIMIT]
+    other = [(v, x) for i, (v, x) in enumerate(other) if x[0] not in {y[0] for _, y in other[:i]}][:3]
+    says = [f"at {x[0]} on a ${v} order (${x[1] / 100:,.0f} against ${x[2] / 100:,.0f})" for v, x in other]
+    never = f" For somebody who has never ordered from the store, BeFrugal brings more {', '.join(says[:-1]) + ' and ' + says[-1] if len(says) > 1 else says[0]}." if says else ""
     how = f"${offer['bonus']} bonus for people who join through a member's link and spend ${offer['asks']} within {offer['days']}"
     return {"p": f"A first $100 order brings more at Rakuten at {at(m1, n1)} stores where both sums can be worked out, because of its ${offer['bonus']} bonus for joining through a member's link, "
                  f"if every item earns cash back. BeFrugal's higher first-order rate is counted in. On a first $500 order it is {m5} of {n5}.{never}",
@@ -445,7 +453,7 @@ def pick_html(b, slug, day, rows):
     paid = [s for s in by if _rate(by[s][0])]
     new = {s: _new(b, slug, s) for s in paid if offer}   # between two offers there is no sum for somebody new, and the rest stays
     flags = {"n": [s for s, x in new.items() if not x], "b": [s for s, x in new.items() if x and x["bfno"]], "o": [s for s, x in new.items() if x and x["once"]],
-             "l": {s: LIMIT[s] for s in paid if s in LIMIT}, "t": {s: pick_note(b, s, offer, new.get(s)) for s in paid if b.earns_nothing(s) or b.bf_split(s, day) or (b.bf_on(s, day) or {}).get("only")},
+             "l": {s: LIMIT[s] for s in paid if s in LIMIT}, "t": {s: pick_note(b, s, offer, new.get(s)) for s in paid if b.earns_nothing(s) or b.bf_split(s, day) or b.bf_only(s, day) or b.bf_nothing(s) and bf_for(b, s, day)},
              "c": {s: _short(x) for s in by if (x := bf_for(b, s, day)) and x[2] != SAYS[0]},   # BeFrugal's rates where one does not hold for every order
              "w": SAYS,
              "r": pick_note(b, "{s}", offer, None), "u": pick_note(b, "{s}", None, None), "all": b.BASE + b.RATES_TODAY}   # t: a store's own note; r: a travel site without one; u: any other store without one

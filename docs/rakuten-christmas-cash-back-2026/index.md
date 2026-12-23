@@ -110,7 +110,7 @@ Upgraded Points reports one for Saturday, December 26, 2026: 10% cash back at 14
 By the report of Upgraded Points: Adidas, Birkenstock, Carter's, Dermstore, Fenty Beauty, Hotels.com, Hydro Flask, Kendra Scott, Macy's, NARS, NEST New York, Pandora, Tory Burch and Under Armour. The rate on the store's Rakuten page at the moment of the click decides.
 
 **Do clearance items earn Rakuten cash back after Christmas?**
-That is up to each store's terms. Of the 12 stores on the list whose terms were read, two leave such items out: Pandora (Limited Time, Last Chance and Final Sale items) and Birkenstock (Last Chance items).
+That is up to each store's terms. Of the 12 stores on the list whose terms were read, two leave such items out: Pandora (Limited Time, Last Chance and Final Sale items) and Birkenstock (Last Chance items). BeFrugal is stricter: by its terms, clearance earns nothing at American Eagle, Fanatics, GameStop, the NBA Store and the NFL Shop, among others, and items marked down by half or more earn nothing at Foot Locker and Champs Sports.
 
 ## Sources
 

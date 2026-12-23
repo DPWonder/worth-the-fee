@@ -11,10 +11,12 @@ On December 23, 2026, BeFrugal's Kate Spade page showed a headline rate of 20%; 
 | Site | Rate on Dec 23 | Rate on Dec 22 |
 |---|---|---|
 | BeFrugal, the figure on its page | 20% | 20% |
-| BeFrugal, new Kate Spade customers, later orders | 15% | 15% |
+| BeFrugal, new Kate Spade customers only | 15% | 15% |
 | Rakuten | 2% | 2% |
 
 For people who have never ordered from Kate Spade, BeFrugal's rate was the higher one: 15% at BeFrugal, 2% at Rakuten. BeFrugal lists no rate for anyone else, so a repeat customer gets more at Rakuten, 2%.
+
+By BeFrugal's terms, read December 23, 2026, gift cards and orders with three or more of the same item earn nothing, and some items are left out without being named.
 
 ## Every BeFrugal reading on file for Kate Spade
 

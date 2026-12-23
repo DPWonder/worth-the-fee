@@ -16,6 +16,8 @@ On December 23, 2026, BeFrugal's Kohl's page showed a headline rate of 7%; Rakut
 
 For every order the two sites paid the same rate that morning, 2%. On a new member's first BeFrugal order BeFrugal showed more, 7%.
 
+By BeFrugal's terms, read December 23, 2026, Apple, Google, Nintendo, Beats, JLab, Bissell and Crocs products, gaming hardware, orders in the Kohl's app and the part paid with Kohl's Cash earn nothing.
+
 ## Every BeFrugal reading on file for Kohl's
 
 - 2026-12-23: 7%

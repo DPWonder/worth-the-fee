@@ -15,6 +15,8 @@ On December 23, 2026, BeFrugal's Macy's page showed a headline rate of 8%; Rakut
 
 BeFrugal's headline rate was the higher of the two that morning, by 1 percentage point.
 
+By BeFrugal's terms, read December 23, 2026, furniture, mattresses and beds earn 3%. Items of other sellers, Apple products, shoes by Finish Line and sunglasses by Sunglass Hut earn nothing.
+
 ## Every BeFrugal reading on file for Macy's
 
 - 2026-12-23: 8%

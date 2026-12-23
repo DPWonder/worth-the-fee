@@ -15,6 +15,8 @@ On December 23, 2026, BeFrugal's Adidas page showed a headline rate of 4%; Rakut
 
 The two sites' rates were the same number that morning: BeFrugal 4%, Rakuten up to 4%. A gap between two top rates is not the gap on a given item.
 
+By BeFrugal's terms, read December 23, 2026, Samba, Gazelle, Spezial and Evo SL earn 1%. Gift cards, orders of five or more items or of $1,500 and more, and many lines, among them Stan Smith, Ultraboost, Forum, Cloudfoam, Grand Court and Yeezy, earn nothing.
+
 ## Every BeFrugal reading on file for Adidas
 
 - 2026-12-23: 4%

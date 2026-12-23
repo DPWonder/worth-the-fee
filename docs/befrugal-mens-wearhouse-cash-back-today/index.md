@@ -8,21 +8,21 @@ On December 23, 2026, BeFrugal's Men's Wearhouse page showed a headline rate of 
 
 ## What earns the top BeFrugal rate at Men's Wearhouse?
 
-BeFrugal's standard rate for Men's Wearhouse, up to 5%, is one line of a longer list. Read December 23, 2026, its page and the terms behind it gave these rates for every order; a new member's first order earns more, up to 10% for a new member's first order (at most $6 extra), then up to 5%:
+BeFrugal's standard rate for Men's Wearhouse, up to 5%, is one line of a longer list. Its page shows up to 10% for a new member's first order (at most $6 extra), then up to 5%. Read December 23, 2026, the page and the terms behind it gave these standard rates:
 
 | Rate | On a $100 order | What earns it |
 |---|---|---|
 | 5% | $5.00 | All other items |
 | 3% | $3.00 | Clearance Items |
 
-The names in the table are BeFrugal's own. Its terms on the same page can leave an item out as well, and a rate can change within a day, so what the page shows when you activate is what counts.
+The names in the table are BeFrugal's own. By BeFrugal's terms, read December 23, 2026, rentals and gift cards earn nothing. A rate can change within a day, so what the page shows when you activate is what counts.
 
 ## BeFrugal and Rakuten at Men's Wearhouse on December 23, 2026
 
 | Site | Rate on Dec 23 | Rate on Dec 22 |
 |---|---|---|
 | BeFrugal, the figure on its page | Up to 10% | Up to 10% |
-| BeFrugal, every order (top rate) | Up to 5% | Up to 5% |
+| BeFrugal, top rate (some orders only) | Up to 5% | Up to 5% |
 | Rakuten | Up to 2.5% | Up to 2.5% |
 
 BeFrugal's top rate was the higher of the two that morning, by 2.5 percentage points. A gap between two top rates is not the gap on a given item.

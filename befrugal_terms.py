@@ -6,10 +6,14 @@ $150 of an order. Rakuten's rate holds for every order at most stores (the excep
 it on December 23, 2026; until then this site had compared the rate of a first order.
 
 research/befrugal-standard.json: {store: {"day": the morning the box was read, "shown": the page's figure then, "kind": "new" | "plus" | "", "cap": 120, "rows": [[item, shown,
-standard], ...], "extra": 6}} ("extra" only where the box gives the limit in dollars of cash back). befrugal_rates.py calls see() with every store page it opens; the box is opened when the page shows another figure than at the last look, on a day after a Plus
+standard], ...], "extra": 6, "only": true, "app": true, "mark": "..."}} ("extra" only where the box gives the limit in dollars of cash back; "only": the sentences under the table
+say that existing customers of the store earn nothing; "app": orders in the store's own app earn nothing; "mark": a fingerprint of those sentences, so that a change in what earns
+nothing shows the same morning, see changed()). befrugal_rates.py calls see() with every store page it opens; the box is opened when the page shows another figure than at the last look, on a day after a Plus
 Rate, and once a week. A day's figure that no box was read for is worked out from the last one (the same number of points below the page's figure).
 Run by itself it prints what it knows. It never stops a reading."""
+import csv
 import datetime
+import hashlib
 import html
 import json
 import re
@@ -18,17 +22,31 @@ from pathlib import Path
 
 ROOT = Path(__file__).parent
 FILE = ROOT / "research" / "befrugal-standard.json"
+NOT = ROOT / "research" / "befrugal-not.csv"      # what earns nothing at a store by BeFrugal's terms, in our own words: store, read_on, mark, words
 BOX = "https://www.befrugal.com/Service/CashBackTermsControl/{}/"
 MOST = 120              # boxes opened in one reading, at most
 AGAIN = 45              # of these, boxes that are only a week old: they are spread over the days
 WEEK = 7                # days after which a box is looked at again, whatever the page shows
 PLAIN_DAYS = {"2026-12-02"}   # the one morning on which BeFrugal's pages showed the standard rate itself
 OWN = re.compile(r"\bnew\b.*\bcustomer", re.I)      # "New Temu Customer Order": for people who have never ordered at the store
+# A second reader, 2026-12-23: ten more stores pay new customers only; at seven of them that stands in the sentences under the table and not in the name of a line.
+ONLY = re.compile(r"no cash ?back (?:is offered )?(?:for|from) existing|not (?:available|eligible) for (?:existing|current)|for new subscriptions only|"
+                  r"(?:valid|offered)[^.]*\bnew\b[^.]*\b(?:customers? (?:only|on (?:their )?first)|riders? on their first)|valid on the first purchase of new", re.I)
+APP = re.compile(r"\bapp will not earn|no cash ?back (?:for|on) sales through the \w+ (?:mobile )?app|including phone bookings, mobile app", re.I)
+STANDING = re.compile(r"first BeFrugal order|Plus Rate|on sales up to|extra Cash Back|Learn more|unable to guarantee|not count towards|tracking is enabled|Terms & Exclusions|reviewable by BeFrugal", re.I)
 _new, _count = {}, [0, 0]
 
 
 def _text(t):
     return re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", t))).strip()
+
+
+def told(box):
+    """The sentences of a box outside its table of rates, without the ones BeFrugal has at every store: what earns nothing here, and for whom the rate is."""
+    t = re.sub(r"(?is)<(script|style).*?</\1>|<table.*?</table>", " ", box)
+    t = re.sub(r"(?i)</(?:tr|li|p|div|h\d)>|<br\s*/?>", "\n", t)
+    lines = (re.sub(r"https?://\S+", "", _text(x)).strip(" |\u00d7") for x in t.split("\n"))
+    return [x for x in lines if x and not STANDING.search(x)]
 
 
 def pct(v):
@@ -69,7 +87,11 @@ def load():
 
 def record(shown, box, day):
     x = parse(box)
-    return dict({"day": day, "shown": shown, "kind": x[0], "cap": x[1], "rows": x[2]}, **({"extra": x[3]} if x[3] else {})) if x else None
+    if not x:
+        return None
+    said = told(box)
+    more = {"extra": x[3], "only": any(ONLY.search(s) for s in said), "app": any(APP.search(s) for s in said), "mark": hashlib.sha1(" ".join(sorted(said)).lower().encode()).hexdigest()[:12] if said else ""}
+    return dict({"day": day, "shown": shown, "kind": x[0], "cap": x[1], "rows": x[2]}, **{k: v for k, v in more.items() if v})
 
 
 def see(store, page, get, today=None):
@@ -78,6 +100,8 @@ def see(store, page, get, today=None):
         today = today or str(datetime.date.today())
         n, title = re.search(r'data-retailerterms="(\d+)"', page), re.search(r"<title>([^<]*)</title>", page)
         shown = pct(title.group(1)) if title else None
+        if title and not shown:      # a store that pays dollars has a box as well: for whom, and what earns nothing
+            shown = (re.search(r"\$[\d.,]*\d", title.group(1)) or [None])[0]
         old = load().get(store)
         if not n or not shown or _count[0] >= MOST:
             return
@@ -122,12 +146,33 @@ def facts(rec):
         return None
     own = [r for r in rows if OWN.search(r[0]) and not re.search(r"existing|repeat|returning", r[0], re.I)]
     rest = [r for r in rows if r not in own]
-    only, rest = not rest, rest or own
+    only, rest = not rest or bool(rec.get("only")), rest or own
     top = max(own, key=lambda r: r[2]) if own and not only else None
     plus = rec["kind"] == "plus"
     first, std = max(r[1] for r in rest), max(r[2] for r in rest)
     return {"kind": rec["kind"], "cap": rec["cap"], "extra": rec.get("extra", 0), "base": first if plus else std, "first": first, "rest": std if plus else None, "upto": len({r[2] for r in rest}) > 1 or any(not pct(a) for _, a, _ in rec["rows"]),
             "own": (top[1], top[2]) if top and top[2] > std else None, "only": only}
+
+
+def nothing():
+    """{store: (day, words)}: what earns nothing at a store by BeFrugal's terms, in our own words (NOT); the day is the newest one on which the terms were still the text a person read."""
+    try:
+        have = load()
+        with NOT.open() as fh:
+            rows = list(csv.DictReader(fh))
+        return {r["store"]: (max(r["read_on"], have[r["store"]]["day"]) if have.get(r["store"], {}).get("mark", "") == r["mark"] else r["read_on"], r["words"]) for r in rows}
+    except Exception:
+        return {}
+
+
+def changed():
+    """[(store, day the new text was read)] where BeFrugal's terms are no longer the text our words in NOT were written from: a person reads them again (all_ran.py says so)."""
+    try:
+        have = load()
+        with NOT.open() as fh:
+            return [(r["store"], have[r["store"]]["day"]) for r in csv.DictReader(fh) if r["store"] in have and have[r["store"]].get("mark", "") != r["mark"]]
+    except Exception:
+        return []
 
 
 def on(shown, rec, day, after=None):

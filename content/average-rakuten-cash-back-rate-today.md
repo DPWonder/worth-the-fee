@@ -87,15 +87,15 @@ High rates often come with tight rules. Rakuten's pages limit NordVPN and McAfee
 
 ## A typical day against a sale week
 
-The same median looks very different the week after Thanksgiving. For the 143 stores that showed a percentage on each of the last five mornings (the set the tracker has read every day since November 29):
+The same median looks very different the week after Thanksgiving. For the 142 stores that showed a percentage on each of the last five mornings (the set the tracker has read every day since November 29):
 
 | Morning (2026) | Median | Average | Stores at 10%+ |
 |---|---|---|---|
-| November 29 | 6% | 7.30% | 67 |
-| November 30 (Cyber Monday) | 15% | 10.34% | 84 |
+| November 29 | 6% | 7.26% | 66 |
+| November 30 (Cyber Monday) | 15% | 10.30% | 83 |
 | December 1 | 10% | 7.16% | 82 |
-| December 2 | 2% | 3.34% | 6 |
-| December 3 | 2% | 3.31% | 6 |
+| December 2 | 2% | 3.31% | 6 |
+| December 3 | 2% | 3.28% | 6 |
 
 The drop happened overnight between December 1 and December 2: the median fell from 10% to 2%, and the number of stores at 10% or more fell from 82 to 6. In other words, the 2% median on December 3 is the normal level, and the Cyber Monday figures were the exception. Which stores kept a raised rate is listed on [Rakuten rates after Cyber Monday](/rakuten-rates-after-cyber-monday-2026/), and how often rates move is covered in [when Rakuten rates change](/when-do-rakuten-cash-back-rates-change/).
 

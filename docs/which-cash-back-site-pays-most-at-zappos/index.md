@@ -26,5 +26,5 @@ Rakuten pays cash back by check or PayPal, or as Amex or Bilt points. BeFrugal p
 
 ## Is the Zappos rate the same on every item?
 
-Each site states its own exclusions on its Zappos page, and a rate can change within a day. These are the rates read once on December 23, 2026; the rate a site shows when you activate is the one that counts.
+Each site states its own exclusions on its Zappos page, and a rate can change within a day. These are the rates read once on December 23, 2026; the rate a site shows when you activate is the one that counts. By BeFrugal's terms, read December 23, 2026, Birkenstock sale items, Zappos VIP sales, gift cards and orders in the Zappos app earn nothing.
 

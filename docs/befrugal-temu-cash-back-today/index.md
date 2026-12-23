@@ -16,6 +16,8 @@ On December 23, 2026, BeFrugal's Temu page showed a headline rate of up to 45%; 
 
 BeFrugal's rate for every order was the higher of the two that morning, by 4 percentage points. A gap between two top rates is not the gap on a given item.
 
+By BeFrugal's terms, read December 23, 2026, one order earns at most $100 of cash back.
+
 ## Every BeFrugal reading on file for Temu
 
 - 2026-12-23: Up to 45%

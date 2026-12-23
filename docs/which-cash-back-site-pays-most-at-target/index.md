@@ -26,5 +26,5 @@ Rakuten pays cash back by check or PayPal, or as Amex or Bilt points. BeFrugal p
 
 ## Is the Target rate the same on every item?
 
-Each site states its own exclusions on its Target page, and a rate can change within a day. These are the rates read once on December 23, 2026; the rate a site shows when you activate is the one that counts. BeFrugal's 0.1% is for that day only and on up to $1,000 of an order; its standard rate is 0.01%.
+Each site states its own exclusions on its Target page, and a rate can change within a day. These are the rates read once on December 23, 2026; the rate a site shows when you activate is the one that counts. BeFrugal's 0.1% is for that day only and on up to $1,000 of an order; its standard rate is 0.01%. By BeFrugal's terms, read December 23, 2026, questions about a missing order are not taken.
 

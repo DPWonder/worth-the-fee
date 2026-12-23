@@ -16,6 +16,8 @@ On December 23, 2026, BeFrugal's Lenovo page showed a headline rate of 9%; Rakut
 
 BeFrugal's rate for every order was the higher of the two that morning, by 2 percentage points.
 
+By BeFrugal's terms, read December 23, 2026, outlet items, Motorola phones, the Legion Go, gift cards, orders in the Lenovo app and the business, education and military stores earn nothing.
+
 ## Every BeFrugal reading on file for Lenovo
 
 - 2026-12-23: 9%

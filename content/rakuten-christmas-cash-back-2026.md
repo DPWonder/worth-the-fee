@@ -13,11 +13,11 @@ checked: 2026-12-23
 
 {{reported:2026-12-26:record}}
 
-{{reported:2026-12-26:befrugal}}{{until:2026-12-26| Macy's own after-Christmas sale [usually starts online on Christmas Day](https://thekrazycouponlady.com/tips/money/holiday-clearance-schedules), a day before the reported rate: an order on December 25 would miss it.|}}
+{{reported:2026-12-26:befrugal}}{{until:2026-12-25| Macy's own after-Christmas sale [usually starts online on Christmas Day](https://thekrazycouponlady.com/tips/money/holiday-clearance-schedules), a day before the reported rate: an order on December 25 would miss it.|}}
 
 This page is information, not financial advice.
 
-## The {{reported:2026-12-26:n}} stores, with Rakuten's and BeFrugal's rates
+## The {{reported:2026-12-26:n}} stores{{until:2026-12-26|, with Rakuten's and BeFrugal's rates|: Rakuten's rate on December 26 and now}}
 
 {{reported:2026-12-26:table}}
 
@@ -78,7 +78,7 @@ About as long as the event behind it. This site compares each store's rate with 
 
 ## New to Rakuten? Join before the order
 
-{{reported:2026-12-26:new}} {{rkbonus:ends}} [What counts as a qualifying purchase](/rakuten-bonus-qualifying-purchase-what-counts/).
+{{reported:2026-12-26:new}}{{until:2026-12-26||Rakuten's joining bonus is {{rkbonus:now}} for people who join through a member's link and then spend {{rkbonus:spend}} on orders that earn cash back, within {{rkbonus:window}}. An order placed before joining does not count.}} {{rkbonus:ends}} [What counts as a qualifying purchase](/rakuten-bonus-qualifying-purchase-what-counts/).
 
 ## When is an order after Christmas paid?
 
@@ -94,11 +94,11 @@ About as long as the event behind it. This site compares each store's rate with 
 **Is Rakuten having an after Christmas sale in 2026?**
 {{until:2026-12-26|Upgraded Points reports one for Saturday, December 26, 2026: 10% cash back at 14 stores. Danny the Deal Guru names the same day and rate. This site found no page of Rakuten's own about it on {{reported:2026-12-26:read}}.|One was reported for Saturday, December 26, 2026. {{reported:2026-12-26:now}}}}
 
-**Which stores have 10% cash back on Rakuten on December 26?**
-By the report of Upgraded Points: {{reported:2026-12-26:stores}}. The rate on the store's Rakuten page at the moment of the click decides.
+**{{until:2026-12-26|Which stores have 10% cash back on Rakuten on December 26?|Which stores were reported at 10% on Rakuten for December 26?}}**
+By the report of Upgraded Points: {{reported:2026-12-26:stores}}.{{until:2026-12-26| The rate on the store's Rakuten page at the moment of the click decides.|}}
 
 **Do clearance items earn Rakuten cash back after Christmas?**
-That is up to each store's terms. Of the 12 stores on the list whose terms were read, two leave such items out: Pandora (Limited Time, Last Chance and Final Sale items) and Birkenstock (Last Chance items).
+That is up to each store's terms. Of the 12 stores on the list whose terms were read, two leave such items out: Pandora (Limited Time, Last Chance and Final Sale items) and Birkenstock (Last Chance items). BeFrugal is stricter: by its terms, clearance earns nothing at American Eagle, Fanatics, GameStop, the NBA Store and the NFL Shop, among others, and items marked down by half or more earn nothing at Foot Locker and Champs Sports.
 
 ## Sources
 

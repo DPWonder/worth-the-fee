@@ -16,6 +16,8 @@ On December 23, 2026, BeFrugal's PetSmart page showed a headline rate of 7%; Rak
 
 For every order the two sites paid the same rate that morning, 2%. On a new member's first BeFrugal order BeFrugal showed more, 7%.
 
+By BeFrugal's terms, read December 23, 2026, prescription items, gift cards and donations earn nothing.
+
 ## Every BeFrugal reading on file for PetSmart
 
 - 2026-12-23: 7%

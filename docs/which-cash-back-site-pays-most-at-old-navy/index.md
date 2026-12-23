@@ -26,5 +26,5 @@ Rakuten pays cash back by check or PayPal, or as Amex or Bilt points. BeFrugal p
 
 ## Is the Old Navy rate the same on every item?
 
-Each site states its own exclusions on its Old Navy page, and a rate can change within a day. These are the rates read once on December 23, 2026; the rate a site shows when you activate is the one that counts. BeFrugal's page shows 9%: for up to $120 of a new member's first order, then 4%.
+Each site states its own exclusions on its Old Navy page, and a rate can change within a day. These are the rates read once on December 23, 2026; the rate a site shows when you activate is the one that counts. BeFrugal's page shows 9%: for up to $120 of a new member's first order, then 4%. By BeFrugal's terms, read December 23, 2026, gift cards and items of Gap Factory or Banana Republic Factory earn nothing.
 

@@ -6,16 +6,16 @@ Publisher: Worth the Fee (independent; this page carries disclosed referral link
 
 On December 23, 2026, we read the cash back rate for 320 stores on both Rakuten and BeFrugal: BeFrugal's rate for every order was higher at 133, Rakuten's rate at 98, and 80 were tied. The other 9 showed a dollar amount in place of a percentage and were not compared. BeFrugal's pages show a higher figure at 232 of these stores, mostly 5 points more, but only for a new member's first order, where it adds at most $6. Many rates are "up to" rates that apply to some items only, so the higher rate is not always the higher payout on what you buy.
 
-New to both sites? A first $100 order brings more at Rakuten at all 219 stores where both sums can be worked out, because of its $50 bonus for joining through a member's link, if every item earns cash back. BeFrugal's higher first-order rate is counted in. On a first $500 order it is 206 of 218. For somebody who has never ordered from Temu, BeFrugal brings more there ($55 against $52).
+New to both sites? A first $100 order brings more at Rakuten at all 219 stores where both sums can be worked out, because of its $50 bonus for joining through a member's link, if every item earns cash back. BeFrugal's higher first-order rate is counted in. On a first $500 order it is 206 of 218. For somebody who has never ordered from the store, BeFrugal brings more at Temu on a $100 order ($55 against $52) and at Shein on a $500 order ($91 against $65).
 
 For one store and one order: type both at https://itsworththefee.com/rakuten-vs-befrugal-rates-today/#look-up and the page shows what each site's rate pays on it in dollars, new-member bonus included.
 
 ## Every store read at both sites on December 23, 2026
 
-| Store | Rakuten | BeFrugal, every order | On BeFrugal's page | Higher rate |
+| Store | Rakuten | BeFrugal, later orders | On BeFrugal's page | Higher rate |
 |---|---|---|---|---|
 | McAfee | 70% | Up to 45% | up to 50% for up to $120 of a new member's first order, then up to 45% | Rakuten |
-| NordVPN | 20% | 40% | 45% for up to $120 of a new member's first order, then 40% | BeFrugal |
+| NordVPN | 20% | 40% | 45% for up to $120 of a new member's first order, then 40%, both for new NordVPN subscriptions only | BeFrugal |
 | Teleflora | 25% | 5% | 14% for new Teleflora customers on a new member's first BeFrugal order (at most $6 extra), 9% on a later one, 5% for repeat customers (7.77% on a new member's first order) | Rakuten |
 | Blue Apron | 20% | 3% | 10% for new Blue Apron customers on a new member's first BeFrugal order (at most $6 extra), 5% on a later one, 3% for repeat customers (6% on a new member's first order) | Rakuten |
 | Groupon | 17% | Up to 4% | 12% for new Groupon customers on a new member's first BeFrugal order (at most $6 extra), 7% on a later one, up to 4% for repeat customers (up to 6.85% on a new member's first order) | Rakuten |
@@ -162,7 +162,7 @@ For one store and one order: type both at https://itsworththefee.com/rakuten-vs-
 | Acer | 3% | 4% | 9% for up to $120 of a new member's first order, then 4% | BeFrugal |
 | Adorama | 2% | 1% | 6% for up to $120 of a new member's first order, then 1% | Rakuten |
 | Aerie | 2% | 1% | 6% for up to $120 of a new member's first order, then 1% | Rakuten |
-| Alo Yoga | 2% | 3% | 8% for up to $120 of a new member's first order, then 3% | BeFrugal |
+| Alo Yoga | 2% | 3% | 8% for up to $120 of a new member's first order, then 3%, both for new Alo Yoga customers only | BeFrugal |
 | Ann Taylor | 2% | 1% | 6% for up to $120 of a new member's first order, then 1% | Rakuten |
 | Ashley | 2% | 1% | 6% for up to $120 of a new member's first order, then 1% | Rakuten |
 | At Home | 2% | 3% | 8% for up to $120 of a new member's first order, then 3% | BeFrugal |
@@ -325,23 +325,23 @@ For one store and one order: type both at https://itsworththefee.com/rakuten-vs-
 | Zumiez | None | None | None | Same |
 | CheapOair | Up to $15 | Up to $35 | Up to $35 | Not compared |
 | Disney+ | Up to $15 | Up to $15 | Up to $15 | Not compared |
-| DoorDash | None | $3 | $3 | BeFrugal |
-| HelloFresh | $15 | $10 | $10 | Not compared |
-| Instacart | 1% | $5 | $5 | Not compared |
-| Mint Mobile | Up to $10 | $5 | $5 | Not compared |
+| DoorDash | None | $3 | $3 for new DoorDash customers only, and not in the DoorDash app | BeFrugal |
+| HelloFresh | $15 | $10 | $10 for new HelloFresh customers only | Not compared |
+| Instacart | 1% | $5 | $5 for new Instacart customers only | Not compared |
+| Mint Mobile | Up to $10 | $5 | $5 for new Mint Mobile customers only | Not compared |
 | Paramount+ | Up to $4.50 | None | None | Rakuten |
-| Stitch Fix | Up to 2% | Up to $25 | Up to $25 | Not compared |
-| Thrive Market | Up to $7.50 | Up to $10 | Up to $10 | Not compared |
+| Stitch Fix | Up to 2% | Up to $25 | up to $25 for new Stitch Fix customers only | Not compared |
+| Thrive Market | Up to $7.50 | Up to $10 | up to $10 for new Thrive Market customers only | Not compared |
 | Verizon | Up to $100 | Up to $150 | Up to $150 | Not compared |
-| Visible | $20 | $2 | $2 | Not compared |
+| Visible | $20 | $2 | $2 for new Visible customers only | Not compared |
 
 ## Quick answers
 
 **Does Rakuten or BeFrugal pay more cash back today?**
-By the rate that holds for every order, read on December 23, 2026, BeFrugal paid more at 133 of the 320 stores we read at both sites, Rakuten paid more at 98, and 80 were the same (31 of those showed no cash back at either site). 9 were not compared because a site showed a dollar amount in place of a percentage. BeFrugal's own pages show a higher figure at 232 of them: that is for a new member's first order, where it adds at most $6. By that figure BeFrugal is ahead at 235. Many of these are "up to" rates, which apply to some items only.
+By the rate that later orders earn too, not only a new member's first, read on December 23, 2026, BeFrugal paid more at 133 of the 320 stores we read at both sites, Rakuten paid more at 98, and 80 were the same (31 of those showed no cash back at either site). 9 were not compared because a site showed a dollar amount in place of a percentage. BeFrugal's own pages show a higher figure at 232 of them: that is for a new member's first order, where it adds at most $6. By that figure BeFrugal is ahead at 235. Many of these are "up to" rates, which apply to some items only.
 
 **New to both: does a first order bring more at Rakuten or at BeFrugal?**
-By the rates read on December 23, 2026, BeFrugal's higher first-order rate included, a first $100 order brings somebody new more at Rakuten at all 219 stores where both sums can be worked out, and a first $500 order at 206 of 218. For somebody who has never ordered from Temu, BeFrugal brings more there ($55 against $52). Rakuten adds a $50 bonus for people who join through a member's link and spend $50 within 90 days; BeFrugal, by its refer-a-friend page, adds $10 once you have earned $10 there. The sums hold only if every item earns cash back. After the first order, compare the two rates store by store.
+By the rates read on December 23, 2026, BeFrugal's higher first-order rate included, a first $100 order brings somebody new more at Rakuten at all 219 stores where both sums can be worked out, and a first $500 order at 206 of 218. For somebody who has never ordered from the store, BeFrugal brings more at Temu on a $100 order ($55 against $52) and at Shein on a $500 order ($91 against $65). Rakuten adds a $50 bonus for people who join through a member's link and spend $50 within 90 days; BeFrugal, by its refer-a-friend page, adds $10 once you have earned $10 there. The sums hold only if every item earns cash back. After the first order, compare the two rates store by store.
 
 **Where is the gap between Rakuten and BeFrugal widest today?**
 In BeFrugal's favor, the widest gap on December 23, 2026 was at NordVPN (BeFrugal 40%, Rakuten 20%). In Rakuten's favor, it was at McAfee (BeFrugal up to 45%, Rakuten 70%). The gap is between the two rates as read, not between what a given item earns.

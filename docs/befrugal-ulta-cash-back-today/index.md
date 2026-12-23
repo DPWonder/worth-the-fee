@@ -14,7 +14,9 @@ On December 23, 2026, BeFrugal's Ulta page showed a headline rate of 7%; Rakuten
 | BeFrugal, every order | 2% | 2% |
 | Rakuten | Up to 10% | 2% |
 
-Rakuten's top rate was the higher of the two that morning, by 8 percentage points. Rakuten's 10% is for orders you pick up in the store; orders shipped to you earn 2%. So on other orders BeFrugal can pay as much or more.
+Rakuten's top rate was the higher of the two that morning, by 8 percentage points. Rakuten's 10% is for orders you pick up in the store; orders shipped to you earn 2%. So on other orders BeFrugal can pay as much.
+
+By BeFrugal's terms, read December 23, 2026, Dyson and Dior products and the part paid with Ulta Beauty Rewards points earn nothing.
 
 ## Every BeFrugal reading on file for Ulta
 
@@ -53,7 +55,7 @@ How BeFrugal's sign-up bonus works: https://itsworththefee.com/befrugal-sign-up-
 On December 23, 2026, BeFrugal's Ulta page showed a headline rate of 7%; Rakuten's showed up to 10% the same morning. BeFrugal's figure is for up to $120 of a new member's first order, then 2%. An "up to" rate is a ceiling: it applies to some items or categories only, and most earn less. A rate can change within a day, so the rate BeFrugal shows when you activate is the one that counts.
 
 **Does BeFrugal or Rakuten show more cash back at Ulta today?**
-On December 23, 2026, BeFrugal's Ulta page showed 7% and Rakuten's showed up to 10%. Rakuten's top rate was the higher of the two that morning, by 8 percentage points. Rakuten's 10% is for orders you pick up in the store; orders shipped to you earn 2%. So on other orders BeFrugal can pay as much or more.
+On December 23, 2026, BeFrugal's Ulta page showed 7% and Rakuten's showed up to 10%. Rakuten's top rate was the higher of the two that morning, by 8 percentage points. Rakuten's 10% is for orders you pick up in the store; orders shipped to you earn 2%. So on other orders BeFrugal can pay as much.
 
 **Has BeFrugal's rate at Ulta changed since the reading before?**
 BeFrugal's headline rate at Ulta was 7% on December 22, 2026 and 7% on December 23, 2026. It did not change between those two readings. 23 daily readings are on file for this store.

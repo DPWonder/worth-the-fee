@@ -26,5 +26,5 @@ Rakuten pays cash back by check or PayPal, or as Amex or Bilt points. BeFrugal p
 
 ## Is the Lowe's rate the same on every item?
 
-Each site states its own exclusions on its Lowe's page, and a rate can change within a day. These are the rates read once on December 23, 2026; the rate a site shows when you activate is the one that counts. BeFrugal's page shows up to 7%: for a new member's first order (at most $6 extra), then up to 2%.
+Each site states its own exclusions on its Lowe's page, and a rate can change within a day. These are the rates read once on December 23, 2026; the rate a site shows when you activate is the one that counts. BeFrugal's page shows up to 7%: for a new member's first order (at most $6 extra), then up to 2%. By BeFrugal's terms, read December 23, 2026, generators, lumber, installation services and commercial orders earn nothing.
 

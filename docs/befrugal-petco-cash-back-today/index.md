@@ -16,6 +16,8 @@ On December 23, 2026, BeFrugal's Petco page showed a headline rate of 7%; Rakute
 
 Rakuten's rate was the higher of the two that morning, for every order, by 8 percentage points.
 
+By BeFrugal's terms, read December 23, 2026, gift cards, donations and repeat-delivery orders earn nothing.
+
 ## Every BeFrugal reading on file for Petco
 
 - 2026-12-23: 7%

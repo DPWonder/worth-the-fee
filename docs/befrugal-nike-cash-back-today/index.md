@@ -15,6 +15,8 @@ On December 23, 2026, BeFrugal's Nike page showed a headline rate of 4%; Rakuten
 
 BeFrugal's headline rate was the higher of the two that morning, by 2 percentage points.
 
+By BeFrugal's terms, read December 23, 2026, gift cards, Jordan Retros and orders with a military, student, first-responder or birthday code earn nothing.
+
 ## Every BeFrugal reading on file for Nike
 
 - 2026-12-23: 4%

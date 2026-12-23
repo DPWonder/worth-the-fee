@@ -15,6 +15,8 @@ On December 23, 2026, BeFrugal's Target page showed a headline rate of 0.1%; Rak
 
 Rakuten's rate was the higher of the two that morning, by 0.9 percentage points.
 
+By BeFrugal's terms, read December 23, 2026, questions about a missing order are not taken.
+
 ## Every BeFrugal reading on file for Target
 
 - 2026-12-23: 0.1%

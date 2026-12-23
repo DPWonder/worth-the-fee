@@ -8,7 +8,7 @@ On December 23, 2026, BeFrugal's Walmart page showed a headline rate of up to 18
 
 ## What earns the top BeFrugal rate at Walmart?
 
-BeFrugal's standard rate for Walmart, up to 12%, is one line of a longer list. Read December 23, 2026, its page and the terms behind it gave these rates for every order; a new member's first order earns more, up to 18% for a new member's first order (at most $6 extra), then up to 12%:
+BeFrugal's standard rate for Walmart, up to 12%, is one line of a longer list. Its page shows up to 18% for a new member's first order (at most $6 extra), then up to 12%. Read December 23, 2026, the page and the terms behind it gave these standard rates:
 
 | Rate | On a $100 order | What earns it |
 |---|---|---|
@@ -17,14 +17,14 @@ BeFrugal's standard rate for Walmart, up to 12%, is one line of a longer list. R
 | 1% | $1.00 | Media, Gaming, & Electronics |
 | 0% | $0.00 | All other items |
 
-The names in the table are BeFrugal's own. Its terms on the same page can leave an item out as well, and a rate can change within a day, so what the page shows when you activate is what counts.
+The names in the table are BeFrugal's own. By BeFrugal's terms, read December 23, 2026, groceries, household supplies, personal care, beauty, baby items, pet supplies, pharmacy orders, game consoles, cameras, wireless, tires, Apple and Beats earn nothing. A rate can change within a day, so what the page shows when you activate is what counts.
 
 ## BeFrugal and Rakuten at Walmart on December 23, 2026
 
 | Site | Rate on Dec 23 | Rate on Dec 22 |
 |---|---|---|
 | BeFrugal, the figure on its page | Up to 18% | Up to 18% |
-| BeFrugal, every order (top rate) | Up to 12% | Up to 12% |
+| BeFrugal, top rate (some orders only) | Up to 12% | Up to 12% |
 | Rakuten | None | None |
 
 BeFrugal's top rate was the higher of the two that morning, by 12 percentage points, because Rakuten showed no cash back. BeFrugal's 12% is for "Flash Deals" and "Extra Savings Deals" only; the rest of its list earns 0% to 3%.

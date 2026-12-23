@@ -37,7 +37,7 @@ Read on Rakuten's Cyber Monday page on November 30, signed out. The headline: "1
 
 One store differed: Bluemercury stood at 20% on that page, while its own store page showed 15% the same morning. Some coupon lines on the page were labeled "ENDS TODAY"; those dates are for the coupons, not the cash back rates. Not every store was raised: on this site's tracker, Nike held at 10%, [Apple](/rakuten-apple-cash-back-how-it-works/) and [Kohl's](/rakuten-kohls-cash-back-how-it-works/) at 2%, [Target](/rakuten-target-cash-back-how-it-works/) at 1%, and [Wayfair](/rakuten-wayfair-cash-back-how-it-works/) and Walmart showed no cash back.
 
-Against Black Friday, for the 75 stores read both mornings: 27 paid more on Cyber Monday, 43 the same and 5 less (Dick's Sporting Goods, Banana Republic, Sonos, CVS and Petco). The full lists are on [which rates went up on Cyber Monday](/rakuten-rates-that-rose-on-cyber-monday-2026/) and [shoe store rates on Cyber Monday](/rakuten-shoe-store-rates-cyber-monday-2026/). Smart glasses had their own jump: [Ray-Ban and Oakley Meta at 25%](/rakuten-ray-ban-oakley-meta-glasses-cash-back/).
+Against Black Friday, for the 77 stores read both mornings: 27 paid more on Cyber Monday, 45 the same and 5 less (Dick's Sporting Goods, Banana Republic, Sonos, CVS and Petco). The full lists are on [which rates went up on Cyber Monday](/rakuten-rates-that-rose-on-cyber-monday-2026/) and [shoe store rates on Cyber Monday](/rakuten-shoe-store-rates-cyber-monday-2026/). Smart glasses had their own jump: [Ray-Ban and Oakley Meta at 25%](/rakuten-ray-ban-oakley-meta-glasses-cash-back/).
 
 ## The day before, November 29
 
@@ -52,7 +52,7 @@ Kept as a record. On November 29 the Cyber Monday page featured 45 stores, 20 of
 | How Rakuten cash back is earned | Activate, then buy | The same |
 | Rates published in advance | None found | None found |
 
-Rakuten's Cyber Monday page says the two events now overlap, with many stores running sales through the whole weekend. Its Black Friday page says many retailers offer similar deals on both days. No Rakuten page says cash back rates are higher on one day than the other. In 2026 the answer differed by store: 27 of 75 tracked stores paid more on Monday and 5 paid less.
+Rakuten's Cyber Monday page says the two events now overlap, with many stores running sales through the whole weekend. Its Black Friday page says many retailers offer similar deals on both days. No Rakuten page says cash back rates are higher on one day than the other. In 2026 the answer differed by store: 27 of 77 tracked stores paid more on Monday and 5 paid less.
 
 The mechanics that apply to both days (exclusions, tracking and returns) are in [how cash back works on Black Friday](/rakuten-black-friday-cash-back-2026/), and the general sequence is in [how Rakuten works, step by step](/how-does-rakuten-work-step-by-step/).
 
@@ -92,7 +92,7 @@ These dates are worked out from Rakuten's typical range. Rakuten's terms give 90
 Monday, November 30, 2026, three days after Black Friday on November 27.
 
 **Are Rakuten rates higher on Cyber Monday than on Black Friday?**
-At some stores. Of 75 stores this site read on both mornings in 2026, 27 paid more on Cyber Monday, 43 the same and 5 less. The headline went from 12% at 600+ stores on Black Friday to 15% at 600+ on Cyber Monday.
+At some stores. Of 77 stores this site read on both mornings in 2026, 27 paid more on Cyber Monday, 45 the same and 5 less. The headline went from 12% at 600+ stores on Black Friday to 15% at 600+ on Cyber Monday.
 
 **Do Cyber Monday rates last all week?**
 Often, by Rakuten's account: some stores extend sales through Cyber Week and some deals last one day. It varies by store.
