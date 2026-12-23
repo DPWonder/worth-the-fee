@@ -4,10 +4,10 @@ slug: rakuten-holiday-big-deal-reveal-part-2-2026
 description: Rakuten's blog, read December 1, 2026: Neiman Marcus Dec 2, Under Armour Dec 3, Lego Dec 4, Columbia 22% Dec 5, iHerb Dec 6. Rates 20% to 22%.
 topic: rakuten
 cta: rakuten
-checked: 2026-12-21
+checked: 2026-12-23
 ---
 
-Rakuten's blog, read on December 1, 2026, names five brands for its 2026 Holiday Big Deal Reveal, Part 2, one a day: Neiman Marcus at up to 20% cash back on December 2, Under Armour at 20% on December 3, Lego at up to 20% on December 4, Columbia at 22% on December 5 and iHerb at 20% on December 6. The post gives calendar dates only; it states no start or end time, no spending cap and no exclusions. The five days are over: on December 21, 2026, Rakuten showed Columbia, Neiman Marcus and iHerb at 2%, LEGO at up to 2.5% and Under Armour at 6%.
+Rakuten's blog, read on December 1, 2026, names five brands for its 2026 Holiday Big Deal Reveal, Part 2, one a day: Neiman Marcus at up to 20% cash back on December 2, Under Armour at 20% on December 3, Lego at up to 20% on December 4, Columbia at 22% on December 5 and iHerb at 20% on December 6. The post gives calendar dates only; it states no start or end time, no spending cap and no exclusions. The five days are over: in the newest reading, {{rates_read}}, Rakuten showed Columbia at {{rate:Columbia}}, Neiman Marcus at {{rate:Neiman Marcus}}, iHerb at {{rate:iHerb}}, LEGO at {{rate:LEGO}} and Under Armour at {{rate:Under Armour}}.
 
 This page is information, not financial advice. The dates, brands and rates are Rakuten's own statement. A rate can differ by member and can change within a day, so the rate on the store's Rakuten page when you start the shopping trip is the one that counts.
 

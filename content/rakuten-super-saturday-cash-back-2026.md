@@ -4,7 +4,7 @@ slug: rakuten-super-saturday-cash-back-2026
 description: Super Saturday was December 19, 2026. Read that day: no Super Saturday page; Rakuten ran Triple Cash Back on last-minute gifts. Crocs 22%, LG 15%.
 topic: rakuten
 cta: rakuten
-checked: 2026-12-22
+checked: 2026-12-23
 ---
 
 On Super Saturday, December 19, 2026, Rakuten had no event by that name (rakuten.com/super-saturday went to its "page not found" page), but at about 4:00 PM Pacific its promotions page was headed "Get Triple Cash Back on last-minute gifts", with stores at a raised rate: Crocs 22% (was 3%), LG 15% (was 5%), Omaha Steaks 12% (was 4%) and Viator 10% (was 2%) among them. On December 20 the page listed 60 stores to a signed-out visitor: [Rakuten Triple Cash Back, read December 20](/rakuten-triple-cash-back-december-2026/). Gifts you do not have to ship yourself read the same that morning as all week: Teleflora 22%, Blue Apron 20%, FTD and ProFlowers 15%. USPS's lower-48 send-by date for Priority Mail Express was December 19.
@@ -23,14 +23,14 @@ This page is information, not financial advice. Rates change daily, so the rate 
 | Rakuten Super Saturday event | Not announced. No event page; rakuten.com/super-saturday redirects |
 | Rakuten event running on December 6 | Triple Cash Back: Rakuten's promotions page is headed "Triple Cash Back" on December 6 |
 | USPS last recommended send date for Christmas | December 19 for Priority Mail Express (lower 48 states); December 18 for Priority Mail; December 17 for Ground Advantage |
-| Shoppers expected | Not published for 2026. For 2025 the National Retail Federation expected 158.9 million |
+| Shoppers expected | 173.8 million, by the National Retail Federation (release of December 14, 2026, read December 23). For 2025 it expected 158.9 million |
 | When December cash back is paid | In a quarterly payment after the store confirms it; see below |
 
 ## What Super Saturday is
 
 Super Saturday is the last Saturday before Christmas. In 2026 that is December 19; in 2025 it was December 20 and in 2027 it falls on December 18. It is the end of the shopping season that starts on Black Friday, and it is mostly a store-visit day: by then, mail-order gifts are close to their last shipping dates.
 
-The National Retail Federation, in a release dated December 15, 2025, said 158.9 million people planned to shop on Super Saturday 2025, a record, up from 157.2 million the year before and above the previous high of 158.5 million in 2022. Its survey of 8,005 adults ran December 1 to 10. **Not confirmed:** the 2026 figure, which NRF has not published as of December 6.
+The National Retail Federation, in a release dated December 14, 2026, expected a record 173.8 million people to shop on Super Saturday 2026, from a survey of 7,819 adults run November 30 to December 8. The year before, in a release dated December 15, 2025, it said 158.9 million people planned to shop on Super Saturday 2025, a record, up from 157.2 million the year before and above the previous high of 158.5 million in 2022. Its survey of 8,005 adults ran December 1 to 10.
 
 ## Does Rakuten raise rates on Super Saturday?
 
@@ -119,6 +119,7 @@ USPS lists December 19 as its recommended send-by date for Priority Mail Express
 ## Sources
 
 - [Wikipedia: Super Saturday](https://en.wikipedia.org/wiki/Super_Saturday), read December 6, 2026
+- [National Retail Federation: Record 174 million consumers plan to shop on Super Saturday](https://nrf.com/media-center/press-releases/record-174-million-consumers-plan-to-shop-on-super-saturday), December 14, 2026, read December 23, 2026
 - [National Retail Federation: A record 159 million consumers expected to shop on Super Saturday](https://nrf.com/media-center/press-releases/a-record-159-million-consumers-expected-to-shop-on-super-saturday), December 15, 2025, read December 6, 2026
 - [Rakuten: Promotions page](https://www.rakuten.com/f/promotion), read December 6 and December 19, 2026
 - [Rakuten: Triple Cash Back](https://www.rakuten.com/triple-cash-back), read December 6, 2026

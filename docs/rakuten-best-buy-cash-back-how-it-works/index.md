@@ -2,7 +2,7 @@
 
 Source: https://itsworththefee.com/rakuten-best-buy-cash-back-how-it-works/
 Rate read from Rakuten: 2026-12-23
-Facts checked: 2026-12-16
+Facts checked: 2026-12-23
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
 On December 23, 2026, Rakuten's page for Best Buy showed up to 10% cash back (up to 10 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the highest of our 30 daily readings since Nov 24). BeFrugal's page for Best Buy showed up to 20% cash back the same morning.

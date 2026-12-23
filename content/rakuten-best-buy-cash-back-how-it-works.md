@@ -4,7 +4,7 @@ slug: rakuten-best-buy-cash-back-how-it-works
 description: "Read {{rates_read}}: Rakuten's rate at Best Buy was {{rate:Best Buy}}. What each kind of item earns, and what earns nothing: Apple products, consoles, gift cards."
 topic: rakuten
 cta: rakuten
-checked: 2026-12-16
+checked: 2026-12-23
 ---
 
 **Yes, Rakuten pays cash back at Best Buy, and on December 23, 2026 its headline was up to 10%, the highest of the 30 mornings this site has read it** (6% on December 8, 7.5% from December 9 to December 15, 9% from December 16 to 22). On Rakuten's list read December 23, most categories earned 1%; Apple products, consoles, gift cards, services and warranties earn nothing.
