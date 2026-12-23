@@ -334,7 +334,7 @@ def newcomer(b):
     return {"p": f"A first $100 order brings more at Rakuten at {m1} of the {n1} stores where both sums can be worked out, because of its ${offer['bonus']} bonus for joining through a member's link, "
                  f"if every item earns cash back. On a first $500 order it is {m5} of {n5}.",
             "a": f"By the headline rates read on {_long(both[0])}, a first $100 order brings somebody new more at Rakuten at {m1} of {n1} stores, and a first $500 order at {m5} of {n5}. Rakuten adds a {how}; "
-                 f"BeFrugal adds ${BF_PLUS} once you have earned ${BF_FROM} there. The sums hold only if every item earns cash back. After the first order, compare the two rates store by store."}
+                 f"BeFrugal, by its refer-a-friend page, adds ${BF_PLUS} once you have earned ${BF_FROM} there. The sums hold only if every item earns cash back. After the first order, compare the two rates store by store."}
 
 
 def pick_html(b, slug, day, rows):
