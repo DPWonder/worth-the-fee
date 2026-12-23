@@ -858,6 +858,10 @@ def bonus_tokens(text, where=""):
         # January editions use work in December too: the last day to join with the day it was read, and the day the $10 and rakuten.com/50 were last read.
         _RKBONUS.update({"others": next_terms.others_read(), "last": f"{long(said(ends))}, 11:59 PM Pacific",
                          "ends": f"The terms on Rakuten's refer-a-friend page, read {long(D(period[-1]['date']))}, give {ends.replace(' PT ', ' Pacific on ')} as the last moment to join."})
+        # owner 12-23: ChatGPT's robot reads a home page twice a day and other pages by a clock of its own, some not for weeks (measured 12-23). So what
+        # comes after the last day stands on the home page beforehand, in words that hold on both days: research/home-answers.csv, fourth column.
+        _RKBONUS["newyear"] = (f"Rakuten has not said yet. Its page, read {long(last)}, gives the {now} to people who join through {long(said(ends))}. From January 1, 2027 whatever "
+                               f"that page then shows counts: it is read that night and printed here." + (f" The {now} has outlived its last day {word(len(gone))} times in a row." if now == "$50" else ""))
         _RKBONUS.update(next_terms.tokens())
         _RKBONUS["_last"] = (said(ends).isoformat(), long(said(ends)), long(last), said(ends) < last)
 
@@ -4132,7 +4136,8 @@ def home_answers():
     Why (2026-12-04): Google holds 26 of the site's pages and declines most answer pages, but it holds and recrawls the home page;
     its AI Overviews, AI Mode and Gemini can only cite what Google has indexed. Questions and pages: research/home-answers.csv.
     A number in its third column takes that many sentences of the page's short answer in place of the description (owner 2026-12-23: two
-    descriptions broke off before their second number, and the FSA page's says what its box does, not the answer)."""
+    descriptions broke off before their second number, and the FSA page's says what its box does, not the answer). Words in its fourth
+    column are the answer itself, for a question about a day to come that has no page of its own; left empty by a date, the question goes."""
     def said(page, n):
         a = page[page.index('<div class="answer">'):] if '<div class="answer">' in page else ""
         p = re.search(r"<p>(.*?)</p>", a[:a.find("</div>")], re.S)
@@ -4150,7 +4155,8 @@ def home_answers():
         page = pg.read_text() if pg.exists() else ""
         m = re.search(r'<meta name="description" content="([^"]*)"', page)
         n = until_tokens(row.get("sentences") or "", "home-answers.csv")
-        answer = (said(page, int(n)) if n else "") or (html.unescape(m.group(1).strip()) if m else "")
+        own = row.get("answer") or ""
+        answer = live_tokens(own, "home-answers.csv").strip() if own else (said(page, int(n)) if n else "") or (html.unescape(m.group(1).strip()) if m else "")
         if answer:
             qa.append((next_terms.named(until_tokens(row["question"], "home-answers.csv")), answer, row["slug"]))
     if not qa:

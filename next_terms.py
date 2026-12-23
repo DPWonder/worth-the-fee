@@ -137,7 +137,7 @@ def tokens():
     now, spend, window, day, last = s["now"], s["spend"], s["window"], s["day"], s["last"]
     was = f" It was {s['before'][0]} when last read on {s['before'][1]}." if s["before"] and s["before"][1].endswith("2026") else ""
     up = s["open"]
-    return {
+    words = {
         "month": f"{s['read']:%B} {s['read'].year}", "others": others_read(), "buyby": long(s["read"] + timedelta(days=s["days"])),
         "offer": f"{now} after {spend} of purchases" if up else f"{now} still shown, no new last day yet",
         "first": (f"As read on {day}, a Rakuten referral link gives a new member a {now} bonus after qualifying purchases totaling at least {spend} within "
@@ -163,6 +163,7 @@ def tokens():
                   f"against 30, counts any number of orders against three of $25 or more, and needs no browser extension." if amount(spend) <= 75 and s["days"] >= 30 else
                   f"**Side by side:** the referral link pays {now} for {spend} of purchases within {window}, in any number of orders and with no browser extension; "
                   f"Rakuten's own page pays $50 for three purchases of $25 or more within 30 days, with the extension.")}
+    return {**words, "newyear": words["status"]}   # the home page's question about January 1 (research/home-answers.csv)
 
 
 # Where a page names the referral bonus without a day of its own ("how the $50 bonus works"), the amount follows the reading once Rakuten's page shows
