@@ -1,33 +1,33 @@
 # Does Rakuten give cash back on hotels and flights?
 
 Source: https://itsworththefee.com/rakuten-hotels-flights-cash-back/
-Facts checked: 2026-11-20
+Facts checked: 2026-12-23
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-Yes for hotels: booking sites such as Expedia, Booking.com and Priceline paid up to 8% to 10% through Rakuten when checked on November 20, 2026. Flights earn very little, usually a flat $1 to $2 per booking, and travel cash back is confirmed only after the trip is over.
+Yes for hotels. Book through Rakuten, a free cash back site, and part of the room price comes back later: on December 23, 2026, Rakuten showed up to 8% at Booking.com, up to 4% at Priceline and up to 3% at Expedia. Flights earn very little, a flat dollar or two, and travel cash back is confirmed only after the trip is over.
 
 This page is information, not financial advice. Rates change daily, so check the store page on Rakuten on the day you book.
 
-## Rates seen on November 20, 2026
+## Hotel and flight rates on December 23, 2026
 
-"Was" is Rakuten's own label for the store's usual rate.
+| Where you book | Hotels and stays | Flights, cars and the rest |
+|---|---|---|
+| [Booking.com](/rakuten-expedia-booking-com-cash-back/) | 8% | Flights $1, prepaid rental cars 3% |
+| [Priceline](/rakuten-priceline-cash-back-how-it-works/) | 4% | Flights $2, rental cars 4%, cruises 2% |
+| [Expedia](/rakuten-expedia-booking-com-cash-back/) | 3% | Flights $1.25, packages 2%, cars 1% |
+| [Hotels.com](/rakuten-hotels-com-cash-back-how-it-works/) | 3% | Cars 1% |
+| [Vrbo](/rakuten-vrbo-cash-back-how-it-works/) | 3% | Vacation rentals |
+| [Marriott's own site](/rakuten-marriott-cash-back-how-it-works/) | 3% | Room rate only, at most $100 an order; member rates earn nothing |
+| [IHG's own site](/rakuten-ihg-cash-back-how-it-works/) | 3% | Room rate only; 5% at Iberostar |
+| [Hilton's own site](/rakuten-hilton-cash-back-how-it-works/) | none | Only buying points earned when read on November 26, 2026 |
 
-| Store | Hotels | Flights | Other |
-|---|---|---|---|
-| Expedia | 10% (headline: up to 10%, was 3%) | $1.25 flat | Packages 2%, cars 1%, activities 3% |
-| Booking.com | 8% (was 4%) | $1 flat | Prepaid rental cars 3% |
-| Priceline | 8% (was 4%) | $2 flat | Rental cars 4%, cruises 2% |
-| Hotels.com | Up to 10% (was 1%) | Not applicable | Terms not confirmed |
-| Vrbo | Up to 10% (was 1%) | Not applicable | Vacation rentals |
-| IHG Hotels & Resorts (the chain's own site) | 10% (was 3%) | Not applicable | Room rate only |
+The lines for single items come from each site's own list on Rakuten, read December 23, 2026. The rates move: Vrbo showed 3%, and Expedia up to 3%, on 19 of the 30 mornings read from November 24 to December 23, 2026; both reached up to 15% on Cyber Monday, November 30. Hotels.com is one of 14 stores that Upgraded Points reports at 10% for Saturday, December 26, 2026; this site found no page of Rakuten's own about it. See [all of them, with their rates](/rakuten-christmas-cash-back-2026/).
 
-Several stores had raised rates that day. The "was" figures of 1% to 4% are closer to an ordinary day.
+A sum for one stay: on December 23, 2026, a rental price of $1,000 at Vrbo came to $30 at Rakuten (3%). At BeFrugal, another cash back site, it came to $26 on a new member's first order (7% on the first $120, 2% on the rest) and to $20 on later ones.
 
-A few airlines had their own listings, at about 1% to 1.5%.
+On November 20, 2026, a few airlines had their own listings, at about 1% to 1.5%, and no Hyatt listing was seen.
 
-The Hilton and Marriott listings seen that day were for buying points, not booking rooms. No Hyatt listing was seen. On November 26, 2026, a separate Rakuten page for Marriott.com bookings showed 3% with its own exclusions, while Hilton's page showed no cash back; see [Rakuten at Marriott](/rakuten-marriott-cash-back-how-it-works/) and [Rakuten at Hilton](/rakuten-hilton-cash-back-how-it-works/).
-
-Priceline's terms say taxes, insurance and resort fees earn nothing. Expect the rate to apply to the room price, not the full bill: 8% on a $1,000 room is $80, and 4% on an ordinary day is $40.
+Priceline's terms, read November 25, 2026, say taxes, insurance and resort fees earn nothing. Expect the rate to apply to the room price, not the full bill: 8% on a $1,000 room is $80, and 4% is $40.
 
 ## The wait is longer than for shopping
 
@@ -36,15 +36,26 @@ Priceline's terms say taxes, insurance and resort fees earn nothing. Expect the 
 | Shows as pending | 24 to 48 hours | Sometimes not until the trip is over (Expedia: within 5 days of booking) |
 | Confirmed | Typically 3 to 14 weeks | Typically 6 to 17 weeks after the trip ends (Expedia: within a week after) |
 
-Rakuten's pages do not fully agree here. Its travel article says 6 to 17 weeks after the trip is complete. Its payment page says 45 to 120 days after booking. Booking.com, Priceline and IHG each say cash back is added within 3 months after travel.
+Rakuten's pages do not fully agree here. Its travel article, read December 23, 2026, says 6 to 17 weeks after the trip is complete. Its payment page says 45 to 120 days after booking. Booking.com, Priceline and IHG each say cash back is added within 3 months after travel.
 
-So a room booked in November for a March stay may be paid on May 15 or August 15. The full schedule is in [when Rakuten pays](/rakuten-when-do-you-get-paid/).
+## Does a hotel booking count toward the Rakuten new member bonus?
+
+Not confirmed, so do not count on it. The $50 for joining through a member's link asks for $50 of purchases within 90 days. A hotel earns only after the stay, and no page of Rakuten's says whether a stay confirmed later still counts. Use orders you would place anyway; smaller ones add up: [what counts](/rakuten-bonus-qualifying-purchase-what-counts/). The offer for Rakuten's [browser extension and three purchases](/rakuten-50-extension-bonus-3-purchases/) leaves travel out by its terms, read December 23, 2026.
+
+Travel is typically confirmed 6 to 17 weeks after the trip, then paid on one of [four dates](/rakuten-when-do-you-get-paid/). The dates to plan with:
+
+| Trip ends | Typically confirmed | Paid |
+|---|---|---|
+| March 15, 2027 | April 26 to July 12 | August 15, or November 15, 2027 if confirmed after June 30 |
+| July 10, 2027 | August 21 to November 6 | November 15, 2027, or February 15, 2028 if confirmed after September 30 |
+
+It can come one date earlier: Rakuten's help page says a payment includes all cash back confirmed before its day, while its blog ties each payment to the calendar quarter before it. Expedia is faster, typically confirmed within a week after the trip, so a stay that ends March 15 is paid on May 15.
 
 ## What voids travel cash back
 
 - Changing the booking. Rakuten's travel article says: "Any changes made to your reservation or booking will void Cash Back." That covers dates, room type and flight times.
 - Canceling.
-- Using a coupon code that Rakuten did not list. On Priceline, any coupon code voids it.
+- Using a coupon code that Rakuten did not list. On Priceline and Hotels.com, any coupon code voids it.
 - Booking by phone or through a business version of the store.
 - Paying with points. IHG's listing excludes stays paid with points and corporate or group rates.
 
@@ -52,11 +63,11 @@ If plans change, Rakuten's advice is to cancel and rebook through Rakuten.
 
 ## What you give up by not booking direct
 
-For a chain hotel, booking through a third-party site usually means no hotel points and no credit toward elite status. The Points Guy's guide to Expedia puts it this way: in most cases you will not earn hotel points or elite credit, and the hotel does not have to honor your status, though some do. Its Marriott guide says third-party bookings are non-qualifying rates that earn no points or tier benefits.
+For a chain hotel, booking through a third-party site usually means no hotel points and no credit toward elite status. The Points Guy's guide to Expedia, read November 20, 2026, puts it this way: in most cases you will not earn hotel points or elite credit, and the hotel does not have to honor your status, though some do. Its Marriott guide says third-party bookings are non-qualifying rates that earn no points or tier benefits.
 
 Whether a third-party Marriott stay still counts as an elite night is not confirmed; sources disagree. Each chain's own terms are the final word.
 
-A chain that lists its own site on Rakuten, as IHG did that day, is the middle path. Whether such a booking also earns the chain's points is not confirmed on Rakuten's page.
+A chain that lists its own site on Rakuten, as IHG and Marriott did on December 23, 2026, is the middle path, though Marriott's member rates earn nothing. Whether such a booking also earns the chain's points is not confirmed on Rakuten's page.
 
 ## Who should skip it
 
@@ -68,10 +79,10 @@ A chain that lists its own site on Rakuten, as IHG did that day, is the middle p
 ## Quick answers
 
 **Does Rakuten pay cash back on flights?**
-Yes, but little. Expedia, Booking.com and Priceline paid a flat $1 to $2 per flight booking on November 20, 2026.
+Yes, but little, whatever the fare: $1 at Booking.com, $1.25 at Expedia and $2 at Priceline on December 23, 2026.
 
-**When is hotel cash back confirmed?**
-Typically 6 to 17 weeks after the stay ends, then it goes out on the next payment date.
+**When do you get paid if you book now and travel in summer?**
+Months after the trip, not when you book. A stay that ends July 10, 2027 is typically confirmed 6 to 17 weeks later, from August 21 to November 6, and paid on November 15, 2027, or on February 15, 2028 if it is confirmed after September 30. Expedia typically confirms within a week after the trip.
 
 **Do you still earn hotel points?**
 Usually not when you book a chain hotel through a third-party site.
@@ -86,5 +97,8 @@ Usually not when you book a chain hotel through a third-party site.
 - [Rakuten: Booking.com store page](https://www.rakuten.com/booking.com)
 - [Rakuten: Priceline store page](https://www.rakuten.com/priceline.com)
 - [Rakuten: IHG Hotels & Resorts store page](https://www.rakuten.com/shop/ihg)
+- [Rakuten: Vrbo store page](https://www.rakuten.com/vrbo.com)
+- [BeFrugal: Vrbo store page](https://www.befrugal.com/store/vrbo/)
+- [Upgraded Points: Rakuten's December 2026 promotions](https://upgradedpoints.com/news/rakuten-december-2026-promotion/), updated December 10, read December 23, 2026
 - [The Points Guy: Expedia rewards guide](https://thepointsguy.com/guide/expedia-rewards-loyalty-programme)
 - [The Points Guy: Booking direct with Marriott](https://thepointsguy.com/loyalty-programs/booking-direct-marriott/)

@@ -1,14 +1,14 @@
 ---
-title: "What does not earn Rakuten cash back? Exclusions counted at 75 stores, December 2026"
+title: "What does not earn Rakuten cash back? Exclusions by store"
 slug: what-does-not-earn-rakuten-cash-back
-description: "Read Dec 2-3, 2026 on 75 Rakuten store pages: 54 exclude gift cards, 55 say an outside coupon code voids or may void cash back, 21 exclude resale."
+description: "{{rates_read}}: gift cards earn nothing at {{gift:out}} of {{gift:of}} stores read. Clearance and final sale mostly do earn; refurbished goods at Dell, Dyson and Nike do not."
 topic: rakuten
 cta: rakuten
-checked: 2026-12-03
+checked: 2026-12-23
 checked_by: hand
 ---
 
-On December 2 and 3, 2026, this site read the exclusions on 75 stores' Rakuten pages: 54 exclude gift cards, 55 say a coupon code from outside Rakuten voids or may void the cash back (23 say it does, 32 say it may), 21 exclude orders treated as for resale, and 9 exclude orders placed in the store's own app. The rest of the rules differ store by store, which is why the store page on Rakuten is worth reading on the day you buy.
+Most often gift cards. Rakuten is a free cash back site, and gift cards earn nothing at {{gift:out}} of {{gift:of}} stores there, by the stores' own terms ({{gift:span}}). A closer count of 75 stores on December 2 and 3, 2026 found that 55 say a coupon code from outside Rakuten voids or may void the cash back (23 say it does, 32 say it may), 21 exclude orders treated as for resale, and 9 exclude orders placed in the store's own app. The rest of the rules differ store by store, which is why the store page on Rakuten is worth reading on the day you buy.
 
 This page is information, not financial advice. When checked on {{rkbonus:day}}, Rakuten's referral offer was a {{rkbonus:now}} bonus after you join and spend {{rkbonus:spend}} on qualifying purchases within {{rkbonus:window}}. {{rkbonus:ends}}
 
@@ -58,7 +58,7 @@ Fifty-four of the 75 pages exclude gift cards. Many also exclude the part of an 
 | Oakley | The part paid with gift cards or insurance benefits earns nothing |
 | Omaha Steaks | Buying or paying with gift cards earns nothing |
 
-Rakuten's separate gift card offers are a different case; see [Rakuten and gift card purchases](/rakuten-gift-cards-cash-back/).
+All the stores where paying with a gift card earns nothing: [the list, refreshed each morning](/does-rakuten-cash-back-work-with-apple-pay-or-paypal/). Rakuten's separate gift card offers are a different case; see [Rakuten and gift card purchases](/rakuten-gift-cards-cash-back/).
 
 ## Store apps, rewards and quantities
 
@@ -67,6 +67,26 @@ Nine stores exclude orders placed in the store's own app: iHerb, Finish Line, Ne
 Twelve exclude the part of an order paid with the store's own rewards or points, among them LEGO (Insiders points), PetSmart (Treats Rewards), JD Sports and Finish Line (Status points) and IHG (rooms paid with points).
 
 Twelve set a quantity limit. Some name it: Tarte excludes 6 or more units of one item, Foot Locker 5 or more of the same item, Michael Kors 3 or more, Dyson more than 10 of one product, and Golf Galaxy treats a single order over 15 items as resale.
+
+## Does clearance or final sale earn Rakuten cash back?
+
+At most stores yes, by their terms. It earns nothing at five of the 212 stores whose Rakuten terms this site read from December 20 to 23, 2026: Jos. A. Bank and Men's Wearhouse (clearance), Birkenstock (Last Chance), Pandora (Limited Time, Last Chance, Final Sale) and Zappos (Final Sale more than 50% off). By terms read earlier, also not at [Academy Sports](/rakuten-academy-sports-cash-back-how-it-works/) (clearance, sale items, Hot Deals), [H&M](/rakuten-hm-cash-back-how-it-works/) (sale items) and [Stanley](/rakuten-stanley-cup-cash-back-vs-yeti/) (Last Call, some sale items).
+
+The other 207 do not name clearance or final sale. Cash back is then figured on the price after the discount, unless a store rules discounted orders out, as The North Face does. Men's Wearhouse contradicts itself: its rate list gave clearance 2% on December 23. An outside coupon code may void cash back anywhere.
+
+Outlet and refurbished goods, same reading:
+
+| Store | Earns nothing |
+|---|---|
+| [Dell](/rakuten-laptop-cash-back-dell-hp-lenovo/) | Dell Outlet, refurbished computers |
+| [Lenovo](/rakuten-laptop-cash-back-dell-hp-lenovo/) | Lenovo Outlet items |
+| [Dyson](/rakuten-dyson-cash-back-how-it-works/) | Refurbished items |
+| [Nike](/rakuten-nike-cash-back-how-it-works/) | Refurbished shoes |
+| [The North Face](/rakuten-the-north-face-cash-back-how-it-works/) | The North Face Renewed, orders with a promotional discount |
+| Carhartt | Carhartt Reworked |
+| [PlayStation Direct](/rakuten-cash-back-on-ps5-switch-xbox-consoles/) | Consoles, new or refurbished |
+
+[Apple](/rakuten-apple-cash-back-how-it-works/) is the other way round: its refurbished products earn, a new iPhone or Mac does not.
 
 ## Products and categories named one by one
 
@@ -95,7 +115,7 @@ For someone about to join, the same rules decide what counts toward the joining 
 
 ## Who should skip it
 
-- You mostly buy gift cards to resell or give: 54 of 75 stores read exclude them.
+- You mostly buy gift cards to resell or give: {{gift:out}} of {{gift:of}} stores read exclude them.
 - You rely on codes from coupon sites or store emails, and the saving is larger than the cash back.
 - You shop mainly in store apps at stores that exclude app orders.
 - You buy in bulk for a business; resale and quantity rules exclude many such orders.
@@ -103,18 +123,23 @@ For someone about to join, the same rules decide what counts toward the joining 
 ## Quick answers
 
 **Do gift cards earn Rakuten cash back?**
-Usually not. 54 of 75 store pages read on December 2 and 3, 2026 exclude them.
+Usually not. {{gift:out}} of the {{gift:of}} stores whose terms this site has read name them as earning nothing, and at {{gift:n}} that goes for [what you pay with one](/does-rakuten-cash-back-work-with-apple-pay-or-paypal/), too.
 
 **Can a coupon code cancel Rakuten cash back?**
 Yes. 23 of 75 stores say an outside code voids it and 32 say it may.
 
-**Do purchases in a store's own app earn Rakuten cash back?**
-At 9 of the 75 stores, app orders are excluded by name. Start from Rakuten instead.
+**Does clearance or final sale earn Rakuten cash back?**
+At most stores yes, by their terms. Not at Jos. A. Bank or Men's Wearhouse (clearance), Birkenstock (Last Chance), Pandora (Limited Time, Last Chance, Final Sale) or Zappos (Final Sale more than 50% off), read December 20 to 23, 2026, nor at Academy Sports, H&M and Stanley by terms read earlier.
 
 ## Sources
 
 - [Rakuten: Under Armour store page](https://www.rakuten.com/underarmour.com)
 - [Rakuten: Columbia store page](https://www.rakuten.com/columbiasportswear.com)
 - [Rakuten: JD Sports store page](https://www.rakuten.com/shop/jdsports)
+- [Rakuten: Jos. A. Bank store page](https://www.rakuten.com/shop/josabank)
+- [Rakuten: Men's Wearhouse store page](https://www.rakuten.com/shop/menswearhouse)
+- [Rakuten: Birkenstock store page](https://www.rakuten.com/shop/birkenstock)
+- [Rakuten: Pandora store page](https://www.rakuten.com/shop/pandora-jewelry)
+- [Rakuten: Zappos store page](https://www.rakuten.com/zappos.com)
 - [Rakuten: Why didn't I earn cash back?](https://www.rakuten.com/help/article/why-didnt-i-earn-cash-back-360036367393)
 - [Rakuten: Terms and conditions](https://www.rakuten.com/help/article/terms-conditions)

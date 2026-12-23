@@ -93,7 +93,7 @@ Prepaid Visa gift cards commonly carry a purchase fee. The fee is not shown on R
 
 ## Paying with a gift card
 
-Paying is a separate rule from buying. Rakuten says some stores exclude a purchase, or the part of it, paid for with a gift card. Its gift card FAQ, read December 22, 2026, names ten stores that do not pay on that part: Athleta, Best Buy, CVS, Dick's Sporting Goods, Fanatics, H&M, Lowe's, Marriott, Old Navy and Petco. In-store purchases paid with a gift card do not earn either. By their own terms on Rakuten it is 108 stores: [the list, and what Target, Apple, Nike and Sephora say](/does-rakuten-cash-back-work-with-apple-pay-or-paypal/).
+Paying is a separate rule from buying. Rakuten says some stores exclude a purchase, or the part of it, paid for with a gift card. Its gift card FAQ, read December 22, 2026, names ten stores that do not pay on that part: Athleta, Best Buy, CVS, Dick's Sporting Goods, Fanatics, H&M, Lowe's, Marriott, Old Navy and Petco. In-store purchases paid with a gift card do not earn either. By their own terms on Rakuten it is 109 stores: [the list, and what Target, Apple, Nike and Sephora say](/does-rakuten-cash-back-work-with-apple-pay-or-paypal/).
 
 | $100 order at a store that excludes gift card payment | Earns on |
 |---|---|
@@ -132,7 +132,7 @@ Usually not at the store itself. On December 22, 2026, the two gift card sellers
 It showed 3% with Rakuten's label "was 1%" on December 19 and 20, 2026, was on the Triple Cash Back list on December 19, and still read 3% on December 22. It also showed 3% on November 21, 2026, so the raised rate is not only a Christmas one. The days between were not read.
 
 **Does paying with a gift card void cash back?**
-Yes, at 108 stores, by their terms on Rakuten; Rakuten's help page names ten, among them Best Buy, CVS, Lowe's, Old Navy and Petco.
+Yes, at 109 stores, by their terms on Rakuten; Rakuten's help page names ten, among them Best Buy, CVS, Lowe's, Old Navy and Petco.
 
 ## Sources
 

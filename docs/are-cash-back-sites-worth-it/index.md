@@ -70,7 +70,7 @@ BeFrugal's pages were read on December 21, 2026, and Rakuten's terms on December
 - **Another site got the last click.** Only one site can track an order. BeFrugal's help page says another coupon or cash back toolbar can redirect the credit. Start each order from one site, with an empty cart.
 - **A code from somewhere else.** Rakuten, BeFrugal and TopCashback each name coupon codes they do not list as a reason for missing cash back.
 - **An ad blocker, blocked cookies or a second tab.** Rakuten, BeFrugal and TopCashback each name the ad blocker. Finish the order in the tab the site opened, and report a missing one in time: within 60 days at BeFrugal, and within 90 days at Rakuten or sooner where the store says so.
-- **Gift cards and store credit.** Most gift cards are excluded on Rakuten. At 108 stores there, what you pay with a gift card earns nothing: [the list](/does-rakuten-cash-back-work-with-apple-pay-or-paypal/). BeFrugal's help page says not to pay with one, and Capital One Shopping's help center lists gift cards and store credit as ineligible ways to pay.
+- **Gift cards and store credit.** Most gift cards are excluded on Rakuten. At 109 stores there, what you pay with a gift card earns nothing: [the list](/does-rakuten-cash-back-work-with-apple-pay-or-paypal/). BeFrugal's help page says not to pay with one, and Capital One Shopping's help center lists gift cards and store credit as ineligible ways to pay.
 - **An excluded item, tax or shipping.** Taxes and shipping do not earn cash back on Rakuten, and each store lists what it leaves out: [what does not earn Rakuten cash back](/what-does-not-earn-rakuten-cash-back/).
 - **A return or a cancellation.**
 

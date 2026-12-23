@@ -47,8 +47,8 @@ Two waits stack. First the store confirms, then the calendar decides. For an ord
 
 | Example | Confirmed | Paid |
 |---|---|---|
-| Hotel booked today for a stay ending March 15, 2027, confirmed 6 weeks after | About April 26, 2027 | May 15, 2027 |
-| Same stay, confirmed 17 weeks after | About July 12, 2027 | August 15, 2027 |
+| Hotel booked today for a stay ending March 15, 2027, confirmed 6 weeks after | About April 26, 2027 | May 15, 2027 (by the blog's quarters, August 15) |
+| Same stay, confirmed 17 weeks after | About July 12, 2027 | August 15, 2027 (by the blog's quarters, November 15) |
 
 These dates are worked out from Rakuten's typical ranges; a store can be faster or slower. A trip booked well ahead can take most of a year.
 

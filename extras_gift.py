@@ -2,6 +2,7 @@
 
   {{gift:n}}        stores with a rate at Rakuten this morning whose own terms say that what is paid with a gift card earns nothing        {{gift:list}}   their names, a line for each few letters
   {{gift:silent}}   stores with a rate whose terms were read and do not say what happens to an order paid with one
+  {{gift:out}}      stores with a rate whose terms name gift cards among what earns nothing, bought or used to pay         {{gift:of}}   stores with a rate whose terms were read
   {{gift:help}}     the stores Rakuten's help page adds to them         {{gift:span}}   "read December 24, 2026" or "read between December 2 and December 23, 2026"
   {{gift:rows:Target|Walmart|Nike}}   a table: the card you hold, Rakuten's rate this morning, an order paid with that card
 
@@ -100,8 +101,10 @@ def tokens(text, where=""):
         d = sorted(rows[s]["read"] for s in pay)
         return f"read {_long(d[-1])}" if d[0] == d[-1] else f"read between {date.fromisoformat(d[0]):%B %-d} and {_long(d[-1])}"
 
+    # out of the two counts: shops that sell nothing but gift cards, where some cards earn
+    known = lambda rules: str(sum(1 for s, r in rows.items() if r["rule"] in rules and s not in ("Giftcards.com", "CardCash") and b.RATE_HIST.get(s, {}).get(b.RATE_DAY, "None") != "None"))
     silent = lambda: str(sum(1 for s, r in rows.items() if r["rule"] != "pay" and s not in giftcards.HELP and b.RATE_HIST.get(s, {}).get(b.RATE_DAY, "None") != "None"))
-    made = {"n": lambda: str(len(pay)), "silent": silent, "list": lambda: by_letter(pay), "span": span,
+    made = {"n": lambda: str(len(pay)), "out": lambda: known(("pay", "named")), "of": lambda: known(("pay", "named", "none")), "silent": silent, "list": lambda: by_letter(pay), "span": span,
             "help": lambda: _and(sorted(s for s in giftcards.HELP if s not in pay))}
 
     def one(m):

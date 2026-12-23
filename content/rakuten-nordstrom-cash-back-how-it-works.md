@@ -1,7 +1,7 @@
 ---
 title: Rakuten Nordstrom and Nordstrom Rack cash back: does it work, and what is excluded?
 slug: rakuten-nordstrom-cash-back-how-it-works
-description: On December 14, 2026, Rakuten showed no cash back at Nordstrom and 2% at Nordstrom Rack. Gift cards and five brands are excluded at the Rack.
+description: Rakuten, {{rates_read}}: {{nocash:Nordstrom}}, Nordstrom Rack {{rate:Nordstrom Rack}}. Gift cards and five brands earn nothing there. Plus other outlets' rates.
 topic: rakuten
 cta: rakuten
 checked: 2026-12-14
@@ -63,6 +63,21 @@ The terms say cash back is added to the Rakuten account the same day.
 
 Taxes and shipping do not count.
 
+## Do outlet stores earn Rakuten cash back too?
+
+Many outlet stores do, at rates of their own: on {{rates_read}}, Rakuten showed {{rate:Nordstrom Rack}} at Nordstrom Rack, {{rate:Coach Outlet}} at Coach Outlet, {{rate:Michael Kors Outlet}} at Michael Kors Outlet, {{rate:Gap Factory}} at Gap Factory and {{rate:Banana Republic Factory}} at Banana Republic Factory, while {{nocash:Saks Off 5th}}. Each leaves something out, by its Rakuten terms of December 23, 2026:
+
+| Outlet | Earns nothing |
+|---|---|
+| Nordstrom Rack | Coach, Birkenstock, Free People, Chanel, Rainbow; gift cards |
+| Coach Outlet | Two or more of the same item; Coachtopia; gift cards; orders outside the US site |
+| Michael Kors Outlet | More than three of the same item, or several orders by one buyer; the Michael Kors Collection; gift cards, bought or used to pay; the part paid with rewards |
+| Gap Factory | Gift cards; the part paid with reward points; any order with a code not listed on Rakuten |
+
+So a Coach bag earns at Coach Outlet and not at Nordstrom Rack, and two of the same bag earn nothing at Coach Outlet either.
+
+Nordstrom Rack and Coach Outlet stood at 2% on all 25 mornings read from November 29 to December 23, 2026, Cyber Monday included. Michael Kors Outlet showed 10% on 11 of the 12 mornings from December 3 to 14, and Gap Factory on December 14; both were at 2% from December 15 to 23.
+
 ## What the same page showed for similar stores
 
 | Store | Rate seen on November 21, 2026 |
@@ -110,6 +125,10 @@ Joining costs nothing; the one fee in the terms is covered in [is Rakuten free](
 - [Rakuten: Nordstrom store page, second address](https://www.rakuten.com/shop/nordstrom)
 - [Rakuten: Nordstrom Rack store page](https://www.rakuten.com/nordstromrack.com)
 - [Rakuten: Nordstrom Rack store page, second address](https://www.rakuten.com/shop/nordstromrack)
+- [Rakuten: Coach Outlet store page](https://www.rakuten.com/shop/coachoutlet)
+- [Rakuten: Gap Factory store page](https://www.rakuten.com/shop/gapfactory)
+- [Rakuten: Michael Kors Outlet store page](https://www.rakuten.com/shop/michaelkorsoutlet)
+- [Rakuten: Saks Off 5th store page](https://www.rakuten.com/shop/saksoff5th)
 - [Rakuten: Why didn't I earn cash back?](https://www.rakuten.com/help/article/why-didnt-i-earn-cash-back-360036367393)
 - [Rakuten: Terms and conditions](https://www.rakuten.com/help/article/terms-conditions)
 - [Rakuten: In-store offers](https://www.rakuten.com/in-store)

@@ -38,7 +38,7 @@ The 112 stores in alphabetical order, each with the day its terms were read and 
 | Brooks Brothers | Dec 23 | Gift cards and e-gift cards earn nothing. |
 | Cabela's | Dec 4 | Firearms, ammunition, gift cards, business orders and boating center items earn nothing. |
 | Canon | Dec 10 | A list of named cameras and lenses, gift cards, reseller orders and Canon business orders earn nothing. |
-| Carhartt | Dec 5 | Carhartt Reworked and Carhartt Company Gear purchases earn nothing. |
+| Carhartt | Dec 23 | Carhartt Reworked and Carhartt Company Gear purchases earn nothing. |
 | Carter's | Dec 23 | Gift cards earn nothing, and only orders on Carter's US site earn. |
 | Casper | Dec 8 | The Glow Light earns nothing, and cash back on a mattress posts after the 100-night trial ends. |
 | Champs Sports | Dec 4 | 5 or more of one item, resale orders and several Nike, Jordan and New Balance lines earn nothing. |
@@ -70,7 +70,7 @@ The 112 stores in alphabetical order, each with the day its terms were read and 
 | iHerb | Dec 23 | Orders placed in the iHerb app or with a customer referral code earn nothing. |
 | IHG | Dec 23 | Rooms paid with points and special negotiated rates earn nothing, and a change made at the hotel voids the cash back. |
 | Jared | Dec 23 | Protection plans, Gold Exchange, gift cards and Pandora, Alex and Ani and John Hardy items earn nothing. |
-| JD Sports | Dec 3 | Jordan, Dunk, new releases, gift cards and app orders earn nothing. |
+| JD Sports | Dec 23 | Jordan, Dunk, new releases, gift cards and app orders earn nothing. |
 | Journeys | Dec 3 | A list of popular shoes, including UGG Tasman and PUMA Speedcat styles, earns nothing. |
 | Kate Spade | Dec 23 | Orders with 3 or more items earn nothing, and so do gift cards and face masks. |
 | Kay Jewelers | Dec 23 | Gold Exchange, credit applications and gift cards earn nothing, and a code not listed on Rakuten may void the cash back. |

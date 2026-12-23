@@ -37,7 +37,7 @@ A flower rate can move inside a day: FTD and ProFlowers were both at 20% on Dece
 
 ## The gift card and voucher trap
 
-**Were you given a gift card?** At 108 stores, [paying with a gift card](/does-rakuten-cash-back-work-with-apple-pay-or-paypal/) earns no Rakuten cash back.
+**Were you given a gift card?** At 109 stores, [paying with a gift card](/does-rakuten-cash-back-work-with-apple-pay-or-paypal/) earns no Rakuten cash back.
 
 The quickest last-minute gift is a gift card or voucher, and that is where most of these stores pay nothing. On the terms read here, gift cards or gift certificates earn nothing at ProFlowers, Shari's Berries, HelloFresh, Hotels.com, StubHub, Harry & David and Omaha Steaks, and Viator gift vouchers earn nothing (nor do purchases paid with one). Teleflora's luxury bouquets and FTD's checkout add-ons are also left out. If the gift you want is a card, see [Rakuten cash back on gift cards](/rakuten-gift-cards-cash-back/) for which kinds of gift card purchases Rakuten pays on at all.
 

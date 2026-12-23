@@ -7,7 +7,7 @@ cta: rakuten
 checked: 2026-12-04
 ---
 
-On December 4, 2026, Rakuten's Budget Rent-A-Car page showed 5% cash back, marked "was 2.5%", after five straight morning readings of 2.5%. The only exclusion it lists is gift cards, and the page says cash back is added within six weeks after the rental is completed, not when you book.
+On {{rates_read}}, Rakuten's Budget Rent-A-Car page showed {{rate:Budget}} cash back. It rose from 2.5% to 5% on December 4, 2026 and stood at 5% on every morning from then to December 23. The only exclusion it lists is gift cards, and the page says cash back is added within six weeks after the rental is completed, not when you book.
 
 This page is information, not financial advice. Rates change daily, so check Budget's page on Rakuten on the day you book. For this morning's rate at every store this site reads, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/), and for stores with a raised rate today, [is Rakuten having a sale today](/is-rakuten-having-a-sale-today/).
 
@@ -33,24 +33,26 @@ This site added Budget to its morning reading on November 29.
 | Dec 1 | 2.5% |
 | Dec 2 | 2.5% |
 | Dec 3 | 2.5% |
-| Dec 4 | 5% |
+| Dec 4 to 23 | 5% every morning |
 
-Budget did not rise for Cyber Monday; the rise came on December 4, the same morning Avis rose from 2.5% to 5%. Avis and Budget belong to the same company, Avis Budget Group, and their Rakuten pages moved together that day. Rakuten's page did not say when 5% ends. The next morning's figure will show on [Rakuten rate changes today](/rakuten-cash-back-rate-changes-today/), and the full record on the [rate history](/rakuten-rate-history/) page.
+Budget did not rise for Cyber Monday; the rise came on December 4, the same morning Avis rose from 2.5% to 5%. Avis and Budget belong to the same company, Avis Budget Group, and their Rakuten pages moved together that day. Rakuten's page did not say when 5% ends. Each morning's figure shows on [Rakuten rate changes today](/rakuten-cash-back-rate-changes-today/), and the full record on the [rate history](/rakuten-rate-history/) page.
 
-## Car rental companies on Rakuten, read December 4
+## Car rental companies on Rakuten, read {{rates_read}}
 
-This site reads several car rental pages on Rakuten every morning. Here is how they stood on December 4, 2026:
+This site reads several car rental pages on Rakuten every morning:
 
-| Company | Rakuten rate, Dec 4 | Main limit on Rakuten's page |
+| Company | Rakuten rate | Main limit on Rakuten's page |
 |---|---|---|
-| Budget | 5% (was 2.5%) | Gift cards earn nothing |
-| Avis | 5% (was 2.5%) | Rentals picked up in Alaska or outside the US and Canada, and Avis Worldwide Discount rentals, earn nothing |
-| Sixt | 4% | Only prepaid "Pay Now" rentals earn |
-| Hertz | No cash back shown | Not applicable |
-| Enterprise | No cash back shown | Not applicable |
-| Alamo | No cash back shown | Not applicable |
+| Budget | {{rate:Budget}} | Gift cards earn nothing |
+| Avis | {{rate:Avis}} | Rentals picked up in Alaska or outside the US and Canada, and Avis Worldwide Discount rentals, earn nothing |
+| Sixt | {{rate:Sixt}} | Only prepaid "Pay Now" rentals earn |
+| Hertz | {{rate:Hertz}} | No cash back on any morning read from November 24 to December 23, 2026 |
+| Enterprise | {{rate:Enterprise}} | No cash back on any morning read from December 2 to 23, 2026 |
+| Alamo | {{rate:Alamo}} | No cash back on any morning read from December 2 to 23, 2026 |
 
-The Avis details are on [Rakuten Avis cash back](/rakuten-avis-cash-back-how-it-works/). On the same morning, BeFrugal's page for Budget showed no cash back, while its page for Avis showed 7% for up to $120 of a new member's first order, then 2%. Capital One Shopping was not read for Budget.
+Sixt moves most: 12% on 12 of the 22 mornings read from December 2 to 23, 2026, 10% on December 7 and 4% on the other nine. The Avis details are on [Rakuten Avis cash back](/rakuten-avis-cash-back-how-it-works/).
+
+BeFrugal, another cash back site, showed on {{bf:day}}, for every order: Hertz {{bflow:Hertz}}, Alamo {{bflow:Alamo}}, Enterprise {{bflow:Enterprise}}, Avis {{bflow:Avis}}, Budget {{bflow:Budget}} and Sixt {{bflow:Sixt}}. Capital One Shopping was not read for Budget.
 
 ## What 5% comes to on a rental
 

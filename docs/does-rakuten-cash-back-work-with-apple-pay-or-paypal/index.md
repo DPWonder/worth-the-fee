@@ -4,7 +4,7 @@ Source: https://itsworththefee.com/does-rakuten-cash-back-work-with-apple-pay-or
 Facts checked: 2026-12-23
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-With PayPal or Apple Pay usually yes, with a gift card often not. What is paid with a gift card earns nothing at 108 stores, Apple, Nike, Lowe's and Sam's Club among them, by their terms on Rakuten (read between December 2 and December 23, 2026). Two of 191 stores read exclude a quick way to pay by name: Kohl's (Apple Pay, Masterpass and Visa Checkout) and Temu (Cash App Pay on a phone, and One Click Pay). Rakuten's own blog says PayPal, Apple Pay, Shop Pay, Google Pay and Samsung Pay can open a new window or app that may interrupt tracking, so a wallet that is allowed can still leave the order unrecorded.
+With PayPal or Apple Pay usually yes, with a gift card often not. What is paid with a gift card earns nothing at 109 stores, Apple, Nike, Lowe's and Sam's Club among them, by their terms on Rakuten (read between December 2 and December 23, 2026). Two of 191 stores read exclude a quick way to pay by name: Kohl's (Apple Pay, Masterpass and Visa Checkout) and Temu (Cash App Pay on a phone, and One Click Pay). Rakuten's own blog says PayPal, Apple Pay, Shop Pay, Google Pay and Samsung Pay can open a new window or app that may interrupt tracking, so a wallet that is allowed can still leave the order unrecorded.
 
 This page is information, not financial advice. Store terms change; read the store's Rakuten terms on the day you buy.
 
@@ -37,16 +37,16 @@ A Visa or Mastercard gift card is typed in like any other card number, and none 
 
 **Is this the order that is to bring you the $50 for joining?** Then leave the gift card out of it: within 90 days of joining, make one order of $50 or more, before tax and shipping, with a card of your own, and keep what you bought. Use the gift card in a separate order. Only purchases that earn cash back count, some stores refuse the whole order, and Rakuten's referral terms do not mention gift cards.
 
-**The 108 stores where what you pay with a gift card earns nothing, by their terms on Rakuten, read between December 2 and December 23, 2026:**
+**The 109 stores where what you pay with a gift card earns nothing, by their terms on Rakuten, read between December 2 and December 23, 2026:**
 
 - **1 to B:** 1-800 Contacts, 1-800-PetMeds, Abercrombie & Fitch, Ace Hardware, Advance Auto Parts, Aerie, AliExpress, All-Clad, Apple, Ariat, At Home, Athleta, Banana Republic, Belk, Billabong, Birkenstock, Blue Apron, Bluemercury, Brooklinen, Buckle, Budget
 - **C to G:** Cabela's, Callaway Golf, Calpak, Carter's, Chewy, Clinique, Columbia, Cotton On, Crocs, CVS, Dansko, Dick's Sporting Goods, Dickies, Diesel, DSW, Duluth Trading, Ecco, Estee Lauder, Everlane, Finish Line, Garnet Hill, GetYourGuide, Gymshark
-- **H to M:** H&M, HelloFresh, Hey Dude, Hoka, Hollister, Hotels.com, Hunter Boots, J.Jill, JD Sports, Keen, Lane Bryant, Lee, LEGO, Levi's, Lowe's, Lucky Brand, Marmot, McAfee, Mejuri, Men's Wearhouse, MSI
+- **H to M:** H&M, HelloFresh, Hey Dude, Hoka, Hollister, Hotels.com, Hunter Boots, J.Jill, JD Sports, Keen, Lane Bryant, Lee, LEGO, Levi's, Lowe's, Lucky Brand, Marmot, McAfee, Mejuri, Men's Wearhouse, Michael Kors Outlet, MSI
 - **N to R:** Neiman Marcus, New Balance, Nike, NYX Cosmetics, Oakley, Omaha Steaks, Oofos, Panasonic, Pandora, Patagonia, PGA Tour Superstore, Princess Polly, ProFlowers, Quiksilver, Raymour & Flanigan, Rugs USA
 - **S to V:** Sam's Club, Sennheiser, Shein, Skechers, Solo Stove, Soma, Spanx, Staples, StubHub, Talbots, Tarte, Tecovas, Timberland, Tire Rack, Tommy Bahama, Torrid, Tractor Supply, Travis Mathew, Trip.com, Tumi, Uniqlo, Viator, Vineyard Vines, Vionic
 - **W to Z:** Whirlpool, Zales, Zappos
 
-At 141 other stores the terms were read and do not say. A store named nowhere here was not read for this page: look at "Exclusions" on its Rakuten page.
+At 144 other stores the terms were read and do not say. A store named nowhere here was not read for this page: look at "Exclusions" on its Rakuten page.
 
 Rakuten's gift card FAQ, read December 22, 2026, adds Best Buy, Fanatics, Marriott, Old Navy and Petco, for the part paid with the card. At Best Buy the store's own terms leave out only the purchase of gift cards, and at Old Navy and Petco they say just "gift cards"; until the two agree, the stricter reading is the safer one.
 
@@ -107,7 +107,7 @@ Whether buying a gift card earns is another question; see [gift cards and Rakute
 ## Quick answers
 
 **Can you pay with a gift card and still get Rakuten cash back?**
-At 108 stores, no: their terms give nothing on what is paid with one. At 141 others whose terms were read, they do not say.
+At 109 stores, no: their terms give nothing on what is paid with one. At 144 others whose terms were read, they do not say.
 
 **Does Rakuten cash back work with PayPal?**
 Usually. None of the 191 stores' terms read between December 20 and 23, 2026 excludes PayPal, but Rakuten says its pop-up can interrupt tracking.
