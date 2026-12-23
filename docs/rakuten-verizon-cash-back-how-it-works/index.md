@@ -69,7 +69,7 @@ The page also describes Verizon's trade-in program and switching offers. The ter
 
 ## Pickup, app and stores
 
-- **Pickup.** The page says Verizon offers free in-store pickup. The cash back terms do not mention pickup. Not confirmed.
+- **Pickup.** The page says Verizon offers free in-store pickup. Rakuten's own [page on pickup orders](https://www.rakuten.com/buy-online-pickup-in-store), read December 23, 2026, names Verizon among six stores. The cash back terms do not mention pickup.
 - **App.** The page describes the Verizon app for managing an account. The terms do not mention it. A purchase earns only if it starts from a Rakuten link, the Rakuten app or the extension.
 - **Phone or chat.** Excluded by name. An order started online and finished with a Verizon agent by chat would fall under this line.
 - **In stores.** The Verizon page showed an online offer only. Verizon did not appear in the part of Rakuten's in-store offer list that loaded on November 25, 2026; the list does not load in full, so this is not confirmed. See [how in-store cash back works](/rakuten-in-store-cash-back-how-it-works/).

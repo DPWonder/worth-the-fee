@@ -60,7 +60,7 @@ Leased brand items are not listed by name on the page. Which other brands fall u
 ## Coupon codes, pickup and app
 
 - **Coupon codes.** The page's FAQ says one store promo code per order can be used with Rakuten cash back. Rakuten's general page says codes not listed on Rakuten may void cash back, so the two statements pull in different directions. A code shown on Rakuten's own page is the safer choice. The deals listed on December 1 were codes shown on Rakuten's page, such as a Friends and Family Sale offer of 10% to 30% off.
-- **Pickup.** The page describes free in-store and curbside pickup as ways to shop, but the terms do not say whether a pickup order earns. Not confirmed.
+- **Pickup.** Rakuten's own [page on pickup orders](https://www.rakuten.com/buy-online-pickup-in-store), read {{pickup:day}}, names Macy's among six stores and shows its rate there, so an order that starts at Rakuten, is paid online and picked up in the store earns like any other. The terms for Macy's do not mention pickup.
 - **App.** The terms do not mention the store's app. A purchase earns only if it starts from a Rakuten link, the Rakuten app or the extension.
 - **Adjustments.** These are excluded. The page does not define the term.
 

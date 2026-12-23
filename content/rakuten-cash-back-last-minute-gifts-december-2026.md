@@ -1,17 +1,32 @@
 ---
 title: "Rakuten cash back on {{until:2026-12-25|last-minute gifts|flowers, tours and meals}}, {{rates_read}}"
 slug: rakuten-cash-back-last-minute-gifts-december-2026
-description: "Read {{rates_read}}: Teleflora {{rate:Teleflora}}, Blue Apron {{rate:Blue Apron}}, FTD {{rate:FTD}}, ProFlowers {{rate:ProFlowers}}, Viator {{rate:Viator}} on Rakuten, and what each store's terms leave out."
+description: "{{until:2026-12-24|Order online, pick it up in the store: {{pickup:short}} on Rakuten, read {{rates_read}}. Flowers and tours too, and what earns nothing.|Read {{rates_read}}: Teleflora {{rate:Teleflora}}, Blue Apron {{rate:Blue Apron}}, FTD {{rate:FTD}}, ProFlowers {{rate:ProFlowers}}, Viator {{rate:Viator}} on Rakuten, and what each store's terms leave out.}}"
 topic: rakuten
 cta: rakuten
 checked: 2026-12-23
 ---
 
-On {{rates_read}} Rakuten's rates on {{until:2026-12-25|last-minute gifts|flowers, tours and meals}} were, for flowers, {{rate:Teleflora}} at Teleflora, {{rate:FTD}} at FTD, {{rate:ProFlowers}} at ProFlowers and {{rate:1-800-Flowers}} at 1-800-Flowers; {{rate:Viator}} on Viator tours; {{rate:Blue Apron}} at Blue Apron (first order only); and {{rate:Omaha Steaks}} at Omaha Steaks. Flowers a local florist brings and a booked tour need no parcel; meal kits and steaks do. Several of the easiest gifts earn nothing under the store's own Rakuten terms: same-day orders at ProFlowers (Florist Express) and Shari's Berries (Fruit Basket Today), Viator gift vouchers, and gift cards at HelloFresh, Hotels.com, StubHub, Harry & David and ProFlowers. Rakuten's Triple Cash Back on last-minute gifts ran December 19 to 21 and is over: [what its stores pay now](/rakuten-triple-cash-back-december-2026/).
+{{until:2026-12-24|A gift you order online and pick up in the store needs no parcel, and it can earn Rakuten cash back if you start at Rakuten and pay online. On {{rates_read}} {{pickup:own}}; Rakuten's own page on pickup orders names Macy's ({{rate:Macy's}}), Best Buy ({{rate:Best Buy}}), Kohl's ({{rate:Kohl's}}), Dick's Sporting Goods and PetSmart. Flowers a local florist brings need no parcel either: {{rate:Teleflora}} at Teleflora, {{rate:FTD}} at FTD and {{rate:ProFlowers}} at ProFlowers, where same-day orders earn nothing. A gift card by email arrives in time too, but buying one earns nothing at most stores.|On {{rates_read}} Rakuten's rates on flowers, tours and meals were, for flowers, {{rate:Teleflora}} at Teleflora, {{rate:FTD}} at FTD, {{rate:ProFlowers}} at ProFlowers and {{rate:1-800-Flowers}} at 1-800-Flowers; {{rate:Viator}} on Viator tours; {{rate:Blue Apron}} at Blue Apron (first order only); and {{rate:Omaha Steaks}} at Omaha Steaks. Several of the easiest gifts earn nothing under the store's own Rakuten terms: same-day orders at ProFlowers (Florist Express) and Shari's Berries (Fruit Basket Today), Viator gift vouchers, and gift cards at HelloFresh, Hotels.com, StubHub, Harry & David and ProFlowers.}}
 
 This page is information, not financial advice. The button on this page is this site's own refer-a-friend link. If you join through it and qualify, the person who runs this site also gets a $50 bonus from Rakuten. The offer is for people who do not have a Rakuten account yet; it does nothing for existing members.
 
 The rate on the store's Rakuten page when you click through is the one that counts. Every store's rate today: [Rakuten cash back rates today, by store](/rakuten-cash-back-rates-today-by-store/). Is anything raised today: [Is Rakuten having a sale today?](/is-rakuten-having-a-sale-today/). Last order times for Christmas: [order-by dates by store](/christmas-order-by-dates-2026-by-store/).
+
+## Order online, pick up in the store: does it earn?
+
+Yes, at stores that show cash back and whose terms do not rule it out. Rakuten has a [page of its own on pickup orders](https://www.rakuten.com/buy-online-pickup-in-store). Read {{pickup:day}}, it tells members to shop through Rakuten, place the order and collect it at the store, and it names six stores: Best Buy, Dick's Sporting Goods, Kohl's, Macy's, PetSmart and Verizon. Ulta is not among them. {{pickup:Ulta}}
+
+{{earnrows:60|Ulta, picked up in the store=Ulta/In Store Pick-Up|Macy's=Macy's|Best Buy=Best Buy|Kohl's=Kohl's|Dick's Sporting Goods=Dick's Sporting Goods|PetSmart=PetSmart}}
+
+- **How to order.** Open the store from Rakuten's site, app or extension before you fill the cart, pay online and choose pickup at checkout. If ChatGPT or another assistant opens the store for you, Rakuten's help page says to have the order shipped, not picked up.
+- **[Ulta](/rakuten-ulta-cash-back-how-it-works/)** pays nothing on Dior, Marketplace items, gift cards and the part paid with Ulta rewards.
+- **[Macy's](/rakuten-macys-cash-back-how-it-works/)** pays 1.5% on electronics, furniture and mattresses, and nothing on gift cards, sunglasses, Finish Line shoes and brands such as Apple, Pandora, Hugo Boss and Birkenstock.
+- **[Best Buy](/rakuten-best-buy-cash-back-how-it-works/)** pays 1% on most categories, and nothing on Apple products, consoles and gift cards.
+- **[Kohl's](/rakuten-kohls-cash-back-how-it-works/)** pays nothing on gift cards, Crocs, Apple and Google products, video games, or orders paid with Apple Pay.
+- **[Target](/rakuten-target-cash-back-how-it-works/)** pays nothing on Drive Up orders. Its terms do not mention Order Pickup.
+
+{{until:2026-12-24|On December 24 Best Buy takes pickup orders until 5 p.m. local time. The times at Ulta, Macy's and Kohl's were not read here; their checkout gives the pickup time before you pay. More times: [order-by dates by store](/christmas-order-by-dates-2026-by-store/).|}}
 
 ## The rates, and what each store's terms leave out
 
@@ -76,11 +91,14 @@ On {{rates_read}}: {{rate:Teleflora}} at Teleflora, {{rate:FTD}} at FTD, {{rate:
 **Do Viator gift vouchers earn Rakuten cash back?**
 No. Viator's Rakuten terms, read {{terms:Viator}}, say gift vouchers and purchases paid with them earn nothing; a tour booked for a date earns the rate ({{rate:Viator}} on {{rates_read}}) once it is completed.
 
-**Does a last-minute ProFlowers same-day order earn Rakuten cash back?**
-No. Same-day orders through ProFlowers' Florist Express service earn nothing under its Rakuten terms, read {{terms:ProFlowers}}; other ProFlowers orders showed {{rate:ProFlowers}} on {{rates_read}}.
+**Do orders you pick up in the store earn Rakuten cash back?**
+Yes, at stores such as Macy's ({{rate:Macy's}}) and Best Buy ({{rate:Best Buy}}), which Rakuten's own page on pickup orders names. {{pickup:Ulta}} The order has to start at Rakuten and be paid online.
 
 ## Sources
 
+- [Rakuten: Buy online, pick up in-store](https://www.rakuten.com/buy-online-pickup-in-store)
+- [Rakuten: Ulta Beauty](https://www.rakuten.com/ulta.com)
+- [Rakuten: How to shop with an AI assistant and earn cash back](https://www.rakuten.com/help/article/How-to-Shop-with-an-AI-assistant-and-earn-Cash-Back-57765696473875)
 - [Rakuten: Teleflora](https://www.rakuten.com/shop/teleflora)
 - [Rakuten: Blue Apron](https://www.rakuten.com/shop/blueapron)
 - [Rakuten: FTD](https://www.rakuten.com/shop/ftd)

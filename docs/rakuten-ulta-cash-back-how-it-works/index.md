@@ -9,6 +9,8 @@ On December 23, 2026, Rakuten's page for Ulta showed up to 10% cash back (up to 
 
 Yes. On Wednesday, December 23, 2026, Rakuten's Ulta page showed up to 10% cash back, up from 2% on December 22. On Tuesday, December 15, 2026, Rakuten showed 2% cash back at Ulta Beauty, down from 10% on December 14 (no reading on the morning of December 16). On Monday, December 14, 2026, Rakuten showed 10% cash back at Ulta Beauty, up from 6% on December 11 to 13 and its usual 2% on December 2 to 10, after 10% on December 1 and 15% on Cyber Monday. Dior products, Marketplace items, gift cards and the part of an order paid with Ulta rewards earn nothing.
 
+**Picked up in the store or shipped?** On December 23, 2026 Rakuten's rate list for Ulta had two lines: 10% on orders picked up in the store and 2% on everything else that earns. A gift ordered online and collected at the store needs no parcel before Christmas; the checkout gives the pickup time. Other stores where such orders earn: [order online, pick up in the store](/rakuten-cash-back-last-minute-gifts-december-2026/).
+
 This page is information, not financial advice. Rates change daily, so check Ulta's page on Rakuten on the day you shop. For this morning's headline rate here and at other stores, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
 ## What earns the top Rakuten rate at Ulta?

@@ -29,6 +29,7 @@ import extras_streaks
 import extras_reveal
 import extras_reported
 import extras_seen
+import extras_pickup
 import extras_search
 import extras_tools
 import next_terms
@@ -967,6 +968,7 @@ def live_tokens(text, where=""):
         return text
     text = extras_reported.tokens(text, where)   # a raised-rate day another site has reported, before, on and after it (owner 2026-12-23); first, because {{until:}} may hold one
     text = extras_claims.tokens(text, where)   # how long each store lets a member report missing cash back (owner 2026-12-22)
+    text = extras_pickup.tokens(text, where)   # orders bought online and picked up in the store (owner 2026-12-23)
     text = extras_seen.tokens(text, where)   # a store's own readings as one sentence, in place of the typed history (owner 2026-12-23)
     text = extras_gift.tokens(text, where)   # which stores pay nothing on what is paid with a gift card (owner 2026-12-23)
     text = extras_fsa.tokens(text)   # how many FSA plans name which day (owner 2026-12-23)
@@ -3380,6 +3382,11 @@ def first_order_tip():
            f'<a href="{BASE}{TIP_PAGE}/">What counts, in full</a>.</p>')
     short = tip.replace(plan, "") if plan else tip
     today, n = date.today().isoformat(), 0
+    # Owner 2026-12-23: until the evening of December 24 the order that can still be made and used is one picked up in the store. It stands in place of the everyday
+    # orders, on pages about no single store; the four join pages keep their words. Undo: LAST in extras_pickup.py.
+    gift = (f'<strong>Need a gift by Christmas?</strong> Order online and <a href="{BASE}{extras_pickup.PAGE}/">pick it up in the store</a>: for such orders Rakuten showed '
+            f'{esc(extras_pickup.short())} on {date.fromisoformat(RATE_DAY).strftime("%B %-d, %Y")}. ' if plan and extras_pickup.dated(today) else "")
+    as_before = {extras_pickup.PAGE, "rakuten-referral-link-december-2026", "rakuten-sign-up-bonus-december-2026", "cash-back-sign-up-bonuses-compared", "capital-one-shopping-referral-link-december-2026"}
     try:
         travel = {r["store"] for r in csv.DictReader(open(ROOT / "research" / "store-categories.csv")) if r["category"] == "travel"}
     except Exception:
@@ -3400,7 +3407,7 @@ def first_order_tip():
             continue
         last = max(ends)
         for e in sorted(set(ends), reverse=True):
-            words = on_store_page(page_of[slug]) if slug in page_of else tip
+            words = on_store_page(page_of[slug]) if slug in page_of else tip.replace(plan, gift) if gift and slug not in as_before else tip
             page = page[:e] + (words.replace(chat, said + ", ") if slug == TIP_CHAT and chat else words) + (_TIP_DAY if e == last else "") + page[e:]
         f.write_text(page)
         n += 1
@@ -3703,6 +3710,8 @@ def season_line(path):
     links = []
     if today <= "2026-12-15":
         links.append(f'<a href="{BASE}rakuten-green-monday-cash-back-2026/">Green Monday, December 14</a>')
+    if extras_pickup.dated(today):   # owner 2026-12-23: nothing ships in time any more, and an order picked up in the store earns; gone on December 25
+        links.append(f'<a href="{BASE}{extras_pickup.PAGE}/">a gift in time: order online, pick it up in the store</a> ({esc(extras_pickup.short())} on Rakuten, read {date.fromisoformat(RATE_DAY).strftime("%B %-d")})')
     if today <= "2027-01-03":   # owner 2026-12-23: that page answers "after Christmas" now
         links.append(f'<a href="{BASE}rakuten-christmas-cash-back-2026/">' + ("after Christmas: 14 stores reported at 10% on Rakuten for December 26"
                      if today <= "2026-12-26" else "after Christmas: what 14 stores paid on Rakuten on December 26") + "</a>")

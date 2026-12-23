@@ -26,7 +26,7 @@ Best Buy's, Target's and Walmart's own pages were read again on December 22, 202
 
 At Best Buy the headline is "up to": on Rakuten's list read December 12, most categories earned 1%, and Apple products, consoles, gift cards, services and warranties earned nothing. The whole list: [Rakuten Best Buy cash back](/rakuten-best-buy-cash-back-how-it-works/).
 
-Not read on the store's own site (Macy's and Kohl's refused an automated reader on December 10 and 12 and were not tried again), so no date is given here: Amazon, Apple, Macy's, Kohl's, Nordstrom, Sephora, Ulta, Dick's Sporting Goods, Crate & Barrel, Williams Sonoma, L.L.Bean, Lands' End, Old Navy and Gap. Rakuten's rates for some of them on {{rates_read}}: Macy's {{rate:Macy's}}, Kohl's {{rate:Kohl's}}, Sephora {{rate:Sephora}}, Ulta {{rate:Ulta}}, Apple {{rate:Apple}}, Nordstrom {{rate:Nordstrom}}.
+Not read on the store's own site (Macy's and Kohl's refused an automated reader on December 10 and 12 and were not tried again), so no date is given here: Amazon, Apple, Macy's, Kohl's, Nordstrom, Sephora, Ulta, Dick's Sporting Goods, Crate & Barrel, Williams Sonoma, L.L.Bean, Lands' End, Old Navy and Gap. Rakuten's rates for some of them on {{rates_read}}: Macy's {{rate:Macy's}}, Kohl's {{rate:Kohl's}}, Sephora {{rate:Sephora}}, Ulta {{rate:Ulta}}, Apple {{rate:Apple}}, Nordstrom {{rate:Nordstrom}}. An online order you pick up in the store earns too at Ulta, Macy's, Kohl's, Dick's and Best Buy: [order online, pick up in the store](/rakuten-cash-back-last-minute-gifts-december-2026/).
 
 ## {{until:2026-12-25|Too late to ship? Gifts that need no parcel|After Christmas: gift cards, returns and the sales}}
 

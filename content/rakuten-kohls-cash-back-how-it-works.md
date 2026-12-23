@@ -85,6 +85,10 @@ Sephora at Kohl's is not on the exclusion list, and a Sephora sale at Kohl's was
 
 Buying a gift card at Kohl's earns nothing. Rakuten separately listed Kohl's gift cards sold by Giftcards.com at 3% (labeled "was 1%") and by CardCash at 1% on November 25; that page has not been re-read since. Whether paying with one affects the Kohl's cash back is not stated in Kohl's terms on Rakuten. More in [gift cards and Rakuten](/rakuten-gift-cards-cash-back/).
 
+## Orders you pick up in the store
+
+Rakuten's own [page on pickup orders](https://www.rakuten.com/buy-online-pickup-in-store), read {{pickup:day}}, names Kohl's among six stores and shows its rate there. The terms for Kohl's do not mention pickup. The order has to start at Rakuten and be paid online, and not with Apple Pay.
+
 ## Who should skip it
 
 - You pay most of the order with Kohl's Cash. Little is left to earn on.

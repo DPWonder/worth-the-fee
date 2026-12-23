@@ -74,7 +74,7 @@ Taxes and shipping do not count. On a $94.99 order, 10% is $7.60 more than the u
 
 ## Pickup, app and returns
 
-- **Store pickup.** Rakuten's page says the store offers free in-store pickup for online orders. The cash back terms do not mention pickup. Not confirmed.
+- **Store pickup.** Free for online orders. Rakuten's own [page on pickup orders](https://www.rakuten.com/buy-online-pickup-in-store), read December 23, 2026, names PetSmart among six stores. The cash back terms do not mention pickup.
 - **App.** The terms do not mention the PetSmart app. A purchase earns only if it starts from a Rakuten link, the Rakuten app or the extension.
 - **Returns.** No store rule is listed. Rakuten's general help page says returned or canceled orders do not earn cash back.
 
