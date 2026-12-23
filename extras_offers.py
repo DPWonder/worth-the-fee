@@ -32,6 +32,7 @@ ROOT = Path(__file__).parent
 PROGRAMS = ROOT / "research" / "program-offers.csv"
 CARDS = ROOT / "research" / "card-offers.csv"
 DATA_NAME = "program-offers.csv"
+INVITE = re.compile(r"(https?://[a-z0-9.-]+)/(?:r|invite|ref|refer)/[A-Za-z0-9-]{8,}/?(?:\?[^,\s]*)?")
 COMPARE_SLUG = "cash-back-sign-up-bonuses-compared"
 CARD = "Chase Sapphire Preferred"
 MIN_PROGRAMS = 2
@@ -588,7 +589,8 @@ def write_pages(build=None):
     sentence or '')."""
     b = build or _b()
     if PROGRAMS.exists():
-        b.write("data/" + DATA_NAME, PROGRAMS.read_text())
+        # an invitation address is somebody's referral link: only the site it belongs to goes into the public file (12-22: three rows had one)
+        b.write("data/" + DATA_NAME, INVITE.sub(r"\1/", PROGRAMS.read_text()))
     built = [(c, got) for c in BONUS_PAGES if (got := _bonus_page(b, c))]
     PAGE_PATHS[:] = [c["path"] for c, _ in built]
     _link_in(b, built)

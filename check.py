@@ -150,6 +150,11 @@ MAILBOXES = {"team"}
 for _f in [*(ROOT / "content").glob("*.md"), *(ROOT / "static").rglob("*.txt"), *(ROOT / "static").rglob("*.html"), *ROOT.glob("*.py"), *ROOT.glob("*.js"), *ROOT.glob("*.html")]:
     for _a in sorted(set(re.findall(r"([\w.+-]+)@(?:itsworththefee\.com|\{DOMAIN\})", _f.read_text(errors="replace"))) - MAILBOXES):
         problems.append(f"{_f.relative_to(ROOT)}: prints {_a}@, an address nobody has shown to take mail (MAILBOXES in check.py)")
+# Owner 2026-12-22: three rows of the public bonus file held a Capital One Shopping invitation address, while /data/ says the files hold no referral link.
+for _f in sorted((ROOT / "research").glob("*.csv")):
+    _n = len(re.findall(r"https?://[a-z0-9.-]+/(?:r|invite|ref|refer)/[A-Za-z0-9-]{8,}|referralCode=\w", _f.read_text(errors="replace")))
+    if _n:
+        problems.append(f"{_f.relative_to(ROOT)}: {_n} invitation or referral addresses in a data file; write only the site's plain address")
 print(f"{len(pages)} pages checked, {len(problems)} problems")
 for x in problems:
     print(" -", x)
