@@ -55,6 +55,21 @@ def stores_read():
     return sorted(days.items(), reverse=True)[:2]
 
 
+def moved():
+    """[(site, stores with another rate than on the day before in the file, stores in both)] for the newest day of each reading"""
+    out = []
+    for site, name in (("Rakuten", "rakuten-rates.csv"), ("BeFrugal", "befrugal-rates.csv")):
+        by = {}
+        for r in csv.DictReader((ROOT / "research" / name).open()):
+            by.setdefault(r["date"], {})[r["store"]] = r["rate"]
+        days = sorted(by)[-2:]
+        if len(days) == 2:
+            old, new = by[days[0]], by[days[1]]
+            both = [s for s in new if s in old]
+            out.append((site, sum(old[s] != new[s] for s in both), len(both)))
+    return out
+
+
 def main():
     before = live_before()
     now = {str(p.relative_to(DOCS)) for p in DOCS.rglob("index.html")}
@@ -79,6 +94,12 @@ def main():
     r = stores_read()
     if len(r) == 2 and r[0][1] < 0.9 * r[1][1]:
         print(f"NOTE: the reading of {r[0][0]} holds {r[0][1]} stores, the one before {r[1][1]}; the missing stores show their last reading.")
+    try:   # owner 2026-12-23: a reading can be complete and wrong (BeFrugal, 5:20 AM: 236 of 324 stores too low for less than an hour)
+        for site, n_, of in moved():
+            if of and n_ > 0.2 * of:
+                print(f"NOTE: {n_} of {of} stores have another rate at {site} than on the day before (an ordinary night: under 65). A sale, or a wrong reading? Open three of them by hand before anything is built on it.")
+    except Exception as e:
+        print("NOTE: the overnight moves could not be counted:", type(e).__name__)
     try:
         import claims
         from datetime import date, timedelta
