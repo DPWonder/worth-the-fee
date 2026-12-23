@@ -75,7 +75,7 @@ The posting line says cash back is added to the Rakuten account "in a few days",
 - You order by phone, through a style adviser or in the Neiman Marcus app.
 - You have a promo code from the store's emails that is not on Rakuten. Using it voids cash back.
 - You shop in a Neiman Marcus store. The online rate does not apply there.
-- You are counting on 15% next week. The base rate is 2%, and the raised rate has no stated end date.
+- You are waiting for a raised rate. The base rate is 2%, and Rakuten's page names no day on which a raised one starts or ends. The rate of every morning since November 24: [Rakuten rate history](/rakuten-rate-history/).
 
 ## Quick answers
 

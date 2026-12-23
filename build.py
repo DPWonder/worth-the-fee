@@ -1649,8 +1649,7 @@ def home_rates_html():
             f'<p><a href="{BASE}rakuten-cash-back-rates-today-by-store/">Today\'s rate at every store</a> &middot; '
             f'<a href="{BASE}{HILO_PATH}">Stores at their highest rate today</a> &middot; '
             f'<a href="{BASE}{CHANGES_PATH}">Which rates went up and down today</a> &middot; '
-            f'<a href="{BASE}rakuten-holiday-big-deal-reveal-part-2-2026/">Rakuten\'s Big Deal Reveal brands, December 2 to 6</a> &middot; '
-            f'<a href="{BASE}{AFTER_PATH}">Rates after Cyber Monday</a> &middot; '
+            f'<a href="{BASE}how-long-do-rakuten-raised-rates-last/">How long a raised rate lasts</a> &middot; '
             f'<a href="{BASE}rakuten-rate-history/">Every reading since November 24</a> &middot; '
             f'<a href="{BASE}how-does-rakuten-work-step-by-step/">How Rakuten works, before you join</a> &middot; '
             f'<a href="{BASE}cash-back-sign-up-bonuses-compared/">Sign-up bonuses at five cash back programs, side by side</a> &middot; '
@@ -3462,6 +3461,9 @@ def season_line(path):
         links.append(f'<a href="{BASE}rakuten-christmas-cash-back-2026/">Christmas cash back: which stores are up</a>')
     if today <= "2026-12-31":
         links.append(f'<a href="{BASE}when-does-the-rakuten-50-bonus-offer-end/">when the Rakuten $50 bonus offer ends (December 31)</a>')
+    if not path and today <= "2027-03-31":   # owner 2026-12-23: the home page is the one page Google holds, and nothing there led to this one
+        links.append(f'<a href="{BASE}fsa-deadline-last-day-to-order/">' + ("FSA money that expires December 31: the last day to order"
+                     if today <= "2026-12-31" else "2026 FSA money in 2027: March 15 and March 31") + "</a>")
     if today <= "2027-02-14":
         links.append(f'<a href="{BASE}rakuten-valentines-day-flowers-chocolate-cash-back-2027/">Valentine\'s Day flowers (Sunday, February 14)</a>')
     if not links:
@@ -3732,7 +3734,14 @@ def home_answers():
     """Quick answers on the home page: the questions people put to search engines and AI assistants, each with the one-line dated
     answer its own page states (that page's description, so nothing here is written twice or can drift) and a link to the page.
     Why (2026-12-04): Google holds 26 of the site's pages and declines most answer pages, but it holds and recrawls the home page;
-    its AI Overviews, AI Mode and Gemini can only cite what Google has indexed. Questions and pages: research/home-answers.csv."""
+    its AI Overviews, AI Mode and Gemini can only cite what Google has indexed. Questions and pages: research/home-answers.csv.
+    A number in its third column takes that many sentences of the page's short answer in place of the description (owner 2026-12-23: two
+    descriptions broke off before their second number, and the FSA page's says what its box does, not the answer)."""
+    def said(page, n):
+        a = page[page.index('<div class="answer">'):] if '<div class="answer">' in page else ""
+        p = re.search(r"<p>(.*?)</p>", a[:a.find("</div>")], re.S)
+        words = re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", "", p.group(1)))).strip() if p else ""
+        return " ".join(re.split(r'(?<=[.?!]) (?=[A-Z])', words)[:n])
     f = ROOT / "research" / "home-answers.csv"
     home = OUT / "index.html"
     if not f.exists() or "<!--quick-answers-->" not in home.read_text():
@@ -3740,9 +3749,12 @@ def home_answers():
     qa = []
     for row in csv.DictReader(f.open()):
         pg = OUT / row["slug"] / "index.html"
-        m = re.search(r'<meta name="description" content="([^"]*)"', pg.read_text()) if pg.exists() else None
-        if m and m.group(1).strip():
-            qa.append((next_terms.named(row["question"]), html.unescape(m.group(1).strip()), row["slug"]))
+        page = pg.read_text() if pg.exists() else ""
+        m = re.search(r'<meta name="description" content="([^"]*)"', page)
+        n = until_tokens(row.get("sentences") or "", "home-answers.csv")
+        answer = (said(page, int(n)) if n else "") or (html.unescape(m.group(1).strip()) if m else "")
+        if answer:
+            qa.append((next_terms.named(until_tokens(row["question"], "home-answers.csv")), answer, row["slug"]))
     if not qa:
         return
     items = "".join(f'<div class="qa"><h3><a href="{BASE}{sl}/">{esc(q)}</a></h3><p>{esc(a)} <a href="{BASE}{sl}/">Full answer and sources</a></p></div>'
@@ -4742,7 +4754,7 @@ def daily_pages():
     if sum(1 for k in STORE_HISTORY if standing(k, on)) >= 10:
         out.append((HILO_PATH, "Stores at their highest rate today"))
     if sum(1 for h in STORE_HISTORY.values() if "2026-11-30" in dict(h)) >= 10:
-        out.append((AFTER_PATH, "Rates after Cyber Monday"))
+        out.append((AFTER_PATH, "Today's rates against Cyber Monday's"))
     if STORE_HISTORY:
         out.append(("rakuten-rate-history/", "Rate history for every store"))
     return out
@@ -4803,6 +4815,17 @@ def _store_cats():
     return by_slug, by_cat
 
 
+# Pages about one day or one sale, with its last day. After that day "Related questions" offers them only beside each other: on December 23 some
+# 100 cards still led to Black Friday, Green Monday and the like (owner chat). A new page about an event gets a line here. Undo: EVENT_ENDS = {}.
+EVENT_ENDS = {"rakuten-black-friday-cash-back-2026": "2026-11-27", "rakuten-travel-site-rates-thanksgiving-week-2026": "2026-11-29",
+              "rakuten-cyber-monday-cash-back-2026": "2026-11-30", "rakuten-rates-that-rose-on-cyber-monday-2026": "2026-11-30",
+              "rakuten-lego-cash-back-december-4-2026": "2026-12-04", "rakuten-holiday-big-deal-reveal-part-2-2026": "2026-12-06",
+              "rakuten-big-deal-reveal-stores-vs-befrugal-capital-one-shopping": "2026-12-06", "rakuten-green-monday-cash-back-2026": "2026-12-14",
+              "rakuten-free-shipping-day-2026": "2026-12-14", "rakuten-super-saturday-cash-back-2026": "2026-12-19",
+              "rakuten-triple-cash-back-december-2026": "2026-12-21", "christmas-order-by-dates-2026-by-store": "2026-12-24",
+              "rakuten-cash-back-last-minute-gifts-december-2026": "2026-12-25", "rakuten-christmas-cash-back-2026": "2026-12-25"}
+
+
 def related_html(pg, pages, k=6):
     """The "Related questions" block. A Rakuten store page gets the stores of its own category (the ones after it by
     name, wrapping round, so every store is linked from its neighbors) and a line linking that category's daily page.
@@ -4836,6 +4859,8 @@ def related_html(pg, pages, k=6):
                 df[w] = df.get(w, 0) + 1
         mine, taken = _title_words(pg["title"]), {p["slug"] for p in picks} | {pg["slug"]}
         score = lambda p: sum(math.log(len(pages) / df[w]) for w in mine & _title_words(p["title"]))
+        if pg["slug"] not in EVENT_ENDS:
+            taken |= {s for s, last in EVENT_ENDS.items() if last < date.today().isoformat()}
         rest = sorted((p for p in pages if p["topic"] == pg["topic"] and p["slug"] not in taken), key=lambda p: (-score(p), p["slug"]))
         picks += rest[:k - len(picks)]
     if not picks:
@@ -5159,7 +5184,7 @@ def build():
         if pg["slug"] in HOLIDAY_SLUGS or pg["slug"] in ("rakuten-cash-back-rates-today-by-store", "when-do-rakuten-cash-back-rates-change"):
             answer_html += (f'<p><a href="{BASE}{HILO_PATH}">Which stores are at their highest Rakuten rate today, '
                             f'and which paid more earlier this week</a>.</p>')
-        if pg["slug"] in HOLIDAY_SLUGS or pg["slug"] in ("rakuten-cash-back-rates-today-by-store", "rakuten-rates-that-rose-on-cyber-monday-2026"):
+        if pg["slug"] in HOLIDAY_SLUGS or pg["slug"] == "rakuten-rates-that-rose-on-cyber-monday-2026":   # not on the rates page since 2026-12-23
             answer_html += (f'<p><a href="{BASE}{AFTER_PATH}">After Cyber Monday: which stores kept the rate and which dropped, '
                             f'read every morning from December 1</a>.</p>')
         if pg["slug"] in HOLIDAY_SLUGS:

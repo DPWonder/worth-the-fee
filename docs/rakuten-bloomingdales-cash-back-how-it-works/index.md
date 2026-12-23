@@ -109,7 +109,7 @@ For every store's rate this morning, see [Rakuten rates today, by store](/rakute
 - You are buying gift cards.
 - You are buying five or more of the same item in one order.
 - You shop with an employee discount.
-- You are counting on 12% next week. The usual rate shown is 2%, and no end date is given for the raised one.
+- You are waiting for a raised rate. The usual rate shown is 2%, and Rakuten's page names no day on which a raised one starts or ends. The rate of every morning since November 24: [Rakuten rate history](/rakuten-rate-history/).
 
 ## Does a first order at Bloomingdale's count toward Rakuten's $50 bonus?
 
