@@ -29,7 +29,7 @@ Read on December 21, 2026; the terms of the $10 on December 7. Both $50 offers a
 | Where you join | You get | What a new member must do |
 |---|---|---|
 | A member's referral link | $50 | Qualifying purchases that total at least $50, in any number of orders, within 90 days of joining. No browser extension needed |
-| Rakuten's own $50 page (rakuten.com/50) | $50 | Install Rakuten's browser extension, then make 3 qualifying purchases of $25 or more each ($75 in all) in the first 30 days |
+| Rakuten's own $50 page (rakuten.com/50) | $50 | Install Rakuten's browser extension, then make 3 qualifying purchases of $25 or more each (at least $75 of spending) in the first 30 days |
 | Rakuten's store pages, no referral | $10 | Qualifying purchases of at least $25 within 90 days of joining. No browser extension needed |
 
 Read December 7, 2026: Rakuten's help-center terms for its own $50 Cash Back Bonus (article updated December 4, 2026) say 3 qualifying purchases of $25 or more "within 45 days of sign up", with the browser extension installed and kept until the bonus is paid, while the rakuten.com/50 page read on December 5 said 30 days. If the two differ on the day you join, plan on the shorter one. The referral route's window is 90 days either way.

@@ -1,7 +1,7 @@
 ---
 title: Rakuten referral link vs signing up directly: which gets the $50 for less?
 slug: rakuten-referral-link-vs-signing-up-directly
-description: Read December 22, 2026: both a referral link and rakuten.com/50 offered $50. The link asked $50 in 90 days, no extension; the direct page $75 in 30 days.
+description: Read December 22, 2026: both a referral link and rakuten.com/50 offered $50. Purchases needed: $50 in 90 days by the link, $75 in 30 days directly.
 topic: rakuten
 cta: rakuten
 checked: 2026-12-22
