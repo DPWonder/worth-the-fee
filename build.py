@@ -4893,7 +4893,8 @@ def _blob_id(data):
     return hashlib.sha1(b"blob %d\0" % len(data) + data).hexdigest()
 
 
-_CODE = re.compile(rb'<script(?![^>]*application/ld\+json)[^>]*>.*?</script>|<style.*?</style>|<link rel="stylesheet"[^>]*>|<meta name="robots" content="max-image-preview:large">|<p class="fine firstorder">.*?</p>|<nav aria-label="Topics"[^>]*>.*?</nav>', re.S)   # the first-order tip stands on every page with a Rakuten button: not news either
+# header and footer since 12-22, 6:35 PM: a new line in the footer reported all 247 pages as changed in a rehearsal, and tonight's two new pages would have stood among them
+_CODE = re.compile(rb'<script(?![^>]*application/ld\+json)[^>]*>.*?</script>|<style.*?</style>|<link rel="stylesheet"[^>]*>|<meta name="robots" content="max-image-preview:large">|<p class="fine firstorder">.*?</p>|<nav aria-label="Topics"[^>]*>.*?</nav>|<header class="site">.*?</header>|<footer class="site">.*?</footer>', re.S)   # the first-order tip stands on every page with a Rakuten button: not news either
 
 
 def published_texts(ids):
@@ -5692,7 +5693,7 @@ b.addEventListener('click',function(){{try{{localStorage.setItem('wtf_noga','1')
     quiet = {u for u in changed if before.get(u + "index.html") in old
              and bare(old[before[u + "index.html"]]) == bare((OUT / u / "index.html").read_bytes())}
     if quiet:
-        print(f"{len(quiet)} pages differ only in their scripts, styles or question box: not reported to search engines")
+        print(f"{len(quiet)} pages differ only in their scripts, styles, menu, footer or question box: not reported to search engines")
     changed = [u for u in changed if u not in quiet]
     (ROOT / "changed-urls.txt").write_text("".join(SITE + u + "\n" for u in changed))
     # Owner 2026-12-22: a hand-written page that is closed to Google only (googlebot noindex) is open to Bing and to the assistants, but its news never
