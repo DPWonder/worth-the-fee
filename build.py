@@ -37,7 +37,7 @@ BASE = "/"
 SITE = f"https://{DOMAIN}/"
 NAME = "Worth the Fee"
 EMAIL = f"team@{DOMAIN}"   # owner 2026-12-22: the one mailbox we have. hello@ stood here from 2026-11-20 and never took mail ("Address not found"); test an address by a mail to it before it is printed
-TAGLINE = "Straight answers on whether a travel card or program is worth it for you."
+TAGLINE = "Cash back rates, sign-up bonuses and card fees, read on each company's own pages and dated."   # owner chat 2026-12-22; it was "Straight answers on whether a travel card or program is worth it for you."
 INDEXNOW_KEY = "7c1e5b0a9d4f4e3aa6b2c8d91f0e4a57"
 ANALYTICS = (ROOT / "analytics.html").read_text() if (ROOT / "analytics.html").exists() else ""
 # Owner 2026-12-21: from Dec 14 the operators' checker opened the home page every 4 hours and Google Analytics counted it as 6 new,
@@ -4805,6 +4805,27 @@ def data_note_html(file, columns):
             f'(columns: {columns}). You may quote or chart it (CC BY 4.0); please credit it as {CREDIT} and link to this page.</p>')
 
 
+def what_is_read_html():
+    """The list "What is read, and when" on /about/ (owner chat 2026-12-22: on the evening before ten letters to editors the page still said that this site answers
+    questions about travel cards). Counts and days come from the readings themselves, so the list is right every morning."""
+    say = lambda d: date.fromisoformat(d).strftime("%B %-d, %Y")
+    per = {}
+    for hist in RATE_HIST.values():
+        for d in hist:
+            per[d] = per.get(d, 0) + 1
+    rows = []
+    if per:
+        first, last = min(per), max(per)
+        many = min((d for d in per if per[d] >= 400), default="")
+        rows.append(f"Rakuten's cash back rate at {per[last]} stores, every morning, from each store's own Rakuten page. The first reading is from {say(first)}, with {per[first]} stores"
+                    + (f"; since {say(many)} it has been about 500." if many else "."))
+    if BF_BY_DAY:
+        rows.append(f"BeFrugal's rate at {len(BF_BY_DAY[max(BF_BY_DAY)])} stores, every morning since {say(min(BF_BY_DAY))}.")
+    rows.append("The bonuses cash back sites offer to new members, with the spending they ask for and the day they end. Rakuten's is read every morning.")
+    rows.append("Single questions, such as a store's last day for an order paid with FSA money. The answer comes from the company's own page and names the day it was read.")
+    return "<h2>What is read, and when</h2><ul>" + "".join(f"<li>{r}</li>" for r in rows) + "</ul><p>Rates are read signed out, as anybody without an account sees them. No order is placed to test one.</p>"
+
+
 def press_note_html():
     """The "Press and data" note for writers: what may be used, and the one-line credit."""
     return (f'<h2>Press and data</h2><p>The daily readings on this site are free to quote, chart or republish under '
@@ -5012,7 +5033,7 @@ def build():
                 p["body"] = p["body"].replace(f'\n| {g["store"]} | ', f'\n| [{g["store"]}](/{sl}/) | ', 1)
     (OUT / "og").mkdir()
     (OUT / "pin").mkdir()
-    shutil.copy(og.make("default", "Is that travel card or program worth the fee?", "Independent. Sourced. Dated."), OUT / "og" / "default.png")
+    shutil.copy(og.make("default", "Cash back rates and card fees, read at the source", "Independent. Sourced. Dated."), OUT / "og" / "default.png")
     for p in pages:
         shutil.copy(og.make(p["slug"], p["title"], TOPICS[p["topic"]]["label"]), OUT / "og" / (p["slug"] + ".png"))
         shutil.copy(og.make_pin(p["slug"], p["title"], TOPICS[p["topic"]]["label"], p["description"]), OUT / "pin" / (p["slug"] + ".png"))
@@ -5266,27 +5287,33 @@ def build():
     # static pages
     rows = "".join(f'<tr><td>{esc(v["name"])}</td><td>{esc(v["we_get"])}</td></tr>' for v in LINKS.values())
     simple_page("about/", "About Worth the Fee",
-                "Who runs Worth the Fee, what it covers and how it stays honest.", f"""
-<p class="lede">{NAME} answers narrow questions about travel cards and travel programs: the kind where the honest answer depends on how you travel, and is sometimes "no, skip it".</p>
+                "Who runs Worth the Fee, what it reads every morning, how its pages are made and how it earns.", f"""
+<p class="lede">{NAME} reads what cash back sites, stores and card companies say on their own pages, and writes it down with the day it was read. Each page answers one question, and the answer is sometimes "no, skip it".</p>
+{what_is_read_html()}
 <h2>Who runs it</h2>
-<p>{NAME} is a small independent site run by a cardholder who has paid these annual fees and wanted clearer sums than the marketing gives. It is not owned by a bank, a card issuer or a comparison company, and it does not take payment to feature or rank any product.</p>
+<p>{NAME} is a small independent site run by a cardholder who has paid the annual fees of travel cards and wanted clearer sums than the marketing gives. It is not owned by a bank, a card issuer, a store, a cash back site or a comparison company, and it does not take payment to feature or rank any product.</p>
 <h2>How pages are made</h2>
 <p>Pages are researched and drafted with the help of AI tools, then checked against the sources listed at the bottom of each page. Every number should trace to a named source. <a href="{BASE}how-we-check-facts/">How we check facts</a> explains the rules.</p>
 <h2>How it earns</h2>
-<p>Some pages end with an ordinary refer-a-friend link. <a href="{BASE}disclosure/">How we earn</a> lists every one and what we get.</p>
+<p>Many pages have an ordinary refer-a-friend link. When somebody joins Rakuten or another cash back site, or gets a card, through one of them, that company pays the person who runs this site a bonus. Every such link is labeled, and some pages have none on purpose. <a href="{BASE}disclosure/">How we earn</a> lists them all and what we get.</p>
 {press_note_html()}
 <h2>Get in touch</h2>
 <p>Found a mistake or an out-of-date number? Write to <a href="mailto:{EMAIL}">{EMAIL}</a>. Corrections are the most useful mail we get.</p>""")
     simple_page("how-we-check-facts/", "How we check facts",
                 "The rules Worth the Fee follows for sources, dates, corrections and what we will not claim.", f"""
-<p class="lede">Card terms change several times a year. These are the rules every page follows.</p>
+<p class="lede">Cash back rates change every day, and card terms several times a year. These are the rules every page follows.</p>
 <h2>Sources</h2>
-<ul><li>The provider's own page comes first: the card issuer, the program's terms, or its help center.</li>
+<ul><li>The provider's own page comes first: the cash back site, the store, the card issuer, the program's terms, or its help center.</li>
 <li>When the provider's page does not state something, we use established travel and finance publications and name them.</li>
 <li>If two sources disagree, the page says so and does not pick one silently.</li>
 <li>If we could not confirm something, the page says "not confirmed" or leaves it out.</li></ul>
 <h2>Dates</h2>
 <p>Every page shows the date its facts were last checked. A page that has not been checked recently may be out of date, so always confirm on the provider's site before you apply or sign up.</p>
+<h2>Daily readings</h2>
+<ul><li>Rakuten's and BeFrugal's rates are read every morning, signed out. The page gives the day of the reading.</li>
+<li>A missing morning is not filled in: the page keeps the last reading and its day.</li>
+<li>"Up to" stays "up to": the full rate may hold for some items only.</li>
+<li>No order is placed to test a rate. What is paid in the end is the cash back site's decision.</li></ul>
 <h2>What we will not do</h2>
 <ul><li>Promise a welcome offer amount. Issuers set offers per applicant and change them often.</li>
 <li>Tell you to apply. We lay out the sums and say who a product does not suit.</li>
@@ -5430,7 +5457,8 @@ b.addEventListener('click',function(){{try{{localStorage.setItem('wtf_noga','1')
     simple_page("contact/", "Contact",
                 "How to reach Worth the Fee about a correction or a question.", f"""
 <p class="lede">Write to <a href="mailto:{EMAIL}">{EMAIL}</a>.</p>
-<p>We read everything, and corrections come first. If a fee, credit or rule on a page is out of date, tell us which page and where you saw the new number.</p>
+<p>We read everything, and corrections come first. If a rate, fee or rule on a page is out of date, tell us which page and where you saw the new one.</p>
+<p>Writing an article? The readings are free to quote: <a href="{BASE}about/">what is read, and the one-line credit</a>.</p>
 <p>We cannot give personal financial advice or tell you whether you will be approved for a card.</p>""")
 
     # redirects

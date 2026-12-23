@@ -335,8 +335,8 @@ def write_fact_sheet(write, layout, name, site, base, domain, email, cc_by, cred
     plist = ", ".join(programs[:-1]) + " and " + programs[-1] if len(programs) > 1 else "".join(programs)
     P = []          # (heading, [paragraphs in plain text with [text](url) links])
     P.append(("What it is", [
-        f"{name} ({site}) is an independent website that answers narrow questions about travel credit cards and cash back "
-        f"programs. Each page answers one question in its first two sentences, lists its sources and shows the date its facts were last checked."]))
+        f"{name} ({site}) is an independent website about cash back sites and rewards cards: rates, sign-up bonuses, fees and terms. "
+        f"Each page answers one question in its first two sentences, lists its sources and shows the date its facts were last checked."]))
     read = []
     if rk:
         read.append(f"Once a day, at {READ_AT}, a script opens each store's public page on rakuten.com and records the headline "
@@ -360,7 +360,7 @@ def write_fact_sheet(write, layout, name, site, base, domain, email, cc_by, cred
     P.append(("Data and license", [
         f"The readings are free to quote, chart or republish under [CC BY 4.0]({cc_by}). The files hold figures and page addresses only."]))
     P.append(("Referral links", [
-        f"Some pages end with a refer-a-friend link, the ordinary kind a company gives its own customers to share. The site has "
+        f"Many pages have a refer-a-friend link, the ordinary kind a company gives its own customers to share. The site has "
         f"such links for {plist}. Each one is labeled where it appears, opens through an address under {site}go/, and is listed "
         f"with what the site receives on [How we earn]({site}disclosure/). The site earns points or cash from that company when a reader signs up "
         f"through a link; the reader pays nothing extra. No company pays to be written about, ranked or featured."]))
