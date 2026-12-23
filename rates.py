@@ -13,6 +13,7 @@ import urllib.request
 from pathlib import Path
 
 import claims
+import giftcards
 import terms_seen
 import tiers
 
@@ -261,6 +262,7 @@ def fetch(store):
     _keep_terms(name, head)
     claims.see(name, head)   # how long the store lets a member report missing cash back, from the same page (owner 2026-12-22)
     tiers.see("rakuten", name, head)   # which kinds of item earn the "up to" rate, from the page just opened (owner 2026-12-22)
+    giftcards.see(name, head)   # whether an order paid with a gift card earns, from the same page (owner 2026-12-23)
     terms_seen.see(name, head)   # whether the store's terms are the text they were, from the same page (owner 2026-12-23)
     # 2026-12-18: Rakuten's store-page title became the generic "Rakuten: Shop. Get Cash Back. Repeat.";
     # the store's headline rate is now in the page data, once per page, as the store's own tile.
@@ -352,6 +354,7 @@ def read(argv):
     tiers.save(today)
     claims.save(today)
     terms_seen.save(today)
+    giftcards.save(today)
     # The clock time of each day's reading (Pacific), so pages can say when the rates were read, not only the day.
     times = json.loads(TIMES.read_text()) if TIMES.exists() else {}
     now = datetime.datetime.now()

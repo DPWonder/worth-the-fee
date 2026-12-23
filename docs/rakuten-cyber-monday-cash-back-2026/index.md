@@ -79,7 +79,7 @@ These dates are worked out from Rakuten's typical range. Rakuten's terms give 90
 ## Who should skip it
 
 - The item costs less at a store Rakuten does not cover. A lower price now is worth more than a rebate paid in February or May.
-- You are waiting for a higher rate. No later rate has been published, five tracked stores paid less on Cyber Monday than on Black Friday, and the item may sell out first.
+- You are waiting for Cyber Monday's rates to come back. Most were gone the next morning. What other sites report for December 26: [Rakuten after Christmas](/rakuten-christmas-cash-back-2026/).
 - You have a coupon code from another site worth more than the cash back. Codes not listed on Rakuten can void it.
 - You would add to the order because the rate looks high. Fifteen percent back still leaves 85% spent.
 

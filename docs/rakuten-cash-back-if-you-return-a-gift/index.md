@@ -20,7 +20,7 @@ This page is information, not financial advice. The Rakuten button on this page 
 
 Rakuten says the loss depends on the store's policy. In the account, such an order can show as "Ineligible."
 
-Rakuten's pages do not mention gift receipts. The cash back belongs to the member who placed the order, so a return matters when the store reports it against that order. Whether a store links a gift-receipt return to the original order is not confirmed.
+Rakuten's pages do not mention gift receipts. The cash back belongs to the member who placed the order, so a return matters when the store reports it against that order. Whether a store links a gift-receipt return to the original order is not confirmed. Refunded on a gift card? At 106 stores, what you then pay with it earns no Rakuten cash back: [paying with a gift card](/does-rakuten-cash-back-work-with-apple-pay-or-paypal/).
 
 ## Confirmed, and then you returned it
 
@@ -55,6 +55,25 @@ If the whole order is returned, the cash back in the third column is gone. The l
 | Target | 1% | $1 | $51 |
 
 The sums count items that earn the full rate, before tax and shipping. If only a part goes back, the terms pay on what you kept (section 7.1), but the help page says a partial return "may void Cash Back." At Nike and HP it does, for the whole order (their terms on Rakuten, read December 22, 2026). Every store is on [Rakuten rates today](/rakuten-cash-back-rates-today-by-store/).
+
+## It is cheaper now: return it and buy it again?
+
+The first order's cash back goes with the return. A new order that starts at Rakuten earns that day's rate on the lower price. So set the two sums against each other:
+
+| Bought at Under Armour on December 14, 2026 for $100, now $70 | |
+|---|---|
+| The lower price saves | $30.00 |
+| Cash back lost with the return, at 10% that morning | $10.00 |
+| Cash back on the new order, at 2% on December 23, 2026 | $1.40 |
+| Better off by | $21.40 |
+
+At those two rates it pays once the new price is under $91.84. Return shipping, if the store charges it, comes off that. Look first at the store's last day for returns. Then order the new one, and send the old one back after that.
+
+- **The order held other things?** Their cash back can go too. At Nike and HP one item sent back voids the cash back on the whole order.
+- **At Macy's** the terms leave out "reorders" without saying what that means, so do not count on cash back for the second order.
+- **Asking the store for the difference** leaves the order standing, but not always the cash back: Saatva, Temu and Dell pay nothing on a price-adjusted order, Dell and 1-800 Contacts nothing on a price-matched one, and Macy's and Bloomingdale's list "adjustments" without saying what they mean (their terms on Rakuten).
+- **Once, not as a habit:** the terms count a pattern of returns as abuse.
+- **Not with the order that is to bring you the $50 bonus.** The section after the next one says why.
 
 ## Why an exchange can cost more than a return
 

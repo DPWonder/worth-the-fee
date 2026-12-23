@@ -44,7 +44,7 @@ Read 2026-12-02.
 
 ## Does a first order at 1-800-PetMeds count toward Rakuten's $50 bonus?
 
-**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed 6% at 1-800-PetMeds on December 23, 2026: a $100 order earns $6.00 in cash back and more than covers the $50 to spend. Rakuten's terms for 1-800-PetMeds, read December 2, 2026: prescription items earn nothing, and autoship orders earn on the first order only. What earns nothing does not count toward the bonus. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
+**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed 6% at 1-800-PetMeds on December 23, 2026: a $100 order earns $6.00 in cash back and more than covers the $50 to spend. Rakuten's terms for 1-800-PetMeds, read December 2, 2026: prescription items earn nothing, and autoship orders earn on the first order only. What earns nothing does not count toward the bonus. The same goes for what you pay with a gift card, so use a card of your own for this order. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
 
 ## Quick answers
 

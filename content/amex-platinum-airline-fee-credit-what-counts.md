@@ -1,7 +1,7 @@
 ---
 title: What does the Amex Platinum $200 airline fee credit actually cover?
 slug: amex-platinum-airline-fee-credit-what-counts
-description: Extra fees such as checked bags and seat selection on one airline you pick in advance, up to $200 a year. It does not cover tickets or upgrades.
+description: "Extra fees such as checked bags and seat selection on one airline you pick in advance, up to $200 a year{{until:2026-12-31| (2026's ends December 31)|}}. Not tickets or upgrades."
 topic: amex
 cta: amex
 checked: 2026-12-08

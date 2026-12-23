@@ -1,7 +1,7 @@
 ---
 title: Does the Amex Platinum Lululemon credit work online? Yes: $75 a quarter
 slug: amex-platinum-lululemon-credit-how-it-works
-description: Yes. The Amex Platinum lululemon credit works on lululemon.com and in US stores, up to $75 a quarter ($300 a year) after enrolling. Outlets do not count.
+description: "Yes: lululemon.com and US stores, up to $75 a quarter{{until:2026-12-31| (this one ends December 31)|}}, $300 a year, on an enrolled Amex Platinum. Outlets do not count."
 topic: amex
 cta: amex
 checked: 2026-11-30

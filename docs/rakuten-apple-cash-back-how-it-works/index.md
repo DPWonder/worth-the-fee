@@ -138,7 +138,7 @@ Rakuten cash back comes on top of whatever the card earns; see [stacking with ca
 
 ## Does a first order at Apple count toward Rakuten's $50 bonus?
 
-**Not with a new iPhone, iPad, Mac, Apple Watch or AirPods: they earn nothing.** What earns nothing does not count toward the $50. Accessories, Apple Refurbished products, AppleCare+ paid up front and Beats earn the rate, and one order with $50 or more of them is enough (Rakuten's terms for Apple, read December 2, 2026). Rakuten showed 2% at Apple on December 23, 2026. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
+**Not with a new iPhone, iPad, Mac, Apple Watch or AirPods: they earn nothing.** What earns nothing does not count toward the $50. Accessories, Apple Refurbished products, AppleCare+ paid up front and Beats earn the rate, and one order with $50 or more of them is enough (Rakuten's terms for Apple, read December 2, 2026). The same goes for what you pay with a gift card, so use a card of your own for this order. Rakuten showed 2% at Apple on December 23, 2026. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
 
 ## Quick answers
 

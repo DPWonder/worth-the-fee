@@ -100,7 +100,7 @@ The rate fell to its usual 2% for one morning, November 26, then climbed to 15% 
 
 How Chewy compared with Petco and PetSmart over the same week is on [Chewy, Petco or PetSmart on Rakuten](/rakuten-pet-store-rates-chewy-petco-petsmart-this-week/).
 
-For every store's rate this morning, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/); the stores paying the most are on [Rakuten stores at their highest rate today](/rakuten-stores-at-highest-rate-today/), and what moved overnight on [Rakuten rate changes today](/rakuten-cash-back-rate-changes-today/). Which raised rates outlasted the holiday weekend is tracked on [Rakuten rates after Cyber Monday](/rakuten-rates-after-cyber-monday-2026/), and today's featured store on [Rakuten's Big Deal Reveal today](/rakuten-big-deal-reveal-today/). For scale, the middle rate across all stores on December 3 was 2%; see [what a typical Rakuten rate is](/average-rakuten-cash-back-rate-today/). How this store's rules compare with 74 others is counted in [what does not earn Rakuten cash back](/what-does-not-earn-rakuten-cash-back/).
+For every store's rate this morning, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/); the stores paying the most are on [Rakuten stores at their highest rate today](/rakuten-stores-at-highest-rate-today/), and what moved overnight on [Rakuten rate changes today](/rakuten-cash-back-rate-changes-today/). What is raised today: [is Rakuten having a sale today](/is-rakuten-having-a-sale-today/). For scale, the middle rate across all stores on December 3 was 2%; see [what a typical Rakuten rate is](/average-rakuten-cash-back-rate-today/). How this store's rules compare with 74 others is counted in [what does not earn Rakuten cash back](/what-does-not-earn-rakuten-cash-back/).
 
 ## Who should skip it
 
@@ -112,7 +112,7 @@ For every store's rate this morning, see [Rakuten rates today, by store](/rakute
 
 ## Does a first order at Chewy count toward Rakuten's $50 bonus?
 
-**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed 2% at Chewy on December 23, 2026: a $100 order earns $2.00 in cash back and more than covers the $50 to spend. Rakuten's terms for Chewy, read December 23, 2026: pet prescriptions, flea and tick products and Autoship orders after the first earn nothing. What earns nothing does not count toward the bonus. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
+**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed 2% at Chewy on December 23, 2026: a $100 order earns $2.00 in cash back and more than covers the $50 to spend. Rakuten's terms for Chewy, read December 23, 2026: pet prescriptions, flea and tick products and Autoship orders after the first earn nothing. What earns nothing does not count toward the bonus. The same goes for what you pay with a gift card, so use a card of your own for this order. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
 
 ## Quick answers
 

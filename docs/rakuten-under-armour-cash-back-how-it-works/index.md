@@ -25,7 +25,7 @@ This page is information, not financial advice. Rates change daily, so check the
 | Exclusions | Same list as on November 25 (below) |
 | Posting time | Added to the Rakuten account within one week |
 
-The page does not say when 20% ends. At 20%, a $65.00 pair of UA Motion Women's Joggers, a price shown on Rakuten's page that morning, would earn $13.00; at the 2% base it would earn $1.30. Taxes and shipping do not count. For every store's reading this morning, see [Rakuten's Big Deal Reveal today](/rakuten-big-deal-reveal-today/) and [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
+The page does not say when 20% ends. At 20%, a $65.00 pair of UA Motion Women's Joggers, a price shown on Rakuten's page that morning, would earn $13.00; at the 2% base it would earn $1.30. Taxes and shipping do not count. For every store's reading this morning, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/). What is raised today: [is Rakuten having a sale today](/is-rakuten-having-a-sale-today/).
 
 ### Daily readings
 
@@ -106,7 +106,7 @@ The same December 3 reading on BeFrugal (16%) and Capital One Shopping (25% in r
 
 ## Does a first order at Under Armour count toward Rakuten's $50 bonus?
 
-**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed 2% at Under Armour on December 23, 2026: a $100 order earns $2.00 in cash back and more than covers the $50 to spend. Rakuten's terms for Under Armour, read December 23, 2026: only orders shipped to the United States earn, and a coupon code not listed on Rakuten earns nothing. What earns nothing does not count toward the bonus. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
+**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed 2% at Under Armour on December 23, 2026: a $100 order earns $2.00 in cash back and more than covers the $50 to spend. Rakuten's terms for Under Armour, read December 23, 2026: only orders shipped to the United States earn, and a coupon code not listed on Rakuten earns nothing. What earns nothing does not count toward the bonus. Its terms do not say what happens to an order paid with a gift card, so use a card of your own for this one. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
 
 ## Quick answers
 

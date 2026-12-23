@@ -1,7 +1,7 @@
 ---
 title: How does the Amex Platinum Resy credit work, and can you use it without living in a big city?
 slug: amex-platinum-resy-credit-how-it-works
-description: You enroll once, pay at an eligible US Resy restaurant, and get up to $100 back each quarter. No booking is needed, but small towns may have none.
+description: "Enroll once, pay at an eligible US Resy restaurant, get up to $100 back each quarter{{until:2026-12-31| (this one ends December 31)|}}. No booking needed; small towns may have none."
 topic: amex
 cta: amex
 checked: 2026-11-20

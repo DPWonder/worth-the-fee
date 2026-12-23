@@ -78,7 +78,7 @@ The Adidas page says cash back is added to a Rakuten account the next day. It th
 - You buy collaborations. The named ones are excluded.
 - You buy through the Confirmed app.
 - You have a student or hero discount code worth more than the cash back. On a $100 order, 15% off is $15 and 6% back is $6.
-- You pay with or buy Adidas gift cards.
+- You are buying an Adidas gift card. It earns nothing; what happens to an order paid with one, the terms do not say.
 - You buy 10 or more of one item, or buy to resell.
 
 ## Quick answers

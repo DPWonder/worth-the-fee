@@ -84,7 +84,7 @@ Online purchases typically take 3 to 14 weeks to be confirmed, then are paid on 
 
 ## Does a first order at eBay count toward Rakuten's $50 bonus?
 
-**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed 1% at eBay on December 23, 2026: a $100 order earns $1.00 in cash back and more than covers the $50 to spend. At eBay, only select departments earn; electronics, phones, computers, video games, gift cards and purchases made by sending the seller an offer earn nothing. What earns nothing does not count toward the bonus. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
+**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed 1% at eBay on December 23, 2026: a $100 order earns $1.00 in cash back and more than covers the $50 to spend. At eBay, only select departments earn; electronics, phones, computers, video games, gift cards and purchases made by sending the seller an offer earn nothing. What earns nothing does not count toward the bonus. Its terms do not say what happens to an order paid with a gift card, so use a card of your own for this one. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
 
 ## Quick answers
 

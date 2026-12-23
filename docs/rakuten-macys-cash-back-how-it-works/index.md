@@ -19,7 +19,7 @@ This page is information, not financial advice. Rates change daily, so check the
 
 This site reads Rakuten's Macy's page every morning. Over the sale week the rate for most categories read 10% on November 24 and 25, 12% on November 26, 15% on Black Friday, 12% on the two days after, 15% again on Cyber Monday, and 10% on December 1. The 15% rate was shown on two mornings only, the two named sale days. It was 13% on November 21, before the daily readings began.
 
-On December 1 the page still marked 10% as raised: "was 2%" is Rakuten's own label for the store's usual rate. No banner tied the rate to an event that morning, and how long 10% lasts is not confirmed.
+On December 1 the page still marked 10% as raised: "was 2%" is Rakuten's own label for the store's usual rate. No banner tied the rate to an event that morning, and by the next morning it had gone down to 6%. On December 23, 2026 it read 7%.
 
 What the same order earns at each rate:
 
@@ -67,7 +67,7 @@ Leased brand items are not listed by name on the page. Which other brands fall u
 
 ## In stores
 
-On December 1, 2026 the page showed an in-store offer next to the online rate: $10 cash back on a purchase of at least $100, valid through December 13, 2026. The in-store terms on the page:
+On December 1, 2026 the page showed an in-store offer next to the online rate: $10 cash back on a purchase of at least $100, valid through December 13, 2026, later moved to December 16. It is over. The in-store terms on the page:
 
 - US stores only, not Macy's Backstage, and not for online purchases
 - Cannot be combined with other offers
@@ -76,7 +76,7 @@ On December 1, 2026 the page showed an in-store offer next to the online rate: $
 - Once added, the offer covers qualifying purchases for one hour, then has to be added again
 - An added offer that is not used expires after 45 days, or when the offer ends if that is sooner
 
-The offer is a flat $10, not a percentage, so a $100 purchase and a $400 purchase earn the same. Whether the online exclusions, such as brands and gift cards, also apply in a store is not confirmed. See [how in-store cash back works](/rakuten-in-store-cash-back-how-it-works/).
+The offer was a flat $10, not a percentage, so a $100 purchase and a $400 purchase earned the same. Whether the online exclusions, such as brands and gift cards, also applied in a store is not confirmed. See [how in-store cash back works](/rakuten-in-store-cash-back-how-it-works/).
 
 ## Other department stores
 
@@ -92,11 +92,11 @@ The listing says cash back is added to the Rakuten account the same day. Online 
 - You are buying furniture, a mattress or electronics and expect the headline rate. Those earn 1.5%.
 - You pay mostly with Star Dollars. That part earns nothing.
 - You have a code that is not on Rakuten and it is worth more than the cash back rate that day.
-- You are spending under $100 at a store register. The in-store offer has a $100 minimum.
+- You are buying at a store register. The $10 in-store offer ran through December 16.
 
 ## Does a first order at Macy's count toward Rakuten's $50 bonus?
 
-**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed 7% at Macy's on December 23, 2026: a $100 order earns $7.00 in cash back and more than covers the $50 to spend. Rakuten's terms for Macy's, read December 23, 2026: mattresses, furniture, electronics and marketplace items earn 1.5%, and several brands earn nothing. The part of an order paid with Macy's Star Dollars earns nothing. What earns nothing does not count toward the bonus. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
+**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed 7% at Macy's on December 23, 2026: a $100 order earns $7.00 in cash back and more than covers the $50 to spend. Rakuten's terms for Macy's, read December 23, 2026: mattresses, furniture, electronics and marketplace items earn 1.5%, and several brands earn nothing. The part of an order paid with Macy's Star Dollars earns nothing. What earns nothing does not count toward the bonus. Its terms do not say what happens to an order paid with a gift card, so use a card of your own for this one. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
 
 ## Quick answers
 

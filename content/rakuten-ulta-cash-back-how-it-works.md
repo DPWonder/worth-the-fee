@@ -21,7 +21,7 @@ This site reads Rakuten's Ulta page every morning. The readings were 2% on Novem
 | $100 | $2.00 | $12.00 | $15.00 | $10.00 |
 | $200 | $4.00 | $24.00 | $30.00 | $20.00 |
 
-A $100 order placed on December 1 earns $5 less than the same order on Cyber Monday and $8 more than on November 24. For someone deciding whether to wait: the page gave no end date for the 10%, and the "was 2%" label says where the rate goes when the raise ends. When that happens is not confirmed.
+A $100 order placed on December 1 earns $5 less than the same order on Cyber Monday and $8 more than on November 24. The raise ended overnight: on December 2 the rate was 2% again, as the "was 2%" label had said. On {{rates_read}} it read {{rate:Ulta}}.
 
 Other beauty stores in the same morning's readings, from this site's tracker:
 

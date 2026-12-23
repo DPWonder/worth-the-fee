@@ -19,8 +19,8 @@ This page is information, not financial advice. Rates change daily, so the rate 
 | Date | Monday, December 14, 2026, as listed by the calendar site National Today (read again December 22). **Not confirmed** by the event's own site, which could not be read |
 | Same day as | Green Monday, which Rakuten's blog dates to December 14 |
 | Rakuten Free Shipping Day event | Not announced; rakuten.com/free-shipping-day redirects |
-| Rakuten Green Monday event | Not announced; its page reads "Green Monday is coming soon!" |
-| Rakuten event running now | Triple Cash Back on Rakuten's promotions page |
+| Rakuten Green Monday event | On December 6 its page read "Green Monday is coming soon!"; on December 14, 198 of the 502 stores read showed 10% or more |
+| Rakuten event on December 6 | Triple Cash Back on Rakuten's promotions page |
 | What the day promises | Free shipping with delivery by Christmas Eve, at stores that take part |
 | USPS send-by dates for Christmas (lower 48) | December 17 Ground Advantage, December 18 Priority Mail, December 19 Priority Mail Express |
 
@@ -72,7 +72,7 @@ Rakuten's Green Monday blog post (dated December 4) groups last-minute gifts wit
 | Target | 1% | 1% | 1% | 1% | 1% | 1% | 1% | 1% |
 | Chewy | 12% | 15% | 10% | 4% | 4% | 4% | 6% | 6% |
 
-Two things show in the table. Most of these stores went back to their usual rate on December 2, the day after the Cyber Monday wave ended. And a store can jump for one day only: LEGO was up to 20% on December 4, its Big Deal Reveal day, and back to 2.5% the next morning. A Free Shipping Day or Green Monday rise, if one comes, would show the same way in these readings.
+Two things show in the table. Most of these stores went back to their usual rate on December 2, the day after the Cyber Monday wave ended. And a store can jump for one day only: LEGO was up to 20% on December 4, its Big Deal Reveal day, and back to 2.5% the next morning. Green Monday's rise was as short: 198 of 502 stores showed 10% or more on December 14, and 32 the next morning.
 
 ## What does not earn at those stores
 
@@ -95,7 +95,6 @@ That depends on the store's own order-by date, which each store sets and which t
 ## Who should skip it
 
 - Your gift is at a store showing no cash back today, or it is in an excluded category, such as most gift cards or Apple products at Best Buy.
-- You would hold an order for a possible raised rate on December 14 past the store's order-by date.
 - You use a coupon code found outside Rakuten at a store whose terms void the cash back for it.
 
 ## New to Rakuten?
@@ -108,7 +107,7 @@ A new member who joins through a referral link and spends the amount the offer s
 Monday, December 14, 2026, as listed by holiday calendar sites; the organizer's own site could not be read on December 6, so the date is not confirmed by it.
 
 **Does Rakuten give extra cash back on Free Shipping Day?**
-Not announced as of December 6, 2026. Rakuten has no Free Shipping Day page; its Green Monday page for the same day says "coming soon".
+Not under that name. On December 14, 2026, the day it shared with Green Monday, 198 of the 502 stores read showed 10% or more, against 31 the day before.
 
 **Is Free Shipping Day the same day as Green Monday in 2026?**
 Yes, by the calendar listings: both fall on Monday, December 14, 2026.

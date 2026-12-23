@@ -1,7 +1,7 @@
 ---
 title: Amex Platinum hotel credit: $600 a year and how to use it
 slug: amex-platinum-hotel-credit-how-it-works
-description: The Amex Platinum hotel credit is up to $300 each half-year, $600 a year. How to use it: prepay a Fine Hotels + Resorts or Hotel Collection stay.
+description: "The Amex Platinum hotel credit is up to $300 each half-year{{until:2026-12-31| (this one ends December 31)|}}. How to use it: prepay a Fine Hotels + Resorts or Hotel Collection stay."
 topic: amex
 cta: amex
 checked: 2026-11-30

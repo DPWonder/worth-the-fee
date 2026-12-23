@@ -25,7 +25,7 @@ This page is information, not financial advice. Rates on Rakuten change daily, s
 | Posting time | Added to the Rakuten account "today" |
 | Free shipping | Orders of $35 or more, per the page (not Alaska or Hawaii) |
 
-Rakuten's blog post for Part 2 of the event, published December 1, names LEGO for December 4 and gives 20% as its rate. The post lists Neiman Marcus (December 2), Under Armour (December 3), LEGO (December 4), Columbia (December 5) and iHerb (December 6). More on the whole week is on [the Big Deal Reveal Part 2 page](/rakuten-holiday-big-deal-reveal-part-2-2026/), and the live version for whichever store has the day is [Rakuten Big Deal Reveal today](/rakuten-big-deal-reveal-today/).
+Rakuten's blog post for Part 2 of the event, published December 1, names LEGO for December 4 and gives 20% as its rate. The post lists Neiman Marcus (December 2), Under Armour (December 3), LEGO (December 4), Columbia (December 5) and iHerb (December 6). More on the whole week is on [the Big Deal Reveal Part 2 page](/rakuten-holiday-big-deal-reveal-part-2-2026/). What is raised today: [is Rakuten having a sale today](/is-rakuten-having-a-sale-today/).
 
 ## How LEGO's rate moved over the last week
 

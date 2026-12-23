@@ -30,6 +30,7 @@ This page is information, not financial advice. The button on this page is this 
 | A store listed at no cash back that day | No | The purchase must earn cash back |
 | An item or category the store excludes | No | Help page on missing cash back |
 | Most gift cards | No | Help page: most are excluded, select ones earn |
+| What you pay for with a gift card, at 106 stores | No | The stores' own terms on Rakuten: [which stores](/does-rakuten-cash-back-work-with-apple-pay-or-paypal/) |
 | A gift card from a seller whose Rakuten page pays cash back on gift cards, such as Giftcards.com (3% on December 23, 2026) | It earns cash back, which is the terms' only test; Rakuten's pages do not confirm a bonus paid on a gift card order | Referral program terms, which do not mention gift cards; Rakuten's Giftcards.com page |
 | An order placed by phone, chat or customer service | No | Help page on missing cash back |
 | An order later canceled, returned or exchanged | No | Offer terms on the refer-a-friend page |

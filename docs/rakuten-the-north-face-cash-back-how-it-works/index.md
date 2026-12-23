@@ -83,7 +83,7 @@ The posting line says cash back is added "tomorrow". Payment follows every three
 
 ## Does a first order at The North Face count toward Rakuten's $50 bonus?
 
-**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed 2% at The North Face on December 23, 2026: a $100 order earns $2.00 in cash back and more than covers the $50 to spend. At The North Face, "Icon & Core" products such as the Nuptse, Denali and Basecamp Duffel earn nothing, and neither does an order with a coupon code. What earns nothing does not count toward the bonus. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
+**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed 2% at The North Face on December 23, 2026: a $100 order earns $2.00 in cash back and more than covers the $50 to spend. At The North Face, "Icon & Core" products such as the Nuptse, Denali and Basecamp Duffel, gift cards and orders over $2,000 earn nothing, and neither does an order with a coupon code. What earns nothing does not count toward the bonus. Its terms do not say what happens to an order paid with a gift card, so use a card of your own for this one. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
 
 ## Quick answers
 

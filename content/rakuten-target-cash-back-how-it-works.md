@@ -24,7 +24,7 @@ On December 1 the page listed the same 1% for each group it names: Apparel & Acc
 | November 30 (Cyber Monday) | 1% | $2.00 |
 | December 1 | 1% | $2.00 |
 
-For someone deciding whether to wait: across this holiday week, the day of the order made no difference to the Rakuten side. The store's own sale price is the part that moves. Rakuten's terms say rates can vary by member, product category and where the offer is shown, and a later change is not confirmed either way.
+For someone deciding whether to wait: across Thanksgiving week, the day of the order made no difference to the Rakuten side. The store's own sale price is the part that moves. Rakuten's terms say rates can vary by member, product category and where the offer is shown. On {{rates_read}} the page read {{rate:Target}}.
 
 One thing did change. On November 30 the page still listed a 7.5% offer on select Procter & Gamble products. On December 1 the Procter & Gamble products shown, including diapers and floor-cleaning kits, were listed at 1%. A $30 floor-cleaning kit earns $0.30 at 1%, against $2.25 at 7.5%.
 

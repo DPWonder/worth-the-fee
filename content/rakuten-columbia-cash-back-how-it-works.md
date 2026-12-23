@@ -19,7 +19,7 @@ This page is information, not financial advice. Rates change daily, so check the
 | December 2 to 4, 2026 (daily reading) | 2% | none |
 | November 25, 2026 | 2% | none |
 
-On December 5, 2026 every offer on the page (holiday deals, new arrivals, the sportswear sale and single products) carried "22% Cash Back was 2%". Rakuten's blog post for the Holiday Big Deal Reveal, Part 2 lists Columbia at 22% for December 5 and gives the calendar date only. Whether the 22% runs past December 5 is not confirmed; check the store page before you buy. See [the Big Deal Reveal store today](/rakuten-big-deal-reveal-today/).
+On December 5, 2026 every offer on the page (holiday deals, new arrivals, the sportswear sale and single products) carried "22% Cash Back was 2%". Rakuten's blog post for the Holiday Big Deal Reveal, Part 2 lists Columbia at 22% for December 5 and gives the calendar date only. It was back at 2% the next morning.
 
 On November 25, 2026, the page showed 2% with no "was" label and no rate by category. A "was" label appears when a rate has been raised above the store's usual rate, so 2% is the plain rate. Every Black Friday offer on the page carried the same 2% that day, and nothing on the page then promised a higher rate for Black Friday (November 27, 2026) or Cyber Monday (November 30, 2026). The readings since are in the table of daily readings on this page. Rakuten lists the store as "Columbia Sportswear".
 

@@ -23,7 +23,7 @@ This page is information, not financial advice. Rates change daily, so check the
 | Exclusions | Same list as on November 25 (below) |
 | Posting time | Added to the Rakuten account within one week |
 
-The page does not say when 20% ends. At 20%, a $65.00 pair of UA Motion Women's Joggers, a price shown on Rakuten's page that morning, would earn $13.00; at the 2% base it would earn $1.30. Taxes and shipping do not count. For every store's reading this morning, see [Rakuten's Big Deal Reveal today](/rakuten-big-deal-reveal-today/) and [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
+The page does not say when 20% ends. At 20%, a $65.00 pair of UA Motion Women's Joggers, a price shown on Rakuten's page that morning, would earn $13.00; at the 2% base it would earn $1.30. Taxes and shipping do not count. For every store's reading this morning, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/). What is raised today: [is Rakuten having a sale today](/is-rakuten-having-a-sale-today/).
 
 ### Daily readings
 

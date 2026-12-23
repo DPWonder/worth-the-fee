@@ -120,7 +120,7 @@ Joining costs nothing; the one fee in the terms is covered in [is Rakuten free](
 
 ## Does a first order at Finish Line count toward Rakuten's $50 bonus?
 
-**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed 8% at Finish Line on December 23, 2026: a $100 order earns $8.00 in cash back and more than covers the $50 to spend. Rakuten's terms for Finish Line, read December 23, 2026: Jordans, Dunks, white Air Force 1s, select launches and app orders earn nothing. Status Exclusive Access purchases, gift cards and the part paid with Status points earn nothing. What earns nothing does not count toward the bonus. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
+**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed 8% at Finish Line on December 23, 2026: a $100 order earns $8.00 in cash back and more than covers the $50 to spend. Rakuten's terms for Finish Line, read December 23, 2026: Jordans, Dunks, white Air Force 1s, select launches and app orders earn nothing. What earns nothing does not count toward the bonus. The same goes for what you pay with a gift card, so use a card of your own for this order. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
 
 ## Quick answers
 

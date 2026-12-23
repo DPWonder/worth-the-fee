@@ -91,12 +91,12 @@ The Adidas page says cash back is added to a Rakuten account the next day. It th
 - You buy collaborations. The named ones are excluded.
 - You buy through the Confirmed app.
 - You have a student or hero discount code worth more than the cash back. On a $100 order, 15% off is $15 and 6% back is $6.
-- You pay with or buy Adidas gift cards.
+- You are buying an Adidas gift card. It earns nothing; what happens to an order paid with one, the terms do not say.
 - You buy 10 or more of one item, or buy to resell.
 
 ## Does a first order at Adidas count toward Rakuten's $50 bonus?
 
-**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed up to 4% at Adidas on December 23, 2026: a $100 order earns at most $4.00 in cash back. Rakuten's terms for Adidas, read December 23, 2026: named collaborations such as Y-3 and Bad Bunny, gift cards and Confirmed app purchases earn nothing. What earns nothing does not count toward the bonus. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
+**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed up to 4% at Adidas on December 23, 2026: a $100 order earns at most $4.00 in cash back. Rakuten's terms for Adidas, read December 23, 2026: named collaborations such as Y-3 and Bad Bunny, gift cards and Confirmed app purchases earn nothing. What earns nothing does not count toward the bonus. Its terms do not say what happens to an order paid with a gift card, so use a card of your own for this one. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
 
 ## Quick answers
 

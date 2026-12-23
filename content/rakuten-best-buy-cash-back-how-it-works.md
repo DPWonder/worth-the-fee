@@ -9,7 +9,7 @@ checked: 2026-12-23
 
 **Yes, Rakuten pays cash back at Best Buy, and on December 23, 2026 its headline was up to 10%, the highest of the 30 mornings this site has read it** (6% on December 8, 7.5% from December 9 to December 15, 9% from December 16 to 22). On Rakuten's list read December 23, most categories earned 1%; Apple products, consoles, gift cards, services and warranties earn nothing.
 
-This page is information, not financial advice. Rates change daily, so check the store page on Rakuten on the day you buy. For this morning's headline rate here and at other stores, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/). Rakuten against BeFrugal and Capital One Shopping at Best Buy, read every morning since December 3: [which cash back site pays the most at Best Buy](/which-cash-back-site-pays-the-most-at-best-buy/). Christmas cut-offs at Best Buy and other stores: [order-by dates by store](/christmas-order-by-dates-2026-by-store/).
+This page is information, not financial advice. Rates change daily, so check the store page on Rakuten on the day you buy. For this morning's headline rate here and at other stores, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/). Rakuten against BeFrugal and Capital One Shopping at Best Buy, read every morning since December 3: [which cash back site pays the most at Best Buy](/which-cash-back-site-pays-the-most-at-best-buy/). {{until:2026-12-24|Christmas cut-offs at Best Buy and other stores: [order-by dates by store](/christmas-order-by-dates-2026-by-store/).|Paying with a Best Buy gift card? Rakuten's help page says that part earns nothing: [gift cards, store by store](/does-rakuten-cash-back-work-with-apple-pay-or-paypal/).}}
 
 ## What is excluded
 

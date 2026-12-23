@@ -23,7 +23,7 @@ Rakuten's blog post for the event, read December 1, 2026, names one store a day 
 | Columbia | December 5 | 22% | 2% | 6% | 5.5% |
 | iHerb | December 6 | 20% | 2% | Up to 15% | |
 
-For today's store only, with the exclusions read from Rakuten's page, see [Rakuten's Big Deal Reveal today](/rakuten-big-deal-reveal-today/), which is rebuilt each morning. The event as a whole is covered in [Rakuten's Holiday Big Deal Reveal, Part 2](/rakuten-holiday-big-deal-reveal-part-2-2026/).
+What is raised today: [is Rakuten having a sale today](/is-rakuten-having-a-sale-today/). The event as a whole is covered in [Rakuten's Holiday Big Deal Reveal, Part 2](/rakuten-holiday-big-deal-reveal-part-2-2026/).
 
 ## What the readings show so far
 

@@ -8,7 +8,7 @@ Green Monday 2026 was Monday, December 14, and on that morning this site's daily
 
 On December 14 the stores at the top of Rakuten's Green Monday page were Best Buy up to 7.5%, Dyson 15% (was 1%), Giftcards.com 3% (was 1%), Athleta 10% (was 2%), Pandora Jewelry 10% (was 2%), Ancestry.com 25% (was 6%), McAfee 95% (was 30%) and Alliant Jumbo High-Rate Checking $400 (was $350). "Was" is Rakuten's own label for the usual rate.
 
-This page was read each morning until December 14, 2026, with the date of each reading; from December 15 it stays as the record of these days. Today's rates at every store: [is Rakuten having a sale today](/is-rakuten-having-a-sale-today/) and [Rakuten cash back rates today, by store](/rakuten-cash-back-rates-today-by-store/). Running now: [Rakuten's holiday Big Deal Reveal, one brand a day](/rakuten-holiday-big-deal-reveal-part-2-2026/).
+This page was read each morning until December 14, 2026, with the date of each reading; from December 15 it stays as the record of these days. Today's rates at every store: [is Rakuten having a sale today](/is-rakuten-having-a-sale-today/) and [Rakuten cash back rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
 This page is information, not financial advice. Rates change daily, so the rate on the store's Rakuten page when you buy is the one that counts.
 
@@ -38,7 +38,7 @@ Read signed out at about 6:45 AM Pacific; the store rates are this site's own re
 - The date: Rakuten's page says Green Monday "takes place on the second Monday of December every year". In 2026 that is Monday, December 14.
 - Rakuten's blog post "Green Monday 2026: How to Shop the Last Big Sale Before the Holidays", dated December 4, 2026, gives the date as Monday, December 14 and suggests stores to shop, but announces no raised rates or store count.
 - On December 5, 2026 Rakuten's Green Monday page showed the line "Green Monday is coming soon!". No 2026 Green Monday rates, store list or end time are on Rakuten's site yet. **Not confirmed:** whether Rakuten will raise rates for Green Monday this year.
-- On Cyber Monday, November 30, Rakuten showed 15% at 600+ stores, announced on its own event page that morning: [the Cyber Monday readings](/rakuten-cyber-monday-cash-back-2026/). A Green Monday boost, if there is one, would show the same way, so this page will say so on the morning it appears.
+- On Cyber Monday, November 30, Rakuten showed 15% at 600+ stores, announced on its own event page that morning: [the Cyber Monday readings](/rakuten-cyber-monday-cash-back-2026/). On Green Monday itself, December 14, 198 of the 502 stores read showed 10% or more, against 31 the day before and 32 the day after.
 
 ## Rates on Rakuten's Green Monday page, December 5, 2026
 

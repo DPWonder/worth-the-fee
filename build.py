@@ -16,6 +16,7 @@ import extras_chase
 import extras_claims
 import extras_data
 import extras_fsa
+import extras_gift
 import terms_seen
 import extras_payday
 import extras_offers
@@ -400,8 +401,9 @@ def item_tokens(text, where=""):
       BeFrugal's line, "+" for its line of all other items, "-Laptops" for nothing while "Laptops" stands on its list of what earns nothing
     {{nocash:Walmart|Costco}}  "Walmart and Costco showed no cash back", or their rates once they have one
     {{rkmoves:LG|Sony}}  how far the rate of each store named has moved on Rakuten since this site began to read it
-    {{bfruns:Best Buy}}  every morning both sites were read, equal mornings folded into one row; {{bfstat:Best Buy:mornings|bfhigher|bfrange|rkrange|first}}"""
-    if not re.search(r"\{\{(item|raterows|earnrows|earnboth|nocash|rkmoves|bfruns|bfstat)", text):
+    {{bfruns:Best Buy}}  every morning both sites were read, equal mornings folded into one row; {{bfstat:Best Buy:mornings|bfhigher|bfrange|rkrange|first}}
+    {{rebuy:Macy's|2026-12-14|100|70}}  a price that fell: the order of that day sent back and the item bought again, at that morning's and at the newest rate"""
+    if not re.search(r"\{\{(item|raterows|earnrows|earnboth|nocash|rkmoves|bfruns|bfstat|rebuy)", text):
         return text
     long = lambda d: date.fromisoformat(d).strftime("%B %-d, %Y")
 
@@ -539,6 +541,24 @@ def item_tokens(text, where=""):
 
     text = re.sub(r"\{\{itemsday:(rakuten|befrugal):([^}:]+)\}\}", day, text)
     text = re.sub(r"\{\{item:(rakuten|befrugal):([^}:]+):([^}]+)\}\}", lambda m: line(*m.groups()) or "no line of its own", text)
+    def rebuy(m):
+        store, d0, old, new = m.group(1), m.group(2), float(m.group(3)), float(m.group(4))
+        h = RATE_HIST.get(store, {})
+        r0, d1 = _pct(h.get(d0) or ""), max(h, default="")
+        if not r0 or d1 <= d0:
+            raise SystemExit(f"{m.group(0)}: no percentage at {store} on {d0} ({where})")
+        r1 = _pct(h[d1]) or 0.0
+        up = lambda r: r[0].lower() + r[1:]
+        lost, earned = old * r0 / 100, new * r1 / 100
+        gain, even = old - new - lost + earned, old * (1 - r0 / 100) / (1 - r1 / 100)
+        return "\n".join([f"| Bought at {store} on {long(d0)} for ${old:g}, now ${new:g} | |", "|---|---|",
+                          f"| The lower price saves | ${old - new:.2f} |",
+                          f"| Cash back lost with the return, at {up(h[d0])} that morning | ${lost:.2f} |",
+                          f"| Cash back on the new order, " + (f"at {up(h[d1])}" if r1 else "with no cash back there") + f" on {long(d1)} | ${earned:.2f} |",
+                          f"| {'Better' if gain >= 0 else 'Worse'} off by | ${abs(gain):.2f} |", "",
+                          "At those two rates " + (f"it pays once the new price is under ${even:.2f}." if even < old else "every lower price pays.")])
+
+    text = re.sub(r"\{\{rebuy:([^|}]+)\|(\d{4}-\d\d-\d\d)\|(\d+)\|(\d+)\}\}", rebuy, text)
     text = re.sub(r"\{\{earnrows:(\d+)\|([^}]+)\}\}", earn, text)
     text = re.sub(r"\{\{earnboth:(\d+)\|([^}]+)\}\}", earnboth, text)
     text = re.sub(r"\{\{raterows:([^}]+)\}\}", raterows, text)
@@ -868,6 +888,7 @@ def live_tokens(text, where=""):
         return text
     text = extras_reported.tokens(text, where)   # a raised-rate day another site has reported, before, on and after it (owner 2026-12-23); first, because {{until:}} may hold one
     text = extras_claims.tokens(text, where)   # how long each store lets a member report missing cash back (owner 2026-12-22)
+    text = extras_gift.tokens(text, where)   # which stores pay nothing on what is paid with a gift card (owner 2026-12-23)
     text = extras_fsa.tokens(text)   # how many FSA plans name which day (owner 2026-12-23)
     text = terms_seen.tokens(text)   # the newest morning on which a store's terms were still the text a person compared with the page (owner 2026-12-23)
     text = item_tokens(chase_tokens(amex_tokens(until_tokens(text, where), where), where), where)
@@ -3162,9 +3183,11 @@ def first_order_tip():
     plan = (f'<strong>No order planned yet?</strong> Take something you buy anyway: on {date.fromisoformat(RATE_DAY).strftime("%B %-d, %Y")} Rakuten showed {esc(ideas)}. ' if ideas else "")
     said = "even when ChatGPT has already opened the store for you"
     chat = f'<a href="{BASE}{TIP_CHAT}/">{said}</a>, ' if _has_content(TIP_CHAT) else ""
+    # the owner 2026-12-23: at more than a hundred stores what is paid with a gift card earns nothing, and a newcomer with a Christmas gift card was not told
+    paid = f'at <a href="{BASE}does-rakuten-cash-back-work-with-apple-pay-or-paypal/">many stores</a> what is paid with a gift card earns nothing. '
     tip = (f'<p class="fine firstorder"><strong>Just joining Rakuten does not bring the ${amt} bonus; one order with {_ASKS} of items that earn cash back can.</strong> You have {_DAYS} from joining'
            f'<span data-by="{int(days.group(1)) - 1}"></span>. Order early: confirming an order typically takes 3 to 14 weeks. Smaller orders add up. {plan}Start at Rakuten\'s site, app or browser extension before you fill the cart, {chat}'
-           f'and pay for it yourself. Amazon.com orders, most gift cards, and orders returned, canceled or exchanged do not count. '
+           f'and pay for it yourself, with your own card: {paid}Amazon.com orders, most gift cards, and orders returned, canceled or exchanged do not count. '
            f'<a href="{BASE}{TIP_PAGE}/">What counts, in full</a>.</p>')
     short = tip.replace(plan, "") if plan else tip
     today, n = date.today().isoformat(), 0
@@ -3314,7 +3337,7 @@ SHORT_HERE = {
     "eBay": "only select departments earn; electronics, phones, computers, video games, gift cards and purchases made by sending the seller an offer earn nothing",
     "Etsy": "gift cards and shipping labels bought by sellers earn nothing",
     "Victoria's Secret": "gift cards, products sold by third parties, orders for resale and orders outside the US site earn nothing",
-    "The North Face": "\"Icon & Core\" products such as the Nuptse, Denali and Basecamp Duffel earn nothing, and neither does an order with a coupon code",
+    "The North Face": "\"Icon & Core\" products such as the Nuptse, Denali and Basecamp Duffel, gift cards and orders over $2,000 earn nothing, and neither does an order with a coupon code",
     "Levi's": "gift cards, collaboration collections, bulk orders and the part paid with rewards earn nothing",
     "Crocs": "orders for resale, orders outside the US site and anything paid for with a gift card earn nothing",
     "DSW": "gift cards, orders paid with a gift card, the part paid with rewards and five named luxury brands earn nothing",
@@ -3355,10 +3378,10 @@ SHORT_HERE = {
 
 def earns_nothing(store):
     """"gift cards, Apple and Google products and the part paid with Kohl's Cash earn nothing": one clause in our own words, "" where we have read none."""
-    return STORE_TERMS[store][1] if store in STORE_TERMS else SHORT_HERE.get(store, "")
-# Rakuten's help page "Redeeming Cash Back for Gift Cards FAQ", read 2026-12-22, names these as stores that pay nothing on the part paid with a gift card (the conversion
-# specialist: a Christmas gift card can cost a newcomer the bonus). Read it again when a store asks, and in the first days of November.
-GIFT_PAID = {"Athleta", "Best Buy", "CVS", "Dick's Sporting Goods", "Fanatics", "H&M", "Lowe's", "Marriott", "Old Navy", "Petco"}
+    if store not in _NOTES:   # the owner 2026-12-23: the note says it, too, when paying with a gift card earns nothing (giftcards.py reads that each morning)
+        _NOTES[store] = extras_gift.note(store, STORE_TERMS[store][1] if store in STORE_TERMS else SHORT_HERE.get(store, ""))
+    return _NOTES[store]
+_NOTES = {}
 # what a shopper of the store beside it would most likely buy, and what earns nothing there (each store's terms, as on its own page here)
 LEFT_OUT = {"Sam's Club": "groceries, household essentials and cell phones", "Target": "groceries, electronics and toys", "Best Buy": "laptops, game consoles and Apple products"}
 
@@ -3401,7 +3424,8 @@ def first_order_at_store():
                     + (f" Its terms for {S}, read {long(tm[0])}: {esc(tm[1])}." if tm else ""))
         elif store in FEW_FOR_BONUS:
             head, why, _ = FEW_FOR_BONUS[store]
-            said = f"<strong>{esc(head)}</strong> {esc(why.format(amt=f'${amt}', asks=_ASKS))} Rakuten showed {esc(_say(rate))} at {S} on {long(RATE_DAY)}."
+            said = (f"<strong>{esc(head)}</strong> {esc(why.format(amt=f'${amt}', asks=_ASKS))} " + esc(extras_gift.order_line(store)).replace("&#x27;", "'")
+                    + f"Rakuten showed {esc(_say(rate))} at {S} on {long(RATE_DAY)}.")
         else:
             up, tm = rate.startswith("Up to"), STORE_TERMS.get(store)
             part = next((x for x in (tm[2] if tm else []) if re.search(r"(?i)\bpart (of an order )?paid|amount paid after|purchases paid with|redeeming gift cards", x)), "")   # points, gift cards, trade-in credit
@@ -3409,9 +3433,8 @@ def first_order_at_store():
                     f"smaller orders within {_DAYS} of joining add up. Rakuten showed {esc(_say(rate))} at {S} on {long(RATE_DAY)}: a $100 order earns {'at most ' if up else ''}${_pct(rate):.2f} in cash back"
                     + (". " if up else f" and more than covers the {_ASKS} to spend. ")
                     + (f"Rakuten's terms for {S}, read {long(tm[0])}: {esc(tm[1])}. " if tm else f"At {S}, {esc(SHORT_HERE[store])}. " if store in SHORT_HERE else "")
-                    + (f"{esc(part)} " if part and "paid with" not in tm[1] else "")
-                    + (f"The part of an order paid with a gift card earns nothing at {S}, by Rakuten's help page read December 22, 2026. " if store in GIFT_PAID and "gift card" not in part and "paid with a gift card" not in earns_nothing(store) else "")
-                    + "What earns nothing does not count toward the bonus.")
+                    + (f"{esc(part)} " if part and "paid with" not in tm[1] and "gift card" not in part.lower() else "")
+                    + "What earns nothing does not count toward the bonus. " + esc(extras_gift.order_line(store)).replace("&#x27;", "'")).rstrip()
         said += (f' Three orders of $25 and the browser extension belong to Rakuten\'s other $50 offer: <a href="{BASE}{TWO_FIFTIES}/">the two side by side</a>.')
         f.write_text(page.replace("<h2>Quick answers</h2>", f'<h2 id="first-order">{esc(ask)}</h2><p>{said}</p><h2>Quick answers</h2>', 1))
         md = OUT / slug / "index.md"
@@ -3502,7 +3525,7 @@ def season_line(path):
         links.append(f'<a href="{BASE}rakuten-valentines-day-flowers-chocolate-cash-back-2027/">Valentine\'s Day flowers (Sunday, February 14)</a>')
     if not links:
         return ""
-    return f'<div class="wrap narrow"><p class="bridge"><strong>Dates ahead:</strong> {"; ".join(links)}.</p></div>'
+    return f'<div class="wrap narrow"><p class="bridge"><strong>{"Dates ahead" if today <= "2026-12-26" else "Dates"}:</strong> {"; ".join(links)}.</p></div>'
 
 
 GIFT_PAGES = [
@@ -4138,7 +4161,7 @@ def triple_list(last, head):
     return slug + "/", m.group(1)
 
 
-EVENT_OVER_DAYS = 5   # how long the page says that an event has just ended; 0 takes the section away
+EVENT_OVER_DAYS = 4   # how long the page says that an event has just ended; 0 takes the section away
 
 
 def event_over(ev, last):

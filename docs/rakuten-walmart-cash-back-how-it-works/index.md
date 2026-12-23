@@ -28,7 +28,7 @@ What a shopper can still do:
 - **Look at the header, not the FAQ.** The header is the rate for the day; the two disagreed on December 1, as set out under "Where sources differ".
 - **Count card rewards alone.** They do not depend on Rakuten.
 - **Compare a store that is paying.** This site's tracker read 1% at [Target](/rakuten-target-cash-back-how-it-works/) on December 1, which is $2.00 on a $200 order of eligible items.
-- **Wait, if the purchase can wait.** Whether or when an offer returns is not confirmed.
+- **Wait, if the purchase can wait.** On December 23, 2026 Rakuten's rate at Walmart read none; whether or when an offer returns is not confirmed.
 
 Each tracked store's newest reading against its Cyber Monday reading is in [Rakuten rates after Cyber Monday](/rakuten-rates-after-cyber-monday-2026/). Stores at their top reading are in [which stores are at their highest rate today](/rakuten-stores-at-highest-rate-today/).
 

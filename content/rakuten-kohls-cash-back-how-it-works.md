@@ -22,7 +22,7 @@ This site reads Rakuten's Kohl's page every morning. All eight readings from Nov
 | November 30 (Cyber Monday) | 2% | $2.00 |
 | December 1 | 2% | $2.00 |
 
-For someone deciding whether to wait: across this holiday week, the day of the order made no difference to the Rakuten side. The store's own offers moved more. On December 1 the page listed a Kohl's code for 20% off orders, labeled as ending the next day. On a $100 order that code is $20, ten times the $2.00 of cash back. Whether the rate changes later in December is not confirmed.
+For someone deciding whether to wait: across Thanksgiving week, the day of the order made no difference to the Rakuten side. The store's own offers moved more. On December 1 the page listed a Kohl's code for 20% off orders, labeled as ending the next day. On a $100 order that code is $20, ten times the $2.00 of cash back. On {{rates_read}} the rate read {{rate:Kohl's}}.
 
 Other department stores in the same morning's readings, from this site's tracker:
 
