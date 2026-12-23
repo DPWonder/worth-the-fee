@@ -1,13 +1,13 @@
 ---
 title: "Rakuten DoorDash cash back: does it work, and what is excluded?"
 slug: rakuten-doordash-cash-back-how-it-works
-description: No cash back on DoorDash orders as of December 14, 2026. Rakuten's page reads "No Cash Back". Grubhub showed up to 4% and Instacart 1% on December 7.
+description: With no rate on Rakuten's page, DoorDash orders earn $0; Grubhub and Instacart have listings of their own.
 topic: rakuten
 cta: rakuten
 checked: 2026-12-14
 ---
 
-No, not as of Monday, December 14, 2026, the same as on every morning this site has read it since November 24. Rakuten's DoorDash page carries the label "No Cash Back", with no rate, no terms and no button to start a shopping trip. Food and grocery orders on DoorDash earn $0 through Rakuten; what does work is Rakuten's listings for Grubhub and Instacart, and the DoorDash benefits attached to some credit cards.
+{{yes:DoorDash}}. {{seen:DoorDash}} With no rate, food and grocery orders on DoorDash earn $0 through Rakuten; what does work is Rakuten's listings for Grubhub and Instacart, and the DoorDash benefits attached to some credit cards.
 
 This page is information, not financial advice. Rakuten's listings change, so check the store page on the day you order. For this morning's rates at stores that do pay, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
@@ -41,7 +41,7 @@ Rakuten has a separate page called DoorDash Driver. It is for people signing up 
 | Service | Rate on November 26, 2026 | Main limits in the terms |
 |---|---|---|
 | Grubhub | 4% for a new customer's first purchase; 1% for existing customers | No cash back on gift cards or self-service corporate accounts; added the same day |
-| Instacart | 1% | Only on Instacart.com or its mobile site reached from the Rakuten app; nothing on orders placed in the Instacart app, alcohol, gift cards, taxes, delivery fees, tips or an Instacart+ membership; added the next day |
+| Instacart | 1% | Nothing on orders placed in the Instacart app or at stores powered by Instacart, nor on alcohol, gift cards, taxes, delivery fees, tips or an Instacart+ membership; added the next day |
 | Postmates | No Cash Back | None |
 
 The Instacart rules are covered in [Rakuten at Instacart](/rakuten-instacart-cash-back-how-it-works/).
@@ -76,7 +76,7 @@ The Instacart sum assumes the full $60 is eligible groceries; fees, tax and tip 
 ## Quick answers
 
 **Does Rakuten pay cash back on DoorDash orders?**
-No. On December 14, 2026, Rakuten's DoorDash page showed no cash back, as on every morning since November 24. On November 26 it read "No Cash Back" with no terms.
+{{yes:DoorDash}}. {{seen:DoorDash}}
 
 **What is the $15 DoorDash offer on Rakuten?**
 It is on the DoorDash Driver page. It pays after a new driver account completes its first delivery.

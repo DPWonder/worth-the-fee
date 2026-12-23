@@ -1,7 +1,7 @@
 ---
 title: Rakuten PetSmart cash back: does it work, and what is excluded?
 slug: rakuten-petsmart-cash-back-how-it-works
-description: Yes: 2% on December 14, 2026, down from 6% on Dec 12 to 13. Pharmacy items, vet care, gift cards and repeat Autoship orders are excluded.
+description: Pharmacy items, vet care, gift cards and repeat Autoship orders are excluded.
 topic: rakuten
 cta: rakuten
 checked: 2026-12-14
@@ -97,7 +97,7 @@ The posting line on the page says cash back is added to the Rakuten account with
 ## Quick answers
 
 **What rate does Rakuten pay at PetSmart?**
-2% on December 14, 2026, down from 6% on December 12 to 13. It was also 10% on November 24, against a usual 2%. Rates change daily.
+{{Rate:PetSmart}} on {{rateday:PetSmart}}. {{since:PetSmart}}
 
 **Do PetSmart Autoship orders earn cash back?**
 The first Autoship order does. Later Autoship orders do not.

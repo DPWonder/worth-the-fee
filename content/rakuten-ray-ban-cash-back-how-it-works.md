@@ -1,7 +1,7 @@
 ---
 title: Rakuten Ray-Ban cash back: does it work, and what is excluded?
 slug: rakuten-ray-ban-cash-back-how-it-works
-description: Up to 4% on December 22, 2026, down from up to 12% on Dec 21. Gift cards are the one listed exclusion.
+description: Gift cards are the one listed exclusion, and Ray-Ban Meta glasses have a rate of their own.
 topic: rakuten
 cta: rakuten
 checked: 2026-12-22
@@ -71,7 +71,7 @@ The posting line says cash back is added to the Rakuten account "tomorrow". Paym
 ## Quick answers
 
 **What rate does Rakuten pay at Ray-Ban?**
-Up to 4% on December 22, 2026, down from up to 12% on December 21. Up to 12% on December 19, 2026, up from up to 8% on December 18. Up to 8% on December 15, 2026, down from up to 10% on December 14. Up to 10% on December 14, 2026, down from up to 12% on December 11 to 13. It was up to 12% on November 25, with a "was 4%" label. Rates change daily.
+{{Rate:Ray-Ban}} on {{rateday:Ray-Ban}}. {{since:Ray-Ban}}
 
 **Do Ray-Ban Meta glasses earn the top rate?**
 No. On {{itemsday:rakuten:Ray-Ban}} Meta glasses were listed at {{item:rakuten:Ray-Ban:Meta Glasses}} and all other items that are not excluded at {{item:rakuten:Ray-Ban:All other items that are not excluded}}. On November 25 it was 4% and 12%.

@@ -88,7 +88,7 @@ The posting line says cash back is added "tomorrow". Payment follows every three
 ## Quick answers
 
 **What rate does Rakuten pay at The North Face?**
-2% on December 22, 2026, down from 6% on December 21. 6% on December 19, 2026, up from 2% on December 18. 2% on December 16, 2026, as on December 15, down from 10% on December 14. 10% on December 14, 2026, up from 6% on December 11 to 13. It was 2% on November 25, with no raised rate shown. Rates change daily.
+2% on December 23, 2026. It was higher on 14 of 30 mornings read since November 24: at most 15% (November 30), most recently 6% (December 21).
 
 **Does a Nuptse jacket earn cash back?**
 No. The terms name Nuptse, Denali and Basecamp Duffel as excluded Icon & Core products.

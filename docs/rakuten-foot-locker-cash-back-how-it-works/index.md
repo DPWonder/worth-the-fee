@@ -92,7 +92,7 @@ The page says cash back is added within one week, after the order is confirmed a
 ## Quick answers
 
 **What rate does Rakuten pay at Foot Locker?**
-3% on December 22, 2026, down from 9% on December 21. 9% on December 19, 2026, down from 20% on December 18. 20% on December 18, 2026, up from 3% on December 17. 3% on December 15, 2026, down from 10% on December 14. 10% on December 14, 2026, up from 9% on December 11 to 13. It was 9% on November 25, shown as raised from 3%. Rates change daily.
+3% on December 23, 2026. It was higher on 25 of 30 mornings read since November 24: at most 20% (December 18), most recently 9% (December 21).
 
 **Do Jordan Retro shoes earn cash back?**
 No. Jordan Retro is on the excluded list, with the New Balance 550 and five Nike lines.

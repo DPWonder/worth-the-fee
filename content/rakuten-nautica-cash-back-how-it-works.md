@@ -7,7 +7,7 @@ cta: rakuten
 checked: 2026-12-16
 ---
 
-On Wednesday, December 16, 2026, Rakuten's Nautica page showed 2% cash back, down from 10% on December 14 and 15. On Monday, December 14, 2026, Rakuten's Nautica page showed 10% cash back, up from 4% on December 8 to 13, after 10% on December 7. On December 4, 2026, the 4% was marked "was 2%", twice the 2% that a dozen other clothing brands this site reads showed the same morning. The only exclusion it lists is orders Nautica treats as resale or bulk orders, and the page says cash back is added to the Rakuten account the next day.
+{{yes:Nautica}}. The only exclusion its Rakuten page lists is orders Nautica treats as resale or bulk orders, and the page says cash back is added to the Rakuten account the next day. {{seen:Nautica}}
 
 This page is information, not financial advice. Rates change daily, so check Nautica's page on Rakuten when you buy. For this morning's rate at every store this site reads, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/), for clothing stores only see [Rakuten clothing cash back today](/rakuten-clothing-cash-back-today/), and for raised rates see [is Rakuten having a sale today](/is-rakuten-having-a-sale-today/).
 

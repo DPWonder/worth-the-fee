@@ -1,7 +1,7 @@
 ---
 title: Rakuten Newegg cash back: does it work, and what is excluded?
 slug: rakuten-newegg-cash-back-how-it-works
-description: 1% on December 14, 2026, as every morning since November 24. Gift cards earn nothing, and coupon codes with seven named prefixes cancel the cash back.
+description: Gift cards earn nothing, and coupon codes with seven named prefixes cancel the cash back.
 topic: rakuten
 cta: rakuten
 checked: 2026-12-14
@@ -81,7 +81,7 @@ The posting line says cash back is added to the Rakuten account "in a few days".
 ## Quick answers
 
 **What rate does Rakuten pay at Newegg?**
-1% on December 14, 2026, the same as every morning since November 24. Rates change daily.
+{{Rate:Newegg}} on {{rateday:Newegg}}. {{since:Newegg}}
 
 **Which Newegg promo codes cancel cash back?**
 Codes that begin with EMC, EMP, NAF, DYN, MBLN, B2BEMC or BTE. Other outside codes may void it.

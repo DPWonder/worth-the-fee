@@ -7,7 +7,7 @@ Publisher: Worth the Fee (independent; some pages end with a disclosed referral 
 
 On December 23, 2026, Rakuten's page for Hertz showed no cash back (the same on all 30 days we read it since Nov 24). BeFrugal's page for Hertz showed 10% cash back the same morning, for up to $120 of a new member's first order, then 5%.
 
-No, not as of Monday, December 14, 2026, the same as on every morning this site has read it since November 24. On November 28, 2026, Rakuten's Hertz page was labeled "No Cash Back", and the two Hertz deals Rakuten listed carried the same label. A Hertz rental booked from Rakuten earns $0; what does work is cash back at other rental companies and travel sites, and Hertz's own free points program.
+No. No cash back on any of 30 mornings read from November 24 to December 23, 2026. With no rate, a Hertz rental booked from Rakuten earns $0; what does work is cash back at other rental companies and travel sites, and Hertz's own free points program.
 
 This page is information, not financial advice. Rakuten's listings change, so check the store page on the day you book. For this morning's rates at stores that do pay, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
@@ -49,16 +49,19 @@ Priceline and Expedia list Hertz cars among other brands. Whether a given Hertz 
 
 ## What it comes to
 
-Sums on a $300 base rate. Taxes and fees are a large part of a rental bill and generally earn nothing.
+Taxes and fees are a large part of a rental bill and generally earn nothing. On a $300 base rate, 5% is $15.00 and 4% is $12.00.
 
-| Booking | Cash back through Rakuten |
+| Booking | Cash back at Rakuten, December 23, 2026 |
 |---|---|
-| Hertz | $0 |
-| Expedia cars at 1% | $3.00 |
-| Avis or Budget at 2.5% | $7.50 |
-| Thrifty at 3% | $9.00 |
-| Priceline rental cars at 4% | $12.00 |
-| Sixt at 12%, paid at booking | $36.00 |
+| Avis | 5% |
+| Budget | 5% |
+| Sixt, paid at booking | 4% |
+| Priceline, rental cars | 4% |
+| Expedia, cars | 1% |
+| Enterprise | none |
+| Hertz | none |
+
+Whether a car rental counts toward the $50 for a new member is not confirmed.
 
 Rental prices differ far more between companies than these rebates do. The total price for the same dates and car class comes first.
 
@@ -82,7 +85,7 @@ TopCashback's Hertz page showed 5% on a completed rental on November 28, 2026. C
 
 - You are set on Hertz and hoping for a rebate from Rakuten. There is none to activate.
 - You planned to make a Hertz rental your qualifying purchase for a Rakuten joining bonus. It earns no cash back.
-- You hold Hertz status and would lose its perks by renting elsewhere for 2.5% or 3%.
+- You hold Hertz status and would lose its perks by renting elsewhere for a few percent back.
 - You use a corporate or membership discount code. Several of the stores that pay say outside codes can void cash back.
 
 ## Does a first order at Hertz count toward Rakuten's $50 bonus?
@@ -92,10 +95,10 @@ TopCashback's Hertz page showed 5% on a completed rental on November 28, 2026. C
 ## Quick answers
 
 **Does Rakuten pay cash back at Hertz?**
-No. On December 14, 2026, the page showed no cash back, as on every morning since November 24. On November 28 the page and both listed deals were marked "No Cash Back".
+No. No cash back on any of 30 mornings read from November 24 to December 23, 2026.
 
-**Which rental companies did pay that day?**
-On December 7, 2026, Avis and Budget showed 5%, Sixt 10% and Enterprise no cash back. On November 28, Avis and Budget showed 2.5%, Thrifty 3% and Sixt 12%.
+**Which rental companies do pay on Rakuten?**
+On December 23, 2026, Avis showed 5%, Budget 5% and Sixt 4%. Enterprise and Alamo showed no cash back. On November 28, 2026, Thrifty showed 3%.
 
 **Do Hertz points expire?**
 Hertz says after five years, or after twelve months with no rental activity.

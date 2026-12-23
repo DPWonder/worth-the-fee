@@ -86,7 +86,7 @@ Card rewards are separate and come on top; see [stacking with card rewards](/rak
 ## Quick answers
 
 **What rate does Rakuten pay at IHG?**
-Up to 5% on December 16, 2026, as on December 15, down from 10% on December 14. 10% on December 14, 2026, up from 6% on December 8 to 13, after up to 5% on December 7. It was 9% on November 25, with a "was 3%" label. Rates change daily.
+Up to 5% on December 23, 2026. It was higher on 13 of 30 mornings read since November 24: at most 15% (November 30), most recently 10% (December 14).
 
 **Do award nights earn cash back?**
 No. Rooms booked and paid for with points are not eligible.

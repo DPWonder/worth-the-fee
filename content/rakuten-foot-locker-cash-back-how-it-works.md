@@ -1,7 +1,7 @@
 ---
 title: Rakuten Foot Locker cash back: does it work, and what is excluded?
 slug: rakuten-foot-locker-cash-back-how-it-works
-description: 3% on December 22, 2026, down from 9% on Dec 21. Jordan Retro, New Balance 550 and several Nike lines earn nothing.
+description: Jordan Retro, New Balance 550 and several Nike lines earn nothing.
 topic: rakuten
 cta: rakuten
 checked: 2026-12-22
@@ -88,7 +88,7 @@ The page says cash back is added within one week, after the order is confirmed a
 ## Quick answers
 
 **What rate does Rakuten pay at Foot Locker?**
-3% on December 22, 2026, down from 9% on December 21. 9% on December 19, 2026, down from 20% on December 18. 20% on December 18, 2026, up from 3% on December 17. 3% on December 15, 2026, down from 10% on December 14. 10% on December 14, 2026, up from 9% on December 11 to 13. It was 9% on November 25, shown as raised from 3%. Rates change daily.
+{{Rate:Foot Locker}} on {{rateday:Foot Locker}}. {{since:Foot Locker}}
 
 **Do Jordan Retro shoes earn cash back?**
 No. Jordan Retro is on the excluded list, with the New Balance 550 and five Nike lines.

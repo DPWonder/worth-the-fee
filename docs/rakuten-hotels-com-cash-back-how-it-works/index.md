@@ -86,7 +86,7 @@ The page says cash back is added to the Rakuten account within 3 months after tr
 ## Quick answers
 
 **What rate does Rakuten pay at Hotels.com?**
-Up to 3% on December 15, 2026, down from up to 10% on December 14. Up to 10% on December 14, 2026, up from up to 6% on December 8 to 13. On November 25 it was up to 3%: 3% on hotel bookings and 1% on cars. Rates change daily.
+Up to 3% on December 23, 2026. It was higher on 11 of 29 mornings read since November 25: at most 15% (November 30), most recently 10% (December 14).
 
 **Can you use a coupon code and still get cash back?**
 No. The terms say cash back is not available when a coupon code is used.

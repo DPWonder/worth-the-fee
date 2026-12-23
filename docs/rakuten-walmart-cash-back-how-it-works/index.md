@@ -106,7 +106,7 @@ Shopping for a TV? Walmart showed no cash back on December 7, 2026; [these store
 ## Quick answers
 
 **Does Rakuten pay a percentage at Walmart?**
-No. On December 14, 2026, the page showed no cash back, as every day since November 25; on November 24 it was a flat $5 on each of up to three orders of $25 or more.
+No. No cash back on December 23, 2026; on 1 of 30 mornings read since November 24 there was some: at most $5, last on November 24. What it showed then was a flat $5 on each of up to three orders of $25 or more.
 
 **Do Walmart groceries earn Rakuten cash back?**
 No. Groceries were on the excluded list of the $5 offer, along with pharmacy, optical and Walmart+ memberships.

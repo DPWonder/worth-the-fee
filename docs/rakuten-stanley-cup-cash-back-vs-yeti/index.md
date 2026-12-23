@@ -12,11 +12,11 @@ This page is information, not financial advice. A raised rate like Stanley's can
 
 ## The readings
 
-This site reads the headline rate in each store's Rakuten page title once a morning, signed out. The exclusions are quoted from each store's Rakuten terms, read December 7, 2026 at about 1:35 PM Pacific.
+This site reads the headline rate in each store's Rakuten page title once a morning, signed out. The exclusions are from each store's Rakuten terms, read on December 23, 2026.
 
 | Store | Rakuten rate, December 23, 2026 | What earns nothing |
 |---|---|---|
-| Stanley 1913 | 2% | Last Call items, "select sale items", Steel Coolers, non-US orders, warranty claims, orders of 20 or more items, and the named collaborations below |
+| Stanley 1913 | 2% | Last Call items, "select sale items", Steel Coolers, non-US orders, warranty claims, corporate orders, orders of 20 or more items, orders Stanley treats as for resale, and the named collaborations below |
 | YETI | 2% | the Wild Vine Red Collection and corporate sales orders |
 
 Stanley's terms name these collaborations as earning nothing: Lainey Wilson Watermelon Moonshine, Country Gold 40-ounce Quencher H2.0, Olivia Rodrigo 40-ounce Quencher H2.0, Tyla Tyger Quencher H2.0 40 oz., the Post Malone, Caitlin Clark, JENNIE, LoveShackFancy, Messi, Dream Weaver, Karol G and Nelly Korda collections, Kacey Musgraves x Stanley 1913, and the Arsenal, Juventus and Paris Saint-Germain collections.
@@ -50,7 +50,7 @@ Yes: 2% on December 23, 2026, on stanley1913.com US orders other than the exclud
 Yes: 2% on December 23, 2026; the Wild Vine Red Collection and corporate sales orders earn nothing.
 
 **Does a Stanley collaboration cup earn Rakuten cash back?**
-No. Stanley's Rakuten terms, read December 7, 2026, exclude named collaborations such as the Olivia Rodrigo and Country Gold 40-ounce Quenchers and the Post Malone collection.
+No. Stanley's Rakuten terms, read on December 23, 2026, exclude named collaborations such as the Olivia Rodrigo and Country Gold 40-ounce Quenchers and the Post Malone collection.
 
 ## Sources
 

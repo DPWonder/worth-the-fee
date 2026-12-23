@@ -91,7 +91,7 @@ The page says cash back is added to the Rakuten account the same day, as pending
 ## Quick answers
 
 **What rate does Rakuten pay at Dick's Sporting Goods?**
-2% on December 14, 2026, the same since December 12, down from 9% on December 9 to 11. It was 12% on Black Friday and 9% on November 22. Rates change daily.
+Up to 2% on December 23, 2026. It was higher on 4 of 30 mornings read since November 24: at most 12% (November 27), most recently 9% (December 11).
 
 **Do ScoreCard points still count?**
 The page says points and cash back can be earned together. The portion paid with rewards earns no cash back.

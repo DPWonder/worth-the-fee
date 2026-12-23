@@ -7,7 +7,7 @@ Publisher: Worth the Fee (independent; some pages end with a disclosed referral 
 
 On December 23, 2026, Rakuten's page for Nike showed 2% cash back (2 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the lowest of our 30 daily readings since Nov 24). BeFrugal's page for Nike showed 4% cash back the same morning.
 
-Yes. On Saturday, December 19, 2026, Rakuten's Nike page showed 2% cash back, down from 8% on December 18. On Thursday, December 17, 2026, Rakuten's Nike page showed 8% cash back, up from 6% on December 16. On Tuesday, December 15, 2026, Rakuten's Nike page showed 6% cash back, down from 10% on December 14. On Monday, December 14, it showed 10% cash back, marked "was 2%", the third morning in a row at 10%. It showed 4% on December 10 and 10% on December 1. New releases, select Jordans, purchases in the SNKRS app, gift cards and orders paid with gift cards are excluded.
+Yes. New releases, select Jordans, purchases in the SNKRS app, gift cards and orders paid with gift cards are excluded. On 23 of 30 mornings read since November 24, the rate was higher than on December 23, 2026 (2%): at most 10% (December 14), most recently 8% (December 18).
 
 This page is information, not financial advice. Rates change daily, so check the store page on Rakuten on the day you buy. For this morning's headline rate here and at other stores, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
@@ -94,7 +94,7 @@ Online purchases typically take 3 to 14 weeks to be confirmed, then are paid on 
 ## Quick answers
 
 **What rate does Rakuten pay at Nike?**
-2% on December 19, 2026, down from 8% on December 18. 8% on December 17, 2026, up from 6% on December 16. 6% on December 15, 2026, down from 10% on December 14. 10% on December 14, 2026, against a usual 2%. It was 10% on December 12 and 13, 8% on December 11 and 4% on December 10. Rates change daily.
+2% on December 23, 2026. It was higher on 23 of 30 mornings read since November 24: at most 10% (December 14), most recently 8% (December 18).
 
 **Do new releases and Jordans earn cash back?**
 New releases and select Jordans are excluded. The terms do not list which ones.

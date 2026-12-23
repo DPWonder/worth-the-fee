@@ -19,7 +19,7 @@ This site reads the headline rate on each store's Rakuten page once a morning, s
 |---|---|---|
 | Dyson | 10% (was 1%) | Refurbished items, spare and replacement parts, accessories, gift cards, orders of more than 10 of the same product, and products Rakuten lists as the Camerajet toothbrush, "The Robot" and Chitosan. Only orders on Dyson's US site earn. |
 | iRobot | 10% (was 2%) | Gift cards, orders iRobot treats as freight forwarding or reselling, and Protect+ extended warranty programs |
-| SharkNinja | 2% | Not shown on the Rakuten page as this site could read it signed out |
+| SharkNinja | 2% | Parts, accessories and orders SharkNinja treats as for resale (terms read {{terms:SharkNinja}}) |
 
 ## How long the rates have held
 
@@ -59,7 +59,7 @@ Rakuten's refer-a-friend page, read December 21, 2026, offered a new member $50 
 
 ## Who should skip it
 
-- You are buying a Dyson accessory, spare part or refurbished machine. Dyson's Rakuten terms exclude all three.
+- You are buying a Dyson accessory, spare part or refurbished machine. Dyson's Rakuten terms exclude all three. SharkNinja's exclude parts and accessories.
 - You would use a coupon code found somewhere other than Rakuten. Rakuten's Dyson page says codes it does not list will void the cash back.
 - You need the money soon. Cash back is paid quarterly; see [when Rakuten pays](/rakuten-when-do-you-get-paid/).
 
@@ -76,7 +76,7 @@ Yes, on Dyson's US site, but accessories, parts and refurbished machines earn no
 Yes, but gift cards, reseller orders and Protect+ warranties earn nothing. Rakuten showed {{rate:iRobot}} at iRobot on {{rates_read}}. It showed 10% on December 7 and on December 14, 2026, each time for one morning.
 
 **What does Shark pay on Rakuten?**
-Rakuten showed {{rate:SharkNinja}} at SharkNinja on {{rates_read}}. It showed 10% on December 14, 2026 and 4% from December 15 to 21.
+Rakuten showed {{rate:SharkNinja}} at SharkNinja on {{rates_read}}. It showed 10% on December 14, 2026 and 4% from December 15 to 21. Parts and accessories earn nothing.
 
 ## Sources
 

@@ -80,7 +80,7 @@ Viator sells online. The page showed an online rate only. See [how in-store cash
 ## Quick answers
 
 **What rate does Rakuten pay at Viator?**
-10% on December 14, 2026, the same since December 7, down from 11% on December 1 to 6. It was 11% on November 25, with a "was 2%" label. Rates change daily.
+10% on December 23, 2026. It was higher on 13 of 30 mornings read since November 24: at most 15% (November 30), most recently 11% (December 6).
 
 **When does Viator cash back post?**
 Within a couple of weeks after the travel is completed, not after booking.

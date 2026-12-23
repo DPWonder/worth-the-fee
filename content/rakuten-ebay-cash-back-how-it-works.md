@@ -1,7 +1,7 @@
 ---
 title: Rakuten eBay cash back: does it work, and what is excluded?
 slug: rakuten-ebay-cash-back-how-it-works
-description: Rakuten eBay cash back was 1% on December 14, 2026, in select departments, capped at $50 a purchase. Electronics and best-offer buys earn nothing.
+description: Electronics and best-offer buys earn nothing.
 topic: rakuten
 cta: rakuten
 checked: 2026-12-14
@@ -85,7 +85,7 @@ Online purchases typically take 3 to 14 weeks to be confirmed, then are paid on 
 ## Quick answers
 
 **What rate does Rakuten pay at eBay?**
-1% in select departments on December 14, 2026, the same as on every morning since November 24 and on November 21. Rates change daily.
+{{Rate:eBay}} on {{rateday:eBay}}. {{since:eBay}} Only select departments earn it.
 
 **Do electronics earn cash back?**
 No. Electronics, cell phones, computers, cameras and video games are on the excluded list.

@@ -91,7 +91,7 @@ The posting line says cash back is added to the Rakuten account "tomorrow". Paym
 ## Quick answers
 
 **What rate does Rakuten pay at Office Depot?**
-2% on December 16, 2026, as on December 15, down from up to 10% on December 14. Up to 10% on December 14, 2026, up from 2% on December 10 to 13. On November 25 it was 2% in every listed category. Rates change daily.
+2% on December 23, 2026. It was higher on 6 of 30 mornings read since November 24: at most 15% (November 30), most recently 10% (December 14).
 
 **Do gift cards bought there earn cash back?**
 No. Gift card purchases and postage stamps are on the excluded list.

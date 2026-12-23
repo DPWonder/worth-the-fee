@@ -1,13 +1,13 @@
 ---
 title: "Rakuten Crocs cash back: does it work, and what is excluded?"
 slug: rakuten-crocs-cash-back-how-it-works
-description: 3% on December 20, 2026, down from 22% on Dec 19. US site only; orders judged to be for resale and gift card redemptions earn nothing.
+description: US site only; orders judged to be for resale and gift card redemptions earn nothing.
 topic: rakuten
 cta: rakuten
 checked: 2026-12-20
 ---
 
-Yes. On Sunday, December 20, 2026, Rakuten's Crocs page showed 3% cash back, down from 22% on December 19. On Saturday, December 19, 2026, Rakuten's Crocs page showed 22% cash back, up from 3% on December 18. On Tuesday, December 15, 2026, Rakuten's Crocs page showed 3% cash back, down from 10% on December 14. On Monday, December 14, it showed 10% cash back, up from 3% on December 8 to 13, after 10% on December 7. On November 25, 2026, it showed 9%, marked "was 3%". The offer covers the crocs.com US site only, and orders judged to be for reselling, along with anything paid for by redeeming a gift card, earn nothing.
+{{yes:Crocs}}. The offer covers the crocs.com US site only, and orders judged to be for reselling, along with anything paid for by redeeming a gift card, earn nothing. {{seen:Crocs}}
 
 This page is information, not financial advice. Rates change daily, so check the store page on Rakuten on the day you buy. For this morning's headline rate at other stores, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
@@ -90,7 +90,7 @@ The posting line says cash back is added to the Rakuten account "today". Rakuten
 ## Quick answers
 
 **What rate does Rakuten pay at Crocs?**
-3% on December 20, 2026, down from 22% on December 19. 22% on December 19, 2026, up from 3% on December 18. 3% on December 15, 2026, down from 10% on December 14. 10% on December 14, 2026, up from 3% on December 8 to 13, after 10% on December 7. It was 9% on November 25, marked "was 3%". Rates change daily.
+{{Rate:Crocs}} on {{rateday:Crocs}}. {{since:Crocs}}
 
 **Do Crocs gift cards earn cash back?**
 Buying one does, according to the terms. Paying with one does not.

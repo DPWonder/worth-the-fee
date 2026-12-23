@@ -1,7 +1,7 @@
 ---
 title: Rakuten Vrbo cash back: does it work, and what is excluded?
 slug: rakuten-vrbo-cash-back-how-it-works
-description: 3% on December 15, 2026, down from up to 10% on Dec 14. Bookings under $20 and "RAF" codes earn nothing; it posts after the stay.
+description: Bookings under $20 and "RAF" codes earn nothing; it posts after the stay.
 topic: rakuten
 cta: rakuten
 checked: 2026-12-15
@@ -83,7 +83,7 @@ If cash back did not appear a month after the trip, see [what to do when cash ba
 ## Quick answers
 
 **What rate does Rakuten pay at Vrbo?**
-3% on December 15, 2026, down from up to 10% on December 14. Up to 10% on December 14, 2026, up from 6% on December 8 to 13. It was also 3% on November 25, shown as raised from 1%. Rates change daily.
+{{Rate:Vrbo}} on {{rateday:Vrbo}}. {{since:Vrbo}}
 
 **When does Vrbo cash back show up?**
 The page says within a month after travel has been completed, not at booking.

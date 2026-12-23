@@ -1,7 +1,7 @@
 ---
 title: Rakuten Viator cash back: does it work, and what is excluded?
 slug: rakuten-viator-cash-back-how-it-works
-description: 10% on December 14, 2026, the same since Dec 7. Paid on completed tours only; theme park tickets, virtual tours and gift vouchers earn nothing.
+description: Paid on completed tours only; theme park tickets, virtual tours and gift vouchers earn nothing.
 topic: rakuten
 cta: rakuten
 checked: 2026-12-14
@@ -76,7 +76,7 @@ Viator sells online. The page showed an online rate only. See [how in-store cash
 ## Quick answers
 
 **What rate does Rakuten pay at Viator?**
-10% on December 14, 2026, the same since December 7, down from 11% on December 1 to 6. It was 11% on November 25, with a "was 2%" label. Rates change daily.
+{{Rate:Viator}} on {{rateday:Viator}}. {{since:Viator}}
 
 **When does Viator cash back post?**
 Within a couple of weeks after the travel is completed, not after booking.

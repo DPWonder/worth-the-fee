@@ -1,13 +1,13 @@
 ---
 title: Rakuten DSW cash back: does it work, and what is excluded?
 slug: rakuten-dsw-cash-back-how-it-works
-description: 2% on December 15, 2026, down from 10% on Dec 14. The part paid with rewards or gift cards and five luxury brands earn nothing.
+description: The part paid with rewards or gift cards and six luxury brands earn nothing.
 topic: rakuten
 cta: rakuten
 checked: 2026-12-15
 ---
 
-Yes. On Tuesday, December 15, 2026, Rakuten's DSW page showed 2% cash back, down from 10% on December 14. On Monday, December 14, it showed 10% cash back, up from 2% on every morning from December 8 to 13, after 10% on December 7 and 2% on every morning from December 2 to 6. The part of an order paid with rewards, gift cards and purchases made with gift cards, and five named luxury brands earn nothing.
+{{yes:DSW}}. The part of an order paid with rewards, gift cards and purchases made with gift cards, and six named luxury brands earn nothing. {{seen:DSW}}
 
 This page is information, not financial advice. Rates change daily, so check the store page on Rakuten on the day you buy. For this morning's headline rate at other stores, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
@@ -23,7 +23,7 @@ Rakuten's terms for DSW list these as earning nothing:
 - The portion of an order paid for with rewards
 - Gift cards
 - Purchases made with gift cards
-- Products from five brands: Gucci, Bottega Veneta, Ferragamo, Off-White and Versace
+- Products from six brands: Gucci, Bottega Veneta, Ferragamo, Off-White, Valentino and Versace
 
 The gift card rule is wider than at many stores. It covers both buying a gift card and paying with one.
 
@@ -32,7 +32,7 @@ The gift card rule is wider than at many stores. It covers both buying a gift ca
 | Purchase | Earns? |
 |---|---|
 | Shoes or a handbag from a brand not on the excluded list | Yes, 2% that day |
-| A pair from one of the five excluded brands | No |
+| A pair from one of the six excluded brands | No |
 | The part of an order paid with a VIP reward | No |
 | An order paid with a gift card | No |
 | A gift card | No |
@@ -63,20 +63,20 @@ The posting line says cash back is added to the Rakuten account "today". It stay
 
 - You are paying with a gift card. The purchase earns nothing.
 - You are paying most of the order with VIP rewards.
-- You want one of the five excluded brands.
+- You want one of the six excluded brands.
 - You have a code from outside Rakuten that saves more than 2%.
 - You often send shoes back. Rakuten's help page says returned orders do not earn.
 
 ## Quick answers
 
 **What rate does Rakuten pay at DSW?**
-2% on December 15, 2026, down from 10% on December 14. 10% on December 14, 2026, up from 2% on every morning from December 8 to 13, after 10% on December 7 and 2% from December 2 to 6. Rates change daily.
+{{Rate:DSW}} on {{rateday:DSW}}. {{since:DSW}}
 
 **Does an order paid with a gift card earn cash back?**
 No. The terms exclude gift cards and purchases made with gift cards.
 
 **Which brands are excluded?**
-Gucci, Bottega Veneta, Ferragamo, Off-White and Versace products earn nothing.
+Gucci, Bottega Veneta, Ferragamo, Off-White, Valentino and Versace products earn nothing, by the terms read on {{terms:DSW}}.
 
 ## Not a Rakuten member yet
 

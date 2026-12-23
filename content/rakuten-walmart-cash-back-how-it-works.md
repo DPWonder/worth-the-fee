@@ -1,7 +1,7 @@
 ---
 title: Rakuten Walmart cash back: does it work, and what is excluded?
 slug: rakuten-walmart-cash-back-how-it-works
-description: Rakuten Walmart cash back: none on December 14, 2026, as every morning since November 25, Cyber Monday included. A flat $5 offer was last shown on November 24.
+description: With no rate on Rakuten's page, a Walmart order earns $0. A flat $5 offer was last shown on November 24, 2026.
 topic: rakuten
 cta: rakuten
 checked: 2026-12-14
@@ -102,7 +102,7 @@ Shopping for a TV? Walmart showed no cash back on December 7, 2026; [these store
 ## Quick answers
 
 **Does Rakuten pay a percentage at Walmart?**
-No. On December 14, 2026, the page showed no cash back, as every day since November 25; on November 24 it was a flat $5 on each of up to three orders of $25 or more.
+{{yes:Walmart}}. {{seen:Walmart}} What it showed then was a flat $5 on each of up to three orders of $25 or more.
 
 **Do Walmart groceries earn Rakuten cash back?**
 No. Groceries were on the excluded list of the $5 offer, along with pharmacy, optical and Walmart+ memberships.

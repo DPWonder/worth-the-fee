@@ -73,7 +73,7 @@ The exact cut-off before each payment date is not confirmed here. Rakuten's gene
 **Expedia**
 
 - Only orders completed through Expedia.com count. Bookings through the travel agent portal do not.
-- Event tickets are excluded. The terms of December 3, 2026 excluded cruises too, but Rakuten's list of December 23, 2026 shows 3% for them, so check the page before you book one.
+- Event tickets and cruises are excluded, by the terms read on December 23, 2026. Rakuten's list of December 23, 2026 still shows 3% for cruises. Which of the two wins is not confirmed, so do not count on cash back for a cruise.
 - Coupon codes: the page is not consistent. One line excludes any booking made with a coupon code. Another says only codes not listed on Rakuten void cash back. The cautious reading is to use no code.
 - The page says Rakuten cash back can be combined with One Key member prices and OneKeyCash on eligible bookings.
 

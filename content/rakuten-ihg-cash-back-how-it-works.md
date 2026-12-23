@@ -1,7 +1,7 @@
 ---
 title: Rakuten IHG cash back: does it work, and what is excluded?
 slug: rakuten-ihg-cash-back-how-it-works
-description: Up to 5% on December 16, 2026, down from 10% on Dec 14. Stays paid with points, corporate and group rates, and changes made at the hotel earn nothing.
+description: Stays paid with points, corporate and group rates, and changes made at the hotel earn nothing.
 topic: rakuten
 cta: rakuten
 checked: 2026-12-16
@@ -71,7 +71,7 @@ Card rewards are separate and come on top; see [stacking with card rewards](/rak
 ## Quick answers
 
 **What rate does Rakuten pay at IHG?**
-Up to 5% on December 16, 2026, as on December 15, down from 10% on December 14. 10% on December 14, 2026, up from 6% on December 8 to 13, after up to 5% on December 7. It was 9% on November 25, with a "was 3%" label. Rates change daily.
+{{Rate:IHG}} on {{rateday:IHG}}. {{since:IHG}}
 
 **Do award nights earn cash back?**
 No. Rooms booked and paid for with points are not eligible.

@@ -93,7 +93,7 @@ Rakuten lists Sam's Club with cash back, with its own tiers and a long exclusion
 ## Quick answers
 
 **Does Rakuten give cash back at Costco?**
-No. On December 14, 2026, Rakuten showed no cash back rate at Costco, as every day read since November 24 (labeled "Coupons Only" that day).
+No. No cash back on any of 26 mornings read from November 28 to December 23, 2026.
 
 **Why does a rate appear on Rakuten's Costco Black Friday page?**
 The rates there are for other stores listed as similar to Costco. The Costco entry itself showed coupons only.

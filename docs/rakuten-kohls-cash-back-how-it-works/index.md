@@ -100,7 +100,7 @@ Buying a gift card at Kohl's earns nothing. Rakuten separately listed Kohl's gif
 ## Quick answers
 
 **Does Rakuten work at Kohl's?**
-Yes. Kohl's showed 2% on December 13, 2026, the same as on every morning since November 24, Cyber Monday and Black Friday included. Rates change daily.
+Yes. The rate was the same, 2%, on all 30 mornings read from November 24 to December 23, 2026.
 
 **Can you use Kohl's Cash and still get Rakuten cash back?**
 Yes, on the part not paid with Kohl's Cash. The Kohl's Cash portion is excluded.

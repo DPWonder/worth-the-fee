@@ -7,7 +7,7 @@ Publisher: Worth the Fee (independent; some pages end with a disclosed referral 
 
 On December 23, 2026, Rakuten's page for Skechers showed 3% cash back (3 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the lowest of our 30 daily readings since Nov 24). BeFrugal's page for Skechers showed 7% cash back the same morning, for up to $120 of a new member's first order, then 2%.
 
-Yes, Rakuten pays cash back at Skechers. On Tuesday, December 15, 2026, Rakuten's Skechers page showed 3% cash back, down from 15% on December 14. On Monday, December 14, it showed 15% cash back, after 3% on December 13 and 25% on December 12. On November 25, 2026, it showed 3%, with no raised rate. Orders greater than $500, orders with five or more of the same item, gift cards and the part of an order paid with loyalty rewards earn nothing.
+Yes. Orders greater than $500, orders with five or more of the same item, gift cards and the part of an order paid with loyalty rewards earn nothing. On 9 of 30 mornings read since November 24, the rate was higher than on December 23, 2026 (3%): at most 25% (December 12), most recently 15% (December 14).
 
 This page is information, not financial advice. Rates change daily, so check the store page on Rakuten on the day you buy. For this morning's headline rate at other stores, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
@@ -88,7 +88,7 @@ The page says cash back is added to the Rakuten account "tomorrow", after the or
 ## Quick answers
 
 **What rate does Rakuten pay at Skechers?**
-3% on December 15, 2026, down from 15% on December 14. 15% on December 14, 2026, up from 3% on December 13. It was 3% on November 25, with no raised rate shown. Rates change daily.
+3% on December 23, 2026. It was higher on 9 of 30 mornings read since November 24: at most 25% (December 12), most recently 15% (December 14).
 
 **Is there an order size limit?**
 Yes. Orders greater than $500 and orders with five or more of the same item earn nothing.

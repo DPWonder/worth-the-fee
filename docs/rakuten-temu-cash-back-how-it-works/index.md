@@ -7,7 +7,7 @@ Publisher: Worth the Fee (independent; some pages end with a disclosed referral 
 
 On December 23, 2026, Rakuten's page for Temu showed 2% cash back (2 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the same on all 30 days we read it since Nov 24). BeFrugal's page for Temu showed up to 45% cash back the same morning, for new Temu customers, 6% for repeat customers.
 
-Yes, on Temu's website only. On Monday, December 14, 2026, Rakuten's Temu page showed 2% cash back, the same as on every morning since November 24, paid on orders up to a maximum cart size of $250. Orders placed in the Temu app, phones, tablets, laptops and any order with items put in the cart before clicking through Rakuten are excluded.
+Yes, on Temu's website only, and on orders up to a maximum cart size of $250. Orders placed in the Temu app, phones, tablets, laptops and any order with items put in the cart before clicking through Rakuten are excluded. The rate was the same, 2%, on all 30 mornings read from November 24 to December 23, 2026.
 
 This page is information, not financial advice. Rates change daily, so check the store page on Rakuten on the day you buy. For this morning's headline rate here and at other stores, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
@@ -110,7 +110,7 @@ Online purchases typically take 3 to 14 weeks to be confirmed, then are paid on 
 ## Quick answers
 
 **What rate does Rakuten pay at Temu?**
-2% on December 14, 2026, the same as every morning since November 24, on orders up to a $250 cart. Rates change daily.
+2% on December 23, 2026. It was the same on all 30 mornings read since November 24. It is paid on orders up to a $250 cart.
 
 **Do Temu app orders earn Rakuten cash back?**
 No. Rakuten's terms exclude orders placed using the Temu app. The order must be completed on Temu's website.

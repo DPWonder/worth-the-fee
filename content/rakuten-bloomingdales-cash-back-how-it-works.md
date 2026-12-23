@@ -1,7 +1,7 @@
 ---
 title: Rakuten Bloomingdale's cash back: does it work, and what is excluded?
 slug: rakuten-bloomingdales-cash-back-how-it-works
-description: 2% on December 17, 2026, down from 10% on Dec 16. Gift cards, phone orders, 5 or more of one item earn nothing.
+description: Gift cards, phone orders, 5 or more of one item earn nothing.
 topic: rakuten
 cta: rakuten
 checked: 2026-12-17
@@ -115,7 +115,7 @@ For every store's rate this morning, see [Rakuten rates today, by store](/rakute
 ## Quick answers
 
 **What rate does Rakuten pay at Bloomingdale's?**
-2% on December 17, 2026, down from 10% on December 16. 10% on December 14, 2026, the same as December 13, after 2% on December 12, up to 10% on December 11 and 2% on December 9 and 10. Rates change daily.
+{{Rate:Bloomingdale's}} on {{rateday:Bloomingdale's}}. {{since:Bloomingdale's}}
 
 **Do phone orders earn cash back?**
 No. Phone orders and orders through a style advisor or customer service are excluded.

@@ -97,7 +97,7 @@ The listing says cash back is added to the Rakuten account the same day. Online 
 ## Quick answers
 
 **What rate does Rakuten pay at Target?**
-1% on listed categories on December 13, 2026, the same as every day since November 24, Black Friday and Cyber Monday included. Rates change daily.
+1% on December 23, 2026. It was the same on all 30 mornings read since November 24. It is paid on the categories Rakuten lists.
 
 **Did Rakuten raise the Target rate for Black Friday or Cyber Monday?**
 No. Every morning reading from November 24 to December 1, 2026, was 1%.

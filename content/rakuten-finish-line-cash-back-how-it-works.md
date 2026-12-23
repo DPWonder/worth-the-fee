@@ -7,7 +7,7 @@ cta: rakuten
 checked: 2026-12-22
 ---
 
-Yes. On Tuesday, December 22, 2026, Rakuten's Finish Line page showed 8% cash back, up from 2% on December 21. On Saturday, December 19, 2026, Rakuten's Finish Line page showed 2% cash back, down from 8% on December 18. On Tuesday, December 15, 2026, Rakuten's Finish Line page showed 8% cash back, down from 10% on December 14. On Monday, December 14, it showed 10% cash back, after 2% on December 11 to 13 and 8% on December 8 to 10. On December 3, 2026, it showed 8%, marked "was 2%", the highest rate among the 19 shoe and sportswear stores this site reads apart from Under Armour's one-day 20%. Jordan shoes, Dunks, white-on-white Nike Air Force 1s, select launches, orders placed in the Finish Line app and gift cards earn nothing.
+{{yes:Finish Line}}. Jordan shoes, Dunks, white-on-white Nike Air Force 1s, select launches, orders placed in the Finish Line app and gift cards earn nothing. {{seen:Finish Line}}
 
 This page is information, not financial advice. Rates change daily, so check Finish Line's page on Rakuten on the day you buy. For this morning's rate at every store this site reads, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
@@ -121,7 +121,7 @@ Joining costs nothing; the one fee in the terms is covered in [is Rakuten free](
 ## Quick answers
 
 **What rate does Rakuten pay at Finish Line?**
-8% on December 22, 2026, up from 2% on December 21. 2% on December 19, 2026, down from 8% on December 18. 8% on December 15, 2026, down from 10% on December 14. 10% on December 14, 2026, up from 2% on December 11 to 13. It was 8% on December 2 to 4, 15% on Cyber Monday and 10% on December 1.
+{{Rate:Finish Line}} on {{rateday:Finish Line}}. {{since:Finish Line}}
 
 **Do Jordans earn Rakuten cash back at Finish Line?**
 No. Jordan shoes, Dunks, white/white Air Force 1s and select launches are excluded.

@@ -85,7 +85,7 @@ The posting line says cash back is added to the Rakuten account "in a few days".
 ## Quick answers
 
 **What rate does Rakuten pay at Newegg?**
-1% on December 14, 2026, the same as every morning since November 24. Rates change daily.
+1% on December 23, 2026. It was the same on all 30 mornings read since November 24.
 
 **Which Newegg promo codes cancel cash back?**
 Codes that begin with EMC, EMP, NAF, DYN, MBLN, B2BEMC or BTE. Other outside codes may void it.

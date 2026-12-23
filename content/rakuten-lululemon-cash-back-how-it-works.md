@@ -1,7 +1,7 @@
 ---
 title: Rakuten Lululemon cash back: does it work, and what works instead?
 slug: rakuten-lululemon-cash-back-how-it-works
-description: Not on December 14, 2026: Rakuten's lululemon page read "No Cash Back", as on every morning since Nov 24. eGift cards from Giftcards.com showed 3% on Nov 24.
+description: With no rate on Rakuten's page, a lululemon order earns $0; eGift cards from Giftcards.com are a separate listing.
 topic: rakuten
 cta: rakuten
 checked: 2026-12-14

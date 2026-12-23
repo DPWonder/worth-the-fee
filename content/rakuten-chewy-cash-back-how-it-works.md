@@ -1,7 +1,7 @@
 ---
 title: Rakuten Chewy cash back: does it work, and what is excluded?
 slug: rakuten-chewy-cash-back-how-it-works
-description: Yes: 2% on December 14, 2026, as every morning since Dec 11, after 4% on Dec 8-10. Prescriptions, flea and tick, gift cards and Autoship earn nothing.
+description: Prescriptions, flea and tick, gift cards and Autoship earn nothing.
 topic: rakuten
 cta: rakuten
 checked: 2026-12-14
@@ -113,7 +113,7 @@ For every store's rate this morning, see [Rakuten rates today, by store](/rakute
 ## Quick answers
 
 **What rate does Rakuten pay at Chewy?**
-2% on December 14, 2026, the same as every morning since December 11, after 4% on December 8 to 10, 2% on December 7 and 6% on December 5 and 6. It was 15% on Cyber Monday.
+{{Rate:Chewy}} on {{rateday:Chewy}}. {{since:Chewy}}
 
 **Do Autoship orders earn cash back?**
 The first Autoship order does. Later Autoship orders do not.

@@ -1,13 +1,13 @@
 ---
 title: Rakuten Instacart cash back: does it work, and what is excluded?
 slug: rakuten-instacart-cash-back-how-it-works
-description: 1% on December 14, 2026, as every morning since Nov 24. Instacart app orders earn nothing, and neither do alcohol, fees, tips or Instacart+.
+description: Instacart app orders earn nothing, and neither do alcohol, fees, tips or Instacart+.
 topic: rakuten
 cta: rakuten
 checked: 2026-12-14
 ---
 
-Yes, but not in the Instacart app. On Monday, December 14, 2026, Rakuten's Instacart page showed 1% cash back, the same as on every morning since November 24; on November 25, 2026, it showed no raised rate. The biggest exclusion is how the order is placed: purchases made directly through the Instacart mobile app earn nothing, and alcohol, gift cards, taxes, delivery fees and tips are excluded too.
+Yes, but not in the Instacart app. The biggest exclusion is how the order is placed: purchases made directly through the Instacart mobile app earn nothing, and alcohol, gift cards, taxes, delivery fees and tips are excluded too. {{seen:Instacart}}
 
 This page is information, not financial advice. Rates change daily, so check the store page on Rakuten on the day you buy. For this morning's headline rate at other stores, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
@@ -17,12 +17,7 @@ The page showed 1% with no "was" label, so 1% is the plain rate. No category tab
 
 ## Where the order must be placed
 
-This is the rule most likely to cost a shopper the cash back. The terms say cash back is only available on orders placed:
-
-- on Instacart.com, or
-- through the Rakuten app, when it sends the shopper to Instacart's mobile web site.
-
-Two kinds of order are named as not eligible:
+This is the rule most likely to cost a shopper the cash back. The terms, read on {{terms:Instacart}}, name two kinds of order that earn nothing:
 
 - Purchases made directly through the Instacart mobile app.
 - Orders placed through stores that are powered by Instacart. That means a grocer's own site or app that runs on Instacart.
@@ -80,7 +75,7 @@ The posting line says cash back is added to the Rakuten account "tomorrow". Paym
 ## Quick answers
 
 **What rate does Rakuten pay at Instacart?**
-1% on December 14, 2026, the same as every morning since November 24. Rates change daily.
+{{Rate:Instacart}} on {{rateday:Instacart}}. {{since:Instacart}}
 
 **Does an order in the Instacart app earn cash back?**
 No. Purchases made directly through the Instacart mobile app are excluded.

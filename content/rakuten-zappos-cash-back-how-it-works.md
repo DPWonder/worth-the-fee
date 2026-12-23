@@ -1,7 +1,7 @@
 ---
 title: "Rakuten Zappos cash back: does it work, and what is excluded?"
 slug: rakuten-zappos-cash-back-how-it-works
-description: 2% on December 15, 2026, down from 10% on Dec 14. Birkenstock, VRSNL, gift cards, gift-card-paid orders and Final Sale over 50% off earn nothing.
+description: Birkenstock, VRSNL, gift cards, gift-card-paid orders and Final Sale over 50% off earn nothing.
 topic: rakuten
 cta: rakuten
 checked: 2026-12-15
@@ -78,7 +78,7 @@ The posting line says cash back is added to the Rakuten account "tomorrow". Raku
 ## Quick answers
 
 **What rate does Rakuten pay at Zappos?**
-2% on December 15, 2026, down from 10% on December 14. 10% on December 14, 2026, the same since December 11, up from 2% on December 8 to 10. It was 2% on November 25, with no raised rate shown. Rates change daily.
+{{Rate:Zappos}} on {{rateday:Zappos}}. {{since:Zappos}}
 
 **Do Birkenstock sandals earn cash back at Zappos?**
 No. Birkenstock purchases are on the excluded list, along with VRSNL.

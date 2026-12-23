@@ -101,7 +101,7 @@ The posting line on the page says cash back is added to the Rakuten account with
 ## Quick answers
 
 **What rate does Rakuten pay at PetSmart?**
-2% on December 14, 2026, down from 6% on December 12 to 13. It was also 10% on November 24, against a usual 2%. Rates change daily.
+2% on December 23, 2026. It was higher on 17 of 30 mornings read since November 24: at most 20% (November 30), most recently 6% (December 13).
 
 **Do PetSmart Autoship orders earn cash back?**
 The first Autoship order does. Later Autoship orders do not.

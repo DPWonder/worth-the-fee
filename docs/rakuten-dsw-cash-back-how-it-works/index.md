@@ -7,7 +7,7 @@ Publisher: Worth the Fee (independent; some pages end with a disclosed referral 
 
 On December 23, 2026, Rakuten's page for DSW showed 2% cash back (2 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the lowest of our 30 daily readings since Nov 24). BeFrugal's page for DSW showed up to 7% cash back the same morning, for a new member's first order (at most $6 extra), then up to 2%.
 
-Yes. On Tuesday, December 15, 2026, Rakuten's DSW page showed 2% cash back, down from 10% on December 14. On Monday, December 14, it showed 10% cash back, up from 2% on every morning from December 8 to 13, after 10% on December 7 and 2% on every morning from December 2 to 6. The part of an order paid with rewards, gift cards and purchases made with gift cards, and five named luxury brands earn nothing.
+Yes. The part of an order paid with rewards, gift cards and purchases made with gift cards, and six named luxury brands earn nothing. On 8 of 30 mornings read since November 24, the rate was higher than on December 23, 2026 (2%): at most 15% (November 30), most recently 10% (December 14).
 
 This page is information, not financial advice. Rates change daily, so check the store page on Rakuten on the day you buy. For this morning's headline rate at other stores, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
@@ -23,7 +23,7 @@ Rakuten's terms for DSW list these as earning nothing:
 - The portion of an order paid for with rewards
 - Gift cards
 - Purchases made with gift cards
-- Products from five brands: Gucci, Bottega Veneta, Ferragamo, Off-White and Versace
+- Products from six brands: Gucci, Bottega Veneta, Ferragamo, Off-White, Valentino and Versace
 
 The gift card rule is wider than at many stores. It covers both buying a gift card and paying with one.
 
@@ -32,7 +32,7 @@ The gift card rule is wider than at many stores. It covers both buying a gift ca
 | Purchase | Earns? |
 |---|---|
 | Shoes or a handbag from a brand not on the excluded list | Yes, 2% that day |
-| A pair from one of the five excluded brands | No |
+| A pair from one of the six excluded brands | No |
 | The part of an order paid with a VIP reward | No |
 | An order paid with a gift card | No |
 | A gift card | No |
@@ -63,24 +63,24 @@ The posting line says cash back is added to the Rakuten account "today". It stay
 
 - You are paying with a gift card. The purchase earns nothing.
 - You are paying most of the order with VIP rewards.
-- You want one of the five excluded brands.
+- You want one of the six excluded brands.
 - You have a code from outside Rakuten that saves more than 2%.
 - You often send shoes back. Rakuten's help page says returned orders do not earn.
 
 ## Does a first order at DSW count toward Rakuten's $50 bonus?
 
-**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed 2% at DSW on December 23, 2026: a $100 order earns $2.00 in cash back and more than covers the $50 to spend. At DSW, gift cards, orders paid with a gift card, the part paid with rewards and five named luxury brands earn nothing. What earns nothing does not count toward the bonus. The same goes for an order paid with a gift card, so use a card of your own for this order. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
+**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed 2% at DSW on December 23, 2026: a $100 order earns $2.00 in cash back and more than covers the $50 to spend. At DSW, gift cards, orders paid with a gift card, the part paid with rewards and six named luxury brands earn nothing. What earns nothing does not count toward the bonus. The same goes for an order paid with a gift card, so use a card of your own for this order. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
 
 ## Quick answers
 
 **What rate does Rakuten pay at DSW?**
-2% on December 15, 2026, down from 10% on December 14. 10% on December 14, 2026, up from 2% on every morning from December 8 to 13, after 10% on December 7 and 2% from December 2 to 6. Rates change daily.
+2% on December 23, 2026. It was higher on 8 of 30 mornings read since November 24: at most 15% (November 30), most recently 10% (December 14).
 
 **Does an order paid with a gift card earn cash back?**
 No. The terms exclude gift cards and purchases made with gift cards.
 
 **Which brands are excluded?**
-Gucci, Bottega Veneta, Ferragamo, Off-White and Versace products earn nothing.
+Gucci, Bottega Veneta, Ferragamo, Off-White, Valentino and Versace products earn nothing, by the terms read on December 23, 2026.
 
 ## Not a Rakuten member yet
 

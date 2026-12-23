@@ -55,7 +55,7 @@ It can come one date earlier: Rakuten's help page says a payment includes all ca
 
 - Changing the booking. Rakuten's travel article says: "Any changes made to your reservation or booking will void Cash Back." That covers dates, room type and flight times.
 - Canceling.
-- Using a coupon code that Rakuten did not list. On Priceline and Hotels.com, any coupon code voids it.
+- Using a coupon code that Rakuten did not list. Priceline, Hotels.com and Expedia pay nothing on a booking made with any coupon code.
 - Booking by phone or through a business version of the store.
 - Paying with points. IHG's listing excludes stays paid with points and corporate or group rates.
 

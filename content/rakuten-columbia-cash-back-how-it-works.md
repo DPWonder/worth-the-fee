@@ -88,7 +88,7 @@ The posting line says cash back is added to the Rakuten account "tomorrow". Paym
 ## Quick answers
 
 **What rate does Rakuten pay at Columbia?**
-2% on December 14, 2026, the same as every morning since December 6. It was 22% on December 5, shown as "was 2%" on Rakuten's Big Deal Reveal day for Columbia, and 2% on November 25 and December 1 to 4. Rates change daily.
+{{Rate:Columbia}} on {{rateday:Columbia}}. {{since:Columbia}}
 
 **Do sale items at Columbia earn cash back?**
 The terms do not exclude sale items. On December 5, 2026 every sale offer on the page carried the 22% rate.

@@ -70,9 +70,9 @@ Twelve set a quantity limit. Some name it: Tarte excludes 6 or more units of one
 
 ## Does clearance or final sale earn Rakuten cash back?
 
-At most stores yes, by their terms. It earns nothing at five of the 212 stores whose Rakuten terms this site read from December 20 to 23, 2026: Jos. A. Bank and Men's Wearhouse (clearance), Birkenstock (Last Chance), Pandora (Limited Time, Last Chance, Final Sale) and Zappos (Final Sale more than 50% off). By terms read earlier, also not at [Academy Sports](/rakuten-academy-sports-cash-back-how-it-works/) (clearance, sale items, Hot Deals), [H&M](/rakuten-hm-cash-back-how-it-works/) (sale items) and [Stanley](/rakuten-stanley-cup-cash-back-vs-yeti/) (Last Call, some sale items).
+At most stores yes, by their terms. It earns nothing at eight of the 235 stores whose Rakuten terms this site read from December 20 to 23, 2026: [Academy Sports](/rakuten-academy-sports-cash-back-how-it-works/) (clearance, sale items, Hot Deals), [H&M](/rakuten-hm-cash-back-how-it-works/) (sale items), [Stanley](/rakuten-stanley-cup-cash-back-vs-yeti/) (Last Call, some sale items), Jos. A. Bank and Men's Wearhouse (clearance), Birkenstock (Last Chance), Pandora (Limited Time, Last Chance, Final Sale) and Zappos (Final Sale more than 50% off).
 
-The other 207 do not name clearance or final sale. Cash back is then figured on the price after the discount, unless a store rules discounted orders out, as The North Face does. Men's Wearhouse contradicts itself: its rate list gave clearance 2% on December 23. An outside coupon code may void cash back anywhere.
+The other 227 do not name clearance or final sale. Cash back is then figured on the price after the discount, unless a store rules discounted orders out, as The North Face does. Men's Wearhouse contradicts itself: its rate list gave clearance 2% on December 23. An outside coupon code may void cash back anywhere.
 
 Outlet and refurbished goods, same reading:
 
@@ -129,7 +129,7 @@ Usually not. {{gift:out}} of the {{gift:of}} stores whose terms this site has re
 Yes. 23 of 75 stores say an outside code voids it and 32 say it may.
 
 **Does clearance or final sale earn Rakuten cash back?**
-At most stores yes, by their terms. Not at Jos. A. Bank or Men's Wearhouse (clearance), Birkenstock (Last Chance), Pandora (Limited Time, Last Chance, Final Sale) or Zappos (Final Sale more than 50% off), read December 20 to 23, 2026, nor at Academy Sports, H&M and Stanley by terms read earlier.
+At most stores yes, by their terms. Not at Academy Sports (clearance, sale items), H&M (sale items), Stanley (Last Call), Jos. A. Bank or Men's Wearhouse (clearance), Birkenstock (Last Chance), Pandora (Limited Time, Last Chance, Final Sale) or Zappos (Final Sale more than 50% off), read December 20 to 23, 2026.
 
 ## Sources
 

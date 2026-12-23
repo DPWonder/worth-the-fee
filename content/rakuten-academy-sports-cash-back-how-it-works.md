@@ -1,13 +1,13 @@
 ---
 title: Rakuten Academy Sports cash back: does it work, and what is excluded?
 slug: rakuten-academy-sports-cash-back-how-it-works
-description: 2% on December 14, 2026, the same since Dec 8, after 10% on Dec 7. Clearance, sale items, Hot Deals, firearms, ammunition and gift cards earn nothing.
+description: Clearance, sale items, Hot Deals, firearms, ammunition and gift cards earn nothing.
 topic: rakuten
 cta: rakuten
 checked: 2026-12-14
 ---
 
-Yes, but only on part of the store. On Monday, December 14, 2026, Rakuten's Academy Sports & Outdoors page showed 2% cash back, the same since December 8, down from 10% on December 7. On November 25, 2026, it showed 2%, with no raised rate. Clearance and sale items, Hot Deals, firearms, ammunition and gift cards earn nothing.
+Yes, but only on part of the store. Clearance and sale items, Hot Deals, firearms, ammunition, firearm-related items and gift cards earn nothing. {{seen:Academy Sports}}
 
 This page is information, not financial advice. Rates change daily, so check the store page on Rakuten on the day you buy. For this morning's headline rate at other stores, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
@@ -29,6 +29,7 @@ Rakuten's terms for Academy list these as earning nothing:
 - Hot Deals
 - Firearms
 - Ammunition
+- Firearm-related items (the terms do not say which items count)
 - Gift cards
 - Orders Academy deems to be for reselling
 
@@ -45,7 +46,7 @@ The terms do not define "sale items" or "Hot Deals". Whether an item with a lowe
 | Regular-price item, ordered online after a Rakuten click | Yes, 2% |
 | Clearance or sale item | No |
 | Hot Deals item | No |
-| Firearms and ammunition | No |
+| Firearms, ammunition and firearm-related items | No |
 | Gift card | No |
 
 At 2%, a $100 order of regular-price items earns $2.00. A $100 order of sale items earns $0 under the terms.
@@ -71,7 +72,7 @@ The posting line says cash back is added to the Rakuten account "tomorrow". Paym
 ## Who should skip it
 
 - Your cart is mostly clearance, sale or Hot Deals items. The terms say they earn nothing.
-- You are buying firearms, ammunition or a gift card.
+- You are buying firearms, ammunition, firearm-related items or a gift card.
 - You live in Alaska, California, Hawaii or a U.S. territory. Academy does not ship there.
 - You are shopping Black Friday doorbusters and expect 2% on them. That is not confirmed.
 - You shop in an Academy store. The rate is for online orders.
@@ -79,13 +80,13 @@ The posting line says cash back is added to the Rakuten account "tomorrow". Paym
 ## Quick answers
 
 **What rate does Rakuten pay at Academy Sports?**
-2% on December 14, 2026, the same since December 8, down from 10% on December 7. It was 2% on November 25, with no raised rate shown. Rates change daily.
+{{Rate:Academy Sports}} on {{rateday:Academy Sports}}. {{since:Academy Sports}}
 
 **Do sale items earn cash back at Academy?**
 The terms say no. Clearance items, sale items and Hot Deals are excluded.
 
 **Do firearms and ammunition earn cash back?**
-No. Both are named in the exclusions, along with gift cards.
+No. Both are named in the exclusions, along with firearm-related items and gift cards. The terms do not say which items count as firearm-related.
 
 ## Not a Rakuten member yet
 

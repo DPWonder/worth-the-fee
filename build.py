@@ -28,6 +28,7 @@ import extras_compare
 import extras_streaks
 import extras_reveal
 import extras_reported
+import extras_seen
 import extras_search
 import extras_tools
 import next_terms
@@ -966,6 +967,7 @@ def live_tokens(text, where=""):
         return text
     text = extras_reported.tokens(text, where)   # a raised-rate day another site has reported, before, on and after it (owner 2026-12-23); first, because {{until:}} may hold one
     text = extras_claims.tokens(text, where)   # how long each store lets a member report missing cash back (owner 2026-12-22)
+    text = extras_seen.tokens(text, where)   # a store's own readings as one sentence, in place of the typed history (owner 2026-12-23)
     text = extras_gift.tokens(text, where)   # which stores pay nothing on what is paid with a gift card (owner 2026-12-23)
     text = extras_fsa.tokens(text)   # how many FSA plans name which day (owner 2026-12-23)
     text = terms_seen.tokens(text)   # the newest morning on which a store's terms were still the text a person compared with the page (owner 2026-12-23)
@@ -3511,7 +3513,7 @@ SHORT_HERE = {
     "Target": "clothing, jewelry, beauty, personal care, baby gear, furniture, kitchen, bath and home decor earn; groceries, electronics, toys, medicines, household essentials, small appliances, diapers, gift cards and Drive Up orders earn nothing",
     "Skechers": "orders over $500, orders with 5 or more of the same item, gift cards and the part paid with loyalty rewards earn nothing",
     "Temu": "phones, tablets, laptops, orders placed in the Temu app and carts filled before the click from Rakuten earn nothing, and the terms name a cart of at most $250",
-    "Instacart": "orders placed in the Instacart app, memberships, alcohol, gift cards, taxes, delivery fees and tips earn nothing",
+    "Instacart": "orders placed in the Instacart app or at stores powered by Instacart, memberships, alcohol, gift cards, taxes, delivery fees and tips earn nothing",
     "Lowe's": "lumber, decking, installation orders and gift cards earn nothing",
     "Old Navy": "gift cards, Joseph Altuzarra items and the part paid with reward points earn nothing",
     "Gap": "collabs, Gap Home, gift cards, items from third-party sellers and the part paid with reward points earn nothing",
@@ -3528,19 +3530,19 @@ SHORT_HERE = {
     "The North Face": "\"Icon & Core\" products such as the Nuptse, Denali and Basecamp Duffel, gift cards and orders over $2,000 earn nothing, and neither does an order with a coupon code",
     "Levi's": "gift cards, collaboration collections, bulk orders and the part paid with rewards earn nothing",
     "Crocs": "orders for resale, orders outside the US site and anything paid for with a gift card earn nothing",
-    "DSW": "gift cards, orders paid with a gift card, the part paid with rewards and five named luxury brands earn nothing",
+    "DSW": "gift cards, orders paid with a gift card, the part paid with rewards and six named luxury brands earn nothing",
     "H&M": "sale items, shipping, gift cards and Rabanne items earn nothing",
     "J.Crew": "gift cards, gift wrapping, monogramming and orders with a 6-digit numeric coupon code earn nothing",
-    "Academy Sports": "clearance and sale items, Hot Deals, firearms, ammunition and gift cards earn nothing",
+    "Academy Sports": "clearance and sale items, Hot Deals, firearms, ammunition, firearm-related items and gift cards earn nothing",
     "Ace Hardware": "delivery and assembly charges and gift cards, bought or redeemed, earn nothing",
     "Banana Republic": "gift cards, the Peter Do Collection, Banana Republic Home and the part paid with reward points earn nothing",
     "Bloomingdale's": "gift cards, phone orders, orders through a style advisor and orders with 5 or more of the same item earn nothing",
     "Nautica": "orders treated as resale or bulk orders earn nothing",
-    "New Balance": "limited releases, collaborations, gift cards, bought or redeemed, and orders for resale earn nothing",
+    "New Balance": "the models 204L, 327, 530, 574, 574 Core, 9060 and 9060R, limited releases, collaborations, gift cards, bought or redeemed, and orders for resale earn nothing",
     "Ray-Ban": "gift cards earn nothing",
     "Saks Fifth Avenue": "jewelry, gift cards and orders placed with an associate discount earn nothing",
     "Shein": "gift cards, bought or redeemed, subscriptions and the part paid with reward points earn nothing",
-    "Tractor Supply": "the part paid with a gift card earns nothing",
+    "Tractor Supply": "the part paid with a gift card or with rewards earns nothing",
     "Zappos": "Birkenstock and VRSNL items, gift cards, orders paid with a gift card and Final Sale items more than 50% off earn nothing",
     # from the terms on Rakuten's page for the store, read December 23, 2026 (research/terms-read.csv; all_ran.py names a store when its terms change)
     "Dell": "Dell Outlet and refurbished computers, business, education and employee orders, preorders, warranties, gift cards and orders using Dell Rewards earn nothing, and the code Dell sends for joining its emails voids the cash back",
@@ -4015,10 +4017,21 @@ def home_answers():
     home.write_text(text)
 
 
+_CARD = {}
+
+
+def card_text(p):
+    """The line under a page's title in a list on another page: a store page's is this morning's, like its own description (owner 2026-12-23:
+    99 pages showed their readers a neighbor's rate of the day somebody last typed it)."""
+    if p["slug"] not in _CARD:
+        _CARD[p["slug"]] = re.sub(r" The rest of the page was checked [^.]+\.$", "", page_summary(p))
+    return _CARD[p["slug"]]
+
+
 def qcard(p):
     t = TOPICS[p["topic"]]
     return (f'<a class="qcard" href="{BASE}{p["slug"]}/"><span class="tag">{esc(t["label"])}</span>'
-            f'<strong>{esc(p["title"])}</strong><span class="desc">{esc(p["description"])}</span>'
+            f'<strong>{esc(p["title"])}</strong><span class="desc">{esc(card_text(p))}</span>'
             f'<span class="more">Read the answer &rarr;</span></a>')
 
 
@@ -5296,7 +5309,7 @@ _DATES = re.compile(rb"\d{4}-\d{2}-\d{2}(?:T[\d:.]+Z?)?|\d{8}|(?:Jan|Feb|Mar|Apr
                     rb"|(?:Mon|Tues|Wednes|Thurs|Fri|Satur|Sun)day")
 
 
-_ASK = re.compile(rb'<div class="wrap narrow"><div class="ask".*?</script>|<p class="fine firstorder">.*?</p>(?:<script>.*?</script>)?', re.S)
+_ASK = re.compile(rb'<section class="related">.*?</section>|<div class="wrap narrow"><div class="ask".*?</script>|<p class="fine firstorder">.*?</p>(?:<script>.*?</script>)?', re.S)
 
 
 def retired_pages():
@@ -6056,13 +6069,14 @@ b.addEventListener('click',function(){{try{{localStorage.setItem('wtf_noga','1')
     # Owner 2026-12-22: a script or style that sits in every page is not news. Its repair would have told Bing and IndexNow that
     # 600 pages are new and pushed the pages that did change out of the day's quota. Compared: the page without its code
     # (structured data stays in). The sitemap has done the same since 2026-12-05 (static_lastmod). The question box at the foot
-    # is left out too: a new contact address in it would have reported 600 pages (owner 2026-12-22).
+    # is left out too: a new contact address in it would have reported 600 pages (owner 2026-12-22). And the cards of other pages at the
+    # foot: they carry the neighbor's rate of the morning since 2026-12-23, which is news of that page, not of this one.
     bare = lambda x: _CODE.sub(b"", _ASK.sub(b"", x))
     old = published_texts([before[u + "index.html"] for u in changed if u + "index.html" in before])
     quiet = {u for u in changed if before.get(u + "index.html") in old
              and bare(old[before[u + "index.html"]]) == bare((OUT / u / "index.html").read_bytes())}
     if quiet:
-        print(f"{len(quiet)} pages differ only in their scripts, styles, menu, footer or question box: not reported to search engines")
+        print(f"{len(quiet)} pages differ only in their scripts, styles, menu, footer, question box or the cards of other pages: not reported to search engines")
     changed = [u for u in changed if u not in quiet]
     (ROOT / "changed-urls.txt").write_text("".join(SITE + u + "\n" for u in changed))
     # Owner 2026-12-22: a hand-written page that is closed to Google only (googlebot noindex) is open to Bing and to the assistants, but its news never

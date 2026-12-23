@@ -7,7 +7,7 @@ Publisher: Worth the Fee (independent; some pages end with a disclosed referral 
 
 On December 23, 2026, Rakuten's page for H&M showed 2% cash back (2 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the lowest of our 30 daily readings since Nov 24). BeFrugal's page for H&M showed no cash back the same morning.
 
-Yes, on full-price items. On Monday, December 14, 2026, Rakuten's H&M page showed 2% cash back, the same as on every morning since December 1, after 6% from November 27 to 30. On November 25, 2026, it showed 2%, with no raised rate two days before Black Friday. The biggest exclusion is sale items, which earn nothing; shipping, gift cards and Rabanne items are excluded too.
+Yes, on full-price items. The biggest exclusion is sale items, which earn nothing; shipping, gift cards and Rabanne items are excluded too. On 4 of 30 mornings read since November 24, the rate was higher than on December 23, 2026 (2%): at most 6%, last on November 30.
 
 This page is information, not financial advice. Rates change daily, so check the store page on Rakuten on the day you buy. For this morning's headline rate at other stores, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
@@ -82,7 +82,7 @@ The page says cash back is added to the Rakuten account within one week. Payment
 ## Quick answers
 
 **What rate does Rakuten pay at H&M?**
-2% on December 14, 2026, the same as every morning since December 1. It was 6% from November 27 to 30. Rates change daily.
+2% on December 23, 2026. It was higher on 4 of 30 mornings read since November 24: at most 6%, last on November 30.
 
 **Do sale items earn cash back?**
 No. Sale items are on the excluded list. The terms do not define the phrase.

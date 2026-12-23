@@ -7,7 +7,7 @@ Publisher: Worth the Fee (independent; some pages end with a disclosed referral 
 
 On December 23, 2026, Rakuten's page for Samsung showed up to 3% cash back (up to 3 Membership Rewards points per dollar if your Rakuten account is set to Amex points; our 30 daily readings since Nov 24 range from up to 2% to up to 6%). BeFrugal's page for Samsung showed 7% cash back the same morning, for up to $120 of a new member's first order, then 2%.
 
-Yes. On Monday, December 14, 2026, Rakuten's Samsung page showed up to 3% cash back, the same since December 9, after up to 2% on December 7 to 8 and up to 6% on December 1 to 6. On November 21, 2026, it showed 2%, with phones, TVs and appliances all listed at that rate. Cash back is paid only on the amount left after trade-in credit or Samsung Rewards, and Employee Perks orders, memory, Samsung Care+ and gift cards earn nothing.
+Yes. Cash back is paid only on the amount left after trade-in credit or Samsung Rewards, and Employee Perks orders, memory, Samsung Care+ and gift cards earn nothing. On 13 of 30 mornings read since November 24, the rate was higher than on December 23, 2026 (up to 3%): at most 6%, last on December 6.
 
 This page is information, not financial advice. Rates change daily, so check the store page on Rakuten on the day you buy. For this morning's headline rate here and at other stores, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
@@ -109,7 +109,7 @@ On December 7, 2026, Samsung TVs earned 1% on Samsung's own store against 10% fo
 ## Quick answers
 
 **What rate does Rakuten pay at Samsung.com?**
-Up to 3% on December 14, 2026, the same since December 9, up from up to 2% on December 7 to 8. Rates change daily.
+Up to 3% on December 23, 2026. It was higher on 13 of 30 mornings read since November 24: at most 6%, last on December 6.
 
 **Do Galaxy phones earn cash back?**
 Mobile phones are listed at 2%. With a trade-in, cash back counts only the amount paid after the credit.

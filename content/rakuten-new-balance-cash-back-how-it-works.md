@@ -1,17 +1,17 @@
 ---
 title: Rakuten New Balance cash back: does it work, and what is excluded?
 slug: rakuten-new-balance-cash-back-how-it-works
-description: 3% on December 15, 2026, down from 10% on Dec 14. Limited releases, collaborations, gift cards and orders judged to be for reselling earn nothing.
+description: Seven models (204L, 327, 530, 574, 574 Core, 9060, 9060R), limited releases, collaborations and gift cards earn nothing.
 topic: rakuten
 cta: rakuten
 checked: 2026-12-15
 ---
 
-Yes. On Tuesday, December 15, 2026, Rakuten's New Balance page showed 3% cash back, down from 10% on December 14. On Monday, December 14, it showed 10% cash back, after 9% on December 11 to 13 and 3% on December 8 to 10. On November 25, 2026, it showed 9%, with a "was 3%" label. Limited releases and collaborations earn nothing, and neither do gift card purchases, gift card redemptions or orders judged to be for reselling.
+{{yes:New Balance}}. Seven models earn nothing: the 204L, 327, 530, 574, 574 Core, 9060 and 9060R. The same goes for limited releases, collaborations, gift cards (bought or redeemed) and orders judged to be for reselling. {{seen:New Balance}}
 
 This page is information, not financial advice. Rates change daily, so check the store page on Rakuten on the day you buy. For this morning's headline rate at other stores, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
-## The rate
+## The rate on November 25, 2026
 
 The page showed 9% with a "was 3%" label and no rate by category. A "was" label means the rate has been raised above the store's usual rate. The page does not say when 9% ends. It showed 12% on Black Friday and 15% on Cyber Monday.
 
@@ -20,6 +20,7 @@ The page showed 9% with a "was 3%" label and no rate by category. A "was" label 
 | Purchase | Earns cash back? |
 |---|---|
 | Shoes, apparel and accessories at regular or sale prices | Yes, unless excluded |
+| The models 204L, 327, 530, 574, 574 Core, 9060 and 9060R | No |
 | Limited releases | No |
 | Collaborations | No |
 | Buying a gift card or e-gift card | No |
@@ -27,7 +28,7 @@ The page showed 9% with a "was 3%" label and no rate by category. A "was" label 
 | An order deemed to be for reselling | No |
 | Taxes and shipping | No, under Rakuten's general rules |
 
-The terms do not define "Limited Releases" or "Collaborations", and the page does not list which shoes fall under them. Which products count is not confirmed.
+The seven models are named in the terms as read on {{terms:New Balance}}; they were not in the terms on November 30, 2026. The terms do not define "Limited Releases" or "Collaborations", so which other shoes fall under those two words is not confirmed.
 
 The gift card line covers "purchase or redemption". Whether an order paid partly with a gift card loses all of its cash back or only that part is not confirmed.
 
@@ -48,7 +49,7 @@ Round examples, not prices from the page.
 
 | Purchase | Price | At 9% | At 3% |
 |---|---|---|---|
-| Running shoes | $140 | $12.60 | $4.20 |
+| Running shoes, not one of the seven models | $140 | $12.60 | $4.20 |
 | Limited release or collaboration | Any | $0 | $0 |
 | Gift card | Any | $0 | $0 |
 
@@ -64,7 +65,7 @@ The posting line says cash back is added to the Rakuten account "today". Payment
 
 ## Who should skip it
 
-- You are buying a limited release or a collaboration. Those earn nothing.
+- You are buying one of the seven excluded models, a limited release or a collaboration. Those earn nothing.
 - You are buying or paying with a gift card.
 - You have a verified 25% discount or another code that is not on Rakuten. It may void the cash back, and it is worth more than 9%.
 - You buy several pairs to resell.
@@ -73,10 +74,10 @@ The posting line says cash back is added to the Rakuten account "today". Payment
 ## Quick answers
 
 **What rate does Rakuten pay at New Balance?**
-3% on December 15, 2026, down from 10% on December 14. 10% on December 14, 2026, up from 9% on December 11 to 13. It was 9% on November 25, with a "was 3%" label. Rates change daily.
+{{Rate:New Balance}} on {{rateday:New Balance}}. {{since:New Balance}}
 
 **Do limited releases earn cash back?**
-No. The terms list Limited Releases and Collaborations as earning nothing.
+No. The terms list Limited Releases and Collaborations as earning nothing, and seven models by name: the 204L, 327, 530, 574, 574 Core, 9060 and 9060R.
 
 **Do sale items earn cash back at New Balance?**
 The terms do not exclude sale items. The sale offers on the page carried the 9% rate.

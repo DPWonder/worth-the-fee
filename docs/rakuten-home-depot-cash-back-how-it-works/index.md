@@ -103,7 +103,7 @@ Skip the Rakuten step for this store while the page shows no cash back. It adds 
 ## Quick answers
 
 **Does Rakuten work at Home Depot?**
-No. Its Home Depot page showed "No Cash Back" on December 14, 2026, and on every day read since November 21, including Black Friday and Cyber Monday.
+No. No cash back on any of 30 mornings read from November 24 to December 23, 2026.
 
 **Did Home Depot pay Rakuten cash back on Cyber Monday 2026?**
 No. This site's reading on the morning of November 30, 2026 was no cash back, the same as Black Friday.

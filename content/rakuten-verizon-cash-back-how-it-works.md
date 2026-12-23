@@ -1,13 +1,13 @@
 ---
 title: "Rakuten Verizon cash back: does it work, and what is excluded?"
 slug: rakuten-verizon-cash-back-how-it-works
-description: Up to $100 per order on December 16, 2026, up from up to $75 on Dec 1 to 14. Upgrades, bring-your-own-device, prepaid and accessories earn nothing.
+description: Upgrades, bring-your-own-device, prepaid and accessories earn nothing.
 topic: rakuten
 cta: rakuten
 checked: 2026-12-16
 ---
 
-Yes, but only for certain orders. On Wednesday, December 16, 2026, Rakuten's Verizon page showed up to $100 cash back, as on December 15, up from up to $75 on December 1 to 14. On Monday, December 14, 2026, Rakuten's Verizon page showed up to $75 cash back, the same as on every morning since December 1, paid as a flat amount per order for new phone service. From November 25 to 30, 2026, it showed up to $150, marked "was $75" on November 25. Upgrades, bring-your-own-device orders, prepaid service, accessories and orders placed by phone or chat earn nothing.
+Yes, but only for certain orders. Upgrades, bring-your-own-device orders, prepaid service, accessories and orders placed by phone or chat earn nothing. {{seen:Verizon}}
 
 This page is information, not financial advice. Rates change daily, so check the store page on Rakuten on the day you buy. For this morning's headline rate at other stores, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
@@ -86,7 +86,7 @@ The page also describes Verizon's trade-in program and switching offers. The ter
 ## Quick answers
 
 **How much does Rakuten pay at Verizon?**
-Up to $100 on December 16, 2026, as on December 15, up from up to $75 on December 1 to 14. Up to $75 per order on December 14, 2026, for new phone service, the same as every morning since December 1. On November 25 it was up to $150, add-a-line was $50 and 5G Home $45.
+{{Rate:Verizon}} on {{rateday:Verizon}}. {{since:Verizon}} It is a flat amount per order for new phone service, not a percentage.
 
 **Do phone upgrades earn Rakuten cash back at Verizon?**
 No. Contract renewals, which the terms call upgrades, are on the excluded list.

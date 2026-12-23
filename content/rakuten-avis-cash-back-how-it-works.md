@@ -1,13 +1,13 @@
 ---
 title: Rakuten Avis cash back: does it work, and what is excluded?
 slug: rakuten-avis-cash-back-how-it-works
-description: 5%, was 2.5%, on December 4, 2026. Rentals picked up in Alaska or outside the U.S. and Canada, and Avis Worldwide Discount rentals, earn nothing.
+description: Rentals picked up in Alaska or outside the U.S. and Canada, and Avis Worldwide Discount rentals, earn nothing.
 topic: rakuten
 cta: rakuten
 checked: 2026-12-14
 ---
 
-Yes. On December 4, 2026, Rakuten's Avis page showed 5% cash back, marked "was 2.5%", after eleven morning readings of 2.5% from November 24 to December 3. Rentals picked up in Alaska, rentals outside the U.S. and Canada and rentals that use the Avis Worldwide Discount earn nothing, and cash back posts only after the travel is completed.
+{{yes:Avis}}. Rentals picked up in Alaska, rentals outside the U.S. and Canada and rentals that use the Avis Worldwide Discount earn nothing, and cash back posts only after the travel is completed. {{seen:Avis}} It rose from 2.5% to 5% on December 4, 2026.
 
 This page is information, not financial advice. Rates change daily, so check the store page on Rakuten on the day you buy. For this morning's headline rate at other stores, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
@@ -45,7 +45,7 @@ The terms do not define the "Avis Worldwide Discount". Which discount codes fall
 
 The terms say coupon codes not listed on Rakuten may void cash back, and to stick to codes Rakuten provides. On November 25, 2026, the page listed one offer with a code, for 25% off, next to several sale links.
 
-Under the terms, a membership or coupon code that is not listed on Rakuten puts the 2.5% at risk.
+Under the terms, a membership or coupon code that is not listed on Rakuten puts the cash back at risk.
 
 ## Pay now or pay later
 
@@ -59,10 +59,10 @@ The posting line says cash back is added to the Rakuten account within six weeks
 
 Round examples, not prices from the page.
 
-| Rental | Base cost | At 2.5% |
+| Rental | Base cost | At 5% |
 |---|---|---|
-| Weekend, three days | $180 | $4.50 |
-| One week | $450 | $11.25 |
+| Weekend, three days | $180 | $9.00 |
+| One week | $450 | $22.50 |
 | One week, picked up in Alaska | $450 | $0 |
 
 ## App, loyalty program and counter
@@ -74,7 +74,7 @@ Round examples, not prices from the page.
 ## Who should skip it
 
 - You rent in Alaska, or anywhere outside the U.S. and Canada.
-- You have a membership, employer or coupon code that is not on Rakuten and it cuts the rate by more than 2.5%.
+- You have a membership, employer or coupon code that is not on Rakuten and it cuts the price by more than Rakuten would pay back ({{rate:Avis}} on {{rateday:Avis}}).
 - You book with the Avis Worldwide Discount.
 - You book by phone. Rakuten's general help page says phone orders do not qualify.
 - You want the money soon. Nothing posts until up to six weeks after the trip.
@@ -82,7 +82,7 @@ Round examples, not prices from the page.
 ## Quick answers
 
 **What rate does Rakuten pay at Avis?**
-5% on December 14, 2026, the same as every morning since December 4. It was 2.5% from November 24 to December 3. Rates change daily.
+{{Rate:Avis}} on {{rateday:Avis}}. {{since:Avis}}
 
 **Do rentals outside the United States earn cash back?**
 Rentals in Canada do. Rentals outside the U.S. and Canada, and pickups in Alaska, earn nothing.

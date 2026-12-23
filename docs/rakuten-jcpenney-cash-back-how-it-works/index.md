@@ -74,7 +74,7 @@ These sums only help if the other store sells the same item at the same price, a
 ## Quick answers
 
 **Does Rakuten pay cash back at JCPenney?**
-No. On December 14, 2026, it showed no cash back, as on every morning since November 28. On November 26 the page was labeled "Coupons Only" and showed no rate.
+No. No cash back on any of 26 mornings read from November 28 to December 23, 2026.
 
 **Did JCPenney ever pay cash back on Rakuten?**
 The page says members earned more than $11 million there. When it stopped is not confirmed.

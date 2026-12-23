@@ -7,7 +7,7 @@ Publisher: Worth the Fee (independent; some pages end with a disclosed referral 
 
 On December 23, 2026, Rakuten's page for Pottery Barn showed no cash back (the same on all 30 days we read it since Nov 24). BeFrugal's page for Pottery Barn showed no cash back the same morning.
 
-No, not as of Monday, December 14, 2026. Rakuten's Pottery Barn page is labeled "No Cash Back", as on every morning this site read it since November 24, and its West Elm page reads the same. A Pottery Barn order started from Rakuten earns $0; what does work is cash back at some other furniture stores, a discounted gift card, and the brand's own rewards program.
+No. No cash back on any of 30 mornings read from November 24 to December 23, 2026. With no rate, a Pottery Barn order started from Rakuten earns $0; what does work is cash back at some other furniture stores, a discounted gift card, and the brand's own rewards program.
 
 This page is information, not financial advice. Rakuten's listings change, so check the store page on the day you buy. For this morning's rates at stores that do pay, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
@@ -104,7 +104,7 @@ CashbackMonitor, which compares portals, listed two offers for Pottery Barn in i
 ## Quick answers
 
 **Does Rakuten pay cash back at Pottery Barn?**
-No. On December 14, 2026, as on every morning since November 24, the page was labeled "No Cash Back" and showed no rate or terms.
+No. No cash back on any of 30 mornings read from November 24 to December 23, 2026.
 
 **Does West Elm or Williams Sonoma pay instead?**
 No. Both Rakuten pages read "No Cash Back" the same day.

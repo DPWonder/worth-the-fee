@@ -89,7 +89,7 @@ Online purchases typically take 3 to 14 weeks to be confirmed, then are paid on 
 ## Quick answers
 
 **What rate does Rakuten pay at eBay?**
-1% in select departments on December 14, 2026, the same as on every morning since November 24 and on November 21. Rates change daily.
+1% on December 23, 2026. It was the same on all 30 mornings read since November 24. Only select departments earn it.
 
 **Do electronics earn cash back?**
 No. Electronics, cell phones, computers, cameras and video games are on the excluded list.

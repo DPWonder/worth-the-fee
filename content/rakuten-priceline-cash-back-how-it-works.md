@@ -7,7 +7,7 @@ cta: rakuten
 checked: 2026-12-23
 ---
 
-Yes. On Wednesday, December 23, 2026, Rakuten's Priceline page showed up to 4% cash back, down from up to 8% on December 22. On Monday, December 21, 2026, Rakuten's Priceline page showed up to 8% cash back, up from up to 4% on December 20. On Saturday, December 19, 2026, Rakuten's Priceline page showed up to 4% cash back, down from up to 8% on December 18. On Monday, December 14, 2026, Rakuten's Priceline page showed up to 8% cash back, the same as every morning since December 2, after up to 10% on Cyber Monday and December 1; when this site read the split on November 25, hotels paid 8% and flights a flat $2. The biggest exclusion is coupon codes: the terms say an order placed with any coupon or promotional code earns nothing.
+{{yes:Priceline}}. The biggest exclusion is coupon codes: the terms say an order placed with any coupon or promotional code earns nothing. {{seen:Priceline}}
 
 This page is information, not financial advice. Rates change daily, so check the store page on Rakuten on the day you buy. For this morning's headline rate at other stores, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
@@ -84,7 +84,7 @@ Priceline is an online booking site, and the page showed an online offer only. S
 ## Quick answers
 
 **What rate does Rakuten pay at Priceline?**
-Up to 4% on December 23, 2026, down from up to 8% on December 22. Up to 8% on December 21, 2026, up from up to 4% on December 20. Up to 4% on December 19, 2026, down from up to 8% on December 18. Up to 8% on December 14, 2026, the same as every morning since December 2. On November 25 the split was 8% on hotels, 4% on rental cars, 2% on cruises and $2 on flights. Rates change daily.
+{{Rate:Priceline}} on {{rateday:Priceline}}. {{since:Priceline}} The rate depends on what you book: hotels, cars, cruises and flights each have their own.
 
 **Can you use a Priceline coupon code and still get cash back?**
 No. The terms say orders placed using a coupon code are not eligible for cash back.

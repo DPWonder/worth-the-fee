@@ -1,14 +1,14 @@
 ---
 title: Rakuten Wayfair cash back: is it on Rakuten, and what works instead?
 slug: rakuten-wayfair-cash-back-how-it-works
-description: No. On December 14, 2026, Rakuten's Wayfair page showed No Cash Back (0%), as on every day read since Nov 24. Overstock showed 2%, Casper 4%.
+description: With no rate on Rakuten's page, a Wayfair order earns 0%; some other furniture stores do pay.
 topic: rakuten
 cta: rakuten
 checked: 2026-12-14
 checked_by: hand
 ---
 
-No. On Monday, December 14, 2026, Rakuten's Wayfair page showed "No Cash Back", so a Wayfair order started from Rakuten earned 0%, the same as on every morning this site has read it since November 24, including Black Friday and Cyber Monday.
+{{yes:Wayfair}}. {{seen:Wayfair}} With no rate, a Wayfair order started from Rakuten earns 0%, Black Friday and Cyber Monday included.
 
 This page is information, not financial advice. Rates change daily, so check the store page on Rakuten on the day you buy. For this morning's rates at every store this site reads, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/), and for home stores only, [Rakuten home and furniture cash back today](/rakuten-home-and-furniture-cash-back-today/).
 
@@ -130,7 +130,7 @@ The general rules would apply. Online purchases typically take weeks to move fro
 ## Quick answers
 
 **Is Wayfair on Rakuten?**
-It has a page, but on December 14, 2026 the page showed "No Cash Back", as on every day read since November 24.
+It has a page. {{seen:Wayfair}}
 
 **What is excluded at Wayfair?**
 No terms or exclusions are listed, because there is no offer. Every purchase earns nothing.

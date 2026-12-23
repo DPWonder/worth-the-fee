@@ -1,7 +1,7 @@
 ---
 title: Rakuten Target cash back: does it work, and what is excluded?
 slug: rakuten-target-cash-back-how-it-works
-description: Rakuten Target cash back was 1% on December 13, 2026, as every day since Nov 24. Grocery, electronics, toys and Drive Up orders earn nothing.
+description: Grocery, electronics, toys and Drive Up orders earn nothing.
 topic: rakuten
 cta: rakuten
 checked: 2026-12-13
@@ -93,7 +93,7 @@ The listing says cash back is added to the Rakuten account the same day. Online 
 ## Quick answers
 
 **What rate does Rakuten pay at Target?**
-1% on listed categories on December 13, 2026, the same as every day since November 24, Black Friday and Cyber Monday included. Rates change daily.
+{{Rate:Target}} on {{rateday:Target}}. {{since:Target}} It is paid on the categories Rakuten lists.
 
 **Did Rakuten raise the Target rate for Black Friday or Cyber Monday?**
 No. Every morning reading from November 24 to December 1, 2026, was 1%.

@@ -1,7 +1,7 @@
 ---
 title: Rakuten Dyson cash back: does it work, and what is excluded?
 slug: rakuten-dyson-cash-back-how-it-works
-description: 1% on December 22, 2026, down from 15% on Dec 21. Refurbished machines, parts and accessories earn nothing.
+description: Refurbished machines, parts and accessories earn nothing.
 topic: rakuten
 cta: rakuten
 checked: 2026-12-22

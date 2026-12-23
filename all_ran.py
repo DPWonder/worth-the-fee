@@ -119,6 +119,12 @@ def main():
                   + "; ".join(f"{s} {'/' + p + '/ ' if p else ''}since {d}" for s, p, d in wait[:8]) + ". Read the new text, mend the page, then: terms_seen.py read \"<store>\" <page>")
     except Exception as e:
         print("NOTE: the stores' terms could not be compared:", type(e).__name__)
+    try:   # owner 2026-12-23: a page that tells what works instead of cash back must be read again on the day the store has some
+        import extras_seen
+        for store, page, was, now_ in extras_seen.turned():
+            print(f"NOTE: {store} went from {was} to {now_} at Rakuten overnight: read /{page}/ as a visitor, its text was written for the other case.")
+    except Exception as e:
+        print("NOTE: stores that gained or lost their cash back could not be listed:", type(e).__name__)
     try:
         import amex_public
         for card, was, now, day, pages in amex_public.moved():

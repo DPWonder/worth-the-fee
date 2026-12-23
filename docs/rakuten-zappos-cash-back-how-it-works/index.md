@@ -82,7 +82,7 @@ The posting line says cash back is added to the Rakuten account "tomorrow". Raku
 ## Quick answers
 
 **What rate does Rakuten pay at Zappos?**
-2% on December 15, 2026, down from 10% on December 14. 10% on December 14, 2026, the same since December 11, up from 2% on December 8 to 10. It was 2% on November 25, with no raised rate shown. Rates change daily.
+2% on December 23, 2026. It was higher on 11 of 30 mornings read since November 24: at most 12% (November 30), most recently 10% (December 14).
 
 **Do Birkenstock sandals earn cash back at Zappos?**
 No. Birkenstock purchases are on the excluded list, along with VRSNL.

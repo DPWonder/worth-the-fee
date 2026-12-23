@@ -1,13 +1,13 @@
 ---
 title: Rakuten Kate Spade cash back: does it work, and what is excluded?
 slug: rakuten-kate-spade-cash-back-how-it-works
-description: 2% on December 15, 2026, down from 15% on Dec 14. Orders with 3 or more items earn nothing.
+description: An order with 3 or more items earns nothing there, by the terms on Rakuten's page.
 topic: rakuten
 cta: rakuten
 checked: 2026-12-15
 ---
 
-Yes. On Tuesday, December 15, 2026, Rakuten's Kate Spade page showed 2% cash back, down from 15% on December 14. On Monday, December 14, it showed 15% cash back, the same since December 13, after 10% on December 8 to 12 and 15% on December 6 and 7. On November 30, 2026 (Cyber Monday), it showed 20% with the label "was 2%". The rule that matters most: by the page's terms, an order with 3 or more items earns no cash back at all.
+{{yes:Kate Spade}}. The rule that matters most: by the page's terms, an order with 3 or more items earns no cash back at all. {{seen:Kate Spade}}
 
 This page is information, not financial advice. Rates change daily, so the rate on the store's Rakuten page when you start the trip is the one that counts. Every tracked store's rate this morning is on [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 

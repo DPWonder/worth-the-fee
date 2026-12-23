@@ -7,7 +7,7 @@ Publisher: Worth the Fee (independent; some pages end with a disclosed referral 
 
 On December 23, 2026, Rakuten's page for Priceline showed up to 4% cash back (up to 4 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the lowest of our 29 daily readings since Nov 24). BeFrugal's page for Priceline showed up to 11% cash back the same morning, for a new member's first order (at most $6 extra), then up to 6%.
 
-Yes. On Wednesday, December 23, 2026, Rakuten's Priceline page showed up to 4% cash back, down from up to 8% on December 22. On Monday, December 21, 2026, Rakuten's Priceline page showed up to 8% cash back, up from up to 4% on December 20. On Saturday, December 19, 2026, Rakuten's Priceline page showed up to 4% cash back, down from up to 8% on December 18. On Monday, December 14, 2026, Rakuten's Priceline page showed up to 8% cash back, the same as every morning since December 2, after up to 10% on Cyber Monday and December 1; when this site read the split on November 25, hotels paid 8% and flights a flat $2. The biggest exclusion is coupon codes: the terms say an order placed with any coupon or promotional code earns nothing.
+Yes. The biggest exclusion is coupon codes: the terms say an order placed with any coupon or promotional code earns nothing. On 25 of 29 mornings read since November 24, the rate was higher than on December 23, 2026 (up to 4%): at most 10% (December 1), most recently 8% (December 22).
 
 This page is information, not financial advice. Rates change daily, so check the store page on Rakuten on the day you buy. For this morning's headline rate at other stores, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
@@ -95,12 +95,12 @@ Priceline is an online booking site, and the page showed an online offer only. S
 
 ## Does a first order at Priceline count toward Rakuten's $50 bonus?
 
-**Not confirmed for a trip, so place another order first.** Rakuten's help page gives 45 to 120 days after the booking for travel to be confirmed, and its terms do not say whether one confirmed more than 90 days after joining still counts toward the $50. Rakuten showed up to 4% at Priceline on December 23, 2026. Its terms for Priceline, read December 2, 2026: any coupon code voids the cash back, and taxes, fees, insurance and experiences earn nothing. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
+**Not confirmed for a trip, so place another order first.** Rakuten's help page gives 45 to 120 days after the booking for travel to be confirmed, and its terms do not say whether one confirmed more than 90 days after joining still counts toward the $50. Rakuten showed up to 4% at Priceline on December 23, 2026. Its terms for Priceline, read December 23, 2026: any coupon code voids the cash back, and taxes, fees, insurance and experiences earn nothing. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
 
 ## Quick answers
 
 **What rate does Rakuten pay at Priceline?**
-Up to 4% on December 23, 2026, down from up to 8% on December 22. Up to 8% on December 21, 2026, up from up to 4% on December 20. Up to 4% on December 19, 2026, down from up to 8% on December 18. Up to 8% on December 14, 2026, the same as every morning since December 2. On November 25 the split was 8% on hotels, 4% on rental cars, 2% on cruises and $2 on flights. Rates change daily.
+Up to 4% on December 23, 2026. It was higher on 25 of 29 mornings read since November 24: at most 10% (December 1), most recently 8% (December 22). The rate depends on what you book: hotels, cars, cruises and flights each have their own.
 
 **Can you use a Priceline coupon code and still get cash back?**
 No. The terms say orders placed using a coupon code are not eligible for cash back.

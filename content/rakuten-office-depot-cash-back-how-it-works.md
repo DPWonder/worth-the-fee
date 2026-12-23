@@ -1,7 +1,7 @@
 ---
 title: Rakuten Office Depot cash back: does it work, and what is excluded?
 slug: rakuten-office-depot-cash-back-how-it-works
-description: 2% on December 16, 2026, as on Dec 15, down from up to 10% on Dec 14. Gift cards, postage stamps and Business Services orders earn nothing.
+description: Gift cards, postage stamps and Business Services orders earn nothing.
 topic: rakuten
 cta: rakuten
 checked: 2026-12-16
@@ -87,7 +87,7 @@ The posting line says cash back is added to the Rakuten account "tomorrow". Paym
 ## Quick answers
 
 **What rate does Rakuten pay at Office Depot?**
-2% on December 16, 2026, as on December 15, down from up to 10% on December 14. Up to 10% on December 14, 2026, up from 2% on December 10 to 13. On November 25 it was 2% in every listed category. Rates change daily.
+{{Rate:Office Depot}} on {{rateday:Office Depot}}. {{since:Office Depot}}
 
 **Do gift cards bought there earn cash back?**
 No. Gift card purchases and postage stamps are on the excluded list.

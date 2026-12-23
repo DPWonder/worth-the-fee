@@ -7,11 +7,11 @@ Publisher: Worth the Fee (independent; some pages end with a disclosed referral 
 
 On December 23, 2026, Rakuten's page for New Balance showed 3% cash back (3 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the lowest of our 30 daily readings since Nov 24). BeFrugal's page for New Balance showed 10% cash back the same morning, for up to $120 of a new member's first order, then 5%.
 
-Yes. On Tuesday, December 15, 2026, Rakuten's New Balance page showed 3% cash back, down from 10% on December 14. On Monday, December 14, it showed 10% cash back, after 9% on December 11 to 13 and 3% on December 8 to 10. On November 25, 2026, it showed 9%, with a "was 3%" label. Limited releases and collaborations earn nothing, and neither do gift card purchases, gift card redemptions or orders judged to be for reselling.
+Yes. Seven models earn nothing: the 204L, 327, 530, 574, 574 Core, 9060 and 9060R. The same goes for limited releases, collaborations, gift cards (bought or redeemed) and orders judged to be for reselling. On 13 of 30 mornings read since November 24, the rate was higher than on December 23, 2026 (3%): at most 15% (November 30), most recently 10% (December 14).
 
 This page is information, not financial advice. Rates change daily, so check the store page on Rakuten on the day you buy. For this morning's headline rate at other stores, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
-## The rate
+## The rate on November 25, 2026
 
 The page showed 9% with a "was 3%" label and no rate by category. A "was" label means the rate has been raised above the store's usual rate. The page does not say when 9% ends. It showed 12% on Black Friday and 15% on Cyber Monday.
 
@@ -20,6 +20,7 @@ The page showed 9% with a "was 3%" label and no rate by category. A "was" label 
 | Purchase | Earns cash back? |
 |---|---|
 | Shoes, apparel and accessories at regular or sale prices | Yes, unless excluded |
+| The models 204L, 327, 530, 574, 574 Core, 9060 and 9060R | No |
 | Limited releases | No |
 | Collaborations | No |
 | Buying a gift card or e-gift card | No |
@@ -27,7 +28,7 @@ The page showed 9% with a "was 3%" label and no rate by category. A "was" label 
 | An order deemed to be for reselling | No |
 | Taxes and shipping | No, under Rakuten's general rules |
 
-The terms do not define "Limited Releases" or "Collaborations", and the page does not list which shoes fall under them. Which products count is not confirmed.
+The seven models are named in the terms as read on December 23, 2026; they were not in the terms on November 30, 2026. The terms do not define "Limited Releases" or "Collaborations", so which other shoes fall under those two words is not confirmed.
 
 The gift card line covers "purchase or redemption". Whether an order paid partly with a gift card loses all of its cash back or only that part is not confirmed.
 
@@ -48,7 +49,7 @@ Round examples, not prices from the page.
 
 | Purchase | Price | At 9% | At 3% |
 |---|---|---|---|
-| Running shoes | $140 | $12.60 | $4.20 |
+| Running shoes, not one of the seven models | $140 | $12.60 | $4.20 |
 | Limited release or collaboration | Any | $0 | $0 |
 | Gift card | Any | $0 | $0 |
 
@@ -64,7 +65,7 @@ The posting line says cash back is added to the Rakuten account "today". Payment
 
 ## Who should skip it
 
-- You are buying a limited release or a collaboration. Those earn nothing.
+- You are buying one of the seven excluded models, a limited release or a collaboration. Those earn nothing.
 - You are buying or paying with a gift card.
 - You have a verified 25% discount or another code that is not on Rakuten. It may void the cash back, and it is worth more than 9%.
 - You buy several pairs to resell.
@@ -72,15 +73,15 @@ The posting line says cash back is added to the Rakuten account "today". Payment
 
 ## Does a first order at New Balance count toward Rakuten's $50 bonus?
 
-**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed 3% at New Balance on December 23, 2026: a $100 order earns $3.00 in cash back and more than covers the $50 to spend. At New Balance, limited releases, collaborations, gift cards, bought or redeemed, and orders for resale earn nothing. What earns nothing does not count toward the bonus. The same goes for what you pay with a gift card, so use a card of your own for this order. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
+**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed 3% at New Balance on December 23, 2026: a $100 order earns $3.00 in cash back and more than covers the $50 to spend. At New Balance, the models 204L, 327, 530, 574, 574 Core, 9060 and 9060R, limited releases, collaborations, gift cards, bought or redeemed, and orders for resale earn nothing. What earns nothing does not count toward the bonus. The same goes for what you pay with a gift card, so use a card of your own for this order. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
 
 ## Quick answers
 
 **What rate does Rakuten pay at New Balance?**
-3% on December 15, 2026, down from 10% on December 14. 10% on December 14, 2026, up from 9% on December 11 to 13. It was 9% on November 25, with a "was 3%" label. Rates change daily.
+3% on December 23, 2026. It was higher on 13 of 30 mornings read since November 24: at most 15% (November 30), most recently 10% (December 14).
 
 **Do limited releases earn cash back?**
-No. The terms list Limited Releases and Collaborations as earning nothing.
+No. The terms list Limited Releases and Collaborations as earning nothing, and seven models by name: the 204L, 327, 530, 574, 574 Core, 9060 and 9060R.
 
 **Do sale items earn cash back at New Balance?**
 The terms do not exclude sale items. The sale offers on the page carried the 9% rate.

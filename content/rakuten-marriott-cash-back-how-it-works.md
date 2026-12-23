@@ -1,13 +1,13 @@
 ---
 title: "Rakuten Marriott cash back: does it work, and what is excluded?"
 slug: rakuten-marriott-cash-back-how-it-works
-description: 3% on December 14, 2026, on the room rate only, capped at $100 per order. Points stays, member rates and hotels in Asia or Australia earn nothing.
+description: Points stays, member rates and hotels in Asia or Australia earn nothing.
 topic: rakuten
 cta: rakuten
 checked: 2026-12-14
 ---
 
-Yes. On Monday, December 14, 2026, Rakuten's Marriott.com page showed 3% cash back on bookings, the same as on every morning since November 26, paid on the room rate of a completed stay and capped at $100 per order. On November 26, 2026, it showed no "was" label. Rooms paid with points, member-only and negotiated rates, and hotels in Asia or Australia earn nothing.
+{{yes:Marriott}}. Cash back is paid on the room rate of a completed stay booked at Marriott.com, at most $100 per order. Rooms paid with points, member-only and negotiated rates, and hotels in Asia or Australia earn nothing. {{seen:Marriott}}
 
 This page is information, not financial advice. Rates change daily, so check the store page on Rakuten on the day you book. For this morning's headline rate at other stores, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
@@ -80,7 +80,7 @@ Members with an eligible American Express card can take Membership Rewards point
 ## Quick answers
 
 **What rate does Rakuten pay at Marriott?**
-3% on December 14, 2026, the same as every morning since November 26. Rates change daily.
+{{Rate:Marriott}} on {{rateday:Marriott}}. {{since:Marriott}}
 
 **Is there a limit on Marriott cash back?**
 Yes. The terms cap it at $100 per order, reached at a $3,333.33 room rate.

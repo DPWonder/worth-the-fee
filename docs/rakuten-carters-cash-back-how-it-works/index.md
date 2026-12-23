@@ -9,7 +9,7 @@ On December 23, 2026, Rakuten's page for Carter's showed 2% cash back (2 Members
 
 For December 26, 2026, Upgraded Points lists Carter's among 14 stores at 10% cash back on Rakuten; this site looked on December 23 and found no page of Rakuten's own about it.
 
-Yes. On Saturday, December 19, 2026, Rakuten's Carter's page showed 2% cash back, down from 4% on December 18. On Friday, December 18, 2026, Rakuten's Carter's page showed 4% cash back, down from 10% on December 17. On Thursday, December 17, 2026, Rakuten's Carter's page showed 10% cash back, up from 4% on December 16. On Tuesday, December 15, 2026, Rakuten's Carter's page showed 4% cash back, down from 10% on December 14. On Monday, December 14, it showed 10% cash back, after 6% on December 11 to 13 and 10% on December 10. On November 25, 2026, it showed 8%, marked "was 2%". Buying or redeeming gift cards earns nothing, the offer covers the Carter's US site only, and the terms say a coupon code not listed on Rakuten will void cash back.
+Yes. Buying or redeeming gift cards earns nothing, the offer covers the Carter's US site only, and the terms say a coupon code not listed on Rakuten will void cash back. On 25 of 30 mornings read since November 24, the rate was higher than on December 23, 2026 (2%): at most 20% (November 30), most recently 4% (December 18).
 
 This page is information, not financial advice. Rates change daily, so check the store page on Rakuten on the day you buy. For this morning's headline rate at other stores, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
@@ -89,7 +89,7 @@ The posting line says cash back is added to the Rakuten account "today". Rakuten
 ## Quick answers
 
 **What rate does Rakuten pay at Carter's?**
-2% on December 19, 2026, down from 4% on December 18. 4% on December 18, 2026, down from 10% on December 17. 10% on December 17, 2026, up from 4% on December 16. 4% on December 15, 2026, down from 10% on December 14. 10% on December 14, 2026, up from 6% on December 11 to 13. It was 8% on November 25, marked "was 2%". Rates change daily.
+2% on December 23, 2026. It was higher on 25 of 30 mornings read since November 24: at most 20% (November 30), most recently 4% (December 18).
 
 **Can you use a Carter's coupon code and still get cash back?**
 Only a code listed on Rakuten. The terms say other codes will void cash back.

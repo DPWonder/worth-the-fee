@@ -101,7 +101,7 @@ The 112 stores in alphabetical order, each with the day its terms were read and 
 | Origins | Dec 2 | Gift cards and influencer codes earn nothing, and an outside coupon may void the cash back. |
 | Patagonia | Dec 2 | Worn Wear orders, Pro discount orders, gift cards and orders paid with a gift card earn nothing. |
 | PetSmart | Dec 23 | Pharmacy items, vet care, gift cards and Autoship orders after the first earn nothing. |
-| Priceline | Dec 2 | Any coupon code voids the cash back, and taxes, fees, insurance and experiences earn nothing. |
+| Priceline | Dec 23 | Any coupon code voids the cash back, and taxes, fees, insurance and experiences earn nothing. |
 | ProFlowers | Dec 23 | Same-day Florist Express orders, gift cards (bought or used to pay) and orders with an outside discount earn nothing. |
 | Puma | Dec 3 | New launches such as Speedcat, FENTY and Nitro earn nothing, nor does COBRA PUMA GOLF. |
 | Reebok | Dec 3 | Gift cards and resale orders earn nothing, and an outside code may void the cash back. |
@@ -113,7 +113,7 @@ The 112 stores in alphabetical order, each with the day its terms were read and 
 | Shutterfly | Dec 3 | Only Shutterfly.com orders earn; Lifetouch, prepaid plans and gift cards earn nothing. |
 | Sixt | Dec 3 | Only prepaid "Pay Now" rentals earn; "Pay Later" bookings earn nothing. |
 | Solo Stove | Dec 23 | Gift cards and purchases paid with gift cards earn nothing. |
-| Sonos | Dec 2 | Gift cards, dealer orders and orders treated as for resale earn nothing. |
+| Sonos | Dec 23 | Gift cards, dealer orders and orders treated as for resale earn nothing. |
 | Steve Madden | Dec 23 | Gift cards earn nothing, and a coupon code not listed on Rakuten may void the cash back. |
 | Stuart Weitzman | Dec 23 | Gift cards, Disney products and employee purchases earn nothing, and a code not listed on Rakuten may void the cash back. |
 | StubHub | Dec 23 | Gift cards and ticket broker orders earn nothing, and cash back is added after the event. |
@@ -126,7 +126,7 @@ The 112 stores in alphabetical order, each with the day its terms were read and 
 | Torrid | Dec 23 | Gift packaging, donations, gift cards and anything paid with a gift card earn nothing, and a code not listed on Rakuten may void the cash back. |
 | Tory Burch | Dec 23 | Gift cards, face masks and bulk orders earn nothing. |
 | Trip.com | Dec 23 | Domestic flights, taxes, oil fees and gift cards (bought or used to pay) earn nothing, and a coupon code not listed on Rakuten voids the cash back. |
-| TurboTax | Dec 2 | Free and state filings earn nothing, and the return has to be filed within 7 days of the click. |
+| TurboTax | Dec 23 | Free and state filings earn nothing, and the return has to be filed within 7 days of the click. |
 | Udemy | Dec 2 | Free courses, including ones made free by a coupon, and Udemy for Business enrollments earn nothing. |
 | UGG | Dec 4 | Gift cards, employee orders, resale orders and orders outside the US and Canada earn nothing. |
 | Under Armour | Dec 23 | Only orders shipped to the United States earn, and a coupon code not listed on Rakuten earns nothing. |

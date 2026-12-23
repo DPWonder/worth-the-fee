@@ -1,7 +1,7 @@
 ---
 title: Rakuten Saks Fifth Avenue cash back: does it work, and what is excluded?
 slug: rakuten-saks-fifth-avenue-cash-back-how-it-works
-description: 2% on December 15, 2026, down from 10% on Dec 14. Jewelry, gift cards and orders using a Saks associate discount earn nothing.
+description: Jewelry, gift cards and orders using a Saks associate discount earn nothing.
 topic: rakuten
 cta: rakuten
 checked: 2026-12-15
@@ -68,7 +68,7 @@ The posting line says cash back is added to the Rakuten account "in a few days".
 ## Quick answers
 
 **What rate does Rakuten pay at Saks Fifth Avenue?**
-2% on December 15, 2026, down from 10% on December 14. 10% on December 14, 2026, up from 2% on December 8 to 13. It was 12% on November 25, with a "was 2%" label. Rates change daily.
+{{Rate:Saks Fifth Avenue}} on {{rateday:Saks Fifth Avenue}}. {{since:Saks Fifth Avenue}}
 
 **Does jewelry earn cash back at Saks?**
 No. The terms list jewelry, gift cards and associate-discount orders as earning nothing.
