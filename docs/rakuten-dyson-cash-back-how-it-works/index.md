@@ -94,6 +94,7 @@ The terms cover Dyson's US site only. A Dyson bought from another store earns th
 | Best Buy, Dyson health and personal care | 5% | $25 | $75 |
 | Best Buy, Dyson appliances | 2% | $10 | $60 |
 | Sephora | 2% | $10 | $60 |
+| Ulta, all other orders | 2% | $10 | $60 |
 | Dyson's own site | 1% | $5 | $55 |
 
 A line that is missing had no rate of its own this morning. Rakuten's list for Best Buy does not say which of its two Dyson lines a hair tool falls under, so plan with the lower one. What each store leaves out: [Best Buy](/rakuten-best-buy-cash-back-how-it-works/), [Ulta](/rakuten-ulta-cash-back-how-it-works/), [Sephora](/rakuten-sephora-cash-back-how-it-works/).

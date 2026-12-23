@@ -25,7 +25,7 @@ The 109 stores in alphabetical order, each with the day its terms were read and 
 | 1-800-Flowers | Dec 11 | Popcorn, cookie and wine-list cards, add-ons, anything with alcohol and orders of $900 or more earn nothing. |
 | 1-800-PetMeds | Dec 2 | Prescription items earn nothing, and autoship orders earn on the first order only. |
 | Adidas | Dec 23 | Named collaborations such as Y-3 and Bad Bunny, gift cards and Confirmed app purchases earn nothing. |
-| AliExpress | Dec 2 | Bulk, wholesale and reseller orders and gift cards earn nothing. |
+| AliExpress | Dec 23 | Bulk, wholesale and reseller orders and gift cards earn nothing. |
 | Backcountry | Dec 23 | Bikes, frames, gift cards, Gearhead-placed orders and five named bike brands earn nothing. |
 | Bass Pro Shops | Dec 5 | Gift cards, firearms and ammunition, boating centers, resorts and business orders earn nothing. |
 | Belk | Dec 7 | PlayStation 5 consoles, Conn's and gift cards earn nothing. |
@@ -60,7 +60,7 @@ The 109 stores in alphabetical order, each with the day its terms were read and 
 | Golf Galaxy | Dec 2 | Gift cards and orders of more than 15 items earn nothing, and only US customers earn. |
 | Grubhub | Dec 2 | Gift cards, corporate account orders and stores powered by Instacart earn nothing. |
 | Hey Dude | Dec 2 | Gift cards and orders treated as for resale earn nothing. |
-| Hoka | Dec 4 | Buying or paying with gift cards and e-gift cards earns nothing. |
+| Hoka | Dec 23 | Buying or paying with gift cards and e-gift cards earns nothing. |
 | Hollister | Dec 4 | Gift cards and anything paid for with a gift card earn nothing. |
 | Hotels.com | Dec 23 | Using any coupon code, airfare, travel agent bookings and gift cards earn nothing. |
 | HSN | Dec 23 | Gift cards, services, protection plans, warranties and orders for resale earn nothing. |
@@ -84,13 +84,13 @@ The 109 stores in alphabetical order, each with the day its terms were read and 
 | Macy's | Dec 23 | Mattresses, furniture, electronics and marketplace items earn 1.5%, and several brands earn nothing. |
 | Mattress Firm | Dec 8 | Orders by phone, by chat, through a Sleep Expert's email or made in store with DreamHUB earn nothing. |
 | McAfee | Dec 2 | Cash back is paid on the first enrollment only, and renewals earn nothing. |
-| Men's Wearhouse | Dec 4 | Clearance items, tuxedo rentals and gift cards earn nothing. |
+| Men's Wearhouse | Dec 23 | Clearance items, tuxedo rentals and gift cards earn nothing. |
 | Michael Kors | Dec 2 | Michael Kors Collection items, gift wrap and gift cards earn nothing, and so do bulk orders. |
 | Mixbook | Dec 5 | A coupon or promo code not found on Rakuten voids the cash back. |
 | Nectar | Dec 8 | Only coupon codes listed on Rakuten are safe to use, and cash back is added the next day. |
 | Neiman Marcus | Dec 23 | Jewelry, watches, Prada, gift cards and orders placed in the Neiman Marcus app earn nothing. |
 | Nike | Dec 23 | A return or cancellation on any part of an order voids all of it, and new releases earn nothing. |
-| NordVPN | Dec 2 | Cash back is for new NordVPN customers only, on the first sign-up, once per Rakuten member. |
+| NordVPN | Dec 23 | Cash back is for new NordVPN customers only, on the first sign-up, once per Rakuten member. |
 | Norton | Dec 2 | Free trials, auto-renewals and re-orders earn nothing, and cash back is paid once per member. |
 | NYX Cosmetics | Dec 3 | Gift cards earn nothing, and an outside code may void the cash back. |
 | Oakley | Dec 3 | Gift cards and the part paid with insurance benefits earn nothing. |

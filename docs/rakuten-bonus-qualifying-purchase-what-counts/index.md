@@ -12,7 +12,7 @@ A qualifying purchase is a purchase that earns cash back through Rakuten.com, th
 | Several orders that total at least $50 within 90 days of joining | Orders returned, canceled or exchanged |
 | Orders the new member pays for | Orders someone else pays for |
 | Items in a category the store pays cash back on | Orders that earn no cash back, such as a store showing none that day |
-| A gift card from a seller that pays cash back on gift cards (Giftcards.com showed 3% on December 20, 2026) | Most gift cards: most stores pay no cash back on them |
+| A gift card from a seller that pays cash back on gift cards (Giftcards.com showed 3% on December 23, 2026) | Most gift cards: most stores pay no cash back on them |
 | Tax and shipping toward the $50: not confirmed | |
 | | Orders made after the 90 days |
 
@@ -30,22 +30,22 @@ This page is information, not financial advice. The button on this page is this 
 | A store listed at no cash back that day | No | The purchase must earn cash back |
 | An item or category the store excludes | No | Help page on missing cash back |
 | Most gift cards | No | Help page: most are excluded, select ones earn |
-| A gift card from a seller whose Rakuten page pays cash back on gift cards, such as Giftcards.com (3% on December 20, 2026) | It earns cash back, which is the terms' only test; Rakuten's pages do not confirm a bonus paid on a gift card order | Referral program terms, which do not mention gift cards; Rakuten's Giftcards.com page |
+| A gift card from a seller whose Rakuten page pays cash back on gift cards, such as Giftcards.com (3% on December 23, 2026) | It earns cash back, which is the terms' only test; Rakuten's pages do not confirm a bonus paid on a gift card order | Referral program terms, which do not mention gift cards; Rakuten's Giftcards.com page |
 | An order placed by phone, chat or customer service | No | Help page on missing cash back |
 | An order later canceled, returned or exchanged | No | Offer terms on the refer-a-friend page |
 | An order someone else pays for | No | Referral program terms |
 | An order made after the 90 days | No | Offer terms |
 | In-store purchases with a linked card | Not confirmed | The terms name the site, app and extension only |
 
-## Can a $50 gift card be the qualifying purchase? Read December 20, 2026
+## Can a $50 gift card be the qualifying purchase? Read December 23, 2026
 
-Rakuten's referral program terms, read again on December 20, 2026, do not mention gift cards. Their test is that the purchase earns cash back, is not an Amazon.com order, and is paid for by the new member. So it depends on the seller: most stores exclude gift cards, and a card bought there earns nothing and does not count.
+Rakuten's referral program terms, read again on December 23, 2026, do not mention gift cards. Their test is that the purchase earns cash back, is not an Amazon.com order, and is paid for by the new member. So it depends on the seller: most stores exclude gift cards, and a card bought there earns nothing and does not count.
 
-Two sellers on Rakuten are gift card stores, and both paid cash back when their pages were read on December 20, 2026:
+Two sellers on Rakuten are gift card stores, and both paid cash back when their pages were read on December 23, 2026:
 
-| Seller | Rate read December 20, 2026 | Cards that earn nothing there | When Rakuten's page says the cash back is added |
+| Seller | Rate | Cards that earn nothing there | Added (read December 20) |
 |---|---|---|---|
-| Giftcards.com | 3% (Rakuten's label: was 1%) | The Giftcards.com eGift card, Mastercard gift cards and eGift cards, Giant Eagle and Foot Locker gift cards, any part paid for with rewards, orders over $2,000 | Tomorrow |
+| Giftcards.com | 3% | The Giftcards.com eGift card, Mastercard gift cards and eGift cards, Giant Eagle and Foot Locker gift cards, any part paid for with rewards, orders over $2,000 | Tomorrow |
 | CardCash | 1% | Gift cards for Airbnb, Amazon, Best Buy, Costco, eBay, Google Play, Roblox, Sam's Club and Walmart; any order over $1,000 | In a few days |
 
 A $50 order of a card not on those lists, started from Rakuten and paid for by the new member, is listed as earning cash back, which is what the terms call a qualifying purchase. Not confirmed: whether a store-brand card sent by email earns at Giftcards.com, and no Rakuten page read says a gift card order has been counted toward the $50, a coupon code not listed on Rakuten may void the cash back, and the terms let Rakuten withhold a bonus it judges abusive. The rates and exclusions for both sellers are on [Rakuten cash back on gift cards](/rakuten-gift-cards-cash-back/).
@@ -58,26 +58,26 @@ A part of an order that falls in an excluded category earns nothing, so it is sa
 
 ## An example of a first purchase
 
-On December 1, 2026 the title of Rakuten's Best Buy page read "Up to 6% Cash Back". "Up to" means the top category; many items earn less. A new member who joined by referral and bought a $50 item there in a category that earns cash back would have:
+On December 23, 2026 Rakuten's headline at Best Buy was up to 10%. "Up to" means the top line of its list; an item that list neither names nor excludes earned 1%. A new member who joined by referral and bought a $50 item there in a category that earns cash back would have:
 
 | Item | Amount |
 |---|---|
 | Qualifying purchases so far | $50 of the $50 needed |
-| Cash back on the order | At most $3.00, less in lower categories |
+| Cash back on the order | $0.50 at 1%, $2.50 at 5% |
 | Referral bonus, once the store confirms the order | $50 |
 
 Rates change, sometimes within a day; today's readings are on [Rakuten cash back rates by store](/rakuten-cash-back-rates-today-by-store/). A store that shows no cash back on the day you buy does not move you toward the bonus at all.
 
-### Three first purchases, read December 4, 2026
+### Four first purchases, at the rates of December 23, 2026
 
-| First purchase | Rakuten rate read Dec 4 | Cash back on the order | Toward the $50 |
-|---|---|---|---|
-| $60 of regular LEGO sets ([LEGO, Dec 4](/rakuten-lego-cash-back-december-4-2026/)) | Up to 20% (20% regular, 3% exclusives) | $12.00 | $60 of $50, once it tracks and is not returned |
-| $60 at Nautica ([Nautica](/rakuten-nautica-cash-back-how-it-works/)) | 4% | $2.40 | $60 of $50, once it tracks and is not returned |
-| A $300 Budget car rental for travel in March ([Budget](/rakuten-budget-cash-back-how-it-works/)) | 5% | $15.00, posted up to six weeks after the rental ends | Not confirmed: the rental earns only after it is completed, which may fall outside the 90 days |
-| A $60 order at a store showing no cash back that morning (for example Hertz) | None | $0 | Does not count |
+| First purchase | Rakuten's rate | Toward the $50 |
+|---|---|---|
+| $60 of LEGO sets | up to 2.5% | $60 of $50, once it tracks and is not returned |
+| $60 at [Nautica](/rakuten-nautica-cash-back-how-it-works/) | 2% | $60 of $50, once it tracks and is not returned |
+| A $300 [Budget](/rakuten-budget-cash-back-how-it-works/) car rental for travel in March | 5% | Not confirmed: the rental earns only after it is completed, which may fall outside the 90 days |
+| $60 at a store that shows no cash back that day | none | Does not count |
 
-Each figure is worked out here from that morning's rate on the price before tax; the store's own terms on Rakuten decide which items earn.
+A rate applies to the price before tax, and the store's own terms on Rakuten decide which items earn.
 
 ## Making sure the purchase is tracked
 
@@ -123,7 +123,7 @@ A purchase that earns cash back through Rakuten.com, the Rakuten app or the brow
 No. Rakuten's referral FAQ says a purchase or a few, and the offer terms speak of purchases totaling at least $50.
 
 **Do gift cards count toward the Rakuten bonus?**
-Only where the gift card itself earns cash back. Rakuten's referral terms, read December 20, 2026, do not mention gift cards; a purchase must earn cash back to qualify. Most stores exclude gift cards. Giftcards.com showed 3% and CardCash 1% that day, each with a list of cards that earn nothing.
+Only where the gift card itself earns cash back. Rakuten's referral terms, read December 23, 2026, do not mention gift cards; a purchase must earn cash back to qualify. Most stores exclude gift cards. Giftcards.com showed 3% and CardCash 1% that day, each with a list of cards that earn nothing.
 
 Wondering whether the $50 itself is still open? Rakuten's referral page was read again on December 23, 2026: [Is the Rakuten $50 bonus real?](/is-the-rakuten-50-bonus-real/)
 

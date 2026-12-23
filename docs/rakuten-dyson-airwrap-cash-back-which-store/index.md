@@ -12,6 +12,7 @@ On December 23, 2026, Rakuten's pages showed 1% cash back at Dyson's own site, u
 | Best Buy, Dyson health and personal care | 5% | $25 | $75 |
 | Best Buy, Dyson appliances | 2% | $10 | $60 |
 | Sephora | 2% | $10 | $60 |
+| Ulta, all other orders | 2% | $10 | $60 |
 | Dyson's own site | 1% | $5 | $55 |
 
 A line that is missing had no rate of its own this morning. Rakuten's list for Best Buy does not say which of its two Dyson lines a hair tool falls under, so plan with the lower one. Ulta's page at Rakuten named Dyson and the Airwrap among its beauty tools when it was read on December 5.

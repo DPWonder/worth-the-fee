@@ -422,7 +422,7 @@ def item_tokens(text, where=""):
         return _BFDAYS[store]
 
     def line(site, store, item):
-        got = item_list(site, store)
+        got, item = item_list(site, store), ITEM_NAMES.get(item, item)   # the store's own name for its line of all other items works too
         return next((r for r, items in (got[1] if got else []) if item in items), "")
 
     def earn(m):
@@ -3330,6 +3330,22 @@ SHORT_HERE = {
     "Shein": "gift cards, bought or redeemed, subscriptions and the part paid with reward points earn nothing",
     "Tractor Supply": "the part paid with a gift card earns nothing",
     "Zappos": "Birkenstock and VRSNL items, gift cards, orders paid with a gift card and Final Sale items more than 50% off earn nothing",
+    # from the terms on Rakuten's page for the store, read December 23, 2026 (research/terms-read.csv; all_ran.py names a store when its terms change)
+    "Dell": "Dell Outlet and refurbished computers, business, education and employee orders, preorders, warranties, gift cards and orders using Dell Rewards earn nothing, and the code Dell sends for joining its emails voids the cash back",
+    "HP": "ink, toner, gift cards and the part paid with rewards earn nothing, and returning part of an order voids the cash back on all of it",
+    "Lenovo": "Lenovo Outlet and Lenovo Pro orders, education and employee orders, warranties, parts, the Legion Go and the part paid with Lenovo Rewards earn nothing",
+    "Giftcards.com": "the Giftcards.com eGift card, Mastercard, Giant Eagle and Foot Locker gift cards, purchases over $2,000 and the part paid with rewards earn nothing",
+    "CardCash": "gift cards for Airbnb, Amazon, Best Buy, Costco, eBay, Google Play, Roblox, Sam's Club and Walmart and orders over $1,000 earn nothing",
+    "Groupon": "goods, deals sold through another website, Market Picks, gift cards and the part paid with Groupon Bucks earn nothing",
+    "Birkenstock": "gift cards, orders paid with a gift card, Last Chance items and orders on which rewards are redeemed earn nothing",
+    "KitchenAid": "major appliances, gift cards, gift wrap and extended warranties earn nothing; only small and countertop appliances earn",
+    "Maui Jim": "gift bags, gift cards and repair orders earn nothing",
+    "Meta": "accessories, warranties, VR headsets, replacement and prescription lenses, gift cards and the part paid with Quest Cash earn nothing",
+    "Marriott": "only the room rate of a completed stay earns; taxes, fees, corporate, group and member-only rates, rooms booked with points, W Hotels, Design Hotels and hotels in Asia or Australia earn nothing",
+    "Avis": "rentals picked up in Alaska or outside the U.S. and Canada and rentals with the Avis Worldwide Discount earn nothing",
+    "Budget": "gift cards, bought or redeemed, earn nothing",
+    "Verizon": "upgrades, bring-your-own-device and prepaid orders, accessories, subscriptions, orders by phone or chat and gift cards earn nothing",
+    "Aerie": "gift cards, bought or redeemed, and the part paid with rewards earn nothing, and a coupon code that is not on Rakuten voids the cash back",
 }
 
 

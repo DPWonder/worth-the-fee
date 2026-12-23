@@ -4,7 +4,7 @@ Source: https://itsworththefee.com/rakuten-mens-wearhouse-cash-back-how-it-works
 Rates read: 2026-12-23
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On December 23, 2026, Rakuten's page for Men's Wearhouse showed up to 2.5% cash back. Rakuten's terms on that page, read December 4, 2026, say clearance items, tuxedo rentals and gift cards earn nothing. That is the lowest of our 25 daily readings since Nov 29; the highest was 20%, last seen Nov 30. BeFrugal's page for Men's Wearhouse showed up to 10% cash back the same morning.
+On December 23, 2026, Rakuten's page for Men's Wearhouse showed up to 2.5% cash back. Rakuten's terms on that page, read December 23, 2026, say clearance items, tuxedo rentals and gift cards earn nothing. That is the lowest of our 25 daily readings since Nov 29; the highest was 20%, last seen Nov 30. BeFrugal's page for Men's Wearhouse showed up to 10% cash back the same morning.
 
 ## What earns the top Rakuten rate at Men's Wearhouse?
 
@@ -49,7 +49,7 @@ The names in the table are Rakuten's own. Its terms on the same page can leave a
 
 ## What Rakuten's page says does not earn cash back at Men's Wearhouse
 
-Read 2026-12-04.
+Read 2026-12-23.
 
 - Clearance items earn nothing.
 - Tuxedo rentals earn nothing.
@@ -59,12 +59,12 @@ Read 2026-12-04.
 
 ## Does a first order at Men's Wearhouse count toward Rakuten's $50 bonus?
 
-**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed up to 2.5% at Men's Wearhouse on December 23, 2026: a $100 order earns at most $2.50 in cash back. Rakuten's terms for Men's Wearhouse, read December 4, 2026: clearance items, tuxedo rentals and gift cards earn nothing. Buying or redeeming gift cards, and any part paid with rewards, earns nothing. What earns nothing does not count toward the bonus. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
+**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed up to 2.5% at Men's Wearhouse on December 23, 2026: a $100 order earns at most $2.50 in cash back. Rakuten's terms for Men's Wearhouse, read December 23, 2026: clearance items, tuxedo rentals and gift cards earn nothing. Buying or redeeming gift cards, and any part paid with rewards, earns nothing. What earns nothing does not count toward the bonus. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
 
 ## Quick answers
 
 **What is the Rakuten cash back rate at Men's Wearhouse today?**
-On December 23, 2026, Rakuten's page for Men's Wearhouse showed up to 2.5% cash back. Rakuten's terms on that page, read December 4, 2026, say clearance items, tuxedo rentals and gift cards earn nothing. That is the lowest of our 25 daily readings since Nov 29; the highest was 20%, last seen Nov 30. BeFrugal's page for Men's Wearhouse showed up to 10% cash back the same morning.
+On December 23, 2026, Rakuten's page for Men's Wearhouse showed up to 2.5% cash back. Rakuten's terms on that page, read December 23, 2026, say clearance items, tuxedo rentals and gift cards earn nothing. That is the lowest of our 25 daily readings since Nov 29; the highest was 20%, last seen Nov 30. BeFrugal's page for Men's Wearhouse showed up to 10% cash back the same morning.
 
 **What is the highest Rakuten rate Men's Wearhouse has shown?**
 The highest of our 25 daily readings since November 29, 2026 is 20% cash back, last seen November 30, 2026. The lowest is up to 2.5% cash back, last seen December 23, 2026.
@@ -73,7 +73,7 @@ The highest of our 25 daily readings since November 29, 2026 is 20% cash back, l
 In 25 daily readings since November 29, 2026, the headline changed 8 times. It has shown up to 2.5% cash back since December 21, 2026.
 
 **What is excluded from Rakuten cash back at Men's Wearhouse?**
-As read on December 4, 2026 from the terms on Rakuten's page for Men's Wearhouse: Clearance items earn nothing. Tuxedo rentals earn nothing. Buying or redeeming gift cards, and any part paid with rewards, earns nothing. A coupon code not listed on Rakuten may void the cash back. In-store cash back is for US stores only, and a debit card has to be run as credit.
+As read on December 23, 2026 from the terms on Rakuten's page for Men's Wearhouse: Clearance items earn nothing. Tuxedo rentals earn nothing. Buying or redeeming gift cards, and any part paid with rewards, earns nothing. A coupon code not listed on Rakuten may void the cash back. In-store cash back is for US stores only, and a debit card has to be run as credit.
 
 ## Sources
 

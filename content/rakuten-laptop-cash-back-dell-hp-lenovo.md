@@ -4,7 +4,7 @@ slug: rakuten-laptop-cash-back-dell-hp-lenovo
 description: "Yes at all three. Read {{rates_read}}: Dell {{rate:Dell}}, Lenovo {{rate:Lenovo}}, HP {{rate:HP}}. Outlet stores are mostly excluded."
 topic: rakuten
 cta: rakuten
-checked: 2026-12-22
+checked: 2026-12-23
 ---
 
 Yes, all three are listed. On {{rates_read}}, Rakuten's morning headlines were Dell {{rate:Dell}}, Lenovo {{rate:Lenovo}} and HP {{rate:HP}}; HP's home desktops and laptops have a line of their own on its list, {{item:rakuten:HP:HP Home Desktops and Laptops}}. Lenovo is the one that moves: 15% on November 30 and 10% on December 14, 2026, and back at 2% within two days each time. Outlet stores, business stores, warranties and orders using an outside coupon code are mostly excluded.
@@ -31,20 +31,24 @@ Up to December 22, 2026, Dell and HP had not moved on any morning this site read
 
 ## What each store excludes
 
+Each store's terms on Rakuten, read again: Dell {{terms:Dell}}, HP {{terms:HP}}, Lenovo {{terms:Lenovo}}.
+
 | | Dell | HP | Lenovo |
 |---|---|---|---|
 | Outlet or refurbished | Dell Outlet and Dell Refurbished excluded | Not mentioned | Lenovo Outlet excluded |
 | Warranties | Excluded | Not mentioned | Warranties and protection plans excluded |
 | Store rewards | Orders using Dell Rewards excluded | Portion paid with rewards excluded | Portion paid with Lenovo Rewards excluded |
-| Business and member stores | US consumer site only | Bulk or reseller orders excluded | Lenovo Pro, employee, education, government stores excluded |
-| Outside coupon codes | Voids cash back | Not mentioned | May void cash back |
-| Other | Preorders, gift cards | Ink, toner, gift cards | Legion Go, parts, non-US sites |
+| Business and member stores | Business, employee, education, healthcare, government and Premier orders excluded | Bulk or reseller orders excluded | Lenovo Pro, employee, member, student, education, military, healthcare and government stores excluded |
+| Outside coupon codes | Voids cash back, also the code for joining Dell's emails | Not mentioned | May void cash back |
+| Other | Preorders, gift cards, JBL products, price-matched orders, orders with help from a call or chat agent, non-US sites | Ink, toner, gift cards | Legion Go, parts, non-US sites |
 
 A few of these deserve a closer look.
 
 **Dell Outlet.** It has its own Rakuten listing, which showed no cash back on November 21, 2026. A search summary of that listing showed 2% at some earlier point, so it changes. A separate Dell Refurbished listing at 2.5% was seen only in a search summary and is not confirmed.
 
 **Dell Rewards.** Dell's wording excludes orders that use Dell Rewards, which reads as the whole order, not only the part paid with rewards.
+
+**Dell's email code and price match.** The discount code Dell sends for signing up to its emails is not on Rakuten's list, and Dell's terms name it: using it voids the cash back. An order with a matched or adjusted price earns nothing either. Take whichever is worth more, the code or the cash back.
 
 **HP returns.** HP's terms say: "Partial cancellations/partial returns will void Cash Back for the entire order." Returning a $30 mouse from a laptop order can cost the laptop's cash back too.
 
@@ -82,7 +86,7 @@ A coupon or outlet price that beats the regular price by more than 2% is the lar
 - You are buying from an outlet or refurbished store. Dell Outlet and Lenovo Outlet did not earn on the day checked.
 - You buy through an education, employee or business store. Those prices are usually excluded.
 - You have a coupon code from elsewhere that saves more than 1% to 2%.
-- You plan to order by phone or chat with a sales agent.
+- You plan to order by phone or chat with a sales agent, or to use the code Dell sends for joining its emails.
 - You may return part of an HP order.
 
 Buying a TV too? [What a TV earns this morning at LG, Sony, Samsung, Best Buy and Sam's Club](/rakuten-cash-back-on-tvs-best-buy-lg-samsung/).
