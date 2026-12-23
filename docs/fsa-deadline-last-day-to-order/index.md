@@ -48,50 +48,50 @@ This page is information, not financial advice, and not tax advice. No link on i
 
 | Plan | Which day counts for an order | Dates |
 |---|---|---|
-| [Alaska: state plan](https://drb.alaska.gov/docs/forms/AlaskaCareHFSAClaimForm.pdf) | Not stated | Good until Dec 31, 2026; claims until Mar 31, 2027; up to $680 moves on |
+| [Alaska: state plan](https://drb.alaska.gov/docs/forms/AlaskaCareHFSAClaimForm.pdf) | Not stated | Good until Dec 31, 2026; claims until Mar 31, 2027; up to $680 can move on (ask whether you have to sign up again) |
 | [Arkansas: state plan](https://sas.arkansas.gov/wp-content/uploads/2026-FSA-Enrollment-Book-Summit.pdf) | Not stated | Good until Dec 31, 2026 |
 | [California: state plan](https://benefits.calhr.ca.gov/wp-content/uploads/sites/362/2025/12/2026-FlexElect-Handbook.pdf) | Not stated | Good until Mar 15, 2027 (grace period); claims until Jun 30, 2027 |
-| [Connecticut: state plan](https://carecompass.ct.gov/wp-content/uploads/2025/03/TASC_FSA_RequestDenials.pdf) | Not stated | Good until Dec 31, 2026; claims until Mar 31, 2027; up to $680 moves on |
+| [Connecticut: state plan](https://carecompass.ct.gov/wp-content/uploads/2025/03/TASC_FSA_RequestDenials.pdf) | Not stated | Good until Dec 31, 2026; claims until Mar 31, 2027; $25 to $680 can move on (ask whether you have to sign up again) |
 | [Delaware: state plan](https://dhr.delaware.gov/benefits/fsa/documents/health-care-booklet-fy27.pdf) | Not stated | Good until Sep 15, 2027 (grace period); claims until Oct 15, 2027 |
-| [District of Columbia Government](https://dchr.dc.gov/sites/default/files/dc/sites/DCHR/publication/attachments/benefits%20guide_2026_1.pdf) | Not stated | Good until Dec 31, 2026; claims until Mar 31, 2027; up to $680 moves on |
-| [Florida: state plan](https://www.mybenefits.myflorida.com/content/download/437555/file/Chard_SOF%202026%20S&SA%20Guide%20-%20FINAL%20APPROVED%20-%20NEW%20FSA%20LIMITS%20-%2010-27-2025.pdf) | Day you buy | Good until Dec 31, 2026; claims until Apr 30, 2027; up to $680 moves on |
-| [FSAFEDS](https://www.opm.gov/healthcare-insurance/flexible-spending-accounts/reference-materials/fedflex2024.pdf) | Day you pay | Good until Dec 31, 2026; claims until Apr 30, 2027; up to $680 moves on |
+| [District of Columbia Government](https://dchr.dc.gov/sites/default/files/dc/sites/DCHR/publication/attachments/benefits%20guide_2026_1.pdf) | Not stated | Good until Dec 31, 2026; claims until Mar 31, 2027; up to $680 can move on (ask whether you have to sign up again) |
+| [Florida: state plan](https://www.mybenefits.myflorida.com/content/download/437555/file/Chard_SOF%202026%20S&SA%20Guide%20-%20FINAL%20APPROVED%20-%20NEW%20FSA%20LIMITS%20-%2010-27-2025.pdf) | Day you buy | Good until Dec 31, 2026; claims until Apr 30, 2027; up to $680 can move on (ask whether you have to sign up again) |
+| [FSAFEDS](https://www.opm.gov/healthcare-insurance/flexible-spending-accounts/reference-materials/fedflex2024.pdf) | Day you pay | Good until Dec 31, 2026; claims until Apr 30, 2027; up to $680 moves on, only if you sign up again |
 | [Georgia: state plan](https://team.georgia.gov/sites/default/files/2026-09/PY27-Flexible-Benefits-Handbook.pdf) | Not stated | Good until Mar 15, 2027 (grace period); claims until Apr 30, 2027 |
 | [Hawaii: state plan](https://www.hawaii.edu/ohr/benefits-leave/benefit/flexible-spending-account-pre-tax/) | Not stated | Good until Jun 30, 2027 |
 | [Idaho: state plan](https://ogi.idaho.gov/wp-content/uploads/2027/FY2027%20FSA%20Enroll%20Kit%20HC%20LTD%20DC.pdf?_t=1775497959) | Not stated | Good until Jun 30, 2027; up to $680 moves on |
-| [Illinois: state plan](https://cms.illinois.gov/benefits/optional-tax-programs-fsa-hsa-and-csp/flexiblespendingaccounts.html) | Not stated | Good until Jun 30, 2027; claims until Sep 30, 2027; up to $680 moves on |
+| [Illinois: state plan](https://cms.illinois.gov/benefits/optional-tax-programs-fsa-hsa-and-csp/flexiblespendingaccounts.html) | Not stated | Good until Jun 30, 2027; claims until Sep 30, 2027; up to $680 moves on, only if you sign up again |
 | [Indiana: state plan](https://www.in.gov/spd/openenrollment/files/2026-FSA-Plan.pdf) | Not stated | Good until Mar 15, 2027 (grace period); claims until Jun 15, 2027 |
 | [Iowa: state plan](https://das.iowa.gov/media/4461/download?inline=) | Not stated | Good until Dec 31, 2026; claims until Apr 15, 2027; up to $660 moves on |
-| [Kansas: state plan](https://sehp.healthbenefitsprogram.ks.gov/benefits/tax-advantaged-accounts/fsa) | Not stated | Good until Dec 31, 2026; up to $680 moves on |
-| [Kentucky: state plan](https://extranet.personnel.ky.gov/KEHP/2026%20Healthcare%20FSA%20SPD.pdf) | Not stated | Good until Dec 31, 2026; claims until Mar 31, 2027; up to $660 moves on |
+| [Kansas: state plan](https://sehp.healthbenefitsprogram.ks.gov/benefits/tax-advantaged-accounts/fsa) | Not stated | Good until Dec 31, 2026; $25 to $680 can move on (ask whether you have to sign up again) |
+| [Kentucky: state plan](https://extranet.personnel.ky.gov/KEHP/2026%20Healthcare%20FSA%20SPD.pdf) | Not stated | Good until Dec 31, 2026; claims until Mar 31, 2027; $50 to $660 can move on (ask whether you have to sign up again) |
 | [Louisiana: state plan](https://annualenrollment.groupbenefits.org/FAQ.html) | Not stated | Good until Mar 15, 2027 (grace period); claims until Apr 30, 2027 |
 | [Maryland: state plan](https://dbm.maryland.gov/benefits/Documents/2026_SOMHB_GUIDE.pdf) | Not stated | Good until Mar 15, 2027 (grace period); claims until Apr 15, 2027 |
 | [Michigan: state plan](https://www.courts.michigan.gov/4999dd/siteassets/court-administration/organizational-information/flexible-spending-account-fsa-booklet.pdf) | Not stated | Good until Dec 31, 2026; claims until Mar 31, 2027; up to $680 moves on |
-| [Minnesota: state plan](https://mn.gov/mmb/segip/2027-benefits/pre-tax.jsp) | Not stated | Good until Dec 31, 2026; claims until Feb 28, 2027; up to $680 moves on |
+| [Minnesota: state plan](https://mn.gov/mmb/segip/2027-benefits/pre-tax.jsp) | Not stated | Good until Dec 31, 2026; claims until Feb 28, 2027; up to $680 moves on, only if you sign up again |
 | [Missouri: state plan](https://mobenefits.mo.gov/resources/) | Not stated | Good until Mar 15, 2027 (grace period); claims until Apr 15, 2027 |
-| [Montana University System](https://www.choices.mus.edu/documents/2026/TASC-MUS2026FSASPDPlanDoc.pdf) | Not stated | Good until Jun 30, 2027; up to $660 moves on |
+| [Montana University System](https://www.choices.mus.edu/documents/2026/TASC-MUS2026FSASPDPlanDoc.pdf) | Not stated | Good until Jun 30, 2027; claims until Sep 30, 2027; up to $660 can move on (ask whether you have to sign up again) |
 | [Montana: state plan](https://doa.mt.gov/hcbd/fsa) | Not stated | Good until Dec 31, 2026; claims until Apr 30, 2027; up to $680 moves on |
-| [Nevada: state plan](https://www.pebp.nv.gov/siteassets/content/plans/2027/py2027-documents/py27-fsa-mpd-final.pdf) | Not stated | Good until Jun 30, 2027; claims until Oct 31, 2027; up to $680 moves on |
+| [Nevada: state plan](https://www.pebp.nv.gov/siteassets/content/plans/2027/py2027-documents/py27-fsa-mpd-final.pdf) | Not stated | Good until Jun 30, 2027; claims until Oct 31, 2027; up to $680 can move on (ask whether you have to sign up again) |
 | [New Jersey: state plan](https://uhr.rutgers.edu/benefits/tax-savings-plans/taxave-plans) | Not stated | Good until Mar 15, 2027 (grace period) |
 | [New York: state plan](https://oer.ny.gov/health-care-spending-account) | Not stated | Good until Dec 31, 2026; claims until Mar 31, 2027; up to $680 moves on |
-| [North Carolina: state plan](https://www.padmin.com/wp-content/uploads/2021/01/2026-NCFlex-FSA-Claims-Kit.pdf) | Day you receive it | Good until Dec 31, 2026; claims until Mar 31, 2027; up to $660 moves on |
+| [North Carolina: state plan](https://www.padmin.com/wp-content/uploads/2021/01/2026-NCFlex-FSA-Claims-Kit.pdf) | Day you receive it | Good until Dec 31, 2026; claims until Mar 31, 2027; $25 to $660 can move on (ask whether you have to sign up again) |
 | [North Dakota: state plan](https://www.ndpers.nd.gov/sites/default/files/documents/members-additional-information/active-flexcomp/flexcomp-plan-document.pdf) | Not stated | Good until Mar 15, 2027 (grace period); claims until Apr 30, 2027 |
-| [Ohio: state plan](https://dam.assets.ohio.gov/image/upload/das.ohio.gov/employee-relations/Benefits%20Administration/Flexible%20Spending%20Accounts/2024/Claim_Reimbursement_Form.pdf) | Not stated | Good until Dec 31, 2026; claims until Mar 31, 2027; up to $660 moves on |
+| [Ohio: state plan](https://dam.assets.ohio.gov/image/upload/das.ohio.gov/employee-relations/Benefits%20Administration/Flexible%20Spending%20Accounts/2024/Claim_Reimbursement_Form.pdf) | Not stated | Good until Dec 31, 2026; claims until Mar 31, 2027; $50 to $660 can move on (ask whether you have to sign up again) |
 | [Oregon: state plan](https://www.oregon.gov/oha/PEBB/Documents/SPD-summary-plan-description.pdf) | Day you receive it | Good until Mar 15, 2027 (grace period); claims until Mar 31, 2027 |
-| [Pennsylvania State System of Higher Education](https://www.passhe.edu/hr/benefits/fsa-faq.html) | Not stated | Good until Dec 31, 2026; up to $660 moves on |
-| [Rhode Island: state plan](https://employeebenefits.ri.gov/sites/g/files/xkgbur816/files/2025-10/2026_FAQs%20FSA_PDF.pdf) | Not stated | Good until Dec 31, 2026; up to $680 moves on |
+| [Pennsylvania State System of Higher Education](https://www.passhe.edu/hr/benefits/fsa-faq.html) | Not stated | Good until Dec 31, 2026; up to $660 can move on (ask whether you have to sign up again) |
+| [Rhode Island: state plan](https://employeebenefits.ri.gov/sites/g/files/xkgbur816/files/2025-10/2026_FAQs%20FSA_PDF.pdf) | Not stated | Good until Dec 31, 2026; claims until Mar 31, 2027; up to $680 moves on, once |
 | [South Carolina: state plan](https://www.peba.sc.gov/sites/default/files/msa_faq.pdf) | Day you receive it | Good until Dec 31, 2026; claims until Mar 31, 2027; up to $680 moves on |
 | [South Dakota: state plan](https://bhraonline.sd.gov/benefitsguide.pdf) | Not stated | Good until Sep 14, 2027 (grace period); claims until Oct 28, 2027 |
-| [Texas: state plan](https://tlc.texas.gov/docs/NEBG.pdf) | Not stated | Good until Aug 31, 2027; claims until Dec 31, 2027; up to $680 moves on |
-| [University of Arkansas System](https://benefits.uasys.edu/document/3317) | Day you receive it | Good until Dec 31, 2026; claims until Mar 31, 2027; up to $660 moves on |
+| [Texas: state plan](https://tlc.texas.gov/docs/NEBG.pdf) | Not stated | Good until Aug 31, 2027; claims until Dec 31, 2027; $25 to $680 moves on |
+| [University of Arkansas System](https://benefits.uasys.edu/document/3317) | Day you receive it | Good until Dec 31, 2026; claims until Mar 31, 2027; $50 to $660 moves on |
 | [University of Iowa](https://hr.uiowa.edu/sites/hr.uiowa.edu/files/2026-01/2026-HealthEquity-FSA-Program-Guide-rev-1.16.26.pdf) | Not stated | Good until Dec 31, 2026; claims until Apr 30, 2027 |
 | [University of Texas System (UT FLEX)](https://www.utsystem.edu/sites/default/files/documents/publication/2026/ut-flex-benefits-guide/2026-flex-guide.pdf) | Not stated | Good until Nov 15, 2027 (grace period); claims until Nov 30, 2027 |
-| [USPS FSA (Postal Service employees)](https://about.usps.com/postal-bulletin/2026/pb22713/html/cover.htm) | Not stated | Good until Dec 31, 2026; claims until Apr 30, 2027; up to $680 moves on |
-| [Utah: state plan](https://www.pehp.org/flex) | Not stated | Good until Jun 30, 2027; up to $680 moves on |
+| [USPS FSA (Postal Service employees)](https://about.usps.com/postal-bulletin/2026/pb22713/html/cover.htm) | Not stated | Good until Dec 31, 2026; claims until Apr 30, 2027; up to $680 moves on, only if you sign up again |
+| [Utah: state plan](https://www.pehp.org/flex) | Not stated | Good until Jun 30, 2027; up to $680 can move on (ask whether you have to sign up again) |
 | [Virginia: state plan](https://www.dhrm.virginia.gov/docs/default-source/benefitsdocuments/health-benefits/open-enrollment-2026/fsasourcebook2026.pdf) | Not stated | Good until Jun 30, 2027; claims until Sep 30, 2027 |
-| [Washington: state plan](https://www.hca.wa.gov/employee-retiree-benefits/public-employees/flexible-spending-arrangements-fsas) | Not stated | Good until Dec 31, 2026; claims until Mar 31, 2027; up to $680 moves on |
+| [Washington: state plan](https://www.hca.wa.gov/employee-retiree-benefits/public-employees/flexible-spending-arrangements-fsas) | Not stated | Good until Dec 31, 2026; claims until Mar 31, 2027; $120 to $680 moves on, or less if you sign up again |
 | [West Virginia: state plan](https://peia.wv.gov/media/38442/download?inline=) | Not stated | Good until Sep 15, 2027 (grace period); claims until Oct 31, 2027 |
-| [Wisconsin: state plan](https://www.wisconsin.edu/ohrwd/benefits/spending-savings-accts/fsa/) | Not stated | Good until Dec 31, 2026; claims until Mar 31, 2027; up to $680 moves on |
+| [Wisconsin: state plan](https://www.wisconsin.edu/ohrwd/benefits/spending-savings-accts/fsa/) | Not stated | Good until Dec 31, 2026; claims until Mar 31, 2027; $50 to $680 moves on, or less if you sign up again |
 
 For one plan and one store: https://itsworththefee.com/fsa-deadline-last-day-to-order/#plan
 
@@ -109,11 +109,11 @@ For one plan and one store: https://itsworththefee.com/fsa-deadline-last-day-to-
 More about each store:
 
 - **[Walgreens](https://www.walgreens.com/topic/store/fsa/shop_fsa.jsp):** the day is for orders paid with an FSA debit card, when the FSA money expires on December 31, 2026.
-- **[Target](https://www.target.com/help/articles/orders-purchases/pre-authorization-charges):** the page is about debit and credit cards. Before the item ships there may be a hold on the card for the whole order.
+- **[Target](https://www.target.com/help/articles/orders-purchases/pre-authorization-charges):** the page is about debit and credit cards. Before the item ships there may be a hold for the whole order.
 - **[CVS](https://www.cvs.com/retail/help/help-subtopic-checkout):** an [order for pickup](https://www.cvs.com/content/store-pickup) is charged when it is picked up, after a hold.
-- **[Zenni](https://www.zennioptical.com/help/ordering-payment/payment-methods):** the day stands on its [home page](https://www.zennioptical.com/) as "by 12/31". The receipt for a claim is typically ready 7 days after the order.
-- **[FSA Store](https://www.prnewswire.com/news-releases/get-the-facts-10-things-to-know-about-tax-free-flexible-spending-accounts-fsas-and-the-december-31-use-it-or-lose-it-deadline-from-fsa-store-302613039.html):** by its press release of November 12, 2025, a purchase had to be processed by the end of the day on December 31 to count for 2025. Igoe, a plan company that works with the shop, [says](https://www.goigoe.com/spending-account-participants/) that its FSA card is charged there when the order is placed, not when it ships (page read December 22, 2026). The shop [usually needs](https://help.fsastore.com/hc/en-us/articles/9361483197719-How-long-will-it-take-for-my-order-to-ship) 1 to 2 business days to send an order out, and may need longer at the end of the year.
-- **[Warby Parker](https://www.warbyparker.com/help/other/x99lPcCRRl-iMNKJDcVjrQ):** December 31 is the day "at the very latest". By then the order needs all its details: a valid prescription and, for glasses, usually the pupillary distance.
+- **[Zenni](https://www.zennioptical.com/help/ordering-payment/payment-methods):** the day stands on its [home page](https://www.zennioptical.com/) as "by 12/31".
+- **[FSA Store](https://www.prnewswire.com/news-releases/get-the-facts-10-things-to-know-about-tax-free-flexible-spending-accounts-fsas-and-the-december-31-use-it-or-lose-it-deadline-from-fsa-store-302613039.html):** by its press release of November 12, 2025, a purchase had to be processed by the end of the day on December 31 to count for 2025. Igoe, a plan company that works with the shop, [says](https://www.goigoe.com/spending-account-participants/) that its FSA card is charged there when the order is placed, not when it ships. The shop [usually needs](https://help.fsastore.com/hc/en-us/articles/9361483197719-How-long-will-it-take-for-my-order-to-ship) 1 to 2 business days to send an order out.
+- **[Warby Parker](https://www.warbyparker.com/help/other/x99lPcCRRl-iMNKJDcVjrQ):** December 31 is the day "at the very latest". By then the order needs a valid prescription and, for glasses, usually the pupillary distance.
 
 "None" does not mean that December 31 is safe: where the card is charged at shipment, an order of December 30 can be charged in January. In a shop the question does not come up for anything you take home at once. Glasses ordered in a shop may be ready only later, so ask when the card is charged. The pages of Amazon and 1-800 Contacts could not be read for this answer.
 
@@ -125,7 +125,7 @@ More about each store:
 
 By IRS rules an FSA pays for expenses incurred during the period it covers. Its proposed rules say that means when the care is provided, not when it is billed, charged or paid ([IRS bulletin 2007-39](https://www.irs.gov/irb/2007-39_IRB)). They name no day for an online order, and two tax firms give different days for products. One writes: "For products, it is the date you buy them" ([TS CPA](https://tscpatax.com/articles/health-fsa-year-end-deadline-2026), December 4, 2026). The other writes that the item has to be received within the plan year ([Elevated Tax Strategies](https://elevatedtaxstrategies.com/tax-planning/fsa-use-it-or-lose-it-deadline/), November 6, 2026).
 
-Plans differ as well. The same order, placed on December 30 and delivered on January 4, counts for 2026 at some of them and not at others:
+Plans differ as well. An order of December 30 that arrives on January 4 counts for 2026 at some of them, not at others:
 
 | The day that counts | Who says so (the links lead to the sources) |
 |---|---|
@@ -137,17 +137,28 @@ Plans differ as well. The same order, placed on December 30 and delivered on Jan
 Public pages or guides of 75 FSA plans and plan companies were read on December 22, 2026: 4 name the day you buy or order, 1 names the day you pay, 5 name the day you receive it, 1 names two different days in its own papers, and for 64 the pages read do not say which day counts for an online order. At a plan company, your employer's plan has the last word. [Look up yours above](/fsa-deadline-last-day-to-order/#plan). Where nothing is stated, two questions settle it:
 
 1. Which day counts: the order, the charge or the delivery?
-2. Does the plan have a carryover or a grace period? It can have one of the two, not both. A carryover moves up to $680 of 2026 money into 2027, or less if the plan says so. A grace period can last until March 15, 2027.
+2. Does the plan have a carryover (see below) or a grace period, which can last until March 15, 2027? It can have one of the two, not both.
 
-If the plan has neither, money not spent by the last day is lost. Ask as well until when expenses of 2026 can be claimed.
+With neither, money not spent by the last day is lost. Ask as well until when expenses of 2026 can be claimed.
+
+## Does what is left roll over into 2027?
+
+Of 27 state and other public plans that move up to $660 or $680 into the next year, 4 do it only for people who sign up again, 7 also for those who do not, and 9 from a smallest amount on. For 7 more, and for 5 of these 9, the pages read do not settle whether a new sign-up is needed.
+
+| What is left, if you still work there | State and other public plans (the links lead to the sources) |
+|---|---|
+| Moves only if you sign up again | [FSAFEDS](https://www.opm.gov/healthcare-insurance/fastfacts/fsafeds.pdf); [Illinois](https://cms.illinois.gov/benefits/optional-tax-programs-fsa-hsa-and-csp/medical-care-assistance-plan-mcap.html) (its year ends June 30); [Minnesota](https://mn.gov/mmb/segip/2027-benefits/pre-tax.jsp); [Postal Service](https://about.usps.com/postal-bulletin/2026/pb22713/html/cover.htm) |
+| Moves even if you do not sign up again | [Idaho](https://ogi.idaho.gov/flexible-spending-accounts/) (its year ends June 30); [Iowa](https://das.iowa.gov/media/4461/download?inline=); [Michigan](https://www.courts.michigan.gov/4999dd/siteassets/court-administration/organizational-information/flexible-spending-account-fsa-booklet.pdf) (for one year); [Montana](https://doa.mt.gov/hcbd/fsa); [New York](https://oer.ny.gov/health-care-spending-account); [Rhode Island](https://employeebenefits.ri.gov/sites/g/files/xkgbur816/files/2025-10/2026_FAQs%20FSA_PDF.pdf) (once, for one year); [South Carolina](https://www.peba.sc.gov/sites/default/files/msa_faq.pdf) |
+| Moves if enough is left | [Texas](https://tlc.texas.gov/docs/NEBG.pdf) (from $25; its year ends August 31); [University of Arkansas System](https://benefits.uasys.edu/document/3317) (from $50); [Washington](https://www.hca.wa.gov/employee-retiree-benefits/public-employees/flexible-spending-arrangements-fsas) (from $120, or signed up again); [Wisconsin](https://www.wisconsin.edu/ohrwd/benefits/spending-savings-accts/fsa/) (from $50, or signed up again) |
+| Moves if enough is left, but ask whether you have to sign up again | [Connecticut](https://carecompass.ct.gov/wp-content/uploads/2023/02/State-of-CT-2026_2027-Supplemental-Benefits-Guide-Accessible-081226.pdf) (from $25); [Kansas](https://sehp.healthbenefitsprogram.ks.gov/benefits/tax-advantaged-accounts/fsa) (from $25); [Kentucky](https://extranet.personnel.ky.gov/KEHP/2026%20Healthcare%20FSA%20SPD.pdf) (from $50); [North Carolina](https://www.padmin.com/wp-content/uploads/2021/01/2026-NCFlex-FSA-Claims-Kit.pdf) (from $25); [Ohio](https://dam.assets.ohio.gov/image/upload/das.ohio.gov/employee-relations/Benefits%20Administration/Flexible%20Spending%20Accounts/2026/FSA_-_HSA_-_Commuter_Benefits_Guide_2026_-_Interactive.pdf) (from $50) |
 
 ## FSAFEDS: what federal employees can still do
 
-FSAFEDS is the FSA program for federal employees (not at the Postal Service) and members of the uniformed services. Its first FSA card comes [with 2027](https://www.opm.gov/healthcare-insurance/open-season/agency-benefits-officers/housing-for-os-materials/2026-federal-benefits-open-season-highlights-for-plan-year-2027.pdf), so for 2026 money you pay yourself and send in the receipt. Its [plan document](https://www.opm.gov/healthcare-insurance/flexible-spending-accounts/reference-materials/fedflex2024.pdf), revised in December 2024, counts over-the-counter medicines and products on the day you pay for them. If a store charges your card only at shipment, that day can fall in January. Glasses and contact lenses are not named there: have them delivered by December 31. Up to $680 of a health care account moves into 2027, but only if you signed up for a 2027 account by December 14 and still work for an agency that takes part. [Claims](https://www.opm.gov/healthcare-insurance/fastfacts/fsafeds.pdf) for 2026 have until April 30, 2027: time for the paperwork, not for buying.
+FSAFEDS is the FSA program for federal employees (not at the Postal Service) and members of the uniformed services. Its first FSA card comes [with 2027](https://www.opm.gov/healthcare-insurance/open-season/agency-benefits-officers/housing-for-os-materials/2026-federal-benefits-open-season-highlights-for-plan-year-2027.pdf), so for 2026 money you pay yourself and send in the receipt. Its [plan document](https://www.opm.gov/healthcare-insurance/flexible-spending-accounts/reference-materials/fedflex2024.pdf), revised in December 2024, counts over-the-counter medicines and products on the day you pay for them. If a store charges your card only at shipment, that day can fall in January. Glasses and contact lenses are not named there: have them delivered by December 31. Up to $680 of a health care account moves into 2027, but only if you signed up for a 2027 account by December 14, paid in everything you chose for 2026 and still work for an agency that takes part. [Claims](https://www.opm.gov/healthcare-insurance/fastfacts/fsafeds.pdf) for 2026 have until April 30, 2027: time for the paperwork, not for buying.
 
 ## Does Rakuten pay cash back on an FSA order?
 
-- **FSA Store: 2% on December 22, 2026.** The shop sells FSA- and HSA-eligible items only. Rakuten's terms for it leave out Apostrophe, BetterHelp, Oura Ring and optical purchases. They do not mention FSA cards.
+- **FSA Store: 2% on December 22, 2026.** Rakuten's terms for it leave out Apostrophe, BetterHelp, Oura Ring and optical purchases. They do not mention FSA cards.
 - **Nine other stores: not confirmed.** Rakuten's terms for Walgreens, CVS, Target, Warby Parker, Zenni, 1-800 Contacts, LensCrafters, GlassesUSA and EyeBuyDirect, read the same day, do not mention FSA cards either.
 - **At Target, mostly no.** Its pharmacy, over-the-counter medicine, optical items and household essentials are on Rakuten's list of what earns nothing there.
 - **In a shop, no.** Rakuten's help page lists FSA and HSA cards among those that cannot be linked for [in-store cash back](/rakuten-in-store-cash-back-how-it-works/).
@@ -170,15 +181,15 @@ Somebody who joins through a member's link gets one bonus at each site: at Rakut
 | Zenni | $54 (at 2%) | not known |
 | EyeBuyDirect | depends on the item (up to 5%) | depends on the item (up to 17%) |
 
-Prescriptions earn nothing at CVS and Walgreens through Rakuten, nor do COVID-19 tests at CVS. Whoever is a member of both already gets no bonus, and then the higher rate decides. Whether an order paid with an FSA card counts toward a bonus is not confirmed. What counts at Rakuten is laid out in [what a qualifying purchase is](/rakuten-bonus-qualifying-purchase-what-counts/).
+Prescriptions earn nothing at CVS and Walgreens through Rakuten, nor do COVID-19 tests at CVS. Whether an order paid with an FSA card counts toward a bonus is not confirmed. What counts at Rakuten is laid out in [what a qualifying purchase is](/rakuten-bonus-qualifying-purchase-what-counts/).
 
 ## Quick answers
 
 **What is the last day to order from Walgreens with an FSA card in 2026?**
 December 28, 2026, for FSA money that expires on December 31. Walgreens charges the card only once the order has shipped.
 
-**When is an FSA card charged for an online order?**
-It depends on the store. By their own pages, read December 22, 2026, Walgreens and Target charge the card once the order has shipped, Zenni as soon as it is placed, and Instacart on the day of delivery. CVS charges credit cards once the order has shipped and does not say when it charges an FSA card.
+**Does FSA money roll over from 2026 to 2027?**
+Up to $680 can, if your plan has a carryover and you stay in the job. At FSAFEDS, at the Postal Service and in Minnesota's state plan it moves only for people who signed up for 2027; in New York's, Iowa's and South Carolina's it moves for the others too.
 
 **Does Rakuten give cash back when you pay with an FSA card?**
 Online it is not confirmed: its terms for ten stores, read December 22, 2026, do not mention FSA cards. For in-store offers an FSA card cannot be linked.

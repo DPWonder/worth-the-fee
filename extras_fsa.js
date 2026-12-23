@@ -59,11 +59,12 @@
       say('Your plan', [x.says ? x.says + ' (Read ' + t + '.)' : need ? x.who + ' says on its page that ' + SAYS[need] + ' counts (read ' + t + ').' : x.day == 'service' ? by + " speak only of the day of a service, such as a doctor's visit, and not of an online order." :
         by + ' do not say which day counts for an online order.', x.kind == 'state' || x.kind == 'public' ? 'Only for people ' + (x.kind != 'state' ? 'who work there' : x['for'] ? 'in this plan (' + x['for'] + ')' : "in this plan: the state's own workers and, in some states, those of schools, colleges or towns") + '. Everybody else: type the company on your FSA card.' : own ? '' : "Your employer's plan has the last word."]);
       if (nocard && !over) say('The card', [x.nocard]);
+      if (x.notice && now <= num(x.notice[1])) say('Looking up what is left?', [x.notice[0]]);
     }
     else if (typed) say('Your plan', [(shut ? plan + "'s own pages could not be read for this list" : 'It is not among the ' + Object.keys(J.plans).length + ' plans read so far') + ', so this answer is the general one.', 'Call the number on your FSA card and ask: ' + ASK]);
     if ((wide || elsewhen) && !done && typed) say('Ordering online?', [need == 'buy' || need == 'order' ? 'Place the order by ' + end + '.' : pays ? the.charAt(0).toUpperCase() + the.slice(1) + ' has to be charged by ' + end + ', not only the order placed.' :
       need ? 'The order has to ' + (need == 'ship' ? 'ship' : 'arrive') + ' by ' + end + ', not only be placed.' : 'To be safe, have it charged and delivered by ' + end + ', not only placed.']);
-    if ((run || wide && !over || elsewhen && !done) && typed) say('Leaving the job or retiring?', ['Then the plan pays only for what you buy while you are in it, often only until your last day at work.']);
+    if ((run || wide && !over || elsewhen && !done) && typed) say('Leaving the job, retiring or going on unpaid leave?', ['Then the plan pays only for what you buy while you are in it, often only until your last day at work. What is left after that is usually lost.']);
     if (done || over && !wide) { /* nothing to order any more, or only after a word with the plan */ }
     else if (y) {
       by = long(num(y.read));
@@ -91,10 +92,10 @@
     if (over && !elsewhen && !nocard) say('A bill from 2026 still open?', ['Do not use the FSA card: it can take your 2027 money. Pay it yourself and send in a claim.']);
     say('Nothing to buy?', ['Paid for care, glasses or medicine yourself ' + (elsewhen ? 'in this plan year' : wide && done ? 'between January 1, 2026 and ' + end : wide && over ? 'since January 1, 2026' : 'in 2026') + '?',
       done || over && !(elsewhen || wide) ? 'You may still be able to claim it.' : 'Send in that receipt first: it uses the money without buying anything.']);
-    if (elsewhen) t = whole ? 'Up to $' + carry + " can move into the plan's next year. Ask whether you have to sign up again." : carry == 'no' ? 'This plan moves no money into its next year: what ' + (done ? 'was' : 'is') + ' not spent by ' + end + ' is lost.' : '';
+    if (elsewhen) t = whole ? x.moves || 'If you stay in the job, up to $' + carry + " can move into the plan's next year. Ask whether you have to sign up again." : carry == 'no' ? 'This plan moves no money into its next year: what ' + (done ? 'was' : 'is') + ' not spent by ' + end + ' is lost.' : '';
     else if (wide) t = (done ? 'What was not spent by ' + end + ' is lost.' : 'What is not spent by ' + end + ' and claimed in time is lost.') + ' A plan with a grace period moves no money into the new year.';
     else if (nograce && carry == 'no') t = over ? 'This plan moved no money into 2027.' : 'This plan moves no money into 2027. What is not spent by ' + e31 + ' and claimed in time is lost.';
-    else if (own && whole) t = over ? 'Up to $' + carry + ' of what was left moves into 2027, ' + (x.moves ? 'but' : 'at some plans') + ' only for people who signed up for 2027.' : x.moves || 'Up to $' + carry + ' can move into 2027, at some plans only if you signed up for 2027 this fall. Not signed up, or more than $' + carry + ' left? Spend it by ' + e31 + '.';
+    else if (own && whole) t = over ? x.moved || 'If you still work there, up to $' + carry + ' of what was left can move into 2027. The pages read do not say whether you have to sign up for 2027 for that. Not signed up? Ask before you count on it.' : x.moves || 'If you stay in the job, up to $' + carry + ' can move into 2027. The pages read do not say whether you have to sign up for 2027 for that. Not signed up? Ask, or spend all of it by ' + e31 + '. More than $' + carry + ' left? Spend the rest by then, too.';
     else if (own) t = carry == 'no' ? 'No money moves into 2027. Its page does not say whether there is more time to buy (a grace period): ask your plan.' : nograce ? 'There is no grace period. Its page does not say whether money moves into 2027: ask your plan.' :
       'Its page does not say whether there is more time to buy (a grace period) or whether money moves into 2027: ask your plan.';
     else {
@@ -109,7 +110,9 @@
     else if (claims !== null) t = claims >= now ? 'They often have to be in by ' + long(claims) + '. Your employer can set an earlier day.' + weekend : 'They often had to be in by ' + long(claims) + '. Ask whether yours can still go in.';
     else t = over && !elsewhen && (done || !wide) ? 'What you bought by ' + end + ' can often still be claimed for some weeks. Ask today until when.' : 'Ask your plan until when you can send them in.';
     say('Claims', [t], !over);
-    if (x && x.where) say('Your own dates', ['You find them in your online FSA account, under ' + x.where + '.'], !over);
+    if (x && x.where) say('Your own dates', ['You find them in your online FSA account, under ' + x.where + (x.notice && now <= num(x.notice[1]) ? ' (on a computer again from ' + long(num(x.notice[1]) + 1) + ')' : '') + '.'], !over);
+    var q = L.map(function (l) { return l[0]; });   /* what becomes of the rest, right behind what the plan says */
+    if (q.indexOf('Your plan') > 0 && q.indexOf('Money left over') > 0 && (over || own && whole)) L.splice(q.indexOf('Your plan') + 1, 0, L.splice(q.indexOf('Money left over'), 1)[0]);
     return L;
   }
   function para(l, into) { var e = D.createElement('p'), b; if (l[0]) { b = D.createElement('strong'); b.textContent = l[0] + (/\?$/.test(l[0]) ? ' ' : ': '); e.appendChild(b); } e.appendChild(D.createTextNode(l[1])); into.appendChild(e); return e; }
@@ -151,6 +154,7 @@
       q = para(['', 'Read it there: '], out);
       if (x) link(q, x.url, x.runs && x.kind != 'company' ? n.split(':')[0] : n);
       if (x && x.dates) link(q, x.dates, x.day == 'split' ? 'its other paper' : 'its dates');
+      if (x && x.notice && now <= num(x.notice[1])) link(q, x.notice[2], 'about the closed system');
       if (y) link(q, y.url, m);
     }
     clearTimeout(timer);
@@ -191,5 +195,9 @@
     window.print();
     setTimeout(function () { D.body.classList.remove('fssheet'); w.remove(); }, 800);
   });
+  /* a link to one plan, for a newsroom or a colleague: .../fsa-deadline-last-day-to-order/#plan=North-Carolina */
+  var link1 = /^#plan=([\w%.-]+)$/.exec(location.hash);
+  if (link1) try { p.value = decodeURIComponent(link1[1]).replace(/-/g, ' '); } catch (e) { link1 = null; }
   box.hidden = false;
+  if (link1) { load(); D.getElementById('plan').scrollIntoView(); }
 })();

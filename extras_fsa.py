@@ -16,13 +16,15 @@ import csv
 import html
 import json
 import re
-from datetime import date
+from datetime import date, timedelta
 from pathlib import Path
 
 ON = True
 ROOT = Path(__file__).parent
 PAGE, DATA, JS = "fsa-deadline-last-day-to-order", "data/fsa-plans.json", ROOT / "extras_fsa.js"
 PLANS, STORES = ROOT / "research" / "fsa-plans.csv", ROOT / "research" / "fsa-stores.csv"
+AGAIN = ROOT / "research" / "fsa-again.csv"      # for whom the money that is left moves into the next year, plan by plan (owner 2026-12-23)
+NOTICES = ROOT / "research" / "fsa-notices.csv"  # the way to the account is closed for some days: name, the last of these days, our sentence, the page that says it
 YEAR_END, LATE, MOST = date(2026, 12, 31), date(2027, 3, 15), 680        # the day most plans end; the most that can move from 2026 into 2027 (IRS)
 GONE = date(2027, 5, 1)                         # by then the last claims for 2026 are in: the box leaves the page
 SAYS = {"buy": "the day you buy", "order": "the day you order", "pay": "the day you pay", "charge": "the day the card is charged", "ship": "the day the order ships", "receive": "the day you receive the order"}
@@ -146,9 +148,50 @@ def faults():
     return [(path.name, r.get("name") or "?", "; ".join(w)) for path, plan in ((PLANS, True), (STORES, False)) for r in _read(path) for w in [_wrong(r, plan)] if w]
 
 
+def _again():
+    """{plan: row} of research/fsa-again.csv. again: "must" (it moves only for people who sign up again), "no" (also for people who do not), "or" (signing up again saves a smaller balance too),
+    "ask" (its papers do not settle it) or empty; least: the smallest balance that moves; fee: taken from an account without a new sign-up; note: for the table; more: one sentence of ours;
+    before, after: both sentences by hand, for a plan with conditions of its own (Rhode Island: only once; Michigan: one more year; Wisconsin: what is there on March 31; Utah: not at every employer)."""
+    out = {}
+    for r in _read(AGAIN):
+        if r["again"] not in ("must", "no", "or", "ask", "") or not (r["least"].isdigit() or r["least"] == "") or not (r["again"] or r["least"] or r["before"]) or r["again"] in ("or", "ask") and not r["least"] or bool(r["before"]) != bool(r["after"]) or not r["url"].startswith("https://") or not _iso(r["read_at"]):
+            raise SystemExit(f"research/fsa-again.csv: {r['name']!r} is not in order")
+        out[r["name"]] = r
+    return out
+
+
+def moving(g, c, end):
+    """(before, after): what becomes of the money that is left, for a plan whose papers say for whom it moves. The same sentence twice when the plan year ends in summer.
+    Every sentence names the job: who leaves, retires or goes on unpaid leave mostly loses what is left (second reader, December 23)."""
+    n, again, e = g["least"], g["again"], _long(YEAR_END)
+    if g["before"]:
+        if any(f"${c}" not in g[k] for k in ("before", "after")):
+            raise SystemExit(f"research/fsa-again.csv: {g['name']!r} names another amount than research/fsa-plans.csv (${c})")
+        return g["before"], g["after"]
+    fee, more = " Without a new sign-up the plan can take a small fee from it every month." if g["fee"] else "", f" {g['more']}" if g["more"] else ""
+    if end != YEAR_END:
+        t = f"If you stay in the job, up to ${c} can move into the plan's next year" + (f", if at least ${n} is left" if n else "") + {"must": ", but only if you sign up again.", "no": ", even if you do not sign up again.", "": "."}[again] + fee + more
+        return t, t
+    if again == "must":
+        return (f"If you stay in the job, up to ${c} moves into 2027, but only if you signed up for a 2027 account.{more} Not signed up, or more than ${c} left? Spend by {e} what would be lost.",
+                f"If you still work there, up to ${c} of what was left moves into 2027, but only if you signed up for a 2027 account.")
+    if again == "or":
+        return (f"Up to ${c} moves into 2027 if you stay in the job and signed up for 2027. Not signed up? Then at least ${n} must be left. Less than that, or more than ${c}? Spend by {e} what would be lost.",
+                f"Up to ${c} of what was left moves into 2027 if you still work there and signed up for 2027. Not signed up? Then at least ${n} must have been left.")
+    if n and again == "no":
+        return (f"Up to ${c} moves into 2027 if you stay in the job and at least ${n} is left, even if you did not sign up for 2027. Less than ${n} left, or more than ${c}? Spend by {e} what would be lost.",
+                f"Up to ${c} of what was left moves into 2027 if you still work there and it was at least ${n}, even if you did not sign up for 2027.")
+    if n:
+        return (f"Up to ${c} can move into 2027 if you stay in the job and at least ${n} is left. Not signed up for 2027?{more} Ask, or spend it by {e}, like anything above ${c} or under ${n}.",
+                f"Up to ${c} of what was left can move into 2027 if you still work there and it was at least ${n}. Not signed up for 2027?{more} Ask before you count on it.")
+    return (f"If you stay in the job, up to ${c} moves into 2027, even if you did not sign up for 2027.{fee}{more} More than ${c} left? Spend the rest by {e}.",
+            f"If you still work there, up to ${c} of what was left moves into 2027, even if you did not sign up for 2027.{fee}{more}")
+
+
 def data():
     """{plans, stores}: what the look-up loads, without our notes and without the second reader's."""
-    plans, stores = {}, {}
+    plans, stores, again = {}, {}, _again()
+    notes = {r["name"]: r for r in _read(NOTICES)}
     for r in _read(PLANS):
         if _wrong(r, True):
             continue
@@ -160,7 +203,22 @@ def data():
         x.update({k: v for k, v in (("also", also), ("ends", str(end) if end else ""), ("where", r["where"].rstrip(".")), ("runs", r["runs"]),
                                     ("dates", r["url_dates"] if r["url_dates"].startswith("https://") and r["url_dates"] != r["url_day"] else ""),
                                     ("says", r.get("says", "")), ("nocard", r.get("nocard", "")), ("moves", r.get("moves", "")), ("noeyes", 1 if r.get("noeyes") else ""), ("for", r.get("for", ""))) if v})      # three sentences of ours, only where we know more: owner-plans.csv
+        g = again.pop(r["name"], None)
+        if g and not isinstance(x["carry"], int):
+            raise SystemExit(f"research/fsa-again.csv: {r['name']} moves no amount by research/fsa-plans.csv")
+        if g:
+            x["moves"], x["moved"] = moving(g, x["carry"], end)
+            x["again"] = f"{g['least']} {g['again']}".strip()      # "must", "no", "50 no", "50 or", "25 ask", "25", ""
+            if g["note"].startswith("once"):
+                x["once"] = 1
+        w = notes.pop(r["name"], None)
+        if w:
+            x["notice"] = [w["text"], w["until"], w["url"]]
         plans[f"{state}: state plan" if state else r["name"]] = x
+    if again:
+        raise SystemExit(f"research/fsa-again.csv: not in the list of plans: {', '.join(again)}")
+    if notes:
+        raise SystemExit(f"research/fsa-notices.csv: not in the list of plans: {', '.join(notes)}")
     for r in _read(STORES):
         if not _wrong(r, False):
             stores[r["name"]] = {"charged": r["charged"], "card": r["fsa_card"], "url": r["url"], "read": r["read_at"][:10], **{k: v for k, v in (("last", r["last_day"]), ("more", r.get("more", "")), ("eye", 1 if EYE.search(r["name"]) else "")) if v}}
@@ -258,13 +316,15 @@ def lines(d, plan, store, late, today):
             if x["day"] == "service" else f"The pages read for {who} on {read} do not say which day counts for an online order.", f"Only for people {('in this plan (' + x['for'] + ')' if x.get('for') else IN_IT) if x['kind'] == 'state' else 'who work there'}. Everybody else: type the company on your FSA card." if x["kind"] in ("state", "public") else "" if own else "Your employer's plan has the last word.")
         if nocard and not over:
             say("The card", x["nocard"])
+        if x.get("notice") and today <= _iso(x["notice"][1]):
+            say("Looking up what is left?", x["notice"][0])
     elif typed:
         say("Your plan", f"{plan}'s own pages could not be read for this list, so this answer is the general one." if shut else f"It is not among the {len(d['plans'])} plans read so far, so this answer is the general one.", f"Call the number on your FSA card and ask: {QUESTIONS}")
     if (wide or elsewhen) and not done and typed:
         say("Ordering online?", f"Place the order by {end}." if need in ("buy", "order") else f"{the[0].upper() + the[1:]} has to be charged by {end}, not only the order placed." if pays else f"The order has to {'ship' if need == 'ship' else 'arrive'} by {end}, not only be placed." if need
             else f"To be safe, have it charged and delivered by {end}, not only placed.")
     if (run or wide and not over or elsewhen and not done) and typed:
-        say("Leaving the job or retiring?", "Then the plan pays only for what you buy while you are in it, often only until your last day at work.")
+        say("Leaving the job, retiring or going on unpaid leave?", "Then the plan pays only for what you buy while you are in it, often only until your last day at work. What is left after that is usually lost.")
     if done or over and not wide:
         pass                                                                       # nothing to order any more, or only after a word with the plan
     elif y:
@@ -305,13 +365,13 @@ def lines(d, plan, store, late, today):
 
     # what moves on, and the claims
     if elsewhen:
-        t = f"Up to ${carry} can move into the plan's next year. Ask whether you have to sign up again." if whole else f"This plan moves no money into its next year: what {'was' if done else 'is'} not spent by {end} is lost." if carry == "no" else ""
+        t = x.get("moves") or f"If you stay in the job, up to ${carry} can move into the plan's next year. Ask whether you have to sign up again." if whole else f"This plan moves no money into its next year: what {'was' if done else 'is'} not spent by {end} is lost." if carry == "no" else ""
     elif wide:
         t = (f"What was not spent by {end} is lost." if done else f"What is not spent by {end} and claimed in time is lost.") + " A plan with a grace period moves no money into the new year."
     elif nograce and carry == "no":
         t = "This plan moved no money into 2027." if over else f"This plan moves no money into 2027. What is not spent by {e31} and claimed in time is lost."
     elif own and whole:
-        t = f"Up to ${carry} of what was left moves into 2027, {'but' if x.get('moves') else 'at some plans'} only for people who signed up for 2027." if over else x.get("moves") or f"Up to ${carry} can move into 2027, at some plans only if you signed up for 2027 this fall. Not signed up, or more than ${carry} left? Spend it by {e31}."
+        t = x.get("moved") or f"If you still work there, up to ${carry} of what was left can move into 2027. The pages read do not say whether you have to sign up for 2027 for that. Not signed up? Ask before you count on it." if over else x.get("moves") or f"If you stay in the job, up to ${carry} can move into 2027. The pages read do not say whether you have to sign up for 2027 for that. Not signed up? Ask, or spend all of it by {e31}. More than ${carry} left? Spend the rest by then, too."
     elif own:
         t = "No money moves into 2027. Its page does not say whether there is more time to buy (a grace period): ask your plan." if carry == "no" else "There is no grace period. Its page does not say whether money moves into 2027: ask your plan." if nograce \
             else "Its page does not say whether there is more time to buy (a grace period) or whether money moves into 2027: ask your plan."
@@ -329,7 +389,11 @@ def lines(d, plan, store, late, today):
     else:
         say("Claims", f"What you bought by {end} can often still be claimed for some weeks. Ask today until when." if over and not elsewhen and (done or not wide) else "Ask your plan until when you can send them in.", more=closed)
     if x and x.get("where"):
-        say("Your own dates", f"You find them in your online FSA account, under {x['where']}.", more=closed)
+        back = f" (on a computer again from {_long(_iso(x['notice'][1]) + timedelta(1))})" if x.get("notice") and today <= _iso(x["notice"][1]) else ""
+        say("Your own dates", f"You find them in your online FSA account, under {x['where']}{back}.", more=closed)
+    k = [q[0] for q in out]
+    if "Your plan" in k and "Money left over" in k and (over or own and whole):        # what becomes of the rest, right behind what the plan says: many come with this question
+        out.insert(k.index("Your plan") + 1, out.pop(k.index("Money left over")))
     return out
 
 
@@ -343,7 +407,9 @@ def _dates(x):
     if claims:
         out.append(f"claims until {_short(claims)}")
     if isinstance(x["carry"], int):
-        out.append(f"up to ${x['carry']} moves on")
+        a = x.get("again", "")
+        n = re.match(r"\d*", a).group()
+        out.append((f"${n} to" if n else "up to") + f" ${x['carry']} " + ("can move on (ask whether you have to sign up again)" if own and (not a or a.endswith("ask")) else "moves on" + (", only if you sign up again" if a == "must" else ", or less if you sign up again" if a.endswith("or") else ", once" if x.get("once") else "")))
     if not own:
         return "Set by your employer" + (f" (its page names: {'; '.join(out)})" if out else "")
     t = "; ".join(out) or "not stated"
@@ -383,14 +449,53 @@ def rules(d):
     return "\n".join(out)
 
 
+def _public(d):
+    """The plans of public employers that name an amount: [(name, plan)], and how many of them the pages read do not settle."""
+    return [(n, x) for n, x in d["plans"].items() if x["kind"] != "company" and isinstance(x["carry"], int)]
+
+
+def rolls(d):
+    """One sentence with the count: for whom the rest moves into the next year. {{fsa:rolls}}, so it cannot say another number than the table under it."""
+    p, words = _public(d), []
+    k = lambda f: sum(bool(f(x.get("again", ""))) for _, x in p)
+    must, small, free, rest, ask = k(lambda a: a == "must"), k(lambda a: a[:1].isdigit()), k(lambda a: a == "no"), k(lambda a: not a), k(lambda a: a.endswith("ask"))
+    some = sorted({x["carry"] for _, x in p})
+    for n, w in ((must, "do it only for people who sign up again"), (free, "also for those who do not"), (small, "from a smallest amount on")):
+        if n:
+            words.append(f"{n} {w}")
+    return (f"Of {len(p)} state and other public plans that move up to {' or '.join(f'${c}' for c in some)} into the next year, {', '.join(words[:-1])}, and {words[-1]}."
+            + (f" For {rest} more{f', and for {ask} of these {small},' if ask else ''} the pages read do not settle whether a new sign-up is needed." if rest else ""))
+
+
+def again_table(d):
+    """Those plans by name, as a small table ({{fsa:again}}); the links lead to the pages that say so."""
+    out, rows, p = ["| What is left, if you still work there | State and other public plans (the links lead to the sources) |", "|---|---|"], _again(), _public(d)
+    names = {(f"{STATES[r['state']]}: state plan" if r["kind"] == "state" else r["name"]): r["name"] for r in _read(PLANS)}
+    kinds = {"Moves only if you sign up again": lambda a: a == "must", "Moves even if you do not sign up again": lambda a: a == "no", "Moves if enough is left": lambda a: a[:1].isdigit() and not a.endswith("ask"),
+             "Moves if enough is left, but ask whether you have to sign up again": lambda a: a.endswith("ask")}
+    for words, ok in kinds.items():
+        cells = []
+        for n, x in p:
+            a = x.get("again", "")
+            if a and ok(a):
+                r = rows[names[n]]
+                note = [f"from ${a.split()[0]}" + (", or signed up again" if a.endswith("or") else "")] if a[:1].isdigit() else []
+                note += ([r["note"]] if r["note"] else []) + ([] if x["ends"] == str(YEAR_END) else [f"its year ends {date.fromisoformat(x['ends']):%B %-d}"])
+                cells.append(f"[{'Postal Service' if n.startswith('USPS') else n.replace(': state plan', '')}]({r['url']})" + (f" ({'; '.join(note)})" if note else ""))
+        if cells:
+            out.append(f"| {words} | {'; '.join(cells)} |")
+    return "\n".join(out)
+
+
 def tokens(text):
-    """{{fsa:said}} the count above; {{fsa:plans}} the number of plans; {{fsa:unsaid}} how many of them name no day; {{fsa:rules}} the plans that name a day."""
+    """{{fsa:said}} the count above; {{fsa:plans}} the number of plans; {{fsa:unsaid}} how many of them name no day; {{fsa:rules}} the plans that name a day; {{fsa:rolls}} and
+    {{fsa:again}}: for whom the money that is left moves into the next year, the count and the table."""
     if "{{fsa:" not in text:
         return text
     d = data()
     if not d["plans"]:
         raise SystemExit("{{fsa:...}} is used but research/fsa-plans.csv names no plan")
-    return text.replace("{{fsa:said}}", said(d)).replace("{{fsa:plans}}", str(len(d["plans"]))).replace("{{fsa:unsaid}}", str(sum(x["day"] in ("service", "unsaid") for x in d["plans"].values()))).replace("{{fsa:rules}}", rules(d))
+    return text.replace("{{fsa:said}}", said(d)).replace("{{fsa:plans}}", str(len(d["plans"]))).replace("{{fsa:unsaid}}", str(sum(x["day"] in ("service", "unsaid") for x in d["plans"].values()))).replace("{{fsa:rules}}", rules(d)).replace("{{fsa:rolls}}", rolls(d)).replace("{{fsa:again}}", again_table(d))
 
 
 def _stores_said(d):
@@ -425,7 +530,7 @@ def box(b, d=None):
             '.fsa #fs-out .fsmain{font-size:19px;font-weight:600}.fsa .fsfine{margin:12px 0 0;font-size:15px;color:var(--muted)}.fsa details{margin:12px 0 0;padding:10px 0 0;border-top:1px solid var(--line)}.fsa summary{cursor:pointer;font-weight:600;min-height:32px}'
             '.fsa details .tablewrap,.fsa details p{margin:10px 0 0}.fsa button{margin:12px 0 0;padding:10px 16px;font:inherit;font-weight:600;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--text);cursor:pointer}'
             '.fspaper{display:none}@media print{body.fssheet>*{display:none!important}body.fssheet>.fspaper{display:block!important;font-size:15px;line-height:1.6;color:#000}.fspaper p{margin:0 0 10px}.fspaper .fswrite{line-height:2.6}}</style>'
-            f'<div class="fsa" id="plan"><div id="fs" data-src="{b.BASE}{DATA}" hidden><p class="fsq"><strong>{"Which day counts at your plan?" if date.today() <= YEAR_END else "What does your plan allow after December 31?"}</strong> Type who runs your health care FSA, or the state if you are in its plan.</p>'
+            f'<div class="fsa" id="plan"><div id="fs" data-src="{b.BASE}{DATA}" hidden><p class="fsq"><strong>{"Which day counts at your plan, and does the rest roll over?" if date.today() <= YEAR_END else "What does your plan allow after December 31?"}</strong> Type who runs your health care FSA, or the state if you are in its plan.</p>'
             '<div class="fsrow"><label for="fs-p">Your FSA company or plan<input id="fs-p" type="search" list="fs-plans" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="' + html.escape(f"e.g. {eg}") + '"></label>'
             '<label for="fs-s">Online store (optional)<input id="fs-s" type="search" list="fs-stores" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="e.g. Walgreens"></label>'
             f'<label for="fs-g">Does your plan give extra time to buy (a grace period)?<select id="fs-g"><option value="">No, or I am not sure</option><option value="1">Yes, until {_long(LATE)}</option></select></label></div><p class="fsfine">December 31 is only the usual last day: yours stands in your plan\'s papers. '
