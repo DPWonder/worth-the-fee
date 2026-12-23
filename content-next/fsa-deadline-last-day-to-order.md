@@ -61,6 +61,8 @@ Plans differ as well:
 
 ## Did what was left roll over into 2027?
 
+For 2026 the IRS allowed up to $3,400 in a health FSA and, where the plan has a carryover, lets up to $680 of it move into 2027 ([IRS, amounts for 2026](https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2026-including-amendments-from-the-one-big-beautiful-bill)). For 2027 the limits are $3,500 and $700 ([Rev. Proc. 2026-35](https://www.irs.gov/pub/irs-drop/rp-26-35.pdf)). A plan can set lower ones.
+
 {{fsa:rolls}}
 
 {{fsa:again}}
@@ -112,6 +114,7 @@ It depends on the plan: the day of the order, the charge or the delivery can cou
 - [Crates Health: Sephora and FSA cards](https://www.crateshealth.com/blog/hsa-fsa-eligibility/sephora/)
 - The plans' own pages: linked by name in [the lists above](/fsa-deadline-last-day-to-order/#plan)
 - [IRS: Publication 969](https://www.irs.gov/publications/p969)
+- [IRS: amounts for tax year 2026](https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2026-including-amendments-from-the-one-big-beautiful-bill) and [IRS: Rev. Proc. 2026-35, amounts for 2027](https://www.irs.gov/pub/irs-drop/rp-26-35.pdf)
 - [IRS: Internal Revenue Bulletin 2007-39, proposed rules on when a medical expense is incurred](https://www.irs.gov/irb/2007-39_IRB)
 - [TS CPA: health FSA year-end deadline 2026](https://tscpatax.com/articles/health-fsa-year-end-deadline-2026)
 - [Elevated Tax Strategies: FSA use it or lose it](https://elevatedtaxstrategies.com/tax-planning/fsa-use-it-or-lose-it-deadline/)
