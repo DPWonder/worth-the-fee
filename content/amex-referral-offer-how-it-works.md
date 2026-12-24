@@ -22,7 +22,7 @@ You have to apply through that person's own link for the referral to count.
 
 ## Why it says "as high as"
 
-For the Platinum Card, the offer is worded "As High As 175,000 points. Find Out Your Offer." New cardmembers may be eligible for up to that figure after spending $12,000 in the first six months. Many applicants are shown less.
+For the Platinum Card, the offer is worded "As High As 175,000 points. Find Out Your Offer." New cardmembers may be eligible for up to that figure after spending $12,000 in the first six months, on a card with an $895 annual fee. Many applicants are shown less.
 
 What reviewers report about the process:
 
@@ -46,16 +46,9 @@ Amex may show a pop-up during the application saying you do not qualify for the 
 
 A referral link is not locked to one card. Amex says that from the page the link opens, a referred friend can look at other available American Express cards and choose a different one.
 
-Read on December 5, 2026: the referral page this site links to carried a "View Cards with Referral Offers" link, and the list it opened showed 13 personal cards. Four of them, with the headline each showed that day:
+{{amexcards}}
 
-| Card on the list, December 5, 2026 | Annual fee shown | Headline shown | Spending shown |
-|---|---|---|---|
-| Platinum Card | $895 | As high as 175,000 Membership Rewards points | $12,000 in 6 months |
-| American Express Gold Card | $325 | As high as 100,000 Membership Rewards points | $8,000 in 6 months |
-| Blue Cash Preferred Card | $0 the first year, then $95 | As high as $300 cash back | $3,000 in 6 months |
-| Blue Cash Everyday Card | None | As high as $200 cash back | $2,000 in 6 months |
-
-Each headline is the top of a range. Amex shows an applicant their own offer before they accept, and it may be lower. The list changes, so the page on the day is the one to read.
+Two notes on December's public offers: AwardWallet gives January 13, 2027 as the end of the three Hilton ones, and Doctor of Credit's list, updated December 16, 2026, also names a public link with $250 for Blue Cash Everyday after the same $2,000.
 
 The card on the link may not fit you. Amex cards differ a lot:
 
@@ -103,3 +96,5 @@ Yes. If you are approved through their link, they can earn a referral bonus, up 
 - [One Mile at a Time: Delta SkyMiles Gold review](https://onemileatatime.com/reviews/credit-cards/american-express/delta-skymiles-gold-amex-card/)
 - [One Mile at a Time: Hilton Surpass review](https://onemileatatime.com/reviews/credit-cards/american-express/hilton-surpass-card-worth-it/)
 - [AwardWallet: Marriott Bonvoy Brilliant](https://awardwallet.com/credit-cards/marriott-bonvoy/amex-bonvoy-brilliant/)
+- [AwardWallet: Amex card offers](https://awardwallet.com/credit-cards/amex-credit-card-offer-history/)
+- [Doctor of Credit: current credit card offers](https://www.doctorofcredit.com/best-current-credit-card-sign-bonuses/)

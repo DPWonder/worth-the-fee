@@ -20,7 +20,7 @@ You have to apply through that person's own link for the referral to count.
 
 ## Why it says "as high as"
 
-For the Platinum Card, the offer is worded "As High As 175,000 points. Find Out Your Offer." New cardmembers may be eligible for up to that figure after spending $12,000 in the first six months. Many applicants are shown less.
+For the Platinum Card, the offer is worded "As High As 175,000 points. Find Out Your Offer." New cardmembers may be eligible for up to that figure after spending $12,000 in the first six months, on a card with an $895 annual fee. Many applicants are shown less.
 
 What reviewers report about the process:
 
@@ -44,16 +44,29 @@ Amex may show a pop-up during the application saying you do not qualify for the 
 
 A referral link is not locked to one card. Amex says that from the page the link opens, a referred friend can look at other available American Express cards and choose a different one.
 
-Read on December 5, 2026: the referral page this site links to carried a "View Cards with Referral Offers" link, and the list it opened showed 13 personal cards. Four of them, with the headline each showed that day:
+Read on December 5, 2026: the referral page this site links to carried a "View Cards with Referral Offers" link, and the list it opened showed 13 personal cards. This site wrote down four of those offers, and not which nine other cards stood there. The table sets the four beside the public offers of 13 personal cards, each with the day it was read:
 
-| Card on the list, December 5, 2026 | Annual fee shown | Headline shown | Spending shown |
+| Card | Annual fee | Public offer | Through a referral link |
 |---|---|---|---|
-| Platinum Card | $895 | As high as 175,000 Membership Rewards points | $12,000 in 6 months |
-| American Express Gold Card | $325 | As high as 100,000 Membership Rewards points | $8,000 in 6 months |
-| Blue Cash Preferred Card | $0 the first year, then $95 | As high as $300 cash back | $3,000 in 6 months |
-| Blue Cash Everyday Card | None | As high as $200 cash back | $2,000 in 6 months |
+| Platinum Card | $895 | As high as 175,000 points after $12,000 in 6 months (December 23, 2026) | As high as 175,000 points after $12,000 in 6 months (December 5, 2026) |
+| Gold Card | $325 | As high as 100,000 points after $8,000 in 6 months (December 23, 2026) | As high as 100,000 points after $8,000 in 6 months (December 5, 2026) |
+| Blue Cash Preferred Card | $0 the first year, then $95 | As high as $300 after $3,000 in 6 months (December 23, 2026) | As high as $300 after $3,000 in 6 months (December 5, 2026) |
+| Blue Cash Everyday Card | None | As high as $200 after $2,000 in 6 months (December 23, 2026) | As high as $200 after $2,000 in 6 months (December 5, 2026) |
+| Delta SkyMiles Blue | None | 10,000 miles after $1,000 in 6 months (December 23, 2026) | Not written down |
+| Delta SkyMiles Gold | $0 the first year, then $150 | As high as 80,000 miles after $2,000 in 6 months (December 23, 2026) | Not written down |
+| Delta SkyMiles Platinum | $350 | As high as 90,000 miles after $3,000 in 6 months (December 23, 2026) | Not written down |
+| Delta SkyMiles Reserve | $650 | As high as 125,000 miles after $5,000 in 6 months (December 23, 2026) | Not written down |
+| Hilton Honors Card | None | 70,000 points and one hotel night after $2,000 in 6 months (December 23, 2026) | Not written down |
+| Hilton Honors Surpass | $150 | 130,000 points and one hotel night after $3,000 in 6 months (December 23, 2026) | Not written down |
+| Hilton Honors Aspire | $550 | 200,000 points after $6,000 in 6 months (December 23, 2026) | Not written down |
+| Marriott Bonvoy Bevy | $250 | 85,000 points after $5,000 in 6 months (December 23, 2026) | Not written down |
+| Marriott Bonvoy Brilliant | $650 | 100,000 points after $6,000 in 6 months (December 23, 2026) | Not written down |
 
-Each headline is the top of a range. Amex shows an applicant their own offer before they accept, and it may be lower. The list changes, so the page on the day is the one to read.
+Read again on the referral side with the same amount: Gold Card on December 8, 2026; Blue Cash Preferred Card on December 9, 2026; Blue Cash Everyday Card on December 9, 2026; Platinum Card on December 16, 2026. The public offers of the Platinum and the Gold Card are from Amex's own pages, the other 11 from AwardWallet's list of Amex offers.
+
+The two sides were read on different days, so the table does not show which one is higher today. Look at both on one day: the list behind the link, and Amex's public page for the card you want. Each "as high as" is the top of a range, and Amex shows an applicant their own offer before they accept.
+
+Two notes on December's public offers: AwardWallet gives January 13, 2027 as the end of the three Hilton ones, and Doctor of Credit's list, updated December 16, 2026, also names a public link with $250 for Blue Cash Everyday after the same $2,000.
 
 The card on the link may not fit you. Amex cards differ a lot:
 
@@ -101,3 +114,5 @@ Yes. If you are approved through their link, they can earn a referral bonus, up 
 - [One Mile at a Time: Delta SkyMiles Gold review](https://onemileatatime.com/reviews/credit-cards/american-express/delta-skymiles-gold-amex-card/)
 - [One Mile at a Time: Hilton Surpass review](https://onemileatatime.com/reviews/credit-cards/american-express/hilton-surpass-card-worth-it/)
 - [AwardWallet: Marriott Bonvoy Brilliant](https://awardwallet.com/credit-cards/marriott-bonvoy/amex-bonvoy-brilliant/)
+- [AwardWallet: Amex card offers](https://awardwallet.com/credit-cards/amex-credit-card-offer-history/)
+- [Doctor of Credit: current credit card offers](https://www.doctorofcredit.com/best-current-credit-card-sign-bonuses/)

@@ -6,7 +6,7 @@ Publisher: Worth the Fee (independent; some pages end with a disclosed referral 
 
 The Amex Platinum charges no foreign transaction fee on purchases, and its lounge and hotel benefits work around the world. American Express is accepted at fewer merchants abroad than Visa or Mastercard, cash from an ATM is expensive, and several of the card's statement credits apply only in the United States.
 
-This page is information, not financial advice. Thinking of applying? What a referral link showed on December 16, 2026 (worded "as high as 175,000" points after $12,000 of purchases in six months; Amex shows you your own number first) is on [Amex Platinum referral link, December 2026](/amex-platinum-referral-link-december-2026/).
+This page is information, not financial advice. Thinking of applying? What a referral link showed on December 16, 2026 (worded "as high as 175,000" points after $12,000 of purchases in six months, with an $895 annual fee; Amex shows you your own number first) is on [Amex Platinum referral link, December 2026](/amex-platinum-referral-link-december-2026/).
 
 ## The fee
 

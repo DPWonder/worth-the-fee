@@ -6,6 +6,24 @@ Publisher: Worth the Fee (independent; some pages end with a disclosed referral 
 
 An Amex Platinum referral link read on December 16, 2026 led to an offer worded "as high as 175,000" Membership Rewards points after $12,000 of purchases in the first six months, and Amex shows each applicant their own number before they accept the card. The 175,000 is the top of a range, not a promise: the offer Amex shows you is the one that counts, and it may be lower.
 
+## Open it in December or wait until January?
+
+Six of the Platinum Card's credits have a 2026 part that ends on December 31, and the store has to process each charge by then. You need the card number first: Amex gives it on the spot to some approved applicants, not to everybody; the card itself comes by mail in 5 to 7 business days, likely too late for 2026. Resy, lululemon and streaming also need an enrollment.
+
+**If you would not buy these things anyway, December gains you nothing and waiting loses nothing.** The $895 annual fee is the same in either month, and a card opened now has all of 2027's credits too.
+
+| Approved by | At most | Which credits, and what each needs first |
+|---|---|---|
+| December 26 | $735 | Hotel $300: prepaid, through Amex Travel. Airline fees $200: pick the airline first; not tickets. Resy $100, lululemon $75 and streaming $25: enroll first. Uber Cash $35: can take 48 hours to appear |
+| December 29 | $500 | Hotel $300, Resy $100, lululemon $75, streaming $25, each as above. Airline fees and Uber Cash could come too late |
+| December 31 | $300 | The hotel alone: a prepaid booking through Amex Travel by 11:59 PM Central time. The stay can be later |
+| Later | $0 | Nothing of 2026 |
+
+One rule changes as well: a prepaid Fine Hotels + Resorts booking needs one night for the hotel credit until December 31, and two from January 1.
+
+Amounts: Amex's own Platinum page, read December 23, 2026. Rules on days: Amex's own pages, read in search excerpts on December 23, 2026: [benefit terms](https://global.americanexpress.com/card-benefits/terms/platinum), [hotel credit](https://www.americanexpress.com/en-us/travel/benefits/lodging-credit/), [instant card number](https://www.americanexpress.com/us/credit-cards/features-benefits/digital-wallets/instant-approval-credit-card/). Your own sum: [annual fee calculator](/fee-calculator/#decjan).
+
+
 This page is information, not financial advice. The button on this page is this site's own refer-a-friend link. If you are approved, the person who runs this site earns Membership Rewards points from Amex. The referral page was last read on December 16, 2026. Amex's public Platinum page, read signed out on December 23, 2026, said as high as 175,000 Membership Rewards points after $12,000 in purchases in the first 6 months, with an $895 annual fee. Its pre-qualify check, a separate box, said "up to 150,000 points" on December 23, 2026 and listed 100,000, 125,000 or 150,000 points as the possible offers. Whether the check and the application show one person the same number is not confirmed, so look at the application's number before you accept. Offers change without notice.
 
 ## The offer as read

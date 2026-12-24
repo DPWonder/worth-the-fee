@@ -448,3 +448,15 @@ a.tgo, .tag, .num { font-weight: 600; }
 }
 .prose pre { white-space: pre-wrap; }
 .prose code { overflow-wrap: anywhere; }
+/* Owner 2026-12-23: on the three Amex referral pages the join line stands between the heading and the short answer on the screen; in the page's file the answer comes first (AMEX_FIRST in build.py). */
+.amexfirst { display: flex; flex-direction: column; }
+.amexfirst .amexjoin { order: 1; }
+.amexfirst .answer { order: 2; margin-top: 0; }
+.amexjoin .minicta { margin-bottom: 8px !important; }
+.amexjoin .minicta strong, .amexjoin .amexnot strong, .amexdec .minicta strong { color: var(--text); }
+.amexjoin .amexnot { margin: 0 0 20px !important; }
+.hubhead .amexjoin, .hubhead .amexdec { max-width: 760px; }
+.hubhead .amexjoin { margin-top: 18px; }
+.hubhead .amexdec h2 { font-size: 24px; margin: 28px 0 10px; }
+.amexdec .fine { margin: 0 0 20px !important; }
+.homeamex { padding: 0 0 28px; }
