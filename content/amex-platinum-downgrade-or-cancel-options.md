@@ -92,7 +92,7 @@ A full refund is reported if you close within 30 days after the closing date of 
 
 ## Sources
 
-- [American Express: Platinum Card page, read each morning for the welcome offer](https://www.americanexpress.com/us/credit-cards/card/platinum/)
+- [American Express: Platinum Card page, welcome offer last read {{amexpub:day}}](https://www.americanexpress.com/us/credit-cards/card/platinum/)
 - [Upgraded Points: Amex Platinum upgrade and downgrade process](https://upgradedpoints.com/credit-cards/reviews/american-express-platinum-card/upgrade-downgrade-process/)
 - [The Points Guy: downgrading the Amex Platinum to the Gold](https://thepointsguy.com/news/amex-platinum-downgrade-amex-gold)
 - [Doctor of Credit: annual fee refund rules by issuer](https://doctorofcredit.com/annual-fee-refund-rules-for-each-card-issuer)

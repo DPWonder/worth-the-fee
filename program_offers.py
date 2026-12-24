@@ -102,8 +102,9 @@ def rakuten(t):
 
 # Capital One Shopping is left out since 2026-12-21: this site's rule is that no script asks capitaloneshopping.com (its terms, 4.5, reserve the
 # right to block automated services, and our member account sits there). Its help center and invite page are read by hand; its last row stays.
-PROGRAMS = [("American Express Platinum Card", AMEX, amex),
-            ("BeFrugal", BEFRUGAL, befrugal), ("TopCashback", TOPCASHBACK, topcashback), ("Fetch", FETCH, fetch),
+# American Express, TopCashback and Fetch are left out since 2026-12-23: Amex's terms of service bar programs from its public pages, TopCashback's name automatic scripts as
+# a reason to close an account, Fetch's bar robots that gather data. Their last rows and days stay.
+PROGRAMS = [("BeFrugal", BEFRUGAL, befrugal),
             ("Rakuten", RAKUTEN, rakuten)]
 
 

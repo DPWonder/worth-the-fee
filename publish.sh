@@ -21,8 +21,8 @@ grep -q "^$(date +%F)," research/card-offers.csv 2>/dev/null || .venv/bin/python
 .venv/bin/python program_offers.py --daily >/dev/null 2>&1 || echo "Program offers not read today."
 # Owner chat 2026-12-21: what Rakuten pays for opening a card, one request a day; the pages carry the day of the last reading.
 .venv/bin/python rakuten_cards.py 2>/dev/null || echo "Rakuten card offers not read today."
-# Owner review 2026-12-22: the welcome offer on Amex's two public card pages, each opened once a day, signed out (about 15 seconds).
-.venv/bin/python amex_public.py 2>/dev/null || echo "Amex public offers not all read today."
+# Owner 2026-12-23: American Express's terms of service bar programs from its pages, the public ones too. Its card pages were opened here on December 22 and 23; no more.
+# The pages keep the day of the last reading.
 # Owner 2026-12-19: the Rakuten bonus pages carry today's date once today's readings still say what the page says (dates only; asks rakuten.com at most once a day).
 .venv/bin/python redate_bonus.py 2>/dev/null || echo "Bonus pages not re-dated today."
 grep -q "^$(date +%F)," research/rakuten-events.csv 2>/dev/null || .venv/bin/python events.py >/dev/null 2>&1 || echo "Rakuten promotions page not read today."

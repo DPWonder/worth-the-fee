@@ -89,7 +89,7 @@ Amex sets each applicant's offer. Card history, credit profile, the route used a
 
 ## Sources
 
-- [American Express: Platinum Card page, read each morning for the welcome offer](https://www.americanexpress.com/us/credit-cards/card/platinum/)
+- [American Express: Platinum Card page, welcome offer last read {{amexpub:day}}](https://www.americanexpress.com/us/credit-cards/card/platinum/)
 - [The Points Guy: Amex Platinum current offer](https://thepointsguy.com/credit-cards/amex-platinum-current-offer/)
 - [Upgraded Points: Amex Platinum welcome offer news](https://upgradedpoints.com/news/amex-platinum-up-to-175k-bonus/)
 - [One Mile at a Time: Amex Platinum welcome offer](https://onemileatatime.com/reviews/credit-cards/american-express/amex-platinum-card-bonus/)

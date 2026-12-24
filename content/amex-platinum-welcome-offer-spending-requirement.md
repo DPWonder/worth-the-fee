@@ -93,7 +93,7 @@ Yes. The Points Guy reports that purchases on additional cards count toward the 
 
 ## Sources
 
-- [American Express: Platinum Card page, read each morning for the welcome offer](https://www.americanexpress.com/us/credit-cards/card/platinum/)
+- [American Express: Platinum Card page, welcome offer last read {{amexpub:day}}](https://www.americanexpress.com/us/credit-cards/card/platinum/)
 - [My Points Life: Amex welcome offer eligible purchases](https://www.mypointslife.com/amex-welcome-offer-eligible-purchases/)
 - [The Points Guy: Amex Platinum current offer](https://thepointsguy.com/credit-cards/amex-platinum-current-offer/)
 - [The Points Guy: how refunds affect a welcome bonus](https://thepointsguy.com/credit-cards/refunds-hurting-sign-up-bonus)

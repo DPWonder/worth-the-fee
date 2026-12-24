@@ -89,7 +89,7 @@ For US airlines such as Delta and JetBlue, yes. Thrifty Traveler gives it as 0.0
 
 ## Sources
 
-- [American Express: Platinum Card page, read each morning for the welcome offer](https://www.americanexpress.com/us/credit-cards/card/platinum/)
+- [American Express: Platinum Card page, welcome offer last read December 23, 2026](https://www.americanexpress.com/us/credit-cards/card/platinum/)
 - [The Points Guy: Amex points value](https://thepointsguy.com/guide/amex-points-value/)
 - [CNBC Select: What are Membership Rewards points worth?](https://www.cnbc.com/select/what-are-american-express-membership-rewards-points-worth/)
 - [point.me: How much are Amex Membership Rewards points worth?](https://www.point.me/insights/how-much-are-amex-membership-rewards-points-worth-value-guide/)

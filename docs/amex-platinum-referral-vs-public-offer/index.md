@@ -88,7 +88,7 @@ Usually not. The public page asked for $12,000 in the first 6 months when read o
 
 ## Sources
 
-- [American Express: Platinum Card page, read each morning for the welcome offer](https://www.americanexpress.com/us/credit-cards/card/platinum/)
+- [American Express: Platinum Card page, welcome offer last read December 23, 2026](https://www.americanexpress.com/us/credit-cards/card/platinum/)
 - [The Points Guy: Amex Platinum current offer](https://thepointsguy.com/credit-cards/amex-platinum-current-offer/)
 - [Upgraded Points: Amex Platinum welcome offer news](https://upgradedpoints.com/news/amex-platinum-up-to-175k-bonus/)
 - [Upgraded Points: Amex Platinum referral bonuses](https://upgradedpoints.com/news/earn-extra-points-with-amex-platinum-referral-bonuses/)

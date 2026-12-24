@@ -75,7 +75,7 @@ No. Hyatt is a Chase partner. From the Sapphire Reserve the rate is 1:1.
 
 ## Sources
 
-- [American Express: Platinum Card page, read each morning for the welcome offer](https://www.americanexpress.com/us/credit-cards/card/platinum/)
+- [American Express: Platinum Card page, welcome offer last read {{amexpub:day}}](https://www.americanexpress.com/us/credit-cards/card/platinum/)
 - [Chase: Sapphire Reserve card page](https://creditcards.chase.com/rewards-credit-cards/sapphire/reserve)
 - [One Mile at a Time: Amex Platinum review](https://onemileatatime.com/reviews/credit-cards/american-express/amex-platinum-card/)
 - [NerdWallet: Amex Platinum fee rises to $895](https://www.nerdwallet.com/article/credit-cards/amex-platinum-hikes-fee-adds-hundreds-in-credits)
