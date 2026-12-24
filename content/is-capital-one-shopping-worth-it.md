@@ -62,7 +62,7 @@ Capital One names Ulta, Dick's Sporting Goods and Marriott among over 120 retail
 
 The privacy policy, effective July 31, 2026, lists what it collects. For the browser extension, that includes the pages you view and your purchase history on various websites. It also collects technical data such as IP address, device identifiers and location, plus cookie data. If you link a card or bank account, it collects financial data from it.
 
-The policy says it does not sell your personal information to any third party for that party's own marketing. It does share data with partner stores and service providers, with ad providers for ads on other sites, and with Capital One companies. The full list is on [is Capital One Shopping safe](/is-capital-one-shopping-safe/).
+The policy says it does not sell your personal information to any third party for that party's own marketing. It does share data with partner stores and service providers, with ad providers for ads on other sites, and with Capital One companies. The full list is on [is Capital One Shopping safe](/is-capital-one-shopping-safe/). The same page has the lawsuit of online creators over the extension: a court gave the settlement final approval on September 22, 2026, and it is about creators' commissions, so shoppers have nothing to claim.
 
 ## How it compares with Rakuten
 

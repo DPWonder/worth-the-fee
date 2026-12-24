@@ -18393,6 +18393,12 @@ The app stores and Trustpilot draw from different groups of people. Store rating
 
 What the complaints on Trustpilot are about, by its own summary of recent reviews: mostly rewards or discounts that disappeared or were marked ineligible after the purchase; also support that did not help, website problems, and gift cards that showed no balance. To keep a purchase from being marked ineligible, activate the offer, turn other extensions off and finish the order in the same visit; the causes are listed on [does Capital One Shopping really work](/does-capital-one-shopping-really-work/). Rakuten, BeFrugal and TopCashback are compared the same way on [is Rakuten legit](/is-rakuten-legit-how-it-makes-money/).
 
+## The creators' lawsuit, settled in 2026
+
+Online creators sued Capital One over the extension in federal court in Virginia. They claimed that at checkout it put its own tracking code over theirs, so that the commission on a sale they had sent went to Capital One. Capital One settled without admitting that, and the judge gave the settlement final approval on September 22, 2026. It pays creators whose commissions were affected (claims were due by April 17, 2026). Capital One also promised to change its practices for at least two years, with regular compliance reviews and an ombudsman for creators and stores.
+
+For a shopper: the case was about creators' commissions, not about shoppers' rewards, so there is nothing for a shopper to claim. If you came to a store through a creator's link and want that creator paid, the claim is a reason not to use the extension on that order.
+
 ## Legit is not the same as cash
 
 Shopping Rewards are not money. The help center says they "do not have a cash value," and the terms say they may never be redeemed for cash. They are exchanged for e-gift cards from a $5.00 balance, and redemptions are final. What it does day to day, and where it works, is on [does Capital One Shopping really work](/does-capital-one-shopping-really-work/).
@@ -18429,6 +18435,8 @@ Its privacy policy says it does not sell personal information to third parties f
 - [Apple App Store: Capital One Shopping: Save Now](https://apps.apple.com/us/app/id1089294040)
 - [Trustpilot: capitaloneshopping.com](https://www.trustpilot.com/review/capitaloneshopping.com)
 - [Better Business Bureau: search for Capital One Shopping](https://www.bbb.org/search?find_text=Capital%20One%20Shopping)
+- [U.S. District Court, Eastern District of Virginia: final approval of the creators' settlement, September 22, 2026](https://www.cohenmilstein.com/wp-content/uploads/2025/03/Order-Final-Approval-In-re-Capital-One-Sept.-22-2026.pdf)
+- [ABA Banking Journal: the influencer lawsuit against Capital One, January 2026](https://bankingjournal.aba.com/2026/01/virginia-district-court-grants-preliminary-approval-for-settlement-in-influencer-lawsuit-against-capital-one/)
 - [CNBC: Capital One buys Wikibuy, November 20, 2018](https://www.cnbc.com/2018/11/20/capital-one-buys-startup-used-to-price-check-while-shopping-on-amazon.html)
 
 ---
@@ -18494,7 +18502,7 @@ Capital One names Ulta, Dick's Sporting Goods and Marriott among over 120 retail
 
 The privacy policy, effective July 31, 2026, lists what it collects. For the browser extension, that includes the pages you view and your purchase history on various websites. It also collects technical data such as IP address, device identifiers and location, plus cookie data. If you link a card or bank account, it collects financial data from it.
 
-The policy says it does not sell your personal information to any third party for that party's own marketing. It does share data with partner stores and service providers, with ad providers for ads on other sites, and with Capital One companies. The full list is on [is Capital One Shopping safe](/is-capital-one-shopping-safe/).
+The policy says it does not sell your personal information to any third party for that party's own marketing. It does share data with partner stores and service providers, with ad providers for ads on other sites, and with Capital One companies. The full list is on [is Capital One Shopping safe](/is-capital-one-shopping-safe/). The same page has the lawsuit of online creators over the extension: a court gave the settlement final approval on September 22, 2026, and it is about creators' commissions, so shoppers have nothing to claim.
 
 ## How it compares with Rakuten
 
