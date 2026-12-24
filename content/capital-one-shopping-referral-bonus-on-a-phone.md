@@ -41,7 +41,7 @@ Both pages were opened without an account, from a computer; the iPhone column is
 2. Create the account with an email address not used for Capital One Shopping before.
 3. Install the app from the App Store when the page sends you there.
 4. Within 7 days, turn on the Capital One Shopping extension in Safari and allow the permissions it asks for.
-5. Verify the email address, and the phone number when asked. The help center requires a phone number not used on another account.
+5. Verify the email address, and the phone number when asked. For the email, open any Capital One Shopping message in your inbox and press a link in it (a member's invite page, read December 23, 2026). The help center requires a phone number not used on another account.
 6. Within 30 days of turning the extension on, spend at least $10 at a store that pays Shopping Rewards, in Safari, with the offer activated.
 7. Leave the extension on until the bonus arrives. The help center asks for use about once a week for 90 days, and a visit to a store's site counts.
 

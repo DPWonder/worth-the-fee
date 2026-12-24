@@ -39,7 +39,7 @@ A second thing to check on the same visit: the email address on the account. The
 | 2 | The new user is not a first-time Capital One Shopping user | No. The terms say the new user is checked for a previous account |
 | 3 | The desktop or mobile browser extension was not installed correctly | Not stated. Installing it with full permissions is a listed step |
 | 4 | The extension was removed, or its permissions were changed, during the 90 days | Not stated |
-| 5 | The email address was not verified | Verifying it is a listed step; whether a late check still counts is not confirmed |
+| 5 | The email address was not verified | It is a listed step: open any Capital One Shopping message in your inbox and press a link in it. Whether a late check still counts is not confirmed |
 | 6 | The extension was not used regularly during the 90 days | Not stated |
 | 7 | The member who shared the link had already reached their referral bonus limit | Does not affect the new user. The help center says the referred customer still gets the full amount |
 | 8 | Conduct the terms of service prohibit, by either person | No |

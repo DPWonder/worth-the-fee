@@ -3546,6 +3546,38 @@ def first_order_tip():
         n += 1
     return n
 
+# Owner 2026-12-23: the line under Rakuten's button says since December 21 that joining alone brings nothing. Under Capital One Shopping's button stood no such line,
+# and there too people join and never place the order its bonus asks for, or never confirm their email (its invite page, read that day, tells them to "interact with" one of
+# its messages). Only on pages whose first button is Capital One Shopping's. A page whose test is still being read gets it the day after. Undo: COS_TIP_ON = False.
+COS_TIP_ON = True
+COS_TIP_FROM = {s: "2026-12-30" for s in ("capital-one-shopping-referral-link-december-2026", "capital-one-shopping-sign-up-bonus", "cash-back-sign-up-bonuses-compared",
+                                          "does-capital-one-shopping-really-work", "capital-one-shopping-gift-card-options")}
+_COS_TOP = re.compile(r'<p class="minicta(?: quickjoin| nopay)?">(?:(?!</p>|data-go=).)*<a class="btn small" [^>]*data-go="capitaloneshopping"(?:(?!</p>).)*</p>', re.S)
+
+
+def cos_order_tip():
+    """The order Capital One Shopping's bonus asks for, and the email it wants confirmed, straight under its join button."""
+    amt, ask, win = (_bonus("capitaloneshopping", p) for p in (r"\$(\d+) in rewards", r"spends at least \$(\d+)", r"spends at least \$\d+ within (\d+) days"))
+    if not (COS_TIP_ON and amt and ask and win):
+        return 0
+    tip = (f'<p class="fine firstorder costip"><strong>Just joining Capital One Shopping does not bring the ${amt}; an order of ${ask} or more can.</strong> You have {win} days from adding the extension'
+           f'<span data-by="{int(win) - 1}"></span>. Have the order ready before you join: something you buy anyway, at least ${ask} before tax and shipping, at a store where the extension shows a reward. '
+           f'Then confirm your email: open one of Capital One Shopping\'s messages and press a link in it. <a href="{BASE}{COS_BONUS_PAGE}">All the terms</a>.</p>')
+    today, n = date.today().isoformat(), 0
+    for f in OUT.glob("*/index.html"):
+        slug, page = f.parent.name, f.read_text()
+        if COS_TIP_FROM.get(slug, "") > today or "costip" in page:
+            continue
+        ans = re.search(r'<div class="answer">.*?</div>', page, re.S)
+        first = re.search(r'data-go="([a-z]+)" data-pos="top"', page[ans.end():] if ans else page)
+        m = _COS_TOP.search(page)
+        if not m or not first or first.group(1) != "capitaloneshopping":
+            continue
+        words = tip.replace(f' <a href="{BASE}{COS_BONUS_PAGE}">All the terms</a>.', "") if slug + "/" == COS_BONUS_PAGE else tip
+        f.write_text(page[:m.end()] + words + _TIP_DAY + page[m.end():])
+        n += 1
+    return n
+
 
 # Owner 2026-12-22, morning. Asked "first order at Nike, Sephora or Old Navy: do I still get the $50?", ChatGPT answered "one order alone isn't enough": it had read the
 # terms of Rakuten's other $50 offer (rakuten.com/50: three orders of $25 and the extension). A real person asked Bing the same about Sephora the week before. So every
@@ -6221,6 +6253,7 @@ b.addEventListener('click',function(){{try{{localStorage.setItem('wtf_noga','1')
         daily_md + [(OUT / p["slug"] / "index.md").read_text() for p in pages] + [r[3] for _, _, r in stores]))
     print(f"quick join line on {quick_join()} pages")
     print(f"first-order tip under the Rakuten button on {first_order_tip()} pages")
+    print(f"order tip under the Capital One Shopping button on {cos_order_tip()} pages")
     print(f"claim look-up on {extras_claims.place(extras_tools._b())} page")   # after the join line, whose place depends on how far the first button is from the answer
     print(f"FSA look-up on {extras_fsa.place(extras_tools._b())} page")
     print(f"first order at this store answered on {first_order_at_store()} store pages")

@@ -18,7 +18,7 @@ The steps come from the offer terms on a member's invite page and from the refer
 |---|---|---|---|
 | Create the account through the link | Day 0 | Offer terms | December 23, 2026 |
 | Install the extension, on a computer or a phone, with full permissions | Within 7 days of creating the account | Offer terms | By December 30, 2026 |
-| Verify the email address | No deadline stated | Offer terms; the help center also asks for a unique phone number | Not stated |
+| Verify the email address: open one of its messages and press a link in it | No deadline stated | A member's invite page and the offer terms; the help center also asks for a unique phone number | Not stated |
 | Spend at least $10, before tax and shipping, on purchases that earn Shopping Rewards | Within 30 days of installing the extension | Offer terms | By January 22, 2027, if installed on day 0 |
 | Payout review | At the end of the 30-day qualifying period | A member's referral page | About January 22, 2027 |
 | Bonus added to the account | Within 30 days after all requirements are met | Offer terms and help center | By February 21, 2027 |

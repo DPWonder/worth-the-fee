@@ -36,7 +36,7 @@ Capital One Shopping's pages describe a link: the help center says the referred 
 1. Open the referral link and read the amount and the terms on that page.
 2. Create the account with an email address not used for Capital One Shopping before.
 3. Install the browser extension within 7 days and allow the permissions it asks for.
-4. Verify the email address, and the phone number when asked.
+4. Verify the email address, and the phone number when asked. For the email, open any Capital One Shopping message in your inbox and press a link in it, as a member's invite page says (read December 23, 2026).
 5. Place an order of at least $10 before tax and shipping within 30 days, with the extension active on the store's site. The terms say another cash back site or extension can cost a new user a bonus.
 6. Leave the extension installed and use it about once a week for 90 days. Doing both the $10 order and the 90 days of use covers either wording.
 
