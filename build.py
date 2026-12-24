@@ -5104,7 +5104,8 @@ def lookup_pitch_js():
         trips = {r["store"] for r in csv.DictReader(open(ROOT / "research" / "store-categories.csv")) if r["category"] == "travel"}
     except Exception:
         trips = set()
-    odd = {**{n.lower(): 3 for n in trips}, **{n.lower(): 2 for n in LATE_FOR_BONUS}, **{n.lower(): 1 for n in NEVER_FOR_BONUS}, "apple": 4}
+    odd = {**{n.lower(): 3 for n in sorted(trips)},   # sorted: a set comes in another order at every build, and the page counted as changed without news
+           **{n.lower(): 2 for n in LATE_FOR_BONUS}, **{n.lower(): 1 for n in NEVER_FOR_BONUS}, "apple": 4}
     says = ["", f"An order at @ does not count toward Rakuten's {bonus}, by Rakuten's own terms; an order at another store can.",
             f"Whether an order at @ counts toward Rakuten's {bonus} is not confirmed, so a new member is safer with another order first.",
             f"Whether a trip booked at @ counts toward Rakuten's {bonus} is not confirmed, so a new member is safer with another order first.",
