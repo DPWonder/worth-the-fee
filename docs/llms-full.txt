@@ -193,7 +193,7 @@
 - [Rakuten Office Depot cash back: does it work, and what is excluded?](https://itsworththefee.com/rakuten-office-depot-cash-back-how-it-works/): On December 24, 2026, Rakuten's page for Office Depot showed 2% cash back; BeFrugal's standard rate was up to 5%.
 - [Rakuten Old Navy cash back: does it work, and what is excluded?](https://itsworththefee.com/rakuten-old-navy-cash-back-how-it-works/): On December 24, 2026, Rakuten's page for Old Navy showed 2% cash back (the lowest of our 31 daily readings since Nov 24); BeFrugal's standard rate was 4%.
 - [Rakuten Omaha Steaks cash back today: the rate and what is excluded](https://itsworththefee.com/rakuten-omaha-steaks-cash-back-how-it-works/): On December 24, 2026, Rakuten's page for Omaha Steaks showed 4% cash back. Rakuten's terms say buying or paying with gift cards earns nothing.
-- [Does Rakuten pay you to open a credit card? 13 cards, up to $350](https://itsworththefee.com/rakuten-pays-you-to-open-a-credit-card/): Yes. Read December 23, 2026: Rakuten pays up to $350 for a new, approved card from its list of 13, usually on top of the bank's own welcome offer.
+- [Does Rakuten pay you to open a credit card? 13 cards, up to $350](https://itsworththefee.com/rakuten-pays-you-to-open-a-credit-card/): Yes. Read December 24, 2026: Rakuten pays up to $350 for a new, approved card from its list of 13, usually on top of the bank's own welcome offer.
 - [Chewy, Petco or PetSmart: which pays the most on Rakuten right now, and how the rates moved this week](https://itsworththefee.com/rakuten-pet-store-rates-chewy-petco-petsmart-this-week/): Read December 24, 2026: Petco 10%, PetSmart 2%, Chewy 2% on Rakuten. Petco showed 25% on Black Friday and 2% three days before it.
 - [Rakuten and Petco: how the cash back works and what is excluded](https://itsworththefee.com/rakuten-petco-cash-back-how-it-works/): On December 24, 2026, Rakuten's page for Petco showed 10% cash back (our 31 daily readings since Nov 24 range from 2% to 25%); BeFrugal's standard rate was 2%.
 - [Rakuten PetSmart cash back: does it work, and what is excluded?](https://itsworththefee.com/rakuten-petsmart-cash-back-how-it-works/): On December 24, 2026, Rakuten's page for PetSmart showed 2% cash back (the lowest of our 31 daily readings since Nov 24); BeFrugal's standard rate was 2%.
@@ -3588,7 +3588,7 @@ It pays 3% on U.S. online retail purchases, 3% at U.S. supermarkets and 3% at U.
 - **On [Amex's own page](https://www.americanexpress.com/us/credit-cards/card/blue-cash-everyday/)** the $200 was the same on December 9. You lose nothing by applying there.
 - **That page had the longer time at 0%** on December 9, up to 18 months against 15. For one planned purchase that takes you months to pay off, you are better off starting there. What it costs to move an old balance over is not in our readings.
 - **$250 elsewhere:** [Doctor of Credit's list of card offers](https://www.doctorofcredit.com/best-current-credit-card-sign-bonuses/), updated December 16, 2026 and read on December 23, names two offers for this card: $250 after the same $2,000 in 6 months, or $200 plus 10% back on dining, up to $150. We have not opened them, and we earn nothing from them.
-- **Another card through Rakuten:** Rakuten [pays cash back for some new cards](/rakuten-pays-you-to-open-a-credit-card/) too, 13 of them on December 23, 2026. We earn nothing from those either.
+- **Another card through Rakuten:** Rakuten [pays cash back for some new cards](/rakuten-pays-you-to-open-a-credit-card/) too, 13 of them on December 24, 2026. We earn nothing from those either.
 
 ## What it adds to an online order
 
@@ -31414,7 +31414,7 @@ Source: https://itsworththefee.com/rakuten-pays-you-to-open-a-credit-card/
 Facts checked: 2026-12-24
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-Yes. Rakuten's public credit card page, read signed out on December 23, 2026, listed 13 cards that earn cash back when a new account is approved. At the top of the list: Citi Strata Elite, $350. Cards above the earlier amount Rakuten shows beside them: 9. Rakuten pays this itself, so on a bank's card it comes on top of the bank's own welcome offer. You need a Rakuten account that pays cash, not points, before you apply.
+Yes. Rakuten's public credit card page, read signed out on December 24, 2026, listed 13 cards that earn cash back when a new account is approved. At the top of the list: Citi Strata Elite, $350. Cards above the earlier amount Rakuten shows beside them: 9. Rakuten pays this itself, so on a bank's card it comes on top of the bank's own welcome offer. You need a Rakuten account that pays cash, not points, before you apply.
 
 This page is information, not financial advice. The button on this page is this site's own refer-a-friend link to Rakuten; if you join through it and qualify, the person who runs this site also gets a $50 bonus from Rakuten. This site earns nothing from the card applications below.
 
@@ -31423,17 +31423,17 @@ This page is information, not financial advice. The button on this page is this 
 | Card | Rakuten pays | Earlier amount Rakuten shows |
 |---|---|---|
 | Citi Strata Elite | $350 | $50 |
-| Bank of America Travel Rewards | $275 | $75 |
+| Bank of America Premium Rewards | $325 | $75 |
+| Bank of America Travel Rewards | $325 | $75 |
 | Citi Double Cash | $275 | $50 |
 | Citi Strata | $275 | $50 |
 | Citi Strata Premier | $275 | $50 |
-| Bank of America Premium Rewards | $240 | $75 |
-| Bank of America Customized Cash Rewards | $150 | $50 |
+| Bank of America Customized Cash Rewards | $125 | $50 |
 | Chase Freedom Unlimited | up to $100 | $25 |
 | Chase Ink Business Cash | $100 | none shown |
 | Chase Ink Business Unlimited | $100 | none shown |
 | Rakuten American Express | $100 | none shown |
-| Bank of America Unlimited Cash Rewards | $75 | $25 |
+| Bank of America Unlimited Cash Rewards | $50 | $25 |
 | SoFi Smart | $30 | none shown |
 
 One exception may be Rakuten's own American Express card: The Points Guy's review of October 2025 gives it a welcome offer of $100, the same amount this list showed on December 21, 2026, so the two may be one payment.
@@ -31442,7 +31442,7 @@ Amounts differ from one account to another and change within days, as Doctor of 
 
 ## Is it high right now, or better to wait?
 
-On December 23, 2026 the top of Rakuten's list was Citi Strata Elite, $350. Doctor of Credit keeps a dated log of these amounts: its newest entry, read on December 22, 2026, calls $350 for Citi Strata Elite and $275 for Citi Double Cash new all-time highs. The same cards stood at $325 and $255 in this site's reading of December 21, and at $300 and $225 in the log's entry of December 16. Its highest Bank of America entries include Travel Rewards at $400 on September 28 and Premium Rewards at $425 on October 6. Rakuten gives no end date, and the amounts can fall fast: in November one Frequent Miler reader saw the Citi cards go from $150 back to $50 from one day to the next, and on November 23 Doctor of Credit listed $145 to $175 again. The "earlier amount" in the table is the one Rakuten prints beside the new one, not last week's figure.
+On December 24, 2026 the top of Rakuten's list was Citi Strata Elite, $350. Doctor of Credit keeps a dated log of these amounts: its newest entry, read on December 22, 2026, calls $350 for Citi Strata Elite and $275 for Citi Double Cash new all-time highs. The same cards stood at $325 and $255 in this site's reading of December 21, and at $300 and $225 in the log's entry of December 16. Its highest Bank of America entries include Travel Rewards at $400 on September 28 and Premium Rewards at $425 on October 6. Rakuten gives no end date, and the amounts can fall fast: in November one Frequent Miler reader saw the Citi cards go from $150 back to $50 from one day to the next, and on November 23 Doctor of Credit listed $145 to $175 again. The "earlier amount" in the table is the one Rakuten prints beside the new one, not last week's figure.
 
 ## Can a brand-new Rakuten member get it?
 
@@ -31483,7 +31483,7 @@ Only the Citi conditions were read; the others are on each card's own Rakuten pa
 ## Quick answers
 
 **Does Rakuten really pay for a credit card approval?**
-Yes, for the cards on its credit card page. At the top of the list on December 23, 2026: Citi Strata Elite, $350, then Bank of America Travel Rewards, $275.
+Yes, for the cards on its credit card page. At the top of the list on December 24, 2026: Citi Strata Elite, $350, then Bank of America Premium Rewards, $325.
 
 **Do I still get the bank's welcome bonus?**
 Yes, on a bank's card, if you meet the bank's own rules. Rakuten's payment is separate.
@@ -34391,21 +34391,21 @@ One limit from Rakuten's side: if you choose Amex Membership Rewards points as y
 
 ## Does Rakuten pay you to open a credit card?
 
-Yes, for some cards. Rakuten's public credit card page, read signed out on December 23, 2026, listed 13 cards that earn cash back when a new account is approved, and 9 of them stood above the earlier amount Rakuten shows beside them. The highest was Citi Strata Elite, $350. Rakuten pays this itself, so on a bank's card it comes on top of any welcome offer from the bank.
+Yes, for some cards. Rakuten's public credit card page, read signed out on December 24, 2026, listed 13 cards that earn cash back when a new account is approved, and 9 of them stood above the earlier amount Rakuten shows beside them. The highest was Citi Strata Elite, $350. Rakuten pays this itself, so on a bank's card it comes on top of any welcome offer from the bank.
 
 | Card | Rakuten pays | Earlier amount Rakuten shows |
 |---|---|---|
 | Citi Strata Elite | $350 | $50 |
-| Bank of America Travel Rewards | $275 | $75 |
+| Bank of America Premium Rewards | $325 | $75 |
+| Bank of America Travel Rewards | $325 | $75 |
 | Citi Double Cash | $275 | $50 |
 | Citi Strata | $275 | $50 |
 | Citi Strata Premier | $275 | $50 |
-| Bank of America Premium Rewards | $240 | $75 |
-| Bank of America Customized Cash Rewards | $150 | $50 |
+| Bank of America Customized Cash Rewards | $125 | $50 |
 | Chase Freedom Unlimited | up to $100 | $25 |
-| Bank of America Unlimited Cash Rewards | $75 | $25 |
+| Bank of America Unlimited Cash Rewards | $50 | $25 |
 
-**Is it high right now?** On December 23, 2026 the top of Rakuten's list was Citi Strata Elite, $350. Doctor of Credit keeps a dated log of these amounts: its newest entry, read on December 22, 2026, calls $350 for Citi Strata Elite and $275 for Citi Double Cash new all-time highs. The same cards stood at $325 and $255 in this site's reading of December 21, and at $300 and $225 in the log's entry of December 16. Its highest Bank of America entries include Travel Rewards at $400 on September 28 and Premium Rewards at $425 on October 6. Rakuten gives no end date, and the amounts can fall fast: in November one Frequent Miler reader saw the Citi cards go from $150 back to $50 from one day to the next, and on November 23 Doctor of Credit listed $145 to $175 again. The "earlier amount" in the table is the one Rakuten prints beside the new one, not last week's figure.
+**Is it high right now?** On December 24, 2026 the top of Rakuten's list was Citi Strata Elite, $350. Doctor of Credit keeps a dated log of these amounts: its newest entry, read on December 22, 2026, calls $350 for Citi Strata Elite and $275 for Citi Double Cash new all-time highs. The same cards stood at $325 and $255 in this site's reading of December 21, and at $300 and $225 in the log's entry of December 16. Its highest Bank of America entries include Travel Rewards at $400 on September 28 and Premium Rewards at $425 on October 6. Rakuten gives no end date, and the amounts can fall fast: in November one Frequent Miler reader saw the Citi cards go from $150 back to $50 from one day to the next, and on November 23 Doctor of Credit listed $145 to $175 again. The "earlier amount" in the table is the one Rakuten prints beside the new one, not last week's figure.
 
 What Rakuten's pages for the Citi cards ask, as read on December 21, 2026 (the Bank of America and Chase conditions were not read, so check them on the card's Rakuten page):
 
