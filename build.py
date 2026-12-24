@@ -6542,22 +6542,21 @@ b.addEventListener('click',function(){{try{{localStorage.setItem('wtf_noga','1')
     # redirects
     # 2026-12-24, 6:22 AM: a person who opened our Amex link on a phone got Amex's error page. While a link stands here, its /go/ page sends nobody on by itself: it says so and
     # offers the issuer's own page and the link. links.json stays as it is. When a person has seen the link work again, take the entry out.
-    LINK_DOWN = {"amex": "December 24, 2026"}
+    # 6:50 AM: taken out again: the link copied fresh from the account is the same, letter for letter, and the error came in a private Safari tab, where scripts of the page
+    # arrived at do not see what stands behind the "?" of an address (Amex's code stands there).
+    LINK_DOWN = {}
     for k, v in LINKS.items():
         url = esc(v["url"])
+        # 2026-12-24: the jump is the first thing in the file, before any style or counter: the press was counted on the page it came from (referral_click). What stands
+        # below shows only when a visitor is still here after 2.5 seconds (a very slow line, or the App Store's question).
+        jump = "" if k in LINK_DOWN else f'<script>location.replace({json.dumps(v["url"])})</script><noscript><meta http-equiv="refresh" content="0;url={url}"></noscript>\n'
         page = f"""<!doctype html><html lang="en"><head><meta charset="utf-8">
-<meta name="robots" content="noindex,nofollow"><title>Opening {esc(v["name"])}</title>
+{jump}<meta name="robots" content="noindex,nofollow"><title>Opening {esc(v["name"])}</title>
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<link rel="stylesheet" href="{BASE}style.css">
-{ANALYTICS}
-<style>.cookiebar{{display:none!important}}.go{{max-width:26rem;margin:0 auto;padding:18vh 20px 40px;text-align:center}}.go h1{{font-size:1.5rem;margin:0 0 .5rem}}.go .btn{{display:block;margin:1.4rem 0;padding:1rem 1.2rem;border-radius:12px;background:#1d4ed8;color:#fff;font-weight:700;font-size:1.1rem;text-decoration:none}}.go small{{opacity:.8}}</style>
-<script>(function(){{var f='(direct)',done=false;try{{var r=new URL(document.referrer);f=r.host===location.host?r.pathname:r.host;}}catch(e){{}}
-function on(){{if(done)return;done=true;{"" if k in LINK_DOWN else "location.replace(" + json.dumps(v["url"]) + ");"}}}
-try{{if(window.gtag)gtag('event','referral_redirect',{{link:'{k}',from_page:f,transport_type:'beacon',event_callback:on}});}}catch(e){{}}setTimeout(on,900);}})();</script>
-<noscript><meta http-equiv="refresh" content="1;url={url}"></noscript></head>
-<body><main><div class="go"><h1>Taking you to {esc(v["name"])}</h1><p>It opens by itself in a moment.{" On an iPhone, tap Open when it asks to open the App Store." if k == "fetch" else ""}</p><a class="btn" rel="sponsored nofollow" href="{url}">Continue to {esc(v["name"])}</a><p><small>This is a referral link: we may earn a bonus. This site counts visits with Google Analytics cookies. <a href="{BASE}cookies/">Cookies</a></small></p></div></main></body></html>"""
+<style>:root{{color-scheme:light dark}}body{{margin:0;font:17px/1.6 -apple-system,system-ui,sans-serif;background:#fff;color:#111827}}.go{{max-width:26rem;margin:0 auto;padding:18vh 20px 40px;text-align:center}}.go h1{{font-size:1.5rem;line-height:1.25;margin:0 0 .5rem}}.go .btn{{display:block;margin:1.4rem 0;padding:1rem 1.2rem;border-radius:12px;background:#1d4ed8;color:#fff;font-weight:700;font-size:1.1rem;text-decoration:none}}.go a{{color:#1d4ed8}}.go small{{opacity:.8}}@media(prefers-color-scheme:dark){{body{{background:#0f1520;color:#e5e7eb}}.go a{{color:#93b4ff}}}}.go .btn{{color:#fff}}{"" if k in LINK_DOWN else ".go{opacity:0;animation:s .2s 2.5s forwards}@keyframes s{to{opacity:1}}"}</style>
+{ANALYTICS if k in LINK_DOWN else ""}</head>
+<body><main><div class="go"><h1>Taking you to {esc(v["name"])}</h1>{"<p>On an iPhone, tap Open when it asks to open the App Store.</p>" if k == "fetch" else ""}<a class="btn" rel="sponsored nofollow" href="{url}">Open {esc(v["name"])}</a><p><small>This is a referral link: we may earn a bonus.</small></p></div></main></body></html>"""
         if k in LINK_DOWN:
-            page = re.sub(r'<noscript><meta http-equiv="refresh"[^>]*></noscript>', "", page)
             page = re.sub(r'(?s)<div class="go">.*?</div>', lambda m:
                           f'<div class="go"><h1>This referral link showed an error</h1>'
                           f'<p>When we opened it on {LINK_DOWN[k]}, the page at American Express said that something was wrong. We are looking into it.</p>'
