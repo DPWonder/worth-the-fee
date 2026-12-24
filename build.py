@@ -3363,6 +3363,12 @@ def _bonus(key, pattern):
     return m.group(1) if m else ""
 
 
+# Owner 2026-12-23: on two pages "New here?" met somebody who is not new or asked about another site's bonus (five people came from ChatGPT to the TopCashback page in two
+# weeks and pressed neither button). {their}: the amount in the page's own first paragraph; the words stand only while both of ours are larger. Undo: QUICK_LEAD = {}.
+QUICK_LEAD = {"does-topcashback-have-a-sign-up-bonus": "More than TopCashback's ${their}:",
+              "rakuten-referral-link-if-you-already-have-an-account": "Already have Rakuten? This one is still open to you."}
+
+
 def quick_join():
     """A short offer line with its button straight under the short answer, on pages whose first referral button sits far
     down. Measured 2026-12-05 on a 390x844 phone: the two pages ChatGPT names most (Best Buy, sign-up bonuses compared) had
@@ -3413,7 +3419,11 @@ def quick_join():
                  f"; {LINKS[boxed[0]]['name']}'s dated terms are in the box below" if boxed else "")
         btns = " ".join(f'<a class="btn small" rel="sponsored nofollow" data-go="{k}" data-pos="quick" href="{BASE}go/{k}/">'
                         f'{esc(LINKS[k]["button"])}</a>' for k in keys)
-        block = (f'<p class="minicta quickjoin"><span><strong>New here?</strong> {line}, as last checked{below}. '
+        lead = QUICK_LEAD.get(f.parent.name, "New here?")
+        if "{their}" in lead:
+            their = re.search(r"\$(\d+) sign-up bonus", re.sub(r"<[^>]+>", "", ans.group(0)))
+            lead = lead.replace("{their}", their.group(1)) if their and all(int(said[k][0].replace(",", "")) > int(their.group(1)) for k in keys) else "New here?"
+        block = (f'<p class="minicta quickjoin"><span><strong>{lead}</strong> {line}, as last checked{below}. '
                  f'Referral link{"s" if len(keys) > 1 else ""}: we earn if you sign up.</span> {btns}</p>')
         f.write_text(page[:ans.end()] + block + page[ans.end():])
         n += 1
