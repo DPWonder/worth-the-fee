@@ -45,6 +45,7 @@ Read 2026-12-23.
 - On auto-delivery items, only the first order earns.
 - Tax, shipping and discounts are not counted in the amount that earns.
 - HSN can look into missing cash back only up to 60 days after the order month.
+- A coupon code that is not listed on Rakuten may void the cash back.
 
 ## Does a first order at HSN count toward Rakuten's $50 bonus?
 
@@ -68,7 +69,7 @@ The highest of our 25 daily readings since November 29, 2026 is 15% cash back, l
 In 25 daily readings since November 29, 2026, the headline changed 9 times. It has shown 2% cash back since December 15, 2026.
 
 **What is excluded from Rakuten cash back at HSN?**
-As read on December 23, 2026 from the terms on Rakuten's page for HSN: Gift cards, service offerings, protection plans and warranties earn nothing. Orders HSN treats as for resale earn nothing. On auto-delivery items, only the first order earns. Tax, shipping and discounts are not counted in the amount that earns. HSN can look into missing cash back only up to 60 days after the order month.
+As read on December 23, 2026 from the terms on Rakuten's page for HSN: Gift cards, service offerings, protection plans and warranties earn nothing. Orders HSN treats as for resale earn nothing. On auto-delivery items, only the first order earns. Tax, shipping and discounts are not counted in the amount that earns. HSN can look into missing cash back only up to 60 days after the order month. A coupon code that is not listed on Rakuten may void the cash back.
 
 ## Sources
 

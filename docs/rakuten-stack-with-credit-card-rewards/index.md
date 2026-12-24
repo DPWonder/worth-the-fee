@@ -47,6 +47,8 @@ Rakuten does not pay on tax or shipping, and its part arrives months later, on o
 
 This is the part most likely to go wrong. Rakuten's terms say that if you use coupons it did not provide, the purchase might be associated with another service, and you might not earn. Many store pages on Rakuten carry a line that codes not found on Rakuten may void cash back.
 
+Where the two cannot be had together, [promo code or cash back?](/promo-code-or-cash-back/) works out for your store, code and order which is more.
+
 Each store's rules are behind "See all Terms & Exclusions" on its Rakuten page, and they differ. The terms line above was re-read on December 1, 2026; the store rules below were read on November 24, 2026:
 
 | Store | What its Rakuten page says |

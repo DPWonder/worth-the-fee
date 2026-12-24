@@ -160,9 +160,10 @@ def _page(b, f):
     desc = f["desc"]
     qa = faq(f)
     has_link = "rakuten" in b.LINKS
-    note = ("This page is information, not financial advice. Each line is this site's plain-word restatement of the Terms & "
-            "Exclusions on the store's Rakuten page on the day shown. Terms change, and the list on Rakuten's page when the "
-            "shopping trip is activated is the one that applies.")
+    note = (f"This page is information, not financial advice. The Terms & Exclusions of {n} stores are restated here, one line for each in this site's plain words, as they "
+            "stood on the store's Rakuten page on the day shown. Terms change, and the list on Rakuten's page when the shopping trip is activated is the one that applies.")
+    import extras_code
+    codes, codes_md = extras_code.elsewhere(b)   # more stores are sorted by what they say about promo codes (owner 2026-12-23)
     lead = (f"The {n} stores in alphabetical order, each with the day its terms were read and one line from them. "
             "A store name that is a link opens that store's page on this site, which carries the full list read.")
     common = [f"{k} of {n} stores' terms read {says}." for _, says, k in f["counts"]]
@@ -172,7 +173,7 @@ def _page(b, f):
     body = f"""
 {disclosure}
 <div class="answer"><p>{e(f["s1"])}</p></div>
-<p>{e(note)}</p>
+<p>{e(note)}{codes}</p>
 {"<h2>The most common exclusions</h2><ul>" + "".join(f"<li>{e(c)}</li>" for c in common) + "</ul>" if common else ""}
 <h2>Exclusions by store</h2>
 <p>{e(lead)}</p>
@@ -201,7 +202,7 @@ def _page(b, f):
     b.write(PATH + "index.md",
             f"# {h1}\n\nSource: {b.SITE}{PATH}\nTerms read through: {day}\nPublisher: {b.NAME} (independent; "
             f"{'this page carries a disclosed referral link' if has_link else 'no referral link on this page'})\n\n"
-            f"{f['s1']}\n\n{note}\n\n"
+            f"{f['s1']}\n\n{note}{codes_md}\n\n"
             + ("## The most common exclusions\n\n" + "".join(f"- {c}\n" for c in common) + "\n" if common else "")
             + f"## Exclusions by store\n\n{lead}\n\n{_md_table(f['rows'])}\n"
             + "".join(f"## {q}\n\n{a}\n\n" for q, a in qa)

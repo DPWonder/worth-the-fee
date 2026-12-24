@@ -16,6 +16,10 @@ import claims
 import giftcards
 import terms_seen
 import tiers
+try:
+    import coderules   # what the store's terms say about promo codes, from the pages opened anyway (owner 2026-12-23). In a try of its own, here and below: a fault there never stops the rates
+except Exception as e:
+    coderules = print("code rules are not read today:", type(e).__name__)   # None
 
 ROOT = Path(__file__).parent
 # Owner 2026-12-18: read like a careful visitor, one page at a time, and never work around a refusal. Three refusals
@@ -264,6 +268,10 @@ def fetch(store):
     tiers.see("rakuten", name, head)   # which kinds of item earn the "up to" rate, from the page just opened (owner 2026-12-22)
     giftcards.see(name, head)   # whether an order paid with a gift card earns, from the same page (owner 2026-12-23)
     terms_seen.see(name, head)   # whether the store's terms are the text they were, from the same page (owner 2026-12-23)
+    try:
+        coderules.see(name, head)
+    except Exception:
+        pass
     # 2026-12-18: Rakuten's store-page title became the generic "Rakuten: Shop. Get Cash Back. Repeat.";
     # the store's headline rate is now in the page data, once per page, as the store's own tile.
     if not re.search(r"Cash Back|Coupons Only", title, re.I) or title.startswith("Rakuten:"):
@@ -355,6 +363,10 @@ def read(argv):
     claims.save(today)
     terms_seen.save(today)
     giftcards.save(today)
+    try:
+        coderules.save(today)
+    except Exception as e:
+        print("code rules not saved:", type(e).__name__)
     # The clock time of each day's reading (Pacific), so pages can say when the rates were read, not only the day.
     times = json.loads(TIMES.read_text()) if TIMES.exists() else {}
     now = datetime.datetime.now()

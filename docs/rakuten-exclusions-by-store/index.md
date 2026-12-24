@@ -4,14 +4,14 @@ Source: https://itsworththefee.com/rakuten-exclusions-by-store/
 Terms read through: 2026-12-23
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-This site has read the Terms & Exclusions on Rakuten's own page for 112 stores, the newest on December 23, 2026. 81 of 112 stores' terms read mention gift cards; 75 of 112 stores' terms read say a coupon code not listed on Rakuten voids or may void the cash back; 3 of 112 stores' terms read limit cash back to new customers or to a first order or enrollment; 8 of 112 stores' terms read say purchases made in a named app earn nothing.
+This site has read the Terms & Exclusions on Rakuten's own page for 112 stores, the newest on December 23, 2026. 81 of 112 stores' terms read mention gift cards; 76 of 112 stores' terms read say a coupon code not listed on Rakuten voids or may void the cash back; 3 of 112 stores' terms read limit cash back to new customers or to a first order or enrollment; 8 of 112 stores' terms read say purchases made in a named app earn nothing.
 
-This page is information, not financial advice. Each line is this site's plain-word restatement of the Terms & Exclusions on the store's Rakuten page on the day shown. Terms change, and the list on Rakuten's page when the shopping trip is activated is the one that applies.
+This page is information, not financial advice. The Terms & Exclusions of 112 stores are restated here, one line for each in this site's plain words, as they stood on the store's Rakuten page on the day shown. Terms change, and the list on Rakuten's page when the shopping trip is activated is the one that applies. What the terms of 270 stores say about promo codes is on a page of its own: promo code or cash back? https://itsworththefee.com/promo-code-or-cash-back/
 
 ## The most common exclusions
 
 - 81 of 112 stores' terms read mention gift cards.
-- 75 of 112 stores' terms read say a coupon code not listed on Rakuten voids or may void the cash back.
+- 76 of 112 stores' terms read say a coupon code not listed on Rakuten voids or may void the cash back.
 - 3 of 112 stores' terms read limit cash back to new customers or to a first order or enrollment.
 - 8 of 112 stores' terms read say purchases made in a named app earn nothing.
 
@@ -140,7 +140,7 @@ It depends on the store, and the store's page on Rakuten states it under Terms &
 
 ## Does using a coupon code void Rakuten cash back?
 
-It depends on the store, and the store's page on Rakuten states it under Terms & Exclusions. As of December 23, 2026, 75 of 112 stores' terms read say a coupon code not listed on Rakuten voids or may void the cash back.
+It depends on the store, and the store's page on Rakuten states it under Terms & Exclusions. As of December 23, 2026, 76 of 112 stores' terms read say a coupon code not listed on Rakuten voids or may void the cash back.
 
 ## Where does Rakuten list a store's exclusions?
 

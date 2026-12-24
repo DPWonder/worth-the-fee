@@ -33,6 +33,7 @@ import extras_pickup
 import extras_search
 import extras_tools
 import extras_order
+import extras_code
 import next_terms
 import raises
 import og
@@ -1024,6 +1025,7 @@ def live_tokens(text, where=""):
     text = extras_seen.tokens(text, where)   # a store's own readings as one sentence, in place of the typed history (owner 2026-12-23)
     text = extras_gift.tokens(text, where)   # which stores pay nothing on what is paid with a gift card (owner 2026-12-23)
     text = extras_fsa.tokens(text)   # how many FSA plans name which day (owner 2026-12-23)
+    text = extras_code.tokens(text, where)   # what the terms of the stores we have read say about promo codes: counts, lists, the table of the day (owner 2026-12-23)
     text = terms_seen.tokens(text)   # the newest morning on which a store's terms were still the text a person compared with the page (owner 2026-12-23)
     text = item_tokens(chase_tokens(amex_tokens(until_tokens(text, where), where), where), where)
     text = bonus_tokens(card_tokens(wait_tokens(bf_tokens(text, where), where), where), where)
@@ -4843,6 +4845,10 @@ can-you-add-a-rakuten-referral-after-signing-up capital-one-shopping-referral-bo
 chase-sapphire-reserve-credits-real-value does-fetch-have-a-sign-up-bonus fetch-referral-bonus-today fetch-referral-code-how-it-works
 fetch-referral-code-vs-signing-up-directly hawaii-trip-which-card-pays-for-itself hyatt-hotels-hawaii-points-cost
 rakuten-referral-bonus-not-showing-ineligible rakuten-referral-link-vs-signing-up-directly rakuten-sign-up-bonus-without-the-extension""".split())
+# Owner 2026-12-23: a page added from December 24 through 28 stays closed to Googlebot until a person has opened it (then google-keep.txt names it) or until December 29,
+# because Google is looking at the trimmed site again in these days; without this line a new page of content/ would be open to it for its first week. Bing and the
+# assistants read it from the first minute. Undo: empty this set.
+GOOGLE_LATER = {"promo-code-or-cash-back"}
 GOOGLE_DROP_E022 = {"rakuten-" + s + "-cash-back-how-it-works" for s in (
     "1-800-contacts", "1-800-petmeds", "aliexpress", "backcountry", "blue-apron", "bluemercury", "bobbi-brown", "brilliant-earth", "cabelas", "casper", "champs-sports", "clinique", "crate-and-barrel", "dermstore", "e-l-f-cosmetics", "estee-lauder", "eyebuydirect", "glossier", "golf-galaxy", "grubhub", "hey-dude", "hoka", "hollister", "iherb", "jd-sports")}
 
@@ -6296,7 +6302,8 @@ def build():
     # one press away on its topic page, which the topic cards above link with their count.
     HOME_CARDS, HOME_PER_TOPIC = 8, 2
     picked, per_topic = [], {}
-    for p in sorted(pages, key=lambda p: (p.get("checked", ""), FIRST_PUBLISHED.get(p["slug"], ""), p["slug"]), reverse=True):
+    # last in line, whatever its day: the page that the home page names under its buttons (extras_code.py, owner 2026-12-23)
+    for p in sorted(pages, key=lambda p: (p["slug"] != extras_code.SLUG, p.get("checked", ""), FIRST_PUBLISHED.get(p["slug"], ""), p["slug"]), reverse=True):
         if per_topic.get(p["topic"], 0) < HOME_PER_TOPIC:
             per_topic[p["topic"]] = per_topic.get(p["topic"], 0) + 1
             picked.append(p)
@@ -6631,6 +6638,8 @@ b.addEventListener('click',function(){{try{{localStorage.setItem('wtf_noga','1')
         s = u.strip("/")
         if s in GOOGLE_CLOSED_1221 and s not in PROTECTED_SLUGS:
             return False
+        if s in GOOGLE_LATER and not google_keep(s) and date.today().isoformat() <= "2026-12-28":
+            return False
         return (google_keep(s) or s in _hubs or s in _new7
                 or re.search(r"referral|vs-public|vs-signing-up|sign-up-bonus|welcome-offer", s) is not None)
     # The owner 12-07 ("unhide the store pages from Google now"): every open page is listed again, so Google and IndexNow learn of them today.
@@ -6756,6 +6765,7 @@ b.addEventListener('click',function(){{try{{localStorage.setItem('wtf_noga','1')
     print(f"store look-up straight under the short answer on {lookup_first()} page")
     home_answers()
     print(f"the reader's own order: one line with a finished link on {extras_order.place()} pages")   # after every section it stands beside
+    print(f"promo code or cash back: {extras_code.place()}")   # after every line that looks for its place beside the join button: the box takes that button in
     # the pages whose built HTML differs from the copy last published: the only ones search engines are told about
     changed = [u for u, _ in urls if before.get(u + "index.html") != _blob_id((OUT / u / "index.html").read_bytes())]
     # Owner 2026-12-22: a script or style that sits in every page is not news. Its repair would have told Bing and IndexNow that

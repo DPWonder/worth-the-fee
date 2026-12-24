@@ -38,6 +38,8 @@ Rakuten's own help page says many coupons and promo codes can be used together w
 | It may void the cash back | 32 | Adidas, Columbia, Samsung, Steve Madden, Puma, Tarte, Oakley |
 | Nothing about codes | 20 | Best Buy, Macy's, Nike, Sam's Club, Chewy, LEGO |
 
+[Promo code or cash back?](/promo-code-or-cash-back/) says which is more for your store and order.
+
 A few go further. Priceline's box says orders placed with any coupon or promotional code earn nothing. Teleflora's says coupon codes, promotional codes and membership discounts are not allowed with cash back. ProFlowers excludes an order that used another promotion, naming codes from Groupon and LivingSocial. Viator excludes bookings with a discount code or a staff or student code. iHerb excludes orders that use a customer referral code.
 
 A store's email sign-up code is not "listed on Rakuten" unless Rakuten shows it, so under these words it carries the same risk. [Rakuten at Under Armour](/rakuten-under-armour-cash-back-how-it-works/) walks through one store where the outside code is on the exclusion list itself. How codes, card rewards and cash back combine is covered in [stacking Rakuten with card rewards and coupons](/rakuten-stack-with-credit-card-rewards/).
