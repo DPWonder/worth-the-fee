@@ -49,7 +49,7 @@ USPS calls its dates recommended send-by dates and says the actual delivery date
 For the lower 48 the recommended send-by dates were December 17 for Ground Advantage, December 18 for Priority Mail and December 19 for Priority Mail Express, as read on usps.com on December 10, 12 and 20, 2026. All three have passed.
 
 **What is Best Buy's last day to order for Christmas 2026?**
-December 24: store pickup on orders by 5 p.m. local time and same-day delivery on select gifts ordered by 12 p.m. Free next-day delivery on select gifts is for orders by 10:30 a.m. CST on December 23. Read on Best Buy's own holiday page on December 23. Rakuten showed up to 10% at Best Buy on December 23, 2026.
+December 24: store pickup on orders by 5 p.m. local time and same-day delivery on select gifts ordered by 12 p.m. Free next-day delivery on select gifts was for orders by 10:30 a.m. CST on December 23. Read on Best Buy's own holiday page on December 23. Rakuten showed up to 10% at Best Buy on December 23, 2026.
 
 **Does Walmart guarantee Christmas delivery in 2026?**
 No. Walmart's own page says it does not guarantee delivery by Friday, December 25, 2026. Its order-by time for standard shipping before Christmas, 12:30 p.m. local time on December 21, has passed; the same page, read December 23, takes same-day pickup and delivery orders until 12 p.m. local time on December 24 and Express Delivery orders until 4 p.m. Rakuten's rate at Walmart on December 23, 2026: none.

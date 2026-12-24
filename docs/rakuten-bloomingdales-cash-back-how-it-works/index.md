@@ -112,6 +112,8 @@ For every store's rate this morning, see [Rakuten rates today, by store](/rakute
 - You shop with an employee discount.
 - You are waiting for a raised rate. The usual rate shown is 2%, and Rakuten's page names no day on which a raised one starts or ends. The rate of every morning since November 24: [Rakuten rate history](/rakuten-rate-history/).
 
+Rakuten and BeFrugal in dollars, for one order: [itsworththefee.com/cash-back-calculator/?store=Bloomingdale%27s&amount=300](https://itsworththefee.com/cash-back-calculator/?store=Bloomingdale%27s&amount=300) opens with $300 at Bloomingdale's, and the store and the amount in it can be changed.
+
 ## Does a first order at Bloomingdale's count toward Rakuten's $50 bonus?
 
 **Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed 2% at Bloomingdale's on December 23, 2026: a $100 order earns $2.00 in cash back and more than covers the $50 to spend. At Bloomingdale's, gift cards, phone orders, orders through a style advisor and orders with 5 or more of the same item earn nothing. What earns nothing does not count toward the bonus. Its terms do not say what happens to an order paid with a gift card, so use a card of your own for this one. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).

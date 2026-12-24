@@ -90,6 +90,8 @@ The listing says cash back is added to the Rakuten account the same day. Online 
 - Your order comes with a free Target gift card from a promotion. The earning amount is reduced.
 - Your eligible spend is small. A Rakuten payment needs about $5 confirmed across all stores.
 
+For your own order, add up only the items that earn. [itsworththefee.com/cash-back-calculator/?store=Target&amount=90](https://itsworththefee.com/cash-back-calculator/?store=Target&amount=90) opens with $90 at Target, and the store and the amount in it can be changed.
+
 ## Does a first order at Target count toward Rakuten's $50 bonus?
 
 **Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed 1% at Target on December 23, 2026: a $100 order earns $1.00 in cash back and more than covers the $50 to spend. At Target, clothing, jewelry, beauty, personal care, baby gear, furniture, kitchen, bath and home decor earn; groceries, electronics, toys, medicines, household essentials, small appliances, diapers, gift cards and Drive Up orders earn nothing, and only orders that are shipped earn. What earns nothing does not count toward the bonus. Its terms do not say what happens to an order paid with a gift card, so use a card of your own for this one. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).

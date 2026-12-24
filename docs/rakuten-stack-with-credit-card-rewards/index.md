@@ -120,6 +120,8 @@ Rakuten's part is the same whatever you pay with, so the difference is the card'
 4. Check out in the same tab, with any card.
 5. Look for the order in your Rakuten account within a couple of days. If it is missing, see [what to do when cash back did not track](/rakuten-missing-cash-back-what-to-do/).
 
+Rakuten's part of the stack in dollars, for your own order: [itsworththefee.com/cash-back-calculator/?store=Sephora&amount=90](https://itsworththefee.com/cash-back-calculator/?store=Sephora&amount=90) opens with $90 at Sephora, and the store and the amount in it can be changed.
+
 ## Who should skip it
 
 - You have a coupon from elsewhere that is worth more than the cash back. Take the larger one; trying for both can lose the smaller.

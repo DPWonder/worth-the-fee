@@ -559,6 +559,8 @@ A worked example: at a store with "up to 10%" where the item's category is set a
 
 For the full steps, see [how Rakuten works, step by step](/how-does-rakuten-work-step-by-step/). For the days around Thanksgiving, see [Rakuten on Black Friday](/rakuten-black-friday-cash-back-2026/) and [Rakuten on Cyber Monday](/rakuten-cyber-monday-cash-back-2026/). Card rewards come on top; see [stacking with card rewards](/rakuten-stack-with-credit-card-rewards/).
 
+A rate in dollars, for your own order: [itsworththefee.com/cash-back-calculator/?store=Nike&amount=130](https://itsworththefee.com/cash-back-calculator/?store=Nike&amount=130) opens with $130 at Nike, and the store and the amount in it can be changed.
+
 ## When the money arrives
 
 A purchase usually shows as pending within days, then is confirmed after the store's return window. Rakuten pays four times a year. See [when Rakuten pays](/rakuten-when-do-you-get-paid/) and, if an order never shows, [what to do when cash back did not track](/rakuten-missing-cash-back-what-to-do/).

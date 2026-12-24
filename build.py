@@ -32,6 +32,7 @@ import extras_seen
 import extras_pickup
 import extras_search
 import extras_tools
+import extras_order
 import next_terms
 import raises
 import og
@@ -6578,6 +6579,7 @@ b.addEventListener('click',function(){{try{{localStorage.setItem('wtf_noga','1')
     statics += extras_streaks.write_pages()   # how long each Rakuten rate has lasted, and the stores where Rakuten's rate is above BeFrugal's today (extras_streaks.py)
     statics += extras_reveal.write_pages()   # today's store in Rakuten's Holiday Big Deal Reveal, Part 2, with the rate read that morning (extras_reveal.py)
     statics += extras_exclusions.write_pages()   # what each store's Rakuten terms exclude, one line per store (extras_exclusions.py)
+    statics += extras_order.write_pages()   # the calculator that takes the store and the amount from its address (extras_order.py, owner 2026-12-23)
     # Home: one line of links to the pages rebuilt from this morning's readings by the extras modules (they are built after
     # the home page, so the line is put in afterwards). Without it nothing on the site but the sitemap links to them.
     _labels = {"rakuten-big-deal-reveal-today/": "today's Big Deal Reveal store",
@@ -6713,6 +6715,7 @@ b.addEventListener('click',function(){{try{{localStorage.setItem('wtf_noga','1')
     core = [by_slug[s] for s in LLMS_CORE if s in by_slug]
     llms += (f"## Core guides and tools\n\n- [Annual fee calculator]({SITE}fee-calculator/): tick the credits you would use on the Amex Platinum, "
              f"Sapphire Reserve or Sapphire Preferred and see what the fee costs you.\n"
+             + extras_order.llms_line(SITE) +
              f"- [Current referral offers]({SITE}offers/): every referral link on the site, with what you get and what we get.\n"
              + "".join(f'- [{p["title"]}]({SITE}{p["slug"]}/): {p["description"]}\n' for p in core)
              + f"- [How we check facts]({SITE}how-we-check-facts/)\n- [How we earn]({SITE}disclosure/)\n- [About]({SITE}about/)\n\n")
@@ -6752,6 +6755,7 @@ b.addEventListener('click',function(){{try{{localStorage.setItem('wtf_noga','1')
     print(f"offer for people who have Rakuten already on {member_offer()} pages about rates")   # last: the lines above look for their place beside the tip
     print(f"store look-up straight under the short answer on {lookup_first()} page")
     home_answers()
+    print(f"the reader's own order: one line with a finished link on {extras_order.place()} pages")   # after every section it stands beside
     # the pages whose built HTML differs from the copy last published: the only ones search engines are told about
     changed = [u for u, _ in urls if before.get(u + "index.html") != _blob_id((OUT / u / "index.html").read_bytes())]
     # Owner 2026-12-22: a script or style that sits in every page is not news. Its repair would have told Bing and IndexNow that
@@ -6770,7 +6774,7 @@ b.addEventListener('click',function(){{try{{localStorage.setItem('wtf_noga','1')
     # Owner 2026-12-22: a hand-written page that is closed to Google only (googlebot noindex) is open to Bing and to the assistants, but its news never
     # reached them: the page on returned gifts was rewritten and IndexNow, which Google does not take part in, was not told. publish.sh sends these too.
     listed_, moved_ = {u for u, _ in urls}, []
-    for u in (p["slug"] + "/" for p in pages):
+    for u in [*(p["slug"] + "/" for p in pages), extras_order.SLUG + "/"]:   # the calculator is no page of content/, and new: closed to Google until somebody has opened it
         f = OUT / u / "index.html"
         if u in listed_ or u in _away or not f.exists() or before.get(u + "index.html") == _blob_id(f.read_bytes()):
             continue

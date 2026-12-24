@@ -136,6 +136,8 @@ Rakuten cash back comes on top of whatever the card earns; see [stacking with ca
 - You buy through an employee, government or veterans store. Those orders are excluded.
 - You expect a higher rate at Best Buy on Apple products. Its terms exclude them.
 
+For your own order, put in only what earns here, such as accessories. [itsworththefee.com/cash-back-calculator/?store=Apple&amount=79](https://itsworththefee.com/cash-back-calculator/?store=Apple&amount=79) opens with $79 at Apple, and the store and the amount in it can be changed.
+
 ## Does a first order at Apple count toward Rakuten's $50 bonus?
 
 **Not with a new iPhone, iPad, Mac, Apple Watch or AirPods: they earn nothing.** What earns nothing does not count toward the $50. Accessories, Apple Refurbished products, AppleCare+ paid up front and Beats earn the rate, and one order with $50 or more of them is enough (Rakuten's terms for Apple, read December 2, 2026). The same goes for what you pay with a gift card, so use a card of your own for this order. Rakuten showed 2% at Apple on December 23, 2026. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).

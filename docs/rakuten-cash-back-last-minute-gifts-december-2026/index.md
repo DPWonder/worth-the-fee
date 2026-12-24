@@ -78,7 +78,7 @@ Blue Apron (20%) and HelloFresh ($15) both pay only once per member: Blue Apron 
 
 ## When the money arrives
 
-An order made on December 23, 2026 is paid by May 15, 2027, whether the store confirms it in 3 weeks or in 14. By Rakuten's help page one confirmed in 3 weeks could be in the payment of February 15, 2027; its blog counts only what is confirmed by December 31 for that one. More: [when do you get paid by Rakuten](/rakuten-when-do-you-get-paid/). Cash back on a tour, a hotel stay or a ticket only posts after the date has passed, so a booking for January would count toward a later payment.
+An order made on December 24, 2026 is paid by May 15, 2027 if the store confirms it in 3 weeks, and by August 15, 2027 if it takes 14. By Rakuten's help page one confirmed in 3 weeks could be in the payment of February 15, 2027; its blog counts only what is confirmed by December 31 for that one. More: [when do you get paid by Rakuten](/rakuten-when-do-you-get-paid/). Cash back on a tour, a hotel stay or a ticket only posts after the date has passed, so a booking for January would count toward a later payment.
 
 ## Who should skip it
 

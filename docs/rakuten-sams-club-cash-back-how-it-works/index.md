@@ -128,6 +128,8 @@ For every store's rate this morning, see [Rakuten rates today, by store](/rakute
 - You are buying a cell phone, an iPad or tires.
 - You pay mostly with Sam's Cash or a gift card.
 
+For your own cart, count only the items that earn. [itsworththefee.com/cash-back-calculator/?store=Sam%27s+Club&amount=250](https://itsworththefee.com/cash-back-calculator/?store=Sam%27s+Club&amount=250) opens with $250 at Sam's Club, and the store and the amount in it can be changed.
+
 ## Does a first order at Sam's Club count toward Rakuten's $50 bonus?
 
 **Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed 1% at Sam's Club on December 23, 2026: a $100 order earns $1.00 in cash back and more than covers the $50 to spend. Rakuten's terms for Sam's Club, read December 23, 2026: groceries, household essentials, memberships, cell phones, iPads, tires, gift cards and Scan & Go earn nothing. What earns nothing does not count toward the bonus. The same goes for the part you pay with a gift card, so use a card of your own for this order. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).

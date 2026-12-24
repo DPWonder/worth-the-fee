@@ -76,6 +76,8 @@ Rakuten says shopping orders typically take 3 to 14 weeks to be confirmed, then 
 
 These dates are worked out from Rakuten's typical range. Rakuten's terms give 90 days from the purchase to report missing cash back, which for a November 30 order is February 28, 2027. Some stores give less: 30 at Best Buy, 45 at Lenovo and 60 at Nike and Lowe's. For your own order, [type the store and the day](/rakuten-missing-cash-back-what-to-do/#claim) to see the last day. See also [when Rakuten pays](/rakuten-when-do-you-get-paid/).
 
+Those rates ended with the day. For an order at the newest rate we read: [itsworththefee.com/cash-back-calculator/?store=Old+Navy&amount=120](https://itsworththefee.com/cash-back-calculator/?store=Old+Navy&amount=120) opens with $120 at Old Navy, and the store and the amount in it can be changed.
+
 ## Who should skip it
 
 - The item costs less at a store Rakuten does not cover. A lower price now is worth more than a rebate paid in February or May.
