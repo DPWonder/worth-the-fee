@@ -6540,6 +6540,9 @@ b.addEventListener('click',function(){{try{{localStorage.setItem('wtf_noga','1')
 <p>We cannot give personal financial advice or tell you whether you will be approved for a card.</p>""")
 
     # redirects
+    # 2026-12-24, 6:22 AM: a person who opened our Amex link on a phone got Amex's error page. While a link stands here, its /go/ page sends nobody on by itself: it says so and
+    # offers the issuer's own page and the link. links.json stays as it is. When a person has seen the link work again, take the entry out.
+    LINK_DOWN = {"amex": "December 24, 2026"}
     for k, v in LINKS.items():
         url = esc(v["url"])
         page = f"""<!doctype html><html lang="en"><head><meta charset="utf-8">
@@ -6550,6 +6553,13 @@ b.addEventListener('click',function(){{try{{localStorage.setItem('wtf_noga','1')
 <script>try{{var f='(direct)';try{{var r=new URL(document.referrer);f=r.host===location.host?r.pathname:r.host;}}catch(e){{}}if(window.gtag)gtag('event','referral_redirect',{{link:'{k}',from_page:f,transport_type:'beacon'}});}}catch(e){{}}</script>
 <meta http-equiv="refresh" content="1;url={url}"></head>
 <body><main><div class="wrap narrow"><p style="margin-top:80px">Opening {esc(v["name"])}. If nothing happens, <a rel="sponsored nofollow" href="{url}">continue here</a>.</p></div></main></body></html>"""
+        if k in LINK_DOWN:
+            page = re.sub(r'<meta http-equiv="refresh"[^>]*>', "", page)
+            page = re.sub(r'(?s)<p style="margin-top:80px">.*?</p>', lambda m:
+                          f'<h1 style="margin-top:60px">This referral link showed an error</h1>'
+                          f'<p>When we opened it on {LINK_DOWN[k]}, the page at American Express said that something was wrong. We are looking into it.</p>'
+                          f'<p><a rel="nofollow" href="{esc(public_url(k))}">See the Platinum Card on American Express\'s own page</a>. We earn nothing there, and the welcome offer can differ from the one we describe.</p>'
+                          f'<p><a rel="sponsored nofollow" href="{url}">Try the referral link anyway</a>. We may earn a bonus if you are approved through it.</p>', page, count=1)
         write(f"go/{k}/index.html", page)
 
     write("404.html", layout(f"Page not found | {NAME}", "Page not found.",
