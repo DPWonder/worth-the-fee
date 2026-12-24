@@ -85,6 +85,12 @@ The page says cash back is added to the Rakuten account "tomorrow", after the or
 
 **Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed 3% at Skechers on December 23, 2026: a $100 order earns $3.00 in cash back and more than covers the $50 to spend. At Skechers, orders over $500, orders with 5 or more of the same item, gift cards and the part paid with loyalty rewards earn nothing. What earns nothing does not count toward the bonus. The same goes for what you pay with a gift card, so use a card of your own for this order. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
 
+**The card you pay with adds to the cash back.** On a $100 order started at Rakuten, its 3% (December 23) is $3. A card that pays 3% back online adds $3; if yours already pays 2%, the gain is only $1.
+
+[Amex's Blue Cash Everyday](/amex-blue-cash-referral-link-december-2026/) pays 3% with no annual fee, on up to $6,000 a year of what Amex counts as U.S. online retail (AwardWallet's list, December 23, 2026). Rakuten's own Amex card adds 4% on Rakuten orders. We earn only if you get the first through our link.
+
+**Not for you** if you carry a balance or your card already pays 3% online. Plan on it only for orders after Christmas: the card comes by mail.
+
 ## Quick answers
 
 **What rate does Rakuten pay at Skechers?**

@@ -140,6 +140,12 @@ Rakuten cash back comes on top of whatever the card earns; see [stacking with ca
 
 **Not with a new iPhone, iPad, Mac, Apple Watch or AirPods: they earn nothing.** What earns nothing does not count toward the $50. Accessories, Apple Refurbished products, AppleCare+ paid up front and Beats earn the rate, and one order with $50 or more of them is enough (Rakuten's terms for Apple, read December 2, 2026). The same goes for what you pay with a gift card, so use a card of your own for this order. Rakuten showed 2% at Apple on December 23, 2026. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
 
+**The card you pay with adds to the cash back.** On a $100 order started at Rakuten, its 2% (December 23) is $2. A card that pays 3% back online adds $3; if yours already pays 2%, the gain is only $1.
+
+[Amex's Blue Cash Everyday](/amex-blue-cash-referral-link-december-2026/) pays 3% with no annual fee, on up to $6,000 a year of what Amex counts as U.S. online retail (AwardWallet's list, December 23, 2026). Rakuten's own Amex card adds 4% on Rakuten orders. We earn only if you get the first through our link.
+
+**Not for you** if you carry a balance or your card already pays 3% online. Plan on it only for orders after Christmas: the card comes by mail.
+
 ## Quick answers
 
 **Is Apple on Rakuten?**

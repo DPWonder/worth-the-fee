@@ -44,6 +44,12 @@ Read 2026-12-08.
 
 **Not confirmed for a mattress, so place another order first.** Its cash back comes only after the 100-night trial, and Rakuten gives 90 days for the $50. Rakuten's terms do not say whether an order confirmed later still counts. Rakuten showed 2% at Casper on December 23, 2026. Its terms for Casper, read December 8, 2026: the Glow Light earns nothing, and cash back on a mattress posts after the 100-night trial ends. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
 
+**The card you pay with adds to the cash back.** On a $100 order started at Rakuten, its 2% (December 23) is $2. A card that pays 3% back online adds $3; if yours already pays 2%, the gain is only $1.
+
+[Amex's Blue Cash Everyday](/amex-blue-cash-referral-link-december-2026/) pays 3% with no annual fee, on up to $6,000 a year of what Amex counts as U.S. online retail (AwardWallet's list, December 23, 2026). Rakuten's own Amex card adds 4% on Rakuten orders. We earn only if you get the first through our link.
+
+**Not for you** if you carry a balance or your card already pays 3% online. Plan on it only for orders after Christmas: the card comes by mail.
+
 ## Quick answers
 
 **What is the Rakuten cash back rate at Casper today?**

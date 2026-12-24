@@ -116,6 +116,12 @@ A vacuum, read December 23, 2026: [Dyson 1%, iRobot 2%, Shark 2% on Rakuten](/ra
 
 A mattress, read December 23, 2026: [Nectar 5%, Sleep Number 2%, Casper 2% on Rakuten](/rakuten-mattress-cash-back-nectar-casper-sleep-number/).
 
+**The card you pay with adds to the cash back.** On a $700 laptop a card that pays 3% back online adds $21; if yours already pays 2%, the gain is only $7.
+
+[Amex's Blue Cash Everyday](/amex-blue-cash-referral-link-december-2026/) pays 3% with no annual fee, on up to $6,000 a year of what Amex counts as U.S. online retail (AwardWallet's list, December 23, 2026). Rakuten's own Amex card adds 4% on Rakuten orders. We earn only if you get the first through our link.
+
+**Not for you** if you carry a balance or your card already pays 3% online. Plan on it only for orders after Christmas: the card comes by mail.
+
 ## Quick answers
 
 **Which of the three paid the most on a laptop?**

@@ -520,6 +520,12 @@ Whether Rakuten is running a double cash back or site-wide sale today, and which
 | Zara | None | Same |
 | Zumiez | None | Same |
 
+**The card you pay with adds to the cash back.** On a $100 order at an online store, whatever Rakuten pays there, a card that pays 3% back online adds $3; if yours already pays 2%, the gain is only $1.
+
+[Amex's Blue Cash Everyday](/amex-blue-cash-referral-link-december-2026/) pays 3% with no annual fee, on up to $6,000 a year of what Amex counts as U.S. online retail (AwardWallet's list, December 23, 2026). Rakuten's own Amex card adds 4% on Rakuten orders. We earn only if you get the first through our link.
+
+**Not for you** if you carry a balance or your card already pays 3% online. Plan on it only for orders after Christmas: the card comes by mail.
+
 ## What changed since the last reading
 
 - **Groupon:** 10% on 12/22, 17% today.

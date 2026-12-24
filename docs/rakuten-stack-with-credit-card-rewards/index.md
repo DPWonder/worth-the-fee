@@ -97,6 +97,21 @@ The Rakuten American Express Card pays an extra 4% on eligible Rakuten purchases
 
 Two kinds of purchase earn 1% on the card instead of 4%: anything paid with a "buy now, pay later" plan, and travel, except tickets bought directly from an airline and prepaid hotel stays. The card is a separate application and is not needed to use Rakuten. This site earns nothing from it.
 
+## How much does the card itself add?
+
+Rakuten's part is the same whatever you pay with, so the difference is the card's own rate.
+
+| You pay with | Adds on $100 online | Up to |
+|---|---|---|
+| A 1% card | $1 | The card's own limit |
+| A 2% card | $2 | The card's own limit |
+| Amex's Blue Cash Everyday | $3 | $6,000 a year, then 1% |
+| Rakuten's own Amex card | $4 | $10,000 of Rakuten orders a calendar year, then 1% |
+
+[Amex's Blue Cash Everyday](/amex-blue-cash-referral-link-december-2026/) has no annual fee. Its 3% is for what Amex counts as U.S. online retail and does not depend on Rakuten, so it also counts at online stores that pay nothing there (AwardWallet's list, read December 23, 2026). Against a 2% card it is worth $1 more on $100, at most $60 a year. Rakuten's own card adds more on Rakuten orders; we have not read its annual fee. We earn only if you get the first through our link.
+
+**Not for you** if you carry a balance or your card already pays 3% online. Plan on it only for orders after Christmas: the card comes by mail.
+
 ## Steps that keep tracking intact
 
 1. Start at Rakuten, or activate in the extension, before adding items to the cart.

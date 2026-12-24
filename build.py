@@ -4084,6 +4084,83 @@ def first_order_at_store():
     return n
 
 
+CARD_LINE_ON = True   # False takes the card line off every store page, the rates page and the stacking page with the next build
+CARD_PAGE = "amex-blue-cash-referral-link-december-2026"
+CARD_READ = date(2026, 12, 23)   # AwardWallet's list of Amex offers: 3%, $6,000 a year, no annual fee (the same as Amex's own pages on December 6 to 9; those are closed to programs since). Read again: change the day here. 60 days after it the line goes by itself
+# No line at these, at those that pay for a first order only (RK_SOME) and at trips: nothing is sent to you (tickets, software, courses, deals, other stores' groceries and meals), the store is not in the U.S. (the 3% is for U.S. online retail), or it may not take the card at all (Costco)
+NO_CARD_LINE = {"StubHub", "Ticketmaster", "TurboTax", "McAfee", "NordVPN", "Norton", "Udemy", "Groupon", "Grubhub", "Instacart", "Shipt", "DoorDash", "Uber", "AT&T", "Verizon",
+                "AliExpress", "Temu", "Shein", "Costco"}
+# The store's own card, where one of our pages says that it gives more than 3%
+STORE_CARD = {"Target": ("Target's own Circle Card takes 5% off there", "rakuten-target-circle-card-stack"),
+              "Pottery Barn": ("The store's own Key Rewards Visa was listed at 5% back there", ""),
+              "Williams Sonoma": ("The store's own Key Rewards Visa was listed at 5% back there", "")}
+
+
+def card_line():
+    """What the card you pay with adds to a store's cash back, and one card with no annual fee that pays 3% on online orders, by name, with whom it is NOT for (brief of 2026-12-23: in 28 days
+    337 people opened a store page or the table of all rates and 65 an Amex page, and no page about shopping named the card). Above the quick answers of the Rakuten store pages, under the table of all stores
+    and as a section of its own on the stacking page. No button; nothing above it moves. Pages held for a test get it by themselves the day TIP_FROM names."""
+    if not CARD_LINE_ON or not _has_content(CARD_PAGE) or (date.today() - CARD_READ).days > 60:
+        return 0
+    try:
+        travel = {r["store"] for r in csv.DictReader(open(ROOT / "research" / "store-categories.csv")) if r["category"] == "travel"}
+    except Exception:
+        return 0   # without the list a hotel would get it
+    today, n = date.today().isoformat(), 0
+    usd = lambda x: f"${x:.0f}" if x == int(x) else f"${x:.2f}"
+    late = "orders after Christmas" if today < "2026-12-25" else "later orders"
+    card = (f'<a href="{BASE}{CARD_PAGE}/">Amex\'s Blue Cash Everyday</a> pays 3% with no annual fee, on up to $6,000 a year of what Amex counts as U.S. online retail '
+            f"(AwardWallet's list, {CARD_READ:%B} {CARD_READ.day}, {CARD_READ.year}). ")
+    rival = "Rakuten's own Amex card adds 4% on Rakuten orders. We earn only if you get the first through our link."
+    skip = (f"<strong>Not for you</strong> if you carry a balance or your card already pays 3% online. Plan on it only for {late}: "
+            "the card comes by mail.")   # not "too late for today": two guides, read 2026-12-23, say that Amex shows most approved people the card number at once
+
+    def put(slug, before, block, lines):
+        """Writes the block above the heading `before` (HTML, Markdown) of a built page and of its Markdown copy."""
+        f, md = OUT / slug / "index.html", OUT / slug / "index.md"
+        page = f.read_text() if f.exists() else ""
+        if page.count(before[0]) != 1 or TIP_FROM.get(slug, "") > today:
+            return 0
+        f.write_text(page.replace(before[0], block + before[0], 1))
+        if md.exists() and md.read_text().count(f"\n{before[1]}\n") == 1:
+            plain = "\n\n".join(html.unescape(re.sub(r'<a href="([^"]+)">(.*?)</a>', r"[\2](\1)", x).replace("<strong>", "**").replace("</strong>", "**")) for x in lines)
+            md.write_text(md.read_text().replace(f"\n{before[1]}\n", f"\n{plain}\n\n{before[1]}\n", 1))
+        return 1
+
+    box = lambda lines: '<div class="ratenow cardline">' + "".join(f"<p>{x}</p>" for x in lines[:-1]) + f'<p style="margin:0">{lines[-1]}</p></div>'
+    for store, (slug, _, _) in STORE_INDEX.items():
+        rate = RATE_HIST.get(store, {}).get(RATE_DAY, "")
+        if not re.match(r"rakuten-.+-cash-back-how-it-works$", slug) or store in travel or store in NO_CARD_LINE or store in RK_SOME or not _pct(rate):
+            continue
+        said = f'"{_say(rate)}"' if rate.startswith("Up to") else rate
+        own, at = STORE_CARD.get(store, ("", ""))
+        own = (f'<a href="{BASE}{at}/">{esc(own)}</a>. ' if at else f"{esc(own)}. ") if own else ""
+        lines = [f"<strong>The card you pay with adds to the cash back.</strong> On a $100 order started at Rakuten, its {said} ({date.fromisoformat(RATE_DAY):%B %-d}) is "
+                 f"{'at most ' if rate.startswith('Up to') else ''}{usd(_pct(rate))}. A card that pays 3% back online adds $3; if yours already pays 2%, the gain is only $1.",
+                 card + own + rival, skip]
+        n += put(slug, ("<h2>Quick answers</h2>", "## Quick answers"), box(lines), lines)
+    lines = ["<strong>The card you pay with adds to the cash back.</strong> On a $100 order at an online store, whatever Rakuten pays there, a card that pays 3% back online "
+             "adds $3; if yours already pays 2%, the gain is only $1.", card + rival, skip]
+    more = ["<strong>The card you pay with adds to the cash back.</strong> On a $700 laptop a card that pays 3% back online adds $21; if yours already pays 2%, the gain is only $7.", card + rival, skip]
+    n += put("rakuten-laptop-cash-back-dell-hp-lenovo", ("<h2>Quick answers</h2>", "## Quick answers"), box(more), more)
+    f = OUT / RATES_TODAY / "index.html"
+    after = re.search(r'<table id="rt-all">.*?</table></div>\s*(<h2>(.*?)</h2>)', f.read_text(), re.S) if f.exists() else None   # whatever stands under the table that morning
+    n += put(RATES_TODAY.strip("/"), (after.group(1), f"## {html.unescape(after.group(2))}"), box(lines), lines) if after else 0
+    ask = "How much does the card itself add?"
+    rows = [("You pay with", "Adds on $100 online", "Up to"), ("A 1% card", "$1", "The card's own limit"), ("A 2% card", "$2", "The card's own limit"),
+            ("Amex's Blue Cash Everyday", "$3", "$6,000 a year, then 1%"), ("Rakuten's own Amex card", "$4", "$10,000 of Rakuten orders a calendar year, then 1%")]
+    table = ('<div class="tablewrap"><table><thead><tr>' + "".join(f"<th>{x}</th>" for x in rows[0]) + "</tr></thead><tbody>"
+             + "".join("<tr>" + "".join(f"<td>{x}</td>" for x in r) + "</tr>" for r in rows[1:]) + "</tbody></table></div>")
+    first = "Rakuten's part is the same whatever you pay with, so the difference is the card's own rate."
+    last = [f'<a href="{BASE}{CARD_PAGE}/">Amex\'s Blue Cash Everyday</a> has no annual fee. Its 3% is for what Amex counts as U.S. online retail and does not depend on Rakuten, so it also counts at '
+            f"online stores that pay nothing there (AwardWallet's list, read {CARD_READ:%B} {CARD_READ.day}, {CARD_READ.year}). Against a 2% card it is worth $1 more on $100, at most $60 a year. Rakuten's own card adds more on Rakuten orders; "
+            "we have not read its annual fee. We earn only if you get the first through our link.", skip]
+    md_rows = ["| " + " | ".join(rows[0]) + " |\n|---|---|---|\n" + "\n".join("| " + " | ".join(r) + " |" for r in rows[1:])]
+    n += put("rakuten-stack-with-credit-card-rewards", ("<h2>Steps that keep tracking intact</h2>", "## Steps that keep tracking intact"),
+             f"<h2>{ask}</h2><p>{first}</p>{table}" + "".join(f"<p>{x}</p>" for x in last), [f"## {ask}", first] + md_rows + last)
+    return n
+
+
 def _rk_end():
     """2026-12-11 (the owner: "Keep and fix today"): the quick line says the last day to join on the $50 offer, from Rakuten's terms
     as links.json's dated offer line gives it; nothing is said if the line has no date. Read: /go/rakuten views Dec 11-17."""
@@ -5730,7 +5807,7 @@ def _blob_id(data):
 
 
 # header and footer since 12-22, 6:35 PM: a new line in the footer reported all 247 pages as changed in a rehearsal, and tonight's two new pages would have stood among them
-_CODE = re.compile(rb'<script(?![^>]*application/ld\+json)[^>]*>.*?</script>|<style.*?</style>|<link rel="stylesheet"[^>]*>|<meta name="robots" content="max-image-preview:large">|<p class="fine firstorder">.*?</p>|<nav aria-label="Topics"[^>]*>.*?</nav>|<header class="site">.*?</header>|<footer class="site">.*?</footer>', re.S)   # the first-order tip stands on every page with a Rakuten button: not news either
+_CODE = re.compile(rb'<script(?![^>]*application/ld\+json)[^>]*>.*?</script>|<style.*?</style>|<link rel="stylesheet"[^>]*>|<meta name="robots" content="max-image-preview:large">|<p class="fine firstorder">.*?</p>|<div class="ratenow cardline">.*?</div>|<nav aria-label="Topics"[^>]*>.*?</nav>|<header class="site">.*?</header>|<footer class="site">.*?</footer>', re.S)   # the first-order tip stands on every page with a Rakuten button: not news either
 
 
 def published_texts(ids):
@@ -5776,7 +5853,7 @@ _DATES = re.compile(rb"\d{4}-\d{2}-\d{2}(?:T[\d:.]+Z?)?|\d{8}|(?:Jan|Feb|Mar|Apr
                     rb"|(?:Mon|Tues|Wednes|Thurs|Fri|Satur|Sun)day")
 
 
-_ASK = re.compile(rb'<section class="related">.*?</section>|<div class="wrap narrow"><div class="ask".*?</script>|<p class="fine firstorder">.*?</p>(?:<script>.*?</script>)?', re.S)
+_ASK = re.compile(rb'<section class="related">.*?</section>|<div class="wrap narrow"><div class="ask".*?</script>|<p class="fine firstorder">.*?</p>(?:<script>.*?</script>)?|<div class="ratenow cardline">.*?</div>', re.S)
 
 
 def retired_pages():
@@ -6548,6 +6625,7 @@ b.addEventListener('click',function(){{try{{localStorage.setItem('wtf_noga','1')
     print(f"first order at this store answered on {first_order_at_store()} store pages")
     print(f"rates by kind of item on {item_rates_on_store_pages()} store pages")
     print(f"card offer, public page and calculator set to the page's own card on {own_card_links()} pages")
+    print(f"what the card you pay with adds, on {card_line()} pages")
     print(f"offer for people who have Rakuten already on {member_offer()} pages about rates")   # last: the lines above look for their place beside the tip
     print(f"store look-up straight under the short answer on {lookup_first()} page")
     home_answers()
