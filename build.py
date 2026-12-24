@@ -2994,7 +2994,7 @@ def calc_december():
 <tr><td>lululemon</td><td>$75</td><td>Enroll first. US stores and lululemon.com, no outlets</td></tr>
 <tr><td>Uber Cash</td><td>$35</td><td>Add the card to your Uber account. US rides and orders</td></tr>
 <tr><td>Streaming</td><td>$25</td><td>Enroll first. Only the services Amex names</td></tr></tbody></table>
-<p>What can spoil it: you need the card number in time. Amex's page says approved applicants who are eligible can use an instant card number the same day; it does not promise one to everybody. Amex's benefit terms go by the day the store processes a charge, so one from December 31 can count for January: leave a few days. A prepaid hotel has until 11:59 PM Central time on December 31, also for a later stay. Would use none of the six by then? Waiting loses nothing here. Amounts and periods read on Amex's own Platinum page on December 23, 2026; the two last-day rules are Amex's own, {AMEX_TERMS_SEEN}. Memberships and the Oura ring are left out.</p></section>"""
+<p>What can spoil it: you need the card number in time. Amex's page says approved applicants who are eligible can use an instant card number the same day; it does not promise one to everybody. Whether a charge made on December 31 that posts in January still counts for 2026 is not confirmed, so leave a few days. Would use none of the six by then? Waiting loses nothing here. Amounts and periods read on Amex's own Platinum page on December 23, 2026; the hotel booking rule is reported by One Mile at a Time. Memberships and the Oura ring are left out.</p></section>"""
 
 
 # ---- Amex: the join line where the reader stands, and "December or January?" (owner 2026-12-23) ----
@@ -3016,26 +3016,43 @@ AMEX_DOC_LIST = "https://www.doctorofcredit.com/best-current-credit-card-sign-bo
 AMEX_BOX = {AMEX_GOLD: "American Express Gold Card", AMEX_NO_FEE: "Amex Blue Cash Everyday Card"}   # the box at the end of these two pages is about their own card, not the Platinum
 # The words beside the first button, page by page. {n}, {need} and {day} are what our own link showed for that card when a person last read it (research/amex-link-offers.csv).
 AMEX_WORDS = {
-    AMEX_LINK_PAGE: 'Read {day}: "as high as {n}" Membership Rewards points after {need}, on a card that costs $895 a year. {public} You see your own number before you accept the card, '
-                    'and Amex says your credit score is not affected until then.',
+    AMEX_LINK_PAGE: 'Read {day}: "as high as {n}" Membership Rewards points after {need}, on a card that costs $895 a year. {public} You see your own number before you accept the card; '
+                    'Amex\'s page said on December 8 that your credit score is not affected until then.',
     AMEX_GOLD: 'Gold Card, read {day}: "as high as {n}" Membership Rewards points after {need}, on a card that costs $325 a year{same}. The button opens on the Platinum Card, which costs $895 a year: '
                'press "View Cards with Referral Offers" there and choose the Gold Card. Amex shows your own number before you accept.',
     AMEX_NO_FEE: 'Blue Cash Everyday: 3% back on U.S. online retail, on up to $6,000 a year (read December 6, 2026), with no annual fee, and "as high as {n}" back after {need} (read {day}). '
                  'The button opens on the Platinum Card, which costs $895 a year: '
                  'press "View Cards with Referral Offers" there and choose Blue Cash Everyday.',
 }
-AMEX_TERMS_SEEN = "read in search excerpts on December 23, 2026"   # no program may open Amex's pages; once a person has read them: "read on <day>"
+AMEX_DAY_RULES = ("Days: Doctor of Credit's [year-end checklist](https://www.doctorofcredit.com/year-end-credit-card-checklist-for-2026-travel-credits-spend-reset-application-strategy-more/) and its "
+                  "[list of instant card numbers](https://www.doctorofcredit.com/list-of-credit-cards-that-issue-an-instant-card-number/), and "
+                  "[AwardWallet on instant card numbers](https://awardwallet.com/credit-cards/instant-approval-virtual-card-number/), all read December 23, 2026; "
+                  "[Uber's terms](https://www.uber.com/us/en/u/amex/), read November 20, 2026.")   # Amex's own pages are closed to programs: a rule only they can prove is not on the page
 
 
 def amex_long(day):
     return date.fromisoformat(day).strftime("%B %-d, %Y")
 
 
+def amex_link_rows():
+    """research/amex-link-offers.csv, one row per day on which a person read the list behind our own link. A bare number ("175000", "200") gets its commas and the unit of that
+    card's public offer, so a day and thirteen numbers are enough."""
+    unit = {r["card"]: "$" if re.match(r"(?:As high as )?\$", r["offer"]) else " miles" if " miles" in r["offer"] else " points" for r in csv.DictReader((ROOT / "research" / "amex-cards.csv").open())}
+
+    def cell(card, said):
+        said = re.sub(r"(?i)^as high as\s+", "", (said or "").strip())
+        if card == "read" or not re.fullmatch(r"\$?\d[\d,]*", said):
+            return said
+        n = f"{int(said.lstrip('$').replace(',', '')):,}"
+        return "$" + n if unit.get(card) == "$" else n + unit.get(card, "")
+    return [{k: cell(k, v) for k, v in r.items()} for r in csv.DictReader((ROOT / "research" / "amex-link-offers.csv").open())]
+
+
 def amex_link_offers():
-    """{card: (amount, spending, day)}: what our own Amex link showed for a card when a person last read it. One row of the file is one day of reading; a cell may hold the
-    amount alone ("90,000 miles"), then the spending stays the one read before."""
+    """{card: (amount, spending, day)}: what our own Amex link showed for a card when a person last read it. A cell may hold the amount alone, then the spending stays the one
+    read before."""
     out = {}
-    for r in csv.DictReader((ROOT / "research" / "amex-link-offers.csv").open()):
+    for r in amex_link_rows():
         for card, said in r.items():
             m = re.match(r"(\$?[\d,]+)(?: (?!after)[a-z]+)?(?: after (\$[\d,]+) in (\d+) months)?", said or "") if card != "read" else None
             if m:
@@ -3067,7 +3084,7 @@ def amex_words(slug):
                                    same=amex_public_words("gold", n, day) if slug == AMEX_GOLD else "")
 
 
-def amex_join(slug):
+def amex_join(slug, note=""):
     """The Amex join line for the first screen of a referral page and of /amex-platinum/: who earns, the words of that page, the button, and for whom the card is wrong."""
     slug = AMEX_LINK_PAGE if slug in AMEX_OFFER_PAGES else slug
     no_fee = f'With no annual fee: <a href="{BASE}{AMEX_NO_FEE}/">Blue Cash Everyday</a>.'
@@ -3078,18 +3095,18 @@ def amex_join(slug):
                           + f' <a rel="noopener" target="_blank" href="{AMEX_DOC_LIST}">Doctor of Credit&#x27;s list</a>, updated December 16, 2026, names $250 elsewhere for the same spending.'}[slug]
     return (f'<div class="amexjoin"><p class="minicta"><span><strong>Referral link: we earn points if you are approved.</strong> {esc(amex_words(slug))}</span> '
             f'<a class="btn small" rel="sponsored nofollow" data-go="amex" data-pos="top" href="{BASE}go/amex/">{esc(LINKS["amex"]["button"])}</a>{public_link("amex")}</p>'
-            f'<p class="fine amexnot"><strong>Not for you</strong> {wrong}</p></div>')
+            f'<p class="fine amexnot"><strong>Not for you</strong> {wrong}{note}</p></div>')
 
 
 # How much of 2026 is left on the Platinum for a card approved by a day in the last week of December: the amounts are CALC_DEC's, so this part and /fee-calculator/ cannot
-# disagree. Counted with care: only with a card number on the spot; from December 27 on neither Uber Cash (up to 48 hours to appear) nor the airline credit (the airline's own
-# processing day decides), and on December 31 only the prepaid hotel, for which Amex names the hour. A row leaves with its day, the whole part on January 1.
+# disagree. Counted with care: only with a card number on the spot; from December 27 on neither Uber Cash (up to 48 hours to appear) nor the airline credit (a fee may have
+# to post by December 31), and on December 31 only the prepaid hotel, whose half-year goes by the day of the booking. A row leaves with its day, the whole part on January 1.
 AMEX_DEC_HEAD = "Open it in December or wait until January?"
 AMEX_DEC = [("2026-12-26", "December 26", ("Hotel", "Airline", "Resy", "lululemon", "Uber", "Digital"),
              "Hotel $300: prepaid, through Amex Travel. Airline fees $200: pick the airline first; not tickets. Resy $100, lululemon $75 and streaming $25: enroll first. Uber Cash $35: can take 48 hours to appear"),
             ("2026-12-29", "December 29", ("Hotel", "Resy", "lululemon", "Digital"),
              "Hotel $300, Resy $100, lululemon $75, streaming $25, each as above. Airline fees and Uber Cash could come too late"),
-            ("2026-12-31", "December 31", ("Hotel",), "The hotel alone: a prepaid booking through Amex Travel by 11:59 PM Central time. The stay can be later")]
+            ("2026-12-31", "December 31", ("Hotel",), "The hotel alone, booked prepaid through Amex Travel that day. Doctor of Credit says to book before the 31st. The stay can be later")]
 
 
 def amex_december():
@@ -3104,14 +3121,12 @@ def amex_december():
         rows[0] = (rows[0][0], rows[0][1], rows[0][2].replace("Hotel $300, Resy $100, lululemon $75, streaming $25, each as above.", "Hotel $300: prepaid, through Amex Travel. Resy $100, lululemon $75 and streaming $25: enroll first."))
     table = "".join(f"| {who} | ${n} | {what} |\n" for who, n, what in rows)
     return (f"## {AMEX_DEC_HEAD}\n\n"
-            "Six of the Platinum Card's credits have a 2026 part that ends on December 31, and the store has to process each charge by then. You need the card number first: Amex gives it on the spot to some approved "
-            "applicants, not to everybody; the card itself comes by mail in 5 to 7 business days, likely too late for 2026. Resy, lululemon and streaming also need an enrollment.\n\n"
+            "Six of the Platinum Card's credits have a 2026 part that ends on December 31. A charge may have to post by then, so leave a few days. You need the card number first: Amex shows it right after "
+            "approval if it can verify who you are, and not everybody gets that. The card itself comes by mail, likely too late for 2026. Resy, lululemon and streaming also need an enrollment.\n\n"
             f"**If you would not buy these things anyway, December gains you nothing and waiting loses nothing.** The ${CALC['amex']['fee']} annual fee is the same in either month, and a card opened now has all of 2027's credits too.\n\n"
             f"| Approved by | At most | Which credits, and what each needs first |\n|---|---|---|\n{table}| Later | $0 | Nothing of 2026 |\n\n"
             "One rule changes as well: a prepaid Fine Hotels + Resorts booking needs one night for the hotel credit until December 31, and two from January 1.\n\n"
-            f"Amounts: Amex's own Platinum page, read December 23, 2026. Rules on days: Amex's own pages, {AMEX_TERMS_SEEN}: "
-            "[benefit terms](https://global.americanexpress.com/card-benefits/terms/platinum), [hotel credit](https://www.americanexpress.com/en-us/travel/benefits/lodging-credit/), "
-            "[instant card number](https://www.americanexpress.com/us/credit-cards/features-benefits/digital-wallets/instant-approval-credit-card/). "
+            f"Amounts: Amex's own Platinum page, read December 23, 2026. {AMEX_DAY_RULES} "
             f"Your own sum: [annual fee calculator]({BASE}fee-calculator/#decjan).\n")
 
 
@@ -3152,11 +3167,11 @@ def amex_december_line(where):
 def amex_cards():
     """{{amexcards}}: the cards behind an Amex referral link, the public offer (research/amex-cards.csv) beside what the link's own list showed (research/amex-link-offers.csv:
     one row per day on which a person read it). The newest row with four amounts or more is the list; rows after it are single cards read again. A new row with that day and
-    thirteen amounts is all there is to type: the sentences around the table follow it. The two sides are compared only when both carry the same day."""
-    rows = list(csv.DictReader((ROOT / "research" / "amex-link-offers.csv").open()))
+    thirteen numbers is all there is to type: the sentences around the table follow it. The two sides are compared only when both carry the same day."""
+    rows = amex_link_rows()
     amounts = lambda r: {k: v for k, v in r.items() if k != "read" and v}
     full = [r for r in rows if len(amounts(r)) >= 4][-1]
-    seen, whole, on = amounts(full), len(amounts(full)) > 4, amex_long(full["read"])
+    seen, whole, on = amounts(full), full["read"] > "2026-12-05", amex_long(full["read"])   # on December 5 only four of the 13 offers on the list were written down
     cards = list(csv.DictReader((ROOT / "research" / "amex-cards.csv").open()))
     own = {r["card"]: r for r in csv.DictReader((ROOT / "research" / "amex-public-offers.csv").open())}
     out = ["| Card | Annual fee | Public offer | Through a referral link |\n|---|---|---|---|"]
@@ -3171,10 +3186,10 @@ def amex_cards():
             (better if num(got) > num(r["offer"]) else worse if num(got) < num(r["offer"]) else same).append(r["card"])
         out.append(f'| {r["card"]} | {r["fee"]} | {r["offer"]} ({amex_long(r["read"])}) | ' + (f"As high as {got} ({on})" if got else "Not on the list" if whole else "Not written down") + " |")
     others = [r["card"] for r in cards if r["read_at"] != "American Express"]
-    intro = (f'Read on {on}: the referral page this site links to has a "View Cards with Referral Offers" link. The table sets the offers of the list it opened beside the public offers of the same cards, each with '
-             f"the day it was read:" if whole else
+    intro = (f'Read on {on}: the referral page this site links to has a "View Cards with Referral Offers" link, and the list it opened showed {len(seen)} of the cards below. The table sets each offer beside the public '
+             "one of the same card, each with the day it was read:" if whole else
              'Read on December 5, 2026: the referral page this site links to carried a "View Cards with Referral Offers" link, and the list it opened showed 13 personal cards. This site wrote down four of those '
-             "offers, and not which nine other cards stood there. The table sets the four beside the public offers of 13 personal cards, each with the day it was read:")
+             "offers. On December 6 and 8 the list showed only these four cards. The table sets them beside the public offers of 13 personal cards, each with the day it was read:")
     again = {k: (v, r["read"]) for r in rows if r["read"] > full["read"] for k, v in amounts(r).items()}
     kept, moved = [f"{k} on {amex_long(d)}" for k, (v, d) in again.items() if v == seen.get(k)], [f"{k}, as high as {v}, on {amex_long(d)}" for k, (v, d) in again.items() if v != seen.get(k)]
     note = (f"Read again on the referral side with the same amount: {'; '.join(kept)}. " if kept else "") + (f"Read again on the referral side with another amount: {'; '.join(moved)}. " if moved else "")
@@ -6050,7 +6065,7 @@ def build():
                         f'<a href="{BASE}amex-platinum-referral-link-december-2026/">Amex Platinum referral link against the public offer</a></p>')
         # the join block stands above the daily pages, its paragraph for people who are members already below them
         join, line, member = (mini_cta(["rakuten"]) if key == "rakuten" and RK_FIRST else mini_cta(["capitaloneshopping", "befrugal"]) if key == "more" and MORE_FIRST
-                              else amex_join(AMEX_LINK_PAGE) if key == "amex" and AMEX_FIRST else "").partition('<p class="fine member">')
+                              else amex_join(AMEX_LINK_PAGE, " This page is information, not financial advice.") if key == "amex" and AMEX_FIRST else "").partition('<p class="fine member">')
         if key == "amex":
             hubnote += amex_december_html(button=False)
         lead = sum(1 for p in items if any(re.fullmatch(s, p["slug"]) for s in MORE_HUB_FIRST)) if key == "more" and MORE_FIRST else 0

@@ -44,7 +44,7 @@ Amex may show a pop-up during the application saying you do not qualify for the 
 
 A referral link is not locked to one card. Amex says that from the page the link opens, a referred friend can look at other available American Express cards and choose a different one.
 
-Read on December 5, 2026: the referral page this site links to carried a "View Cards with Referral Offers" link, and the list it opened showed 13 personal cards. This site wrote down four of those offers, and not which nine other cards stood there. The table sets the four beside the public offers of 13 personal cards, each with the day it was read:
+Read on December 5, 2026: the referral page this site links to carried a "View Cards with Referral Offers" link, and the list it opened showed 13 personal cards. This site wrote down four of those offers. On December 6 and 8 the list showed only these four cards. The table sets them beside the public offers of 13 personal cards, each with the day it was read:
 
 | Card | Annual fee | Public offer | Through a referral link |
 |---|---|---|---|
