@@ -11,7 +11,7 @@ Both cards cost $895 a year and share the same lounge access, hotel status and $
 
 This page is information, not financial advice. Terms change, so check Amex's pages before deciding.
 
-**What is the Amex Platinum welcome offer right now?** For the personal Platinum Card, read {{amexpub:platinumday}} on Amex's own public Platinum Card page: {{amexpub:platinum}}; Amex shows your own number before you accept. The Business Platinum's welcome offer was not read here. See [the Amex Platinum referral link in December 2026](/amex-platinum-referral-link-december-2026/).
+**What is the Amex Platinum welcome offer right now?** For the personal Platinum Card, read {{amexpub:platinumday}} {{amexsrc:platinum|on Amex's own public Platinum Card page|at SOURCE}}: {{amexpub:platinum}}; Amex shows your own number before you accept. The Business Platinum's welcome offer was not read here. See [the Amex Platinum referral link in December 2026](/amex-platinum-referral-link-december-2026/).
 
 ## Side by side
 

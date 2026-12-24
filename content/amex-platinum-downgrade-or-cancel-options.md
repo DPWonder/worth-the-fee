@@ -40,7 +40,7 @@ Upgraded Points (October 2026) reports:
 - The choices are the Gold Card, $325, or the Classic Green Card, $150. The Green Card closed to new applicants on July 23, 2026, and is still available as a downgrade.
 - It is done by phone or chat, and no change is recorded on your credit report.
 
-**The welcome offer cost.** Amex generally gives a welcome offer once per card. A downgrade counts as having had the new card, and having had a Platinum Card can already block the Gold offer. See [the once-per-lifetime rule](/amex-once-per-lifetime-welcome-offer-rule/). What Amex's public page offers a first-time applicant, last read {{amexpub:day}}, is on [the Amex Platinum welcome offer right now](/amex-platinum-welcome-offer-today/).
+**The welcome offer cost.** Amex generally gives a welcome offer once per card. A downgrade counts as having had the new card, and having had a Platinum Card can already block the Gold offer. See [the once-per-lifetime rule](/amex-once-per-lifetime-welcome-offer-rule/). What Amex{{amexsrc:platinum|'s public page offers| publicly offers}} a first-time applicant, last read {{amexpub:day}}, is on [the Amex Platinum welcome offer right now](/amex-platinum-welcome-offer-today/).
 
 **Is Gold a fit?** See [Platinum versus Gold](/amex-platinum-vs-gold-which-fits/) and [whether the Gold fee pays back](/amex-gold-card-worth-the-fee/).
 
@@ -92,7 +92,7 @@ A full refund is reported if you close within 30 days after the closing date of 
 
 ## Sources
 
-- [American Express: Platinum Card page, welcome offer last read {{amexpub:day}}](https://www.americanexpress.com/us/credit-cards/card/platinum/)
+- [American Express: Platinum Card page, welcome offer last read {{amexpub:amexday}}](https://www.americanexpress.com/us/credit-cards/card/platinum/)
 - [Upgraded Points: Amex Platinum upgrade and downgrade process](https://upgradedpoints.com/credit-cards/reviews/american-express-platinum-card/upgrade-downgrade-process/)
 - [The Points Guy: downgrading the Amex Platinum to the Gold](https://thepointsguy.com/news/amex-platinum-downgrade-amex-gold)
 - [Doctor of Credit: annual fee refund rules by issuer](https://doctorofcredit.com/annual-fee-refund-rules-for-each-card-issuer)

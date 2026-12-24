@@ -62,11 +62,11 @@ Read on December 5, 2026: the referral page this site links to carried a "View C
 | Marriott Bonvoy Bevy | $250 | 85,000 points after $5,000 in 6 months (December 23, 2026) | Not written down |
 | Marriott Bonvoy Brilliant | $650 | 100,000 points after $6,000 in 6 months (December 23, 2026) | Not written down |
 
-Read again on the referral side with the same amount: Gold Card on December 8, 2026; Blue Cash Preferred Card on December 9, 2026; Blue Cash Everyday Card on December 9, 2026; Platinum Card on December 16, 2026. The public offers of the Platinum and the Gold Card are from Amex's own pages, the other 11 from AwardWallet's list of Amex offers.
+Read again on the referral side with the same amount: Gold Card on December 8, 2026; Blue Cash Preferred Card on December 9, 2026; Blue Cash Everyday Card on December 9, 2026; Platinum Card on December 16, 2026. The public offers were read on Amex's own pages (Platinum Card, Gold Card) and at AwardWallet (the other 11).
 
 The two sides were read on different days, so the table does not show which one is higher today. Look at both on one day: the list behind the link, and Amex's public page for the card you want. Each "as high as" is the top of a range, and Amex shows an applicant their own offer before they accept.
 
-Two notes on December's public offers: AwardWallet gives January 13, 2027 as the end of the three Hilton ones, and Doctor of Credit's list, updated December 16, 2026, also names a public link with $250 for Blue Cash Everyday after the same $2,000.
+AwardWallet gives January 13, 2027 as the end of the three Hilton offers it listed on December 23, 2026. Doctor of Credit's list, updated December 16, 2026, also named a public link with $250 for Blue Cash Everyday after the same $2,000.
 
 The card on the link may not fit you. Amex cards differ a lot:
 

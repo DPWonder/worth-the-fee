@@ -12,15 +12,15 @@ This page is information, not financial advice. Thinking of applying? What a ref
 
 ## What is the Amex Platinum welcome offer right now?
 
-Read {{amexpub:platinumday}} on Amex's own public Platinum Card page: {{amexpub:platinum}}. On December 6, 2026 the pre-qualify check on that page said "You may be eligible to earn up to 150,000 points", and listed the possible Platinum offers as 100,000, 125,000 or 150,000 points. Amex shows each applicant their own number before they accept, so the figure you are offered can be lower than either top figure.
+Read {{amexpub:platinumday}} {{amexsrc:platinum|on Amex's own public Platinum Card page|at SOURCE}}: {{amexpub:platinum}}. On December 6, 2026 the pre-qualify check on {{amexsrc:platinum|that page|Amex's Platinum page}} said "You may be eligible to earn up to 150,000 points", and listed the possible Platinum offers as 100,000, 125,000 or 150,000 points. Amex shows each applicant their own number before they accept, so the figure you are offered can be lower than either top figure.
 
 | Where it was read | What it said | Read |
 |---|---|---|
-| Amex Platinum Card page, headline | {{amexpub:platinum}} | {{amexpub:platinumday}} |
+| {{amexsrc:platinum|Amex Platinum Card page, headline|Public offer, at SOURCE}} | {{amexpub:platinum}} | {{amexpub:platinumday}} |
 | Amex Platinum Card page, pre-qualify check | Up to 150,000 points; offers of 100,000, 125,000 or 150,000 | December 6, 2026 |
 | Amex referral page | As high as 175,000 points after $12,000 in 6 months | December 5, 2026 |
 
-If you have had the Platinum Card before, you may get no welcome offer at all: see [the once-per-lifetime rule](/amex-once-per-lifetime-welcome-offer-rule/). Whether the referral route or the public page shows more is compared on [Amex Platinum referral link vs public offer](/amex-platinum-referral-vs-public-offer/). Re-read nightly: [the Amex Platinum welcome offer right now](/amex-platinum-welcome-offer-today/).
+If you have had the Platinum Card before, you may get no welcome offer at all: see [the once-per-lifetime rule](/amex-once-per-lifetime-welcome-offer-rule/). Whether the referral route or the public page shows more is compared on [Amex Platinum referral link vs public offer](/amex-platinum-referral-vs-public-offer/). Last read {{amexpub:platinumday}}: [the Amex Platinum welcome offer right now](/amex-platinum-welcome-offer-today/).
 
 ## Every credit, as of November 2026
 

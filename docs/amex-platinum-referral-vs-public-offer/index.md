@@ -60,7 +60,7 @@ A person who shares a referral link can earn a bonus from Amex if you are approv
 
 ## Is there an Amex Platinum referral link with a higher welcome offer?
 
-There is a referral link, but not one that is reliably higher. Read December 5, 2026, Amex's referral page worded the Platinum offer "as high as 175,000" Membership Rewards points after $12,000 in 6 months. Amex shows each applicant their own number, by either route, before they accept. What the link showed is on [Amex Platinum referral link, December 2026](/amex-platinum-referral-link-december-2026/).
+There is a referral link, but not one that is reliably higher. Read December 5, 2026, Amex's referral page worded the Platinum offer "as high as 175,000" Membership Rewards points after $12,000 in 6 months, on a card with an $895 annual fee. Amex shows each applicant their own number, by either route, before they accept. What the link showed is on [Amex Platinum referral link, December 2026](/amex-platinum-referral-link-december-2026/).
 
 ## What is the Amex Platinum welcome offer right now?
 

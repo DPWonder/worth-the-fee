@@ -35,7 +35,7 @@ These benefits are not about golf, but a golf trip can use them.
 
 ### The hotel credit
 
-The card gives up to $300 back each half-year, up to $600 per calendar year, on prepaid stays booked through Amex Travel at Fine Hotels + Resorts or The Hotel Collection properties, or on prepaid Airbnb Luxe bookings. The Hotel Collection and Airbnb Luxe need a two-night minimum, and from January 1, 2027, Fine Hotels + Resorts does too.
+The card gives up to $300 back each half-year, up to $600 per calendar year, on prepaid stays booked through Amex Travel at Fine Hotels + Resorts or The Hotel Collection properties, or on prepaid Airbnb Luxe bookings. The Hotel Collection and Airbnb Luxe need a two-night minimum, and {{until:2026-12-31|from|since}} January 1, 2027, Fine Hotels + Resorts does too.
 
 Fine Hotels + Resorts stays also include a property credit of at least $100 per stay, daily breakfast for two and a guaranteed 4 p.m. late checkout. What the property credit can be spent on varies by hotel, so ask the resort whether golf counts before you book. CNBC Select says the credit "can generally be used on hotel property golf courses to cover green fees."
 

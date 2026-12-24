@@ -7,11 +7,11 @@ cta: amex
 checked: 2026-11-20
 ---
 
-Ordinary purchases of goods and services count toward the Amex Platinum spending requirement: {{amexpub:platinumneed}}, as read on Amex's public page on {{amexpub:platinumday}}. The $895 annual fee, interest, gift cards, prepaid cards, person-to-person payments and other cash equivalents do not count, and refunds are taken back off your total.
+Ordinary purchases of goods and services count toward the Amex Platinum spending requirement: {{amexpub:platinumneed}}, as read {{amexsrc:platinum|on Amex's public page|at SOURCE}} on {{amexpub:platinumday}}. The $895 annual fee, interest, gift cards, prepaid cards, person-to-person payments and other cash equivalents do not count, and refunds are taken back off your total.
 
 This page is information, not financial advice.
 
-Read December 5, 2026: Amex's referral page worded the Platinum offer "as high as 175,000" Membership Rewards points after $12,000 in 6 months. Whether a referral link shows you more than the public page is on [referral offer against public offer](/amex-platinum-referral-vs-public-offer/).
+Read December 5, 2026: Amex's referral page worded the Platinum offer "as high as 175,000" Membership Rewards points after $12,000 in 6 months, on a card with an $895 annual fee. Whether a referral link shows you more than the public page is on [referral offer against public offer](/amex-platinum-referral-vs-public-offer/).
 
 ## The requirement in numbers
 
@@ -93,7 +93,7 @@ Yes. The Points Guy reports that purchases on additional cards count toward the 
 
 ## Sources
 
-- [American Express: Platinum Card page, welcome offer last read {{amexpub:day}}](https://www.americanexpress.com/us/credit-cards/card/platinum/)
+- [American Express: Platinum Card page, welcome offer last read {{amexpub:amexday}}](https://www.americanexpress.com/us/credit-cards/card/platinum/)
 - [My Points Life: Amex welcome offer eligible purchases](https://www.mypointslife.com/amex-welcome-offer-eligible-purchases/)
 - [The Points Guy: Amex Platinum current offer](https://thepointsguy.com/credit-cards/amex-platinum-current-offer/)
 - [The Points Guy: how refunds affect a welcome bonus](https://thepointsguy.com/credit-cards/refunds-hurting-sign-up-bonus)

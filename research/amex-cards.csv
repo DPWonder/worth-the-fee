@@ -1,14 +1,14 @@
-card,fee,offer,read,read_at
-Platinum Card,$895,{{amexpub:platinumshort}},,American Express
-Gold Card,$325,{{amexpub:goldshort}},,American Express
-Blue Cash Preferred Card,"$0 the first year, then $95","As high as $300 after $3,000 in 6 months",2026-12-23,AwardWallet
-Blue Cash Everyday Card,None,"As high as $200 after $2,000 in 6 months",2026-12-23,AwardWallet
-Delta SkyMiles Blue,None,"10,000 miles after $1,000 in 6 months",2026-12-23,AwardWallet
-Delta SkyMiles Gold,"$0 the first year, then $150","As high as 80,000 miles after $2,000 in 6 months",2026-12-23,AwardWallet
-Delta SkyMiles Platinum,$350,"As high as 90,000 miles after $3,000 in 6 months",2026-12-23,AwardWallet
-Delta SkyMiles Reserve,$650,"As high as 125,000 miles after $5,000 in 6 months",2026-12-23,AwardWallet
-Hilton Honors Card,None,"70,000 points and one hotel night after $2,000 in 6 months",2026-12-23,AwardWallet
-Hilton Honors Surpass,$150,"130,000 points and one hotel night after $3,000 in 6 months",2026-12-23,AwardWallet
-Hilton Honors Aspire,$550,"200,000 points after $6,000 in 6 months",2026-12-23,AwardWallet
-Marriott Bonvoy Bevy,$250,"85,000 points after $5,000 in 6 months",2026-12-23,AwardWallet
-Marriott Bonvoy Brilliant,$650,"100,000 points after $6,000 in 6 months",2026-12-23,AwardWallet
+card,fee,offer,read,read_at,link
+Platinum Card,$895,{{amexpub:platinumshort}},,American Express,
+Gold Card,$325,{{amexpub:goldshort}},,American Express,
+Blue Cash Preferred Card,"$0 the first year, then $95","As high as $300 after $3,000 in 6 months",2026-12-23,AwardWallet,https://awardwallet.com/credit-cards/amex-credit-card-offer-history/
+Blue Cash Everyday Card,None,"As high as $200 after $2,000 in 6 months",2026-12-23,AwardWallet,https://awardwallet.com/credit-cards/amex-credit-card-offer-history/
+Delta SkyMiles Blue,None,"10,000 miles after $1,000 in 6 months",2026-12-23,AwardWallet,https://awardwallet.com/credit-cards/amex-credit-card-offer-history/
+Delta SkyMiles Gold,"$0 the first year, then $150","As high as 80,000 miles after $2,000 in 6 months",2026-12-23,AwardWallet,https://awardwallet.com/credit-cards/amex-credit-card-offer-history/
+Delta SkyMiles Platinum,$350,"As high as 90,000 miles after $3,000 in 6 months",2026-12-23,AwardWallet,https://awardwallet.com/credit-cards/amex-credit-card-offer-history/
+Delta SkyMiles Reserve,$650,"As high as 125,000 miles after $5,000 in 6 months",2026-12-23,AwardWallet,https://awardwallet.com/credit-cards/amex-credit-card-offer-history/
+Hilton Honors Card,None,"70,000 points and one hotel night after $2,000 in 6 months",2026-12-23,AwardWallet,https://awardwallet.com/credit-cards/amex-credit-card-offer-history/
+Hilton Honors Surpass,$150,"130,000 points and one hotel night after $3,000 in 6 months",2026-12-23,AwardWallet,https://awardwallet.com/credit-cards/amex-credit-card-offer-history/
+Hilton Honors Aspire,$550,"200,000 points after $6,000 in 6 months",2026-12-23,AwardWallet,https://awardwallet.com/credit-cards/amex-credit-card-offer-history/
+Marriott Bonvoy Bevy,$250,"85,000 points after $5,000 in 6 months",2026-12-23,AwardWallet,https://awardwallet.com/credit-cards/amex-credit-card-offer-history/
+Marriott Bonvoy Brilliant,$650,"100,000 points after $6,000 in 6 months",2026-12-23,AwardWallet,https://awardwallet.com/credit-cards/amex-credit-card-offer-history/

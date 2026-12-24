@@ -34,7 +34,7 @@ These are the credits that fit a person who takes a few trips a year:
 
 | Credit | Amount per year | Catch |
 |---|---|---|
-| Hotel credit | Up to $600 ($300 each half-year) | Prepaid stays at Fine Hotels + Resorts or The Hotel Collection, booked through Amex Travel; two-night minimum for The Hotel Collection now and for both programs from January 1, 2027 |
+| Hotel credit | Up to $600 ($300 each half-year) | Prepaid stays at Fine Hotels + Resorts or The Hotel Collection, booked through Amex Travel; {{until:2026-12-31|two-night minimum for The Hotel Collection now and for both programs from January 1, 2027|two-night minimum, since January 1, 2027 for both programs}} |
 | Airline fee credit | Up to $200 | One airline you pick; fees like checked bags, not tickets |
 | Uber Cash | Up to $200 | $15 a month, plus $20 extra in December |
 | Digital entertainment | Up to $300 | $25 a month, enrollment required |

@@ -8,7 +8,7 @@ An Amex Platinum referral link read on December 16, 2026 led to an offer worded 
 
 ## Open it in December or wait until January?
 
-Six of the Platinum Card's credits have a 2026 part that ends on December 31. A charge may have to post by then, so leave a few days. You need the card number first: Amex shows it right after approval if it can verify who you are, and not everybody gets that. The card itself comes by mail, likely too late for 2026. Resy, lululemon and streaming also need an enrollment.
+Six of the Platinum Card's credits are counted here; memberships and the Oura ring are left out. Each has a 2026 part that ends on December 31. A charge may have to post by then, so leave a few days. You need the card number first: Amex shows it right after approval if it can verify who you are, and not everybody gets that. The card itself comes by mail, likely too late for 2026. Resy, lululemon and streaming also need an enrollment.
 
 **If you would not buy these things anyway, December gains you nothing and waiting loses nothing.** The $895 annual fee is the same in either month, and a card opened now has all of 2027's credits too.
 
@@ -71,10 +71,10 @@ More on the link itself: [how Amex referral offers work](/amex-referral-offer-ho
 ## Quick answers
 
 **Is the Amex Platinum referral offer higher than the public offer?**
-Not reliably. When last read (referral page December 16, public page December 23, 2026), both were worded as high as 175,000 points after $12,000 in six months, and Amex sets each applicant's number.
+Not reliably. When last read (referral page December 16, public page December 23, 2026), both were worded as high as 175,000 points after $12,000 in six months, on a card with an $895 annual fee, and Amex sets each applicant's number.
 
 **Does everyone get 175,000 points through an Amex Platinum referral link?**
-No. It is the top figure. Amex shows your own offer before you accept, and many applicants are shown less.
+No. It is the top figure, after $12,000 of purchases in 6 months, on a card with an $895 annual fee. Amex shows your own offer before you accept, and many applicants are shown less.
 
 **Does using a referral link change the approval rules?**
 No source read says it does. The once-per-lifetime wording, the credit check on acceptance and the $895 fee are the same by either route.

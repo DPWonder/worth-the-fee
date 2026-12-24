@@ -918,16 +918,56 @@ def until_tokens(text, where=""):
     return text
 
 
+def amex_public_rows():
+    """Every reading of the public Platinum and Gold offers (research/amex-public-offers.csv), the newest last. No program reads them (2026-12-23): a new line is typed after somebody has
+    read the offer, about once a month or when the news names a change. Read on Amex's own page: source and link stay empty. Read elsewhere: the site's name as it stands in a sentence
+    (Doctor of Credit) and the address of the page. 2027-01-15,platinum,"175,000","12,000",6,895,Doctor of Credit,https://..."""
+    rows = list(csv.DictReader((ROOT / "research" / "amex-public-offers.csv").open()))
+    for r in rows:
+        r["source"], r["link"] = ((r.get(k) or "").strip() for k in ("source", "link"))
+        if bool(r["source"]) != bool(r["link"]):
+            raise SystemExit(f'research/amex-public-offers.csv, {r["date"]} {r["card"]}: an offer read elsewhere needs both, the name (source) and the address (link)')
+        r["points"], r["spend"] = (f'{int(r[k].replace(",", "")):,}' for k in ("points", "spend"))
+    return rows
+
+
+def amex_sources(text, read):
+    """[(name, day, address)]: a line under a page's sources for each address it does not link yet."""
+    for name, day, link in {x[2]: x for x in read if x[2]}.values():
+        if "## Sources\n\n" in text and link not in text:
+            text = text.replace("## Sources\n\n", f"## Sources\n\n- [{name}: Amex welcome offers, read {amex_long(day)}]({link})\n", 1)
+    return text
+
+
+def amex_new_rows(lines):
+    """The table of readings goes on by itself: the newest one, and each one whose place or offer is not the one before it, newest first."""
+    what = lambda r: (r["source"], r["points"], r["spend"], r["months"])
+    keep = [r for i, r in enumerate(lines) if i == len(lines) - 1 or i == 0 or what(r) != what(lines[i - 1])]
+    day = lambda d: f"{date.fromisoformat(d):%B} {int(d[8:])}" + ("" if d < "2027" else f", {d[:4]}")
+    asks = lambda r: "" if (r["spend"], r["months"]) == ("12,000", "6") else f' after ${r["spend"]} in {r["months"]} months'
+    return "".join(f'| {day(r["date"])} | {r["source"] or "Public page, signed out"} | {r["points"]} points{asks(r)} |\n' for r in reversed(keep))
+
+
 def amex_tokens(text, where=""):
-    """{{amexpub:day}} {{amexpub:platinum}} {{amexpub:gold}}: the welcome offer on Amex's own public card pages in the newest reading of
-    amex_public.py, with the day of that reading (owner review 2026-12-22). The day is the older one when the two cards were last read on different days."""
-    text = text.replace("{{amexcards}}", amex_cards()) if "{{amexcards}}" in text else text
-    if "{{amexpub:" not in text:
+    """{{amexpub:day}} {{amexpub:platinum}} {{amexpub:gold}}: the public welcome offer in the newest line of research/amex-public-offers.csv, with the day of that reading (owner
+    review 2026-12-22). The day is the older one when the two cards were last read on different days. {{amexsrc:platinum|words|other words}}: the first words while the newest line
+    was read on Amex's own page, else the second, in which SOURCE becomes the name in that line; its link joins the page's sources. {{amexwhile:platinum:175,000:12,000|words|other
+    words}}: the first words as long as the newest public offer is this one, so a typed comparison never outlives the offer it compared. {{amexpub:amexday}}: the last day
+    Amex's own page was read; {{amexpub:newrows}}: the readings since December 23, 2026 as table rows."""
+    if "{{amexcards}}" in text:
+        text = amex_sources(text.replace("{{amexcards}}", amex_cards()), [(r["read_at"], r["read"], r["link"]) for r in csv.DictReader((ROOT / "research" / "amex-cards.csv").open())]
+                            + [(r["source"], r["date"], r["link"]) for r in {r["card"]: r for r in amex_public_rows()}.values()])
+    if not re.search(r"\{\{amex(pub|src|while):", text):
         return text
-    import csv as _csv
-    new = {}
-    for r in _csv.DictReader((ROOT / "research" / "amex-public-offers.csv").open()):
-        new[r["card"]] = r
+    lines = amex_public_rows()
+    new = {r["card"]: r for r in lines}
+    text = amex_sources(text, [(r["source"], r["date"], r["link"]) for c, r in new.items() if re.search(r"\{\{amex(pub|src|while):(" + c + r"|day\})", text)])
+    text = re.sub(r"\{\{amexsrc:(platinum|gold)\|([^|{}]*)\|([^|{}]*)\}\}", lambda m: m.group(3).replace("SOURCE", new[m.group(1)]["source"]) if new[m.group(1)]["source"] else m.group(2), text)
+    some = r"((?:[^|{}]|\{\{amexpub:[a-z]+\}\})*)"
+    text = re.sub(r"\{\{amexwhile:(platinum|gold):([\d,]+):([\d,]+)\|" + some + r"\|" + some + r"\}\}",
+                  lambda m: m.group(4 if (new[m.group(1)]["points"], new[m.group(1)]["spend"]) == (m.group(2), m.group(3)) else 5), text)
+    if "{{amexsrc:" in text or "{{amexwhile:" in text:
+        raise SystemExit(f"an amexsrc or amexwhile token is not written as amex_tokens reads it ({where})")
     say = {c: (f'as high as {r["points"]} Membership Rewards points after ${r["spend"]} in purchases in the first {r["months"]} months, '
                f'with a{"n" if r["fee"].startswith("8") else ""} ${r["fee"]} annual fee') for c, r in new.items()}
     for c, r in new.items():   # owner chat 2026-12-22: {{amexpub:platinumshort}} for a table cell, {{amexpub:platinumneed}} for the spending alone
@@ -935,6 +975,10 @@ def amex_tokens(text, where=""):
         say[c + "need"] = f'${r["spend"]} in the first {r["months"]} months'
         say[c + "day"] = date.fromisoformat(r["date"]).strftime("%B %-d, %Y")   # a card's own day (second reader 2026-12-23): "day" is the older of the two
     say["day"] = date.fromisoformat(min(r["date"] for r in new.values())).strftime("%B %-d, %Y")
+    say["platinumtop"] = new["platinum"]["points"]
+    say["month"] = date.fromisoformat(new["platinum"]["date"]).strftime("%B %Y")
+    say["amexday"] = amex_long(max(r["date"] for r in lines if not r["source"]))
+    say["newrows"] = amex_new_rows([r for r in lines if r["card"] == "platinum" and r["date"] > "2026-12-22"])
 
     def one(m):
         if m.group(1) not in say:
@@ -3011,13 +3055,14 @@ AMEX_CARD = {AMEX_LINK_PAGE: "Platinum Card", AMEX_GOLD: "Gold Card", AMEX_NO_FE
 # Four pages that people open to learn the Platinum's offer have the same join line in the same place: on the first of them the button stood 1,641 points down, under a short
 # answer of a whole screen. Undo for these four alone: empty the tuple.
 AMEX_OFFER_PAGES = ("amex-platinum-welcome-offer-today", "amex-platinum-referral-vs-public-offer", "highest-amex-platinum-welcome-offer-how-to-check",
-                    "amex-platinum-welcome-offer-spending-requirement")
+                    "amex-platinum-welcome-offer-spending-requirement", "amex-referral-offer-how-it-works", "amex-platinum-approval-requirements",
+                    "amex-once-per-lifetime-welcome-offer-rule")   # the last three: job 8, 2026-12-23, questions somebody asks before applying
 AMEX_DOC_LIST = "https://www.doctorofcredit.com/best-current-credit-card-sign-bonuses/"   # read December 23, 2026
 AMEX_BOX = {AMEX_GOLD: "American Express Gold Card", AMEX_NO_FEE: "Amex Blue Cash Everyday Card"}   # the box at the end of these two pages is about their own card, not the Platinum
 # The words beside the first button, page by page. {n}, {need} and {day} are what our own link showed for that card when a person last read it (research/amex-link-offers.csv).
 AMEX_WORDS = {
     AMEX_LINK_PAGE: 'Read {day}: "as high as {n}" Membership Rewards points after {need}, on a card that costs $895 a year. {public} You see your own number before you accept the card; '
-                    'Amex\'s page said on December 8 that your credit score is not affected until then.',
+                    'Amex\'s page said on {score} that your credit score is not affected until then.',
     AMEX_GOLD: 'Gold Card, read {day}: "as high as {n}" Membership Rewards points after {need}, on a card that costs $325 a year{same}. The button opens on the Platinum Card, which costs $895 a year: '
                'press "View Cards with Referral Offers" there and choose the Gold Card. Amex shows your own number before you accept.',
     AMEX_NO_FEE: 'Blue Cash Everyday: 3% back on U.S. online retail, on up to $6,000 a year (read December 6, 2026), with no annual fee, and "as high as {n}" back after {need} (read {day}). '
@@ -3032,6 +3077,12 @@ AMEX_DAY_RULES = ("Days: Doctor of Credit's [year-end checklist](https://www.doc
 
 def amex_long(day):
     return date.fromisoformat(day).strftime("%B %-d, %Y")
+
+
+def amex_day(day):
+    """A day beside a button: its year only once that year is over."""
+    d = date.fromisoformat(day)
+    return f"{d:%B} {d.day}" + ("" if d.year == date.today().year else f", {d.year}")
 
 
 def amex_link_rows():
@@ -3060,17 +3111,30 @@ def amex_link_offers():
     return out
 
 
+def amex_dated():
+    """The box and the line beside the Amex button on every other page: "On <day> this referral page said ...", amount, spending and day out of the newest row for the Platinum Card, because
+    no program reads that page any more (2026-12-23). links.json is not written, its url is not touched: only the text held in memory changes."""
+    n, need, day = amex_link_offers()["Platinum Card"]
+    for k, who in (("offer", "The referral page"), ("top", "This referral page")):
+        was = f'{who} says "as high as 175,000" Membership Rewards points after $12,000 of purchases in 6 months,'
+        LINKS["amex"][k] = LINKS["amex"][k].replace(was, f'On {amex_long(day)} {who[0].lower()}{who[1:]} said "as high as {n}" Membership Rewards points after {need},', 1)
+
+
+amex_dated()
+
+
 def amex_public_words(card, n, day):
     """Beside the link's amount: what Amex's own public page said, with its own day, never as if both had been read on one day unless they were."""
-    rows = [r for r in csv.DictReader((ROOT / "research" / "amex-public-offers.csv").open()) if r["card"] == card]
+    rows = [r for r in amex_public_rows() if r["card"] == card]
     if card == "gold":   # on December 8 a person read both pages a minute apart (the page itself says so)
-        both = {"2026-12-08": "100,000", **{r["date"]: r["points"] for r in rows}}
+        both = {"2026-12-08": "100,000", **{r["date"]: r["points"] for r in rows if not r["source"]}}
         return ", the same as on Amex's public page that day" if both.get(day) == n else ""
     new, num = rows[-1], lambda x: int(x.replace(",", ""))
-    on = f'{date.fromisoformat(new["date"]):%B} {date.fromisoformat(new["date"]).day}'
+    on = amex_day(new["date"])
+    who = new["source"] or "Amex's public page"
     if num(new["points"]) == num(n):
-        return f"Amex's public page named the same top figure on {on}; neither way is reliably higher."
-    return (f"Amex's public page named a {'higher' if num(new['points']) > num(n) else 'lower'} top figure on {on}: as high as {new['points']} points after ${new['spend']} of purchases in {new['months']} months, "
+        return f"{who} named the same top figure on {on}; neither way is reliably higher."
+    return (f"{who} named a {'higher' if num(new['points']) > num(n) else 'lower'} top figure on {on}: as high as {new['points']} points after ${new['spend']} of purchases in {new['months']} months, "
             f"with the ${new['fee']} annual fee.")
 
 
@@ -3080,12 +3144,13 @@ def amex_words(slug):
     n, need, day = amex_link_offers()[AMEX_CARD[slug]]
     if not need:
         raise SystemExit(f"research/amex-link-offers.csv names no spending for the {AMEX_CARD[slug]}")   # never the points without what they ask for
-    return AMEX_WORDS[slug].format(n=n, need=need, day=amex_long(day), public=amex_public_words("platinum", n, day) if slug == AMEX_LINK_PAGE else "",
+    return AMEX_WORDS[slug].format(n=n, need=need, day=amex_long(day), score=amex_day("2026-12-08"), public=amex_public_words("platinum", n, day) if slug == AMEX_LINK_PAGE else "",
                                    same=amex_public_words("gold", n, day) if slug == AMEX_GOLD else "")
 
 
 def amex_join(slug, note=""):
     """The Amex join line for the first screen of a referral page and of /amex-platinum/: who earns, the words of that page, the button, and for whom the card is wrong."""
+    had = "if you have or had the Platinum Card: you may get no welcome offer. Or " if slug == "amex-once-per-lifetime-welcome-offer-rule" else ""
     slug = AMEX_LINK_PAGE if slug in AMEX_OFFER_PAGES else slug
     no_fee = f'With no annual fee: <a href="{BASE}{AMEX_NO_FEE}/">Blue Cash Everyday</a>.'
     wrong = {AMEX_LINK_PAGE: f'if you would not use about $900 of its credits a year anyway: <a href="{BASE}{AMEX_FEW_FLIGHTS}/">the count for a few flights a year</a>. {no_fee}',
@@ -3095,7 +3160,7 @@ def amex_join(slug, note=""):
                           + f' <a rel="noopener" target="_blank" href="{AMEX_DOC_LIST}">Doctor of Credit&#x27;s list</a>, updated December 16, 2026, names $250 elsewhere for the same spending.'}[slug]
     return (f'<div class="amexjoin"><p class="minicta"><span><strong>Referral link: we earn points if you are approved.</strong> {esc(amex_words(slug))}</span> '
             f'<a class="btn small" rel="sponsored nofollow" data-go="amex" data-pos="top" href="{BASE}go/amex/">{esc(LINKS["amex"]["button"])}</a>{public_link("amex")}</p>'
-            f'<p class="fine amexnot"><strong>Not for you</strong> {wrong}{note}</p></div>')
+            f'<p class="fine amexnot"><strong>Not for you</strong> {had}{wrong}{note}</p></div>')
 
 
 # How much of 2026 is left on the Platinum for a card approved by a day in the last week of December: the amounts are CALC_DEC's, so this part and /fee-calculator/ cannot
@@ -3121,7 +3186,7 @@ def amex_december():
         rows[0] = (rows[0][0], rows[0][1], rows[0][2].replace("Hotel $300, Resy $100, lululemon $75, streaming $25, each as above.", "Hotel $300: prepaid, through Amex Travel. Resy $100, lululemon $75 and streaming $25: enroll first."))
     table = "".join(f"| {who} | ${n} | {what} |\n" for who, n, what in rows)
     return (f"## {AMEX_DEC_HEAD}\n\n"
-            "Six of the Platinum Card's credits have a 2026 part that ends on December 31. A charge may have to post by then, so leave a few days. You need the card number first: Amex shows it right after "
+            "Six of the Platinum Card's credits are counted here; memberships and the Oura ring are left out. Each has a 2026 part that ends on December 31. A charge may have to post by then, so leave a few days. You need the card number first: Amex shows it right after "
             "approval if it can verify who you are, and not everybody gets that. The card itself comes by mail, likely too late for 2026. Resy, lululemon and streaming also need an enrollment.\n\n"
             f"**If you would not buy these things anyway, December gains you nothing and waiting loses nothing.** The ${CALC['amex']['fee']} annual fee is the same in either month, and a card opened now has all of 2027's credits too.\n\n"
             f"| Approved by | At most | Which credits, and what each needs first |\n|---|---|---|\n{table}| Later | $0 | Nothing of 2026 |\n\n"
@@ -3130,9 +3195,56 @@ def amex_december():
             f"Your own sum: [annual fee calculator]({BASE}fee-calculator/#decjan).\n")
 
 
+# From January 1 on the same place answers "now, or wait?": which of the year's credits ends next, counted from the day of the build, so it stays right all year. The amounts are the
+# calculator's (CALC), cut into the periods Amex's own page named on December 23, 2026.
+AMEX_NEXT_HEAD = "Open it now, or wait?"
+AMEX_RUN = [("month", "Uber Cash", 15, "add the card to your Uber account"), ("month", "Digital entertainment (streaming)", 25, "enroll first"),
+            ("quarter", "Resy restaurants", 100, "enroll first"), ("quarter", "lululemon", 75, "enroll first"),
+            ("half", "Hotel credit (prepaid Fine Hotels + Resorts, The Hotel Collection or Airbnb Luxe via Amex Travel)", 300, "a prepaid stay of two nights or more through Amex Travel"),
+            ("year", "Airline incidental fees", 200, "pick the airline first; bags and seats, not tickets")]
+AMEX_RUN_SAY = {"Digital entertainment (streaming)": "Streaming", "Resy restaurants": "Resy", "Airline incidental fees": "Airline fees"}   # as the table calls them
+
+
+def amex_next():
+    """"Open it now, or wait?" as Markdown; "" until December 31, 2026, when amex_december() stands there."""
+    today = date.today()
+    if not AMEX_FIRST or today.isoformat() <= CALC_DEC_LAST:
+        return ""
+    whole = {c[0]: c[1] for c in CALC["amex"]["credits"]}
+    times = {"month": 12, "quarter": 4, "half": 2, "year": 1}
+    assert all(whole[k] == n * times[p] + (20 if k == "Uber Cash" else 0) for p, k, n, _ in AMEX_RUN), "AMEX_RUN and the calculator name different amounts"
+
+    def ends(period, day):
+        last = {"month": day.month, "quarter": (day.month + 2) // 3 * 3, "half": 6 if day.month < 7 else 12, "year": 12}[period]
+        return (date(day.year, last, 28) + timedelta(days=4)).replace(day=1) - timedelta(days=1)
+    rows = {}
+    for period, name, n, needs in AMEX_RUN:
+        end = ends(period, today)
+        if (end - today).days < 5:   # a card opened now would hardly be used by then: the next period
+            end = ends(period, end + timedelta(days=1))
+        n += 20 if name == "Uber Cash" and end.month == 12 else 0
+        rows.setdefault(end, []).append((n, f"{AMEX_RUN_SAY.get(name, name.split(' credit (')[0])} ${n}: {needs}"))
+    table = "".join(f'| {end:%B} {end.day}{"" if end.year == today.year else f", {end.year}"} | ${sum(n for n, _ in r)} | {". ".join(w for _, w in r)} |\n' for end, r in sorted(rows.items()))
+    return (f"## {AMEX_NEXT_HEAD}\n\n"
+            f"**If you would not buy these things anyway, opening it now gains you nothing and waiting loses nothing.** The ${CALC['amex']['fee']} annual fee is the same in any month.\n\n"
+            "Six of the Platinum Card's credits are counted here; memberships and the Oura ring are left out. Each runs by month, quarter, half-year or calendar year, and what a period leaves "
+            "unused is gone. So each row is what waiting past that day costs somebody who would have used it. You need the card number first: Amex shows it right after approval if it can verify who you are, and not everybody gets that; the card itself comes by mail.\n\n"
+            f"| Ends on | At most | Which credits, and what each needs first |\n|---|---|---|\n{table}\n"
+            f"The second annual fee is reported to post [with the 13th statement]({BASE}amex-platinum-annual-fee-when-charged-and-refund/), so a card opened now has the rest of {today.year}'s credits and the start of {today.year + 1}'s for one fee.\n\n"
+            "Amounts: Amex's own Platinum page, last read December 23, 2026; Amex can change them. Since January 1, 2027, Fine Hotels + Resorts needs two nights. "
+            "Card number: [AwardWallet](https://awardwallet.com/credit-cards/instant-approval-virtual-card-number/) and "
+            "[Doctor of Credit](https://www.doctorofcredit.com/list-of-credit-cards-that-issue-an-instant-card-number/), both read December 23, 2026. "
+            f"Your own sum: [annual fee calculator]({BASE}fee-calculator/).\n")
+
+
+def amex_when():
+    return amex_december() or amex_next()
+
+
 def amex_december_html(button):
-    """The same part on a built page, in a box of its own that the reader's own clock takes away at midnight; with the join button under it on the referral page."""
-    text = amex_december()
+    """The same part on a built page, in a box of its own; December's is taken away at midnight by the reader's own clock, January's comes with the first build of the new year. With the
+    join button under it on the referral page."""
+    text, december = amex_when(), bool(amex_december())
     if not text:
         return ""
     body = markdown.markdown(text, extensions=["tables"]).replace("<table>", '<div class="tablewrap"><table>').replace("</table>", "</table></div>")
@@ -3140,7 +3252,9 @@ def amex_december_html(button):
     head, _, last = body.rpartition("<p>Amounts: ")
     body = f'{head}<p class="fine">Amounts: {last}'
     join = (f'<p class="minicta"><span><strong>Referral link: we earn points if you are approved.</strong> {esc(LINKS["amex"]["top"])}</span> '
-            f'<a class="btn small" rel="sponsored nofollow" data-go="amex" data-pos="december" href="{BASE}go/amex/">{esc(LINKS["amex"]["button"])}</a></p>') if button else ""
+            f'<a class="btn small" rel="sponsored nofollow" data-go="amex" data-pos="{'december' if december else 'now'}" href="{BASE}go/amex/">{esc(LINKS["amex"]["button"])}</a></p>') if button else ""
+    if not december:
+        return f'<section class="amexdec" id="now">{body}{join}</section>'
     y, m, d = (int(x) for x in CALC_DEC_LAST.split("-"))
     return (f'<section class="amexdec" id="december">{body}{join}</section>'
             f"<script>if(new Date()>=new Date({y},{m - 1},{d + 1}))document.getElementById('december').remove()</script>")
@@ -3155,9 +3269,12 @@ AMEX_DEC_ON = {"amex-platinum-digital-entertainment-credit-what-counts", "amex-p
 
 
 def amex_december_line(where):
-    """where: "home" for the home page's one plain line, else for the pages in AMEX_DEC_ON. "" from January 1 on."""
-    if not AMEX_FIRST or date.today().isoformat() > CALC_DEC_LAST:
+    """where: "home" for the home page's one plain line, gone on January 1, else for the pages in AMEX_DEC_ON, whose line then leads to the new part."""
+    if not AMEX_FIRST:
         return ""
+    if date.today().isoformat() > CALC_DEC_LAST:
+        return "" if where == "home" else (f'<p>Opening the Platinum Card now? <a href="{BASE}{AMEX_LINK_PAGE}/#now">Which of its credits ends next, what each needs first, and when waiting '
+                                           'loses nothing</a>.</p>')
     if where == "home":
         return (f'<section class="all homeamex"><div class="wrap narrow"><p>Thinking about the Amex Platinum before the year ends? '
                 f'<a href="{BASE}{TOPICS["amex"]["slug"]}/">What is left of 2026 on a card opened in December, and when waiting until January loses nothing</a>.</p></div></section>')
@@ -3166,14 +3283,14 @@ def amex_december_line(where):
 
 def amex_cards():
     """{{amexcards}}: the cards behind an Amex referral link, the public offer (research/amex-cards.csv) beside what the link's own list showed (research/amex-link-offers.csv:
-    one row per day on which a person read it). The newest row with four amounts or more is the list; rows after it are single cards read again. A new row with that day and
+    one row per day on which a person read it). A public offer read later goes over the old one in amex-cards.csv, with its day, the site's name and the address. The newest row with four amounts or more is the list; rows after it are single cards read again. A new row with that day and
     thirteen numbers is all there is to type: the sentences around the table follow it. The two sides are compared only when both carry the same day."""
     rows = amex_link_rows()
     amounts = lambda r: {k: v for k, v in r.items() if k != "read" and v}
     full = [r for r in rows if len(amounts(r)) >= 4][-1]
     seen, whole, on = amounts(full), full["read"] > "2026-12-05", amex_long(full["read"])   # on December 5 only four of the 13 offers on the list were written down
     cards = list(csv.DictReader((ROOT / "research" / "amex-cards.csv").open()))
-    own = {r["card"]: r for r in csv.DictReader((ROOT / "research" / "amex-public-offers.csv").open())}
+    own = {r["card"]: r for r in amex_public_rows()}
     out = ["| Card | Annual fee | Public offer | Through a referral link |\n|---|---|---|---|"]
     days, better, worse, same = set(), [], [], []
     num = lambda x: int(re.search(r"\$?([\d,]+)", x).group(1).replace(",", ""))
@@ -3185,7 +3302,13 @@ def amex_cards():
         if got:
             (better if num(got) > num(r["offer"]) else worse if num(got) < num(r["offer"]) else same).append(r["card"])
         out.append(f'| {r["card"]} | {r["fee"]} | {r["offer"]} ({amex_long(r["read"])}) | ' + (f"As high as {got} ({on})" if got else "Not on the list" if whole else "Not written down") + " |")
-    others = [r["card"] for r in cards if r["read_at"] != "American Express"]
+    at = {}
+    for r in cards:
+        at.setdefault("on Amex's own pages" if r["read_at"] == "American Express" and not own[r["card"].split()[0].lower()]["source"] else
+                      f'at {own[r["card"].split()[0].lower()]["source"] if r["read_at"] == "American Express" else r["read_at"]}', []).append(r["card"])
+    *few, (most, rest) = sorted(at.items(), key=lambda x: len(x[1]))
+    whose = (f"All {len(cards)} public offers were read {most}." if not few else
+             "The public offers were read " + ", ".join(f"{place} ({', '.join(names)})" for place, names in few) + f" and {most} (the other {len(rest)}).")
     intro = (f'Read on {on}: the referral page this site links to has a "View Cards with Referral Offers" link, and the list it opened showed {len(seen)} of the cards below. The table sets each offer beside the public '
              "one of the same card, each with the day it was read:" if whole else
              'Read on December 5, 2026: the referral page this site links to carried a "View Cards with Referral Offers" link, and the list it opened showed 13 personal cards. This site wrote down four of those '
@@ -3199,7 +3322,7 @@ def amex_cards():
                + (f"The same: {said(same)}. " if same else ""))
     else:
         end = "The two sides were read on different days, so the table does not show which one is higher today. "
-    return (f"{intro}\n\n" + "\n".join(out) + f"\n\n{note}The public offers of the Platinum and the Gold Card are from Amex's own pages, the other {len(others)} from AwardWallet's list of Amex offers.\n\n"
+    return (f"{intro}\n\n" + "\n".join(out) + f"\n\n{note}{whose}\n\n"
             f"{end}Look at both on one day: the list behind the link, and Amex's public page for the card you want. Each \"as high as\" is the top of a range, and Amex shows an applicant their own offer before they accept.")
 
 
@@ -3665,7 +3788,7 @@ _TIP_DAY = ("<script>[].forEach.call(document.querySelectorAll('.firstorder [dat
 OWN_CARD = [(r"^amex-gold", "Amex's public page", "Amex's public Gold Card page", "https://www.americanexpress.com/us/credit-cards/card/gold-card/"),
             (r"^amex-blue-cash", "Amex's public page", "Amex's public Blue Cash Everyday page", "https://www.americanexpress.com/us/credit-cards/card/blue-cash-everyday/"),
             (r"^(?!.*preferred).*sapphire-reserve", "Chase's public page", "Chase's public Sapphire Reserve page", "https://creditcards.chase.com/rewards-credit-cards/sapphire/reserve")]
-OTHER_AMEX = [(' says "as high as', ' opens on the Platinum Card and says "as high as'),
+OTHER_AMEX = [(' said "as high as', ' opened on the Platinum Card and said "as high as'),
               ("annual fee; yours may be lower.", "annual fee; yours may be lower, and another Amex card chosen from there has an offer of its own.")]
 # The words above the first button of this page stay as they are while it is watched; from its second button on it has the new ones. Undo: empty the set.
 AMEX_TOP_KEPT = {"rakuten-sign-up-bonus-as-amex-points"}
@@ -6096,7 +6219,7 @@ def build():
         md_copy = store_page_md(pg, td) if td else page_md(pg)
         if december:   # the same words for whoever reads the page's text copy, without the button
             first_par, sep, rest = pg["body"].lstrip("\n").partition("\n\n")
-            md_copy = md_copy.replace("\n\n" + pg["body"], "\n\n" + first_par + "\n\n" + amex_december() + sep + rest, 1)
+            md_copy = md_copy.replace("\n\n" + pg["body"], "\n\n" + first_par + "\n\n" + amex_when() + sep + rest, 1)
         if mt:
             first, sep, rest = pg["body"].lstrip("\n").partition("\n\n")
             md_copy = md_copy.replace("\n\n" + pg["body"], "\n\n" + first + "\n\n" + mt["text"] + sep + rest, 1)

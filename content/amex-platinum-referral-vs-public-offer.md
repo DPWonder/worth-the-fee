@@ -12,7 +12,7 @@ Neither route is reliably higher. In November 2026 the public page and referral 
 
 This page is information, not financial advice.
 
-Read December 14, 2026: Amex's own Platinum referral page showed "As high as 175,000 Membership Rewards points" after $12,000 of purchases in the first 6 months, with an $895 annual fee (the same as on December 5). The same morning Amex's public Platinum page opened in a cardmember view with no welcome offer. Read signed out on {{amexpub:platinumday}}, it said {{amexpub:platinum}}. So yes, there is an Amex Platinum referral link, and no, it does not promise a higher welcome offer than the public page: 175,000 is the top of a range, and the number Amex shows you before you accept is the one that counts.
+Read December 14, 2026: Amex's own Platinum referral page showed "As high as 175,000 Membership Rewards points" after $12,000 of purchases in the first 6 months, with an $895 annual fee (the same as on December 5). The same morning Amex's public Platinum page opened in a cardmember view with no welcome offer. {{amexsrc:platinum|Read signed out|SOURCE, read}} on {{amexpub:platinumday}}, {{amexsrc:platinum|it said|said}} {{amexpub:platinum}}. So yes, there is an Amex Platinum referral link, and no, it does not promise a higher welcome offer than the public page: 175,000 is the top of a range, and the number Amex shows you before you accept is the one that counts.
 
 The referral link itself is covered on [Amex Platinum referral link, December 2026](/amex-platinum-referral-link-december-2026/).
 
@@ -64,11 +64,11 @@ A person who shares a referral link can earn a bonus from Amex if you are approv
 
 ## Is there an Amex Platinum referral link with a higher welcome offer?
 
-There is a referral link, but not one that is reliably higher. Read December 5, 2026, Amex's referral page worded the Platinum offer "as high as 175,000" Membership Rewards points after $12,000 in 6 months. Amex shows each applicant their own number, by either route, before they accept. What the link showed is on [Amex Platinum referral link, December 2026](/amex-platinum-referral-link-december-2026/).
+There is a referral link, but not one that is reliably higher. Read December 5, 2026, Amex's referral page worded the Platinum offer "as high as 175,000" Membership Rewards points after $12,000 in 6 months, on a card with an $895 annual fee. Amex shows each applicant their own number, by either route, before they accept. What the link showed is on [Amex Platinum referral link, December 2026](/amex-platinum-referral-link-december-2026/).
 
 ## What is the Amex Platinum welcome offer right now?
 
-Read {{amexpub:platinumday}} on Amex's own public Platinum Card page: {{amexpub:platinum}}. Amex's referral page said as high as 175,000 points after $12,000 in 6 months when last read, on December 16, 2026. Your own offer appears during the application and may be lower.
+Read {{amexpub:platinumday}} {{amexsrc:platinum|on Amex's own public Platinum Card page|at SOURCE}}: {{amexpub:platinum}}. Amex's referral page said as high as 175,000 points after $12,000 in 6 months when last read, on December 16, 2026. Your own offer appears during the application and may be lower.
 
 ## Who should skip it
 
@@ -88,11 +88,11 @@ No. Sources report referral offers that were higher, lower and identical. In Nov
 Reviewers report that seeing your offer uses a soft check, and a hard inquiry comes only if you accept the card.
 
 **Is the spending requirement different through a referral link?**
-Usually not. The public page asked for {{amexpub:platinumneed}} when read on {{amexpub:platinumday}}, and the referral page for $12,000 in the first 6 months when last read, on December 16, 2026. Go by the terms on your own offer screen.
+Usually not. The public {{amexsrc:platinum|page|offer}} asked for {{amexpub:platinumneed}} when read on {{amexpub:platinumday}}, and the referral page for $12,000 in the first 6 months when last read, on December 16, 2026. Go by the terms on your own offer screen.
 
 ## Sources
 
-- [American Express: Platinum Card page, welcome offer last read {{amexpub:day}}](https://www.americanexpress.com/us/credit-cards/card/platinum/)
+- [American Express: Platinum Card page, welcome offer last read {{amexpub:amexday}}](https://www.americanexpress.com/us/credit-cards/card/platinum/)
 - [The Points Guy: Amex Platinum current offer](https://thepointsguy.com/credit-cards/amex-platinum-current-offer/)
 - [Upgraded Points: Amex Platinum welcome offer news](https://upgradedpoints.com/news/amex-platinum-up-to-175k-bonus/)
 - [Upgraded Points: Amex Platinum referral bonuses](https://upgradedpoints.com/news/earn-extra-points-with-amex-platinum-referral-bonuses/)

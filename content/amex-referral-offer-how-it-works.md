@@ -48,7 +48,7 @@ A referral link is not locked to one card. Amex says that from the page the link
 
 {{amexcards}}
 
-Two notes on December's public offers: AwardWallet gives January 13, 2027 as the end of the three Hilton ones, and Doctor of Credit's list, updated December 16, 2026, also names a public link with $250 for Blue Cash Everyday after the same $2,000.
+{{until:2027-01-13|AwardWallet gives January 13, 2027 as the end of the three Hilton offers it listed on December 23, 2026.|The three Hilton offers of December 2026 were set to end on January 13, 2027.}} Doctor of Credit's list, updated December 16, 2026, also named a public link with $250 for Blue Cash Everyday after the same $2,000.
 
 The card on the link may not fit you. Amex cards differ a lot:
 

@@ -52,7 +52,7 @@ Reports from November 2026 do not match each other:
 |---|---|---|---|
 | AwardWallet (Nov. 15) | Up to 50%, maximum $80; some accounts 40% or 15% | 1,429 ($10) | Through Dec. 31, 2026 |
 | The Points Guy (Nov. 18) | Up to 50%, maximum $50; others 15% capped at $10 or $15, or no offer | 429 | "A wide selection" of products |
-| Upgraded Points (Nov. 24) | 10% to 50%, often capped at $80 | Varies by account | Sold and shipped by Amazon; ends Dec. 31, 2026 or when a redemption limit is reached |
+| Upgraded Points (Nov. 24) | 10% to 50%, often capped at $80 | Varies by account | Sold and shipped by Amazon; {{until:2026-12-31|ends|was to end}} Dec. 31, 2026 or when a redemption limit {{until:2026-12-31|is|was}} reached |
 
 The Points Guy says the minimum was 714 points in November 2025 and 1 point before that. The offer shown in your own Amazon account is the only one that counts, and it must be activated first.
 

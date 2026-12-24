@@ -22,7 +22,7 @@ Amex's agreement does not give a posting date. Doctor of Credit's guide to issue
 
 This timing comes from one source and was not confirmed on a US Amex page.
 
-The fee is due with that statement's balance. It does not count toward a welcome offer's spending requirement, because a fee is not a purchase. See [what counts toward the spending requirement](/amex-platinum-welcome-offer-spending-requirement/). The offer itself, read {{amexpub:platinumday}} on Amex's own public Platinum Card page ({{amexpub:platinum}}), is on [the Amex Platinum welcome offer right now](/amex-platinum-welcome-offer-today/).
+The fee is due with that statement's balance. It does not count toward a welcome offer's spending requirement, because a fee is not a purchase. See [what counts toward the spending requirement](/amex-platinum-welcome-offer-spending-requirement/). The offer itself, read {{amexpub:platinumday}} {{amexsrc:platinum|on Amex's own public Platinum Card page|at SOURCE}} ({{amexpub:platinum}}), is on [the Amex Platinum welcome offer right now](/amex-platinum-welcome-offer-today/).
 
 ## The refund rule, in Amex's words
 
@@ -92,7 +92,7 @@ No. Fees are not purchases, so the $895 does not count.
 
 ## Sources
 
-- [American Express: Platinum Card page, welcome offer last read {{amexpub:day}}](https://www.americanexpress.com/us/credit-cards/card/platinum/)
+- [American Express: Platinum Card page, welcome offer last read {{amexpub:amexday}}](https://www.americanexpress.com/us/credit-cards/card/platinum/)
 - [American Express: Platinum Card cardmember agreement (PDF)](https://www.americanexpress.com/content/dam/amex/en-us/company/legal/cardmember-agreements/public-site-adhoc-2025-09-18/platinum-card-09-18-2025.pdf)
 - [Doctor of Credit: when issuers charge annual fees](https://www.doctorofcredit.com/issuers-charge-annual-fees-guide/)
 - [Doctor of Credit: annual fee refund rules by issuer](https://www.doctorofcredit.com/annual-fee-refund-rules-for-each-card-issuer/)

@@ -1,7 +1,7 @@
 ---
 title: Amex Platinum referral link, December 2026: as high as 175,000 points
 slug: amex-platinum-referral-link-december-2026
-description: "As high as 175,000 points after $12,000: a referral link read December 16, 2026 and Amex's public page read {{amexpub:platinumday}} agree. Yours can be lower."
+description: "{{amexwhile:platinum:175,000:12,000|As high as 175,000 points after $12,000: a referral link read December 16, 2026 and {{amexsrc:platinum|Amex's public page|the public offer}} read {{amexpub:platinumday}} agree.|Referral link, December 16, 2026: as high as 175,000 points after $12,000, $895 fee. Public offer, {{amexpub:platinumday}}: as high as {{amexpub:platinumtop}}.}} Yours can be lower."
 topic: amex
 cta: amex
 checked: 2026-12-23
@@ -9,14 +9,14 @@ checked: 2026-12-23
 
 An Amex Platinum referral link read on December 16, 2026 led to an offer worded "as high as 175,000" Membership Rewards points after $12,000 of purchases in the first six months, and Amex shows each applicant their own number before they accept the card. The 175,000 is the top of a range, not a promise: the offer Amex shows you is the one that counts, and it may be lower.
 
-This page is information, not financial advice. The button on this page is this site's own refer-a-friend link. If you are approved, the person who runs this site earns Membership Rewards points from Amex. The referral page was last read on December 16, 2026. Amex's public Platinum page, read signed out on {{amexpub:platinumday}}, said {{amexpub:platinum}}. Its pre-qualify check, a separate box, said "up to 150,000 points" on December 23, 2026 and listed 100,000, 125,000 or 150,000 points as the possible offers. Whether the check and the application show one person the same number is not confirmed, so look at the application's number before you accept. Offers change without notice.
+This page is information, not financial advice. The button on this page is this site's own refer-a-friend link. If you are approved, the person who runs this site earns Membership Rewards points from Amex. The referral page was last read on December 16, 2026. {{amexsrc:platinum|Amex's public Platinum page, read signed out|SOURCE, read}} on {{amexpub:platinumday}}, said {{amexpub:platinum}}. {{amexsrc:platinum|Its|Amex's own}} pre-qualify check, a separate box, said "up to 150,000 points" on December 23, 2026 and listed 100,000, 125,000 or 150,000 points as the possible offers. Whether the check and the application show one person the same number is not confirmed, so look at the application's number before you accept. Offers change without notice.
 
 ## The offer as read
 
 | Item | What the sources said | Read |
 |---|---|---|
 | Headline on a referral link | As high as 175,000 points | December 6, 12, 14, 15 and 16, 2026 |
-| Headline on Amex's public page | {{amexpub:platinumshort}} | {{amexpub:platinumday}} |
+| {{amexsrc:platinum|Headline on Amex's public page|Public offer, at SOURCE}} | {{amexpub:platinumshort}} | {{amexpub:platinumday}} |
 | The public page before that | As high as 175,000 points after $12,000 in 6 months | November 22 and December 10, 2026 |
 | Pre-qualify check on the public page | Up to 150,000 points; possible offers 100,000, 125,000 or 150,000 | December 23, 2026 |
 | Spending requirement on the referral page | $12,000 in purchases within the first 6 months | December 6, 12, 14, 15 and 16, 2026 |
@@ -35,7 +35,7 @@ The referral page read on December 16, 2026 also said: "Welcome offers vary and 
 
 ## Referral link or public page
 
-Neither route is reliably higher. In November 2026 both used the same wording and the same $12,000 requirement, and so they did in December: the referral page read on December 16, the public page on {{amexpub:platinumday}}. AwardWallet (June 2026) says a referral offer matches the public one most of the time, is sometimes not as good, and has rarely been higher. The only way to compare is to look at the number each route shows. The steps are on [referral against public offer](/amex-platinum-referral-vs-public-offer/) and [how to check which offer you are shown](/highest-amex-platinum-welcome-offer-how-to-check/). For both routes read on one day, see [what Amex's own pages offered on December 7, 2026](/amex-platinum-welcome-offer-today/).
+Neither route is reliably higher. In November 2026 both used the same wording and the same $12,000 requirement, {{amexwhile:platinum:175,000:12,000|{{amexsrc:platinum|and so they did in December: the referral page read on December 16, the public page|and so they did when each was last read: the referral page on December 16, 2026, the public offer}} on {{amexpub:platinumday}}.|and the referral page still did on December 16, 2026. The public offer has changed: read {{amexpub:platinumday}}, it was as high as {{amexpub:platinumtop}} points after {{amexpub:platinumneed}}.}} AwardWallet (June 2026) says a referral offer matches the public one most of the time, is sometimes not as good, and has rarely been higher. The only way to compare is to look at the number each route shows. The steps are on [referral against public offer](/amex-platinum-referral-vs-public-offer/) and [how to check which offer you are shown](/highest-amex-platinum-welcome-offer-how-to-check/). For both routes read on one day, see [what Amex's own pages offered on December 7, 2026](/amex-platinum-welcome-offer-today/).
 
 ## What the link does not change
 
@@ -56,10 +56,10 @@ More on the link itself: [how Amex referral offers work](/amex-referral-offer-ho
 ## Quick answers
 
 **Is the Amex Platinum referral offer higher than the public offer?**
-Not reliably. When last read (referral page December 16, public page {{amexpub:platinumday}}), both were worded as high as 175,000 points after $12,000 in six months, and Amex sets each applicant's number.
+Not reliably. {{amexwhile:platinum:175,000:12,000|When last read (referral page December 16, {{amexsrc:platinum|public page|public offer}} {{amexpub:platinumday}}), both were worded as high as 175,000 points after $12,000 in six months, on a card with an $895 annual fee,|The referral page said as high as 175,000 points after $12,000 in six months when last read, on December 16, 2026; the public offer, read {{amexpub:platinumday}}, was as high as {{amexpub:platinumtop}} points after {{amexpub:platinumneed}}, each with the $895 annual fee,}} and Amex sets each applicant's number.
 
 **Does everyone get 175,000 points through an Amex Platinum referral link?**
-No. It is the top figure. Amex shows your own offer before you accept, and many applicants are shown less.
+No. It is the top figure, after $12,000 of purchases in 6 months, on a card with an $895 annual fee. Amex shows your own offer before you accept, and many applicants are shown less.
 
 **Does using a referral link change the approval rules?**
 No source read says it does. The once-per-lifetime wording, the credit check on acceptance and the $895 fee are the same by either route.
