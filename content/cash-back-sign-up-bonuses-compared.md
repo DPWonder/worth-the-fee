@@ -23,7 +23,7 @@ Each program's own page was read on December 23, 2026, TopCashback's on December
 
 ## Cash back site and app sign-up bonuses right now, largest first
 
-More on the largest: [the Capital One Shopping sign-up bonus and its steps](/capital-one-shopping-sign-up-bonus/) and [whether the $80 is real](/is-capital-one-shopping-80-bonus-real/).
+More on the largest: [the Capital One Shopping sign-up bonus and its steps](/capital-one-shopping-sign-up-bonus/) and [whether the $80 is real](/is-capital-one-shopping-80-bonus-real/). {{january:2026-12-30|For Rakuten, by the day you joined: [which bonus is yours, the last day to buy and the first payment](/rakuten-sign-up-bonus-january-2027/).}}
 
 | Program | Bonus for the new member | What you have to do | Deadline | Paid as |
 |---|---|---|---|---|

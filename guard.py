@@ -39,8 +39,11 @@ def plain(title):
 def new_edition(slug):
     """True for a join page that content-next/ replaces once a January reading is in: its title then follows what Rakuten's page shows."""
     sys.path.insert(0, str(ROOT))
+    import extras_joined
     import next_terms
-    return bool((ROOT / "content-next" / f"{slug}.md").exists() and next_terms.state())
+    if slug == extras_joined.SLUG:   # the page on January 2027 is filled from the readings from its first day on: its title says what the page showed
+        return True
+    return next_terms.file_for(ROOT / "content" / f"{slug}.md").parent.name == "content-next"
 
 
 def look(htmltext):
@@ -233,7 +236,8 @@ def by_hand(slug, want):
     old, src = want.get("source") or {}, written(own_file(slug))
     if old and src and (shape(old["title"]) != shape(src["title"]) or alike(old["first"], src["first"]) < 0.75):
         return True
-    files = sorted(p.name for p in ROOT.glob("*.py")) + ["links.json", "content-next", f"content/{slug}.md"]
+    files = sorted(p.name for p in ROOT.glob("*.py")) + ["links.json", "content-next", f"content/{slug}.md",
+                                                         ":(exclude)content-next/rakuten-sign-up-bonus-january-2027.md"]   # 2026-12-23: it moves to content/ by itself on its day
     r = subprocess.run(["git", "diff", "--name-only", PUBLISHED, "--", *files], cwd=ROOT, capture_output=True, text=True)
     return r.returncode != 0 or bool(r.stdout.strip())
 

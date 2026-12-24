@@ -4,6 +4,8 @@ Nothing here acts before a reading of Rakuten's refer-a-friend page dated START 
 build on: (1) a page with a file of the same name in content-next/ is built from that file; (2) the sentences below, which name December 31
 on other pages, take their January wording; (3) the text beside the join button follows the reading. All of it is filled from the reading,
 so it is right whether the page shows the same amount with a new last day, another amount, or still the period that ended.
+2026-12-23: a December reading counts as well once it says something else than DECEMBER, a later last day above all. Until then every join button, the
+home page and 30 sentences would have gone on naming December 31 as the last day, up to a week after Rakuten had posted a later one.
 
   python next_terms.py    lists any sentence below that is no longer found exactly once on its page (check.py runs this too)
 """
@@ -13,6 +15,8 @@ from pathlib import Path
 
 ROOT = Path(__file__).parent
 START = "2027-01-01"
+DECEMBER = ("$50", "$50", "90", date(2026, 12, 31))   # the offer as Rakuten's page stated it all December: amount, purchases, days, last day to join
+NOT_YET = ("rakuten-refer-a-friend-what-both-people-get", "fsa-deadline-last-day-to-order")   # their January words speak of December 31 as over: never before START
 NEXT = ROOT / "content-next"
 OFFERS = ROOT / "research" / "program-offers.csv"
 PERIOD = ROOT / "research" / "rakuten-offer-period.csv"
@@ -42,24 +46,34 @@ def first(patterns, words):
     return next((m for m in (re.search(p, words) for p in patterns) if m), None)
 
 
+def counts(r, periods):
+    """Is this a reading the site follows from here on: one from START on, or a December one that says something else than December's offer (2026-12-23)."""
+    if r["date"] >= START:
+        return True
+    p = [q for q in periods if q["date"] <= r["date"]]
+    spend, window = first(ASKED, r["condition_as_stated"]), first(WITHIN, r["condition_as_stated"])
+    return bool(p and spend and window) and (r["bonus_as_stated"].strip(), spend.group(1), window.group(1), said(p[-1]["ends_as_stated"])) != DECEMBER
+
+
 def state():
-    """The newest reading of Rakuten's page in plain values, or {} while the newest one is from before START."""
+    """The newest reading of Rakuten's page in plain values, or {} while it still says what every December reading said."""
     if _STATE:
         return _STATE
     rows = [r for r in csv.DictReader(OFFERS.open()) if r["program"] == "Rakuten" and r["bonus_as_stated"].strip()]
-    if not rows or rows[-1]["date"] < START:
+    every = list(csv.DictReader(PERIOD.open()))
+    if not rows or not counts(rows[-1], every):
         return {}
     r = rows[-1]
     spend, window = first(ASKED, r["condition_as_stated"]), first(WITHIN, r["condition_as_stated"])
     if not spend or not window:   # never filled in from December: a page of another shape is for the owner to read
         raise SystemExit("Rakuten's page no longer states the purchases or the days in the words this site reads; "
                          "read https://www.rakuten.com/referral by hand and write the January pages from it (january-2027/MIDNIGHT.md).")
-    periods = [p for p in csv.DictReader(PERIOD.open()) if p["date"] <= r["date"]]
+    periods = [p for p in every if p["date"] <= r["date"]]
     read, end = date.fromisoformat(r["date"]), said(periods[-1]["ends_as_stated"])
     same = [r]   # the readings since START that say the same thing: the first of them dates the sentences on other pages, so they do not change daily
     for x in reversed(rows[:-1]):
         p = [q for q in periods if q["date"] <= x["date"]]
-        if x["date"] < START or not p or (x["bonus_as_stated"], x["condition_as_stated"], said(p[-1]["ends_as_stated"])) != (
+        if not counts(x, every) or not p or (x["bonus_as_stated"], x["condition_as_stated"], said(p[-1]["ends_as_stated"])) != (
                 r["bonus_as_stated"], r["condition_as_stated"], end) or (said(p[-1]["ends_as_stated"]) >= date.fromisoformat(x["date"])) != (end >= read):
             break
         same.append(x)
@@ -118,7 +132,8 @@ def period_words(checked):
 def file_for(path):
     """The January edition of a page once a January reading is in; until then, and for every other page, the page itself."""
     n = NEXT / path.name
-    return n if n.exists() and state() else path
+    s = state() if n.exists() else {}
+    return n if s and (s["read"].isoformat() >= START or path.stem not in NOT_YET) else path
 
 
 def others_read():
@@ -138,7 +153,7 @@ def tokens():
     was = f" It was {s['before'][0]} when last read on {s['before'][1]}." if s["before"] and s["before"][1].endswith("2026") else ""
     up = s["open"]
     words = {
-        "month": f"{s['read']:%B} {s['read'].year}", "others": others_read(), "buyby": long(s["read"] + timedelta(days=s["days"])),
+        "month": f"{s['read']:%B} {s['read'].year}", "others": others_read(), "buyby": long(s["read"] + timedelta(days=s["days"] - 1)),   # the day of joining is the first of the 90, as in both calculators
         "offer": f"{now} after {spend} of purchases" if up else f"{now} still shown, no new last day yet",
         "first": (f"As read on {day}, a Rakuten referral link gives a new member a {now} bonus after qualifying purchases totaling at least {spend} within "
                   f"{window} of joining, for people who join by 11:59 PM Pacific on {last}.{was}" if up else
@@ -163,6 +178,8 @@ def tokens():
                   f"against 30, counts any number of orders against three of $25 or more, and needs no browser extension." if amount(spend) <= 75 and s["days"] >= 30 else
                   f"**Side by side:** the referral link pays {now} for {spend} of purchases within {window}, in any number of orders and with no browser extension; "
                   f"Rakuten's own page pays $50 for three purchases of $25 or more within 30 days, with the extension.")}
+    if s["read"].isoformat() < START and last == long(DECEMBER[3]):   # another amount in December, but nothing said about January: the home page keeps "Rakuten has not said yet"
+        return words
     return {**words, "newyear": words["status"]}   # the home page's question about January 1 (research/home-answers.csv)
 
 
@@ -367,9 +384,9 @@ def reword(slug, text):
     if not s:
         return text
     v = {**s, "day": s["since"]}   # the first day this was read, so a page changes when the offer does and not every morning
-    v.update(until=long(said(v["day"]) + timedelta(days=s["days"])), lastuntil=long(s["end"] + timedelta(days=s["days"])))   # the last day to make the purchases
+    v.update(until=long(said(v["day"]) + timedelta(days=s["days"] - 1)), lastuntil=long(s["end"] + timedelta(days=s["days"] - 1)))   # the last day to make the purchases, the day of joining counted as the first
     fill = lambda t: re.sub(r"\{(now|spend|window|last|day|until|lastuntil)\}", lambda m: str(v[m.group(1)]), t)
-    for page, old, ahead, none in P:
+    for page, old, ahead, none in P if s["read"].isoformat() >= START or slug not in NOT_YET else []:
         if page == slug and len(finder(old).findall(text)) == 1:
             text = finder(old).sub(lambda m: fill(ahead if s["open"] else none), text)
 

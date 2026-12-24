@@ -30,6 +30,9 @@ grep -q "^$(date +%F)," research/rakuten-events.csv 2>/dev/null || .venv/bin/pyt
 grep -q "^$(date +%F)," research/befrugal-rates.csv 2>/dev/null || .venv/bin/python befrugal_rates.py >/dev/null 2>&1 || echo "BeFrugal rates not read today."
 [ ! -f research/cos-reader-on ] || grep -q "^$(date +%F)," research/capital-one-shopping-rates.csv 2>/dev/null || .venv/bin/python cos_rates.py >/dev/null 2>&1 || echo "Capital One Shopping rates not read today."   # owner 2026-12-14: Capital One Shopping is read only while the file research/cos-reader-on exists; without it this line does nothing and the pages show its last readings, dated
 fi
+# 2026-12-23: the page on Rakuten's bonus in January 2027 goes live once, with the first reading that names a new last day (at the latest January 4). It takes the
+# first of the day's places, ahead of the drafts: people ask for it on that day.
+[ ! -f extras_joined.py ] || .venv/bin/python extras_joined.py --release || true
 # Owner chat 2026-12-21: a finished draft goes live on its day, ahead of the store pages, inside the same limit (never stops a publish).
 [ ! -d research/private/drafts ] || .venv/bin/python release_draft.py || true
 # New pages a day are limited across every desk (Google cut the site's views after it grew too fast in November).

@@ -30,6 +30,7 @@ import extras_reveal
 import extras_reported
 import extras_seen
 import extras_pickup
+import extras_joined
 import extras_search
 import extras_tools
 import extras_order
@@ -1019,6 +1020,7 @@ def live_tokens(text, where=""):
     cannot go stale. A store name that is not in the readings stops the build, so a typo is seen the same day."""
     if "{{" not in text:
         return text
+    text = extras_joined.tokens(text, where)   # the page on January 2027, and the sentences that lead to it while it exists (2026-12-23)
     text = extras_reported.tokens(text, where)   # a raised-rate day another site has reported, before, on and after it (owner 2026-12-23); first, because {{until:}} may hold one
     text = extras_claims.tokens(text, where)   # how long each store lets a member report missing cash back (owner 2026-12-22)
     text = extras_pickup.tokens(text, where)   # orders bought online and picked up in the store (owner 2026-12-23)
@@ -1827,7 +1829,7 @@ def home_rates_html():
             f'<a href="{BASE}cash-back-sign-up-bonuses-compared/">Sign-up bonuses at five cash back programs, side by side</a> &middot; '
             f'<a href="{BASE}rakuten-referral-link-december-2026/">Rakuten referral link, {next_terms.month_of("rakuten-referral-link-december-2026")}</a> &middot; '
             f'<a href="{BASE}capital-one-shopping-referral-link-december-2026/">Capital One Shopping referral link, {next_terms.month_of("capital-one-shopping-referral-link-december-2026")}</a> &middot; '
-            f'<a href="{BASE}rakuten-sign-up-bonus-december-2026/">Rakuten sign-up bonus, {next_terms.month_of("rakuten-sign-up-bonus-december-2026")}</a></p>'
+            f'<a href="{BASE}rakuten-sign-up-bonus-december-2026/">Rakuten sign-up bonus, {next_terms.month_of("rakuten-sign-up-bonus-december-2026")}</a>{" &middot; " + extras_joined.home_link(BASE) if extras_joined.live() else ""}</p>'
             f'{category_links_html()}{mini_cta(["rakuten"])}</div></section>')
 
 
@@ -4361,7 +4363,8 @@ def season_line(path):
         links.append(f'<a href="{BASE}rakuten-christmas-cash-back-2026/">' + ("after Christmas: 14 stores reported at 10% on Rakuten for December 26"
                      if today <= "2026-12-26" else "after Christmas: what 14 stores paid on Rakuten on December 26") + "</a>")
     if today <= "2026-12-31":
-        links.append(f'<a href="{BASE}when-does-the-rakuten-50-bonus-offer-end/">when the Rakuten $50 bonus offer ends (December 31)</a>')
+        s = next_terms.state()   # 2026-12-23: a later last day, or another amount, that is read before December 31 stands here too
+        links.append(f'<a href="{BASE}when-does-the-rakuten-50-bonus-offer-end/">when the Rakuten {s.get("now", "$50")} bonus offer ends ({s["last"] if s and s["end"].year > 2026 else "December 31"})</a>')
     if not path and today <= "2027-03-31":   # owner 2026-12-23: the home page is the one page Google holds, and nothing there led to this one
         links.append(f'<a href="{BASE}fsa-deadline-last-day-to-order/">' + ("FSA money that expires December 31: the last day to order"
                      if today <= "2026-12-31" else "2026 FSA money in 2027: March 15 and March 31") + "</a>")
@@ -4650,6 +4653,8 @@ def home_answers():
         return
     qa = []
     for row in csv.DictReader(f.open()):
+        # "a|b" (2026-12-23): the first of these pages that is in content/; the question about January goes to its own page once that is live
+        row["slug"] = next((s for s in row["slug"].split("|") if (ROOT / "content" / f"{s}.md").exists()), row["slug"].split("|")[-1])
         if EVENT_ENDS.get(row["slug"], "9999") < date.today().isoformat():   # owner 2026-12-23: a question about an event leaves this page with the event
             continue
         pg = OUT / row["slug"] / "index.html"
@@ -5246,7 +5251,7 @@ def sale_today_page():
 <p class="scope">This page is about Rakuten in the US (rakuten.com cash back), read on {long(last)}. Rakuten Ichiba in Japan (rakuten.co.jp) runs its own sales, such as the Rakuten Super Sale; this site does not read those.</p>
 {announced}
 {rep_html}
-{mini_cta(["rakuten"])}
+{mini_cta(["rakuten"])}{extras_joined.line(BASE)}
 {over_html}
 <p>This page is information, not financial advice. The headline is quoted as Rakuten states it; the store counts cover only the stores this site reads each morning, not every store on Rakuten. Rates can change during the day, so the rate on the store's Rakuten page when you activate is the one that counts.</p>
 <h2>What the readings show so far</h2>
@@ -5580,7 +5585,7 @@ CREDIT = f"{NAME} ({DOMAIN})"
 LASTMOD_FILE = ROOT / "research" / "static-lastmod.json"
 RATES_TODAY = "rakuten-cash-back-rates-today-by-store/"
 LLMS_CORE = [  # owner 2026-12-21: cut from 36 to 20. Kept: joining a program we refer to, and pages ChatGPT sent people to in the last 30 days
-             "rakuten-referral-link-december-2026", "rakuten-sign-up-bonus-history", "when-does-the-rakuten-50-bonus-offer-end",
+             "rakuten-referral-link-december-2026", "rakuten-sign-up-bonus-january-2027", "rakuten-sign-up-bonus-history", "when-does-the-rakuten-50-bonus-offer-end",
              "rakuten-50-bonus-how-it-works", "how-long-does-the-rakuten-50-bonus-take-to-arrive", "cash-back-sign-up-bonuses-compared",
              "capital-one-shopping-referral-link-december-2026", "befrugal-vs-rakuten", "befrugal-referral-link-december-2026",
              "does-topcashback-have-a-sign-up-bonus", "fetch-referral-code-december-2026",
@@ -6112,6 +6117,8 @@ def build():
             body_html = extras_category.block(type("B", (), {"esc": staticmethod(esc), "BASE": BASE, "ALERTS_URL": ALERTS_URL, "item_list": staticmethod(item_list), "item_nothing": staticmethod(item_nothing)}), extras_category.SLUGS[pg["slug"]]) + body_html
         # engine desk 2026-12-15 (Perplexity): a date calculator, the one thing a summary cannot give. Undo: extras_payday.SLUGS = {}.
         body_html = extras_payday.put(pg["slug"], body_html, esc, *bonus_last_day())
+        if pg["slug"] == extras_joined.SLUG:   # 2026-12-23: a line for each reader and "I joined on ...", inside the short answer
+            answer_html += extras_joined.box()
         if pg["slug"] in HOLIDAY_SLUGS:
             # Outside review, Traffic Round 3: route Copilot's readers to a converting page. Cyber Monday is under E025 until 12-11.
             answer_html += holiday_today_html(with_join=pg["slug"] == "rakuten-black-friday-cash-back-2026")

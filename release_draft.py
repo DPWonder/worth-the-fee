@@ -16,7 +16,8 @@ DRAFTS = ROOT / "research" / "private" / "drafts"
 
 
 def main():
-    today = date.today().isoformat()
+    import extras_joined
+    today, keep = date.today().isoformat(), extras_joined.keeps_a_place()   # 2026-12-23: in January one place stays free until the page on January's bonus is live
     for f in sorted(DRAFTS.glob("*.md")) if DRAFTS.exists() else []:
         first, _, body = f.read_text().partition("\n")
         m = re.fullmatch(r"release: (\d{4}-\d\d-\d\d)(?:, second reader (\d{4}-\d\d-\d\d))?", first.strip())
@@ -28,8 +29,8 @@ def main():
             continue
         out = subprocess.run([sys.executable, str(ROOT / "research" / "private" / "pages_today.py")], capture_output=True, text=True, cwd=ROOT).stdout
         room = re.search(r"(\d+) left of", out)
-        if not room or int(room.group(1)) < 1:
-            print(f"release_draft.py: {f.stem} waits, no new-page room today")
+        if not room or int(room.group(1)) < 1 + keep:
+            print(f"release_draft.py: {f.stem} waits, no new-page room today" + (" (one place is kept for the page on Rakuten's bonus in January 2027)" if keep else ""))
             return
         to.write_text(body)   # its "checked:" day stays the day the facts were read (until 2026-12-21 it became the release day)
         f.rename(f.with_suffix(".released"))

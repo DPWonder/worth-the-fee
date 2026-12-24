@@ -4,6 +4,7 @@ import re
 import sys
 from pathlib import Path
 
+import extras_joined
 import next_terms
 from build import CATEGORIES, GENERATED, LINKS, TOPICS, faq_pairs, parse
 
@@ -15,7 +16,8 @@ BAD_URL = r"(referyourchasecard|rakuten\.com/r/|americanexpress\.com/en-us/refer
 pages = [parse(p) for p in sorted((ROOT / "content").glob("*.md"))]
 slugs = {p["slug"] for p in pages}
 problems = []
-for p in pages:
+waits = extras_joined.waiting(parse)   # the page on January 2027 in content-next/ is held to the same rules (2026-12-23), as a warning until it is live
+for p in pages + waits:
     s, body = p["slug"], p["body"]
 
     def bad(msg):
@@ -33,7 +35,9 @@ for p in pages:
     words = len(re.sub(r"(?m)^(?:\| (?:The day (?:you|the card|it)|Two different days|Moves (?:only|even|if)) |- \*\*(?:1|[A-Z])(?: to [A-Z])?:\*\* )[^\n]*\n?", "", body).split())   # without the FSA page's two tables of plans, which fill themselves (extras_fsa.rules, again_table), and without the list of stores by letter (extras_gift.by_letter): it grows with a morning's reading and must never stop that morning's publish
     words -= sum(len(t.split()) for t in re.findall(r"(?m)^\| At the rates of [^\n]*\n(?:\|[^\n]*\n?)*", body))   # nor the table of what an order brings at both sites (build.py earnboth): its cells grow with the morning's rates (2026-12-23: nine words too many from December 29 on would have stopped every publish)
     # the rate tracker is written by rates.py and grows by one table row per tracked store
-    if (words < 430 or words > (2020 if next_terms.state() else 2000)) and s != "rakuten-cash-back-rates-today-by-store":
+    # is-the-rakuten-50-bonus-real grows with what Rakuten's page shows in January: with another amount and no new last day it had 2,032 words, and that alone would have stopped every publish of that night (2026-12-23)
+    most = 2000 if not next_terms.state() else 2100 if s == "is-the-rakuten-50-bonus-real" else 2020
+    if (words < 430 or words > most) and s != "rakuten-cash-back-rates-today-by-store":
         bad(f"{words} words")
     # strip source list and link targets before word checks
     main = body.split("## Sources")[0]
@@ -159,9 +163,13 @@ for _f in sorted((ROOT / "research").glob("*.csv")):
     _n = len(re.findall(r"https?://[a-z0-9.-]+/(?:r|invite|ref|refer)/[A-Za-z0-9-]{8,}|referralCode=\w", _f.read_text(errors="replace")))
     if _n:
         problems.append(f"{_f.relative_to(ROOT)}: {_n} invitation or referral addresses in a data file; write only the site's plain address")
+later = [x for x in problems if waits and extras_joined.SLUG in x.split(":")[0]]   # a fault of a page nobody can see yet may not stop the site
+problems = [x for x in problems if x not in later]
 print(f"{len(pages)} pages checked, {len(problems)} problems")
 for x in problems:
     print(" -", x)
+for x in later:
+    print("warning: the page that waits for January:", x)
 # a warning, not a failure: search results cut a long title, and " | Worth the Fee" is added to each
 long_titles = sorted(((len(p["title"]), p["slug"]) for p in pages if len(p.get("title", "")) > 70), reverse=True)
 if long_titles:

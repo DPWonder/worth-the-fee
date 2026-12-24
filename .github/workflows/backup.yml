@@ -43,6 +43,7 @@ jobs:
         run: |
           today=$(date +%F)
           grep -q "^$today," research/rakuten-rates.csv || python rates.py || echo "Rates could not be read from here."
+          python extras_joined.py --release || true   # 2026-12-23: the page on January 2027 goes live with the first reading that names a new last day
           python check.py
           python build.py
           python two_answers.py

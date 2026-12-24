@@ -12,6 +12,8 @@ On {{rkbonus:day}}, Rakuten's sign-up bonus was {{rkbonus:now}} for a new member
 
 This page is information, not financial advice. The button on this page is this site's own refer-a-friend link. If you join through it and qualify, the person who runs this site also gets a {{rkbonus:now}} bonus from Rakuten. The offer is for people who do not have a Rakuten account yet; it does nothing for existing members.
 
+{{january|Joined in December, or waiting for the bonus? [Which sign-up bonus is yours, the last day to buy and the payment date](/rakuten-sign-up-bonus-january-2027/), by the day you joined.}}
+
 ## Three ways to get a Rakuten sign-up bonus, side by side
 
 The referral link's column was read on {{rkbonus:day}} on Rakuten's refer-a-friend page. The other two, Rakuten's page at rakuten.com/50 and its store pages as a non-member sees them, were last read on {{rkbonus:others}}.

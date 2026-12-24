@@ -88,7 +88,7 @@ The full rules on purchases are on [what counts as a qualifying purchase](/rakut
 | Payment sent | By the next of February 15, May 15, August 15, November 15 |
 | Minimum balance to be paid | $5 on the help page; $5.00 in the terms updated December 10, 2026 |
 
-So a person who joins and buys in early January 2027 should expect the bonus by May 15, 2027, or by August 15, 2027 if the store confirms later: Rakuten's blog pays cash back from January 1 to March 31 on the May date. Whether Rakuten pays a referral sign-up bonus ahead of those dates is not confirmed.
+So a person who joins and buys in early January 2027 should expect the bonus by May 15, 2027, or by August 15, 2027 if the store confirms later: Rakuten's blog pays cash back from January 1 to March 31 on the May date. Whether Rakuten pays a referral sign-up bonus ahead of those dates is not confirmed. {{january|Your own dates: [the Rakuten sign-up bonus in January 2027, by the day you joined](/rakuten-sign-up-bonus-january-2027/).}}
 
 ## The honest sum
 

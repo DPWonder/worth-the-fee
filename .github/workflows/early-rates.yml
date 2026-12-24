@@ -58,6 +58,7 @@ jobs:
           grep -q "^$today," research/befrugal-rates.csv 2>/dev/null || python befrugal_rates.py || echo "BeFrugal rates not read from here."
           # Owner 2026-12-14: Capital One Shopping is read only while research/cos-reader-on exists (the same switch as publish.sh); check.py refuses a reader line without it.
           [ ! -f research/cos-reader-on ] || grep -q "^$today," research/capital-one-shopping-rates.csv 2>/dev/null || python cos_rates.py || echo "Capital One Shopping rates not read from here."
+          python extras_joined.py --release || true   # 2026-12-23: the page on January 2027 goes live with the first reading that names a new last day
           python check.py
           python build.py
           python two_answers.py

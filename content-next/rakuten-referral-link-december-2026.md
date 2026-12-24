@@ -12,7 +12,7 @@ checked: 2026-12-21
 
 This page is information, not financial advice. The button on this page is this site's own refer-a-friend link. If you join through it and qualify, the person who runs this site also gets a {{rkbonus:now}} bonus from Rakuten. The offer is for people who do not have a Rakuten account yet; it does nothing for existing members.
 
-Yes, there is a Rakuten referral link that gives you a bonus. {{rkbonus:status}} The bonus is for new members only and comes from joining through a member's link. The amount, the purchases it asks for and the last day to join are read again each morning; the steps and rules below were read in December 2026.
+Yes, there is a Rakuten referral link that gives you a bonus. {{rkbonus:status}} The bonus is for new members only and comes from joining through a member's link. The amount, the purchases it asks for and the last day to join are read again each morning; the steps and rules below were read in December 2026. {{january|Which offer is yours, until when you can buy and when you are paid: [the Rakuten sign-up bonus in January 2027, by the day you joined](/rakuten-sign-up-bonus-january-2027/).}}
 
 ## The offer as read on {{rkbonus:day}}
 

@@ -35,6 +35,7 @@ jobs:
           if grep -q "^$today,Rakuten," research/program-offers.csv; then echo "The Mac has already published its reading."; exit 0; fi
           python program_offers.py || { echo "The page could not be read; nothing published."; exit 0; }
           grep -q "^$today,Rakuten," research/program-offers.csv || { echo "No Rakuten line written; nothing published."; exit 0; }
+          python extras_joined.py --release || true   # 2026-12-23: the page on January 2027 goes live with the first reading that names a new last day
           python check.py
           python build.py
           python two_answers.py

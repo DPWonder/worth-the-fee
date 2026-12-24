@@ -111,18 +111,56 @@ PROGRAMS = [("BeFrugal", BEFRUGAL, befrugal),
 PERIOD = ROOT / "research" / "rakuten-offer-period.csv"   # date,ends_as_stated: the end of the offer period on Rakuten's page
 
 
+def last_day(t):
+    """"11:59 PM PT March 31, 2027": the end of the offer period on Rakuten's page, always in this form, or "" when the page does not name it in words this site knows.
+    2026-12-23: small changes of the wording count as well (ending at ..., PST, p.m., "on March 31", "Mar 31", the day before the hour), because on January 1 a last day
+    that is missed reads as "none posted"."""
+    hour, day = r"(?P<h>\d{1,2}:\d\d) ?(?P<ap>[AaPp])\.?[Mm]\.?,? ?P[SD]?T", r"(?P<m>[A-Z][a-z]{2})(?P<rest>[a-z]*)\.? (?P<d>\d{1,2}), (?P<y>\d{4})"
+    m = re.search(rf"\bending (?:at )?{hour},? (?:on )?{day}", t) or re.search(rf"\bending (?:on )?{day},? (?:at )?{hour}", t)
+    month = m and next((n for n in MONTHS if n[:3] == m["m"] and (n[3:].startswith(m["rest"]) or n + m["rest"] == "Septembert")), "")
+    try:
+        end = datetime.strptime(f"{month} {m['d']} {m['y']}", "%B %d %Y") if month else None
+    except ValueError:      # February 31
+        end = None
+    return f"{m['h']} {m['ap'].upper()}M PT {month} {end.day}, {end.year}" if end else ""
+
+
+MONTHS = ("January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December")
+
+
 def keep_period(t, today):
     """Owner 2026-12-21: the day Rakuten's refer-a-friend page was read and the end of the offer period it stated, so the
     page about the last day to join can be re-dated each morning from a reading already made (redate_bonus.py), with no
     extra request. Never stops a reading."""
     try:
-        m = re.search(r"\bending (\d{1,2}:\d\d [AP]M PT [A-Z][a-z]+ \d{1,2}, \d{4})", t)
-        if not m:
+        end = last_day(t)
+        if end:
+            old = list(csv.reader(PERIOD.open())) if PERIOD.exists() else [["date", "ends_as_stated"]]
+            old = [r for r in old if r and r[0] != today]
+            with PERIOD.open("w", newline="") as f:
+                csv.writer(f).writerows(old + [[today, end]])
+    except Exception:
+        pass
+    keep_hour(t, today)
+
+
+HOURS = ROOT / "research" / "rakuten-page-read-at.csv"   # read_at,bonus_as_stated,condition_as_stated,ends_as_stated
+
+
+def keep_hour(t, today):
+    """2026-12-23, for the page on January 2027 (extras_joined.py): program-offers.csv keeps one line a day, and a later reading takes the place of an earlier one. Around
+    New Year the hour matters, because the offer turns at midnight. So the first reading of Rakuten's page each day, and every one that says something new, keep their
+    hour here, whoever makes them (this script, or gap_look.py through keep_period). Never stops a reading."""
+    try:
+        got = rakuten(t)
+        if not got:
             return
-        old = list(csv.reader(PERIOD.open())) if PERIOD.exists() else [["date", "ends_as_stated"]]
-        old = [r for r in old if r and r[0] != today]
-        with PERIOD.open("w", newline="") as f:
-            csv.writer(f).writerows(old + [[today, m.group(1)]])
+        old = list(csv.reader(HOURS.open())) if HOURS.exists() else [["read_at", "bonus_as_stated", "condition_as_stated", "ends_as_stated"]]
+        new = [datetime.now().isoformat(timespec="minutes"), got[0], got[1], last_day(t)]
+        if old[-1][0][:10] == today and old[-1][1:] == new[1:]:
+            return
+        with HOURS.open("w", newline="") as f:
+            csv.writer(f).writerows(old + [new])
     except Exception:
         pass
 
@@ -164,8 +202,8 @@ if __name__ == "__main__":
     if not rows:
         sys.exit("Program offers not read today.")
     old = list(csv.reader(OUT.open())) if OUT.exists() else [FIELDS]
-    today = date.today().isoformat()
-    old = [r for r in old if r and r[0] != today]
+    today, again = date.today().isoformat(), {r[1] for r in rows}      # 2026-12-23: a program that does not answer this time keeps the line it has of today
+    old = [r for r in old if r and not (r[0] == today and r[1] in again)]      # (January 1 is read up to eight times, from two places)
     with OUT.open("w", newline="") as f:
         csv.writer(f).writerows(old + rows)
     READ_AT.write_text(datetime.now().isoformat(timespec="minutes") + "\n")
