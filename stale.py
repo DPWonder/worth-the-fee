@@ -28,8 +28,9 @@ What counts as stale, in the order it is listed:
                  Also (2026-12-22): a card of the fee calculator whose amounts were last compared with the bank's page more than 30 days ago.
                  Fix: read the bank's own card page, correct build.py CALC, and only then change its "read" day.
   4. OLD NUMBER  the description states a rate the newest reading no longer shows (a dated description is history, but it
-                 is the line shown under the title in a search result).
-  5. OLD         last checked more than 14 days ago, oldest first.
+                 is the line shown under the title in a search result). A finished event's own page (HOLIDAY_SLUGS, FINISHED) is a record and is not listed
+                 (owner review 2026-12-24: four of them stood first every morning, so nobody reached the OLD pages).
+  5. OLD         last checked more than 14 days ago, most-opened first (research/private/ga-pages-28d.csv), then oldest.
 
 A page that build.py opens with the automatic "Headline rates in the reading of ..." line (multi_today) is marked AUTO: its
 top is already today's reading, so it comes after the pages that have nothing fresh on them.
@@ -140,6 +141,18 @@ def earners():
     return out
 
 
+def opened():
+    """slug -> people who opened the page in the newest 28-day reading (ga-pages-28d.csv, Mondays). {} when the file is missing."""
+    out, f = {}, ROOT / "research" / "private" / "ga-pages-28d.csv"
+    if f.exists():
+        for r in csv.DictReader(f.open()):
+            try:
+                out[r["page"]] = int(r["users"] or 0)   # later rows are newer
+            except Exception:
+                pass
+    return out
+
+
 def typed_today(text):
     """The first sentence or table cell that calls a typed percentage today's, or "". A date, a token or a link beside it makes it fine."""
     for line in text.split("---", 2)[-1].split("\n"):
@@ -213,6 +226,7 @@ def dead_links():
 
 
 CALC_DAYS = 30
+FINISHED = {"rakuten-holiday-big-deal-reveal-part-2-2026", "rakuten-shoe-store-rates-cyber-monday-2026", "rakuten-super-saturday-cash-back-2026"}   # sales that are over and not in HOLIDAY_SLUGS: the page keeps their numbers with their day
 KINDS = ["WRONG NOW", "SAYS TODAY", "DAY OVER", "EARNER", "OLD NUMBER", "OLD"]
 
 
@@ -222,7 +236,7 @@ def main():
         return
     today = date.today()
     pages = [b.parse(p) for p in sorted((ROOT / "content").glob("*.md"))]
-    earn = earners()
+    earn, seen = earners(), opened()
     rows, bands = [], {"0-1": 0, "2-7": 0, "8-14": 0, "15+": 0}
     for pg in pages:
         try:
@@ -235,7 +249,7 @@ def main():
         # a description that takes its day from the morning's reading answers the title by itself (12-22: the Cyber Monday shoe page would have been called every day)
         fills = bool(re.search(r"\{\{(?:rates_read|rkbonus:day|bf:day)\}\}", (ROOT / "content" / f"{pg['slug']}.md").read_text().split("---", 2)[1]))
         says_today = bool(TODAYISH.search(pg["title"])) and age > 2 and not fresh_top and not fills
-        desc_wrong = wrong_rates(pg.get("description", "")) if not b.store_today(pg) else []
+        desc_wrong = wrong_rates(pg.get("description", "")) if not b.store_today(pg) and pg["slug"] not in FINISHED and pg["slug"] not in getattr(b, "HOLIDAY_SLUGS", ()) else []
         e = earn.get(pg["slug"], (0, 0))
         earner = ((e[0] >= 2 or e[1] >= 1) and age > EARN_DAYS and not fresh_top
                   and pg["slug"] not in getattr(b, "HOLIDAY_SLUGS", ())   # an event that is over is history, not re-read
@@ -257,7 +271,7 @@ def main():
                 why = f'still says "{over}"'
             if kind == "EARNER":
                 why = f"ChatGPT landings in 14 days {e[0]}, join presses in 30 days {e[1]}" + (f"; {why}" if why else "")
-            rows.append((KINDS.index(kind), fresh_top, -(e[0] + 3 * e[1]) if kind == "EARNER" else -age, pg["slug"], kind, age, why))
+            rows.append((KINDS.index(kind), fresh_top, -(e[0] + 3 * e[1]) if kind == "EARNER" else -1000 * seen.get(pg["slug"], 0) - age if kind == "OLD" else -age, pg["slug"], kind, age, why))
     for v in b.CALC.values():   # owner 2026-12-22: the calculator's amounts live in build.py, so no page's check day covers them
         age = (today - date.fromisoformat(v["read"])).days
         if age > CALC_DAYS:

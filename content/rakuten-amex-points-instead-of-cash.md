@@ -44,7 +44,7 @@ If you later replace or close the linked card, you have to link the new one in A
 
 Rakuten sends points on the same four dates it pays cash: February 15, May 15, August 15 and November 15. Only rewards the store has confirmed before the date are included. Confirmation typically takes 3 to 14 weeks for shopping and 6 to 17 weeks after a trip ends for travel.
 
-You need at least 501 confirmed points. A balance of 500 or fewer carries over to the next date. In your Amex account the line reads "Rakuten Additional MR Points".
+You need at least 500 confirmed points, as read on Rakuten's help page on December 24, 2026 (it was 501 in November). A smaller balance carries over to the next date. In your Amex account the line reads "Rakuten Additional MR Points".
 
 ## Is it worth it?
 
@@ -80,7 +80,7 @@ Whether a new-member bonus arrives as points or cash is also unclear. Rakuten's 
 No. You only need to hold a qualifying card and link it.
 
 **When do the points show up?**
-On February 15, May 15, August 15 or November 15, once you have at least 501 confirmed points.
+On February 15, May 15, August 15 or November 15, once you have at least 500 confirmed points.
 
 ## Sources
 

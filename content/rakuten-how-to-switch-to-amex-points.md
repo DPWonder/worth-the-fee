@@ -4,7 +4,7 @@ slug: rakuten-how-to-switch-to-amex-points
 description: Change the payment method in Account Settings and link your Membership Rewards login. Sources disagree on whether you can switch back.
 topic: rakuten
 cta: rakuten
-checked: 2026-11-23
+checked: 2026-12-24
 ---
 
 You switch in Rakuten's Account Settings: change the payment method to Membership Rewards points, then sign in to your American Express Membership Rewards account to link it. Whether you can switch back to cash is not settled; Rakuten's help pages do not say, one large travel site says no, and two others report that it works.
@@ -23,7 +23,7 @@ Rakuten's own FAQ gives three steps. Two travel sites that walked through the sc
 
 | Step | Rakuten's FAQ | Detail reported by travel sites |
 |---|---|---|
-| 1 | Go to Account Settings | On the website it is in the menu under your name |
+| 1 | Go to Account Settings (in the app: Account, then Choose How You Get Paid) | On the website it is in the menu under your name |
 | 2 | Update your payment method to Membership Rewards points | Look in the section on how you are paid. One site says to select PayPal or check first, then use the link in the American Express section |
 | 3 | Enter your Membership Rewards username and password to connect the accounts | A confirmation pop-up may appear, and Rakuten may email a six-digit code |
 
@@ -32,7 +32,7 @@ Store pages still say "cash back". The rate is 1 point per cent, so $1 of cash b
 ## How to check that it worked
 
 - After a transfer date, your Amex account lists the points as "Rakuten Additional MR Points" under points activity.
-- Transfers happen on February 15, May 15, August 15 and November 15, once you have at least 501 confirmed points. The next one is February 15, 2027.
+- Transfers happen on February 15, May 15, August 15 and November 15, once you have at least 500 confirmed points, as Rakuten's FAQ said on December 24, 2026 (when this page read it in November, it was 501). Fewer than 500 carry over to the next date. The next one is February 15, 2027.
 
 ## What happens to cash back you already have
 
@@ -41,13 +41,26 @@ Sources disagree.
 - Rakuten's FAQ says confirmed cash back earned before the switch is converted to points and sent by the next transfer date. Its points terms say the same of cash back "accrued but not disbursed" before linking.
 - The Points Guy says an existing cash balance stays cash and is paid by check or PayPal.
 
-If you want an existing balance as cash, the cautious order is to wait until a payment date has passed and the cash has been sent, then switch.
+If you want an existing balance as cash, the cautious order is to wait until a payment date has passed and the cash has been sent, then switch. There is a quicker way to use it up first: Rakuten lets you redeem a confirmed balance of $5 or more for a gift card at once, within certain limits, instead of waiting for the next payment. What is spent that way is no longer there to be converted. Cash back that is still pending cannot be redeemed yet.
+
+### What your balance becomes
+
+Rakuten's rate is 10% cash back = 10X points, so every cent is one point. Below $5 (500 points) nothing is sent and the balance waits for the next date. Look up your confirmed balance:
+
+| Confirmed cash back | Points | Worth at 0.6 cents a point | At 1 cent | At 2 cents |
+|---|---|---|---|---|
+| $5 | 500 | $3 | $5 | $10 |
+| $25 | 2,500 | $15 | $25 | $50 |
+| $50 | 5,000 | $30 | $50 | $100 |
+| $100 | 10,000 | $60 | $100 | $200 |
+
+About 0.6 cents is what a point gives when it covers card charges, 1 cent on flights through Amex Travel, and 2 cents is The Points Guy's own estimate for transfers to airline partners. Below 1 cent a point you lose by switching; above it you gain. More on this: [what a point is worth by use](/amex-membership-rewards-points-value/).
 
 ## Can you switch back?
 
 | Source | What it says | Date |
 |---|---|---|
-| Rakuten help pages | Nothing on leaving Amex points. A general line says you can update your payment method any time in Account Settings | Read November 23, 2026 |
+| Rakuten help pages | Nothing on leaving Amex points. A general line says you can update your payment method any time in Account Settings | Read December 24, 2026 |
 | The Points Guy | The choice is irreversible | Article bylined August 2025 |
 | Miles to Memories | Switching back and forth works | May 2025 |
 | Doctor of Credit | Members could change payout type and change back after a payment | Updated May 2026 |

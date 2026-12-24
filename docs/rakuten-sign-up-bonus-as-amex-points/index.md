@@ -76,7 +76,7 @@ Two travel sites say the setting applies only to purchases made after the switch
 | Purchase confirmed | Typically 3 to 14 weeks online and in store; travel 6 to 17 weeks after the trip |
 | Bonus confirmed | At the same time as the points on the qualifying order |
 | Transfer dates | February 15, May 15, August 15 and November 15 |
-| Minimum to transfer | 501 confirmed points; 500 or fewer carry over to the next date |
+| Minimum to transfer | 500 confirmed points, as read December 24, 2026; fewer carry over to the next date |
 
 A purchase made in the first week of December and confirmed in three weeks would transfer on February 15, 2027; one confirmed in 14 weeks would wait for May 15, 2027.
 

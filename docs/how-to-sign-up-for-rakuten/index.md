@@ -54,7 +54,7 @@ Every account earns cash back unless you change it. Rakuten lists these ways to 
 |---|---|---|
 | PayPal | A valid PayPal email, used on only one Rakuten account | $5 on the help page; $5.00 in the terms updated December 10, 2026 |
 | Check | The name and mailing address in Account Settings | Same |
-| Amex points | The username and password of a US Membership Rewards account | 501 confirmed points |
+| Amex points | The username and password of a US Membership Rewards account | 500 confirmed points |
 
 For points, Rakuten's FAQ says a new member is prompted during sign-up to connect a Membership Rewards account. The card must be enrolled in the US Membership Rewards program and not canceled or past due. Corporate cards and the Rakuten American Express Card are not eligible. Whether a switch to points can be undone is disputed among outside sources; see [how to switch to Amex points](/rakuten-how-to-switch-to-amex-points/) and [taking the sign-up bonus as points](/rakuten-sign-up-bonus-as-amex-points/).
 
