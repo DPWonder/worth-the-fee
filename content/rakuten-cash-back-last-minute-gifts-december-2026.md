@@ -19,7 +19,7 @@ The rate on the store's Rakuten page when you click through is the one that coun
 
 {{pickup:table}}
 
-**Joining for the bonus?** Let an order that surely earns carry it: flowers, a pickup order at a store marked "Yes", or something shipped to you{{until:2026-12-24|, also after Christmas|}}.
+**Joining for the bonus?** Let an order that surely earns carry it: flowers, or something shipped to you{{until:2026-12-24|, also after Christmas|}}.
 
 - **How to order.** Open the store from Rakuten's site, app or extension before you fill the cart, stay in that window, pay online and choose pickup at checkout. Do not switch to the store's own app, and use only coupon codes shown on Rakuten: one from elsewhere may void the cash back, and at PetSmart it does.
 - **Ulta** pays nothing on Dior, Marketplace items, gift cards and the part paid with Ulta rewards.

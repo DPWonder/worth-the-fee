@@ -27,7 +27,7 @@ This page is information, not financial advice. Rates change daily, so check the
 | New memberships | 9% | 4% |
 | All other eligible items | 3% | 1% |
 
-"Was" is Rakuten's own label for the store's usual rate. The "up to 9%" in the headline is the membership rate only. Merchandise earns 3%.
+"Was" is Rakuten's own label for the store's usual rate. The "up to 9%" in the headline is the membership rate only. Merchandise earned 3% that day.
 
 The page names 17 departments at 3%, among them appliances, electronics, mattresses, home, kitchen and dining, outdoor and patio, toys, jewelry, clothing, office, and savings and clearance. Pickup orders and Delivery from Club are listed at 3% too, each marked "eligible items only". How long the raised rates last is not confirmed.
 
@@ -46,7 +46,7 @@ Rakuten's terms for Sam's Club, read December 24, 2026, list these as earning no
 - Orders deemed for reselling purposes, and high volume orders
 - The portion of an order paid with a gift card or Sam's Cash
 
-Three of these matter more than the rest. Groceries and household essentials are a large share of a typical club order, and they earn 0%. Electronics earn 3%, but cell phones and iPads are carved out. Scan & Go, the store's phone checkout inside the club, does not earn.
+Three of these matter more than the rest. Groceries and household essentials are a large share of a typical club order, and they earn 0%. Electronics earned 3% on November 24, 2026, but cell phones and iPads are carved out. Scan & Go, the store's phone checkout inside the club, does not earn.
 
 The terms do not say which personal care items are "select", or how large an order must be to count as high volume. Both are not confirmed. Whether tablets other than iPads earn is not stated.
 
