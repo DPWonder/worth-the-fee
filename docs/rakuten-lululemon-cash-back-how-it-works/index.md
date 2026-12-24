@@ -1,11 +1,11 @@
 # Rakuten Lululemon cash back: does it work, and what works instead?
 
 Source: https://itsworththefee.com/rakuten-lululemon-cash-back-how-it-works/
-Rate read from Rakuten: 2026-12-23
+Rate read from Rakuten: 2026-12-24
 Facts checked: 2026-12-14
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On December 23, 2026, Rakuten's page for Lululemon showed no cash back (the same on all 30 days we read it since Nov 24). BeFrugal's page for Lululemon showed no cash back the same morning.
+On December 24, 2026, Rakuten's page for Lululemon showed no cash back (the same on all 31 days we read it since Nov 24). BeFrugal's page for Lululemon showed no cash back the same morning.
 
 Not today. On Monday, December 14, 2026, Rakuten's lululemon page read "No Cash Back", as it did on every morning this site read it since November 24, so a purchase at lululemon.com started from Rakuten earns nothing. On November 24, Rakuten showed 3% on lululemon eGift cards sold by Giftcards.com.
 
@@ -70,14 +70,14 @@ Lululemon did not appear in the part of Rakuten's in-store offer list that loade
 
 ## Who should skip it
 
-- You are buying at lululemon.com on a day its Rakuten page shows no cash back (none in the reading of December 23, 2026).
+- You are buying at lululemon.com on a day its Rakuten page shows no cash back (none in the reading of December 24, 2026).
 - You may return the order. A gift card ties the money to the store.
 - You hold the Platinum Card and have this quarter's credit unused. That is worth more than 3%.
 - You are waiting on a rate to return. Nothing confirms that it will.
 
 ## Does a first order at Lululemon count toward Rakuten's $50 bonus?
 
-**No, not while Rakuten shows no cash back there.** Only orders that earn cash back count toward the $50 a new member has to spend within 90 days of joining, and Rakuten showed none at Lululemon on December 23, 2026. Other stores that paid on December 23, 2026: [Adidas](/rakuten-adidas-cash-back-how-it-works/) (up to 4%), [Nike](/rakuten-nike-cash-back-how-it-works/) (2%) and [Under Armour](/rakuten-under-armour-cash-back-how-it-works/) (2%). One order there is enough if what you pay for items that earn cash back comes to $50 or more. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
+**No, not while Rakuten shows no cash back there.** Only orders that earn cash back count toward the $50 a new member has to spend within 90 days of joining, and Rakuten showed none at Lululemon on December 24, 2026. Other stores that paid on December 24, 2026: [Adidas](/rakuten-adidas-cash-back-how-it-works/) (up to 4%), [Nike](/rakuten-nike-cash-back-how-it-works/) (2%) and [Under Armour](/rakuten-under-armour-cash-back-how-it-works/) (2%). One order there is enough if what you pay for items that earn cash back comes to $50 or more. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
 
 ## Quick answers
 

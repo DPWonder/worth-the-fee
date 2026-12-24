@@ -14,7 +14,7 @@ This page is information, not financial advice. Terms change, so check the issue
 |---|---|---|
 | Annual fee | $95 | $795 |
 | Authorized user | Free | $195 each |
-| Public welcome offer, read December 23, 2026 | 75,000 points after $5,000 in 3 months | 100,000 points after $6,000 in 3 months |
+| Public welcome offer, read December 24, 2026 | 75,000 points after $5,000 in 3 months | 100,000 points after $6,000 in 3 months |
 | Chase Travel bookings | 5x | 8x |
 | Flights and hotels booked direct | 2x | 4x |
 | Dining | 3x | 3x |

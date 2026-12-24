@@ -1,12 +1,12 @@
 # Which cash back site pays most at Ray-Ban today?
 
 Source: https://itsworththefee.com/which-cash-back-site-pays-most-at-ray-ban/
-Rates read: 2026-12-23
+Rates read: 2026-12-24
 Publisher: Worth the Fee (independent; this page carries disclosed referral links)
 
-On December 23, 2026, of the two sites read that day, BeFrugal had the higher rate at Ray-Ban, up to 11% against up to 4% on Rakuten. BeFrugal's page shows up to 16%: for a new member's first order (at most $6 extra), then up to 11%. Capital One Shopping has not been read since December 14, 2026 and is not ranked.
+On December 24, 2026, of the two sites read that day, BeFrugal had the higher rate at Ray-Ban, up to 11% against up to 4% on Rakuten. BeFrugal's page shows up to 16%: for a new member's first order (at most $6 extra), then up to 11%. Capital One Shopping has not been read since December 14, 2026 and is not ranked.
 
-| Site | Ray-Ban, 2026-12-23 |
+| Site | Ray-Ban, 2026-12-24 |
 |---|---|
 | Rakuten | Up to 4% |
 | BeFrugal | Up to 11% |
@@ -18,7 +18,7 @@ This page is information, not financial advice.
 
 ## Which cash back site pays the most at Ray-Ban today?
 
-On December 23, 2026, of the two sites read that day, BeFrugal had the higher rate at Ray-Ban, up to 11% against up to 4% on Rakuten. BeFrugal's page shows up to 16%: for a new member's first order (at most $6 extra), then up to 11%. Capital One Shopping has not been read since December 14, 2026 and is not ranked.
+On December 24, 2026, of the two sites read that day, BeFrugal had the higher rate at Ray-Ban, up to 11% against up to 4% on Rakuten. BeFrugal's page shows up to 16%: for a new member's first order (at most $6 extra), then up to 11%. Capital One Shopping has not been read since December 14, 2026 and is not ranked.
 
 ## Do the three sites pay in the same form?
 
@@ -26,5 +26,5 @@ Rakuten pays cash back by check or PayPal, or as Amex or Bilt points. BeFrugal p
 
 ## Is the Ray-Ban rate the same on every item?
 
-Each site states its own exclusions on its Ray-Ban page, and a rate can change within a day. These are the rates read once on December 23, 2026; the rate a site shows when you activate is the one that counts. BeFrugal's page shows up to 16%: for a new member's first order (at most $6 extra), then up to 11%.
+Each site states its own exclusions on its Ray-Ban page, and a rate can change within a day. These are the rates read once on December 24, 2026; the rate a site shows when you activate is the one that counts. BeFrugal's page shows up to 16%: for a new member's first order (at most $6 extra), then up to 11%.
 

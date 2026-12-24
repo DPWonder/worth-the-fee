@@ -1,7 +1,7 @@
 # How does Rakuten cash back work, step by step?
 
 Source: https://itsworththefee.com/how-does-rakuten-work-step-by-step/
-Facts checked: 2026-12-23
+Facts checked: 2026-12-24
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
 Rakuten works in six steps: you create a free account, click through Rakuten to a store, and buy as usual; the store pays Rakuten a commission, Rakuten passes part of it to you as cash back, and confirmed cash back is paid four times a year once you have about $5. Every step below was read again on Rakuten's help pages on December 22, 2026.
@@ -32,7 +32,7 @@ For how the two main tools differ, see [the app and the extension compared](/rak
 
 ## Step 3: Buy at the store
 
-You check out on the store's own website and pay the store, not Rakuten. Rakuten's example: spend $100 at a store offering 5% and you earn $5. Taxes and shipping do not earn cash back, most gift cards are excluded, and each store lists its excluded items. At 109 stores, what you pay with a gift card earns nothing: [the list](/does-rakuten-cash-back-work-with-apple-pay-or-paypal/). Orders finished by phone or chat do not qualify.
+You check out on the store's own website and pay the store, not Rakuten. Rakuten's example: spend $100 at a store offering 5% and you earn $5. Taxes and shipping do not earn cash back, most gift cards are excluded, and each store lists its excluded items. At 178 stores, what you pay with a gift card earns nothing: [the list](/does-rakuten-cash-back-work-with-apple-pay-or-paypal/). Orders finished by phone or chat do not qualify.
 
 Rakuten's checklist for an order that tracks:
 
@@ -67,11 +67,11 @@ Rakuten's payment page lists PayPal, check, Bilt points and Samsung Cash. Its ho
 
 ## What the steps earn now
 
-On December 23, 2026, this site read 503 stores on Rakuten: the middle rate was 2%, and 14 stores showed 10% or more.
+On December 24, 2026, this site read 502 stores on Rakuten: the middle rate was 2%, and 12 stores showed 10% or more.
 
-| Store | Rakuten rate, December 23, 2026 |
+| Store | Rakuten rate, December 24, 2026 |
 |---|---|
-| Macy's | 7% |
+| Macy's | 2% |
 | Best Buy | up to 10% |
 | Booking.com | up to 8% |
 | Nike | 2% |
@@ -79,7 +79,7 @@ On December 23, 2026, this site read 503 stores on Rakuten: the middle rate was 
 
 Cash back is a share of the order before tax and shipping: at 2%, a $100 order earns $2; at 8%, it earns $8. A large purchase shows the spread most clearly: a mattress at Nectar read 5% and at Purple 2%; see [Rakuten cash back on a mattress](/rakuten-mattress-cash-back-nectar-casper-sleep-number/). Rates change daily and each store's exclusions decide what counts, so none of this is a promise. Every store is on [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/), the middle rate on [what a typical Rakuten rate is](/average-rakuten-cash-back-rate-today/), and the exclusions on [what does not earn Rakuten cash back](/what-does-not-earn-rakuten-cash-back/).
 
-For a new member the bonus weighs more than the rates: as read on December 23, 2026, joining through a member's link pays $50 after $50 of qualifying purchases within 90 days. How it is paid is on [how the sign-up and referral bonuses work](/rakuten-50-bonus-how-it-works/), and what to buy for it on [what counts as a qualifying purchase](/rakuten-bonus-qualifying-purchase-what-counts/).
+For a new member the bonus weighs more than the rates: as read on December 24, 2026, joining through a member's link pays $50 after $50 of qualifying purchases within 90 days. How it is paid is on [how the sign-up and referral bonuses work](/rakuten-50-bonus-how-it-works/), and what to buy for it on [what counts as a qualifying purchase](/rakuten-bonus-qualifying-purchase-what-counts/).
 
 ## Who should skip it
 

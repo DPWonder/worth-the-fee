@@ -1,28 +1,17 @@
 # Rakuten Ulta cash back: does Rakuten work at Ulta, and what is excluded?
 
 Source: https://itsworththefee.com/rakuten-ulta-cash-back-how-it-works/
-Rate read from Rakuten: 2026-12-23
+Rate read from Rakuten: 2026-12-24
 Facts checked: 2026-12-23
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On December 23, 2026, Rakuten's page for Ulta showed up to 10% cash back (up to 10 Membership Rewards points per dollar if your Rakuten account is set to Amex points; our 30 daily readings since Nov 24 range from 2% to 15%). The 10% is for orders you pick up in the store; orders shipped to you earn 2%. BeFrugal's page for Ulta showed 7% cash back the same morning, for up to $120 of a new member's first order, then 2%.
+On December 24, 2026, Rakuten's page for Ulta showed 2% cash back (2 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the lowest of our 31 daily readings since Nov 24). BeFrugal's page for Ulta showed 7% cash back the same morning, for up to $120 of a new member's first order, then 2%.
 
 Yes. On Wednesday, December 23, 2026, Rakuten's Ulta page showed up to 10% cash back, up from 2% on December 22. On Tuesday, December 15, 2026, Rakuten showed 2% cash back at Ulta Beauty, down from 10% on December 14 (no reading on the morning of December 16). On Monday, December 14, 2026, Rakuten showed 10% cash back at Ulta Beauty, up from 6% on December 11 to 13 and its usual 2% on December 2 to 10, after 10% on December 1 and 15% on Cyber Monday. Dior products, Marketplace items, gift cards and the part of an order paid with Ulta rewards earn nothing.
 
-**Picked up in the store or shipped?** On December 23, 2026 Rakuten's rate list for Ulta had two lines: 10% on orders picked up in the store and 2% on everything else that earns. A gift ordered online and collected at the store needs no parcel before Christmas: look for a pickup time on December 24 before you pay. Use only coupon codes shown on Rakuten; one from elsewhere may void the cash back. Other stores: [order online, pick up in the store](/rakuten-cash-back-last-minute-gifts-december-2026/).
+**Picked up in the store or shipped?** On December 24, 2026 Rakuten's page for Ulta had no line of its own for pickup orders. A gift ordered online and collected at the store needs no parcel before Christmas: look for a pickup time on December 24 before you pay. Use only coupon codes shown on Rakuten; one from elsewhere may void the cash back. Other stores: [order online, pick up in the store](/rakuten-cash-back-last-minute-gifts-december-2026/).
 
 This page is information, not financial advice. Rates change daily, so check Ulta's page on Rakuten on the day you shop. For this morning's headline rate here and at other stores, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
-
-## What earns the top Rakuten rate at Ulta?
-
-Rakuten's headline for Ulta, up to 10%, is one line of a longer list. Read December 23, 2026, its page for the store gave these rates:
-
-| Rate | On a $100 order | What earns it |
-|---|---|---|
-| 10% | $10.00 | In Store Pick-Up |
-| 2% | $2.00 | All other items that are not excluded |
-
-The names in the table are Rakuten's own. Its terms on the same page can leave an item out as well, and a rate can change within a day, so what the page shows when you activate is what counts.
 
 ## The morning after Cyber Monday: what an Ulta order earns
 
@@ -34,7 +23,7 @@ This site reads Rakuten's Ulta page every morning. The readings were 2% on Novem
 | $100 | $2.00 | $12.00 | $15.00 | $10.00 |
 | $200 | $4.00 | $24.00 | $30.00 | $20.00 |
 
-A $100 order placed on December 1 earns $5 less than the same order on Cyber Monday and $8 more than on November 24. The raise ended overnight: on December 2 the rate was 2% again, as the "was 2%" label had said. On December 23, 2026 it read up to 10%.
+A $100 order placed on December 1 earns $5 less than the same order on Cyber Monday and $8 more than on November 24. The raise ended overnight: on December 2 the rate was 2% again, as the "was 2%" label had said. On December 24, 2026 it read 2%.
 
 Other beauty stores in the same morning's readings, from this site's tracker:
 
@@ -53,7 +42,7 @@ The listing says cash back is added to the Rakuten account in a few days.
 
 ## What is excluded
 
-Rakuten's terms for Ulta, read December 23, 2026:
+Rakuten's terms for Ulta, read December 24, 2026:
 
 | Excluded | What it means in practice |
 |---|---|
@@ -113,9 +102,9 @@ Cash back also comes on top of what your credit card earns; see [stacking with c
 
 ## Does a first order at Ulta count toward Rakuten's $50 bonus?
 
-**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed up to 10% at Ulta on December 23, 2026: a $100 order earns at most $10.00 in cash back. At Ulta, Dior products, Marketplace items, gift cards and the part paid with Ulta rewards earn nothing. What earns nothing does not count toward the bonus. Its terms do not say what happens to an order paid with a gift card, so use a card of your own for this one. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
+**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed 2% at Ulta on December 24, 2026: a $100 order earns $2.00 in cash back and more than covers the $50 to spend. At Ulta, Dior products, Marketplace items, gift cards and the part paid with Ulta rewards earn nothing. What earns nothing does not count toward the bonus. Its terms do not say what happens to an order paid with a gift card, so use a card of your own for this one. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
 
-**The card you pay with adds to the cash back.** On a $100 order started at Rakuten, its "up to 10%" (December 23) is at most $10. A card that pays 3% back online adds $3; if yours already pays 2%, the gain is only $1.
+**The card you pay with adds to the cash back.** On a $100 order started at Rakuten, its 2% (December 24) is $2. A card that pays 3% back online adds $3; if yours already pays 2%, the gain is only $1.
 
 [Amex's Blue Cash Everyday](/amex-blue-cash-referral-link-december-2026/) pays 3% with no annual fee, on up to $6,000 a year of what Amex counts as U.S. online retail (AwardWallet's list, December 23, 2026). Rakuten's own Amex card adds 4% on Rakuten orders. We earn only if you get the first through our link.
 
@@ -124,10 +113,10 @@ Cash back also comes on top of what your credit card earns; see [stacking with c
 ## Quick answers
 
 **Does Rakuten work at Ulta?**
-Yes. Read December 23, 2026: up to 10%. Its usual rate in December 2026 was 2%, with raised days in between: 10% on December 1 and 14, 6% on December 11 to 13. It was 15% on Cyber Monday. When the figure says "up to", only the items or orders named in the list on this page earn the top rate.
+Yes. Read December 24, 2026: 2%. Its usual rate in December 2026 was 2%, with raised days in between: 10% on December 1 and 14, 6% on December 11 to 13. It was 15% on Cyber Monday. When the figure says "up to", only the items or orders named in the list on this page earn the top rate.
 
 **Which brands are excluded at Ulta?**
-Dior is the only brand named in the terms, read December 23, 2026. Marketplace items are also excluded.
+Dior is the only brand named in the terms, read December 24, 2026. Marketplace items are also excluded.
 
 **Do Ulta gift cards earn cash back?**
 No. The terms exclude any gift card, including e-gift cards.

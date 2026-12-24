@@ -1,13 +1,13 @@
 # Rakuten Levi's cash back: does it work, and what is excluded?
 
 Source: https://itsworththefee.com/rakuten-levis-cash-back-how-it-works/
-Rate read from Rakuten: 2026-12-23
+Rate read from Rakuten: 2026-12-24
 Facts checked: 2026-12-15
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On December 23, 2026, Rakuten's page for Levi's showed 2% cash back (2 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the lowest of our 29 daily readings since Nov 25). BeFrugal's page for Levi's showed 7% cash back the same morning, for up to $120 of a new member's first order, then 2%.
+On December 24, 2026, Rakuten's page for Levi's showed 2% cash back (2 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the lowest of our 30 daily readings since Nov 25). BeFrugal's page for Levi's showed 7% cash back the same morning, for up to $120 of a new member's first order, then 2%.
 
-Yes. Gift cards, collaboration collections with other brands, bulk or reseller orders and the part of an order paid with rewards earn nothing. On 12 of 29 mornings read since November 25, the rate was higher than on December 23, 2026 (2%): at most 15% (November 30), most recently 10% (December 14).
+Yes. Gift cards, collaboration collections with other brands, bulk or reseller orders and the part of an order paid with rewards earn nothing. On 12 of 30 mornings read since November 25, the rate was higher than on December 24, 2026 (2%): at most 15% (November 30), most recently 10% (December 14).
 
 This page is information, not financial advice. Rates change daily, so check the store page on Rakuten on the day you buy. For this morning's headline rate at other stores, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
@@ -87,9 +87,9 @@ The posting line says cash back is added within one week. Payment follows every 
 
 ## Does a first order at Levi's count toward Rakuten's $50 bonus?
 
-**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed 2% at Levi's on December 23, 2026: a $100 order earns $2.00 in cash back and more than covers the $50 to spend. At Levi's, gift cards, collaboration collections, bulk orders and the part paid with rewards earn nothing. What earns nothing does not count toward the bonus. The same goes for what you pay with a gift card, so use a card of your own for this order. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
+**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed 2% at Levi's on December 24, 2026: a $100 order earns $2.00 in cash back and more than covers the $50 to spend. At Levi's, gift cards, collaboration collections, bulk orders and the part paid with rewards earn nothing. What earns nothing does not count toward the bonus. The same goes for what you pay with a gift card, so use a card of your own for this order. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
 
-**The card you pay with adds to the cash back.** On a $100 order started at Rakuten, its 2% (December 23) is $2. A card that pays 3% back online adds $3; if yours already pays 2%, the gain is only $1.
+**The card you pay with adds to the cash back.** On a $100 order started at Rakuten, its 2% (December 24) is $2. A card that pays 3% back online adds $3; if yours already pays 2%, the gain is only $1.
 
 [Amex's Blue Cash Everyday](/amex-blue-cash-referral-link-december-2026/) pays 3% with no annual fee, on up to $6,000 a year of what Amex counts as U.S. online retail (AwardWallet's list, December 23, 2026). Rakuten's own Amex card adds 4% on Rakuten orders. We earn only if you get the first through our link.
 
@@ -98,7 +98,7 @@ The posting line says cash back is added within one week. Payment follows every 
 ## Quick answers
 
 **What rate does Rakuten pay at Levi's?**
-2% on December 23, 2026. It was higher on 12 of 29 mornings read since November 25: at most 15% (November 30), most recently 10% (December 14).
+2% on December 24, 2026. It was higher on 12 of 30 mornings read since November 25: at most 15% (November 30), most recently 10% (December 14).
 
 **Can you use the Levi's welcome code and still get cash back?**
 Not safely. The terms say codes not listed on Rakuten may void cash back.

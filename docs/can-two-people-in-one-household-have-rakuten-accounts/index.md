@@ -1,10 +1,10 @@
 # Can a husband and wife both join Rakuten and each get $50?
 
 Source: https://itsworththefee.com/can-two-people-in-one-household-have-rakuten-accounts/
-Facts checked: 2026-12-23
+Facts checked: 2026-12-24
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-Yes, two adults at one address can each join Rakuten and each qualify for the new-member bonus, $50 after $50 of qualifying purchases within 90 days through a member's link (read December 23, 2026). Rakuten's terms allow one account per person and set no limit per household. But they also say accounts that share an address, a payment method or a name on orders may be flagged as fraudulent referrals, so whether both bonuses are paid at the same address is not confirmed.
+Yes, two adults at one address can each join Rakuten and each qualify for the new-member bonus, $50 after $50 of qualifying purchases within 90 days through a member's link (read December 24, 2026). Rakuten's terms allow one account per person and set no limit per household. But they also say accounts that share an address, a payment method or a name on orders may be flagged as fraudulent referrals, so whether both bonuses are paid at the same address is not confirmed.
 
 This page is information, not financial advice. Rakuten's own pages were read on December 22, 2026. The terms carry the date December 10, 2026, and the referral program terms October 8, 2024. Neither document mentions households, so whether a same-address referral will be paid is not confirmed.
 
@@ -24,7 +24,7 @@ Rakuten's program terms describe the program as a bonus for referring friends an
 3. Make purchases that earn cash back within 90 days of signing up. Amazon.com purchases do not count, other than music.amazon.com.
 4. Be the individual who pays for those purchases.
 
-The offer on Rakuten's referral page, read again on December 23, 2026, still asks for qualifying purchases totaling at least $50 within 90 days, for sign-ups to December 31, 2026. Amounts and requirements vary and change; the details are on [how the sign-up and referral bonuses work](/rakuten-50-bonus-how-it-works/).
+The offer on Rakuten's referral page, read again on December 24, 2026, still asks for qualifying purchases totaling at least $50 within 90 days, for sign-ups to December 31, 2026. Amounts and requirements vary and change; the details are on [how the sign-up and referral bonuses work](/rakuten-50-bonus-how-it-works/).
 
 ## Who should join first
 

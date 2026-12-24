@@ -4,17 +4,17 @@ Source: https://itsworththefee.com/does-rakuten-cash-back-work-with-apple-pay-or
 Facts checked: 2026-12-23
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-With PayPal or Apple Pay usually yes, with a gift card often not. What is paid with a gift card earns nothing at 109 stores, Apple, Nike, Lowe's and Sam's Club among them, by their terms on Rakuten (read between December 2 and December 23, 2026). Two of 191 stores read exclude a quick way to pay by name: Kohl's (Apple Pay, Masterpass and Visa Checkout) and Temu (Cash App Pay on a phone, and One Click Pay). Rakuten's own blog says PayPal, Apple Pay, Shop Pay, Google Pay and Samsung Pay can open a new window or app that may interrupt tracking, so a wallet that is allowed can still leave the order unrecorded.
+With PayPal or Apple Pay usually yes, with a gift card often not. What is paid with a gift card earns nothing at 178 stores, Apple, Nike, Lowe's and Sam's Club among them, by their terms on Rakuten (read December 24, 2026). Two of 191 stores read exclude a quick way to pay by name: Kohl's (Apple Pay, Masterpass and Visa Checkout) and Temu (Cash App Pay on a phone, and One Click Pay). Rakuten's own blog says PayPal, Apple Pay, Shop Pay, Google Pay and Samsung Pay can open a new window or app that may interrupt tracking, so a wallet that is allowed can still leave the order unrecorded.
 
 This page is information, not financial advice. Store terms change; read the store's Rakuten terms on the day you buy.
 
-Not a member yet? When checked on December 23, 2026, Rakuten's referral offer was a $50 bonus after you join and spend $50 on qualifying purchases within 90 days. The terms on Rakuten's refer-a-friend page, read December 23, 2026, give 11:59 PM Pacific on December 31, 2026 as the last moment to join.
+Not a member yet? When checked on December 24, 2026, Rakuten's referral offer was a $50 bonus after you join and spend $50 on qualifying purchases within 90 days. The terms on Rakuten's refer-a-friend page, read December 24, 2026, give 11:59 PM Pacific on December 31, 2026 as the last moment to join.
 
 ## Can you pay with a gift card and still get Rakuten cash back?
 
 It depends on the store. The cards people are most often given, with this morning's rate:
 
-| The card you hold | Rakuten's rate, December 23 | An order paid with that card |
+| The card you hold | Rakuten's rate, December 24 | An order paid with that card |
 |---|---|---|
 | [Target](/rakuten-target-cash-back-how-it-works/) | 1% | Not said in the store's terms |
 | [Walmart](/rakuten-walmart-cash-back-how-it-works/) | None | Rakuten shows no cash back there now |
@@ -22,8 +22,8 @@ It depends on the store. The cards people are most often given, with this mornin
 | [Apple](/rakuten-apple-cash-back-how-it-works/) | 2% | What is paid with it earns nothing |
 | [Nike](/rakuten-nike-cash-back-how-it-works/) | 2% | Earns nothing |
 | [Sephora](/rakuten-sephora-cash-back-how-it-works/) | 2% | Not said in the store's terms; the part paid with rewards earns nothing |
-| [Ulta](/rakuten-ulta-cash-back-how-it-works/) | Up to 10% | Not said in the store's terms; the part paid with Ulta rewards earns nothing |
-| [Macy's](/rakuten-macys-cash-back-how-it-works/) | 7% | Not said in the store's terms; the part paid with Star Dollars earns nothing |
+| [Ulta](/rakuten-ulta-cash-back-how-it-works/) | 2% | Not said in the store's terms; the part paid with Ulta rewards earns nothing |
+| [Macy's](/rakuten-macys-cash-back-how-it-works/) | 2% | Not said in the store's terms; the part paid with Star Dollars earns nothing |
 | [Kohl's](/rakuten-kohls-cash-back-how-it-works/) | 2% | Not said in the store's terms; the part paid with Kohl's Cash earns nothing |
 | [Lowe's](/rakuten-lowes-cash-back-how-it-works/) | 1% | The part paid with it earns nothing, by Rakuten's help page |
 | [Home Depot](/rakuten-home-depot-cash-back-how-it-works/) | None | Rakuten shows no cash back there now |
@@ -37,18 +37,22 @@ A Visa or Mastercard gift card is typed in like any other card number, and none 
 
 **Is this the order that is to bring you the $50 for joining?** Then leave the gift card out of it: within 90 days of joining, make one order of $50 or more, before tax and shipping, with a card of your own, and keep what you bought. Use the gift card in a separate order. Only purchases that earn cash back count, some stores refuse the whole order, and Rakuten's referral terms do not mention gift cards.
 
-**The 109 stores where what you pay with a gift card earns nothing, by their terms on Rakuten, read between December 2 and December 23, 2026:**
+**The 178 stores where what you pay with a gift card earns nothing, by their terms on Rakuten, read December 24, 2026:**
 
-- **1 to B:** 1-800 Contacts, 1-800-PetMeds, Abercrombie & Fitch, Ace Hardware, Advance Auto Parts, Aerie, AliExpress, All-Clad, Apple, Ariat, At Home, Athleta, Banana Republic, Belk, Billabong, Birkenstock, Blue Apron, Bluemercury, Brooklinen, Buckle, Budget
-- **C to G:** Cabela's, Callaway Golf, Calpak, Carter's, Chewy, Clinique, Columbia, Cotton On, Crocs, CVS, Dansko, Dick's Sporting Goods, Dickies, Diesel, DSW, Duluth Trading, Ecco, Estee Lauder, Everlane, Finish Line, Garnet Hill, GetYourGuide, Gymshark
-- **H to M:** H&M, HelloFresh, Hey Dude, Hoka, Hollister, Hotels.com, Hunter Boots, J.Jill, JD Sports, Keen, Lane Bryant, Lee, LEGO, Levi's, Lowe's, Lucky Brand, Marmot, McAfee, Mejuri, Men's Wearhouse, Michael Kors Outlet, MSI
-- **N to R:** Neiman Marcus, New Balance, Nike, NYX Cosmetics, Oakley, Omaha Steaks, Oofos, Panasonic, Pandora, Patagonia, PGA Tour Superstore, Princess Polly, ProFlowers, Quiksilver, Raymour & Flanigan, Rugs USA
-- **S to V:** Sam's Club, Sennheiser, Shein, Skechers, Solo Stove, Soma, Spanx, Staples, StubHub, Talbots, Tarte, Tecovas, Timberland, Tire Rack, Tommy Bahama, Torrid, Tractor Supply, Travis Mathew, Trip.com, Tumi, Uniqlo, Viator, Vineyard Vines, Vionic
-- **W to Z:** Whirlpool, Zales, Zappos
+- **1 to A:** 1-800 Contacts, 1-800-PetMeds, Abercrombie & Fitch, Ace Hardware, Advance Auto Parts, Aerie, AliExpress, All-Clad, Allen Edmonds, American Eagle, Anker, Apple, Arc'teryx, Ariat, Ashley, At Home, Athleta, Away
+- **B:** Ballard Designs, Banana Republic, Banana Republic Factory, Bed Bath & Beyond, Belk, Benefit Cosmetics, Bergdorf Goodman, Billabong, Birkenstock, Blue Apron, Bluemercury, Bobbi Brown, Boost Mobile, Brooklinen, Buckle, Budget
+- **C to D:** Callaway Golf, Calpak, Calvin Klein, Carter's, CB2, Charlotte Tilbury, Chewy, Chico's, Clinique, Columbia, Corsair, Cotton On, Crocs, CVS, Dansko, Dick's Sporting Goods, Dickies, Diesel, DJI, DKNY, Dr. Martens, DSW, Duluth Trading
+- **E to H:** Ecco, Eddie Bauer, Eileen Fisher, Estee Lauder, Everlane, Fanatics, Farfetch, Finish Line, Florsheim, Garnet Hill, GetYourGuide, GlassesUSA, Gymshark, H&M, Hanna Andersson, HelloFresh, Hey Dude, Hibbett, Hoka, Hollister, Hotels.com, Hugo Boss, Hunter Boots
+- **I to L:** IKEA, iRobot, J.Jill, JD Sports, JetBlue Vacations, Keen, Kenneth Cole, Kiehl's, Kohler, L.L.Bean, Lancome, Lands' End, Lane Bryant, Lee, LEGO, Levi's, Lovevery, Lowe's, Lucky Brand
+- **M to O:** MAC Cosmetics, Madewell, Mango, Marmot, Maurices, McAfee, Mejuri, Men's Wearhouse, Michael Kors, Michael Kors Outlet, Movado, MSI, Neiman Marcus, New Balance, NFL Shop, Nike, Nine West, NYX Cosmetics, Oakley, Omaha Steaks, Oofos, Oriental Trading, Origins, Overstock
+- **P to R:** Panasonic, Pandora, Parachute, Paramount+, Patagonia, Peloton, PGA Tour Superstore, Princess Polly, ProFlowers, Quiksilver, Rack Room Shoes, Raymour & Flanigan, Rothy's, Ruggable, Rugs USA
+- **S:** Sally Beauty, Sam Edelman, Sam's Club, Sennheiser, Shein, Shopbop, Skechers, Sleep Number, Solo Stove, Soma, Spanx, Staples, StubHub, Swarovski, Sweetwater
+- **T to W:** Talbots, Tarte, Tecovas, The Container Store, Thrive Market, Tillys, Timberland, Tire Rack, Tommy Bahama, Torrid, Tractor Supply, Travis Mathew, Trip.com, Tumi, Uniqlo, Vans, Viator, Vineyard Vines, Vionic, Vivid Seats, Whirlpool, White House Black Market
+- **Z:** Zales, Zappos, Zwilling
 
-At 144 other stores the terms were read and do not say. A store named nowhere here was not read for this page: look at "Exclusions" on its Rakuten page.
+At 234 other stores the terms were read and do not say. A store named nowhere here was not read for this page: look at "Exclusions" on its Rakuten page.
 
-Rakuten's gift card FAQ, read December 22, 2026, adds Best Buy, Fanatics, Marriott, Old Navy and Petco, for the part paid with the card. At Best Buy the store's own terms leave out only the purchase of gift cards, and at Old Navy and Petco they say just "gift cards"; until the two agree, the stricter reading is the safer one.
+Rakuten's gift card FAQ, read December 22, 2026, adds Best Buy, Marriott, Old Navy and Petco, for the part paid with the card. At Best Buy the store's own terms leave out only the purchase of gift cards, and at Old Navy and Petco they say just "gift cards"; until the two agree, the stricter reading is the safer one.
 
 ## The short version, by payment method
 
@@ -107,7 +111,7 @@ Whether buying a gift card earns is another question; see [gift cards and Rakute
 ## Quick answers
 
 **Can you pay with a gift card and still get Rakuten cash back?**
-At 109 stores, no: their terms give nothing on what is paid with one. At 144 others whose terms were read, they do not say.
+At 178 stores, no: their terms give nothing on what is paid with one. At 234 others whose terms were read, they do not say.
 
 **Does Rakuten cash back work with PayPal?**
 Usually. None of the 191 stores' terms read between December 20 and 23, 2026 excludes PayPal, but Rakuten says its pop-up can interrupt tracking.

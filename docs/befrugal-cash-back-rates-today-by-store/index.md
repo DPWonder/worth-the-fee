@@ -1,19 +1,19 @@
 # BeFrugal cash back rates today, by store
 
 Source: https://itsworththefee.com/befrugal-cash-back-rates-today-by-store/
-Rates read: 2026-12-23
+Rates read: 2026-12-24
 Publisher: Worth the Fee (independent; this page carries disclosed referral links)
 
-On December 23, 2026, BeFrugal's own store pages showed cash back at 262 of the 324 stores read that morning. The highest rate for orders after a new member's first was up to 45% at McAfee. BeFrugal's rate for such later orders was higher than Rakuten's rate at 133 of the 320 stores read at both sites that morning. At 234 of the 324 stores its page shows a higher figure, mostly 5 points more: that is for a new member's first order, where it adds at most $6. An "up to" rate is a ceiling: it applies to some items or categories only, and most earn less.
+On December 24, 2026, BeFrugal's own store pages showed cash back at 262 of the 324 stores read that morning. The highest rate for orders after a new member's first was up to 45% at McAfee. BeFrugal's rate for such later orders was higher than Rakuten's rate at 134 of the 319 stores read at both sites that morning. At 234 of the 324 stores its page shows a higher figure, mostly 5 points more: that is for a new member's first order, where it adds at most $6. An "up to" rate is a ceiling: it applies to some items or categories only, and most earn less.
 
 ## Highest BeFrugal cash back rates today
 
-The 10 highest rates for later orders among the 324 stores read on December 23, 2026, by rate and then by name. Stores where BeFrugal pays new customers only are left out. 3 more stores showed the same figure as the last one listed; the full table below has them. "Up to" means the rate applies to some items or categories only.
+The 10 highest rates for later orders among the 324 stores read on December 24, 2026, by rate and then by name. Stores where BeFrugal pays new customers only are left out. 3 more stores showed the same figure as the last one listed; the full table below has them. "Up to" means the rate applies to some items or categories only.
 
 1. McAfee: up to 45%
 2. Best Buy: up to 20%
 3. Norton: 20%
-4. CVS: 15%
+4. Under Armour: 14%
 5. Puma: up to 13%
 6. EyeBuyDirect: up to 12%
 7. Kiehl's: 12%
@@ -21,7 +21,7 @@ The 10 highest rates for later orders among the 324 stores read on December 23, 
 9. Walmart: up to 12%
 10. NYX Cosmetics: 11%
 
-## BeFrugal's rate at every store read on December 23, 2026
+## BeFrugal's rate at every store read on December 24, 2026
 
 | Store | BeFrugal, later orders | A new member's first order | Rakuten |
 |---|---|---|---|
@@ -29,8 +29,8 @@ The 10 highest rates for later orders among the 324 stores read on December 23, 
 | NordVPN | 40%, new subscriptions only | 45%, up to $120 | 20% |
 | Best Buy | Up to 20% | the same | Up to 10% |
 | Norton | 20% | 25%, up to $120 | 20% |
-| CVS | 15% | 15%, that day, up to $150; standard 6% | 3% |
 | Kate Spade | 15%, new customers only | 20%, up to $120 | 2% |
+| Under Armour | 14% | 14%, that day, up to $150; standard 8% | 2% |
 | Puma | Up to 13% | Up to 18%, at most $6 extra | 3% |
 | EyeBuyDirect | Up to 12% | Up to 17%, at most $6 extra | Up to 5% |
 | Kiehl's | 12% | 17%, up to $120 | 5% |
@@ -41,6 +41,7 @@ The 10 highest rates for later orders among the 324 stores read on December 23, 
 | Ray-Ban | Up to 11% | Up to 16%, at most $6 extra | Up to 4% |
 | Sunglass Hut | Up to 11% | Up to 16%, at most $6 extra | Up to 8% |
 | Home Depot | Up to 10.1% | Up to 10.1%, that day, at most $6 extra; standard 8% | None |
+| CVS | 10% | 10%, that day, up to $150; standard 6% | 3% |
 | Estee Lauder | 10% | 15%, up to $120 | 3% |
 | OtterBox | 10% | 15%, up to $120 | 3% |
 | Reebok | 10% | 15%, up to $120 | 4% |
@@ -51,9 +52,7 @@ The 10 highest rates for later orders among the 324 stores read on December 23, 
 | Bluemercury | 8% | 13%, up to $120 | 2% |
 | iRobot | Up to 8% | Up to 13%, at most $6 extra | 2% |
 | LensCrafters | Up to 8% | Up to 13%, at most $6 extra | 4% |
-| Macy's | 8% | 8%, that day, up to $150; standard 5% | 7% |
 | QVC | 8% | 13%, up to $120 | 2% |
-| Under Armour | 8% | 13%, up to $120 | 2% |
 | Casper | Up to 7% | 20%, new customers | 2% |
 | Eddie Bauer | 7% | 12%, up to $120 | 2% |
 | GetYourGuide | 7% | 12%, up to $120 | 2% |
@@ -79,6 +78,7 @@ The 10 highest rates for later orders among the 324 stores read on December 23, 
 | FTD | 5% | 10%, up to $120 | 15% |
 | Hertz | 5% | 10%, up to $120 | None |
 | JD Sports | 5% | 10%, up to $120 | 8% |
+| Macy's | 5% | 10%, up to $120 | 2% |
 | Men's Wearhouse | Up to 5% | Up to 10%, at most $6 extra | Up to 2.5% |
 | New Balance | 5% | 10%, up to $120 | 3% |
 | Office Depot | Up to 5% | Up to 10%, at most $6 extra | 2% |
@@ -87,7 +87,7 @@ The 10 highest rates for later orders among the 324 stores read on December 23, 
 | Samsonite | 5% | 10%, up to $120 | 2.5% |
 | Sephora | 5% | 5%, that day, up to $150; standard 4% | 2% |
 | Sperry | 5% | 10%, up to $120 | 6% |
-| Teleflora | 5% | 14%, new customers | 25% |
+| Teleflora | 5% | 14%, new customers | 22% |
 | Vitamix | 5% | 10%, up to $120 | 4.5% |
 | Ace Hardware | Up to 4% | Up to 9%, at most $6 extra | Up to 6% |
 | Acer | 4% | 9%, up to $120 | 3% |
@@ -112,7 +112,7 @@ The 10 highest rates for later orders among the 324 stores read on December 23, 
 | Gap | 4% | 9%, up to $120 | 2% |
 | Gap Factory | 4% | 9%, up to $120 | 2% |
 | Golf Galaxy | 4% | 9%, up to $120 | 2% |
-| Groupon | Up to 4% | 12%, new customers | 17% |
+| Groupon | Up to 4% | 12%, new customers | 2% |
 | Guess | 4% | 9%, up to $120 | 2% |
 | Hey Dude | 4% | 9%, up to $120 | 3% |
 | Hotels.com | Up to 4% | Up to 9%, at most $6 extra | Up to 3% |
@@ -145,7 +145,6 @@ The 10 highest rates for later orders among the 324 stores read on December 23, 
 | Vivid Seats | Up to 4% | Up to 9%, at most $6 extra | 2% |
 | Walgreens | 4% | 9%, up to $120 | 2% |
 | White House Black Market | 4% | 9%, up to $120 | 2% |
-| Zappos | 4% | the same | 2% |
 | Alamo | 3% | 8%, up to $120 | None |
 | Alo Yoga | 3%, new customers only | 8%, up to $120 | 2% |
 | Asics | 3% | 8%, up to $120 | 3% |
@@ -162,6 +161,7 @@ The 10 highest rates for later orders among the 324 stores read on December 23, 
 | J.Crew | 3% | 8%, up to $120 | 2% |
 | J.Crew Factory | 3% | 8%, up to $120 | 2% |
 | J.Jill | 3% | 8%, up to $120 | 2% |
+| JCPenney | 3% | the same | None |
 | Jos. A. Bank | 3% | 8%, up to $120 | 2.5% |
 | L.L.Bean | 3% | 8%, up to $120 | 2% |
 | LEGO | 3% | 8%, up to $120 | Up to 2.5% |
@@ -184,6 +184,7 @@ The 10 highest rates for later orders among the 324 stores read on December 23, 
 | Canon | Up to 2.5% | Up to 7.5%, at most $6 extra | 5% |
 | GlassesUSA | 2.5% | 7.5%, up to $120 | 2.5% |
 | L'Occitane | 2.5% | 7.5%, up to $120 | 4% |
+| Zappos | 2.4% | the same | 2% |
 | Academy Sports | 2% | 7%, up to $120 | 2% |
 | ASOS | Up to 2% | 8%, new customers | 2% |
 | Avis | 2% | 7%, up to $120 | 5% |
@@ -228,7 +229,7 @@ The 10 highest rates for later orders among the 324 stores read on December 23, 
 | The Container Store | 2% | 7%, up to $120 | 2% |
 | Tommy Hilfiger | 2% | 7%, up to $120 | 2% |
 | UGG | 2% | 7%, up to $120 | 2% |
-| Ulta | 2% | 7%, up to $120 | Up to 10% |
+| Ulta | 2% | 7%, up to $120 | 2% |
 | Vans | 2% | 7%, up to $120 | 2% |
 | Vineyard Vines | 2% | 7%, up to $120 | 2% |
 | Vistaprint | 2% | 7%, up to $120 | 2% |
@@ -236,7 +237,6 @@ The 10 highest rates for later orders among the 324 stores read on December 23, 
 | Warby Parker | 2% | 7%, up to $120 | 2% |
 | Wrangler | 2% | 7%, up to $120 | 2% |
 | Zales | 2% | 7%, up to $120 | 2% |
-| JCPenney | 1.8% | the same | None |
 | Madewell | 1.5% | 6.5%, up to $120 | 2% |
 | Lancome | 1.2% | the same | 2% |
 | Tractor Supply | 1.2% | the same | 1% |
@@ -347,7 +347,7 @@ The 10 highest rates for later orders among the 324 stores read on December 23, 
 | West Elm | None | the same | None |
 | Williams Sonoma | None | the same | None |
 | World Market | None | the same | None |
-| Wyndham | None | the same | None |
+| Wyndham | None | the same | Not read |
 | Zumiez | None | the same | None |
 
 ## One page per store
@@ -387,11 +387,12 @@ The 10 highest rates for later orders among the 324 stores read on December 23, 
 
 - NordVPN: BeFrugal 40%, new subscriptions only, Rakuten 20%
 - Kate Spade: BeFrugal 15%, new customers only, Rakuten 2%
-- CVS: BeFrugal 15%, Rakuten 3%
+- Under Armour: BeFrugal 14%, Rakuten 2%
 - Walmart: BeFrugal up to 12%, Rakuten none
 - Home Depot: BeFrugal up to 10.1%, Rakuten none
 - Best Buy: BeFrugal up to 20%, Rakuten up to 10%
 - Puma: BeFrugal up to 13%, Rakuten 3%
+- CVS: BeFrugal 10%, Rakuten 3%
 - Estee Lauder: BeFrugal 10%, Rakuten 3%
 - EyeBuyDirect: BeFrugal up to 12%, Rakuten up to 5%
 - Kiehl's: BeFrugal 12%, Rakuten 5%
@@ -399,20 +400,19 @@ The 10 highest rates for later orders among the 324 stores read on December 23, 
 - NYX Cosmetics: BeFrugal 11%, Rakuten 4%
 - Oakley: BeFrugal up to 11%, Rakuten up to 4%
 - OtterBox: BeFrugal 10%, Rakuten 3%
-- Ray-Ban: BeFrugal up to 11%, Rakuten up to 4%
 
 Every store read at both sites: https://itsworththefee.com/rakuten-vs-befrugal-rates-today/
 
 ## Quick answers
 
 **Which store has the highest BeFrugal cash back rate today?**
-On December 23, 2026, BeFrugal's highest rate for later orders, not only for a new member's first, was up to 45%, at McAfee. Stores where it pays new customers only are left out. "Up to" means that rate applies to some items only. BeFrugal showed a rate at 262 of the 324 stores read; the rest showed no cash back.
+On December 24, 2026, BeFrugal's highest rate for later orders, not only for a new member's first, was up to 45%, at McAfee. Stores where it pays new customers only are left out. "Up to" means that rate applies to some items only. BeFrugal showed a rate at 262 of the 324 stores read; the rest showed no cash back.
 
 **At how many stores does BeFrugal show more cash back than Rakuten today?**
-On December 23, 2026, BeFrugal's rate for later orders was higher than Rakuten's rate at 133 of the 320 stores read at both sites. Rakuten's was higher at 98, and 80 were the same; the other 9 showed a dollar amount and were not compared. By the figure on BeFrugal's pages, which is mostly for a new member's first order, it would be 235. Many of these are "up to" rates, which apply to some items only.
+On December 24, 2026, BeFrugal's rate for later orders was higher than Rakuten's rate at 134 of the 319 stores read at both sites. Rakuten's was higher at 96, and 80 were the same; the other 9 showed a dollar amount and were not compared. By the figure on BeFrugal's pages, which is mostly for a new member's first order, it would be 237. Many of these are "up to" rates, which apply to some items only.
 
 **How often are BeFrugal's rates read for this page?**
-Once a day, in the morning Pacific time. A script opens each store's public page on befrugal.com, one page at a time, and records the rate it states; the terms behind the page give the standard rate. The newest reading is from December 23, 2026. A rate can change within a day, so the rate BeFrugal shows when you activate is the one that counts.
+Once a day, in the morning Pacific time. A script opens each store's public page on befrugal.com, one page at a time, and records the rate it states; the terms behind the page give the standard rate. The newest reading is from December 24, 2026. A rate can change within a day, so the rate BeFrugal shows when you activate is the one that counts.
 
 ## Sources
 

@@ -1,7 +1,7 @@
 # Which cash back site has the biggest sign-up bonus? December 2026
 
 Source: https://itsworththefee.com/cash-back-sign-up-bonuses-compared/
-Facts checked: 2026-12-23
+Facts checked: 2026-12-24
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
 As read on December 23, 2026, the sign-up bonus for a new member who joins through a referral link was $80 in rewards at Capital One Shopping, $50 at Rakuten, $10 at BeFrugal and typically 2,000 points at Fetch; TopCashback's refer-a-friend page, last read on December 21, stated no bonus for a person who joins through a member's link, while two of its own partner join pages showed $25. The largest number is not the easiest to get: each bonus has its own steps, deadline and form of payment, set out in the table below.
@@ -50,7 +50,7 @@ A practical order: take each bonus on a purchase you were already going to make,
 
 ## You get one bonus per program, not two
 
-Rakuten shows a smaller welcome bonus on its own pages ($10 on its store pages when read on December 23, 2026) and a larger one through a member's link. A new member gets whichever was on the page they joined from, never both. The same holds at BeFrugal, where the join form and the refer-a-friend page state different earning targets for the same $10.
+Rakuten shows a smaller welcome bonus on its own pages ($10 on its store pages when read on December 24, 2026) and a larger one through a member's link. A new member gets whichever was on the page they joined from, never both. The same holds at BeFrugal, where the join form and the refer-a-friend page state different earning targets for the same $10.
 
 More on each: [Rakuten's welcome bonus against the referral bonus](/rakuten-welcome-bonus-vs-referral-bonus/), [how BeFrugal's $10 bonus works](/befrugal-sign-up-bonus-how-it-works/), [Rakuten against Capital One Shopping](/rakuten-vs-capital-one-shopping/), [how a Fetch referral code works](/fetch-referral-code-how-it-works/), [Rakuten against TopCashback](/rakuten-vs-topcashback/).
 

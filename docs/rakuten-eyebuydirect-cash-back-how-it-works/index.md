@@ -1,14 +1,14 @@
 # Rakuten EyeBuyDirect cash back today: up to 5%
 
 Source: https://itsworththefee.com/rakuten-eyebuydirect-cash-back-how-it-works/
-Rates read: 2026-12-23
+Rates read: 2026-12-24
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On December 23, 2026, Rakuten's page for EyeBuyDirect showed up to 5% cash back. Rakuten's terms on that page, read December 2, 2026, say the part of an order paid by insurance earns nothing. That is the lowest of our 22 daily readings since Dec 2; the highest was up to 15%, last seen Dec 21. BeFrugal's page for EyeBuyDirect showed up to 17% cash back the same morning, for a new member's first order (at most $6 extra), then up to 12%.
+On December 24, 2026, Rakuten's page for EyeBuyDirect showed up to 5% cash back. Rakuten's terms on that page, read December 2, 2026, say the part of an order paid by insurance earns nothing. That is the lowest of our 23 daily readings since Dec 2; the highest was up to 15%, last seen Dec 21. BeFrugal's page for EyeBuyDirect showed up to 17% cash back the same morning, for a new member's first order (at most $6 extra), then up to 12%.
 
 ## What earns the top Rakuten rate at EyeBuyDirect?
 
-Rakuten's headline for EyeBuyDirect, up to 5%, is one line of a longer list. Read December 23, 2026, its page for the store gave these rates:
+Rakuten's headline for EyeBuyDirect, up to 5%, is one line of a longer list. Read December 24, 2026, its page for the store gave these rates:
 
 | Rate | On a $100 order | What earns it |
 |---|---|---|
@@ -21,6 +21,7 @@ The names in the table are Rakuten's own. Its terms on the same page can leave a
 
 | Day read | Headline rate |
 |---|---|
+| 2026-12-24 | Up to 5% |
 | 2026-12-23 | Up to 5% |
 | 2026-12-22 | Up to 5% |
 | 2026-12-21 | Up to 15% |
@@ -53,9 +54,9 @@ Read 2026-12-02.
 
 ## Does a first order at EyeBuyDirect count toward Rakuten's $50 bonus?
 
-**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed up to 5% at EyeBuyDirect on December 23, 2026: a $100 order earns at most $5.00 in cash back. Rakuten's terms for EyeBuyDirect, read December 2, 2026: the part of an order paid by insurance earns nothing. The part of an order paid by insurance earns nothing. What earns nothing does not count toward the bonus. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
+**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed up to 5% at EyeBuyDirect on December 24, 2026: a $100 order earns at most $5.00 in cash back. Rakuten's terms for EyeBuyDirect, read December 2, 2026: the part of an order paid by insurance earns nothing. The part of an order paid by insurance earns nothing. What earns nothing does not count toward the bonus. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
 
-**The card you pay with adds to the cash back.** On a $100 order started at Rakuten, its "up to 5%" (December 23) is at most $5. A card that pays 3% back online adds $3; if yours already pays 2%, the gain is only $1.
+**The card you pay with adds to the cash back.** On a $100 order started at Rakuten, its "up to 5%" (December 24) is at most $5. A card that pays 3% back online adds $3; if yours already pays 2%, the gain is only $1.
 
 [Amex's Blue Cash Everyday](/amex-blue-cash-referral-link-december-2026/) pays 3% with no annual fee, on up to $6,000 a year of what Amex counts as U.S. online retail (AwardWallet's list, December 23, 2026). Rakuten's own Amex card adds 4% on Rakuten orders. We earn only if you get the first through our link.
 
@@ -64,13 +65,13 @@ Read 2026-12-02.
 ## Quick answers
 
 **What is the Rakuten cash back rate at EyeBuyDirect today?**
-On December 23, 2026, Rakuten's page for EyeBuyDirect showed up to 5% cash back. Rakuten's terms on that page, read December 2, 2026, say the part of an order paid by insurance earns nothing. That is the lowest of our 22 daily readings since Dec 2; the highest was up to 15%, last seen Dec 21. BeFrugal's page for EyeBuyDirect showed up to 17% cash back the same morning, for a new member's first order (at most $6 extra), then up to 12%.
+On December 24, 2026, Rakuten's page for EyeBuyDirect showed up to 5% cash back. Rakuten's terms on that page, read December 2, 2026, say the part of an order paid by insurance earns nothing. That is the lowest of our 23 daily readings since Dec 2; the highest was up to 15%, last seen Dec 21. BeFrugal's page for EyeBuyDirect showed up to 17% cash back the same morning, for a new member's first order (at most $6 extra), then up to 12%.
 
 **What is the highest Rakuten rate EyeBuyDirect has shown?**
-The highest of our 22 daily readings since December 2, 2026 is up to 15% cash back, last seen December 21, 2026. The lowest is up to 5% cash back, last seen December 23, 2026.
+The highest of our 23 daily readings since December 2, 2026 is up to 15% cash back, last seen December 21, 2026. The lowest is up to 5% cash back, last seen December 24, 2026.
 
 **How often does the Rakuten rate at EyeBuyDirect change?**
-In 22 daily readings since December 2, 2026, the headline changed 6 times. It has shown up to 5% cash back since December 22, 2026.
+In 23 daily readings since December 2, 2026, the headline changed 6 times. It has shown up to 5% cash back since December 22, 2026.
 
 **What is excluded from Rakuten cash back at EyeBuyDirect?**
 As read on December 2, 2026 from the terms on Rakuten's page for EyeBuyDirect: The part of an order paid by insurance earns nothing. A coupon code not listed on Rakuten may void the cash back.

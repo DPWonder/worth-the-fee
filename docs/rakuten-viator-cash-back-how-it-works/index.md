@@ -1,11 +1,11 @@
 # Rakuten Viator cash back: does it work, and what is excluded?
 
 Source: https://itsworththefee.com/rakuten-viator-cash-back-how-it-works/
-Rate read from Rakuten: 2026-12-23
+Rate read from Rakuten: 2026-12-24
 Facts checked: 2026-12-14
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On December 23, 2026, Rakuten's page for Viator showed 10% cash back (10 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the lowest of our 30 daily readings since Nov 24). BeFrugal's page for Viator showed 6% cash back the same morning.
+On December 24, 2026, Rakuten's page for Viator showed 10% cash back (10 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the lowest of our 31 daily readings since Nov 24). BeFrugal's page for Viator showed 6% cash back the same morning.
 
 Yes. On Monday, December 14, 2026, Rakuten's Viator page showed 10% cash back, the same since December 7, down from 11% on December 1 to 6. On November 25, 2026, it showed 11%, with a "was 2%" label. Cash back is paid on completed tours only, and theme park purchases, virtual tours, gift vouchers and bookings made with a discount code or card-linked offer earn nothing.
 
@@ -75,12 +75,12 @@ Viator sells online. The page showed an online rate only. See [how in-store cash
 
 ## Does a first order at Viator count toward Rakuten's $50 bonus?
 
-**Not confirmed for a trip, so place another order first.** Rakuten's help page gives 45 to 120 days after the booking for travel to be confirmed, and its terms do not say whether one confirmed more than 90 days after joining still counts toward the $50. Rakuten showed 10% at Viator on December 23, 2026. Its terms for Viator, read December 23, 2026: theme park tickets and virtual tours earn nothing, and so does a booking that uses a discount code. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
+**Not confirmed for a trip, so place another order first.** Rakuten's help page gives 45 to 120 days after the booking for travel to be confirmed, and its terms do not say whether one confirmed more than 90 days after joining still counts toward the $50. Rakuten showed 10% at Viator on December 24, 2026. Its terms for Viator, read December 24, 2026: theme park tickets and virtual tours earn nothing, and so does a booking that uses a discount code. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
 
 ## Quick answers
 
 **What rate does Rakuten pay at Viator?**
-10% on December 23, 2026. It was higher on 13 of 30 mornings read since November 24: at most 15% (November 30), most recently 11% (December 6).
+10% on December 24, 2026. It was higher on 13 of 31 mornings read since November 24: at most 15% (November 30), most recently 11% (December 6).
 
 **When does Viator cash back post?**
 Within a couple of weeks after the travel is completed, not after booking.

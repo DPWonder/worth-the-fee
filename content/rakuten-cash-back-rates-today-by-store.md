@@ -1,46 +1,43 @@
 ---
-title: Rakuten cash back rates today, by store: 503 stores, read every morning
+title: Rakuten cash back rates today, by store: 502 stores, read every morning
 slug: rakuten-cash-back-rates-today-by-store
-description: The headline Rakuten cash back rate at 503 large stores, read from Rakuten's store pages on December 23, 2026, with what changed since the last reading.
+description: The headline Rakuten cash back rate at 502 large stores, read from Rakuten's store pages on December 24, 2026, with what changed since the last reading.
 topic: rakuten
 cta: rakuten
-checked: 2026-12-23
+checked: 2026-12-24
 ---
 
-On December 23, 2026, the highest headline Rakuten rates among 503 large stores read were McAfee (70%), Teleflora (25%), Blue Apron (20%), Meta (20%), NordVPN (20%). The table below lists every store read, the rate shown on its Rakuten page that day, and whether it moved since the last reading. The reading was taken at about 5:25 AM Pacific time.
+On December 24, 2026, the highest headline Rakuten rates among 502 large stores read were McAfee (70%), Teleflora (22%), Blue Apron (20%), Meta (20%), NordVPN (20%). The table below lists every store read, the rate shown on its Rakuten page that day, and whether it moved since the last reading. The reading was taken at about 5:26 AM Pacific time.
 
 This page is information, not financial advice. Rates change daily, and sometimes within a day, so the rate on Rakuten at the moment you activate is the one that counts.
 
-Whether Rakuten is running a double cash back or site-wide sale today, and which stores it covers, is on [is Rakuten having a sale today](/is-rakuten-having-a-sale-today/).
+Whether Rakuten is running a double cash back or site-wide sale today, and which stores it covers, is on [is Rakuten having a sale today](/is-rakuten-having-a-sale-today/). {{january|Joined Rakuten in December, or joining in January: [which sign-up bonus is yours, the last day to buy and the payment date](/rakuten-sign-up-bonus-january-2027/), by the day you joined.}}
 
-## Rates read on December 23, 2026
+## Rates read on December 24, 2026
 
 "Up to" means the top rate applies to some categories or brands only; most items usually earn less. "None" means the store has a Rakuten page but it showed no cash back that day.
 
 | Store | Headline rate | Since last reading |
 |---|---|---|
 | McAfee | 70% | Same |
-| Teleflora | 25% | Same |
+| Teleflora | 22% | Was 25% |
 | Blue Apron | 20% | Same |
 | Meta | 20% | Same |
 | NordVPN | 20% | Same |
 | Norton | 20% | Same |
-| Groupon | 17% | Was 10% |
 | FTD | 15% | Same |
 | ProFlowers | 15% | Same |
-| [Best Buy](/rakuten-best-buy-cash-back-how-it-works/) | Up to 10% | Was up to 9% |
+| [Best Buy](/rakuten-best-buy-cash-back-how-it-works/) | Up to 10% | Same |
 | LG | 10% | Same |
 | [Petco](/rakuten-petco-cash-back-how-it-works/) | 10% | Same |
-| [Ulta](/rakuten-ulta-cash-back-how-it-works/) | Up to 10% | Was 2% |
 | [Viator](/rakuten-viator-cash-back-how-it-works/) | 10% | Same |
 | The Bouqs | 8.5% | Same |
 | [Booking.com](/rakuten-expedia-booking-com-cash-back/) | Up to 8% | Same |
 | [Finish Line](/rakuten-finish-line-cash-back-how-it-works/) | 8% | Same |
 | Hugo Boss | 8% | Same |
-| JD Sports | 8% | Was 23% |
+| JD Sports | 8% | Same |
 | Sunglass Hut | Up to 8% | Same |
 | Maui Jim | 7.5% | Same |
-| [Macy's](/rakuten-macys-cash-back-how-it-works/) | 7% | Was 4% |
 | 1-800-PetMeds | 6% | Same |
 | [Ace Hardware](/rakuten-ace-hardware-cash-back-how-it-works/) | Up to 6% | Same |
 | DreamCloud | 6% | Same |
@@ -51,7 +48,7 @@ Whether Rakuten is running a double cash back or site-wide sale today, and which
 | [Avis](/rakuten-avis-cash-back-how-it-works/) | 5% | Same |
 | Brilliant Earth | Up to 5% | Same |
 | [Budget](/rakuten-budget-cash-back-how-it-works/) | 5% | Same |
-| Callaway Golf | 5% | Was 3% |
+| Callaway Golf | 5% | Same |
 | Canon | 5% | Same |
 | Dansko | 5% | Same |
 | e.l.f. Cosmetics | 5% | Same |
@@ -88,7 +85,7 @@ Whether Rakuten is running a double cash back or site-wide sale today, and which
 | Oakley | Up to 4% | Same |
 | [Omaha Steaks](/rakuten-omaha-steaks-cash-back-how-it-works/) | 4% | Same |
 | Panasonic | 4% | Same |
-| [Priceline](/rakuten-priceline-cash-back-how-it-works/) | Up to 4% | Was up to 8% |
+| [Priceline](/rakuten-priceline-cash-back-how-it-works/) | Up to 4% | Same |
 | [Ray-Ban](/rakuten-ray-ban-cash-back-how-it-works/) | Up to 4% | Same |
 | Reebok | 4% | Same |
 | Sixt | 4% | Same |
@@ -101,7 +98,7 @@ Whether Rakuten is running a double cash back or site-wide sale today, and which
 | Solo Stove | 3.5% | Same |
 | Tommy John | 3.5% | Same |
 | Acer | 3% | Same |
-| Agoda | 3% | Was 4% |
+| Agoda | 3% | Same |
 | All-Clad | 3% | Same |
 | Asics | 3% | Same |
 | Backcountry | 3% | Same |
@@ -147,7 +144,7 @@ Whether Rakuten is running a double cash back or site-wide sale today, and which
 | Ticketmaster | Up to 3% | Same |
 | Tire Rack | 3% | Same |
 | Travelocity | Up to 3% | Same |
-| Vera Bradley | 3% | Was 2% |
+| Vera Bradley | 3% | Same |
 | Vince | 3% | Same |
 | Vince Camuto | 3% | Same |
 | Volcom | 3% | Same |
@@ -263,6 +260,7 @@ Whether Rakuten is running a double cash back or site-wide sale today, and which
 | GNC | 2% | Same |
 | Godiva | 2% | Same |
 | Golf Galaxy | 2% | Same |
+| Groupon | 2% | Was 17% |
 | Guess | 2% | Same |
 | Gymshark | 2% | Same |
 | [H&M](/rakuten-hm-cash-back-how-it-works/) | 2% | Same |
@@ -286,7 +284,7 @@ Whether Rakuten is running a double cash back or site-wide sale today, and which
 | [Kate Spade](/rakuten-kate-spade-cash-back-how-it-works/) | 2% | Same |
 | Kay Jewelers | 2% | Same |
 | Keds | 2% | Same |
-| Kendra Scott | 2% | Was 3% |
+| Kendra Scott | 2% | Same |
 | Keurig | 2% | Same |
 | [Kohl's](/rakuten-kohls-cash-back-how-it-works/) | 2% | Same |
 | Kohler | 2% | Same |
@@ -306,6 +304,7 @@ Whether Rakuten is running a double cash back or site-wide sale today, and which
 | Lovevery | 2% | Same |
 | Lucky Brand | 2% | Same |
 | MAC Cosmetics | 2% | Same |
+| [Macy's](/rakuten-macys-cash-back-how-it-works/) | 2% | Was 7% |
 | Madewell | 2% | Same |
 | Mango | 2% | Same |
 | Marc Jacobs | 2% | Same |
@@ -404,6 +403,7 @@ Whether Rakuten is running a double cash back or site-wide sale today, and which
 | True Religion | 2% | Same |
 | Tumi | 2% | Same |
 | UGG | 2% | Same |
+| [Ulta](/rakuten-ulta-cash-back-how-it-works/) | 2% | Was up to 10% |
 | [Under Armour](/rakuten-under-armour-cash-back-how-it-works/) | 2% | Same |
 | Uniqlo | 2% | Same |
 | Vans | 2% | Same |
@@ -517,7 +517,6 @@ Whether Rakuten is running a double cash back or site-wide sale today, and which
 | West Elm | None | Same |
 | [Williams Sonoma](/rakuten-williams-sonoma-cash-back-how-it-works/) | None | Same |
 | World Market | None | Same |
-| Wyndham | None | Same |
 | Xfinity | Up to $100 | Same |
 | Yankee Candle | None | Same |
 | Zara | None | Same |
@@ -525,22 +524,16 @@ Whether Rakuten is running a double cash back or site-wide sale today, and which
 
 ## What changed since the last reading
 
-- **Groupon:** 10% on 12/22, 17% today.
-- **Best Buy:** up to 9% on 12/22, up to 10% today.
-- **Ulta:** 2% on 12/22, up to 10% today.
-- **JD Sports:** 23% on 12/22, 8% today.
-- **Macy's:** 4% on 12/22, 7% today.
-- **Callaway Golf:** 3% on 12/22, 5% today.
-- **Priceline:** up to 8% on 12/22, up to 4% today.
-- **Agoda:** 4% on 12/22, 3% today.
-- **Vera Bradley:** 2% on 12/22, 3% today.
-- **Kendra Scott:** 3% on 12/22, 2% today.
+- **Teleflora:** 25% on 12/23, 22% today.
+- **Groupon:** 17% on 12/23, 2% today.
+- **Macy's:** 7% on 12/23, 2% today.
+- **Ulta:** up to 10% on 12/23, 2% today.
 
 Readings on this page started on 11/24/2026. Each reading is the headline rate in the title of the store's own page on Rakuten, taken once a day, usually early in the morning, Pacific time. A store marked "First reading" was added to the list that day.
 
 ## Stores showing no cash back today
 
-Adobe, Airbnb, Alamo, Arlo, Audible, AutoZone, Bath & Body Works, Belkin, Blue Nile, Burberry, Clarks, Converse, Costco, Crate & Barrel, Cupshe, David's Bridal, Dell Outlet, Dillard's, DoorDash, Enterprise, Express, GameStop, Gucci, Guitar Center, H&R Block, Hallmark, Harbor Freight, Herschel, Hertz, Hilton, Home Depot, Hotwire, IT Cosmetics, JCPenney, Kayak, Kipling, Kirkland's, Kmart, Lacoste, Lululemon, National Car Rental, Nespresso, Nordstrom, Pottery Barn, Ralph Lauren, Reformation, REI, Revolve, Road Runner Sports, Rooms To Go, Rue La La, Saks Off 5th, Sierra, Skims, Skullcandy, Southwest Airlines, Spirit Halloween, SSENSE, Superdry, T-Mobile, The Children's Place, ThirdLove, TikTok Shop, Toys R Us, Uncommon Goods, Vuori, Walmart, Wayfair, West Elm, Williams Sonoma, World Market, Wyndham, Yankee Candle, Zara, Zumiez.
+Adobe, Airbnb, Alamo, Arlo, Audible, AutoZone, Bath & Body Works, Belkin, Blue Nile, Burberry, Clarks, Converse, Costco, Crate & Barrel, Cupshe, David's Bridal, Dell Outlet, Dillard's, DoorDash, Enterprise, Express, GameStop, Gucci, Guitar Center, H&R Block, Hallmark, Harbor Freight, Herschel, Hertz, Hilton, Home Depot, Hotwire, IT Cosmetics, JCPenney, Kayak, Kipling, Kirkland's, Kmart, Lacoste, Lululemon, National Car Rental, Nespresso, Nordstrom, Pottery Barn, Ralph Lauren, Reformation, REI, Revolve, Road Runner Sports, Rooms To Go, Rue La La, Saks Off 5th, Sierra, Skims, Skullcandy, Southwest Airlines, Spirit Halloween, SSENSE, Superdry, T-Mobile, The Children's Place, ThirdLove, TikTok Shop, Toys R Us, Uncommon Goods, Vuori, Walmart, Wayfair, West Elm, Williams Sonoma, World Market, Yankee Candle, Zara, Zumiez.
 
 A store can drop to no cash back for a day or a season and come back later. A store that is missing from the table either has no page on Rakuten or its page could not be read today; that is not confirmed either way.
 
@@ -570,13 +563,13 @@ A purchase usually shows as pending within days, then is confirmed after the sto
 ## Quick answers
 
 **Which store has the highest Rakuten rate today?**
-Among the stores read on December 23, 2026, the highest headline rates were McAfee (70%), Teleflora (25%), Blue Apron (20%), Meta (20%), NordVPN (20%). These are ceilings; most items earn less.
+Among the stores read on December 24, 2026, the highest headline rates were McAfee (70%), Teleflora (22%), Blue Apron (20%), Meta (20%), NordVPN (20%). These are ceilings; most items earn less.
 
 **How often do Rakuten rates change?**
 Daily, and sometimes during the day. This page is read once each morning, so check the store's Rakuten page before buying.
 
 **Why does a store show no cash back?**
-Stores set their own rates and can pause them. Today these showed none: Adobe, Airbnb, Alamo, Arlo, Audible, AutoZone, Bath & Body Works, Belkin, Blue Nile, Burberry, Clarks, Converse, Costco, Crate & Barrel, Cupshe, David's Bridal, Dell Outlet, Dillard's, DoorDash, Enterprise, Express, GameStop, Gucci, Guitar Center, H&R Block, Hallmark, Harbor Freight, Herschel, Hertz, Hilton, Home Depot, Hotwire, IT Cosmetics, JCPenney, Kayak, Kipling, Kirkland's, Kmart, Lacoste, Lululemon, National Car Rental, Nespresso, Nordstrom, Pottery Barn, Ralph Lauren, Reformation, REI, Revolve, Road Runner Sports, Rooms To Go, Rue La La, Saks Off 5th, Sierra, Skims, Skullcandy, Southwest Airlines, Spirit Halloween, SSENSE, Superdry, T-Mobile, The Children's Place, ThirdLove, TikTok Shop, Toys R Us, Uncommon Goods, Vuori, Walmart, Wayfair, West Elm, Williams Sonoma, World Market, Wyndham, Yankee Candle, Zara, Zumiez.
+Stores set their own rates and can pause them. Today these showed none: Adobe, Airbnb, Alamo, Arlo, Audible, AutoZone, Bath & Body Works, Belkin, Blue Nile, Burberry, Clarks, Converse, Costco, Crate & Barrel, Cupshe, David's Bridal, Dell Outlet, Dillard's, DoorDash, Enterprise, Express, GameStop, Gucci, Guitar Center, H&R Block, Hallmark, Harbor Freight, Herschel, Hertz, Hilton, Home Depot, Hotwire, IT Cosmetics, JCPenney, Kayak, Kipling, Kirkland's, Kmart, Lacoste, Lululemon, National Car Rental, Nespresso, Nordstrom, Pottery Barn, Ralph Lauren, Reformation, REI, Revolve, Road Runner Sports, Rooms To Go, Rue La La, Saks Off 5th, Sierra, Skims, Skullcandy, Southwest Airlines, Spirit Halloween, SSENSE, Superdry, T-Mobile, The Children's Place, ThirdLove, TikTok Shop, Toys R Us, Uncommon Goods, Vuori, Walmart, Wayfair, West Elm, Williams Sonoma, World Market, Yankee Candle, Zara, Zumiez.
 
 ## Sources
 

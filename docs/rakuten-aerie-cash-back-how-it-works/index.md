@@ -4,7 +4,7 @@ Source: https://itsworththefee.com/rakuten-aerie-cash-back-how-it-works/
 Facts checked: 2026-12-21
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-Yes. On December 23, 2026, Rakuten's Aerie page showed 2% cash back. Gift cards and the part of an order paid with rewards earn nothing. The rate was the same, 2%, on all 22 mornings read from December 2 to December 23, 2026. What Aerie paid on Cyber Monday, November 30, is not confirmed here: this site began reading its page on December 2.
+Yes. On December 24, 2026, Rakuten's Aerie page showed 2% cash back. Gift cards and the part of an order paid with rewards earn nothing. The rate was the same, 2%, on all 23 mornings read from December 2 to December 24, 2026. What Aerie paid on Cyber Monday, November 30, is not confirmed here: this site began reading its page on December 2.
 
 This page is information, not financial advice. Rates change daily, so check Aerie's page on Rakuten on the day you shop. For this morning's headline rate here and at other stores, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
@@ -95,9 +95,9 @@ New to Rakuten? See [is Rakuten free](/is-rakuten-free/), [how to sign up](/how-
 
 ## Does a first order at Aerie count toward Rakuten's $50 bonus?
 
-**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed 2% at Aerie on December 23, 2026: a $100 order earns $2.00 in cash back and more than covers the $50 to spend. At Aerie, gift cards, bought or redeemed, and the part paid with rewards earn nothing, and a coupon code that is not on Rakuten voids the cash back. What earns nothing does not count toward the bonus. The same goes for what you pay with a gift card, so use a card of your own for this order. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
+**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed 2% at Aerie on December 24, 2026: a $100 order earns $2.00 in cash back and more than covers the $50 to spend. At Aerie, gift cards, bought or redeemed, and the part paid with rewards earn nothing, and a coupon code that is not on Rakuten voids the cash back. What earns nothing does not count toward the bonus. The same goes for what you pay with a gift card, so use a card of your own for this order. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
 
-**The card you pay with adds to the cash back.** On a $100 order started at Rakuten, its 2% (December 23) is $2. A card that pays 3% back online adds $3; if yours already pays 2%, the gain is only $1.
+**The card you pay with adds to the cash back.** On a $100 order started at Rakuten, its 2% (December 24) is $2. A card that pays 3% back online adds $3; if yours already pays 2%, the gain is only $1.
 
 [Amex's Blue Cash Everyday](/amex-blue-cash-referral-link-december-2026/) pays 3% with no annual fee, on up to $6,000 a year of what Amex counts as U.S. online retail (AwardWallet's list, December 23, 2026). Rakuten's own Amex card adds 4% on Rakuten orders. We earn only if you get the first through our link.
 
@@ -106,13 +106,13 @@ New to Rakuten? See [is Rakuten free](/is-rakuten-free/), [how to sign up](/how-
 ## Quick answers
 
 **What is Rakuten's cash back at Aerie today?**
-On December 23, 2026, Rakuten's Aerie page showed 2% cash back. On every morning from December 2 to December 22, 2026 it was 2%. Gift cards and the part of an order paid with rewards earn nothing.
+On December 24, 2026, Rakuten's Aerie page showed 2% cash back. On every morning from December 2 to December 22, 2026 it was 2%. Gift cards and the part of an order paid with rewards earn nothing.
 
 **What was Rakuten's Aerie cash back on Cyber Monday 2026?**
 Not confirmed. This site began reading Aerie on December 2, 2026, so it has no reading for November 30. That day Hollister, Gap and Old Navy read 15% and Victoria's Secret 2%.
 
 **Does an Aerie promo code cancel Rakuten cash back?**
-It can. Rakuten's terms on the Aerie page, read December 23, 2026, say coupon codes not listed on Rakuten will void cash back. Codes shown on Aerie's Rakuten page are the ones the terms allow.
+It can. Rakuten's terms on the Aerie page, read December 24, 2026, say coupon codes not listed on Rakuten will void cash back. Codes shown on Aerie's Rakuten page are the ones the terms allow.
 
 ## Sources
 

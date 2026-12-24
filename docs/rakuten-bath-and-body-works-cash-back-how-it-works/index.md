@@ -1,13 +1,13 @@
 # Rakuten and Bath & Body Works: how the cash back works and what is excluded
 
 Source: https://itsworththefee.com/rakuten-bath-and-body-works-cash-back-how-it-works/
-Rate read from Rakuten: 2026-12-23
+Rate read from Rakuten: 2026-12-24
 Facts checked: 2026-12-07
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On December 23, 2026, Rakuten's page for Bath & Body Works showed no cash back (the same on all 26 days we read it since Nov 28). BeFrugal's page for Bath & Body Works showed no cash back the same morning.
+On December 24, 2026, Rakuten's page for Bath & Body Works showed no cash back (the same on all 27 days we read it since Nov 28). BeFrugal's page for Bath & Body Works showed no cash back the same morning.
 
-No. No cash back on any of 26 mornings read from November 28 to December 23, 2026. With no rate, nothing at the store earns: candles, soaps, body care, sale items and gift cards alike. On November 27, 2026 (Black Friday), its Rakuten page carried the label Coupons Only.
+No. No cash back on any of 27 mornings read from November 28 to December 24, 2026. With no rate, nothing at the store earns: candles, soaps, body care, sale items and gift cards alike. On November 27, 2026 (Black Friday), its Rakuten page carried the label Coupons Only.
 
 This page is information, not financial advice. Store listings change, so check the store page on Rakuten on the day you buy. For this morning's headline rates at stores that do pay, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
@@ -83,12 +83,12 @@ The rewards on the card you pay with are separate and are earned either way; see
 
 ## Does a first order at Bath & Body Works count toward Rakuten's $50 bonus?
 
-**No, not while Rakuten shows no cash back there.** Only orders that earn cash back count toward the $50 a new member has to spend within 90 days of joining, and Rakuten showed none at Bath & Body Works on December 23, 2026. Other stores that paid on December 23, 2026: [Ulta](/rakuten-ulta-cash-back-how-it-works/) (up to 10%), [L'Occitane](/rakuten-loccitane-cash-back-how-it-works/) (4%) and [Sephora](/rakuten-sephora-cash-back-how-it-works/) (2%). One order there is enough if what you pay for items that earn cash back comes to $50 or more. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
+**No, not while Rakuten shows no cash back there.** Only orders that earn cash back count toward the $50 a new member has to spend within 90 days of joining, and Rakuten showed none at Bath & Body Works on December 24, 2026. Other stores that paid on December 24, 2026: [L'Occitane](/rakuten-loccitane-cash-back-how-it-works/) (4%), [Sephora](/rakuten-sephora-cash-back-how-it-works/) (2%) and [Ulta](/rakuten-ulta-cash-back-how-it-works/) (2%). One order there is enough if what you pay for items that earn cash back comes to $50 or more. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
 
 ## Quick answers
 
 **Does Rakuten give cash back at Bath & Body Works?**
-No. No cash back on any of 26 mornings read from November 28 to December 23, 2026.
+No. No cash back on any of 27 mornings read from November 28 to December 24, 2026.
 
 **Is there a Black Friday or Cyber Monday rate for Bath & Body Works?**
 No. Both Rakuten pages for the store showed no cash back. The rates on them belong to other stores.

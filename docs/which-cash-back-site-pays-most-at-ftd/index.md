@@ -1,12 +1,12 @@
 # Which cash back site pays most at FTD today?
 
 Source: https://itsworththefee.com/which-cash-back-site-pays-most-at-ftd/
-Rates read: 2026-12-23
+Rates read: 2026-12-24
 Publisher: Worth the Fee (independent; this page carries disclosed referral links)
 
-On December 23, 2026, of the two sites read that day, Rakuten had the higher rate at FTD, 15% against 5% on BeFrugal. BeFrugal's page shows 10%: for up to $120 of a new member's first order, then 5%. Capital One Shopping has not been read since December 14, 2026 and is not ranked.
+On December 24, 2026, of the two sites read that day, Rakuten had the higher rate at FTD, 15% against 5% on BeFrugal. BeFrugal's page shows 10%: for up to $120 of a new member's first order, then 5%. Capital One Shopping has not been read since December 14, 2026 and is not ranked.
 
-| Site | FTD, 2026-12-23 |
+| Site | FTD, 2026-12-24 |
 |---|---|
 | Rakuten | 15% |
 | BeFrugal | 5% |
@@ -18,7 +18,7 @@ This page is information, not financial advice.
 
 ## Which cash back site pays the most at FTD today?
 
-On December 23, 2026, of the two sites read that day, Rakuten had the higher rate at FTD, 15% against 5% on BeFrugal. BeFrugal's page shows 10%: for up to $120 of a new member's first order, then 5%. Capital One Shopping has not been read since December 14, 2026 and is not ranked.
+On December 24, 2026, of the two sites read that day, Rakuten had the higher rate at FTD, 15% against 5% on BeFrugal. BeFrugal's page shows 10%: for up to $120 of a new member's first order, then 5%. Capital One Shopping has not been read since December 14, 2026 and is not ranked.
 
 ## Do the three sites pay in the same form?
 
@@ -26,5 +26,5 @@ Rakuten pays cash back by check or PayPal, or as Amex or Bilt points. BeFrugal p
 
 ## Is the FTD rate the same on every item?
 
-Each site states its own exclusions on its FTD page, and a rate can change within a day. These are the rates read once on December 23, 2026; the rate a site shows when you activate is the one that counts. BeFrugal's page shows 10%: for up to $120 of a new member's first order, then 5%.
+Each site states its own exclusions on its FTD page, and a rate can change within a day. These are the rates read once on December 24, 2026; the rate a site shows when you activate is the one that counts. BeFrugal's page shows 10%: for up to $120 of a new member's first order, then 5%.
 

@@ -1,17 +1,17 @@
 # Rakuten Wayfair cash back: is it on Rakuten, and what works instead?
 
 Source: https://itsworththefee.com/rakuten-wayfair-cash-back-how-it-works/
-Rate read from Rakuten: 2026-12-23
+Rate read from Rakuten: 2026-12-24
 Facts checked: 2026-12-14
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On December 23, 2026, Rakuten's page for Wayfair showed no cash back (the same on all 30 days we read it since Nov 24). BeFrugal's page for Wayfair showed no cash back the same morning.
+On December 24, 2026, Rakuten's page for Wayfair showed no cash back (the same on all 31 days we read it since Nov 24). BeFrugal's page for Wayfair showed no cash back the same morning.
 
-No. No cash back on any of 30 mornings read from November 24 to December 23, 2026. With no rate, a Wayfair order started from Rakuten earns 0%, Black Friday and Cyber Monday included.
+No. No cash back on any of 31 mornings read from November 24 to December 24, 2026. With no rate, a Wayfair order started from Rakuten earns 0%, Black Friday and Cyber Monday included.
 
 This page is information, not financial advice. Rates change daily, so check the store page on Rakuten on the day you buy. For this morning's rates at every store this site reads, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/), and for home stores only, [Rakuten home and furniture cash back today](/rakuten-home-and-furniture-cash-back-today/).
 
-For a new Rakuten member, the joining offer is separate from any store rate: when checked on December 23, 2026, Rakuten's referral offer was a $50 bonus after joining and spending $50 on qualifying purchases within 90 days. The terms on Rakuten's refer-a-friend page, read December 23, 2026, give 11:59 PM Pacific on December 31, 2026 as the last moment to join. While Wayfair shows no cash back, an order there does not count toward it, because a qualifying purchase has to earn cash back.
+For a new Rakuten member, the joining offer is separate from any store rate: when checked on December 24, 2026, Rakuten's referral offer was a $50 bonus after joining and spending $50 on qualifying purchases within 90 days. The terms on Rakuten's refer-a-friend page, read December 24, 2026, give 11:59 PM Pacific on December 31, 2026 as the last moment to join. While Wayfair shows no cash back, an order there does not count toward it, because a qualifying purchase has to earn cash back.
 
 ## What Rakuten's Wayfair page showed on December 2, 2026
 
@@ -61,7 +61,7 @@ Overstock and Bed Bath & Beyond held 2% on every reading. Crate & Barrel went fr
 
 Home and furniture stores in this site's daily list, highest rate first:
 
-| Store | Rakuten's rate, December 23 |
+| Store | Rakuten's rate, December 24 |
 |---|---|
 | Ace Hardware | up to 6% |
 | CB2 | up to 4% |
@@ -130,7 +130,7 @@ Neither site paid on Wayfair on either day read, so switching sites does not cha
 
 Take the same $800 sofa, priced the same at every store, before tax and shipping, or an $800 mattress at Casper:
 
-| Where | Rate read December 23 | Cash back on $800 | With the $50 for a new member |
+| Where | Rate read December 24 | Cash back on $800 | With the $50 for a new member |
 |---|---|---|---|
 | Ashley | 2% | $16 | $66 |
 | Casper (mattress) | 2% | $16 | $66 |
@@ -150,25 +150,25 @@ The general rules would apply. Online purchases typically take weeks to move fro
 
 ## Who should skip it
 
-- You are buying from Wayfair on a day its Rakuten page shows no cash back (none in the reading of December 23, 2026).
+- You are buying from Wayfair on a day its Rakuten page shows no cash back (none in the reading of December 24, 2026).
 - You are delaying a purchase in the hope of a Rakuten rate at Wayfair. None is promised, and sale prices can end.
 - You would pay more at another store only to earn 1% or 2%. On $800, 2% is $16.
 - You plan to use a Wayfair order to meet a new member's qualifying purchase. With no cash back, it does not count.
 
 ## Does a first order at Wayfair count toward Rakuten's $50 bonus?
 
-**No, not while Rakuten shows no cash back there.** Only orders that earn cash back count toward the $50 a new member has to spend within 90 days of joining, and Rakuten showed none at Wayfair on December 23, 2026. Other stores that paid on December 23, 2026: [Macy's](/rakuten-macys-cash-back-how-it-works/) (7%), [Kohl's](/rakuten-kohls-cash-back-how-it-works/) (2%) and [Target](/rakuten-target-cash-back-how-it-works/) (1%). One order there is enough if what you pay for items that earn cash back comes to $50 or more. Some things earn nothing there: at Target, groceries, electronics and toys. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
+**No, not while Rakuten shows no cash back there.** Only orders that earn cash back count toward the $50 a new member has to spend within 90 days of joining, and Rakuten showed none at Wayfair on December 24, 2026. Other stores that paid on December 24, 2026: [Kohl's](/rakuten-kohls-cash-back-how-it-works/) (2%), [Macy's](/rakuten-macys-cash-back-how-it-works/) (2%) and [Target](/rakuten-target-cash-back-how-it-works/) (1%). One order there is enough if what you pay for items that earn cash back comes to $50 or more. Some things earn nothing there: at Target, groceries, electronics and toys. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
 
 ## Quick answers
 
 **Is Wayfair on Rakuten?**
-It has a page. No cash back on any of 30 mornings read from November 24 to December 23, 2026.
+It has a page. No cash back on any of 31 mornings read from November 24 to December 24, 2026.
 
 **What is excluded at Wayfair?**
 No terms or exclusions are listed, because there is no offer. Every purchase earns nothing.
 
 **Which home stores paid cash back on Rakuten today?**
-Read on December 23, 2026: Mattress Firm up to 4%, Casper 2%, Overstock 2%, Ashley 2%, Bed Bath & Beyond 2% and Lowe's 1%. Home Depot showed none and Pottery Barn none.
+Read on December 24, 2026: Mattress Firm up to 4%, Casper 2%, Overstock 2%, Ashley 2%, Bed Bath & Beyond 2% and Lowe's 1%. Home Depot showed none and Pottery Barn none.
 
 ## Not a Rakuten member yet
 

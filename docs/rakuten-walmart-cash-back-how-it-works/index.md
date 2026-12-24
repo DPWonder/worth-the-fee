@@ -1,11 +1,11 @@
 # Rakuten Walmart cash back: does it work, and what is excluded?
 
 Source: https://itsworththefee.com/rakuten-walmart-cash-back-how-it-works/
-Rate read from Rakuten: 2026-12-23
+Rate read from Rakuten: 2026-12-24
 Facts checked: 2026-12-14
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On December 23, 2026, Rakuten's page for Walmart showed no cash back (the same since Nov 25; before that, $5). BeFrugal's page for Walmart showed up to 18% cash back the same morning, for a new member's first order (at most $6 extra), then up to 12%.
+On December 24, 2026, Rakuten's page for Walmart showed no cash back (the same since Nov 25; before that, $5). BeFrugal's page for Walmart showed up to 18% cash back the same morning, for a new member's first order (at most $6 extra), then up to 12%.
 
 On Monday, December 14, 2026, Rakuten showed no cash back at Walmart, as it has on every morning since November 25, Black Friday and Cyber Monday included. On November 24 the same page showed a flat $5 on each of up to three eligible orders of $25 or more, not a percentage of the order. Under that offer, groceries, pharmacy items and orders placed in the Walmart app were excluded.
 
@@ -28,7 +28,7 @@ What a shopper can still do:
 - **Look at the header, not the FAQ.** The header is the rate for the day; the two disagreed on December 1, as set out under "Where sources differ".
 - **Count card rewards alone.** They do not depend on Rakuten.
 - **Compare a store that is paying.** This site's tracker read 1% at [Target](/rakuten-target-cash-back-how-it-works/) on December 1, which is $2.00 on a $200 order of eligible items.
-- **Wait, if the purchase can wait.** On December 23, 2026 Rakuten's rate at Walmart read none; whether or when an offer returns is not confirmed.
+- **Wait, if the purchase can wait.** On December 24, 2026 Rakuten's rate at Walmart read none; whether or when an offer returns is not confirmed.
 
 Each tracked store's newest reading against its Cyber Monday reading is in [Rakuten rates after Cyber Monday](/rakuten-rates-after-cyber-monday-2026/). Stores at their top reading are in [which stores are at their highest rate today](/rakuten-stores-at-highest-rate-today/).
 
@@ -101,12 +101,12 @@ Shopping for a TV? Walmart showed no cash back on December 7, 2026; [these store
 
 ## Does a first order at Walmart count toward Rakuten's $50 bonus?
 
-**No, not even on a day when Rakuten pays there.** Rakuten's Walmart terms, read November 24, 2026, said that Walmart orders do not count toward the referral bonus or the welcome bonus. Other stores that paid on December 23, 2026: [Kohl's](/rakuten-kohls-cash-back-how-it-works/) (2%), [Sam's Club](/rakuten-sams-club-cash-back-how-it-works/) (1%) and [Target](/rakuten-target-cash-back-how-it-works/) (1%). One order there is enough if what you pay for items that earn cash back comes to $50 or more. Some things earn nothing there: at Sam's Club, groceries, household essentials and cell phones; at Target, groceries, electronics and toys. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
+**No, not even on a day when Rakuten pays there.** Rakuten's Walmart terms, read November 24, 2026, said that Walmart orders do not count toward the referral bonus or the welcome bonus. Other stores that paid on December 24, 2026: [Kohl's](/rakuten-kohls-cash-back-how-it-works/) (2%), [Sam's Club](/rakuten-sams-club-cash-back-how-it-works/) (1%) and [Target](/rakuten-target-cash-back-how-it-works/) (1%). One order there is enough if what you pay for items that earn cash back comes to $50 or more. Some things earn nothing there: at Sam's Club, groceries, household essentials and cell phones; at Target, groceries, electronics and toys. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
 
 ## Quick answers
 
 **Does Rakuten pay a percentage at Walmart?**
-No. No cash back on December 23, 2026; on 1 of 30 mornings read since November 24 there was some: at most $5, last on November 24. What it showed then was a flat $5 on each of up to three orders of $25 or more.
+No. No cash back on December 24, 2026; on 1 of 31 mornings read since November 24 there was some: at most $5, last on November 24. What it showed then was a flat $5 on each of up to three orders of $25 or more.
 
 **Do Walmart groceries earn Rakuten cash back?**
 No. Groceries were on the excluded list of the $5 offer, along with pharmacy, optical and Walmart+ memberships.

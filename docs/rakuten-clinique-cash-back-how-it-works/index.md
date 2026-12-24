@@ -1,15 +1,16 @@
 # Rakuten Clinique cash back today: 2%
 
 Source: https://itsworththefee.com/rakuten-clinique-cash-back-how-it-works/
-Rates read: 2026-12-23
+Rates read: 2026-12-24
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On December 23, 2026, Rakuten's page for Clinique showed 2% cash back. Rakuten's terms on that page, read December 23, 2026, say gift cards (bought or used to pay), the part paid with rewards and orders combined with a deal site's promotion earn nothing, and a code not listed on Rakuten voids the cash back. That is the lowest of our 25 daily readings since Nov 29; the highest was 15%, last seen Nov 30. BeFrugal's page for Clinique showed 7% cash back the same morning, for up to $120 of a new member's first order, then 2%.
+On December 24, 2026, Rakuten's page for Clinique showed 2% cash back. Rakuten's terms on that page, read December 24, 2026, say gift cards (bought or used to pay), the part paid with rewards and orders combined with a deal site's promotion earn nothing, and a code not listed on Rakuten voids the cash back. That is the lowest of our 26 daily readings since Nov 29; the highest was 15%, last seen Nov 30. BeFrugal's page for Clinique showed 7% cash back the same morning, for up to $120 of a new member's first order, then 2%.
 
 ## Every reading of Clinique
 
 | Day read | Headline rate |
 |---|---|
+| 2026-12-24 | 2% |
 | 2026-12-23 | 2% |
 | 2026-12-22 | 2% |
 | 2026-12-21 | 6% |
@@ -38,7 +39,7 @@ On December 23, 2026, Rakuten's page for Clinique showed 2% cash back. Rakuten's
 
 ## What Rakuten's page says does not earn cash back at Clinique
 
-Read 2026-12-23.
+Read 2026-12-24.
 
 - Buying or paying with gift cards earns nothing, and so does the part of an order paid with rewards.
 - Combining the order with a deal site's promotion earns nothing.
@@ -46,9 +47,9 @@ Read 2026-12-23.
 
 ## Does a first order at Clinique count toward Rakuten's $50 bonus?
 
-**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed 2% at Clinique on December 23, 2026: a $100 order earns $2.00 in cash back and more than covers the $50 to spend. Rakuten's terms for Clinique, read December 23, 2026: gift cards (bought or used to pay), the part paid with rewards and orders combined with a deal site's promotion earn nothing, and a code not listed on Rakuten voids the cash back. What earns nothing does not count toward the bonus. The same goes for what you pay with a gift card, so use a card of your own for this order. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
+**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed 2% at Clinique on December 24, 2026: a $100 order earns $2.00 in cash back and more than covers the $50 to spend. Rakuten's terms for Clinique, read December 24, 2026: gift cards (bought or used to pay), the part paid with rewards and orders combined with a deal site's promotion earn nothing, and a code not listed on Rakuten voids the cash back. What earns nothing does not count toward the bonus. The same goes for what you pay with a gift card, so use a card of your own for this order. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
 
-**The card you pay with adds to the cash back.** On a $100 order started at Rakuten, its 2% (December 23) is $2. A card that pays 3% back online adds $3; if yours already pays 2%, the gain is only $1.
+**The card you pay with adds to the cash back.** On a $100 order started at Rakuten, its 2% (December 24) is $2. A card that pays 3% back online adds $3; if yours already pays 2%, the gain is only $1.
 
 [Amex's Blue Cash Everyday](/amex-blue-cash-referral-link-december-2026/) pays 3% with no annual fee, on up to $6,000 a year of what Amex counts as U.S. online retail (AwardWallet's list, December 23, 2026). Rakuten's own Amex card adds 4% on Rakuten orders. We earn only if you get the first through our link.
 
@@ -57,16 +58,16 @@ Read 2026-12-23.
 ## Quick answers
 
 **What is the Rakuten cash back rate at Clinique today?**
-On December 23, 2026, Rakuten's page for Clinique showed 2% cash back. Rakuten's terms on that page, read December 23, 2026, say gift cards (bought or used to pay), the part paid with rewards and orders combined with a deal site's promotion earn nothing, and a code not listed on Rakuten voids the cash back. That is the lowest of our 25 daily readings since Nov 29; the highest was 15%, last seen Nov 30. BeFrugal's page for Clinique showed 7% cash back the same morning, for up to $120 of a new member's first order, then 2%.
+On December 24, 2026, Rakuten's page for Clinique showed 2% cash back. Rakuten's terms on that page, read December 24, 2026, say gift cards (bought or used to pay), the part paid with rewards and orders combined with a deal site's promotion earn nothing, and a code not listed on Rakuten voids the cash back. That is the lowest of our 26 daily readings since Nov 29; the highest was 15%, last seen Nov 30. BeFrugal's page for Clinique showed 7% cash back the same morning, for up to $120 of a new member's first order, then 2%.
 
 **What is the highest Rakuten rate Clinique has shown?**
-The highest of our 25 daily readings since November 29, 2026 is 15% cash back, last seen November 30, 2026. The lowest is 2% cash back, last seen December 23, 2026.
+The highest of our 26 daily readings since November 29, 2026 is 15% cash back, last seen November 30, 2026. The lowest is 2% cash back, last seen December 24, 2026.
 
 **How often does the Rakuten rate at Clinique change?**
-In 25 daily readings since November 29, 2026, the headline changed 11 times. It has shown 2% cash back since December 22, 2026.
+In 26 daily readings since November 29, 2026, the headline changed 11 times. It has shown 2% cash back since December 22, 2026.
 
 **What is excluded from Rakuten cash back at Clinique?**
-As read on December 23, 2026 from the terms on Rakuten's page for Clinique: Buying or paying with gift cards earns nothing, and so does the part of an order paid with rewards. Combining the order with a deal site's promotion earns nothing. A coupon, promo code or discount not listed on Rakuten voids the cash back.
+As read on December 24, 2026 from the terms on Rakuten's page for Clinique: Buying or paying with gift cards earns nothing, and so does the part of an order paid with rewards. Combining the order with a deal site's promotion earns nothing. A coupon, promo code or discount not listed on Rakuten voids the cash back.
 
 ## Sources
 

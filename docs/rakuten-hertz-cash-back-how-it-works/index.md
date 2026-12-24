@@ -1,13 +1,13 @@
 # Rakuten Hertz cash back: does it work, and what works instead?
 
 Source: https://itsworththefee.com/rakuten-hertz-cash-back-how-it-works/
-Rate read from Rakuten: 2026-12-23
+Rate read from Rakuten: 2026-12-24
 Facts checked: 2026-12-14
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On December 23, 2026, Rakuten's page for Hertz showed no cash back (the same on all 30 days we read it since Nov 24). BeFrugal's page for Hertz showed 10% cash back the same morning, for up to $120 of a new member's first order, then 5%.
+On December 24, 2026, Rakuten's page for Hertz showed no cash back (the same on all 31 days we read it since Nov 24). BeFrugal's page for Hertz showed 10% cash back the same morning, for up to $120 of a new member's first order, then 5%.
 
-No. No cash back on any of 30 mornings read from November 24 to December 23, 2026. With no rate, a Hertz rental booked from Rakuten earns $0; what does work is cash back at other rental companies and travel sites, and Hertz's own free points program.
+No. No cash back on any of 31 mornings read from November 24 to December 24, 2026. With no rate, a Hertz rental booked from Rakuten earns $0; what does work is cash back at other rental companies and travel sites, and Hertz's own free points program.
 
 This page is information, not financial advice. Rakuten's listings change, so check the store page on the day you book. For this morning's rates at stores that do pay, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
@@ -51,7 +51,7 @@ Priceline and Expedia list Hertz cars among other brands. Whether a given Hertz 
 
 Taxes and fees are a large part of a rental bill and generally earn nothing. On a $300 base rate, 5% is $15.00 and 4% is $12.00.
 
-| Booking | Cash back at Rakuten, December 23, 2026 |
+| Booking | Cash back at Rakuten, December 24, 2026 |
 |---|---|
 | Avis | 5% |
 | Budget | 5% |
@@ -90,15 +90,15 @@ TopCashback's Hertz page showed 5% on a completed rental on November 28, 2026. C
 
 ## Does a first order at Hertz count toward Rakuten's $50 bonus?
 
-**No, not while Rakuten shows no cash back there.** Only orders that earn cash back count toward the $50 a new member has to spend within 90 days of joining, and Rakuten showed none at Hertz on December 23, 2026. Other stores that paid on December 23, 2026: [Avis](/rakuten-avis-cash-back-how-it-works/) (5%), [Budget](/rakuten-budget-cash-back-how-it-works/) (5%) and [Sixt](/rakuten-sixt-cash-back-how-it-works/) (4%). One order there is enough if what you pay for items that earn cash back comes to $50 or more. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
+**No, not while Rakuten shows no cash back there.** Only orders that earn cash back count toward the $50 a new member has to spend within 90 days of joining, and Rakuten showed none at Hertz on December 24, 2026. Other stores that paid on December 24, 2026: [Avis](/rakuten-avis-cash-back-how-it-works/) (5%), [Budget](/rakuten-budget-cash-back-how-it-works/) (5%) and [Sixt](/rakuten-sixt-cash-back-how-it-works/) (4%). One order there is enough if what you pay for items that earn cash back comes to $50 or more. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
 
 ## Quick answers
 
 **Does Rakuten pay cash back at Hertz?**
-No. No cash back on any of 30 mornings read from November 24 to December 23, 2026.
+No. No cash back on any of 31 mornings read from November 24 to December 24, 2026.
 
 **Which rental companies do pay on Rakuten?**
-On December 23, 2026, Avis showed 5%, Budget 5% and Sixt 4%. Enterprise and Alamo showed no cash back. On November 28, 2026, Thrifty showed 3%.
+On December 24, 2026, Avis showed 5%, Budget 5% and Sixt 4%. Enterprise and Alamo showed no cash back. On November 28, 2026, Thrifty showed 3%.
 
 **Do Hertz points expire?**
 Hertz says after five years, or after twelve months with no rental activity.

@@ -1,13 +1,13 @@
 # Rakuten Nautica cash back: the rate today and what is excluded
 
 Source: https://itsworththefee.com/rakuten-nautica-cash-back-how-it-works/
-Rate read from Rakuten: 2026-12-23
+Rate read from Rakuten: 2026-12-24
 Facts checked: 2026-12-16
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On December 23, 2026, Rakuten's page for Nautica showed 2% cash back (2 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the lowest of our 21 daily readings since Dec 3).
+On December 24, 2026, Rakuten's page for Nautica showed 2% cash back (2 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the lowest of our 22 daily readings since Dec 3).
 
-Yes. The only exclusion its Rakuten page lists is orders Nautica treats as resale or bulk orders, and the page says cash back is added to the Rakuten account the next day. On 12 of 21 mornings read since December 3, the rate was higher than on December 23, 2026 (2%): at most 10%, last on December 15.
+Yes. The only exclusion its Rakuten page lists is orders Nautica treats as resale or bulk orders, and the page says cash back is added to the Rakuten account the next day. On 12 of 22 mornings read since December 3, the rate was higher than on December 24, 2026 (2%): at most 10%, last on December 15.
 
 This page is information, not financial advice. Rates change daily, so check Nautica's page on Rakuten when you buy. For this morning's rate at every store this site reads, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/), for clothing stores only see [Rakuten clothing cash back today](/rakuten-clothing-cash-back-today/), and for raised rates see [is Rakuten having a sale today](/is-rakuten-having-a-sale-today/).
 
@@ -124,9 +124,9 @@ The full test is on [what counts as a qualifying purchase](/rakuten-bonus-qualif
 
 ## Does a first order at Nautica count toward Rakuten's $50 bonus?
 
-**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed 2% at Nautica on December 23, 2026: a $100 order earns $2.00 in cash back and more than covers the $50 to spend. At Nautica, orders treated as resale or bulk orders earn nothing. What earns nothing does not count toward the bonus. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
+**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed 2% at Nautica on December 24, 2026: a $100 order earns $2.00 in cash back and more than covers the $50 to spend. At Nautica, orders treated as resale or bulk orders earn nothing. What earns nothing does not count toward the bonus. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
 
-**The card you pay with adds to the cash back.** On a $100 order started at Rakuten, its 2% (December 23) is $2. A card that pays 3% back online adds $3; if yours already pays 2%, the gain is only $1.
+**The card you pay with adds to the cash back.** On a $100 order started at Rakuten, its 2% (December 24) is $2. A card that pays 3% back online adds $3; if yours already pays 2%, the gain is only $1.
 
 [Amex's Blue Cash Everyday](/amex-blue-cash-referral-link-december-2026/) pays 3% with no annual fee, on up to $6,000 a year of what Amex counts as U.S. online retail (AwardWallet's list, December 23, 2026). Rakuten's own Amex card adds 4% on Rakuten orders. We earn only if you get the first through our link.
 
@@ -135,7 +135,7 @@ The full test is on [what counts as a qualifying purchase](/rakuten-bonus-qualif
 ## Quick answers
 
 **What is Rakuten's Nautica rate today?**
-The rate read on December 23, 2026: 2%. Earlier in December 2026 it moved between 2% and 10%: 2% on December 3, 4% on December 4 to 6, marked "was 2%", 10% on December 7, 4% on December 8 to 13, 10% on December 14 and 15, and 2% on December 16.
+The rate read on December 24, 2026: 2%. Earlier in December 2026 it moved between 2% and 10%: 2% on December 3, 4% on December 4 to 6, marked "was 2%", 10% on December 7, 4% on December 8 to 13, 10% on December 14 and 15, and 2% on December 16.
 
 **What does not earn cash back at Nautica?**
 Rakuten's page lists only orders Nautica deems resale or bulk orders.

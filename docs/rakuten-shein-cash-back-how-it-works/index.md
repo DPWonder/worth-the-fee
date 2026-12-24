@@ -1,13 +1,13 @@
 # Rakuten and SHEIN: how the cash back works and what is excluded
 
 Source: https://itsworththefee.com/rakuten-shein-cash-back-how-it-works/
-Rate read from Rakuten: 2026-12-23
+Rate read from Rakuten: 2026-12-24
 Facts checked: 2026-12-22
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On December 23, 2026, Rakuten's page for Shein showed 3% cash back (3 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the lowest of our 29 daily readings since Nov 25). BeFrugal's page for Shein showed up to 20% cash back the same morning, for new Shein customers on a new member's first BeFrugal order (at most $6 extra), 15% on a later one, 1% for repeat customers (1.33% on a new member's first order).
+On December 24, 2026, Rakuten's page for Shein showed 3% cash back (3 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the lowest of our 30 daily readings since Nov 25). BeFrugal's page for Shein showed up to 20% cash back the same morning, for new Shein customers on a new member's first BeFrugal order (at most $6 extra), 15% on a later one, 1% for repeat customers (1.33% on a new member's first order).
 
-Yes. Buying or redeeming gift cards, subscriptions and the redemption of SHEIN reward points earn nothing, and a coupon code not listed on Rakuten may void the cash back. On 19 of 29 mornings read since November 25, the rate was higher than on December 23, 2026 (3%): at most 15% (November 30), most recently 14% (December 21).
+Yes. Buying or redeeming gift cards, subscriptions and the redemption of SHEIN reward points earn nothing, and a coupon code not listed on Rakuten may void the cash back. On 19 of 30 mornings read since November 25, the rate was higher than on December 24, 2026 (3%): at most 15% (November 30), most recently 14% (December 21).
 
 This page is information, not financial advice. Rates change daily, so check the store page on Rakuten on the day you buy. For this morning's headline rate at other stores, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
@@ -87,12 +87,12 @@ Temu, a similar marketplace, has different terms; see [Rakuten at Temu](/rakuten
 
 ## Does a first order at Shein count toward Rakuten's $50 bonus?
 
-**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed 3% at Shein on December 23, 2026: a $100 order earns $3.00 in cash back and more than covers the $50 to spend. At Shein, gift cards, bought or redeemed, subscriptions and the part paid with reward points earn nothing. What earns nothing does not count toward the bonus. The same goes for what you pay with a gift card, so use a card of your own for this order. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
+**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed 3% at Shein on December 24, 2026: a $100 order earns $3.00 in cash back and more than covers the $50 to spend. At Shein, gift cards, bought or redeemed, subscriptions and the part paid with reward points earn nothing. What earns nothing does not count toward the bonus. The same goes for what you pay with a gift card, so use a card of your own for this order. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
 
 ## Quick answers
 
 **What rate does Rakuten pay at SHEIN?**
-3% on December 23, 2026. It was higher on 19 of 29 mornings read since November 25: at most 15% (November 30), most recently 14% (December 21).
+3% on December 24, 2026. It was higher on 19 of 30 mornings read since November 25: at most 15% (November 30), most recently 14% (December 21).
 
 **Why does Rakuten's SHEIN address show "Page Not Found"?**
 The store page sits under the name sheinside. The shein.com address on Rakuten returned an error page on November 25, 2026.

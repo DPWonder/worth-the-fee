@@ -1,15 +1,16 @@
 # Rakuten NYX Cosmetics cash back today: 4%
 
 Source: https://itsworththefee.com/rakuten-nyx-cosmetics-cash-back-how-it-works/
-Rates read: 2026-12-23
+Rates read: 2026-12-24
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On December 23, 2026, Rakuten's page for NYX Cosmetics showed 4% cash back. Rakuten's terms on that page, read December 23, 2026, say gift cards (bought or used to pay) earn nothing, and an outside code may void the cash back. That is the lowest of our 22 daily readings since Dec 2; the highest was 10%, last seen Dec 14. BeFrugal's page for NYX Cosmetics showed 16% cash back the same morning, for up to $120 of a new member's first order, then 11%.
+On December 24, 2026, Rakuten's page for NYX Cosmetics showed 4% cash back. Rakuten's terms on that page, read December 24, 2026, say gift cards (bought or used to pay) earn nothing, and an outside code may void the cash back. That is the lowest of our 23 daily readings since Dec 2; the highest was 10%, last seen Dec 14. BeFrugal's page for NYX Cosmetics showed 16% cash back the same morning, for up to $120 of a new member's first order, then 11%.
 
 ## Every reading of NYX Cosmetics
 
 | Day read | Headline rate |
 |---|---|
+| 2026-12-24 | 4% |
 | 2026-12-23 | 4% |
 | 2026-12-22 | 4% |
 | 2026-12-21 | 4% |
@@ -35,16 +36,16 @@ On December 23, 2026, Rakuten's page for NYX Cosmetics showed 4% cash back. Raku
 
 ## What Rakuten's page says does not earn cash back at NYX Cosmetics
 
-Read 2026-12-23.
+Read 2026-12-24.
 
 - Buying or paying with gift cards earns nothing.
 - A coupon or promo code not listed on Rakuten may void the cash back.
 
 ## Does a first order at NYX Cosmetics count toward Rakuten's $50 bonus?
 
-**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed 4% at NYX Cosmetics on December 23, 2026: a $100 order earns $4.00 in cash back and more than covers the $50 to spend. Rakuten's terms for NYX Cosmetics, read December 23, 2026: gift cards (bought or used to pay) earn nothing, and an outside code may void the cash back. What earns nothing does not count toward the bonus. The same goes for what you pay with a gift card, so use a card of your own for this order. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
+**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed 4% at NYX Cosmetics on December 24, 2026: a $100 order earns $4.00 in cash back and more than covers the $50 to spend. Rakuten's terms for NYX Cosmetics, read December 24, 2026: gift cards (bought or used to pay) earn nothing, and an outside code may void the cash back. What earns nothing does not count toward the bonus. The same goes for what you pay with a gift card, so use a card of your own for this order. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
 
-**The card you pay with adds to the cash back.** On a $100 order started at Rakuten, its 4% (December 23) is $4. A card that pays 3% back online adds $3; if yours already pays 2%, the gain is only $1.
+**The card you pay with adds to the cash back.** On a $100 order started at Rakuten, its 4% (December 24) is $4. A card that pays 3% back online adds $3; if yours already pays 2%, the gain is only $1.
 
 [Amex's Blue Cash Everyday](/amex-blue-cash-referral-link-december-2026/) pays 3% with no annual fee, on up to $6,000 a year of what Amex counts as U.S. online retail (AwardWallet's list, December 23, 2026). Rakuten's own Amex card adds 4% on Rakuten orders. We earn only if you get the first through our link.
 
@@ -53,16 +54,16 @@ Read 2026-12-23.
 ## Quick answers
 
 **What is the Rakuten cash back rate at NYX Cosmetics today?**
-On December 23, 2026, Rakuten's page for NYX Cosmetics showed 4% cash back. Rakuten's terms on that page, read December 23, 2026, say gift cards (bought or used to pay) earn nothing, and an outside code may void the cash back. That is the lowest of our 22 daily readings since Dec 2; the highest was 10%, last seen Dec 14. BeFrugal's page for NYX Cosmetics showed 16% cash back the same morning, for up to $120 of a new member's first order, then 11%.
+On December 24, 2026, Rakuten's page for NYX Cosmetics showed 4% cash back. Rakuten's terms on that page, read December 24, 2026, say gift cards (bought or used to pay) earn nothing, and an outside code may void the cash back. That is the lowest of our 23 daily readings since Dec 2; the highest was 10%, last seen Dec 14. BeFrugal's page for NYX Cosmetics showed 16% cash back the same morning, for up to $120 of a new member's first order, then 11%.
 
 **What is the highest Rakuten rate NYX Cosmetics has shown?**
-The highest of our 22 daily readings since December 2, 2026 is 10% cash back, last seen December 14, 2026. The lowest is 4% cash back, last seen December 23, 2026.
+The highest of our 23 daily readings since December 2, 2026 is 10% cash back, last seen December 14, 2026. The lowest is 4% cash back, last seen December 24, 2026.
 
 **How often does the Rakuten rate at NYX Cosmetics change?**
-In 22 daily readings since December 2, 2026, the headline changed 2 times. It has shown 4% cash back since December 15, 2026.
+In 23 daily readings since December 2, 2026, the headline changed 2 times. It has shown 4% cash back since December 15, 2026.
 
 **What is excluded from Rakuten cash back at NYX Cosmetics?**
-As read on December 23, 2026 from the terms on Rakuten's page for NYX Cosmetics: Buying or paying with gift cards earns nothing. A coupon or promo code not listed on Rakuten may void the cash back.
+As read on December 24, 2026 from the terms on Rakuten's page for NYX Cosmetics: Buying or paying with gift cards earns nothing. A coupon or promo code not listed on Rakuten may void the cash back.
 
 ## Sources
 

@@ -1,11 +1,11 @@
 # Rakuten Vrbo cash back: does it work, and what is excluded?
 
 Source: https://itsworththefee.com/rakuten-vrbo-cash-back-how-it-works/
-Rate read from Rakuten: 2026-12-23
+Rate read from Rakuten: 2026-12-24
 Facts checked: 2026-12-15
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On December 23, 2026, Rakuten's page for Vrbo showed 3% cash back (3 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the lowest of our 30 daily readings since Nov 24). BeFrugal's page for Vrbo showed 7% cash back the same morning, for up to $120 of a new member's first order, then 2%.
+On December 24, 2026, Rakuten's page for Vrbo showed 3% cash back (3 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the lowest of our 31 daily readings since Nov 24). BeFrugal's page for Vrbo showed 7% cash back the same morning, for up to $120 of a new member's first order, then 2%.
 
 Yes, Rakuten pays cash back on Vrbo bookings. On Tuesday, December 15, 2026, Rakuten's Vrbo page showed 3% cash back, down from up to 10% on December 14. On Monday, December 14, it showed up to 10% cash back, after 6% on December 8 to 13 and 3% on December 2 to 7. On November 25, 2026, it showed 3%, marked "was 1%". Bookings below $20, listing renewals and refer-a-friend coupon codes that start with "RAF" are excluded, and the cash back is added only after the trip has been completed.
 
@@ -82,12 +82,12 @@ If cash back did not appear a month after the trip, see [what to do when cash ba
 
 ## Does a first order at Vrbo count toward Rakuten's $50 bonus?
 
-**Not confirmed for a trip, so place another order first.** Rakuten's help page gives 45 to 120 days after the booking for travel to be confirmed, and its terms do not say whether one confirmed more than 90 days after joining still counts toward the $50. Rakuten showed 3% at Vrbo on December 23, 2026. Its terms for Vrbo, read December 23, 2026: bookings under $20, listing renewals and refer-a-friend codes starting with RAF earn nothing. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
+**Not confirmed for a trip, so place another order first.** Rakuten's help page gives 45 to 120 days after the booking for travel to be confirmed, and its terms do not say whether one confirmed more than 90 days after joining still counts toward the $50. Rakuten showed 3% at Vrbo on December 24, 2026. Its terms for Vrbo, read December 24, 2026: bookings under $20, listing renewals and refer-a-friend codes starting with RAF earn nothing. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
 
 ## Quick answers
 
 **What rate does Rakuten pay at Vrbo?**
-3% on December 23, 2026. It was higher on 11 of 30 mornings read since November 24: the highest was up to 15% (November 30), the most recent up to 10% (December 14).
+3% on December 24, 2026. It was higher on 11 of 31 mornings read since November 24: the highest was up to 15% (November 30), the most recent up to 10% (December 14).
 
 **When does Vrbo cash back show up?**
 The page says within a month after travel has been completed, not at booking.

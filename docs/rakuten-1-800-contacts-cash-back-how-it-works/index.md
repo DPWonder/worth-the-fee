@@ -1,15 +1,16 @@
 # Rakuten 1-800 Contacts cash back today: 4%
 
 Source: https://itsworththefee.com/rakuten-1-800-contacts-cash-back-how-it-works/
-Rates read: 2026-12-23
+Rates read: 2026-12-24
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On December 23, 2026, Rakuten's page for 1-800 Contacts showed 4% cash back. Rakuten's terms on that page, read December 23, 2026, say glasses, eye exams, price-matched orders and the part covered by insurance earn nothing. It showed the same headline rate on all 25 days we read it since Nov 29. BeFrugal's page for 1-800 Contacts showed up to 11% cash back the same morning, for new 1-800 Contacts customers on a new member's first BeFrugal order (at most $6 extra), 6% on a later one, 1% for repeat customers (1.83% on a new member's first order).
+On December 24, 2026, Rakuten's page for 1-800 Contacts showed 4% cash back. Rakuten's terms on that page, read December 24, 2026, say glasses, eye exams, price-matched orders and the part covered by insurance earn nothing. It showed the same headline rate on all 26 days we read it since Nov 29. BeFrugal's page for 1-800 Contacts showed up to 11% cash back the same morning, for new 1-800 Contacts customers on a new member's first BeFrugal order (at most $6 extra), 6% on a later one, 1% for repeat customers (1.83% on a new member's first order).
 
 ## Every reading of 1-800 Contacts
 
 | Day read | Headline rate |
 |---|---|
+| 2026-12-24 | 4% |
 | 2026-12-23 | 4% |
 | 2026-12-22 | 4% |
 | 2026-12-21 | 4% |
@@ -38,7 +39,7 @@ On December 23, 2026, Rakuten's page for 1-800 Contacts showed 4% cash back. Rak
 
 ## What Rakuten's page says does not earn cash back at 1-800 Contacts
 
-Read 2026-12-23.
+Read 2026-12-24.
 
 - Glasses, eye exams and gift cards (bought or redeemed) earn nothing.
 - Price-matched orders, employee-discount orders and the part covered by insurance benefits earn nothing.
@@ -48,9 +49,9 @@ Read 2026-12-23.
 
 ## Does a first order at 1-800 Contacts count toward Rakuten's $50 bonus?
 
-**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed 4% at 1-800 Contacts on December 23, 2026: a $100 order earns $4.00 in cash back and more than covers the $50 to spend. Rakuten's terms for 1-800 Contacts, read December 23, 2026: glasses, eye exams, price-matched orders and the part covered by insurance earn nothing. What earns nothing does not count toward the bonus. The same goes for what you pay with a gift card, so use a card of your own for this order. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
+**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed 4% at 1-800 Contacts on December 24, 2026: a $100 order earns $4.00 in cash back and more than covers the $50 to spend. Rakuten's terms for 1-800 Contacts, read December 24, 2026: glasses, eye exams, price-matched orders and the part covered by insurance earn nothing. What earns nothing does not count toward the bonus. The same goes for what you pay with a gift card, so use a card of your own for this order. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
 
-**The card you pay with adds to the cash back.** On a $100 order started at Rakuten, its 4% (December 23) is $4. A card that pays 3% back online adds $3; if yours already pays 2%, the gain is only $1.
+**The card you pay with adds to the cash back.** On a $100 order started at Rakuten, its 4% (December 24) is $4. A card that pays 3% back online adds $3; if yours already pays 2%, the gain is only $1.
 
 [Amex's Blue Cash Everyday](/amex-blue-cash-referral-link-december-2026/) pays 3% with no annual fee, on up to $6,000 a year of what Amex counts as U.S. online retail (AwardWallet's list, December 23, 2026). Rakuten's own Amex card adds 4% on Rakuten orders. We earn only if you get the first through our link.
 
@@ -59,16 +60,16 @@ Read 2026-12-23.
 ## Quick answers
 
 **What is the Rakuten cash back rate at 1-800 Contacts today?**
-On December 23, 2026, Rakuten's page for 1-800 Contacts showed 4% cash back. Rakuten's terms on that page, read December 23, 2026, say glasses, eye exams, price-matched orders and the part covered by insurance earn nothing. It showed the same headline rate on all 25 days we read it since Nov 29. BeFrugal's page for 1-800 Contacts showed up to 11% cash back the same morning, for new 1-800 Contacts customers on a new member's first BeFrugal order (at most $6 extra), 6% on a later one, 1% for repeat customers (1.83% on a new member's first order).
+On December 24, 2026, Rakuten's page for 1-800 Contacts showed 4% cash back. Rakuten's terms on that page, read December 24, 2026, say glasses, eye exams, price-matched orders and the part covered by insurance earn nothing. It showed the same headline rate on all 26 days we read it since Nov 29. BeFrugal's page for 1-800 Contacts showed up to 11% cash back the same morning, for new 1-800 Contacts customers on a new member's first BeFrugal order (at most $6 extra), 6% on a later one, 1% for repeat customers (1.83% on a new member's first order).
 
 **What is the highest Rakuten rate 1-800 Contacts has shown?**
-Every one of our 25 daily readings since November 29, 2026 showed 4% cash back, so there is no higher or lower reading to compare.
+Every one of our 26 daily readings since November 29, 2026 showed 4% cash back, so there is no higher or lower reading to compare.
 
 **How often does the Rakuten rate at 1-800 Contacts change?**
-In 25 daily readings since November 29, 2026, the headline changed 0 times. It has shown 4% cash back on every reading.
+In 26 daily readings since November 29, 2026, the headline changed 0 times. It has shown 4% cash back on every reading.
 
 **What is excluded from Rakuten cash back at 1-800 Contacts?**
-As read on December 23, 2026 from the terms on Rakuten's page for 1-800 Contacts: Glasses, eye exams and gift cards (bought or redeemed) earn nothing. Price-matched orders, employee-discount orders and the part covered by insurance benefits earn nothing. An order completed in the 1-800 Contacts app may void the cash back, and so may a coupon code not listed on Rakuten. Missing cash back has to be reported within 90 days of the order. The cash back posts after the order has shipped.
+As read on December 24, 2026 from the terms on Rakuten's page for 1-800 Contacts: Glasses, eye exams and gift cards (bought or redeemed) earn nothing. Price-matched orders, employee-discount orders and the part covered by insurance benefits earn nothing. An order completed in the 1-800 Contacts app may void the cash back, and so may a coupon code not listed on Rakuten. Missing cash back has to be reported within 90 days of the order. The cash back posts after the order has shipped.
 
 ## Sources
 

@@ -1,15 +1,15 @@
 # Rakuten Sam's Club cash back: what earns 9%, what earns 3%, and what is excluded?
 
 Source: https://itsworththefee.com/rakuten-sams-club-cash-back-how-it-works/
-Rate read from Rakuten: 2026-12-23
+Rate read from Rakuten: 2026-12-24
 Facts checked: 2026-12-22
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On December 23, 2026, Rakuten's page for Sam's Club showed 1% cash back (1 Membership Rewards point per dollar if your Rakuten account is set to Amex points; the lowest of our 30 daily readings since Nov 24). BeFrugal's page for Sam's Club showed 2% cash back the same morning.
+On December 24, 2026, Rakuten's page for Sam's Club showed 1% cash back (1 Membership Rewards point per dollar if your Rakuten account is set to Amex points; the lowest of our 31 daily readings since Nov 24). BeFrugal's page for Sam's Club showed 2% cash back the same morning.
 
 Yes. On Tuesday, December 22, 2026, Rakuten's Sam's Club page showed 1% cash back, down from 3% on December 21. On Saturday, December 19, 2026, Rakuten's Sam's Club page showed 3% cash back, up from 1% on December 18. On Tuesday, December 15, 2026, Rakuten's Sam's Club page showed 1% cash back, down from 10% on December 14. On Monday, December 14, it showed 10% cash back, after 3% on December 11 to 13 and 2% on December 8 to 10. On December 3, 2026, it showed up to 8%: 8% on new memberships, marked "was 4%", and 2% on all other eligible items, marked "was 1%". On November 24, 2026 the same tiers read 9% and 3%. Groceries, household essentials, membership renewals, Scan & Go purchases, cell phones and iPads earn nothing.
 
-**New memberships no longer earn.** Rakuten's terms for Sam's Club, read December 23, 2026, put them on the list of what earns nothing, next to renewals, as they did on December 7. On December 3 they still earned 8%.
+**New memberships no longer earn.** Rakuten's terms for Sam's Club, read December 24, 2026, put them on the list of what earns nothing, next to renewals, as they did on December 7. On December 3 they still earned 8%.
 
 | Sam's Club on Rakuten | Nov 24, 2026 | Dec 3, 2026 |
 |---|---|---|
@@ -33,7 +33,7 @@ The page names 17 departments at 3%, among them appliances, electronics, mattres
 
 ## What is excluded
 
-Rakuten's terms for Sam's Club, read December 23, 2026, list these as earning nothing:
+Rakuten's terms for Sam's Club, read December 24, 2026, list these as earning nothing:
 
 - Consumables: groceries, household essentials and select personal care
 - Memberships, new ones as well as renewals (new ones earned up to December 3 at least)
@@ -52,7 +52,7 @@ The terms do not say which personal care items are "select", or how large an ord
 
 ## The membership tier, while it lasted
 
-In November and early December a new membership earned the highest rate on the page. The terms read on December 23, 2026 exclude new memberships, so either plan below earns nothing through Rakuten. Sam's Club's own membership page listed two plans on November 24, 2026:
+In November and early December a new membership earned the highest rate on the page. The terms read on December 24, 2026 exclude new memberships, so either plan below earns nothing through Rakuten. Sam's Club's own membership page listed two plans on November 24, 2026:
 
 | Plan | Price a year | At 9%, November 24 | December 23, 2026 |
 |---|---|---|---|
@@ -85,7 +85,7 @@ Sam's Club's page lists up to 2% back in Sam's Cash as a Plus benefit. That is t
 | iPad or cell phone | Any | $0 | $0 |
 | Membership, new or renewed | Any | $0 | $0 |
 
-The rate read on December 23, 2026 was 1%.
+The rate read on December 24, 2026 was 1%.
 
 Taxes and shipping do not count. On an order of $500 for a television and $200 in groceries, only the television earns: $15 at 3%, $5 at 1%. Whether an excluded item in the cart affects the rest of the order is not stated in the terms.
 
@@ -132,9 +132,9 @@ For your own cart, count only the items that earn. [itsworththefee.com/cash-back
 
 ## Does a first order at Sam's Club count toward Rakuten's $50 bonus?
 
-**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed 1% at Sam's Club on December 23, 2026: a $100 order earns $1.00 in cash back and more than covers the $50 to spend. Rakuten's terms for Sam's Club, read December 23, 2026: groceries, household essentials, memberships, cell phones, iPads, tires, gift cards and Scan & Go earn nothing. What earns nothing does not count toward the bonus. The same goes for the part you pay with a gift card, so use a card of your own for this order. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
+**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed 1% at Sam's Club on December 24, 2026: a $100 order earns $1.00 in cash back and more than covers the $50 to spend. Rakuten's terms for Sam's Club, read December 24, 2026: groceries, household essentials, memberships, cell phones, iPads, tires, gift cards and Scan & Go earn nothing. What earns nothing does not count toward the bonus. The same goes for the part you pay with a gift card, so use a card of your own for this order. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
 
-**The card you pay with adds to the cash back.** On a $100 order started at Rakuten, its 1% (December 23) is $1. A card that pays 3% back online adds $3; if yours already pays 2%, the gain is only $1.
+**The card you pay with adds to the cash back.** On a $100 order started at Rakuten, its 1% (December 24) is $1. A card that pays 3% back online adds $3; if yours already pays 2%, the gain is only $1.
 
 [Amex's Blue Cash Everyday](/amex-blue-cash-referral-link-december-2026/) pays 3% with no annual fee, on up to $6,000 a year of what Amex counts as U.S. online retail (AwardWallet's list, December 23, 2026). Rakuten's own Amex card adds 4% on Rakuten orders. We earn only if you get the first through our link.
 
@@ -143,13 +143,13 @@ For your own cart, count only the items that earn. [itsworththefee.com/cash-back
 ## Quick answers
 
 **What rate does Rakuten pay at Sam's Club?**
-1% on December 23, 2026. It was higher on 22 of 30 mornings read since November 24: the highest was up to 15% (November 30), the most recent 3% (December 21). New memberships and renewals earn nothing.
+1% on December 24, 2026. It was higher on 22 of 31 mornings read since November 24: the highest was up to 15% (November 30), the most recent 3% (December 21). New memberships and renewals earn nothing.
 
 **Do groceries earn cash back at Sam's Club?**
 No. Groceries, household essentials and select personal care items are excluded.
 
 **Does a membership renewal earn cash back?**
-No, and a new membership does not either: the terms read on December 23, 2026 exclude both. New ones earned 9% on November 24, 2026 and 8% on December 3.
+No, and a new membership does not either: the terms read on December 24, 2026 exclude both. New ones earned 9% on November 24, 2026 and 8% on December 3.
 
 ## Not a Rakuten member yet
 

@@ -6,15 +6,15 @@ Publisher: Worth the Fee (independent; some pages end with a disclosed referral 
 
 Yes. On the morning of November 30, 2026 (Cyber Monday), Rakuten's Ray-Ban page paid 25% on Meta glasses and 15% on all other items that are not excluded; Oakley's page split the same way, 25% on Meta products and 15% on the rest. Five days earlier, on November 25, the Ray-Ban page had it the other way round: 4% on Meta glasses and 12% on everything else.
 
-Headline rates in the reading of December 23, 2026: Ray-Ban up to 4% (up to 25% on November 30), Meta 20%, Oakley up to 4% (up to 25% on November 30). The rest of this page is as checked on November 30, 2026.
+Headline rates in the reading of December 24, 2026: Ray-Ban up to 4% (up to 25% on November 30), Meta 20%, Oakley up to 4% (up to 25% on November 30). The rest of this page is as checked on November 30, 2026.
 
-**Read December 21, 2026:** Meta's own store on Rakuten showed 20% cash back at about 1:15 PM Pacific, up from 6% that morning (Rakuten's label: was 2%); in the newest reading, December 23, 2026, it showed 20%. Its terms leave out accessories, VR headsets, gift cards and prescription or replacement lenses. On the morning of December 21 Ray-Ban and Oakley each showed up to 12% (up to 4% and up to 4% in the newest reading); which items get the 12% was not read that day, so check the Meta tier on the store's page. The rest of the event: [Rakuten Triple Cash Back, December 2026](/rakuten-triple-cash-back-december-2026/).
+**Read December 21, 2026:** Meta's own store on Rakuten showed 20% cash back at about 1:15 PM Pacific, up from 6% that morning (Rakuten's label: was 2%); in the newest reading, December 24, 2026, it showed 20%. Its terms leave out accessories, VR headsets, gift cards and prescription or replacement lenses. On the morning of December 21 Ray-Ban and Oakley each showed up to 12% (up to 4% and up to 4% in the newest reading); which items get the 12% was not read that day, so check the Meta tier on the store's page. The rest of the event: [Rakuten Triple Cash Back, December 2026](/rakuten-triple-cash-back-december-2026/).
 
 This page is information, not financial advice. Rates change daily, so the rate on the store's Rakuten page when you start the trip is the one that counts. Today's readings for every tracked store are on [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
 ## The readings
 
-This site reads the headline rate in each store's Rakuten page title once a morning, signed out. The headline is the highest tier. At 25% that was the Meta tier; it is not always. Read December 23, 2026: at Oakley, Meta products earned 2% and all other items 4%; at Ray-Ban, Meta glasses earned 2% and all other items 4%.
+This site reads the headline rate in each store's Rakuten page title once a morning, signed out. The headline is the highest tier. At 25% that was the Meta tier; it is not always. Read December 24, 2026: at Oakley, Meta products earned 2% and all other items 4%; at Ray-Ban, Meta glasses earned 2% and all other items 4%.
 
 | Date read | Ray-Ban headline | Oakley headline |
 |---|---|---|
@@ -28,7 +28,7 @@ This site reads the headline rate in each store's Rakuten page title once a morn
 
 Both pages carried the label "was 4%" on November 30. The tier split was read on November 25 and November 30 only; on the other days only the headline was read, so which tier the 12% and the Black Friday 25% applied to is not confirmed.
 
-BeFrugal, another cash back site, on December 23, 2026, for every order: at Oakley 4% on Meta glasses and 11% on other items; at Ray-Ban 4% on electronics and 11% on other items.
+BeFrugal, another cash back site, on December 24, 2026, for every order: at Oakley 4% on Meta glasses and 11% on other items; at Ray-Ban 4% on electronics and 11% on other items.
 
 Ray-Ban and Oakley were two of the 77 stores whose rate rose overnight into Cyber Monday; see [which rates went up on Cyber Monday](/rakuten-rates-that-rose-on-cyber-monday-2026/).
 

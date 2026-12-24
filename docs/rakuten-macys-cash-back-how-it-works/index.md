@@ -1,11 +1,11 @@
 # Rakuten Macy's cash back: does it work, and what is excluded?
 
 Source: https://itsworththefee.com/rakuten-macys-cash-back-how-it-works/
-Rate read from Rakuten: 2026-12-23
+Rate read from Rakuten: 2026-12-24
 Facts checked: 2026-12-23
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On December 23, 2026, Rakuten's page for Macy's showed 7% cash back (7 Membership Rewards points per dollar if your Rakuten account is set to Amex points; our 30 daily readings since Nov 24 range from 4% to 15%). BeFrugal's page for Macy's showed 8% cash back the same morning, for that day only and on up to $150 of an order; its standard rate is 5%.
+On December 24, 2026, Rakuten's page for Macy's showed 2% cash back (2 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the lowest of our 31 daily readings since Nov 24). BeFrugal's page for Macy's showed 10% cash back the same morning, for up to $120 of a new member's first order, then 5%.
 
 For December 26, 2026, Upgraded Points lists Macy's among 14 stores at 10% cash back on Rakuten; this site looked on December 23 and found no page of Rakuten's own about it.
 
@@ -19,7 +19,7 @@ This page is information, not financial advice. Rates change daily, so check the
 
 This site reads Rakuten's Macy's page every morning. Over the sale week the rate for most categories read 10% on November 24 and 25, 12% on November 26, 15% on Black Friday, 12% on the two days after, 15% again on Cyber Monday, and 10% on December 1. The 15% rate was shown on two mornings only, the two named sale days. It was 13% on November 21, before the daily readings began.
 
-On December 1 the page still marked 10% as raised: "was 2%" is Rakuten's own label for the store's usual rate. No banner tied the rate to an event that morning, and by the next morning it had gone down to 6%. On December 23, 2026 it read 7%.
+On December 1 the page still marked 10% as raised: "was 2%" is Rakuten's own label for the store's usual rate. No banner tied the rate to an event that morning, and by the next morning it had gone down to 6%. On December 24, 2026 it read 2%.
 
 What the same order earns at each rate:
 
@@ -44,7 +44,7 @@ Each tracked store's newest reading against its Cyber Monday reading is in [Raku
 
 ## What is excluded
 
-Rakuten's terms for Macy's, read December 23, 2026, list these as earning nothing:
+Rakuten's terms for Macy's, read December 24, 2026, list these as earning nothing:
 
 - Gift cards, gift certificates and corporate gift cards
 - Brands: Apple, Birkenstock, BCBG, Motherhood Maternity, Hugo Boss, Mango, Pandora, Marc Jacobs
@@ -98,9 +98,9 @@ For the order you have in mind, at Rakuten and at BeFrugal: [itsworththefee.com/
 
 ## Does a first order at Macy's count toward Rakuten's $50 bonus?
 
-**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed 7% at Macy's on December 23, 2026: a $100 order earns $7.00 in cash back and more than covers the $50 to spend. Rakuten's terms for Macy's, read December 23, 2026: mattresses, furniture, electronics and marketplace items earn 1.5%, and several brands earn nothing. The part of an order paid with Macy's Star Dollars earns nothing. What earns nothing does not count toward the bonus. Its terms do not say what happens to an order paid with a gift card, so use a card of your own for this one. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
+**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed 2% at Macy's on December 24, 2026: a $100 order earns $2.00 in cash back and more than covers the $50 to spend. Rakuten's terms for Macy's, read December 24, 2026: mattresses, furniture, electronics and marketplace items earn 1.5%, and several brands earn nothing. The part of an order paid with Macy's Star Dollars earns nothing. What earns nothing does not count toward the bonus. Its terms do not say what happens to an order paid with a gift card, so use a card of your own for this one. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
 
-**The card you pay with adds to the cash back.** On a $100 order started at Rakuten, its 7% (December 23) is $7. A card that pays 3% back online adds $3; if yours already pays 2%, the gain is only $1.
+**The card you pay with adds to the cash back.** On a $100 order started at Rakuten, its 2% (December 24) is $2. A card that pays 3% back online adds $3; if yours already pays 2%, the gain is only $1.
 
 [Amex's Blue Cash Everyday](/amex-blue-cash-referral-link-december-2026/) pays 3% with no annual fee, on up to $6,000 a year of what Amex counts as U.S. online retail (AwardWallet's list, December 23, 2026). Rakuten's own Amex card adds 4% on Rakuten orders. We earn only if you get the first through our link.
 
@@ -109,7 +109,7 @@ For the order you have in mind, at Rakuten and at BeFrugal: [itsworththefee.com/
 ## Quick answers
 
 **What is the Rakuten Macy's cash back rate today?**
-7% on December 23, 2026. It was higher on 14 of 30 mornings read since November 24: at most 15% (November 30), most recently 8% (December 21). Furniture, mattresses and electronics earn 1.5%.
+2% on December 24, 2026. It was higher on 30 of 31 mornings read since November 24: at most 15% (November 30), most recently 7% (December 23). Furniture, mattresses and electronics earn 1.5%.
 
 **Does furniture earn the same rate?**
 No. Furniture, mattresses, electronics and marketplace seller items showed 1.5%.
@@ -119,7 +119,7 @@ No. Gift cards, gift certificates and corporate gift cards are on the online exc
 
 ## Not a Rakuten member yet
 
-Joining costs nothing; the one fee in the terms is covered in [is Rakuten free](/is-rakuten-free/). A new member gets one joining bonus, not two; [how the sign-up and referral bonuses work](/rakuten-50-bonus-how-it-works/) sets out both offers. When checked on December 23, 2026, Rakuten's referral offer was a $50 bonus after you join and spend $50 on qualifying purchases within 90 days. The terms on Rakuten's refer-a-friend page, read December 23, 2026, give 11:59 PM Pacific on December 31, 2026 as the last moment to join. The button below is this site's referral link: join first, then open Macy's from Rakuten so the order is tracked.
+Joining costs nothing; the one fee in the terms is covered in [is Rakuten free](/is-rakuten-free/). A new member gets one joining bonus, not two; [how the sign-up and referral bonuses work](/rakuten-50-bonus-how-it-works/) sets out both offers. When checked on December 24, 2026, Rakuten's referral offer was a $50 bonus after you join and spend $50 on qualifying purchases within 90 days. The terms on Rakuten's refer-a-friend page, read December 24, 2026, give 11:59 PM Pacific on December 31, 2026 as the last moment to join. The button below is this site's referral link: join first, then open Macy's from Rakuten so the order is tracked.
 
 ## Sources
 

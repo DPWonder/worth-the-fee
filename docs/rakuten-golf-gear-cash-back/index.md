@@ -23,7 +23,7 @@ This page is information, not financial advice. Rates change daily, so check the
 | Rock Bottom Golf | 2% | Buying or redeeming gift cards |
 | Dick's Sporting Goods | 2% | Warranties, services, gift cards, 15 or more of one item, the part paid with rewards |
 
-BeFrugal, another cash back site, on December 23, 2026: nothing on PING and Mizuno at Golf Galaxy, otherwise 9% for up to $120 of a new member's first order, then 4%. Rakuten on December 23, 2026, for every order: 2%.
+BeFrugal, another cash back site, on December 24, 2026: nothing on PING and Mizuno at Golf Galaxy, otherwise 9% for up to $120 of a new member's first order, then 4%. Rakuten on December 24, 2026, for every order: 2%.
 
 Not confirmed on November 20, 2026: GlobalGolf (its page did not load) and smaller shops such as Carl's Golfland, Fairway Golf and Golf Avenue. No Rakuten page for PING was found.
 

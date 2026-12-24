@@ -1,15 +1,16 @@
 # Rakuten Tempur-Pedic cash back today: 3%
 
 Source: https://itsworththefee.com/rakuten-tempur-pedic-cash-back-how-it-works/
-Rates read: 2026-12-23
+Rates read: 2026-12-24
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On December 23, 2026, Rakuten's page for Tempur-Pedic showed 3% cash back. Rakuten's terms on that page, read December 23, 2026, say a coupon code not listed on Rakuten may void the cash back, which posts after a few days. It showed the same headline rate on all 22 days we read it since Dec 2. BeFrugal's page for Tempur-Pedic showed 3% cash back the same morning.
+On December 24, 2026, Rakuten's page for Tempur-Pedic showed 3% cash back. Rakuten's terms on that page, read December 24, 2026, say a coupon code not listed on Rakuten may void the cash back, which posts after a few days. It showed the same headline rate on all 23 days we read it since Dec 2. BeFrugal's page for Tempur-Pedic showed 3% cash back the same morning.
 
 ## Every reading of Tempur-Pedic
 
 | Day read | Headline rate |
 |---|---|
+| 2026-12-24 | 3% |
 | 2026-12-23 | 3% |
 | 2026-12-22 | 3% |
 | 2026-12-21 | 3% |
@@ -35,16 +36,16 @@ On December 23, 2026, Rakuten's page for Tempur-Pedic showed 3% cash back. Rakut
 
 ## What Rakuten's page says does not earn cash back at Tempur-Pedic
 
-Read 2026-12-23.
+Read 2026-12-24.
 
 - A coupon code that is not listed on Rakuten may void the cash back.
 - Rakuten says the cash back posts to the account in a few days.
 
 ## Does a first order at Tempur-Pedic count toward Rakuten's $50 bonus?
 
-**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed 3% at Tempur-Pedic on December 23, 2026: a $100 order earns $3.00 in cash back and more than covers the $50 to spend. Rakuten's terms for Tempur-Pedic, read December 23, 2026: a coupon code not listed on Rakuten may void the cash back, which posts after a few days. What earns nothing does not count toward the bonus. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
+**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed 3% at Tempur-Pedic on December 24, 2026: a $100 order earns $3.00 in cash back and more than covers the $50 to spend. Rakuten's terms for Tempur-Pedic, read December 24, 2026: a coupon code not listed on Rakuten may void the cash back, which posts after a few days. What earns nothing does not count toward the bonus. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
 
-**The card you pay with adds to the cash back.** On a $100 order started at Rakuten, its 3% (December 23) is $3. A card that pays 3% back online adds $3; if yours already pays 2%, the gain is only $1.
+**The card you pay with adds to the cash back.** On a $100 order started at Rakuten, its 3% (December 24) is $3. A card that pays 3% back online adds $3; if yours already pays 2%, the gain is only $1.
 
 [Amex's Blue Cash Everyday](/amex-blue-cash-referral-link-december-2026/) pays 3% with no annual fee, on up to $6,000 a year of what Amex counts as U.S. online retail (AwardWallet's list, December 23, 2026). Rakuten's own Amex card adds 4% on Rakuten orders. We earn only if you get the first through our link.
 
@@ -53,16 +54,16 @@ Read 2026-12-23.
 ## Quick answers
 
 **What is the Rakuten cash back rate at Tempur-Pedic today?**
-On December 23, 2026, Rakuten's page for Tempur-Pedic showed 3% cash back. Rakuten's terms on that page, read December 23, 2026, say a coupon code not listed on Rakuten may void the cash back, which posts after a few days. It showed the same headline rate on all 22 days we read it since Dec 2. BeFrugal's page for Tempur-Pedic showed 3% cash back the same morning.
+On December 24, 2026, Rakuten's page for Tempur-Pedic showed 3% cash back. Rakuten's terms on that page, read December 24, 2026, say a coupon code not listed on Rakuten may void the cash back, which posts after a few days. It showed the same headline rate on all 23 days we read it since Dec 2. BeFrugal's page for Tempur-Pedic showed 3% cash back the same morning.
 
 **What is the highest Rakuten rate Tempur-Pedic has shown?**
-Every one of our 22 daily readings since December 2, 2026 showed 3% cash back, so there is no higher or lower reading to compare.
+Every one of our 23 daily readings since December 2, 2026 showed 3% cash back, so there is no higher or lower reading to compare.
 
 **How often does the Rakuten rate at Tempur-Pedic change?**
-In 22 daily readings since December 2, 2026, the headline changed 0 times. It has shown 3% cash back on every reading.
+In 23 daily readings since December 2, 2026, the headline changed 0 times. It has shown 3% cash back on every reading.
 
 **What is excluded from Rakuten cash back at Tempur-Pedic?**
-As read on December 23, 2026 from the terms on Rakuten's page for Tempur-Pedic: A coupon code that is not listed on Rakuten may void the cash back. Rakuten says the cash back posts to the account in a few days.
+As read on December 24, 2026 from the terms on Rakuten's page for Tempur-Pedic: A coupon code that is not listed on Rakuten may void the cash back. Rakuten says the cash back posts to the account in a few days.
 
 ## Sources
 

@@ -1,12 +1,12 @@
-# Rakuten cash back on Valentine's Day 2027 flowers and chocolate: Teleflora 25%, FTD 15%, ProFlowers 15%
+# Rakuten cash back on Valentine's Day 2027 flowers and chocolate: Teleflora 22%, FTD 15%, ProFlowers 15%
 
 Source: https://itsworththefee.com/rakuten-valentines-day-flowers-chocolate-cash-back-2027/
 Facts checked: 2026-12-22
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-Valentine's Day 2027 is Sunday, February 14. On December 23, 2026 Rakuten showed 25% at Teleflora, 15% at FTD, 15% at ProFlowers and 2% at 1-800-Flowers. For chocolate and gift baskets it showed 2% at Godiva, 2.5% at Harry & David and 2% at Shari's Berries. Same-day orders are the trap: at ProFlowers (Florist Express) and Shari's Berries (Fruit Basket Today) they earn nothing.
+Valentine's Day 2027 is Sunday, February 14. On December 24, 2026 Rakuten showed 22% at Teleflora, 15% at FTD, 15% at ProFlowers and 2% at 1-800-Flowers. For chocolate and gift baskets it showed 2% at Godiva, 2.5% at Harry & David and 2% at Shari's Berries. Same-day orders are the trap: at ProFlowers (Florist Express) and Shari's Berries (Fruit Basket Today) they earn nothing.
 
-Headline rates in the reading of December 23, 2026: Teleflora 25%, ProFlowers 15%. The rest of this page is as checked on December 22, 2026.
+Headline rates in the reading of December 24, 2026: Teleflora 22% (25% on December 22), ProFlowers 15%. The rest of this page is as checked on December 22, 2026.
 
 This page is information, not financial advice. These are December readings; February rates will differ, and the rate on the store's Rakuten page when you start the trip is the one that counts. Today's readings for every tracked store are on [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
@@ -27,7 +27,7 @@ This site reads the headline rate in each store's Rakuten page title once a morn
 
 1-800-Flowers also read 2% on November 29, 30 and December 1. Every reading is in the [rate history](/rakuten-rate-history/).
 
-BeFrugal, another cash back site, on December 23, 2026: 1-800-Flowers 13% for up to $120 of a new member's first order, then 8%; Edible Arrangements 8% for up to $120 of a new member's first order, then 3%; Godiva 7% for up to $120 of a new member's first order, then 2%. Rakuten on December 23, 2026, for every order: 2%, 2% and 2%.
+BeFrugal, another cash back site, on December 24, 2026: 1-800-Flowers 13% for up to $120 of a new member's first order, then 8%; Edible Arrangements 8% for up to $120 of a new member's first order, then 3%; Godiva 7% for up to $120 of a new member's first order, then 2%. Rakuten on December 24, 2026, for every order: 2%, 2% and 2%.
 
 ## What that is in dollars
 
@@ -40,7 +40,7 @@ Cash back is paid on the price after discounts, before tax and shipping. The pri
 
 ## The terms
 
-As they stood on December 23, 2026.
+As they stood on December 24, 2026.
 
 | Store | What earns nothing |
 |---|---|
@@ -64,7 +64,7 @@ Other gifts: [jewelry](/rakuten-jewelry-cash-back-kay-zales-pandora/), [Dyson Ai
 ## Quick answers
 
 **Which flower site pays the most Rakuten cash back?**
-On December 23, 2026 Rakuten showed 25% at Teleflora, 15% at FTD and 15% at ProFlowers. Teleflora had the highest of the three on every morning from December 2 to 22, 2026.
+On December 24, 2026 Rakuten showed 22% at Teleflora, 15% at FTD and 15% at ProFlowers. Teleflora had the highest of the three on every morning from December 2 to 22, 2026.
 
 **Can you use a coupon at Teleflora with Rakuten?**
 No. Teleflora's Rakuten terms say coupon, promo and membership discounts are not allowed with cash back.

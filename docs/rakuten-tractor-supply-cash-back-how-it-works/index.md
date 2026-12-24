@@ -1,13 +1,13 @@
 # Rakuten Tractor Supply cash back: does it work, and what is excluded?
 
 Source: https://itsworththefee.com/rakuten-tractor-supply-cash-back-how-it-works/
-Rate read from Rakuten: 2026-12-23
+Rate read from Rakuten: 2026-12-24
 Facts checked: 2026-12-14
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On December 23, 2026, Rakuten's page for Tractor Supply showed 1% cash back (1 Membership Rewards point per dollar if your Rakuten account is set to Amex points; the same on all 29 days we read it since Nov 25). BeFrugal's page for Tractor Supply showed 1.2% cash back the same morning.
+On December 24, 2026, Rakuten's page for Tractor Supply showed 1% cash back (1 Membership Rewards point per dollar if your Rakuten account is set to Amex points; the same on all 30 days we read it since Nov 25). BeFrugal's page for Tractor Supply showed 1.2% cash back the same morning.
 
-Yes. Two things earn nothing by its Rakuten terms: what is paid with a gift card, and the part of an order paid with rewards. Using a coupon code not listed on Rakuten may void the cash back. The rate was the same, 1%, on all 29 mornings read from November 25 to December 23, 2026.
+Yes. Two things earn nothing by its Rakuten terms: what is paid with a gift card, and the part of an order paid with rewards. Using a coupon code not listed on Rakuten may void the cash back. The rate was the same, 1%, on all 30 mornings read from November 25 to December 24, 2026.
 
 This page is information, not financial advice. Rates change daily, so check the store page on Rakuten on the day you buy. For this morning's headline rate at other stores, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
@@ -65,9 +65,9 @@ The page says cash back is added to the Rakuten account "in a few days". Payment
 
 ## Does a first order at Tractor Supply count toward Rakuten's $50 bonus?
 
-**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed 1% at Tractor Supply on December 23, 2026: a $100 order earns $1.00 in cash back and more than covers the $50 to spend. At Tractor Supply, the part paid with a gift card or with rewards earns nothing. What earns nothing does not count toward the bonus. The same goes for what you pay with a gift card, so use a card of your own for this order. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
+**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed 1% at Tractor Supply on December 24, 2026: a $100 order earns $1.00 in cash back and more than covers the $50 to spend. At Tractor Supply, the part paid with a gift card or with rewards earns nothing. What earns nothing does not count toward the bonus. The same goes for what you pay with a gift card, so use a card of your own for this order. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
 
-**The card you pay with adds to the cash back.** On a $100 order started at Rakuten, its 1% (December 23) is $1. A card that pays 3% back online adds $3; if yours already pays 2%, the gain is only $1.
+**The card you pay with adds to the cash back.** On a $100 order started at Rakuten, its 1% (December 24) is $1. A card that pays 3% back online adds $3; if yours already pays 2%, the gain is only $1.
 
 [Amex's Blue Cash Everyday](/amex-blue-cash-referral-link-december-2026/) pays 3% with no annual fee, on up to $6,000 a year of what Amex counts as U.S. online retail (AwardWallet's list, December 23, 2026). Rakuten's own Amex card adds 4% on Rakuten orders. We earn only if you get the first through our link.
 
@@ -76,10 +76,10 @@ The page says cash back is added to the Rakuten account "in a few days". Payment
 ## Quick answers
 
 **What rate does Rakuten pay at Tractor Supply?**
-1% on December 23, 2026. It was the same on all 29 mornings read since November 25.
+1% on December 24, 2026. It was the same on all 30 mornings read since November 25.
 
 **What is excluded?**
-Two things, by the terms read on December 23, 2026: what is paid with a gift card, and the part of an order paid with rewards.
+Two things, by the terms read on December 24, 2026: what is paid with a gift card, and the part of an order paid with rewards.
 
 **Can you use a promo code and still get cash back?**
 The terms say codes not listed on Rakuten may void cash back.

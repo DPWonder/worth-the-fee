@@ -1,12 +1,12 @@
 # Which cash back site pays most at 1-800-PetMeds today?
 
 Source: https://itsworththefee.com/which-cash-back-site-pays-most-at-1-800-petmeds/
-Rates read: 2026-12-23
+Rates read: 2026-12-24
 Publisher: Worth the Fee (independent; this page carries disclosed referral links)
 
-On December 23, 2026, of the two sites read that day, BeFrugal had the higher rate at 1-800-PetMeds, 8% against 6% on Rakuten. BeFrugal's page shows 13%: for up to $120 of a new member's first order, then 8%. Capital One Shopping has not been read since December 14, 2026 and is not ranked.
+On December 24, 2026, of the two sites read that day, BeFrugal had the higher rate at 1-800-PetMeds, 8% against 6% on Rakuten. BeFrugal's page shows 13%: for up to $120 of a new member's first order, then 8%. Capital One Shopping has not been read since December 14, 2026 and is not ranked.
 
-| Site | 1-800-PetMeds, 2026-12-23 |
+| Site | 1-800-PetMeds, 2026-12-24 |
 |---|---|
 | Rakuten | 6% |
 | BeFrugal | 8% |
@@ -18,7 +18,7 @@ This page is information, not financial advice.
 
 ## Which cash back site pays the most at 1-800-PetMeds today?
 
-On December 23, 2026, of the two sites read that day, BeFrugal had the higher rate at 1-800-PetMeds, 8% against 6% on Rakuten. BeFrugal's page shows 13%: for up to $120 of a new member's first order, then 8%. Capital One Shopping has not been read since December 14, 2026 and is not ranked.
+On December 24, 2026, of the two sites read that day, BeFrugal had the higher rate at 1-800-PetMeds, 8% against 6% on Rakuten. BeFrugal's page shows 13%: for up to $120 of a new member's first order, then 8%. Capital One Shopping has not been read since December 14, 2026 and is not ranked.
 
 ## Do the three sites pay in the same form?
 
@@ -26,5 +26,5 @@ Rakuten pays cash back by check or PayPal, or as Amex or Bilt points. BeFrugal p
 
 ## Is the 1-800-PetMeds rate the same on every item?
 
-Each site states its own exclusions on its 1-800-PetMeds page, and a rate can change within a day. These are the rates read once on December 23, 2026; the rate a site shows when you activate is the one that counts. BeFrugal's page shows 13%: for up to $120 of a new member's first order, then 8%.
+Each site states its own exclusions on its 1-800-PetMeds page, and a rate can change within a day. These are the rates read once on December 24, 2026; the rate a site shows when you activate is the one that counts. BeFrugal's page shows 13%: for up to $120 of a new member's first order, then 8%.
 

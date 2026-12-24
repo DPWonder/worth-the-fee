@@ -1,7 +1,7 @@
 # What counts as a qualifying purchase for the Rakuten $50 bonus?
 
 Source: https://itsworththefee.com/rakuten-bonus-qualifying-purchase-what-counts/
-Facts checked: 2026-12-23
+Facts checked: 2026-12-24
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
 A qualifying purchase is a purchase that earns cash back through Rakuten.com, the Rakuten app or the Rakuten browser extension, as Rakuten's referral program terms read on December 1, 2026 and again, word for word, on December 23, 2026 (the terms carry the date October 8, 2024). For the $50 referral bonus a new member needs qualifying purchases totaling at least $50 within 90 days of joining, and Amazon.com orders, returned orders and purchases that earn no cash back do not count.
@@ -12,13 +12,13 @@ A qualifying purchase is a purchase that earns cash back through Rakuten.com, th
 | Several orders that total at least $50 within 90 days of joining | Orders returned, canceled or exchanged |
 | Orders the new member pays for | Orders someone else pays for |
 | Items in a category the store pays cash back on | Orders that earn no cash back, such as a store showing none that day |
-| A gift card from a seller that pays cash back on gift cards (Giftcards.com showed 3% on December 23, 2026) | Most gift cards: most stores pay no cash back on them |
+| A gift card from a seller that pays cash back on gift cards (Giftcards.com showed 3% on December 24, 2026) | Most gift cards: most stores pay no cash back on them |
 | Tax and shipping toward the $50: not confirmed | |
 | | Orders made after the 90 days |
 
 Rakuten's help page says taxes and shipping fees never earn cash back; whether they count toward the $50 total is not confirmed.
 
-This page is information, not financial advice. The button on this page is this site's own refer-a-friend link; if you join through it and qualify, the person who runs this site also gets a $50 bonus from Rakuten. The rules below apply to new members only, because the bonus is not open to anyone who already has an account. What Rakuten's three sign-up offers showed on December 23, 2026 ($50 through a member's referral link after $50 of purchases in 90 days; $50 from its own page at rakuten.com/50 after installing its extension and 3 purchases of $25 or more in 30 days; $10 from its store pages with no referral) is on [Rakuten sign-up bonus, December 2026](/rakuten-sign-up-bonus-december-2026/).
+This page is information, not financial advice. The button on this page is this site's own refer-a-friend link; if you join through it and qualify, the person who runs this site also gets a $50 bonus from Rakuten. The rules below apply to new members only, because the bonus is not open to anyone who already has an account. What Rakuten's three sign-up offers showed on December 24, 2026 ($50 through a member's referral link after $50 of purchases in 90 days; $50 from its own page at rakuten.com/50 after installing its extension and 3 purchases of $25 or more in 30 days; $10 from its store pages with no referral) is on [Rakuten sign-up bonus, December 2026](/rakuten-sign-up-bonus-december-2026/).
 
 ## The test in one table
 
@@ -30,8 +30,8 @@ This page is information, not financial advice. The button on this page is this 
 | A store listed at no cash back that day | No | The purchase must earn cash back |
 | An item or category the store excludes | No | Help page on missing cash back |
 | Most gift cards | No | Help page: most are excluded, select ones earn |
-| What you pay for with a gift card, at 109 stores | No | The stores' own terms on Rakuten: [which stores](/does-rakuten-cash-back-work-with-apple-pay-or-paypal/) |
-| A gift card from a seller whose Rakuten page pays cash back on gift cards, such as Giftcards.com (3% on December 23, 2026) | It earns cash back, which is the terms' only test; Rakuten's pages do not confirm a bonus paid on a gift card order | Referral program terms, which do not mention gift cards; Rakuten's Giftcards.com page |
+| What you pay for with a gift card, at 178 stores | No | The stores' own terms on Rakuten: [which stores](/does-rakuten-cash-back-work-with-apple-pay-or-paypal/) |
+| A gift card from a seller whose Rakuten page pays cash back on gift cards, such as Giftcards.com (3% on December 24, 2026) | It earns cash back, which is the terms' only test; Rakuten's pages do not confirm a bonus paid on a gift card order | Referral program terms, which do not mention gift cards; Rakuten's Giftcards.com page |
 | An order placed by phone, chat or customer service | No | Help page on missing cash back |
 | An order later canceled, returned or exchanged | No | Offer terms on the refer-a-friend page |
 | An order someone else pays for | No | Referral program terms |
@@ -59,7 +59,7 @@ A part of an order that falls in an excluded category earns nothing, so it is sa
 
 ## An example of a first purchase
 
-On December 23, 2026 Rakuten's headline at Best Buy was up to 10%. "Up to" means the top line of its list; an item that list neither names nor excludes earned 1%. A new member who joined by referral and bought a $50 item there in a category that earns cash back would have:
+On December 24, 2026 Rakuten's headline at Best Buy was up to 10%. "Up to" means the top line of its list; an item that list neither names nor excludes earned 1%. A new member who joined by referral and bought a $50 item there in a category that earns cash back would have:
 
 | Item | Amount |
 |---|---|
@@ -69,7 +69,7 @@ On December 23, 2026 Rakuten's headline at Best Buy was up to 10%. "Up to" means
 
 Rates change, sometimes within a day; today's readings are on [Rakuten cash back rates by store](/rakuten-cash-back-rates-today-by-store/). A store that shows no cash back on the day you buy does not move you toward the bonus at all.
 
-### Four first purchases, at the rates of December 23, 2026
+### Four first purchases, at the rates of December 24, 2026
 
 | First purchase | Rakuten's rate | Toward the $50 |
 |---|---|---|
@@ -102,7 +102,7 @@ For an account opened on December 23, 2026, 90 days runs to about March 23, 2027
 
 ## The welcome bonus uses a different number
 
-A person who joins from Rakuten's own pages, with no referral, gets the welcome bonus terms instead: qualifying purchases totaling at least $25 within 90 days, with the same Amazon.com exclusion. On December 23, 2026 Rakuten's Best Buy store page showed that bonus as $10. The two cannot be combined; see [welcome bonus or referral bonus](/rakuten-welcome-bonus-vs-referral-bonus/).
+A person who joins from Rakuten's own pages, with no referral, gets the welcome bonus terms instead: qualifying purchases totaling at least $25 within 90 days, with the same Amazon.com exclusion. On December 24, 2026 Rakuten's Best Buy store page showed that bonus as $10. The two cannot be combined; see [welcome bonus or referral bonus](/rakuten-welcome-bonus-vs-referral-bonus/).
 
 How often each store rule appears, counted across 75 store pages on December 2 and 3, 2026, is in [what does not earn Rakuten cash back](/what-does-not-earn-rakuten-cash-back/).
 
@@ -126,7 +126,7 @@ No. Rakuten's referral FAQ says a purchase or a few, and the offer terms speak o
 **Do gift cards count toward the Rakuten bonus?**
 Only where the gift card itself earns cash back. Rakuten's referral terms, read December 23, 2026, do not mention gift cards; a purchase must earn cash back to qualify. Most stores exclude gift cards. Giftcards.com showed 3% and CardCash 1% that day, each with a list of cards that earn nothing.
 
-Wondering whether the $50 itself is still open? Rakuten's referral page was read again on December 23, 2026: [Is the Rakuten $50 bonus real?](/is-the-rakuten-50-bonus-real/)
+Wondering whether the $50 itself is still open? Rakuten's referral page was read again on December 24, 2026: [Is the Rakuten $50 bonus real?](/is-the-rakuten-50-bonus-real/)
 
 ## Sources
 

@@ -4,7 +4,7 @@ Source: https://itsworththefee.com/are-cash-back-sites-worth-it/
 Facts checked: 2026-12-23
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-Yes, for orders you were already going to place. At the middle rate for every order on December 23, 2026, among the stores that paid a percentage of the 320 this site reads on both sites every morning, a $100 online order earned $3.00 through BeFrugal and $2.00 through Rakuten. Both are free to join. What it costs you is time: the money arrives weeks or months after the order, and each site has rules that can void it.
+Yes, for orders you were already going to place. At the middle rate for every order on December 24, 2026, among the stores that paid a percentage of the 319 this site reads on both sites every morning, a $100 online order earned $3.00 through BeFrugal and $2.00 through Rakuten. Both are free to join. What it costs you is time: the money arrives weeks or months after the order, and each site has rules that can void it.
 
 This page is information, not financial advice. The buttons on this page are this site's own referral links; what each pays the person who runs this site is stated beside the button.
 
@@ -14,7 +14,7 @@ You start at the cash back site, click through to the store and buy there as usu
 
 ## What an order earns at today's rates
 
-The middle rate is the one with as many stores above it as below it, among the stores that showed a percentage on December 23, 2026: 3% at 249 stores on BeFrugal and 2% at 269 on Rakuten. BeFrugal is counted at the rate every order earns; a new member's first order there earns more, at most $6. Rates that say "up to" are counted at their top, so an actual order can earn less.
+The middle rate is the one with as many stores above it as below it, among the stores that showed a percentage on December 24, 2026: 3% at 249 stores on BeFrugal and 2% at 269 on Rakuten. BeFrugal is counted at the rate every order earns; a new member's first order there earns more, at most $6. Rates that say "up to" are counted at their top, so an actual order can earn less.
 
 | Order | BeFrugal at 3% | Rakuten at 2% |
 |---|---|---|
@@ -27,7 +27,7 @@ Rakuten pays more on its sale days: [what 500 stores paid, morning by morning](/
 
 ## Which one pays more at your store
 
-Of the 320 stores, the higher rate for every order on December 23, 2026 was BeFrugal's at 133 and Rakuten's at 98; 80 were the same, at about 30 of them because neither site paid anything, and 9 could not be compared. At 139 stores the same site was ahead on every one of the 15 mornings from December 7 to 21, 2026: Rakuten at 82, Apple, Dyson and The North Face among them, and BeFrugal at 57.
+Of the 319 stores, the higher rate for every order on December 24, 2026 was BeFrugal's at 134 and Rakuten's at 96; 80 were the same, at about 30 of them because neither site paid anything, and 9 could not be compared. At 139 stores the same site was ahead on every one of the 15 mornings from December 7 to 21, 2026: Rakuten at 82, Apple, Dyson and The North Face among them, and BeFrugal at 57.
 
 | Store | BeFrugal, every order | Rakuten |
 |---|---|---|
@@ -70,7 +70,7 @@ BeFrugal's pages were read on December 21, 2026, and Rakuten's terms on December
 - **Another site got the last click.** Only one site can track an order. BeFrugal's help page says another coupon or cash back toolbar can redirect the credit. Start each order from one site, with an empty cart.
 - **A code from somewhere else.** Rakuten, BeFrugal and TopCashback each name coupon codes they do not list as a reason for missing cash back.
 - **An ad blocker, blocked cookies or a second tab.** Rakuten, BeFrugal and TopCashback each name the ad blocker. Finish the order in the tab the site opened, and report a missing one in time: within 60 days at BeFrugal, and within 90 days at Rakuten or sooner where the store says so.
-- **Gift cards and store credit.** Most gift cards are excluded on Rakuten. At 109 stores there, what you pay with a gift card earns nothing: [the list](/does-rakuten-cash-back-work-with-apple-pay-or-paypal/). BeFrugal's help page says not to pay with one, and Capital One Shopping's help center lists gift cards and store credit as ineligible ways to pay.
+- **Gift cards and store credit.** Most gift cards are excluded on Rakuten. At 178 stores there, what you pay with a gift card earns nothing: [the list](/does-rakuten-cash-back-work-with-apple-pay-or-paypal/). BeFrugal's help page says not to pay with one, and Capital One Shopping's help center lists gift cards and store credit as ineligible ways to pay.
 - **An excluded item, tax or shipping.** Taxes and shipping do not earn cash back on Rakuten, and each store lists what it leaves out: [what does not earn Rakuten cash back](/what-does-not-earn-rakuten-cash-back/).
 - **A return or a cancellation.**
 
@@ -94,7 +94,7 @@ Cash back from a shopping site stacks with your credit card's own rewards, becau
 ## Quick answers
 
 **Are cash back sites worth it?**
-For orders you were already placing, yes: at the middle rates read on December 23, 2026, $100 earned $3.00 on BeFrugal and $2.00 on Rakuten, and joining was free.
+For orders you were already placing, yes: at the middle rates read on December 24, 2026, $100 earned $3.00 on BeFrugal and $2.00 on Rakuten, and joining was free.
 
 **How long does cash back take to arrive?**
 BeFrugal's FAQ says 30 to 90 days after the purchase and a banner says typically 15 to 60; it then pays on request. Rakuten typically confirms online orders in 3 to 14 weeks and pays on four fixed dates a year.

@@ -33,7 +33,7 @@ The terms add three limits:
 
 The requirement is a cash back total, so the spending needed depends on the store's rate. BeFrugal's terms work out cash back on the net sale amount: the total adjusted for taxes, shipping and other fees, multiplied by the store's rate.
 
-The table takes what a new member's first order earns, on so much of it as BeFrugal's terms allow, and the standard rate for everything after that, as read on December 23, 2026. The sums are this site's arithmetic.
+The table takes what a new member's first order earns, on so much of it as BeFrugal's terms allow, and the standard rate for everything after that, as read on December 24, 2026. The sums are this site's arithmetic.
 
 | Store and rate for a first order | Spend for $10 | Spend for $20 |
 |---|---|---|
@@ -75,7 +75,7 @@ BeFrugal's terms say the bonus becomes payable within 30 to 90 days after the pu
 
 BeFrugal's Cash Back FAQ, read December 1, 2026, names another coupon or cash back extension or an ad blocker left on, third-party cookies turned off, Safari on an iPhone handing the visit to the store's app, items in the cart before the click, and contacting the store to change the order. A missing-cash-back inquiry must be sent within 60 days of the purchase.
 
-Is BeFrugal legit? Yes: the BBB rates it A and has accredited it since 2011 (read December 22, 2026), and on December 23, 2026 its rate for every order was higher than Rakuten's at 133 of the 320 stores this site reads on both. The reviews, complaints and payout rules are on [is BeFrugal legit](/is-befrugal-legit/).
+Is BeFrugal legit? Yes: the BBB rates it A and has accredited it since 2011 (read December 22, 2026), and on December 24, 2026 its rate for every order was higher than Rakuten's at 134 of the 319 stores this site reads on both. The reviews, complaints and payout rules are on [is BeFrugal legit](/is-befrugal-legit/).
 
 ## How it compares with Rakuten's bonus
 

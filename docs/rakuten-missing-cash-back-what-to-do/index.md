@@ -16,7 +16,7 @@ For one store and one order: type the store and the day at https://itsworththefe
 | Most common causes Rakuten lists | An excluded item, a coupon code not listed on Rakuten, an ad blocker or VPN, checkout in a different tab |
 | Is a claim guaranteed? | No. Rakuten checks the order with the store and decides |
 
-This page is information, not financial advice. The wait, the 90 days, the statuses and the list of causes were read again on Rakuten's pages on December 22, 2026 (the terms, updated December 10, 2026, give the 90 days in section 10.4). Each store's own time is read on its Rakuten page, newest reading December 23, 2026. The rest was read on November 25, 2026.
+This page is information, not financial advice. The wait, the 90 days, the statuses and the list of causes were read again on Rakuten's pages on December 22, 2026 (the terms, updated December 10, 2026, give the 90 days in section 10.4). Each store's own time is read on its Rakuten page, newest reading December 24, 2026. The rest was read on November 25, 2026.
 
 ## Black Friday and Cyber Monday orders: the last day to report one
 
@@ -91,7 +91,7 @@ What the form asks for and how long a review takes are not confirmed; the form s
 
 ## The claim window
 
-Rakuten's terms and conditions (section 10.4) tell members to report missing cash back within 90 days of the transaction. Its help articles state no deadline. A store can set a shorter time in its own terms on Rakuten, under "See all Terms & Exclusions". This site reads those terms; of the 416 stores read by December 23, 2026, these give less than 90 days:
+Rakuten's terms and conditions (section 10.4) tell members to report missing cash back within 90 days of the transaction. Its help articles state no deadline. A store can set a shorter time in its own terms on Rakuten, under "See all Terms & Exclusions". This site reads those terms; of the 416 stores read by December 24, 2026, these give less than 90 days:
 
 - **30 days from the order:** Best Buy.
 - **45 days from the order:** Lenovo, Quill.

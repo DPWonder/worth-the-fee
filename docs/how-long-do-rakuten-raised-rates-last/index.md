@@ -4,7 +4,7 @@ Source: https://itsworththefee.com/how-long-do-rakuten-raised-rates-last/
 Facts checked: 2026-12-21
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-It depends on the day they go up. In this site's daily readings of about 500 Rakuten stores from November 24, 2026 to December 23, 2026, 79% of the rates raised on a Monday were back down by Tuesday morning (261 of 329), against 13% of those raised on any other day (37 of 278). Over all 614 raises, about half lasted a single day and 91% were over within a week.
+It depends on the day they go up. In this site's daily readings of about 500 Rakuten stores from November 24, 2026 to December 24, 2026, 79% of the rates raised on a Monday were back down by Tuesday morning (261 of 329), against 14% of those raised on any other day (40 of 284). Over all 614 raises, about half lasted a single day and 91% were over within a week.
 
 This page is information, not financial advice. The button on this page is this site's own refer-a-friend link to Rakuten; if you join through it and qualify, the person who runs this site also gets a $50 bonus from Rakuten.
 
@@ -15,10 +15,10 @@ This site reads about 500 Rakuten store pages every morning, signed out, and not
 | After a raise | Over by then |
 |---|---|
 | The next morning, raised on a Monday | 79% (261 of 329) |
-| The next morning, raised on another day | 13% (37 of 278) |
-| The next morning, all raises | 49% (298 of 607) |
-| Three days later, all raises | 73% (430 of 593) |
-| Seven days later, all raises | 91% (494 of 542) |
+| The next morning, raised on another day | 14% (40 of 284) |
+| The next morning, all raises | 49% (301 of 613) |
+| Three days later, all raises | 72% (431 of 595) |
+| Seven days later, all raises | 91% (501 of 550) |
 
 The typical raise went from 3% to 10%. The bigger ones were shorter: of the rates raised to 10% or more, 63% were gone the next morning.
 
@@ -39,20 +39,20 @@ The Monday waves were one-day events. On November 30, Cyber Monday, Rakuten's sa
 
 ## A missed rate often comes back, but not always as high
 
-Of the 484 raises that had been over for a full week, 57% were followed by another raise at the same store within those seven days (274 of 484). In 34% the rate got at least as high as the one that was missed (165 of 484). The stores raised most often in this period, with the number of times, were Macy's (9), Dyson (8), Bloomingdale's (7), Foot Locker (7), Petco (6), The North Face (6), Sam's Club (6), Ace Hardware (6), Skechers (6), Carter's (6).
+Of the 488 raises that had been over for a full week, 57% were followed by another raise at the same store within those seven days (276 of 488). In 34% the rate got at least as high as the one that was missed (166 of 488). The stores raised most often in this period, with the number of times, were Macy's (9), Dyson (8), Bloomingdale's (7), Foot Locker (7), Petco (6), The North Face (6), Sam's Club (6), Ace Hardware (6), Skechers (6), Carter's (6).
 
 So a rate you missed is not a reason to pay for something at once. If the purchase can wait a week, look again; [today's Rakuten rates](/rakuten-cash-back-rates-today-by-store/) are read every morning, and a second list shows [how long each store's present rate has stood](/how-long-has-each-rakuten-rate-lasted/).
 
 ## How to use this
 
 - **Raised on a Monday, and you were going to buy anyway:** order that day. By the next morning most of these rates were gone.
-- **Raised on another day:** 87% were still up a day later, so there was usually time to compare prices. Another site reports 10% at [14 stores](/rakuten-christmas-cash-back-2026/) for one day, Saturday, December 26.
+- **Raised on another day:** 86% were still up a day later, so there was usually time to compare prices. Another site reports 10% at [14 stores](/rakuten-christmas-cash-back-2026/) for one day, Saturday, December 26.
 - **The rate that counts** is the one Rakuten shows when you activate it, not the one on this page.
 - **A small order gains little.** On $40, a rate of 10% in place of 3% is a difference of a few dollars.
 
 ## What these readings cannot show
 
-- **Other times of the year.** This is one stretch of 30 mornings that begins in Thanksgiving week. A quiet month may look different; the figures here are counted again every morning.
+- **Other times of the year.** This is one stretch of 31 mornings that begins in Thanksgiving week. A quiet month may look different; the figures here are counted again every morning.
 - **The hour.** There is one reading a day. A rate that rose at noon and fell by evening does not appear.
 - **Your own account.** Rakuten says rates are personalized, and a signed-in member can be shown a higher one than a visitor. See [when Rakuten percentages change](/when-do-rakuten-cash-back-rates-change/).
 - **Single items.** Only the headline is read. "Up to 12%" can sit above lower rates for most products.
@@ -68,13 +68,13 @@ Rakuten does not publish how long a raised rate will last unless the store page 
 ## Quick answers
 
 **How long does a raised Rakuten rate last?**
-In 30 mornings of readings, about half of 614 raises were over the next day, 73% within three days and 91% within a week.
+In 31 mornings of readings, about half of 614 raises were over the next day, 72% within three days and 91% within a week.
 
 **What day does Rakuten raise its rates?**
 Rakuten gives no schedule. In these readings 329 of 614 raises came on a Monday, and most of those were gone by the next morning.
 
 **If I missed a Rakuten rate, will it come back?**
-Often, but not always as high. Of 484 raises that had been over for a week, 57% were followed by another raise at the same store within seven days, and in 34% the rate got as high again.
+Often, but not always as high. Of 488 raises that had been over for a week, 57% were followed by another raise at the same store within seven days, and in 34% the rate got as high again.
 
 ## Sources
 

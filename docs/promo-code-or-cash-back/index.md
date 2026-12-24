@@ -1,50 +1,58 @@
 # Promo code or cash back? Check your store before you pay
 
 Source: https://itsworththefee.com/promo-code-or-cash-back/
-Facts checked: 2026-12-23
+Facts checked: 2026-12-24
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-Usually the code: take whichever is more dollars. On December 23, 2026 the cash back at Rakuten, a free cash back site, was under 10% at 402 of the 416 stores where we read a percentage, so a 10% code took more off there. Often you cannot have both. We have read what the terms of 270 stores on Rakuten say about codes (newest reading December 23, 2026): 46 cancel the cash back if you use a code from elsewhere, 138 say it may be canceled, and 86 say nothing about codes.
+Usually the code: take whichever is more dollars. On December 24, 2026 the cash back at Rakuten, a free cash back site, was under 10% at 404 of the 416 stores where we read a percentage, so a 10% code took more off there. Often you cannot have both. We have read what the terms of 413 stores on Rakuten say about codes (newest reading December 24, 2026): 65 cancel the cash back if you use a code from elsewhere, 217 say it may be canceled, and 131 say nothing about codes.
 
-Rakuten has more stores than the 270 counted here: they are the ones whose terms we have, read between December 2 and December 23, 2026. This page is information, not financial advice. When checked on December 23, 2026, Rakuten's referral offer was a $50 bonus after you join and spend $50 on qualifying purchases within 90 days. The terms on Rakuten's refer-a-friend page, read December 23, 2026, give 11:59 PM Pacific on December 31, 2026 as the last moment to join.
+Rakuten has more stores than the 413 counted here: they are the ones whose terms we have, read between December 2 and December 24, 2026. This page is information, not financial advice. When checked on December 24, 2026, Rakuten's referral offer was a $50 bonus after you join and spend $50 on qualifying purchases within 90 days. The terms on Rakuten's refer-a-friend page, read December 24, 2026, give 11:59 PM Pacific on December 31, 2026 as the last moment to join.
 
 ## What the terms say about codes
 
 | What the store's terms on Rakuten say | Stores |
 |---|---|
-| The code cancels the cash back | 46 |
-| The code may cancel it | 138 |
-| Nothing about codes | 86 |
+| The code cancels the cash back | 65 |
+| The code may cancel it | 217 |
+| Nothing about codes | 131 |
 
 "The code" is one that Rakuten does not list on its own page for the store: from a store's email, a coupon site, a friend or an influencer. The wording differs from store to store, so this is the sense of it in our words.
 
-### The code cancels it: 46 stores
+### The code cancels it: 65 stores
 
-At Expedia, Hotels.com, Priceline, Teleflora, The North Face and Viator the terms speak of any code and make no clear exception for the ones Rakuten lists. At the others it is a code from elsewhere.
+At Expedia, Hotels.com, Orbitz, Priceline, Teleflora, The North Face, Travelocity and Viator the terms speak of any code and make no clear exception for the ones Rakuten lists. At the others it is a code from elsewhere.
 
-- **A to L:** Aerie, AliExpress, Ann Taylor, Athleta, Backcountry, Banana Republic, Bobbi Brown, Carter's, Clinique, Dell, Dyson, Estee Lauder, Expedia, Gap, Gap Factory, Helzberg Diamonds, Hotels.com, iHerb, IHG, J.Jill, JD Sports, Kate Spade, L.L.Bean
-- **M to Z:** McAfee, Mixbook, Neiman Marcus, NordVPN, Norton, PetSmart, Priceline, Princess Polly, ProFlowers, Purple, Quiksilver, Saatva, Shari's Berries, Shipt, Sonos, StubHub, Target, Teleflora, The North Face, Trip.com, Under Armour, Viator, Zales
+- **A to H:** Aerie, AliExpress, American Eagle, Ann Taylor, Athleta, Backcountry, Banana Republic, Banana Republic Factory, Bed Bath & Beyond, Bobbi Brown, Bonobos, Carter's, Clinique, Dell, DKNY, Dyson, Epson, Estee Lauder, Expedia, Famous Footwear, Gap, Gap Factory, Helzberg Diamonds, Hotels.com
+- **I to Q:** iHerb, IHG, J.Crew Factory, J.Jill, JD Sports, Kate Spade, Kiehl's, L.L.Bean, Lancome, Leesa, McAfee, Mixbook, Neiman Marcus, NordVPN, Norton, Orbitz, Overstock, PetSmart, Priceline, Princess Polly, ProFlowers, Purple, Quiksilver, QVC
+- **S to Z:** Saatva, Shari's Berries, Shipt, Sonos, Sorel, StubHub, Target, Teleflora, The North Face, Travelocity, Trip.com, Tripadvisor, Under Armour, Vans, Viator, Zales, Zwilling
 
-### The code may cancel it: 138 stores
+### The code may cancel it: 217 stores
 
 "May" is not "cancels". The terms leave it open and do not say when, so count on the larger of the two and take the other as luck.
 
-- **1 to B:** 1-800 Contacts, 1-800-Flowers, 1-800-PetMeds, Abercrombie & Fitch, Ace Hardware, Adidas, Advance Auto Parts, Aldo, Alienware, All-Clad, Altra, At Home, Avis, BaubleBar, Birkenstock, Blue Apron, Bluemercury, Bombas, Boohoo, Brilliant Earth, Budget, Build-A-Bear
-- **C to F:** Callaway Golf, CardCash, Champs Sports, Cole Haan, Columbia, Cotton On, Crocs, CVS, Dick's Sporting Goods, Dickies, Diesel, Dooney & Bourke, DreamCloud, Duluth Trading, DXL, e.l.f. Cosmetics, Ecco, Edible Arrangements, Everlane, EyeBuyDirect, Finish Line, Foot Locker, FTD
-- **G to K:** GetYourGuide, Giftcards.com, Glossier, Godiva, Gymshark, Harry & David, Hey Dude, Hobby Lobby, Hollister, HSN, Hunter Boots, Hydro Flask, Instacart, Jockey, Jos. A. Bank, Kay Jewelers, Keen, Kendra Scott, Kids Foot Locker, KitchenAid
-- **L to N:** La-Z-Boy, Lane Bryant, Le Creuset, Lenovo, LensCrafters, Levi's, LG, Loft, MAC Cosmetics, Marmot, Mattress Firm, Maui Jim, Mejuri, Men's Wearhouse, Meta, MeUndies, Michael Kors Outlet, ModCloth, Nectar, New Balance, Newegg, NYX Cosmetics
-- **O to S:** Oakley, Office Depot, Oofos, Origins, OtterBox, Pandora, prAna, PrettyLittleThing, Puma, Ray-Ban, Reebok, Rugs USA, Salomon, Samsonite, Samsung, Sephora, SharkNinja, Shein, Skechers, Soma, Spanx, Steve Madden, Stuart Weitzman, Sunglass Hut
-- **T to W:** Talbots, Tarte, TaylorMade, Tempur-Pedic, Temu, The Bouqs, Timberland, Tommy Bahama, Tommy Hilfiger, Tommy John, Torrid, Tory Burch, Tractor Supply, Travis Mathew, Udemy, UGG, Ulta, Victoria's Secret, Vineyard Vines, Vitamix, Walgreens, Whirlpool, Windsor, Wrangler
-- **Z:** Zappos, Zazzle, Zenni Optical
+- **1 to A:** 1-800 Contacts, 1-800-Flowers, 1-800-PetMeds, Abercrombie & Fitch, Ace Hardware, Adidas, Advance Auto Parts, Aldo, Alienware, All-Clad, Allen Edmonds, Alo Yoga, Altra, Anker, Ashley, Asics, ASOS, Asus, At Home, Avis, Avocado Green Mattress, Away
+- **B:** Ballard Designs, BaubleBar, Benefit Cosmetics, Bergdorf Goodman, Birkenstock, Bissell, Blinds.com, Blue Apron, Bluemercury, Boden, Bombas, Boohoo, Brilliant Earth, Brooks Running, Budget, Build-A-Bear
+- **C:** Callaway Golf, Calvin Klein, Caraway, CardCash, Chaco, Champs Sports, Charlotte Tilbury, Chico's, Cole Haan, Columbia, Corsair, Cotton On, Cricut, Crocs, Cuisinart, CVS
+- **D to F:** Design Within Reach, Dick's Sporting Goods, Dickies, Diesel, Disney Store, Dooney & Bourke, Dr. Martens, DreamCloud, Duluth Trading, DXL, e.l.f. Cosmetics, Ecco, Eddie Bauer, Edible Arrangements, Eileen Fisher, Everlane, EyeBuyDirect, Fanatics, Farfetch, Finish Line, Florsheim, Foot Locker, FTD
+- **G to J:** GetYourGuide, Giftcards.com, Glossier, GNC, Godiva, Gymshark, Hanna Andersson, Harry & David, Helly Hansen, Herman Miller, Hey Dude, Hibbett, Hobby Lobby, Hollister, HSN, Hunter Boots, Hydro Flask, IKEA, Instacart, Jockey, Jos. A. Bank
+- **K to L:** Kay Jewelers, Keen, Kendra Scott, Kenneth Cole, Keurig, Kids Foot Locker, KitchenAid, La-Z-Boy, Lane Bryant, Le Creuset, Lenovo, LensCrafters, Levi's, LG, Loft
+- **M to N:** MAC Cosmetics, Mango, Marc Jacobs, Marmot, Mattress Firm, Maui Jim, Maurices, Mejuri, Men's Wearhouse, Meta, MeUndies, Michael Kors Outlet, Minted, ModCloth, Monoprice, Movado, Naturalizer, Nectar, Net-a-Porter, Netgear, New Balance, Newegg, NYX Cosmetics
+- **O to R:** Oakley, Office Depot, Oofos, Oriental Trading, Origins, OtterBox, PacSun, Pandora, Paramount+, Peacock, Peloton, Philips Home Appliances, prAna, PrettyLittleThing, Puma, Quill, Rack Room Shoes, Ray-Ban, Reebok, Rockport, Rothy's, Ruggable, Rugs USA
+- **S:** Sally Beauty, Salomon, Sam Edelman, Samsonite, Samsung, SanDisk, Sears, SeaWorld, Sephora, SharkNinja, Shein, Shopbop, Skechers, Snapfish, Soma, Sony, Spanx, Steve Madden, Stuart Weitzman, Sunglass Hut, Swarovski
+- **T to U:** Talbots, Tarte, TaylorMade, Tempur-Pedic, Temu, The Body Shop, The Bouqs, The Vitamin Shoppe, Theory, Thrive Market, Timberland, Tommy Bahama, Tommy Hilfiger, Tommy John, Torrid, Tory Burch, Tractor Supply, Travis Mathew, True Religion, Udemy, UGG, Ulta
+- **V to Z:** Victoria's Secret, Vince Camuto, Vineyard Vines, Visible, Vistaprint, Vivid Seats, Volcom, Walgreens, Warby Parker, Whirlpool, Windsor, Wrangler, Zappos, Zazzle, Zenni Optical
 
-### Nothing about codes: 86 stores
+### Nothing about codes: 131 stores
 
 Here Rakuten's general terms count, read December 1, 2026: with a coupon that Rakuten did not provide, you might not earn. Counted here, too: terms that name only one special kind of code. J.Crew names a code of six digits, Vrbo a friend's code that starts with RAF.
 
-- **A to C:** Academy Sports, Aeropostale, Apple, Ariat, AT&T, Bass Pro Shops, Belk, Best Buy, Billabong, Bloomingdale's, Booking.com, Brooklinen, Brooks Brothers, Buckle, Cabela's, Calpak, Canon, Carhartt, Casper, Chewy, Coach Outlet, Crate & Barrel
-- **D to K:** Dansko, Dermstore, DSW, eBay, Etsy, Fenty Beauty, Garnet Hill, Golf Galaxy, Groupon, Grubhub, H&M, HelloFresh, Hoka, HP, J.Crew, Jared, Journeys, Keds, Kohl's
-- **L to R:** L'Occitane, Lee, LEGO, Life is Good, Lowe's, Lucky Brand, Macy's, Marriott, Merrell, Michael Kors, MSI, Nautica, Nike, Nordstrom Rack, Old Navy, Omaha Steaks, Panasonic, Patagonia, Petco, PGA Tour Superstore, PlayStation Direct, Raymour & Flanigan
-- **S to Z:** Saks Fifth Avenue, Sam's Club, Sennheiser, Shutterfly, Sixt, Solo Stove, Sperry, Stanley, Staples, Sur La Table, Tecovas, Teva, Ticketmaster, Tire Rack, Tumi, TurboTax, Uniqlo, Verizon, Vince, Vionic, Vrbo, Yeti, Zulily
+- **A to B:** Abt, Academy Sports, Acer, Adorama, Aeropostale, Agoda, Apple, Ariat, AT&T, Bass Pro Shops, Belk, Best Buy, Best Western, Billabong, Bloomingdale's, Booking.com, Books-A-Million, Boost Mobile, Boscov's, Brooklinen, Brooks Brothers, Buckle
+- **C to F:** Cabela's, Calpak, Canon, Carhartt, Casper, CB2, CheapOair, Chewy, Coach, Coach Outlet, Crate & Barrel, Dansko, Dermstore, Disney+, DJI, DSW, eBay, Etsy, Fenty Beauty
+- **G to K:** Garmin, Garnet Hill, GlassesUSA, Golf Galaxy, Groupon, Grubhub, Guess, H&M, Harry's, HelloFresh, Hoka, HP, Hugo Boss, iRobot, J.Crew, Janie and Jack, Jared, JetBlue Vacations, Journeys, Keds, Kohl's, Kohler
+- **L to N:** L'Occitane, Lands' End, Lee, LEGO, Lids, Life is Good, Logitech, Lovevery, Lowe's, Lucky Brand, Macy's, Madewell, Marriott, Merrell, Michael Kors, Mint Mobile, Motorola, MSI, Nautica, NBA Store, NFL Shop, Nike, Nine West, Nordstrom Rack
+- **O to R:** Old Navy, Omaha Steaks, P.C. Richard & Son, Panasonic, Parachute, Patagonia, Petco, PGA Tour Superstore, PlayStation Direct, Raymour & Flanigan, Rent the Runway, Ross-Simons
+- **S to U:** Saks Fifth Avenue, Sam's Club, Saucony, Sennheiser, Shutterfly, Sixt, Sleep Number, Solo Stove, Sperry, Stanley, Staples, Stitch Fix, Sur La Table, Sweetwater, Tecovas, Teva, The Container Store, Ticketmaster, Tillys, Tire Rack, Tumi, TurboTax, Uniqlo
+- **V to Z:** Vera Bradley, Verizon, Vince, Vionic, Vrbo, Woot, Xfinity, Yeti, Zulily
 
 ## The sum, by hand
 
@@ -58,17 +66,16 @@ The look-up on this page can start with your own numbers: [itsworththefee.com/pr
 
 ## Where cash back was more than a 10% code
 
-On December 23, 2026, these 9 of the stores we read had one rate above 10% for everything that earns:
+On December 24, 2026, these 8 of the stores we read had one rate above 10% for everything that earns:
 
-| Store | Cash back, December 23 | A code from elsewhere |
+| Store | Cash back, December 24 | A code from elsewhere |
 |---|---|---|
 | [McAfee](/rakuten-mcafee-cash-back-how-it-works/) | 70%, once per member | Cancels it |
-| [Teleflora](/rakuten-teleflora-cash-back-how-it-works/) | 25% | Any code cancels it |
+| [Teleflora](/rakuten-teleflora-cash-back-how-it-works/) | 22% | Any code cancels it |
 | [Blue Apron](/rakuten-blue-apron-cash-back-how-it-works/) | 20%, first order only | May cancel it |
 | Meta | 20% | May cancel it |
 | [NordVPN](/rakuten-nordvpn-cash-back-how-it-works/) | 20%, once per member | Cancels it |
 | [Norton](/rakuten-norton-cash-back-how-it-works/) | 20%, once per member | Cancels it |
-| [Groupon](/rakuten-groupon-cash-back-how-it-works/) | 17% | Not in the store's terms |
 | [FTD](/rakuten-ftd-cash-back-how-it-works/) | 15% | May cancel it |
 | [ProFlowers](/rakuten-proflowers-cash-back-how-it-works/) | 15% | Cancels it |
 
@@ -94,13 +101,13 @@ We open the stores' public pages on Rakuten once a day, signed out, and sort wha
 ## Quick answers
 
 **Can I use a promo code and Rakuten cash back together?**
-Often, if Rakuten lists the code on its own page for the store. With a code from elsewhere, 46 of the 270 stores whose terms we have read cancel the cash back, and 138 say that it may be canceled.
+Often, if Rakuten lists the code on its own page for the store. With a code from elsewhere, 65 of the 413 stores whose terms we have read cancel the cash back, and 217 say that it may be canceled.
 
 **Which is better, a 15% code or 5% cash back?**
 The 15% code. On a $100 order it saves $15 at the checkout, and 5% cash back pays $5 weeks or months later. Cash back is more only where its rate is above the code's percent.
 
 **Does a store's email sign-up code cancel Rakuten cash back?**
-It can, because it is not listed on Rakuten unless Rakuten shows it too. At 46 of the 270 stores we have read such a code cancels the cash back, and at 138 it may.
+It can, because it is not listed on Rakuten unless Rakuten shows it too. At 65 of the 413 stores we have read such a code cancels the cash back, and at 217 it may.
 
 ## Sources
 

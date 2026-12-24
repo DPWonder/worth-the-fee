@@ -4,9 +4,9 @@ Source: https://itsworththefee.com/rakuten-cash-back-on-ps5-switch-xbox-consoles
 Facts checked: 2026-12-14
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-No. Best Buy, Target and PlayStation Direct name consoles in their exclusions, by their Rakuten terms of December 22 and 23, 2026, so a PS5, PS5 Pro, Nintendo Switch or Xbox earns $0 there at any rate. On December 23, 2026, GameStop and Walmart showed no cash back. The headline rates that morning, which leave consoles out, were up to 10% at Best Buy, 1% at Target and 1% at PlayStation Direct. PlayStation Direct's 10% on December 14 lasted one morning.
+No. Best Buy, Target and PlayStation Direct name consoles in their exclusions, by their Rakuten terms of December 22 and 23, 2026, so a PS5, PS5 Pro, Nintendo Switch or Xbox earns $0 there at any rate. On December 24, 2026, GameStop and Walmart showed no cash back. The headline rates that morning, which leave consoles out, were up to 10% at Best Buy, 1% at Target and 1% at PlayStation Direct. PlayStation Direct's 10% on December 14 lasted one morning.
 
-Headline rates in the reading of December 23, 2026: Best Buy up to 10% (up to 7.5% on December 14), Target 1%, PlayStation Direct 1% (10% on December 14), GameStop none, Walmart none. The rest of this page is as checked on December 14, 2026.
+Headline rates in the reading of December 24, 2026: Best Buy up to 10% (up to 7.5% on December 14), Target 1%, PlayStation Direct 1% (10% on December 14), GameStop none, Walmart none. The rest of this page is as checked on December 14, 2026.
 
 This page is information, not financial advice. Rates and terms change, so the store's Rakuten page on the day you buy is the one that counts. Today's readings for every tracked store are on [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
@@ -31,15 +31,15 @@ Cash back is paid on the price after discounts, before tax and shipping. At 0%, 
 | Price paid | Best Buy | Target | PlayStation Direct | GameStop or Walmart |
 |---|---|---|---|---|
 | $499.99 console (example price) | $0 | $0 | $0 | $0 |
-| $69.99 game (example price) | – | – | 1% on December 23, 2026 (1% is $0.70, 10% is $7.00) | – |
-| $69.99 controller (example price) | – | – | 1% on December 23, 2026 (1% is $0.70, 10% is $7.00) | – |
+| $69.99 game (example price) | – | – | 1% on December 24, 2026 (1% is $0.70, 10% is $7.00) | – |
+| $69.99 controller (example price) | – | – | 1% on December 24, 2026 (1% is $0.70, 10% is $7.00) | – |
 
 The game and controller rows assume PlayStation Direct pays its headline rate on them; its terms exclude only consoles. Best Buy's terms say only select categories earn, so check its Rakuten page before counting on games or accessories there. These are sums, not a promise.
 
 ## Who should skip it
 
 - You are buying the console itself. No store above pays on it through Rakuten.
-- You would add things to the cart only to earn cash back. On a $70 game, 1% is 70 cents. PlayStation Direct showed 1% on December 23, 2026, and 10% on December 14, 2026.
+- You would add things to the cart only to earn cash back. On a $70 game, 1% is 70 cents. PlayStation Direct showed 1% on December 24, 2026, and 10% on December 14, 2026.
 - You need the money soon. Cash back is paid quarterly; see [when Rakuten pays](/rakuten-when-do-you-get-paid/).
 
 Store by store: [Rakuten at Best Buy](/rakuten-best-buy-cash-back-how-it-works/), [at Target](/rakuten-target-cash-back-how-it-works/), [at GameStop](/rakuten-gamestop-cash-back-how-it-works/), [at Walmart](/rakuten-walmart-cash-back-how-it-works/). Other gifts: [AirPods, iPad and Apple gifts](/rakuten-cash-back-on-airpods-ipad-apple-gifts/), [Dyson Airwrap](/rakuten-dyson-airwrap-cash-back-which-store/), [Ray-Ban and Oakley Meta glasses](/rakuten-ray-ban-oakley-meta-glasses-cash-back/).
@@ -48,7 +48,7 @@ A TV does earn: [what a TV earns on Rakuten at Best Buy, LG, Samsung, Sony and S
 
 Best Buy on three cash back sites, read every morning since December 3: [which cash back site pays the most at Best Buy](/which-cash-back-site-pays-the-most-at-best-buy/).
 
-A vacuum, read December 23, 2026: [Dyson 1%, iRobot 2%, Shark 2% on Rakuten](/rakuten-vacuum-cash-back-dyson-irobot-shark/).
+A vacuum, read December 24, 2026: [Dyson 1%, iRobot 2%, Shark 2% on Rakuten](/rakuten-vacuum-cash-back-dyson-irobot-shark/).
 
 More gifts: [a Stanley cup, or YETI](/rakuten-stanley-cup-cash-back-vs-yeti/), [a KitchenAid mixer and kitchen gifts](/rakuten-kitchenaid-mixer-cash-back-kitchen-gifts/), [an Apple Watch, Garmin or Galaxy Watch](/rakuten-smartwatch-cash-back-apple-watch-garmin-samsung/).
 
@@ -61,7 +61,7 @@ No. On December 14, 2026, Best Buy, Target and PlayStation Direct all excluded c
 No. Target's Rakuten terms exclude "Video Games and Consoles", read December 14, 2026.
 
 **What earns at PlayStation Direct on Rakuten?**
-Not consoles: its terms exclude all new and refurbished ones. On other items Rakuten showed 1% on December 23, 2026, and 10% on December 14, 2026.
+Not consoles: its terms exclude all new and refurbished ones. On other items Rakuten showed 1% on December 24, 2026, and 10% on December 14, 2026.
 
 ## Sources
 

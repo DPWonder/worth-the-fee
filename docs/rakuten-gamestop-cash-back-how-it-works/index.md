@@ -1,13 +1,13 @@
 # Rakuten and GameStop: how the cash back works and what is excluded
 
 Source: https://itsworththefee.com/rakuten-gamestop-cash-back-how-it-works/
-Rate read from Rakuten: 2026-12-23
+Rate read from Rakuten: 2026-12-24
 Facts checked: 2026-12-14
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On December 23, 2026, Rakuten's page for GameStop showed no cash back (the same on all 26 days we read it since Nov 28). BeFrugal's page for GameStop showed 6% cash back the same morning, for up to $120 of a new member's first order, then 1%.
+On December 24, 2026, Rakuten's page for GameStop showed no cash back (the same on all 27 days we read it since Nov 28). BeFrugal's page for GameStop showed 6% cash back the same morning, for up to $120 of a new member's first order, then 1%.
 
-No. No cash back on any of 26 mornings read from November 28 to December 23, 2026. With no rate, games, consoles, pre-owned items, collectibles and trade-ins earn nothing; the one related listing with a rate was GameStop gift cards from a separate seller, at 1%.
+No. No cash back on any of 27 mornings read from November 28 to December 24, 2026. With no rate, games, consoles, pre-owned items, collectibles and trade-ins earn nothing; the one related listing with a rate was GameStop gift cards from a separate seller, at 1%.
 
 This page is information, not financial advice. Store listings change, so check the store page on Rakuten on the day you buy. For this morning's headline rates at stores that do pay, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
@@ -85,12 +85,12 @@ A rate that starts with "up to" is the top tier, not the rate for games. On Best
 
 ## Does a first order at GameStop count toward Rakuten's $50 bonus?
 
-**No, not while Rakuten shows no cash back there.** Only orders that earn cash back count toward the $50 a new member has to spend within 90 days of joining, and Rakuten showed none at GameStop on December 23, 2026. Other stores that paid on December 23, 2026: [Best Buy](/rakuten-best-buy-cash-back-how-it-works/) (up to 10%), [Newegg](/rakuten-newegg-cash-back-how-it-works/) (1%) and [Target](/rakuten-target-cash-back-how-it-works/) (1%). One order there is enough if what you pay for items that earn cash back comes to $50 or more. Some things earn nothing there: at Best Buy, laptops, game consoles and Apple products; at Target, groceries, electronics and toys. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
+**No, not while Rakuten shows no cash back there.** Only orders that earn cash back count toward the $50 a new member has to spend within 90 days of joining, and Rakuten showed none at GameStop on December 24, 2026. Other stores that paid on December 24, 2026: [Best Buy](/rakuten-best-buy-cash-back-how-it-works/) (up to 10%), [Newegg](/rakuten-newegg-cash-back-how-it-works/) (1%) and [Target](/rakuten-target-cash-back-how-it-works/) (1%). One order there is enough if what you pay for items that earn cash back comes to $50 or more. Some things earn nothing there: at Best Buy, laptops, game consoles and Apple products; at Target, groceries, electronics and toys. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
 
 ## Quick answers
 
 **Does Rakuten give cash back at GameStop?**
-No. No cash back on any of 26 mornings read from November 28 to December 23, 2026.
+No. No cash back on any of 27 mornings read from November 28 to December 24, 2026.
 
 **Do GameStop gift cards earn cash back on Rakuten?**
 Cards sold by CardCash showed 1% on November 27, 2026. Cards sold by Staples showed no cash back.

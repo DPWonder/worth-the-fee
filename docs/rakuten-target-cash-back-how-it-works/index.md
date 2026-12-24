@@ -1,11 +1,11 @@
 # Rakuten Target cash back: does it work, and what is excluded?
 
 Source: https://itsworththefee.com/rakuten-target-cash-back-how-it-works/
-Rate read from Rakuten: 2026-12-23
+Rate read from Rakuten: 2026-12-24
 Facts checked: 2026-12-13
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On December 23, 2026, Rakuten's page for Target showed 1% cash back (1 Membership Rewards point per dollar if your Rakuten account is set to Amex points; the same on all 30 days we read it since Nov 24). BeFrugal's page for Target showed 0.1% cash back the same morning, for that day only and on up to $1,000 of an order; its standard rate is 0.01%.
+On December 24, 2026, Rakuten's page for Target showed 1% cash back (1 Membership Rewards point per dollar if your Rakuten account is set to Amex points; the same on all 31 days we read it since Nov 24). BeFrugal's page for Target showed 0.1% cash back the same morning, for that day only and on up to $1,000 of an order; its standard rate is 0.01%.
 
 On Sunday, December 13, 2026, Rakuten showed 1% cash back at Target, the same rate as on every morning since November 24, Black Friday and Cyber Monday included. The 1% applies only to listed departments such as apparel, home, furniture, kitchen and beauty. Grocery, electronics, toys, gift cards and Drive Up orders earn nothing.
 
@@ -24,7 +24,7 @@ On December 1 the page listed the same 1% for each group it names: Apparel & Acc
 | November 30 (Cyber Monday) | 1% | $2.00 |
 | December 1 | 1% | $2.00 |
 
-For someone deciding whether to wait: across Thanksgiving week, the day of the order made no difference to the Rakuten side. The store's own sale price is the part that moves. Rakuten's terms say rates can vary by member, product category and where the offer is shown. On December 23, 2026 the page read 1%.
+For someone deciding whether to wait: across Thanksgiving week, the day of the order made no difference to the Rakuten side. The store's own sale price is the part that moves. Rakuten's terms say rates can vary by member, product category and where the offer is shown. On December 24, 2026 the page read 1%.
 
 One thing did change. On November 30 the page still listed a 7.5% offer on select Procter & Gamble products. On December 1 the Procter & Gamble products shown, including diapers and floor-cleaning kits, were listed at 1%. A $30 floor-cleaning kit earns $0.30 at 1%, against $2.25 at 7.5%.
 
@@ -57,7 +57,7 @@ Rakuten's terms for Target work as an allow list. Only the named categories earn
 | | Target Circle 360, contract mobile, SweetJOJO |
 | | Drive Up items and orders |
 
-On December 1 the terms carried one limited-time exception: select Procter & Gamble products in otherwise excluded categories were eligible, among them two diaper brands, Venus, Gillette, Braun and Swiffer. That exception is gone from the terms read December 23, 2026. Diapers and household goods earn nothing again; the rest of the list is the same.
+On December 1 the terms carried one limited-time exception: select Procter & Gamble products in otherwise excluded categories were eligible, among them two diaper brands, Venus, Gillette, Braun and Swiffer. That exception is gone from the terms read December 24, 2026. Diapers and household goods earn nothing again; the rest of the list is the same.
 
 ## Other terms on the page
 
@@ -94,9 +94,9 @@ For your own order, add up only the items that earn. [itsworththefee.com/cash-ba
 
 ## Does a first order at Target count toward Rakuten's $50 bonus?
 
-**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed 1% at Target on December 23, 2026: a $100 order earns $1.00 in cash back and more than covers the $50 to spend. At Target, clothing, jewelry, beauty, personal care, baby gear, furniture, kitchen, bath and home decor earn; groceries, electronics, toys, medicines, household essentials, small appliances, diapers, gift cards and Drive Up orders earn nothing, and only orders that are shipped earn. What earns nothing does not count toward the bonus. Its terms do not say what happens to an order paid with a gift card, so use a card of your own for this one. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
+**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed 1% at Target on December 24, 2026: a $100 order earns $1.00 in cash back and more than covers the $50 to spend. At Target, clothing, jewelry, beauty, personal care, baby gear, furniture, kitchen, bath and home decor earn; groceries, electronics, toys, medicines, household essentials, small appliances, diapers, gift cards and Drive Up orders earn nothing, and only orders that are shipped earn. What earns nothing does not count toward the bonus. Its terms do not say what happens to an order paid with a gift card, so use a card of your own for this one. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
 
-**The card you pay with adds to the cash back.** On a $100 order started at Rakuten, its 1% (December 23) is $1. A card that pays 3% back online adds $3; if yours already pays 2%, the gain is only $1.
+**The card you pay with adds to the cash back.** On a $100 order started at Rakuten, its 1% (December 24) is $1. A card that pays 3% back online adds $3; if yours already pays 2%, the gain is only $1.
 
 [Amex's Blue Cash Everyday](/amex-blue-cash-referral-link-december-2026/) pays 3% with no annual fee, on up to $6,000 a year of what Amex counts as U.S. online retail (AwardWallet's list, December 23, 2026). [Target's own Circle Card takes 5% off there](/rakuten-target-circle-card-stack/). Rakuten's own Amex card adds 4% on Rakuten orders. We earn only if you get the first through our link.
 
@@ -105,7 +105,7 @@ For your own order, add up only the items that earn. [itsworththefee.com/cash-ba
 ## Quick answers
 
 **What rate does Rakuten pay at Target?**
-1% on December 23, 2026. It was the same on all 30 mornings read since November 24. It is paid on the categories Rakuten lists.
+1% on December 24, 2026. It was the same on all 31 mornings read since November 24. It is paid on the categories Rakuten lists.
 
 **Did Rakuten raise the Target rate for Black Friday or Cyber Monday?**
 No. Every morning reading from November 24 to December 1, 2026, was 1%.

@@ -1,14 +1,14 @@
 # Rakuten LEGO cash back today: up to 2.5%
 
 Source: https://itsworththefee.com/rakuten-lego-cash-back-how-it-works/
-Rates read: 2026-12-23
+Rates read: 2026-12-24
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On December 23, 2026, Rakuten's page for LEGO showed up to 2.5% cash back. Rakuten's terms on that page, read December 23, 2026, say LEGOLAND tickets, BrickLink items and gift cards earn nothing. That is the lowest of our 25 daily readings since Nov 29; the highest was up to 20%, last seen Dec 4. BeFrugal's page for LEGO showed 8% cash back the same morning, for up to $120 of a new member's first order, then 3%.
+On December 24, 2026, Rakuten's page for LEGO showed up to 2.5% cash back. Rakuten's terms on that page, read December 24, 2026, say LEGOLAND tickets, BrickLink items and gift cards earn nothing. That is the lowest of our 26 daily readings since Nov 29; the highest was up to 20%, last seen Dec 4. BeFrugal's page for LEGO showed 8% cash back the same morning, for up to $120 of a new member's first order, then 3%.
 
 ## What earns the top Rakuten rate at LEGO?
 
-Rakuten's headline for LEGO, up to 2.5%, is one line of a longer list. Read December 23, 2026, its page for the store gave these rates:
+Rakuten's headline for LEGO, up to 2.5%, is one line of a longer list. Read December 24, 2026, its page for the store gave these rates:
 
 | Rate | On a $100 order | What earns it |
 |---|---|---|
@@ -21,6 +21,7 @@ The names in the table are Rakuten's own. Its terms on the same page can leave a
 
 | Day read | Headline rate |
 |---|---|
+| 2026-12-24 | Up to 2.5% |
 | 2026-12-23 | Up to 2.5% |
 | 2026-12-22 | Up to 2.5% |
 | 2026-12-21 | Up to 2.5% |
@@ -49,7 +50,7 @@ The names in the table are Rakuten's own. Its terms on the same page can leave a
 
 ## What Rakuten's page says does not earn cash back at LEGO
 
-Read 2026-12-23.
+Read 2026-12-24.
 
 - LEGOLAND tickets, BrickLink items and gift cards earn nothing.
 - Any part of an order paid with LEGO Insiders points or a gift card earns nothing.
@@ -59,9 +60,9 @@ Read 2026-12-23.
 
 ## Does a first order at LEGO count toward Rakuten's $50 bonus?
 
-**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed up to 2.5% at LEGO on December 23, 2026: a $100 order earns at most $2.50 in cash back. Rakuten's terms for LEGO, read December 23, 2026: LEGOLAND tickets, BrickLink items and gift cards earn nothing. What earns nothing does not count toward the bonus. The same goes for the part you pay with a gift card, so use a card of your own for this order. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
+**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed up to 2.5% at LEGO on December 24, 2026: a $100 order earns at most $2.50 in cash back. Rakuten's terms for LEGO, read December 24, 2026: LEGOLAND tickets, BrickLink items and gift cards earn nothing. What earns nothing does not count toward the bonus. The same goes for the part you pay with a gift card, so use a card of your own for this order. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
 
-**The card you pay with adds to the cash back.** On a $100 order started at Rakuten, its "up to 2.5%" (December 23) is at most $2.50. A card that pays 3% back online adds $3; if yours already pays 2%, the gain is only $1.
+**The card you pay with adds to the cash back.** On a $100 order started at Rakuten, its "up to 2.5%" (December 24) is at most $2.50. A card that pays 3% back online adds $3; if yours already pays 2%, the gain is only $1.
 
 [Amex's Blue Cash Everyday](/amex-blue-cash-referral-link-december-2026/) pays 3% with no annual fee, on up to $6,000 a year of what Amex counts as U.S. online retail (AwardWallet's list, December 23, 2026). Rakuten's own Amex card adds 4% on Rakuten orders. We earn only if you get the first through our link.
 
@@ -70,16 +71,16 @@ Read 2026-12-23.
 ## Quick answers
 
 **What is the Rakuten cash back rate at LEGO today?**
-On December 23, 2026, Rakuten's page for LEGO showed up to 2.5% cash back. Rakuten's terms on that page, read December 23, 2026, say LEGOLAND tickets, BrickLink items and gift cards earn nothing. That is the lowest of our 25 daily readings since Nov 29; the highest was up to 20%, last seen Dec 4. BeFrugal's page for LEGO showed 8% cash back the same morning, for up to $120 of a new member's first order, then 3%.
+On December 24, 2026, Rakuten's page for LEGO showed up to 2.5% cash back. Rakuten's terms on that page, read December 24, 2026, say LEGOLAND tickets, BrickLink items and gift cards earn nothing. That is the lowest of our 26 daily readings since Nov 29; the highest was up to 20%, last seen Dec 4. BeFrugal's page for LEGO showed 8% cash back the same morning, for up to $120 of a new member's first order, then 3%.
 
 **What is the highest Rakuten rate LEGO has shown?**
-The highest of our 25 daily readings since November 29, 2026 is up to 20% cash back, last seen December 4, 2026. The lowest is up to 2.5% cash back, last seen December 23, 2026.
+The highest of our 26 daily readings since November 29, 2026 is up to 20% cash back, last seen December 4, 2026. The lowest is up to 2.5% cash back, last seen December 24, 2026.
 
 **How often does the Rakuten rate at LEGO change?**
-In 25 daily readings since November 29, 2026, the headline changed 11 times. It has shown up to 2.5% cash back since December 19, 2026.
+In 26 daily readings since November 29, 2026, the headline changed 11 times. It has shown up to 2.5% cash back since December 19, 2026.
 
 **What is excluded from Rakuten cash back at LEGO?**
-As read on December 23, 2026 from the terms on Rakuten's page for LEGO: LEGOLAND tickets, BrickLink items and gift cards earn nothing. Any part of an order paid with LEGO Insiders points or a gift card earns nothing. The order has to be completed on LEGO's US site. Missing cash back has to be reported within 90 days of the order. Third-party marketing cookies have to be enabled in the browser.
+As read on December 24, 2026 from the terms on Rakuten's page for LEGO: LEGOLAND tickets, BrickLink items and gift cards earn nothing. Any part of an order paid with LEGO Insiders points or a gift card earns nothing. The order has to be completed on LEGO's US site. Missing cash back has to be reported within 90 days of the order. Third-party marketing cookies have to be enabled in the browser.
 
 ## Sources
 

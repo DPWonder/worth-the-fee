@@ -1,13 +1,13 @@
 # Rakuten Etsy cash back: does it work, and what is excluded?
 
 Source: https://itsworththefee.com/rakuten-etsy-cash-back-how-it-works/
-Rate read from Rakuten: 2026-12-23
+Rate read from Rakuten: 2026-12-24
 Facts checked: 2026-12-14
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On December 23, 2026, Rakuten's page for Etsy showed 1% cash back (1 Membership Rewards point per dollar if your Rakuten account is set to Amex points; the same on all 30 days we read it since Nov 24). BeFrugal's page for Etsy showed no cash back the same morning.
+On December 24, 2026, Rakuten's page for Etsy showed 1% cash back (1 Membership Rewards point per dollar if your Rakuten account is set to Amex points; the same on all 31 days we read it since Nov 24). BeFrugal's page for Etsy showed no cash back the same morning.
 
-Yes. The only exclusions listed are gift card purchases and shipping labels bought by Etsy sellers. The rate was the same, 1%, on all 30 mornings read from November 24 to December 23, 2026.
+Yes. The only exclusions listed are gift card purchases and shipping labels bought by Etsy sellers. The rate was the same, 1%, on all 31 mornings read from November 24 to December 24, 2026.
 
 This page is information, not financial advice. Rates change daily, so check the store page on Rakuten on the day you buy. For this morning's headline rate here and at other stores, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
@@ -81,9 +81,9 @@ Online purchases typically take 3 to 14 weeks to be confirmed, then are paid on 
 
 ## Does a first order at Etsy count toward Rakuten's $50 bonus?
 
-**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed 1% at Etsy on December 23, 2026: a $100 order earns $1.00 in cash back and more than covers the $50 to spend. At Etsy, gift cards and shipping labels bought by sellers earn nothing. What earns nothing does not count toward the bonus. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
+**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed 1% at Etsy on December 24, 2026: a $100 order earns $1.00 in cash back and more than covers the $50 to spend. At Etsy, gift cards and shipping labels bought by sellers earn nothing. What earns nothing does not count toward the bonus. Its terms do not say what happens to an order paid with a gift card, so use a card of your own for this one. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
 
-**The card you pay with adds to the cash back.** On a $100 order started at Rakuten, its 1% (December 23) is $1. A card that pays 3% back online adds $3; if yours already pays 2%, the gain is only $1.
+**The card you pay with adds to the cash back.** On a $100 order started at Rakuten, its 1% (December 24) is $1. A card that pays 3% back online adds $3; if yours already pays 2%, the gain is only $1.
 
 [Amex's Blue Cash Everyday](/amex-blue-cash-referral-link-december-2026/) pays 3% with no annual fee, on up to $6,000 a year of what Amex counts as U.S. online retail (AwardWallet's list, December 23, 2026). Rakuten's own Amex card adds 4% on Rakuten orders. We earn only if you get the first through our link.
 
@@ -92,7 +92,7 @@ Online purchases typically take 3 to 14 weeks to be confirmed, then are paid on 
 ## Quick answers
 
 **What rate does Rakuten pay at Etsy?**
-1% on December 23, 2026. It was the same on all 30 mornings read since November 24.
+1% on December 24, 2026. It was the same on all 31 mornings read since November 24.
 
 **What is excluded at Etsy?**
 Gift card purchases, and shipping labels bought by Etsy sellers. Nothing else is listed.

@@ -4,9 +4,9 @@ Source: https://itsworththefee.com/what-does-not-earn-rakuten-cash-back/
 Facts checked: 2026-12-23
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-Most often gift cards. Rakuten is a free cash back site, and gift cards earn nothing at 197 of 255 stores there, by the stores' own terms (read between December 2 and December 23, 2026). A closer count of 75 stores on December 2 and 3, 2026 found that 55 say a coupon code from outside Rakuten voids or may void the cash back (23 say it does, 32 say it may), 21 exclude orders treated as for resale, and 9 exclude orders placed in the store's own app. The rest of the rules differ store by store, which is why the store page on Rakuten is worth reading on the day you buy.
+Most often gift cards. Rakuten is a free cash back site, and gift cards earn nothing at 307 of 414 stores there, by the stores' own terms (read December 24, 2026). A closer count of 75 stores on December 2 and 3, 2026 found that 55 say a coupon code from outside Rakuten voids or may void the cash back (23 say it does, 32 say it may), 21 exclude orders treated as for resale, and 9 exclude orders placed in the store's own app. The rest of the rules differ store by store, which is why the store page on Rakuten is worth reading on the day you buy.
 
-This page is information, not financial advice. When checked on December 23, 2026, Rakuten's referral offer was a $50 bonus after you join and spend $50 on qualifying purchases within 90 days. The terms on Rakuten's refer-a-friend page, read December 23, 2026, give 11:59 PM Pacific on December 31, 2026 as the last moment to join.
+This page is information, not financial advice. When checked on December 24, 2026, Rakuten's referral offer was a $50 bonus after you join and spend $50 on qualifying purchases within 90 days. The terms on Rakuten's refer-a-friend page, read December 24, 2026, give 11:59 PM Pacific on December 31, 2026 as the last moment to join.
 
 | Rule on the store's Rakuten page | Stores of 75 |
 |---|---|
@@ -118,7 +118,7 @@ For someone about to join, the same rules decide what counts toward the joining 
 
 ## Who should skip it
 
-- You mostly buy gift cards to resell or give: 197 of 255 stores read exclude them.
+- You mostly buy gift cards to resell or give: 307 of 414 stores read exclude them.
 - You rely on codes from coupon sites or store emails, and the saving is larger than the cash back.
 - You shop mainly in store apps at stores that exclude app orders.
 - You buy in bulk for a business; resale and quantity rules exclude many such orders.
@@ -126,7 +126,7 @@ For someone about to join, the same rules decide what counts toward the joining 
 ## Quick answers
 
 **Do gift cards earn Rakuten cash back?**
-Usually not. 197 of the 255 stores whose terms this site has read name them as earning nothing, and at 109 that goes for [what you pay with one](/does-rakuten-cash-back-work-with-apple-pay-or-paypal/), too.
+Usually not. 307 of the 414 stores whose terms this site has read name them as earning nothing, and at 178 that goes for [what you pay with one](/does-rakuten-cash-back-work-with-apple-pay-or-paypal/), too.
 
 **Can a coupon code cancel Rakuten cash back?**
 Yes. 23 of 75 stores say an outside code voids it and 32 say it may.

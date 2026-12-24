@@ -1,16 +1,16 @@
-# Is Rakuten having a sale today? Rakuten sale December 23, 2026: Extra Cash Back stores
+# Is Rakuten having a sale today? Rakuten sale December 24, 2026: Extra Cash Back stores
 
 Source: https://itsworththefee.com/is-rakuten-having-a-sale-today/
-Promotions page read: 2026-12-23
+Promotions page read: 2026-12-24
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-6 stores showed a higher rate than the day before: Ulta (2% to up to 10%), Groupon (10% to 17%), Macy's (4% to 7%), Callaway Golf (3% to 5%) and 2 more. On December 23, 2026, Rakuten's own promotions page names no cash back rate in its first heading, which reads "Extra Cash Back stores". Of the 503 stores this site read that morning, 14 (3%) showed 10% cash back or more and 9 (2%) showed 15% or more, against an average of 4% and 2% of stores read over the previous 7 readings.
+No store this site reads showed a higher rate than the day before. On December 24, 2026, Rakuten's own promotions page names no cash back rate in its first heading, which reads "Extra Cash Back stores". Of the 502 stores this site read that morning, 12 (2%) showed 10% cash back or more and 8 (2%) showed 15% or more, against an average of 4% and 2% of stores read over the previous 7 readings.
 
 ## Is Rakuten's Triple Cash Back over?
 
-Yes, going by Rakuten's promotions page: its heading named Triple Cash Back at this site's readings from December 19 to December 21, and on December 22 it read "Extra Cash Back stores". Of the 33 stores this site reads whose rate went up on December 19, 28 were back at their earlier rate or lower on December 23, and 5 still paid more: Meta (20%), LG (10%), Petco (10%), Ace Hardware (up to 6%), Canon (5%).
+Yes, going by Rakuten's promotions page: its heading named Triple Cash Back at this site's readings from December 19 to December 21, and on December 22 it read "Extra Cash Back stores". Of the 33 stores this site reads whose rate went up on December 19, 28 were back at their earlier rate or lower on December 24, and 5 still paid more: Meta (20%), LG (10%), Petco (10%), Ace Hardware (up to 6%), Canon (5%).
 
-| Store | December 18, before | December 19, first day | December 23 |
+| Store | December 18, before | December 19, first day | December 24 |
 |---|---|---|---|
 | Meta | 4% | 6% | 20% |
 | LG | 5% | 15% | 10% |
@@ -52,14 +52,15 @@ Reported, but not confirmed by Rakuten: Upgraded Points, in an article updated D
 
 The same article named two earlier days, and this site's early readings show how they went: on December 14 at about 2:30 AM Pacific, all of the 10 stores it named that this site reads showed 10% or more, 7 of them raised since the morning before; on December 10 at about 2:30 AM Pacific, 5 of the 15 stores it named that this site reads showed 10% or more, 1 of them raised since the morning before. So a one-day rate can start later in the day than that, or not come at every store: look at the store's page on Rakuten right before you order.
 
-The difference would be largest at Birkenstock, Carter's, Fenty Beauty, Kendra Scott, Pandora, Tory Burch, Under Armour, Dermstore, Hotels.com and Hydro Flask, which showed 3% or less on December 23.
+The difference would be largest at Birkenstock, Carter's, Fenty Beauty, Kendra Scott, Macy's, Pandora, Tory Burch, Under Armour, Dermstore, Hotels.com and Hydro Flask, which showed 3% or less on December 24.
 
-| Store | Rate read December 23 | Reported for December 26 |
+| Store | Rate read December 24 | Reported for December 26 |
 |---|---|---|
 | Birkenstock | 2% | 10% |
 | Carter's | 2% | 10% |
 | Fenty Beauty | 2% | 10% |
 | Kendra Scott | 2% | 10% |
+| Macy's | 2% | 10% |
 | Pandora | 2% | 10% |
 | Tory Burch | 2% | 10% |
 | Under Armour | 2% | 10% |
@@ -68,7 +69,6 @@ The difference would be largest at Birkenstock, Carter's, Fenty Beauty, Kendra S
 | Hydro Flask | 3% | 10% |
 | Adidas | Up to 4% | 10% |
 | NARS | 6% | 10% |
-| Macy's | 7% | 10% |
 | NEST New York | not read by this site | 10% |
 
 The report: https://upgradedpoints.com/news/rakuten-december-2026-promotion/
@@ -81,6 +81,7 @@ The promotions page headline last changed on December 22, 2026, from "Get Triple
 
 ## Every day read
 
+- 2026-12-24: headline "Extra Cash Back stores"; stores at 10% or more 12 of 502; at 15% or more 8 of 502.
 - 2026-12-23: headline "Extra Cash Back stores"; stores at 10% or more 14 of 503; at 15% or more 9 of 503.
 - 2026-12-22: headline "Extra Cash Back stores"; stores at 10% or more 13 of 503; at 15% or more 9 of 503.
 - 2026-12-21: headline "Get Triple Cash Back on last-minute gifts"; stores at 10% or more 20 of 502; at 15% or more 12 of 502.
@@ -128,22 +129,22 @@ The promotions page headline last changed on December 22, 2026, from "Get Triple
 ## Questions
 
 **Is Rakuten having a sale today?**
-6 stores showed a higher rate than the day before: Ulta (2% to up to 10%), Groupon (10% to 17%), Macy's (4% to 7%), Callaway Golf (3% to 5%) and 2 more. On December 23, 2026, Rakuten's own promotions page names no cash back rate in its first heading, which reads "Extra Cash Back stores". Of the 503 stores this site read that morning, 14 (3%) showed 10% cash back or more and 9 (2%) showed 15% or more, against an average of 4% and 2% of stores read over the previous 7 readings.
+No store this site reads showed a higher rate than the day before. On December 24, 2026, Rakuten's own promotions page names no cash back rate in its first heading, which reads "Extra Cash Back stores". Of the 502 stores this site read that morning, 12 (2%) showed 10% cash back or more and 8 (2%) showed 15% or more, against an average of 4% and 2% of stores read over the previous 7 readings.
 
 **Is Rakuten's Triple Cash Back over?**
-Yes, going by Rakuten's promotions page: its heading named Triple Cash Back at this site's readings from December 19 to December 21, and on December 22 it read "Extra Cash Back stores". Of the 33 stores this site reads whose rate went up on December 19, 28 were back at their earlier rate or lower on December 23, and 5 still paid more: Meta (20%), LG (10%), Petco (10%), Ace Hardware (up to 6%), Canon (5%).
+Yes, going by Rakuten's promotions page: its heading named Triple Cash Back at this site's readings from December 19 to December 21, and on December 22 it read "Extra Cash Back stores". Of the 33 stores this site reads whose rate went up on December 19, 28 were back at their earlier rate or lower on December 24, and 5 still paid more: Meta (20%), LG (10%), Petco (10%), Ace Hardware (up to 6%), Canon (5%).
 
-**Is there a Rakuten sale on December 23, 2026?**
-6 stores showed a higher rate than the day before: Ulta (2% to up to 10%), Groupon (10% to 17%), Macy's (4% to 7%), Callaway Golf (3% to 5%) and 2 more. On December 23, 2026, Rakuten's own promotions page names no cash back rate in its first heading, which reads "Extra Cash Back stores".
+**Is there a Rakuten sale on December 24, 2026?**
+No store this site reads showed a higher rate than the day before. On December 24, 2026, Rakuten's own promotions page names no cash back rate in its first heading, which reads "Extra Cash Back stores".
 
 **Is there a Rakuten sale on December 26, 2026?**
 Reported, but not confirmed by Rakuten: Upgraded Points, in an article updated December 10, 2026, lists 14 stores at 10% cash back, or 10 points per dollar, on Saturday, December 26: Adidas, Birkenstock, Carter's, Dermstore, Fenty Beauty, Hotels.com, Hydro Flask, Kendra Scott, Macy's, NEST New York, NARS, Pandora, Tory Burch and Under Armour. This site looked on December 23, 2026 and found no page of Rakuten's own about it. The same article named two earlier days, and this site's early readings show how they went: on December 14 at about 2:30 AM Pacific, all of the 10 stores it named that this site reads showed 10% or more, 7 of them raised since the morning before; on December 10 at about 2:30 AM Pacific, 5 of the 15 stores it named that this site reads showed 10% or more, 1 of them raised since the morning before. So a one-day rate can start later in the day than that, or not come at every store: look at the store's page on Rakuten right before you order.
 
 **Is Rakuten having a double cash back or 15% cash back sale today?**
-On December 23, 2026, Rakuten's own promotions page names no cash back rate in its first heading, which reads "Extra Cash Back stores". 14 of 503 stores read showed 10% or more and 9 showed 15% or more.
+On December 24, 2026, Rakuten's own promotions page names no cash back rate in its first heading, which reads "Extra Cash Back stores". 12 of 502 stores read showed 10% or more and 8 showed 15% or more.
 
 **How many stores are at 10% cash back or more on Rakuten today?**
-Of the 503 stores this site read that morning, 14 (3%) showed 10% cash back or more and 9 (2%) showed 15% or more, against an average of 4% and 2% of stores read over the previous 7 readings.
+Of the 502 stores this site read that morning, 12 (2%) showed 10% cash back or more and 8 (2%) showed 15% or more, against an average of 4% and 2% of stores read over the previous 7 readings.
 
 **When is the next Rakuten Big Give Week or double cash back sale?**
-Rakuten's promotions page gave no date for a coming event on December 23, 2026, and this page does not forecast one. In store readings going back to November 24, 2026, the day with the largest share of stores at 15% or more was November 30, 2026 (81 of 170 stores read), and at 10% or more it was November 27, 2026 (41 of 77 stores read).
+Rakuten's promotions page gave no date for a coming event on December 24, 2026, and this page does not forecast one. In store readings going back to November 24, 2026, the day with the largest share of stores at 15% or more was November 30, 2026 (81 of 170 stores read), and at 10% or more it was November 27, 2026 (41 of 77 stores read).
