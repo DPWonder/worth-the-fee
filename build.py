@@ -3609,6 +3609,20 @@ def member_offer():
         n += 1
     return n
 
+def lookup_first():
+    """Owner 2026-12-23: a person opens the page of all rates for ONE store, and the box that finds it stood two and a half phone screens down, under two offers and the
+    long line about the first order. It stands straight under the short answer now; the offers follow it unchanged. Undo: return 0 here."""
+    f = OUT / "rakuten-cash-back-rates-today-by-store" / "index.html"
+    if not f.exists():
+        return 0
+    page = f.read_text()
+    box, ans = re.search(r'<div id="rt-look" hidden.*?</p></div>', page, re.S), re.search(r'<div class="answer">.*?</div>', page, re.S)
+    if not (box and ans) or box.start() < ans.end():
+        return 0
+    page = page[:ans.end()] + box.group(0) + page[ans.end():box.start()] + page[box.end():]
+    f.write_text(page.replace("the dated terms are in the box above)", "the dated terms are in the box below)"))
+    return 1
+
 
 # Owner 2026-12-22, morning. Asked "first order at Nike, Sephora or Old Navy: do I still get the $50?", ChatGPT answered "one order alone isn't enough": it had read the
 # terms of Rakuten's other $50 offer (rakuten.com/50: three orders of $25 and the extension). A real person asked Bing the same about Sephora the week before. So every
@@ -4862,8 +4876,21 @@ def lookup_pitch_js():
                 "of joining, as last read; the dated terms are in the box above). Referral link: we earn if you sign up. "
                 f'<a class="btn small" rel="sponsored nofollow" data-go="rakuten" data-pos="lookup" href="{BASE}go/rakuten/">'
                 f'{esc(LINKS["rakuten"]["button"])}</a>')
-    return ("function pitch(n,r){if(/^none$/i.test(r))return ' Rakuten showed no cash back at '+esc(n)+' in this reading, so an order "
-            "there does not count toward its new-member bonus.';return '" + join + "';}")
+    # Owner 2026-12-23: the sentence promised for EVERY store that an order there counts toward the bonus. Walmart's never do, a trip and three stores that pay very late may
+    # not, and at Apple the things most people buy do not (the same lists the store pages use). These say so, without a button.
+    bonus = f"${m.group(1)} new-member bonus" if m else "new-member bonus"
+    try:
+        trips = {r["store"] for r in csv.DictReader(open(ROOT / "research" / "store-categories.csv")) if r["category"] == "travel"}
+    except Exception:
+        trips = set()
+    odd = {**{n.lower(): 3 for n in trips}, **{n.lower(): 2 for n in LATE_FOR_BONUS}, **{n.lower(): 1 for n in NEVER_FOR_BONUS}, "apple": 4}
+    says = ["", f"An order at @ does not count toward Rakuten's {bonus}, by Rakuten's own terms; an order at another store can.",
+            f"Whether an order at @ counts toward Rakuten's {bonus} is not confirmed, so a new member is safer with another order first.",
+            f"Whether a trip booked at @ counts toward Rakuten's {bonus} is not confirmed, so a new member is safer with another order first.",
+            f"A new iPhone, iPad, Mac, Apple Watch or AirPods does not count toward Rakuten's {bonus}; accessories and Apple Refurbished products can."]
+    return ("var odd=" + json.dumps(odd, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/") + ",says=" + json.dumps(says, ensure_ascii=False).replace("</", "<\\/") + ";"
+            "function pitch(n,r){if(/^none$/i.test(r))return ' Rakuten showed no cash back at '+esc(n)+' in this reading, so an order "
+            "there does not count toward its new-member bonus.';var k=odd[n.toLowerCase()];if(k)return ' '+says[k].split('@').join(esc(n));return '" + join + "';}")
 
 
 def rt_lookup_html(day):
@@ -6291,6 +6318,7 @@ b.addEventListener('click',function(){{try{{localStorage.setItem('wtf_noga','1')
     print(f"rates by kind of item on {item_rates_on_store_pages()} store pages")
     print(f"card offer, public page and calculator set to the page's own card on {own_card_links()} pages")
     print(f"offer for people who have Rakuten already on {member_offer()} pages about rates")   # last: the lines above look for their place beside the tip
+    print(f"store look-up straight under the short answer on {lookup_first()} page")
     home_answers()
     # the pages whose built HTML differs from the copy last published: the only ones search engines are told about
     changed = [u for u, _ in urls if before.get(u + "index.html") != _blob_id((OUT / u / "index.html").read_bytes())]

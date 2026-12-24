@@ -89,7 +89,7 @@ The full rules on purchases are on [what counts as a qualifying purchase](/rakut
 | Payment sent | By the next of February 15, May 15, August 15, November 15 |
 | Minimum balance to be paid | $5 on the help page; $5.00 in the terms updated December 10, 2026 |
 
-So a person who joins and buys in late December 2026 should expect the $50 by May 15, 2027. If the store confirms before February 15, that payment is possible by Rakuten's help page; its blog counts only what is confirmed by December 31 for it. Whether Rakuten pays a referral sign-up bonus ahead of those dates is not confirmed.
+So a person who joins and buys in late December 2026 should expect the $50 by May 15, 2027, or by August 15, 2027 if the store takes the full 14 weeks to confirm. If the store confirms before February 15, that payment is possible by Rakuten's help page; its blog counts only what is confirmed by December 31 for it. Whether Rakuten pays a referral sign-up bonus ahead of those dates is not confirmed.
 
 ## The honest sum
 
