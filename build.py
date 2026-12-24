@@ -3578,6 +3578,37 @@ def cos_order_tip():
         n += 1
     return n
 
+# Owner 2026-12-23: somebody who asks for a store's rate usually has Rakuten already, and its bonus is for new members only. What they can still join stood four to five
+# phone screens down, without its amount, and nobody pressed it. Now it stands straight under Rakuten's own line on the pages about rates, with the amount and its terms;
+# the paragraph further down keeps BeFrugal and the Amex points. Not on the join pages, nor on a page whose test is still being read (no tip there until TIP_FROM).
+# Undo: MEMBER_ON = False.
+MEMBER_ON = True
+_MEMBER_PAGES = re.compile(r"rakuten-(?:.+-cash-back-(?:how-it-works|today)|cash-back-rates-today-by-store|stores-at-highest-rate-today|rate-history)")
+_MEMBER_LOW = re.compile(r'Already a Rakuten member\? Its bonus is for new members only\. BeFrugal and Capital One Shopping are separate cash back sites you can still join and compare before you buy: '
+                         r'(<a [^>]*data-go="befrugal"[^>]*>[^<]*</a>) or <a [^>]*data-go="capitaloneshopping" data-pos="member"[^>]*>[^<]*</a>\. Those are our referral links too;')
+
+
+def member_offer():
+    """What a person who already has Rakuten can still join, under Rakuten's own line on the pages about rates."""
+    amt, ask, ext, win = (_bonus("capitaloneshopping", p) for p in (r"\$(\d+) in rewards", r"spends at least \$(\d+)", r"installs the browser extension within (\d+) days",
+                                                                    r"spends at least \$\d+ within (\d+) days"))
+    if not (MEMBER_ON and amt and ask and ext and win):
+        return 0
+    line = (f'<p class="minicta memberline"><span><strong>Already have Rakuten?</strong> Its bonus is for new members only. Capital One Shopping is a separate cash back site: ${amt} in rewards '
+            f'(e-gift cards, not cash) for a new user who joins through a link, adds its browser extension {COS_WHERE} within {ext} days and spends ${ask} within {win} days at a store where it shows a reward. '
+            f'Switch Rakuten\'s extension off for that order. <a href="{BASE}{COS_BONUS_PAGE}">All its terms</a>. Referral link: we earn if you sign up.</span> '
+            f'<a class="btn small" rel="sponsored nofollow" data-go="capitaloneshopping" data-pos="member-top" href="{BASE}go/capitaloneshopping/">{esc(LINKS["capitaloneshopping"]["button"])}</a></p>')
+    n = 0
+    for f in OUT.glob("rakuten-*/index.html"):
+        page = f.read_text()
+        at = page.find('<p class="fine firstorder">')
+        if not _MEMBER_PAGES.fullmatch(f.parent.name) or at < 0 or "memberline" in page or not _MEMBER_LOW.search(page):
+            continue
+        page = page[:at] + line + page[at:]
+        f.write_text(_MEMBER_LOW.sub(r'Also for people who have Rakuten: BeFrugal is a separate cash back site you can join and compare before you buy: \1. That is our referral link too;', page, count=1))
+        n += 1
+    return n
+
 
 # Owner 2026-12-22, morning. Asked "first order at Nike, Sephora or Old Navy: do I still get the $50?", ChatGPT answered "one order alone isn't enough": it had read the
 # terms of Rakuten's other $50 offer (rakuten.com/50: three orders of $25 and the extension). A real person asked Bing the same about Sephora the week before. So every
@@ -6259,6 +6290,7 @@ b.addEventListener('click',function(){{try{{localStorage.setItem('wtf_noga','1')
     print(f"first order at this store answered on {first_order_at_store()} store pages")
     print(f"rates by kind of item on {item_rates_on_store_pages()} store pages")
     print(f"card offer, public page and calculator set to the page's own card on {own_card_links()} pages")
+    print(f"offer for people who have Rakuten already on {member_offer()} pages about rates")   # last: the lines above look for their place beside the tip
     home_answers()
     # the pages whose built HTML differs from the copy last published: the only ones search engines are told about
     changed = [u for u, _ in urls if before.get(u + "index.html") != _blob_id((OUT / u / "index.html").read_bytes())]
