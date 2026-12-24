@@ -376,6 +376,9 @@ def llms_line(SITE):
     return f"- [{_BUILT[0][0]}]({SITE}{PATH}): {_BUILT[0][1]} {sentence(b, 'Best Buy', 649)[1]}\n" if _BUILT else ""
 
 
+AMEX_HOME_ON = True     # the line about the Platinum Card at the top of the home page, until December 31, 2026
+
+
 def place():
     """The text link on the home page and one sentence with a finished link on the pages in LINES, in the page and in its Markdown copy. Returns on how many pages the sentence stands."""
     b, n = x._b(), 0
@@ -388,6 +391,9 @@ def place():
         if m and PATH not in page:
             text = (f'<p class="lede" style="margin:-8px 0 0;font-size:17px">Your own store and amount: <a href="{b.BASE}{PATH}" style="color:inherit">'
                     f"cash back calculator for {_BUILT[0][2]} stores</a>.</p>")
+            if AMEX_HOME_ON and today <= "2026-12-31":     # 2026-12-24: the first word about Amex stood two thirds down the page
+                text = (f'<p class="lede" style="margin:-8px 0 20px;font-size:17px">Thinking about the Amex Platinum before New Year? <a href="{b.BASE}amex-platinum-referral-link-december-2026/" '
+                        f'style="color:inherit">Amex Platinum referral link: the offer, the $895 fee and who should wait</a>.</p>') + text
             home.write_text(page[:m.end()] + text + page[m.end():])
     for slug, (name, amount, before, lead) in LINES.items() if LINES_ON else ():
         f = b.OUT / slug / "index.html"
