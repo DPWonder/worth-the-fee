@@ -6550,16 +6550,19 @@ b.addEventListener('click',function(){{try{{localStorage.setItem('wtf_noga','1')
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <link rel="stylesheet" href="{BASE}style.css">
 {ANALYTICS}
-<script>try{{var f='(direct)';try{{var r=new URL(document.referrer);f=r.host===location.host?r.pathname:r.host;}}catch(e){{}}if(window.gtag)gtag('event','referral_redirect',{{link:'{k}',from_page:f,transport_type:'beacon'}});}}catch(e){{}}</script>
-<meta http-equiv="refresh" content="1;url={url}"></head>
-<body><main><div class="wrap narrow"><p style="margin-top:80px">Opening {esc(v["name"])}. If nothing happens, <a rel="sponsored nofollow" href="{url}">continue here</a>.</p></div></main></body></html>"""
+<style>.cookiebar{{display:none!important}}.go{{max-width:26rem;margin:0 auto;padding:18vh 20px 40px;text-align:center}}.go h1{{font-size:1.5rem;margin:0 0 .5rem}}.go .btn{{display:block;margin:1.4rem 0;padding:1rem 1.2rem;border-radius:12px;background:#1d4ed8;color:#fff;font-weight:700;font-size:1.1rem;text-decoration:none}}.go small{{opacity:.8}}</style>
+<script>(function(){{var f='(direct)',done=false;try{{var r=new URL(document.referrer);f=r.host===location.host?r.pathname:r.host;}}catch(e){{}}
+function on(){{if(done)return;done=true;{"" if k in LINK_DOWN else "location.replace(" + json.dumps(v["url"]) + ");"}}}
+try{{if(window.gtag)gtag('event','referral_redirect',{{link:'{k}',from_page:f,transport_type:'beacon',event_callback:on}});}}catch(e){{}}setTimeout(on,900);}})();</script>
+<noscript><meta http-equiv="refresh" content="1;url={url}"></noscript></head>
+<body><main><div class="go"><h1>Taking you to {esc(v["name"])}</h1><p>It opens by itself in a moment.{" On an iPhone, tap Open when it asks to open the App Store." if k == "fetch" else ""}</p><a class="btn" rel="sponsored nofollow" href="{url}">Continue to {esc(v["name"])}</a><p><small>This is a referral link: we may earn a bonus. This site counts visits with Google Analytics cookies. <a href="{BASE}cookies/">Cookies</a></small></p></div></main></body></html>"""
         if k in LINK_DOWN:
-            page = re.sub(r'<meta http-equiv="refresh"[^>]*>', "", page)
-            page = re.sub(r'(?s)<p style="margin-top:80px">.*?</p>', lambda m:
-                          f'<h1 style="margin-top:60px">This referral link showed an error</h1>'
+            page = re.sub(r'<noscript><meta http-equiv="refresh"[^>]*></noscript>', "", page)
+            page = re.sub(r'(?s)<div class="go">.*?</div>', lambda m:
+                          f'<div class="go"><h1>This referral link showed an error</h1>'
                           f'<p>When we opened it on {LINK_DOWN[k]}, the page at American Express said that something was wrong. We are looking into it.</p>'
-                          f'<p><a rel="nofollow" href="{esc(public_url(k))}">See the Platinum Card on American Express\'s own page</a>. We earn nothing there, and the welcome offer can differ from the one we describe.</p>'
-                          f'<p><a rel="sponsored nofollow" href="{url}">Try the referral link anyway</a>. We may earn a bonus if you are approved through it.</p>', page, count=1)
+                          f'<a class="btn" rel="nofollow" href="{esc(public_url(k))}">See the card at American Express</a><p>We earn nothing there, and the welcome offer can differ from the one we describe.</p>'
+                          f'<p><a rel="sponsored nofollow" href="{url}">Try the referral link anyway</a>. We may earn a bonus if you are approved through it.</p></div>', page, count=1)
         write(f"go/{k}/index.html", page)
 
     write("404.html", layout(f"Page not found | {NAME}", "Page not found.",
