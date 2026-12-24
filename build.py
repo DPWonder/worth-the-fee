@@ -6550,6 +6550,8 @@ b.addEventListener('click',function(){{try{{localStorage.setItem('wtf_noga','1')
         # 2026-12-24: the jump is the first thing in the file, before any style or counter: the press was counted on the page it came from (referral_click). What stands
         # below shows only when a visitor is still here after 2.5 seconds (a very slow line, or the App Store's question).
         jump = "" if k in LINK_DOWN else f'<script>location.replace({json.dumps(v["url"])})</script><noscript><meta http-equiv="refresh" content="0;url={url}"></noscript>\n'
+        if k == "amex":   # 2026-12-24, the owner's decision: without a referrer a private Safari tab shows Amex's page the whole address, code included; with one it shows an error
+            jump = '<meta name="referrer" content="no-referrer">\n' + jump
         page = f"""<!doctype html><html lang="en"><head><meta charset="utf-8">
 {jump}<meta name="robots" content="noindex,nofollow"><title>Opening {esc(v["name"])}</title>
 <meta name="viewport" content="width=device-width, initial-scale=1">
