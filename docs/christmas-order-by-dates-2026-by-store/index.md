@@ -27,7 +27,7 @@ Not read on the store's own site (Macy's and Kohl's refused an automated reader 
 
 ## Too late to ship? Gifts that need no parcel
 
-A gift card by email, flowers and a booked tour need no parcel, nor does an order picked up in the store (at Best Buy: placed by 5 p.m. on December 24). On December 25, 2026 Rakuten showed 22% at Teleflora, whose flowers a local florist delivers, 15% at FTD and 10% on Viator tours. For flowers, go by the delivery day the checkout gives you: no florist's last order time was read here. What each store's terms leave out (Viator gift vouchers earn nothing): [Rakuten cash back on last-minute gifts](/rakuten-cash-back-last-minute-gifts-december-2026/).
+A gift card by email, flowers and a booked tour need no parcel. On December 25, 2026 Rakuten showed 22% at Teleflora, whose flowers a local florist delivers, 15% at FTD and 10% on Viator tours. For flowers, go by the delivery day the checkout gives you: no florist's last order time was read here. What each store's terms leave out (Viator gift vouchers earn nothing): [Rakuten cash back on last-minute gifts](/rakuten-cash-back-last-minute-gifts-december-2026/).
 
 A gift card sent by email needs no shipping at all. Giftcards.com showed 3% on Rakuten on December 25, 2026; the cards that earn nothing there, and whether such an order counts toward the $50 new-member bonus, are on [do gift card purchases earn Rakuten cash back](/rakuten-gift-cards-cash-back/). Best Buy's own page points to its e-Gift Card for December 25 itself; on Rakuten's list for Best Buy, gift cards earn nothing.
 

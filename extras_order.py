@@ -55,6 +55,7 @@ LINES = {
     "rakuten-bloomingdales-cash-back-how-it-works": ("Bloomingdale's", 300, STORE_AT, "Rakuten and BeFrugal in dollars, for one order:"),
     "rakuten-cyber-monday-cash-back-2026": ("Old Navy", 120, "Who should skip it", "Those rates ended with the day. For an order at the newest rate we read:"),
     "rakuten-cash-back-rates-today-by-store": ("Nike", 130, "When the money arrives", "A rate in dollars, for your own order:"),
+    "rakuten-forgot-to-activate-cash-back": ("Old Navy", 120, "No account when you ordered?", "What your own order would bring if you placed it again at today's rate:"),
     "rakuten-stack-with-credit-card-rewards": ("Sephora", 90, "Who should skip it", "Rakuten's part of the stack in dollars, for your own order:"),
 }
 _BUILT = []   # (title, description, number of stores in the title) once the page is written, for llms_line() and place()

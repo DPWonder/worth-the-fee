@@ -4,7 +4,7 @@ slug: rakuten-forgot-to-activate-cash-back
 description: Usually not. Rakuten says a purchase earns only if it starts from a Rakuten link. A new order started through Rakuten can earn.
 topic: rakuten
 cta: rakuten
-checked: 2026-11-24
+checked: 2026-12-25
 ---
 
 Usually not. Rakuten's help page says purchases earn cash back "only if you start a Shopping Trip with Rakuten", and no Rakuten help page describes adding cash back to an order placed without one. What can earn is a new order that starts from a Rakuten link.
@@ -25,6 +25,7 @@ Rakuten's help page explains what happens without that click: Rakuten has no way
 | Order placed, no click through Rakuten | Purchases earn only with a shopping trip | Nothing for that order; a new order through Rakuten can earn |
 | Order placed, and you may have clicked | Trips are kept in the account for up to three months | Check your shopping trips for that date |
 | Bought in a physical store | In-store offers must be added before the purchase | Nothing for that purchase |
+| No Rakuten account when you ordered | The bonus for joining asks for purchases made after joining | Nothing for that order; an order placed after joining can earn, and may bring the new-member bonus (see "No account when you ordered?" below) |
 
 ## Not paid yet: you still have time
 
@@ -48,7 +49,7 @@ The form sits behind sign-in. Whether it accepts an order with no shopping trip,
 
 No Rakuten help page covers this for a forgotten activation. Two pages cover close cases:
 
-- For exchanges, Rakuten's page says a shopper can return the item and place an entirely new order, starting with Rakuten.
+- For exchanges, Rakuten's page says a shopper can return the item and place an entirely new order, starting with Rakuten. Swapping the item at the store instead may be treated as a canceled order.
 - For travel, Rakuten says to cancel and rebook through Rakuten when plans change.
 
 Both rest on the same rule: a new order that starts from a Rakuten link is a new shopping trip. The canceled order earns nothing, and the new one is treated like any other.
@@ -70,6 +71,18 @@ Whether you can cancel is the store's decision, not Rakuten's. Before doing it, 
 
 Taxes and shipping do not count. Rates are examples; each store's rate is on [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/). If the price rose or a coupon expired since the first order, the reorder can cost more than the cash back returns.
 
+## No account when you ordered? Then more is at stake
+
+Joining now does nothing for an order you have already placed. It can change the sum for the next one. When checked on {{rkbonus:day}}, Rakuten's referral offer was a {{rkbonus:now}} bonus after you join through a member's link and spend {{rkbonus:spend}} on qualifying purchases within {{rkbonus:window}}. {{rkbonus:ends}} The join button on this page is this site's own referral link, and we earn a bonus too if you qualify.
+
+| What you do | Cash back at 4% on $150 | Bonus for joining |
+|---|---|---|
+| Keep the order as it is | $0 | Not from this order |
+| Member already: cancel, order again from a Rakuten link | $6 | None, it is for new members only |
+| No account yet: cancel, join, order again from a Rakuten link | $6 | May count toward the {{rkbonus:now}}, if the items earn cash back and you keep them |
+
+You do not have to undo anything to use the offer. If the order has shipped, or you simply want to keep it, the next thing you were going to buy anyway can be the first order. That is the simpler way for most people: no return cost, and no risk that the price has gone up. What counts and what does not: [qualifying purchases, one by one](/rakuten-bonus-qualifying-purchase-what-counts/).
+
 ## Not forgetting next time
 
 Rakuten's extension shows an alert at stores with an offer, so there is no need to visit Rakuten first; it still has to be clicked. On a phone, the trip starts from the Rakuten app. The two are compared on [the app and the extension](/rakuten-app-vs-browser-extension/). A new trip is needed for every purchase, including a second order at the same store.
@@ -89,8 +102,8 @@ Rakuten's help pages say a purchase earns only if it started from a Rakuten link
 **Can you activate Rakuten after adding items to the cart?**
 Yes, before checkout. Some stores cannot link the purchase, so empty the cart and add the items again.
 
-**How long do you have to report missing cash back?**
-Within 90 days of the transaction by Rakuten's terms, and within 30 at Best Buy. That applies where a shopping trip was started.
+**I ordered first and found out about Rakuten afterward. Does joining now help?**
+Not for that order. A later order that starts from a Rakuten link can earn, and may count toward the {{rkbonus:now}} bonus for new members.
 
 ## Sources
 
