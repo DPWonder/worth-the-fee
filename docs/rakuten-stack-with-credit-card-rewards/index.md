@@ -66,7 +66,7 @@ One limit from Rakuten's side: if you choose Amex Membership Rewards points as y
 
 ## Does Rakuten pay you to open a credit card?
 
-Yes, for some cards. Rakuten's public credit card page, read signed out on December 24, 2026, listed 13 cards that earn cash back when a new account is approved, and 9 of them stood above the earlier amount Rakuten shows beside them. The highest was Citi Strata Elite, $350. Rakuten pays this itself, so on a bank's card it comes on top of any welcome offer from the bank.
+Yes, for some cards. Rakuten's public credit card page, read signed out on December 25, 2026, listed 13 cards that earn cash back when a new account is approved, and 9 of them stood above the earlier amount Rakuten shows beside them. The highest was Citi Strata Elite, $350. Rakuten pays this itself, so on a bank's card it comes on top of any welcome offer from the bank.
 
 | Card | Rakuten pays | Earlier amount Rakuten shows |
 |---|---|---|
@@ -76,11 +76,11 @@ Yes, for some cards. Rakuten's public credit card page, read signed out on Decem
 | Citi Double Cash | $275 | $50 |
 | Citi Strata | $275 | $50 |
 | Citi Strata Premier | $275 | $50 |
-| Bank of America Customized Cash Rewards | $125 | $50 |
+| Bank of America Customized Cash Rewards | $150 | $50 |
 | Chase Freedom Unlimited | up to $100 | $25 |
-| Bank of America Unlimited Cash Rewards | $50 | $25 |
+| Bank of America Unlimited Cash Rewards | $75 | $25 |
 
-**Is it high right now?** On December 24, 2026 the top of Rakuten's list was Citi Strata Elite, $350. Doctor of Credit keeps a dated log of these amounts: its newest entry, read on December 22, 2026, calls $350 for Citi Strata Elite and $275 for Citi Double Cash new all-time highs. The same cards stood at $325 and $255 in this site's reading of December 21, and at $300 and $225 in the log's entry of December 16. Its highest Bank of America entries include Travel Rewards at $400 on September 28 and Premium Rewards at $425 on October 6. Rakuten gives no end date, and the amounts can fall fast: in November one Frequent Miler reader saw the Citi cards go from $150 back to $50 from one day to the next, and on November 23 Doctor of Credit listed $145 to $175 again. The "earlier amount" in the table is the one Rakuten prints beside the new one, not last week's figure.
+**Is it high right now?** On December 25, 2026 the top of Rakuten's list was Citi Strata Elite, $350. Doctor of Credit keeps a dated log of these amounts: its newest entry, read on December 22, 2026, calls $350 for Citi Strata Elite and $275 for Citi Double Cash new all-time highs. The same cards stood at $325 and $255 in this site's reading of December 21, and at $300 and $225 in the log's entry of December 16. Its highest Bank of America entries include Travel Rewards at $400 on September 28 and Premium Rewards at $425 on October 6. Rakuten gives no end date, and the amounts can fall fast: in November one Frequent Miler reader saw the Citi cards go from $150 back to $50 from one day to the next, and on November 23 Doctor of Credit listed $145 to $175 again. The "earlier amount" in the table is the one Rakuten prints beside the new one, not last week's figure.
 
 What Rakuten's pages for the Citi cards ask, as read on December 21, 2026 (the Bank of America and Chase conditions were not read, so check them on the card's Rakuten page):
 
