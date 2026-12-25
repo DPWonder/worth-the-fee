@@ -1,17 +1,17 @@
 ---
 title: Rakuten referral link vs signing up directly: which gets the $50 for less?
 slug: rakuten-referral-link-vs-signing-up-directly
-description: Read December 24, 2026: both a referral link and rakuten.com/50 offered $50. Purchases needed: $50 in 90 days by the link, $75 in 30 days directly.
+description: Read December 25, 2026: both a referral link and rakuten.com/50 offered $50. Purchases needed: $50 in 90 days by the link, $75 in 30 days directly.
 topic: rakuten
 cta: rakuten
-checked: 2026-12-24
+checked: 2026-12-25
 ---
 
-Yes, there is a Rakuten referral link that gives a bonus: on December 24, 2026, Rakuten's refer-a-friend page (rakuten.com/referral) offered a new member $50 after $50 of qualifying purchases within 90 days, shown through December 31. Rakuten's own page, rakuten.com/50, offered $50 that day too, but the referral link asks for less: $50 of qualifying purchases in any number of orders within 90 days, with no browser extension. Signing up directly at rakuten.com/50 takes three purchases of $25 or more each ($75 at least) in your first 30 days, with Rakuten's browser extension installed. Joining from an ordinary store page, with neither, showed a $10 welcome bonus.
+Yes, there is a Rakuten referral link that gives a bonus: on December 25, 2026, Rakuten's refer-a-friend page (rakuten.com/referral) offered a new member $50 after $50 of qualifying purchases within 90 days, shown through December 31. Rakuten's own page, rakuten.com/50, offered $50 that day too, but the referral link asks for less: $50 of qualifying purchases in any number of orders within 90 days, with no browser extension. Signing up directly at rakuten.com/50 takes three purchases of $25 or more each ($75 at least) in your first 30 days, with Rakuten's browser extension installed. Joining from an ordinary store page, with neither, showed a $10 welcome bonus.
 
 This page is information, not financial advice. The button on this page is this site's own refer-a-friend link. If you join through it and qualify, the person who runs this site also gets a bonus from Rakuten. The offer is for people who do not have a Rakuten account yet.
 
-## The three ways in, read December 24, 2026
+## The three ways in, read December 25, 2026
 
 | | Through a member's referral link | Directly at rakuten.com/50 | A Rakuten store page, no link |
 |---|---|---|---|
@@ -42,13 +42,13 @@ The link's own page, with the steps in order, is [the Rakuten referral link in D
 ## Quick answers
 
 **Is there a Rakuten referral link that gives me a bonus?**
-Yes. Read on rakuten.com/referral on December 24, 2026: $50 for a new member who joins through a member's link and spends $50 on qualifying purchases within 90 days, shown through December 31. Rakuten's page governs; check the amount before you join.
+Yes. Read on rakuten.com/referral on December 25, 2026: $50 for a new member who joins through a member's link and spends $50 on qualifying purchases within 90 days, shown through December 31. Rakuten's page governs; check the amount before you join.
 
 **Is the Rakuten referral link better than signing up directly?**
-For most people. On December 24, 2026 both gave $50, and the referral link asked for less: $50 of purchases within 90 days and no extension, against three $25 purchases within 30 days with the extension at rakuten.com/50.
+For most people. On December 25, 2026 both gave $50, and the referral link asked for less: $50 of purchases within 90 days and no extension, against three $25 purchases within 30 days with the extension at rakuten.com/50.
 
 **Does Rakuten give a bonus if you sign up without a referral link?**
-Yes. On December 24, 2026 rakuten.com/50 offered $50 after three qualifying purchases of $25 or more in 30 days with the browser extension, and a store page showed $10.
+Yes. On December 25, 2026 rakuten.com/50 offered $50 after three qualifying purchases of $25 or more in 30 days with the browser extension, and a store page showed $10.
 
 ## Sources
 

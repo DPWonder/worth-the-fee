@@ -1,13 +1,13 @@
 # Rakuten and Petco: how the cash back works and what is excluded
 
 Source: https://itsworththefee.com/rakuten-petco-cash-back-how-it-works/
-Rate read from Rakuten: 2026-12-24
+Rate read from Rakuten: 2026-12-25
 Facts checked: 2026-12-22
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On December 24, 2026, Rakuten's page for Petco showed 10% cash back (10 Membership Rewards points per dollar if your Rakuten account is set to Amex points; our 31 daily readings since Nov 24 range from 2% to 25%). BeFrugal's page for Petco showed 7% cash back the same morning, for up to $120 of a new member's first order, then 2%.
+On December 25, 2026, Rakuten's page for Petco showed 10% cash back (10 Membership Rewards points per dollar if your Rakuten account is set to Amex points; our 32 daily readings since Nov 24 range from 2% to 25%). BeFrugal's page for Petco showed 7% cash back the same morning, for up to $120 of a new member's first order, then 2%.
 
-Yes. Grooming, training, pharmacy items, Petco Perks, gift cards, donations and every repeat delivery after the first earn nothing. On 6 of 31 mornings read since November 24, the rate was higher than on December 24, 2026 (10%): at most 25% (November 28), most recently 15% (December 19).
+Yes. Grooming, training, pharmacy items, Petco Perks, gift cards, donations and every repeat delivery after the first earn nothing. On 6 of 32 mornings read since November 24, the rate was higher than on December 25, 2026 (10%): at most 25% (November 28), most recently 15% (December 19).
 
 This page is information, not financial advice. Rates change daily, so check the store page on Rakuten on the day you buy. For this morning's headline rate at other stores, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
@@ -23,7 +23,7 @@ The raised rate seen on November 21 was not on the page four days later. No cate
 
 ## What is excluded
 
-Rakuten's terms for Petco, read December 24, 2026, list these as earning nothing:
+Rakuten's terms for Petco, read December 25, 2026, list these as earning nothing:
 
 - Grooming services
 - Training
@@ -98,9 +98,9 @@ The posting line says cash back is added to the Rakuten account "tomorrow". That
 
 ## Does a first order at Petco count toward Rakuten's $50 bonus?
 
-**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed 10% at Petco on December 24, 2026: a $100 order earns $10.00 in cash back and more than covers the $50 to spend. At Petco, grooming, training, pharmacy items, Petco Perks, gift cards, donations, the part paid with its rewards and every repeat delivery after the first earn nothing. What earns nothing does not count toward the bonus. The same goes for the part you pay with a gift card (Rakuten's help page, read December 22, 2026), so use a card of your own for this order. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
+**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed 10% at Petco on December 25, 2026: a $100 order earns $10.00 in cash back and more than covers the $50 to spend. At Petco, grooming, training, pharmacy items, Petco Perks, gift cards, donations, the part paid with its rewards and every repeat delivery after the first earn nothing. What earns nothing does not count toward the bonus. The same goes for the part you pay with a gift card (Rakuten's help page, read December 22, 2026), so use a card of your own for this order. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
 
-**The card you pay with adds to the cash back.** On a $100 order started at Rakuten, its 10% (December 24) is $10. A card that pays 3% back online adds $3; if yours already pays 2%, the gain is only $1.
+**The card you pay with adds to the cash back.** On a $100 order started at Rakuten, its 10% (December 25) is $10. A card that pays 3% back online adds $3; if yours already pays 2%, the gain is only $1.
 
 [Amex's Blue Cash Everyday](/amex-blue-cash-referral-link-december-2026/) pays 3% with no annual fee, on up to $6,000 a year of what Amex counts as U.S. online retail (AwardWallet's list, December 23, 2026). Rakuten's own Amex card adds 4% on Rakuten orders. We earn only if you get the first through our link.
 
@@ -109,7 +109,7 @@ The posting line says cash back is added to the Rakuten account "tomorrow". That
 ## Quick answers
 
 **What rate does Rakuten pay at Petco?**
-10% on December 24, 2026. It was higher on 6 of 31 mornings read since November 24: at most 25% (November 28), most recently 15% (December 19).
+10% on December 25, 2026. It was higher on 6 of 32 mornings read since November 24: at most 25% (November 28), most recently 15% (December 19).
 
 **Do Petco Repeat Delivery orders earn cash back?**
 The first delivery does. Later deliveries do not.

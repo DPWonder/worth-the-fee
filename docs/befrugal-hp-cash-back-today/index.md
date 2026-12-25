@@ -1,14 +1,14 @@
 # What is BeFrugal's cash back rate at HP today?
 
 Source: https://itsworththefee.com/befrugal-hp-cash-back-today/
-Rates read: 2026-12-24
+Rates read: 2026-12-25
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On December 24, 2026, BeFrugal's HP page showed a headline rate of up to 8%; Rakuten's showed up to 3% the same morning. BeFrugal's figure is for a new member's first order (at most $6 extra), then up to 3%. An "up to" rate is a ceiling: it applies to some items or categories only, and most earn less.
+On December 25, 2026, BeFrugal's HP page showed a headline rate of up to 8%; Rakuten's showed up to 3% the same morning. BeFrugal's figure is for a new member's first order (at most $6 extra), then up to 3%. An "up to" rate is a ceiling: it applies to some items or categories only, and most earn less.
 
 ## What earns the top BeFrugal rate at HP?
 
-BeFrugal's standard rate for HP, up to 3%, is one line of a longer list. Its page shows up to 8% for a new member's first order (at most $6 extra), then up to 3%. Read December 24, 2026, the page and the terms behind it gave these standard rates:
+BeFrugal's standard rate for HP, up to 3%, is one line of a longer list. Its page shows up to 8% for a new member's first order (at most $6 extra), then up to 3%. Read December 25, 2026, the page and the terms behind it gave these standard rates:
 
 | Rate | On a $100 order | What earns it |
 |---|---|---|
@@ -17,9 +17,9 @@ BeFrugal's standard rate for HP, up to 3%, is one line of a longer list. Its pag
 
 The names in the table are BeFrugal's own. By BeFrugal's terms, read December 23, 2026, printers, printer supplies, ink, toner and orders in HP's business or parts store earn nothing. A rate can change within a day, so what the page shows when you activate is what counts.
 
-## BeFrugal and Rakuten at HP on December 24, 2026
+## BeFrugal and Rakuten at HP on December 25, 2026
 
-| Site | Rate on Dec 24 | Rate on Dec 23 |
+| Site | Rate on Dec 25 | Rate on Dec 24 |
 |---|---|---|
 | BeFrugal, the figure on its page | Up to 8% | Up to 8% |
 | BeFrugal, top rate (some orders only) | Up to 3% | Up to 3% |
@@ -29,6 +29,7 @@ The two top rates were the same that morning, up to 3%. A gap between two top ra
 
 ## Every BeFrugal reading on file for HP
 
+- 2026-12-25: Up to 8%
 - 2026-12-24: Up to 8%
 - 2026-12-23: Up to 8%
 - 2026-12-22: Up to 8%
@@ -62,13 +63,13 @@ How BeFrugal's sign-up bonus works: https://itsworththefee.com/befrugal-sign-up-
 ## Quick answers
 
 **How much cash back does BeFrugal show at HP today?**
-On December 24, 2026, BeFrugal's HP page showed a headline rate of up to 8%; Rakuten's showed up to 3% the same morning. BeFrugal's figure is for a new member's first order (at most $6 extra), then up to 3%. An "up to" rate is a ceiling: it applies to some items or categories only, and most earn less. A rate can change within a day, so the rate BeFrugal shows when you activate is the one that counts.
+On December 25, 2026, BeFrugal's HP page showed a headline rate of up to 8%; Rakuten's showed up to 3% the same morning. BeFrugal's figure is for a new member's first order (at most $6 extra), then up to 3%. An "up to" rate is a ceiling: it applies to some items or categories only, and most earn less. A rate can change within a day, so the rate BeFrugal shows when you activate is the one that counts.
 
 **Does BeFrugal or Rakuten show more cash back at HP today?**
-On December 24, 2026, BeFrugal's HP page showed up to 8% and Rakuten's showed up to 3%. The two top rates were the same that morning, up to 3%. A gap between two top rates is not the gap on a given item. On a new member's first BeFrugal order BeFrugal showed more, up to 8%.
+On December 25, 2026, BeFrugal's HP page showed up to 8% and Rakuten's showed up to 3%. The two top rates were the same that morning, up to 3%. A gap between two top rates is not the gap on a given item. On a new member's first BeFrugal order BeFrugal showed more, up to 8%.
 
 **Has BeFrugal's rate at HP changed since the reading before?**
-BeFrugal's headline rate at HP was up to 8% on December 23, 2026 and up to 8% on December 24, 2026. It did not change between those two readings. 24 daily readings are on file for this store.
+BeFrugal's headline rate at HP was up to 8% on December 24, 2026 and up to 8% on December 25, 2026. It did not change between those two readings. 25 daily readings are on file for this store.
 
 ## Sources
 

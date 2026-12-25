@@ -1,7 +1,7 @@
 # Rakuten or PayPal Honey: which one fits, and can you use both?
 
 Source: https://itsworththefee.com/rakuten-vs-paypal-honey/
-Facts checked: 2026-12-24
+Facts checked: 2026-12-25
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
 Rakuten vs Honey, for somebody new to both in December 2026: Rakuten gives $50 after $50 of qualifying purchases within 90 days, and Honey's pages name no joining bonus. After that they do different jobs: Rakuten pays cash back or American Express points on four dates a year, while PayPal Honey mainly tries coupon codes and pays PayPal Rewards points at some stores. You can hold both, but only one is credited for an order.

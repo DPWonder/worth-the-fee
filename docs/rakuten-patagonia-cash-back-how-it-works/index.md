@@ -1,15 +1,16 @@
 # Rakuten Patagonia cash back today: 5%
 
 Source: https://itsworththefee.com/rakuten-patagonia-cash-back-how-it-works/
-Rates read: 2026-12-24
+Rates read: 2026-12-25
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On December 24, 2026, Rakuten's page for Patagonia showed 5% cash back. Rakuten's terms on that page, read December 2, 2026, say Worn Wear orders, Pro discount orders, gift cards and orders paid with a gift card earn nothing. That is the lowest of our 26 daily readings since Nov 29; the highest was 7%, last seen Dec 18.
+On December 25, 2026, Rakuten's page for Patagonia showed 5% cash back. Rakuten's terms on that page, read December 2, 2026, say Worn Wear orders, Pro discount orders, gift cards and orders paid with a gift card earn nothing. That is the lowest of our 27 daily readings since Nov 29; the highest was 7%, last seen Dec 18.
 
 ## Every reading of Patagonia
 
 | Day read | Headline rate |
 |---|---|
+| 2026-12-25 | 5% |
 | 2026-12-24 | 5% |
 | 2026-12-23 | 5% |
 | 2026-12-22 | 5% |
@@ -48,9 +49,9 @@ Read 2026-12-02.
 
 ## Does a first order at Patagonia count toward Rakuten's $50 bonus?
 
-**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed 5% at Patagonia on December 24, 2026: a $100 order earns $5.00 in cash back and more than covers the $50 to spend. Rakuten's terms for Patagonia, read December 2, 2026: Worn Wear orders, Pro discount orders, gift cards and orders paid with a gift card earn nothing. What earns nothing does not count toward the bonus. The same goes for an order paid with a gift card, so use a card of your own for this order. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
+**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed 5% at Patagonia on December 25, 2026: a $100 order earns $5.00 in cash back and more than covers the $50 to spend. Rakuten's terms for Patagonia, read December 2, 2026: Worn Wear orders, Pro discount orders, gift cards and orders paid with a gift card earn nothing. What earns nothing does not count toward the bonus. The same goes for an order paid with a gift card, so use a card of your own for this order. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
 
-**The card you pay with adds to the cash back.** On a $100 order started at Rakuten, its 5% (December 24) is $5. A card that pays 3% back online adds $3; if yours already pays 2%, the gain is only $1.
+**The card you pay with adds to the cash back.** On a $100 order started at Rakuten, its 5% (December 25) is $5. A card that pays 3% back online adds $3; if yours already pays 2%, the gain is only $1.
 
 [Amex's Blue Cash Everyday](/amex-blue-cash-referral-link-december-2026/) pays 3% with no annual fee, on up to $6,000 a year of what Amex counts as U.S. online retail (AwardWallet's list, December 23, 2026). Rakuten's own Amex card adds 4% on Rakuten orders. We earn only if you get the first through our link.
 
@@ -59,13 +60,13 @@ Read 2026-12-02.
 ## Quick answers
 
 **What is the Rakuten cash back rate at Patagonia today?**
-On December 24, 2026, Rakuten's page for Patagonia showed 5% cash back. Rakuten's terms on that page, read December 2, 2026, say Worn Wear orders, Pro discount orders, gift cards and orders paid with a gift card earn nothing. That is the lowest of our 26 daily readings since Nov 29; the highest was 7%, last seen Dec 18.
+On December 25, 2026, Rakuten's page for Patagonia showed 5% cash back. Rakuten's terms on that page, read December 2, 2026, say Worn Wear orders, Pro discount orders, gift cards and orders paid with a gift card earn nothing. That is the lowest of our 27 daily readings since Nov 29; the highest was 7%, last seen Dec 18.
 
 **What is the highest Rakuten rate Patagonia has shown?**
-The highest of our 26 daily readings since November 29, 2026 is 7% cash back, last seen December 18, 2026. The lowest is 5% cash back, last seen December 24, 2026.
+The highest of our 27 daily readings since November 29, 2026 is 7% cash back, last seen December 18, 2026. The lowest is 5% cash back, last seen December 25, 2026.
 
 **How often does the Rakuten rate at Patagonia change?**
-In 26 daily readings since November 29, 2026, the headline changed 2 times. It has shown 5% cash back since December 19, 2026.
+In 27 daily readings since November 29, 2026, the headline changed 2 times. It has shown 5% cash back since December 19, 2026.
 
 **What is excluded from Rakuten cash back at Patagonia?**
 As read on December 2, 2026 from the terms on Rakuten's page for Patagonia: Orders and trade-ins through the Worn Wear program earn nothing. Patagonia Pro discount orders earn nothing. Gift cards and orders where a gift card is used to pay earn nothing. Orders treated as for a reseller or a freight forwarder earn nothing.

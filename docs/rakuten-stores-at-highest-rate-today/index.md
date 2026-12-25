@@ -1,12 +1,12 @@
 # Stores at their highest Rakuten rate today, December 2026
 
 Source: https://itsworththefee.com/rakuten-stores-at-highest-rate-today/
-Rates read: 2026-12-24
+Rates read: 2026-12-25
 Publisher: Worth the Fee (independent; this page ends with a disclosed referral link)
 
-On December 24, 2026, 12 of 490 stores we read daily showed their highest Rakuten rate since Nov 24, 243 were below it and 235 never moved. "Highest" means the highest of our own daily readings since November 24, 2026, not the highest ever.
+On December 25, 2026, 12 of 490 stores we read daily showed their highest Rakuten rate since Nov 24, 243 were below it and 235 never moved. "Highest" means the highest of our own daily readings since November 24, 2026, not the highest ever.
 
-## At their highest reading on December 24, 2026
+## At their highest reading on December 25, 2026
 
 | Store | Rate | Lowest reading |
 |---|---|---|
@@ -50,7 +50,6 @@ On December 24, 2026, 12 of 490 stores we read daily showed their highest Rakute
 | e.l.f. Cosmetics | 5% | 10% (Dec 14) |
 | EyeBuyDirect | Up to 5% | Up to 15% (Dec 21) |
 | IHG | Up to 5% | 15% (Nov 30) |
-| Kiehl's | 5% | 15% (Nov 30) |
 | Nectar | 5% | 10% (Dec 7) |
 | Patagonia | 5% | 7% (Dec 18) |
 | Shipt | Up to 5% | Up to 15% (Dec 21) |
@@ -63,6 +62,7 @@ On December 24, 2026, 12 of 490 stores we read daily showed their highest Rakute
 | Bobbi Brown | 4% | 10% (Dec 15) |
 | CB2 | Up to 4% | Up to 6% (Dec 13) |
 | Helzberg Diamonds | 4% | 10% (Dec 14) |
+| Kiehl's | 4% | 15% (Nov 30) |
 | L'Occitane | 4% | 10% (Dec 14) |
 | LensCrafters | 4% | 15% (Nov 30) |
 | Mattress Firm | Up to 4% | Up to 12% (Dec 21) |

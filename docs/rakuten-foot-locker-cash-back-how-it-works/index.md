@@ -1,11 +1,11 @@
 # Rakuten Foot Locker cash back: does it work, and what is excluded?
 
 Source: https://itsworththefee.com/rakuten-foot-locker-cash-back-how-it-works/
-Rate read from Rakuten: 2026-12-24
+Rate read from Rakuten: 2026-12-25
 Facts checked: 2026-12-22
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On December 24, 2026, Rakuten's page for Foot Locker showed 3% cash back (3 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the lowest of our 31 daily readings since Nov 24). BeFrugal's page for Foot Locker showed 9% cash back the same morning, for up to $120 of a new member's first order, then 4%.
+On December 25, 2026, Rakuten's page for Foot Locker showed 3% cash back (3 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the lowest of our 32 daily readings since Nov 24). BeFrugal's page for Foot Locker showed 9% cash back the same morning, for up to $120 of a new member's first order, then 4%.
 
 Yes. On Tuesday, December 22, 2026, Rakuten's Foot Locker page showed 3% cash back, down from 9% on December 21. On Saturday, December 19, 2026, Rakuten's Foot Locker page showed 9% cash back, down from 20% on December 18. On Friday, December 18, 2026, Rakuten's Foot Locker page showed 20% cash back, up from 3% on December 17. On Tuesday, December 15, 2026, Rakuten's Foot Locker page showed 3% cash back, down from 10% on December 14. On Monday, December 14, it showed 10% cash back, after 9% on December 11 to 13 and 10% on December 10. On November 25, 2026, it showed 9%, marked "was 3%". Jordan Retro, the New Balance 550 and five named Nike lines earn nothing, and neither do gift cards or orders with five or more of the same item.
 
@@ -87,9 +87,9 @@ The page says cash back is added within one week, after the order is confirmed a
 
 ## Does a first order at Foot Locker count toward Rakuten's $50 bonus?
 
-**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed 3% at Foot Locker on December 24, 2026: a $100 order earns $3.00 in cash back and more than covers the $50 to spend. Rakuten's terms for Foot Locker, read December 24, 2026: Jordan Retro, New Balance 550 and several Nike lines earn nothing, and so do 5 or more of one item. What earns nothing does not count toward the bonus. Its terms do not say what happens to an order paid with a gift card, so use a card of your own for this one. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
+**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed 3% at Foot Locker on December 25, 2026: a $100 order earns $3.00 in cash back and more than covers the $50 to spend. Rakuten's terms for Foot Locker, read December 25, 2026: Jordan Retro, New Balance 550 and several Nike lines earn nothing, and so do 5 or more of one item. What earns nothing does not count toward the bonus. Its terms do not say what happens to an order paid with a gift card, so use a card of your own for this one. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
 
-**The card you pay with adds to the cash back.** On a $100 order started at Rakuten, its 3% (December 24) is $3. A card that pays 3% back online adds $3; if yours already pays 2%, the gain is only $1.
+**The card you pay with adds to the cash back.** On a $100 order started at Rakuten, its 3% (December 25) is $3. A card that pays 3% back online adds $3; if yours already pays 2%, the gain is only $1.
 
 [Amex's Blue Cash Everyday](/amex-blue-cash-referral-link-december-2026/) pays 3% with no annual fee, on up to $6,000 a year of what Amex counts as U.S. online retail (AwardWallet's list, December 23, 2026). Rakuten's own Amex card adds 4% on Rakuten orders. We earn only if you get the first through our link.
 
@@ -98,7 +98,7 @@ The page says cash back is added within one week, after the order is confirmed a
 ## Quick answers
 
 **What rate does Rakuten pay at Foot Locker?**
-3% on December 24, 2026. It was higher on 25 of 31 mornings read since November 24: at most 20% (December 18), most recently 9% (December 21).
+3% on December 25, 2026. It was higher on 25 of 32 mornings read since November 24: at most 20% (December 18), most recently 9% (December 21).
 
 **Do Jordan Retro shoes earn cash back?**
 No. Jordan Retro is on the excluded list, with the New Balance 550 and five Nike lines.

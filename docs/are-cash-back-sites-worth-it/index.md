@@ -4,7 +4,7 @@ Source: https://itsworththefee.com/are-cash-back-sites-worth-it/
 Facts checked: 2026-12-23
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-Yes, for orders you were already going to place. At the middle rate for every order on December 24, 2026, among the stores that paid a percentage of the 319 this site reads on both sites every morning, a $100 online order earned $3.00 through BeFrugal and $2.00 through Rakuten. Both are free to join. What it costs you is time: the money arrives weeks or months after the order, and each site has rules that can void it.
+Yes, for orders you were already going to place. At the middle rate for every order on December 25, 2026, among the stores that paid a percentage of the 319 this site reads on both sites every morning, a $100 online order earned $3.00 through BeFrugal and $2.00 through Rakuten. Both are free to join. What it costs you is time: the money arrives weeks or months after the order, and each site has rules that can void it.
 
 This page is information, not financial advice. The buttons on this page are this site's own referral links; what each pays the person who runs this site is stated beside the button.
 
@@ -14,7 +14,7 @@ You start at the cash back site, click through to the store and buy there as usu
 
 ## What an order earns at today's rates
 
-The middle rate is the one with as many stores above it as below it, among the stores that showed a percentage on December 24, 2026: 3% at 249 stores on BeFrugal and 2% at 269 on Rakuten. BeFrugal is counted at the rate every order earns; a new member's first order there earns more, at most $6. Rates that say "up to" are counted at their top, so an actual order can earn less.
+The middle rate is the one with as many stores above it as below it, among the stores that showed a percentage on December 25, 2026: 3% at 249 stores on BeFrugal and 2% at 269 on Rakuten. BeFrugal is counted at the rate every order earns; a new member's first order there earns more, at most $6. Rates that say "up to" are counted at their top, so an actual order can earn less.
 
 | Order | BeFrugal at 3% | Rakuten at 2% |
 |---|---|---|
@@ -27,12 +27,12 @@ Rakuten pays more on its sale days: [what 500 stores paid, morning by morning](/
 
 ## Which one pays more at your store
 
-Of the 319 stores, the higher rate for every order on December 24, 2026 was BeFrugal's at 134 and Rakuten's at 96; 80 were the same, at about 30 of them because neither site paid anything, and 9 could not be compared. At 139 stores the same site was ahead on every one of the 15 mornings from December 7 to 21, 2026: Rakuten at 82, Apple, Dyson and The North Face among them, and BeFrugal at 57.
+Of the 319 stores, the higher rate for every order on December 25, 2026 was BeFrugal's at 134 and Rakuten's at 95; 81 were the same, at about 30 of them because neither site paid anything, and 9 could not be compared. At 139 stores the same site was ahead on every one of the 15 mornings from December 7 to 21, 2026: Rakuten at 82, Apple, Dyson and The North Face among them, and BeFrugal at 57.
 
 | Store | BeFrugal, every order | Rakuten |
 |---|---|---|
 | Apple | None | 2% |
-| Best Buy | Up to 20% | Up to 10% |
+| Best Buy | Up to 15% | Up to 10% |
 | Dyson | 2% | 1% |
 | Sephora | 5% | 2% |
 | The North Face | None | 2% |
@@ -94,7 +94,7 @@ Cash back from a shopping site stacks with your credit card's own rewards, becau
 ## Quick answers
 
 **Are cash back sites worth it?**
-For orders you were already placing, yes: at the middle rates read on December 24, 2026, $100 earned $3.00 on BeFrugal and $2.00 on Rakuten, and joining was free.
+For orders you were already placing, yes: at the middle rates read on December 25, 2026, $100 earned $3.00 on BeFrugal and $2.00 on Rakuten, and joining was free.
 
 **How long does cash back take to arrive?**
 BeFrugal's FAQ says 30 to 90 days after the purchase and a banner says typically 15 to 60; it then pays on request. Rakuten typically confirms online orders in 3 to 14 weeks and pays on four fixed dates a year.

@@ -1,12 +1,12 @@
 # Which cash back site pays most at Newegg today?
 
 Source: https://itsworththefee.com/which-cash-back-site-pays-most-at-newegg/
-Rates read: 2026-12-24
+Rates read: 2026-12-25
 Publisher: Worth the Fee (independent; this page carries disclosed referral links)
 
-On December 24, 2026, the two sites read that day, BeFrugal and Rakuten, had the same rate at Newegg: 1%. BeFrugal's page shows 6%: for up to $120 of a new member's first order, then 1%. Capital One Shopping has not been read since December 14, 2026 and is not ranked.
+On December 25, 2026, the two sites read that day, BeFrugal and Rakuten, had the same rate at Newegg: 1%. BeFrugal's page shows 6%: for up to $120 of a new member's first order, then 1%. Capital One Shopping has not been read since December 14, 2026 and is not ranked.
 
-| Site | Newegg, 2026-12-24 |
+| Site | Newegg, 2026-12-25 |
 |---|---|
 | Rakuten | 1% |
 | BeFrugal | 1% |
@@ -18,7 +18,7 @@ This page is information, not financial advice.
 
 ## Which cash back site pays the most at Newegg today?
 
-On December 24, 2026, the two sites read that day, BeFrugal and Rakuten, had the same rate at Newegg: 1%. BeFrugal's page shows 6%: for up to $120 of a new member's first order, then 1%. Capital One Shopping has not been read since December 14, 2026 and is not ranked.
+On December 25, 2026, the two sites read that day, BeFrugal and Rakuten, had the same rate at Newegg: 1%. BeFrugal's page shows 6%: for up to $120 of a new member's first order, then 1%. Capital One Shopping has not been read since December 14, 2026 and is not ranked.
 
 ## Do the three sites pay in the same form?
 
@@ -26,5 +26,5 @@ Rakuten pays cash back by check or PayPal, or as Amex or Bilt points. BeFrugal p
 
 ## Is the Newegg rate the same on every item?
 
-Each site states its own exclusions on its Newegg page, and a rate can change within a day. These are the rates read once on December 24, 2026; the rate a site shows when you activate is the one that counts. BeFrugal's page shows 6%: for up to $120 of a new member's first order, then 1%. By BeFrugal's terms, read December 23, 2026, graphics cards, building services, gift cards and orders in the Newegg app earn nothing.
+Each site states its own exclusions on its Newegg page, and a rate can change within a day. These are the rates read once on December 25, 2026; the rate a site shows when you activate is the one that counts. BeFrugal's page shows 6%: for up to $120 of a new member's first order, then 1%. By BeFrugal's terms, read December 23, 2026, graphics cards, building services, gift cards and orders in the Newegg app earn nothing.
 

@@ -1,15 +1,16 @@
 # Rakuten Crate & Barrel cash back today: none
 
 Source: https://itsworththefee.com/rakuten-crate-and-barrel-cash-back-how-it-works/
-Rates read: 2026-12-24
+Rates read: 2026-12-25
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On December 24, 2026, Rakuten's page for Crate & Barrel showed no cash back. That is the lowest of our 26 daily readings since Nov 29; the highest was up to 15%, last seen Nov 30. BeFrugal's page for Crate & Barrel showed no cash back the same morning.
+On December 25, 2026, Rakuten's page for Crate & Barrel showed no cash back. That is the lowest of our 27 daily readings since Nov 29; the highest was up to 15%, last seen Nov 30. BeFrugal's page for Crate & Barrel showed no cash back the same morning.
 
 ## Every reading of Crate & Barrel
 
 | Day read | Headline rate |
 |---|---|
+| 2026-12-25 | None |
 | 2026-12-24 | None |
 | 2026-12-23 | None |
 | 2026-12-22 | None |
@@ -47,18 +48,18 @@ Read 2026-12-02.
 
 ## Does a first order at Crate & Barrel count toward Rakuten's $50 bonus?
 
-**No, not while Rakuten shows no cash back there.** Only orders that earn cash back count toward the $50 a new member has to spend within 90 days of joining, and Rakuten showed none at Crate & Barrel on December 24, 2026. Other stores that paid on December 24, 2026: [Kohl's](/rakuten-kohls-cash-back-how-it-works/) (2%), [Macy's](/rakuten-macys-cash-back-how-it-works/) (2%) and [Target](/rakuten-target-cash-back-how-it-works/) (1%). One order there is enough if what you pay for items that earn cash back comes to $50 or more. Some things earn nothing there: at Target, groceries, electronics and toys. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
+**No, not while Rakuten shows no cash back there.** Only orders that earn cash back count toward the $50 a new member has to spend within 90 days of joining, and Rakuten showed none at Crate & Barrel on December 25, 2026. Other stores that paid on December 25, 2026: [Kohl's](/rakuten-kohls-cash-back-how-it-works/) (2%), [Macy's](/rakuten-macys-cash-back-how-it-works/) (2%) and [Target](/rakuten-target-cash-back-how-it-works/) (1%). One order there is enough if what you pay for items that earn cash back comes to $50 or more. Some things earn nothing there: at Target, groceries, electronics and toys. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
 
 ## Quick answers
 
 **What is the Rakuten cash back rate at Crate & Barrel today?**
-On December 24, 2026, Rakuten's page for Crate & Barrel showed no cash back. That is the lowest of our 26 daily readings since Nov 29; the highest was up to 15%, last seen Nov 30. BeFrugal's page for Crate & Barrel showed no cash back the same morning.
+On December 25, 2026, Rakuten's page for Crate & Barrel showed no cash back. That is the lowest of our 27 daily readings since Nov 29; the highest was up to 15%, last seen Nov 30. BeFrugal's page for Crate & Barrel showed no cash back the same morning.
 
 **What is the highest Rakuten rate Crate & Barrel has shown?**
-The highest of our 26 daily readings since November 29, 2026 is up to 15% cash back, last seen November 30, 2026. The lowest is no cash back, last seen December 24, 2026.
+The highest of our 27 daily readings since November 29, 2026 is up to 15% cash back, last seen November 30, 2026. The lowest is no cash back, last seen December 25, 2026.
 
 **How often does the Rakuten rate at Crate & Barrel change?**
-In 26 daily readings since November 29, 2026, the headline changed 7 times. It has shown no cash back since December 20, 2026.
+In 27 daily readings since November 29, 2026, the headline changed 7 times. It has shown no cash back since December 20, 2026.
 
 **What is excluded from Rakuten cash back at Crate & Barrel?**
 As read on December 2, 2026 from the terms on Rakuten's page for Crate & Barrel: Furniture earns 2.5% and is left out of promotional rate increases; furniture means items in the Furniture section of crateandbarrel.com. Registry creation, Baby Registry, Wedding Registry, gift cards and purchases paid with gift cards earn nothing. Only orders on Crate & Barrel's US site earn.

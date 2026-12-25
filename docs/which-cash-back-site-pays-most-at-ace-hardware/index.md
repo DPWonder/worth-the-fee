@@ -1,12 +1,12 @@
 # Which cash back site pays most at Ace Hardware today?
 
 Source: https://itsworththefee.com/which-cash-back-site-pays-most-at-ace-hardware/
-Rates read: 2026-12-24
+Rates read: 2026-12-25
 Publisher: Worth the Fee (independent; this page carries disclosed referral links)
 
-On December 24, 2026, of the two sites read that day, Rakuten had the higher rate at Ace Hardware, up to 6% against up to 4% on BeFrugal. BeFrugal's page shows up to 9%: for a new member's first order (at most $6 extra), then up to 4%. Capital One Shopping has not been read since December 14, 2026 and is not ranked.
+On December 25, 2026, of the two sites read that day, Rakuten had the higher rate at Ace Hardware, up to 6% against up to 4% on BeFrugal. BeFrugal's page shows up to 9%: for a new member's first order (at most $6 extra), then up to 4%. Capital One Shopping has not been read since December 14, 2026 and is not ranked.
 
-| Site | Ace Hardware, 2026-12-24 |
+| Site | Ace Hardware, 2026-12-25 |
 |---|---|
 | Rakuten | Up to 6% |
 | BeFrugal | Up to 4% |
@@ -18,7 +18,7 @@ This page is information, not financial advice.
 
 ## Which cash back site pays the most at Ace Hardware today?
 
-On December 24, 2026, of the two sites read that day, Rakuten had the higher rate at Ace Hardware, up to 6% against up to 4% on BeFrugal. BeFrugal's page shows up to 9%: for a new member's first order (at most $6 extra), then up to 4%. Capital One Shopping has not been read since December 14, 2026 and is not ranked.
+On December 25, 2026, of the two sites read that day, Rakuten had the higher rate at Ace Hardware, up to 6% against up to 4% on BeFrugal. BeFrugal's page shows up to 9%: for a new member's first order (at most $6 extra), then up to 4%. Capital One Shopping has not been read since December 14, 2026 and is not ranked.
 
 ## Do the three sites pay in the same form?
 
@@ -26,5 +26,5 @@ Rakuten pays cash back by check or PayPal, or as Amex or Bilt points. BeFrugal p
 
 ## Is the Ace Hardware rate the same on every item?
 
-Each site states its own exclusions on its Ace Hardware page, and a rate can change within a day. These are the rates read once on December 24, 2026; the rate a site shows when you activate is the one that counts. BeFrugal's page shows up to 9%: for a new member's first order (at most $6 extra), then up to 4%.
+Each site states its own exclusions on its Ace Hardware page, and a rate can change within a day. These are the rates read once on December 25, 2026; the rate a site shows when you activate is the one that counts. BeFrugal's page shows up to 9%: for a new member's first order (at most $6 extra), then up to 4%.
 

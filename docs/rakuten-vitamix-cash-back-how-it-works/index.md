@@ -1,15 +1,16 @@
 # Rakuten Vitamix cash back today: 4.5%
 
 Source: https://itsworththefee.com/rakuten-vitamix-cash-back-how-it-works/
-Rates read: 2026-12-24
+Rates read: 2026-12-25
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On December 24, 2026, Rakuten's page for Vitamix showed 4.5% cash back. Rakuten's terms on that page, read December 2, 2026, say commercial blenders, containers and accessories and warranties earn nothing. That is the lowest of our 23 daily readings since Dec 2; the highest was 10%, last seen Dec 14. BeFrugal's page for Vitamix showed 10% cash back the same morning, for up to $120 of a new member's first order, then 5%.
+On December 25, 2026, Rakuten's page for Vitamix showed 4.5% cash back. Rakuten's terms on that page, read December 2, 2026, say commercial blenders, containers and accessories and warranties earn nothing. That is the lowest of our 24 daily readings since Dec 2; the highest was 10%, last seen Dec 14. BeFrugal's page for Vitamix showed 10% cash back the same morning, for up to $120 of a new member's first order, then 5%.
 
 ## Every reading of Vitamix
 
 | Day read | Headline rate |
 |---|---|
+| 2026-12-25 | 4.5% |
 | 2026-12-24 | 4.5% |
 | 2026-12-23 | 4.5% |
 | 2026-12-22 | 4.5% |
@@ -44,9 +45,9 @@ Read 2026-12-02.
 
 ## Does a first order at Vitamix count toward Rakuten's $50 bonus?
 
-**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed 4.5% at Vitamix on December 24, 2026: a $100 order earns $4.50 in cash back and more than covers the $50 to spend. Rakuten's terms for Vitamix, read December 2, 2026: commercial blenders, containers and accessories and warranties earn nothing. What earns nothing does not count toward the bonus. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
+**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed 4.5% at Vitamix on December 25, 2026: a $100 order earns $4.50 in cash back and more than covers the $50 to spend. Rakuten's terms for Vitamix, read December 2, 2026: commercial blenders, containers and accessories and warranties earn nothing. What earns nothing does not count toward the bonus. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
 
-**The card you pay with adds to the cash back.** On a $100 order started at Rakuten, its 4.5% (December 24) is $4.50. A card that pays 3% back online adds $3; if yours already pays 2%, the gain is only $1.
+**The card you pay with adds to the cash back.** On a $100 order started at Rakuten, its 4.5% (December 25) is $4.50. A card that pays 3% back online adds $3; if yours already pays 2%, the gain is only $1.
 
 [Amex's Blue Cash Everyday](/amex-blue-cash-referral-link-december-2026/) pays 3% with no annual fee, on up to $6,000 a year of what Amex counts as U.S. online retail (AwardWallet's list, December 23, 2026). Rakuten's own Amex card adds 4% on Rakuten orders. We earn only if you get the first through our link.
 
@@ -55,13 +56,13 @@ Read 2026-12-02.
 ## Quick answers
 
 **What is the Rakuten cash back rate at Vitamix today?**
-On December 24, 2026, Rakuten's page for Vitamix showed 4.5% cash back. Rakuten's terms on that page, read December 2, 2026, say commercial blenders, containers and accessories and warranties earn nothing. That is the lowest of our 23 daily readings since Dec 2; the highest was 10%, last seen Dec 14. BeFrugal's page for Vitamix showed 10% cash back the same morning, for up to $120 of a new member's first order, then 5%.
+On December 25, 2026, Rakuten's page for Vitamix showed 4.5% cash back. Rakuten's terms on that page, read December 2, 2026, say commercial blenders, containers and accessories and warranties earn nothing. That is the lowest of our 24 daily readings since Dec 2; the highest was 10%, last seen Dec 14. BeFrugal's page for Vitamix showed 10% cash back the same morning, for up to $120 of a new member's first order, then 5%.
 
 **What is the highest Rakuten rate Vitamix has shown?**
-The highest of our 23 daily readings since December 2, 2026 is 10% cash back, last seen December 14, 2026. The lowest is 4.5% cash back, last seen December 24, 2026.
+The highest of our 24 daily readings since December 2, 2026 is 10% cash back, last seen December 14, 2026. The lowest is 4.5% cash back, last seen December 25, 2026.
 
 **How often does the Rakuten rate at Vitamix change?**
-In 23 daily readings since December 2, 2026, the headline changed 5 times. It has shown 4.5% cash back since December 19, 2026.
+In 24 daily readings since December 2, 2026, the headline changed 5 times. It has shown 4.5% cash back since December 19, 2026.
 
 **What is excluded from Rakuten cash back at Vitamix?**
 As read on December 2, 2026 from the terms on Rakuten's page for Vitamix: Commercial blenders, commercial containers and commercial accessories earn nothing. Warranties and resellers' purchases earn nothing. A coupon or code found outside Rakuten may void the cash back.

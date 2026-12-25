@@ -1,12 +1,12 @@
 # Which cash back site pays most at Samsung today?
 
 Source: https://itsworththefee.com/which-cash-back-site-pays-most-at-samsung/
-Rates read: 2026-12-24
+Rates read: 2026-12-25
 Publisher: Worth the Fee (independent; this page carries disclosed referral links)
 
-On December 24, 2026, of the two sites read that day, Rakuten had the higher rate at Samsung, up to 3% against 2% on BeFrugal. Rakuten's 3% is for "Home Appliances" only; the rest of its list earns 1% to 2%. So on other items BeFrugal can pay as much. BeFrugal's page shows 7%: for up to $120 of a new member's first order, then 2%. Capital One Shopping has not been read since December 14, 2026 and is not ranked.
+On December 25, 2026, of the two sites read that day, Rakuten had the higher rate at Samsung, up to 3% against 2% on BeFrugal. Rakuten's 3% is for "Home Appliances" only; the rest of its list earns 1% to 2%. So on other items BeFrugal can pay as much. BeFrugal's page shows 7%: for up to $120 of a new member's first order, then 2%. Capital One Shopping has not been read since December 14, 2026 and is not ranked.
 
-| Site | Samsung, 2026-12-24 |
+| Site | Samsung, 2026-12-25 |
 |---|---|
 | Rakuten | Up to 3% |
 | BeFrugal | 2% |
@@ -18,7 +18,7 @@ This page is information, not financial advice.
 
 ## Which cash back site pays the most at Samsung today?
 
-On December 24, 2026, of the two sites read that day, Rakuten had the higher rate at Samsung, up to 3% against 2% on BeFrugal. Rakuten's 3% is for "Home Appliances" only; the rest of its list earns 1% to 2%. So on other items BeFrugal can pay as much. BeFrugal's page shows 7%: for up to $120 of a new member's first order, then 2%. Capital One Shopping has not been read since December 14, 2026 and is not ranked.
+On December 25, 2026, of the two sites read that day, Rakuten had the higher rate at Samsung, up to 3% against 2% on BeFrugal. Rakuten's 3% is for "Home Appliances" only; the rest of its list earns 1% to 2%. So on other items BeFrugal can pay as much. BeFrugal's page shows 7%: for up to $120 of a new member's first order, then 2%. Capital One Shopping has not been read since December 14, 2026 and is not ranked.
 
 ## Do the three sites pay in the same form?
 
@@ -26,5 +26,5 @@ Rakuten pays cash back by check or PayPal, or as Amex or Bilt points. BeFrugal p
 
 ## Is the Samsung rate the same on every item?
 
-Each site states its own exclusions on its Samsung page, and a rate can change within a day. These are the rates read once on December 24, 2026; the rate a site shows when you activate is the one that counts. BeFrugal's page shows 7%: for up to $120 of a new member's first order, then 2%. By BeFrugal's terms, read December 23, 2026, TVs, home theater, audio, monitors, memory and storage earn nothing.
+Each site states its own exclusions on its Samsung page, and a rate can change within a day. These are the rates read once on December 25, 2026; the rate a site shows when you activate is the one that counts. BeFrugal's page shows 7%: for up to $120 of a new member's first order, then 2%. By BeFrugal's terms, read December 23, 2026, TVs, home theater, audio, monitors, memory and storage earn nothing.
 

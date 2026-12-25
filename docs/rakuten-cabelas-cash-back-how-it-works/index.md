@@ -1,15 +1,16 @@
 # Rakuten Cabela's cash back today: 3%
 
 Source: https://itsworththefee.com/rakuten-cabelas-cash-back-how-it-works/
-Rates read: 2026-12-24
+Rates read: 2026-12-25
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On December 24, 2026, Rakuten's page for Cabela's showed 3% cash back. Rakuten's terms on that page, read December 4, 2026, say firearms, ammunition, gift cards, business orders and boating center items earn nothing. That is the lowest of our 26 daily readings since Nov 29; the highest was 10%, last seen Dec 14. BeFrugal's page for Cabela's showed 8% cash back the same morning, for up to $120 of a new member's first order, then 3%.
+On December 25, 2026, Rakuten's page for Cabela's showed 3% cash back. Rakuten's terms on that page, read December 4, 2026, say firearms, ammunition, gift cards, business orders and boating center items earn nothing. That is the lowest of our 27 daily readings since Nov 29; the highest was 10%, last seen Dec 14. BeFrugal's page for Cabela's showed 8% cash back the same morning, for up to $120 of a new member's first order, then 3%.
 
 ## Every reading of Cabela's
 
 | Day read | Headline rate |
 |---|---|
+| 2026-12-25 | 3% |
 | 2026-12-24 | 3% |
 | 2026-12-23 | 3% |
 | 2026-12-22 | 3% |
@@ -49,9 +50,9 @@ Read 2026-12-04.
 
 ## Does a first order at Cabela's count toward Rakuten's $50 bonus?
 
-**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed 3% at Cabela's on December 24, 2026: a $100 order earns $3.00 in cash back and more than covers the $50 to spend. Rakuten's terms for Cabela's, read December 4, 2026: firearms, ammunition, gift cards, business orders and boating center items earn nothing. What earns nothing does not count toward the bonus. Its terms do not say what happens to an order paid with a gift card, so use a card of your own for this one. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
+**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed 3% at Cabela's on December 25, 2026: a $100 order earns $3.00 in cash back and more than covers the $50 to spend. Rakuten's terms for Cabela's, read December 4, 2026: firearms, ammunition, gift cards, business orders and boating center items earn nothing. What earns nothing does not count toward the bonus. Its terms do not say what happens to an order paid with a gift card, so use a card of your own for this one. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
 
-**The card you pay with adds to the cash back.** On a $100 order started at Rakuten, its 3% (December 24) is $3. A card that pays 3% back online adds $3; if yours already pays 2%, the gain is only $1.
+**The card you pay with adds to the cash back.** On a $100 order started at Rakuten, its 3% (December 25) is $3. A card that pays 3% back online adds $3; if yours already pays 2%, the gain is only $1.
 
 [Amex's Blue Cash Everyday](/amex-blue-cash-referral-link-december-2026/) pays 3% with no annual fee, on up to $6,000 a year of what Amex counts as U.S. online retail (AwardWallet's list, December 23, 2026). Rakuten's own Amex card adds 4% on Rakuten orders. We earn only if you get the first through our link.
 
@@ -60,13 +61,13 @@ Read 2026-12-04.
 ## Quick answers
 
 **What is the Rakuten cash back rate at Cabela's today?**
-On December 24, 2026, Rakuten's page for Cabela's showed 3% cash back. Rakuten's terms on that page, read December 4, 2026, say firearms, ammunition, gift cards, business orders and boating center items earn nothing. That is the lowest of our 26 daily readings since Nov 29; the highest was 10%, last seen Dec 14. BeFrugal's page for Cabela's showed 8% cash back the same morning, for up to $120 of a new member's first order, then 3%.
+On December 25, 2026, Rakuten's page for Cabela's showed 3% cash back. Rakuten's terms on that page, read December 4, 2026, say firearms, ammunition, gift cards, business orders and boating center items earn nothing. That is the lowest of our 27 daily readings since Nov 29; the highest was 10%, last seen Dec 14. BeFrugal's page for Cabela's showed 8% cash back the same morning, for up to $120 of a new member's first order, then 3%.
 
 **What is the highest Rakuten rate Cabela's has shown?**
-The highest of our 26 daily readings since November 29, 2026 is 10% cash back, last seen December 14, 2026. The lowest is 3% cash back, last seen December 24, 2026.
+The highest of our 27 daily readings since November 29, 2026 is 10% cash back, last seen December 14, 2026. The lowest is 3% cash back, last seen December 25, 2026.
 
 **How often does the Rakuten rate at Cabela's change?**
-In 26 daily readings since November 29, 2026, the headline changed 4 times. It has shown 3% cash back since December 15, 2026.
+In 27 daily readings since November 29, 2026, the headline changed 4 times. It has shown 3% cash back since December 15, 2026.
 
 **What is excluded from Rakuten cash back at Cabela's?**
 As read on December 4, 2026 from the terms on Rakuten's page for Cabela's: Firearms, guns and ammunition earn nothing. Buying or redeeming gift cards, and any part paid with rewards, earns nothing. Business-to-business orders earn nothing. Bass Pro Boating Centers and Tracker Off Road products earn nothing. Cash back is added within about a week.

@@ -4,11 +4,11 @@ Source: https://itsworththefee.com/rakuten-hotels-flights-cash-back/
 Facts checked: 2026-12-23
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-Yes for hotels. Book through Rakuten, a free cash back site, and part of the room price comes back later: on December 24, 2026, Rakuten showed up to 8% at Booking.com, up to 4% at Priceline and up to 3% at Expedia. Flights earn very little, a flat dollar or two, and travel cash back is confirmed only after the trip is over.
+Yes for hotels. Book through Rakuten, a free cash back site, and part of the room price comes back later: on December 25, 2026, Rakuten showed up to 8% at Booking.com, up to 4% at Priceline and up to 3% at Expedia. Flights earn very little, a flat dollar or two, and travel cash back is confirmed only after the trip is over.
 
 This page is information, not financial advice. Rates change daily, so check the store page on Rakuten on the day you book.
 
-## Hotel and flight rates on December 24, 2026
+## Hotel and flight rates on December 25, 2026
 
 | Where you book | Hotels and stays | Flights, cars and the rest |
 |---|---|---|
@@ -21,7 +21,7 @@ This page is information, not financial advice. Rates change daily, so check the
 | [IHG's own site](/rakuten-ihg-cash-back-how-it-works/) | 3% | Room rate only; 5% at Iberostar |
 | [Hilton's own site](/rakuten-hilton-cash-back-how-it-works/) | none | Only buying points earned when read on November 26, 2026 |
 
-The lines for single items come from each site's own list on Rakuten, read December 24, 2026. The rates move: Vrbo showed 3%, and Expedia up to 3%, on 19 of the 30 mornings read from November 24 to December 23, 2026; both reached up to 15% on Cyber Monday, November 30. Hotels.com is one of 14 stores that Upgraded Points reports at 10% for Saturday, December 26, 2026; this site found no page of Rakuten's own about it. See [all of them, with their rates](/rakuten-christmas-cash-back-2026/).
+The lines for single items come from each site's own list on Rakuten, read December 25, 2026. The rates move: Vrbo showed 3%, and Expedia up to 3%, on 19 of the 30 mornings read from November 24 to December 23, 2026; both reached up to 15% on Cyber Monday, November 30. Hotels.com is one of 14 stores that Upgraded Points reports at 10% for Saturday, December 26, 2026; this site found no page of Rakuten's own about it. See [all of them, with their rates](/rakuten-christmas-cash-back-2026/).
 
 A sum for one stay: on December 23, 2026, a rental price of $1,000 at Vrbo came to $30 at Rakuten (3%). At BeFrugal, another cash back site, it came to $26 on a new member's first order (7% on the first $120, 2% on the rest) and to $20 on later ones.
 
@@ -79,7 +79,7 @@ A chain that lists its own site on Rakuten, as IHG and Marriott did on December 
 ## Quick answers
 
 **Does Rakuten pay cash back on flights?**
-Yes, but little, whatever the fare: $1 at Booking.com, $1.25 at Expedia and $2 at Priceline on December 24, 2026.
+Yes, but little, whatever the fare: $1 at Booking.com, $1.25 at Expedia and $2 at Priceline on December 25, 2026.
 
 **When do you get paid if you book now and travel in summer?**
 Months after the trip, not when you book. A stay that ends July 10, 2027 is typically confirmed 6 to 17 weeks later, from August 21 to November 6, and paid on November 15, 2027, or on February 15, 2028 if it is confirmed after September 30. Expedia typically confirms within a week after the trip.

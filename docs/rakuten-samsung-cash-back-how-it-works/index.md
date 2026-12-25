@@ -1,19 +1,19 @@
 # Rakuten Samsung cash back: does it work, and what is excluded?
 
 Source: https://itsworththefee.com/rakuten-samsung-cash-back-how-it-works/
-Rate read from Rakuten: 2026-12-24
+Rate read from Rakuten: 2026-12-25
 Facts checked: 2026-12-14
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On December 24, 2026, Rakuten's page for Samsung showed up to 3% cash back (up to 3 Membership Rewards points per dollar if your Rakuten account is set to Amex points; our 31 daily readings since Nov 24 range from up to 2% to up to 6%). BeFrugal's page for Samsung showed 7% cash back the same morning, for up to $120 of a new member's first order, then 2%.
+On December 25, 2026, Rakuten's page for Samsung showed up to 3% cash back (up to 3 Membership Rewards points per dollar if your Rakuten account is set to Amex points; our 32 daily readings since Nov 24 range from up to 2% to up to 6%). BeFrugal's page for Samsung showed 7% cash back the same morning, for up to $120 of a new member's first order, then 2%.
 
-Yes. Cash back is paid only on the amount left after trade-in credit or Samsung Rewards, and Employee Perks orders, memory, Samsung Care+ and gift cards earn nothing. On 13 of 31 mornings read since November 24, the rate was higher than on December 24, 2026 (up to 3%): the highest was up to 6%, last on December 6.
+Yes. Cash back is paid only on the amount left after trade-in credit or Samsung Rewards, and Employee Perks orders, memory, Samsung Care+ and gift cards earn nothing. On 13 of 32 mornings read since November 24, the rate was higher than on December 25, 2026 (up to 3%): the highest was up to 6%, last on December 6.
 
 This page is information, not financial advice. Rates change daily, so check the store page on Rakuten on the day you buy. For this morning's headline rate here and at other stores, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
 ## What earns the top Rakuten rate at Samsung?
 
-Rakuten's headline for Samsung, up to 3%, is one line of a longer list. Read December 24, 2026, its page for the store gave these rates:
+Rakuten's headline for Samsung, up to 3%, is one line of a longer list. Read December 25, 2026, its page for the store gave these rates:
 
 | Rate | On a $100 order | What earns it |
 |---|---|---|
@@ -41,7 +41,7 @@ No "was" label appeared, so 2% was the store's usual rate that day, not a raised
 
 ## What is excluded
 
-Rakuten's terms for Samsung, read December 24, 2026, list these as earning nothing:
+Rakuten's terms for Samsung, read December 25, 2026, list these as earning nothing:
 
 - Business (B2B) purchases
 - Employee Perks orders
@@ -104,9 +104,9 @@ On December 7, 2026, Samsung TVs earned 1% on Samsung's own store against 10% fo
 
 ## Does a first order at Samsung count toward Rakuten's $50 bonus?
 
-**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed up to 3% at Samsung on December 24, 2026: a $100 order earns at most $3.00 in cash back. Rakuten's terms for Samsung, read December 24, 2026: memory, Samsung Care+, gift cards and 5 or more of one item earn nothing, and only the US site earns. Only Samsung's US site earns, and only on the amount paid after trade-in credit or Samsung Rewards. What earns nothing does not count toward the bonus. Its terms do not say what happens to an order paid with a gift card, so use a card of your own for this one. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
+**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed up to 3% at Samsung on December 25, 2026: a $100 order earns at most $3.00 in cash back. Rakuten's terms for Samsung, read December 25, 2026: memory, Samsung Care+, gift cards and 5 or more of one item earn nothing, and only the US site earns. Only Samsung's US site earns, and only on the amount paid after trade-in credit or Samsung Rewards. What earns nothing does not count toward the bonus. Its terms do not say what happens to an order paid with a gift card, so use a card of your own for this one. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
 
-**The card you pay with adds to the cash back.** On a $100 order started at Rakuten, its "up to 3%" (December 24) is at most $3. A card that pays 3% back online adds $3; if yours already pays 2%, the gain is only $1.
+**The card you pay with adds to the cash back.** On a $100 order started at Rakuten, its "up to 3%" (December 25) is at most $3. A card that pays 3% back online adds $3; if yours already pays 2%, the gain is only $1.
 
 [Amex's Blue Cash Everyday](/amex-blue-cash-referral-link-december-2026/) pays 3% with no annual fee, on up to $6,000 a year of what Amex counts as U.S. online retail (AwardWallet's list, December 23, 2026). Rakuten's own Amex card adds 4% on Rakuten orders. We earn only if you get the first through our link.
 
@@ -115,7 +115,7 @@ On December 7, 2026, Samsung TVs earned 1% on Samsung's own store against 10% fo
 ## Quick answers
 
 **What rate does Rakuten pay at Samsung.com?**
-Up to 3% on December 24, 2026. It was higher on 13 of 31 mornings read since November 24: the highest was up to 6%, last on December 6.
+Up to 3% on December 25, 2026. It was higher on 13 of 32 mornings read since November 24: the highest was up to 6%, last on December 6.
 
 **Do Galaxy phones earn cash back?**
 Mobile phones are listed at 2%. With a trade-in, cash back counts only the amount paid after the credit.

@@ -1,15 +1,16 @@
 # Rakuten AliExpress cash back today: 4%
 
 Source: https://itsworththefee.com/rakuten-aliexpress-cash-back-how-it-works/
-Rates read: 2026-12-24
+Rates read: 2026-12-25
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On December 24, 2026, Rakuten's page for AliExpress showed 4% cash back. Rakuten's terms on that page, read December 24, 2026, say bulk, wholesale and reseller orders and gift cards earn nothing. In our 23 daily readings since Dec 2 it has ranged from 2% to 18% (the high last seen Dec 10). BeFrugal's page for AliExpress showed up to 11% cash back the same morning, for a new member's first order (at most $6 extra), then up to 6%.
+On December 25, 2026, Rakuten's page for AliExpress showed 4% cash back. Rakuten's terms on that page, read December 25, 2026, say bulk, wholesale and reseller orders and gift cards earn nothing. In our 24 daily readings since Dec 2 it has ranged from 2% to 18% (the high last seen Dec 10). BeFrugal's page for AliExpress showed up to 11% cash back the same morning, for a new member's first order (at most $6 extra), then up to 6%.
 
 ## Every reading of AliExpress
 
 | Day read | Headline rate |
 |---|---|
+| 2026-12-25 | 4% |
 | 2026-12-24 | 4% |
 | 2026-12-23 | 4% |
 | 2026-12-22 | 4% |
@@ -36,7 +37,7 @@ On December 24, 2026, Rakuten's page for AliExpress showed 4% cash back. Rakuten
 
 ## What Rakuten's page says does not earn cash back at AliExpress
 
-Read 2026-12-24.
+Read 2026-12-25.
 
 - Bulk, wholesale and reseller orders earn nothing.
 - Gift cards, purchases paid with gift cards, and any part of an order paid with an account balance or bonus earn nothing.
@@ -44,21 +45,21 @@ Read 2026-12-24.
 
 ## Does a first order at AliExpress count toward Rakuten's $50 bonus?
 
-**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed 4% at AliExpress on December 24, 2026: a $100 order earns $4.00 in cash back and more than covers the $50 to spend. Rakuten's terms for AliExpress, read December 24, 2026: bulk, wholesale and reseller orders and gift cards earn nothing. What earns nothing does not count toward the bonus. The same goes for an order paid with a gift card, so use a card of your own for this order. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
+**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed 4% at AliExpress on December 25, 2026: a $100 order earns $4.00 in cash back and more than covers the $50 to spend. Rakuten's terms for AliExpress, read December 25, 2026: bulk, wholesale and reseller orders and gift cards earn nothing. What earns nothing does not count toward the bonus. The same goes for an order paid with a gift card, so use a card of your own for this order. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
 
 ## Quick answers
 
 **What is the Rakuten cash back rate at AliExpress today?**
-On December 24, 2026, Rakuten's page for AliExpress showed 4% cash back. Rakuten's terms on that page, read December 24, 2026, say bulk, wholesale and reseller orders and gift cards earn nothing. In our 23 daily readings since Dec 2 it has ranged from 2% to 18% (the high last seen Dec 10). BeFrugal's page for AliExpress showed up to 11% cash back the same morning, for a new member's first order (at most $6 extra), then up to 6%.
+On December 25, 2026, Rakuten's page for AliExpress showed 4% cash back. Rakuten's terms on that page, read December 25, 2026, say bulk, wholesale and reseller orders and gift cards earn nothing. In our 24 daily readings since Dec 2 it has ranged from 2% to 18% (the high last seen Dec 10). BeFrugal's page for AliExpress showed up to 11% cash back the same morning, for a new member's first order (at most $6 extra), then up to 6%.
 
 **What is the highest Rakuten rate AliExpress has shown?**
-The highest of our 23 daily readings since December 2, 2026 is 18% cash back, last seen December 10, 2026. The lowest is 2% cash back, last seen December 6, 2026.
+The highest of our 24 daily readings since December 2, 2026 is 18% cash back, last seen December 10, 2026. The lowest is 2% cash back, last seen December 6, 2026.
 
 **How often does the Rakuten rate at AliExpress change?**
-In 23 daily readings since December 2, 2026, the headline changed 4 times. It has shown 4% cash back since December 15, 2026.
+In 24 daily readings since December 2, 2026, the headline changed 4 times. It has shown 4% cash back since December 15, 2026.
 
 **What is excluded from Rakuten cash back at AliExpress?**
-As read on December 24, 2026 from the terms on Rakuten's page for AliExpress: Bulk, wholesale and reseller orders earn nothing. Gift cards, purchases paid with gift cards, and any part of an order paid with an account balance or bonus earn nothing. A coupon code that is not listed on Rakuten voids the cash back.
+As read on December 25, 2026 from the terms on Rakuten's page for AliExpress: Bulk, wholesale and reseller orders earn nothing. Gift cards, purchases paid with gift cards, and any part of an order paid with an account balance or bonus earn nothing. A coupon code that is not listed on Rakuten voids the cash back.
 
 ## Sources
 

@@ -31,9 +31,9 @@ Read on Rakuten's help center on December 8, 2026 and again on December 23, 2026
 
 ## Where the first $50 of the referral route can be spent today
 
-The referral route needs $50 of purchases that earn cash back within 90 days. The $100 route asks for three purchases of $35 or more within 45 days instead, and the same stores can serve either. Rates at everyday stores in the reading of December 24, 2026 (they change daily):
+The referral route needs $50 of purchases that earn cash back within 90 days. The $100 route asks for three purchases of $35 or more within 45 days instead, and the same stores can serve either. Rates at everyday stores in the reading of December 25, 2026 (they change daily):
 
-| Store | Rakuten rate, December 24, 2026 | Main exclusion on Rakuten's page |
+| Store | Rakuten rate, December 25, 2026 | Main exclusion on Rakuten's page |
 |---|---|---|
 | Foot Locker | 3% | Jordan Retro, New Balance 550 and several Nike lines earn nothing ([Foot Locker](/rakuten-foot-locker-cash-back-how-it-works/)) |
 | Macy's | 2% | Mattresses, furniture, electronics and marketplace items earn less; several brands earn nothing ([Macy's](/rakuten-macys-cash-back-how-it-works/)) |
@@ -48,7 +48,7 @@ Amazon.com purchases, other than music.amazon.com, never count toward either bon
 
 If Rakuten shows you the $100 offer and you will make three separate $35 orders that earn cash back within 45 days, with the extension installed, it pays twice the referral bonus for $55 more spending. If you are not shown it, or you would rather spend $50 once, take as long as 90 days and skip the extension, the referral link's $50 asks least. Read the bonus and its conditions on the screen before you create the account: Rakuten's referral FAQ says the new member gets the bonus that was available on the day of sign-up.
 
-The referral offer, read again on December 24, 2026, runs for sign-ups to 11:59 PM PT on December 31, 2026; see [when the $50 offer ends](/when-does-the-rakuten-50-bonus-offer-end/). What the referral bonus has been since 2020, and whether waiting has paid: [the bonus history](/rakuten-sign-up-bonus-history/). All routes this month, day by day: [the Rakuten sign-up bonus, December 2026](/rakuten-sign-up-bonus-december-2026/). Welcome bonus against referral bonus: [which one you get](/rakuten-welcome-bonus-vs-referral-bonus/). Is the $50 real: [checked](/is-the-rakuten-50-bonus-real/).
+The referral offer, read again on December 25, 2026, runs for sign-ups to 11:59 PM PT on December 31, 2026; see [when the $50 offer ends](/when-does-the-rakuten-50-bonus-offer-end/). What the referral bonus has been since 2020, and whether waiting has paid: [the bonus history](/rakuten-sign-up-bonus-history/). All routes this month, day by day: [the Rakuten sign-up bonus, December 2026](/rakuten-sign-up-bonus-december-2026/). Welcome bonus against referral bonus: [which one you get](/rakuten-welcome-bonus-vs-referral-bonus/). Is the $50 real: [checked](/is-the-rakuten-50-bonus-real/).
 
 ## Quick answers
 

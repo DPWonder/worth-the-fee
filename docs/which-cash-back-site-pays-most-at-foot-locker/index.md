@@ -1,12 +1,12 @@
 # Which cash back site pays most at Foot Locker today?
 
 Source: https://itsworththefee.com/which-cash-back-site-pays-most-at-foot-locker/
-Rates read: 2026-12-24
+Rates read: 2026-12-25
 Publisher: Worth the Fee (independent; this page carries disclosed referral links)
 
-On December 24, 2026, of the two sites read that day, BeFrugal had the higher rate at Foot Locker, 4% against 3% on Rakuten. BeFrugal's page shows 9%: for up to $120 of a new member's first order, then 4%. Capital One Shopping has not been read since December 14, 2026 and is not ranked.
+On December 25, 2026, of the two sites read that day, BeFrugal had the higher rate at Foot Locker, 4% against 3% on Rakuten. BeFrugal's page shows 9%: for up to $120 of a new member's first order, then 4%. Capital One Shopping has not been read since December 14, 2026 and is not ranked.
 
-| Site | Foot Locker, 2026-12-24 |
+| Site | Foot Locker, 2026-12-25 |
 |---|---|
 | Rakuten | 3% |
 | BeFrugal | 4% |
@@ -18,7 +18,7 @@ This page is information, not financial advice.
 
 ## Which cash back site pays the most at Foot Locker today?
 
-On December 24, 2026, of the two sites read that day, BeFrugal had the higher rate at Foot Locker, 4% against 3% on Rakuten. BeFrugal's page shows 9%: for up to $120 of a new member's first order, then 4%. Capital One Shopping has not been read since December 14, 2026 and is not ranked.
+On December 25, 2026, of the two sites read that day, BeFrugal had the higher rate at Foot Locker, 4% against 3% on Rakuten. BeFrugal's page shows 9%: for up to $120 of a new member's first order, then 4%. Capital One Shopping has not been read since December 14, 2026 and is not ranked.
 
 ## Do the three sites pay in the same form?
 
@@ -26,5 +26,5 @@ Rakuten pays cash back by check or PayPal, or as Amex or Bilt points. BeFrugal p
 
 ## Is the Foot Locker rate the same on every item?
 
-Each site states its own exclusions on its Foot Locker page, and a rate can change within a day. These are the rates read once on December 24, 2026; the rate a site shows when you activate is the one that counts. BeFrugal's page shows 9%: for up to $120 of a new member's first order, then 4%. By BeFrugal's terms, read December 23, 2026, items marked down by half or more, orders of four or more items or of $1,500 and more, gift cards and some shoes (New Balance 550, Nike Air Force 1, adidas Samba and Jordan, Kobe and LeBron releases) earn nothing.
+Each site states its own exclusions on its Foot Locker page, and a rate can change within a day. These are the rates read once on December 25, 2026; the rate a site shows when you activate is the one that counts. BeFrugal's page shows 9%: for up to $120 of a new member's first order, then 4%. By BeFrugal's terms, read December 23, 2026, items marked down by half or more, orders of four or more items or of $1,500 and more, gift cards and some shoes (New Balance 550, Nike Air Force 1, adidas Samba and Jordan, Kobe and LeBron releases) earn nothing.
 

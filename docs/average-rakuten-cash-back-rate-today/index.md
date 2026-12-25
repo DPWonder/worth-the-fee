@@ -1,20 +1,20 @@
-# Should you wait for a higher Rakuten rate? Typical rate 2%, and how long a raised one lasts (December 24, 2026)
+# Should you wait for a higher Rakuten rate? Typical rate 2%, and how long a raised one lasts (December 25, 2026)
 
 Source: https://itsworththefee.com/average-rakuten-cash-back-rate-today/
 Facts checked: 2026-12-21
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-If a store you need shows 10% or more on Rakuten today, buy today: in this site's daily readings, 62% of rates that high were lower a week later and 16% went higher. If it shows under 5% and the order can wait, look again each morning: 30% of rates that low were higher on at least one of the next seven mornings, often for one morning only. The typical (middle) rate on December 24, 2026 was 2%, across 416 stores showing a percentage.
+If a store you need shows 10% or more on Rakuten today, buy today: in this site's daily readings, 62% of rates that high were lower a week later and 16% went higher. If it shows under 5% and the order can wait, look again each morning: 29% of rates that low were higher on at least one of the next seven mornings, often for one morning only. The typical (middle) rate on December 25, 2026 was 2%, across 416 stores showing a percentage.
 
 ## How long does a raised Rakuten rate last?
 
-Usually less than two days. This site reads about 500 Rakuten store pages every morning, signed out. From December 5 to December 24, 2026, 413 stores with cash back were read on all 20 mornings:
+Usually less than two days. This site reads about 500 Rakuten store pages every morning, signed out. From December 5 to December 25, 2026, 413 stores with cash back were read on all 21 mornings:
 
-| What the readings show, December 5 to December 24, 2026 | Count |
+| What the readings show, December 5 to December 25, 2026 | Count |
 |---|---|
-| Raised rates that started and ended (twice the store's own middle rate or more) | 276 |
+| Raised rates that started and ended (twice the store's own middle rate or more) | 275 |
 | Seen on one morning and gone the next | 180 (65%) |
-| Lasted three mornings or fewer | 226 |
+| Lasted three mornings or fewer | 222 |
 | Began on Monday, December 14 | 130 |
 | Began on Monday, December 7 | 54 |
 | Stores whose rate never moved | 177 |
@@ -23,11 +23,11 @@ So most raises came together, on two Mondays, and were gone on Tuesday. Monday, 
 
 These are holiday-season readings, one a day. A rate can rise and fall between two mornings, and January may behave differently: **not confirmed**. One store's own record, day by day, is on [Rakuten rate history](/rakuten-rate-history/).
 
-This page is information, not financial advice. When checked on December 24, 2026, Rakuten's referral offer was a $50 bonus after you join and spend $50 on qualifying purchases within 90 days. The terms on Rakuten's refer-a-friend page, read December 24, 2026, give 11:59 PM Pacific on December 31, 2026 as the last moment to join. For every store's rate this morning, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
+This page is information, not financial advice. When checked on December 25, 2026, Rakuten's referral offer was a $50 bonus after you join and spend $50 on qualifying purchases within 90 days. The terms on Rakuten's refer-a-friend page, read December 25, 2026, give 11:59 PM Pacific on December 31, 2026 as the last moment to join. For every store's rate this morning, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
 ## What a typical rate is
 
-| Reading | December 24, 2026 | December 3, 2026 |
+| Reading | December 25, 2026 | December 3, 2026 |
 |---|---|---|
 | Stores read | 502 | 503 |
 | Showing a percentage | 416 | 418 |
@@ -130,7 +130,7 @@ The rate on an ordinary store is small. For someone joining, the referral bonus 
 
 ## Who should skip it
 
-- You only shop at stores that show no cash back (74 of the 502 read on December 24, 2026). On that day Home Depot, Walmart, Costco and Nordstrom showed no cash back. Rates do change, so a store at none today may pay later.
+- You only shop at stores that show no cash back (74 of the 502 read on December 25, 2026). On that day Home Depot, Walmart, Costco and Nordstrom showed no cash back. Rates do change, so a store at none today may pay later.
 - You mostly buy gift cards, which many stores' Rakuten terms exclude.
 - You prefer the store's own coupon codes: many stores' Rakuten terms say a code not listed on Rakuten voids or may void the cash back.
 - You do not want an extra step before each online purchase. Cash back needs the trip to start from Rakuten's site, app or extension.
@@ -138,13 +138,13 @@ The rate on an ordinary store is small. For someone joining, the referral bonus 
 ## Quick answers
 
 **Should I wait for a higher Rakuten rate?**
-Not when the store shows 10% or more: 62% of such readings were lower a week later. Under 5%, 30% were higher on at least one of the next seven mornings (December 5 to December 24, 2026).
+Not when the store shows 10% or more: 62% of such readings were lower a week later. Under 5%, 29% were higher on at least one of the next seven mornings (December 5 to December 25, 2026).
 
 **How long does a raised Rakuten rate last?**
-Of 276 raised rates that ended between December 5 and December 24, 2026, 180 were seen on one morning only and 226 lasted three mornings or fewer.
+Of 275 raised rates that ended between December 5 and December 25, 2026, 180 were seen on one morning only and 222 lasted three mornings or fewer.
 
 **What is the average Rakuten cash back rate?**
-On December 24, 2026, the median across 416 stores showing a percentage was 2% and the average was 3.10%. 12 of 502 stores showed 10% or more.
+On December 25, 2026, the median across 416 stores showing a percentage was 2% and the average was 3.10%. 12 of 502 stores showed 10% or more.
 
 ## Sources
 

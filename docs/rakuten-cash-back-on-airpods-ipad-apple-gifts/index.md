@@ -6,7 +6,7 @@ Publisher: Worth the Fee (independent; some pages end with a disclosed referral 
 
 Not for a new one. On the morning of December 4, 2026, Rakuten paid 2% at Apple, but Apple's terms limit it to accessories, Apple Refurbished products, AppleCare+ and Beats, so new AirPods, an iPad, an Apple Watch, an iPhone or a Mac earn nothing. Best Buy (up to 6%) and Target (1%) both exclude Apple products, and Walmart showed no cash back. Through Rakuten, a new Apple gift earns $0 at all four.
 
-Headline rates in the reading of December 24, 2026: Apple 2%, Best Buy up to 10% (up to 6% on December 4), Target 1%, Walmart none. The rest of this page is as checked on December 4, 2026.
+Headline rates in the reading of December 25, 2026: Apple 2%, Best Buy up to 10% (up to 6% on December 4), Target 1%, Walmart none. The rest of this page is as checked on December 4, 2026.
 
 This page is information, not financial advice. Rates and terms change, so the store's Rakuten page on the day you buy is the one that counts. Today's readings for every tracked store are on [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
@@ -43,9 +43,9 @@ Cash back is paid on the price after discounts, before tax and shipping. What yo
 
 More on each store: [Rakuten at Apple](/rakuten-apple-cash-back-how-it-works/), [at Best Buy](/rakuten-best-buy-cash-back-how-it-works/), [at Target](/rakuten-target-cash-back-how-it-works/), [at Walmart](/rakuten-walmart-cash-back-how-it-works/). Other gifts: [PS5, Switch and Xbox](/rakuten-cash-back-on-ps5-switch-xbox-consoles/), [Dyson Airwrap](/rakuten-dyson-airwrap-cash-back-which-store/), [Ray-Ban and Oakley Meta glasses](/rakuten-ray-ban-oakley-meta-glasses-cash-back/).
 
-For a bigger gift: [what a TV earns on Rakuten, store by store](/rakuten-cash-back-on-tvs-best-buy-lg-samsung/) (LG.com 10% and Sam's Club 1%, read December 24, 2026; Best Buy by brand).
+For a bigger gift: [what a TV earns on Rakuten, store by store](/rakuten-cash-back-on-tvs-best-buy-lg-samsung/) (LG.com 10% and Sam's Club 1%, read December 25, 2026; Best Buy by brand).
 
-A vacuum, read December 24, 2026: [Dyson 1%, iRobot 2%, Shark 2% on Rakuten](/rakuten-vacuum-cash-back-dyson-irobot-shark/).
+A vacuum, read December 25, 2026: [Dyson 1%, iRobot 2%, Shark 2% on Rakuten](/rakuten-vacuum-cash-back-dyson-irobot-shark/).
 
 More gifts: [a Stanley cup, or YETI](/rakuten-stanley-cup-cash-back-vs-yeti/), [a KitchenAid mixer and kitchen gifts](/rakuten-kitchenaid-mixer-cash-back-kitchen-gifts/), [an Apple Watch, Garmin or Galaxy Watch](/rakuten-smartwatch-cash-back-apple-watch-garmin-samsung/).
 

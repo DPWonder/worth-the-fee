@@ -6,7 +6,7 @@ Publisher: Worth the Fee (independent; some pages end with a disclosed referral 
 
 On the morning of December 10, 2026, Rakuten paid 10% at Kay Jewelers and 10% at Jared, up from 2% at both the morning before. Zales stayed at 2% and Pandora at 2%. The last time Kay, Jared and Zales were at 10% (December 7), the rate lasted one day and was back to 2% on December 8, so a raised jewelry rate here has not lasted.
 
-Headline rates in the reading of December 24, 2026: Kay Jewelers 2% (10% on December 10), Jared 2% (10% on December 10), Zales 2%, Pandora 2%. The rest of this page is as checked on December 10, 2026.
+Headline rates in the reading of December 25, 2026: Kay Jewelers 2% (10% on December 10), Jared 2% (10% on December 10), Zales 2%, Pandora 2%. The rest of this page is as checked on December 10, 2026.
 
 This page is information, not financial advice. Rates change daily, so the rate on the store's Rakuten page when you start the trip is the one that counts. Today's readings for every tracked store are on [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
@@ -28,10 +28,10 @@ This site reads the headline rate in each store's Rakuten page title once a morn
 | Wed, December 9 | 2% | 2% | 2% | 2% |
 | **Thu, December 10** | **10%** | **10%** | 2% | 2% |
 
-Other jewelry stores on December 10: Brilliant Earth up to 5%, Ross-Simons 3%, Kendra Scott 3%, BaubleBar 2.5%, Helzberg Diamonds 2%, Mejuri 2%, Swarovski 2%. Blue Nile showed no Rakuten cash back. Brilliant Earth's top rate is for small orders: by its list of December 24, 2026 an order under $500 earns 5%, one of $1,500 earns 2%. When a rate rises again, it shows on [Rakuten rate changes today](/rakuten-cash-back-rate-changes-today/).
+Other jewelry stores on December 10: Brilliant Earth up to 5%, Ross-Simons 3%, Kendra Scott 3%, BaubleBar 2.5%, Helzberg Diamonds 2%, Mejuri 2%, Swarovski 2%. Blue Nile showed no Rakuten cash back. Brilliant Earth's top rate is for small orders: by its list of December 25, 2026 an order under $500 earns 5%, one of $1,500 earns 2%. When a rate rises again, it shows on [Rakuten rate changes today](/rakuten-cash-back-rate-changes-today/).
 
 
-BeFrugal, another cash back site, on December 24, 2026: Kay Jewelers 6% for up to $120 of a new member's first order, then 1%; Jared 5.5% for up to $120 of a new member's first order, then 0.5%; Zales 7% for up to $120 of a new member's first order, then 2%. Rakuten on December 24, 2026, for every order: 2%, 2% and 2%.
+BeFrugal, another cash back site, on December 25, 2026: Kay Jewelers 6% for up to $120 of a new member's first order, then 1%; Jared 5.5% for up to $120 of a new member's first order, then 0.5%; Zales 7% for up to $120 of a new member's first order, then 2%. Rakuten on December 25, 2026, for every order: 2%, 2% and 2%.
 
 
 
@@ -47,7 +47,7 @@ Cash back is paid on the price after discounts, before tax and shipping. The pri
 
 ## The terms
 
-Kay's Rakuten terms, read December 24, 2026: Gold Exchange, credit applications and gift cards earn nothing, and a coupon code not listed on Rakuten may void the cash back. The other three, read December 24, 2026:
+Kay's Rakuten terms, read December 25, 2026: Gold Exchange, credit applications and gift cards earn nothing, and a coupon code not listed on Rakuten may void the cash back. The other three, read December 24, 2026:
 
 - **Jared:** protection plans, Gold Exchange, gift cards and everything by Pandora, Alex and Ani, and John Hardy earn nothing.
 - **Zales:** gift cards (bought or used to pay), warranties and protection plans earn nothing, and a coupon code not listed on Rakuten voids the cash back.

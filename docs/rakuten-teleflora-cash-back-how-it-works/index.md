@@ -1,15 +1,16 @@
 # Rakuten Teleflora cash back today: 22%
 
 Source: https://itsworththefee.com/rakuten-teleflora-cash-back-how-it-works/
-Rates read: 2026-12-24
+Rates read: 2026-12-25
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On December 24, 2026, Rakuten's page for Teleflora showed 22% cash back. Rakuten's terms on that page, read December 24, 2026, say funeral and sympathy flowers and Luxury Bouquets & Gifts earn nothing, and coupon codes are not allowed with cash back. That is the lowest of our 23 daily readings since Dec 2; the highest was 25%, last seen Dec 23. BeFrugal's page for Teleflora showed up to 14% cash back the same morning, for new Teleflora customers on a new member's first BeFrugal order (at most $6 extra), 9% on a later one, 5% for repeat customers (7.77% on a new member's first order).
+On December 25, 2026, Rakuten's page for Teleflora showed 22% cash back. Rakuten's terms on that page, read December 25, 2026, say funeral and sympathy flowers and Luxury Bouquets & Gifts earn nothing, and coupon codes are not allowed with cash back. That is the lowest of our 24 daily readings since Dec 2; the highest was 25%, last seen Dec 23. BeFrugal's page for Teleflora showed up to 14% cash back the same morning, for new Teleflora customers on a new member's first BeFrugal order (at most $6 extra), 9% on a later one, 5% for repeat customers (7.77% on a new member's first order).
 
 ## Every reading of Teleflora
 
 | Day read | Headline rate |
 |---|---|
+| 2026-12-25 | 22% |
 | 2026-12-24 | 22% |
 | 2026-12-23 | 25% |
 | 2026-12-22 | 25% |
@@ -36,7 +37,7 @@ On December 24, 2026, Rakuten's page for Teleflora showed 22% cash back. Rakuten
 
 ## What Rakuten's page says does not earn cash back at Teleflora
 
-Read 2026-12-24.
+Read 2026-12-25.
 
 - Funeral and sympathy flowers and Luxury Bouquets & Gifts earn nothing.
 - Coupon codes, promotional codes and membership discounts are not allowed with cash back.
@@ -45,9 +46,9 @@ Read 2026-12-24.
 
 ## Does a first order at Teleflora count toward Rakuten's $50 bonus?
 
-**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed 22% at Teleflora on December 24, 2026: a $100 order earns $22.00 in cash back and more than covers the $50 to spend. Rakuten's terms for Teleflora, read December 24, 2026: funeral and sympathy flowers and Luxury Bouquets & Gifts earn nothing, and coupon codes are not allowed with cash back. What earns nothing does not count toward the bonus. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
+**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed 22% at Teleflora on December 25, 2026: a $100 order earns $22.00 in cash back and more than covers the $50 to spend. Rakuten's terms for Teleflora, read December 25, 2026: funeral and sympathy flowers and Luxury Bouquets & Gifts earn nothing, and coupon codes are not allowed with cash back. What earns nothing does not count toward the bonus. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
 
-**The card you pay with adds to the cash back.** On a $100 order started at Rakuten, its 22% (December 24) is $22. A card that pays 3% back online adds $3; if yours already pays 2%, the gain is only $1.
+**The card you pay with adds to the cash back.** On a $100 order started at Rakuten, its 22% (December 25) is $22. A card that pays 3% back online adds $3; if yours already pays 2%, the gain is only $1.
 
 [Amex's Blue Cash Everyday](/amex-blue-cash-referral-link-december-2026/) pays 3% with no annual fee, on up to $6,000 a year of what Amex counts as U.S. online retail (AwardWallet's list, December 23, 2026). Rakuten's own Amex card adds 4% on Rakuten orders. We earn only if you get the first through our link.
 
@@ -56,16 +57,16 @@ Read 2026-12-24.
 ## Quick answers
 
 **What is the Rakuten cash back rate at Teleflora today?**
-On December 24, 2026, Rakuten's page for Teleflora showed 22% cash back. Rakuten's terms on that page, read December 24, 2026, say funeral and sympathy flowers and Luxury Bouquets & Gifts earn nothing, and coupon codes are not allowed with cash back. That is the lowest of our 23 daily readings since Dec 2; the highest was 25%, last seen Dec 23. BeFrugal's page for Teleflora showed up to 14% cash back the same morning, for new Teleflora customers on a new member's first BeFrugal order (at most $6 extra), 9% on a later one, 5% for repeat customers (7.77% on a new member's first order).
+On December 25, 2026, Rakuten's page for Teleflora showed 22% cash back. Rakuten's terms on that page, read December 25, 2026, say funeral and sympathy flowers and Luxury Bouquets & Gifts earn nothing, and coupon codes are not allowed with cash back. That is the lowest of our 24 daily readings since Dec 2; the highest was 25%, last seen Dec 23. BeFrugal's page for Teleflora showed up to 14% cash back the same morning, for new Teleflora customers on a new member's first BeFrugal order (at most $6 extra), 9% on a later one, 5% for repeat customers (7.77% on a new member's first order).
 
 **What is the highest Rakuten rate Teleflora has shown?**
-The highest of our 23 daily readings since December 2, 2026 is 25% cash back, last seen December 23, 2026. The lowest is 22% cash back, last seen December 24, 2026.
+The highest of our 24 daily readings since December 2, 2026 is 25% cash back, last seen December 23, 2026. The lowest is 22% cash back, last seen December 25, 2026.
 
 **How often does the Rakuten rate at Teleflora change?**
-In 23 daily readings since December 2, 2026, the headline changed 2 times. It has shown 22% cash back since December 24, 2026.
+In 24 daily readings since December 2, 2026, the headline changed 2 times. It has shown 22% cash back since December 24, 2026.
 
 **What is excluded from Rakuten cash back at Teleflora?**
-As read on December 24, 2026 from the terms on Rakuten's page for Teleflora: Funeral and sympathy flowers and Luxury Bouquets & Gifts earn nothing. Coupon codes, promotional codes and membership discounts are not allowed with cash back. Payment codes from deal sites void the cash back. Cancelled or returned orders earn nothing.
+As read on December 25, 2026 from the terms on Rakuten's page for Teleflora: Funeral and sympathy flowers and Luxury Bouquets & Gifts earn nothing. Coupon codes, promotional codes and membership discounts are not allowed with cash back. Payment codes from deal sites void the cash back. Cancelled or returned orders earn nothing.
 
 ## Sources
 

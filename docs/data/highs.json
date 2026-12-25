@@ -7,14 +7,14 @@
  "license_url": "https://creativecommons.org/licenses/by/4.0/",
  "credit_as": "Source: Worth the Fee (itsworththefee.com)",
  "how_read": "Once a day, at about 5 AM Pacific, a script reads each public page and records what it shows.",
- "date_read": "2026-12-24",
- "what": "Stores whose Rakuten headline rate on 2026-12-24 equals the highest recorded for them, among stores read on at least 5 days whose rate has varied. \"None\" (no cash back) counts as 0%; stores that have shown a dollar amount are left out.",
+ "date_read": "2026-12-25",
+ "what": "Stores whose Rakuten headline rate on 2026-12-25 equals the highest recorded for them, among stores read on at least 5 days whose rate has varied. \"None\" (no cash back) counts as 0%; stores that have shown a dollar amount are left out.",
  "stores": 12,
  "highs": [
   {
    "store": "Meta",
    "rate": "20%",
-   "days_read": 22,
+   "days_read": 23,
    "first_seen": "2026-12-09",
    "at_this_rate_since": "2026-12-22",
    "page": null
@@ -22,7 +22,7 @@
   {
    "store": "Best Buy",
    "rate": "Up to 10%",
-   "days_read": 31,
+   "days_read": 32,
    "first_seen": "2026-12-23",
    "at_this_rate_since": "2026-12-23",
    "page": "https://itsworththefee.com/rakuten-best-buy-cash-back-how-it-works/"
@@ -30,7 +30,7 @@
   {
    "store": "The Bouqs",
    "rate": "8.5%",
-   "days_read": 23,
+   "days_read": 24,
    "first_seen": "2026-12-18",
    "at_this_rate_since": "2026-12-18",
    "page": null
@@ -38,7 +38,7 @@
   {
    "store": "Booking.com",
    "rate": "Up to 8%",
-   "days_read": 31,
+   "days_read": 32,
    "first_seen": "2026-11-27",
    "at_this_rate_since": "2026-12-21",
    "page": "https://itsworththefee.com/rakuten-expedia-booking-com-cash-back/"
@@ -46,7 +46,7 @@
   {
    "store": "Sperry",
    "rate": "6%",
-   "days_read": 23,
+   "days_read": 24,
    "first_seen": "2026-12-18",
    "at_this_rate_since": "2026-12-18",
    "page": null
@@ -54,7 +54,7 @@
   {
    "store": "Arc'teryx",
    "rate": "5%",
-   "days_read": 23,
+   "days_read": 24,
    "first_seen": "2026-12-10",
    "at_this_rate_since": "2026-12-10",
    "page": null
@@ -62,7 +62,7 @@
   {
    "store": "Avis",
    "rate": "5%",
-   "days_read": 31,
+   "days_read": 32,
    "first_seen": "2026-12-04",
    "at_this_rate_since": "2026-12-04",
    "page": "https://itsworththefee.com/rakuten-avis-cash-back-how-it-works/"
@@ -70,7 +70,7 @@
   {
    "store": "Budget",
    "rate": "5%",
-   "days_read": 26,
+   "days_read": 27,
    "first_seen": "2026-12-04",
    "at_this_rate_since": "2026-12-04",
    "page": "https://itsworththefee.com/rakuten-budget-cash-back-how-it-works/"
@@ -78,7 +78,7 @@
   {
    "store": "Callaway Golf",
    "rate": "5%",
-   "days_read": 23,
+   "days_read": 24,
    "first_seen": "2026-12-23",
    "at_this_rate_since": "2026-12-23",
    "page": null
@@ -86,7 +86,7 @@
   {
    "store": "Dansko",
    "rate": "5%",
-   "days_read": 22,
+   "days_read": 23,
    "first_seen": "2026-12-22",
    "at_this_rate_since": "2026-12-22",
    "page": null
@@ -94,7 +94,7 @@
   {
    "store": "Vera Bradley",
    "rate": "3%",
-   "days_read": 22,
+   "days_read": 23,
    "first_seen": "2026-12-23",
    "at_this_rate_since": "2026-12-23",
    "page": null
@@ -102,7 +102,7 @@
   {
    "store": "Windsor",
    "rate": "3%",
-   "days_read": 22,
+   "days_read": 23,
    "first_seen": "2026-12-18",
    "at_this_rate_since": "2026-12-18",
    "page": null

@@ -7,43 +7,19 @@
  "license_url": "https://creativecommons.org/licenses/by/4.0/",
  "credit_as": "Source: Worth the Fee (itsworththefee.com)",
  "how_read": "Once a day, at about 5 AM Pacific, a script reads each public page and records what it shows.",
- "date_read": "2026-12-24",
- "what": "Stores whose Rakuten headline rate on 2026-12-24 differs from that store's reading before it.",
- "stores": 4,
+ "date_read": "2026-12-25",
+ "what": "Stores whose Rakuten headline rate on 2026-12-25 differs from that store's reading before it.",
+ "stores": 1,
  "up": 0,
- "down": 4,
+ "down": 1,
  "movers": [
   {
-   "store": "Groupon",
-   "from": "17%",
-   "to": "2%",
+   "store": "Kiehl's",
+   "from": "5%",
+   "to": "4%",
    "direction": "down",
-   "previous_reading": "2026-12-23",
-   "page": "https://itsworththefee.com/rakuten-groupon-cash-back-how-it-works/"
-  },
-  {
-   "store": "Macy's",
-   "from": "7%",
-   "to": "2%",
-   "direction": "down",
-   "previous_reading": "2026-12-23",
-   "page": "https://itsworththefee.com/rakuten-macys-cash-back-how-it-works/"
-  },
-  {
-   "store": "Teleflora",
-   "from": "25%",
-   "to": "22%",
-   "direction": "down",
-   "previous_reading": "2026-12-23",
-   "page": "https://itsworththefee.com/rakuten-teleflora-cash-back-how-it-works/"
-  },
-  {
-   "store": "Ulta",
-   "from": "Up to 10%",
-   "to": "2%",
-   "direction": "down",
-   "previous_reading": "2026-12-23",
-   "page": "https://itsworththefee.com/rakuten-ulta-cash-back-how-it-works/"
+   "previous_reading": "2026-12-24",
+   "page": null
   }
  ]
 }

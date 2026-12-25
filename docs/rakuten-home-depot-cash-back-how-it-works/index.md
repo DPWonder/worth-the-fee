@@ -1,11 +1,11 @@
 # Does Rakuten work at Home Depot? No cash back, and what pays instead
 
 Source: https://itsworththefee.com/rakuten-home-depot-cash-back-how-it-works/
-Rate read from Rakuten: 2026-12-24
+Rate read from Rakuten: 2026-12-25
 Facts checked: 2026-12-14
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On December 24, 2026, Rakuten's page for Home Depot showed no cash back (the same on all 31 days we read it since Nov 24). BeFrugal's page for Home Depot showed up to 10.1% cash back the same morning, for that day only (at most $6 extra); its standard rate is up to 8%.
+On December 25, 2026, Rakuten's page for Home Depot showed no cash back (the same on all 32 days we read it since Nov 24). BeFrugal's page for Home Depot showed up to 10.1% cash back the same morning, for that day only (at most $6 extra); its standard rate is up to 8%.
 
 No. The Home Depot has a page on Rakuten, but on December 14, 2026 that page showed "No Cash Back", as it did on every day this site read it from November 21 to December 14, 2026, Black Friday and Cyber Monday included. An order started there earned nothing, in any category; on the same day BeFrugal's Home Depot page showed up to 12% and Capital One Shopping's showed 0.5%.
 
@@ -98,12 +98,12 @@ Skip the Rakuten step for this store while the page shows no cash back. It adds 
 
 ## Does a first order at Home Depot count toward Rakuten's $50 bonus?
 
-**No, not while Rakuten shows no cash back there.** Only orders that earn cash back count toward the $50 a new member has to spend within 90 days of joining, and Rakuten showed none at Home Depot on December 24, 2026. Other stores that paid on December 24, 2026: [Ace Hardware](/rakuten-ace-hardware-cash-back-how-it-works/) (up to 6%), [Lowe's](/rakuten-lowes-cash-back-how-it-works/) (1%) and [Tractor Supply](/rakuten-tractor-supply-cash-back-how-it-works/) (1%). One order there is enough if what you pay for items that earn cash back comes to $50 or more. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
+**No, not while Rakuten shows no cash back there.** Only orders that earn cash back count toward the $50 a new member has to spend within 90 days of joining, and Rakuten showed none at Home Depot on December 25, 2026. Other stores that paid on December 25, 2026: [Ace Hardware](/rakuten-ace-hardware-cash-back-how-it-works/) (up to 6%), [Lowe's](/rakuten-lowes-cash-back-how-it-works/) (1%) and [Tractor Supply](/rakuten-tractor-supply-cash-back-how-it-works/) (1%). One order there is enough if what you pay for items that earn cash back comes to $50 or more. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
 
 ## Quick answers
 
 **Does Rakuten work at Home Depot?**
-No. No cash back on any of 31 mornings read from November 24 to December 24, 2026.
+No. No cash back on any of 32 mornings read from November 24 to December 25, 2026.
 
 **Did Home Depot pay Rakuten cash back on Cyber Monday 2026?**
 No. This site's reading on the morning of November 30, 2026 was no cash back, the same as Black Friday.

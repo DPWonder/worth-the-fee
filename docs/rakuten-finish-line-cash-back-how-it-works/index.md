@@ -1,13 +1,13 @@
 # Rakuten Finish Line cash back today: the rate and what is excluded
 
 Source: https://itsworththefee.com/rakuten-finish-line-cash-back-how-it-works/
-Rate read from Rakuten: 2026-12-24
+Rate read from Rakuten: 2026-12-25
 Facts checked: 2026-12-22
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On December 24, 2026, Rakuten's page for Finish Line showed 8% cash back (8 Membership Rewards points per dollar if your Rakuten account is set to Amex points; our 26 daily readings since Nov 29 range from 2% to 15%). BeFrugal's page for Finish Line showed 10% cash back the same morning, for up to $120 of a new member's first order, then 5%.
+On December 25, 2026, Rakuten's page for Finish Line showed 8% cash back (8 Membership Rewards points per dollar if your Rakuten account is set to Amex points; our 27 daily readings since Nov 29 range from 2% to 15%). BeFrugal's page for Finish Line showed 10% cash back the same morning, for up to $120 of a new member's first order, then 5%.
 
-Yes. Jordan shoes, Dunks, white-on-white Nike Air Force 1s, select launches, orders placed in the Finish Line app and gift cards earn nothing. On 5 of 26 mornings read since November 29, the rate was higher than on December 24, 2026 (8%): at most 15% (November 30), most recently 10% (December 14).
+Yes. Jordan shoes, Dunks, white-on-white Nike Air Force 1s, select launches, orders placed in the Finish Line app and gift cards earn nothing. On 5 of 27 mornings read since November 29, the rate was higher than on December 25, 2026 (8%): at most 15% (November 30), most recently 10% (December 14).
 
 This page is information, not financial advice. Rates change daily, so check Finish Line's page on Rakuten on the day you buy. For this morning's rate at every store this site reads, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
@@ -120,9 +120,9 @@ Joining costs nothing; the one fee in the terms is covered in [is Rakuten free](
 
 ## Does a first order at Finish Line count toward Rakuten's $50 bonus?
 
-**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed 8% at Finish Line on December 24, 2026: a $100 order earns $8.00 in cash back and more than covers the $50 to spend. Rakuten's terms for Finish Line, read December 24, 2026: Jordans, Dunks, white Air Force 1s, select launches and app orders earn nothing. What earns nothing does not count toward the bonus. The same goes for what you pay with a gift card, so use a card of your own for this order. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
+**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed 8% at Finish Line on December 25, 2026: a $100 order earns $8.00 in cash back and more than covers the $50 to spend. Rakuten's terms for Finish Line, read December 25, 2026: Jordans, Dunks, white Air Force 1s, select launches and app orders earn nothing. What earns nothing does not count toward the bonus. The same goes for what you pay with a gift card, so use a card of your own for this order. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
 
-**The card you pay with adds to the cash back.** On a $100 order started at Rakuten, its 8% (December 24) is $8. A card that pays 3% back online adds $3; if yours already pays 2%, the gain is only $1.
+**The card you pay with adds to the cash back.** On a $100 order started at Rakuten, its 8% (December 25) is $8. A card that pays 3% back online adds $3; if yours already pays 2%, the gain is only $1.
 
 [Amex's Blue Cash Everyday](/amex-blue-cash-referral-link-december-2026/) pays 3% with no annual fee, on up to $6,000 a year of what Amex counts as U.S. online retail (AwardWallet's list, December 23, 2026). Rakuten's own Amex card adds 4% on Rakuten orders. We earn only if you get the first through our link.
 
@@ -131,7 +131,7 @@ Joining costs nothing; the one fee in the terms is covered in [is Rakuten free](
 ## Quick answers
 
 **What rate does Rakuten pay at Finish Line?**
-8% on December 24, 2026. It was higher on 5 of 26 mornings read since November 29: at most 15% (November 30), most recently 10% (December 14).
+8% on December 25, 2026. It was higher on 5 of 27 mornings read since November 29: at most 15% (November 30), most recently 10% (December 14).
 
 **Do Jordans earn Rakuten cash back at Finish Line?**
 No. Jordan shoes, Dunks, white/white Air Force 1s and select launches are excluded.

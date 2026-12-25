@@ -1,16 +1,16 @@
 # Rakuten cash back calculator for 500 stores
 
 Source: https://itsworththefee.com/cash-back-calculator/
-Rates read: 2026-12-24
+Rates read: 2026-12-25
 Publisher: Worth the Fee (independent; the page has disclosed referral links)
 
-Type a store and an amount: the cash back at Rakuten's rate of December 24, 2026, the sum for a new member who joins by December 31, and what earns nothing.
+Type a store and an amount: the cash back at Rakuten's rate of December 25, 2026, the sum for a new member who joins by December 31, and what earns nothing.
 
 Your own order can stand in the address of this page: [itsworththefee.com/cash-back-calculator/?store=Old+Navy&amount=120](https://itsworththefee.com/cash-back-calculator/?store=Old+Navy&amount=120) opens with $120 at Old Navy, and the store and the amount in it can be changed.
 
 ## How the sum is made
 
-The rate is the one on Rakuten's public page for the store. We open these pages once a day, signed out, and the box names the day; the newest reading is of December 24, 2026. Your amount times that rate is the cash back, rounded to the cent. Put in what you pay for the items of an online order: taxes and shipping earn nothing.
+The rate is the one on Rakuten's public page for the store. We open these pages once a day, signed out, and the box names the day; the newest reading is of December 25, 2026. Your amount times that rate is the cash back, rounded to the cent. Put in what you pay for the items of an online order: taxes and shipping earn nothing.
 
 "Up to" is the highest rate on the store's list, and most items earn less. Where we have read that list, the box gives the lowest and the highest sum.
 
@@ -42,7 +42,7 @@ This page is information, not financial advice.
 
 The sum is for a member. "Up to" means that most items earn less.
 
-| Store | Rakuten's rate, December 24 | What $100 brings |
+| Store | Rakuten's rate, December 25 | What $100 brings |
 |---|---|---|
 | 1-800 Contacts | 4% | $4.00 |
 | 1-800-Flowers | 2% | $2.00 |
@@ -279,7 +279,7 @@ The sum is for a member. "Up to" means that most items earn less.
 | Kenneth Cole | 4% | $4.00 |
 | Keurig | 2% | $2.00 |
 | Kids Foot Locker | 3% | $3.00 |
-| Kiehl's | 5% | $5.00 |
+| Kiehl's | 4% | $4.00 |
 | Kipling | no cash back | nothing |
 | Kirkland's | no cash back | nothing |
 | KitchenAid | 3% | $3.00 |

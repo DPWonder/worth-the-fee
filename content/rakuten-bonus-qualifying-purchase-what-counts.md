@@ -21,7 +21,7 @@ A qualifying purchase is a purchase that earns cash back through Rakuten.com, th
 
 Rakuten's help page says taxes and shipping fees never earn cash back; whether they count toward the $50 total is not confirmed.
 
-This page is information, not financial advice. The button on this page is this site's own refer-a-friend link; if you join through it and qualify, the person who runs this site also gets a $50 bonus from Rakuten. The rules below apply to new members only, because the bonus is not open to anyone who already has an account. What Rakuten's three sign-up offers showed on December 24, 2026 ($50 through a member's referral link after $50 of purchases in 90 days; $50 from its own page at rakuten.com/50 after installing its extension and 3 purchases of $25 or more in 30 days; $10 from its store pages with no referral) is on [Rakuten sign-up bonus, December 2026](/rakuten-sign-up-bonus-december-2026/).
+This page is information, not financial advice. The button on this page is this site's own refer-a-friend link; if you join through it and qualify, the person who runs this site also gets a $50 bonus from Rakuten. The rules below apply to new members only, because the bonus is not open to anyone who already has an account. What Rakuten's three sign-up offers showed on December 25, 2026 ($50 through a member's referral link after $50 of purchases in 90 days; $50 from its own page at rakuten.com/50 after installing its extension and 3 purchases of $25 or more in 30 days; $10 from its store pages with no referral) is on [Rakuten sign-up bonus, December 2026](/rakuten-sign-up-bonus-december-2026/).
 
 ## The test in one table
 
@@ -129,7 +129,7 @@ No. Rakuten's referral FAQ says a purchase or a few, and the offer terms speak o
 **Do gift cards count toward the Rakuten bonus?**
 Only where the gift card itself earns cash back. Rakuten's referral terms, read December 23, 2026, do not mention gift cards; a purchase must earn cash back to qualify. Most stores exclude gift cards. Giftcards.com showed 3% and CardCash 1% that day, each with a list of cards that earn nothing.
 
-Wondering whether the $50 itself is still open? Rakuten's referral page was read again on December 24, 2026: [Is the Rakuten $50 bonus real?](/is-the-rakuten-50-bonus-real/)
+Wondering whether the $50 itself is still open? Rakuten's referral page was read again on December 25, 2026: [Is the Rakuten $50 bonus real?](/is-the-rakuten-50-bonus-real/)
 
 ## Sources
 

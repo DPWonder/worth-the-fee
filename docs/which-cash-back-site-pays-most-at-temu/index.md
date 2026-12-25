@@ -1,12 +1,12 @@
 # Which cash back site pays most at Temu today?
 
 Source: https://itsworththefee.com/which-cash-back-site-pays-most-at-temu/
-Rates read: 2026-12-24
+Rates read: 2026-12-25
 Publisher: Worth the Fee (independent; this page carries disclosed referral links)
 
-On December 24, 2026, of the two sites read that day, BeFrugal had the higher rate at Temu, 6% against 2% on Rakuten. BeFrugal's page shows up to 45%: for new Temu customers, 6% for repeat customers. Capital One Shopping has not been read since December 14, 2026 and is not ranked.
+On December 25, 2026, of the two sites read that day, BeFrugal had the higher rate at Temu, 6% against 2% on Rakuten. BeFrugal's page shows up to 45%: for new Temu customers, 6% for repeat customers. Capital One Shopping has not been read since December 14, 2026 and is not ranked.
 
-| Site | Temu, 2026-12-24 |
+| Site | Temu, 2026-12-25 |
 |---|---|
 | Rakuten | 2% |
 | BeFrugal | 6% |
@@ -18,7 +18,7 @@ This page is information, not financial advice.
 
 ## Which cash back site pays the most at Temu today?
 
-On December 24, 2026, of the two sites read that day, BeFrugal had the higher rate at Temu, 6% against 2% on Rakuten. BeFrugal's page shows up to 45%: for new Temu customers, 6% for repeat customers. Capital One Shopping has not been read since December 14, 2026 and is not ranked.
+On December 25, 2026, of the two sites read that day, BeFrugal had the higher rate at Temu, 6% against 2% on Rakuten. BeFrugal's page shows up to 45%: for new Temu customers, 6% for repeat customers. Capital One Shopping has not been read since December 14, 2026 and is not ranked.
 
 ## Do the three sites pay in the same form?
 
@@ -26,5 +26,5 @@ Rakuten pays cash back by check or PayPal, or as Amex or Bilt points. BeFrugal p
 
 ## Is the Temu rate the same on every item?
 
-Each site states its own exclusions on its Temu page, and a rate can change within a day. These are the rates read once on December 24, 2026; the rate a site shows when you activate is the one that counts. BeFrugal's page shows up to 45%: for new Temu customers, 6% for repeat customers. By BeFrugal's terms, read December 23, 2026, one order earns at most $100 of cash back.
+Each site states its own exclusions on its Temu page, and a rate can change within a day. These are the rates read once on December 25, 2026; the rate a site shows when you activate is the one that counts. BeFrugal's page shows up to 45%: for new Temu customers, 6% for repeat customers. By BeFrugal's terms, read December 23, 2026, one order earns at most $100 of cash back.
 

@@ -17,7 +17,7 @@ This page is information, not financial advice. Rates change daily, so check the
 
 **Does the rate go up closer to Christmas?** Not beyond the 3% it had already shown. Giftcards.com read 3% on November 21, was on Rakuten's "Get Triple Cash Back on last-minute gifts" list at 3% (was 1%) on December 19, and has read 3% on all five mornings since daily reading began on December 20 (December 20 to 24), the last three after the Triple Cash Back heading had gone. This site did not read it on the days between, so whether it went back to 1% in that time is not confirmed. Since December 20 both sellers are read every morning with the other stores: [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/). The event itself, now over: [Rakuten Triple Cash Back, December 2026](/rakuten-triple-cash-back-december-2026/).
 
-**A card sent by email.** For a gift needed the same day, read the first exclusion. Rakuten's terms for Giftcards.com, as read on December 24, 2026, say cash back is not available on the "Giftcards.com eGift card" or on Mastercard eGift cards. They do not say whether a store-brand eGift card bought there earns, so that is not confirmed. Cash back is added the next day, so a pending amount in your Rakuten account the day after the order is the check.
+**A card sent by email.** For a gift needed the same day, read the first exclusion. Rakuten's terms for Giftcards.com, as read on December 25, 2026, say cash back is not available on the "Giftcards.com eGift card" or on Mastercard eGift cards. They do not say whether a store-brand eGift card bought there earns, so that is not confirmed. Cash back is added the next day, so a pending amount in your Rakuten account the day after the order is the check.
 
 **Does a gift card order count toward the $50 sign-up bonus?** Rakuten's referral program terms, read again on December 23, 2026, do not mention gift cards. A purchase counts when it earns cash back through Rakuten's site, app or extension, is not an Amazon.com order, and is paid for by the new member. A Giftcards.com order that earns the 3% meets that wording; a card on the excluded list earns nothing and does not count. No Rakuten page read says a gift card order has been counted toward the bonus, so that part is not confirmed. The whole test, purchase by purchase: [what counts as a qualifying purchase for the Rakuten $50 bonus](/rakuten-bonus-qualifying-purchase-what-counts/).
 
@@ -43,8 +43,8 @@ Each of these listings, read on November 21, 2026, excluded gift card purchases:
 | [Apple](/rakuten-apple-cash-back-how-it-works/) | Gift cards excluded |
 | [Kohl's](/rakuten-kohls-cash-back-how-it-works/) | Gift cards excluded |
 | Ulta Beauty | Any gift card, including e-gift cards |
-| HP | Gift card purchases excluded; an order that comes with a free gift card earns on the order less that card's amount (read December 24, 2026) |
-| Dell | Gift cards excluded (read December 24, 2026) |
+| HP | Gift card purchases excluded; an order that comes with a free gift card earns on the order less that card's amount (read December 25, 2026) |
+| Dell | Gift cards excluded (read December 25, 2026) |
 | [Nordstrom Rack](/rakuten-nordstrom-cash-back-how-it-works/) | Gift cards excluded (read December 20, 2026) |
 | Amazon | Buying and redeeming gift cards or vouchers excluded |
 
@@ -57,7 +57,7 @@ Assume a store excludes gift cards unless its terms say otherwise.
 | Giftcards.com | 3% (usual rate listed as 1%) | 3% (was 1%) | Store-brand cards and Visa gift cards from $20 to $100, as seen November 21 |
 | CardCash | 1% | 1% | Sells cards below face value; a $50 Kohl's card was listed at $48.50 on November 21 |
 
-Giftcards.com's terms on Rakuten, as read on December 24, 2026, exclude:
+Giftcards.com's terms on Rakuten, as read on December 25, 2026, exclude:
 
 - The Giftcards.com eGift card
 - Mastercard gift cards and Mastercard eGift cards
@@ -71,7 +71,7 @@ The eGift card line was in the terms on November 21 and is still there on Decemb
 
 Cash back at Giftcards.com is added the next day, per its listing.
 
-CardCash's terms on Rakuten, as read on December 24, 2026, exclude:
+CardCash's terms on Rakuten, as read on December 25, 2026, exclude:
 
 - Any order over $1,000
 - Purchases through its B2B or wholesale portal and CardCash Elite
@@ -148,4 +148,4 @@ Yes, at 178 stores, by their terms on Rakuten; Rakuten's help page names ten, am
 - [Rakuten: Ulta Beauty store page](https://www.rakuten.com/ulta.com)
 - [Rakuten: Titleist store page](https://www.rakuten.com/shop/titleist)
 
-Rate read from Rakuten on 2026-12-24: 1%. Stores at their highest rate today: https://itsworththefee.com/rakuten-stores-at-highest-rate-today/
+Rate read from Rakuten on 2026-12-25: 1%. Stores at their highest rate today: https://itsworththefee.com/rakuten-stores-at-highest-rate-today/

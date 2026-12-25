@@ -4,17 +4,17 @@ Source: https://itsworththefee.com/rakuten-stanley-cup-cash-back-vs-yeti/
 Facts checked: 2026-12-07
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-Yes. On December 24, 2026, Stanley 1913's page on Rakuten showed 2% cash back. It stood at 2% on 20 of the 22 mornings this site read it from December 2 to 23, 2026, at 10% on Monday, December 7, and at 15% on Monday, December 14. A Quencher bought at stanley1913.com through Rakuten earns that day's rate, unless it is one of the collaborations or sale items Stanley's Rakuten terms leave out. YETI showed 2%.
+Yes. On December 25, 2026, Stanley 1913's page on Rakuten showed 2% cash back. It stood at 2% on 20 of the 22 mornings this site read it from December 2 to 23, 2026, at 10% on Monday, December 7, and at 15% on Monday, December 14. A Quencher bought at stanley1913.com through Rakuten earns that day's rate, unless it is one of the collaborations or sale items Stanley's Rakuten terms leave out. YETI showed 2%.
 
-Headline rates in the reading of December 24, 2026: Stanley 2% (10% on December 7). The rest of this page is as checked on December 7, 2026.
+Headline rates in the reading of December 25, 2026: Stanley 2% (10% on December 7). The rest of this page is as checked on December 7, 2026.
 
 This page is information, not financial advice. A raised rate like Stanley's can end on any day, so the store's Rakuten page on the day you buy is the one that counts. Today's readings for every tracked store are on [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
 ## The readings
 
-This site reads the headline rate in each store's Rakuten page title once a morning, signed out. The exclusions are from each store's Rakuten terms, read on December 24, 2026.
+This site reads the headline rate in each store's Rakuten page title once a morning, signed out. The exclusions are from each store's Rakuten terms, read on December 25, 2026.
 
-| Store | Rakuten rate, December 24, 2026 | What earns nothing |
+| Store | Rakuten rate, December 25, 2026 | What earns nothing |
 |---|---|---|
 | Stanley 1913 | 2% | Last Call items, "select sale items", Steel Coolers, non-US orders, warranty claims, corporate orders, orders of 20 or more items, orders Stanley treats as for resale, and the named collaborations below |
 | YETI | 2% | the Wild Vine Red Collection and corporate sales orders |
@@ -44,13 +44,13 @@ New to Rakuten? Its bonus for new members is on [the Rakuten referral link page]
 ## Quick answers
 
 **Does Stanley give Rakuten cash back?**
-Yes: 2% on December 24, 2026, on stanley1913.com US orders other than the excluded collections and items. It showed 10% on December 7 and 15% on December 14.
+Yes: 2% on December 25, 2026, on stanley1913.com US orders other than the excluded collections and items. It showed 10% on December 7 and 15% on December 14.
 
 **Does YETI give Rakuten cash back?**
-Yes: 2% on December 24, 2026; the Wild Vine Red Collection and corporate sales orders earn nothing.
+Yes: 2% on December 25, 2026; the Wild Vine Red Collection and corporate sales orders earn nothing.
 
 **Does a Stanley collaboration cup earn Rakuten cash back?**
-No. Stanley's Rakuten terms, read on December 24, 2026, exclude named collaborations such as the Olivia Rodrigo and Country Gold 40-ounce Quenchers and the Post Malone collection.
+No. Stanley's Rakuten terms, read on December 25, 2026, exclude named collaborations such as the Olivia Rodrigo and Country Gold 40-ounce Quenchers and the Post Malone collection.
 
 ## Sources
 

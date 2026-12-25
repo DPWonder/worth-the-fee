@@ -4,7 +4,7 @@ Source: https://itsworththefee.com/rakuten-vs-topcashback/
 Facts checked: 2026-12-21
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-For a new member the bonus is $50 at Rakuten against $25 at TopCashback, while TopCashback does not make you wait for a payment date. Rakuten's $50 comes through a member's link after $50 of qualifying purchases within 90 days (read December 24, 2026). TopCashback's $25 comes after $10 of cash back earned within 180 days if you join from one of its partners' pages; a member's link does not bring it (read December 21, 2026). Neither site pays the higher rate at every store. Rakuten sends cash on four fixed dates once you have about $5 confirmed, and TopCashback lets you cash out on request once cash back is marked available.
+For a new member the bonus is $50 at Rakuten against $25 at TopCashback, while TopCashback does not make you wait for a payment date. Rakuten's $50 comes through a member's link after $50 of qualifying purchases within 90 days (read December 25, 2026). TopCashback's $25 comes after $10 of cash back earned within 180 days if you join from one of its partners' pages; a member's link does not bring it (read December 21, 2026). Neither site pays the higher rate at every store. Rakuten sends cash on four fixed dates once you have about $5 confirmed, and TopCashback lets you cash out on request once cash back is marked available.
 
 This page is information, not financial advice. The buttons on this page are this site's own referral links; what each pays the person who runs this site is stated beside the button. The TopCashback button is a member's refer-a-friend link, and it does not carry the $25: TopCashback's refer-a-friend page and terms state no bonus for a person who joins through a member's link. A reader who wants the $25 should join from a TopCashback page that shows it, not from the button here.
 
@@ -12,7 +12,7 @@ This page is information, not financial advice. The buttons on this page are thi
 
 | | Rakuten | TopCashback |
 |---|---|---|
-| Bonus | $50 through a member's referral link (read December 24, 2026) | $25 on its partner join pages (read December 21, 2026); none stated on its home page or through a member's link |
+| Bonus | $50 through a member's referral link (read December 25, 2026) | $25 on its partner join pages (read December 21, 2026); none stated on its home page or through a member's link |
 | What you must do | Qualifying purchases totaling at least $50 | Earn $10 in cash back |
 | Time limit | 90 days from joining | 180 days from signing up |
 | Offer end date on the page | December 31, 2026 | December 31, 2027 (read December 21, 2026; it said 2026 on December 1) |
@@ -90,7 +90,7 @@ You can hold both accounts. One order can be tracked by only one of them. Rakute
 TopCashback pays on request once cash back is marked available, and The Points Guy says it has no minimum. Rakuten pays four times a year: February 15, May 15, August 15 and November 15.
 
 **Is Rakuten or TopCashback better for a sign-up bonus?**
-Rakuten's referral bonus was $50 after $50 spent in 90 days when read on December 24, 2026. TopCashback's partner join pages, read December 21, 2026, showed $25 after $10 of cash back earned in 180 days.
+Rakuten's referral bonus was $50 after $50 spent in 90 days when read on December 25, 2026. TopCashback's partner join pages, read December 21, 2026, showed $25 after $10 of cash back earned in 180 days.
 
 **Can you get cash back from both Rakuten and TopCashback on one order?**
 No. Only one site can track a purchase. Choose one before you shop.

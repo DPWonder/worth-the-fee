@@ -42,7 +42,7 @@ You can also move points to 14 airline and hotel programs. United and Southwest 
 
 ## The welcome offer
 
-The public offer on Chase's page, read December 24, 2026, is 75,000 points after $5,000 in purchases in the first 3 months. At the 1-cent base, 75,000 points are $750 of travel through Chase Travel. Moved to Hyatt at 4:3 they become 56,250 Hyatt points.
+The public offer on Chase's page, read December 25, 2026, is 75,000 points after $5,000 in purchases in the first 3 months. At the 1-cent base, 75,000 points are $750 of travel through Chase Travel. Moved to Hyatt at 4:3 they become 56,250 Hyatt points.
 
 Welcome offers change and can differ by person and by link. Treat the number as one day's reading, not a promise.
 

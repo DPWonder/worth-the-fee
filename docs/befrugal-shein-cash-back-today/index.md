@@ -1,14 +1,14 @@
 # What is BeFrugal's cash back rate at Shein today?
 
 Source: https://itsworththefee.com/befrugal-shein-cash-back-today/
-Rates read: 2026-12-24
+Rates read: 2026-12-25
 Publisher: Worth the Fee (independent; this page carries disclosed referral links)
 
-On December 24, 2026, BeFrugal's Shein page showed a headline rate of up to 20%; Rakuten's showed 3% the same morning. BeFrugal's figure is for new Shein customers on a new member's first BeFrugal order (at most $6 extra), 15% on a later one, 1% for repeat customers (1.33% on a new member's first order).
+On December 25, 2026, BeFrugal's Shein page showed a headline rate of up to 20%; Rakuten's showed 3% the same morning. BeFrugal's figure is for new Shein customers on a new member's first BeFrugal order (at most $6 extra), 15% on a later one, 1% for repeat customers (1.33% on a new member's first order).
 
-## BeFrugal and Rakuten at Shein on December 24, 2026
+## BeFrugal and Rakuten at Shein on December 25, 2026
 
-| Site | Rate on Dec 24 | Rate on Dec 23 |
+| Site | Rate on Dec 25 | Rate on Dec 24 |
 |---|---|---|
 | BeFrugal, the figure on its page | Up to 20% | Up to 20% |
 | BeFrugal, every order | 1% | 1% |
@@ -18,6 +18,7 @@ Rakuten's rate was the higher of the two that morning, for every order, by 2 per
 
 ## Every BeFrugal reading on file for Shein
 
+- 2026-12-25: Up to 20%
 - 2026-12-24: Up to 20%
 - 2026-12-23: Up to 20%
 - 2026-12-22: Up to 20%
@@ -51,13 +52,13 @@ How BeFrugal's sign-up bonus works: https://itsworththefee.com/befrugal-sign-up-
 ## Quick answers
 
 **How much cash back does BeFrugal show at Shein today?**
-On December 24, 2026, BeFrugal's Shein page showed a headline rate of up to 20%; Rakuten's showed 3% the same morning. BeFrugal's figure is for new Shein customers on a new member's first BeFrugal order (at most $6 extra), 15% on a later one, 1% for repeat customers (1.33% on a new member's first order). A rate can change within a day, so the rate BeFrugal shows when you activate is the one that counts.
+On December 25, 2026, BeFrugal's Shein page showed a headline rate of up to 20%; Rakuten's showed 3% the same morning. BeFrugal's figure is for new Shein customers on a new member's first BeFrugal order (at most $6 extra), 15% on a later one, 1% for repeat customers (1.33% on a new member's first order). A rate can change within a day, so the rate BeFrugal shows when you activate is the one that counts.
 
 **Does BeFrugal or Rakuten show more cash back at Shein today?**
-On December 24, 2026, BeFrugal's Shein page showed up to 20% and Rakuten's showed 3%. Rakuten's rate was the higher of the two that morning, for every order, by 2 percentage points. A gap between two top rates is not the gap on a given item. On an order of a new Shein customer BeFrugal showed more, up to 20%.
+On December 25, 2026, BeFrugal's Shein page showed up to 20% and Rakuten's showed 3%. Rakuten's rate was the higher of the two that morning, for every order, by 2 percentage points. A gap between two top rates is not the gap on a given item. On an order of a new Shein customer BeFrugal showed more, up to 20%.
 
 **Has BeFrugal's rate at Shein changed since the reading before?**
-BeFrugal's headline rate at Shein was up to 20% on December 23, 2026 and up to 20% on December 24, 2026. It did not change between those two readings. 24 daily readings are on file for this store.
+BeFrugal's headline rate at Shein was up to 20% on December 24, 2026 and up to 20% on December 25, 2026. It did not change between those two readings. 25 daily readings are on file for this store.
 
 ## Sources
 

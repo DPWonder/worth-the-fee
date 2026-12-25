@@ -44,7 +44,7 @@ For an order made on December 22, 2026, 3 to 14 weeks means about January 12 to 
 
 If the whole order is returned, the cash back in the third column is gone. The last column is for somebody whose first order it is.
 
-| Where | Rate read December 24 | Cash back on $100 | With the $50 for a new member |
+| Where | Rate read December 25 | Cash back on $100 | With the $50 for a new member |
 |---|---|---|---|
 | LEGO | up to 2.5% | up to $2.50 | up to $52.50 |
 | Apple | 2% | $2 | $52 |
@@ -64,7 +64,7 @@ The first order's cash back goes with the return. A new order that starts at Rak
 |---|---|
 | The lower price saves | $30.00 |
 | Cash back lost with the return, at 10% that morning | $10.00 |
-| Cash back on the new order, at 2% on December 24, 2026 | $1.40 |
+| Cash back on the new order, at 2% on December 25, 2026 | $1.40 |
 | Better off by | $21.40 |
 
 At those two rates it pays once the new price is under $91.84. Return shipping, if the store charges it, comes off that. Look first at the store's last day for returns. Then order the new one, and send the old one back after that.

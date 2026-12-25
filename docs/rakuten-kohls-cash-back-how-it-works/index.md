@@ -1,11 +1,11 @@
 # Rakuten Kohl's cash back: does Rakuten work at Kohl's and with Kohl's Cash?
 
 Source: https://itsworththefee.com/rakuten-kohls-cash-back-how-it-works/
-Rate read from Rakuten: 2026-12-24
+Rate read from Rakuten: 2026-12-25
 Facts checked: 2026-12-13
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On December 24, 2026, Rakuten's page for Kohl's showed 2% cash back (2 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the same on all 31 days we read it since Nov 24). BeFrugal's page for Kohl's showed 7% cash back the same morning, for up to $120 of a new member's first order, then 2%.
+On December 25, 2026, Rakuten's page for Kohl's showed 2% cash back (2 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the same on all 32 days we read it since Nov 24). BeFrugal's page for Kohl's showed 7% cash back the same morning, for up to $120 of a new member's first order, then 2%.
 
 On Sunday, December 13, 2026, Rakuten showed 2% cash back at Kohl's, the same rate as on every morning since November 24, Black Friday and Cyber Monday included. Gift cards, Apple and Google products and the part of an order paid with Kohl's Cash earn nothing. Whether a Rakuten-tracked order still earns new Kohl's Cash is not confirmed by either company.
 
@@ -22,7 +22,7 @@ This site reads Rakuten's Kohl's page every morning. All eight readings from Nov
 | November 30 (Cyber Monday) | 2% | $2.00 |
 | December 1 | 2% | $2.00 |
 
-For someone deciding whether to wait: across Thanksgiving week, the day of the order made no difference to the Rakuten side. The store's own offers moved more. On December 1 the page listed a Kohl's code for 20% off orders, labeled as ending the next day. On a $100 order that code is $20, ten times the $2.00 of cash back. On December 24, 2026 the rate read 2%.
+For someone deciding whether to wait: across Thanksgiving week, the day of the order made no difference to the Rakuten side. The store's own offers moved more. On December 1 the page listed a Kohl's code for 20% off orders, labeled as ending the next day. On a $100 order that code is $20, ten times the $2.00 of cash back. On December 25, 2026 the rate read 2%.
 
 Other department stores in the same morning's readings, from this site's tracker:
 
@@ -63,7 +63,7 @@ The page describes Kohl's Rewards as 5% back on every purchase, paid as a $5 rew
 
 ## What is excluded
 
-Rakuten's terms for Kohl's, read December 24, 2026, exclude:
+Rakuten's terms for Kohl's, read December 25, 2026, exclude:
 
 - Gift cards
 - Amazon products
@@ -101,9 +101,9 @@ For your own order, leave out the part you pay with Kohl's Cash. [itsworththefee
 
 ## Does a first order at Kohl's count toward Rakuten's $50 bonus?
 
-**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed 2% at Kohl's on December 24, 2026: a $100 order earns $2.00 in cash back and more than covers the $50 to spend. At Kohl's, gift cards, Apple and Google products, orders paid with Apple Pay and the part paid with Kohl's Cash earn nothing. What earns nothing does not count toward the bonus. Its terms do not say what happens to an order paid with a gift card, so use a card of your own for this one. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
+**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed 2% at Kohl's on December 25, 2026: a $100 order earns $2.00 in cash back and more than covers the $50 to spend. At Kohl's, gift cards, Apple and Google products, orders paid with Apple Pay and the part paid with Kohl's Cash earn nothing. What earns nothing does not count toward the bonus. Its terms do not say what happens to an order paid with a gift card, so use a card of your own for this one. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
 
-**The card you pay with adds to the cash back.** On a $100 order started at Rakuten, its 2% (December 24) is $2. A card that pays 3% back online adds $3; if yours already pays 2%, the gain is only $1.
+**The card you pay with adds to the cash back.** On a $100 order started at Rakuten, its 2% (December 25) is $2. A card that pays 3% back online adds $3; if yours already pays 2%, the gain is only $1.
 
 [Amex's Blue Cash Everyday](/amex-blue-cash-referral-link-december-2026/) pays 3% with no annual fee, on up to $6,000 a year of what Amex counts as U.S. online retail (AwardWallet's list, December 23, 2026). Rakuten's own Amex card adds 4% on Rakuten orders. We earn only if you get the first through our link.
 
@@ -112,7 +112,7 @@ For your own order, leave out the part you pay with Kohl's Cash. [itsworththefee
 ## Quick answers
 
 **Does Rakuten work at Kohl's?**
-Yes. The rate was the same, 2%, on all 31 mornings read from November 24 to December 24, 2026.
+Yes. The rate was the same, 2%, on all 32 mornings read from November 24 to December 25, 2026.
 
 **Can you use Kohl's Cash and still get Rakuten cash back?**
 Yes, on the part not paid with Kohl's Cash. The Kohl's Cash portion is excluded.

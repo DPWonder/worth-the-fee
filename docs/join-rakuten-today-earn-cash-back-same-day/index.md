@@ -1,10 +1,10 @@
 # Can you join Rakuten today and earn cash back on an order the same day?
 
 Source: https://itsworththefee.com/join-rakuten-today-earn-cash-back-same-day/
-Facts checked: 2026-12-24
+Facts checked: 2026-12-25
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-Yes. An order placed the day you join Rakuten can earn cash back and count toward the new-member bonus, if cash back is activated first and the order tracks. The money arrives months later. Rakuten's join article says that once you sign up "you can start shopping and earning Cash Back on qualifying purchases," and its bonus terms name no waiting period. Read December 24, 2026, its referral page showed $50 for a new member who joins through a member's link and makes $50 of qualifying purchases within 90 days.
+Yes. An order placed the day you join Rakuten can earn cash back and count toward the new-member bonus, if cash back is activated first and the order tracks. The money arrives months later. Rakuten's join article says that once you sign up "you can start shopping and earning Cash Back on qualifying purchases," and its bonus terms name no waiting period. Read December 25, 2026, its referral page showed $50 for a new member who joins through a member's link and makes $50 of qualifying purchases within 90 days.
 
 This page is information, not financial advice. The referral offer and the rates below are read every morning. Rakuten's join article, bonus terms and payment page were read again on December 23, 2026; its article on tracking an order was read on November 29. Offers and rates change.
 
@@ -17,7 +17,7 @@ This page is information, not financial advice. The referral offer and the rates
 | Rakuten's store pages | $10 | $25 of qualifying purchases within 90 days |
 | Rakuten's home page | An extra 10% cash back, up to $50 in all | Purchases in the next 7 days at stores that show the boost |
 
-The first is from Rakuten's refer-a-friend page, read December 24, 2026; the second and third were last read on December 24, 2026. The conditions of the $10 are in its terms, read December 23, 2026; the home page and its 7 days were read December 22, 2026. Some new members are shown [a $100 offer](/is-there-a-100-rakuten-sign-up-bonus/) instead. A new member gets one of these, the one on the page the account was opened from. The terms on Rakuten's refer-a-friend page, read December 24, 2026, give 11:59 PM Pacific on December 31, 2026 as the last moment to join. The first three are compared on [the Rakuten sign-up bonus page](/rakuten-sign-up-bonus-december-2026/), and the extra 10% against the referral bonus is on [welcome bonus or referral bonus](/rakuten-welcome-bonus-vs-referral-bonus/).
+The first is from Rakuten's refer-a-friend page, read December 25, 2026; the second and third were last read on December 25, 2026. The conditions of the $10 are in its terms, read December 23, 2026; the home page and its 7 days were read December 22, 2026. Some new members are shown [a $100 offer](/is-there-a-100-rakuten-sign-up-bonus/) instead. A new member gets one of these, the one on the page the account was opened from. The terms on Rakuten's refer-a-friend page, read December 25, 2026, give 11:59 PM Pacific on December 31, 2026 as the last moment to join. The first three are compared on [the Rakuten sign-up bonus page](/rakuten-sign-up-bonus-december-2026/), and the extra 10% against the referral bonus is on [welcome bonus or referral bonus](/rakuten-welcome-bonus-vs-referral-bonus/).
 
 ## What a new account can do on day one
 
@@ -35,9 +35,9 @@ The terms define a qualifying purchase as one that earns cash back or points thr
 
 ## What a first order of $50 earns today
 
-At the headline rates on Rakuten's store pages, read December 24, 2026, before tax and shipping. An order at a store that shows no cash back does not count toward the bonus.
+At the headline rates on Rakuten's store pages, read December 25, 2026, before tax and shipping. An order at a store that shows no cash back does not count toward the bonus.
 
-| Where | Rate read December 24 | Cash back on $50 | With the $50 for a new member |
+| Where | Rate read December 25 | Cash back on $50 | With the $50 for a new member |
 |---|---|---|---|
 | Best Buy | up to 10% | up to $5 | up to $55 |
 | Foot Locker | 3% | $1.50 | $51.50 |
@@ -87,7 +87,7 @@ Yes. Rakuten's join article says you can shop and earn once you sign up. No wait
 Yes, if it earns cash back. For the referral bonus and the $10, the terms count qualifying purchases within 90 days of signing up.
 
 **Can you join now and buy later?**
-Yes. The purchases for the referral bonus can follow within 90 days of joining. The terms on Rakuten's refer-a-friend page, read December 24, 2026, give 11:59 PM Pacific on December 31, 2026 as the last moment to join.
+Yes. The purchases for the referral bonus can follow within 90 days of joining. The terms on Rakuten's refer-a-friend page, read December 25, 2026, give 11:59 PM Pacific on December 31, 2026 as the last moment to join.
 
 ## Sources
 

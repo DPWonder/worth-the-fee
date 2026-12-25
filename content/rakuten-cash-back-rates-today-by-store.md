@@ -1,26 +1,26 @@
 ---
 title: Rakuten cash back rates today, by store: 502 stores, read every morning
 slug: rakuten-cash-back-rates-today-by-store
-description: The headline Rakuten cash back rate at 502 large stores, read from Rakuten's store pages on December 24, 2026, with what changed since the last reading.
+description: The headline Rakuten cash back rate at 502 large stores, read from Rakuten's store pages on December 25, 2026, with what changed since the last reading.
 topic: rakuten
 cta: rakuten
-checked: 2026-12-24
+checked: 2026-12-25
 ---
 
-On December 24, 2026, the highest headline Rakuten rates among 502 large stores read were McAfee (70%), Teleflora (22%), Blue Apron (20%), Meta (20%), NordVPN (20%). The table below lists every store read, the rate shown on its Rakuten page that day, and whether it moved since the last reading. The reading was taken at about 5:26 AM Pacific time.
+On December 25, 2026, the highest headline Rakuten rates among 502 large stores read were McAfee (70%), Teleflora (22%), Blue Apron (20%), Meta (20%), NordVPN (20%). The table below lists every store read, the rate shown on its Rakuten page that day, and whether it moved since the last reading. The reading was taken at about 5:26 AM Pacific time.
 
 This page is information, not financial advice. Rates change daily, and sometimes within a day, so the rate on Rakuten at the moment you activate is the one that counts.
 
 Whether Rakuten is running a double cash back or site-wide sale today, and which stores it covers, is on [is Rakuten having a sale today](/is-rakuten-having-a-sale-today/). {{january|Joined Rakuten in December, or joining in January: [which sign-up bonus is yours, the last day to buy and the payment date](/rakuten-sign-up-bonus-january-2027/), by the day you joined.}}
 
-## Rates read on December 24, 2026
+## Rates read on December 25, 2026
 
 "Up to" means the top rate applies to some categories or brands only; most items usually earn less. "None" means the store has a Rakuten page but it showed no cash back that day.
 
 | Store | Headline rate | Since last reading |
 |---|---|---|
 | McAfee | 70% | Same |
-| Teleflora | 22% | Was 25% |
+| Teleflora | 22% | Same |
 | Blue Apron | 20% | Same |
 | Meta | 20% | Same |
 | NordVPN | 20% | Same |
@@ -54,7 +54,6 @@ Whether Rakuten is running a double cash back or site-wide sale today, and which
 | e.l.f. Cosmetics | 5% | Same |
 | EyeBuyDirect | Up to 5% | Same |
 | [IHG](/rakuten-ihg-cash-back-how-it-works/) | Up to 5% | Same |
-| Kiehl's | 5% | Same |
 | ModCloth | 5% | Same |
 | Mountain Hardwear | 5% | Same |
 | Nectar | 5% | Same |
@@ -77,6 +76,7 @@ Whether Rakuten is running a double cash back or site-wide sale today, and which
 | Helzberg Diamonds | 4% | Same |
 | Keen | 4% | Same |
 | Kenneth Cole | 4% | Same |
+| Kiehl's | 4% | Was 5% |
 | L'Occitane | 4% | Same |
 | LensCrafters | 4% | Same |
 | Mattress Firm | Up to 4% | Same |
@@ -260,7 +260,7 @@ Whether Rakuten is running a double cash back or site-wide sale today, and which
 | GNC | 2% | Same |
 | Godiva | 2% | Same |
 | Golf Galaxy | 2% | Same |
-| Groupon | 2% | Was 17% |
+| Groupon | 2% | Same |
 | Guess | 2% | Same |
 | Gymshark | 2% | Same |
 | [H&M](/rakuten-hm-cash-back-how-it-works/) | 2% | Same |
@@ -304,7 +304,7 @@ Whether Rakuten is running a double cash back or site-wide sale today, and which
 | Lovevery | 2% | Same |
 | Lucky Brand | 2% | Same |
 | MAC Cosmetics | 2% | Same |
-| [Macy's](/rakuten-macys-cash-back-how-it-works/) | 2% | Was 7% |
+| [Macy's](/rakuten-macys-cash-back-how-it-works/) | 2% | Same |
 | Madewell | 2% | Same |
 | Mango | 2% | Same |
 | Marc Jacobs | 2% | Same |
@@ -403,7 +403,7 @@ Whether Rakuten is running a double cash back or site-wide sale today, and which
 | True Religion | 2% | Same |
 | Tumi | 2% | Same |
 | UGG | 2% | Same |
-| [Ulta](/rakuten-ulta-cash-back-how-it-works/) | 2% | Was up to 10% |
+| [Ulta](/rakuten-ulta-cash-back-how-it-works/) | 2% | Same |
 | [Under Armour](/rakuten-under-armour-cash-back-how-it-works/) | 2% | Same |
 | Uniqlo | 2% | Same |
 | Vans | 2% | Same |
@@ -524,10 +524,7 @@ Whether Rakuten is running a double cash back or site-wide sale today, and which
 
 ## What changed since the last reading
 
-- **Teleflora:** 25% on 12/23, 22% today.
-- **Groupon:** 17% on 12/23, 2% today.
-- **Macy's:** 7% on 12/23, 2% today.
-- **Ulta:** up to 10% on 12/23, 2% today.
+- **Kiehl's:** 5% on 12/24, 4% today.
 
 Readings on this page started on 11/24/2026. Each reading is the headline rate in the title of the store's own page on Rakuten, taken once a day, usually early in the morning, Pacific time. A store marked "First reading" was added to the list that day.
 
@@ -563,7 +560,7 @@ A purchase usually shows as pending within days, then is confirmed after the sto
 ## Quick answers
 
 **Which store has the highest Rakuten rate today?**
-Among the stores read on December 24, 2026, the highest headline rates were McAfee (70%), Teleflora (22%), Blue Apron (20%), Meta (20%), NordVPN (20%). These are ceilings; most items earn less.
+Among the stores read on December 25, 2026, the highest headline rates were McAfee (70%), Teleflora (22%), Blue Apron (20%), Meta (20%), NordVPN (20%). These are ceilings; most items earn less.
 
 **How often do Rakuten rates change?**
 Daily, and sometimes during the day. This page is read once each morning, so check the store's Rakuten page before buying.

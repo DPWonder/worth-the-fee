@@ -1,24 +1,25 @@
 # What is BeFrugal's cash back rate at Target today?
 
 Source: https://itsworththefee.com/befrugal-target-cash-back-today/
-Rates read: 2026-12-24
+Rates read: 2026-12-25
 Publisher: Worth the Fee (independent; this page carries disclosed referral links)
 
-On December 24, 2026, BeFrugal's Target page showed a headline rate of 0.1%; Rakuten's showed 1% the same morning. BeFrugal's figure is for that day only and on up to $1,000 of an order; its standard rate is 0.01%.
+On December 25, 2026, BeFrugal's Target page showed a headline rate of 0.1%; Rakuten's showed 1% the same morning. BeFrugal's figure is for that day only and on up to $1,000 of an order; its standard rate is 0.01%.
 
-## BeFrugal and Rakuten at Target on December 24, 2026
+## BeFrugal and Rakuten at Target on December 25, 2026
 
-| Site | Rate on Dec 24 | Rate on Dec 23 |
+| Site | Rate on Dec 25 | Rate on Dec 24 |
 |---|---|---|
 | BeFrugal, the figure on its page | 0.1% | 0.1% |
 | Rakuten | 1% | 1% |
 
 Rakuten's rate was the higher of the two that morning, by 0.9 percentage points.
 
-By BeFrugal's terms, read December 24, 2026, questions about a missing order are not taken.
+By BeFrugal's terms, read December 25, 2026, questions about a missing order are not taken.
 
 ## Every BeFrugal reading on file for Target
 
+- 2026-12-25: 0.1%
 - 2026-12-24: 0.1%
 - 2026-12-23: 0.1%
 - 2026-12-22: 0.1%
@@ -52,13 +53,13 @@ How BeFrugal's sign-up bonus works: https://itsworththefee.com/befrugal-sign-up-
 ## Quick answers
 
 **How much cash back does BeFrugal show at Target today?**
-On December 24, 2026, BeFrugal's Target page showed a headline rate of 0.1%; Rakuten's showed 1% the same morning. BeFrugal's figure is for that day only and on up to $1,000 of an order; its standard rate is 0.01%. A rate can change within a day, so the rate BeFrugal shows when you activate is the one that counts.
+On December 25, 2026, BeFrugal's Target page showed a headline rate of 0.1%; Rakuten's showed 1% the same morning. BeFrugal's figure is for that day only and on up to $1,000 of an order; its standard rate is 0.01%. A rate can change within a day, so the rate BeFrugal shows when you activate is the one that counts.
 
 **Does BeFrugal or Rakuten show more cash back at Target today?**
-On December 24, 2026, BeFrugal's Target page showed 0.1% and Rakuten's showed 1%. Rakuten's rate was the higher of the two that morning, by 0.9 percentage points.
+On December 25, 2026, BeFrugal's Target page showed 0.1% and Rakuten's showed 1%. Rakuten's rate was the higher of the two that morning, by 0.9 percentage points.
 
 **Has BeFrugal's rate at Target changed since the reading before?**
-BeFrugal's headline rate at Target was 0.1% on December 23, 2026 and 0.1% on December 24, 2026. It did not change between those two readings. 24 daily readings are on file for this store.
+BeFrugal's headline rate at Target was 0.1% on December 24, 2026 and 0.1% on December 25, 2026. It did not change between those two readings. 25 daily readings are on file for this store.
 
 ## Sources
 
