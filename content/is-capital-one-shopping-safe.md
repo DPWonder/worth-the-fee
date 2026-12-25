@@ -9,7 +9,7 @@ checked: 2026-12-22
 
 Yes, Capital One Shopping is legit: it is run by Capital One Shopping Holdings, LLC, part of Capital One, which bought it as Wikibuy in 2018. Its reviews are split. Apple's App Store showed 4.9 of 5 from 1.8 million ratings on December 4, 2026; Trustpilot showed 1.1 of 5 on December 22, with 92% of 523 reviews one-star. By Trustpilot's own summary, most describe rewards or discounts that disappeared or were marked ineligible after the purchase.
 
-Is it safe? Its privacy policy says the browser extension may collect the pages you view, prices, your purchase history and the coupons you use. Whether that is safe for you depends on whether you accept that collection in exchange for coupons and rewards.
+Is it safe? Its privacy policy says the browser extension may collect the pages you view, prices, your purchase history and the coupons you use. Whether that is safe for you depends on whether you accept that collection in exchange for coupons and rewards. There was a lawsuit, too: online creators sued over commissions they said the extension took, and a court approved the settlement in September 2026 (more below).
 
 This page is information, not financial advice. The button on this page is this site's own referral link; if you join through it and qualify, the person who runs this site also gets Capital One Shopping rewards. That is a reason to check the claims here against the sources listed at the bottom.
 
@@ -64,7 +64,7 @@ The app stores and Trustpilot draw from different groups of people. Store rating
 
 What the complaints on Trustpilot are about, by its own summary of recent reviews: mostly rewards or discounts that disappeared or were marked ineligible after the purchase; also support that did not help, website problems, and gift cards that showed no balance. To keep a purchase from being marked ineligible, activate the offer, turn other extensions off and finish the order in the same visit; the causes are listed on [does Capital One Shopping really work](/does-capital-one-shopping-really-work/). Rakuten, BeFrugal and TopCashback are compared the same way on [is Rakuten legit](/is-rakuten-legit-how-it-makes-money/).
 
-## The creators' lawsuit, settled in 2026
+## The creators' lawsuit: settlement approved in 2026
 
 Online creators sued Capital One over the extension in federal court in Virginia. They claimed that at checkout it put its own tracking code over theirs, so that the commission on a sale they had sent went to Capital One. Capital One settled without admitting that, and the judge gave the settlement final approval on September 22, 2026. It pays creators whose commissions were affected (claims were due by April 17, 2026). Capital One also promised to change its practices for at least two years, with regular compliance reviews and an ombudsman for creators and stores.
 
@@ -89,7 +89,7 @@ On a phone the extension is the Safari one: read December 6, 2026, a referral li
 ## Quick answers
 
 **Is Capital One Shopping legit?**
-Yes. Its terms name Capital One Shopping Holdings, LLC, and CNBC reported Capital One bought it, as Wikibuy, in November 2018. Its Trustpilot score is 1.1 of 5 from 523 reviews (read December 22, 2026).
+Yes. Its terms name Capital One Shopping Holdings, LLC, and CNBC reported Capital One bought it, as Wikibuy, in November 2018. Its Trustpilot score is 1.1 of 5 from 523 reviews (read December 22, 2026). Online creators sued over its extension; a court approved the settlement in September 2026, and shoppers have nothing to claim from it.
 
 **What data does the Capital One Shopping extension collect?**
 Per its privacy policy: pages you view, prices, purchase history and prices paid, coupons used, redemptions, general location and technical data.
@@ -108,4 +108,5 @@ Its privacy policy says it does not sell personal information to third parties f
 - [Better Business Bureau: search for Capital One Shopping](https://www.bbb.org/search?find_text=Capital%20One%20Shopping)
 - [U.S. District Court, Eastern District of Virginia: final approval of the creators' settlement, September 22, 2026](https://www.cohenmilstein.com/wp-content/uploads/2025/03/Order-Final-Approval-In-re-Capital-One-Sept.-22-2026.pdf)
 - [ABA Banking Journal: the influencer lawsuit against Capital One, January 2026](https://bankingjournal.aba.com/2026/01/virginia-district-court-grants-preliminary-approval-for-settlement-in-influencer-lawsuit-against-capital-one/)
+- [ClaimDepot: the creators' settlement, claims due by April 17, 2026](https://www.claimdepot.com/settlements/influencer-marketing-claims)
 - [CNBC: Capital One buys Wikibuy, November 20, 2018](https://www.cnbc.com/2018/11/20/capital-one-buys-startup-used-to-price-check-while-shopping-on-amazon.html)

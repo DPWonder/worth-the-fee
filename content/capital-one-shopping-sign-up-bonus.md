@@ -80,7 +80,9 @@ Capital One Shopping's $80 was the largest of the five referral bonuses this sit
 - Anyone who wants money in a bank account or PayPal. The rewards become e-gift cards only.
 - Anyone who does not want a browser extension with full permissions installed for one to three months.
 - Anyone who shops online with a second rewards extension running. The help center says other shopping extensions may interfere with earning.
-- Anyone outside the United States or under 18.
+- Anyone outside the United States or under 18.{{until:2026-12-29||
+
+Good to know before you install the extension: online creators sued Capital One, saying it took the commission on sales that came through their links; Capital One settled without admitting that, a court approved the settlement on September 22, 2026, and shoppers have [nothing to claim](/is-capital-one-shopping-safe/) from it.}}
 
 ## Quick answers
 

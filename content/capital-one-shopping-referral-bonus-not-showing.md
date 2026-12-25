@@ -62,7 +62,7 @@ The offer terms define it: "a purchase via Capital One Shopping that earns Capit
 
 ## If the time has passed
 
-The help center points to a "get help" contact page. Useful things to have before writing: the date the account was created, the email address on it, whether the link was opened before the account was made, the date the extension was installed, and the date and store of the $10 purchase. Whether support will add a bonus that did not track is not confirmed, and the terms say all rewards are subject to review.
+The help center points to a "get help" contact page. Useful things to have before writing: the date the account was created, the email address on it, whether the link was opened before the account was made, the date the extension was installed, and the date and store of the $10 purchase. Whether support will add a bonus that did not track is not confirmed, and the terms say all rewards are subject to review. The lawsuit over the extension is no way to get it either: it was about the commissions of online creators, and shoppers have [nothing to claim](/is-capital-one-shopping-safe/) from the settlement a court approved in September 2026.
 
 ## Who should skip it
 

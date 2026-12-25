@@ -32,7 +32,7 @@ It is free to use, per the help center. You do not need a Capital One card or ba
 5. Wait. The order shows as pending after a few days, and the help center gives 30 to 90 days for rewards to be confirmed; for travel, as many as 90 days after the stay is over.
 6. From $5.00 of confirmed rewards, choose an e-gift card. A phone number that no other account uses is needed to redeem.
 
-It earns its money from stores: they pay it a commission on orders, and it may share part of that with you as rewards. The full service is for addresses in the United States, without Puerto Rico and the US Virgin Islands; its help center says features are limited elsewhere.
+It earns its money from stores: they pay it a commission on orders, and it may share part of that with you as rewards.{{until:2026-12-29|| Online creators sued Capital One, saying the extension took the commission on sales that came through their links; Capital One settled without admitting that, a court approved the settlement on September 22, 2026, and shoppers have [nothing to claim](/is-capital-one-shopping-safe/) from it.}} The full service is for addresses in the United States, without Puerto Rico and the US Virgin Islands; its help center says features are limited elsewhere.
 
 ## What the rewards rates looked like
 

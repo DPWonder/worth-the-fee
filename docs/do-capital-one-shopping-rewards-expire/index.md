@@ -48,7 +48,7 @@ Pending rewards cannot be spent yet. Whether pending rewards ever expire is not 
 4. **Finish the checks early.** Redeeming needs a verified email, a United States phone number and, if asked, a linked card or bank account, per the terms.
 5. **Keep one rewards extension on.** The help center says to turn off other shopping extensions so the order is tracked at all.
 
-Which gift cards you can pick, and how long they take, is on [Capital One Shopping gift card options](/capital-one-shopping-gift-card-options/). Whether a gift-card payout suits you is on [is Capital One Shopping worth it](/is-capital-one-shopping-worth-it/). Rakuten has a different idle-balance rule; see [Rakuten vs Capital One Shopping](/rakuten-vs-capital-one-shopping/). How it tracks orders is on [does Capital One Shopping really work](/does-capital-one-shopping-really-work/).
+Which gift cards you can pick, and how long they take, is on [Capital One Shopping gift card options](/capital-one-shopping-gift-card-options/). Whether a gift-card payout suits you is on [is Capital One Shopping worth it](/is-capital-one-shopping-worth-it/). Rakuten has a different idle-balance rule; see [Rakuten vs Capital One Shopping](/rakuten-vs-capital-one-shopping/). How it tracks orders is on [does Capital One Shopping really work](/does-capital-one-shopping-really-work/). The lawsuit of online creators over the extension was about their commissions, not about shoppers' rewards; a court approved the settlement in September 2026, and shoppers have [nothing to claim](/is-capital-one-shopping-safe/) from it.
 
 ## Quick answers
 

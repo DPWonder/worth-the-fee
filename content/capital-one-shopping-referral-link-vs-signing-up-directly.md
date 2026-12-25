@@ -57,6 +57,8 @@ No source read says you can. The help center lists not being a first-time user, 
 - Anyone who will not keep a browser extension with full permissions installed for one to three months.
 - Anyone outside the United States or under 18.
 
+Good to know before you install the extension: online creators sued Capital One, saying it took the commission on sales that came through their links; Capital One settled without admitting that, a court approved the settlement on September 22, 2026, and shoppers have [nothing to claim](/is-capital-one-shopping-safe/) from it.
+
 The link's own page, with the steps in order, is [the Capital One Shopping referral link in December 2026](/capital-one-shopping-referral-link-december-2026/). Whether there is a bonus without a link is covered on [the Capital One Shopping sign-up bonus](/capital-one-shopping-sign-up-bonus/), and what the rewards can be exchanged for is on [gift card options](/capital-one-shopping-gift-card-options/).
 
 ## Quick answers

@@ -50,7 +50,7 @@ The terms list several checks. Your account must be in good standing. You must p
 
 A gift card to a store you already buy from works close to cash for you. A card to a store you rarely use does not. Because redemptions are final and cards cannot be exchanged, check the store before you press redeem.
 
-Do the rewards run out while you decide? Its terms say unused rewards on a valid account do not expire. The details, and the ways a balance can still be lost, are on [do Capital One Shopping rewards expire](/do-capital-one-shopping-rewards-expire/). Whether the gift-card payout suits you at all is on [is Capital One Shopping worth it](/is-capital-one-shopping-worth-it/).
+Do the rewards run out while you decide? Its terms say unused rewards on a valid account do not expire. The details, and the ways a balance can still be lost, are on [do Capital One Shopping rewards expire](/do-capital-one-shopping-rewards-expire/). Whether the gift-card payout suits you at all is on [is Capital One Shopping worth it](/is-capital-one-shopping-worth-it/).{{until:2026-12-29|| The lawsuit of online creators over the extension was about their commissions, not about shoppers' rewards; a court approved the settlement in September 2026, and shoppers have [nothing to claim](/is-capital-one-shopping-safe/) from it.}}
 
 How rewards are earned in the first place is on [does Capital One Shopping really work](/does-capital-one-shopping-really-work/). The new-user bonus is on [the Capital One Shopping sign-up bonus](/capital-one-shopping-sign-up-bonus/). If you want cash rather than gift cards, see [Rakuten vs Capital One Shopping](/rakuten-vs-capital-one-shopping/).
 

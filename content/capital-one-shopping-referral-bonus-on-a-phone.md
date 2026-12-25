@@ -62,6 +62,8 @@ The offer terms add the bonus within 30 days after every requirement is met, and
 - Anyone who has had a Capital One Shopping account before, or a phone that already had the extension.
 - Anyone outside the United States or under 18.
 
+Good to know before you install the extension: online creators sued Capital One, saying it took the commission on sales that came through their links; Capital One settled without admitting that, a court approved the settlement on September 22, 2026, and shoppers have [nothing to claim](/is-capital-one-shopping-safe/) from it.
+
 Joining without a link is a different offer: read December 6, 2026, Capital One Shopping's home page showed no bonus for joining, while a referral link showed $80. The two are side by side on [referral link or signing up directly](/capital-one-shopping-referral-link-vs-signing-up-directly/).
 
 The offer and the steps on a computer are on [the Capital One Shopping referral link in December 2026](/capital-one-shopping-referral-link-december-2026/), and the reasons a bonus goes missing are on [referral bonus not showing](/capital-one-shopping-referral-bonus-not-showing/).

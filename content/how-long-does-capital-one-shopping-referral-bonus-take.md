@@ -78,6 +78,8 @@ The help center says a referred customer can check referral status on the Reward
 - Anyone who does not want to keep a browser extension with full permissions for one to three months.
 - Anyone who has had a Capital One Shopping account before.
 
+Good to know before you install the extension: online creators sued Capital One, saying it took the commission on sales that came through their links; Capital One settled without admitting that, a court approved the settlement on September 22, 2026, and shoppers have [nothing to claim](/is-capital-one-shopping-safe/) from it.
+
 The steps in order are on [the Capital One Shopping referral link, December 2026](/capital-one-shopping-referral-link-december-2026/), and the rules in full on [the Capital One Shopping sign-up bonus](/capital-one-shopping-sign-up-bonus/).
 
 ## Quick answers

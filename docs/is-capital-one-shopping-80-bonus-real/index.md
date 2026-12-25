@@ -59,7 +59,7 @@ The member who referred you gets a bonus as well. That is why referral links are
 
 ## What it costs you
 
-The stated spending is $10. The other cost is the extension itself: the help center asks for it to be installed with full permissions and used through the first 90 days. What it collects is covered under "Data" on [Rakuten vs Capital One Shopping](/rakuten-vs-capital-one-shopping/). A person who is not comfortable with that should not join for the bonus.
+The stated spending is $10. The other cost is the extension itself: the help center asks for it to be installed with full permissions and used through the first 90 days. What it collects is covered under "Data" on [Rakuten vs Capital One Shopping](/rakuten-vs-capital-one-shopping/). A person who is not comfortable with that should not join for the bonus. Online creators sued Capital One, saying the extension took the commission on sales that came through their links; Capital One settled without admitting that, a court approved the settlement on September 22, 2026, and shoppers have [nothing to claim](/is-capital-one-shopping-safe/) from it.
 
 ## Who should skip it
 
