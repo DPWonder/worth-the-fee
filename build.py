@@ -4146,7 +4146,7 @@ SHORT_HERE = {
     "Aerie": "gift cards, bought or redeemed, and the part paid with rewards earn nothing, and a coupon code that is not on Rakuten voids the cash back",
     "Fenty Beauty": "gift cards and donations earn nothing",
     "Kendra Scott": "gift cards earn nothing, and a code not listed on Rakuten may void the cash back",
-    "Pandora": "Limited Time, Last Chance and Final Sale items, gift cards bought or redeemed, and codes containing UNI, STUB or MIL earn nothing",
+    "Pandora": "jewelry accessories, gift cards bought or redeemed, and codes containing UNI, STUB or MIL earn nothing",
 }
 
 

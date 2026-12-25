@@ -1,13 +1,13 @@
 ---
 title: How does the Chase Sapphire Reserve StubHub credit work, and what counts?
 slug: chase-sapphire-reserve-stubhub-credit-how-it-works
-description: Read Dec 7, 2026: up to $150 a half-year back on StubHub and viagogo tickets through 2027. {{until:2026-12-31|The July to December $150 ends Dec 31, no rollover.|The January to June $150 ends June 30, no rollover.}}
+description: Read Dec 25, 2026: up to $150 a half-year back on StubHub and viagogo tickets through 2027. {{until:2026-12-31|The July to December $150 ends Dec 31, no rollover.|The January to June $150 ends June 30, no rollover.}}
 topic: chase
 cta: chase
-checked: 2026-12-07
+checked: 2026-12-25
 ---
 
-The Sapphire Reserve pays back up to $150 from January to June and up to $150 from July to December on purchases made directly with StubHub or viagogo, through December 31, 2027. You activate it once in your Chase account before buying, and whatever you do not use in a half-year is gone, so what is left of this year's July to December $150 has to be used by December 31, 2026 (Chase's guide, re-read December 7, 2026).
+The Sapphire Reserve pays back up to $150 from January to June and up to $150 from July to December on purchases made directly with StubHub or viagogo, through December 31, 2027. You activate it once in your Chase account before buying, and whatever you do not use in a half-year is gone, so what is left of this year's July to December $150 has to be used by December 31, 2026 (Chase's guide and terms, re-read December 25, 2026).
 
 This page is information, not financial advice. The card's other credits are on [the full credits page](/chase-sapphire-reserve-credits-real-value/); this page covers only StubHub.
 

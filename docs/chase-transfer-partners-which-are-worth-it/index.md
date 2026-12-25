@@ -1,7 +1,7 @@
 # Which Chase transfer partners are worth using, and which rarely are?
 
 Source: https://itsworththefee.com/chase-transfer-partners-which-are-worth-it/
-Facts checked: 2026-11-20
+Facts checked: 2026-12-25
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
 Of Chase's 16 transfer partners, Hyatt, Virgin Atlantic, Air Canada Aeroplan, Flying Blue and the Avios programs are the ones published valuations put clearly above the 1 cent a point is worth in Chase Travel. Marriott, IHG and Wyndham are valued below 1 cent, so a transfer to them usually loses value unless a bonus is running.
@@ -16,24 +16,24 @@ Transfers are 1 to 1 in blocks of 1,000 points. The one exception is Hyatt from 
 
 Cathay Pacific Asia Miles and Qantas Frequent Flyer were added on November 18, 2026, which brought the count to 16.
 
-## The partners, with The Points Guy's November 2026 values
+## The partners, with The Points Guy's December 2026 values
 
 | Partner | Ratio | Value of one partner point | What that gives per Chase point |
 |---|---|---|---|
 | World of Hyatt (from Sapphire Reserve) | 1 : 1 | 1.65 cents | 1.65 cents |
 | World of Hyatt (from Sapphire Preferred) | 4 : 3 | 1.65 cents | About 1.24 cents |
 | Virgin Atlantic Flying Club | 1 : 1 | 1.5 cents | 1.5 cents |
-| Air Canada Aeroplan | 1 : 1 | 1.45 cents | 1.45 cents |
+| Air Canada Aeroplan | 1 : 1 | 1.4 cents | 1.4 cents |
 | Air France-KLM Flying Blue | 1 : 1 | 1.45 cents | 1.45 cents |
 | British Airways, Iberia, Aer Lingus (Avios) | 1 : 1 | 1.35 cents | 1.35 cents |
 | JetBlue TrueBlue | 1 : 1 | 1.35 cents | 1.35 cents |
 | Cathay Pacific Asia Miles | 1 : 1 | 1.3 cents | 1.3 cents |
-| Qantas Frequent Flyer | 1 : 1 | 1.3 cents | 1.3 cents |
+| Qantas Frequent Flyer | 1 : 1 | 1.25 cents | 1.25 cents |
 | Singapore KrisFlyer | 1 : 1 | 1.25 cents | 1.25 cents |
 | Southwest Rapid Rewards | 1 : 1 | 1.25 cents | 1.25 cents |
 | United MileagePlus | 1 : 1 | 1.2 cents | 1.2 cents |
-| Marriott Bonvoy | 1 : 1 | 0.75 cents | 0.75 cents |
-| IHG One Rewards | 1 : 1 | 0.6 cents | 0.6 cents |
+| Marriott Bonvoy | 1 : 1 | 0.7 cents | 0.7 cents |
+| IHG One Rewards | 1 : 1 | 0.55 cents | 0.55 cents |
 | Wyndham Rewards | 1 : 1 | 0.55 cents | 0.55 cents |
 
 These are one site's estimates of an average, not prices. A single award can come out far above or below them. The 4 to 3 Hyatt figure is this page's arithmetic: 1.65 cents times three quarters.
@@ -48,14 +48,14 @@ These are one site's estimates of an average, not prices. A single award can com
 
 ## Partners that rarely are
 
-- **Marriott, IHG and Wyndham.** At 0.55 to 0.75 cents, the same points buy more as a plain Chase Travel booking. AwardWallet says of IHG that transfers are generally not a good deal.
+- **Marriott, IHG and Wyndham.** At 0.55 to 0.7 cents, the same points buy more as a plain Chase Travel booking. AwardWallet says of IHG that transfers are generally not a good deal.
 - **Singapore KrisFlyer** adds fuel surcharges on some flights, and transfers take a day or two, so a seat can go while you wait.
 
 ## Where sources disagree
 
 - **Wyndham.** The Points Guy values a point at 0.55 cents. AwardWallet's users report 1.33 cents on average, and more at some all-inclusive resorts.
-- **Marriott.** The Points Guy says 0.75 cents; AwardWallet's users average 0.93 cents.
-- **Transfer bonuses.** As read on December 22, 2026, AwardWallet and Frequent Miler listed one: 40% to Virgin Atlantic, through December 30, 2026. Three others have ended: 30% to the Avios programs on December 1, 80% to IHG and 30% to Wyndham on December 3. None was confirmed on a Chase page. With an 80% bonus, IHG came to about 1.08 cents per Chase point at The Points Guy's value. Check the transfer screen for the ratio that applies to you.
+- **Marriott.** The Points Guy says 0.7 cents; AwardWallet's users average 0.93 cents.
+- **Transfer bonuses.** As read on AwardWallet on December 25, 2026, and on Frequent Miler on December 22, there was one: 40% to Virgin Atlantic, through December 30, 2026. Three others have ended: 30% to the Avios programs on December 1, 80% to IHG and 30% to Wyndham on December 3. None was confirmed on a Chase page. With an 80% bonus, IHG came to about 1.08 cents per Chase point at The Points Guy's November value of 0.6 cents. Check the transfer screen for the ratio that applies to you.
 
 ## Who should skip transfers
 
@@ -78,7 +78,7 @@ No. Sources agree that transfers are final, so find the award seat or room first
 
 ## Sources
 
-- [The Points Guy: monthly valuations, November 2026](https://thepointsguy.com/loyalty-programs/monthly-valuations/)
+- [The Points Guy: monthly valuations, December 2026](https://thepointsguy.com/loyalty-programs/monthly-valuations/)
 - [The Points Guy: Chase transfer partners](https://thepointsguy.com/loyalty-programs/chase-ultimate-rewards-transfer-partners/)
 - [The Points Guy: Chase adds Cathay Pacific and Qantas](https://thepointsguy.com/news/chase-cathay-pacific-qantas-transfer-partners)
 - [AwardWallet: Chase adds Qantas and Cathay](https://awardwallet.com/news/chase-ultimate-rewards/chase-adds-qantas-cathay-transfer-partners/)

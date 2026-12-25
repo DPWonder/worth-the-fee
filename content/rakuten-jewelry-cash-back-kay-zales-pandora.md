@@ -52,7 +52,7 @@ Kay's Rakuten terms, read {{terms:Kay Jewelers}}: Gold Exchange, credit applicat
 
 - **Jared:** protection plans, Gold Exchange, gift cards and everything by Pandora, Alex and Ani, and John Hardy earn nothing.
 - **Zales:** gift cards (bought or used to pay), warranties and protection plans earn nothing, and a coupon code not listed on Rakuten voids the cash back.
-- **Pandora, its own store:** limited-time, last-chance and final-sale items, gift cards (bought or used to pay) and orders with a code containing UNI, STUB or MIL earn nothing; another code not listed on Rakuten may void the cash back.
+- **Pandora, its own store:** jewelry accessories, gift cards (bought or used to pay) and orders with a code containing UNI, STUB or MIL earn nothing; another code not listed on Rakuten may void the cash back.
 
 ## Who should skip it
 

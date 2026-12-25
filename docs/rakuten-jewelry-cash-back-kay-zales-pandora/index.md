@@ -47,11 +47,11 @@ Cash back is paid on the price after discounts, before tax and shipping. The pri
 
 ## The terms
 
-Kay's Rakuten terms, read December 25, 2026: Gold Exchange, credit applications and gift cards earn nothing, and a coupon code not listed on Rakuten may void the cash back. The other three, read December 24, 2026:
+Kay's Rakuten terms, read December 25, 2026: Gold Exchange, credit applications and gift cards earn nothing, and a coupon code not listed on Rakuten may void the cash back. The other three, read December 25, 2026:
 
 - **Jared:** protection plans, Gold Exchange, gift cards and everything by Pandora, Alex and Ani, and John Hardy earn nothing.
 - **Zales:** gift cards (bought or used to pay), warranties and protection plans earn nothing, and a coupon code not listed on Rakuten voids the cash back.
-- **Pandora, its own store:** limited-time, last-chance and final-sale items, gift cards (bought or used to pay) and orders with a code containing UNI, STUB or MIL earn nothing; another code not listed on Rakuten may void the cash back.
+- **Pandora, its own store:** jewelry accessories, gift cards (bought or used to pay) and orders with a code containing UNI, STUB or MIL earn nothing; another code not listed on Rakuten may void the cash back.
 
 ## Who should skip it
 

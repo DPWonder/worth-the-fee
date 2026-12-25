@@ -9,7 +9,7 @@ checked: 2026-12-01
 
 BeFrugal's sign-up bonus is $10, and it is earned by cash back, not by joining: as read on December 1, 2026, its refer-a-friend page says a referred new member gets the $10 once they earn $10 in cash back, and the bonus terms on its general join form say $20 in cash back within one year. Cash back from 110 listed stores (the list of December 22, 2026), from its Gift Card Mall and from BeFrugal Rewards does not count toward either figure.
 
-This page is information, not financial advice. The button on this page is this site's own refer-a-friend link; if you join through it and earn $10 or more in cash back within 365 days, the person who runs this site gets a $15 bonus from BeFrugal (its refer-a-friend page, read December 4, 2026).
+This page is information, not financial advice. The button on this page is this site's own refer-a-friend link; if you join through it and earn $10 or more in cash back within 365 days, the person who runs this site gets a $10 bonus from BeFrugal (its refer-a-friend page, read December 25, 2026; on December 4 it said $15).
 
 The referral link itself is on [the BeFrugal referral link, December 2026](/befrugal-referral-link-december-2026/).
 
@@ -49,7 +49,7 @@ Rates change daily. A store shown as "up to" a rate pays less in some categories
 | Cash back from the 110 stores on its exclusions list, effective December 22, 2026 | Bonus exclusions page |
 | Earnings from the BeFrugal Gift Card Mall | Bonus exclusions page and terms |
 | Earnings from BeFrugal Rewards | Bonus exclusions page |
-| Bonuses and earnings from non-purchase activity | Refer-a-friend terms, in the rule for the referrer's $15; for the new member's $10, not confirmed |
+| Bonuses and earnings from non-purchase activity | Refer-a-friend terms, in the rule for the referrer's bonus; for the new member's $10, not confirmed |
 | An order that is returned, exchanged or changed after it is placed | Cash Back FAQ: this "may void" the cash back |
 | An order paid with a gift card, at most stores | Cash Back FAQ |
 | An order using a coupon not posted on BeFrugal | Cash Back FAQ: cash back is not guaranteed |

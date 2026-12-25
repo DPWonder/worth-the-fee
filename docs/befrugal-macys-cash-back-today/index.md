@@ -16,7 +16,7 @@ BeFrugal's standard rate for Macy's, up to 10%, is one line of a longer list. It
 | 5% | $5.00 | All other items |
 | 3% | $3.00 | Big Ticket Items: Furniture, Mattresses, & Beds |
 
-The names in the table are BeFrugal's own. By BeFrugal's terms, read December 23, 2026, furniture, mattresses and beds earn 3%. Items of other sellers, Apple products, shoes by Finish Line and sunglasses by Sunglass Hut earn nothing. A rate can change within a day, so what the page shows when you activate is what counts.
+The names in the table are BeFrugal's own. By BeFrugal's terms, read December 25, 2026, furniture, mattresses and beds earn 3%. Gift cards, items of other sellers, Apple products, shoes by Finish Line, sunglasses by Sunglass Hut and some brands sold in its departments earn nothing. A rate can change within a day, so what the page shows when you activate is what counts.
 
 ## BeFrugal and Rakuten at Macy's on December 25, 2026
 

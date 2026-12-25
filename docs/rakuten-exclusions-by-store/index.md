@@ -38,7 +38,7 @@ The 112 stores in alphabetical order, each with the day its terms were read and 
 | Brooks Brothers | Dec 25 | Gift cards and e-gift cards earn nothing. |
 | Cabela's | Dec 4 | Firearms, ammunition, gift cards, business orders and boating center items earn nothing. |
 | Canon | Dec 10 | A list of named cameras and lenses, gift cards, reseller orders and Canon business orders earn nothing. |
-| Carhartt | Dec 24 | Carhartt Reworked and Carhartt Company Gear purchases earn nothing. |
+| Carhartt | Dec 25 | Carhartt Reworked, Work in Progress and Carhartt Company Gear purchases earn nothing. |
 | Carter's | Dec 25 | Gift cards earn nothing, and only orders on Carter's US site earn. |
 | Casper | Dec 8 | The Glow Light earns nothing, and cash back on a mattress posts after the 100-night trial ends. |
 | Champs Sports | Dec 4 | 5 or more of one item, resale orders and several Nike, Jordan and New Balance lines earn nothing. |

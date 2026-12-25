@@ -68,9 +68,9 @@ Twelve set a quantity limit. Some name it: Tarte excludes 6 or more units of one
 
 ## Does clearance or final sale earn Rakuten cash back?
 
-At most stores yes, by their terms. It earns nothing at eight of the 235 stores whose Rakuten terms this site read from December 20 to 23, 2026: [Academy Sports](/rakuten-academy-sports-cash-back-how-it-works/) (clearance, sale items, Hot Deals), [H&M](/rakuten-hm-cash-back-how-it-works/) (sale items), [Stanley](/rakuten-stanley-cup-cash-back-vs-yeti/) (Last Call, some sale items), Jos. A. Bank and Men's Wearhouse (clearance), Birkenstock (Last Chance), Pandora (Limited Time, Last Chance, Final Sale) and Zappos (Final Sale more than 50% off).
+At most stores yes, by their terms. It earns nothing at seven of the 235 stores whose Rakuten terms this site read from December 20 to 25, 2026: [Academy Sports](/rakuten-academy-sports-cash-back-how-it-works/) (clearance, sale items, Hot Deals), [H&M](/rakuten-hm-cash-back-how-it-works/) (sale items), [Stanley](/rakuten-stanley-cup-cash-back-vs-yeti/) (Last Call, some sale items), Jos. A. Bank and Men's Wearhouse (clearance), Birkenstock (Last Chance) and Zappos (Final Sale more than 50% off).
 
-The other 227 do not name clearance or final sale. Cash back is then figured on the price after the discount, unless a store rules discounted orders out, as The North Face does. Men's Wearhouse contradicts itself: its rate list gave clearance 2% on December 23. An outside coupon code may void cash back anywhere.
+The other 228 do not name clearance or final sale. Cash back is then figured on the price after the discount, unless a store rules discounted orders out, as The North Face does. Men's Wearhouse contradicts itself: its rate list gave clearance 2% on December 23. An outside coupon code may void cash back anywhere.
 
 BeFrugal, another cash back site, is stricter about it. By its terms, read December 23, 2026, clearance earns nothing at American Eagle, Casper, Fanatics, GameStop, Lids, the NBA Store and the NFL Shop, clearance and sale items at Neiman Marcus, sale items at Anthropologie, items marked down by half or more at Foot Locker, Champs Sports and Shopbop, and by 40% or more at Skechers.
 
@@ -83,7 +83,7 @@ Outlet and refurbished goods, same reading:
 | [Dyson](/rakuten-dyson-cash-back-how-it-works/) | Refurbished items |
 | [Nike](/rakuten-nike-cash-back-how-it-works/) | Refurbished shoes |
 | [The North Face](/rakuten-the-north-face-cash-back-how-it-works/) | The North Face Renewed, orders with a promotional discount |
-| Carhartt | Carhartt Reworked |
+| Carhartt | Carhartt Reworked, Work in Progress |
 | [PlayStation Direct](/rakuten-cash-back-on-ps5-switch-xbox-consoles/) | Consoles, new or refurbished |
 
 [Apple](/rakuten-apple-cash-back-how-it-works/) is the other way round: its refurbished products earn, a new iPhone or Mac does not.
@@ -132,7 +132,7 @@ Usually not. 307 of the 414 stores whose terms this site has read name them as e
 Yes. 23 of 75 stores say an outside code voids it and 32 say it may.
 
 **Does clearance or final sale earn Rakuten cash back?**
-At most stores yes, by their terms. Not at Academy Sports (clearance, sale items), H&M (sale items), Stanley (Last Call), Jos. A. Bank or Men's Wearhouse (clearance), Birkenstock (Last Chance), Pandora (Limited Time, Last Chance, Final Sale) or Zappos (Final Sale more than 50% off), read December 20 to 23, 2026.
+At most stores yes, by their terms. Not at Academy Sports (clearance, sale items), H&M (sale items), Stanley (Last Call), Jos. A. Bank or Men's Wearhouse (clearance), Birkenstock (Last Chance) or Zappos (Final Sale more than 50% off), read December 20 to 25, 2026.
 
 ## Sources
 

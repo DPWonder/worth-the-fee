@@ -27,7 +27,7 @@ All of them {{until:2026-12-26|are|were}} reported at 10% on Rakuten for Decembe
 
 From each store's own terms on its Rakuten page, as they stood on {{terms:Adidas|Birkenstock|Carter's|Dermstore|Fenty Beauty|Hotels.com|Hydro Flask|Kendra Scott|Macy's|Pandora|Tory Burch|Under Armour}}:
 
-- **Last-chance items:** at Pandora, Limited Time, Last Chance and Final Sale items earn nothing; at Birkenstock, Last Chance items. In a sale after Christmas, look for these words on the item's page.
+- **Last-chance items:** at Birkenstock, Last Chance items earn nothing. Pandora's terms ruled out Limited Time, Last Chance and Final Sale items until December 24; read December 25, 2026, they no longer name them and rule out jewelry accessories instead. In a sale after Christmas, look for these words on the item's page.
 - **Birkenstock and Pandora at Macy's:** both brands earn nothing there; their own stores are on the list. Apple, Hugo Boss, Marc Jacobs, shoes by Finish Line, sunglasses, books and fitness items earn nothing at Macy's either. Furniture, mattresses, electronics and marketplace items at Macy's earn 1.5%.
 - **Coupon codes:** at Hotels.com any code takes the cash back away. At Carter's and Under Armour a code that is not listed on Rakuten does; at Adidas, Birkenstock, Hydro Flask, Kendra Scott, Pandora and Tory Burch it may. Codes with UNI, STUB or MIL in them always do at Pandora.
 - **Rewards:** at Dermstore the part paid with rewards earns nothing; at Birkenstock an order on which rewards are redeemed; at Macy's the part paid with Star Dollars.
@@ -98,7 +98,7 @@ About as long as the event behind it. This site compares each store's rate with 
 By the report of Upgraded Points: {{reported:2026-12-26:stores}}.{{until:2026-12-26| The rate on the store's Rakuten page at the moment of the click decides.|}}
 
 **Do clearance items earn Rakuten cash back after Christmas?**
-That is up to each store's terms. Of the 12 stores on the list whose terms were read, two leave such items out: Pandora (Limited Time, Last Chance and Final Sale items) and Birkenstock (Last Chance items). BeFrugal is stricter: by its terms, clearance earns nothing at American Eagle, Fanatics, GameStop, the NBA Store and the NFL Shop, among others, and items marked down by half or more earn nothing at Foot Locker and Champs Sports.
+That is up to each store's terms. Of the 12 stores on the list whose terms were read, one leaves such items out: Birkenstock (Last Chance items). Pandora did, too, until December 24; its terms read December 25, 2026 no longer name them. BeFrugal is stricter: by its terms, clearance earns nothing at American Eagle, Fanatics, GameStop, the NBA Store and the NFL Shop, among others, and items marked down by half or more earn nothing at Foot Locker and Champs Sports.
 
 ## Sources
 
