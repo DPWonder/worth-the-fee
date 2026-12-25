@@ -5,7 +5,7 @@ description: {{joined:desc}}
 topic: rakuten
 cta: rakuten
 checked: 2026-12-23
-second_reader:
+second_reader: 2026-12-25
 ---
 
 {{joined:answer}}
@@ -18,15 +18,15 @@ Your offer is the one of the day you joined. {{joined:yours}} Rakuten's referral
 
 {{joined:left}}
 
-1. Start at Rakuten's site, app or browser extension each time, and open the store from there. What each store pays: [Rakuten's rates today](/rakuten-cash-back-rates-today-by-store/).
-2. Pay for it yourself. Amazon.com orders, most gift cards, and orders that are returned, canceled or exchanged do not count: [what counts, in full](/rakuten-bonus-qualifying-purchase-what-counts/).
+1. {{joined:stepa}} What each store pays: [Rakuten's rates today](/rakuten-cash-back-rates-today-by-store/).
+2. {{joined:stepb}} [what counts, in full](/rakuten-bonus-qualifying-purchase-what-counts/).
 {{joined:wait}}
 
 {{joined:table}}
 
 The table counts the day you joined as the first day, so that you do not miss the last one by a day.
 
-## I want to join in January 2027
+## {{joined:joinhead}}
 
 {{joined:joining}}
 
@@ -67,7 +67,7 @@ Every amount since 2020, with who reported it: [the history of the Rakuten sign-
 {{joined:qa}}
 
 **I joined Rakuten on December 30, 2026. How long do I have to earn the bonus?**
-Until {{joined:buyby}}, counting the day you joined as the first: the last day for purchases of at least {{joined:buyfor}} in items that earn cash back. What Rakuten offers in January does not change it.
+Until {{joined:buyby}}, counting the day you joined as the first: the last day for purchases of at least {{joined:buyfor}} in items that earn cash back.{{joined:passed}} What Rakuten offers later does not change it.
 
 **Is there a Rakuten referral link for January 2027?**
 Yes, the button on this page is one. It opens Rakuten's join page, and the amount shown there is the one that applies; Rakuten's public page showed {{joined:now}} when read on {{joined:day}}. There is no code to type in.

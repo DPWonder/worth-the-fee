@@ -271,7 +271,7 @@ def words(rows=None):
         keep = f"<strong>Joined in December?</strong> Your last day to buy has passed; for the {nth} it was {short(buy)}."
     elif split:
         oneday = until["day"] == split["day"]      # both were read on the same day
-        keep = f"<strong>Joined {'before' if oneday else 'by'} {short(until['day'])}?</strong> You keep {kept(until, split)}"
+        keep = f"<strong>Joined through a member's link before {short(until['day'])}?</strong> You keep {kept(until, split)}"      # on that day itself the change may have come after the reading
         if split["day"] > d30 and not not30:      # the change was read on December 31
             to = split["now"] if split["now"] != until["now"] else f"{split['now']} after {split['spend']} in {split['days']} days"
             keep += f"; {on30}. " + (f"On the 31st: {until['now']}, then {to}." if oneday else f"On December 31 it was {to}.")
@@ -280,7 +280,7 @@ def words(rows=None):
                      f"{of30['now']} after {of30['spend']}, by {short(buy)}" if of30["spend"] != until["spend"] else f"{of30['days']} days: spend {of30['spend']} by {short(buy)}")
             keep += f". <strong>On {short(d30)}?</strong> {other}."
     elif later and terms(jan) == terms(dec):      # the offer changed after January: everybody who joined in January keeps the old one as well
-        keep = f"<strong>Joined in December or January?</strong> You keep {kept(dec, r)}; {on30.replace(f'the {nth}', short(d30))}."
+        keep = f"<strong>Joined through a member's link in December or January?</strong> You keep {kept(dec, r)}; {on30.replace(f'the {nth}', short(d30))}."
     else:
         keep = f"<strong>Joined in December through a member's link?</strong> You keep {kept(dec, r)}; {on30}."
     (e1, p1), (e2, p2) = pay_days(r["day"])
@@ -298,10 +298,11 @@ def words(rows=None):
         opened = f"- Whether the offer stays as it is until {end}. Rakuten's terms say it may be changed or ended at any time."
     else:
         opened = ("- Which last day Rakuten names next, and whether the amount stays. After the period that ended on September 30, 2026, its page still showed the old last day on "
-                  "October 1; the new period was reported on October 2 and dated from October 1.")
+                  "October 1; the new period was reported on October 2 and dated from October 1."
+                  + ("" if ahead else f"\n- What Rakuten counts for somebody who joins after {end} and before its page names a new last day. The amount on the page you join from is the one to go by."))
     qa = (f"As read on {day}, {r['now']} after {r['spend']} of qualifying purchases within {window}, for a new member who joins through a member's link" + (f" by {end}." + ("" if up else " What Rakuten offers after that is not posted yet.") if ahead else
           f". The period for joining that Rakuten's page names had ended on {end}, and no new last day was posted when it was read.") + was)
-    if later:
+    if later or r["day"] >= FEBRUARY:
         qa = f"{jan['now']} after {jan['spend']} of purchases within {jan['days']} days, as last read in that month on {long(jan['day'])}. {qa.replace(was, '')}"
     desc = fit(160, desc, desc.replace("Enter your day: last day to buy, first payment.", "Your last day to buy, by day."), f"Read {day}: {r['now']} after {r['spend']} of purchases. Your last day to buy and first payment, by the day you joined.")
     at = lambda x: long(x["day"]) + (hour(x) if split and split["day"] == until["day"] else "")
@@ -311,6 +312,11 @@ def words(rows=None):
                       f"In December 2026 Rakuten's page showed {say(dec)}, last read then on {long(until['day'])}."),
             "left": (f"For everybody who joined in December the last day to buy has passed. What counted was orders with at least {need} of items that earn cash back:" if over else
                      f"What is left is one order, or several, with at least {need} of items that earn cash back:"),
+            "joinhead": "I want to join now" if r["day"] >= FEBRUARY else "I want to join in January 2027", "passed": " That day has passed." if over else "",
+            "stepa": ("Orders for which the member had opened the store from Rakuten's site, app or browser extension." if over else
+                      "Start at Rakuten's site, app or browser extension each time, and open the store from there."),
+            "stepb": ("Orders the member paid for. Amazon.com orders, most gift cards, and orders that were returned, canceled or exchanged did not count:" if over else
+                      "Pay for it yourself. Amazon.com orders, most gift cards, and orders that are returned, canceled or exchanged do not count:"),
             "wait": "" if over else "3. Do not wait for the last day. An order that falls through leaves no time for another one.",
             "changes": ("A change after the day you joined is for people who join later." if split else
                         f"The {r['now']} after {r['spend']}{f' within {window}' if r['days'] != dec['days'] else ''} that the page shows now is for people who joined later." if apart else
@@ -437,10 +443,10 @@ for(k=0;k<S.length;k++)if(J>=mk(S[k].a))i=k;
 s=S[i];n=S[i+1];q=S[i-1];z=mk(s.z);
 if(q&&mk(q.z)===J)two=[q,s];else if(n&&J>z&&!(J<Y&&mk(n.a)>=Y))two=[s,n];
 var by=offer(s)+' through a member\'s link'+(J<z?'':(J===z?', as read on ':', as last read on ')+say(z))+'.';L=J+((two?Math.min(two[0].d,two[1].d):s.d)-1)*W;
-if(E&&J>E)m=['Your offer: not known here. The last day to join that Rakuten\'s page named, read '+say(mk(S[S.length-1].z))+', is '+say(E)+'. <a href="/rakuten-sign-up-bonus-today/">The bonus as last read</a>'];
+if(E&&J>E&&mk(S[S.length-1].z)<=E)m=['Your offer: not known here. The last day to join that Rakuten\'s page named, read '+say(mk(S[S.length-1].z))+', is '+say(E)+'. <a href="/rakuten-sign-up-bonus-today/">The bonus as last read</a>'];
 else{m.push('Your offer: '+(old?'the one shown on the day you joined. This page starts with October 1, 2026; <a href="/rakuten-sign-up-bonus-history/">the earlier amounts</a>.':
 two?'the amount on the page you joined from. Rakuten\'s page showed '+offer(two[0])+(two[0]===q?' and later that day ':' when read on '+say(z)+', ')+offer(two[1])+(two[0]===q?'.':' on '+say(mk(n.a))+'.'):
-J<Y?by+' What January brings does not change it.':E&&!(G&&J<=G)?by:
+J<Y?by+' What Rakuten offers later does not change it.':E&&J<=E&&!(G&&J<=G)?by:
 'the amount on the page you join from. Rakuten\'s page showed '+offer(s)+' when read on '+say(G&&J<=G?Math.min(G,z):z)+', with no new last day.'));
 if(L>=T){m.push('Last day to buy: '+say(L)+'.');m.push('Paid: an order '+(J>T?'on the day you join':'today')+' '+paid(Math.max(J,T))+'.');
 if(J<T&&paid(J)!==paid(T))m.push('Bought on the day you joined: '+paid(J)+'.');}

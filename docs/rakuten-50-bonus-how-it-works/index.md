@@ -89,7 +89,7 @@ The $50 of purchases has to earn cash back, so the store matters. The sums use t
 
 A headline rate is the store's highest; some categories earn less or nothing, and rates change within days. Every store read this morning is on [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/), and [the stores at their highest rate today](/rakuten-stores-at-highest-rate-today/) shows which ones stand above their usual.
 
-A member who joins on December 23, 2026 has until about March 23, 2027 to reach the $50; one who joins on the offer's last day, December 31, 2026, has until about March 31, 2027.
+A member who joins on December 23, 2026 has until about March 23, 2027 to reach the $50; one who joins on the offer's last day, December 31, 2026, has until about March 31, 2027 (March 30 if the day you join counts as the first of the 90, which is not confirmed).
 
 ## What makes it fail
 

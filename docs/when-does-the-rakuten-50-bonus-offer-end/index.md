@@ -28,7 +28,7 @@ Whether the day of joining counts as the first of the 90 days is not confirmed.
 
 ## What the end date does and does not cover
 
-The offer period is a period for joining. Rakuten's referral FAQ says the new member gets "the bonus that was available on day of sign up." A person who joins on the last day, December 31, 2026, has until about March 31, 2027 to make the purchases.
+The offer period is a period for joining. Rakuten's referral FAQ says the new member gets "the bonus that was available on day of sign up." A person who joins on the last day, December 31, 2026, has until about March 31, 2027 to make the purchases (March 30 if the day you join counts as the first of the 90, which is not confirmed).
 
 The end date does not move the payment. A bonus is confirmed at the same time as the cash back on the order that earned it, typically 3 to 14 weeks, and paid on Rakuten's next quarterly date; see [how the sign-up and referral bonuses work](/rakuten-50-bonus-how-it-works/).
 
