@@ -44,7 +44,7 @@ Read on December 24, 2026: Blue Cash Everyday, Hilton Honors and Delta SkyMiles 
 
 - **What pays more in special places:** 7 points per dollar at Hilton, 2 miles with Delta, 10% in all at Rakuten Dining, and at Albertsons forU the 3% on streaming and utilities.
 - **Whose supermarket it is.** Albertsons forU counts with 1% there. The line under it says what it pays if all your groceries come from its own stores.
-- **What counts as a supermarket or an online order.** Each card's own terms decide. At Amex, warehouse clubs and superstores generally [do not count as supermarkets](/amex-blue-cash-preferred-vs-everyday/).
+- **What counts as a supermarket or an online order.** Each card's own terms decide. At Amex, warehouse clubs and superstores generally [do not count as supermarkets](/amex-blue-cash-preferred-vs-everyday/); the same page says what counts as online.
 - **Purchases abroad.** Hilton Honors and Delta SkyMiles Blue have no fee for them, Blue Cash Everyday takes 2.7%. For Rakuten's own card Doctor of Credit writes that there seems to be none. For the other two it is not confirmed.
 - **Cash back from Rakuten and sites like it.** It [comes on top of what a card pays](/rakuten-stack-with-credit-card-rewards/), so it is left out for all of them alike.
 - **Extras,** such as the Disney streaming credit of Blue Cash Everyday.

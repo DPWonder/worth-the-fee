@@ -60,6 +60,8 @@ In the first year the Preferred has no annual fee, so it is ahead at any grocery
 
 **Online shopping.** This goes the other way. The Everyday earns 3% at US online retailers on up to $6,000 a year, and the Preferred earns 1%. Each $1,000 of online shopping is worth $20 more on the Everyday. A household that spends $3,000 a year online gives up $60 by choosing the Preferred, which pushes the grocery break-even up to about $5,167 a year (($95 + $60) ÷ 0.03).
 
+**What counts as online.** Goods you buy and pay for on the website or in the app of a US store, as two card sites explain it (read December 25, 2026). An order paid for in the store does not count, nor does a phone wallet at the till, a buy-now-pay-later plan, travel or a service. Both name Amazon and Walmart.com among the stores that count. For most other stores there are only single reports: at Doctor of Credit, readers wrote in December 2026 that Nordstrom.com and Sephora.com paid 3%. With PayPal the reports differ. What the store reports to Amex decides, and Amex's own terms were not read for this page, so look at the first statement.
+
 **Gas.** Both earn 3%. The Everyday's rate stops at $6,000 a year; the Preferred's has no stated cap.
 
 ## What counts as a US supermarket
@@ -96,6 +98,9 @@ No. Warehouse clubs and superstores generally are not counted as US supermarkets
 
 ## Sources
 
+- [Best No Annual Fee Credit Card: online shopping](https://bestnoannualfeecreditcard.com/best-for-online-shopping)
+- [The Money Manual: Blue Cash Everyday review](https://www.themoneymanual.com/amex-blue-cash-everyday-review/)
+- [Doctor of Credit: which online retailers earn 3%](https://www.doctorofcredit.com/which-online-retailers-earn-3-with-american-express-blue-cash-everyday-card/)
 - [CNBC Select: Blue Cash Everyday vs. Blue Cash Preferred](https://www.cnbc.com/select/amex-blue-cash-everyday-vs-preferred/)
 - [One Mile at a Time: Blue Cash Preferred review](https://onemileatatime.com/reviews/credit-cards/american-express/blue-cash-preferred-card/)
 - [The Points Guy: Blue Cash Preferred vs. Blue Cash Everyday](https://thepointsguy.com/credit-cards/american-express/credit-card-showdown-amex-blue-cash-preferred-vs-everyday/)
