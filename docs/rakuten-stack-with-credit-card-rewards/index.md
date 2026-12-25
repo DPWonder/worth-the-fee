@@ -112,7 +112,7 @@ Rakuten's part is the same whatever you pay with, so the difference is the card'
 
 [Amex's Blue Cash Everyday](/amex-blue-cash-referral-link-december-2026/) has no annual fee. Its 3% is for what Amex counts as U.S. online retail and does not depend on Rakuten, so it also counts at online stores that pay nothing there (AwardWallet's list, read December 23, 2026). Against a 2% card it is worth $1 more on $100, at most $60 a year. Rakuten's own card adds more on Rakuten orders; we have not read its annual fee. We earn only if you get the first through our link.
 
-**Not for you** if you carry a balance or your card already pays 3% online. Plan on it only for orders after Christmas: the card comes by mail.
+**Not for you** if you carry a balance or your card already pays 3% online. Plan on it only for later orders: the card comes by mail.
 
 ## Steps that keep tracking intact
 

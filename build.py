@@ -35,6 +35,7 @@ import extras_search
 import extras_tools
 import extras_order
 import extras_code
+import extras_nofee
 import next_terms
 import raises
 import og
@@ -1028,6 +1029,7 @@ def live_tokens(text, where=""):
     text = extras_gift.tokens(text, where)   # which stores pay nothing on what is paid with a gift card (owner 2026-12-23)
     text = extras_fsa.tokens(text)   # how many FSA plans name which day (owner 2026-12-23)
     text = extras_code.tokens(text, where)   # what the terms of the stores we have read say about promo codes: counts, lists, the table of the day (owner 2026-12-23)
+    text = extras_nofee.tokens(text, where)   # Amex cards with no annual fee: their offers and rates (owner 2026-12-23)
     text = terms_seen.tokens(text)   # the newest morning on which a store's terms were still the text a person compared with the page (owner 2026-12-23)
     text = item_tokens(chase_tokens(amex_tokens(until_tokens(text, where), where), where), where)
     text = bonus_tokens(card_tokens(wait_tokens(bf_tokens(text, where), where), where), where)
@@ -3074,6 +3076,7 @@ AMEX_WORDS = {
                  'The button opens on the Platinum Card, which costs $895 a year: '
                  'press "View Cards with Referral Offers" there and choose Blue Cash Everyday.',
 }
+extras_nofee.own(AMEX_NO_FEE, AMEX_CARD, AMEX_BOX, AMEX_WORDS)   # the page about every card without a fee: our link leads to one of them
 AMEX_DAY_RULES = ("Days: Doctor of Credit's [year-end checklist](https://www.doctorofcredit.com/year-end-credit-card-checklist-for-2026-travel-credits-spend-reset-application-strategy-more/) and its "
                   "[list of instant card numbers](https://www.doctorofcredit.com/list-of-credit-cards-that-issue-an-instant-card-number/), and "
                   "[AwardWallet on instant card numbers](https://awardwallet.com/credit-cards/instant-approval-virtual-card-number/), all read December 23, 2026; "
@@ -3156,6 +3159,7 @@ def amex_words(slug):
 def amex_join(slug, note=""):
     """The Amex join line for the first screen of a referral page and of /amex-platinum/: who earns, the words of that page, the button, and for whom the card is wrong."""
     had = "if you have or had the Platinum Card: you may get no welcome offer. Or " if slug == "amex-once-per-lifetime-welcome-offer-rule" else ""
+    slug = AMEX_NO_FEE if slug == extras_nofee.SLUG else slug
     slug = AMEX_LINK_PAGE if slug in AMEX_OFFER_PAGES else slug
     no_fee = f'With no annual fee: <a href="{BASE}{AMEX_NO_FEE}/">Blue Cash Everyday</a>.'
     wrong = {AMEX_LINK_PAGE: f'if you would not use about $900 of its credits a year anyway: <a href="{BASE}{AMEX_FEW_FLIGHTS}/">the count for a few flights a year</a>. {no_fee}',
@@ -3678,6 +3682,8 @@ def qualify_html(pg):
 
 
 def calc_link(pg):
+    if pg["slug"] == extras_nofee.SLUG:   # nor have six cards without one
+        return ""
     if not ({"amex", "chase"} & set(pg["cta"])) or AMEX_FIRST and pg["slug"] == AMEX_NO_FEE:   # a card without a fee has none to work out
         return ""
     anchor = "#amex" if pg["cta"][0] == "amex" else "#preferred"
@@ -3795,6 +3801,7 @@ OWN_CARD = [(r"^amex-gold", "Amex's public page", "Amex's public Gold Card page"
             (r"^(?!.*preferred).*sapphire-reserve", "Chase's public page", "Chase's public Sapphire Reserve page", "https://creditcards.chase.com/rewards-credit-cards/sapphire/reserve")]
 OTHER_AMEX = [(' said "as high as', ' opened on the Platinum Card and said "as high as'),
               ("annual fee; yours may be lower.", "annual fee; yours may be lower, and another Amex card chosen from there has an offer of its own.")]
+OWN_CARD.append((f"^{extras_nofee.SLUG}$", *next(r for r in OWN_CARD if "blue-cash" in r[0])[1:]))
 # The words above the first button of this page stay as they are while it is watched; from its second button on it has the new ones. Undo: empty the set.
 AMEX_TOP_KEPT = {"rakuten-sign-up-bonus-as-amex-points"}
 AMEX_TOP_WAS = ('Amex shows you your own welcome offer before you apply. This referral page opens on the Platinum Card and says "as high as 175,000" Membership Rewards points for that card; '
@@ -4853,7 +4860,7 @@ rakuten-referral-bonus-not-showing-ineligible rakuten-referral-link-vs-signing-u
 # Owner 2026-12-23: a page added from December 24 through 28 stays closed to Googlebot until a person has opened it (then google-keep.txt names it) or until December 29,
 # because Google is looking at the trimmed site again in these days; without this line a new page of content/ would be open to it for its first week. Bing and the
 # assistants read it from the first minute. Undo: empty this set.
-GOOGLE_LATER = {"promo-code-or-cash-back"}
+GOOGLE_LATER = {"promo-code-or-cash-back", "amex-cards-with-no-annual-fee"}
 GOOGLE_DROP_E022 = {"rakuten-" + s + "-cash-back-how-it-works" for s in (
     "1-800-contacts", "1-800-petmeds", "aliexpress", "backcountry", "blue-apron", "bluemercury", "bobbi-brown", "brilliant-earth", "cabelas", "casper", "champs-sports", "clinique", "crate-and-barrel", "dermstore", "e-l-f-cosmetics", "estee-lauder", "eyebuydirect", "glossier", "golf-galaxy", "grubhub", "hey-dude", "hoka", "hollister", "iherb", "jd-sports")}
 
@@ -5802,6 +5809,8 @@ def related_html(pg, pages, k=6):
         score = lambda p: sum(math.log(len(pages) / df[w]) for w in mine & _title_words(p["title"]))
         if pg["slug"] not in EVENT_ENDS:
             taken |= {s for s, last in EVENT_ENDS.items() if last < date.today().isoformat()}
+        if pg["slug"] == AMEX_NO_FEE and date.today().isoformat() < "2027-01-05":   # in the test of the Amex button, read January 4: until then its cards stay as they are
+            taken.add(extras_nofee.SLUG)
         rest = sorted((p for p in pages if p["topic"] == pg["topic"] and p["slug"] not in taken), key=lambda p: (-score(p), p["slug"]))
         picks += rest[:k - len(picks)]
     if not picks:
@@ -6310,7 +6319,7 @@ def build():
     HOME_CARDS, HOME_PER_TOPIC = 8, 2
     picked, per_topic = [], {}
     # last in line, whatever its day: the page that the home page names under its buttons (extras_code.py, owner 2026-12-23)
-    for p in sorted(pages, key=lambda p: (p["slug"] != extras_code.SLUG, p.get("checked", ""), FIRST_PUBLISHED.get(p["slug"], ""), p["slug"]), reverse=True):
+    for p in sorted(pages, key=lambda p: (p["slug"] not in (extras_code.SLUG, extras_nofee.SLUG), p.get("checked", ""), FIRST_PUBLISHED.get(p["slug"], ""), p["slug"]), reverse=True):
         if per_topic.get(p["topic"], 0) < HOME_PER_TOPIC:
             per_topic[p["topic"]] = per_topic.get(p["topic"], 0) + 1
             picked.append(p)
@@ -6787,6 +6796,7 @@ b.addEventListener('click',function(){{try{{localStorage.setItem('wtf_noga','1')
     home_answers()
     print(f"the reader's own order: one line with a finished link on {extras_order.place()} pages")   # after every section it stands beside
     print(f"promo code or cash back: {extras_code.place()}")   # after every line that looks for its place beside the join button: the box takes that button in
+    print(f"Amex cards with no annual fee: {extras_nofee.place()}")
     # the pages whose built HTML differs from the copy last published: the only ones search engines are told about
     changed = [u for u, _ in urls if before.get(u + "index.html") != _blob_id((OUT / u / "index.html").read_bytes())]
     # Owner 2026-12-22: a script or style that sits in every page is not news. Its repair would have told Bing and IndexNow that

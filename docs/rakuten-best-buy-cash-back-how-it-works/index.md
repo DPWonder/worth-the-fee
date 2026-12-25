@@ -9,7 +9,7 @@ On December 24, 2026, Rakuten's page for Best Buy showed up to 10% cash back (up
 
 **Yes, Rakuten pays cash back at Best Buy, and on December 23, 2026 its headline was up to 10%, the highest of the 30 mornings this site has read it** (6% on December 8, 7.5% from December 9 to December 15, 9% from December 16 to 22). On Rakuten's list read December 23, most categories earned 1%; Apple products, consoles, gift cards, services and warranties earn nothing.
 
-This page is information, not financial advice. Rates change daily, so check the store page on Rakuten on the day you buy. For this morning's headline rate here and at other stores, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/). Rakuten against BeFrugal and Capital One Shopping at Best Buy, read every morning since December 3: [which cash back site pays the most at Best Buy](/which-cash-back-site-pays-the-most-at-best-buy/). For Christmas, Best Buy takes pickup orders until 5 p.m. local time on December 24. They may earn, but Rakuten does not promise it: [gifts that need no parcel](/rakuten-cash-back-last-minute-gifts-december-2026/); other stores' [order-by dates](/christmas-order-by-dates-2026-by-store/).
+This page is information, not financial advice. Rates change daily, so check the store page on Rakuten on the day you buy. For this morning's headline rate here and at other stores, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/). Rakuten against BeFrugal and Capital One Shopping at Best Buy, read every morning since December 3: [which cash back site pays the most at Best Buy](/which-cash-back-site-pays-the-most-at-best-buy/). Paying with a Best Buy gift card? Rakuten's help page says that part earns nothing: [gift cards, store by store](/does-rakuten-cash-back-work-with-apple-pay-or-paypal/).
 
 ## What earns the top Rakuten rate at Best Buy?
 
@@ -127,7 +127,7 @@ What comes back depends on the item and on the amount. [itsworththefee.com/cash-
 
 [Amex's Blue Cash Everyday](/amex-blue-cash-referral-link-december-2026/) pays 3% with no annual fee, on up to $6,000 a year of what Amex counts as U.S. online retail (AwardWallet's list, December 23, 2026). Rakuten's own Amex card adds 4% on Rakuten orders. We earn only if you get the first through our link.
 
-**Not for you** if you carry a balance or your card already pays 3% online. Plan on it only for orders after Christmas: the card comes by mail.
+**Not for you** if you carry a balance or your card already pays 3% online. Plan on it only for later orders: the card comes by mail.
 
 ## Quick answers
 

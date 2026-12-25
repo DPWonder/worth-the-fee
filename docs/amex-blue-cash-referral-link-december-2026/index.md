@@ -16,7 +16,7 @@ On December 6, 2026, an Amex referral link listed the Blue Cash Everyday Card at
 | Carry a balance (pay only part of the bill) | **Not for you.** After the 0% months, two months of interest cost more than the 3% brings |
 | Need months at 0% for one planned purchase | **Not through our button.** On December 9, Amex's own page listed up to 18 months, our link 15 |
 | Ordered already | **Too late for that order** |
-| Order today or for Christmas | **Do not count on it.** The card comes by mail, and not everybody is shown the card number at once |
+| Order today | **Do not count on it.** The card comes by mail, and not everybody is shown the card number at once |
 
 This page is information, not financial advice. The button on this page is this site's own refer-a-friend link. If Amex approves you, the person who runs this site earns Membership Rewards points from Amex. Nobody is promised an approval.
 

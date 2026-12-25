@@ -74,6 +74,8 @@ If most of your food shopping is at a superstore or warehouse club, the sums abo
 
 People who want points for travel, not cash back, can compare [the Gold Card's grocery sums](/amex-gold-card-worth-the-fee/).
 
+For a whole month, with online orders, gas and restaurants in it, [Amex cards with no annual fee](/amex-cards-with-no-annual-fee/) works out what the Everyday and five other cards without a fee give back.
+
 Welcome offers on both cards vary by applicant and change, and are not part of the sums above.
 
 Read December 6, 2026, a referral link listed Blue Cash Everyday at as high as $200 and Blue Cash Preferred at as high as $300; Amex's public pages stated $200 and $300. See [the Amex Blue Cash referral link](/amex-blue-cash-referral-link-december-2026/).

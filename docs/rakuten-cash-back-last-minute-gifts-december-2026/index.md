@@ -4,11 +4,11 @@ Source: https://itsworththefee.com/rakuten-cash-back-last-minute-gifts-december-
 Facts checked: 2026-12-23
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-Some gifts need no parcel and still earn Rakuten cash back. Flowers a local florist brings showed 22% at Teleflora, if you use no coupon code, and 15% at FTD. Orders you pick up at Macy's, Kohl's, Best Buy, Dick's Sporting Goods or PetSmart may earn, but Rakuten does not promise it. A gift card by email arrives in time too, but buying one earns nothing at most stores. Use only coupon codes shown on Rakuten: a code from elsewhere can cost you the cash back.
+On December 24, 2026 Rakuten's rates on flowers, tours and meals were, for flowers, 22% at Teleflora, 15% at FTD, 15% at ProFlowers and 2% at 1-800-Flowers; 10% on Viator tours; 20% at Blue Apron (first order only); and 4% at Omaha Steaks. Several of the easiest gifts earn nothing under the store's own Rakuten terms: same-day orders at ProFlowers (Florist Express) and Shari's Berries (Fruit Basket Today), Viator gift vouchers, and gift cards at HelloFresh, Hotels.com, StubHub, Harry & David and ProFlowers.
 
 This page is information, not financial advice. The button on this page is this site's own refer-a-friend link. If you join through it and qualify, the person who runs this site also gets a $50 bonus from Rakuten. The offer is for people who do not have a Rakuten account yet; it does nothing for existing members.
 
-The rate on the store's Rakuten page when you click through is the one that counts. Every store's rate today: [Rakuten cash back rates today, by store](/rakuten-cash-back-rates-today-by-store/). Is anything raised today: [Is Rakuten having a sale today?](/is-rakuten-having-a-sale-today/). Last order times for Christmas: [order-by dates by store](/christmas-order-by-dates-2026-by-store/).
+The rate on the store's Rakuten page when you click through is the one that counts. Every store's rate today: [Rakuten cash back rates today, by store](/rakuten-cash-back-rates-today-by-store/). Is anything raised today: [Is Rakuten having a sale today?](/is-rakuten-having-a-sale-today/).
 
 ## Order online, pick up in the store: does it earn?
 
@@ -22,7 +22,7 @@ It may, but Rakuten does not promise it: its own pages do not agree, and on Dece
 | [PetSmart](/rakuten-petsmart-cash-back-how-it-works/) | 2% | No: only named on its page about pickup |
 | [Best Buy](/rakuten-best-buy-cash-back-how-it-works/) | 1% on most items, up to 10% on a few | No: only named on its page about pickup |
 
-**Joining for the bonus?** Let an order that surely earns carry it: flowers, or something shipped to you, also after Christmas.
+**Joining for the bonus?** Let an order that surely earns carry it: flowers, or something shipped to you.
 
 - **How to order.** Open the store from Rakuten's site, app or extension before you fill the cart, stay in that window, pay online and choose pickup at checkout. Do not switch to the store's own app, and use only coupon codes shown on Rakuten: one from elsewhere may void the cash back, and at PetSmart it does.
 - **Ulta** pays nothing on Dior, Marketplace items, gift cards and the part paid with Ulta rewards.
@@ -32,7 +32,7 @@ It may, but Rakuten does not promise it: its own pages do not agree, and on Dece
 - **Dick's Sporting Goods and PetSmart** pay nothing on gift cards or the part paid with rewards points.
 - **[Target](/rakuten-target-cash-back-how-it-works/):** do not count on it. Its terms pay only on orders "completed and shipped", and nothing on Drive Up.
 
-On December 24 Best Buy takes pickup orders until 5 p.m. local time and hands them out until 7 p.m. (its page, read December 22). The times at Ulta, Macy's and Kohl's could not be read here: look for a pickup time on December 24 before you pay, and if you see none, do not count on it. More times: [order-by dates by store](/christmas-order-by-dates-2026-by-store/).
+
 
 ## The rates, and what each store's terms leave out
 
@@ -63,21 +63,21 @@ A flower rate can move inside a day: FTD and ProFlowers were both at 20% on Dece
 
 **Were you given a gift card?** At 178 stores, [paying with a gift card](/does-rakuten-cash-back-work-with-apple-pay-or-paypal/) earns no Rakuten cash back.
 
-The quickest last-minute gift is a gift card or voucher, and that is where most of these stores pay nothing. On the terms read here, gift cards or gift certificates earn nothing at ProFlowers, Shari's Berries, HelloFresh, Hotels.com, StubHub, Harry & David and Omaha Steaks, and Viator gift vouchers earn nothing (nor do purchases paid with one). If the gift you want is a card, see [Rakuten cash back on gift cards](/rakuten-gift-cards-cash-back/) for which kinds of gift card purchases Rakuten pays on at all.
+On the terms read here, gift cards or gift certificates earn nothing at ProFlowers, Shari's Berries, HelloFresh, Hotels.com, StubHub, Harry & David and Omaha Steaks, and Viator gift vouchers earn nothing (nor do purchases paid with one). If the gift you want is a card, see [Rakuten cash back on gift cards](/rakuten-gift-cards-cash-back/) for which kinds of gift card purchases Rakuten pays on at all.
 
 A booked experience is different from a voucher. A Viator tour booked for a set date earns the rate only once the tour has taken place: the terms say only completed tours earn and canceled or refunded tours earn nothing. Hotels.com and Booking.com also pay only for completed stays, and Vrbo adds cash back within about a month after the travel. StubHub adds it within a week after the event.
 
 ## Flowers: why the rates differ so much
 
-On December 24, 2026 an $80 order had 22% at Teleflora against 2% at 1-800-Flowers, before tax and delivery, which usually do not earn. Each florist has a different catch, and for flowers on December 24 the first one counts most: ProFlowers pays nothing on same-day Florist Express orders. Teleflora's terms leave out sympathy flowers and its Luxury Bouquets & Gifts line, and do not allow coupon codes or membership discounts with cash back. FTD leaves out its Gold free-shipping membership and any order placed with it. Paying with a Groupon payment code voids the cash back at Teleflora, FTD, ProFlowers and 1-800-Flowers.
+On December 24, 2026 an $80 order had 22% at Teleflora against 2% at 1-800-Flowers, before tax and delivery, which usually do not earn. Each florist has a different catch: ProFlowers pays nothing on same-day Florist Express orders. Teleflora's terms leave out sympathy flowers and its Luxury Bouquets & Gifts line, and do not allow coupon codes or membership discounts with cash back. FTD leaves out its Gold free-shipping membership and any order placed with it. Paying with a Groupon payment code voids the cash back at Teleflora, FTD, ProFlowers and 1-800-Flowers.
 
 ## Meal kits and food
 
-Blue Apron (20%) and HelloFresh ($15) both pay only once per member: Blue Apron on a first-time order, HelloFresh on the first box, delivered within 14 days of the subscription start. HelloFresh also leaves out people who are already customers of Green Chef, Factor or EveryPlate. Omaha Steaks (4% on December 24, 2026, 12% on December 11) ships its orders, so it belongs on a carrier deadline; the carrier send-by dates and each big store's own cut-off are on [Christmas 2026 order-by dates by store](/christmas-order-by-dates-2026-by-store/). Omaha Steaks' own holiday cut-off was not confirmed here.
+Blue Apron (20%) and HelloFresh ($15) both pay only once per member: Blue Apron on a first-time order, HelloFresh on the first box, delivered within 14 days of the subscription start. HelloFresh also leaves out people who are already customers of Green Chef, Factor or EveryPlate. Omaha Steaks (4% on December 24, 2026, 12% on December 11) ships its orders.
 
 ## When the money arrives
 
-An order made on December 24, 2026 is paid by May 15, 2027 if the store confirms it in 3 weeks, and by August 15, 2027 if it takes 14. By Rakuten's help page one confirmed in 3 weeks could be in the payment of February 15, 2027; its blog counts only what is confirmed by December 31 for that one. More: [when do you get paid by Rakuten](/rakuten-when-do-you-get-paid/). Cash back on a tour, a hotel stay or a ticket only posts after the date has passed, so a booking for January would count toward a later payment.
+An order made on December 25, 2026 is paid by May 15, 2027 if the store confirms it in 3 weeks, and by August 15, 2027 if it takes 14. By Rakuten's help page one confirmed in 3 weeks could be in the payment of February 15, 2027; its blog counts only what is confirmed by December 31 for that one. More: [when do you get paid by Rakuten](/rakuten-when-do-you-get-paid/). Cash back on a tour, a hotel stay or a ticket only posts after the date has passed, so a booking for January would count toward a later payment.
 
 ## Who should skip it
 

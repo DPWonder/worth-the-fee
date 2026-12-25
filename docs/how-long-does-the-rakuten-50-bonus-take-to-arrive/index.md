@@ -4,7 +4,7 @@ Source: https://itsworththefee.com/how-long-does-the-rakuten-50-bonus-take-to-ar
 Facts checked: 2026-12-24
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-The Rakuten $50 bonus for joining through a member's link is paid weeks or months after you have made $50 of qualifying purchases (orders that earn cash back), not on the day you join. An order made on December 24, 2026 is paid by May 15, 2027 if the store confirms it in 3 weeks, and by August 15, 2027 if it takes 14. By Rakuten's help page one confirmed in 3 weeks could be in the payment of February 15, 2027; its blog counts only what is confirmed by December 31 for that one. The calculator further down gives the last day to buy and the payment date for your own two dates. The bonus goes out with that order's cash back. You have 90 days from the day you join to make those purchases; buy later in that time and the payment comes later too. Purchases made after December 31, 2026 count too, as long as they fall within the 90 days: it is the last day to join, not the last day to shop.
+The Rakuten $50 bonus for joining through a member's link is paid weeks or months after you have made $50 of qualifying purchases (orders that earn cash back), not on the day you join. An order made on December 25, 2026 is paid by May 15, 2027 if the store confirms it in 3 weeks, and by August 15, 2027 if it takes 14. By Rakuten's help page one confirmed in 3 weeks could be in the payment of February 15, 2027; its blog counts only what is confirmed by December 31 for that one. The calculator further down gives the last day to buy and the payment date for your own two dates. The bonus goes out with that order's cash back. You have 90 days from the day you join to make those purchases; buy later in that time and the payment comes later too. Purchases made after December 31, 2026 count too, as long as they fall within the 90 days: it is the last day to join, not the last day to shop.
 
 As read on December 23, 2026, the bonus is confirmed at the same time as the cash back on the qualifying order, typically 3 to 14 weeks after the purchase, and is then paid by the next of February 15, May 15, August 15 and November 15.
 
@@ -26,7 +26,7 @@ A gift card can come sooner. Rakuten's help page, read December 23, 2026, says a
 
 ## Worked out from those ranges
 
-An order made on December 24, 2026 is paid by May 15, 2027 if the store confirms it in 3 weeks, and by August 15, 2027 if it takes 14. By Rakuten's help page one confirmed in 3 weeks could be in the payment of February 15, 2027; its blog counts only what is confirmed by December 31 for that one. Over a whole year, 3 to 14 weeks and four dates make anything from about 3 weeks to a little over 6 months between checkout and payment by the help page's rule, and from about 9 weeks to almost 8 months by the blog's: shortest when the store confirms just before a cutoff, longest when it confirms just after one. The schedule is laid out on [when Rakuten pays](/rakuten-when-do-you-get-paid/).
+An order made on December 25, 2026 is paid by May 15, 2027 if the store confirms it in 3 weeks, and by August 15, 2027 if it takes 14. By Rakuten's help page one confirmed in 3 weeks could be in the payment of February 15, 2027; its blog counts only what is confirmed by December 31 for that one. Over a whole year, 3 to 14 weeks and four dates make anything from about 3 weeks to a little over 6 months between checkout and payment by the help page's rule, and from about 9 weeks to almost 8 months by the blog's: shortest when the store confirms just before a cutoff, longest when it confirms just after one. The schedule is laid out on [when Rakuten pays](/rakuten-when-do-you-get-paid/).
 
 ## What slows it down
 
@@ -62,7 +62,7 @@ The store must confirm the purchase first, typically 3 to 14 weeks. The bonus th
 No. As read on December 23, 2026, a bonus is confirmed at the same time as the cash back on the order, and paid with the next cash back payment.
 
 **If I join Rakuten and buy today, when is the $50 bonus paid?**
-An order made on December 24, 2026 is paid by May 15, 2027 if the store confirms it in 3 weeks, and by August 15, 2027 if it takes 14. By Rakuten's help page one confirmed in 3 weeks could be in the payment of February 15, 2027; its blog counts only what is confirmed by December 31 for that one. Both are Rakuten's typical times, and a store can be faster or slower.
+An order made on December 25, 2026 is paid by May 15, 2027 if the store confirms it in 3 weeks, and by August 15, 2027 if it takes 14. By Rakuten's help page one confirmed in 3 weeks could be in the payment of February 15, 2027; its blog counts only what is confirmed by December 31 for that one. Both are Rakuten's typical times, and a store can be faster or slower.
 
 Not yet a member? The three ways to get a Rakuten sign-up bonus, and what each asks for, are compared on [Rakuten sign-up bonus, December 2026](/rakuten-sign-up-bonus-december-2026/).
 

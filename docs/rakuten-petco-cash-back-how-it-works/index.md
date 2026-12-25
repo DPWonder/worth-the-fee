@@ -104,7 +104,7 @@ The posting line says cash back is added to the Rakuten account "tomorrow". That
 
 [Amex's Blue Cash Everyday](/amex-blue-cash-referral-link-december-2026/) pays 3% with no annual fee, on up to $6,000 a year of what Amex counts as U.S. online retail (AwardWallet's list, December 23, 2026). Rakuten's own Amex card adds 4% on Rakuten orders. We earn only if you get the first through our link.
 
-**Not for you** if you carry a balance or your card already pays 3% online. Plan on it only for orders after Christmas: the card comes by mail.
+**Not for you** if you carry a balance or your card already pays 3% online. Plan on it only for later orders: the card comes by mail.
 
 ## Quick answers
 
