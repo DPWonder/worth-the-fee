@@ -1014,6 +1014,16 @@ def chase_tokens(text, where=""):
     return re.sub(r"\{\{chasepub:([a-z]+)\}\}", one, text)
 
 
+def triple_today(text):
+    """{{triple:today}}: whether Rakuten runs Triple Cash Back, by the newest daily reading of its promotions heading (owner 2026-12-25: the answer stood on December 22 for three days)."""
+    if "{{triple:today}}" not in text:
+        return text
+    r = [r for r in csv.DictReader((ROOT / "research" / "rakuten-events.csv").open()) if r.get("headline")][-1]
+    d, yes = date.fromisoformat(r["date"]), "triple cash back" in r["headline"].lower()
+    said = f'{"Yes," if yes else "No, not"} on {d:%B} {d.day}, {d.year}: the promotions page was headed "{r["headline"]}" that morning.'
+    return text.replace("{{triple:today}}", said)
+
+
 def live_tokens(text, where=""):
     """Owner chat 2026-12-20 (the owner: "there's a lot of stale data every day ... make sure this is fully automated"): a title,
     description or sentence that states a store's Rakuten rate writes {{rate:Store}} in place of the number, and
@@ -1030,6 +1040,7 @@ def live_tokens(text, where=""):
     text = extras_fsa.tokens(text)   # how many FSA plans name which day (owner 2026-12-23)
     text = extras_code.tokens(text, where)   # what the terms of the stores we have read say about promo codes: counts, lists, the table of the day (owner 2026-12-23)
     text = extras_nofee.tokens(text, where)   # Amex cards with no annual fee: their offers and rates (owner 2026-12-23)
+    text = triple_today(text)
     text = terms_seen.tokens(text)   # the newest morning on which a store's terms were still the text a person compared with the page (owner 2026-12-23)
     text = item_tokens(chase_tokens(amex_tokens(until_tokens(text, where), where), where), where)
     text = bonus_tokens(card_tokens(wait_tokens(bf_tokens(text, where), where), where), where)
