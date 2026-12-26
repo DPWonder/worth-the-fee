@@ -38,6 +38,7 @@ import extras_code
 import extras_nofee
 import extras_ext
 import extras_newyear
+import extras_honey
 import extras_saleday
 import next_terms
 import raises
@@ -6821,6 +6822,7 @@ b.addEventListener('click',function(){{try{{localStorage.setItem('wtf_noga','1')
     print(f"Amex cards with no annual fee: {extras_nofee.place()}")
     print(f"browser extensions that pay: {extras_ext.place()}")   # after every line that looks for its place beside the join button: its cards take the order tips in
     print(f"New Year's sale: {extras_newyear.place()}")
+    print(f"Honey leaves Firefox, sentence on the home page: {extras_honey.place(extras_newyear.x._b())}")
     print(f"Sale day: {extras_saleday.place()}")
     print(f"Button: {extras_saleday.button_up()}")
     # the pages whose built HTML differs from the copy last published: the only ones search engines are told about

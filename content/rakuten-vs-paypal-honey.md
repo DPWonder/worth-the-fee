@@ -11,6 +11,8 @@ Rakuten vs Honey, for somebody new to both in {{rkbonus:month}}: Rakuten gives {
 
 This page is information, not financial advice.
 
+{{until:2026-12-29|Honey's extension ends on Firefox on December 30, 2026|Honey's extension ended on Firefox on December 30, 2026}}: [what PayPal says, and what runs there instead](/paypal-honey-firefox-december-30-2026/).
+
 ## What each gives a new member
 
 Rakuten's {{rkbonus:now}} goes to a new member who joins through another member's link and spends {{rkbonus:spend}} on qualifying purchases within {{rkbonus:window}}{{rkbonus:by}}. Without such a link, its store pages offer $10 after a $25 purchase. What counts toward the {{rkbonus:spend}} is on [which purchase qualifies](/rakuten-bonus-qualifying-purchase-what-counts/).

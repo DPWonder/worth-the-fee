@@ -30,7 +30,7 @@ A link can open this page with a device already chosen: {{ext:link}}.
 
 The two Rakuten offers cannot be combined. {{ext:less}} [How the two differ](/rakuten-50-extension-bonus-3-purchases/). Some new visitors are shown {{ext:hundred}} instead, for the extension and {{ext:hundredbuys}} (terms read {{ext:hundredday}}): [who gets it](/is-there-a-100-rakuten-sign-up-bonus/).
 
-Over since {{ext:milesend}}: the shopping portals of United, Southwest, American, Delta and Alaska's Atmos paid {{ext:miles}} miles or points for a first installation and a {{ext:milesbuy}} purchase. Named no joining bonus when we read their pages: PayPal Honey (December 22, 2026) and Microsoft Cashback (December 21, 2026).
+Over since {{ext:milesend}}: the shopping portals of United, Southwest, American, Delta and Alaska's Atmos paid {{ext:miles}} miles or points for a first installation and a {{ext:milesbuy}} purchase. {{until:2026-12-29|PayPal Honey leaves Firefox|PayPal Honey left Firefox}} on December 30, 2026: [what works there instead](/paypal-honey-firefox-december-30-2026/). Named no joining bonus when we read their pages: PayPal Honey (December 22, 2026) and Microsoft Cashback (December 21, 2026).
 
 ## What each one reads
 

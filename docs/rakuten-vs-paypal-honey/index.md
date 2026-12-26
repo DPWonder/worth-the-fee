@@ -8,6 +8,8 @@ Rakuten vs Honey, for somebody new to both in December 2026: Rakuten gives $50 a
 
 This page is information, not financial advice.
 
+Honey's extension ends on Firefox on December 30, 2026: [what PayPal says, and what runs there instead](/paypal-honey-firefox-december-30-2026/).
+
 ## What each gives a new member
 
 Rakuten's $50 goes to a new member who joins through another member's link and spends $50 on qualifying purchases within 90 days, and has to join by 11:59 PM Pacific time on December 31, 2026. Without such a link, its store pages offer $10 after a $25 purchase. What counts toward the $50 is on [which purchase qualifies](/rakuten-bonus-qualifying-purchase-what-counts/).
