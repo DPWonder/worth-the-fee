@@ -1,0 +1,92 @@
+{
+ "about": "What a program's offer asks and pays, in one place (owner 2026-12-26: the 21 days on an iPhone had to be mended on three rounds of pages in one night). facts_same.py compares every built page with it. A figure that is not here stops a publish: mend the page, or add the figure with its reason. Rakuten's own bonus also follows the day's reading (next_terms.py), so a new bonus on January 1 needs no line here.",
+ "facts": {
+  "Capital One Shopping": {
+   "bonus": {
+    "$80": "referral offer, terms read 2026-12-23"
+   },
+   "spend within": {
+    "$10/30": "offer terms, read 2026-12-23",
+    "$10/21": "App Store listing, read 2026-12-23"
+   },
+   "extension within": {
+    "7": "offer terms"
+   }
+  },
+  "Rakuten": {
+   "bonus": {
+    "$50": "referral offer and rakuten.com/50",
+    "$10": "store pages, no referral",
+    "$100": "help center, some new members",
+    "$20": "old text in its pages",
+    "$40": "named as not found",
+    "$70": "for the member who refers, other sites",
+    "$30": "old share text"
+   },
+   "spend within": {
+    "$50/90": "referral offer",
+    "$25/90": "the $10 bonus",
+    "$25/30": "rakuten.com/50, each of 3",
+    "$25/45": "its terms",
+    "$75/30": "rakuten.com/50, 3 times $25",
+    "$35/45": "the $100 bonus, each of 3",
+    "$250/90": "Rakuten+",
+    "$5/60": "each of a new member's first 3 Amazon orders"
+   }
+  },
+  "BeFrugal": {
+   "bonus": {
+    "$10": "through a member's link",
+    "$20": "joining directly"
+   },
+   "spend within": {
+    "$10/365": "cash back to earn through a member's link",
+    "$20/365": "joining directly"
+   }
+  },
+  "TopCashback": {
+   "bonus": {
+    "$25": "partner pages"
+   },
+   "spend within": {
+    "$10/180": "partner pages",
+    "$10/365": "for the member who refers"
+   }
+  }
+ },
+ "beside": [
+  {
+   "program": "Capital One Shopping",
+   "has": "\\$10\\b[^.|]{0,120}\\b30 days|\\b30 days\\b[^.|]{0,60}\\$10\\b",
+   "needs": "\\b21\\b",
+   "why": "an iPhone's App Store listing says 21 days, the shorter time is the safe one",
+   "except": [
+    {
+     "page": "capital-one-shopping-referral-link-december-2026",
+     "text": "for three steps: create an account through the link",
+     "why": "locked first paragraph: ChatGPT sends people here; the join box and the steps on the page name the 21 days"
+    },
+    {
+     "page": "capital-one-shopping-referral-link-december-2026",
+     "text": "Two sets of wording exist.",
+     "why": "tells what the offer terms say, word for word"
+    },
+    {
+     "page": "capital-one-shopping-sign-up-bonus",
+     "text": "Two sets of wording exist",
+     "why": "tells what the offer terms say, word for word"
+    },
+    {
+     "page": "how-long-does-capital-one-shopping-referral-bonus-take",
+     "text": "The offer terms name no 90 days.",
+     "why": "tells what the offer terms say"
+    },
+    {
+     "page": "capital-one-shopping-referral-bonus-not-showing",
+     "text": "The 7 days, the 30 days and the $10 are in the offer terms",
+     "why": "tells where the numbers stand"
+    }
+   ]
+  }
+ ]
+}

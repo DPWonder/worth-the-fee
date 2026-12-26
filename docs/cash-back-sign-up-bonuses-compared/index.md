@@ -12,7 +12,7 @@ This page is information, not financial advice. The buttons on this page are thi
 
 Each program's own page was read on December 23, 2026, TopCashback's on December 21 (the bullets below keep the wording each page showed). Apart from TopCashback's end date, nothing had changed since December 1:
 
-- **Capital One Shopping:** a member's invite page, read signed in, read "Give $80, Get $80"; its offer terms gave 7 days to install the extension and 30 days from then to spend $10. The page this site's referral link opens was last read on December 13, when it read "A friend just gifted you an $80 Referral Bonus".
+- **Capital One Shopping:** a member's invite page, read signed in, read "Give $80, Get $80"; its offer terms gave 7 days to install the extension and 30 days from then to spend $10 (21 on an iPhone, to be safe). The page this site's referral link opens was last read on December 13, when it read "A friend just gifted you an $80 Referral Bonus".
 - **Rakuten:** the refer-a-friend page read "Give and get unlimited $50 bonuses", with the condition "They join and spend $50. Qualifying purchases must be made within 90 days of joining and total $50." Rakuten's Best Buy store page told non-members "Join now for a free $10 Welcome Bonus." Rakuten's own page at rakuten.com/50 offered $50 a second way the same day: install its browser extension and make 3 purchases of $25 or more in the first 30 days, at least $75 in all, against $50 of purchases in 90 days through a referral link. Its terms say the two are "Not combinable", so the referral link is the route to Rakuten's $50 that asks least; the three routes are side by side on [the Rakuten sign-up bonus page](/rakuten-sign-up-bonus-december-2026/).
 - **BeFrugal:** the refer-a-friend page read "They get a $10 sign-up bonus once they earn $10 in Cash Back". The general join form was not read again.
 - **Fetch:** the referral page read "Typically, you and your friends will get 2,000 points for a referral."
@@ -36,7 +36,7 @@ Every figure is the program's own statement on the day it was read. Offers chang
 
 The spending needed differs more than the bonus does.
 
-- **Capital One Shopping:** $10 of purchases that earn its rewards within 30 days, plus keeping the extension installed. A Capital One card is not needed.
+- **Capital One Shopping:** $10 of purchases that earn its rewards within 30 days (iPhone: 21), plus keeping the extension installed. A Capital One card is not needed.
 - **Rakuten:** $50 of qualifying purchases within 90 days. Rakuten's terms list purchases that do not count: [what counts as a qualifying purchase](/rakuten-bonus-qualifying-purchase-what-counts/).
 - **BeFrugal:** the test is cash back earned, not money spent. Earning $10 in cash back at a 5% store takes $200 of purchases; at a 10% store it takes $100. BeFrugal lists stores that do not count toward the bonus.
 - **Fetch:** one receipt from any store. No spending target.
@@ -69,7 +69,7 @@ The referral link or code for each, December 2026: [Capital One Shopping](/capit
 As read on December 23, 2026, Capital One Shopping's referral offer was the largest at $80 in rewards, paid as e-gift cards. Rakuten's $50 was the largest paid as cash.
 
 **Which sign-up bonus is easiest to get?**
-Fetch asks for one receipt. Among the cash back sites, Capital One Shopping asks for $10 of spending within 30 days plus the extension, and Rakuten asks for $50 of spending within 90 days.
+Fetch asks for one receipt. Among the cash back sites, Capital One Shopping asks for $10 of spending within 30 days (iPhone: 21) plus the extension, and Rakuten asks for $50 of spending within 90 days.
 
 **Can you get the Rakuten and Capital One Shopping bonuses both?**
 Yes, they are separate programs. Use them on different orders, because a store pays cash back to only one site per order.

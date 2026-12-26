@@ -6,7 +6,7 @@ Publisher: Worth the Fee (independent; some pages end with a disclosed referral 
 
 About one to two months from the day you join. By the offer terms read on December 23, 2026, a new user has 30 days from installing the extension to spend $10, and the bonus is added within 30 days after every requirement is met. Someone who joins and installs the extension on December 23, 2026 has until January 22, 2027 for the purchase, and the 30 days after that end on February 21, 2027. On an iPhone, plan on 21 days for the purchase, so January 13, 2027: the App Store listing, read December 23, 2026, says 21.
 
-The first of those clocks is the one to watch. The $10 purchase has to fall inside the 30 days, so a person who waits for the bonus without buying anything loses it.
+The first of those clocks is the one to watch. The $10 purchase has to fall inside the 30 days, or 21 on an iPhone, so a person who waits for the bonus without buying anything loses it.
 
 This page is information, not financial advice. The button on this page is this site's own referral link. If you join through it and qualify, the person who runs this site also gets $80 in Capital One Shopping rewards. The offer is for first-time users; it does nothing for anyone who has had an account before.
 
@@ -30,7 +30,7 @@ This page used to say so too. The help center's general article on referrals lis
 
 | Source, read December 23, 2026 | What it says | Counted from joining |
 |---|---|---|
-| Offer terms on a member's invite page | $10 within 30 days of installing the extension; bonus within 30 days after all requirements | About day 30 to day 67 |
+| Offer terms on a member's invite page | $10 within 30 days of installing the extension (iPhone: 21); bonus within 30 days after all requirements | About day 30 to day 67 |
 | A member's referral page, for a friend who has spent the $10 | "Your bonus will be finalized at the end of the 30-day qualifying period", with the days left "until payout review" | About day 30 |
 | Help center, refer-a-friend article | 90 days of regular use, then within 30 days; "Purchases are not required" | Day 90 to day 120 |
 | Terms of service, section 6.5 | Bonus rewards typically post about 30 to 90 days after the conditions are met, and may take longer | Not stated as a count from joining |
@@ -53,7 +53,7 @@ Rakuten's and BeFrugal's own waits after the conditions are met are on their pag
 
 Not by much. Spending the $10 on the first day does not bring the bonus forward: a member's referral page says it is finalized at the end of the 30-day period. What can stop it, by the offer terms and the help center:
 
-- No purchase of $10 that earns Shopping Rewards inside the 30 days
+- No purchase of $10 that earns Shopping Rewards inside the 30 days, or 21 on an iPhone
 - The extension removed, or its permissions changed
 - A device that had the extension before
 - An email address that was never verified
@@ -82,7 +82,7 @@ The steps in order are on [the Capital One Shopping referral link, December 2026
 ## Quick answers
 
 **How long does the Capital One Shopping $80 bonus take?**
-About one to two months from joining. The offer terms read on December 23, 2026 give 30 days to spend $10 and add the bonus within 30 days after all requirements are met; the help center's general article describes 90 days of use first.
+About one to two months from joining. The offer terms read on December 23, 2026 give 30 days to spend $10 (21 on an iPhone, to be safe) and add the bonus within 30 days after all requirements are met; the help center's general article describes 90 days of use first.
 
 **Does the Capital One Shopping bonus arrive the day I spend $10?**
 No. A member's referral page, read December 23, 2026, says a friend's bonus is finalized at the end of the 30-day qualifying period.

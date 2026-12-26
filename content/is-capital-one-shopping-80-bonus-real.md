@@ -8,7 +8,7 @@ checked: 2026-12-23
 canonical: capital-one-shopping-sign-up-bonus
 ---
 
-Yes, the $80 referral bonus is a real offer from Capital One Shopping, but as read on December 23, 2026 it is $80 in Shopping Rewards exchanged for e-gift cards, not $80 in cash, and it is not given for joining alone. A new user has to join through a referral link, install the browser extension within 7 days, verify an email address and spend at least $10 within 30 days of installing it. The public help center adds regular use of the extension for 90 days.
+Yes, the $80 referral bonus is a real offer from Capital One Shopping, but as read on December 23, 2026 it is $80 in Shopping Rewards exchanged for e-gift cards, not $80 in cash, and it is not given for joining alone. A new user has to join through a referral link, install the browser extension within 7 days, verify an email address and spend at least $10 within 30 days of installing it (21 on an iPhone, to be safe). The public help center adds regular use of the extension for 90 days.
 
 Joining without a link is a different offer: read December 6, 2026, Capital One Shopping's home page showed no bonus for joining, while a referral link showed $80. The two are side by side on [referral link or signing up directly](/capital-one-shopping-referral-link-vs-signing-up-directly/).
 
@@ -52,7 +52,7 @@ Each of these comes from the offer terms, the help center or the terms of servic
 - **Extension installed on a device that had it before.** The offer terms ask for a device on which it was never installed.
 - **Extension removed or its permissions changed.** The offer terms end the bonus for both people if that happens during the trial period; the help center names the first 90 days.
 - **Not used.** The help center asks for use roughly on a weekly basis through the first 90 days.
-- **Order under $10, after 30 days, or at a store that pays no reward.** Only purchases that earn Shopping Rewards count. Taxes and shipping do not count toward a spend threshold.
+- **Order under $10, after 30 days (iPhone: 21), or at a store that pays no reward.** Only purchases that earn Shopping Rewards count. Taxes and shipping do not count toward a spend threshold.
 - **Email or phone not verified,** or already used on another account.
 - **Another rewards tool took the order.** The terms list other cash back sites, VPNs, private browsing and other extensions among the things that can interfere with rewards.
 - **Account closed.** A terminated or canceled account forfeits its rewards balance.

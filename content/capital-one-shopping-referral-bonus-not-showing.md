@@ -1,7 +1,7 @@
 ---
 title: Capital One Shopping referral bonus not showing: 8 listed reasons
 slug: capital-one-shopping-referral-bonus-not-showing
-description: Offer terms read on December 23, 2026: first check that $10 was spent within 30 days of installing the extension. Then the help center's 8 reasons.
+description: Offer terms read on December 23, 2026: first check that $10 was spent within 30 days (iPhone: 21) of adding the extension. Then the help center's 8 reasons.
 topic: more
 cta: capitaloneshopping
 checked: 2026-12-23

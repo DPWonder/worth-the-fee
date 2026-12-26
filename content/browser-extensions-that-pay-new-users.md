@@ -8,7 +8,7 @@ checked: 2026-12-24
 checked_by: hand
 ---
 
-Capital One Shopping gives a new member who joins through a member's link {{ext:cos}} in gift-card rewards for adding its browser extension and buying for {{ext:cosask}} within {{ext:coswin}} (terms read {{ext:cosday}}). Rakuten gives {{ext:rk}} for its extension and {{ext:rkbuys}} within {{ext:rkwin}}, or {{rkbonus:now}} through a member's link, without any extension, for {{ext:spend}} of purchases within {{ext:window}} (read {{ext:rkdays}}). ShopBack is reported to give {{ext:shopback}} for adding its extension and using it once; the other companies we checked pay for joining without one, or nothing.
+Capital One Shopping gives a new member who joins through a member's link {{ext:cos}} in gift-card rewards for adding its browser extension and buying for {{ext:cosask}} within {{ext:coswin}}, or 21 days on an iPhone to be safe (terms read {{ext:cosday}}). Rakuten gives {{ext:rk}} for its extension and {{ext:rkbuys}} within {{ext:rkwin}}, or {{rkbonus:now}} through a member's link, without any extension, for {{ext:spend}} of purchases within {{ext:window}} (read {{ext:rkdays}}). ShopBack is reported to give {{ext:shopback}} for adding its extension and using it once; the other companies we checked pay for joining without one, or nothing.
 
 None of them pays for the installation alone, and not every one runs on every device: the box on this page answers for yours. This page is information, not financial advice. The buttons on this page are this site's own referral links for Capital One Shopping and Rakuten; what each pays the person who runs this site is stated beside the button at the end. The order follows what a new member gets, not what we get: first what pays on your device, then the larger amount.
 

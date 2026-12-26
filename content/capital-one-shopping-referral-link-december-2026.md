@@ -45,7 +45,7 @@ Capital One Shopping's pages describe a link: the help center says the referred 
 
 ## When the rewards arrive
 
-By the offer terms the bonus is added within 30 days after all requirements are met, and the $10 purchase has 30 days of its own, so about one to two months after joining. The help center's general article lists 90 days of use first. The rewards are exchanged for an e-gift card on the redemption page, and a gift card order is confirmed by email within 24 to 72 business hours. No PayPal or bank payout is listed.
+By the offer terms the bonus is added within 30 days after all requirements are met, and the $10 purchase has 30 days of its own (21 on an iPhone, to be safe), so about one to two months after joining. The help center's general article lists 90 days of use first. The rewards are exchanged for an e-gift card on the redemption page, and a gift card order is confirmed by email within 24 to 72 business hours. No PayPal or bank payout is listed.
 
 ## Who should skip it
 
@@ -62,7 +62,7 @@ The rules in full are on [the Capital One Shopping sign-up bonus](/capital-one-s
 Capital One Shopping's help center and terms describe joining through a member's referral link. Whether a code that can be typed in exists is not confirmed.
 
 **How much is the Capital One Shopping referral bonus in December 2026?**
-$80 in Shopping Rewards, as read on December 23, 2026, for a new user who joins through a member's link, installs the extension within 7 days and spends at least $10 within 30 days of installing it.
+$80 in Shopping Rewards, as read on December 23, 2026, for a new user who joins through a member's link, installs the extension within 7 days and spends at least $10 within 30 days of installing it (21 on an iPhone, to be safe).
 
 **Does the Capital One Shopping referral bonus need a Capital One card?**
 No. The help center says you do not need to be a Capital One bank customer or card holder to use Capital One Shopping.

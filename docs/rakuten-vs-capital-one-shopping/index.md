@@ -17,7 +17,7 @@ This page is information, not financial advice. The buttons on this page are thi
 | Bonus | $50 | $80 in Shopping Rewards |
 | Paid as | Cash (check or PayPal), or Amex or Bilt points | Rewards redeemed for e-gift cards |
 | What you must do | Qualifying purchases totaling at least $50 | Install the browser extension and spend at least $10 |
-| Time limit | 90 days from joining | Extension within 7 days of joining; $10 within 30 days |
+| Time limit | 90 days from joining | Extension within 7 days of joining; $10 within 30 days (21 on an iPhone, to be safe) |
 | Who qualifies | New members only | New users only |
 | Last day to join on this offer | December 31, 2026 | Not stated |
 | What does not count | Amazon.com orders; returns; orders that earn no cash back | Taxes, shipping and items the store excludes, per the help center's bonus rules |

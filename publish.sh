@@ -43,6 +43,8 @@ fi
 .venv/bin/python build.py
 # Owner 2026-12-14: one page must not give the same item a rate and "earns nothing"; the publish stops here if a built page does.
 .venv/bin/python two_answers.py || { echo "TWO ANSWERS ON ONE PAGE: fix the page named above (or add a line to ALLOW in two_answers.py with the reason) and publish again."; exit 1; }
+# One table of facts per program, every page (owner 2026-12-26). It stops a publish by a person (out.sh sets WTF_FACTS); a run by itself only notes it, so the day's rates are never held up.
+.venv/bin/python facts_same.py || { [ -z "$WTF_FACTS" ] && echo "NOTE facts_same.py: a page says something else than research/program-facts.json (see above)"; } || { echo "A PAGE SAYS SOMETHING ELSE THAN research/program-facts.json: mend the page named above, or add the figure to the table with its reason, and publish again."; exit 1; }
 # The same limit again now that the generators have run: a page a script wrote straight into docs/ counts too.
 [ -f research/private/pages_today.py ] && { .venv/bin/python research/private/pages_today.py >/dev/null || { .venv/bin/python research/private/pages_today.py | tail -1; echo "PAGE LIMIT: with the generated pages, today's new pages are over the limit; nothing published. Hold the generator's new pages for tomorrow (or move unpublished content/ pages to research/private/held-pages/) and publish again. A fix to an existing page adds no page and is never blocked by this."; exit 1; }; }
 # Pages people arrive on must keep their title, address, buttons and place in search (research/private/protected.json).
