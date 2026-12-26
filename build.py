@@ -1833,7 +1833,7 @@ def home_rates_html():
                   for slug, store, rate in top)
     return (f'<section class="all homerates"><div class="wrap"><h2>Highest Rakuten cash back rates today</h2>'
             f'<p>Read from Rakuten\'s own store pages on {d.strftime("%B %-d, %Y")}{read_time(d.isoformat())}. The ten highest headline rates among the '
-            f'stores we read every day. "Up to" means the top category; most items earn less, and a rate can change within a day.</p>{TABLE_NOTE}'
+            f'stores that have a page of their own here; a store without one can stand higher in the full list. "Up to" means the top category; most items earn less, and a rate can change within a day.</p>{TABLE_NOTE}'
             f'<div class="tablewrap"><table><thead><tr><th>Store</th><th>Rate on {d.strftime("%b %-d")}</th><th>Against our daily readings</th></tr></thead><tbody>{trs}</tbody></table></div>'
             f'<p><a href="{BASE}rakuten-cash-back-rates-today-by-store/">Today\'s rate at every store</a> &middot; '
             f'<a href="{BASE}{HILO_PATH}">Stores at their highest rate today</a> &middot; '
@@ -3735,7 +3735,7 @@ def quick_join():
     # from them (extras_search.js). two_answers.py stops a publish when the step is missing.
     _cos_ask, _cos_ext, _cos_win = (_bonus("capitaloneshopping", p) for p in (r"spends at least \$(\d+)", r"installs the browser extension within (\d+) days",
                                                                              r"spends at least \$\d+ within (\d+) days"))
-    _cos_steps = (f"add its browser extension {COS_WHERE} within {_cos_ext} days and spend the ${_cos_ask} within {_cos_win} days (21 on an iPhone, to be safe)" if _cos_ask and _cos_ext and _cos_win
+    _cos_steps = (f"add its browser extension {COS_WHERE} within {_cos_ext} days and spend the ${_cos_ask} within {_cos_win} days, on an iPhone within 21 to be safe" if _cos_ask and _cos_ext and _cos_win
                   else "its browser extension has to be added as well")
     said = {"capitaloneshopping": (_bonus("capitaloneshopping", r"\$(\d+) in rewards"), "Capital One Shopping: ${a} in rewards" + (f" after ${_cos_ask} of purchases" if _cos_ask else "")
                                    + f" for a new user who joins through a link ({_cos_steps}{{more}})"),
