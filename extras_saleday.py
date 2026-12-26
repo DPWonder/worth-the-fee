@@ -121,7 +121,7 @@ def place():
         f.write_text(page[:m.end()] + f'<p class="saleday">{head} {count}: {link}which stores</a>.</p>' + page[m.end():])
         done += 1
     f = b.OUT / "rakuten-cash-back-rates-today-by-store" / "index.html"
-    page = f.read_text()
+    page = re.sub(r'<p>Reported for [A-Z][a-z]+ \d+, \d{4}: (?:(?!</p>).)*</p>', "", f.read_text(), count=1, flags=re.S)   # the reported list says less than Rakuten's own page
     if "saleday" not in page and (m := re.search(r'<div class="answer">.*?</div>', page, re.S)):
         f.write_text(page[:m.end()] + f'<p class="saleday">{head} {count}: {link}the sale, store by store</a>.</p>' + page[m.end():])
         done += 1
@@ -135,7 +135,14 @@ def place():
         if not m or "saleday" in page:
             continue
         up = rate[0].lower() + rate[1:]
-        f.write_text(page[:m.end()] + f'<p class="saleday">{head} {html.escape(s)} showed {up} that morning. New to Rakuten? Join first, then open the store from Rakuten: '
-                     f'an order placed before you join earns nothing. {link}The sale, store by store</a>.</p>' + page[m.end():])
+        line = (f'<strong class="saleday">{day} is the last day of Rakuten&#x27;s {pct}% cash back sale</strong>, says its promotions page; {html.escape(s)} showed {up} that morning '
+                f'({link}all stores</a>).')
+        # inside the join box, right above the button: as a paragraph of its own it pushed the button 200 pixels down on a phone (seen 2026-12-26, 8:50 AM)
+        box = '<p class="minicta quickjoin"><span><strong>New here?</strong>'
+        if box in page:
+            page = page.replace(box, f'<p class="minicta quickjoin"><span>{line} <strong>New here? Join first, then open the store from Rakuten.</strong>', 1)
+        else:
+            page = page[:m.end()] + f'<p>{line}</p>' + page[m.end():]
+        f.write_text(page)
         done += 1
     return f"line on {done} pages, {len(stores)} stores at {pct}% or more"
