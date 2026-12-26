@@ -3802,7 +3802,7 @@ _TIP_TOP = re.compile(r'<p class="minicta(?: quickjoin| nopay)?">(?:(?!</p>).)*?
 _TIP_BOX = re.compile(r'<p><a class="btn" [^>]*data-go="rakuten"(?:(?!</p>).)*</p>', re.S)
 # "(join today: to be safe, by March 21, 2027)" is worked out on the reader's own day, so no page changes because a day has passed. One day less than the
 # terms' 90: they do not say whether the day of joining counts. A second reader checked every clause against the three sources (5:36 AM); "asks for", not "comes after": no promise.
-_TIP_DAY = ("<script>[].forEach.call(document.querySelectorAll('.firstorder [data-by]'),function(s){var d=new Date();d.setDate(d.getDate()+ +s.getAttribute('data-by'));"
+_TIP_DAY = ("<script>[].forEach.call(document.querySelectorAll('.firstorder [data-by]'),function(s){var d=new Date();d.setDate(d.getDate()+ +(/iPhone/.test(navigator.userAgent)&&s.getAttribute('data-ios')||s.getAttribute('data-by')));"
             "s.textContent=' (join today: to be safe, by '+d.toLocaleDateString('en-US',{month:'long',day:'numeric',year:'numeric'})+')'})</script>")
 
 
@@ -3919,6 +3919,8 @@ def first_order_tip():
 # and there too people join and never place the order its bonus asks for, or never confirm their email (its invite page, read that day, tells them to "interact with" one of
 # its messages). Only on pages whose first button is Capital One Shopping's. A page whose test is still being read gets it the day after. Undo: COS_TIP_ON = False.
 COS_TIP_ON = True
+COS_IPHONE = 21   # days; Capital One Shopping's App Store listing, read 2026-12-23: "spend $10 in 21 days to be eligible for your bonus". Its offer terms say 30 and do not say which counts
+                  # for an iPhone, so there the shorter one stands, also in the date (owner 2026-12-26, found by a fresh reader)
 COS_TIP_FROM = {s: "2026-12-30" for s in ("capital-one-shopping-referral-link-december-2026", "capital-one-shopping-sign-up-bonus", "cash-back-sign-up-bonuses-compared",
                                           "does-capital-one-shopping-really-work", "capital-one-shopping-gift-card-options")}
 _COS_TOP = re.compile(r'<p class="minicta(?: quickjoin| nopay)?">(?:(?!</p>|data-go=).)*<a class="btn small" [^>]*data-go="capitaloneshopping"(?:(?!</p>).)*</p>', re.S)
@@ -3930,8 +3932,8 @@ def cos_order_tip():
     if not (COS_TIP_ON and amt and ask and win):
         return 0
     tip = (f'<p class="fine firstorder costip"><strong>Just joining Capital One Shopping does not bring the ${amt}; an order of ${ask} or more can.</strong> You have {win} days from adding the extension'
-           f'<span data-by="{int(win) - 1}"></span>. Have the order ready before you join: something you buy anyway, at least ${ask} before tax and shipping, at a store where the extension shows a reward. '
-           f'Then confirm your email: open one of Capital One Shopping\'s messages and press a link in it. <a href="{BASE}{COS_BONUS_PAGE}">All the terms</a>.</p>')
+           f'<span data-by="{int(win) - 1}" data-ios="{COS_IPHONE - 1}"></span>. On an iPhone, count {COS_IPHONE}: its App Store listing names that, and the shorter time meets both. Have the order ready before you join: something you buy anyway, at least ${ask} before tax and shipping, at a store where the extension shows a reward. '
+           f'Then confirm your email: open one of Capital One Shopping\'s messages and press a link in it. It also wants a phone number that is on no other account there. <a href="{BASE}{COS_BONUS_PAGE}">All the terms</a>.</p>')
     today, n = date.today().isoformat(), 0
     for f in OUT.glob("*/index.html"):
         slug, page = f.parent.name, f.read_text()

@@ -22,9 +22,9 @@ This page is information, not financial advice. The button on this page is this 
 | Last day to join on this offer | None stated |
 | Cost to join | None; BeFrugal is free to join |
 
-Which threshold a given new member's account shows, $10 or $20, is not confirmed. BeFrugal's terms say each member's own sign-up bonus terms are in the Bonus Activity section of the account, so that is the place to read yours on the day you join.
+The $10 target goes with the referral link, the $20 with joining directly: that is what the bonus terms on each of the two pages said on December 7 and 10, 2026. BeFrugal's terms say each member's own sign-up bonus terms are in the Bonus Activity section of the account, so that is the place to read yours on the day you join.
 
-Read again on December 25, 2026, signed out, BeFrugal's refer-a-friend page still said friends get a $10 sign-up bonus once they earn $10 in cash back, and its home-page join form still said to earn $20 within one year; for the member who refers, the page now said $10, where it had said $15 up to December 12. Read December 7, 2026, signed out: the "$10 Bonus Terms" box on the page a referral link opens said earn $10 in cash back within one year, and the same box on BeFrugal's home page join form said earn $20. So the $10 target goes with the referral link and the $20 with joining directly; the two routes are side by side on [BeFrugal referral link vs signing up directly](/befrugal-referral-link-vs-signing-up-directly/).
+Read again on December 25, 2026, signed out, BeFrugal's refer-a-friend page still said friends get a $10 sign-up bonus once they earn $10 in cash back, and its home-page join form still said to earn $20 within one year; for the member who refers, the page now said $10, where it had said $15 up to December 12. Read December 7, 2026, signed out: the "$10 Bonus Terms" box on the page a referral link opens said earn $10 in cash back within one year, and the same box on BeFrugal's home page join form said earn $20. The two routes are side by side on [BeFrugal referral link vs signing up directly](/befrugal-referral-link-vs-signing-up-directly/).
 
 ## It counts cash back earned, not dollars spent
 

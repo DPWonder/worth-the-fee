@@ -24,7 +24,7 @@ The referral link itself is on [the BeFrugal referral link, December 2026](/befr
 | When it can be withdrawn | Not stated on the refer-a-friend page | When you have $20 in Payable cash back |
 | Bonuses per member | One | One |
 
-Which threshold a given new member's account shows is not confirmed. BeFrugal's terms say each member's own sign-up bonus terms are in the Bonus Activity section of the account, so that is the place to read yours on the day you join.
+Read December 7 and 10, 2026, the bonus terms on the page a member's referral link opens asked for $10 in cash back within one year; those on the home page join form asked for $20. So the $10 goes with the link and the $20 with joining directly. BeFrugal's terms say each member's own sign-up bonus terms are in the Bonus Activity section of the account, so check yours there on the day you join.
 
 The terms add three limits:
 

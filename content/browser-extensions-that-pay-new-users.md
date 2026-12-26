@@ -54,8 +54,9 @@ Good to know: online creators sued Capital One and Rakuten, saying that the exte
 
 - **ShopBack.** Its help center did not open for us, so the {{ext:shopbackjoin}} and the {{ext:shopback}} rest on Doctor of Credit ({{ext:shopbackday}}), which says that such offers vary.
 - **The purchase at Capital One Shopping.** The offer terms ask for {{ext:cosask}}; a general article in its help center says that no purchase is required. Treat it as required.
+- **The days on an iPhone.** The offer terms give {{ext:coswin}} for that purchase; the App Store listing of Capital One Shopping, read December 23, 2026, says "spend $10 in 21 days". Which one counts for somebody who joined through a link is not stated. The shorter time meets both.
 - **Rakuten's days.** Its own page gives {{ext:rkwin}} for the purchases, the terms behind it {{ext:rkterms}}. The shorter time meets both.
-- **Whether you are new.** Each bonus is for somebody who has had no account there. Capital One Shopping's is also for US residents aged 18 or over, on a device that has never had its extension.
+- **Whether you are new.** Each bonus is for somebody who has had no account there. Capital One Shopping's is also for US residents aged 18 or over, on a device that has never had its extension, with an email address and a phone number that are on no other account there. Two people who share one number cannot both use it.
 
 ## Quick answers
 

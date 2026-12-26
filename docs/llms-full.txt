@@ -9050,9 +9050,9 @@ This page is information, not financial advice. The button on this page is this 
 | Last day to join on this offer | None stated |
 | Cost to join | None; BeFrugal is free to join |
 
-Which threshold a given new member's account shows, $10 or $20, is not confirmed. BeFrugal's terms say each member's own sign-up bonus terms are in the Bonus Activity section of the account, so that is the place to read yours on the day you join.
+The $10 target goes with the referral link, the $20 with joining directly: that is what the bonus terms on each of the two pages said on December 7 and 10, 2026. BeFrugal's terms say each member's own sign-up bonus terms are in the Bonus Activity section of the account, so that is the place to read yours on the day you join.
 
-Read again on December 25, 2026, signed out, BeFrugal's refer-a-friend page still said friends get a $10 sign-up bonus once they earn $10 in cash back, and its home-page join form still said to earn $20 within one year; for the member who refers, the page now said $10, where it had said $15 up to December 12. Read December 7, 2026, signed out: the "$10 Bonus Terms" box on the page a referral link opens said earn $10 in cash back within one year, and the same box on BeFrugal's home page join form said earn $20. So the $10 target goes with the referral link and the $20 with joining directly; the two routes are side by side on [BeFrugal referral link vs signing up directly](/befrugal-referral-link-vs-signing-up-directly/).
+Read again on December 25, 2026, signed out, BeFrugal's refer-a-friend page still said friends get a $10 sign-up bonus once they earn $10 in cash back, and its home-page join form still said to earn $20 within one year; for the member who refers, the page now said $10, where it had said $15 up to December 12. Read December 7, 2026, signed out: the "$10 Bonus Terms" box on the page a referral link opens said earn $10 in cash back within one year, and the same box on BeFrugal's home page join form said earn $20. The two routes are side by side on [BeFrugal referral link vs signing up directly](/befrugal-referral-link-vs-signing-up-directly/).
 
 ## It counts cash back earned, not dollars spent
 
@@ -9197,7 +9197,7 @@ The referral link itself is on [the BeFrugal referral link, December 2026](/befr
 | When it can be withdrawn | Not stated on the refer-a-friend page | When you have $20 in Payable cash back |
 | Bonuses per member | One | One |
 
-Which threshold a given new member's account shows is not confirmed. BeFrugal's terms say each member's own sign-up bonus terms are in the Bonus Activity section of the account, so that is the place to read yours on the day you join.
+Read December 7 and 10, 2026, the bonus terms on the page a member's referral link opens asked for $10 in cash back within one year; those on the home page join form asked for $20. So the $10 goes with the link and the $20 with joining directly. BeFrugal's terms say each member's own sign-up bonus terms are in the Bonus Activity section of the account, so check yours there on the day you join.
 
 The terms add three limits:
 
@@ -9731,8 +9731,9 @@ Good to know: online creators sued Capital One and Rakuten, saying that the exte
 
 - **ShopBack.** Its help center did not open for us, so the $30 and the $5 rest on Doctor of Credit (December 14, 2026), which says that such offers vary.
 - **The purchase at Capital One Shopping.** The offer terms ask for $10; a general article in its help center says that no purchase is required. Treat it as required.
+- **The days on an iPhone.** The offer terms give 30 days for that purchase; the App Store listing of Capital One Shopping, read December 23, 2026, says "spend $10 in 21 days". Which one counts for somebody who joined through a link is not stated. The shorter time meets both.
 - **Rakuten's days.** Its own page gives 30 days for the purchases, the terms behind it 45 days. The shorter time meets both.
-- **Whether you are new.** Each bonus is for somebody who has had no account there. Capital One Shopping's is also for US residents aged 18 or over, on a device that has never had its extension.
+- **Whether you are new.** Each bonus is for somebody who has had no account there. Capital One Shopping's is also for US residents aged 18 or over, on a device that has never had its extension, with an email address and a phone number that are on no other account there. Two people who share one number cannot both use it.
 
 ## Quick answers
 
@@ -10275,10 +10276,10 @@ Both pages were opened without an account, from a computer; the iPhone column is
 3. Install the app from the App Store when the page sends you there.
 4. Within 7 days, turn on the Capital One Shopping extension in Safari and allow the permissions it asks for.
 5. Verify the email address, and the phone number when asked. For the email, open any Capital One Shopping message in your inbox and press a link in it (a member's invite page, read December 23, 2026). The help center requires a phone number not used on another account.
-6. Within 30 days of turning the extension on, spend at least $10 at a store that pays Shopping Rewards, in Safari, with the offer activated.
+6. Within 21 days of turning the extension on, to be safe, spend at least $10 at a store that pays Shopping Rewards, in Safari, with the offer activated.
 7. Leave the extension on until the bonus arrives. The help center asks for use about once a week for 90 days, and a visit to a store's site counts.
 
-The 7 days and the $10 within 30 days are in the offer terms. The help center's general article names neither and says purchases are not required; the offer terms are the ones tied to the account, so treat the $10 as required.
+The 7 days and the $10 within 30 days are in the offer terms. The App Store listing, read December 23, 2026, says "spend $10 in 21 days"; which one counts for somebody who joined through a link is not stated, and the shorter time meets both. The help center's general article names neither and says purchases are not required; the offer terms are the ones tied to the account, so treat the $10 as required.
 
 ## Android
 
