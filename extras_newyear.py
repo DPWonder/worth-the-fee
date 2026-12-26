@@ -54,6 +54,27 @@ def stores(b):
     return out
 
 
+def others(b, got):
+    """{store: [today's reading or "", mornings read, the last other reading, its day, our page]}: stores without a percentage this morning (nothing, or dollars), so nobody who types
+    Walmart is told that we do not know (owner 2026-12-26)."""
+    out = {}
+    for s, h in b.RATE_HIST.items():
+        if s in got or b.RATE_DAY not in h or x._rate(h[b.RATE_DAY]):
+            continue
+        now = h[b.RATE_DAY]
+        paid = [d for d in sorted(h) if d < b.RATE_DAY and h[d] not in ("None", "", now)]
+        out[s] = ["" if now == "None" else b._say(now), len(h), b._say(h[paid[-1]]) if paid else "", paid[-1] if paid else "", b.page_slug(s) or ""]
+    return out
+
+
+def say_other(b, s, v):
+    e = html.escape(s, False)
+    h = f"Rakuten shows {v[0]}, not a percentage." if v[0] else "No cash back at Rakuten today."
+    p = f"Read {_long(b.RATE_DAY)}, {e} " + (f"showed {v[0]}" if v[0] else "showed no cash back rate") + "."
+    p += f" The last different reading was {v[2]} on {_short(v[3])}." if v[2] else f" It was the same on all {v[1]} mornings we read it."
+    return f'<p class="coch"><strong>{h}</strong></p><p>{p}' + (f' <a href="{b.BASE}{v[4]}/">What we know about {e}</a>.' if v[4] else "") + "</p>"
+
+
 def _events():
     with open(ROOT / "research" / "rakuten-events.csv") as f:
         return {r["date"]: r for r in csv.DictReader(f) if r.get("headline")}
@@ -128,7 +149,7 @@ def _first(got):
 
 
 # the same words in both languages; research/private/newyear_same.py compares them store by store
-JS = r"""(function(){var d=document,F=JSON.parse(d.getElementById("nyb-f").textContent),q=d.getElementById("nyb-q"),o=d.getElementById("nyb-out"),m=d.getElementById("nyb-msg"),N=Object.keys(F.s),L={};
+JS = r"""(function(){var d=document,F=JSON.parse(d.getElementById("nyb-f").textContent),q=d.getElementById("nyb-q"),o=d.getElementById("nyb-out"),m=d.getElementById("nyb-msg"),N=Object.keys(F.s).concat(Object.keys(F.w)).sort(function(a,b){return a.toLowerCase()<b.toLowerCase()?-1:1}),L={};
 function k(t){return t.toLowerCase().replace(/&/g,"and").replace(/[^a-z0-9]/g,"")}
 function e(t){return t.replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/"/g,"&quot;")}
 N.forEach(function(n){L[k(n)]=n});Object.keys(F.a).forEach(function(a){L[k(a)]=L[k(a)]||F.a[a]});
@@ -137,11 +158,14 @@ if(up){h="It has been higher: "+v[3]+" on "+F.d[v[4]]+".";p=e(n)+" shows "+v[0]+
 else{h="As high as it has been since December 1.";p=e(n)+" shows "+v[0]+" today, read "+F.day+", and showed no higher rate on any of "+v[1]+" mornings before. Waiting has not paid here."}
 if(v[6])p+=" It is an \u201cup to\u201d rate: some items pay less.";
 return '<p class="coch"><strong>'+h+"</strong></p><p>"+p+(v[7]?' <a href="'+F.base+v[7]+'/">What earns nothing at '+e(n)+"</a>.":"")+"</p>"}
-window.nybSay=say;
+function other(n){var v=F.w[n],p="Read "+F.day+", "+e(n)+" "+(v[0]?"showed "+v[0]:"showed no cash back rate")+".";
+p+=v[2]?" The last different reading was "+v[2]+" on "+v[3]+".":" It was the same on all "+v[1]+" mornings we read it.";
+return '<p class="coch"><strong>'+(v[0]?"Rakuten shows "+v[0]+", not a percentage.":"No cash back at Rakuten today.")+"</strong></p><p>"+p+(v[4]?' <a href="'+F.base+v[4]+'/">What we know about '+e(n)+"</a>.":"")+"</p>"}
+window.nybSay=function(n){return F.w[n]?other(n):say(n)};
 function go(){var t=k(q.value),n=L[t],c;if(!t)return;if(!n){c=N.filter(function(s){return k(s).indexOf(t)===0});if(!c.length&&t.length>3)c=N.filter(function(s){return k(s).indexOf(t)>-1});n=c.length===1?c[0]:null}
-m.hidden=!!n;if(n){o.innerHTML=say(n);o.hidden=false;if(window.gtag&&n!==F.first)gtag("event","store_lookup",{store:n,where:"newyear"})}else{o.hidden=true;m.textContent=c&&c.length>1?"More than one store fits: "+c.slice(0,6).join(", ")+".":"No percentage read for that store this morning. It may pay a dollar amount or nothing, or may not be on Rakuten."}}
+m.hidden=!!n;if(n){o.innerHTML=nybSay(n);o.hidden=false;if(window.gtag&&n!==F.first)gtag("event","store_lookup",{store:n,where:"newyear"})}else{o.hidden=true;m.textContent=c&&c.length>1?"More than one store fits: "+c.slice(0,6).join(", ")+".":"We do not read that store at Rakuten, or not for long enough to compare. Look for it on Rakuten itself."}}
 var l=d.getElementById("nyb-names");N.forEach(function(n){var p=d.createElement("option");p.value=n;l.appendChild(p)});
-d.getElementById("nyb-in").hidden=false;q.addEventListener("change",go);q.addEventListener("input",function(){if(L[k(q.value)])go()});q.addEventListener("focus",function(){q.select()});q.addEventListener("keydown",function(ev){if(ev.key==="Enter"){ev.preventDefault();go();q.blur()}})})();"""
+d.getElementById("nyb-in").hidden=false;q.addEventListener("change",go);q.addEventListener("input",function(){if(L[k(q.value)])go();else{o.hidden=true;m.hidden=true}});q.addEventListener("focus",function(){q.select()});q.addEventListener("keydown",function(ev){if(ev.key==="Enter"){ev.preventDefault();go();q.blur()}})})();"""
 
 
 def say(b, s, v):
@@ -163,7 +187,7 @@ def box(b, join):
     at = {d: i for i, d in enumerate(days)}
     data = {s: [v["now"], v["n"], v["up"], v["top"], at[v["topday"]], at.get(v["last"], 0), int(v["upto"]), v["u"]] for s, v in sorted(got.items(), key=lambda t: t[0].lower())}
     s = _first(got)
-    out = {"s": data, "a": {k: v for k, v in order.CALLED.items() if v in data}, "d": [_short(d) for d in days], "day": _long(b.RATE_DAY), "base": b.BASE, "first": s}
+    out = {"s": data, "a": {k: v for k, v in order.CALLED.items() if v in data or v in others(b, got)}, "w": {k: [*v[:3], _short(v[3]) if v[3] else "", v[4]] for k, v in others(b, got).items()}, "d": [_short(d) for d in days], "day": _long(b.RATE_DAY), "base": b.BASE, "first": s}
     return (f'{extras_code.STYLE}<div class="coc" id="nyb"><div id="nyb-in" hidden><label class="coclab" for="nyb-q">Your store: is today&#x27;s Rakuten rate a good one?</label>'
             '<span class="cocf" style="margin:0 0 10px"><input id="nyb-q" type="text" list="nyb-names" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="done" '
             f'placeholder="Type a store" value="{html.escape(s)}"></span></div><datalist id="nyb-names"></datalist><p id="nyb-msg" role="status" hidden></p>'
