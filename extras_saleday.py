@@ -161,4 +161,16 @@ def button_up():
         if m and len(re.sub(r"<[^>]+>", " ", m[2]).split()) >= LONG:
             f.write_text(page[:m.start()] + m[1] + "</div>" + m[3] + '<div class="answer">' + m[2].replace("<p>", '<p style="font-size:1rem;line-height:1.6">') + "</div>" + page[m.end():])
             done.append(f.parent.name)
+    # today's rates by store: the join box straight under the first paragraph, above the sale line and the look-up (owner 2026-12-26: about 60 landings in three weeks, the button 1,583 pixels down)
+    f = b.OUT / "rakuten-cash-back-rates-today-by-store" / "index.html"
+    if BUTTON_UP and f.exists():
+        page = f.read_text()
+        box = re.search(r'<p class="minicta"><span>(?:(?!</p>).)*?data-pos="top"(?:(?!</p>).)*</p>', page, re.S)
+        ans = re.search(r'<div class="answer"><p class="eyebrow">[^<]*</p><p>(?:(?!</p>).)*</p>', page, re.S)
+        if box and ans and ans.end() < box.start():
+            page = page[:box.start()] + page[box.end():]
+            rest = page[ans.end():]
+            page = page[:ans.end()] + "</div>" + box[0] + ('<div class="answer">' + rest if rest.startswith("<p") else rest.removeprefix("</div>"))
+            f.write_text(page.replace("the dated terms are in the box below", "the dated terms are in the join box above"))
+            done.append("rates")
     return f"join box moved up on {len(done)} pages"
