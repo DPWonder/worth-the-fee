@@ -1,17 +1,31 @@
 ---
 title: What are the Sapphire Reserve credits really worth if you only count the ones you would use anyway?
 slug: chase-sapphire-reserve-credits-real-value
-description: Read Dec 8, 2026: about $2,400 a year in Reserve credits, most people use $300 to $900. Two credits {{until:2026-12-31|reset Dec 31|reset every half-year}}; add yours against $795.
+description: "{{until:2026-12-31|Ends December 31: dining $150, StubHub $150, what is left of The Edit's $500, and the one-time $250 hotel credit. What the rest is worth.|Read Dec 8, 2026: about $2,400 a year in Reserve credits, most people use $300 to $900. Two credits reset every half-year; add yours against $795.}}"
 topic: chase
 cta: chase
 checked: 2026-12-08
 ---
 
-At face value the Sapphire Reserve's recurring credits add up to about $2,384 a year against a $795 fee, before counting the DashPass membership and the Global Entry credit. Count only what you would have paid for anyway and most people land far lower, often between $300 and $900, so the card pays for itself only for those who already spend in several of its categories. Re-read from Chase's terms on December 8, 2026: The Edit's $500{{until:2026-12-31|| for 2026}}, the July to December halves of the dining and StubHub credits, and the one-time 2026 select-hotels credit all {{until:2026-12-31|end|ended}} December 31, 2026.
+{{until:2026-12-31|Four Sapphire Reserve credits run out on December 31, 2026: dining (up to $150), StubHub ($150), what is left of The Edit's $500, and the one-time $250 for select hotels. Unused amounts do not carry over; the $300 travel credit follows your account anniversary instead.
+
+|}}At face value the Sapphire Reserve's recurring credits add up to about $2,384 a year against a $795 fee, before counting the DashPass membership and the Global Entry credit. Count only what you would have paid for anyway and most people land far lower, often between $300 and $900, so the card pays for itself only for those who already spend in several of its categories. Read from Chase's terms on December 8, 2026.
 
 This page is information, not financial advice.
 
-## Every credit, with amount and cadence
+{{until:2026-12-31|## Which Sapphire Reserve credits run out on December 31, 2026?
+
+Each period ends at 11:59 PM Eastern on its last day, and nothing carries over.
+
+- **Dining, up to $150 (July to December).** At Exclusive Tables restaurants on OpenTable. A meal the restaurant processes late can count for January. [How the dining credit works](/chase-sapphire-reserve-dining-credit-how-it-works/).
+- **StubHub and viagogo, up to $150 (July to December).** Activate it before you buy; gift cards do not count. [How the StubHub credit works](/chase-sapphire-reserve-stubhub-credit-how-it-works/).
+- **The Edit hotels, what is left of $500 (all of 2026).** Up to $250 per prepaid booking of two nights or more. [How The Edit credit works](/chase-sapphire-reserve-the-edit-credit-how-it-works/).
+- **Select hotels in Chase Travel, up to $250 (2026 only).** A one-time credit for prepaid stays with IHG, Montage, Pendry, Omni, Virgin Hotels, Minor Hotels and Pan Pacific.
+- **DoorDash $35, Lyft $10 and Peloton $10 (December).** The next month's amounts start on January 1.
+
+The $300 travel credit is different: it follows your account anniversary, not the calendar. [What the travel credit covers](/chase-sapphire-reserve-300-travel-credit-what-counts/). Buying something only to use up a credit is still spending.
+
+|}}## Every credit, with amount and cadence
 
 | Credit | Amount | Cadence | Limits |
 |---|---|---|---|

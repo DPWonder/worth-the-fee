@@ -1,16 +1,32 @@
 ---
 title: What are the Amex Platinum credits really worth if you only count the ones you would use anyway?
 slug: amex-platinum-credits-real-value
-description: On paper the 11 main Amex Platinum credits total $2,994 a year. Your real number is only the ones you would have paid for anyway.
+description: "{{until:2026-12-31|Ends December 31: hotel $300, airline $200, Resy $100, lululemon $75, Uber Cash $35, streaming $25. What all the credits are worth to you.|On paper the 11 main Amex Platinum credits total $2,994 a year. Your real number is only the ones you would have paid for anyway.}}"
 cta: amex
 checked: 2026-12-06
 ---
 
-The 11 main yearly credits on the Amex Platinum add up to $2,994 on paper, against an annual fee of $895. What they are worth to you is smaller: only the credits for things you would have bought anyway count, and for many people that is a few hundred dollars to about $1,300.
+{{until:2026-12-31|Six Amex Platinum credits have a part that runs out on December 31, 2026: hotel (up to $300), airline fees ($200), Resy ($100), lululemon ($75), Uber Cash ($35) and streaming ($25). Unused amounts do not roll over; the next ones start on January 1.
+
+|}}The 11 main yearly credits on the Amex Platinum add up to $2,994 on paper, against an annual fee of $895. What they are worth to you is smaller: only the credits for things you would have bought anyway count, and for many people that is a few hundred dollars to about $1,300.
 
 This page is information, not financial advice. Thinking of applying? What a referral link showed on December 2, 2026 (worded "as high as 175,000" points after $12,000 of purchases in six months, with an $895 annual fee; Amex shows you your own number first) is on [Amex Platinum referral link, December 2026](/amex-platinum-referral-link-december-2026/).
 
-## What is the Amex Platinum welcome offer right now?
+{{until:2026-12-31|## Which Amex Platinum credits run out on December 31, 2026?
+
+What is left of each of these is lost after December 31. Most need enrollment first.
+
+- **Hotel, up to $300 (July to December).** The day you book and pay counts, not the day you stay. A one-night Fine Hotels + Resorts booking still earns it until December 31. [How the hotel credit works](/amex-platinum-hotel-credit-how-it-works/).
+- **Airline fees, up to $200 (all of 2026).** Bags, seats and similar fees on the one airline you picked, not tickets. [What counts](/amex-platinum-airline-fee-credit-what-counts/).
+- **Resy, up to $100 (October to December).** Pay at an eligible US restaurant; no booking is needed. [How the Resy credit works](/amex-platinum-resy-credit-how-it-works/).
+- **lululemon, up to $75 (October to December).** A store charges the same day. An online order can be charged later and then count for January. [How the lululemon credit works](/amex-platinum-lululemon-credit-how-it-works/).
+- **Uber Cash, $35 (December).** It ends at 11:59 PM Hawaii time and also pays for Uber Eats. [How Uber Cash works](/amex-platinum-uber-credit-worth-it/).
+- **Streaming, up to $25 (December).** For the services on Amex's list that you already pay for. [Which ones count](/amex-platinum-digital-entertainment-credit-what-counts/).
+- **Equinox up to $300, CLEAR+ up to $219 and Uber One up to $120 (all of 2026).** Only for a membership charged to the card this year.
+
+Not clear: whether the Oura credit of up to $200 starts again on January 1. AwardWallet describes it as once per calendar year; Upgraded Points names no date. Buying something only to use up a credit is still spending.
+
+|}}## What is the Amex Platinum welcome offer right now?
 
 Read {{amexpub:platinumday}} {{amexsrc:platinum|on Amex's own public Platinum Card page|at SOURCE}}: {{amexpub:platinum}}. On December 6, 2026 the pre-qualify check on {{amexsrc:platinum|that page|Amex's Platinum page}} said "You may be eligible to earn up to 150,000 points", and listed the possible Platinum offers as 100,000, 125,000 or 150,000 points. Amex shows each applicant their own number before they accept, so the figure you are offered can be lower than either top figure.
 
