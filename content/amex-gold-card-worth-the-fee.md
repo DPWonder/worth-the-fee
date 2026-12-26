@@ -1,13 +1,15 @@
 ---
 title: Is the Amex Gold Card worth its annual fee if you cook at home most nights?
 slug: amex-gold-card-worth-the-fee
-description: At $325 a year, the Gold Card pays off for a home cook only with about $8,125 of yearly grocery spend, or less if you use its monthly credits.
+description: "{{until:2026-12-31|Ends December 31: Resy $50, and December's dining $10, Uber Cash $10, Dunkin' $7. Whether the Gold Card earns back $325 a year for a home cook.|At $325 a year, the Gold Card pays off for a home cook only with about $8,125 of yearly grocery spend, or less if you use its monthly credits.}}"
 topic: amexcards
 cta: amex
 checked: 2026-12-08
 ---
 
-For a home cook the Amex Gold Card can cover its $325 annual fee, but only if you spend a lot at US supermarkets or you would use its monthly credits anyway. On grocery points alone, valued at 1 cent each, it takes about $8,125 of supermarket spending a year to pay the fee back.
+{{until:2026-12-31|Four Amex Gold credits run out on December 31, 2026: Resy (up to $50 for July to December), and December's dining ($10), Uber Cash ($10) and Dunkin' ($7). All need enrollment, and unused amounts do not roll over.
+
+|}}For a home cook the Amex Gold Card can cover its $325 annual fee, but only if you spend a lot at US supermarkets or you would use its monthly credits anyway. On grocery points alone, valued at 1 cent each, it takes about $8,125 of supermarket spending a year to pay the fee back.
 
 This page is information, not financial advice.
 

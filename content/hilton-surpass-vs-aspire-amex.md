@@ -7,7 +7,9 @@ cta: amex
 checked: 2026-11-20
 ---
 
-For two or three Hilton stays a year, the Surpass ($150) is the easier card to earn back, because its Hilton credits can cover most of the fee on those stays. The Aspire ($550) comes out ahead only if you will use its yearly free night at a hotel you would otherwise pay well for, plus its resort or flight credits.
+{{until:2026-12-31|Hilton card credits that run out on December 31, 2026: on the Surpass, up to $50 at Hilton properties for October to December; on the Aspire, up to $200 at Hilton resorts for July to December and up to $50 toward flights for October to December. Unused amounts do not carry over.
+
+|}}For two or three Hilton stays a year, the Surpass ($150) is the easier card to earn back, because its Hilton credits can cover most of the fee on those stays. The Aspire ($550) comes out ahead only if you will use its yearly free night at a hotel you would otherwise pay well for, plus its resort or flight credits.
 
 This page is information, not financial advice.
 
