@@ -51,7 +51,7 @@ Two sets of wording exist, and they do not match in every line. The $80, the 7 d
 2. Create the account with an email address that has not been used for Capital One Shopping before.
 3. Install the browser extension within 7 days and allow the permissions it asks for.
 4. Verify the email address, and the phone number when asked. For the email, open any Capital One Shopping message in your inbox and press a link in it: a member's invite page, read December 23, 2026, tells friends to "interact with" one.
-5. Place an order of at least $10 before tax and shipping within 30 days, at a store that shows a reward, with the extension active on the store's site.
+5. Place an order of at least $10 before tax and shipping within 30 days (on an iPhone within 21, to be safe: the App Store listing, read December 23, 2026, says 21), at a store that shows a reward, with the extension active on the store's site.
 6. Leave the extension installed until the bonus arrives, and use it about once a week; the help center names 90 days.
 7. When the rewards appear, exchange them for an e-gift card on the redemption page.
 
