@@ -4,7 +4,7 @@ slug: rakuten-browser-extension-safe-privacy
 description: The Rakuten extension collects data on the pages you visit: URLs, searches, cart items and order totals, even when idle. Uninstalling it stops that.
 topic: rakuten
 cta: rakuten
-checked: 2026-11-29
+checked: 2026-12-26
 ---
 
 The Rakuten extension collects data on the pages you visit, whether or not you are using it at that moment: page addresses, product searches, cart items, the offers you view or click, and order details on confirmation pages. It is published by Rakuten itself and listed in the Chrome Web Store, and uninstalling it stops that collection.
@@ -13,7 +13,7 @@ This page is information, not financial advice.
 
 ## What the Chrome Web Store listing says about data
 
-The listing for "Rakuten: Get Cash Back For Shopping" has a privacy section where the developer discloses what the extension handles. Read on November 29, 2026:
+The listing for "Rakuten: Get Cash Back For Shopping" has a privacy section where the developer discloses what the extension handles. Read on December 26, 2026, the same as on November 29:
 
 | Disclosure | What the listing shows |
 |---|---|
@@ -26,7 +26,7 @@ These are the developer's own declarations. The listing points to Rakuten's priv
 
 ## What Rakuten's own terms say it collects
 
-Rakuten's terms for the extension were last updated on March 13, 2026, and read the same on November 29 as on November 20. They say the extension collects information on the pages you visit "whether you are interacting with it or not." The terms list:
+Rakuten's terms for the extension were still dated March 13, 2026 when read on December 26. They say the extension collects information on the pages you visit "whether you are interacting with it or not." The terms list:
 
 - URLs of the pages you visit and general information about those pages.
 - Product searches and search results.
@@ -41,18 +41,18 @@ They also cover some web-based generative AI apps. There the extension looks for
 
 ## Who publishes it
 
-| Fact, seen November 29, 2026 | Detail |
+| Fact, seen December 26, 2026 | Detail |
 |---|---|
 | Name in the Chrome Web Store | Rakuten: Get Cash Back For Shopping |
 | Offered by | Ebates Performance Marketing Inc., doing business as Rakuten Rewards |
 | Users | 3,000,000 |
 | Rating | 4.7 out of 5, from about 43,600 ratings |
-| Version | 26.23.0 |
-| Last updated | November 26, 2026 (November 17 when read on November 20) |
+| Version | 26.25.0 (26.23.0 on November 29) |
+| Last updated | December 23, 2026 |
 
 The listing carries the store's "Featured" label and its notes that the extension was created by the owner of the listed website, rakuten.com, and that the publisher has no history of violations. That company is the same legal entity behind the Rakuten site; see [who owns Rakuten and how it makes money](/is-rakuten-legit-how-it-makes-money/).
 
-No independent security audit of the extension was found, so that part of "safe" is not confirmed. The Firefox listing could not be read on November 29, so its permissions list is not confirmed for this update. What can be checked is what Rakuten says the extension does.
+No independent security audit of the extension was found, so that part of "safe" is not confirmed. The Firefox listing could not be read on November 29, so its permissions list is not confirmed. What can be checked is what Rakuten says the extension does.
 
 ## What Rakuten uses the data for
 
@@ -61,9 +61,18 @@ No independent security audit of the extension was found, so that part of "safe"
 - Reminders about items left in a cart, and coupon suggestions at checkout.
 - Internal testing based on shopping behavior.
 
-When you activate an offer, a cookie is set through an affiliate network so the store can credit the order to Rakuten. The terms say this overwrites affiliate cookies from other companies for that store.
-
 For storage and disclosure, the terms point to Rakuten's main privacy policy, updated October 23, 2026. It says an activated shopping trip is disclosed to an affiliate network, or to the store itself, so the purchase can be credited. On how long data is kept, it says only that information is retained for as long as needed for the purposes it describes. No fixed period is given.
+
+## Does it act without a click from you?
+
+On two things the terms, read December 26, 2026, give different answers:
+
+| What happens | Does it need your click? |
+|---|---|
+| Collecting data on the pages you visit | No. It runs "whether you are interacting with it or not" |
+| Starting a shopping session, which sets the cookie that credits the order to Rakuten | Yes. The terms describe it as following when you accept the offer to start one |
+
+Once you accept, that cookie overwrites the ones other affiliate companies had set for the same store. So if you came through another cash back site, or through the link of a creator you want to support, activating Rakuten moves the credit for the order to Rakuten. Leave the offer alone on those orders.
 
 ## What you can turn off
 
@@ -77,6 +86,10 @@ For storage and disclosure, the terms point to Rakuten's main privacy policy, up
 The privacy policy says the extension must be uninstalled to withdraw consent to its collection. Whether disabling it in the browser, without removing it, has the same effect is not stated.
 
 You do not need the extension to earn. Starting each purchase from the Rakuten website or app also tracks it; see [the app compared with the extension](/rakuten-app-vs-browser-extension/). The extension mainly saves that step, which matters most to people who [forget to activate cash back](/rakuten-forgot-to-activate-cash-back/).
+
+## Coming from PayPal Honey in Firefox
+
+{{until:2026-12-29|PayPal says Honey's extension will no longer be available on Firefox from December 30, 2026|PayPal's Honey extension left Firefox on December 30, 2026}}. Before you put Rakuten's in its place, two things are worth knowing. Rakuten's extension also offers coupons at checkout, but it needs a Rakuten account and collects the data listed above. And the joining bonus for a new member does not depend on it: through a member's link it was {{rkbonus:now}} after {{rkbonus:spend}} of qualifying purchases within {{rkbonus:window}} when last read, and starting at the Rakuten website is enough. What else runs in Firefox, side by side: [PayPal Honey on Firefox, and what works instead](/paypal-honey-firefox-december-30-2026/).
 
 ## Who should skip it
 
@@ -94,8 +107,8 @@ Per Rakuten's terms: URLs of pages you visit, product searches, cart items, offe
 **Does the Rakuten extension track all the sites I visit?**
 Rakuten's terms say it collects information on the pages you visit, including URLs, even when you are not interacting with it.
 
-**How do I stop the data collection?**
-Uninstall the extension. You can still earn by starting at the Rakuten website or app.
+**Does the Rakuten extension activate cash back by itself?**
+Not by its terms, read December 26, 2026: it offers to start a shopping session, and the tracking cookie is set when you accept. Data collection runs without a click.
 
 ## Not a Rakuten member yet
 
