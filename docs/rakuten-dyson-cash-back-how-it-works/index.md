@@ -21,6 +21,8 @@ Yes. On Tuesday, December 22, 2026, Rakuten's Dyson page showed 1% cash back, do
 
 This page is information, not financial advice. Rates change daily, so check the store page on Rakuten on the day you buy. For this morning's headline rate here and at other stores, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
+**Buy now, or wait for a New Year's sale?** Dyson showed 20% on December 13 and 1% on December 26: [see how today's rate compares](/rakuten-new-years-sale-2027/?store=Dyson).
+
 ## The rate, and how it moves
 
 Rakuten's plain rate at Dyson is 1%: on December 3, 2026 the page showed 1% without a "was" label, and "was" is Rakuten's own sign for a raised rate. The page has no table of item rates, so the one online rate covers everything that earns. Raised rates came often and ended overnight:

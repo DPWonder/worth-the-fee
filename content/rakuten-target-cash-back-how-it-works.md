@@ -11,6 +11,8 @@ On Sunday, December 13, 2026, Rakuten showed 1% cash back at Target, the same ra
 
 This page is information, not financial advice. Rates change daily, so check the store page on Rakuten on the day you buy. For this morning's headline rate here and at other stores, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
+{{ny:store:Target}}
+
 ## The morning after Cyber Monday: what a Target order earns
 
 This site reads Rakuten's Target page every morning. All eight readings from November 24 to December 1, 2026, were 1%. The rate was not raised for Black Friday or Cyber Monday, so it did not fall back afterward either. The page showed no "was" label, which Rakuten adds when a rate has been raised, so 1% looks like the standard rate.

@@ -11,6 +11,8 @@ On December 26, 2026, Rakuten's page for Best Buy showed up to 10% cash back (up
 
 This page is information, not financial advice. Rates change daily, so check the store page on Rakuten on the day you buy. If the order does not show up at Rakuten, report it within 30 days of ordering: its terms for Best Buy give less time than its general 90 days. For this morning's headline rate here and at other stores, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/). Rakuten against BeFrugal and Capital One Shopping at Best Buy, read every morning since December 3: [which cash back site pays the most at Best Buy](/which-cash-back-site-pays-the-most-at-best-buy/). Paying with a Best Buy gift card? Rakuten's help page says that part earns nothing: [gift cards, store by store](/does-rakuten-cash-back-work-with-apple-pay-or-paypal/).
 
+**Buy now, or wait for a New Year's sale?** Best Buy showed up to 10% on December 26 and no higher rate on any morning since December 1: [see how today's rate compares](/rakuten-new-years-sale-2027/?store=Best+Buy).
+
 ## What earns the top Rakuten rate at Best Buy?
 
 Rakuten's headline for Best Buy, up to 10%, is one line of a longer list. Read December 26, 2026, its page for the store gave these rates:

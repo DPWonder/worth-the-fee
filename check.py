@@ -65,7 +65,7 @@ for p in pages + waits:
     if "not financial advice" not in body:
         bad("no advice disclaimer")
     for target in re.findall(r"\]\((/[^)#]*)\)", body):
-        t = target.strip("/")
+        t = target.split("?")[0].strip("/")   # a look-up opened on one store (?store=Dyson) is the page itself
         if (ROOT / "static" / t).is_file() if "ROOT" in globals() else (Path(__file__).parent / "static" / t).is_file():
             continue   # a file in static/ (calendar reminders, 2026-12-06), copied to the site root by build.py
         if not t.startswith("which-cash-back-site-pays-most-at-") and t not in slugs and t not in {x["slug"] for x in TOPICS.values()} | {"about", "disclosure", "how-we-check-facts", "offers", "ai-facts", "data", "how-long-has-each-rakuten-rate-lasted", "rakuten-stores-at-highest-rate-today", "rakuten-sign-up-bonus-today", "rakuten-rate-history", "rakuten-rates-after-cyber-monday-2026", "chase-sapphire-bonus-today", "is-rakuten-having-a-sale-today", "rakuten-cash-back-rate-changes-today", "rakuten-vs-befrugal-rates-today", "rakuten-vs-capital-one-shopping-rates-today","befrugal-cash-back-rates-today-by-store", "rakuten-big-deal-reveal-today", "which-cash-back-site-pays-most-today"} | {x["path"].strip("/") for x in CATEGORIES} | set(GENERATED):

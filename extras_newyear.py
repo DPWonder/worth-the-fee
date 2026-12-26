@@ -11,6 +11,7 @@ import json
 import re
 from datetime import date
 from pathlib import Path
+from urllib.parse import quote_plus
 
 import extras_code
 import extras_order as order
@@ -128,11 +129,30 @@ def _tops(b, got, most=15):
     return "\n".join(out + [f"| {_name(s, got[s])} | {got[s]['now']} | {got[s]['same']} of {got[s]['n']} |" for _, s in rows[:most]])
 
 
+LINK_UNTIL = "2027-01-02"   # the last reading day on which other pages lead here
+
+
+def store_line(b, got, s):
+    """One sentence for a store's own page, with the look-up opened on that store; "" after New Year or when the store shows no percentage."""
+    v = got.get(s)
+    if not v or b.RATE_DAY > LINK_UNTIL or not b._has_content(SLUG):
+        return ""
+    said = (f"{s} showed {v['top']} on {_short(v['topday'])} and {v['now']} on {_short(b.RATE_DAY)}" if v["up"] else
+            f"{s} showed {v['now']} on {_short(b.RATE_DAY)} and no higher rate on any morning since December 1")
+    return f"**Buy now, or wait for a New Year's sale?** {said}: [see how today's rate compares](/{SLUG}/?store={quote_plus(s)})."
+
+
+def list_line(b):
+    return "" if b.RATE_DAY > LINK_UNTIL or not b._has_content(SLUG) else (
+        f"**Waiting for a New Year's sale?** [Buy now or wait, store by store](/{SLUG}/): whether a store's rate today is its highest since December 1.")
+
+
 def tokens(text, where=""):
     if "{{ny:" not in text:
         return text
     b = x._b()
     got = stores(b)
+    text = re.sub(r"\{\{ny:store:([^}]+)\}\}", lambda m: store_line(b, got, m.group(1)), text).replace("{{ny:list}}", list_line(b))
     if len(got) < 100:
         raise SystemExit(f"{{{{ny:...}}}}: only {len(got)} stores with a rate and ten earlier mornings ({where})")
     made = {"lead": lambda: _lead(b), "count": lambda: _count(b, got), "groups": lambda: _groups(b, got), "tops": lambda: _tops(b, got), "n": lambda: str(len(got)), "day": lambda: _long(b.RATE_DAY)}
@@ -165,7 +185,7 @@ window.nybSay=function(n){return F.w[n]?other(n):say(n)};
 function go(){var t=k(q.value),n=L[t],c;if(!t)return;if(!n){c=N.filter(function(s){return k(s).indexOf(t)===0});if(!c.length&&t.length>3)c=N.filter(function(s){return k(s).indexOf(t)>-1});n=c.length===1?c[0]:null}
 m.hidden=!!n;if(n){o.innerHTML=nybSay(n);o.hidden=false;if(window.gtag&&n!==F.first)gtag("event","store_lookup",{store:n,where:"newyear"})}else{o.hidden=true;m.textContent=c&&c.length>1?"More than one store fits: "+c.slice(0,6).join(", ")+".":"We do not read that store at Rakuten, or not for long enough to compare. Look for it on Rakuten itself."}}
 var l=d.getElementById("nyb-names");N.forEach(function(n){var p=d.createElement("option");p.value=n;l.appendChild(p)});
-d.getElementById("nyb-in").hidden=false;q.addEventListener("change",go);q.addEventListener("input",function(){if(L[k(q.value)])go();else{o.hidden=true;m.hidden=true}});q.addEventListener("focus",function(){q.select()});q.addEventListener("keydown",function(ev){if(ev.key==="Enter"){ev.preventDefault();go();q.blur()}})})();"""
+d.getElementById("nyb-in").hidden=false;var u=/[?&]store=([^&#]*)/.exec(location.search);if(u){try{q.value=decodeURIComponent(u[1].replace(/\+/g," "));go()}catch(z){}}q.addEventListener("change",go);q.addEventListener("input",function(){if(L[k(q.value)])go();else{o.hidden=true;m.hidden=true}});q.addEventListener("focus",function(){q.select()});q.addEventListener("keydown",function(ev){if(ev.key==="Enter"){ev.preventDefault();go();q.blur()}})})();"""
 
 
 def say(b, s, v):

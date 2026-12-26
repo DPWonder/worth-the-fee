@@ -17,6 +17,8 @@ BeFrugal, another cash back site, had a standard rate of {{bfstd:Dyson}} at Dyso
 
 This page is information, not financial advice. The rate on the store's Rakuten page when you start the trip is the one that counts. Cash back is paid on the price after discounts, before tax and shipping.
 
+{{ny:store:Dyson}}
+
 ## How the rates moved
 
 This site reads the headline rate on each store's Rakuten page every morning, signed out. How far each has moved since it began:

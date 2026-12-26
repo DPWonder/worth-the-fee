@@ -20,6 +20,8 @@ Yes. On Tuesday, December 22, 2026, Rakuten's Sam's Club page showed 1% cash bac
 
 This page is information, not financial advice. Rates change daily, so check the store page on Rakuten on the day you buy. For this morning's headline rate here and at other stores, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
+**Buy now, or wait for a New Year's sale?** Sam's Club showed 10% on December 14 and 1% on December 26: [see how today's rate compares](/rakuten-new-years-sale-2027/?store=Sam%27s+Club).
+
 ## The two tiers seen on November 24, 2026
 
 | Category | Rate shown | Rakuten's "was" label |

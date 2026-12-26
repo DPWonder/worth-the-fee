@@ -11,6 +11,8 @@ checked: 2026-12-23
 
 This page is information, not financial advice. Rates change daily, so check the store page on Rakuten on the day you buy. If the order does not show up at Rakuten, report it within 30 days of ordering: its terms for Best Buy give less time than its general 90 days. For this morning's headline rate here and at other stores, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/). Rakuten against BeFrugal and Capital One Shopping at Best Buy, read every morning since December 3: [which cash back site pays the most at Best Buy](/which-cash-back-site-pays-the-most-at-best-buy/). {{until:2026-12-24|For Christmas, Best Buy takes pickup orders until 5 p.m. local time on December 24. They may earn, but Rakuten does not promise it: [gifts that need no parcel](/rakuten-cash-back-last-minute-gifts-december-2026/); other stores' [order-by dates](/christmas-order-by-dates-2026-by-store/).|Paying with a Best Buy gift card? Rakuten's help page says that part earns nothing: [gift cards, store by store](/does-rakuten-cash-back-work-with-apple-pay-or-paypal/).}}
 
+{{ny:store:Best Buy}}
+
 ## What is excluded
 
 Rakuten's terms say cash back is only on select categories. As read on {{terms:Best Buy}}, these earn nothing:

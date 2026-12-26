@@ -8,7 +8,7 @@ On December 26, 2026, the highest headline Rakuten rates among 502 large stores 
 
 This page is information, not financial advice. Rates change daily, and sometimes within a day, so the rate on Rakuten at the moment you activate is the one that counts.
 
-Whether Rakuten is running a double cash back or site-wide sale today, and which stores it covers, is on [is Rakuten having a sale today](/is-rakuten-having-a-sale-today/).
+Whether Rakuten is running a double cash back or site-wide sale today, and which stores it covers, is on [is Rakuten having a sale today](/is-rakuten-having-a-sale-today/). **Waiting for a New Year's sale?** [Buy now or wait, store by store](/rakuten-new-years-sale-2027/): whether a store's rate today is its highest since December 1.
 
 ## Rates read on December 26, 2026
 
