@@ -25,11 +25,11 @@ At Best Buy the headline is "up to": on Rakuten's list read December 12, most ca
 
 Not read on the store's own site (Macy's and Kohl's refused an automated reader on December 10 and 12 and were not tried again), so no date is given here: Amazon, Apple, Macy's, Kohl's, Nordstrom, Sephora, Ulta, Dick's Sporting Goods, Crate & Barrel, Williams Sonoma, L.L.Bean, Lands' End, Old Navy and Gap. Rakuten's rates for some of them on December 25, 2026: Macy's 2%, Kohl's 2%, Sephora 2%, Ulta 2%, Apple 2%, Nordstrom none. Does an online order you pick up in the store earn? Store by store: [order online, pick up in the store](/rakuten-cash-back-last-minute-gifts-december-2026/).
 
-## Too late to ship? Gifts that need no parcel
+## After Christmas: gift cards, returns and the sales
 
-A gift card by email, flowers and a booked tour need no parcel. On December 25, 2026 Rakuten showed 22% at Teleflora, whose flowers a local florist delivers, 15% at FTD and 10% on Viator tours. For flowers, go by the delivery day the checkout gives you: no florist's last order time was read here. What each store's terms leave out (Viator gift vouchers earn nothing): [Rakuten cash back on last-minute gifts](/rakuten-cash-back-last-minute-gifts-december-2026/).
+Were you given a gift card? At 178 stores, what you pay with one earns no Rakuten cash back: [paying with a gift card, store by store](/does-rakuten-cash-back-work-with-apple-pay-or-paypal/). Sending something back: [what a return does to your cash back](/rakuten-cash-back-if-you-return-a-gift/). The sales: [Rakuten after Christmas](/rakuten-christmas-cash-back-2026/).
 
-A gift card sent by email needs no shipping at all. Giftcards.com showed 3% on Rakuten on December 25, 2026; the cards that earn nothing there, and whether such an order counts toward the $50 new-member bonus, are on [do gift card purchases earn Rakuten cash back](/rakuten-gift-cards-cash-back/). Best Buy's own page points to its e-Gift Card for December 25 itself; on Rakuten's list for Best Buy, gift cards earn nothing.
+Giftcards.com showed 3% on Rakuten on December 25, 2026; the cards that earn nothing there, and whether such an order counts toward the $50 new-member bonus, are on [do gift card purchases earn Rakuten cash back](/rakuten-gift-cards-cash-back/). On Rakuten's list for Best Buy, gift cards earn nothing.
 
 ## Mailing it yourself: carrier send-by dates
 

@@ -10,7 +10,7 @@ Every order has to start on Rakuten's site, in its app or with its browser exten
 
 Upgraded Points' article also named two earlier days, and this site's early readings show how they went: on December 14 at about 2:30 AM Pacific, all of the 10 stores it named that this site reads showed 10% or more, 7 of them raised since the morning before; on December 10 at about 2:30 AM Pacific, 5 of the 15 stores it named that this site reads showed 10% or more, 1 of them raised since the morning before. So a one-day rate can start later in the day than that, or not come at every store: look at the store's page on Rakuten right before you order.
 
- Macy's own after-Christmas sale [usually starts online on Christmas Day](https://thekrazycouponlady.com/tips/money/holiday-clearance-schedules), a day before the reported rate: an order on December 25 would miss it.
+
 
 This page is information, not financial advice.
 
@@ -94,11 +94,10 @@ For somebody new to Rakuten: a $50 order at 10% earns $5.00, and because it earn
 
 ## When is an order after Christmas paid?
 
-An order made on December 25, 2026 is paid by May 15, 2027 if the store confirms it in 3 weeks, and by August 15, 2027 if it takes 14. By Rakuten's help page one confirmed in 3 weeks could be in the payment of February 15, 2027; its blog counts only what is confirmed by December 31 for that one. Rakuten pays four times a year, once the balance is at least $5; [the payment dates](/rakuten-when-do-you-get-paid/). For Hotels.com the wait starts after the stay. A return takes the cash back away again: [if you return a gift](/rakuten-cash-back-if-you-return-a-gift/).
+An order made on December 26, 2026 is paid by May 15, 2027 if the store confirms it in 3 weeks, and by August 15, 2027 if it takes 14. By Rakuten's help page one confirmed in 3 weeks could be in the payment of February 15, 2027; its blog counts only what is confirmed by December 31 for that one. Rakuten pays four times a year, once the balance is at least $5; [the payment dates](/rakuten-when-do-you-get-paid/). For Hotels.com the wait starts after the stay. A return takes the cash back away again: [if you return a gift](/rakuten-cash-back-if-you-return-a-gift/).
 
 ## Who should skip it
 
-- What you want may be gone by Saturday: at a store that shows 2%, waiting is worth $8 on a $100 order.
 - You buy clearance off the shelf, or pay with a gift card at one of the stores above.
 
 ## Quick answers

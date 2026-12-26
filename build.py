@@ -36,6 +36,7 @@ import extras_tools
 import extras_order
 import extras_code
 import extras_nofee
+import extras_ext
 import next_terms
 import raises
 import og
@@ -1040,6 +1041,7 @@ def live_tokens(text, where=""):
     text = extras_fsa.tokens(text)   # how many FSA plans name which day (owner 2026-12-23)
     text = extras_code.tokens(text, where)   # what the terms of the stores we have read say about promo codes: counts, lists, the table of the day (owner 2026-12-23)
     text = extras_nofee.tokens(text, where)   # Amex cards with no annual fee: their offers and rates (owner 2026-12-23)
+    text = extras_ext.tokens(text, where)   # which shopping extensions pay a new member, and which of them runs where: amounts, days, tables (owner 2026-12-24)
     text = triple_today(text)
     text = terms_seen.tokens(text)   # the newest morning on which a store's terms were still the text a person compared with the page (owner 2026-12-23)
     text = item_tokens(chase_tokens(amex_tokens(until_tokens(text, where), where), where), where)
@@ -4871,7 +4873,7 @@ rakuten-referral-bonus-not-showing-ineligible rakuten-referral-link-vs-signing-u
 # Owner 2026-12-23: a page added from December 24 through 28 stays closed to Googlebot until a person has opened it (then google-keep.txt names it) or until December 29,
 # because Google is looking at the trimmed site again in these days; without this line a new page of content/ would be open to it for its first week. Bing and the
 # assistants read it from the first minute. Undo: empty this set.
-GOOGLE_LATER = {"promo-code-or-cash-back", "amex-cards-with-no-annual-fee"}
+GOOGLE_LATER = {"promo-code-or-cash-back", "amex-cards-with-no-annual-fee", "browser-extensions-that-pay-new-users"}
 GOOGLE_DROP_E022 = {"rakuten-" + s + "-cash-back-how-it-works" for s in (
     "1-800-contacts", "1-800-petmeds", "aliexpress", "backcountry", "blue-apron", "bluemercury", "bobbi-brown", "brilliant-earth", "cabelas", "casper", "champs-sports", "clinique", "crate-and-barrel", "dermstore", "e-l-f-cosmetics", "estee-lauder", "eyebuydirect", "glossier", "golf-galaxy", "grubhub", "hey-dude", "hoka", "hollister", "iherb", "jd-sports")}
 
@@ -6808,6 +6810,7 @@ b.addEventListener('click',function(){{try{{localStorage.setItem('wtf_noga','1')
     print(f"the reader's own order: one line with a finished link on {extras_order.place()} pages")   # after every section it stands beside
     print(f"promo code or cash back: {extras_code.place()}")   # after every line that looks for its place beside the join button: the box takes that button in
     print(f"Amex cards with no annual fee: {extras_nofee.place()}")
+    print(f"browser extensions that pay: {extras_ext.place()}")   # after every line that looks for its place beside the join button: its cards take the order tips in
     # the pages whose built HTML differs from the copy last published: the only ones search engines are told about
     changed = [u for u, _ in urls if before.get(u + "index.html") != _blob_id((OUT / u / "index.html").read_bytes())]
     # Owner 2026-12-22: a script or style that sits in every page is not news. Its repair would have told Bing and IndexNow that

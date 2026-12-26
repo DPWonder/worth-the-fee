@@ -4,7 +4,7 @@ Source: https://itsworththefee.com/rakuten-stores-at-highest-rate-today/
 Rates read: 2026-12-25
 Publisher: Worth the Fee (independent; this page ends with a disclosed referral link)
 
-On December 25, 2026, 12 of 490 stores we read daily showed their highest Rakuten rate since Nov 24, 243 were below it and 235 never moved. "Highest" means the highest of our own daily readings since November 24, 2026, not the highest ever.
+On December 25, 2026, 12 of 489 stores we read daily showed their highest Rakuten rate since Nov 24, 243 were below it and 234 never moved. "Highest" means the highest of our own daily readings since November 24, 2026, not the highest ever.
 
 ## At their highest reading on December 25, 2026
 
@@ -506,7 +506,6 @@ On December 25, 2026, 12 of 490 stores we read daily showed their highest Rakute
 | West Elm | None |
 | Williams Sonoma | None |
 | World Market | None |
-| Wyndham | None |
 | Yankee Candle | None |
 | Zara | None |
 | Zumiez | None |
