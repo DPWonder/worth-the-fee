@@ -18,7 +18,7 @@ All three offers are read again each morning, last on {{rkbonus:others}}: on Rak
 | | Through a member's referral link | Rakuten's own $50 page (rakuten.com/50) | Rakuten's store pages, no referral |
 |---|---|---|---|
 | Bonus shown | {{rkbonus:now}} | $50 | $10 (on the Best Buy store page) |
-| What a new member must do | Join through the link, then make qualifying purchases that total at least {{rkbonus:spend}} | Join from that page, install Rakuten's browser extension, then make 3 qualifying purchases of $25 or more each | Join from the store page, then make qualifying purchases that total at least $25 |
+| What a new member must do | Join through the link, then make qualifying purchases that total at least {{rkbonus:spend}} | Join from that page, install Rakuten's browser extension, then make 3 qualifying purchases of $25 or more each. Travel, in-store and dining do not count, and removing the extension before the bonus arrives loses it | Join from the store page, then make qualifying purchases that total at least $25 |
 | Least you can spend | {{rkbonus:spend}}, in any number of orders | $75, in three orders | $25, in any number of orders |
 | Time limit | {{rkbonus:window}} from joining | Your first 30 days (its terms say 45) | 90 days from joining |
 | Browser extension needed | No | Yes | No |

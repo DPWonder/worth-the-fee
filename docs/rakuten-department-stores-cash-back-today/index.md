@@ -32,7 +32,7 @@ On December 25, 2026, Woot shows the highest headline Rakuten rate among the 23 
 | Rue La La | None | None | Showed the same headline rate on all 23 days we read it since Dec 3. |
 | Saks Off 5th | None | None | Showed the same headline rate on all 27 days we read it since Nov 29. |
 | SSENSE | None | None | Showed the same headline rate on all 23 days we read it since Dec 3. |
-| Walmart | None | None | Fewer than three daily readings so far. |
+| Walmart | None | None | Paid as a dollar amount on some days, so not compared here. |
 
 ## Quick answers
 

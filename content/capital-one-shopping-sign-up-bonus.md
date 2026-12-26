@@ -52,9 +52,9 @@ Two sets of wording exist, and they do not match in every line. The $80, the 7 d
 
 1. Open a referral link and read the amount and the terms on that page before typing anything. The amount is shown on the offer page, not in the help center. On this page that link is the "Join Capital One Shopping" button under the short answer and again at the end; it opens Capital One Shopping's own offer page, where the account is created.
 2. Create the account with an email address that has not been used for Capital One Shopping before.
-3. Install the browser extension within 7 days and allow the permissions it asks for.
+3. Install the browser extension within 7 days and allow the permissions it asks for. On an iPhone, get the app first, then turn on [its extension in Safari](/capital-one-shopping-referral-bonus-on-a-phone/); the app alone does not count.
 4. Verify the email address, and the phone number when asked. For the email, open any Capital One Shopping message in your inbox and press a link in it: a member's invite page, read December 23, 2026, tells friends to "interact with" one.
-5. Place an order of at least $10 before tax and shipping within 30 days (on an iPhone within 21, to be safe: the App Store listing, read December 23, 2026, says 21), at a store that shows a reward, with the extension active on the store's site.
+5. Place an order of at least $10 before tax and shipping within 30 days (on an iPhone within 21, to be safe: the App Store listing, read December 23, 2026, says 21), at a store that shows a reward, with the extension active on the store's site. Gift cards, subscription renewals and orders placed in a store typically earn nothing. Start no other bonus offer of Capital One Shopping until the $80 is there: when two overlap, only the one started last may pay.
 6. Leave the extension installed until the bonus arrives, and use it about once a week; the help center names 90 days.
 7. When the rewards appear, exchange them for an e-gift card on the redemption page.
 

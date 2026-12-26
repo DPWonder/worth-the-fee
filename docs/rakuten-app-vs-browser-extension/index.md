@@ -41,7 +41,7 @@ The toolbar icon tells you where you stand on a computer:
 ## When the app fails
 
 - **You leave the window the app opened.** Rakuten says the window you buy in must have come from a Rakuten link. Finishing the order in a different browser tab breaks that.
-- **The store's own app.** What happens if the order is completed in the retailer's own app is not covered in the Rakuten articles read. It is not confirmed, so the cautious path is to finish checkout in the page the Rakuten app opened.
+- **The store's own app.** [Nine stores exclude such orders](/what-does-not-earn-rakuten-cash-back/) in their terms at Rakuten, among them Nike's SNKRS app, Finish Line and 1-800 Contacts. For the others the Rakuten articles read do not say, so finish checkout in the page the Rakuten app opened.
 - **A coupon from elsewhere.** Codes not listed on Rakuten may void cash back, in the app as on a computer.
 
 ## The iPhone middle path

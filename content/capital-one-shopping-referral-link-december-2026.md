@@ -38,9 +38,9 @@ Capital One Shopping's pages describe a link: the help center says the referred 
 
 1. Open the referral link and read the amount and the terms on that page.
 2. Create the account with an email address not used for Capital One Shopping before.
-3. Install the browser extension within 7 days and allow the permissions it asks for.
+3. Install the browser extension within 7 days and allow the permissions it asks for. On an iPhone, get the app first, then turn on [its extension in Safari](/capital-one-shopping-referral-bonus-on-a-phone/); the app alone does not count.
 4. Verify the email address, and the phone number when asked. For the email, open any Capital One Shopping message in your inbox and press a link in it, as a member's invite page says (read December 23, 2026).
-5. Place an order of at least $10 before tax and shipping within 30 days (on an iPhone within 21, to be safe: the App Store listing, read December 23, 2026, says 21), with the extension active on the store's site. The terms say another cash back site or extension can cost a new user a bonus.
+5. Place an order of at least $10 before tax and shipping within 30 days (on an iPhone within 21, to be safe: the App Store listing, read December 23, 2026, says 21), with the extension active on the store's site. Gift cards, subscription renewals and orders placed in a store typically earn nothing. Start no other bonus offer of Capital One Shopping until the $80 is there: when two overlap, only the one started last may pay. The terms say another cash back site or extension can cost a new user a bonus.
 6. Leave the extension installed and use it about once a week for 90 days. Doing both the $10 order and the 90 days of use covers either wording.
 
 ## When the rewards arrive

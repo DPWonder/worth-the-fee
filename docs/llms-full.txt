@@ -2249,7 +2249,7 @@ Since November 24, 2026, this page has recorded Rakuten's headline cash back rat
 | Boohoo | 2% | 2% (Dec 3) | 2% (Dec 3) | 0 | 23 |
 | Booking.com | Up to 8% | Up to 8% (Nov 27) | Up to 6% (Nov 24) | 7 | 32 |
 | Books-A-Million | 2% | 2% (Dec 2) | 2% (Dec 2) | 0 | 24 |
-| Boost Mobile | $7 | $7 (Dec 3) | $7 (Dec 3) | 2 | 23 |
+| Boost Mobile | $7 | $10 (Dec 14) | $7 (Dec 3) | 2 | 23 |
 | Boscov's | 2% | 2% (Dec 3) | 2% (Dec 3) | 0 | 23 |
 | Brilliant Earth | Up to 5% | Up to 10% (Dec 2) | Up to 10% (Dec 2) | 1 | 24 |
 | Brooklinen | 2% | 10% (Dec 14) | 2% (Dec 2) | 2 | 24 |
@@ -2273,7 +2273,7 @@ Since November 24, 2026, this page has recorded Rakuten's headline cash back rat
 | Chaco | 3% | 3% (Dec 3) | 3% (Dec 3) | 0 | 23 |
 | Champs Sports | 3% | 15% (Nov 30) | 12% (Nov 29) | 8 | 27 |
 | Charlotte Tilbury | 2% | 2% (Dec 2) | 2% (Dec 2) | 0 | 24 |
-| CheapOair | Up to $15 | Up to $15 (Dec 2) | Up to $15 (Dec 2) | 2 | 24 |
+| CheapOair | Up to $15 | Up to $30 (Dec 8) | Up to $15 (Dec 2) | 2 | 24 |
 | Chewy | 2% | 15% (Nov 30) | 6% (Nov 24) | 10 | 32 |
 | Chico's | 2% | 10% (Dec 7) | 2% (Dec 2) | 4 | 24 |
 | Clarks | None | 2% (Dec 2) | 2% (Dec 2) | 1 | 24 |
@@ -2461,7 +2461,7 @@ Since November 24, 2026, this page has recorded Rakuten's headline cash back rat
 | MeUndies | 2% | 2% (Dec 3) | 2% (Dec 3) | 0 | 23 |
 | Michael Kors | 2% | 15% (Nov 29) | 15% (Nov 29) | 4 | 27 |
 | Michael Kors Outlet | 2% | 10% (Dec 3) | 10% (Dec 3) | 3 | 23 |
-| Mint Mobile | Up to $10 | Up to $10 (Dec 2) | Up to $10 (Dec 2) | 2 | 24 |
+| Mint Mobile | Up to $10 | Up to $12 (Dec 14) | Up to $10 (Dec 2) | 2 | 24 |
 | Minted | 2% | 10% (Dec 7) | 2% (Dec 2) | 2 | 24 |
 | Mixbook | 4% | 12% (Dec 5) | 4% (Dec 2) | 8 | 24 |
 | ModCloth | 5% | 5% (Dec 3) | 5% (Dec 3) | 0 | 23 |
@@ -2616,7 +2616,7 @@ Since November 24, 2026, this page has recorded Rakuten's headline cash back rat
 | Theory | 2% | 2% (Dec 3) | 2% (Dec 3) | 0 | 23 |
 | ThirdLove | None | None (Dec 3) | None (Dec 3) | 0 | 23 |
 | ThriftBooks | 2% | 10% (Dec 14) | 2% (Dec 2) | 2 | 24 |
-| Thrive Market | Up to $7.50 | Up to $7.50 (Dec 2) | Up to $7.50 (Dec 2) | 2 | 24 |
+| Thrive Market | Up to $7.50 | Up to $10 (Dec 14) | Up to $7.50 (Dec 2) | 2 | 24 |
 | Ticketmaster | Up to 3% | Up to 3% (Nov 29) | Up to 3% (Nov 29) | 0 | 27 |
 | TikTok Shop | None | None (Dec 3) | None (Dec 3) | 0 | 23 |
 | Tillys | 2% | 2% (Dec 2) | 2% (Dec 2) | 0 | 24 |
@@ -2645,14 +2645,14 @@ Since November 24, 2026, this page has recorded Rakuten's headline cash back rat
 | UNTUCKit | 2.5% | 10% (Dec 14) | 2.5% (Dec 3) | 3 | 23 |
 | Vans | 2% | 2% (Nov 29) | 2% (Nov 29) | 0 | 27 |
 | Vera Bradley | 3% | 3% (Dec 23) | 2% (Dec 3) | 1 | 23 |
-| Verizon | Up to $100 | Up to $75 (Nov 24) | Up to $75 (Nov 24) | 3 | 32 |
+| Verizon | Up to $100 | Up to $150 (Nov 25) | Up to $75 (Nov 24) | 3 | 32 |
 | Viator | 10% | 15% (Nov 30) | 11% (Nov 24) | 5 | 32 |
 | Victoria's Secret | 2% | 2% (Nov 24) | 2% (Nov 24) | 0 | 32 |
 | Vince | 3% | 3% (Dec 3) | 3% (Dec 3) | 0 | 23 |
 | Vince Camuto | 3% | 3% (Dec 3) | 3% (Dec 3) | 0 | 23 |
 | Vineyard Vines | 2% | 10% (Dec 7) | 2% (Dec 2) | 4 | 24 |
 | Vionic | 2% | 10% (Dec 7) | 2% (Dec 3) | 4 | 23 |
-| Visible | $20 | $20 (Dec 2) | $20 (Dec 2) | 6 | 24 |
+| Visible | $20 | $60 (Dec 5) | $20 (Dec 2) | 6 | 24 |
 | Vistaprint | 2% | 15% (Nov 30) | 12% (Nov 29) | 9 | 27 |
 | Vitamix | 4.5% | 10% (Dec 7) | 4.5% (Dec 2) | 5 | 24 |
 | Vivid Seats | 2% | 10% (Dec 1) | 2% (Nov 29) | 6 | 27 |
@@ -2843,7 +2843,7 @@ On December 25, 2026, Meta shows the highest headline Rakuten rate among the 42 
 | Dell Outlet | None | None | Showed the same headline rate on all 23 days we read it since Dec 3. |
 | GameStop | None | None | Showed the same headline rate on all 28 days we read it since Nov 28. |
 | Skullcandy | None | None | Showed the same headline rate on all 23 days we read it since Dec 3. |
-| Boost Mobile | $7 | $7 | Fewer than three daily readings so far. |
+| Boost Mobile | $7 | $7 | Paid as a dollar amount on some days, so not compared here. |
 
 ## Quick answers
 
@@ -3059,7 +3059,7 @@ On December 25, 2026, Woot shows the highest headline Rakuten rate among the 23 
 | Rue La La | None | None | Showed the same headline rate on all 23 days we read it since Dec 3. |
 | Saks Off 5th | None | None | Showed the same headline rate on all 27 days we read it since Nov 29. |
 | SSENSE | None | None | Showed the same headline rate on all 23 days we read it since Dec 3. |
-| Walmart | None | None | Fewer than three daily readings so far. |
+| Walmart | None | None | Paid as a dollar amount on some days, so not compared here. |
 
 ## Quick answers
 
@@ -3298,7 +3298,7 @@ On December 25, 2026, Viator shows the highest headline Rakuten rate among the 3
 | Kayak | None | None | Showed the same headline rate on all 24 days we read it since Dec 2. |
 | National Car Rental | None | None | Showed the same headline rate on all 24 days we read it since Dec 2. |
 | Southwest Airlines | None | None | Showed the same headline rate on all 24 days we read it since Dec 2. |
-| CheapOair | Up to $15 | Up to $15 | Fewer than three daily readings so far. |
+| CheapOair | Up to $15 | Up to $15 | Paid as a dollar amount on some days, so not compared here. |
 
 ## Quick answers
 
@@ -6549,7 +6549,8 @@ Neither route is reliably higher. In November 2026 both used the same wording an
 
 ## What the link does not change
 
-- **The lifetime rule.** The Points Guy reports the Platinum terms say "you may not be eligible to receive a welcome offer" if you have or have had the card. Whether referral applications are treated differently is not confirmed; no source read says they are. See [the once-per-lifetime rule](/amex-once-per-lifetime-welcome-offer-rule/).
+- **The lifetime rule.** The Points Guy reports the Platinum terms say "you may not be eligible to receive a welcome offer" if you have or have had the card. Whether referral applications are treated differently is not confirmed; no source read says they are. If you also want the Gold Card's offer, take the Gold first: having had the Platinum can rule it out. See [the once-per-lifetime rule](/amex-once-per-lifetime-welcome-offer-rule/).
+- **Closing it early.** The Points Guy and One Mile at a Time quote Amex offer terms that let it withhold or take back the points if you cancel or downgrade within 12 months. Whether the Platinum offer says so is not confirmed; see [when the fee is charged and refunded](/amex-platinum-annual-fee-when-charged-and-refund/).
 - **Approval.** Amex publishes no minimum score or income. Guides describe the usual applicant as having good to excellent credit. See [approval requirements](/amex-platinum-approval-requirements/).
 - **What counts as spending.** The annual fee, interest, gift cards, prepaid cards and person-to-person payments do not count, and refunds are taken back off the total. See [the spending requirement](/amex-platinum-welcome-offer-spending-requirement/).
 
@@ -9069,6 +9070,7 @@ The spending needed depends on the store's rate. BeFrugal's terms work out cash 
 
 - Cash back from the 110 stores on BeFrugal's bonus exclusions list, effective December 22, 2026. They are mostly subscriptions and services, such as Instacart, DoorDash and Uber Eats.
 - Earnings from the BeFrugal Gift Card Mall and from BeFrugal Rewards.
+- Two other offers rule the sign-up bonus out: a Restaurant Bonus, and joining through an "Exclusive New Member Sign Up Offer", which is typically not eligible. [All the limits](/befrugal-sign-up-bonus-how-it-works/).
 - An order that is returned, exchanged or changed after it is placed. The Cash Back FAQ says this "may void" the cash back.
 - An order paid with a gift card, at most stores.
 
@@ -9076,7 +9078,7 @@ The full table is on [how the BeFrugal sign-up bonus works](/befrugal-sign-up-bo
 
 ## When the $10 arrives
 
-BeFrugal's terms say the bonus becomes payable within 30 to 90 days after the purchase date. The join form's wording ties it to having $20 in Payable cash back. An order placed on December 1, 2026 would on that range become payable between about December 31, 2026 and March 1, 2027.
+BeFrugal's terms say the bonus becomes payable within 30 to 90 days after the purchase date. Through a referral link it is payable once you have $10 in Payable cash back (read December 7, 2026); joining directly, $20. An order placed on December 1, 2026 would on that range become payable between about December 31, 2026 and March 1, 2027.
 
 ## Who should skip it
 
@@ -10092,7 +10094,7 @@ Whether an Amazon, Walmart or Target gift card is on the list today is not confi
 
 1. **Wait until the rewards have posted.** An order shows as pending after a few days. The terms say rewards "typically post approximately 30 to 90 days" after an eligible purchase; travel rewards are paid 60 to 90 days after the trip ends, per the help center.
 2. **Reach $5.00.** That is the minimum balance in the terms.
-3. **Sign in and open the redemption page.** It asks for a verified email and a United States phone number, and it may ask you to connect a card or bank account.
+3. **Sign in and open the redemption page.** It asks for a verified email and a United States phone number that is on no other account, and it may ask you to connect a card or bank account.
 4. **Pick a store.** The help center says you can "choose from dozens of retailers"; the list changes.
 5. **Find the card in your account.** The confirmation email comes within 24 to 72 business hours, and the card shows under gift card purchases in your account settings within three business days.
 
@@ -10113,7 +10115,7 @@ The terms are dated December 17, 2026. After redeeming, you find the card codes 
 
 ## What you need before your first redemption
 
-The terms list several checks. Your account must be in good standing. You must pass its verification and fraud checks, give a working United States phone number and verify your email. It may also ask you to connect an eligible credit card or bank account, which you can disconnect later. The terms also say rewards may be subject to tax: the help center asks for a Form W-9 once a year's rewards that did not come from purchases, such as bonuses, reach $1,900.
+The terms list several checks. Your account must be in good standing. You must pass its verification and fraud checks, give a working United States phone number that is on no other account and verify your email. It may also ask you to connect an eligible credit card or bank account, which you can disconnect later. The terms also say rewards may be subject to tax: the help center asks for a Form W-9 once a year's rewards that did not come from purchases, such as bonuses, reach $1,900.
 
 ## How to pick a card
 
@@ -10358,9 +10360,9 @@ Capital One Shopping's pages describe a link: the help center says the referred 
 
 1. Open the referral link and read the amount and the terms on that page.
 2. Create the account with an email address not used for Capital One Shopping before.
-3. Install the browser extension within 7 days and allow the permissions it asks for.
+3. Install the browser extension within 7 days and allow the permissions it asks for. On an iPhone, get the app first, then turn on [its extension in Safari](/capital-one-shopping-referral-bonus-on-a-phone/); the app alone does not count.
 4. Verify the email address, and the phone number when asked. For the email, open any Capital One Shopping message in your inbox and press a link in it, as a member's invite page says (read December 23, 2026).
-5. Place an order of at least $10 before tax and shipping within 30 days (on an iPhone within 21, to be safe: the App Store listing, read December 23, 2026, says 21), with the extension active on the store's site. The terms say another cash back site or extension can cost a new user a bonus.
+5. Place an order of at least $10 before tax and shipping within 30 days (on an iPhone within 21, to be safe: the App Store listing, read December 23, 2026, says 21), with the extension active on the store's site. Gift cards, subscription renewals and orders placed in a store typically earn nothing. Start no other bonus offer of Capital One Shopping until the $80 is there: when two overlap, only the one started last may pay. The terms say another cash back site or extension can cost a new user a bonus.
 6. Leave the extension installed and use it about once a week for 90 days. Doing both the $10 order and the 90 days of use covers either wording.
 
 ## When the rewards arrive
@@ -10527,9 +10529,9 @@ Two sets of wording exist, and they do not match in every line. The $80, the 7 d
 
 1. Open a referral link and read the amount and the terms on that page before typing anything. The amount is shown on the offer page, not in the help center. On this page that link is the "Join Capital One Shopping" button under the short answer and again at the end; it opens Capital One Shopping's own offer page, where the account is created.
 2. Create the account with an email address that has not been used for Capital One Shopping before.
-3. Install the browser extension within 7 days and allow the permissions it asks for.
+3. Install the browser extension within 7 days and allow the permissions it asks for. On an iPhone, get the app first, then turn on [its extension in Safari](/capital-one-shopping-referral-bonus-on-a-phone/); the app alone does not count.
 4. Verify the email address, and the phone number when asked. For the email, open any Capital One Shopping message in your inbox and press a link in it: a member's invite page, read December 23, 2026, tells friends to "interact with" one.
-5. Place an order of at least $10 before tax and shipping within 30 days (on an iPhone within 21, to be safe: the App Store listing, read December 23, 2026, says 21), at a store that shows a reward, with the extension active on the store's site.
+5. Place an order of at least $10 before tax and shipping within 30 days (on an iPhone within 21, to be safe: the App Store listing, read December 23, 2026, says 21), at a store that shows a reward, with the extension active on the store's site. Gift cards, subscription renewals and orders placed in a store typically earn nothing. Start no other bonus offer of Capital One Shopping until the $80 is there: when two overlap, only the one started last may pay.
 6. Leave the extension installed until the bonus arrives, and use it about once a week; the help center names 90 days.
 7. When the rewards appear, exchange them for an e-gift card on the redemption page.
 
@@ -10603,10 +10605,10 @@ More on the largest: [the Capital One Shopping sign-up bonus and its steps](/cap
 
 | Program | Bonus for the new member | What you have to do | Deadline | Paid as |
 |---|---|---|---|---|
-| Capital One Shopping | $80 in Shopping Rewards | Join through a link, install the browser extension on a device that has never had it, spend at least $10. Its help center also lists a verified email, a unique phone number and regular use of the extension for 90 days | Extension within 7 days; $10 spent within 30 days | Rewards redeemed for e-gift cards |
+| Capital One Shopping | $80 in Shopping Rewards | Join through a link, install the browser extension on a device that has never had it, spend at least $10. Its help center also lists a verified email, a unique phone number and regular use of the extension for 90 days | Extension within 7 days; $10 spent within 30 days, on an iPhone within 21 to be safe | Rewards redeemed for e-gift cards |
 | Rakuten | $50 | Join through a member's link and spend $50 on qualifying purchases | 90 days from joining; December 31, 2026 is the last day to join on this offer | Cash (check or PayPal), or Amex or Bilt points |
 | BeFrugal | $10 | Join through a link and earn $10 in cash back (the general join form says $20) | 365 days from joining | Cash back in your BeFrugal balance |
-| Fetch | Typically 2,000 points | Enter a member's code before your first receipt, then snap one receipt | Before the first receipt | Points redeemed for gift cards |
+| Fetch | Typically 2,000 points | Enter a member's code before your first receipt, then snap one receipt | Before the first receipt | Points redeemed for gift cards; 2,000 are below the 3,000-point minimum for most rewards |
 | TopCashback | None through a member's link; $25 on two of its own partner join pages | For the $25: join from a TopCashback page that shows it and earn $10 in cash back | 180 days from joining; the pages, read December 21, gave December 31, 2027 as the offer's end | Cash back in your TopCashback balance |
 
 Every figure is the program's own statement on the day it was read. Offers change, and each program says it can change or end its offer, so read the page you join from.
@@ -10623,7 +10625,7 @@ The spending needed differs more than the bonus does.
 
 ## Can you take more than one?
 
-Yes. These are separate programs with separate accounts, and nothing in the terms read for this page stops a person from joining several. What you cannot do is earn cash back from two cash back sites on the same order: the store pays one of them. Fetch is the exception, because it works from the receipt after the purchase.
+Yes. These are separate programs with separate accounts, and nothing in the terms read for this page stops a person from joining several. What you cannot do is earn cash back from two cash back sites on the same order: the store pays one of them. Fetch is the exception, because it works from the receipt after the purchase. For the $10 order at Capital One Shopping, switch other shopping extensions off: its terms say that another one can cost a new user the bonus.
 
 A practical order: take each bonus on a purchase you were already going to make, one program per order, and check which site shows the higher rate for that store on the day. This site reads Rakuten's and BeFrugal's rates at the same stores every morning: [Rakuten vs BeFrugal rates today](/rakuten-vs-befrugal-rates-today/).
 
@@ -21527,7 +21529,7 @@ The toolbar icon tells you where you stand on a computer:
 ## When the app fails
 
 - **You leave the window the app opened.** Rakuten says the window you buy in must have come from a Rakuten link. Finishing the order in a different browser tab breaks that.
-- **The store's own app.** What happens if the order is completed in the retailer's own app is not covered in the Rakuten articles read. It is not confirmed, so the cautious path is to finish checkout in the page the Rakuten app opened.
+- **The store's own app.** [Nine stores exclude such orders](/what-does-not-earn-rakuten-cash-back/) in their terms at Rakuten, among them Nike's SNKRS app, Finish Line and 1-800 Contacts. For the others the Rakuten articles read do not say, so finish checkout in the page the Rakuten app opened.
 - **A coupon from elsewhere.** Codes not listed on Rakuten may void cash back, in the app as on a computer.
 
 ## The iPhone middle path
@@ -22179,7 +22181,7 @@ On December 25, 2026, Rakuten's page for Best Buy showed up to 10% cash back (up
 
 **Yes, Rakuten pays cash back at Best Buy, and on December 23, 2026 its headline was up to 10%, the highest of the 30 mornings this site has read it** (6% on December 8, 7.5% from December 9 to December 15, 9% from December 16 to 22). On Rakuten's list read December 23, most categories earned 1%; Apple products, consoles, gift cards, services and warranties earn nothing.
 
-This page is information, not financial advice. Rates change daily, so check the store page on Rakuten on the day you buy. For this morning's headline rate here and at other stores, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/). Rakuten against BeFrugal and Capital One Shopping at Best Buy, read every morning since December 3: [which cash back site pays the most at Best Buy](/which-cash-back-site-pays-the-most-at-best-buy/). Paying with a Best Buy gift card? Rakuten's help page says that part earns nothing: [gift cards, store by store](/does-rakuten-cash-back-work-with-apple-pay-or-paypal/).
+This page is information, not financial advice. Rates change daily, so check the store page on Rakuten on the day you buy. If the order does not show up at Rakuten, report it within 30 days of ordering: its terms for Best Buy give less time than its general 90 days. For this morning's headline rate here and at other stores, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/). Rakuten against BeFrugal and Capital One Shopping at Best Buy, read every morning since December 3: [which cash back site pays the most at Best Buy](/which-cash-back-site-pays-the-most-at-best-buy/). Paying with a Best Buy gift card? Rakuten's help page says that part earns nothing: [gift cards, store by store](/does-rakuten-cash-back-work-with-apple-pay-or-paypal/).
 
 ## What is excluded
 
@@ -32972,7 +32974,7 @@ Adding a referrer after an account already exists is not confirmed; see [adding 
 
 1. Open the referral link and check the amount shown on the page.
 2. Create a new account there with an email and password, or with a Facebook, Google or Apple account. Rakuten's terms set a minimum age of 18 and one account per person.
-3. Within 90 days, start each purchase at Rakuten's site, app or browser extension, then buy from the store. The purchases must earn cash back and total at least $50, in one order or several.
+3. Within 90 days, start each purchase at Rakuten's site, app or browser extension, then buy from the store. On a phone, pay in the page Rakuten opened, not in the store's own app: some stores do not count orders made there. The purchases must earn cash back and total at least $50, in one order or several.
 4. Keep the order. The offer terms say a purchase that is canceled, returned or exchanged does not qualify.
 5. Choose how you want to be paid in your account. A check or PayPal needs a mailing address on file.
 6. Wait. Rakuten says online cash back typically takes 3 to 14 weeks to be confirmed, and a bonus is confirmed at the same time as the cash back on the order that earned it.
@@ -34018,7 +34020,7 @@ All three offers are read again each morning, last on December 25, 2026: on Raku
 | | Through a member's referral link | Rakuten's own $50 page (rakuten.com/50) | Rakuten's store pages, no referral |
 |---|---|---|---|
 | Bonus shown | $50 | $50 | $10 (on the Best Buy store page) |
-| What a new member must do | Join through the link, then make qualifying purchases that total at least $50 | Join from that page, install Rakuten's browser extension, then make 3 qualifying purchases of $25 or more each | Join from the store page, then make qualifying purchases that total at least $25 |
+| What a new member must do | Join through the link, then make qualifying purchases that total at least $50 | Join from that page, install Rakuten's browser extension, then make 3 qualifying purchases of $25 or more each. Travel, in-store and dining do not count, and removing the extension before the bonus arrives loses it | Join from the store page, then make qualifying purchases that total at least $25 |
 | Least you can spend | $50, in any number of orders | $75, in three orders | $25, in any number of orders |
 | Time limit | 90 days from joining | Your first 30 days (its terms say 45) | 90 days from joining |
 | Browser extension needed | No | Yes | No |
@@ -37030,7 +37032,7 @@ Capital One Shopping's public help center, read December 1 and again on December
 | What you earn | Cash back, or Amex or Bilt points | Shopping Rewards, which have no cash value |
 | How you are paid | Check, PayPal or points on four set dates | E-gift cards from select stores, on request |
 | Minimum | $5 on the help page; $5.00 in the terms updated December 10, 2026 | $5.00 of rewards, per its terms of service |
-| Wait | Typically 3 to 14 weeks to confirm, then the next payment date | A few days to show as pending; 60 to 90 days after travel for travel sites; other waits not stated |
+| Wait | Typically 3 to 14 weeks to confirm, then the next payment date | A few days to show as pending; 60 to 90 days after travel for travel sites; typically 30 to 90 days after other purchases, by its terms |
 | Idle balance | $5.00 a month fee after more than 12 idle months | Unused rewards on a valid account do not expire |
 
 Capital One Shopping's rewards are separate from any Capital One card rewards.
@@ -37049,7 +37051,7 @@ Whether a Capital One Shopping order started from its website alone, with no ext
 
 Rakuten sends confirmed cash back on February 15, May 15, August 15 and November 15. See [when Rakuten pays](/rakuten-when-do-you-get-paid/). Members with an eligible American Express card can take Membership Rewards points in place of cash; see [Amex points instead of cash](/rakuten-amex-points-instead-of-cash/).
 
-Capital One Shopping's help page says its rewards are "not equivalent to money and do not have a cash value." You spend them on e-gift cards on its redemption page. The cards arrive by email within 24 to 72 business hours and cannot be refunded or exchanged. No PayPal or bank payout is listed. Its terms require an account in good standing, a $5.00 balance and identity checks before a first redemption.
+Capital One Shopping's help page says its rewards are "not equivalent to money and do not have a cash value." You spend them on e-gift cards on its redemption page. The confirmation email comes within 24 to 72 business hours, the card itself stands under gift card purchases in your account, and it cannot be refunded or exchanged. No PayPal or bank payout is listed. Its terms require an account in good standing, a $5.00 balance and identity checks before a first redemption.
 
 So $80 and $50 are not the same kind of money. A gift card to a store you already use is close to cash. A gift card to a store you do not use is not.
 

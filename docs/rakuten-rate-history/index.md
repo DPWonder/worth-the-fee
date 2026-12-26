@@ -99,7 +99,7 @@ Since November 24, 2026, this page has recorded Rakuten's headline cash back rat
 | Boohoo | 2% | 2% (Dec 3) | 2% (Dec 3) | 0 | 23 |
 | Booking.com | Up to 8% | Up to 8% (Nov 27) | Up to 6% (Nov 24) | 7 | 32 |
 | Books-A-Million | 2% | 2% (Dec 2) | 2% (Dec 2) | 0 | 24 |
-| Boost Mobile | $7 | $7 (Dec 3) | $7 (Dec 3) | 2 | 23 |
+| Boost Mobile | $7 | $10 (Dec 14) | $7 (Dec 3) | 2 | 23 |
 | Boscov's | 2% | 2% (Dec 3) | 2% (Dec 3) | 0 | 23 |
 | Brilliant Earth | Up to 5% | Up to 10% (Dec 2) | Up to 10% (Dec 2) | 1 | 24 |
 | Brooklinen | 2% | 10% (Dec 14) | 2% (Dec 2) | 2 | 24 |
@@ -123,7 +123,7 @@ Since November 24, 2026, this page has recorded Rakuten's headline cash back rat
 | Chaco | 3% | 3% (Dec 3) | 3% (Dec 3) | 0 | 23 |
 | Champs Sports | 3% | 15% (Nov 30) | 12% (Nov 29) | 8 | 27 |
 | Charlotte Tilbury | 2% | 2% (Dec 2) | 2% (Dec 2) | 0 | 24 |
-| CheapOair | Up to $15 | Up to $15 (Dec 2) | Up to $15 (Dec 2) | 2 | 24 |
+| CheapOair | Up to $15 | Up to $30 (Dec 8) | Up to $15 (Dec 2) | 2 | 24 |
 | Chewy | 2% | 15% (Nov 30) | 6% (Nov 24) | 10 | 32 |
 | Chico's | 2% | 10% (Dec 7) | 2% (Dec 2) | 4 | 24 |
 | Clarks | None | 2% (Dec 2) | 2% (Dec 2) | 1 | 24 |
@@ -311,7 +311,7 @@ Since November 24, 2026, this page has recorded Rakuten's headline cash back rat
 | MeUndies | 2% | 2% (Dec 3) | 2% (Dec 3) | 0 | 23 |
 | Michael Kors | 2% | 15% (Nov 29) | 15% (Nov 29) | 4 | 27 |
 | Michael Kors Outlet | 2% | 10% (Dec 3) | 10% (Dec 3) | 3 | 23 |
-| Mint Mobile | Up to $10 | Up to $10 (Dec 2) | Up to $10 (Dec 2) | 2 | 24 |
+| Mint Mobile | Up to $10 | Up to $12 (Dec 14) | Up to $10 (Dec 2) | 2 | 24 |
 | Minted | 2% | 10% (Dec 7) | 2% (Dec 2) | 2 | 24 |
 | Mixbook | 4% | 12% (Dec 5) | 4% (Dec 2) | 8 | 24 |
 | ModCloth | 5% | 5% (Dec 3) | 5% (Dec 3) | 0 | 23 |
@@ -466,7 +466,7 @@ Since November 24, 2026, this page has recorded Rakuten's headline cash back rat
 | Theory | 2% | 2% (Dec 3) | 2% (Dec 3) | 0 | 23 |
 | ThirdLove | None | None (Dec 3) | None (Dec 3) | 0 | 23 |
 | ThriftBooks | 2% | 10% (Dec 14) | 2% (Dec 2) | 2 | 24 |
-| Thrive Market | Up to $7.50 | Up to $7.50 (Dec 2) | Up to $7.50 (Dec 2) | 2 | 24 |
+| Thrive Market | Up to $7.50 | Up to $10 (Dec 14) | Up to $7.50 (Dec 2) | 2 | 24 |
 | Ticketmaster | Up to 3% | Up to 3% (Nov 29) | Up to 3% (Nov 29) | 0 | 27 |
 | TikTok Shop | None | None (Dec 3) | None (Dec 3) | 0 | 23 |
 | Tillys | 2% | 2% (Dec 2) | 2% (Dec 2) | 0 | 24 |
@@ -495,14 +495,14 @@ Since November 24, 2026, this page has recorded Rakuten's headline cash back rat
 | UNTUCKit | 2.5% | 10% (Dec 14) | 2.5% (Dec 3) | 3 | 23 |
 | Vans | 2% | 2% (Nov 29) | 2% (Nov 29) | 0 | 27 |
 | Vera Bradley | 3% | 3% (Dec 23) | 2% (Dec 3) | 1 | 23 |
-| Verizon | Up to $100 | Up to $75 (Nov 24) | Up to $75 (Nov 24) | 3 | 32 |
+| Verizon | Up to $100 | Up to $150 (Nov 25) | Up to $75 (Nov 24) | 3 | 32 |
 | Viator | 10% | 15% (Nov 30) | 11% (Nov 24) | 5 | 32 |
 | Victoria's Secret | 2% | 2% (Nov 24) | 2% (Nov 24) | 0 | 32 |
 | Vince | 3% | 3% (Dec 3) | 3% (Dec 3) | 0 | 23 |
 | Vince Camuto | 3% | 3% (Dec 3) | 3% (Dec 3) | 0 | 23 |
 | Vineyard Vines | 2% | 10% (Dec 7) | 2% (Dec 2) | 4 | 24 |
 | Vionic | 2% | 10% (Dec 7) | 2% (Dec 3) | 4 | 23 |
-| Visible | $20 | $20 (Dec 2) | $20 (Dec 2) | 6 | 24 |
+| Visible | $20 | $60 (Dec 5) | $20 (Dec 2) | 6 | 24 |
 | Vistaprint | 2% | 15% (Nov 30) | 12% (Nov 29) | 9 | 27 |
 | Vitamix | 4.5% | 10% (Dec 7) | 4.5% (Dec 2) | 5 | 24 |
 | Vivid Seats | 2% | 10% (Dec 1) | 2% (Nov 29) | 6 | 27 |

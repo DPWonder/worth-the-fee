@@ -24,10 +24,10 @@ More on the largest: [the Capital One Shopping sign-up bonus and its steps](/cap
 
 | Program | Bonus for the new member | What you have to do | Deadline | Paid as |
 |---|---|---|---|---|
-| Capital One Shopping | $80 in Shopping Rewards | Join through a link, install the browser extension on a device that has never had it, spend at least $10. Its help center also lists a verified email, a unique phone number and regular use of the extension for 90 days | Extension within 7 days; $10 spent within 30 days | Rewards redeemed for e-gift cards |
+| Capital One Shopping | $80 in Shopping Rewards | Join through a link, install the browser extension on a device that has never had it, spend at least $10. Its help center also lists a verified email, a unique phone number and regular use of the extension for 90 days | Extension within 7 days; $10 spent within 30 days, on an iPhone within 21 to be safe | Rewards redeemed for e-gift cards |
 | Rakuten | $50 | Join through a member's link and spend $50 on qualifying purchases | 90 days from joining; December 31, 2026 is the last day to join on this offer | Cash (check or PayPal), or Amex or Bilt points |
 | BeFrugal | $10 | Join through a link and earn $10 in cash back (the general join form says $20) | 365 days from joining | Cash back in your BeFrugal balance |
-| Fetch | Typically 2,000 points | Enter a member's code before your first receipt, then snap one receipt | Before the first receipt | Points redeemed for gift cards |
+| Fetch | Typically 2,000 points | Enter a member's code before your first receipt, then snap one receipt | Before the first receipt | Points redeemed for gift cards; 2,000 are below the 3,000-point minimum for most rewards |
 | TopCashback | None through a member's link; $25 on two of its own partner join pages | For the $25: join from a TopCashback page that shows it and earn $10 in cash back | 180 days from joining; the pages, read December 21, gave December 31, 2027 as the offer's end | Cash back in your TopCashback balance |
 
 Every figure is the program's own statement on the day it was read. Offers change, and each program says it can change or end its offer, so read the page you join from.
@@ -44,7 +44,7 @@ The spending needed differs more than the bonus does.
 
 ## Can you take more than one?
 
-Yes. These are separate programs with separate accounts, and nothing in the terms read for this page stops a person from joining several. What you cannot do is earn cash back from two cash back sites on the same order: the store pays one of them. Fetch is the exception, because it works from the receipt after the purchase.
+Yes. These are separate programs with separate accounts, and nothing in the terms read for this page stops a person from joining several. What you cannot do is earn cash back from two cash back sites on the same order: the store pays one of them. Fetch is the exception, because it works from the receipt after the purchase. For the $10 order at Capital One Shopping, switch other shopping extensions off: its terms say that another one can cost a new user the bonus.
 
 A practical order: take each bonus on a purchase you were already going to make, one program per order, and check which site shows the higher rate for that store on the day. This site reads Rakuten's and BeFrugal's rates at the same stores every morning: [Rakuten vs BeFrugal rates today](/rakuten-vs-befrugal-rates-today/).
 

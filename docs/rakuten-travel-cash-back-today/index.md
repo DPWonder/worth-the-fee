@@ -39,7 +39,7 @@ On December 25, 2026, Viator shows the highest headline Rakuten rate among the 3
 | Kayak | None | None | Showed the same headline rate on all 24 days we read it since Dec 2. |
 | National Car Rental | None | None | Showed the same headline rate on all 24 days we read it since Dec 2. |
 | Southwest Airlines | None | None | Showed the same headline rate on all 24 days we read it since Dec 2. |
-| CheapOair | Up to $15 | Up to $15 | Fewer than three daily readings so far. |
+| CheapOair | Up to $15 | Up to $15 | Paid as a dollar amount on some days, so not compared here. |
 
 ## Quick answers
 

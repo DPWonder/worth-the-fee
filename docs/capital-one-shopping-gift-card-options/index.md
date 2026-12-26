@@ -20,7 +20,7 @@ Whether an Amazon, Walmart or Target gift card is on the list today is not confi
 
 1. **Wait until the rewards have posted.** An order shows as pending after a few days. The terms say rewards "typically post approximately 30 to 90 days" after an eligible purchase; travel rewards are paid 60 to 90 days after the trip ends, per the help center.
 2. **Reach $5.00.** That is the minimum balance in the terms.
-3. **Sign in and open the redemption page.** It asks for a verified email and a United States phone number, and it may ask you to connect a card or bank account.
+3. **Sign in and open the redemption page.** It asks for a verified email and a United States phone number that is on no other account, and it may ask you to connect a card or bank account.
 4. **Pick a store.** The help center says you can "choose from dozens of retailers"; the list changes.
 5. **Find the card in your account.** The confirmation email comes within 24 to 72 business hours, and the card shows under gift card purchases in your account settings within three business days.
 
@@ -41,7 +41,7 @@ The terms are dated December 17, 2026. After redeeming, you find the card codes 
 
 ## What you need before your first redemption
 
-The terms list several checks. Your account must be in good standing. You must pass its verification and fraud checks, give a working United States phone number and verify your email. It may also ask you to connect an eligible credit card or bank account, which you can disconnect later. The terms also say rewards may be subject to tax: the help center asks for a Form W-9 once a year's rewards that did not come from purchases, such as bonuses, reach $1,900.
+The terms list several checks. Your account must be in good standing. You must pass its verification and fraud checks, give a working United States phone number that is on no other account and verify your email. It may also ask you to connect an eligible credit card or bank account, which you can disconnect later. The terms also say rewards may be subject to tax: the help center asks for a Form W-9 once a year's rewards that did not come from purchases, such as bonuses, reach $1,900.
 
 ## How to pick a card
 

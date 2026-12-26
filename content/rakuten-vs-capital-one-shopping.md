@@ -40,7 +40,7 @@ Capital One Shopping's public help center, read December 1 and again on December
 | What you earn | Cash back, or Amex or Bilt points | Shopping Rewards, which have no cash value |
 | How you are paid | Check, PayPal or points on four set dates | E-gift cards from select stores, on request |
 | Minimum | $5 on the help page; $5.00 in the terms updated December 10, 2026 | $5.00 of rewards, per its terms of service |
-| Wait | Typically 3 to 14 weeks to confirm, then the next payment date | A few days to show as pending; 60 to 90 days after travel for travel sites; other waits not stated |
+| Wait | Typically 3 to 14 weeks to confirm, then the next payment date | A few days to show as pending; 60 to 90 days after travel for travel sites; typically 30 to 90 days after other purchases, by its terms |
 | Idle balance | $5.00 a month fee after more than 12 idle months | Unused rewards on a valid account do not expire |
 
 Capital One Shopping's rewards are separate from any Capital One card rewards.
@@ -59,7 +59,7 @@ Whether a Capital One Shopping order started from its website alone, with no ext
 
 Rakuten sends confirmed cash back on February 15, May 15, August 15 and November 15. See [when Rakuten pays](/rakuten-when-do-you-get-paid/). Members with an eligible American Express card can take Membership Rewards points in place of cash; see [Amex points instead of cash](/rakuten-amex-points-instead-of-cash/).
 
-Capital One Shopping's help page says its rewards are "not equivalent to money and do not have a cash value." You spend them on e-gift cards on its redemption page. The cards arrive by email within 24 to 72 business hours and cannot be refunded or exchanged. No PayPal or bank payout is listed. Its terms require an account in good standing, a $5.00 balance and identity checks before a first redemption.
+Capital One Shopping's help page says its rewards are "not equivalent to money and do not have a cash value." You spend them on e-gift cards on its redemption page. The confirmation email comes within 24 to 72 business hours, the card itself stands under gift card purchases in your account, and it cannot be refunded or exchanged. No PayPal or bank payout is listed. Its terms require an account in good standing, a $5.00 balance and identity checks before a first redemption.
 
 So $80 and $50 are not the same kind of money. A gift card to a store you already use is close to cash. A gift card to a store you do not use is not.
 

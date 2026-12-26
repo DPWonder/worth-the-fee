@@ -41,6 +41,7 @@ The spending needed depends on the store's rate. BeFrugal's terms work out cash 
 
 - Cash back from the 110 stores on BeFrugal's bonus exclusions list, effective December 22, 2026. They are mostly subscriptions and services, such as Instacart, DoorDash and Uber Eats.
 - Earnings from the BeFrugal Gift Card Mall and from BeFrugal Rewards.
+- Two other offers rule the sign-up bonus out: a Restaurant Bonus, and joining through an "Exclusive New Member Sign Up Offer", which is typically not eligible. [All the limits](/befrugal-sign-up-bonus-how-it-works/).
 - An order that is returned, exchanged or changed after it is placed. The Cash Back FAQ says this "may void" the cash back.
 - An order paid with a gift card, at most stores.
 
@@ -48,7 +49,7 @@ The full table is on [how the BeFrugal sign-up bonus works](/befrugal-sign-up-bo
 
 ## When the $10 arrives
 
-BeFrugal's terms say the bonus becomes payable within 30 to 90 days after the purchase date. The join form's wording ties it to having $20 in Payable cash back. An order placed on December 1, 2026 would on that range become payable between about December 31, 2026 and March 1, 2027.
+BeFrugal's terms say the bonus becomes payable within 30 to 90 days after the purchase date. Through a referral link it is payable once you have $10 in Payable cash back (read December 7, 2026); joining directly, $20. An order placed on December 1, 2026 would on that range become payable between about December 31, 2026 and March 1, 2027.
 
 ## Who should skip it
 

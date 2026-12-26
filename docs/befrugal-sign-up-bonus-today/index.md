@@ -21,8 +21,8 @@ Page read: https://www.befrugal.com/refer-a-friend/
 As read on December 1, 2026, BeFrugal's refer-a-friend page, bonus exclusions page and terms said:
 
 - The bonus is earned by cash back, not by joining. The requirement is a cash back total, so the spending needed depends on the store's rate.
-- The bonus terms on BeFrugal's general join form ask for $20 in cash back within one year. BeFrugal's terms say each member's own sign-up bonus terms are in the Bonus Activity section of the account.
-- Cash back from the 112 stores on its bonus exclusions list, from its Gift Card Mall and from BeFrugal Rewards does not count.
+- The $10 goes with a member's link. Joining without one, BeFrugal's general join form asks for $20 in cash back within one year. BeFrugal's terms say each member's own sign-up bonus terms are in the Bonus Activity section of the account.
+- Cash back from the 110 stores on its bonus exclusions list of December 22, 2026, from its Gift Card Mall and from BeFrugal Rewards does not count.
 - The time limit for a member who joins through a member's link is 365 days from the join date, per the terms.
 - One sign-up bonus per member. Existing members are not eligible as new referrals.
 

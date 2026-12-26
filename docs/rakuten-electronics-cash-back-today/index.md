@@ -51,7 +51,7 @@ On December 25, 2026, Meta shows the highest headline Rakuten rate among the 42 
 | Dell Outlet | None | None | Showed the same headline rate on all 23 days we read it since Dec 3. |
 | GameStop | None | None | Showed the same headline rate on all 28 days we read it since Nov 28. |
 | Skullcandy | None | None | Showed the same headline rate on all 23 days we read it since Dec 3. |
-| Boost Mobile | $7 | $7 | Fewer than three daily readings so far. |
+| Boost Mobile | $7 | $7 | Paid as a dollar amount on some days, so not compared here. |
 
 ## Quick answers
 

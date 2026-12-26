@@ -166,7 +166,7 @@ def _cos_join_text():
         d = date.fromisoformat(m.group(1))
         said = (f"Capital One Shopping is free and does not need a Capital One card. When checked on {d:%B} {d.day}, {d.year}, its offer terms gave $80 in "
                 "rewards to a new user who joins through a member's link, installs the browser extension within 7 days on a device that has never had it and spends at least $10 "
-                "within 30 days of installing it")
+                "within 30 days of installing it (21 on an iPhone, to be safe)")
         return {"top": said + "; its help center also lists regular use of the extension for 90 days." + COS_ANDROID,
                 "offer": said + ". Its help center also lists a verified email and regular use of the extension for 90 days."
                                 + COS_ANDROID + " Read the terms on the page before you count on it."}
@@ -1387,7 +1387,7 @@ def category_pages():
             return f'<a href="{BASE}{sl}/">{esc(s[0])}</a>' if sl else esc(s[0])
 
         def stand(s):
-            return st[s[0]][1].replace("That is the", "The").replace("It showed", "Showed") if st[s[0]] else "Fewer than three daily readings so far."
+            return st[s[0]][1].replace("That is the", "The").replace("It showed", "Showed") if st[s[0]] else "Paid as a dollar amount on some days, so not compared here." if any(_pct(r) is None for _, r in STORE_HISTORY.get(s[4], [])) else "Fewer than three daily readings so far."
 
         yday = lambda s: s[3] if s[3] else "Not read"
         trs = "".join(f"<tr><td>{name_html(s)}</td><td>{go_rate('rakuten', s[2])}{rate_badges(s[4], last)}</td><td>{esc(yday(s))}</td><td>{esc(stand(s))}</td></tr>" for s in stores)
@@ -3735,7 +3735,7 @@ def quick_join():
     # from them (extras_search.js). two_answers.py stops a publish when the step is missing.
     _cos_ask, _cos_ext, _cos_win = (_bonus("capitaloneshopping", p) for p in (r"spends at least \$(\d+)", r"installs the browser extension within (\d+) days",
                                                                              r"spends at least \$\d+ within (\d+) days"))
-    _cos_steps = (f"add its browser extension {COS_WHERE} within {_cos_ext} days and spend the ${_cos_ask} within {_cos_win} days" if _cos_ask and _cos_ext and _cos_win
+    _cos_steps = (f"add its browser extension {COS_WHERE} within {_cos_ext} days and spend the ${_cos_ask} within {_cos_win} days (21 on an iPhone, to be safe)" if _cos_ask and _cos_ext and _cos_win
                   else "its browser extension has to be added as well")
     said = {"capitaloneshopping": (_bonus("capitaloneshopping", r"\$(\d+) in rewards"), "Capital One Shopping: ${a} in rewards" + (f" after ${_cos_ask} of purchases" if _cos_ask else "")
                                    + f" for a new user who joins through a link ({_cos_steps}{{more}})"),
@@ -3966,7 +3966,7 @@ def member_offer():
     if not (MEMBER_ON and amt and ask and ext and win):
         return 0
     line = (f'<p class="minicta memberline"><span><strong>Already have Rakuten?</strong> Its bonus is for new members only. Capital One Shopping is a separate cash back site: ${amt} in rewards '
-            f'(e-gift cards, not cash) for a new user who joins through a link, adds its browser extension {COS_WHERE} within {ext} days and spends ${ask} within {win} days at a store where it shows a reward. '
+            f'(e-gift cards, not cash) for a new user who joins through a link, adds its browser extension {COS_WHERE} within {ext} days and spends ${ask} within {win} days (21 on an iPhone, to be safe) at a store where it shows a reward. '
             f'Switch Rakuten\'s extension off for that order. <a href="{BASE}{COS_BONUS_PAGE}">All its terms</a>. Referral link: we earn if you sign up.</span> '
             f'<a class="btn small" rel="sponsored nofollow" data-go="capitaloneshopping" data-pos="member-top" href="{BASE}go/capitaloneshopping/">{esc(LINKS["capitaloneshopping"]["button"])}</a></p>')
     n = 0
@@ -5422,6 +5422,9 @@ def rate_history_page():
     def num(rate):
         m = re.search(r"([\d.]+)%", rate)
         return float(m.group(1)) if m else -1.0
+    def high(rate):   # owner 2026-12-26: a store paid in dollars had its FIRST reading as "highest seen" (Verizon $75, when $150 had been read)
+        m = re.search(r"\$([\d,]+(?:\.\d+)?)", rate)
+        return num(rate) if num(rate) >= 0 or not m else float(m.group(1).replace(",", ""))
     def nice(d):
         return date.fromisoformat(d).strftime("%b %-d")
     trs = ""
@@ -5429,7 +5432,7 @@ def rate_history_page():
     for store in sorted(by, key=str.lower):
         h = sorted(by[store])
         changes = sum(1 for i in range(1, len(h)) if h[i][1] != h[i - 1][1])
-        hi = max(h, key=lambda x: num(x[1]))
+        hi = max(h, key=lambda x: high(x[1]))
         md_rows.append(f"| {store} | {h[-1][1]} | {hi[1]} ({nice(hi[0])}) | {h[0][1]} ({nice(h[0][0])}) | {changes} | {len(h)} |")
         name = esc(store)
         if page_slug(store):

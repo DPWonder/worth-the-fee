@@ -54,7 +54,8 @@ Neither route is reliably higher. In November 2026 both used the same wording an
 
 ## What the link does not change
 
-- **The lifetime rule.** The Points Guy reports the Platinum terms say "you may not be eligible to receive a welcome offer" if you have or have had the card. Whether referral applications are treated differently is not confirmed; no source read says they are. See [the once-per-lifetime rule](/amex-once-per-lifetime-welcome-offer-rule/).
+- **The lifetime rule.** The Points Guy reports the Platinum terms say "you may not be eligible to receive a welcome offer" if you have or have had the card. Whether referral applications are treated differently is not confirmed; no source read says they are. If you also want the Gold Card's offer, take the Gold first: having had the Platinum can rule it out. See [the once-per-lifetime rule](/amex-once-per-lifetime-welcome-offer-rule/).
+- **Closing it early.** The Points Guy and One Mile at a Time quote Amex offer terms that let it withhold or take back the points if you cancel or downgrade within 12 months. Whether the Platinum offer says so is not confirmed; see [when the fee is charged and refunded](/amex-platinum-annual-fee-when-charged-and-refund/).
 - **Approval.** Amex publishes no minimum score or income. Guides describe the usual applicant as having good to excellent credit. See [approval requirements](/amex-platinum-approval-requirements/).
 - **What counts as spending.** The annual fee, interest, gift cards, prepaid cards and person-to-person payments do not count, and refunds are taken back off the total. See [the spending requirement](/amex-platinum-welcome-offer-spending-requirement/).
 

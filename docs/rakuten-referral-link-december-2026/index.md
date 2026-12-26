@@ -41,7 +41,7 @@ Adding a referrer after an account already exists is not confirmed; see [adding 
 
 1. Open the referral link and check the amount shown on the page.
 2. Create a new account there with an email and password, or with a Facebook, Google or Apple account. Rakuten's terms set a minimum age of 18 and one account per person.
-3. Within 90 days, start each purchase at Rakuten's site, app or browser extension, then buy from the store. The purchases must earn cash back and total at least $50, in one order or several.
+3. Within 90 days, start each purchase at Rakuten's site, app or browser extension, then buy from the store. On a phone, pay in the page Rakuten opened, not in the store's own app: some stores do not count orders made there. The purchases must earn cash back and total at least $50, in one order or several.
 4. Keep the order. The offer terms say a purchase that is canceled, returned or exchanged does not qualify.
 5. Choose how you want to be paid in your account. A check or PayPal needs a mailing address on file.
 6. Wait. Rakuten says online cash back typically takes 3 to 14 weeks to be confirmed, and a bonus is confirmed at the same time as the cash back on the order that earned it.
