@@ -4879,7 +4879,7 @@ rakuten-referral-bonus-not-showing-ineligible rakuten-referral-link-vs-signing-u
 # Owner 2026-12-23: a page added from December 24 through 28 stays closed to Googlebot until a person has opened it (then google-keep.txt names it) or until December 29,
 # because Google is looking at the trimmed site again in these days; without this line a new page of content/ would be open to it for its first week. Bing and the
 # assistants read it from the first minute. Undo: empty this set.
-GOOGLE_LATER = {"promo-code-or-cash-back", "amex-cards-with-no-annual-fee", "browser-extensions-that-pay-new-users", "rakuten-new-years-sale-2027"}
+GOOGLE_LATER = {"promo-code-or-cash-back", "amex-cards-with-no-annual-fee", "browser-extensions-that-pay-new-users"}   # not the New Year's sale page: its days are over on January 2, it cannot wait (2026-12-26)
 GOOGLE_DROP_E022 = {"rakuten-" + s + "-cash-back-how-it-works" for s in (
     "1-800-contacts", "1-800-petmeds", "aliexpress", "backcountry", "blue-apron", "bluemercury", "bobbi-brown", "brilliant-earth", "cabelas", "casper", "champs-sports", "clinique", "crate-and-barrel", "dermstore", "e-l-f-cosmetics", "estee-lauder", "eyebuydirect", "glossier", "golf-galaxy", "grubhub", "hey-dude", "hoka", "hollister", "iherb", "jd-sports")}
 
