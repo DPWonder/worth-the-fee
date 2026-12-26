@@ -146,3 +146,19 @@ def place():
         f.write_text(page)
         done += 1
     return f"line on {done} pages, {len(stores)} stores at {pct}% or more"
+
+
+BUTTON_UP, LONG = True, 60   # words in the second paragraph of the short answer
+
+
+def button_up():
+    """Store pages whose short answer goes on for 60 words or more after today's rate: the join box moves up between its first and its second paragraph. No word changes
+    (owner 2026-12-26: at Macy's the button stood two phone screens down, below seven dated sentences). Undo: BUTTON_UP = False."""
+    b, done = x._b(), []
+    for f in sorted(b.OUT.glob("rakuten-*-how-it-works/index.html")) if BUTTON_UP else ():
+        page = f.read_text()
+        m = re.search(r'(<div class="answer"><p class="eyebrow">[^<]*</p><p>(?:(?!</p>).)*</p>)((?:<p>(?:(?!</p>).)*</p>)+)</div>(<p class="minicta quickjoin">(?:(?!</p>).)*</p>)', page, re.S)
+        if m and len(re.sub(r"<[^>]+>", " ", m[2]).split()) >= LONG:
+            f.write_text(page[:m.start()] + m[1] + "</div>" + m[3] + '<div class="answer">' + m[2].replace("<p>", '<p style="font-size:1rem;line-height:1.6">') + "</div>" + page[m.end():])
+            done.append(f.parent.name)
+    return f"join box moved up on {len(done)} pages"

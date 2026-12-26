@@ -6822,6 +6822,7 @@ b.addEventListener('click',function(){{try{{localStorage.setItem('wtf_noga','1')
     print(f"browser extensions that pay: {extras_ext.place()}")   # after every line that looks for its place beside the join button: its cards take the order tips in
     print(f"New Year's sale: {extras_newyear.place()}")
     print(f"Sale day: {extras_saleday.place()}")
+    print(f"Button: {extras_saleday.button_up()}")
     # the pages whose built HTML differs from the copy last published: the only ones search engines are told about
     changed = [u for u, _ in urls if before.get(u + "index.html") != _blob_id((OUT / u / "index.html").read_bytes())]
     # Owner 2026-12-22: a script or style that sits in every page is not news. Its repair would have told Bing and IndexNow that
