@@ -1,10 +1,10 @@
 # Does Rakuten give cash back on Expedia and Booking.com, and when does it pay out?
 
 Source: https://itsworththefee.com/rakuten-expedia-booking-com-cash-back/
-Facts checked: 2026-12-21
+Facts checked: 2026-12-26
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-Yes. On Monday, December 21, 2026, Rakuten's Booking.com page showed up to 8% cash back, up from up to 6% on December 20. On Friday, December 18, 2026, Rakuten's Booking.com page showed up to 6% cash back, down from up to 8% on December 17. On Wednesday, December 16, 2026, Rakuten showed Expedia at up to 3%, as on December 15, down from up to 10% on December 14, and Booking.com at up to 8%, back up from up to 6% on December 15. On Monday, December 7, 2026, Rakuten showed Expedia at up to 3% and Booking.com at up to 5%, the same as on every morning since December 2 (Expedia paid up to 15% on Cyber Monday, Booking.com up to 8%); on December 3 the split was 3% on Expedia hotels and homes, 5% on Booking.com stays, and a flat $1.25 and $1 on flights. Both are listed, and the cash back is added only after the trip is over: within a week at Expedia, within three months at Booking.com.
+Yes. Rakuten showed Expedia at up to 10% on December 26, 2026 and Booking.com at up to 5% on December 26, 2026. Both are listed, and the cash back is added only after the trip is over: within a week at Expedia, within three months at Booking.com.
 
 | Rakuten headline, morning reading | Expedia | Booking.com |
 |---|---|---|
@@ -13,9 +13,12 @@ Yes. On Monday, December 21, 2026, Rakuten's Booking.com page showed up to 8% ca
 | December 11 to 13 | Up to 9% | Up to 8% |
 | December 14 | Up to 10% | Up to 8% |
 | December 15 | Up to 3% | Up to 6% |
-| December 16 | Up to 3% | Up to 8% |
+| December 16 and 17 | Up to 3% | Up to 8% |
+| December 18 to 20 | Up to 3% | Up to 6% |
+| December 21 to 25 | Up to 3% | Up to 8% |
+| December 26 | Up to 10% | Up to 5% |
 
-On the $800 stay used below, Expedia's up to 10% on December 14 would be at most $80 and its up to 3% on December 16 at most $24; Booking.com's up to 8% on December 16 is at most $64. "Up to" is the top rate on the page; the rate for a plain hotel stay can be lower.
+On the $800 stay used below, Expedia's up to 10% on December 14 would be at most $80 and its up to 3% on December 16 at most $24; Booking.com's up to 8% on December 16 is at most $64. "Up to" is the top rate on the page; the rate for a plain hotel stay can be lower. By Rakuten's lists, hotels and homes at Expedia earn 10% (December 26, 2026) and accommodations at Booking.com 5% (December 26, 2026).
 
 | Rakuten, December 3, 2026 | Expedia | Booking.com |
 |---|---|---|
@@ -137,10 +140,10 @@ For every store's rate this morning, see [Rakuten rates today, by store](/rakute
 ## Quick answers
 
 **Does Rakuten work with Expedia?**
-Yes. Expedia's headline on Rakuten was up to 10% on December 26, 2026. It was up to 3% on December 16, 2026, after up to 10% on December 14. On December 3, 2026 it showed 3% on hotels and homes and things to do, 2% on packages, 1% on cars and $1.25 on flights.
+Yes. Expedia's headline on Rakuten was up to 10% on December 26, 2026. It was higher on 3 of 33 mornings read since November 24: the highest was up to 15%, last on November 30. On December 3, 2026 it showed 3% on hotels and homes and things to do, 2% on packages, 1% on cars and $1.25 on flights.
 
 **Does Rakuten work with Booking.com?**
-Yes, on the U.S. site only. Booking.com showed up to 5% on December 26, 2026. The headline was up to 8% on December 16, 2026, after up to 6% on December 15. On December 3, 2026 it showed 5% on accommodations (8% on November 21) and $1 on flights.
+Yes, on the U.S. site only. Booking.com showed up to 5% on December 26, 2026. It was higher on 26 of 33 mornings read since November 24: the highest was up to 8%, last on December 25. On December 3, 2026 it showed 5% on accommodations (8% on November 21) and $1 on flights.
 
 **When is travel cash back paid?**
 After the trip. Expedia adds it within a week of travel, Booking.com within three months, then it goes out on the next quarterly payment date.

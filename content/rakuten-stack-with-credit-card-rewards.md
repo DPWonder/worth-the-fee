@@ -46,7 +46,7 @@ This is the part most likely to go wrong. Rakuten's terms say that if you use co
 
 Where the two cannot be had together, [promo code or cash back?](/promo-code-or-cash-back/) works out for your store, code and order which is more.
 
-Each store's rules are behind "See all Terms & Exclusions" on its Rakuten page, and they differ. The terms line above was re-read on December 1, 2026; the store rules below were read on November 24, 2026:
+Each store's rules are behind "See all Terms & Exclusions" on its Rakuten page, and they differ. The terms line above was re-read on December 1, 2026; the store rules below are from each page's terms as they stood on {{terms:Target|Ulta|Kohl's|Macy's}}, except the line on Macy's promo codes, which its page's questions and answers gave on November 24, 2026:
 
 | Store | What its Rakuten page says |
 |---|---|

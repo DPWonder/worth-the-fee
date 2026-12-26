@@ -13,7 +13,7 @@ checked: 2026-12-23
 
 {{reported:2026-12-26:record}}
 
-{{reported:2026-12-26:befrugal}}{{until:2026-12-25| Macy's own after-Christmas sale [usually starts online on Christmas Day](https://thekrazycouponlady.com/tips/money/holiday-clearance-schedules), a day before the reported rate: an order on December 25 would miss it.|}}
+{{reported:2026-12-26:befrugal}}
 
 This page is information, not financial advice.
 
@@ -21,7 +21,8 @@ This page is information, not financial advice.
 
 {{reported:2026-12-26:table}}
 
-All of them {{until:2026-12-26|are|were}} reported at 10% on Rakuten for December 26, or 10 points per dollar for members who collect points. The rates in the table are those shown to a visitor who is not signed in; a member can see another. "Not read" means this site has no reading of that store there. Other stores: [is Rakuten having a sale today](/is-rakuten-having-a-sale-today/).
+All of them {{until:2026-12-26|are|were}} reported at 10% on Rakuten for December 26, or 10 points per dollar for members who collect points. The rates in the table are those shown to a visitor who is not signed in; a member can see another. "Not read" means this site has no reading of that store there.
+**46 more stores rose to 10% on the morning of December 26, 2026,** among them Foot Locker, Skechers, Puma, Levi's, Cabela's, Kay Jewelers, Zales, Clinique, Estee Lauder and KitchenAid; Expedia, Ray-Ban and four others rose to "up to 10%". [Every store that moved](/rakuten-cash-back-rate-changes-today/); [is Rakuten having a sale today](/is-rakuten-having-a-sale-today/).
 
 ## What earns nothing at these stores, sale or no sale
 
@@ -86,13 +87,12 @@ About as long as the event behind it. This site compares each store's rate with 
 
 ## Who should skip it
 
-{{until:2026-12-25|- What you want may be gone by Saturday: at a store that shows 2%, waiting is worth $8 on a $100 order.
-|}}- You buy clearance off the shelf, or pay with a gift card at one of the stores above.
+- You buy clearance off the shelf, or pay with a gift card at one of the stores above.
 
 ## Quick answers
 
 **Is Rakuten having an after Christmas sale in 2026?**
-{{until:2026-12-26|Upgraded Points reports one for Saturday, December 26, 2026: 10% cash back at 14 stores. Danny the Deal Guru names the same day and rate. This site found no page of Rakuten's own about it on {{reported:2026-12-26:read}}.|One was reported for Saturday, December 26, 2026. {{reported:2026-12-26:now}}}}
+{{until:2026-12-26|Yes. Rakuten's promotions page on December 26, 2026: "The deals are still here! Shop 10% Cash Back", ending that day. {{reported:2026-12-26:now}}|One was reported for Saturday, December 26, 2026. {{reported:2026-12-26:now}}}}
 
 **{{until:2026-12-26|Which stores have 10% cash back on Rakuten on December 26?|Which stores were reported at 10% on Rakuten for December 26?}}**
 By the report of Upgraded Points: {{reported:2026-12-26:stores}}.{{until:2026-12-26| The rate on the store's Rakuten page at the moment of the click decides.|}}
@@ -105,7 +105,7 @@ That is up to each store's terms. Of the 12 stores on the list whose terms were 
 - [Upgraded Points: Rakuten's December 2026 promotions](https://upgradedpoints.com/news/rakuten-december-2026-promotion/), updated December 10, read December 23, 2026
 - [Danny the Deal Guru: Rakuten offers December deals](https://dannydealguru.com/rakuten-offers-december-deals/), December 4, read December 23, 2026
 - [Rakuten's blog: special sale events](https://www.rakuten.com/blog/category/special-sale-events/), read December 23, 2026: the newest sale named is Green Monday
-- [Rakuten: promotions page](https://www.rakuten.com/f/promotion), read December 23, 2026: no sale after Christmas named
+- [Rakuten: promotions page](https://www.rakuten.com/f/promotion), read December 23 (no sale after Christmas named) and December 26, 2026
 - [Rakuten: Redeeming Cash Back for Gift Cards FAQ](https://www.rakuten.com/help/article/redeeming-cash-back-for-gift-cards-faq-35415901080851), read December 22, 2026: the stores that pay nothing on what is paid with a gift card
 - [The Krazy Coupon Lady: after Christmas sales 2026](https://thekrazycouponlady.com/tips/money/holiday-clearance-schedules), updated and read December 23, 2026
 - Rakuten's store pages, read each morning, for example [Birkenstock](https://www.rakuten.com/shop/birkenstock) and [Pandora](https://www.rakuten.com/shop/pandora-jewelry)

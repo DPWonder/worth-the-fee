@@ -33,7 +33,8 @@ This page is information, not financial advice.
 | Kendra Scott | 2% | no cash back |
 | NEST New York | not read | not read |
 
-All of them are reported at 10% on Rakuten for December 26, or 10 points per dollar for members who collect points. The rates in the table are those shown to a visitor who is not signed in; a member can see another. "Not read" means this site has no reading of that store there. Other stores: [is Rakuten having a sale today](/is-rakuten-having-a-sale-today/).
+All of them are reported at 10% on Rakuten for December 26, or 10 points per dollar for members who collect points. The rates in the table are those shown to a visitor who is not signed in; a member can see another. "Not read" means this site has no reading of that store there.
+**46 more stores rose to 10% on the morning of December 26, 2026,** among them Foot Locker, Skechers, Puma, Levi's, Cabela's, Kay Jewelers, Zales, Clinique, Estee Lauder and KitchenAid; Expedia, Ray-Ban and four others rose to "up to 10%". [Every store that moved](/rakuten-cash-back-rate-changes-today/); [is Rakuten having a sale today](/is-rakuten-having-a-sale-today/).
 
 ## What earns nothing at these stores, sale or no sale
 
@@ -103,7 +104,7 @@ An order made on December 26, 2026 is paid by May 15, 2027 if the store confirms
 ## Quick answers
 
 **Is Rakuten having an after Christmas sale in 2026?**
-Upgraded Points reports one for Saturday, December 26, 2026: 10% cash back at 14 stores. Danny the Deal Guru names the same day and rate. This site found no page of Rakuten's own about it on December 23, 2026.
+Yes. Rakuten's promotions page on December 26, 2026: "The deals are still here! Shop 10% Cash Back", ending that day. At this site's early reading on December 26, 2026, about 5 AM Pacific time, 12 of the 13 stores on the list that it reads showed 10% or more. A one-day rate can also start later in the day.
 
 **Which stores have 10% cash back on Rakuten on December 26?**
 By the report of Upgraded Points: Adidas, Birkenstock, Carter's, Dermstore, Fenty Beauty, Hotels.com, Hydro Flask, Kendra Scott, Macy's, NARS, NEST New York, Pandora, Tory Burch and Under Armour. The rate on the store's Rakuten page at the moment of the click decides.
@@ -116,7 +117,7 @@ That is up to each store's terms. Of the 12 stores on the list whose terms were 
 - [Upgraded Points: Rakuten's December 2026 promotions](https://upgradedpoints.com/news/rakuten-december-2026-promotion/), updated December 10, read December 23, 2026
 - [Danny the Deal Guru: Rakuten offers December deals](https://dannydealguru.com/rakuten-offers-december-deals/), December 4, read December 23, 2026
 - [Rakuten's blog: special sale events](https://www.rakuten.com/blog/category/special-sale-events/), read December 23, 2026: the newest sale named is Green Monday
-- [Rakuten: promotions page](https://www.rakuten.com/f/promotion), read December 23, 2026: no sale after Christmas named
+- [Rakuten: promotions page](https://www.rakuten.com/f/promotion), read December 23 (no sale after Christmas named) and December 26, 2026
 - [Rakuten: Redeeming Cash Back for Gift Cards FAQ](https://www.rakuten.com/help/article/redeeming-cash-back-for-gift-cards-faq-35415901080851), read December 22, 2026: the stores that pay nothing on what is paid with a gift card
 - [The Krazy Coupon Lady: after Christmas sales 2026](https://thekrazycouponlady.com/tips/money/holiday-clearance-schedules), updated and read December 23, 2026
 - Rakuten's store pages, read each morning, for example [Birkenstock](https://www.rakuten.com/shop/birkenstock) and [Pandora](https://www.rakuten.com/shop/pandora-jewelry)
