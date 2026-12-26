@@ -1044,6 +1044,7 @@ def live_tokens(text, where=""):
     text = extras_code.tokens(text, where)   # what the terms of the stores we have read say about promo codes: counts, lists, the table of the day (owner 2026-12-23)
     text = extras_nofee.tokens(text, where)   # Amex cards with no annual fee: their offers and rates (owner 2026-12-23)
     text = extras_ext.tokens(text, where)   # which shopping extensions pay a new member, and which of them runs where: amounts, days, tables (owner 2026-12-24)
+    text = extras_saleday.tokens(text, where)   # the stores of a sale day, by name (owner 2026-12-26)
     text = extras_newyear.tokens(text, where)   # which stores are at their highest rate since December 1, for the days around New Year (owner 2026-12-26)
     text = triple_today(text)
     text = terms_seen.tokens(text)   # the newest morning on which a store's terms were still the text a person compared with the page (owner 2026-12-23)

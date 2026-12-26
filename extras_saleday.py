@@ -26,23 +26,99 @@ def sale(b):
 
 
 def at_sale(b, pct):
-    return {s: h[b.RATE_DAY] for s, h in b.RATE_HIST.items() if b.RATE_DAY in h and float((re.search(r"([\d.]+)%", h[b.RATE_DAY] or "") or [0, 0])[1]) >= pct}
+    return {s: h[b.RATE_DAY] for s, h in b.RATE_HIST.items() if b.RATE_DAY in h and _pct(h[b.RATE_DAY]) >= pct}
+
+
+def _row(day):
+    rows = [r for r in csv.DictReader((ROOT / "research" / "rakuten-events.csv").open()) if r.get("headline") and r["date"] == day]
+    return rows[-1] if rows else None
+
+
+def _pct(v):
+    return float((re.search(r"([\d.]+)%", v or "") or [0, 0])[1])
+
+
+def on(b, day, pct=10):
+    return {s: h[day] for s, h in b.RATE_HIST.items() if _pct(h.get(day)) >= pct}
+
+
+def _words(day):
+    return date.fromisoformat(day).strftime("%B %-d, %Y")
+
+
+def tokens(text, where=""):
+    """{{saleday:<day>:said}} Rakuten's own words of that morning; {{saleday:<day>:stores}} every store at 10% or more then, by rate, with its page; both dated, so they stay true."""
+    if "{{saleday:" not in text:
+        return text
+    b = x._b()
+
+    def one(m):
+        day, what = m.group(1), m.group(2)
+        row, got = _row(day), on(b, day)
+        if not row or not got:
+            raise SystemExit(f"{where}: no sale reading for {day}")
+        if what == "n":
+            return str(len(got))
+        if what == "said":
+            return (f"Rakuten's own promotions page, read {_words(day)}, says \"{row['headline']}\"" + (" and gives that day as the last" if row["ends"] == day else "") +
+                    f"; [all {len(got)} stores that showed 10% or more that morning](#all-stores-of-the-day) are listed below")
+        name = lambda s: f"[{s}](/{b.page_slug(s)}/)" if b.page_slug(s) and b._has_content(b.page_slug(s)) else s
+        groups = {}
+        for s, v in got.items():
+            groups.setdefault((-_pct(v), v.lower().startswith("up to")), []).append(s)
+        exact = [s for (p, up), l in groups.items() if p == -10 and not up for s in l]
+        upto = [s for (p, up), l in groups.items() if p == -10 and up for s in l]
+        more = sorted((s for s, v in got.items() if _pct(v) > 10), key=lambda s: (-_pct(got[s]), s.lower()))
+        out = [f"- **10% ({len(exact)} stores):** " + ", ".join(map(name, sorted(exact, key=str.lower)))]
+        if upto:
+            out.append(f"- **Up to 10%, so some items earn less ({len(upto)}):** " + ", ".join(map(name, sorted(upto, key=str.lower))))
+        if more:
+            out.append(f"- **More than 10% ({len(more)}):** " + ", ".join(f"{name(s)} ({got[s][0].lower() + got[s][1:]})" for s in more))
+        now = ""
+        if b.RATE_DAY > day:
+            left = [s for s in got if _pct(b.RATE_HIST[s].get(b.RATE_DAY)) >= 10]
+            now = f"**On {_words(b.RATE_DAY)}, {len(left)} of these {len(got)} still showed 10% or more" + (": " + ", ".join(map(name, sorted(left, key=str.lower))) if left else "") + ".**\n\n"
+        return now + "\n".join(out)
+    return re.sub(r"\{\{saleday:(\d{4}-\d\d-\d\d):(n|said|stores)\}\}", one, text)
+
+
+def after(b):
+    """The first two mornings after a sale that ended: how many of its stores still pay, on the home page and on today's rates by store."""
+    for day, slug in AFTER.items():
+        row, gone = _row(day), (date.fromisoformat(b.RATE_DAY) - date.fromisoformat(day)).days
+        if row and gone in (1, 2) and (b.OUT / slug / "index.html").exists():
+            got = on(b, day)
+            left = sum(_pct(b.RATE_HIST[s].get(b.RATE_DAY)) >= 10 for s in got)
+            line = (f'<p class="saleday"><strong>Rakuten&#x27;s 10% cash back sale gave {_words(day)} as its last day.</strong> On {_words(b.RATE_DAY)}, {left} of the {len(got)} stores '
+                    f'at 10% or more that day still showed it: <a href="{b.BASE}{slug}/#all-stores-of-the-day">which ones</a>.</p>')
+            done = 0
+            for f, pat in ((b.OUT / "index.html", r'<p class="lede"[^>]*>.*?</p>'), (b.OUT / "rakuten-cash-back-rates-today-by-store" / "index.html", r'<div class="answer">.*?</div>')):
+                page = f.read_text()
+                if "saleday" not in page and (m := re.search(pat, page, re.S)):
+                    f.write_text(page[:m.end()] + line + page[m.end():])
+                    done += 1
+            return f"the day after, on {done} pages: {left} of {len(got)} stores left"
+    return "no sale ends today"
 
 
 def place():
     b = x._b()
+    for slug in AFTER.values():   # the address the lines lead to
+        f = b.OUT / slug / "index.html"
+        if f.exists():
+            f.write_text(re.sub(r"<h2>(All \d+ stores that showed)", r'<h2 id="all-stores-of-the-day">\1', f.read_text(), count=1))
     v = sale(b)
     if not v:
-        return "no sale ends today"
+        return after(b) if ON else "off"
     pct, day, slug = v
     stores, done = at_sale(b, pct), 0
-    link = f'<a href="{b.BASE}{slug}/">'
+    link = f'<a href="{b.BASE}{slug}/' + ("#all-stores-of-the-day" if b.RATE_DAY in AFTER and slug == AFTER[b.RATE_DAY] else "") + '">'
     head = f"<strong>{day} is the last day of Rakuten&#x27;s {pct}% cash back sale</strong>, says its promotions page."
     count = f"{len(stores)} of the {sum(b.RATE_DAY in h for h in b.RATE_HIST.values())} stores we read showed {pct}% or more that morning"
     f = b.OUT / "index.html"
     page = f.read_text()
     if "saleday" not in page and (m := re.search(r'<p class="lede"[^>]*>.*?</p>', page, re.S)):
-        f.write_text(page[:m.end()] + f'<p class="saleday">{head} {count}: {link}which stores, and what earns nothing</a>.</p>' + page[m.end():])
+        f.write_text(page[:m.end()] + f'<p class="saleday">{head} {count}: {link}which stores</a>.</p>' + page[m.end():])
         done += 1
     f = b.OUT / "rakuten-cash-back-rates-today-by-store" / "index.html"
     page = f.read_text()
