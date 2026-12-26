@@ -6,7 +6,7 @@ Publisher: Worth the Fee (independent; some pages end with a disclosed referral 
 
 On the morning of November 30, 2026 (Cyber Monday), Skechers paid the most of the 22 shoe stores this site tracks on Rakuten, at 20%. Fifteen more showed 15%, including Foot Locker, DSW, New Balance, HOKA, UGG and adidas. Nike showed 10%, Zappos 12%, and Vans and Famous Footwear 2%; Converse showed no cash back.
 
-These are the readings of November 30, 2026. In the newest reading, December 25, 2026, Foot Locker showed 3%, Skechers 3%, New Balance 3%, JD Sports 8%, Finish Line 8%, Nike 2%, Zappos 2% and DSW 2%. For today's rates, see [Rakuten shoe store cash back today](/rakuten-shoes-cash-back-today/).
+These are the readings of November 30, 2026. In the newest reading, December 26, 2026, Foot Locker showed 10%, Skechers 10%, New Balance 3%, JD Sports 3%, Finish Line 2%, Nike 2%, Zappos 2% and DSW 2%. For today's rates, see [Rakuten shoe store cash back today](/rakuten-shoes-cash-back-today/).
 
 This page is information, not financial advice. Rates change daily and the rate on the store's Rakuten page when you start the trip is the one that counts. Every tracked store, not only shoes, is on [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
@@ -82,7 +82,7 @@ New to Rakuten? [Is Rakuten free](/is-rakuten-free/) and [how the sign-up bonus 
 ## Quick answers
 
 **Which shoe store has the highest Rakuten rate today?**
-Read on December 25, 2026: JD Sports 8%, Foot Locker 3%, Skechers 3%, New Balance 3%, Nike 2% and Zappos 2%. On Cyber Monday, November 30, 2026, it was Skechers at 20%, with fifteen others at 15%.
+Read on December 26, 2026: JD Sports 3%, Foot Locker 10%, Skechers 10%, New Balance 3%, Nike 2% and Zappos 2%. On Cyber Monday, November 30, 2026, it was Skechers at 20%, with fifteen others at 15%.
 
 **Does Rakuten pay on Jordans?**
 Often not. Foot Locker, Champs Sports, Finish Line, JD Sports and Nike each excluded Jordans in whole or in part on November 30, 2026.

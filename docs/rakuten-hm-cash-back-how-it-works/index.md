@@ -1,13 +1,13 @@
 # Rakuten H&M cash back: does it work, and what is excluded?
 
 Source: https://itsworththefee.com/rakuten-hm-cash-back-how-it-works/
-Rate read from Rakuten: 2026-12-25
+Rate read from Rakuten: 2026-12-26
 Facts checked: 2026-12-14
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On December 25, 2026, Rakuten's page for H&M showed 2% cash back (2 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the lowest of our 32 daily readings since Nov 24). BeFrugal's page for H&M showed no cash back the same morning.
+On December 26, 2026, Rakuten's page for H&M showed 2% cash back (2 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the lowest of our 33 daily readings since Nov 24). BeFrugal's page for H&M showed no cash back the same morning.
 
-Yes, on full-price items. The biggest exclusion is sale items, which earn nothing; shipping, gift cards and Rabanne items are excluded too. On 4 of 32 mornings read since November 24, the rate was higher than on December 25, 2026 (2%): at most 6%, last on November 30.
+Yes, on full-price items. The biggest exclusion is sale items, which earn nothing; shipping, gift cards and Rabanne items are excluded too. On 4 of 33 mornings read since November 24, the rate was higher than on December 26, 2026 (2%): at most 6%, last on November 30.
 
 This page is information, not financial advice. Rates change daily, so check the store page on Rakuten on the day you buy. For this morning's headline rate at other stores, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
@@ -77,9 +77,9 @@ The page says cash back is added to the Rakuten account within one week. Payment
 
 ## Does a first order at H&M count toward Rakuten's $50 bonus?
 
-**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed 2% at H&M on December 25, 2026: a $100 order earns $2.00 in cash back and more than covers the $50 to spend. At H&M, sale items, shipping, gift cards and Rabanne items earn nothing. What earns nothing does not count toward the bonus. The same goes for the part you pay with a gift card (Rakuten's help page, read December 22, 2026), so use a card of your own for this order. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
+**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed 2% at H&M on December 26, 2026: a $100 order earns $2.00 in cash back and more than covers the $50 to spend. At H&M, sale items, shipping, gift cards and Rabanne items earn nothing. What earns nothing does not count toward the bonus. The same goes for the part you pay with a gift card (Rakuten's help page, read December 22, 2026), so use a card of your own for this order. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
 
-**The card you pay with adds to the cash back.** On a $100 order started at Rakuten, its 2% (December 25) is $2. A card that pays 3% back online adds $3; if yours already pays 2%, the gain is only $1.
+**The card you pay with adds to the cash back.** On a $100 order started at Rakuten, its 2% (December 26) is $2. A card that pays 3% back online adds $3; if yours already pays 2%, the gain is only $1.
 
 [Amex's Blue Cash Everyday](/amex-blue-cash-referral-link-december-2026/) pays 3% with no annual fee, on up to $6,000 a year of what Amex counts as U.S. online retail (AwardWallet's list, December 23, 2026). Rakuten's own Amex card adds 4% on Rakuten orders. We earn only if you get the first through our link.
 
@@ -88,7 +88,7 @@ The page says cash back is added to the Rakuten account within one week. Payment
 ## Quick answers
 
 **What rate does Rakuten pay at H&M?**
-2% on December 25, 2026. It was higher on 4 of 32 mornings read since November 24: at most 6%, last on November 30.
+2% on December 26, 2026. It was higher on 4 of 33 mornings read since November 24: at most 6%, last on November 30.
 
 **Do sale items earn cash back?**
 No. Sale items are on the excluded list. The terms do not define the phrase.

@@ -1,15 +1,16 @@
 # Rakuten Hoka cash back today: 3%
 
 Source: https://itsworththefee.com/rakuten-hoka-cash-back-how-it-works/
-Rates read: 2026-12-25
+Rates read: 2026-12-26
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On December 25, 2026, Rakuten's page for Hoka showed 3% cash back. Rakuten's terms on that page, read December 25, 2026, say buying or paying with gift cards and e-gift cards earns nothing. That is the lowest of our 27 daily readings since Nov 29; the highest was 15%, last seen Nov 30. BeFrugal's page for Hoka showed 8% cash back the same morning, for up to $120 of a new member's first order, then 3%.
+On December 26, 2026, Rakuten's page for Hoka showed 3% cash back. Rakuten's terms on that page, read December 26, 2026, say buying or paying with gift cards and e-gift cards earns nothing. That is the lowest of our 28 daily readings since Nov 29; the highest was 15%, last seen Nov 30. BeFrugal's page for Hoka showed 8% cash back the same morning, for up to $120 of a new member's first order, then 3%.
 
 ## Every reading of Hoka
 
 | Day read | Headline rate |
 |---|---|
+| 2026-12-26 | 3% |
 | 2026-12-25 | 3% |
 | 2026-12-24 | 3% |
 | 2026-12-23 | 3% |
@@ -40,7 +41,7 @@ On December 25, 2026, Rakuten's page for Hoka showed 3% cash back. Rakuten's ter
 
 ## What Rakuten's page says does not earn cash back at Hoka
 
-Read 2026-12-25.
+Read 2026-12-26.
 
 - Buying gift cards or e-gift cards earns nothing.
 - Paying with a gift card or e-gift card earns nothing.
@@ -48,9 +49,9 @@ Read 2026-12-25.
 
 ## Does a first order at Hoka count toward Rakuten's $50 bonus?
 
-**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed 3% at Hoka on December 25, 2026: a $100 order earns $3.00 in cash back and more than covers the $50 to spend. Rakuten's terms for Hoka, read December 25, 2026: buying or paying with gift cards and e-gift cards earns nothing. What earns nothing does not count toward the bonus. The same goes for what you pay with a gift card, so use a card of your own for this order. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
+**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed 3% at Hoka on December 26, 2026: a $100 order earns $3.00 in cash back and more than covers the $50 to spend. Rakuten's terms for Hoka, read December 26, 2026: buying or paying with gift cards and e-gift cards earns nothing. What earns nothing does not count toward the bonus. The same goes for what you pay with a gift card, so use a card of your own for this order. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
 
-**The card you pay with adds to the cash back.** On a $100 order started at Rakuten, its 3% (December 25) is $3. A card that pays 3% back online adds $3; if yours already pays 2%, the gain is only $1.
+**The card you pay with adds to the cash back.** On a $100 order started at Rakuten, its 3% (December 26) is $3. A card that pays 3% back online adds $3; if yours already pays 2%, the gain is only $1.
 
 [Amex's Blue Cash Everyday](/amex-blue-cash-referral-link-december-2026/) pays 3% with no annual fee, on up to $6,000 a year of what Amex counts as U.S. online retail (AwardWallet's list, December 23, 2026). Rakuten's own Amex card adds 4% on Rakuten orders. We earn only if you get the first through our link.
 
@@ -59,16 +60,16 @@ Read 2026-12-25.
 ## Quick answers
 
 **What is the Rakuten cash back rate at Hoka today?**
-On December 25, 2026, Rakuten's page for Hoka showed 3% cash back. Rakuten's terms on that page, read December 25, 2026, say buying or paying with gift cards and e-gift cards earns nothing. That is the lowest of our 27 daily readings since Nov 29; the highest was 15%, last seen Nov 30. BeFrugal's page for Hoka showed 8% cash back the same morning, for up to $120 of a new member's first order, then 3%.
+On December 26, 2026, Rakuten's page for Hoka showed 3% cash back. Rakuten's terms on that page, read December 26, 2026, say buying or paying with gift cards and e-gift cards earns nothing. That is the lowest of our 28 daily readings since Nov 29; the highest was 15%, last seen Nov 30. BeFrugal's page for Hoka showed 8% cash back the same morning, for up to $120 of a new member's first order, then 3%.
 
 **What is the highest Rakuten rate Hoka has shown?**
-The highest of our 27 daily readings since November 29, 2026 is 15% cash back, last seen November 30, 2026. The lowest is 3% cash back, last seen December 25, 2026.
+The highest of our 28 daily readings since November 29, 2026 is 15% cash back, last seen November 30, 2026. The lowest is 3% cash back, last seen December 26, 2026.
 
 **How often does the Rakuten rate at Hoka change?**
-In 27 daily readings since November 29, 2026, the headline changed 7 times. It has shown 3% cash back since December 15, 2026.
+In 28 daily readings since November 29, 2026, the headline changed 7 times. It has shown 3% cash back since December 15, 2026.
 
 **What is excluded from Rakuten cash back at Hoka?**
-As read on December 25, 2026 from the terms on Rakuten's page for Hoka: Buying gift cards or e-gift cards earns nothing. Paying with a gift card or e-gift card earns nothing. Cash back is added to the Rakuten account the same day.
+As read on December 26, 2026 from the terms on Rakuten's page for Hoka: Buying gift cards or e-gift cards earns nothing. Paying with a gift card or e-gift card earns nothing. Cash back is added to the Rakuten account the same day.
 
 ## Sources
 

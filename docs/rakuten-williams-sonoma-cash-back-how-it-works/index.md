@@ -1,13 +1,13 @@
 # Rakuten Williams Sonoma cash back: does it work, and what works instead?
 
 Source: https://itsworththefee.com/rakuten-williams-sonoma-cash-back-how-it-works/
-Rate read from Rakuten: 2026-12-25
+Rate read from Rakuten: 2026-12-26
 Facts checked: 2026-12-14
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On December 25, 2026, Rakuten's page for Williams Sonoma showed no cash back (the same on all 32 days we read it since Nov 24). BeFrugal's page for Williams Sonoma showed no cash back the same morning.
+On December 26, 2026, Rakuten's page for Williams Sonoma showed no cash back (the same on all 33 days we read it since Nov 24). BeFrugal's page for Williams Sonoma showed no cash back the same morning.
 
-No. No cash back on any of 32 mornings read from November 24 to December 25, 2026. With no rate, an order started from Rakuten earns $0 there; what does work is cash back at other kitchen stores, a discounted gift card, and Williams Sonoma's own rewards program.
+No. No cash back on any of 33 mornings read from November 24 to December 26, 2026. With no rate, an order started from Rakuten earns $0 there; what does work is cash back at other kitchen stores, a discounted gift card, and Williams Sonoma's own rewards program.
 
 This page is information, not financial advice. Rakuten's listings change, so check the store page on the day you buy. For this morning's rates at stores that do pay, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
@@ -84,12 +84,12 @@ CashbackMonitor, which compares portals, listed two offers for Williams-Sonoma i
 
 ## Does a first order at Williams Sonoma count toward Rakuten's $50 bonus?
 
-**No, not while Rakuten shows no cash back there.** Only orders that earn cash back count toward the $50 a new member has to spend within 90 days of joining, and Rakuten showed none at Williams Sonoma on December 25, 2026. Other stores that paid on December 25, 2026: [Kohl's](/rakuten-kohls-cash-back-how-it-works/) (2%), [Macy's](/rakuten-macys-cash-back-how-it-works/) (2%) and [Target](/rakuten-target-cash-back-how-it-works/) (1%). One order there is enough if what you pay for items that earn cash back comes to $50 or more. Some things earn nothing there: at Target, groceries, electronics and toys. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
+**No, not while Rakuten shows no cash back there.** Only orders that earn cash back count toward the $50 a new member has to spend within 90 days of joining, and Rakuten showed none at Williams Sonoma on December 26, 2026. Other stores that paid on December 26, 2026: [Macy's](/rakuten-macys-cash-back-how-it-works/) (10%), [Kohl's](/rakuten-kohls-cash-back-how-it-works/) (2%) and [Target](/rakuten-target-cash-back-how-it-works/) (1%). One order there is enough if what you pay for items that earn cash back comes to $50 or more. Some things earn nothing there: at Target, groceries, electronics and toys. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
 
 ## Quick answers
 
 **Does Rakuten pay cash back at Williams Sonoma?**
-No. No cash back on any of 32 mornings read from November 24 to December 25, 2026.
+No. No cash back on any of 33 mornings read from November 24 to December 26, 2026.
 
 **Which kitchen stores did pay that day?**
 Sur La Table showed 2%, All-Clad 3%, Le Creuset 2% and Crate and Barrel up to 4%.

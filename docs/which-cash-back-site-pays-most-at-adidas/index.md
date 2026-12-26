@@ -1,14 +1,14 @@
 # Which cash back site pays most at Adidas today?
 
 Source: https://itsworththefee.com/which-cash-back-site-pays-most-at-adidas/
-Rates read: 2026-12-25
+Rates read: 2026-12-26
 Publisher: Worth the Fee (independent; this page carries disclosed referral links)
 
-On December 25, 2026, the two sites read that day, BeFrugal and Rakuten, had the same rate at Adidas: 4%. Capital One Shopping has not been read since December 14, 2026 and is not ranked.
+On December 26, 2026, of the two sites read that day, Rakuten had the higher rate at Adidas, up to 10% against 4% on BeFrugal. Capital One Shopping has not been read since December 14, 2026 and is not ranked.
 
-| Site | Adidas, 2026-12-25 |
+| Site | Adidas, 2026-12-26 |
 |---|---|
-| Rakuten | Up to 4% |
+| Rakuten | Up to 10% |
 | BeFrugal | 4% |
 | Capital One Shopping | Not read since December 14, 2026 |
 
@@ -18,7 +18,7 @@ This page is information, not financial advice.
 
 ## Which cash back site pays the most at Adidas today?
 
-On December 25, 2026, the two sites read that day, BeFrugal and Rakuten, had the same rate at Adidas: 4%. Capital One Shopping has not been read since December 14, 2026 and is not ranked.
+On December 26, 2026, of the two sites read that day, Rakuten had the higher rate at Adidas, up to 10% against 4% on BeFrugal. Capital One Shopping has not been read since December 14, 2026 and is not ranked.
 
 ## Do the three sites pay in the same form?
 
@@ -26,5 +26,5 @@ Rakuten pays cash back by check or PayPal, or as Amex or Bilt points. BeFrugal p
 
 ## Is the Adidas rate the same on every item?
 
-Each site states its own exclusions on its Adidas page, and a rate can change within a day. These are the rates read once on December 25, 2026; the rate a site shows when you activate is the one that counts. By BeFrugal's terms, read December 23, 2026, Samba, Gazelle, Spezial and Evo SL earn 1%. Gift cards, orders of five or more items or of $1,500 and more, and many lines, among them Stan Smith, Ultraboost, Forum, Cloudfoam, Grand Court and Yeezy, earn nothing.
+Each site states its own exclusions on its Adidas page, and a rate can change within a day. These are the rates read once on December 26, 2026; the rate a site shows when you activate is the one that counts. By BeFrugal's terms, read December 23, 2026, Samba, Gazelle, Spezial and Evo SL earn 1%. Gift cards, orders of five or more items or of $1,500 and more, and many lines, among them Stan Smith, Ultraboost, Forum, Cloudfoam, Grand Court and Yeezy, earn nothing.
 

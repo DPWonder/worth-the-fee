@@ -1,15 +1,16 @@
-# Rakuten Canon cash back today: 5%
+# Rakuten Canon cash back today: 10%
 
 Source: https://itsworththefee.com/rakuten-canon-cash-back-how-it-works/
-Rates read: 2026-12-25
+Rates read: 2026-12-26
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On December 25, 2026, Rakuten's page for Canon showed 5% cash back. Rakuten's terms on that page, read December 10, 2026, say a list of named cameras and lenses, gift cards, reseller orders and Canon business orders earn nothing. In our 24 daily readings since Dec 2 it has ranged from up to 2.5% to 10% (the high last seen Dec 14). BeFrugal's page for Canon showed up to 7.5% cash back the same morning, for a new member's first order (at most $6 extra), then up to 2.5%.
+On December 26, 2026, Rakuten's page for Canon showed 10% cash back. Rakuten's terms on that page, read December 10, 2026, say a list of named cameras and lenses, gift cards, reseller orders and Canon business orders earn nothing. That is the highest of our 25 daily readings since Dec 2; the lowest was up to 2.5%, last seen Dec 18. BeFrugal's page for Canon showed up to 7.5% cash back the same morning, for a new member's first order (at most $6 extra), then up to 2.5%.
 
 ## Every reading of Canon
 
 | Day read | Headline rate |
 |---|---|
+| 2026-12-26 | 10% |
 | 2026-12-25 | 5% |
 | 2026-12-24 | 5% |
 | 2026-12-23 | 5% |
@@ -46,9 +47,9 @@ Read 2026-12-10.
 
 ## Does a first order at Canon count toward Rakuten's $50 bonus?
 
-**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed 5% at Canon on December 25, 2026: a $100 order earns $5.00 in cash back and more than covers the $50 to spend. Rakuten's terms for Canon, read December 10, 2026: a list of named cameras and lenses, gift cards, reseller orders and Canon business orders earn nothing. What earns nothing does not count toward the bonus. Its terms do not say what happens to an order paid with a gift card, so use a card of your own for this one. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
+**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed 10% at Canon on December 26, 2026: a $100 order earns $10.00 in cash back and more than covers the $50 to spend. Rakuten's terms for Canon, read December 10, 2026: a list of named cameras and lenses, gift cards, reseller orders and Canon business orders earn nothing. What earns nothing does not count toward the bonus. Its terms do not say what happens to an order paid with a gift card, so use a card of your own for this one. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
 
-**The card you pay with adds to the cash back.** On a $100 order started at Rakuten, its 5% (December 25) is $5. A card that pays 3% back online adds $3; if yours already pays 2%, the gain is only $1.
+**The card you pay with adds to the cash back.** On a $100 order started at Rakuten, its 10% (December 26) is $10. A card that pays 3% back online adds $3; if yours already pays 2%, the gain is only $1.
 
 [Amex's Blue Cash Everyday](/amex-blue-cash-referral-link-december-2026/) pays 3% with no annual fee, on up to $6,000 a year of what Amex counts as U.S. online retail (AwardWallet's list, December 23, 2026). Rakuten's own Amex card adds 4% on Rakuten orders. We earn only if you get the first through our link.
 
@@ -57,13 +58,13 @@ Read 2026-12-10.
 ## Quick answers
 
 **What is the Rakuten cash back rate at Canon today?**
-On December 25, 2026, Rakuten's page for Canon showed 5% cash back. Rakuten's terms on that page, read December 10, 2026, say a list of named cameras and lenses, gift cards, reseller orders and Canon business orders earn nothing. In our 24 daily readings since Dec 2 it has ranged from up to 2.5% to 10% (the high last seen Dec 14). BeFrugal's page for Canon showed up to 7.5% cash back the same morning, for a new member's first order (at most $6 extra), then up to 2.5%.
+On December 26, 2026, Rakuten's page for Canon showed 10% cash back. Rakuten's terms on that page, read December 10, 2026, say a list of named cameras and lenses, gift cards, reseller orders and Canon business orders earn nothing. That is the highest of our 25 daily readings since Dec 2; the lowest was up to 2.5%, last seen Dec 18. BeFrugal's page for Canon showed up to 7.5% cash back the same morning, for a new member's first order (at most $6 extra), then up to 2.5%.
 
 **What is the highest Rakuten rate Canon has shown?**
-The highest of our 24 daily readings since December 2, 2026 is 10% cash back, last seen December 14, 2026. The lowest is up to 2.5% cash back, last seen December 18, 2026.
+The highest of our 25 daily readings since December 2, 2026 is 10% cash back, last seen December 26, 2026. The lowest is up to 2.5% cash back, last seen December 18, 2026.
 
 **How often does the Rakuten rate at Canon change?**
-In 24 daily readings since December 2, 2026, the headline changed 8 times. It has shown 5% cash back since December 22, 2026.
+In 25 daily readings since December 2, 2026, the headline changed 9 times. It has shown 10% cash back since December 26, 2026.
 
 **What is excluded from Rakuten cash back at Canon?**
 As read on December 10, 2026 from the terms on Rakuten's page for Canon: Several named models earn nothing, among them the EOS R1, EOS C70, PowerShot G7 X Mark II and III, PowerShot SX740 HS, PowerShot ELPH 360 HS and the RF100-300 and RF200-800 lenses. Gift cards earn nothing. Orders Canon treats as bought for resale earn nothing. Orders placed in the business part of Canon's site earn nothing.

@@ -1,13 +1,13 @@
 # Rakuten DoorDash cash back: does it work, and what is excluded?
 
 Source: https://itsworththefee.com/rakuten-doordash-cash-back-how-it-works/
-Rate read from Rakuten: 2026-12-25
+Rate read from Rakuten: 2026-12-26
 Facts checked: 2026-12-14
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On December 25, 2026, Rakuten's page for DoorDash showed no cash back (the same on all 32 days we read it since Nov 24). BeFrugal's page for DoorDash showed $3 cash back the same morning, for new DoorDash customers only, and not in the DoorDash app.
+On December 26, 2026, Rakuten's page for DoorDash showed no cash back (the same on all 33 days we read it since Nov 24). BeFrugal's page for DoorDash showed $3 cash back the same morning, for new DoorDash customers only, and not in the DoorDash app.
 
-No. No cash back on any of 32 mornings read from November 24 to December 25, 2026. With no rate, food and grocery orders on DoorDash earn $0 through Rakuten; what does work is Rakuten's listings for Grubhub and Instacart, and the DoorDash benefits attached to some credit cards.
+No. No cash back on any of 33 mornings read from November 24 to December 26, 2026. With no rate, food and grocery orders on DoorDash earn $0 through Rakuten; what does work is Rakuten's listings for Grubhub and Instacart, and the DoorDash benefits attached to some credit cards.
 
 This page is information, not financial advice. Rakuten's listings change, so check the store page on the day you order. For this morning's rates at stores that do pay, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
@@ -75,12 +75,12 @@ The Instacart sum assumes the full $60 is eligible groceries; fees, tax and tip 
 
 ## Does a first order at DoorDash count toward Rakuten's $50 bonus?
 
-**No, not while Rakuten shows no cash back there.** Only orders that earn cash back count toward the $50 a new member has to spend within 90 days of joining, and Rakuten showed none at DoorDash on December 25, 2026. Other stores that paid on December 25, 2026: [Shipt](/rakuten-shipt-cash-back-how-it-works/) (up to 5%), [Grubhub](/rakuten-grubhub-cash-back-how-it-works/) (up to 4%) and [Instacart](/rakuten-instacart-cash-back-how-it-works/) (1%). One order there is enough if what you pay for items that earn cash back comes to $50 or more. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
+**No, not while Rakuten shows no cash back there.** Only orders that earn cash back count toward the $50 a new member has to spend within 90 days of joining, and Rakuten showed none at DoorDash on December 26, 2026. Other stores that paid on December 26, 2026: [Shipt](/rakuten-shipt-cash-back-how-it-works/) (up to 10%), [Grubhub](/rakuten-grubhub-cash-back-how-it-works/) (up to 4%) and [Instacart](/rakuten-instacart-cash-back-how-it-works/) (1%). One order there is enough if what you pay for items that earn cash back comes to $50 or more. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
 
 ## Quick answers
 
 **Does Rakuten pay cash back on DoorDash orders?**
-No. No cash back on any of 32 mornings read from November 24 to December 25, 2026.
+No. No cash back on any of 33 mornings read from November 24 to December 26, 2026.
 
 **What is the $15 DoorDash offer on Rakuten?**
 It is on the DoorDash Driver page. It pays after a new driver account completes its first delivery.

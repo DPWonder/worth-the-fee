@@ -1,10 +1,10 @@
 # Rakuten after Christmas sale 2026: 10% at 14 stores, December 26?
 
 Source: https://itsworththefee.com/rakuten-christmas-cash-back-2026/
-Facts checked: 2026-12-25
+Facts checked: 2026-12-26
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-Rakuten's after-Christmas sale is reported for Saturday, December 26, 2026, with 10% cash back at 14 stores: Adidas, Birkenstock, Carter's, Dermstore, Fenty Beauty, Hotels.com, Hydro Flask, Kendra Scott, Macy's, NARS, NEST New York, Pandora, Tory Burch and Under Armour. The store list is from [Upgraded Points](https://upgradedpoints.com/news/rakuten-december-2026-promotion/), updated December 10; [Danny the Deal Guru](https://dannydealguru.com/rakuten-offers-december-deals/) names the same day and rate; this site found no page of Rakuten's own about it on December 23, 2026. On the morning of December 25, 2026, none of the 13 stores on the list that this site reads showed 10%: the rates ran from 2% to 6%. At Birkenstock, $100 earned $2 that day; at the reported rate it earns $10.
+Rakuten's after-Christmas sale is reported for Saturday, December 26, 2026, with 10% cash back at 14 stores: Adidas, Birkenstock, Carter's, Dermstore, Fenty Beauty, Hotels.com, Hydro Flask, Kendra Scott, Macy's, NARS, NEST New York, Pandora, Tory Burch and Under Armour. The store list is from [Upgraded Points](https://upgradedpoints.com/news/rakuten-december-2026-promotion/), updated December 10; [Danny the Deal Guru](https://dannydealguru.com/rakuten-offers-december-deals/) names the same day and rate; this site found no page of Rakuten's own about it on December 23, 2026. At this site's early reading on December 26, 2026, about 5 AM Pacific time, 12 of the 13 stores on the list that it reads showed 10% or more. A one-day rate can also start later in the day.
 
 Every order has to start on Rakuten's site, in its app or with its browser extension, and the rate on the store's Rakuten page at that click is the one that counts. On Green Monday, December 14, all 13 of these stores that this site reads showed 10% or "up to 10%", 11 of them raised since the morning before; a day later 3 were left.
 
@@ -16,34 +16,34 @@ This page is information, not financial advice.
 
 ## The 14 stores, with Rakuten's and BeFrugal's rates
 
-| Store | Rakuten, December 25 | BeFrugal, December 25 |
+| Store | Rakuten, December 26 | BeFrugal, December 26 |
 |---|---|---|
-| Birkenstock | 2% | not read |
-| [Carter's](/rakuten-carters-cash-back-how-it-works/) | 2% | 2% |
-| Fenty Beauty | 2% | 6% |
+| [Adidas](/rakuten-adidas-cash-back-how-it-works/) | Up to 10% | 4% |
+| Birkenstock | 10% | not read |
+| [Carter's](/rakuten-carters-cash-back-how-it-works/) | 10% | 2% |
+| [Dermstore](/rakuten-dermstore-cash-back-how-it-works/) | 10% | Up to 4% |
+| Fenty Beauty | 10% | 6% |
+| [Hotels.com](/rakuten-hotels-com-cash-back-how-it-works/) | Up to 10% | Up to 4% |
+| [Hydro Flask](/rakuten-hydro-flask-cash-back-how-it-works/) | 10% | 2% |
+| [Macy's](/rakuten-macys-cash-back-how-it-works/) | 10% | Up to 10% |
+| [NARS](/rakuten-nars-cash-back-how-it-works/) | 10% | 1% |
+| Pandora | 10% | no cash back |
+| [Tory Burch](/rakuten-tory-burch-cash-back-how-it-works/) | 10% | 1% |
+| [Under Armour](/rakuten-under-armour-cash-back-how-it-works/) | 10% | 8% |
 | Kendra Scott | 2% | no cash back |
-| [Macy's](/rakuten-macys-cash-back-how-it-works/) | 2% | Up to 10% |
-| Pandora | 2% | no cash back |
-| [Tory Burch](/rakuten-tory-burch-cash-back-how-it-works/) | 2% | 1% |
-| [Under Armour](/rakuten-under-armour-cash-back-how-it-works/) | 2% | 8% |
-| [Dermstore](/rakuten-dermstore-cash-back-how-it-works/) | 3% | Up to 4% |
-| [Hotels.com](/rakuten-hotels-com-cash-back-how-it-works/) | Up to 3% | Up to 4% |
-| [Hydro Flask](/rakuten-hydro-flask-cash-back-how-it-works/) | 3% | 2% |
-| [Adidas](/rakuten-adidas-cash-back-how-it-works/) | Up to 4% | 4% |
-| [NARS](/rakuten-nars-cash-back-how-it-works/) | 6% | 1% |
 | NEST New York | not read | not read |
 
 All of them are reported at 10% on Rakuten for December 26, or 10 points per dollar for members who collect points. The rates in the table are those shown to a visitor who is not signed in; a member can see another. "Not read" means this site has no reading of that store there. Other stores: [is Rakuten having a sale today](/is-rakuten-having-a-sale-today/).
 
 ## What earns nothing at these stores, sale or no sale
 
-From each store's own terms on its Rakuten page, as they stood on December 25, 2026:
+From each store's own terms on its Rakuten page, as they stood on December 26, 2026:
 
 - **Last-chance items:** at Birkenstock, Last Chance items earn nothing. Pandora's terms ruled out Limited Time, Last Chance and Final Sale items until December 24; read December 25, 2026, they no longer name them and rule out jewelry accessories instead. In a sale after Christmas, look for these words on the item's page.
 - **Birkenstock and Pandora at Macy's:** both brands earn nothing there; their own stores are on the list. Apple, Hugo Boss, Marc Jacobs, shoes by Finish Line, sunglasses, books and fitness items earn nothing at Macy's either. Furniture, mattresses, electronics and marketplace items at Macy's earn 1.5%.
 - **Coupon codes:** at Hotels.com any code takes the cash back away. At Carter's and Under Armour a code that is not listed on Rakuten does; at Adidas, Birkenstock, Hydro Flask, Kendra Scott, Pandora and Tory Burch it may. Codes with UNI, STUB or MIL in them always do at Pandora.
 - **Rewards:** at Dermstore the part paid with rewards earns nothing; at Birkenstock an order on which rewards are redeemed; at Macy's the part paid with Star Dollars.
-- **Adidas:** Samba, Gazelle, Spezial and EVO SL have a line of their own, 2% on December 25, 2026. Named collaborations such as Y-3 and Bad Bunny and purchases in the Confirmed app earn nothing.
+- **Adidas:** Samba, Gazelle, Spezial and EVO SL have a line of their own, 4% on December 26, 2026. Named collaborations such as Y-3 and Bad Bunny and purchases in the Confirmed app earn nothing.
 - **Where it ships:** Adidas and Under Armour pay only on orders within the United States, Carter's only on its US site. Hotels.com pays only after a completed stay.
 
 NARS shows no terms of its own on Rakuten, and NEST New York was not read.
@@ -54,7 +54,7 @@ Not at Birkenstock, Carter's, Hotels.com and Pandora: their terms give nothing o
 
 ## The other sales after Christmas, and what they pay back
 
-The dates are the ones The Krazy Coupon Lady expects from last season ([its schedule](https://thekrazycouponlady.com/tips/money/holiday-clearance-schedules), updated December 23, 2026); the rates are of December 25, 2026.
+The dates are the ones The Krazy Coupon Lady expects from last season ([its schedule](https://thekrazycouponlady.com/tips/money/holiday-clearance-schedules), updated December 23, 2026); the rates are of December 26, 2026.
 
 | Store and sale | Rakuten | BeFrugal, standard rate |
 |---|---|---|
@@ -90,7 +90,7 @@ December 26 is reported as a single day, so an order on December 27 may well ear
 
 ## New to Rakuten? Join before the order
 
-For somebody new to Rakuten: a $50 order at 10% earns $5.00, and because it earns cash back it also counts toward the $50 joining bonus ($50 of qualifying purchases within 90 days, for those who join through a member's link, by December 31, 2026 and before they order). Together that is $55.00 back on $50 spent, before tax and shipping, once Rakuten confirms the order. Most gift cards and returned orders do not count, and at Birkenstock, Carter's, Hotels.com and Pandora what you pay for with a gift card earns nothing. The terms on Rakuten's refer-a-friend page, read December 25, 2026, give 11:59 PM Pacific on December 31, 2026 as the last moment to join. [What counts as a qualifying purchase](/rakuten-bonus-qualifying-purchase-what-counts/).
+For somebody new to Rakuten: a $50 order at 10% earns $5.00, and because it earns cash back it also counts toward the $50 joining bonus ($50 of qualifying purchases within 90 days, for those who join through a member's link, by December 31, 2026 and before they order). Together that is $55.00 back on $50 spent, before tax and shipping, once Rakuten confirms the order. Most gift cards and returned orders do not count, and at Birkenstock, Carter's, Hotels.com and Pandora what you pay for with a gift card earns nothing. The terms on Rakuten's refer-a-friend page, read December 26, 2026, give 11:59 PM Pacific on December 31, 2026 as the last moment to join. [What counts as a qualifying purchase](/rakuten-bonus-qualifying-purchase-what-counts/).
 
 ## When is an order after Christmas paid?
 

@@ -1,7 +1,7 @@
 # How does Rakuten cash back work, step by step?
 
 Source: https://itsworththefee.com/how-does-rakuten-work-step-by-step/
-Facts checked: 2026-12-25
+Facts checked: 2026-12-26
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
 Rakuten works in six steps: you create a free account, click through Rakuten to a store, and buy as usual; the store pays Rakuten a commission, Rakuten passes part of it to you as cash back, and confirmed cash back is paid four times a year once you have about $5. Every step below was read again on Rakuten's help pages on December 22, 2026.
@@ -67,19 +67,19 @@ Rakuten's payment page lists PayPal, check, Bilt points and Samsung Cash. Its ho
 
 ## What the steps earn now
 
-On December 25, 2026, this site read 502 stores on Rakuten: the middle rate was 2%, and 12 stores showed 10% or more.
+On December 26, 2026, this site read 502 stores on Rakuten: the middle rate was 2%, and 74 stores showed 10% or more.
 
-| Store | Rakuten rate, December 25, 2026 |
+| Store | Rakuten rate, December 26, 2026 |
 |---|---|
-| Macy's | 2% |
+| Macy's | 10% |
 | Best Buy | up to 10% |
-| Booking.com | up to 8% |
+| Booking.com | up to 5% |
 | Nike | 2% |
 | Old Navy | 2% |
 
 Cash back is a share of the order before tax and shipping: at 2%, a $100 order earns $2; at 8%, it earns $8. A large purchase shows the spread most clearly: a mattress at Nectar read 5% and at Purple 2%; see [Rakuten cash back on a mattress](/rakuten-mattress-cash-back-nectar-casper-sleep-number/). Rates change daily and each store's exclusions decide what counts, so none of this is a promise. Every store is on [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/), the middle rate on [what a typical Rakuten rate is](/average-rakuten-cash-back-rate-today/), and the exclusions on [what does not earn Rakuten cash back](/what-does-not-earn-rakuten-cash-back/).
 
-For a new member the bonus weighs more than the rates: as read on December 25, 2026, joining through a member's link pays $50 after $50 of qualifying purchases within 90 days. How it is paid is on [how the sign-up and referral bonuses work](/rakuten-50-bonus-how-it-works/), and what to buy for it on [what counts as a qualifying purchase](/rakuten-bonus-qualifying-purchase-what-counts/).
+For a new member the bonus weighs more than the rates: as read on December 26, 2026, joining through a member's link pays $50 after $50 of qualifying purchases within 90 days. How it is paid is on [how the sign-up and referral bonuses work](/rakuten-50-bonus-how-it-works/), and what to buy for it on [what counts as a qualifying purchase](/rakuten-bonus-qualifying-purchase-what-counts/).
 
 ## Who should skip it
 

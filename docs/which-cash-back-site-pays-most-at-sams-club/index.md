@@ -1,12 +1,12 @@
 # Which cash back site pays most at Sam's Club today?
 
 Source: https://itsworththefee.com/which-cash-back-site-pays-most-at-sams-club/
-Rates read: 2026-12-25
+Rates read: 2026-12-26
 Publisher: Worth the Fee (independent; this page carries disclosed referral links)
 
-On December 25, 2026, of the two sites read that day, BeFrugal had the higher rate at Sam's Club, 2% against 1% on Rakuten. Capital One Shopping has not been read since December 14, 2026 and is not ranked.
+On December 26, 2026, of the two sites read that day, BeFrugal had the higher rate at Sam's Club, 2% against 1% on Rakuten. Capital One Shopping has not been read since December 14, 2026 and is not ranked.
 
-| Site | Sam's Club, 2026-12-25 |
+| Site | Sam's Club, 2026-12-26 |
 |---|---|
 | Rakuten | 1% |
 | BeFrugal | 2% |
@@ -18,7 +18,7 @@ This page is information, not financial advice.
 
 ## Which cash back site pays the most at Sam's Club today?
 
-On December 25, 2026, of the two sites read that day, BeFrugal had the higher rate at Sam's Club, 2% against 1% on Rakuten. Capital One Shopping has not been read since December 14, 2026 and is not ranked.
+On December 26, 2026, of the two sites read that day, BeFrugal had the higher rate at Sam's Club, 2% against 1% on Rakuten. Capital One Shopping has not been read since December 14, 2026 and is not ranked.
 
 ## Do the three sites pay in the same form?
 
@@ -26,5 +26,5 @@ Rakuten pays cash back by check or PayPal, or as Amex or Bilt points. BeFrugal p
 
 ## Is the Sam's Club rate the same on every item?
 
-Each site states its own exclusions on its Sam's Club page, and a rate can change within a day. These are the rates read once on December 25, 2026; the rate a site shows when you activate is the one that counts. By BeFrugal's terms, read December 23, 2026, memberships, consumables, alcohol, tobacco, fuel, tires, pharmacy orders, video games and services earn nothing.
+Each site states its own exclusions on its Sam's Club page, and a rate can change within a day. These are the rates read once on December 26, 2026; the rate a site shows when you activate is the one that counts. By BeFrugal's terms, read December 23, 2026, memberships, consumables, alcohol, tobacco, fuel, tires, pharmacy orders, video games and services earn nothing.
 

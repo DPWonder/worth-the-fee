@@ -1,11 +1,11 @@
 # Rakuten Zappos cash back: does it work, and what is excluded?
 
 Source: https://itsworththefee.com/rakuten-zappos-cash-back-how-it-works/
-Rate read from Rakuten: 2026-12-25
+Rate read from Rakuten: 2026-12-26
 Facts checked: 2026-12-15
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On December 25, 2026, Rakuten's page for Zappos showed 2% cash back (2 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the lowest of our 32 daily readings since Nov 24). BeFrugal's page for Zappos showed 2.4% cash back the same morning.
+On December 26, 2026, Rakuten's page for Zappos showed 2% cash back (2 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the lowest of our 33 daily readings since Nov 24). BeFrugal's page for Zappos showed 2.4% cash back the same morning.
 
 Yes, Rakuten pays cash back at Zappos. On Tuesday, December 15, 2026, Rakuten's Zappos page showed 2% cash back, down from 10% on December 14. On Monday, December 14, it showed 10% cash back, the same since December 11, after 2% on December 8 to 10 and 10% on December 7. On November 25, 2026, it showed 2%, with no raised rate. Birkenstock and VRSNL purchases, gift cards, orders where a gift card is used to pay and Final Sale items more than 50% off earn nothing.
 
@@ -77,9 +77,9 @@ The posting line says cash back is added to the Rakuten account "tomorrow". Raku
 
 ## Does a first order at Zappos count toward Rakuten's $50 bonus?
 
-**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed 2% at Zappos on December 25, 2026: a $100 order earns $2.00 in cash back and more than covers the $50 to spend. At Zappos, Birkenstock and VRSNL items, gift cards, orders paid with a gift card and Final Sale items more than 50% off earn nothing. What earns nothing does not count toward the bonus. The same goes for an order paid with a gift card, so use a card of your own for this order. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
+**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed 2% at Zappos on December 26, 2026: a $100 order earns $2.00 in cash back and more than covers the $50 to spend. At Zappos, Birkenstock and VRSNL items, gift cards, orders paid with a gift card and Final Sale items more than 50% off earn nothing. What earns nothing does not count toward the bonus. The same goes for an order paid with a gift card, so use a card of your own for this order. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
 
-**The card you pay with adds to the cash back.** On a $100 order started at Rakuten, its 2% (December 25) is $2. A card that pays 3% back online adds $3; if yours already pays 2%, the gain is only $1.
+**The card you pay with adds to the cash back.** On a $100 order started at Rakuten, its 2% (December 26) is $2. A card that pays 3% back online adds $3; if yours already pays 2%, the gain is only $1.
 
 [Amex's Blue Cash Everyday](/amex-blue-cash-referral-link-december-2026/) pays 3% with no annual fee, on up to $6,000 a year of what Amex counts as U.S. online retail (AwardWallet's list, December 23, 2026). Rakuten's own Amex card adds 4% on Rakuten orders. We earn only if you get the first through our link.
 
@@ -88,7 +88,7 @@ The posting line says cash back is added to the Rakuten account "tomorrow". Raku
 ## Quick answers
 
 **What rate does Rakuten pay at Zappos?**
-2% on December 25, 2026. It was higher on 11 of 32 mornings read since November 24: at most 12% (November 30), most recently 10% (December 14).
+2% on December 26, 2026. It was higher on 11 of 33 mornings read since November 24: at most 12% (November 30), most recently 10% (December 14).
 
 **Do Birkenstock sandals earn cash back at Zappos?**
 No. Birkenstock purchases are on the excluded list, along with VRSNL.

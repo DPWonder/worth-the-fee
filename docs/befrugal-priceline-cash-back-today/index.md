@@ -1,14 +1,14 @@
 # What is BeFrugal's cash back rate at Priceline today?
 
 Source: https://itsworththefee.com/befrugal-priceline-cash-back-today/
-Rates read: 2026-12-25
-Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
+Rates read: 2026-12-26
+Publisher: Worth the Fee (independent; this page carries disclosed referral links)
 
-On December 25, 2026, BeFrugal's Priceline page showed a headline rate of up to 11%; Rakuten's showed up to 4% the same morning. BeFrugal's figure is for a new member's first order (at most $6 extra), then up to 6%. An "up to" rate is a ceiling: it applies to some items or categories only, and most earn less.
+On December 26, 2026, BeFrugal's Priceline page showed a headline rate of up to 11%; Rakuten's showed up to 8% the same morning. BeFrugal's figure is for a new member's first order (at most $6 extra), then up to 6%. An "up to" rate is a ceiling: it applies to some items or categories only, and most earn less.
 
 ## What earns the top BeFrugal rate at Priceline?
 
-BeFrugal's standard rate for Priceline, up to 6%, is one line of a longer list. Its page shows up to 11% for a new member's first order (at most $6 extra), then up to 6%. Read December 25, 2026, the page and the terms behind it gave these standard rates:
+BeFrugal's standard rate for Priceline, up to 6%, is one line of a longer list. Its page shows up to 11% for a new member's first order (at most $6 extra), then up to 6%. Read December 26, 2026, the page and the terms behind it gave these standard rates:
 
 | Rate | On a $100 order | What earns it |
 |---|---|---|
@@ -19,18 +19,19 @@ BeFrugal's standard rate for Priceline, up to 6%, is one line of a longer list. 
 
 The names in the table are BeFrugal's own. By BeFrugal's terms, read December 23, 2026, taxes, carrier fees, insurance and hotel bookings with a coupon code earn nothing. A rate can change within a day, so what the page shows when you activate is what counts.
 
-## BeFrugal and Rakuten at Priceline on December 25, 2026
+## BeFrugal and Rakuten at Priceline on December 26, 2026
 
-| Site | Rate on Dec 25 | Rate on Dec 24 |
+| Site | Rate on Dec 26 | Rate on Dec 25 |
 |---|---|---|
 | BeFrugal, the figure on its page | Up to 11% | Up to 11% |
 | BeFrugal, top rate (some orders only) | Up to 6% | Up to 6% |
-| Rakuten | Up to 4% | Up to 4% |
+| Rakuten | Up to 8% | Up to 4% |
 
-BeFrugal's top rate was the higher of the two that morning, by 2 percentage points. Rakuten's 4% is for "All Other Hotels", "All Other Rental Cars" and 2 more lines of its list only; the rest of its list earns 2%. BeFrugal's 6% is for "Hotel" and "Rental Car" only; the rest of its list earns 3% to 4%.
+Rakuten's top rate was the higher of the two that morning, by 2 percentage points. Rakuten's 8% is for "All Other Hotels" and "Express Deals Hotels" only; the rest of its list earns 2% to 4%. BeFrugal's 6% is for "Hotel" and "Rental Car" only; the rest of its list earns 3% to 4%. So on other bookings BeFrugal can pay more. On a new member's first BeFrugal order BeFrugal showed more, up to 11%.
 
 ## Every BeFrugal reading on file for Priceline
 
+- 2026-12-26: Up to 11%
 - 2026-12-25: Up to 11%
 - 2026-12-24: Up to 11%
 - 2026-12-23: Up to 11%
@@ -65,13 +66,13 @@ How BeFrugal's sign-up bonus works: https://itsworththefee.com/befrugal-sign-up-
 ## Quick answers
 
 **How much cash back does BeFrugal show at Priceline today?**
-On December 25, 2026, BeFrugal's Priceline page showed a headline rate of up to 11%; Rakuten's showed up to 4% the same morning. BeFrugal's figure is for a new member's first order (at most $6 extra), then up to 6%. An "up to" rate is a ceiling: it applies to some items or categories only, and most earn less. A rate can change within a day, so the rate BeFrugal shows when you activate is the one that counts.
+On December 26, 2026, BeFrugal's Priceline page showed a headline rate of up to 11%; Rakuten's showed up to 8% the same morning. BeFrugal's figure is for a new member's first order (at most $6 extra), then up to 6%. An "up to" rate is a ceiling: it applies to some items or categories only, and most earn less. A rate can change within a day, so the rate BeFrugal shows when you activate is the one that counts.
 
 **Does BeFrugal or Rakuten show more cash back at Priceline today?**
-On December 25, 2026, BeFrugal's Priceline page showed up to 11% and Rakuten's showed up to 4%. BeFrugal's top rate was the higher of the two that morning, by 2 percentage points. Rakuten's 4% is for "All Other Hotels", "All Other Rental Cars" and 2 more lines of its list only; the rest of its list earns 2%. BeFrugal's 6% is for "Hotel" and "Rental Car" only; the rest of its list earns 3% to 4%.
+On December 26, 2026, BeFrugal's Priceline page showed up to 11% and Rakuten's showed up to 8%. Rakuten's top rate was the higher of the two that morning, by 2 percentage points. Rakuten's 8% is for "All Other Hotels" and "Express Deals Hotels" only; the rest of its list earns 2% to 4%. BeFrugal's 6% is for "Hotel" and "Rental Car" only; the rest of its list earns 3% to 4%. So on other bookings BeFrugal can pay more. On a new member's first BeFrugal order BeFrugal showed more, up to 11%.
 
 **Has BeFrugal's rate at Priceline changed since the reading before?**
-BeFrugal's headline rate at Priceline was up to 11% on December 24, 2026 and up to 11% on December 25, 2026. It did not change between those two readings. 25 daily readings are on file for this store.
+BeFrugal's headline rate at Priceline was up to 11% on December 25, 2026 and up to 11% on December 26, 2026. It did not change between those two readings. 26 daily readings are on file for this store.
 
 ## Sources
 

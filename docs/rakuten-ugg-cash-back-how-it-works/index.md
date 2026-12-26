@@ -1,15 +1,16 @@
 # Rakuten UGG cash back today: 2%
 
 Source: https://itsworththefee.com/rakuten-ugg-cash-back-how-it-works/
-Rates read: 2026-12-25
+Rates read: 2026-12-26
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On December 25, 2026, Rakuten's page for UGG showed 2% cash back. Rakuten's terms on that page, read December 4, 2026, say gift cards, employee orders, resale orders and orders outside the US and Canada earn nothing. That is the lowest of our 27 daily readings since Nov 29; the highest was 15%, last seen Nov 30. BeFrugal's page for UGG showed 7% cash back the same morning, for up to $120 of a new member's first order, then 2%.
+On December 26, 2026, Rakuten's page for UGG showed 2% cash back. Rakuten's terms on that page, read December 4, 2026, say gift cards, employee orders, resale orders and orders outside the US and Canada earn nothing. That is the lowest of our 28 daily readings since Nov 29; the highest was 15%, last seen Nov 30. BeFrugal's page for UGG showed 7% cash back the same morning, for up to $120 of a new member's first order, then 2%.
 
 ## Every reading of UGG
 
 | Day read | Headline rate |
 |---|---|
+| 2026-12-26 | 2% |
 | 2026-12-25 | 2% |
 | 2026-12-24 | 2% |
 | 2026-12-23 | 2% |
@@ -50,9 +51,9 @@ Read 2026-12-04.
 
 ## Does a first order at UGG count toward Rakuten's $50 bonus?
 
-**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed 2% at UGG on December 25, 2026: a $100 order earns $2.00 in cash back and more than covers the $50 to spend. Rakuten's terms for UGG, read December 4, 2026: gift cards, employee orders, resale orders and orders outside the US and Canada earn nothing. What earns nothing does not count toward the bonus. Its terms do not say what happens to an order paid with a gift card, so use a card of your own for this one. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
+**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed 2% at UGG on December 26, 2026: a $100 order earns $2.00 in cash back and more than covers the $50 to spend. Rakuten's terms for UGG, read December 4, 2026: gift cards, employee orders, resale orders and orders outside the US and Canada earn nothing. What earns nothing does not count toward the bonus. Its terms do not say what happens to an order paid with a gift card, so use a card of your own for this one. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
 
-**The card you pay with adds to the cash back.** On a $100 order started at Rakuten, its 2% (December 25) is $2. A card that pays 3% back online adds $3; if yours already pays 2%, the gain is only $1.
+**The card you pay with adds to the cash back.** On a $100 order started at Rakuten, its 2% (December 26) is $2. A card that pays 3% back online adds $3; if yours already pays 2%, the gain is only $1.
 
 [Amex's Blue Cash Everyday](/amex-blue-cash-referral-link-december-2026/) pays 3% with no annual fee, on up to $6,000 a year of what Amex counts as U.S. online retail (AwardWallet's list, December 23, 2026). Rakuten's own Amex card adds 4% on Rakuten orders. We earn only if you get the first through our link.
 
@@ -61,13 +62,13 @@ Read 2026-12-04.
 ## Quick answers
 
 **What is the Rakuten cash back rate at UGG today?**
-On December 25, 2026, Rakuten's page for UGG showed 2% cash back. Rakuten's terms on that page, read December 4, 2026, say gift cards, employee orders, resale orders and orders outside the US and Canada earn nothing. That is the lowest of our 27 daily readings since Nov 29; the highest was 15%, last seen Nov 30. BeFrugal's page for UGG showed 7% cash back the same morning, for up to $120 of a new member's first order, then 2%.
+On December 26, 2026, Rakuten's page for UGG showed 2% cash back. Rakuten's terms on that page, read December 4, 2026, say gift cards, employee orders, resale orders and orders outside the US and Canada earn nothing. That is the lowest of our 28 daily readings since Nov 29; the highest was 15%, last seen Nov 30. BeFrugal's page for UGG showed 7% cash back the same morning, for up to $120 of a new member's first order, then 2%.
 
 **What is the highest Rakuten rate UGG has shown?**
-The highest of our 27 daily readings since November 29, 2026 is 15% cash back, last seen November 30, 2026. The lowest is 2% cash back, last seen December 25, 2026.
+The highest of our 28 daily readings since November 29, 2026 is 15% cash back, last seen November 30, 2026. The lowest is 2% cash back, last seen December 26, 2026.
 
 **How often does the Rakuten rate at UGG change?**
-In 27 daily readings since November 29, 2026, the headline changed 7 times. It has shown 2% cash back since December 15, 2026.
+In 28 daily readings since November 29, 2026, the headline changed 7 times. It has shown 2% cash back since December 15, 2026.
 
 **What is excluded from Rakuten cash back at UGG?**
 As read on December 4, 2026 from the terms on Rakuten's page for UGG: Gift cards and e-gift cards earn nothing. Employee orders and orders judged to be for resale earn nothing. Orders outside the US and Canada earn nothing. A coupon code not listed on Rakuten may void the cash back. In-store cash back is for US stores only, and a debit card has to be run as credit.

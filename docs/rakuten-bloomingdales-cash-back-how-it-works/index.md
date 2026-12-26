@@ -1,11 +1,11 @@
 # Rakuten Bloomingdale's cash back: does it work, and what is excluded?
 
 Source: https://itsworththefee.com/rakuten-bloomingdales-cash-back-how-it-works/
-Rate read from Rakuten: 2026-12-25
+Rate read from Rakuten: 2026-12-26
 Facts checked: 2026-12-17
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On December 25, 2026, Rakuten's page for Bloomingdale's showed 2% cash back (2 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the lowest of our 32 daily readings since Nov 24). BeFrugal's page for Bloomingdale's showed 7% cash back the same morning, for up to $120 of a new member's first order, then 2%.
+On December 26, 2026, Rakuten's page for Bloomingdale's showed 2% cash back (2 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the lowest of our 33 daily readings since Nov 24). BeFrugal's page for Bloomingdale's showed 7% cash back the same morning, for up to $120 of a new member's first order, then 2%.
 
 Yes. On Thursday, December 17, 2026, Rakuten's Bloomingdale's page showed 2% cash back, down from 10% on December 16. On Monday, December 14, 2026, Rakuten's Bloomingdale's page showed 10% cash back, the same as December 13, after 2% on December 12, up to 10% on December 11 and 2% on December 9 and 10. Yes, Rakuten pays at Bloomingdale's: gift cards, phone orders, orders placed through a style advisor or customer service, and orders with five or more of the same item earn nothing.
 
@@ -31,7 +31,7 @@ A "was" label means the rate has been raised above the store's usual rate. Here 
 
 ## What is excluded
 
-Rakuten's terms for Bloomingdale's, read December 25, 2026, list these as earning nothing:
+Rakuten's terms for Bloomingdale's, read December 26, 2026, list these as earning nothing:
 
 | Earns nothing | Note |
 |---|---|
@@ -100,7 +100,7 @@ This site's tracker reads Bloomingdale's headline rate on Rakuten every morning:
 
 The raised rate ran for a week, from November 25 to December 1, and the page went back to 2% on December 2. On a $300 order, 15% is $45.00 and 2% is $6.00. With no "was" label on December 3, 2% is the plain rate.
 
-The exclusions as they stood on December 25, 2026: gift cards or adjustments, employee orders or an employee discount, phone, style advisor and customer service orders, 5 or more of the same item, orders Bloomingdale's deems to be for reselling, and orders placed outside its US site. The page's offer list on December 3 showed several store sales at 2% cash back, among them a Friends & Family offer that ran to December 16. A store sale does not raise the cash back rate; the two are separate.
+The exclusions as they stood on December 26, 2026: gift cards or adjustments, employee orders or an employee discount, phone, style advisor and customer service orders, 5 or more of the same item, orders Bloomingdale's deems to be for reselling, and orders placed outside its US site. The page's offer list on December 3 showed several store sales at 2% cash back, among them a Friends & Family offer that ran to December 16. A store sale does not raise the cash back rate; the two are separate.
 
 For every store's rate this morning, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/); the stores paying the most are on [Rakuten stores at their highest rate today](/rakuten-stores-at-highest-rate-today/), and what moved overnight on [Rakuten rate changes today](/rakuten-cash-back-rate-changes-today/). What is raised today: [is Rakuten having a sale today](/is-rakuten-having-a-sale-today/). For scale, the middle rate across all stores on December 3 was 2%; see [what a typical Rakuten rate is](/average-rakuten-cash-back-rate-today/). How this store's rules compare with 74 others is counted in [what does not earn Rakuten cash back](/what-does-not-earn-rakuten-cash-back/).
 
@@ -116,9 +116,9 @@ Rakuten and BeFrugal in dollars, for one order: [itsworththefee.com/cash-back-ca
 
 ## Does a first order at Bloomingdale's count toward Rakuten's $50 bonus?
 
-**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed 2% at Bloomingdale's on December 25, 2026: a $100 order earns $2.00 in cash back and more than covers the $50 to spend. At Bloomingdale's, gift cards, phone orders, orders through a style advisor and orders with 5 or more of the same item earn nothing. What earns nothing does not count toward the bonus. Its terms do not say what happens to an order paid with a gift card, so use a card of your own for this one. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
+**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed 2% at Bloomingdale's on December 26, 2026: a $100 order earns $2.00 in cash back and more than covers the $50 to spend. At Bloomingdale's, gift cards, phone orders, orders through a style advisor and orders with 5 or more of the same item earn nothing. What earns nothing does not count toward the bonus. Its terms do not say what happens to an order paid with a gift card, so use a card of your own for this one. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
 
-**The card you pay with adds to the cash back.** On a $100 order started at Rakuten, its 2% (December 25) is $2. A card that pays 3% back online adds $3; if yours already pays 2%, the gain is only $1.
+**The card you pay with adds to the cash back.** On a $100 order started at Rakuten, its 2% (December 26) is $2. A card that pays 3% back online adds $3; if yours already pays 2%, the gain is only $1.
 
 [Amex's Blue Cash Everyday](/amex-blue-cash-referral-link-december-2026/) pays 3% with no annual fee, on up to $6,000 a year of what Amex counts as U.S. online retail (AwardWallet's list, December 23, 2026). Rakuten's own Amex card adds 4% on Rakuten orders. We earn only if you get the first through our link.
 
@@ -127,7 +127,7 @@ Rakuten and BeFrugal in dollars, for one order: [itsworththefee.com/cash-back-ca
 ## Quick answers
 
 **What rate does Rakuten pay at Bloomingdale's?**
-2% on December 25, 2026. It was higher on 14 of 32 mornings read since November 24: at most 15% (November 30), most recently 10% (December 16).
+2% on December 26, 2026. It was higher on 14 of 33 mornings read since November 24: at most 15% (November 30), most recently 10% (December 16).
 
 **Do phone orders earn cash back?**
 No. Phone orders and orders through a style advisor or customer service are excluded.

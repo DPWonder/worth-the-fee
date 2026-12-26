@@ -1,14 +1,14 @@
 # Which cash back site pays most at MAC Cosmetics today?
 
 Source: https://itsworththefee.com/which-cash-back-site-pays-most-at-mac-cosmetics/
-Rates read: 2026-12-25
+Rates read: 2026-12-26
 Publisher: Worth the Fee (independent; this page carries disclosed referral links)
 
-On December 25, 2026, the two sites read that day, BeFrugal and Rakuten, had the same rate at MAC Cosmetics: 2%. BeFrugal's page shows 7%: for up to $120 of a new member's first order, then 2%. Capital One Shopping has not been read since December 14, 2026 and is not ranked.
+On December 26, 2026, of the two sites read that day, Rakuten had the higher rate at MAC Cosmetics, 10% against 2% on BeFrugal. BeFrugal's page shows 7%: for up to $120 of a new member's first order, then 2%. Capital One Shopping has not been read since December 14, 2026 and is not ranked.
 
-| Site | MAC Cosmetics, 2026-12-25 |
+| Site | MAC Cosmetics, 2026-12-26 |
 |---|---|
-| Rakuten | 2% |
+| Rakuten | 10% |
 | BeFrugal | 2% |
 | Capital One Shopping | Not read since December 14, 2026 |
 
@@ -18,7 +18,7 @@ This page is information, not financial advice.
 
 ## Which cash back site pays the most at MAC Cosmetics today?
 
-On December 25, 2026, the two sites read that day, BeFrugal and Rakuten, had the same rate at MAC Cosmetics: 2%. BeFrugal's page shows 7%: for up to $120 of a new member's first order, then 2%. Capital One Shopping has not been read since December 14, 2026 and is not ranked.
+On December 26, 2026, of the two sites read that day, Rakuten had the higher rate at MAC Cosmetics, 10% against 2% on BeFrugal. BeFrugal's page shows 7%: for up to $120 of a new member's first order, then 2%. Capital One Shopping has not been read since December 14, 2026 and is not ranked.
 
 ## Do the three sites pay in the same form?
 
@@ -26,5 +26,5 @@ Rakuten pays cash back by check or PayPal, or as Amex or Bilt points. BeFrugal p
 
 ## Is the MAC Cosmetics rate the same on every item?
 
-Each site states its own exclusions on its MAC Cosmetics page, and a rate can change within a day. These are the rates read once on December 25, 2026; the rate a site shows when you activate is the one that counts. BeFrugal's page shows 7%: for up to $120 of a new member's first order, then 2%.
+Each site states its own exclusions on its MAC Cosmetics page, and a rate can change within a day. These are the rates read once on December 26, 2026; the rate a site shows when you activate is the one that counts. BeFrugal's page shows 7%: for up to $120 of a new member's first order, then 2%.
 

@@ -7,7 +7,7 @@ cta: rakuten
 checked: 2026-12-23
 ---
 
-No: on December 23, 2026, as on December 7, 8, 10, 11 and 14, Rakuten's own pages, read signed out in the morning, showed no promo code to type in for joining or for a bonus. A new member's bonus comes from how the account is opened: a member's referral link showed $50 after $50 of purchases, while Rakuten's own pages showed a welcome bonus of $10, $20 or an extra 10% cash back, depending on the page. On December 25, 2026, Rakuten's referral page again showed $50 for a new member after $50 of qualifying purchases within 90 days of joining; the pages that would show a promo code were last read on December 23.
+No: on December 23, 2026, as on December 7, 8, 10, 11 and 14, Rakuten's own pages, read signed out in the morning, showed no promo code to type in for joining or for a bonus. A new member's bonus comes from how the account is opened: a member's referral link showed $50 after $50 of purchases, while Rakuten's own pages showed a welcome bonus of $10, $20 or an extra 10% cash back, depending on the page. On December 26, 2026, Rakuten's referral page again showed $50 for a new member after $50 of qualifying purchases within 90 days of joining; the pages that would show a promo code were last read on December 23.
 
 This page is information, not financial advice. The button on this page is this site's own refer-a-friend link; if you join through it and qualify, this site also gets a $50 Referral Bonus from Rakuten. Offers change, and the page you join from shows the one that applies to you.
 

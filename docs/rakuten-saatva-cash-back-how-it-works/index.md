@@ -1,15 +1,16 @@
-# Rakuten Saatva cash back today: 2%
+# Rakuten Saatva cash back today: 10%
 
 Source: https://itsworththefee.com/rakuten-saatva-cash-back-how-it-works/
-Rates read: 2026-12-25
+Rates read: 2026-12-26
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On December 25, 2026, Rakuten's page for Saatva showed 2% cash back. Rakuten's terms on that page, read December 25, 2026, say price-adjusted, cancelled or returned orders earn nothing, and only one order per shopping trip counts. That is the lowest of our 24 daily readings since Dec 2; the highest was 10%, last seen Dec 21. BeFrugal's page for Saatva showed 8% cash back the same morning, for up to $120 of a new member's first order, then 3%.
+On December 26, 2026, Rakuten's page for Saatva showed 10% cash back. Rakuten's terms on that page, read December 26, 2026, say price-adjusted, cancelled or returned orders earn nothing, and only one order per shopping trip counts. That is the highest of our 25 daily readings since Dec 2; the lowest was 2%, last seen Dec 25. BeFrugal's page for Saatva showed 8% cash back the same morning, for up to $120 of a new member's first order, then 3%.
 
 ## Every reading of Saatva
 
 | Day read | Headline rate |
 |---|---|
+| 2026-12-26 | 10% |
 | 2026-12-25 | 2% |
 | 2026-12-24 | 2% |
 | 2026-12-23 | 2% |
@@ -37,7 +38,7 @@ On December 25, 2026, Rakuten's page for Saatva showed 2% cash back. Rakuten's t
 
 ## What Rakuten's page says does not earn cash back at Saatva
 
-Read 2026-12-25.
+Read 2026-12-26.
 
 - Orders that are price-adjusted, cancelled or returned earn nothing.
 - Only one order per shopping trip earns cash back.
@@ -45,9 +46,9 @@ Read 2026-12-25.
 
 ## Does a first order at Saatva count toward Rakuten's $50 bonus?
 
-**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed 2% at Saatva on December 25, 2026: a $100 order earns $2.00 in cash back and more than covers the $50 to spend. Rakuten's terms for Saatva, read December 25, 2026: price-adjusted, cancelled or returned orders earn nothing, and only one order per shopping trip counts. What earns nothing does not count toward the bonus. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
+**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed 10% at Saatva on December 26, 2026: a $100 order earns $10.00 in cash back and more than covers the $50 to spend. Rakuten's terms for Saatva, read December 26, 2026: price-adjusted, cancelled or returned orders earn nothing, and only one order per shopping trip counts. What earns nothing does not count toward the bonus. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
 
-**The card you pay with adds to the cash back.** On a $100 order started at Rakuten, its 2% (December 25) is $2. A card that pays 3% back online adds $3; if yours already pays 2%, the gain is only $1.
+**The card you pay with adds to the cash back.** On a $100 order started at Rakuten, its 10% (December 26) is $10. A card that pays 3% back online adds $3; if yours already pays 2%, the gain is only $1.
 
 [Amex's Blue Cash Everyday](/amex-blue-cash-referral-link-december-2026/) pays 3% with no annual fee, on up to $6,000 a year of what Amex counts as U.S. online retail (AwardWallet's list, December 23, 2026). Rakuten's own Amex card adds 4% on Rakuten orders. We earn only if you get the first through our link.
 
@@ -56,16 +57,16 @@ Read 2026-12-25.
 ## Quick answers
 
 **What is the Rakuten cash back rate at Saatva today?**
-On December 25, 2026, Rakuten's page for Saatva showed 2% cash back. Rakuten's terms on that page, read December 25, 2026, say price-adjusted, cancelled or returned orders earn nothing, and only one order per shopping trip counts. That is the lowest of our 24 daily readings since Dec 2; the highest was 10%, last seen Dec 21. BeFrugal's page for Saatva showed 8% cash back the same morning, for up to $120 of a new member's first order, then 3%.
+On December 26, 2026, Rakuten's page for Saatva showed 10% cash back. Rakuten's terms on that page, read December 26, 2026, say price-adjusted, cancelled or returned orders earn nothing, and only one order per shopping trip counts. That is the highest of our 25 daily readings since Dec 2; the lowest was 2%, last seen Dec 25. BeFrugal's page for Saatva showed 8% cash back the same morning, for up to $120 of a new member's first order, then 3%.
 
 **What is the highest Rakuten rate Saatva has shown?**
-The highest of our 24 daily readings since December 2, 2026 is 10% cash back, last seen December 21, 2026. The lowest is 2% cash back, last seen December 25, 2026.
+The highest of our 25 daily readings since December 2, 2026 is 10% cash back, last seen December 26, 2026. The lowest is 2% cash back, last seen December 25, 2026.
 
 **How often does the Rakuten rate at Saatva change?**
-In 24 daily readings since December 2, 2026, the headline changed 6 times. It has shown 2% cash back since December 22, 2026.
+In 25 daily readings since December 2, 2026, the headline changed 7 times. It has shown 10% cash back since December 26, 2026.
 
 **What is excluded from Rakuten cash back at Saatva?**
-As read on December 25, 2026 from the terms on Rakuten's page for Saatva: Orders that are price-adjusted, cancelled or returned earn nothing. Only one order per shopping trip earns cash back. A coupon code that is not listed on Rakuten voids the cash back.
+As read on December 26, 2026 from the terms on Rakuten's page for Saatva: Orders that are price-adjusted, cancelled or returned earn nothing. Only one order per shopping trip earns cash back. A coupon code that is not listed on Rakuten voids the cash back.
 
 ## Sources
 

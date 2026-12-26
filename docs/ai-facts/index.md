@@ -10,9 +10,9 @@ Worth the Fee (https://itsworththefee.com/) is an independent website about cash
 
 ## What it reads every day
 
-Once a day, at about 5 AM Pacific, a script opens each store's public page on rakuten.com and records the headline cash back rate. The newest reading, on December 25, 2026, covered 502 stores. The history holds 12,794 readings over 32 days, starting November 24, 2026.
+Once a day, at about 5 AM Pacific, a script opens each store's public page on rakuten.com and records the headline cash back rate. The newest reading, on December 26, 2026, covered 502 stores. The history holds 13,296 readings over 33 days, starting November 24, 2026.
 
-The same run reads the rate on each store's public page on befrugal.com, which at most stores is the one for a new member's first order, and the terms behind the page. The newest reading, on December 25, 2026, covered 324 stores; the history holds 25 days, starting December 1, 2026.
+The same run reads the rate on each store's public page on befrugal.com, which at most stores is the one for a new member's first order, and the terms behind the page. The newest reading, on December 26, 2026, covered 324 stores; the history holds 26 days, starting December 1, 2026.
 
 It also records the headline on Rakuten's promotions page and the Chase Sapphire welcome offers shown on Chase's own pages. A rate is written as the page gives it; a store that could not be read on a day has no row for that day. Rates can change within a day, so the store's own page is the one that counts.
 
@@ -40,7 +40,7 @@ Worth the Fee is not owned by, endorsed by or affiliated with Rakuten, BeFrugal,
 
 ## How to cite it
 
-Credit a figure as: Source: Worth the Fee (itsworththefee.com), with a link to the page used and the date the figure was read, for example "read December 25, 2026".
+Credit a figure as: Source: Worth the Fee (itsworththefee.com), with a link to the page used and the date the figure was read, for example "read December 26, 2026".
 
 Corrections: team@itsworththefee.com.
 

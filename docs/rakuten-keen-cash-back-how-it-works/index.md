@@ -1,15 +1,16 @@
 # Rakuten Keen cash back today: 4%
 
 Source: https://itsworththefee.com/rakuten-keen-cash-back-how-it-works/
-Rates read: 2026-12-25
+Rates read: 2026-12-26
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On December 25, 2026, Rakuten's page for Keen showed 4% cash back. Rakuten's terms on that page, read December 25, 2026, say gift cards (bought or used to pay), shipping costs and employee orders earn nothing, and a code not listed on Rakuten may void the cash back. It showed the same headline rate on all 24 days we read it since Dec 2.
+On December 26, 2026, Rakuten's page for Keen showed 4% cash back. Rakuten's terms on that page, read December 26, 2026, say gift cards (bought or used to pay), shipping costs and employee orders earn nothing, and a code not listed on Rakuten may void the cash back. It showed the same headline rate on all 25 days we read it since Dec 2.
 
 ## Every reading of Keen
 
 | Day read | Headline rate |
 |---|---|
+| 2026-12-26 | 4% |
 | 2026-12-25 | 4% |
 | 2026-12-24 | 4% |
 | 2026-12-23 | 4% |
@@ -37,16 +38,16 @@ On December 25, 2026, Rakuten's page for Keen showed 4% cash back. Rakuten's ter
 
 ## What Rakuten's page says does not earn cash back at Keen
 
-Read 2026-12-25.
+Read 2026-12-26.
 
 - Gift cards (bought or redeemed), shipping costs and employee orders earn nothing.
 - A coupon or promo code not listed on Rakuten may void the cash back.
 
 ## Does a first order at Keen count toward Rakuten's $50 bonus?
 
-**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed 4% at Keen on December 25, 2026: a $100 order earns $4.00 in cash back and more than covers the $50 to spend. Rakuten's terms for Keen, read December 25, 2026: gift cards (bought or used to pay), shipping costs and employee orders earn nothing, and a code not listed on Rakuten may void the cash back. What earns nothing does not count toward the bonus. The same goes for what you pay with a gift card, so use a card of your own for this order. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
+**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed 4% at Keen on December 26, 2026: a $100 order earns $4.00 in cash back and more than covers the $50 to spend. Rakuten's terms for Keen, read December 26, 2026: gift cards (bought or used to pay), shipping costs and employee orders earn nothing, and a code not listed on Rakuten may void the cash back. What earns nothing does not count toward the bonus. The same goes for what you pay with a gift card, so use a card of your own for this order. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
 
-**The card you pay with adds to the cash back.** On a $100 order started at Rakuten, its 4% (December 25) is $4. A card that pays 3% back online adds $3; if yours already pays 2%, the gain is only $1.
+**The card you pay with adds to the cash back.** On a $100 order started at Rakuten, its 4% (December 26) is $4. A card that pays 3% back online adds $3; if yours already pays 2%, the gain is only $1.
 
 [Amex's Blue Cash Everyday](/amex-blue-cash-referral-link-december-2026/) pays 3% with no annual fee, on up to $6,000 a year of what Amex counts as U.S. online retail (AwardWallet's list, December 23, 2026). Rakuten's own Amex card adds 4% on Rakuten orders. We earn only if you get the first through our link.
 
@@ -55,16 +56,16 @@ Read 2026-12-25.
 ## Quick answers
 
 **What is the Rakuten cash back rate at Keen today?**
-On December 25, 2026, Rakuten's page for Keen showed 4% cash back. Rakuten's terms on that page, read December 25, 2026, say gift cards (bought or used to pay), shipping costs and employee orders earn nothing, and a code not listed on Rakuten may void the cash back. It showed the same headline rate on all 24 days we read it since Dec 2.
+On December 26, 2026, Rakuten's page for Keen showed 4% cash back. Rakuten's terms on that page, read December 26, 2026, say gift cards (bought or used to pay), shipping costs and employee orders earn nothing, and a code not listed on Rakuten may void the cash back. It showed the same headline rate on all 25 days we read it since Dec 2.
 
 **What is the highest Rakuten rate Keen has shown?**
-Every one of our 24 daily readings since December 2, 2026 showed 4% cash back, so there is no higher or lower reading to compare.
+Every one of our 25 daily readings since December 2, 2026 showed 4% cash back, so there is no higher or lower reading to compare.
 
 **How often does the Rakuten rate at Keen change?**
-In 24 daily readings since December 2, 2026, the headline changed 0 times. It has shown 4% cash back on every reading.
+In 25 daily readings since December 2, 2026, the headline changed 0 times. It has shown 4% cash back on every reading.
 
 **What is excluded from Rakuten cash back at Keen?**
-As read on December 25, 2026 from the terms on Rakuten's page for Keen: Gift cards (bought or redeemed), shipping costs and employee orders earn nothing. A coupon or promo code not listed on Rakuten may void the cash back.
+As read on December 26, 2026 from the terms on Rakuten's page for Keen: Gift cards (bought or redeemed), shipping costs and employee orders earn nothing. A coupon or promo code not listed on Rakuten may void the cash back.
 
 ## Sources
 

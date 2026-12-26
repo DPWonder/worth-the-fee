@@ -4,9 +4,9 @@ Source: https://itsworththefee.com/rakuten-kitchenaid-mixer-cash-back-kitchen-gi
 Facts checked: 2026-12-07
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-Yes. On December 25, 2026, KitchenAid's page on Rakuten showed 3% cash back, and its terms say cash back is "only available on small and countertop appliances", which is where a stand mixer sits. Major appliances (a KitchenAid fridge or range), gift cards, gift wrap and extended warranties earn nothing. SharkNinja showed 2%, Le Creuset 2% and Sur La Table 2%, and Williams Sonoma showed no cash back. KitchenAid stood at 3% on 15 of the 22 mornings read from December 2 to 23, 2026, at 9% on six and at 10% on December 14.
+Yes. On December 26, 2026, KitchenAid's page on Rakuten showed 10% cash back, and its terms say cash back is "only available on small and countertop appliances", which is where a stand mixer sits. Major appliances (a KitchenAid fridge or range), gift cards, gift wrap and extended warranties earn nothing. SharkNinja showed 2%, Le Creuset 2% and Sur La Table 2%, and Williams Sonoma showed no cash back. KitchenAid stood at 3% on 15 of the 22 mornings read from December 2 to 23, 2026, at 9% on six and at 10% on December 14.
 
-Headline rates in the reading of December 25, 2026: KitchenAid 3%. The rest of this page is as checked on December 7, 2026.
+Headline rates in the reading of December 26, 2026: KitchenAid 10% (3% on December 7). The rest of this page is as checked on December 7, 2026.
 
 This page is information, not financial advice. Rates and terms change, so the store's Rakuten page on the day you buy is the one that counts. Today's readings for every tracked store are on [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
@@ -14,9 +14,9 @@ This page is information, not financial advice. Rates and terms change, so the s
 
 This site reads the headline rate in each store's Rakuten page title once a morning, signed out. The exclusions are quoted from each store's Rakuten terms, read December 7, 2026 at about 1:35 PM Pacific.
 
-| Store | Rakuten rate, December 25, 2026 | What earns nothing |
+| Store | Rakuten rate, December 26, 2026 | What earns nothing |
 |---|---|---|
-| KitchenAid | 3% | major appliances, gift cards, gift wrap, extended warranties; only small and countertop appliances earn |
+| KitchenAid | 10% | major appliances, gift cards, gift wrap, extended warranties; only small and countertop appliances earn |
 | SharkNinja (Ninja and Shark) | 2% | parts and accessories, and orders SharkNinja treats as for resale |
 | Le Creuset | 2% | the Star Wars Collection |
 | Sur La Table | 2% | gift cards, registry items, gift wrapping, and "select products" from brands including Jura, Le Creuset, Breville, All-Clad, Scanpan, Staub, Philips, Ooni and Wüsthof Classic, depending on model and color |
@@ -24,7 +24,7 @@ This site reads the headline rate in each store's Rakuten page title once a morn
 
 The Sur La Table row matters if you are choosing where to buy a Le Creuset pot: Le Creuset's own site showed 2% with only the Star Wars Collection left out, while Sur La Table's terms say select Le Creuset products may earn nothing there.
 
-BeFrugal, another cash back site, on December 25, 2026: KitchenAid 7% for up to $120 of a new member's first order, then 2%; Sur La Table, where Le Creuset, Breville, All-Clad, Staub and other brands earn nothing, 9% for up to $120 of a new member's first order, then 4%. Rakuten on December 25, 2026, for every order: 3% and 2%.
+BeFrugal, another cash back site, on December 26, 2026: KitchenAid 7% for up to $120 of a new member's first order, then 2%; Sur La Table, where Le Creuset, Breville, All-Clad, Staub and other brands earn nothing, 9% for up to $120 of a new member's first order, then 4%. Rakuten on December 26, 2026, for every order: 10% and 2%.
 
 ## What that is in dollars
 
@@ -51,13 +51,13 @@ New to Rakuten? Its bonus for new members is on [the Rakuten referral link page]
 ## Quick answers
 
 **Does KitchenAid give Rakuten cash back on a stand mixer?**
-Yes: 3% on December 25, 2026. KitchenAid's Rakuten terms pay only on small and countertop appliances, and exclude major appliances, gift cards, gift wrap and extended warranties.
+Yes: 10% on December 26, 2026. KitchenAid's Rakuten terms pay only on small and countertop appliances, and exclude major appliances, gift cards, gift wrap and extended warranties.
 
 **Does Williams Sonoma give Rakuten cash back?**
-Not on any morning read from November 24 to December 23, 2026. On December 25, 2026, Williams Sonoma showed no cash back.
+Not on any morning read from November 24 to December 23, 2026. On December 26, 2026, Williams Sonoma showed no cash back.
 
 **Does a Ninja or Shark appliance earn Rakuten cash back?**
-Yes: SharkNinja showed 2% on December 25, 2026; parts and accessories earn nothing.
+Yes: SharkNinja showed 2% on December 26, 2026; parts and accessories earn nothing.
 
 ## Sources
 

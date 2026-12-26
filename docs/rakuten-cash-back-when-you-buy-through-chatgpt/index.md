@@ -36,7 +36,7 @@ The third step is the one that is easy to miss. The link in the chat leads back 
 
 ## What the switch is worth today
 
-In its March 24 announcement OpenAI named seven stores that feed their products into ChatGPT, and Walmart, which has an app of its own there. These are the rates at those eight on the morning of December 25, 2026, for an order that starts at the cash back site. On $100, each percent is a dollar.
+In its March 24 announcement OpenAI named seven stores that feed their products into ChatGPT, and Walmart, which has an app of its own there. These are the rates at those eight on the morning of December 26, 2026, for an order that starts at the cash back site. On $100, each percent is a dollar.
 
 | Store | Rakuten | BeFrugal, every order |
 |---|---|---|

@@ -1,10 +1,10 @@
 # Rakuten sign-up bonus: how the welcome and referral bonuses work, what to spend, and what makes one fail
 
 Source: https://itsworththefee.com/rakuten-50-bonus-how-it-works/
-Facts checked: 2026-12-25
+Facts checked: 2026-12-26
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-A new Rakuten member gets one sign-up bonus, not two: the referral bonus for joining through a member's link, or the welcome bonus for joining from Rakuten's own pages. As read on December 25, 2026, the same as on every day read since December 1, the referral offer was $50 after purchases that earn cash back totaling at least $50 within 90 days of signing up, and the welcome bonus asks for $25. Neither is paid for joining alone, and offers change.
+A new Rakuten member gets one sign-up bonus, not two: the referral bonus for joining through a member's link, or the welcome bonus for joining from Rakuten's own pages. As read on December 26, 2026, the same as on every day read since December 1, the referral offer was $50 after purchases that earn cash back totaling at least $50 within 90 days of signing up, and the welcome bonus asks for $25. Neither is paid for joining alone, and offers change.
 
 All the routes to a Rakuten sign-up bonus this month ($50 by referral, $50 at rakuten.com/50, $100 where Rakuten shows it) are compared on [the Rakuten sign-up bonus, December 2026](/rakuten-sign-up-bonus-december-2026/). Whether the $50 is real and still open is answered on [is the Rakuten $50 bonus real](/is-the-rakuten-50-bonus-real/).
 
@@ -34,7 +34,7 @@ This page is information, not financial advice. The referral offer shown runs fr
 | How you join | A member's link, or the member's email entered on the join form | Rakuten's own site, app or extension, where the bonus is offered |
 | Purchases needed | At least $50 that earn cash back | At least $25 that earn cash back or points |
 | Time limit | 90 days from signing up | 90 days from signing up |
-| Amount shown | $50 on the referral page, read December 25, 2026 | $10 on the Best Buy store page, read December 25, 2026; an extra 10% cash back, up to $50, on the home page, read December 23, 2026 |
+| Amount shown | $50 on the referral page, read December 26, 2026 | $10 on the Best Buy store page, read December 26, 2026; an extra 10% cash back, up to $50, on the home page, read December 23, 2026 |
 | Other amounts seen | $30 after $30, in the referral page's share text (December 4, 2026) | $20 after $25, in the home page's text (December 10, 2026); 5,000 points after $25, on the American Express page (December 12, 2026) |
 | Amazon.com orders | Do not count | Do not count |
 | Combined with the other bonus | No | No |
@@ -69,16 +69,16 @@ An order made on December 26, 2026 is paid by May 15, 2027 if the store confirms
 
 The $50 of purchases has to earn cash back, so the store matters. The sums use the headline rates read this morning on Rakuten's store pages, on a $50 order before tax and shipping. An order at a store that shows none does not count toward the bonus.
 
-| Where | Rate read December 25 | Cash back on $50 | With the $50 for a new member |
+| Where | Rate read December 26 | Cash back on $50 | With the $50 for a new member |
 |---|---|---|---|
+| Macy's | 10% | $5 | $55 |
+| Under Armour | 10% | $5 | $55 |
 | Kate Spade | 2% | $1 | $51 |
 | Kohl's | 2% | $1 | $51 |
-| Macy's | 2% | $1 | $51 |
 | Nike | 2% | $1 | $51 |
 | Old Navy | 2% | $1 | $51 |
 | Sephora | 2% | $1 | $51 |
 | Ulta | 2% | $1 | $51 |
-| Under Armour | 2% | $1 | $51 |
 | Target | 1% | $0.50 | $50.50 |
 | eBay | 1% | $0.50 | $50.50 |
 | Costco | none | $0 | no bonus: nothing earned |
@@ -116,12 +116,12 @@ A purchase counts toward the bonus only if it earns cash back. Of 75 store pages
 - You would be buying $50 of something you do not need.
 - Your next $50 of shopping will be at Amazon.com or on gift cards.
 
-Is the Rakuten $50 bonus real? Yes, with conditions; the offer was still on Rakuten's referral page when re-read on December 25, 2026. Each common claim is checked against Rakuten's terms on [is the Rakuten $50 bonus real](/is-the-rakuten-50-bonus-real/).
+Is the Rakuten $50 bonus real? Yes, with conditions; the offer was still on Rakuten's referral page when re-read on December 26, 2026. Each common claim is checked against Rakuten's terms on [is the Rakuten $50 bonus real](/is-the-rakuten-50-bonus-real/).
 
 ## Quick answers
 
 **How much do I need to spend for the Rakuten referral bonus?**
-At least $50 in purchases that earn cash back, within 90 days of joining, under the offer read on December 25, 2026, for people who join by December 31, 2026.
+At least $50 in purchases that earn cash back, within 90 days of joining, under the offer read on December 26, 2026, for people who join by December 31, 2026.
 
 **Can I get the welcome bonus and the referral bonus?**
 No. The welcome bonus terms say it cannot be combined with the Referral Sign Up Bonus.

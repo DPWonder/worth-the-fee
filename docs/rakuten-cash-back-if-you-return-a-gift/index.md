@@ -44,12 +44,12 @@ For an order made on December 22, 2026, 3 to 14 weeks means about January 12 to 
 
 If the whole order is returned, the cash back in the third column is gone. The last column is for somebody whose first order it is.
 
-| Where | Rate read December 25 | Cash back on $100 | With the $50 for a new member |
+| Where | Rate read December 26 | Cash back on $100 | With the $50 for a new member |
 |---|---|---|---|
+| Macy's | 10% | $10 | $60 |
 | LEGO | up to 2.5% | up to $2.50 | up to $52.50 |
 | Apple | 2% | $2 | $52 |
 | Kate Spade | 2% | $2 | $52 |
-| Macy's | 2% | $2 | $52 |
 | Nike | 2% | $2 | $52 |
 | Sephora | 2% | $2 | $52 |
 | Target | 1% | $1 | $51 |
@@ -64,10 +64,10 @@ The first order's cash back goes with the return. A new order that starts at Rak
 |---|---|
 | The lower price saves | $30.00 |
 | Cash back lost with the return, at 10% that morning | $10.00 |
-| Cash back on the new order, at 2% on December 25, 2026 | $1.40 |
-| Better off by | $21.40 |
+| Cash back on the new order, at 10% on December 26, 2026 | $7.00 |
+| Better off by | $27.00 |
 
-At those two rates it pays once the new price is under $91.84. Return shipping, if the store charges it, comes off that. Look first at the store's last day for returns. Then order the new one, and send the old one back after that.
+At those two rates every lower price pays. Return shipping, if the store charges it, comes off that. Look first at the store's last day for returns. Then order the new one, and send the old one back after that.
 
 - **The order held other things?** Their cash back can go too. At Nike and HP one item sent back voids the cash back on the whole order.
 - **At Macy's** the terms leave out "reorders" without saying what that means, so do not count on cash back for the second order.

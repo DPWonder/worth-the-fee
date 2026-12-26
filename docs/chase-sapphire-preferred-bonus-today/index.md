@@ -1,15 +1,16 @@
 # Chase Sapphire Preferred bonus today: public vs referral offer
 
 Source: https://itsworththefee.com/chase-sapphire-preferred-bonus-today/
-Offer read: 2026-12-25
+Offer read: 2026-12-26
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-As read on December 25, 2026, Chase's public page offered 75,000 points for the Chase Sapphire Preferred after $5,000 of purchases in the first 3 months. The refer-a-friend page this site links to was not read that day.
+As read on December 26, 2026, Chase's public page offered 75,000 points for the Chase Sapphire Preferred after $5,000 of purchases in the first 3 months. The refer-a-friend page this site links to was not read that day.
 
-This site has read Chase's public page for this card on 25 days since December 1, 2026; every reading was 75,000 points.
+This site has read Chase's public page for this card on 26 days since December 1, 2026; every reading was 75,000 points.
 
 | Read on | Page read | Bonus points | Spending required | Months to spend it |
 |---|---|---|---|---|
+| 2026-12-26 | Chase's public page | 75,000 | $5,000 | 3 |
 | 2026-12-25 | Chase's public page | 75,000 | $5,000 | 3 |
 | 2026-12-24 | Chase's public page | 75,000 | $5,000 | 3 |
 | 2026-12-23 | Chase's public page | 75,000 | $5,000 | 3 |
@@ -54,14 +55,14 @@ This site has read Chase's public page for this card on 25 days since December 1
 
 ## Is the Chase Sapphire Preferred 75,000 offer the best right now?
 
-The highest offer this site has recorded on Chase's public page for the Chase Sapphire Preferred is 75,000 points, last read on December 25, 2026. Readings exist for 25 days, starting December 1, 2026; this site has no reading from before that day, so it cannot say whether an earlier offer was higher.
+The highest offer this site has recorded on Chase's public page for the Chase Sapphire Preferred is 75,000 points, last read on December 26, 2026. Readings exist for 26 days, starting December 1, 2026; this site has no reading from before that day, so it cannot say whether an earlier offer was higher.
 
 ## How much do you have to spend to get the Chase Sapphire Preferred bonus?
 
-On December 25, 2026, Chase's public page stated $5,000 of purchases in the first 3 months to earn 75,000 points.
+On December 26, 2026, Chase's public page stated $5,000 of purchases in the first 3 months to earn 75,000 points.
 
 ## Is the Chase Sapphire Preferred referral bonus higher than the public offer?
 
-Only one of the two pages has a reading for December 25, 2026, so the two cannot be compared for that day. As read on December 25, 2026, Chase's public page offered 75,000 points for the Chase Sapphire Preferred after $5,000 of purchases in the first 3 months.
+Only one of the two pages has a reading for December 26, 2026, so the two cannot be compared for that day. As read on December 26, 2026, Chase's public page offered 75,000 points for the Chase Sapphire Preferred after $5,000 of purchases in the first 3 months.
 
 Both cards side by side: https://itsworththefee.com/chase-sapphire-bonus-today/

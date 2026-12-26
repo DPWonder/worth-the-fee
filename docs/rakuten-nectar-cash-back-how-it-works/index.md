@@ -1,15 +1,16 @@
 # Rakuten Nectar cash back today: 5%
 
 Source: https://itsworththefee.com/rakuten-nectar-cash-back-how-it-works/
-Rates read: 2026-12-25
+Rates read: 2026-12-26
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On December 25, 2026, Rakuten's page for Nectar showed 5% cash back. Rakuten's terms on that page, read December 25, 2026, say only coupon codes listed on Rakuten are safe to use, and cash back is added the next day. That is the lowest of our 24 daily readings since Dec 2; the highest was 10%, last seen Dec 7. BeFrugal's page for Nectar showed up to 17% cash back the same morning, for a new member's first order (at most $6 extra), then up to 12%.
+On December 26, 2026, Rakuten's page for Nectar showed 5% cash back. Rakuten's terms on that page, read December 26, 2026, say only coupon codes listed on Rakuten are safe to use, and cash back is added the next day. That is the lowest of our 25 daily readings since Dec 2; the highest was 10%, last seen Dec 7. BeFrugal's page for Nectar showed up to 17% cash back the same morning, for a new member's first order (at most $6 extra), then up to 12%.
 
 ## Every reading of Nectar
 
 | Day read | Headline rate |
 |---|---|
+| 2026-12-26 | 5% |
 | 2026-12-25 | 5% |
 | 2026-12-24 | 5% |
 | 2026-12-23 | 5% |
@@ -37,16 +38,16 @@ On December 25, 2026, Rakuten's page for Nectar showed 5% cash back. Rakuten's t
 
 ## What Rakuten's page says does not earn cash back at Nectar
 
-Read 2026-12-25.
+Read 2026-12-26.
 
 - A coupon code that is not listed on Rakuten may void the cash back.
 - Rakuten says the cash back is added to the account the day after the order.
 
 ## Does a first order at Nectar count toward Rakuten's $50 bonus?
 
-**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed 5% at Nectar on December 25, 2026: a $100 order earns $5.00 in cash back and more than covers the $50 to spend. Rakuten's terms for Nectar, read December 25, 2026: only coupon codes listed on Rakuten are safe to use, and cash back is added the next day. What earns nothing does not count toward the bonus. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
+**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed 5% at Nectar on December 26, 2026: a $100 order earns $5.00 in cash back and more than covers the $50 to spend. Rakuten's terms for Nectar, read December 26, 2026: only coupon codes listed on Rakuten are safe to use, and cash back is added the next day. What earns nothing does not count toward the bonus. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
 
-**The card you pay with adds to the cash back.** On a $100 order started at Rakuten, its 5% (December 25) is $5. A card that pays 3% back online adds $3; if yours already pays 2%, the gain is only $1.
+**The card you pay with adds to the cash back.** On a $100 order started at Rakuten, its 5% (December 26) is $5. A card that pays 3% back online adds $3; if yours already pays 2%, the gain is only $1.
 
 [Amex's Blue Cash Everyday](/amex-blue-cash-referral-link-december-2026/) pays 3% with no annual fee, on up to $6,000 a year of what Amex counts as U.S. online retail (AwardWallet's list, December 23, 2026). Rakuten's own Amex card adds 4% on Rakuten orders. We earn only if you get the first through our link.
 
@@ -55,16 +56,16 @@ Read 2026-12-25.
 ## Quick answers
 
 **What is the Rakuten cash back rate at Nectar today?**
-On December 25, 2026, Rakuten's page for Nectar showed 5% cash back. Rakuten's terms on that page, read December 25, 2026, say only coupon codes listed on Rakuten are safe to use, and cash back is added the next day. That is the lowest of our 24 daily readings since Dec 2; the highest was 10%, last seen Dec 7. BeFrugal's page for Nectar showed up to 17% cash back the same morning, for a new member's first order (at most $6 extra), then up to 12%.
+On December 26, 2026, Rakuten's page for Nectar showed 5% cash back. Rakuten's terms on that page, read December 26, 2026, say only coupon codes listed on Rakuten are safe to use, and cash back is added the next day. That is the lowest of our 25 daily readings since Dec 2; the highest was 10%, last seen Dec 7. BeFrugal's page for Nectar showed up to 17% cash back the same morning, for a new member's first order (at most $6 extra), then up to 12%.
 
 **What is the highest Rakuten rate Nectar has shown?**
-The highest of our 24 daily readings since December 2, 2026 is 10% cash back, last seen December 7, 2026. The lowest is 5% cash back, last seen December 25, 2026.
+The highest of our 25 daily readings since December 2, 2026 is 10% cash back, last seen December 7, 2026. The lowest is 5% cash back, last seen December 26, 2026.
 
 **How often does the Rakuten rate at Nectar change?**
-In 24 daily readings since December 2, 2026, the headline changed 2 times. It has shown 5% cash back since December 8, 2026.
+In 25 daily readings since December 2, 2026, the headline changed 2 times. It has shown 5% cash back since December 8, 2026.
 
 **What is excluded from Rakuten cash back at Nectar?**
-As read on December 25, 2026 from the terms on Rakuten's page for Nectar: A coupon code that is not listed on Rakuten may void the cash back. Rakuten says the cash back is added to the account the day after the order.
+As read on December 26, 2026 from the terms on Rakuten's page for Nectar: A coupon code that is not listed on Rakuten may void the cash back. Rakuten says the cash back is added to the account the day after the order.
 
 ## Sources
 

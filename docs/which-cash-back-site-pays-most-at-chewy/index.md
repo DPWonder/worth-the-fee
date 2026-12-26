@@ -1,12 +1,12 @@
 # Which cash back site pays most at Chewy today?
 
 Source: https://itsworththefee.com/which-cash-back-site-pays-most-at-chewy/
-Rates read: 2026-12-25
+Rates read: 2026-12-26
 Publisher: Worth the Fee (independent; this page carries disclosed referral links)
 
-On December 25, 2026, of the two sites read that day, Rakuten had the higher rate at Chewy, 2% against 1% on BeFrugal. BeFrugal's page shows 6%: for up to $120 of a new member's first order, then 1%. Capital One Shopping has not been read since December 14, 2026 and is not ranked.
+On December 26, 2026, of the two sites read that day, Rakuten had the higher rate at Chewy, 2% against 1% on BeFrugal. BeFrugal's page shows 6%: for up to $120 of a new member's first order, then 1%. Capital One Shopping has not been read since December 14, 2026 and is not ranked.
 
-| Site | Chewy, 2026-12-25 |
+| Site | Chewy, 2026-12-26 |
 |---|---|
 | Rakuten | 2% |
 | BeFrugal | 1% |
@@ -18,7 +18,7 @@ This page is information, not financial advice.
 
 ## Which cash back site pays the most at Chewy today?
 
-On December 25, 2026, of the two sites read that day, Rakuten had the higher rate at Chewy, 2% against 1% on BeFrugal. BeFrugal's page shows 6%: for up to $120 of a new member's first order, then 1%. Capital One Shopping has not been read since December 14, 2026 and is not ranked.
+On December 26, 2026, of the two sites read that day, Rakuten had the higher rate at Chewy, 2% against 1% on BeFrugal. BeFrugal's page shows 6%: for up to $120 of a new member's first order, then 1%. Capital One Shopping has not been read since December 14, 2026 and is not ranked.
 
 ## Do the three sites pay in the same form?
 
@@ -26,5 +26,5 @@ Rakuten pays cash back by check or PayPal, or as Amex or Bilt points. BeFrugal p
 
 ## Is the Chewy rate the same on every item?
 
-Each site states its own exclusions on its Chewy page, and a rate can change within a day. These are the rates read once on December 25, 2026; the rate a site shows when you activate is the one that counts. BeFrugal's page shows 6%: for up to $120 of a new member's first order, then 1%. By BeFrugal's terms, read December 23, 2026, gift cards, prescription items and Autoship orders after the first shipment earn nothing, and a missing order has to be reported within 30 days.
+Each site states its own exclusions on its Chewy page, and a rate can change within a day. These are the rates read once on December 26, 2026; the rate a site shows when you activate is the one that counts. BeFrugal's page shows 6%: for up to $120 of a new member's first order, then 1%. By BeFrugal's terms, read December 23, 2026, gift cards, prescription items and Autoship orders after the first shipment earn nothing, and a missing order has to be reported within 30 days.
 

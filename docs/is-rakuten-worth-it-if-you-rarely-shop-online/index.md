@@ -1,12 +1,12 @@
 # Is Rakuten worth it? What 500 stores paid, read every morning
 
 Source: https://itsworththefee.com/is-rakuten-worth-it-if-you-rarely-shop-online/
-Facts checked: 2026-12-25
+Facts checked: 2026-12-26
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
 Yes, Rakuten is worth it if you buy online anyway and start the order there: joining is free, and you are paid for orders you would place in any case. How much depends on the day and the store. Among the stores that pay a percentage, the middle rate was 2% on 19 of the 20 mornings this site read from December 2 to 21, 2026, so $1,000 of orders earns about $20. On Cyber Monday, November 30, it was 15% across the 170 stores read then.
 
-For a new member the bonus weighs more than the rates: as read on December 25, 2026, joining through a member's link pays $50 after $50 of qualifying purchases within 90 days. At 2%, it takes $2,500 of orders to earn $50. This page is information, not financial advice. Whether Rakuten can be trusted, with its complaints and ratings, is on [is Rakuten legit](/is-rakuten-legit-how-it-makes-money/).
+For a new member the bonus weighs more than the rates: as read on December 26, 2026, joining through a member's link pays $50 after $50 of qualifying purchases within 90 days. At 2%, it takes $2,500 of orders to earn $50. This page is information, not financial advice. Whether Rakuten can be trusted, with its complaints and ratings, is on [is Rakuten legit](/is-rakuten-legit-how-it-makes-money/).
 
 ## What Rakuten paid on an ordinary day and on a sale day
 
@@ -51,7 +51,7 @@ The idle rule is the one a light shopper should know. An account stays active if
 
 The bonus has its own spending rule, which matters more to someone who shops rarely.
 
-- Through a member's link: $50 after $50 of qualifying purchases within 90 days, read on December 25, 2026.
+- Through a member's link: $50 after $50 of qualifying purchases within 90 days, read on December 26, 2026.
 - Without a link, read December 21, 2026: $10 on Rakuten's store pages after $25 of purchases within 90 days, or $50 on its own page at rakuten.com/50 after installing its browser extension and making 3 purchases of $25 or more in the first 30 days.
 
 Each is paid only after its spending is met in time, and only one applies per new member. Someone who will not spend at least $25 online in the next three months will earn none of them. All routes side by side: [Rakuten sign-up bonus, December 2026](/rakuten-sign-up-bonus-december-2026/); the conditions: [how the bonus works](/rakuten-50-bonus-how-it-works/).

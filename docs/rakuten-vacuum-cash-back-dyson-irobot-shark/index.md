@@ -4,9 +4,9 @@ Source: https://itsworththefee.com/rakuten-vacuum-cash-back-dyson-irobot-shark/
 Facts checked: 2026-12-07
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On December 25, 2026, Rakuten showed 1% cash back at Dyson, 2% at iRobot, the maker of the Roomba, and 2% at SharkNinja. Raised rates come and go: in this site's readings to December 23, 2026, Dyson stood at 10% to 20% on every morning from December 7 to 21, iRobot at 10% on December 7 and 14, and SharkNinja at 10% on December 14. On a vacuum that costs $500 after discounts, 10% is $50 back, and 2% is $10.
+On December 26, 2026, Rakuten showed 1% cash back at Dyson, 2% at iRobot, the maker of the Roomba, and 2% at SharkNinja. Raised rates come and go: in this site's readings to December 23, 2026, Dyson stood at 10% to 20% on every morning from December 7 to 21, iRobot at 10% on December 7 and 14, and SharkNinja at 10% on December 14. On a vacuum that costs $500 after discounts, 10% is $50 back, and 2% is $10.
 
-Headline rates in the reading of December 25, 2026: Dyson 1% (10% on December 7), iRobot 2% (10% on December 7). The rest of this page is as checked on December 7, 2026.
+Headline rates in the reading of December 26, 2026: Dyson 1% (10% on December 7), iRobot 2% (10% on December 7). The rest of this page is as checked on December 7, 2026.
 
 This page is information, not financial advice. The button on this page is this site's own refer-a-friend link for Rakuten. If you join through it and qualify, the person who runs this site also gets a bonus from Rakuten. Rates change, often overnight, so the store's Rakuten page on the day you buy is the one that counts.
 
@@ -18,7 +18,7 @@ This site reads the headline rate on each store's Rakuten page once a morning, s
 |---|---|---|
 | Dyson | 10% (was 1%) | Refurbished items, spare and replacement parts, accessories, gift cards, orders of more than 10 of the same product, and products Rakuten lists as the Camerajet toothbrush, "The Robot" and Chitosan. Only orders on Dyson's US site earn. |
 | iRobot | 10% (was 2%) | Gift cards, orders iRobot treats as freight forwarding or reselling, and Protect+ extended warranty programs |
-| SharkNinja | 2% | Parts, accessories and orders SharkNinja treats as for resale (terms read December 25, 2026) |
+| SharkNinja | 2% | Parts, accessories and orders SharkNinja treats as for resale (terms read December 26, 2026) |
 
 ## How long the rates have held
 
@@ -32,7 +32,7 @@ Dyson's rate moved 12 times from November 26 to December 23, 2026. A 10% reading
 
 ## What that is in dollars
 
-In the newest reading, December 25, 2026, Rakuten showed 1% at Dyson, 2% at iRobot and 2% at SharkNinja. Cash back is paid on the price after discounts, before tax and shipping. The prices below are examples, not quotes.
+In the newest reading, December 26, 2026, Rakuten showed 1% at Dyson, 2% at iRobot and 2% at SharkNinja. Cash back is paid on the price after discounts, before tax and shipping. The prices below are examples, not quotes.
 
 | Price paid | At 10% (Dyson and iRobot on December 7) | At 2% (SharkNinja on December 7) |
 |---|---|---|
@@ -44,7 +44,7 @@ An accessory or spare part from Dyson earns $0, whatever the rate, and so does a
 
 ## The same stores on BeFrugal
 
-At BeFrugal, by its terms of December 23, 2026, Dyson robots, refurbished machines, accessories and some V8 and UP19 models earn nothing, and neither do SharkNinja items of $75 or less. Rakuten as read on December 25, 2026, BeFrugal on December 25, 2026:
+At BeFrugal, by its terms of December 23, 2026, Dyson robots, refurbished machines, accessories and some V8 and UP19 models earn nothing, and neither do SharkNinja items of $75 or less. Rakuten as read on December 26, 2026, BeFrugal on December 26, 2026:
 
 - **Dyson:** Rakuten 1%; BeFrugal 7% for up to $120 of a new member's first order, then 2%. Higher for every order: BeFrugal.
 - **iRobot:** Rakuten 2%; BeFrugal up to 13% for a new member's first order (at most $6 extra), then up to 8%. Higher for every order: BeFrugal.
@@ -69,13 +69,13 @@ More gifts: [a Stanley cup, or YETI](/rakuten-stanley-cup-cash-back-vs-yeti/), [
 ## Quick answers
 
 **Does a Dyson vacuum earn Rakuten cash back?**
-Yes, on Dyson's US site, but accessories, parts and refurbished machines earn nothing. Rakuten showed 1% on December 25, 2026. The highest rate this site had read by December 23, 2026 was 20%, on November 30 and December 13.
+Yes, on Dyson's US site, but accessories, parts and refurbished machines earn nothing. Rakuten showed 1% on December 26, 2026. The highest rate this site had read by December 23, 2026 was 20%, on November 30 and December 13.
 
 **Does a Roomba earn Rakuten cash back?**
-Yes, but gift cards, reseller orders and Protect+ warranties earn nothing. Rakuten showed 2% at iRobot on December 25, 2026. It showed 10% on December 7 and on December 14, 2026, each time for one morning.
+Yes, but gift cards, reseller orders and Protect+ warranties earn nothing. Rakuten showed 2% at iRobot on December 26, 2026. It showed 10% on December 7 and on December 14, 2026, each time for one morning.
 
 **What does Shark pay on Rakuten?**
-Rakuten showed 2% at SharkNinja on December 25, 2026. It showed 10% on December 14, 2026 and 4% from December 15 to 21. Parts and accessories earn nothing.
+Rakuten showed 2% at SharkNinja on December 26, 2026. It showed 10% on December 14, 2026 and 4% from December 15 to 21. Parts and accessories earn nothing.
 
 ## Sources
 

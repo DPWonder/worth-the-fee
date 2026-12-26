@@ -1,15 +1,13 @@
 # Rakuten Carter's cash back: does it work, and what is excluded?
 
 Source: https://itsworththefee.com/rakuten-carters-cash-back-how-it-works/
-Rate read from Rakuten: 2026-12-25
+Rate read from Rakuten: 2026-12-26
 Facts checked: 2026-12-19
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On December 25, 2026, Rakuten's page for Carter's showed 2% cash back (2 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the lowest of our 32 daily readings since Nov 24). BeFrugal's page for Carter's showed 7% cash back the same morning, for up to $120 of a new member's first order, then 2%.
+On December 26, 2026, Rakuten's page for Carter's showed 10% cash back (10 Membership Rewards points per dollar if your Rakuten account is set to Amex points; our 33 daily readings since Nov 24 range from 2% to 20%). BeFrugal's page for Carter's showed 7% cash back the same morning, for up to $120 of a new member's first order, then 2%.
 
-For December 26, 2026, Upgraded Points lists Carter's among 14 stores at 10% cash back on Rakuten; this site looked on December 23 and found no page of Rakuten's own about it.
-
-Yes. Buying or redeeming gift cards earns nothing, the offer covers the Carter's US site only, and the terms say a coupon code not listed on Rakuten will void cash back. On 25 of 32 mornings read since November 24, the rate was higher than on December 25, 2026 (2%): at most 20% (November 30), most recently 4% (December 18).
+Yes. Buying or redeeming gift cards earns nothing, the offer covers the Carter's US site only, and the terms say a coupon code not listed on Rakuten will void cash back. On 6 of 33 mornings read since November 24, the rate was higher than on December 26, 2026 (10%): at most 20% (November 30), most recently 15% (December 1).
 
 This page is information, not financial advice. Rates change daily, so check the store page on Rakuten on the day you buy. For this morning's headline rate at other stores, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
@@ -84,9 +82,9 @@ The posting line says cash back is added to the Rakuten account "today". Rakuten
 
 ## Does a first order at Carter's count toward Rakuten's $50 bonus?
 
-**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed 2% at Carter's on December 25, 2026: a $100 order earns $2.00 in cash back and more than covers the $50 to spend. Rakuten's terms for Carter's, read December 25, 2026: gift cards earn nothing, and only orders on Carter's US site earn. What earns nothing does not count toward the bonus. The same goes for what you pay with a gift card, so use a card of your own for this order. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
+**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed 10% at Carter's on December 26, 2026: a $100 order earns $10.00 in cash back and more than covers the $50 to spend. Rakuten's terms for Carter's, read December 26, 2026: gift cards earn nothing, and only orders on Carter's US site earn. What earns nothing does not count toward the bonus. The same goes for what you pay with a gift card, so use a card of your own for this order. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
 
-**The card you pay with adds to the cash back.** On a $100 order started at Rakuten, its 2% (December 25) is $2. A card that pays 3% back online adds $3; if yours already pays 2%, the gain is only $1.
+**The card you pay with adds to the cash back.** On a $100 order started at Rakuten, its 10% (December 26) is $10. A card that pays 3% back online adds $3; if yours already pays 2%, the gain is only $1.
 
 [Amex's Blue Cash Everyday](/amex-blue-cash-referral-link-december-2026/) pays 3% with no annual fee, on up to $6,000 a year of what Amex counts as U.S. online retail (AwardWallet's list, December 23, 2026). Rakuten's own Amex card adds 4% on Rakuten orders. We earn only if you get the first through our link.
 
@@ -95,7 +93,7 @@ The posting line says cash back is added to the Rakuten account "today". Rakuten
 ## Quick answers
 
 **What rate does Rakuten pay at Carter's?**
-2% on December 25, 2026. It was higher on 25 of 32 mornings read since November 24: at most 20% (November 30), most recently 4% (December 18).
+10% on December 26, 2026. It was higher on 6 of 33 mornings read since November 24: at most 20% (November 30), most recently 15% (December 1).
 
 **Can you use a Carter's coupon code and still get cash back?**
 Only a code listed on Rakuten. The terms say other codes will void cash back.

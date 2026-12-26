@@ -1,12 +1,12 @@
 # Which cash back site pays most at TurboTax today?
 
 Source: https://itsworththefee.com/which-cash-back-site-pays-most-at-turbotax/
-Rates read: 2026-12-25
+Rates read: 2026-12-26
 Publisher: Worth the Fee (independent; this page carries disclosed referral links)
 
-On December 25, 2026, of the two sites read that day, BeFrugal had the higher rate at TurboTax, 10% against 5% on Rakuten. BeFrugal's page shows 15%: for up to $120 of a new member's first order, then 10%. Capital One Shopping has not been read since December 14, 2026 and is not ranked.
+On December 26, 2026, of the two sites read that day, BeFrugal had the higher rate at TurboTax, 10% against 5% on Rakuten. BeFrugal's page shows 15%: for up to $120 of a new member's first order, then 10%. Capital One Shopping has not been read since December 14, 2026 and is not ranked.
 
-| Site | TurboTax, 2026-12-25 |
+| Site | TurboTax, 2026-12-26 |
 |---|---|
 | Rakuten | 5% |
 | BeFrugal | 10% |
@@ -18,7 +18,7 @@ This page is information, not financial advice.
 
 ## Which cash back site pays the most at TurboTax today?
 
-On December 25, 2026, of the two sites read that day, BeFrugal had the higher rate at TurboTax, 10% against 5% on Rakuten. BeFrugal's page shows 15%: for up to $120 of a new member's first order, then 10%. Capital One Shopping has not been read since December 14, 2026 and is not ranked.
+On December 26, 2026, of the two sites read that day, BeFrugal had the higher rate at TurboTax, 10% against 5% on Rakuten. BeFrugal's page shows 15%: for up to $120 of a new member's first order, then 10%. Capital One Shopping has not been read since December 14, 2026 and is not ranked.
 
 ## Do the three sites pay in the same form?
 
@@ -26,5 +26,5 @@ Rakuten pays cash back by check or PayPal, or as Amex or Bilt points. BeFrugal p
 
 ## Is the TurboTax rate the same on every item?
 
-Each site states its own exclusions on its TurboTax page, and a rate can change within a day. These are the rates read once on December 25, 2026; the rate a site shows when you activate is the one that counts. BeFrugal's page shows 15%: for up to $120 of a new member's first order, then 10%.
+Each site states its own exclusions on its TurboTax page, and a rate can change within a day. These are the rates read once on December 26, 2026; the rate a site shows when you activate is the one that counts. BeFrugal's page shows 15%: for up to $120 of a new member's first order, then 10%.
 

@@ -1,11 +1,11 @@
 # Rakuten JCPenney cash back: does it work, and what is excluded?
 
 Source: https://itsworththefee.com/rakuten-jcpenney-cash-back-how-it-works/
-Rate read from Rakuten: 2026-12-25
+Rate read from Rakuten: 2026-12-26
 Facts checked: 2026-12-14
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On December 25, 2026, Rakuten's page for JCPenney showed no cash back (the same on all 28 days we read it since Nov 28). BeFrugal's page for JCPenney showed 1.8% cash back the same morning.
+On December 26, 2026, Rakuten's page for JCPenney showed no cash back (the same on all 29 days we read it since Nov 28). BeFrugal's page for JCPenney showed 3% cash back the same morning.
 
 No, not as of Monday, December 14, 2026, the same as on every morning this site has read it since November 28. Rakuten still has a JCPenney page, but it is labeled "Coupons Only" and states that JCPenney does not offer cash back on Rakuten. A JCPenney order started from Rakuten earns $0; what does work is cash back at other department stores and the rewards on the card you pay with.
 
@@ -69,12 +69,12 @@ These sums only help if the other store sells the same item at the same price, a
 
 ## Does a first order at JCPenney count toward Rakuten's $50 bonus?
 
-**No, not while Rakuten shows no cash back there.** Only orders that earn cash back count toward the $50 a new member has to spend within 90 days of joining, and Rakuten showed none at JCPenney on December 25, 2026. Other stores that paid on December 25, 2026: [Belk](/rakuten-belk-cash-back-how-it-works/) (2%), [Kohl's](/rakuten-kohls-cash-back-how-it-works/) (2%) and [Macy's](/rakuten-macys-cash-back-how-it-works/) (2%). One order there is enough if what you pay for items that earn cash back comes to $50 or more. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
+**No, not while Rakuten shows no cash back there.** Only orders that earn cash back count toward the $50 a new member has to spend within 90 days of joining, and Rakuten showed none at JCPenney on December 26, 2026. Other stores that paid on December 26, 2026: [Macy's](/rakuten-macys-cash-back-how-it-works/) (10%), [Belk](/rakuten-belk-cash-back-how-it-works/) (2%) and [Kohl's](/rakuten-kohls-cash-back-how-it-works/) (2%). One order there is enough if what you pay for items that earn cash back comes to $50 or more. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
 
 ## Quick answers
 
 **Does Rakuten pay cash back at JCPenney?**
-No. No cash back on any of 28 mornings read from November 28 to December 25, 2026.
+No. No cash back on any of 29 mornings read from November 28 to December 26, 2026.
 
 **Did JCPenney ever pay cash back on Rakuten?**
 The page says members earned more than $11 million there. When it stopped is not confirmed.

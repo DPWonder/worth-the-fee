@@ -1,7 +1,7 @@
 # Does Rakuten pay you to open a credit card? 13 cards, up to $350
 
 Source: https://itsworththefee.com/rakuten-pays-you-to-open-a-credit-card/
-Facts checked: 2026-12-25
+Facts checked: 2026-12-26
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
 Yes. Rakuten's public credit card page, read signed out on December 25, 2026, listed 13 cards that earn cash back when a new account is approved. At the top of the list: Citi Strata Elite, $350. Cards above the earlier amount Rakuten shows beside them: 9. Rakuten pays this itself, so on a bank's card it comes on top of the bank's own welcome offer. You need a Rakuten account that pays cash, not points, before you apply.
@@ -52,7 +52,7 @@ For someone who has already decided to apply, the order matters:
 |---|---|---|
 | Card bonus on Rakuten | Rakuten | A new, approved account applied for through Rakuten |
 | The bank's welcome offer | The bank | The bank's own spending requirement and eligibility rules |
-| $50 new-member bonus | Rakuten | Joining through a member's link and $50 of qualifying purchases within 90 days (read December 25, 2026) |
+| $50 new-member bonus | Rakuten | Joining through a member's link and $50 of qualifying purchases within 90 days (read December 26, 2026) |
 
 Thrifty Traveler says a card application does not count as spending toward the $50 bonus. What does count is on [qualifying purchases](/rakuten-bonus-qualifying-purchase-what-counts/).
 

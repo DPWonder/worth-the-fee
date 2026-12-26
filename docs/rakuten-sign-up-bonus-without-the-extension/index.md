@@ -4,7 +4,7 @@ Source: https://itsworththefee.com/rakuten-sign-up-bonus-without-the-extension/
 Facts checked: 2026-12-23
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-No, not for the referral bonus: read on December 25, 2026, the $50 through a member's referral link asked only for qualifying orders totaling at least $50 within 90 days, with no mention of the browser extension. The $10 welcome bonus on Rakuten's store pages did not ask for it either. Two offers do require it: Rakuten's own $50 at rakuten.com/50, and a $100 offer that Rakuten shows to some new members. The terms of both take the bonus away if the extension is removed early.
+No, not for the referral bonus: read on December 26, 2026, the $50 through a member's referral link asked only for qualifying orders totaling at least $50 within 90 days, with no mention of the browser extension. The $10 welcome bonus on Rakuten's store pages did not ask for it either. Two offers do require it: Rakuten's own $50 at rakuten.com/50, and a $100 offer that Rakuten shows to some new members. The terms of both take the bonus away if the extension is removed early.
 
 This page is information, not financial advice. The button on this page is this site's own refer-a-friend link. If you join through it and qualify, the person who runs this site also gets a $50 bonus from Rakuten. The offer is for people who do not have a Rakuten account yet.
 

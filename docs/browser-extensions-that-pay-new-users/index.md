@@ -4,7 +4,7 @@ Source: https://itsworththefee.com/browser-extensions-that-pay-new-users/
 Facts checked: 2026-12-24
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-Capital One Shopping gives a new member who joins through a member's link $80 in gift-card rewards for adding its browser extension and buying for $10 within 30 days (terms read December 23, 2026). Rakuten gives $50 for its extension and three purchases of $25 or more within 30 days, or $50 through a member's link, without any extension, for $50 of purchases within 90 days (read December 25, 2026). ShopBack is reported to give $5 for adding its extension and using it once; the other companies we checked pay for joining without one, or nothing.
+Capital One Shopping gives a new member who joins through a member's link $80 in gift-card rewards for adding its browser extension and buying for $10 within 30 days (terms read December 23, 2026). Rakuten gives $50 for its extension and three purchases of $25 or more within 30 days, or $50 through a member's link, without any extension, for $50 of purchases within 90 days (read December 26, 2026). ShopBack is reported to give $5 for adding its extension and using it once; the other companies we checked pay for joining without one, or nothing.
 
 None of them pays for the installation alone, and not every one runs on every device: the box on this page answers for yours. This page is information, not financial advice. The buttons on this page are this site's own referral links for Capital One Shopping and Rakuten; what each pays the person who runs this site is stated beside the button at the end. The order follows what a new member gets, not what we get: first what pays on your device, then the larger amount.
 
@@ -31,12 +31,12 @@ A link can open this page with a device already chosen: [itsworththefee.com/brow
 | Extension | A new member gets | For what |
 |---|---|---|
 | Capital One Shopping | $80 in rewards for gift cards, never cash | Joining through a member's link, adding the extension within 7 days, and $10 of purchases within 30 days of adding it. No last day stated (read December 23, 2026) |
-| Rakuten, for the extension | $50 | Joining on Rakuten's own page, keeping the extension on, and three purchases of $25 or more within 30 days. No last day stated (read December 25, 2026) |
-| Rakuten, through a member's link | $50 | Joining through a member's link and $50 of purchases within 90 days; no extension. Last day to join: December 31, 2026 (read December 25, 2026) |
+| Rakuten, for the extension | $50 | Joining on Rakuten's own page, keeping the extension on, and three purchases of $25 or more within 30 days. No last day stated (read December 26, 2026) |
+| Rakuten, through a member's link | $50 | Joining through a member's link and $50 of purchases within 90 days; no extension. Last day to join: December 31, 2026 (read December 26, 2026) |
 | ShopBack, through a member's link | $30, as reported | $10 of confirmed cash back; the report names no extension and no last day (Doctor of Credit, December 14, 2026) |
 | ShopBack, for the extension | $5, as reported | Adding it and using it once, where the account shows that offer (Doctor of Credit, December 14, 2026) |
 | TopCashback | $25 | $10 of cash back within 180 days, joining from one of two partner pages; no extension. Until December 31, 2027 (read December 21, 2026) |
-| BeFrugal | $10 | Joining through a member's link; those who join get it "once they earn $10 in Cash Back"; no extension. No last day stated (read December 25, 2026) |
+| BeFrugal | $10 | Joining through a member's link; those who join get it "once they earn $10 in Cash Back"; no extension. No last day stated (read December 26, 2026) |
 
 The two Rakuten offers cannot be combined. For the same $50, the one through a member's link asks for less: $50 of purchases within 90 days, against three purchases of $25 or more within 30 days and the extension. [How the two differ](/rakuten-50-extension-bonus-3-purchases/). Some new visitors are shown $100 instead, for the extension and three purchases of $35 or more within 45 days (terms read December 23, 2026): [who gets it](/is-there-a-100-rakuten-sign-up-bonus/).
 
@@ -56,7 +56,7 @@ An extension that spots stores has to see which page you are on. This is what ea
 
 All five listings were read on December 24, 2026, and each declares that the data is not sold to third parties outside the approved uses. These are the companies' own statements, not findings of ours. By Mozilla's public data, read the same day, the Firefox versions of Capital One Shopping, Rakuten, TopCashback and BeFrugal each ask for access to every website you open.
 
-If you would rather not have that, leave the extension out: Rakuten's $50 and BeFrugal's $10 through a member's link and TopCashback's $25 from a partner page do not ask for one, and the report on ShopBack's $30 names none. The terms on Rakuten's refer-a-friend page, read December 25, 2026, give 11:59 PM Pacific on December 31, 2026 as the last moment to join.
+If you would rather not have that, leave the extension out: Rakuten's $50 and BeFrugal's $10 through a member's link and TopCashback's $25 from a partner page do not ask for one, and the report on ShopBack's $30 names none. The terms on Rakuten's refer-a-friend page, read December 26, 2026, give 11:59 PM Pacific on December 31, 2026 as the last moment to join.
 
 ## Before you install one
 
@@ -77,7 +77,7 @@ Good to know: online creators sued Capital One and Rakuten, saying that the exte
 ## Quick answers
 
 **Which browser extensions pay you to install them?**
-None for the installation alone. Capital One Shopping gives those who join through a member's link $80 in gift-card rewards for its extension and $10 of purchases (read December 23, 2026), Rakuten $50 for its extension and three purchases of $25 or more (read December 25, 2026). ShopBack is reported to give $5 for adding its extension and using it once.
+None for the installation alone. Capital One Shopping gives those who join through a member's link $80 in gift-card rewards for its extension and $10 of purchases (read December 23, 2026), Rakuten $50 for its extension and three purchases of $25 or more (read December 26, 2026). ShopBack is reported to give $5 for adding its extension and using it once.
 
 **Do these extensions work on an iPhone or an Android phone?**
 On an iPhone those of Capital One Shopping and Rakuten do, in Safari only, and each comes with the company's app. For Android no page we read names any of the five. Rakuten's $50 through a member's link needs no extension, only $50 of purchases within 90 days, so it can be had on any phone.

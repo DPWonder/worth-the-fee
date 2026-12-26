@@ -1,14 +1,14 @@
 # Which cash back site pays most at McAfee today?
 
 Source: https://itsworththefee.com/which-cash-back-site-pays-most-at-mcafee/
-Rates read: 2026-12-25
+Rates read: 2026-12-26
 Publisher: Worth the Fee (independent; this page carries disclosed referral links)
 
-On December 25, 2026, of the two sites read that day, Rakuten had the higher rate at McAfee, 70% against up to 45% on BeFrugal. Rakuten pays it once per member. BeFrugal's page shows up to 50%: for up to $120 of a new member's first order, then up to 45%. Capital One Shopping has not been read since December 14, 2026 and is not ranked.
+On December 26, 2026, of the two sites read that day, Rakuten had the higher rate at McAfee, 95% against up to 45% on BeFrugal. Rakuten pays it once per member. BeFrugal's page shows up to 50%: for up to $120 of a new member's first order, then up to 45%. Capital One Shopping has not been read since December 14, 2026 and is not ranked.
 
-| Site | McAfee, 2026-12-25 |
+| Site | McAfee, 2026-12-26 |
 |---|---|
-| Rakuten | 70% |
+| Rakuten | 95% |
 | BeFrugal | Up to 45% |
 | Capital One Shopping | Not read since December 14, 2026 |
 
@@ -18,7 +18,7 @@ This page is information, not financial advice.
 
 ## Which cash back site pays the most at McAfee today?
 
-On December 25, 2026, of the two sites read that day, Rakuten had the higher rate at McAfee, 70% against up to 45% on BeFrugal. Rakuten pays it once per member. BeFrugal's page shows up to 50%: for up to $120 of a new member's first order, then up to 45%. Capital One Shopping has not been read since December 14, 2026 and is not ranked.
+On December 26, 2026, of the two sites read that day, Rakuten had the higher rate at McAfee, 95% against up to 45% on BeFrugal. Rakuten pays it once per member. BeFrugal's page shows up to 50%: for up to $120 of a new member's first order, then up to 45%. Capital One Shopping has not been read since December 14, 2026 and is not ranked.
 
 ## Do the three sites pay in the same form?
 
@@ -26,5 +26,5 @@ Rakuten pays cash back by check or PayPal, or as Amex or Bilt points. BeFrugal p
 
 ## Is the McAfee rate the same on every item?
 
-Each site states its own exclusions on its McAfee page, and a rate can change within a day. These are the rates read once on December 25, 2026; the rate a site shows when you activate is the one that counts. BeFrugal's page shows up to 50%: for up to $120 of a new member's first order, then up to 45%.
+Each site states its own exclusions on its McAfee page, and a rate can change within a day. These are the rates read once on December 26, 2026; the rate a site shows when you activate is the one that counts. BeFrugal's page shows up to 50%: for up to $120 of a new member's first order, then up to 45%.
 

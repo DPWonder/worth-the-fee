@@ -42,7 +42,7 @@ Where Rakuten showed the higher top rate (10 of the 17):
 | Samsung | 2% | up to 3% |
 | Kohl's | 1% | 2% |
 
-Rakuten on December 25, 2026: Dyson 1%, LG 10%, Mattress Firm up to 4%, Foot Locker 3%, Sam's Club 1%, Canon 5%.
+Rakuten on December 26, 2026: Dyson 1%, LG 5%, Mattress Firm up to 10%, Foot Locker 10%, Sam's Club 1%, Canon 10%.
 
 Where the two were level (5 of the 16):
 
@@ -91,7 +91,7 @@ Nothing on the pages read bars holding both accounts and using them on different
 | Smallest payout | None stated | $5.00 |
 | Cap on rewards | $200 a calendar month and $1,000 a year, more only if its support agrees | Set by the store on some offers |
 | Idle account | $4 a month may come out of the balance after 12 months, "only in select markets," which it does not name | $5 a month may come out of the balance after 12 months |
-| New-member bonus | None stated for joining; some customers see one at single stores | $50 through a member's link, after $50 of qualifying purchases within 90 days (read December 25, 2026) |
+| New-member bonus | None stated for joining; some customers see one at single stores | $50 through a member's link, after $50 of qualifying purchases within 90 days (read December 26, 2026) |
 
 Microsoft's written terms, last updated August 26, 2024, still name $5 a month after six idle months. Its help page gives the newer figures, in force since October 1, 2026.
 

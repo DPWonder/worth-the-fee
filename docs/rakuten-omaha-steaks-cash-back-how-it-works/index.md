@@ -1,13 +1,13 @@
 # Rakuten Omaha Steaks cash back today: the rate and what is excluded
 
 Source: https://itsworththefee.com/rakuten-omaha-steaks-cash-back-how-it-works/
-Rate read from Rakuten: 2026-12-25
+Rate read from Rakuten: 2026-12-26
 Facts checked: 2026-12-22
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On December 25, 2026, Rakuten's page for Omaha Steaks showed 4% cash back (4 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the lowest of our 24 daily readings since Dec 2). BeFrugal's page for Omaha Steaks showed 8% cash back the same morning, for up to $120 of a new member's first order, then 3%.
+On December 26, 2026, Rakuten's page for Omaha Steaks showed 10% cash back (10 Membership Rewards points per dollar if your Rakuten account is set to Amex points; our 25 daily readings since Dec 2 range from 4% to 20%). BeFrugal's page for Omaha Steaks showed 8% cash back the same morning, for up to $120 of a new member's first order, then 3%.
 
-Yes. The only exclusion listed is gift cards, bought or used, and the page says cash back is added to the Rakuten account the same day. On 16 of 24 mornings read since December 2, the rate was higher than on December 25, 2026 (4%): at most 20% (December 13), most recently 12% (December 21).
+Yes. The only exclusion listed is gift cards, bought or used, and the page says cash back is added to the Rakuten account the same day. On 6 of 25 mornings read since December 2, the rate was higher than on December 26, 2026 (10%): at most 20% (December 13), most recently 12% (December 21).
 
 This page is information, not financial advice. Rates change daily and, as this one shows, sometimes during the day, so check Omaha Steaks' page on Rakuten when you buy. For this morning's rate at every store this site reads, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
@@ -119,9 +119,9 @@ Joining costs nothing; the one fee in the terms is covered in [is Rakuten free](
 
 ## Does a first order at Omaha Steaks count toward Rakuten's $50 bonus?
 
-**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed 4% at Omaha Steaks on December 25, 2026: a $100 order earns $4.00 in cash back and more than covers the $50 to spend. Rakuten's terms for Omaha Steaks, read December 25, 2026: buying or paying with gift cards earns nothing. What earns nothing does not count toward the bonus. The same goes for what you pay with a gift card, so use a card of your own for this order. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
+**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed 10% at Omaha Steaks on December 26, 2026: a $100 order earns $10.00 in cash back and more than covers the $50 to spend. Rakuten's terms for Omaha Steaks, read December 26, 2026: buying or paying with gift cards earns nothing. What earns nothing does not count toward the bonus. The same goes for what you pay with a gift card, so use a card of your own for this order. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
 
-**The card you pay with adds to the cash back.** On a $100 order started at Rakuten, its 4% (December 25) is $4. A card that pays 3% back online adds $3; if yours already pays 2%, the gain is only $1.
+**The card you pay with adds to the cash back.** On a $100 order started at Rakuten, its 10% (December 26) is $10. A card that pays 3% back online adds $3; if yours already pays 2%, the gain is only $1.
 
 [Amex's Blue Cash Everyday](/amex-blue-cash-referral-link-december-2026/) pays 3% with no annual fee, on up to $6,000 a year of what Amex counts as U.S. online retail (AwardWallet's list, December 23, 2026). Rakuten's own Amex card adds 4% on Rakuten orders. We earn only if you get the first through our link.
 
@@ -130,7 +130,7 @@ Joining costs nothing; the one fee in the terms is covered in [is Rakuten free](
 ## Quick answers
 
 **What rate does Rakuten pay at Omaha Steaks?**
-4% on December 25, 2026. It was higher on 16 of 24 mornings read since December 2: at most 20% (December 13), most recently 12% (December 21).
+10% on December 26, 2026. It was higher on 6 of 25 mornings read since December 2: at most 20% (December 13), most recently 12% (December 21).
 
 **What is excluded at Omaha Steaks?**
 Only gift cards: buying one, or paying with one, earns nothing.

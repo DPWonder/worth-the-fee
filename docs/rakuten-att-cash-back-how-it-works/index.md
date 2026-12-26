@@ -1,19 +1,19 @@
 # Rakuten AT&T cash back: does it work, and what is excluded?
 
 Source: https://itsworththefee.com/rakuten-att-cash-back-how-it-works/
-Rate read from Rakuten: 2026-12-25
+Rate read from Rakuten: 2026-12-26
 Facts checked: 2026-12-16
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On December 25, 2026, Rakuten's page for AT&T showed up to $110 cash back (the same since Dec 16; before that, up to $80).
+On December 26, 2026, Rakuten's page for AT&T showed up to $110 cash back (the same since Dec 16; before that, up to $80).
 
-Yes, but only for home internet and only for new subscribers. It is limited to one per member and is earned only after the service has been active for at least 60 days. On 7 of 32 mornings read since November 24, the rate was higher than on December 25, 2026 (up to $110): the highest was up to $150, last on November 30.
+Yes, but only for home internet and only for new subscribers. It is limited to one per member and is earned only after the service has been active for at least 60 days. On 7 of 33 mornings read since November 24, the rate was higher than on December 26, 2026 (up to $110): the highest was up to $150, last on November 30.
 
 This page is information, not financial advice. Rates change daily, so check the store page on Rakuten on the day you buy. For this morning's headline rate at other stores, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
 ## What earns the top Rakuten rate at AT&T?
 
-Rakuten's headline for AT&T, up to $110, is one line of a longer list. Read December 25, 2026, its page for the store gave these rates:
+Rakuten's headline for AT&T, up to $110, is one line of a longer list. Read December 26, 2026, its page for the store gave these rates:
 
 | Rate | On a $100 order | What earns it |
 |---|---|---|
@@ -87,7 +87,7 @@ After the 60 days and the confirmed payment, the cash back becomes payable on th
 ## Quick answers
 
 **How much does Rakuten pay for AT&T Internet?**
-Up to $110 on December 25, 2026. It was higher on 7 of 32 mornings read since November 24: the highest was up to $150, last on November 30. It is a flat amount for new home internet service.
+Up to $110 on December 26, 2026. It was higher on 7 of 33 mornings read since November 24: the highest was up to $150, last on November 30. It is a flat amount for new home internet service.
 
 **Do existing customers qualify?**
 No. The terms say cash back is only available for new subscribers.

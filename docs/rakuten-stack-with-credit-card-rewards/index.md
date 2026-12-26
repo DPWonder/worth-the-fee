@@ -27,12 +27,12 @@ Rakuten is paid by the store for sending you there, and shares part of that with
 
 ## Worked examples at today's rates
 
-The Rakuten rates below are the ones its store pages showed on the morning of December 25, 2026, on a $200 order. A card adds its own layer on top: at an assumed 2%, $4.00 on the same $200, whatever the store. Use your own card's rate.
+The Rakuten rates below are the ones its store pages showed on the morning of December 26, 2026, on a $200 order. A card adds its own layer on top: at an assumed 2%, $4.00 on the same $200, whatever the store. Use your own card's rate.
 
-| Where | Rate read December 25 | Cash back on $200 | With the $50 for a new member |
+| Where | Rate read December 26 | Cash back on $200 | With the $50 for a new member |
 |---|---|---|---|
+| Macy's | 10% | $20 | $70 |
 | Kohl's | 2% | $4 | $54 |
-| Macy's | 2% | $4 | $54 |
 | Nike | 2% | $4 | $54 |
 | Ulta | 2% | $4 | $54 |
 | Target | 1% | $2 | $52 |
