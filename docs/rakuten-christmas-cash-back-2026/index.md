@@ -4,7 +4,7 @@ Source: https://itsworththefee.com/rakuten-christmas-cash-back-2026/
 Facts checked: 2026-12-26
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-Rakuten's after-Christmas sale is reported for Saturday, December 26, 2026, with 10% cash back at 14 stores: Adidas, Birkenstock, Carter's, Dermstore, Fenty Beauty, Hotels.com, Hydro Flask, Kendra Scott, Macy's, NARS, NEST New York, Pandora, Tory Burch and Under Armour. The store list is from [Upgraded Points](https://upgradedpoints.com/news/rakuten-december-2026-promotion/), updated December 10; [Danny the Deal Guru](https://dannydealguru.com/rakuten-offers-december-deals/) names the same day and rate; Rakuten's own promotions page, read December 26, 2026, says "The deals are still here! Shop 10% Cash Back" and gives that day as the last; [all 74 stores that showed 10% or more that morning](#all-stores-of-the-day) are listed below. At 1:02 PM Pacific time on December 26, 2026, 12 of the 13 stores on the list that this site reads showed 10% or more; at its early reading, about 5 AM, it was 12 of 13.
+Rakuten's after-Christmas sale is reported for Saturday, December 26, 2026, with 10% cash back at 14 stores: Adidas, Birkenstock, Carter's, Dermstore, Fenty Beauty, Hotels.com, Hydro Flask, Kendra Scott, Macy's, NARS, NEST New York, Pandora, Tory Burch and Under Armour. The store list is from [Upgraded Points](https://upgradedpoints.com/news/rakuten-december-2026-promotion/), updated December 10; [Danny the Deal Guru](https://dannydealguru.com/rakuten-offers-december-deals/) names the same day and rate; Rakuten's own promotions page, read December 26, 2026, says "The deals are still here! Shop 10% Cash Back" and gives that day as the last; [all 74 stores that showed 10% or more that morning](#all-stores-of-the-day) are listed below. At 1:09 PM Pacific time on December 26, 2026, 12 of the 13 stores on the list that this site reads showed 10% or more; at its early reading, about 5 AM, it was 12 of 13.
 
 Every order has to start on Rakuten's site, in its app or with its browser extension, and the rate on the store's Rakuten page at that click is the one that counts. On Green Monday, December 14, all 13 of these stores that this site reads showed 10% or "up to 10%", 11 of them raised since the morning before; a day later 3 were left.
 
@@ -24,7 +24,7 @@ Read from Rakuten's own store pages at about 5 AM Pacific time, signed out. A st
 
 ## The 14 stores, with Rakuten's and BeFrugal's rates
 
-| Store | Rakuten, December 26, 1:02 PM | BeFrugal, December 26 |
+| Store | Rakuten, December 26, 1:09 PM | BeFrugal, December 26 |
 |---|---|---|
 | [Adidas](/rakuten-adidas-cash-back-how-it-works/) | Up to 10% | 4% |
 | Birkenstock | 10% | not read |
@@ -102,7 +102,7 @@ An order made on December 26, 2026 is paid by May 15, 2027 if the store confirms
 ## Quick answers
 
 **Is Rakuten having an after Christmas sale in 2026?**
-Yes. Rakuten's promotions page on December 26, 2026: "The deals are still here! Shop 10% Cash Back", ending that day. At 1:02 PM Pacific time on December 26, 2026, 12 of the 13 stores on the list that this site reads showed 10% or more; at its early reading, about 5 AM, it was 12 of 13.
+Yes. Rakuten's promotions page on December 26, 2026: "The deals are still here! Shop 10% Cash Back", ending that day. At 1:09 PM Pacific time on December 26, 2026, 12 of the 13 stores on the list that this site reads showed 10% or more; at its early reading, about 5 AM, it was 12 of 13.
 
 **Which stores have 10% cash back on Rakuten on December 26?**
 This site read 10% or more at 74 stores that morning, all named above. The report of Upgraded Points names 14, in the first answer. The rate on the store's Rakuten page at the moment of the click decides.

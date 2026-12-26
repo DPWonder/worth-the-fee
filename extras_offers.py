@@ -459,7 +459,7 @@ def _bonus_page(b, c, rows=None):
                if c["key"] == "fetch" else ' The page is written for the member who shares a link, so "they" in its condition is the new member.'
                if c["key"] == "rakuten" else "") + "</p>") if note else ""
     none, nocond = "No figure read", "Not stated in the sentence read"
-    fold = c["key"] != "rakuten" or day >= LEAD_FROM   # the Rakuten page has a test on it until then
+    fold = True   # equal days share a row on every page (owner 2026-12-26: the Rakuten page's test, E102, is read)
     shown = _runs(mine)[:MAX_ROWS] if fold else list(reversed(mine))[:MAX_ROWS]
     if fold:
         when = lambda x: _long(x["first"]) if x["first"] == x["last"] else f'{_long(x["first"])} to {_long(x["last"])}'

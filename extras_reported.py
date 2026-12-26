@@ -154,6 +154,13 @@ def _newcomer(b, r):
             f"before tax and shipping, once Rakuten confirms the order. Most gift cards and returned orders do not count{paid}.")
 
 
+def _own_words(r):
+    """The heading of Rakuten's promotions page on the reported day, when it names the reported rate itself; '' otherwise."""
+    with open(Path(__file__).resolve().parent / "research" / "rakuten-events.csv", newline="", encoding="utf-8") as f:
+        heads = [x["headline"] for x in csv.DictReader(f) if x["date"] == r["day"]]
+    return heads[-1] if heads and re.search(rf"(?<!\d){re.escape(r['rate'])}", heads[-1]) else ""
+
+
 def block(today=None):
     """(html, markdown, [(question, answer)]) for the sale page, or ('', '', [])."""
     b, r = _b(), coming(today)
@@ -166,6 +173,10 @@ def block(today=None):
     when = f"{later(day)[1]} on {_md(day)}" if here and later(day)[0] else _md(b.RATE_DAY)   # the hour of the second reading, once there is one
     s1 = (f"Reported, but not confirmed by Rakuten: {r['who']}, in an article updated {_long(r['updated'])}, lists {n} stores at {r['rate']} cash back, "
           f"or 10 points per dollar, on {wd}, {_md(day)}: {_list(r['names'])}. This site looked on {_long(r['read'])} and found no page of Rakuten's own about it.")
+    said = _own_words(r) if here else ""
+    if said:   # owner 2026-12-26: Rakuten's own heading named the rate that day, and the page still called the sale unconfirmed
+        s1 = (f"Yes: Rakuten's own promotions page, read on {_long(day)}, is headed \"{said}\". {r['who']}, in an article updated {_long(r['updated'])}, had named "
+              f"{n} stores at {r['rate']} cash back, or 10 points per dollar, for {wd}, {_md(day)}: {_list(r['names'])}.")
     if here:
         k, m = _seen(b, r)
         again, at = later(day)

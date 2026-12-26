@@ -1,15 +1,15 @@
 ---
 title: Rakuten CVS cash back: does it work, and what is excluded?
 slug: rakuten-cvs-cash-back-how-it-works
-description: Yes, CVS is on Rakuten: 3% online on December 19, 2026, as every morning since Dec 2. Prescriptions, app orders, gift cards and ExtraBucks earn nothing.
+description: Prescriptions, orders in the CVS app, gift cards and the part paid with ExtraBucks earn nothing.
 topic: rakuten
 cta: rakuten
-checked: 2026-12-19
+checked: 2026-12-23
 ---
 
-Yes, CVS is on Rakuten: on Saturday, December 19, 2026, Rakuten's CVS page showed 3% cash back online, the same as on every morning since December 2, after 12% from November 26 to 29 and 10% on December 1. On a $50 order that is $1.50. BeFrugal's CVS page showed 10% the same morning.
+{{yes:CVS}}. What earns nothing online: prescriptions, orders placed through the CVS mobile app, gift cards and the part of an order paid with ExtraBucks. {{seen:CVS}}
 
-On December 3, 2026, Rakuten's CVS page showed 3% cash back online and, for the first time in this site's readings, a 2% in-store rate. Online, prescriptions, orders placed through the CVS mobile app, gift cards and the part of an order paid with ExtraBucks earn nothing. On November 25, 2026, the page showed the same 3% online, with no raised rate.
+In stores there is a rate of its own: on December 3, 2026, Rakuten's CVS page showed 2% for shopping with a card linked to Rakuten, the first in-store rate in this site's readings.
 
 | CVS on Rakuten, December 3, 2026 | Reading |
 |---|---|
@@ -118,14 +118,14 @@ For every store's rate this morning, see [Rakuten rates today, by store](/rakute
 
 - You are filling a prescription. It earns nothing.
 - You order in the CVS mobile app. App orders are excluded.
-- You shop in a CVS store. The rate is for online orders.
+- You shop in a CVS store without a card linked to Rakuten. The online rate is for orders on the website.
 - You are paying mostly with ExtraBucks.
 - You are relying on a coupon code that is not on Rakuten.
 
 ## Quick answers
 
 **What rate does Rakuten pay at CVS?**
-3% online and 2% in store on December 3, 2026. It was 12% online from November 26 to 29.
+{{Rate:CVS}} online on {{rateday:CVS}}. {{since:CVS}} In stores it was 2% on December 3, 2026.
 
 **Do prescriptions earn cash back?**
 No. Prescriptions are first on the excluded list, along with COVID-19 tests and CarePass signups.
