@@ -3681,7 +3681,7 @@ _ASKS, _DAYS = next_terms.asks()   # $50 and 90 days, until a January reading sa
 QUALIFY = {"rakuten": ["Join through the link.", f"Spend {_ASKS} on qualifying purchases within {_DAYS} of joining.",
                        f"Returned, canceled or exchanged orders and most gift cards do not count toward the {_ASKS}."],
            "capitaloneshopping": ["Join through the link (no Capital One card needed).", "Install the browser extension within 7 days.",
-                                  "Spend at least $10 within 30 days, verify your email and keep using the extension for 90 days."]}
+                                  "Spend at least $10 within 30 days (21 on an iPhone, to be safe), verify your email and keep using the extension for 90 days."]}
 
 
 def qualify_html(pg):

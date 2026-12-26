@@ -203,7 +203,7 @@ def history_sentence(mine):
             f'{z["bonus_as_stated"].strip()} on {_long(z["date"])}.')
 
 
-LEAD_FROM = "2026-12-26"   # a test on this page (E102) is read that day; until then its first line stays as it was
+LEAD_FROM = "9999-12-31"   # off (owner 2026-12-26): ChatGPT sends people to this page, and since 2026-12-22 the opening of such a page stays as it is
 
 
 def lead(c, r, mine):

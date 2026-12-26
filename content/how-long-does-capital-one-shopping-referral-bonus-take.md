@@ -1,13 +1,13 @@
 ---
 title: How long does the Capital One Shopping $80 referral bonus take?
 slug: how-long-does-capital-one-shopping-referral-bonus-take
-description: Offer terms read on December 23, 2026: about 1 to 2 months. You have 30 days to spend $10; the $80 is added within 30 days after every step is done.
+description: Offer terms read on December 23, 2026: about 1 to 2 months. You have 30 days to spend $10 (iPhone: 21); the $80 is added within 30 days after the last step.
 topic: more
 cta: capitaloneshopping
 checked: 2026-12-23
 ---
 
-About one to two months from the day you join. By the offer terms read on December 23, 2026, a new user has 30 days from installing the extension to spend $10, and the bonus is added within 30 days after every requirement is met. Someone who joins and installs the extension on December 23, 2026 has until January 22, 2027 for the purchase, and the 30 days after that end on February 21, 2027.
+About one to two months from the day you join. By the offer terms read on December 23, 2026, a new user has 30 days from installing the extension to spend $10, and the bonus is added within 30 days after every requirement is met. Someone who joins and installs the extension on December 23, 2026 has until January 22, 2027 for the purchase, and the 30 days after that end on February 21, 2027. On an iPhone, plan on 21 days for the purchase, so January 13, 2027: the App Store listing, read December 23, 2026, says 21.
 
 The first of those clocks is the one to watch. The $10 purchase has to fall inside the 30 days, so a person who waits for the bonus without buying anything loses it.
 
@@ -22,7 +22,7 @@ The steps come from the offer terms on a member's invite page and from the refer
 | Create the account through the link | Day 0 | Offer terms | December 23, 2026 |
 | Install the extension, on a computer or a phone, with full permissions | Within 7 days of creating the account | Offer terms | By December 30, 2026 |
 | Verify the email address: open one of its messages and press a link in it | No deadline stated | A member's invite page and the offer terms; the help center also asks for a unique phone number | Not stated |
-| Spend at least $10, before tax and shipping, on purchases that earn Shopping Rewards | Within 30 days of installing the extension | Offer terms | By January 22, 2027, if installed on day 0 |
+| Spend at least $10, before tax and shipping, on purchases that earn Shopping Rewards | Within 30 days of installing the extension (21 on an iPhone, to be safe) | Offer terms | By January 22, 2027 (January 13 on an iPhone), if installed on day 0 |
 | Payout review | At the end of the 30-day qualifying period | A member's referral page | About January 22, 2027 |
 | Bonus added to the account | Within 30 days after all requirements are met | Offer terms and help center | By February 21, 2027 |
 | Gift card order confirmed by email | 24 to 72 business hours after you redeem | Help center | Not stated |
@@ -46,7 +46,7 @@ The first row is this page's own reading. The other two are what each program's 
 
 | Program | Bonus for the new member | What you have to do first | Paid as |
 |---|---|---|---|
-| Capital One Shopping | $80 | $10 of purchases within 30 days of installing the extension | E-gift cards, from a $5.00 balance |
+| Capital One Shopping | $80 | $10 of purchases within 30 days of installing the extension (21 on an iPhone, to be safe) | E-gift cards, from a $5.00 balance |
 | Rakuten, December 2026 | $50 | $50 of qualifying purchases within 90 days | Cash, on Rakuten's payment schedule |
 | BeFrugal, December 2026 | $10 | $10 of cash back earned | Cash |
 

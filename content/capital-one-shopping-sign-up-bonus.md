@@ -1,7 +1,7 @@
 ---
 title: Capital One Shopping sign-up bonus, December 2026: $80 and the steps
 slug: capital-one-shopping-sign-up-bonus
-description: "Yes, through a referral link: $80 in rewards. A member's invite page still read 'Give $80, Get $80' on December 23, 2026. Spend $10 within 30 days."
+description: "Yes, through a referral link: $80 in rewards. A member's invite page still read 'Give $80, Get $80' on December 23, 2026. Spend $10 within 30 days (iPhone: 21)."
 topic: more
 cta: capitaloneshopping
 checked: 2026-12-23
@@ -37,7 +37,7 @@ So the only route with a stated amount on December 23, 2026 is the referral link
 | Who qualifies | A person who has not had a Capital One Shopping account before |
 | How to join | Through a member's referral link |
 | Install | The desktop or mobile browser extension, with full permissions, within 7 days of creating the account, on a device that has never had it |
-| Spend | At least $10 within 30 days of installing the extension, on purchases that earn Shopping Rewards. Taxes and shipping do not count toward a spend threshold |
+| Spend | At least $10 within 30 days of installing the extension (21 on an iPhone, to be safe), on purchases that earn Shopping Rewards. Taxes and shipping do not count toward a spend threshold |
 | Verify | A valid, unique email address and a unique phone number |
 | Keep it on | Removing the extension or changing its permissions during the trial period ends the bonus for both people. The help center lists regular use, roughly weekly, for 90 days |
 | When it is added | Within 30 days after all requirements are met, per the offer terms and the help center |

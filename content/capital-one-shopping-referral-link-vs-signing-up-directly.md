@@ -26,7 +26,7 @@ The referral page gave the amount and two steps and nothing more on December 6. 
 
 ## What the $80 asks for
 
-The offer terms ask the new user to install the desktop or mobile extension within 7 days of creating the account, with full permissions, on a device that has never had it, and to spend at least $10 within 30 days of installing it, on purchases that earn Shopping Rewards. The bonus is added within 30 days after every requirement is met.
+The offer terms ask the new user to install the desktop or mobile extension within 7 days of creating the account, with full permissions, on a device that has never had it, and to spend at least $10 within 30 days of installing it (on an iPhone within 21, to be safe: its App Store listing, read December 23, 2026, says 21), on purchases that earn Shopping Rewards. The bonus is added within 30 days after every requirement is met.
 
 The help center's general article, read the same day, lists the steps differently: a first account through the link, the extension, a unique verified email address, and regular use for 90 days, roughly weekly. It says purchases are not required. The offer terms say the ones in force when the account is created apply, so treat the $10 as required. The day-by-day wait is on [how long the $80 takes](/how-long-does-capital-one-shopping-referral-bonus-take/).
 

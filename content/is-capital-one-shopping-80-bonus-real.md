@@ -18,7 +18,7 @@ This page is information, not financial advice. The button on this page is this 
 
 | Claim you may have seen | What Capital One Shopping's pages said on December 23, 2026 |
 |---|---|
-| "Free $80 for signing up" | Not as stated. The offer terms ask for the extension within 7 days and at least $10 spent within 30 days |
+| "Free $80 for signing up" | Not as stated. The offer terms ask for the extension within 7 days and at least $10 spent within 30 days (21 on an iPhone, to be safe) |
 | "$80 cash" | No. The terms say rewards "may never be redeemed for cash". They are exchanged for e-gift cards |
 | "Anyone can get it" | No. First-time users only, United States residents aged 18 or over |
 | "You get it right away" | No. The offer terms add it within 30 days after all requirements are met, so about one to two months after joining. The help center's general article also lists 90 days of use |
@@ -30,7 +30,7 @@ This page is information, not financial advice. The button on this page is this 
 
 Three of Capital One Shopping's own texts cover the bonus, and each says something different.
 
-- **The offer terms**, on a member's invite page and read signed in on December 23, 2026: $80 in rewards for a new user who joins through the link, installs the desktop or mobile extension within 7 days, on a device that has never had it, and spends at least $10 within 30 days of installing it, on purchases that earn Shopping Rewards.
+- **The offer terms**, on a member's invite page and read signed in on December 23, 2026: $80 in rewards for a new user who joins through the link, installs the desktop or mobile extension within 7 days, on a device that has never had it, and spends at least $10 within 30 days of installing it (on an iPhone within 21, to be safe: its App Store listing, read December 23, 2026, says 21), on purchases that earn Shopping Rewards.
 - **The help center**, read December 23, 2026: the referred person must sign up for the first time through the link, install the desktop extension or the Safari iOS extension with full permissions, verify a valid, unique email address, and regularly use the extension for 90 days, which it describes as roughly weekly. It says "Purchases are not required in order to be eligible to receive a referral bonus." It also asks for a unique phone number.
 - **The terms of service**, last updated December 17, 2026: the referred person must be a qualifying new user who has not previously had an account, and must use the referrer's link to install the desktop browser extension, or the mobile app and the mobile browser extension. No dollar amount is stated. Capital One Shopping may change or end the rewards program at any time without notice.
 
@@ -80,13 +80,13 @@ The steps in order are on [the Capital One Shopping sign-up bonus](/capital-one-
 ## Quick answers
 
 **Is the Capital One Shopping $80 referral bonus real?**
-Yes. As read on December 23, 2026, the offer terms give $80 in Shopping Rewards to a new user who joins through a member's link, installs the extension within 7 days and spends at least $10 within 30 days of installing it.
+Yes. As read on December 23, 2026, the offer terms give $80 in Shopping Rewards to a new user who joins through a member's link, installs the extension within 7 days and spends at least $10 within 30 days of installing it (21 on an iPhone, to be safe).
 
 **Is the Capital One Shopping $80 bonus cash?**
 No. It is paid as Shopping Rewards, which the terms say may never be redeemed for cash. They are exchanged for e-gift cards.
 
 **Why didn't I get my Capital One Shopping referral bonus?**
-By the offer terms, most often because the $10 purchase was not made within 30 days of installing the extension, or earned no reward. The help center adds a previous account, an extension that was removed or had its permissions changed, and not using it through the first 90 days.
+By the offer terms, most often because the $10 purchase was not made within 30 days of installing the extension (21 on an iPhone, to be safe), or earned no reward. The help center adds a previous account, an extension that was removed or had its permissions changed, and not using it through the first 90 days.
 
 ## Sources
 

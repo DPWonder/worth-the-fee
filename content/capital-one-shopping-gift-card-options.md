@@ -24,8 +24,9 @@ Whether an Amazon, Walmart or Target gift card is on the list today is not confi
 1. **Wait until the rewards have posted.** An order shows as pending after a few days. The terms say rewards "typically post approximately 30 to 90 days" after an eligible purchase; travel rewards are paid 60 to 90 days after the trip ends, per the help center.
 2. **Reach $5.00.** That is the minimum balance in the terms.
 3. **Sign in and open the redemption page.** It asks for a verified email and a United States phone number that is on no other account, and it may ask you to connect a card or bank account.
-4. **Pick a store.** The help center says you can "choose from dozens of retailers"; the list changes.
+4. **Pick a store and an amount.** The help center says you can "choose from dozens of retailers"; the list changes. The card's own terms show under its logo before you pay. If the purchase fails, the help center says to wait a few minutes, refresh the page and try again.
 5. **Find the card in your account.** The confirmation email comes within 24 to 72 business hours, and the card shows under gift card purchases in your account settings within three business days.
+6. **Open the card.** Its number is hidden at first. On the Gift Card Purchases page (in the app: More, then Gift Card Purchases), press the button on the card and type the security code shown on that same page. The card number and the store's instructions then appear, per the help center, read December 26, 2026.
 
 ## The rules for redeeming
 

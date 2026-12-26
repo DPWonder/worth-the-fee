@@ -467,7 +467,7 @@ def _calculator(b):
     # Owner 2026-12-14: a site no longer read has no rate to count, so it is left out of the calculator and of its note.
     gone = unread()
     terms = (f"Rakuten: {next_terms.asks()[0]} of qualifying spend; Capital One Shopping: install the extension within 7 days and spend\n"
-             "$10 within 30 days; BeFrugal: after $10 of cash back is earned")
+             "$10 within 30 days (21 on an iPhone, to be safe); BeFrugal: after $10 of cash back is earned")
     if gone:
         terms = f"Rakuten: {next_terms.asks()[0]} of qualifying spend; BeFrugal: after $10 of cash back is earned"
     cfg = json.dumps({"data": f"{b.BASE}{DATA}.json", "names": {k: v for k, v in NAMES.items() if k not in gone},

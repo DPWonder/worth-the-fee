@@ -4,7 +4,7 @@ Source: https://itsworththefee.com/capital-one-shopping-referral-bonus-not-showi
 Facts checked: 2026-12-23
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-Check the $10 purchase first. The offer terms read on December 23, 2026 ask a new user to spend at least $10 through Capital One Shopping, on purchases that earn Shopping Rewards, within 30 days of installing the extension. If that is done, it is mostly time: the bonus is added within 30 days after every requirement is met, so about one to two months after joining. The help center lists 8 reasons it may not arrive at all.
+Check the $10 purchase first. The offer terms read on December 23, 2026 ask a new user to spend at least $10 through Capital One Shopping, on purchases that earn Shopping Rewards, within 30 days of installing the extension (21 on an iPhone, to be safe). If that is done, it is mostly time: the bonus is added within 30 days after every requirement is met, so about one to two months after joining. The help center lists 8 reasons it may not arrive at all.
 
 This page is information, not financial advice. The button on this page is this site's own referral link. If you join through it and qualify, the person who runs this site also gets $80 in Capital One Shopping rewards. The offer is for first-time users; it does nothing for anyone who has had an account before.
 
@@ -15,7 +15,7 @@ The 7 days, the 30 days and the $10 are in the offer terms on a member's invite 
 | Days since you joined | Where the bonus stands |
 |---|---|
 | 0 to 7 | The extension has to be installed with full permissions, on a computer or a phone that never had it |
-| Up to 30 days after installing it | At least $10 has to be spent on purchases that earn Shopping Rewards. A purchase can take a few days to show |
+| Up to 30 days after installing it; on an iPhone up to 21, to be safe, because its App Store listing, read December 23, 2026, says 21 | At least $10 has to be spent on purchases that earn Shopping Rewards. A purchase can take a few days to show |
 | About day 30 | The qualifying period ends and the bonus goes to a payout review |
 | About 30 to 67 | All steps can be complete; the bonus is added within 30 days of that |
 | After about day 67 | The time in the offer terms has passed. Check the list below and write to support |
@@ -73,13 +73,13 @@ The steps in order are on [the Capital One Shopping referral link, December 2026
 ## Quick answers
 
 **Why is my Capital One Shopping referral bonus not showing?**
-Most often because the $10 purchase is missing or the bonus is not due yet. The offer terms read on December 23, 2026 give 30 days from installing the extension to spend $10, and add the bonus within 30 days after all requirements are met.
+Most often because the $10 purchase is missing or the bonus is not due yet. The offer terms read on December 23, 2026 give 30 days from installing the extension to spend $10 (21 on an iPhone, to be safe), and add the bonus within 30 days after all requirements are met.
 
 **Where do I check my Capital One Shopping referral status?**
 The help center says a referred customer sees referral status on the Rewards & Savings page. The member who shared the link sees each friend's steps on a referral page under account settings.
 
 **Do I need to buy something to get the Capital One Shopping referral bonus?**
-Yes, by the offer terms read on December 23, 2026: at least $10 within 30 days of installing the extension, on purchases that earn Shopping Rewards. The help center's general article says purchases are not required, but the offer terms are the ones tied to the account.
+Yes, by the offer terms read on December 23, 2026: at least $10 within 30 days of installing the extension (21 on an iPhone, to be safe), on purchases that earn Shopping Rewards. The help center's general article says purchases are not required, but the offer terms are the ones tied to the account.
 
 ## Sources
 

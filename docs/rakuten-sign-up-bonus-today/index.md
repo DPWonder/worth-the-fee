@@ -4,9 +4,9 @@ Source: https://itsworththefee.com/rakuten-sign-up-bonus-today/
 Read: 2026-12-26
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-The Rakuten sign-up bonus is $50 for a new member who joins through a member's referral link by December 31, 2026 and spends $50 on qualifying purchases within 90 days. Read on Rakuten's own refer-a-friend page on December 26, 2026; it was $50 on all 26 days read since December 1, 2026.
+As read on December 26, 2026, Rakuten's refer-a-friend page stated the bonus for a new member who joins through a member's referral link as $50, on this condition in the page's own words to the member who shares the link: "They join and spend $50. Qualifying purchases must be made within 90 days of joining and total $50". It has been read on 26 days since December 1, 2026, and the stated bonus was the same on every one of them: $50.
 
-The sentence the figure was taken from: "Give and get unlimited $50 bonuses". Its condition, word for word: "They join and spend $50. Qualifying purchases must be made within 90 days of joining and total $50".
+The sentence the figure was taken from: "Give and get unlimited $50 bonuses".
 
 ## Three ways to get a Rakuten sign-up bonus, read on December 26, 2026
 
@@ -22,13 +22,38 @@ Rakuten's terms for its own $50 offer, read on December 5, 2026: "Not combinable
 
 Which route asks least for the same $50: the referral link ($50 in any number of orders within 90 days, no extension).
 
-## Every reading since December 1, 2026
+## Every reading, newest first
 
 Page read: https://www.rakuten.com/referral
 
-| When | Days read | Bonus as stated | Condition as stated |
-|---|---|---|---|
-| 2026-12-01 to 2026-12-26 | 26 | $50 | They join and spend $50. Qualifying purchases must be made within 90 days of joining and total $50. |
+| Date read | Bonus as stated | Condition as stated |
+|---|---|---|
+| 2026-12-26 | $50 | They join and spend $50. Qualifying purchases must be made within 90 days of joining and total $50. |
+| 2026-12-25 | $50 | They join and spend $50. Qualifying purchases must be made within 90 days of joining and total $50. |
+| 2026-12-24 | $50 | They join and spend $50. Qualifying purchases must be made within 90 days of joining and total $50. |
+| 2026-12-23 | $50 | They join and spend $50. Qualifying purchases must be made within 90 days of joining and total $50. |
+| 2026-12-22 | $50 | They join and spend $50. Qualifying purchases must be made within 90 days of joining and total $50. |
+| 2026-12-21 | $50 | They join and spend $50. Qualifying purchases must be made within 90 days of joining and total $50. |
+| 2026-12-20 | $50 | They join and spend $50. Qualifying purchases must be made within 90 days of joining and total $50. |
+| 2026-12-19 | $50 | They join and spend $50. Qualifying purchases must be made within 90 days of joining and total $50. |
+| 2026-12-18 | $50 | They join and spend $50. Qualifying purchases must be made within 90 days of joining and total $50. |
+| 2026-12-17 | $50 | They join and spend $50. Qualifying purchases must be made within 90 days of joining and total $50. |
+| 2026-12-16 | $50 | They join and spend $50. Qualifying purchases must be made within 90 days of joining and total $50. |
+| 2026-12-15 | $50 | They join and spend $50. Qualifying purchases must be made within 90 days of joining and total $50. |
+| 2026-12-14 | $50 | They join and spend $50. Qualifying purchases must be made within 90 days of joining and total $50. |
+| 2026-12-13 | $50 | They join and spend $50. Qualifying purchases must be made within 90 days of joining and total $50. |
+| 2026-12-12 | $50 | They join and spend $50. Qualifying purchases must be made within 90 days of joining and total $50. |
+| 2026-12-11 | $50 | They join and spend $50. Qualifying purchases must be made within 90 days of joining and total $50. |
+| 2026-12-10 | $50 | They join and spend $50. Qualifying purchases must be made within 90 days of joining and total $50. |
+| 2026-12-09 | $50 | They join and spend $50. Qualifying purchases must be made within 90 days of joining and total $50. |
+| 2026-12-08 | $50 | They join and spend $50. Qualifying purchases must be made within 90 days of joining and total $50. |
+| 2026-12-07 | $50 | They join and spend $50. Qualifying purchases must be made within 90 days of joining and total $50. |
+| 2026-12-06 | $50 | They join and spend $50. Qualifying purchases must be made within 90 days of joining and total $50. |
+| 2026-12-05 | $50 | They join and spend $50. Qualifying purchases must be made within 90 days of joining and total $50. |
+| 2026-12-04 | $50 | They join and spend $50. Qualifying purchases must be made within 90 days of joining and total $50. |
+| 2026-12-03 | $50 | They join and spend $50. Qualifying purchases must be made within 90 days of joining and total $50. |
+| 2026-12-02 | $50 | They join and spend $50. Qualifying purchases must be made within 90 days of joining and total $50. |
+| 2026-12-01 | $50 | They join and spend $50. Qualifying purchases must be made within 90 days of joining and total $50. |
 
 ## The rules behind the figure
 

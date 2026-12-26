@@ -14,7 +14,7 @@ This page is information, not financial advice. The button on this page is this 
 |---|---|
 | Bonus for the new user | $80 in Shopping Rewards; a member's invite page reads "Give $80, Get $80" |
 | Install | The browser extension on a computer or a phone, within 7 days of joining, on a device that has never had it |
-| Spend | At least $10 within 30 days of installing the extension, on purchases that earn Shopping Rewards; taxes and shipping do not count |
+| Spend | At least $10 within 30 days of installing the extension (21 on an iPhone, to be safe), on purchases that earn Shopping Rewards; taxes and shipping do not count |
 | Bonus added | Within 30 days after all requirements are met |
 | Also listed by the help center | A verified, unique email address, a unique phone number, and regular use of the extension, roughly weekly, for 90 days |
 | Who can get it | First-time users who are United States residents aged 18 or over |

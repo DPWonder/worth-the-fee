@@ -72,7 +72,7 @@ Under Armour's Rakuten page, read December 3, says orders using a coupon or prom
 | How you earn | Start the trip from Rakuten's site, app or extension | Start the trip from BeFrugal | Its browser extension; the referral terms require installing it |
 | Payout form | Cash or Amex or Bilt points | Cash | Rewards for e-gift cards |
 | When paid | Four fixed dates a year, once $5 is confirmed | On request from $0.01 | Redeemed from a $5.00 balance |
-| Referral bonus read Dec 1 | $50 after $50 in 90 days | $10 after $10 earned | $80 in rewards, extension in 7 days, $10 in 30 days |
+| Referral bonus read Dec 1 | $50 after $50 in 90 days | $10 after $10 earned | $80 in rewards, extension in 7 days, $10 in 30 days (21 on an iPhone, to be safe) |
 
 The full side-by-side pages are [Rakuten vs Capital One Shopping](/rakuten-vs-capital-one-shopping/) and [Rakuten vs BeFrugal](/befrugal-vs-rakuten/). How the Rakuten joining bonus is earned is laid out in [how the Rakuten bonus works](/rakuten-50-bonus-how-it-works/), and the other sites' bonuses in [cash back sign-up bonuses compared](/cash-back-sign-up-bonuses-compared/).
 
