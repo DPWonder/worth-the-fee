@@ -4,17 +4,17 @@ Source: https://itsworththefee.com/cash-back-button/
 Facts checked: 2026-12-27
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-This button is a bookmark. Press it while you are in an online shop, and a new tab shows what Rakuten pays there today, with BeFrugal's rate beside it where we have one. There is nothing to install and no account to make, and it covers about 500 stores whose rates we read every morning.
+Type a shop's name above and see what Rakuten pays there today, with BeFrugal's rate beside it where we have one. On a computer you can keep it as a button: a bookmark you press while you are in the shop. There is nothing to install and no account to make, and it covers about 500 stores whose rates we read every morning.
 
 This page is information, not financial advice. The Rakuten button on this page is this site's own referral link: if you join through it and qualify, the person who runs this site earns too.
 
-## Put the button in your browser
+## Put the button in your browser, on a computer
 
 1. Show the bookmarks bar: Ctrl+Shift+B on Windows, Cmd+Shift+B on a Mac. In Safari it is called the favorites bar.
 2. Drag "Cash back here?" from the top of this page onto that bar.
 3. Go to a shop and press it. The shop's page stays open in its own tab.
 
-Some shops block bookmarks of this kind. If nothing opens, type the shop's name in the box above. On a phone, typing is the quicker way as well.
+Some shops block bookmarks of this kind. If nothing opens, type the shop's name in the box above. A phone has no bar to drag it to: type the name there.
 
 ## What it does, and what it does not do
 
@@ -37,7 +37,7 @@ New to Rakuten? Through a member's link a new member gets $50 after $50 of quali
 
 ## What the button sends us
 
-The name of the shop's website, such as nike.com, and nothing else from the page you were on: not the item, not the cart, not your account there. We count how often a shop is asked for. How we count visits is on our privacy page, linked at the foot of every page.
+Nothing from the page you were on. The button hands the shop's address, such as nike.com, to this page inside your own browser, and this page looks it up there. We count which shop on our list was asked for. For any other site we count only that it was not on the list, not which one it was. How we count visits is on our privacy page, linked at the foot of every page.
 
 The whole button is one line you can read: after you add it, open the bookmark's Edit window.
 
