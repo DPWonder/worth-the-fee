@@ -5404,7 +5404,7 @@ def rh_lookup_html(newest, first):
             "var c=r.cells,n=c[0].textContent.trim(),a=c[0].querySelector('a'),lt=c[1].textContent.trim(),hi=c[2].textContent.trim(),"
             "hv=hi.replace(/ \\(.*$/,''),at=(lt===hv);"
             "o.innerHTML='<strong>'+esc(n)+'</strong>: '+esc(lt)+' today. Highest we have read: '+esc(hi)+'. '+(at?'Today matches the highest reading so far.':'Today is not its highest reading so far.')"
-            "+' Changed '+esc(c[4].textContent.trim())+' times in '+esc(c[5].textContent.trim())+' days read.'+(a?' <a href=\"'+a.getAttribute('href')+'\">What earns and what does not at '+esc(n)+'</a>.':'')+pitch(n,lt);"
+            "+' Changed '+esc(c[4].textContent.trim())+(c[4].textContent.trim()==='1'?' time in ':' times in ')+esc(c[5].textContent.trim())+' days read.'+(a?' <a href=\"'+a.getAttribute('href')+'\">What earns and what does not at '+esc(n)+'</a>.':'')+pitch(n,lt);"
             "if(!sent[n]){sent[n]=1;try{if(window.gtag)gtag('event','store_lookup',{store:n,at_high:at?'yes':'no',page_path:location.pathname});}catch(e){}}}"
             "q.addEventListener('input',show);q.addEventListener('change',show);});</script>")
 

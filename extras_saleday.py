@@ -173,4 +173,16 @@ def button_up():
             page = page[:ans.end()] + "</div>" + box[0] + ('<div class="answer">' + rest if rest.startswith("<p") else rest.removeprefix("</div>"))
             f.write_text(page.replace("the dated terms are in the box below", "the dated terms are in the join box above"))
             done.append("rates")
+    # Rakuten's rate history: the look-up straight under the first answer, above both join boxes (owner 2026-12-27: 59 landings December 5 to 25, 2 look-ups in a week, the button as high as on
+    # the join pages and still no presses: people come for one store, and the box that answers it, with a join button for that store, stood third)
+    f = b.OUT / "rakuten-rate-history" / "index.html"
+    if BUTTON_UP and f.exists():
+        page = f.read_text()
+        look = re.search(r'<div id="rh-look" hidden.*?</p></div>', page, re.S)
+        ans = re.search(r'<div class="answer">.*?</div>', page, re.S)
+        if look and ans and ans.end() < look.start():
+            page = page[:look.start()] + page[look.end():]
+            page = page[:ans.end()] + look[0] + page[ans.end():]
+            f.write_text(page.replace("the dated terms are in the box above", "the dated terms are in the box below"))
+            done.append("history")
     return f"join box moved up on {len(done)} pages"

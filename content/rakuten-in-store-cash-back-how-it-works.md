@@ -4,7 +4,7 @@ slug: rakuten-in-store-cash-back-how-it-works
 description: "Link a Visa, Mastercard or Amex card, add the store's offer, pay with that card. December 13, 2026: 30 in-store offers, 2% to 22.5%."
 topic: rakuten
 cta: rakuten, fetch
-checked: 2026-12-13
+checked: 2026-12-27
 checked_by: hand
 ---
 
@@ -19,16 +19,33 @@ To use Rakuten in store, link a Visa, Mastercard or American Express card to you
 | In-store offers seen | 30, from 2% to 22.5%, plus $10 on $100 or more at Macy's |
 | Highest percentage seen | 22.5% at Total Wireless ("was 7.5%"), then 12% at The Paper Store and Uncharted |
 | Raised in-store rates | 7 stores showed a "was" label, each at three times the usual rate |
-| Macy's $10 offer | Ran through December 16, 2026, on $100 or more, per Rakuten's Macy's page |
+| Macy's $10 offer | Listed again on December 27, 2026; the minimum was $100 on December 13 and was not shown on the list today |
 | When it shows | Pending within a few days; confirmed typically 3 to 14 weeks after the purchase |
 
 This page is information, not financial advice. When checked on {{rkbonus:day}}, Rakuten's referral offer was a {{rkbonus:now}} bonus after {{rkbonus:spend}} of qualifying purchases within {{rkbonus:window}}. {{rkbonus:ends}}
 
 In-store offers change often; trust the figure in the Rakuten app on the day you shop. Online rates are read every morning on [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/), with the day's moves on [Rakuten rate changes today](/rakuten-cash-back-rate-changes-today/) and the top online figures on [stores at their highest rate today](/rakuten-stores-at-highest-rate-today/). New to Rakuten? [How Rakuten works, step by step](/how-does-rakuten-work-step-by-step/) covers the online side.
 
+## In-store offers read again December 27, 2026
+
+Read signed out at about 1:30 PM Pacific, Rakuten's in-store page named 34 store offers in the part of the list that loaded, from 2% to 10%, plus $10 back at Macy's. More sit behind a "See More" button, so a store missing here may still have one. The page did not show the minimum purchase for the Macy's $10; on December 13 it was $100, so read the offer's details before you add it.
+
+| In-store offer | Stores |
+|---|---|
+| $10 back | Macy's |
+| 10% | 49ers Team Store, Golden State Shop, Santa Cruz Warriors Team Store |
+| 6% (was 3%) | Carhartt |
+| 4.5% | Bond No. 9 |
+| 4% | LensCrafters (was 2%), Roller Rabbit, Fleur du Mal, Uncharted |
+| 3% | Raymour & Flanigan (was 2%), ASICS, Robert Graham, Everything But Water, Baked by Melissa, Auto Glass Now |
+| 2.5% | Jos. A. Bank |
+| 2% | ALICE + OLIVIA, Cole Haan, Theory, Theory Outlet, ECCO, maurices, DXL Big + Tall, UGG, Famous Footwear, Marathon Sports, AJ Madison, Bluemercury, Take 5 Oil Change, Ballard Designs, Sally Beauty, Torrid, rag & bone |
+
+The tripled rates of December 13 are gone from the part that loaded: ASICS is back from 9% to 3%, Uncharted from 12% to 4% and Sally Beauty from 6% to 2%. CVS and Sephora did not load today; whether their offers ended is not confirmed.
+
 ## In-store offers read December 13, 2026
 
-Rakuten's public in-store page showed these at about 6:15 AM Pacific on December 13, read signed out. As on December 2, more offers sit behind a "See More" button, so a store missing here may still have one. "Was" is Rakuten's own label for the usual rate. The online rate is Rakuten's headline figure for the same store from this site's early reading that morning; a dash means the store is not in that daily reading.
+Rakuten's public in-store page showed these at about 6:15 AM Pacific on December 13, read signed out. "Was" is Rakuten's own label for the usual rate. The online rate is Rakuten's headline figure for the same store from this site's early reading that morning; a dash means the store is not in that daily reading.
 
 | Store | In-store offer | Online rate, December 13 reading |
 |---|---|---|
@@ -63,25 +80,7 @@ Rakuten's public in-store page showed these at about 6:15 AM Pacific on December
 | rag & bone | 2% | - |
 | Sportsman's Warehouse | 2% | - |
 
-Against December 2, Total Wireless, The Paper Store and L'AGENCE were new to the list, Uncharted rose from 4% to 12%, ASICS and Carhartt from 6% to 9%, and Sally Beauty from 2% to 6%. At CVS the online 3% beat the in-store 2%.
-
-Rakuten's Macy's page gave the Macy's in-store terms that morning as $10 back on a minimum spend of $100, valid through December 16, 2026 (on December 2 it said December 13), not valid at Macy's Backstage or with Macy's store-branded Amex cards. The same Macy's terms say an added offer that is not used expires 45 days after it is added or when the offer ends, whichever comes first. The 7% Macy's showed online the same morning is a separate offer; more on [Rakuten at Macy's](/rakuten-macys-cash-back-how-it-works/).
-
-### What the December 13 offers pay on a purchase
-
-| Purchase in store | Offer | Cash back |
-|---|---|---|
-| $100 at Total Wireless | 22.5% | $22.50 |
-| $100 at ASICS | 9% | $9.00 |
-| $100 at Carhartt | 9% | $9.00 |
-| $40 at Sally Beauty | 6% | $2.40 |
-| $50 at CVS | 2% | $1.00 |
-
-Online the same $100 would be $3.00 at ASICS.
-
-## Earlier reading, December 2, 2026
-
-On December 2, 2026 the same page showed 27 offers, from 2% to 6% plus Macy's $10: ASICS and Carhartt at 6% (was 3%), Uncharted at 4%, Sally Beauty at 2%, and Total Wireless, The Paper Store and L'AGENCE not in the loaded list. On November 29 it had shown ASICS and Carhartt at 12% and Sephora at 1%; Bluemercury, Pandora Jewelry and Johnson Fitness & Wellness, at 12% that day, did not load on December 2 or December 13, and whether those offers ended is not confirmed.
+Rakuten's Macy's page gave the Macy's in-store terms that morning as $10 back on a minimum spend of $100, valid through December 16, 2026, not valid at Macy's Backstage or with Macy's store-branded Amex cards. The same Macy's terms say an added offer that is not used expires 45 days after it is added or when the offer ends, whichever comes first. The 7% Macy's showed online the same morning is a separate offer; more on [Rakuten at Macy's](/rakuten-macys-cash-back-how-it-works/).
 
 ## The steps
 
@@ -149,7 +148,7 @@ Joining costs nothing; the one fee in the terms is covered in [is Rakuten free](
 ## Quick answers
 
 **How do you use Rakuten in store?**
-Link an eligible card, add the store's in-store offer, then pay in the physical store with that card. On December 13, 2026, 30 offers showed, from 2% to 22.5%. Macy's $10 offer ended December 16.
+Link an eligible card, add the store's in-store offer, then pay in the physical store with that card. On December 27, 2026, 34 offers showed, from 2% to 10%, plus $10 back at Macy's.
 
 **Which credit card can you link for in-store Rakuten?**
 Most Visa and Mastercard cards and American Express cards. Discover, Apple Card and Wells Fargo Mastercards cannot be linked.
@@ -159,7 +158,7 @@ No. Tracking is automatic. Keep the receipt in case of a problem.
 
 ## Sources
 
-- [Rakuten: In-store offers](https://www.rakuten.com/in-store)
+- [Rakuten: In-store offers](https://www.rakuten.com/in-store), read December 27, 2026
 - [Rakuten: In-store cash back FAQ](https://www.rakuten.com/help/article/in-store-cash-back-faq-15935028227987)
 - [Rakuten: Card linked offers terms](https://www.rakuten.com/help/article/in-store-cash-back-terms-conditions-115013738007)
 - [Rakuten: Macy's (online rate and in-store terms)](https://www.rakuten.com/macys.com)
