@@ -4,7 +4,7 @@ slug: rakuten-verizon-cash-back-how-it-works
 description: Upgrades, bring-your-own-device, prepaid and accessories earn nothing.
 topic: rakuten
 cta: rakuten
-checked: 2026-12-16
+checked: 2026-12-27
 ---
 
 Yes, but only for certain orders. Upgrades, bring-your-own-device orders, prepaid service, accessories and orders placed by phone or chat earn nothing. {{seen:Verizon}}

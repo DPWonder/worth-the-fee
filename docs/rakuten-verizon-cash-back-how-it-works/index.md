@@ -2,7 +2,7 @@
 
 Source: https://itsworththefee.com/rakuten-verizon-cash-back-how-it-works/
 Rate read from Rakuten: 2026-12-27
-Facts checked: 2026-12-16
+Facts checked: 2026-12-27
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
 On December 27, 2026, Rakuten's page for Verizon showed up to $75 cash back (the same since Dec 26; before that, up to $100). BeFrugal's page for Verizon showed up to $150 cash back the same morning.
