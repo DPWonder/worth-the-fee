@@ -5355,6 +5355,15 @@ def lookup_pitch_js():
             "there does not count toward its new-member bonus.';var k=odd[n.toLowerCase()];if(k)return ' '+says[k].split('@').join(esc(n));return '" + join + "';}")
 
 
+# Owner chat 2026-12-27, for both look-ups: a store is found the way people type it. "kohls", "Kohl\u2019s" with a phone's curly mark, "h and m" and "tmobile" all missed until
+# then, and a store we do not read got "Pick a store from the list". Checked by research/private/name_boxes.py.
+LOOKUP_KEY_JS = ("function key(x){x=x.toLowerCase();if(x.normalize)x=x.normalize('NFD');return x.replace(/&/g,'and').replace(/[^a-z0-9]/g,'');}"
+                 "function pickrow(typed,m,o){var v=key(typed);if(v.length<2&&!m[v]){o.textContent='';return null;}if(m[v])return m[v];var rows=[];"
+                 "[0,1].forEach(function(part){if(!rows.length)Object.keys(m).forEach(function(x){var i=x.indexOf(v);if((part?i>0:i===0)&&rows.indexOf(m[x])<0)rows.push(m[x]);});});"
+                 "if(rows.length===1)return rows[0];o.textContent=!rows.length?'We do not read that store. Look for it at Rakuten itself, or type another name.':"
+                 "rows.length<6?'Which one: '+rows.map(function(r){return r.cells[0].textContent.trim();}).join(', ')+'?':'Type a little more of the name.';return null;}")
+
+
 def rt_lookup_html(day):
     """Owner chat 2026-12-20 (the owner: "fix the rate pages today"): /rakuten-cash-back-rates-today-by-store/ had 17 landings in
     Dec 14-20, 6 seconds each and 0 presses. A reader comes for one store, and the table is sorted by rate, so Nike at 2%
@@ -5369,12 +5378,12 @@ def rt_lookup_html(day):
             f'<datalist id="rt-names"></datalist><p id="rt-out" aria-live="polite" style="margin:.25rem 0 0"></p></div>'
             "<script>document.addEventListener('DOMContentLoaded',function(){var t=document.getElementById('rt-all'),b=document.getElementById('rt-look');if(!t||!b)return;"
             "var q=document.getElementById('rt-q'),o=document.getElementById('rt-out'),d=document.getElementById('rt-names'),m={},sent={};"
-            "[].forEach.call(t.tBodies[0].rows,function(r){var c=r.cells,n=c[0].textContent.trim();m[n.toLowerCase()]=r;"
+            + LOOKUP_KEY_JS +
+            "[].forEach.call(t.tBodies[0].rows,function(r){var c=r.cells,n=c[0].textContent.trim();m[key(n)]=r;m[key(n.replace(/&/g,''))]=r;"
             "var op=document.createElement('option');op.value=n;d.appendChild(op);});b.hidden=false;"
             "function esc(x){return x.replace(/[&<>\"]/g,function(ch){return{'&':'&amp;','<':'&lt;','>':'&gt;','\"':'&quot;'}[ch];});}"
             + lookup_pitch_js() +
-            "function show(){var v=q.value.trim().toLowerCase(),r=m[v];if(!r){var k=Object.keys(m).filter(function(x){return v.length>1&&x.indexOf(v)===0;});"
-            "r=k.length===1?m[k[0]]:null;}if(!r){o.textContent=v.length>1?'Pick a store from the list as you type.':'';return;}"
+            "function show(){var r=pickrow(q.value,m,o);if(!r)return;"
             "var c=r.cells,n=c[0].textContent.trim(),a=c[0].querySelector('a'),lt=c[1].textContent.trim(),sn=c[2].textContent.trim();"
             "o.innerHTML='<strong>'+esc(n)+'</strong>: '+(/^none$/i.test(lt)?'no cash back':esc(lt))+' in this reading. Since the reading before: '+esc(sn.toLowerCase())+'.'"
             "+(a?' <a href=\"'+a.getAttribute('href')+'\">What earns and what does not at '+esc(n)+'</a>.':'')+pitch(n,lt);"
@@ -5395,16 +5404,18 @@ def rh_lookup_html(newest, first):
             f'<datalist id="rh-names"></datalist><p id="rh-out" aria-live="polite" style="margin:.25rem 0 0"></p></div>'
             "<script>document.addEventListener('DOMContentLoaded',function(){var t=document.getElementById('rh-all'),b=document.getElementById('rh-look');if(!t||!b)return;"
             "var q=document.getElementById('rh-q'),o=document.getElementById('rh-out'),d=document.getElementById('rh-names'),m={},sent={};"
-            "[].forEach.call(t.tBodies[0].rows,function(r){var c=r.cells,n=c[0].textContent.trim();m[n.toLowerCase()]=r;"
+            + LOOKUP_KEY_JS +
+            "[].forEach.call(t.tBodies[0].rows,function(r){var c=r.cells,n=c[0].textContent.trim();m[key(n)]=r;m[key(n.replace(/&/g,''))]=r;"
             "var op=document.createElement('option');op.value=n;d.appendChild(op);});b.hidden=false;"
             "function esc(x){return x.replace(/[&<>\"]/g,function(ch){return{'&':'&amp;','<':'&lt;','>':'&gt;','\"':'&quot;'}[ch];});}"
             + lookup_pitch_js() +
-            "function show(){var v=q.value.trim().toLowerCase(),r=m[v];if(!r){var k=Object.keys(m).filter(function(x){return v.length>1&&x.indexOf(v)===0;});"
-            "r=k.length===1?m[k[0]]:null;}if(!r){o.textContent=v.length>1?'Pick a store from the list as you type.':'';return;}"
+            "function show(){var r=pickrow(q.value,m,o);if(!r)return;"
             "var c=r.cells,n=c[0].textContent.trim(),a=c[0].querySelector('a'),lt=c[1].textContent.trim(),hi=c[2].textContent.trim(),"
-            "hv=hi.replace(/ \\(.*$/,''),at=(lt===hv);"
-            "o.innerHTML='<strong>'+esc(n)+'</strong>: '+esc(lt)+' today. Highest we have read: '+esc(hi)+'. '+(at?'Today matches the highest reading so far.':'Today is not its highest reading so far.')"
-            "+' Changed '+esc(c[4].textContent.trim())+(c[4].textContent.trim()==='1'?' time in ':' times in ')+esc(c[5].textContent.trim())+' days read.'+(a?' <a href=\"'+a.getAttribute('href')+'\">What earns and what does not at '+esc(n)+'</a>.':'')+pitch(n,lt);"
+            "hv=hi.replace(/ \\(.*$/,''),at=(lt===hv),"
+            "no=/^none$/i,never=no.test(lt)&&no.test(hv);"
+            "o.innerHTML='<strong>'+esc(n)+'</strong>: '+(never?'Rakuten shows no cash back there today, and showed none on any day we have read it ('+esc(c[5].textContent.trim())+' so far).':"
+            "(no.test(lt)?'no cash back':esc(lt))+' today. Highest we have read: '+esc(hi)+'. '+(at?'Today matches the highest reading so far.':'Today is not its highest reading so far.')"
+            "+' Changed '+esc(c[4].textContent.trim())+(c[4].textContent.trim()==='1'?' time in ':' times in ')+esc(c[5].textContent.trim())+' days read.')+(a?' <a href=\"'+a.getAttribute('href')+'\">What earns and what does not at '+esc(n)+'</a>.':'')+pitch(n,lt);"
             "if(!sent[n]){sent[n]=1;try{if(window.gtag)gtag('event','store_lookup',{store:n,at_high:at?'yes':'no',page_path:location.pathname});}catch(e){}}}"
             "q.addEventListener('input',show);q.addEventListener('change',show);});</script>")
 
