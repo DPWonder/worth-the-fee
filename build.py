@@ -5443,8 +5443,9 @@ def rate_history_page():
         name = esc(store)
         if page_slug(store):
             name = f'<a href="{BASE}{page_slug(store)}/">{name}</a>'
-        trs += (f"<tr><td>{name}</td><td>{esc(h[-1][1])}</td><td>{esc(hi[1])} ({nice(hi[0])})</td>"
-                f"<td>{esc(h[0][1])} ({nice(h[0][0])})</td><td>{changes}</td><td>{len(h)}</td></tr>")
+        nb = lambda d: nice(d).replace(" ", "&nbsp;")   # owner 2026-12-27: "(Dec" and "14)" stood on two lines on a phone
+        trs += (f"<tr><td>{name}</td><td>{esc(h[-1][1])}</td><td>{esc(hi[1])} ({nb(hi[0])})</td>"
+                f"<td>{esc(h[0][1])} ({nb(h[0][0])})</td><td>{changes}</td><td>{len(h)}</td></tr>")
     first, last = date.fromisoformat(days[0]), date.fromisoformat(days[-1])
     # the short answer, the widest swings and the questions: all computed from the file on every build
     full = lambda d: date.fromisoformat(d).strftime("%B %-d, %Y")
