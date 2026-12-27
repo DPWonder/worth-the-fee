@@ -34,6 +34,8 @@ From the companies' help pages and Mozilla's listings, read between November 21 
 
 None is a copy of Honey. If the coupon box is all you want and you like Honey, the plain answer is to keep it in Chrome, Edge, Safari or Opera and shop there.
 
+If you only want to know whether a shop pays cash back, you need no extension at all: [one bookmark shows it](/cash-back-button/), in Firefox too, though some shops' pages block it.
+
 ## What a new member gets
 
 Honey's points do not move to another company. A new account can bring a joining bonus, though, if you have never had one there:

@@ -39,6 +39,7 @@ import extras_nofee
 import extras_ext
 import extras_newyear
 import extras_honey
+import extras_button
 import extras_saleday
 import next_terms
 import raises
@@ -6535,7 +6536,7 @@ var h=location.hash.replace('#','');draw(D[h]?h:'amex');
                 "What Worth the Fee collects about visitors and what it does not.", f"""
 <p class="lede">Short version: we do not ask for your name, we do not run ads, and we do not sell data.</p>
 <h2>What this site collects</h2>
-<ul><li><strong>Visit statistics.</strong> We count page views and clicks on referral buttons so we know which pages are useful. If an analytics service is in use, it is named below.</li>
+<ul><li><strong>Visit statistics.</strong> We count page views and clicks on referral buttons so we know which pages are useful. When a referral address of ours is opened from somewhere else, we count that opening and the website it came from, without anything about the visitor. If you use our <a href="{BASE}cash-back-button/">cash back button</a>, it sends the name of the shop's website and nothing else from that page. If an analytics service is in use, it is named below.</li>
 <li><strong>Email you send us.</strong> If you write to {EMAIL}, we keep your message so we can reply.</li>
 <li><strong>Rate alerts, if you ask for one.</strong> Many store pages can send you an email when Rakuten's rate at that store goes up. We then keep your email address, the store, the page and the day you asked, what you said you are buying if you chose something, and the last rate we wrote to you about. Nothing else is sent before you press Confirm in our first email. The address is used for these alerts only and given to nobody. Every alert has a link that stops it. Stopping it keeps the entry, so that we do not write again; to have it deleted, write to {EMAIL}.</li></ul>
 <p>We have no accounts, no comment forms and no newsletter.</p>
@@ -6581,7 +6582,13 @@ b.addEventListener('click',function(){{try{{localStorage.setItem('wtf_noga','1')
         url = esc(v["url"])
         # 2026-12-24: the jump is the first thing in the file, before any style or counter: the press was counted on the page it came from (referral_click). What stands
         # below shows only when a visitor is still here after 2.5 seconds (a very slow line, or the App Store's question).
-        jump = "" if k in LINK_DOWN else f'<script>location.replace({json.dumps(v["url"])})</script><noscript><meta http-equiv="refresh" content="0;url={url}"></noscript>\n'
+        # 2026-12-27: 24 odd accounts appeared at one programme overnight and nobody could say by which road. An opening that does not come from a page of ours is counted
+        # as "go_direct" with the link's name and the host it came from: one fixed number for everybody instead of a visitor's own, so nothing about a person is kept.
+        # It is handed over while leaving and delays nothing; off for people who switched analytics off or send Global Privacy Control.
+        road = (r"""try{var h="";try{h=new URL(document.referrer).hostname}catch(z){}if(!/(^|\.)itsworththefee\.com$/.test(h)&&/(^|\.)itsworththefee\.com$/.test(location.hostname)"""
+                r"""&&!navigator.globalPrivacyControl&&!localStorage.getItem("wtf_noga"))navigator.sendBeacon("https://www.google-analytics.com/g/collect?v=2&tid=G-RQB06CSYNM&cid=1.1&sid=1&en=go_direct"""
+                f"""&dl="+encodeURIComponent(location.origin+"/go/{k}/")+"&ep.link={k}&ep.from="+encodeURIComponent(h||"none"))}}catch(e){{}}""")
+        jump = "" if k in LINK_DOWN else f'<script>{road}location.replace({json.dumps(v["url"])})</script><noscript><meta http-equiv="refresh" content="0;url={url}"></noscript>\n'
         if k == "amex":   # 2026-12-24, the owner's decision: without a referrer a private Safari tab shows Amex's page the whole address, code included; with one it shows an error
             jump = '<meta name="referrer" content="no-referrer">\n' + jump
         page = f"""<!doctype html><html lang="en"><head><meta charset="utf-8">
@@ -6823,6 +6830,7 @@ b.addEventListener('click',function(){{try{{localStorage.setItem('wtf_noga','1')
     print(f"browser extensions that pay: {extras_ext.place()}")   # after every line that looks for its place beside the join button: its cards take the order tips in
     print(f"New Year's sale: {extras_newyear.place()}")
     print(f"Honey leaves Firefox, sentence on the home page: {extras_honey.place(extras_newyear.x._b())}")
+    print(f"Cash back button: {extras_button.place()}")
     print(f"Sale day: {extras_saleday.place()}")
     print(f"Button: {extras_saleday.button_up()}")
     # the pages whose built HTML differs from the copy last published: the only ones search engines are told about
