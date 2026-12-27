@@ -31,15 +31,15 @@ The one fee in the terms is for an inactive account. If you have not shopped or 
 
 A free account is worth what it pays back. This table uses the rates this site's daily tracker read on Rakuten's store pages, on a $50 order of items that earn the full rate. Many stores list some categories at lower rates; Macy's, for example, showed 1.5% on mattresses, furniture, electronics and marketplace items on December 2.
 
-| Where | Rate read December 26 | Cash back on $50 | With the $50 for a new member |
+| Where | Rate read December 27 | Cash back on $50 | With the $50 for a new member |
 |---|---|---|---|
-| Clinique | 10% | $5 | $55 |
-| Macy's | 10% | $5 | $55 |
-| Under Armour | 10% | $5 | $55 |
+| Clinique | 2% | $1 | $51 |
 | Kate Spade | 2% | $1 | $51 |
+| Macy's | 2% | $1 | $51 |
 | Nike | 2% | $1 | $51 |
 | PetSmart | 2% | $1 | $51 |
 | Sephora | 2% | $1 | $51 |
+| Under Armour | 2% | $1 | $51 |
 | Target | 1% | $0.50 | $50.50 |
 | Home Depot | none | $0 | no bonus: nothing earned |
 | Walmart | none | $0 | no bonus: nothing earned |
@@ -63,7 +63,7 @@ Stores pay Rakuten a commission when it sends them a shopper who buys. Rakuten k
 
 **Your data.** Rakuten's terms say the browser extension collects information on the pages you visit and on search results pages, whether or not you are interacting with it. That is how it shows offers. What is collected and how to limit it is covered on [the extension and your privacy](/rakuten-browser-extension-safe-privacy/). Rakuten's home page says it does not sell personal data to data brokers, may share limited information with advertising partners, and lets you opt out of that sharing. You can earn without the extension by starting at Rakuten.com each time.
 
-**The wait.** Cash back starts as pending. Rakuten's confirmation and payment pages say online and in-store cash back typically takes 3 to 14 weeks to be confirmed; its tracking page says 3 to 17 weeks. Confirmed cash back is sent on February 15, May 15, August 15 and November 15. An order made on December 26, 2026 is paid by May 15, 2027 if the store confirms it in 3 weeks, and by August 15, 2027 if it takes 14. By Rakuten's help page one confirmed in 3 weeks could be in the payment of February 15, 2027; its blog counts only what is confirmed by December 31 for that one. See [when Rakuten pays](/rakuten-when-do-you-get-paid/). Rakuten also lets members redeem a confirmed balance of at least $5 for a gift card without waiting for a payment date.
+**The wait.** Cash back starts as pending. Rakuten's confirmation and payment pages say online and in-store cash back typically takes 3 to 14 weeks to be confirmed; its tracking page says 3 to 17 weeks. Confirmed cash back is sent on February 15, May 15, August 15 and November 15. An order made on December 27, 2026 is paid by May 15, 2027 if the store confirms it in 3 weeks, and by August 15, 2027 if it takes 14. By Rakuten's help page one confirmed in 3 weeks could be in the payment of February 15, 2027; its blog counts only what is confirmed by December 31 for that one. See [when Rakuten pays](/rakuten-when-do-you-get-paid/). Rakuten also lets members redeem a confirmed balance of at least $5 for a gift card without waiting for a payment date.
 
 **The minimum.** The help page says you need $5 or more in confirmed cash back to be paid. The terms put the minimum at $5.00 since their December 10, 2026 update (it was $5.01). Either way, a smaller balance is not lost: it carries over to the next payment date.
 

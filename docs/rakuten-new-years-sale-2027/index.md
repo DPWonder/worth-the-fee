@@ -4,68 +4,62 @@ Source: https://itsworththefee.com/rakuten-new-years-sale-2027/
 Facts checked: 2026-12-26
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-Rakuten's promotions page does not name a New Year's sale yet: on December 26, 2026 its first heading reads "The deals are still here! Shop 10% Cash Back", with an end date of December 26, 2026. Waiting is a guess, so look at your store: of 414 stores read on December 26, 2026, 182 had paid more on at least one morning since December 1, and 232 had not. Dyson shows 1% and showed 20% on December 13; iHerb shows 2% and showed 20% on December 6; Under Armour shows 10% and showed 20% on December 3.
+Rakuten's promotions page does not name a New Year's sale yet: on December 27, 2026 its first heading reads "Shop extra Cash Back for a limited time". Waiting is a guess, so look at your store: of 414 stores read on December 27, 2026, 232 had paid more on at least one morning since December 1, and 182 had not. Dyson shows 1% and showed 20% on December 13; Under Armour shows 2% and showed 20% on December 3; iHerb shows 6% and showed 20% on December 6.
 
 This page is information, not financial advice. This site has read the rates at Rakuten, a free cash back site, every morning since November 24, 2026. It can say what a store paid and pays; it cannot say what a store will pay on New Year's Eve or New Year's Day.
 
 ## What people buy at New Year, and what it pays back today
 
-| Store | December 26 | Highest since December 1 | Mornings with a higher rate |
+| Store | December 27 | Highest since December 1 | Mornings with a higher rate |
 |---|---|---|---|
-| [Saatva](/rakuten-saatva-cash-back-how-it-works/) | 10% | Today's | 0 of 24 |
-| [Nectar](/rakuten-nectar-cash-back-how-it-works/) | 5% | 10%, Dec 7 | 1 of 24 |
-| Sleep Number | 2% | 10%, Dec 14 | 6 of 23 |
-| [Casper](/rakuten-casper-cash-back-how-it-works/) | 2% | 4%, Dec 4 | 14 of 24 |
-| [Tempur-Pedic](/rakuten-tempur-pedic-cash-back-how-it-works/) | 3% | Today's | 0 of 24 |
-| Purple | 2% | Today's | 0 of 24 |
-| Avocado Green Mattress | 2% | Today's | 0 of 23 |
-| [iHerb](/rakuten-iherb-cash-back-how-it-works/) | 2% | 20%, Dec 6 | 5 of 25 |
-| [GNC](/rakuten-gnc-cash-back-how-it-works/) | 2% | 10%, Dec 14 | 2 of 25 |
-| Peloton | 2% | Today's | 0 of 24 |
-| Garmin | 2% | Today's | 0 of 25 |
-| Brooks Running | 10% | Today's | 0 of 24 |
-| [Hoka](/rakuten-hoka-cash-back-how-it-works/) | 3% | 10%, Dec 14 | 3 of 25 |
-| [Nike](/rakuten-nike-cash-back-how-it-works/) | 2% | 10%, Dec 14 | 17 of 25 |
-| [Adidas](/rakuten-adidas-cash-back-how-it-works/) | up to 10% | Today's | 0 of 25 |
-| [Under Armour](/rakuten-under-armour-cash-back-how-it-works/) | 10% | 20%, Dec 3 | 3 of 25 |
-| Athleta | 2% | 10%, Dec 14 | 7 of 25 |
-| Gymshark | 2% | Today's | 0 of 23 |
-| [Dyson](/rakuten-dyson-cash-back-how-it-works/) | 1% | 20%, Dec 13 | 18 of 25 |
-| SharkNinja | 2% | 10%, Dec 14 | 8 of 24 |
-| iRobot | 2% | 10%, Dec 14 | 2 of 24 |
-| KitchenAid | 10% | Today's | 0 of 24 |
-| [Expedia](/rakuten-expedia-booking-com-cash-back/) | up to 10% | Today's | 0 of 25 |
-| [Hotels.com](/rakuten-hotels-com-cash-back-how-it-works/) | up to 10% | Today's | 0 of 25 |
-| [Booking.com](/rakuten-expedia-booking-com-cash-back/) | up to 5% | up to 8%, Dec 25 | 19 of 25 |
-| [Vrbo](/rakuten-vrbo-cash-back-how-it-works/) | 3% | up to 10%, Dec 14 | 8 of 25 |
-| [TurboTax](/rakuten-turbotax-cash-back-how-it-works/) | 5% | Today's | 0 of 25 |
-| [Staples](/rakuten-staples-cash-back-how-it-works/) | 2% | up to 10%, Dec 14 | 10 of 25 |
-| [Office Depot](/rakuten-office-depot-cash-back-how-it-works/) | 2% | up to 10%, Dec 14 | 5 of 25 |
-| [Blue Apron](/rakuten-blue-apron-cash-back-how-it-works/) | 20% | Today's | 0 of 24 |
+| [Saatva](/rakuten-saatva-cash-back-how-it-works/) | 2% | 10%, Dec 26 | 6 of 25 |
+| [Nectar](/rakuten-nectar-cash-back-how-it-works/) | 5% | 10%, Dec 7 | 1 of 25 |
+| Sleep Number | 2% | 10%, Dec 14 | 6 of 24 |
+| [Casper](/rakuten-casper-cash-back-how-it-works/) | 2% | 4%, Dec 4 | 14 of 25 |
+| [Tempur-Pedic](/rakuten-tempur-pedic-cash-back-how-it-works/) | 3% | Today's | 0 of 25 |
+| Purple | 2% | Today's | 0 of 25 |
+| Avocado Green Mattress | 2% | Today's | 0 of 24 |
+| [iHerb](/rakuten-iherb-cash-back-how-it-works/) | 6% | 20%, Dec 6 | 5 of 26 |
+| [GNC](/rakuten-gnc-cash-back-how-it-works/) | 2% | 10%, Dec 14 | 2 of 26 |
+| Peloton | 2% | Today's | 0 of 25 |
+| Garmin | 2% | Today's | 0 of 26 |
+| Brooks Running | 2% | 10%, Dec 26 | 3 of 25 |
+| [Hoka](/rakuten-hoka-cash-back-how-it-works/) | 3% | 10%, Dec 14 | 3 of 26 |
+| [Nike](/rakuten-nike-cash-back-how-it-works/) | 2% | 10%, Dec 14 | 17 of 26 |
+| [Adidas](/rakuten-adidas-cash-back-how-it-works/) | up to 4% | up to 10%, Dec 26 | 15 of 26 |
+| [Under Armour](/rakuten-under-armour-cash-back-how-it-works/) | 2% | 20%, Dec 3 | 22 of 26 |
+| Athleta | 2% | 10%, Dec 14 | 7 of 26 |
+| Gymshark | 2% | Today's | 0 of 24 |
+| [Dyson](/rakuten-dyson-cash-back-how-it-works/) | 1% | 20%, Dec 13 | 18 of 26 |
+| SharkNinja | 2% | 10%, Dec 14 | 8 of 25 |
+| iRobot | 2% | 10%, Dec 14 | 2 of 25 |
+| KitchenAid | 3% | 10%, Dec 26 | 8 of 25 |
+| [Expedia](/rakuten-expedia-booking-com-cash-back/) | up to 3% | up to 10%, Dec 26 | 9 of 26 |
+| [Hotels.com](/rakuten-hotels-com-cash-back-how-it-works/) | up to 3% | up to 10%, Dec 26 | 9 of 26 |
+| [Booking.com](/rakuten-expedia-booking-com-cash-back/) | up to 8% | Today's | 0 of 26 |
+| [Vrbo](/rakuten-vrbo-cash-back-how-it-works/) | 3% | up to 10%, Dec 14 | 8 of 26 |
+| [TurboTax](/rakuten-turbotax-cash-back-how-it-works/) | 5% | Today's | 0 of 26 |
+| [Staples](/rakuten-staples-cash-back-how-it-works/) | 2% | up to 10%, Dec 14 | 10 of 26 |
+| [Office Depot](/rakuten-office-depot-cash-back-how-it-works/) | 2% | up to 10%, Dec 14 | 5 of 26 |
+| [Blue Apron](/rakuten-blue-apron-cash-back-how-it-works/) | 20% | Today's | 0 of 25 |
 
 The rates are those shown to a visitor who is not signed in. A member can see another one, and the rate on the store's Rakuten page when you press through to the store is the one that counts. "Up to" means that some items pay less.
 
 ## Stores that a sale has lifted this morning
 
-61 stores showed 5% or more on December 26, 2026, had not paid more since December 1, and had stood at that rate on fewer than half of the mornings. The 15 highest:
+9 stores showed 5% or more on December 27, 2026, had not paid more since December 1, and had stood at that rate on fewer than half of the mornings.
 
-| Store | December 26 | Mornings at this rate before |
+| Store | December 27 | Mornings at this rate before |
 |---|---|---|
-| [McAfee](/rakuten-mcafee-cash-back-how-it-works/) | 95% | 9 of 24 |
-| [Norton](/rakuten-norton-cash-back-how-it-works/) | 80% | 4 of 24 |
-| Meta | 20% | 5 of 23 |
-| [Ace Hardware](/rakuten-ace-hardware-cash-back-how-it-works/) | 10% | 2 of 25 |
-| [Adidas](/rakuten-adidas-cash-back-how-it-works/) | up to 10% | 9 of 25 |
-| Altra | 10% | 1 of 23 |
-| At Home | 10% | 1 of 24 |
-| [Backcountry](/rakuten-backcountry-cash-back-how-it-works/) | 10% | 2 of 25 |
-| [Bass Pro Shops](/rakuten-bass-pro-shops-cash-back-how-it-works/) | 10% | 2 of 23 |
-| [Best Buy](/rakuten-best-buy-cash-back-how-it-works/) | up to 10% | 3 of 25 |
-| Birkenstock | 10% | 3 of 24 |
-| [Bobbi Brown](/rakuten-bobbi-brown-cash-back-how-it-works/) | 10% | 3 of 24 |
-| Brooks Running | 10% | 2 of 24 |
-| [Cabela's](/rakuten-cabelas-cash-back-how-it-works/) | 10% | 2 of 25 |
-| [Canon](/rakuten-canon-cash-back-how-it-works/) | 10% | 3 of 24 |
+| [McAfee](/rakuten-mcafee-cash-back-how-it-works/) | 95% | 10 of 25 |
+| Meta | 20% | 6 of 24 |
+| [Best Buy](/rakuten-best-buy-cash-back-how-it-works/) | up to 10% | 4 of 26 |
+| [e.l.f. Cosmetics](/rakuten-e-l-f-cosmetics-cash-back-how-it-works/) | 10% | 7 of 25 |
+| The Bouqs | 8.5% | 9 of 25 |
+| Agoda | 6% | 7 of 25 |
+| Sperry | 6% | 9 of 25 |
+| Callaway Golf | 5% | 4 of 25 |
+| Dansko | 5% | 5 of 24 |
 
 A raised rate can end overnight. How long they have lasted so far, store by store, is on [how long each Rakuten rate has lasted](/how-long-has-each-rakuten-rate-lasted/).
 
@@ -85,7 +79,7 @@ The page changes by itself after each morning's reading. Whether a sale is on ac
 ## Quick answers
 
 **Is Rakuten having a New Year's sale?**
-Rakuten's promotions page does not name a New Year's sale yet: on December 26, 2026 its first heading reads "The deals are still here! Shop 10% Cash Back", with an end date of December 26, 2026.
+Rakuten's promotions page does not name a New Year's sale yet: on December 27, 2026 its first heading reads "Shop extra Cash Back for a limited time".
 
 **Do Rakuten rates go up on New Year's Day?**
 Not known in advance. Our daily readings start on November 24, 2026, so they hold no earlier New Year. The table above shows each store's highest rate since December 1.

@@ -1,15 +1,16 @@
-# Rakuten NARS cash back today: 10%
+# Rakuten NARS cash back today: 6%
 
 Source: https://itsworththefee.com/rakuten-nars-cash-back-how-it-works/
-Rates read: 2026-12-26
+Rates read: 2026-12-27
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On December 26, 2026, Rakuten's page for NARS showed 10% cash back. In our 25 daily readings since Dec 2 it has ranged from 2% to 15% (the high last seen Dec 21). BeFrugal's page for NARS showed 6% cash back the same morning, for up to $120 of a new member's first order, then 1%.
+On December 27, 2026, Rakuten's page for NARS showed 6% cash back. In our 26 daily readings since Dec 2 it has ranged from 2% to 15% (the high last seen Dec 21). BeFrugal's page for NARS showed 6% cash back the same morning, for up to $120 of a new member's first order, then 1%.
 
 ## Every reading of NARS
 
 | Day read | Headline rate |
 |---|---|
+| 2026-12-27 | 6% |
 | 2026-12-26 | 10% |
 | 2026-12-25 | 6% |
 | 2026-12-24 | 6% |
@@ -38,9 +39,9 @@ On December 26, 2026, Rakuten's page for NARS showed 10% cash back. In our 25 da
 
 ## Does a first order at NARS count toward Rakuten's $50 bonus?
 
-**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed 10% at NARS on December 26, 2026: a $100 order earns $10.00 in cash back and more than covers the $50 to spend. What earns nothing does not count toward the bonus. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
+**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed 6% at NARS on December 27, 2026: a $100 order earns $6.00 in cash back and more than covers the $50 to spend. What earns nothing does not count toward the bonus. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
 
-**The card you pay with adds to the cash back.** On a $100 order started at Rakuten, its 10% (December 26) is $10. A card that pays 3% back online adds $3; if yours already pays 2%, the gain is only $1.
+**The card you pay with adds to the cash back.** On a $100 order started at Rakuten, its 6% (December 27) is $6. A card that pays 3% back online adds $3; if yours already pays 2%, the gain is only $1.
 
 [Amex's Blue Cash Everyday](/amex-blue-cash-referral-link-december-2026/) pays 3% with no annual fee, on up to $6,000 a year of what Amex counts as U.S. online retail (AwardWallet's list, December 23, 2026). Rakuten's own Amex card adds 4% on Rakuten orders. We earn only if you get the first through our link.
 
@@ -49,13 +50,13 @@ On December 26, 2026, Rakuten's page for NARS showed 10% cash back. In our 25 da
 ## Quick answers
 
 **What is the Rakuten cash back rate at NARS today?**
-On December 26, 2026, Rakuten's page for NARS showed 10% cash back. In our 25 daily readings since Dec 2 it has ranged from 2% to 15% (the high last seen Dec 21). BeFrugal's page for NARS showed 6% cash back the same morning, for up to $120 of a new member's first order, then 1%.
+On December 27, 2026, Rakuten's page for NARS showed 6% cash back. In our 26 daily readings since Dec 2 it has ranged from 2% to 15% (the high last seen Dec 21). BeFrugal's page for NARS showed 6% cash back the same morning, for up to $120 of a new member's first order, then 1%.
 
 **What is the highest Rakuten rate NARS has shown?**
-The highest of our 25 daily readings since December 2, 2026 is 15% cash back, last seen December 21, 2026. The lowest is 2% cash back, last seen December 13, 2026.
+The highest of our 26 daily readings since December 2, 2026 is 15% cash back, last seen December 21, 2026. The lowest is 2% cash back, last seen December 13, 2026.
 
 **How often does the Rakuten rate at NARS change?**
-In 25 daily readings since December 2, 2026, the headline changed 5 times. It has shown 10% cash back since December 26, 2026.
+In 26 daily readings since December 2, 2026, the headline changed 6 times. It has shown 6% cash back since December 27, 2026.
 
 ## Sources
 

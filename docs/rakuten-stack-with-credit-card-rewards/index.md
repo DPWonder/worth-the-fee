@@ -27,12 +27,12 @@ Rakuten is paid by the store for sending you there, and shares part of that with
 
 ## Worked examples at today's rates
 
-The Rakuten rates below are the ones its store pages showed on the morning of December 26, 2026, on a $200 order. A card adds its own layer on top: at an assumed 2%, $4.00 on the same $200, whatever the store. Use your own card's rate.
+The Rakuten rates below are the ones its store pages showed on the morning of December 27, 2026, on a $200 order. A card adds its own layer on top: at an assumed 2%, $4.00 on the same $200, whatever the store. Use your own card's rate.
 
-| Where | Rate read December 26 | Cash back on $200 | With the $50 for a new member |
+| Where | Rate read December 27 | Cash back on $200 | With the $50 for a new member |
 |---|---|---|---|
-| Macy's | 10% | $20 | $70 |
 | Kohl's | 2% | $4 | $54 |
+| Macy's | 2% | $4 | $54 |
 | Nike | 2% | $4 | $54 |
 | Ulta | 2% | $4 | $54 |
 | Target | 1% | $2 | $52 |
@@ -49,7 +49,7 @@ This is the part most likely to go wrong. Rakuten's terms say that if you use co
 
 Where the two cannot be had together, [promo code or cash back?](/promo-code-or-cash-back/) works out for your store, code and order which is more.
 
-Each store's rules are behind "See all Terms & Exclusions" on its Rakuten page, and they differ. The terms line above was re-read on December 1, 2026; the store rules below are from each page's terms as they stood on December 26, 2026, except the line on Macy's promo codes, which its page's questions and answers gave on November 24, 2026:
+Each store's rules are behind "See all Terms & Exclusions" on its Rakuten page, and they differ. The terms line above was re-read on December 1, 2026; the store rules below are from each page's terms as they stood on December 27, 2026, except the line on Macy's promo codes, which its page's questions and answers gave on November 24, 2026:
 
 | Store | What its Rakuten page says |
 |---|---|

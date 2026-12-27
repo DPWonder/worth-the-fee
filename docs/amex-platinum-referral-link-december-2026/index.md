@@ -14,8 +14,7 @@ Six of the Platinum Card's credits are counted here; memberships and the Oura ri
 
 | Approved by | At most | Which credits, and what each needs first |
 |---|---|---|
-| December 26 | $735 | Hotel $300: prepaid, through Amex Travel. Airline fees $200: pick the airline first; not tickets. Resy $100, lululemon $75 and streaming $25: enroll first. Uber Cash $35: can take 48 hours to appear |
-| December 29 | $500 | Hotel $300, Resy $100, lululemon $75, streaming $25, each as above. Airline fees and Uber Cash could come too late |
+| December 29 | $500 | Hotel $300: prepaid, through Amex Travel. Resy $100, lululemon $75 and streaming $25: enroll first. Airline fees and Uber Cash could come too late |
 | December 31 | $300 | The hotel alone, booked prepaid through Amex Travel that day. Doctor of Credit says to book before the 31st. The stay can be later |
 | Later | $0 | Nothing of 2026 |
 
