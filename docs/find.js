@@ -169,7 +169,7 @@
     try { if (sessionStorage.getItem('wtf_bar_x')) return; } catch (e) {}
     var run = function () {
       try {
-        var a = document.querySelector('main a.btn[data-go]');
+        var a = document.querySelector(document.querySelector('.offnow') ? 'main a.btn[data-go]:not([data-go="capitaloneshopping"])' : 'main a.btn[data-go]');
         if (!a || a.getBoundingClientRect().top < window.innerHeight) return;
         var st = document.createElement('style');
         st.textContent = '.joinbar{position:fixed;left:0;right:0;bottom:0;z-index:49;background:#fff;border-top:1px solid #cfcfcf;box-shadow:0 -2px 12px rgba(0,0,0,.1);padding:8px 10px;display:flex;align-items:center;gap:8px;font-size:12px;line-height:1.3;color:#444}.joinbar .btn{flex:0 1 auto;min-width:0;margin:0;white-space:normal;text-align:center}.joinbar span{flex:1 1 84px;min-width:0}.joinbar button{flex:0 0 32px;padding:0;font:inherit;font-size:20px;line-height:1;width:32px;height:32px;border:0;background:none;color:#444;cursor:pointer}@media(max-width:480px){.joinbar{flex-wrap:wrap;gap:6px 8px}.joinbar span{order:-2;flex:1 1 200px}.joinbar button{order:-1}.joinbar .btn{flex:1 1 100%}}';

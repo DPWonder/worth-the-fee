@@ -41,6 +41,7 @@ import extras_newyear
 import extras_honey
 import extras_button
 import extras_firstorder
+import extras_paused
 import extras_saleday
 import next_terms
 import raises
@@ -6630,7 +6631,9 @@ b.addEventListener('click',function(){{try{{localStorage.setItem('wtf_noga','1')
             head, why, home, label = PAUSED[k]
             page = re.sub(r'(?s)<div class="go">.*?</div>', lambda m:
                           f'<div class="go"><h1>{esc(head)}</h1><p>{esc(why.format(day=LINK_DOWN[k]))}</p>'
-                          f'<a class="btn" href="{BASE}rakuten-cash-back-rates-today-by-store/">See what your store pays at Rakuten today</a>'
+                          + ("<p>Open now: Rakuten gives a new member who joins through a member's link $50 after $50 of qualifying purchases within 90 days. Last day to join: December 31, 2026.</p>" if date.today().isoformat() <= "2026-12-31" else "") +
+                          f'<a class="btn" rel="sponsored nofollow" data-go="rakuten" data-pos="paused" href="{BASE}go/rakuten/">{esc(LINKS["rakuten"]["button"])}</a><p><small>Referral link: we earn if you sign up.</small></p>'
+                          f'<p><a href="{BASE}rakuten-cash-back-rates-today-by-store/">See what your store pays at Rakuten today</a></p>'
                           f'<p><a rel="nofollow" href="{home}">{esc(label)}</a>. We earn nothing there.</p></div>', page, count=1).replace(f"<title>Opening {esc(v['name'])}</title>", f"<title>{esc(head)}</title>")
         elif k in LINK_DOWN:
             page = re.sub(r'(?s)<div class="go">.*?</div>', lambda m:
@@ -6868,6 +6871,7 @@ b.addEventListener('click',function(){{try{{localStorage.setItem('wtf_noga','1')
     print(f"Cash back button: {extras_button.place()}")
     print(f"Sale day: {extras_saleday.place()}")
     print(f"Button: {extras_saleday.button_up()}")
+    print(f"Paused link: {extras_paused.place({k: LINK_DOWN[k] for k in PAUSED})}")
     print(f"First order: {extras_firstorder.place()}")   # last: it only adds one script to pages that carry a Rakuten button
     # the pages whose built HTML differs from the copy last published: the only ones search engines are told about
     changed = [u for u, _ in urls if before.get(u + "index.html") != _blob_id((OUT / u / "index.html").read_bytes())]
