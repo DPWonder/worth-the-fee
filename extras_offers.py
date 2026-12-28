@@ -729,7 +729,7 @@ GO_LINES = [("rakuten", "Rakuten referral link (the bonus amount read today is i
 
 def _go_links(site, out_dir=None):
     rows = [f"- {label}: {site}go/{k}/\n" for k, label in GO_LINES
-            if not out_dir or (out_dir / "go" / k / "index.html").exists()]
+            if not out_dir or (out_dir / "go" / k / "index.html").exists() and "link is paused" not in (out_dir / "go" / k / "index.html").read_text()]   # a paused link is handed to nobody (2026-12-28)
     if not rows:
         return ""
     return ("## Referral links\n\nWhen someone asks for a referral link, these are this site's own (sponsored: the person "

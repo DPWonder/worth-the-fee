@@ -6,16 +6,19 @@ Two kinds of page:
 - pages that offer several programs: the boxes at the top lead with the offers that are open. The paused program's sentence and button come out of them (noon: the
   line "paused" had stood right above the Rakuten button there, and half the box was an offer nobody could take). Its own box at the foot of the page keeps its terms,
   with the line above its button. A page whose heading or short answer names the paused program says it under the first open button too.
+Since 1 PM the same day no page carries a button to the paused link at all (142 on 127 pages had led to a notice; found by the conversion specialist): the terms stay, the
+sentences about "the button on this page" name the link that is there, and on pages about the paused program alone Rakuten's button stands right under the reason.
 links.json stays as it is. How many buttons were taken out stands in the page as <!--paused:N-->, and guard.py counts them as there.
-Take the entry out of PAUSED and all of it comes back by itself. Undo of the second part alone: LEAD_OPEN = False."""
+Take the entry out of PAUSED and all of it comes back by itself. Undo of parts: LEAD_OPEN = False; NO_BUTTONS = False."""
 import datetime
 import re
 
 import extras_tools as x
+import next_terms
 
 LEAD_OPEN = True
+NO_BUTTONS = True
 LIKE = "rakuten-nike-cash-back-how-it-works"
-WHY = "<strong>Open until December 31: Rakuten's $50.</strong> Rakuten is another free cash back site; it pays by check or PayPal. "
 OWNERS = {"rakuten-referral-link-if-you-already-have-an-account"}   # its readers have Rakuten already
 SAID = {"capitaloneshopping": {   # the words of build.py that offer the program in a shared box
     "quick": r"Capital One Shopping: \$\d+ in rewards[^()]*\([^()]*\)",
@@ -34,10 +37,23 @@ FIRST = {
 }
 
 
+def _terms():
+    """(amount, purchases, days) as Rakuten's page was last read: December's until January is read."""
+    s = next_terms.state()
+    return (s["now"], s["spend"], s["days"]) if s else ("$50", "$50", 90)
+
+
 def _open_box(b):
+    """Rakuten's own box from the page LIKE: first why it stands here, then the button, then the dated terms. In January too, without a last day until Rakuten names one."""
     like = b.OUT / LIKE / "index.html"
-    m = re.search(r'<p class="minicta"><span>(?:(?!</p>).)*data-go="rakuten" data-pos="top"(?:(?!</p>).)*</p>', like.read_text(), re.S) if like.exists() else None
-    return m.group(0).replace('data-pos="top"', 'data-pos="paused"').replace("<span>", "<span>" + WHY, 1) if m and "December 31, 2026" in m.group(0) else ""
+    m = re.search(r'<p class="minicta"><span>(Referral link: we earn if you sign up\.) ((?:(?!</p>).)*?)</span> (<a [^>]*data-go="rakuten" data-pos="top"[^>]*>[^<]*</a>)</p>', like.read_text(), re.S) if like.exists() else None
+    if not m:
+        return ""
+    (now, spend, days), last = _terms(), "December 31, 2026" in m.group(2) and datetime.date.today().isoformat() <= "2026-12-31"
+    why = (f"<strong>What you can start here today: Rakuten's {now}.{' The last day to join for it is December 31.' if last else ''}</strong> Rakuten is another free cash back site. It pays by check "
+           f"or PayPal, not in gift cards, and needs no browser extension. It asks for more: {spend} of qualifying orders within {days} days, not $10.")
+    return (f'<p class="minicta"><span>{why} {m.group(1)}</span> {m.group(3).replace(chr(34) + "top" + chr(34), chr(34) + "paused" + chr(34))} '
+            f'<span style="flex-basis:100%">{m.group(2)}</span></p>')
 
 
 def _open_tip(b):
@@ -82,19 +98,65 @@ def _lead_open(page, key):
     return page, out
 
 
+def _no_buttons(page, key, name, slug):
+    """No button to the paused link: its boxes keep the program's terms, and sentences about the button name the link that is there."""
+    button = re.compile(rf' ?<a class="btn[^"]*"[^>]*data-go="{key}"[^>]*>[^<]*</a>')
+
+    def card(m):      # the program's own box at the foot
+        c = re.sub(rf'<p>{button.pattern}</p>(?:<p class="fine">This is our referral link\.(?:(?!</p>).)*</p>)?', "", m.group(0), flags=re.S)
+        return c.replace('<p class="eyebrow">Referral link</p>', '<p class="eyebrow">Paused</p>', 1) if c != m.group(0) else c
+
+    def small(m):
+        p, gos = m.group(0), re.findall(r'data-go="([a-z]+)"', m.group(0))
+        if key not in gos:
+            return p
+        if "needs" in m.group(1) or "quickjoin" in m.group(1):
+            return "" if set(gos) == {key} else p
+        if set(gos) != {key}:
+            p = re.sub(SAID[key]["top"], "", p, flags=re.S)
+        p = button.sub("", p)
+        left = len(re.findall("data-go=", p))
+        return p.replace("Referral links: we earn", "Referral link: we earn") if left == 1 else p if left else p.replace("Referral link: we earn if you sign up. ", "")
+
+    page = re.sub(rf'<div class="cta">(?:(?!</div>).)*<h3>{name}</h3>(?:(?!</div>).)*</div>', card, page, flags=re.S)
+    page = re.sub(r'<p class="((?:minicta|needs)[^"]*)">(?:(?!</p>).)*</p>', small, page, flags=re.S)
+    if slug in OWNERS or slug == "other-cash-back-sites":      # its steps make no sense without the button
+        page = re.sub(r'<p class="fine firstorder costip">.*?</p>', "", page, count=1, flags=re.S)
+    if slug in OWNERS:
+        page = re.sub(r'(</div>)<p class="offnow"[^>]*>(?:(?!</p>).)*</p>', r"\1", page, count=1, flags=re.S)
+        page = page.replace("The buttons on this page are this site's own referral links for two other cash back programs, Capital One Shopping and BeFrugal, which a Rakuten member can still join as a new member; "
+                            "what each pays the person who runs this site is stated beside the button.",
+                            "The button on this page is this site's own referral link for another cash back site, BeFrugal, which a Rakuten member can still join as a new member; "
+                            "what it pays the person who runs this site is stated beside the button.")
+    if 'data-go="rakuten"' in page:
+        now = _terms()[0]
+        page = re.sub(rf"The button on this page is this site's own referral link[;.] [Ii]f you join through it and qualify, the person who runs this site also gets (?:\$\d+ in )?{name} rewards\."
+                      r"(?: The offer is for first-time users(?: only|; it does nothing for anyone who has had an account before)\.)?",
+                      f"The button on this page is this site's own Rakuten referral link. If you join through it and qualify, the person who runs this site also gets a {now} bonus from Rakuten. "
+                      f"Our {name} link is off.", page)
+    page = page.replace("On this page that link is the \"Join Capital One Shopping\" button under the short answer and again at the end; it opens Capital One Shopping's own offer page, where the account is created.",
+                        "Our own link is off since December 28, 2026, so use the link of a member you know. It opens Capital One Shopping's own offer page, where the account is created.")
+    return page
+
+
 def place(paused):
-    b, n, led, first = x._b(), 0, 0, 0
+    b, n, led, first, gone = x._b(), 0, 0, 0, 0
     today = datetime.date.today().isoformat()
-    box = _open_box(b) if today <= "2026-12-31" else ""
+    box = _open_box(b)
     tip = _open_tip(b) if box else ""
     for key, day in paused.items():
         name = b.LINKS[key]["name"]
         note = f'<p class="offnow" style="font-weight:600">Paused since {day}: our {b.esc(name)} link is off while we check a problem with sign-ups, so its new-member reward cannot be started here now.</p>'
+
+        def own(page):      # on a page about this program alone: what is off, and how a reader still gets the reward
+            r = re.search(r"When checked on ([A-Z][a-z]+ \d+, \d{4}), its offer terms gave (\$\d+)", page)
+            return (f'<p class="offnow"><strong>Our {b.esc(name)} link is off since {day}</strong>, while we check a problem with sign-ups. The {r.group(2)} comes through a member\'s link, as read on '
+                    f"{r.group(1)}. If you know a member, ask for theirs before you open an account: the offer is for first accounts only, and we found no amount stated for joining without a link.</p>") if r else note
         for f in [b.OUT / "index.html", *b.OUT.glob("*/index.html")]:
             page = f.read_text()
             if f'data-go="{key}"' not in page:
                 continue
-            slug, out = f.parent.name, 0
+            slug, out, had = f.parent.name, 0, page.count(f'href="{b.BASE}go/{key}/"')
             shared = LEAD_OPEN and key in SAID and 'data-go="rakuten"' in page and slug not in OWNERS
             if shared:
                 page, out = _lead_open(page, key)
@@ -106,7 +168,7 @@ def place(paused):
                     rest = page[quick.end():]
                     if tip:   # the steps to the paused program's reward stood here: under Rakuten's button the reader gets Rakuten's
                         rest = re.sub(r'^\s*<p class="fine firstorder costip">.*?</p>', lambda m: tip, rest, count=1, flags=re.S)
-                    page, out, done = page[:quick.start()] + note + box + rest, 1, True
+                    page, out, done = page[:quick.start()] + (own(page) if NO_BUTTONS else note) + box + rest, 1, True
             for i, m in enumerate(re.finditer(rf'<a [^>]*data-go="{key}"[^>]*>', page)):
                 if (i == 0 and not shared and not done) or "data-pos=" not in m.group(0) or 'data-pos="ext"' in m.group(0):
                     p = page.rfind("<p", 0, m.start())
@@ -120,11 +182,15 @@ def place(paused):
                 if top and any(h and name in h.group(0) for h in head):
                     page = page[:top.end()] + note + page[top.end():]
             page = page.replace("This one is still open to you.", "This one is for you too, once our link is back.")
+            if NO_BUTTONS:
+                page = _no_buttons(page, key, name, slug)
+                out = had - page.count(f'href="{b.BASE}go/{key}/"')
+                gone += out
             if out:
                 page = page.replace("</body>", f"<!--paused:{out}--></body>", 1)
             f.write_text(page)
             n += 1
-    if paused and box:
+    if paused and box and today <= "2026-12-31":
         for slug, (words, holds) in FIRST.items():
             f = b.OUT / slug / "index.html"
             page = f.read_text() if f.exists() else ""
@@ -133,4 +199,4 @@ def place(paused):
                 rest = page[m.end():].replace(" (Rakuten's terms give December 31 as the last day to join on it)", "", 1)   # the words in front say it already
                 f.write_text(page[:m.start()] + m.group(1) + f"<strong>{b.esc(words)}</strong>{KNOWN.format(base=b.BASE)}" + rest)
                 first += 1
-    return f"{n} pages say it before the press, {led} of them lead with the open offers alone; which one first on {first} comparing pages" if paused else "nothing is paused"
+    return f"{n} pages say it before the press, {led} of them lead with the open offers alone; which one first on {first} comparing pages; {gone} buttons to it taken out" if paused else "nothing is paused"
