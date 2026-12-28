@@ -24,6 +24,7 @@ OTHER = (("An Amazon order", "n", "does not count", "Rakuten's referral terms le
          ("A gift card", "a", "mostly no", "Most stores pay no cash back on gift cards, and what earns none does not count. A few sellers do, such as Giftcards.com; no Rakuten page we read confirms the bonus on one, so it is not added."),
          ("A hotel or trip", "a", "not confirmed", "It earns only after the trip is over. Whether a trip that ends after your {window} still counts is not confirmed, so it is not added."))
 
+AMAZON = "does-rakuten-work-on-amazon"
 STYLE = ("<style>.rh ul{list-style:none;margin:0 0 4px;padding:0}.rh li{margin:0;padding:9px 0;border-top:1px solid var(--line);font-size:16px;line-height:1.45}.rh li label{display:flex;align-items:center;justify-content:space-between;gap:12px;font-weight:600}"
          ".rh li .cocf{flex:0 0 6.4em}.rhq{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0}.rhq button{min-height:44px;padding:8px 14px;border:1px solid var(--line);border-radius:999px;background:var(--bg);color:var(--text);font:inherit;font-size:16px;cursor:pointer}"
          ".rhq button[aria-pressed=true]{background:var(--ink);color:#fff;font-weight:600}.rh .minicta[hidden]{display:none!important}.rh fieldset .fine{margin:0 0 12px}</style>")
@@ -38,7 +39,7 @@ if(typed&&got>=O.spend){w="Yes, if at least "+money(O.spend)+" of it earns cash 
 else if(typed){w="Not yet: "+money(got)+" of "+money(O.spend)+".";t="Still missing: "+money(O.spend-got)+", by "+by+" if you join today."+(open?" An amount is still open.":" If you would have to buy something you do not need, skip the bonus.");o="short"}
 else if(open){w="Now tap or type how much.";t="Over the whole "+O.days+" days."}
 else if(maybe){w="Not confirmed.";t="Plan "+money(O.spend)+" of other orders before you count on the bonus.";o="no"}
-else if(no){w="No: none of this counts.";t="Do not join for the bonus alone.";o="no"}
+else if(no){w=O.amazon&&no===1&&r.querySelector("li[data-am]:not([hidden])")?"Not for the "+O.now+" bonus.":"No: none of this counts.";t="Do not join for the bonus alone.";o="no"}
 else{w="Tick what you will buy in the next "+O.days+" days.";t="Only things you would buy anyway, ordered online."}
 if(h.textContent!==w)h.textContent=w;if(s.textContent!==t)s.textContent=t;if(j)j.hidden=o==="no";
 if(o&&!told&&(o==="no"||!open)){told=1;ev("reach_result",{answer:o})}}
@@ -61,25 +62,34 @@ def rows(b):
             got.append((what, "n", "does not count today", f"For example at {store}: Rakuten showed no cash back there on {day}, so an order there would not count."))
         else:
             got.append((what, "y", "", f"For example at {store}, {re.sub('^Up', 'up', rate)} on {day}. There, {terms[store]}."))
-    return got + [(what, kind, word, why.replace("{window}", window)) for what, kind, word, why in OTHER]
+    return got + [(what, kind, word, why.replace("{window}", window) + (amazon(b) if "Amazon" in what else "")) for what, kind, word, why in OTHER]
+
+
+def amazon(b):
+    """What an Amazon order brings a new member instead, in the words and with the day of our own page on it; nothing when that page says it in other words."""
+    page = (b.ROOT / "content" / f"{AMAZON}.md").read_text()
+    m = re.search(r"Rakuten pays (\$\d+) on each of a new member's first (\d) eligible Amazon orders, made within (\d+ days) of joining through its browser extension or app", page)
+    day = re.search(r"as read on (\w+ \d+, \d{4})", page)
+    return f" They can bring something else: {m[1]} on each of a new member's first {m[2]} eligible Amazon orders within {m[3]} of joining, through Rakuten's extension or app, as read on {day[1]}." if m and day else ""
 
 
 def box(b, join):
     e = lambda t: html.escape(t, False)
     got, (spend, window, now) = rows(b), b.live_tokens("{{rkbonus:spend}}|{{rkbonus:window}}|{{rkbonus:now}}", SLUG).split("|")
-    data = {"spend": int(re.sub(r"\D", "", spend)), "days": int(re.sub(r"\D", "", window))}
+    data = {"spend": int(re.sub(r"\D", "", spend)), "days": int(re.sub(r"\D", "", window)), "now": now, "amazon": bool(amazon(b))}
     ticks = "".join(f'<label><input type="checkbox" value="{n}"><span>{e(what)}</span></label>' for n, (what, *_) in enumerate(got))
     n50 = data["spend"]
     quick = "".join(f'<button type="button" data-v="{v}" aria-pressed="false">${v}{" or more" if v == n50 else ""}</button>' for v in (10, 25, n50))
+    more = f' <a href="{b.BASE}{AMAZON}/">Which Amazon orders are eligible</a>.' if data["amazon"] else ""
     lines = "".join(
-        f'<li id="rh-{n}" data-k="{kind}" hidden>' + (f'<label for="rh-a{n}">{e(what)}<span class="cocf">$<input id="rh-a{n}" type="text" inputmode="decimal" autocomplete="off" maxlength="8" placeholder="0"></span></label><span class="rhq">{quick}</span>' if kind == "y"
-                                                      else f"<strong>{e(what)}: {word}</strong>") + f'<span class="fine" style="display:block">{e(why)}</span></li>'
+        f'<li id="rh-{n}" data-k="{kind}"{" data-am" if "Amazon" in what else ""} hidden>' + (f'<label for="rh-a{n}">{e(what)}<span class="cocf">$<input id="rh-a{n}" type="text" inputmode="decimal" autocomplete="off" maxlength="8" placeholder="0"></span></label><span class="rhq">{quick}</span>' if kind == "y"
+                                                      else f"<strong>{e(what)}: {word}</strong>") + f'<span class="fine" style="display:block">{e(why)}{more if "Amazon" in what else ""}</span></li>'
         for n, (what, kind, word, why) in enumerate(got))
     _, last, _, over = b.bonus_last_day()
     late = f'<p class="fine">The last day we have read for joining on this offer was {e(last)}; no new one is posted yet.</p>' if over else ""
     import extras_need
-    return (f'{extras_code.STYLE}{extras_need.STYLE}{STYLE}<div class="coc nd rh" id="rh"><div id="rh-in" hidden><fieldset><legend>Spend {spend} in {window}, get {now}: would your own shopping do it?</legend><p class="fine">For new members only; with an older account there is no bonus. Joined through a member&#x27;s link a few days ago? Your {window} began that day. Count online orders you would open from Rakuten, not in a shop and not at Amazon, before tax and shipping.</p><div class="ndt">{ticks}</div></fieldset><ul>{lines}</ul></div>'
-            f'<div class="cocout" aria-live="polite"><p class="coch"><strong id="rh-h"></strong></p><p id="rh-s"></p></div>{late}{join}</div><script>{b.served(JS.replace("__DATA__", json.dumps(data))).strip()}</script>')
+    return (f'{extras_code.STYLE}{extras_need.STYLE}{STYLE}<div class="coc nd rh" id="rh"><div id="rh-in" hidden><fieldset><legend>Spend {spend} in {window}, get {now}: would your own shopping do it?</legend><p class="fine">New members only. Count online orders you would open from Rakuten, before tax and shipping.</p><div class="ndt">{ticks}</div></fieldset><ul>{lines}</ul></div>'
+            f'<div class="cocout" aria-live="polite"><p class="coch"><strong id="rh-h"></strong></p><p id="rh-s"></p></div><p class="fine">Joined through a member&#x27;s link a few days ago? Your {window} began that day. With an older account there is no bonus.</p>{late}{join}</div><script>{b.served(JS.replace("__DATA__", json.dumps(data))).strip()}</script>')
 
 
 def _sentences(b):
