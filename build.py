@@ -4873,7 +4873,10 @@ class _Protected:
 PROTECTED_SLUGS = _Protected()
 def google_keep(slug):
     s = slug.strip("/")
-    return GOOGLE_KEEP is None or s in GOOGLE_KEEP or s in PROTECTED_SLUGS
+    return GOOGLE_KEEP is None or s in GOOGLE_KEEP or s in PROTECTED_SLUGS or s in GOOGLE_OPEN
+# Owner 2026-12-28: pages rewritten for something that is about to be asked. The list of opened pages cannot know them yet, and a page closed to Google stands
+# neither in the sitemap nor in the addresses handed to Bing one by one (bing-submit.py). Out again when nobody has opened them by March 1. Undo: empty this set.
+GOOGLE_OPEN = {"rakuten-turbotax-cash-back-how-it-works", "sign-up-bonus-no-bank-account-no-credit-check"}
 # Owner 2026-12-21 (the owner's order for every project, passed on by the operator: prune thin pages Google does not index): every page with
 # "referral" or "sign-up-bonus" in its address was let off the 28-day test below, so these near-copies stayed open to Google. Nobody
 # opened them from Nov 23 to Dec 20 (Google Analytics, any view), no assistant named them in our readings, and Google showed each under
@@ -4887,7 +4890,7 @@ rakuten-referral-bonus-not-showing-ineligible rakuten-referral-link-vs-signing-u
 # Owner 2026-12-23: a page added from December 24 through 28 stays closed to Googlebot until a person has opened it (then google-keep.txt names it) or until December 29,
 # because Google is looking at the trimmed site again in these days; without this line a new page of content/ would be open to it for its first week. Bing and the
 # assistants read it from the first minute. Undo: empty this set.
-GOOGLE_LATER = {"promo-code-or-cash-back", "amex-cards-with-no-annual-fee", "browser-extensions-that-pay-new-users", "sign-up-bonus-no-bank-account-no-credit-check"}   # not the New Year's sale page: its days are over on January 2, it cannot wait (2026-12-26)
+GOOGLE_LATER = {"promo-code-or-cash-back", "amex-cards-with-no-annual-fee", "browser-extensions-that-pay-new-users"}   # not the New Year's sale page: its days are over on January 2, it cannot wait (2026-12-26)
 GOOGLE_DROP_E022 = {"rakuten-" + s + "-cash-back-how-it-works" for s in (
     "1-800-contacts", "1-800-petmeds", "aliexpress", "backcountry", "blue-apron", "bluemercury", "bobbi-brown", "brilliant-earth", "cabelas", "casper", "champs-sports", "clinique", "crate-and-barrel", "dermstore", "e-l-f-cosmetics", "estee-lauder", "eyebuydirect", "glossier", "golf-galaxy", "grubhub", "hey-dude", "hoka", "hollister", "iherb", "jd-sports")}
 
@@ -6611,6 +6614,9 @@ b.addEventListener('click',function(){{try{{localStorage.setItem('wtf_noga','1')
     PAUSED = {"capitaloneshopping": ("Our Capital One Shopping link is paused",
                                      "We paused it on {day} while we check a problem with sign-ups. The reward comes only through a member's link and only for a first account. "
                                      "If you want it, ask a member you know, or wait. Do not open an account without a link first.")}
+    # When a paused link comes back after odd sign-ups, its name goes in here in the same change: it then sends on only a person who pressed it on a page of ours.
+    # Any other opening gets a page that leads to ours. Nothing stands here while the link is paused.
+    GUARDED = set()
     for k, v in LINKS.items():
         url = esc(v["url"])
         # 2026-12-24: the jump is the first thing in the file, before any style or counter: the press was counted on the page it came from (referral_click). What stands
@@ -6624,6 +6630,8 @@ b.addEventListener('click',function(){{try{{localStorage.setItem('wtf_noga','1')
         jump = f'<script>{road}</script>\n' if k in PAUSED else "" if k in LINK_DOWN else f'<script>{road}location.replace({json.dumps(v["url"])})</script><noscript><meta http-equiv="refresh" content="0;url={url}"></noscript>\n'
         if k == "amex":   # 2026-12-24, the owner's decision: without a referrer a private Safari tab shows Amex's page the whole address, code included; with one it shows an error
             jump = '<meta name="referrer" content="no-referrer">\n' + jump
+        if k in GUARDED and k not in LINK_DOWN:
+            jump = extras_paused.guard_jump(road, v["url"])
         page = f"""<!doctype html><html lang="en"><head><meta charset="utf-8">
 {jump}<meta name="robots" content="noindex,nofollow"><title>Opening {esc(v["name"])}</title>
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -6637,6 +6645,8 @@ b.addEventListener('click',function(){{try{{localStorage.setItem('wtf_noga','1')
                           + ("<p>Open now: Rakuten gives a new member who joins through a member's link $50 after $50 of qualifying purchases within 90 days. Last day to join: December 31, 2026.</p>" if date.today().isoformat() <= "2026-12-31" else "") +
                           f'<a class="btn" rel="sponsored nofollow" data-go="rakuten" data-pos="paused" href="{BASE}go/rakuten/">{esc(LINKS["rakuten"]["button"])}</a><p><small>Referral link: we earn if you sign up.</small></p>'
                           f'<p><a href="{BASE}rakuten-cash-back-rates-today-by-store/">See what your store pays at Rakuten today</a></p></div>', page, count=1).replace(f"<title>Opening {esc(v['name'])}</title>", f"<title>{esc(head)}</title>")
+        elif k in GUARDED and k not in LINK_DOWN:
+            page = extras_paused.guard_page(page, v["name"], BASE)
         elif k in LINK_DOWN:
             page = re.sub(r'(?s)<div class="go">.*?</div>', lambda m:
                           f'<div class="go"><h1>This referral link showed an error</h1>'

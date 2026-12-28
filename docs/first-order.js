@@ -1,5 +1,5 @@
 (function(){
-var O={"bonus": "$50", "spend": "$50", "days": 90, "read": "December 28, 2026", "base": "/", "picks": [["Contact lenses", "1-800 Contacts", "4%", "glasses, eye exams, price-matched orders and the part covered by insurance earn nothing"], ["Pet food", "Chewy", "2%", "pet prescriptions, flea and tick products and Autoship orders after the first earn nothing"], ["Vitamins", "iHerb", "6%", "orders placed in the iHerb app or with a customer referral code earn nothing"]]},D=document,W=window,K="wtf_joinpress";
+var O={"bonus": "$50", "spend": "$50", "days": 90, "read": "December 28, 2026", "base": "/", "picks": [["Contact lenses", "1-800 Contacts", "4%", "glasses, eye exams, price-matched orders and the part covered by insurance earn nothing"], ["Pet food", "Chewy", "2%", "pet prescriptions, flea and tick products and Autoship orders after the first earn nothing"], ["Vitamins", "iHerb", "6%", "orders placed in the iHerb app or with a customer referral code earn nothing"]], "by": "20261231", "last": "December 31"},D=document,W=window,K="wtf_joinpress";
 function last(t){var d=new Date(t);d.setDate(d.getDate()+O.days-1);return d}
 function ymd(d){return ""+d.getFullYear()+("0"+(d.getMonth()+1)).slice(-2)+("0"+d.getDate()).slice(-2)}
 function count(n,v){if(W.gtag)W.gtag("event",n,v||{})}
@@ -11,15 +11,21 @@ function fine(){return W.matchMedia&&W.matchMedia("(hover:hover) and (pointer:fi
 function show(a,t){if(D.getElementById("firstorder-next"))return;
 var d=last(t),day=d.toLocaleDateString("en-US",{month:"long",day:"numeric",year:"numeric"}),b=el("section"),l=el("ol");
 b.id="firstorder-next";b.setAttribute("aria-label","After you join Rakuten");b.style.cssText="border:2px solid var(--line);border-radius:12px;padding:14px 16px;margin:14px 0;font-size:16px;line-height:1.5;text-align:left";
-b.appendChild(el("strong","Joined Rakuten? The "+O.bonus+" comes once you have spent "+O.spend+", not from joining."));
-["Open the store from Rakuten, not from this page or a bookmark, and only then fill the cart.",
-"Count only items that earn cash back, before tax and shipping. Smaller orders add up; returned orders do not count.",
-"Nothing to buy today? If you joined today, your last day is "+day+". Buy only what you would buy anyway."].forEach(function(s){l.appendChild(el("li",s))});b.appendChild(l);
-if(O.picks.length){var q=el("p","What do you buy anyway? "),o=el("p");o.setAttribute("aria-live","polite");O.picks.forEach(function(p){var k=el("button",p[0]);k.type="button";k.style.cssText="margin:4px 6px 4px 0;padding:10px 14px;font:inherit;border:1px solid var(--line);border-radius:10px;background:transparent;color:inherit;cursor:pointer";
-k.addEventListener("click",function(){o.textContent="On Rakuten, search for "+p[1]+" and open it from there. Rakuten showed "+p[2]+" there on "+O.read+". Not everything counts: "+p[3]+".";count("joined_pick",{store:p[1]})});q.appendChild(k)});b.appendChild(q);b.appendChild(o)}
+var now=new Date(),same=ymd(now)===ymd(new Date(t)),on=same?"today":"on "+new Date(t).toLocaleDateString("en-US",{month:"long",day:"numeric"});
+b.appendChild(el("strong","Joined Rakuten? Your "+O.bonus+" still needs "+O.spend+" of orders. If you joined "+on+", your last day is "+day+"."));
+["Find the store on Rakuten, open it from there, then fill the cart.",
+"Only items that earn cash back count, before tax and shipping. Smaller orders add up; returned ones do not count."].forEach(function(s){l.appendChild(el("li",s))});b.appendChild(l);
+if(O.picks.length){var q=el("p","What do you need to buy anyway? "),o=el("p");o.setAttribute("aria-live","polite");O.picks.forEach(function(p){var k=el("button",p[0]);k.type="button";k.style.cssText="margin:4px 6px 4px 0;padding:10px 14px;font:inherit;border:1px solid var(--line);border-radius:10px;background:transparent;color:inherit;cursor:pointer";
+k.addEventListener("click",function(){o.textContent="On Rakuten, search for "+p[1]+" and open it from there. Rakuten showed "+p[2]+" there on "+O.read+". Not everything counts: "+p[3]+".";count("joined_pick",{store:p[1]})});q.appendChild(k)});
+var h=el("a","Another store");h.href=O.base+"rakuten-cash-back-rates-today-by-store/";h.style.cssText="display:inline-block;margin:4px 6px 4px 0;padding:10px 0";h.addEventListener("click",function(){count("joined_pick",{store:"another"})});q.appendChild(h);b.appendChild(q);b.appendChild(o)}
 var w=el("a","What counts, in full");w.href=O.base+"rakuten-bonus-qualifying-purchase-what-counts/";w.addEventListener("click",function(){count("joined_whatcounts")});
 if(fine()){var c=el("a","Put the last day in my calendar");c.href=URL.createObjectURL(new Blob([ics(d)],{type:"text/calendar"}));c.download="rakuten-last-day.ics";c.addEventListener("click",function(){count("joined_calendar")});b.appendChild(c);b.appendChild(D.createTextNode(" \u00b7 "))}
-b.appendChild(w);(a.closest("p,div")||a).insertAdjacentElement("afterend",b);count("joined_panel")}
+b.appendChild(w);
+if(!O.by||ymd(now)<=O.by){var z=el("p","Not finished joining? Press the button above again."+(O.by?" The last day for this offer is "+O.last+".":""));z.style.margin="12px 0 0";b.appendChild(z)}
+var bar=!a.closest("main"),m=bar?[].filter.call(D.querySelectorAll('main a[data-go="rakuten"]'),function(k){return k.offsetWidth})[0]||a:a,p=m.closest("p,div")||m,tip=p.nextElementSibling;
+p.insertAdjacentElement("afterend",b);if(tip&&tip.matches("p.fine.firstorder"))tip.style.display="none";
+setTimeout(function(){var r=b.getBoundingClientRect(),d=Math.min(r.bottom-W.innerHeight+16,r.top-80);if(d>0)W.scrollBy({top:d,behavior:"instant"})},80);
+if(W.IntersectionObserver){var io=new IntersectionObserver(function(v){if(v.some(function(q){return q.isIntersecting})){io.disconnect();count("joined_panel")}},{threshold:.4});io.observe(b)}else count("joined_panel")}
 function all(){return[].slice.call(D.querySelectorAll('a[data-go="rakuten"]'))}
 D.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest('a[data-go="rakuten"]');if(!a)return;var t=Date.now();
 try{sessionStorage.setItem(K,JSON.stringify([t,location.pathname,all().indexOf(a)]))}catch(z){}

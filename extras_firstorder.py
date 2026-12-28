@@ -3,9 +3,11 @@
 19 of 43 people who joined Rakuten through us had bought by December 27, and without $50 of orders there is no bonus. Somebody who pressed a Rakuten
 button and still has (or comes back to) our page reads what counts, their own last day, and three stores for things people buy anyway.
 The button and its jump stay as they are. On a computer the program opens in a new tab, except on the pages in SAME_TAB: there, and on every phone,
-the box is there when the person comes back. Not on the four December join pages: they are under test.
+the box is there when the person comes back. Since the evening of December 28 also on the join pages, and in fewer words: nobody had seen it by then.
+A press in the phone bar puts it under the page's own first Rakuten button; before, it stood unseen behind the bar. The page moves just far enough to show all of it.
 Rates come from the morning's reading, what earns nothing from research/store-terms.csv; a store without both is left out, and without a store there is no question.
-Counted: joined_panel, joined_pick, joined_calendar, joined_whatcounts. Read January 5. Undo: ON = False."""
+Counted: joined_panel (only once it is on the screen), joined_pick (store "another" = the list of all stores), joined_calendar, joined_whatcounts.
+First look January 4, verdict January 11: of the first 20 boxes seen, kept at 3 people who choose something, dropped at 0. Undo: ON = False."""
 import csv
 import json
 import re
@@ -14,7 +16,7 @@ import extras_tools as x
 
 ON = True
 FILE = "first-order.js"
-SKIP = {"rakuten-referral-link-december-2026", "rakuten-sign-up-bonus-december-2026", "cash-back-sign-up-bonuses-compared", "capital-one-shopping-referral-link-december-2026"}
+SKIP = set()   # pages without the box
 SAME_TAB = set("""home how-to-sign-up-for-rakuten is-rakuten-free is-the-rakuten-50-bonus-real is-there-a-rakuten-referral-code offers rakuten rakuten-50-bonus-how-it-works
 rakuten-amex-points-instead-of-cash rakuten-apple-cash-back-how-it-works rakuten-banana-republic-cash-back-how-it-works rakuten-best-buy-cash-back-how-it-works
 rakuten-black-friday-cash-back-2026 rakuten-bloomingdales-cash-back-how-it-works rakuten-bose-cash-back-how-it-works rakuten-cash-back-rate-changes-today
@@ -47,15 +49,21 @@ function fine(){return W.matchMedia&&W.matchMedia("(hover:hover) and (pointer:fi
 function show(a,t){if(D.getElementById("firstorder-next"))return;
 var d=last(t),day=d.toLocaleDateString("en-US",{month:"long",day:"numeric",year:"numeric"}),b=el("section"),l=el("ol");
 b.id="firstorder-next";b.setAttribute("aria-label","After you join Rakuten");b.style.cssText="border:2px solid var(--line);border-radius:12px;padding:14px 16px;margin:14px 0;font-size:16px;line-height:1.5;text-align:left";
-b.appendChild(el("strong","Joined Rakuten? The "+O.bonus+" comes once you have spent "+O.spend+", not from joining."));
-["Open the store from Rakuten, not from this page or a bookmark, and only then fill the cart.",
-"Count only items that earn cash back, before tax and shipping. Smaller orders add up; returned orders do not count.",
-"Nothing to buy today? If you joined today, your last day is "+day+". Buy only what you would buy anyway."].forEach(function(s){l.appendChild(el("li",s))});b.appendChild(l);
-if(O.picks.length){var q=el("p","What do you buy anyway? "),o=el("p");o.setAttribute("aria-live","polite");O.picks.forEach(function(p){var k=el("button",p[0]);k.type="button";k.style.cssText="margin:4px 6px 4px 0;padding:10px 14px;font:inherit;border:1px solid var(--line);border-radius:10px;background:transparent;color:inherit;cursor:pointer";
-k.addEventListener("click",function(){o.textContent="On Rakuten, search for "+p[1]+" and open it from there. Rakuten showed "+p[2]+" there on "+O.read+". Not everything counts: "+p[3]+".";count("joined_pick",{store:p[1]})});q.appendChild(k)});b.appendChild(q);b.appendChild(o)}
+var now=new Date(),same=ymd(now)===ymd(new Date(t)),on=same?"today":"on "+new Date(t).toLocaleDateString("en-US",{month:"long",day:"numeric"});
+b.appendChild(el("strong","Joined Rakuten? Your "+O.bonus+" still needs "+O.spend+" of orders. If you joined "+on+", your last day is "+day+"."));
+["Find the store on Rakuten, open it from there, then fill the cart.",
+"Only items that earn cash back count, before tax and shipping. Smaller orders add up; returned ones do not count."].forEach(function(s){l.appendChild(el("li",s))});b.appendChild(l);
+if(O.picks.length){var q=el("p","What do you need to buy anyway? "),o=el("p");o.setAttribute("aria-live","polite");O.picks.forEach(function(p){var k=el("button",p[0]);k.type="button";k.style.cssText="margin:4px 6px 4px 0;padding:10px 14px;font:inherit;border:1px solid var(--line);border-radius:10px;background:transparent;color:inherit;cursor:pointer";
+k.addEventListener("click",function(){o.textContent="On Rakuten, search for "+p[1]+" and open it from there. Rakuten showed "+p[2]+" there on "+O.read+". Not everything counts: "+p[3]+".";count("joined_pick",{store:p[1]})});q.appendChild(k)});
+var h=el("a","Another store");h.href=O.base+"rakuten-cash-back-rates-today-by-store/";h.style.cssText="display:inline-block;margin:4px 6px 4px 0;padding:10px 0";h.addEventListener("click",function(){count("joined_pick",{store:"another"})});q.appendChild(h);b.appendChild(q);b.appendChild(o)}
 var w=el("a","What counts, in full");w.href=O.base+"rakuten-bonus-qualifying-purchase-what-counts/";w.addEventListener("click",function(){count("joined_whatcounts")});
 if(fine()){var c=el("a","Put the last day in my calendar");c.href=URL.createObjectURL(new Blob([ics(d)],{type:"text/calendar"}));c.download="rakuten-last-day.ics";c.addEventListener("click",function(){count("joined_calendar")});b.appendChild(c);b.appendChild(D.createTextNode(" \u00b7 "))}
-b.appendChild(w);(a.closest("p,div")||a).insertAdjacentElement("afterend",b);count("joined_panel")}
+b.appendChild(w);
+if(!O.by||ymd(now)<=O.by){var z=el("p","Not finished joining? Press the button above again."+(O.by?" The last day for this offer is "+O.last+".":""));z.style.margin="12px 0 0";b.appendChild(z)}
+var bar=!a.closest("main"),m=bar?[].filter.call(D.querySelectorAll('main a[data-go="rakuten"]'),function(k){return k.offsetWidth})[0]||a:a,p=m.closest("p,div")||m,tip=p.nextElementSibling;
+p.insertAdjacentElement("afterend",b);if(tip&&tip.matches("p.fine.firstorder"))tip.style.display="none";
+setTimeout(function(){var r=b.getBoundingClientRect(),d=Math.min(r.bottom-W.innerHeight+16,r.top-80);if(d>0)W.scrollBy({top:d,behavior:"instant"})},80);
+if(W.IntersectionObserver){var io=new IntersectionObserver(function(v){if(v.some(function(q){return q.isIntersecting})){io.disconnect();count("joined_panel")}},{threshold:.4});io.observe(b)}else count("joined_panel")}
 function all(){return[].slice.call(D.querySelectorAll('a[data-go="rakuten"]'))}
 D.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest('a[data-go="rakuten"]');if(!a)return;var t=Date.now();
 try{sessionStorage.setItem(K,JSON.stringify([t,location.pathname,all().indexOf(a)]))}catch(z){}
@@ -69,12 +77,15 @@ def _data(b):
     m = re.search(r"offered \$(\d+) to a new member who joins through a member's link and spends \$(\d+) on qualifying purchases within (\d+) days", b.LINKS.get("rakuten", {}).get("top", ""))
     if not m:
         return None
+    import datetime as dt
     import extras_newyear as ny
+    last = re.search(r"last day to join on this offer is ([A-Z][a-z]+ \d+), (\d{4})", b.LINKS["rakuten"]["top"])
+    by = f"{dt.datetime.strptime(' '.join(last.groups()), '%B %d %Y'):%Y%m%d}" if last else ""
     rates = {s[0]: s for s in json.loads((b.OUT / "data" / "search.json").read_text())["stores"]}
     by_name = {s[1]: s[3] for s in rates.values()}
     terms = {r["store"]: r["short"] for r in csv.DictReader(open(b.ROOT / "research" / "store-terms.csv"))}
     picks = [[what, s, re.sub(r"^Up", "up", by_name[s]), terms[s]] for what, s in PICKS if by_name.get(s) not in (None, "", "None") and terms.get(s)]
-    return {"bonus": "$" + m[1], "spend": "$" + m[2], "days": int(m[3]), "read": ny._long(b.RATE_DAY), "base": b.BASE, "picks": picks}
+    return {"bonus": "$" + m[1], "spend": "$" + m[2], "days": int(m[3]), "read": ny._long(b.RATE_DAY), "base": b.BASE, "picks": picks, "by": by, "last": last[1] if last else ""}
 
 
 def place():

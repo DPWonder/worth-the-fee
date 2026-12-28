@@ -11,6 +11,8 @@ sentences about "the button on this page" name the link that is there, and on pa
 links.json stays as it is. How many buttons were taken out stands in the page as <!--paused:N-->, and guard.py counts them as there.
 Take the entry out of PAUSED and all of it comes back by itself. Undo of parts: LEAD_OPEN = False; NO_BUTTONS = False."""
 import datetime
+import html
+import json
 import re
 
 import extras_tools as x
@@ -35,6 +37,21 @@ FIRST = {
     "best-cash-back-site-2026": ("Joining more than one? Rakuten first: December 31 is the last day to join for its $50.", ""),
     "are-cash-back-sites-worth-it": ("Joining more than one? Rakuten first: December 31 is the last day to join for its $50.", ""),
 }
+
+
+def guard_jump(road, url):
+    """The first lines of a /go/ page in GUARDED (build.py): it sends on a person who comes from a page of ours. Somebody who opens the address by itself reads
+    guard_page() first; a browser that hides where it comes from is let through at the second press, for ten minutes, so no reader goes round in a circle."""
+    own = r"""var own=false;try{own=/(^|\.)itsworththefee\.com$/.test(new URL(document.referrer).hostname)}catch(z){}try{var t=+localStorage.getItem("wtf_guard")||0;if(Date.now()-t<6e5)own=true;else if(!own)localStorage.setItem("wtf_guard",Date.now())}catch(z){}"""
+    return f"<script>{road}{own}if(own)location.replace({json.dumps(url)});else document.documentElement.className='stay'</script>\n"
+
+
+def guard_page(page, name, base):
+    """What an opening from outside sees: no address of the programme, only the way to our page with the terms and the button."""
+    body = (f'<div class="go"><h1>Read what {html.escape(name)} asks for first</h1><p>This address works only from our page, which lists what a new member gets, what to do and by when.</p>'
+            f'<a class="btn" href="{base}capital-one-shopping-sign-up-bonus/">Go to the offer</a></div>')
+    page = re.sub(r'(?s)<div class="go">.*?</div>', lambda m: body, page, count=1)
+    return page.replace("</style>", ".stay .go{opacity:1;animation:none}</style>", 1)
 
 
 def _terms():
