@@ -39,6 +39,7 @@ import extras_nofee
 import extras_ext
 import extras_newyear
 import extras_honey
+import extras_need
 import extras_button
 import extras_firstorder
 import extras_paused
@@ -1050,6 +1051,7 @@ def live_tokens(text, where=""):
     text = extras_ext.tokens(text, where)   # which shopping extensions pay a new member, and which of them runs where: amounts, days, tables (owner 2026-12-24)
     text = extras_saleday.tokens(text, where)   # the stores of a sale day, by name (owner 2026-12-26)
     text = extras_newyear.tokens(text, where)   # which stores are at their highest rate since December 1, for the days around New Year (owner 2026-12-26)
+    text = extras_need.tokens(text, where)   # sign-up bonuses without a bank account or a credit check (owner 2026-12-28)
     text = triple_today(text)
     text = terms_seen.tokens(text)   # the newest morning on which a store's terms were still the text a person compared with the page (owner 2026-12-23)
     text = item_tokens(chase_tokens(amex_tokens(until_tokens(text, where), where), where), where)
@@ -4883,7 +4885,7 @@ rakuten-referral-bonus-not-showing-ineligible rakuten-referral-link-vs-signing-u
 # Owner 2026-12-23: a page added from December 24 through 28 stays closed to Googlebot until a person has opened it (then google-keep.txt names it) or until December 29,
 # because Google is looking at the trimmed site again in these days; without this line a new page of content/ would be open to it for its first week. Bing and the
 # assistants read it from the first minute. Undo: empty this set.
-GOOGLE_LATER = {"promo-code-or-cash-back", "amex-cards-with-no-annual-fee", "browser-extensions-that-pay-new-users"}   # not the New Year's sale page: its days are over on January 2, it cannot wait (2026-12-26)
+GOOGLE_LATER = {"promo-code-or-cash-back", "amex-cards-with-no-annual-fee", "browser-extensions-that-pay-new-users", "sign-up-bonus-no-bank-account-no-credit-check"}   # not the New Year's sale page: its days are over on January 2, it cannot wait (2026-12-26)
 GOOGLE_DROP_E022 = {"rakuten-" + s + "-cash-back-how-it-works" for s in (
     "1-800-contacts", "1-800-petmeds", "aliexpress", "backcountry", "blue-apron", "bluemercury", "bobbi-brown", "brilliant-earth", "cabelas", "casper", "champs-sports", "clinique", "crate-and-barrel", "dermstore", "e-l-f-cosmetics", "estee-lauder", "eyebuydirect", "glossier", "golf-galaxy", "grubhub", "hey-dude", "hoka", "hollister", "iherb", "jd-sports")}
 
@@ -6867,6 +6869,7 @@ b.addEventListener('click',function(){{try{{localStorage.setItem('wtf_noga','1')
     print(f"Amex cards with no annual fee: {extras_nofee.place()}")
     print(f"browser extensions that pay: {extras_ext.place()}")   # after every line that looks for its place beside the join button: its cards take the order tips in
     print(f"New Year's sale: {extras_newyear.place()}")
+    print(f"bonuses without a bank account: {extras_need.place()}")
     print(f"Honey leaves Firefox, sentence on the home page: {extras_honey.place(extras_newyear.x._b())}")
     print(f"Cash back button: {extras_button.place()}")
     print(f"Sale day: {extras_saleday.place()}")

@@ -41,7 +41,7 @@ Fetch is a receipt app, not a cash back site, so its bonus is points, not dollar
 | BeFrugal | $10 (December 21, 2026, refer-a-friend page) | Earn $10 in cash back when referred | Cash back balance |
 | Rakuten | $50 (December 21, 2026, referral page) | Qualifying purchases totaling $50 within 90 days of joining | Cash back or Amex points |
 
-All four sign-up offers side by side, with the newest readings, are on [cash back sign-up bonuses compared](/cash-back-sign-up-bonuses-compared/). The Capital One Shopping row in detail is on [the Capital One Shopping sign-up bonus](/capital-one-shopping-sign-up-bonus/), and BeFrugal's on [how the BeFrugal sign-up bonus works](/befrugal-sign-up-bonus-how-it-works/).
+All four sign-up offers side by side, with the newest readings, are on [cash back sign-up bonuses compared](/cash-back-sign-up-bonuses-compared/). The Capital One Shopping row in detail is on [the Capital One Shopping sign-up bonus](/capital-one-shopping-sign-up-bonus/), and BeFrugal's on [how the BeFrugal sign-up bonus works](/befrugal-sign-up-bonus-how-it-works/). Which of them you can get without a bank account, a card or a credit check: [tick what you do not want](/sign-up-bonus-no-bank-account-no-credit-check/).
 
 The main difference is the step you must take. Fetch asks for one receipt of any eligible purchase. The cash back sites ask for a purchase made through their own link or extension. Fetch's step is the smallest of the four, and its bonus is also the one whose dollar value is least clear, which is the next section.
 
