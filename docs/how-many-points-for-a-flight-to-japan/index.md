@@ -20,14 +20,14 @@ One-way prices from the sources are doubled here. "Both" means Amex and Chase po
 | Air Canada Aeroplan (both) | Air Canada, United, ANA | 65,000 on routes under 5,000 miles each way; longer routes not confirmed | 170,000 on routes of 5,001 to 7,000 miles each way |
 | Avianca LifeMiles (Amex only) | ANA, United | About 110,000 | 180,000 to 200,000 |
 
-Sources and dates: Upgraded Points for the ANA chart and the Virgin Atlantic prices; AwardWallet (April 2026) for Virgin Atlantic; Frequent Miler for United and LifeMiles; Air Canada's chart notice for Aeroplan, effective June 1, 2026.
+Sources and dates: Upgraded Points for the ANA chart and the Virgin Atlantic prices; AwardWallet (April 2026) for Virgin Atlantic; Frequent Miler for United and LifeMiles; Air Canada's chart notice for Aeroplan, effective June 1, 2026. The Frequent Miler, Air Canada and Thrifty Traveler pages were read again on December 28, 2026.
 
 Los Angeles and San Francisco to Tokyo are longer than 5,000 miles, so the 65,000-point Aeroplan economy price applies to few US routes.
 
 ## The cash part
 
 - **ANA Mileage Club.** Upgraded Points says ANA's fuel surcharges can pass $500 on a round trip.
-- **Virgin Atlantic on ANA.** Surcharges are passed on and vary. AwardWallet priced Chicago to Tokyo at about $183 one way. Frequent Miler's figures from 2024 were about $360 out and $450 back.
+- **Virgin Atlantic on ANA.** Surcharges are passed on and vary. AwardWallet priced Chicago to Tokyo at about $183 one way. Frequent Miler's figures from 2024 were about $360 out and $450 back, or about $730 when booked as a round trip.
 - **Aeroplan and LifeMiles.** No fuel surcharges, per Frequent Miler.
 
 ## What makes these awards hard to book
@@ -39,7 +39,7 @@ Los Angeles and San Francisco to Tokyo are longer than 5,000 miles, so the 65,00
 
 ## Other routes
 
-**Delta (Amex only).** SkyMiles prices follow the cash fare. Thrifty Traveler, in a page last changed in October 2025, reported sale fares to Tokyo from 30,000 miles round trip in economy, with 30,000 to 50,000 typical in a sale. Outside sales, prices are much higher.
+**Delta (Amex only).** SkyMiles prices follow the cash fare. Thrifty Traveler, in a page last changed in October 2025, reported sale fares to Tokyo from 30,000 miles round trip in economy, with 30,000 to 50,000 typical in a sale. It also said that sales that good to Tokyo had not come back yet, and named 42,000 round trip as a later find. Outside sales, prices are much higher.
 
 **Japan Airlines.** Chase and Amex points reach Japan Airlines seats through British Airways Avios, and since November 18, 2026 Chase points also move to Cathay Pacific Asia Miles and Qantas, which partner with Japan Airlines. Current prices for those awards were not confirmed. The lowest published Japan Airlines prices are in programs that take neither Amex nor Chase points.
 
@@ -47,7 +47,7 @@ Los Angeles and San Francisco to Tokyo are longer than 5,000 miles, so the 65,00
 
 ## Where sources disagree
 
-- **ANA's own chart.** Upgraded Points lists 40,000 to 55,000 in economy and 100,000 to 110,000 in business, round trip. Frequent Miler's one-way figures match for low and regular season but give 82,500 one way in business in high season. AwardWallet gives 50,000 and 110,000 round trip on partner airlines. ANA revised its chart on June 24, 2025; its own chart page did not load, so these figures were not confirmed there.
+- **ANA's own chart.** Upgraded Points lists 40,000 to 55,000 in economy and 100,000 to 110,000 in business, round trip. Frequent Miler's one-way business figures match for low and regular season but are higher for high season, at 82,500. In economy it gives 25,000 one way in regular season, the same as Upgraded Points, but 36,000 in high season, or 72,000 round trip; its low-season figure, 40,000 one way, is above its own regular price, so check ANA's price before you transfer. AwardWallet gives 50,000 and 110,000 round trip on partner airlines. ANA revised its chart on June 24, 2025; its own chart page did not load, so these figures were not confirmed there.
 - **United.** Frequent Miler gives 40,000 one way in economy and 88,000 to 110,000 in business. Other 2026 pages in search results give 35,000 and 70,000 to 100,000. United has no fixed chart; the price on the day is the price.
 - **Virgin Atlantic.** Sources agree on 52,500 and 60,000 one way in business class. Virgin Atlantic raised these prices in 2024, and older pages show lower figures.
 
