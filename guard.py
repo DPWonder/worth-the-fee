@@ -52,7 +52,8 @@ def look(htmltext):
     return {
         "title": plain(title.group(1).strip()) if title else "",
         "canonical": canon.group(1) if canon else "",
-        "buttons": len(re.findall(r'href="/go/[a-z]+/"', htmltext)),
+        # 2026-12-28: buttons of a program whose link is paused come out of the shared boxes until it is back (extras_paused.py writes how many); they are not lost
+        "buttons": len(re.findall(r'href="/go/[a-z]+/"', htmltext)) + sum(map(int, re.findall(r"<!--paused:(\d+)-->", htmltext))),
         "hidden": bool(re.search(r'<meta name="(robots|googlebot|bingbot)" content="[^"]*noindex', htmltext)),
     }
 
