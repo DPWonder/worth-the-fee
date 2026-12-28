@@ -90,7 +90,7 @@ def after(b):
             got = on(b, day)
             left = sum(_pct(b.RATE_HIST[s].get(b.RATE_DAY)) >= 10 for s in got)
             line = (f'<p class="saleday"><strong>Rakuten&#x27;s 10% cash back sale gave {_words(day)} as its last day.</strong> On {_words(b.RATE_DAY)}, {left} of the {len(got)} stores '
-                    f'at 10% or more that day still showed it: <a href="{b.BASE}{slug}/#all-stores-of-the-day">which ones</a>.</p>')
+                    f'at 10% or more that day still showed it: <a href="{b.BASE}{slug}/#all-stores-of-the-day" style="color:inherit">which ones</a>.</p>')
             done = 0
             for f, pat in ((b.OUT / "index.html", r'<p class="lede"[^>]*>.*?</p>'), (b.OUT / "rakuten-cash-back-rates-today-by-store" / "index.html", r'<div class="answer">.*?</div>')):
                 page = f.read_text()
