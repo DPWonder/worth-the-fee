@@ -833,10 +833,10 @@ def bonus_tokens(text, where=""):
         _RKBONUS.update({
             "now": now, "spend": cur[4], "window": window.group(1) if window else "90 days", "day": long(last),
             "by": (f", and has to join by {ends.replace(' PT ', ' Pacific time on ')}" if said(ends) >= last else
-                   f"; the joining period in Rakuten's terms ended on {long(said(ends))}, and no new last day was posted when the page was read"),
+                   f"; the last day to join that Rakuten's terms name, {long(said(ends))}, has passed, and no new last day was posted when the page was read"),
             "late": (f"Purchases made after {long(said(ends))} count too, as long as they fall within the {window.group(1) if window else '90 days'}: "
                      "it is the last day to join, not the last day to shop." if said(ends) >= last else
-                     f"The joining period in Rakuten's terms ended on {long(said(ends))}, and no new last day was posted when its page was read on {long(last)}; "
+                     f"The last day to join that Rakuten's terms name, {long(said(ends))}, has passed, and no new last day was posted when its page was read on {long(last)}; "
                      "the amount on the page you join from is the one that counts."),
             "yes": "Yes" if high else "No",
             "short": f"{now} is the highest referral bonus on record" if high else f"{now} now, {money(top)} at its highest",
@@ -3790,7 +3790,13 @@ def quick_join():
         if "{their}" in lead:
             their = re.search(r"\$(\d+) sign-up bonus", re.sub(r"<[^>]+>", "", ans.group(0)))
             lead = lead.replace("{their}", their.group(1)) if their and all(int(said[k][0].replace(",", "")) > int(their.group(1)) for k in keys) else "New here?"
-        block = (f'<p class="minicta quickjoin"><span><strong>{lead}</strong> {line}, as last checked{below}. '
+        tail = f", as last checked{below}"
+        s_ = next_terms.state()
+        if keys == ["rakuten"] and s_:   # owner 2026-12-28: from January on, one thought to a sentence, with the day (a reader stopped in the middle of the old one)
+            line, tail = ((f"Rakuten: {s_['now']} for a new member who joins through a link by {s_['last']} and makes {s_['spend']} of qualifying purchases", f" (read {s_['day']}){below}") if s_["open"] else
+                          (f"On {s_['day']} Rakuten still showed {s_['now']} for a new member who joins through a link and makes {s_['spend']} of qualifying purchases. The last day its terms name, "
+                           f"{s_['last'].split(',')[0]}, has passed and no new one is posted: check that the page this link opens says {s_['now']}", ""))
+        block = (f'<p class="minicta quickjoin"><span><strong>{lead}</strong> {line}{tail}. '
                  f'Referral link{"s" if len(keys) > 1 else ""}: we earn if you sign up.</span> {btns}</p>')
         f.write_text(page[:ans.end()] + block + page[ans.end():])
         n += 1
@@ -3992,6 +3998,37 @@ def member_offer():
         f.write_text(_MEMBER_LOW.sub(r'Also for people who have Rakuten: BeFrugal is a separate cash back site you can join and compare before you buy: \1. That is our referral link too;', page, count=1))
         n += 1
     return n
+
+def recent_joiner(off):
+    """Owner 2026-12-28: somebody who joined through a link two days before the offer's last day IS a member, read "Its bonus is for new members only" on every page about
+    the bonus and was sent to another site with their own bonus still open. On the home page and the pages about the bonus their case stands first. Undo: return 0 here."""
+    old, days, n = "Already a Rakuten member? Its bonus is for new members only. ", next_terms.asks()[1], 0
+    when = OUT / "rakuten-sign-up-bonus-january-2027" / "index.html"
+    first = max(date.fromisoformat(str(RATE_DAY)), (next_terms.state() or {}).get("read", date.min)).replace(day=1)
+    one = first - timedelta(days=2)      # the example: somebody of the month before, so the line changes once a month and not every morning
+    ask = [m[1] for r in csv.DictReader(open(ROOT / "research" / "program-offers.csv")) if r["program"] == "Rakuten" and r["date"] <= max(one.isoformat(), "2026-12-01")
+           and (m := re.search(r"spend (\$\d+)", r["condition_as_stated"] or ""))]
+    by = one + timedelta(days=int(re.match(r"\d+", days)[0]) - 1)
+    mine = (f' <a href="{BASE}rakuten-sign-up-bonus-january-2027/">Your own dates</a>.' if when.exists() else "") + f' <a href="{BASE}rakuten-bonus-qualifying-purchase-what-counts/">Which orders count</a>.'
+    new = (f"Joined Rakuten through a member's link in the last {days}? Your bonus does not end with the offer's last day, but it still needs {ask[-1] if ask else 'its amount'} of qualifying orders. "
+           f"Count the day you joined as day 1: joined {one:%B} {one.day}, order by {by:%B} {by.day}, {by.year}.{mine} Member for longer? The bonus is for new members only. ")
+    foot = "Its referral bonus is for new members only. Two other free sites"
+    for f in [OUT / "index.html", *OUT.glob("*/index.html")]:
+        slug = f.parent.name if f.parent != OUT else ""
+        if slug and not (slug.startswith(("rakuten", "is-the-rakuten", "is-there-a-rakuten", "can-you-add-a-rakuten", "how-long-does-the-rakuten", "when-does-the-rakuten"))
+                         and any(w in slug for w in ("referral", "bonus", "refer-a-friend"))):
+            continue
+        page = f.read_text()
+        was = page
+        page = page.replace(f'<p class="fine member">{old}', f'<p class="fine member">{new}')
+        page = page.replace(foot, f"Its referral bonus is for new members only; if you joined through a link in the last {days}, yours still counts. Two other free sites")
+        if "capitaloneshopping" in off:
+            page = page.replace(f'<a href="{BASE}{COS_BONUS_PAGE}">its terms</a>), and BeFrugal', f'<a href="{BASE}{COS_BONUS_PAGE}">its terms</a>; our own link is off for now), and BeFrugal')
+        if page != was:
+            f.write_text(page)
+            n += 1
+    return n
+
 
 def lookup_first():
     """Owner 2026-12-23: a person opens the page of all rates for ONE store, and the box that finds it stood two and a half phone screens down, under two offers and the
@@ -4328,7 +4365,10 @@ def _rk_end():
     """2026-12-11 (the owner: "Keep and fix today"): the quick line says the last day to join on the $50 offer, from Rakuten's terms
     as links.json's dated offer line gives it; nothing is said if the line has no date. Read: /go/rakuten views Dec 11-17."""
     m = re.search(r"give (\w+ \d+), (\d{4}) as the last day to join", LINKS.get("rakuten", {}).get("offer", ""))
-    return f" (Rakuten's terms give {m.group(1)} as the last day to join on it)" if m else ""
+    if m:
+        return f" (Rakuten's terms give {m.group(1)} as the last day to join on it)"
+    m = re.search(r"last day to join in Rakuten's terms, (\w+ \d+), \d{4}, has passed", LINKS.get("rakuten", {}).get("offer", ""))   # 12-28: a reader met the $50 above a button and no word of it
+    return f" (its last day, {m.group(1)}, has passed and no new one is posted: look for the amount on the page this link opens)" if m else ""
 
 
 def first_order_line():
@@ -6887,6 +6927,7 @@ b.addEventListener('click',function(){{try{{localStorage.setItem('wtf_noga','1')
     print(f"Sale day: {extras_saleday.place()}")
     print(f"Button: {extras_saleday.button_up()}")
     print(f"Paused link: {extras_paused.place({k: LINK_DOWN[k] for k in PAUSED})}")
+    print(f"Somebody who joined lately reads that the bonus still counts: {recent_joiner(LINK_DOWN)} pages")
     print(f"First order: {extras_firstorder.place()}")   # last: it only adds one script to pages that carry a Rakuten button
     # the pages whose built HTML differs from the copy last published: the only ones search engines are told about
     changed = [u for u, _ in urls if before.get(u + "index.html") != _blob_id((OUT / u / "index.html").read_bytes())]
@@ -6895,7 +6936,8 @@ b.addEventListener('click',function(){{try{{localStorage.setItem('wtf_noga','1')
     # (structured data stays in). The sitemap has done the same since 2026-12-05 (static_lastmod). The question box at the foot
     # is left out too: a new contact address in it would have reported 600 pages (owner 2026-12-22). And the cards of other pages at the
     # foot: they carry the neighbor's rate of the morning since 2026-12-23, which is news of that page, not of this one.
-    bare = lambda x: _CODE.sub(b"", _ASK.sub(b"", x))
+    # And the two lines about the paused link (owner 2026-12-28): the same words on 128 pages, news of none of them.
+    bare = lambda x: re.sub(rb'<p class="offnow".*?</p>|<!--paused:\d+-->', b"", _CODE.sub(b"", _ASK.sub(b"", x)), flags=re.S)
     old = published_texts([before[u + "index.html"] for u in changed if u + "index.html" in before])
     quiet = {u for u in changed if before.get(u + "index.html") in old
              and bare(old[before[u + "index.html"]]) == bare((OUT / u / "index.html").read_bytes())}

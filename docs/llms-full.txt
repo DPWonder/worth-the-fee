@@ -22,7 +22,7 @@
 - [What do the Marriott Gold and Hilton Gold status from Amex Platinum actually get you?](https://itsworththefee.com/amex-platinum-hotel-status-marriott-hilton-gold/): Hilton Gold gives a daily food credit or breakfast and 80% bonus points. Marriott Gold gives 25% bonus points and 2 p.m. checkout, with no breakfast.
 - [Does the Amex Platinum Lululemon credit work online? Yes: $75 a quarter](https://itsworththefee.com/amex-platinum-lululemon-credit-how-it-works/): Yes: lululemon.com and US stores, up to $75 a quarter (this one ends December 31), $300 a year, on an enrolled Amex Platinum. Outlets do not count.
 - [What are the Amex Platinum Oura and Equinox credits worth if you would not buy them anyway?](https://itsworththefee.com/amex-platinum-oura-and-equinox-credits/): Close to $0. The $200 Oura credit still leaves about $149 to pay for a ring, and the $300 Equinox credit covers only an app or part of a gym fee.
-- [Is the Amex Platinum a charge card or a credit card, and how does Pay Over Time work?](https://itsworththefee.com/amex-platinum-pay-over-time-how-it-works/): It works like a charge card with no preset limit, plus a Pay Over Time feature that lets eligible charges carry a balance with interest.
+- [Is the Amex Platinum a charge card or a credit card, and how does Pay Over Time work?](https://itsworththefee.com/amex-platinum-pay-over-time-how-it-works/): It works like a charge card, plus Pay Over Time, which lets charges carry a balance with interest. From February 1, 2027 Amex sets it to On.
 - [How do Amex Platinum purchase protection, return protection and extended warranty work?](https://itsworththefee.com/amex-platinum-purchase-protection-return-protection/): Amex Platinum covers new items for 90 days up to $10,000, refunds refused returns up to $300 an item, and adds up to a year of warranty.
 - [Is the Amex Platinum referral offer higher or lower than the public offer?](https://itsworththefee.com/amex-platinum-referral-vs-public-offer/): It can be higher, lower or the same. Read in December 2026, Amex's referral page and its public page both said as high as 175,000 points after $12,000.
 - [What rental car status and insurance come with the Amex Platinum?](https://itsworththefee.com/amex-platinum-rental-car-status-and-insurance/): Status with Hertz, Avis and National after enrolling, plus secondary damage cover up to $75,000. A paid add-on makes the cover primary.
@@ -3726,7 +3726,7 @@ Source: https://itsworththefee.com/amex-gold-card-worth-the-fee/
 Facts checked: 2026-12-08
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-Four Amex Gold credits run out on December 31, 2026: Resy (up to $50 for July to December), and December's dining ($10), Uber Cash ($10) and Dunkin' ($7). All need enrollment, and unused amounts do not roll over.
+Four Amex Gold credits run out on December 31, 2026: Resy (up to $50 for July to December), and December's dining ($10), Uber Cash ($10) and Dunkin' ($7). Resy, dining and Dunkin' need enrollment, Uber Cash needs the card added to your Uber account, and unused amounts do not roll over.
 
 For a home cook the Amex Gold Card can cover its $325 annual fee, but only if you spend a lot at US supermarkets or you would use its monthly credits anyway. On grocery points alone, valued at 1 cent each, it takes about $8,125 of supermarket spending a year to pay the fee back.
 
@@ -3761,7 +3761,7 @@ Grocery spend needed to match the $325 fee with no credits used:
 
 ## The credits, from a home cook's side
 
-The card has four recurring credits. All need enrollment, and unused amounts are lost each month or half-year.
+The card has four recurring credits. Resy, dining and Dunkin' need enrollment; for Uber Cash you add the card to your Uber account ([Uber's page](https://www.uber.com/us/en/u/amex/), read December 28, 2026). Unused amounts are lost each month or half-year.
 
 | Credit | Amount | Where | Useful if you cook at home? |
 |---|---|---|---|
@@ -6246,12 +6246,20 @@ No. Rings start at $349 plus tax, so at least $149 is left to pay after the $200
 # Is the Amex Platinum a charge card or a credit card, and how does Pay Over Time work?
 
 Source: https://itsworththefee.com/amex-platinum-pay-over-time-how-it-works/
-Facts checked: 2026-11-21
+Facts checked: 2026-12-28
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
 The Platinum Card works like a charge card: it has no preset spending limit, and charges are due in full each month unless a feature called Pay Over Time is active. With Pay Over Time active, eligible charges can be carried as a balance with interest, up to a limit Amex sets, which makes that part of the account behave like a credit card.
 
 This page is information, not financial advice.
+
+## What changes on February 1, 2027
+
+Amex wrote to card members that on that day "Pay Over Time will be set to On for accounts that have this feature", and that they can still choose to pay in full ([Frequent Miler](https://frequentmiler.com/pay-over-time-on-eligible-amex-cards-will-no-longer-be-optional-from-2-1-27/) prints the letter, November 3, 2026). [Your Mileage May Vary](https://yourmileagemayvary.com/2026/11/17/amex-pay-over-time-changes-2027/) (November 17, 2026) says the switch to turn it off goes too, on eligible personal Green, Gold and Platinum cards. Both were read on December 28, 2026; Amex's own page was not opened for this.
+
+**The one thing to check:** if you turned Pay Over Time off and your AutoPay is set to pay the minimum, set it to Statement Balance. Otherwise a bill that used to be paid in full can leave a balance that costs interest. If you pay the full balance by the due date, nothing changes for you.
+
+The parts below describe the agreement of September 2025, with the two settings as they are until then.
 
 ## Two balances on one account
 
@@ -6330,10 +6338,12 @@ It works like one. Charges are due in full each month unless Pay Over Time is ac
 No. The agreement says no interest is charged on automatically added charges when the full new balance is paid by the due date each month.
 
 **Can Pay Over Time be turned off?**
-Yes. The setting can be changed to inactive online or by phone, and new purchases are then due in full.
+Until January 31, 2027, yes: online or by phone. From February 1, 2027 Amex sets it to On for accounts that have the feature, and one blog reports that the switch to turn it off goes. Paying the full balance by the due date still avoids interest.
 
 ## Sources
 
+- [Frequent Miler: Pay Over Time on eligible Amex cards will no longer be optional from 2/1/27, November 3, 2026](https://frequentmiler.com/pay-over-time-on-eligible-amex-cards-will-no-longer-be-optional-from-2-1-27/)
+- [Your Mileage May Vary: Amex Pay Over Time changes 2027, November 17, 2026](https://yourmileagemayvary.com/2026/11/17/amex-pay-over-time-changes-2027/)
 - [American Express: Platinum Card Member Agreement, September 18, 2025](https://www.americanexpress.com/content/dam/amex/en-us/company/legal/cardmember-agreements/public-site-adhoc-2025-09-18/platinum-card-09-18-2025.pdf)
 - [The Points Guy: guide to Amex Pay Over Time](https://thepointsguy.com/credit-cards/american-express/your-ultimate-guide-to-amex-pay-over-time/)
 - [Upgraded Points: Amex no preset spending limit](https://upgradedpoints.com/credit-cards/amex-no-preset-limit/)
@@ -10598,19 +10608,19 @@ Source: https://itsworththefee.com/cash-back-sign-up-bonuses-compared/
 Facts checked: 2026-12-28
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-As read on December 23, 2026, the sign-up bonus for a new member who joins through a referral link was $80 in rewards at Capital One Shopping, $50 at Rakuten, $10 at BeFrugal and typically 2,000 points at Fetch; TopCashback's refer-a-friend page, last read on December 21, stated no bonus for a person who joins through a member's link, while two of its own partner join pages showed $25. The largest number is not the easiest to get: each bonus has its own steps, deadline and form of payment, set out in the table below.
+As read on December 28, 2026 (Fetch on December 23), the sign-up bonus for a new member who joins through a referral link was $80 in rewards at Capital One Shopping, $50 at Rakuten, $10 at BeFrugal and typically 2,000 points at Fetch; TopCashback's refer-a-friend page, last read on December 21, stated no bonus for a person who joins through a member's link, while two of its own partner join pages showed $25. The largest number is not the easiest to get: each bonus has its own steps, deadline and form of payment, set out in the table below.
 
 This page is information, not financial advice. The buttons on this page are this site's own referral links; what each pays the person who runs this site is stated beside the button.
 
-## Read again on December 23, 2026
+## What each program's own page said, and when
 
-Each program's own page was read on December 23, 2026, TopCashback's on December 21 (the bullets below keep the wording each page showed). Apart from TopCashback's end date, nothing had changed since December 1:
+Each bullet names the day its page was read. At Capital One Shopping, BeFrugal, Fetch and TopCashback the amounts were the same as on December 1, 2026:
 
-- **Capital One Shopping:** a member's invite page, read signed in, read "Give $80, Get $80"; its offer terms gave 7 days to install the extension and 30 days from then to spend $10 (21 on an iPhone, to be safe). The page this site's referral link opens was last read on December 13, when it read "A friend just gifted you an $80 Referral Bonus".
-- **Rakuten:** the refer-a-friend page read "Give and get unlimited $50 bonuses", with the condition "They join and spend $50. Qualifying purchases must be made within 90 days of joining and total $50." Rakuten's Best Buy store page told non-members "Join now for a free $10 Welcome Bonus." Rakuten's own page at rakuten.com/50 offered $50 a second way the same day: install its browser extension and make 3 purchases of $25 or more in the first 30 days, at least $75 in all, against $50 of purchases in 90 days through a referral link. Its terms say the two are "Not combinable", so the referral link is the route to Rakuten's $50 that asks least; the three routes are side by side on [the Rakuten sign-up bonus page](/rakuten-sign-up-bonus-december-2026/).
-- **BeFrugal:** the refer-a-friend page read "They get a $10 sign-up bonus once they earn $10 in Cash Back". The general join form was not read again.
-- **Fetch:** the referral page read "Typically, you and your friends will get 2,000 points for a referral."
-- **TopCashback:** two of its own partner join pages showed $25 after $10 of cash back earned within 180 days, now to December 31, 2027; its refer-a-friend page and terms stated no bonus for a person who joins through a member's link.
+- **Capital One Shopping, December 28, 2026:** a member's invite page, read signed in, read "Give $80, Get $80"; its offer terms gave 7 days to install the extension and 30 days from then to spend $10 (21 on an iPhone, to be safe). The page this site's referral link opens was last read on December 13, when it read "A friend just gifted you an $80 Referral Bonus".
+- **Rakuten, December 28, 2026:** the refer-a-friend page gave $50 to a new member who joins through a member's link and makes qualifying purchases of at least $50 within 90 days of joining. Rakuten's Best Buy store page, last read December 28, 2026, told non-members "Join now for a free $10 Welcome Bonus." Rakuten's own page at rakuten.com/50, last read December 28, 2026, offered $50 a second way: install its browser extension and make 3 purchases of $25 or more in the first 30 days, at least $75 in all. Its terms say the two are "Not combinable"; the three routes are side by side on [the Rakuten sign-up bonus page](/rakuten-sign-up-bonus-december-2026/).
+- **BeFrugal, December 28, 2026:** the refer-a-friend page read "They get a $10 sign-up bonus once they earn $10 in Cash Back". The general join form was not read again.
+- **Fetch, December 23, 2026:** the referral page read "Typically, you and your friends will get 2,000 points for a referral."
+- **TopCashback, December 21, 2026:** two of its own partner join pages showed $25 after $10 of cash back earned within 180 days, now to December 31, 2027; its refer-a-friend page and terms stated no bonus for a person who joins through a member's link.
 
 ## Cash back site and app sign-up bonuses right now, largest first
 
@@ -10648,7 +10658,7 @@ Rakuten shows a smaller welcome bonus on its own pages ($10 on its store pages w
 
 More on each: [Rakuten's welcome bonus against the referral bonus](/rakuten-welcome-bonus-vs-referral-bonus/), [how BeFrugal's $10 bonus works](/befrugal-sign-up-bonus-how-it-works/), [Rakuten against Capital One Shopping](/rakuten-vs-capital-one-shopping/), [how a Fetch referral code works](/fetch-referral-code-how-it-works/), [Rakuten against TopCashback](/rakuten-vs-topcashback/).
 
-The referral link or code for each, December 2026: [Capital One Shopping](/capital-one-shopping-referral-link-december-2026/), [Rakuten](/rakuten-referral-link-december-2026/), [BeFrugal](/befrugal-referral-link-december-2026/), [Fetch](/fetch-referral-code-december-2026/).
+The referral link or code for each: [Capital One Shopping](/capital-one-shopping-referral-link-december-2026/), [Rakuten](/rakuten-referral-link-december-2026/), [BeFrugal](/befrugal-referral-link-december-2026/), [Fetch](/fetch-referral-code-december-2026/).
 
 ## Who should skip which
 
@@ -10660,7 +10670,7 @@ The referral link or code for each, December 2026: [Capital One Shopping](/capit
 ## Quick answers
 
 **Which cash back site has the biggest sign-up bonus?**
-As read on December 23, 2026, Capital One Shopping's referral offer was the largest at $80 in rewards, paid as e-gift cards. Rakuten's $50 was the largest paid as cash.
+As last read, December 28, 2026, Capital One Shopping's referral offer was the largest at $80 in rewards, paid as e-gift cards. Rakuten's $50 was the largest paid as cash.
 
 **Which sign-up bonus is easiest to get?**
 Fetch asks for one receipt. Among the cash back sites, Capital One Shopping asks for $10 of spending within 30 days (iPhone: 21) plus the extension, and Rakuten asks for $50 of spending within 90 days.

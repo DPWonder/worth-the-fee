@@ -10,7 +10,7 @@ checked: 2026-12-21
 
 {{rkbonus:first}} Rakuten has no referral code to type in: a new member joins through a member's link, or enters that member's Rakuten email on the join form.
 
-This page is information, not financial advice. The button on this page is this site's own refer-a-friend link. If you join through it and qualify, the person who runs this site also gets a {{rkbonus:now}} bonus from Rakuten. The offer is for people who do not have a Rakuten account yet; it does nothing for existing members.
+This page is information, not financial advice. The button on this page is this site's own refer-a-friend link. If you join through it and qualify, the person who runs this site also gets a {{rkbonus:now}} bonus from Rakuten. The button is for people who do not have a Rakuten account yet; pressing it adds nothing to an account that is already open.
 
 Yes, there is a Rakuten referral link that gives you a bonus. {{rkbonus:status}} The bonus is for new members only and comes from joining through a member's link. The amount, the purchases it asks for and the last day to join are read again each morning; the steps and rules below were read in December 2026. {{january|Which offer is yours, until when you can buy and when you are paid: [the Rakuten sign-up bonus in January 2027, by the day you joined](/rakuten-sign-up-bonus-january-2027/).}}
 
@@ -26,7 +26,7 @@ Yes, there is a Rakuten referral link that gives you a bonus. {{rkbonus:status}}
 | Bonus without a referral | $10 welcome bonus on Rakuten's store pages, as last read {{rkbonus:others}} |
 | Cost to join | None; Rakuten's join article, read December 23, 2026, calls joining free |
 
-The page a referral link opens states the amount before you give any details. On December 1, 2026 it said a friend invites you to join and get a $50 bonus when you spend $50, with a footnote giving the 90-day limit and the new-member rule. If the page you land on shows a different amount, that page is the one that applies to you. Rakuten's referral FAQ says the new member gets "the bonus that was available on day of sign up."
+The page a referral link opens states the amount before you give any details. On December 1, 2026 it said a friend invites you to join and get a $50 bonus when you spend $50, with a footnote giving the 90-day limit and the new-member rule. That was our last look at it, so read it yourself before you type anything. If the page you land on shows a different amount, that page is the one that applies to you. Rakuten's referral FAQ says the new member gets "the bonus that was available on day of sign up."
 
 {{rkbonus:after}} The terms say the offer may be changed or ended at any time.
 
@@ -86,7 +86,7 @@ Yes. Every Rakuten member has a personal referral link, and a new member who joi
 | Through a member's referral link | {{rkbonus:now}} | Join and spend {{rkbonus:spend}} on qualifying purchases within {{rkbonus:window}} | {{rkbonus:day}} |
 | Without a referral | $10 welcome bonus | As shown on Rakuten's Best Buy store page | {{rkbonus:others}} |
 
-The link does nothing for someone who already has a Rakuten account, and no code is needed: the link itself carries the referral. The amount on the page the link opens is the one that applies to you.
+Pressing the link adds nothing to an account that is already open, and no code is needed: the link itself carries the referral. The amount on the page the link opens is the one that applies to you.
 
 ## Quick answers
 

@@ -163,7 +163,8 @@ def place(paused):
     tip = _open_tip(b) if box else ""
     for key, day in paused.items():
         name = b.LINKS[key]["name"]
-        note = f'<p class="offnow" style="font-weight:600">Paused since {day}: our {b.esc(name)} link is off while we check a problem with sign-ups, so its new-member reward cannot be started here now.</p>'
+        note = (f'<p class="offnow" style="font-weight:600">Paused since {day}: our {b.esc(name)} link is off while we check a problem with sign-ups. '
+                'Its new-member reward comes through a member\'s link: if you know a member, ask for theirs before you open an account.</p>')   # 12-28: a reader was left without a next step
 
         def own(page):      # on a page about this program alone: what is off, and how a reader still gets the reward
             r = re.search(r"When checked on ([A-Z][a-z]+ \d+, \d{4}), its offer terms gave (\$\d+)", page)
@@ -198,6 +199,8 @@ def place(paused):
                 top = re.search(r'<p class="minicta[^"]*">(?:(?!</p>).)*data-go="rakuten"(?:(?!</p>).)*</p>', page, re.S)
                 if top and any(h and name in h.group(0) for h in head):
                     page = page[:top.end()] + note + page[top.end():]
+            if shared:   # both tips stand under the button that is there, so the steps for that one come first (12-28)
+                page = re.sub(r'(<p class="fine firstorder costip">(?:(?!</p>).)*</p>(?:<script>(?:(?!</script>).)*</script>)?)(\s*)(<p class="fine firstorder">(?:(?!</p>).)*</p>(?:<script>(?:(?!</script>).)*</script>)?)', r"\3\2\1", page, count=1, flags=re.S)
             page = page.replace("This one is still open to you.", "This one is for you too, once our link is back.")
             if NO_BUTTONS:
                 page = _no_buttons(page, key, name, slug)

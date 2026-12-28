@@ -260,7 +260,7 @@ def _faq(c, r, checked):
     if c["key"] == "rakuten":
         return [("What is the Rakuten sign-up bonus right now?",
                  f"{bonus} for a new member who joins through a member's referral link, as Rakuten's refer-a-friend page stated it when read on {day}. "
-                 f"Without a referral, Rakuten's own store pages showed a $10 welcome bonus when read on {checked}. A new member gets one of the two, not both."),
+                 f"Without a referral, Rakuten's own store pages showed a $10 welcome bonus when last read on {next_terms.others_read()}. A new member gets only one of Rakuten's offers."),
                 ("How do you get the Rakuten sign-up bonus?",
                  "Join through a member's referral link before you have a Rakuten account, then make purchases that earn cash back. "
                  + (f'Rakuten\'s refer-a-friend page, read {day}, put it this way to the member who shares a link: "{cond}". ' if cond else "")
@@ -299,10 +299,10 @@ def _rules(c, checked, BASE):
                  "The welcome bonus terms say the two cannot be combined, and each is one per new member.",
                  ("The offer terms give October 1, 2026 through 11:59 PM Pacific on December 31, 2026 as the period for joining, and limit the bonus to new members in the 50 United States or D.C." if not s else
                   f"The offer terms give 11:59 PM Pacific on {s['last']} as the last moment to join, and limit the bonus to new members in the 50 United States or D.C." if s["open"] else
-                  f"The period for joining in the offer terms ended on {s['last']}, with no new last day posted when read on {s['day']}; the bonus is limited to new members in the 50 United States or D.C."),
+                  f"The last day to join that the offer terms name, {s['last']}, has passed, with no new last day posted when read on {s['day']}; the bonus is limited to new members in the 50 United States or D.C."),
                  "Orders at Amazon.com count toward neither bonus.",
-                 "Rakuten's pages did not all show one number that day; the page a person joins from shows the amount that applies."]
-        src = "Rakuten's refer-a-friend page, store pages and offer terms"
+                 "Rakuten's pages did not all show one number on December 1, 2026; the page a person joins from shows the amount that applies."]
+        src = f"Rakuten's refer-a-friend page and offer terms, and its store pages as last read on {next_terms.others_read()},"
         after = ""
         more = (f' The link itself and the joining steps: <a href="{BASE}rakuten-referral-link-december-2026/">Rakuten referral link, {next_terms.month_of("rakuten-referral-link-december-2026")}</a>. '
                 f'Where the first {asks} earns most: <a href="{BASE}rakuten-cash-back-rates-today-by-store/">Rakuten\'s rate at every store today</a>.')
@@ -344,8 +344,8 @@ def _three_ways(c, r, BASE):
             ("What a new member must do", f"Join through the link, then make qualifying purchases that total at least {next_terms.asks()[0]}",
              "Join from that page, install Rakuten's browser extension, then make 3 qualifying purchases of $25 or more each",
              "Join from the store page and make a qualifying purchase"),
-            ("Least you can spend", f"{next_terms.asks()[0]}, in any number of orders", "$75, in three orders", "Not stated on the store page"),
-            ("Time limit", f"{next_terms.asks()[1]} from joining", "Your first 30 days", "Not stated on the store page"),
+            ("Least you can spend", f"{next_terms.asks()[0]}, in any number of orders", "$75, in three orders", "$25 (its offer terms)"),
+            ("Time limit", f"{next_terms.asks()[1]} from joining", "Your first 30 days", "90 days (its offer terms)"),
             ("Browser extension needed", "No", "Yes", "No")]
     heads = ("", "Through a member's referral link", "Rakuten's own $50 page (rakuten.com/50)", "Rakuten's store pages, no referral")
     e = lambda x: html.escape(x, quote=False)

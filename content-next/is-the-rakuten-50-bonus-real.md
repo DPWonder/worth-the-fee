@@ -8,7 +8,7 @@ from: 2027-01-01
 checked: 2026-12-21
 ---
 
-Yes, the Rakuten {{rkbonus:now}} bonus is real and legitimate: an offer for new members in Rakuten's official referral terms. It is conditional, and it is not paid for joining alone. As read on {{rkbonus:day}}, a new member who joins through a member's referral link gets {{rkbonus:now}} after qualifying purchases totaling at least {{rkbonus:spend}} within {{rkbonus:window}}, and the money comes with a later cash back payment, not on the day of the purchase.
+Yes, the Rakuten {{rkbonus:now}} bonus is real and legitimate: an offer for new members in Rakuten's official referral terms. It is conditional, and it is not paid for joining alone. As read on {{rkbonus:day}}, a new member who joins through a member's referral link gets {{rkbonus:now}} after qualifying purchases totaling at least {{rkbonus:spend}} within {{rkbonus:window}}, and the money comes with a later cash back payment, not on the day of the purchase.{{rkbonus:passed}}
 
 **Is it open today?** {{rkbonus:status}} {{rkbonus:moved}}
 
@@ -57,9 +57,9 @@ The member who referred you is paid too. The offer terms read on December 23, 20
 
 ## How to check the offer yourself before joining
 
-1. Open a referral link and read the page before typing anything. On December 1, 2026 this site's link opened a Rakuten page saying a friend invites you to join and get a $50 bonus when you spend $50.
+1. Open a referral link and read the page before typing anything. On December 1, 2026 this site's link opened a Rakuten page saying a friend invites you to join and get a $50 bonus when you spend $50. That was our last look at it, so the amount you see there is the one to go by.
 2. Read the footnote on that page. It said you must be a new member, place qualifying orders totaling a minimum of $50 within 90 days of becoming a member, and be located in the 50 United States or D.C.
-3. Compare it with Rakuten's public refer-a-friend page, which states the amount for each side and the last day to join.
+3. Compare it with Rakuten's public refer-a-friend page, which states the amount for each side and the last day to join.{{rkbonus:oldday}}
 
 If the amount on the page you land on is different, that page is the one that applies to you. Rakuten's referral FAQ says the new member gets the bonus available on the day of sign-up.
 
@@ -86,7 +86,7 @@ The full rules on purchases are on [what counts as a qualifying purchase](/rakut
 | Store confirms the purchase | Typically 3 to 14 weeks; travel 45 to 120 days after completing the booking |
 | Bonus confirmed | At the same time as the related cash back |
 | Payment sent | By the next of February 15, May 15, August 15, November 15 |
-| Minimum balance to be paid | $5 on the help page; $5.00 in the terms updated December 10, 2026 |
+| Minimum balance to be paid | $5, on the help page and in the terms updated December 10, 2026 |
 
 So a person who joins and buys in early January 2027 should expect the bonus by May 15, 2027, or by August 15, 2027 if the store confirms later: Rakuten's blog pays cash back from January 1 to March 31 on the May date. Whether Rakuten pays a referral sign-up bonus ahead of those dates is not confirmed. {{january|Your own dates: [the Rakuten sign-up bonus in January 2027, by the day you joined](/rakuten-sign-up-bonus-january-2027/).}}
 

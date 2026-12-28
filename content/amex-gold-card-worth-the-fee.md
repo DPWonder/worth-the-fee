@@ -7,7 +7,7 @@ cta: amex
 checked: 2026-12-08
 ---
 
-{{until:2026-12-31|Four Amex Gold credits run out on December 31, 2026: Resy (up to $50 for July to December), and December's dining ($10), Uber Cash ($10) and Dunkin' ($7). All need enrollment, and unused amounts do not roll over.
+{{until:2026-12-31|Four Amex Gold credits run out on December 31, 2026: Resy (up to $50 for July to December), and December's dining ($10), Uber Cash ($10) and Dunkin' ($7). Resy, dining and Dunkin' need enrollment, Uber Cash needs the card added to your Uber account, and unused amounts do not roll over.
 
 |}}For a home cook the Amex Gold Card can cover its $325 annual fee, but only if you spend a lot at US supermarkets or you would use its monthly credits anyway. On grocery points alone, valued at 1 cent each, it takes about $8,125 of supermarket spending a year to pay the fee back.
 
@@ -42,7 +42,7 @@ Grocery spend needed to match the $325 fee with no credits used:
 
 ## The credits, from a home cook's side
 
-The card has four recurring credits. All need enrollment, and unused amounts are lost each month or half-year.
+The card has four recurring credits. Resy, dining and Dunkin' need enrollment; for Uber Cash you add the card to your Uber account ([Uber's page](https://www.uber.com/us/en/u/amex/), read December 28, 2026). Unused amounts are lost each month or half-year.
 
 | Credit | Amount | Where | Useful if you cook at home? |
 |---|---|---|---|

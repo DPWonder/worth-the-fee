@@ -289,7 +289,7 @@ def words(rows=None):
     ahead = r["end"] >= r["day"]      # the last day it names was still ahead when the page was read
     page = f"Rakuten's refer-a-friend page, read {day}, {'states' if ahead else yet + 'shows'} {r['now']} {who} and makes qualifying purchases totaling at least {r['spend']} within {window} of joining."
     joining = page + ((f" The last moment to join is {r['by']} Pacific on {end}" if r["by"] else f" The last day to join is {end}") + f"; somebody who joins on that day has until {long(plus(r['end'], r['days'] - 1))} to buy." if ahead else
-                      f" The period for joining that it names ended on {end}, and no new last day was posted.") + ("" if up or not ahead else " What Rakuten offers after that is not posted yet.") + was
+                      f" The last day to join that it names, {end}, has passed, and no new last day was posted.") + ("" if up or not ahead else " What Rakuten offers after that is not posted yet.") + was
     gap = [x for x in rows if x["day"] >= YEAR and x["end"] <= OLD_END]
     if up and gap:
         opened = (f"- What Rakuten counts for somebody who joined after {long(OLD_END)} and before its page named the new last day; read on {long(gap[-1]['day'])}{hour(gap[-1])}, it still named the old one. "
@@ -301,7 +301,7 @@ def words(rows=None):
                   "October 1; the new period was reported on October 2 and dated from October 1."
                   + ("" if ahead else f"\n- What Rakuten counts for somebody who joins after {end} and before its page names a new last day. The amount on the page you join from is the one to go by."))
     qa = (f"As read on {day}, {r['now']} after {r['spend']} of qualifying purchases within {window}, for a new member who joins through a member's link" + (f" by {end}." + ("" if up else " What Rakuten offers after that is not posted yet.") if ahead else
-          f". The period for joining that Rakuten's page names had ended on {end}, and no new last day was posted when it was read.") + was)
+          f". The last day to join that Rakuten's page names, {end}, had passed, and no new last day was posted when it was read.") + was)
     if later or r["day"] >= FEBRUARY:
         qa = f"{jan['now']} after {jan['spend']} of purchases within {jan['days']} days, as last read in that month on {long(jan['day'])}. {qa.replace(was, '')}"
     desc = fit(160, desc, desc.replace("Enter your day: last day to buy, first payment.", "Your last day to buy, by day."), f"Read {day}: {r['now']} after {r['spend']} of purchases. Your last day to buy and first payment, by the day you joined.")

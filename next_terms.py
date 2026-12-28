@@ -126,7 +126,7 @@ def period_words(checked):
     if not s:
         return "give 11:59 PM Pacific on December 31, 2026 as the end of the period for joining."
     return (f"give 11:59 PM Pacific on {s['last']} as the last moment to join." if s["open"] else
-            f"named a period for joining that ended on {s['last']}; no new last day was posted when the page was read on {s['day']}.")
+            f"named {s['last']} as the last day to join, which has passed; no new last day was posted when the page was read on {s['day']}.")
 
 
 def file_for(path):
@@ -158,20 +158,27 @@ def tokens():
         "first": (f"As read on {day}, a Rakuten referral link gives a new member a {now} bonus after qualifying purchases totaling at least {spend} within "
                   f"{window} of joining, for people who join by 11:59 PM Pacific on {last}.{was}" if up else
                   f"As read on {day}, Rakuten's refer-a-friend page still shows a {now} bonus for a new member who joins through a member's link and makes "
-                  f"qualifying purchases totaling at least {spend} within {window}; the period it names ended on {last}, and no new last day was posted yet. "
+                  f"qualifying purchases totaling at least {spend} within {window}; the last day to join that it names, {last}, has passed, and no new one was posted yet. "
                   f"The amount on the page a member's link opens, before you give any details, is the one that counts.{was}"),
         "status": (f"Rakuten's refer-a-friend page, read {day}, states {now} for a friend who joins and spends {spend} within {window} of joining, with "
                    f"{last} the last day to join.{was}" if up else
-                   f"Rakuten's refer-a-friend page, read {day}, still states {now} for a friend who joins and spends {spend} within {window} of joining; the "
-                   f"period in its terms ended {last}, and no new last day was posted yet.{was}"),
-        "last": f"{last}, 11:59 PM Pacific" if up else f"Not posted yet; the period before ended {last}",
+                   f"Rakuten's refer-a-friend page, read {day}, still states {now} for a friend who joins and spends {spend} within {window} of joining; the last "
+                   f"day to join that its terms name, {last}, has passed, and no new one was posted yet.{was}"),
+        "last": f"{last}, 11:59 PM Pacific" if up else f"Not posted yet; the last one named, {last}, has passed",
         "after": (f"What Rakuten will offer to people who join after {last} is not confirmed." if up else
                   "Which last day Rakuten sets next is not confirmed."
                   + (" After the period that ended September 30, 2026, the extension was reported on October 2, and the new period in Rakuten's terms began on October 1." if now == "$50" else "")),
         "ends": (f"The terms on Rakuten's refer-a-friend page, read {day}, give 11:59 PM Pacific on {last} as the last moment to join." if up else
-                 f"The period named in Rakuten's terms ended on {last}; its page still showed the {now} offer when read {day}, with no new last day posted yet."),
+                 f"The last day to join that Rakuten's terms name, {last}, has passed, and no new one was posted yet; its page still showed the {now} offer when read {day}."),
+        # the opening of the page whose title then asks "Did it end?"
+        "ended": (f"The terms on Rakuten's refer-a-friend page, read {day}, give 11:59 PM Pacific on {last} as the last moment to join." if up else
+                  f"Not by what Rakuten's own page shows: read {day}, it still offered the {now}, although the last day to join that its terms name, {last}, has passed and no new one was posted yet. "
+                  f"Before you join, look for {now} on the page the link opens."),
+        # the same, for a page whose opening does not speak of the last day at all; nothing while the offer has one
+        "passed": "" if up else f" The last day to join that Rakuten's terms name, {last}, has passed and no new one was posted yet; the page still showed the {now} on {day}.",
+        "oldday": "" if up else f" On {day} it still named {last}: an old day there does not settle it, the amount on the page the link opens does.",
         "endtitle": f"When does the Rakuten {now} bonus offer end? {last}" if up else f"Did the Rakuten {now} bonus end? Its page still shows it, read {day}",
-        "endshort": f"join by 11:59 PM Pacific on {last}." if up else f"Rakuten's page still shows {now}; the period it names ended {last}.",
+        "endshort": f"join by 11:59 PM Pacific on {last}." if up else f"{now} still shown; the last day it names, {last}, has passed.",
         "realshort": "Yes, and open." if up else "Yes, and still shown.",
         "two": "two different $50 offers" if now == "$50" else "two different new-member bonuses",
         "least": (f"**Which route asks least{' for the same $50' if now == '$50' else ''}:** the referral link. It needs {spend} of purchases against $75, allows {window} "
@@ -246,14 +253,14 @@ def join_text(top, offer, we_get=""):
         return {}
     welcome = f" Without a referral, Rakuten's store pages showed a $10 welcome bonus on {others_read()}."
     end = (f"; the last day to join on this offer is {s['last']}." if s["open"] else
-           f"; the period its terms name ended {s['last']}, and no new last day was posted yet.")
+           f"; the last day to join that its terms name, {s['last']}, has passed, and no new one was posted yet.")
     return {"we_get": ours(we_get),
             "top": f"New to Rakuten? When checked on {s['day']}, Rakuten's refer-a-friend page offered {s['now']} to a new member who joins through a member's link "
                    f"and spends {s['spend']} on qualifying purchases within {s['window']}{end}{welcome}",
             "offer": f"When checked on {s['day']}, Rakuten's refer-a-friend page offered a {s['now']} bonus after you join through a member's link and spend {s['spend']} "
                      f"on qualifying purchases within {s['window']}."
                      + (f" Rakuten's terms give {s['last']} as the last day to join on this offer." if s["open"] else
-                        f" The period in Rakuten's terms ended {s['last']}, and no new last day was posted yet; the page the link opens shows the amount that applies.")}
+                        f" The last day to join in Rakuten's terms, {s['last']}, has passed, and no new one was posted yet; the page the link opens shows the amount that applies.")}
 
 
 STANDARD = re.compile(rf"(?P<w>[Ww]hen|[Aa]s) checked on (?:{MONTHS}) \d+, 2026, Rakuten's referral offer was a \$50 bonus after "
@@ -275,7 +282,7 @@ P = [
   "The offer on Rakuten's referral page, read again on {day}, still asks for qualifying purchases totaling at least {spend} within {window}; no new last day to join was posted."),
  ("cash-back-sign-up-bonuses-compared", "| Rakuten | $50 | Join through a member's link and spend $50 on qualifying purchases | 90 days from joining; December 31, 2026 is the last day to join on this offer |",
   "| Rakuten | {now} | Join through a member's link and spend {spend} on qualifying purchases | {window} from joining; {last} is the last day to join on this offer |",
-  "| Rakuten | {now} | Join through a member's link and spend {spend} on qualifying purchases | {window} from joining; no last day posted when read {day} |"),
+  "| Rakuten | {now} | Join through a member's link and spend {spend} on qualifying purchases | {window} from joining; the last day to join it names, {last}, has passed, and no new one was posted when read {day} |"),
  ("does-topcashback-have-a-sign-up-bonus", "| Rakuten, member's link | $50 | Spend $50 on qualifying purchases | 90 days; December 31, 2026 is the last day to join on this offer |",
   "| Rakuten, member's link | {now} | Spend {spend} on qualifying purchases | {window}; {last} is the last day to join on this offer |",
   "| Rakuten, member's link | {now} | Spend {spend} on qualifying purchases | {window}; no last day posted when read {day} |"),
@@ -314,8 +321,8 @@ P = [
   "title: \"Rakuten referral bonus, {{rkbonus:month}}: {{rkbonus:now}} each\"",
   "title: \"Rakuten referral bonus, {{rkbonus:month}}: {{rkbonus:now}} each\""),
  ("rakuten-refer-a-friend-what-both-people-get", "gives {{rkbonus:now}} to each side. $70 is a targeted offer for some members who refer.",
-  "gives {{rkbonus:now}} to each side. A targeted $70 for some members was reported through December 31.",
-  "gives {{rkbonus:now}} to each side. A targeted $70 for some members was reported through December 31."),
+  "gives {{rkbonus:now}} to each side. A targeted $70 for some members was reported only until December 31.",
+  "gives {{rkbonus:now}} to each side. A targeted $70 for some members was reported only until December 31."),
  ("rakuten-refer-a-friend-what-both-people-get", "The $70 is a targeted offer for some members who refer, reported through December 31, 2026; the friend still gets $50.",
   "A targeted $70 for some members who refer was reported through December 31, 2026; the friend got $50 in that offer too.",
   "A targeted $70 for some members who refer was reported through December 31, 2026; the friend got $50 in that offer too."),

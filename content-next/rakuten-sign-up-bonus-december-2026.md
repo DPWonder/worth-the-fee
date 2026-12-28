@@ -10,7 +10,7 @@ checked: 2026-12-21
 
 On {{rkbonus:day}}, Rakuten's sign-up bonus was {{rkbonus:now}} for a new member who joins through a member's referral link and makes qualifying purchases totaling at least {{rkbonus:spend}} within {{rkbonus:window}}, and $10 for one who joins from Rakuten's own store pages with no referral (as last read {{rkbonus:others}}). {{rkbonus:ends}} Rakuten's own page at rakuten.com/50 showed a third route when last read {{rkbonus:others}}: $50 after installing its browser extension and making 3 purchases of $25 or more in the first 30 days. A new member gets one of these, never two, and none is paid for opening the account alone.
 
-This page is information, not financial advice. The button on this page is this site's own refer-a-friend link. If you join through it and qualify, the person who runs this site also gets a {{rkbonus:now}} bonus from Rakuten. The offer is for people who do not have a Rakuten account yet; it does nothing for existing members.
+This page is information, not financial advice. The button on this page is this site's own refer-a-friend link. If you join through it and qualify, the person who runs this site also gets a {{rkbonus:now}} bonus from Rakuten. The button is for people who do not have a Rakuten account yet; pressing it adds nothing to an account that is already open.
 
 {{january|Joined in December, or waiting for the bonus? [Which sign-up bonus is yours, the last day to buy and the payment date](/rakuten-sign-up-bonus-january-2027/), by the day you joined.}}
 
