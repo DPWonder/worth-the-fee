@@ -9,9 +9,21 @@ import re
 import extras_tools as x
 
 
+LIKE = "rakuten-nike-cash-back-how-it-works"
+OWNERS = {"rakuten-referral-link-if-you-already-have-an-account"}   # its readers have Rakuten already
+
+
 def place(paused):
     b, n = x._b(), 0
     today = datetime.date.today().isoformat()
+    # 2026-12-28, 11:05 AM: a page of the paused program that has no Rakuten button gets the box other pages carry, word for word, so the offer that is open
+    # is one press away. Presses arrive in Analytics with the position "paused". Undo: box = "" after the block below.
+    box = ""
+    if today <= "2026-12-31":
+        like = (b.OUT / LIKE / "index.html").read_text()
+        m = re.search(r'<p class="minicta"><span>(?:(?!</p>).)*data-go="rakuten" data-pos="top"(?:(?!</p>).)*</p>', like, re.S)
+        if m and "December 31, 2026" in m.group(0):
+            box = m.group(0).replace('data-pos="top"', 'data-pos="paused"')
     for key, day in paused.items():
         name = b.LINKS[key]["name"]
         for f in [b.OUT / "index.html", *b.OUT.glob("*/index.html")]:
@@ -20,9 +32,9 @@ def place(paused):
             if not hits:
                 continue
             note = f'<p class="offnow" style="font-weight:600">Paused since {day}: our {b.esc(name)} link is off while we check a problem with sign-ups, so its new-member reward cannot be started here now.'
-            other = ""
-            if 'data-go="rakuten"' not in page and today <= "2026-12-31":
-                other = f' Open today: <a href="{b.BASE}rakuten-sign-up-bonus-today/">Rakuten\'s $50 for new members</a>, with December 31 as the last day to join.'
+            other = box
+            if 'data-go="rakuten"' in page or f.parent.name in OWNERS:
+                other = ""
             at = {}
             for i, m in enumerate(hits):
                 if i == 0 or "data-pos=" not in m.group(0):
@@ -30,7 +42,8 @@ def place(paused):
                     if p >= 0 and "</p>" not in page[p:m.start()]:
                         at.setdefault(p, other if i == 0 else "")
             for p in sorted(at, reverse=True):
-                page = page[:p] + note + at[p] + "</p>" + page[p:]
+                page = page[:p] + note + "</p>" + at[p] + page[p:]
+            page = page.replace("This one is still open to you.", "This one is for you too, once our link is back.")
             if at:
                 f.write_text(page)
                 n += 1
