@@ -1,0 +1,28 @@
+(function(){
+var O={"bonus": "$50", "spend": "$50", "days": 90, "read": "December 28, 2026", "base": "/", "picks": [["Contact lenses", "1-800 Contacts", "4%", "glasses, eye exams, price-matched orders and the part covered by insurance earn nothing"], ["Pet food", "Chewy", "2%", "pet prescriptions, flea and tick products and Autoship orders after the first earn nothing"], ["Vitamins", "iHerb", "6%", "orders placed in the iHerb app or with a customer referral code earn nothing"]]},D=document,W=window,K="wtf_joinpress";
+function last(t){var d=new Date(t);d.setDate(d.getDate()+O.days-1);return d}
+function ymd(d){return ""+d.getFullYear()+("0"+(d.getMonth()+1)).slice(-2)+("0"+d.getDate()).slice(-2)}
+function count(n,v){if(W.gtag)W.gtag("event",n,v||{})}
+function add(d,n){var r=new Date(d);r.setDate(r.getDate()+n);return r}
+function ics(d){function ev(i,a,s){return["BEGIN:VEVENT","UID:"+i+ymd(d)+"@itsworththefee.com","DTSTAMP:"+ymd(new Date())+"T000000Z","DTSTART;VALUE=DATE:"+ymd(a),"DTEND;VALUE=DATE:"+ymd(add(a,1)),"SUMMARY:"+s,"END:VEVENT"]}
+return["BEGIN:VCALENDAR","VERSION:2.0","PRODID:-//Worth the Fee//First order//EN"].concat(ev("warn",add(d,-14),"Rakuten: 14 days left for "+O.spend+" of orders"),ev("last",d,"Rakuten: last day for "+O.spend+" of orders"),["END:VCALENDAR",""]).join("\r\n")}
+function el(t,s){var e=D.createElement(t);if(s)e.textContent=s;return e}
+function fine(){return W.matchMedia&&W.matchMedia("(hover:hover) and (pointer:fine)").matches}
+function show(a,t){if(D.getElementById("firstorder-next"))return;
+var d=last(t),day=d.toLocaleDateString("en-US",{month:"long",day:"numeric",year:"numeric"}),b=el("section"),l=el("ol");
+b.id="firstorder-next";b.setAttribute("aria-label","After you join Rakuten");b.style.cssText="border:2px solid var(--line);border-radius:12px;padding:14px 16px;margin:14px 0;font-size:16px;line-height:1.5;text-align:left";
+b.appendChild(el("strong","Joined Rakuten? The "+O.bonus+" comes once you have spent "+O.spend+", not from joining."));
+["Open the store from Rakuten, not from this page or a bookmark, and only then fill the cart.",
+"Count only items that earn cash back, before tax and shipping. Smaller orders add up; returned orders do not count.",
+"Nothing to buy today? If you joined today, your last day is "+day+". Buy only what you would buy anyway."].forEach(function(s){l.appendChild(el("li",s))});b.appendChild(l);
+if(O.picks.length){var q=el("p","What do you buy anyway? "),o=el("p");o.setAttribute("aria-live","polite");O.picks.forEach(function(p){var k=el("button",p[0]);k.type="button";k.style.cssText="margin:4px 6px 4px 0;padding:10px 14px;font:inherit;border:1px solid var(--line);border-radius:10px;background:transparent;color:inherit;cursor:pointer";
+k.addEventListener("click",function(){o.textContent="On Rakuten, search for "+p[1]+" and open it from there. Rakuten showed "+p[2]+" there on "+O.read+". Not everything counts: "+p[3]+".";count("joined_pick",{store:p[1]})});q.appendChild(k)});b.appendChild(q);b.appendChild(o)}
+var w=el("a","What counts, in full");w.href=O.base+"rakuten-bonus-qualifying-purchase-what-counts/";w.addEventListener("click",function(){count("joined_whatcounts")});
+if(fine()){var c=el("a","Put the last day in my calendar");c.href=URL.createObjectURL(new Blob([ics(d)],{type:"text/calendar"}));c.download="rakuten-last-day.ics";c.addEventListener("click",function(){count("joined_calendar")});b.appendChild(c);b.appendChild(D.createTextNode(" \u00b7 "))}
+b.appendChild(w);(a.closest("p,div")||a).insertAdjacentElement("afterend",b);count("joined_panel")}
+function all(){return[].slice.call(D.querySelectorAll('a[data-go="rakuten"]'))}
+D.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest('a[data-go="rakuten"]');if(!a)return;var t=Date.now();
+try{sessionStorage.setItem(K,JSON.stringify([t,location.pathname,all().indexOf(a)]))}catch(z){}
+if(fine()&&!D.querySelector("script[data-same-tab]")){a.target="_blank";a.rel="sponsored nofollow noopener";setTimeout(function(){show(a,t)},400)}},true);
+W.addEventListener("pageshow",function(){var v;try{v=JSON.parse(sessionStorage.getItem(K))}catch(z){}if(!v||v[1]!==location.pathname)return;var a=all()[v[2]]||all()[0];if(a)show(a,v[0])});
+})();

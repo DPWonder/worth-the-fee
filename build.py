@@ -40,6 +40,7 @@ import extras_ext
 import extras_newyear
 import extras_honey
 import extras_button
+import extras_firstorder
 import extras_saleday
 import next_terms
 import raises
@@ -5320,6 +5321,15 @@ def sale_today_page():
     return title, desc
 
 
+def _last_day_to_join():
+    """2026-12-28: the look-up's answer is where people decide, so the offer's last day stands there too. From links.json's dated line; gone the day after."""
+    from datetime import datetime
+    m = re.search(r"give (\w+ \d+, \d{4}) as the last day to join", LINKS.get("rakuten", {}).get("offer", ""))
+    if not m or datetime.strptime(m[1], "%B %d, %Y").date().isoformat() < str(RATE_DAY):
+        return ""
+    return f"; the last day to join for it is {m[1].split(',')[0]}"
+
+
 def lookup_pitch_js():
     """Owner chat 2026-12-20 (the owner: "fix the rate pages today, don't wait for tomorrow"): the two rate pages had 36 landings
     and 0 Rakuten presses in Dec 14-20, and the look-up answer named a rate and stopped. This is the JavaScript of
@@ -5334,7 +5344,7 @@ def lookup_pitch_js():
     if m and LINKS.get("rakuten", {}).get("button"):
         join = (" <strong>Not a Rakuten member yet?</strong> Join before you buy at '+esc(n)+': an order there that earns cash back "
                 f"also counts toward the ${m.group(1)} new-member bonus (${m.group(2)} of qualifying purchases within {m.group(3)} days "
-                "of joining, as last read; the dated terms are in the box above). Referral link: we earn if you sign up. "
+                f"of joining, as last read{_last_day_to_join()}; the dated terms are in the box above). Referral link: we earn if you sign up. "
                 f'<a class="btn small" rel="sponsored nofollow" data-go="rakuten" data-pos="lookup" href="{BASE}go/rakuten/">'
                 f'{esc(LINKS["rakuten"]["button"])}</a>')
     # Owner 2026-12-23: the sentence promised for EVERY store that an order there counts toward the bonus. Walmart's never do, a trip and three stores that pay very late may
@@ -6565,7 +6575,8 @@ var h=location.hash.replace('#','');draw(D[h]?h:'amex');
 <p class="lede">Short version: this site sets analytics cookies only, you can turn them off here, and the site works the same without them.</p>
 <h2>Cookies this site sets</h2>
 <ul><li><strong>Google Analytics</strong> (names starting <code>_ga</code>, kept up to two years). They let us count visits and clicks on referral buttons. They do not tell us who you are.</li>
-<li><strong>Your choice.</strong> Your answer to the cookie notice is kept in your browser's local storage, not in a cookie, so we do not ask again.</li></ul>
+<li><strong>Your choice.</strong> Your answer to the cookie notice is kept in your browser's local storage, not in a cookie, so we do not ask again.</li>
+<li><strong>The Rakuten button you pressed.</strong> Kept in this browser tab only, until you close it, so the page can show you what brings the bonus when you come back.</li></ul>
 <p>We set no advertising cookies and run no ads.</p>
 <h2>Turn analytics off</h2>
 <p><button type="button" id="gaoff">Turn analytics off on this device</button> <span id="gastate"></span></p>
@@ -6857,6 +6868,7 @@ b.addEventListener('click',function(){{try{{localStorage.setItem('wtf_noga','1')
     print(f"Cash back button: {extras_button.place()}")
     print(f"Sale day: {extras_saleday.place()}")
     print(f"Button: {extras_saleday.button_up()}")
+    print(f"First order: {extras_firstorder.place()}")   # last: it only adds one script to pages that carry a Rakuten button
     # the pages whose built HTML differs from the copy last published: the only ones search engines are told about
     changed = [u for u, _ in urls if before.get(u + "index.html") != _blob_id((OUT / u / "index.html").read_bytes())]
     # Owner 2026-12-22: a script or style that sits in every page is not news. Its repair would have told Bing and IndexNow that
