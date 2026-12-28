@@ -6589,7 +6589,13 @@ b.addEventListener('click',function(){{try{{localStorage.setItem('wtf_noga','1')
     # offers the issuer's own page and the link. links.json stays as it is. When a person has seen the link work again, take the entry out.
     # 6:50 AM: taken out again: the link copied fresh from the account is the same, letter for letter, and the error came in a private Safari tab, where scripts of the page
     # arrived at do not see what stands behind the "?" of an address (Amex's code stands there).
-    LINK_DOWN = {}
+    # 2026-12-28, 8 AM: sign-ups that do not look like people came in through this address, opened from outside our pages, so the owner's rule of 12-27 pauses it.
+    # The buttons on the pages stay; whoever presses one reads that the link is paused. An entry with its own text goes in PAUSED too. Undo: take both entries out.
+    LINK_DOWN = {"capitaloneshopping": "December 28, 2026"}
+    PAUSED = {"capitaloneshopping": ("Our Capital One Shopping link is paused",
+                                     "We paused it on {day} while we check a problem with sign-ups. The new-member reward we describe comes only through a member's link, "
+                                     "so if you want it, please try again another day.",
+                                     "https://capitaloneshopping.com/", "Open Capital One Shopping without the reward")}
     for k, v in LINKS.items():
         url = esc(v["url"])
         # 2026-12-24: the jump is the first thing in the file, before any style or counter: the press was counted on the page it came from (referral_click). What stands
@@ -6600,7 +6606,7 @@ b.addEventListener('click',function(){{try{{localStorage.setItem('wtf_noga','1')
         road = (r"""try{var h="";try{h=new URL(document.referrer).hostname}catch(z){}if(!/(^|\.)itsworththefee\.com$/.test(h)&&/(^|\.)itsworththefee\.com$/.test(location.hostname)"""
                 r"""&&!navigator.globalPrivacyControl&&!localStorage.getItem("wtf_noga"))navigator.sendBeacon("https://www.google-analytics.com/g/collect?v=2&tid=G-RQB06CSYNM&cid=1.1&sid=1&en=go_direct"""
                 f"""&dl="+encodeURIComponent(location.origin+"/go/{k}/")+"&ep.link={k}&ep.from="+encodeURIComponent(h||"none"))}}catch(e){{}}""")
-        jump = "" if k in LINK_DOWN else f'<script>{road}location.replace({json.dumps(v["url"])})</script><noscript><meta http-equiv="refresh" content="0;url={url}"></noscript>\n'
+        jump = f'<script>{road}</script>\n' if k in PAUSED else "" if k in LINK_DOWN else f'<script>{road}location.replace({json.dumps(v["url"])})</script><noscript><meta http-equiv="refresh" content="0;url={url}"></noscript>\n'
         if k == "amex":   # 2026-12-24, the owner's decision: without a referrer a private Safari tab shows Amex's page the whole address, code included; with one it shows an error
             jump = '<meta name="referrer" content="no-referrer">\n' + jump
         page = f"""<!doctype html><html lang="en"><head><meta charset="utf-8">
@@ -6609,7 +6615,13 @@ b.addEventListener('click',function(){{try{{localStorage.setItem('wtf_noga','1')
 <style>:root{{color-scheme:light dark}}body{{margin:0;font:17px/1.6 -apple-system,system-ui,sans-serif;background:#fff;color:#111827}}.go{{max-width:26rem;margin:0 auto;padding:18vh 20px 40px;text-align:center}}.go h1{{font-size:1.5rem;line-height:1.25;margin:0 0 .5rem}}.go .btn{{display:block;margin:1.4rem 0;padding:1rem 1.2rem;border-radius:12px;background:#1d4ed8;color:#fff;font-weight:700;font-size:1.1rem;text-decoration:none}}.go a{{color:#1d4ed8}}.go small{{opacity:.8}}@media(prefers-color-scheme:dark){{body{{background:#0f1520;color:#e5e7eb}}.go a{{color:#93b4ff}}}}.go .btn{{color:#fff}}{"" if k in LINK_DOWN else ".go{opacity:0;animation:s .2s 2.5s forwards}@keyframes s{to{opacity:1}}"}</style>
 {ANALYTICS if k in LINK_DOWN else ""}</head>
 <body><main><div class="go"><h1>Taking you to {esc(v["name"])}</h1>{"<p>On an iPhone, tap Open when it asks to open the App Store.</p>" if k == "fetch" else ""}<a class="btn" rel="sponsored nofollow" href="{url}">Open {esc(v["name"])}</a><p><small>This is a referral link: we may earn a bonus.</small></p></div></main></body></html>"""
-        if k in LINK_DOWN:
+        if k in PAUSED:
+            head, why, home, label = PAUSED[k]
+            page = re.sub(r'(?s)<div class="go">.*?</div>', lambda m:
+                          f'<div class="go"><h1>{esc(head)}</h1><p>{esc(why.format(day=LINK_DOWN[k]))}</p>'
+                          f'<a class="btn" href="{BASE}rakuten-cash-back-rates-today-by-store/">See what your store pays at Rakuten today</a>'
+                          f'<p><a rel="nofollow" href="{home}">{esc(label)}</a>. We earn nothing there.</p></div>', page, count=1).replace(f"<title>Opening {esc(v['name'])}</title>", f"<title>{esc(head)}</title>")
+        elif k in LINK_DOWN:
             page = re.sub(r'(?s)<div class="go">.*?</div>', lambda m:
                           f'<div class="go"><h1>This referral link showed an error</h1>'
                           f'<p>When we opened it on {LINK_DOWN[k]}, the page at American Express said that something was wrong. We are looking into it.</p>'
