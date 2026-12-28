@@ -1,12 +1,12 @@
 # Stores at their highest Rakuten rate today, December 2026
 
 Source: https://itsworththefee.com/rakuten-stores-at-highest-rate-today/
-Rates read: 2026-12-27
+Rates read: 2026-12-28
 Publisher: Worth the Fee (independent; this page ends with a disclosed referral link)
 
-On December 27, 2026, 15 of 489 stores we read daily showed their highest Rakuten rate since Nov 24, 240 were below it and 234 never moved. "Highest" means the highest of our own daily readings since November 24, 2026, not the highest ever.
+On December 28, 2026, 14 of 489 stores we read daily showed their highest Rakuten rate since Nov 24, 241 were below it and 234 never moved. "Highest" means the highest of our own daily readings since November 24, 2026, not the highest ever.
 
-## At their highest reading on December 27, 2026
+## At their highest reading on December 28, 2026
 
 | Store | Rate | Lowest reading |
 |---|---|---|
@@ -17,7 +17,6 @@ On December 27, 2026, 15 of 489 stores we read daily showed their highest Rakute
 | The Bouqs | 8.5% | 4% |
 | Booking.com | Up to 8% | Up to 5% |
 | Agoda | 6% | 3% |
-| Sperry | 6% | 2% |
 | Arc'teryx | 5% | 2% |
 | Avis | 5% | 2.5% |
 | Budget | 5% | 2.5% |
@@ -37,7 +36,6 @@ On December 27, 2026, 15 of 489 stores we read daily showed their highest Rakute
 | ProFlowers | 15% | 20% (Dec 14) |
 | EyeBuyDirect | Up to 10% | Up to 15% (Dec 21) |
 | LG | 10% | 15% (Dec 21) |
-| Tory Burch | 10% | 15% (Nov 30) |
 | Viator | 10% | 15% (Nov 30) |
 | Sixt | 9% | 12% (Dec 21) |
 | Finish Line | 8% | 15% (Nov 30) |
@@ -53,6 +51,7 @@ On December 27, 2026, 15 of 489 stores we read daily showed their highest Rakute
 | iHerb | 6% | 20% (Dec 6) |
 | Kids Foot Locker | 6% | 10% (Dec 26) |
 | NARS | 6% | 15% (Dec 21) |
+| Tory Burch | 6% | 15% (Nov 30) |
 | Woot | Up to 6% | Up to 12% (Dec 6) |
 | Brilliant Earth | Up to 5% | Up to 10% (Dec 2) |
 | Canon | 5% | 10% (Dec 26) |
@@ -238,6 +237,7 @@ On December 27, 2026, 15 of 489 stores we read daily showed their highest Rakute
 | Snapfish | 2% | 10% (Dec 14) |
 | Sonos | 2% | 12% (Nov 29) |
 | Spanx | 2% | 10% (Dec 14) |
+| Sperry | 2% | 6% (Dec 27) |
 | Stanley | 2% | 15% (Dec 14) |
 | Staples | 2% | Up to 15% (Nov 30) |
 | Steve Madden | 2% | 15% (Nov 30) |

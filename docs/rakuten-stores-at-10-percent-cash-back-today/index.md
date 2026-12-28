@@ -1,12 +1,12 @@
 # Which stores are 10% cash back on Rakuten today? December 2026
 
 Source: https://itsworththefee.com/rakuten-stores-at-10-percent-cash-back-today/
-Rates read: 2026-12-27
+Rates read: 2026-12-28
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On December 27, 2026 at about 5:24 AM Pacific time, 14 of the 502 stores this site reads on Rakuten each day showed a headline rate of 10% or more; the first three by rate were McAfee (95%), Teleflora (22%) and Blue Apron (20%).
+On December 28, 2026 at about 5:27 AM Pacific time, 13 of the 502 stores this site reads on Rakuten each day showed a headline rate of 10% or more; the first three by rate were McAfee (95%), Teleflora (22%) and Blue Apron (20%).
 
-## Stores at 10% or more on December 27, 2026
+## Stores at 10% or more on December 28, 2026
 
 Every one of the 502 stores read that showed a headline rate of 10% or more, highest first. Stores that showed less, no cash back, or an amount in dollars are left out.
 
@@ -24,21 +24,20 @@ Every one of the 502 stores read that showed a headline rate of 10% or more, hig
 | e.l.f. Cosmetics | 10% | Stated without "up to" |
 | EyeBuyDirect | Up to 10% | Stated with "up to" |
 | LG | 10% | Stated without "up to" |
-| Tory Burch | 10% | Stated without "up to" |
 | Viator | 10% | Stated without "up to" |
 
 "Up to" in a rate means the top rate applies to some items or categories at that store only, and other items earn less. A headline rate can also carry conditions, such as new customers only or certain plans or items, and Rakuten's own page for the store states them.
 
 ## Which stores are 10% cash back on Rakuten today?
 
-On December 27, 2026 at about 5:24 AM Pacific time, 14 of the 502 stores this site reads on Rakuten each day showed a headline rate of 10% or more; the first three by rate were McAfee (95%), Teleflora (22%) and Blue Apron (20%). The first ten by rate: McAfee (95%), Teleflora (22%), Blue Apron (20%), Meta (20%), NordVPN (20%), Norton (20%), FTD (15%), ProFlowers (15%), Best Buy (up to 10%) and e.l.f. Cosmetics (10%). The table on this page lists all 14.
+On December 28, 2026 at about 5:27 AM Pacific time, 13 of the 502 stores this site reads on Rakuten each day showed a headline rate of 10% or more; the first three by rate were McAfee (95%), Teleflora (22%) and Blue Apron (20%). The first ten by rate: McAfee (95%), Teleflora (22%), Blue Apron (20%), Meta (20%), NordVPN (20%), Norton (20%), FTD (15%), ProFlowers (15%), Best Buy (up to 10%) and e.l.f. Cosmetics (10%). The table on this page lists all 13.
 
 ## What does "up to 10%" cash back mean on Rakuten?
 
-"Up to" means the top rate applies to some items or categories at that store only, and other items earn less. Of the 14 stores at 10% or more on December 27, 2026, 2 were stated with "up to" and 12 without it.
+"Up to" means the top rate applies to some items or categories at that store only, and other items earn less. Of the 13 stores at 10% or more on December 28, 2026, 2 were stated with "up to" and 11 without it.
 
 ## How many Rakuten stores are at 15% or more today?
 
-On December 27, 2026, 8 of the 502 stores read showed a headline rate of 15% or more, among them McAfee (95%), Teleflora (22%), Blue Apron (20%), Meta (20%) and NordVPN (20%).
+On December 28, 2026, 8 of the 502 stores read showed a headline rate of 15% or more, among them McAfee (95%), Teleflora (22%), Blue Apron (20%), Meta (20%) and NordVPN (20%).
 
 Today's rate at every store: https://itsworththefee.com/rakuten-cash-back-rates-today-by-store/

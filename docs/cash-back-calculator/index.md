@@ -1,16 +1,16 @@
 # Rakuten cash back calculator for 500 stores
 
 Source: https://itsworththefee.com/cash-back-calculator/
-Rates read: 2026-12-27
+Rates read: 2026-12-28
 Publisher: Worth the Fee (independent; the page has disclosed referral links)
 
-Type a store and an amount: the cash back at Rakuten's rate of December 27, 2026, the sum for a new member who joins by December 31, and what earns nothing.
+Type a store and an amount: the cash back at Rakuten's rate of December 28, 2026, the sum for a new member who joins by December 31, and what earns nothing.
 
 Your own order can stand in the address of this page: [itsworththefee.com/cash-back-calculator/?store=Old+Navy&amount=120](https://itsworththefee.com/cash-back-calculator/?store=Old+Navy&amount=120) opens with $120 at Old Navy, and the store and the amount in it can be changed.
 
 ## How the sum is made
 
-The rate is the one on Rakuten's public page for the store. We open these pages once a day, signed out, and the box names the day; the newest reading is of December 27, 2026. Your amount times that rate is the cash back, rounded to the cent. Put in what you pay for the items of an online order: taxes and shipping earn nothing.
+The rate is the one on Rakuten's public page for the store. We open these pages once a day, signed out, and the box names the day; the newest reading is of December 28, 2026. Your amount times that rate is the cash back, rounded to the cent. Put in what you pay for the items of an online order: taxes and shipping earn nothing.
 
 "Up to" is the highest rate on the store's list, and most items earn less. Where we have read that list, the box gives the lowest and the highest sum.
 
@@ -42,7 +42,7 @@ This page is information, not financial advice.
 
 The sum is for a member. "Up to" means that most items earn less.
 
-| Store | Rakuten's rate, December 27 | What $100 brings |
+| Store | Rakuten's rate, December 28 | What $100 brings |
 |---|---|---|
 | 1-800 Contacts | 4% | $4.00 |
 | 1-800-Flowers | 2% | $2.00 |
@@ -231,7 +231,7 @@ The sum is for a member. "Up to" means that most items earn less.
 | Harbor Freight | no cash back | nothing |
 | Harry & David | 2.5% | $2.50 |
 | Harry's | 3.5% | $3.50 |
-| HelloFresh | $15 | a dollar amount with its own conditions |
+| HelloFresh | up to $20 | a dollar amount with its own conditions |
 | Helly Hansen | 2.5% | $2.50 |
 | Helzberg Diamonds | 2% | $2.00 |
 | Herman Miller | 2% | $2.00 |
@@ -448,7 +448,7 @@ The sum is for a member. "Up to" means that most items earn less.
 | Sorel | 2% | $2.00 |
 | Southwest Airlines | no cash back | nothing |
 | Spanx | 2% | $2.00 |
-| Sperry | 6% | $6.00 |
+| Sperry | 2% | $2.00 |
 | Spirit Halloween | no cash back | nothing |
 | SSENSE | no cash back | nothing |
 | Stadium Goods | 2% | $2.00 |
@@ -493,7 +493,7 @@ The sum is for a member. "Up to" means that most items earn less.
 | Tommy Hilfiger | 2% | $2.00 |
 | Tommy John | 3.5% | $3.50 |
 | Torrid | 2% | $2.00 |
-| Tory Burch | 10% | $10.00 |
+| Tory Burch | 6% | $6.00 |
 | Toys R Us | no cash back | nothing |
 | Tractor Supply | 1% | $1.00 |
 | Travelocity | up to 3% | up to $3.00 |

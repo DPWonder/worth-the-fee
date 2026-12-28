@@ -1,12 +1,12 @@
 # Promo code or cash back? Check your store before you pay
 
 Source: https://itsworththefee.com/promo-code-or-cash-back/
-Facts checked: 2026-12-27
+Facts checked: 2026-12-28
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-Usually the code: take whichever is more dollars. On December 27, 2026 the cash back at Rakuten, a free cash back site, was under 10% at 402 of the 416 stores where we read a percentage, so a 10% code took more off there. Often you cannot have both. We have read what the terms of 413 stores on Rakuten say about codes (newest reading December 27, 2026): 65 cancel the cash back if you use a code from elsewhere, 217 say it may be canceled, and 131 say nothing about codes.
+Usually the code: take whichever is more dollars. On December 28, 2026 the cash back at Rakuten, a free cash back site, was under 10% at 403 of the 416 stores where we read a percentage, so a 10% code took more off there. Often you cannot have both. We have read what the terms of 413 stores on Rakuten say about codes (newest reading December 28, 2026): 65 cancel the cash back if you use a code from elsewhere, 217 say it may be canceled, and 131 say nothing about codes.
 
-Rakuten has more stores than the 413 counted here: they are the ones whose terms we have, read between December 2 and December 27, 2026. This page is information, not financial advice. When checked on December 27, 2026, Rakuten's referral offer was a $50 bonus after you join and spend $50 on qualifying purchases within 90 days. The terms on Rakuten's refer-a-friend page, read December 27, 2026, give 11:59 PM Pacific on December 31, 2026 as the last moment to join.
+Rakuten has more stores than the 413 counted here: they are the ones whose terms we have, read between December 2 and December 28, 2026. This page is information, not financial advice. When checked on December 28, 2026, Rakuten's referral offer was a $50 bonus after you join and spend $50 on qualifying purchases within 90 days. The terms on Rakuten's refer-a-friend page, read December 28, 2026, give 11:59 PM Pacific on December 31, 2026 as the last moment to join.
 
 ## What the terms say about codes
 
@@ -66,9 +66,9 @@ The look-up on this page can start with your own numbers: [itsworththefee.com/pr
 
 ## Where cash back was more than a 10% code
 
-On December 27, 2026, these 8 of the stores we read had one rate above 10% for everything that earns:
+On December 28, 2026, these 8 of the stores we read had one rate above 10% for everything that earns:
 
-| Store | Cash back, December 27 | A code from elsewhere |
+| Store | Cash back, December 28 | A code from elsewhere |
 |---|---|---|
 | [McAfee](/rakuten-mcafee-cash-back-how-it-works/) | 95%, once per member | Cancels it |
 | [Teleflora](/rakuten-teleflora-cash-back-how-it-works/) | 22% | Any code cancels it |

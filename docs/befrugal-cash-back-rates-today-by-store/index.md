@@ -1,14 +1,14 @@
 # BeFrugal cash back rates today, by store
 
 Source: https://itsworththefee.com/befrugal-cash-back-rates-today-by-store/
-Rates read: 2026-12-27
+Rates read: 2026-12-28
 Publisher: Worth the Fee (independent; this page carries disclosed referral links)
 
-On December 27, 2026, BeFrugal's own store pages showed cash back at 262 of the 324 stores read that morning. The highest rate for orders after a new member's first was up to 45% at McAfee. BeFrugal's rate for such later orders was higher than Rakuten's rate at 128 of the 319 stores read at both sites that morning. At 235 of the 324 stores its page shows a higher figure, mostly 5 points more: that is for a new member's first order, where it adds at most $6. An "up to" rate is a ceiling: it applies to some items or categories only, and most earn less.
+On December 28, 2026, BeFrugal's own store pages showed cash back at 262 of the 324 stores read that morning. The highest rate for orders after a new member's first was up to 45% at McAfee. BeFrugal's rate for such later orders was higher than Rakuten's rate at 129 of the 319 stores read at both sites that morning. At 235 of the 324 stores its page shows a higher figure, mostly 5 points more: that is for a new member's first order, where it adds at most $6. An "up to" rate is a ceiling: it applies to some items or categories only, and most earn less.
 
 ## Highest BeFrugal cash back rates today
 
-The 10 highest rates for later orders among the 324 stores read on December 27, 2026, by rate and then by name. Stores where BeFrugal pays new customers only are left out. 1 more store showed the same figure as the last one listed; the full table below has them. "Up to" means the rate applies to some items or categories only.
+The 10 highest rates for later orders among the 324 stores read on December 28, 2026, by rate and then by name. Stores where BeFrugal pays new customers only are left out. 1 more store showed the same figure as the last one listed; the full table below has them. "Up to" means the rate applies to some items or categories only.
 
 1. McAfee: up to 45%
 2. Norton: 20%
@@ -21,7 +21,7 @@ The 10 highest rates for later orders among the 324 stores read on December 27, 
 9. Oakley: up to 11%
 10. Ray-Ban: up to 11%
 
-## BeFrugal's rate at every store read on December 27, 2026
+## BeFrugal's rate at every store read on December 28, 2026
 
 | Store | BeFrugal, later orders | A new member's first order | Rakuten |
 |---|---|---|---|
@@ -86,7 +86,7 @@ The 10 highest rates for later orders among the 324 stores read on December 27, 
 | ProFlowers | 5% | 10%, up to $120 | 15% |
 | Samsonite | 5% | 10%, up to $120 | 2.5% |
 | Sephora | 5% | 5%, that day, up to $150; standard 4% | 2% |
-| Sperry | 5% | 10%, up to $120 | 6% |
+| Sperry | 5% | 10%, up to $120 | 2% |
 | Teleflora | 5% | 14%, new customers | 22% |
 | Travelocity | Up to 5% | the same | Up to 3% |
 | Vitamix | 5% | 10%, up to $120 | 4.5% |
@@ -146,6 +146,7 @@ The 10 highest rates for later orders among the 324 stores read on December 27, 
 | Vivid Seats | Up to 4% | Up to 9%, at most $6 extra | 2% |
 | Walgreens | 4% | 9%, up to $120 | 2% |
 | White House Black Market | 4% | 9%, up to $120 | 4% |
+| Zappos | 4% | the same | 2% |
 | Alamo | 3% | 8%, up to $120 | None |
 | Alo Yoga | 3%, new customers only | 8%, up to $120 | 2% |
 | Asics | 3% | 8%, up to $120 | 3% |
@@ -182,7 +183,6 @@ The 10 highest rates for later orders among the 324 stores read on December 27, 
 | Canon | Up to 2.5% | Up to 7.5%, at most $6 extra | 5% |
 | GlassesUSA | 2.5% | 7.5%, up to $120 | 2.5% |
 | L'Occitane | 2.5% | 7.5%, up to $120 | 4% |
-| Zappos | 2.4% | the same | 2% |
 | Academy Sports | 2% | 7%, up to $120 | 4% |
 | ASOS | Up to 2% | 8%, new customers | 2% |
 | Avis | 2% | 7%, up to $120 | 5% |
@@ -205,7 +205,6 @@ The 10 highest rates for later orders among the 324 stores read on December 27, 
 | Hydro Flask | 2% | 7%, up to $120 | 6% |
 | KitchenAid | 2% | 7%, up to $120 | 3% |
 | Kohl's | 2% | 7%, up to $120 | 2% |
-| Lancome | 2% | the same | 2% |
 | Lane Bryant | 2% | 7%, up to $120 | 2% |
 | Levi's | 2% | 7%, up to $120 | 2% |
 | Lids | 2% | 7%, up to $120 | 2% |
@@ -227,7 +226,6 @@ The 10 highest rates for later orders among the 324 stores read on December 27, 
 | Talbots | 2% | 7%, up to $120 | 2% |
 | The Container Store | 2% | 7%, up to $120 | 2% |
 | Tommy Hilfiger | 2% | 7%, up to $120 | 2% |
-| Tractor Supply | 2% | the same | 1% |
 | UGG | 2% | 7%, up to $120 | 2% |
 | Ulta | 2% | 7%, up to $120 | 2% |
 | Vans | 2% | 7%, up to $120 | 2% |
@@ -239,6 +237,8 @@ The 10 highest rates for later orders among the 324 stores read on December 27, 
 | Zales | 2% | 7%, up to $120 | 2% |
 | JCPenney | 1.8% | the same | None |
 | Madewell | 1.5% | 6.5%, up to $120 | 2% |
+| Lancome | 1.2% | the same | 2% |
+| Tractor Supply | 1.2% | the same | 1% |
 | 1-800 Contacts | 1% | 11%, new customers | 4% |
 | Adorama | 1% | 6%, up to $120 | 2% |
 | Aerie | 1% | 6%, up to $120 | 2% |
@@ -269,7 +269,7 @@ The 10 highest rates for later orders among the 324 stores read on December 27, 
 | Shopbop | 1% | 6%, up to $120 | 2% |
 | Shutterfly | 1% | 8%, new customers | 2% |
 | Timberland | 1% | 6%, up to $120 | 2% |
-| Tory Burch | 1% | 6%, up to $120 | 10% |
+| Tory Burch | 1% | 6%, up to $120 | 6% |
 | Tumi | 1% | 6%, up to $120 | 2% |
 | Yankee Candle | 1% | 6%, up to $120 | None |
 | At Home | 0.5% | 5.5%, up to $120 | 2% |
@@ -280,7 +280,7 @@ The 10 highest rates for later orders among the 324 stores read on December 27, 
 | CheapOair | Up to $35 | the same | Up to $15 |
 | Stitch Fix | Up to $25, new customers only | the same | Up to 2% |
 | Disney+ | Up to $15 | the same | Up to $15 |
-| HelloFresh | $10, new customers only | the same | $15 |
+| HelloFresh | $10, new customers only | the same | Up to $20 |
 | Thrive Market | Up to $10, new customers only | the same | Up to $20 |
 | Instacart | $5, new customers only | the same | 1% |
 | Mint Mobile | $5, new customers only | the same | Up to $10 |
@@ -406,13 +406,13 @@ Every store read at both sites: https://itsworththefee.com/rakuten-vs-befrugal-r
 ## Quick answers
 
 **Which store has the highest BeFrugal cash back rate today?**
-On December 27, 2026, BeFrugal's highest rate for later orders, not only for a new member's first, was up to 45%, at McAfee. Stores where it pays new customers only are left out. "Up to" means that rate applies to some items only. BeFrugal showed a rate at 262 of the 324 stores read; the rest showed no cash back.
+On December 28, 2026, BeFrugal's highest rate for later orders, not only for a new member's first, was up to 45%, at McAfee. Stores where it pays new customers only are left out. "Up to" means that rate applies to some items only. BeFrugal showed a rate at 262 of the 324 stores read; the rest showed no cash back.
 
 **At how many stores does BeFrugal show more cash back than Rakuten today?**
-On December 27, 2026, BeFrugal's rate for later orders was higher than Rakuten's rate at 128 of the 319 stores read at both sites. Rakuten's was higher at 99, and 83 were the same; the other 9 showed a dollar amount and were not compared. By the figure on BeFrugal's pages, which is mostly for a new member's first order, it would be 237. Many of these are "up to" rates, which apply to some items only.
+On December 28, 2026, BeFrugal's rate for later orders was higher than Rakuten's rate at 129 of the 319 stores read at both sites. Rakuten's was higher at 99, and 82 were the same; the other 9 showed a dollar amount and were not compared. By the figure on BeFrugal's pages, which is mostly for a new member's first order, it would be 237. Many of these are "up to" rates, which apply to some items only.
 
 **How often are BeFrugal's rates read for this page?**
-Once a day, in the morning Pacific time. A script opens each store's public page on befrugal.com, one page at a time, and records the rate it states; the terms behind the page give the standard rate. The newest reading is from December 27, 2026. A rate can change within a day, so the rate BeFrugal shows when you activate is the one that counts.
+Once a day, in the morning Pacific time. A script opens each store's public page on befrugal.com, one page at a time, and records the rate it states; the terms behind the page give the standard rate. The newest reading is from December 28, 2026. A rate can change within a day, so the rate BeFrugal shows when you activate is the one that counts.
 
 ## Sources
 

@@ -1,11 +1,11 @@
 # Rakuten Hotels.com cash back: does it work, and what is excluded?
 
 Source: https://itsworththefee.com/rakuten-hotels-com-cash-back-how-it-works/
-Rate read from Rakuten: 2026-12-27
+Rate read from Rakuten: 2026-12-28
 Facts checked: 2026-12-15
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On December 27, 2026, Rakuten's page for Hotels.com showed up to 3% cash back (up to 3 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the lowest of our 33 daily readings since Nov 25). BeFrugal's page for Hotels.com showed up to 9% cash back the same morning, for a new member's first order (at most $6 extra), then up to 4%.
+On December 28, 2026, Rakuten's page for Hotels.com showed up to 3% cash back (up to 3 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the lowest of our 34 daily readings since Nov 25). BeFrugal's page for Hotels.com showed up to 9% cash back the same morning, for a new member's first order (at most $6 extra), then up to 4%.
 
 Yes. On Tuesday, December 15, 2026, Rakuten's Hotels.com page showed up to 3% cash back, down from up to 10% on December 14. On Monday, December 14, it showed up to 10% cash back, after up to 6% on December 8 to 13 and up to 3% on December 2 to 7. On November 25, 2026, the page showed up to 3%: 3% on hotel bookings and 1% on cars, raised from a base of 1%. The biggest limit is coupon codes: the terms say cash back is not available when a coupon code is used, and it is credited only for completed hotel stays.
 
@@ -13,7 +13,7 @@ This page is information, not financial advice. Rates change daily, so check the
 
 ## What earns the top Rakuten rate at Hotels.com?
 
-Rakuten's headline for Hotels.com, up to 3%, is one line of a longer list. Read December 27, 2026, its page for the store gave these rates:
+Rakuten's headline for Hotels.com, up to 3%, is one line of a longer list. Read December 28, 2026, its page for the store gave these rates:
 
 | Rate | On a $100 order | What earns it |
 |---|---|---|
@@ -79,12 +79,12 @@ The page says cash back is added to the Rakuten account within 3 months after tr
 
 ## Does a first order at Hotels.com count toward Rakuten's $50 bonus?
 
-**Not confirmed for a trip, so place another order first.** Rakuten's help page gives 45 to 120 days after the booking for travel to be confirmed, and its terms do not say whether one confirmed more than 90 days after joining still counts toward the $50. Rakuten showed up to 3% at Hotels.com on December 27, 2026. Its terms for Hotels.com, read December 27, 2026: using any coupon code, airfare, travel agent bookings and gift cards earn nothing. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
+**Not confirmed for a trip, so place another order first.** Rakuten's help page gives 45 to 120 days after the booking for travel to be confirmed, and its terms do not say whether one confirmed more than 90 days after joining still counts toward the $50. Rakuten showed up to 3% at Hotels.com on December 28, 2026. Its terms for Hotels.com, read December 28, 2026: using any coupon code, airfare, travel agent bookings and gift cards earn nothing. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
 
 ## Quick answers
 
 **What rate does Rakuten pay at Hotels.com?**
-Up to 3% on December 27, 2026. It was higher on 12 of 33 mornings read since November 25: the highest was up to 15% (November 30), the most recent up to 10% (December 26).
+Up to 3% on December 28, 2026. It was higher on 12 of 34 mornings read since November 25: the highest was up to 15% (November 30), the most recent up to 10% (December 26).
 
 **Can you use a coupon code and still get cash back?**
 No. The terms say cash back is not available when a coupon code is used.
