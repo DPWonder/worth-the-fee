@@ -2,12 +2,12 @@
 
 Source: https://itsworththefee.com/rakuten-dyson-cash-back-how-it-works/
 Rate read from Rakuten: 2026-12-28
-Facts checked: 2026-12-22
+Facts checked: 2026-12-28
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
 On December 28, 2026, Rakuten's page for Dyson showed 1% cash back (1 Membership Rewards point per dollar if your Rakuten account is set to Amex points; the lowest of our 35 daily readings since Nov 24). BeFrugal's page for Dyson showed 7% cash back the same morning, for up to $120 of a new member's first order, then 2%.
 
-Yes. On Tuesday, December 22, 2026, Rakuten's Dyson page showed 1% cash back, down from 15% on December 21. On Saturday, December 19, 2026, Rakuten's Dyson page showed 15% cash back, up from 10% on December 18. The rate was 10% online on Wednesday, December 16, 2026, the same as December 15 and down from 15% on December 14 and 20% on December 13. On a $400 machine that is $40. BeFrugal paid 2% that morning (7% on up to $120 of a new member's first order). The rate was 12% every morning from December 9 to 12, and 1% on December 2 to 4. Refurbished machines, spare and replacement parts, accessories and gift cards earn nothing.
+Yes. On Monday, December 28, 2026, Rakuten's Dyson page showed 1% cash back, down from 15% on December 21. On Saturday, December 19, 2026, Rakuten's Dyson page showed 15% cash back, up from 10% on December 18. The rate was 10% online on Wednesday, December 16, 2026, the same as December 15 and down from 15% on December 14 and 20% on December 13. On a $400 machine that is $40. BeFrugal paid 2% that morning (7% on up to $120 of a new member's first order). The rate was 12% every morning from December 9 to 12, and 1% on December 2 to 4. Refurbished machines, spare and replacement parts, accessories and gift cards earn nothing.
 
 **Does Rakuten give cash back on Dyson today?** The online rate read on December 28, 2026: 1% at Rakuten; at BeFrugal 7% for up to $120 of a new member's first order, then 2%. In Dyson's own stores Rakuten showed 1% on the last page read in full (December 3). The online rate has run from 1% to 20% since November 24, so the number to plan on is the one on Rakuten's Dyson page when you check out. Capital One Shopping was at 2.5% on December 5; see [which cash back site pays most at Dyson today](/which-cash-back-site-pays-most-at-dyson/).
 
@@ -32,7 +32,7 @@ Rakuten's plain rate at Dyson is 1%: on December 3, 2026 the page showed 1% with
 | November 24 to December 1 | 10% to 15%, and 20% on Cyber Monday |
 | December 2 to 4 | 1% |
 | December 5 to 21 | 6% to 15%, and 20% on December 13 |
-| December 22 | 1% |
+| December 22 to 28 | 1% |
 | Newest reading, December 28, 2026 | 1% |
 
 When this site read the page with a raised rate on December 5, it gave no end date. Every change since November 24 is in the rate history further down.
@@ -134,7 +134,7 @@ For every store's rate, see [Rakuten rates today, by store](/rakuten-cash-back-r
 ## Quick answers
 
 **What rate does Rakuten pay at Dyson?**
-Read December 28, 2026: 1%. The plain rate is 1%. From December 5 to 21, 2026 it was raised, 6% to 15% and once 20%, and on December 22 it was back at 1%. On Cyber Monday, November 30, it was 20%.
+Read December 28, 2026: 1%. The plain rate is 1%. From December 5 to 21, 2026 it was raised, 6% to 15% and once 20%, and on every morning from December 22 to 28 it was 1%. On Cyber Monday, November 30, it was 20%.
 
 **Do refurbished Dyson machines earn cash back?**
 No. Refurbished items, spare parts, replacement parts and accessories are excluded.
