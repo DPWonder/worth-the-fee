@@ -1,91 +1,80 @@
 ---
-title: Rakuten TurboTax cash back: does it work, and what is excluded?
+title: TurboTax cash back 2027: BeFrugal or Rakuten, and what voids it
 slug: rakuten-turbotax-cash-back-how-it-works
-description: State filings, free filings and downloaded software earn nothing.
+description: What comes back on your federal fee, the 7 days to file, and what earns nothing: free filings, state filings, downloads.
 topic: rakuten
 cta: rakuten
-checked: 2026-12-14
+checked: 2026-12-28
 ---
 
-Yes, but only on paid online federal filings. State filings, free filings and downloadable or CD software earn nothing, and the return must be filed within 7 days of the click. {{seen:TurboTax}}
+Both sites pay only on a paid federal return that you file online. {{turbo:lead}} At Rakuten free filings, state filings and downloaded or CD software earn nothing, and the return must be filed within 7 days of the click; BeFrugal lists only paid federal filing online.{{until:2027-01-31| You can join either site now, but wait with the click to TurboTax until the IRS takes returns: last season that was January 26, 2026, and on December 28 it had not named the next opening day.|}}
 
-This page is information, not financial advice. Rates change daily, so check the store page on Rakuten on the day you buy. For this morning's headline rate at other stores, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
+This page is information, not financial advice, and not tax advice. Rates change daily, so look at the store page on either site on the day you file. For this morning's headline rate at other stores, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
-## Rates seen on November 25, 2026
+## What comes back on your fee
 
-| Rate | Product on Rakuten's list |
-|---|---|
-| 5% | Do It Yourself Deluxe and Premium online federal filings |
-| 5% | Experts online federal filings (Assisted and Full Service) |
-| 5% | Experts for Business online federal filings |
-| 0% | Everything in the exclusions below |
+{{turbo:table}}
 
-No "was" label appeared, so 5% was not marked as a raised rate. This was read in November, outside the main filing season. The page does not say what the rate will be in early 2027; not confirmed.
+BeFrugal pays a higher rate on the first order you ever place through it, on up to $120 of the sale, and its standard rate on the rest. {{turbo:bf}} TurboTax's prices change through the season, so use the federal fee you see before you pay, without the state fee and extras.
 
-## What is excluded
+The store pays only one cash back site per order, so choose one of the two before you click.
 
-Rakuten's terms for TurboTax list these as earning nothing:
+{{until:2027-01-31|## Why an early click can earn nothing
 
-- Free filings
-- State filings
-- Audit defense
-- E-filing directly to the IRS
-- Bank products
-- The refund transfer fee
-- Max benefits
-- CDs and downloadable software
+Rakuten gives 7 days from the click to the filed return, and both sites count the order only once the federal return is filed. As read on December 28, 2026, the IRS had not announced the first day of its 2027 filing season; in 2026 it was January 26. TurboTax may let you finish and pay earlier. Whether a return that waits there for the IRS counts as filed within the 7 days is not confirmed, so the safe order is: wait for the opening day, then click, pay and file.
 
-The terms add that "rebates are not offered on any other products or services", and that cash back is only for orders completed through the U.S. site.
+|}}## What voids it
 
-## The 7-day rule
-
-Three conditions in the special terms set the timing:
-
-- Click through Rakuten before paying.
-- After the click, there are 7 days to file to receive cash back.
-- Cash back is processed once a federal tax return is filed.
-
-A return started through Rakuten in January and filed in April is outside the 7 days. The terms do not say whether a second click through Rakuten shortly before paying and filing restarts the 7 days. The first condition points that way, but it is not confirmed.
-
-## What it comes to
-
-The federal filing fee is the only part that earns. TurboTax prices change through the season, so the fees below are placeholders for the sums, not quoted prices.
-
-| Part of the bill | Example fee | Cash back |
+| What happens | Rakuten | BeFrugal |
 |---|---|---|
-| Online federal filing, paid tier | $80 | $4.00 |
-| State filing | $60 | $0 |
-| Audit defense add-on | $50 | $0 |
-| Fee to pay from the refund | Any | $0 |
-| **Total** | **$190** | **$4.00** |
+| You file later than 7 days after the click | Earns nothing | No number of days in its terms |
+| You pay but never file the federal return | Earns nothing | Earns nothing |
+| Free filing | Earns nothing | Only paid federal products are listed |
+| State return | Earns nothing | State return extensions earn nothing; only federal products are listed |
+| Audit defense and bank products | Earn nothing; Max benefits neither | Earn nothing |
+| The fee for paying out of your refund | Earns nothing | Not named; bank products earn nothing |
+| CDs | Earn nothing | Earn nothing |
+| Downloaded software | Earns nothing | Not named; the terms say online items only |
 
-On that example, 5% of the federal fee comes to about 2% of the whole bill.
+Both sites' terms for TurboTax were read on December 28, 2026.
 
-## Paying from the refund
+## How to do it in one sitting
 
-The exclusions name bank products and the refund transfer fee. Those are tied to paying the filing fees out of the refund. The terms say the fee itself earns nothing. Whether choosing that payment method also affects cash back on the federal filing is not confirmed.
+1. **Collect every form first.** The 7 days begin with the click, not with the payment.
+2. **Open TurboTax from the cash back site** on the day you file, with other shopping extensions switched off.
+3. **Pay the federal fee with a card.** The fee for paying out of your refund earns nothing at Rakuten.
+4. **File the federal return.** Both sites count the order only once a federal return is filed.
+5. **Look for it in your account.** Rakuten says the cash back is added within one week. BeFrugal's TurboTax page says it usually shows within one day. If it is missing, BeFrugal takes a report from day 7 to day 60 after the payment.
 
-## Coupon codes and other discounts
+If an expert files for you, ask for the filing date first: Rakuten's 7 days still run from your click.
 
-The TurboTax terms on Rakuten have no rule about coupon codes. On November 25, 2026, the page listed two offers, neither with a code. Whether a discount from a bank, employer or another partner link can be combined with a Rakuten click is not confirmed.
+Not confirmed: whether a return you started before the click still earns, whether a second click restarts the 7 days, and whether a return filed in the TurboTax mobile app is tracked. Rakuten's terms ask for an order on the TurboTax US site.
 
-## App, desktop and stores
+## Which TurboTax products count
 
-- **Mobile app.** Rakuten's page describes the TurboTax mobile app. The terms do not mention it. Whether a return filed in the app tracks is not confirmed.
-- **Desktop software.** CDs and downloads are excluded, wherever they are bought.
-- **In stores.** There is no in-store offer on the page.
+On December 28, 2026 Rakuten listed one rate for all of these:
 
-## When it shows up
+- Do It Yourself Deluxe and Premium, online federal filings
+- Experts, online federal filings (Assisted and Full Service)
+- Experts for Business, online federal filings
 
-The posting line says cash back is added to the Rakuten account "within one week". Payment follows on Rakuten's schedule; see [when Rakuten pays](/rakuten-when-do-you-get-paid/). If it does not appear, see [what to do when cash back did not track](/rakuten-missing-cash-back-what-to-do/). How cash back is treated for tax is in [is Rakuten cash back taxable](/is-rakuten-cash-back-taxable/).
+BeFrugal lists two for the 2026 tax year: paid federal filing on your own, and TurboTax Live. The Free Edition earns nothing at Rakuten, and BeFrugal does not list it. If your return qualifies for it, it still costs less than any paid version with cash back.
+
+## Discounts listed beside the cash back
+
+On December 28, 2026 both sites showed TurboTax's own offer of a flat $150 for taxes done by an expert, with the most common forms included; BeFrugal's page added "File by 3/31". Rakuten also listed 10% off federal filing, and BeFrugal an extra 10% off TurboTax Expert Assist. At either site a code it does not list can cost you the cash back. Whether a discount that comes through your bank's or employer's own link can be combined with a click from a cash back site is not confirmed.
+
+## Does a TurboTax order bring the bonus for new members?
+
+- **BeFrugal's $10:** TurboTax is not on BeFrugal's list of stores that do not count toward it, read December 28, 2026. A new member who joins through a member's link gets the $10 after earning $10 in cash back. {{turbo:bonus}} More: [how BeFrugal's bonus works](/befrugal-sign-up-bonus-how-it-works/).
+- **Rakuten's {{rkbonus:now}}:** not confirmed for TurboTax, because the cash back comes only after filing. Take another order first: [what counts toward it](/rakuten-bonus-qualifying-purchase-what-counts/).
 
 ## Who should skip it
 
-- Your return qualifies for the free edition. Free filings earn nothing.
+- Your return qualifies for the Free Edition.
 - You use the downloaded or CD version.
-- You start early and file weeks later. The 7 days will have passed.
-- You have a discount through another link that takes more than 5% off the federal fee.
-- Most of your bill is state filings and add-ons. Those earn nothing.
+- You start early and file weeks later.
+- Your bank or employer takes more off the fee than the cash back would bring.
 
 ## Quick answers
 
@@ -93,16 +82,18 @@ The posting line says cash back is added to the Rakuten account "within one week
 {{Rate:TurboTax}} on {{rateday:TurboTax}}. {{since:TurboTax}} Only paid online federal filings earn it.
 
 **Does the state return earn cash back?**
-No. State filings are excluded, along with free filings and audit defense.
+No. Rakuten excludes state filings, and BeFrugal lists only federal products.
 
 **How long after the click can the return be filed?**
-The terms give 7 days from the click. Cash back is processed once the federal return is filed.
+Rakuten's terms give 7 days. BeFrugal's name no number of days, but count the order only once the federal return is filed.
 
-## Not a Rakuten member yet
-
-Joining costs nothing; the one fee in the terms is covered in [is Rakuten free](/is-rakuten-free/). How the joining bonus is earned is laid out in [how the Rakuten bonus works](/rakuten-50-bonus-how-it-works/).
+If the cash back does not appear at Rakuten, see [what to do when cash back did not track](/rakuten-missing-cash-back-what-to-do/). When the money is paid: [Rakuten's payment days](/rakuten-when-do-you-get-paid/).
 
 ## Sources
 
 - [Rakuten: TurboTax store page](https://www.rakuten.com/turbotax.com)
-- [Rakuten: In-store offers](https://www.rakuten.com/in-store)
+- [BeFrugal: TurboTax store page](https://www.befrugal.com/store/turbotax/)
+- [BeFrugal: Stores that do not count toward the bonus](https://www.befrugal.com/bonus-exclusions/)
+- [BeFrugal: Terms and conditions](https://www.befrugal.com/help/termsandconditions/)
+- [IRS: First day of the 2026 filing season](https://www.irs.gov/newsroom/irs-announces-first-day-of-2026-filing-season-online-tools-and-resources-help-with-tax-filing)
+- [IRS: Get ready now for the 2027 filing season](https://www.irs.gov/newsroom/irs-reminder-get-ready-now-for-2027-filing-season)

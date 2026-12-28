@@ -40,6 +40,7 @@ import extras_ext
 import extras_newyear
 import extras_honey
 import extras_need
+import extras_turbo
 import extras_button
 import extras_firstorder
 import extras_paused
@@ -1052,6 +1053,7 @@ def live_tokens(text, where=""):
     text = extras_saleday.tokens(text, where)   # the stores of a sale day, by name (owner 2026-12-26)
     text = extras_newyear.tokens(text, where)   # which stores are at their highest rate since December 1, for the days around New Year (owner 2026-12-26)
     text = extras_need.tokens(text, where)   # sign-up bonuses without a bank account or a credit check (owner 2026-12-28)
+    text = extras_turbo.tokens(text, where)   # TurboTax: what comes back on the federal fee at BeFrugal and at Rakuten (owner 2026-12-28)
     text = triple_today(text)
     text = terms_seen.tokens(text)   # the newest morning on which a store's terms were still the text a person compared with the page (owner 2026-12-23)
     text = item_tokens(chase_tokens(amex_tokens(until_tokens(text, where), where), where), where)
