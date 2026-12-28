@@ -187,7 +187,7 @@
           if (m) say = m[1] + ' after ' + m[2] + (k == 'rakuten' ? ' of qualifying purchases' : ' of purchases');
         }
         if (a.getAttribute('data-go') == 'capitaloneshopping') say = say.replace(/^(\$\d+ in rewards) after (\$\d+) of purchases$/, '$1: add its extension (computer or iPhone), spend $2');
-        s.textContent = (say ? say + '. ' : '') + 'Referral link: we earn.';
+        s.textContent = (a.getAttribute('data-pos') == 'paused' && say ? 'Our Capital One Shopping link is paused. Rakuten is open: ' : '') + (say ? say + '. ' : '') + 'Referral link: we earn.';
         var x = document.createElement('button'); x.type = 'button'; x.setAttribute('aria-label', 'Close'); x.textContent = '×';
         x.onclick = function () { b.remove(); fit(); try { sessionStorage.setItem('wtf_bar_x', '1'); } catch (e) {} };
         b.appendChild(l); b.appendChild(s); b.appendChild(x); document.body.appendChild(b);

@@ -1,7 +1,8 @@
 """While one of our links is paused (PAUSED in build.py), no page sends a reader to it unwarned (owner 2026-12-28).
 
 Two kinds of page:
-- about the paused program only: a short line above its first button says that the link is off, and the box with the open offer (Rakuten, until its last day) follows.
+- about the paused program only: a short line says that the link is off, and the box with the open offer (Rakuten, until its last day) follows, with a first sentence that
+  says why it stands there. The short line "New here?" with the button nobody can use now makes way for the two; the box with the program's own terms stays.
 - pages that offer several programs: the boxes at the top lead with the offers that are open. The paused program's sentence and button come out of them (noon: the
   line "paused" had stood right above the Rakuten button there, and half the box was an offer nobody could take). Its own box at the foot of the page keeps its terms,
   with the line above its button. A page whose heading or short answer names the paused program says it under the first open button too.
@@ -14,6 +15,7 @@ import extras_tools as x
 
 LEAD_OPEN = True
 LIKE = "rakuten-nike-cash-back-how-it-works"
+WHY = "<strong>Open until December 31: Rakuten's $50.</strong> Rakuten is another free cash back site; it pays by check or PayPal. "
 OWNERS = {"rakuten-referral-link-if-you-already-have-an-account"}   # its readers have Rakuten already
 SAID = {"capitaloneshopping": {   # the words of build.py that offer the program in a shared box
     "quick": r"Capital One Shopping: \$\d+ in rewards[^()]*\([^()]*\)",
@@ -35,7 +37,14 @@ FIRST = {
 def _open_box(b):
     like = b.OUT / LIKE / "index.html"
     m = re.search(r'<p class="minicta"><span>(?:(?!</p>).)*data-go="rakuten" data-pos="top"(?:(?!</p>).)*</p>', like.read_text(), re.S) if like.exists() else None
-    return m.group(0).replace('data-pos="top"', 'data-pos="paused"') if m and "December 31, 2026" in m.group(0) else ""
+    return m.group(0).replace('data-pos="top"', 'data-pos="paused"').replace("<span>", "<span>" + WHY, 1) if m and "December 31, 2026" in m.group(0) else ""
+
+
+def _open_tip(b):
+    """What brings Rakuten's $50, word for word as it stands under its button on the page LIKE."""
+    like = b.OUT / LIKE / "index.html"
+    m = re.search(r'<p class="fine firstorder">.*?</p>', like.read_text(), re.S) if like.exists() else None
+    return m.group(0) if m and "Rakuten" in m.group(0) else ""
 
 
 def _lead_open(page, key):
@@ -77,6 +86,7 @@ def place(paused):
     b, n, led, first = x._b(), 0, 0, 0
     today = datetime.date.today().isoformat()
     box = _open_box(b) if today <= "2026-12-31" else ""
+    tip = _open_tip(b) if box else ""
     for key, day in paused.items():
         name = b.LINKS[key]["name"]
         note = f'<p class="offnow" style="font-weight:600">Paused since {day}: our {b.esc(name)} link is off while we check a problem with sign-ups, so its new-member reward cannot be started here now.</p>'
@@ -89,9 +99,16 @@ def place(paused):
             if shared:
                 page, out = _lead_open(page, key)
                 led += bool(out)
-            at = {}
+            at, done = {}, False
+            if LEAD_OPEN and box and not shared and slug not in OWNERS and 'data-go="rakuten"' not in page:   # a page about the paused program: its short line makes way
+                quick = re.search(rf'<p class="minicta quickjoin">(?:(?!</p>).)*data-go="{key}"(?:(?!</p>).)*</p>', page, re.S)
+                if quick and len(re.findall(r"data-go=", quick.group(0))) == 1:
+                    rest = page[quick.end():]
+                    if tip:   # the steps to the paused program's reward stood here: under Rakuten's button the reader gets Rakuten's
+                        rest = re.sub(r'^\s*<p class="fine firstorder costip">.*?</p>', lambda m: tip, rest, count=1, flags=re.S)
+                    page, out, done = page[:quick.start()] + note + box + rest, 1, True
             for i, m in enumerate(re.finditer(rf'<a [^>]*data-go="{key}"[^>]*>', page)):
-                if (i == 0 and not shared) or "data-pos=" not in m.group(0) or 'data-pos="ext"' in m.group(0):
+                if (i == 0 and not shared and not done) or "data-pos=" not in m.group(0) or 'data-pos="ext"' in m.group(0):
                     p = page.rfind("<p", 0, m.start())
                     if p >= 0 and "</p>" not in page[p:m.start()]:
                         at.setdefault(p, box if i == 0 and 'data-go="rakuten"' not in page and slug not in OWNERS else "")
