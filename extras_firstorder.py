@@ -1,6 +1,6 @@
 """The box after the press: what brings the $50 (owner 2026-12-28).
 
-19 of 43 people who joined Rakuten through us had bought by December 27, and without $50 of orders there is no bonus. Somebody who pressed a Rakuten
+Without $50 of orders there is no bonus. Somebody who pressed a Rakuten
 button and still has (or comes back to) our page reads what counts, their own last day, and three stores for things people buy anyway.
 The button and its jump stay as they are. On a computer the program opens in a new tab, except on the pages in SAME_TAB: there, and on every phone,
 the box is there when the person comes back. Since the evening of December 28 also on the join pages, and in fewer words: nobody had seen it by then.

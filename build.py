@@ -40,6 +40,7 @@ import extras_ext
 import extras_newyear
 import extras_honey
 import extras_need
+import extras_reach
 import extras_turbo
 import extras_button
 import extras_firstorder
@@ -6880,6 +6881,7 @@ b.addEventListener('click',function(){{try{{localStorage.setItem('wtf_noga','1')
     print(f"browser extensions that pay: {extras_ext.place()}")   # after every line that looks for its place beside the join button: its cards take the order tips in
     print(f"New Year's sale: {extras_newyear.place()}")
     print(f"bonuses without a bank account: {extras_need.place()}")
+    print(f"does my shopping reach the bonus: {extras_reach.place()}")
     print(f"Honey leaves Firefox, sentence on the home page: {extras_honey.place(extras_newyear.x._b())}")
     print(f"Cash back button: {extras_button.place()}")
     print(f"Sale day: {extras_saleday.place()}")
