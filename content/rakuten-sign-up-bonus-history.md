@@ -27,7 +27,7 @@ The top of the table is this site's own reading: Rakuten's refer-a-friend page h
 - **The $50 broke that pattern.** It arrived in September 2025, outside both seasons. The Points Guy's article shows $30 rewards dated as late as August 23, 2025, so the amount rose after that. Reports dated in each of the five quarters since then show the same $50.
 - **Its last day has moved before.** {{rkbonus:moved}} On October 1, 2026 Rakuten's page still showed the $50 above terms that had ended the day before; the extension was reported on October 2, and the new period in the terms began on October 1. That is what happened, not a promise. Rakuten can change or end the offer.
 
-What the next offer period will pay is not known until Rakuten's page shows it. This page takes the new amount the same morning.
+What Rakuten will pay after the last day it names is not known until its page shows it. This page takes the new amount the same morning.
 
 ## What you do, and when the money reaches you
 

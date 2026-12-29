@@ -1,10 +1,10 @@
-# Rakuten $50 bonus, January 2027: last day to buy, and when paid
+# Rakuten $50 bonus in January 2027: extended to March 31, 2027
 
 Source: https://itsworththefee.com/rakuten-sign-up-bonus-january-2027/
 Facts checked: 2026-12-29
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-As read on December 29, 2026, Rakuten's sign-up bonus is $50: join through a member's link by March 31, 2027 and spend $50 in 90 days. No need to wait for January.
+As read on December 29, 2026, Rakuten's $50 sign-up bonus goes on in January 2027: the last day to join moved from December 31 to March 31, 2027. Join through a member's link and spend $50 in 90 days. No need to wait for January.
 
 This page is information, not financial advice. The button on this page is this site's own refer-a-friend link. If you join through it and qualify, the person who runs this site also gets a $50 bonus from Rakuten. The button is for people who do not have a Rakuten account yet; pressing it adds nothing to an account that is already open.
 

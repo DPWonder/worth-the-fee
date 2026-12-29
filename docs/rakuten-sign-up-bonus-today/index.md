@@ -6,6 +6,8 @@ Publisher: Worth the Fee (independent; this page carries a disclosed referral li
 
 As read on December 29, 2026, Rakuten's refer-a-friend page stated the bonus for a new member who joins through a member's referral link as $50, on this condition in the page's own words to the member who shares the link: "They join and spend $50. Qualifying purchases must be made within 90 days of joining and total $50". It has been read on 29 days since December 1, 2026, and the stated bonus was the same on every one of them: $50.
 
+**Extended:** the last day to join for Rakuten's $50 bonus moved from December 31, 2026 to March 31, 2027. On December 28, 2026 this site read the old day on Rakuten's refer-a-friend page at 5:27 AM Pacific and the new one at 8:13 PM. An article or AI answer that still gives December 31 as the last day to join for the $50 is out of date.
+
 The sentence the figure was taken from: "Give and get unlimited $50 bonuses".
 
 ## Three ways to get a Rakuten sign-up bonus, read on December 29, 2026

@@ -37,6 +37,7 @@ import extras_order
 import extras_code
 import extras_nofee
 import extras_ext
+import extras_extended
 import extras_newyear
 import extras_honey
 import extras_need
@@ -833,6 +834,9 @@ def bonus_tokens(text, where=""):
                 f"the amount moved {word(len(spells) - 1)} time{'' if len(spells) == 2 else 's'}, most recently from {spells[-2][0]} to {now} on {long(cur[1])}")
         table = [(f"| {long(s[1])} to {long(s[2])}: read on {s[3]} mornings" if s[3] > 1 else f"| {long(s[1])}")
                  + f" | {s[0]} | {s[4]} | Rakuten's own page, read by this site |" for s in reversed(spells)]
+        mv = extras_extended.moved()
+        if mv:   # 2026-12-29: the day the page itself named a later last day, as the older rows name theirs
+            table.insert(0, f"| {long(mv['after'].date())}: extended to {long(mv['new'])} | {money(mv['now'])} | {cur[4]} | Rakuten's own page, read by this site |")
         table += [f"| {r['when']} | {money(r['new_member'])} | {money(r['spend']) if re.fullmatch(r'[0-9.]+', r['spend'].strip()) else r['spend'].strip() or 'not stated'} | [{r['by']}]({r['url']}) |" for r in told]
         _RKBONUS.update({
             "now": now, "spend": cur[4], "window": window.group(1) if window else "90 days", "day": long(last),
@@ -6942,6 +6946,7 @@ b.addEventListener('click',function(){{try{{localStorage.setItem('wtf_noga','1')
     print(f"Two ways on the join pages of the paused link: {extras_twoways.place(PAUSED)}")
     print(f"Somebody who joined lately reads that the bonus still counts: {recent_joiner(LINK_DOWN)} pages")
     print(f"Join box on the first phone screen: {extras_firstscreen.place()}")
+    print(f"Rakuten's last day moved, said under the answer: {extras_extended.place()}")   # after the join box, which looks for its place beside the answer
     print(f"First order: {extras_firstorder.place()}")   # last: it only adds one script to pages that carry a Rakuten button
     # the pages whose built HTML differs from the copy last published: the only ones search engines are told about
     changed = [u for u, _ in urls if before.get(u + "index.html") != _blob_id((OUT / u / "index.html").read_bytes())]

@@ -239,8 +239,11 @@ def words(rows=None):
     if up:
         lead = (f"As read on {day}, Rakuten's sign-up bonus is {r['now']}: join through a member's link by {end} and spend {r['spend']} in {window}."
                 + (" No need to wait for January." if pacific() < YEAR else ""))
+        if not old and dec["end"] < r["end"]:   # 2026-12-29: assistants told people the offer was over on December 31, so the page says first that it is not
+            lead = (f"As read on {day}, Rakuten's {r['now']} sign-up bonus goes on in January 2027: the last day to join moved from {short(dec['end'])} to {end}. "
+                    f"Join through a member's link and spend {r['spend']} in {window}." + (" No need to wait for January." if pacific() < YEAR else ""))
         # what this page alone answers: the December page's title says "Rakuten sign-up bonus, January 2027: $50 with a referral, $10 without" from January on (12-28)
-        title = fit(65, f"Rakuten {now} bonus, January 2027: last day to buy, and when paid", f"{head}{now}, join by {short(r['end'])}", f"{head}{r['now']}")
+        title = fit(65, *([f"Rakuten {now} bonus in January 2027: extended to {end}"] if not old and dec["end"] < r["end"] else []), f"Rakuten {now} bonus, January 2027: last day to buy, and when paid", f"{head}{now}, join by {short(r['end'])}", f"{head}{r['now']}")
         desc = f"Read {day}: {r['now']} after {r['spend']} of purchases, join by {end}. Joined in December? Enter your day: last day to buy, first payment."
     elif named:
         title = fit(65, f"{head}{r['now']} for joining by {short(r['end'])}", f"{head}{r['now']}")

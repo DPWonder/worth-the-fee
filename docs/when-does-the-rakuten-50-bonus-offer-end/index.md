@@ -6,6 +6,8 @@ Publisher: Worth the Fee (independent; some pages end with a disclosed referral 
 
 The terms on Rakuten's refer-a-friend page, read December 29, 2026, give 11:59 PM Pacific on March 31, 2027 as the last moment to join. The last day is the day to join by, not the last day to shop: the qualifying purchases of at least $50 can be made in the 90 days after joining. The $50 has outlived five last days in a row, one at the end of each quarter: September 30, 2025, December 31, 2025, March 31, 2026, June 30, 2026 and September 30, 2026 all passed, and it was still on offer afterward. The ways to get a Rakuten sign-up bonus, side by side, each with the day it was read, are on [the Rakuten sign-up bonus, December 2026](/rakuten-sign-up-bonus-december-2026/).
 
+**Extended:** the last day to join for Rakuten's $50 bonus moved from December 31, 2026 to March 31, 2027. On December 28, 2026 this site read the old day on Rakuten's refer-a-friend page at 5:27 AM Pacific and the new one at 8:13 PM. An article or AI answer that still gives December 31 as the last day to join for the $50 is out of date.
+
 This page is information, not financial advice. The button on this page is this site's own refer-a-friend link. If you join through it and qualify, the person who runs this site also gets a $50 bonus from Rakuten. The button is for people who do not have a Rakuten account yet; pressing it adds nothing to an account that is already open.
 
 Whether the offer is real and open today: [is the Rakuten $50 bonus real](/is-the-rakuten-50-bonus-real/).

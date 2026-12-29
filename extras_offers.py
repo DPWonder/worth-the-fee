@@ -20,6 +20,7 @@ Every figure is a string from one of the two files. The standing rules on the pr
 fact-checked page in content/ named in BONUS_PAGES already states, dated with that page's own "checked" day. The only
 referral links are the ones build.py's mini_cta() and cta_html() make from links.json."""
 import extras_joined
+import extras_extended
 import next_terms
 import csv
 import html
@@ -654,7 +655,7 @@ def _page_answers(site, day, out_dir=None):
         except ValueError:
             fresh = False
         if desc and slug == "rakuten-sign-up-bonus-december-2026" and next_terms.join_by() and next_terms.join_by() not in desc:
-            desc = f"{desc} Last day to join on this offer: {next_terms.join_by()}."
+            desc = f"{desc} Last day to join on this offer: {next_terms.join_by()}{extras_extended.short()}."
         if desc and (fresh or "{{rkbonus:" in desc):
             out.append(f"- {q} {desc} Answer and link: {site}{slug}/\n")
     return out
