@@ -39,6 +39,7 @@ import extras_nofee
 import extras_ext
 import extras_extended
 import extras_storeorder
+import extras_passon
 import extras_newyear
 import extras_honey
 import extras_need
@@ -6948,6 +6949,7 @@ b.addEventListener('click',function(){{try{{localStorage.setItem('wtf_noga','1')
     print(f"Somebody who joined lately reads that the bonus still counts: {recent_joiner(LINK_DOWN)} pages")
     print(f"Join box on the first phone screen: {extras_firstscreen.place()}")
     print(f"Join box that speaks to the order in hand: {extras_storeorder.place()}")
+    print(f"A way to pass the page on: {extras_passon.place()}")
     print(f"Rakuten's last day moved, said under the answer: {extras_extended.place()}")   # after the join box, which looks for its place beside the answer
     print(f"First order: {extras_firstorder.place()}")   # last: it only adds one script to pages that carry a Rakuten button
     # the pages whose built HTML differs from the copy last published: the only ones search engines are told about
