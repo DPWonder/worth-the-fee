@@ -45,6 +45,7 @@ import extras_ways
 import extras_turbo
 import extras_button
 import extras_firstorder
+import extras_firstscreen
 import extras_paused
 import extras_twoways
 import extras_saleday
@@ -3773,7 +3774,7 @@ def quick_join():
         if not first:
             continue
         gap = len(re.sub(r"<[^>]+>", "", re.sub(r"<script.*?</script>", "", rest[:first.start()], flags=re.S)))
-        if gap < 700:   # the button is already within about a screen and a half of the answer
+        if gap < 700 and f.parent.name not in extras_firstscreen.NEEDS_BOX:   # the button is already within about a screen and a half of the answer
             continue
         top = re.findall(r'data-go="([a-z]+)" data-pos="top"', rest)
         # Owner 2026-12-21, night: in the order of the page's own box. A fixed order (Capital One Shopping first) stood here, so on 7 of the 21 pages
@@ -4578,7 +4579,7 @@ BIG_PICTURE = '<meta name="robots" content="max-image-preview:large">'
 # may be set to today right after the verdict. Undo: MENU_FROM = "9999" and MENU_LATER = {}.
 MENU_FROM = "2026-12-22"
 MENU_LATER = {"rakuten-best-buy-cash-back-how-it-works": "2026-12-23",
-              **{s: "2026-12-30" for s in ("rakuten-referral-link-december-2026", "rakuten-sign-up-bonus-december-2026", "capital-one-shopping-referral-link-december-2026",
+              **{s: "2026-12-29" for s in ("rakuten-referral-link-december-2026", "rakuten-sign-up-bonus-december-2026", "capital-one-shopping-referral-link-december-2026",
                                            "capital-one-shopping-sign-up-bonus", "cash-back-sign-up-bonuses-compared")}}
 # Owner 2026-12-22: the two pages that menu leads to. The Rakuten hub was 54,000 pixels of links on a phone and none of them joined Rakuten: the standard
 # button with the offer as read stands at its top now, the pages people join from are its first cards (RK_HUB_FIRST, order only), and among its daily pages
@@ -6664,6 +6665,9 @@ b.addEventListener('click',function(){{try{{localStorage.setItem('wtf_noga','1')
     # When a paused link comes back after odd sign-ups, its name goes in here in the same change: it then sends on only a person who pressed it on a page of ours.
     # Any other opening gets a page that leads to ours. Nothing stands here while the link is paused.
     GUARDED = set()
+    # 2026-12-29: whoever opens the paused address by itself stood in Analytics as a visitor who stayed. Those openings are counted as go_direct already (below), so the
+    # full counter runs here only for somebody who came from a page of ours.
+    GO_COUNT = ("""<script>try{var h="";try{h=new URL(document.referrer).hostname}catch(z){}if(!/(^|\\.)itsworththefee\\.com$/.test(h))window["ga-disable-G-RQB06CSYNM"]=true}catch(e){}</script>\n""")
     for k, v in LINKS.items():
         url = esc(v["url"])
         # 2026-12-24: the jump is the first thing in the file, before any style or counter: the press was counted on the page it came from (referral_click). What stands
@@ -6683,7 +6687,7 @@ b.addEventListener('click',function(){{try{{localStorage.setItem('wtf_noga','1')
 {jump}<meta name="robots" content="noindex,nofollow"><title>Opening {esc(v["name"])}</title>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <style>:root{{color-scheme:light dark}}body{{margin:0;font:17px/1.6 -apple-system,system-ui,sans-serif;background:#fff;color:#111827}}.go{{max-width:26rem;margin:0 auto;padding:18vh 20px 40px;text-align:center}}.go h1{{font-size:1.5rem;line-height:1.25;margin:0 0 .5rem}}.go .btn{{display:block;margin:1.4rem 0;padding:1rem 1.2rem;border-radius:12px;background:#1d4ed8;color:#fff;font-weight:700;font-size:1.1rem;text-decoration:none}}.go a{{color:#1d4ed8}}.go small{{opacity:.8}}@media(prefers-color-scheme:dark){{body{{background:#0f1520;color:#e5e7eb}}.go a{{color:#93b4ff}}}}.go .btn{{color:#fff}}{"" if k in LINK_DOWN else ".go{opacity:0;animation:s .2s 2.5s forwards}@keyframes s{to{opacity:1}}"}</style>
-{ANALYTICS if k in LINK_DOWN else ""}</head>
+{(GO_COUNT if k in PAUSED else "") + ANALYTICS if k in LINK_DOWN else ""}</head>
 <body><main><div class="go"><h1>Taking you to {esc(v["name"])}</h1>{"<p>On an iPhone, tap Open when it asks to open the App Store.</p>" if k == "fetch" else ""}<a class="btn" rel="sponsored nofollow" href="{url}">Open {esc(v["name"])}</a><p><small>This is a referral link: we may earn a bonus.</small></p></div></main></body></html>"""
         if k in PAUSED:
             head, why = PAUSED[k]
@@ -6937,6 +6941,7 @@ b.addEventListener('click',function(){{try{{localStorage.setItem('wtf_noga','1')
     print(f"Paused link: {extras_paused.place({k: LINK_DOWN[k] for k in PAUSED})}")
     print(f"Two ways on the join pages of the paused link: {extras_twoways.place(PAUSED)}")
     print(f"Somebody who joined lately reads that the bonus still counts: {recent_joiner(LINK_DOWN)} pages")
+    print(f"Join box on the first phone screen: {extras_firstscreen.place()}")
     print(f"First order: {extras_firstorder.place()}")   # last: it only adds one script to pages that carry a Rakuten button
     # the pages whose built HTML differs from the copy last published: the only ones search engines are told about
     changed = [u for u, _ in urls if before.get(u + "index.html") != _blob_id((OUT / u / "index.html").read_bytes())]
