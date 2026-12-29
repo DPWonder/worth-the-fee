@@ -94,7 +94,7 @@ The 112 stores in alphabetical order, each with the day its terms were read and 
 | Neiman Marcus | Dec 29 | Jewelry, watches, Prada, gift cards and orders placed in the Neiman Marcus app earn nothing. |
 | Nike | Dec 29 | A return or cancellation on any part of an order voids all of it, and new releases earn nothing. |
 | NordVPN | Dec 29 | Cash back is for new NordVPN customers only, on the first sign-up, once per Rakuten member. |
-| Norton | Dec 2 | Free trials, auto-renewals and re-orders earn nothing, and cash back is paid once per member. |
+| Norton | Dec 29 | Free trials, auto-renewals and re-orders earn nothing, and cash back is paid once per member. |
 | NYX Cosmetics | Dec 29 | Gift cards (bought or used to pay) earn nothing, and an outside code may void the cash back. |
 | Oakley | Dec 29 | Gift cards and the part paid with a gift card or with insurance benefits earn nothing, and a code not listed on Rakuten may void the cash back. |
 | Omaha Steaks | Dec 29 | Buying or paying with gift cards earns nothing. |

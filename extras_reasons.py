@@ -11,10 +11,13 @@ This morning's box (extras_storeorder.py) speaks to the order somebody has in ha
   terms    what is excluded, gift cards, a return, an order placed without Rakuten: what to do on the next order
   second   somebody who has Rakuten already (when it pays, where an order shows up, how the money comes): BeFrugal as a second site, with how often it pays more today
   points   somebody who holds an Amex card: Rakuten can pay the cash back as points
+  asked    "BeFrugal's rate at X" where BeFrugal's standard rate is the higher one: its button under the answer (it stood 6,000 points down)
+  beside   a new Apple device earns nothing: the part of the same purchase that does (accessories, AppleCare+ paid up front, Beats)
 and one line of plain text, counted as checklist_open: the pages about one card credit lead to the 2027 checklist.
 The boxes are built in the browser only: title, heading, short answer and every other word of the page stay as they are. A page that has this morning's box, a paused link or its own
 first-screen box is left alone. Rates, bonus, purchases and last day come from the morning's readings; once the offer's last day has passed nothing is shown. Undo: ON = False, or one name out of USE."""
 import csv
+import datetime
 import html
 import json
 import re
@@ -24,7 +27,8 @@ import extras_tools as x
 import next_terms
 
 ON = True
-USE = {"kind", "compare", "nopay", "trip", "asking", "over", "rates", "terms", "second", "points", "checklist"}
+USE = {"kind", "compare", "nopay", "trip", "asking", "over", "rates", "terms", "second", "points", "checklist", "asked", "beside"}
+SINCE = {"asked": "2026-12-30", "beside": "2026-12-30"}   # a try built the evening before comes up with the 5 AM build of its day
 ANSWER = re.compile(r'<div class="answer">.*?</div>', re.S)
 QUICK = re.compile(r'<p class="minicta quickjoin">(?:(?!</p>).)*</p>', re.S)
 CTA = re.compile(r'<p class="minicta[^"]*">(?:(?!</p>).)*</p>(?:\s*<p class="(?:fine pairnote|calclink)">(?:(?!</p>).)*</p>)*', re.S)   # the card button with its small print, which stays with it
@@ -81,6 +85,11 @@ HOLDERS = """amex-gold-cell-phone-protection amex-gold-purchase-protection-vs-pl
 amex-platinum-authorized-user-worth-195 amex-platinum-cell-phone-protection amex-platinum-centurion-lounge-guest-rules amex-platinum-delta-sky-club-visits
 amex-platinum-for-golfers amex-platinum-foreign-transaction-fees-abroad amex-platinum-purchase-protection-return-protection amex-platinum-rental-car-status-and-insurance
 amex-transfer-partners-which-are-worth-it""".split()   # read by people who hold the card, not by people who choose one
+BESIDE = {
+    "rakuten-apple-cash-back-how-it-works": "The new device earns nothing. What you buy with it can.",
+    "rakuten-cash-back-on-airpods-ipad-apple-gifts": "The new device earns nothing. What you buy with it can.",
+    "rakuten-smartwatch-cash-back-apple-watch-garmin-samsung": "A new Apple Watch earns nothing. What you buy with it can.",
+}
 EVERYDAY = ["Macy's", "Target", "Lowe's", "Kohl's", "Old Navy", "Sephora", "Ulta", "PetSmart", "Nike", "Ashley"]   # where people buy anyway; the two shown first are of the page's own group when there are any
 OURS = "Referral link: we earn if you sign up."
 CHECK = ('<p class="tocal"><a href="/card-credits-checklist-2027/">Your 2027 card credits: tick them off and put each last day in your calendar</a> (free, no account).</p>'
@@ -113,13 +122,15 @@ def place():
     day = s["day"].rsplit(",", 1)[0]
     stores = {st[1]: st for st in json.loads((b.OUT / "data" / "search.json").read_text())["stores"]}
     group = {r["store"]: r["category"] for r in csv.DictReader((b.ROOT / "research" / "store-categories.csv").open())}
-    done = {k: [] for k in ("kind", "compare", "nopay", "trip", "asking", "over", "rates", "terms", "second", "points", "checklist")}
+    done = {k: [] for k in ("kind", "compare", "nopay", "trip", "asking", "over", "rates", "terms", "second", "points", "checklist", "asked", "beside")}
 
     def read(slug):
         f = b.OUT / slug / "index.html"
         return f.read_text() if f.exists() else ""
 
     def put(slug, pos, script, after=None):
+        if datetime.date.today().isoformat() < SINCE.get(pos, ""):
+            return
         if slug.strip("/") in NEVER:
             raise SystemExit(f"extras_reasons: no box may stand on /{slug} (NEVER)")
         page = read(slug)
@@ -199,6 +210,22 @@ def place():
         for slug in MEMBERS:
             put(slug, "second", box("second", f"<strong>Have Rakuten already? Look at BeFrugal too: on {day} it paid the higher rate at {m[2]} of {m[1]} stores.</strong> Joining is free. New there? {BF} {OURS}",
                                     'One order earns at one of the two, so compare before you buy: <a href="/rakuten-vs-befrugal-rates-today/">both rates by store</a>.', up=False, go="befrugal", button="Join BeFrugal"))
+
+    if "befrugal" not in down and bf_same:
+        for name, st in stores.items():
+            slug = f"befrugal-{st[0]}-cash-back-today"
+            if name in LONGER or group.get(name) == "travel" or _pct(st[4]) <= _pct(st[3]) or not (b.OUT / slug / "index.html").exists():
+                continue
+            n = html.escape(name)
+            also = f' New to Rakuten too? On a first order its {s["now"]} for new members can bring more: <a href="/{own[name]}/">{n} on Rakuten</a>.' if name in counts else ""
+            put(slug, "asked", box("asked", f"<strong>Buying at {n} and new to BeFrugal? Join before you order.</strong> Joining is free. {BF} {OURS}",
+                                   f"Then open {n} from BeFrugal.{also}", up=False, go="befrugal", button="Join BeFrugal"))
+
+    apple = _low((stores.get("Apple") or [""] * 5)[3])
+    if _pct(apple) and "Accessories, Apple Refurbished products, AppleCare+ paid up front and Beats earn the rate" in text(read(own.get("Apple", "-"))):   # Rakuten's terms for Apple, as our Apple page says them
+        for slug, lead in BESIDE.items():
+            put(slug, "beside", box("beside", f"<strong>{lead}</strong> At Apple through Rakuten, accessories, Beats, AppleCare+ paid up front and Apple Refurbished products earn {apple} (read {day}). New to Rakuten? "
+                                    + offer % (" on top of that", ""), f"Only worth it for things you would buy anyway. {end}, then open Apple from Rakuten. {later}"))
 
     for slug in HOLDERS:
         put(slug, "points", box("points", "<strong>Does your Amex card earn Membership Rewards points? Rakuten can pay your cash back in them.</strong> New to Rakuten? " + offer % (" once you qualify", ""),
