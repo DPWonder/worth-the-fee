@@ -57,6 +57,23 @@ Some rates were raised for one day only: Dick's Sporting Goods read 12% on Black
 
 Every store's readings are in the [rate history table](https://itsworththefee.com/rakuten-rate-history/), and the newest reading is on [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
+## The month after: quiet mornings, and a few when many stores move
+
+From December 5 to 29, 2026, the same reading covered about 490 stores with a percentage rate or none. On the middle one of those 25 mornings, 15 stores had a different rate from the day before. The moves came in waves: up together, and most of them down again the next morning.
+
+| Morning | What day it was | Rose | Fell |
+|---|---|---|---|
+| Mon, Dec 7 | A Monday | 78 | 22 |
+| Tue, Dec 8 | The morning after | 21 | 79 |
+| Mon, Dec 14 | Green Monday | 172 | 11 |
+| Tue, Dec 15 | The morning after | 5 | 177 |
+| Fri, Dec 25 | Christmas Day | 0 | 1 |
+| Sat, Dec 26 | The day after Christmas | 69 | 8 |
+| Sun, Dec 27 | The morning after | 10 | 64 |
+| Mon, Dec 28 | A Monday with no such wave | 0 | 2 |
+
+The biggest wave of these weeks came on Monday, December 14 (172 of 490 stores); 177 fell the next morning. How long a single raise tends to stay is on [how long raised rates last](/how-long-do-rakuten-raised-rates-last/).
+
 ## Signed in, the rate can be higher than the one others quote
 
 On December 20, 2026, this site read Rakuten's promotions page twice within a few minutes, once signed out and once signed in to a member account. Both listed 60 stores with a raised rate, but 15 were different. Skechers showed 20% (was 3%) signed in, while its own store page showed 3% to a visitor who was not signed in; Walgreens showed 7% and Groupon 6% signed in, 2% each signed out. So a rate went up for one account without going up for everyone: the two readings were of the same morning, not of a change during the day.
@@ -66,7 +83,7 @@ If you expected 20% because you saw it in your account, and a friend or another 
 ## What this data cannot show
 
 - **Changes within a day.** There is one reading a day. A rate that rose at noon and fell by evening would not appear.
-- **Other times of year.** Five days around Black Friday are not a normal week, and this data cannot say what one looks like.
+- **Other times of year.** All of these readings fall between late November and the end of December, the busiest weeks for sales. What an ordinary month looks like is not in them.
 - **Your own rate.** Readings are signed out. Rakuten says rates can be personalized, and on December 20, 2026, a member account was shown 20% at Skechers where a signed-out visitor saw 3%.
 - **Category rates.** Only the headline is read. "Up to 12%" can sit above much lower rates for most items.
 
