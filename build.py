@@ -41,6 +41,7 @@ import extras_newyear
 import extras_honey
 import extras_need
 import extras_reach
+import extras_ways
 import extras_turbo
 import extras_button
 import extras_firstorder
@@ -6925,6 +6926,7 @@ b.addEventListener('click',function(){{try{{localStorage.setItem('wtf_noga','1')
     print(f"Honey leaves Firefox, sentence on the home page: {extras_honey.place(extras_newyear.x._b())}")
     print(f"Cash back button: {extras_button.place()}")
     print(f"Sale day: {extras_saleday.place()}")
+    print(f"What do you want to do, home page: {extras_ways.place()}")   # after every sentence on the home page stands
     print(f"Button: {extras_saleday.button_up()}")
     print(f"Paused link: {extras_paused.place({k: LINK_DOWN[k] for k in PAUSED})}")
     print(f"Somebody who joined lately reads that the bonus still counts: {recent_joiner(LINK_DOWN)} pages")
