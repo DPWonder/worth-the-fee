@@ -7,7 +7,7 @@ This morning's box (extras_storeorder.py) speaks to the order somebody has in ha
   trip     a trip: joining before booking brings the cash back, another order brings the bonus
   asking   the questions people ask before they join (who can, is it free, is a card needed)
   over     a sale that has ended: the bonus for new members has not
-  rates    the page with every store's rate, and how long rates last
+  rates    the average rate, and how long rates last (never the page with every store's rate: NEVER)
   terms    what is excluded, gift cards, a return, an order placed without Rakuten: what to do on the next order
   points   somebody who holds an Amex card: Rakuten can pay the cash back as points
 and one line of plain text, counted as checklist_open: the pages about one card credit lead to the 2027 checklist.
@@ -52,8 +52,9 @@ OVER = {
     "rakuten-free-shipping-day-2026": "Free Shipping Day", "rakuten-triple-cash-back-december-2026": "Triple Cash Back", "rakuten-holiday-big-deal-reveal-part-2-2026": "The Holiday Big Deal Reveal",
     "rakuten-lego-cash-back-december-4-2026": "LEGO's December 4 rate",
 }
+NEVER = {"", "rakuten-cash-back-rates-today-by-store"}   # the founder, December 11: no line for new members on the page with every store's rate, no bonus box on the home page
 RATES = {
-    "rakuten-cash-back-rates-today-by-store": "Your store pays today, and you are new to Rakuten?", "average-rakuten-cash-back-rate-today": "Buying at a store that pays today, and new to Rakuten?",
+    "average-rakuten-cash-back-rate-today": "Buying at a store that pays today, and new to Rakuten?",
     "how-long-has-each-rakuten-rate-lasted": "Buying while the rate holds, and new to Rakuten?", "how-long-do-rakuten-raised-rates-last": "Buying while a rate is up, and new to Rakuten?",
 }
 TERMS = {
@@ -116,6 +117,8 @@ def place():
         return f.read_text() if f.exists() else ""
 
     def put(slug, pos, script, after=None):
+        if slug.strip("/") in NEVER:
+            raise SystemExit(f"extras_reasons: no box may stand on /{slug} (NEVER)")
         page = read(slug)
         m = QUICK.search(page) or ANSWER.search(page)
         if after == "cta":
