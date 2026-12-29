@@ -1,0 +1,177 @@
+"""One reason to join for each kind of reader who had none on the first phone screen (owner 2026-12-29).
+
+This morning's box (extras_storeorder.py) speaks to the order somebody has in hand on a store's own page. These speak to the other readers, each counted by its own position:
+  kind     a page listing the stores of one group (shoes, beauty ...), or the stores at one rate
+  compare  "which site pays most at X": the higher rate, and what a new member's bonus changes about it
+  nopay    a store where Rakuten pays nothing today: the order that does bring the bonus stands elsewhere
+  trip     a trip: joining before booking brings the cash back, another order brings the bonus
+  asking   the questions people ask before they join (who can, is it free, is a card needed)
+  points   somebody who holds an Amex card: Rakuten can pay the cash back as points
+and one line of plain text, counted as checklist_open: the pages about one card credit lead to the 2027 checklist.
+The boxes are built in the browser only: title, heading, short answer and every other word of the page stay as they are. A page that has this morning's box, a paused link or its own
+first-screen box is left alone. Rates, bonus, purchases and last day come from the morning's readings; once the offer's last day has passed nothing is shown. Undo: ON = False, or one name out of USE."""
+import csv
+import html
+import json
+import re
+
+import extras_storeorder as so
+import extras_tools as x
+import next_terms
+
+ON = True
+USE = {"kind", "compare", "nopay", "trip", "asking", "points", "checklist"}
+ANSWER = re.compile(r'<div class="answer">.*?</div>', re.S)
+QUICK = re.compile(r'<p class="minicta quickjoin">(?:(?!</p>).)*</p>', re.S)
+CTA = re.compile(r'<p class="minicta[^"]*">(?:(?!</p>).)*</p>(?:\s*<p class="(?:fine pairnote|calclink)">(?:(?!</p>).)*</p>)*', re.S)   # the card button with its small print, which stays with it
+# %s: above the answer?, position, program, button text, words above the button, words below it
+JS = ("<script>(function(){var a=document.querySelector('.answer'),q=document.querySelector('.quickjoin'),up=%s,n=!q,b,t;if(!a)return;if(n){q=document.createElement('p');q.className='minicta quickjoin'}"
+      "q.innerHTML='<span></span> <a class=\"btn small\" rel=\"sponsored nofollow\"></a><span style=\"flex-basis:100%%;font-size:.86em\"></span>';b=q.querySelector('a');b.setAttribute('data-pos',%s);b.setAttribute('data-go',%s);b.href=%s;b.textContent=%s;"
+      "q.firstElementChild.innerHTML=%s;q.lastElementChild.innerHTML=%s;t=document.currentScript;"
+      "if(up){a.parentNode.insertBefore(q,a);q.style.margin='0 0 18px'}else if(n)t.parentNode.insertBefore(q,t)})()</script>")
+
+KINDS = {   # the group a page lists: what somebody is buying, and what to mind there
+    "rakuten-beauty-cash-back-today": "beauty products", "rakuten-clothing-cash-back-today": "clothes", "rakuten-department-stores-cash-back-today": "at a department store",
+    "rakuten-electronics-cash-back-today": "electronics", "rakuten-handbags-and-accessories-cash-back-today": "a bag", "rakuten-health-and-vitamins-cash-back-today": "vitamins",
+    "rakuten-home-and-furniture-cash-back-today": "something for your home", "rakuten-kids-and-toys-cash-back-today": "something for the kids", "rakuten-pets-cash-back-today": "pet supplies",
+    "rakuten-shoes-cash-back-today": "shoes", "rakuten-sporting-goods-and-outdoors-cash-back-today": "sports gear",
+    "rakuten-stores-at-10-percent-cash-back-today": "at one of these stores", "rakuten-stores-at-15-percent-cash-back-today": "at one of these stores",
+    "rakuten-stores-at-highest-rate-today": "at one of these stores", "rakuten-cash-back-rate-changes-today": "at one of these stores",
+}
+MIND = {
+    "rakuten-electronics-cash-back-today": "Apple products and game consoles usually earn nothing. ", "rakuten-home-and-furniture-cash-back-today": "A Casper mattress may not count. ",
+    "rakuten-stores-at-highest-rate-today": "Whether a trip counts is not confirmed. ", "rakuten-stores-at-10-percent-cash-back-today": "Whether a trip counts is not confirmed. ",
+    "rakuten-stores-at-15-percent-cash-back-today": "Whether a trip counts is not confirmed. ",
+}
+TRIPS = {"rakuten-travel-cash-back-today", "rakuten-travel-sites-10-percent-or-more-today"}
+LONGER = {"Samsung", "Shein", "Temu", "Kate Spade"} | so.FIRST   # their comparison pages give a rate for some items or some customers only: no box in one sentence says that rightly
+ASKING = {   # the page's own answer in a few words, then the offer
+    "rakuten-who-can-join-age-and-country-rules": "18 or older, living in the 50 states or Washington D.C. and new to Rakuten? You can join today.",
+    "does-rakuten-need-a-credit-card-to-join": "You can join without a credit card.",
+    "is-rakuten-free": "Joining costs nothing.",
+    "how-does-rakuten-work-step-by-step": "New to Rakuten? Joining comes first, then the order.",
+    "is-rakuten-worth-it-if-you-rarely-shop-online": "Only a few orders a year? The first one can bring the most.",
+    "is-ebates-now-rakuten": "Never had an Ebates or Rakuten account?",
+    "join-rakuten-today-earn-cash-back-same-day": "Buying something today? Join first.",
+}
+# not amex-platinum-downgrade-or-cancel-options: points need an open card
+HOLDERS = """amex-gold-cell-phone-protection amex-gold-purchase-protection-vs-platinum amex-membership-rewards-points-value amex-platinum-annual-fee-when-charged-and-refund
+amex-platinum-authorized-user-worth-195 amex-platinum-cell-phone-protection amex-platinum-centurion-lounge-guest-rules amex-platinum-delta-sky-club-visits
+amex-platinum-for-golfers amex-platinum-foreign-transaction-fees-abroad amex-platinum-purchase-protection-return-protection amex-platinum-rental-car-status-and-insurance
+amex-transfer-partners-which-are-worth-it""".split()   # read by people who hold the card, not by people who choose one
+EVERYDAY = ["Macy's", "Target", "Lowe's", "Kohl's", "Old Navy", "Sephora", "Ulta", "PetSmart", "Nike", "Ashley"]   # where people buy anyway; the two shown first are of the page's own group when there are any
+OURS = "Referral link: we earn if you sign up."
+CHECK = ('<p class="tocal"><a href="/card-credits-checklist-2027/">Your 2027 card credits: tick them off and put each last day in your calendar</a> (free, no account).</p>'
+         "<script>(function(){var a=document.querySelector('.tocal a');if(a)a.addEventListener('click',function(){if(window.gtag)gtag('event','checklist_open')})})()</script>")
+
+
+def _pct(v):
+    m = re.search(r"(\d+(?:\.\d+)?)%", v or "")
+    return float(m[1]) if m else 0.0
+
+
+def _low(v):
+    return html.escape(re.sub(r"^Up", "up", v))
+
+
+def box(pos, lead, below, up=True, go="rakuten", button="Join Rakuten with the bonus"):
+    return JS % ("true" if up else "false", *map(so._js, (pos, go, f"/go/{go}/", button, lead, below)))
+
+
+def place():
+    s = next_terms.state()
+    if not (ON and s and s["open"]):
+        return "off"
+    b = x._b()
+    down = set(getattr(b, "LINK_DOWN", {}))
+    if "rakuten" in down:
+        return "off: Rakuten's link is paused"
+    offer = f"Join through this link and Rakuten pays a {s['now']} bonus%s; you need {s['spend']} of qualifying purchases within {s['window']}%s. {OURS}"
+    end, later = f"Join by {s['last']}", "The bonus is paid later, not at checkout."
+    day = s["day"].rsplit(",", 1)[0]
+    stores = {st[1]: st for st in json.loads((b.OUT / "data" / "search.json").read_text())["stores"]}
+    group = {r["store"]: r["category"] for r in csv.DictReader((b.ROOT / "research" / "store-categories.csv").open())}
+    done = {k: [] for k in ("kind", "compare", "nopay", "trip", "asking", "points", "checklist")}
+
+    def read(slug):
+        f = b.OUT / slug / "index.html"
+        return f.read_text() if f.exists() else ""
+
+    def put(slug, pos, script, after=None):
+        page = read(slug)
+        m = QUICK.search(page) or ANSWER.search(page)
+        if after == "cta":
+            a = ANSWER.search(page)
+            m = a and CTA.search(page, a.end())
+        if pos not in USE or not m or "a.parentNode.insertBefore(q,a)" in page or 'data-go="capitaloneshopping"' in m.group(0):
+            return
+        (b.OUT / slug / "index.html").write_text(page[:m.end()] + script + page[m.end():])
+        done[pos].append(slug)
+
+    bf_same = terms_said(list(csv.DictReader((b.ROOT / "research" / "program-offers.csv").open())))
+    own = {n: st[2].strip("/") for n, st in stores.items() if re.fullmatch(r"rakuten-.*-cash-back-how-it-works", st[2].strip("/"))}
+    counts = {n for n, slug in own.items() if "window.wtfStore=" in read(slug)}   # a first order there counts toward the bonus (extras_storeorder.py asked the page)
+    text = lambda p: re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", re.sub(r"<(script|style).*?</\1>", "", p, flags=re.S))))
+
+    for slug, what in KINDS.items():
+        lead = f"{'Shopping' if what.startswith('at ') else 'Buying'} {what} and new to Rakuten?"
+        put(slug, "kind", box("kind", f"<strong>{lead}</strong> " + offer % (" on top of the cash back", ", and one order at a store that pays can be enough"),
+                              MIND.get(slug, "") + f"{end}, then open the store from Rakuten. {later}"))
+
+    for name, slug in own.items():
+        ans = re.search(r"count toward Rakuten's \$\d+ bonus\? (.{0,60})", text(read(slug)))
+        n, rate = html.escape(name), (stores[name][3] or "").strip()
+        if not ans or name in counts:
+            continue
+        if ans[1].startswith("No,"):   # "Not confirmed ..." is another answer
+            same = sorted((o for o in EVERYDAY if o in counts and _pct(stores[o][3]) and not (o == "Target" and group.get(name) == "electronics")), key=lambda o: group.get(o) != group.get(name))[:3]   # the same group first, then the list's own order
+            bf = f"For an order at {n} itself, BeFrugal showed {_low(stores[name][4])} on {day}. " if _pct(stores[name][4]) else ""
+            never = ans[1].startswith("No, not even")
+            put(slug, "nopay", box("nopay", f"<strong>{'An order at ' + n + ' does not count toward the bonus Rakuten pays new members' if never else 'Rakuten pays nothing at ' + n + ' today, so an order there does not bring its new-member bonus'}. Another order can.</strong> "
+                                   + offer % (" once you qualify", " at stores that pay"),
+                                   bf + (f"Paying on {day}, for example: " + ", ".join(f"{html.escape(o)} {_low(stores[o][3])}" for o in same) + ". " if same else "") + f"{end}. {later}"))
+        elif ans[1].startswith("Not confirmed for a trip") and _pct(rate):
+            put(slug, "trip", box("trip", f"<strong>Booking at {n} and new to Rakuten? Join before you book.</strong> The trip can earn {_low(rate)} cash back (read {day}). " + offer % (" once you qualify", ", so add one other order: whether a trip counts is not confirmed"),
+                                  f"{end}, then open {n} from Rakuten. Cash back on a trip comes after you have traveled."))
+    for slug in sorted(TRIPS):
+        put(slug, "trip", box("trip", "<strong>Booking a trip and new to Rakuten? Join before you book.</strong> The trip can earn cash back. " + offer % (" once you qualify", ", so add one other order: whether a trip counts is not confirmed"),
+                              f"{end}, then open the travel site from Rakuten. Cash back on a trip comes after you have traveled."))
+
+    for f in sorted(b.OUT.glob("which-cash-back-site-pays-*-at-*/index.html")):
+        page = f.read_text()
+        h = re.search(r"<h1[^>]*>(.*?)</h1>", page, re.S)
+        m = h and re.search(r"pays (?:the )?most at (.*?)(?: today)?\?", html.unescape(h[1]))
+        if not m or m[1] not in stores or m[1] in LONGER:
+            continue
+        name, (rk, bf), n = m[1], [(v or "").strip() for v in stores[m[1]][3:5]], html.escape(m[1])
+        if name in counts and _pct(rk) and (_pct(bf) or bf in ("", "None")):   # an amount in dollars at BeFrugal is no "nothing"
+            if _pct(bf) > _pct(rk):
+                lead = f"BeFrugal's rate at {n} is higher today ({_low(bf)} against {_low(rk)}). On a new member's first order Rakuten can still bring more."
+                add = "Want the higher rate alone? BeFrugal's button is below. "
+            else:
+                lead, add = f"New to Rakuten? It pays {'the same everyday rate as BeFrugal' if _pct(bf) == _pct(rk) else "more than BeFrugal's everyday rate" if _pct(bf) else 'and BeFrugal does not'} at {n} today, and a bonus on top.", ""
+            put(f.parent.name, "compare", box("compare", f"<strong>{lead}</strong> " + offer % (" on top of " + _low(rk) + " cash back", ", and one order can be enough"), f"{add}{end}, then open {n} from Rakuten. {later}"))
+        elif _pct(bf) > _pct(rk) and "befrugal" not in down and bf_same:
+            put(f.parent.name, "compare", box("compare", f"<strong>BeFrugal has the higher rate at {n} today: {_low(bf)}, against {_low(rk) if _pct(rk) else 'no cash back'} at Rakuten.</strong> New there? {BF} {OURS}",
+                                              f"Join first, then open {n} from BeFrugal.", go="befrugal", button="Join BeFrugal"))
+
+    for slug, lead in ASKING.items():
+        put(slug, "asking", box("asking", f"<strong>{lead}</strong> " + offer % (" once you qualify", ", and one order can be enough"), f"{end}. {later}"))
+
+    for slug in HOLDERS:
+        put(slug, "points", box("points", "<strong>Does your Amex card earn Membership Rewards points? Rakuten can pay your cash back in them.</strong> New to Rakuten? " + offer % (" once you qualify", ""),
+                                f'Whether the bonus itself can come as points is not confirmed. {end}. <a href="/rakuten-how-to-switch-to-amex-points/">How to switch to points</a>', up=False), after="cta")
+
+    if (b.OUT / "card-credits-checklist-2027" / "index.html").exists():
+        for slug in sorted({r["our_page"].strip() for r in csv.DictReader((b.ROOT / "research" / "card-credits-2027.csv").open())} - {""}):
+            put(slug, "checklist", CHECK, after="cta")
+    return ", ".join(f"{k} {len(v)}" for k, v in done.items())
+
+
+BF = "It pays a $10 sign-up bonus once you have earned $10 in cash back."   # the refer-a-friend page's words; terms_said() leaves BeFrugal's box out when they change
+
+
+def terms_said(rows):
+    """True while BeFrugal's newest reading in program-offers.csv says what BF says."""
+    r = [r for r in rows if r["program"] == "BeFrugal"]
+    return bool(r) and r[-1]["bonus_as_stated"] == "$10" and "earn $10 in Cash Back" in r[-1]["condition_as_stated"]
