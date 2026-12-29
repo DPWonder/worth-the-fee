@@ -51,6 +51,7 @@ import extras_turbo
 import extras_button
 import extras_amexback
 import extras_firstorder
+import extras_lastday
 import extras_firstscreen
 import extras_paused
 import extras_twoways
@@ -6978,6 +6979,7 @@ b.addEventListener('click',function(){{try{{localStorage.setItem('wtf_noga','1')
     print(f"Tick boxes and calendar files of the 2027 credits: {extras_credits.place()}")
     print(f"Rakuten's last day moved, said under the answer: {extras_extended.place()}")   # after the join box, which looks for its place beside the answer
     print(f"Other cards behind the Amex link: {extras_amexback.place()}")
+    print(f"The last day, kept by the reader: {extras_lastday.place()}")
     print(f"First order: {extras_firstorder.place()}")   # last: it only adds one script to pages that carry a Rakuten button
     # the pages whose built HTML differs from the copy last published: the only ones search engines are told about
     changed = [u for u, _ in urls if before.get(u + "index.html") != _blob_id((OUT / u / "index.html").read_bytes())]

@@ -6,12 +6,14 @@ The button and its jump stay as they are. On a computer the program opens in a n
 the box is there when the person comes back. Since the evening of December 28 also on the join pages, and in fewer words: nobody had seen it by then.
 A press in the phone bar puts it under the page's own first Rakuten button; before, it stood unseen behind the bar. The page moves just far enough to show all of it.
 Rates come from the morning's reading, what earns nothing from research/store-terms.csv; a store without both is left out, and without a store there is no question.
+A phone can keep the last day too since December 29 (extras_lastday.py): counted joined_send and joined_calendar with where = box.
 Counted: joined_panel (only once it is on the screen), joined_pick (store "another" = the list of all stores), joined_calendar, joined_whatcounts.
 First look January 4, verdict January 11: of the first 20 boxes seen, kept at 3 people who choose something, dropped at 0. Undo: ON = False."""
 import csv
 import json
 import re
 
+import extras_lastday
 import extras_tools as x
 
 ON = True
@@ -57,7 +59,7 @@ if(O.picks.length){var q=el("p","What do you need to buy anyway? "),o=el("p");o.
 k.addEventListener("click",function(){o.textContent="On Rakuten, search for "+p[1]+" and open it from there. Rakuten showed "+p[2]+" there on "+O.read+". Not everything counts: "+p[3]+".";count("joined_pick",{store:p[1]})});q.appendChild(k)});
 var h=el("a","Another store");h.href=O.base+"rakuten-cash-back-rates-today-by-store/";h.style.cssText="display:inline-block;margin:4px 6px 4px 0;padding:10px 0";h.addEventListener("click",function(){count("joined_pick",{store:"another"})});q.appendChild(h);b.appendChild(q);b.appendChild(o)}
 var w=el("a","What counts, in full");w.href=O.base+"rakuten-bonus-qualifying-purchase-what-counts/";w.addEventListener("click",function(){count("joined_whatcounts")});
-if(fine()){var c=el("a","Put the last day in my calendar");c.href=URL.createObjectURL(new Blob([ics(d)],{type:"text/calendar"}));c.download="rakuten-last-day.ics";c.addEventListener("click",function(){count("joined_calendar")});b.appendChild(c);b.appendChild(D.createTextNode(" \u00b7 "))}
+if(fine()){var c=el("a","Put the last day in my calendar");c.href=URL.createObjectURL(new Blob([ics(d)],{type:"text/calendar"}));c.download="rakuten-last-day.ics";c.addEventListener("click",function(){count("joined_calendar")});b.appendChild(c);b.appendChild(D.createTextNode(" \u00b7 "))}else if(O.keep){var kp=wtfKeep(O.keep,d,new Date(t),"box");if(kp)b.appendChild(kp)}
 b.appendChild(w);
 if(!O.by||ymd(now)<=O.by){var z=el("p","Not finished joining? Press the button above again."+(O.by?" The last day for this offer is "+O.last+".":""));z.style.margin="12px 0 0";b.appendChild(z)}
 var bar=!a.closest("main"),m=bar?[].filter.call(D.querySelectorAll('main a[data-go="rakuten"]'),function(k){return k.offsetWidth})[0]||a:a,p=m.closest("p,div")||m,tip=p.nextElementSibling;
@@ -85,7 +87,8 @@ def _data(b):
     by_name = {s[1]: s[3] for s in rates.values()}
     terms = {r["store"]: r["short"] for r in csv.DictReader(open(b.ROOT / "research" / "store-terms.csv"))}
     picks = [[what, s, re.sub(r"^Up", "up", by_name[s]), terms[s]] for what, s in PICKS if by_name.get(s) not in (None, "", "None") and terms.get(s)]
-    return {"bonus": "$" + m[1], "spend": "$" + m[2], "days": int(m[3]), "read": ny._long(b.RATE_DAY), "base": b.BASE, "picks": picks, "by": by, "last": last[1] if last else ""}
+    return {"bonus": "$" + m[1], "spend": "$" + m[2], "days": int(m[3]), "read": ny._long(b.RATE_DAY), "base": b.BASE, "picks": picks, "by": by, "last": last[1] if last else "",
+            "keep": extras_lastday.data(b)}   # on a phone: the day in the calendar, or sent to oneself (2026-12-29)
 
 
 def place():
@@ -93,7 +96,7 @@ def place():
     d = _data(b) if ON else None
     if not d:
         return "off"
-    (b.OUT / FILE).write_text(b.served(JS.replace("__DATA__", json.dumps(d, ensure_ascii=False))))
+    (b.OUT / FILE).write_text(b.served((extras_lastday.KEEP if d["keep"] else "") + JS.replace("__DATA__", json.dumps(d, ensure_ascii=False))))
     n = same = 0
     for f in [b.OUT / "index.html", *b.OUT.glob("*/index.html")]:
         slug = "" if f.parent == b.OUT else f.parent.name

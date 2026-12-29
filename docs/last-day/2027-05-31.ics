@@ -1,0 +1,42 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Worth the Fee//Last day for the bonus//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:last-day-early-20270531@itsworththefee.com
+DTSTAMP:20261229T200000Z
+DTSTART:20270517T090000
+DTEND:20270517T091500
+SUMMARY:$50 Rakuten bonus: 14 days left
+DESCRIPTION:The bonus needs $50 of orders by May 31. Open the store from R
+ akuten each time. Only orders that earn cash back count\, before tax and 
+ shipping. What counts: https://itsworththefee.com/rakuten-bonus-qualifyin
+ g-purchase-what-counts/?utm_source=calendar&utm_medium=reminder
+URL:https://itsworththefee.com/rakuten-bonus-qualifying-purchase-what-coun
+ ts/?utm_source=calendar&utm_medium=reminder
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:$50 Rakuten bonus: 14 days left
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:last-day-last-20270531@itsworththefee.com
+DTSTAMP:20261229T200000Z
+DTSTART:20270531T090000
+DTEND:20270531T091500
+SUMMARY:$50 Rakuten bonus: last day
+DESCRIPTION:The bonus needs $50 of orders by May 31. Open the store from R
+ akuten each time. Only orders that earn cash back count\, before tax and 
+ shipping. What counts: https://itsworththefee.com/rakuten-bonus-qualifyin
+ g-purchase-what-counts/?utm_source=calendar&utm_medium=reminder
+URL:https://itsworththefee.com/rakuten-bonus-qualifying-purchase-what-coun
+ ts/?utm_source=calendar&utm_medium=reminder
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:$50 Rakuten bonus: last day
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

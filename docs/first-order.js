@@ -1,5 +1,16 @@
+function wtfKeep(O,last,joined,where){var D=document,W=window,N=navigator,p=D.createElement("p"),two=function(n){return("0"+n).slice(-2)},
+say=function(d){return d.toLocaleDateString("en-US",{month:"long",day:"numeric",year:"numeric"})},n=last.getFullYear()+"-"+two(last.getMonth()+1)+"-"+two(last.getDate()),
+ios=/iP(hone|ad|od)/.test(N.userAgent)||N.platform==="MacIntel"&&N.maxTouchPoints>1,fine=!!W.matchMedia&&W.matchMedia("(hover:hover) and (pointer:fine)").matches,
+look="display:inline-block;margin:4px 8px 4px 0;padding:11px 14px;font:inherit;line-height:1.3;border:1px solid var(--line);border-radius:10px;background:transparent;color:inherit;text-decoration:none;cursor:pointer",
+count=function(e){if(W.gtag)W.gtag("event",e,{where:where})};
+if(last<new Date())return null;
+if((ios||fine)&&n>=O.first&&n<=O.newest){var a=D.createElement("a");a.textContent="Put my last day in my calendar";a.href=O.base+"last-day/"+n+".ics";if(!ios)a.download="rakuten-last-day.ics";a.style.cssText=look;
+a.addEventListener("click",function(){count("joined_calendar")});p.appendChild(a);p.appendChild(D.createTextNode(" "))}
+if(!fine&&N.share){var b=D.createElement("button");b.type="button";b.textContent=p.firstChild?"Send it to myself":"Send my last day to myself";b.style.cssText=look;
+b.addEventListener("click",function(){N.share({text:"Rakuten "+O.bonus+" bonus: if I joined on "+say(joined)+", "+say(last)+" is my last day for "+O.spend+" of orders that earn cash back. Open the store from Rakuten each time. What counts: "+O.counts+"?utm_source=later&utm_medium=share"}).then(function(){count("joined_send")},function(){})});p.appendChild(b)}
+p.style.margin="10px 0";return p.firstChild?p:null}
 (function(){
-var O={"bonus": "$50", "spend": "$50", "days": 90, "read": "December 29, 2026", "base": "/", "picks": [["Contact lenses", "1-800 Contacts", "4%", "glasses, eye exams, price-matched orders and the part covered by insurance earn nothing"], ["Pet food", "Chewy", "2%", "pet prescriptions, flea and tick products and Autoship orders after the first earn nothing"], ["Vitamins", "iHerb", "6%", "orders placed in the iHerb app or with a customer referral code earn nothing"]], "by": "20270331", "last": "March 31"},D=document,W=window,K="wtf_joinpress";
+var O={"bonus": "$50", "spend": "$50", "days": 90, "read": "December 29, 2026", "base": "/", "picks": [["Contact lenses", "1-800 Contacts", "4%", "glasses, eye exams, price-matched orders and the part covered by insurance earn nothing"], ["Pet food", "Chewy", "2%", "pet prescriptions, flea and tick products and Autoship orders after the first earn nothing"], ["Vitamins", "iHerb", "6%", "orders placed in the iHerb app or with a customer referral code earn nothing"]], "by": "20270331", "last": "March 31", "keep": {"bonus": "$50", "spend": "$50", "days": 90, "end": "2027-03-31", "base": "/", "counts": "https://itsworththefee.com/rakuten-bonus-qualifying-purchase-what-counts/", "first": "2026-12-30", "newest": "2027-06-28"}},D=document,W=window,K="wtf_joinpress";
 function last(t){var d=new Date(t);d.setDate(d.getDate()+O.days-1);return d}
 function ymd(d){return ""+d.getFullYear()+("0"+(d.getMonth()+1)).slice(-2)+("0"+d.getDate()).slice(-2)}
 function count(n,v){if(W.gtag)W.gtag("event",n,v||{})}
@@ -19,7 +30,7 @@ if(O.picks.length){var q=el("p","What do you need to buy anyway? "),o=el("p");o.
 k.addEventListener("click",function(){o.textContent="On Rakuten, search for "+p[1]+" and open it from there. Rakuten showed "+p[2]+" there on "+O.read+". Not everything counts: "+p[3]+".";count("joined_pick",{store:p[1]})});q.appendChild(k)});
 var h=el("a","Another store");h.href=O.base+"rakuten-cash-back-rates-today-by-store/";h.style.cssText="display:inline-block;margin:4px 6px 4px 0;padding:10px 0";h.addEventListener("click",function(){count("joined_pick",{store:"another"})});q.appendChild(h);b.appendChild(q);b.appendChild(o)}
 var w=el("a","What counts, in full");w.href=O.base+"rakuten-bonus-qualifying-purchase-what-counts/";w.addEventListener("click",function(){count("joined_whatcounts")});
-if(fine()){var c=el("a","Put the last day in my calendar");c.href=URL.createObjectURL(new Blob([ics(d)],{type:"text/calendar"}));c.download="rakuten-last-day.ics";c.addEventListener("click",function(){count("joined_calendar")});b.appendChild(c);b.appendChild(D.createTextNode(" \u00b7 "))}
+if(fine()){var c=el("a","Put the last day in my calendar");c.href=URL.createObjectURL(new Blob([ics(d)],{type:"text/calendar"}));c.download="rakuten-last-day.ics";c.addEventListener("click",function(){count("joined_calendar")});b.appendChild(c);b.appendChild(D.createTextNode(" \u00b7 "))}else if(O.keep){var kp=wtfKeep(O.keep,d,new Date(t),"box");if(kp)b.appendChild(kp)}
 b.appendChild(w);
 if(!O.by||ymd(now)<=O.by){var z=el("p","Not finished joining? Press the button above again."+(O.by?" The last day for this offer is "+O.last+".":""));z.style.margin="12px 0 0";b.appendChild(z)}
 var bar=!a.closest("main"),m=bar?[].filter.call(D.querySelectorAll('main a[data-go="rakuten"]'),function(k){return k.offsetWidth})[0]||a:a,p=m.closest("p,div")||m,tip=p.nextElementSibling;
