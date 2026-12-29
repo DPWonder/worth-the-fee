@@ -15,11 +15,20 @@ import extras_tools as x
 import next_terms
 
 ON = True
+ASK = False   # the second try, ready since December 29: the box asks who already has Rakuten. The join button stays one press; "I have it" says what to do on this order instead
 COUNTS = re.compile(r"count toward Rakuten's \$\d+ bonus\? Yes, and one order is enough")   # the page's own answer on a first order (build.py); any other answer keeps the old box
 BOX = re.compile(r'(<div class="answer">.*?</div>)(<p class="minicta quickjoin">(?:(?!</p>).)*</p>)', re.S)
 JS = ("<script>(function(){var q=document.querySelector('.quickjoin'),a=document.querySelector('.answer'),s=q&&q.querySelector('span'),b=q&&q.querySelector('a[data-go=\"rakuten\"]'),t;"
       "if(!a||!s||!b)return;window.wtfStore=%s;s.innerHTML=%s;t=document.createElement('span');t.innerHTML=%s;t.style.cssText='flex-basis:100%%;font-size:.86em';q.appendChild(t);"
       "a.parentNode.insertBefore(q,a);q.style.margin='0 0 18px';b.setAttribute('data-pos','order')})()</script>")
+
+
+# after JS, only with ASK: a second button; its press is counted (have_rakuten), and the box then speaks to a member. The page's own BeFrugal box moves up when it has one.
+ASK_JS = ("<script>(function(){var q=document.querySelector('.quickjoin'),b=q&&q.querySelector('a[data-pos=\"order\"]');if(!b)return;var s=q.querySelector('span'),h=document.createElement('button');"
+          "b.setAttribute('data-pos','ask');b.textContent=%s;h.type='button';h.textContent='I have it already';"
+          "h.style.cssText='padding:10px 14px;border:1px solid var(--line);border-radius:10px;background:transparent;color:inherit;font:inherit;font-weight:600;cursor:pointer';b.insertAdjacentElement('afterend',h);"
+          "h.addEventListener('click',function(){if(window.gtag)gtag('event','have_rakuten',{store:window.wtfStore||'product'});s.innerHTML=%s;q.setAttribute('aria-live','polite');q.lastElementChild.innerHTML=%s;b.remove();h.remove();"
+          "var f=document.querySelector('.minicta.nopay a[data-go=\"befrugal\"]');if(f)q.insertAdjacentElement('afterend',f.closest('.minicta'))})})()</script>")
 
 
 def _js(v):
@@ -56,6 +65,12 @@ def words(store, rate, s, nots):
             f"{nots} Join by {s['last']}, then open {name} from Rakuten. The bonus is paid later, not at checkout.")
 
 
+def ask(s, has, nots, name="the store"):
+    """The second try's three texts: the join button, and what the box says to somebody who has Rakuten."""
+    return ASK_JS % (_js(f"I'm new: join with the {s['now']}"),
+                     _js(f"<strong>Then start this order at Rakuten.</strong> Open {name} from Rakuten first, then fill the cart{has}. The bonus is for new members only."), _js(nots))
+
+
 def product(what, nots, s):
     """The same box on a page about one product, which more than one store sells: no store's name and no rate."""
     return (f"<strong>Buying {what} and new to Rakuten?</strong> Join through this link and Rakuten pays a {s['now']} bonus on top of the cash back; you need {s['spend']} of qualifying purchases within {s['window']}, and one order can be enough. "
@@ -84,7 +99,9 @@ def place():
         if not m or not COUNTS.search(text) or not re.search(r"\d%", rate) or re.findall(r'data-go="([a-z]+)"', m.group(2)) != ["rakuten"] or "window.wtfStore" in page:
             none.append(slug)
             continue
-        f.write_text(page[:m.end()] + JS % (_js(store), *map(_js, words(store, rate, s, _not(store, text, terms)))) + page[m.end():])
+        nots = _not(store, text, terms)
+        two = ask(s, f": {html.escape(re.sub('^Up', 'up', rate))} cash back there on {s['day'].rsplit(',', 1)[0]}", nots, html.escape(store)) if ASK else ""
+        f.write_text(page[:m.end()] + JS % (_js(store), *map(_js, words(store, rate, s, nots))) + two + page[m.end():])
         n += 1
     some = 0
     for slug, (what, nots) in PRODUCTS.items():
@@ -92,6 +109,6 @@ def place():
         page = f.read_text() if f.exists() else ""
         m = BOX.search(page)
         if m and "a.parentNode.insertBefore(q,a)" not in page and re.findall(r'data-go="([a-z]+)"', m.group(2)) == ["rakuten"]:
-            f.write_text(page[:m.end()] + JS % ('""', *map(_js, product(what, nots, s))) + page[m.end():])
+            f.write_text(page[:m.end()] + JS % ('""', *map(_js, product(what, nots, s))) + (ask(s, "", nots) if ASK else "") + page[m.end():])
             some += 1
     return f"{n} store pages, {some} of {len(PRODUCTS)} product pages" + (f", the old box stays on {len(none)} (a first order there does not count for sure, or no cash back today)" if none else "")
