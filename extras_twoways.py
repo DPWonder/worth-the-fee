@@ -3,7 +3,6 @@
 A reader comes for that link and reads 900 pixels before the page says what they can do now. Above the short answer, in the browser only, stand two ways: ask a member you know,
 or start with Rakuten. In the page's own text it stands after the short answer, so what assistants read first stays as it is. Amounts and days come from the page itself and from
 Rakuten's last reading; when one is missing, nothing is added. It leaves with the pause, and on the day Rakuten's offer has no known last day ahead. Undo: ON = False."""
-import datetime
 import re
 
 import extras_paused
@@ -18,12 +17,8 @@ MOVE = "<script>(function(){var t=document.querySelector('.two'),a=document.quer
 
 
 def _last():
-    """'December 31' while Rakuten's last day to join is ahead or today, else ''."""
-    today, s = datetime.date.today().isoformat(), next_terms.state()
-    if not s:
-        return "December 31" if today <= "2026-12-31" else ""
-    m = re.search(r"([A-Z][a-z]+ \d+), \d{4}", s.get("last") or "")
-    return m.group(1) if s.get("open") and m else ""
+    """Rakuten's last day to join while it is ahead or today, else ''."""
+    return next_terms.join_by()
 
 
 def place(paused):
@@ -43,6 +38,8 @@ def place(paused):
         box = (f'<div class="two"><p><strong>You know a Capital One Shopping member?</strong> Ask for their link. It brings {usd.group(1)} in rewards that you exchange for gift cards, once you add the browser extension and spend {buy.group(1)}. '
                f"Our own link is off for now.</p><p><strong>You don't?</strong> Rakuten, another free cash back site, pays a {now} bonus by check or PayPal. For it you need {spend} of qualifying orders within {days} days of joining. "
                f"Last day to join for it: {last}. Referral link: we earn if you sign up.</p>{go.group(0).replace('btn small', 'btn').replace('paused', 'two')}</div>")
-        f.write_text(page[:end.end()] + STYLE + box + MOVE + page[end.end():])
+        # the box further down says the same again: there only Rakuten's terms stay (12-28, a reader's remark)
+        low = re.sub(r"<strong>What you can start here today: Rakuten's.*?</strong> Rakuten is another free cash back site\..*?not \$10\.", f"<strong>Rakuten's {now}, the terms in full.</strong>", page[end.end():], count=1, flags=re.S)
+        f.write_text(page[:end.end()] + STYLE + box + MOVE + low)
         n += 1
     return f"{n} pages"

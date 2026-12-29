@@ -4,7 +4,7 @@ Source: https://itsworththefee.com/rakuten-refer-a-friend-what-both-people-get/
 Facts checked: 2026-12-28
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-$50 for each person: that is the current bonus in Rakuten's referral program, read December 28, 2026 on its official refer-a-friend page. A new member who joins through a member's referral link gets $50 after $50 of qualifying purchases within 90 days, and has to join by 11:59 PM Pacific time on December 31, 2026. The member who refers gets $50 for each friend who gets there. The $70 is a targeted offer for some members who refer, reported through December 31, 2026; the friend still gets $50.
+$50 for each person: that is the current bonus in Rakuten's referral program, read December 28, 2026 on its official refer-a-friend page. A new member who joins through a member's referral link gets $50 after $50 of qualifying purchases within 90 days, and has to join by 11:59 PM Pacific time on March 31, 2027. The member who refers gets $50 for each friend who gets there. The $70 is a targeted offer for some members who refer, reported through December 31, 2026; the friend still gets $50.
 
 This page is information, not financial advice. The button on this page is this site's own refer-a-friend link. If you join through it and qualify, the person who runs this site also gets a $50 bonus from Rakuten. The offer is for people who do not have a Rakuten account yet; it does nothing for existing members.
 
@@ -21,7 +21,7 @@ This page is information, not financial advice. The button on this page is this 
 
 For some members who refer, yes. For the person who joins, no. Two dated reports name it: Upgraded Points (updated November 30, 2026) says members who refer can earn $70 per friend through December 31, 2026 and that it may be targeted; PointsNav (November 25, 2026) says Rakuten is targeting some members with $70 and that not everyone sees it. In both, the friend gets the standard $50. Rakuten's public refer-a-friend page, read on 28 mornings since December 1, 2026 and last on December 28, 2026, states $50 for each side.
 
-**If you are the one joining,** the $70 changes nothing for you. Your side is the same through every member's link, so there is no reason to look for a member with a $70 account. A new member who joins through a link gets $50 after $50 of qualifying purchases within 90 days, and has to join by 11:59 PM Pacific time on December 31, 2026. How to use a link, and what does not count, is on [the Rakuten referral link page](/rakuten-referral-link-december-2026/).
+**If you are the one joining,** the $70 changes nothing for you. Your side is the same through every member's link, so there is no reason to look for a member with a $70 account. A new member who joins through a link gets $50 after $50 of qualifying purchases within 90 days, and has to join by 11:59 PM Pacific time on March 31, 2027. How to use a link, and what does not count, is on [the Rakuten referral link page](/rakuten-referral-link-december-2026/).
 
 **If you are the one referring,** open the refer-a-friend page inside your own Rakuten account: the amount it shows is the one your referrals earn. That the $70 is not for everyone fits what this site sees: in its own member account, every referral that earned a reward in December 2026 was at $50.
 
@@ -88,7 +88,7 @@ For some members who refer, yes. Upgraded Points (updated November 30, 2026) rep
 $50 each, read December 28, 2026: the new member after $50 of qualifying purchases within 90 days, and the member who refers for each friend who qualifies.
 
 **Is there a Rakuten referral link that gives me a bonus?**
-Yes. Read on Rakuten's refer-a-friend page December 28, 2026: a new member who joins through a member's referral link gets $50 after $50 of qualifying purchases within 90 days, and has to join by 11:59 PM Pacific time on December 31, 2026. The button on this page is this site's own referral link; it does nothing for someone who already has a Rakuten account.
+Yes. Read on Rakuten's refer-a-friend page December 28, 2026: a new member who joins through a member's referral link gets $50 after $50 of qualifying purchases within 90 days, and has to join by 11:59 PM Pacific time on March 31, 2027. The button on this page is this site's own referral link; it does nothing for someone who already has a Rakuten account.
 
 ## Sources
 

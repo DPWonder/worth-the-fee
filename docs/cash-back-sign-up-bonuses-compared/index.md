@@ -25,7 +25,7 @@ More on the largest: [the Capital One Shopping sign-up bonus and its steps](/cap
 | Program | Bonus for the new member | What you have to do | Deadline | Paid as |
 |---|---|---|---|---|
 | Capital One Shopping | $80 in Shopping Rewards | Join through a link, install the browser extension on a device that has never had it, spend at least $10. Its help center also lists a verified email, a unique phone number and regular use of the extension for 90 days | Extension within 7 days; $10 spent within 30 days, on an iPhone within 21 to be safe | Rewards redeemed for e-gift cards |
-| Rakuten | $50 | Join through a member's link and spend $50 on qualifying purchases | 90 days from joining; December 31, 2026 is the last day to join on this offer | Cash (check or PayPal), or Amex or Bilt points |
+| Rakuten | $50 | Join through a member's link and spend $50 on qualifying purchases | 90 days from joining; March 31, 2027 is the last day to join on this offer | Cash (check or PayPal), or Amex or Bilt points |
 | BeFrugal | $10 | Join through a link and earn $10 in cash back (the general join form says $20) | 365 days from joining | Cash back in your BeFrugal balance |
 | Fetch | Typically 2,000 points | Enter a member's code before your first receipt, then snap one receipt | Before the first receipt | Points redeemed for gift cards; 2,000 are below the 3,000-point minimum for most rewards |
 | TopCashback | None through a member's link; $25 on two of its own partner join pages | For the $25: join from a TopCashback page that shows it and earn $10 in cash back | 180 days from joining; the pages, read December 21, gave December 31, 2027 as the offer's end | Cash back in your TopCashback balance |

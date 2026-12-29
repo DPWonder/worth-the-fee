@@ -60,7 +60,7 @@ Read 2026-12-08.
 
 ## Does a first order at Mattress Firm count toward Rakuten's $50 bonus?
 
-**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed up to 4% at Mattress Firm on December 28, 2026: a $100 order earns at most $4.00 in cash back. Rakuten's terms for Mattress Firm, read December 8, 2026: orders by phone, by chat, through a Sleep Expert's email or made in store with DreamHUB earn nothing. What earns nothing does not count toward the bonus. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
+**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by March 31, 2027; smaller orders within 90 days of joining add up. Rakuten showed up to 4% at Mattress Firm on December 28, 2026: a $100 order earns at most $4.00 in cash back. Rakuten's terms for Mattress Firm, read December 8, 2026: orders by phone, by chat, through a Sleep Expert's email or made in store with DreamHUB earn nothing. What earns nothing does not count toward the bonus. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
 
 **The card you pay with adds to the cash back.** On a $100 order started at Rakuten, its "up to 4%" (December 28) is at most $4. A card that pays 3% back online adds $3; if yours already pays 2%, the gain is only $1.
 

@@ -19,7 +19,7 @@ This page is information, not financial advice. The button on this page is this 
 | Existing member | No sign-up bonus | Not eligible: every bonus above is for new members only | Not applicable |
 | Existing member who refers a friend | $50 Referral Bonus per friend who qualifies | The friend joins as a new member and spends at least $50 within 90 days | No |
 
-The referral offer shown runs from 12:00 AM PT October 1 to 11:59 PM PT December 31, 2026. Both sign-up bonuses say the offer may be changed or canceled at any time.
+The referral offer, read December 28, 2026, runs to 11:59 PM PT March 31, 2027. Both sign-up bonuses say the offer may be changed or canceled at any time.
 
 ## Why one page shows $50 and another a different amount
 

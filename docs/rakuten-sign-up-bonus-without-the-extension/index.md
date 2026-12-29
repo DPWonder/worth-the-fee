@@ -38,7 +38,7 @@ Whichever way the order is tracked, the same limits apply to the referral bonus 
 - Amazon.com orders do not count, other than Amazon Music.
 - A canceled, returned or exchanged order does not count, per the referral terms.
 - The member must be located in the 50 United States or D.C.
-- The referral terms give December 31, 2026 as the last day to join on this offer.
+- The referral terms, read December 28, 2026, give March 31, 2027 as the last day to join on this offer.
 
 What counts as a qualifying purchase is covered in full on [what counts toward the bonus](/rakuten-bonus-qualifying-purchase-what-counts/).
 

@@ -98,7 +98,7 @@ For the order you have in mind, at Rakuten and at BeFrugal: [itsworththefee.com/
 
 ## Does a first order at Macy's count toward Rakuten's $50 bonus?
 
-**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed 2% at Macy's on December 28, 2026: a $100 order earns $2.00 in cash back and more than covers the $50 to spend. Rakuten's terms for Macy's, read December 28, 2026: mattresses, furniture, electronics and marketplace items earn 1.5%, and several brands earn nothing. The part of an order paid with Macy's Star Dollars earns nothing. What earns nothing does not count toward the bonus. Its terms do not say what happens to an order paid with a gift card, so use a card of your own for this one. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
+**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by March 31, 2027; smaller orders within 90 days of joining add up. Rakuten showed 2% at Macy's on December 28, 2026: a $100 order earns $2.00 in cash back and more than covers the $50 to spend. Rakuten's terms for Macy's, read December 28, 2026: mattresses, furniture, electronics and marketplace items earn 1.5%, and several brands earn nothing. The part of an order paid with Macy's Star Dollars earns nothing. What earns nothing does not count toward the bonus. Its terms do not say what happens to an order paid with a gift card, so use a card of your own for this one. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
 
 **The card you pay with adds to the cash back.** On a $100 order started at Rakuten, its 2% (December 28) is $2. A card that pays 3% back online adds $3; if yours already pays 2%, the gain is only $1.
 
@@ -119,7 +119,7 @@ No. Gift cards, gift certificates and corporate gift cards are on the online exc
 
 ## Not a Rakuten member yet
 
-Joining costs nothing; the one fee in the terms is covered in [is Rakuten free](/is-rakuten-free/). A new member gets one joining bonus, not two; [how the sign-up and referral bonuses work](/rakuten-50-bonus-how-it-works/) sets out both offers. When checked on December 28, 2026, Rakuten's referral offer was a $50 bonus after you join and spend $50 on qualifying purchases within 90 days. The terms on Rakuten's refer-a-friend page, read December 28, 2026, give 11:59 PM Pacific on December 31, 2026 as the last moment to join. The button below is this site's referral link: join first, then open Macy's from Rakuten so the order is tracked.
+Joining costs nothing; the one fee in the terms is covered in [is Rakuten free](/is-rakuten-free/). A new member gets one joining bonus, not two; [how the sign-up and referral bonuses work](/rakuten-50-bonus-how-it-works/) sets out both offers. When checked on December 28, 2026, Rakuten's referral offer was a $50 bonus after you join and spend $50 on qualifying purchases within 90 days. The terms on Rakuten's refer-a-friend page, read December 28, 2026, give 11:59 PM Pacific on March 31, 2027 as the last moment to join. The button below is this site's referral link: join first, then open Macy's from Rakuten so the order is tracked.
 
 ## Sources
 

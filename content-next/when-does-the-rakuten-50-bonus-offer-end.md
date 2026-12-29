@@ -20,7 +20,7 @@ Whether the offer is real and open today: [is the Rakuten $50 bonus real](/is-th
 
 ## Is there a $70 Rakuten referral bonus?
 
-Not on Rakuten's own referral page: read {{rkbonus:day}}, it shows {{rkbonus:now}} for each side. Upgraded Points (updated November 30, 2026) and PointsNav (November 25, 2026) reported $70 per friend for some members who refer, only through December 31, 2026, a day that has passed; the new member's side stayed $50. Who gets which amount: [what both people get](/rakuten-refer-a-friend-what-both-people-get/).
+Not on Rakuten's own referral page: read {{rkbonus:day}}, it shows {{rkbonus:now}} for each side. Upgraded Points (updated November 30, 2026) and PointsNav (November 25, 2026) reported $70 per friend for some members who refer, only through December 31, 2026; the new member's side stayed $50. Who gets which amount: [what both people get](/rakuten-refer-a-friend-what-both-people-get/).
 
 ## The dates, as read on {{rkbonus:day}}
 
@@ -29,8 +29,8 @@ Not on Rakuten's own referral page: read {{rkbonus:day}}, it shows {{rkbonus:now
 | {{rkbonus:last}} | Last day to join on this offer |
 | {{rkbonus:window}} from joining | Time to make qualifying purchases totaling at least {{rkbonus:spend}} |
 | About {{rkbonus:buyby}} | End of the {{rkbonus:window}} for an account opened {{rkbonus:day}} |
-| December 31, 2026 | End of the period before (October 1 to December 31, 2026) |
-| September 30, 2026 | End of the period before that |
+| December 31, 2026 | The last day named before Rakuten extended the offer |
+| September 30, 2026 | The last day before that one |
 
 Whether the day of joining counts as the first of the {{rkbonus:window}} is not confirmed.
 

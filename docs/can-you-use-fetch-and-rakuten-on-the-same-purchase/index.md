@@ -8,7 +8,7 @@ Yes, in most cases: as read on December 2, 2026, Rakuten pays on a purchase it t
 
 This page is information, not financial advice. The online rates below are this site's own readings of Rakuten's store pages on December 28, 2026; for every other store see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
-New to Rakuten: when checked on December 28, 2026, Rakuten's referral offer was a $50 bonus after you join and spend $50 on qualifying purchases within 90 days. The terms on Rakuten's refer-a-friend page, read December 28, 2026, give 11:59 PM Pacific on December 31, 2026 as the last moment to join. New to Fetch: when checked on December 1, 2026, Fetch's own referral guide said a new user who enters a member's code and snaps a first receipt typically gets 2,000 points, sometimes more during promotions; the code must go in before the first receipt, and the app shows the amount on the day you join.
+New to Rakuten: when checked on December 28, 2026, Rakuten's referral offer was a $50 bonus after you join and spend $50 on qualifying purchases within 90 days. The terms on Rakuten's refer-a-friend page, read December 28, 2026, give 11:59 PM Pacific on March 31, 2027 as the last moment to join. New to Fetch: when checked on December 1, 2026, Fetch's own referral guide said a new user who enters a member's code and snaps a first receipt typically gets 2,000 points, sometimes more during promotions; the code must go in before the first receipt, and the app shows the amount on the day you join.
 
 ## Why both can pay on one purchase
 

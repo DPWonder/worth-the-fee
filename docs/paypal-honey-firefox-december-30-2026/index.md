@@ -42,7 +42,7 @@ Honey's points do not move to another company. A new account can bring a joining
 
 | | Bonus through a member's link | What it asks | Works from Firefox? |
 |---|---|---|---|
-| Rakuten | $50 | $50 of qualifying purchases within 90 days, and has to join by 11:59 PM Pacific time on December 31, 2026 | Yes. The offer names no extension, so the website is enough |
+| Rakuten | $50 | $50 of qualifying purchases within 90 days, and has to join by 11:59 PM Pacific time on March 31, 2027 | Yes. The offer names no extension, so the website is enough |
 | Capital One Shopping | $80 in rewards for gift cards (terms read December 23, 2026) | Its extension within 7 days and $10 of purchases within 30 days | Its help center names Firefox. With a version that old, a current browser is the safer place to add it |
 
 Rakuten's details: [which purchase counts](/rakuten-bonus-qualifying-purchase-what-counts/). Capital One Shopping's: [the $80, step by step](/capital-one-shopping-sign-up-bonus/). Neither asks for a credit card.

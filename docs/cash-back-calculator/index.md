@@ -4,7 +4,7 @@ Source: https://itsworththefee.com/cash-back-calculator/
 Rates read: 2026-12-28
 Publisher: Worth the Fee (independent; the page has disclosed referral links)
 
-Type a store and an amount: the cash back at Rakuten's rate of December 28, 2026, the sum for a new member who joins by December 31, and what earns nothing.
+Type a store and an amount: the cash back at Rakuten's rate of December 28, 2026, the sum for a new member who joins by March 31, and what earns nothing.
 
 Your own order can stand in the address of this page: [itsworththefee.com/cash-back-calculator/?store=Old+Navy&amount=120](https://itsworththefee.com/cash-back-calculator/?store=Old+Navy&amount=120) opens with $120 at Old Navy, and the store and the amount in it can be changed.
 
@@ -18,7 +18,7 @@ BeFrugal is a second cash back site, and we read 319 of the stores there too. Wh
 
 ## What it takes to get the $50
 
-The $50 is for somebody who has never had a Rakuten account and joins through a member's link by December 31, 2026. For the $50 referral bonus a new member needs qualifying purchases totaling at least $50 within 90 days of joining, and Amazon.com orders, returned orders and purchases that earn no cash back do not count. Joining alone does not bring it, so the box adds it only to an order of $50 or more at a store that pays. [What counts, in full](https://itsworththefee.com/rakuten-bonus-qualifying-purchase-what-counts/).
+The $50 is for somebody who has never had a Rakuten account and joins through a member's link by March 31, 2027. For the $50 referral bonus a new member needs qualifying purchases totaling at least $50 within 90 days of joining, and Amazon.com orders, returned orders and purchases that earn no cash back do not count. Joining alone does not bring it, so the box adds it only to an order of $50 or more at a store that pays. [What counts, in full](https://itsworththefee.com/rakuten-bonus-qualifying-purchase-what-counts/).
 
 BeFrugal has a bonus too: $10 for a new member who joins through a member's link and has earned $10 in cash back there within 365 days. Orders at some stores do not count toward it. [Its terms, and when we read them](https://itsworththefee.com/befrugal-sign-up-bonus-how-it-works/).
 

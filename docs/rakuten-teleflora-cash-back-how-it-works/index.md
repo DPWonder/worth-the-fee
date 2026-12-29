@@ -49,7 +49,7 @@ Read 2026-12-28.
 
 ## Does a first order at Teleflora count toward Rakuten's $50 bonus?
 
-**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed 22% at Teleflora on December 28, 2026: a $100 order earns $22.00 in cash back and more than covers the $50 to spend. Rakuten's terms for Teleflora, read December 28, 2026: funeral and sympathy flowers and Luxury Bouquets & Gifts earn nothing, and coupon codes are not allowed with cash back. What earns nothing does not count toward the bonus. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
+**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by March 31, 2027; smaller orders within 90 days of joining add up. Rakuten showed 22% at Teleflora on December 28, 2026: a $100 order earns $22.00 in cash back and more than covers the $50 to spend. Rakuten's terms for Teleflora, read December 28, 2026: funeral and sympathy flowers and Luxury Bouquets & Gifts earn nothing, and coupon codes are not allowed with cash back. What earns nothing does not count toward the bonus. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
 
 **The card you pay with adds to the cash back.** On a $100 order started at Rakuten, its 22% (December 28) is $22. A card that pays 3% back online adds $3; if yours already pays 2%, the gain is only $1.
 

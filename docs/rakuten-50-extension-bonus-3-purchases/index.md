@@ -41,7 +41,7 @@ The page and its terms still disagree on the number of days. Which one Rakuten a
 | Time limit | 30 days on the page, 45 in the terms | 90 days |
 | Browser extension | Required, and must stay installed | Not required |
 | Travel, in-store and dining orders | Excluded by the terms | Not confirmed: the terms name only orders through Rakuten's site, app or extension, and travel may earn only after the 90 days |
-| Last day to join | Not stated | December 31, 2026, per the referral terms |
+| Last day to join | Not stated | March 31, 2027, per the referral terms |
 
 Rakuten's refer-a-friend page, read December 28, 2026, offers $50 for spending $50, with qualifying orders totaling at least $50 within 90 days of becoming a member.
 
@@ -79,7 +79,7 @@ The page says within your first 30 days; the bonus terms it links to say within 
 **Can you get the rakuten.com/50 bonus and the referral bonus?**
 No. The bonus terms say it cannot be combined with other offers, including the referral sign-up bonus.
 
-Asking which $50 is the real one? Rakuten's referral $50 (join through a member's link, $50 of purchases within 90 days) was read again on December 28, 2026 and is open until December 31: [Is the Rakuten $50 bonus real?](/is-the-rakuten-50-bonus-real/)
+Asking which $50 is the real one? Rakuten's referral $50 (join through a member's link, $50 of purchases within 90 days) was read again on December 28, 2026 and is open until March 31, 2027: [Is the Rakuten $50 bonus real?](/is-the-rakuten-50-bonus-real/)
 
 ## Sources
 

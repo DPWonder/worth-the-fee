@@ -823,6 +823,7 @@ def bonus_tokens(text, where=""):
         # the last day the page still names counts only after a week of $50 readings past it: minutes after midnight the page may just be late
         still = said(period[-1]["ends_as_stated"])
         gone += sorted({d for d in (said(p["ends_as_stated"]) for p in period) if fifty and d < fifty[-1] and (d != still or (fifty[-1] - d).days >= 7)} - set(gone))
+        renewed = word(len(set(gone) | {d for d in (said(p["ends_as_stated"]) for p in period) if d < still}))   # 12-28: a last day that was moved before it came was renewed too
         names = [long(d) for d in gone]
         quarterly = all(d.month % 3 == 0 and d.day == (31 if d.month in (3, 12) else 30) for d in gone)
         window = re.search(r"within (\d+ days)", live[-1]["condition_as_stated"])
@@ -866,7 +867,7 @@ def bonus_tokens(text, where=""):
             "asktitle": (f"Will the Rakuten {now} sign-up bonus go down in January 2027? History since 2020" if ask else
                          f"Rakuten sign-up bonus history: is {now} the highest it has been?"),
             "askdesc": (f"{'Rakuten has not said' if said(ends) <= date(2026, 12, 31) else 'Not by its own terms'}: the last day to join for the {now} is {long(said(ends))}. "
-                        f"It was renewed {word(len(gone))} quarters in a row. Every dated amount since May 2020." if ask else
+                        f"It was renewed {renewed} quarters in a row. Every dated amount since May 2020." if ask else
                         f"{'Yes' if high else 'No'}: {_RKBONUS['short']} since May 2020. Every dated amount: $20 to $30, $40 each spring and November, $50 from September 2025."),
             "next": (said_next + kept).strip() if ask else _RKBONUS["open"] + hundred,
             "record": f"## Is {now} the highest it has been?\n\n{_RKBONUS['open']}{hundred}" if ask else ""})
@@ -4919,7 +4920,7 @@ def google_keep(slug):
     return GOOGLE_KEEP is None or s in GOOGLE_KEEP or s in PROTECTED_SLUGS or s in GOOGLE_OPEN
 # Owner 2026-12-28: pages rewritten for something that is about to be asked. The list of opened pages cannot know them yet, and a page closed to Google stands
 # neither in the sitemap nor in the addresses handed to Bing one by one (bing-submit.py). Out again when nobody has opened them by March 1. Undo: empty this set.
-GOOGLE_OPEN = {"rakuten-turbotax-cash-back-how-it-works", "sign-up-bonus-no-bank-account-no-credit-check"}
+GOOGLE_OPEN = {"rakuten-sign-up-bonus-january-2027", "rakuten-turbotax-cash-back-how-it-works", "sign-up-bonus-no-bank-account-no-credit-check"}
 # Owner 2026-12-21 (the owner's order for every project, passed on by the operator: prune thin pages Google does not index): every page with
 # "referral" or "sign-up-bonus" in its address was let off the 28-day test below, so these near-copies stayed open to Google. Nobody
 # opened them from Nov 23 to Dec 20 (Google Analytics, any view), no assistant named them in our readings, and Google showed each under
@@ -6683,9 +6684,10 @@ b.addEventListener('click',function(){{try{{localStorage.setItem('wtf_noga','1')
 <body><main><div class="go"><h1>Taking you to {esc(v["name"])}</h1>{"<p>On an iPhone, tap Open when it asks to open the App Store.</p>" if k == "fetch" else ""}<a class="btn" rel="sponsored nofollow" href="{url}">Open {esc(v["name"])}</a><p><small>This is a referral link: we may earn a bonus.</small></p></div></main></body></html>"""
         if k in PAUSED:
             head, why = PAUSED[k]
+            t_ = extras_paused._terms()
             page = re.sub(r'(?s)<div class="go">.*?</div>', lambda m:
                           f'<div class="go"><h1>{esc(head)}</h1><p>{esc(why.format(day=LINK_DOWN[k]))}</p>'
-                          + ("<p>Open now: Rakuten gives a new member who joins through a member's link $50 after $50 of qualifying purchases within 90 days. Last day to join: December 31, 2026.</p>" if date.today().isoformat() <= "2026-12-31" else "") +
+                          + (f"<p>Open now: Rakuten gives a new member who joins through a member's link {t_[0]} after {t_[1]} of qualifying purchases within {t_[2]} days. Last day to join: {next_terms.join_by()}.</p>" if next_terms.join_by() else "") +
                           f'<a class="btn" rel="sponsored nofollow" data-go="rakuten" data-pos="paused" href="{BASE}go/rakuten/">{esc(LINKS["rakuten"]["button"])}</a><p><small>Referral link: we earn if you sign up.</small></p>'
                           f'<p><a href="{BASE}rakuten-cash-back-rates-today-by-store/">See what your store pays at Rakuten today</a></p></div>', page, count=1).replace(f"<title>Opening {esc(v['name'])}</title>", f"<title>{esc(head)}</title>")
         elif k in GUARDED and k not in LINK_DOWN:

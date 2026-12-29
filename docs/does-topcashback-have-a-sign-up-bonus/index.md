@@ -48,7 +48,7 @@ Both partner pages are public pages on topcashback.com and are listed under Sour
 |---|---|---|---|---|
 | TopCashback, partner join pages | $25 | Earn $10 in cash back | 180 days | Not stated in the bonus terms |
 | TopCashback, member's link or home page | None stated | Nothing to do | None | No bonus |
-| Rakuten, member's link | $50 | Spend $50 on qualifying purchases | 90 days; December 31, 2026 is the last day to join on this offer | Cash (check or PayPal), or points |
+| Rakuten, member's link | $50 | Spend $50 on qualifying purchases | 90 days; March 31, 2027 is the last day to join on this offer | Cash (check or PayPal), or points |
 | Capital One Shopping, referral link | $80 in rewards | Install the extension within 7 days and spend at least $10 within 30 days (on an iPhone within 21, to be safe: its App Store listing, read December 23, 2026, says 21) | See left | E-gift cards |
 | BeFrugal, member's link | $10 | Earn $10 in cash back | 365 days | Cash back balance |
 

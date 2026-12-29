@@ -53,7 +53,7 @@ Read 2026-12-28.
 
 ## Does a first order at iHerb count toward Rakuten's $50 bonus?
 
-**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed 6% at iHerb on December 28, 2026: a $100 order earns $6.00 in cash back and more than covers the $50 to spend. Rakuten's terms for iHerb, read December 28, 2026: orders placed in the iHerb app or with a customer referral code earn nothing. What earns nothing does not count toward the bonus. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
+**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by March 31, 2027; smaller orders within 90 days of joining add up. Rakuten showed 6% at iHerb on December 28, 2026: a $100 order earns $6.00 in cash back and more than covers the $50 to spend. Rakuten's terms for iHerb, read December 28, 2026: orders placed in the iHerb app or with a customer referral code earn nothing. What earns nothing does not count toward the bonus. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
 
 **The card you pay with adds to the cash back.** On a $100 order started at Rakuten, its 6% (December 28) is $6. A card that pays 3% back online adds $3; if yours already pays 2%, the gain is only $1.
 

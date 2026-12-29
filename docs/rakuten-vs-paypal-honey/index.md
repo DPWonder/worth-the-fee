@@ -12,7 +12,7 @@ Honey's extension ends on Firefox on December 30, 2026: [what PayPal says, and w
 
 ## What each gives a new member
 
-Rakuten's $50 goes to a new member who joins through another member's link and spends $50 on qualifying purchases within 90 days, and has to join by 11:59 PM Pacific time on December 31, 2026. Without such a link, its store pages offer $10 after a $25 purchase. What counts toward the $50 is on [which purchase qualifies](/rakuten-bonus-qualifying-purchase-what-counts/).
+Rakuten's $50 goes to a new member who joins through another member's link and spends $50 on qualifying purchases within 90 days, and has to join by 11:59 PM Pacific time on March 31, 2027. Without such a link, its store pages offer $10 after a $25 purchase. What counts toward the $50 is on [which purchase qualifies](/rakuten-bonus-qualifying-purchase-what-counts/).
 
 Honey pays the other way round. Its invitation page, read on December 22, 2026, gives 500 points, worth $5, to the member who invites, once the friend has completed a first purchase that earns rewards. For the friend, neither that page, Honey's home page nor its two help articles on joining and inviting name an amount.
 

@@ -61,7 +61,7 @@ BeFrugal needs the same kind of start, a click on its own site, app or extension
 
 ## If you are not a member yet
 
-A first order made in ChatGPT's window, with nothing pressed at Rakuten, does not count toward the new-member bonus either. Join first, then open the store from Rakuten. A new member who joins through a member's link gets $50 after $50 of qualifying purchases within 90 days, and has to join by 11:59 PM Pacific time on December 31, 2026. An order at a store that shows None does not count. What does is on [qualifying purchases for the bonus](/rakuten-bonus-qualifying-purchase-what-counts/).
+A first order made in ChatGPT's window, with nothing pressed at Rakuten, does not count toward the new-member bonus either. Join first, then open the store from Rakuten. A new member who joins through a member's link gets $50 after $50 of qualifying purchases within 90 days, and has to join by 11:59 PM Pacific time on March 31, 2027. An order at a store that shows None does not count. What does is on [qualifying purchases for the bonus](/rakuten-bonus-qualifying-purchase-what-counts/).
 
 ## The text Rakuten wants you to paste
 

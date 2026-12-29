@@ -84,6 +84,13 @@ def state():
     return _STATE
 
 
+def join_by():
+    """Rakuten's last day to join while it is ahead or today, as a visitor reads it ("December 31", or "March 31, 2027" in another year); "" once it is over (12-28)."""
+    s, today = state(), date.today()
+    end = s["end"] if s else DECEMBER[3]
+    return "" if end < today else f"{end:%B} {end.day}" + (f", {end.year}" if end.year != today.year else "")
+
+
 ROLL = ("amex-blue-cash-referral-link", "amex-gold-referral-link", "amex-platinum-referral-link", "befrugal-referral-link", "capital-one-shopping-referral-link",
         "chase-checking-referral-link", "chase-sapphire-preferred-referral-link", "chase-sapphire-reserve-referral-link", "fetch-referral-code",
         "rakuten-referral-link", "rakuten-sign-up-bonus")   # the pages whose address says december-2026 and that go on being read
@@ -400,6 +407,8 @@ def reword(slug, text):
     def std(m):
         return (f"{m['w']} checked on {v['day']}, Rakuten's referral offer was a {v['now']} bonus after {m['who']} {v['spend']} on qualifying purchases within "
                 f"{v['window']}" + (f", with {v['last']} the last day to join on {m['t']} offer" if s["open"] else ", with no new last day to join posted yet"))
+    # a page read in the morning of the very day the new last day was found: one day, said once (12-28)
+    text = re.sub(rf"({re.escape(v['day'])}\b[^\n]*?read again )(?:on )?{re.escape(v['day'])}", r"\1later that day", text)
     text = THREE.sub(r"What Rakuten's three sign-up offers showed on \1 (\2) and show now is on [", text)
     return STANDARD.sub(std, text)
 

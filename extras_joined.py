@@ -237,8 +237,10 @@ def words(rows=None):
     shown = (f"On {day}, Rakuten {yet}showed {r['now']}: join by a member's link, spend {r['spend']} in {window}. "
              f"Its last day, {short(r['end'])}, has passed.")
     if up:
-        lead = f"As read on {day}, Rakuten's sign-up bonus is {r['now']}: join through a member's link by {end} and spend {r['spend']} in {window}."
-        title = fit(65, f"{head}{now} if you join by {short(r['end'])}", f"{head}{now}, join by {short(r['end'])}", f"{head}{r['now']}")
+        lead = (f"As read on {day}, Rakuten's sign-up bonus is {r['now']}: join through a member's link by {end} and spend {r['spend']} in {window}."
+                + (" No need to wait for January." if pacific() < YEAR else ""))
+        # what this page alone answers: the December page's title says "Rakuten sign-up bonus, January 2027: $50 with a referral, $10 without" from January on (12-28)
+        title = fit(65, f"Rakuten {now} bonus, January 2027: last day to buy, and when paid", f"{head}{now}, join by {short(r['end'])}", f"{head}{r['now']}")
         desc = f"Read {day}: {r['now']} after {r['spend']} of purchases, join by {end}. Joined in December? Enter your day: last day to buy, first payment."
     elif named:
         title = fit(65, f"{head}{r['now']} for joining by {short(r['end'])}", f"{head}{r['now']}")
@@ -309,10 +311,11 @@ def words(rows=None):
     need = dec["spend"] + (f" ({split['spend']} if you joined from {long(split['day'])} on)" if split and split["spend"] != dec["spend"] else "")
     return {"title": title, "desc": desc, "answer": lead, "keep": keep, "pays": pays, "joining": joining, "open": opened, "qa": qa, "now": r["now"], "day": day,
             "yours": (f"In December 2026 Rakuten's page showed {say(until)} when read on {at(until)}, and {say(split)} when read on {at(split)}." if split else
+                      f"Rakuten's page has shown {say(dec)} on every day it was read in December, last on {long(until['day'])}." if pacific() < YEAR else
                       f"In December 2026 Rakuten's page showed {say(dec)}, last read then on {long(until['day'])}."),
             "left": (f"For everybody who joined in December the last day to buy has passed. What counted was orders with at least {need} of items that earn cash back:" if over else
                      f"What is left is one order, or several, with at least {need} of items that earn cash back:"),
-            "joinhead": "I want to join now" if r["day"] >= FEBRUARY else "I want to join in January 2027", "passed": " That day has passed." if over else "",
+            "joinhead": "I want to join now" if r["day"] >= FEBRUARY else "I want to join now, or in January 2027" if pacific() < YEAR else "I want to join in January 2027", "passed": " That day has passed." if over else "",
             "stepa": ("Orders for which the member had opened the store from Rakuten's site, app or browser extension." if over else
                       "Start at Rakuten's site, app or browser extension each time, and open the store from there."),
             "stepb": ("Orders the member paid for. Amazon.com orders, most gift cards, and orders that were returned, canceled or exchanged did not count:" if over else

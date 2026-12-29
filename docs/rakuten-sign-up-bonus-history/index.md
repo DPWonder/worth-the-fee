@@ -4,7 +4,7 @@ Source: https://itsworththefee.com/rakuten-sign-up-bonus-history/
 Facts checked: 2026-12-28
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-Rakuten has not said. Its terms name December 31, 2026 as the last day to join for the $50 and nothing after it. The $50 has outlived its last day five times in a row, at the end of every quarter since September 2025, and no referral bonus in this record, which goes back to May 2020, has been higher. Read on December 28, 2026, a new member who joins through a member's link gets $50 after $50 of qualifying purchases within 90 days, and has to join by 11:59 PM Pacific time on December 31, 2026. Rakuten's page says a new member gets the bonus that was available on the day of signing up.
+Not by Rakuten's own terms: read on December 28, 2026, they name March 31, 2027 as the last day to join for the $50. The $50 has outlived its last day five times in a row, at the end of every quarter since September 2025, and no referral bonus in this record, which goes back to May 2020, has been higher. Read on December 28, 2026, a new member who joins through a member's link gets $50 after $50 of qualifying purchases within 90 days, and has to join by 11:59 PM Pacific time on March 31, 2027. Rakuten's page says a new member gets the bonus that was available on the day of signing up.
 
 This page is information, not financial advice. The button on this page is this site's own Rakuten refer-a-friend link. If you join through it and qualify, the person who runs this site also gets a bonus from Rakuten.
 

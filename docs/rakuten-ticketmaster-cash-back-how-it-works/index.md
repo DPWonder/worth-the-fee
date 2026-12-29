@@ -63,7 +63,7 @@ Read 2026-12-28.
 
 ## Does a first order at Ticketmaster count toward Rakuten's $50 bonus?
 
-**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by December 31, 2026; smaller orders within 90 days of joining add up. Rakuten showed up to 3% at Ticketmaster on December 28, 2026: a $100 order earns at most $3.00 in cash back. Rakuten's terms for Ticketmaster, read December 28, 2026: presales, the first 24 hours of an on-sale, add-ons and season tickets earn nothing, and only one purchase a month counts. What earns nothing does not count toward the bonus. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
+**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by March 31, 2027; smaller orders within 90 days of joining add up. Rakuten showed up to 3% at Ticketmaster on December 28, 2026: a $100 order earns at most $3.00 in cash back. Rakuten's terms for Ticketmaster, read December 28, 2026: presales, the first 24 hours of an on-sale, add-ons and season tickets earn nothing, and only one purchase a month counts. What earns nothing does not count toward the bonus. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
 
 ## Quick answers
 

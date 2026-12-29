@@ -33,7 +33,7 @@ If you want the last two and don't mind the access, an extension is the better t
 2. Search for the shop there and press its shopping button. That is what records the order.
 3. Buy in the tab that opens. Some stores don't count items that were in the cart before.
 
-New to Rakuten? Through a member's link a new member gets $50 after $50 of qualifying purchases within 90 days, and has to join by 11:59 PM Pacific time on December 31, 2026. [What counts as a qualifying purchase](/rakuten-bonus-qualifying-purchase-what-counts/).
+New to Rakuten? Through a member's link a new member gets $50 after $50 of qualifying purchases within 90 days, and has to join by 11:59 PM Pacific time on March 31, 2027. [What counts as a qualifying purchase](/rakuten-bonus-qualifying-purchase-what-counts/).
 
 ## What the button sends us
 

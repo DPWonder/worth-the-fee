@@ -81,7 +81,7 @@ When a store handles a swap as a cancellation and a new sale, the new sale did n
 
 ## A returned gift and the new-member bonus
 
-A new member who joins through a member's link gets $50 after $50 of qualifying purchases within 90 days, and has to join by 11:59 PM Pacific time on December 31, 2026. Rakuten's program terms count only purchases that earn cash back, and a returned order earns none. The terms for the member who referred you go further: a new member "will not be a Qualified Referral if they cancel, return, or exchange" the qualifying purchase. Neither names a last day, so a return in January can cost the bonus too.
+A new member who joins through a member's link gets $50 after $50 of qualifying purchases within 90 days, and has to join by 11:59 PM Pacific time on March 31, 2027. Rakuten's program terms count only purchases that earn cash back, and a returned order earns none. The terms for the member who referred you go further: a new member "will not be a Qualified Referral if they cancel, return, or exchange" the qualifying purchase. Neither names a last day, so a return in January can cost the bonus too.
 
 | A new member's orders within the 90 days | The $50 of purchases |
 |---|---|

@@ -19,7 +19,7 @@ This page is information, not financial advice. The buttons on this page are thi
 | What you must do | Qualifying purchases totaling at least $50 | Install the browser extension and spend at least $10 |
 | Time limit | 90 days from joining | Extension within 7 days of joining; $10 within 30 days (21 on an iPhone, to be safe) |
 | Who qualifies | New members only | New users only |
-| Last day to join on this offer | December 31, 2026 | Not stated |
+| Last day to join on this offer | March 31, 2027 | Not stated |
 | What does not count | Amazon.com orders; returns; orders that earn no cash back | Taxes, shipping and items the store excludes, per the help center's bonus rules |
 
 Rakuten's column is from its refer-a-friend page and Capital One Shopping's from its offer terms, both read by this site on December 1, 2026. Both were read again on December 21 and showed the same $50 and $80 and the same steps.
@@ -31,7 +31,7 @@ Capital One Shopping's public help center, read December 1 and again on December
 | | Rakuten | Capital One Shopping |
 |---|---|---|
 | Cost to join | Free | Free |
-| Sign-up bonus through a referral link | $50 after you join and spend $50 on qualifying purchases within 90 days; December 31, 2026 is the last day to join on this offer | $80 in rewards, redeemed for e-gift cards, after you join, install the browser extension within 7 days and spend at least $10 within 30 days (21 on an iPhone, to be safe); its help center also lists a verified email and regular use of the extension for 90 days |
+| Sign-up bonus through a referral link | $50 after you join and spend $50 on qualifying purchases within 90 days; March 31, 2027 is the last day to join on this offer | $80 in rewards, redeemed for e-gift cards, after you join, install the browser extension within 7 days and spend at least $10 within 30 days (21 on an iPhone, to be safe); its help center also lists a verified email and regular use of the extension for 90 days |
 | Card or bank account needed | No | No; linking a card or bank account may be asked for as verification |
 | What you earn | Cash back, or Amex or Bilt points | Shopping Rewards, which have no cash value |
 | How you are paid | Check, PayPal or points on four set dates | E-gift cards from select stores, on request |

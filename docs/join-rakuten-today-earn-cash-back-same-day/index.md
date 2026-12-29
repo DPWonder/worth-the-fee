@@ -17,7 +17,7 @@ This page is information, not financial advice. The referral offer and the rates
 | Rakuten's store pages | $10 | $25 of qualifying purchases within 90 days |
 | Rakuten's home page | An extra 10% cash back, up to $50 in all | Purchases in the next 7 days at stores that show the boost |
 
-The first is from Rakuten's refer-a-friend page, read December 28, 2026; the second and third were last read on December 28, 2026. The conditions of the $10 are in its terms, read December 23, 2026; the home page and its 7 days were read December 22, 2026. Some new members are shown [a $100 offer](/is-there-a-100-rakuten-sign-up-bonus/) instead. A new member gets one of these, the one on the page the account was opened from. The terms on Rakuten's refer-a-friend page, read December 28, 2026, give 11:59 PM Pacific on December 31, 2026 as the last moment to join. The first three are compared on [the Rakuten sign-up bonus page](/rakuten-sign-up-bonus-december-2026/), and the extra 10% against the referral bonus is on [welcome bonus or referral bonus](/rakuten-welcome-bonus-vs-referral-bonus/).
+The first is from Rakuten's refer-a-friend page, read December 28, 2026; the second and third were last read on December 28, 2026. The conditions of the $10 are in its terms, read December 23, 2026; the home page and its 7 days were read December 22, 2026. Some new members are shown [a $100 offer](/is-there-a-100-rakuten-sign-up-bonus/) instead. A new member gets one of these, the one on the page the account was opened from. The terms on Rakuten's refer-a-friend page, read December 28, 2026, give 11:59 PM Pacific on March 31, 2027 as the last moment to join. The first three are compared on [the Rakuten sign-up bonus page](/rakuten-sign-up-bonus-december-2026/), and the extra 10% against the referral bonus is on [welcome bonus or referral bonus](/rakuten-welcome-bonus-vs-referral-bonus/).
 
 ## What a new account can do on day one
 
@@ -87,7 +87,7 @@ Yes. Rakuten's join article says you can shop and earn once you sign up. No wait
 Yes, if it earns cash back. For the referral bonus and the $10, the terms count qualifying purchases within 90 days of signing up.
 
 **Can you join now and buy later?**
-Yes. The purchases for the referral bonus can follow within 90 days of joining. The terms on Rakuten's refer-a-friend page, read December 28, 2026, give 11:59 PM Pacific on December 31, 2026 as the last moment to join.
+Yes. The purchases for the referral bonus can follow within 90 days of joining. The terms on Rakuten's refer-a-friend page, read December 28, 2026, give 11:59 PM Pacific on March 31, 2027 as the last moment to join.
 
 ## Sources
 

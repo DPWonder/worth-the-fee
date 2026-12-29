@@ -12,7 +12,7 @@ Publisher: Worth the Fee (independent; some pages end with a disclosed referral 
 
 Two things are steadier than the rates. BeFrugal pays on request from $0.01 by PayPal, direct deposit, Venmo or Zelle, while Rakuten pays on four fixed dates a year once at least $5 is confirmed. And many rates say "up to", so they hold for some items only.
 
-This page is information, not financial advice. When checked on December 28, 2026, Rakuten's referral offer was a $50 bonus after you join and spend $50 on qualifying purchases within 90 days. The terms on Rakuten's refer-a-friend page, read December 28, 2026, give 11:59 PM Pacific on December 31, 2026 as the last moment to join. The buttons on this page are this site's own refer-a-friend links; what each pays the person who runs this site is stated beside the button.
+This page is information, not financial advice. When checked on December 28, 2026, Rakuten's referral offer was a $50 bonus after you join and spend $50 on qualifying purchases within 90 days. The terms on Rakuten's refer-a-friend page, read December 28, 2026, give 11:59 PM Pacific on March 31, 2027 as the last moment to join. The buttons on this page are this site's own refer-a-friend links; what each pays the person who runs this site is stated beside the button.
 
 ## The count by morning, from December 3
 
@@ -90,7 +90,7 @@ BeFrugal's terms carry a Highest Cash Back Guarantee: buy through BeFrugal, find
 | Bonus | $50 | $10 |
 | What you must do | Qualifying purchases totaling $50 | Earn $10 in cash back |
 | Time limit | 90 days from joining | 365 days from joining |
-| Last day to join on this offer | December 31, 2026 | None stated |
+| Last day to join on this offer | March 31, 2027 | None stated |
 
 Rakuten counts what you spend; BeFrugal counts what you earn. At a store that pays 4% on every order, $10 of cash back takes $250 of purchases; where a first order earns 9%, about $112. BeFrugal's refer-a-friend page states the $10 figure, while the general bonus terms on the same page say $20 in cash back; which one a referred account shows is not confirmed. Details: [the Rakuten bonus](/rakuten-50-bonus-how-it-works/), [what counts as a qualifying purchase](/rakuten-bonus-qualifying-purchase-what-counts/) and [the BeFrugal sign-up bonus](/befrugal-sign-up-bonus-how-it-works/).
 

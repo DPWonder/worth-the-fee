@@ -91,7 +91,7 @@ About as long as the event behind it. Of the 172 stores that rose on [Green Mond
 
 ## New to Rakuten? Join before the order
 
-Rakuten's joining bonus is $50 for people who join through a member's link and then spend $50 on orders that earn cash back, within 90 days. An order placed before joining does not count. The terms on Rakuten's refer-a-friend page, read December 28, 2026, give 11:59 PM Pacific on December 31, 2026 as the last moment to join. [What counts as a qualifying purchase](/rakuten-bonus-qualifying-purchase-what-counts/).
+Rakuten's joining bonus is $50 for people who join through a member's link and then spend $50 on orders that earn cash back, within 90 days. An order placed before joining does not count. The terms on Rakuten's refer-a-friend page, read December 28, 2026, give 11:59 PM Pacific on March 31, 2027 as the last moment to join. [What counts as a qualifying purchase](/rakuten-bonus-qualifying-purchase-what-counts/).
 
 ## When is an order after Christmas paid?
 

@@ -47,7 +47,7 @@ This follows Rakuten's blog, which pays by calendar quarter: what is confirmed f
 - **The bonus is marked ineligible, or never appeared:** [the reasons, one by one](/rakuten-referral-bonus-not-showing-ineligible/).
 - **It is confirmed, a payment day has passed, and no money came:** see whether a payment method is chosen in your account. A check or PayPal also needs a mailing address, and at least $5 has to be confirmed.
 
-## What Rakuten's page showed around New Year
+## What Rakuten's page showed, reading by reading
 
 A script opens Rakuten's public refer-a-friend page at least once a day, each time with one plain request, without an account and without a referral link.
 

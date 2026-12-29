@@ -28,7 +28,7 @@ SAID = {"capitaloneshopping": {   # the words of build.py that offer the program
     "member": (re.compile(r"BeFrugal and Capital One Shopping are separate cash back sites you can still join and compare before you buy: (<a [^>]*>Join BeFrugal</a>) or "
                           r"<a [^>]*>Join Capital One Shopping</a>\. Those are our referral links too;"),
                r"BeFrugal is a separate cash back site you can still join and compare before you buy: \1. That is our referral link too;")}}
-# Which one first: said on pages that compare sites, while Rakuten's last day is ahead. Each stands only while the page itself still says the other site's part (the second item).
+# Which one first: said on pages that compare sites, while Rakuten's last day is ahead and that day is December 31 (since the evening of 12-28 it is March 31, 2027: no order presses any more). Each stands only while the page itself still says the other site's part (the second item).
 KNOWN = " Whether Rakuten's goes on in January <a href=\"{base}when-does-the-rakuten-50-bonus-offer-end/\">is not confirmed</a>."
 FIRST = {
     "does-topcashback-have-a-sign-up-bonus": ("Take Rakuten's $50 first: December 31 is the last day to join for it. TopCashback's $25 pages run to December 31, 2027.", "December 31, 2027"),
@@ -66,8 +66,8 @@ def _open_box(b):
     m = re.search(r'<p class="minicta"><span>(Referral link: we earn if you sign up\.) ((?:(?!</p>).)*?)</span> (<a [^>]*data-go="rakuten" data-pos="top"[^>]*>[^<]*</a>)</p>', like.read_text(), re.S) if like.exists() else None
     if not m:
         return ""
-    (now, spend, days), last = _terms(), "December 31, 2026" in m.group(2) and datetime.date.today().isoformat() <= "2026-12-31"
-    why = (f"<strong>What you can start here today: Rakuten's {now}.{' The last day to join for it is December 31.' if last else ''}</strong> Rakuten is another free cash back site. It pays by check "
+    (now, spend, days), last = _terms(), next_terms.join_by()
+    why = (f"<strong>What you can start here today: Rakuten's {now}.{f' The last day to join for it is {last}.' if last else ''}</strong> Rakuten is another free cash back site. It pays by check "
            f"or PayPal, not in gift cards, and needs no browser extension. It asks for more: {spend} of qualifying orders within {days} days, not $10.")
     return (f'<p class="minicta"><span>{why} {m.group(1)}</span> {m.group(3).replace(chr(34) + "top" + chr(34), chr(34) + "paused" + chr(34))} '
             f'<span style="flex-basis:100%">{m.group(2)}</span></p>')
@@ -145,6 +145,9 @@ def _no_buttons(page, key, name, slug):
                             "what each pays the person who runs this site is stated beside the button.",
                             "The button on this page is this site's own referral link for another cash back site, BeFrugal, which a Rakuten member can still join as a new member; "
                             "what it pays the person who runs this site is stated beside the button.")
+    # who the buttons belong to: only Rakuten's are left (12-28, a reader's remark)
+    page = re.sub(r"The buttons on this page are this site's own referral links for (?:Rakuten and Capital One Shopping|Capital One Shopping and Rakuten)(?:, the two programs compared with TopCashback below)?(?=[:;])",
+                  "The Rakuten buttons on this page are this site's own referral links", page)
     if 'data-go="rakuten"' in page:
         now = _terms()[0]
         page = re.sub(rf"The button on this page is this site's own referral link[;.] [Ii]f you join through it and qualify, the person who runs this site also gets (?:\$\d+ in )?{name} rewards\."
@@ -210,7 +213,7 @@ def place(paused):
                 page = page.replace("</body>", f"<!--paused:{out}--></body>", 1)
             f.write_text(page)
             n += 1
-    if paused and box and today <= "2026-12-31":
+    if paused and box and next_terms.join_by() == "December 31":
         for slug, (words, holds) in FIRST.items():
             f = b.OUT / slug / "index.html"
             page = f.read_text() if f.exists() else ""

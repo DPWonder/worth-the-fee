@@ -32,7 +32,7 @@ A link can open this page with a device already chosen: [itsworththefee.com/brow
 |---|---|---|
 | Capital One Shopping | $80 in rewards for gift cards, never cash | Joining through a member's link, adding the extension within 7 days, and $10 of purchases within 30 days of adding it. No last day stated (read December 28, 2026) |
 | Rakuten, for the extension | $50 | Joining on Rakuten's own page, keeping the extension on, and three purchases of $25 or more within 30 days. No last day stated (read December 28, 2026) |
-| Rakuten, through a member's link | $50 | Joining through a member's link and $50 of purchases within 90 days; no extension. Last day to join: December 31, 2026 (read December 28, 2026) |
+| Rakuten, through a member's link | $50 | Joining through a member's link and $50 of purchases within 90 days; no extension. Last day to join: March 31, 2027 (read December 28, 2026) |
 | ShopBack, through a member's link | $30, as reported | $10 of confirmed cash back; the report names no extension and no last day (Doctor of Credit, December 14, 2026) |
 | ShopBack, for the extension | $5, as reported | Adding it and using it once, where the account shows that offer (Doctor of Credit, December 14, 2026) |
 | TopCashback | $25 | $10 of cash back within 180 days, joining from one of two partner pages; no extension. Until December 31, 2027 (read December 21, 2026) |
@@ -56,7 +56,7 @@ An extension that spots stores has to see which page you are on. This is what ea
 
 All five listings were read on December 24, 2026, and each declares that the data is not sold to third parties outside the approved uses. These are the companies' own statements, not findings of ours. By Mozilla's public data, read the same day, the Firefox versions of Capital One Shopping, Rakuten, TopCashback and BeFrugal each ask for access to every website you open.
 
-If you would rather not have that, leave the extension out: Rakuten's $50 and BeFrugal's $10 through a member's link and TopCashback's $25 from a partner page do not ask for one, and the report on ShopBack's $30 names none. The terms on Rakuten's refer-a-friend page, read December 28, 2026, give 11:59 PM Pacific on December 31, 2026 as the last moment to join.
+If you would rather not have that, leave the extension out: Rakuten's $50 and BeFrugal's $10 through a member's link and TopCashback's $25 from a partner page do not ask for one, and the report on ShopBack's $30 names none. The terms on Rakuten's refer-a-friend page, read December 28, 2026, give 11:59 PM Pacific on March 31, 2027 as the last moment to join.
 
 ## Before you install one
 

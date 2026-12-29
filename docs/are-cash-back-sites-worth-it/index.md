@@ -59,11 +59,11 @@ Worked through for an order placed on December 26, 2026: BeFrugal's is payable b
 
 | Program | Bonus for a new member through a referral link | What it takes |
 |---|---|---|
-| Rakuten | $50 | $50 of qualifying purchases within 90 days of joining; join by December 31, 2026 |
+| Rakuten | $50 | $50 of qualifying purchases within 90 days of joining; join by March 31, 2027 |
 | BeFrugal | $10 | Earn $10 in cash back within one year; joining at befrugal.com without a link asks $20 |
 | Capital One Shopping | $80 in rewards; read again December 21, 2026 | Install the extension within 7 days, verify your email, spend $10 within 30 days; [how long it takes](/how-long-does-capital-one-shopping-referral-bonus-take/) |
 
-BeFrugal's pages were read on December 21, 2026, and Rakuten's terms on December 4; Rakuten's refer-a-friend page was read again on December 21, 2026 and still showed $50 for the new member, offer period to December 31, 2026. Each program says it can change or end its offer. A bonus can be worth more than months of cash back: at a 2% rate, it takes $2,500 of orders to earn $50. More: [every sign-up bonus compared](/cash-back-sign-up-bonuses-compared/) and [how BeFrugal's bonus works](/befrugal-sign-up-bonus-how-it-works/).
+BeFrugal's pages were read on December 21, 2026, and Rakuten's terms on December 4; Rakuten's refer-a-friend page was read again on December 28, 2026 and showed $50 for the new member, for people who join by March 31, 2027. Each program says it can change or end its offer. A bonus can be worth more than months of cash back: at a 2% rate, it takes $2,500 of orders to earn $50. More: [every sign-up bonus compared](/cash-back-sign-up-bonuses-compared/) and [how BeFrugal's bonus works](/befrugal-sign-up-bonus-how-it-works/).
 
 ## What makes an order earn nothing
 

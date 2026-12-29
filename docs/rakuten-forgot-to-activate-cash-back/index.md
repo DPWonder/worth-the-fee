@@ -72,7 +72,7 @@ What your own order would bring if you placed it again at today's rate: [itswort
 
 ## No account when you ordered? Then more is at stake
 
-Joining now does nothing for an order you have already placed. It can change the sum for the next one. When checked on December 28, 2026, Rakuten's referral offer was a $50 bonus after you join through a member's link and spend $50 on qualifying purchases within 90 days. The terms on Rakuten's refer-a-friend page, read December 28, 2026, give 11:59 PM Pacific on December 31, 2026 as the last moment to join. The join button on this page is this site's own referral link, and we earn a bonus too if you qualify.
+Joining now does nothing for an order you have already placed. It can change the sum for the next one. When checked on December 28, 2026, Rakuten's referral offer was a $50 bonus after you join through a member's link and spend $50 on qualifying purchases within 90 days. The terms on Rakuten's refer-a-friend page, read December 28, 2026, give 11:59 PM Pacific on March 31, 2027 as the last moment to join. The join button on this page is this site's own referral link, and we earn a bonus too if you qualify.
 
 | What you do | Cash back at 4% on $150 | Bonus for joining |
 |---|---|---|

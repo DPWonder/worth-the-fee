@@ -645,6 +645,7 @@ def _page_answers(site, day, out_dir=None):
         f = ROOT / "content" / f"{slug}.md"
         if not f.exists() or (out_dir and not (out_dir / slug / "index.html").exists()):
             continue
+        f = next_terms.file_for(f)   # 12-28: the page's own January words, or this file would go on naming December 31 as the last day
         head = f.read_text().split("---")[1] if f.read_text().startswith("---") else ""
         meta = dict(re.findall(r"^(\w+):\s*(.*)$", head, re.M))
         desc, checked = meta.get("description", "").strip().strip('"'), meta.get("checked", "").strip()
