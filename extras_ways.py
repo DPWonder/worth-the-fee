@@ -30,6 +30,10 @@ STYLE = ("<style>.ways{display:grid;gap:18px 28px;margin:0 0 4px;font-size:17px;
          ".ways a::after{content:\"\\203A\";font-size:22px;line-height:1}.ways a:hover,.ways a:focus-visible{text-decoration:underline}@media(min-width:760px){.herocta{display:flex;flex-wrap:wrap;gap:10px}.ways{grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}}</style>")
 
 
+# pages that no other module leads to: (group, address, words); each stands at the end of its group for as long as the page exists
+OWN = ((2, "card-credits-checklist-2027", "2027 card credits: last days, to tick off"),)
+
+
 def _until(b):
     """The last day to join, as last read on Rakuten's page; nothing once that day is over."""
     m = re.match(r"([A-Z][a-z]+ \d+), (\d{4})(, .+)", b.live_tokens("{{rkbonus:last}}", "home"))
@@ -60,6 +64,10 @@ def place():
     n = len(re.findall(r"<a ", block[2]))
     if len(seen) != n or n < 4:
         return f"NOT PLACED: {n} links in the old block, {len(seen)} understood"
+    for at, slug, words in OWN:
+        if (b.OUT / slug / "index.html").exists():
+            got.setdefault(at, []).append((98, f'<li><a href="{b.BASE}{slug}/">{html.escape(words, False)}</a></li>'))
+            n += 1
     out = "".join(f'<div><div class="wayt">{GROUPS[k]}</div><ul>{"".join(l for _, l in sorted(got[k]))}</ul></div>' for k in sorted(got))
     f.write_text(page[:block.start(2)] + f'{STYLE}<div class="ways">{out}</div>' + page[block.end(2):])
     return f"{n} links in {len(got)} groups"

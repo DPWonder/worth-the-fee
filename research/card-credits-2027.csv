@@ -1,0 +1,23 @@
+card,credit,amount_usd,per,ends,what_counts,our_page,fact_read,sure
+Amex Platinum,Uber Cash,15,month,2027-01-31|2027-02-28|2027-03-31|2027-04-30|2027-05-31|2027-06-30|2027-07-31|2027-08-31|2027-09-30|2027-10-31|2027-11-30|2027-12-31,US rides and Uber Eats orders; $35 in December,amex-platinum-uber-credit-worth-it,2026-11-20,yes
+Amex Platinum,Digital entertainment,25,month,2027-01-31|2027-02-28|2027-03-31|2027-04-30|2027-05-31|2027-06-30|2027-07-31|2027-08-31|2027-09-30|2027-10-31|2027-11-30|2027-12-31,"Enroll first; listed streaming and news services, billed directly",amex-platinum-digital-entertainment-credit-what-counts,2026-12-08,yes
+Amex Platinum,Walmart+ membership,12.95,month,,"Enroll first; monthly plan only, sales tax refunded too",amex-platinum-walmart-plus-credit-how-it-works,2026-11-21,no
+Amex Platinum,Resy,100,quarter,2027-03-31|2027-06-30|2027-09-30|2027-12-31,Enroll first; eligible US restaurants on Resy,amex-platinum-resy-credit-how-it-works,2026-11-20,yes
+Amex Platinum,lululemon,75,quarter,2027-03-31|2027-06-30|2027-09-30|2027-12-31,"Enroll first; US stores and lululemon.com, no outlets or gift cards",amex-platinum-lululemon-credit-how-it-works,2026-11-30,yes
+Amex Platinum,Hotel through Amex Travel,300,half,2027-06-30|2027-12-31,Prepaid two-night booking in Amex Travel's listed hotel programs,amex-platinum-hotel-credit-how-it-works,2026-11-30,yes
+Amex Platinum,Airline fees,200,year,2027-12-31,"Pick one airline first; bags and seats, not tickets",amex-platinum-airline-fee-credit-what-counts,2026-12-08,yes
+Amex Platinum,Equinox,300,year,2027-12-31,Enroll first; club membership or the Equinox+ app,amex-platinum-oura-and-equinox-credits,2026-11-21,yes
+Amex Platinum,CLEAR+ membership,219,year,2027-12-31,CLEAR+ membership charged to the card,amex-platinum-global-entry-clear-credit,2026-11-20,yes
+Amex Platinum,Uber One membership,120,year,2027-12-31,"Uber One fee charged to the card, not paid with Uber Cash",amex-platinum-uber-credit-worth-it,2026-11-20,yes
+Amex Platinum,Oura Ring,200,year,,"Enroll first; a ring bought at Ouraring.com, not the membership",amex-platinum-oura-and-equinox-credits,2026-11-21,no
+Amex Gold,Dining,10,month,2027-01-31|2027-02-28|2027-03-31|2027-04-30|2027-05-31|2027-06-30|2027-07-31|2027-08-31|2027-09-30|2027-10-31|2027-11-30|2027-12-31,"Enroll first; Grubhub, Five Guys, Cheesecake Factory, Buffalo Wild Wings, Wonder",amex-gold-card-worth-the-fee,2026-12-08,yes
+Amex Gold,Uber Cash,10,month,2027-01-31|2027-02-28|2027-03-31|2027-04-30|2027-05-31|2027-06-30|2027-07-31|2027-08-31|2027-09-30|2027-10-31|2027-11-30|2027-12-31,US Uber rides and Uber Eats; add the card in Uber,amex-gold-card-worth-the-fee,2026-12-08,yes
+Amex Gold,Dunkin' purchases,7,month,2027-01-31|2027-02-28|2027-03-31|2027-04-30|2027-05-31|2027-06-30|2027-07-31|2027-08-31|2027-09-30|2027-10-31|2027-11-30|2027-12-31,Enroll first; US Dunkin' locations,amex-gold-card-worth-the-fee,2026-12-08,yes
+Amex Gold,Resy,50,half,2027-06-30|2027-12-31,Enroll first; US restaurants on Resy,amex-gold-card-worth-the-fee,2026-12-08,yes
+Chase Sapphire Reserve,DoorDash promos,35,month,2027-01-31|2027-02-28|2027-03-31|2027-04-30|2027-05-31|2027-06-30|2027-07-31|2027-08-31|2027-09-30|2027-10-31|2027-11-30|2027-12-31,"$15 off one restaurant order, $10 off two non-restaurant orders",chase-sapphire-reserve-credits-real-value,2026-12-08,yes
+Chase Sapphire Reserve,Lyft,10,month,2027-01-31|2027-02-28|2027-03-31|2027-04-30|2027-05-31|2027-06-30|2027-07-31|2027-08-31|2027-09-30,"Rides only, not tips, taxes or fees; stops after September",chase-sapphire-reserve-credits-real-value,2026-12-08,yes
+Chase Sapphire Reserve,Peloton,10,month,2027-01-31|2027-02-28|2027-03-31|2027-04-30|2027-05-31|2027-06-30|2027-07-31|2027-08-31|2027-09-30|2027-10-31|2027-11-30|2027-12-31,Activate first; eligible Peloton memberships,chase-sapphire-reserve-credits-real-value,2026-12-08,yes
+Chase Sapphire Reserve,Dining at Exclusive Tables,150,half,2027-06-30|2027-12-31,Listed OpenTable restaurants only; no delivery platforms or gift cards,chase-sapphire-reserve-dining-credit-how-it-works,2026-12-07,yes
+Chase Sapphire Reserve,StubHub and viagogo,150,half,2027-06-30|2027-12-31,"Activate before buying; bought directly there, no gift cards",chase-sapphire-reserve-stubhub-credit-how-it-works,2026-12-25,yes
+Chase Sapphire Reserve,The Edit hotels,500,year,2027-12-31,"$250 per booking; prepaid, two nights or more, through Chase Travel",chase-sapphire-reserve-the-edit-credit-how-it-works,2026-12-08,yes
+Chase Sapphire Reserve,Travel credit,300,anniversary,,Anything Chase codes as travel; posts by itself,chase-sapphire-reserve-300-travel-credit-what-counts,2026-11-21,yes

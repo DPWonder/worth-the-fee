@@ -40,6 +40,7 @@ import extras_ext
 import extras_extended
 import extras_storeorder
 import extras_passon
+import extras_credits
 import extras_newyear
 import extras_honey
 import extras_need
@@ -4930,7 +4931,8 @@ def google_keep(slug):
     return GOOGLE_KEEP is None or s in GOOGLE_KEEP or s in PROTECTED_SLUGS or s in GOOGLE_OPEN
 # Owner 2026-12-28: pages rewritten for something that is about to be asked. The list of opened pages cannot know them yet, and a page closed to Google stands
 # neither in the sitemap nor in the addresses handed to Bing one by one (bing-submit.py). Out again when nobody has opened them by March 1. Undo: empty this set.
-GOOGLE_OPEN = {"rakuten-sign-up-bonus-january-2027", "rakuten-turbotax-cash-back-how-it-works", "sign-up-bonus-no-bank-account-no-credit-check"}
+GOOGLE_OPEN = {"rakuten-sign-up-bonus-january-2027", "rakuten-turbotax-cash-back-how-it-works", "sign-up-bonus-no-bank-account-no-credit-check",
+               "card-credits-checklist-2027"}
 # Owner 2026-12-21 (the owner's order for every project, passed on by the operator: prune thin pages Google does not index): every page with
 # "referral" or "sign-up-bonus" in its address was let off the 28-day test below, so these near-copies stayed open to Google. Nobody
 # opened them from Nov 23 to Dec 20 (Google Analytics, any view), no assistant named them in our readings, and Google showed each under
@@ -6950,6 +6952,7 @@ b.addEventListener('click',function(){{try{{localStorage.setItem('wtf_noga','1')
     print(f"Join box on the first phone screen: {extras_firstscreen.place()}")
     print(f"Join box that speaks to the order in hand: {extras_storeorder.place()}")
     print(f"A way to pass the page on: {extras_passon.place()}")
+    print(f"Tick boxes and calendar files of the 2027 credits: {extras_credits.place()}")
     print(f"Rakuten's last day moved, said under the answer: {extras_extended.place()}")   # after the join box, which looks for its place beside the answer
     print(f"First order: {extras_firstorder.place()}")   # last: it only adds one script to pages that carry a Rakuten button
     # the pages whose built HTML differs from the copy last published: the only ones search engines are told about
