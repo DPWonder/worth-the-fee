@@ -207,5 +207,5 @@ if(document.readyState!=='complete'){window.addEventListener('load',place);}}
 @media(min-width:1280px){.cookiebar:not(.intop){left:auto;right:12px;bottom:12px;width:calc((100vw - 760px)/2 - 24px);max-width:340px;border:1px solid #cfcfcf;border-radius:10px;padding:10px 12px;box-shadow:0 4px 18px rgba(0,0,0,.12)}.cookiebar:not(.intop) span{flex-basis:100%}}</style>
 <script>document.addEventListener('submit',function(e){var f=e.target;if(!f.matches||!f.matches('form[data-alert]'))return;e.preventDefault();var d=new FormData(f);d.append('page',location.pathname);d.append('src',(document.referrer.split('/')[2]||'direct').slice(0,40));var ok=f.querySelector('.alertok'),b=f.querySelector('button'),t=ok.getAttribute('data-t')||ok.textContent;ok.setAttribute('data-t',t);ok.setAttribute('role','status');b.disabled=true;ok.hidden=true;fetch(f.action,{method:'POST',mode:'no-cors',body:new URLSearchParams(d)}).then(function(){ok.textContent=t;ok.hidden=false;if(window.gtag)gtag('event','alert_signup',{store:d.get('store'),page_path:location.pathname});},function(){ok.textContent='That did not go through, so no email is on its way. Please try again in a minute.';ok.hidden=false;b.disabled=false;});});</script>
 
-</body>
+<script defer src="/amex-back.js"></script></body>
 </html>
