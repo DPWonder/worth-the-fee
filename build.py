@@ -3068,13 +3068,13 @@ def calc_december():
 <p>December pays only if you would use some of these six credits by December 31 anyway. They run by month, quarter, half-year or calendar year, so a card opened now may still use the end of 2026, and they start again on January 1. At most that is ${sum(CALC_DEC.values())} more; the ${CALC["amex"]["fee"]} fee is the same in either month.</p>
 <p id="decsum" aria-live="polite"><strong>Score the credits above</strong> and your own December figure shows here.</p>
 <table><thead><tr><th>Credit</th><th>Left in 2026, at most</th><th>What it asks</th></tr></thead><tbody>
-<tr><td>Hotel</td><td>$300</td><td>A prepaid booking through Amex Travel. The day you book counts, not the day you stay</td></tr>
+<tr><td>Hotel</td><td>$300</td><td>A prepaid booking through Amex Travel, processed before 11:59 PM Central on December 31. The stay can be later</td></tr>
 <tr><td>Airline fees</td><td>$200</td><td>Pick one airline first. Bags and seats, not tickets</td></tr>
 <tr><td>Resy</td><td>$100</td><td>Enroll first, then pay at a US Resy restaurant</td></tr>
 <tr><td>lululemon</td><td>$75</td><td>Enroll first. US stores and lululemon.com, no outlets</td></tr>
 <tr><td>Uber Cash</td><td>$35</td><td>Add the card to your Uber account. US rides and orders</td></tr>
 <tr><td>Streaming</td><td>$25</td><td>Enroll first. Only the services Amex names</td></tr></tbody></table>
-<p>What can spoil it: you need the card number in time. Amex's page says approved applicants who are eligible can use an instant card number the same day; it does not promise one to everybody. Whether a charge made on December 31 that posts in January still counts for 2026 is not confirmed, so leave a few days. Would use none of the six by then? Waiting loses nothing here. Amounts and periods read on Amex's own Platinum page on December 23, 2026; the hotel booking rule is reported by One Mile at a Time. Memberships and the Oura ring are left out.</p></section>"""
+<p>What can spoil it: you need the card number in time. Amex's page says approved applicants who are eligible can use an instant card number the same day; it does not promise one to everybody. Whether a charge made on December 31 that posts in January still counts for 2026 depends on the date the business sends to Amex, so buy as early as you can. Would use none of the six by then? Waiting loses nothing here. Amounts and periods read on Amex's own Platinum page on December 23, 2026; the hotel booking rule is reported by One Mile at a Time and Travel Update. Memberships and the Oura ring are left out.</p></section>"""
 
 
 # ---- Amex: the join line where the reader stands, and "December or January?" (owner 2026-12-23) ----
@@ -3202,8 +3202,8 @@ def amex_join(slug, note=""):
 
 
 # How much of 2026 is left on the Platinum for a card approved by a day in the last week of December: the amounts are CALC_DEC's, so this part and /fee-calculator/ cannot
-# disagree. Counted with care: only with a card number on the spot; from December 27 on neither Uber Cash (up to 48 hours to appear) nor the airline credit (a fee may have
-# to post by December 31), and on December 31 only the prepaid hotel, whose half-year goes by the day of the booking. A row leaves with its day, the whole part on January 1.
+# disagree. Counted with care: only with a card number on the spot; from December 27 on neither Uber Cash (up to 48 hours to appear) nor the airline credit (the airline's own
+# date decides, and it can come late), and on December 31 only the prepaid hotel, whose half-year goes by the day of the booking. A row leaves with its day, the whole part on January 1.
 AMEX_DEC_HEAD = "Open it in December or wait until January?"
 AMEX_DEC = [("2026-12-26", "December 26", ("Hotel", "Airline", "Resy", "lululemon", "Uber", "Digital"),
              "Hotel $300: prepaid, through Amex Travel. Airline fees $200: pick the airline first; not tickets. Resy $100, lululemon $75 and streaming $25: enroll first. Uber Cash $35: can take 48 hours to appear"),
@@ -3224,7 +3224,7 @@ def amex_december():
         rows[0] = (rows[0][0], rows[0][1], rows[0][2].replace("Hotel $300, Resy $100, lululemon $75, streaming $25, each as above.", "Hotel $300: prepaid, through Amex Travel. Resy $100, lululemon $75 and streaming $25: enroll first."))
     table = "".join(f"| {who} | ${n} | {what} |\n" for who, n, what in rows)
     return (f"## {AMEX_DEC_HEAD}\n\n"
-            "Six of the Platinum Card's credits are counted here; memberships and the Oura ring are left out. Each has a 2026 part that ends on December 31. A charge may have to post by then, so leave a few days. You need the card number first: Amex shows it right after "
+            "Six of the Platinum Card's credits are counted here; memberships and the Oura ring are left out. Each has a 2026 part that ends on December 31. The date the business sends to Amex decides; a charge sent late or with a January date can count for 2027, so buy as early as you can. You need the card number first: Amex shows it right after "
             "approval if it can verify who you are, and not everybody gets that. The card itself comes by mail, likely too late for 2026. Resy, lululemon and streaming also need an enrollment.\n\n"
             f"**If you would not buy these things anyway, December gains you nothing and waiting loses nothing.** The ${CALC['amex']['fee']} annual fee is the same in either month, and a card opened now has all of 2027's credits too.\n\n"
             f"| Approved by | At most | Which credits, and what each needs first |\n|---|---|---|\n{table}| Later | $0 | Nothing of 2026 |\n\n"

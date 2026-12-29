@@ -8,7 +8,7 @@ An Amex Platinum referral link read on December 16, 2026 led to an offer worded 
 
 ## Open it in December or wait until January?
 
-Six of the Platinum Card's credits are counted here; memberships and the Oura ring are left out. Each has a 2026 part that ends on December 31. A charge may have to post by then, so leave a few days. You need the card number first: Amex shows it right after approval if it can verify who you are, and not everybody gets that. The card itself comes by mail, likely too late for 2026. Resy, lululemon and streaming also need an enrollment.
+Six of the Platinum Card's credits are counted here; memberships and the Oura ring are left out. Each has a 2026 part that ends on December 31. The date the business sends to Amex decides; a charge sent late or with a January date can count for 2027, so buy as early as you can. You need the card number first: Amex shows it right after approval if it can verify who you are, and not everybody gets that. The card itself comes by mail, likely too late for 2026. Resy, lululemon and streaming also need an enrollment.
 
 **If you would not buy these things anyway, December gains you nothing and waiting loses nothing.** The $895 annual fee is the same in either month, and a card opened now has all of 2027's credits too.
 

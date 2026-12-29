@@ -69,7 +69,7 @@ The terms exclude gift cards. Doctor of Credit's readers reported for a time tha
 
 Amex's terms allow up to 8 weeks for the credit to appear. AwardWallet says most post within a few days.
 
-Online orders carry one risk near the end of a quarter. Doctor of Credit and The Points Guy both note that an online charge may not be completed right away. An order placed on the last day of March could be charged in April and use the next quarter's credit. A purchase in a store is charged the same day.
+Online orders carry one risk near the end of a quarter. Doctor of Credit and The Points Guy both note that an online charge may not be completed right away. An order placed on the last day of March could be charged in April and use the next quarter's credit. What decides is the transaction date the store sends to Amex, by the terms as Danny the Deal Guru quotes them (read December 28, 2026); if that date falls in the next quarter, the next quarter's credit is used if it is available.
 
 ## What it is really worth
 
@@ -106,6 +106,7 @@ No. Outlet stores and gift cards are excluded under the terms, and so are orders
 ## Sources
 
 - [American Express: Platinum Card benefits](https://www.americanexpress.com/us/credit-cards/card/platinum/)
+- [Danny the Deal Guru: Resy and lululemon credits, with the terms](https://dannydealguru.com/amex-platinum-resy-lululemon-credits/)
 - [Upgraded Points: Amex Platinum lululemon credit](https://upgradedpoints.com/credit-cards/reviews/american-express-platinum-card/lululemon-credit/)
 - [AwardWallet: Amex Platinum lululemon credit](https://awardwallet.com/credit-cards/amex-membership-rewards/amex-platinum-lululemon-credit/)
 - [Doctor of Credit: lululemon credit data points](https://www.doctorofcredit.com/maximizing-the-lululmen-300-credit-on-american-express-platinum/)

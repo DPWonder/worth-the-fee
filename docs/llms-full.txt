@@ -5014,15 +5014,21 @@ This page is information, not financial advice. Thinking of applying? What a ref
 
 What is left of each of these is lost after December 31. Most need enrollment first.
 
-- **Hotel, up to $300 (July to December).** The day you book and pay counts, not the day you stay. A one-night Fine Hotels + Resorts booking still earns it until December 31. [How the hotel credit works](/amex-platinum-hotel-credit-how-it-works/).
+- **Hotel, up to $300 (July to December).** The booking counts, not the stay; it must be processed before 11:59 PM Central on December 31. A one-night Fine Hotels + Resorts booking still earns it until December 31. [How the hotel credit works](/amex-platinum-hotel-credit-how-it-works/).
 - **Airline fees, up to $200 (all of 2026).** Bags, seats and similar fees on the one airline you picked, not tickets. [What counts](/amex-platinum-airline-fee-credit-what-counts/).
 - **Resy, up to $100 (October to December).** Pay at an eligible US restaurant; no booking is needed. [How the Resy credit works](/amex-platinum-resy-credit-how-it-works/).
-- **lululemon, up to $75 (October to December).** A store charges the same day. An online order can be charged later and then count for January. [How the lululemon credit works](/amex-platinum-lululemon-credit-how-it-works/).
+- **lululemon, up to $75 (October to December).** The date the store sends to Amex counts. An online order can be charged later and then count for January. [How the lululemon credit works](/amex-platinum-lululemon-credit-how-it-works/).
 - **Uber Cash, $35 (December).** It ends at 11:59 PM Hawaii time and also pays for Uber Eats. [How Uber Cash works](/amex-platinum-uber-credit-worth-it/).
 - **Streaming, up to $25 (December).** For the services on Amex's list that you already pay for. [Which ones count](/amex-platinum-digital-entertainment-credit-what-counts/).
 - **Equinox up to $300, CLEAR+ up to $219 and Uber One up to $120 (all of 2026).** Only for a membership charged to the card this year.
 
 Not clear: whether the Oura credit of up to $200 starts again on January 1. AwardWallet describes it as once per calendar year; Upgraded Points names no date. Buying something only to use up a credit is still spending.
+
+## Bought on the last day, posted in the next period: which credit does it use?
+
+What decides is the transaction date the business sends to Amex, not the day the charge shows up on your account. So a purchase on December 31 that posts in January can still use the old credit. If the business sends it late or with a January date, it can miss the old credit; the new period's credit is then used if it is available.
+
+That is how the terms read on Uber's own page for the Uber One credit, and as Travel Update and Danny the Deal Guru quote them for the hotel and lululemon credits (all read December 28, 2026; the hotel quote does not mention the new period's credit). For the streaming, Walmart+ and Equinox credits we found no such sentence. For airline fees and Resy, MaxWorth reports the same rule; we have not read those terms in full. None of these sources names a safe last day. Buy as early as you can: in the last days nobody can promise you the old credit. Afterwards, look at the date beside the charge.
 
 ## What is the Amex Platinum welcome offer right now?
 
@@ -5115,6 +5121,11 @@ No. It ended after June 30, 2026.
 ## Sources
 
 - [American Express: Platinum Card](https://www.americanexpress.com/us/credit-cards/card/platinum/)
+- [Uber: the Uber One credit on Amex Platinum, with Amex's terms](https://www.uber.com/us/en/u/amex-uberone/)
+- [Travel Update: how soon the hotel credit posts, with the terms](https://travelupdate.com/amex-platinum-card-how-soon-does-the-hotel-credit-post-in-2026/)
+- [Danny the Deal Guru: Resy and lululemon credits, with the terms](https://dannydealguru.com/amex-platinum-resy-lululemon-credits/)
+- [MaxWorth: Resy credit guide](https://maxworth.app/guides/amex-resy-credit-guide/)
+- [MaxWorth: airline fee credit guide](https://maxworth.app/guides/airline-fee-credit-guide-which-cards-what-counts/)
 - [American Express: the $600 hotel credit](https://www.americanexpress.com/en-us/travel/get-inspired/Platinum-Card-600-Dollar-Hotel-Credit)
 - [The Points Guy: Amex Platinum review](https://thepointsguy.com/credit-cards/reviews/amex-platinum-review/)
 - [One Mile at a Time: Amex Platinum review](https://onemileatatime.com/news/amex-platinum-digital-entertainment-credit-improved/)
@@ -5878,7 +5889,7 @@ So the same prepaid booking can earn the credit and the higher rate. AwardWallet
 
 ## Which half-year a booking falls in
 
-The date you book and pay decides the half-year, not the date you stay. One Mile at a Time says the timeline is "based on when you make your booking and not when you stay." The Points Guy agrees that a stay does not need to be finished by June 30 to use the first-half credit.
+The booking decides the half-year, not the stay. It must be processed before 11:59 PM Central on June 30 or December 31, by the terms as Travel Update quotes them (read December 28, 2026), so do not leave it to the last hours. One Mile at a Time says the timeline is "based on when you make your booking and not when you stay." The Points Guy agrees that a stay does not need to be finished by June 30 to use the first-half credit.
 
 ## Small rules that matter
 
@@ -5919,6 +5930,7 @@ At Fine Hotels + Resorts, yes, until the end of 2026. The Hotel Collection and A
 ## Sources
 
 - [American Express: $600 hotel credit](https://www.americanexpress.com/en-us/travel/get-inspired/Platinum-Card-600-Dollar-Hotel-Credit)
+- [Travel Update: how soon the hotel credit posts, with the terms](https://travelupdate.com/amex-platinum-card-how-soon-does-the-hotel-credit-post-in-2026/)
 - [American Express: Platinum Card benefits](https://www.americanexpress.com/us/credit-cards/card/platinum/)
 - [The Points Guy: Amex Platinum hotel credit guide](https://thepointsguy.com/credit-cards/american-express/amex-platinum-hotel-credit/)
 - [The Points Guy: Amex Platinum review](https://thepointsguy.com/credit-cards/reviews/amex-platinum-review/)
@@ -6088,7 +6100,7 @@ The terms exclude gift cards. Doctor of Credit's readers reported for a time tha
 
 Amex's terms allow up to 8 weeks for the credit to appear. AwardWallet says most post within a few days.
 
-Online orders carry one risk near the end of a quarter. Doctor of Credit and The Points Guy both note that an online charge may not be completed right away. An order placed on the last day of March could be charged in April and use the next quarter's credit. A purchase in a store is charged the same day.
+Online orders carry one risk near the end of a quarter. Doctor of Credit and The Points Guy both note that an online charge may not be completed right away. An order placed on the last day of March could be charged in April and use the next quarter's credit. What decides is the transaction date the store sends to Amex, by the terms as Danny the Deal Guru quotes them (read December 28, 2026); if that date falls in the next quarter, the next quarter's credit is used if it is available.
 
 ## What it is really worth
 
@@ -6125,6 +6137,7 @@ No. Outlet stores and gift cards are excluded under the terms, and so are orders
 ## Sources
 
 - [American Express: Platinum Card benefits](https://www.americanexpress.com/us/credit-cards/card/platinum/)
+- [Danny the Deal Guru: Resy and lululemon credits, with the terms](https://dannydealguru.com/amex-platinum-resy-lululemon-credits/)
 - [Upgraded Points: Amex Platinum lululemon credit](https://upgradedpoints.com/credit-cards/reviews/american-express-platinum-card/lululemon-credit/)
 - [AwardWallet: Amex Platinum lululemon credit](https://awardwallet.com/credit-cards/amex-membership-rewards/amex-platinum-lululemon-credit/)
 - [Doctor of Credit: lululemon credit data points](https://www.doctorofcredit.com/maximizing-the-lululmen-300-credit-on-american-express-platinum/)
@@ -6462,7 +6475,7 @@ An Amex Platinum referral link read on December 16, 2026 led to an offer worded 
 
 ## Open it in December or wait until January?
 
-Six of the Platinum Card's credits are counted here; memberships and the Oura ring are left out. Each has a 2026 part that ends on December 31. A charge may have to post by then, so leave a few days. You need the card number first: Amex shows it right after approval if it can verify who you are, and not everybody gets that. The card itself comes by mail, likely too late for 2026. Resy, lululemon and streaming also need an enrollment.
+Six of the Platinum Card's credits are counted here; memberships and the Oura ring are left out. Each has a 2026 part that ends on December 31. The date the business sends to Amex decides; a charge sent late or with a January date can count for 2027, so buy as early as you can. You need the card number first: Amex shows it right after approval if it can verify who you are, and not everybody gets that. The card itself comes by mail, likely too late for 2026. Resy, lululemon and streaming also need an enrollment.
 
 **If you would not buy these things anyway, December gains you nothing and waiting loses nothing.** The $895 annual fee is the same in either month, and a card opened now has all of 2027's credits too.
 
@@ -13793,6 +13806,10 @@ Each period ends at 11:59 PM Eastern on its last day, and nothing carries over.
 
 The $300 travel credit is different: it follows your account anniversary, not the calendar. [What the travel credit covers](/chase-sapphire-reserve-300-travel-credit-what-counts/). Buying something only to use up a credit is still spending.
 
+## Bought on the last day, posted in the next period: which credit does it use?
+
+Chase does not promise the old one. Its offer terms, read December 28, 2026, say that a delay in processing can move a purchase to the next period for the dining, StubHub and The Edit credits. For the $300 travel credit the day the charge posts decides, and that year turns after your account anniversary, not on December 31. For the one-time $250 hotel credit the terms ask for purchases made by December 31, 2026 and do not mention late charges; no later period can catch one, so book that one first. No safe last day is named. Buy as early as you can: in the last days nobody can promise you the old credit.
+
 ## Every credit, with amount and cadence
 
 | Credit | Amount | Cadence | Limits |
@@ -13864,6 +13881,7 @@ No. Lyft ends 9/30/2027, StubHub and Peloton end 12/31/2027, and the DoorDash be
 
 ## Sources
 
+- [Chase: offer details, with the terms of each credit](https://www.chase.com/personal/credit-cards/offerdetails/chasesapphire)
 - [Chase: Sapphire Reserve card page](https://creditcards.chase.com/rewards-credit-cards/sapphire/reserve)
 - [The Points Guy: Sapphire changes in January 2026, including The Edit credit](https://thepointsguy.com/news/chase-sapphire-bonus-eligibility-changes-2026)
 - [Frequent Miler: 2026 credit for select Chase Travel hotels](https://frequentmiler.com/new-sapphire-reserve-benefit-for-2026-a-250-credit-for-select-chase-travel%E2%84%A0-hotels/)

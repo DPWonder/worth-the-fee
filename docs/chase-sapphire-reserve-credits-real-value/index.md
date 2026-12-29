@@ -22,6 +22,10 @@ Each period ends at 11:59 PM Eastern on its last day, and nothing carries over.
 
 The $300 travel credit is different: it follows your account anniversary, not the calendar. [What the travel credit covers](/chase-sapphire-reserve-300-travel-credit-what-counts/). Buying something only to use up a credit is still spending.
 
+## Bought on the last day, posted in the next period: which credit does it use?
+
+Chase does not promise the old one. Its offer terms, read December 28, 2026, say that a delay in processing can move a purchase to the next period for the dining, StubHub and The Edit credits. For the $300 travel credit the day the charge posts decides, and that year turns after your account anniversary, not on December 31. For the one-time $250 hotel credit the terms ask for purchases made by December 31, 2026 and do not mention late charges; no later period can catch one, so book that one first. No safe last day is named. Buy as early as you can: in the last days nobody can promise you the old credit.
+
 ## Every credit, with amount and cadence
 
 | Credit | Amount | Cadence | Limits |
@@ -93,6 +97,7 @@ No. Lyft ends 9/30/2027, StubHub and Peloton end 12/31/2027, and the DoorDash be
 
 ## Sources
 
+- [Chase: offer details, with the terms of each credit](https://www.chase.com/personal/credit-cards/offerdetails/chasesapphire)
 - [Chase: Sapphire Reserve card page](https://creditcards.chase.com/rewards-credit-cards/sapphire/reserve)
 - [The Points Guy: Sapphire changes in January 2026, including The Edit credit](https://thepointsguy.com/news/chase-sapphire-bonus-eligibility-changes-2026)
 - [Frequent Miler: 2026 credit for select Chase Travel hotels](https://frequentmiler.com/new-sapphire-reserve-benefit-for-2026-a-250-credit-for-select-chase-travel%E2%84%A0-hotels/)

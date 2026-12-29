@@ -49,7 +49,7 @@ So the same prepaid booking can earn the credit and the higher rate. AwardWallet
 
 ## Which half-year a booking falls in
 
-The date you book and pay decides the half-year, not the date you stay. One Mile at a Time says the timeline is "based on when you make your booking and not when you stay." The Points Guy agrees that a stay does not need to be finished by June 30 to use the first-half credit.
+The booking decides the half-year, not the stay. It must be processed before 11:59 PM Central on June 30 or December 31, by the terms as Travel Update quotes them (read December 28, 2026), so do not leave it to the last hours. One Mile at a Time says the timeline is "based on when you make your booking and not when you stay." The Points Guy agrees that a stay does not need to be finished by June 30 to use the first-half credit.
 
 ## Small rules that matter
 
@@ -90,6 +90,7 @@ At Fine Hotels + Resorts, yes, until the end of 2026. The Hotel Collection and A
 ## Sources
 
 - [American Express: $600 hotel credit](https://www.americanexpress.com/en-us/travel/get-inspired/Platinum-Card-600-Dollar-Hotel-Credit)
+- [Travel Update: how soon the hotel credit posts, with the terms](https://travelupdate.com/amex-platinum-card-how-soon-does-the-hotel-credit-post-in-2026/)
 - [American Express: Platinum Card benefits](https://www.americanexpress.com/us/credit-cards/card/platinum/)
 - [The Points Guy: Amex Platinum hotel credit guide](https://thepointsguy.com/credit-cards/american-express/amex-platinum-hotel-credit/)
 - [The Points Guy: Amex Platinum review](https://thepointsguy.com/credit-cards/reviews/amex-platinum-review/)

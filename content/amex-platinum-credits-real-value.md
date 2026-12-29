@@ -16,17 +16,23 @@ This page is information, not financial advice. Thinking of applying? What a ref
 
 What is left of each of these is lost after December 31. Most need enrollment first.
 
-- **Hotel, up to $300 (July to December).** The day you book and pay counts, not the day you stay. A one-night Fine Hotels + Resorts booking still earns it until December 31. [How the hotel credit works](/amex-platinum-hotel-credit-how-it-works/).
+- **Hotel, up to $300 (July to December).** The booking counts, not the stay; it must be processed before 11:59 PM Central on December 31. A one-night Fine Hotels + Resorts booking still earns it until December 31. [How the hotel credit works](/amex-platinum-hotel-credit-how-it-works/).
 - **Airline fees, up to $200 (all of 2026).** Bags, seats and similar fees on the one airline you picked, not tickets. [What counts](/amex-platinum-airline-fee-credit-what-counts/).
 - **Resy, up to $100 (October to December).** Pay at an eligible US restaurant; no booking is needed. [How the Resy credit works](/amex-platinum-resy-credit-how-it-works/).
-- **lululemon, up to $75 (October to December).** A store charges the same day. An online order can be charged later and then count for January. [How the lululemon credit works](/amex-platinum-lululemon-credit-how-it-works/).
+- **lululemon, up to $75 (October to December).** The date the store sends to Amex counts. An online order can be charged later and then count for January. [How the lululemon credit works](/amex-platinum-lululemon-credit-how-it-works/).
 - **Uber Cash, $35 (December).** It ends at 11:59 PM Hawaii time and also pays for Uber Eats. [How Uber Cash works](/amex-platinum-uber-credit-worth-it/).
 - **Streaming, up to $25 (December).** For the services on Amex's list that you already pay for. [Which ones count](/amex-platinum-digital-entertainment-credit-what-counts/).
 - **Equinox up to $300, CLEAR+ up to $219 and Uber One up to $120 (all of 2026).** Only for a membership charged to the card this year.
 
 Not clear: whether the Oura credit of up to $200 starts again on January 1. AwardWallet describes it as once per calendar year; Upgraded Points names no date. Buying something only to use up a credit is still spending.
 
-|}}## What is the Amex Platinum welcome offer right now?
+|}}## Bought on the last day, posted in the next period: which credit does it use?
+
+What decides is the transaction date the business sends to Amex, not the day the charge shows up on your account. So a purchase on December 31 that posts in January can still use the old credit. If the business sends it late or with a January date, it can miss the old credit; the new period's credit is then used if it is available.
+
+That is how the terms read on Uber's own page for the Uber One credit, and as Travel Update and Danny the Deal Guru quote them for the hotel and lululemon credits (all read December 28, 2026; the hotel quote does not mention the new period's credit). For the streaming, Walmart+ and Equinox credits we found no such sentence. For airline fees and Resy, MaxWorth reports the same rule; we have not read those terms in full. None of these sources names a safe last day. Buy as early as you can: in the last days nobody can promise you the old credit. Afterwards, look at the date beside the charge.
+
+## What is the Amex Platinum welcome offer right now?
 
 Read {{amexpub:platinumday}} {{amexsrc:platinum|on Amex's own public Platinum Card page|at SOURCE}}: {{amexpub:platinum}}. On December 6, 2026 the pre-qualify check on {{amexsrc:platinum|that page|Amex's Platinum page}} said "You may be eligible to earn up to 150,000 points", and listed the possible Platinum offers as 100,000, 125,000 or 150,000 points. Amex shows each applicant their own number before they accept, so the figure you are offered can be lower than either top figure.
 
@@ -117,6 +123,11 @@ No. It ended after June 30, 2026.
 ## Sources
 
 - [American Express: Platinum Card](https://www.americanexpress.com/us/credit-cards/card/platinum/)
+- [Uber: the Uber One credit on Amex Platinum, with Amex's terms](https://www.uber.com/us/en/u/amex-uberone/)
+- [Travel Update: how soon the hotel credit posts, with the terms](https://travelupdate.com/amex-platinum-card-how-soon-does-the-hotel-credit-post-in-2026/)
+- [Danny the Deal Guru: Resy and lululemon credits, with the terms](https://dannydealguru.com/amex-platinum-resy-lululemon-credits/)
+- [MaxWorth: Resy credit guide](https://maxworth.app/guides/amex-resy-credit-guide/)
+- [MaxWorth: airline fee credit guide](https://maxworth.app/guides/airline-fee-credit-guide-which-cards-what-counts/)
 - [American Express: the $600 hotel credit](https://www.americanexpress.com/en-us/travel/get-inspired/Platinum-Card-600-Dollar-Hotel-Credit)
 - [The Points Guy: Amex Platinum review](https://thepointsguy.com/credit-cards/reviews/amex-platinum-review/)
 - [One Mile at a Time: Amex Platinum review](https://onemileatatime.com/news/amex-platinum-digital-entertainment-credit-improved/)
