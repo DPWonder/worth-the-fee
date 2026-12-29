@@ -3949,10 +3949,12 @@ def first_order_tip():
 # Owner 2026-12-23: the line under Rakuten's button says since December 21 that joining alone brings nothing. Under Capital One Shopping's button stood no such line,
 # and there too people join and never place the order its bonus asks for, or never confirm their email (its invite page, read that day, tells them to "interact with" one of
 # its messages). Only on pages whose first button is Capital One Shopping's. A page whose test is still being read gets it the day after. Undo: COS_TIP_ON = False.
+# Owner 2026-12-29: January 6 for the five, no longer December 30: around the turn of the year only month, amount and last day change on the join pages. And while our link is paused
+# the line does not stand on a store page or the comparing page: there its button is gone and nothing else explains it.
 COS_TIP_ON = True
 COS_IPHONE = 21   # days; Capital One Shopping's App Store listing, read 2026-12-23: "spend $10 in 21 days to be eligible for your bonus". Its offer terms say 30 and do not say which counts
                   # for an iPhone, so there the shorter one stands, also in the date (owner 2026-12-26, found by a fresh reader)
-COS_TIP_FROM = {s: "2026-12-30" for s in ("capital-one-shopping-referral-link-december-2026", "capital-one-shopping-sign-up-bonus", "cash-back-sign-up-bonuses-compared",
+COS_TIP_FROM = {s: "2027-01-06" for s in ("capital-one-shopping-referral-link-december-2026", "capital-one-shopping-sign-up-bonus", "cash-back-sign-up-bonuses-compared",
                                           "does-capital-one-shopping-really-work", "capital-one-shopping-gift-card-options")}
 _COS_TOP = re.compile(r'<p class="minicta(?: quickjoin| nopay)?">(?:(?!</p>|data-go=).)*<a class="btn small" [^>]*data-go="capitaloneshopping"(?:(?!</p>).)*</p>', re.S)
 
@@ -3969,6 +3971,8 @@ def cos_order_tip():
     for f in OUT.glob("*/index.html"):
         slug, page = f.parent.name, f.read_text()
         if COS_TIP_FROM.get(slug, "") > today or "costip" in page:
+            continue
+        if "capitaloneshopping" in LINK_DOWN and re.fullmatch(r"cash-back-sign-up-bonuses-compared|rakuten-.*-cash-back-how-it-works", slug):
             continue
         ans = re.search(r'<div class="answer">.*?</div>', page, re.S)
         first = re.search(r'data-go="([a-z]+)" data-pos="top"', page[ans.end():] if ans else page)
@@ -5885,6 +5889,19 @@ EVENT_ENDS = {"rakuten-black-friday-cash-back-2026": "2026-11-27", "rakuten-trav
               "rakuten-cash-back-last-minute-gifts-december-2026": "2026-12-25", "rakuten-christmas-cash-back-2026": "2027-01-03"}
 
 
+# Owner 2026-12-29: the join pages keep the six cards of today over the turn of the year. The cards are picked by shared words in the titles, so the new month in a title
+# would have swapped half of them on January 1, and that day nothing but month, amount and last day is to change there.
+HOLD_CARDS_UNTIL = "2027-01-06"
+HOLD_CARDS = {
+    "rakuten-referral-link-december-2026": """is-there-a-rakuten-referral-code rakuten-refer-a-friend-what-both-people-get rakuten-sign-up-bonus-december-2026 rakuten-referral-link-vs-signing-up-directly is-there-a-100-rakuten-sign-up-bonus rakuten-promo-code-today""",
+    "rakuten-sign-up-bonus-december-2026": """is-there-a-100-rakuten-sign-up-bonus rakuten-refer-a-friend-what-both-people-get rakuten-sign-up-bonus-history rakuten-sign-up-bonus-without-the-extension rakuten-50-bonus-how-it-works rakuten-referral-link-december-2026""",
+    "cash-back-sign-up-bonuses-compared": """which-cash-back-site-pays-the-most-at-best-buy which-cash-back-site-pays-the-most-at-macys capital-one-shopping-sign-up-bonus does-fetch-have-a-sign-up-bonus does-topcashback-have-a-sign-up-bonus sign-up-bonus-no-bank-account-no-credit-check""",
+    "capital-one-shopping-referral-link-december-2026": """capital-one-shopping-sign-up-bonus capital-one-shopping-referral-link-vs-signing-up-directly capital-one-shopping-referral-bonus-on-a-phone how-long-does-capital-one-shopping-referral-bonus-take is-capital-one-shopping-80-bonus-real capital-one-shopping-referral-bonus-not-showing""",
+    "capital-one-shopping-sign-up-bonus": """capital-one-shopping-referral-link-december-2026 capital-one-shopping-referral-link-vs-signing-up-directly capital-one-shopping-referral-bonus-on-a-phone how-long-does-capital-one-shopping-referral-bonus-take is-capital-one-shopping-80-bonus-real cash-back-sign-up-bonuses-compared""",
+    "befrugal-referral-link-december-2026": """befrugal-referral-link-vs-signing-up-directly which-cash-back-site-pays-the-most-at-best-buy which-cash-back-site-pays-the-most-at-macys capital-one-shopping-referral-link-december-2026 befrugal-sign-up-bonus-how-it-works capital-one-shopping-referral-link-vs-signing-up-directly""",
+}
+
+
 def related_html(pg, pages, k=6):
     """The "Related questions" block. A Rakuten store page gets the stores of its own category (the ones after it by
     name, wrapping round, so every store is linked from its neighbors) and a line linking that category's daily page.
@@ -5924,6 +5941,8 @@ def related_html(pg, pages, k=6):
             taken.add(extras_nofee.SLUG)
         rest = sorted((p for p in pages if p["topic"] == pg["topic"] and p["slug"] not in taken), key=lambda p: (-score(p), p["slug"]))
         picks += rest[:k - len(picks)]
+    if pg["slug"] in HOLD_CARDS and date.today().isoformat() < HOLD_CARDS_UNTIL:
+        picks = [have[s] for s in HOLD_CARDS[pg["slug"]].split() if s in have] or picks
     if not picks:
         return ""
     return ('<section class="related"><h2>Related questions</h2>' + more + '<div class="qgrid">'
@@ -6667,6 +6686,7 @@ b.addEventListener('click',function(){{try{{localStorage.setItem('wtf_noga','1')
     # arrived at do not see what stands behind the "?" of an address (Amex's code stands there).
     # 2026-12-28, 8 AM: sign-ups that do not look like people came in through this address, opened from outside our pages, so the owner's rule of 12-27 pauses it.
     # Since 1 PM no page has a button to it (extras_paused.py, NO_BUTTONS); whoever still opens the address reads that the link is paused. An entry with its own text goes in PAUSED too. Undo: take both entries out.
+    global LINK_DOWN, PAUSED   # 12-29: the boxes outside this function ask for them too (cos_order_tip, extras_reasons.py)
     LINK_DOWN = {"capitaloneshopping": "December 28, 2026"}
     PAUSED = {"capitaloneshopping": ("Our Capital One Shopping link is paused",
                                      "We paused it on {day} while we check a problem with sign-ups. The reward comes only through a member's link and only for a first account. "
