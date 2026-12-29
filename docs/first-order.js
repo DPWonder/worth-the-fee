@@ -1,5 +1,5 @@
 (function(){
-var O={"bonus": "$50", "spend": "$50", "days": 90, "read": "December 28, 2026", "base": "/", "picks": [["Contact lenses", "1-800 Contacts", "4%", "glasses, eye exams, price-matched orders and the part covered by insurance earn nothing"], ["Pet food", "Chewy", "2%", "pet prescriptions, flea and tick products and Autoship orders after the first earn nothing"], ["Vitamins", "iHerb", "6%", "orders placed in the iHerb app or with a customer referral code earn nothing"]], "by": "20270331", "last": "March 31"},D=document,W=window,K="wtf_joinpress";
+var O={"bonus": "$50", "spend": "$50", "days": 90, "read": "December 29, 2026", "base": "/", "picks": [["Contact lenses", "1-800 Contacts", "4%", "glasses, eye exams, price-matched orders and the part covered by insurance earn nothing"], ["Pet food", "Chewy", "2%", "pet prescriptions, flea and tick products and Autoship orders after the first earn nothing"], ["Vitamins", "iHerb", "6%", "orders placed in the iHerb app or with a customer referral code earn nothing"]], "by": "20270331", "last": "March 31"},D=document,W=window,K="wtf_joinpress";
 function last(t){var d=new Date(t);d.setDate(d.getDate()+O.days-1);return d}
 function ymd(d){return ""+d.getFullYear()+("0"+(d.getMonth()+1)).slice(-2)+("0"+d.getDate()).slice(-2)}
 function count(n,v){if(W.gtag)W.gtag("event",n,v||{})}

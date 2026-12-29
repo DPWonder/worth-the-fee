@@ -1,16 +1,16 @@
 # Does Rakuten give cash back on a laptop from Dell, HP or Lenovo?
 
 Source: https://itsworththefee.com/rakuten-laptop-cash-back-dell-hp-lenovo/
-Facts checked: 2026-12-28
+Facts checked: 2026-12-29
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-Yes, all three are listed. On December 28, 2026, Rakuten's morning headlines were Dell 2%, Lenovo 2% and HP up to 3%; HP's home desktops and laptops have a line of their own on its list, 1%. Lenovo is the one that moves: 15% on November 30 and 10% on December 14, 2026, and back at 2% within two days each time. Outlet stores, business stores, warranties and orders using an outside coupon code are mostly excluded.
+Yes, all three are listed. On December 29, 2026, Rakuten's morning headlines were Dell 2%, Lenovo 2% and HP up to 3%; HP's home desktops and laptops have a line of their own on its list, 1%. Lenovo is the one that moves: 15% on November 30 and 10% on December 14, 2026, and back at 2% within two days each time. Outlet stores, business stores, warranties and orders using an outside coupon code are mostly excluded.
 
 This page is information, not financial advice. Rates change daily, so check each store's page on Rakuten on the day you buy.
 
 ## Where a $700 laptop earns the most this morning
 
-| At the rates of December 28 | A new Rakuten member gets | A new BeFrugal member gets |
+| At the rates of December 29 | A new Rakuten member gets | A new BeFrugal member gets |
 |---|---|---|
 | Acer's own store | $71 (at 3%) | $44 (9% on $120, then 4%) |
 | Asus's own store | $64 (at 2%) | not known |
@@ -33,15 +33,15 @@ The $700 is an example. "A new member gets" is the cash back on that price plus 
 
 ## How far each store's Rakuten rate has moved
 
-| Store | December 28 | Lowest read | Highest read | Mornings at the highest | Last seen there |
+| Store | December 29 | Lowest read | Highest read | Mornings at the highest | Last seen there |
 |---|---|---|---|---|---|
-| Dell | 2% | 2% | 2% | 21 of 21 | December 28 |
-| HP | up to 3% | 3% | 3% | 35 of 35 | December 28 |
-| Lenovo | 2% | 2% | 15% | 1 of 35 | November 30 |
-| Acer | 3% | 3% | 3% | 30 of 30 | December 28 |
-| Asus | 2% | 2% | 2% | 26 of 26 | December 28 |
-| Best Buy | up to 10% | 6% | 10% | 6 of 35 | December 28 |
-| Newegg | 1% | 1% | 1% | 35 of 35 | December 28 |
+| Dell | 2% | 2% | 2% | 22 of 22 | December 29 |
+| HP | up to 3% | 3% | 3% | 36 of 36 | December 29 |
+| Lenovo | 2% | 2% | 15% | 1 of 36 | November 30 |
+| Acer | 3% | 3% | 3% | 31 of 31 | December 29 |
+| Asus | 2% | 2% | 2% | 27 of 27 | December 29 |
+| Best Buy | up to 10% | 6% | 10% | 7 of 36 | December 29 |
+| Newegg | 1% | 1% | 1% | 36 of 36 | December 29 |
 
 ## HP's headline is not the laptop rate
 
@@ -51,7 +51,7 @@ Up to December 22, 2026, Dell and HP had not moved on any morning this site read
 
 ## What each store excludes
 
-Each store's terms on Rakuten, read again: Dell December 28, 2026, HP December 28, 2026, Lenovo December 28, 2026.
+Each store's terms on Rakuten, read again: Dell December 29, 2026, HP December 29, 2026, Lenovo December 29, 2026.
 
 | | Dell | HP | Lenovo |
 |---|---|---|---|
@@ -111,9 +111,9 @@ A coupon or outlet price that beats the regular price by more than 2% is the lar
 
 Buying a TV too? [What a TV earns this morning at LG, Sony, Samsung, Best Buy and Sam's Club](/rakuten-cash-back-on-tvs-best-buy-lg-samsung/).
 
-A vacuum, read December 28, 2026: [Dyson 1%, iRobot 2%, Shark 2% on Rakuten](/rakuten-vacuum-cash-back-dyson-irobot-shark/).
+A vacuum, read December 29, 2026: [Dyson 1%, iRobot 2%, Shark 2% on Rakuten](/rakuten-vacuum-cash-back-dyson-irobot-shark/).
 
-A mattress, read December 28, 2026: [Nectar 5%, Sleep Number 2%, Casper 2% on Rakuten](/rakuten-mattress-cash-back-nectar-casper-sleep-number/).
+A mattress, read December 29, 2026: [Nectar 5%, Sleep Number 2%, Casper 2% on Rakuten](/rakuten-mattress-cash-back-nectar-casper-sleep-number/).
 
 **The card you pay with adds to the cash back.** On a $700 laptop a card that pays 3% back online adds $21; if yours already pays 2%, the gain is only $7.
 
@@ -124,7 +124,7 @@ A mattress, read December 28, 2026: [Nectar 5%, Sleep Number 2%, Casper 2% on Ra
 ## Quick answers
 
 **Which of the three paid the most on a laptop?**
-On December 28, 2026: Dell 2%, Lenovo 2% and HP 1% on home laptops. Rates change daily.
+On December 29, 2026: Dell 2%, Lenovo 2% and HP 1% on home laptops. Rates change daily.
 
 **Does Dell Outlet earn Rakuten cash back?**
 Not on November 21, 2026. Its listing showed no cash back that day.
@@ -140,4 +140,4 @@ Not at Dell or Lenovo. Both exclude warranties; HP's terms do not mention them.
 - [Rakuten: Lenovo store page](https://www.rakuten.com/lenovo.com)
 - [Rakuten: Terms and conditions](https://www.rakuten.com/help/article/terms-conditions)
 
-Rate read from Rakuten on 2026-12-28: 2%. Stores at their highest rate today: https://itsworththefee.com/rakuten-stores-at-highest-rate-today/
+Rate read from Rakuten on 2026-12-29: 2%. Stores at their highest rate today: https://itsworththefee.com/rakuten-stores-at-highest-rate-today/

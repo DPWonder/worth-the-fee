@@ -1,17 +1,18 @@
 # Stores at their highest Rakuten rate today, December 2026
 
 Source: https://itsworththefee.com/rakuten-stores-at-highest-rate-today/
-Rates read: 2026-12-28
+Rates read: 2026-12-29
 Publisher: Worth the Fee (independent; this page ends with a disclosed referral link)
 
-On December 28, 2026, 14 of 489 stores we read daily showed their highest Rakuten rate since Nov 24, 241 were below it and 234 never moved. "Highest" means the highest of our own daily readings since November 24, 2026, not the highest ever.
+On December 29, 2026, 14 of 489 stores we read daily showed their highest Rakuten rate since Nov 24, 241 were below it and 234 never moved. "Highest" means the highest of our own daily readings since November 24, 2026, not the highest ever.
 
-## At their highest reading on December 28, 2026
+## At their highest reading on December 29, 2026
 
 | Store | Rate | Lowest reading |
 |---|---|---|
 | McAfee | 95% | 30% |
 | Meta | 20% | 2% |
+| Maui Jim | 15% | 7.5% |
 | Best Buy | Up to 10% | Up to 6% |
 | e.l.f. Cosmetics | 10% | 5% |
 | The Bouqs | 8.5% | 4% |
@@ -21,7 +22,6 @@ On December 28, 2026, 14 of 489 stores we read daily showed their highest Rakute
 | Avis | 5% | 2.5% |
 | Budget | 5% | 2.5% |
 | Callaway Golf | 5% | 3% |
-| Dansko | 5% | 2% |
 | Vera Bradley | 3% | 2% |
 | Windsor | 3% | 2% |
 
@@ -44,7 +44,6 @@ On December 28, 2026, 14 of 489 stores we read daily showed their highest Rakute
 | LensCrafters | 8% | 15% (Nov 30) |
 | Priceline | Up to 8% | Up to 10% (Dec 1) |
 | Ray-Ban | Up to 8% | Up to 25% (Nov 30) |
-| Maui Jim | 7.5% | 10% (Dec 14) |
 | 1-800-PetMeds | 6% | 15% (Dec 13) |
 | Foot Locker | 6% | 20% (Dec 18) |
 | Hydro Flask | 6% | 10% (Dec 26) |
@@ -55,6 +54,7 @@ On December 28, 2026, 14 of 489 stores we read daily showed their highest Rakute
 | Woot | Up to 6% | Up to 12% (Dec 6) |
 | Brilliant Earth | Up to 5% | Up to 10% (Dec 2) |
 | Canon | 5% | 10% (Dec 26) |
+| Estee Lauder | 5% | 15% (Nov 30) |
 | IHG | Up to 5% | 15% (Nov 30) |
 | Nectar | 5% | 10% (Dec 7) |
 | Patagonia | 5% | 7% (Dec 18) |
@@ -92,7 +92,6 @@ On December 28, 2026, 14 of 489 stores we read daily showed their highest Rakute
 | Crocs | 3% | 22% (Dec 19) |
 | CVS | 3% | 12% (Nov 29) |
 | Dermstore | 3% | 20% (Nov 30) |
-| Estee Lauder | 3% | 15% (Nov 30) |
 | Expedia | Up to 3% | Up to 15% (Nov 30) |
 | Florsheim | 3% | 6% (Dec 18) |
 | Hanes | 3% | 10% (Dec 14) |
@@ -157,6 +156,7 @@ On December 28, 2026, 14 of 489 stores we read daily showed their highest Rakute
 | Cole Haan | 2% | 15% (Nov 30) |
 | Columbia | 2% | 22% (Dec 5) |
 | Cricut | 2% | 10% (Dec 14) |
+| Dansko | 2% | 5% (Dec 28) |
 | Design Within Reach | 2% | 10% (Dec 14) |
 | Dick's Sporting Goods | Up to 2% | 12% (Nov 27) |
 | Disney Store | 2% | 15% (Nov 30) |

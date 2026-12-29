@@ -1,7 +1,7 @@
 # Rakuten's own $50 bonus (rakuten.com/50): the extension and 3 purchases of $25
 
 Source: https://itsworththefee.com/rakuten-50-extension-bonus-3-purchases/
-Facts checked: 2026-12-28
+Facts checked: 2026-12-29
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
 On December 28, 2026, as on December 6, Rakuten's own page at rakuten.com/50 offered a new member a $50 bonus for installing the Rakuten browser extension and making 3 purchases of $25 or more, which is at least $75 of spending. The page gives the first 30 days as the time limit; the bonus terms it links to give 45 days. It is a separate offer from the $50 through a member's referral link, which has no number of orders to reach, and Rakuten's terms say the two cannot be combined.
@@ -71,7 +71,7 @@ All three ways to get a Rakuten sign-up bonus are side by side on [the Rakuten s
 ## Quick answers
 
 **What is the rakuten.com/50 offer?**
-Read December 28, 2026: a $50 bonus for a new member who installs Rakuten's browser extension and makes 3 purchases of $25 or more.
+Read December 29, 2026: a $50 bonus for a new member who installs Rakuten's browser extension and makes 3 purchases of $25 or more.
 
 **How long do you have to make the 3 purchases?**
 The page says within your first 30 days; the bonus terms it links to say within 45 days of sign up. Which applies is not confirmed.

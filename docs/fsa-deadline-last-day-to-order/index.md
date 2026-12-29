@@ -4,7 +4,7 @@ Source: https://itsworththefee.com/fsa-deadline-last-day-to-order/
 Facts checked: 2026-12-22
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-If your FSA money expires on December 31, 2026, the last day for an online order can come earlier. Walgreens takes orders paid with an FSA debit card until December 28. Like Target, it charges the card only once the order has shipped, so an order of the last days of December can be charged in January. Zenni charges it when the order is placed, and Warby Parker gives December 31 "at the very latest". The stores say so on their own pages, read December 22, 2026. Which day counts also depends on your plan: for 64 of the 75 plans and plan companies in the look-up below, the pages read do not say which day counts for an online order. For those it tells what is safe.
+If your FSA money expires on December 31, 2026, it is now too late for some online orders: at Walgreens the last day for an order paid with an FSA debit card was December 28. Target charges the card only once the order has shipped, so an order of the last days of December can be charged in January. Zenni charges it when the order is placed, and Warby Parker gives December 31 "at the very latest". The stores say so on their own pages, read December 22, 2026. Which day counts also depends on your plan: for 64 of the 75 plans and plan companies in the look-up below, the pages read do not say which day counts for an online order. For those it tells what is safe. What you take home from a shop is paid for and handed over on the same day.
 
 This page is information, not financial advice, and not tax advice. No link on it pays this site. Other pages here, some of them linked below, have referral links: the person who runs this site gets a bonus when somebody joins Rakuten or another cash back site through them.
 
@@ -99,7 +99,7 @@ For one plan and one store: https://itsworththefee.com/fsa-deadline-last-day-to-
 
 | Store | Last day it names | When it charges the card |
 |---|---|---|
-| Walgreens | December 28 | Once the order has shipped |
+| Walgreens | December 28 (passed) | Once the order has shipped |
 | Target | None | Once the item has shipped |
 | CVS | None | Credit cards once the order has shipped; FSA cards: not stated |
 | Zenni | December 31 | When the order is placed |
@@ -165,13 +165,13 @@ FSAFEDS is the FSA program for federal employees (not at the Postal Service) and
 - **At Target, mostly no.** Its pharmacy, over-the-counter medicine, optical items and household essentials are on Rakuten's list of what earns nothing there.
 - **In a shop, no.** Rakuten's help page lists FSA and HSA cards among those that cannot be linked for [in-store cash back](/rakuten-in-store-cash-back-how-it-works/).
 
-An order paid with your own card, and claimed from the FSA afterwards if the plan takes claims, is an ordinary order for a cash back site. At Walgreens the code FSA25 takes 25% off regular priced eligible items. That is worth more than 2% back, but a code Rakuten does not list may void the cash back, and with it a new member's $50 bonus. So use the code there and start the bonus with another order.
+An order paid with your own card, and claimed from the FSA afterwards if the plan takes claims, is an ordinary order for a cash back site. At Walgreens the code FSA25 takes 25% off regular priced eligible items. That is worth more than 2% back, but a code Rakuten does not list may void the cash back, and with it a new member's $50 bonus. With money good beyond December 31, use the code if it still works, and start the bonus with another order.
 
 ## What a $200 order brings somebody new to both sites
 
 Somebody who joins through a member's link gets one bonus at each site: at Rakuten $50 after $50 of qualifying purchases within 90 days, at BeFrugal $10 once $10 of cash back is earned within 365 days. The table adds it to the cash back on a $200 order paid with your own card. An order can go through one site only, and either bonus is paid weeks or months later. How each works: [Rakuten's bonus](/rakuten-50-bonus-how-it-works/) and [BeFrugal's](/befrugal-sign-up-bonus-how-it-works/).
 
-| At the rates of December 28 | A new Rakuten member gets | A new BeFrugal member gets |
+| At the rates of December 29 | A new Rakuten member gets | A new BeFrugal member gets |
 |---|---|---|
 | LensCrafters | $66 (at 8%) | depends on the item (up to 8%) |
 | 1-800 Contacts, contact lenses | $58 (at 4%) | $2 (at 1%) |
@@ -187,7 +187,7 @@ Prescriptions earn nothing at CVS and Walgreens through Rakuten, nor do COVID-19
 ## Quick answers
 
 **What is the last day to order from Walgreens with an FSA card in 2026?**
-December 28, 2026, for FSA money that expires on December 31. Walgreens charges the card only once the order has shipped.
+It was December 28, 2026, for FSA money that expires on December 31. Walgreens charges the card only once the order has shipped.
 
 **Does FSA money roll over from 2026 to 2027?**
 Up to $680 can, if your plan has a carryover and you stay in the job. At FSAFEDS, at the Postal Service and in Minnesota's state plan it moves only for people who signed up for 2027; in New York's, Iowa's and South Carolina's it moves for the others too.

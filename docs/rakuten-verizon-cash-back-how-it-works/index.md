@@ -1,13 +1,13 @@
 # Rakuten Verizon cash back: does it work, and what is excluded?
 
 Source: https://itsworththefee.com/rakuten-verizon-cash-back-how-it-works/
-Rate read from Rakuten: 2026-12-28
+Rate read from Rakuten: 2026-12-29
 Facts checked: 2026-12-27
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On December 28, 2026, Rakuten's page for Verizon showed up to $75 cash back (the same since Dec 26; before that, up to $100). BeFrugal's page for Verizon showed up to $150 cash back the same morning.
+On December 29, 2026, Rakuten's page for Verizon showed up to $75 cash back (the same since Dec 26; before that, up to $100). BeFrugal's page for Verizon showed up to $150 cash back the same morning.
 
-Yes, but only for certain orders. Upgrades, bring-your-own-device orders, prepaid service, accessories and orders placed by phone or chat earn nothing. On 17 of 35 mornings read since November 24, the rate was higher than on December 28, 2026 (up to $75): the highest was up to $150 (November 30), the most recent up to $100 (December 25).
+Yes, but only for certain orders. Upgrades, bring-your-own-device orders, prepaid service, accessories and orders placed by phone or chat earn nothing. On 17 of 36 mornings read since November 24, the rate was higher than on December 29, 2026 (up to $75): the highest was up to $150 (November 30), the most recent up to $100 (December 25).
 
 This page is information, not financial advice. Rates change daily, so check the store page on Rakuten on the day you buy. For this morning's headline rate at other stores, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
@@ -86,7 +86,7 @@ The page also describes Verizon's trade-in program and switching offers. The ter
 ## Quick answers
 
 **How much does Rakuten pay at Verizon?**
-Up to $75 on December 28, 2026. It was higher on 17 of 35 mornings read since November 24: the highest was up to $150 (November 30), the most recent up to $100 (December 25). It is a flat amount per order for new phone service, not a percentage.
+Up to $75 on December 29, 2026. It was higher on 17 of 36 mornings read since November 24: the highest was up to $150 (November 30), the most recent up to $100 (December 25). It is a flat amount per order for new phone service, not a percentage.
 
 **Do phone upgrades earn Rakuten cash back at Verizon?**
 No. Contract renewals, which the terms call upgrades, are on the excluded list.

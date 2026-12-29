@@ -4,9 +4,9 @@
  "license": "https://creativecommons.org/licenses/by/4.0/",
  "credit_as": "Source: Worth the Fee (itsworththefee.com)",
  "how_read": "Once a day, at about 5 AM Pacific, a script reads each public page and records what it shows.",
- "date_read": "2026-12-28",
+ "date_read": "2026-12-29",
  "rakuten_store_rates": {
-  "date_read": "2026-12-28",
+  "date_read": "2026-12-29",
   "page": "https://itsworththefee.com/rakuten-cash-back-rates-today-by-store/",
   "history": "https://itsworththefee.com/data/rakuten-rates.csv",
   "rates": {
@@ -125,7 +125,7 @@
    "Cuisinart": "3%",
    "Cupshe": "None",
    "CVS": "3%",
-   "Dansko": "5%",
+   "Dansko": "2%",
    "David's Bridal": "None",
    "Dell": "2%",
    "Dell Outlet": "None",
@@ -156,7 +156,7 @@
    "Eileen Fisher": "2%",
    "Enterprise": "None",
    "Epson": "2%",
-   "Estee Lauder": "3%",
+   "Estee Lauder": "5%",
    "Etsy": "1%",
    "Everlane": "2%",
    "Expedia": "Up to 3%",
@@ -282,7 +282,7 @@
    "Marmot": "2.5%",
    "Marriott": "3%",
    "Mattress Firm": "Up to 4%",
-   "Maui Jim": "7.5%",
+   "Maui Jim": "15%",
    "Maurices": "2%",
    "McAfee": "95%",
    "Mejuri": "2%",
@@ -514,25 +514,31 @@
    "Zwilling": "1.5%"
   },
   "stores_read": 502,
-  "compared_with": "2026-12-27",
-  "rose": [],
-  "fell": [
+  "compared_with": "2026-12-28",
+  "rose": [
    {
-    "store": "Sperry",
-    "from": "6%",
-    "to": "2%"
+    "store": "Maui Jim",
+    "from": "7.5%",
+    "to": "15%"
    },
    {
-    "store": "Tory Burch",
-    "from": "10%",
-    "to": "6%"
+    "store": "Estee Lauder",
+    "from": "3%",
+    "to": "5%"
    }
   ],
-  "unchanged": 488,
+  "fell": [
+   {
+    "store": "Dansko",
+    "from": "5%",
+    "to": "2%"
+   }
+  ],
+  "unchanged": 487,
   "changes_page": "https://itsworththefee.com/rakuten-cash-back-rate-changes-today/"
  },
  "rakuten_promotions": {
-  "date_read": "2026-12-28",
+  "date_read": "2026-12-29",
   "page": "https://itsworththefee.com/is-rakuten-having-a-sale-today/",
   "page_read": "https://www.rakuten.com/f/promotion",
   "headline": "Shop extra Cash Back for a limited time",
@@ -540,7 +546,7 @@
   "end_date_stated": ""
  },
  "chase_sapphire_welcome_offers": {
-  "date_read": "2026-12-28",
+  "date_read": "2026-12-29",
   "page": "https://itsworththefee.com/chase-sapphire-bonus-today/",
   "offers": [
    {
@@ -560,7 +566,7 @@
   ]
  },
  "befrugal_store_rates": {
-  "date_read": "2026-12-28",
+  "date_read": "2026-12-29",
   "page": "https://itsworththefee.com/rakuten-vs-befrugal-rates-today/",
   "history": "https://itsworththefee.com/data/befrugal-rates.csv",
   "how_read": "The rate on each store's public page on befrugal.com; 'Up to' is recorded when the page says it. At most stores that is the rate of a new member's first order, on up to $120 of it; rate_for_every_order has what every order earned that day by the terms behind the page (the standard rate; at a few stores one for that day only), which is the one to compare with Rakuten's.",
@@ -724,7 +730,7 @@
    "L'Occitane": "7.5%",
    "L.L.Bean": "8.0%",
    "La-Z-Boy": "9.0%",
-   "Lancome": "1.2%",
+   "Lancome": "2.0%",
    "Lands' End": "9.0%",
    "Lane Bryant": "7.0%",
    "LEGO": "8.0%",
@@ -795,7 +801,7 @@
    "Rosetta Stone": "12.0%",
    "Rothy's": "9.0%",
    "Saatva": "8.0%",
-   "Saks Fifth Avenue": "11.0%",
+   "Saks Fifth Avenue": "10.0%",
    "Saks Off 5th": "None",
    "Sally Beauty": "7.0%",
    "Sam Edelman": "Up to 12.0%",
@@ -1050,7 +1056,7 @@
    "L'Occitane": "2.5%",
    "L.L.Bean": "3%",
    "La-Z-Boy": "4%",
-   "Lancome": "1.2%",
+   "Lancome": "2.0%",
    "Lands' End": "4%",
    "Lane Bryant": "2%",
    "LEGO": "3%",
@@ -1121,7 +1127,7 @@
    "Rosetta Stone": "7%",
    "Rothy's": "4%",
    "Saatva": "3%",
-   "Saks Fifth Avenue": "6%",
+   "Saks Fifth Avenue": "10.0%",
    "Saks Off 5th": "None",
    "Sally Beauty": "2%",
    "Sam Edelman": "Up to 7%",

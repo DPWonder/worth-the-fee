@@ -1,16 +1,16 @@
 # Rakuten cash back calculator for 500 stores
 
 Source: https://itsworththefee.com/cash-back-calculator/
-Rates read: 2026-12-28
+Rates read: 2026-12-29
 Publisher: Worth the Fee (independent; the page has disclosed referral links)
 
-Type a store and an amount: the cash back at Rakuten's rate of December 28, 2026, the sum for a new member who joins by March 31, and what earns nothing.
+Type a store and an amount: the cash back at Rakuten's rate of December 29, 2026, the sum for a new member who joins by March 31, and what earns nothing.
 
 Your own order can stand in the address of this page: [itsworththefee.com/cash-back-calculator/?store=Old+Navy&amount=120](https://itsworththefee.com/cash-back-calculator/?store=Old+Navy&amount=120) opens with $120 at Old Navy, and the store and the amount in it can be changed.
 
 ## How the sum is made
 
-The rate is the one on Rakuten's public page for the store. We open these pages once a day, signed out, and the box names the day; the newest reading is of December 28, 2026. Your amount times that rate is the cash back, rounded to the cent. Put in what you pay for the items of an online order: taxes and shipping earn nothing.
+The rate is the one on Rakuten's public page for the store. We open these pages once a day, signed out, and the box names the day; the newest reading is of December 29, 2026. Your amount times that rate is the cash back, rounded to the cent. Put in what you pay for the items of an online order: taxes and shipping earn nothing.
 
 "Up to" is the highest rate on the store's list, and most items earn less. Where we have read that list, the box gives the lowest and the highest sum.
 
@@ -42,7 +42,7 @@ This page is information, not financial advice.
 
 The sum is for a member. "Up to" means that most items earn less.
 
-| Store | Rakuten's rate, December 28 | What $100 brings |
+| Store | Rakuten's rate, December 29 | What $100 brings |
 |---|---|---|
 | 1-800 Contacts | 4% | $4.00 |
 | 1-800-Flowers | 2% | $2.00 |
@@ -159,7 +159,7 @@ The sum is for a member. "Up to" means that most items earn less.
 | Cuisinart | 3% | $3.00 |
 | Cupshe | no cash back | nothing |
 | CVS | 3% | $3.00 |
-| Dansko | 5% | $5.00 |
+| Dansko | 2% | $2.00 |
 | David's Bridal | no cash back | nothing |
 | Dell | 2% | $2.00 |
 | Dell Outlet | no cash back | nothing |
@@ -191,7 +191,7 @@ The sum is for a member. "Up to" means that most items earn less.
 | Eileen Fisher | 2% | $2.00 |
 | Enterprise | no cash back | nothing |
 | Epson | 2% | $2.00 |
-| Estee Lauder | 3% | $3.00 |
+| Estee Lauder | 5% | $5.00 |
 | Etsy | 1% | $1.00 |
 | Everlane | 2% | $2.00 |
 | Expedia | up to 3% | up to $3.00 |
@@ -318,7 +318,7 @@ The sum is for a member. "Up to" means that most items earn less.
 | Marmot | 2.5% | $2.50 |
 | Marriott | 3% | $3.00 |
 | Mattress Firm | up to 4% | up to $4.00 |
-| Maui Jim | 7.5% | $7.50 |
+| Maui Jim | 15% | $15.00 |
 | Maurices | 2% | $2.00 |
 | McAfee | 95% | $95.00 |
 | Mejuri | 2% | $2.00 |
