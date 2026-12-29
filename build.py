@@ -4405,12 +4405,15 @@ def short_title(title, path):
         # Capital One Shopping referral link page regained " | Worth the Fee" the moment it was protected).
         # The same holds for a title cut at its colon before protection (owner review 2026-12-07: the Capital One
         # Shopping vs-directly page was protected with its colon-cut title).
-        shape = lambda x: fingerprint(re.sub(r"\d+", "#", x))
+        # The month may have turned since (2026-12-29: "January 2027" in the title of that same page would have brought the ending back and
+        # stopped the publish on January 1), so the kept title is looked for under every month's name.
+        months = [date(2026, m, 1).strftime("%B") for m in range(1, 13)]
+        shapes = lambda x: {fingerprint(re.sub(rf"\b(?:{'|'.join(months)})\b(?= #)", m, re.sub(r"\d+", "#", x))) for m in months} | {fingerprint(re.sub(r"\d+", "#", x))}
         t = title.removesuffix(f" | {NAME}")
         cands = [t] + [t.split(sep, 1)[0] for sep in (": ", " - ", " — ") if 25 <= len(t.split(sep, 1)[0]) <= 65]
-        if want != fingerprint("") and shape(title) != want:
+        if want != fingerprint("") and want not in shapes(title):
             for c in cands:
-                if shape(c) == want:
+                if want in shapes(c):
                     return c
         return title
     t = title.removesuffix(f" | {NAME}")
