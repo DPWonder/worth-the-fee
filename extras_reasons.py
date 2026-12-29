@@ -9,6 +9,7 @@ This morning's box (extras_storeorder.py) speaks to the order somebody has in ha
   over     a sale that has ended: the bonus for new members has not
   rates    the average rate, and how long rates last (never the page with every store's rate: NEVER)
   terms    what is excluded, gift cards, a return, an order placed without Rakuten: what to do on the next order
+  second   somebody who has Rakuten already (when it pays, where an order shows up, how the money comes): BeFrugal as a second site, with how often it pays more today
   points   somebody who holds an Amex card: Rakuten can pay the cash back as points
 and one line of plain text, counted as checklist_open: the pages about one card credit lead to the 2027 checklist.
 The boxes are built in the browser only: title, heading, short answer and every other word of the page stay as they are. A page that has this morning's box, a paused link or its own
@@ -23,7 +24,7 @@ import extras_tools as x
 import next_terms
 
 ON = True
-USE = {"kind", "compare", "nopay", "trip", "asking", "over", "rates", "terms", "points", "checklist"}
+USE = {"kind", "compare", "nopay", "trip", "asking", "over", "rates", "terms", "second", "points", "checklist"}
 ANSWER = re.compile(r'<div class="answer">.*?</div>', re.S)
 QUICK = re.compile(r'<p class="minicta quickjoin">(?:(?!</p>).)*</p>', re.S)
 CTA = re.compile(r'<p class="minicta[^"]*">(?:(?!</p>).)*</p>(?:\s*<p class="(?:fine pairnote|calclink)">(?:(?!</p>).)*</p>)*', re.S)   # the card button with its small print, which stays with it
@@ -63,6 +64,8 @@ TERMS = {
     "rakuten-cash-back-if-you-return-a-gift": ("Sent it back and buying something else, and new to Rakuten?", "An order you return does not count toward the bonus. "),
     "rakuten-forgot-to-activate-cash-back": ("Not a member yet? Join before the next order.", "An order placed before joining does not count. "),
 }
+MEMBERS = """rakuten-when-do-you-get-paid rakuten-how-long-until-purchase-shows-up does-rakuten-cash-back-expire rakuten-app-vs-browser-extension
+rakuten-big-fat-check-vs-paypal rakuten-link-card-for-in-store-cash-back is-rakuten-cash-back-taxable""".split()
 LONGER = {"Samsung", "Shein", "Temu", "Kate Spade"} | so.FIRST   # their comparison pages give a rate for some items or some customers only: no box in one sentence says that rightly
 ASKING = {   # the page's own answer in a few words, then the offer
     "rakuten-who-can-join-age-and-country-rules": "18 or older, living in the 50 states or Washington D.C. and new to Rakuten? You can join today.",
@@ -110,7 +113,7 @@ def place():
     day = s["day"].rsplit(",", 1)[0]
     stores = {st[1]: st for st in json.loads((b.OUT / "data" / "search.json").read_text())["stores"]}
     group = {r["store"]: r["category"] for r in csv.DictReader((b.ROOT / "research" / "store-categories.csv").open())}
-    done = {k: [] for k in ("kind", "compare", "nopay", "trip", "asking", "over", "rates", "terms", "points", "checklist")}
+    done = {k: [] for k in ("kind", "compare", "nopay", "trip", "asking", "over", "rates", "terms", "second", "points", "checklist")}
 
     def read(slug):
         f = b.OUT / slug / "index.html"
@@ -186,6 +189,12 @@ def place():
         put(slug, "rates", box("rates", f"<strong>{lead}</strong> " + offer % (" on top of the cash back", ", and one order at a store that pays can be enough"), f"{end}, then open the store from Rakuten. {later}"))
     for slug, (lead, mind) in TERMS.items():
         put(slug, "terms", box("terms", f"<strong>{lead}</strong> " + offer % (" on top of the cash back", ", and one order can be enough"), mind.replace("{spend}", s["spend"]) + f"{end}. {later}"))
+
+    m = re.search(r"at \d+ of the (\d+) stores this site reads on both; BeFrugal was higher at (\d+)", text(read("stores-where-rakuten-beats-befrugal-today")))
+    if m and "befrugal" not in down and bf_same:
+        for slug in MEMBERS:
+            put(slug, "second", box("second", f"<strong>Have Rakuten already? Look at BeFrugal too: on {day} it paid the higher rate at {m[2]} of {m[1]} stores.</strong> Joining is free. New there? {BF} {OURS}",
+                                    'One order earns at one of the two, so compare before you buy: <a href="/rakuten-vs-befrugal-rates-today/">both rates by store</a>.', up=False, go="befrugal", button="Join BeFrugal"))
 
     for slug in HOLDERS:
         put(slug, "points", box("points", "<strong>Does your Amex card earn Membership Rewards points? Rakuten can pay your cash back in them.</strong> New to Rakuten? " + offer % (" once you qualify", ""),
