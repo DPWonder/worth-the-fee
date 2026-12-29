@@ -30,6 +30,15 @@ FIRST = {"Blue Apron", "NordVPN", "McAfee", "Norton"}   # cash back only on a cu
 SAY = {"Best Buy": "Apple products and game consoles earn nothing, and laptops may not (Rakuten's page says both)"}   # shorter than the stored terms
 
 
+PRODUCTS = {   # pages about one product: what somebody is buying, and what the page itself says earns nothing
+    "rakuten-dyson-airwrap-cash-back-which-store": ("a Dyson Airwrap", "Refurbished items, parts and accessories earn nothing at Dyson."),
+    "rakuten-ray-ban-oakley-meta-glasses-cash-back": ("Meta glasses", "At Oakley the part paid by vision insurance earns nothing, and a code not listed on Rakuten may void the cash back."),
+    "rakuten-laptop-cash-back-dell-hp-lenovo": ("a laptop", "Outlet stores, business stores, warranties and orders with an outside coupon code are mostly excluded."),
+    "rakuten-vacuum-cash-back-dyson-irobot-shark": ("a vacuum", "At Dyson, parts, accessories and refurbished machines earn nothing."),
+    "rakuten-kitchenaid-mixer-cash-back-kitchen-gifts": ("a stand mixer", "At KitchenAid, major appliances, gift cards and extended warranties earn nothing."),
+}
+
+
 def _not(store, text, terms):
     """What does not count there, in the words the page itself uses: Rakuten's terms as this site stored them, else the page's own sentence when it is short enough."""
     if SAY.get(store) or terms.get(store):
@@ -45,6 +54,13 @@ def words(store, rate, s, nots):
     return (f"<strong>{'First order' if store in FIRST else 'Buying'} at {name} and new to Rakuten?</strong> Join through this link and Rakuten pays a {s['now']} bonus on top of {has} (read {day}); you need {s['spend']} of qualifying purchases within {s['window']}, and one order can be enough. "
             "Referral link: we earn if you sign up.",
             f"{nots} Join by {s['last']}, then open {name} from Rakuten. The bonus is paid later, not at checkout.")
+
+
+def product(what, nots, s):
+    """The same box on a page about one product, which more than one store sells: no store's name and no rate."""
+    return (f"<strong>Buying {what} and new to Rakuten?</strong> Join through this link and Rakuten pays a {s['now']} bonus on top of the cash back; you need {s['spend']} of qualifying purchases within {s['window']}, and one order can be enough. "
+            "Referral link: we earn if you sign up.",
+            f"{nots} Join by {s['last']}, then open the store from Rakuten. The bonus is paid later, not at checkout.")
 
 
 def place():
@@ -70,4 +86,12 @@ def place():
             continue
         f.write_text(page[:m.end()] + JS % (_js(store), *map(_js, words(store, rate, s, _not(store, text, terms)))) + page[m.end():])
         n += 1
-    return f"{n} store pages" + (f", the old box stays on {len(none)} (a first order there does not count for sure, or no cash back today)" if none else "")
+    some = 0
+    for slug, (what, nots) in PRODUCTS.items():
+        f = b.OUT / slug / "index.html"
+        page = f.read_text() if f.exists() else ""
+        m = BOX.search(page)
+        if m and "a.parentNode.insertBefore(q,a)" not in page and re.findall(r'data-go="([a-z]+)"', m.group(2)) == ["rakuten"]:
+            f.write_text(page[:m.end()] + JS % ('""', *map(_js, product(what, nots, s))) + page[m.end():])
+            some += 1
+    return f"{n} store pages, {some} of {len(PRODUCTS)} product pages" + (f", the old box stays on {len(none)} (a first order there does not count for sure, or no cash back today)" if none else "")

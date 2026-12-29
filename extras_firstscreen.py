@@ -6,13 +6,14 @@ browser only: in the page's own text it stays where it was, so what assistants a
 position "first". Nothing moves while the box names a paused link. Undo: ON = False (the January page then loses its short box as well)."""
 import re
 
+import extras_storeorder
 import extras_tools as x
 
 ON = True
 # only pages whose reader came for this bonus; the comparing page is left out: there the answer names a larger bonus than ours, so the answer comes first
 PAGES = ("rakuten-referral-link-december-2026", "rakuten-sign-up-bonus-december-2026", "rakuten-sign-up-bonus-january-2027", "is-the-rakuten-50-bonus-real",
          "rakuten-50-bonus-how-it-works", "when-does-the-rakuten-50-bonus-offer-end", "rakuten-refer-a-friend-what-both-people-get")
-NEEDS_BOX = ("rakuten-sign-up-bonus-january-2027",) if ON else ()   # its own button is near enough to the answer for quick_join, but 1,379 pixels down a phone
+NEEDS_BOX = (("rakuten-sign-up-bonus-january-2027",) if ON else ()) + (tuple(extras_storeorder.PRODUCTS) if extras_storeorder.ON else ())   # its own button is near enough to the answer for quick_join, but 1,379 pixels down a phone
 MOVE = ("<script>(function(){var q=document.querySelector('.quickjoin'),a=document.querySelector('.answer');if(!q||!a)return;a.parentNode.insertBefore(q,a);"
         "q.style.margin='0 0 18px';var b=q.querySelector('a[data-go]');if(b)b.setAttribute('data-pos','first')})()</script>")
 BOX = re.compile(r'(<div class="answer">.*?</div>)(<p class="minicta quickjoin">(?:(?!</p>).)*</p>)', re.S)
