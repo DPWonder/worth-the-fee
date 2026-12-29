@@ -46,6 +46,7 @@ import extras_turbo
 import extras_button
 import extras_firstorder
 import extras_paused
+import extras_twoways
 import extras_saleday
 import next_terms
 import raises
@@ -6929,6 +6930,7 @@ b.addEventListener('click',function(){{try{{localStorage.setItem('wtf_noga','1')
     print(f"What do you want to do, home page: {extras_ways.place()}")   # after every sentence on the home page stands
     print(f"Button: {extras_saleday.button_up()}")
     print(f"Paused link: {extras_paused.place({k: LINK_DOWN[k] for k in PAUSED})}")
+    print(f"Two ways on the join pages of the paused link: {extras_twoways.place(PAUSED)}")
     print(f"Somebody who joined lately reads that the bonus still counts: {recent_joiner(LINK_DOWN)} pages")
     print(f"First order: {extras_firstorder.place()}")   # last: it only adds one script to pages that carry a Rakuten button
     # the pages whose built HTML differs from the copy last published: the only ones search engines are told about

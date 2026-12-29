@@ -211,12 +211,13 @@
           var k = a.getAttribute('data-go'), w = ((a.closest && a.closest('.minicta')) || a.parentElement).textContent;
           m = k == 'rakuten' ? w.match(/offered (\$\d+) to a new member [^;]*?spends (\$\d+) on qualifying/)
             : k == 'capitaloneshopping' ? w.match(/gave (\$\d+ in rewards) to a new user [^;]*?spends at least (\$\d+) /) : null;
+          if (!m && k == 'rakuten') m = w.match(/pays a (\$\d+) bonus .*?you need (\$\d+) of qualifying/);   /* the box with two ways (extras_twoways.py) */
           if (m) say = m[1] + ' after ' + m[2] + (k == 'rakuten' ? ' of qualifying purchases' : ' of purchases');
         }
         /* Capital One Shopping pays nothing without its browser extension (owner 2026-12-22): the bar names that step too, and that no Android phone can add it */
         if (a.getAttribute('data-go') == 'capitaloneshopping') say = say.replace(/^(\$\d+ in rewards) after (\$\d+) of purchases$/, '$1: add its extension (computer or iPhone), spend $2');
         /* a page about a program whose link is paused: say why another program's button stands here (owner 2026-12-28, extras_paused.py) */
-        s.textContent = (a.getAttribute('data-pos') == 'paused' && say ? 'Our Capital One Shopping link is paused. Rakuten is open: ' : '') + (say ? say + '. ' : '') + 'Referral link: we earn.';
+        s.textContent = (/^(paused|two)$/.test(a.getAttribute('data-pos')) && say ? 'Our Capital One Shopping link is paused. Rakuten is open: ' : '') + (say ? say + '. ' : '') + 'Referral link: we earn.';
         var x = document.createElement('button'); x.type = 'button'; x.setAttribute('aria-label', 'Close'); x.textContent = '×';
         x.onclick = function () { b.remove(); fit(); try { sessionStorage.setItem('wtf_bar_x', '1'); } catch (e) {} };
         b.appendChild(l); b.appendChild(s); b.appendChild(x); document.body.appendChild(b);
