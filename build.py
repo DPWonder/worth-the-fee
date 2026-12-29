@@ -47,6 +47,7 @@ import extras_honey
 import extras_need
 import extras_reach
 import extras_ways
+import extras_trip
 import extras_turbo
 import extras_button
 import extras_amexback
@@ -1068,6 +1069,7 @@ def live_tokens(text, where=""):
     text = extras_saleday.tokens(text, where)   # the stores of a sale day, by name (owner 2026-12-26)
     text = extras_newyear.tokens(text, where)   # which stores are at their highest rate since December 1, for the days around New Year (owner 2026-12-26)
     text = extras_need.tokens(text, where)   # sign-up bonuses without a bank account or a credit check (owner 2026-12-28)
+    text = extras_trip.tokens(text, where)   # which booking site for the hotel, the car, the tours and the flights (owner 2026-12-29)
     text = extras_turbo.tokens(text, where)   # TurboTax: what comes back on the federal fee at BeFrugal and at Rakuten (owner 2026-12-28)
     text = triple_today(text)
     text = terms_seen.tokens(text)   # the newest morning on which a store's terms were still the text a person compared with the page (owner 2026-12-23)
@@ -4939,7 +4941,7 @@ def google_keep(slug):
 # Owner 2026-12-28: pages rewritten for something that is about to be asked. The list of opened pages cannot know them yet, and a page closed to Google stands
 # neither in the sitemap nor in the addresses handed to Bing one by one (bing-submit.py). Out again when nobody has opened them by March 1. Undo: empty this set.
 GOOGLE_OPEN = {"rakuten-sign-up-bonus-january-2027", "rakuten-turbotax-cash-back-how-it-works", "sign-up-bonus-no-bank-account-no-credit-check",
-               "card-credits-checklist-2027"}
+               "card-credits-checklist-2027", "trip-cash-back-hotel-car-tours"}
 # Owner 2026-12-21 (the owner's order for every project, passed on by the operator: prune thin pages Google does not index): every page with
 # "referral" or "sign-up-bonus" in its address was let off the 28-day test below, so these near-copies stayed open to Google. Nobody
 # opened them from Nov 23 to Dec 20 (Google Analytics, any view), no assistant named them in our readings, and Google showed each under
@@ -5931,16 +5933,18 @@ def related_html(pg, pages, k=6):
             more += ('<p class="bykind">Read every morning: ' + " &middot; ".join(
                 f'<a href="{BASE}{p}">{esc(t)}</a>' for p, t in today_links) + ".</p>")
     if len(picks) < k:
-        df = {}
-        for p in pages:
+        df, old = {}, [p for p in pages if p["slug"] != extras_trip.SLUG]   # counted without the trip page: one more title had swapped two cards on the Amex Gold page
+        for p in old:
             for w in _title_words(p["title"]):
                 df[w] = df.get(w, 0) + 1
         mine, taken = _title_words(pg["title"]), {p["slug"] for p in picks} | {pg["slug"]}
-        score = lambda p: sum(math.log(len(pages) / df[w]) for w in mine & _title_words(p["title"]))
+        score = lambda p: sum(math.log(len(old) / df[w]) for w in mine & _title_words(p["title"]))
         if pg["slug"] not in EVENT_ENDS:
             taken |= {s for s, last in EVENT_ENDS.items() if last < date.today().isoformat()}
         if pg["slug"] == AMEX_NO_FEE and date.today().isoformat() < "2027-01-05":   # in the test of the Amex button, read January 4: until then its cards stay as they are
             taken.add(extras_nofee.SLUG)
+        if pg["slug"] not in extras_trip.CARD_ON or date.today().isoformat() < extras_trip.CARD_FROM:   # a page about pet food is no place for a trip; the travel pages are in a test until January 5
+            taken.add(extras_trip.SLUG)
         rest = sorted((p for p in pages if p["topic"] == pg["topic"] and p["slug"] not in taken), key=lambda p: (-score(p), p["slug"]))
         picks += rest[:k - len(picks)]
     if pg["slug"] in HOLD_CARDS and date.today().isoformat() < HOLD_CARDS_UNTIL:
@@ -6977,6 +6981,7 @@ b.addEventListener('click',function(){{try{{localStorage.setItem('wtf_noga','1')
     print(f"A reason to join for each kind of reader: {extras_reasons.place()}")   # after the box of the order in hand, which it leaves alone
     print(f"A way to pass the page on: {extras_passon.place()}")
     print(f"Tick boxes and calendar files of the 2027 credits: {extras_credits.place()}")
+    print(f"The trip sum: {extras_trip.place()}")
     print(f"Rakuten's last day moved, said under the answer: {extras_extended.place()}")   # after the join box, which looks for its place beside the answer
     print(f"Other cards behind the Amex link: {extras_amexback.place()}")
     print(f"The last day, kept by the reader: {extras_lastday.place()}")

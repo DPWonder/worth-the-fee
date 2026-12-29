@@ -1,0 +1,90 @@
+---
+title: "Which site pays the most cash back on a hotel, car and tours?"
+slug: trip-cash-back-hotel-car-tours
+description: "{{trip:desc}}"
+topic: rakuten
+cta: rakuten, befrugal
+checked: 2026-12-29
+---
+
+{{trip:lead}}
+
+This page is information, not financial advice. The rates come from each cash back site's own list for the booking site, read every morning. A rate can change within a day, and the one shown when you start the booking is the one that counts.
+
+## The rates behind the sum
+
+Percentages of what you pay before taxes and fees, or dollars, which the sum counts once for each booking. Read {{trip:day}}. BeFrugal's column has its standard rates, the ones every order earns.
+
+{{trip:hotel}}
+
+{{trip:car}}
+
+{{trip:tours}}
+
+{{trip:flight}}
+
+"None" means no rate, or no line of its own, that morning. {{trip:headline}} {{trip:first}}
+
+## Why one trip can take more than one site
+
+One order earns at one cash back site only: the store credits the last cash back link you came through. A trip is several orders, so the hotel can start at one site and the car at the other. That means two accounts, two payouts and more to keep track of. The line "With Rakuten alone" in the sum shows what it costs you to stay with one.
+
+## What the sum leaves out
+
+- **The price.** Cash back decides only between equal prices. Compare the full price with taxes and fees first.
+- **Hotel points and status.** At a chain hotel, a booking through another site usually earns neither. See [Rakuten on hotels and flights](/rakuten-hotels-flights-cash-back/).
+- **Hotel chains and vacation rentals.** Marriott, IHG and Vrbo have rates of their own: [every travel site we read](/rakuten-travel-cash-back-today/).
+- **Cars paid at pickup.** The tick takes out the rates we know to be for prepaid rentals only. At the other sites we have not read whether it matters how you pay, so look at the terms before you book.
+- **Packages and cruises.** Most sites list them at other rates.
+- **CheapOair at Rakuten.** Its page shows only an "up to" amount in dollars, without saying for what, so it is not used.
+- **Flights abroad.** {{trip:abroad}}
+
+## What can void the cash back
+
+- **Any change to the booking.** Rakuten's travel article says: "Any changes made to your reservation or booking will void Cash Back." If plans change, cancel and book again through Rakuten.
+- **Canceling.** Booking.com's terms at Rakuten say it plainly: only completed bookings are paid.
+- **A coupon code.** Priceline, Hotels.com and Expedia pay nothing at Rakuten on a booking with any coupon code. At BeFrugal, Booking.com and Expedia pay nothing with one, and neither does a Priceline hotel.
+- **"Pay Later" at Sixt.** Rakuten pays on prepaid rentals only.
+- **Taxes, fees and insurance at Priceline.** They earn nothing at either site.
+- **A click from another site in between.** The store credits the last link you came through, so compare prices first and open the booking site from the cash back site last.
+
+What each site leaves out is listed under the sum for the sites it names. For some of them we have read no terms, and it says so.
+
+## When the money comes
+
+After the trip, not after the booking. Rakuten's travel article, read December 23, 2026, says 6 to 17 weeks after the trip is complete; its payment page says 45 to 120 days after booking. Then it is paid on one of [four dates a year](/rakuten-when-do-you-get-paid/). BeFrugal's FAQ, read December 4, 2026, gives 30 to 90 days after a purchase; we have read no separate time for trips there.
+
+## Does the trip bring Rakuten's {{rkbonus:now}} for new members?
+
+Not confirmed. The offer asks for {{rkbonus:spend}} of qualifying purchases within {{rkbonus:window}} of joining, and no page of Rakuten's says whether a trip that is confirmed later still counts. So count on another order for it, something you would buy anyway: [what counts](/rakuten-bonus-qualifying-purchase-what-counts/).
+
+## Who should skip it
+
+- Your plans may still change.
+- You are working toward status at a hotel chain.
+- You book only a flight. A few dollars should not decide where you buy it.
+
+## Quick answers
+
+**Which booking site pays the most cash back on a hotel?**
+{{trip:hotels}} A rate can change within a day.
+
+**Can I use Rakuten for the hotel and BeFrugal for the car?**
+Yes. They are separate orders, and each one earns at the cash back site you started it from.
+
+**Is it better to book everything at one site?**
+{{trip:split}} A lower price for everything together can still beat it, so compare the full price.
+
+## Sources
+
+- [Worth the Fee: Rakuten rate readings (CSV)](https://itsworththefee.com/data/rakuten-rates.csv)
+- [Worth the Fee: BeFrugal rate readings (CSV)](https://itsworththefee.com/data/befrugal-rates.csv)
+- [Rakuten: How cash back on travel works](https://www.rakuten.com/help/article/how-cash-back-on-travel-works-360002117527)
+- [Rakuten: When will I get paid?](https://www.rakuten.com/help/article/when-will-i-get-paid-360002117667)
+- [The Points Guy: Expedia rewards guide](https://thepointsguy.com/guide/expedia-rewards-loyalty-programme), on hotel points and status
+- [Rakuten: Booking.com store page](https://www.rakuten.com/booking.com)
+- [Rakuten: Priceline store page](https://www.rakuten.com/priceline.com)
+- [Rakuten: Sixt store page](https://www.rakuten.com/shop/sixt)
+- [BeFrugal: Expedia store page](https://www.befrugal.com/store/expedia/)
+- [BeFrugal: Trip.com store page](https://www.befrugal.com/store/tripcom/)
+- [BeFrugal: Cash Back FAQ](https://www.befrugal.com/help/cashback/)
