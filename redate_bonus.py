@@ -18,6 +18,7 @@ import csv, re, sys, urllib.request
 from datetime import date
 from pathlib import Path
 
+import next_terms
 import program_offers as po
 import rates
 
@@ -181,12 +182,22 @@ PERIOD = ROOT / "research" / "rakuten-offer-period.csv"   # written by program_o
 PERIOD_END = "11:59 PM PT December 31, 2026"
 
 
+def period_ends():
+    """The ends under which the pages' sentences are true: December 31, and since December 28 the later day Rakuten names, because the build writes that day into
+    the same sentences (next_terms.py). Without the second one nine pages kept the reading of the day before (owner 2026-12-29)."""
+    s = next_terms.state()
+    return {PERIOD_END} | ({"11:59 PM PT " + s["last"]} if s and s["open"] else set())
+
+
 def period_today():
     """True when Rakuten's refer-a-friend page, read today, still gave 11:59 PM PT December 31, 2026 as the end of the
     offer period (owner 2026-12-21). From the row program_offers.py wrote this morning; one plain request only when
     today has no row."""
     got = period_from_file()
-    return got if got is not None else ("and ending " + PERIOD_END) in po.text(po.RAKUTEN)
+    if got is not None:
+        return got
+    t = po.text(po.RAKUTEN)
+    return any("and ending " + end in t for end in period_ends())
 
 
 def period_from_file():
@@ -195,7 +206,7 @@ def period_from_file():
     if PERIOD.exists():
         for r in csv.DictReader(PERIOD.open()):
             if r["date"] == today:
-                return r["ends_as_stated"] == PERIOD_END
+                return r["ends_as_stated"] in period_ends()
     return None
 
 

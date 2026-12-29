@@ -43,7 +43,7 @@ These five have terms of their own on Rakuten's pages. All five are for new memb
 | Welcome Boost bonus: Rakuten's home page, to visitors without an account (read December 22, 2026) | An extra 10% cash back, capped at $50 in total | Buy at stores showing the boost within the next 7 days |
 | $100 bonus: only where Rakuten shows it to some new members | $100 | Install the browser extension, then 3 qualifying purchases of $35 or more within 45 days |
 
-Who gets what: every row above is paid to the new member. The referral row also earns the referring member their own $50 refer-a-friend bonus ("Give and get unlimited $50 bonuses", Rakuten's referral page, December 28, 2026). The boost cap means the 10% extra stops adding up after $50 of boost, which takes $500 of purchases at a store showing the boost; the store's normal rate keeps paying above that. The referral bonus asks for $50 and pays $50 on its own, in any number of orders and with no extension. More on the $100 route: [the $100 Rakuten sign-up bonus](/is-there-a-100-rakuten-sign-up-bonus/).
+Who gets what: every row above is paid to the new member. The referral row also earns the referring member their own $50 refer-a-friend bonus ("Give and get unlimited $50 bonuses", Rakuten's referral page, December 29, 2026). The boost cap means the 10% extra stops adding up after $50 of boost, which takes $500 of purchases at a store showing the boost; the store's normal rate keeps paying above that. The referral bonus asks for $50 and pays $50 on its own, in any number of orders and with no extension. More on the $100 route: [the $100 Rakuten sign-up bonus](/is-there-a-100-rakuten-sign-up-bonus/).
 
 ## The two bonuses side by side
 
