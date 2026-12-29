@@ -301,7 +301,7 @@ def words(rows=None):
     else:
         opened = ("- Which last day Rakuten names next, and whether the amount stays. After the period that ended on September 30, 2026, its page still showed the old last day on "
                   "October 1; the new period was reported on October 2 and dated from October 1."
-                  + ("" if ahead else f"\n- What Rakuten counts for somebody who joins after {end} and before its page names a new last day. The amount on the page you join from is the one to go by."))
+                  + ("" if ahead else f"\n- What Rakuten counts for somebody who joins while its page names no new last day. The amount on the page you join from is the one to go by."))
     qa = (f"As read on {day}, {r['now']} after {r['spend']} of qualifying purchases within {window}, for a new member who joins through a member's link" + (f" by {end}." + ("" if up else " What Rakuten offers after that is not posted yet.") if ahead else
           f". The last day to join that Rakuten's page names, {end}, had passed, and no new last day was posted when it was read.") + was)
     if later or r["day"] >= FEBRUARY:

@@ -340,7 +340,7 @@ P = [
   "For some members who refer there was one. Upgraded Points (updated November 30, 2026) reported",
   "For some members who refer there was one. Upgraded Points (updated November 30, 2026) reported"),
  ("rakuten-referral-bonus-not-showing-ineligible", "| Offer dates | Sign-ups from October 1 to December 31, 2026 |",
-  "| Offer dates | Sign-ups from October 1 to December 31, 2026; the offer read {day} runs to {last} |",
+  "| Offer dates | Sign-ups up to {last}, as read on {day} (the offer before it: October 1 to December 31, 2026) |",
   "| Offer dates | Sign-ups from October 1 to December 31, 2026; still shown on {day}, with no new last day posted |"),
  ("rakuten-referral-link-vs-signing-up-directly", "offered a new member $50 after $50 of qualifying purchases within 90 days, shown through December 31.",
   "offered a new member $50 after $50 of qualifying purchases within 90 days; read again {day}, it gives {now} after {spend}, join by {last}.",

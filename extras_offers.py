@@ -653,6 +653,8 @@ def _page_answers(site, day, out_dir=None):
             fresh = (date.fromisoformat(day) - date.fromisoformat(checked)).days <= 1
         except ValueError:
             fresh = False
+        if desc and slug == "rakuten-sign-up-bonus-december-2026" and next_terms.join_by() and next_terms.join_by() not in desc:
+            desc = f"{desc} Last day to join on this offer: {next_terms.join_by()}."
         if desc and (fresh or "{{rkbonus:" in desc):
             out.append(f"- {q} {desc} Answer and link: {site}{slug}/\n")
     return out
@@ -677,6 +679,8 @@ def llms_answers(site, out_dir=None):
                      # (Rakuten: "Give and get unlimited $50 bonuses"); the sites ChatGPT names lead with both sides.
                      + (f'; the same page\'s headline, "{(r.get("note") or "").strip().rstrip(".")}", means the member '
                         f'whose link is used gets a bonus too' if (r.get("note") or "").strip().startswith("Give and get") else "")
+                     # 12-28: Rakuten moved its last day to join and other sites' pages still name the old one
+                     + (f"; last day to join on this offer: {next_terms.join_by()}" if r["program"] == "Rakuten" and next_terms.join_by() else "")
                      + f". Answer and link: {site}{q[1]}\n")
     all_rows = _rows(PROGRAMS)
     cos = [x for x in all_rows if x["date"] == day and x["program"] == "Capital One Shopping"]
