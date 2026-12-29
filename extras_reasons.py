@@ -6,6 +6,9 @@ This morning's box (extras_storeorder.py) speaks to the order somebody has in ha
   nopay    a store where Rakuten pays nothing today: the order that does bring the bonus stands elsewhere
   trip     a trip: joining before booking brings the cash back, another order brings the bonus
   asking   the questions people ask before they join (who can, is it free, is a card needed)
+  over     a sale that has ended: the bonus for new members has not
+  rates    the page with every store's rate, and how long rates last
+  terms    what is excluded, gift cards, a return, an order placed without Rakuten: what to do on the next order
   points   somebody who holds an Amex card: Rakuten can pay the cash back as points
 and one line of plain text, counted as checklist_open: the pages about one card credit lead to the 2027 checklist.
 The boxes are built in the browser only: title, heading, short answer and every other word of the page stay as they are. A page that has this morning's box, a paused link or its own
@@ -20,7 +23,7 @@ import extras_tools as x
 import next_terms
 
 ON = True
-USE = {"kind", "compare", "nopay", "trip", "asking", "points", "checklist"}
+USE = {"kind", "compare", "nopay", "trip", "asking", "over", "rates", "terms", "points", "checklist"}
 ANSWER = re.compile(r'<div class="answer">.*?</div>', re.S)
 QUICK = re.compile(r'<p class="minicta quickjoin">(?:(?!</p>).)*</p>', re.S)
 CTA = re.compile(r'<p class="minicta[^"]*">(?:(?!</p>).)*</p>(?:\s*<p class="(?:fine pairnote|calclink)">(?:(?!</p>).)*</p>)*', re.S)   # the card button with its small print, which stays with it
@@ -44,6 +47,21 @@ MIND = {
     "rakuten-stores-at-15-percent-cash-back-today": "Whether a trip counts is not confirmed. ",
 }
 TRIPS = {"rakuten-travel-cash-back-today", "rakuten-travel-sites-10-percent-or-more-today"}
+OVER = {
+    "rakuten-black-friday-cash-back-2026": "Black Friday", "rakuten-cyber-monday-cash-back-2026": "Cyber Monday", "rakuten-green-monday-cash-back-2026": "Green Monday",
+    "rakuten-free-shipping-day-2026": "Free Shipping Day", "rakuten-triple-cash-back-december-2026": "Triple Cash Back", "rakuten-holiday-big-deal-reveal-part-2-2026": "The Holiday Big Deal Reveal",
+    "rakuten-lego-cash-back-december-4-2026": "LEGO's December 4 rate",
+}
+RATES = {
+    "rakuten-cash-back-rates-today-by-store": "Your store pays today, and you are new to Rakuten?", "average-rakuten-cash-back-rate-today": "Buying at a store that pays today, and new to Rakuten?",
+    "how-long-has-each-rakuten-rate-lasted": "Buying while the rate holds, and new to Rakuten?", "how-long-do-rakuten-raised-rates-last": "Buying while a rate is up, and new to Rakuten?",
+}
+TERMS = {
+    "rakuten-exclusions-by-store": ("Your order is not on a store's excluded list, and you are new to Rakuten?", "What earns nothing does not count toward the bonus. "),
+    "rakuten-gift-cards-cash-back": ("A gift card to spend, and new to Rakuten?", "At some stores the part paid with a gift card earns nothing, so put {spend} of the order on your own card. "),
+    "rakuten-cash-back-if-you-return-a-gift": ("Sent it back and buying something else, and new to Rakuten?", "An order you return does not count toward the bonus. "),
+    "rakuten-forgot-to-activate-cash-back": ("Not a member yet? Join before the next order.", "An order placed before joining does not count. "),
+}
 LONGER = {"Samsung", "Shein", "Temu", "Kate Spade"} | so.FIRST   # their comparison pages give a rate for some items or some customers only: no box in one sentence says that rightly
 ASKING = {   # the page's own answer in a few words, then the offer
     "rakuten-who-can-join-age-and-country-rules": "18 or older, living in the 50 states or Washington D.C. and new to Rakuten? You can join today.",
@@ -91,7 +109,7 @@ def place():
     day = s["day"].rsplit(",", 1)[0]
     stores = {st[1]: st for st in json.loads((b.OUT / "data" / "search.json").read_text())["stores"]}
     group = {r["store"]: r["category"] for r in csv.DictReader((b.ROOT / "research" / "store-categories.csv").open())}
-    done = {k: [] for k in ("kind", "compare", "nopay", "trip", "asking", "points", "checklist")}
+    done = {k: [] for k in ("kind", "compare", "nopay", "trip", "asking", "over", "rates", "terms", "points", "checklist")}
 
     def read(slug):
         f = b.OUT / slug / "index.html"
@@ -157,6 +175,14 @@ def place():
 
     for slug, lead in ASKING.items():
         put(slug, "asking", box("asking", f"<strong>{lead}</strong> " + offer % (" once you qualify", ", and one order can be enough"), f"{end}. {later}"))
+
+    for slug, what in OVER.items():
+        put(slug, "over", box("over", f"<strong>{what} is over. The bonus for new members is not.</strong> " + offer % (" on top of today's rates", ", and one order at a store that pays can be enough"),
+                              f'{end}. {later} <a href="/rakuten-cash-back-rates-today-by-store/">Today\'s rates by store</a>'))
+    for slug, lead in RATES.items():
+        put(slug, "rates", box("rates", f"<strong>{lead}</strong> " + offer % (" on top of the cash back", ", and one order at a store that pays can be enough"), f"{end}, then open the store from Rakuten. {later}"))
+    for slug, (lead, mind) in TERMS.items():
+        put(slug, "terms", box("terms", f"<strong>{lead}</strong> " + offer % (" on top of the cash back", ", and one order can be enough"), mind.replace("{spend}", s["spend"]) + f"{end}. {later}"))
 
     for slug in HOLDERS:
         put(slug, "points", box("points", "<strong>Does your Amex card earn Membership Rewards points? Rakuten can pay your cash back in them.</strong> New to Rakuten? " + offer % (" once you qualify", ""),
