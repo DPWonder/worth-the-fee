@@ -4,7 +4,7 @@ Source: https://itsworththefee.com/rakuten-pays-you-to-open-a-credit-card/
 Facts checked: 2026-12-29
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-Yes. Rakuten's public credit card page, read signed out on December 28, 2026, listed 13 cards that earn cash back when a new account is approved. At the top of the list: Bank of America Premium Rewards, $325. Cards above the earlier amount Rakuten shows beside them: 7. Rakuten pays this itself, so on a bank's card it comes on top of the bank's own welcome offer. You need a Rakuten account that pays cash, not points, before you apply.
+Yes. Rakuten's public credit card page, read signed out on December 29, 2026, listed 13 cards that earn cash back when a new account is approved. At the top of the list: Bank of America Premium Rewards, $325. Cards above the earlier amount Rakuten shows beside them: 7. Rakuten pays this itself, so on a bank's card it comes on top of the bank's own welcome offer. You need a Rakuten account that pays cash, not points, before you apply.
 
 This page is information, not financial advice. The button on this page is this site's own refer-a-friend link to Rakuten; if you join through it and qualify, the person who runs this site also gets a $50 bonus from Rakuten. This site earns nothing from the card applications below.
 
@@ -32,7 +32,7 @@ Amounts differ from one account to another and change within days, as Doctor of 
 
 ## Is it high right now, or better to wait?
 
-On December 28, 2026 the top of Rakuten's list was Bank of America Premium Rewards, $325. Doctor of Credit keeps a dated log of these amounts: its newest entry, read on December 22, 2026, calls $350 for Citi Strata Elite and $275 for Citi Double Cash new all-time highs. The same cards stood at $325 and $255 in this site's reading of December 21, and at $300 and $225 in the log's entry of December 16. Its highest Bank of America entries include Travel Rewards at $400 on September 28 and Premium Rewards at $425 on October 6. Rakuten gives no end date, and the amounts can fall fast: in November one Frequent Miler reader saw the Citi cards go from $150 back to $50 from one day to the next, and on November 23 Doctor of Credit listed $145 to $175 again. The "earlier amount" in the table is the one Rakuten prints beside the new one, not last week's figure.
+On December 29, 2026 the top of Rakuten's list was Bank of America Premium Rewards, $325. Doctor of Credit keeps a dated log of these amounts: its newest entry, read on December 22, 2026, calls $350 for Citi Strata Elite and $275 for Citi Double Cash new all-time highs. The same cards stood at $325 and $255 in this site's reading of December 21, and at $300 and $225 in the log's entry of December 16. Its highest Bank of America entries include Travel Rewards at $400 on September 28 and Premium Rewards at $425 on October 6. Rakuten gives no end date, and the amounts can fall fast: in November one Frequent Miler reader saw the Citi cards go from $150 back to $50 from one day to the next, and on November 23 Doctor of Credit listed $145 to $175 again. The "earlier amount" in the table is the one Rakuten prints beside the new one, not last week's figure.
 
 ## Can a brand-new Rakuten member get it?
 
@@ -73,7 +73,7 @@ Only the Citi conditions were read; the others are on each card's own Rakuten pa
 ## Quick answers
 
 **Does Rakuten really pay for a credit card approval?**
-Yes, for the cards on its credit card page. At the top of the list on December 28, 2026: Bank of America Premium Rewards, $325, then Bank of America Travel Rewards, $325.
+Yes, for the cards on its credit card page. At the top of the list on December 29, 2026: Bank of America Premium Rewards, $325, then Bank of America Travel Rewards, $325.
 
 **Do I still get the bank's welcome bonus?**
 Yes, on a bank's card, if you meet the bank's own rules. Rakuten's payment is separate.
