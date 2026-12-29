@@ -60,7 +60,7 @@ RATES = {
 }
 TERMS = {
     "rakuten-exclusions-by-store": ("Your order is not on a store's excluded list, and you are new to Rakuten?", "What earns nothing does not count toward the bonus. "),
-    "rakuten-gift-cards-cash-back": ("A gift card to spend, and new to Rakuten?", "At some stores the part paid with a gift card earns nothing, so put {spend} of the order on your own card. "),
+    "rakuten-gift-cards-cash-back": ("Buying something else as well, and new to Rakuten?", "Most gift cards earn nothing, and what earns nothing does not count toward the bonus. "),
     "rakuten-cash-back-if-you-return-a-gift": ("Sent it back and buying something else, and new to Rakuten?", "An order you return does not count toward the bonus. "),
     "rakuten-forgot-to-activate-cash-back": ("Not a member yet? Join before the next order.", "An order placed before joining does not count. "),
 }
@@ -151,6 +151,10 @@ def place():
             same = sorted((o for o in EVERYDAY if o in counts and _pct(stores[o][3]) and not (o == "Target" and group.get(name) == "electronics")), key=lambda o: group.get(o) != group.get(name))[:3]   # the same group first, then the list's own order
             bf = f"For an order at {n} itself, BeFrugal showed {_low(stores[name][4])} on {day}. " if _pct(stores[name][4]) else ""
             never = ans[1].startswith("No, not even")
+            if _pct(stores[name][4]) and not re.search(r"\d", rate) and "befrugal" not in down and bf_same:   # the buyer of this store is paid at BeFrugal only: its button first (12-29, 3:40 PM; until then the box sent them to Rakuten)
+                put(slug, "nopay", box("nopay", f"<strong>For an order at {n}, BeFrugal is the one that pays today: it showed {_low(stores[name][4])} on {day}, Rakuten no cash back.</strong> New there? {BF} {OURS}",
+                                       f"Join first, then open {n} from BeFrugal. An order elsewhere can still bring the {s['now']} Rakuten pays new members; its button is further down.", go="befrugal", button="Join BeFrugal"))
+                continue
             put(slug, "nopay", box("nopay", f"<strong>{'An order at ' + n + ' does not count toward the bonus Rakuten pays new members' if never else 'Rakuten pays nothing at ' + n + ' today, so an order there does not bring its new-member bonus'}. Another order can.</strong> "
                                    + offer % (" once you qualify", " at stores that pay"),
                                    bf + (f"Paying on {day}, for example: " + ", ".join(f"{html.escape(o)} {_low(stores[o][3])}" for o in same) + ". " if same else "") + f"{end}. {later}"))
