@@ -22,7 +22,7 @@ This page is information, not financial advice. The button on this page is this 
 | Fetch, 2,000 points by its guide, 1,000 by its help page | Enter a member's code in its app before your first receipt, then photograph one | No credit card. A credit check: not confirmed |
 | Capital One Shopping, $80 in gift cards | Join through a member's link, install its extension within 7 days, order for $10 or more within 30 days (21 on an iPhone) | A U.S. phone number; it may ask you to connect a card or a bank account |
 
-What does not count: orders at Amazon.com and most gift cards at Rakuten; cash back from 110 stores and services, such as Instacart and DoorDash, at BeFrugal ([what counts there](/befrugal-sign-up-bonus-how-it-works/)). Fetch takes no code after your first receipt.
+What does not count: orders at Amazon.com and most gift cards at Rakuten; cash back from 109 stores and services, such as Instacart and DoorDash, at BeFrugal ([what counts there](/befrugal-sign-up-bonus-how-it-works/)). Fetch takes no code after your first receipt.
 
 When we read them: Rakuten's offer on {{rkbonus:day}} and its terms on December 23, 2026; BeFrugal's and Capital One Shopping's terms on December 28; the $80 and Fetch's guide on December 23; TopCashback on December 21; Fetch's FAQ and help page on December 2. We paused our own Capital One Shopping link on December 28 while we check a problem with sign-ups.
 
