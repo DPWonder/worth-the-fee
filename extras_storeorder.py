@@ -1,0 +1,73 @@
+"""On a store's own page the join box speaks to the order somebody has in hand (owner 2026-12-29).
+
+In the two weeks to December 28 about half of the people assistants sent here who stayed landed on a page about one store: they were about to buy there. Far fewer of them
+pressed the join button than on the pages about joining: it stood 950 to 1,400 pixels down a phone and spoke of a bonus, not of their order. An order is also what a new member
+needs for the bonus, so this is where joining and buying belong together. In the browser only, the short box that build.py's quick_join puts under the answer moves above it and
+names the store, the rate read there this morning and what one order can bring. The page's own text stays word for word, so what assistants and search engines read is unchanged.
+A press there is counted as position "order". Rate, bonus, purchases and last day come from the readings; a page whose own answer to "does a first order there count
+toward the bonus?" is not a plain yes (Walmart, trips, Apple, no cash back today) and any page once the offer's last day has passed keep the old box. After the press the next step names the store as well (extras_firstorder.py). Undo: ON = False."""
+import csv
+import html
+import json
+import re
+
+import extras_tools as x
+import next_terms
+
+ON = True
+COUNTS = re.compile(r"count toward Rakuten's \$\d+ bonus\? Yes, and one order is enough")   # the page's own answer on a first order (build.py); any other answer keeps the old box
+BOX = re.compile(r'(<div class="answer">.*?</div>)(<p class="minicta quickjoin">(?:(?!</p>).)*</p>)', re.S)
+JS = ("<script>(function(){var q=document.querySelector('.quickjoin'),a=document.querySelector('.answer'),s=q&&q.querySelector('span'),b=q&&q.querySelector('a[data-go=\"rakuten\"]'),t;"
+      "if(!a||!s||!b)return;window.wtfStore=%s;s.innerHTML=%s;t=document.createElement('span');t.innerHTML=%s;t.style.cssText='flex-basis:100%%;font-size:.86em';q.appendChild(t);"
+      "a.parentNode.insertBefore(q,a);q.style.margin='0 0 18px';b.setAttribute('data-pos','order')})()</script>")
+
+
+def _js(v):
+    return json.dumps(v, ensure_ascii=False).replace("</", "<\\/")
+
+
+FIRST = {"Blue Apron", "NordVPN", "McAfee", "Norton"}   # cash back only on a customer's first order there
+SAY = {"Best Buy": "Apple products and game consoles earn nothing, and laptops may not (Rakuten's page says both)"}   # shorter than the stored terms
+
+
+def _not(store, text, terms):
+    """What does not count there, in the words the page itself uses: Rakuten's terms as this site stored them, else the page's own sentence when it is short enough."""
+    if SAY.get(store) or terms.get(store):
+        return f"Mind the terms: {html.escape(SAY.get(store) or terms[store])}."
+    m = re.search(r"count toward Rakuten's \$\d+ bonus\?.*?(At " + re.escape(store) + r", (?:(?!\. [A-Z]).){10,300}\.)(?= [A-Z]|$)", text)
+    return html.escape(m[1]) if m else f"What earns nothing does not count: check the terms on {html.escape(store)}'s page at Rakuten, and pay with a card, not a gift card."
+
+
+def words(store, rate, s, nots):
+    """What the box says at one store: above the button the offer, below it what to mind there. "pays a $50 bonus ... you need $50 of qualifying" is what the phone bar reads its own line from (extras_search.js)."""
+    day, name = s["day"].rsplit(",", 1)[0], html.escape(store)
+    has = "the " + html.escape(rate) + " cash back" if not rate.lower().startswith("up") else "cash back of " + html.escape(re.sub(r"^Up", "up", rate))
+    return (f"<strong>{'First order' if store in FIRST else 'Buying'} at {name} and new to Rakuten?</strong> Join through this link and Rakuten pays a {s['now']} bonus on top of {has} (read {day}); you need {s['spend']} of qualifying purchases within {s['window']}, and one order can be enough. "
+            "Referral link: we earn if you sign up.",
+            f"{nots} Join by {s['last']}, then open {name} from Rakuten. The bonus is paid later, not at checkout.")
+
+
+def place():
+    s = next_terms.state()
+    if not (ON and s and s["open"]):
+        return "off"
+    b, n, none = x._b(), 0, []
+    stores = json.loads((b.OUT / "data" / "search.json").read_text())["stores"]
+    terms = {r["store"]: r["short"].strip().rstrip(".") for r in csv.DictReader((b.ROOT / "research" / "store-terms.csv").open()) if r["short"].strip()}
+    pages = {}
+    for st in stores:
+        pages.setdefault(st[2].strip("/"), []).append(st)
+    for slug, of in sorted(pages.items()):
+        if len(of) != 1 or not re.fullmatch(r"rakuten-.*-cash-back-how-it-works", slug):
+            continue
+        store, rate = of[0][1], (of[0][3] or "").strip()
+        f = b.OUT / slug / "index.html"
+        page = f.read_text() if f.exists() else ""
+        m = BOX.search(page)
+        text = re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", re.sub(r"<(script|style).*?</\1>", "", page, flags=re.S))))
+        if not m or not COUNTS.search(text) or not re.search(r"\d%", rate) or re.findall(r'data-go="([a-z]+)"', m.group(2)) != ["rakuten"] or "window.wtfStore" in page:
+            none.append(slug)
+            continue
+        f.write_text(page[:m.end()] + JS % (_js(store), *map(_js, words(store, rate, s, _not(store, text, terms)))) + page[m.end():])
+        n += 1
+    return f"{n} store pages" + (f", the old box stays on {len(none)} (a first order there does not count for sure, or no cash back today)" if none else "")
