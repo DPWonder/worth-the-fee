@@ -91,7 +91,8 @@ def waiting(b, store, now):
 
 
 LINE = "<span style='display:block'><strong>%s</strong> %s</span>"
-CART = "then fill the cart: one filled before may not count. The bonus is for new members in the 50 states or D.C. and is paid later, not at checkout."
+CART = "then fill the cart: one filled before may not count. The bonus is for new members in the 50 states or D.C. and is paid later, not at checkout. "\
+       "Without a member's link Rakuten's $50 takes its browser extension and three orders of $25 or more: <a href='/rakuten-referral-link-vs-signing-up-directly/'>ways to join, compared</a>."   # an outside skeptic, December 30: $10 on a store page is not all Rakuten offers without a link; read every morning with it (redate_bonus.py)
 
 
 def ready(b, s):

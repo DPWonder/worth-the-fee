@@ -45,7 +45,7 @@ Yes. $50 is the highest referral bonus for a new member in this record, which go
 | July 23, 2020 | $30 | $30 | [Doctor of Credit](https://www.doctorofcredit.com/rakuten-ebates-refer-a-friend-you-both-get-a-30-3000-membership-rewards-bonus/) |
 | May 2, 2020: last day May 11, 2020 | $30 | $30 | [Doctor of Credit](https://www.doctorofcredit.com/rakuten-ebates-refer-a-friend-you-both-get-a-30-3000-membership-rewards-bonus/) |
 
-The top of the table is this site's own reading: Rakuten's refer-a-friend page has been read on 30 mornings since December 1, 2026, and it was $50 on every one of them. The older rows are the days other sites reported an offer, which is not always its first day. Between those spells the amount was lower. Doctor of Credit's 2020 post gives $10 as the new member's standard amount at that time, and Travel Binger wrote in July 2026 that earlier referral offers typically ranged from $30 to $40.
+The top of the table is this site's own reading: Rakuten's refer-a-friend page has been read on 30 mornings since December 1, 2026, and it was $50 on every one of them. The older rows are the days other sites reported an offer, which is not always its first day. Between those spells the amount was lower. The same table is kept as a plain file [on GitHub](https://github.com/DPWonder/rakuten-sign-up-bonus), updated by itself after each reading. Doctor of Credit's 2020 post gives $10 as the new member's standard amount at that time, and Travel Binger wrote in July 2026 that earlier referral offers typically ranged from $30 to $40.
 
 ## Is it worth waiting for a higher bonus?
 

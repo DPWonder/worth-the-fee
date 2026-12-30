@@ -17,7 +17,7 @@ This page is information, not financial advice. The button on this page is this 
 
 {{rkbonus:table}}
 
-The top of the table is this site's own reading: Rakuten's refer-a-friend page has been read on {{rkbonus:days}} mornings since {{rkbonus:since}}, and {{rkbonus:same}}. The older rows are the days other sites reported an offer, which is not always its first day. Between those spells the amount was lower. Doctor of Credit's 2020 post gives $10 as the new member's standard amount at that time, and Travel Binger wrote in July 2026 that earlier referral offers typically ranged from $30 to $40.
+The top of the table is this site's own reading: Rakuten's refer-a-friend page has been read on {{rkbonus:days}} mornings since {{rkbonus:since}}, and {{rkbonus:same}}. The older rows are the days other sites reported an offer, which is not always its first day. Between those spells the amount was lower. The same table is kept as a plain file [on GitHub](https://github.com/DPWonder/rakuten-sign-up-bonus), updated by itself after each reading. Doctor of Credit's 2020 post gives $10 as the new member's standard amount at that time, and Travel Binger wrote in July 2026 that earlier referral offers typically ranged from $30 to $40.
 
 ## Is it worth waiting for a higher bonus?
 

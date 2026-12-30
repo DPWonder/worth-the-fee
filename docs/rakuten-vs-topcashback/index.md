@@ -33,7 +33,7 @@ Rakuten's target is money spent and TopCashback's is cash back earned, so they a
 
 TopCashback's own help page, read December 1, 2026, says each store has a different period before cash back becomes available, and that the Earnings page shows an estimate for each purchase. Travel becomes available only after the stay is complete.
 
-How many days a TopCashback transfer takes after you request it is not confirmed; its help pages do not give a figure.
+TopCashback's Getting Started page, read November 25, 2026, says it usually pays within a couple of working days after you cash out.
 
 For Rakuten's schedule in detail, see [when Rakuten pays](/rakuten-when-do-you-get-paid/).
 
