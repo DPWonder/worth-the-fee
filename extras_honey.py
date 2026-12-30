@@ -22,7 +22,7 @@ def button(b):
         return "LEFT OUT: no place for it"
     mark = html.escape(extras_button.MARK % (b.CANON if hasattr(b, "CANON") else "https://itsworththefee.com/", extras_button.SLUG), True)
     box = ('<style>#hb{margin:18px 0;padding:14px 16px;border:1px solid var(--line);border-radius:14px}#hb p{margin:0 0 10px}#hb p:last-child{margin:0}#hb .btn{background:var(--bg);color:var(--text);border:1px solid var(--text)}@media (max-width:760px),(hover:none) and (pointer:coarse){#hb{display:none}}</style>'
-           '<div id="hb"><p><strong>Want a button in Firefox without another extension?</strong> Drag this one up to your bookmarks toolbar. Press it in a shop, and our page opens with what Rakuten and BeFrugal pay there today, for about 500 shops. It does not look for coupon codes.</p>'
+           '<div id="hb"><p><strong>Want a button in Firefox without another extension?</strong> Drag this one up to your bookmarks toolbar. Press it in a shop, and our page opens with what Rakuten and BeFrugal pay there today, for about 500 shops. It does not look for coupon codes. Some shops block it; then <a href="/cash-back-button/">look the shop up here</a>.</p>'
            f'<p><a class="btn small" id="hb-mark" href="{mark}" draggable="true" rel="nofollow" style="cursor:grab">Cash back here?</a></p>'
            '<p id="hb-how" role="status" hidden>Drag it instead of pressing it here. No bookmarks toolbar in sight? Press Ctrl+Shift+B, or Cmd+Shift+B on a Mac.</p></div>'
            '<script>(function(){var m=document.getElementById("hb-mark");m.addEventListener("click",function(e){e.preventDefault();document.getElementById("hb-how").hidden=false});'

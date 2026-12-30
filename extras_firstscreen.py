@@ -18,6 +18,12 @@ DUE = tuple(p for p, d in LATER.items() if x.date.today().isoformat() >= d) if O
 NEEDS_BOX = DUE + (("rakuten-sign-up-bonus-january-2027",) if ON else ()) + (tuple(extras_storeorder.PRODUCTS) if extras_storeorder.ON else ())   # its own button is near enough to the answer for quick_join, but 1,379 pixels down a phone
 MOVE = ("<script>(function(){var q=document.querySelector('.quickjoin'),a=document.querySelector('.answer');if(!q||!a)return;a.parentNode.insertBefore(q,a);"
         "q.style.margin='0 0 18px';var b=q.querySelector('a[data-go]');if(b)b.setAttribute('data-pos','first')})()</script>")
+# owner 2026-12-29, 6:35 PM: the same for BeFrugal, on the three pages for somebody who wants to join it (its button ended 1,010 to 1,164 pixels down). Its own box moves up, no word
+# is new. Not on befrugal-vs-rakuten: in a test until January 4. Undo: BEFRUGAL = ()
+BEFRUGAL = ("befrugal-referral-link-december-2026", "befrugal-sign-up-bonus-how-it-works", "befrugal-referral-link-vs-signing-up-directly")
+MOVE_BF = ("<script>(function(){var a=document.querySelector('.answer'),b=document.querySelector('.minicta a[data-go=\"befrugal\"][data-pos=\"top\"]');if(!a||!b)return;"
+           "var q=b.parentNode;a.parentNode.insertBefore(q,a);q.style.margin='0 0 18px';b.setAttribute('data-pos','first')})()</script>")
+BF_BOX = re.compile(r'<p class="minicta"><span>Referral link: we earn if you sign up\. BeFrugal (?:(?!</p>).)*data-go="befrugal" data-pos="top"(?:(?!</p>).)*</p>', re.S)
 BOX = re.compile(r'(<div class="answer">.*?</div>)(<p class="minicta quickjoin">(?:(?!</p>).)*</p>)', re.S)
 
 
@@ -33,5 +39,14 @@ def place():
             left.append(slug)
             continue
         f.write_text(page[:m.end()] + MOVE + page[m.end():])
+        n += 1
+    for slug in BEFRUGAL:
+        f = b.OUT / slug / "index.html"
+        page = f.read_text() if f.exists() else ""
+        m = BF_BOX.search(page)
+        if not m or MOVE_BF in page or 'class="answer"' not in page[:m.start()]:
+            left.append(slug)
+            continue
+        f.write_text(page[:m.end()] + MOVE_BF + page[m.end():])
         n += 1
     return f"{n} pages" + (f", not found on {', '.join(left)}" if left else "")
