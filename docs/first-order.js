@@ -25,7 +25,7 @@ b.id="firstorder-next";b.setAttribute("aria-label","After you join Rakuten");b.s
 var now=new Date(),same=ymd(now)===ymd(new Date(t)),on=same?"today":"on "+new Date(t).toLocaleDateString("en-US",{month:"long",day:"numeric"});
 b.appendChild(el("strong","Joined Rakuten? Your "+O.bonus+" still needs "+O.spend+" of orders. If you joined "+on+", your last day is "+day+"."));
 ["Find "+(W.wtfStore||"the store")+" on Rakuten, open it from there, then fill the cart.",
-"Only items that earn cash back count, before tax and shipping. Smaller orders add up; returned ones do not count."].forEach(function(s){l.appendChild(el("li",s))});b.appendChild(l);
+"Only items that earn cash back count. To be safe, reach "+O.spend+" without tax and shipping. Smaller orders add up; returned ones do not count."].forEach(function(s){l.appendChild(el("li",s))});b.appendChild(l);
 if(O.picks.length){var q=el("p","What do you need to buy anyway? "),o=el("p");o.setAttribute("aria-live","polite");O.picks.forEach(function(p){var k=el("button",p[0]);k.type="button";k.style.cssText="margin:4px 6px 4px 0;padding:10px 14px;font:inherit;border:1px solid var(--line);border-radius:10px;background:transparent;color:inherit;cursor:pointer";
 k.addEventListener("click",function(){o.textContent="On Rakuten, search for "+p[1]+" and open it from there. Rakuten showed "+p[2]+" there on "+O.read+". Not everything counts: "+p[3]+".";count("joined_pick",{store:p[1]})});q.appendChild(k)});
 var h=el("a","Another store");h.href=O.base+"rakuten-cash-back-rates-today-by-store/";h.style.cssText="display:inline-block;margin:4px 6px 4px 0;padding:10px 0";h.addEventListener("click",function(){count("joined_pick",{store:"another"})});q.appendChild(h);b.appendChild(q);b.appendChild(o)}

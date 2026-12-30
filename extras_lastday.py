@@ -68,7 +68,7 @@ def ics(day, o):
     out = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//Worth the Fee//Last day for the bonus//EN", "CALSCALE:GREGORIAN", "METHOD:PUBLISH"]
     for key, on, text in (("early", day - timedelta(days=14), f"{o['bonus']} Rakuten bonus: 14 days left"), ("last", day, f"{o['bonus']} Rakuten bonus: last day")):
         out += ["BEGIN:VEVENT", f"UID:last-day-{key}-{day:%Y%m%d}@itsworththefee.com", "DTSTAMP:20261229T200000Z", f"DTSTART:{on:%Y%m%d}T090000", f"DTEND:{on:%Y%m%d}T091500", f"SUMMARY:{text}",
-                f"DESCRIPTION:The bonus needs {o['spend']} of orders by {day:%B} {day.day}. Open the store from Rakuten each time. Only orders that earn cash back count\\, before tax and shipping. What counts: {link}", f"URL:{link}",
+                f"DESCRIPTION:The bonus needs {o['spend']} of orders by {day:%B} {day.day}. Open the store from Rakuten each time. Only orders that earn cash back count. To be safe\\, reach {o['spend']} without tax and shipping. What counts: {link}", f"URL:{link}",
                 "BEGIN:VALARM", "ACTION:DISPLAY", f"DESCRIPTION:{text}", "TRIGGER:-PT0M", "END:VALARM", "END:VEVENT"]
     lines = []
     for l in out + ["END:VCALENDAR", ""]:   # no line longer than 75 signs, as the format asks
