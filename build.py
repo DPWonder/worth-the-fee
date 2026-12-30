@@ -4455,7 +4455,7 @@ def season_line(path):
     today = date.today().isoformat()
     links = []
     if today in ("2026-12-29", "2026-12-30"):   # owner 2026-12-29: one day only; the words say who names it, until Rakuten shows the amount itself
-        links.append(f'<a href="{BASE}rakuten-sofi-400-december-30-2026/">Wednesday, December 30: the one-day SoFi offer at Rakuten that two blogs name, and which deposit counts</a>')
+        links.append(f'<a href="{BASE}rakuten-sofi-400-december-30-2026/">Wednesday, December 30: $400 at Rakuten for a new SoFi account, and which deposit counts</a>')
     if today <= "2026-12-15":
         links.append(f'<a href="{BASE}rakuten-green-monday-cash-back-2026/">Green Monday, December 14</a>')
     if extras_pickup.dated(today):   # owner 2026-12-23: nothing ships in time any more, and an order picked up in the store earns; gone on December 25

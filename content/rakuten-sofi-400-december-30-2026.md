@@ -1,30 +1,31 @@
 ---
-title: "Rakuten's reported $400 for SoFi, Dec 30: which deposit counts?"
+title: "Rakuten's $400 for SoFi, December 30: which deposit counts?"
 slug: rakuten-sofi-400-december-30-2026
-description: "Two sites name December 30, 2026 for a one-day $400 at Rakuten; it showed $75 the day before. The first deposit must be $500 of pay, pension or benefit."
+description: "Read at Rakuten: $400 for a new SoFi account, reported for December 30, 2026 only. The first deposit must be $500 or more of pay, pension or benefit."
 topic: rakuten
 cta: rakuten
 checked: 2026-12-29
 checked_by: hand
 ---
 
-Doctor of Credit and Points Path both name Wednesday, December 30, 2026 as the one day on which Rakuten offers $400 cash back for a new SoFi Checking and Savings account. Rakuten itself showed $75 on December 29 at 5:14 PM Pacific. Opening the account is not enough: by Rakuten's terms the first direct deposit must arrive within 45 days of the click, be at least $500, and be pay, a pension or a government benefit. A transfer from your own bank does not count. SoFi pays us nothing.
+{{until:2026-12-30|Rakuten's page shows|Rakuten's page showed}} $400 cash back for a new SoFi Checking and Savings account, read on December 29, 2026 at 9:03 PM Pacific; that afternoon it was $75. Doctor of Credit and Points Path call it an offer for December 30 only. Opening the account is not enough: by Rakuten's terms the first direct deposit must arrive within 45 days of the click, be at least $500, and be pay, a pension or a government benefit. A transfer from your own bank does not count. SoFi pays us nothing.
 
 This page is information, not financial advice, and not a suggestion to open an account. The button on this page is this site's own refer-a-friend link to Rakuten: what we can earn is Rakuten's bonus for bringing a new member.
 
-## What we read, and what is only reported
+## What we read, and what others report
 
 | Point | What it says | Where from |
 |---|---|---|
 | Amount on December 29, 5:14 PM Pacific | $75 | Rakuten's SoFi Banking page |
-| Amount on December 30, that day only | $400 in cash back | Reported on December 27 by Doctor of Credit and Points Path |
+| Amount on December 29, 9:03 PM Pacific (12:03 AM Eastern on December 30) | $400, "was $75" | Rakuten's SoFi Banking page |
+| How long | December 30 only | Reported on December 27 by Doctor of Credit and Points Path; Rakuten's page names no end |
 | As points instead | 40,000 Amex points; or 40,000 Bilt points with Silver status or higher, 20,000 without | Points Path |
 | Who can get it | People who never opened a SoFi Checking and Savings account; once per Rakuten account | Rakuten's terms |
 | First direct deposit | $500 or more, within 45 days of the click | Rakuten's terms |
-| Last safe day after a click on December 30 | Friday, February 12, 2027 | Our sum: day 45 is Saturday, February 13 |
+| Last safe day after a click on December 30 | Friday, February 12, 2027 (a click on December 29: Thursday, February 11) | Our sum: day 45 is Saturday, February 13 |
 | When you see the money | Credited to your Rakuten account after that deposit has arrived, "several weeks or longer"; paid out on one of [Rakuten's four payment dates](/rakuten-when-do-you-get-paid/) | Rakuten's terms |
 
-The amount that counts is the one Rakuten shows when you press through. We read the terms while the page showed $75, so read "Terms & Exclusions" there again on the day.
+The amount that counts is the one Rakuten shows when you press through. We read "Terms & Exclusions" there again with the $400 on the page: the rules for the deposit were the same as at $75.
 
 ## Which deposit counts for Rakuten's $400?
 
@@ -55,11 +56,11 @@ A bonus for opening a bank account is [generally taxable income](/are-credit-car
 {{until:2026-12-30|## If you want it and are new to Rakuten, in this order
 
 1. **Join Rakuten first,** and stay signed in. If you want points in place of cash, [choose that](/rakuten-how-to-switch-to-amex-points/) before the next step.
-2. **On December 30 look up "SoFi Banking" in Rakuten.** Several SoFi products stand there with other amounts; Checking and Savings is the one meant. Look whether it says $400, and take a screenshot. If it still says $75, the one-day offer is not on.
+2. **Look up "SoFi Banking" in Rakuten.** Several SoFi products stand there with other amounts; Checking and Savings is the one meant. Look whether it still says $400, and take a screenshot. If it says $75 again, the offer is over.
 3. **Press through from there and open the account in the same visit,** with cookies on.
 4. **Give your payroll office the new account,** and note February 12.
 
-We found no hour at which the day begins or ends.
+**It may end at 9 PM Pacific on December 30.** Rakuten names no hour. It showed $75 at 5:36 PM Pacific on December 29 and $400 at 9:03 PM, three minutes after midnight in the East. If its day follows Eastern time, it ends at midnight there. That is our conclusion, not Rakuten's word.
 |## If you pressed through on December 30
 
 What Rakuten showed when you pressed is what counts, so keep the screenshot. The deposit has to arrive by Friday, February 12, 2027 to be safe. Leave the account open until the cash back stands in your Rakuten account. For today's amount look up "SoFi Banking" at Rakuten.
