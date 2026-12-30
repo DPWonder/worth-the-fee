@@ -42,7 +42,7 @@ Tick a credit once you have used it. Ticks stay in your own browser and clear by
 
 ## How fresh these days are
 
-Amex figures were last read between November 20 and December 8, 2026, partly on review sites and on Uber's page. Six of the Platinum credits were read on Amex's own page on December 23. Chase figures were last read between November 21 and December 25, 2026, mostly in Chase's own terms and guides. Uber's terms for Uber Cash and Chase's terms for dining, StubHub and the two hotel credits were read again on December 29.
+Amex figures were last read between November 20 and December 8, 2026, partly on review sites and on Uber's page. Six of the Platinum credits were read on Amex's own page on December 23. Chase figures were last read between November 21 and December 30, 2026, mostly in Chase's own terms and guides. Uber's terms for Uber Cash and Chase's terms for dining, StubHub and the two hotel credits were read again on December 29, those for DoorDash and Lyft on December 30.
 
 The 2027 days are worked out from those periods. A bank can change a credit, so check the card's benefits page in your account first.
 

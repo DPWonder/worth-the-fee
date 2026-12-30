@@ -94,6 +94,7 @@ def place():
         files.append(name)
         link = f'<p><a href="{b.BASE}{name}" data-cal="{key(card)}">Put these {days} deadlines in my calendar</a> <small>(calendar file; reminds you a week before each)</small></p>'
         page = page[:m.start()] + part + m.group(2) + "\n" + link + page[m.end():]
+    page = page.replace("<h2>What can you still use by Thursday", '<h2 id="by-december-31">What can you still use by Thursday', 1)   # home's link leads here until December 31 (extras_ways.BEFORE)
     i = page.rindex("</main>")
     f.write_text(page[:i] + JS + page[i:])
     return f"{ticks} credits, {len(files)} calendar files"

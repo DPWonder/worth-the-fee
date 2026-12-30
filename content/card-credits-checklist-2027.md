@@ -1,7 +1,7 @@
 ---
 title: "{{until:2026-12-31|Amex and Sapphire Reserve credits that expire December 31, 2026|When Amex Platinum, Gold and Reserve credits reset in 2027}}"
 slug: card-credits-checklist-2027
-description: "{{until:2026-12-31|Which Amex Platinum, Amex Gold and Sapphire Reserve credits end Thursday, December 31, 2026, how much each is, and every last day in 2027.|The last days in 2027 to use the credits on the Amex Platinum, Amex Gold and Sapphire Reserve: monthly, quarterly, half-year and yearly, card by card.}}"
+description: "{{until:2026-12-31|Which Amex Platinum, Amex Gold and Sapphire Reserve credits end Thursday, December 31, 2026, how much each is, and every last day in 2027.|Which Amex Platinum, Amex Gold and Sapphire Reserve credits started again January 1, how much each is, and every last day in 2027, card by card.}}"
 topic: amex
 cta: none
 checked: 2026-12-30
@@ -9,7 +9,9 @@ checked: 2026-12-30
 
 {{until:2026-12-31|Unused Amex Platinum, Amex Gold and Sapphire Reserve credits expire on Thursday, December 31, 2026, but not all at one hour. Amex Platinum: hotel (up to $300, processed before 11:59 PM Central), Uber Cash ($35, until 11:59 PM Hawaii time), airline fees ($200), Resy ($100), lululemon ($75), streaming ($25). Amex Gold: Uber Cash ($10, until 11:59 PM Hawaii time), Resy ($50), dining ($10), Dunkin' ($7). Sapphire Reserve, until 11:59 PM Eastern: dining ($150), StubHub ($150) and The Edit (what is left of $500). The Reserve's one-time $250 for select hotels does not come back; the others start again January 1.
 
-|}}Most Amex Platinum, Amex Gold and Sapphire Reserve credits reset on January 1, 2027. The first monthly ones end January 31, quarterly ones March 31, half-year ones June 30, yearly ones December 31. Unused amounts are lost. The Reserve's $300 travel credit follows your account anniversary instead.
+Most Amex Platinum, Amex Gold and Sapphire Reserve credits reset on January 1, 2027. The first monthly ones end January 31, quarterly ones March 31, half-year ones June 30, yearly ones December 31. Unused amounts are lost. The Reserve's $300 travel credit follows your account anniversary instead.|By their terms, these credits started again on January 1, 2027. Amex Platinum: Uber Cash ($15), streaming ($25), Resy ($100), lululemon ($75), hotel ($300), airline fees ($200), CLEAR+ ($219), Uber One ($120), Equinox ($300). Amex Gold: Uber Cash ($10), dining ($10), Dunkin' ($7), Resy ($50). Sapphire Reserve: DoorDash ($35), Lyft ($10), Peloton ($10), dining ($150), StubHub ($150), The Edit hotels ($500). The Reserve's $300 travel credit follows your account anniversary instead.
+
+The monthly ones end January 31 for the first time, quarterly ones March 31, half-year ones June 30, yearly ones December 31. Unused amounts are lost. New Uber Cash can take most of January 1 to show: Uber's terms say to call the number on your card if it is not there by 5 PM Hawaii time, 10 PM Eastern.}}
 
 This page is information, not financial advice. No link on it pays this site. The pages it leads to have referral links: the person who runs this site gets points when somebody is approved for a card through one, and money when somebody joins Rakuten through one.
 
@@ -29,7 +31,7 @@ Tick a credit once you have used it. Ticks stay in your own browser and clear by
 
 ## How fresh these days are
 
-Amex figures were last read between November 20 and December 8, 2026, partly on review sites and on Uber's page. Six of the Platinum credits were read on Amex's own page on December 23. Chase figures were last read between November 21 and December 25, 2026, mostly in Chase's own terms and guides. Uber's terms for Uber Cash and Chase's terms for dining, StubHub and the two hotel credits were read again on December 29.
+Amex figures were last read between November 20 and December 8, 2026, partly on review sites and on Uber's page. Six of the Platinum credits were read on Amex's own page on December 23. Chase figures were last read between November 21 and December 30, 2026, mostly in Chase's own terms and guides. Uber's terms for Uber Cash and Chase's terms for dining, StubHub and the two hotel credits were read again on December 29, those for DoorDash and Lyft on December 30.
 
 The 2027 days are worked out from those periods. A bank can change a credit, so check the card's benefits page in your account first.
 

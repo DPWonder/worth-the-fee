@@ -32,8 +32,9 @@ STYLE = ("<style>.ways{display:grid;gap:18px 28px;margin:0 0 4px;font-size:17px;
 
 # pages that no other module leads to: (group, address, words); each stands at the end of its group for as long as the page exists
 OWN = ((2, "card-credits-checklist-2027", "2027 card credits: last days, to tick off"),)
-# the same link in other words up to and including a day (owner 2026-12-30): the credits of 2026 end that night
-BEFORE = {"card-credits-checklist-2027": (date(2026, 12, 31), "Card credits that end December 31: what still uses them up")}
+# the same link in other words up to and including a day, the first day that is not over counts: (last day, words, place on the page) (owner 2026-12-30)
+BEFORE = {"card-credits-checklist-2027": ((date(2026, 12, 31), "Card credits that end December 31: what still uses them up", "#by-december-31"),
+                                          (date(2027, 1, 10), "Card credits that started again on January 1, to tick off", ""))}
 
 
 def _until(b):
@@ -67,9 +68,9 @@ def place():
     if len(seen) != n or n < 4:
         return f"NOT PLACED: {n} links in the old block, {len(seen)} understood"
     for at, slug, words in OWN:
-        words = BEFORE[slug][1] if slug in BEFORE and pacific() <= BEFORE[slug][0] else words
+        words, spot = next(((w, s) for day, w, s in BEFORE.get(slug, ()) if pacific() <= day), (words, ""))
         if (b.OUT / slug / "index.html").exists():
-            got.setdefault(at, []).append((98, f'<li><a href="{b.BASE}{slug}/">{html.escape(words, False)}</a></li>'))
+            got.setdefault(at, []).append((98, f'<li><a href="{b.BASE}{slug}/{spot}">{html.escape(words, False)}</a></li>'))
             n += 1
     out = "".join(f'<div><div class="wayt">{GROUPS[k]}</div><ul>{"".join(l for _, l in sorted(got[k]))}</ul></div>' for k in sorted(got))
     f.write_text(page[:block.start(2)] + f'{STYLE}<div class="ways">{out}</div>' + page[block.end(2):])
