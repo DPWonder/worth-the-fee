@@ -54,6 +54,7 @@ import extras_amexback
 import extras_firstorder
 import extras_lastday
 import extras_firstscreen
+import extras_glance
 import extras_paused
 import extras_twoways
 import extras_saleday
@@ -6978,6 +6979,7 @@ b.addEventListener('click',function(){{try{{localStorage.setItem('wtf_noga','1')
     print(f"Somebody who joined lately reads that the bonus still counts: {recent_joiner(LINK_DOWN)} pages")
     print(f"Join box on the first phone screen: {extras_firstscreen.place()}")
     print(f"Join box that speaks to the order in hand: {extras_storeorder.place()}")
+    print(f"Bonuses at a glance: {extras_glance.place()}")
     print(f"A reason to join for each kind of reader: {extras_reasons.place()}")   # after the box of the order in hand, which it leaves alone
     print(f"A way to pass the page on: {extras_passon.place()}")
     print(f"Tick boxes and calendar files of the 2027 credits: {extras_credits.place()}")
