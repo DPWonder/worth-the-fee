@@ -15,7 +15,7 @@ This page is information, not financial advice.
 
 {{until:2026-12-31|## Which Sapphire Reserve credits run out on December 31, 2026?
 
-Each period ends at 11:59 PM Eastern on its last day, and nothing carries over.
+For dining, StubHub and The Edit the period ends at 11:59 PM Eastern on its last day; for the others Chase's terms name no hour. Nothing carries over.
 
 - **Dining, up to $150 (July to December).** At Exclusive Tables restaurants on OpenTable. A meal the restaurant processes late can count for January. [How the dining credit works](/chase-sapphire-reserve-dining-credit-how-it-works/).
 - **StubHub and viagogo, up to $150 (July to December).** Activate it before you buy; gift cards do not count. [How the StubHub credit works](/chase-sapphire-reserve-stubhub-credit-how-it-works/).
