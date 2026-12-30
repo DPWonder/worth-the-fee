@@ -59,6 +59,28 @@ If an expert files for you, ask for the filing date first: Rakuten's 7 days stil
 
 Not confirmed: whether a return you started before the click still earns, whether a second click restarts the 7 days, and whether a return filed in the TurboTax mobile app is tracked. Rakuten's terms ask for an order on the TurboTax US site.
 
+## Does TurboTax Desktop earn cash back?
+
+Not from TurboTax itself: Rakuten's terms there leave out downloads. Other stores sell the same download. Intuit names these authorized sellers (read December 30, 2026); beside each stands Rakuten's rate on December 30, 2026:
+
+| Seller | Rakuten's rate | What Rakuten's terms for the store say about software |
+|---|---|---|
+| Staples | 2% | Not named among the exclusions; computers and tablets are |
+| Sam's Club | 1% | Not named among the exclusions |
+| Best Buy | 1% for items its list does not name | Not named; only listed categories earn more |
+| Walmart, Costco | none at Walmart, none at Costco | Without cash back an order does not count toward the bonus either |
+
+Intuit also names BJ's and Amazon. Rakuten's bonus terms leave out Amazon.com orders.
+
+By these terms the program should earn the store's rate. No Rakuten page this site read names TurboTax at these stores, so that is not confirmed: look for the pending amount in your account after the order.
+
+**New to Rakuten?** The cash back is small, $1.60 on an $80 order at 2%. The $50 bonus is the larger part. It asks for $50 of qualifying purchases within 90 days, and an order at another store does not wait until you have filed.
+
+1. Join first, then open the store from Rakuten.
+2. At Staples, start with an empty cart. Items put in before the click earn nothing.
+3. Pay with your own card, not with a gift card.
+4. Compare the price first. A few dollars less elsewhere are worth more than 2%.
+
 ## Which TurboTax products count
 
 On December 28, 2026 Rakuten listed one rate for all of these:
@@ -81,7 +103,7 @@ On December 28, 2026 both sites showed TurboTax's own offer of a flat $150 for t
 ## Who should skip it
 
 - Your return qualifies for the Free Edition.
-- You use the downloaded or CD version.
+- You buy the downloaded version from TurboTax itself. Bought at another store it may earn: see TurboTax Desktop above.
 - You start early and file weeks later.
 - Your bank or employer takes more off the fee than the cash back would bring.
 
@@ -108,6 +130,7 @@ If the cash back does not appear at Rakuten, see [what to do when cash back did 
 - [BeFrugal: TurboTax store page](https://www.befrugal.com/store/turbotax/)
 - [BeFrugal: Stores that do not count toward the bonus](https://www.befrugal.com/bonus-exclusions/)
 - [BeFrugal: Terms and conditions](https://www.befrugal.com/help/termsandconditions/)
+- [Intuit: Where to buy TurboTax Desktop](https://ttlc.intuit.com/turbotax-support/en-us/help-article/intuit-product-orders/obtain-authentic-turbotax-programs/L1yYfitCw_US_en_US)
 - [IRS: First day of the 2026 filing season](https://www.irs.gov/newsroom/irs-announces-first-day-of-2026-filing-season-online-tools-and-resources-help-with-tax-filing)
 - [IRS: Get ready now for the 2027 filing season](https://www.irs.gov/newsroom/irs-reminder-get-ready-now-for-2027-filing-season)
 

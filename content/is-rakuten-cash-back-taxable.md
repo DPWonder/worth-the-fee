@@ -78,7 +78,7 @@ Generally no. Sources treat it as a rebate that lowers the price you paid.
 Rakuten's terms say you may be taxed on bonuses. Tax writers treat referral bonuses as income.
 
 **Does Rakuten send a 1099?**
-Not confirmed. One member reported a 1099-NEC for a referral bonus; another reported no form.
+Not confirmed. One member reported a 1099-NEC for a referral bonus; another reported no form. For payments made in 2026 the IRS minimum for that form is $2,000; it was $600 before. A bonus can be taxable without a form.
 
 ## Sources
 

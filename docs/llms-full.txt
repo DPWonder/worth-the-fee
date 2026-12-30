@@ -19187,7 +19187,7 @@ Generally no. Sources treat it as a rebate that lowers the price you paid.
 Rakuten's terms say you may be taxed on bonuses. Tax writers treat referral bonuses as income.
 
 **Does Rakuten send a 1099?**
-Not confirmed. One member reported a 1099-NEC for a referral bonus; another reported no form.
+Not confirmed. One member reported a 1099-NEC for a referral bonus; another reported no form. For payments made in 2026 the IRS minimum for that form is $2,000; it was $600 before. A bonus can be taxable without a form.
 
 ## Sources
 
@@ -24924,7 +24924,7 @@ Yes, if you joined first, started the order at Rakuten and the item earns cash b
 
 Source: https://itsworththefee.com/rakuten-chewy-cash-back-how-it-works/
 Rate read from Rakuten: 2026-12-30
-Facts checked: 2026-12-14
+Facts checked: 2026-12-30
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
 On December 30, 2026, Rakuten's page for Chewy showed 2% cash back (2 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the lowest of our 37 daily readings since Nov 24). BeFrugal's page for Chewy showed 6% cash back the same morning, for up to $120 of a new member's first order, then 1%.
@@ -24976,8 +24976,9 @@ That leaves a sum for regular buyers. A one-time order placed through Rakuten ea
 | One-time, at 2% | $0 | $1.60 | $1.60 |
 | One-time, at 4% | $0 | $3.20 | $3.20 |
 | Repeat Autoship, 5% off | $4.00 | $0 | $4.00 |
+| One-time, at 2%, as a new Rakuten member's first order | $0 | $1.60 and the $50 bonus | $51.60 |
 
-At these figures the repeat Autoship discount is worth more than either rate, and it arrives as a lower price rather than weeks later. Taxes and shipping do not count toward cash back. Whether canceling Autoship and starting a new one counts as a new "initial order" is not confirmed.
+For somebody who already has Rakuten, the repeat Autoship discount is worth more at these figures than either rate, and it arrives as a lower price rather than weeks later. Taxes and shipping do not count toward cash back. Whether canceling Autoship and starting a new one counts as a new "initial order" is not confirmed.
 
 ## Other terms
 
@@ -33787,7 +33788,7 @@ Rakuten's terms for Sam's Club, read December 30, 2026, list these as earning no
 
 Three of these matter more than the rest. Groceries and household essentials are a large share of a typical club order, and they earn 0%. Electronics earned 3% on November 24, 2026, but cell phones and iPads are carved out. Scan & Go, the store's phone checkout inside the club, does not earn.
 
-The terms do not say which personal care items are "select", or how large an order must be to count as high volume. Both are not confirmed. Whether tablets other than iPads earn is not stated.
+The terms do not say which personal care items are "select", or how large an order must be to count as high volume. Both are not confirmed. Whether tablets other than iPads earn is not stated. Software is not named among the exclusions, so TurboTax Desktop bought here should earn the day's rate; no Rakuten page this site read confirms it. More: [TurboTax cash back](/rakuten-turbotax-cash-back-how-it-works/).
 
 ## The membership tier, while it lasted
 
@@ -35505,6 +35506,8 @@ Rakuten's terms for Staples list these as earning nothing:
 - The part of a purchase paid with a gift card or Staples Rewards
 - Orders Staples deems to be for reselling
 
+Software is not named either, so TurboTax Desktop bought here should earn the day's rate; no Rakuten page this site read confirms it. More: [TurboTax cash back](/rakuten-turbotax-cash-back-how-it-works/).
+
 Other printer brands are not named in the exclusions. Whether they count as tech or as "all other" is not confirmed; on December 7 both paid 2%, so it matters only when the rate is raised again.
 
 ## Two rules that are easy to miss
@@ -36687,6 +36690,28 @@ If an expert files for you, ask for the filing date first: Rakuten's 7 days stil
 
 Not confirmed: whether a return you started before the click still earns, whether a second click restarts the 7 days, and whether a return filed in the TurboTax mobile app is tracked. Rakuten's terms ask for an order on the TurboTax US site.
 
+## Does TurboTax Desktop earn cash back?
+
+Not from TurboTax itself: Rakuten's terms there leave out downloads. Other stores sell the same download. Intuit names these authorized sellers (read December 30, 2026); beside each stands Rakuten's rate on December 30, 2026:
+
+| Seller | Rakuten's rate | What Rakuten's terms for the store say about software |
+|---|---|---|
+| Staples | 2% | Not named among the exclusions; computers and tablets are |
+| Sam's Club | 1% | Not named among the exclusions |
+| Best Buy | 1% for items its list does not name | Not named; only listed categories earn more |
+| Walmart, Costco | none at Walmart, none at Costco | Without cash back an order does not count toward the bonus either |
+
+Intuit also names BJ's and Amazon. Rakuten's bonus terms leave out Amazon.com orders.
+
+By these terms the program should earn the store's rate. No Rakuten page this site read names TurboTax at these stores, so that is not confirmed: look for the pending amount in your account after the order.
+
+**New to Rakuten?** The cash back is small, $1.60 on an $80 order at 2%. The $50 bonus is the larger part. It asks for $50 of qualifying purchases within 90 days, and an order at another store does not wait until you have filed.
+
+1. Join first, then open the store from Rakuten.
+2. At Staples, start with an empty cart. Items put in before the click earn nothing.
+3. Pay with your own card, not with a gift card.
+4. Compare the price first. A few dollars less elsewhere are worth more than 2%.
+
 ## Which TurboTax products count
 
 On December 28, 2026 Rakuten listed one rate for all of these:
@@ -36709,7 +36734,7 @@ On December 28, 2026 both sites showed TurboTax's own offer of a flat $150 for t
 ## Who should skip it
 
 - Your return qualifies for the Free Edition.
-- You use the downloaded or CD version.
+- You buy the downloaded version from TurboTax itself. Bought at another store it may earn: see TurboTax Desktop above.
 - You start early and file weeks later.
 - Your bank or employer takes more off the fee than the cash back would bring.
 
@@ -36732,6 +36757,7 @@ If the cash back does not appear at Rakuten, see [what to do when cash back did 
 - [BeFrugal: TurboTax store page](https://www.befrugal.com/store/turbotax/)
 - [BeFrugal: Stores that do not count toward the bonus](https://www.befrugal.com/bonus-exclusions/)
 - [BeFrugal: Terms and conditions](https://www.befrugal.com/help/termsandconditions/)
+- [Intuit: Where to buy TurboTax Desktop](https://ttlc.intuit.com/turbotax-support/en-us/help-article/intuit-product-orders/obtain-authentic-turbotax-programs/L1yYfitCw_US_en_US)
 - [IRS: First day of the 2026 filing season](https://www.irs.gov/newsroom/irs-announces-first-day-of-2026-filing-season-online-tools-and-resources-help-with-tax-filing)
 - [IRS: Get ready now for the 2027 filing season](https://www.irs.gov/newsroom/irs-reminder-get-ready-now-for-2027-filing-season)
 

@@ -50,7 +50,7 @@ Rakuten's terms for Sam's Club, read {{terms:Sam's Club}}, list these as earning
 
 Three of these matter more than the rest. Groceries and household essentials are a large share of a typical club order, and they earn 0%. Electronics earned 3% on November 24, 2026, but cell phones and iPads are carved out. Scan & Go, the store's phone checkout inside the club, does not earn.
 
-The terms do not say which personal care items are "select", or how large an order must be to count as high volume. Both are not confirmed. Whether tablets other than iPads earn is not stated.
+The terms do not say which personal care items are "select", or how large an order must be to count as high volume. Both are not confirmed. Whether tablets other than iPads earn is not stated. Software is not named among the exclusions, so TurboTax Desktop bought here should earn the day's rate; no Rakuten page this site read confirms it. More: [TurboTax cash back](/rakuten-turbotax-cash-back-how-it-works/).
 
 ## The membership tier, while it lasted
 

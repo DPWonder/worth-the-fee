@@ -36,6 +36,8 @@ Rakuten's terms for Staples list these as earning nothing:
 - The part of a purchase paid with a gift card or Staples Rewards
 - Orders Staples deems to be for reselling
 
+Software is not named either, so TurboTax Desktop bought here should earn the day's rate; no Rakuten page this site read confirms it. More: [TurboTax cash back](/rakuten-turbotax-cash-back-how-it-works/).
+
 Other printer brands are not named in the exclusions. Whether they count as tech or as "all other" is not confirmed; on December 7 both paid 2%, so it matters only when the rate is raised again.
 
 ## Two rules that are easy to miss

@@ -5,7 +5,11 @@ pressed the join button than on the pages about joining: it stood 950 to 1,400 p
 needs for the bonus, so this is where joining and buying belong together. In the browser only, the short box that build.py's quick_join puts under the answer moves above it and
 names the store, the rate read there this morning and what one order can bring. The page's own text stays word for word, so what assistants and search engines read is unchanged.
 A press there is counted as position "order". Rate, bonus, purchases and last day come from the readings; a page whose own answer to "does a first order there count
-toward the bonus?" is not a plain yes (Walmart, trips, Apple, no cash back today) and any page once the offer's last day has passed keep the old box. After the press the next step names the store as well (extras_firstorder.py). Undo: ON = False."""
+toward the bonus?" is not a plain yes (Walmart, trips, Apple, no cash back today) and any page once the offer's last day has passed keep the old box. After the press the next step names the store as well (extras_firstorder.py). Undo: ON = False.
+
+Second words since December 30 (SUM, position "sum"; a helper read 23 pages as somebody about to buy): the box never said why to join HERE. An assistant often hands over a link straight to Rakuten
+as well, and there a new member finds $10, not $50. The box now gives both sums for $100 of qualifying items, says what waiting for the best rate we have read would add, and that a cart filled before
+joining may not count. The $10 stands only while redate_bonus.py read it on the day of the rates; without that reading, and on the pages of SUM_NOT (the comparison), the first words stay. Undo: SUM = False."""
 import csv
 import html
 import json
@@ -16,12 +20,14 @@ import extras_tools as x
 import next_terms
 
 ON = True
+SUM = True
+SUM_NOT = {"rakuten-best-buy-cash-back-how-it-works", "rakuten-target-cash-back-how-it-works", "rakuten-neiman-marcus-cash-back-how-it-works"}   # E133 is read on these three
 ASK = False   # the second try, ready since December 29: the box asks who already has Rakuten. The join button stays one press; "I have it" says what to do on this order instead
 COUNTS = re.compile(r"count toward Rakuten's \$\d+ bonus\? Yes, and one order is enough")   # the page's own answer on a first order (build.py); any other answer keeps the old box
 BOX = re.compile(r'(<div class="answer">.*?</div>)(<p class="minicta quickjoin">(?:(?!</p>).)*</p>)', re.S)
 JS = ("<script>(function(){var q=document.querySelector('.quickjoin'),a=document.querySelector('.answer'),s=q&&q.querySelector('span'),b=q&&q.querySelector('a[data-go=\"rakuten\"]'),t;"
       "if(!a||!s||!b)return;window.wtfStore=%s;s.innerHTML=%s;t=document.createElement('span');t.innerHTML=%s;t.style.cssText='flex-basis:100%%;font-size:.86em';q.appendChild(t);"
-      "a.parentNode.insertBefore(q,a);q.style.margin='0 0 18px';b.setAttribute('data-pos','order')})()</script>")
+      "a.parentNode.insertBefore(q,a);q.style.margin='0 0 18px';b.setAttribute('data-pos',%s)})()</script>")
 
 
 # after JS, only with ASK: a second button; its press is counted (have_rakuten), and the box then speaks to a member. The page's own BeFrugal box moves up when it has one.
@@ -66,6 +72,37 @@ def words(store, rate, s, nots, day):
             f"{nots} Join by {s['last']}, then open {name} from Rakuten. The bonus is paid later, not at checkout.")
 
 
+def _usd(n):
+    return f"${n:.2f}".replace(".00", "")
+
+
+def waiting(b, store, now):
+    """What waiting for the best rate of our own mornings would add to the same $100, or "" with fewer than ten readings."""
+    seen = [(d, b._pct(r)) for d, r in sorted(b.RATE_HIST.get(store, {}).items()) if d <= b.RATE_DAY and b._pct(r) is not None]
+    if len(seen) < 10:
+        return ""
+    top = max(p for _, p in seen)
+    if top > now:
+        day = date.fromisoformat(max(d for d, p in seen if p == top))
+        return (f"Waiting for a better rate? The highest of our {len(seen)} mornings, {b._say(b.RATE_HIST[store][day.isoformat()])} on {day:%B} {day.day}, would add at most {_usd(top - now)} to this $100. ")
+    if all(p == now for _, p in seen):
+        return f"Waiting for a better rate? It was the same on all {len(seen)} mornings we read it. "
+    return f"This morning's rate is the highest of our {len(seen)} mornings. "
+
+
+def sums(b, store, rate, s, nots, day):
+    """The same box with the two sums. None when a sum cannot be stated: then words() stays. "pays a $50 bonus ... you need $50 of qualifying" is what the phone bar reads its line from."""
+    now, other = b._pct(rate), b.ROOT / "research" / "rakuten-other-bonuses-read.txt"
+    if now is None or not other.exists() or other.read_text().strip() != b.RATE_DAY or s["now"] != "$50":
+        return None
+    name, up = html.escape(store), "up to " if rate.lower().startswith("up") else ""
+    line = "<span style='display:block'><strong>%s</strong> %s</span>"
+    return (f"<strong>New to Rakuten? {'A first order with $100' if store in FIRST else '$100'} of qualifying items at {name} brings back:</strong>"
+            + line % (up + _usd(50 + now), "if you join through this link") + line % (up + _usd(10 + now), "on Rakuten's own store page ($10 bonus)")
+            + f"Rakuten pays a $50 bonus on top of {'cash back of ' if up else 'the '}{html.escape(b._say(rate))}{'' if up else ' cash back'} (read {day}); you need {s['spend']} of qualifying purchases within {s['window']}. Referral link: we earn if you sign up.",
+            f"{waiting(b, store, now)}{nots} Join first, open {name} from Rakuten, then fill the cart: one filled before may not count. The bonus is paid later, not at checkout.")
+
+
 def ask(s, has, nots, name="the store"):
     """The second try's three texts: the join button, and what the box says to somebody who has Rakuten."""
     return ASK_JS % (_js(f"I'm new: join with the {s['now']}"),
@@ -83,7 +120,7 @@ def place():
     s = next_terms.state()
     if not (ON and s and s["open"]):
         return "off"
-    b, n, none = x._b(), 0, []
+    b, n, given, none = x._b(), 0, 0, []
     stores = json.loads((b.OUT / "data" / "search.json").read_text())["stores"]
     terms = {r["store"]: r["short"].strip().rstrip(".") for r in csv.DictReader((b.ROOT / "research" / "store-terms.csv").open()) if r["short"].strip()}
     day = f"{date.fromisoformat(b.RATE_DAY):%B %-d}"
@@ -103,14 +140,15 @@ def place():
             continue
         nots = _not(store, text, terms)
         two = ask(s, f": {html.escape(re.sub('^Up', 'up', rate))} cash back there on {day}", nots, html.escape(store)) if ASK else ""
-        f.write_text(page[:m.end()] + JS % (_js(store), *map(_js, words(store, rate, s, nots, day))) + two + page[m.end():])
-        n += 1
+        new = sums(b, store, rate, s, nots, day) if SUM and slug not in SUM_NOT else None
+        f.write_text(page[:m.end()] + JS % (_js(store), *map(_js, new or words(store, rate, s, nots, day)), "'sum'" if new else "'order'") + two + page[m.end():])
+        n, given = n + 1, given + bool(new)
     some = 0
     for slug, (what, nots) in PRODUCTS.items():
         f = b.OUT / slug / "index.html"
         page = f.read_text() if f.exists() else ""
         m = BOX.search(page)
         if m and "a.parentNode.insertBefore(q,a)" not in page and re.findall(r'data-go="([a-z]+)"', m.group(2)) == ["rakuten"]:
-            f.write_text(page[:m.end()] + JS % ('""', *map(_js, product(what, nots, s))) + (ask(s, "", nots) if ASK else "") + page[m.end():])
+            f.write_text(page[:m.end()] + JS % ('""', *map(_js, product(what, nots, s)), "'order'") + (ask(s, "", nots) if ASK else "") + page[m.end():])
             some += 1
-    return f"{n} store pages, {some} of {len(PRODUCTS)} product pages" + (f", the old box stays on {len(none)} (a first order there does not count for sure, or no cash back today)" if none else "")
+    return f"{n} store pages ({given} with the two sums), {some} of {len(PRODUCTS)} product pages" + (f", the old box stays on {len(none)} (a first order there does not count for sure, or no cash back today)" if none else "")

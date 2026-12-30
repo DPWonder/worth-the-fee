@@ -2,7 +2,7 @@
 
 Source: https://itsworththefee.com/rakuten-chewy-cash-back-how-it-works/
 Rate read from Rakuten: 2026-12-30
-Facts checked: 2026-12-14
+Facts checked: 2026-12-30
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
 On December 30, 2026, Rakuten's page for Chewy showed 2% cash back (2 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the lowest of our 37 daily readings since Nov 24). BeFrugal's page for Chewy showed 6% cash back the same morning, for up to $120 of a new member's first order, then 1%.
@@ -54,8 +54,9 @@ That leaves a sum for regular buyers. A one-time order placed through Rakuten ea
 | One-time, at 2% | $0 | $1.60 | $1.60 |
 | One-time, at 4% | $0 | $3.20 | $3.20 |
 | Repeat Autoship, 5% off | $4.00 | $0 | $4.00 |
+| One-time, at 2%, as a new Rakuten member's first order | $0 | $1.60 and the $50 bonus | $51.60 |
 
-At these figures the repeat Autoship discount is worth more than either rate, and it arrives as a lower price rather than weeks later. Taxes and shipping do not count toward cash back. Whether canceling Autoship and starting a new one counts as a new "initial order" is not confirmed.
+For somebody who already has Rakuten, the repeat Autoship discount is worth more at these figures than either rate, and it arrives as a lower price rather than weeks later. Taxes and shipping do not count toward cash back. Whether canceling Autoship and starting a new one counts as a new "initial order" is not confirmed.
 
 ## Other terms
 
