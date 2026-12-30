@@ -4454,6 +4454,8 @@ def season_line(path):
         return ""
     today = date.today().isoformat()
     links = []
+    if today in ("2026-12-29", "2026-12-30"):   # owner 2026-12-29: one day only; the words say who names it, until Rakuten shows the amount itself
+        links.append(f'<a href="{BASE}rakuten-sofi-400-december-30-2026/">Wednesday, December 30: the one-day SoFi offer at Rakuten that two blogs name, and which deposit counts</a>')
     if today <= "2026-12-15":
         links.append(f'<a href="{BASE}rakuten-green-monday-cash-back-2026/">Green Monday, December 14</a>')
     if extras_pickup.dated(today):   # owner 2026-12-23: nothing ships in time any more, and an order picked up in the store earns; gone on December 25
@@ -4941,7 +4943,7 @@ def google_keep(slug):
     return GOOGLE_KEEP is None or s in GOOGLE_KEEP or s in PROTECTED_SLUGS or s in GOOGLE_OPEN
 # Owner 2026-12-28: pages rewritten for something that is about to be asked. The list of opened pages cannot know them yet, and a page closed to Google stands
 # neither in the sitemap nor in the addresses handed to Bing one by one (bing-submit.py). Out again when nobody has opened them by March 1. Undo: empty this set.
-GOOGLE_OPEN = {"rakuten-sign-up-bonus-january-2027", "rakuten-turbotax-cash-back-how-it-works", "sign-up-bonus-no-bank-account-no-credit-check",
+GOOGLE_OPEN = {"rakuten-sofi-400-december-30-2026", "rakuten-sign-up-bonus-january-2027", "rakuten-turbotax-cash-back-how-it-works", "sign-up-bonus-no-bank-account-no-credit-check",
                "card-credits-checklist-2027", "trip-cash-back-hotel-car-tours"}
 # Owner 2026-12-21 (the owner's order for every project, passed on by the operator: prune thin pages Google does not index): every page with
 # "referral" or "sign-up-bonus" in its address was let off the 28-day test below, so these near-copies stayed open to Google. Nobody
@@ -5934,11 +5936,11 @@ def related_html(pg, pages, k=6):
             more += ('<p class="bykind">Read every morning: ' + " &middot; ".join(
                 f'<a href="{BASE}{p}">{esc(t)}</a>' for p, t in today_links) + ".</p>")
     if len(picks) < k:
-        df, old = {}, [p for p in pages if p["slug"] != extras_trip.SLUG]   # counted without the trip page: one more title had swapped two cards on the Amex Gold page
+        df, old = {}, [p for p in pages if p["slug"] not in (extras_trip.SLUG, "rakuten-sofi-400-december-30-2026")]   # counted without the trip page: one more title had swapped two cards on the Amex Gold page
         for p in old:
             for w in _title_words(p["title"]):
                 df[w] = df.get(w, 0) + 1
-        mine, taken = _title_words(pg["title"]), {p["slug"] for p in picks} | {pg["slug"]}
+        mine, taken = _title_words(pg["title"]), {p["slug"] for p in picks} | {pg["slug"], "rakuten-sofi-400-december-30-2026"}   # an offer of one day is on nobody's card
         score = lambda p: sum(math.log(len(old) / df[w]) for w in mine & _title_words(p["title"]))
         if pg["slug"] not in EVENT_ENDS:
             taken |= {s for s, last in EVENT_ENDS.items() if last < date.today().isoformat()}
