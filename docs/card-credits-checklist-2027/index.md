@@ -4,11 +4,24 @@ Source: https://itsworththefee.com/card-credits-checklist-2027/
 Facts checked: 2026-12-23
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
+What you have not used of these credits ends on Thursday, December 31, 2026. Amex Platinum: hotel (up to $300), airline fees ($200), Resy ($100), lululemon ($75), Uber Cash ($35), streaming ($25). Amex Gold: Resy ($50), dining ($10), Uber Cash ($10), Dunkin' ($7). Sapphire Reserve: dining ($150), StubHub ($150), The Edit (what is left of $500). New amounts start January 1.
+
 Most Amex Platinum, Amex Gold and Sapphire Reserve credits reset on January 1, 2027. The first monthly ones end January 31, quarterly ones March 31, half-year ones June 30, yearly ones December 31. Unused amounts are lost. The Reserve's $300 travel credit follows your account anniversary instead.
 
 This page is information, not financial advice. No link on it pays this site. The pages it leads to have referral links: the person who runs this site gets points when somebody is approved for a card through one.
 
-**Still this year:** what is left of the 2026 monthly, quarterly, half-year and yearly amounts ends on December 31, 2026 (for the Oura Ring credit the day is not confirmed). Use a January amount from January 1, not before.
+## What can you still use by Thursday without leaving home?
+
+- **Amex Platinum hotel credit, up to $300:** the booking counts, not the stay. It must be processed before 11:59 PM Central. [How it works](/amex-platinum-hotel-credit-how-it-works/).
+- **Uber Cash, $35 on the Platinum and $10 on the Gold:** it also pays for Uber Eats, until 11:59 PM Hawaii time. [How it works](/amex-platinum-uber-credit-worth-it/).
+- **StubHub on the Sapphire Reserve, up to $150:** activate it first, then buy the ticket. One processed late can count for January, and a gift card does not count. [How it works](/chase-sapphire-reserve-stubhub-credit-how-it-works/).
+- **lululemon on the Platinum, up to $75:** an online order can be charged later and then count for January. A store is safer. [How it works](/amex-platinum-lululemon-credit-how-it-works/).
+
+Most of the others need enrollment first, and Resy and the Reserve's dining credit need a meal at a listed restaurant. For the Oura Ring credit the last day is not confirmed. Buying something only to use up a credit is still spending.
+
+All of them, with what counts: [Amex Platinum](/amex-platinum-credits-real-value/), [Amex Gold](/amex-gold-card-worth-the-fee/), [Sapphire Reserve](/chase-sapphire-reserve-credits-real-value/).
+
+## The 2027 checklist
 
 Tick a credit once you have used it. Ticks stay in your own browser and clear by themselves when the next period starts. Under each table you can put that card's last days into your calendar.
 
