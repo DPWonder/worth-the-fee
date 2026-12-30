@@ -96,3 +96,5 @@ No. It is paid as Shopping Rewards, which the terms say may never be redeemed fo
 - [Capital One Shopping: Help center](https://capitaloneshopping.com/help)
 - [Capital One Shopping: Terms of service](https://capitaloneshopping.com/our-terms/terms-of-service)
 - [Capital One Shopping on the App Store](https://apps.apple.com/us/app/capital-one-shopping-save-now/id1089294040)
+
+Paused since December 28, 2026: this site's own Capital One Shopping link is off while we check a problem with sign-ups.

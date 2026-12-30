@@ -115,6 +115,28 @@ def _lead_open(page, key):
     return page, out
 
 
+def _who(page):
+    """Who the buttons belong to: only Rakuten's are left (12-28, a reader's remark). The text copies for assistants (index.md, llms-full.txt) said it wrong until December 29."""
+    return re.sub(r"The buttons on this page are this site's own referral links for (?:Rakuten and Capital One Shopping|Capital One Shopping and Rakuten)(?:, the two programs compared with TopCashback below)?(?=[:;])",
+                  "The Rakuten buttons on this page are this site's own referral links", page)
+
+
+def _copies(b, slugs, name, day):
+    """The text copies of the pages whose button went off: the same words as on the page, and one line at the end that the link is paused."""
+    n = 0
+    for slug in slugs:
+        f = b.OUT / slug / "index.md"
+        old = f.read_text() if slug and f.exists() else ""
+        if name not in old:
+            continue
+        f.write_text(_who(old).rstrip("\n") + f"\n\nPaused since {day}: this site's own {name} link is off while we check a problem with sign-ups.\n")
+        n += 1
+    f = b.OUT / "llms-full.txt"
+    if n and f.exists():
+        f.write_text(_who(f.read_text()))
+    return n
+
+
 def _no_buttons(page, key, name, slug):
     """No button to the paused link: its boxes keep the program's terms, and sentences about the button name the link that is there."""
     button = re.compile(rf' ?<a class="btn[^"]*"[^>]*data-go="{key}"[^>]*>[^<]*</a>')
@@ -145,9 +167,7 @@ def _no_buttons(page, key, name, slug):
                             "what each pays the person who runs this site is stated beside the button.",
                             "The button on this page is this site's own referral link for another cash back site, BeFrugal, which a Rakuten member can still join as a new member; "
                             "what it pays the person who runs this site is stated beside the button.")
-    # who the buttons belong to: only Rakuten's are left (12-28, a reader's remark)
-    page = re.sub(r"The buttons on this page are this site's own referral links for (?:Rakuten and Capital One Shopping|Capital One Shopping and Rakuten)(?:, the two programs compared with TopCashback below)?(?=[:;])",
-                  "The Rakuten buttons on this page are this site's own referral links", page)
+    page = _who(page)
     if 'data-go="rakuten"' in page:
         now = _terms()[0]
         page = re.sub(rf"The button on this page is this site's own referral link[;.] [Ii]f you join through it and qualify, the person who runs this site also gets (?:\$\d+ in )?{name} rewards\."
@@ -173,10 +193,12 @@ def place(paused):
             r = re.search(r"When checked on ([A-Z][a-z]+ \d+, \d{4}), its offer terms gave (\$\d+)", page)
             return (f'<p class="offnow"><strong>Our {b.esc(name)} link is off since {day}</strong>, while we check a problem with sign-ups. The {r.group(2)} comes through a member\'s link, as read on '
                     f"{r.group(1)}. If you know a member, ask for theirs before you open an account: the offer is for first accounts only, and we found no amount stated for joining without a link.</p>") if r else note
+        off = []
         for f in [b.OUT / "index.html", *b.OUT.glob("*/index.html")]:
             page = f.read_text()
             if f'data-go="{key}"' not in page:
                 continue
+            off.append(f.parent.name if f.parent != b.OUT else "")
             slug, out, had = f.parent.name, 0, page.count(f'href="{b.BASE}go/{key}/"')
             shared = LEAD_OPEN and key in SAID and 'data-go="rakuten"' in page and slug not in OWNERS
             if shared:
@@ -213,6 +235,8 @@ def place(paused):
                 page = page.replace("</body>", f"<!--paused:{out}--></body>", 1)
             f.write_text(page)
             n += 1
+        if NO_BUTTONS:
+            _copies(b, off, name, day)
     if paused and box and next_terms.join_by() == "December 31":
         for slug, (words, holds) in FIRST.items():
             f = b.OUT / slug / "index.html"

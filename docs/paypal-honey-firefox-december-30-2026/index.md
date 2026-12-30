@@ -6,7 +6,7 @@ Publisher: Worth the Fee (independent; some pages end with a disclosed referral 
 
 From Wednesday, December 30, 2026 the PayPal Honey extension is no longer available on Firefox, by PayPal's own notice. It stays on Chrome, Safari, Edge and Opera, and your points, Droplist and settings are kept. Four shopping extensions whose makers name Firefox are Rakuten, Capital One Shopping, TopCashback and BeFrugal; of these, Rakuten's and Capital One Shopping's own pages say they look for coupon codes too.
 
-This page is information, not financial advice. The buttons on this page are this site's own referral links for Rakuten and Capital One Shopping: if you join through one and qualify, the person who runs this site earns too. We earn nothing from PayPal Honey.
+This page is information, not financial advice. The Rakuten buttons on this page are this site's own referral links: if you join through one and qualify, the person who runs this site earns too. We earn nothing from PayPal Honey.
 
 ## What PayPal's notice says
 
@@ -84,3 +84,5 @@ Rakuten or Capital One Shopping if you want help with codes as well as something
 - Mozilla's add-ons, read December 24, 2026: [Rakuten](https://addons.mozilla.org/en-US/firefox/addon/ebates/), [Capital One Shopping](https://addons.mozilla.org/en-US/firefox/addon/wikibuy-for-firefox/)
 - [Rakuten: Using the extension with other coupon or rewards sites](https://www.rakuten.com/help/article/using-the-cash-back-button-with-other-similar-browser-extensions-360001446948)
 - [Capital One Shopping: Help center](https://capitaloneshopping.com/help)
+
+Paused since December 28, 2026: this site's own Capital One Shopping link is off while we check a problem with sign-ups.

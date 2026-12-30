@@ -106,3 +106,5 @@ No. Check the store's own page on the day, read any "up to" category list, and w
 - [BeFrugal: Refer-a-Friend program and terms](https://www.befrugal.com/refer-a-friend/)
 - [Capital One Shopping: Help center](https://capitaloneshopping.com/help)
 - [TopCashback: How do I receive my Cash Back?](https://www.topcashback.com/help/receive-cash-back/)
+
+Paused since December 28, 2026: this site's own Capital One Shopping link is off while we check a problem with sign-ups.

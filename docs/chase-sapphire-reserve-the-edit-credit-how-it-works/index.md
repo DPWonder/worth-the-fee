@@ -21,6 +21,10 @@ This page is information, not financial advice. The Reserve's other credits are 
 
 Before 2026 the credit was split by half-year.
 
+## Booked by December 31 for a stay in 2027: does it count?
+
+Chase's terms, read December 29, 2026, count the prepaid purchase and name no date for the stay. For The Edit, pay before 11:59 PM Eastern (8:59 PM Pacific) on December 31; a booking processed late can count for 2027's credit instead. The one-time $250 for select hotels takes purchases through December 31, 2026 and has no 2027 period. For that one a card guide, AskSebby, speaks of stays in 2026 (we saw this in a search result only), so ask Chase before you prepay.
+
 ## What comes with an Edit stay
 
 The Points Guy lists the on-property benefits as daily breakfast for two, a $100 property credit per booking, a room upgrade and early check-in or late checkout when available, and Wi-Fi where offered. Upgraded Points notes that back-to-back bookings at the same hotel get one set of benefits, not two.

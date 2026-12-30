@@ -86,3 +86,5 @@ Yes, by the offer terms read on December 28, 2026: at least $10 within 30 days o
 - [Capital One Shopping: Invite page with the offer terms (sign-in required)](https://capitaloneshopping.com/account-settings/invite-friends)
 - [Capital One Shopping: Help center](https://capitaloneshopping.com/help)
 - [Capital One Shopping: Terms of service](https://capitaloneshopping.com/our-terms/terms-of-service)
+
+Paused since December 28, 2026: this site's own Capital One Shopping link is off while we check a problem with sign-ups.

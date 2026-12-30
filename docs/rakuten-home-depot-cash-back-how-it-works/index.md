@@ -127,3 +127,5 @@ Joining costs nothing; the one fee in the terms is covered in [is Rakuten free](
 - [Rakuten: How does Rakuten work?](https://www.rakuten.com/help/article/how-does-rakuten-work-360002117047)
 
 Stores at their highest rate today: https://itsworththefee.com/rakuten-stores-at-highest-rate-today/
+
+Paused since December 28, 2026: this site's own Capital One Shopping link is off while we check a problem with sign-ups.

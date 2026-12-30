@@ -105,3 +105,5 @@ Stores pay it a commission for each shopper it sends, and it passes part of that
 - [Rakuten: The history of Rakuten](https://www.rakuten.com/blog/history-of-rakuten/)
 - [Wikipedia: Rakuten Rewards](https://en.wikipedia.org/wiki/Rakuten_Rewards)
 - [Rakuten Group: About](https://global.rakuten.com/corp/about/)
+
+Paused since December 28, 2026: this site's own Capital One Shopping link is off while we check a problem with sign-ups.

@@ -6,7 +6,7 @@ Publisher: Worth the Fee (independent; some pages end with a disclosed referral 
 
 Capital One Shopping gives a new member who joins through a member's link $80 in gift-card rewards for adding its browser extension and buying for $10 within 30 days, or 21 days on an iPhone to be safe (terms read December 28, 2026). Rakuten gives $50 for its extension and three purchases of $25 or more within 30 days, or $50 through a member's link, without any extension, for $50 of purchases within 90 days (read December 29, 2026). ShopBack is reported to give $5 for adding its extension and using it once; the other companies we checked pay for joining without one, or nothing.
 
-None of them pays for the installation alone, and not every one runs on every device: the box on this page answers for yours. This page is information, not financial advice. The buttons on this page are this site's own referral links for Capital One Shopping and Rakuten; what each pays the person who runs this site is stated beside the button at the end. The order follows what a new member gets, not what we get: first what pays on your device, then the larger amount.
+None of them pays for the installation alone, and not every one runs on every device: the box on this page answers for yours. This page is information, not financial advice. The Rakuten buttons on this page are this site's own referral links; what each pays the person who runs this site is stated beside the button at the end. The order follows what a new member gets, not what we get: first what pays on your device, then the larger amount.
 
 ## Where each one runs
 
@@ -97,3 +97,5 @@ Yes, once the bonus is in your account. Before that, removing it loses the bonus
 - Terms and privacy policies behind the offers, each with the day it was read, on our own pages: [Capital One Shopping's offer](/capital-one-shopping-sign-up-bonus/) and [its privacy policy](/is-capital-one-shopping-safe/), [what Rakuten's extension collects](/rakuten-browser-extension-safe-privacy/), [TopCashback's offer](/does-topcashback-have-a-sign-up-bonus/) and [its extension](/topcashback-browser-extension-how-it-works/)
 - [Doctor of Credit: ShopBack](https://www.doctorofcredit.com/shopback-shopping-portal-20-signup-bonus-earn-cashback-on-amazon-ubereats-more/), [Doctor of Credit: the airline portals](https://www.doctorofcredit.com/airline-shopping-portals-install-browser-extension-spend-25-to-earn-1000-1500-bonus-miles-united-american-delta-southwest-atmos/)
 - [California Case Summaries: the creators' case against Rakuten](https://lexcalifornia.com/business-transactions/oganesyan-v-rakuten-cookie-stuffing-affiliate-commissions/)
+
+Paused since December 28, 2026: this site's own Capital One Shopping link is off while we check a problem with sign-ups.

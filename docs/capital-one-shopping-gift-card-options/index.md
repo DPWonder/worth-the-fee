@@ -70,3 +70,5 @@ Up to three business days to show in your account, per its help center; the conf
 - [Capital One Shopping: Help center, gift cards](https://capitaloneshopping.com/help?sp_faqs=true&category=gift-cards)
 - [Capital One Shopping: Help center](https://capitaloneshopping.com/help)
 - [Capital One Shopping: Redemption page (sign-in required)](https://capitaloneshopping.com/redeem)
+
+Paused since December 28, 2026: this site's own Capital One Shopping link is off while we check a problem with sign-ups.

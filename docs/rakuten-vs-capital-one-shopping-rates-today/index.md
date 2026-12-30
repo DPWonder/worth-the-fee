@@ -144,3 +144,5 @@ No. Capital One Shopping pays Shopping Rewards, which have no cash value and are
 - Rakuten store pages: https://www.rakuten.com/stores
 - Capital One Shopping: https://capitaloneshopping.com/
 - Our readings: https://itsworththefee.com/data/rakuten-rates.csv and https://itsworththefee.com/data/capital-one-shopping-rates.csv
+
+Paused since December 28, 2026: this site's own Capital One Shopping link is off while we check a problem with sign-ups.

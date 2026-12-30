@@ -115,3 +115,5 @@ Cash back on your own purchases is generally treated as a rebate that lowers the
 - [TopCashback: How do I receive my Cash Back?](https://www.topcashback.com/help/receive-cash-back/)
 - [TopCashback: Why is my Cash Back missing?](https://www.topcashback.com/help/cash-back-missing/)
 - [Capital One Shopping: Help center](https://capitaloneshopping.com/help)
+
+Paused since December 28, 2026: this site's own Capital One Shopping link is off while we check a problem with sign-ups.

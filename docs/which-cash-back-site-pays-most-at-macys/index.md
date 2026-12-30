@@ -32,3 +32,4 @@ Each site states its own exclusions on its Macy's page, and a rate can change wi
 
 This site does not read TopCashback or RetailMeNot, so they are not ranked here; their Macy's pages refused an automated read on December 7, 2026. If you use one of them, open its Macy's page next to these before you buy and start from the highest. The two rates above were read on December 29, 2026.
 
+Paused since December 28, 2026: this site's own Capital One Shopping link is off while we check a problem with sign-ups.

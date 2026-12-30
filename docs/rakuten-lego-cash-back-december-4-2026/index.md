@@ -148,3 +148,5 @@ LEGOLAND tickets, BrickLink items, gift cards, the part paid with Insiders point
 - [Rakuten: Why didn't I earn cash back?](https://www.rakuten.com/help/article/why-didnt-i-earn-cash-back-360036367393)
 - [Rakuten: When will I get paid?](https://www.rakuten.com/help/article/when-will-i-get-paid-360002117667)
 - [This site's daily rate file](/rakuten-rate-history/)
+
+Paused since December 28, 2026: this site's own Capital One Shopping link is off while we check a problem with sign-ups.

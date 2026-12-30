@@ -92,3 +92,5 @@ Rakuten pays by PayPal or check, and TopCashback to a bank account, Venmo or Pay
 - [TopCashback: Join page with $25 sign-up bonus](https://www.topcashback.com/join-us/the-points-guy/)
 - [Capital One Shopping: Help center](https://capitaloneshopping.com/help)
 - [Capital One Shopping: Terms of service](https://capitaloneshopping.com/our-terms/terms-of-service)
+
+Paused since December 28, 2026: this site's own Capital One Shopping link is off while we check a problem with sign-ups.

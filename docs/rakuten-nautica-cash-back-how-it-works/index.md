@@ -151,3 +151,5 @@ Rakuten's page lists a code for 15% off $100 or 20% off $150, shown at 4% cash b
 - [This site's daily rate file](/rakuten-rate-history/)
 
 Stores at their highest rate today: https://itsworththefee.com/rakuten-stores-at-highest-rate-today/
+
+Paused since December 28, 2026: this site's own Capital One Shopping link is off while we check a problem with sign-ups.

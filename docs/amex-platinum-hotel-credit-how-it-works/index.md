@@ -37,7 +37,7 @@ Prepaid is not the same as non-refundable. One Mile at a Time notes that many pr
 | The Hotel Collection | Two nights | Two nights |
 | Airbnb Luxe (Amextravel.com or the Amex Travel app) | Two nights | Two nights |
 
-The Fine Hotels + Resorts change is on Amex's own pages and in four other guides. A one-night Fine Hotels + Resorts booking made by December 31, 2026 still counts.
+The Fine Hotels + Resorts change is on Amex's own pages and in four other guides. A one-night Fine Hotels + Resorts booking still counts if it was made and processed before 11:59 PM Central on December 31, 2026.
 
 For how the two hotel programs differ, see [Fine Hotels + Resorts vs. The Hotel Collection](/fine-hotels-resorts-vs-hotel-collection/).
 

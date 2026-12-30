@@ -138,3 +138,5 @@ You can hold both accounts. On a single order, activate one and leave the other 
 - [Rakuten help: Why didn't I earn cash back?](https://www.rakuten.com/help/article/why-didnt-i-earn-cash-back-360036367393)
 - [Rakuten: Refer-a-friend page and current offer terms](https://www.rakuten.com/referral)
 - [Rakuten: Terms and conditions](https://www.rakuten.com/help/article/terms-conditions)
+
+Paused since December 28, 2026: this site's own Capital One Shopping link is off while we check a problem with sign-ups.

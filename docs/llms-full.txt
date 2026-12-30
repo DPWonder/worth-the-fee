@@ -5883,7 +5883,7 @@ Prepaid is not the same as non-refundable. One Mile at a Time notes that many pr
 | The Hotel Collection | Two nights | Two nights |
 | Airbnb Luxe (Amextravel.com or the Amex Travel app) | Two nights | Two nights |
 
-The Fine Hotels + Resorts change is on Amex's own pages and in four other guides. A one-night Fine Hotels + Resorts booking made by December 31, 2026 still counts.
+The Fine Hotels + Resorts change is on Amex's own pages and in four other guides. A one-night Fine Hotels + Resorts booking still counts if it was made and processed before 11:59 PM Central on December 31, 2026.
 
 For how the two hotel programs differ, see [Fine Hotels + Resorts vs. The Hotel Collection](/fine-hotels-resorts-vs-hotel-collection/).
 
@@ -9646,7 +9646,7 @@ Publisher: Worth the Fee (independent; some pages end with a disclosed referral 
 
 Capital One Shopping gives a new member who joins through a member's link $80 in gift-card rewards for adding its browser extension and buying for $10 within 30 days, or 21 days on an iPhone to be safe (terms read December 28, 2026). Rakuten gives $50 for its extension and three purchases of $25 or more within 30 days, or $50 through a member's link, without any extension, for $50 of purchases within 90 days (read December 29, 2026). ShopBack is reported to give $5 for adding its extension and using it once; the other companies we checked pay for joining without one, or nothing.
 
-None of them pays for the installation alone, and not every one runs on every device: the box on this page answers for yours. This page is information, not financial advice. The buttons on this page are this site's own referral links for Capital One Shopping and Rakuten; what each pays the person who runs this site is stated beside the button at the end. The order follows what a new member gets, not what we get: first what pays on your device, then the larger amount.
+None of them pays for the installation alone, and not every one runs on every device: the box on this page answers for yours. This page is information, not financial advice. The Rakuten buttons on this page are this site's own referral links; what each pays the person who runs this site is stated beside the button at the end. The order follows what a new member gets, not what we get: first what pays on your device, then the larger amount.
 
 ## Where each one runs
 
@@ -14530,6 +14530,10 @@ This page is information, not financial advice. The Reserve's other credits are 
 
 Before 2026 the credit was split by half-year.
 
+## Booked by December 31 for a stay in 2027: does it count?
+
+Chase's terms, read December 29, 2026, count the prepaid purchase and name no date for the stay. For The Edit, pay before 11:59 PM Eastern (8:59 PM Pacific) on December 31; a booking processed late can count for 2027's credit instead. The one-time $250 for select hotels takes purchases through December 31, 2026 and has no 2027 period. For that one a card guide, AskSebby, speaks of stays in 2026 (we saw this in a search result only), so ask Chase before you prepay.
+
 ## What comes with an Edit stay
 
 The Points Guy lists the on-property benefits as daily breakfast for two, a $100 property credit per booking, a room upgrade and early check-in or late checkout when available, and Wi-Fi where offered. Upgraded Points notes that back-to-back bookings at the same hotel get one set of benefits, not two.
@@ -16498,7 +16502,7 @@ Publisher: Worth the Fee (independent; some pages end with a disclosed referral 
 
 Yes, but only on certain pages: as read on December 21, 2026, two of TopCashback's own partner join pages offered a new member a $25 sign-up bonus after earning $10 in cash back within 180 days, with the offer expiring December 31, 2027 (on December 1 the same pages said December 31, 2026), while its home page showed no sign-up bonus and its refer-a-friend page and terms stated no bonus for a person who joins through a member's link. Where you join from decides whether you get one.
 
-This page is information, not financial advice. This site has a TopCashback refer-a-friend link, and it is left off this page on purpose: a person who joins through a member's link is not shown the $25 that TopCashback's partner pages offer. The buttons on this page are this site's own referral links for Rakuten and Capital One Shopping, the two programs compared with TopCashback below; what each pays the person who runs this site is stated beside the button.
+This page is information, not financial advice. This site has a TopCashback refer-a-friend link, and it is left off this page on purpose: a person who joins through a member's link is not shown the $25 that TopCashback's partner pages offer. The Rakuten buttons on this page are this site's own referral links; what each pays the person who runs this site is stated beside the button.
 
 ## What each TopCashback page said on December 21, 2026
 
@@ -20343,7 +20347,7 @@ Publisher: Worth the Fee (independent; some pages end with a disclosed referral 
 
 From Wednesday, December 30, 2026 the PayPal Honey extension is no longer available on Firefox, by PayPal's own notice. It stays on Chrome, Safari, Edge and Opera, and your points, Droplist and settings are kept. Four shopping extensions whose makers name Firefox are Rakuten, Capital One Shopping, TopCashback and BeFrugal; of these, Rakuten's and Capital One Shopping's own pages say they look for coupon codes too.
 
-This page is information, not financial advice. The buttons on this page are this site's own referral links for Rakuten and Capital One Shopping: if you join through one and qualify, the person who runs this site earns too. We earn nothing from PayPal Honey.
+This page is information, not financial advice. The Rakuten buttons on this page are this site's own referral links: if you join through one and qualify, the person who runs this site earns too. We earn nothing from PayPal Honey.
 
 ## What PayPal's notice says
 
@@ -22545,6 +22549,13 @@ The headline above the list moved as well: up to 8% on November 24, up to 6% fro
 ## A shorter claim window
 
 Rakuten's general terms allow 90 days. The terms for this store, read on December 29, 2026, say missing cash back must be reported within 30 days of the order date. See [what to do when cash back did not track](/rakuten-missing-cash-back-what-to-do/).
+
+**The last days around New Year:**
+
+- Ordered on Cyber Monday, November 30: report missing cash back to Rakuten by December 30, 2026.
+- Ordered on December 1: by December 31, 2026.
+- Ordered on December 31: by January 30, 2027.
+- Sending something back: Best Buy takes back most purchases made October 30 to December 31 until January 15, 2027, by its [holiday calendar](https://corporate.bestbuy.com/2026/holiday-calendar/) (read December 29, 2026). Returned items lose their cash back.
 
 ## When you get the money
 

@@ -28,3 +28,4 @@ Rakuten pays cash back by check or PayPal, or as Amex or Bilt points. BeFrugal p
 
 Each site states its own exclusions on its Adidas page, and a rate can change within a day. These are the rates read once on December 29, 2026; the rate a site shows when you activate is the one that counts. By BeFrugal's terms, read December 23, 2026, Samba, Gazelle, Spezial and Evo SL earn 1%. Gift cards, orders of five or more items or of $1,500 and more, and many lines, among them Stan Smith, Ultraboost, Forum, Cloudfoam, Grand Court and Yeezy, earn nothing.
 
+Paused since December 28, 2026: this site's own Capital One Shopping link is off while we check a problem with sign-ups.

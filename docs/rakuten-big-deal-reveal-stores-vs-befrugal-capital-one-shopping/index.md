@@ -101,3 +101,5 @@ Each was, on its day: LEGO up to 20% on December 4, Columbia 22% on December 5, 
 - [BeFrugal: Under Armour](https://www.befrugal.com/store/underarmour/)
 - [Capital One Shopping: Under Armour](https://capitaloneshopping.com/s/underarmour.com/coupon)
 - [Rakuten: When will I get paid?](https://www.rakuten.com/help/article/when-will-i-get-paid-360002117667)
+
+Paused since December 28, 2026: this site's own Capital One Shopping link is off while we check a problem with sign-ups.

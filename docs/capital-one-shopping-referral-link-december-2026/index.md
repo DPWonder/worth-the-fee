@@ -69,3 +69,5 @@ No. The help center says you do not need to be a Capital One bank customer or ca
 - [Capital One Shopping: Invite page with the offer terms (sign-in required)](https://capitaloneshopping.com/account-settings/invite-friends)
 - [Capital One Shopping: Help center](https://capitaloneshopping.com/help)
 - [Capital One Shopping: Terms of service](https://capitaloneshopping.com/our-terms/terms-of-service)
+
+Paused since December 28, 2026: this site's own Capital One Shopping link is off while we check a problem with sign-ups.

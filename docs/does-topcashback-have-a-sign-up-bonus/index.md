@@ -6,7 +6,7 @@ Publisher: Worth the Fee (independent; some pages end with a disclosed referral 
 
 Yes, but only on certain pages: as read on December 21, 2026, two of TopCashback's own partner join pages offered a new member a $25 sign-up bonus after earning $10 in cash back within 180 days, with the offer expiring December 31, 2027 (on December 1 the same pages said December 31, 2026), while its home page showed no sign-up bonus and its refer-a-friend page and terms stated no bonus for a person who joins through a member's link. Where you join from decides whether you get one.
 
-This page is information, not financial advice. This site has a TopCashback refer-a-friend link, and it is left off this page on purpose: a person who joins through a member's link is not shown the $25 that TopCashback's partner pages offer. The buttons on this page are this site's own referral links for Rakuten and Capital One Shopping, the two programs compared with TopCashback below; what each pays the person who runs this site is stated beside the button.
+This page is information, not financial advice. This site has a TopCashback refer-a-friend link, and it is left off this page on purpose: a person who joins through a member's link is not shown the $25 that TopCashback's partner pages offer. The Rakuten buttons on this page are this site's own referral links; what each pays the person who runs this site is stated beside the button.
 
 ## What each TopCashback page said on December 21, 2026
 
@@ -86,3 +86,5 @@ Join as a new member from a TopCashback page that shows the offer, then earn $10
 - [Rakuten: Refer-a-friend page and current offer terms](https://www.rakuten.com/referral)
 - [Capital One Shopping: Help center](https://capitaloneshopping.com/help)
 - [BeFrugal: Refer-a-Friend program and terms](https://www.befrugal.com/refer-a-friend/)
+
+Paused since December 28, 2026: this site's own Capital One Shopping link is off while we check a problem with sign-ups.

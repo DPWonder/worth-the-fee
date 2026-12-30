@@ -76,7 +76,14 @@ The headline above the list moved as well: up to 8% on November 24, up to 6% fro
 
 Rakuten's general terms allow 90 days. The terms for this store, read on {{terms:Best Buy}}, say missing cash back must be reported within 30 days of the order date. See [what to do when cash back did not track](/rakuten-missing-cash-back-what-to-do/).
 
-## When you get the money
+{{until:2027-01-15|**The last days around New Year:**
+
+- Ordered on Cyber Monday, November 30: report missing cash back to Rakuten by December 30, 2026.
+- Ordered on December 1: by December 31, 2026.
+- Ordered on December 31: by January 30, 2027.
+- Sending something back: Best Buy takes back most purchases made October 30 to December 31 until January 15, 2027, by its [holiday calendar](https://corporate.bestbuy.com/2026/holiday-calendar/) (read December 29, 2026). Returned items lose their cash back.
+
+|}}## When you get the money
 
 The listing says cash back is added to the Rakuten account the same day. Online purchases typically take 3 to 14 weeks to be confirmed, then are paid on the next of four dates a year. See [when Rakuten pays](/rakuten-when-do-you-get-paid/). Card rewards are separate and come on top; see [stacking with card rewards](/rakuten-stack-with-credit-card-rewards/).
 

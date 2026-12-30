@@ -107,3 +107,5 @@ Its privacy policy says it does not sell personal information to third parties f
 - [ABA Banking Journal: the influencer lawsuit against Capital One, January 2026](https://bankingjournal.aba.com/2026/01/virginia-district-court-grants-preliminary-approval-for-settlement-in-influencer-lawsuit-against-capital-one/)
 - [ClaimDepot: the creators' settlement, claims due by April 17, 2026](https://www.claimdepot.com/settlements/influencer-marketing-claims)
 - [CNBC: Capital One buys Wikibuy, November 20, 2018](https://www.cnbc.com/2018/11/20/capital-one-buys-startup-used-to-price-check-while-shopping-on-amazon.html)
+
+Paused since December 28, 2026: this site's own Capital One Shopping link is off while we check a problem with sign-ups.
