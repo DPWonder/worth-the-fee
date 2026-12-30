@@ -4,6 +4,8 @@ A card's credits end on different days, and what was not used by then is gone. T
 period starts), shows how many days are left, and offers each card's last days as a calendar file with a reminder a week before. The ticks stay in the reader's own browser.
   research/card-credits-2027.csv   card, credit, amount_usd, per, ends (days in 2027, separated by |), what_counts, our_page, fact_read, sure
   place()                          after the pages are written: a tick box in the first cell of every row the csv knows, the calendar files, their links
+  ends(text)                       {{ends2026}}: the table of what still uses up each credit by December 31, 2026, from research/card-credits-end-2026.csv (owner 2026-12-30). The mark stands
+                                   inside {{until:2026-12-31|...}}, so the table leaves by itself; until_tokens() fills it last, because a table holds bars
 A row whose last day is not confirmed (sure=no) or runs with the account's anniversary gets a tick box and no date. Counted: credit_tick (card), calendar_add (card).
 Undo: ON = False (the page keeps its tables)."""
 import csv
@@ -34,6 +36,15 @@ document.querySelectorAll('a[data-cal]').forEach(function(a){a.addEventListener(
 def rows():
     with open(FILE, newline="") as f:
         return list(csv.DictReader(f))
+
+
+def ends(text):
+    """Credit with its amount and last hour, what still uses it up, what does not count. An hour nobody has confirmed is said once, above the table."""
+    if "{{ends2026}}" not in text:
+        return text
+    with open(ROOT / "research" / "card-credits-end-2026.csv", newline="") as f:
+        lines = [f"| [{r['credit']}](/{r['our_page']}/): {r['amount']}" + (f"<br><small>Until {r['hour']}</small>" if r["hour"] else "") + f" | {r['uses']} | {r['not']} |" for r in csv.DictReader(f)]
+    return text.replace("{{ends2026}}", "\n".join(["| Credit, up to | What still uses it up | What does not count |", "|---|---|---|"] + lines))
 
 
 def key(s):

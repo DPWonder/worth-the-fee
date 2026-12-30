@@ -5,7 +5,7 @@ Nothing is added and nothing is lost: the lines are made from the sentences the 
 A link this file does not know stands in a fourth group with its own words. Undo: ON = False."""
 import html
 import re
-from datetime import datetime
+from datetime import date, datetime
 
 import extras_tools as x
 from extras_joined import pacific
@@ -32,6 +32,8 @@ STYLE = ("<style>.ways{display:grid;gap:18px 28px;margin:0 0 4px;font-size:17px;
 
 # pages that no other module leads to: (group, address, words); each stands at the end of its group for as long as the page exists
 OWN = ((2, "card-credits-checklist-2027", "2027 card credits: last days, to tick off"),)
+# the same link in other words up to and including a day (owner 2026-12-30): the credits of 2026 end that night
+BEFORE = {"card-credits-checklist-2027": (date(2026, 12, 31), "Card credits that end December 31: what still uses them up")}
 
 
 def _until(b):
@@ -65,6 +67,7 @@ def place():
     if len(seen) != n or n < 4:
         return f"NOT PLACED: {n} links in the old block, {len(seen)} understood"
     for at, slug, words in OWN:
+        words = BEFORE[slug][1] if slug in BEFORE and pacific() <= BEFORE[slug][0] else words
         if (b.OUT / slug / "index.html").exists():
             got.setdefault(at, []).append((98, f'<li><a href="{b.BASE}{slug}/">{html.escape(words, False)}</a></li>'))
             n += 1

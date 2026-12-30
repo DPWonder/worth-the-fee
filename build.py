@@ -969,7 +969,7 @@ def until_tokens(text, where=""):
     text = re.sub(r"\{\{until:(20\d\d-\d\d-\d\d)\|" + part + r"\|" + part + r"\}\}", lambda m: m.group(3 if today > m.group(1) else 2), text)
     if "{{until:" in text:
         raise SystemExit(f"a {{{{until:day|before|after}}}} mark is not written right ({where})")
-    return text
+    return extras_credits.ends(text)   # last: a table holds bars, which no mark may (owner 2026-12-30)
 
 
 def amex_public_rows():
