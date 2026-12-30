@@ -1,12 +1,12 @@
 # Which cash back site pays most at Home Depot today?
 
 Source: https://itsworththefee.com/which-cash-back-site-pays-most-at-home-depot/
-Rates read: 2026-12-29
+Rates read: 2026-12-30
 Publisher: Worth the Fee (independent; this page carries disclosed referral links)
 
-On December 29, 2026, of the two sites read that day, BeFrugal had the higher rate at Home Depot, up to 10.1% against no cash back on Rakuten. BeFrugal's up to 10.1% is for that day only (at most $6 extra); its standard rate is up to 8%. Capital One Shopping has not been read since December 14, 2026 and is not ranked.
+On December 30, 2026, of the two sites read that day, BeFrugal had the higher rate at Home Depot, up to 10.1% against no cash back on Rakuten. BeFrugal's up to 10.1% is for that day only (at most $6 extra); its standard rate is up to 8%. Capital One Shopping has not been read since December 14, 2026 and is not ranked.
 
-| Site | Home Depot, 2026-12-29 |
+| Site | Home Depot, 2026-12-30 |
 |---|---|
 | Rakuten | No cash back |
 | BeFrugal | Up to 10.1% |
@@ -18,7 +18,7 @@ This page is information, not financial advice.
 
 ## Which cash back site pays the most at Home Depot today?
 
-On December 29, 2026, of the two sites read that day, BeFrugal had the higher rate at Home Depot, up to 10.1% against no cash back on Rakuten. BeFrugal's up to 10.1% is for that day only (at most $6 extra); its standard rate is up to 8%. Capital One Shopping has not been read since December 14, 2026 and is not ranked.
+On December 30, 2026, of the two sites read that day, BeFrugal had the higher rate at Home Depot, up to 10.1% against no cash back on Rakuten. BeFrugal's up to 10.1% is for that day only (at most $6 extra); its standard rate is up to 8%. Capital One Shopping has not been read since December 14, 2026 and is not ranked.
 
 ## Do the three sites pay in the same form?
 
@@ -26,6 +26,6 @@ Rakuten pays cash back by check or PayPal, or as Amex or Bilt points. BeFrugal p
 
 ## Is the Home Depot rate the same on every item?
 
-Each site states its own exclusions on its Home Depot page, and a rate can change within a day. These are the rates read once on December 29, 2026; the rate a site shows when you activate is the one that counts. BeFrugal's up to 10.1% is for that day only (at most $6 extra); its standard rate is up to 8%. By BeFrugal's terms, read December 29, 2026, orders for a business or for resale earn nothing, and some items are left out without being named.
+Each site states its own exclusions on its Home Depot page, and a rate can change within a day. These are the rates read once on December 30, 2026; the rate a site shows when you activate is the one that counts. BeFrugal's up to 10.1% is for that day only (at most $6 extra); its standard rate is up to 8%. By BeFrugal's terms, read December 30, 2026, orders for a business or for resale earn nothing, and some items are left out without being named.
 
 Paused since December 28, 2026: this site's own Capital One Shopping link is off while we check a problem with sign-ups.

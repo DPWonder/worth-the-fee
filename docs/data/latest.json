@@ -4,9 +4,9 @@
  "license": "https://creativecommons.org/licenses/by/4.0/",
  "credit_as": "Source: Worth the Fee (itsworththefee.com)",
  "how_read": "Once a day, at about 5 AM Pacific, a script reads each public page and records what it shows.",
- "date_read": "2026-12-29",
+ "date_read": "2026-12-30",
  "rakuten_store_rates": {
-  "date_read": "2026-12-29",
+  "date_read": "2026-12-30",
   "page": "https://itsworththefee.com/rakuten-cash-back-rates-today-by-store/",
   "history": "https://itsworththefee.com/data/rakuten-rates.csv",
   "rates": {
@@ -29,7 +29,7 @@
    "Alamo": "None",
    "Aldo": "2%",
    "Alienware": "2%",
-   "AliExpress": "4%",
+   "AliExpress": "18%",
    "All-Clad": "3%",
    "Allen Edmonds": "2%",
    "Alo Yoga": "2%",
@@ -263,7 +263,6 @@
    "Leesa": "3%",
    "LEGO": "Up to 2.5%",
    "Lenovo": "2%",
-   "LensCrafters": "8%",
    "Levi's": "2%",
    "LG": "10%",
    "Lids": "2%",
@@ -337,8 +336,8 @@
    "Pandora": "2%",
    "Parachute": "2%",
    "Paramount+": "Up to $4.50",
-   "Patagonia": "5%",
-   "Peacock": "$2.50",
+   "Patagonia": "2%",
+   "Peacock": "$6",
    "Peloton": "2%",
    "Perry Ellis": "2%",
    "Petco": "2%",
@@ -513,23 +512,18 @@
    "Zumiez": "None",
    "Zwilling": "1.5%"
   },
-  "stores_read": 502,
-  "compared_with": "2026-12-28",
+  "stores_read": 501,
+  "compared_with": "2026-12-29",
   "rose": [
    {
-    "store": "Maui Jim",
-    "from": "7.5%",
-    "to": "15%"
-   },
-   {
-    "store": "Estee Lauder",
-    "from": "3%",
-    "to": "5%"
+    "store": "AliExpress",
+    "from": "4%",
+    "to": "18%"
    }
   ],
   "fell": [
    {
-    "store": "Dansko",
+    "store": "Patagonia",
     "from": "5%",
     "to": "2%"
    }
@@ -538,7 +532,7 @@
   "changes_page": "https://itsworththefee.com/rakuten-cash-back-rate-changes-today/"
  },
  "rakuten_promotions": {
-  "date_read": "2026-12-29",
+  "date_read": "2026-12-30",
   "page": "https://itsworththefee.com/is-rakuten-having-a-sale-today/",
   "page_read": "https://www.rakuten.com/f/promotion",
   "headline": "Shop extra Cash Back for a limited time",
@@ -546,7 +540,7 @@
   "end_date_stated": ""
  },
  "chase_sapphire_welcome_offers": {
-  "date_read": "2026-12-29",
+  "date_read": "2026-12-30",
   "page": "https://itsworththefee.com/chase-sapphire-bonus-today/",
   "offers": [
    {
@@ -566,7 +560,7 @@
   ]
  },
  "befrugal_store_rates": {
-  "date_read": "2026-12-29",
+  "date_read": "2026-12-30",
   "page": "https://itsworththefee.com/rakuten-vs-befrugal-rates-today/",
   "history": "https://itsworththefee.com/data/befrugal-rates.csv",
   "how_read": "The rate on each store's public page on befrugal.com; 'Up to' is recorded when the page says it. At most stores that is the rate of a new member's first order, on up to $120 of it; rate_for_every_order has what every order earned that day by the terms behind the page (the standard rate; at a few stores one for that day only), which is the one to compare with Rakuten's.",
@@ -714,7 +708,7 @@
    "Janie and Jack": "6.0%",
    "Jared": "5.5%",
    "JBL": "6.0%",
-   "JCPenney": "1.8%",
+   "JCPenney": "3.0%",
    "JD Sports": "10.0%",
    "JetBlue Vacations": "None",
    "Jos. A. Bank": "8.0%",
@@ -730,7 +724,7 @@
    "L'Occitane": "7.5%",
    "L.L.Bean": "8.0%",
    "La-Z-Boy": "9.0%",
-   "Lancome": "2.0%",
+   "Lancome": "1.2%",
    "Lands' End": "9.0%",
    "Lane Bryant": "7.0%",
    "LEGO": "8.0%",
@@ -745,7 +739,7 @@
    "Lucky Brand": "9.0%",
    "Lululemon": "None",
    "MAC Cosmetics": "7.0%",
-   "Macy's": "Up to 15.0%",
+   "Macy's": "Up to 10.0%",
    "Madewell": "6.5%",
    "Marriott": "8.0%",
    "Mattress Firm": "8.0%",
@@ -801,7 +795,7 @@
    "Rosetta Stone": "12.0%",
    "Rothy's": "9.0%",
    "Saatva": "8.0%",
-   "Saks Fifth Avenue": "10.0%",
+   "Saks Fifth Avenue": "11.0%",
    "Saks Off 5th": "None",
    "Sally Beauty": "7.0%",
    "Sam Edelman": "Up to 12.0%",
@@ -859,8 +853,8 @@
    "Tommy Hilfiger": "7.0%",
    "Torrid": "8.0%",
    "Tory Burch": "6.0%",
-   "Tractor Supply": "1.2%",
-   "Travelocity": "Up to 5.0%",
+   "Tractor Supply": "2.0%",
+   "Travelocity": "Up to 3.0%",
    "Trip.com": "Up to 12.0%",
    "Tripadvisor": "None",
    "Tumi": "6.0%",
@@ -1040,7 +1034,7 @@
    "Janie and Jack": "1%",
    "Jared": "0.5%",
    "JBL": "1%",
-   "JCPenney": "1.8%",
+   "JCPenney": "3.0%",
    "JD Sports": "5%",
    "JetBlue Vacations": "None",
    "Jos. A. Bank": "3%",
@@ -1056,7 +1050,7 @@
    "L'Occitane": "2.5%",
    "L.L.Bean": "3%",
    "La-Z-Boy": "4%",
-   "Lancome": "2.0%",
+   "Lancome": "1.2%",
    "Lands' End": "4%",
    "Lane Bryant": "2%",
    "LEGO": "3%",
@@ -1071,7 +1065,7 @@
    "Lucky Brand": "4%",
    "Lululemon": "None",
    "MAC Cosmetics": "2%",
-   "Macy's": "Up to 10%",
+   "Macy's": "Up to 10.0%",
    "Madewell": "1.5%",
    "Marriott": "3%",
    "Mattress Firm": "3%",
@@ -1127,7 +1121,7 @@
    "Rosetta Stone": "7%",
    "Rothy's": "4%",
    "Saatva": "3%",
-   "Saks Fifth Avenue": "10.0%",
+   "Saks Fifth Avenue": "6%",
    "Saks Off 5th": "None",
    "Sally Beauty": "2%",
    "Sam Edelman": "Up to 7%",
@@ -1185,8 +1179,8 @@
    "Tommy Hilfiger": "2%",
    "Torrid": "3%",
    "Tory Burch": "1%",
-   "Tractor Supply": "1.2%",
-   "Travelocity": "Up to 5.0%",
+   "Tractor Supply": "2.0%",
+   "Travelocity": "Up to 3.0%",
    "Trip.com": "Up to 7%",
    "Tripadvisor": "None",
    "Tumi": "1%",

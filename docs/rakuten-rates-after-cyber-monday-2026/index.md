@@ -1,17 +1,16 @@
 # Which Rakuten stores dropped after Cyber Monday 2026? By store
 
 Source: https://itsworththefee.com/rakuten-rates-after-cyber-monday-2026/
-Rates read: 2026-12-29
+Rates read: 2026-12-30
 Publisher: Worth the Fee (independent; this page ends with a disclosed referral link)
 
-On December 29, 2026, 29 days after Cyber Monday, 49 of the 169 stores we read every morning still showed the same Rakuten cash back rate as on Cyber Monday, November 30, 2026. 89 showed a lower rate and 5 a higher one; 24 showed no cash back on both days.
+On December 30, 2026, 30 days after Cyber Monday, 48 of the 168 stores we read every morning still showed the same Rakuten cash back rate as on Cyber Monday, November 30, 2026. 89 showed a lower rate and 5 a higher one; 24 showed no cash back on both days.
 
-| Store | Nov 30 (Cyber Monday) | Dec 29 | Against Cyber Monday |
+| Store | Nov 30 (Cyber Monday) | Dec 30 | Against Cyber Monday |
 |---|---|---|---|
 | Viator | 15% | 10% | lower |
 | Finish Line | 15% | 8% | lower |
 | JD Sports | 15% | 8% | lower |
-| LensCrafters | 15% | 8% | lower |
 | Priceline | Up to 10% | Up to 8% | lower |
 | Ray-Ban | Up to 25% | Up to 8% | lower |
 | Foot Locker | 15% | 6% | lower |
@@ -76,6 +75,7 @@ On December 29, 2026, 29 days after Cyber Monday, 49 of the 169 stores we read e
 | Nike | 10% | 2% | lower |
 | Office Depot | Up to 15% | 2% | lower |
 | Old Navy | 15% | 2% | lower |
+| Patagonia | 5% | 2% | lower |
 | Petco | 20% | 2% | lower |
 | PetSmart | 20% | 2% | lower |
 | QVC | 15% | 2% | lower |
@@ -100,7 +100,6 @@ On December 29, 2026, 29 days after Cyber Monday, 49 of the 169 stores we read e
 | AT&T | Up to $150 | Up to $110 | changed |
 | Verizon | Up to $150 | Up to $75 | changed |
 | Booking.com | Up to 8% | Up to 8% | same |
-| Patagonia | 5% | 5% | same |
 | TurboTax | 5% | 5% | same |
 | 1-800 Contacts | 4% | 4% | same |
 | Reebok | 4% | 4% | same |
@@ -179,10 +178,10 @@ On December 29, 2026, 29 days after Cyber Monday, 49 of the 169 stores we read e
 | Dick's Sporting Goods | 2% | Up to 2% | higher |
 
 **Do Rakuten's Cyber Monday rates last after Monday?**
-For some stores. On December 29, 2026, 49 of 169 stores read still showed their Cyber Monday rate and 89 showed less, among them Viator (10%, was 15%), Finish Line (8%, was 15%), JD Sports (8%, was 15%), LensCrafters (8%, was 15%), Priceline (up to 8%, was up to 10%), Ray-Ban (up to 8%, was up to 25%).
+For some stores. On December 30, 2026, 48 of 168 stores read still showed their Cyber Monday rate and 89 showed less, among them Viator (10%, was 15%), Finish Line (8%, was 15%), JD Sports (8%, was 15%), Priceline (up to 8%, was up to 10%), Ray-Ban (up to 8%, was up to 25%), Foot Locker (6%, was 15%).
 
 **Which stores still pay their Cyber Monday rate on Rakuten?**
-On December 29, 2026: Booking.com (up to 8%), Patagonia (5%), TurboTax (5%), 1-800 Contacts (4%), Reebok (4%), Tripadvisor (4%), Acer (3%), Cabela's (3%), and 41 more in the table.
+On December 30, 2026: Booking.com (up to 8%), TurboTax (5%), 1-800 Contacts (4%), Reebok (4%), Tripadvisor (4%), Acer (3%), Cabela's (3%), CVS (3%), and 40 more in the table.
 
 **How is this measured?**
 A script reads the headline rate in the title of each store's public page on rakuten.com once a day, at about 5 AM Pacific. "Up to" rates apply to some categories only, and a rate can change within a day.

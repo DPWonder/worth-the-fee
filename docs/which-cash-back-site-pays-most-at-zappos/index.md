@@ -1,12 +1,12 @@
 # Which cash back site pays most at Zappos today?
 
 Source: https://itsworththefee.com/which-cash-back-site-pays-most-at-zappos/
-Rates read: 2026-12-29
+Rates read: 2026-12-30
 Publisher: Worth the Fee (independent; this page carries disclosed referral links)
 
-On December 29, 2026, of the two sites read that day, BeFrugal had the higher rate at Zappos, 4% against 2% on Rakuten. Capital One Shopping has not been read since December 14, 2026 and is not ranked.
+On December 30, 2026, of the two sites read that day, BeFrugal had the higher rate at Zappos, 4% against 2% on Rakuten. Capital One Shopping has not been read since December 14, 2026 and is not ranked.
 
-| Site | Zappos, 2026-12-29 |
+| Site | Zappos, 2026-12-30 |
 |---|---|
 | Rakuten | 2% |
 | BeFrugal | 4% |
@@ -18,7 +18,7 @@ This page is information, not financial advice.
 
 ## Which cash back site pays the most at Zappos today?
 
-On December 29, 2026, of the two sites read that day, BeFrugal had the higher rate at Zappos, 4% against 2% on Rakuten. Capital One Shopping has not been read since December 14, 2026 and is not ranked.
+On December 30, 2026, of the two sites read that day, BeFrugal had the higher rate at Zappos, 4% against 2% on Rakuten. Capital One Shopping has not been read since December 14, 2026 and is not ranked.
 
 ## Do the three sites pay in the same form?
 
@@ -26,6 +26,6 @@ Rakuten pays cash back by check or PayPal, or as Amex or Bilt points. BeFrugal p
 
 ## Is the Zappos rate the same on every item?
 
-Each site states its own exclusions on its Zappos page, and a rate can change within a day. These are the rates read once on December 29, 2026; the rate a site shows when you activate is the one that counts. By BeFrugal's terms, read December 28, 2026, Birkenstock sale items, Zappos VIP sales, gift cards and orders in the Zappos app earn nothing.
+Each site states its own exclusions on its Zappos page, and a rate can change within a day. These are the rates read once on December 30, 2026; the rate a site shows when you activate is the one that counts. By BeFrugal's terms, read December 28, 2026, Birkenstock sale items, Zappos VIP sales, gift cards and orders in the Zappos app earn nothing.
 
 Paused since December 28, 2026: this site's own Capital One Shopping link is off while we check a problem with sign-ups.

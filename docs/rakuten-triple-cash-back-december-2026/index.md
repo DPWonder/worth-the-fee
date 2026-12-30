@@ -128,7 +128,7 @@ A new member's order at a store that pays cash back earns the rate shown that da
 ## Quick answers
 
 **Is Rakuten doing Triple Cash Back today?**
-No, not on December 29, 2026: the promotions page was headed "Shop extra Cash Back for a limited time" that morning. Triple Cash Back on last-minute gifts was read on December 19, 20 and 21, with 60 stores listed to a signed-out visitor on the last day. What Rakuten raised since: [is Rakuten having a sale today](/is-rakuten-having-a-sale-today/).
+No, not on December 30, 2026: the promotions page was headed "Shop extra Cash Back for a limited time" that morning. Triple Cash Back on last-minute gifts was read on December 19, 20 and 21, with 60 stores listed to a signed-out visitor on the last day. What Rakuten raised since: [is Rakuten having a sale today](/is-rakuten-having-a-sale-today/).
 
 **How long does Rakuten's Triple Cash Back last?**
 Three days at most in December 2026. By this site's readings the three runs lasted two mornings (December 5 and 6), three mornings (December 11 to 13) and three days (December 19 to 21). Rakuten's page gave no end date for the last one.

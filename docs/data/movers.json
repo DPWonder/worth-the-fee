@@ -7,35 +7,35 @@
  "license_url": "https://creativecommons.org/licenses/by/4.0/",
  "credit_as": "Source: Worth the Fee (itsworththefee.com)",
  "how_read": "Once a day, at about 5 AM Pacific, a script reads each public page and records what it shows.",
- "date_read": "2026-12-29",
- "what": "Stores whose Rakuten headline rate on 2026-12-29 differs from that store's reading before it.",
+ "date_read": "2026-12-30",
+ "what": "Stores whose Rakuten headline rate on 2026-12-30 differs from that store's reading before it.",
  "stores": 3,
  "up": 2,
  "down": 1,
  "movers": [
   {
-   "store": "Estee Lauder",
-   "from": "3%",
-   "to": "5%",
+   "store": "AliExpress",
+   "from": "4%",
+   "to": "18%",
    "direction": "up",
-   "previous_reading": "2026-12-28",
-   "page": "https://itsworththefee.com/rakuten-estee-lauder-cash-back-how-it-works/"
+   "previous_reading": "2026-12-29",
+   "page": "https://itsworththefee.com/rakuten-aliexpress-cash-back-how-it-works/"
   },
   {
-   "store": "Maui Jim",
-   "from": "7.5%",
-   "to": "15%",
+   "store": "Peacock",
+   "from": "$2.50",
+   "to": "$6",
    "direction": "up",
-   "previous_reading": "2026-12-28",
+   "previous_reading": "2026-12-29",
    "page": null
   },
   {
-   "store": "Dansko",
+   "store": "Patagonia",
    "from": "5%",
    "to": "2%",
    "direction": "down",
-   "previous_reading": "2026-12-28",
-   "page": null
+   "previous_reading": "2026-12-29",
+   "page": "https://itsworththefee.com/rakuten-patagonia-cash-back-how-it-works/"
   }
  ]
 }

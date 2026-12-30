@@ -1,17 +1,18 @@
 # Stores at their highest Rakuten rate today, December 2026
 
 Source: https://itsworththefee.com/rakuten-stores-at-highest-rate-today/
-Rates read: 2026-12-29
+Rates read: 2026-12-30
 Publisher: Worth the Fee (independent; this page ends with a disclosed referral link)
 
-On December 29, 2026, 14 of 489 stores we read daily showed their highest Rakuten rate since Nov 24, 241 were below it and 234 never moved. "Highest" means the highest of our own daily readings since November 24, 2026, not the highest ever.
+On December 30, 2026, 15 of 489 stores we read daily showed their highest Rakuten rate since Nov 24, 240 were below it and 234 never moved. "Highest" means the highest of our own daily readings since November 24, 2026, not the highest ever.
 
-## At their highest reading on December 29, 2026
+## At their highest reading on December 30, 2026
 
 | Store | Rate | Lowest reading |
 |---|---|---|
 | McAfee | 95% | 30% |
 | Meta | 20% | 2% |
+| AliExpress | 18% | 2% |
 | Maui Jim | 15% | 7.5% |
 | Best Buy | Up to 10% | Up to 6% |
 | e.l.f. Cosmetics | 10% | 5% |
@@ -57,7 +58,6 @@ On December 29, 2026, 14 of 489 stores we read daily showed their highest Rakute
 | Estee Lauder | 5% | 15% (Nov 30) |
 | IHG | Up to 5% | 15% (Nov 30) |
 | Nectar | 5% | 10% (Dec 7) |
-| Patagonia | 5% | 7% (Dec 18) |
 | Shipt | Up to 5% | Up to 15% (Dec 21) |
 | StubHub | 5% | 7% (Nov 25) |
 | Udemy | 5% | 10% (Dec 14) |
@@ -65,7 +65,6 @@ On December 29, 2026, 14 of 489 stores we read daily showed their highest Rakute
 | Academy Sports | 4% | 15% (Nov 30) |
 | Adidas | Up to 4% | Up to 15% (Nov 30) |
 | Aeropostale | 4% | 10% (Dec 14) |
-| AliExpress | 4% | 18% (Dec 10) |
 | Bobbi Brown | 4% | 10% (Dec 26) |
 | CB2 | Up to 4% | Up to 6% (Dec 13) |
 | Kiehl's | 4% | 15% (Nov 30) |
@@ -218,6 +217,7 @@ On December 29, 2026, 14 of 489 stores we read daily showed their highest Rakute
 | P.C. Richard & Son | 2% | 6% (Dec 6) |
 | PacSun | 2% | 10% (Dec 14) |
 | Pandora | 2% | 10% (Dec 26) |
+| Patagonia | 2% | 7% (Dec 18) |
 | Petco | 2% | 25% (Nov 28) |
 | PetSmart | 2% | 20% (Nov 30) |
 | PGA Tour Superstore | 2% | 10% (Dec 14) |

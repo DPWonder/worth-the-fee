@@ -1,15 +1,16 @@
 # Rakuten Hydro Flask cash back today: 6%
 
 Source: https://itsworththefee.com/rakuten-hydro-flask-cash-back-how-it-works/
-Rates read: 2026-12-29
+Rates read: 2026-12-30
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On December 29, 2026, Rakuten's page for Hydro Flask showed 6% cash back. Rakuten's terms on that page, read December 29, 2026, say a coupon or promo code not listed on Rakuten may void the cash back. In our 28 daily readings since Dec 2 it has ranged from 3% to 10% (the high last seen Dec 26). BeFrugal's page for Hydro Flask showed 7% cash back the same morning, for up to $120 of a new member's first order, then 2%.
+On December 30, 2026, Rakuten's page for Hydro Flask showed 6% cash back. Rakuten's terms on that page, read December 30, 2026, say a coupon or promo code not listed on Rakuten may void the cash back. In our 29 daily readings since Dec 2 it has ranged from 3% to 10% (the high last seen Dec 26). BeFrugal's page for Hydro Flask showed 7% cash back the same morning, for up to $120 of a new member's first order, then 2%.
 
 ## Every reading of Hydro Flask
 
 | Day read | Headline rate |
 |---|---|
+| 2026-12-30 | 6% |
 | 2026-12-29 | 6% |
 | 2026-12-28 | 6% |
 | 2026-12-27 | 6% |
@@ -41,16 +42,16 @@ On December 29, 2026, Rakuten's page for Hydro Flask showed 6% cash back. Rakute
 
 ## What Rakuten's page says does not earn cash back at Hydro Flask
 
-Read 2026-12-29.
+Read 2026-12-30.
 
 - A coupon or promo code not listed on Rakuten may void the cash back.
 - Cash back is added to the account the next day.
 
 ## Does a first order at Hydro Flask count toward Rakuten's $50 bonus?
 
-**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by March 31, 2027; smaller orders within 90 days of joining add up. Rakuten showed 6% at Hydro Flask on December 29, 2026: a $100 order earns $6.00 in cash back and more than covers the $50 to spend. Rakuten's terms for Hydro Flask, read December 29, 2026: a coupon or promo code not listed on Rakuten may void the cash back. What earns nothing does not count toward the bonus. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
+**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by March 31, 2027; smaller orders within 90 days of joining add up. Rakuten showed 6% at Hydro Flask on December 30, 2026: a $100 order earns $6.00 in cash back and more than covers the $50 to spend. Rakuten's terms for Hydro Flask, read December 30, 2026: a coupon or promo code not listed on Rakuten may void the cash back. What earns nothing does not count toward the bonus. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
 
-**The card you pay with adds to the cash back.** On a $100 order started at Rakuten, its 6% (December 29) is $6. A card that pays 3% back online adds $3; if yours already pays 2%, the gain is only $1.
+**The card you pay with adds to the cash back.** On a $100 order started at Rakuten, its 6% (December 30) is $6. A card that pays 3% back online adds $3; if yours already pays 2%, the gain is only $1.
 
 [Amex's Blue Cash Everyday](/amex-blue-cash-referral-link-december-2026/) pays 3% with no annual fee, on up to $6,000 a year of what Amex counts as U.S. online retail (AwardWallet's list, December 23, 2026). Rakuten's own Amex card adds 4% on Rakuten orders. We earn only if you get the first through our link.
 
@@ -59,16 +60,16 @@ Read 2026-12-29.
 ## Quick answers
 
 **What is the Rakuten cash back rate at Hydro Flask today?**
-On December 29, 2026, Rakuten's page for Hydro Flask showed 6% cash back. Rakuten's terms on that page, read December 29, 2026, say a coupon or promo code not listed on Rakuten may void the cash back. In our 28 daily readings since Dec 2 it has ranged from 3% to 10% (the high last seen Dec 26). BeFrugal's page for Hydro Flask showed 7% cash back the same morning, for up to $120 of a new member's first order, then 2%.
+On December 30, 2026, Rakuten's page for Hydro Flask showed 6% cash back. Rakuten's terms on that page, read December 30, 2026, say a coupon or promo code not listed on Rakuten may void the cash back. In our 29 daily readings since Dec 2 it has ranged from 3% to 10% (the high last seen Dec 26). BeFrugal's page for Hydro Flask showed 7% cash back the same morning, for up to $120 of a new member's first order, then 2%.
 
 **What is the highest Rakuten rate Hydro Flask has shown?**
-The highest of our 28 daily readings since December 2, 2026 is 10% cash back, last seen December 26, 2026. The lowest is 3% cash back, last seen December 25, 2026.
+The highest of our 29 daily readings since December 2, 2026 is 10% cash back, last seen December 26, 2026. The lowest is 3% cash back, last seen December 25, 2026.
 
 **How often does the Rakuten rate at Hydro Flask change?**
-In 28 daily readings since December 2, 2026, the headline changed 7 times. It has shown 6% cash back since December 27, 2026.
+In 29 daily readings since December 2, 2026, the headline changed 7 times. It has shown 6% cash back since December 27, 2026.
 
 **What is excluded from Rakuten cash back at Hydro Flask?**
-As read on December 29, 2026 from the terms on Rakuten's page for Hydro Flask: A coupon or promo code not listed on Rakuten may void the cash back. Cash back is added to the account the next day.
+As read on December 30, 2026 from the terms on Rakuten's page for Hydro Flask: A coupon or promo code not listed on Rakuten may void the cash back. Cash back is added to the account the next day.
 
 ## Sources
 

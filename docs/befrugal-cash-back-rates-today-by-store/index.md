@@ -1,14 +1,14 @@
 # BeFrugal cash back rates today, by store
 
 Source: https://itsworththefee.com/befrugal-cash-back-rates-today-by-store/
-Rates read: 2026-12-29
+Rates read: 2026-12-30
 Publisher: Worth the Fee (independent; this page carries disclosed referral links)
 
-On December 29, 2026, BeFrugal's own store pages showed cash back at 262 of the 324 stores read that morning. The highest rate for orders after a new member's first was up to 45% at McAfee. BeFrugal's rate for such later orders was higher than Rakuten's rate at 129 of the 319 stores read at both sites that morning. At 234 of the 324 stores its page shows a higher figure, mostly 5 points more: that is for a new member's first order, where it adds at most $6. An "up to" rate is a ceiling: it applies to some items or categories only, and most earn less.
+On December 30, 2026, BeFrugal's own store pages showed cash back at 262 of the 324 stores read that morning. The highest rate for orders after a new member's first was up to 45% at McAfee. BeFrugal's rate for such later orders was higher than Rakuten's rate at 127 of the 318 stores read at both sites that morning. At 234 of the 324 stores its page shows a higher figure, mostly 5 points more: that is for a new member's first order, where it adds at most $6. An "up to" rate is a ceiling: it applies to some items or categories only, and most earn less.
 
 ## Highest BeFrugal cash back rates today
 
-The 10 highest rates for later orders among the 324 stores read on December 29, 2026, by rate and then by name. Stores where BeFrugal pays new customers only are left out. 1 more store showed the same figure as the last one listed; the full table below has them. "Up to" means the rate applies to some items or categories only.
+The 10 highest rates for later orders among the 324 stores read on December 30, 2026, by rate and then by name. Stores where BeFrugal pays new customers only are left out. 1 more store showed the same figure as the last one listed; the full table below has them. "Up to" means the rate applies to some items or categories only.
 
 1. McAfee: up to 45%
 2. Norton: 20%
@@ -21,7 +21,7 @@ The 10 highest rates for later orders among the 324 stores read on December 29, 
 9. Oakley: up to 11%
 10. Ray-Ban: up to 11%
 
-## BeFrugal's rate at every store read on December 29, 2026
+## BeFrugal's rate at every store read on December 30, 2026
 
 | Store | BeFrugal, later orders | A new member's first order | Rakuten |
 |---|---|---|---|
@@ -41,10 +41,9 @@ The 10 highest rates for later orders among the 324 stores read on December 29, 
 | Home Depot | Up to 10.1% | Up to 10.1%, that day, at most $6 extra; standard 8% | None |
 | CVS | 10% | 10%, that day, up to $150; standard 6% | 3% |
 | Estee Lauder | 10% | 15%, up to $120 | 5% |
-| Macy's | Up to 10% | Up to 15%, at most $6 extra | 2% |
+| Macy's | Up to 10% | the same | 2% |
 | OtterBox | 10% | 15%, up to $120 | 3% |
 | Reebok | 10% | 15%, up to $120 | 4% |
-| Saks Fifth Avenue | 10% | 10%, that day, up to $150; standard 6% | 2% |
 | TurboTax | 10% | 15%, up to $120 | 5% |
 | Udemy | 10% | 15%, up to $120 | 5% |
 | Viator | 10% | the same | 10% |
@@ -53,7 +52,7 @@ The 10 highest rates for later orders among the 324 stores read on December 29, 
 | Bluemercury | 8% | 13%, up to $120 | 2% |
 | iRobot | Up to 8% | Up to 13%, at most $6 extra | 2% |
 | Kiehl's | 8% | 13%, up to $120 | 4% |
-| LensCrafters | Up to 8% | Up to 13%, at most $6 extra | 8% |
+| LensCrafters | Up to 8% | Up to 13%, at most $6 extra | Not read |
 | QVC | 8% | 13%, up to $120 | 2% |
 | Under Armour | 8% | 13%, up to $120 | 2% |
 | Casper | Up to 7% | 20%, new customers | 2% |
@@ -64,13 +63,14 @@ The 10 highest rates for later orders among the 324 stores read on December 29, 
 | Trip.com | Up to 7% | Up to 12%, at most $6 extra | Up to 5% |
 | Agoda | 6% | 11%, up to $120 | 6% |
 | Aldo | 6% | 11%, up to $120 | 2% |
-| AliExpress | Up to 6% | Up to 11%, at most $6 extra | 4% |
+| AliExpress | Up to 6% | Up to 11%, at most $6 extra | 18% |
 | Booking.com | Up to 6% | Up to 11%, at most $6 extra | Up to 8% |
 | Expedia | Up to 6% | Up to 11%, at most $6 extra | Up to 3% |
 | Fenty Beauty | 6% | 11%, up to $120 | 2% |
 | HSN | 6% | 11%, up to $120 | 2% |
 | LG | 6% | 11%, up to $120 | 10% |
 | Priceline | Up to 6% | Up to 11%, at most $6 extra | Up to 8% |
+| Saks Fifth Avenue | 6% | 11%, up to $120 | 2% |
 | Tarte | Up to 6% | Up to 11%, at most $6 extra | 4% |
 | Temu | 6% | 45%, new customers | 2% |
 | Charlotte Tilbury | 5% | 10%, up to $120 | 2% |
@@ -88,7 +88,6 @@ The 10 highest rates for later orders among the 324 stores read on December 29, 
 | Sephora | 5% | 5%, that day, up to $150; standard 4% | 2% |
 | Sperry | 5% | 10%, up to $120 | 2% |
 | Teleflora | 5% | 14%, new customers | 22% |
-| Travelocity | Up to 5% | the same | Up to 3% |
 | Vitamix | 5% | 10%, up to $120 | 4.5% |
 | Ace Hardware | Up to 4% | Up to 9%, at most $6 extra | Up to 2% |
 | Acer | 4% | 9%, up to $120 | 3% |
@@ -162,6 +161,7 @@ The 10 highest rates for later orders among the 324 stores read on December 29, 
 | J.Crew | 3% | 8%, up to $120 | 2% |
 | J.Crew Factory | 3% | 8%, up to $120 | 2% |
 | J.Jill | 3% | 8%, up to $120 | 2% |
+| JCPenney | 3% | the same | None |
 | Jos. A. Bank | 3% | 8%, up to $120 | 2.5% |
 | L.L.Bean | 3% | 8%, up to $120 | 4% |
 | LEGO | 3% | 8%, up to $120 | Up to 2.5% |
@@ -179,6 +179,7 @@ The 10 highest rates for later orders among the 324 stores read on December 29, 
 | The Body Shop | 3% | 8%, up to $120 | 4% |
 | Tire Rack | 3% | 8%, up to $120 | 3% |
 | Torrid | 3% | 8%, up to $120 | 2% |
+| Travelocity | Up to 3% | the same | Up to 3% |
 | Zazzle | 3% | 8%, up to $120 | 2% |
 | Canon | Up to 2.5% | Up to 7.5%, at most $6 extra | 5% |
 | GlassesUSA | 2.5% | 7.5%, up to $120 | 2.5% |
@@ -205,7 +206,6 @@ The 10 highest rates for later orders among the 324 stores read on December 29, 
 | Hydro Flask | 2% | 7%, up to $120 | 6% |
 | KitchenAid | 2% | 7%, up to $120 | 3% |
 | Kohl's | 2% | 7%, up to $120 | 2% |
-| Lancome | 2% | the same | 2% |
 | Lane Bryant | 2% | 7%, up to $120 | 2% |
 | Levi's | 2% | 7%, up to $120 | 2% |
 | Lids | 2% | 7%, up to $120 | 2% |
@@ -227,6 +227,7 @@ The 10 highest rates for later orders among the 324 stores read on December 29, 
 | Talbots | 2% | 7%, up to $120 | 2% |
 | The Container Store | 2% | 7%, up to $120 | 2% |
 | Tommy Hilfiger | 2% | 7%, up to $120 | 2% |
+| Tractor Supply | 2% | the same | 1% |
 | UGG | 2% | 7%, up to $120 | 2% |
 | Ulta | 2% | 7%, up to $120 | 2% |
 | Vans | 2% | 7%, up to $120 | 2% |
@@ -236,9 +237,8 @@ The 10 highest rates for later orders among the 324 stores read on December 29, 
 | Warby Parker | 2% | 7%, up to $120 | 2% |
 | Wrangler | 2% | 7%, up to $120 | 2% |
 | Zales | 2% | 7%, up to $120 | 2% |
-| JCPenney | 1.8% | the same | None |
 | Madewell | 1.5% | 6.5%, up to $120 | 2% |
-| Tractor Supply | 1.2% | the same | 1% |
+| Lancome | 1.2% | the same | 2% |
 | 1-800 Contacts | 1% | 11%, new customers | 4% |
 | Adorama | 1% | 6%, up to $120 | 2% |
 | Aerie | 1% | 6%, up to $120 | 2% |
@@ -391,7 +391,6 @@ The 10 highest rates for later orders among the 324 stores read on December 29, 
 - Home Depot: BeFrugal up to 10.1%, Rakuten none
 - Puma: BeFrugal up to 13%, Rakuten 3%
 - Macy's: BeFrugal up to 10%, Rakuten 2%
-- Saks Fifth Avenue: BeFrugal 10%, Rakuten 2%
 - CVS: BeFrugal 10%, Rakuten 3%
 - Nectar: BeFrugal up to 12%, Rakuten 5%
 - NYX Cosmetics: BeFrugal 11%, Rakuten 4%
@@ -400,19 +399,20 @@ The 10 highest rates for later orders among the 324 stores read on December 29, 
 - Sunglass Hut: BeFrugal up to 11%, Rakuten up to 4%
 - 1-800-Flowers: BeFrugal 8%, Rakuten 2%
 - Bluemercury: BeFrugal 8%, Rakuten 2%
+- iRobot: BeFrugal up to 8%, Rakuten 2%
 
 Every store read at both sites: https://itsworththefee.com/rakuten-vs-befrugal-rates-today/
 
 ## Quick answers
 
 **Which store has the highest BeFrugal cash back rate today?**
-On December 29, 2026, BeFrugal's highest rate for later orders, not only for a new member's first, was up to 45%, at McAfee. Stores where it pays new customers only are left out. "Up to" means that rate applies to some items only. BeFrugal showed a rate at 262 of the 324 stores read; the rest showed no cash back.
+On December 30, 2026, BeFrugal's highest rate for later orders, not only for a new member's first, was up to 45%, at McAfee. Stores where it pays new customers only are left out. "Up to" means that rate applies to some items only. BeFrugal showed a rate at 262 of the 324 stores read; the rest showed no cash back.
 
 **At how many stores does BeFrugal show more cash back than Rakuten today?**
-On December 29, 2026, BeFrugal's rate for later orders was higher than Rakuten's rate at 129 of the 319 stores read at both sites. Rakuten's was higher at 98, and 83 were the same; the other 9 showed a dollar amount and were not compared. By the figure on BeFrugal's pages, which is mostly for a new member's first order, it would be 237. Many of these are "up to" rates, which apply to some items only.
+On December 30, 2026, BeFrugal's rate for later orders was higher than Rakuten's rate at 127 of the 318 stores read at both sites. Rakuten's was higher at 100, and 82 were the same; the other 9 showed a dollar amount and were not compared. By the figure on BeFrugal's pages, which is mostly for a new member's first order, it would be 234. Many of these are "up to" rates, which apply to some items only.
 
 **How often are BeFrugal's rates read for this page?**
-Once a day, in the morning Pacific time. A script opens each store's public page on befrugal.com, one page at a time, and records the rate it states; the terms behind the page give the standard rate. The newest reading is from December 29, 2026. A rate can change within a day, so the rate BeFrugal shows when you activate is the one that counts.
+Once a day, in the morning Pacific time. A script opens each store's public page on befrugal.com, one page at a time, and records the rate it states; the terms behind the page give the standard rate. The newest reading is from December 30, 2026. A rate can change within a day, so the rate BeFrugal shows when you activate is the one that counts.
 
 ## Sources
 

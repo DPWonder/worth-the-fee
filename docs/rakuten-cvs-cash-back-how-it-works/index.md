@@ -1,13 +1,13 @@
 # Rakuten CVS cash back: does it work, and what is excluded?
 
 Source: https://itsworththefee.com/rakuten-cvs-cash-back-how-it-works/
-Rate read from Rakuten: 2026-12-29
+Rate read from Rakuten: 2026-12-30
 Facts checked: 2026-12-23
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On December 29, 2026, Rakuten's page for CVS showed 3% cash back (3 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the lowest of our 36 daily readings since Nov 24). BeFrugal's page for CVS showed 10% cash back the same morning, for that day only and on up to $150 of an order; its standard rate is 6%.
+On December 30, 2026, Rakuten's page for CVS showed 3% cash back (3 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the lowest of our 37 daily readings since Nov 24). BeFrugal's page for CVS showed 10% cash back the same morning, for that day only and on up to $150 of an order; its standard rate is 6%.
 
-Yes. What earns nothing online: prescriptions, orders placed through the CVS mobile app, gift cards and the part of an order paid with ExtraBucks. On 5 of 36 mornings read since November 24, the rate was higher than on December 29, 2026 (3%): at most 12% (November 29), most recently 10% (December 1).
+Yes. What earns nothing online: prescriptions, orders placed through the CVS mobile app, gift cards and the part of an order paid with ExtraBucks. On 5 of 37 mornings read since November 24, the rate was higher than on December 30, 2026 (3%): at most 12% (November 29), most recently 10% (December 1).
 
 In stores there is a rate of its own: on December 3, 2026, Rakuten's CVS page showed 2% for shopping with a card linked to Rakuten, the first in-store rate in this site's readings.
 
@@ -124,9 +124,9 @@ For every store's rate this morning, see [Rakuten rates today, by store](/rakute
 
 ## Does a first order at CVS count toward Rakuten's $50 bonus?
 
-**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by March 31, 2027; smaller orders within 90 days of joining add up. Rakuten showed 3% at CVS on December 29, 2026: a $100 order earns $3.00 in cash back and more than covers the $50 to spend. Rakuten's terms for CVS, read December 29, 2026: prescriptions, gift cards, CarePass sign-ups and orders placed in the CVS app earn nothing. What earns nothing does not count toward the bonus. The same goes for the part you pay with a gift card (Rakuten's help page, read December 22, 2026), so use a card of your own for this order. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
+**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by March 31, 2027; smaller orders within 90 days of joining add up. Rakuten showed 3% at CVS on December 30, 2026: a $100 order earns $3.00 in cash back and more than covers the $50 to spend. Rakuten's terms for CVS, read December 30, 2026: prescriptions, gift cards, CarePass sign-ups and orders placed in the CVS app earn nothing. What earns nothing does not count toward the bonus. The same goes for the part you pay with a gift card (Rakuten's help page, read December 22, 2026), so use a card of your own for this order. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
 
-**The card you pay with adds to the cash back.** On a $100 order started at Rakuten, its 3% (December 29) is $3. A card that pays 3% back online adds $3; if yours already pays 2%, the gain is only $1.
+**The card you pay with adds to the cash back.** On a $100 order started at Rakuten, its 3% (December 30) is $3. A card that pays 3% back online adds $3; if yours already pays 2%, the gain is only $1.
 
 [Amex's Blue Cash Everyday](/amex-blue-cash-referral-link-december-2026/) pays 3% with no annual fee, on up to $6,000 a year of what Amex counts as U.S. online retail (AwardWallet's list, December 23, 2026). Rakuten's own Amex card adds 4% on Rakuten orders. We earn only if you get the first through our link.
 
@@ -135,7 +135,7 @@ For every store's rate this morning, see [Rakuten rates today, by store](/rakute
 ## Quick answers
 
 **What rate does Rakuten pay at CVS?**
-3% online on December 29, 2026. It was higher on 5 of 36 mornings read since November 24: at most 12% (November 29), most recently 10% (December 1). In stores it was 2% on December 3, 2026.
+3% online on December 30, 2026. It was higher on 5 of 37 mornings read since November 24: at most 12% (November 29), most recently 10% (December 1). In stores it was 2% on December 3, 2026.
 
 **Do prescriptions earn cash back?**
 No. Prescriptions are first on the excluded list, along with COVID-19 tests and CarePass signups.

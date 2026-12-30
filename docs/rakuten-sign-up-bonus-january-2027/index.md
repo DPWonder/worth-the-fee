@@ -1,16 +1,16 @@
 # Rakuten $50 bonus in January 2027: extended to March 31, 2027
 
 Source: https://itsworththefee.com/rakuten-sign-up-bonus-january-2027/
-Facts checked: 2026-12-29
+Facts checked: 2026-12-30
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-As read on December 29, 2026, Rakuten's $50 sign-up bonus goes on in January 2027: the last day to join moved from December 31 to March 31, 2027. Join through a member's link and spend $50 in 90 days. No need to wait for January.
+As read on December 30, 2026, Rakuten's $50 sign-up bonus goes on in January 2027: the last day to join moved from December 31 to March 31, 2027. Join through a member's link and spend $50 in 90 days. No need to wait for January.
 
 This page is information, not financial advice. The button on this page is this site's own refer-a-friend link. If you join through it and qualify, the person who runs this site also gets a $50 bonus from Rakuten. The button is for people who do not have a Rakuten account yet; pressing it adds nothing to an account that is already open.
 
 ## I joined in December and have not bought anything yet
 
-Your offer is the one of the day you joined. Rakuten's page has shown $50 after $50 of purchases within 90 days of joining on every day it was read in December, last on December 29, 2026. Rakuten's referral FAQ gives the new member "the bonus that was available on day of sign up." A new last day or another amount is for people who join later. All of this is about joining through a member's link; without one, the welcome bonus on the page you joined from is yours: [the two compared](/rakuten-welcome-bonus-vs-referral-bonus/).
+Your offer is the one of the day you joined. Rakuten's page has shown $50 after $50 of purchases within 90 days of joining on every day it was read in December, last on December 30, 2026. Rakuten's referral FAQ gives the new member "the bonus that was available on day of sign up." A new last day or another amount is for people who join later. All of this is about joining through a member's link; without one, the welcome bonus on the page you joined from is yours: [the two compared](/rakuten-welcome-bonus-vs-referral-bonus/).
 
 What is left is one order, or several, with at least $50 of items that earn cash back:
 
@@ -47,7 +47,7 @@ The table counts the day you joined as the first day, so that you do not miss th
 
 ## I want to join now, or in January 2027
 
-Rakuten's refer-a-friend page, read December 29, 2026, states $50 for a new member who joins through a member's link and makes qualifying purchases totaling at least $50 within 90 days of joining. The last moment to join is 11:59 PM Pacific on March 31, 2027; somebody who joins on that day has until June 28, 2027 to buy.
+Rakuten's refer-a-friend page, read December 30, 2026, states $50 for a new member who joins through a member's link and makes qualifying purchases totaling at least $50 within 90 days of joining. The last moment to join is 11:59 PM Pacific on March 31, 2027; somebody who joins on that day has until June 28, 2027 to buy.
 
 The button on this page is a referral link. It opens Rakuten's join page: read the amount there before you give any details, because the offer shown there is the one you get. It is for new members in the 50 states or D.C. Joining alone brings nothing, so have an order in mind that you would place anyway.
 
@@ -81,7 +81,7 @@ A script opens Rakuten's public refer-a-friend page at least once a day, each ti
 |---|---|---|---|
 | December 28, 2026, 5:27 AM | $50 | $50 within 90 days | December 31, 2026 |
 | December 28, 2026, 8:13 PM | $50 | $50 within 90 days | March 31, 2027 |
-| December 29, 2026, 5:26 AM | $50 | $50 within 90 days | March 31, 2027 |
+| December 30, 2026, 5:25 AM | $50 | $50 within 90 days | March 31, 2027 |
 
 Every amount since 2020, with who reported it: [the history of the Rakuten sign-up bonus](/rakuten-sign-up-bonus-history/).
 
@@ -94,13 +94,13 @@ Every amount since 2020, with who reported it: [the history of the Rakuten sign-
 ## Quick answers
 
 **What is Rakuten's sign-up bonus in January 2027?**
-As read on December 29, 2026, $50 after $50 of qualifying purchases within 90 days, for a new member who joins through a member's link by March 31, 2027.
+As read on December 30, 2026, $50 after $50 of qualifying purchases within 90 days, for a new member who joins through a member's link by March 31, 2027.
 
 **I joined Rakuten on December 30, 2026. How long do I have to earn the bonus?**
 Until March 29, 2027, counting the day you joined as the first: the last day for purchases of at least $50 in items that earn cash back. What Rakuten offers later does not change it.
 
 **Is there a Rakuten referral link for January 2027?**
-Yes, the button on this page is one. It opens Rakuten's join page, and the amount shown there is the one that applies; Rakuten's public page showed $50 when read on December 29, 2026. There is no code to type in.
+Yes, the button on this page is one. It opens Rakuten's join page, and the amount shown there is the one that applies; Rakuten's public page showed $50 when read on December 30, 2026. There is no code to type in.
 
 ## Sources
 

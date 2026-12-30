@@ -1,7 +1,7 @@
 # Does TopCashback have a sign-up bonus? December 2026
 
 Source: https://itsworththefee.com/does-topcashback-have-a-sign-up-bonus/
-Facts checked: 2026-12-29
+Facts checked: 2026-12-30
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
 Yes, but only on certain pages: as read on December 21, 2026, two of TopCashback's own partner join pages offered a new member a $25 sign-up bonus after earning $10 in cash back within 180 days, with the offer expiring December 31, 2027 (on December 1 the same pages said December 31, 2026), while its home page showed no sign-up bonus and its refer-a-friend page and terms stated no bonus for a person who joins through a member's link. Where you join from decides whether you get one.
@@ -52,7 +52,7 @@ Both partner pages are public pages on topcashback.com and are listed under Sour
 | Capital One Shopping, referral link | $80 in rewards | Install the extension within 7 days and spend at least $10 within 30 days (on an iPhone within 21, to be safe: its App Store listing, read December 23, 2026, says 21) | See left | E-gift cards |
 | BeFrugal, member's link | $10 | Earn $10 in cash back | 365 days | Cash back balance |
 
-The TopCashback and BeFrugal rows are each program's own statement as read on December 21, 2026, and the Rakuten row is Rakuten's refer-a-friend page as read on December 29, 2026; Capital One Shopping's terms were read December 1, and its $80 again on December 21. TopCashback's target is the hardest of these to turn into a spending figure, because it depends on the rates at the stores you use. The full table, with Fetch, is on [cash back sign-up bonuses compared](/cash-back-sign-up-bonuses-compared/).
+The TopCashback and BeFrugal rows are each program's own statement as read on December 21, 2026, and the Rakuten row is Rakuten's refer-a-friend page as read on December 30, 2026; Capital One Shopping's terms were read December 1, and its $80 again on December 21. TopCashback's target is the hardest of these to turn into a spending figure, because it depends on the rates at the stores you use. The full table, with Fetch, is on [cash back sign-up bonuses compared](/cash-back-sign-up-bonuses-compared/).
 
 A bonus is paid once. Rates are paid on every order, so over a year the site with the higher rate at your stores matters more than $25 or $50. TopCashback's case has been its rates and its [Highest Cash Back Guarantee](/topcashback-highest-cash-back-guarantee/); the two sites are set side by side on [Rakuten vs TopCashback](/rakuten-vs-topcashback/).
 

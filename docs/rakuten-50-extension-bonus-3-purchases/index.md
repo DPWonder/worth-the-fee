@@ -1,10 +1,10 @@
 # Rakuten's own $50 bonus (rakuten.com/50): the extension and 3 purchases of $25
 
 Source: https://itsworththefee.com/rakuten-50-extension-bonus-3-purchases/
-Facts checked: 2026-12-29
+Facts checked: 2026-12-30
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On December 28, 2026, as on December 6, Rakuten's own page at rakuten.com/50 offered a new member a $50 bonus for installing the Rakuten browser extension and making 3 purchases of $25 or more, which is at least $75 of spending. The page gives the first 30 days as the time limit; the bonus terms it links to give 45 days. It is a separate offer from the $50 through a member's referral link, which has no number of orders to reach, and Rakuten's terms say the two cannot be combined.
+On December 30, 2026, as on December 6, Rakuten's own page at rakuten.com/50 offered a new member a $50 bonus for installing the Rakuten browser extension and making 3 purchases of $25 or more, which is at least $75 of spending. The page gives the first 30 days as the time limit; the bonus terms it links to give 45 days. It is a separate offer from the $50 through a member's referral link, which has no number of orders to reach, and Rakuten's terms say the two cannot be combined.
 
 This page is information, not financial advice. The button on this page is this site's own refer-a-friend link, which opens the referral offer, not the rakuten.com/50 offer. If you join through it and qualify, the person who runs this site also gets a $50 bonus from Rakuten. Both offers are for people with no Rakuten account yet.
 
@@ -43,7 +43,7 @@ The page and its terms still disagree on the number of days. Which one Rakuten a
 | Travel, in-store and dining orders | Excluded by the terms | Not confirmed: the terms name only orders through Rakuten's site, app or extension, and travel may earn only after the 90 days |
 | Last day to join | Not stated | March 31, 2027, per the referral terms |
 
-Rakuten's refer-a-friend page, read December 28, 2026, offers $50 for spending $50, with qualifying orders totaling at least $50 within 90 days of becoming a member.
+Rakuten's refer-a-friend page, read December 30, 2026, offers $50 for spending $50, with qualifying orders totaling at least $50 within 90 days of becoming a member.
 
 ## One or the other
 
@@ -71,7 +71,7 @@ All three ways to get a Rakuten sign-up bonus are side by side on [the Rakuten s
 ## Quick answers
 
 **What is the rakuten.com/50 offer?**
-Read December 29, 2026: a $50 bonus for a new member who installs Rakuten's browser extension and makes 3 purchases of $25 or more.
+Read December 30, 2026: a $50 bonus for a new member who installs Rakuten's browser extension and makes 3 purchases of $25 or more.
 
 **How long do you have to make the 3 purchases?**
 The page says within your first 30 days; the bonus terms it links to say within 45 days of sign up. Which applies is not confirmed.

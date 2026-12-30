@@ -171,9 +171,8 @@ An order paid with your own card, and claimed from the FSA afterwards if the pla
 
 Somebody who joins through a member's link gets one bonus at each site: at Rakuten $50 after $50 of qualifying purchases within 90 days, at BeFrugal $10 once $10 of cash back is earned within 365 days. The table adds it to the cash back on a $200 order paid with your own card. An order can go through one site only, and either bonus is paid weeks or months later. How each works: [Rakuten's bonus](/rakuten-50-bonus-how-it-works/) and [BeFrugal's](/befrugal-sign-up-bonus-how-it-works/).
 
-| At the rates of December 29 | A new Rakuten member gets | A new BeFrugal member gets |
+| At the rates of December 30 | A new Rakuten member gets | A new BeFrugal member gets |
 |---|---|---|
-| LensCrafters | $66 (at 8%) | depends on the item (up to 8%) |
 | 1-800 Contacts, contact lenses | $58 (at 4%) | $2 (at 1%) |
 | CVS | $56 (at 3%) | $28 (10% on $150, then 6%) |
 | GlassesUSA | $55 (at 2.5%) | $21 (7.5% on $120, then 2.5%) |
