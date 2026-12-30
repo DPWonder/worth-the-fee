@@ -24,7 +24,11 @@ As quoted by PiunikaWeb on November 9, 2026: "the PayPal Honey extension will no
 | Does a copy I already have stop working that day? | Not said in anything we could read. {{until:2026-12-29|Plan as if it does|Look whether its button still answers at a store}} |
 
 We did not open the notice itself; this comes from two reports that quote it. It is linked under Sources, so you can read it in full.
+{{until:2026-12-29||
+## Is Honey down today, or gone from Firefox?
 
+If its button is missing in Firefox, that fits PayPal's notice: from December 30, 2026 the extension is no longer available there, so removing it and installing it again will not help. Whether a copy you already have keeps working is not said in anything we could read. To tell the change from an outage, open Honey in Chrome, Safari, Edge or Opera, where it goes on, or sign in on Honey's website.
+}}
 ## What runs in Firefox instead
 
 From the companies' help pages and Mozilla's listings, read between November 21 and December 24, 2026. All four are for Firefox on a computer.

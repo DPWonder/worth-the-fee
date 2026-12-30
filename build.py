@@ -6969,7 +6969,7 @@ b.addEventListener('click',function(){{try{{localStorage.setItem('wtf_noga','1')
     print(f"New Year's sale: {extras_newyear.place()}")
     print(f"bonuses without a bank account: {extras_need.place()}")
     print(f"does my shopping reach the bonus: {extras_reach.place()}")
-    print(f"Honey leaves Firefox, sentence on the home page: {extras_honey.place(extras_newyear.x._b())}")
+    print(f"Honey leaves Firefox, sentence on the home page: {extras_honey.place(extras_newyear.x._b())}; bookmark button: {extras_honey.button(extras_newyear.x._b())}")
     print(f"Cash back button: {extras_button.place()}")
     print(f"Sale day: {extras_saleday.place()}")
     print(f"What do you want to do, home page: {extras_ways.place()}")   # after every sentence on the home page stands
