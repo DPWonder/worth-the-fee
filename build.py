@@ -4551,8 +4551,8 @@ def answer_box(path):
     return (f'<div class="wrap narrow"><div class="ask" data-ask="{path}"><span>Did this page answer your question?</span> '
             f'<button type="button" data-a="yes">Yes</button> <button type="button" data-a="no">No</button>'
             f'<p class="ask-no" hidden>Thanks. What were you looking for? <a href="mailto:{EMAIL}?subject={subj.replace(" ", "%20")}">'
-            f'Tell us in one line</a>; we read every message and the next page we write may be the answer.</p>'
-            f'<p class="ask-yes" hidden>Thanks, that helps us decide what to write next.</p></div></div>'
+            f'Tell us in one line</a>. It shows what is missing here; an answer is not promised.</p>'
+            f'<p class="ask-yes" hidden>Thanks for telling us.</p></div></div>'
             "<script>(function(){var b=document.currentScript.previousElementSibling.querySelector('.ask');"
             "b.addEventListener('click',function(e){var a=e.target.getAttribute('data-a');if(!a)return;"
             "try{if(window.gtag)gtag('event','page_answer',{answer:a,page:b.getAttribute('data-ask')});}catch(x){}"
@@ -6580,7 +6580,7 @@ def build():
 <li>Hide a referral link. Every one is labeled where it appears.</li>
 <li>Publish invented reviews, ratings or testimonials.</li></ul>
 <h2>Corrections</h2>
-<p>If you spot an error, write to <a href="mailto:{EMAIL}">{EMAIL}</a>. We fix confirmed errors and update the checked date.</p>
+<p>If you spot an error, write to <a href="mailto:{EMAIL}">{EMAIL}</a>. An error we can confirm is fixed on the page, with a new checked date. How soon is not promised, and the date on a page always shows how old its facts are.</p>
 <h2>Not advice</h2>
 <p>Pages are general information. They are not financial, tax or legal advice and do not take your circumstances into account.</p>""")
     simple_page("disclosure/", "How we earn",
@@ -6697,7 +6697,7 @@ var h=location.hash.replace('#','');draw(D[h]?h:'amex');
 <h2>What this site collects</h2>
 <ul><li><strong>Visit statistics.</strong> We count page views and clicks on referral buttons so we know which pages are useful. When a referral address of ours is opened from somewhere else, we count that opening and the website it came from, without anything about the visitor. If you use our <a href="{BASE}cash-back-button/">cash back button</a>, the shop's address stays in your browser. We count which shop on our list was asked for; for any other site we count only that it was not on the list. If an analytics service is in use, it is named below.</li>
 <li><strong>Email you send us.</strong> If you write to {EMAIL}, we keep your message so we can reply.</li>
-<li><strong>Rate alerts, if you ask for one.</strong> Many store pages can send you an email when Rakuten's rate at that store goes up. We then keep your email address, the store, the page and the day you asked, what you said you are buying if you chose something, and the last rate we wrote to you about. Nothing else is sent before you press Confirm in our first email. The address is used for these alerts only and given to nobody. Every alert has a link that stops it. Stopping it keeps the entry, so that we do not write again; to have it deleted, write to {EMAIL}.</li></ul>
+<li><strong>Rate alerts, if you ask for one.</strong> Many store pages can send you an email when Rakuten's rate at that store goes up. We then keep your email address, the store, the page and the day you asked, what you said you are buying if you chose something, and the last rate we wrote to you about. Nothing else is sent before you press Confirm in our first email. The address is used for these alerts only and given to nobody. Every alert has a link that stops it and deletes the entry with your address. An address that is not confirmed within 30 days is deleted too.</li></ul>
 <p>We have no accounts, no comment forms and no newsletter.</p>
 <h2>Analytics</h2>
 <p>{analytics_note}</p>
@@ -6728,7 +6728,7 @@ b.addEventListener('click',function(){{try{{localStorage.setItem('wtf_noga','1')
     simple_page("contact/", "Contact",
                 "How to reach Worth the Fee about a correction or a question.", f"""
 <p class="lede">Write to <a href="mailto:{EMAIL}">{EMAIL}</a>.</p>
-<p>We read everything, and corrections come first. If a rate, fee or rule on a page is out of date, tell us which page and where you saw the new one.</p>
+<p>Corrections come first. If a rate, fee or rule on a page is out of date, tell us which page and where you saw the new one. One person runs this site, so an answer can take a while and is not promised.</p>
 <p>Writing an article? You may quote the readings for free. What we read, and the one-line credit, are on <a href="{BASE}about/">About {NAME}</a>.</p>
 <p>We cannot give personal financial advice or tell you whether you will be approved for a card.</p>""")
 

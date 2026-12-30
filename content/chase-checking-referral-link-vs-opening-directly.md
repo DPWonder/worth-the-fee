@@ -113,12 +113,12 @@ No. On December 8, 2026 a referral link and Chase's $400 page paid the same. Rea
 On December 8, 2026 it also listed $175 on Secure Banking after 10 transactions in 90 days, and $650 on Premier Plus Checking after $15,000 of new money held 90 days.
 
 **When does Chase's public $400 checking offer end?**
-The public offer page read December 8, 2026 said to open an account by January 27, 2027. The referral page showed no end date.
+The public offer page read December 8, 2026 said to open an account by January 27, 2027. The referral page showed no end date. Read again on December 30, 2026, Chase's page still offered $400 for direct deposits totaling $1,000 or more within 90 days.
 
 ## Sources
 
 - [Chase: checking refer-a-friend page (this site's link)](https://www.chase.com/personal/offers/raf?key=3868272741)
-- [Chase: $400 Total Checking public offer page](https://account.chase.com/consumer/banking/seo/bonus-offer)
+- [Chase: $400 Total Checking public offer page](https://www.chase.com/personal/offers/chase-total-checking-account-offer)
 - [Chase: Total Checking, bonus by the total of direct deposits](https://www.chase.com/personal/offers/checking-tier)
 - [Chase: checking and savings together](https://www.chase.com/personal/offers/checking-and-savings)
 - [Chase: Total Checking product page](https://www.chase.com/personal/checking/total-checking)

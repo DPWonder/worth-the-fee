@@ -29,7 +29,7 @@ The amount under a member's code is Fetch's own word, "typically". This site has
 
 ## What the daily readings show
 
-This site reads Fetch's referral page each morning along with the other programs it follows. The Fetch line was the same on every morning from December 1 to December 22, 2026.
+This site read Fetch's referral page each morning until December 23, 2026 and does not read it any more. The Fetch line was the same on every morning from December 1 to December 22, 2026.
 
 | Morning read | Page | Amount shown | Step named on the page |
 |---|---|---|---|

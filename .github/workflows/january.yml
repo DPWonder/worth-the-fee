@@ -4,7 +4,9 @@
 name: January switch, safety net
 on:
   schedule:
-    - cron: "4 9 1 1 *"
+    - cron: "4 9 1 1 *"    # 1:04 AM Pacific; twice more in case GitHub or Rakuten's page does not answer (owner 2026-12-30). A later one does nothing once a reading of the day is there
+    - cron: "4 10 1 1 *"
+    - cron: "4 11 1 1 *"
   workflow_dispatch:
 permissions:
   contents: write

@@ -98,12 +98,6 @@
     };
     slot.appendChild(b);
     slot.appendChild(go);
-    var m = el('a', 'mailalert', 'Email me when it changes');
-    m.href = 'mailto:team@itsworththefee.com?subject=' + encodeURIComponent('Rate alert: ' + name + ' [' + id + ']') +
-      '&body=' + encodeURIComponent('Please email me when the Rakuten cash back rate at ' + name +
-      ' changes. Reply STOP to any alert to end them.\n');
-    m.onclick = function () { ev('email_alert', name); };
-    slot.appendChild(m);
     paint();
   }
   var page = D.getElementById('mylist');

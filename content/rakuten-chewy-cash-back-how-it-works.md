@@ -120,7 +120,7 @@ For every store's rate this morning, see [Rakuten rates today, by store](/rakute
 The first Autoship order does. Later Autoship orders do not.
 
 **Do pet medications earn cash back?**
-Pet prescriptions and flea and tick products are excluded.
+No. Rakuten's terms for Chewy leave out pet prescriptions and flea and tick products. A prescription earns nothing at Petco and PetSmart either: their terms leave out pharmacy items. 1-800-PetMeds ({{rate:1-800-PetMeds}} on {{rateday:1-800-PetMeds}}) leaves out prescription items too. Its terms, read December 2, 2026, do not name flea and tick products, so whether those earn there is not confirmed.
 
 ## Not a Rakuten member yet
 

@@ -28,7 +28,7 @@ This page is information, not financial advice. Rates change daily, so the rate 
 
 Free Shipping Day is a one-day online event in mid-December: stores that take part offer free shipping with delivery by Christmas Eve. It is run by a private organizer, not by a store or by Rakuten.
 
-For 2026, the calendar site National Today lists Monday, December 14 (its page read December 6). The event's own site, freeshippingday.com, returned an empty page when read on December 6, so the date and the list of stores taking part are **not confirmed** by the organizer. If the organizer names a different day, this page will say so on the morning it is read.
+For 2026, the calendar site National Today lists Monday, December 14 (its page read December 6). The event's own site, freeshippingday.com, returned an empty page when read on December 6, so the date and the list of stores taking part are **not confirmed** by the organizer.
 
 ## Does Rakuten pay extra on Free Shipping Day?
 

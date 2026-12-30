@@ -117,12 +117,22 @@ def read_today_html(rows=None, today=None):
             f'Every reading: <a href="{_b().BASE}data/{DATA_NAME}">{DATA_NAME}</a>.</p></div>')
 
 
+def _daily(c, rows=None):
+    """'' while a program's page is still read with the others, else the day of its last reading (owner 2026-12-30: Fetch's page was read last on
+    December 23, since then its terms keep programs out, and three pages still said "read every day")."""
+    rows = _rows(PROGRAMS) if rows is None else rows
+    mine = max((r["date"] for r in rows if r.get("program") == c["program"]), default=""); last = max((r["date"] for r in rows), default="")
+    return "" if mine and last and (date.fromisoformat(last) - date.fromisoformat(mine)).days <= 3 else mine
+
+
 def _compare(b, built=()):
     f = b.OUT / COMPARE_SLUG / "index.html"
     block = read_today_html()
     if built:
-        block += ('<p class="readdaily">One page per program, read every day: '
-                  + ", ".join(f'<a href="{b.BASE}{c["path"]}">{html.escape(c["link"])}</a>' for c in built) + ".</p>")
+        link = lambda c: f'<a href="{b.BASE}{c["path"]}">{html.escape(c["link"])}</a>'
+        now, old = [c for c in built if not _daily(c)], [c for c in built if _daily(c)]
+        block += ('<p class="readdaily">' + (f'One page per program, read every day: {", ".join(map(link, now))}. ' if now else "")
+                  + " ".join(f"Last read on {_long(_daily(c))}: {link(c)}." for c in old)).rstrip() + "</p>"
     if not block or not f.exists():
         return 0
     page = f.read_text()
@@ -540,7 +550,8 @@ def _link_in(b, built):
             page = f.read_text()
             m = ANSWER.search(page)
             if m and 'class="readdaily"' not in page:
-                line = (f'<p class="readdaily">Read every day: <a href="{b.BASE}{c["path"]}">{html.escape(c["link"])}</a>, '
+                old = _daily(c)
+                line = (f'<p class="readdaily">{f"Last read on {_long(old)}" if old else "Read every day"}: <a href="{b.BASE}{c["path"]}">{html.escape(c["link"])}</a>, '
                         f'the bonus as {html.escape(c["program"])}\'s {c["page"]} states it, with every day\'s reading.</p>')
                 f.write_text(page[:m.end()] + line + page[m.end():])
     for hubslug in sorted({b.TOPICS[c.get("topic", "more")]["slug"] for c, _ in built}):
@@ -550,7 +561,7 @@ def _link_in(b, built):
         page = f.read_text()
         mark = '<div class="qgrid">'
         cards = "".join(
-            f'<a class="qcard" href="{b.BASE}{c["path"]}"><span class="tag">Read daily</span><strong>{b.esc(title)}</strong>'
+            f'<a class="qcard" href="{b.BASE}{c["path"]}"><span class="tag">{"Last read " + _long(_daily(c)) if _daily(c) else "Read daily"}</span><strong>{b.esc(title)}</strong>'
             f'<span class="desc">{b.esc(desc)}</span><span class="more">Read the answer &rarr;</span></a>'
             for c, (title, s1, desc) in built
             if b.TOPICS[c.get("topic", "more")]["slug"] == hubslug and f'href="{b.BASE}{c["path"]}"' not in page)

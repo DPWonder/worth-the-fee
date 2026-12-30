@@ -59,6 +59,8 @@ jobs:
           # Owner 2026-12-14: Capital One Shopping is read only while research/cos-reader-on exists (the same switch as publish.sh); check.py refuses a reader line without it.
           [ ! -f research/cos-reader-on ] || grep -q "^$today," research/capital-one-shopping-rates.csv 2>/dev/null || python cos_rates.py || echo "Capital One Shopping rates not read from here."
           python extras_joined.py --release || true   # 2026-12-23: the page on January 2027 goes live with the first reading that names a new last day
+          # Owner 2026-12-30: the January turn of the comparing page and BeFrugal's page, from the readings made above. A run on the Mac did it until now.
+          if [[ "$today" > 2026-12-31 && "$today" < 2027-02-01 ]]; then python january_morning.py --day "$today" || echo "No January turn from here today."; fi
           python check.py
           python build.py
           python two_answers.py
