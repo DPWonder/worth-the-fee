@@ -11,6 +11,7 @@ This morning's box (extras_storeorder.py) speaks to the order somebody has in ha
   terms    what is excluded, gift cards, a return, an order placed without Rakuten: what to do on the next order
   second   somebody who has Rakuten already (when it pays, where an order shows up, how the money comes): BeFrugal as a second site, with how often it pays more today
   points   somebody who holds an Amex card: Rakuten can pay the cash back as points
+  sister   five pages with the question or the reader of the pages that brought the sign-ups of December 29: the offer above the answer
   credits  the same on the pages about one credit of the Platinum; on the page about the Reserve's StubHub credit: the ticket can earn cash back too
   asked    "BeFrugal's rate at X" where BeFrugal's standard rate is the higher one: its button under the answer (it stood 6,000 points down)
   beside   a new Apple device earns nothing: the part of the same purchase that does (accessories, AppleCare+ paid up front, Beats)
@@ -28,7 +29,7 @@ import extras_tools as x
 import next_terms
 
 ON = True
-USE = {"kind", "compare", "nopay", "trip", "asking", "over", "rates", "terms", "second", "points", "credits", "checklist", "asked", "beside"}
+USE = {"kind", "compare", "nopay", "trip", "asking", "over", "rates", "terms", "second", "points", "credits", "checklist", "asked", "beside", "sister"}
 SINCE = {"asked": "2026-12-30", "beside": "2026-12-30"}   # a try built the evening before comes up with the 5 AM build of its day
 ANSWER = re.compile(r'<div class="answer">.*?</div>', re.S)
 QUICK = re.compile(r'<p class="minicta quickjoin">(?:(?!</p>).)*</p>', re.S)
@@ -81,6 +82,15 @@ ASKING = {   # the page's own answer in a few words, then the offer
     "is-ebates-now-rakuten": "Never had an Ebates or Rakuten account?",
     "join-rakuten-today-earn-cash-back-same-day": "Buying something today? Join first.",
 }
+# owner 2026-12-29, 7:35 PM: every sign-up of the day that could be traced to a page came from a page where the offer stands before the answer or where somebody leaves another tool;
+# these five have the same question or the same reader, and their button stood 1,160 to 1,430 pixels down a phone. In the browser only: no page text changes
+SISTER = {
+    "is-there-a-rakuten-referral-code": "There is no code to type: this link is the referral.",
+    "rakuten-welcome-bonus-vs-referral-bonus": "This link gives the referral bonus, not the welcome bonus.",
+    "rakuten-referral-link-vs-signing-up-directly": "This is a member's referral link.",
+    "rakuten-sign-up-bonus-without-the-extension": "This bonus does not ask for the extension.",
+    "rakuten-vs-paypal-honey": "New to both? Honey's pages name no joining bonus.",
+}
 # not amex-platinum-downgrade-or-cancel-options: points need an open card
 HOLDERS = """amex-gold-cell-phone-protection amex-gold-purchase-protection-vs-platinum amex-membership-rewards-points-value amex-platinum-annual-fee-when-charged-and-refund
 amex-platinum-authorized-user-worth-195 amex-platinum-cell-phone-protection amex-platinum-centurion-lounge-guest-rules amex-platinum-delta-sky-club-visits
@@ -128,7 +138,7 @@ def place():
     day = s["day"].rsplit(",", 1)[0]
     stores = {st[1]: st for st in json.loads((b.OUT / "data" / "search.json").read_text())["stores"]}
     group = {r["store"]: r["category"] for r in csv.DictReader((b.ROOT / "research" / "store-categories.csv").open())}
-    done = {k: [] for k in ("kind", "compare", "nopay", "trip", "asking", "over", "rates", "terms", "second", "points", "credits", "checklist", "asked", "beside")}
+    done = {k: [] for k in ("kind", "compare", "nopay", "trip", "asking", "over", "rates", "terms", "second", "points", "credits", "checklist", "asked", "beside", "sister")}
 
     def read(slug):
         f = b.OUT / slug / "index.html"
@@ -202,6 +212,9 @@ def place():
 
     for slug, lead in ASKING.items():
         put(slug, "asking", box("asking", f"<strong>{lead}</strong> " + offer % (" once you qualify", ", and one order can be enough"), f"{end}. {later}"))
+
+    for slug, lead in SISTER.items():
+        put(slug, "sister", box("sister", f"<strong>{lead}</strong> " + offer % (" once you qualify", ", and one order can be enough"), f"{end}. {later}"))
 
     for slug, what in OVER.items():
         put(slug, "over", box("over", f"<strong>{what} is over. The bonus for new members is not.</strong> " + offer % (" on top of today's rates", ", and one order at a store that pays can be enough"),
