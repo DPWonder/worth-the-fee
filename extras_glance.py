@@ -14,6 +14,9 @@ import next_terms
 
 ON = True
 PAGE = "cash-back-sign-up-bonuses-compared"
+OFFERS = True
+STYLE = ('<style>#glance{margin:0 0 20px;padding:4px 16px 10px;border:1px solid var(--line);border-radius:14px;font-size:.95rem;line-height:1.45}#glance ul{list-style:none;margin:0;padding:0}'
+           '#glance li{margin:0;padding:10px 0;border-bottom:1px solid var(--line)}#glance span{display:block}#glance .btn{margin:8px 0 2px}#glance p{margin:10px 0 0;font-size:.86em}</style>')
 
 
 def rows(b, s):
@@ -29,7 +32,41 @@ def rows(b, s):
     ]
 
 
+def offers_page(b, s):
+    """/offers/, the yellow word in the menu of every page: 12 people opened it in 38 days, ten did not scroll, and its first button ended 1,015 pixels down a phone behind two paragraphs of
+    links (owner 2026-12-29, a try for December 30). The two cash back offers stand in short above those paragraphs, on the screen only; the boxes further down stay as they are and
+    every figure here must stand in them. Position "offers". Undo: OFFERS = False."""
+    f, down = b.OUT / "offers/index.html", getattr(b, "LINK_DOWN", {})
+    page = f.read_text() if OFFERS and f.exists() else ""
+    m = re.search(r'<p class="disclosure">.*?</p>', page, re.S)
+    if not m:
+        return "none on /offers/"
+    said = {h: re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", t))) for h, t in re.findall(r'<div class="cta"><p class="eyebrow">Referral link</p><h3>([^<]+)</h3>(.*?)</div>', page, re.S)}
+    out = ""
+    for name, go, need, bonus, takes in (
+            ("Rakuten", "rakuten", (f"a {s['now']} bonus", f"spend {s['spend']} on qualifying", s["window"], s["last"]), f"{s['now']} in cash",
+             f"Spend {s['spend']} on orders that earn cash back within {s['window']} of joining. Last day to join: {s['last']}."),
+            ("BeFrugal", "befrugal", ("$10 sign-up bonus once they earn $10 in cash back",), "$10", "After you have earned $10 in cash back.")):
+        missing = [n for n in need if n not in said.get(name, "")]
+        if missing:
+            return f"LEFT OUT on /offers/: the box of {name} says something else ({missing[0]})"
+        if go not in down:
+            out += (f'<li><strong>{name}: {html.escape(bonus)}</strong><span>{html.escape(takes)}</span>'
+                    f'<a class="btn small" rel="sponsored nofollow" data-go="{go}" data-pos="offers" href="{b.BASE}go/{go}/">Join {name}</a></li>')
+    if not out:
+        return "none on /offers/"
+    box = STYLE + f"<ul>{out}</ul><p>Both are free to join. Card and bank offers, and every condition, are further down.</p>"
+    script = ("<script>(function(){var a=document.querySelector('main .disclosure');if(!a)return;var g=document.createElement('div');g.id='glance';g.innerHTML=" + json.dumps(box).replace("</", "<\\/")
+              + ";a.parentNode.insertBefore(g,a.nextSibling)})()</script>")
+    f.write_text(page[:m.end()] + script + page[m.end():])
+    return "2 on /offers/"
+
+
 def place():
+    return f"{compare_page()}, {offers_page(x._b(), next_terms.state()) if next_terms.state() and next_terms.state()['open'] else 'none on /offers/'}"
+
+
+def compare_page():
     b, s = x._b(), next_terms.state()
     f = b.OUT / PAGE / "index.html"
     if not (ON and s and s["open"] and f.exists()):
@@ -47,8 +84,7 @@ def place():
             return f"LEFT OUT: the page's table says something else about {name} ({missing[0]})"
         button = f'<a class="btn small" rel="sponsored nofollow" data-go="{go}" data-pos="glance" href="/go/{go}/">Join {name}</a>' if go else ""
         out += f'<li><strong>{name}: {html.escape(bonus)}</strong><span>{html.escape(takes)}</span>{button}</li>'
-    box = ('<style>#glance{margin:0 0 20px;padding:4px 16px 10px;border:1px solid var(--line);border-radius:14px;font-size:.95rem;line-height:1.45}#glance ul{list-style:none;margin:0;padding:0}'
-           '#glance li{margin:0;padding:10px 0;border-bottom:1px solid var(--line)}#glance span{display:block}#glance .btn{margin:8px 0 2px}#glance p{margin:10px 0 0;font-size:.86em}</style>'
+    box = (STYLE +
            f"<ul>{out}</ul><p>Largest first. The table below has every condition and the day each was read. Referral links: we earn if you sign up.</p>")
     script = ("<script>(function(){var a=document.querySelector('.answer');if(!a)return;var g=document.createElement('div');g.id='glance';g.innerHTML=" + json.dumps(box).replace("</", "<\\/")
               + ";a.parentNode.insertBefore(g,a)})()</script>")
