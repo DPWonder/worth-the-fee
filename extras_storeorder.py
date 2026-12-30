@@ -10,6 +10,7 @@ import csv
 import html
 import json
 import re
+from datetime import date
 
 import extras_tools as x
 import next_terms
@@ -56,9 +57,9 @@ def _not(store, text, terms):
     return html.escape(m[1]) if m else f"What earns nothing does not count: check the terms on {html.escape(store)}'s page at Rakuten, and pay with a card, not a gift card."
 
 
-def words(store, rate, s, nots):
+def words(store, rate, s, nots, day):
     """What the box says at one store: above the button the offer, below it what to mind there. "pays a $50 bonus ... you need $50 of qualifying" is what the phone bar reads its own line from (extras_search.js)."""
-    day, name = s["day"].rsplit(",", 1)[0], html.escape(store)
+    name = html.escape(store)   # day = the day the RATES were read; the offer can be a day younger (January 1, 12:04 AM: a second reader, 2026-12-29)
     has = "the " + html.escape(rate) + " cash back" if not rate.lower().startswith("up") else "cash back of " + html.escape(re.sub(r"^Up", "up", rate))
     return (f"<strong>{'First order' if store in FIRST else 'Buying'} at {name} and new to Rakuten?</strong> Join through this link and Rakuten pays a {s['now']} bonus on top of {has} (read {day}); you need {s['spend']} of qualifying purchases within {s['window']}, and one order can be enough. "
             "Referral link: we earn if you sign up.",
@@ -85,6 +86,7 @@ def place():
     b, n, none = x._b(), 0, []
     stores = json.loads((b.OUT / "data" / "search.json").read_text())["stores"]
     terms = {r["store"]: r["short"].strip().rstrip(".") for r in csv.DictReader((b.ROOT / "research" / "store-terms.csv").open()) if r["short"].strip()}
+    day = f"{date.fromisoformat(b.RATE_DAY):%B %-d}"
     pages = {}
     for st in stores:
         pages.setdefault(st[2].strip("/"), []).append(st)
@@ -100,8 +102,8 @@ def place():
             none.append(slug)
             continue
         nots = _not(store, text, terms)
-        two = ask(s, f": {html.escape(re.sub('^Up', 'up', rate))} cash back there on {s['day'].rsplit(',', 1)[0]}", nots, html.escape(store)) if ASK else ""
-        f.write_text(page[:m.end()] + JS % (_js(store), *map(_js, words(store, rate, s, nots))) + two + page[m.end():])
+        two = ask(s, f": {html.escape(re.sub('^Up', 'up', rate))} cash back there on {day}", nots, html.escape(store)) if ASK else ""
+        f.write_text(page[:m.end()] + JS % (_js(store), *map(_js, words(store, rate, s, nots, day))) + two + page[m.end():])
         n += 1
     some = 0
     for slug, (what, nots) in PRODUCTS.items():

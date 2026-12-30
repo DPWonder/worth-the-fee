@@ -46,7 +46,7 @@ Whether the Amex Uber Cash applies to pickup orders (where you collect the food 
 
 ## The Uber One credit
 
-Uber One is Uber's paid membership. It is priced at $9.99 a month or $96 a year. Members get a $0 delivery fee on eligible Uber Eats orders, lower service fees, and 6% back on rides as Uber One credits, according to The Points Guy.
+Uber One is Uber's paid membership. It is priced at $9.99 a month or $96 a year. Members get a $0 delivery fee on eligible Uber Eats orders, lower service fees, and 5% back on rides as Uber One credits, by Uber's own page on these cards (read December 29, 2026; AwardWallet reported in August 2026 that it had been 6%).
 
 The Platinum Card refunds up to $120 per calendar year of Uber One fees. That covers the membership in full either way. The rules:
 

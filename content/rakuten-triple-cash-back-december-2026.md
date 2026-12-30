@@ -41,9 +41,9 @@ The other 28 were back at the "was" rate: Athleta, At Home, Backcountry.com, Bas
 | Start | Rakuten states none. This site read "Extra Cash Back stores" on December 18 and the Triple Cash Back heading on December 19, 20 and 21 | This site's readings |
 | End | Not stated by Rakuten. On the morning of December 22 the heading was "Extra Cash Back stores" again | Promotions page |
 
-## How long Triple Cash Back has lasted this month
+## How long Triple Cash Back lasted in December 2026
 
-Rakuten's page names no end date. This site reads the heading of Rakuten's promotions page once each morning, and in December 2026 it read "Triple Cash Back stores" on December 5 and 6 (two mornings), then on December 11, 12 and 13 (three mornings), each time a Friday or Saturday start. So the two earlier runs ended within three days; Rakuten's general Triple Cash Back page, read December 5, called it a "3X for 3 Days promo". The third run was read on December 19, 20 and 21 (three days) and was gone on the morning of December 22. So all three runs this month ended within three days. Whether another one comes in December is **not confirmed**.
+Rakuten's page names no end date. This site reads the heading of Rakuten's promotions page once each morning, and in December 2026 it read "Triple Cash Back stores" on December 5 and 6 (two mornings), then on December 11, 12 and 13 (three mornings), each time a Friday or Saturday start. So the two earlier runs ended within three days; Rakuten's general Triple Cash Back page, read December 5, called it a "3X for 3 Days promo". The third run was read on December 19, 20 and 21 (three days) and was gone on the morning of December 22. So all three runs in December 2026 ended within three days.{{until:2026-12-31| Whether another one comes in December is **not confirmed**.|}}
 
 ## The 41 stores at exactly three times the "was" rate, December 21
 

@@ -37,7 +37,7 @@ Read signed out at about 6:45 AM Pacific; the store rates are this site's own re
 
 - The date: Rakuten's page says Green Monday "takes place on the second Monday of December every year". In 2026 that is Monday, December 14.
 - Rakuten's blog post "Green Monday 2026: How to Shop the Last Big Sale Before the Holidays", dated December 4, 2026, gives the date as Monday, December 14 and suggests stores to shop, but announces no raised rates or store count.
-- On December 5, 2026 Rakuten's Green Monday page showed the line "Green Monday is coming soon!". No 2026 Green Monday rates, store list or end time are on Rakuten's site yet. **Not confirmed:** whether Rakuten will raise rates for Green Monday this year.
+- On December 5, 2026 Rakuten's Green Monday page showed the line "Green Monday is coming soon!". No 2026 Green Monday rates, store list or end time were on Rakuten's site at that reading. What the morning of December 14 showed stands at the top of this page.
 - On Cyber Monday, November 30, Rakuten showed 15% at 600+ stores, announced on its own event page that morning: [the Cyber Monday readings](/rakuten-cyber-monday-cash-back-2026/). On Green Monday itself, December 14, 198 of the 502 stores read showed 10% or more, against 31 the day before and 32 the day after.
 
 ## Rates on Rakuten's Green Monday page, December 5, 2026

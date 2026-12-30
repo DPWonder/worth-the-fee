@@ -7023,7 +7023,7 @@ Whether the Amex Uber Cash applies to pickup orders (where you collect the food 
 
 ## The Uber One credit
 
-Uber One is Uber's paid membership. It is priced at $9.99 a month or $96 a year. Members get a $0 delivery fee on eligible Uber Eats orders, lower service fees, and 6% back on rides as Uber One credits, according to The Points Guy.
+Uber One is Uber's paid membership. It is priced at $9.99 a month or $96 a year. Members get a $0 delivery fee on eligible Uber Eats orders, lower service fees, and 5% back on rides as Uber One credits, by Uber's own page on these cards (read December 29, 2026; AwardWallet reported in August 2026 that it had been 6%).
 
 The Platinum Card refunds up to $120 per calendar year of Uber One fees. That covers the membership in full either way. The rules:
 
@@ -8821,7 +8821,7 @@ State tax treatment was not researched for this page and is not confirmed.
 
 ## Who should skip relying on this page
 
-- Anyone who earned referral or bank account bonuses this year. Check your own figures with a tax professional or the IRS instructions.
+- Anyone who earned referral or bank account bonuses in the year they are filing for. Check your own figures with a tax professional or the IRS instructions.
 - Anyone meeting spending requirements with money orders, prepaid card reloads or similar cash equivalents. The Anikeev case treated those rewards as taxable, and card issuers generally do not count such transactions anyway.
 - Anyone who received a 1099 that looks wrong. Ask the issuer what the form covers before you file.
 
@@ -16493,7 +16493,7 @@ No. The terms exclude buying and redeeming gift cards and vouchers.
 # Does TopCashback have a sign-up bonus? December 2026
 
 Source: https://itsworththefee.com/does-topcashback-have-a-sign-up-bonus/
-Facts checked: 2026-12-21
+Facts checked: 2026-12-29
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
 Yes, but only on certain pages: as read on December 21, 2026, two of TopCashback's own partner join pages offered a new member a $25 sign-up bonus after earning $10 in cash back within 180 days, with the offer expiring December 31, 2027 (on December 1 the same pages said December 31, 2026), while its home page showed no sign-up bonus and its refer-a-friend page and terms stated no bonus for a person who joins through a member's link. Where you join from decides whether you get one.
@@ -16544,7 +16544,7 @@ Both partner pages are public pages on topcashback.com and are listed under Sour
 | Capital One Shopping, referral link | $80 in rewards | Install the extension within 7 days and spend at least $10 within 30 days (on an iPhone within 21, to be safe: its App Store listing, read December 23, 2026, says 21) | See left | E-gift cards |
 | BeFrugal, member's link | $10 | Earn $10 in cash back | 365 days | Cash back balance |
 
-The TopCashback, Rakuten and BeFrugal rows are each program's own statement as read on December 21, 2026; Capital One Shopping's terms were read December 1, and its $80 again on December 21. TopCashback's target is the hardest of these to turn into a spending figure, because it depends on the rates at the stores you use. The full table, with Fetch, is on [cash back sign-up bonuses compared](/cash-back-sign-up-bonuses-compared/).
+The TopCashback and BeFrugal rows are each program's own statement as read on December 21, 2026, and the Rakuten row is Rakuten's refer-a-friend page as read on December 29, 2026; Capital One Shopping's terms were read December 1, and its $80 again on December 21. TopCashback's target is the hardest of these to turn into a spending figure, because it depends on the rates at the stores you use. The full table, with Fetch, is on [cash back sign-up bonuses compared](/cash-back-sign-up-bonuses-compared/).
 
 A bonus is paid once. Rates are paid on every order, so over a year the site with the higher rate at your stores matters more than $25 or $50. TopCashback's case has been its rates and its [Highest Cash Back Guarantee](/topcashback-highest-cash-back-guarantee/); the two sites are set side by side on [Rakuten vs TopCashback](/rakuten-vs-topcashback/).
 
@@ -27678,7 +27678,7 @@ Read signed out at about 6:45 AM Pacific; the store rates are this site's own re
 
 - The date: Rakuten's page says Green Monday "takes place on the second Monday of December every year". In 2026 that is Monday, December 14.
 - Rakuten's blog post "Green Monday 2026: How to Shop the Last Big Sale Before the Holidays", dated December 4, 2026, gives the date as Monday, December 14 and suggests stores to shop, but announces no raised rates or store count.
-- On December 5, 2026 Rakuten's Green Monday page showed the line "Green Monday is coming soon!". No 2026 Green Monday rates, store list or end time are on Rakuten's site yet. **Not confirmed:** whether Rakuten will raise rates for Green Monday this year.
+- On December 5, 2026 Rakuten's Green Monday page showed the line "Green Monday is coming soon!". No 2026 Green Monday rates, store list or end time were on Rakuten's site at that reading. What the morning of December 14 showed stands at the top of this page.
 - On Cyber Monday, November 30, Rakuten showed 15% at 600+ stores, announced on its own event page that morning: [the Cyber Monday readings](/rakuten-cyber-monday-cash-back-2026/). On Green Monday itself, December 14, 198 of the 502 stores read showed 10% or more, against 31 the day before and 32 the day after.
 
 ## Rates on Rakuten's Green Monday page, December 5, 2026
@@ -31337,7 +31337,7 @@ A raised rate can end overnight. How long they have lasted so far, store by stor
 ## Should you wait for New Year's Eve or New Year's Day?
 
 - **The store is at its highest since December 1:** nothing in the readings speaks for waiting. If you need the item, today's rate is as good as any we have seen.
-- **The store has paid more this month:** it may again, but no day is known. Wait only if the price and the stock can wait, too.
+- **The store has paid more since December 1:** it may again, but no day is known. Wait only if the price and the stock can wait, too.
 - **The store's own sale starts later:** the discount usually matters more than the rate. An order of $200 at 20% off saves $40; the step from 2% to 10% cash back on that order is worth $12.80.
 - **You may send it back:** cash back is taken off again for whatever is returned.
 
@@ -36455,9 +36455,9 @@ The other 28 were back at the "was" rate: Athleta, At Home, Backcountry.com, Bas
 | Start | Rakuten states none. This site read "Extra Cash Back stores" on December 18 and the Triple Cash Back heading on December 19, 20 and 21 | This site's readings |
 | End | Not stated by Rakuten. On the morning of December 22 the heading was "Extra Cash Back stores" again | Promotions page |
 
-## How long Triple Cash Back has lasted this month
+## How long Triple Cash Back lasted in December 2026
 
-Rakuten's page names no end date. This site reads the heading of Rakuten's promotions page once each morning, and in December 2026 it read "Triple Cash Back stores" on December 5 and 6 (two mornings), then on December 11, 12 and 13 (three mornings), each time a Friday or Saturday start. So the two earlier runs ended within three days; Rakuten's general Triple Cash Back page, read December 5, called it a "3X for 3 Days promo". The third run was read on December 19, 20 and 21 (three days) and was gone on the morning of December 22. So all three runs this month ended within three days. Whether another one comes in December is **not confirmed**.
+Rakuten's page names no end date. This site reads the heading of Rakuten's promotions page once each morning, and in December 2026 it read "Triple Cash Back stores" on December 5 and 6 (two mornings), then on December 11, 12 and 13 (three mornings), each time a Friday or Saturday start. So the two earlier runs ended within three days; Rakuten's general Triple Cash Back page, read December 5, called it a "3X for 3 Days promo". The third run was read on December 19, 20 and 21 (three days) and was gone on the morning of December 22. So all three runs in December 2026 ended within three days. Whether another one comes in December is **not confirmed**.
 
 ## The 41 stores at exactly three times the "was" rate, December 21
 

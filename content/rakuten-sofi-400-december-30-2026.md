@@ -8,7 +8,7 @@ checked: 2026-12-29
 checked_by: hand
 ---
 
-{{until:2026-12-30|Rakuten's page shows|Rakuten's page showed}} $400 cash back for a new SoFi Checking and Savings account, read on December 29, 2026 at 9:03 PM Pacific; that afternoon it was $75. Doctor of Credit and Points Path call it an offer for December 30 only. Opening the account is not enough: by Rakuten's terms the first direct deposit must arrive within 45 days of the click, be at least $500, and be pay, a pension or a government benefit. A transfer from your own bank does not count. SoFi pays us nothing.
+{{until:2026-12-30|Rakuten's page shows|The day of this offer, December 30, is over. Rakuten's page showed}} $400 cash back for a new SoFi Checking and Savings account, read on December 29, 2026 at 9:03 PM Pacific; that afternoon it was $75. Doctor of Credit and Points Path call it an offer for December 30 only. Opening the account is not enough: by Rakuten's terms the first direct deposit must arrive within 45 days of the click, be at least $500, and be pay, a pension or a government benefit. A transfer from your own bank does not count. SoFi pays us nothing.
 
 This page is information, not financial advice, and not a suggestion to open an account. The button on this page is this site's own refer-a-friend link to Rakuten: what we can earn is Rakuten's bonus for bringing a new member.
 

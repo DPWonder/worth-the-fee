@@ -55,7 +55,7 @@ Both partner pages are public pages on topcashback.com and are listed under Sour
 | Capital One Shopping, referral link | $80 in rewards | Install the extension within 7 days and spend at least $10 within 30 days (on an iPhone within 21, to be safe: its App Store listing, read December 23, 2026, says 21) | See left | E-gift cards |
 | BeFrugal, member's link | $10 | Earn $10 in cash back | 365 days | Cash back balance |
 
-The TopCashback, Rakuten and BeFrugal rows are each program's own statement as read on December 21, 2026; Capital One Shopping's terms were read December 1, and its $80 again on December 21. TopCashback's target is the hardest of these to turn into a spending figure, because it depends on the rates at the stores you use. The full table, with Fetch, is on [cash back sign-up bonuses compared](/cash-back-sign-up-bonuses-compared/).
+The TopCashback and BeFrugal rows are each program's own statement as read on December 21, 2026, and the Rakuten row is Rakuten's refer-a-friend page as read on {{rkbonus:day}}; Capital One Shopping's terms were read December 1, and its $80 again on December 21. TopCashback's target is the hardest of these to turn into a spending figure, because it depends on the rates at the stores you use. The full table, with Fetch, is on [cash back sign-up bonuses compared](/cash-back-sign-up-bonuses-compared/).
 
 A bonus is paid once. Rates are paid on every order, so over a year the site with the higher rate at your stores matters more than $25 or $50. TopCashback's case has been its rates and its [Highest Cash Back Guarantee](/topcashback-highest-cash-back-guarantee/); the two sites are set side by side on [Rakuten vs TopCashback](/rakuten-vs-topcashback/).
 

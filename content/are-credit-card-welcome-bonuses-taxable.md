@@ -63,7 +63,7 @@ State tax treatment was not researched for this page and is not confirmed.
 
 ## Who should skip relying on this page
 
-- Anyone who earned referral or bank account bonuses this year. Check your own figures with a tax professional or the IRS instructions.
+- Anyone who earned referral or bank account bonuses in the year they are filing for. Check your own figures with a tax professional or the IRS instructions.
 - Anyone meeting spending requirements with money orders, prepaid card reloads or similar cash equivalents. The Anikeev case treated those rewards as taxable, and card issuers generally do not count such transactions anyway.
 - Anyone who received a 1099 that looks wrong. Ask the issuer what the form covers before you file.
 

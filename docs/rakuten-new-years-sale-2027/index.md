@@ -65,7 +65,7 @@ A raised rate can end overnight. How long they have lasted so far, store by stor
 ## Should you wait for New Year's Eve or New Year's Day?
 
 - **The store is at its highest since December 1:** nothing in the readings speaks for waiting. If you need the item, today's rate is as good as any we have seen.
-- **The store has paid more this month:** it may again, but no day is known. Wait only if the price and the stock can wait, too.
+- **The store has paid more since December 1:** it may again, but no day is known. Wait only if the price and the stock can wait, too.
 - **The store's own sale starts later:** the discount usually matters more than the rate. An order of $200 at 20% off saves $40; the step from 2% to 10% cash back on that order is worth $12.80.
 - **You may send it back:** cash back is taken off again for whatever is returned.
 

@@ -137,7 +137,8 @@ def place():
         return "off: Rakuten's link is paused"
     offer = f"Join through this link and Rakuten pays a {s['now']} bonus%s; you need {s['spend']} of qualifying purchases within {s['window']}%s. {OURS}"
     end, later = f"Join by {s['last']}", "The bonus is paid later, not at checkout."
-    day = s["day"].rsplit(",", 1)[0]
+    long = lambda iso: f"{datetime.date.fromisoformat(iso):%B %-d}"
+    day, bday = long(b.RATE_DAY), long(max(b.BF_SHOWN, default=b.RATE_DAY))   # the days the RATES were read, Rakuten's and BeFrugal's; the offer can be a day younger (January 1, 12:04 AM: a second reader, 2026-12-29)
     stores = {st[1]: st for st in json.loads((b.OUT / "data" / "search.json").read_text())["stores"]}
     group = {r["store"]: r["category"] for r in csv.DictReader((b.ROOT / "research" / "store-categories.csv").open())}
     done = {k: [] for k in ("kind", "compare", "nopay", "trip", "asking", "over", "rates", "terms", "second", "points", "credits", "checklist", "asked", "beside", "sister", "sofi")}
@@ -178,10 +179,10 @@ def place():
             continue
         if ans[1].startswith("No,"):   # "Not confirmed ..." is another answer
             same = sorted((o for o in EVERYDAY if o in counts and _pct(stores[o][3]) and not (o == "Target" and group.get(name) == "electronics")), key=lambda o: group.get(o) != group.get(name))[:3]   # the same group first, then the list's own order
-            bf = f"For an order at {n} itself, BeFrugal showed {_low(stores[name][4])} on {day}. " if _pct(stores[name][4]) else ""
+            bf = f"For an order at {n} itself, BeFrugal showed {_low(stores[name][4])} on {bday}. " if _pct(stores[name][4]) else ""
             never = ans[1].startswith("No, not even")
             if _pct(stores[name][4]) and not re.search(r"\d", rate) and "befrugal" not in down and bf_same:   # the buyer of this store is paid at BeFrugal only: its button first (12-29, 3:40 PM; until then the box sent them to Rakuten)
-                put(slug, "nopay", box("nopay", f"<strong>For an order at {n}, BeFrugal is the one that pays today: it showed {_low(stores[name][4])} on {day}, Rakuten no cash back.</strong> New there? {BF} {OURS}",
+                put(slug, "nopay", box("nopay", f"<strong>For an order at {n}, BeFrugal is the one that pays today: it showed {_low(stores[name][4])} on {bday}, Rakuten no cash back.</strong> New there? {BF} {OURS}",
                                        f"Join first, then open {n} from BeFrugal. An order elsewhere can still bring the {s['now']} Rakuten pays new members; its button is further down.", go="befrugal", button="Join BeFrugal"))
                 continue
             put(slug, "nopay", box("nopay", f"<strong>{'An order at ' + n + ' does not count toward the bonus Rakuten pays new members' if never else 'Rakuten pays nothing at ' + n + ' today, so an order there does not bring its new-member bonus'}. Another order can.</strong> "
@@ -233,7 +234,7 @@ def place():
     m = re.search(r"at \d+ of the (\d+) stores this site reads on both; BeFrugal was higher at (\d+)", text(read("stores-where-rakuten-beats-befrugal-today")))
     if m and "befrugal" not in down and bf_same:
         for slug in MEMBERS:
-            put(slug, "second", box("second", f"<strong>Have Rakuten already? Look at BeFrugal too: on {day} it paid the higher rate at {m[2]} of {m[1]} stores.</strong> Joining is free. New there? {BF} {OURS}",
+            put(slug, "second", box("second", f"<strong>Have Rakuten already? Look at BeFrugal too: on {bday} it paid the higher rate at {m[2]} of {m[1]} stores.</strong> Joining is free. New there? {BF} {OURS}",
                                     'One order earns at one of the two, so compare before you buy: <a href="/rakuten-vs-befrugal-rates-today/">both rates by store</a>.', up=False, go="befrugal", button="Join BeFrugal"))
 
     if "befrugal" not in down and bf_same:

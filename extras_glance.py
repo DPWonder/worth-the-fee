@@ -33,7 +33,7 @@ def rows(b, s):
 
 
 def offers_page(b, s):
-    """/offers/, the yellow word in the menu of every page: 12 people opened it in 38 days, ten did not scroll, and its first button ended 1,015 pixels down a phone behind two paragraphs of
+    """/offers/, the yellow word in the menu of every page: its first button ended 1,015 pixels down a phone behind two paragraphs of
     links (owner 2026-12-29, a try for December 30). The two cash back offers stand in short above those paragraphs, on the screen only; the boxes further down stay as they are and
     every figure here must stand in them. Position "offers". Undo: OFFERS = False."""
     f, down = b.OUT / "offers/index.html", getattr(b, "LINK_DOWN", {})
