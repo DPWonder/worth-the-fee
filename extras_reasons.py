@@ -11,7 +11,7 @@ This morning's box (extras_storeorder.py) speaks to the order somebody has in ha
   terms    what is excluded, gift cards, a return, an order placed without Rakuten: what to do on the next order
   second   somebody who has Rakuten already (when it pays, where an order shows up, how the money comes): BeFrugal as a second site, with how often it pays more today
   points   somebody who holds an Amex card: Rakuten can pay the cash back as points
-  sister   five pages with the question or the reader of the pages that brought the sign-ups of December 29: the offer above the answer
+  sister   six pages with the question or the reader of the pages that brought the sign-ups of December 29: the offer above the answer
   credits  the same on the pages about one credit of the Platinum; on the page about the Reserve's StubHub credit: the ticket can earn cash back too
   asked    "BeFrugal's rate at X" where BeFrugal's standard rate is the higher one: its button under the answer (it stood 6,000 points down)
   beside   a new Apple device earns nothing: the part of the same purchase that does (accessories, AppleCare+ paid up front, Beats)
@@ -90,6 +90,7 @@ SISTER = {
     "rakuten-referral-link-vs-signing-up-directly": "This is a member's referral link.",
     "rakuten-sign-up-bonus-without-the-extension": "This bonus does not ask for the extension.",
     "rakuten-vs-paypal-honey": "New to both? Honey's pages name no joining bonus.",
+    "rakuten-sign-up-bonus-today": "This is the offer as last read.",   # 8:20 PM: its button ended 1,296 pixels down. Not the page on the larger $100 offer: there the answer comes first
 }
 # not amex-platinum-downgrade-or-cancel-options: points need an open card
 HOLDERS = """amex-gold-cell-phone-protection amex-gold-purchase-protection-vs-platinum amex-membership-rewards-points-value amex-platinum-annual-fee-when-charged-and-refund
