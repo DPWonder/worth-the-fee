@@ -15,7 +15,7 @@ BeFrugal's headline for Macy's, up to 10%, is one line of a longer list. Read De
 | 10% | $10.00 | Lancome |
 | 5% | $5.00 | All other items |
 
-The names in the table are BeFrugal's own. By BeFrugal's terms, read December 25, 2026, furniture, mattresses and beds earn 3%. Gift cards, items of other sellers, Apple products, shoes by Finish Line, sunglasses by Sunglass Hut and some brands sold in its departments earn nothing. A rate can change within a day, so what the page shows when you activate is what counts.
+The names in the table are BeFrugal's own. By BeFrugal's terms, read December 30, 2026, furniture, mattresses, gift cards, items of other sellers, Apple products, sunglasses and many brands of shoes and rugs earn nothing. A rate can change within a day, so what the page shows when you activate is what counts.
 
 ## BeFrugal and Rakuten at Macy's on December 30, 2026
 
