@@ -11,6 +11,7 @@ This morning's box (extras_storeorder.py) speaks to the order somebody has in ha
   terms    what is excluded, gift cards, a return, an order placed without Rakuten: what to do on the next order
   second   somebody who has Rakuten already (when it pays, where an order shows up, how the money comes): BeFrugal as a second site, with how often it pays more today
   points   somebody who holds an Amex card: Rakuten can pay the cash back as points
+  credits  the same on the pages about one credit of the Platinum
   asked    "BeFrugal's rate at X" where BeFrugal's standard rate is the higher one: its button under the answer (it stood 6,000 points down)
   beside   a new Apple device earns nothing: the part of the same purchase that does (accessories, AppleCare+ paid up front, Beats)
 and one line of plain text, counted as checklist_open: the pages about one card credit lead to the 2027 checklist.
@@ -27,7 +28,7 @@ import extras_tools as x
 import next_terms
 
 ON = True
-USE = {"kind", "compare", "nopay", "trip", "asking", "over", "rates", "terms", "second", "points", "checklist", "asked", "beside"}
+USE = {"kind", "compare", "nopay", "trip", "asking", "over", "rates", "terms", "second", "points", "credits", "checklist", "asked", "beside"}
 SINCE = {"asked": "2026-12-30", "beside": "2026-12-30"}   # a try built the evening before comes up with the 5 AM build of its day
 ANSWER = re.compile(r'<div class="answer">.*?</div>', re.S)
 QUICK = re.compile(r'<p class="minicta quickjoin">(?:(?!</p>).)*</p>', re.S)
@@ -85,6 +86,11 @@ HOLDERS = """amex-gold-cell-phone-protection amex-gold-purchase-protection-vs-pl
 amex-platinum-authorized-user-worth-195 amex-platinum-cell-phone-protection amex-platinum-centurion-lounge-guest-rules amex-platinum-delta-sky-club-visits
 amex-platinum-for-golfers amex-platinum-foreign-transaction-fees-abroad amex-platinum-purchase-protection-return-protection amex-platinum-rental-car-status-and-insurance
 amex-transfer-partners-which-are-worth-it""".split()   # read by people who hold the card, not by people who choose one
+# owner 2026-12-29, 7:30 PM, a try for December 30: somebody who uses up a credit of the Platinum has the card already, so its own button does nothing for him; Rakuten pays in the same
+# points. Under the card button and the line to the checklist. Not on amex-platinum-credits-real-value: read by people who choose the card
+CREDITS = """amex-platinum-airline-fee-credit-what-counts amex-platinum-digital-entertainment-credit-what-counts amex-platinum-global-entry-clear-credit
+amex-platinum-hotel-credit-how-it-works amex-platinum-lululemon-credit-how-it-works amex-platinum-oura-and-equinox-credits amex-platinum-resy-credit-how-it-works
+amex-platinum-uber-credit-worth-it amex-platinum-walmart-plus-credit-how-it-works""".split()
 BESIDE = {
     "rakuten-apple-cash-back-how-it-works": "The new device earns nothing. What you buy with it can.",
     "rakuten-cash-back-on-airpods-ipad-apple-gifts": "The new device earns nothing. What you buy with it can.",
@@ -122,7 +128,7 @@ def place():
     day = s["day"].rsplit(",", 1)[0]
     stores = {st[1]: st for st in json.loads((b.OUT / "data" / "search.json").read_text())["stores"]}
     group = {r["store"]: r["category"] for r in csv.DictReader((b.ROOT / "research" / "store-categories.csv").open())}
-    done = {k: [] for k in ("kind", "compare", "nopay", "trip", "asking", "over", "rates", "terms", "second", "points", "checklist", "asked", "beside")}
+    done = {k: [] for k in ("kind", "compare", "nopay", "trip", "asking", "over", "rates", "terms", "second", "points", "credits", "checklist", "asked", "beside")}
 
     def read(slug):
         f = b.OUT / slug / "index.html"
@@ -234,6 +240,10 @@ def place():
     if (b.OUT / "card-credits-checklist-2027" / "index.html").exists():
         for slug in sorted({r["our_page"].strip() for r in csv.DictReader((b.ROOT / "research" / "card-credits-2027.csv").open())} - {""}):
             put(slug, "checklist", CHECK, after="cta")
+
+    for slug in CREDITS:   # after the line to the checklist: put() leaves a page alone that has a box
+        put(slug, "credits", box("credits", "<strong>You already have the Platinum? Rakuten can pay your cash back in the same Membership Rewards points.</strong> New to Rakuten? " + offer % (" once you qualify", ""),
+                                 f'Whether the bonus itself can come as points is not confirmed. {end}. <a href="/rakuten-how-to-switch-to-amex-points/">How to switch to points</a>', up=False), after="cta")
     return ", ".join(f"{k} {len(v)}" for k, v in done.items())
 
 
