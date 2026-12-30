@@ -44,9 +44,11 @@ It has to be regular income sent electronically (ACH), and SoFi decides in the e
 
 Not confirmed: whether moving your own money in first, when you open the account, spoils it. Waiting until your pay has arrived avoids the question.
 
-## SoFi's own bonus is a second one, with its own clock
+## SoFi's own bonus is a second one, and its dates do not agree
 
 As quoted on Rakuten's page on December 29, SoFi adds up the deposits of 25 days, starting with the first one: at least $1,000 brings $50, at least $5,000 brings $400. It is for people who never had direct deposit at SoFi. Rakuten's 45 days start with your click, SoFi's 25 days with the first deposit. Points Path writes that both bonuses can be earned; the terms we read do not say so.
+
+**Do not count on SoFi's bonus before you have asked.** SoFi's own offer page, read on December 29, {{until:2026-12-31|says the first deposit must reach SoFi on or before December 31, 2026|asked for the first deposit to reach SoFi before the end of 2026}}. A few lines further down it {{until:2026-12-31|says|said}} the promotion is open until December 31, 2027, the only day Rakuten's page gives. If the first line holds, pay that arrives in January is too late for SoFi's bonus. Rakuten's 45 days do not depend on it.
 
 A bonus for opening a bank account is [generally taxable income](/are-credit-card-welcome-bonuses-taxable/).
 
@@ -89,6 +91,7 @@ Yes, by Doctor of Credit's log: on July 30, 2025, where it is called the highest
 ## Sources
 
 - [Rakuten: SoFi Banking, amount and terms, read December 29, 2026](https://www.rakuten.com/shop/sofibanking)
+- [SoFi: its own bonus and both dates, read December 29, 2026](https://www.sofi.com/banking/checking-offer/)
 - [Doctor of Credit: SoFi checking, with a log of Rakuten's amounts, read December 29, 2026](https://www.doctorofcredit.com/sofi-checking-5000-direct-deposit-required/)
 - [Points Path: SoFi through Rakuten, December 27, 2026](https://pointspath.com/blog/rakuten-sofi-bonus)
 - [Frequent Miler: the same offer in 2025, with readers' reports](https://frequentmiler.com/sofi-best-ever-700-bonus-with-new-checking-savings-account-today-only/)

@@ -20,7 +20,7 @@ Rakuten is paid by the store for sending you there, and shares part of that with
 | Layer | Stacks with Rakuten? | Source and limits |
 |---|---|---|
 | Points or cash back from the credit card you pay with | Yes | The Points Guy: you still earn points or miles on the card you use |
-| Card-linked offers such as Amex Offers and Chase Offers | Generally yes | The Points Guy; most depend only on the purchase total. Offers are targeted and have their own terms |
+| Card-linked offers such as Amex Offers and Chase Offers | Generally yes, not at Viator | The Points Guy; most depend only on the purchase total. Offers are targeted and have their own terms. Rakuten's terms for [Viator](/rakuten-viator-cash-back-how-it-works/) pay nothing on a booking made with one |
 | The store's own sale prices | Yes | Rakuten's Black Friday and Cyber Monday pages |
 | The store's loyalty program | Often | Rakuten says cash back can be layered on loyalty rewards; some stores exclude the part of an order paid with rewards |
 | Coupon codes listed on Rakuten | Often | Rakuten: "Many coupons and promo codes can be used together with Rakuten Cash Back" |
