@@ -20,6 +20,9 @@ checked: 2026-12-26
 | December 18 to 20 | Up to 3% | Up to 6% |
 | December 21 to 25 | Up to 3% | Up to 8% |
 | December 26 | Up to 10% | Up to 5% |
+| December 27 to 30 | Up to 3% | Up to 8% |
+
+**When will Expedia's rate go up again?** Rakuten names no date. From November 24 to December 30, 2026, Expedia stood above its usual up to 3% on 12 of 37 mornings: November 26 and 27, November 30 and December 1, December 8 to 14 and December 26. The email box above sends you one message when it rises.
 
 On the $800 stay used below, Expedia's up to 10% on December 14 would be at most $80 and its up to 3% on December 16 at most $24; Booking.com's up to 8% on December 16 is at most $64. "Up to" is the top rate on the page; the rate for a plain hotel stay can be lower. By Rakuten's lists, hotels and homes at Expedia earn {{item:rakuten:Expedia:Hotels and Homes}} ({{itemsday:rakuten:Expedia}}) and accommodations at Booking.com {{item:rakuten:Booking.com:Accommodations}} ({{itemsday:rakuten:Booking.com}}).
 
@@ -116,7 +119,7 @@ This site's tracker reads each store's headline rate every morning. Both moved d
 | December 2 | Up to 3% | Up to 5% |
 | December 3 | Up to 3% | Up to 5% |
 
-On the same $800 stay as above, Expedia's Cyber Monday high would have been worth $120 and its December 3 rate $24; Booking.com's 5% on December 3 is $40. The Expedia raises lasted one to two days each, so a rate seen on one morning is not a guide to the next.
+On the same $800 stay as above, Expedia's Cyber Monday high would have been worth $120 and its December 3 rate $24; Booking.com's 5% on December 3 is $40. In that week the Expedia raises lasted one to two days each; the one that began on December 8 stood for seven mornings.
 
 ## The terms read again on December 3, 2026
 

@@ -54,7 +54,7 @@ Rakuten's terms for Ulta, read {{terms:Ulta}}:
 
 The gift card line is firm. Rakuten's terms say: "Purchases of any gift card including e-gift cards are not eligible for Cash Back."
 
-Salon and other services are not mentioned in the terms read. Services are booked and paid in the store. The store page showed no in-store Ulta offer on December 1. Ulta was not in the part of Rakuten's in-store list that loaded on November 28, and that list has not been re-read since, so cash back on purchases at the counter is not confirmed. How linked-card offers work at other stores is in [in-store cash back](/rakuten-in-store-cash-back-how-it-works/).
+Salon and other services are not mentioned in the terms read. Services are booked and paid in the store. The store page showed no in-store Ulta offer on December 1. Ulta was not among the 34 in-store offers that loaded on Rakuten's in-store page on December 30, 2026. More sit behind a button there, so cash back on purchases at the counter is not confirmed. How linked-card offers work at other stores is in [in-store cash back](/rakuten-in-store-cash-back-how-it-works/).
 
 ## Paying with Ulta points
 

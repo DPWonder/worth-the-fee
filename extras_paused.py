@@ -122,19 +122,38 @@ def _who(page):
                   "The Rakuten buttons on this page are this site's own referral links", page)
 
 
+def _own_words(page, name, rakuten):
+    """Two sentences about "the button on this page": on the screen since December 28, in the text copies since December 30 (assistants read there of a button that is off)."""
+    if rakuten:
+        now = _terms()[0]
+        page = re.sub(rf"The button on this page is this site's own referral link[;.] [Ii]f you join through it and qualify, the person who runs this site also gets (?:\$\d+ in )?{name} rewards\."
+                      r"(?: The offer is for first-time users(?: only|; it does nothing for anyone who has had an account before)\.)?",
+                      f"The button on this page is this site's own Rakuten referral link. If you join through it and qualify, the person who runs this site also gets a {now} bonus from Rakuten. "
+                      f"Our {name} link is off.", page)
+    page = page.replace("On this page that link is the \"Join Capital One Shopping\" button under the short answer and again at the end; it opens Capital One Shopping's own offer page, where the account is created.",
+                        "Our own link is off since December 28, 2026, so use the link of a member you know. It opens Capital One Shopping's own offer page, where the account is created.")
+    return page
+
+
 def _copies(b, slugs, name, day):
     """The text copies of the pages whose button went off: the same words as on the page, and one line at the end that the link is paused."""
-    n = 0
+    n, swaps = 0, []
     for slug in slugs:
         f = b.OUT / slug / "index.md"
         old = f.read_text() if slug and f.exists() else ""
         if name not in old:
             continue
-        f.write_text(_who(old).rstrip("\n") + f"\n\nPaused since {day}: this site's own {name} link is off while we check a problem with sign-ups.\n")
+        page = b.OUT / slug / "index.html"
+        new = _own_words(_who(old), name, page.exists() and 'data-go="rakuten"' in page.read_text())
+        swaps += [(x, y) for x, y in zip(_who(old).split("\n"), new.split("\n")) if x != y]
+        f.write_text(new.rstrip("\n") + f"\n\nPaused since {day}: this site's own {name} link is off while we check a problem with sign-ups.\n")
         n += 1
     f = b.OUT / "llms-full.txt"
     if n and f.exists():
-        f.write_text(_who(f.read_text()))
+        full = _who(f.read_text())
+        for x, y in swaps:
+            full = full.replace(x, y) if len(x) > 60 else full
+        f.write_text(full)
     return n
 
 
@@ -168,16 +187,7 @@ def _no_buttons(page, key, name, slug):
                             "what each pays the person who runs this site is stated beside the button.",
                             "The button on this page is this site's own referral link for another cash back site, BeFrugal, which a Rakuten member can still join as a new member; "
                             "what it pays the person who runs this site is stated beside the button.")
-    page = _who(page)
-    if 'data-go="rakuten"' in page:
-        now = _terms()[0]
-        page = re.sub(rf"The button on this page is this site's own referral link[;.] [Ii]f you join through it and qualify, the person who runs this site also gets (?:\$\d+ in )?{name} rewards\."
-                      r"(?: The offer is for first-time users(?: only|; it does nothing for anyone who has had an account before)\.)?",
-                      f"The button on this page is this site's own Rakuten referral link. If you join through it and qualify, the person who runs this site also gets a {now} bonus from Rakuten. "
-                      f"Our {name} link is off.", page)
-    page = page.replace("On this page that link is the \"Join Capital One Shopping\" button under the short answer and again at the end; it opens Capital One Shopping's own offer page, where the account is created.",
-                        "Our own link is off since December 28, 2026, so use the link of a member you know. It opens Capital One Shopping's own offer page, where the account is created.")
-    return page
+    return _own_words(_who(page), name, 'data-go="rakuten"' in page)
 
 
 def place(paused):

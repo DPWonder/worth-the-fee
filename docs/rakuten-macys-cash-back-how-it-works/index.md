@@ -67,7 +67,7 @@ Leased brand items are not listed by name on the page. Which other brands fall u
 
 ## In stores
 
-On December 1, 2026 the page showed an in-store offer next to the online rate: $10 cash back on a purchase of at least $100, valid through December 13, 2026, later moved to December 16. It is over. The in-store terms on the page:
+On December 1, 2026 the page showed an in-store offer next to the online rate: $10 cash back on a purchase of at least $100, valid through December 13, 2026, later moved to December 16. On December 30, 2026, Rakuten's in-store page still listed $10 back at Macy's but showed no minimum purchase, so read the offer's details in your account before you pay. The in-store terms on December 1:
 
 - US stores only, not Macy's Backstage, and not for online purchases
 - Cannot be combined with other offers
@@ -76,7 +76,7 @@ On December 1, 2026 the page showed an in-store offer next to the online rate: $
 - Once added, the offer covers qualifying purchases for one hour, then has to be added again
 - An added offer that is not used expires after 45 days, or when the offer ends if that is sooner
 
-The offer was a flat $10, not a percentage, so a $100 purchase and a $400 purchase earned the same. Whether the online exclusions, such as brands and gift cards, also applied in a store is not confirmed. See [how in-store cash back works](/rakuten-in-store-cash-back-how-it-works/).
+The offer is a flat $10, not a percentage, so a $100 purchase and a $400 purchase earn the same. Whether the online exclusions, such as brands and gift cards, also apply in a store is not confirmed. See [how in-store cash back works](/rakuten-in-store-cash-back-how-it-works/).
 
 ## Other department stores
 
@@ -92,7 +92,7 @@ The listing says cash back is added to the Rakuten account the same day. Online 
 - You are buying furniture, a mattress or electronics and expect the headline rate. Those earn 1.5%.
 - You pay mostly with Star Dollars. That part earns nothing.
 - You have a code that is not on Rakuten and it is worth more than the cash back rate that day.
-- You are buying at a store register. The $10 in-store offer ran through December 16.
+- You are buying at a store register without a linked card. The percentages on this page are for online orders.
 
 For the order you have in mind, at Rakuten and at BeFrugal: [itsworththefee.com/cash-back-calculator/?store=Macy%27s&amount=150](https://itsworththefee.com/cash-back-calculator/?store=Macy%27s&amount=150) opens with $150 at Macy's, and the store and the amount in it can be changed.
 

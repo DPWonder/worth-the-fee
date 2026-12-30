@@ -62,7 +62,7 @@ Taxes and shipping do not count. Returned items lose their cash back.
 
 ## In stores
 
-This store did not appear in the part of Rakuten's in-store offer list that loaded on November 21, 2026. The list was cut off, so an in-store offer is not confirmed. See [how in-store cash back works](/rakuten-in-store-cash-back-how-it-works/).
+On December 13, 2026, Rakuten's in-store page listed 2% at Sephora. On December 30 it was not in the part of the list that loaded; whether the offer ended is not confirmed. See [how in-store cash back works](/rakuten-in-store-cash-back-how-it-works/).
 
 ## When you get the money
 

@@ -1917,6 +1917,9 @@ HERO_BONUS_SLUGS = ("rakuten-referral-link-december-2026", "capital-one-shopping
 ALERTS_URL = "https://script.google.com/macros/s/AKfycbyvrpX4txho9xT07ZhlpY-zg20zrr7i3mIEUOslsIG6bWc41MC9Q1xxxtiVq09Cp-RG/exec"
 
 
+ALERT_FOR = {"rakuten-expedia-booking-com-cash-back": "Expedia"}   # a page about two stores offers the email for the one whose rate moves (owner 2026-12-30: Expedia stood higher on 12 of 37 mornings, Booking.com never above today's)
+
+
 def alert_box(store, rate):
     """One email when Rakuten's headline rate at this store goes up. Posts to the team@ Apps Script; double opt-in there."""
     if not ALERTS_URL or not store:
@@ -4408,7 +4411,7 @@ def card_line():
     first = "Rakuten's part is the same whatever you pay with, so the difference is the card's own rate."
     last = [f'<a href="{BASE}{CARD_PAGE}/">Amex\'s Blue Cash Everyday</a> has no annual fee. Its 3% is for what Amex counts as U.S. online retail and does not depend on Rakuten, so it also counts at '
             f"online stores that pay nothing there (AwardWallet's list, read {CARD_READ:%B} {CARD_READ.day}, {CARD_READ.year}). Against a 2% card it is worth $1 more on $100, at most $60 a year. Rakuten's own card adds more on Rakuten orders; "
-            "we have not read its annual fee. We earn only if you get the first through our link.", skip]
+            "it has no annual fee either, by Doctor of Credit's review, read December 24, 2026. We earn only if you get the first through our link.", skip]
     md_rows = ["| " + " | ".join(rows[0]) + " |\n|---|---|---|\n" + "\n".join("| " + " | ".join(r) + " |" for r in rows[1:])]
     n += put("rakuten-stack-with-credit-card-rewards", ("<h2>Steps that keep tracking intact</h2>", "## Steps that keep tracking intact"),
              f"<h2>{ask}</h2><p>{first}</p>{table}" + "".join(f"<p>{x}</p>" for x in last), [f"## {ask}", first] + md_rows + last)
@@ -6404,7 +6407,7 @@ def build():
             f'<article class="prose"><h1>{esc(pg["title"])}</h1>{"<div class=" + chr(34) + "amexfirst" + chr(34) + ">" if first else ""}'
             f'<p class="meta"><span>{stamp}</span><span>{pg["minutes"]} min read</span>'
             f'<span><a href="{BASE}how-we-check-facts/">How we check facts</a></span></p>'
-            f'{"" if first else disclosure}<div class="answer"><p class="eyebrow">The short answer</p>{answer_html}</div>{amex_join(pg["slug"]) + "</div>" + disclosure if first else ""}{rate_line}{"" if first else mini_cta(pg["cta"], store=sr or newest_reading(pg["slug"]))}{alert_box(*((sr or newest_reading(pg["slug"]) or (None, None))[:2]))}{qualify_html(pg)}{calc_link(pg)}'
+            f'{"" if first else disclosure}<div class="answer"><p class="eyebrow">The short answer</p>{answer_html}</div>{amex_join(pg["slug"]) + "</div>" + disclosure if first else ""}{rate_line}{"" if first else mini_cta(pg["cta"], store=sr or newest_reading(pg["slug"]))}{alert_box(*(ALERT_FOR.get(pg["slug"]) and (ALERT_FOR[pg["slug"]], RATE_HIST[ALERT_FOR[pg["slug"]]][max(RATE_HIST[ALERT_FOR[pg["slug"]]])]) or (sr or newest_reading(pg["slug"]) or (None, None))[:2]))}{qualify_html(pg)}{calc_link(pg)}'
             f'{december}{body_html}{cta_html(pg["cta"], pg["slug"])}'
             f'<figure class="pinimg"><img src="{BASE}pin/{pg["slug"]}.png" width="1000" height="1500" loading="lazy" '
             f'alt="{esc(pg["title"])}" data-pin-description="{esc(pg["description"])} We earn from referral links on our site.">'

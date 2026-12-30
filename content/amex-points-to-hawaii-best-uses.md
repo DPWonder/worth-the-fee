@@ -56,7 +56,7 @@ Three cautions:
 
 - A transfer cannot be undone. Find the award seat first.
 - Search for the seat in the program you plan to use, not only on the airline's own site. Each program sets its own price.
-- Transfer bonuses come and go. In November 2026 AwardWallet listed a bonus to Avianca LifeMiles running through December 16, 2026. Check the current list.
+- Transfer bonuses come and go. The one to Avianca LifeMiles ended on December 16, 2026. Check the current list.
 
 ## Protections when you book with miles
 
@@ -70,14 +70,14 @@ Amex's baggage insurance guide says tickets paid with airline frequent flyer mil
 
 ## Quick answers
 
+**Can 140,000 Amex points get you a round trip to Hawaii?**
+At the prices above, yes. Amex Travel takes 1 cent a point, so they cover a $1,400 fare. Delta's Seattle example comes to 38,400 miles for both ways, and Flying Blue started at 35,000 round trip. Prices change.
+
 **Can Amex points be moved to Hawaiian Airlines?**
 No. Hawaiian and Alaska's Atmos Rewards program is not an Amex transfer partner.
 
 **What is an Amex point worth on a flight booked through Amex Travel?**
 1 cent per point on flights, according to The Points Guy in August 2026.
-
-**Is there a fee to move Amex points to Delta?**
-Yes. $0.0006 per point, up to $99 per transfer.
 
 ## Sources
 

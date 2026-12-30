@@ -121,7 +121,7 @@ Up to 3% on December 30, 2026. It was higher on 13 of 37 mornings read since Nov
 Mobile phones are listed at 2%. With a trade-in, cash back counts only the amount paid after the credit.
 
 **Do Samsung discount program orders earn cash back?**
-Employee Perks orders do not. Student, educator, military and first responder program orders are not confirmed.
+Not Employee Perks orders and not Samsung Education orders, the program for students and educators: Rakuten's terms, read December 23, 2026, exclude both by name. They do not name the military or first responder programs, so those are not confirmed.
 
 ## Not a Rakuten member yet
 

@@ -28,7 +28,7 @@ As listed on TopCashback's help page on November 25, 2026:
 - PayPal
 - A gift card. The page names Amazon, Starbucks, Target and Sephora as examples.
 
-A minimum to cash out is not stated on the help pages read for this page. The Points Guy reports there is none for cash methods. How many days a bank or PayPal transfer takes after you request it is not confirmed.
+A minimum to cash out is not stated on the help pages read for this page. The Points Guy reports there is none for cash methods. TopCashback's Getting Started page, read November 25, 2026, says it usually pays within a couple of working days after you cash out. New payment details block payments for 72 hours, so add them before you need the money.
 
 ## How to cash out
 
@@ -66,11 +66,11 @@ Whether the site itself can be trusted is covered on [is TopCashback legit](/is-
 
 ## Quick answers
 
+**How long does TopCashback take to pay you?**
+One to three months on average for the store to confirm the order. Once you cash out, usually a couple of working days (its Getting Started page, read November 25, 2026).
+
 **Does TopCashback have a payout schedule?**
 No. Once cash back is marked available you can cash out at any time.
-
-**Can TopCashback pay to PayPal or Venmo?**
-Yes. Its help page lists bank transfer, Venmo, PayPal and gift cards.
 
 **Why is my TopCashback not available yet?**
 Each store has its own validation period. Travel becomes available only after the stay is complete.
@@ -81,4 +81,5 @@ Each store has its own validation period. Travel becomes available only after th
 - [TopCashback: How do I cash out?](https://www.topcashback.com/help/cash-out-help/)
 - [TopCashback: Why isn't my Cash Back available to payout yet?](https://www.topcashback.com/help/cash-back-not-payable/)
 - [TopCashback: Why is my Cash Back missing?](https://www.topcashback.com/help/cash-back-missing/)
+- [TopCashback: Getting started](https://www.topcashback.com/getting-started/)
 - [The Points Guy: TopCashback guide](https://thepointsguy.com/guide/topcashback/)

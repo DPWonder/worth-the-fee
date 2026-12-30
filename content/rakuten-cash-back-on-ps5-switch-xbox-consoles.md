@@ -58,8 +58,8 @@ More gifts: [a Stanley cup, or YETI](/rakuten-stanley-cup-cash-back-vs-yeti/), [
 **Does a PS5 earn Rakuten cash back?**
 No. On December 14, 2026, Best Buy, Target and PlayStation Direct all excluded consoles on Rakuten, and GameStop and Walmart showed no cash back.
 
-**Does a Nintendo Switch earn Rakuten cash back at Target?**
-No. Target's Rakuten terms exclude "Video Games and Consoles", read December 14, 2026.
+**Does a Meta Quest earn Rakuten cash back?**
+Not at Meta's own store: its Rakuten terms, read December 21, 2026, leave out VR headsets. Target's leave out home electronics, video games and consoles, the Nintendo Switch included. Best Buy's leave out consoles; whether that covers a headset is not confirmed.
 
 **What earns at PlayStation Direct on Rakuten?**
 Not consoles: its terms exclude all new and refurbished ones. On other items Rakuten showed {{rate:PlayStation Direct}} on {{rates_read}}, and 10% on December 14, 2026.

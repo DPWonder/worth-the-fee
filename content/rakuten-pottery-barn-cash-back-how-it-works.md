@@ -49,11 +49,11 @@ Rates were read from each store's Rakuten page or Rakuten's search results on No
 | Design Within Reach | 2% | None | Terms not read |
 | Wayfair | None | None | "No Cash Back"; see [Rakuten at Wayfair](/rakuten-wayfair-cash-back-how-it-works/) |
 
-Note the pattern at Crate and Barrel and CB2: the headline rate is for smaller items, and furniture earns less.
+Note the pattern at Crate and Barrel and CB2: the headline rate is for smaller items, and furniture earns less. On {{rates_read}}, {{nocash:CB2|Crate & Barrel}}.
 
 ## What it comes to
 
-| $1,500 sofa | Cash back through Rakuten |
+| $1,500 sofa | Cash back at the rates of November 28 |
 |---|---|
 | Pottery Barn | $0 |
 | West Elm | $0 |
@@ -106,7 +106,7 @@ CashbackMonitor, which compares portals, listed two offers for Pottery Barn in i
 No. Both Rakuten pages read "No Cash Back" the same day.
 
 **What did Crate and Barrel pay on furniture?**
-2.5%. Its headline "up to 4%" was for items outside the furniture section.
+2.5% on November 28, 2026. Its headline "up to 4%" was for items outside the furniture section. On {{rates_read}}, {{nocash:Crate & Barrel}}.
 
 ## Not a Rakuten member yet
 

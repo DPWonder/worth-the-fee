@@ -144,7 +144,7 @@ Joining costs nothing; the one fee in the terms is covered in [is Rakuten free](
 ## Quick answers
 
 **How do you use Rakuten in store?**
-Link an eligible card, add the store's in-store offer, then pay in the physical store with that card. On December 27, 2026, 34 offers showed, from 2% to 10%, plus $10 back at Macy's.
+Link an eligible card, add the store's in-store offer, then pay in the physical store with that card. On December 30, 2026, 34 offers showed, from 2% to 10%, plus $10 back at Macy's.
 
 **Which credit card can you link for in-store Rakuten?**
 Most Visa and Mastercard cards and American Express cards. Discover, Apple Card and Wells Fargo Mastercards cannot be linked.

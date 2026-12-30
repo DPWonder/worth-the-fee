@@ -8,7 +8,7 @@ Yes, Capital One Shopping has a sign-up bonus, but only for a new user who joins
 
 As read on December 28, 2026, the offer terms behind that invite page give $80 in Shopping Rewards to a new user who joins through the link, installs the browser extension on a computer or a phone within 7 days, and spends at least $10 within 30 days of installing it (iPhone: 21). Upgraded Points, updated December 20, 2026, gives the same $80, the same 7 days and a $10 purchase. The $80 is not cash: Capital One Shopping's terms say rewards "may never be redeemed for cash", and they are exchanged for e-gift cards from a $5.00 balance.
 
-This page is information, not financial advice. The button on this page is this site's own referral link; if you join through it and qualify, the person who runs this site also gets $80 in Capital One Shopping rewards.
+This page is information, not financial advice. The button on this page is this site's own Rakuten referral link. If you join through it and qualify, the person who runs this site also gets a $50 bonus from Rakuten. Our Capital One Shopping link is off.
 
 The referral link itself, and whether a code exists, is on [the Capital One Shopping referral link, December 2026](/capital-one-shopping-referral-link-december-2026/).
 
@@ -47,7 +47,7 @@ Two sets of wording exist, and they do not match in every line. The $80, the 7 d
 
 ## The steps in order
 
-1. Open a referral link and read the amount and the terms on that page before typing anything. The amount is shown on the offer page, not in the help center. On this page that link is the "Join Capital One Shopping" button under the short answer and again at the end; it opens Capital One Shopping's own offer page, where the account is created.
+1. Open a referral link and read the amount and the terms on that page before typing anything. The amount is shown on the offer page, not in the help center. Our own link is off since December 28, 2026, so use the link of a member you know. It opens Capital One Shopping's own offer page, where the account is created.
 2. Create the account with an email address that has not been used for Capital One Shopping before.
 3. Install the browser extension within 7 days and allow the permissions it asks for. On an iPhone, get the app first, then turn on [its extension in Safari](/capital-one-shopping-referral-bonus-on-a-phone/); the app alone does not count.
 4. Verify the email address, and the phone number when asked. For the email, open any Capital One Shopping message in your inbox and press a link in it: a member's invite page, read December 28, 2026, tells friends to "interact with" one.

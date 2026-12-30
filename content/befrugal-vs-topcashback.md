@@ -55,7 +55,7 @@ An "up to" rate is the top category only. The category lists read December 4 sho
 | Cost to join | Free | Free |
 | Methods | PayPal, direct deposit, Venmo, Zelle, check, eCards | Bank transfer, Venmo, PayPal, gift cards |
 | Minimum | $0.01 (cash methods); $25 by check | Not stated; terms say you can request any payable funds |
-| Speed after you ask | Most sent the next business day | Not stated on the pages read December 4 |
+| Speed after you ask | Most sent the next business day | Usually a couple of working days (read November 25) |
 | Wait before payable | 30 to 90 days (FAQ); a banner says 15 to 60 | Set by each store; travel waits until the stay ends |
 | Inactive accounts | Up to $2.00 a month after 365 inactive days | Log in once every six months, or the account may be closed as dormant |
 

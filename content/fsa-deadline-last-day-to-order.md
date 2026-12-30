@@ -84,8 +84,8 @@ Prescriptions earn nothing at CVS and Walgreens through Rakuten, nor do COVID-19
 
 ## Quick answers
 
-**What is the last day to order from Walgreens with an FSA card in 2026?**
-{{until:2026-12-28|December 28, 2026,|It was December 28, 2026,}} for FSA money that expires on December 31. Walgreens charges the card only once the order has shipped.
+**What if my item is out of stock and ships after the deadline?**
+Walgreens and Target charge the card once the order ships, so in January. FSA Store and Zenni charge when you order. If your plan counts the day you receive the item, or you cannot tell, {{until:2026-12-31|buy something you can take home from a shop by December 31|ask the plan before you send the claim}}.
 
 **Does FSA money roll over from 2026 to 2027?**
 Up to $680 can, if your plan has a carryover and you stay in the job. At FSAFEDS, at the Postal Service and in Minnesota's state plan it moves only for people who signed up for 2027; in New York's, Iowa's and South Carolina's it moves for the others too.

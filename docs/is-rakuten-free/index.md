@@ -53,7 +53,7 @@ Both bonus amounts need money spent to reach them. The free part is the account;
 Two things with Rakuten's name are not part of the free membership, and neither is needed to earn cash back.
 
 - **Rakuten+.** Rakuten's help center describes an annual membership, offered by invitation, that pays at least 10% at a list of premium stores. It renews automatically on the date you joined, can be canceled up to 3 days before renewal, and gives no refund for a part-used year. Its own bonus is $50 after $250 at Rakuten+ stores within 90 days, and trial members cannot get the $50 bonus. The help pages mention a free trial but do not state the price, so it is not confirmed.
-- **The Rakuten American Express Card.** A credit card with its own terms. Its fees were not read for this page.
+- **The Rakuten American Express Card.** A credit card with its own terms. It has no annual fee, by Doctor of Credit's review, read December 24, 2026.
 
 ## How Rakuten earns if you pay nothing
 

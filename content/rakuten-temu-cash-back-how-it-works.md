@@ -103,6 +103,10 @@ Online purchases typically take 3 to 14 weeks to be confirmed, then are paid on 
 - You pay mostly with Temu credit, or with Cash App Pay on a phone.
 - The order ships to a U.S. territory or outside the United States.
 
+## Why is Rakuten's rate at Temu so low?
+
+Rakuten's terms for Temu give no reason. A store pays Rakuten a commission and Rakuten passes part of it on to you, so the rate depends on what the store pays. {{since:Temu}} What BeFrugal pays there stands on [which cash back site pays most at Temu](/which-cash-back-site-pays-most-at-temu/). Rakuten's own credit card adds 4% on eligible Rakuten orders, on up to $10,000 a year; it has no annual fee, by Doctor of Credit's review, read December 24, 2026. We earn nothing from that card.
+
 ## Quick answers
 
 **What rate does Rakuten pay at Temu?**

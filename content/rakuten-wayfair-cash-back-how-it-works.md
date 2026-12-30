@@ -110,7 +110,7 @@ Take the same $800 sofa, priced the same at every store, before tax and shipping
 
 {{earnrows:800|Wayfair=Wayfair|Lowe's=Lowe's|Overstock=Overstock|Ashley=Ashley|Casper (mattress)=Casper}}
 
-At a store that pays 2%, an $800 sofa earns $16. A delivery fee, a price difference or a sale price at Wayfair can easily be larger than that. Taxes and shipping do not earn cash back. "Up to" rates such as Crate & Barrel's up to 4% apply only to the top category, so a worked example at 4% would overstate most items there.
+At a store that pays 2%, an $800 sofa earns $16. A delivery fee, a price difference or a sale price at Wayfair can easily be larger than that. Taxes and shipping do not earn cash back. An "up to" rate applies only to a store's top category, so a sum worked out at that rate would overstate most items.
 
 ## What still works at Wayfair itself
 

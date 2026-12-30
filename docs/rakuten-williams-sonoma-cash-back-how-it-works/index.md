@@ -38,11 +38,11 @@ All rates were read from each store's Rakuten page on November 28, 2026.
 | Crate and Barrel | Up to 4% | Was 2% | 4% on non-furniture items; furniture 2.5%; no registry or gift cards |
 | Zwilling | 1.5% | None | Not read |
 
-The Sur La Table line matters for cookware. Its terms say select products from the named brands are excluded "depending on model, color" and manufacturer policy, so a Le Creuset or All-Clad piece bought there may earn nothing. The brands' own sites showed their own rates.
+The Sur La Table line matters for cookware. Its terms say select products from the named brands are excluded "depending on model, color" and manufacturer policy, so a Le Creuset or All-Clad piece bought there may earn nothing. The brands' own sites showed their own rates. On December 30, 2026, Crate & Barrel showed no cash back.
 
 ## What it comes to
 
-| $300 order | Cash back through Rakuten |
+| $300 order | Cash back at the rates of November 28 |
 |---|---|
 | Williams Sonoma | $0 |
 | Sur La Table at 2%, item not excluded | $6.00 |
@@ -91,8 +91,8 @@ CashbackMonitor, which compares portals, listed two offers for Williams-Sonoma i
 **Does Rakuten pay cash back at Williams Sonoma?**
 No. No cash back on any of 37 mornings read from November 24 to December 30, 2026.
 
-**Which kitchen stores did pay that day?**
-Sur La Table showed 2%, All-Clad 3%, Le Creuset 2% and Crate and Barrel up to 4%.
+**Which kitchen stores pay cash back on Rakuten?**
+On December 30, 2026, Sur La Table showed 2%, All-Clad showed 3%, Le Creuset showed 2%, Zwilling showed 1.5% and Crate & Barrel showed no cash back.
 
 **Is there any way to earn through Rakuten on a Williams Sonoma purchase?**
 Gift cards sold by CardCash were listed at 1% off with 1% cash back. Stock is not confirmed.

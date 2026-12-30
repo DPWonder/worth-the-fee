@@ -80,8 +80,8 @@ The calendar year, January 1 to December 31 (periods end at 11:59 PM ET on the l
 **Can one stay use the full $500?**
 No. Each booking gets up to $250. The full $500 takes two separate prepaid stays of two nights or more.
 
-**Do authorized users get their own $500?**
-No. Their bookings can trigger the credit, but the account has one $500 cap.
+**I paid in December and the charge is on my January statement. Which year's credit is it?**
+Chase's terms go by the calendar year of the prepaid booking. One processed by December 31, 2026 uses 2026's credit. One that is processed late can count for 2027's.
 
 ## Sources
 
