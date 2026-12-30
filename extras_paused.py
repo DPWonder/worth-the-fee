@@ -117,6 +117,7 @@ def _lead_open(page, key):
 
 def _who(page):
     """Who the buttons belong to: only Rakuten's are left (12-28, a reader's remark). The text copies for assistants (index.md, llms-full.txt) said it wrong until December 29."""
+    page = page.replace("this site's own referral links for Rakuten, BeFrugal and Capital One Shopping", "this site's own referral links for Rakuten and BeFrugal")   # the Honey page, 12-30
     return re.sub(r"The buttons on this page are this site's own referral links for (?:Rakuten and Capital One Shopping|Capital One Shopping and Rakuten)(?:, the two programs compared with TopCashback below)?(?=[:;])",
                   "The Rakuten buttons on this page are this site's own referral links", page)
 

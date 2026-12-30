@@ -20341,12 +20341,12 @@ You can hold both accounts. On a single order, activate one and leave the other 
 # PayPal Honey on Firefox ended December 30: what works instead
 
 Source: https://itsworththefee.com/paypal-honey-firefox-december-30-2026/
-Facts checked: 2026-12-26
+Facts checked: 2026-12-30
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-Since December 30, 2026 the PayPal Honey extension is no longer available on Firefox, by PayPal's own notice. It stays on Chrome, Safari, Edge and Opera, and your points, Droplist and settings are kept. Four shopping extensions whose makers name Firefox are Rakuten, Capital One Shopping, TopCashback and BeFrugal; of these, Rakuten's and Capital One Shopping's own pages say they look for coupon codes too.
+Since December 30, 2026 the PayPal Honey extension is no longer available on Firefox, by PayPal's own notice. It stays on Chrome, Safari, Edge and Opera, and your points, Droplist and settings are kept. Four shopping extensions whose makers name Firefox are Rakuten, Capital One Shopping, TopCashback and BeFrugal; of these, the own pages of Rakuten, Capital One Shopping and BeFrugal say they look for coupon codes too.
 
-This page is information, not financial advice. The Rakuten buttons on this page are this site's own referral links: if you join through one and qualify, the person who runs this site earns too. We earn nothing from PayPal Honey.
+This page is information, not financial advice. The buttons on this page are this site's own referral links for Rakuten and BeFrugal: if you join through one and qualify, the person who runs this site earns too. We earn nothing from PayPal Honey.
 
 ## What PayPal's notice says
 
@@ -20357,9 +20357,9 @@ As quoted by PiunikaWeb on November 9, 2026: "the PayPal Honey extension will no
 | Do I lose my points? | No. Rewards, Droplist and settings are not affected |
 | Can I still use my account in Firefox? | Yes, on Honey's website: manage the account, redeem rewards, look at deals. Only the extension goes |
 | Where does the extension go on? | Chrome, Safari, Edge and Opera |
-| Does a copy I already have stop working that day? | Not said in anything we could read. Look whether its button still answers at a store |
+| Does a copy I already have stop working that day? | Not said in anything we could read. Look whether its button still answers at a store. The Firefox version was last updated on February 22, 2021, says the Consumer Rights Wiki |
 
-We did not open the notice itself; this comes from two reports that quote it. It is linked under Sources, so you can read it in full.
+We did not open the notice itself; this comes from two reports that quote it, both read again on December 30, 2026. It is linked under Sources, so you can read it in full.
 
 ## Is Honey down today, or gone from Firefox?
 
@@ -20367,14 +20367,14 @@ If its button is missing in Firefox, that fits PayPal's notice: from December 30
 
 ## What runs in Firefox instead
 
-From the companies' help pages and Mozilla's listings, read between November 21 and December 24, 2026. All four are for Firefox on a computer.
+Read again on December 30, 2026: the help pages of Rakuten, Capital One Shopping and BeFrugal still name Firefox. TopCashback's was read on November 25, Mozilla's listings on December 24. All four are for Firefox on a computer.
 
 | | Coupon codes | What you earn | Good to know |
 |---|---|---|---|
 | Rakuten | Coupon search at checkout | Cash four times a year, or Amex or Bilt points | Its help pages name Firefox |
 | Capital One Shopping | Tries codes at checkout | Rewards for gift cards, not cash | Mozilla's listing shows no update of the Firefox version since August 22, 2024 |
 | TopCashback | Not checked by us | Cash back | Its help page names Firefox |
-| BeFrugal | Not checked by us | Cash back | Its help page names Firefox |
+| BeFrugal | Applies codes to the cart at checkout | Cash back | Its help page names Firefox |
 
 None is a copy of Honey. If the coupon box is all you want and you like Honey, the plain answer is to keep it in Chrome, Edge, Safari or Opera and shop there.
 
@@ -20387,9 +20387,10 @@ Honey's points do not move to another company. A new account can bring a joining
 | | Bonus through a member's link | What it asks | Works from Firefox? |
 |---|---|---|---|
 | Rakuten | $50 | $50 of qualifying purchases within 90 days, and has to join by 11:59 PM Pacific time on March 31, 2027 | Yes. The offer names no extension, so the website is enough |
+| BeFrugal | $10 (read December 29, 2026) | $10 of cash back earned first, within a year | Yes, through its website; the extension is extra |
 | Capital One Shopping | $80 in rewards for gift cards (terms read December 23, 2026) | Its extension within 7 days and $10 of purchases within 30 days | Its help center names Firefox. With a version that old, a current browser is the safer place to add it |
 
-Rakuten's details: [which purchase counts](/rakuten-bonus-qualifying-purchase-what-counts/). Capital One Shopping's: [the $80, step by step](/capital-one-shopping-sign-up-bonus/). Neither asks for a credit card.
+Rakuten's details: [which purchase counts](/rakuten-bonus-qualifying-purchase-what-counts/). BeFrugal's: [what counts toward the $10](/befrugal-sign-up-bonus-how-it-works/). Capital One Shopping's: [the $80, step by step](/capital-one-shopping-sign-up-bonus/). None of the three asks for a credit card.
 
 ## How to switch without losing cash back
 
@@ -20399,7 +20400,7 @@ Rakuten's details: [which purchase counts](/rakuten-bonus-qualifying-purchase-wh
 4. **Press Activate at the store before you fill the cart.** Some stores do not count items that were in the cart first.
 5. **Careful with codes from elsewhere.** Rakuten says that codes not listed on Rakuten "may void Cash Back".
 
-Rakuten also names ad blockers, VPNs and private windows among the things that can stop an order from being recorded.
+Rakuten also names ad blockers, VPNs and cookie blockers among the things that can stop an order from being recorded.
 
 ## Who should not switch
 
@@ -20418,7 +20419,7 @@ Not by this notice. It ends the Firefox extension on December 30, 2026; the ones
 They stay in your account. PayPal says you can redeem them on Honey's website in any browser, Firefox included.
 
 **What can I use instead of Honey in Firefox?**
-Rakuten or Capital One Shopping if you want help with codes as well as something back; TopCashback or BeFrugal for cash back. Their makers name Firefox as a browser they run in.
+Rakuten, BeFrugal or Capital One Shopping if you want help with codes as well as something back; TopCashback for cash back. Their makers name Firefox as a browser they run in.
 
 ## Sources
 
@@ -20427,7 +20428,9 @@ Rakuten or Capital One Shopping if you want help with codes as well as something
 - [Consumer Rights Wiki: Honey, end of support for the Firefox extension](https://consumerrights.wiki/w/Honey_Browser_Plugin)
 - Mozilla's add-ons, read December 24, 2026: [Rakuten](https://addons.mozilla.org/en-US/firefox/addon/ebates/), [Capital One Shopping](https://addons.mozilla.org/en-US/firefox/addon/wikibuy-for-firefox/)
 - [Rakuten: Using the extension with other coupon or rewards sites](https://www.rakuten.com/help/article/using-the-cash-back-button-with-other-similar-browser-extensions-360001446948)
+- [Rakuten: How does Rakuten work?](https://www.rakuten.com/help/article/how-does-rakuten-work-360002117047)
 - [Capital One Shopping: Help center](https://capitaloneshopping.com/help)
+- [BeFrugal: help on the extension](https://www.befrugal.com/help/addon/)
 
 ---
 
