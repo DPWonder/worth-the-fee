@@ -69,7 +69,7 @@ def words(store, rate, s, nots, day):
     has = "the " + html.escape(rate) + " cash back" if not rate.lower().startswith("up") else "cash back of " + html.escape(re.sub(r"^Up", "up", rate))
     return (f"<strong>{'First order' if store in FIRST else 'Buying'} at {name} and new to Rakuten?</strong> Join through this link and Rakuten pays a {s['now']} bonus on top of {has} (read {day}); you need {s['spend']} of qualifying purchases within {s['window']}, and one order can be enough. "
             "Referral link: we earn if you sign up.",
-            f"{nots} Join by {s['last']}, then open {name} from Rakuten. The bonus is paid later, not at checkout.")
+            f"{nots} Join by {s['last']}, then open {name} from Rakuten. The bonus is for new members in the 50 states or D.C. and is paid later, not at checkout.")
 
 
 def _usd(n):
@@ -100,7 +100,7 @@ def sums(b, store, rate, s, nots, day):
     return (f"<strong>New to Rakuten? {'A first order with $100' if store in FIRST else '$100'} of qualifying items at {name} brings back:</strong>"
             + line % (up + _usd(50 + now), "if you join through this link") + line % (up + _usd(10 + now), "on Rakuten's own store page ($10 bonus)")
             + f"Rakuten pays a $50 bonus on top of {'cash back of ' if up else 'the '}{html.escape(b._say(rate))}{'' if up else ' cash back'} (read {day}); you need {s['spend']} of qualifying purchases within {s['window']}. Referral link: we earn if you sign up.",
-            f"{waiting(b, store, now)}{nots} Join first, open {name} from Rakuten, then fill the cart: one filled before may not count. The bonus is paid later, not at checkout.")
+            f"{waiting(b, store, now)}{nots} Join first, open {name} from Rakuten, then fill the cart: one filled before may not count. The bonus is for new members in the 50 states or D.C. and is paid later, not at checkout.")
 
 
 def ask(s, has, nots, name="the store"):
@@ -113,7 +113,7 @@ def product(what, nots, s):
     """The same box on a page about one product, which more than one store sells: no store's name and no rate."""
     return (f"<strong>Buying {what} and new to Rakuten?</strong> Join through this link and Rakuten pays a {s['now']} bonus on top of the cash back; you need {s['spend']} of qualifying purchases within {s['window']}, and one order can be enough. "
             "Referral link: we earn if you sign up.",
-            f"{nots} Join by {s['last']}, then open the store from Rakuten. The bonus is paid later, not at checkout.")
+            f"{nots} Join by {s['last']}, then open the store from Rakuten. The bonus is for new members in the 50 states or D.C. and is paid later, not at checkout.")
 
 
 def place():
