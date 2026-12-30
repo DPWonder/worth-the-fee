@@ -28,6 +28,18 @@ Rakuten is paid by the store for sending you there, and shares part of that with
 | A second cash back site or extension | No | Rakuten says a click from another rewards site disables its cash back |
 | Paying with a store gift card | Depends on the store | At {{gift:n}} stores, what you pay with a gift card earns nothing: [the list](/does-rakuten-cash-back-work-with-apple-pay-or-paypal/). |
 
+## Can Discover's 5% stack with Rakuten from January to March 2027?
+
+{{until:2027-03-31|Yes, on an online order, as long as Discover counts the store.|This was the question for the first quarter of 2027, which is over.}} From January 1 to March 31, 2027, eligible Discover cards earn 5% at grocery, home improvement and department stores, on up to $1,500 of purchases together. Activate it first: earlier purchases do not count. Walmart and Target are left out.
+
+Discover names no store, and this site found no source that confirms Macy's, Kohl's or Lowe's: ask before a large order. Order online, because a Discover card cannot be linked for Rakuten's in-store cash back.
+
+What a cash back site adds for a new member, beside the card's 5%:
+
+{{earnboth:100|Macy's, most items=Macy's|Kohl's=Kohl's|Lowe's=Lowe's}}
+
+Rakuten's column includes its {{rkbonus:now}} bonus, which asks for {{rkbonus:spend}} of qualifying purchases within {{rkbonus:window}}. An order cannot earn at both sites.
+
 ## Worked examples at today's rates
 
 The Rakuten rates below are the ones its store pages showed on the morning of {{rates_read}}, on a $200 order. A card adds its own layer on top: at an assumed 2%, $4.00 on the same $200, whatever the store. Use your own card's rate.
@@ -67,7 +79,7 @@ Yes, for some cards. Rakuten's public credit card page, read signed out on {{rkc
 
 {{rkcards:raisedtable}}
 
-**Is it high right now?** On {{rkcards:day}} the top of Rakuten's list was {{rkcards:top}}. Doctor of Credit keeps a dated log of these amounts: its newest entry, dated December 19 and still the newest on December 28, 2026, calls $350 for Citi Strata Elite and $275 for Citi Double Cash new all-time highs. The same cards stood at $325 and $255 in this site's reading of December 21, and at $300 and $225 in the log's entry of December 16. Its highest Bank of America entries include Travel Rewards at $400 on September 28 and Premium Rewards at $425 on October 6. Rakuten gives no end date, and the amounts can fall fast: in November one Frequent Miler reader saw the Citi cards go from $150 back to $50 from one day to the next, and on November 23 Doctor of Credit listed $145 to $175 again. The "earlier amount" in the table is the one Rakuten prints beside the new one, not last week's figure.
+**Is it high right now?** On {{rkcards:day}} the top of Rakuten's list was {{rkcards:top}}. Doctor of Credit's log, last read December 28, 2026, calls $350 for Citi Strata Elite and $275 for Citi Double Cash all-time highs. Rakuten gives no end date, and the amounts can fall fast: in November one Frequent Miler reader saw the Citi cards go from $150 back to $50 from one day to the next. The "earlier amount" in the table is the one Rakuten prints beside the new one.
 
 What Rakuten's pages for the Citi cards ask, as read on December 21, 2026 (the Bank of America and Chase conditions were not read, so check them on the card's Rakuten page):
 
@@ -82,7 +94,7 @@ Applying can affect your credit score, and interest on a carried balance would s
 
 ## What does Rakuten's own credit card add?
 
-The Rakuten American Express Card pays an extra 4% on eligible Rakuten purchases, on top of the store's rate, on up to $10,000 a calendar year, then 1%. That is $400 a year at most. The yearly limit was $7,000 until July 15, 2026. The card's rewards terms, effective July 1, 2026 and read on December 21, 2026, still print $7,000 in their list of rates and give the new $10,000 in the paragraph below it, so both figures are in circulation.
+The Rakuten American Express Card pays an extra 4% on eligible Rakuten purchases, on top of the store's rate, on up to $10,000 a calendar year, then 1%. That is $400 a year at most. Until July 15, 2026 the yearly limit was $7,000, and the card's terms, read on December 21, 2026, still print both figures.
 
 Two kinds of purchase earn 1% on the card instead of 4%: anything paid with a "buy now, pay later" plan, and travel, except tickets bought directly from an airline and prepaid hotel stays. The card is a separate application and is not needed to use Rakuten. This site earns nothing from it.
 
@@ -96,9 +108,9 @@ Two kinds of purchase earn 1% on the card instead of 4%: anything paid with a "b
 
 ## Who should skip it
 
-- You have a coupon from elsewhere that is worth more than the cash back. Take the larger one; trying for both can lose the smaller.
+- You have a coupon from elsewhere that is worth more than the cash back. Take the larger one.
 - You are paying with a store gift card at a store that excludes gift card purchases.
-- You would buy something only because the stack looks large. A percentage back on a purchase you did not need is still a cost.
+- You would buy something only because the stack looks large.
 
 ## Quick answers
 
@@ -113,6 +125,8 @@ No. Rakuten says a click from another rewards site disables its cash back.
 
 ## Sources
 
+- [Capital One: Discover's 5% categories for January to March 2027](https://www.capitalone.com/about/newsroom/discover-reveals-5-percent-cash-back-categories-for-q1-2027/)
+- [Doctor of Credit: Discover's terms for the same categories](https://www.doctorofcredit.com/discover-q1-2027-5-categories-grocery-stores-home-improvement-department-stores/)
 - [Rakuten: Terms and conditions](https://www.rakuten.com/help/article/terms-conditions)
 - [Rakuten: Why didn't I earn cash back?](https://www.rakuten.com/help/article/why-didnt-i-earn-cash-back-360036367393)
 - [Rakuten: Using the extension with other similar browser extensions](https://rakuten.com/help/article/using-the-cash-back-button-with-other-similar-browser-extensions-360001446948)
