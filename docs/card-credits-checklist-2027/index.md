@@ -4,7 +4,7 @@ Source: https://itsworththefee.com/card-credits-checklist-2027/
 Facts checked: 2026-12-23
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-What you have not used of these credits ends on Thursday, December 31, 2026. Amex Platinum: hotel (up to $300), airline fees ($200), Resy ($100), lululemon ($75), Uber Cash ($35), streaming ($25). Amex Gold: Resy ($50), dining ($10), Uber Cash ($10), Dunkin' ($7). Sapphire Reserve: dining ($150), StubHub ($150), The Edit (what is left of $500). New amounts start January 1.
+What you have not used of these credits ends on Thursday, December 31, 2026. Amex Platinum: hotel (up to $300), airline fees ($200), Resy ($100), lululemon ($75), Uber Cash ($35), streaming ($25). Amex Gold: Resy ($50), dining ($10), Uber Cash ($10), Dunkin' ($7). Sapphire Reserve: dining ($150), StubHub ($150), The Edit (what is left of $500) and the one-time $250 for select hotels, which does not come back. The others start again January 1.
 
 Most Amex Platinum, Amex Gold and Sapphire Reserve credits reset on January 1, 2027. The first monthly ones end January 31, quarterly ones March 31, half-year ones June 30, yearly ones December 31. Unused amounts are lost. The Reserve's $300 travel credit follows your account anniversary instead.
 
