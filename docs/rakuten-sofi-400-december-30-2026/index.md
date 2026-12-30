@@ -1,10 +1,10 @@
 # Rakuten's $400 for SoFi, December 30: which deposit counts?
 
 Source: https://itsworththefee.com/rakuten-sofi-400-december-30-2026/
-Facts checked: 2026-12-29
+Facts checked: 2026-12-30
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-Rakuten's page shows $400 cash back for a new SoFi Checking and Savings account, read on December 29, 2026 at 9:03 PM Pacific; that afternoon it was $75. Doctor of Credit and Points Path call it an offer for December 30 only. Opening the account is not enough: by Rakuten's terms the first direct deposit must arrive within 45 days of the click, be at least $500, and be pay, a pension or a government benefit. A transfer from your own bank does not count. SoFi pays us nothing.
+Rakuten's page shows $400 cash back for a new SoFi Checking and Savings account, read on December 29, 2026 at 9:03 PM Pacific and again on December 30 at 5:05 AM; on the afternoon of the 29th it was $75. Doctor of Credit and Points Path call it an offer for December 30 only. Opening the account is not enough: by Rakuten's terms the first direct deposit must arrive within 45 days of the click, be at least $500, and be pay, a pension or a government benefit. A transfer from your own bank does not count. SoFi pays us nothing.
 
 This page is information, not financial advice, and not a suggestion to open an account. The button on this page is this site's own refer-a-friend link to Rakuten: what we can earn is Rakuten's bonus for bringing a new member.
 
@@ -14,6 +14,8 @@ This page is information, not financial advice, and not a suggestion to open an 
 |---|---|---|
 | Amount on December 29, 5:14 PM Pacific | $75 | Rakuten's SoFi Banking page |
 | Amount on December 29, 9:03 PM Pacific (12:03 AM Eastern on December 30) | $400, "was $75" | Rakuten's SoFi Banking page |
+| Amount on December 30, 5:05 AM Pacific | $400, "was $75", with "ENDS TOMORROW" over two deals | Rakuten's SoFi Banking page |
+| Other SoFi offers at the same minute | SoFi Invest $100, "was $50"; student loan refinancing $200, "was $100". Each has its own terms, which we did not read | Rakuten's SoFi Banking page |
 | How long | December 30 only | Reported on December 27 by Doctor of Credit and Points Path; Rakuten's page gives no date |
 | As points instead | 40,000 Amex points; or 40,000 Bilt points with Silver status or higher, 20,000 without | Points Path |
 | Who can get it | People who never opened a SoFi Checking and Savings account; once per Rakuten account | Rakuten's terms |
@@ -58,7 +60,7 @@ A bonus for opening a bank account is [generally taxable income](/are-credit-car
 
 **It may end at 9 PM Pacific on December 30.** Rakuten names no hour. It showed $75 at 5:36 PM Pacific on December 29 and $400 at 9:03 PM, three minutes after midnight in the East. If its day follows Eastern time, it ends at midnight there. That is our conclusion, not Rakuten's word.
 
-**Rakuten marks it "ENDS TOMORROW", without a date.** Read at 12:12 AM Pacific on December 30: the label stands over two deals on SoFi's page, and both show the $400. It may mean that the $400 runs through December 31. Both reports of this offer name December 30 alone, so before 9 PM Pacific on December 30 is the safe time.
+**Rakuten marks it "ENDS TOMORROW", without a date.** Read at 12:12 AM and again at 5:05 AM Pacific on December 30: the label stands over two deals on SoFi's page, and both show the $400. It may mean that the $400 runs through December 31. Both reports of this offer name December 30 alone, so before 9 PM Pacific on December 30 is the safe time.
 
 
 ## Does it bring the $50 for new Rakuten members too?

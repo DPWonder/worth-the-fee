@@ -1,6 +1,6 @@
 """The page on missing cash back: how long each store gives a member to report it, and a look-up for one order.
 
-Owner 2026-12-22. Copilot quoted that page 108 times in 29 days (Bing's own report), second of all pages, and five people opened it: the answer already stood in the
+Owner 2026-12-22. Assistants quote that page often and few people open it: the answer already stood in the
 chat. It named one store with a shorter time than Rakuten's 90 days. The stores' own terms name more, and the morning reader opens those pages anyway (claims.py). What
 no chat has in one place: the store's time, the rate on the morning of the order, and what earns nothing there, for the reader's own store and day.
 

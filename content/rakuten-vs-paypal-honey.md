@@ -11,7 +11,7 @@ Rakuten vs Honey, for somebody new to both in {{rkbonus:month}}: Rakuten gives {
 
 This page is information, not financial advice.
 
-{{until:2026-12-29|Honey's extension ends on Firefox on December 30, 2026|Honey's extension ended on Firefox on December 30, 2026}}: [what PayPal says, and what runs there instead](/paypal-honey-firefox-december-30-2026/).
+Honey not working in Firefox? Its extension ended there on December 30, 2026: the last version, 19.99.0, has no permission for any website, so it finds no codes. [What runs in Firefox instead](/paypal-honey-firefox-december-30-2026/).
 
 ## What each gives a new member
 

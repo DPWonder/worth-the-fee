@@ -41,7 +41,7 @@ Nothing from the page you were on. The button hands the shop's address, such as 
 
 The whole button is one line you can read: after you add it, open the bookmark's Edit window.
 
-Losing an extension this week? [PayPal Honey leaves Firefox on December 30](/paypal-honey-firefox-december-30-2026/).
+Honey finds no codes in your Firefox any more? [Its last version there has no permission for any website](/paypal-honey-firefox-december-30-2026/).
 
 ## Quick answers
 

@@ -89,7 +89,7 @@ def _offer(b):
 def _note(b, store, offer, new):
     """What the box says about the store's terms, in pieces the script puts together: {"t": the words with {+} where the bonus is spoken of, "p": number of the reason in REASONS why there
     is no sum for somebody new, "z": the whole note while there is an offer}. The words are extras_tools.pick_note()."""
-    quiet = BF_QUIET if b.earns_nothing(store) and x.bf_for(b, store, b.RATE_DAY) and not b.bf_nothing(store) else ""   # Rakuten's limits stood there and nothing on BeFrugal's (a second reader, 2026-12-23)
+    quiet = BF_QUIET if b.earns_nothing(store) and b.RATE_DAY in (b.RATE_HIST.get(store) or {}) and x.bf_for(b, store, b.RATE_DAY) and not b.bf_nothing(store) else ""   # Rakuten's limits stood there and nothing on BeFrugal's (a second reader, 2026-12-23); only where the box compares, that is with a Rakuten rate of the same day (LensCrafters, 2026-12-30)
     said = x.pick_note(b, store, None, None) + quiet
     out = {}
     if b.earns_nothing(store) or said != x.pick_note(b, "{s}", None, None).replace("{s}", store):

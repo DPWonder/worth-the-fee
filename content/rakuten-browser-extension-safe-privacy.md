@@ -89,7 +89,7 @@ You do not need the extension to earn. Starting each purchase from the Rakuten w
 
 ## Coming from PayPal Honey in Firefox
 
-{{until:2026-12-29|PayPal says Honey's extension will no longer be available on Firefox from December 30, 2026|PayPal's Honey extension left Firefox on December 30, 2026}}. Before you put Rakuten's in its place, two things are worth knowing. Rakuten's extension also offers coupons at checkout, but it needs a Rakuten account and collects the data listed above. And the joining bonus for a new member does not depend on it: through a member's link it was {{rkbonus:now}} after {{rkbonus:spend}} of qualifying purchases within {{rkbonus:window}} when last read, and starting at the Rakuten website is enough. What else runs in Firefox, side by side: [PayPal Honey on Firefox, and what works instead](/paypal-honey-firefox-december-30-2026/).
+{{until:2026-12-29|PayPal says Honey's extension will no longer be available on Firefox from December 30, 2026|PayPal's Honey extension left Firefox on December 30, 2026; its last version there has no permission for any website, so it finds no codes}}. Before you put Rakuten's in its place, two things are worth knowing. Rakuten's extension also offers coupons at checkout, but it needs a Rakuten account and collects the data listed above. And the joining bonus for a new member does not depend on it: through a member's link it was {{rkbonus:now}} after {{rkbonus:spend}} of qualifying purchases within {{rkbonus:window}} when last read, and starting at the Rakuten website is enough. What else runs in Firefox, side by side: [PayPal Honey on Firefox, and what works instead](/paypal-honey-firefox-december-30-2026/).
 
 ## Who should skip it
 
