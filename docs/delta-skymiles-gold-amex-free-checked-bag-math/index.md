@@ -1,7 +1,7 @@
 # How many Delta flights does it take for the SkyMiles Gold Amex checked-bag benefit to cover the annual fee?
 
 Source: https://itsworththefee.com/delta-skymiles-gold-amex-free-checked-bag-math/
-Facts checked: 2026-11-20
+Facts checked: 2026-12-30
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
 Four one-way Delta flights with one checked bag, which is two round trips, cover the Delta SkyMiles Gold Amex's $150 annual fee for a solo traveler. Two people checking a bag each on the same reservation cover it in one round trip.

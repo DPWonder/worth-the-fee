@@ -4,7 +4,7 @@ slug: delta-skymiles-gold-amex-free-checked-bag-math
 description: With Delta's first bag at $45 each way, four one-way flights with a checked bag (two round trips) cover the Gold card's $150 annual fee.
 topic: amexcards
 cta: amex
-checked: 2026-11-20
+checked: 2026-12-30
 ---
 
 Four one-way Delta flights with one checked bag, which is two round trips, cover the Delta SkyMiles Gold Amex's $150 annual fee for a solo traveler. Two people checking a bag each on the same reservation cover it in one round trip.

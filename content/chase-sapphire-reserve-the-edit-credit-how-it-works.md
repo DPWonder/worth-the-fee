@@ -1,13 +1,13 @@
 ---
 title: How does the Sapphire Reserve credit for The Edit hotels work, and what are the catches?
 slug: chase-sapphire-reserve-the-edit-credit-how-it-works
-description: Read Dec 8, 2026: up to $250 back on each of two prepaid 2-night stays at The Edit hotels a calendar year. {{until:2026-12-31|2026's $500 ends Dec 31.|2027's $500 runs to Dec 31, 2027.}}
+description: Read Dec 30, 2026: up to $250 back on each of two prepaid 2-night stays at The Edit hotels a calendar year. {{until:2026-12-31|2026's $500 ends Dec 31.|2027's $500 runs to Dec 31, 2027.}}
 topic: chase
 cta: chase
-checked: 2026-12-08
+checked: 2026-12-30
 ---
 
-The Sapphire Reserve gives up to $250 back on a prepaid stay of two nights or more at a hotel in Chase's The Edit collection, on up to two separate bookings per calendar year, for $500 in total; {{until:2026-12-31|what is left of 2026's $500 has to be booked by 11:59 PM ET on December 31, 2026|2027's $500 runs to December 31, 2027}} (Chase's terms, re-read December 8, 2026). The catches are the two-night minimum, the need to prepay, hotel prices that often run $500 a night or more, and the fact that one booking can never earn more than $250.
+The Sapphire Reserve gives up to $250 back on a prepaid stay of two nights or more at a hotel in Chase's The Edit collection, on up to two separate bookings per calendar year, for $500 in total; {{until:2026-12-31|what is left of 2026's $500 has to be booked by 11:59 PM ET on December 31, 2026|2027's $500 runs to December 31, 2027}} (Chase's terms, re-read December 30, 2026). The catches are the two-night minimum, the need to prepay, hotel prices that often run $500 a night or more, and the fact that one booking can never earn more than $250.
 
 This page is information, not financial advice. The Reserve's other credits are on [the full credits page](/chase-sapphire-reserve-credits-real-value/); this page covers only The Edit. Not a cardholder yet? The welcome bonus a referral page showed on December 2, 2026 (100,000 points after $6,000 of purchases in the first 3 months) is set out on [Chase Sapphire Reserve referral link, December 2026](/chase-sapphire-reserve-referral-link-december-2026/).
 
@@ -26,7 +26,7 @@ Before 2026 the credit was split by half-year.
 
 {{until:2026-12-31|## Booked by December 31 for a stay in 2027: does it count?
 
-Chase's terms, read December 29, 2026, count the prepaid purchase and name no date for the stay. For The Edit, pay before 11:59 PM Eastern (8:59 PM Pacific) on December 31; a booking processed late can count for 2027's credit instead. The one-time $250 for select hotels takes purchases through December 31, 2026 and has no 2027 period. For that one a card guide, AskSebby, speaks of stays in 2026 (we saw this in a search result only), so ask Chase before you prepay.
+Chase's terms, read December 30, 2026, count the prepaid purchase and name no date for the stay. For The Edit, pay before 11:59 PM Eastern (8:59 PM Pacific) on December 31; a booking processed late can count for 2027's credit instead. The one-time $250 for select hotels takes purchases through December 31, 2026 and has no 2027 period. For that one a card guide, AskSebby, speaks of stays in 2026 (we saw this in a search result only), so ask Chase before you prepay.
 
 |}}## What comes with an Edit stay
 
@@ -36,7 +36,7 @@ The Points Guy puts the collection at more than 1,000 properties; Thrifty Travel
 
 ## The catches
 
-**Price.** These are upscale hotels. Thrifty Traveler's examples run from about $500 to over $600 a night. NerdWallet, seen in a search summary, found only about a third of the rates it checked were under $500 a night.
+**Price.** These are upscale hotels. Thrifty Traveler's examples run from about $500 to over $600 a night. NerdWallet found a median of $669 a night, and only about a third of the rates it checked were under $500.
 
 **Prepaying.** The credit needs a Pay Now rate. Cancellation terms vary by hotel and rate and were not read for this page; check them before paying. Chase can reverse the credit if the booking is canceled, returned or changed, or if the account closes within 90 days of the credit.
 
@@ -48,7 +48,7 @@ The Points Guy puts the collection at more than 1,000 properties; Thrifty Travel
 
 **Timing.** The price is not cut at booking. Chase's terms say the credit posts within 3 business days and may take up to 4 weeks. The Points Guy says up to eight weeks. A purchase delayed in processing near December 31 can fall into the next year.
 
-Whether a stay paid with points triggers the credit is not confirmed.
+NerdWallet says a stay paid partly with points and partly on the card can earn the credit. Whether one paid wholly with points does is not confirmed.
 
 ## A sample sum
 
@@ -78,7 +78,7 @@ If you would have paid $900 for that hotel anyway, the credit is worth the full 
 ## Quick answers
 
 **Does the credit follow the calendar year or the account year?**
-The calendar year, January 1 to December 31 (periods end at 11:59 PM ET on the last day). Unused credit does not carry over, and Chase's terms, read December 8, 2026, warn that a processing delay can move a late-December purchase into the next year's period.
+The calendar year, January 1 to December 31 (periods end at 11:59 PM ET on the last day). Unused credit does not carry over, and Chase's terms, read December 30, 2026, warn that a processing delay can move a late-December purchase into the next year's period.
 
 **Can one stay use the full $500?**
 No. Each booking gets up to $250. The full $500 takes two separate prepaid stays of two nights or more.

@@ -4,7 +4,7 @@ slug: delta-gold-vs-platinum-vs-reserve-amex
 description: At 4 to 8 Delta flights a year, Gold fits bag-checkers, Platinum fits pairs who will use the companion certificate, and Reserve is for lounge users.
 topic: amexcards
 cta: amex
-checked: 2026-11-20
+checked: 2026-12-30
 ---
 
 At 4 to 8 Delta flights a year, the Gold card ($150 after a free first year) fits most people who check a bag, because the bag benefit is the same on all three cards. The Platinum ($350) makes sense mainly if you will use its yearly companion certificate, and the Reserve ($650) mainly if you want Delta Sky Club visits.

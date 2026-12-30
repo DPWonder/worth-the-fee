@@ -1,7 +1,7 @@
 # Delta SkyMiles Gold, Platinum or Reserve Amex: which one fits someone who flies Delta 4 to 8 times a year?
 
 Source: https://itsworththefee.com/delta-gold-vs-platinum-vs-reserve-amex/
-Facts checked: 2026-11-20
+Facts checked: 2026-12-30
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
 At 4 to 8 Delta flights a year, the Gold card ($150 after a free first year) fits most people who check a bag, because the bag benefit is the same on all three cards. The Platinum ($350) makes sense mainly if you will use its yearly companion certificate, and the Reserve ($650) mainly if you want Delta Sky Club visits.
