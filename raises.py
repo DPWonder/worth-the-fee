@@ -98,6 +98,37 @@ def tokens():
     }
 
 
+LAST_TIME = True     # False = the paragraph under "Stores that went up" on the page of today's changes goes (owner 2026-12-30)
+
+
+def last_time(day, stores):
+    """Under the table of the stores that went up today: how long raised rates stayed in our readings, and the last time each of these
+    stores (three at most) stood at least as high as today. Only what the readings show; nothing says when today's rate ends."""
+    if not LAST_TIME or not stores:
+        return ""
+    t, rate = tokens(), collections.defaultdict(dict)
+    for r in csv.DictReader(open(FILE)):
+        rate[r["store"]][r["date"]] = number(r["rate"])
+    mon = dt.date.fromisoformat(day).weekday() == 0
+    share, of = (t["mon1"], t["mon1_n"]) if mon else (t["other1"], t["other1_n"])
+    words = [f"Of the rates raised on {'a Monday' if mon else 'a day other than Monday'}, {share} were back down the next morning ({of}, in readings since {t['since']})."]
+    short = lambda d: dt.date.fromisoformat(d).strftime("%B %-d")
+    for s in stores[:3]:
+        m = rate.get(s) or {}
+        ds = sorted(d for d in m if d <= day)
+        if not ds or ds[-1] != day or not m[day]:
+            continue
+        high = [d for d in ds[:-1] if m[d] is not None and m[d] >= m[day]]
+        if not high or high[-1] == ds[-2]:
+            continue
+        k = e = ds.index(high[-1])
+        while k and m[ds[k - 1]] is not None and m[ds[k - 1]] >= m[day]:
+            k -= 1
+        n = e - k + 1
+        words.append(f"{s} last showed {m[day]:g}% or more on " + (f"{short(ds[e])}, for one morning." if n == 1 else f"{n} mornings in a row, {short(ds[k])} to {short(ds[e])}."))
+    return " ".join(words)
+
+
 def fill(text, where=""):
     if "{{raise:" not in text:
         return text

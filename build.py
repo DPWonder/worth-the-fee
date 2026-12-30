@@ -2704,7 +2704,10 @@ def changes_page():
     one = t["left_out"] == 1
     left = (f" {_stores(t['left_out']).capitalize()} {'was' if one else 'were'} left out because {'it was' if one else 'they were'} "
             f"read on only one of the two days or showed a dollar amount in place of a percentage." if t["left_out"] else "")
-    rose_html = (f"<p>These stores showed a higher headline rate on {long(last)} than on {long(prev)}, biggest rise first.</p>{table(rose)}"
+    stay = raises.last_time(last, [x[1] for x in rose])      # owner 2026-12-30: a jump with how long such jumps stayed, from the same count as the page it leads to
+    stay_html = (f'<p><strong>How long does a raised rate last?</strong> {esc(stay)} A rate you miss often comes back: '
+                 f'<a href="{BASE}how-long-do-rakuten-raised-rates-last/">how long raised rates last</a>.</p>') if stay else ""
+    rose_html = (f"<p>These stores showed a higher headline rate on {long(last)} than on {long(prev)}, biggest rise first.</p>{table(rose)}{stay_html}"
                  if rose else f"<p>No store showed a higher headline rate on {long(last)} than on {long(prev)}.</p>")
     fell_html = (f"<p>These stores showed a lower headline rate on {long(last)} than on {long(prev)}, biggest fall first.</p>{table(fell)}"
                  if fell else f"<p>No store showed a lower headline rate on {long(last)} than on {long(prev)}.</p>")
@@ -2746,6 +2749,7 @@ def changes_page():
     write(CHANGES_PATH + "index.md",
           f"# {title}\n\nSource: {SITE}{CHANGES_PATH}\nRates read: {last}\nPublisher: {NAME} (independent; this page carries a disclosed referral link)\n\n"
           f"{counts} {big}\n\n## Stores that went up\n\n" + (md_head + md_rows(rose) if rose else "None.")
+          + (f"\n\nHow long does a raised rate last? {stay} See {SITE}how-long-do-rakuten-raised-rates-last/" if stay else "")
           + "\n\n## Stores that went down\n\n" + (md_head + md_rows(fell) if fell else "None.")
           + "\n\n## Day by day\n\n| Read on | Went up | Went down | Same | Biggest move |\n|---|---|---|---|---|\n"
           + "\n".join(f"| {c['day']} | {len(c['rose'])} | {len(c['fell'])} | {c['held']} | {biggest(c)} |" for c in week)

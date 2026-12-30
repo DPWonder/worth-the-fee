@@ -12,6 +12,8 @@ On December 30, 2026, 1 store showed a higher Rakuten cash back rate than on Dec
 |---|---|---|
 | AliExpress | 4% | 18% |
 
+How long does a raised rate last? Of the rates raised on a day other than Monday, 26% were back down the next morning (96 of 365, in readings since November 24, 2026). AliExpress last showed 18% or more on 4 mornings in a row, December 7 to December 10. See https://itsworththefee.com/how-long-do-rakuten-raised-rates-last/
+
 ## Stores that went down
 
 | Store | Rate on Dec 29 | Rate on Dec 30 |
