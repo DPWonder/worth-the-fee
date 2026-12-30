@@ -28,7 +28,19 @@ Before 2026 the credit was split by half-year.
 
 Chase's terms, read December 30, 2026, count the prepaid purchase and name no date for the stay. For The Edit, pay before 11:59 PM Eastern (8:59 PM Pacific) on December 31; a booking processed late can count for 2027's credit instead. The one-time $250 for select hotels takes purchases through December 31, 2026 and has no 2027 period. For that one a card guide, AskSebby, speaks of stays in 2026 (we saw this in a search result only), so ask Chase before you prepay.
 
-|}}## What comes with an Edit stay
+|}}## Vacation homes count from January 1, 2027
+
+Chase {{until:2026-12-31|adds|added}} more than 10,000 vacation homes to The Edit on January 1, 2027, and the credit works on them: up to $250 back per prepaid stay of two nights or more, within the same $500 a year.
+
+| | Two or three nights in a home | Four nights or more |
+|---|---|---|
+| Up to $250 back | Yes, if prepaid | Yes, if prepaid |
+| $150 to spend during the stay, early check-in and late checkout when available | No | Yes |
+| Breakfast for two, room upgrade | No | No |
+
+Two bookings in a row at the same home can each earn the credit, so four nights booked as two and two can use all $500. You then give up the $150, because each booking is too short for it. A home may ask for a longer stay than Chase does, and Points Boost does not work on these homes for now. (Chase's announcement for the homes and the nights; View from the Wing, which asked Chase, for bookings in a row. Both read December 30, 2026.)
+
+## What comes with an Edit stay
 
 The Points Guy lists the on-property benefits as daily breakfast for two, a $100 property credit per booking, a room upgrade and early check-in or late checkout when available, and Wi-Fi where offered. Upgraded Points notes that back-to-back bookings at the same hotel get one set of benefits, not two.
 
@@ -88,6 +100,8 @@ Chase's terms go by the calendar year of the prepaid booking. One processed by D
 
 ## Sources
 
+- [Chase: 27 trips for 2027 and vacation homes in The Edit](https://media.chase.com/news/chase-travel-unveils-27-trips-to-take-in-2027)
+- [View from the Wing: vacation homes in The Edit](https://viewfromthewing.com/chase-adds-10000-vacation-homes-to-the-edit-in-2027-use-your-hotel-credits-but-no-points-boost/)
 - [Chase: Sapphire offer and benefit terms](https://www.chase.com/personal/credit-cards/offerdetails/chasesapphire)
 - [The Points Guy: stacking the Sapphire Reserve hotel credits](https://thepointsguy.com/credit-cards/stacking-chase-sapphire-reserve-hotel-credits-the-edit/)
 - [The Points Guy: Sapphire Reserve credit for The Edit](https://thepointsguy.com/credit-cards/chase-sapphire-reserve-the-edit-credit/)

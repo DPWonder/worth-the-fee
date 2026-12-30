@@ -24,7 +24,7 @@ This page is information, not financial advice. Terms change, so check each issu
 | Dining | 3x | 2x |
 | Everything else | 1x | 2x |
 | Lounges | Sapphire Lounges, 1,300+ Priority Pass lounges, some Air Canada lounges | Capital One Lounges and Landings, 1,300+ Priority Pass lounges |
-| Lounge guests | Two free; extra guests $27 each | $45 per adult at Capital One Lounges, $35 at Priority Pass |
+| Lounge guests | Two free; extra guests $27 each | $45 per adult at Capital One Lounges, {{until:2027-01-05|$35|$38}} at Priority Pass |
 | Transfer partners | 14, including United, Southwest and Hyatt at 1 to 1 | 15+; JetBlue is the only US airline, no Hyatt |
 
 Credit amounts are "up to" figures. The Reserve's dining and StubHub credits are split by half-year, and its Lyft and Peloton credits are monthly.
@@ -46,7 +46,7 @@ The page on [what the Reserve credits are worth](/chase-sapphire-reserve-credits
 
 ## Where the Reserve earns the difference back
 
-- **Guests in lounges.** The Reserve admits two guests free. Since February 1, 2026 the Venture X charges for each one. A couple with one child making four lounge visits a year pays about $280 in guest fees on the Venture X: $35 per guest at Priority Pass lounges, or $45 per adult and $25 per child at Capital One's own.
+- **Guests in lounges.** The Reserve admits two guests free. Since February 1, 2026 the Venture X charges for each one. A couple with one child making four lounge visits a year pays about {{until:2027-01-05|$280|$304}} in guest fees on the Venture X: {{until:2027-01-05|$35|$38}} per guest at Priority Pass lounges, or $45 per adult and $25 per child at Capital One's own.
 - **Travel booked direct.** $10,000 of flights and hotels booked with the airline or hotel earns 40,000 points on the Reserve and 20,000 miles on the Venture X.
 - **Hyatt, United and Southwest.** The Reserve transfers to all three at 1 to 1. Capital One miles go to none of them.
 - **Points Boost.** Reserve points can be worth up to 2 cents on selected Chase Travel bookings. See [how Points Boost works](/chase-points-boost-explained/).
@@ -79,13 +79,14 @@ Welcome offers on both cards vary and change, so they are not in these sums.
 The Venture X. It nets to about zero with the anniversary miles; the Reserve nets to $495 before its other credits.
 
 **Which card is kinder to guests in lounges?**
-The Sapphire Reserve. Two guests enter free. The Venture X charges $35 to $45 per adult guest.
+The Sapphire Reserve. Two guests enter free. The Venture X charges {{until:2027-01-05|$35|$38}} to $45 per adult guest.
 
 **Do both cards use Priority Pass?**
 Yes, both include a Priority Pass membership with 1,300+ lounges. Priority Pass restaurants are not included on the Reserve.
 
 ## Sources
 
+- [Norte: card changes, Priority Pass guests on the Venture X](https://norteapp.io/blog/credit-card-changes)
 - [Chase: Sapphire Reserve card page](https://creditcards.chase.com/rewards-credit-cards/sapphire/reserve)
 - [Chase: Sapphire lounges](https://www.chase.com/sapphire-cards/lounges)
 - [Capital One: Venture X card page](https://www.capitalone.com/credit-cards/venture-x/)

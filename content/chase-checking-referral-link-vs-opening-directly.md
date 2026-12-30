@@ -1,15 +1,32 @@
 ---
-title: "Chase checking referral link or opening directly: both $400 on Total Checking (December 8, 2026)"
+title: Chase checking: referral link $400, Chase's own page up to $900
 slug: chase-checking-referral-link-vs-opening-directly
-description: Read December 8, 2026: Chase Total Checking pays $400 after $1,000 of direct deposits either way; only the referral page also showed $175 and $650 offers.
+description: Chase Total Checking pays $400 by referral link; Chase's own page pays $425, $600 or $900 for larger direct deposits. Which one your paychecks reach.
 topic: chase
 cta: chasechecking
 checked: 2026-12-08
 ---
 
-On December 8, 2026, Chase Total Checking paid the same $400 bonus through a referral link and through Chase's own public offer page: $400 after direct deposits totaling $1,000 or more within 90 days of enrolling in the offer. The difference was what else each page offered. The referral page also listed $175 on Chase Secure Banking and $650 on Chase Premier Plus Checking; the public page showed only Total Checking, with an end date of January 27, 2027.
+On December 8, 2026, Chase Total Checking paid the same $400 bonus through a referral link and through Chase's own public offer page: $400 after direct deposits totaling $1,000 or more within 90 days of enrolling in the offer. The difference was what else each page offered. The referral page also listed $175 on Chase Secure Banking and $650 on Chase Premier Plus Checking; the public page showed only Total Checking, with an end date of January 27, 2027. Read on December 30, 2026, a second page of Chase's paid more for larger deposits: up to $900 on the same account, without a link.
 
 This page is information, not financial advice. The button on this page is this site's own refer-a-friend link for Chase checking. If you open an eligible account through it, the person who runs this site gets $50 from Chase, up to $500 a year. That money comes from Chase and does not reduce your bonus. When this site opened the link on December 8, 2026, the page showed no referrer's name.
+
+## Chase's own page pays more if more of your pay goes there
+
+Read on December 30, 2026: Chase has a second public offer for the same Total Checking account. It pays by the total of your direct deposits within 90 days, and it does not ask for a savings account. A referral link does not lead to it, and this site earns nothing from it.
+
+| Direct deposits within 90 days | What pays the most on Total Checking | With five paychecks in that time |
+|---|---|---|
+| $1,000 to $2,499 | $400, by referral link or on Chase's $400 page | $200 or more each |
+| $2,500 to $4,999 | $425, on [Chase's page for larger deposits](https://www.chase.com/personal/offers/checking-tier) | $500 or more each |
+| $5,000 to $9,999 | $600, same page | $1,000 or more each |
+| $10,000 or more | $900, same page | $2,000 or more each |
+
+Paid every two weeks, you have at least six paydays in 90 days. The table counts five, because the first one often comes before your employer has made the switch.
+
+**Choose before you open the account.** Chase gives one new-checking bonus every two years, so taking the $400 rules out the $900. {{until:2027-01-27|Chase's page says the offer expires on January 27, 2027.|Chase's page gave January 27, 2027 as the last day, which is over.}} Check that the page still shows the amount before you apply.
+
+Another $900 offer asks for more: a checking and a savings account opened together, with $15,000 of new money in the savings account within 30 days, kept there for 90 days. It is on [Chase's page for both accounts](https://www.chase.com/personal/offers/checking-and-savings).
 
 ## The two ways in, read December 8, 2026
 
@@ -73,7 +90,8 @@ A paycheck of $500 or more landing by direct deposit each month would both earn 
 
 ## Which route fits whom
 
-- **Total Checking only:** both routes paid $400 on the same terms when read on December 8, 2026. The public page {{until:2027-01-27|has a stated end date of January 27, 2027|gave January 27, 2027 as its end date, which is over}}; the referral page showed none.
+- **Total Checking, $2,500 or more of pay in 90 days:** Chase's page for larger deposits, in the table above.
+- **Total Checking, less than that:** the referral link and Chase's $400 page paid the same $400 on the same terms when read on December 8, 2026. The public page {{until:2027-01-27|has a stated end date of January 27, 2027|gave January 27, 2027 as its end date, which is over}}; the referral page showed none.
 - **No regular direct deposit:** only the referral page showed the $175 Secure Banking offer, which asks for transactions instead of a paycheck.
 - **$15,000 to move:** only the referral page showed the $650 Premier Plus offer.
 
@@ -89,7 +107,7 @@ Chase's card offers are a separate program with their own links: [Sapphire refer
 ## Quick answers
 
 **Is the Chase Total Checking bonus higher with a referral link?**
-No, not on December 8, 2026. Both the referral page and Chase's public offer page showed $400 after $1,000 of direct deposits within 90 days.
+No. On December 8, 2026 a referral link and Chase's $400 page paid the same. Read on December 30, 2026, another Chase page paid more for larger deposits: $425, $600 or $900 for $2,500, $5,000 or $10,000 of direct deposits within 90 days, without a savings account.
 
 **What does the Chase referral page offer that the public page did not?**
 On December 8, 2026 it also listed $175 on Secure Banking after 10 transactions in 90 days, and $650 on Premier Plus Checking after $15,000 of new money held 90 days.
@@ -101,4 +119,6 @@ The public offer page read December 8, 2026 said to open an account by January 2
 
 - [Chase: checking refer-a-friend page (this site's link)](https://www.chase.com/personal/offers/raf?key=3868272741)
 - [Chase: $400 Total Checking public offer page](https://account.chase.com/consumer/banking/seo/bonus-offer)
+- [Chase: Total Checking, bonus by the total of direct deposits](https://www.chase.com/personal/offers/checking-tier)
+- [Chase: checking and savings together](https://www.chase.com/personal/offers/checking-and-savings)
 - [Chase: Total Checking product page](https://www.chase.com/personal/checking/total-checking)

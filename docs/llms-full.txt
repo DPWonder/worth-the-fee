@@ -41,7 +41,7 @@
 - [Fine Hotels + Resorts or The Hotel Collection: which uses the Amex Platinum hotel credit better?](https://itsworththefee.com/fine-hotels-resorts-vs-hotel-collection/): The Hotel Collection is usually cheaper, so $300 covers more of the bill. Fine Hotels + Resorts adds breakfast and a guaranteed late checkout.
 - [How do you check which Amex Platinum welcome offer you are shown, and why do people see different numbers?](https://itsworththefee.com/highest-amex-platinum-welcome-offer-how-to-check/): Read December 5, 2026: Amex showed the Platinum offer as high as 175,000 points after $12,000 in 6 months. Each applicant sees their own figure.
 - [What is Chase's 5/24 rule, and how do you count your cards?](https://itsworththefee.com/chase-5-24-rule-explained/): Chase generally declines applicants who opened five or more personal credit cards, at any bank, in the past 24 months. Here is what counts.
-- [Chase checking referral link or opening directly: both $400 on Total Checking (December 8, 2026)](https://itsworththefee.com/chase-checking-referral-link-vs-opening-directly/): Read December 8, 2026: Chase Total Checking pays $400 after $1,000 of direct deposits either way; only the referral page also showed $175 and $650 offers.
+- [Chase checking: referral link $400, Chase's own page up to $900](https://itsworththefee.com/chase-checking-referral-link-vs-opening-directly/): Chase Total Checking pays $400 by referral link; Chase's own page pays $425, $600 or $900 for larger direct deposits. Which one your paychecks reach.
 - [What is Chase Points Boost, and how much are Chase points worth now?](https://itsworththefee.com/chase-points-boost-explained/): Chase points are worth 1 cent each in Chase Travel, or up to 2 cents on selected Points Boost bookings. The old fixed 1.25 and 1.5 cent rates are ending.
 - [What does an authorized user cost on the Sapphire Preferred and the Reserve, and what do they get?](https://itsworththefee.com/chase-sapphire-authorized-user-cost-and-benefits/): Authorized users are free on the Sapphire Preferred and $195 a year each on the Reserve, where they get their own lounge access but no extra credits.
 - [Can you get a Sapphire welcome bonus if you had a Sapphire card before? The 2026 rules](https://itsworththefee.com/chase-sapphire-bonus-eligibility-2026/): You can earn each Sapphire card's bonus once in your life. Having had the other Sapphire card no longer blocks you, as of January 2026.
@@ -4623,6 +4623,18 @@ Upgraded Points puts it plainly: "American Express does not disclose a minimum c
 
 The sources disagree on a number, and none of them is the issuer. CNBC Select notes that good credit does not guarantee approval.
 
+## If you have little or no income of your own
+
+A card company must look at whether you can make the payments, from income or assets and from what you already owe. Whose income it may count depends on your age. This is the federal rule for credit cards, not a promise from Amex.
+
+| You are | What the card company may count |
+|---|---|
+| 21 or older, and you share a spouse's or partner's income | That income too, if you can reasonably expect to have access to it |
+| 21 or older, and nobody shares income with you | Your own income and assets |
+| Under 21 | Your own ability to pay, or a cosigner who is 21 or older |
+
+The rule lets a card company count shared income. It does not require it to, and this site has not found a public statement by Amex on how it decides. Enter only income you can really use. (Consumer Financial Protection Bureau, April 29, 2013, and Regulation Z, section 1026.51, read December 30, 2026.)
+
 ## What else Amex looks at
 
 A score is one input. Guides and Amex's own card agreement name others:
@@ -4698,6 +4710,8 @@ Not under Apply With Confidence. Amex runs a soft check first, and a hard inquir
 
 ## Sources
 
+- [CFPB: shared income on credit card applications, April 29, 2013](https://www.consumerfinance.gov/archive/newsroom/the-cfpb-amends-card-act-rule-to-make-it-easier-for-stay-at-home-spouses-and-partners-to-get-credit-cards/)
+- [Regulation Z, section 1026.51: ability to pay](https://www.law.cornell.edu/cfr/text/12/1026.51)
 - [American Express: Platinum Card page, welcome offer last read December 23, 2026](https://www.americanexpress.com/us/credit-cards/card/platinum/)
 - [Upgraded Points: Amex Platinum credit score requirements](https://upgradedpoints.com/credit-cards/reviews/american-express-platinum-card/credit-score-requirements/)
 - [CNBC Select: Amex Platinum credit score](https://www.cnbc.com/select/amex-platinum-credit-score/)
@@ -7257,6 +7271,7 @@ No. JetBlue is the only US airline partner. Amex points transfer to Delta.
 
 ## Sources
 
+- [Norte: card changes, Priority Pass guests on the Venture X](https://norteapp.io/blog/credit-card-changes)
 - [Capital One: Venture X card page](https://www.capitalone.com/credit-cards/venture-x/)
 - [The Points Guy: Capital One Venture X review](https://thepointsguy.com/credit-cards/reviews/capital-one-venture-x-card-review/)
 - [One Mile at a Time: Capital One Venture X review](https://onemileatatime.com/reviews/credit-cards/capital-one/capital-one-venture-x-card/)
@@ -7695,7 +7710,7 @@ Welcome offers change and vary by person. Amex words its offer "as high as", so 
 
 ## How the credits fit one trip
 
-The Amex hotel credit is split by half-year. One trip can use only one $300 half unless you book a second stay in the other half. The Hotel Collection and Airbnb Luxe need two nights.
+The Amex hotel credit is split by half-year. One trip can use only one $300 half unless you book a second stay in the other half. The Hotel Collection and Airbnb Luxe need two nights, and Fine Hotels + Resorts will too from January 1, 2027.
 
 The Reserve's hotel credit is $250 per stay. One Hawaii trip with two separate hotel stays of two nights or more, both at The Edit hotels, could use all $500. One stay uses $250.
 
@@ -10960,6 +10975,8 @@ A Chase checking referral link read on December 10, 2026 showed three new-custom
 
 This page is information, not financial advice. The button on this page is this site's own refer-a-friend link. If you open an eligible account through it, the person who runs this site gets $50 from Chase, up to $500 a year. That money comes from Chase and does not reduce your bonus.
 
+If $2,500 or more of your pay will reach the account within 90 days, Chase's own page pays more than this link: $425, $600 or $900, read December 30, 2026, for accounts opened by January 27, 2027. The amounts are in [this table](/chase-checking-referral-link-vs-opening-directly/).
+
 ## The three offers as read
 
 | Account | Bonus | What you have to do | Monthly fee | Read |
@@ -11014,15 +11031,32 @@ Chase says it deposits the bonus into the new account within 15 days after you m
 
 ---
 
-# Chase checking referral link or opening directly: both $400 on Total Checking (December 8, 2026)
+# Chase checking: referral link $400, Chase's own page up to $900
 
 Source: https://itsworththefee.com/chase-checking-referral-link-vs-opening-directly/
 Facts checked: 2026-12-08
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On December 8, 2026, Chase Total Checking paid the same $400 bonus through a referral link and through Chase's own public offer page: $400 after direct deposits totaling $1,000 or more within 90 days of enrolling in the offer. The difference was what else each page offered. The referral page also listed $175 on Chase Secure Banking and $650 on Chase Premier Plus Checking; the public page showed only Total Checking, with an end date of January 27, 2027.
+On December 8, 2026, Chase Total Checking paid the same $400 bonus through a referral link and through Chase's own public offer page: $400 after direct deposits totaling $1,000 or more within 90 days of enrolling in the offer. The difference was what else each page offered. The referral page also listed $175 on Chase Secure Banking and $650 on Chase Premier Plus Checking; the public page showed only Total Checking, with an end date of January 27, 2027. Read on December 30, 2026, a second page of Chase's paid more for larger deposits: up to $900 on the same account, without a link.
 
 This page is information, not financial advice. The button on this page is this site's own refer-a-friend link for Chase checking. If you open an eligible account through it, the person who runs this site gets $50 from Chase, up to $500 a year. That money comes from Chase and does not reduce your bonus. When this site opened the link on December 8, 2026, the page showed no referrer's name.
+
+## Chase's own page pays more if more of your pay goes there
+
+Read on December 30, 2026: Chase has a second public offer for the same Total Checking account. It pays by the total of your direct deposits within 90 days, and it does not ask for a savings account. A referral link does not lead to it, and this site earns nothing from it.
+
+| Direct deposits within 90 days | What pays the most on Total Checking | With five paychecks in that time |
+|---|---|---|
+| $1,000 to $2,499 | $400, by referral link or on Chase's $400 page | $200 or more each |
+| $2,500 to $4,999 | $425, on [Chase's page for larger deposits](https://www.chase.com/personal/offers/checking-tier) | $500 or more each |
+| $5,000 to $9,999 | $600, same page | $1,000 or more each |
+| $10,000 or more | $900, same page | $2,000 or more each |
+
+Paid every two weeks, you have at least six paydays in 90 days. The table counts five, because the first one often comes before your employer has made the switch.
+
+**Choose before you open the account.** Chase gives one new-checking bonus every two years, so taking the $400 rules out the $900. Chase's page says the offer expires on January 27, 2027. Check that the page still shows the amount before you apply.
+
+Another $900 offer asks for more: a checking and a savings account opened together, with $15,000 of new money in the savings account within 30 days, kept there for 90 days. It is on [Chase's page for both accounts](https://www.chase.com/personal/offers/checking-and-savings).
 
 ## The two ways in, read December 8, 2026
 
@@ -11086,7 +11120,8 @@ A paycheck of $500 or more landing by direct deposit each month would both earn 
 
 ## Which route fits whom
 
-- **Total Checking only:** both routes paid $400 on the same terms when read on December 8, 2026. The public page has a stated end date of January 27, 2027; the referral page showed none.
+- **Total Checking, $2,500 or more of pay in 90 days:** Chase's page for larger deposits, in the table above.
+- **Total Checking, less than that:** the referral link and Chase's $400 page paid the same $400 on the same terms when read on December 8, 2026. The public page has a stated end date of January 27, 2027; the referral page showed none.
 - **No regular direct deposit:** only the referral page showed the $175 Secure Banking offer, which asks for transactions instead of a paycheck.
 - **$15,000 to move:** only the referral page showed the $650 Premier Plus offer.
 
@@ -11102,7 +11137,7 @@ Chase's card offers are a separate program with their own links: [Sapphire refer
 ## Quick answers
 
 **Is the Chase Total Checking bonus higher with a referral link?**
-No, not on December 8, 2026. Both the referral page and Chase's public offer page showed $400 after $1,000 of direct deposits within 90 days.
+No. On December 8, 2026 a referral link and Chase's $400 page paid the same. Read on December 30, 2026, another Chase page paid more for larger deposits: $425, $600 or $900 for $2,500, $5,000 or $10,000 of direct deposits within 90 days, without a savings account.
 
 **What does the Chase referral page offer that the public page did not?**
 On December 8, 2026 it also listed $175 on Secure Banking after 10 transactions in 90 days, and $650 on Premier Plus Checking after $15,000 of new money held 90 days.
@@ -11114,6 +11149,8 @@ The public offer page read December 8, 2026 said to open an account by January 2
 
 - [Chase: checking refer-a-friend page (this site's link)](https://www.chase.com/personal/offers/raf?key=3868272741)
 - [Chase: $400 Total Checking public offer page](https://account.chase.com/consumer/banking/seo/bonus-offer)
+- [Chase: Total Checking, bonus by the total of direct deposits](https://www.chase.com/personal/offers/checking-tier)
+- [Chase: checking and savings together](https://www.chase.com/personal/offers/checking-and-savings)
 - [Chase: Total Checking product page](https://www.chase.com/personal/checking/total-checking)
 
 ---
@@ -12488,6 +12525,8 @@ The cardholder earns bonus points from Chase for each friend approved through th
 
 The person sharing the link has a reason to want you to use it. You pay nothing extra, and your bonus is not reduced by theirs.
 
+From January 7, 2027, Chase pays the person who shares the link nothing if the friend already holds a Sapphire card, even if the friend applies for the other one. 10xTravel and InsideFlyer report it from Chase's referral terms. It changes only what the sharer gets.
+
 Referral points are generally treated as taxable income for the person who receives them. See [whether card bonuses are taxable](/are-credit-card-welcome-bonuses-taxable/).
 
 ## What a referral link does not do
@@ -12518,6 +12557,8 @@ You can apply, but the bonus may not be available if you held that card or earne
 
 ## Sources
 
+- [10xTravel: Chase restricts Sapphire referral bonuses](https://10xtravel.com/chase-restricts-sapphire-referral-bonuses/)
+- [InsideFlyer: Chase will limit Sapphire referral bonuses in January](https://www.insideflyer.com/posts/chase-will-limit-sapphire-referral-bonuses-in-january/)
 - [Chase: Sapphire Preferred card page](https://creditcards.chase.com/rewards-credit-cards/sapphire/preferred)
 - [Upgraded Points: Chase expands Sapphire referrals](https://upgradedpoints.com/news/chase-expands-sapphire-card-referral-program/)
 - [The Points Guy: Sapphire Preferred referral](https://thepointsguy.com/news/chase-sapphire-preferred-referral)
@@ -13395,7 +13436,7 @@ The Priority earns more Southwest points. Chase points can do more: they move to
 - **Family or group on one reservation:** a Southwest card. One trip for four saves $360 in bag fees.
 - **Wants a seat picked at booking or more legroom:** the Priority. The Plus and Premier open seat selection only within 48 hours of departure.
 - **Carry-on only, a few Southwest flights a year:** the Preferred. Without bags the Priority's $229 has to come back from 7,500 points and seat selection.
-- **Working toward the Companion Pass:** a Southwest card. Each one adds 10,000 qualifying points a year toward the 135,000 needed, and card spending counts.
+- **Working toward the Companion Pass:** a Southwest card. Each one adds 10,000 qualifying points a year toward the 135,000 needed, and card spending counts. New rules start January 1, 2027.
 - **Flies several airlines or wants trip insurance:** the Preferred, for its [travel insurance](/chase-sapphire-preferred-travel-insurance/) and wider partners.
 
 Whether points moved from Chase to Southwest count toward the Companion Pass is not confirmed in the sources read.
@@ -13423,6 +13464,7 @@ No lounge access is listed for the Sapphire Preferred or for the Southwest Prior
 ## Sources
 
 - [Chase: Southwest Rapid Rewards Priority card page](https://creditcards.chase.com/travel-credit-cards/southwest/priority)
+- [Southwest: Companion Pass changes for 2027](https://www.southwest.com/rapid-rewards/2027/companion-pass-changes/)
 - [The Points Guy: Southwest Priority review](https://thepointsguy.com/credit-cards/reviews/southwest-priority-credit-card-review/)
 - [The Points Guy: comparing Southwest credit cards](https://thepointsguy.com/credit-cards/airlines/southwest-airlines/comparing-southwest-credit-cards)
 - [One Mile at a Time: Southwest Priority review](https://onemileatatime.com/reviews/credit-cards/chase/southwest-priority/)
@@ -14546,6 +14588,18 @@ Before 2026 the credit was split by half-year.
 
 Chase's terms, read December 30, 2026, count the prepaid purchase and name no date for the stay. For The Edit, pay before 11:59 PM Eastern (8:59 PM Pacific) on December 31; a booking processed late can count for 2027's credit instead. The one-time $250 for select hotels takes purchases through December 31, 2026 and has no 2027 period. For that one a card guide, AskSebby, speaks of stays in 2026 (we saw this in a search result only), so ask Chase before you prepay.
 
+## Vacation homes count from January 1, 2027
+
+Chase adds more than 10,000 vacation homes to The Edit on January 1, 2027, and the credit works on them: up to $250 back per prepaid stay of two nights or more, within the same $500 a year.
+
+| | Two or three nights in a home | Four nights or more |
+|---|---|---|
+| Up to $250 back | Yes, if prepaid | Yes, if prepaid |
+| $150 to spend during the stay, early check-in and late checkout when available | No | Yes |
+| Breakfast for two, room upgrade | No | No |
+
+Two bookings in a row at the same home can each earn the credit, so four nights booked as two and two can use all $500. You then give up the $150, because each booking is too short for it. A home may ask for a longer stay than Chase does, and Points Boost does not work on these homes for now. (Chase's announcement for the homes and the nights; View from the Wing, which asked Chase, for bookings in a row. Both read December 30, 2026.)
+
 ## What comes with an Edit stay
 
 The Points Guy lists the on-property benefits as daily breakfast for two, a $100 property credit per booking, a room upgrade and early check-in or late checkout when available, and Wi-Fi where offered. Upgraded Points notes that back-to-back bookings at the same hotel get one set of benefits, not two.
@@ -14606,6 +14660,8 @@ Chase's terms go by the calendar year of the prepaid booking. One processed by D
 
 ## Sources
 
+- [Chase: 27 trips for 2027 and vacation homes in The Edit](https://media.chase.com/news/chase-travel-unveils-27-trips-to-take-in-2027)
+- [View from the Wing: vacation homes in The Edit](https://viewfromthewing.com/chase-adds-10000-vacation-homes-to-the-edit-in-2027-use-your-hotel-credits-but-no-points-boost/)
 - [Chase: Sapphire offer and benefit terms](https://www.chase.com/personal/credit-cards/offerdetails/chasesapphire)
 - [The Points Guy: stacking the Sapphire Reserve hotel credits](https://thepointsguy.com/credit-cards/stacking-chase-sapphire-reserve-hotel-credits-the-edit/)
 - [The Points Guy: Sapphire Reserve credit for The Edit](https://thepointsguy.com/credit-cards/chase-sapphire-reserve-the-edit-credit/)
@@ -14700,6 +14756,7 @@ Yes, both include a Priority Pass membership with 1,300+ lounges. Priority Pass 
 
 ## Sources
 
+- [Norte: card changes, Priority Pass guests on the Venture X](https://norteapp.io/blog/credit-card-changes)
 - [Chase: Sapphire Reserve card page](https://creditcards.chase.com/rewards-credit-cards/sapphire/reserve)
 - [Chase: Sapphire lounges](https://www.chase.com/sapphire-cards/lounges)
 - [Capital One: Venture X card page](https://www.capitalone.com/credit-cards/venture-x/)
@@ -15130,6 +15187,8 @@ On December 3, 2026, Chase's referral page offered $400 to a new Chase Total Che
 
 This page is information, not financial advice, and not tax advice. The button on this page is this site's own refer-a-friend link. If you open an eligible account through it, the person who runs this site gets $50 from Chase, up to $500 a year.
 
+If $2,500 or more of your pay will reach the account within 90 days, Chase's own page pays more than this link: $425, $600 or $900, read December 30, 2026, for accounts opened by January 27, 2027. The amounts are in [this table](/chase-checking-referral-link-vs-opening-directly/).
+
 ## The steps, as Chase's terms set them out
 
 1. Open a new Chase Total Checking account from the offer page. The account is subject to approval.
@@ -15145,7 +15204,7 @@ This page is information, not financial advice, and not tax advice. The button o
 | A pension paid electronically | Micro-deposits, the small amounts sent to verify an account |
 | Government benefits such as Social Security | |
 
-Chase's terms do not list other transfers, such as a move from your own account at another bank, as qualifying. This site has not confirmed whether any of those count, so the paycheck route is the one the terms describe.
+Chase's page for larger deposits, read December 30, 2026, also names transfers from your own accounts at another bank or broker among what does not count, and checks deposited at a branch or by phone.
 
 ## The monthly fee while you wait
 
@@ -20677,7 +20736,7 @@ This page is information, not financial advice.
 | Enrollment | Required; a card is mailed | Automatic since October 25, 2025; digital card in the Chase app |
 | Lounge visits | Unlimited | Unlimited |
 | Free guests | Two per visit, where the lounge takes guests | Two per visit |
-| Extra guests | Pay the Priority Pass guest fee; amount not confirmed | $27 each |
+| Extra guests | $35 each, $38 from January 6, 2027 | $27 each |
 | Priority Pass restaurants | Not included | Not included since July 1, 2024 |
 | Minute Suites, Be Relax spas, Gameway | Not included | Included (first hour at Minute Suites and Gameway) |
 | Authorized users | Each $195 additional Platinum cardholder can enroll in their own membership | Each $195 authorized user gets a membership with two guests |
@@ -20687,7 +20746,7 @@ Sources: The Points Guy (August 2026), Upgraded Points, AwardWallet (March 2026)
 
 ## Guests
 
-Both memberships let you bring two guests at no charge. On the Reserve, a third guest costs $27. On the Platinum, extra guests pay the fee Priority Pass sets; none of the pages read gave the amount.
+Both memberships let you bring two guests at no charge. On the Reserve, a third guest costs $27. On the Platinum, extra guests pay the fee Priority Pass sets: $35 each, and $38 from January 6, 2027, as Your Mileage May Vary reports from Priority Pass's email.
 
 A guest allowance is not a guarantee. Chase's terms say entry can be refused when a lounge is full, and The Points Guy notes that some lounges limit the hours they take Priority Pass members.
 
@@ -20744,6 +20803,7 @@ With the Amex Platinum, yes. With the Sapphire Reserve, enrollment has been auto
 
 ## Sources
 
+- [Your Mileage May Vary: Priority Pass guest fee from January 6, 2027](https://yourmileagemayvary.com/2026/12/01/amex-platinum-priority-pass-guest-fee/)
 - [The Points Guy: Amex Platinum lounge access](https://thepointsguy.com/credit-cards/american-express-platinum-lounge-access/)
 - [Upgraded Points: Amex Platinum vs. Sapphire Reserve lounge access](https://upgradedpoints.com/credit-cards/amex-platinum-vs-sapphire-reserve-lounge-access/)
 - [AwardWallet: Priority Pass guest policy](https://awardwallet.com/credit-cards/priority-pass-guest-policy/)

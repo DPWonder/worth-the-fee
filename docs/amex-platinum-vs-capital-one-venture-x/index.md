@@ -80,6 +80,7 @@ No. JetBlue is the only US airline partner. Amex points transfer to Delta.
 
 ## Sources
 
+- [Norte: card changes, Priority Pass guests on the Venture X](https://norteapp.io/blog/credit-card-changes)
 - [Capital One: Venture X card page](https://www.capitalone.com/credit-cards/venture-x/)
 - [The Points Guy: Capital One Venture X review](https://thepointsguy.com/credit-cards/reviews/capital-one-venture-x-card-review/)
 - [One Mile at a Time: Capital One Venture X review](https://onemileatatime.com/reviews/credit-cards/capital-one/capital-one-venture-x-card/)

@@ -56,6 +56,8 @@ The cardholder earns bonus points from Chase for each friend approved through th
 
 The person sharing the link has a reason to want you to use it. You pay nothing extra, and your bonus is not reduced by theirs.
 
+{{until:2027-01-06|From January 7, 2027, Chase pays|Since January 7, 2027, Chase pays}} the person who shares the link nothing if the friend already holds a Sapphire card, even if the friend applies for the other one. 10xTravel and InsideFlyer report it from Chase's referral terms. It changes only what the sharer gets.
+
 Referral points are generally treated as taxable income for the person who receives them. See [whether card bonuses are taxable](/are-credit-card-welcome-bonuses-taxable/).
 
 ## What a referral link does not do
@@ -86,6 +88,8 @@ You can apply, but the bonus may not be available if you held that card or earne
 
 ## Sources
 
+- [10xTravel: Chase restricts Sapphire referral bonuses](https://10xtravel.com/chase-restricts-sapphire-referral-bonuses/)
+- [InsideFlyer: Chase will limit Sapphire referral bonuses in January](https://www.insideflyer.com/posts/chase-will-limit-sapphire-referral-bonuses-in-january/)
 - [Chase: Sapphire Preferred card page](https://creditcards.chase.com/rewards-credit-cards/sapphire/preferred)
 - [Upgraded Points: Chase expands Sapphire referrals](https://upgradedpoints.com/news/chase-expands-sapphire-card-referral-program/)
 - [The Points Guy: Sapphire Preferred referral](https://thepointsguy.com/news/chase-sapphire-preferred-referral)

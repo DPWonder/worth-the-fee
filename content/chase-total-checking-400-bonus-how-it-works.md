@@ -11,6 +11,8 @@ On December 3, 2026, Chase's referral page offered $400 to a new Chase Total Che
 
 This page is information, not financial advice, and not tax advice. The button on this page is this site's own refer-a-friend link. If you open an eligible account through it, the person who runs this site gets $50 from Chase, up to $500 a year.
 
+If $2,500 or more of your pay will reach the account within 90 days, Chase's own page pays more than this link: $425, $600 or $900, read December 30, 2026{{until:2027-01-27|, for accounts opened by January 27, 2027|, an offer that ended on January 27, 2027}}. The amounts are in [this table](/chase-checking-referral-link-vs-opening-directly/).
+
 ## The steps, as Chase's terms set them out
 
 1. Open a new Chase Total Checking account from the offer page. The account is subject to approval.
@@ -26,7 +28,7 @@ This page is information, not financial advice, and not tax advice. The button o
 | A pension paid electronically | Micro-deposits, the small amounts sent to verify an account |
 | Government benefits such as Social Security | |
 
-Chase's terms do not list other transfers, such as a move from your own account at another bank, as qualifying. This site has not confirmed whether any of those count, so the paycheck route is the one the terms describe.
+Chase's page for larger deposits, read December 30, 2026, also names transfers from your own accounts at another bank or broker among what does not count, and checks deposited at a branch or by phone.
 
 ## The monthly fee while you wait
 

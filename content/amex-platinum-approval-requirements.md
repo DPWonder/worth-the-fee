@@ -24,6 +24,18 @@ Upgraded Points puts it plainly: "American Express does not disclose a minimum c
 
 The sources disagree on a number, and none of them is the issuer. CNBC Select notes that good credit does not guarantee approval.
 
+## If you have little or no income of your own
+
+A card company must look at whether you can make the payments, from income or assets and from what you already owe. Whose income it may count depends on your age. This is the federal rule for credit cards, not a promise from Amex.
+
+| You are | What the card company may count |
+|---|---|
+| 21 or older, and you share a spouse's or partner's income | That income too, if you can reasonably expect to have access to it |
+| 21 or older, and nobody shares income with you | Your own income and assets |
+| Under 21 | Your own ability to pay, or a cosigner who is 21 or older |
+
+The rule lets a card company count shared income. It does not require it to, and this site has not found a public statement by Amex on how it decides. Enter only income you can really use. (Consumer Financial Protection Bureau, April 29, 2013, and Regulation Z, section 1026.51, read December 30, 2026.)
+
 ## What else Amex looks at
 
 A score is one input. Guides and Amex's own card agreement name others:
@@ -99,6 +111,8 @@ Not under Apply With Confidence. Amex runs a soft check first, and a hard inquir
 
 ## Sources
 
+- [CFPB: shared income on credit card applications, April 29, 2013](https://www.consumerfinance.gov/archive/newsroom/the-cfpb-amends-card-act-rule-to-make-it-easier-for-stay-at-home-spouses-and-partners-to-get-credit-cards/)
+- [Regulation Z, section 1026.51: ability to pay](https://www.law.cornell.edu/cfr/text/12/1026.51)
 - [American Express: Platinum Card page, welcome offer last read {{amexpub:amexday}}](https://www.americanexpress.com/us/credit-cards/card/platinum/)
 - [Upgraded Points: Amex Platinum credit score requirements](https://upgradedpoints.com/credit-cards/reviews/american-express-platinum-card/credit-score-requirements/)
 - [CNBC Select: Amex Platinum credit score](https://www.cnbc.com/select/amex-platinum-credit-score/)

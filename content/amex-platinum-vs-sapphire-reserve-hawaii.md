@@ -27,7 +27,7 @@ Welcome offers change and vary by person. Amex words its offer "as high as", so 
 
 ## How the credits fit one trip
 
-The Amex hotel credit is split by half-year. One trip can use only one $300 half unless you book a second stay in the other half. The Hotel Collection and Airbnb Luxe need two nights.
+The Amex hotel credit is split by half-year. One trip can use only one $300 half unless you book a second stay in the other half. {{until:2026-12-31|The Hotel Collection and Airbnb Luxe need two nights, and Fine Hotels + Resorts will too from January 1, 2027.|The booking has to be for two nights or more at all three: Fine Hotels + Resorts, The Hotel Collection and Airbnb Luxe.}}
 
 The Reserve's hotel credit is $250 per stay. One Hawaii trip with two separate hotel stays of two nights or more, both at The Edit hotels, could use all $500. One stay uses $250.
 

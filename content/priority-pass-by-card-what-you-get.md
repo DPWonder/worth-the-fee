@@ -19,7 +19,7 @@ This page is information, not financial advice.
 | Enrollment | Required; a card is mailed | Automatic since October 25, 2025; digital card in the Chase app |
 | Lounge visits | Unlimited | Unlimited |
 | Free guests | Two per visit, where the lounge takes guests | Two per visit |
-| Extra guests | Pay the Priority Pass guest fee; amount not confirmed | $27 each |
+| Extra guests | {{until:2027-01-05|$35 each, $38 from January 6, 2027|$38 each}} | $27 each |
 | Priority Pass restaurants | Not included | Not included since July 1, 2024 |
 | Minute Suites, Be Relax spas, Gameway | Not included | Included (first hour at Minute Suites and Gameway) |
 | Authorized users | Each $195 additional Platinum cardholder can enroll in their own membership | Each $195 authorized user gets a membership with two guests |
@@ -29,7 +29,7 @@ Sources: The Points Guy (August 2026), Upgraded Points, AwardWallet (March 2026)
 
 ## Guests
 
-Both memberships let you bring two guests at no charge. On the Reserve, a third guest costs $27. On the Platinum, extra guests pay the fee Priority Pass sets; none of the pages read gave the amount.
+Both memberships let you bring two guests at no charge. On the Reserve, a third guest costs $27. On the Platinum, extra guests pay the fee Priority Pass sets: {{until:2027-01-05|$35 each, and $38 from January 6, 2027|$38 each since January 6, 2027}}, as Your Mileage May Vary reports from Priority Pass's email.
 
 A guest allowance is not a guarantee. Chase's terms say entry can be refused when a lounge is full, and The Points Guy notes that some lounges limit the hours they take Priority Pass members.
 
@@ -86,6 +86,7 @@ With the Amex Platinum, yes. With the Sapphire Reserve, enrollment has been auto
 
 ## Sources
 
+- [Your Mileage May Vary: Priority Pass guest fee from January 6, 2027](https://yourmileagemayvary.com/2026/12/01/amex-platinum-priority-pass-guest-fee/)
 - [The Points Guy: Amex Platinum lounge access](https://thepointsguy.com/credit-cards/american-express-platinum-lounge-access/)
 - [Upgraded Points: Amex Platinum vs. Sapphire Reserve lounge access](https://upgradedpoints.com/credit-cards/amex-platinum-vs-sapphire-reserve-lounge-access/)
 - [AwardWallet: Priority Pass guest policy](https://awardwallet.com/credit-cards/priority-pass-guest-policy/)

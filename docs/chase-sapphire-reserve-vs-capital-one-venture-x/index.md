@@ -83,6 +83,7 @@ Yes, both include a Priority Pass membership with 1,300+ lounges. Priority Pass 
 
 ## Sources
 
+- [Norte: card changes, Priority Pass guests on the Venture X](https://norteapp.io/blog/credit-card-changes)
 - [Chase: Sapphire Reserve card page](https://creditcards.chase.com/rewards-credit-cards/sapphire/reserve)
 - [Chase: Sapphire lounges](https://www.chase.com/sapphire-cards/lounges)
 - [Capital One: Venture X card page](https://www.capitalone.com/credit-cards/venture-x/)

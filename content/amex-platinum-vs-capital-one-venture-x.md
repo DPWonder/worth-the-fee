@@ -23,7 +23,7 @@ This page is information, not financial advice. Terms change, so check each issu
 | Hotels | 5x prepaid through Amex Travel | 10x through Capital One Travel, 2x direct |
 | Everything else | 1x | 2x |
 | Lounges | Centurion Lounges, 10 Delta Sky Club visits a year, Priority Pass, Escape, Plaza Premium | Capital One Lounges and Landings (seven airports), 1,300+ Priority Pass lounges |
-| Lounge guests | Centurion $50 each; two free at Priority Pass | $45 per adult at Capital One Lounges, $35 at Priority Pass |
+| Lounge guests | Centurion $50 each; two free at Priority Pass | $45 per adult at Capital One Lounges, {{until:2027-01-05|$35|$38}} at Priority Pass |
 | Transfer partners | About 16 airlines, Delta included, plus Hilton, Marriott, Choice | 15+ programs; JetBlue is the only US airline |
 
 All credit amounts are "up to" figures. Most Platinum credits need enrollment, and unused amounts do not carry over.
@@ -83,6 +83,7 @@ No. JetBlue is the only US airline partner. Amex points transfer to Delta.
 
 ## Sources
 
+- [Norte: card changes, Priority Pass guests on the Venture X](https://norteapp.io/blog/credit-card-changes)
 - [Capital One: Venture X card page](https://www.capitalone.com/credit-cards/venture-x/)
 - [The Points Guy: Capital One Venture X review](https://thepointsguy.com/credit-cards/reviews/capital-one-venture-x-card-review/)
 - [One Mile at a Time: Capital One Venture X review](https://onemileatatime.com/reviews/credit-cards/capital-one/capital-one-venture-x-card/)
