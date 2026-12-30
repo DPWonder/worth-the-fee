@@ -21,7 +21,7 @@ The ones you can use from home stand first. Where no hour is given, none is conf
 
 {{ends2026}}
 
-Most need enrollment or activation first; for Uber Cash, add the card to your Uber account. A purchase processed late can count for January. For the Oura Ring credit the last day is not confirmed. Older lists still name the Platinum's Saks credit: it ended June 30, 2026. Buying something only to use up a credit is still spending.
+Most need enrollment or activation first; for Uber Cash, add the card to your Uber account. A purchase processed late can count for January. The Oura Ring credit (up to $200) runs by calendar year too, by AskSebby and AwardWallet. Older lists still name the Platinum's Saks credit: it ended June 30, 2026. Buying something only to use up a credit is still spending.
 
 All of them, with what counts: [Amex Platinum](/amex-platinum-credits-real-value/), [Amex Gold](/amex-gold-card-worth-the-fee/), [Sapphire Reserve](/chase-sapphire-reserve-credits-real-value/).
 
@@ -60,9 +60,9 @@ The hour differs: 11:59 PM Hawaii time for Uber Cash, Eastern for the Reserve's 
 | Equinox | $300 | Yearly | December 31 |
 | CLEAR+ membership | $219 | Yearly | December 31 |
 | Uber One membership | $120 | Yearly | December 31 |
-| Oura Ring | $200 | Yearly | Day not confirmed |
+| Oura Ring | $200 | Yearly | December 31 |
 
-No source we read names the day for Walmart+ or settles it for the Oura Ring.
+No source we read names the day for Walmart+. For the Oura Ring it comes from AskSebby and AwardWallet, not from Amex.
 
 To do in January:
 
@@ -127,6 +127,7 @@ No, it follows your account anniversary. The Points Guy reports one exception: a
 - [American Express: Platinum Card](https://www.americanexpress.com/us/credit-cards/card/platinum/)
 - [Uber: American Express benefit terms](https://www.uber.com/us/en/u/amex/)
 - [Upgraded Points: Amex Platinum benefits](https://upgradedpoints.com/credit-cards/reviews/american-express-platinum-card/benefits/)
+- [AskSebby: when each Platinum credit resets](https://www.asksebby.com/articles/best-time-apply-amex-platinum)
 - [AwardWallet: Amex Platinum Oura Ring credit](https://awardwallet.com/credit-cards/amex-membership-rewards/amex-platinum-oura-ring-credit/)
 - [The Points Guy: Walmart+ and the Amex Platinum](https://thepointsguy.com/credit-cards/american-express/walmart-plus-amex-platinum)
 - [The Points Guy: Amex Gold Card review](https://thepointsguy.com/credit-cards/reviews/amex-gold-card-review/)

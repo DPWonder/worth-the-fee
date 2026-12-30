@@ -21,7 +21,7 @@ This page is information, not financial advice.
 | Does not pay for | Oura membership, chargers and accessories, warranties, gift cards, rings from other retailers | Spa services, personal training, day passes, the Equinox shop |
 | Unused amount | Lost | Lost on December 31 |
 
-Both are charged in full to the Platinum Card first. The money comes back as a statement credit. Upgraded Points reports the Oura credit usually appears within 48 hours. Amex's terms allow up to 8 weeks.
+Both are charged in full to the Platinum Card first. The money comes back as a statement credit. Both run by calendar year: AskSebby (November 2026) names January 1 for the Oura credit, and AwardWallet says once per calendar year. Upgraded Points reports the Oura credit usually appears within 48 hours. Amex's terms allow up to 8 weeks.
 
 ## The Oura sums
 
@@ -76,7 +76,6 @@ The card also lists up to $300 back on a SoulCycle at-home bike, which costs $2,
 ## Not confirmed
 
 - Whether additional cardholders share the one Oura credit. The Equinox credit is one per account.
-- Whether the Oura credit resets on January 1 or on another date. AwardWallet describes it as once per calendar year; Upgraded Points calls it an annual credit and gives no reset date.
 
 ## Who should skip it
 
@@ -105,5 +104,6 @@ No. Rings start at $349 plus tax, so at least $149 is left to pay after the $200
 - [Upgraded Points: Amex Platinum Oura Ring credit](https://upgradedpoints.com/credit-cards/reviews/american-express-platinum-card/oura-ring-credit/)
 - [Upgraded Points: Amex Platinum Equinox credit](https://upgradedpoints.com/credit-cards/reviews/american-express-platinum-card/equinox-credit/)
 - [The Points Guy: Amex Platinum fitness benefits](https://thepointsguy.com/credit-cards/amex-platinum-fitness-benefits/)
+- [AskSebby: when each Platinum credit resets](https://www.asksebby.com/articles/best-time-apply-amex-platinum)
 - [AwardWallet: Amex Platinum Oura Ring credit](https://awardwallet.com/credit-cards/amex-membership-rewards/amex-platinum-oura-ring-credit/)
 - [AwardWallet: Amex Platinum Equinox credit](https://awardwallet.com/credit-cards/amex-membership-rewards/amex-platinum-equinox-credit/)
