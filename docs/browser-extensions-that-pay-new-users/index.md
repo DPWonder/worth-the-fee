@@ -40,7 +40,7 @@ A link can open this page with a device already chosen: [itsworththefee.com/brow
 
 The two Rakuten offers cannot be combined. For the same $50, the one through a member's link asks for less: $50 of purchases within 90 days, against three purchases of $25 or more within 30 days and the extension. [How the two differ](/rakuten-50-extension-bonus-3-purchases/). Some new visitors are shown $100 instead, for the extension and three purchases of $35 or more within 45 days (terms read December 23, 2026): [who gets it](/is-there-a-100-rakuten-sign-up-bonus/).
 
-Over since December 14, 2026: the shopping portals of United, Southwest, American, Delta and Alaska's Atmos paid 1,000 to 1,500 miles or points for a first installation and a $25 purchase. PayPal Honey leaves Firefox on December 30, 2026: [what works there instead](/paypal-honey-firefox-december-30-2026/). Named no joining bonus when we read their pages: PayPal Honey (December 22, 2026) and Microsoft Cashback (December 21, 2026).
+Over since December 14, 2026: the shopping portals of United, Southwest, American, Delta and Alaska's Atmos paid 1,000 to 1,500 miles or points for a first installation and a $25 purchase. PayPal Honey left Firefox on December 30, 2026: [what works there instead](/paypal-honey-firefox-december-30-2026/). Named no joining bonus when we read their pages: PayPal Honey (December 22, 2026) and Microsoft Cashback (December 21, 2026).
 
 ## What each one reads
 

@@ -14,7 +14,7 @@ This page is information, not financial advice, and not a suggestion to open an 
 |---|---|---|
 | Amount on December 29, 5:14 PM Pacific | $75 | Rakuten's SoFi Banking page |
 | Amount on December 29, 9:03 PM Pacific (12:03 AM Eastern on December 30) | $400, "was $75" | Rakuten's SoFi Banking page |
-| How long | December 30 only | Reported on December 27 by Doctor of Credit and Points Path; Rakuten's page names no end |
+| How long | December 30 only | Reported on December 27 by Doctor of Credit and Points Path; Rakuten's page names no end for the $400 |
 | As points instead | 40,000 Amex points; or 40,000 Bilt points with Silver status or higher, 20,000 without | Points Path |
 | Who can get it | People who never opened a SoFi Checking and Savings account; once per Rakuten account | Rakuten's terms |
 | First direct deposit | $500 or more, within 45 days of the click | Rakuten's terms |
@@ -57,6 +57,8 @@ A bonus for opening a bank account is [generally taxable income](/are-credit-car
 4. **Give your payroll office the new account,** and note February 12.
 
 **It may end at 9 PM Pacific on December 30.** Rakuten names no hour. It showed $75 at 5:36 PM Pacific on December 29 and $400 at 9:03 PM, three minutes after midnight in the East. If its day follows Eastern time, it ends at midnight there. That is our conclusion, not Rakuten's word.
+
+**"ENDS TOMORROW" on Rakuten's page is no reason to wait.** At 12:04 AM Pacific on December 30 the $400 was still there, and two coupon lines below it carried that label. On other store pages we have seen such labels belong to the coupon line, not to the cash back rate, and both reports of this offer name December 30 alone. So do not count on December 31.
 
 
 ## Does it bring the $50 for new Rakuten members too?

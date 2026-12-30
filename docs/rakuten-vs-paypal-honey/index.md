@@ -8,7 +8,7 @@ Rakuten vs Honey, for somebody new to both in December 2026: Rakuten gives $50 a
 
 This page is information, not financial advice.
 
-Honey's extension ends on Firefox on December 30, 2026: [what PayPal says, and what runs there instead](/paypal-honey-firefox-december-30-2026/).
+Honey's extension ended on Firefox on December 30, 2026: [what PayPal says, and what runs there instead](/paypal-honey-firefox-december-30-2026/).
 
 ## What each gives a new member
 

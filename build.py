@@ -19,6 +19,7 @@ import extras_fsa
 import extras_gift
 import terms_seen
 import extras_payday
+import extras_spanish
 import extras_offers
 import extras_exclusions
 import extras_thresholds
@@ -893,6 +894,7 @@ def bonus_tokens(text, where=""):
         _RKBONUS["newyear"] = (f"Rakuten has not said yet. Its page, read {long(last)}, gives the {now} to people who join through {long(said(ends))}. From January 1, 2027 whatever "
                                f"that page then shows counts: it is read that night and printed here." + (f" The {now} has outlived its last day {word(len(gone))} times in a row." if now == "$50" else ""))
         _RKBONUS.update(next_terms.tokens())
+        _RKBONUS["_gone"] = tuple(gone)   # for the page in Spanish (extras_spanish.py)
         _RKBONUS["_last"] = (said(ends).isoformat(), long(said(ends)), long(last), said(ends) < last)
 
     def one(m):
@@ -1076,6 +1078,7 @@ def live_tokens(text, where=""):
     text = terms_seen.tokens(text)   # the newest morning on which a store's terms were still the text a person compared with the page (owner 2026-12-23)
     text = item_tokens(chase_tokens(amex_tokens(until_tokens(text, where), where), where), where)
     text = bonus_tokens(card_tokens(wait_tokens(bf_tokens(text, where), where), where), where)
+    text = extras_spanish.tokens(text, where)   # the page in Spanish: the offer, its last day and the days of payment in its own words (owner 2026-12-29)
     text = payday_tokens(raises.fill(text, where))   # owner 2026-12-21: how long raised rates last, counted from every morning's reading
 
     def one(m):
@@ -3423,7 +3426,7 @@ def parse(path):
     body = live_tokens(re.sub(r"^# .*\n+", "", m.group(2).strip()), path.name)
     # owner 2026-12-21: the bonus history is as fresh as the morning's reading of Rakuten's page. Not a page that says "checked_by: hand":
     # there one row fills itself and the rest was read by a person on the day named (Microsoft Cashback vs Rakuten).
-    if "{{rkbonus:" in m.group(2) and meta.get("checked_by") != "hand":
+    if ("{{rkbonus:" in m.group(2) or "{{es:" in m.group(2)) and meta.get("checked_by") != "hand":
         meta["checked"] = max(str(meta.get("checked") or ""), _RKBONUS["iso"])
     if "{{cos_counts}}" in body:   # owner 2026-12-08 (D2): today's Rakuten vs Capital One Shopping store count
         body = body.replace("{{cos_counts}}", extras_cos.lead_counts())
@@ -3440,7 +3443,7 @@ def parse(path):
 
 
 def faq_pairs(body):
-    m = re.search(r"^## Quick answers\s*\n(.*?)(?=^## |\Z)", body, re.S | re.M)
+    m = re.search(r"^## (?:Quick answers|Preguntas rápidas)\s*\n(.*?)(?=^## |\Z)", body, re.S | re.M)
     if not m:
         return []
     block = m.group(1).strip()
@@ -4473,6 +4476,8 @@ def season_line(path):
         links.append(f'<a href="{BASE}rakuten-valentines-day-flowers-chocolate-cash-back-2027/">Valentine\'s Day flowers (Sunday, February 14)</a>')
     if not links:
         return ""
+    if not path:   # owner 2026-12-29: the page in Spanish, at the end of this line on the home page only
+        links += extras_spanish.home_link(BASE)
     return f'<div class="wrap narrow"><p class="bridge"><strong>{"Dates ahead" if today <= "2026-12-26" else "Dates"}:</strong> {"; ".join(links)}.</p></div>'
 
 
@@ -4944,7 +4949,7 @@ def google_keep(slug):
 # Owner 2026-12-28: pages rewritten for something that is about to be asked. The list of opened pages cannot know them yet, and a page closed to Google stands
 # neither in the sitemap nor in the addresses handed to Bing one by one (bing-submit.py). Out again when nobody has opened them by March 1. Undo: empty this set.
 GOOGLE_OPEN = {"rakuten-sofi-400-december-30-2026", "rakuten-sign-up-bonus-january-2027", "rakuten-turbotax-cash-back-how-it-works", "sign-up-bonus-no-bank-account-no-credit-check",
-               "card-credits-checklist-2027", "trip-cash-back-hotel-car-tours"}
+               "card-credits-checklist-2027", "trip-cash-back-hotel-car-tours", "bono-de-rakuten-50-dolares"}
 # Owner 2026-12-21 (the owner's order for every project, passed on by the operator: prune thin pages Google does not index): every page with
 # "referral" or "sign-up-bonus" in its address was let off the 28-day test below, so these near-copies stayed open to Google. Nobody
 # opened them from Nov 23 to Dec 20 (Google Analytics, any view), no assistant named them in our readings, and Google showed each under
@@ -6221,7 +6226,7 @@ def build():
     for extra in (ROOT / "static").glob("*") if (ROOT / "static").exists() else []:
         shutil.copy(extra, OUT / extra.name)
 
-    pages = [parse(p) for p in sorted((ROOT / "content").glob("*.md"))]
+    pages, spanish = extras_spanish.apart([parse(p) for p in sorted((ROOT / "content").glob("*.md"))])   # the page in Spanish is in no card, count or list of the others
     release_store_pages()
     for p in pages:
         # rates.py writes this table and links only stores that have a slug of their own; link the released generated pages too
@@ -6431,6 +6436,8 @@ def build():
                               else amex_join(AMEX_LINK_PAGE, " This page is information, not financial advice.") if key == "amex" and AMEX_FIRST else "").partition('<p class="fine member">')
         if key == "amex":
             hubnote += amex_december_html(button=False)
+        if key == "rakuten" and spanish:
+            hubnote += extras_spanish.hub_note(BASE)
         lead = sum(1 for p in items if any(re.fullmatch(s, p["slug"]) for s in MORE_HUB_FIRST)) if key == "more" and MORE_FIRST else 0
         content = (f'<div class="wrap"><section class="hubhead"><p class="eyebrow">Topic</p><h1>{esc(t["label"])}</h1>'
                    f'<p class="lede">{esc(t["blurb"])}</p>{join}{hubnote}{daily}{line}{member}</section>'
@@ -6444,7 +6451,7 @@ def build():
         f"<item><title>{esc(p['title'])}</title><link>{SITE}{p['slug']}/</link><guid>{SITE}{p['slug']}/</guid>"
         f"<description>{esc(p['description'])}</description>"
         f"<pubDate>{date.fromisoformat(p.get('checked', today)).strftime('%a, %d %b %Y')} 00:00:00 GMT</pubDate></item>\n"
-        for p in newest[:30])
+        for p in spanish + newest[:30])   # one more, so that it takes no other page's place
     # the newest-pages RSS feed lives at rss.xml; feed.xml is the Atom feed of daily rate changes (changes_feed)
     write("rss.xml", f'<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0"><channel><title>{NAME}</title>'
                       f"<link>{SITE}</link><description>{esc(TAGLINE)}</description>\n{items}</channel></rss>\n")
@@ -6813,7 +6820,7 @@ b.addEventListener('click',function(){{try{{localStorage.setItem('wtf_noga','1')
     statics += extras_data.write_fact_sheet(write, layout, NAME, SITE, BASE, DOMAIN, EMAIL, CC_BY, CREDIT, LINKS)   # /ai-facts/, and /data/ for the sitemap
     write_open_data()
     moved = static_lastmod(statics, before, today)
-    urls = [(u, moved.get(u, today)) for u in statics] + [(p["slug"] + "/", page_lastmod(p, today)) for p in pages]
+    urls = [(u, moved.get(u, today)) for u in statics] + [(p["slug"] + "/", page_lastmod(p, today)) for p in pages + spanish]
     urls += [(sl + "/", r[2]) for _, sl, r in stores]
     # A page closed to Google (googlebot noindex) or to everyone is left out of the sitemap: listing it there tells Google
     # "crawl this" and "do not index this" at once (outside audit 7, 2026-12-05: 169 of 568 sitemap URLs were closed pages).
@@ -6990,6 +6997,7 @@ b.addEventListener('click',function(){{try{{localStorage.setItem('wtf_noga','1')
     print(f"Other cards behind the Amex link: {extras_amexback.place()}")
     print(f"The last day, kept by the reader: {extras_lastday.place()}")
     print(f"First order: {extras_firstorder.place()}")   # last: it only adds one script to pages that carry a Rakuten button
+    print(f"In Spanish: {extras_spanish.place(spanish)}")   # after every step that adds a box to all pages: its boxes are its own
     # the pages whose built HTML differs from the copy last published: the only ones search engines are told about
     changed = [u for u, _ in urls if before.get(u + "index.html") != _blob_id((OUT / u / "index.html").read_bytes())]
     # Owner 2026-12-22: a script or style that sits in every page is not news. Its repair would have told Bing and IndexNow that

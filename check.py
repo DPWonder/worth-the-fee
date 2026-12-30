@@ -5,6 +5,7 @@ import sys
 from pathlib import Path
 
 import extras_joined
+import extras_spanish
 import next_terms
 from build import CATEGORIES, GENERATED, LINKS, TOPICS, faq_pairs, parse
 
@@ -19,6 +20,9 @@ problems = []
 waits = extras_joined.waiting(parse)   # the page on January 2027 in content-next/ is held to the same rules (2026-12-23), as a warning until it is live
 for p in pages + waits:
     s, body = p["slug"], p["body"]
+    # the page in Spanish keeps the same rules in its own words (owner 2026-12-29): "cheque" is the right word there, and its title, description and opening name the last day to join
+    es = p.get("lang") == extras_spanish.LANG
+    sources, advice = ("## Fuentes", "no asesoría financiera") if es else ("## Sources", "not financial advice")
 
     def bad(msg):
         problems.append(f"{s}: {msg}")
@@ -40,13 +44,13 @@ for p in pages + waits:
     if (words < 430 or words > most) and s != "rakuten-cash-back-rates-today-by-store":
         bad(f"{words} words")
     # strip source list and link targets before word checks
-    main = body.split("## Sources")[0]
+    main = body.split(sources)[0]
     text = re.sub(r"\]\([^)]*\)", "]", main)
     text = re.sub(r"\bBest (Buy|Offer|Western)\b", "STORE", text)
     for m in re.finditer(HYPE, text, re.I):
         ctx = text[max(0, m.start() - 30):m.end() + 20].replace("\n", " ")
         bad(f"hype word '{m.group(0)}' in: …{ctx}…")
-    for m in re.finditer(BRITISH, text, re.I):
+    for m in re.finditer(BRITISH, text.replace("cheque", "") if es else text, re.I):
         bad(f"British spelling '{m.group(0)}'")
     # Added 2026-12-03 (widened the same day to every Rakuten page): a Rakuten page may write its own button's link out in full, right under the disclosure,
     # because ChatGPT quotes "public referral links" written on a page and cannot see the /go/ redirect (robots-blocked).
@@ -56,13 +60,13 @@ for p in pages + waits:
         bad("call to action in body")
     if re.search(r"\b(I|we) (tested|tried|used|recommend)\b", text):
         bad("first-person claim")
-    if "## Sources" not in body:
+    if sources not in body:
         bad("no Sources section")
-    elif len(re.findall(r"\]\(https?://", body.split("## Sources")[1])) < 2:
+    elif len(re.findall(r"\]\(https?://", body.split(sources)[1])) < 2:
         bad("fewer than 2 sources")
     if len(faq_pairs(body)) != 3:
         bad(f"{len(faq_pairs(body))} quick answers parsed")
-    if "not financial advice" not in body:
+    if advice not in body:
         bad("no advice disclaimer")
     for target in re.findall(r"\]\((/[^)#]*)\)", body):
         t = target.split("?")[0].strip("/")   # a look-up opened on one store (?store=Dyson) is the page itself
@@ -73,6 +77,10 @@ for p in pages + waits:
     first = body.split("\n\n", 1)[0]
     if first.startswith("#") or len(first.split()) < 12:
         bad("first paragraph is not a standalone answer")
+    if es and extras_spanish.facts()["open"]:
+        for where, t in (("description", p["description"]), ("first paragraph", first)):
+            if f"hasta el {extras_spanish.day(extras_spanish.facts()['end'])}" not in t:
+                bad(f"the {where} does not name the last day to join")
 
 # Owner 2026-12-22: eight pages called a typed rate "today's". /rakuten-cash-back-if-you-return-a-gift/ said "a $200 Kate Spade gift at today's 10%"
 # on a day the store paid 2%. A rate that is called today's fills itself in ({{rate:Store}}, {{bfrate:Store}}, {{earnrows:100|...}}) or carries its day instead.

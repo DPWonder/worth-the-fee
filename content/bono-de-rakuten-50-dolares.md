@@ -1,0 +1,104 @@
+---
+title: "{{es:title}}"
+heading: "{{es:heading}}"
+slug: bono-de-rakuten-50-dolares
+lang: es-US
+description: "{{es:description}}"
+topic: rakuten
+cta: rakuten
+checked: 2026-12-29
+others: 2026-12-23
+---
+
+{{es:first}}
+
+{{es:extended}}
+
+El botón de esta página es nuestro propio enlace de referido: si te unes con él y cumples los requisitos, la persona que maneja este sitio también recibe {{es:ours}} de Rakuten. Por eso te conviene comparar lo que dice aquí con las páginas de Rakuten, que están al final. Esta página es información, no asesoría financiera, y trata solo de Rakuten en Estados Unidos (rakuten.com).
+
+**¿Te mandó su enlace un familiar o un amigo?** Sirve igual: la oferta para ti es la misma, y el bono por invitarte es para esa persona, no para nosotros.
+
+## Qué tienes que hacer
+
+1. **Únete con el enlace de un miembro**, o elige «Did someone refer you?» (¿alguien te refirió?), al final del formulario, y escribe el correo electrónico que ese miembro usa en Rakuten. Es gratis y sin tarjeta: la cuenta se crea con un correo y una contraseña.
+2. **Junta {{es:spend}} en compras que califican**, en uno o varios pedidos. Empieza siempre en el sitio, la app o la extensión de Rakuten para el navegador, y paga en la misma ventana que se abrió.
+3. **Paga tú y quédate con lo que compraste.** Un pedido que paga otra persona, o que devuelves, cambias o cancelas, no cuenta.
+
+## Hasta cuándo puedes unirte
+
+{{es:until}}
+
+{{es:record}}
+
+## Cuándo te pagan
+
+| Paso | Cuánto tarda, según Rakuten |
+|---|---|
+| Haces las compras | Dentro de {{es:window}} desde que te unes |
+| La tienda confirma el pedido; el bono se confirma al mismo tiempo que el cash back | Por lo general, de 3 a 14 semanas; en viajes, de 45 a 120 días después de completar la reserva |
+| Sale el pago | El siguiente 15 de febrero, 15 de mayo, 15 de agosto o 15 de noviembre |
+| Saldo mínimo para cobrar | $5 |
+
+{{es:payday}} No está confirmado que Rakuten pague un bono de referido antes de esas fechas. Elige en tu cuenta cómo quieres cobrar: PayPal y cheque piden una dirección postal.
+
+## Qué compras no cuentan
+
+- Los pedidos de Amazon.com (la única excepción es music.amazon.com).
+- La mayoría de las tarjetas de regalo que compras. En {{gift:n}} tiendas tampoco cuenta lo que pagas con una tarjeta de regalo.
+- Los pedidos por teléfono, por chat o con servicio al cliente.
+- Las compras en una tienda que ese día no da cash back.
+- Lo que compras después de los {{es:window}}.
+
+Un cupón que no aparece en Rakuten, otra extensión de cupones, un bloqueador de anuncios o una VPN pueden hacer que tu pedido no se registre.
+
+## Hay más de una oferta: mira cuál tienes en pantalla
+
+| Dónde te registras | Bono | Qué piden |
+|---|---|---|
+| Con el enlace de un miembro (oferta consultada el {{es:day}}) | {{es:now}} | Juntar {{es:spend}} en compras que califican dentro de {{es:window}}. No hace falta instalar la extensión |
+| En rakuten.com/50 (oferta consultada el {{es:others}}) | $50 | Instalar la extensión y hacer 3 compras que califican, de $25 o más cada una, en 30 días (su centro de ayuda dice 45) |
+| En las páginas de tiendas de Rakuten, sin enlace (oferta consultada el {{es:others}}) | $10 | Juntar $25 en compras que califican dentro de 90 días |
+| Solo si Rakuten te la muestra (oferta consultada el 23 de diciembre de 2026) | $100 | Instalar la extensión y hacer 3 compras que califican, de $35 o más cada una, en 45 días |
+
+No se suman: te toca una sola. Si en otra página lees otra cantidad, mira de qué fecha es, porque Rakuten cambia el bono.
+
+## Palabras en inglés que vas a ver
+
+| Dice | Quiere decir |
+|---|---|
+| Did someone refer you? | ¿Alguien te refirió? Ahí va el correo de quien te invitó, si no usas su enlace |
+| New member | Miembro nuevo: nunca tuvo cuenta de Rakuten |
+| Qualifying purchase | Compra que califica: la que da cash back |
+| Processing | Rakuten espera los datos de la tienda, de 24 a 48 horas |
+| Pending | La tienda ya le reportó tu pedido a Rakuten; falta que termine el plazo para devoluciones |
+| Confirmed | Ya está en tu saldo y entra en el siguiente pago |
+
+## A quién no le conviene
+
+- A quien ya tiene cuenta de Rakuten, o una vieja de Ebates.
+- A quien vive fuera de los 50 estados y Washington D. C. (en Puerto Rico, por ejemplo), o tiene menos de 18 años.
+- A quien tendría que comprar algo que no necesita para llegar a {{es:spend}}.
+
+## Preguntas rápidas
+
+**¿Me dan los {{es:now}} solo por abrir la cuenta?**
+No. Primero tienes que juntar {{es:spend}} en compras que califican, dentro de {{es:window}}.
+
+**¿Cuál es el código de referido de Rakuten?**
+No hay un código que escribir: las páginas de ayuda de Rakuten, consultadas el 23 de diciembre de 2026, no describen dónde pondrías uno. Lo que cuenta es el enlace de un miembro, o el correo electrónico que ese miembro usa en Rakuten, en el formulario de registro.
+
+**¿Es confiable Rakuten?**
+Sí. La Better Business Bureau (BBB) le da una A+ y lo tiene acreditado desde el 22 de septiembre de 2016. Quejas sí hay: 1,805 en los últimos tres años, según su perfil consultado el 22 de diciembre de 2026, sobre recompensas en disputa y cuentas restringidas. Rakuten cobra una comisión a las tiendas por cada comprador que les manda y te pasa una parte; a cambio, recoge datos de lo que miras y compras.
+
+## Fuentes (en inglés)
+
+- [Rakuten: página para invitar amigos y condiciones de la oferta](https://www.rakuten.com/referral)
+- [Rakuten: condiciones del programa de referidos](https://www.rakuten.com/help/article/referral-program-terms-360002101348)
+- [Rakuten: cómo unirse](https://www.rakuten.com/help/article/how-to-join-rakuten-360002101108)
+- [Rakuten: condiciones de su propio bono de $50, sin enlace de referido](https://www.rakuten.com/help/article/rakuten-50-cash-back-bonus-terms-43682228165139)
+- [Rakuten: condiciones del bono de bienvenida](https://www.rakuten.com/help/article/welcome-bonus-terms)
+- [Rakuten: por qué no recibí cash back](https://www.rakuten.com/help/article/why-didnt-i-earn-cash-back-360036367393)
+- [Rakuten: cuándo me pagan](https://www.rakuten.com/help/article/when-will-i-get-paid-360002117667)
+- [Rakuten: el estado de tu cash back](https://www.rakuten.com/help/article/tracking-your-cash-back-360002117107)
+- [BBB: perfil de Rakuten](https://www.bbb.org/us/ca/san-mateo/profile/online-shopping/rakuten-1116-20543)
+- [Esta misma información en inglés, con más detalle](/is-the-rakuten-50-bonus-real/)
