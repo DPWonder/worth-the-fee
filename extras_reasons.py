@@ -11,6 +11,7 @@ This morning's box (extras_storeorder.py) speaks to the order somebody has in ha
   terms    what is excluded, gift cards, a return, an order placed without Rakuten: what to do on the next order
   second   somebody who has Rakuten already (when it pays, where an order shows up, how the money comes): BeFrugal as a second site, with how often it pays more today
   points   somebody who holds an Amex card: Rakuten can pay the cash back as points
+  sofi     the page on the one-day SoFi offer, through December 30: an account at Rakuten comes first
   sister   six pages with the question or the reader of the pages that brought the sign-ups of December 29: the offer above the answer
   credits  the same on the pages about one credit of the Platinum; on the page about the Reserve's StubHub credit: the ticket can earn cash back too
   asked    "BeFrugal's rate at X" where BeFrugal's standard rate is the higher one: its button under the answer (it stood 6,000 points down)
@@ -29,7 +30,7 @@ import extras_tools as x
 import next_terms
 
 ON = True
-USE = {"kind", "compare", "nopay", "trip", "asking", "over", "rates", "terms", "second", "points", "credits", "checklist", "asked", "beside", "sister"}
+USE = {"kind", "compare", "nopay", "trip", "asking", "over", "rates", "terms", "second", "points", "credits", "checklist", "asked", "beside", "sister", "sofi"}
 SINCE = {"asked": "2026-12-30", "beside": "2026-12-30"}   # a try built the evening before comes up with the 5 AM build of its day
 ANSWER = re.compile(r'<div class="answer">.*?</div>', re.S)
 QUICK = re.compile(r'<p class="minicta quickjoin">(?:(?!</p>).)*</p>', re.S)
@@ -139,7 +140,7 @@ def place():
     day = s["day"].rsplit(",", 1)[0]
     stores = {st[1]: st for st in json.loads((b.OUT / "data" / "search.json").read_text())["stores"]}
     group = {r["store"]: r["category"] for r in csv.DictReader((b.ROOT / "research" / "store-categories.csv").open())}
-    done = {k: [] for k in ("kind", "compare", "nopay", "trip", "asking", "over", "rates", "terms", "second", "points", "credits", "checklist", "asked", "beside", "sister")}
+    done = {k: [] for k in ("kind", "compare", "nopay", "trip", "asking", "over", "rates", "terms", "second", "points", "credits", "checklist", "asked", "beside", "sister", "sofi")}
 
     def read(slug):
         f = b.OUT / slug / "index.html"
@@ -216,6 +217,10 @@ def place():
 
     for slug, lead in SISTER.items():
         put(slug, "sister", box("sister", f"<strong>{lead}</strong> " + offer % (" once you qualify", ", and one order can be enough"), f"{end}. {later}"))
+
+    if datetime.date.today().isoformat() <= "2026-12-30":   # the one day of that offer (owner 2026-12-29, 9:10 PM): it is paid into a Rakuten account, so somebody without one starts there
+        put("rakuten-sofi-400-december-30-2026", "sofi", box("sofi", "<strong>No Rakuten account yet? That comes first.</strong> Rakuten credits its $400 there. Joining through this link has a bonus of its own: "
+            f"{s['now']} after {s['spend']} of qualifying purchases within {s['window']}; whether a bank account counts as one is not confirmed. {OURS}", f"{end}. SoFi pays us nothing."))
 
     for slug, what in OVER.items():
         put(slug, "over", box("over", f"<strong>{what} is over. The bonus for new members is not.</strong> " + offer % (" on top of today's rates", ", and one order at a store that pays can be enough"),
