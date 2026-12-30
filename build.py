@@ -498,6 +498,7 @@ def item_tokens(text, where=""):
       with what a new member's first order comes to; "Store" is its headline, "Store/Item" the line of its list
     {{earnboth:1000|LG.com, an LG TV=LG|Best Buy, a Dell laptop=Best Buy/Dell Laptops/Dell Laptops}}  the same on Rakuten and BeFrugal side by side; the third part is
       BeFrugal's line, "+" for its line of all other items, "-Laptops" for nothing while "Laptops" stands on its list of what earns nothing
+    {{upweek:travel sites:Sixt|Agoda}}  which of them show more than a week earlier, a whole sentence
     {{nocash:Walmart|Costco}}  "Walmart and Costco showed no cash back", or their rates once they have one
     {{rkmoves:LG|Sony}}  how far the rate of each store named has moved on Rakuten since this site began to read it
     {{bfruns:Best Buy}}  every morning both sites were read, equal mornings folded into one row; {{bfstat:Best Buy:mornings|bfhigher|bfrange|rkrange|first}}
@@ -627,6 +628,26 @@ def item_tokens(text, where=""):
         return (f"| Store | {date.fromisoformat(RATE_DAY).strftime('%B %-d')} | Lowest read | Highest read | Mornings at the highest | Last seen there |\n"
                 "|---|---|---|---|---|---|\n" + "\n".join("| " + " | ".join(r) + " |" for r in out))
 
+    def upweek(m):   # owner 2026-12-30: which of the named stores show more than on the morning a week earlier; a whole sentence, or that none does
+        what, stores, was = m.group(1), m.group(2).split("|"), (date.fromisoformat(RATE_DAY) - timedelta(days=7)).isoformat()
+        up, both = [], 0
+        for s in stores:
+            h = RATE_HIST.get(s)
+            if not h:
+                raise SystemExit(f"{{{{upweek}}}} names {s}, which is not in the readings ({where})")
+            now, old = _pct(h.get(RATE_DAY)) if h.get(RATE_DAY) else None, _pct(h.get(was)) if h.get(was) else None
+            if now is None or old is None:
+                continue
+            both += 1
+            if now > old:
+                up.append((now / (old or 0.5), f"{s} {_plain_rate(h[RATE_DAY])} ({_plain_rate(h[was])})"))
+        up = [x for _, x in sorted(up, key=lambda x: -x[0])]
+        day_, was_ = (date.fromisoformat(d).strftime("%B %-d") for d in (RATE_DAY, was))
+        if not up:
+            return f"None of the {both} {what} read on both days showed more on {day_} than on {was_}."
+        n = {1: "one", 2: "two", 3: "three", 4: "four", 5: "five", 6: "six", 7: "seven", 8: "eight", 9: "nine"}.get(len(up), str(len(up)))
+        return f"{n.capitalize()} of {both} {what} showed more on {day_} than a week before: " + (", ".join(up[:-1]) + " and " + up[-1] if len(up) > 1 else up[0]) + "."
+
     higher = lambda a, b: {"befrugal": "BeFrugal", "rakuten": "Rakuten", "tie": "Same"}.get(bf_higher(a, b), "Not compared")
 
     def runs(m):
@@ -671,6 +692,7 @@ def item_tokens(text, where=""):
     text = re.sub(r"\{\{raterows:([^}]+)\}\}", raterows, text)
     text = re.sub(r"\{\{nocash:([^}]+)\}\}", nocash, text)
     text = re.sub(r"\{\{rkmoves:([^}]+)\}\}", moves, text)
+    text = re.sub(r"\{\{upweek:([^:}]+):([^}]+)\}\}", upweek, text)
     text = re.sub(r"\{\{bfruns:([^}:]+)\}\}", runs, text)
     return re.sub(r"\{\{bfstat:([^}:]+):(mornings|bfhigher|bfrange|rkrange|first)\}\}", stat, text)
 

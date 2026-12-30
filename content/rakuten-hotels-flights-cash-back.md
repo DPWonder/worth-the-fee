@@ -25,6 +25,8 @@ This page is information, not financial advice. Rates change daily, so check the
 | [IHG's own site](/rakuten-ihg-cash-back-how-it-works/) | {{item:rakuten:IHG:Holiday Inn by IHG}} | Room rate only; {{item:rakuten:IHG:Iberostar Beachfront Resorts}} at Iberostar |
 | [Hilton's own site](/rakuten-hilton-cash-back-how-it-works/) | {{rate:Hilton}} | Only buying points earned when read on November 26, 2026 |
 
+**Raised this week.** {{upweek:travel sites:Booking.com|Priceline|Expedia|Hotels.com|Agoda|Vrbo|Orbitz|Travelocity|Viator|GetYourGuide|Marriott|IHG|Best Western|Sixt|Avis|Budget}} The rate a week before stands in brackets. A raised rate can end overnight: [how long they last](/how-long-do-rakuten-raised-rates-last/).
+
 The lines for single items come from each site's own list on Rakuten, read {{itemsday:rakuten:Booking.com}}. The rates move: Vrbo showed 3%, and Expedia up to 3%, on 19 of the 30 mornings read from November 24 to December 23, 2026; both reached up to 15% on Cyber Monday, November 30. {{until:2026-12-26|Hotels.com is one of {{reported:2026-12-26:n}} stores that Upgraded Points reports at 10% for Saturday, December 26, 2026; this site found no page of Rakuten's own about it. See [all of them, with their rates](/rakuten-christmas-cash-back-2026/).|Hotels.com was one of {{reported:2026-12-26:n}} stores reported at 10% for December 26, 2026: [what they showed that day](/rakuten-christmas-cash-back-2026/).}}
 
 A sum for one stay: on December 23, 2026, a rental price of $1,000 at Vrbo came to $30 at Rakuten (3%). At BeFrugal, another cash back site, it came to $26 on a new member's first order (7% on the first $120, 2% on the rest) and to $20 on later ones.

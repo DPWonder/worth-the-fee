@@ -54,7 +54,8 @@ MIND = {
     "rakuten-stores-at-highest-rate-today": "Whether a trip counts is not confirmed. ", "rakuten-stores-at-10-percent-cash-back-today": "Whether a trip counts is not confirmed. ",
     "rakuten-stores-at-15-percent-cash-back-today": "Whether a trip counts is not confirmed. ",
 }
-TRIPS = {"rakuten-travel-cash-back-today", "rakuten-travel-sites-10-percent-or-more-today"}
+TRIPS = {"rakuten-travel-cash-back-today", "rakuten-travel-sites-10-percent-or-more-today",
+         "rakuten-hotels-flights-cash-back", "rakuten-expedia-booking-com-cash-back"}   # the second line since 2026-12-30: Bing showed the hotel page for the week's most typed question, its button stood below the first phone screen
 OVER = {
     "rakuten-black-friday-cash-back-2026": "Black Friday", "rakuten-cyber-monday-cash-back-2026": "Cyber Monday", "rakuten-green-monday-cash-back-2026": "Green Monday",
     "rakuten-free-shipping-day-2026": "Free Shipping Day", "rakuten-triple-cash-back-december-2026": "Triple Cash Back", "rakuten-holiday-big-deal-reveal-part-2-2026": "The Holiday Big Deal Reveal",
