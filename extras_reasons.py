@@ -49,6 +49,12 @@ KINDS = {   # the group a page lists: what somebody is buying, and what to mind 
     "rakuten-stores-at-10-percent-cash-back-today": "at one of these stores", "rakuten-stores-at-15-percent-cash-back-today": "at one of these stores",
     "rakuten-stores-at-highest-rate-today": "at one of these stores", "rakuten-cash-back-rate-changes-today": "at one of these stores",
 }
+EXAMPLE = {   # the store whose order the box works out on a list of one kind (owner 2026-12-30: the main bet, the two sums of the store pages); rakuten-shoes keeps its words until January 5 (E136)
+    "rakuten-beauty-cash-back-today": "Sephora", "rakuten-clothing-cash-back-today": "Old Navy", "rakuten-department-stores-cash-back-today": "Macy's", "rakuten-electronics-cash-back-today": "Dell",
+    "rakuten-handbags-and-accessories-cash-back-today": "Michael Kors", "rakuten-health-and-vitamins-cash-back-today": "Walgreens", "rakuten-home-and-furniture-cash-back-today": "Lowe's",
+    "rakuten-kids-and-toys-cash-back-today": "Carter's", "rakuten-pets-cash-back-today": "Chewy", "rakuten-sporting-goods-and-outdoors-cash-back-today": "L.L.Bean",
+}
+OLD_WORDS = {"rakuten-shoes-cash-back-today", "which-cash-back-site-pays-the-most-at-best-buy"}   # E136 and E137 are read on these two
 MIND = {
     "rakuten-electronics-cash-back-today": "Apple products and game consoles usually earn nothing. ", "rakuten-home-and-furniture-cash-back-today": "A Casper mattress may not count. ",
     "rakuten-stores-at-highest-rate-today": "Whether a trip counts is not confirmed. ", "rakuten-stores-at-10-percent-cash-back-today": "Whether a trip counts is not confirmed. ",
@@ -168,8 +174,20 @@ def place():
     counts = {n for n, slug in own.items() if "window.wtfStore=" in read(slug)}   # a first order there counts toward the bonus (extras_storeorder.py asked the page)
     text = lambda p: re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", re.sub(r"<(script|style).*?</\1>", "", p, flags=re.S))))
 
+    two = so.ready(b, s)
     for slug, what in KINDS.items():
         lead = f"{'Shopping' if what.startswith('at ') else 'Buying'} {what} and new to Rakuten?"
+        eg = EXAMPLE.get(slug, "")
+        if two and slug not in OLD_WORDS:
+            if eg in counts and _pct(stores[eg][3]):
+                rate, e = b._pct(stores[eg][3]), html.escape(eg)
+                up = "up to " if stores[eg][3].lower().startswith("up") else ""
+                put(slug, "kind", box("sum", f"<strong>New to Rakuten? $100 of qualifying items at {e}, for example, brings back:</strong>" + so.LINE % (up + so._usd(50 + rate), "if you join through this link")
+                                      + so.LINE % (up + so._usd(10 + rate), "on Rakuten's own store page ($10 bonus)") + f"Rakuten pays a $50 bonus on top of {_low(stores[eg][3])} cash back there (read {day}); you need {s['spend']} of qualifying purchases within {s['window']}. {OURS}",
+                                      f"{MIND.get(slug, '')}Join first, open the store from Rakuten, {so.CART}"))
+            else:
+                put(slug, "kind", box("sum", *so.any_store("New to Rakuten?", s, MIND.get(slug, ""))))
+            continue
         put(slug, "kind", box("kind", f"<strong>{lead}</strong> " + offer % (" on top of the cash back", ", and one order at a store that pays can be enough"),
                               MIND.get(slug, "") + f"{end}, then open the store from Rakuten. {later}"))
 
@@ -204,6 +222,17 @@ def place():
             continue
         name, (rk, bf), n = m[1], [(v or "").strip() for v in stores[m[1]][3:5]], html.escape(m[1])
         if name in counts and _pct(rk) and (_pct(bf) or bf in ("", "None")):   # an amount in dollars at BeFrugal is no "nothing"
+            of = x.bf_for(b, name, max(b.BF_SHOWN)) if two and _pct(bf) and not x.first_line(b, name, max(b.BF_SHOWN), _pct(rk)) else None   # the store's own new customers earn another rate: no sum then
+            theirs = x.bf_cents(100, of, True) / 100 if of else 0   # a new member's first order there
+            theirs += 10 if theirs >= 10 and bf_same else 0
+            if two and f.parent.name not in OLD_WORDS and theirs < 50 + _pct(rk):
+                up, r = "up to " if rk.lower().startswith("up") else "", _pct(rk)
+                put(f.parent.name, "compare", box("sum", f"<strong>New to both sites? $100 of qualifying items at {n} brings back:</strong>".replace("both sites", "both sites" if theirs else "Rakuten")
+                    + so.LINE % (up + so._usd(50 + r), "at Rakuten if you join through this link") + so.LINE % (up + so._usd(10 + r), "at Rakuten if you join on its store page")
+                    + (so.LINE % (("up to " if of[1] else "") + so._usd(theirs), "at BeFrugal" + (", its $10 bonus included" if theirs >= 20 else "")) if theirs else "")
+                    + f"Rakuten pays a $50 bonus on top of {_low(rk)} cash back (read {day}); you need {s['spend']} of qualifying purchases within {s['window']}. {OURS}",
+                    (f"After that first order compare the rates: today BeFrugal shows {_low(bf)}, Rakuten {_low(rk)}. The BeFrugal button is below. " if _pct(bf) > r else "") + f"Join first, open {n} from Rakuten, {so.CART}"))
+                continue
             if _pct(bf) > _pct(rk):
                 lead = f"BeFrugal's rate at {n} is higher today ({_low(bf)} against {_low(rk)}). On a new member's first order Rakuten can still bring more."
                 add = "Want the higher rate alone? BeFrugal's button is below. "

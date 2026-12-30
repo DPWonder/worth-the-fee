@@ -90,17 +90,33 @@ def waiting(b, store, now):
     return f"This morning's rate is the highest of our {len(seen)} mornings. "
 
 
+LINE = "<span style='display:block'><strong>%s</strong> %s</span>"
+CART = "then fill the cart: one filled before may not count. The bonus is for new members in the 50 states or D.C. and is paid later, not at checkout."
+
+
+def ready(b, s):
+    """The two bonuses may stand side by side: $50 by a member's link, and $10 read on Rakuten's store pages on the day of the rates."""
+    other = b.ROOT / "research" / "rakuten-other-bonuses-read.txt"
+    return SUM and s["now"] == "$50" and other.exists() and other.read_text().strip() == b.RATE_DAY
+
+
+def any_store(lead, s, nots):
+    """The two sums where no single store is meant (a list of stores, one product that several sell): the bonus alone, without a rate."""
+    return (f"<strong>{lead} On top of the store's cash back you get:</strong>" + LINE % ("$50", "if you join through this link") + LINE % ("$10", "on Rakuten's own store pages")
+            + f"Rakuten pays a $50 bonus to people who join by a member's link; you need {s['spend']} of qualifying purchases within {s['window']}, and one order can be enough. Referral link: we earn if you sign up.",
+            f"{nots}Join first, open the store from Rakuten, {CART}")
+
+
 def sums(b, store, rate, s, nots, day):
     """The same box with the two sums. None when a sum cannot be stated: then words() stays. "pays a $50 bonus ... you need $50 of qualifying" is what the phone bar reads its line from."""
-    now, other = b._pct(rate), b.ROOT / "research" / "rakuten-other-bonuses-read.txt"
-    if now is None or not other.exists() or other.read_text().strip() != b.RATE_DAY or s["now"] != "$50":
+    now = b._pct(rate)
+    if now is None or not ready(b, s):
         return None
     name, up = html.escape(store), "up to " if rate.lower().startswith("up") else ""
-    line = "<span style='display:block'><strong>%s</strong> %s</span>"
     return (f"<strong>New to Rakuten? {'A first order with $100' if store in FIRST else '$100'} of qualifying items at {name} brings back:</strong>"
-            + line % (up + _usd(50 + now), "if you join through this link") + line % (up + _usd(10 + now), "on Rakuten's own store page ($10 bonus)")
+            + LINE % (up + _usd(50 + now), "if you join through this link") + LINE % (up + _usd(10 + now), "on Rakuten's own store page ($10 bonus)")
             + f"Rakuten pays a $50 bonus on top of {'cash back of ' if up else 'the '}{html.escape(b._say(rate))}{'' if up else ' cash back'} (read {day}); you need {s['spend']} of qualifying purchases within {s['window']}. Referral link: we earn if you sign up.",
-            f"{waiting(b, store, now)}{nots} Join first, open {name} from Rakuten, then fill the cart: one filled before may not count. The bonus is for new members in the 50 states or D.C. and is paid later, not at checkout.")
+            f"{waiting(b, store, now)}{nots} Join first, open {name} from Rakuten, {CART}")
 
 
 def ask(s, has, nots, name="the store"):
@@ -149,6 +165,7 @@ def place():
         page = f.read_text() if f.exists() else ""
         m = BOX.search(page)
         if m and "a.parentNode.insertBefore(q,a)" not in page and re.findall(r'data-go="([a-z]+)"', m.group(2)) == ["rakuten"]:
-            f.write_text(page[:m.end()] + JS % ('""', *map(_js, product(what, nots, s)), "'order'") + (ask(s, "", nots) if ASK else "") + page[m.end():])
+            new = any_store(f"Buying {what} and new to Rakuten?", s, nots + " ") if ready(b, s) else None
+            f.write_text(page[:m.end()] + JS % ('""', *map(_js, new or product(what, nots, s)), "'sum'" if new else "'order'") + (ask(s, "", nots) if ASK else "") + page[m.end():])
             some += 1
     return f"{n} store pages ({given} with the two sums), {some} of {len(PRODUCTS)} product pages" + (f", the old box stays on {len(none)} (a first order there does not count for sure, or no cash back today)" if none else "")
