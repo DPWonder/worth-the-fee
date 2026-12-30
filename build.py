@@ -1141,6 +1141,10 @@ LIVE_SKIP_WORDS = ("bonus", "referral", "sign-up", "join")   # join pages are ne
 LIVE_MAX = 8
 
 
+# 2026-12-30: held by an open test, but the day's rates stood on them before the test began and are not what it tests; without this they would show rates of early December until January 27.
+LINE_STAYS = {"rakuten-cash-back-on-airpods-ipad-apple-gifts", "rakuten-smartwatch-cash-back-apple-watch-garmin-samsung"}
+
+
 def multi_today(pg):
     """Owner chat 2026-12-20 (the owner: "there's a lot of stale data every day, does this hurt us ... make sure this is fully
     automated"). On 12-20, 169 of 333 hand-written pages were last checked more than two weeks before, and 23 stated a rate
@@ -1152,7 +1156,7 @@ def multi_today(pg):
     reading. Not on single-store pages (they have their own line), the holiday pages (their own line), join pages, or a
     page held by an open test. Returns {"html", "text", "day", "long"} or None. Undo: return None here."""
     slug = pg["slug"]
-    if not RATE_DAY or pg.get("topic") != "rakuten" or slug in STORE_RATES or fingerprint(slug) in (BUILD_LISTS or {}).get("held", ()):
+    if not RATE_DAY or pg.get("topic") != "rakuten" or slug in STORE_RATES or (fingerprint(slug) in (BUILD_LISTS or {}).get("held", ()) and slug not in LINE_STAYS):
         return None
     if slug in globals().get("HOLIDAY_SLUGS", {}) or any(w in slug for w in LIVE_SKIP_WORDS) or store_reading(slug):
         return None
