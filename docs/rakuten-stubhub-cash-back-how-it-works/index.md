@@ -71,7 +71,7 @@ Worked examples at the rates seen, not prices from the page.
 | Four tickets | $600 | $42.00 | $12.00 |
 | A gift card | Any | $0 | $0 |
 
-Card rewards are separate and come on top; see [stacking with card rewards](/rakuten-stack-with-credit-card-rewards/). One card carries its own StubHub credit, covered in [the Sapphire Reserve StubHub credit](/chase-sapphire-reserve-stubhub-credit-how-it-works/). Whether that credit and Rakuten cash back apply to the same order is not confirmed.
+Card rewards are separate and come on top; see [stacking with card rewards](/rakuten-stack-with-credit-card-rewards/). One card carries its own StubHub credit, covered in [the Sapphire Reserve StubHub credit](/chase-sapphire-reserve-stubhub-credit-how-it-works/). Doctor of Credit, read December 29, 2026, advises using both on one ticket; Chase's terms do not mention cash back sites.
 
 ## Who should skip it
 
@@ -105,5 +105,6 @@ Joining costs nothing; the one fee in the terms is covered in [is Rakuten free](
 - [Rakuten: StubHub store page](https://www.rakuten.com/stubhub.com)
 - [Rakuten: Why didn't I earn cash back?](https://www.rakuten.com/help/article/why-didnt-i-earn-cash-back-360036367393)
 - [Rakuten: In-store offers](https://www.rakuten.com/in-store)
+- [Doctor of Credit: the StubHub credit on the Sapphire Reserve](https://doctorofcredit.com/maximizing-the-stubhub-300-credit-on-chase-sapphire-reserve-card)
 
 Stores at their highest rate today: https://itsworththefee.com/rakuten-stores-at-highest-rate-today/

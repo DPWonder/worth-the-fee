@@ -11,7 +11,7 @@ This morning's box (extras_storeorder.py) speaks to the order somebody has in ha
   terms    what is excluded, gift cards, a return, an order placed without Rakuten: what to do on the next order
   second   somebody who has Rakuten already (when it pays, where an order shows up, how the money comes): BeFrugal as a second site, with how often it pays more today
   points   somebody who holds an Amex card: Rakuten can pay the cash back as points
-  credits  the same on the pages about one credit of the Platinum
+  credits  the same on the pages about one credit of the Platinum; on the page about the Reserve's StubHub credit: the ticket can earn cash back too
   asked    "BeFrugal's rate at X" where BeFrugal's standard rate is the higher one: its button under the answer (it stood 6,000 points down)
   beside   a new Apple device earns nothing: the part of the same purchase that does (accessories, AppleCare+ paid up front, Beats)
 and one line of plain text, counted as checklist_open: the pages about one card credit lead to the 2027 checklist.
@@ -240,6 +240,11 @@ def place():
     if (b.OUT / "card-credits-checklist-2027" / "index.html").exists():
         for slug in sorted({r["our_page"].strip() for r in csv.DictReader((b.ROOT / "research" / "card-credits-2027.csv").open())} - {""}):
             put(slug, "checklist", CHECK, after="cta")
+
+    stub = _low((stores.get("StubHub") or [""] * 5)[3])
+    if _pct(stub):   # the Reserve's $150 for StubHub has to be spent in each half-year; Doctor of Credit (read 2026-12-29) describes the credit and a cash back site on one ticket
+        put("chase-sapphire-reserve-stubhub-credit-how-it-works", "credits", box("credits", f"<strong>Buying a ticket to use the credit? It can earn cash back too.</strong> Rakuten showed {stub} at StubHub (read {day}). New to Rakuten? "
+                                + offer % (" once you qualify", ""), f'The cash back comes after the event. For an event more than a few weeks away it is not confirmed that the ticket counts toward the bonus. {end}. <a href="/rakuten-stubhub-cash-back-how-it-works/">Rakuten and BeFrugal at StubHub</a>', up=False), after="cta")
 
     for slug in CREDITS:   # after the line to the checklist: put() leaves a page alone that has a box
         put(slug, "credits", box("credits", "<strong>You already have the Platinum? Rakuten can pay your cash back in the same Membership Rewards points.</strong> New to Rakuten? " + offer % (" once you qualify", ""),

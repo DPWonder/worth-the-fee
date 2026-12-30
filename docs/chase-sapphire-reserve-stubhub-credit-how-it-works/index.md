@@ -33,6 +33,10 @@ Doctor of Credit mentions reader reports of a credit after late activation. That
 - viagogo counts the same way as StubHub and shares the same $150 limit.
 - Parking passes sold on StubHub: not confirmed. Chase's terms do not mention them.
 
+## Can the same ticket earn cash back?
+
+Doctor of Credit advises it: check the cash back sites first, then buy a ticket close to $150 with the card. Chase's terms do not mention such sites, so this is reported practice, not a promise. Rakuten adds StubHub cash back only after the event, and a code that Rakuten does not list voids it. [What earns at StubHub](/rakuten-stubhub-cash-back-how-it-works/).
+
 ## What does not count
 
 - Gift cards. Chase's terms exclude them.
