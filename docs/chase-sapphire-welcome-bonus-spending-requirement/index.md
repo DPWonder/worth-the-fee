@@ -1,44 +1,53 @@
 # What counts toward the Chase Sapphire welcome-bonus spending requirement, and when do the points post?
 
 Source: https://itsworththefee.com/chase-sapphire-welcome-bonus-spending-requirement/
-Facts checked: 2026-12-08
+Facts checked: 2026-12-30
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
 Purchases of products and services made by you or an authorized user count toward the Chase Sapphire spending requirement. The annual fee, interest, balance transfers, cash advances and cash-like transactions such as money orders do not. Chase asks you to allow 6 to 8 weeks after qualifying for the points to post, though reviewers report they often arrive when the next statement closes.
 
 This page is information, not financial advice.
 
-## The requirement on December 8, 2026
+## The requirement on December 30, 2026
 
 | Card | Public bonus stated | Purchases needed | Time allowed | Annual fee |
 |---|---|---|---|---|
 | Sapphire Preferred | 75,000 points | $5,000 | First 3 months from account opening | $95 |
 | Sapphire Reserve | 100,000 points | $6,000 | First 3 months | $795 |
 
-These are the offers on Chase's pages when read on December 8, 2026, unchanged since November 20; Chase's referral link showed the same two offers that day. Offers change, and the bonus may not be available to you. See [who is eligible](/chase-sapphire-bonus-eligibility-2026/).
+These are the offers on Chase's Sapphire Reserve page when read on December 30, 2026, unchanged since November 20. The Preferred's $95 fee was read on December 8, when Chase's referral link showed the same two offers. Offers change, and the bonus may not be available to you. See [who is eligible](/chase-sapphire-bonus-eligibility-2026/).
 
 On average that is about $1,667 a month for the Preferred and $2,000 a month for the Reserve.
 
 ## What counts and what does not
 
-Chase's Sapphire Preferred page defines purchases as when "you, or an authorized user" use the card to buy products and services.
+Chase's offer details, read on December 30, 2026, call it a purchase when "you, or an authorized user" use the card to buy products and services, and then list what does not count.
 
 | Transaction | Counts? |
 |---|---|
 | Everyday purchases of products and services | Yes |
 | Purchases by an authorized user on your account | Yes |
+| Trips paid with the card through Chase Travel | Yes, by that definition; not on the list of exceptions |
 | The annual fee and any other fee | No |
 | Interest | No |
 | Balance transfers | No |
 | Cash advances | No |
-| Traveler's checks, foreign currency, money orders | No |
-| Other cash-like transactions | No |
+| Traveler's checks, foreign currency, money orders, wire transfers | No |
+| Cryptocurrency, lottery tickets, casino chips and bets | No |
+| Sending money to a person, or loading an account | No |
 | Unauthorized or fraudulent charges | No |
 | Gift card purchases | Not confirmed |
 
-Chase's list of cash-like transactions is longer than the part read for this page, so read the offer details on the application for the full wording. Whether a gift card bought at a store counts is not confirmed in the terms read. Do not build a plan on it.
+The offer details do not name gift cards at all, so whether one bought at a store counts is not confirmed. Do not build a plan on it.
 
-Purchases covered by a card credit, such as the Preferred's hotel credit, are a separate question from the bonus. Chase's terms say the first $100 of those hotel purchases earns no points. Whether they still count toward the $5,000 is not confirmed.
+## Do Chase Travel bookings count toward the $6,000?
+
+Yes, for what you pay with the card. Nothing in the offer details leaves out Chase Travel, and a flight or a hotel booked there is a product or service bought with the card. Two limits:
+
+- **Points.** The part of a trip you pay with points is not a purchase with the card, so it adds nothing.
+- **Credits.** The Reserve's $300 travel credit gives money back on travel. Chase says that part earns no points. Whether it still counts toward the $6,000 is not stated, so leave a margin of that size.
+
+The same goes for the Preferred's $100 hotel credit: the first $100 of those hotel purchases earns no points, and whether they count toward the $5,000 is not confirmed.
 
 ## Refunds
 
@@ -83,8 +92,8 @@ Related: [a first-year plan for the Sapphire Preferred](/chase-sapphire-preferre
 
 ## Quick answers
 
-**Does the annual fee count toward the Sapphire spending requirement?**
-No. Chase's terms exclude fees of any kind, including the annual fee.
+**Do Chase Travel purchases count toward the Sapphire Reserve's $6,000?**
+Yes, by Chase's definition: a purchase is anything you buy with the card, and Chase Travel is not on the list of exceptions (read December 30, 2026). What you pay with points does not count. The annual fee does not either.
 
 **Do authorized user purchases count?**
 Yes. Chase defines purchases as those made by you or an authorized user on the account.

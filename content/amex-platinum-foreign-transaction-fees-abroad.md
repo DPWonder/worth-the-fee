@@ -84,7 +84,7 @@ Details are on the pages for [lounge guest rules](/amex-platinum-centurion-loung
 ## Quick answers
 
 **Does the Amex Platinum charge a foreign transaction fee?**
-No. Amex's cardmember agreement lists the foreign transaction fee as none, for the main card and additional cards.
+No. Amex's cardmember agreement lists the foreign transaction fee as none, for the main card and additional cards. That holds abroad and when you book online from home in another currency.
 
 **Is the Amex Platinum accepted everywhere abroad?**
 No. Acceptance varies by country and merchant, and sources suggest carrying a Visa or Mastercard as well.

@@ -67,8 +67,8 @@ For how the site itself works and how it earns, see [is TopCashback legit](/is-t
 
 ## Quick answers
 
-**Is the TopCashback browser extension free?**
-Yes. TopCashback's page says it is free to download and free to use.
+**Do I need the TopCashback extension to earn cash back?**
+No. You can start each purchase on TopCashback's website and leave the extension out. It is a free reminder, and some stores that pay on the website are not in it at all.
 
 **Does the TopCashback extension work on a phone?**
 No. The help page says it is designed for desktop use only and is not compatible with mobile devices.
