@@ -56,6 +56,7 @@ import extras_firstorder
 import extras_lastday
 import extras_firstscreen
 import extras_glance
+import extras_old
 import extras_paused
 import extras_twoways
 import extras_saleday
@@ -3208,6 +3209,7 @@ def amex_dated():
 
 
 amex_dated()
+extras_old.mark(LINKS)   # 2026-12-30: an offer nobody has read for LIMIT days says so beside its button
 
 
 def amex_public_words(card, n, day):
@@ -3232,7 +3234,7 @@ def amex_words(slug):
     if not need:
         raise SystemExit(f"research/amex-link-offers.csv names no spending for the {AMEX_CARD[slug]}")   # never the points without what they ask for
     return AMEX_WORDS[slug].format(n=n, need=need, day=amex_long(day), score=amex_day("2026-12-08"), public=amex_public_words("platinum", n, day) if slug == AMEX_LINK_PAGE else "",
-                                   same=amex_public_words("gold", n, day) if slug == AMEX_GOLD else "")
+                                   same=amex_public_words("gold", n, day) if slug == AMEX_GOLD else "") + extras_old.note("amex", date.fromisoformat(day))
 
 
 def amex_join(slug, note=""):
@@ -5891,6 +5893,8 @@ def chase_line_html(pg):
         r = c[1].get((card, "public")) or c[1].get((card, "referral"))
         if r:
             said.append(f'{card.replace("Chase ", "")} {r["points"]} points')
+    if (date.today() - date.fromisoformat(c[0])).days > extras_old.LINE_DAYS:   # 2026-12-30: no figure without a day once the daily reading has stopped
+        return f'<p class="calclink"><a href="{BASE}{CARD_PATH}">Chase Sapphire bonus: the public offer against the referral offer, with the day each was read</a>.</p>'
     return (f'<p class="calclink">Welcome offers in our newest reading: {esc(" and ".join(said))}. '
             f'<a href="{BASE}{CARD_PATH}">Chase Sapphire bonus today, public offer against referral offer, read every morning</a>.</p>')
 

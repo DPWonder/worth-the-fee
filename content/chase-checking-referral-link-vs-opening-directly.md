@@ -20,7 +20,7 @@ Both pages were opened the same morning in a signed-out browser.
 | Chase Total Checking | $400 after $1,000 of direct deposits within 90 days | $400 after $1,000 of direct deposits within 90 days |
 | Chase Secure Banking | $175 after 10 qualifying transactions within 90 days | Not shown on that page |
 | Chase Premier Plus Checking | $650 after $15,000 of new money within 30 days, held 90 days | Not shown on that page |
-| End date shown | None shown | Open an account by January 27, 2027 |
+| End date shown | None shown | {{until:2027-01-27|Open an account by January 27, 2027|January 27, 2027, now over: see Chase's page for a newer offer}} |
 | How the offer is applied | Choose an account on the page | Offer code applied when you choose "Open an account," or emailed to take to a branch |
 | Paid | Within 15 days after the requirements are met | Within 15 days after the requirements are met |
 | Tax form | 1099-INT, the bonus counts as interest | 1099-INT, the bonus counts as interest |
@@ -73,7 +73,7 @@ A paycheck of $500 or more landing by direct deposit each month would both earn 
 
 ## Which route fits whom
 
-- **Total Checking only:** both routes paid $400 on the same terms when read on December 8, 2026. The public page has a stated end date of January 27, 2027; the referral page showed none.
+- **Total Checking only:** both routes paid $400 on the same terms when read on December 8, 2026. The public page {{until:2027-01-27|has a stated end date of January 27, 2027|gave January 27, 2027 as its end date, which is over}}; the referral page showed none.
 - **No regular direct deposit:** only the referral page showed the $175 Secure Banking offer, which asks for transactions instead of a paycheck.
 - **$15,000 to move:** only the referral page showed the $650 Premier Plus offer.
 
