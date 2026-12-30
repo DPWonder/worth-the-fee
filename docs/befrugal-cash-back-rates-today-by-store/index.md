@@ -4,7 +4,7 @@ Source: https://itsworththefee.com/befrugal-cash-back-rates-today-by-store/
 Rates read: 2026-12-30
 Publisher: Worth the Fee (independent; this page carries disclosed referral links)
 
-On December 30, 2026, BeFrugal's own store pages showed cash back at 262 of the 324 stores read that morning. The highest rate for orders after a new member's first was up to 45% at McAfee. BeFrugal's rate for such later orders was higher than Rakuten's rate at 127 of the 318 stores read at both sites that morning. At 234 of the 324 stores its page shows a higher figure, mostly 5 points more: that is for a new member's first order, where it adds at most $6. An "up to" rate is a ceiling: it applies to some items or categories only, and most earn less.
+On December 30, 2026, BeFrugal's own store pages showed cash back at 262 of the 324 stores read that morning. The highest rate for orders after a new member's first was up to 45% at McAfee. BeFrugal's rate for such later orders was higher than Rakuten's rate at 128 of the 319 stores read at both sites that morning. At 234 of the 324 stores its page shows a higher figure, mostly 5 points more: that is for a new member's first order, where it adds at most $6. An "up to" rate is a ceiling: it applies to some items or categories only, and most earn less.
 
 ## Highest BeFrugal cash back rates today
 
@@ -52,7 +52,7 @@ The 10 highest rates for later orders among the 324 stores read on December 30, 
 | Bluemercury | 8% | 13%, up to $120 | 2% |
 | iRobot | Up to 8% | Up to 13%, at most $6 extra | 2% |
 | Kiehl's | 8% | 13%, up to $120 | 4% |
-| LensCrafters | Up to 8% | Up to 13%, at most $6 extra | Not read |
+| LensCrafters | Up to 8% | Up to 13%, at most $6 extra | 4% |
 | QVC | 8% | 13%, up to $120 | 2% |
 | Under Armour | 8% | 13%, up to $120 | 2% |
 | Casper | Up to 7% | 20%, new customers | 2% |
@@ -409,7 +409,7 @@ Every store read at both sites: https://itsworththefee.com/rakuten-vs-befrugal-r
 On December 30, 2026, BeFrugal's highest rate for later orders, not only for a new member's first, was up to 45%, at McAfee. Stores where it pays new customers only are left out. "Up to" means that rate applies to some items only. BeFrugal showed a rate at 262 of the 324 stores read; the rest showed no cash back.
 
 **At how many stores does BeFrugal show more cash back than Rakuten today?**
-On December 30, 2026, BeFrugal's rate for later orders was higher than Rakuten's rate at 127 of the 318 stores read at both sites. Rakuten's was higher at 100, and 82 were the same; the other 9 showed a dollar amount and were not compared. By the figure on BeFrugal's pages, which is mostly for a new member's first order, it would be 234. Many of these are "up to" rates, which apply to some items only.
+On December 30, 2026, BeFrugal's rate for later orders was higher than Rakuten's rate at 128 of the 319 stores read at both sites. Rakuten's was higher at 100, and 82 were the same; the other 9 showed a dollar amount and were not compared. By the figure on BeFrugal's pages, which is mostly for a new member's first order, it would be 235. Many of these are "up to" rates, which apply to some items only.
 
 **How often are BeFrugal's rates read for this page?**
 Once a day, in the morning Pacific time. A script opens each store's public page on befrugal.com, one page at a time, and records the rate it states; the terms behind the page give the standard rate. The newest reading is from December 30, 2026. A rate can change within a day, so the rate BeFrugal shows when you activate is the one that counts.

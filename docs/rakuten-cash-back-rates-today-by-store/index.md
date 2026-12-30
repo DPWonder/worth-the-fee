@@ -1,10 +1,10 @@
-# Rakuten cash back rates today, by store: 501 stores, read every morning
+# Rakuten cash back rates today, by store: 502 stores, read every morning
 
 Source: https://itsworththefee.com/rakuten-cash-back-rates-today-by-store/
 Facts checked: 2026-12-30
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On December 30, 2026, the highest headline Rakuten rates among 501 large stores read were McAfee (95%), Teleflora (22%), Blue Apron (20%), Meta (20%), NordVPN (20%). The table below lists every store read, the rate shown on its Rakuten page that day, and whether it moved since the last reading. The reading was taken at about 5:25 AM Pacific time.
+On December 30, 2026, the highest headline Rakuten rates among 502 large stores read were McAfee (95%), Teleflora (22%), Blue Apron (20%), Meta (20%), NordVPN (20%). The table below lists every store read, the rate shown on its Rakuten page that day, and whether it moved since the last reading. The reading was taken at about 5:25 AM Pacific time.
 
 This page is information, not financial advice. Rates change daily, and sometimes within a day, so the rate on Rakuten at the moment you activate is the one that counts.
 
@@ -80,6 +80,7 @@ Whether Rakuten is running a double cash back or site-wide sale today, and which
 | Kiehl's | 4% | Same |
 | [L'Occitane](/rakuten-loccitane-cash-back-how-it-works/) | 4% | Same |
 | [L.L.Bean](/rakuten-l-l-bean-cash-back-how-it-works/) | 4% | Same |
+| [LensCrafters](/rakuten-lenscrafters-cash-back-how-it-works/) | 4% | Was 8% |
 | [Mattress Firm](/rakuten-mattress-firm-cash-back-how-it-works/) | Up to 4% | Same |
 | Minted | 4% | Same |
 | [Mixbook](/rakuten-mixbook-cash-back-how-it-works/) | 4% | Same |
@@ -527,6 +528,7 @@ Whether Rakuten is running a double cash back or site-wide sale today, and which
 ## What changed since the last reading
 
 - **AliExpress:** 4% on 12/29, 18% today.
+- **LensCrafters:** 8% on 12/29, 4% today.
 - **Patagonia:** 5% on 12/29, 2% today.
 - **Peacock:** $2.50 on 12/29, $6 today.
 

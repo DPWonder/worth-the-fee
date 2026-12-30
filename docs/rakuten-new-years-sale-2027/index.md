@@ -4,7 +4,7 @@ Source: https://itsworththefee.com/rakuten-new-years-sale-2027/
 Facts checked: 2026-12-26
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-Rakuten's promotions page does not name a New Year's sale yet: on December 30, 2026 its first heading reads "Shop extra Cash Back for a limited time". Waiting is a guess, so look at your store: of 415 stores read on December 30, 2026, 231 had paid more on at least one morning since December 1, and 184 had not. Dyson shows 1% and showed 20% on December 13; Under Armour shows 2% and showed 20% on December 3; iHerb shows 6% and showed 20% on December 6.
+Rakuten's promotions page does not name a New Year's sale yet: on December 30, 2026 its first heading reads "Shop extra Cash Back for a limited time". Waiting is a guess, so look at your store: of 416 stores read on December 30, 2026, 232 had paid more on at least one morning since December 1, and 184 had not. Dyson shows 1% and showed 20% on December 13; Under Armour shows 2% and showed 20% on December 3; iHerb shows 6% and showed 20% on December 6.
 
 This page is information, not financial advice. This site has read the rates at Rakuten, a free cash back site, every morning since November 24, 2026. It can say what a store paid and pays; it cannot say what a store will pay on New Year's Eve or New Year's Day.
 

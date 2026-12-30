@@ -1,14 +1,14 @@
-# Rakuten vs BeFrugal: which pays more? Counted at 318 stores, December 30, 2026
+# Rakuten vs BeFrugal: which pays more? Counted at 319 stores, December 30, 2026
 
 Source: https://itsworththefee.com/befrugal-vs-rakuten/
 Facts checked: 2026-12-23
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-**Rakuten vs BeFrugal, which pays more?** BeFrugal, by count. On December 30, 2026, BeFrugal's rate for every order was higher at 127 of the 318 stores this site reads on both, Rakuten's at 100, and 82 were the same. The other 9 showed a dollar amount on one site or both and were not compared. BeFrugal's own pages show a higher figure at 231 of these stores, mostly 5 points more, but by its terms that one is only for a new member's first order, where it adds at most $6. The count swings with sales: on December 14, with Rakuten's rate raised at many stores, Rakuten was ahead at 184 stores and BeFrugal at 70.
+**Rakuten vs BeFrugal, which pays more?** BeFrugal, by count. On December 30, 2026, BeFrugal's rate for every order was higher at 128 of the 319 stores this site reads on both, Rakuten's at 100, and 82 were the same. The other 9 showed a dollar amount on one site or both and were not compared. BeFrugal's own pages show a higher figure at 232 of these stores, mostly 5 points more, but by its terms that one is only for a new member's first order, where it adds at most $6. The count swings with sales: on December 14, with Rakuten's rate raised at many stores, Rakuten was ahead at 184 stores and BeFrugal at 70.
 
-**New to both sites?** A first $100 order brings more at Rakuten at all 218 stores where both sums can be worked out, because of its $50 bonus for joining through a member's link, if every item earns cash back. BeFrugal's higher first-order rate is counted in. On a first $500 order it is 208 of 217. For somebody who has never ordered from the store, BeFrugal brings more at Temu on a $100 order ($55 against $52) and at Shein on a $500 order ($91 against $65).
+**New to both sites?** A first $100 order brings more at Rakuten at all 219 stores where both sums can be worked out, because of its $50 bonus for joining through a member's link, if every item earns cash back. BeFrugal's higher first-order rate is counted in. On a first $500 order it is 209 of 218. For somebody who has never ordered from the store, BeFrugal brings more at Temu on a $100 order ($55 against $52) and at Shein on a $500 order ($91 against $65).
 
-**The figure on BeFrugal's page is mostly a first-order rate.** At most stores the terms behind its page name two rates: "New Member", which is the figure on the page, and "Standard Rate", which every other order earns. At Vrbo on December 30, 2026 it was 7% for up to $120 of a new member's first order, then 2%; Rakuten showed 3% there, for every order. Compared by the figure on its pages, BeFrugal would look ahead at 234 stores instead of 127. This page counted it that way until December 23, 2026 and took the extra 5 points for a raise; all counts here have been worked out again by the rate that every order earns.
+**The figure on BeFrugal's page is mostly a first-order rate.** At most stores the terms behind its page name two rates: "New Member", which is the figure on the page, and "Standard Rate", which every other order earns. At Vrbo on December 30, 2026 it was 7% for up to $120 of a new member's first order, then 2%; Rakuten showed 3% there, for every order. Compared by the figure on its pages, BeFrugal would look ahead at 235 stores instead of 128. This page counted it that way until December 23, 2026 and took the extra 5 points for a raise; all counts here have been worked out again by the rate that every order earns.
 
 Two things are steadier than the rates. BeFrugal pays on request from $0.01 by PayPal, direct deposit, Venmo or Zelle, while Rakuten pays on four fixed dates a year once at least $5 is confirmed. And many rates say "up to", so they hold for some items only.
 
@@ -24,7 +24,7 @@ Each morning this site reads both sites' public store pages while signed out and
 | December 5 | 320 | 144 | 106 | 61 | 9 |
 | December 14 | 320 | 70 | 184 | 57 | 9 |
 | December 18 | 320 | 125 | 107 | 79 | 9 |
-| December 30, 2026 | 318 | 127 | 100 | 82 | 9 |
+| December 30, 2026 | 319 | 128 | 100 | 82 | 9 |
 
 Well-known stores in the reading of December 30, 2026:
 
@@ -110,7 +110,7 @@ Rakuten's five Big Deal Reveal stores, read December 3, 2026 on BeFrugal and Cap
 ## Quick answers
 
 **Rakuten vs BeFrugal, which pays more?**
-BeFrugal, by count. It swings. On December 30, 2026, across 318 stores read on both sites, BeFrugal's rate for every order was higher at 127, Rakuten's at 100, and 82 were the same. BeFrugal's pages show more, but for a new member's first order. On December 14 Rakuten was higher at 184 stores and BeFrugal at 70.
+BeFrugal, by count. It swings. On December 30, 2026, across 319 stores read on both sites, BeFrugal's rate for every order was higher at 128, Rakuten's at 100, and 82 were the same. BeFrugal's pages show more, but for a new member's first order. On December 14 Rakuten was higher at 184 stores and BeFrugal at 70.
 
 **What is BeFrugal's minimum payout?**
 $0.01 by PayPal, direct deposit, Venmo or Zelle, and $25 by check, per its payouts help page read December 2, 2026.

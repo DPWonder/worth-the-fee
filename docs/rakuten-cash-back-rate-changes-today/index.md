@@ -4,7 +4,7 @@ Source: https://itsworththefee.com/rakuten-cash-back-rate-changes-today/
 Rates read: 2026-12-30
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On December 30, 2026, 1 store showed a higher Rakuten cash back rate than on December 29, 2026, 1 showed a lower one and 487 showed the same, of 489 read on both days. The biggest rise was AliExpress, from 4% to 18%.
+On December 30, 2026, 1 store showed a higher Rakuten cash back rate than on December 29, 2026, 2 showed a lower one and 487 showed the same, of 490 read on both days. The biggest rise was AliExpress, from 4% to 18%.
 
 ## Stores that went up
 
@@ -18,13 +18,14 @@ How long does a raised rate last? Of the rates raised on a day other than Monday
 
 | Store | Rate on Dec 29 | Rate on Dec 30 |
 |---|---|---|
+| LensCrafters | 8% | 4% |
 | Patagonia | 5% | 2% |
 
 ## Day by day
 
 | Read on | Went up | Went down | Same | Biggest move |
 |---|---|---|---|---|
-| 2026-12-30 | 1 | 1 | 487 | AliExpress up, from 4% to 18% |
+| 2026-12-30 | 1 | 2 | 487 | AliExpress up, from 4% to 18% |
 | 2026-12-29 | 2 | 1 | 487 | Maui Jim up, from 7.5% to 15% |
 | 2026-12-28 | 0 | 2 | 488 | Sperry down, from 6% to 2% |
 | 2026-12-27 | 10 | 64 | 416 | NordVPN down, from 95% to 20% |
@@ -35,10 +36,10 @@ How long does a raised rate last? Of the rates raised on a day other than Monday
 ## Quick answers
 
 **Did Rakuten cash back rates change today?**
-Yes. On December 30, 2026, 1 of 489 stores showed a higher headline rate than on December 29, 2026, 1 showed a lower one and 487 did not move.
+Yes. On December 30, 2026, 1 of 490 stores showed a higher headline rate than on December 29, 2026, 2 showed a lower one and 487 did not move.
 
 **Which Rakuten stores went up today?**
 1 store rose between December 29, 2026 and December 30, 2026: AliExpress (4% to 18%).
 
 **How many Rakuten rates went up this week?**
-Across the 7 readings from December 24, 2026 to December 30, 2026, we counted 82 rises and 81 falls against the reading before each. The day with the most rises was December 26, 2026, with 69.
+Across the 7 readings from December 24, 2026 to December 30, 2026, we counted 82 rises and 82 falls against the reading before each. The day with the most rises was December 26, 2026, with 69.

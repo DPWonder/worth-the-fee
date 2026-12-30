@@ -174,6 +174,7 @@ Somebody who joins through a member's link gets one bonus at each site: at Rakut
 | At the rates of December 30 | A new Rakuten member gets | A new BeFrugal member gets |
 |---|---|---|
 | 1-800 Contacts, contact lenses | $58 (at 4%) | $2 (at 1%) |
+| LensCrafters | $58 (at 4%) | depends on the item (up to 8%) |
 | CVS | $56 (at 3%) | $28 (10% on $150, then 6%) |
 | GlassesUSA | $55 (at 2.5%) | $21 (7.5% on $120, then 2.5%) |
 | Sephora | $54 (at 2%) | $9.50 (5% on $150, then 4%) |

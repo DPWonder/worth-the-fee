@@ -933,8 +933,8 @@
   },
   {
    "store": "LensCrafters",
-   "read_on": "2026-12-29",
-   "rakuten": "8%",
+   "read_on": "2026-12-30",
+   "rakuten": "4%",
    "befrugal": "Up to 8%",
    "capitaloneshopping": "Not read since December 14, 2026",
    "befrugal_first_order": {
@@ -944,12 +944,11 @@
     "extra_at_most": 6
    },
    "highest": [
-    "BeFrugal",
-    "Rakuten"
+    "BeFrugal"
    ],
    "page": "https://itsworththefee.com/which-cash-back-site-pays-most-at-lenscrafters/",
    "against_usual": {
-    "rakuten": "Above its usual / usual 4%",
+    "rakuten": "Its usual rate / usual 4%",
     "befrugal": "Its usual rate / usual 8%",
     "capitaloneshopping": ""
    }

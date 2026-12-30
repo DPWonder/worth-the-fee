@@ -47,6 +47,7 @@ import extras_newyear
 import extras_honey
 import extras_need
 import extras_reach
+import extras_return
 import extras_ways
 import extras_trip
 import extras_turbo
@@ -7027,6 +7028,7 @@ b.addEventListener('click',function(){{try{{localStorage.setItem('wtf_noga','1')
     print(f"Join box that speaks to the order in hand: {extras_storeorder.place()}")
     print(f"Bonuses at a glance: {extras_glance.place()}")
     print(f"A reason to join for each kind of reader: {extras_reasons.place()}")   # after the box of the order in hand, which it leaves alone
+    print(f"Sent something back, what is left: {extras_return.place()}")   # after the boxes that look for their place beside the answer
     print(f"A way to pass the page on: {extras_passon.place()}")
     print(f"Tick boxes and calendar files of the 2027 credits: {extras_credits.place()}")
     print(f"The trip sum: {extras_trip.place()}")

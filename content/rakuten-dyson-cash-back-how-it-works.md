@@ -32,7 +32,7 @@ Rakuten's plain rate at Dyson is 1%: on December 3, 2026 the page showed 1% with
 | November 24 to December 1 | 10% to 15%, and 20% on Cyber Monday |
 | December 2 to 4 | 1% |
 | December 5 to 21 | 6% to 15%, and 20% on December 13 |
-| December 22 to 28 | 1% |
+| December 22 to 30 | 1% |
 | Newest reading, {{rates_read}} | {{rate:Dyson}} |
 
 When this site read the page with a raised rate on December 5, it gave no end date. Every change since November 24 is in the rate history further down.
@@ -119,7 +119,7 @@ For every store's rate, see [Rakuten rates today, by store](/rakuten-cash-back-r
 ## Quick answers
 
 **What rate does Rakuten pay at Dyson?**
-Read {{rates_read}}: {{rate:Dyson}}. The plain rate is 1%. From December 5 to 21, 2026 it was raised, 6% to 15% and once 20%, and on every morning from December 22 to 28 it was 1%. On Cyber Monday, November 30, it was 20%.
+Read {{rates_read}}: {{rate:Dyson}}. The plain rate is 1%. From December 5 to 21, 2026 it was raised, 6% to 15% and once 20%, and on every morning from December 22 to 30 it was 1%. On Cyber Monday, November 30, it was 20%.
 
 **Do refurbished Dyson machines earn cash back?**
 No. Refurbished items, spare parts, replacement parts and accessories are excluded.

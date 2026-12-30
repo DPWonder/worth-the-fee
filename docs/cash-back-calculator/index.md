@@ -14,7 +14,7 @@ The rate is the one on Rakuten's public page for the store. We open these pages 
 
 "Up to" is the highest rate on the store's list, and most items earn less. Where we have read that list, the box gives the lowest and the highest sum.
 
-BeFrugal is a second cash back site, and we read 318 of the stores there too. Where it brings more, the box says so and shows its button. [Both sites, store by store](https://itsworththefee.com/rakuten-vs-befrugal-rates-today/).
+BeFrugal is a second cash back site, and we read 319 of the stores there too. Where it brings more, the box says so and shows its button. [Both sites, store by store](https://itsworththefee.com/rakuten-vs-befrugal-rates-today/).
 
 ## What it takes to get the $50
 
@@ -24,13 +24,13 @@ BeFrugal has a bonus too: $10 for a new member who joins through a member's link
 
 ## What earns nothing
 
-Many stores leave something out, often gift cards, one brand or one department. We have written that down for 280 of the 501 stores read that day: the box shows the main points under the sum, and where we have the whole list, that too. For the others it says that we have no list, so read the store's page on Rakuten before you buy. [What each store leaves out, on one page](https://itsworththefee.com/rakuten-exclusions-by-store/).
+Many stores leave something out, often gift cards, one brand or one department. We have written that down for 281 of the 502 stores read that day: the box shows the main points under the sum, and where we have the whole list, that too. For the others it says that we have no list, so read the store's page on Rakuten before you buy. [What each store leaves out, on one page](https://itsworththefee.com/rakuten-exclusions-by-store/).
 
 A coupon code that is not listed on Rakuten may void the cash back, by its help page.
 
 ## If your store is not among them
 
-We read 501 stores that morning, and Rakuten has more. For a store we do not read, the box says so and gives no sum. Look for it on Rakuten's own site: if it is not there, an order there earns nothing through Rakuten. Amazon pays no percentage: [what Rakuten pays on Amazon orders](https://itsworththefee.com/does-rakuten-work-on-amazon/).
+We read 502 stores that morning, and Rakuten has more. For a store we do not read, the box says so and gives no sum. Look for it on Rakuten's own site: if it is not there, an order there earns nothing through Rakuten. Amazon pays no percentage: [what Rakuten pays on Amazon orders](https://itsworththefee.com/does-rakuten-work-on-amazon/).
 
 ## When the money comes
 
@@ -298,7 +298,7 @@ The sum is for a member. "Up to" means that most items earn less.
 | Leesa | 3% | $3.00 |
 | LEGO | up to 2.5% | up to $2.50 |
 | Lenovo | 2% | $2.00 |
-| LensCrafters | 8% (December 29) | $8.00 |
+| LensCrafters | 4% | $4.00 |
 | Levi's | 2% | $2.00 |
 | LG | 10% | $10.00 |
 | Lids | 2% | $2.00 |

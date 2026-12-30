@@ -42,7 +42,6 @@ On December 30, 2026, 15 of 489 stores we read daily showed their highest Rakute
 | Finish Line | 8% | 15% (Nov 30) |
 | Hugo Boss | 8% | 10% (Dec 26) |
 | JD Sports | 8% | 23% (Dec 22) |
-| LensCrafters | 8% | 15% (Nov 30) |
 | Priceline | Up to 8% | Up to 10% (Dec 1) |
 | Ray-Ban | Up to 8% | Up to 25% (Nov 30) |
 | 1-800-PetMeds | 6% | 15% (Dec 13) |
@@ -70,6 +69,7 @@ On December 30, 2026, 15 of 489 stores we read daily showed their highest Rakute
 | Kiehl's | 4% | 15% (Nov 30) |
 | L'Occitane | 4% | 10% (Dec 14) |
 | L.L.Bean | 4% | 15% (Nov 30) |
+| LensCrafters | 4% | 15% (Nov 30) |
 | Mattress Firm | Up to 4% | Up to 12% (Dec 21) |
 | Minted | 4% | 10% (Dec 26) |
 | Mixbook | 4% | 12% (Dec 13) |

@@ -4,13 +4,13 @@ Source: https://itsworththefee.com/stores-where-rakuten-beats-befrugal-today/
 Rates read: 2026-12-30
 Publisher: Worth the Fee (independent; this page carries disclosed referral links)
 
-On December 30, 2026, Rakuten paid a higher rate than BeFrugal at 100 of the 318 stores this site reads on both; BeFrugal was higher at 127 and 82 were equal. The other 9 showed a dollar amount on one site or both and were not compared. At 70 of those 100, both sites showed a percentage, and they are listed below by the size of Rakuten's lead; at the other 30, BeFrugal's page showed no cash back. BeFrugal is counted at the rate every order earns; at 231 of the 318 stores its page shows more, for a new member's first order only.
+On December 30, 2026, Rakuten paid a higher rate than BeFrugal at 100 of the 319 stores this site reads on both; BeFrugal was higher at 128 and 82 were equal. The other 9 showed a dollar amount on one site or both and were not compared. At 70 of those 100, both sites showed a percentage, and they are listed below by the size of Rakuten's lead; at the other 30, BeFrugal's page showed no cash back. BeFrugal is counted at the rate every order earns; at 232 of the 319 stores its page shows more, for a new member's first order only.
 
 This page is information, not financial advice. Who can skip this page: anyone not buying from one of these stores soon, and anyone whose item falls outside the category a headline rate applies to. Only one cash back site can track a given order.
 
 ## Stores where Rakuten's rate was the higher percentage on December 30, 2026
 
-The 70 stores, of the 318 read on both sites that morning, where each site showed a percentage and Rakuten's was the higher number, largest lead first. The lead is in percentage points: 10% against 4% is a lead of 6 points. Stores where either site showed no cash back or a dollar amount are left out of this table.
+The 70 stores, of the 319 read on both sites that morning, where each site showed a percentage and Rakuten's was the higher number, largest lead first. The lead is in percentage points: 10% against 4% is a lead of 6 points. Stores where either site showed no cash back or a dollar amount are left out of this table.
 
 | Store | Rakuten | BeFrugal | Rakuten higher by |
 |---|---|---|---|
@@ -89,7 +89,7 @@ The 70 stores, of the 318 read on both sites that morning, where each site showe
 
 ## Which stores have higher cash back on Rakuten than BeFrugal today?
 
-On December 30, 2026, Rakuten paid a higher rate than BeFrugal at 100 of the 318 stores this site reads on both; BeFrugal was higher at 127 and 82 were equal. The other 9 showed a dollar amount on one site or both and were not compared. At 70 of those 100, both sites showed a percentage, and they are listed below by the size of Rakuten's lead; at the other 30, BeFrugal's page showed no cash back. BeFrugal is counted at the rate every order earns; at 231 of the 318 stores its page shows more, for a new member's first order only. Many of these are "up to" rates, which apply to some items only.
+On December 30, 2026, Rakuten paid a higher rate than BeFrugal at 100 of the 319 stores this site reads on both; BeFrugal was higher at 128 and 82 were equal. The other 9 showed a dollar amount on one site or both and were not compared. At 70 of those 100, both sites showed a percentage, and they are listed below by the size of Rakuten's lead; at the other 30, BeFrugal's page showed no cash back. BeFrugal is counted at the rate every order earns; at 232 of the 319 stores its page shows more, for a new member's first order only. Many of these are "up to" rates, which apply to some items only.
 
 ## Where is Rakuten's lead over BeFrugal largest today?
 

@@ -50,7 +50,7 @@ A Visa or Mastercard gift card is typed in like any other card number, and none 
 - **T to W:** Talbots, Tarte, Tecovas, The Container Store, Thrive Market, Tillys, Timberland, Tire Rack, Tommy Bahama, Torrid, Tractor Supply, Travis Mathew, Trip.com, Tumi, Uniqlo, Vans, Viator, Vineyard Vines, Vionic, Vivid Seats, Whirlpool, White House Black Market
 - **Z:** Zales, Zappos, Zwilling
 
-At 233 other stores the terms were read and do not say. A store named nowhere here was not read for this page: look at "Exclusions" on its Rakuten page.
+At 234 other stores the terms were read and do not say. A store named nowhere here was not read for this page: look at "Exclusions" on its Rakuten page.
 
 Rakuten's gift card FAQ, read December 22, 2026, adds Best Buy, Marriott, Old Navy and Petco, for the part paid with the card. At Best Buy the store's own terms leave out only the purchase of gift cards, and at Old Navy and Petco they say just "gift cards"; until the two agree, the stricter reading is the safer one.
 
@@ -111,7 +111,7 @@ Whether buying a gift card earns is another question; see [gift cards and Rakute
 ## Quick answers
 
 **Can you pay with a gift card and still get Rakuten cash back?**
-At 178 stores, no: their terms give nothing on what is paid with one. At 233 others whose terms were read, they do not say.
+At 178 stores, no: their terms give nothing on what is paid with one. At 234 others whose terms were read, they do not say.
 
 **Does Rakuten cash back work with PayPal?**
 Usually. None of the 191 stores' terms read between December 20 and 23, 2026 excludes PayPal, but Rakuten says its pop-up can interrupt tracking.

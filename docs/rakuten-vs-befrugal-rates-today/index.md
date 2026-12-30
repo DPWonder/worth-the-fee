@@ -4,9 +4,9 @@ Source: https://itsworththefee.com/rakuten-vs-befrugal-rates-today/
 Rates read: 2026-12-30
 Publisher: Worth the Fee (independent; this page carries disclosed referral links)
 
-On December 30, 2026, we read the cash back rate for 318 stores on both Rakuten and BeFrugal: BeFrugal's rate for every order was higher at 127, Rakuten's rate at 100, and 82 were tied. The other 9 showed a dollar amount in place of a percentage and were not compared. BeFrugal's pages show a higher figure at 231 of these stores, mostly 5 points more, but only for a new member's first order, where it adds at most $6. Many rates are "up to" rates that apply to some items only, so the higher rate is not always the higher payout on what you buy.
+On December 30, 2026, we read the cash back rate for 319 stores on both Rakuten and BeFrugal: BeFrugal's rate for every order was higher at 128, Rakuten's rate at 100, and 82 were tied. The other 9 showed a dollar amount in place of a percentage and were not compared. BeFrugal's pages show a higher figure at 232 of these stores, mostly 5 points more, but only for a new member's first order, where it adds at most $6. Many rates are "up to" rates that apply to some items only, so the higher rate is not always the higher payout on what you buy.
 
-New to both sites? A first $100 order brings more at Rakuten at all 218 stores where both sums can be worked out, because of its $50 bonus for joining through a member's link, if every item earns cash back. BeFrugal's higher first-order rate is counted in. On a first $500 order it is 208 of 217. For somebody who has never ordered from the store, BeFrugal brings more at Temu on a $100 order ($55 against $52) and at Shein on a $500 order ($91 against $65).
+New to both sites? A first $100 order brings more at Rakuten at all 219 stores where both sums can be worked out, because of its $50 bonus for joining through a member's link, if every item earns cash back. BeFrugal's higher first-order rate is counted in. On a first $500 order it is 209 of 218. For somebody who has never ordered from the store, BeFrugal brings more at Temu on a $100 order ($55 against $52) and at Shein on a $500 order ($91 against $65).
 
 For one store and one order: type both at https://itsworththefee.com/rakuten-vs-befrugal-rates-today/#look-up and the page shows what each site's rate pays on it in dollars, new-member bonus included.
 
@@ -61,6 +61,7 @@ For one store and one order: type both at https://itsworththefee.com/rakuten-vs-
 | HSN | 2% | 6% | 11% for up to $120 of a new member's first order, then 6% | BeFrugal |
 | Hydro Flask | 6% | 2% | 7% for up to $120 of a new member's first order, then 2% | Rakuten |
 | Kiehl's | 4% | 8% | 13% for up to $120 of a new member's first order, then 8% | BeFrugal |
+| LensCrafters | 4% | Up to 8% | up to 13% for a new member's first order (at most $6 extra), then up to 8% | BeFrugal |
 | LG | 10% | 6% | 11% for up to $120 of a new member's first order, then 6% | Rakuten |
 | Saks Fifth Avenue | 2% | 6% | 11% for up to $120 of a new member's first order, then 6% | BeFrugal |
 | Sam Edelman | 3% | Up to 7% | up to 12% for a new member's first order (at most $6 extra), then up to 7% | BeFrugal |
@@ -336,10 +337,10 @@ For one store and one order: type both at https://itsworththefee.com/rakuten-vs-
 ## Quick answers
 
 **Does Rakuten or BeFrugal pay more cash back today?**
-By the rate that later orders earn too, not only a new member's first, read on December 30, 2026, BeFrugal paid more at 127 of the 318 stores we read at both sites, Rakuten paid more at 100, and 82 were the same (30 of those showed no cash back at either site). 9 were not compared because a site showed a dollar amount in place of a percentage. BeFrugal's own pages show a higher figure at 231 of them: that is for a new member's first order, where it adds at most $6. By that figure BeFrugal is ahead at 234. Many of these are "up to" rates, which apply to some items only.
+By the rate that later orders earn too, not only a new member's first, read on December 30, 2026, BeFrugal paid more at 128 of the 319 stores we read at both sites, Rakuten paid more at 100, and 82 were the same (30 of those showed no cash back at either site). 9 were not compared because a site showed a dollar amount in place of a percentage. BeFrugal's own pages show a higher figure at 232 of them: that is for a new member's first order, where it adds at most $6. By that figure BeFrugal is ahead at 235. Many of these are "up to" rates, which apply to some items only.
 
 **New to both: does a first order bring more at Rakuten or at BeFrugal?**
-By the rates read on December 30, 2026, BeFrugal's higher first-order rate included, a first $100 order brings somebody new more at Rakuten at all 218 stores where both sums can be worked out, and a first $500 order at 208 of 217. For somebody who has never ordered from the store, BeFrugal brings more at Temu on a $100 order ($55 against $52) and at Shein on a $500 order ($91 against $65). Rakuten adds a $50 bonus for people who join through a member's link and spend $50 within 90 days; BeFrugal, by its refer-a-friend page, adds $10 once you have earned $10 there. The sums hold only if every item earns cash back. After the first order, compare the two rates store by store.
+By the rates read on December 30, 2026, BeFrugal's higher first-order rate included, a first $100 order brings somebody new more at Rakuten at all 219 stores where both sums can be worked out, and a first $500 order at 209 of 218. For somebody who has never ordered from the store, BeFrugal brings more at Temu on a $100 order ($55 against $52) and at Shein on a $500 order ($91 against $65). Rakuten adds a $50 bonus for people who join through a member's link and spend $50 within 90 days; BeFrugal, by its refer-a-friend page, adds $10 once you have earned $10 there. The sums hold only if every item earns cash back. After the first order, compare the two rates store by store.
 
 **Where is the gap between Rakuten and BeFrugal widest today?**
 In BeFrugal's favor, the widest gap on December 30, 2026 was at NordVPN (BeFrugal 40%, Rakuten 20%). In Rakuten's favor, it was at McAfee (BeFrugal up to 45%, Rakuten 95%). The gap is between the two rates as read, not between what a given item earns.

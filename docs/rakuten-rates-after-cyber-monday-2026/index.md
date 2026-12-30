@@ -4,7 +4,7 @@ Source: https://itsworththefee.com/rakuten-rates-after-cyber-monday-2026/
 Rates read: 2026-12-30
 Publisher: Worth the Fee (independent; this page ends with a disclosed referral link)
 
-On December 30, 2026, 30 days after Cyber Monday, 48 of the 168 stores we read every morning still showed the same Rakuten cash back rate as on Cyber Monday, November 30, 2026. 89 showed a lower rate and 5 a higher one; 24 showed no cash back on both days.
+On December 30, 2026, 30 days after Cyber Monday, 48 of the 169 stores we read every morning still showed the same Rakuten cash back rate as on Cyber Monday, November 30, 2026. 90 showed a lower rate and 5 a higher one; 24 showed no cash back on both days.
 
 | Store | Nov 30 (Cyber Monday) | Dec 30 | Against Cyber Monday |
 |---|---|---|---|
@@ -22,6 +22,7 @@ On December 30, 2026, 30 days after Cyber Monday, 48 of the 168 stores we read e
 | Adidas | Up to 15% | Up to 4% | lower |
 | Kiehl's | 15% | 4% | lower |
 | L.L.Bean | 15% | 4% | lower |
+| LensCrafters | 15% | 4% | lower |
 | Oakley | Up to 25% | Up to 4% | lower |
 | Sunglass Hut | Up to 15% | Up to 4% | lower |
 | Tarte | 15% | 4% | lower |
@@ -178,7 +179,7 @@ On December 30, 2026, 30 days after Cyber Monday, 48 of the 168 stores we read e
 | Dick's Sporting Goods | 2% | Up to 2% | higher |
 
 **Do Rakuten's Cyber Monday rates last after Monday?**
-For some stores. On December 30, 2026, 48 of 168 stores read still showed their Cyber Monday rate and 89 showed less, among them Viator (10%, was 15%), Finish Line (8%, was 15%), JD Sports (8%, was 15%), Priceline (up to 8%, was up to 10%), Ray-Ban (up to 8%, was up to 25%), Foot Locker (6%, was 15%).
+For some stores. On December 30, 2026, 48 of 169 stores read still showed their Cyber Monday rate and 90 showed less, among them Viator (10%, was 15%), Finish Line (8%, was 15%), JD Sports (8%, was 15%), Priceline (up to 8%, was up to 10%), Ray-Ban (up to 8%, was up to 25%), Foot Locker (6%, was 15%).
 
 **Which stores still pay their Cyber Monday rate on Rakuten?**
 On December 30, 2026: Booking.com (up to 8%), TurboTax (5%), 1-800 Contacts (4%), Reebok (4%), Tripadvisor (4%), Acer (3%), Cabela's (3%), CVS (3%), and 40 more in the table.

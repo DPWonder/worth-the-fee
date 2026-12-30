@@ -9,9 +9,9 @@
  "how_read": "Once a day, at about 5 AM Pacific, a script reads each public page and records what it shows.",
  "date_read": "2026-12-30",
  "what": "Stores whose Rakuten headline rate on 2026-12-30 differs from that store's reading before it.",
- "stores": 3,
+ "stores": 4,
  "up": 2,
- "down": 1,
+ "down": 2,
  "movers": [
   {
    "store": "AliExpress",
@@ -28,6 +28,14 @@
    "direction": "up",
    "previous_reading": "2026-12-29",
    "page": null
+  },
+  {
+   "store": "LensCrafters",
+   "from": "8%",
+   "to": "4%",
+   "direction": "down",
+   "previous_reading": "2026-12-29",
+   "page": "https://itsworththefee.com/rakuten-lenscrafters-cash-back-how-it-works/"
   },
   {
    "store": "Patagonia",

@@ -4,9 +4,9 @@ Source: https://itsworththefee.com/rakuten-rate-history/
 Rates read: 2026-12-30
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-The headline Rakuten cash back rate at 506 large stores, read from each store's page on rakuten.com once a day since November 24, 2026. Newest reading: December 30, 2026. 15303 readings over 37 days so far.
+The headline Rakuten cash back rate at 506 large stores, read from each store's page on rakuten.com once a day since November 24, 2026. Newest reading: December 30, 2026. 15304 readings over 37 days so far.
 
-Since November 24, 2026, this page has recorded Rakuten's headline cash back rate every morning: 15303 readings of 506 stores over 37 days, the newest on December 30, 2026, when 501 stores were read (70 on the first day). The widest swing recorded so far is at NordVPN: a low of 20% (first read December 5, 2026) and a high of 100% (first read December 7, 2026), 80 percentage points apart. 267 of the 506 stores showed more than one headline rate in that time; the other 239 read the same every day they were read.
+Since November 24, 2026, this page has recorded Rakuten's headline cash back rate every morning: 15304 readings of 506 stores over 37 days, the newest on December 30, 2026, when 502 stores were read (70 on the first day). The widest swing recorded so far is at NordVPN: a low of 20% (first read December 5, 2026) and a high of 100% (first read December 7, 2026), 80 percentage points apart. 267 of the 506 stores showed more than one headline rate in that time; the other 239 read the same every day they were read.
 
 ## Biggest swings recorded so far
 
@@ -281,7 +281,7 @@ Since November 24, 2026, this page has recorded Rakuten's headline cash back rat
 | Leesa | 3% | 3% (Dec 3) | 3% (Dec 3) | 0 | 28 |
 | LEGO | Up to 2.5% | Up to 20% (Dec 4) | Up to 12% (Nov 29) | 11 | 32 |
 | Lenovo | 2% | 15% (Nov 30) | 2% (Nov 24) | 7 | 37 |
-| LensCrafters | 8% | 15% (Nov 30) | 12% (Nov 29) | 8 | 31 |
+| LensCrafters | 4% | 15% (Nov 30) | 12% (Nov 29) | 9 | 32 |
 | Levi's | 2% | 15% (Nov 30) | 10% (Nov 25) | 11 | 36 |
 | LG | 10% | 15% (Dec 19) | 10% (Dec 2) | 9 | 29 |
 | Lids | 2% | 2% (Dec 2) | 2% (Dec 2) | 0 | 29 |
@@ -543,10 +543,10 @@ Since November 24, 2026, this page has recorded Rakuten's headline cash back rat
 ## Questions
 
 **How far back does this Rakuten cash back rate history go?**
-The first reading was taken on November 24, 2026 and the newest on December 30, 2026: 15303 readings of 506 stores over 37 days. Rates before November 24, 2026 are not in this file.
+The first reading was taken on November 24, 2026 and the newest on December 30, 2026: 15304 readings of 506 stores over 37 days. Rates before November 24, 2026 are not in this file.
 
 **Which store's Rakuten cash back rate has changed the most?**
 In these readings, NordVPN: its lowest headline rate was 20% (first read December 5, 2026) and its highest was 100% (first read December 7, 2026), a gap of 80 percentage points. Readings began on November 24, 2026, so earlier rates are not covered.
 
 **How often do Rakuten cash back rates change?**
-Between November 24, 2026 and December 30, 2026, 267 of the 506 stores read showed more than one headline rate, and 239 showed the same rate on every reading. Across all stores the headline rate differed from the previous reading 1482 times. Rates are read once a day, so a change within a day is not counted.
+Between November 24, 2026 and December 30, 2026, 267 of the 506 stores read showed more than one headline rate, and 239 showed the same rate on every reading. Across all stores the headline rate differed from the previous reading 1483 times. Rates are read once a day, so a change within a day is not counted.

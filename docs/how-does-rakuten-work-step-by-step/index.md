@@ -67,7 +67,7 @@ Rakuten's payment page lists PayPal, check, Bilt points and Samsung Cash. Its ho
 
 ## What the steps earn now
 
-On December 30, 2026, this site read 501 stores on Rakuten: the middle rate was 2%, and 15 stores showed 10% or more.
+On December 30, 2026, this site read 502 stores on Rakuten: the middle rate was 2%, and 15 stores showed 10% or more.
 
 | Store | Rakuten rate, December 30, 2026 |
 |---|---|

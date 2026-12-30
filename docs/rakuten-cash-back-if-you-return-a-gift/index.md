@@ -6,7 +6,7 @@ Publisher: Worth the Fee (independent; some pages end with a disclosed referral 
 
 Return a whole order and you normally lose its Rakuten cash back; return a part and the cash back is cut or lost. That can still happen once the cash back is confirmed: Rakuten's terms, updated December 10, 2026, let it deduct cash back from your account for returns and cancellations, and name no last day for it. Cash back first waits as pending, typically 3 to 14 weeks, partly in case of returns. A new member who returns the order that met the $50 bonus requirement can lose that bonus too.
 
-This page is information, not financial advice. The Rakuten button on this page is this site's own refer-a-friend link; if you join through it and qualify, the person who runs this site also gets a bonus from Rakuten, $50 when read on December 22, 2026. Rakuten's pages on returns, tracking and missing cash back, and its terms, were read again that day.
+This page is information, not financial advice. The Rakuten button on this page is this site's own refer-a-friend link; if you join through it and qualify, the person who runs this site also gets a bonus from Rakuten, $50 when read on December 22, 2026. Rakuten's pages on returns, tracking and missing cash back, and its terms, were read again on December 30, 2026.
 
 ## The rules in one table
 
@@ -17,6 +17,19 @@ This page is information, not financial advice. The Rakuten button on this page 
 | Exchange it at the store | If the store books a cancellation and a new sale, it may count as a canceled order |
 | Send it back once the cash back is confirmed | The terms let Rakuten deduct it from your account (section 10.4) |
 | Do that again and again | The terms count a pattern of returns after the cash back was credited as abuse; cash back and the account can go (section 11.3) |
+
+## Will a partial refund affect your Rakuten cash back?
+
+Yes. Rakuten's terms pay on the net purchase, with returns left out (section 7.1). Its help page says the cash back "will be adjusted" and that partial returns "may void Cash Back." So a partial return has two possible ends:
+
+| The order | Cash back before | Left, if it is adjusted | Left, if the store's terms void it |
+|---|---|---|---|
+| $100 at 5%, a $30 item goes back | $5 | $3.50 | $0 |
+| $200 at 10%, a $60 item goes back | $20 | $14 | $0 |
+
+Read the store's terms on Rakuten before you send one item back: at Nike and HP it voids the whole order.
+
+## What else decides it
 
 Rakuten says the loss depends on the store's policy. In the account, such an order can show as "Ineligible."
 

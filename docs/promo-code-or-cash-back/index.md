@@ -4,7 +4,7 @@ Source: https://itsworththefee.com/promo-code-or-cash-back/
 Facts checked: 2026-12-30
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-Usually the code: take whichever is more dollars. On December 30, 2026 the cash back at Rakuten, a free cash back site, was under 10% at 400 of the 415 stores where we read a percentage, so a 10% code took more off there. Often you cannot have both. We have read what the terms of 413 stores on Rakuten say about codes (newest reading December 30, 2026): 65 cancel the cash back if you use a code from elsewhere, 217 say it may be canceled, and 131 say nothing about codes.
+Usually the code: take whichever is more dollars. On December 30, 2026 the cash back at Rakuten, a free cash back site, was under 10% at 401 of the 416 stores where we read a percentage, so a 10% code took more off there. Often you cannot have both. We have read what the terms of 413 stores on Rakuten say about codes (newest reading December 30, 2026): 65 cancel the cash back if you use a code from elsewhere, 217 say it may be canceled, and 131 say nothing about codes.
 
 Rakuten has more stores than the 413 counted here: they are the ones whose terms we have, read between December 2 and December 30, 2026. This page is information, not financial advice. When checked on December 30, 2026, Rakuten's referral offer was a $50 bonus after you join and spend $50 on qualifying purchases within 90 days. The terms on Rakuten's refer-a-friend page, read December 30, 2026, give 11:59 PM Pacific on March 31, 2027 as the last moment to join.
 

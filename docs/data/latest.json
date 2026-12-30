@@ -263,6 +263,7 @@
    "Leesa": "3%",
    "LEGO": "Up to 2.5%",
    "Lenovo": "2%",
+   "LensCrafters": "4%",
    "Levi's": "2%",
    "LG": "10%",
    "Lids": "2%",
@@ -512,7 +513,7 @@
    "Zumiez": "None",
    "Zwilling": "1.5%"
   },
-  "stores_read": 501,
+  "stores_read": 502,
   "compared_with": "2026-12-29",
   "rose": [
    {
@@ -522,6 +523,11 @@
    }
   ],
   "fell": [
+   {
+    "store": "LensCrafters",
+    "from": "8%",
+    "to": "4%"
+   },
    {
     "store": "Patagonia",
     "from": "5%",
