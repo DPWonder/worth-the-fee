@@ -58,4 +58,6 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
+          # Owner 2026-12-30: research/run-small exists while the site runs small on purpose (one run a day, or none). Then a day without the Mac is the plan, not a fault.
+          if [ -f research/run-small ]; then echo "The site runs small on purpose; no notice."; exit 0; fi
           gh issue create --title "Daily run missed on $(date +%F)" --body "The Mac's 9 AM job had not published by 11 AM Pacific. The cloud backup refreshed the Rakuten rates and republished the site, but no new pages or posts were made today. Most likely the Claude app is closed on the Mac. Open it and the next run picks up."
