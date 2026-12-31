@@ -79,7 +79,7 @@ Yes, for some cards. Rakuten's public credit card page, read signed out on {{rkc
 
 {{rkcards:raisedtable}}
 
-**Is it high right now?** On {{rkcards:day}} the top of Rakuten's list was {{rkcards:top}}. Doctor of Credit's log, last read December 28, 2026, calls $350 for Citi Strata Elite and $275 for Citi Double Cash all-time highs. Rakuten gives no end date, and the amounts can fall fast: in November one Frequent Miler reader saw the Citi cards go from $150 back to $50 from one day to the next. The "earlier amount" in the table is the one Rakuten prints beside the new one.
+**Is it high right now?** On {{rkcards:day}} the top of Rakuten's list was {{rkcards:top}}. Doctor of Credit's log, last read December 28, 2026, called $350 for Citi Strata Elite and $275 for Citi Double Cash all-time highs; on December 30 Rakuten listed $375 for the Strata Elite. Rakuten gives no end date, and the amounts can fall fast: in November one Frequent Miler reader saw the Citi cards go from $150 back to $50 from one day to the next.
 
 What Rakuten's pages for the Citi cards ask, as read on December 21, 2026 (the Bank of America and Chase conditions were not read, so check them on the card's Rakuten page):
 

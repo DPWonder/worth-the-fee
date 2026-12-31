@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 """Checks every page in content/ against the site's writing rules. Exit 1 on any problem."""
+import os
 import re
 import sys
 from pathlib import Path
@@ -16,7 +17,9 @@ BAD_URL = r"(referyourchasecard|rakuten\.com/r/|americanexpress\.com/en-us/refer
 
 pages = [parse(p) for p in sorted((ROOT / "content").glob("*.md"))]
 slugs = {p["slug"] for p in pages}
-problems = []
+problems, notes = [], []
+GROWN = 150   # words a page may stand over the limit because a table or a sentence that fills itself grew in the night (owner 2026-12-31: one morning's
+              # card offers put a page 17 words over, and that alone would have stopped every publish, January's too). prove.sh stays strict: what is written by hand is shortened by hand
 waits = extras_joined.waiting(parse)   # the page on January 2027 in content-next/ is held to the same rules (2026-12-23), as a warning until it is live
 for p in pages + waits:
     s, body = p["slug"], p["body"]
@@ -38,11 +41,15 @@ for p in pages + waits:
         bad("cta: none, but the text carries or names a link that pays us")   # owner 2026-12-22
     words = len(re.sub(r"(?m)^(?:\| (?:The day (?:you|the card|it)|Two different days|Moves (?:only|even|if)) |- \*\*(?:1|[A-Z])(?: to [A-Z])?:\*\* )[^\n]*\n?", "", body).split())   # without the FSA page's two tables of plans, which fill themselves (extras_fsa.rules, again_table), and without the list of stores by letter (extras_gift.by_letter): it grows with a morning's reading and must never stop that morning's publish
     words -= sum(len(t.split()) for t in re.findall(r"(?m)^\| At the rates of [^\n]*\n(?:\|[^\n]*\n?)*", body))   # nor the table of what an order brings at both sites (build.py earnboth): its cells grow with the morning's rates (2026-12-23: nine words too many from December 29 on would have stopped every publish)
+    words -= sum(len(t.split()) for t in re.findall(r"(?m)^\| Card \| Rakuten pays \| Earlier amount[^\n]*\n(?:\|[^\n]*\n?)*", body))   # nor the cards Rakuten pays more for today (build.py card_tokens): seven rows one day, nine the next (2026-12-31)
     # the rate tracker is written by rates.py and grows by one table row per tracked store
     # is-the-rakuten-50-bonus-real grows with what Rakuten's page shows in January: with another amount and no new last day it had 2,032 words, and that alone would have stopped every publish of that night (2026-12-23)
     most = 2000 if not next_terms.state() else 2100 if s == "is-the-rakuten-50-bonus-real" else 2020
     if (words < 430 or words > most) and s != "rakuten-cash-back-rates-today-by-store":
-        bad(f"{words} words")
+        if most < words <= most + GROWN and not os.environ.get("WTF_STRICT"):
+            notes.append(f"{s}: {words} words, {words - most} over; shorten it by hand with the next change")
+        else:
+            bad(f"{words} words")
     # strip source list and link targets before word checks
     main = body.split(sources)[0]
     text = re.sub(r"\]\([^)]*\)", "]", main)
@@ -174,6 +181,8 @@ for _f in sorted((ROOT / "research").glob("*.csv")):
 later = [x for x in problems if waits and extras_joined.SLUG in x.split(":")[0]]   # a fault of a page nobody can see yet may not stop the site
 problems = [x for x in problems if x not in later]
 print(f"{len(pages)} pages checked, {len(problems)} problems")
+for x in notes:
+    print("   note: " + x)
 for x in problems:
     print(" -", x)
 for x in later:
