@@ -249,7 +249,7 @@ def place():
     for slug, lead in SISTER.items():
         put(slug, "sister", box("sister", f"<strong>{lead}</strong> " + offer % (" once you qualify", ", and one order can be enough"), f"{end}. {later}"))
 
-    if datetime.date.today().isoformat() <= "2026-12-30":   # the one day of that offer (owner 2026-12-29, 9:10 PM): it is paid into a Rakuten account, so somebody without one starts there
+    if datetime.date.today().isoformat() <= "2026-12-31":   # still $400 after December 30 had ended in the East; the one day of that offer (owner 2026-12-29, 9:10 PM): it is paid into a Rakuten account, so somebody without one starts there
         put("rakuten-sofi-400-december-30-2026", "sofi", box("sofi", "<strong>No Rakuten account yet? That comes first.</strong> Rakuten credits its $400 there. Joining through this link has a bonus of its own: "
             f"{s['now']} after {s['spend']} of qualifying purchases within {s['window']}; whether a bank account counts as one is not confirmed. {OURS}", f"{end}. SoFi pays us nothing."))
 
