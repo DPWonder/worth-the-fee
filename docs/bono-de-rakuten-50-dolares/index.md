@@ -20,7 +20,7 @@ El botón de esta página es nuestro propio enlace de referido: si te unes con �
 
 ## Hasta cuándo puedes unirte
 
-Hasta las 11:59 p. m., hora del Pacífico, del 31 de marzo de 2027, según las condiciones de Rakuten, consultadas el 30 de diciembre de 2026. Es la fecha para unirte, no para comprar: los 90 días empiezan a contar cuando te unes. Rakuten no aclara si el día en que te unes cuenta. Para ir a lo seguro, cuéntalo como el día 1: si te unes el 30 de diciembre de 2026, haz tus compras a más tardar el 29 de marzo de 2027.
+Hasta las 11:59 p. m., hora del Pacífico, del 31 de marzo de 2027, según las condiciones de Rakuten, consultadas el 30 de diciembre de 2026. Es la fecha para unirte, no para comprar: los 90 días empiezan a contar cuando te unes. Rakuten no aclara si el día en que te unes cuenta. Para ir a lo seguro, cuéntalo como el día 1: si te unes el 31 de diciembre de 2026, haz tus compras a más tardar el 30 de marzo de 2027.
 
 Desde septiembre de 2025 han pasado cinco fechas límite seguidas, y la oferta de $50 siguió después de cada una. La siguiente, el 31 de diciembre de 2026, Rakuten la cambió antes de que llegara. Eso no garantiza que la próxima vez pase lo mismo. Rakuten puede cambiar o cancelar la oferta en cualquier momento. Te toca el bono que esté vigente el día en que te registras.
 
@@ -33,7 +33,7 @@ Desde septiembre de 2025 han pasado cinco fechas límite seguidas, y la oferta d
 | Sale el pago | El siguiente 15 de febrero, 15 de mayo, 15 de agosto o 15 de noviembre |
 | Saldo mínimo para cobrar | $5 |
 
-Por ejemplo, si compras el 30 de diciembre de 2026, el bono sale a más tardar el 15 de mayo de 2027 si la tienda confirma en 3 semanas, y el 15 de agosto de 2027 si tarda 14. Según la página de ayuda de Rakuten, un pedido confirmado en 3 semanas podría entrar en el pago del 15 de febrero de 2027; según su blog, en ese pago solo entra lo confirmado hasta el 31 de diciembre de 2026. No está confirmado que Rakuten pague un bono de referido antes de esas fechas. Elige en tu cuenta cómo quieres cobrar: PayPal y cheque piden una dirección postal.
+Por ejemplo, si compras el 31 de diciembre de 2026, el bono sale a más tardar el 15 de mayo de 2027 si la tienda confirma en 3 semanas, y el 15 de agosto de 2027 si tarda 14. Según la página de ayuda de Rakuten, un pedido confirmado en 3 semanas podría entrar en el pago del 15 de febrero de 2027; según su blog, en ese pago solo entra lo confirmado hasta el 31 de diciembre de 2026. No está confirmado que Rakuten pague un bono de referido antes de esas fechas. Elige en tu cuenta cómo quieres cobrar: PayPal y cheque piden una dirección postal.
 
 ## Qué compras no cuentan
 

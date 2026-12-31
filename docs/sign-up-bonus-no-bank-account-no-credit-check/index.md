@@ -32,7 +32,7 @@ The offers of $200 and more that we have read are for a new bank account or a cr
 
 None of these helps with a bill that is due this month.
 
-- **Rakuten:** the bonus is confirmed together with the order that earned it, typically after 3 to 14 weeks, and goes out on the next of four payment days a year. An order made on December 30, 2026 is paid by May 15, 2027 if the store confirms it in 3 weeks, and by August 15, 2027 if it takes 14. By Rakuten's help page one confirmed in 3 weeks could be in the payment of February 15, 2027; its blog counts only what is confirmed by December 31 for that one.
+- **Rakuten:** the bonus is confirmed together with the order that earned it, typically after 3 to 14 weeks, and goes out on the next of four payment days a year. An order made on December 31, 2026 is paid by May 15, 2027 if the store confirms it in 3 weeks, and by August 15, 2027 if it takes 14. By Rakuten's help page one confirmed in 3 weeks could be in the payment of February 15, 2027; its blog counts only what is confirmed by December 31 for that one.
 - **BeFrugal:** the bonus can be withdrawn 30 to 90 days after the purchase. PayPal payouts start at one cent, checks at $25.
 - **TopCashback:** its bonus terms do not say when the $25 is paid.
 

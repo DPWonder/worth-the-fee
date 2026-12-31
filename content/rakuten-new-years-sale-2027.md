@@ -9,6 +9,8 @@ checked: 2026-12-26
 
 {{ny:lead}} {{ny:count}}
 
+Rakuten's blog, read December 31, 2026, lists year-end sales that 11 stores run themselves, among them Best Buy (to December 31, 2026) and Sephora (to January 3, 2027). It names no raised cash back for them.
+
 This page is information, not financial advice. This site has read the rates at Rakuten, a free cash back site, every morning since November 24, 2026. It can say what a store paid and pays; it cannot say what a store will pay {{until:2026-12-31|on New Year's Eve or New Year's Day|tomorrow}}.
 
 ## What people buy at New Year, and what it pays back today
@@ -39,7 +41,7 @@ The page changes by itself after each morning's reading. Whether a sale is on ac
 ## Quick answers
 
 **Is Rakuten having a New Year's sale?**
-{{ny:lead}}
+{{ny:lead}} Rakuten's blog, read December 31, 2026, lists year-end sales that 11 stores run themselves, among them Best Buy (to December 31, 2026) and Sephora (to January 3, 2027). It names no raised cash back for them.
 
 **{{until:2026-12-31|Do Rakuten rates go up on New Year's Day?|Are Rakuten's rates higher around New Year's Day?}}**
 {{until:2026-12-31|Not known in advance.|It differs by store, so look yours up above.}} Our daily readings start on November 24, 2026, so they hold no earlier New Year. The table above shows each store's highest rate since December 1.
@@ -50,5 +52,6 @@ Yes, when the store pays cash back that day and you start at Rakuten's site, app
 ## Sources
 
 - [Rakuten: promotions page, read each morning](https://www.rakuten.com/f/promotion)
+- [Rakuten blog: year-end and New Year sales at its partner stores, December 30, 2026](https://www.rakuten.com/blog/year-end-new-year-sales/)
 - [Rakuten: terms and conditions](https://www.rakuten.com/help/article/terms-conditions)
 - [Rakuten: why an order may earn no cash back](https://www.rakuten.com/help/article/why-didnt-i-earn-cash-back-360036367393)

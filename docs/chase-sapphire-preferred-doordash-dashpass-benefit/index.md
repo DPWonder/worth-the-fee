@@ -19,7 +19,7 @@ Chase puts the value of DashPass at $120 a year. DoorDash's help page, seen in a
 
 ## How long DashPass lasts
 
-Chase's terms say the membership runs "from activation until December 31, 2029 or for 12 months, whichever is longer." Activate in 2026 and it lasts about three years. Activate in late 2029 and it lasts 12 months from that date.
+Chase's terms say the membership runs "from activation until December 31, 2029 or for 12 months, whichever is longer." Activate it around New Year 2027 and it lasts about three years. Activate in late 2029 and it lasts 12 months from that date.
 
 Sources disagree on the activation deadline. Chase's terms, Chase's Preferred update page and DoorDash all say December 31, 2029. A search summary of an older Chase page gave December 31, 2027. The 2029 date was on those pages when read in full on November 21, 2026, and on Chase's card page on December 10.
 

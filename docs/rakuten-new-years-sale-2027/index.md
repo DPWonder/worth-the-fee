@@ -6,6 +6,8 @@ Publisher: Worth the Fee (independent; some pages end with a disclosed referral 
 
 Rakuten's promotions page does not name a New Year's sale yet: on December 30, 2026 its first heading reads "Shop extra Cash Back for a limited time". Waiting is a guess, so look at your store: of 416 stores read on December 30, 2026, 232 had paid more on at least one morning since December 1, and 184 had not. Dyson shows 1% and showed 20% on December 13; Under Armour shows 2% and showed 20% on December 3; iHerb shows 6% and showed 20% on December 6.
 
+Rakuten's blog, read December 31, 2026, lists year-end sales that 11 stores run themselves, among them Best Buy (to December 31, 2026) and Sephora (to January 3, 2027). It names no raised cash back for them.
+
 This page is information, not financial advice. This site has read the rates at Rakuten, a free cash back site, every morning since November 24, 2026. It can say what a store paid and pays; it cannot say what a store will pay on New Year's Eve or New Year's Day.
 
 ## What people buy at New Year, and what it pays back today
@@ -79,7 +81,7 @@ The page changes by itself after each morning's reading. Whether a sale is on ac
 ## Quick answers
 
 **Is Rakuten having a New Year's sale?**
-Rakuten's promotions page does not name a New Year's sale yet: on December 30, 2026 its first heading reads "Shop extra Cash Back for a limited time".
+Rakuten's promotions page does not name a New Year's sale yet: on December 30, 2026 its first heading reads "Shop extra Cash Back for a limited time". Rakuten's blog, read December 31, 2026, lists year-end sales that 11 stores run themselves, among them Best Buy (to December 31, 2026) and Sephora (to January 3, 2027). It names no raised cash back for them.
 
 **Do Rakuten rates go up on New Year's Day?**
 Not known in advance. Our daily readings start on November 24, 2026, so they hold no earlier New Year. The table above shows each store's highest rate since December 1.
@@ -90,5 +92,6 @@ Yes, when the store pays cash back that day and you start at Rakuten's site, app
 ## Sources
 
 - [Rakuten: promotions page, read each morning](https://www.rakuten.com/f/promotion)
+- [Rakuten blog: year-end and New Year sales at its partner stores, December 30, 2026](https://www.rakuten.com/blog/year-end-new-year-sales/)
 - [Rakuten: terms and conditions](https://www.rakuten.com/help/article/terms-conditions)
 - [Rakuten: why an order may earn no cash back](https://www.rakuten.com/help/article/why-didnt-i-earn-cash-back-360036367393)

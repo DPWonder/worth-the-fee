@@ -24,7 +24,6 @@ An order from that weekend that your Rakuten account still does not show is long
 
 | Store | Ordered on Black Friday, November 27 | Ordered on Cyber Monday, November 30 |
 |---|---|---|
-| Best Buy | over | December 30 |
 | Lenovo, Quill | January 11, 2027 | January 14, 2027 |
 | QVC | January 14, 2027 | January 14, 2027 |
 | Lowe's, Nike, HP, Backcountry, iHerb | January 26, 2027 | January 29, 2027 |
