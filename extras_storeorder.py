@@ -117,7 +117,7 @@ def sums(b, store, rate, s, nots, day):
     return (f"<strong>New to Rakuten? {'A first order with $100' if store in FIRST else '$100'} of qualifying items at {name} brings back:</strong>"
             + LINE % (up + _usd(50 + now), "if you join through this link") + LINE % (up + _usd(10 + now), "on Rakuten's own store page ($10 bonus)")
             + f"Rakuten pays a $50 bonus on top of {'cash back of ' if up else 'the '}{html.escape(b._say(rate))}{'' if up else ' cash back'} (read {day}); you need {s['spend']} of qualifying purchases within {s['window']}. Referral link: we earn if you sign up.",
-            f"{waiting(b, store, now)}{nots} Join first, open {name} from Rakuten, {CART}")
+            f"{(lambda t: html.escape(t) + ' ' if t else '')(b.top_for(store, rate, b.RATE_DAY))}{waiting(b, store, now)}{nots} Join first, open {name} from Rakuten, {CART}")
 
 
 def ask(s, has, nots, name="the store"):

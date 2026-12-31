@@ -4,7 +4,7 @@ Source: https://itsworththefee.com/rakuten-grubhub-cash-back-how-it-works/
 Rates read: 2026-12-30
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On December 30, 2026, Rakuten's page for Grubhub showed up to 4% cash back. Rakuten's terms on that page, read December 2, 2026, say gift cards, corporate account orders and stores powered by Instacart earn nothing. It showed the same headline rate on all 29 days we read it since Dec 2. BeFrugal's page for Grubhub showed no cash back the same morning.
+On December 30, 2026, Rakuten's page for Grubhub showed up to 4% cash back. The 4% is for a new customer's first order; existing customers earn 1%. Rakuten's terms on that page, read December 2, 2026, say gift cards, corporate account orders and stores powered by Instacart earn nothing. It showed the same headline rate on all 29 days we read it since Dec 2. BeFrugal's page for Grubhub showed no cash back the same morning.
 
 ## What earns the top Rakuten rate at Grubhub?
 
@@ -66,7 +66,7 @@ Read 2026-12-02.
 ## Quick answers
 
 **What is the Rakuten cash back rate at Grubhub today?**
-On December 30, 2026, Rakuten's page for Grubhub showed up to 4% cash back. Rakuten's terms on that page, read December 2, 2026, say gift cards, corporate account orders and stores powered by Instacart earn nothing. It showed the same headline rate on all 29 days we read it since Dec 2. BeFrugal's page for Grubhub showed no cash back the same morning.
+On December 30, 2026, Rakuten's page for Grubhub showed up to 4% cash back. The 4% is for a new customer's first order; existing customers earn 1%. Rakuten's terms on that page, read December 2, 2026, say gift cards, corporate account orders and stores powered by Instacart earn nothing. It showed the same headline rate on all 29 days we read it since Dec 2. BeFrugal's page for Grubhub showed no cash back the same morning.
 
 **What is the highest Rakuten rate Grubhub has shown?**
 Every one of our 29 daily readings since December 2, 2026 showed up to 4% cash back, so there is no higher or lower reading to compare.

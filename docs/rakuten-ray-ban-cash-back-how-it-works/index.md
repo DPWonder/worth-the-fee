@@ -5,7 +5,7 @@ Rate read from Rakuten: 2026-12-30
 Facts checked: 2026-12-22
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On December 30, 2026, Rakuten's page for Ray-Ban showed up to 8% cash back (up to 8 Membership Rewards points per dollar if your Rakuten account is set to Amex points; our 37 daily readings since Nov 24 range from up to 4% to up to 25%). BeFrugal's page for Ray-Ban showed up to 16% cash back the same morning, for a new member's first order (at most $6 extra), then up to 11%.
+On December 30, 2026, Rakuten's page for Ray-Ban showed up to 8% cash back (up to 8 Membership Rewards points per dollar if your Rakuten account is set to Amex points; our 37 daily readings since Nov 24 range from up to 4% to up to 25%). The 8% is for items other than Meta glasses; Meta glasses earn 2%. BeFrugal's page for Ray-Ban showed up to 16% cash back the same morning, for a new member's first order (at most $6 extra), then up to 11%.
 
 Yes. On Tuesday, December 22, 2026, Rakuten's Ray-Ban page showed up to 4% cash back, down from up to 12% on December 21. On Saturday, December 19, 2026, Rakuten's Ray-Ban page showed up to 12% cash back, up from up to 8% on December 18. On Tuesday, December 15, 2026, Rakuten's Ray-Ban page showed up to 8% cash back, down from up to 10% on December 14. On Monday, December 14, it showed up to 10% cash back, after up to 12% on December 11 to 13 and up to 4% on December 8 to 10. On November 25, 2026, it showed up to 12%, with a "was 4%" label: 12% on most items and 4% on Meta glasses. The one exclusion in the terms is gift cards, which earn nothing.
 

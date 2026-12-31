@@ -4,7 +4,7 @@ Source: https://itsworththefee.com/rakuten-brilliant-earth-cash-back-how-it-work
 Rates read: 2026-12-30
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On December 30, 2026, Rakuten's page for Brilliant Earth showed up to 5% cash back. Rakuten's terms on that page, read December 30, 2026, say orders of $20,000 or more, gift cards and warranty plans earn nothing, and a code not listed on Rakuten may void the cash back. That is the lowest of our 29 daily readings since Dec 2; the highest was up to 10%, last seen Dec 2.
+On December 30, 2026, Rakuten's page for Brilliant Earth showed up to 5% cash back. The 5% is for orders under $500; orders of $500 to $999 earn 3%, orders of $1,000 to $7,999 2%. Rakuten's terms on that page, read December 30, 2026, say orders of $20,000 or more, gift cards and warranty plans earn nothing, and a code not listed on Rakuten may void the cash back. That is the lowest of our 29 daily readings since Dec 2; the highest was up to 10%, last seen Dec 2.
 
 ## What earns the top Rakuten rate at Brilliant Earth?
 
@@ -74,7 +74,7 @@ Read 2026-12-30.
 ## Quick answers
 
 **What is the Rakuten cash back rate at Brilliant Earth today?**
-On December 30, 2026, Rakuten's page for Brilliant Earth showed up to 5% cash back. Rakuten's terms on that page, read December 30, 2026, say orders of $20,000 or more, gift cards and warranty plans earn nothing, and a code not listed on Rakuten may void the cash back. That is the lowest of our 29 daily readings since Dec 2; the highest was up to 10%, last seen Dec 2.
+On December 30, 2026, Rakuten's page for Brilliant Earth showed up to 5% cash back. The 5% is for orders under $500; orders of $500 to $999 earn 3%, orders of $1,000 to $7,999 2%. Rakuten's terms on that page, read December 30, 2026, say orders of $20,000 or more, gift cards and warranty plans earn nothing, and a code not listed on Rakuten may void the cash back. That is the lowest of our 29 daily readings since Dec 2; the highest was up to 10%, last seen Dec 2.
 
 **What is the highest Rakuten rate Brilliant Earth has shown?**
 The highest of our 29 daily readings since December 2, 2026 is up to 10% cash back, last seen December 2, 2026. The lowest is up to 5% cash back, last seen December 30, 2026.

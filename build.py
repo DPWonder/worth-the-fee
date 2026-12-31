@@ -1742,6 +1742,38 @@ def big_deal_note(store):
             f"Holiday Big Deal Reveal, Part 2.")
 
 
+# Owner 2026-12-30: the rate on the front of a store's page is often for one kind of purchase only (Ticketmaster: up to 3% for resale tickets, 1% for the others). What the top line is for
+# and what the usual purchases earn is said right behind it and in the box with the sums; the numbers are those of the morning's list. {store: [(line of Rakuten's list, our words), ...]}, the
+# top line first; a line that has gone or earns the same as the top one is left out, and without the top line nothing is said. Undo: empty this.
+TOP_FOR = {
+    "Ticketmaster": [("Resale Ticket Purchase", "resale tickets"), ("Ticket Purchase", "other tickets")],
+    "Trip.com": [("Car Rentals", "rental cars"), ("Hotels", "hotels"), ("Flights", "flights")],
+    "IHG": [("Iberostar Beachfront Resorts", "Iberostar beach resorts"), ("Holiday Inn by IHG", "Holiday Inn hotels")],
+    "Brilliant Earth": [("Purchases of $1 - $499", "orders under $500"), ("Purchases of $500 - $999", "orders of $500 to $999"), ("Purchases of $1,000 - $7,999", "orders of $1,000 to $7,999")],
+    "Grubhub": [("New Customers - First Purchase", "a new customer's first order"), ("Existing Customers", "existing customers")],
+    "Shipt": [("Membership", "a membership"), ("Order Delivered", "delivered orders")],
+    "Hotels.com": [("Hotel Bookings", "hotels"), ("Cars", "rental cars")],
+    "Priceline": [("All Other Hotels", "hotels"), ("All Other Rental Cars", "rental cars")],
+    "Samsung": [("Home Appliances", "home appliances"), ("Mobile Phones", "phones"), ("Home Electronics (TVs)", "TVs")],
+    "Ray-Ban": [("All Other Non-Excluded Items", "items other than Meta glasses"), ("Meta Glasses", "Meta glasses")],
+    "Oakley": [("All Other Non-Excluded Items", "items other than Meta glasses"), ("Meta Products", "Meta products")],
+    "Sunglass Hut": [("All Other Non-Excluded Items", "items other than Meta glasses"), ("Meta Products", "Meta products")],
+}
+
+
+def top_for(store, rate, day):
+    """"The 3% is for resale tickets; other tickets earn 1%." or "" when the morning's list does not say so."""
+    li = item_list("rakuten", store) if store in TOP_FOR else None
+    if not li or li[0] != day or not (rate or "").lower().startswith("up to"):
+        return ""
+    of = {i: r for r, items in li[1] for i in items}
+    got = [(of.get(ITEM_NAMES.get(i, i)), words) for i, words in TOP_FOR[store]]
+    top, rest = got[0], [(r, w) for r, w in got[1:] if r and r.endswith("%") and r != got[0][0]]
+    if not top[0] or not rest or _pct(top[0]) != _pct(rate):
+        return ""
+    return f"The {top[0]} is for {top[1]}; " + ", ".join(f"{w} {'earn ' if n == 0 else ''}{r}" for n, (r, w) in enumerate(rest)) + "."
+
+
 def store_today(pg):
     """What a hand-written store page says from the newest reading, or None when it has none: the first sentence of the
     short answer, the description, and the day the page counts as modified. One source for the HTML, the JSON-LD, the
@@ -1775,6 +1807,9 @@ def store_today(pg):
     if picked:
         sentence += f" The {picked[1]} is for orders you pick up in the store; orders shipped to you earn {picked[2]}."
         desc = f"On {long}, Rakuten's page for {store} showed {_shown(rate)}: {picked[1]} on orders picked up in the store, {picked[2]} on all others."
+    what_for = top_for(store, rate, day)
+    if what_for:
+        sentence += " " + what_for
     # a reported day is a paragraph of its own under the first one, which stays as it is (2026-12-22: pages ChatGPT sends people to)
     return {"store": store, "rate": rate, "day": day, "sentence": sentence, "description": desc, "reported": big_deal_note(store).strip(),
             "modified": max(checked, day), "befrugal": bf_sentence(store, day).strip()}
@@ -5087,7 +5122,8 @@ def store_page(slug):
             f"with the highest and the lowest.")
     terms = STORE_TERMS.get(store)
     terms_note = (f" Rakuten's terms on that page, read {long(terms[0])}, say {terms[1]}." if terms and rate != "None" else "")
-    answer = f"On {long(last)}, Rakuten's page for {store} showed {shown(rate)}.{terms_note} {stand} {bf_sentence(store, last)}".strip() + cos_sentence(store, last)
+    what_for = top_for(store, rate, last)
+    answer = f"On {long(last)}, Rakuten's page for {store} showed {shown(rate)}.{' ' + what_for if what_for else ''}{terms_note} {stand} {bf_sentence(store, last)}".strip() + cos_sentence(store, last)
     reported = big_deal_note(store).strip()   # a paragraph of its own under the answer, see store_today()
     terms_html = ""
     if terms:
