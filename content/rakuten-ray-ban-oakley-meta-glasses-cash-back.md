@@ -9,7 +9,11 @@ checked: 2026-11-30
 
 Yes. On the morning of November 30, 2026 (Cyber Monday), Rakuten's Ray-Ban page paid 25% on Meta glasses and 15% on all other items that are not excluded; Oakley's page split the same way, 25% on Meta products and 15% on the rest. Five days earlier, on November 25, the Ray-Ban page had it the other way round: 4% on Meta glasses and 12% on everything else.
 
-**Read December 21, 2026:** Meta's own store on Rakuten showed 20% cash back at about 1:15 PM Pacific, up from 6% that morning (Rakuten's label: was 2%); in the newest reading, {{rates_read}}, it showed {{rate:Meta}}. Its terms leave out accessories, VR headsets, gift cards and prescription or replacement lenses. On the morning of December 21 Ray-Ban and Oakley each showed up to 12% ({{rate:Ray-Ban}} and {{rate:Oakley}} in the newest reading); which items get the 12% was not read that day, so check the Meta tier on the store's page. The rest of the event: [Rakuten Triple Cash Back, December 2026](/rakuten-triple-cash-back-december-2026/).
+**Which store pays the most on the glasses now?** What $300 of Meta glasses earns on Rakuten, read {{rates_read}}:
+
+{{earnrows:300|Meta's own store, meta.com=Meta|Ray-Ban, its line for Meta glasses=Ray-Ban/Meta Glasses|Oakley, its line for Meta products=Oakley/Meta Products}}
+
+Go by the line for Meta glasses, not by the rate on the front of the store's page: on {{itemsday:rakuten:Ray-Ban}} Ray-Ban's page showed {{rate:Ray-Ban}} on the front and {{item:rakuten:Ray-Ban:Meta Glasses}} for Meta glasses. Meta's own store has one rate. Its terms, read December 21, 2026, leave out accessories, warranties, VR headsets, gift cards and prescription or replacement lenses; the glasses are not on that list. Compare the price as well: 10% off at one store is worth more than 5% back at another. Meta's rate had been 6% on the morning of December 21: [Rakuten Triple Cash Back, December 2026](/rakuten-triple-cash-back-december-2026/).
 
 This page is information, not financial advice. Rates change daily, so the rate on the store's Rakuten page when you start the trip is the one that counts. Today's readings for every tracked store are on [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 

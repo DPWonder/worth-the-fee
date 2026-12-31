@@ -1169,6 +1169,27 @@ LIVE_MAX = 8
 LINE_STAYS = {"rakuten-cash-back-on-airpods-ipad-apple-gifts", "rakuten-smartwatch-cash-back-apple-watch-garmin-samsung"}
 
 
+# Owner 2026-12-30: a page about one product, where the rate on the front of a store's page is for other goods (Ray-Ban: up to 8% on the front, 2% on Meta glasses, while Meta's own
+# store paid 20%). The line under the answer gives the product's own rates, highest first. (what it is, [(words, store, line of its list or None for the whole store)]). Undo: empty this.
+OWN_LINE = {"rakuten-ray-ban-oakley-meta-glasses-cash-back": ("Rakuten on Meta glasses", [("Meta's own store", "Meta", None), ("Ray-Ban", "Ray-Ban", "Meta Glasses"), ("Oakley", "Oakley", "Meta Products")])}
+
+
+def own_line(slug, long):
+    """(bold words, rest) for a page in OWN_LINE, or None as soon as one of its rates is not from the newest reading: then the line of headline rates stands."""
+    what, of = OWN_LINE.get(slug, ("", []))
+    got = []
+    for words, store, item in of:
+        if item:
+            li = item_list("rakuten", store)
+            r = next((x for x, items in li[1] if item in items), None) if li and li[0] == RATE_DAY else None
+        else:
+            r = RATE_HIST.get(store, {}).get(RATE_DAY)
+        if not re.fullmatch(r"\d+(\.\d+)?%", r or ""):
+            return None
+        got.append((-float(r[:-1]), words, r))
+    return (f"{what}, read {long}:", " " + ", ".join(f"{w} {r}" for _, w, r in sorted(got, key=lambda x: x[0])) + ". What stands below with a day in November is from that day.") if got else None
+
+
 def multi_today(pg):
     """Owner chat 2026-12-20 (the owner: "there's a lot of stale data every day, does this hurt us ... make sure this is fully
     automated"). On 12-20, 169 of 333 hand-written pages were last checked more than two weeks before, and 23 stated a rate
@@ -1214,6 +1235,7 @@ def multi_today(pg):
     long = date.fromisoformat(RATE_DAY).strftime("%B %-d, %Y")
     lead = f"Headline rates in the reading of {long}:"
     rest = f" {', '.join(parts)}. The rest of this page is as checked on {then_day.strftime('%B %-d, %Y')}."
+    lead, rest = own_line(slug, long) or (lead, rest)
     return {"html": f"<p><strong>{esc(lead)}</strong>{esc(rest)}</p>", "text": lead + rest, "day": RATE_DAY, "long": long}
 
 
