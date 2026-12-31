@@ -6,7 +6,7 @@ Publisher: Worth the Fee (independent; some pages end with a disclosed referral 
 
 No. Best Buy, Target and PlayStation Direct name consoles in their exclusions, by their Rakuten terms of December 22 and 23, 2026, so a PS5, PS5 Pro, Nintendo Switch or Xbox earns $0 there at any rate. On December 30, 2026, GameStop and Walmart showed no cash back. The headline rates that morning, which leave consoles out, were up to 10% at Best Buy, 1% at Target and 1% at PlayStation Direct. PlayStation Direct's 10% on December 14 lasted one morning.
 
-Headline rates in the reading of December 30, 2026: Best Buy up to 10% (up to 7.5% on December 14), Target 1%, PlayStation Direct 1% (10% on December 14), GameStop none, Walmart none. The rest of this page is as checked on December 14, 2026.
+Headline rates in the reading of December 30, 2026: Best Buy up to 10% (up to 7.5% on December 14), Target 1%, PlayStation Direct 1% (10% on December 14), GameStop none, Walmart none. None of these rates is paid on a console: Best Buy, Target and PlayStation Direct leave consoles out by their terms at Rakuten, read December 22 and 23, 2026. The rest of this page is as checked on December 14, 2026.
 
 This page is information, not financial advice. Rates and terms change, so the store's Rakuten page on the day you buy is the one that counts. Today's readings for every tracked store are on [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 

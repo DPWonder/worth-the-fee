@@ -1174,6 +1174,15 @@ LINE_STAYS = {"rakuten-cash-back-on-airpods-ipad-apple-gifts", "rakuten-smartwat
 OWN_LINE = {"rakuten-ray-ban-oakley-meta-glasses-cash-back": ("Rakuten on Meta glasses", [("Meta's own store", "Meta", None), ("Ray-Ban", "Ray-Ban", "Meta Glasses"), ("Oakley", "Oakley", "Meta Products")])}
 
 
+# Pages whose answer is "no": the line of headline rates right under it must say that these rates are for other goods (owner 2026-12-30). Facts: the stores' terms at Rakuten, day in the sentence;
+# a new reading of the terms (research/private/terms-raw/) changes the sentence by hand. Undo: empty this.
+NOT_FOR = {
+    "rakuten-cash-back-on-airpods-ipad-apple-gifts": "None of these rates is paid on new AirPods, a new iPad or a new Apple Watch: Apple, Best Buy and Target leave them out by their terms at Rakuten, read December 22 and 23, 2026.",
+    "rakuten-cash-back-on-ps5-switch-xbox-consoles": "None of these rates is paid on a console: Best Buy, Target and PlayStation Direct leave consoles out by their terms at Rakuten, read December 22 and 23, 2026.",
+    "rakuten-smartwatch-cash-back-apple-watch-garmin-samsung": "Apple's rate is not paid on a new Apple Watch, by its terms at Rakuten, read December 23, 2026.",
+}
+
+
 def own_line(slug, long):
     """(bold words, rest) for a page in OWN_LINE, or None as soon as one of its rates is not from the newest reading: then the line of headline rates stands."""
     what, of = OWN_LINE.get(slug, ("", []))
@@ -1234,7 +1243,7 @@ def multi_today(pg):
         parts.append(f"{n} {_plain_rate(now)}" + (f" ({_plain_rate(was)} on {then_day.strftime('%B %-d')})" if was and was != now else ""))
     long = date.fromisoformat(RATE_DAY).strftime("%B %-d, %Y")
     lead = f"Headline rates in the reading of {long}:"
-    rest = f" {', '.join(parts)}. The rest of this page is as checked on {then_day.strftime('%B %-d, %Y')}."
+    rest = f" {', '.join(parts)}. {NOT_FOR[slug] + ' ' if slug in NOT_FOR else ''}The rest of this page is as checked on {then_day.strftime('%B %-d, %Y')}."
     lead, rest = own_line(slug, long) or (lead, rest)
     return {"html": f"<p><strong>{esc(lead)}</strong>{esc(rest)}</p>", "text": lead + rest, "day": RATE_DAY, "long": long}
 
