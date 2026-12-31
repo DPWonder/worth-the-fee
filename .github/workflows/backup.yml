@@ -26,7 +26,11 @@ jobs:
         id: mac
         run: |
           today=$(date +%F)
-          if git log --since="$today 00:00" --format=%s | grep -q "^Daily pages"; then echo "ran=yes" >> "$GITHUB_OUTPUT"; else echo "ran=no" >> "$GITHUB_OUTPUT"; fi
+          # 2026-12-31: a publish by the owner chat after 6 AM counts too, if the day's rates are in. That morning the daily run stopped, the chat published four times, and this job called the day missed.
+          if git log --since="$today 00:00" --format=%s | grep -q "^Daily pages"; then ran=yes
+          elif git log --since="$today 06:00" --format=%s | grep -q "^Owner chat" && grep -q "^$today," research/rakuten-rates.csv; then ran=yes
+          else ran=no; fi
+          echo "ran=$ran" >> "$GITHUB_OUTPUT"
       - name: Test only (manual runs) - can this machine read Rakuten and build the site?
         if: github.event_name == 'workflow_dispatch'
         run: |
