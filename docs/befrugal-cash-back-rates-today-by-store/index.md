@@ -1,47 +1,46 @@
 # BeFrugal cash back rates today, by store
 
 Source: https://itsworththefee.com/befrugal-cash-back-rates-today-by-store/
-Rates read: 2026-12-30
+Rates read: 2026-12-31
 Publisher: Worth the Fee (independent; this page carries disclosed referral links)
 
-On December 30, 2026, BeFrugal's own store pages showed cash back at 262 of the 324 stores read that morning. The highest rate for orders after a new member's first was up to 45% at McAfee. BeFrugal's rate for such later orders was higher than Rakuten's rate at 128 of the 319 stores read at both sites that morning. At 234 of the 324 stores its page shows a higher figure, mostly 5 points more: that is for a new member's first order, where it adds at most $6. An "up to" rate is a ceiling: it applies to some items or categories only, and most earn less.
+On December 31, 2026, BeFrugal's own store pages showed cash back at 262 of the 324 stores read that morning. The highest rate for orders after a new member's first was up to 45% at McAfee. BeFrugal's rate for such later orders was higher than Rakuten's rate at 137 of the 319 stores read at both sites that morning. At 235 of the 324 stores its page shows a higher figure, mostly 5 points more: that is for a new member's first order, where it adds at most $6. An "up to" rate is a ceiling: it applies to some items or categories only, and most earn less.
 
 ## Highest BeFrugal cash back rates today
 
-The 10 highest rates for later orders among the 324 stores read on December 30, 2026, by rate and then by name. Stores where BeFrugal pays new customers only are left out. 1 more store showed the same figure as the last one listed; the full table below has them. "Up to" means the rate applies to some items or categories only.
+The 10 highest rates for later orders among the 324 stores read on December 31, 2026, by rate and then by name. Stores where BeFrugal pays new customers only are left out. "Up to" means the rate applies to some items or categories only.
 
 1. McAfee: up to 45%
-2. Norton: 20%
-3. Best Buy: up to 15%
+2. Best Buy: up to 20%
+3. Norton: 20%
 4. Puma: up to 13%
 5. EyeBuyDirect: up to 12%
 6. Nectar: up to 12%
 7. Walmart: up to 12%
-8. NYX Cosmetics: 11%
-9. Oakley: up to 11%
-10. Ray-Ban: up to 11%
+8. Oakley: up to 11%
+9. Ray-Ban: up to 11%
+10. Sunglass Hut: up to 11%
 
-## BeFrugal's rate at every store read on December 30, 2026
+## BeFrugal's rate at every store read on December 31, 2026
 
 | Store | BeFrugal, later orders | A new member's first order | Rakuten |
 |---|---|---|---|
-| McAfee | Up to 45% | Up to 50%, up to $120 | 95% |
+| McAfee | Up to 45% | Up to 50%, up to $120 | 70% |
 | NordVPN | 40%, new subscriptions only | 45%, up to $120 | 20% |
+| Best Buy | Up to 20% | the same | Up to 10% |
 | Norton | 20% | 25%, up to $120 | 20% |
-| Best Buy | Up to 15% | the same | Up to 10% |
 | Kate Spade | 15%, new customers only | 20%, up to $120 | 2% |
 | Puma | Up to 13% | Up to 18%, at most $6 extra | 3% |
 | EyeBuyDirect | Up to 12% | Up to 17%, at most $6 extra | Up to 10% |
 | Nectar | Up to 12% | Up to 17%, at most $6 extra | 5% |
 | Walmart | Up to 12% | Up to 18%, at most $6 extra | None |
-| NYX Cosmetics | 11% | 16%, up to $120 | 4% |
 | Oakley | Up to 11% | Up to 16%, at most $6 extra | Up to 4% |
 | Ray-Ban | Up to 11% | Up to 16%, at most $6 extra | Up to 8% |
-| Sunglass Hut | Up to 11% | Up to 16%, at most $6 extra | Up to 4% |
+| Sunglass Hut | Up to 11% | Up to 16%, at most $6 extra | Up to 8% |
 | Home Depot | Up to 10.1% | Up to 10.1%, that day, at most $6 extra; standard 8% | None |
 | CVS | 10% | 10%, that day, up to $150; standard 6% | 3% |
 | Estee Lauder | 10% | 15%, up to $120 | 5% |
-| Macy's | Up to 10% | the same | 2% |
+| Macy's | Up to 10% | Up to 15%, at most $6 extra | 2% |
 | OtterBox | 10% | 15%, up to $120 | 3% |
 | Reebok | 10% | 15%, up to $120 | 4% |
 | TurboTax | 10% | 15%, up to $120 | 5% |
@@ -49,10 +48,11 @@ The 10 highest rates for later orders among the 324 stores read on December 30, 
 | Viator | 10% | the same | 10% |
 | 1-800-Flowers | 8% | 13%, up to $120 | 2% |
 | 1-800-PetMeds | 8% | 13%, up to $120 | 6% |
-| Bluemercury | 8% | 13%, up to $120 | 2% |
+| Bluemercury | 8% | 13%, up to $120 | 10% |
 | iRobot | Up to 8% | Up to 13%, at most $6 extra | 2% |
 | Kiehl's | 8% | 13%, up to $120 | 4% |
 | LensCrafters | Up to 8% | Up to 13%, at most $6 extra | 4% |
+| NYX Cosmetics | 8% | 13%, up to $120 | 4% |
 | QVC | 8% | 13%, up to $120 | 2% |
 | Under Armour | 8% | 13%, up to $120 | 2% |
 | Casper | Up to 7% | 20%, new customers | 2% |
@@ -61,24 +61,24 @@ The 10 highest rates for later orders among the 324 stores read on December 30, 
 | Rosetta Stone | 7% | 12%, up to $120 | 2% |
 | Sam Edelman | Up to 7% | Up to 12%, at most $6 extra | 3% |
 | Trip.com | Up to 7% | Up to 12%, at most $6 extra | Up to 5% |
-| Agoda | 6% | 11%, up to $120 | 6% |
+| Agoda | 6% | 11%, up to $120 | 3% |
 | Aldo | 6% | 11%, up to $120 | 2% |
 | AliExpress | Up to 6% | Up to 11%, at most $6 extra | 18% |
 | Booking.com | Up to 6% | Up to 11%, at most $6 extra | Up to 8% |
 | Expedia | Up to 6% | Up to 11%, at most $6 extra | Up to 3% |
 | Fenty Beauty | 6% | 11%, up to $120 | 2% |
 | HSN | 6% | 11%, up to $120 | 2% |
-| LG | 6% | 11%, up to $120 | 10% |
+| LG | 6% | 11%, up to $120 | 5% |
 | Priceline | Up to 6% | Up to 11%, at most $6 extra | Up to 8% |
 | Saks Fifth Avenue | 6% | 11%, up to $120 | 2% |
 | Tarte | Up to 6% | Up to 11%, at most $6 extra | 4% |
 | Temu | 6% | 45%, new customers | 2% |
 | Charlotte Tilbury | 5% | 10%, up to $120 | 2% |
-| e.l.f. Cosmetics | 5% | 10%, up to $120 | 10% |
-| Finish Line | 5% | 10%, up to $120 | 8% |
+| e.l.f. Cosmetics | 5% | 10%, up to $120 | 5% |
+| Finish Line | 5% | 10%, up to $120 | 2% |
 | FTD | 5% | 10%, up to $120 | 15% |
 | Hertz | 5% | 10%, up to $120 | None |
-| JD Sports | 5% | 10%, up to $120 | 8% |
+| JD Sports | 5% | 10%, up to $120 | 3% |
 | Men's Wearhouse | Up to 5% | Up to 10%, at most $6 extra | Up to 2.5% |
 | New Balance | 5% | 10%, up to $120 | 3% |
 | Office Depot | Up to 5% | Up to 10%, at most $6 extra | 2% |
@@ -108,7 +108,7 @@ The 10 highest rates for later orders among the 324 stores read on December 30, 
 | Cricut | 4% | 9%, up to $120 | 2% |
 | Dermstore | Up to 4% | Up to 9%, up to $120 | 3% |
 | Dickies | 4% | 9%, up to $120 | 2% |
-| Foot Locker | 4% | 9%, up to $120 | 6% |
+| Foot Locker | 4% | 9%, up to $120 | 3% |
 | Gap | 4% | 9%, up to $120 | 2% |
 | Gap Factory | 4% | 9%, up to $120 | 2% |
 | Golf Galaxy | 4% | 9%, up to $120 | 2% |
@@ -116,7 +116,7 @@ The 10 highest rates for later orders among the 324 stores read on December 30, 
 | Guess | 4% | 9%, up to $120 | 2% |
 | Hey Dude | 4% | 9%, up to $120 | 3% |
 | Hotels.com | Up to 4% | Up to 9%, at most $6 extra | Up to 3% |
-| iHerb | 4% | 9%, up to $120 | 6% |
+| iHerb | 4% | 9%, up to $120 | 2% |
 | IHG | Up to 4% | Up to 9%, at most $6 extra | Up to 5% |
 | Journeys | 4% | 9%, up to $120 | 3% |
 | Keurig | 4% | 9%, up to $120 | 2% |
@@ -132,11 +132,11 @@ The 10 highest rates for later orders among the 324 stores read on December 30, 
 | Old Navy | 4% | 9%, up to $120 | 2% |
 | Oriental Trading | 4% | 9%, up to $120 | 2% |
 | Rothy's | 4% | 9%, up to $120 | 2% |
-| Shipt | 4%, new customers only | 9%, up to $120 | Up to 5% |
-| Soma | 4% | 9%, up to $120 | 4% |
+| Shipt | 4%, new customers only | 9%, up to $120 | Up to 10% |
+| Soma | 4% | 9%, up to $120 | 2% |
 | Staples | 4% | 9%, up to $120 | 2% |
 | Steve Madden | 4% | 9%, up to $120 | 2% |
-| StubHub | 4% | 9%, up to $120 | 5% |
+| StubHub | 4% | 9%, up to $120 | 2% |
 | Sur La Table | 4% | 9%, up to $120 | 2% |
 | Swarovski | 4% | 9%, up to $120 | 2% |
 | The Bouqs | 4% | 9%, up to $120 | 8.5% |
@@ -144,8 +144,7 @@ The 10 highest rates for later orders among the 324 stores read on December 30, 
 | Tommy Bahama | 4% | 9%, up to $120 | 2% |
 | Vivid Seats | Up to 4% | Up to 9%, at most $6 extra | 2% |
 | Walgreens | 4% | 9%, up to $120 | 2% |
-| White House Black Market | 4% | 9%, up to $120 | 4% |
-| Zappos | 4% | the same | 2% |
+| White House Black Market | 4% | 9%, up to $120 | 2% |
 | Alamo | 3% | 8%, up to $120 | None |
 | Alo Yoga | 3%, new customers only | 8%, up to $120 | 2% |
 | Asics | 3% | 8%, up to $120 | 3% |
@@ -161,9 +160,8 @@ The 10 highest rates for later orders among the 324 stores read on December 30, 
 | J.Crew | 3% | 8%, up to $120 | 2% |
 | J.Crew Factory | 3% | 8%, up to $120 | 2% |
 | J.Jill | 3% | 8%, up to $120 | 2% |
-| JCPenney | 3% | the same | None |
 | Jos. A. Bank | 3% | 8%, up to $120 | 2.5% |
-| L.L.Bean | 3% | 8%, up to $120 | 4% |
+| L.L.Bean | 3% | 8%, up to $120 | 2% |
 | LEGO | 3% | 8%, up to $120 | Up to 2.5% |
 | Marriott | 3% | 8%, up to $120 | 3% |
 | Mattress Firm | 3% | 8%, up to $120 | Up to 4% |
@@ -184,7 +182,8 @@ The 10 highest rates for later orders among the 324 stores read on December 30, 
 | Canon | Up to 2.5% | Up to 7.5%, at most $6 extra | 5% |
 | GlassesUSA | 2.5% | 7.5%, up to $120 | 2.5% |
 | L'Occitane | 2.5% | 7.5%, up to $120 | 4% |
-| Academy Sports | 2% | 7%, up to $120 | 4% |
+| Zappos | 2.4% | the same | 2% |
+| Academy Sports | 2% | 7%, up to $120 | 2% |
 | ASOS | Up to 2% | 8%, new customers | 2% |
 | Avis | 2% | 7%, up to $120 | 5% |
 | Backcountry | 2% | 9%, new customers | 3% |
@@ -203,11 +202,11 @@ The 10 highest rates for later orders among the 324 stores read on December 30, 
 | Hanna Andersson | 2% | 7%, up to $120 | 2% |
 | Harry & David | 2% | 7%, up to $120 | 2.5% |
 | Hobby Lobby | 2% | 7%, up to $120 | 2% |
-| Hydro Flask | 2% | 7%, up to $120 | 6% |
+| Hydro Flask | 2% | 7%, up to $120 | 3% |
 | KitchenAid | 2% | 7%, up to $120 | 3% |
 | Kohl's | 2% | 7%, up to $120 | 2% |
 | Lane Bryant | 2% | 7%, up to $120 | 2% |
-| Levi's | 2% | 7%, up to $120 | 2% |
+| Levi's | 2% | 7%, up to $120 | 5% |
 | Lids | 2% | 7%, up to $120 | 2% |
 | Lowe's | Up to 2% | Up to 7%, at most $6 extra | 1% |
 | MAC Cosmetics | 2% | 7%, up to $120 | 2% |
@@ -221,13 +220,12 @@ The 10 highest rates for later orders among the 324 stores read on December 30, 
 | Sally Beauty | 2% | 7%, up to $120 | 2% |
 | Sam's Club | 2% | the same | 1% |
 | Samsung | 2% | 7%, up to $120 | Up to 3% |
-| Skechers | 2% | 7%, up to $120 | 3% |
+| Skechers | 2% | 7%, up to $120 | 6% |
 | Snapfish | Up to 2% | 9%, new customers | 2% |
 | Spirit Halloween | 2% | 7%, up to $120 | None |
 | Talbots | 2% | 7%, up to $120 | 2% |
 | The Container Store | 2% | 7%, up to $120 | 2% |
 | Tommy Hilfiger | 2% | 7%, up to $120 | 2% |
-| Tractor Supply | 2% | the same | 1% |
 | UGG | 2% | 7%, up to $120 | 2% |
 | Ulta | 2% | 7%, up to $120 | 2% |
 | Vans | 2% | 7%, up to $120 | 2% |
@@ -237,8 +235,10 @@ The 10 highest rates for later orders among the 324 stores read on December 30, 
 | Warby Parker | 2% | 7%, up to $120 | 2% |
 | Wrangler | 2% | 7%, up to $120 | 2% |
 | Zales | 2% | 7%, up to $120 | 2% |
+| JCPenney | 1.8% | the same | None |
 | Madewell | 1.5% | 6.5%, up to $120 | 2% |
 | Lancome | 1.2% | the same | 2% |
+| Tractor Supply | 1.2% | the same | 1% |
 | 1-800 Contacts | 1% | 11%, new customers | 4% |
 | Adorama | 1% | 6%, up to $120 | 2% |
 | Aerie | 1% | 6%, up to $120 | 2% |
@@ -252,12 +252,12 @@ The 10 highest rates for later orders among the 324 stores read on December 30, 
 | Famous Footwear | 1% | 6%, up to $120 | 2% |
 | Farfetch | 1% | 6%, up to $120 | 3% |
 | GameStop | 1% | 6%, up to $120 | None |
-| GNC | 1% | 6%, up to $120 | 2% |
+| GNC | 1% | 6%, up to $120 | 4% |
 | Harry's | 1% | 12%, new customers | 3.5% |
 | Janie and Jack | 1% | 6%, up to $120 | 2% |
 | JBL | 1% | 6%, up to $120 | 2% |
 | Kay Jewelers | 1% | 6%, up to $120 | 2% |
-| Minted | 1%, new customers only | 6%, up to $120 | 4% |
+| Minted | 1%, new customers only | 6%, up to $120 | 2% |
 | NARS | 1% | 6%, up to $120 | 6% |
 | Newegg | 1% | 6%, up to $120 | 1% |
 | Origins | 1% | 6%, up to $120 | 2% |
@@ -277,16 +277,16 @@ The 10 highest rates for later orders among the 324 stores read on December 30, 
 | Loft | 0.5% | 5.5%, up to $120 | 2% |
 | Target | 0.1% | 0.1%, that day, up to $1,000; standard 0.01% | 1% |
 | Verizon | Up to $150 | the same | Up to $75 |
-| CheapOair | Up to $35 | the same | Up to $15 |
+| CheapOair | Up to $25 | the same | Up to $15 |
 | Stitch Fix | Up to $25, new customers only | the same | Up to 2% |
 | Disney+ | Up to $15 | the same | Up to $15 |
 | HelloFresh | $10, new customers only | the same | Up to $20 |
-| Thrive Market | Up to $10, new customers only | the same | Up to $20 |
+| Thrive Market | Up to $10, new customers only | the same | Up to $15 |
 | Instacart | $5, new customers only | the same | 1% |
 | Mint Mobile | $5, new customers only | the same | Up to $10 |
 | Uber | $5, new customers only | the same | Not read |
 | DoorDash | $3, new customers only | the same | None |
-| Visible | $2, new customers only | the same | $40 |
+| Visible | $2, new customers only | the same | $20 |
 | Abercrombie & Fitch | None | the same | 2% |
 | Adobe | None | the same | None |
 | Airbnb | None | the same | None |
@@ -298,7 +298,7 @@ The 10 highest rates for later orders among the 324 stores read on December 30, 
 | Brooks Running | None | the same | 2% |
 | Budget | None | the same | 5% |
 | Build-A-Bear | None | the same | 2% |
-| CB2 | None | the same | Up to 4% |
+| CB2 | None | the same | Up to 2% |
 | Clarks | None | the same | None |
 | Coach | None | the same | 2% |
 | Costco | None | the same | None |
@@ -329,7 +329,7 @@ The 10 highest rates for later orders among the 324 stores read on December 30, 
 | Revolve | None | the same | None |
 | Saks Off 5th | None | the same | None |
 | Sierra | None | the same | None |
-| Sixt | None | the same | 9% |
+| Sixt | None | the same | 4% |
 | Sonos | None | the same | 2% |
 | Southwest Airlines | None | the same | None |
 | Stanley | None | the same | 2% |
@@ -389,30 +389,30 @@ The 10 highest rates for later orders among the 324 stores read on December 30, 
 - Kate Spade: BeFrugal 15%, new customers only, Rakuten 2%
 - Walmart: BeFrugal up to 12%, Rakuten none
 - Home Depot: BeFrugal up to 10.1%, Rakuten none
+- Best Buy: BeFrugal up to 20%, Rakuten up to 10%
 - Puma: BeFrugal up to 13%, Rakuten 3%
 - Macy's: BeFrugal up to 10%, Rakuten 2%
 - CVS: BeFrugal 10%, Rakuten 3%
 - Nectar: BeFrugal up to 12%, Rakuten 5%
-- NYX Cosmetics: BeFrugal 11%, Rakuten 4%
 - Oakley: BeFrugal up to 11%, Rakuten up to 4%
 - OtterBox: BeFrugal 10%, Rakuten 3%
-- Sunglass Hut: BeFrugal up to 11%, Rakuten up to 4%
 - 1-800-Flowers: BeFrugal 8%, Rakuten 2%
-- Bluemercury: BeFrugal 8%, Rakuten 2%
 - iRobot: BeFrugal up to 8%, Rakuten 2%
+- QVC: BeFrugal 8%, Rakuten 2%
+- Reebok: BeFrugal 10%, Rakuten 4%
 
 Every store read at both sites: https://itsworththefee.com/rakuten-vs-befrugal-rates-today/
 
 ## Quick answers
 
 **Which store has the highest BeFrugal cash back rate today?**
-On December 30, 2026, BeFrugal's highest rate for later orders, not only for a new member's first, was up to 45%, at McAfee. Stores where it pays new customers only are left out. "Up to" means that rate applies to some items only. BeFrugal showed a rate at 262 of the 324 stores read; the rest showed no cash back.
+On December 31, 2026, BeFrugal's highest rate for later orders, not only for a new member's first, was up to 45%, at McAfee. Stores where it pays new customers only are left out. "Up to" means that rate applies to some items only. BeFrugal showed a rate at 262 of the 324 stores read; the rest showed no cash back.
 
 **At how many stores does BeFrugal show more cash back than Rakuten today?**
-On December 30, 2026, BeFrugal's rate for later orders was higher than Rakuten's rate at 128 of the 319 stores read at both sites. Rakuten's was higher at 100, and 82 were the same; the other 9 showed a dollar amount and were not compared. By the figure on BeFrugal's pages, which is mostly for a new member's first order, it would be 235. Many of these are "up to" rates, which apply to some items only.
+On December 31, 2026, BeFrugal's rate for later orders was higher than Rakuten's rate at 137 of the 319 stores read at both sites. Rakuten's was higher at 93, and 80 were the same; the other 9 showed a dollar amount and were not compared. By the figure on BeFrugal's pages, which is mostly for a new member's first order, it would be 235. Many of these are "up to" rates, which apply to some items only.
 
 **How often are BeFrugal's rates read for this page?**
-Once a day, in the morning Pacific time. A script opens each store's public page on befrugal.com, one page at a time, and records the rate it states; the terms behind the page give the standard rate. The newest reading is from December 30, 2026. A rate can change within a day, so the rate BeFrugal shows when you activate is the one that counts.
+Once a day, in the morning Pacific time. A script opens each store's public page on befrugal.com, one page at a time, and records the rate it states; the terms behind the page give the standard rate. The newest reading is from December 31, 2026. A rate can change within a day, so the rate BeFrugal shows when you activate is the one that counts.
 
 ## Sources
 

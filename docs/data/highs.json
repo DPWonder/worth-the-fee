@@ -7,30 +7,14 @@
  "license_url": "https://creativecommons.org/licenses/by/4.0/",
  "credit_as": "Source: Worth the Fee (itsworththefee.com)",
  "how_read": "Once a day, at about 5 AM Pacific, a script reads each public page and records what it shows.",
- "date_read": "2026-12-30",
- "what": "Stores whose Rakuten headline rate on 2026-12-30 equals the highest recorded for them, among stores read on at least 5 days whose rate has varied. \"None\" (no cash back) counts as 0%; stores that have shown a dollar amount are left out.",
- "stores": 15,
+ "date_read": "2026-12-31",
+ "what": "Stores whose Rakuten headline rate on 2026-12-31 equals the highest recorded for them, among stores read on at least 5 days whose rate has varied. \"None\" (no cash back) counts as 0%; stores that have shown a dollar amount are left out.",
+ "stores": 12,
  "highs": [
-  {
-   "store": "McAfee",
-   "rate": "95%",
-   "days_read": 29,
-   "first_seen": "2026-12-07",
-   "at_this_rate_since": "2026-12-26",
-   "page": "https://itsworththefee.com/rakuten-mcafee-cash-back-how-it-works/"
-  },
-  {
-   "store": "Meta",
-   "rate": "20%",
-   "days_read": 28,
-   "first_seen": "2026-12-09",
-   "at_this_rate_since": "2026-12-22",
-   "page": null
-  },
   {
    "store": "AliExpress",
    "rate": "18%",
-   "days_read": 29,
+   "days_read": 30,
    "first_seen": "2026-12-02",
    "at_this_rate_since": "2026-12-30",
    "page": "https://itsworththefee.com/rakuten-aliexpress-cash-back-how-it-works/"
@@ -38,7 +22,7 @@
   {
    "store": "Maui Jim",
    "rate": "15%",
-   "days_read": 28,
+   "days_read": 29,
    "first_seen": "2026-12-29",
    "at_this_rate_since": "2026-12-29",
    "page": null
@@ -46,23 +30,23 @@
   {
    "store": "Best Buy",
    "rate": "Up to 10%",
-   "days_read": 37,
+   "days_read": 38,
    "first_seen": "2026-12-23",
    "at_this_rate_since": "2026-12-23",
    "page": "https://itsworththefee.com/rakuten-best-buy-cash-back-how-it-works/"
   },
   {
-   "store": "e.l.f. Cosmetics",
+   "store": "Hugo Boss",
    "rate": "10%",
    "days_read": 29,
-   "first_seen": "2026-12-02",
-   "at_this_rate_since": "2026-12-26",
-   "page": "https://itsworththefee.com/rakuten-e-l-f-cosmetics-cash-back-how-it-works/"
+   "first_seen": "2026-12-07",
+   "at_this_rate_since": "2026-12-31",
+   "page": null
   },
   {
    "store": "The Bouqs",
    "rate": "8.5%",
-   "days_read": 29,
+   "days_read": 30,
    "first_seen": "2026-12-18",
    "at_this_rate_since": "2026-12-18",
    "page": null
@@ -70,23 +54,15 @@
   {
    "store": "Booking.com",
    "rate": "Up to 8%",
-   "days_read": 37,
+   "days_read": 38,
    "first_seen": "2026-11-27",
    "at_this_rate_since": "2026-12-27",
    "page": "https://itsworththefee.com/rakuten-expedia-booking-com-cash-back/"
   },
   {
-   "store": "Agoda",
-   "rate": "6%",
-   "days_read": 29,
-   "first_seen": "2026-12-08",
-   "at_this_rate_since": "2026-12-27",
-   "page": null
-  },
-  {
    "store": "Arc'teryx",
    "rate": "5%",
-   "days_read": 29,
+   "days_read": 30,
    "first_seen": "2026-12-10",
    "at_this_rate_since": "2026-12-10",
    "page": null
@@ -94,7 +70,7 @@
   {
    "store": "Avis",
    "rate": "5%",
-   "days_read": 37,
+   "days_read": 38,
    "first_seen": "2026-12-04",
    "at_this_rate_since": "2026-12-04",
    "page": "https://itsworththefee.com/rakuten-avis-cash-back-how-it-works/"
@@ -102,7 +78,7 @@
   {
    "store": "Budget",
    "rate": "5%",
-   "days_read": 32,
+   "days_read": 33,
    "first_seen": "2026-12-04",
    "at_this_rate_since": "2026-12-04",
    "page": "https://itsworththefee.com/rakuten-budget-cash-back-how-it-works/"
@@ -110,7 +86,7 @@
   {
    "store": "Callaway Golf",
    "rate": "5%",
-   "days_read": 29,
+   "days_read": 30,
    "first_seen": "2026-12-23",
    "at_this_rate_since": "2026-12-23",
    "page": null
@@ -118,7 +94,7 @@
   {
    "store": "Vera Bradley",
    "rate": "3%",
-   "days_read": 28,
+   "days_read": 29,
    "first_seen": "2026-12-23",
    "at_this_rate_since": "2026-12-23",
    "page": null
@@ -126,7 +102,7 @@
   {
    "store": "Windsor",
    "rate": "3%",
-   "days_read": 28,
+   "days_read": 29,
    "first_seen": "2026-12-18",
    "at_this_rate_since": "2026-12-18",
    "page": null

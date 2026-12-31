@@ -1,12 +1,12 @@
 # Which cash back site pays most at Victoria's Secret today?
 
 Source: https://itsworththefee.com/which-cash-back-site-pays-most-at-victorias-secret/
-Rates read: 2026-12-30
+Rates read: 2026-12-31
 Publisher: Worth the Fee (independent; this page carries disclosed referral links)
 
-On December 30, 2026, of the two sites read that day, Rakuten had the higher rate at Victoria's Secret, 2% against no cash back on BeFrugal. Capital One Shopping has not been read since December 14, 2026 and is not ranked.
+On December 31, 2026, of the two sites read that day, Rakuten had the higher rate at Victoria's Secret, 2% against no cash back on BeFrugal. Capital One Shopping has not been read since December 14, 2026 and is not ranked.
 
-| Site | Victoria's Secret, 2026-12-30 |
+| Site | Victoria's Secret, 2026-12-31 |
 |---|---|
 | Rakuten | 2% |
 | BeFrugal | No cash back |
@@ -18,7 +18,7 @@ This page is information, not financial advice.
 
 ## Which cash back site pays the most at Victoria's Secret today?
 
-On December 30, 2026, of the two sites read that day, Rakuten had the higher rate at Victoria's Secret, 2% against no cash back on BeFrugal. Capital One Shopping has not been read since December 14, 2026 and is not ranked.
+On December 31, 2026, of the two sites read that day, Rakuten had the higher rate at Victoria's Secret, 2% against no cash back on BeFrugal. Capital One Shopping has not been read since December 14, 2026 and is not ranked.
 
 ## Do the three sites pay in the same form?
 
@@ -26,6 +26,6 @@ Rakuten pays cash back by check or PayPal, or as Amex or Bilt points. BeFrugal p
 
 ## Is the Victoria's Secret rate the same on every item?
 
-Each site states its own exclusions on its Victoria's Secret page, and a rate can change within a day. These are the rates read once on December 30, 2026; the rate a site shows when you activate is the one that counts.
+Each site states its own exclusions on its Victoria's Secret page, and a rate can change within a day. These are the rates read once on December 31, 2026; the rate a site shows when you activate is the one that counts.
 
 Paused since December 28, 2026: this site's own Capital One Shopping link is off while we check a problem with sign-ups.

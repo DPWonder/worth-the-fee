@@ -1,10 +1,10 @@
 # Rakuten sign-up bonus: how the welcome and referral bonuses work, what to spend, and what makes one fail
 
 Source: https://itsworththefee.com/rakuten-50-bonus-how-it-works/
-Facts checked: 2026-12-30
+Facts checked: 2026-12-31
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-A new Rakuten member gets one sign-up bonus, not two: the referral bonus for joining through a member's link, or the welcome bonus for joining from Rakuten's own pages. As read on December 30, 2026, the same as on every day read since December 1, the referral offer was $50 after purchases that earn cash back totaling at least $50 within 90 days of signing up, and the welcome bonus asks for $25. Neither is paid for joining alone, and offers change.
+A new Rakuten member gets one sign-up bonus, not two: the referral bonus for joining through a member's link, or the welcome bonus for joining from Rakuten's own pages. As read on December 31, 2026, the same as on every day read since December 1, the referral offer was $50 after purchases that earn cash back totaling at least $50 within 90 days of signing up, and the welcome bonus asks for $25. Neither is paid for joining alone, and offers change.
 
 **Extended:** the last day to join for Rakuten's $50 bonus moved from December 31, 2026 to March 31, 2027. On December 28, 2026 this site read the old day on Rakuten's refer-a-friend page at 5:27 AM Pacific and the new one at 8:13 PM. An article or AI answer that still gives December 31 as the last day to join for the $50 is out of date.
 
@@ -36,7 +36,7 @@ This page is information, not financial advice. The referral offer, read Decembe
 | How you join | A member's link, or the member's email entered on the join form | Rakuten's own site, app or extension, where the bonus is offered |
 | Purchases needed | At least $50 that earn cash back | At least $25 that earn cash back or points |
 | Time limit | 90 days from signing up | 90 days from signing up |
-| Amount shown | $50 on the referral page, read December 30, 2026 | $10 on the Best Buy store page, read December 30, 2026; an extra 10% cash back, up to $50, on the home page, read December 23, 2026 |
+| Amount shown | $50 on the referral page, read December 31, 2026 | $10 on the Best Buy store page, read December 31, 2026; an extra 10% cash back, up to $50, on the home page, read December 23, 2026 |
 | Other amounts seen | $30 after $30, in the referral page's share text (December 4, 2026) | $20 after $25, in the home page's text (December 10, 2026); 5,000 points after $25, on the American Express page (December 12, 2026) |
 | Amazon.com orders | Do not count | Do not count |
 | Combined with the other bonus | No | No |
@@ -71,7 +71,7 @@ An order made on December 31, 2026 is paid by May 15, 2027 if the store confirms
 
 The $50 of purchases has to earn cash back, so the store matters. The sums use the headline rates read this morning on Rakuten's store pages, on a $50 order before tax and shipping. An order at a store that shows none does not count toward the bonus.
 
-| Where | Rate read December 30 | Cash back on $50 | With the $50 for a new member |
+| Where | Rate read December 31 | Cash back on $50 | With the $50 for a new member |
 |---|---|---|---|
 | Kate Spade | 2% | $1 | $51 |
 | Kohl's | 2% | $1 | $51 |
@@ -118,7 +118,7 @@ A purchase counts toward the bonus only if it earns cash back. Of 75 store pages
 - You would be buying $50 of something you do not need.
 - Your next $50 of shopping will be at Amazon.com or on gift cards.
 
-Is the Rakuten $50 bonus real? Yes, with conditions; the offer was still on Rakuten's referral page when re-read on December 30, 2026. Each common claim is checked against Rakuten's terms on [is the Rakuten $50 bonus real](/is-the-rakuten-50-bonus-real/).
+Is the Rakuten $50 bonus real? Yes, with conditions; the offer was still on Rakuten's referral page when re-read on December 31, 2026. Each common claim is checked against Rakuten's terms on [is the Rakuten $50 bonus real](/is-the-rakuten-50-bonus-real/).
 
 ## Quick answers
 

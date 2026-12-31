@@ -1,13 +1,13 @@
 # Rakuten Williams Sonoma cash back: does it work, and what works instead?
 
 Source: https://itsworththefee.com/rakuten-williams-sonoma-cash-back-how-it-works/
-Rate read from Rakuten: 2026-12-30
+Rate read from Rakuten: 2026-12-31
 Facts checked: 2026-12-14
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On December 30, 2026, Rakuten's page for Williams Sonoma showed no cash back (the same on all 37 days we read it since Nov 24). BeFrugal's page for Williams Sonoma showed no cash back the same morning.
+On December 31, 2026, Rakuten's page for Williams Sonoma showed no cash back (the same on all 38 days we read it since Nov 24). BeFrugal's page for Williams Sonoma showed no cash back the same morning.
 
-No. No cash back on any of 37 mornings read from November 24 to December 30, 2026. With no rate, an order started from Rakuten earns $0 there; what does work is cash back at other kitchen stores, a discounted gift card, and Williams Sonoma's own rewards program.
+No. No cash back on any of 38 mornings read from November 24 to December 31, 2026. With no rate, an order started from Rakuten earns $0 there; what does work is cash back at other kitchen stores, a discounted gift card, and Williams Sonoma's own rewards program.
 
 This page is information, not financial advice. Rakuten's listings change, so check the store page on the day you buy. For this morning's rates at stores that do pay, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
@@ -38,7 +38,7 @@ All rates were read from each store's Rakuten page on November 28, 2026.
 | Crate and Barrel | Up to 4% | Was 2% | 4% on non-furniture items; furniture 2.5%; no registry or gift cards |
 | Zwilling | 1.5% | None | Not read |
 
-The Sur La Table line matters for cookware. Its terms say select products from the named brands are excluded "depending on model, color" and manufacturer policy, so a Le Creuset or All-Clad piece bought there may earn nothing. The brands' own sites showed their own rates. On December 30, 2026, Crate & Barrel showed no cash back.
+The Sur La Table line matters for cookware. Its terms say select products from the named brands are excluded "depending on model, color" and manufacturer policy, so a Le Creuset or All-Clad piece bought there may earn nothing. The brands' own sites showed their own rates. On December 31, 2026, Crate & Barrel showed no cash back.
 
 ## What it comes to
 
@@ -84,15 +84,15 @@ CashbackMonitor, which compares portals, listed two offers for Williams-Sonoma i
 
 ## Does a first order at Williams Sonoma count toward Rakuten's $50 bonus?
 
-**No, not while Rakuten shows no cash back there.** Only orders that earn cash back count toward the $50 a new member has to spend within 90 days of joining, and Rakuten showed none at Williams Sonoma on December 30, 2026. Other stores that paid on December 30, 2026: [Kohl's](/rakuten-kohls-cash-back-how-it-works/) (2%), [Macy's](/rakuten-macys-cash-back-how-it-works/) (2%) and [Target](/rakuten-target-cash-back-how-it-works/) (1%). One order there is enough if what you pay for items that earn cash back comes to $50 or more. Some things earn nothing there: at Target, groceries, electronics and toys. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
+**No, not while Rakuten shows no cash back there.** Only orders that earn cash back count toward the $50 a new member has to spend within 90 days of joining, and Rakuten showed none at Williams Sonoma on December 31, 2026. Other stores that paid on December 31, 2026: [Kohl's](/rakuten-kohls-cash-back-how-it-works/) (2%), [Macy's](/rakuten-macys-cash-back-how-it-works/) (2%) and [Target](/rakuten-target-cash-back-how-it-works/) (1%). One order there is enough if what you pay for items that earn cash back comes to $50 or more. Some things earn nothing there: at Target, groceries, electronics and toys. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
 
 ## Quick answers
 
 **Does Rakuten pay cash back at Williams Sonoma?**
-No. No cash back on any of 37 mornings read from November 24 to December 30, 2026.
+No. No cash back on any of 38 mornings read from November 24 to December 31, 2026.
 
 **Which kitchen stores pay cash back on Rakuten?**
-On December 30, 2026, Sur La Table showed 2%, All-Clad showed 3%, Le Creuset showed 2%, Zwilling showed 1.5% and Crate & Barrel showed no cash back.
+On December 31, 2026, Sur La Table showed 2%, All-Clad showed 3%, Le Creuset showed 2%, Zwilling showed 1.5% and Crate & Barrel showed no cash back.
 
 **Is there any way to earn through Rakuten on a Williams Sonoma purchase?**
 Gift cards sold by CardCash were listed at 1% off with 1% cash back. Stock is not confirmed.

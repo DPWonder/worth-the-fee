@@ -1,16 +1,16 @@
 # Rakuten cash back calculator for 500 stores
 
 Source: https://itsworththefee.com/cash-back-calculator/
-Rates read: 2026-12-30
+Rates read: 2026-12-31
 Publisher: Worth the Fee (independent; the page has disclosed referral links)
 
-Type a store and an amount: the cash back at Rakuten's rate of December 30, 2026, the sum for a new member who joins by March 31, and what earns nothing.
+Type a store and an amount: the cash back at Rakuten's rate of December 31, 2026, the sum for a new member who joins by March 31, and what earns nothing.
 
 Your own order can stand in the address of this page: [itsworththefee.com/cash-back-calculator/?store=Old+Navy&amount=120](https://itsworththefee.com/cash-back-calculator/?store=Old+Navy&amount=120) opens with $120 at Old Navy, and the store and the amount in it can be changed.
 
 ## How the sum is made
 
-The rate is the one on Rakuten's public page for the store. We open these pages once a day, signed out, and the box names the day; the newest reading is of December 30, 2026. Your amount times that rate is the cash back, rounded to the cent. Put in what you pay for the items of an online order: taxes and shipping earn nothing.
+The rate is the one on Rakuten's public page for the store. We open these pages once a day, signed out, and the box names the day; the newest reading is of December 31, 2026. Your amount times that rate is the cash back, rounded to the cent. Put in what you pay for the items of an online order: taxes and shipping earn nothing.
 
 "Up to" is the highest rate on the store's list, and most items earn less. Where we have read that list, the box gives the lowest and the highest sum.
 
@@ -24,7 +24,7 @@ BeFrugal has a bonus too: $10 for a new member who joins through a member's link
 
 ## What earns nothing
 
-Many stores leave something out, often gift cards, one brand or one department. We have written that down for 281 of the 502 stores read that day: the box shows the main points under the sum, and where we have the whole list, that too. For the others it says that we have no list, so read the store's page on Rakuten before you buy. [What each store leaves out, on one page](https://itsworththefee.com/rakuten-exclusions-by-store/).
+Many stores leave something out, often gift cards, one brand or one department. We have written that down for 282 of the 502 stores read that day: the box shows the main points under the sum, and where we have the whole list, that too. For the others it says that we have no list, so read the store's page on Rakuten before you buy. [What each store leaves out, on one page](https://itsworththefee.com/rakuten-exclusions-by-store/).
 
 A coupon code that is not listed on Rakuten may void the cash back, by its help page.
 
@@ -42,14 +42,14 @@ This page is information, not financial advice.
 
 The sum is for a member. "Up to" means that most items earn less.
 
-| Store | Rakuten's rate, December 30 | What $100 brings |
+| Store | Rakuten's rate, December 31 | What $100 brings |
 |---|---|---|
 | 1-800 Contacts | 4% | $4.00 |
 | 1-800-Flowers | 2% | $2.00 |
 | 1-800-PetMeds | 6% | $6.00 |
 | Abercrombie & Fitch | 2% | $2.00 |
 | Abt | 2% | $2.00 |
-| Academy Sports | 4% | $4.00 |
+| Academy Sports | 2% | $2.00 |
 | Ace Hardware | up to 2% | up to $2.00 |
 | Acer | 3% | $3.00 |
 | Adidas | up to 4% | up to $4.00 |
@@ -58,7 +58,7 @@ The sum is for a member. "Up to" means that most items earn less.
 | Advance Auto Parts | 2% | $2.00 |
 | Aerie | 2% | $2.00 |
 | Aeropostale | 4% | $4.00 |
-| Agoda | 6% | $6.00 |
+| Agoda | 3% | $3.00 |
 | Airbnb | no cash back | nothing |
 | Alamo | no cash back | nothing |
 | Aldo | 2% | $2.00 |
@@ -108,7 +108,7 @@ The sum is for a member. "Up to" means that most items earn less.
 | Bloomingdale's | 2% | $2.00 |
 | Blue Apron | 20% | $20.00 |
 | Blue Nile | no cash back | nothing |
-| Bluemercury | 2% | $2.00 |
+| Bluemercury | 10% | $10.00 |
 | Bobbi Brown | 4% | $4.00 |
 | Boden | 2% | $2.00 |
 | Bombas | 2% | $2.00 |
@@ -136,7 +136,7 @@ The sum is for a member. "Up to" means that most items earn less.
 | Carhartt | 2% | $2.00 |
 | Carter's | 2% | $2.00 |
 | Casper | 2% | $2.00 |
-| CB2 | up to 4% | up to $4.00 |
+| CB2 | up to 2% | up to $2.00 |
 | Chaco | 3% | $3.00 |
 | Champs Sports | 3% | $3.00 |
 | Charlotte Tilbury | 2% | $2.00 |
@@ -183,7 +183,7 @@ The sum is for a member. "Up to" means that most items earn less.
 | Duluth Trading | 2% | $2.00 |
 | DXL | 2% | $2.00 |
 | Dyson | 1% | $1.00 |
-| e.l.f. Cosmetics | 10% | $10.00 |
+| e.l.f. Cosmetics | 5% | $5.00 |
 | eBay | 1% | $1.00 |
 | Ecco | 2% | $2.00 |
 | Eddie Bauer | 2% | $2.00 |
@@ -201,9 +201,9 @@ The sum is for a member. "Up to" means that most items earn less.
 | Fanatics | 2% | $2.00 |
 | Farfetch | 3% | $3.00 |
 | Fenty Beauty | 2% | $2.00 |
-| Finish Line | 8% | $8.00 |
+| Finish Line | 2% | $2.00 |
 | Florsheim | 3% | $3.00 |
-| Foot Locker | 6% | $6.00 |
+| Foot Locker | 3% | $3.00 |
 | FTD | 15% | $15.00 |
 | GameStop | no cash back | nothing |
 | Gap | 2% | $2.00 |
@@ -214,7 +214,7 @@ The sum is for a member. "Up to" means that most items earn less.
 | Giftcards.com | 3% | $3.00 |
 | GlassesUSA | 2.5% | $2.50 |
 | Glossier | 2.5% | $2.50 |
-| GNC | 2% | $2.00 |
+| GNC | 4% | $4.00 |
 | Godiva | 2% | $2.00 |
 | Golf Galaxy | 2% | $2.00 |
 | Groupon | 2% | $2.00 |
@@ -248,10 +248,10 @@ The sum is for a member. "Up to" means that most items earn less.
 | Hotwire | no cash back | nothing |
 | HP | up to 3% | up to $3.00 |
 | HSN | 2% | $2.00 |
-| Hugo Boss | 8% | $8.00 |
+| Hugo Boss | 10% | $10.00 |
 | Hunter Boots | 2% | $2.00 |
-| Hydro Flask | 6% | $6.00 |
-| iHerb | 6% | $6.00 |
+| Hydro Flask | 3% | $3.00 |
+| iHerb | 2% | $2.00 |
 | IHG | up to 5% | up to $5.00 |
 | IKEA | 2% | $2.00 |
 | Instacart | 1% | $1.00 |
@@ -264,7 +264,7 @@ The sum is for a member. "Up to" means that most items earn less.
 | Jared | 2% | $2.00 |
 | JBL | 2% | $2.00 |
 | JCPenney | no cash back | nothing |
-| JD Sports | 8% | $8.00 |
+| JD Sports | 3% | $3.00 |
 | JetBlue Vacations | 1% | $1.00 |
 | Jockey | 2.5% | $2.50 |
 | Johnston & Murphy | 2% | $2.00 |
@@ -278,7 +278,7 @@ The sum is for a member. "Up to" means that most items earn less.
 | Kendra Scott | 2% | $2.00 |
 | Kenneth Cole | 4% | $4.00 |
 | Keurig | 2% | $2.00 |
-| Kids Foot Locker | 6% | $6.00 |
+| Kids Foot Locker | 3% | $3.00 |
 | Kiehl's | 4% | $4.00 |
 | Kipling | no cash back | nothing |
 | Kirkland's | no cash back | nothing |
@@ -287,7 +287,7 @@ The sum is for a member. "Up to" means that most items earn less.
 | Kohl's | 2% | $2.00 |
 | Kohler | 2% | $2.00 |
 | L'Occitane | 4% | $4.00 |
-| L.L.Bean | 4% | $4.00 |
+| L.L.Bean | 2% | $2.00 |
 | La-Z-Boy | 2% | $2.00 |
 | Lacoste | no cash back | nothing |
 | Lancome | 2% | $2.00 |
@@ -299,8 +299,8 @@ The sum is for a member. "Up to" means that most items earn less.
 | LEGO | up to 2.5% | up to $2.50 |
 | Lenovo | 2% | $2.00 |
 | LensCrafters | 4% | $4.00 |
-| Levi's | 2% | $2.00 |
-| LG | 10% | $10.00 |
+| Levi's | 5% | $5.00 |
+| LG | 5% | $5.00 |
 | Lids | 2% | $2.00 |
 | Life is Good | 2% | $2.00 |
 | Loft | 2% | $2.00 |
@@ -320,16 +320,16 @@ The sum is for a member. "Up to" means that most items earn less.
 | Mattress Firm | up to 4% | up to $4.00 |
 | Maui Jim | 15% | $15.00 |
 | Maurices | 2% | $2.00 |
-| McAfee | 95% | $95.00 |
+| McAfee | 70% | $70.00 |
 | Mejuri | 2% | $2.00 |
 | Men's Wearhouse | up to 2.5% | up to $2.50 |
 | Merrell | 3% | $3.00 |
-| Meta | 20% | $20.00 |
+| Meta | 4% | $4.00 |
 | MeUndies | 2% | $2.00 |
 | Michael Kors | 2% | $2.00 |
 | Michael Kors Outlet | 2% | $2.00 |
 | Mint Mobile | up to $10 | a dollar amount with its own conditions |
-| Minted | 4% | $4.00 |
+| Minted | 2% | $2.00 |
 | Mixbook | 4% | $4.00 |
 | ModCloth | 5% | $5.00 |
 | Monoprice | 2% | $2.00 |
@@ -431,18 +431,18 @@ The sum is for a member. "Up to" means that most items earn less.
 | SharkNinja | 2% | $2.00 |
 | Sharper Image | 3% (December 15) | $3.00 |
 | Shein | 3% | $3.00 |
-| Shipt | up to 5% | up to $5.00 |
+| Shipt | up to 10% | up to $10.00 |
 | Shopbop | 2% | $2.00 |
 | Shutterfly | 2% | $2.00 |
 | Sierra | no cash back | nothing |
-| Sixt | 9% | $9.00 |
-| Skechers | 3% | $3.00 |
+| Sixt | 4% | $4.00 |
+| Skechers | 6% | $6.00 |
 | Skims | no cash back | nothing |
 | Skullcandy | no cash back | nothing |
 | Sleep Number | 2% | $2.00 |
 | Snapfish | 2% | $2.00 |
 | Solo Stove | 3.5% | $3.50 |
-| Soma | 4% | $4.00 |
+| Soma | 2% | $2.00 |
 | Sonos | 2% | $2.00 |
 | Sony | 2% | $2.00 |
 | Sorel | 2% | $2.00 |
@@ -457,8 +457,8 @@ The sum is for a member. "Up to" means that most items earn less.
 | Steve Madden | 2% | $2.00 |
 | Stitch Fix | up to 2% | up to $2.00 |
 | Stuart Weitzman | 2% | $2.00 |
-| StubHub | 5% | $5.00 |
-| Sunglass Hut | up to 4% | up to $4.00 |
+| StubHub | 2% | $2.00 |
+| Sunglass Hut | up to 8% | up to $8.00 |
 | Superdry | no cash back | nothing |
 | Sur La Table | 2% | $2.00 |
 | Swarovski | 2% | $2.00 |
@@ -483,7 +483,7 @@ The sum is for a member. "Up to" means that most items earn less.
 | Theory | 2% | $2.00 |
 | ThirdLove | no cash back | nothing |
 | ThriftBooks | 2% | $2.00 |
-| Thrive Market | up to $20 | a dollar amount with its own conditions |
+| Thrive Market | up to $15 | a dollar amount with its own conditions |
 | Ticketmaster | up to 3% | up to $3.00 |
 | TikTok Shop | no cash back | nothing |
 | Tillys | 2% | $2.00 |
@@ -519,7 +519,7 @@ The sum is for a member. "Up to" means that most items earn less.
 | Vince Camuto | 3% | $3.00 |
 | Vineyard Vines | 2% | $2.00 |
 | Vionic | 2% | $2.00 |
-| Visible | $40 | a dollar amount with its own conditions |
+| Visible | $20 | a dollar amount with its own conditions |
 | Vistaprint | 2% | $2.00 |
 | Vitamix | 4.5% | $4.50 |
 | Vivid Seats | 2% | $2.00 |
@@ -532,7 +532,7 @@ The sum is for a member. "Up to" means that most items earn less.
 | Wayfair | no cash back | nothing |
 | West Elm | no cash back | nothing |
 | Whirlpool | 3% | $3.00 |
-| White House Black Market | 4% | $4.00 |
+| White House Black Market | 2% | $2.00 |
 | Williams Sonoma | no cash back | nothing |
 | Windsor | 3% | $3.00 |
 | Woot | up to 6% | up to $6.00 |

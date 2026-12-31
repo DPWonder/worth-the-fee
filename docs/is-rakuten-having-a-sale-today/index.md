@@ -1,15 +1,16 @@
-# Is Rakuten having a sale today? Rakuten sale December 30, 2026: Shop extra Cash Back for a limited time
+# Is Rakuten having a sale today? Rakuten sale December 31, 2026: Extra Cash Back stores
 
 Source: https://itsworththefee.com/is-rakuten-having-a-sale-today/
-Promotions page read: 2026-12-30
+Promotions page read: 2026-12-31
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-1 store showed a higher rate than the day before: AliExpress (4% to 18%). On December 30, 2026, Rakuten's own promotions page names no cash back rate in its first heading, which reads "Shop extra Cash Back for a limited time". Of the 502 stores this site read that morning, 15 (3%) showed 10% cash back or more and 10 (2%) showed 15% or more, against an average of 4% and 2% of stores read over the previous 7 readings.
+7 stores showed a higher rate than the day before: Bluemercury (2% to 10%), Shipt (up to 5% to up to 10%), Sunglass Hut (up to 4% to up to 8%), Levi's (2% to 5%) and 3 more. On December 31, 2026, Rakuten's own promotions page names no cash back rate in its first heading, which reads "Extra Cash Back stores". Of the 502 stores this site read that morning, 15 (3%) showed 10% cash back or more and 9 (2%) showed 15% or more, against an average of 4% and 2% of stores read over the previous 7 readings.
 
-The promotions page headline last changed on December 27, 2026, from "The deals are still here! Shop 10% Cash Back" to "Shop extra Cash Back for a limited time". In store readings going back to November 24, 2026, the day with the largest share of stores at 15% or more was November 30, 2026 (81 of 170 stores read), and at 10% or more it was November 27, 2026 (41 of 77 stores read).
+The promotions page headline last changed on December 31, 2026, from "Shop extra Cash Back for a limited time" to "Extra Cash Back stores". In store readings going back to November 24, 2026, the day with the largest share of stores at 15% or more was November 30, 2026 (81 of 170 stores read), and at 10% or more it was November 27, 2026 (41 of 77 stores read).
 
 ## Every day read
 
+- 2026-12-31: headline "Extra Cash Back stores"; stores at 10% or more 15 of 502; at 15% or more 9 of 502.
 - 2026-12-30: headline "Shop extra Cash Back for a limited time"; stores at 10% or more 15 of 502; at 15% or more 10 of 502.
 - 2026-12-29: headline "Shop extra Cash Back for a limited time"; stores at 10% or more 14 of 502; at 15% or more 9 of 502.
 - 2026-12-28: headline "Shop extra Cash Back for a limited time"; stores at 10% or more 13 of 502; at 15% or more 8 of 502.
@@ -64,16 +65,16 @@ The promotions page headline last changed on December 27, 2026, from "The deals 
 ## Questions
 
 **Is Rakuten having a sale today?**
-1 store showed a higher rate than the day before: AliExpress (4% to 18%). On December 30, 2026, Rakuten's own promotions page names no cash back rate in its first heading, which reads "Shop extra Cash Back for a limited time". Of the 502 stores this site read that morning, 15 (3%) showed 10% cash back or more and 10 (2%) showed 15% or more, against an average of 4% and 2% of stores read over the previous 7 readings.
+7 stores showed a higher rate than the day before: Bluemercury (2% to 10%), Shipt (up to 5% to up to 10%), Sunglass Hut (up to 4% to up to 8%), Levi's (2% to 5%) and 3 more. On December 31, 2026, Rakuten's own promotions page names no cash back rate in its first heading, which reads "Extra Cash Back stores". Of the 502 stores this site read that morning, 15 (3%) showed 10% cash back or more and 9 (2%) showed 15% or more, against an average of 4% and 2% of stores read over the previous 7 readings.
 
-**Is there a Rakuten sale on December 30, 2026?**
-1 store showed a higher rate than the day before: AliExpress (4% to 18%). On December 30, 2026, Rakuten's own promotions page names no cash back rate in its first heading, which reads "Shop extra Cash Back for a limited time".
+**Is there a Rakuten sale on December 31, 2026?**
+7 stores showed a higher rate than the day before: Bluemercury (2% to 10%), Shipt (up to 5% to up to 10%), Sunglass Hut (up to 4% to up to 8%), Levi's (2% to 5%) and 3 more. On December 31, 2026, Rakuten's own promotions page names no cash back rate in its first heading, which reads "Extra Cash Back stores".
 
 **Is Rakuten having a double cash back or 15% cash back sale today?**
-On December 30, 2026, Rakuten's own promotions page names no cash back rate in its first heading, which reads "Shop extra Cash Back for a limited time". 15 of 502 stores read showed 10% or more and 10 showed 15% or more.
+On December 31, 2026, Rakuten's own promotions page names no cash back rate in its first heading, which reads "Extra Cash Back stores". 15 of 502 stores read showed 10% or more and 9 showed 15% or more.
 
 **How many stores are at 10% cash back or more on Rakuten today?**
-Of the 502 stores this site read that morning, 15 (3%) showed 10% cash back or more and 10 (2%) showed 15% or more, against an average of 4% and 2% of stores read over the previous 7 readings.
+Of the 502 stores this site read that morning, 15 (3%) showed 10% cash back or more and 9 (2%) showed 15% or more, against an average of 4% and 2% of stores read over the previous 7 readings.
 
 **When is the next Rakuten Big Give Week or double cash back sale?**
-Rakuten's promotions page gave no date for a coming event on December 30, 2026, and this page does not forecast one. In store readings going back to November 24, 2026, the day with the largest share of stores at 15% or more was November 30, 2026 (81 of 170 stores read), and at 10% or more it was November 27, 2026 (41 of 77 stores read).
+Rakuten's promotions page gave no date for a coming event on December 31, 2026, and this page does not forecast one. In store readings going back to November 24, 2026, the day with the largest share of stores at 15% or more was November 30, 2026 (81 of 170 stores read), and at 10% or more it was November 27, 2026 (41 of 77 stores read).

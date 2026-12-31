@@ -1,7 +1,7 @@
 # Can you stack Rakuten with credit card rewards and coupons?
 
 Source: https://itsworththefee.com/rakuten-stack-with-credit-card-rewards/
-Facts checked: 2026-12-30
+Facts checked: 2026-12-31
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
 Yes, you can stack Rakuten cash back with credit card rewards. The two come from different companies, so one purchase can earn both: at the rate we read on Rakuten on Monday, December 7, 2026, a $200 order at Macy's (10%) earns $20 from Rakuten, plus whatever the card you pay with earns. Store coupons often work as well, but Rakuten says a code it did not list can void the cash back, and a second cash back site cannot be added on top.
@@ -23,7 +23,7 @@ Rakuten is paid by the store for sending you there, and shares part of that with
 | Coupon codes listed on Rakuten | Often | Rakuten: "Many coupons and promo codes can be used together with Rakuten Cash Back" |
 | Coupon codes from other sites | Risky | Rakuten says codes not listed with it may void cash back |
 | A second cash back site or extension | No | Rakuten says a click from another rewards site disables its cash back |
-| Paying with a store gift card | Depends on the store | At 178 stores, what you pay with a gift card earns nothing: [the list](/does-rakuten-cash-back-work-with-apple-pay-or-paypal/). |
+| Paying with a store gift card | Depends on the store | At 179 stores, what you pay with a gift card earns nothing: [the list](/does-rakuten-cash-back-work-with-apple-pay-or-paypal/). |
 
 ## Can Discover's 5% stack with Rakuten from January to March 2027?
 
@@ -33,7 +33,7 @@ Discover names no store, and this site found no source that confirms Macy's, Koh
 
 What a cash back site adds for a new member, beside the card's 5%:
 
-| At the rates of December 30 | A new Rakuten member gets | A new BeFrugal member gets |
+| At the rates of December 31 | A new Rakuten member gets | A new BeFrugal member gets |
 |---|---|---|
 | Kohl's | $52 (at 2%) | $7 (at 7%) |
 | Macy's, most items | $52 (at 2%) | depends on the item (up to 10%) |
@@ -43,9 +43,9 @@ Rakuten's column includes its $50 bonus, which asks for $50 of qualifying purcha
 
 ## Worked examples at today's rates
 
-The Rakuten rates below are the ones its store pages showed on the morning of December 30, 2026, on a $200 order. A card adds its own layer on top: at an assumed 2%, $4.00 on the same $200, whatever the store. Use your own card's rate.
+The Rakuten rates below are the ones its store pages showed on the morning of December 31, 2026, on a $200 order. A card adds its own layer on top: at an assumed 2%, $4.00 on the same $200, whatever the store. Use your own card's rate.
 
-| Where | Rate read December 30 | Cash back on $200 | With the $50 for a new member |
+| Where | Rate read December 31 | Cash back on $200 | With the $50 for a new member |
 |---|---|---|---|
 | Kohl's | 2% | $4 | $54 |
 | Macy's | 2% | $4 | $54 |
@@ -65,7 +65,7 @@ This is the part most likely to go wrong. Rakuten's terms say that if you use co
 
 Where the two cannot be had together, [promo code or cash back?](/promo-code-or-cash-back/) works out for your store, code and order which is more.
 
-Each store's rules are behind "See all Terms & Exclusions" on its Rakuten page, and they differ. The terms line above was re-read on December 1, 2026; the store rules below are from each page's terms as they stood on December 30, 2026, except the line on Macy's promo codes, which its page's questions and answers gave on November 24, 2026:
+Each store's rules are behind "See all Terms & Exclusions" on its Rakuten page, and they differ. The terms line above was re-read on December 1, 2026; the store rules below are from each page's terms as they stood on December 31, 2026, except the line on Macy's promo codes, which its page's questions and answers gave on November 24, 2026:
 
 | Store | What its Rakuten page says |
 |---|---|

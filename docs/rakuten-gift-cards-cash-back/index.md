@@ -10,7 +10,7 @@ This page is information, not financial advice. Rates change daily, so check the
 
 ## Paying with a gift card
 
-Paying is a separate rule from buying. Rakuten says some stores exclude a purchase, or the part of it, paid for with a gift card. Its gift card FAQ, read December 22, 2026, names ten stores that do not pay on that part: Athleta, Best Buy, CVS, Dick's Sporting Goods, Fanatics, H&M, Lowe's, Marriott, Old Navy and Petco. In-store purchases paid with a gift card do not earn either. By their own terms on Rakuten it is 178 stores: [the list, and what Target, Apple, Nike and Sephora say](/does-rakuten-cash-back-work-with-apple-pay-or-paypal/).
+Paying is a separate rule from buying. Rakuten says some stores exclude a purchase, or the part of it, paid for with a gift card. Its gift card FAQ, read December 22, 2026, names ten stores that do not pay on that part: Athleta, Best Buy, CVS, Dick's Sporting Goods, Fanatics, H&M, Lowe's, Marriott, Old Navy and Petco. In-store purchases paid with a gift card do not earn either. By their own terms on Rakuten it is 179 stores: [the list, and what Target, Apple, Nike and Sephora say](/does-rakuten-cash-back-work-with-apple-pay-or-paypal/).
 
 | $100 order at a store that excludes gift card payment | Earns on |
 |---|---|
@@ -24,11 +24,11 @@ Other stores are silent on it. Titleist's listing, read in November 2026, exclud
 
 Usually not. A purchase counts toward the bonus when it earns cash back, and Rakuten's help page, read again on December 27, 2026, says: "Most gift cards are excluded from Cash Back." A gift card bought at the store it is for normally earns nothing, so it does not count.
 
-A card from a gift card seller that pays cash back on Rakuten meets the wording of the referral program terms, which do not mention gift cards: on December 30, 2026, Giftcards.com showed 3% and CardCash 1%, and each lists cards that earn nothing. No Rakuten page read says a gift card order has been counted toward the bonus, so that is not confirmed. The surer way is an ordinary $50 order at a store that pays cash back, not at Amazon.com and not a gift card: [what counts as a qualifying purchase, one by one](/rakuten-bonus-qualifying-purchase-what-counts/).
+A card from a gift card seller that pays cash back on Rakuten meets the wording of the referral program terms, which do not mention gift cards: on December 31, 2026, Giftcards.com showed 3% and CardCash 1%, and each lists cards that earn nothing. No Rakuten page read says a gift card order has been counted toward the bonus, so that is not confirmed. The surer way is an ordinary $50 order at a store that pays cash back, not at Amazon.com and not a gift card: [what counts as a qualifying purchase, one by one](/rakuten-bonus-qualifying-purchase-what-counts/).
 
 ## The two sellers on Rakuten today
 
-| Seller on Rakuten | Rate on December 30, 2026 | Added to your account | Earns nothing |
+| Seller on Rakuten | Rate on December 31, 2026 | Added to your account | Earns nothing |
 |---|---|---|---|
 | Giftcards.com | 3% | The next day | The Giftcards.com eGift card, Mastercard gift cards and eGift cards, Giant Eagle and Foot Locker cards, orders over $2,000 |
 | CardCash | 1% | In a few days | Orders over $1,000; cards for Airbnb, Amazon, Best Buy, Costco, eBay, Google Play, Roblox, Sam's Club and Walmart |
@@ -42,7 +42,7 @@ A card from a gift card seller that pays cash back on Rakuten meets the wording 
 
 **Does the rate go up closer to Christmas?** Not beyond the 3% it had already shown. Giftcards.com read 3% on November 21, was on Rakuten's "Get Triple Cash Back on last-minute gifts" list at 3% (was 1%) on December 19, and read 3% on all eight mornings from December 20, when daily reading began, to December 27, most of them after the Triple Cash Back heading had gone. This site did not read it on the days between, so whether it went back to 1% in that time is not confirmed. Since December 20 both sellers are read every morning with the other stores: [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/). The event itself, now over: [Rakuten Triple Cash Back, December 2026](/rakuten-triple-cash-back-december-2026/).
 
-**A card sent by email.** For a gift needed the same day, read the first exclusion. Rakuten's terms for Giftcards.com, as read on December 30, 2026, say cash back is not available on the "Giftcards.com eGift card" or on Mastercard eGift cards. They do not say whether a store-brand eGift card bought there earns, so that is not confirmed. Cash back is added the next day, so a pending amount in your Rakuten account the day after the order is the check.
+**A card sent by email.** For a gift needed the same day, read the first exclusion. Rakuten's terms for Giftcards.com, as read on December 31, 2026, say cash back is not available on the "Giftcards.com eGift card" or on Mastercard eGift cards. They do not say whether a store-brand eGift card bought there earns, so that is not confirmed. Cash back is added the next day, so a pending amount in your Rakuten account the day after the order is the check.
 
 Last-minute gifts that do not need the mail (flowers, tours, meal kits), with the December 19, 2026 Rakuten rates and what each store's terms leave out: [Rakuten cash back on last-minute gifts, December 2026](/rakuten-cash-back-last-minute-gifts-december-2026/).
 
@@ -66,8 +66,8 @@ Each of these listings, read on November 21, 2026, excluded gift card purchases:
 | [Apple](/rakuten-apple-cash-back-how-it-works/) | Gift cards excluded |
 | [Kohl's](/rakuten-kohls-cash-back-how-it-works/) | Gift cards excluded |
 | Ulta Beauty | Any gift card, including e-gift cards |
-| HP | Gift card purchases excluded; an order that comes with a free gift card earns on the order less that card's amount (read December 30, 2026) |
-| Dell | Gift cards excluded (read December 30, 2026) |
+| HP | Gift card purchases excluded; an order that comes with a free gift card earns on the order less that card's amount (read December 31, 2026) |
+| Dell | Gift cards excluded (read December 31, 2026) |
 | [Nordstrom Rack](/rakuten-nordstrom-cash-back-how-it-works/) | Gift cards excluded (read December 20, 2026) |
 | Amazon | Buying and redeeming gift cards or vouchers excluded |
 
@@ -80,7 +80,7 @@ Assume a store excludes gift cards unless its terms say otherwise.
 | Giftcards.com | 3% (usual rate listed as 1%) | 3% (was 1%) | Store-brand cards and Visa gift cards from $20 to $100, as seen November 21 |
 | CardCash | 1% | 1% | Sells cards below face value; a $50 Kohl's card was listed at $48.50 on November 21 |
 
-Giftcards.com's terms on Rakuten, as read on December 30, 2026, exclude:
+Giftcards.com's terms on Rakuten, as read on December 31, 2026, exclude:
 
 - The Giftcards.com eGift card
 - Mastercard gift cards and Mastercard eGift cards
@@ -94,7 +94,7 @@ The eGift card line was in the terms on November 21 and is still there on Decemb
 
 Cash back at Giftcards.com is added the next day, per its listing.
 
-CardCash's terms on Rakuten, as read on December 30, 2026, exclude:
+CardCash's terms on Rakuten, as read on December 31, 2026, exclude:
 
 - Any order over $1,000
 - Purchases through its B2B or wholesale portal and CardCash Elite
@@ -137,13 +137,13 @@ Store pages are stricter than Rakuten's own gift card offers: 54 of 75 store pag
 ## Quick answers
 
 **Do gift cards earn Rakuten cash back?**
-Usually not at the store itself. On December 30, 2026, the two gift card sellers listed on Rakuten showed 3% (Giftcards.com) and 1% (CardCash).
+Usually not at the store itself. On December 31, 2026, the two gift card sellers listed on Rakuten showed 3% (Giftcards.com) and 1% (CardCash).
 
 **Can you buy a gift card to get the Rakuten $50 bonus?**
 Usually not: most gift cards earn no cash back, and a purchase that earns nothing does not count. A card from Giftcards.com or CardCash that earns cash back fits the terms, but no Rakuten page read confirms a bonus paid that way.
 
 **Does paying with a gift card void cash back?**
-Yes, at 178 stores, by their terms on Rakuten; Rakuten's help page names ten, among them Best Buy, CVS, Lowe's, Old Navy and Petco.
+Yes, at 179 stores, by their terms on Rakuten; Rakuten's help page names ten, among them Best Buy, CVS, Lowe's, Old Navy and Petco.
 
 ## Sources
 
@@ -159,4 +159,4 @@ Yes, at 178 stores, by their terms on Rakuten; Rakuten's help page names ten, am
 - [Rakuten: Ulta Beauty store page](https://www.rakuten.com/ulta.com)
 - [Rakuten: Titleist store page](https://www.rakuten.com/shop/titleist)
 
-Rate read from Rakuten on 2026-12-30: 1%. Stores at their highest rate today: https://itsworththefee.com/rakuten-stores-at-highest-rate-today/
+Rate read from Rakuten on 2026-12-31: 1%. Stores at their highest rate today: https://itsworththefee.com/rakuten-stores-at-highest-rate-today/

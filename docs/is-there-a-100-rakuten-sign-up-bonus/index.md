@@ -31,11 +31,11 @@ Read on Rakuten's help center on December 8, 2026 and again on December 29, 2026
 
 ## Where the first $50 of the referral route can be spent today
 
-The referral route needs $50 of purchases that earn cash back within 90 days. The $100 route asks for three purchases of $35 or more within 45 days instead, and the same stores can serve either. Rates at everyday stores in the reading of December 30, 2026 (they change daily):
+The referral route needs $50 of purchases that earn cash back within 90 days. The $100 route asks for three purchases of $35 or more within 45 days instead, and the same stores can serve either. Rates at everyday stores in the reading of December 31, 2026 (they change daily):
 
-| Store | Rakuten rate, December 30, 2026 | Main exclusion on Rakuten's page |
+| Store | Rakuten rate, December 31, 2026 | Main exclusion on Rakuten's page |
 |---|---|---|
-| Foot Locker | 6% | Jordan Retro, New Balance 550 and several Nike lines earn nothing ([Foot Locker](/rakuten-foot-locker-cash-back-how-it-works/)) |
+| Foot Locker | 3% | Jordan Retro, New Balance 550 and several Nike lines earn nothing ([Foot Locker](/rakuten-foot-locker-cash-back-how-it-works/)) |
 | Macy's | 2% | Mattresses, furniture, electronics and marketplace items earn less; several brands earn nothing ([Macy's](/rakuten-macys-cash-back-how-it-works/)) |
 | Under Armour | 2% | Gift cards earn nothing, and a coupon code not listed on Rakuten earns nothing ([Under Armour](/rakuten-under-armour-cash-back-how-it-works/)) |
 | CVS | 3% | Prescriptions, gift cards and orders placed in the CVS app earn nothing ([CVS](/rakuten-cvs-cash-back-how-it-works/)) |

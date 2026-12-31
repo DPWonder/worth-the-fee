@@ -4,7 +4,7 @@ Source: https://itsworththefee.com/sign-up-bonus-no-bank-account-no-credit-check
 Facts checked: 2026-12-28
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-Of the five shopping programs we follow, Rakuten has the largest sign-up bonus that asks for no bank account and no card number, and its terms mention no credit check: $50, as read on December 30, 2026. A new member who joins through a member's link gets it after $50 of qualifying purchases within 90 days, and has to join by 11:59 PM Pacific time on March 31, 2027. It is paid by check or PayPal. BeFrugal's terms ask for no bank account or card and mention no credit check either; its bonus is $10. None of the five pays for joining alone.
+Of the five shopping programs we follow, Rakuten has the largest sign-up bonus that asks for no bank account and no card number, and its terms mention no credit check: $50, as read on December 31, 2026. A new member who joins through a member's link gets it after $50 of qualifying purchases within 90 days, and has to join by 11:59 PM Pacific time on March 31, 2027. It is paid by check or PayPal. BeFrugal's terms ask for no bank account or card and mention no credit check either; its bonus is $10. None of the five pays for joining alone.
 
 This page is information, not financial advice. The button on this page is this site's own referral link.
 
@@ -20,7 +20,7 @@ This page is information, not financial advice. The button on this page is this 
 
 What does not count: orders at Amazon.com and most gift cards at Rakuten; cash back from 109 stores and services, such as Instacart and DoorDash, at BeFrugal ([what counts there](/befrugal-sign-up-bonus-how-it-works/)). Fetch takes no code after your first receipt.
 
-When we read them: Rakuten's offer on December 30, 2026 and its terms on December 23, 2026; BeFrugal's and Capital One Shopping's terms on December 28; the $80 and Fetch's guide on December 23; TopCashback on December 21; Fetch's FAQ and help page on December 2. We paused our own Capital One Shopping link on December 28 while we check a problem with sign-ups.
+When we read them: Rakuten's offer on December 31, 2026 and its terms on December 23, 2026; BeFrugal's and Capital One Shopping's terms on December 28; the $80 and Fetch's guide on December 23; TopCashback on December 21; Fetch's FAQ and help page on December 2. We paused our own Capital One Shopping link on December 28 while we check a problem with sign-ups.
 
 ## Can you make $200 this way?
 

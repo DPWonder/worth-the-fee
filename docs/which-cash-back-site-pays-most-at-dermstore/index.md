@@ -1,12 +1,12 @@
 # Which cash back site pays most at Dermstore today?
 
 Source: https://itsworththefee.com/which-cash-back-site-pays-most-at-dermstore/
-Rates read: 2026-12-30
+Rates read: 2026-12-31
 Publisher: Worth the Fee (independent; this page carries disclosed referral links)
 
-On December 30, 2026, of the two sites read that day, BeFrugal had the higher rate at Dermstore, up to 4% against 3% on Rakuten. BeFrugal's page shows up to 9%: for up to $120 of a new member's first order, then up to 4%. Capital One Shopping has not been read since December 14, 2026 and is not ranked.
+On December 31, 2026, of the two sites read that day, BeFrugal had the higher rate at Dermstore, up to 4% against 3% on Rakuten. BeFrugal's page shows up to 9%: for up to $120 of a new member's first order, then up to 4%. Capital One Shopping has not been read since December 14, 2026 and is not ranked.
 
-| Site | Dermstore, 2026-12-30 |
+| Site | Dermstore, 2026-12-31 |
 |---|---|
 | Rakuten | 3% |
 | BeFrugal | Up to 4% |
@@ -18,7 +18,7 @@ This page is information, not financial advice.
 
 ## Which cash back site pays the most at Dermstore today?
 
-On December 30, 2026, of the two sites read that day, BeFrugal had the higher rate at Dermstore, up to 4% against 3% on Rakuten. BeFrugal's page shows up to 9%: for up to $120 of a new member's first order, then up to 4%. Capital One Shopping has not been read since December 14, 2026 and is not ranked.
+On December 31, 2026, of the two sites read that day, BeFrugal had the higher rate at Dermstore, up to 4% against 3% on Rakuten. BeFrugal's page shows up to 9%: for up to $120 of a new member's first order, then up to 4%. Capital One Shopping has not been read since December 14, 2026 and is not ranked.
 
 ## Do the three sites pay in the same form?
 
@@ -26,6 +26,6 @@ Rakuten pays cash back by check or PayPal, or as Amex or Bilt points. BeFrugal p
 
 ## Is the Dermstore rate the same on every item?
 
-Each site states its own exclusions on its Dermstore page, and a rate can change within a day. These are the rates read once on December 30, 2026; the rate a site shows when you activate is the one that counts. BeFrugal's page shows up to 9%: for up to $120 of a new member's first order, then up to 4%.
+Each site states its own exclusions on its Dermstore page, and a rate can change within a day. These are the rates read once on December 31, 2026; the rate a site shows when you activate is the one that counts. BeFrugal's page shows up to 9%: for up to $120 of a new member's first order, then up to 4%.
 
 Paused since December 28, 2026: this site's own Capital One Shopping link is off while we check a problem with sign-ups.

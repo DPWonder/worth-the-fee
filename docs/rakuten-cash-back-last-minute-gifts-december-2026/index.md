@@ -1,10 +1,10 @@
-# Rakuten cash back on flowers, tours and meals, December 30, 2026
+# Rakuten cash back on flowers, tours and meals, December 31, 2026
 
 Source: https://itsworththefee.com/rakuten-cash-back-last-minute-gifts-december-2026/
 Facts checked: 2026-12-23
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On December 30, 2026 Rakuten's rates on flowers, tours and meals were, for flowers, 22% at Teleflora, 15% at FTD, 15% at ProFlowers and 2% at 1-800-Flowers; 10% on Viator tours; 20% at Blue Apron (first order only); and 4% at Omaha Steaks. Several of the easiest gifts earn nothing under the store's own Rakuten terms: same-day orders at ProFlowers (Florist Express) and Shari's Berries (Fruit Basket Today), Viator gift vouchers, and gift cards at HelloFresh, Hotels.com, StubHub, Harry & David and ProFlowers.
+On December 31, 2026 Rakuten's rates on flowers, tours and meals were, for flowers, 22% at Teleflora, 15% at FTD, 15% at ProFlowers and 2% at 1-800-Flowers; 10% on Viator tours; 20% at Blue Apron (first order only); and 4% at Omaha Steaks. Several of the easiest gifts earn nothing under the store's own Rakuten terms: same-day orders at ProFlowers (Florist Express) and Shari's Berries (Fruit Basket Today), Viator gift vouchers, and gift cards at HelloFresh, Hotels.com, StubHub, Harry & David and ProFlowers.
 
 This page is information, not financial advice. The button on this page is this site's own refer-a-friend link. If you join through it and qualify, the person who runs this site also gets a $50 bonus from Rakuten. The offer is for people who do not have a Rakuten account yet; it does nothing for existing members.
 
@@ -12,9 +12,9 @@ The rate on the store's Rakuten page when you click through is the one that coun
 
 ## Order online, pick up in the store: does it earn?
 
-It may, but Rakuten does not promise it: its own pages do not agree, and on December 30, 2026 no store's rate list had a line for pickup. Its [page on pickup orders](https://www.rakuten.com/buy-online-pickup-in-store), read December 23, 2026, tells members to shop through Rakuten and collect the order at the store, and names Best Buy, Dick's Sporting Goods, Kohl's, Macy's, PetSmart and Verizon. Its [guide to shopping with an AI assistant](https://www.rakuten.com/help/article/How-to-Shop-with-an-AI-assistant-and-earn-Cash-Back-57765696473875), read December 22, 2026, tells the shopper to have the order shipped rather than pick it up. At any other store pickup is not confirmed.
+It may, but Rakuten does not promise it: its own pages do not agree, and on December 31, 2026 no store's rate list had a line for pickup. Its [page on pickup orders](https://www.rakuten.com/buy-online-pickup-in-store), read December 23, 2026, tells members to shop through Rakuten and collect the order at the store, and names Best Buy, Dick's Sporting Goods, Kohl's, Macy's, PetSmart and Verizon. Its [guide to shopping with an AI assistant](https://www.rakuten.com/help/article/How-to-Shop-with-an-AI-assistant-and-earn-Cash-Back-57765696473875), read December 22, 2026, tells the shopper to have the order shipped rather than pick it up. At any other store pickup is not confirmed.
 
-| Store | Rakuten rate, December 30, 2026 | Does Rakuten promise it for pickup? |
+| Store | Rakuten rate, December 31, 2026 | Does Rakuten promise it for pickup? |
 |---|---|---|
 | [Dick's Sporting Goods](/rakuten-dicks-sporting-goods-cash-back-how-it-works/) | up to 2% | No: only named on its page about pickup |
 | [Kohl's](/rakuten-kohls-cash-back-how-it-works/) | 2% | No: only named on its page about pickup |
@@ -36,9 +36,9 @@ It may, but Rakuten does not promise it: its own pages do not agree, and on Dece
 
 ## The rates, and what each store's terms leave out
 
-Rates are from this site's reading of each store's page on rakuten.com on December 30, 2026. "What earns nothing" is our plain summary of the Exclusions and Special Terms text on that store's Rakuten page as it stood on December 30, 2026.
+Rates are from this site's reading of each store's page on rakuten.com on December 31, 2026. "What earns nothing" is our plain summary of the Exclusions and Special Terms text on that store's Rakuten page as it stood on December 31, 2026.
 
-| Store and gift | Rakuten rate, December 30, 2026 | What earns nothing |
+| Store and gift | Rakuten rate, December 31, 2026 | What earns nothing |
 |---|---|---|
 | **Teleflora**, flowers brought by a local florist | 22% | Funeral and sympathy flowers, Luxury Bouquets & Gifts; coupon codes and membership discounts are not allowed |
 | **FTD**, flowers | 15% | The Gold free-shipping membership and orders using it; checkout add-ons |
@@ -47,7 +47,7 @@ Rates are from this site's reading of each store's page on rakuten.com on Decemb
 | **Shari's Berries**, dipped fruit | 2% | Same-day Fruit Basket Today orders; gift cards; orders using a code or discount from elsewhere |
 | **Edible Arrangements**, fruit gifts | 2% | Nothing named; a code not listed on Rakuten may void it |
 | **Viator**, tours and activities | 10% | Gift vouchers, theme park tickets, virtual tours; only completed tours earn |
-| **StubHub**, event tickets | 5% | Gift cards (bought or used to pay); orders completed by ticket brokers |
+| **StubHub**, event tickets | 2% | Gift cards (bought or used to pay); orders completed by ticket brokers |
 | **Ticketmaster**, event tickets | up to 3% | Presales and the first 24 hours of an on-sale, add-ons such as insurance, season tickets; one purchase a month |
 | **Booking.com**, hotel stay | up to 8% | Booking.com for Business, Partner Offers; only completed bookings on the US site |
 | **Hotels.com**, hotel stay | up to 3% | Any coupon code, airfare, travel agent bookings, gift cards (bought or used to pay); only completed stays |
@@ -61,7 +61,7 @@ A flower rate can move inside a day: FTD and ProFlowers were both at 20% on Dece
 
 ## The gift card and voucher trap
 
-**Were you given a gift card?** At 178 stores, [paying with a gift card](/does-rakuten-cash-back-work-with-apple-pay-or-paypal/) earns no Rakuten cash back.
+**Were you given a gift card?** At 179 stores, [paying with a gift card](/does-rakuten-cash-back-work-with-apple-pay-or-paypal/) earns no Rakuten cash back.
 
 On the terms read here, gift cards or gift certificates earn nothing at ProFlowers, Shari's Berries, HelloFresh, Hotels.com, StubHub, Harry & David and Omaha Steaks, and Viator gift vouchers earn nothing (nor do purchases paid with one). If the gift you want is a card, see [Rakuten cash back on gift cards](/rakuten-gift-cards-cash-back/) for which kinds of gift card purchases Rakuten pays on at all.
 
@@ -69,11 +69,11 @@ A booked experience is different from a voucher. A Viator tour booked for a set 
 
 ## Flowers: why the rates differ so much
 
-On December 30, 2026 an $80 order had 22% at Teleflora against 2% at 1-800-Flowers, before tax and delivery, which usually do not earn. Each florist has a different catch: ProFlowers pays nothing on same-day Florist Express orders. Teleflora's terms leave out sympathy flowers and its Luxury Bouquets & Gifts line, and do not allow coupon codes or membership discounts with cash back. FTD leaves out its Gold free-shipping membership and any order placed with it. Paying with a Groupon payment code voids the cash back at Teleflora, FTD, ProFlowers and 1-800-Flowers.
+On December 31, 2026 an $80 order had 22% at Teleflora against 2% at 1-800-Flowers, before tax and delivery, which usually do not earn. Each florist has a different catch: ProFlowers pays nothing on same-day Florist Express orders. Teleflora's terms leave out sympathy flowers and its Luxury Bouquets & Gifts line, and do not allow coupon codes or membership discounts with cash back. FTD leaves out its Gold free-shipping membership and any order placed with it. Paying with a Groupon payment code voids the cash back at Teleflora, FTD, ProFlowers and 1-800-Flowers.
 
 ## Meal kits and food
 
-Blue Apron (20%) and HelloFresh (up to $20) both pay only once per member: Blue Apron on a first-time order, HelloFresh on the first box, delivered within 14 days of the subscription start. HelloFresh also leaves out people who are already customers of Green Chef, Factor or EveryPlate. Omaha Steaks (4% on December 30, 2026, 12% on December 11) ships its orders.
+Blue Apron (20%) and HelloFresh (up to $20) both pay only once per member: Blue Apron on a first-time order, HelloFresh on the first box, delivered within 14 days of the subscription start. HelloFresh also leaves out people who are already customers of Green Chef, Factor or EveryPlate. Omaha Steaks (4% on December 31, 2026, 12% on December 11) ships its orders.
 
 ## When the money arrives
 
@@ -89,13 +89,13 @@ New to Rakuten: [how the $50 bonus works](/rakuten-50-bonus-how-it-works/) and [
 ## Quick answers
 
 **What does Rakuten pay on flowers?**
-On December 30, 2026: 22% at Teleflora, 15% at FTD, 15% at ProFlowers and 2% at 1-800-Flowers. Teleflora's sympathy flowers and luxury bouquets earn nothing.
+On December 31, 2026: 22% at Teleflora, 15% at FTD, 15% at ProFlowers and 2% at 1-800-Flowers. Teleflora's sympathy flowers and luxury bouquets earn nothing.
 
 **Do Viator gift vouchers earn Rakuten cash back?**
-No. Viator's Rakuten terms, read December 30, 2026, say gift vouchers and purchases paid with them earn nothing; a tour booked for a date earns the rate (10% on December 30, 2026) once it is completed.
+No. Viator's Rakuten terms, read December 31, 2026, say gift vouchers and purchases paid with them earn nothing; a tour booked for a date earns the rate (10% on December 31, 2026) once it is completed.
 
 **Do orders you pick up in the store earn Rakuten cash back?**
-It may, but Rakuten does not promise it: its own pages do not agree, and on December 30, 2026 no store's rate list had a line for pickup.
+It may, but Rakuten does not promise it: its own pages do not agree, and on December 31, 2026 no store's rate list had a line for pickup.
 
 ## Sources
 

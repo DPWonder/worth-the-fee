@@ -1,33 +1,35 @@
 # What is BeFrugal's cash back rate at Macy's today?
 
 Source: https://itsworththefee.com/befrugal-macys-cash-back-today/
-Rates read: 2026-12-30
+Rates read: 2026-12-31
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On December 30, 2026, BeFrugal's Macy's page showed a headline rate of up to 10%; Rakuten's showed 2% the same morning. An "up to" rate is a ceiling: it applies to some items or categories only, and most earn less.
+On December 31, 2026, BeFrugal's Macy's page showed a headline rate of up to 15%; Rakuten's showed 2% the same morning. BeFrugal's figure is for a new member's first order (at most $6 extra), then up to 10%. An "up to" rate is a ceiling: it applies to some items or categories only, and most earn less.
 
 ## What earns the top BeFrugal rate at Macy's?
 
-BeFrugal's headline for Macy's, up to 10%, is one line of a longer list. Read December 30, 2026, its page for the store gave these rates:
+BeFrugal's standard rate for Macy's, up to 10%, is one line of a longer list. Its page shows up to 15% for a new member's first order (at most $6 extra), then up to 10%. Read December 31, 2026, the page and the terms behind it gave these standard rates:
 
 | Rate | On a $100 order | What earns it |
 |---|---|---|
 | 10% | $10.00 | Lancome |
 | 5% | $5.00 | All other items |
 
-The names in the table are BeFrugal's own. By BeFrugal's terms, read December 30, 2026, furniture, mattresses, gift cards, items of other sellers, Apple products, sunglasses and many brands of shoes and rugs earn nothing. A rate can change within a day, so what the page shows when you activate is what counts.
+The names in the table are BeFrugal's own. By BeFrugal's terms, read December 31, 2026, furniture, mattresses, gift cards, items of other sellers, Apple products, sunglasses and many brands of shoes and rugs earn nothing. A rate can change within a day, so what the page shows when you activate is what counts.
 
-## BeFrugal and Rakuten at Macy's on December 30, 2026
+## BeFrugal and Rakuten at Macy's on December 31, 2026
 
-| Site | Rate on Dec 30 | Rate on Dec 29 |
+| Site | Rate on Dec 31 | Rate on Dec 30 |
 |---|---|---|
-| BeFrugal | Up to 10% | Up to 15% |
+| BeFrugal, the figure on its page | Up to 15% | Up to 10% |
+| BeFrugal, top rate (some orders only) | Up to 10% | Up to 5% |
 | Rakuten | 2% | 2% |
 
 BeFrugal's top rate was the higher of the two that morning, by 8 percentage points. BeFrugal's 10% is for "Lancome" only; the rest of its list earns 5%.
 
 ## Every BeFrugal reading on file for Macy's
 
+- 2026-12-31: Up to 15%
 - 2026-12-30: Up to 10%
 - 2026-12-29: Up to 15%
 - 2026-12-28: Up to 15%
@@ -67,13 +69,13 @@ How BeFrugal's sign-up bonus works: https://itsworththefee.com/befrugal-sign-up-
 ## Quick answers
 
 **How much cash back does BeFrugal show at Macy's today?**
-On December 30, 2026, BeFrugal's Macy's page showed a headline rate of up to 10%; Rakuten's showed 2% the same morning. An "up to" rate is a ceiling: it applies to some items or categories only, and most earn less. A rate can change within a day, so the rate BeFrugal shows when you activate is the one that counts.
+On December 31, 2026, BeFrugal's Macy's page showed a headline rate of up to 15%; Rakuten's showed 2% the same morning. BeFrugal's figure is for a new member's first order (at most $6 extra), then up to 10%. An "up to" rate is a ceiling: it applies to some items or categories only, and most earn less. A rate can change within a day, so the rate BeFrugal shows when you activate is the one that counts.
 
 **Does BeFrugal or Rakuten show more cash back at Macy's today?**
-On December 30, 2026, BeFrugal's Macy's page showed up to 10% and Rakuten's showed 2%. BeFrugal's top rate was the higher of the two that morning, by 8 percentage points. BeFrugal's 10% is for "Lancome" only; the rest of its list earns 5%.
+On December 31, 2026, BeFrugal's Macy's page showed up to 15% and Rakuten's showed 2%. BeFrugal's top rate was the higher of the two that morning, by 8 percentage points. BeFrugal's 10% is for "Lancome" only; the rest of its list earns 5%.
 
 **Has BeFrugal's rate at Macy's changed since the reading before?**
-BeFrugal's headline rate at Macy's was up to 15% on December 29, 2026 and up to 10% on December 30, 2026. That is down 5 percentage points. 30 daily readings are on file for this store.
+BeFrugal's headline rate at Macy's was up to 10% on December 30, 2026 and up to 15% on December 31, 2026. That is up 5 percentage points. 31 daily readings are on file for this store.
 
 ## Sources
 

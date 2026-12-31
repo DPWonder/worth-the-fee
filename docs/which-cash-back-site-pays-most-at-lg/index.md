@@ -1,14 +1,14 @@
 # Which cash back site pays most at LG today?
 
 Source: https://itsworththefee.com/which-cash-back-site-pays-most-at-lg/
-Rates read: 2026-12-30
+Rates read: 2026-12-31
 Publisher: Worth the Fee (independent; this page carries disclosed referral links)
 
-On December 30, 2026, of the two sites read that day, Rakuten had the higher rate at LG, 10% against 6% on BeFrugal. BeFrugal's page shows 11%: for up to $120 of a new member's first order, then 6%. Capital One Shopping has not been read since December 14, 2026 and is not ranked.
+On December 31, 2026, of the two sites read that day, BeFrugal had the higher rate at LG, 6% against 5% on Rakuten. BeFrugal's page shows 11%: for up to $120 of a new member's first order, then 6%. Capital One Shopping has not been read since December 14, 2026 and is not ranked.
 
-| Site | LG, 2026-12-30 |
+| Site | LG, 2026-12-31 |
 |---|---|
-| Rakuten | 10% |
+| Rakuten | 5% |
 | BeFrugal | 6% |
 | Capital One Shopping | Not read since December 14, 2026 |
 
@@ -18,7 +18,7 @@ This page is information, not financial advice.
 
 ## Which cash back site pays the most at LG today?
 
-On December 30, 2026, of the two sites read that day, Rakuten had the higher rate at LG, 10% against 6% on BeFrugal. BeFrugal's page shows 11%: for up to $120 of a new member's first order, then 6%. Capital One Shopping has not been read since December 14, 2026 and is not ranked.
+On December 31, 2026, of the two sites read that day, BeFrugal had the higher rate at LG, 6% against 5% on Rakuten. BeFrugal's page shows 11%: for up to $120 of a new member's first order, then 6%. Capital One Shopping has not been read since December 14, 2026 and is not ranked.
 
 ## Do the three sites pay in the same form?
 
@@ -26,6 +26,6 @@ Rakuten pays cash back by check or PayPal, or as Amex or Bilt points. BeFrugal p
 
 ## Is the LG rate the same on every item?
 
-Each site states its own exclusions on its LG page, and a rate can change within a day. These are the rates read once on December 30, 2026; the rate a site shows when you activate is the one that counts. BeFrugal's page shows 11%: for up to $120 of a new member's first order, then 6%.
+Each site states its own exclusions on its LG page, and a rate can change within a day. These are the rates read once on December 31, 2026; the rate a site shows when you activate is the one that counts. BeFrugal's page shows 11%: for up to $120 of a new member's first order, then 6%.
 
 Paused since December 28, 2026: this site's own Capital One Shopping link is off while we check a problem with sign-ups.
