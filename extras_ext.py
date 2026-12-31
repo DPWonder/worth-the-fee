@@ -27,7 +27,7 @@ import redate_bonus
 ROOT = Path(__file__).parent
 SLUG = "browser-extensions-that-pay-new-users"
 ON = True
-HOME_ON = True   # the sentence on the home page, behind the one about promo codes (extras_code.py)
+HOME_ON = False   # the sentence on the home page, behind the one about promo codes (extras_code.py); off since 2026-12-30 (owner): it brought no reader in five days
 JS = ROOT / "extras_ext.js"
 NAMES = {"cos": "Capital One Shopping", "rk": "Rakuten", "sb": "ShopBack", "tcb": "TopCashback", "bf": "BeFrugal"}
 DEVICES = (("computer", "Computer"), ("iphone", "iPhone"), ("ipad", "iPad"), ("android", "Android"))
