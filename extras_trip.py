@@ -59,7 +59,12 @@ def _rk(b, store, item):
     if item == "*":
         r = x._rate(b.RATE_HIST.get(store, {}).get(b.RATE_DAY))
         return f"{r[0]:g}%" if r and not r[1] and not _raw("rakuten", store) else ""
-    return _raw("rakuten", store).get(item, "") if item else ""
+    got = _raw("rakuten", store)
+    if item and not got and "Flight" not in item:
+        # Owner 2027-01-01: Hotels.com went to 1% for hotels and cars alike. tiers.py keeps no list whose lines are all the same, and the box left the site out. One plain rate for the
+        # whole store counts for its rooms and cars; not for flights, which some sites leave out.
+        return _rk(b, store, "*")
+    return got.get(item, "") if item else ""
 
 
 def _bf(b, store, item):
@@ -89,7 +94,7 @@ def rows(b):
             got = []
             for store, a, c, beside in sites:
                 r, f = _say(_rk(b, store, a)), _say(_bf(b, store, c))
-                gone = [n for n, i, site in (("Rakuten", a, "rakuten"), ("BeFrugal", c, "befrugal")) if i not in ("", "*") and i not in _raw(site, store)]
+                gone = [n for n, i, site in (("Rakuten", a, "rakuten"), ("BeFrugal", c, "befrugal")) if i not in ("", "*") and i not in _raw(site, store) and not (site == "rakuten" and r)]
                 if gone:
                     _GONE.add(f"{store} ({part}) at {' and '.join(gone)}")
                 if r or f:

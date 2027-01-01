@@ -19,7 +19,7 @@ Percentages of what you pay before taxes and fees, or dollars, which the sum cou
 | Agoda | 5% | 6% |
 | Expedia | 3% | 4% |
 | Booking.com | 4% | 4% |
-| Hotels.com | none | 4% |
+| Hotels.com | 1% | 4% |
 | Orbitz | 3% | 4% |
 | Travelocity | 3% | 2.4% |
 
@@ -38,7 +38,7 @@ Percentages of what you pay before taxes and fees, or dollars, which the sum cou
 | Orbitz | 1.5% | 2% |
 | Enterprise | none | 2% |
 | National Car Rental | none | 2% |
-| Hotels.com | none | 1.5% |
+| Hotels.com | 1% | 1.5% |
 | Travelocity | 1.5% | 1.2% |
 
 | Tours | Rakuten | BeFrugal |
