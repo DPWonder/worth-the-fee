@@ -75,8 +75,8 @@ These sums only help if the other store sells the same item at the same price, a
 **Did JCPenney ever pay cash back on Rakuten?**
 The page says members earned more than $11 million there. When it stopped is not confirmed.
 
-**Which department stores did pay that day?**
-Kohl's showed 2%, Macy's 12% online and Belk 13%. Rates change daily.
+**Which department stores did pay on November 26, 2026?**
+Kohl's showed 2%, Macy's 12% online and Belk 13% that day. Rates change daily.
 
 ## Not a Rakuten member yet
 

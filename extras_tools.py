@@ -166,6 +166,7 @@ def new_html(amount, rk, bf, new, base):
     later = (bf[0] if bf[5] is None else bf[5]) if both else 0      # what the orders after the first one earn, on another day
     more = "" if not both else "order" if (bf[3] or 0) > rk[0] else "day" if bf[0] > rk[0] else ""
     up, bup = "up to " if rk[1] else "", "up to " if both and bf[1] else ""
+    than = " as BeFrugal's for repeat customers" if both and bf[2] == SAYS[2] else ""   # a new customer of the store gets more there (owner 2027-01-01)
     win = both and rin and s > r   # under the amount the bonus asks for, the bonus is still ahead
     show = {"rk": not (win and not bf[1]), "bf": win}   # an "up to" sum above Rakuten's: both buttons, the reader knows what is in the basket
     if not both:
@@ -176,7 +177,7 @@ def new_html(amount, rk, bf, new, base):
         do = " Rakuten can bring more on this order." if rin else ""
     elif later <= rk[0]:
         do = (f" Rakuten first: its bonus is bigger, and BeFrugal's higher rate holds for one {more} only." if more else
-              f" Rakuten first: its {'top ' if rk[1] else 'headline ' if bf[2] == SAYS[0] else ''}rate here is at least as high, and its bonus is bigger.")
+              f" Rakuten first: its {'top ' if rk[1] else 'headline ' if bf[2] == SAYS[0] else ''}rate here is at least as high{than}, and its bonus is bigger.")
     elif bf[1]:
         do = (" First order at Rakuten." if rin else f" The first ${new['asks']} at Rakuten.") + " BeFrugal's top rate here is higher, so compare before the next one."
     else:

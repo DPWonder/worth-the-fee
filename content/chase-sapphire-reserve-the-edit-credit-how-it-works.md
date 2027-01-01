@@ -78,7 +78,7 @@ If you would have paid $900 for that hotel anyway, the credit is worth the full 
 
 ## Stacking in 2026
 
-{{until:2026-12-31|Through December 31, 2026, the Reserve also has|Until December 31, 2026, the Reserve also had}} a one-time credit of up to $250 for prepaid stays of two nights or more at selected brands in Chase Travel: IHG, Montage, Pendry, Omni, Virgin Hotels, Minor Hotels and Pan Pacific. The Points Guy reports both credits can apply to one reservation when a hotel qualifies for each. Upgraded Points describes that second credit as annual; the other sources say it is one-time and {{until:2026-12-31|ends this year|ended with 2026}}.
+{{until:2026-12-31|Through December 31, 2026, the Reserve also has|Until December 31, 2026, the Reserve also had}} a one-time credit of up to $250 for prepaid stays of two nights or more at selected brands in Chase Travel: IHG, Montage, Pendry, Omni, Virgin Hotels, Minor Hotels and Pan Pacific. In 2026 both credits could apply to one reservation when a hotel qualified for each, The Points Guy reported. Upgraded Points describes that second credit as annual; the other sources say it is one-time and {{until:2026-12-31|ends this year|ended with 2026}}.
 
 ## Who should skip it
 

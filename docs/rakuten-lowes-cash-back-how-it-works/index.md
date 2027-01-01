@@ -19,7 +19,7 @@ This page is information, not financial advice. Rates change daily, so check the
 | Appliances | 1% |
 | Lumber, decking, installations, gift cards | 0% |
 
-The page header read "Up to 2% Cash Back" with a "was 1%" label. "Was" is Rakuten's own label for the store's usual rate. Two Rakuten addresses for the store showed the same rates, and Rakuten's Black Friday page showed up to 2% on November 20, 2026. How long the raised rate lasts is not confirmed.
+The page header read "Up to 2% Cash Back" with a "was 1%" label. "Was" is Rakuten's own label for the store's usual rate. Two Rakuten addresses for the store showed the same rates, and Rakuten's Black Friday page showed up to 2% on November 20, 2026. The raised rate has since ended.
 
 ## What is excluded
 
@@ -60,7 +60,7 @@ Missing cash back must be reported within 60 days of the order date. Rakuten's g
 
 Taxes and shipping do not count.
 
-On an order of $500 in tools and $800 in lumber, only the tools earn: $10. Whether an excluded item in the cart affects the rest of the order is not stated in the terms and is not confirmed.
+On an order of $500 in tools and $800 in lumber, only the tools earn: $10 at 2%, $5 at 1%. Whether an excluded item in the cart affects the rest of the order is not stated in the terms and is not confirmed.
 
 ## The Home Depot
 

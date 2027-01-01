@@ -85,7 +85,7 @@ Lululemon did not appear in the part of Rakuten's in-store offer list that loade
 Not on December 14, 2026, nor on any morning since November 24. The store page read "No Cash Back". Check the page on the day you buy.
 
 **Has Rakuten ever paid cash back at lululemon?**
-Yes. The Points Guy listed 15% on Black Friday 2025. No rate is promised for 2026.
+Yes. The Points Guy listed 15% on Black Friday 2025. No rate is promised for 2027.
 
 **Can you earn cash back on a lululemon gift card?**
 Rakuten showed 3% on lululemon eGift cards sold by Giftcards.com on November 24, 2026, against a usual 1%.

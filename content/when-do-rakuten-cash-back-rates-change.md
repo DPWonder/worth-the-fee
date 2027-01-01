@@ -7,7 +7,7 @@ cta: rakuten
 checked: 2027-01-01
 ---
 
-Rakuten publishes no schedule for rate changes; its help pages say cash back rates "can change daily" and that no store's percentage is fixed. In this site's daily readings of 81 large stores from November 24 to 28, 2026, 51 stores changed at least once, with most increases landing on the day before Thanksgiving and most decreases on the day after Black Friday.
+Rakuten publishes no schedule for rate changes; its help pages say cash back rates "can change daily" and that no store's percentage is fixed. In this site's daily readings of 81 large stores from November 24 to 28, 2026, 51 stores changed at least once, with most increases landing on Thanksgiving Day and most decreases on the day after Black Friday.
 
 This page is information, not financial advice. The rate on a store's Rakuten page at the moment you activate is the one to go by, not any figure here.
 

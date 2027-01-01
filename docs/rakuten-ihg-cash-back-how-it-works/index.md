@@ -55,9 +55,9 @@ For these two brands the terms give a list, and only hotels on it earn.
 | Six Senses | Seven: Crans Montana, Douro Valley, Kyoto, La Sagesse, London, Rome, Zil Pasyon |
 | Kimpton | A named list of about 65 properties, from Al Rowda Doha to Vividora Hotel |
 
-A Kimpton or Six Senses hotel that is not named earns nothing, even though both brands show 9% in the rate list. The list is long, so the store page is the place to look up a given hotel.
+A Kimpton or Six Senses hotel that is not named earns nothing, even though both brands showed 9% in the rate list on November 25. The list is long, so the store page is the place to look up a given hotel.
 
-## What the 9% is paid on
+## What the rate is paid on
 
 The terms say rewards are based on the room rate alone. No other costs or charges tied to the stay count. Iberostar Beachfront Resorts is the exception: there the base is the all-inclusive rate, meaning the room with its meal plan.
 

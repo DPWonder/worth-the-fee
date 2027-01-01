@@ -17,7 +17,7 @@ This page is information, not financial advice. The button on this page is this 
 |---|---|---|
 | New to Rakuten, joining through a member's link | {{rkbonus:now}} | {{rkbonus:spend}} of qualifying purchases within {{rkbonus:window}} of joining (Rakuten's refer-a-friend page, {{rkbonus:day}}) |
 | A member who refers someone | {{rkbonus:now}} for each friend | The friend joins through your link and reaches the same {{rkbonus:spend}} (same page, same day) |
-| A member whose own account shows $70 | $70 for each friend | The same; the friend still gets $50 (Upgraded Points, updated November 30, 2026; PointsNav, November 25, 2026) |
+| A member whose own account showed $70, through December 31, 2026 | $70 for each friend | The same; the friend still gets $50 (Upgraded Points, updated November 30, 2026; PointsNav, November 25, 2026) |
 | Already a member, hoping for a bonus from someone's link | Nothing | Rakuten allows one account per person (its terms, read December 23, 2026) |
 
 ## Is there a $70 Rakuten referral bonus?
@@ -26,7 +26,7 @@ For some members who refer, yes. For the person who joins, no. Two dated reports
 
 **If you are the one joining,** the $70 changes nothing for you. Your side is the same through every member's link, so there is no reason to look for a member with a $70 account. A new member who joins through a link gets {{rkbonus:now}} after {{rkbonus:spend}} of qualifying purchases within {{rkbonus:window}}{{rkbonus:by}}. How to use a link, and what does not count, is on [the Rakuten referral link page](/rakuten-referral-link-december-2026/).
 
-**If you are the one referring,** open the refer-a-friend page inside your own Rakuten account: the amount it shows is the one your referrals earn. That the $70 is not for everyone fits what this site sees: in its own member account, every referral that earned a reward in December 2026 was at $50.
+**If you are the one referring,** open the refer-a-friend page inside your own Rakuten account: the amount it shows is the one your referrals earn. That the $70 was not for everyone fits what this site sees: in its own member account, every referral that earned a reward in December 2026 was at $50.
 
 ## Rakuten's referral program terms: what makes a referral count
 

@@ -31,7 +31,7 @@ This page is information, not financial advice. Rates change daily, so check the
 
 "Was" is Rakuten's own label for the store's usual rate. The "up to 9%" in the headline is the membership rate only. Merchandise earned 3% that day.
 
-The page names 17 departments at 3%, among them appliances, electronics, mattresses, home, kitchen and dining, outdoor and patio, toys, jewelry, clothing, office, and savings and clearance. Pickup orders and Delivery from Club are listed at 3% too, each marked "eligible items only". How long the raised rates last is not confirmed.
+The page names 17 departments at 3%, among them appliances, electronics, mattresses, home, kitchen and dining, outdoor and patio, toys, jewelry, clothing, office, and savings and clearance. Pickup orders and Delivery from Club are listed at 3% too, each marked "eligible items only". Those raised rates have since ended.
 
 ## What is excluded
 

@@ -70,7 +70,7 @@ No source read says a referral or branch application is exempt from these. That 
 
 For how a referral link works step by step, see [the refer-a-friend page](/chase-sapphire-preferred-referral-bonus-how-it-works/).
 
-Chase's checking accounts have their own referral program; read December 8, 2026, its Total Checking bonus was the same $400 through a link and on Chase's public page: [Chase checking referral link or opening directly](/chase-checking-referral-link-vs-opening-directly/).
+Chase's checking accounts have their own referral program; read December 8, 2026, its Total Checking bonus was the same $400 through a link and on Chase's public page. On December 30, a second page of Chase's paid $425, $600 or $900 for larger direct deposits: [Chase checking referral link or opening directly](/chase-checking-referral-link-vs-opening-directly/).
 
 ## Who should skip it
 

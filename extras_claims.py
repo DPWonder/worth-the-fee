@@ -98,12 +98,14 @@ def tokens(text, where=""):
                 out.append(f"| {', '.join(stores)} | {cell(ends[0])} | {cell(ends[1])} |")
         if not out:
             return ""
+        gone = [s for d, start, x in _groups() for s in x if last_day(MONDAY, d, start) < date.today()]
+        over = f" At {_and(gone)} that time is over for both days." if gone else ""
         looked = [s for s in (x for _, _, g in _groups() for x in g) if rows[s]["kind"] == "research"]   # their terms limit how long an order can be looked into, not the report
         late = f" At {_and(looked)} it is the last day on which the order can still be looked into, so report it well before." if looked else ""
         return ("\n".join(["## Black Friday and Cyber Monday orders: the last day to report one", "",
                            f"An order from that weekend that your Rakuten account still does not show is long past the 24 to 48 hours. By each store's own time, or Rakuten's {GENERAL} days where a store names none, these are the last days to report it:", "",
                            f"| Store | Ordered on Black Friday, {SEASON:%B %-d} | Ordered on Cyber Monday, {MONDAY:%B %-d} |", "|---|---|---|"] + out)
-                + "\n\nThe day itself still counts, but do not wait for it." + late + " Two kinds of order can take longer to show: a trip may appear only after you have traveled, and a preorder earns when it ships. For any other day, type it into the box at the top of this page.")
+                + "\n\nThe day itself still counts, but do not wait for it." + over + late + " Two kinds of order can take longer to show: a trip may appear only after you have traveled, and a preorder earns when it ships. For any other day, type it into the box at the top of this page.")
 
     def few():
         by = {s: (d, start) for d, start, x in _groups() for s in x}

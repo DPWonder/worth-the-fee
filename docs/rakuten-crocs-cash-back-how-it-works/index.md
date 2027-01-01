@@ -17,7 +17,7 @@ This page is information, not financial advice. Rates change daily, so check the
 |---|---|---|
 | November 25, 2026 | 9% | Was 3% |
 
-A "was" label appears when a rate has been raised above the store's usual rate. Here it points to 3% as the usual figure. The page does not say when the 9% ends. No category table appears; every product and offer on the page carried the same 9%.
+A "was" label appears when a rate has been raised above the store's usual rate. Here it points to 3% as the usual figure. The page did not say when the 9% would end; it has since ended. No category table appears; every product and offer on the page carried the same 9%.
 
 ## What earns and what does not
 

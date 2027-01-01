@@ -3534,7 +3534,7 @@ On December 6, 2026, an Amex referral link listed the Blue Cash Everyday Card at
 | Have a card that pays 2% on everything | **A small gain:** $1 more on every $100 online, at most $60 a year |
 | Have a card that pays 3% online | **Not for you.** It adds nothing to an online order; only the welcome offer would be new |
 | Carry a balance (pay only part of the bill) | **Not for you.** After the 0% months, two months of interest cost more than the 3% brings |
-| Need months at 0% for one planned purchase | **Not through our button.** On December 9, Amex's own page listed up to 18 months, our link 15 |
+| Need months at 0% for one planned purchase | **Compare first.** On December 9, Amex's own page listed up to 18 months, our link 15; by December 23 a list of Amex offers had 15 there too |
 | Ordered already | **Too late for that order** |
 | Order today | **Do not count on it.** The card comes by mail, and not everybody is shown the card number at once |
 
@@ -3559,7 +3559,7 @@ It pays 3% on U.S. online retail purchases, 3% at U.S. supermarkets and 3% at U.
 ## The same $200 without our link, and higher offers
 
 - **On [Amex's own page](https://www.americanexpress.com/us/credit-cards/card/blue-cash-everyday/)** the $200 was the same on December 9. You lose nothing by applying there.
-- **That page had the longer time at 0%** on December 9, up to 18 months against 15. For one planned purchase that takes you months to pay off, you are better off starting there. What it costs to move an old balance over is not in our readings.
+- **That page had the longer time at 0%** on December 9, up to 18 months against 15; by December 23 a list of Amex offers had 15 there too. For one planned purchase that takes you months to pay off, compare both before you apply. What it costs to move an old balance over is not in our readings.
 - **$250 elsewhere:** [Doctor of Credit's list of card offers](https://www.doctorofcredit.com/best-current-credit-card-sign-bonuses/), updated December 16, 2026 and read on December 23, names two offers for this card: $250 after the same $2,000 in 6 months, or $200 plus 10% back on dining, up to $150. We have not opened them, and we earn nothing from them.
 - **Another card through Rakuten:** Rakuten [pays cash back for some new cards](/rakuten-pays-you-to-open-a-credit-card/) too, 12 of them on January 1, 2027. We earn nothing from those either.
 
@@ -10288,7 +10288,7 @@ Publisher: Worth the Fee (independent; some pages end with a disclosed referral 
 
 Yes. The offer terms read on December 28, 2026 accept "either the Shopping desktop or mobile extension", so a phone is enough. On an iPhone, a referral link read on December 6, 2026 showed the $80 and three steps: create an account, get the app, get the Safari extension. The app alone is not listed as enough, and no page read names an extension for Android phones.
 
-This page is information, not financial advice. The button on this page is this site's own referral link. If you join through it and qualify, the person who runs this site also gets $80 in Capital One Shopping rewards. The offer is for first-time users only.
+This page is information, not financial advice. This site's own referral link is switched off for now. When it is on and you join through it and qualify, the person who runs this site also gets $80 in Capital One Shopping rewards. The offer is for first-time users only.
 
 ## What Capital One Shopping's pages say about phones
 
@@ -10531,7 +10531,7 @@ Yes, Capital One Shopping has a sign-up bonus, but only for a new user who joins
 
 As read on December 28, 2026, the offer terms behind that invite page give $80 in Shopping Rewards to a new user who joins through the link, installs the browser extension on a computer or a phone within 7 days, and spends at least $10 within 30 days of installing it (iPhone: 21). Upgraded Points, updated December 20, 2026, gives the same $80, the same 7 days and a $10 purchase. The $80 is not cash: Capital One Shopping's terms say rewards "may never be redeemed for cash", and they are exchanged for e-gift cards from a $5.00 balance.
 
-This page is information, not financial advice. The button on this page is this site's own referral link; if you join through it and qualify, the person who runs this site also gets $80 in Capital One Shopping rewards.
+This page is information, not financial advice. This site's own referral link is switched off for now. When it is on and you join through it and qualify, the person who runs this site also gets $80 in Capital One Shopping rewards.
 
 The referral link itself, and whether a code exists, is on [the Capital One Shopping referral link, December 2026](/capital-one-shopping-referral-link-december-2026/).
 
@@ -13871,7 +13871,7 @@ No source read says a referral or branch application is exempt from these. That 
 
 For how a referral link works step by step, see [the refer-a-friend page](/chase-sapphire-preferred-referral-bonus-how-it-works/).
 
-Chase's checking accounts have their own referral program; read December 8, 2026, its Total Checking bonus was the same $400 through a link and on Chase's public page: [Chase checking referral link or opening directly](/chase-checking-referral-link-vs-opening-directly/).
+Chase's checking accounts have their own referral program; read December 8, 2026, its Total Checking bonus was the same $400 through a link and on Chase's public page. On December 30, a second page of Chase's paid $425, $600 or $900 for larger direct deposits: [Chase checking referral link or opening directly](/chase-checking-referral-link-vs-opening-directly/).
 
 ## Who should skip it
 
@@ -14649,7 +14649,7 @@ If you would have paid $900 for that hotel anyway, the credit is worth the full 
 
 ## Stacking in 2026
 
-Until December 31, 2026, the Reserve also had a one-time credit of up to $250 for prepaid stays of two nights or more at selected brands in Chase Travel: IHG, Montage, Pendry, Omni, Virgin Hotels, Minor Hotels and Pan Pacific. The Points Guy reports both credits can apply to one reservation when a hotel qualifies for each. Upgraded Points describes that second credit as annual; the other sources say it is one-time and ended with 2026.
+Until December 31, 2026, the Reserve also had a one-time credit of up to $250 for prepaid stays of two nights or more at selected brands in Chase Travel: IHG, Montage, Pendry, Omni, Virgin Hotels, Minor Hotels and Pan Pacific. In 2026 both credits could apply to one reservation when a hotel qualified for each, The Points Guy reported. Upgraded Points describes that second credit as annual; the other sources say it is one-time and ended with 2026.
 
 ## Who should skip it
 
@@ -21318,7 +21318,7 @@ This page is information, not financial advice. Rates change daily, so check the
 
 Here the headline rate is the general one, and the named category is lower. The page does not define "snow equipment". Whether shovels, ice melt or only powered machines fall under it is not confirmed. The activation page on the day of purchase is the place to look.
 
-The "was 2%" label means the rate was raised above the store's base that day. Nothing on the page says how long it lasts.
+The "was 2%" label means the rate was raised above the store's base that day. The page did not say how long it would last; it has since ended.
 
 ## What is excluded
 
@@ -22089,7 +22089,7 @@ On November 28, 2026, the Rakuten listings for [Target](/rakuten-target-cash-bac
 
 ## BeFrugal's reading for Apple
 
-BeFrugal, another cash back site, showed no cash back for Apple on December 1 and December 2, 2026, the two days this site read it. On Apple's own store, Rakuten's 2% was the only rate of the two.
+BeFrugal, another cash back site, showed no cash back for Apple on December 1 and December 2, 2026, nor on any morning this site has read it since. On Apple's own store, Rakuten's 2% was the only rate of the two.
 
 ## Worked examples at 2%
 
@@ -22177,7 +22177,7 @@ This page is information, not financial advice. Rates change daily, so check the
 
 The rate list does not spell out "AIA". Elsewhere the page mentions a 5G home internet service called Internet Air. Whether "AIA" means that service is not confirmed.
 
-The "was $50" label means the amount was raised above the base that day. Nothing on the page says how long it lasts.
+The "was $50" label means the amount was raised above the base that day. The page did not say how long it would last; it has since ended.
 
 ## What is excluded
 
@@ -22613,7 +22613,7 @@ The US site only.
 
 ## Where the page disagrees with itself
 
-The exclusions list names laptops and desktops, MacBooks, Wi-Fi and networking, and security. The rate list on the same page, read on January 1, 2027, gives rates to some of them all the same: Dell laptops no line of its own, Acer laptops 1%, LG laptops 3% and Blink home security 6%. Which rule wins for a given item is not confirmed. Rates at the makers' own stores are in [laptop cash back at Dell, HP and Lenovo](/rakuten-laptop-cash-back-dell-hp-lenovo/).
+The exclusions list names laptops and desktops, MacBooks, Wi-Fi and networking, and security. The rate list on the same page, read on January 1, 2027, gives rates to some of them all the same: Acer laptops 1%, LG laptops 3% and Blink home security 6%. Which rule wins for a given item is not confirmed. Rates at the makers' own stores are in [laptop cash back at Dell, HP and Lenovo](/rakuten-laptop-cash-back-dell-hp-lenovo/).
 
 ## What a $500 order earns
 
@@ -22646,7 +22646,7 @@ Rakuten's list for Best Buy changes often. The rate of ten lines at four reading
 | GE and GE Profile appliances | 6% | 4% | 1.5% | 1.5% |
 | Dell laptops | 1% | 3% | 6% | no line of its own |
 
-The last column is from the list read on January 1, 2027. By these rates a $500 Sony sound bar would have earned $25 on December 1, $30 on December 5 and $37.50 on December 12, so look at the list on the day you buy. Rakuten's terms name laptops and security as earning nothing, so the lines for Acer and Dell laptops, Blink and Ring may bring nothing at all. Bose headphones had no line of their own on December 23, 2026; whether they fall under audio, at 1%, is not confirmed.
+The last column is from the list read on January 1, 2027. By these rates a $500 Sony sound bar would have earned $25 on December 1, $30 on December 5 and $37.50 on December 12, so look at the list on the day you buy. Rakuten's terms name laptops and security as earning nothing, so the lines for Acer and LG laptops, Blink and Ring may bring nothing at all. Bose headphones had no line of their own on December 23, 2026; whether they fall under audio, at 1%, is not confirmed.
 
 The headline above the list moved as well: up to 8% on November 24, up to 6% from November 25 to December 8, up to 7.5% from December 9 to 15, up to 9% from December 16 to 22 and up to 10% on December 23. It did not rise for Black Friday or Cyber Monday.
 
@@ -22663,9 +22663,7 @@ Rakuten's general terms allow 90 days. The terms for this store, read on January
 
 **The last days around New Year:**
 
-- Ordered on Cyber Monday, November 30: report missing cash back to Rakuten by December 30, 2026.
-- Ordered on December 1: by December 31, 2026.
-- Ordered on December 31: by January 30, 2027.
+- Ordered on December 31: report missing cash back to Rakuten by January 30, 2027. For an order of December 1 or earlier, Best Buy's 30 days are over.
 - Sending something back: Best Buy takes back most purchases made October 30 to December 31 until January 15, 2027, by its [holiday calendar](https://corporate.bestbuy.com/2026/holiday-calendar/) (read December 29, 2026). Returned items lose their cash back.
 
 ## When you get the money
@@ -23002,7 +23000,7 @@ These dates are worked out from Rakuten's typical range. More in [when Rakuten p
 
 ## Who should skip it
 
-- The store's sale price is lower somewhere that Rakuten does not cover. A lower price today is worth more than a rebate in February.
+- The store's sale price is lower somewhere that Rakuten does not cover. A lower price today is worth more than a rebate months later.
 - You have a coupon from another site that is worth more than the cash back.
 - You would buy more because the rate looks high.
 
@@ -23066,7 +23064,7 @@ This page is information, not financial advice. Rates change daily, so check the
 | Category rates | None listed |
 | Posting line | Added to the Rakuten account within one week |
 
-A "was" label means the rate has been raised above the store's usual rate. Here the usual rate is 2%, so the raised rate is six times that. The page does not say when 12% ends. It showed 15% on Black Friday and on Cyber Monday.
+A "was" label means the rate has been raised above the store's usual rate. Here the usual rate is 2%, so the raised rate was six times that. The page did not say when 12% would end; it has since ended. It showed 15% on Black Friday and on Cyber Monday.
 
 ## What is excluded
 
@@ -23377,7 +23375,7 @@ The brand page prints a dollar amount beside some products. Prices and amounts a
 
 Prices differ by store too. QuietComfort Headphones (2nd Gen) were $219.00 at Dell Technologies and $199.00 at Best Buy, in different colors. After cash back that is $192.72 at Dell, against $197.01 at Best Buy if its 1% tier applies. Compare the price after cash back, not the rate alone.
 
-Dell's 12% carried a "was 2%" label, so it is a raised rate. Nothing on the page says how long it lasts.
+Dell's 12% carried a "was 2%" label, so it was a raised rate. It has since ended.
 
 ## Other audio brands with their own store page
 
@@ -23714,7 +23712,7 @@ This page is information, not financial advice. Rates change daily, so check the
 |---|---|---|
 | November 25, 2026 | 8% | Was 2% |
 
-A "was" label appears when a rate has been raised above the store's usual rate. Here it points to 2% as the usual figure. The page does not say when the 8% ends. No category table appears; every product and offer shown carried the same 8%.
+A "was" label appears when a rate has been raised above the store's usual rate. Here it points to 2% as the usual figure. The page did not say when the 8% would end; it has since ended. No category table appears; every product and offer shown carried the same 8%.
 
 ## What earns and what does not
 
@@ -25551,7 +25549,7 @@ This page is information, not financial advice. Rates change daily, so check the
 |---|---|---|
 | November 25, 2026 | 9% | Was 3% |
 
-A "was" label appears when a rate has been raised above the store's usual rate. Here it points to 3% as the usual figure. The page does not say when the 9% ends. No category table appears; every product and offer on the page carried the same 9%.
+A "was" label appears when a rate has been raised above the store's usual rate. Here it points to 3% as the usual figure. The page did not say when the 9% would end; it has since ended. No category table appears; every product and offer on the page carried the same 9%.
 
 ## What earns and what does not
 
@@ -25874,7 +25872,7 @@ These dates are worked out from Rakuten's typical range. Rakuten's terms give 90
 
 ## Who should skip it
 
-- The item costs less at a store Rakuten does not cover. A lower price now is worth more than a rebate paid in February or May.
+- The item costs less at a store Rakuten does not cover. A lower price now is worth more than a rebate paid months later.
 - You are waiting for Cyber Monday's rates to come back. Most were gone the next morning. What other sites report for December 26: [Rakuten after Christmas](/rakuten-christmas-cash-back-2026/).
 - You have a coupon code from another site worth more than the cash back. Codes not listed on Rakuten can void it.
 - You would add to the order because the rate looks high. Fifteen percent back still leaves 85% spent.
@@ -25925,7 +25923,7 @@ This page is information, not financial advice. Rates change daily, so check the
 |---|---|---|
 | November 22, 2026 | 9% | 2% |
 
-"Was" is Rakuten's own label for the store's usual rate. The page shows one row, "Dick's Sporting Goods Purchase", so the one rate covers all eligible items. A check of the same page earlier in November 2026 showed 2%, so the 9% is a recent raise. The page does not say how long it lasts.
+"Was" is Rakuten's own label for the store's usual rate. The page shows one row, "Dick's Sporting Goods Purchase", so the one rate covers all eligible items. A check of the same page earlier in November 2026 showed 2%, so the 9% was a raise. It has since ended.
 
 This site's readings showed 12% on Black Friday (November 27, 2026), and 2% the day before and the day after. Nothing on the page says in advance what the rate will be.
 
@@ -26983,7 +26981,7 @@ This page is information, not financial advice. Rates change daily, so check the
 | Category rates | None listed |
 | Posting line | Added to the Rakuten account within one week |
 
-A "was" label means the rate has been raised above the store's usual rate. The page does not say when 9% ends. It showed 12% on Black Friday and 15% on Cyber Monday.
+A "was" label means the rate has been raised above the store's usual rate. The page did not say when 9% would end; it has since ended. It showed 12% on Black Friday and 15% on Cyber Monday.
 
 ## What is excluded
 
@@ -28441,7 +28439,7 @@ This page is information, not financial advice. Rates change daily, so check the
 | Cars | 1% |
 | Headline | Up to 3%, "was 1%" |
 
-The "was 1%" label means the rate was raised above the store's base rate that day. Nothing on the page says how long the raised rate lasts.
+The "was 1%" label means the rate was raised above the store's base rate that day. The page did not say how long the raised rate would last; it has since ended.
 
 ## What is excluded
 
@@ -28482,7 +28480,7 @@ The page says cash back is added to the Rakuten account within 3 months after tr
 
 ## Who should skip it
 
-- You have a coupon code that saves more than 3%. Using it ends the cash back.
+- You have a coupon code that saves more than the cash back would bring. Using it ends the cash back.
 - You are booking a flight.
 - You may cancel. A canceled stay earns nothing.
 - You are located outside the United States and Canada.
@@ -28870,9 +28868,9 @@ For these two brands the terms give a list, and only hotels on it earn.
 | Six Senses | Seven: Crans Montana, Douro Valley, Kyoto, La Sagesse, London, Rome, Zil Pasyon |
 | Kimpton | A named list of about 65 properties, from Al Rowda Doha to Vividora Hotel |
 
-A Kimpton or Six Senses hotel that is not named earns nothing, even though both brands show 9% in the rate list. The list is long, so the store page is the place to look up a given hotel.
+A Kimpton or Six Senses hotel that is not named earns nothing, even though both brands showed 9% in the rate list on November 25. The list is long, so the store page is the place to look up a given hotel.
 
-## What the 9% is paid on
+## What the rate is paid on
 
 The terms say rewards are based on the room rate alone. No other costs or charges tied to the stay count. Iberostar Beachfront Resorts is the exception: there the base is the all-inclusive rate, meaning the room with its meal plan.
 
@@ -29367,8 +29365,8 @@ No. No cash back on any of 35 mornings read from November 28, 2026 to January 1,
 **Did JCPenney ever pay cash back on Rakuten?**
 The page says members earned more than $11 million there. When it stopped is not confirmed.
 
-**Which department stores did pay that day?**
-Kohl's showed 2%, Macy's 12% online and Belk 13%. Rates change daily.
+**Which department stores did pay on November 26, 2026?**
+Kohl's showed 2%, Macy's 12% online and Belk 13% that day. Rates change daily.
 
 ## Not a Rakuten member yet
 
@@ -30073,7 +30071,7 @@ This page is information, not financial advice. Rates change daily, so check the
 | Category rates | None listed |
 | Posting line | Added to the Rakuten account within one week |
 
-A "was" label means the rate has been raised above the store's usual rate. Here the usual rate is 2%. The page does not say when 10% ends. It showed 12% on Black Friday and 15% on Cyber Monday.
+A "was" label means the rate has been raised above the store's usual rate. Here the usual rate is 2%. The page did not say when 10% would end; it has since ended. It showed 12% on Black Friday and 15% on Cyber Monday.
 
 ## What is excluded
 
@@ -30296,7 +30294,7 @@ This page is information, not financial advice. Rates change daily, so check the
 | Appliances | 1% |
 | Lumber, decking, installations, gift cards | 0% |
 
-The page header read "Up to 2% Cash Back" with a "was 1%" label. "Was" is Rakuten's own label for the store's usual rate. Two Rakuten addresses for the store showed the same rates, and Rakuten's Black Friday page showed up to 2% on November 20, 2026. How long the raised rate lasts is not confirmed.
+The page header read "Up to 2% Cash Back" with a "was 1%" label. "Was" is Rakuten's own label for the store's usual rate. Two Rakuten addresses for the store showed the same rates, and Rakuten's Black Friday page showed up to 2% on November 20, 2026. The raised rate has since ended.
 
 ## What is excluded
 
@@ -30337,7 +30335,7 @@ Missing cash back must be reported within 60 days of the order date. Rakuten's g
 
 Taxes and shipping do not count.
 
-On an order of $500 in tools and $800 in lumber, only the tools earn: $10. Whether an excluded item in the cart affects the rest of the order is not stated in the terms and is not confirmed.
+On an order of $500 in tools and $800 in lumber, only the tools earn: $10 at 2%, $5 at 1%. Whether an excluded item in the cart affects the rest of the order is not stated in the terms and is not confirmed.
 
 ## The Home Depot
 
@@ -30472,7 +30470,7 @@ Lululemon did not appear in the part of Rakuten's in-store offer list that loade
 Not on December 14, 2026, nor on any morning since November 24. The store page read "No Cash Back". Check the page on the day you buy.
 
 **Has Rakuten ever paid cash back at lululemon?**
-Yes. The Points Guy listed 15% on Black Friday 2025. No rate is promised for 2026.
+Yes. The Points Guy listed 15% on Black Friday 2025. No rate is promised for 2027.
 
 **Can you earn cash back on a lululemon gift card?**
 Rakuten showed 3% on lululemon eGift cards sold by Giftcards.com on November 24, 2026, against a usual 1%.
@@ -30980,7 +30978,7 @@ An order from that weekend that your Rakuten account still does not show is long
 | HSN | January 29, 2027 | January 29, 2027 |
 | Stores that name no time of their own | February 25, 2027 | February 28, 2027 |
 
-The day itself still counts, but do not wait for it. At QVC, Nike, Backcountry, iHerb and HSN it is the last day on which the order can still be looked into, so report it well before. Two kinds of order can take longer to show: a trip may appear only after you have traveled, and a preorder earns when it ships. For any other day, type it into the box at the top of this page.
+The day itself still counts, but do not wait for it. At Best Buy that time is over for both days. At QVC, Nike, Backcountry, iHerb and HSN it is the last day on which the order can still be looked into, so report it well before. Two kinds of order can take longer to show: a trip may appear only after you have traveled, and a preorder earns when it ships. For any other day, type it into the box at the top of this page.
 
 ## First, give it two days
 
@@ -31260,7 +31258,7 @@ This page is information, not financial advice. Rates change daily, so check the
 | 15% | All other non-excluded items |
 | 0% | Excluded items and orders (see below) |
 
-The "was 2%" label means 2% is the base rate and 15% is a raised rate. The page gives no end date for it, so it can drop back at any time.
+The "was 2%" label means 2% is the base rate and 15% was a raised rate. It has since ended.
 
 Rakuten's page gives one more figure: the average cash back earned per Neiman Marcus shopper was $126.19 as of the end of 2025. It does not say over what period.
 
@@ -31291,7 +31289,7 @@ InCircle is the store's rewards program. Rakuten's page describes it as 2 base p
 
 ## Online and in-store do not combine
 
-The terms say online offers are not valid in store or in combination with In-Store Cash Back. The 15% is for orders on the website after a Rakuten click. Neiman Marcus did not appear in the part of Rakuten's in-store offer list that loaded on November 25, 2026; the list does not load in full, so whether an in-store offer exists is not confirmed. See [how in-store cash back works](/rakuten-in-store-cash-back-how-it-works/).
+The terms say online offers are not valid in store or in combination with In-Store Cash Back. The online rate is for orders on the website after a Rakuten click. Neiman Marcus did not appear in the part of Rakuten's in-store offer list that loaded on November 25, 2026; the list does not load in full, so whether an in-store offer exists is not confirmed. See [how in-store cash back works](/rakuten-in-store-cash-back-how-it-works/).
 
 ## What it comes to
 
@@ -31357,7 +31355,7 @@ This page is information, not financial advice. Rates change daily, so check the
 
 ## The rate on November 25, 2026
 
-The page showed 9% with a "was 3%" label and no rate by category. A "was" label means the rate has been raised above the store's usual rate. The page does not say when 9% ends. It showed 12% on Black Friday and 15% on Cyber Monday.
+The page showed 9% with a "was 3%" label and no rate by category. A "was" label means the rate has been raised above the store's usual rate. The page did not say when 9% would end; it has since ended. It showed 12% on Black Friday and 15% on Cyber Monday.
 
 ## What earns and what does not
 
@@ -32842,7 +32840,7 @@ This page is information, not financial advice. Rates change daily, so check the
 | Cruises | 2% |
 | Flights | $2 flat |
 
-The headline carried a "was 4%" label, which Rakuten shows when a rate has been raised. The page does not say which categories were raised or how long the raised rate lasts. Not confirmed.
+The headline carried a "was 4%" label, which Rakuten shows when a rate has been raised. The page did not say which categories were raised. The raised rate has since ended.
 
 Vacation packages have no line of their own. The terms say a package earns on each of its parts (hotel, car, flight), so a flight inside a package is counted as a flight.
 
@@ -33088,7 +33086,7 @@ So a store's Black Friday rate did not predict its Cyber Monday rate in either d
 
 ## What the readings do not say
 
-- How long the Cyber Monday rates last. The store pages read that morning, November 30, 2026, gave end dates for coupons, not for the rates; that is not confirmed.
+- How long the Cyber Monday rates would last. The store pages read that morning, November 30, 2026, gave end dates for coupons, not for the rates; that is not confirmed.
 - Rates for signed-in members, which can differ.
 - Exclusions. A 15% headline can still exclude the item you want; each store's Rakuten page lists them, and store pages on this site carry them, for example [Foot Locker](/rakuten-foot-locker-cash-back-how-it-works/) or [Staples](/rakuten-staples-cash-back-how-it-works/).
 
@@ -33139,7 +33137,7 @@ This page is information, not financial advice. Rates change daily, so check the
 | Meta glasses | 4% |
 | All other non-excluded items | 12% |
 
-The headline says "up to" because of the two tiers. The "was 4%" label means the top rate has been raised above the store's usual rate. The page does not say when 12% ends. It showed up to 25% on Black Friday and on Cyber Monday.
+The headline says "up to" because of the two tiers. The "was 4%" label means the top rate has been raised above the store's usual rate. The page did not say when 12% would end; it has since ended. It showed up to 25% on Black Friday and on Cyber Monday.
 
 The page does not show a "was" figure for each tier. What the Meta glasses rate is when the headline rate is back at 4% is not confirmed.
 
@@ -33149,7 +33147,7 @@ Rakuten's terms for Ray-Ban are short. Listed as earning nothing:
 
 - Gift cards
 
-That is the full list. Sunglasses, eyeglasses and prescription lenses are not named, so they fall under "all other non-excluded items" at 12%. Rakuten's page says Ray-Ban accepts most vision insurance plans at checkout. The terms do not address orders paid in part with insurance. Whether the insured part earns is not confirmed.
+That is the full list. Sunglasses, eyeglasses and prescription lenses are not named, so they fall under "all other non-excluded items" and earn that rate. Rakuten's page says Ray-Ban accepts most vision insurance plans at checkout. The terms do not address orders paid in part with insurance. Whether the insured part earns is not confirmed.
 
 ## Coupon codes
 
@@ -33187,7 +33185,7 @@ The posting line says cash back is added to the Rakuten account "tomorrow". Paym
 - You are buying a gift card.
 - You have a referral or email code that is not on Rakuten and it saves more than the cash back.
 - Most of the order is paid by vision insurance. How that part is treated is not confirmed.
-- You are counting on 12% for a later date. The usual rate shown is 4%.
+- You are counting on a raised rate for a later date. The usual rate shown is 4%.
 
 ## Quick answers
 
@@ -33269,7 +33267,7 @@ Cash back is paid on the price after discounts, before tax and shipping. The Ray
 
 The $424.20 row is an Oakley Meta Vanguard price listed on Oakley's Rakuten page that morning. These are sums, not a promise; the store may price differently by the time you buy.
 
-## The terms
+## The terms, read on November 30, 2026
 
 | | Ray-Ban | Oakley |
 |---|---|---|
@@ -33300,8 +33298,8 @@ Yes. On November 30, 2026, Rakuten's Ray-Ban page paid 25% on Meta glasses. On N
 **Does Oakley Meta earn Rakuten cash back?**
 Yes. Oakley's page showed 25% on Meta products and 15% on other items on November 30, 2026.
 
-**Why does Rakuten say "up to 25%" at Ray-Ban?**
-Because the page has two tiers: 25% on Meta glasses and 15% on everything else not excluded, as read on November 30, 2026.
+**Why did Rakuten say "up to 25%" at Ray-Ban?**
+Because the page had two tiers on November 30, 2026: 25% on Meta glasses and 15% on everything else not excluded.
 
 ## Sources
 
@@ -33329,7 +33327,7 @@ This page is information, not financial advice. The button on this page is this 
 |---|---|---|
 | New to Rakuten, joining through a member's link | $50 | $50 of qualifying purchases within 90 days of joining (Rakuten's refer-a-friend page, January 1, 2027) |
 | A member who refers someone | $50 for each friend | The friend joins through your link and reaches the same $50 (same page, same day) |
-| A member whose own account shows $70 | $70 for each friend | The same; the friend still gets $50 (Upgraded Points, updated November 30, 2026; PointsNav, November 25, 2026) |
+| A member whose own account showed $70, through December 31, 2026 | $70 for each friend | The same; the friend still gets $50 (Upgraded Points, updated November 30, 2026; PointsNav, November 25, 2026) |
 | Already a member, hoping for a bonus from someone's link | Nothing | Rakuten allows one account per person (its terms, read December 23, 2026) |
 
 ## Is there a $70 Rakuten referral bonus?
@@ -33338,7 +33336,7 @@ Not now, by the two reports that name it: it was for some members who refer and 
 
 **If you are the one joining,** the $70 changes nothing for you. Your side is the same through every member's link, so there is no reason to look for a member with a $70 account. A new member who joins through a link gets $50 after $50 of qualifying purchases within 90 days, and has to join by 11:59 PM Pacific time on March 31, 2027. How to use a link, and what does not count, is on [the Rakuten referral link page](/rakuten-referral-link-december-2026/).
 
-**If you are the one referring,** open the refer-a-friend page inside your own Rakuten account: the amount it shows is the one your referrals earn. That the $70 is not for everyone fits what this site sees: in its own member account, every referral that earned a reward in December 2026 was at $50.
+**If you are the one referring,** open the refer-a-friend page inside your own Rakuten account: the amount it shows is the one your referrals earn. That the $70 was not for everyone fits what this site sees: in its own member account, every referral that earned a reward in December 2026 was at $50.
 
 ## Rakuten's referral program terms: what makes a referral count
 
@@ -33776,7 +33774,7 @@ This page is information, not financial advice. Rates change daily, so check the
 
 ## The rate
 
-The page showed 12% with a "was 2%" label and no rate by category. A "was" label means the rate has been raised above the store's usual rate. The page does not say when 12% ends. It showed 15% on Black Friday and on Cyber Monday.
+On November 25, 2026, the page showed 12% with a "was 2%" label and no rate by category. A "was" label means the rate has been raised above the store's usual rate. The page did not say when 12% would end; it has since ended. It showed 15% on Black Friday and on Cyber Monday.
 
 ## What is excluded
 
@@ -33825,7 +33823,7 @@ The posting line says cash back is added to the Rakuten account "in a few days".
 - You are buying jewelry or a gift card. Both earn nothing.
 - You shop with a Saks associate discount.
 - You have a code from the store's emails that is not on Rakuten and it saves more than the cash back.
-- You are counting on 12% for a later date. The page shows today's rate and promises nothing.
+- You are counting on a raised rate for a later date. The page shows today's rate and promises nothing.
 - You often send orders back. Returned items lose their cash back.
 
 ## Quick answers
@@ -33887,7 +33885,7 @@ This page is information, not financial advice. Rates change daily, so check the
 
 "Was" is Rakuten's own label for the store's usual rate. The "up to 9%" in the headline is the membership rate only. Merchandise earned 3% that day.
 
-The page names 17 departments at 3%, among them appliances, electronics, mattresses, home, kitchen and dining, outdoor and patio, toys, jewelry, clothing, office, and savings and clearance. Pickup orders and Delivery from Club are listed at 3% too, each marked "eligible items only". How long the raised rates last is not confirmed.
+The page names 17 departments at 3%, among them appliances, electronics, mattresses, home, kitchen and dining, outdoor and patio, toys, jewelry, clothing, office, and savings and clearance. Pickup orders and Delivery from Club are listed at 3% too, each marked "eligible items only". Those raised rates have since ended.
 
 ## What is excluded
 
@@ -34490,7 +34488,7 @@ How both bonuses work in cash is covered in [how the sign-up and referral bonuse
 ## What Rakuten says
 
 - The welcome bonus terms say the bonus is added to the next cash back payment or points transfer, and that a qualifying purchase is one that earns cash back or points. Amazon.com purchases do not count.
-- Rakuten's American Express page showed a welcome bonus of 5,000 points for new members who spend at least $25, before taxes, on purchases eligible for points within 90 days. The page said the offer ends soon.
+- Rakuten's American Express page showed a welcome bonus of 5,000 points for new members who spend at least $25, before taxes, on purchases eligible for points within 90 days. On November 28 it also said the offer ends soon; the amount was the same on January 1, 2027.
 - The Membership Rewards FAQ says confirmed points earned on purchases, bonuses and other rewards are transferred to Amex, and that bonuses are confirmed at the same time as the points on the order they depend on.
 - The referral page, the referral offer terms and the referral program terms do not mention points at all. They state the new member's bonus only as a dollar amount.
 
@@ -35725,7 +35723,7 @@ This page is information, not financial advice. Rates change daily, so check the
 |---|---|---|
 | November 25, 2026 | 7% | Was 2% |
 
-A "was" label appears when a rate has been raised above the store's usual rate. Here it points to 2% as the usual figure. The page does not say when the 7% ends. No category table appears, so sports, concerts, theater and festivals are not given separate rates.
+A "was" label appears when a rate has been raised above the store's usual rate. Here it points to 2% as the usual figure. The page did not say when the 7% would end; it has since ended. No category table appears, so sports, concerts, theater and festivals are not given separate rates.
 
 ## What earns and what does not
 
@@ -37098,7 +37096,7 @@ Cash back also comes on top of what your credit card earns; see [stacking with c
 ## Quick answers
 
 **Does Rakuten work at Ulta?**
-Yes. Read January 1, 2027: 2%. Its usual rate in December 2026 was 2%, with raised days in between: 10% on December 1 and 14, 6% on December 11 to 13. It was 15% on Cyber Monday. When the figure says "up to", only the items or orders named in the list on this page earn the top rate.
+Yes. Read January 1, 2027: 2%. Its usual rate in December 2026 was 2%, with raised days in between: 10% on December 1 and 14, 6% on December 11 to 13, up to 10% on December 23. It was 15% on Cyber Monday. When the figure says "up to", only the items or orders named in the list on this page earn the top rate.
 
 **Which brands are excluded at Ulta?**
 Dior is the only brand named in the terms, read January 1, 2027. Marketplace items are also excluded.
@@ -37171,7 +37169,7 @@ It was 10% the next morning, December 4. At 20%, a $65.00 pair of UA Motion Wome
 | Category table | None; one rate for the store |
 | Average earned per shopper | $23.53, as of the end of 2025 |
 
-A "was" label appears when a rate has been raised above the store's base rate. The page does not say how long 10% lasts, and it does not say over what period the average was measured.
+A "was" label appears when a rate has been raised above the store's base rate. The page did not say how long 10% would last (it has since ended) or over what period the average was measured.
 
 ## What is excluded
 
@@ -37447,11 +37445,11 @@ Verizon pays flat dollar amounts on Rakuten, not a percentage.
 | Add-a-line activations | $50 |
 | 5G Home | $45 |
 
-The headline carried a "was $75" label, which Rakuten shows when an offer has been raised. The page does not say which lines were raised or when the raised amount ends. Not confirmed.
+The headline carried a "was $75" label, which Rakuten shows when an offer has been raised. The page did not say which lines were raised. The raised amount has since ended.
 
 The terms say cash back amounts are per order. Read plainly, an order that opens several new lines earns the amount once, not once per line. How Verizon counts an order with more than one type of activation is not confirmed.
 
-One oddity in the table: a new phone plan alone is shown at $150, and VerizonONE, which the terms describe as new mobile plus home, is shown at $75. The page does not explain the difference.
+One oddity in the table: a new phone plan alone was shown at $150, and VerizonONE, which the terms describe as new mobile plus home, at $75. The page did not explain the difference.
 
 ## Who qualifies
 
@@ -37550,7 +37548,7 @@ Last-minute gifts that do not need the mail (flowers, tours, meal kits), with th
 
 ## The rate
 
-The page showed 11% with a "was 2%" label and no rate by category. A "was" label means the rate has been raised above the store's usual rate. The page does not say how long 11% lasts. It showed 12% on Black Friday and 15% on Cyber Monday.
+The page showed 11% with a "was 2%" label and no rate by category. A "was" label means the rate has been raised above the store's usual rate. The page did not say how long 11% would last; it has since ended. It showed 12% on Black Friday and 15% on Cyber Monday.
 
 ## What earns and what does not
 
@@ -37754,7 +37752,7 @@ This page is information, not financial advice. Rates change daily, so check the
 | Category rates | None listed |
 | Coupon listings | Six deals, all at the same 3% |
 
-A "was" label means the rate has been raised above the store's usual rate. The page does not say how long 3% will last. It showed up to 12% on Black Friday and up to 15% on Cyber Monday.
+A "was" label means the rate has been raised above the store's usual rate. The page did not say how long 3% would last; it has since ended. It showed up to 12% on Black Friday and up to 15% on Cyber Monday.
 
 ## What is excluded
 
@@ -38685,7 +38683,7 @@ Online purchases typically take 3 to 14 weeks to be confirmed, then are paid on 
 
 - You mainly buy groceries or pharmacy items at Walmart. Neither earns.
 - You order in the Walmart app or use Buy it again. Both are excluded.
-- You are shopping on a day the page shows no cash back, as on every morning from November 25 to December 1, 2026, or you have already used the three orders.
+- You are shopping on a day the page shows no cash back, as on every morning from November 25 to December 1, 2026.
 - You are counting on a Walmart order to trigger a welcome or referral bonus. It will not.
 - You do not want the browser extension. See [what the extension collects](/rakuten-browser-extension-safe-privacy/).
 
@@ -40349,7 +40347,7 @@ Source: https://itsworththefee.com/when-do-rakuten-cash-back-rates-change/
 Facts checked: 2027-01-01
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-Rakuten publishes no schedule for rate changes; its help pages say cash back rates "can change daily" and that no store's percentage is fixed. In this site's daily readings of 81 large stores from November 24 to 28, 2026, 51 stores changed at least once, with most increases landing on the day before Thanksgiving and most decreases on the day after Black Friday.
+Rakuten publishes no schedule for rate changes; its help pages say cash back rates "can change daily" and that no store's percentage is fixed. In this site's daily readings of 81 large stores from November 24 to 28, 2026, 51 stores changed at least once, with most increases landing on Thanksgiving Day and most decreases on the day after Black Friday.
 
 This page is information, not financial advice. The rate on a store's Rakuten page at the moment you activate is the one to go by, not any figure here.
 

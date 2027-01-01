@@ -13,7 +13,7 @@ This page is information, not financial advice. Rates change daily, so check the
 
 ## The rate
 
-The page showed 12% with a "was 2%" label and no rate by category. A "was" label means the rate has been raised above the store's usual rate. The page does not say when 12% ends. It showed 15% on Black Friday and on Cyber Monday.
+On November 25, 2026, the page showed 12% with a "was 2%" label and no rate by category. A "was" label means the rate has been raised above the store's usual rate. The page did not say when 12% would end; it has since ended. It showed 15% on Black Friday and on Cyber Monday.
 
 ## What is excluded
 
@@ -62,7 +62,7 @@ The posting line says cash back is added to the Rakuten account "in a few days".
 - You are buying jewelry or a gift card. Both earn nothing.
 - You shop with a Saks associate discount.
 - You have a code from the store's emails that is not on Rakuten and it saves more than the cash back.
-- You are counting on 12% for a later date. The page shows today's rate and promises nothing.
+- You are counting on a raised rate for a later date. The page shows today's rate and promises nothing.
 - You often send orders back. Returned items lose their cash back.
 
 ## Does a first order at Saks Fifth Avenue count toward Rakuten's $50 bonus?

@@ -52,7 +52,7 @@ Cash back is paid on the price after discounts, before tax and shipping. The Ray
 
 The $424.20 row is an Oakley Meta Vanguard price listed on Oakley's Rakuten page that morning. These are sums, not a promise; the store may price differently by the time you buy.
 
-## The terms
+## The terms, read on November 30, 2026
 
 | | Ray-Ban | Oakley |
 |---|---|---|
@@ -83,8 +83,8 @@ Yes. On November 30, 2026, Rakuten's Ray-Ban page paid 25% on Meta glasses. On N
 **Does Oakley Meta earn Rakuten cash back?**
 Yes. Oakley's page showed 25% on Meta products and 15% on other items on November 30, 2026.
 
-**Why does Rakuten say "up to 25%" at Ray-Ban?**
-Because the page has two tiers: 25% on Meta glasses and 15% on everything else not excluded, as read on November 30, 2026.
+**Why did Rakuten say "up to 25%" at Ray-Ban?**
+Because the page had two tiers on November 30, 2026: 25% on Meta glasses and 15% on everything else not excluded.
 
 ## Sources
 

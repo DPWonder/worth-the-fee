@@ -28,7 +28,7 @@ How both bonuses work in cash is covered in [how the sign-up and referral bonuse
 ## What Rakuten says
 
 - The welcome bonus terms say the bonus is added to the next cash back payment or points transfer, and that a qualifying purchase is one that earns cash back or points. Amazon.com purchases do not count.
-- Rakuten's American Express page showed a welcome bonus of 5,000 points for new members who spend at least $25, before taxes, on purchases eligible for points within 90 days. The page said the offer ends soon.
+- Rakuten's American Express page showed a welcome bonus of 5,000 points for new members who spend at least $25, before taxes, on purchases eligible for points within 90 days. On November 28 it also said the offer ends soon; the amount was the same on January 1, 2027.
 - The Membership Rewards FAQ says confirmed points earned on purchases, bonuses and other rewards are transferred to Amex, and that bonuses are confirmed at the same time as the points on the order they depend on.
 - The referral page, the referral offer terms and the referral program terms do not mention points at all. They state the new member's bonus only as a dollar amount.
 

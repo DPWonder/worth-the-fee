@@ -21,7 +21,7 @@ This page is information, not financial advice. Rates change daily, so check the
 
 Here the headline rate is the general one, and the named category is lower. The page does not define "snow equipment". Whether shovels, ice melt or only powered machines fall under it is not confirmed. The activation page on the day of purchase is the place to look.
 
-The "was 2%" label means the rate was raised above the store's base that day. Nothing on the page says how long it lasts.
+The "was 2%" label means the rate was raised above the store's base that day. The page did not say how long it would last; it has since ended.
 
 ## What is excluded
 

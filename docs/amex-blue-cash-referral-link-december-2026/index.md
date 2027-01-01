@@ -14,7 +14,7 @@ On December 6, 2026, an Amex referral link listed the Blue Cash Everyday Card at
 | Have a card that pays 2% on everything | **A small gain:** $1 more on every $100 online, at most $60 a year |
 | Have a card that pays 3% online | **Not for you.** It adds nothing to an online order; only the welcome offer would be new |
 | Carry a balance (pay only part of the bill) | **Not for you.** After the 0% months, two months of interest cost more than the 3% brings |
-| Need months at 0% for one planned purchase | **Not through our button.** On December 9, Amex's own page listed up to 18 months, our link 15 |
+| Need months at 0% for one planned purchase | **Compare first.** On December 9, Amex's own page listed up to 18 months, our link 15; by December 23 a list of Amex offers had 15 there too |
 | Ordered already | **Too late for that order** |
 | Order today | **Do not count on it.** The card comes by mail, and not everybody is shown the card number at once |
 
@@ -39,7 +39,7 @@ It pays 3% on U.S. online retail purchases, 3% at U.S. supermarkets and 3% at U.
 ## The same $200 without our link, and higher offers
 
 - **On [Amex's own page](https://www.americanexpress.com/us/credit-cards/card/blue-cash-everyday/)** the $200 was the same on December 9. You lose nothing by applying there.
-- **That page had the longer time at 0%** on December 9, up to 18 months against 15. For one planned purchase that takes you months to pay off, you are better off starting there. What it costs to move an old balance over is not in our readings.
+- **That page had the longer time at 0%** on December 9, up to 18 months against 15; by December 23 a list of Amex offers had 15 there too. For one planned purchase that takes you months to pay off, compare both before you apply. What it costs to move an old balance over is not in our readings.
 - **$250 elsewhere:** [Doctor of Credit's list of card offers](https://www.doctorofcredit.com/best-current-credit-card-sign-bonuses/), updated December 16, 2026 and read on December 23, names two offers for this card: $250 after the same $2,000 in 6 months, or $200 plus 10% back on dining, up to $150. We have not opened them, and we earn nothing from them.
 - **Another card through Rakuten:** Rakuten [pays cash back for some new cards](/rakuten-pays-you-to-open-a-credit-card/) too, 12 of them on January 1, 2027. We earn nothing from those either.
 

@@ -9,7 +9,7 @@ checked: 2026-12-28
 
 Yes. The offer terms read on December 28, 2026 accept "either the Shopping desktop or mobile extension", so a phone is enough. On an iPhone, a referral link read on December 6, 2026 showed the $80 and three steps: create an account, get the app, get the Safari extension. The app alone is not listed as enough, and no page read names an extension for Android phones.
 
-This page is information, not financial advice. The button on this page is this site's own referral link. If you join through it and qualify, the person who runs this site also gets $80 in Capital One Shopping rewards. The offer is for first-time users only.
+This page is information, not financial advice. This site's own referral link is switched off for now. When it is on and you join through it and qualify, the person who runs this site also gets $80 in Capital One Shopping rewards. The offer is for first-time users only.
 
 ## What Capital One Shopping's pages say about phones
 

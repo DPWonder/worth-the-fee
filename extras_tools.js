@@ -63,7 +63,7 @@
       add(out, 'New to ' + (bplus ? 'both sites' : 'Rakuten') + '?' + (!bplus ? '' : win ? ' At this size BeFrugal can bring more.'
         : once ? (ok ? ' Rakuten can bring more on this order.' : '')
         : later <= rk ? (more ? " Rakuten first: its bonus is bigger, and BeFrugal's higher rate holds for one " + more + ' only.'
-          : ' Rakuten first: its ' + (up ? 'top ' : say ? '' : 'headline ') + 'rate here is at least as high, and its bonus is bigger.')
+          : ' Rakuten first: its ' + (up ? 'top ' : say ? '' : 'headline ') + 'rate here is at least as high' + (say === 'repeat-customer rate' ? ' as BeFrugal\'s for repeat customers' : '') + ', and its bonus is bigger.')
         : bup ? (ok ? ' First order at Rakuten.' : ' The first $' + asks + ' at Rakuten.') + " BeFrugal's top rate here is higher, so compare before the next one."
         : (ok ? ' First order at Rakuten, the next ones' : ' The first $' + asks + ' at Rakuten, the orders after that') + ' at BeFrugal while its rate is higher.'), 1);
       add(out, ' If every item earns cash back, this ' + money(a * 100).replace(/\.00$/, '') + ' order brings ');

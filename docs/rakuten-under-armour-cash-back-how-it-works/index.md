@@ -49,7 +49,7 @@ It was 10% the next morning, December 4. At 20%, a $65.00 pair of UA Motion Wome
 | Category table | None; one rate for the store |
 | Average earned per shopper | $23.53, as of the end of 2025 |
 
-A "was" label appears when a rate has been raised above the store's base rate. The page does not say how long 10% lasts, and it does not say over what period the average was measured.
+A "was" label appears when a rate has been raised above the store's base rate. The page did not say how long 10% would last (it has since ended) or over what period the average was measured.
 
 ## What is excluded
 

@@ -22,7 +22,7 @@ This page is information, not financial advice. Rates change daily, so check the
 
 The rate list does not spell out "AIA". Elsewhere the page mentions a 5G home internet service called Internet Air. Whether "AIA" means that service is not confirmed.
 
-The "was $50" label means the amount was raised above the base that day. Nothing on the page says how long it lasts.
+The "was $50" label means the amount was raised above the base that day. The page did not say how long it would last; it has since ended.
 
 ## What is excluded
 

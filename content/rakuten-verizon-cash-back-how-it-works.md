@@ -22,11 +22,11 @@ Verizon pays flat dollar amounts on Rakuten, not a percentage.
 | Add-a-line activations | $50 |
 | 5G Home | $45 |
 
-The headline carried a "was $75" label, which Rakuten shows when an offer has been raised. The page does not say which lines were raised or when the raised amount ends. Not confirmed.
+The headline carried a "was $75" label, which Rakuten shows when an offer has been raised. The page did not say which lines were raised. The raised amount has since ended.
 
 The terms say cash back amounts are per order. Read plainly, an order that opens several new lines earns the amount once, not once per line. How Verizon counts an order with more than one type of activation is not confirmed.
 
-One oddity in the table: a new phone plan alone is shown at $150, and VerizonONE, which the terms describe as new mobile plus home, is shown at $75. The page does not explain the difference.
+One oddity in the table: a new phone plan alone was shown at $150, and VerizonONE, which the terms describe as new mobile plus home, at $75. The page did not explain the difference.
 
 ## Who qualifies
 

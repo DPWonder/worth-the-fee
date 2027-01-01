@@ -19,7 +19,7 @@ This page is information, not financial advice. Rates change daily, so check the
 | Cars | 1% |
 | Headline | Up to 3%, "was 1%" |
 
-The "was 1%" label means the rate was raised above the store's base rate that day. Nothing on the page says how long the raised rate lasts.
+The "was 1%" label means the rate was raised above the store's base rate that day. The page did not say how long the raised rate would last; it has since ended.
 
 ## What is excluded
 
@@ -60,7 +60,7 @@ The page says cash back is added to the Rakuten account within 3 months after tr
 
 ## Who should skip it
 
-- You have a coupon code that saves more than 3%. Using it ends the cash back.
+- You have a coupon code that saves more than the cash back would bring. Using it ends the cash back.
 - You are booking a flight.
 - You may cancel. A canceled stay earns nothing.
 - You are located outside the United States and Canada.

@@ -13,7 +13,7 @@ This page is information, not financial advice. Rates change daily, so check the
 
 ## The rate on November 25, 2026
 
-The page showed 9% with a "was 3%" label and no rate by category. A "was" label means the rate has been raised above the store's usual rate. The page does not say when 9% ends. It showed 12% on Black Friday and 15% on Cyber Monday.
+The page showed 9% with a "was 3%" label and no rate by category. A "was" label means the rate has been raised above the store's usual rate. The page did not say when 9% would end; it has since ended. It showed 12% on Black Friday and 15% on Cyber Monday.
 
 ## What earns and what does not
 

@@ -93,7 +93,7 @@ Online purchases typically take 3 to 14 weeks to be confirmed, then are paid on 
 
 - You mainly buy groceries or pharmacy items at Walmart. Neither earns.
 - You order in the Walmart app or use Buy it again. Both are excluded.
-- You are shopping on a day the page shows no cash back, as on every morning from November 25 to December 1, 2026, or you have already used the three orders.
+- You are shopping on a day the page shows no cash back, as on every morning from November 25 to December 1, 2026.
 - You are counting on a Walmart order to trigger a welcome or referral bonus. It will not.
 - You do not want the browser extension. See [what the extension collects](/rakuten-browser-extension-safe-privacy/).
 

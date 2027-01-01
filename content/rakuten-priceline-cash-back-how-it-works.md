@@ -22,7 +22,7 @@ This page is information, not financial advice. Rates change daily, so check the
 | Cruises | 2% |
 | Flights | $2 flat |
 
-The headline carried a "was 4%" label, which Rakuten shows when a rate has been raised. The page does not say which categories were raised or how long the raised rate lasts. Not confirmed.
+The headline carried a "was 4%" label, which Rakuten shows when a rate has been raised. The page did not say which categories were raised. The raised rate has since ended.
 
 Vacation packages have no line of their own. The terms say a package earns on each of its parts (hotel, car, flight), so a flight inside a package is counted as a flight.
 

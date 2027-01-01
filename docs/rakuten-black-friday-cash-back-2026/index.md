@@ -97,7 +97,7 @@ These dates are worked out from Rakuten's typical range. More in [when Rakuten p
 
 ## Who should skip it
 
-- The store's sale price is lower somewhere that Rakuten does not cover. A lower price today is worth more than a rebate in February.
+- The store's sale price is lower somewhere that Rakuten does not cover. A lower price today is worth more than a rebate months later.
 - You have a coupon from another site that is worth more than the cash back.
 - You would buy more because the rate looks high.
 

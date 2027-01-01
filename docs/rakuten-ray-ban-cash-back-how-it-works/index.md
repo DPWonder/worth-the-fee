@@ -29,7 +29,7 @@ The names in the table are Rakuten's own. Its terms on the same page can leave a
 | Meta glasses | 4% |
 | All other non-excluded items | 12% |
 
-The headline says "up to" because of the two tiers. The "was 4%" label means the top rate has been raised above the store's usual rate. The page does not say when 12% ends. It showed up to 25% on Black Friday and on Cyber Monday.
+The headline says "up to" because of the two tiers. The "was 4%" label means the top rate has been raised above the store's usual rate. The page did not say when 12% would end; it has since ended. It showed up to 25% on Black Friday and on Cyber Monday.
 
 The page does not show a "was" figure for each tier. What the Meta glasses rate is when the headline rate is back at 4% is not confirmed.
 
@@ -39,7 +39,7 @@ Rakuten's terms for Ray-Ban are short. Listed as earning nothing:
 
 - Gift cards
 
-That is the full list. Sunglasses, eyeglasses and prescription lenses are not named, so they fall under "all other non-excluded items" at 12%. Rakuten's page says Ray-Ban accepts most vision insurance plans at checkout. The terms do not address orders paid in part with insurance. Whether the insured part earns is not confirmed.
+That is the full list. Sunglasses, eyeglasses and prescription lenses are not named, so they fall under "all other non-excluded items" and earn that rate. Rakuten's page says Ray-Ban accepts most vision insurance plans at checkout. The terms do not address orders paid in part with insurance. Whether the insured part earns is not confirmed.
 
 ## Coupon codes
 
@@ -77,7 +77,7 @@ The posting line says cash back is added to the Rakuten account "tomorrow". Paym
 - You are buying a gift card.
 - You have a referral or email code that is not on Rakuten and it saves more than the cash back.
 - Most of the order is paid by vision insurance. How that part is treated is not confirmed.
-- You are counting on 12% for a later date. The usual rate shown is 4%.
+- You are counting on a raised rate for a later date. The usual rate shown is 4%.
 
 ## Does a first order at Ray-Ban count toward Rakuten's $50 bonus?
 

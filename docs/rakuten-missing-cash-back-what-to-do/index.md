@@ -30,7 +30,7 @@ An order from that weekend that your Rakuten account still does not show is long
 | HSN | January 29, 2027 | January 29, 2027 |
 | Stores that name no time of their own | February 25, 2027 | February 28, 2027 |
 
-The day itself still counts, but do not wait for it. At QVC, Nike, Backcountry, iHerb and HSN it is the last day on which the order can still be looked into, so report it well before. Two kinds of order can take longer to show: a trip may appear only after you have traveled, and a preorder earns when it ships. For any other day, type it into the box at the top of this page.
+The day itself still counts, but do not wait for it. At Best Buy that time is over for both days. At QVC, Nike, Backcountry, iHerb and HSN it is the last day on which the order can still be looked into, so report it well before. Two kinds of order can take longer to show: a trip may appear only after you have traveled, and a preorder earns when it ships. For any other day, type it into the box at the top of this page.
 
 ## First, give it two days
 

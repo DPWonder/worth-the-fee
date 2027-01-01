@@ -19,7 +19,7 @@ This page is information, not financial advice. Rates change daily, so check the
 | 15% | All other non-excluded items |
 | 0% | Excluded items and orders (see below) |
 
-The "was 2%" label means 2% is the base rate and 15% is a raised rate. The page gives no end date for it, so it can drop back at any time.
+The "was 2%" label means 2% is the base rate and 15% was a raised rate. It has since ended.
 
 Rakuten's page gives one more figure: the average cash back earned per Neiman Marcus shopper was $126.19 as of the end of 2025. It does not say over what period.
 
@@ -50,7 +50,7 @@ InCircle is the store's rewards program. Rakuten's page describes it as 2 base p
 
 ## Online and in-store do not combine
 
-The terms say online offers are not valid in store or in combination with In-Store Cash Back. The 15% is for orders on the website after a Rakuten click. Neiman Marcus did not appear in the part of Rakuten's in-store offer list that loaded on November 25, 2026; the list does not load in full, so whether an in-store offer exists is not confirmed. See [how in-store cash back works](/rakuten-in-store-cash-back-how-it-works/).
+The terms say online offers are not valid in store or in combination with In-Store Cash Back. The online rate is for orders on the website after a Rakuten click. Neiman Marcus did not appear in the part of Rakuten's in-store offer list that loaded on November 25, 2026; the list does not load in full, so whether an in-store offer exists is not confirmed. See [how in-store cash back works](/rakuten-in-store-cash-back-how-it-works/).
 
 ## What it comes to
 

@@ -57,7 +57,7 @@ The US site only.
 
 ## Where the page disagrees with itself
 
-The exclusions list names laptops and desktops, MacBooks, Wi-Fi and networking, and security. The rate list on the same page, read on January 1, 2027, gives rates to some of them all the same: Dell laptops no line of its own, Acer laptops 1%, LG laptops 3% and Blink home security 6%. Which rule wins for a given item is not confirmed. Rates at the makers' own stores are in [laptop cash back at Dell, HP and Lenovo](/rakuten-laptop-cash-back-dell-hp-lenovo/).
+The exclusions list names laptops and desktops, MacBooks, Wi-Fi and networking, and security. The rate list on the same page, read on January 1, 2027, gives rates to some of them all the same: Acer laptops 1%, LG laptops 3% and Blink home security 6%. Which rule wins for a given item is not confirmed. Rates at the makers' own stores are in [laptop cash back at Dell, HP and Lenovo](/rakuten-laptop-cash-back-dell-hp-lenovo/).
 
 ## What a $500 order earns
 
@@ -90,7 +90,7 @@ Rakuten's list for Best Buy changes often. The rate of ten lines at four reading
 | GE and GE Profile appliances | 6% | 4% | 1.5% | 1.5% |
 | Dell laptops | 1% | 3% | 6% | no line of its own |
 
-The last column is from the list read on January 1, 2027. By these rates a $500 Sony sound bar would have earned $25 on December 1, $30 on December 5 and $37.50 on December 12, so look at the list on the day you buy. Rakuten's terms name laptops and security as earning nothing, so the lines for Acer and Dell laptops, Blink and Ring may bring nothing at all. Bose headphones had no line of their own on December 23, 2026; whether they fall under audio, at 1%, is not confirmed.
+The last column is from the list read on January 1, 2027. By these rates a $500 Sony sound bar would have earned $25 on December 1, $30 on December 5 and $37.50 on December 12, so look at the list on the day you buy. Rakuten's terms name laptops and security as earning nothing, so the lines for Acer and LG laptops, Blink and Ring may bring nothing at all. Bose headphones had no line of their own on December 23, 2026; whether they fall under audio, at 1%, is not confirmed.
 
 The headline above the list moved as well: up to 8% on November 24, up to 6% from November 25 to December 8, up to 7.5% from December 9 to 15, up to 9% from December 16 to 22 and up to 10% on December 23. It did not rise for Black Friday or Cyber Monday.
 
@@ -107,9 +107,7 @@ Rakuten's general terms allow 90 days. The terms for this store, read on January
 
 **The last days around New Year:**
 
-- Ordered on Cyber Monday, November 30: report missing cash back to Rakuten by December 30, 2026.
-- Ordered on December 1: by December 31, 2026.
-- Ordered on December 31: by January 30, 2027.
+- Ordered on December 31: report missing cash back to Rakuten by January 30, 2027. For an order of December 1 or earlier, Best Buy's 30 days are over.
 - Sending something back: Best Buy takes back most purchases made October 30 to December 31 until January 15, 2027, by its [holiday calendar](https://corporate.bestbuy.com/2026/holiday-calendar/) (read December 29, 2026). Returned items lose their cash back.
 
 ## When you get the money
