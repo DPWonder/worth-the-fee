@@ -101,6 +101,8 @@ SISTER = {
     "rakuten-vs-paypal-honey": "New to both? Honey's pages name no joining bonus.",
     "rakuten-sign-up-bonus-today": "This is the offer as last read.",   # 8:20 PM: its button ended 1,296 pixels down. Not the page on the larger $100 offer: there the answer comes first
 }
+# 2027-01-01: a test reader could not tell at the button how to see that the $50 is attached; the text says it far below. One page first; the others after January 6
+LOOK_FOR = {"rakuten-sign-up-bonus-today"}
 # not amex-platinum-downgrade-or-cancel-options: points need an open card
 HOLDERS = """amex-gold-cell-phone-protection amex-gold-purchase-protection-vs-platinum amex-membership-rewards-points-value amex-platinum-annual-fee-when-charged-and-refund
 amex-platinum-authorized-user-worth-195 amex-platinum-cell-phone-protection amex-platinum-centurion-lounge-guest-rules amex-platinum-delta-sky-club-visits
@@ -248,7 +250,8 @@ def place():
         put(slug, "asking", box("asking", f"<strong>{lead}</strong> " + offer % (" once you qualify", ", and one order can be enough"), f"{end}. {later}"))
 
     for slug, lead in SISTER.items():
-        put(slug, "sister", box("sister", f"<strong>{lead}</strong> " + offer % (" once you qualify", ", and one order can be enough"), f"{end}. {later}"))
+        look = f"<strong>On the page that opens, look for the {s['now']} before you type anything.</strong> If it shows less, go back. " if slug in LOOK_FOR else ""
+        put(slug, "sister", box("sister", f"<strong>{lead}</strong> " + offer % (" once you qualify", ", and one order can be enough"), f"{look}{end}. {later}"))
 
     if datetime.date.today().isoformat() <= "2026-12-30":   # $75 again on December 31, then the box of OVER; still $400 after December 30 had ended in the East; the one day of that offer (owner 2026-12-29, 9:10 PM): it is paid into a Rakuten account, so somebody without one starts there
         put("rakuten-sofi-400-december-30-2026", "sofi", box("sofi", "<strong>No Rakuten account yet? That comes first.</strong> Rakuten credits its $400 there. Joining through this link has a bonus of its own: "

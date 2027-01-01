@@ -367,18 +367,23 @@ def _three_ways(c, r, BASE):
         '<strong>Which route asks least for the same $50:</strong> the referral link. It needs $50 of qualifying purchases '
         'in any number of orders within 90 days and no browser extension; rakuten.com/50 needs at least $75 across three '
         'orders within 30 days and the extension.')
+    # 2027-01-01: the table names three, while the page on the $100 offer names four: say so here too, with the day its terms were read
+    hundred = (ROOT / "content" / "is-there-a-100-rakuten-sign-up-bonus.md").read_text()
+    hd = re.search(r"^checked: (\d{4}-\d\d-\d\d)$", hundred, re.M)
+    fourth = (f"A fourth offer, $100 for the browser extension and 3 purchases of $35 or more within 45 days, goes only to new members Rakuten shows it to, "
+              f"and it cannot be added to these (terms read {next_terms.long(date.fromisoformat(hd[1]))})") if hd and re.search(r"^title: .*Yes", hundred, re.M) else ""
     h = (f'<h2>Three ways to get a Rakuten sign-up bonus, read on {od}</h2>'
          f'<p>The referral column is Rakuten\'s refer-a-friend page as read on {rd}. The $50 for three purchases at rakuten.com/50 and the $10 on '
          f'Rakuten\'s Best Buy store page, as a non-member sees it, were read again on {od}; that rakuten.com/50 also asks for the browser extension was read on {sd}.</p>'
          f'<div class="tablewrap"><table><thead><tr>' + "".join(f"<th>{e(x)}</th>" for x in heads) + '</tr></thead><tbody>'
          + "".join("<tr>" + "".join(f"<td>{e(x)}</td>" for x in row) + "</tr>" for row in rows) + '</tbody></table></div>'
          f'<p>Rakuten\'s terms for its own $50 offer, read on {td}, say it is "Not combinable with other offers including the '
-         f'Referral Sign Up Bonus", so a new member gets one of the three, not two.</p>'
+         f'Referral Sign Up Bonus", so a new member gets one of the three, not two.' + (f' {fourth}: <a href="{BASE}is-there-a-100-rakuten-sign-up-bonus/">the $100 bonus</a>.' if fourth else "") + '</p>'
          f'<p>{least} Full comparison: <a href="{BASE}rakuten-sign-up-bonus-december-2026/">the '
          f'Rakuten sign-up bonus in {next_terms.month_of("rakuten-sign-up-bonus-december-2026")}</a>.</p>' + (extras_joined.line(BASE) if r["date"] > "2026-12-26" else ""))   # the page is held for a test to December 26
     m = ("\n".join([f"## Three ways to get a Rakuten sign-up bonus, read on {od}", "",
                     "| " + " | ".join(heads) + " |", "|---|---|---|---|"] + ["| " + " | ".join(row) + " |" for row in rows])
-         + f'\n\nRakuten\'s terms for its own $50 offer, read on {td}: "Not combinable with other offers including the Referral Sign Up Bonus".'
+         + f'\n\nRakuten\'s terms for its own $50 offer, read on {td}: "Not combinable with other offers including the Referral Sign Up Bonus".' + (f" {fourth}." if fourth else "")
          + (f"\n\n{other}\n\n" if other else "\n\nWhich route asks least for the same $50: the referral link ($50 in any number of orders within 90 days, no extension).\n\n"))
     return h, m
 

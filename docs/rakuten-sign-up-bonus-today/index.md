@@ -20,7 +20,7 @@ The sentence the figure was taken from: "Give and get unlimited $50 bonuses".
 | Time limit | 90 days from joining | Your first 30 days | 90 days (its offer terms) |
 | Browser extension needed | No | Yes | No |
 
-Rakuten's terms for its own $50 offer, read on December 5, 2026: "Not combinable with other offers including the Referral Sign Up Bonus".
+Rakuten's terms for its own $50 offer, read on December 5, 2026: "Not combinable with other offers including the Referral Sign Up Bonus". A fourth offer, $100 for the browser extension and 3 purchases of $35 or more within 45 days, goes only to new members Rakuten shows it to, and it cannot be added to these (terms read December 29, 2026).
 
 Which route asks least for the same $50: the referral link ($50 in any number of orders within 90 days, no extension).
 
