@@ -1,19 +1,19 @@
 ---
-title: Is there a $100 Rakuten sign-up bonus? Yes, where Rakuten shows it (read December 29, 2026)
+title: Is there a $100 Rakuten sign-up bonus? Yes, where Rakuten shows it (read January 1, 2027)
 slug: is-there-a-100-rakuten-sign-up-bonus
-description: Read Dec 29, 2026, 1:11 PM PT: Rakuten's terms pay $100 to new members shown the offer, after 3 purchases of $35+ in 45 days with the extension. Referral: $50.
+description: Read Jan 1, 2027, 6:16 AM PT: Rakuten's terms pay $100 to new members shown the offer, after 3 purchases of $35+ in 45 days with the extension. Referral: $50.
 topic: rakuten
 cta: rakuten
-checked: 2026-12-29
+checked: 2027-01-01
 ---
 
-Yes: on December 29, 2026 (read at 1:11 PM PT), Rakuten's own help center still carried "Rakuten $100 Cash Back Bonus Terms", with the same conditions as on December 8, which pay $100 to a new member who joins where the $100 bonus was offered, installs Rakuten's browser extension and makes 3 qualifying purchases of $35 or more within 45 days of signing up. It is not shown to everyone: the public Rakuten pages read the same morning, rakuten.com/50 and the refer-a-friend page, both showed $50, not $100.
+Yes: on January 1, 2027 (read at 6:16 AM PT), Rakuten's own help center still carried "Rakuten $100 Cash Back Bonus Terms", with the same conditions as on December 8, 2026, which pay $100 to a new member who joins where the $100 bonus was offered, installs Rakuten's browser extension and makes 3 qualifying purchases of $35 or more within 45 days of signing up. It is not shown to everyone: the public Rakuten pages read the same morning, rakuten.com/50 and the refer-a-friend page, both showed $50, not $100.
 
 This page is information, not financial advice. The button on this page is this site's own Rakuten refer-a-friend link, which opens the $50 referral offer, not the $100 one. If you join through it and qualify, the person who runs this site also gets a $50 bonus from Rakuten.
 
-## Four Rakuten sign-up bonuses side by side, read December 29, 2026
+## Four Rakuten sign-up bonuses side by side, read January 1, 2027
 
-| Route, read December 29, 2026 | Bonus | What a new member must do | Least you spend | Time limit | Extension needed |
+| Route, read January 1, 2027 | Bonus | What a new member must do | Least you spend | Time limit | Extension needed |
 |---|---|---|---|---|---|
 | Rakuten's $100 offer, only where Rakuten shows it | $100 | 3 qualifying purchases of $35 or more each | $105 | 45 days from joining | Yes, and kept installed until paid |
 | A member's referral link | $50 | Qualifying purchases totaling $50, any number of orders | $50 | 90 days from joining | No |
@@ -24,7 +24,7 @@ All four are for new members only and none can be added to another: the $100 ter
 
 ## What the $100 terms rule out
 
-Read on Rakuten's help center on December 8, 2026 and again on December 29, 2026, the same both days:
+Read on Rakuten's help center on December 8, 2026 and again on January 1, 2027, the same both days:
 
 - Travel, in-store and dining purchases do not count toward the 3 purchases.
 - Amazon.com orders do not count (music.amazon.com is the one exception).
@@ -56,13 +56,13 @@ The referral offer, read again on December 31, 2026, runs for sign-ups to 11:59 
 ## Quick answers
 
 **Is there a $100 Rakuten sign-up bonus right now?**
-Yes, for some new members. On December 29, 2026 Rakuten's help center terms still paid $100 after 3 qualifying purchases of $35 or more within 45 days, with the browser extension installed, where Rakuten offered it. Its public pages showed $50 the same day.
+Yes, for some new members. On January 1, 2027 Rakuten's help center terms still paid $100 after 3 qualifying purchases of $35 or more within 45 days, with the browser extension installed, where Rakuten offered it. Its public pages showed $50 the same day.
 
 **Can I get the $100 bonus and the $50 referral bonus together?**
-No. Rakuten's $100 terms, read December 29, 2026, say "Not combinable with other offers including the Referral Sign Up Bonus". One bonus per new member.
+No. Rakuten's $100 terms, read January 1, 2027, say "Not combinable with other offers including the Referral Sign Up Bonus". One bonus per new member.
 
 **Do Amazon orders count toward the Rakuten $100 bonus?**
-No. Amazon.com purchases are not qualifying purchases (music.amazon.com is the exception), and travel, in-store and dining purchases do not count either, as read December 29, 2026.
+No. Amazon.com purchases are not qualifying purchases (music.amazon.com is the exception), and travel, in-store and dining purchases do not count either, as read January 1, 2027.
 
 ## Sources
 

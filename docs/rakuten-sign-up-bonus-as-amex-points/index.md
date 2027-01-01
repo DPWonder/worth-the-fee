@@ -1,10 +1,10 @@
 # Can you take the Rakuten sign-up bonus as Amex points instead of cash?
 
 Source: https://itsworththefee.com/rakuten-sign-up-bonus-as-amex-points/
-Facts checked: 2026-12-12
+Facts checked: 2027-01-01
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-Rakuten's own pages say yes for its standard welcome bonus: it is added to your next cash back payment or points transfer, and Rakuten's American Express page, read again on December 12, 2026, showed it as 5,000 points after $25 of purchases eligible for points within 90 days, the same as on December 1. For the bonus that comes with a friend's referral link, Rakuten's referral pages do not mention points and travel sites disagree, so that part is not confirmed.
+Rakuten's own pages say yes for its standard welcome bonus: it is added to your next cash back payment or points transfer, and Rakuten's American Express page, read again on January 1, 2027, showed it as 5,000 points after $25 of purchases eligible for points within 90 days, the same as on December 1 and 12, 2026. For the bonus that comes with a friend's referral link, Rakuten's referral pages do not mention points and travel sites disagree, so that part is not confirmed.
 
 This page is information, not financial advice. Offers change; the amount shown the day you join applies.
 
@@ -16,7 +16,7 @@ Rakuten has two new-member bonuses, and its terms say they cannot be combined.
 |---|---|---|
 | Purchases needed | At least $25 | At least $50 |
 | Time limit | 90 days from joining | 90 days from joining |
-| Amount shown on December 12, 2026 | 5,000 points after $25 on the American Express page (the same on December 1) | Referral page, December 28, 2026: a friend joins and spends $50 within 90 days; sign-ups to March 31, 2027 |
+| Amount shown on January 1, 2027 | 5,000 points after $25 on the American Express page (the same on December 1 and 12) | Referral page, December 28, 2026: a friend joins and spends $50 within 90 days; sign-ups to March 31, 2027 |
 | Paid as points, per Rakuten | Yes: terms say "Cash Back payment or points transfer" | Not stated on the referral pages |
 | Paid as points, per travel sites | Not addressed separately | Two say yes, two say no |
 
@@ -38,7 +38,7 @@ How both bonuses work in cash is covered in [how the sign-up and referral bonuse
 | One Mile at a Time | No; says the setting cannot be changed retroactively | November 22, 2026 |
 | The Points Guy | No; the enrollment bonus stays cash | Published August 2025, modified April 2026 |
 
-The four travel-site pages were last re-read on November 28, 2026; Rakuten's own pages were re-read on December 1, 2026. The sources disagree, and Rakuten's referral pages do not settle it. Treat points on a friend's-link bonus as possible but not confirmed.
+The four travel-site pages were last re-read on November 28, 2026; Rakuten's own pages were re-read on January 1, 2027. The sources disagree, and Rakuten's referral pages do not settle it. Treat points on a friend's-link bonus as possible but not confirmed.
 
 ## The ratio
 
@@ -76,7 +76,7 @@ Two travel sites say the setting applies only to purchases made after the switch
 | Purchase confirmed | Typically 3 to 14 weeks online and in store; travel 6 to 17 weeks after the trip |
 | Bonus confirmed | At the same time as the points on the qualifying order |
 | Transfer dates | February 15, May 15, August 15 and November 15 |
-| Minimum to transfer | 500 confirmed points, as read December 24, 2026; fewer carry over to the next date |
+| Minimum to transfer | 500 confirmed points by Rakuten's points FAQ; its American Express page says at least 501 (both read January 1, 2027). Fewer carry over to the next date |
 
 A purchase made in the first week of December and confirmed in three weeks would transfer on February 15, 2027; one confirmed in 14 weeks would wait for May 15, 2027.
 

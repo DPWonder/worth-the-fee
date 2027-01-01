@@ -4,7 +4,7 @@ slug: when-do-rakuten-cash-back-rates-change
 description: Rakuten publishes no schedule and says rates can change daily. In daily readings from November 24 to 28, 2026, 51 of 81 stores changed at least once.
 topic: rakuten
 cta: rakuten
-checked: 2026-11-28
+checked: 2027-01-01
 ---
 
 Rakuten publishes no schedule for rate changes; its help pages say cash back rates "can change daily" and that no store's percentage is fixed. In this site's daily readings of 81 large stores from November 24 to 28, 2026, 51 stores changed at least once, with most increases landing on the day before Thanksgiving and most decreases on the day after Black Friday.

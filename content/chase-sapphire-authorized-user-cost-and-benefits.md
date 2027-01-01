@@ -4,7 +4,7 @@ slug: chase-sapphire-authorized-user-cost-and-benefits
 description: Authorized users are free on the Sapphire Preferred and $195 a year each on the Reserve, where they get their own lounge access but no extra credits.
 topic: chase
 cta: chase
-checked: 2026-11-21
+checked: 2027-01-01
 ---
 
 An authorized user costs nothing on the Sapphire Preferred and $195 a year each on the Sapphire Reserve. On both cards they earn points at the card's rates into the primary cardholder's balance; on the Reserve they also get their own airport lounge access, but not a second set of the card's credits.
@@ -29,7 +29,7 @@ This page is information, not financial advice.
 
 Chase's terms say an authorized user has the same charging privileges as the primary cardmember but is not financially responsible. The primary cardmember owes every dollar an authorized user spends.
 
-One Mile at a Time reports, for the Reserve:
+One Mile at a Time reported, for the Reserve, when read on November 21, 2026:
 
 - There is typically no credit check to add someone.
 - The card usually appears on the authorized user's own credit report, which can help build a history.
@@ -47,7 +47,7 @@ The main gain is lounge access when the authorized user travels without the prim
 
 ## What $195 does not buy
 
-No second set of credits. One Mile at a Time lists the travel credit, dining credit, The Edit credit and Global Entry credit as one per account. An authorized user's spending can use up those credits, but the totals do not grow. Whether an authorized user's card can trigger the StubHub, Lyft and Peloton credits is not confirmed.
+No second set of credits. One Mile at a Time lists the travel credit, dining credit, The Edit credit and Global Entry credit as one per account. An authorized user's spending can use up those credits, but the totals do not grow. Chase's terms, read January 1, 2027, count an authorized user's purchases toward the StubHub and Peloton credits. The $10 monthly Lyft credit goes to whoever adds the card to the Lyft app first, one credit per account each month.
 
 Whether Chase refunds part of the $195 when an authorized user is removed mid-year is not confirmed.
 
@@ -96,3 +96,4 @@ No. The credits are per account, and an authorized user's spending draws on the 
 - [Chase: DashPass terms for Sapphire and Sapphire Preferred](https://chase.com/digital/resources/terms-of-use/sapphire-doordash)
 - [The Points Guy: a college student as a Sapphire Preferred authorized user](https://thepointsguy.com/guide/reasons-why-college-student-authorized-user-chase-sapphire-preferred/)
 - [Chase: Sapphire Lounge access](https://www.chase.com/sapphire-cards/lounges)
+- [Chase: Sapphire Reserve card page, with the $195 fee](https://creditcards.chase.com/rewards-credit-cards/sapphire/reserve)
