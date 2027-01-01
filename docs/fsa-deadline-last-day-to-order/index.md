@@ -1,10 +1,10 @@
-# FSA deadline 2026: the last day to order online, store by store
+# Can you still use 2026 FSA money in 2027? March 15 and March 31
 
 Source: https://itsworththefee.com/fsa-deadline-last-day-to-order/
 Facts checked: 2026-12-22
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-If your FSA money expires on December 31, 2026, it is now too late for some online orders: at Walgreens the last day for an order paid with an FSA debit card was December 28. Target charges the card only once the order has shipped, so an order of the last days of December can be charged in January. Zenni charges it when the order is placed, and Warby Parker gives December 31 "at the very latest". The stores say so on their own pages, read December 22, 2026. Which day counts also depends on your plan: for 64 of the 75 plans and plan companies in the look-up below, the pages read do not say which day counts for an online order. For those it tells what is safe. What you take home from a shop is paid for and handed over on the same day.
+Yes, if your plan allows it. This is how it works for a health FSA whose plan year ended on December 31, 2026. With a grace period, which can run until March 15, 2027, new expenses can still be paid from the 2026 money. With a carryover, up to $680 of it moves into 2027. And what was bought or done by December 31 can often still be claimed until about March 31, 2027. A health FSA can have a grace period or a carryover, not both, and some have neither. The plan's own dates count: the look-up below covers 75 plans and plan companies.
 
 This page is information, not financial advice, and not tax advice. No link on it pays this site. Other pages here, some of them linked below, have referral links: the person who runs this site gets a bonus when somebody joins Rakuten or another cash back site through them.
 
@@ -95,29 +95,39 @@ This page is information, not financial advice, and not tax advice. No link on i
 
 For one plan and one store: https://itsworththefee.com/fsa-deadline-last-day-to-order/#plan
 
-## What each store says
+## Three things to ask your plan
 
-| Store | Last day it names | When it charges the card |
+1. **Until when can claims for 2026 be handed in?** This is the run-out period: more time for the paperwork, not for shopping. [Bank of America](https://healthaccounts.bankofamerica.com/en/grace-period), which runs such accounts, says it typically ends on March 31, and that money left after it is forfeited, unless the plan carries it over. Its FSA card cannot pay expenses of 2026 in that time, so a claim has to be filed for them.
+2. **Is there a grace period?** Then new expenses can still be paid from last year's money, until March 15, 2027 at the latest. At Bank of America the FSA card works for them.
+3. **Is there a carryover?** Then up to $680 of 2026 money moves into 2027, at some plans only for people who signed up again.
+
+With neither, only the claims for 2026 are left. What they do not use up is lost.
+
+## An order from December that was charged in January
+
+Some stores charge the card when the order is placed, others only once it has shipped. This is what they said for the end of 2026, read December 22, 2026:
+
+| Store | Last day it named for 2026 | When it charges the card |
 |---|---|---|
-| Walgreens | December 28 (passed) | Once the order has shipped |
+| Walgreens | December 28 | Once the order has shipped |
 | Target | None | Once the item has shipped |
 | CVS | None | Credit cards once the order has shipped; FSA cards: not stated |
 | Zenni | December 31 | When the order is placed |
-| FSA Store | None found for 2026 | When the order is placed |
+| FSA Store | None found | When the order is placed |
 | Warby Parker | December 31 | Not confirmed |
 
 More about each store:
 
-- **[Walgreens](https://www.walgreens.com/topic/store/fsa/shop_fsa.jsp):** the day is for orders paid with an FSA debit card, when the FSA money expires on December 31, 2026.
+- **[Walgreens](https://www.walgreens.com/topic/store/fsa/shop_fsa.jsp):** the day was for orders paid with an FSA debit card, when the FSA money expired on December 31, 2026.
 - **[Target](https://www.target.com/help/articles/orders-purchases/pre-authorization-charges):** the page is about debit and credit cards. Before the item ships there may be a hold for the whole order.
 - **[CVS](https://www.cvs.com/retail/help/help-subtopic-checkout):** an [order for pickup](https://www.cvs.com/content/store-pickup) is charged when it is picked up, after a hold.
-- **[Zenni](https://www.zennioptical.com/help/ordering-payment/payment-methods):** the day stands on its [home page](https://www.zennioptical.com/) as "by 12/31".
-- **[FSA Store](https://www.prnewswire.com/news-releases/get-the-facts-10-things-to-know-about-tax-free-flexible-spending-accounts-fsas-and-the-december-31-use-it-or-lose-it-deadline-from-fsa-store-302613039.html):** by its press release of November 12, 2025, a purchase had to be processed by the end of the day on December 31 to count for 2025. Igoe, a plan company that works with the shop, [says](https://www.goigoe.com/spending-account-participants/) that its FSA card is charged there when the order is placed, not when it ships. The shop [usually needs](https://help.fsastore.com/hc/en-us/articles/9361483197719-How-long-will-it-take-for-my-order-to-ship) 1 to 2 business days to send an order out.
-- **[Warby Parker](https://www.warbyparker.com/help/other/x99lPcCRRl-iMNKJDcVjrQ):** December 31 is the day "at the very latest". By then the order needs a valid prescription and, for glasses, usually the pupillary distance.
+- **[Zenni](https://www.zennioptical.com/help/ordering-payment/payment-methods):** the day stood on its [home page](https://www.zennioptical.com/) as "by 12/31".
+- **[FSA Store](https://www.prnewswire.com/news-releases/get-the-facts-10-things-to-know-about-tax-free-flexible-spending-accounts-fsas-and-the-december-31-use-it-or-lose-it-deadline-from-fsa-store-302613039.html):** by its press release of November 12, 2025, a purchase had to be processed by the end of the day on December 31 to count for 2025. Igoe, a plan company that works with the shop, [says](https://www.goigoe.com/spending-account-participants/) that its FSA card is charged there when the order is placed, not when it ships.
+- **[Warby Parker](https://www.warbyparker.com/help/other/x99lPcCRRl-iMNKJDcVjrQ):** December 31 was the day "at the very latest".
 
-"None" does not mean that December 31 is safe: where the card is charged at shipment, an order of December 30 can be charged in January. In a shop the question does not come up for anything you take home at once. Glasses ordered in a shop may be ready only later, so ask when the card is charged. The pages of Amazon and 1-800 Contacts could not be read for this answer.
+**For a grace period the question comes back in March.** Where the card is charged at shipment, an order of March 14 can be charged too late for March 15. Walgreens' page named no day for March when it was read on December 22, 2026.
 
-**Instacart goes by the day of delivery.** Its [help page](https://www.instacart.com/help/section/360011264411/11061318110740) says an FSA card is charged on the delivery date, and the receipt shows that day too. Its own example: an order placed on December 30 for delivery on January 2 comes out of January's benefits. So for money that expires on December 31, choose a delivery day in December.
+**Instacart goes by the day of delivery.** Its [help page](https://www.instacart.com/help/section/360011264411/11061318110740) says an FSA card is charged on the delivery date, and the receipt shows that day too. Its own example: an order placed on December 30 for delivery on January 2 comes out of January's benefits. So with a grace period, choose a delivery day by March 15.
 
 **Sephora takes no FSA cards.** Its own FAQ says so, as [Crates Health](https://www.crateshealth.com/blog/hsa-fsa-eligibility/sephora/) quoted it on November 20, 2026. You pay with your own card and send the receipt to your plan, so there the plan's rule alone decides which day counts. By the same article, whose publisher helps people get such letters, some creams and light masks also need a letter of medical necessity.
 
@@ -125,7 +135,7 @@ More about each store:
 
 By IRS rules an FSA pays for expenses incurred during the period it covers. Its proposed rules say that means when the care is provided, not when it is billed, charged or paid ([IRS bulletin 2007-39](https://www.irs.gov/irb/2007-39_IRB)). They name no day for an online order, and two tax firms give different days for products. One writes: "For products, it is the date you buy them" ([TS CPA](https://tscpatax.com/articles/health-fsa-year-end-deadline-2026), December 4, 2026). The other writes that the item has to be received within the plan year ([Elevated Tax Strategies](https://elevatedtaxstrategies.com/tax-planning/fsa-use-it-or-lose-it-deadline/), November 6, 2026).
 
-Plans differ as well. An order of December 30 that arrives on January 4 counts for 2026 at some of them, not at others:
+Plans differ as well:
 
 | The day that counts | Who says so (the links lead to the sources) |
 |---|---|
@@ -134,16 +144,11 @@ Plans differ as well. An order of December 30 that arrives on January 4 counts f
 | The day you receive it | [Benefit Allocation Systems](https://www.basusa.com/blog/question-of-the-week-purchase-date-vs-delivery-date-for-fsa-optical-expense/) (for glasses); [North Carolina](https://www.padmin.com/wp-content/uploads/2021/01/2026-NCFlex-FSA-Claims-Kit.pdf) (NCFlex: state agencies, universities, some community colleges and charter schools); [Oregon](https://www.oregon.gov/oha/PEBB/Documents/SPD-summary-plan-description.pdf) (state plan); [South Carolina](https://www.peba.sc.gov/sites/default/files/msa_faq.pdf) (MoneyPlus: state, school district and other public employees); [University of Arkansas System](https://benefits.uasys.edu/document/3317) (its employees) |
 | Two different days, in its own papers | [Inspira Financial](https://www.fscj.edu/docs/default-source/hr/benefits-2024/frequently-asked-questions-(faqs)---inspira-financial-fsa-vendor.pdf) |
 
-Public pages or guides of 75 FSA plans and plan companies were read on December 22, 2026: 4 name the day you buy or order, 1 names the day you pay, 5 name the day you receive it, 1 names two different days in its own papers, and for 64 the pages read do not say which day counts for an online order. At a plan company, your employer's plan has the last word. [Look up yours above](/fsa-deadline-last-day-to-order/#plan). Where nothing is stated, two questions settle it:
+Public pages or guides of 75 FSA plans and plan companies were read on December 22, 2026: 4 name the day you buy or order, 1 names the day you pay, 5 name the day you receive it, 1 names two different days in its own papers, and for 64 the pages read do not say which day counts for an online order. At a plan company, your employer's plan has the last word. [Look up yours above](/fsa-deadline-last-day-to-order/#plan), or ask. If it counts the order, an order placed on December 30 belongs to 2026 even if the card was charged in January. An FSA card may then have taken 2027 money: ask how to have that corrected. If it counts the charge or the delivery, the same order can belong to 2027.
 
-1. Which day counts: the order, the charge or the delivery?
-2. Does the plan have a carryover (see below) or a grace period, which can last until March 15, 2027? It can have one of the two, not both.
+## Did what was left roll over into 2027?
 
-With neither, money not spent by the last day is lost. Ask as well until when expenses of 2026 can be claimed.
-
-## Does what is left roll over into 2027?
-
-For 2026 the IRS allows up to $3,400 in a health FSA and, where the plan has a carryover, lets up to $680 of it move into 2027 ([IRS, amounts for 2026](https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2026-including-amendments-from-the-one-big-beautiful-bill)). For 2027 the limits are $3,500 and $700 ([Rev. Proc. 2026-35](https://www.irs.gov/pub/irs-drop/rp-26-35.pdf)). A plan can set lower ones.
+For 2026 the IRS allowed up to $3,400 in a health FSA and, where the plan has a carryover, lets up to $680 of it move into 2027 ([IRS, amounts for 2026](https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2026-including-amendments-from-the-one-big-beautiful-bill)). For 2027 the limits are $3,500 and $700 ([Rev. Proc. 2026-35](https://www.irs.gov/pub/irs-drop/rp-26-35.pdf)). A plan can set lower ones.
 
 Of 27 state and other public plans that move up to $660 or $680 into the next year, 5 do it only for people who sign up again, 8 also for those who do not, and 8 from a smallest amount on. For 6 more, and for 2 of these 8, the pages read do not settle whether a new sign-up is needed.
 
@@ -154,9 +159,9 @@ Of 27 state and other public plans that move up to $660 or $680 into the next ye
 | Moves if enough is left | [Kentucky](https://extranet.personnel.ky.gov/KEHP/2027BenefitsSelectionGuide.pdf) (from $50); [North Carolina](https://oshr.nc.gov/state-employee-resources/benefits/ncflex/fsa/health-care-fsa) (from $25); [Texas](https://tlc.texas.gov/docs/NEBG.pdf) (from $25; its year ends August 31); [University of Arkansas System](https://benefits.uasys.edu/document/3317) (from $50); [Washington](https://www.hca.wa.gov/employee-retiree-benefits/public-employees/flexible-spending-arrangements-fsas) (from $120, or signed up again); [Wisconsin](https://www.wisconsin.edu/ohrwd/benefits/spending-savings-accts/fsa/) (from $50, or signed up again) |
 | Moves if enough is left, but ask whether you have to sign up again | [Connecticut](https://carecompass.ct.gov/wp-content/uploads/2023/02/State-of-CT-2026_2027-Supplemental-Benefits-Guide-Accessible-081226.pdf) (from $25); [Ohio](https://dam.assets.ohio.gov/image/upload/das.ohio.gov/employee-relations/Benefits%20Administration/Flexible%20Spending%20Accounts/2026/FSA_-_HSA_-_Commuter_Benefits_Guide_2026_-_Interactive.pdf) (from $50) |
 
-## FSAFEDS: what federal employees can still do
+## FSAFEDS: claims for 2026
 
-FSAFEDS is the FSA program for federal employees (not at the Postal Service) and members of the uniformed services. Its first FSA card comes [with 2027](https://www.opm.gov/healthcare-insurance/open-season/agency-benefits-officers/housing-for-os-materials/2026-federal-benefits-open-season-highlights-for-plan-year-2027.pdf), so for 2026 money you pay yourself and send in the receipt. Its [plan document](https://www.opm.gov/healthcare-insurance/flexible-spending-accounts/reference-materials/fedflex2024.pdf), revised in December 2024, counts over-the-counter medicines and products on the day you pay for them. If a store charges your card only at shipment, that day can fall in January. Glasses and contact lenses are not named there: have them delivered by December 31. Up to $680 of a health care account moves into 2027, but only if you signed up for a 2027 account by December 14, paid in everything you chose for 2026 and still work for an agency that takes part. [Claims](https://www.opm.gov/healthcare-insurance/fastfacts/fsafeds.pdf) for 2026 have until April 30, 2027: time for the paperwork, not for buying.
+FSAFEDS is the FSA program for federal employees (not at the Postal Service) and members of the uniformed services. Its FSA card starts only [with 2027](https://www.opm.gov/healthcare-insurance/open-season/agency-benefits-officers/housing-for-os-materials/2026-federal-benefits-open-season-highlights-for-plan-year-2027.pdf), so expenses of 2026 are claimed with the receipt, until [April 30, 2027](https://www.opm.gov/healthcare-insurance/fastfacts/fsafeds.pdf). By its [plan document](https://www.opm.gov/healthcare-insurance/flexible-spending-accounts/reference-materials/fedflex2024.pdf), revised in December 2024, these are the over-the-counter medicines and products you paid for by December 31 and the care you had by then. If a store charged your December order only in January, the document does not say which of the two days is the day you paid: ask FSAFEDS before you give up the claim. Up to $680 left in a health care account moves into 2027, but only if you signed up for a 2027 account by December 14, paid in everything you chose for 2026 and still work for an agency that takes part.
 
 ## Does Rakuten pay cash back on an FSA order?
 
@@ -165,7 +170,7 @@ FSAFEDS is the FSA program for federal employees (not at the Postal Service) and
 - **At Target, mostly no.** Its pharmacy, over-the-counter medicine, optical items and household essentials are on Rakuten's list of what earns nothing there.
 - **In a shop, no.** Rakuten's help page lists FSA and HSA cards among those that cannot be linked for [in-store cash back](/rakuten-in-store-cash-back-how-it-works/).
 
-An order paid with your own card, and claimed from the FSA afterwards if the plan takes claims, is an ordinary order for a cash back site. At Walgreens the code FSA25 takes 25% off regular priced eligible items. That is worth more than 2% back, but a code Rakuten does not list may void the cash back, and with it a new member's $50 bonus. With money good beyond December 31, use the code if it still works, and start the bonus with another order.
+An order paid with your own card, and claimed from the FSA afterwards if the plan takes claims, is an ordinary order for a cash back site.
 
 ## What a $200 order brings somebody new to both sites
 
@@ -186,14 +191,14 @@ Prescriptions earn nothing at CVS and Walgreens through Rakuten, nor do COVID-19
 
 ## Quick answers
 
-**What if my item is out of stock and ships after the deadline?**
-Walgreens and Target charge the card once the order ships, so in January. FSA Store and Zenni charge when you order. If your plan counts the day you receive the item, or you cannot tell, buy something you can take home from a shop by December 31.
-
 **Does FSA money roll over from 2026 to 2027?**
 Up to $680 can, if your plan has a carryover and you stay in the job. At FSAFEDS, at the Postal Service and in Minnesota's state plan it moves only for people who signed up for 2027; in New York's, Iowa's and South Carolina's it moves for the others too.
 
-**Does Rakuten give cash back when you pay with an FSA card?**
-Online it is not confirmed: its terms for ten stores, read December 22, 2026, do not mention FSA cards. For in-store offers an FSA card cannot be linked.
+**What is the FSA grace period deadline in 2027?**
+March 15, 2027 at the latest, for a plan year that ended on December 31, 2026. Not every plan has a grace period, and a health FSA with a carryover cannot have one.
+
+**I ordered in December and the card was charged in January. Which year does it count for?**
+It depends on the plan: the day of the order, the charge or the delivery can count. Walgreens and Target charge the card only once the order has shipped.
 
 ## Sources
 
@@ -205,7 +210,6 @@ Online it is not confirmed: its terms for ten stores, read December 22, 2026, do
 - [Target: holds and charges on an online order](https://www.target.com/help/articles/orders-purchases/pre-authorization-charges)
 - [Zenni: FSA and HSA](https://www.zennioptical.com/help/ordering-payment/fsa-hsa)
 - [Zenni: payment methods, when the card is charged](https://www.zennioptical.com/help/ordering-payment/payment-methods) and [Zenni's home page](https://www.zennioptical.com/)
-- [FSA Store: how long an order takes to ship](https://help.fsastore.com/hc/en-us/articles/9361483197719-How-long-will-it-take-for-my-order-to-ship)
 - [FSA Store: press release of November 12, 2025, on when an order is processed](https://www.prnewswire.com/news-releases/get-the-facts-10-things-to-know-about-tax-free-flexible-spending-accounts-fsas-and-the-december-31-use-it-or-lose-it-deadline-from-fsa-store-302613039.html)
 - [Instacart: FSA and HSA cards, benefit periods and receipts](https://www.instacart.com/help/section/360011264411/11061318110740)
 - [Crates Health: Sephora and FSA cards](https://www.crateshealth.com/blog/hsa-fsa-eligibility/sephora/)
@@ -217,3 +221,5 @@ Online it is not confirmed: its terms for ten stores, read December 22, 2026, do
 - [Elevated Tax Strategies: FSA use it or lose it](https://elevatedtaxstrategies.com/tax-planning/fsa-use-it-or-lose-it-deadline/)
 - [IRS: amounts for tax year 2026](https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2026-including-amendments-from-the-one-big-beautiful-bill)
 - [Rakuten: FSA Store](https://www.rakuten.com/shop/fsastore)
+- [Bank of America: year-end spending rules for health accounts](https://healthaccounts.bankofamerica.com/en/grace-period)
+- [U.S. Office of Personnel Management: grace period for federal employees' accounts](https://www.opm.gov/frequently-asked-questions/insure-faq/flexible-spending-account/is-there-a-grace-period-for-fsafeds-what-does-that-mean/)

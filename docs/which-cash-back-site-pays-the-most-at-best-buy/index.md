@@ -1,7 +1,7 @@
 # Which cash back site pays the most at Best Buy? BeFrugal Up to 20%, Rakuten Up to 10% (December 31, 2026)
 
 Source: https://itsworththefee.com/which-cash-back-site-pays-the-most-at-best-buy/
-Facts checked: 2026-12-31
+Facts checked: 2027-01-01
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
 **Which cash back site pays the most at Best Buy?** On the morning of December 31, 2026, BeFrugal showed up to 20% at Best Buy, against up to 10% on Rakuten. Capital One Shopping showed 0.5% when last read, on December 14. "Up to" means the top rate on some product types only: at Best Buy the big-ticket items (laptops, desktops, Apple products, game consoles) are often excluded, so the headline rarely applies to the thing you came to buy. Read the terms on the day you buy.

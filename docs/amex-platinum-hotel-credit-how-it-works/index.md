@@ -85,7 +85,7 @@ Up to $600 per calendar year, split into up to $300 for January to June and up t
 Book a prepaid Fine Hotels + Resorts or Hotel Collection stay through Amex Travel and pay with the Platinum Card. The credit then posts to the statement.
 
 **Does a one-night stay count for the hotel credit?**
-At Fine Hotels + Resorts, yes, until the end of 2026. The Hotel Collection and Airbnb Luxe need two nights, and Fine Hotels + Resorts will too from January 1, 2027.
+Not anymore. Since January 1, 2027 a Fine Hotels + Resorts booking needs two nights, as The Hotel Collection and Airbnb Luxe already did. A one-night Fine Hotels + Resorts booking still counts if it was made and processed before 11:59 PM Central on December 31, 2026.
 
 ## Sources
 

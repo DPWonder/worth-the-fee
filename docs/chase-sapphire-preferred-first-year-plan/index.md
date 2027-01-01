@@ -4,7 +4,7 @@ Source: https://itsworththefee.com/chase-sapphire-preferred-first-year-plan/
 Facts checked: 2026-11-20
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-One step covers the fee: book a hotel stay of $100 or more through Chase Travel, and the card's yearly hotel credit returns up to $100 against the $95 annual fee. Everything else in the first year, such as the DoorDash promos, the Apple TV offer and the points you earn, is on top of that.
+One step covers the fee: book a hotel stay of $100 or more through Chase Travel, and the card's yearly hotel credit returns up to $100 against the $95 annual fee. Everything else in the first year, such as the DoorDash promos and the points you earn, is on top of that.
 
 This page is information, not financial advice.
 
@@ -16,7 +16,7 @@ This page is information, not financial advice.
 | 2. Meet the spending requirement with normal spending | The welcome offer shown when you applied | The public offer, read December 31, 2026, asks for $5,000 in the first 3 months |
 | 3. Activate DashPass | DashPass for 12 months (Chase states a $120 value) | Activate by 12/31/2029 |
 | 4. Use the DoorDash monthly promo, if you already order there | $10 off one non-restaurant order a month | Expires each month; non-restaurant orders only |
-| 5. Activate Apple TV | At least 12 months (Chase states a $180 value) | Activate by 12/31/2026 |
+| 5. Activate Apple TV | At least 12 months (Chase states a $180 value) | Was due by 12/31/2026; 2027 not confirmed |
 | 6. Pay a Global Entry, TSA PreCheck or NEXUS fee with the card | Up to $120 credit | Once every four years |
 | 7. Decide where the points go | 1 cent each or more | No deadline while the account is open |
 
@@ -44,7 +44,7 @@ Count these only if you would pay for the thing anyway.
 
 - **DashPass** lowers delivery fees. It has value only if you already order from DoorDash.
 - **The $10 monthly promo** is for non-restaurant orders, such as grocery or convenience. Twelve uses is $120 a year, but an unused month is lost.
-- **Apple TV** needs activation by December 31, 2026. Note when the free period ends.
+- **Apple TV** had to be activated by December 31, 2026. Whether the offer goes on in 2027 was not confirmed when this page was last checked.
 - **Global Entry:** pay the application fee with the card and the credit posts.
 
 The 10% anniversary points bonus that older guides mention was removed in June 2026.

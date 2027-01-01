@@ -4,7 +4,7 @@ Source: https://itsworththefee.com/chase-sapphire-reserve-the-edit-credit-how-it
 Facts checked: 2026-12-30
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-The Sapphire Reserve gives up to $250 back on a prepaid stay of two nights or more at a hotel in Chase's The Edit collection, on up to two separate bookings per calendar year, for $500 in total; what is left of 2026's $500 has to be booked by 11:59 PM ET on December 31, 2026 (Chase's terms, re-read December 30, 2026). The catches are the two-night minimum, the need to prepay, hotel prices that often run $500 a night or more, and the fact that one booking can never earn more than $250.
+The Sapphire Reserve gives up to $250 back on a prepaid stay of two nights or more at a hotel in Chase's The Edit collection, on up to two separate bookings per calendar year, for $500 in total; 2027's $500 runs to December 31, 2027 (Chase's terms, re-read December 30, 2026). The catches are the two-night minimum, the need to prepay, hotel prices that often run $500 a night or more, and the fact that one booking can never earn more than $250.
 
 This page is information, not financial advice. The Reserve's other credits are on [the full credits page](/chase-sapphire-reserve-credits-real-value/); this page covers only The Edit. Not a cardholder yet? The welcome bonus a referral page showed on December 2, 2026 (100,000 points after $6,000 of purchases in the first 3 months) is set out on [Chase Sapphire Reserve referral link, December 2026](/chase-sapphire-reserve-referral-link-december-2026/).
 
@@ -21,13 +21,9 @@ This page is information, not financial advice. The Reserve's other credits are 
 
 Before 2026 the credit was split by half-year.
 
-## Booked by December 31 for a stay in 2027: does it count?
-
-Chase's terms, read December 30, 2026, count the prepaid purchase and name no date for the stay. For The Edit, pay before 11:59 PM Eastern (8:59 PM Pacific) on December 31; a booking processed late can count for 2027's credit instead. The one-time $250 for select hotels takes purchases through December 31, 2026 and has no 2027 period. For that one a card guide, AskSebby, speaks of stays in 2026 (we saw this in a search result only), so ask Chase before you prepay.
-
 ## Vacation homes count from January 1, 2027
 
-Chase adds more than 10,000 vacation homes to The Edit on January 1, 2027, and the credit works on them: up to $250 back per prepaid stay of two nights or more, within the same $500 a year.
+Chase added more than 10,000 vacation homes to The Edit on January 1, 2027, and the credit works on them: up to $250 back per prepaid stay of two nights or more, within the same $500 a year.
 
 | | Two or three nights in a home | Four nights or more |
 |---|---|---|
@@ -75,7 +71,7 @@ If you would have paid $900 for that hotel anyway, the credit is worth the full 
 
 ## Stacking in 2026
 
-Through December 31, 2026, the Reserve also has a one-time credit of up to $250 for prepaid stays of two nights or more at selected brands in Chase Travel: IHG, Montage, Pendry, Omni, Virgin Hotels, Minor Hotels and Pan Pacific. The Points Guy reports both credits can apply to one reservation when a hotel qualifies for each. Upgraded Points describes that second credit as annual; the other sources say it is one-time and ends this year.
+Until December 31, 2026, the Reserve also had a one-time credit of up to $250 for prepaid stays of two nights or more at selected brands in Chase Travel: IHG, Montage, Pendry, Omni, Virgin Hotels, Minor Hotels and Pan Pacific. The Points Guy reports both credits can apply to one reservation when a hotel qualifies for each. Upgraded Points describes that second credit as annual; the other sources say it is one-time and ended with 2026.
 
 ## Who should skip it
 

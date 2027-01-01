@@ -1,7 +1,7 @@
 # Does Rakuten give cash back on a laptop from Dell, HP or Lenovo?
 
 Source: https://itsworththefee.com/rakuten-laptop-cash-back-dell-hp-lenovo/
-Facts checked: 2026-12-31
+Facts checked: 2027-01-01
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
 Yes, all three are listed. On December 31, 2026, Rakuten's morning headlines were Dell 2%, Lenovo 2% and HP up to 3%; HP's home desktops and laptops have a line of their own on its list, 1%. Lenovo is the one that moves: 15% on November 30 and 10% on December 14, 2026, and back at 2% within two days each time. Outlet stores, business stores, warranties and orders using an outside coupon code are mostly excluded.

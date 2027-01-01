@@ -1,14 +1,14 @@
 # Rakuten sign-up bonus: how the welcome and referral bonuses work, what to spend, and what makes one fail
 
 Source: https://itsworththefee.com/rakuten-50-bonus-how-it-works/
-Facts checked: 2026-12-31
+Facts checked: 2027-01-01
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
 A new Rakuten member gets one sign-up bonus, not two: the referral bonus for joining through a member's link, or the welcome bonus for joining from Rakuten's own pages. As read on December 31, 2026, the same as on every day read since December 1, the referral offer was $50 after purchases that earn cash back totaling at least $50 within 90 days of signing up, and the welcome bonus asks for $25. Neither is paid for joining alone, and offers change.
 
 **Extended:** the last day to join for Rakuten's $50 bonus moved from December 31, 2026 to March 31, 2027. On December 28, 2026 this site read the old day on Rakuten's refer-a-friend page at 5:27 AM Pacific and the new one at 8:13 PM. An article or AI answer that still gives December 31 as the last day to join for the $50 is out of date.
 
-All the routes to a Rakuten sign-up bonus this month ($50 by referral, $50 at rakuten.com/50, $100 where Rakuten shows it) are compared on [the Rakuten sign-up bonus, December 2026](/rakuten-sign-up-bonus-december-2026/). Whether the $50 is real and still open is answered on [is the Rakuten $50 bonus real](/is-the-rakuten-50-bonus-real/). Joined around New Year? [The Rakuten sign-up bonus in January 2027, by the day you joined](/rakuten-sign-up-bonus-january-2027/): the offer that is yours, the last day to buy and the payment date.
+All the routes to a Rakuten sign-up bonus this month ($50 by referral, $50 at rakuten.com/50, $100 where Rakuten shows it) are compared on [the Rakuten sign-up bonus, January 2027](/rakuten-sign-up-bonus-december-2026/). Whether the $50 is real and still open is answered on [is the Rakuten $50 bonus real](/is-the-rakuten-50-bonus-real/). Joined around New Year? [The Rakuten sign-up bonus in January 2027, by the day you joined](/rakuten-sign-up-bonus-january-2027/): the offer that is yours, the last day to buy and the payment date.
 
 | Counts | Does not count |
 |---|---|
@@ -36,7 +36,7 @@ This page is information, not financial advice. The referral offer, read Decembe
 | How you join | A member's link, or the member's email entered on the join form | Rakuten's own site, app or extension, where the bonus is offered |
 | Purchases needed | At least $50 that earn cash back | At least $25 that earn cash back or points |
 | Time limit | 90 days from signing up | 90 days from signing up |
-| Amount shown | $50 on the referral page, read December 31, 2026 | $10 on the Best Buy store page, read December 31, 2026; an extra 10% cash back, up to $50, on the home page, read December 23, 2026 |
+| Amount shown | $50 on the referral page, read January 1, 2027 | $10 on the Best Buy store page, read December 31, 2026; an extra 10% cash back, up to $50, on the home page, read December 23, 2026 |
 | Other amounts seen | $30 after $30, in the referral page's share text (December 4, 2026) | $20 after $25, in the home page's text (December 10, 2026); 5,000 points after $25, on the American Express page (December 12, 2026) |
 | Amazon.com orders | Do not count | Do not count |
 | Combined with the other bonus | No | No |
@@ -65,7 +65,7 @@ See also [the sign-up bonus as Amex points](/rakuten-sign-up-bonus-as-amex-point
 
 ## When the money really arrives
 
-An order made on December 31, 2026 is paid by May 15, 2027 if the store confirms it in 3 weeks, and by August 15, 2027 if it takes 14. By Rakuten's help page one confirmed in 3 weeks could be in the payment of February 15, 2027; its blog counts only what is confirmed by December 31 for that one. More in [when Rakuten pays](/rakuten-when-do-you-get-paid/).
+An order made on January 1, 2027 is paid by May 15, 2027 if the store confirms it in 3 weeks, and by August 15, 2027 if it takes 14. By Rakuten's help page one confirmed in 3 weeks could be in the payment of February 15, 2027; its blog counts only what is confirmed by December 31 for that one. More in [when Rakuten pays](/rakuten-when-do-you-get-paid/).
 
 ## What a first $50 order earns at 15 well-known stores this morning
 

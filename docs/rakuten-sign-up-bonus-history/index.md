@@ -1,23 +1,21 @@
-# Will the Rakuten $50 sign-up bonus go down in January 2027? History since 2020
+# Rakuten sign-up bonus history: is $50 the highest it has been?
 
 Source: https://itsworththefee.com/rakuten-sign-up-bonus-history/
-Facts checked: 2026-12-31
+Facts checked: 2027-01-01
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-Not by Rakuten's own terms: read on December 31, 2026, they name March 31, 2027 as the last day to join for the $50. The $50 has outlived its last day five times in a row, at the end of every quarter since September 2025, and no referral bonus in this record, which goes back to May 2020, has been higher. Read on December 31, 2026, a new member who joins through a member's link gets $50 after $50 of qualifying purchases within 90 days, and has to join by 11:59 PM Pacific time on March 31, 2027. Rakuten's page says a new member gets the bonus that was available on the day of signing up.
+Yes. $50 is the highest referral bonus for a new member in this record, which goes back to May 2020: $20 to $30 in 2020 and 2021, $40 nine times from May 2021 to April 2025, and $50 since September 2025. A separate $100 offer, which Rakuten shows to some new visitors only, asks for the browser extension and three purchases of $35 or more. Read on January 1, 2027, a new member who joins through a member's link gets $50 after $50 of qualifying purchases within 90 days, and has to join by 11:59 PM Pacific time on March 31, 2027. Rakuten's page says a new member gets the bonus that was available on the day of signing up.
 
 This page is information, not financial advice. The button on this page is this site's own Rakuten refer-a-friend link. If you join through it and qualify, the person who runs this site also gets a bonus from Rakuten.
 
-## Is $50 the highest it has been?
 
-Yes. $50 is the highest referral bonus for a new member in this record, which goes back to May 2020: $20 to $30 in 2020 and 2021, $40 nine times from May 2021 to April 2025, and $50 since September 2025. A separate $100 offer, which Rakuten shows to some new visitors only, asks for the browser extension and three purchases of $35 or more.
 
 ## Every dated amount since May 2020
 
 | When | New member got | After spending | Who dated it |
 |---|---|---|---|
 | December 28, 2026: extended to March 31, 2027 | $50 | $50 | Rakuten's own page, read by this site |
-| December 1, 2026 to December 31, 2026: read on 31 mornings | $50 | $50 | Rakuten's own page, read by this site |
+| December 1, 2026 to January 1, 2027: read on 32 mornings | $50 | $50 | Rakuten's own page, read by this site |
 | October 14, 2026: extended to December 31, 2026 | $50 | $50 | [Doctor of Credit](https://www.doctorofcredit.com/rakuten-50-5000-referral-bonus-highest-ever/) |
 | October 2, 2026: extended to December 31, 2026 | $50 | $50 | [Frequent Miler](https://frequentmiler.com/rakuten-best-ever-5k-membership-rewards-50-referral-bonus-for-both-sides/) |
 | September 26, 2026: last day September 30, 2026 | $50 | $50 | [Deep Arrival](https://deeparrival.com/news/rakuten-50-dollar-new-member-bonus-september-2026/) |
@@ -45,7 +43,7 @@ Yes. $50 is the highest referral bonus for a new member in this record, which go
 | July 23, 2020 | $30 | $30 | [Doctor of Credit](https://www.doctorofcredit.com/rakuten-ebates-refer-a-friend-you-both-get-a-30-3000-membership-rewards-bonus/) |
 | May 2, 2020: last day May 11, 2020 | $30 | $30 | [Doctor of Credit](https://www.doctorofcredit.com/rakuten-ebates-refer-a-friend-you-both-get-a-30-3000-membership-rewards-bonus/) |
 
-The top of the table is this site's own reading: Rakuten's refer-a-friend page has been read on 31 mornings since December 1, 2026, and it was $50 on every one of them. The older rows are the days other sites reported an offer, which is not always its first day. Between those spells the amount was lower. The same table is kept as a plain file [on GitHub](https://github.com/DPWonder/rakuten-sign-up-bonus), updated by itself after each reading. Doctor of Credit's 2020 post gives $10 as the new member's standard amount at that time, and Travel Binger wrote in July 2026 that earlier referral offers typically ranged from $30 to $40.
+The top of the table is this site's own reading: Rakuten's refer-a-friend page has been read on 32 mornings since December 1, 2026, and it was $50 on every one of them. The older rows are the days other sites reported an offer, which is not always its first day. Between those spells the amount was lower. The same table is kept as a plain file [on GitHub](https://github.com/DPWonder/rakuten-sign-up-bonus), updated by itself after each reading. Doctor of Credit's 2020 post gives $10 as the new member's standard amount at that time, and Travel Binger wrote in July 2026 that earlier referral offers typically ranged from $30 to $40.
 
 ## Is it worth waiting for a higher bonus?
 
@@ -53,7 +51,7 @@ Nothing in this record has paid a new member more than today's $50. Three things
 
 - **The $40 came back every spring and every November.** The nine dates are May 2021, November 2021, May 2022, November 2022, May 2023, November 2023, April 2024, November 2024 and April 2025. Where both the first and the last day were given, the offer ran 8 or 9 days. In those years, someone who joined a month early could miss $10.
 - **The $50 broke that pattern.** It arrived in September 2025, outside both seasons. The Points Guy's article shows $30 rewards dated as late as August 23, 2025, so the amount rose after that. Reports dated in each of the five quarters since then show the same $50.
-- **Its last day has moved before.** The $50 has outlived five last days in a row, one at the end of each quarter: September 30, 2025, December 31, 2025, March 31, 2026, June 30, 2026 and September 30, 2026 all passed, and it was still on offer afterward. On October 1, 2026 Rakuten's page still showed the $50 above terms that had ended the day before; the extension was reported on October 2, and the new period in the terms began on October 1. That is what happened, not a promise. Rakuten can change or end the offer.
+- **Its last day has moved before.** The $50 has outlived six last days in a row, one at the end of each quarter: September 30, 2025, December 31, 2025, March 31, 2026, June 30, 2026, September 30, 2026 and December 31, 2026 all passed, and it was still on offer afterward. On October 1, 2026 Rakuten's page still showed the $50 above terms that had ended the day before; the extension was reported on October 2, and the new period in the terms began on October 1. That is what happened, not a promise. Rakuten can change or end the offer.
 
 What Rakuten will pay after the last day it names is not known until its page shows it. This page takes the new amount the same morning.
 
@@ -70,7 +68,7 @@ An example: an online order placed on December 21, 2026 would be confirmed betwe
 
 | Offer | New member gets | What it asks | Extension needed |
 |---|---|---|---|
-| A member's link (Rakuten's referral page, read December 31, 2026) | $50 | $50 of purchases in 90 days | No |
+| A member's link (Rakuten's referral page, read January 1, 2027) | $50 | $50 of purchases in 90 days | No |
 | Rakuten's own page, rakuten.com/50, read December 31, 2026 | $50 | 3 purchases of $25 or more in 30 days | Yes |
 | Rakuten's $100 offer, only where Rakuten shows it, read December 23, 2026 | $100 | 3 purchases of $35 or more in 45 days | Yes |
 | Joining from a Rakuten store page, no link (Best Buy's page, read December 31, 2026) | $10 | $25 of purchases in 90 days, by its terms read December 23, 2026 | No |

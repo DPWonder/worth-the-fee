@@ -1,14 +1,14 @@
 # Christmas 2026 order-by dates by store, with today's Rakuten cash back
 
 Source: https://itsworththefee.com/christmas-order-by-dates-2026-by-store/
-Facts checked: 2026-12-31
+Facts checked: 2027-01-01
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
 The last order times before Christmas 2026 have passed. As read on the stores' own pages on December 23, they were: at Best Buy 10:30 a.m. CST on December 23 for free next-day delivery on select gifts, 12 p.m. local time on December 24 for same-day delivery on select gifts, and 5 p.m. that day for store pickup; at Walmart 12 p.m. local time on December 24 for same-day pickup and delivery, and 4 p.m. for Express Delivery. Target had Order Pickup, Drive Up and Same-Day Delivery up to Christmas Eve. The USPS send-by dates were December 17, 18 and 19. Below, each time is listed only if this site read it on the store's or the carrier's own website, next to that store's Rakuten cash back rate of December 31, 2026.
 
 This page is information, not financial advice. Stores change cut-offs as the day gets close, so the date in the store's own checkout is the one that counts, and so is the rate on the store's Rakuten page when you buy. Every store's rate today: [Rakuten cash back rates today, by store](/rakuten-cash-back-rates-today-by-store/). Buying at Best Buy: Rakuten, BeFrugal and Capital One Shopping side by side, day by day, on [which cash back site pays the most at Best Buy](/which-cash-back-site-pays-the-most-at-best-buy/).
 
-New to Rakuten: an order that earns cash back is also the kind of purchase its $50 new-member bonus asks for, $50 in total within 90 days of joining, as read on December 31, 2026. Purchase by purchase: [what counts as a qualifying purchase for the Rakuten $50 bonus](/rakuten-bonus-qualifying-purchase-what-counts/).
+New to Rakuten: an order that earns cash back is also the kind of purchase its $50 new-member bonus asks for, $50 in total within 90 days of joining, as read on January 1, 2027. Purchase by purchase: [what counts as a qualifying purchase for the Rakuten $50 bonus](/rakuten-bonus-qualifying-purchase-what-counts/).
 
 ## Stores: what their own sites say
 

@@ -4,27 +4,13 @@ Source: https://itsworththefee.com/chase-sapphire-reserve-credits-real-value/
 Facts checked: 2026-12-08
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-Four Sapphire Reserve credits run out on December 31, 2026: dining (up to $150), StubHub ($150), what is left of The Edit's $500, and the one-time $250 for select hotels. Unused amounts do not carry over; the $300 travel credit follows your account anniversary instead.
-
 At face value the Sapphire Reserve's recurring credits add up to about $2,384 a year against a $795 fee, before counting the DashPass membership and the Global Entry credit. Count only what you would have paid for anyway and most people land far lower, often between $300 and $900, so the card pays for itself only for those who already spend in several of its categories. Read from Chase's terms on December 8, 2026.
 
 This page is information, not financial advice.
 
-## Which Sapphire Reserve credits run out on December 31, 2026?
-
-For dining, StubHub and The Edit the period ends at 11:59 PM Eastern on its last day; for the others Chase's terms name no hour. Nothing carries over.
-
-- **Dining, up to $150 (July to December).** At Exclusive Tables restaurants on OpenTable. A meal the restaurant processes late can count for January. [How the dining credit works](/chase-sapphire-reserve-dining-credit-how-it-works/).
-- **StubHub and viagogo, up to $150 (July to December).** Activate it before you buy; gift cards do not count. [How the StubHub credit works](/chase-sapphire-reserve-stubhub-credit-how-it-works/).
-- **The Edit hotels, what is left of $500 (all of 2026).** Up to $250 per prepaid booking of two nights or more. [How The Edit credit works](/chase-sapphire-reserve-the-edit-credit-how-it-works/).
-- **Select hotels in Chase Travel, up to $250 (2026 only).** A one-time credit for prepaid stays with IHG, Montage, Pendry, Omni, Virgin Hotels, Minor Hotels and Pan Pacific.
-- **DoorDash $35, Lyft $10 and Peloton $10 (December).** The next month's amounts start on January 1.
-
-The $300 travel credit is different: it follows your account anniversary, not the calendar. [What the travel credit covers](/chase-sapphire-reserve-300-travel-credit-what-counts/). Buying something only to use up a credit is still spending.
-
 ## Bought on the last day, posted in the next period: which credit does it use?
 
-Chase does not promise the old one. Its offer terms, read December 28, 2026, say that a delay in processing can move a purchase to the next period for the dining, StubHub and The Edit credits. For the $300 travel credit the day the charge posts decides, and that year turns after your account anniversary, not on December 31. For the one-time $250 hotel credit the terms ask for purchases made by December 31, 2026 and do not mention late charges; no later period can catch one, so book that one first. No safe last day is named. Buy as early as you can: in the last days nobody can promise you the old credit.
+Chase does not promise the old one. Its offer terms, read December 28, 2026, say that a delay in processing can move a purchase to the next period for the dining, StubHub and The Edit credits. For the $300 travel credit the day the charge posts decides, and that year turns after your account anniversary, not on December 31. No safe last day is named. Buy as early as you can: in the last days nobody can promise you the old credit.
 
 ## Every credit, with amount and cadence
 
@@ -41,7 +27,7 @@ Chase does not promise the old one. Its offer terms, read December 28, 2026, say
 | Apple TV and Apple Music | Chase's stated value $324 | Yearly | Activate by 6/22/2027 |
 | Global Entry, TSA PreCheck or NEXUS | Up to $120 | Once every four years | About $30 a year |
 
-Chase's offer terms, read December 8, 2026, also list a one-time credit of up to $250 in calendar year 2026 for stays booked through Chase Travel at select hotels (IHG, Montage, Pendry, Omni, Virgin Hotels, Minor Hotels and Pan Pacific), for purchases made January 1 through December 31, 2026. It is left out of the totals here because it ends this year.
+Chase's offer terms, read December 8, 2026, also list a one-time credit of up to $250 in calendar year 2026 for stays booked through Chase Travel at select hotels (IHG, Montage, Pendry, Omni, Virgin Hotels, Minor Hotels and Pan Pacific), for purchases made January 1 through December 31, 2026. It is left out of the totals here because it ended with 2026.
 
 ## Why face value is the wrong number
 
@@ -87,7 +73,7 @@ Points and [airport lounge access](/chase-sapphire-reserve-lounge-access/) are s
 ## Quick answers
 
 **Do the credits roll over if I miss one?**
-No. Monthly and half-year credits expire at the end of each period. As read in Chase's terms on December 8, 2026, the July to December $150 dining and $150 StubHub credits and what is left of The Edit's 2026 $500 end December 31, 2026.
+No. Monthly and half-year credits expire at the end of each period. As read in Chase's terms on December 8, 2026, the July to December $150 dining and $150 StubHub credits and what was left of The Edit's 2026 $500 ended December 31, 2026.
 
 **Does the $300 travel credit alone justify the fee?**
 No. It brings the cost down to $495. The remaining credits, points and lounges have to cover that.

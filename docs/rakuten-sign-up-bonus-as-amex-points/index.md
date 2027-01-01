@@ -108,7 +108,7 @@ Rakuten's rate is 1 point per cent, so 100 points per dollar. Bonus amounts chan
 **Do I have to switch to points before my first purchase?**
 Rakuten sets no deadline, but sources disagree on later switches. Linking at sign-up avoids the question.
 
-Comparing the bonus routes before you join: see [Rakuten sign-up bonus, December 2026](/rakuten-sign-up-bonus-december-2026/), which sets the referral $50, Rakuten's own $50 page and the no-referral $10 side by side.
+Comparing the bonus routes before you join: see [Rakuten sign-up bonus, January 2027](/rakuten-sign-up-bonus-december-2026/), which sets the referral $50, Rakuten's own $50 page and the no-referral $10 side by side.
 
 ## Sources
 

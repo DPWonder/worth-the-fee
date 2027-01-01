@@ -27,7 +27,7 @@ On November 20, 2026, Amex Travel listed 25 Fine Hotels + Resorts properties in 
 The Platinum Card gives up to $300 back each half-year, up to $600 per calendar year, on prepaid Fine Hotels + Resorts bookings made through Amex Travel and paid with the card.
 
 - One stay in one half of the year uses one $300 credit.
-- From January 1, 2027, a Fine Hotels + Resorts booking needs at least two nights to earn the credit. Until then one night qualifies.
+- Since January 1, 2027, a Fine Hotels + Resorts booking needs at least two nights to earn the credit.
 - Only "Book and Pay Today" earns the credit and 5 points per dollar. "Book and Pay at Check-in" does not.
 
 ## What it adds up to on a short stay

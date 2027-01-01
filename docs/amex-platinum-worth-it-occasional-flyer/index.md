@@ -32,7 +32,7 @@ These are the credits that fit a person who takes a few trips a year:
 
 | Credit | Amount per year | Catch |
 |---|---|---|
-| Hotel credit | Up to $600 ($300 each half-year) | Prepaid stays at Fine Hotels + Resorts or The Hotel Collection, booked through Amex Travel; two-night minimum for The Hotel Collection now and for both programs from January 1, 2027 |
+| Hotel credit | Up to $600 ($300 each half-year) | Prepaid stays at Fine Hotels + Resorts or The Hotel Collection, booked through Amex Travel; two-night minimum, since January 1, 2027 for both programs |
 | Airline fee credit | Up to $200 | One airline you pick; fees like checked bags, not tickets |
 | Uber Cash | Up to $200 | $15 a month, plus $20 extra in December |
 | Digital entertainment | Up to $300 | $25 a month, enrollment required |
@@ -47,10 +47,6 @@ A person who uses the full hotel credit, the airline credit, Uber Cash and the s
 - You do not want to track monthly and quarterly credits. Unused pieces do not roll over.
 - You mostly want points on everyday spending. Outside flights and prepaid hotels, the card earns 1 point per dollar.
 - You fly one airline and mainly want free checked bags. An airline card such as the Delta SkyMiles Gold ($0 the first year, then $150) gives a free first checked bag on Delta for far less.
-
-## Open it in December or wait until January?
-
-December pays only if you would use some of its credits by December 31 anyway. Read on Amex's own page on December 23, 2026, six of them run by month, quarter, half-year or calendar year and start again on January 1: hotel $300, airline fees $200, Resy $100, lululemon $75, Uber Cash $35 and streaming $25, at most $735 more for 2026. You need the card number in time, and Amex promises an instant one only to eligible applicants. Your own figure is in this site's annual fee calculator, linked on this page.
 
 ## About the welcome offer
 

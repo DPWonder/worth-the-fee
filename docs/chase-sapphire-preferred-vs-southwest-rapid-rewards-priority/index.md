@@ -70,7 +70,7 @@ The Priority earns more Southwest points. Chase points can do more: they move to
 - **Family or group on one reservation:** a Southwest card. One trip for four saves $360 in bag fees.
 - **Wants a seat picked at booking or more legroom:** the Priority. The Plus and Premier open seat selection only within 48 hours of departure.
 - **Carry-on only, a few Southwest flights a year:** the Preferred. Without bags the Priority's $229 has to come back from 7,500 points and seat selection.
-- **Working toward the Companion Pass:** a Southwest card. Each one adds 10,000 qualifying points a year toward the 135,000 needed, and card spending counts. New rules start January 1, 2027.
+- **Working toward the Companion Pass:** a Southwest card, but it takes more spending than before. Since January 1, 2027, each $1 on the card counts as 1 qualifying point. Three Companion Pass trips take 95,000 points or 75 one-way flights in a year; unlimited trips take 140,000 points or 100 flights. Welcome bonuses, referral bonuses and anniversary points no longer count (Southwest's own page, read December 30, 2026).
 - **Flies several airlines or wants trip insurance:** the Preferred, for its [travel insurance](/chase-sapphire-preferred-travel-insurance/) and wider partners.
 
 Whether points moved from Chase to Southwest count toward the Companion Pass is not confirmed in the sources read.

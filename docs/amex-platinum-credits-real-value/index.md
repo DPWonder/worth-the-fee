@@ -4,25 +4,9 @@ Source: https://itsworththefee.com/amex-platinum-credits-real-value/
 Facts checked: 2026-12-06
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-Six Amex Platinum credits have a part that runs out on December 31, 2026: hotel (up to $300), airline fees ($200), Resy ($100), lululemon ($75), Uber Cash ($35) and streaming ($25). Unused amounts do not roll over; the next ones start on January 1.
-
 The 11 main yearly credits on the Amex Platinum add up to $2,994 on paper, against an annual fee of $895. What they are worth to you is smaller: only the credits for things you would have bought anyway count, and for many people that is a few hundred dollars to about $1,300.
 
 This page is information, not financial advice. Thinking of applying? What a referral link showed on December 2, 2026 (worded "as high as 175,000" points after $12,000 of purchases in six months, with an $895 annual fee; Amex shows you your own number first) is on [Amex Platinum referral link, December 2026](/amex-platinum-referral-link-december-2026/).
-
-## Which Amex Platinum credits run out on December 31, 2026?
-
-What is left of each of these is lost after December 31. Most need enrollment first.
-
-- **Hotel, up to $300 (July to December).** The booking counts, not the stay; it must be processed before 11:59 PM Central on December 31. A one-night Fine Hotels + Resorts booking still earns it until December 31. [How the hotel credit works](/amex-platinum-hotel-credit-how-it-works/).
-- **Airline fees, up to $200 (all of 2026).** Bags, seats and similar fees on the one airline you picked, not tickets. [What counts](/amex-platinum-airline-fee-credit-what-counts/).
-- **Resy, up to $100 (October to December).** Pay at an eligible US restaurant; no booking is needed. [How the Resy credit works](/amex-platinum-resy-credit-how-it-works/).
-- **lululemon, up to $75 (October to December).** The date the store sends to Amex counts. An online order can be charged later and then count for January. [How the lululemon credit works](/amex-platinum-lululemon-credit-how-it-works/).
-- **Uber Cash, $35 (December).** It ends at 11:59 PM Hawaii time and also pays for Uber Eats. [How Uber Cash works](/amex-platinum-uber-credit-worth-it/).
-- **Streaming, up to $25 (December).** For the services on Amex's list that you already pay for. [Which ones count](/amex-platinum-digital-entertainment-credit-what-counts/).
-- **Equinox up to $300, CLEAR+ up to $219 and Uber One up to $120 (all of 2026).** Only for a membership charged to the card this year.
-
-The Oura credit of up to $200 also runs by calendar year, as AskSebby and AwardWallet describe it; Upgraded Points names no date. Buying something only to use up a credit is still spending.
 
 ## Bought on the last day, posted in the next period: which credit does it use?
 

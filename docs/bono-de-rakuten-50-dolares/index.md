@@ -1,10 +1,10 @@
 # ¿Es real el bono de $50 de Rakuten? Sí, y vence el 31 de marzo de 2027
 
 Fuente: https://itsworththefee.com/bono-de-rakuten-50-dolares/
-Oferta consultada: 2026-12-31. Otros datos: 2026-12-23
+Oferta consultada: 2027-01-01. Otros datos: 2026-12-23
 Editor: Worth the Fee (independiente; esta página tiene un enlace de referido, señalado)
 
-Sí, el bono de $50 de Rakuten es real y la oferta sigue abierta: puedes unirte hasta el 31 de marzo de 2027, según las condiciones de Rakuten, consultadas el 31 de diciembre de 2026. No te lo dan solo por registrarte: es para miembros nuevos en Estados Unidos que se unen con el enlace de otro miembro y juntan $50 en compras que califican (las que dan cash back, o reembolso en efectivo) dentro de 90 días. El registro en Rakuten está en inglés, y muchas tiendas también; más abajo tienes [una tabla con las palabras que vas a ver](#palabras). El dinero tarda: primero la tienda confirma la compra, lo que suele tardar de 3 a 14 semanas, y después el bono sale con uno de los cuatro pagos del año (15 de febrero, 15 de mayo, 15 de agosto o 15 de noviembre).
+Sí, el bono de $50 de Rakuten es real y la oferta sigue abierta: puedes unirte hasta el 31 de marzo de 2027, según las condiciones de Rakuten, consultadas el 1 de enero de 2027. No te lo dan solo por registrarte: es para miembros nuevos en Estados Unidos que se unen con el enlace de otro miembro y juntan $50 en compras que califican (las que dan cash back, o reembolso en efectivo) dentro de 90 días. El registro en Rakuten está en inglés, y muchas tiendas también; más abajo tienes [una tabla con las palabras que vas a ver](#palabras). El dinero tarda: primero la tienda confirma la compra, lo que suele tardar de 3 a 14 semanas, y después el bono sale con uno de los cuatro pagos del año (15 de febrero, 15 de mayo, 15 de agosto o 15 de noviembre).
 
 **Fecha nueva:** el 28 de diciembre de 2026, a las 5:27 a. m. (hora del Pacífico), la página de Rakuten todavía decía 31 de diciembre de 2026; a las 8:13 p. m. ya decía 31 de marzo de 2027. Si un artículo o un asistente de IA todavía te dice que la oferta termina el 31 de diciembre de 2026, esa información es vieja.
 
@@ -20,9 +20,9 @@ El botón de esta página es nuestro propio enlace de referido: si te unes con �
 
 ## Hasta cuándo puedes unirte
 
-Hasta las 11:59 p. m., hora del Pacífico, del 31 de marzo de 2027, según las condiciones de Rakuten, consultadas el 31 de diciembre de 2026. Es la fecha para unirte, no para comprar: los 90 días empiezan a contar cuando te unes. Rakuten no aclara si el día en que te unes cuenta. Para ir a lo seguro, cuéntalo como el día 1: si te unes el 31 de diciembre de 2026, haz tus compras a más tardar el 30 de marzo de 2027.
+Hasta las 11:59 p. m., hora del Pacífico, del 31 de marzo de 2027, según las condiciones de Rakuten, consultadas el 1 de enero de 2027. Es la fecha para unirte, no para comprar: los 90 días empiezan a contar cuando te unes. Rakuten no aclara si el día en que te unes cuenta. Para ir a lo seguro, cuéntalo como el día 1: si te unes el 1 de enero de 2027, haz tus compras a más tardar el 31 de marzo de 2027.
 
-Desde septiembre de 2025 han pasado cinco fechas límite seguidas, y la oferta de $50 siguió después de cada una. La siguiente, el 31 de diciembre de 2026, Rakuten la cambió antes de que llegara. Eso no garantiza que la próxima vez pase lo mismo. Rakuten puede cambiar o cancelar la oferta en cualquier momento. Te toca el bono que esté vigente el día en que te registras.
+Desde septiembre de 2025 han pasado seis fechas límite seguidas, y la oferta de $50 siguió después de cada una. Eso no garantiza que la próxima vez pase lo mismo. Rakuten puede cambiar o cancelar la oferta en cualquier momento. Te toca el bono que esté vigente el día en que te registras.
 
 ## Cuándo te pagan
 
@@ -33,7 +33,7 @@ Desde septiembre de 2025 han pasado cinco fechas límite seguidas, y la oferta d
 | Sale el pago | El siguiente 15 de febrero, 15 de mayo, 15 de agosto o 15 de noviembre |
 | Saldo mínimo para cobrar | $5 |
 
-Por ejemplo, si compras el 31 de diciembre de 2026, el bono sale a más tardar el 15 de mayo de 2027 si la tienda confirma en 3 semanas, y el 15 de agosto de 2027 si tarda 14. Según la página de ayuda de Rakuten, un pedido confirmado en 3 semanas podría entrar en el pago del 15 de febrero de 2027; según su blog, en ese pago solo entra lo confirmado hasta el 31 de diciembre de 2026. No está confirmado que Rakuten pague un bono de referido antes de esas fechas. Elige en tu cuenta cómo quieres cobrar: PayPal y cheque piden una dirección postal.
+Por ejemplo, si compras el 1 de enero de 2027, el bono sale a más tardar el 15 de mayo de 2027 si la tienda confirma en 3 semanas, y el 15 de agosto de 2027 si tarda 14. Según la página de ayuda de Rakuten, un pedido confirmado en 3 semanas podría entrar en el pago del 15 de febrero de 2027; según su blog, en ese pago solo entra lo confirmado hasta el 31 de diciembre de 2026. No está confirmado que Rakuten pague un bono de referido antes de esas fechas. Elige en tu cuenta cómo quieres cobrar: PayPal y cheque piden una dirección postal.
 
 ## Qué compras no cuentan
 
@@ -49,7 +49,7 @@ Un cupón que no aparece en Rakuten, otra extensión de cupones, un bloqueador d
 
 | Dónde te registras | Bono | Qué piden |
 |---|---|---|
-| Con el enlace de un miembro (oferta consultada el 31 de diciembre de 2026) | $50 | Juntar $50 en compras que califican dentro de 90 días. No hace falta instalar la extensión |
+| Con el enlace de un miembro (oferta consultada el 1 de enero de 2027) | $50 | Juntar $50 en compras que califican dentro de 90 días. No hace falta instalar la extensión |
 | En rakuten.com/50 (oferta consultada el 31 de diciembre de 2026) | $50 | Instalar la extensión y hacer 3 compras que califican, de $25 o más cada una, en 30 días (su centro de ayuda dice 45) |
 | En las páginas de tiendas de Rakuten, sin enlace (oferta consultada el 31 de diciembre de 2026) | $10 | Juntar $25 en compras que califican dentro de 90 días |
 | Solo si Rakuten te la muestra (oferta consultada el 23 de diciembre de 2026) | $100 | Instalar la extensión y hacer 3 compras que califican, de $35 o más cada una, en 45 días |

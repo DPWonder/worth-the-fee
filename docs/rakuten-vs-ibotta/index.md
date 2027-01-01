@@ -8,7 +8,7 @@ As read on December 2, 2026, Rakuten pays a percentage of an order you start fro
 
 This page is information, not financial advice. Every figure below was read on each company's own pages on December 2, 2026; Rakuten rates are this site's own readings of Rakuten's store pages that day. For this morning's rates see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
-New to Rakuten: when checked on December 31, 2026, Rakuten's referral offer was a $50 bonus after you join and spend $50 on qualifying purchases within 90 days. The terms on Rakuten's refer-a-friend page, read December 31, 2026, give 11:59 PM Pacific on March 31, 2027 as the last moment to join.
+New to Rakuten: when checked on January 1, 2027, Rakuten's referral offer was a $50 bonus after you join and spend $50 on qualifying purchases within 90 days. The terms on Rakuten's refer-a-friend page, read January 1, 2027, give 11:59 PM Pacific on March 31, 2027 as the last moment to join.
 
 ## Side by side
 

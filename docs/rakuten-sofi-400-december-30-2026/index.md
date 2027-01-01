@@ -49,7 +49,7 @@ Not confirmed: whether moving your own money in first, when you open the account
 
 As quoted on Rakuten's page on December 29, SoFi adds up the deposits of 25 days, starting with the first one: at least $1,000 brings $50, at least $5,000 brings $400. It is for people who never had direct deposit at SoFi. Rakuten's 45 days start with your click, SoFi's 25 days with the first deposit. Points Path writes that both bonuses can be earned; the terms we read do not say so.
 
-**Do not count on SoFi's bonus before you have asked.** SoFi's own offer page, read on December 29, says the first deposit must reach SoFi on or before December 31, 2026. A few lines further down it says the promotion is open until December 31, 2027, the only day Rakuten's page gives. Rakuten's page, read on December 31, 2026, had "ENDS TODAY" over the deal that names SoFi's own $400. If the first line holds, pay that arrives in January is too late for SoFi's bonus. Rakuten's 45 days do not depend on it.
+**Do not count on SoFi's bonus before you have asked.** SoFi's own offer page, read on December 29, asked for the first deposit to reach SoFi before the end of 2026. A few lines further down it said the promotion is open until December 31, 2027, the only day Rakuten's page gives. Rakuten's page, read on December 31, 2026, had "ENDS TODAY" over the deal that names SoFi's own $400. If the first line holds, pay that arrives in January is too late for SoFi's bonus. Rakuten's 45 days do not depend on it.
 
 A bonus for opening a bank account is [generally taxable income](/are-credit-card-welcome-bonuses-taxable/).
 

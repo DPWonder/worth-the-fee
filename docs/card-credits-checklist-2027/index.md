@@ -1,42 +1,16 @@
-# Amex and Sapphire Reserve credits that expire December 31, 2026
+# When Amex Platinum, Gold and Reserve credits reset in 2027
 
 Source: https://itsworththefee.com/card-credits-checklist-2027/
 Facts checked: 2026-12-30
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-Unused Amex Platinum, Amex Gold and Sapphire Reserve credits expire on Thursday, December 31, 2026, but not all at one hour. Amex Platinum: hotel (up to $300, processed before 11:59 PM Central), Uber Cash ($35, until 11:59 PM Hawaii time), airline fees ($200), Resy ($100), lululemon ($75), streaming ($25). Amex Gold: Uber Cash ($10, until 11:59 PM Hawaii time), Resy ($50), dining ($10), Dunkin' ($7). Sapphire Reserve, until 11:59 PM Eastern: dining ($150), StubHub ($150) and The Edit (what is left of $500). The Reserve's one-time $250 for select hotels does not come back; the others start again January 1.
+By their terms, these credits started again on January 1, 2027. Amex Platinum: Uber Cash ($15), streaming ($25), Resy ($100), lululemon ($75), hotel ($300), airline fees ($200), CLEAR+ ($219), Uber One ($120), Equinox ($300). Amex Gold: Uber Cash ($10), dining ($10), Dunkin' ($7), Resy ($50). Sapphire Reserve: DoorDash ($35), Lyft ($10), Peloton ($10), dining ($150), StubHub ($150), The Edit hotels ($500). The Reserve's $300 travel credit follows your account anniversary instead.
 
-Most Amex Platinum, Amex Gold and Sapphire Reserve credits reset on January 1, 2027. The first monthly ones end January 31, quarterly ones March 31, half-year ones June 30, yearly ones December 31. Unused amounts are lost. The Reserve's $300 travel credit follows your account anniversary instead.
+The monthly ones end January 31 for the first time, quarterly ones March 31, half-year ones June 30, yearly ones December 31. Unused amounts are lost. New Uber Cash can take most of January 1 to show: Uber's terms say to call the number on your card if it is not there by 5 PM Hawaii time, 10 PM Eastern.
 
 This page is information, not financial advice. No link on it pays this site. The pages it leads to have referral links: the person who runs this site gets points when somebody is approved for a card through one, and money when somebody joins Rakuten through one.
 
-## What can you still use by Thursday, December 31, and what does not count?
 
-The ones you can use from home stand first. Where no hour is given, none is confirmed: buy during the day.
-
-| Credit, up to | What still uses it up | What does not count |
-|---|---|---|
-| [Uber Cash](/amex-platinum-uber-credit-worth-it/): Platinum $35, Gold $10<br><small>Until 4:59 AM Eastern, 1:59 AM Pacific on January 1 (11:59 PM Hawaii time)</small> | An Uber Eats order or a US ride | A ride or order that is finished later |
-| [Streaming](/amex-platinum-digital-entertainment-credit-what-counts/): Platinum $25 | A month of Disney+, Hulu, Paramount+, Peacock or YouTube Premium, paid to the service itself | Netflix, Spotify, Apple TV, Prime Video, gift cards |
-| [Dining partners](/amex-gold-card-worth-the-fee/): Gold $10 | An order at Grubhub, Five Guys, The Cheesecake Factory, Buffalo Wild Wings or Wonder | Any other restaurant |
-| [Dunkin'](/amex-gold-card-worth-the-fee/): Gold $7 | A purchase at a US Dunkin' | Dunkin' outside the US |
-| [DoorDash](/chase-sapphire-reserve-credits-real-value/): Reserve $35 | One restaurant order ($15 off) and two other orders ($10 off each) | Gift cards |
-| [Lyft](/chase-sapphire-reserve-credits-real-value/): Reserve $10 | A ride paid with the card saved in the Lyft app | Tips, taxes, fees, Apple Pay, PayPal |
-| [lululemon](/amex-platinum-lululemon-credit-how-it-works/): Platinum $75 | Anything in a US store; an online order can be charged in January | Gift cards, outlets, orders shipped abroad |
-| [Airline fees](/amex-platinum-airline-fee-credit-what-counts/): Platinum $200 | A seat or bag fee at the one airline you picked | Tickets, upgrades, miles, gift cards |
-| [Resy](/amex-platinum-resy-credit-how-it-works/): Platinum $100, Gold $50 | A meal at a US restaurant marked for the credit on Resy; takeout paid to the restaurant is reported to count | Gift cards, merchandise; delivery apps are not confirmed |
-| [StubHub or viagogo](/chase-sapphire-reserve-stubhub-credit-how-it-works/): Reserve $150<br><small>Until 11:59 PM Eastern, 8:59 PM Pacific</small> | A ticket, once you have activated the credit; Chase names no event date | Gift cards, events in the UK |
-| [Exclusive Tables dining](/chase-sapphire-reserve-dining-credit-how-it-works/): Reserve $150<br><small>Until 11:59 PM Eastern, 8:59 PM Pacific</small> | A meal at a restaurant on the list | Gift cards, merchandise, delivery apps |
-| [Hotel in Amex Travel](/amex-platinum-hotel-credit-how-it-works/): Platinum $300<br><small>Until 12:59 AM Eastern, 9:59 PM Pacific (11:59 PM Central), processed by then</small> | A prepaid stay: one night at Fine Hotels + Resorts, two at The Hotel Collection; the stay can be later | A room you pay for at the hotel |
-| [The Edit hotels](/chase-sapphire-reserve-the-edit-credit-how-it-works/): Reserve $250 a booking<br><small>Until 11:59 PM Eastern, 8:59 PM Pacific</small> | A prepaid stay of two nights or more in Chase Travel | A room you pay for at the hotel |
-| [Select hotels, one time](/chase-sapphire-reserve-the-edit-credit-how-it-works/): Reserve $250 | A prepaid stay of two nights or more in Chase Travel at IHG, Montage, Pendry, Omni, Virgin Hotels, Minor or Pan Pacific | A room you pay for at the hotel. It does not come back in 2027 |
-| [Memberships](/amex-platinum-credits-real-value/): Platinum, Uber One $120, CLEAR+ $219, Equinox $300 | One you want anyway and charge to the card | Uber One paid with Uber Cash; Equinox bought outside Amex's enrollment page |
-
-Most need enrollment or activation first; for Uber Cash, add the card to your Uber account. A purchase processed late can count for January. The Oura Ring credit (up to $200) runs by calendar year too, by AskSebby and AwardWallet. Older lists still name the Platinum's Saks credit: it ended June 30, 2026. Buying something only to use up a credit is still spending.
-
-All of them, with what counts: [Amex Platinum](/amex-platinum-credits-real-value/), [Amex Gold](/amex-gold-card-worth-the-fee/), [Sapphire Reserve](/chase-sapphire-reserve-credits-real-value/).
-
-## The 2027 checklist
 
 Tick a credit once you have used it. Ticks stay in your own browser and clear by themselves when the next period starts. Under each table you can put that card's last days into your calendar.
 
@@ -126,8 +100,8 @@ Rakuten can pay the cash back on ordinary online orders as Membership Rewards po
 **Which day do the first 2027 credits run out?**
 January 31: Uber Cash and streaming on the Platinum; dining, Uber Cash and Dunkin' on the Gold; DoorDash, Lyft and Peloton on the Reserve.
 
-**What time do the credits end on December 31, 2026?**
-Uber Cash ends at 11:59 PM Hawaii time. The Reserve's dining, StubHub and The Edit credits end at 11:59 PM Eastern. A Platinum hotel booking must be processed before 11:59 PM Central. For the others no hour is confirmed, so do not wait for the evening.
+**What are the quarterly Amex Platinum deadlines in 2027?**
+March 31, June 30, September 30 and December 31. They apply to the $100 Resy credit and the $75 lululemon credit.
 
 **Does the Sapphire Reserve's $300 travel credit start again on January 1, 2027?**
 No, it follows your account anniversary. The Points Guy reports one exception: accounts opened before May 21, 2017 go by the calendar year.

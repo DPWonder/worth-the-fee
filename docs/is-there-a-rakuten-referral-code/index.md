@@ -39,7 +39,7 @@ This site does not publish an email address for the second method, so the link i
 
 Both methods happen at sign-up. No Rakuten page read on December 23, 2026 describes adding a referral to an account that has already been opened, so whether it can be done afterward is not confirmed; see [adding a referral after signing up](/can-you-add-a-rakuten-referral-after-signing-up/). An account opened from Rakuten's own pages with neither method gets the welcome bonus shown there instead; the two are compared on [welcome bonus or referral bonus](/rakuten-welcome-bonus-vs-referral-bonus/).
 
-The offer behind the link, and the steps after joining, are on [the Rakuten referral link in December 2026](/rakuten-referral-link-december-2026/).
+The offer behind the link, and the steps after joining, are on [the Rakuten referral link in January 2027](/rakuten-referral-link-december-2026/).
 
 ## When this does not apply
 

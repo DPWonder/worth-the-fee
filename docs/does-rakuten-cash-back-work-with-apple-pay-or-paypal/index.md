@@ -8,7 +8,7 @@ With PayPal or Apple Pay usually yes, with a gift card often not. What is paid w
 
 This page is information, not financial advice. Store terms change; read the store's Rakuten terms on the day you buy.
 
-Not a member yet? When checked on December 31, 2026, Rakuten's referral offer was a $50 bonus after you join and spend $50 on qualifying purchases within 90 days. The terms on Rakuten's refer-a-friend page, read December 31, 2026, give 11:59 PM Pacific on March 31, 2027 as the last moment to join.
+Not a member yet? When checked on January 1, 2027, Rakuten's referral offer was a $50 bonus after you join and spend $50 on qualifying purchases within 90 days. The terms on Rakuten's refer-a-friend page, read January 1, 2027, give 11:59 PM Pacific on March 31, 2027 as the last moment to join.
 
 ## Can you pay with a gift card and still get Rakuten cash back?
 

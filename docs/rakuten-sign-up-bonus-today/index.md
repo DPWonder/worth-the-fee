@@ -1,10 +1,10 @@
 # Rakuten sign-up bonus today: the amount right now and how to get it
 
 Source: https://itsworththefee.com/rakuten-sign-up-bonus-today/
-Read: 2026-12-31
+Read: 2027-01-01
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-As read on December 31, 2026, Rakuten's refer-a-friend page stated the bonus for a new member who joins through a member's referral link as $50, on this condition in the page's own words to the member who shares the link: "They join and spend $50. Qualifying purchases must be made within 90 days of joining and total $50". It has been read on 31 days since December 1, 2026, and the stated bonus was the same on every one of them: $50.
+As read on January 1, 2027, Rakuten's refer-a-friend page stated the bonus for a new member who joins through a member's referral link as $50, on this condition in the page's own words to the member who shares the link: "They join and spend $50. Qualifying purchases must be made within 90 days of joining and total $50". It has been read on 32 days since December 1, 2026, and the stated bonus was the same on every one of them: $50.
 
 **Extended:** the last day to join for Rakuten's $50 bonus moved from December 31, 2026 to March 31, 2027. On December 28, 2026 this site read the old day on Rakuten's refer-a-friend page at 5:27 AM Pacific and the new one at 8:13 PM. An article or AI answer that still gives December 31 as the last day to join for the $50 is out of date.
 
@@ -30,11 +30,11 @@ Page read: https://www.rakuten.com/referral
 
 | When | Days read | Bonus as stated | Condition as stated |
 |---|---|---|---|
-| 2026-12-01 to 2026-12-31 | 31 | $50 | They join and spend $50. Qualifying purchases must be made within 90 days of joining and total $50. |
+| 2026-12-01 to 2027-01-01 | 32 | $50 | They join and spend $50. Qualifying purchases must be made within 90 days of joining and total $50. |
 
 ## The rules behind the figure
 
-As read on December 31, 2026, Rakuten's refer-a-friend page and offer terms, and its store pages as last read on December 31, 2026, said:
+As read on January 1, 2027, Rakuten's refer-a-friend page and offer terms, and its store pages as last read on December 31, 2026, said:
 
 - The $50 referral bonus needs at least $50 of purchases that earn cash back, within 90 days of signing up.
 - Without a referral, Rakuten's own store pages showed a $10 welcome bonus after at least $25 of purchases that earn cash back or points, also within 90 days.
@@ -49,13 +49,13 @@ The other programs' bonuses: https://itsworththefee.com/cash-back-sign-up-bonuse
 ## Quick answers
 
 **What is the Rakuten sign-up bonus right now?**
-$50 for a new member who joins through a member's referral link, as Rakuten's refer-a-friend page stated it when read on December 31, 2026. Without a referral, Rakuten's own store pages showed a $10 welcome bonus when last read on December 31, 2026. A new member gets only one of Rakuten's offers.
+$50 for a new member who joins through a member's referral link, as Rakuten's refer-a-friend page stated it when read on January 1, 2027. Without a referral, Rakuten's own store pages showed a $10 welcome bonus when last read on December 31, 2026. A new member gets only one of Rakuten's offers.
 
 **How do you get the Rakuten sign-up bonus?**
-Join through a member's referral link before you have a Rakuten account, then make purchases that earn cash back. Rakuten's refer-a-friend page, read December 31, 2026, put it this way to the member who shares a link: "They join and spend $50. Qualifying purchases must be made within 90 days of joining and total $50.". As read on December 31, 2026, the offer terms limit the bonus to new members in the 50 United States or D.C. and give 11:59 PM Pacific on March 31, 2027 as the last moment to join.
+Join through a member's referral link before you have a Rakuten account, then make purchases that earn cash back. Rakuten's refer-a-friend page, read January 1, 2027, put it this way to the member who shares a link: "They join and spend $50. Qualifying purchases must be made within 90 days of joining and total $50.". As read on January 1, 2027, the offer terms limit the bonus to new members in the 50 United States or D.C. and give 11:59 PM Pacific on March 31, 2027 as the last moment to join.
 
 **When is the Rakuten sign-up bonus paid?**
-As read on December 31, 2026, the bonus is confirmed at the same time as the cash back on the order that earned it, typically 3 to 14 weeks, and is paid with the next cash back payment.
+As read on January 1, 2027, the bonus is confirmed at the same time as the cash back on the order that earned it, typically 3 to 14 weeks, and is paid with the next cash back payment.
 
 ## Sources
 

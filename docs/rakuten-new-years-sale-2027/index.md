@@ -8,7 +8,7 @@ Rakuten's promotions page does not name a New Year's sale yet: on December 31, 2
 
 Rakuten's blog, read December 31, 2026, lists year-end sales that 11 stores run themselves, among them Best Buy (to December 31, 2026) and Sephora (to January 3, 2027). It names no raised cash back for them.
 
-This page is information, not financial advice. This site has read the rates at Rakuten, a free cash back site, every morning since November 24, 2026. It can say what a store paid and pays; it cannot say what a store will pay on New Year's Eve or New Year's Day.
+This page is information, not financial advice. This site has read the rates at Rakuten, a free cash back site, every morning since November 24, 2026. It can say what a store paid and pays; it cannot say what a store will pay tomorrow.
 
 ## What people buy at New Year, and what it pays back today
 
@@ -62,7 +62,7 @@ The rates are those shown to a visitor who is not signed in. A member can see an
 
 A raised rate can end overnight. How long they have lasted so far, store by store, is on [how long each Rakuten rate has lasted](/how-long-has-each-rakuten-rate-lasted/).
 
-## Should you wait for New Year's Eve or New Year's Day?
+## Should you wait for a better rate later in January?
 
 - **The store is at its highest since December 1:** nothing in the readings speaks for waiting. If you need the item, today's rate is as good as any we have seen.
 - **The store has paid more since December 1:** it may again, but no day is known. Wait only if the price and the stock can wait, too.
@@ -80,10 +80,10 @@ The page changes by itself after each morning's reading. Whether a sale is on ac
 **Is Rakuten having a New Year's sale?**
 Rakuten's promotions page does not name a New Year's sale yet: on December 31, 2026 its first heading reads "Extra Cash Back stores". Rakuten's blog, read December 31, 2026, lists year-end sales that 11 stores run themselves, among them Best Buy (to December 31, 2026) and Sephora (to January 3, 2027). It names no raised cash back for them.
 
-**Do Rakuten rates go up on New Year's Day?**
-Not known in advance. Our daily readings start on November 24, 2026, so they hold no earlier New Year. The table above shows each store's highest rate since December 1.
+**Are Rakuten's rates higher around New Year's Day?**
+It differs by store, so look yours up above. Our daily readings start on November 24, 2026, so they hold no earlier New Year. The table above shows each store's highest rate since December 1.
 
-**Does an order on New Year's Eve still earn cash back?**
+**Does an order on New Year's Day earn cash back?**
 Yes, when the store pays cash back that day and you start at Rakuten's site, app or browser extension. The rate shown at that moment is the one that counts.
 
 ## Sources

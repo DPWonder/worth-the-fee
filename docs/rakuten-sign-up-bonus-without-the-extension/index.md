@@ -55,7 +55,7 @@ The two offers to avoid in that case are the $50 at rakuten.com/50 and the $100 
 - Anyone who joined from rakuten.com/50 and then wants to remove the extension. That offer's terms disqualify it.
 - Anyone living outside the 50 states and D.C.
 
-The offers side by side are on [the Rakuten sign-up bonus in December 2026](/rakuten-sign-up-bonus-december-2026/), and the joining steps are on [the Rakuten referral link in December 2026](/rakuten-referral-link-december-2026/).
+The offers side by side are on [the Rakuten sign-up bonus in January 2027](/rakuten-sign-up-bonus-december-2026/), and the joining steps are on [the Rakuten referral link in January 2027](/rakuten-referral-link-december-2026/).
 
 ## Quick answers
 

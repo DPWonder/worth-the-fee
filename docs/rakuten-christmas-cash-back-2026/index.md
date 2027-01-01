@@ -1,7 +1,7 @@
 # Rakuten after Christmas sale 2026: what 14 stores paid
 
 Source: https://itsworththefee.com/rakuten-christmas-cash-back-2026/
-Facts checked: 2026-12-31
+Facts checked: 2027-01-01
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
 An after-Christmas sale at Rakuten was reported for Saturday, December 26, 2026, with 10% cash back at 14 stores: Adidas, Birkenstock, Carter's, Dermstore, Fenty Beauty, Hotels.com, Hydro Flask, Kendra Scott, Macy's, NARS, NEST New York, Pandora, Tory Burch and Under Armour. The store list is from [Upgraded Points](https://upgradedpoints.com/news/rakuten-december-2026-promotion/), updated December 10; [Danny the Deal Guru](https://dannydealguru.com/rakuten-offers-december-deals/) names the same day and rate; Rakuten's own promotions page, read December 26, 2026, says "The deals are still here! Shop 10% Cash Back" and gives that day as the last; [all 74 stores that showed 10% or more that morning](#all-stores-of-the-day) are listed below. On December 26, 2026, 12 of the 13 stores on the list that this site reads showed 10% or more, read at 1:09 PM Pacific time; on December 31, 2026 it was none of 13.
@@ -91,11 +91,11 @@ About as long as the event behind it. Of the 172 stores that rose on [Green Mond
 
 ## New to Rakuten? Join before the order
 
-Rakuten's joining bonus is $50 for people who join through a member's link and then spend $50 on orders that earn cash back, within 90 days. An order placed before joining does not count. The terms on Rakuten's refer-a-friend page, read December 31, 2026, give 11:59 PM Pacific on March 31, 2027 as the last moment to join. [What counts as a qualifying purchase](/rakuten-bonus-qualifying-purchase-what-counts/).
+Rakuten's joining bonus is $50 for people who join through a member's link and then spend $50 on orders that earn cash back, within 90 days. An order placed before joining does not count. The terms on Rakuten's refer-a-friend page, read January 1, 2027, give 11:59 PM Pacific on March 31, 2027 as the last moment to join. [What counts as a qualifying purchase](/rakuten-bonus-qualifying-purchase-what-counts/).
 
 ## When is an order after Christmas paid?
 
-An order made on December 31, 2026 is paid by May 15, 2027 if the store confirms it in 3 weeks, and by August 15, 2027 if it takes 14. By Rakuten's help page one confirmed in 3 weeks could be in the payment of February 15, 2027; its blog counts only what is confirmed by December 31 for that one. Rakuten pays four times a year, once the balance is at least $5; [the payment dates](/rakuten-when-do-you-get-paid/). For Hotels.com the wait starts after the stay. A return takes the cash back away again: [if you return a gift](/rakuten-cash-back-if-you-return-a-gift/).
+An order made on January 1, 2027 is paid by May 15, 2027 if the store confirms it in 3 weeks, and by August 15, 2027 if it takes 14. By Rakuten's help page one confirmed in 3 weeks could be in the payment of February 15, 2027; its blog counts only what is confirmed by December 31 for that one. Rakuten pays four times a year, once the balance is at least $5; [the payment dates](/rakuten-when-do-you-get-paid/). For Hotels.com the wait starts after the stay. A return takes the cash back away again: [if you return a gift](/rakuten-cash-back-if-you-return-a-gift/).
 
 ## Who should skip it
 
