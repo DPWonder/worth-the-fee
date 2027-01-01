@@ -13,7 +13,7 @@ This page is information, not financial advice. The button on this page is this 
 
 ## Chase's own page pays more if more of your pay goes there
 
-Read on December 30, 2026: Chase has a second public offer for the same Total Checking account. It pays by the total of your direct deposits within 90 days, and it does not ask for a savings account. A referral link does not lead to it, and this site earns nothing from it.
+Read on January 1, 2027: Chase has a second public offer for the same Total Checking account. It pays by the total of your direct deposits within 90 days, and it does not ask for a savings account. A referral link does not lead to it, and this site earns nothing from it.
 
 | Direct deposits within 90 days | What pays the most on Total Checking | With five paychecks in that time |
 |---|---|---|
@@ -107,13 +107,13 @@ Chase's card offers are a separate program with their own links: [Sapphire refer
 ## Quick answers
 
 **Is the Chase Total Checking bonus higher with a referral link?**
-No. On December 8, 2026 a referral link and Chase's $400 page paid the same. Read on December 30, 2026, another Chase page paid more for larger deposits: $425, $600 or $900 for $2,500, $5,000 or $10,000 of direct deposits within 90 days, without a savings account.
+No. On December 8, 2026 a referral link and Chase's $400 page paid the same. Read on January 1, 2027, another Chase page paid more for larger deposits: $425, $600 or $900 for $2,500, $5,000 or $10,000 of direct deposits within 90 days, without a savings account.
 
 **What does the Chase referral page offer that the public page did not?**
 On December 8, 2026 it also listed $175 on Secure Banking after 10 transactions in 90 days, and $650 on Premier Plus Checking after $15,000 of new money held 90 days.
 
 **When does Chase's public $400 checking offer end?**
-The public offer page read December 8, 2026 said to open an account by January 27, 2027. The referral page showed no end date. Read again on December 30, 2026, Chase's page still offered $400 for direct deposits totaling $1,000 or more within 90 days.
+The public offer page read December 8, 2026 said to open an account by January 27, 2027. The referral page showed no end date. Read again on January 1, 2027, Chase's page still offered $400 for direct deposits totaling $1,000 or more within 90 days.
 
 ## Sources
 

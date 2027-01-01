@@ -8,7 +8,7 @@ On December 3, 2026, Chase's referral page offered $400 to a new Chase Total Che
 
 This page is information, not financial advice, and not tax advice. The button on this page is this site's own refer-a-friend link. If you open an eligible account through it, the person who runs this site gets $50 from Chase, up to $500 a year.
 
-If $2,500 or more of your pay will reach the account within 90 days, Chase's own page pays more than this link: $425, $600 or $900, read December 30, 2026, for accounts opened by January 27, 2027. The amounts are in [this table](/chase-checking-referral-link-vs-opening-directly/).
+If $2,500 or more of your pay will reach the account within 90 days, Chase's own page pays more than this link: $425, $600 or $900, read January 1, 2027, for accounts opened by January 27, 2027. The amounts are in [this table](/chase-checking-referral-link-vs-opening-directly/).
 
 ## The steps, as Chase's terms set them out
 
@@ -39,7 +39,7 @@ Total Checking has a $15 monthly service fee. Chase waives it in any statement p
 
 Chase reports the bonus as interest on IRS Form 1099-INT. For what that means on your own return, ask your accountant.
 
-The other two Chase checking offers on the same link, $175 and $650, are set out on [Chase checking referral link, December 2026](/chase-checking-referral-link-december-2026/).
+The other two Chase checking offers on the same link, $175 and $650, are set out on [Chase checking referral link, January 2027](/chase-checking-referral-link-december-2026/).
 
 ## Quick answers
 
