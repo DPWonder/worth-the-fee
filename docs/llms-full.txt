@@ -32288,7 +32288,21 @@ Amounts differ from one account to another and change within days, as Doctor of 
 
 ## Is it high right now, or better to wait?
 
-On January 1, 2027 the top of Rakuten's list was Bank of America Premium Rewards, $325. Doctor of Credit keeps a dated log of these amounts: an entry read on December 22, 2026 called $350 for Citi Strata Elite and $275 for Citi Double Cash new all-time highs. On December 30 Rakuten listed more for the Strata Elite, $375, and less for the Double Cash, $250. The two stood at $325 and $255 in this site's reading of December 21, and at $300 and $225 in the log's entry of December 16. The log's highest Bank of America entries include Travel Rewards at $400 on September 28 and Premium Rewards at $425 on October 6. Rakuten gives no end date, and the amounts can fall fast: in November one Frequent Miler reader saw the Citi cards go from $150 back to $50 from one day to the next, and on November 23 Doctor of Credit listed $145 to $175 again. The "earlier amount" in the table is the one Rakuten prints beside the new one, not last week's figure.
+Between this site's readings of December 31, 2026 and January 1, 2027, Rakuten's list changed. Lower: Chase Freedom Unlimited from up to $100 to $25; Citi Double Cash from $250 to $150; Citi Strata from $250 to $150; Citi Strata Premier from $300 to $150. No longer listed: Citi Strata Elite ($375 before). The top of the list on January 1, 2027: Bank of America Premium Rewards, $325.
+
+Cards that stood below their own highest amount since December 21, 2026 on January 1, 2027:
+
+| Card | Now | Highest read, last seen |
+|---|---|---|
+| Citi Strata Elite | not listed | $375, December 31, 2026 |
+| Citi Strata Premier | $150 | $300, December 31, 2026 |
+| Citi Double Cash | $150 | $275, December 26, 2026 |
+| Citi Strata | $150 | $275, December 26, 2026 |
+| Chase Freedom Unlimited | $25 | up to $100, December 31, 2026 |
+
+Rakuten gives no end date for these amounts and no notice before they move, so nobody can tell you when a higher one comes back. They have come back before: in November one Frequent Miler reader saw the Citi cards go from $150 to $50 from one day to the next, and on November 23 Doctor of Credit listed $145 to $175 again.
+
+For a longer look back, Doctor of Credit keeps a dated log. Its entry of December 29, 2026, read on January 1, 2027, called $375 for Citi Strata Elite and $300 for Citi Strata Premier new all-time highs; for Citi Double Cash it was $275, earlier in December. The log's highest Bank of America entries include Travel Rewards at $400 on September 28 and Premium Rewards at $425 on October 6, 2026. The "earlier amount" in the first table is the one Rakuten prints beside the new one, not last week's figure.
 
 ## Can a brand-new Rakuten member get it?
 
@@ -35489,7 +35503,7 @@ Yes, for some cards. Rakuten's public credit card page, read signed out on Janua
 | Citi Strata Premier | $150 | $50 |
 | Bank of America Unlimited Cash Rewards | $75 | $25 |
 
-**Is it high right now?** On January 1, 2027 the top of Rakuten's list was Bank of America Premium Rewards, $325. Doctor of Credit's log, last read December 28, 2026, called $350 for Citi Strata Elite and $275 for Citi Double Cash all-time highs; on December 30 Rakuten listed $375 for the Strata Elite. Rakuten gives no end date, and the amounts can fall fast: in November one Frequent Miler reader saw the Citi cards go from $150 back to $50 from one day to the next.
+**Is it high right now?** On January 1, 2027 the top of Rakuten's list was Bank of America Premium Rewards, $325. Between this site's readings of December 31, 2026 and January 1, 2027, Rakuten's list changed. Lower: Chase Freedom Unlimited from up to $100 to $25; Citi Double Cash from $250 to $150; Citi Strata from $250 to $150; Citi Strata Premier from $300 to $150. No longer listed: Citi Strata Elite ($375 before). Doctor of Credit's log, read January 1, 2027, has $375 for Citi Strata Elite and $300 for Citi Strata Premier on December 29, 2026, as the highest yet. Rakuten gives no end date, and the amounts can fall fast: in November one Frequent Miler reader saw the Citi cards go from $150 back to $50 from one day to the next.
 
 What Rakuten's pages for the Citi cards ask, as read on December 21, 2026 (the Bank of America and Chase conditions were not read, so check them on the card's Rakuten page):
 

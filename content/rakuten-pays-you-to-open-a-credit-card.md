@@ -21,7 +21,13 @@ Amounts differ from one account to another and change within days, as Doctor of 
 
 ## Is it high right now, or better to wait?
 
-On {{rkcards:day}} the top of Rakuten's list was {{rkcards:top}}. Doctor of Credit keeps a dated log of these amounts: an entry read on December 22, 2026 called $350 for Citi Strata Elite and $275 for Citi Double Cash new all-time highs. On December 30 Rakuten listed more for the Strata Elite, $375, and less for the Double Cash, $250. The two stood at $325 and $255 in this site's reading of December 21, and at $300 and $225 in the log's entry of December 16. The log's highest Bank of America entries include Travel Rewards at $400 on September 28 and Premium Rewards at $425 on October 6. Rakuten gives no end date, and the amounts can fall fast: in November one Frequent Miler reader saw the Citi cards go from $150 back to $50 from one day to the next, and on November 23 Doctor of Credit listed $145 to $175 again. The "earlier amount" in the table is the one Rakuten prints beside the new one, not last week's figure.
+{{rkcards:news}} The top of the list on {{rkcards:day}}: {{rkcards:top}}.
+
+{{rkcards:high}}
+
+Rakuten gives no end date for these amounts and no notice before they move, so nobody can tell you when a higher one comes back. They have come back before: in November one Frequent Miler reader saw the Citi cards go from $150 to $50 from one day to the next, and on November 23 Doctor of Credit listed $145 to $175 again.
+
+For a longer look back, Doctor of Credit keeps a dated log. Its entry of December 29, 2026, read on January 1, 2027, called $375 for Citi Strata Elite and $300 for Citi Strata Premier new all-time highs; for Citi Double Cash it was $275, earlier in December. The log's highest Bank of America entries include Travel Rewards at $400 on September 28 and Premium Rewards at $425 on October 6, 2026. The "earlier amount" in the first table is the one Rakuten prints beside the new one, not last week's figure.
 
 ## Can a brand-new Rakuten member get it?
 

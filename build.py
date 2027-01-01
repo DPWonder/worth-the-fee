@@ -772,6 +772,46 @@ def wait_tokens(text, where=""):
     return re.sub(r"\{\{(wait|avg):([a-z0-9]+)\}\}", fill, text)
 
 
+def card_moves(rows, window=30):
+    """Owner review 2027-01-01: on that morning the Citi cards fell from $250 and $300 to $150 and the page's typed sentences still spoke of record highs.
+    From our own daily readings: what moved since the reading before, and every card that now pays less than its highest amount in the window."""
+    days = sorted({r["date"] for r in rows})
+    now, before = days[-1], days[-2] if len(days) > 1 else None
+    iso = date.fromisoformat
+    say = lambda d, year=True: f"{iso(d):%B} {iso(d).day}" + (f", {iso(d).year}" if year else "")
+    amt = lambda r: ("up to " if r["up_to"] else "") + "$" + r["amount"]
+    at = lambda d: {r["card"]: r for r in rows if r["date"] == d}
+    new, old = at(now), at(before) if before else {}
+    down, upw, other = [], [], []
+    for c in sorted(set(new) & set(old)):
+        a, b = old[c], new[c]
+        if amt(a) != amt(b):
+            (down if float(b["amount"]) < float(a["amount"]) else upw if float(b["amount"]) > float(a["amount"]) else other).append(f"{c} from {amt(a)} to {amt(b)}")
+    parts = [f"{w}: {'; '.join(x)}" for w, x in (("Lower", down), ("Higher", upw), ("Worded differently", other),
+             ("No longer listed", [f"{c} ({amt(old[c])} before)" for c in sorted(set(old) - set(new))] if old else []),
+             ("New on the list", [f"{c} at {amt(new[c])}" for c in sorted(set(new) - set(old))] if old else [])) if x]
+    if not before:
+        news = f"This site's first reading of the list is of {say(now)}."
+    elif parts:
+        news = f"Between this site's readings of {say(before)} and {say(now)}, Rakuten's list changed. " + ". ".join(parts) + "."
+    else:
+        news = f"No amount on Rakuten's list changed between this site's readings of {say(before)} and {say(now)}."
+    inside = [d for d in days if (iso(now) - iso(d)).days <= window]
+    top = {}
+    for r in rows:
+        if r["date"] in inside and (r["card"] not in top or float(r["amount"]) >= float(top[r["card"]]["amount"])):
+            top[r["card"]] = r          # >=: the last day at that amount, the rows are in the order of the days
+    low = sorted((c for c in top if c not in new or float(new[c]["amount"]) < float(top[c]["amount"])), key=lambda c: (-float(top[c]["amount"]), c))
+    since = say(inside[0])
+    if low:
+        high = (f"Cards that stood below their own highest amount since {since} on {say(now)}:\n\n"
+                "| Card | Now | Highest read, last seen |\n|---|---|---|\n" + "\n".join(
+                    f"| {c} | {amt(new[c]) if c in new else 'not listed'} | {amt(top[c])}, {say(top[c]['date'])} |" for c in low))
+    else:
+        high = f"On {say(now)} no card stood below its own highest amount since {since}."
+    return {"news": news, "high": high}
+
+
 _RKCARDS = []
 
 
@@ -781,6 +821,8 @@ def card_tokens(text, where=""):
       {{rkcards:day}} {{rkcards:listed}} {{rkcards:raised}}   the day read, cards listed, cards above the earlier amount shown
       {{rkcards:top}} {{rkcards:second}} {{rkcards:max}}        the two highest, as "Citi Strata Elite, $325", and the top amount
       {{rkcards:raisedtable}} {{rkcards:table}}               the raised cards (the five highest when none is), and all cards
+      {{rkcards:news}} {{rkcards:high}}                         what moved since the reading before, and the cards now below their own
+                                                              highest amount in our readings of the last 30 days (card_moves, owner review 2027-01-01)
     No token names a card: Rakuten can drop one any morning, and that must never stop a publish."""
     if "{{rkcards:" not in text:
         return text
@@ -798,6 +840,8 @@ def card_tokens(text, where=""):
     vals = {"day": f"{date(y, m, d):%B} {d}, {y}", "listed": str(len(rows)), "raised": str(len(up)),
             "top": f"{rows[0]['card']}, {amt(rows[0])}", "second": f"{rows[1]['card']}, {amt(rows[1])}", "max": "$" + rows[0]["amount"],
             "raisedtable": table(up or rows[:5]), "table": table(rows)}
+    if "{{rkcards:news}}" in text or "{{rkcards:high}}" in text:
+        vals.update(card_moves(list(csv.DictReader((ROOT / "research" / "rakuten-card-offers.csv").open()))))
 
     def one(m):
         if m.group(1) not in vals:
