@@ -4559,7 +4559,7 @@ def season_line(path):
         return ""
     today = date.today().isoformat()
     links = []
-    if today in ("2026-12-30", "2026-12-31"):   # still there on the evening of the 30th. Owner 2026-12-29: one day only; the words say who names it, until Rakuten shows the amount itself
+    if today == "2026-12-30":   # read on December 31, 4:48 PM: $75 again, so nothing links to it from here any more. Owner 2026-12-29: one day only; the words say who names it, until Rakuten shows the amount itself
         links.append(f'<a href="{BASE}rakuten-sofi-400-december-30-2026/">Still there on the evening of December 30: $400 at Rakuten for a new SoFi account, and which deposit counts</a>')
     if today <= "2026-12-15":
         links.append(f'<a href="{BASE}rakuten-green-monday-cash-back-2026/">Green Monday, December 14</a>')

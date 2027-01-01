@@ -66,6 +66,7 @@ OVER = {
     "rakuten-black-friday-cash-back-2026": "Black Friday", "rakuten-cyber-monday-cash-back-2026": "Cyber Monday", "rakuten-green-monday-cash-back-2026": "Green Monday",
     "rakuten-free-shipping-day-2026": "Free Shipping Day", "rakuten-triple-cash-back-december-2026": "Triple Cash Back", "rakuten-holiday-big-deal-reveal-part-2-2026": "The Holiday Big Deal Reveal",
     "rakuten-lego-cash-back-december-4-2026": "LEGO's December 4 rate",
+    "rakuten-sofi-400-december-30-2026": "Rakuten's $400 for SoFi",   # $75 again when read on December 31, 4:48 PM
 }
 NEVER = {"", "rakuten-cash-back-rates-today-by-store"}   # the founder, December 11: no line for new members on the page with every store's rate, no bonus box on the home page
 RATES = {
@@ -249,7 +250,7 @@ def place():
     for slug, lead in SISTER.items():
         put(slug, "sister", box("sister", f"<strong>{lead}</strong> " + offer % (" once you qualify", ", and one order can be enough"), f"{end}. {later}"))
 
-    if datetime.date.today().isoformat() <= "2026-12-31":   # still $400 after December 30 had ended in the East; the one day of that offer (owner 2026-12-29, 9:10 PM): it is paid into a Rakuten account, so somebody without one starts there
+    if datetime.date.today().isoformat() <= "2026-12-30":   # $75 again on December 31, then the box of OVER; still $400 after December 30 had ended in the East; the one day of that offer (owner 2026-12-29, 9:10 PM): it is paid into a Rakuten account, so somebody without one starts there
         put("rakuten-sofi-400-december-30-2026", "sofi", box("sofi", "<strong>No Rakuten account yet? That comes first.</strong> Rakuten credits its $400 there. Joining through this link has a bonus of its own: "
             f"{s['now']} after {s['spend']} of qualifying purchases within {s['window']}; whether a bank account counts as one is not confirmed. {OURS}", f"{end}. SoFi pays us nothing."))
 
