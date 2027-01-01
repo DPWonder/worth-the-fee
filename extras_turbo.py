@@ -57,6 +57,16 @@ def _bonus(b):
     return f"At the rates of {_long(b.RATE_DAY)}, a first order with a federal fee of ${fee} earns that $10 of cash back."
 
 
+def _both(b):
+    """What a new member gets for one fee at each site: cash back and bonus side by side, never added up, because Rakuten's bonus is not confirmed for tax software (owner 2027-01-01)."""
+    bf, rk = _rates(b)
+    new, _, rak = _sums(bf, rk, FEE)
+    cell = lambda v: _usd(v) if v is not None else "Nothing shown"
+    ten = "$10, because the cash back reaches $10" if new and new >= 1000 else "$10 once your cash back there reaches $10"
+    return ("| | Rakuten | BeFrugal |\n|---|---|---|\n" + f"| Cash back | {cell(rak)} | {cell(new)}, first order |\n"
+            + "| Bonus for new members | {{rkbonus:now}}, if the order counts (not confirmed) | " + ten + " |\n\nRates read " + _long(b.RATE_DAY) + ".")
+
+
 def _bf(b):
     got = [(r["date"], r["rate"]) if "rate" in r else tuple(r.values())[::2] for r in csv.DictReader((ROOT / "research" / "befrugal-rates.csv").open()) if list(r.values())[1] == STORE]
     now, same = got[-1][1], sum(1 for _, v in got if v == got[-1][1])
@@ -67,7 +77,7 @@ def _bf(b):
 def tokens(text, where=""):
     if "{{turbo:" not in text:
         return text
-    b, made = x._b(), {"lead": _lead, "table": _table, "bonus": _bonus, "bf": _bf}
+    b, made = x._b(), {"lead": _lead, "table": _table, "bonus": _bonus, "bf": _bf, "both": _both, "fee": lambda b: str(FEE)}
 
     def one(m):
         if m.group(1) not in made:

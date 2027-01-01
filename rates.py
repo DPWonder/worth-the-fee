@@ -170,7 +170,7 @@ STORES = [
     ("NYX Cosmetics", "shop/nyxcosmetics", ""), ("Adorama", "shop/adorama", ""), ("JBL", "shop/jbl", ""), ("Sony", "shop/sonyelectronics", ""),
     ("LG", "shop/lg", ""), ("Canon", "shop/canon", ""), ("OtterBox", "shop/otterbox", ""), ("T-Mobile", "shop/tmobile", ""),
     ("Mint Mobile", "shop/mintmobile", ""), ("Visible", "shop/visible", ""), ("Xfinity", "shop/xfinity", ""), ("NordVPN", "shop/nordvpn", ""),
-    ("Norton", "shop/norton", ""), ("McAfee", "shop/mcafee", ""), ("H&R Block", "shop/hrblock", ""), ("Adobe", "shop/adobe", ""),
+    ("Norton", "shop/norton", ""), ("McAfee", "shop/mcafee", ""), ("H&R Block", "shop/hrblock", ""), ("TaxSlayer", "shop/taxslayer", ""), ("TaxAct", "shop/taxact", ""), ("FreeTaxUSA", "shop/freetaxusa", ""), ("Adobe", "shop/adobe", ""),
     ("Disney+", "shop/disneyplus", ""), ("Paramount+", "shop/paramountplus", ""), ("Peacock", "shop/peacocktv", ""), ("Audible", "shop/audible-com", ""),
     ("West Elm", "shop/west-elm", ""), ("CB2", "shop/cb2", ""), ("Kirkland's", "shop/kirklands", ""), ("Sur La Table", "shop/surlatable", ""),
     ("The Container Store", "shop/thecontainerstore", ""), ("Brooklinen", "shop/brooklinen", ""), ("Ruggable", "shop/ruggable", ""), ("La-Z-Boy", "shop/la-z-boy", ""),

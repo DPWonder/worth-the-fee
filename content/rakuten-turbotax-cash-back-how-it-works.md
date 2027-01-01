@@ -1,17 +1,47 @@
 ---
-title: TurboTax cash back 2027: BeFrugal or Rakuten, and what voids it
+title: Tax software cash back 2027: TurboTax, H&R Block, TaxSlayer
 slug: rakuten-turbotax-cash-back-how-it-works
-description: What comes back on your federal fee, the 7 days to file, and what earns nothing: free filings, state filings, downloads.
+description: Rakuten's rate today at five tax programs, what earns nothing, and whether a tax order counts toward the bonus for new members.
 topic: rakuten
 cta: rakuten
 checked: 2026-12-28
 ---
 
-Both sites pay only on a paid federal return that you file online. {{turbo:lead}} At Rakuten free filings, state filings and downloaded or CD software earn nothing, and the return must be filed within 7 days of the click; BeFrugal lists only paid federal filing online.{{until:2027-01-31| You can join either site now, but wait with the click to TurboTax until the IRS takes returns: last season that was January 26, 2026, and on December 28 it had not named the next opening day.|}}
+{{tax:lead}} At TurboTax, TaxSlayer and TaxAct only the fee for a federal return earns it; state returns and free returns earn nothing.{{until:2027-01-31| You can join now, but wait with the click to TurboTax until the IRS takes returns, because Rakuten gives 7 days from that click to the filed return: last season the IRS opened on January 26, 2026, and on January 1 this site found no opening day for 2027.|}}
+
+If your return can be filed free, that costs less than any program here with cash back. The IRS lists [free programs](https://www.irs.gov/filing/irs-free-file-do-your-taxes-for-free); read January 1, 2027, its page named a limit of $95,000 adjusted gross income and said to check back in January.
 
 This page is information, not financial advice, and not tax advice. Rates change daily, so look at the store page on either site on the day you file. For this morning's headline rate at other stores, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
-## What comes back on your fee
+## Tax programs at Rakuten today
+
+{{tax:table}}
+
+The terms of TaxSlayer, TaxAct and H&R Block were read on January 1, 2027, TurboTax's on December 28, 2026.
+
+## Does a tax order count toward Rakuten's bonus for new members?
+
+Not confirmed. The {{rkbonus:now}} asks for {{rkbonus:spend}} of qualifying purchases within {{rkbonus:window}}, and Rakuten's terms call a purchase qualifying when it earns cash back. By that rule a paid federal return should count once its cash back shows, but no Rakuten page this site read says so for tax software.
+
+- **Count the federal fee alone.** State returns and extras earn nothing at TurboTax, and state returns earn nothing at TaxSlayer and TaxAct. If the federal fee is below {{rkbonus:spend}}, other orders within the same days can fill the rest.
+- **Do not build on it.** If you need something else from a store in these weeks, make that your first order: [what counts](/rakuten-bonus-qualifying-purchase-what-counts/).
+- **Never pay for a dearer version, or switch programs, for a bonus.**
+
+What a new member gets for a ${{turbo:fee}} federal fee at TurboTax:
+
+{{turbo:both}}
+
+The order of steps: join first, collect every form, then click, pay and file in one sitting.
+
+## H&R Block: from nothing in December to a rate in January
+
+Rakuten showed no cash back at H&R Block on any of the 30 mornings this site read in December 2026. On January 1, 2027 it stood at 2% in the morning and at up to 5% at 2:07 PM: 5% on what Rakuten calls DIY, 2% on software downloads. BeFrugal showed none that morning.
+
+Rakuten's terms there, read the same day, ask you to click before you file and name no number of days. These earn nothing: free products, returns for earlier years, appointments and products at an office, Tax Pro, the expat service, Worry-Free Audit Support and refund anticipation checks. They also leave out "H&R Block At Home" without saying which program that is, so after buying a download look for the pending amount in your account.
+
+## TurboTax: BeFrugal or Rakuten
+
+Both sites pay only on a paid federal return that you file online. {{turbo:lead}}
 
 {{turbo:table}}
 
@@ -65,58 +95,45 @@ Intuit also names BJ's and Amazon. Rakuten's bonus terms leave out Amazon.com or
 
 By these terms the program should earn the store's rate. No Rakuten page this site read names TurboTax at these stores, so that is not confirmed: look for the pending amount in your account after the order.
 
-**New to Rakuten?** The cash back is small, $1.60 on an $80 order at 2%. The {{rkbonus:now}} bonus is the larger part. It asks for {{rkbonus:spend}} of qualifying purchases within {{rkbonus:window}}, and an order at another store does not wait until you have filed.
-
-1. Join first, then open the store from Rakuten.
-2. At Staples, start with an empty cart. Items put in before the click earn nothing.
-3. Pay with your own card, not with a gift card.
-4. Compare the price first. A few dollars less elsewhere are worth more than 2%.
+**New to Rakuten?** An order at another store does not wait until you have filed. Join first, then open the store from Rakuten; at Staples start with an empty cart, and pay with your own card, not with a gift card. Compare the price: a few dollars less elsewhere are worth more than 2%.
 
 ## Which TurboTax products count
 
-On December 28, 2026 Rakuten listed one rate for all of these:
+On January 1, 2027 Rakuten listed one rate for online federal filings with Do It Yourself Deluxe and Premium, with Experts (Assisted and Full Service) and with Experts for Business.
 
-- Do It Yourself Deluxe and Premium, online federal filings
-- Experts, online federal filings (Assisted and Full Service)
-- Experts for Business, online federal filings
+BeFrugal lists two for the 2026 tax year: paid federal filing on your own, and TurboTax Live. The Free Edition earns nothing at Rakuten, and BeFrugal does not list it.
 
-BeFrugal lists two for the 2026 tax year: paid federal filing on your own, and TurboTax Live. The Free Edition earns nothing at Rakuten, and BeFrugal does not list it. If your return qualifies for it, it still costs less than any paid version with cash back.
+## Discounts beside the cash back
 
-## Discounts listed beside the cash back
+At either site a code it does not list can cost you the cash back. Whether a discount from your bank's or employer's own link can be combined with a click from a cash back site is not confirmed; if it takes off more than the cash back brings, use the discount.
 
-On December 28, 2026 both sites showed TurboTax's own offer of a flat $150 for taxes done by an expert, with the most common forms included; BeFrugal's page added "File by 3/31". Rakuten also listed 10% off federal filing, and BeFrugal an extra 10% off TurboTax Expert Assist. At either site a code it does not list can cost you the cash back. Whether a discount that comes through your bank's or employer's own link can be combined with a click from a cash back site is not confirmed.
+## BeFrugal's bonus for new members
 
-## Does a TurboTax order bring the bonus for new members?
-
-- **BeFrugal's $10:** TurboTax is not on BeFrugal's list of stores that do not count toward it, read December 28, 2026. A new member who joins through a member's link gets the $10 after earning $10 in cash back. {{turbo:bonus}} More: [how BeFrugal's bonus works](/befrugal-sign-up-bonus-how-it-works/).
-- **Rakuten's {{rkbonus:now}}:** not confirmed for TurboTax, because the cash back comes only after filing. Take another order first: [what counts toward it](/rakuten-bonus-qualifying-purchase-what-counts/).
-
-## Who should skip it
-
-- Your return qualifies for the Free Edition.
-- You buy the downloaded version from TurboTax itself. Bought at another store it may earn: see TurboTax Desktop above.
-- You start early and file weeks later.
-- Your bank or employer takes more off the fee than the cash back would bring.
+TurboTax is not on BeFrugal's list of stores that do not count toward its $10, read December 28, 2026. A new member who joins through a member's link gets the $10 after earning $10 in cash back. {{turbo:bonus}} More: [how BeFrugal's bonus works](/befrugal-sign-up-bonus-how-it-works/).
 
 ## Quick answers
 
 **What rate does Rakuten pay at TurboTax?**
 {{Rate:TurboTax}} on {{rateday:TurboTax}}. {{since:TurboTax}} Only paid online federal filings earn it.
 
-**Does the state return earn cash back?**
-No. Rakuten excludes state filings, and BeFrugal lists only federal products.
+**Does H&R Block earn cash back at Rakuten?**
+{{tax:hrday}}
 
-**How long after the click can the return be filed?**
-Rakuten's terms give 7 days. BeFrugal's name no number of days, but count the order only once the federal return is filed.
+**Does tax software count toward Rakuten's bonus for new members?**
+Not confirmed. Rakuten's terms count purchases that earn cash back, and only the federal fee does.
 
 If the cash back does not appear at Rakuten, see [what to do when cash back did not track](/rakuten-missing-cash-back-what-to-do/). When the money is paid: [Rakuten's payment days](/rakuten-when-do-you-get-paid/).
 
 ## Sources
 
 - [Rakuten: TurboTax store page](https://www.rakuten.com/turbotax.com)
+- [Rakuten: H&R Block store page](https://www.rakuten.com/shop/hrblock)
+- [Rakuten: TaxSlayer store page](https://www.rakuten.com/shop/taxslayer)
+- [Rakuten: TaxAct store page](https://www.rakuten.com/shop/taxact)
 - [BeFrugal: TurboTax store page](https://www.befrugal.com/store/turbotax/)
 - [BeFrugal: Stores that do not count toward the bonus](https://www.befrugal.com/bonus-exclusions/)
 - [BeFrugal: Terms and conditions](https://www.befrugal.com/help/termsandconditions/)
 - [Intuit: Where to buy TurboTax Desktop](https://ttlc.intuit.com/turbotax-support/en-us/help-article/intuit-product-orders/obtain-authentic-turbotax-programs/L1yYfitCw_US_en_US)
+- [IRS: Free File](https://www.irs.gov/filing/irs-free-file-do-your-taxes-for-free)
 - [IRS: First day of the 2026 filing season](https://www.irs.gov/newsroom/irs-announces-first-day-of-2026-filing-season-online-tools-and-resources-help-with-tax-filing)
 - [IRS: Get ready now for the 2027 filing season](https://www.irs.gov/newsroom/irs-reminder-get-ready-now-for-2027-filing-season)
