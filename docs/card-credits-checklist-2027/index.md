@@ -14,12 +14,6 @@ This page is information, not financial advice. No link on it pays this site. Th
 
 Tick a credit once you have used it. Ticks stay in your own browser and clear by themselves when the next period starts. Under each table you can put that card's last days into your calendar.
 
-## Three things to do in January
-
-- **Airline for the Platinum's $200.** If you already chose one, January is the one month in which Amex's rule lets you change it, online or by phone. Do nothing and last year's airline stays. If you never chose one, you can do it at any time, but fees charged before that do not count. [What the airline credit covers](/amex-platinum-airline-fee-credit-what-counts/).
-- **Uber Cash.** January's amount is $15 on the Platinum and $10 on the Gold; the Platinum's $35 was for December only. If it is missing, see [why Uber Cash may not show](/amex-platinum-uber-credit-worth-it/).
-- **Hotel credit.** Since January 1, 2027 a Fine Hotels + Resorts booking needs two nights to earn it, as The Hotel Collection already did.
-
 ## How fresh these days are
 
 Amex figures were last read between November 20 and December 8, 2026, partly on review sites and on Uber's page. Six of the Platinum credits were read on Amex's own page on December 23. Chase figures were last read between November 21 and December 30, 2026, mostly in Chase's own terms and guides. Uber's terms for Uber Cash and Chase's terms for dining, StubHub and the two hotel credits were read again on December 29, those for DoorDash and Lyft on December 30.
@@ -57,7 +51,8 @@ No source we read names the day for Walmart+. For the Oura Ring it comes from As
 
 To do in January:
 
-- Check your airline. It can be changed once a year, in January; otherwise last year's choice stays.
+- Check your airline. It can be changed once a year, in January, online or by phone; otherwise last year's choice stays. If you never chose one, you can at any time, but fees charged before that do not count ([what the airline credit covers](/amex-platinum-airline-fee-credit-what-counts/)).
+- Look for January's Uber Cash: $15 here and $10 on the Gold. The Platinum's $35 was for December only. If it is missing, see [why Uber Cash may not show](/amex-platinum-uber-credit-worth-it/).
 - Enroll before you pay for streaming, Walmart+, Resy, lululemon, Equinox or an Oura Ring. For the hotel, CLEAR+ and Uber One credits, sources differ.
 - Plan two nights for the hotel credit. One-night Fine Hotels + Resorts bookings made from January 1, 2027 no longer earn it ([the hotel rules](/amex-platinum-hotel-credit-how-it-works/)).
 
