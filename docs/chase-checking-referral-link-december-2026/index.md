@@ -1,7 +1,7 @@
-# Chase checking referral link, January 2027: $175, $400 or $650
+# Chase checking referral link, December 2026: $175, $400 or $650
 
 Source: https://itsworththefee.com/chase-checking-referral-link-december-2026/
-Facts checked: 2027-01-01
+Facts checked: 2026-12-21
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
 A Chase checking referral link read on December 10, 2026 showed three new-customer bonuses: $175 on Chase Secure Banking after 10 qualifying transactions in 90 days, $400 on Chase Total Checking after $1,000 of direct deposits within 90 days, and $650 on Chase Premier Plus Checking after $15,000 of new money held for 90 days. Chase's public offer page for Total Checking, read on January 1, 2027, showed the same $400 after $1,000 of direct deposits within 90 days.
@@ -47,7 +47,7 @@ This is a bank account offer. The Chase Sapphire credit card referral is a separ
 
 ## Quick answers
 
-**What is the Chase checking referral bonus in January 2027?**
+**What is the Chase checking referral bonus in December 2026?**
 On December 10, 2026 the referral page showed $175 on Secure Banking, $400 on Total Checking after $1,000 of direct deposits within 90 days, and $650 on Premier Plus Checking after $15,000 of new money held for 90 days.
 
 **Can I get the Chase checking bonus if I already bank with Chase?**
