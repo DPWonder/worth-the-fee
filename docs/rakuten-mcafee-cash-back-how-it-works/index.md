@@ -4,7 +4,7 @@ Source: https://itsworththefee.com/rakuten-mcafee-cash-back-how-it-works/
 Rates read: 2027-01-01
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On January 1, 2027, Rakuten's page for McAfee showed 30% cash back. Rakuten's terms on that page, read January 1, 2027, say cash back is paid on the first enrollment only, and renewals earn nothing. That is the lowest of our 31 daily readings since Dec 2; the highest was 95%, last seen Dec 30.
+On January 1, 2027, Rakuten's page for McAfee showed 30% cash back. Rakuten's terms on that page, read January 1, 2027, say cash back is paid on the first enrollment only, and renewals earn nothing. That is the lowest of our 31 daily readings since Dec 2; the highest was 95%, last seen Dec 30. BeFrugal's page for McAfee showed up to 50% cash back the same morning, for up to $120 of a new member's first order, then up to 45%.
 
 ## Every reading of McAfee
 
@@ -58,7 +58,7 @@ Read 2027-01-01.
 ## Quick answers
 
 **What is the Rakuten cash back rate at McAfee today?**
-On January 1, 2027, Rakuten's page for McAfee showed 30% cash back. Rakuten's terms on that page, read January 1, 2027, say cash back is paid on the first enrollment only, and renewals earn nothing. That is the lowest of our 31 daily readings since Dec 2; the highest was 95%, last seen Dec 30.
+On January 1, 2027, Rakuten's page for McAfee showed 30% cash back. Rakuten's terms on that page, read January 1, 2027, say cash back is paid on the first enrollment only, and renewals earn nothing. That is the lowest of our 31 daily readings since Dec 2; the highest was 95%, last seen Dec 30. BeFrugal's page for McAfee showed up to 50% cash back the same morning, for up to $120 of a new member's first order, then up to 45%.
 
 **What is the highest Rakuten rate McAfee has shown?**
 The highest of our 31 daily readings since December 2, 2026 is 95% cash back, last seen December 30, 2026. The lowest is 30% cash back, last seen January 1, 2027.

@@ -5,7 +5,7 @@ Rate read from Rakuten: 2027-01-01
 Facts checked: 2026-12-14
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On January 1, 2027, Rakuten's page for Nordstrom showed no cash back (the same on all 39 days we read it since Nov 24).
+On January 1, 2027, Rakuten's page for Nordstrom showed no cash back (the same on all 39 days we read it since Nov 24). BeFrugal's page for Nordstrom showed no cash back the same morning.
 
 Not at Nordstrom on the day checked, and yes at Nordstrom Rack. On Monday, December 14, 2026, Rakuten's Nordstrom page showed no cash back, as on every morning since November 24, while its Nordstrom Rack page showed 2%, as on every morning since November 29. On November 21, 2026, the Nordstrom page read "No Cash Back". At the Rack, gift cards and five brands are excluded.
 

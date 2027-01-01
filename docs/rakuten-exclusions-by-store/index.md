@@ -84,7 +84,7 @@ The 112 stores in alphabetical order, each with the day its terms were read and 
 | LG | Dec 2 | Projectors, air conditioners, soundbars, non-LG products and orders outside LG's US site earn nothing. |
 | Loft | Jan 1 | Gift cards earn nothing, and an outside coupon code may void the cash back. |
 | MAC Cosmetics | Dec 2 | Viva Glam products, gift cards and orders from MAC PRO member accounts earn nothing. |
-| Macy's | Dec 31 | Mattresses, furniture, electronics and marketplace items earn 1.5%, and several brands earn nothing. |
+| Macy's | Jan 1 | Items from marketplace sellers earn 1.5%, and several brands earn nothing. |
 | Mattress Firm | Dec 8 | Orders by phone, by chat, through a Sleep Expert's email or made in store with DreamHUB earn nothing. |
 | McAfee | Jan 1 | Cash back is paid on the first enrollment only, and renewals earn nothing. |
 | Men's Wearhouse | Jan 1 | Clearance items, tuxedo rentals and gift cards earn nothing. |

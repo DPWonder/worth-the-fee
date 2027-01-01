@@ -4,7 +4,7 @@ Source: https://itsworththefee.com/rakuten-crate-and-barrel-cash-back-how-it-wor
 Rates read: 2027-01-01
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On January 1, 2027, Rakuten's page for Crate & Barrel showed no cash back. That is the lowest of our 34 daily readings since Nov 29; the highest was up to 15%, last seen Nov 30.
+On January 1, 2027, Rakuten's page for Crate & Barrel showed no cash back. That is the lowest of our 34 daily readings since Nov 29; the highest was up to 15%, last seen Nov 30. BeFrugal's page for Crate & Barrel showed no cash back the same morning.
 
 ## Every reading of Crate & Barrel
 
@@ -60,7 +60,7 @@ Read 2026-12-02.
 ## Quick answers
 
 **What is the Rakuten cash back rate at Crate & Barrel today?**
-On January 1, 2027, Rakuten's page for Crate & Barrel showed no cash back. That is the lowest of our 34 daily readings since Nov 29; the highest was up to 15%, last seen Nov 30.
+On January 1, 2027, Rakuten's page for Crate & Barrel showed no cash back. That is the lowest of our 34 daily readings since Nov 29; the highest was up to 15%, last seen Nov 30. BeFrugal's page for Crate & Barrel showed no cash back the same morning.
 
 **What is the highest Rakuten rate Crate & Barrel has shown?**
 The highest of our 34 daily readings since November 29, 2026 is up to 15% cash back, last seen November 30, 2026. The lowest is no cash back, last seen January 1, 2027.

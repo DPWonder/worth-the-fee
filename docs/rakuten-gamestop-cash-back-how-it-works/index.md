@@ -5,7 +5,7 @@ Rate read from Rakuten: 2027-01-01
 Facts checked: 2026-12-14
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On January 1, 2027, Rakuten's page for GameStop showed no cash back (the same on all 35 days we read it since Nov 28).
+On January 1, 2027, Rakuten's page for GameStop showed no cash back (the same on all 35 days we read it since Nov 28). BeFrugal's page for GameStop showed 6% cash back the same morning, for up to $120 of a new member's first order, then 1%.
 
 No. No cash back on any of 35 mornings read from November 28, 2026 to January 1, 2027. With no rate, games, consoles, pre-owned items, collectibles and trade-ins earn nothing; the one related listing with a rate was GameStop gift cards from a separate seller, at 1%.
 

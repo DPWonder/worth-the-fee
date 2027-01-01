@@ -4,7 +4,7 @@ Source: https://itsworththefee.com/rakuten-canon-cash-back-how-it-works/
 Rates read: 2027-01-01
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On January 1, 2027, Rakuten's page for Canon showed 5% cash back. Rakuten's terms on that page, read December 10, 2026, say a list of named cameras and lenses, gift cards, reseller orders and Canon business orders earn nothing. In our 31 daily readings since Dec 2 it has ranged from up to 2.5% to 10% (the high last seen Dec 26).
+On January 1, 2027, Rakuten's page for Canon showed 5% cash back. Rakuten's terms on that page, read December 10, 2026, say a list of named cameras and lenses, gift cards, reseller orders and Canon business orders earn nothing. In our 31 daily readings since Dec 2 it has ranged from up to 2.5% to 10% (the high last seen Dec 26). BeFrugal's page for Canon showed up to 7.5% cash back the same morning, for a new member's first order (at most $6 extra), then up to 2.5%.
 
 ## Every reading of Canon
 
@@ -64,7 +64,7 @@ Read 2026-12-10.
 ## Quick answers
 
 **What is the Rakuten cash back rate at Canon today?**
-On January 1, 2027, Rakuten's page for Canon showed 5% cash back. Rakuten's terms on that page, read December 10, 2026, say a list of named cameras and lenses, gift cards, reseller orders and Canon business orders earn nothing. In our 31 daily readings since Dec 2 it has ranged from up to 2.5% to 10% (the high last seen Dec 26).
+On January 1, 2027, Rakuten's page for Canon showed 5% cash back. Rakuten's terms on that page, read December 10, 2026, say a list of named cameras and lenses, gift cards, reseller orders and Canon business orders earn nothing. In our 31 daily readings since Dec 2 it has ranged from up to 2.5% to 10% (the high last seen Dec 26). BeFrugal's page for Canon showed up to 7.5% cash back the same morning, for a new member's first order (at most $6 extra), then up to 2.5%.
 
 **What is the highest Rakuten rate Canon has shown?**
 The highest of our 31 daily readings since December 2, 2026 is 10% cash back, last seen December 26, 2026. The lowest is up to 2.5% cash back, last seen December 18, 2026.

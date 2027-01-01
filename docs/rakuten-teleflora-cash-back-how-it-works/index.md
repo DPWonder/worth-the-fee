@@ -4,7 +4,7 @@ Source: https://itsworththefee.com/rakuten-teleflora-cash-back-how-it-works/
 Rates read: 2027-01-01
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On January 1, 2027, Rakuten's page for Teleflora showed 15% cash back. Rakuten's terms on that page, read January 1, 2027, say funeral and sympathy flowers and Luxury Bouquets & Gifts earn nothing, and coupon codes are not allowed with cash back. That is the lowest of our 31 daily readings since Dec 2; the highest was 25%, last seen Dec 23.
+On January 1, 2027, Rakuten's page for Teleflora showed 15% cash back. Rakuten's terms on that page, read January 1, 2027, say funeral and sympathy flowers and Luxury Bouquets & Gifts earn nothing, and coupon codes are not allowed with cash back. That is the lowest of our 31 daily readings since Dec 2; the highest was 25%, last seen Dec 23. BeFrugal's page for Teleflora showed up to 14% cash back the same morning, for new Teleflora customers on a new member's first BeFrugal order (at most $6 extra), 9% on a later one, 5% for repeat customers (7.77% on a new member's first order).
 
 ## Every reading of Teleflora
 
@@ -64,7 +64,7 @@ Read 2027-01-01.
 ## Quick answers
 
 **What is the Rakuten cash back rate at Teleflora today?**
-On January 1, 2027, Rakuten's page for Teleflora showed 15% cash back. Rakuten's terms on that page, read January 1, 2027, say funeral and sympathy flowers and Luxury Bouquets & Gifts earn nothing, and coupon codes are not allowed with cash back. That is the lowest of our 31 daily readings since Dec 2; the highest was 25%, last seen Dec 23.
+On January 1, 2027, Rakuten's page for Teleflora showed 15% cash back. Rakuten's terms on that page, read January 1, 2027, say funeral and sympathy flowers and Luxury Bouquets & Gifts earn nothing, and coupon codes are not allowed with cash back. That is the lowest of our 31 daily readings since Dec 2; the highest was 25%, last seen Dec 23. BeFrugal's page for Teleflora showed up to 14% cash back the same morning, for new Teleflora customers on a new member's first BeFrugal order (at most $6 extra), 9% on a later one, 5% for repeat customers (7.77% on a new member's first order).
 
 **What is the highest Rakuten rate Teleflora has shown?**
 The highest of our 31 daily readings since December 2, 2026 is 25% cash back, last seen December 23, 2026. The lowest is 15% cash back, last seen January 1, 2027.

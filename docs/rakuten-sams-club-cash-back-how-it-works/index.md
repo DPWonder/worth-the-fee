@@ -5,7 +5,7 @@ Rate read from Rakuten: 2027-01-01
 Facts checked: 2026-12-22
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On January 1, 2027, Rakuten's page for Sam's Club showed 1% cash back (1 Membership Rewards point per dollar if your Rakuten account is set to Amex points; the lowest of our 39 daily readings since Nov 24).
+On January 1, 2027, Rakuten's page for Sam's Club showed 1% cash back (1 Membership Rewards point per dollar if your Rakuten account is set to Amex points; the lowest of our 39 daily readings since Nov 24). BeFrugal's page for Sam's Club showed 2% cash back the same morning.
 
 Yes. On Tuesday, December 22, 2026, Rakuten's Sam's Club page showed 1% cash back, down from 3% on December 21. On Saturday, December 19, 2026, Rakuten's Sam's Club page showed 3% cash back, up from 1% on December 18. On Tuesday, December 15, 2026, Rakuten's Sam's Club page showed 1% cash back, down from 10% on December 14. On Monday, December 14, it showed 10% cash back, after 3% on December 11 to 13 and 2% on December 8 to 10. On December 3, 2026, it showed up to 8%: 8% on new memberships, marked "was 4%", and 2% on all other eligible items, marked "was 1%". On November 24, 2026 the same tiers read 9% and 3%. Groceries, household essentials, membership renewals, Scan & Go purchases, cell phones and iPads earn nothing.
 

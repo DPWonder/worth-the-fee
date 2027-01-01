@@ -44,7 +44,7 @@ An accessory or spare part from Dyson earns $0, whatever the rate, and so does a
 
 ## The same stores on BeFrugal
 
-At BeFrugal, by its terms of December 23, 2026, Dyson robots, refurbished machines, accessories and some V8 and UP19 models earn nothing, and neither do SharkNinja items of $75 or less. Rakuten as read on January 1, 2027, BeFrugal on December 31, 2026:
+At BeFrugal, by its terms of December 23, 2026, Dyson robots, refurbished machines, accessories and some V8 and UP19 models earn nothing, and neither do SharkNinja items of $75 or less. Rakuten as read on January 1, 2027, BeFrugal on January 1, 2027:
 
 - **Dyson:** Rakuten 1%; BeFrugal 7% for up to $120 of a new member's first order, then 2%. Higher for every order: BeFrugal.
 - **iRobot:** Rakuten 2%; BeFrugal up to 13% for a new member's first order (at most $6 extra), then up to 8%. Higher for every order: BeFrugal.

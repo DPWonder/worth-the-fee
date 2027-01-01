@@ -5,7 +5,7 @@ Rate read from Rakuten: 2027-01-01
 Facts checked: 2026-12-07
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On January 1, 2027, Rakuten's page for Bath & Body Works showed no cash back (the same on all 35 days we read it since Nov 28).
+On January 1, 2027, Rakuten's page for Bath & Body Works showed no cash back (the same on all 35 days we read it since Nov 28). BeFrugal's page for Bath & Body Works showed no cash back the same morning.
 
 No. No cash back on any of 35 mornings read from November 28, 2026 to January 1, 2027. With no rate, nothing at the store earns: candles, soaps, body care, sale items and gift cards alike. On November 27, 2026 (Black Friday), its Rakuten page carried the label Coupons Only.
 

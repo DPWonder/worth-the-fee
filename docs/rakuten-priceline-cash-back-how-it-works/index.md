@@ -5,7 +5,7 @@ Rate read from Rakuten: 2027-01-01
 Facts checked: 2026-12-23
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On January 1, 2027, Rakuten's page for Priceline showed up to 4% cash back (up to 4 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the lowest of our 38 daily readings since Nov 24).
+On January 1, 2027, Rakuten's page for Priceline showed up to 4% cash back (up to 4 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the lowest of our 38 daily readings since Nov 24). BeFrugal's page for Priceline showed up to 11% cash back the same morning, for a new member's first order (at most $6 extra), then up to 6%.
 
 Yes. The biggest exclusion is coupon codes: the terms say an order placed with any coupon or promotional code earns nothing. On 31 of 38 mornings read since November 24, 2026, the rate was higher than on January 1, 2027 (up to 4%): the highest was up to 10% (December 1, 2026), the most recent up to 8% (December 31, 2026).
 

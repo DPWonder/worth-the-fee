@@ -1,81 +1,77 @@
 # Rakuten vs BeFrugal cash back rates today, store by store
 
 Source: https://itsworththefee.com/rakuten-vs-befrugal-rates-today/
-Rates read: 2026-12-31
+Rates read: 2027-01-01
 Publisher: Worth the Fee (independent; this page carries disclosed referral links)
 
-On December 31, 2026, we read the cash back rate for 319 stores on both Rakuten and BeFrugal: BeFrugal's rate for every order was higher at 137, Rakuten's rate at 93, and 80 were tied. The other 9 showed a dollar amount in place of a percentage and were not compared. BeFrugal's pages show a higher figure at 233 of these stores, mostly 5 points more, but only for a new member's first order, where it adds at most $6. Many rates are "up to" rates that apply to some items only, so the higher rate is not always the higher payout on what you buy.
+On January 1, 2027, we read the cash back rate for 317 stores on both Rakuten and BeFrugal: BeFrugal's rate for every order was higher at 135, Rakuten's rate at 93, and 80 were tied. The other 9 showed a dollar amount in place of a percentage and were not compared. BeFrugal's pages show a higher figure at 223 of these stores, mostly 5 points more, but only for a new member's first order, where it adds at most $6. Many rates are "up to" rates that apply to some items only, so the higher rate is not always the higher payout on what you buy.
+
+New to both sites? A first $100 order brings more at Rakuten at all 217 stores where both sums can be worked out, because of its $50 bonus for joining through a member's link, if every item earns cash back. BeFrugal's higher first-order rate is counted in. On a first $500 order it is 208 of 216. For somebody who has never ordered from the store, BeFrugal brings more at Temu on a $100 order ($60 against $52) and at Shein on a $500 order ($91 against $65).
 
 For one store and one order: type both at https://itsworththefee.com/rakuten-vs-befrugal-rates-today/#look-up and the page shows what each site's rate pays on it in dollars, new-member bonus included.
 
-## Every store read at both sites on December 31, 2026
+## Every store read at both sites on January 1, 2027
 
 | Store | Rakuten | BeFrugal, later orders | On BeFrugal's page | Higher rate |
 |---|---|---|---|---|
-| McAfee | 70% | Up to 45% | up to 50% for up to $120 of a new member's first order, then up to 45% | Rakuten |
 | NordVPN | 20% | 40% | 45% for up to $120 of a new member's first order, then 40%, both for new NordVPN subscriptions only | BeFrugal |
 | Blue Apron | 20% | 3% | 10% for new Blue Apron customers on a new member's first BeFrugal order (at most $6 extra), 5% on a later one, 3% for repeat customers (6% on a new member's first order) | Rakuten |
-| Teleflora | 22% | 5% | 14% for new Teleflora customers on a new member's first BeFrugal order (at most $6 extra), 9% on a later one, 5% for repeat customers (7.77% on a new member's first order) | Rakuten |
+| McAfee | 30% | Up to 45% | up to 50% for up to $120 of a new member's first order, then up to 45% | BeFrugal |
+| Walmart | None | Up to 14% | up to 21% for a new member's first order (at most $6 extra), then up to 14% | BeFrugal |
+| FTD | 18% | 5% | 10% for up to $120 of a new member's first order, then 5% | Rakuten |
 | Kate Spade | 2% | 15% | 20% for up to $120 of a new member's first order, then 15%, both for new Kate Spade customers only | BeFrugal |
-| AliExpress | 18% | Up to 6% | up to 11% for a new member's first order (at most $6 extra), then up to 6% | Rakuten |
-| Walmart | None | Up to 12% | up to 18% for a new member's first order (at most $6 extra), then up to 12% | BeFrugal |
+| Puma | 3% | Up to 15% | up to 20% for a new member's first order (at most $6 extra), then up to 15% | BeFrugal |
 | Home Depot | None | Up to 10.1% | up to 10.1% for that day only (at most $6 extra); its standard rate is up to 8% | BeFrugal |
 | Best Buy | Up to 10% | Up to 20% | Up to 20% | BeFrugal |
-| FTD | 15% | 5% | 10% for up to $120 of a new member's first order, then 5% | Rakuten |
 | ProFlowers | 15% | 5% | 10% for up to $120 of a new member's first order, then 5% | Rakuten |
-| Puma | 3% | Up to 13% | up to 18% for a new member's first order (at most $6 extra), then up to 13% | BeFrugal |
-| Macy's | 2% | Up to 10% | up to 15% for a new member's first order (at most $6 extra), then up to 10% | BeFrugal |
+| Teleflora | 15% | 5% | 14% for new Teleflora customers on a new member's first BeFrugal order (at most $6 extra), 9% on a later one, 5% for repeat customers (7.77% on a new member's first order) | Rakuten |
+| 1-800-Flowers | 2% | 10% | 10% for that day only and on up to $150 of an order; its standard rate is 8% | BeFrugal |
+| AliExpress | 18% | Up to 10% | up to 10% for that day only (at most $6 extra); its standard rate is up to 6% | Rakuten |
+| QVC | 2% | 10% | 10% for that day only and on up to $150 of an order; its standard rate is 8% | BeFrugal |
+| Bluemercury | 10% | 3% | 8% for up to $120 of a new member's first order, then 3% | Rakuten |
 | CVS | 3% | 10% | 10% for that day only and on up to $150 of an order; its standard rate is 6% | BeFrugal |
+| JCPenney | None | 7% | 7% for that day only and on up to $150 of an order; its standard rate is 3% | BeFrugal |
 | Nectar | 5% | Up to 12% | up to 17% for a new member's first order (at most $6 extra), then up to 12% | BeFrugal |
 | Oakley | Up to 4% | Up to 11% | up to 16% for a new member's first order (at most $6 extra), then up to 11% | BeFrugal |
 | OtterBox | 3% | 10% | 15% for up to $120 of a new member's first order, then 10% | BeFrugal |
-| 1-800-Flowers | 2% | 8% | 13% for up to $120 of a new member's first order, then 8% | BeFrugal |
+| iHerb | 10% | 4% | 9% for up to $120 of a new member's first order, then 4% | Rakuten |
 | iRobot | 2% | Up to 8% | up to 13% for a new member's first order (at most $6 extra), then up to 8% | BeFrugal |
-| QVC | 2% | 8% | 13% for up to $120 of a new member's first order, then 8% | BeFrugal |
-| Reebok | 4% | 10% | 15% for up to $120 of a new member's first order, then 10% | BeFrugal |
+| Kiehl's | 2% | 8% | 13% for up to $120 of a new member's first order, then 8% | BeFrugal |
+| Old Navy | 2% | 8% | 8% for that day only and on up to $150 of an order; its standard rate is 4% | BeFrugal |
 | Shipt | Up to 10% | 4% | 9% for up to $120 of a new member's first order, then 4%, both for new Shipt customers only | Rakuten |
-| Under Armour | 2% | 8% | 13% for up to $120 of a new member's first order, then 8% | BeFrugal |
-| Budget | 5% | None | None | Rakuten |
 | Casper | 2% | Up to 7% | 20% for new Casper customers on a new member's first BeFrugal order (at most $6 extra), 15% on a later one, up to 7% for repeat customers (up to 9.33% on a new member's first order) | BeFrugal |
-| Eddie Bauer | 2% | 7% | 12% for up to $120 of a new member's first order, then 7% | BeFrugal |
-| Estee Lauder | 5% | 10% | 15% for up to $120 of a new member's first order, then 10% | BeFrugal |
 | GetYourGuide | 2% | 7% | 12% for up to $120 of a new member's first order, then 7% | BeFrugal |
 | Hertz | None | 5% | 10% for up to $120 of a new member's first order, then 5% | BeFrugal |
-| NARS | 6% | 1% | 6% for up to $120 of a new member's first order, then 1% | Rakuten |
+| HSN | 2% | 7% | 7% for that day only and on up to $150 of an order; its standard rate is 1% | BeFrugal |
+| Macy's | Up to 3% | 8% | 8% for that day only and on up to $150 of an order; its standard rate is 5% | BeFrugal |
+| New Balance | 3% | 8% | 8% for that day only and on up to $150 of an order; its standard rate is 5% | BeFrugal |
 | Rosetta Stone | 2% | 7% | 12% for up to $120 of a new member's first order, then 7% | BeFrugal |
 | Tory Burch | 6% | 1% | 6% for up to $120 of a new member's first order, then 1% | Rakuten |
 | TurboTax | 5% | 10% | 15% for up to $120 of a new member's first order, then 10% | BeFrugal |
 | Udemy | 5% | 10% | 15% for up to $120 of a new member's first order, then 10% | BeFrugal |
-| The Bouqs | 8.5% | 4% | 9% for up to $120 of a new member's first order, then 4% | Rakuten |
+| Temu | 2% | 6.66% | 50% for new Temu customers on a new member's first BeFrugal order (at most $6 extra), 45% on a later one, 6.66% for repeat customers | BeFrugal |
 | Aldo | 2% | 6% | 11% for up to $120 of a new member's first order, then 6% | BeFrugal |
-| Callaway Golf | 5% | 1% | 6% for up to $120 of a new member's first order, then 1% | Rakuten |
 | Fenty Beauty | 2% | 6% | 11% for up to $120 of a new member's first order, then 6% | BeFrugal |
 | Grubhub | Up to 4% | None | None | Rakuten |
-| HSN | 2% | 6% | 11% for up to $120 of a new member's first order, then 6% | BeFrugal |
-| Kiehl's | 4% | 8% | 13% for up to $120 of a new member's first order, then 8% | BeFrugal |
-| LensCrafters | 4% | Up to 8% | up to 13% for a new member's first order (at most $6 extra), then up to 8% | BeFrugal |
 | NYX Cosmetics | 4% | 8% | 13% for up to $120 of a new member's first order, then 8% | BeFrugal |
-| Saks Fifth Avenue | 2% | 6% | 11% for up to $120 of a new member's first order, then 6% | BeFrugal |
+| Reebok | 4% | 8% | 13% for up to $120 of a new member's first order, then 8% | BeFrugal |
 | Sam Edelman | 3% | Up to 7% | up to 12% for a new member's first order (at most $6 extra), then up to 7% | BeFrugal |
+| Sephora | 2% | 6% | 6% for that day only and on up to $150 of an order; its standard rate is 4% | BeFrugal |
 | Sixt | 4% | None | None | Rakuten |
 | Skechers | 6% | 2% | 7% for up to $120 of a new member's first order, then 2% | Rakuten |
-| Temu | 2% | 6% | 45% for new Temu customers, 6% for repeat customers | BeFrugal |
 | Tripadvisor | 4% | None | None | Rakuten |
 | 1-800 Contacts | 4% | 1% | 11% for new 1-800 Contacts customers on a new member's first BeFrugal order (at most $6 extra), 6% on a later one, 1% for repeat customers (1.83% on a new member's first order) | Rakuten |
-| Agoda | 3% | 6% | 11% for up to $120 of a new member's first order, then 6% | BeFrugal |
 | Alamo | None | 3% | 8% for up to $120 of a new member's first order, then 3% | BeFrugal |
-| Avis | 5% | 2% | 7% for up to $120 of a new member's first order, then 2% | Rakuten |
-| Charlotte Tilbury | 2% | 5% | 10% for up to $120 of a new member's first order, then 5% | BeFrugal |
 | Expedia | Up to 3% | Up to 6% | up to 11% for a new member's first order (at most $6 extra), then up to 6% | BeFrugal |
-| Finish Line | 2% | 5% | 10% for up to $120 of a new member's first order, then 5% | BeFrugal |
 | GNC | 4% | 1% | 6% for up to $120 of a new member's first order, then 1% | Rakuten |
+| Hotels.com | 1% | Up to 4% | up to 9% for a new member's first order (at most $6 extra), then up to 4% | BeFrugal |
+| Kohl's | 2% | 5% | 5% for that day only and on up to $250 of an order; its standard rate is 2% | BeFrugal |
 | Levi's | 5% | 2% | 7% for up to $120 of a new member's first order, then 2% | Rakuten |
 | Office Depot | 2% | Up to 5% | up to 10% for a new member's first order (at most $6 extra), then up to 5% | BeFrugal |
-| Ray-Ban | Up to 8% | Up to 11% | up to 16% for a new member's first order (at most $6 extra), then up to 11% | BeFrugal |
-| Sephora | 2% | 5% | 5% for that day only and on up to $150 of an order; its standard rate is 4% | BeFrugal |
 | Sperry | 2% | 5% | 10% for up to $120 of a new member's first order, then 5% | BeFrugal |
-| Sunglass Hut | Up to 8% | Up to 11% | up to 16% for a new member's first order (at most $6 extra), then up to 11% | BeFrugal |
 | Ticketmaster | Up to 3% | None | None | Rakuten |
+| Under Armour | 2% | 5% | 10% for up to $120 of a new member's first order, then 5% | BeFrugal |
+| Budget | 2.5% | None | None | Rakuten |
 | Canon | 5% | Up to 2.5% | up to 7.5% for a new member's first order (at most $6 extra), then up to 2.5% | Rakuten |
 | Harry's | 3.5% | 1% | 12% for new Harry's customers on a new member's first BeFrugal order (at most $6 extra), 7% on a later one, 1% for repeat customers (1.71% on a new member's first order) | Rakuten |
 | Men's Wearhouse | Up to 2.5% | Up to 5% | up to 10% for a new member's first order (at most $6 extra), then up to 5% | BeFrugal |
@@ -90,11 +86,12 @@ For one store and one order: type both at https://itsworththefee.com/rakuten-vs-
 | Banana Republic | 2% | 4% | 9% for up to $120 of a new member's first order, then 4% | BeFrugal |
 | Belk | 2% | 4% | 9% for up to $120 of a new member's first order, then 4% | BeFrugal |
 | Benefit Cosmetics | 2% | 4% | 9% for up to $120 of a new member's first order, then 4% | BeFrugal |
-| Bluemercury | 10% | 8% | 13% for up to $120 of a new member's first order, then 8% | Rakuten |
+| Bobbi Brown | 2% | 4% | 9% for up to $120 of a new member's first order, then 4% | BeFrugal |
 | Bombas | 2% | 4% | 9% for up to $120 of a new member's first order, then 4% | BeFrugal |
-| Booking.com | Up to 8% | Up to 6% | up to 11% for a new member's first order (at most $6 extra), then up to 6% | Rakuten |
+| Booking.com | Up to 4% | Up to 6% | up to 11% for a new member's first order (at most $6 extra), then up to 6% | BeFrugal |
 | Brooks Running | 2% | None | None | Rakuten |
 | Build-A-Bear | 2% | None | None | Rakuten |
+| Callaway Golf | 3% | 1% | 6% for up to $120 of a new member's first order, then 1% | Rakuten |
 | CB2 | Up to 2% | None | None | Rakuten |
 | Chico's | 2% | 4% | 9% for up to $120 of a new member's first order, then 4% | BeFrugal |
 | Coach | 2% | None | None | Rakuten |
@@ -102,20 +99,19 @@ For one store and one order: type both at https://itsworththefee.com/rakuten-vs-
 | Columbia | 2% | 4% | 9% for up to $120 of a new member's first order, then 4% | BeFrugal |
 | Cricut | 2% | 4% | 9% for up to $120 of a new member's first order, then 4% | BeFrugal |
 | Dickies | 2% | 4% | 9% for up to $120 of a new member's first order, then 4% | BeFrugal |
+| Eddie Bauer | 2% | 4% | 9% for up to $120 of a new member's first order, then 4% | BeFrugal |
 | Enterprise | None | 2% | 7% for up to $120 of a new member's first order, then 2% | BeFrugal |
-| EyeBuyDirect | Up to 10% | Up to 12% | up to 17% for a new member's first order (at most $6 extra), then up to 12% | BeFrugal |
-| Farfetch | 3% | 1% | 6% for up to $120 of a new member's first order, then 1% | Rakuten |
+| EyeBuyDirect | Up to 10% | Up to 8% | up to 13% for a new member's first order (at most $6 extra), then up to 8% | Rakuten |
+| Finish Line | 3% | 5% | 10% for up to $120 of a new member's first order, then 5% | BeFrugal |
 | Gap | 2% | 4% | 9% for up to $120 of a new member's first order, then 4% | BeFrugal |
 | Gap Factory | 2% | 4% | 9% for up to $120 of a new member's first order, then 4% | BeFrugal |
 | Garmin | 2% | None | None | Rakuten |
 | Golf Galaxy | 2% | 4% | 9% for up to $120 of a new member's first order, then 4% | BeFrugal |
-| Groupon | 2% | Up to 4% | 12% for new Groupon customers on a new member's first BeFrugal order (at most $6 extra), 7% on a later one, up to 4% for repeat customers (up to 6.85% on a new member's first order) | BeFrugal |
 | Guess | 2% | 4% | 9% for up to $120 of a new member's first order, then 4% | BeFrugal |
 | H&M | 2% | None | None | Rakuten |
+| H&R Block | 2% | None | None | Rakuten |
 | Hollister | 2% | None | None | Rakuten |
-| iHerb | 2% | 4% | 9% for up to $120 of a new member's first order, then 4% | BeFrugal |
 | JD Sports | 3% | 5% | 10% for up to $120 of a new member's first order, then 5% | BeFrugal |
-| Kendra Scott | 2% | None | None | Rakuten |
 | Keurig | 2% | 4% | 9% for up to $120 of a new member's first order, then 4% | BeFrugal |
 | La-Z-Boy | 2% | 4% | 9% for up to $120 of a new member's first order, then 4% | BeFrugal |
 | Lands' End | 2% | 4% | 9% for up to $120 of a new member's first order, then 4% | BeFrugal |
@@ -124,16 +120,14 @@ For one store and one order: type both at https://itsworththefee.com/rakuten-vs-
 | Lucky Brand | 2% | 4% | 9% for up to $120 of a new member's first order, then 4% | BeFrugal |
 | Michael Kors | 2% | 4% | 9% for up to $120 of a new member's first order, then 4% | BeFrugal |
 | National Car Rental | None | 2% | 7% for up to $120 of a new member's first order, then 2% | BeFrugal |
-| New Balance | 3% | 5% | 10% for up to $120 of a new member's first order, then 5% | BeFrugal |
 | NFL Shop | 2% | 4% | 9% for up to $120 of a new member's first order, then 4% | BeFrugal |
-| Nike | 2% | 4% | 4% | BeFrugal |
 | Nordstrom Rack | 2% | None | None | Rakuten |
-| Old Navy | 2% | 4% | 9% for up to $120 of a new member's first order, then 4% | BeFrugal |
 | Orbitz | Up to 3% | Up to 5% | up to 10% for a new member's first order (at most $6 extra), then up to 5% | BeFrugal |
 | Oriental Trading | 2% | 4% | 9% for up to $120 of a new member's first order, then 4% | BeFrugal |
 | Pandora | 2% | None | None | Rakuten |
-| Priceline | Up to 8% | Up to 6% | up to 11% for a new member's first order (at most $6 extra), then up to 6% | Rakuten |
+| Priceline | Up to 4% | Up to 6% | up to 11% for a new member's first order (at most $6 extra), then up to 6% | BeFrugal |
 | Purple | 2% | None | None | Rakuten |
+| Ray-Ban | Up to 8% | Up to 6% | up to 11% for a new member's first order (at most $6 extra), then up to 6% | Rakuten |
 | Rothy's | 2% | 4% | 9% for up to $120 of a new member's first order, then 4% | BeFrugal |
 | Shein | 3% | 1% | 20% for new Shein customers on a new member's first BeFrugal order (at most $6 extra), 15% on a later one, 1% for repeat customers (1.33% on a new member's first order) | Rakuten |
 | Soma | 2% | 4% | 9% for up to $120 of a new member's first order, then 4% | BeFrugal |
@@ -141,11 +135,11 @@ For one store and one order: type both at https://itsworththefee.com/rakuten-vs-
 | Spirit Halloween | None | 2% | 7% for up to $120 of a new member's first order, then 2% | BeFrugal |
 | Stanley | 2% | None | None | Rakuten |
 | Staples | 2% | 4% | 9% for up to $120 of a new member's first order, then 4% | BeFrugal |
-| Steve Madden | 2% | 4% | 9% for up to $120 of a new member's first order, then 4% | BeFrugal |
 | StubHub | 2% | 4% | 9% for up to $120 of a new member's first order, then 4% | BeFrugal |
 | Sur La Table | 2% | 4% | 9% for up to $120 of a new member's first order, then 4% | BeFrugal |
 | Swarovski | 2% | 4% | 9% for up to $120 of a new member's first order, then 4% | BeFrugal |
 | Tarte | 4% | Up to 6% | up to 11% for a new member's first order (at most $6 extra), then up to 6% | BeFrugal |
+| The Bouqs | 2% | 4% | 9% for up to $120 of a new member's first order, then 4% | BeFrugal |
 | The North Face | 2% | None | None | Rakuten |
 | The Vitamin Shoppe | 2% | None | None | Rakuten |
 | ThriftBooks | 2% | None | None | Rakuten |
@@ -154,10 +148,11 @@ For one store and one order: type both at https://itsworththefee.com/rakuten-vs-
 | Trip.com | Up to 5% | Up to 7% | up to 12% for a new member's first order (at most $6 extra), then up to 7% | BeFrugal |
 | Uniqlo | 2% | None | None | Rakuten |
 | Victoria's Secret | 2% | None | None | Rakuten |
+| Vitamix | 3% | 5% | 10% for up to $120 of a new member's first order, then 5% | BeFrugal |
 | Vivid Seats | 2% | Up to 4% | up to 9% for a new member's first order (at most $6 extra), then up to 4% | BeFrugal |
 | Walgreens | 2% | 4% | 9% for up to $120 of a new member's first order, then 4% | BeFrugal |
 | White House Black Market | 2% | 4% | 9% for up to $120 of a new member's first order, then 4% | BeFrugal |
-| JCPenney | None | 1.8% | 1.8% | BeFrugal |
+| Zappos | 2% | 4% | 4% | BeFrugal |
 | At Home | 2% | 0.5% | 5.5% for up to $120 of a new member's first order, then 0.5% | Rakuten |
 | Jared | 2% | 0.5% | 5.5% for up to $120 of a new member's first order, then 0.5% | Rakuten |
 | L'Occitane | 4% | 2.5% | 7.5% for up to $120 of a new member's first order, then 2.5% | Rakuten |
@@ -165,6 +160,7 @@ For one store and one order: type both at https://itsworththefee.com/rakuten-vs-
 | Acer | 3% | 4% | 9% for up to $120 of a new member's first order, then 4% | BeFrugal |
 | Adorama | 2% | 1% | 6% for up to $120 of a new member's first order, then 1% | Rakuten |
 | Aerie | 2% | 1% | 6% for up to $120 of a new member's first order, then 1% | Rakuten |
+| Agoda | 5% | 6% | 11% for up to $120 of a new member's first order, then 6% | BeFrugal |
 | Alo Yoga | 2% | 3% | 8% for up to $120 of a new member's first order, then 3%, both for new Alo Yoga customers only | BeFrugal |
 | Ann Taylor | 2% | 1% | 6% for up to $120 of a new member's first order, then 1% | Rakuten |
 | Ashley | 2% | 1% | 6% for up to $120 of a new member's first order, then 1% | Rakuten |
@@ -175,22 +171,24 @@ For one store and one order: type both at https://itsworththefee.com/rakuten-vs-
 | Books-A-Million | 2% | 3% | 8% for up to $120 of a new member's first order, then 3% | BeFrugal |
 | Calvin Klein | 2% | 3% | 8% for up to $120 of a new member's first order, then 3% | BeFrugal |
 | Champs Sports | 3% | 4% | 9% for up to $120 of a new member's first order, then 4% | BeFrugal |
+| Charlotte Tilbury | 2% | 1% | 6% for up to $120 of a new member's first order, then 1% | Rakuten |
 | Chewy | 2% | 1% | 6% for up to $120 of a new member's first order, then 1% | Rakuten |
 | Crocs | 3% | 2% | 7% for up to $120 of a new member's first order, then 2% | Rakuten |
 | Dermstore | 3% | Up to 4% | up to 9% for up to $120 of a new member's first order, then up to 4% | BeFrugal |
 | Dyson | 1% | 2% | 7% for up to $120 of a new member's first order, then 2% | BeFrugal |
 | eBay | 1% | None | None | Rakuten |
 | Edible Arrangements | 2% | 3% | 8% for up to $120 of a new member's first order, then 3% | BeFrugal |
+| Estee Lauder | 3% | 4% | 9% for up to $120 of a new member's first order, then 4% | BeFrugal |
 | Etsy | 1% | None | None | Rakuten |
 | Express | None | 1% | 6% for up to $120 of a new member's first order, then 1% | BeFrugal |
 | Famous Footwear | 2% | 1% | 6% for up to $120 of a new member's first order, then 1% | Rakuten |
 | Fanatics | 2% | 3% | 8% for up to $120 of a new member's first order, then 3% | BeFrugal |
+| Farfetch | 2% | 1% | 6% for up to $120 of a new member's first order, then 1% | Rakuten |
 | Foot Locker | 3% | 4% | 9% for up to $120 of a new member's first order, then 4% | BeFrugal |
 | GameStop | None | 1% | 6% for up to $120 of a new member's first order, then 1% | BeFrugal |
 | Hey Dude | 3% | 4% | 9% for up to $120 of a new member's first order, then 4% | BeFrugal |
-| Hotels.com | Up to 3% | Up to 4% | up to 9% for a new member's first order (at most $6 extra), then up to 4% | BeFrugal |
 | Hydro Flask | 3% | 2% | 7% for up to $120 of a new member's first order, then 2% | Rakuten |
-| IHG | Up to 5% | Up to 4% | up to 9% for a new member's first order (at most $6 extra), then up to 4% | Rakuten |
+| IHG | Up to 5% | Up to 6% | up to 6% for that day only (at most $6 extra); its standard rate is up to 4% | BeFrugal |
 | J.Crew | 2% | 3% | 8% for up to $120 of a new member's first order, then 3% | BeFrugal |
 | J.Crew Factory | 2% | 3% | 8% for up to $120 of a new member's first order, then 3% | BeFrugal |
 | J.Jill | 2% | 3% | 8% for up to $120 of a new member's first order, then 3% | BeFrugal |
@@ -201,11 +199,12 @@ For one store and one order: type both at https://itsworththefee.com/rakuten-vs-
 | Kay Jewelers | 2% | 1% | 6% for up to $120 of a new member's first order, then 1% | Rakuten |
 | KitchenAid | 3% | 2% | 7% for up to $120 of a new member's first order, then 2% | Rakuten |
 | L.L.Bean | 2% | 3% | 8% for up to $120 of a new member's first order, then 3% | BeFrugal |
-| LG | 5% | 6% | 11% for up to $120 of a new member's first order, then 6% | BeFrugal |
+| LG | 5% | 4% | 9% for up to $120 of a new member's first order, then 4% | Rakuten |
 | Lowe's | 1% | Up to 2% | up to 7% for a new member's first order (at most $6 extra), then up to 2% | BeFrugal |
 | Mattress Firm | Up to 4% | 3% | 8% for up to $120 of a new member's first order, then 3% | Rakuten |
 | Merrell | 3% | 2% | 7% for up to $120 of a new member's first order, then 2% | Rakuten |
 | Minted | 2% | 1% | 6% for up to $120 of a new member's first order, then 1%, both for new Minted customers only | Rakuten |
+| NARS | 2% | 1% | 6% for up to $120 of a new member's first order, then 1% | Rakuten |
 | NBA Store | 2% | 3% | 8% for up to $120 of a new member's first order, then 3% | BeFrugal |
 | Omaha Steaks | 4% | 3% | 8% for up to $120 of a new member's first order, then 3% | Rakuten |
 | Origins | 2% | 1% | 6% for up to $120 of a new member's first order, then 1% | Rakuten |
@@ -215,7 +214,6 @@ For one store and one order: type both at https://itsworththefee.com/rakuten-vs-
 | Quill | 2% | 1% | 6% for up to $120 of a new member's first order, then 1%, both for new Quill customers only | Rakuten |
 | Saatva | 2% | 3% | 8% for up to $120 of a new member's first order, then 3% | BeFrugal |
 | Sam's Club | 1% | 2% | 2% | BeFrugal |
-| Samsung | Up to 3% | 2% | 7% for up to $120 of a new member's first order, then 2% | Rakuten |
 | Saucony | 2% | 3% | 8% for up to $120 of a new member's first order, then 3% | BeFrugal |
 | SeaWorld | 2% | 3% | 8% for up to $120 of a new member's first order, then 3% | BeFrugal |
 | Shari's Berries | 2% | 3% | 8% for up to $120 of a new member's first order, then 3% | BeFrugal |
@@ -223,22 +221,24 @@ For one store and one order: type both at https://itsworththefee.com/rakuten-vs-
 | Shopbop | 2% | 1% | 6% for up to $120 of a new member's first order, then 1% | Rakuten |
 | Shutterfly | 2% | 1% | 8% for new Shutterfly customers on a new member's first BeFrugal order (at most $6 extra), 3% on a later one, 1% for repeat customers (2.66% on a new member's first order) | Rakuten |
 | Sony | 2% | 3% | 8% for up to $120 of a new member's first order, then 3% | BeFrugal |
+| Steve Madden | 3% | 4% | 9% for up to $120 of a new member's first order, then 4% | BeFrugal |
+| Sunglass Hut | Up to 8% | Up to 7% | up to 12% for a new member's first order (at most $6 extra), then up to 7% | Rakuten |
 | Sweetwater | 1% | None | None | Rakuten |
+| Target | 1% | None | None | Rakuten |
 | The Body Shop | 4% | 3% | 8% for up to $120 of a new member's first order, then 3% | Rakuten |
 | Timberland | 2% | 1% | 6% for up to $120 of a new member's first order, then 1% | Rakuten |
 | Torrid | 2% | 3% | 8% for up to $120 of a new member's first order, then 3% | BeFrugal |
 | Tumi | 2% | 1% | 6% for up to $120 of a new member's first order, then 1% | Rakuten |
-| Vrbo | 3% | 2% | 7% for up to $120 of a new member's first order, then 2% | Rakuten |
-| Yankee Candle | None | 1% | 6% for up to $120 of a new member's first order, then 1% | BeFrugal |
+| Vrbo | 1% | 2% | 7% for up to $120 of a new member's first order, then 2% | BeFrugal |
+| Yankee Candle | None | 1% | 8% for new Yankee Candle customers on a new member's first BeFrugal order (at most $6 extra), 3% on a later one, 1% for repeat customers (2.66% on a new member's first order) | BeFrugal |
 | Zazzle | 2% | 3% | 8% for up to $120 of a new member's first order, then 3% | BeFrugal |
-| Target | 1% | 0.1% | 0.1% for that day only and on up to $1,000 of an order; its standard rate is 0.01% | Rakuten |
 | Lancome | 2% | 1.2% | 1.2% | Rakuten |
+| Groupon | 2% | 1.42% | 10% for new Groupon customers on a new member's first BeFrugal order (at most $6 extra), 7% on a later one, 1.42% for repeat customers | Rakuten |
+| Avis | 2.5% | 2% | 7% for up to $120 of a new member's first order, then 2% | Rakuten |
 | Harry & David | 2.5% | 2% | 7% for up to $120 of a new member's first order, then 2% | Rakuten |
 | Jos. A. Bank | 2.5% | 3% | 8% for up to $120 of a new member's first order, then 3% | BeFrugal |
 | LEGO | Up to 2.5% | 3% | 8% for up to $120 of a new member's first order, then 3% | BeFrugal |
 | Madewell | 2% | 1.5% | 6.5% for up to $120 of a new member's first order, then 1.5% | Rakuten |
-| Vitamix | 4.5% | 5% | 10% for up to $120 of a new member's first order, then 5% | BeFrugal |
-| Zappos | 2% | 2.4% | 2.4% | BeFrugal |
 | Tractor Supply | 1% | 1.2% | 1.2% | BeFrugal |
 | Academy Sports | 2% | 2% | 7% for up to $120 of a new member's first order, then 2% | Same |
 | Adidas | Up to 4% | 4% | 4% | Same |
@@ -250,7 +250,6 @@ For one store and one order: type both at https://itsworththefee.com/rakuten-vs-
 | Bath & Body Works | None | None | None | Same |
 | Bloomingdale's | 2% | 2% | 7% for up to $120 of a new member's first order, then 2% | Same |
 | Blue Nile | None | None | None | Same |
-| Bobbi Brown | 4% | 4% | 9% for up to $120 of a new member's first order, then 4% | Same |
 | Brooks Brothers | 2% | 2% | 7% for up to $120 of a new member's first order, then 2% | Same |
 | Cabela's | 3% | 3% | 8% for up to $120 of a new member's first order, then 3% | Same |
 | Carhartt | 2% | 2% | 7% for up to $120 of a new member's first order, then 2% | Same |
@@ -266,7 +265,6 @@ For one store and one order: type both at https://itsworththefee.com/rakuten-vs-
 | e.l.f. Cosmetics | 5% | 5% | 10% for up to $120 of a new member's first order, then 5% | Same |
 | GlassesUSA | 2.5% | 2.5% | 7.5% for up to $120 of a new member's first order, then 2.5% | Same |
 | Godiva | 2% | 2% | 7% for up to $120 of a new member's first order, then 2% | Same |
-| H&R Block | None | None | None | Same |
 | Hallmark | None | None | None | Same |
 | Hanna Andersson | 2% | 2% | 7% for up to $120 of a new member's first order, then 2% | Same |
 | Harbor Freight | None | None | None | Same |
@@ -276,14 +274,14 @@ For one store and one order: type both at https://itsworththefee.com/rakuten-vs-
 | HP | Up to 3% | Up to 3% | up to 8% for a new member's first order (at most $6 extra), then up to 3% | Same |
 | IT Cosmetics | None | None | None | Same |
 | Kirkland's | None | None | None | Same |
-| Kohl's | 2% | 2% | 7% for up to $120 of a new member's first order, then 2% | Same |
 | Lane Bryant | 2% | 2% | 7% for up to $120 of a new member's first order, then 2% | Same |
+| LensCrafters | 8% | Up to 8% | up to 13% for a new member's first order (at most $6 extra), then up to 8% | Same |
 | Lids | 2% | 2% | 7% for up to $120 of a new member's first order, then 2% | Same |
 | Lululemon | None | None | None | Same |
 | MAC Cosmetics | 2% | 2% | 7% for up to $120 of a new member's first order, then 2% | Same |
 | Marriott | 3% | 3% | 8% for up to $120 of a new member's first order, then 3% | Same |
 | Maurices | 2% | 2% | 7% for up to $120 of a new member's first order, then 2% | Same |
-| Mixbook | 4% | 4% | 13% for new Mixbook customers on a new member's first BeFrugal order (at most $6 extra), 8% on a later one, 4% for repeat customers (6.5% on a new member's first order) | Same |
+| Mixbook | 4% | 4% | 11% for new Mixbook customers on a new member's first BeFrugal order (at most $6 extra), 6% on a later one, 4% for repeat customers (7.33% on a new member's first order) | Same |
 | Neiman Marcus | 2% | 2% | 7% for up to $120 of a new member's first order, then 2% | Same |
 | Newegg | 1% | 1% | 6% for up to $120 of a new member's first order, then 1% | Same |
 | Nordstrom | None | None | None | Same |
@@ -293,8 +291,10 @@ For one store and one order: type both at https://itsworththefee.com/rakuten-vs-
 | Pottery Barn | None | None | None | Same |
 | REI | None | None | None | Same |
 | Revolve | None | None | None | Same |
+| Saks Fifth Avenue | 2% | 2% | 7% for up to $120 of a new member's first order, then 2% | Same |
 | Saks Off 5th | None | None | None | Same |
 | Sally Beauty | 2% | 2% | 7% for up to $120 of a new member's first order, then 2% | Same |
+| Samsung | Up to 2% | 2% | 7% for up to $120 of a new member's first order, then 2% | Same |
 | Sierra | None | None | None | Same |
 | Snapfish | 2% | Up to 2% | 9% for new Snapfish customers on a new member's first BeFrugal order (at most $6 extra), 4% on a later one, up to 2% for repeat customers (up to 4.5% on a new member's first order) | Same |
 | Southwest Airlines | None | None | None | Same |
@@ -321,9 +321,9 @@ For one store and one order: type both at https://itsworththefee.com/rakuten-vs-
 | Zales | 2% | 2% | 7% for up to $120 of a new member's first order, then 2% | Same |
 | Zumiez | None | None | None | Same |
 | CheapOair | Up to $15 | Up to $25 | Up to $25 | Not compared |
-| Disney+ | Up to $15 | Up to $15 | Up to $15 | Not compared |
+| Disney+ | Up to $12.50 | Up to $15 | Up to $15 | Not compared |
 | DoorDash | None | $3 | $3 for new DoorDash customers only, and not in the DoorDash app | BeFrugal |
-| HelloFresh | Up to $20 | $10 | $10 for new HelloFresh customers only | Not compared |
+| HelloFresh | $20 | $10 | $10 for new HelloFresh customers only | Not compared |
 | Instacart | 1% | $5 | $5 for new Instacart customers only | Not compared |
 | Mint Mobile | Up to $10 | $5 | $5 for new Mint Mobile customers only | Not compared |
 | Paramount+ | Up to $4.50 | None | None | Rakuten |
@@ -335,13 +335,16 @@ For one store and one order: type both at https://itsworththefee.com/rakuten-vs-
 ## Quick answers
 
 **Does Rakuten or BeFrugal pay more cash back today?**
-By the rate that later orders earn too, not only a new member's first, read on December 31, 2026, BeFrugal paid more at 137 of the 319 stores we read at both sites, Rakuten paid more at 93, and 80 were the same (30 of those showed no cash back at either site). 9 were not compared because a site showed a dollar amount in place of a percentage. BeFrugal's own pages show a higher figure at 233 of them: that is for a new member's first order, where it adds at most $6. By that figure BeFrugal is ahead at 235. Many of these are "up to" rates, which apply to some items only.
+By the rate that later orders earn too, not only a new member's first, read on January 1, 2027, BeFrugal paid more at 135 of the 317 stores we read at both sites, Rakuten paid more at 93, and 80 were the same (29 of those showed no cash back at either site). 9 were not compared because a site showed a dollar amount in place of a percentage. BeFrugal's own pages show a higher figure at 223 of them: that is for a new member's first order, where it adds at most $6. By that figure BeFrugal is ahead at 234. Many of these are "up to" rates, which apply to some items only.
+
+**New to both: does a first order bring more at Rakuten or at BeFrugal?**
+By the rates read on January 1, 2027, BeFrugal's higher first-order rate included, a first $100 order brings somebody new more at Rakuten at all 217 stores where both sums can be worked out, and a first $500 order at 208 of 216. For somebody who has never ordered from the store, BeFrugal brings more at Temu on a $100 order ($60 against $52) and at Shein on a $500 order ($91 against $65). Rakuten adds a $50 bonus for people who join through a member's link and spend $50 within 90 days; BeFrugal, by its refer-a-friend page, adds $10 once you have earned $10 there. The sums hold only if every item earns cash back. After the first order, compare the two rates store by store.
 
 **Where is the gap between Rakuten and BeFrugal widest today?**
-In BeFrugal's favor, the widest gap on December 31, 2026 was at NordVPN (BeFrugal 40%, Rakuten 20%). In Rakuten's favor, it was at McAfee (BeFrugal up to 45%, Rakuten 70%). The gap is between the two rates as read, not between what a given item earns.
+In BeFrugal's favor, the widest gap on January 1, 2027 was at NordVPN (BeFrugal 40%, Rakuten 20%). In Rakuten's favor, it was at Blue Apron (BeFrugal 3%, Rakuten 20%). The gap is between the two rates as read, not between what a given item earns.
 
 **Which stores pay cash back on BeFrugal when Rakuten shows none?**
-On December 31, 2026, 12 stores showed no cash back on Rakuten and a rate on BeFrugal: Walmart (BeFrugal up to 12%, Rakuten none), Home Depot (BeFrugal up to 10.1%, Rakuten none), Hertz (BeFrugal 5%, Rakuten none), Alamo (BeFrugal 3%, Rakuten none), Enterprise (BeFrugal 2%, Rakuten none), National Car Rental (BeFrugal 2%, Rakuten none), Spirit Halloween (BeFrugal 2%, Rakuten none), JCPenney (BeFrugal 1.8%, Rakuten none) and 4 more. The reverse, a rate on Rakuten and none on BeFrugal, was true at 30 stores.
+On January 1, 2027, 12 stores showed no cash back on Rakuten and a rate on BeFrugal: Walmart (BeFrugal up to 14%, Rakuten none), Home Depot (BeFrugal up to 10.1%, Rakuten none), JCPenney (BeFrugal 7%, Rakuten none), Hertz (BeFrugal 5%, Rakuten none), Alamo (BeFrugal 3%, Rakuten none), Enterprise (BeFrugal 2%, Rakuten none), National Car Rental (BeFrugal 2%, Rakuten none), Spirit Halloween (BeFrugal 2%, Rakuten none) and 4 more. The reverse, a rate on Rakuten and none on BeFrugal, was true at 31 stores.
 
 ## Sources
 

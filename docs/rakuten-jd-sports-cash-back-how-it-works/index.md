@@ -4,7 +4,7 @@ Source: https://itsworththefee.com/rakuten-jd-sports-cash-back-how-it-works/
 Rates read: 2027-01-01
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On January 1, 2027, Rakuten's page for JD Sports showed 3% cash back. Rakuten's terms on that page, read January 1, 2027, say Jordan, Dunk, new releases, gift cards and app orders earn nothing. That is the lowest of our 34 daily readings since Nov 29; the highest was 23%, last seen Dec 22.
+On January 1, 2027, Rakuten's page for JD Sports showed 3% cash back. Rakuten's terms on that page, read January 1, 2027, say Jordan, Dunk, new releases, gift cards and app orders earn nothing. That is the lowest of our 34 daily readings since Nov 29; the highest was 23%, last seen Dec 22. BeFrugal's page for JD Sports showed 10% cash back the same morning, for up to $120 of a new member's first order, then 5%.
 
 ## Every reading of JD Sports
 
@@ -67,7 +67,7 @@ Read 2027-01-01.
 ## Quick answers
 
 **What is the Rakuten cash back rate at JD Sports today?**
-On January 1, 2027, Rakuten's page for JD Sports showed 3% cash back. Rakuten's terms on that page, read January 1, 2027, say Jordan, Dunk, new releases, gift cards and app orders earn nothing. That is the lowest of our 34 daily readings since Nov 29; the highest was 23%, last seen Dec 22.
+On January 1, 2027, Rakuten's page for JD Sports showed 3% cash back. Rakuten's terms on that page, read January 1, 2027, say Jordan, Dunk, new releases, gift cards and app orders earn nothing. That is the lowest of our 34 daily readings since Nov 29; the highest was 23%, last seen Dec 22. BeFrugal's page for JD Sports showed 10% cash back the same morning, for up to $120 of a new member's first order, then 5%.
 
 **What is the highest Rakuten rate JD Sports has shown?**
 The highest of our 34 daily readings since November 29, 2026 is 23% cash back, last seen December 22, 2026. The lowest is 3% cash back, last seen January 1, 2027.

@@ -4,7 +4,7 @@ Source: https://itsworththefee.com/rakuten-iherb-cash-back-how-it-works/
 Rates read: 2027-01-01
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On January 1, 2027, Rakuten's page for iHerb showed 10% cash back. Rakuten's terms on that page, read January 1, 2027, say orders placed in the iHerb app or with a customer referral code earn nothing. In our 34 daily readings since Nov 29 it has ranged from 2% to 20% (the high last seen Dec 6).
+On January 1, 2027, Rakuten's page for iHerb showed 10% cash back. Rakuten's terms on that page, read January 1, 2027, say orders placed in the iHerb app or with a customer referral code earn nothing. In our 34 daily readings since Nov 29 it has ranged from 2% to 20% (the high last seen Dec 6). BeFrugal's page for iHerb showed 9% cash back the same morning, for up to $120 of a new member's first order, then 4%.
 
 ## Every reading of iHerb
 
@@ -68,7 +68,7 @@ Read 2027-01-01.
 ## Quick answers
 
 **What is the Rakuten cash back rate at iHerb today?**
-On January 1, 2027, Rakuten's page for iHerb showed 10% cash back. Rakuten's terms on that page, read January 1, 2027, say orders placed in the iHerb app or with a customer referral code earn nothing. In our 34 daily readings since Nov 29 it has ranged from 2% to 20% (the high last seen Dec 6).
+On January 1, 2027, Rakuten's page for iHerb showed 10% cash back. Rakuten's terms on that page, read January 1, 2027, say orders placed in the iHerb app or with a customer referral code earn nothing. In our 34 daily readings since Nov 29 it has ranged from 2% to 20% (the high last seen Dec 6). BeFrugal's page for iHerb showed 9% cash back the same morning, for up to $120 of a new member's first order, then 4%.
 
 **What is the highest Rakuten rate iHerb has shown?**
 The highest of our 34 daily readings since November 29, 2026 is 20% cash back, last seen December 6, 2026. The lowest is 2% cash back, last seen December 31, 2026.

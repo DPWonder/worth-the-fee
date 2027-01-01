@@ -33,15 +33,14 @@ The terms add three limits:
 
 The requirement is a cash back total, so the spending needed depends on the store's rate. BeFrugal's terms work out cash back on the net sale amount: the total adjusted for taxes, shipping and other fees, multiplied by the store's rate.
 
-The table takes what a new member's first order earns, on so much of it as BeFrugal's terms allow, and the standard rate for everything after that, as read on December 31, 2026. The sums are this site's arithmetic.
+The table takes what a new member's first order earns, on so much of it as BeFrugal's terms allow, and the standard rate for everything after that, as read on January 1, 2027. The sums are this site's arithmetic.
 
 | Store and rate for a first order | Spend for $10 | Spend for $20 |
 |---|---|---|
-| Old Navy: 9% on up to $120, then 4% | $112 | $350 |
 | Walgreens: 9% on up to $120, then 4% | $112 | $350 |
-| Kohl's: 7% on up to $120, then 2% | $200 | $700 |
+| Old Navy: 8% on up to $150, then 4% | $125 | $350 |
+| Kohl's: 5% on up to $250, then 2% | $200 | $625 |
 | Ulta: 7% on up to $120, then 2% | $200 | $700 |
-| Nike: 4% | $250 | $500 |
 
 Rates change daily. A store shown as "up to" a rate pays less in some categories: on December 23, 2026 Home Depot showed up to 10.1%, with 10.1% on home decor categories and 1.26% on appliances, tools and building materials, for that day only. How BeFrugal's rates compare with Rakuten's is on [BeFrugal vs Rakuten](/befrugal-vs-rakuten/).
 
@@ -75,7 +74,7 @@ BeFrugal's terms say the bonus becomes payable within 30 to 90 days after the pu
 
 BeFrugal's Cash Back FAQ, read December 1, 2026, names another coupon or cash back extension or an ad blocker left on, third-party cookies turned off, Safari on an iPhone handing the visit to the store's app, items in the cart before the click, and contacting the store to change the order. A missing-cash-back inquiry must be sent within 60 days of the purchase.
 
-Is BeFrugal legit? Yes: the BBB rates it A and has accredited it since 2011 (read December 22, 2026), and on December 31, 2026 its rate for every order was higher than Rakuten's at 137 of the 319 stores this site reads on both. The reviews, complaints and payout rules are on [is BeFrugal legit](/is-befrugal-legit/).
+Is BeFrugal legit? Yes: the BBB rates it A and has accredited it since 2011 (read December 22, 2026), and on January 1, 2027 its rate for every order was higher than Rakuten's at 135 of the 317 stores this site reads on both. The reviews, complaints and payout rules are on [is BeFrugal legit](/is-befrugal-legit/).
 
 ## How it compares with Rakuten's bonus
 

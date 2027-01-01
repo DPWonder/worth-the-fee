@@ -4,7 +4,7 @@ Source: https://itsworththefee.com/rakuten-ftd-cash-back-how-it-works/
 Rates read: 2027-01-01
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On January 1, 2027, Rakuten's page for FTD showed 18% cash back. Rakuten's terms on that page, read January 1, 2027, say a Gold free-shipping membership, orders using it and checkout add-ons earn nothing. In our 31 daily readings since Dec 2 it has ranged from 15% to 20% (the high last seen Dec 14).
+On January 1, 2027, Rakuten's page for FTD showed 18% cash back. Rakuten's terms on that page, read January 1, 2027, say a Gold free-shipping membership, orders using it and checkout add-ons earn nothing. In our 31 daily readings since Dec 2 it has ranged from 15% to 20% (the high last seen Dec 14). BeFrugal's page for FTD showed 10% cash back the same morning, for up to $120 of a new member's first order, then 5%.
 
 ## Every reading of FTD
 
@@ -64,7 +64,7 @@ Read 2027-01-01.
 ## Quick answers
 
 **What is the Rakuten cash back rate at FTD today?**
-On January 1, 2027, Rakuten's page for FTD showed 18% cash back. Rakuten's terms on that page, read January 1, 2027, say a Gold free-shipping membership, orders using it and checkout add-ons earn nothing. In our 31 daily readings since Dec 2 it has ranged from 15% to 20% (the high last seen Dec 14).
+On January 1, 2027, Rakuten's page for FTD showed 18% cash back. Rakuten's terms on that page, read January 1, 2027, say a Gold free-shipping membership, orders using it and checkout add-ons earn nothing. In our 31 daily readings since Dec 2 it has ranged from 15% to 20% (the high last seen Dec 14). BeFrugal's page for FTD showed 10% cash back the same morning, for up to $120 of a new member's first order, then 5%.
 
 **What is the highest Rakuten rate FTD has shown?**
 The highest of our 31 daily readings since December 2, 2026 is 20% cash back, last seen December 14, 2026. The lowest is 15% cash back, last seen December 31, 2026.

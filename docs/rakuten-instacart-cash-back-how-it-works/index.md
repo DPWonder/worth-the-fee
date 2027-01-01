@@ -5,7 +5,7 @@ Rate read from Rakuten: 2027-01-01
 Facts checked: 2026-12-14
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On January 1, 2027, Rakuten's page for Instacart showed 1% cash back (1 Membership Rewards point per dollar if your Rakuten account is set to Amex points; the same on all 39 days we read it since Nov 24).
+On January 1, 2027, Rakuten's page for Instacart showed 1% cash back (1 Membership Rewards point per dollar if your Rakuten account is set to Amex points; the same on all 39 days we read it since Nov 24). BeFrugal's page for Instacart showed $5 cash back the same morning, for new Instacart customers only.
 
 Yes, but not in the Instacart app. The biggest exclusion is how the order is placed: purchases made directly through the Instacart mobile app earn nothing, and alcohol, gift cards, taxes, delivery fees and tips are excluded too. The rate was the same, 1%, on all 39 mornings read from November 24, 2026 to January 1, 2027.
 

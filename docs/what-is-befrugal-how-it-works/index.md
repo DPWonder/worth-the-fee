@@ -31,20 +31,20 @@ The FAQ says the wait depends on the store's return policy and payment cycle. Th
 
 ## A worked example at today's rates
 
-BeFrugal at ten stores on the morning of December 31, 2026. Most of its store pages show the rate of a new member's first order, where it adds at most $6; the terms behind them give the standard rate, which other orders earn. On $100 before tax and shipping, each percent is a dollar.
+BeFrugal at ten stores on the morning of January 1, 2027. Most of its store pages show the rate of a new member's first order, where it adds at most $6; the terms behind them give the standard rate, which other orders earn. On $100 before tax and shipping, each percent is a dollar.
 
 | Store | Standard rate | What BeFrugal's page shows, and for whom |
 |---|---|---|
-| Old Navy | 4% | 9% for up to $120 of a new member's first order, then 4% |
+| Old Navy | 4% | 8% for that day only and on up to $150 of an order; its standard rate is 4% |
 | Lenovo | 4% | 9% for up to $120 of a new member's first order, then 4% |
-| Macy's | Up to 10% | up to 15% for a new member's first order (at most $6 extra), then up to 10% |
-| Kohl's | 2% | 7% for up to $120 of a new member's first order, then 2% |
+| Macy's | 5% | 8% for that day only and on up to $150 of an order; its standard rate is 5% |
+| Kohl's | 2% | 5% for that day only and on up to $250 of an order; its standard rate is 2% |
 | Ulta | 2% | 7% for up to $120 of a new member's first order, then 2% |
 | Chewy | 1% | 6% for up to $120 of a new member's first order, then 1% |
-| Nike | 4% | 4% |
-| Sephora | 4% | 5% for that day only and on up to $150 of an order; its standard rate is 4% |
-| Target | 0.01% | 0.1% for that day only and on up to $1,000 of an order; its standard rate is 0.01% |
-| Walmart | Up to 12% | up to 18% for a new member's first order (at most $6 extra), then up to 12% |
+| Nike | no rate found | no rate found |
+| Sephora | 4% | 6% for that day only and on up to $150 of an order; its standard rate is 4% |
+| Target | None | none |
+| Walmart | Up to 14% | up to 21% for a new member's first order (at most $6 extra), then up to 14% |
 
 BeFrugal's terms work cash back out on the net sale: the total less tax, shipping and other fees. An "up to" rate is the top category only. Which site paid most at each store today is on [which cash back site pays most today](/which-cash-back-site-pays-most-today/).
 
@@ -67,7 +67,7 @@ BeFrugal's terms allow a payout request once every 15 days for amounts above $25
 
 **Highest Cash Back Guarantee.** If you buy through BeFrugal and find a higher rate at another cash back site, its terms say it matches 125% of that rate. The claim must go in within 24 hours of the purchase, with at most $25 of credit per transaction and one claim per store per member. Rates from paid membership sites are not matched.
 
-**Is it legit?** Yes: the BBB rates BeFrugal A and has accredited it since 2011 (read December 22, 2026), and on December 31, 2026 its rate for every order was higher than Rakuten's at 137 of the 319 stores read on both sites, lower at 93 and equal at 80. The reviews, complaints and payout rules are on [is BeFrugal legit](/is-befrugal-legit/).
+**Is it legit?** Yes: the BBB rates BeFrugal A and has accredited it since 2011 (read December 22, 2026), and on January 1, 2027 its rate for every order was higher than Rakuten's at 135 of the 317 stores read on both sites, lower at 93 and equal at 80. The reviews, complaints and payout rules are on [is BeFrugal legit](/is-befrugal-legit/).
 
 ## What stops a purchase from tracking
 

@@ -4,7 +4,7 @@ Source: https://itsworththefee.com/rakuten-1-800-flowers-cash-back-how-it-works/
 Rates read: 2027-01-01
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On January 1, 2027, Rakuten's page for 1-800-Flowers showed 2% cash back. Rakuten's terms on that page, read January 1, 2027, say popcorn, cookie and wine-list cards, add-ons, anything with alcohol and orders of $900 or more earn nothing. That is the lowest of our 33 daily readings since Nov 29; the highest was 15%, last seen Dec 17.
+On January 1, 2027, Rakuten's page for 1-800-Flowers showed 2% cash back. Rakuten's terms on that page, read January 1, 2027, say popcorn, cookie and wine-list cards, add-ons, anything with alcohol and orders of $900 or more earn nothing. That is the lowest of our 33 daily readings since Nov 29; the highest was 15%, last seen Dec 17. BeFrugal's page for 1-800-Flowers showed 10% cash back the same morning, for that day only and on up to $150 of an order; its standard rate is 8%.
 
 ## Every reading of 1-800-Flowers
 
@@ -66,7 +66,7 @@ Read 2027-01-01.
 ## Quick answers
 
 **What is the Rakuten cash back rate at 1-800-Flowers today?**
-On January 1, 2027, Rakuten's page for 1-800-Flowers showed 2% cash back. Rakuten's terms on that page, read January 1, 2027, say popcorn, cookie and wine-list cards, add-ons, anything with alcohol and orders of $900 or more earn nothing. That is the lowest of our 33 daily readings since Nov 29; the highest was 15%, last seen Dec 17.
+On January 1, 2027, Rakuten's page for 1-800-Flowers showed 2% cash back. Rakuten's terms on that page, read January 1, 2027, say popcorn, cookie and wine-list cards, add-ons, anything with alcohol and orders of $900 or more earn nothing. That is the lowest of our 33 daily readings since Nov 29; the highest was 15%, last seen Dec 17. BeFrugal's page for 1-800-Flowers showed 10% cash back the same morning, for that day only and on up to $150 of an order; its standard rate is 8%.
 
 **What is the highest Rakuten rate 1-800-Flowers has shown?**
 The highest of our 33 daily readings since November 29, 2026 is 15% cash back, last seen December 17, 2026. The lowest is 2% cash back, last seen January 1, 2027.

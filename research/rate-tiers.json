@@ -1,7 +1,7 @@
 {
 "befrugal": {
 "1-800 Contacts": {
-"day": "2026-12-31",
+"day": "2027-01-01",
 "tiers": [
 [
 "11%",
@@ -18,7 +18,7 @@
 ]
 },
 "ASOS": {
-"day": "2026-12-31",
+"day": "2027-01-01",
 "tiers": [
 [
 "2.66%",
@@ -42,7 +42,7 @@
 ]
 },
 "Ace Hardware": {
-"day": "2026-12-31",
+"day": "2027-01-01",
 "tiers": [
 [
 "4.5%",
@@ -59,22 +59,22 @@
 ]
 },
 "AliExpress": {
-"day": "2026-12-31",
+"day": "2027-01-01",
 "tiers": [
 [
-"11%",
+"10%",
 [
 "Womens/Mens Clothing, Garden Supplies"
 ]
 ],
 [
-"9.16%",
+"8.33%",
 [
 "Other"
 ]
 ],
 [
-"5.5%",
+"5%",
 [
 "Home/Garden, Hair/Wigs, Appliances"
 ]
@@ -82,7 +82,7 @@
 ]
 },
 "Backcountry": {
-"day": "2026-12-31",
+"day": "2027-01-01",
 "tiers": [
 [
 "9%",
@@ -99,7 +99,7 @@
 ]
 },
 "Best Buy": {
-"day": "2026-12-31",
+"day": "2027-01-01",
 "not": [
 "All Music",
 "All Prepaid Cell Phones",
@@ -137,71 +137,49 @@
 [
 "20%",
 [
-"Backbone Handheld Gaming"
+"TCL Monitors",
+"HP Printers"
 ]
 ],
 [
-"15%",
+"16%",
 [
-"Sonos Headphones",
-"Sony Sound Bars"
-]
-],
-[
-"12%",
-[
-"Blink Home Security & Monitoring",
-"TCL Monitors"
-]
-],
-[
-"10%",
-[
-"JLab Headphones"
-]
-],
-[
-"8%",
-[
-"Lenovo Tablets",
-"Logitech PC Gaming Accessories",
 "Logitech Video Games",
-"Acer - Notebooks-Googlebook",
-"Midea Major Appliances"
-]
-],
-[
-"6%",
-[
 "Acer Mini PCs",
-"reMarkable Tablets"
+"Corsair Computer Cards & Components"
 ]
 ],
 [
-"4%",
+"10.66%",
 [
-"Corsair Home Computing Accessories",
-"Dell Laptops",
-"HP Gaming Laptops",
-"HP Mini PCs",
-"Lenovo Mini PCs",
-"LG Major Appliances",
 "Midea Major Appliances",
+"Lenovo Mini PCs",
+"Polaroid Cameras, Camcorders & Drones"
+]
+],
+[
+"5.33%",
+[
+"HP Mini PCs",
+"LG Major Appliances",
+"Logitech PC Gaming Accessories",
 "Norelco Appliances",
 "Philips Appliances",
-"Polaroid Cameras, Camcorders & Drones",
-"Sonicare Appliances"
+"Sonicare Appliances",
+"Sony Digital Cameras & Digital Camera Accessories"
 ]
 ],
 [
-"2%",
+"2.66%",
 [
+"LG Flat-Screen TVs",
 "LG Laptops",
-"Roku Flat-Screen TVs"
+"Roku Flat-Screen TVs",
+"Shark | Ninja Brand Small Appliances, Health, Wellness & Personal Care"
 ]
 ],
 [
-"1%",
+"1.33%",
 [
 "Other (Exclusions Apply. See Terms)"
 ]
@@ -209,7 +187,7 @@
 ]
 },
 "Blue Apron": {
-"day": "2026-12-31",
+"day": "2027-01-01",
 "tiers": [
 [
 "10%",
@@ -226,7 +204,7 @@
 ]
 },
 "Booking.com": {
-"day": "2026-12-31",
+"day": "2027-01-01",
 "tiers": [
 [
 "7.33%",
@@ -257,7 +235,7 @@
 ]
 },
 "Canon": {
-"day": "2026-12-31",
+"day": "2027-01-01",
 "tiers": [
 [
 "4.5%",
@@ -274,7 +252,7 @@
 ]
 },
 "Casper": {
-"day": "2026-12-31",
+"day": "2027-01-01",
 "tiers": [
 [
 "20%",
@@ -298,7 +276,7 @@
 ]
 },
 "CheapOair": {
-"day": "2026-12-31",
+"day": "2027-01-01",
 "tiers": [
 [
 "$25",
@@ -328,7 +306,7 @@
 ]
 },
 "DSW": {
-"day": "2026-12-31",
+"day": "2027-01-01",
 "tiers": [
 [
 "3.5%",
@@ -345,7 +323,7 @@
 ]
 },
 "Dermstore": {
-"day": "2026-12-31",
+"day": "2027-01-01",
 "tiers": [
 [
 "9%",
@@ -380,7 +358,7 @@
 ]
 },
 "Dick's Sporting Goods": {
-"day": "2026-12-31",
+"day": "2027-01-01",
 "tiers": [
 [
 "7%",
@@ -397,7 +375,7 @@
 ]
 },
 "Disney+": {
-"day": "2026-12-31",
+"day": "2027-01-01",
 "tiers": [
 [
 "$7.50",
@@ -427,7 +405,7 @@
 ]
 },
 "Expedia": {
-"day": "2026-12-31",
+"day": "2027-01-01",
 "tiers": [
 [
 "11%",
@@ -463,39 +441,39 @@
 ]
 },
 "EyeBuyDirect": {
-"day": "2026-12-31",
+"day": "2027-01-01",
 "tiers": [
 [
-"17%",
+"13%",
 [
-"Other"
+"Default"
 ]
 ],
 [
-"5.66%",
+"6.5%",
 [
-"Smart Glasses / Electronics"
+"Smart Glasses"
 ]
 ]
 ]
 },
 "Groupon": {
-"day": "2026-12-31",
+"day": "2027-01-01",
 "tiers": [
 [
-"12%",
+"10%",
 [
 "New Groupon Customer Local Order"
 ]
 ],
 [
-"5.14%",
+"4.28%",
 [
 "New Groupon Customer Goods Order"
 ]
 ],
 [
-"1.71%",
+"1.42%",
 [
 "Existing Groupon Customer Local Or Goods Order",
 "Getaways (Hotels & Travel)"
@@ -504,7 +482,7 @@
 ]
 },
 "HP": {
-"day": "2026-12-31",
+"day": "2027-01-01",
 "tiers": [
 [
 "2.66%",
@@ -521,7 +499,7 @@
 ]
 },
 "Harry's": {
-"day": "2026-12-31",
+"day": "2027-01-01",
 "tiers": [
 [
 "12%",
@@ -538,7 +516,7 @@
 ]
 },
 "Home Depot": {
-"day": "2026-12-31",
+"day": "2027-01-01",
 "tiers": [
 [
 "10.1%",
@@ -575,7 +553,7 @@
 ]
 },
 "Hotels.com": {
-"day": "2026-12-31",
+"day": "2027-01-01",
 "tiers": [
 [
 "9%",
@@ -592,10 +570,10 @@
 ]
 },
 "IHG": {
-"day": "2026-12-31",
+"day": "2027-01-01",
 "tiers": [
 [
-"6.75%",
+"4.5%",
 [
 "Atwell Suites",
 "Avid Hotels",
@@ -604,7 +582,7 @@
 ]
 ],
 [
-"9%",
+"6%",
 [
 "Holiday Inn",
 "InterContinental Hotels Group",
@@ -614,7 +592,7 @@
 ]
 },
 "LensCrafters": {
-"day": "2026-12-31",
+"day": "2027-01-01",
 "tiers": [
 [
 "3.25%",
@@ -631,7 +609,7 @@
 ]
 },
 "Lowe's": {
-"day": "2026-12-31",
+"day": "2027-01-01",
 "tiers": [
 [
 "7%",
@@ -650,25 +628,8 @@
 ]
 ]
 },
-"Macy's": {
-"day": "2026-12-31",
-"tiers": [
-[
-"15%",
-[
-"Lancome"
-]
-],
-[
-"7.5%",
-[
-"Other"
-]
-]
-]
-},
 "McAfee": {
-"day": "2026-12-31",
+"day": "2027-01-01",
 "tiers": [
 [
 "$33.33",
@@ -693,7 +654,7 @@
 ]
 },
 "Men's Wearhouse": {
-"day": "2026-12-31",
+"day": "2027-01-01",
 "tiers": [
 [
 "6%",
@@ -710,16 +671,16 @@
 ]
 },
 "Mixbook": {
-"day": "2026-12-31",
+"day": "2027-01-01",
 "tiers": [
 [
-"13%",
+"11%",
 [
 "New Mixbook Customer Order"
 ]
 ],
 [
-"6.5%",
+"7.33%",
 [
 "Existing Mixbook Customer Order"
 ]
@@ -727,7 +688,7 @@
 ]
 },
 "Nectar": {
-"day": "2026-12-31",
+"day": "2027-01-01",
 "tiers": [
 [
 "11.33%",
@@ -744,7 +705,7 @@
 ]
 },
 "Oakley": {
-"day": "2026-12-31",
+"day": "2027-01-01",
 "tiers": [
 [
 "5.81%",
@@ -761,7 +722,7 @@
 ]
 },
 "Office Depot": {
-"day": "2026-12-31",
+"day": "2027-01-01",
 "tiers": [
 [
 "10%",
@@ -799,7 +760,7 @@
 ]
 },
 "Orbitz": {
-"day": "2026-12-31",
+"day": "2027-01-01",
 "tiers": [
 [
 "8%",
@@ -842,7 +803,7 @@
 ]
 },
 "PGA Tour Superstore": {
-"day": "2026-12-31",
+"day": "2027-01-01",
 "tiers": [
 [
 "7%",
@@ -859,7 +820,7 @@
 ]
 },
 "Priceline": {
-"day": "2026-12-31",
+"day": "2027-01-01",
 "tiers": [
 [
 "11%",
@@ -889,16 +850,16 @@
 ]
 },
 "Puma": {
-"day": "2026-12-31",
+"day": "2027-01-01",
 "tiers": [
 [
-"13.84%",
+"16%",
 [
 "Sale Items"
 ]
 ],
 [
-"18%",
+"20%",
 [
 "Other"
 ]
@@ -906,16 +867,16 @@
 ]
 },
 "Ray-Ban": {
-"day": "2026-12-31",
+"day": "2027-01-01",
 "tiers": [
 [
-"16%",
+"11%",
 [
 "Other"
 ]
 ],
 [
-"5.81%",
+"7.33%",
 [
 "Electronics"
 ]
@@ -923,7 +884,7 @@
 ]
 },
 "Sam Edelman": {
-"day": "2026-12-31",
+"day": "2027-01-01",
 "tiers": [
 [
 "8.57%",
@@ -940,7 +901,7 @@
 ]
 },
 "Shein": {
-"day": "2026-12-31",
+"day": "2027-01-01",
 "tiers": [
 [
 "20%",
@@ -957,7 +918,7 @@
 ]
 },
 "Shutterfly": {
-"day": "2026-12-31",
+"day": "2027-01-01",
 "tiers": [
 [
 "8%",
@@ -974,7 +935,7 @@
 ]
 },
 "Snapfish": {
-"day": "2026-12-31",
+"day": "2027-01-01",
 "tiers": [
 [
 "9%",
@@ -997,7 +958,7 @@
 ]
 },
 "Stitch Fix": {
-"day": "2026-12-31",
+"day": "2027-01-01",
 "tiers": [
 [
 "$25",
@@ -1014,16 +975,16 @@
 ]
 },
 "Sunglass Hut": {
-"day": "2026-12-31",
+"day": "2027-01-01",
 "tiers": [
 [
-"5.81%",
+"6.85%",
 [
 "Electronics"
 ]
 ],
 [
-"16%",
+"12%",
 [
 "Other"
 ]
@@ -1031,7 +992,7 @@
 ]
 },
 "Tarte": {
-"day": "2026-12-31",
+"day": "2027-01-01",
 "tiers": [
 [
 "3.66%",
@@ -1048,7 +1009,7 @@
 ]
 },
 "Teleflora": {
-"day": "2026-12-31",
+"day": "2027-01-01",
 "tiers": [
 [
 "14%",
@@ -1065,16 +1026,16 @@
 ]
 },
 "Temu": {
-"day": "2026-12-31",
+"day": "2027-01-01",
 "tiers": [
 [
-"45%",
+"50%",
 [
 "New Temu Customer Order"
 ]
 ],
 [
-"6%",
+"6.66%",
 [
 "Existing Temu Customer Order"
 ]
@@ -1082,7 +1043,7 @@
 ]
 },
 "Thrive Market": {
-"day": "2026-12-31",
+"day": "2027-01-01",
 "tiers": [
 [
 "$10",
@@ -1099,7 +1060,7 @@
 ]
 },
 "Travelocity": {
-"day": "2026-12-31",
+"day": "2027-01-01",
 "tiers": [
 [
 "3%",
@@ -1142,7 +1103,7 @@
 ]
 },
 "Trip.com": {
-"day": "2026-12-31",
+"day": "2027-01-01",
 "tiers": [
 [
 "12%",
@@ -1192,7 +1153,7 @@
 ]
 },
 "Verizon": {
-"day": "2026-12-31",
+"day": "2027-01-01",
 "tiers": [
 [
 "$150",
@@ -1215,7 +1176,7 @@
 ]
 },
 "Vivid Seats": {
-"day": "2026-12-31",
+"day": "2027-01-01",
 "tiers": [
 [
 "4.5%",
@@ -1232,10 +1193,10 @@
 ]
 },
 "Walmart": {
-"day": "2026-12-31",
+"day": "2027-01-01",
 "tiers": [
 [
-"18%",
+"21%",
 [
 "Flash Deals",
 "Extra Savings Deals"
@@ -1271,8 +1232,25 @@
 ]
 ]
 },
+"Yankee Candle": {
+"day": "2027-01-01",
+"tiers": [
+[
+"8%",
+[
+"New Yankee Candle Customer Order"
+]
+],
+[
+"2.66%",
+[
+"Existing Yankee Candle Customer Order"
+]
+]
+]
+},
 "iRobot": {
-"day": "2026-12-31",
+"day": "2027-01-01",
 "tiers": [
 [
 "13%",

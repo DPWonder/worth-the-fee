@@ -5,7 +5,7 @@ Rate read from Rakuten: 2027-01-01
 Facts checked: 2026-12-14
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On January 1, 2027, Rakuten's page for Academy Sports showed 2% cash back (2 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the lowest of our 38 daily readings since Nov 25).
+On January 1, 2027, Rakuten's page for Academy Sports showed 2% cash back (2 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the lowest of our 38 daily readings since Nov 25). BeFrugal's page for Academy Sports showed 7% cash back the same morning, for up to $120 of a new member's first order, then 2%.
 
 Yes, but only on part of the store. Clearance and sale items, Hot Deals, firearms, ammunition, firearm-related items and gift cards earn nothing. On 13 of 38 mornings read since November 25, 2026, the rate was higher than on January 1, 2027 (2%): at most 15% (November 30, 2026), most recently 4% (December 30, 2026).
 

@@ -5,7 +5,7 @@ Rate read from Rakuten: 2027-01-01
 Facts checked: 2026-12-14
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On January 1, 2027, Rakuten's page for Avis showed 2.5% cash back (2.5 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the lowest of our 39 daily readings since Nov 24).
+On January 1, 2027, Rakuten's page for Avis showed 2.5% cash back (2.5 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the lowest of our 39 daily readings since Nov 24). BeFrugal's page for Avis showed 7% cash back the same morning, for up to $120 of a new member's first order, then 2%.
 
 Yes. Rentals picked up in Alaska, rentals outside the U.S. and Canada and rentals that use the Avis Worldwide Discount earn nothing, and cash back posts only after the travel is completed. On 28 of 39 mornings read since November 24, 2026, the rate was higher than on January 1, 2027 (2.5%): at most 5%, last on December 31, 2026. It rose from 2.5% to 5% on December 4, 2026.
 

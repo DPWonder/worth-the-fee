@@ -27,7 +27,7 @@ This site reads the headline rate in each store's Rakuten page title once a morn
 
 1-800-Flowers also read 2% on November 29, 30 and December 1. Every reading is in the [rate history](/rakuten-rate-history/).
 
-BeFrugal, another cash back site, on December 31, 2026: 1-800-Flowers 13% for up to $120 of a new member's first order, then 8%; Edible Arrangements 8% for up to $120 of a new member's first order, then 3%; Godiva 7% for up to $120 of a new member's first order, then 2%. Rakuten on January 1, 2027, for every order: 2%, 2% and 2%.
+BeFrugal, another cash back site, on January 1, 2027: 1-800-Flowers 10% for that day only and on up to $150 of an order; its standard rate is 8%; Edible Arrangements 8% for up to $120 of a new member's first order, then 3%; Godiva 7% for up to $120 of a new member's first order, then 2%. Rakuten on January 1, 2027, for every order: 2%, 2% and 2%.
 
 ## What that is in dollars
 

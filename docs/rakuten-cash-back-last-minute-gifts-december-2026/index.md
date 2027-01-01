@@ -26,7 +26,7 @@ It may, but Rakuten does not promise it: its own pages do not agree, and on Janu
 
 - **How to order.** Open the store from Rakuten's site, app or extension before you fill the cart, stay in that window, pay online and choose pickup at checkout. Do not switch to the store's own app, and use only coupon codes shown on Rakuten: one from elsewhere may void the cash back, and at PetSmart it does.
 - **Ulta** pays nothing on Dior, Marketplace items, gift cards and the part paid with Ulta rewards.
-- **Macy's** pays 1.5% on electronics, furniture and mattresses, and nothing on gift cards, sunglasses, Finish Line shoes and brands such as Apple, Pandora, Hugo Boss and Birkenstock.
+- **Macy's** paid 1.5% on electronics, furniture and mattresses in December, and pays nothing on gift cards, sunglasses, Finish Line shoes and brands such as Apple, Pandora, Hugo Boss and Birkenstock.
 - **Kohl's** pays nothing on the part paid with Kohl's Cash, on gift cards, Crocs, BISSELL, Apple, Beats, JLab, Google and Amazon products, video games, or orders paid with Apple Pay.
 - **Best Buy** pays nothing on Apple products, consoles and gift cards, or on items that ship through a Texas location: in Texas, do not count on pickup.
 - **Dick's Sporting Goods and PetSmart** pay nothing on gift cards or the part paid with rewards points.

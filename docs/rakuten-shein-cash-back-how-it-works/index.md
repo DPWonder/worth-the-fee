@@ -5,7 +5,7 @@ Rate read from Rakuten: 2027-01-01
 Facts checked: 2026-12-22
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On January 1, 2027, Rakuten's page for Shein showed 3% cash back (3 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the lowest of our 38 daily readings since Nov 25).
+On January 1, 2027, Rakuten's page for Shein showed 3% cash back (3 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the lowest of our 38 daily readings since Nov 25). BeFrugal's page for Shein showed up to 20% cash back the same morning, for new Shein customers on a new member's first BeFrugal order (at most $6 extra), 15% on a later one, 1% for repeat customers (1.33% on a new member's first order).
 
 Yes. Buying or redeeming gift cards, subscriptions and the redemption of SHEIN reward points earn nothing, and a coupon code not listed on Rakuten may void the cash back. On 19 of 38 mornings read since November 25, 2026, the rate was higher than on January 1, 2027 (3%): at most 15% (November 30, 2026), most recently 14% (December 21, 2026).
 

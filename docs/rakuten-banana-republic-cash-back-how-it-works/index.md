@@ -5,7 +5,7 @@ Rate read from Rakuten: 2027-01-01
 Facts checked: 2026-12-14
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On January 1, 2027, Rakuten's page for Banana Republic showed 2% cash back (2 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the lowest of our 39 daily readings since Nov 24).
+On January 1, 2027, Rakuten's page for Banana Republic showed 2% cash back (2 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the lowest of our 39 daily readings since Nov 24). BeFrugal's page for Banana Republic showed 9% cash back the same morning, for up to $120 of a new member's first order, then 4%.
 
 Yes. Gift cards, the Peter Do Collection, Banana Republic Home and the part of an order paid with reward points earn nothing. On 2 of 39 mornings read since November 24, 2026, the rate was higher than on January 1, 2027 (2%): at most 12%, last on November 27, 2026.
 

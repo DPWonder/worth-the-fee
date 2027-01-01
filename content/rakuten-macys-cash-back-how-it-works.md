@@ -1,18 +1,20 @@
 ---
 title: Rakuten Macy's cash back: does it work, and what is excluded?
 slug: rakuten-macys-cash-back-how-it-works
-description: Furniture and electronics earn 1.5%, and gift cards earn nothing.
+description: Marketplace items earn 1.5%, and gift cards earn nothing.
 topic: rakuten
 cta: rakuten
 checked: 2026-12-23
 checked_by: hand
 ---
 
-Yes. On Wednesday, December 23, 2026, Rakuten's Macy's page showed 7% cash back, up from 4% on December 22. On Tuesday, December 22, 2026, Rakuten's Macy's page showed 4% cash back, down from 8% on December 21. On Sunday, December 20, 2026, Rakuten's Macy's page showed 8% cash back, up from 4% on December 19. On Thursday, December 17, 2026, Rakuten's Macy's page showed 4% cash back, down from 6% on December 16. On Wednesday, December 16, 2026, Rakuten showed 6% cash back at Macy's, as on December 15, down from 10% on December 14. On Monday, December 14, 2026, Rakuten showed 10% cash back at Macy's, up from 7% on December 11, 12 and 13, after 4% on December 10, 6% on December 8 and 9, 10% on December 7 and 8% on December 5 and 6, and 15% on Cyber Monday; the usual rate is 2%. Furniture, mattresses, electronics and marketplace seller items earn 1.5%, and gift cards and a list of brands earn nothing.
+Yes. On Wednesday, December 23, 2026, Rakuten's Macy's page showed 7% cash back, up from 4% on December 22. On Tuesday, December 22, 2026, Rakuten's Macy's page showed 4% cash back, down from 8% on December 21. On Sunday, December 20, 2026, Rakuten's Macy's page showed 8% cash back, up from 4% on December 19. On Thursday, December 17, 2026, Rakuten's Macy's page showed 4% cash back, down from 6% on December 16. On Wednesday, December 16, 2026, Rakuten showed 6% cash back at Macy's, as on December 15, down from 10% on December 14. On Monday, December 14, 2026, Rakuten showed 10% cash back at Macy's, up from 7% on December 11, 12 and 13, after 4% on December 10, 6% on December 8 and 9, 10% on December 7 and 8% on December 5 and 6, and 15% on Cyber Monday; the usual rate is 2%. Marketplace seller items earn 1.5%, and gift cards and a list of brands earn nothing.
 
 This page is information, not financial advice. Rates change daily, so check the store page on Rakuten on the day you buy. For this morning's headline rate here and at other stores, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
 {{ny:store:Macy's}}
+
+**Read January 1, 2027:** Rakuten's terms for Macy's no longer hold furniture, mattresses and electronics at 1.5%; only items from marketplace sellers are still named at that rate. That morning the page listed select furniture and mattresses at 3% and all other categories at 2%. The page does not say which furniture and mattresses are meant, so look for the 3% line on the day you buy.
 
 **Read December 4, 2026:** Rakuten's Macy's page showed 6% on most categories, still marked "was 2%", with furniture, mattresses, electronics and marketplace items at 1.5% and the $10 in-store offer on $100 or more still listed through December 13. This site's morning readings since Cyber Monday: 15% (Nov 30), 10% (Dec 1), 6% (Dec 2), 6% (Dec 3), 6% (Dec 4). On a $200 order of clothing, 6% is $12.00, against $20.00 on December 1 and $4.00 at the usual 2%. The same morning BeFrugal's page showed 7.5% for Macy's and Capital One Shopping's up to 6%; see [which cash back site pays most at Macy's](/which-cash-back-site-pays-the-most-at-macys/). Today's rate at other department stores is on [Rakuten department stores cash back today](/rakuten-department-stores-cash-back-today/).
 
@@ -29,7 +31,7 @@ What the same order earns at each rate:
 | $200 coat | $4.00 | $20.00 | $30.00 |
 | $350 cookware set | $7.00 | $35.00 | $52.50 |
 
-Taxes and shipping do not count; cash back is figured on what you pay for the goods after discounts. Waiting one day past Cyber Monday cost $10 on the $200 coat. Buying on December 1 still earned $16 more than the usual rate would. Items in the 1.5% group earn the same on all three days: a $1,200 mattress comes to $18.00 and a $100 marketplace seller item to $1.50, so the sale-day rate never reached them.
+Taxes and shipping do not count; cash back is figured on what you pay for the goods after discounts. Waiting one day past Cyber Monday cost $10 on the $200 coat. Buying on December 1 still earned $16 more than the usual rate would. Items in the 1.5% group, which then held furniture and mattresses too, earned the same on all three days: a $1,200 mattress comes to $18.00 and a $100 marketplace seller item to $1.50, so the sale-day rate never reached them.
 
 Each tracked store's newest reading against its Cyber Monday reading is in [Rakuten rates after Cyber Monday](/rakuten-rates-after-cyber-monday-2026/), and stores at their top reading are in [which stores are at their highest rate today](/rakuten-stores-at-highest-rate-today/). The sale days are in [Rakuten on Black Friday](/rakuten-black-friday-cash-back-2026/) and [Rakuten on Cyber Monday](/rakuten-cyber-monday-cash-back-2026/).
 
@@ -90,7 +92,7 @@ The listing says cash back is added to the Rakuten account the same day. Online 
 ## Who should skip it
 
 - You are buying a gift card, or one of the excluded brands.
-- You are buying furniture, a mattress or electronics and expect the headline rate. Those earn 1.5%.
+- You are buying from a marketplace (third-party) seller on Macy's site and expect the headline rate. Those items earn 1.5%.
 - You pay mostly with Star Dollars. That part earns nothing.
 - You have a code that is not on Rakuten and it is worth more than the cash back rate that day.
 - You are buying at a store register without a linked card. The percentages on this page are for online orders.
@@ -98,10 +100,10 @@ The listing says cash back is added to the Rakuten account the same day. Online 
 ## Quick answers
 
 **What is the Rakuten Macy's cash back rate today?**
-{{Rate:Macy's}} on {{rateday:Macy's}}. {{since:Macy's}} Furniture, mattresses and electronics earn 1.5%.
+{{Rate:Macy's}} on {{rateday:Macy's}}. {{since:Macy's}} Items from marketplace sellers earn 1.5%.
 
 **Does furniture earn the same rate?**
-No. Furniture, mattresses, electronics and marketplace seller items showed 1.5%.
+Not always. On January 1, 2027 select furniture and mattresses showed 3% and everything else 2%; through December 2026 all furniture earned 1.5%.
 
 **Do gift cards earn cash back?**
 No. Gift cards, gift certificates and corporate gift cards are on the online excluded list.

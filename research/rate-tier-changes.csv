@@ -174,3 +174,66 @@ day,site,store,item,rate,before
 2027-01-01,rakuten,Disney+,"Disney+, Hulu, ESPN Bundle Premium",$7.5,$9
 2027-01-01,rakuten,Disney+,Bundle Upgrade,$5,$6
 2027-01-01,rakuten,HelloFresh,First Box Delivered,$20,$10
+2027-01-01,befrugal,Best Buy,TCL Monitors,20%,12%
+2027-01-01,befrugal,Best Buy,HP Printers,20%,
+2027-01-01,befrugal,Best Buy,Logitech Video Games,16%,8%
+2027-01-01,befrugal,Best Buy,Acer Mini PCs,16%,6%
+2027-01-01,befrugal,Best Buy,Corsair Computer Cards & Components,16%,
+2027-01-01,befrugal,Best Buy,Midea Major Appliances,10.66%,4%
+2027-01-01,befrugal,Best Buy,Lenovo Mini PCs,10.66%,4%
+2027-01-01,befrugal,Best Buy,"Polaroid Cameras, Camcorders & Drones",10.66%,4%
+2027-01-01,befrugal,Best Buy,HP Mini PCs,5.33%,4%
+2027-01-01,befrugal,Best Buy,LG Major Appliances,5.33%,4%
+2027-01-01,befrugal,Best Buy,Logitech PC Gaming Accessories,5.33%,8%
+2027-01-01,befrugal,Best Buy,Norelco Appliances,5.33%,4%
+2027-01-01,befrugal,Best Buy,Philips Appliances,5.33%,4%
+2027-01-01,befrugal,Best Buy,Sonicare Appliances,5.33%,4%
+2027-01-01,befrugal,Best Buy,Sony Digital Cameras & Digital Camera Accessories,5.33%,
+2027-01-01,befrugal,Best Buy,LG Flat-Screen TVs,2.66%,
+2027-01-01,befrugal,Best Buy,LG Laptops,2.66%,2%
+2027-01-01,befrugal,Best Buy,Roku Flat-Screen TVs,2.66%,2%
+2027-01-01,befrugal,Best Buy,"Shark | Ninja Brand Small Appliances, Health, Wellness & Personal Care",2.66%,
+2027-01-01,befrugal,Best Buy,Other (Exclusions Apply. See Terms),1.33%,1%
+2027-01-01,befrugal,Best Buy,Backbone Handheld Gaming,gone,20%
+2027-01-01,befrugal,Best Buy,Sonos Headphones,gone,15%
+2027-01-01,befrugal,Best Buy,Sony Sound Bars,gone,15%
+2027-01-01,befrugal,Best Buy,Blink Home Security & Monitoring,gone,12%
+2027-01-01,befrugal,Best Buy,JLab Headphones,gone,10%
+2027-01-01,befrugal,Best Buy,Lenovo Tablets,gone,8%
+2027-01-01,befrugal,Best Buy,Acer - Notebooks-Googlebook,gone,8%
+2027-01-01,befrugal,Best Buy,reMarkable Tablets,gone,6%
+2027-01-01,befrugal,Best Buy,Corsair Home Computing Accessories,gone,4%
+2027-01-01,befrugal,Best Buy,Dell Laptops,gone,4%
+2027-01-01,befrugal,Best Buy,HP Gaming Laptops,gone,4%
+2027-01-01,befrugal,Macy's,Lancome,gone,15%
+2027-01-01,befrugal,Macy's,Other,gone,7.5%
+2027-01-01,befrugal,Walmart,Flash Deals,21%,18%
+2027-01-01,befrugal,Walmart,Extra Savings Deals,21%,18%
+2027-01-01,befrugal,Temu,New Temu Customer Order,50%,45%
+2027-01-01,befrugal,Temu,Existing Temu Customer Order,6.66%,6%
+2027-01-01,befrugal,Ray-Ban,Other,11%,16%
+2027-01-01,befrugal,Ray-Ban,Electronics,7.33%,5.81%
+2027-01-01,befrugal,IHG,Atwell Suites,4.5%,6.75%
+2027-01-01,befrugal,IHG,Avid Hotels,4.5%,6.75%
+2027-01-01,befrugal,IHG,EVEN Hotels,4.5%,6.75%
+2027-01-01,befrugal,IHG,Garner,4.5%,6.75%
+2027-01-01,befrugal,IHG,Holiday Inn,6%,9%
+2027-01-01,befrugal,IHG,InterContinental Hotels Group,6%,9%
+2027-01-01,befrugal,IHG,InterContinental Hotels & Resorts,6%,9%
+2027-01-01,befrugal,Puma,Sale Items,16%,13.84%
+2027-01-01,befrugal,Puma,Other,20%,18%
+2027-01-01,befrugal,Sunglass Hut,Electronics,6.85%,5.81%
+2027-01-01,befrugal,Sunglass Hut,Other,12%,16%
+2027-01-01,befrugal,Groupon,New Groupon Customer Local Order,10%,12%
+2027-01-01,befrugal,Groupon,New Groupon Customer Goods Order,4.28%,5.14%
+2027-01-01,befrugal,Groupon,Existing Groupon Customer Local Or Goods Order,1.42%,1.71%
+2027-01-01,befrugal,Groupon,Getaways (Hotels & Travel),1.42%,1.71%
+2027-01-01,befrugal,Mixbook,New Mixbook Customer Order,11%,13%
+2027-01-01,befrugal,Mixbook,Existing Mixbook Customer Order,7.33%,6.5%
+2027-01-01,befrugal,EyeBuyDirect,Default,13%,
+2027-01-01,befrugal,EyeBuyDirect,Smart Glasses,6.5%,
+2027-01-01,befrugal,EyeBuyDirect,Other,gone,17%
+2027-01-01,befrugal,EyeBuyDirect,Smart Glasses / Electronics,gone,5.66%
+2027-01-01,befrugal,AliExpress,"Womens/Mens Clothing, Garden Supplies",10%,11%
+2027-01-01,befrugal,AliExpress,Other,8.33%,9.16%
+2027-01-01,befrugal,AliExpress,"Home/Garden, Hair/Wigs, Appliances",5%,5.5%

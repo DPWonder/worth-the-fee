@@ -5,7 +5,7 @@ Rate read from Rakuten: 2027-01-01
 Facts checked: 2026-12-14
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On January 1, 2027, Rakuten's page for eBay showed 1% cash back (1 Membership Rewards point per dollar if your Rakuten account is set to Amex points; the same on all 39 days we read it since Nov 24).
+On January 1, 2027, Rakuten's page for eBay showed 1% cash back (1 Membership Rewards point per dollar if your Rakuten account is set to Amex points; the same on all 39 days we read it since Nov 24). BeFrugal's page for eBay showed no cash back the same morning.
 
 Yes, in select departments. On Monday, December 14, 2026, Rakuten's eBay page showed 1% cash back, the same as on every morning since November 24. On November 30, 2026, it was capped at $50 on any single purchase. Electronics, phones, computers, video games, gift cards and purchases made by sending the seller an offer are excluded.
 

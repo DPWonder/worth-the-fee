@@ -4,7 +4,7 @@ Source: https://itsworththefee.com/rakuten-lands-end-cash-back-how-it-works/
 Rates read: 2027-01-01
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On January 1, 2027, Rakuten's page for Lands' End showed 2% cash back. That is the lowest of our 34 daily readings since Nov 29; the highest was 18%, last seen Dec 11.
+On January 1, 2027, Rakuten's page for Lands' End showed 2% cash back. That is the lowest of our 34 daily readings since Nov 29; the highest was 18%, last seen Dec 11. BeFrugal's page for Lands' End showed 9% cash back the same morning, for up to $120 of a new member's first order, then 4%.
 
 ## Every reading of Lands' End
 
@@ -58,7 +58,7 @@ On January 1, 2027, Rakuten's page for Lands' End showed 2% cash back. That is t
 ## Quick answers
 
 **What is the Rakuten cash back rate at Lands' End today?**
-On January 1, 2027, Rakuten's page for Lands' End showed 2% cash back. That is the lowest of our 34 daily readings since Nov 29; the highest was 18%, last seen Dec 11.
+On January 1, 2027, Rakuten's page for Lands' End showed 2% cash back. That is the lowest of our 34 daily readings since Nov 29; the highest was 18%, last seen Dec 11. BeFrugal's page for Lands' End showed 9% cash back the same morning, for up to $120 of a new member's first order, then 4%.
 
 **What is the highest Rakuten rate Lands' End has shown?**
 The highest of our 34 daily readings since November 29, 2026 is 18% cash back, last seen December 11, 2026. The lowest is 2% cash back, last seen January 1, 2027.

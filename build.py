@@ -392,7 +392,9 @@ def bf_tokens(text, where=""):
         st = _BF["stores"].get(m.group(2).strip())
         if not st:
             gone(m.group(2).strip(), m.group(1))
-            return {"bfwho": "Not compared", "bfeven": "", "rkrate": "Not read that day", "bfrate": "Not read that day"}.get(m.group(1), "not read that day")
+            # Owner 2027-01-01: at Nike both sites were read on New Year's Day and neither paid; the table said "not read that day" for both. A page that was opened and gave no rate says so.
+            rk = {str(d): r for d, r in (RATE_HIST.get(m.group(2).strip()) or {}).items()}.get(max(BF_SHOWN), "Not read that day")
+            return {"bfwho": "Not compared", "bfeven": "", "rkrate": rk, "bfrate": "No rate found"}.get(m.group(1), "no rate found")
         if m.group(1) == "rkrate":
             return st[0]
         if m.group(1) == "bfrate":
@@ -3690,6 +3692,9 @@ def last_seen(k, name, day):
     read it there. BeFrugal: that morning's reading. Capital One Shopping: COS_LATEST (read until December 14, since then by hand only)."""
     d, r = (day, bf_shown(name, day)) if k == "befrugal" else COS_LATEST.get(name, ("", "")) if k == "capitaloneshopping" else ("", "")
     if not r:
+        # Owner 2027-01-01: on New Year's Day both sites stopped paying at Nike, and the box said we had never read BeFrugal's rate there. We read it every morning; that day its page gave none.
+        if k == "befrugal" and BF_SHOWN.get(day) and any(name in BF_SHOWN[x] for x in BF_SHOWN if x < day):
+            return day, "None", f"on {date.fromisoformat(day).strftime('%B %-d')} we found no rate for this store on BeFrugal's page"
         return None
     on = f"on {date.fromisoformat(d).strftime('%B %-d')}" + ("" if d == day else ", the last day we read it,")
     who = bf_who(name, d, False) if k == "befrugal" else ""

@@ -4,7 +4,7 @@ Source: https://itsworththefee.com/rakuten-hey-dude-cash-back-how-it-works/
 Rates read: 2027-01-01
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On January 1, 2027, Rakuten's page for Hey Dude showed 3% cash back. Rakuten's terms on that page, read December 2, 2026, say gift cards and orders treated as for resale earn nothing. That is the lowest of our 31 daily readings since Dec 2; the highest was 10%, last seen Dec 26.
+On January 1, 2027, Rakuten's page for Hey Dude showed 3% cash back. Rakuten's terms on that page, read December 2, 2026, say gift cards and orders treated as for resale earn nothing. That is the lowest of our 31 daily readings since Dec 2; the highest was 10%, last seen Dec 26. BeFrugal's page for Hey Dude showed 9% cash back the same morning, for up to $120 of a new member's first order, then 4%.
 
 ## Every reading of Hey Dude
 
@@ -63,7 +63,7 @@ Read 2026-12-02.
 ## Quick answers
 
 **What is the Rakuten cash back rate at Hey Dude today?**
-On January 1, 2027, Rakuten's page for Hey Dude showed 3% cash back. Rakuten's terms on that page, read December 2, 2026, say gift cards and orders treated as for resale earn nothing. That is the lowest of our 31 daily readings since Dec 2; the highest was 10%, last seen Dec 26.
+On January 1, 2027, Rakuten's page for Hey Dude showed 3% cash back. Rakuten's terms on that page, read December 2, 2026, say gift cards and orders treated as for resale earn nothing. That is the lowest of our 31 daily readings since Dec 2; the highest was 10%, last seen Dec 26. BeFrugal's page for Hey Dude showed 9% cash back the same morning, for up to $120 of a new member's first order, then 4%.
 
 **What is the highest Rakuten rate Hey Dude has shown?**
 The highest of our 31 daily readings since December 2, 2026 is 10% cash back, last seen December 26, 2026. The lowest is 3% cash back, last seen January 1, 2027.

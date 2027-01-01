@@ -1,15 +1,15 @@
 # Which cash back site pays most at AliExpress today?
 
 Source: https://itsworththefee.com/which-cash-back-site-pays-most-at-aliexpress/
-Rates read: 2026-12-31
+Rates read: 2027-01-01
 Publisher: Worth the Fee (independent; this page carries disclosed referral links)
 
-On December 31, 2026, of the two sites read that day, Rakuten had the higher rate at AliExpress, 18% against up to 6% on BeFrugal. BeFrugal's 6% is for "Womens/Mens Clothing, Garden Supplies" only; the rest of its list earns 3% to 5%. BeFrugal's page shows up to 11%: for a new member's first order (at most $6 extra), then up to 6%. Capital One Shopping has not been read since December 14, 2026 and is not ranked.
+On January 1, 2027, of the two sites read that day, Rakuten had the higher rate at AliExpress, 18% against up to 10% on BeFrugal. BeFrugal's 10% is for "Womens/Mens Clothing, Garden Supplies" only; the rest of its list earns 5% to 8.33%. BeFrugal's up to 10% is for that day only (at most $6 extra); its standard rate is up to 6%. Capital One Shopping has not been read since December 14, 2026 and is not ranked.
 
-| Site | AliExpress, 2026-12-31 |
+| Site | AliExpress, 2027-01-01 |
 |---|---|
 | Rakuten | 18% |
-| BeFrugal | Up to 6% |
+| BeFrugal | Up to 10% |
 | Capital One Shopping | Not read since December 14, 2026 |
 
 This site stopped reading Capital One Shopping's pages on December 15, 2026; its last readings are at https://itsworththefee.com/data/capital-one-shopping-rates.csv.
@@ -18,7 +18,7 @@ This page is information, not financial advice.
 
 ## Which cash back site pays the most at AliExpress today?
 
-On December 31, 2026, of the two sites read that day, Rakuten had the higher rate at AliExpress, 18% against up to 6% on BeFrugal. BeFrugal's 6% is for "Womens/Mens Clothing, Garden Supplies" only; the rest of its list earns 3% to 5%. BeFrugal's page shows up to 11%: for a new member's first order (at most $6 extra), then up to 6%. Capital One Shopping has not been read since December 14, 2026 and is not ranked.
+On January 1, 2027, of the two sites read that day, Rakuten had the higher rate at AliExpress, 18% against up to 10% on BeFrugal. BeFrugal's 10% is for "Womens/Mens Clothing, Garden Supplies" only; the rest of its list earns 5% to 8.33%. BeFrugal's up to 10% is for that day only (at most $6 extra); its standard rate is up to 6%. Capital One Shopping has not been read since December 14, 2026 and is not ranked.
 
 ## Do the three sites pay in the same form?
 
@@ -26,6 +26,6 @@ Rakuten pays cash back by check or PayPal, or as Amex or Bilt points. BeFrugal p
 
 ## Is the AliExpress rate the same on every item?
 
-Each site states its own exclusions on its AliExpress page, and a rate can change within a day. These are the rates read once on December 31, 2026; the rate a site shows when you activate is the one that counts. BeFrugal's page shows up to 11%: for a new member's first order (at most $6 extra), then up to 6%.
+Each site states its own exclusions on its AliExpress page, and a rate can change within a day. These are the rates read once on January 1, 2027; the rate a site shows when you activate is the one that counts. BeFrugal's up to 10% is for that day only (at most $6 extra); its standard rate is up to 6%.
 
 Paused since December 28, 2026: this site's own Capital One Shopping link is off while we check a problem with sign-ups.

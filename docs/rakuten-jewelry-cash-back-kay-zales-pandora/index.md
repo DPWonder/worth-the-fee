@@ -31,7 +31,7 @@ This site reads the headline rate in each store's Rakuten page title once a morn
 Other jewelry stores on December 10: Brilliant Earth up to 5%, Ross-Simons 3%, Kendra Scott 3%, BaubleBar 2.5%, Helzberg Diamonds 2%, Mejuri 2%, Swarovski 2%. Blue Nile showed no Rakuten cash back. Brilliant Earth's top rate is for small orders: by its list of January 1, 2027 an order under $500 earns 5%, one of $1,500 earns 2%. When a rate rises again, it shows on [Rakuten rate changes today](/rakuten-cash-back-rate-changes-today/).
 
 
-BeFrugal, another cash back site, on December 31, 2026: Kay Jewelers 6% for up to $120 of a new member's first order, then 1%; Jared 5.5% for up to $120 of a new member's first order, then 0.5%; Zales 7% for up to $120 of a new member's first order, then 2%. Rakuten on January 1, 2027, for every order: 2%, 2% and 2%.
+BeFrugal, another cash back site, on January 1, 2027: Kay Jewelers 6% for up to $120 of a new member's first order, then 1%; Jared 5.5% for up to $120 of a new member's first order, then 0.5%; Zales 7% for up to $120 of a new member's first order, then 2%. Rakuten on January 1, 2027, for every order: 2%, 2% and 2%.
 
 
 

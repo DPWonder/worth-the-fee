@@ -95,7 +95,7 @@ Beyond the common rules, many pages name products. These are the lines most like
 | Store | Named as earning nothing (read between December 2 and 23, 2026) |
 |---|---|
 | Best Buy | Apple products, video game consoles and more; laptops are listed both as excluded and with brand rates; only select categories earn |
-| Macy's | Apple, Birkenstock, Hugo Boss, Pandora and other brands; some categories earn 1.5% |
+| Macy's | Apple, Birkenstock, Hugo Boss, Pandora and other brands; marketplace items earn 1.5% |
 | Nike | New releases, select Jordans, refurbished shoes |
 | Foot Locker | New Balance 550, Jordan Retro and several Nike lines |
 | [New Balance](/rakuten-new-balance-cash-back-how-it-works/) | The models 204L, 327, 530, 574, 574 Core, 9060 and 9060R, limited releases, collaborations |

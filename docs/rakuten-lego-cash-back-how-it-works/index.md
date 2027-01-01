@@ -4,7 +4,7 @@ Source: https://itsworththefee.com/rakuten-lego-cash-back-how-it-works/
 Rates read: 2027-01-01
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On January 1, 2027, Rakuten's page for LEGO showed up to 2.5% cash back. Rakuten's terms on that page, read January 1, 2027, say LEGOLAND tickets, BrickLink items and gift cards earn nothing. That is the lowest of our 34 daily readings since Nov 29; the highest was up to 20%, last seen Dec 4.
+On January 1, 2027, Rakuten's page for LEGO showed up to 2.5% cash back. Rakuten's terms on that page, read January 1, 2027, say LEGOLAND tickets, BrickLink items and gift cards earn nothing. That is the lowest of our 34 daily readings since Nov 29; the highest was up to 20%, last seen Dec 4. BeFrugal's page for LEGO showed 8% cash back the same morning, for up to $120 of a new member's first order, then 3%.
 
 ## What earns the top Rakuten rate at LEGO?
 
@@ -79,7 +79,7 @@ Read 2027-01-01.
 ## Quick answers
 
 **What is the Rakuten cash back rate at LEGO today?**
-On January 1, 2027, Rakuten's page for LEGO showed up to 2.5% cash back. Rakuten's terms on that page, read January 1, 2027, say LEGOLAND tickets, BrickLink items and gift cards earn nothing. That is the lowest of our 34 daily readings since Nov 29; the highest was up to 20%, last seen Dec 4.
+On January 1, 2027, Rakuten's page for LEGO showed up to 2.5% cash back. Rakuten's terms on that page, read January 1, 2027, say LEGOLAND tickets, BrickLink items and gift cards earn nothing. That is the lowest of our 34 daily readings since Nov 29; the highest was up to 20%, last seen Dec 4. BeFrugal's page for LEGO showed 8% cash back the same morning, for up to $120 of a new member's first order, then 3%.
 
 **What is the highest Rakuten rate LEGO has shown?**
 The highest of our 34 daily readings since November 29, 2026 is up to 20% cash back, last seen December 4, 2026. The lowest is up to 2.5% cash back, last seen January 1, 2027.

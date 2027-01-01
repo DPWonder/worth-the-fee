@@ -5,7 +5,7 @@ Rate read from Rakuten: 2027-01-01
 Facts checked: 2026-12-14
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On January 1, 2027, Rakuten's page for Etsy showed 1% cash back (1 Membership Rewards point per dollar if your Rakuten account is set to Amex points; the same on all 39 days we read it since Nov 24).
+On January 1, 2027, Rakuten's page for Etsy showed 1% cash back (1 Membership Rewards point per dollar if your Rakuten account is set to Amex points; the same on all 39 days we read it since Nov 24). BeFrugal's page for Etsy showed no cash back the same morning.
 
 Yes. The only exclusions listed are gift card purchases and shipping labels bought by Etsy sellers. The rate was the same, 1%, on all 39 mornings read from November 24, 2026 to January 1, 2027.
 

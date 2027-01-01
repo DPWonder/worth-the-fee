@@ -4,7 +4,7 @@ Source: https://itsworththefee.com/rakuten-tempur-pedic-cash-back-how-it-works/
 Rates read: 2027-01-01
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On January 1, 2027, Rakuten's page for Tempur-Pedic showed 3% cash back. Rakuten's terms on that page, read January 1, 2027, say a coupon code not listed on Rakuten may void the cash back, which posts after a few days. It showed the same headline rate on all 31 days we read it since Dec 2.
+On January 1, 2027, Rakuten's page for Tempur-Pedic showed 3% cash back. Rakuten's terms on that page, read January 1, 2027, say a coupon code not listed on Rakuten may void the cash back, which posts after a few days. It showed the same headline rate on all 31 days we read it since Dec 2. BeFrugal's page for Tempur-Pedic showed 3% cash back the same morning.
 
 ## Every reading of Tempur-Pedic
 
@@ -62,7 +62,7 @@ Read 2027-01-01.
 ## Quick answers
 
 **What is the Rakuten cash back rate at Tempur-Pedic today?**
-On January 1, 2027, Rakuten's page for Tempur-Pedic showed 3% cash back. Rakuten's terms on that page, read January 1, 2027, say a coupon code not listed on Rakuten may void the cash back, which posts after a few days. It showed the same headline rate on all 31 days we read it since Dec 2.
+On January 1, 2027, Rakuten's page for Tempur-Pedic showed 3% cash back. Rakuten's terms on that page, read January 1, 2027, say a coupon code not listed on Rakuten may void the cash back, which posts after a few days. It showed the same headline rate on all 31 days we read it since Dec 2. BeFrugal's page for Tempur-Pedic showed 3% cash back the same morning.
 
 **What is the highest Rakuten rate Tempur-Pedic has shown?**
 Every one of our 31 daily readings since December 2, 2026 showed 3% cash back, so there is no higher or lower reading to compare.

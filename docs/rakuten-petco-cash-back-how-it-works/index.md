@@ -5,7 +5,7 @@ Rate read from Rakuten: 2027-01-01
 Facts checked: 2026-12-22
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On January 1, 2027, Rakuten's page for Petco showed 2% cash back (2 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the lowest of our 39 daily readings since Nov 24).
+On January 1, 2027, Rakuten's page for Petco showed 2% cash back (2 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the lowest of our 39 daily readings since Nov 24). BeFrugal's page for Petco showed 7% cash back the same morning, for up to $120 of a new member's first order, then 2%.
 
 Yes. Grooming, training, pharmacy items, Petco Perks, gift cards, donations and every repeat delivery after the first earn nothing. On 12 of 39 mornings read since November 24, 2026, the rate was higher than on January 1, 2027 (2%): at most 25% (November 28, 2026), most recently 10% (December 25, 2026).
 

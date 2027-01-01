@@ -4,7 +4,7 @@ Source: https://itsworththefee.com/rakuten-casper-cash-back-how-it-works/
 Rates read: 2027-01-01
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On January 1, 2027, Rakuten's page for Casper showed 2% cash back. Rakuten's terms on that page, read December 8, 2026, say the Glow Light earns nothing, and cash back on a mattress posts after the 100-night trial ends. That is the lowest of our 31 daily readings since Dec 2; the highest was 4%, last seen Dec 4.
+On January 1, 2027, Rakuten's page for Casper showed 2% cash back. Rakuten's terms on that page, read December 8, 2026, say the Glow Light earns nothing, and cash back on a mattress posts after the 100-night trial ends. That is the lowest of our 31 daily readings since Dec 2; the highest was 4%, last seen Dec 4. BeFrugal's page for Casper showed up to 20% cash back the same morning, for new Casper customers on a new member's first BeFrugal order (at most $6 extra), 15% on a later one, up to 7% for repeat customers (up to 9.33% on a new member's first order).
 
 ## Every reading of Casper
 
@@ -62,7 +62,7 @@ Read 2026-12-08.
 ## Quick answers
 
 **What is the Rakuten cash back rate at Casper today?**
-On January 1, 2027, Rakuten's page for Casper showed 2% cash back. Rakuten's terms on that page, read December 8, 2026, say the Glow Light earns nothing, and cash back on a mattress posts after the 100-night trial ends. That is the lowest of our 31 daily readings since Dec 2; the highest was 4%, last seen Dec 4.
+On January 1, 2027, Rakuten's page for Casper showed 2% cash back. Rakuten's terms on that page, read December 8, 2026, say the Glow Light earns nothing, and cash back on a mattress posts after the 100-night trial ends. That is the lowest of our 31 daily readings since Dec 2; the highest was 4%, last seen Dec 4. BeFrugal's page for Casper showed up to 20% cash back the same morning, for new Casper customers on a new member's first BeFrugal order (at most $6 extra), 15% on a later one, up to 7% for repeat customers (up to 9.33% on a new member's first order).
 
 **What is the highest Rakuten rate Casper has shown?**
 The highest of our 31 daily readings since December 2, 2026 is 4% cash back, last seen December 4, 2026. The lowest is 2% cash back, last seen January 1, 2027.

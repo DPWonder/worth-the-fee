@@ -4,7 +4,7 @@ Source: https://itsworththefee.com/rakuten-shutterfly-cash-back-how-it-works/
 Rates read: 2027-01-01
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On January 1, 2027, Rakuten's page for Shutterfly showed 2% cash back. Rakuten's terms on that page, read December 3, 2026, say only Shutterfly.com orders earn; Lifetouch, prepaid plans and gift cards earn nothing. That is the lowest of our 34 daily readings since Nov 29; the highest was 4%, last seen Dec 10.
+On January 1, 2027, Rakuten's page for Shutterfly showed 2% cash back. Rakuten's terms on that page, read December 3, 2026, say only Shutterfly.com orders earn; Lifetouch, prepaid plans and gift cards earn nothing. That is the lowest of our 34 daily readings since Nov 29; the highest was 4%, last seen Dec 10. BeFrugal's page for Shutterfly showed up to 8% cash back the same morning, for new Shutterfly customers on a new member's first BeFrugal order (at most $6 extra), 3% on a later one, 1% for repeat customers (2.66% on a new member's first order).
 
 ## Every reading of Shutterfly
 
@@ -66,7 +66,7 @@ Read 2026-12-03.
 ## Quick answers
 
 **What is the Rakuten cash back rate at Shutterfly today?**
-On January 1, 2027, Rakuten's page for Shutterfly showed 2% cash back. Rakuten's terms on that page, read December 3, 2026, say only Shutterfly.com orders earn; Lifetouch, prepaid plans and gift cards earn nothing. That is the lowest of our 34 daily readings since Nov 29; the highest was 4%, last seen Dec 10.
+On January 1, 2027, Rakuten's page for Shutterfly showed 2% cash back. Rakuten's terms on that page, read December 3, 2026, say only Shutterfly.com orders earn; Lifetouch, prepaid plans and gift cards earn nothing. That is the lowest of our 34 daily readings since Nov 29; the highest was 4%, last seen Dec 10. BeFrugal's page for Shutterfly showed up to 8% cash back the same morning, for new Shutterfly customers on a new member's first BeFrugal order (at most $6 extra), 3% on a later one, 1% for repeat customers (2.66% on a new member's first order).
 
 **What is the highest Rakuten rate Shutterfly has shown?**
 The highest of our 34 daily readings since November 29, 2026 is 4% cash back, last seen December 10, 2026. The lowest is 2% cash back, last seen January 1, 2027.

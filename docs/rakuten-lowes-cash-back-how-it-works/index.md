@@ -5,7 +5,7 @@ Rate read from Rakuten: 2027-01-01
 Facts checked: 2026-12-14
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On January 1, 2027, Rakuten's page for Lowe's showed 1% cash back (1 Membership Rewards point per dollar if your Rakuten account is set to Amex points; the lowest of our 39 daily readings since Nov 24).
+On January 1, 2027, Rakuten's page for Lowe's showed 1% cash back (1 Membership Rewards point per dollar if your Rakuten account is set to Amex points; the lowest of our 39 daily readings since Nov 24). BeFrugal's page for Lowe's showed up to 7% cash back the same morning, for a new member's first order (at most $6 extra), then up to 2%.
 
 Yes. Appliances earn 1%, and lumber, decking, installation orders and gift cards earn nothing. On 8 of 39 mornings read since November 24, 2026, the rate was higher than on January 1, 2027 (1%): the highest was up to 8% (November 30, 2026), the most recent up to 6% (December 1, 2026).
 

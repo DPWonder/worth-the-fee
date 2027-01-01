@@ -5,13 +5,15 @@ Rate read from Rakuten: 2027-01-01
 Facts checked: 2026-12-23
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On January 1, 2027, Rakuten's page for Macy's showed up to 3% cash back (up to 3 Membership Rewards points per dollar if your Rakuten account is set to Amex points; our 39 daily readings since Nov 24 range from 2% to 15%).
+On January 1, 2027, Rakuten's page for Macy's showed up to 3% cash back (up to 3 Membership Rewards points per dollar if your Rakuten account is set to Amex points; our 39 daily readings since Nov 24 range from 2% to 15%). BeFrugal's page for Macy's showed 8% cash back the same morning, for that day only and on up to $150 of an order; its standard rate is 5%.
 
-Yes. On Wednesday, December 23, 2026, Rakuten's Macy's page showed 7% cash back, up from 4% on December 22. On Tuesday, December 22, 2026, Rakuten's Macy's page showed 4% cash back, down from 8% on December 21. On Sunday, December 20, 2026, Rakuten's Macy's page showed 8% cash back, up from 4% on December 19. On Thursday, December 17, 2026, Rakuten's Macy's page showed 4% cash back, down from 6% on December 16. On Wednesday, December 16, 2026, Rakuten showed 6% cash back at Macy's, as on December 15, down from 10% on December 14. On Monday, December 14, 2026, Rakuten showed 10% cash back at Macy's, up from 7% on December 11, 12 and 13, after 4% on December 10, 6% on December 8 and 9, 10% on December 7 and 8% on December 5 and 6, and 15% on Cyber Monday; the usual rate is 2%. Furniture, mattresses, electronics and marketplace seller items earn 1.5%, and gift cards and a list of brands earn nothing.
+Yes. On Wednesday, December 23, 2026, Rakuten's Macy's page showed 7% cash back, up from 4% on December 22. On Tuesday, December 22, 2026, Rakuten's Macy's page showed 4% cash back, down from 8% on December 21. On Sunday, December 20, 2026, Rakuten's Macy's page showed 8% cash back, up from 4% on December 19. On Thursday, December 17, 2026, Rakuten's Macy's page showed 4% cash back, down from 6% on December 16. On Wednesday, December 16, 2026, Rakuten showed 6% cash back at Macy's, as on December 15, down from 10% on December 14. On Monday, December 14, 2026, Rakuten showed 10% cash back at Macy's, up from 7% on December 11, 12 and 13, after 4% on December 10, 6% on December 8 and 9, 10% on December 7 and 8% on December 5 and 6, and 15% on Cyber Monday; the usual rate is 2%. Marketplace seller items earn 1.5%, and gift cards and a list of brands earn nothing.
 
 This page is information, not financial advice. Rates change daily, so check the store page on Rakuten on the day you buy. For this morning's headline rate here and at other stores, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
 **Buy now, or wait for a New Year's sale?** Macy's showed 10% on December 26 and up to 3% on January 1, 2027: [see how today's rate compares](/rakuten-new-years-sale-2027/?store=Macy%27s).
+
+**Read January 1, 2027:** Rakuten's terms for Macy's no longer hold furniture, mattresses and electronics at 1.5%; only items from marketplace sellers are still named at that rate. That morning the page listed select furniture and mattresses at 3% and all other categories at 2%. The page does not say which furniture and mattresses are meant, so look for the 3% line on the day you buy.
 
 **Read December 4, 2026:** Rakuten's Macy's page showed 6% on most categories, still marked "was 2%", with furniture, mattresses, electronics and marketplace items at 1.5% and the $10 in-store offer on $100 or more still listed through December 13. This site's morning readings since Cyber Monday: 15% (Nov 30), 10% (Dec 1), 6% (Dec 2), 6% (Dec 3), 6% (Dec 4). On a $200 order of clothing, 6% is $12.00, against $20.00 on December 1 and $4.00 at the usual 2%. The same morning BeFrugal's page showed 7.5% for Macy's and Capital One Shopping's up to 6%; see [which cash back site pays most at Macy's](/which-cash-back-site-pays-the-most-at-macys/). Today's rate at other department stores is on [Rakuten department stores cash back today](/rakuten-department-stores-cash-back-today/).
 
@@ -39,7 +41,7 @@ What the same order earns at each rate:
 | $200 coat | $4.00 | $20.00 | $30.00 |
 | $350 cookware set | $7.00 | $35.00 | $52.50 |
 
-Taxes and shipping do not count; cash back is figured on what you pay for the goods after discounts. Waiting one day past Cyber Monday cost $10 on the $200 coat. Buying on December 1 still earned $16 more than the usual rate would. Items in the 1.5% group earn the same on all three days: a $1,200 mattress comes to $18.00 and a $100 marketplace seller item to $1.50, so the sale-day rate never reached them.
+Taxes and shipping do not count; cash back is figured on what you pay for the goods after discounts. Waiting one day past Cyber Monday cost $10 on the $200 coat. Buying on December 1 still earned $16 more than the usual rate would. Items in the 1.5% group, which then held furniture and mattresses too, earned the same on all three days: a $1,200 mattress comes to $18.00 and a $100 marketplace seller item to $1.50, so the sale-day rate never reached them.
 
 Each tracked store's newest reading against its Cyber Monday reading is in [Rakuten rates after Cyber Monday](/rakuten-rates-after-cyber-monday-2026/), and stores at their top reading are in [which stores are at their highest rate today](/rakuten-stores-at-highest-rate-today/). The sale days are in [Rakuten on Black Friday](/rakuten-black-friday-cash-back-2026/) and [Rakuten on Cyber Monday](/rakuten-cyber-monday-cash-back-2026/).
 
@@ -55,7 +57,7 @@ Each tracked store's newest reading against its Cyber Monday reading is in [Raku
 
 ## What is excluded
 
-Rakuten's terms for Macy's, read December 31, 2026, list these as earning nothing:
+Rakuten's terms for Macy's, read January 1, 2027, list these as earning nothing:
 
 - Gift cards, gift certificates and corporate gift cards
 - Brands: Apple, Birkenstock, BCBG, Motherhood Maternity, Hugo Boss, Mango, Pandora, Marc Jacobs
@@ -100,7 +102,7 @@ The listing says cash back is added to the Rakuten account the same day. Online 
 ## Who should skip it
 
 - You are buying a gift card, or one of the excluded brands.
-- You are buying furniture, a mattress or electronics and expect the headline rate. Those earn 1.5%.
+- You are buying from a marketplace (third-party) seller on Macy's site and expect the headline rate. Those items earn 1.5%.
 - You pay mostly with Star Dollars. That part earns nothing.
 - You have a code that is not on Rakuten and it is worth more than the cash back rate that day.
 - You are buying at a store register without a linked card. The percentages on this page are for online orders.
@@ -109,7 +111,7 @@ For the order you have in mind, at Rakuten and at BeFrugal: [itsworththefee.com/
 
 ## Does a first order at Macy's count toward Rakuten's $50 bonus?
 
-**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by March 31, 2027; smaller orders within 90 days of joining add up. Rakuten showed up to 3% at Macy's on January 1, 2027: a $100 order earns at most $3.00 in cash back. Rakuten's terms for Macy's, read December 31, 2026: mattresses, furniture, electronics and marketplace items earn 1.5%, and several brands earn nothing. The part of an order paid with Macy's Star Dollars earns nothing. What earns nothing does not count toward the bonus. Its terms do not say what happens to an order paid with a gift card, so use a card of your own for this one. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
+**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by March 31, 2027; smaller orders within 90 days of joining add up. Rakuten showed up to 3% at Macy's on January 1, 2027: a $100 order earns at most $3.00 in cash back. Rakuten's terms for Macy's, read January 1, 2027: items from marketplace sellers earn 1.5%, and several brands earn nothing. The part of an order paid with Macy's Star Dollars earns nothing. What earns nothing does not count toward the bonus. Its terms do not say what happens to an order paid with a gift card, so use a card of your own for this one. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
 
 **The card you pay with adds to the cash back.** On a $100 order started at Rakuten, its "up to 3%" (January 1) is at most $3. A card that pays 3% back online adds $3; if yours already pays 2%, the gain is only $1.
 
@@ -120,10 +122,10 @@ For the order you have in mind, at Rakuten and at BeFrugal: [itsworththefee.com/
 ## Quick answers
 
 **What is the Rakuten Macy's cash back rate today?**
-Up to 3% on January 1, 2027. It was higher on 31 of 39 mornings read since November 24, 2026: at most 15% (November 30, 2026), most recently 10% (December 26, 2026). Furniture, mattresses and electronics earn 1.5%.
+Up to 3% on January 1, 2027. It was higher on 31 of 39 mornings read since November 24, 2026: at most 15% (November 30, 2026), most recently 10% (December 26, 2026). Items from marketplace sellers earn 1.5%.
 
 **Does furniture earn the same rate?**
-No. Furniture, mattresses, electronics and marketplace seller items showed 1.5%.
+Not always. On January 1, 2027 select furniture and mattresses showed 3% and everything else 2%; through December 2026 all furniture earned 1.5%.
 
 **Do gift cards earn cash back?**
 No. Gift cards, gift certificates and corporate gift cards are on the online excluded list.

@@ -4,7 +4,7 @@ Source: https://itsworththefee.com/rakuten-kay-jewelers-cash-back-how-it-works/
 Rates read: 2027-01-01
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On January 1, 2027, Rakuten's page for Kay Jewelers showed 2% cash back. Rakuten's terms on that page, read January 1, 2027, say Gold Exchange, credit applications and gift cards earn nothing, and a code not listed on Rakuten may void the cash back. That is the lowest of our 31 daily readings since Dec 2; the highest was 10%, last seen Dec 26.
+On January 1, 2027, Rakuten's page for Kay Jewelers showed 2% cash back. Rakuten's terms on that page, read January 1, 2027, say Gold Exchange, credit applications and gift cards earn nothing, and a code not listed on Rakuten may void the cash back. That is the lowest of our 31 daily readings since Dec 2; the highest was 10%, last seen Dec 26. BeFrugal's page for Kay Jewelers showed 6% cash back the same morning, for up to $120 of a new member's first order, then 1%.
 
 ## Every reading of Kay Jewelers
 
@@ -62,7 +62,7 @@ Read 2027-01-01.
 ## Quick answers
 
 **What is the Rakuten cash back rate at Kay Jewelers today?**
-On January 1, 2027, Rakuten's page for Kay Jewelers showed 2% cash back. Rakuten's terms on that page, read January 1, 2027, say Gold Exchange, credit applications and gift cards earn nothing, and a code not listed on Rakuten may void the cash back. That is the lowest of our 31 daily readings since Dec 2; the highest was 10%, last seen Dec 26.
+On January 1, 2027, Rakuten's page for Kay Jewelers showed 2% cash back. Rakuten's terms on that page, read January 1, 2027, say Gold Exchange, credit applications and gift cards earn nothing, and a code not listed on Rakuten may void the cash back. That is the lowest of our 31 daily readings since Dec 2; the highest was 10%, last seen Dec 26. BeFrugal's page for Kay Jewelers showed 6% cash back the same morning, for up to $120 of a new member's first order, then 1%.
 
 **What is the highest Rakuten rate Kay Jewelers has shown?**
 The highest of our 31 daily readings since December 2, 2026 is 10% cash back, last seen December 26, 2026. The lowest is 2% cash back, last seen January 1, 2027.

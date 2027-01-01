@@ -4,7 +4,7 @@ Source: https://itsworththefee.com/rakuten-oakley-cash-back-how-it-works/
 Rates read: 2027-01-01
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On January 1, 2027, Rakuten's page for Oakley showed up to 4% cash back. The 4% is for items other than Meta glasses; Meta products earn 2%. Rakuten's terms on that page, read January 1, 2027, say gift cards and the part paid with a gift card or with insurance benefits earn nothing, and a code not listed on Rakuten may void the cash back. That is the lowest of our 34 daily readings since Nov 29; the highest was up to 25%, last seen Nov 30.
+On January 1, 2027, Rakuten's page for Oakley showed up to 4% cash back. The 4% is for items other than Meta glasses; Meta products earn 2%. Rakuten's terms on that page, read January 1, 2027, say gift cards and the part paid with a gift card or with insurance benefits earn nothing, and a code not listed on Rakuten may void the cash back. That is the lowest of our 34 daily readings since Nov 29; the highest was up to 25%, last seen Nov 30. BeFrugal's page for Oakley showed up to 16% cash back the same morning, for a new member's first order (at most $6 extra), then up to 11%.
 
 ## What earns the top Rakuten rate at Oakley?
 
@@ -77,7 +77,7 @@ Read 2027-01-01.
 ## Quick answers
 
 **What is the Rakuten cash back rate at Oakley today?**
-On January 1, 2027, Rakuten's page for Oakley showed up to 4% cash back. The 4% is for items other than Meta glasses; Meta products earn 2%. Rakuten's terms on that page, read January 1, 2027, say gift cards and the part paid with a gift card or with insurance benefits earn nothing, and a code not listed on Rakuten may void the cash back. That is the lowest of our 34 daily readings since Nov 29; the highest was up to 25%, last seen Nov 30.
+On January 1, 2027, Rakuten's page for Oakley showed up to 4% cash back. The 4% is for items other than Meta glasses; Meta products earn 2%. Rakuten's terms on that page, read January 1, 2027, say gift cards and the part paid with a gift card or with insurance benefits earn nothing, and a code not listed on Rakuten may void the cash back. That is the lowest of our 34 daily readings since Nov 29; the highest was up to 25%, last seen Nov 30. BeFrugal's page for Oakley showed up to 16% cash back the same morning, for a new member's first order (at most $6 extra), then up to 11%.
 
 **What is the highest Rakuten rate Oakley has shown?**
 The highest of our 34 daily readings since November 29, 2026 is up to 25% cash back, last seen November 30, 2026. The lowest is up to 4% cash back, last seen January 1, 2027.

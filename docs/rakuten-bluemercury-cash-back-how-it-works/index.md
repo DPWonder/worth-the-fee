@@ -4,7 +4,7 @@ Source: https://itsworththefee.com/rakuten-bluemercury-cash-back-how-it-works/
 Rates read: 2027-01-01
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On January 1, 2027, Rakuten's page for Bluemercury showed 10% cash back. Rakuten's terms on that page, read December 2, 2026, say gift cards, samples, bulk purchases and employee-discount orders earn nothing. In our 34 daily readings since Nov 29 it has ranged from 2% to 15% (the high last seen Nov 30).
+On January 1, 2027, Rakuten's page for Bluemercury showed 10% cash back. Rakuten's terms on that page, read December 2, 2026, say gift cards, samples, bulk purchases and employee-discount orders earn nothing. In our 34 daily readings since Nov 29 it has ranged from 2% to 15% (the high last seen Nov 30). BeFrugal's page for Bluemercury showed 8% cash back the same morning, for up to $120 of a new member's first order, then 3%.
 
 ## Every reading of Bluemercury
 
@@ -66,7 +66,7 @@ Read 2026-12-02.
 ## Quick answers
 
 **What is the Rakuten cash back rate at Bluemercury today?**
-On January 1, 2027, Rakuten's page for Bluemercury showed 10% cash back. Rakuten's terms on that page, read December 2, 2026, say gift cards, samples, bulk purchases and employee-discount orders earn nothing. In our 34 daily readings since Nov 29 it has ranged from 2% to 15% (the high last seen Nov 30).
+On January 1, 2027, Rakuten's page for Bluemercury showed 10% cash back. Rakuten's terms on that page, read December 2, 2026, say gift cards, samples, bulk purchases and employee-discount orders earn nothing. In our 34 daily readings since Nov 29 it has ranged from 2% to 15% (the high last seen Nov 30). BeFrugal's page for Bluemercury showed 8% cash back the same morning, for up to $120 of a new member's first order, then 3%.
 
 **What is the highest Rakuten rate Bluemercury has shown?**
 The highest of our 34 daily readings since November 29, 2026 is 15% cash back, last seen November 30, 2026. The lowest is 2% cash back, last seen December 30, 2026.

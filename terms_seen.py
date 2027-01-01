@@ -119,10 +119,21 @@ def for_page(page):
     return next((day(s) for s, r in read().items() if r["page"] == page), None)
 
 
+def pays_nothing():
+    """Stores without cash back in Rakuten's newest reading: their pages carry no terms, so there is no new text to compare (owner 2027-01-01, Nike)."""
+    try:
+        rows = list(csv.DictReader((ROOT / "research" / "rakuten-rates.csv").open(newline="")))
+        last = max(r["date"] for r in rows)
+        return {r["store"] for r in rows if r["date"] == last and r["rate"] == "None"}
+    except Exception:
+        return set()
+
+
 def changed():
     """Pages that wait for a person: the store's terms are no longer the text they were compared with. [(store, page, first morning of the new text)]"""
-    cur = now()
-    return [(s, r["page"], cur[s]["since"]) for s, r in sorted(read().items()) if s in cur and cur[s]["mark"] != r["mark"] and cur[s]["last"] >= r["read_on"]]
+    cur, off = now(), pays_nothing()
+    return [(s, r["page"], cur[s]["since"]) for s, r in sorted(read().items()) if s in cur and cur[s]["mark"] != r["mark"] and cur[s]["last"] >= r["read_on"]
+            and not (cur[s]["mark"] == "none" and s in off)]
 
 
 def compared(store, page=""):

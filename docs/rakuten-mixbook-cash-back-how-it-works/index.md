@@ -4,7 +4,7 @@ Source: https://itsworththefee.com/rakuten-mixbook-cash-back-how-it-works/
 Rates read: 2027-01-01
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On January 1, 2027, Rakuten's page for Mixbook showed 4% cash back. Rakuten's terms on that page, read January 1, 2027, say a coupon or promo code not found on Rakuten voids the cash back. That is the lowest of our 31 daily readings since Dec 2; the highest was 12%, last seen Dec 13.
+On January 1, 2027, Rakuten's page for Mixbook showed 4% cash back. Rakuten's terms on that page, read January 1, 2027, say a coupon or promo code not found on Rakuten voids the cash back. That is the lowest of our 31 daily readings since Dec 2; the highest was 12%, last seen Dec 13. BeFrugal's page for Mixbook showed up to 11% cash back the same morning, for new Mixbook customers on a new member's first BeFrugal order (at most $6 extra), 6% on a later one, 4% for repeat customers (7.33% on a new member's first order).
 
 ## Every reading of Mixbook
 
@@ -62,7 +62,7 @@ Read 2027-01-01.
 ## Quick answers
 
 **What is the Rakuten cash back rate at Mixbook today?**
-On January 1, 2027, Rakuten's page for Mixbook showed 4% cash back. Rakuten's terms on that page, read January 1, 2027, say a coupon or promo code not found on Rakuten voids the cash back. That is the lowest of our 31 daily readings since Dec 2; the highest was 12%, last seen Dec 13.
+On January 1, 2027, Rakuten's page for Mixbook showed 4% cash back. Rakuten's terms on that page, read January 1, 2027, say a coupon or promo code not found on Rakuten voids the cash back. That is the lowest of our 31 daily readings since Dec 2; the highest was 12%, last seen Dec 13. BeFrugal's page for Mixbook showed up to 11% cash back the same morning, for new Mixbook customers on a new member's first BeFrugal order (at most $6 extra), 6% on a later one, 4% for repeat customers (7.33% on a new member's first order).
 
 **What is the highest Rakuten rate Mixbook has shown?**
 The highest of our 31 daily readings since December 2, 2026 is 12% cash back, last seen December 13, 2026. The lowest is 4% cash back, last seen January 1, 2027.

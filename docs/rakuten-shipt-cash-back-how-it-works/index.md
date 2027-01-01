@@ -4,7 +4,7 @@ Source: https://itsworththefee.com/rakuten-shipt-cash-back-how-it-works/
 Rates read: 2027-01-01
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On January 1, 2027, Rakuten's page for Shipt showed up to 10% cash back. The 10% is for a membership; delivered orders earn 2%. Rakuten's terms on that page, read December 2, 2026, say orders placed in the Shipt mobile app earn nothing, and only completed delivery orders earn. In our 31 daily readings since Dec 2 it has ranged from up to 5% to up to 15% (the high last seen Dec 21).
+On January 1, 2027, Rakuten's page for Shipt showed up to 10% cash back. The 10% is for a membership; delivered orders earn 2%. Rakuten's terms on that page, read December 2, 2026, say orders placed in the Shipt mobile app earn nothing, and only completed delivery orders earn. In our 31 daily readings since Dec 2 it has ranged from up to 5% to up to 15% (the high last seen Dec 21). BeFrugal's page for Shipt showed 9% cash back the same morning, for up to $120 of a new member's first order, then 4%, both for new Shipt customers only.
 
 ## What earns the top Rakuten rate at Shipt?
 
@@ -68,7 +68,7 @@ Read 2026-12-02.
 ## Quick answers
 
 **What is the Rakuten cash back rate at Shipt today?**
-On January 1, 2027, Rakuten's page for Shipt showed up to 10% cash back. The 10% is for a membership; delivered orders earn 2%. Rakuten's terms on that page, read December 2, 2026, say orders placed in the Shipt mobile app earn nothing, and only completed delivery orders earn. In our 31 daily readings since Dec 2 it has ranged from up to 5% to up to 15% (the high last seen Dec 21).
+On January 1, 2027, Rakuten's page for Shipt showed up to 10% cash back. The 10% is for a membership; delivered orders earn 2%. Rakuten's terms on that page, read December 2, 2026, say orders placed in the Shipt mobile app earn nothing, and only completed delivery orders earn. In our 31 daily readings since Dec 2 it has ranged from up to 5% to up to 15% (the high last seen Dec 21). BeFrugal's page for Shipt showed 9% cash back the same morning, for up to $120 of a new member's first order, then 4%, both for new Shipt customers only.
 
 **What is the highest Rakuten rate Shipt has shown?**
 The highest of our 31 daily readings since December 2, 2026 is up to 15% cash back, last seen December 21, 2026. The lowest is up to 5% cash back, last seen December 30, 2026.

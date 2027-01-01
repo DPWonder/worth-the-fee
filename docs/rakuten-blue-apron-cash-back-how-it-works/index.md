@@ -4,7 +4,7 @@ Source: https://itsworththefee.com/rakuten-blue-apron-cash-back-how-it-works/
 Rates read: 2027-01-01
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On January 1, 2027, Rakuten's page for Blue Apron showed 20% cash back. Rakuten's terms on that page, read January 1, 2027, say cash back is for first-time orders only, one per member. It showed the same headline rate on all 31 days we read it since Dec 2.
+On January 1, 2027, Rakuten's page for Blue Apron showed 20% cash back. Rakuten's terms on that page, read January 1, 2027, say cash back is for first-time orders only, one per member. It showed the same headline rate on all 31 days we read it since Dec 2. BeFrugal's page for Blue Apron showed up to 10% cash back the same morning, for new Blue Apron customers on a new member's first BeFrugal order (at most $6 extra), 5% on a later one, 3% for repeat customers (6% on a new member's first order).
 
 ## Every reading of Blue Apron
 
@@ -58,7 +58,7 @@ Read 2027-01-01.
 ## Quick answers
 
 **What is the Rakuten cash back rate at Blue Apron today?**
-On January 1, 2027, Rakuten's page for Blue Apron showed 20% cash back. Rakuten's terms on that page, read January 1, 2027, say cash back is for first-time orders only, one per member. It showed the same headline rate on all 31 days we read it since Dec 2.
+On January 1, 2027, Rakuten's page for Blue Apron showed 20% cash back. Rakuten's terms on that page, read January 1, 2027, say cash back is for first-time orders only, one per member. It showed the same headline rate on all 31 days we read it since Dec 2. BeFrugal's page for Blue Apron showed up to 10% cash back the same morning, for new Blue Apron customers on a new member's first BeFrugal order (at most $6 extra), 5% on a later one, 3% for repeat customers (6% on a new member's first order).
 
 **What is the highest Rakuten rate Blue Apron has shown?**
 Every one of our 31 daily readings since December 2, 2026 showed 20% cash back, so there is no higher or lower reading to compare.

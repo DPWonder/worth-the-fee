@@ -4,7 +4,7 @@ Source: https://itsworththefee.com/rakuten-puma-cash-back-how-it-works/
 Rates read: 2027-01-01
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On January 1, 2027, Rakuten's page for Puma showed 3% cash back. Rakuten's terms on that page, read December 3, 2026, say new launches such as Speedcat, FENTY and Nitro earn nothing, nor does COBRA PUMA GOLF. That is the lowest of our 34 daily readings since Nov 29; the highest was 15%, last seen Nov 30.
+On January 1, 2027, Rakuten's page for Puma showed 3% cash back. Rakuten's terms on that page, read December 3, 2026, say new launches such as Speedcat, FENTY and Nitro earn nothing, nor does COBRA PUMA GOLF. That is the lowest of our 34 daily readings since Nov 29; the highest was 15%, last seen Nov 30. BeFrugal's page for Puma showed up to 20% cash back the same morning, for a new member's first order (at most $6 extra), then up to 15%.
 
 ## Every reading of Puma
 
@@ -67,7 +67,7 @@ Read 2026-12-03.
 ## Quick answers
 
 **What is the Rakuten cash back rate at Puma today?**
-On January 1, 2027, Rakuten's page for Puma showed 3% cash back. Rakuten's terms on that page, read December 3, 2026, say new launches such as Speedcat, FENTY and Nitro earn nothing, nor does COBRA PUMA GOLF. That is the lowest of our 34 daily readings since Nov 29; the highest was 15%, last seen Nov 30.
+On January 1, 2027, Rakuten's page for Puma showed 3% cash back. Rakuten's terms on that page, read December 3, 2026, say new launches such as Speedcat, FENTY and Nitro earn nothing, nor does COBRA PUMA GOLF. That is the lowest of our 34 daily readings since Nov 29; the highest was 15%, last seen Nov 30. BeFrugal's page for Puma showed up to 20% cash back the same morning, for a new member's first order (at most $6 extra), then up to 15%.
 
 **What is the highest Rakuten rate Puma has shown?**
 The highest of our 34 daily readings since November 29, 2026 is 15% cash back, last seen November 30, 2026. The lowest is 3% cash back, last seen January 1, 2027.

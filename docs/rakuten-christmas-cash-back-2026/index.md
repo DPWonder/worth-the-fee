@@ -48,10 +48,10 @@ All of them were reported at 10% on Rakuten for December 26. A signed-in member 
 
 ## What earns nothing at these stores, sale or no sale
 
-From each store's own terms on its Rakuten page, as they stood on December 31, 2026:
+From each store's own terms on its Rakuten page, as they stood on January 1, 2027:
 
 - **Last-chance items:** at Birkenstock, Last Chance items earn nothing. Pandora's terms ruled out Limited Time, Last Chance and Final Sale items until December 24; read December 25, 2026, they no longer name them and rule out jewelry accessories instead. In a sale after Christmas, look for these words on the item's page.
-- **Birkenstock and Pandora at Macy's:** both brands earn nothing there; their own stores are on the list. Apple, Hugo Boss, Marc Jacobs, shoes by Finish Line, sunglasses, books and fitness items earn nothing at Macy's either. Furniture, mattresses, electronics and marketplace items at Macy's earn 1.5%.
+- **Birkenstock and Pandora at Macy's:** both brands earn nothing there; their own stores are on the list. Apple, Hugo Boss, Marc Jacobs, shoes by Finish Line, sunglasses, books and fitness items earn nothing at Macy's either. Furniture, mattresses, electronics and marketplace items at Macy's earned 1.5% in December.
 - **Coupon codes:** at Hotels.com any code takes the cash back away. At Carter's and Under Armour a code that is not listed on Rakuten does; at Adidas, Birkenstock, Hydro Flask, Kendra Scott, Pandora and Tory Burch it may. Codes with UNI, STUB or MIL in them always do at Pandora.
 - **Rewards:** at Dermstore the part paid with rewards earns nothing; at Birkenstock an order on which rewards are redeemed; at Macy's the part paid with Star Dollars.
 - **Adidas:** Samba, Gazelle, Spezial and EVO SL have a line of their own, 2% on January 1, 2027. Named collaborations such as Y-3 and Bad Bunny and purchases in the Confirmed app earn nothing.
@@ -68,8 +68,8 @@ The dates are the ones The Krazy Coupon Lady expects from last season ([its sche
 | Store and sale | Rakuten | BeFrugal, standard rate |
 |---|---|---|
 | Kohl's: 30% to 70% off from December 26 | 2% | 2% |
-| Target: holiday items 50% off from December 26 | 1% | 0.01% |
-| Walmart: 50% off from December 26, 75% from December 29 | None | Up to 12% |
+| Target: holiday items 50% off from December 26 | 1% | None |
+| Walmart: 50% off from December 26, 75% from December 29 | None | Up to 14% |
 | Walgreens: 50% off from December 26 | 2% | 4% |
 | [CVS](/rakuten-cvs-cash-back-how-it-works/): 50% off, starting between December 26 and 29 | 3% | 6% |
 | Lowe's: up to 75% off already | 1% | Up to 2% |

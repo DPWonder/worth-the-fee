@@ -1,40 +1,38 @@
 # What is BeFrugal's cash back rate at Best Buy today?
 
 Source: https://itsworththefee.com/befrugal-best-buy-cash-back-today/
-Rates read: 2026-12-31
+Rates read: 2027-01-01
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On December 31, 2026, BeFrugal's Best Buy page showed a headline rate of up to 20%; Rakuten's showed up to 10% the same morning. An "up to" rate is a ceiling: it applies to some items or categories only, and most earn less.
+On January 1, 2027, BeFrugal's Best Buy page showed a headline rate of up to 20%; Rakuten's showed up to 10% the same morning. An "up to" rate is a ceiling: it applies to some items or categories only, and most earn less.
 
 ## What earns the top BeFrugal rate at Best Buy?
 
-BeFrugal's headline for Best Buy, up to 20%, is one line of a longer list. Read December 31, 2026, its page for the store gave these rates:
+BeFrugal's headline for Best Buy, up to 20%, is one line of a longer list. Read January 1, 2027, its page for the store gave these rates:
 
 | Rate | On a $100 order | What earns it |
 |---|---|---|
-| 20% | $20.00 | Backbone Handheld Gaming |
-| 15% | $15.00 | Sonos Headphones; Sony Sound Bars |
-| 12% | $12.00 | Blink Home Security & Monitoring; TCL Monitors |
-| 10% | $10.00 | JLab Headphones |
-| 8% | $8.00 | Lenovo Tablets; Logitech PC Gaming Accessories; Logitech Video Games; Acer - Notebooks-Googlebook; Midea Major Appliances |
-| 6% | $6.00 | Acer Mini PCs; reMarkable Tablets |
-| 4% | $4.00 | Corsair Home Computing Accessories; Dell Laptops; HP Gaming Laptops; HP Mini PCs; Lenovo Mini PCs; LG Major Appliances; Midea Major Appliances; Norelco Appliances; Philips Appliances; Polaroid Cameras, Camcorders & Drones; Sonicare Appliances |
-| 2% | $2.00 | LG Laptops; Roku Flat-Screen TVs |
-| 1% | $1.00 | All other items (exclusions apply) |
+| 20% | $20.00 | TCL Monitors; HP Printers |
+| 16% | $16.00 | Logitech Video Games; Acer Mini PCs; Corsair Computer Cards & Components |
+| 10.66% | $10.66 | Midea Major Appliances; Lenovo Mini PCs; Polaroid Cameras, Camcorders & Drones |
+| 5.33% | $5.33 | HP Mini PCs; LG Major Appliances; Logitech PC Gaming Accessories; Norelco Appliances; Philips Appliances; Sonicare Appliances; Sony Digital Cameras & Digital Camera Accessories |
+| 2.66% | $2.66 | LG Flat-Screen TVs; LG Laptops; Roku Flat-Screen TVs; Shark / Ninja Brand Small Appliances, Health, Wellness & Personal Care |
+| 1.33% | $1.33 | All other items (exclusions apply) |
 
 The names in the table are BeFrugal's own. Its terms also name laptops in general, desktops, game consoles, Apple products, gift cards and refurbished goods as earning nothing there, so a laptop's rate is not confirmed until the cash back posts. A rate can change within a day, so what the page shows when you activate is what counts.
 
-## BeFrugal and Rakuten at Best Buy on December 31, 2026
+## BeFrugal and Rakuten at Best Buy on January 1, 2027
 
-| Site | Rate on Dec 31 | Rate on Dec 30 |
+| Site | Rate on Jan 1 | Rate on Dec 31 |
 |---|---|---|
-| BeFrugal | Up to 20% | Up to 15% |
+| BeFrugal | Up to 20% | Up to 20% |
 | Rakuten | Up to 10% | Up to 10% |
 
-BeFrugal's top rate was the higher of the two that morning, by 10 percentage points. BeFrugal's 20% is for "Backbone Handheld Gaming" only; the rest of its list earns 1% to 15%.
+BeFrugal's top rate was the higher of the two that morning, by 10 percentage points. Rakuten's 10% is for "Lenovo Googlebooks" and 1 more line of its list only; the rest of its list earns 1% to 9%. BeFrugal's 20% is for "TCL Monitors" and "HP Printers" only; the rest of its list earns 1.33% to 16%. So on other items Rakuten can pay more.
 
 ## Every BeFrugal reading on file for Best Buy
 
+- 2027-01-01: Up to 20%
 - 2026-12-31: Up to 20%
 - 2026-12-30: Up to 15%
 - 2026-12-29: Up to 15%
@@ -75,13 +73,13 @@ How BeFrugal's sign-up bonus works: https://itsworththefee.com/befrugal-sign-up-
 ## Quick answers
 
 **How much cash back does BeFrugal show at Best Buy today?**
-On December 31, 2026, BeFrugal's Best Buy page showed a headline rate of up to 20%; Rakuten's showed up to 10% the same morning. An "up to" rate is a ceiling: it applies to some items or categories only, and most earn less. A rate can change within a day, so the rate BeFrugal shows when you activate is the one that counts.
+On January 1, 2027, BeFrugal's Best Buy page showed a headline rate of up to 20%; Rakuten's showed up to 10% the same morning. An "up to" rate is a ceiling: it applies to some items or categories only, and most earn less. A rate can change within a day, so the rate BeFrugal shows when you activate is the one that counts.
 
 **Does BeFrugal or Rakuten show more cash back at Best Buy today?**
-On December 31, 2026, BeFrugal's Best Buy page showed up to 20% and Rakuten's showed up to 10%. BeFrugal's top rate was the higher of the two that morning, by 10 percentage points. BeFrugal's 20% is for "Backbone Handheld Gaming" only; the rest of its list earns 1% to 15%.
+On January 1, 2027, BeFrugal's Best Buy page showed up to 20% and Rakuten's showed up to 10%. BeFrugal's top rate was the higher of the two that morning, by 10 percentage points. Rakuten's 10% is for "Lenovo Googlebooks" and 1 more line of its list only; the rest of its list earns 1% to 9%. BeFrugal's 20% is for "TCL Monitors" and "HP Printers" only; the rest of its list earns 1.33% to 16%. So on other items Rakuten can pay more.
 
 **Has BeFrugal's rate at Best Buy changed since the reading before?**
-BeFrugal's headline rate at Best Buy was up to 15% on December 30, 2026 and up to 20% on December 31, 2026. That is up 5 percentage points. 31 daily readings are on file for this store.
+BeFrugal's headline rate at Best Buy was up to 20% on December 31, 2026 and up to 20% on January 1, 2027. It did not change between those two readings. 32 daily readings are on file for this store.
 
 ## Sources
 

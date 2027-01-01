@@ -4,7 +4,7 @@ Source: https://itsworththefee.com/rakuten-aliexpress-cash-back-how-it-works/
 Rates read: 2027-01-01
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On January 1, 2027, Rakuten's page for AliExpress showed 18% cash back. Rakuten's terms on that page, read January 1, 2027, say bulk, wholesale and reseller orders and gift cards earn nothing. That is the highest of our 31 daily readings since Dec 2; the lowest was 2%, last seen Dec 6.
+On January 1, 2027, Rakuten's page for AliExpress showed 18% cash back. Rakuten's terms on that page, read January 1, 2027, say bulk, wholesale and reseller orders and gift cards earn nothing. That is the highest of our 31 daily readings since Dec 2; the lowest was 2%, last seen Dec 6. BeFrugal's page for AliExpress showed up to 10% cash back the same morning, for that day only (at most $6 extra); its standard rate is up to 6%.
 
 ## Every reading of AliExpress
 
@@ -57,7 +57,7 @@ Read 2027-01-01.
 ## Quick answers
 
 **What is the Rakuten cash back rate at AliExpress today?**
-On January 1, 2027, Rakuten's page for AliExpress showed 18% cash back. Rakuten's terms on that page, read January 1, 2027, say bulk, wholesale and reseller orders and gift cards earn nothing. That is the highest of our 31 daily readings since Dec 2; the lowest was 2%, last seen Dec 6.
+On January 1, 2027, Rakuten's page for AliExpress showed 18% cash back. Rakuten's terms on that page, read January 1, 2027, say bulk, wholesale and reseller orders and gift cards earn nothing. That is the highest of our 31 daily readings since Dec 2; the lowest was 2%, last seen Dec 6. BeFrugal's page for AliExpress showed up to 10% cash back the same morning, for that day only (at most $6 extra); its standard rate is up to 6%.
 
 **What is the highest Rakuten rate AliExpress has shown?**
 The highest of our 31 daily readings since December 2, 2026 is 18% cash back, last seen January 1, 2027. The lowest is 2% cash back, last seen December 6, 2026.

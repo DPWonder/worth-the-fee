@@ -12,7 +12,7 @@ Worth the Fee (https://itsworththefee.com/) is an independent website about cash
 
 Once a day, at about 5 AM Pacific, a script opens each store's public page on rakuten.com and records the headline cash back rate. The newest reading, on January 1, 2027, covered 501 stores. The history holds 16,307 readings over 39 days, starting November 24, 2026.
 
-The same run reads the rate on each store's public page on befrugal.com, which at most stores is the one for a new member's first order, and the terms behind the page. The newest reading, on December 31, 2026, covered 324 stores; the history holds 31 days, starting December 1, 2026.
+The same run reads the rate on each store's public page on befrugal.com, which at most stores is the one for a new member's first order, and the terms behind the page. The newest reading, on January 1, 2027, covered 323 stores; the history holds 32 days, starting December 1, 2026.
 
 It also records the headline on Rakuten's promotions page and the Chase Sapphire welcome offers shown on Chase's own pages. A rate is written as the page gives it; a store that could not be read on a day has no row for that day. Rates can change within a day, so the store's own page is the one that counts.
 

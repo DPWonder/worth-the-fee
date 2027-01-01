@@ -4,7 +4,7 @@ Source: https://itsworththefee.com/rakuten-hoka-cash-back-how-it-works/
 Rates read: 2027-01-01
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On January 1, 2027, Rakuten's page for Hoka showed 3% cash back. Rakuten's terms on that page, read January 1, 2027, say buying or paying with gift cards and e-gift cards earns nothing. That is the lowest of our 34 daily readings since Nov 29; the highest was 15%, last seen Nov 30.
+On January 1, 2027, Rakuten's page for Hoka showed 3% cash back. Rakuten's terms on that page, read January 1, 2027, say buying or paying with gift cards and e-gift cards earns nothing. That is the lowest of our 34 daily readings since Nov 29; the highest was 15%, last seen Nov 30. BeFrugal's page for Hoka showed 8% cash back the same morning, for up to $120 of a new member's first order, then 3%.
 
 ## Every reading of Hoka
 
@@ -66,7 +66,7 @@ Read 2027-01-01.
 ## Quick answers
 
 **What is the Rakuten cash back rate at Hoka today?**
-On January 1, 2027, Rakuten's page for Hoka showed 3% cash back. Rakuten's terms on that page, read January 1, 2027, say buying or paying with gift cards and e-gift cards earns nothing. That is the lowest of our 34 daily readings since Nov 29; the highest was 15%, last seen Nov 30.
+On January 1, 2027, Rakuten's page for Hoka showed 3% cash back. Rakuten's terms on that page, read January 1, 2027, say buying or paying with gift cards and e-gift cards earns nothing. That is the lowest of our 34 daily readings since Nov 29; the highest was 15%, last seen Nov 30. BeFrugal's page for Hoka showed 8% cash back the same morning, for up to $120 of a new member's first order, then 3%.
 
 **What is the highest Rakuten rate Hoka has shown?**
 The highest of our 34 daily readings since November 29, 2026 is 15% cash back, last seen November 30, 2026. The lowest is 3% cash back, last seen January 1, 2027.

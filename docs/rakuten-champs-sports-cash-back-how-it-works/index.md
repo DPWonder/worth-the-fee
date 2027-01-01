@@ -4,7 +4,7 @@ Source: https://itsworththefee.com/rakuten-champs-sports-cash-back-how-it-works/
 Rates read: 2027-01-01
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On January 1, 2027, Rakuten's page for Champs Sports showed 3% cash back. Rakuten's terms on that page, read December 4, 2026, say 5 or more of one item, resale orders and several Nike, Jordan and New Balance lines earn nothing. That is the lowest of our 34 daily readings since Nov 29; the highest was 15%, last seen Nov 30.
+On January 1, 2027, Rakuten's page for Champs Sports showed 3% cash back. Rakuten's terms on that page, read December 4, 2026, say 5 or more of one item, resale orders and several Nike, Jordan and New Balance lines earn nothing. That is the lowest of our 34 daily readings since Nov 29; the highest was 15%, last seen Nov 30. BeFrugal's page for Champs Sports showed 9% cash back the same morning, for up to $120 of a new member's first order, then 4%.
 
 ## Every reading of Champs Sports
 
@@ -68,7 +68,7 @@ Read 2026-12-04.
 ## Quick answers
 
 **What is the Rakuten cash back rate at Champs Sports today?**
-On January 1, 2027, Rakuten's page for Champs Sports showed 3% cash back. Rakuten's terms on that page, read December 4, 2026, say 5 or more of one item, resale orders and several Nike, Jordan and New Balance lines earn nothing. That is the lowest of our 34 daily readings since Nov 29; the highest was 15%, last seen Nov 30.
+On January 1, 2027, Rakuten's page for Champs Sports showed 3% cash back. Rakuten's terms on that page, read December 4, 2026, say 5 or more of one item, resale orders and several Nike, Jordan and New Balance lines earn nothing. That is the lowest of our 34 daily readings since Nov 29; the highest was 15%, last seen Nov 30. BeFrugal's page for Champs Sports showed 9% cash back the same morning, for up to $120 of a new member's first order, then 4%.
 
 **What is the highest Rakuten rate Champs Sports has shown?**
 The highest of our 34 daily readings since November 29, 2026 is 15% cash back, last seen November 30, 2026. The lowest is 3% cash back, last seen January 1, 2027.

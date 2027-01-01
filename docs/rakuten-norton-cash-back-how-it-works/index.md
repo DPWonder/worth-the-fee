@@ -4,7 +4,7 @@ Source: https://itsworththefee.com/rakuten-norton-cash-back-how-it-works/
 Rates read: 2027-01-01
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On January 1, 2027, Rakuten's page for Norton showed 20% cash back. Rakuten's terms on that page, read January 1, 2027, say free trials, auto-renewals and re-orders earn nothing, and cash back is paid once per member. That is the lowest of our 31 daily readings since Dec 2; the highest was 80%, last seen Dec 26.
+On January 1, 2027, Rakuten's page for Norton showed 20% cash back. Rakuten's terms on that page, read January 1, 2027, say free trials, auto-renewals and re-orders earn nothing, and cash back is paid once per member. That is the lowest of our 31 daily readings since Dec 2; the highest was 80%, last seen Dec 26. BeFrugal's page for Norton showed 25% cash back the same morning, for up to $120 of a new member's first order, then 20%.
 
 ## Every reading of Norton
 
@@ -57,7 +57,7 @@ Read 2027-01-01.
 ## Quick answers
 
 **What is the Rakuten cash back rate at Norton today?**
-On January 1, 2027, Rakuten's page for Norton showed 20% cash back. Rakuten's terms on that page, read January 1, 2027, say free trials, auto-renewals and re-orders earn nothing, and cash back is paid once per member. That is the lowest of our 31 daily readings since Dec 2; the highest was 80%, last seen Dec 26.
+On January 1, 2027, Rakuten's page for Norton showed 20% cash back. Rakuten's terms on that page, read January 1, 2027, say free trials, auto-renewals and re-orders earn nothing, and cash back is paid once per member. That is the lowest of our 31 daily readings since Dec 2; the highest was 80%, last seen Dec 26. BeFrugal's page for Norton showed 25% cash back the same morning, for up to $120 of a new member's first order, then 20%.
 
 **What is the highest Rakuten rate Norton has shown?**
 The highest of our 31 daily readings since December 2, 2026 is 80% cash back, last seen December 26, 2026. The lowest is 20% cash back, last seen January 1, 2027.

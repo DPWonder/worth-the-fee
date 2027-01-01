@@ -5,7 +5,7 @@ Rate read from Rakuten: 2027-01-01
 Facts checked: 2026-12-14
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On January 1, 2027, Rakuten's page for Tractor Supply showed 1% cash back (1 Membership Rewards point per dollar if your Rakuten account is set to Amex points; the same on all 38 days we read it since Nov 25).
+On January 1, 2027, Rakuten's page for Tractor Supply showed 1% cash back (1 Membership Rewards point per dollar if your Rakuten account is set to Amex points; the same on all 38 days we read it since Nov 25). BeFrugal's page for Tractor Supply showed 1.2% cash back the same morning.
 
 Yes. Two things earn nothing by its Rakuten terms: what is paid with a gift card, and the part of an order paid with rewards. Using a coupon code not listed on Rakuten may void the cash back. The rate was the same, 1%, on all 38 mornings read from November 25, 2026 to January 1, 2027.
 

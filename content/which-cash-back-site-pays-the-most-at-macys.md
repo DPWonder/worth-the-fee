@@ -27,7 +27,7 @@ BeFrugal's rate was the higher one on {{bfstat:Macy's:bfhigher}} of the {{bfstat
 
 ## What is excluded at Macy's
 
-Rakuten's Macy's terms, read {{terms:Macy's}}, give 1.5% on mattresses, furniture, electronics and items sold by third-party marketplace sellers. They pay nothing on gift cards, books, health and fitness items, Apple, Pandora and several other brands, orders on macyswineshop.com, and the part of an order paid with Macy's Star Dollars. The full list is on [Rakuten Macy's cash back: what is excluded](/rakuten-macys-cash-back-how-it-works/). BeFrugal and Capital One Shopping publish their own exclusions on their store pages, and this site has not confirmed that theirs match Rakuten's, so a mattress or an Apple product may earn less than the headline on any of them.
+Rakuten's Macy's terms, read {{terms:Macy's}}, give 1.5% on items sold by third-party marketplace sellers; until December 31, 2026 they gave mattresses, furniture and electronics 1.5% as well. They pay nothing on gift cards, books, health and fitness items, Apple, Pandora and several other brands, orders on macyswineshop.com, and the part of an order paid with Macy's Star Dollars. The full list is on [Rakuten Macy's cash back: what is excluded](/rakuten-macys-cash-back-how-it-works/). BeFrugal and Capital One Shopping publish their own exclusions on their store pages, and this site has not confirmed that theirs match Rakuten's, so a mattress or an Apple product may earn less than the headline on any of them.
 
 ## How you are paid
 
@@ -47,7 +47,7 @@ Since {{bfstat:Macy's:first}} the rate has stood between {{bfstat:Macy's:rkrange
 On {{bf:day}} Rakuten showed {{rkrate:Macy's}}; at BeFrugal it was {{bfcond:Macy's}}. For the first $100 order of somebody who joins through a member's link Rakuten brings more on any day it pays at Macy's, because of its {{rkbonus:now}} bonus.
 
 **How much cash back does Rakuten give at Macy's today?**
-The rate for most items, read on {{rates_read}}: {{rate:Macy's}}. Rakuten calls 2% the usual rate; from November 24 to December 23, 2026 it was never under 4%. Furniture, mattresses, electronics and marketplace items earn 1.5%.
+The rate for most items, read on {{rates_read}}: {{rate:Macy's}}. Rakuten calls 2% the usual rate; from November 24 to December 23, 2026 it was never under 4%. Items from marketplace sellers earn 1.5%.
 
 **Is BeFrugal better than Rakuten at Macy's?**
 By rate, on {{bfstat:Macy's:bfhigher}} of the {{bfstat:Macy's:mornings}} mornings since {{bfstat:Macy's:first}}. A member of both who starts the order at the higher one each time gets the most; a newcomer gets more from Rakuten's bonus than from the difference in rates on an order of $100.

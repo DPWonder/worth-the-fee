@@ -4,7 +4,7 @@ Source: https://itsworththefee.com/rakuten-e-l-f-cosmetics-cash-back-how-it-work
 Rates read: 2027-01-01
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On January 1, 2027, Rakuten's page for e.l.f. Cosmetics showed 5% cash back. Rakuten's terms on that page, read January 1, 2027, say a coupon or promo code not listed on Rakuten may void the cash back. That is the lowest of our 31 daily readings since Dec 2; the highest was 10%, last seen Dec 30.
+On January 1, 2027, Rakuten's page for e.l.f. Cosmetics showed 5% cash back. Rakuten's terms on that page, read January 1, 2027, say a coupon or promo code not listed on Rakuten may void the cash back. That is the lowest of our 31 daily readings since Dec 2; the highest was 10%, last seen Dec 30. BeFrugal's page for e.l.f. Cosmetics showed 10% cash back the same morning, for up to $120 of a new member's first order, then 5%.
 
 ## Every reading of e.l.f. Cosmetics
 
@@ -62,7 +62,7 @@ Read 2027-01-01.
 ## Quick answers
 
 **What is the Rakuten cash back rate at e.l.f. Cosmetics today?**
-On January 1, 2027, Rakuten's page for e.l.f. Cosmetics showed 5% cash back. Rakuten's terms on that page, read January 1, 2027, say a coupon or promo code not listed on Rakuten may void the cash back. That is the lowest of our 31 daily readings since Dec 2; the highest was 10%, last seen Dec 30.
+On January 1, 2027, Rakuten's page for e.l.f. Cosmetics showed 5% cash back. Rakuten's terms on that page, read January 1, 2027, say a coupon or promo code not listed on Rakuten may void the cash back. That is the lowest of our 31 daily readings since Dec 2; the highest was 10%, last seen Dec 30. BeFrugal's page for e.l.f. Cosmetics showed 10% cash back the same morning, for up to $120 of a new member's first order, then 5%.
 
 **What is the highest Rakuten rate e.l.f. Cosmetics has shown?**
 The highest of our 31 daily readings since December 2, 2026 is 10% cash back, last seen December 30, 2026. The lowest is 5% cash back, last seen January 1, 2027.

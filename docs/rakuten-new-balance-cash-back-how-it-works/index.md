@@ -5,7 +5,7 @@ Rate read from Rakuten: 2027-01-01
 Facts checked: 2026-12-15
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On January 1, 2027, Rakuten's page for New Balance showed 3% cash back (3 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the lowest of our 39 daily readings since Nov 24).
+On January 1, 2027, Rakuten's page for New Balance showed 3% cash back (3 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the lowest of our 39 daily readings since Nov 24). BeFrugal's page for New Balance showed 8% cash back the same morning, for that day only and on up to $150 of an order; its standard rate is 5%.
 
 Yes. Seven models earn nothing: the 204L, 327, 530, 574, 574 Core, 9060 and 9060R. The same goes for limited releases, collaborations, gift cards (bought or redeemed) and orders judged to be for reselling. On 13 of 39 mornings read since November 24, 2026, the rate was higher than on January 1, 2027 (3%): at most 15% (November 30, 2026), most recently 10% (December 14, 2026).
 

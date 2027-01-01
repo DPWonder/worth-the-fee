@@ -5,7 +5,7 @@ Rate read from Rakuten: 2027-01-01
 Facts checked: 2026-12-14
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On January 1, 2027, Rakuten's page for Costco showed no cash back (the same on all 35 days we read it since Nov 28).
+On January 1, 2027, Rakuten's page for Costco showed no cash back (the same on all 35 days we read it since Nov 28). BeFrugal's page for Costco showed no cash back the same morning.
 
 No. On December 14, 2026, Rakuten showed no cash back rate at Costco, as on every day read since November 24, when its page was labeled "Coupons Only". What still pays at Costco is Costco's own annual 2% Reward for Executive Members and the rewards on the card you pay with.
 

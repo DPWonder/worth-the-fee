@@ -4,7 +4,7 @@ Source: https://itsworththefee.com/rakuten-ticketmaster-cash-back-how-it-works/
 Rates read: 2027-01-01
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On January 1, 2027, Rakuten's page for Ticketmaster showed up to 3% cash back. The 3% is for resale tickets; other tickets earn 1%. Rakuten's terms on that page, read January 1, 2027, say presales, the first 24 hours of an on-sale, add-ons and season tickets earn nothing, and only one purchase a month counts. It showed the same headline rate on all 34 days we read it since Nov 29.
+On January 1, 2027, Rakuten's page for Ticketmaster showed up to 3% cash back. The 3% is for resale tickets; other tickets earn 1%. Rakuten's terms on that page, read January 1, 2027, say presales, the first 24 hours of an on-sale, add-ons and season tickets earn nothing, and only one purchase a month counts. It showed the same headline rate on all 34 days we read it since Nov 29. BeFrugal's page for Ticketmaster showed no cash back the same morning.
 
 ## What earns the top Rakuten rate at Ticketmaster?
 
@@ -72,7 +72,7 @@ Read 2027-01-01.
 ## Quick answers
 
 **What is the Rakuten cash back rate at Ticketmaster today?**
-On January 1, 2027, Rakuten's page for Ticketmaster showed up to 3% cash back. The 3% is for resale tickets; other tickets earn 1%. Rakuten's terms on that page, read January 1, 2027, say presales, the first 24 hours of an on-sale, add-ons and season tickets earn nothing, and only one purchase a month counts. It showed the same headline rate on all 34 days we read it since Nov 29.
+On January 1, 2027, Rakuten's page for Ticketmaster showed up to 3% cash back. The 3% is for resale tickets; other tickets earn 1%. Rakuten's terms on that page, read January 1, 2027, say presales, the first 24 hours of an on-sale, add-ons and season tickets earn nothing, and only one purchase a month counts. It showed the same headline rate on all 34 days we read it since Nov 29. BeFrugal's page for Ticketmaster showed no cash back the same morning.
 
 **What is the highest Rakuten rate Ticketmaster has shown?**
 Every one of our 34 daily readings since November 29, 2026 showed up to 3% cash back, so there is no higher or lower reading to compare.

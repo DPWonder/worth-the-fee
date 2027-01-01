@@ -4,7 +4,7 @@ Source: https://itsworththefee.com/rakuten-dermstore-cash-back-how-it-works/
 Rates read: 2027-01-01
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On January 1, 2027, Rakuten's page for Dermstore showed 3% cash back. Rakuten's terms on that page, read January 1, 2027, say gift cards, high-volume orders and orders for resale earn nothing. That is the lowest of our 34 daily readings since Nov 29; the highest was 20%, last seen Nov 30.
+On January 1, 2027, Rakuten's page for Dermstore showed 3% cash back. Rakuten's terms on that page, read January 1, 2027, say gift cards, high-volume orders and orders for resale earn nothing. That is the lowest of our 34 daily readings since Nov 29; the highest was 20%, last seen Nov 30. BeFrugal's page for Dermstore showed up to 9% cash back the same morning, for up to $120 of a new member's first order, then up to 4%.
 
 ## Every reading of Dermstore
 
@@ -65,7 +65,7 @@ Read 2027-01-01.
 ## Quick answers
 
 **What is the Rakuten cash back rate at Dermstore today?**
-On January 1, 2027, Rakuten's page for Dermstore showed 3% cash back. Rakuten's terms on that page, read January 1, 2027, say gift cards, high-volume orders and orders for resale earn nothing. That is the lowest of our 34 daily readings since Nov 29; the highest was 20%, last seen Nov 30.
+On January 1, 2027, Rakuten's page for Dermstore showed 3% cash back. Rakuten's terms on that page, read January 1, 2027, say gift cards, high-volume orders and orders for resale earn nothing. That is the lowest of our 34 daily readings since Nov 29; the highest was 20%, last seen Nov 30. BeFrugal's page for Dermstore showed up to 9% cash back the same morning, for up to $120 of a new member's first order, then up to 4%.
 
 **What is the highest Rakuten rate Dermstore has shown?**
 The highest of our 34 daily readings since November 29, 2026 is 20% cash back, last seen November 30, 2026. The lowest is 3% cash back, last seen January 1, 2027.

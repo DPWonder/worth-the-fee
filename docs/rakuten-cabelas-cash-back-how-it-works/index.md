@@ -4,7 +4,7 @@ Source: https://itsworththefee.com/rakuten-cabelas-cash-back-how-it-works/
 Rates read: 2027-01-01
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On January 1, 2027, Rakuten's page for Cabela's showed 3% cash back. Rakuten's terms on that page, read December 4, 2026, say firearms, ammunition, gift cards, business orders and boating center items earn nothing. That is the lowest of our 34 daily readings since Nov 29; the highest was 10%, last seen Dec 26.
+On January 1, 2027, Rakuten's page for Cabela's showed 3% cash back. Rakuten's terms on that page, read December 4, 2026, say firearms, ammunition, gift cards, business orders and boating center items earn nothing. That is the lowest of our 34 daily readings since Nov 29; the highest was 10%, last seen Dec 26. BeFrugal's page for Cabela's showed 8% cash back the same morning, for up to $120 of a new member's first order, then 3%.
 
 ## Every reading of Cabela's
 
@@ -68,7 +68,7 @@ Read 2026-12-04.
 ## Quick answers
 
 **What is the Rakuten cash back rate at Cabela's today?**
-On January 1, 2027, Rakuten's page for Cabela's showed 3% cash back. Rakuten's terms on that page, read December 4, 2026, say firearms, ammunition, gift cards, business orders and boating center items earn nothing. That is the lowest of our 34 daily readings since Nov 29; the highest was 10%, last seen Dec 26.
+On January 1, 2027, Rakuten's page for Cabela's showed 3% cash back. Rakuten's terms on that page, read December 4, 2026, say firearms, ammunition, gift cards, business orders and boating center items earn nothing. That is the lowest of our 34 daily readings since Nov 29; the highest was 10%, last seen Dec 26. BeFrugal's page for Cabela's showed 8% cash back the same morning, for up to $120 of a new member's first order, then 3%.
 
 **What is the highest Rakuten rate Cabela's has shown?**
 The highest of our 34 daily readings since November 29, 2026 is 10% cash back, last seen December 26, 2026. The lowest is 3% cash back, last seen January 1, 2027.

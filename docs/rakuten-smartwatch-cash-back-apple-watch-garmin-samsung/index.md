@@ -21,7 +21,7 @@ This site reads the headline rate in each store's Rakuten page title once a morn
 | Garmin | 2% | 2% each morning | Fenix, epix, MARQ, Descent, Enduro and Tactix series, the D2 Mach 2, the Approach R50, maps, and any product in its first 60 days earn nothing |
 | Samsung | up to 2% | up to 6% each morning | the US site only; memory, Samsung Care+, gift cards and 5 or more of the same item earn nothing; paid only on what you pay after trade-in credit |
 
-BeFrugal, another cash back site, on December 31, 2026: nothing on the models on its Samsung exclusion list, otherwise 7% for up to $120 of a new member's first order, then 2%. Rakuten's list of January 1, 2027 gave 2% on Samsung watches, for every order.
+BeFrugal, another cash back site, on January 1, 2027: nothing on the models on its Samsung exclusion list, otherwise 7% for up to $120 of a new member's first order, then 2%. Rakuten's list of January 1, 2027 gave 2% on Samsung watches, for every order.
 
 ## What that is in dollars
 

@@ -5,7 +5,7 @@ Rate read from Rakuten: 2027-01-01
 Facts checked: 2026-12-14
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On January 1, 2027, Rakuten's page for Pottery Barn showed no cash back (the same on all 39 days we read it since Nov 24).
+On January 1, 2027, Rakuten's page for Pottery Barn showed no cash back (the same on all 39 days we read it since Nov 24). BeFrugal's page for Pottery Barn showed no cash back the same morning.
 
 No. No cash back on any of 39 mornings read from November 24, 2026 to January 1, 2027. With no rate, a Pottery Barn order started from Rakuten earns $0; what does work is cash back at some other furniture stores, a discounted gift card, and the brand's own rewards program.
 

@@ -12,19 +12,19 @@ This page is information, not financial advice. Rates and terms change, often fr
 
 | At the rates of January 1 | A new Rakuten member gets | A new BeFrugal member gets |
 |---|---|---|
-| LG.com, an LG TV | $100 (at 5%) | not known |
-| Best Buy, a Hisense TV | $90 (at 4%) | $20 (at 1%) |
+| LG.com, an LG TV | $100 (at 5%) | $56 (9% on $120, then 4%) |
+| Best Buy, a Hisense TV | $90 (at 4%) | $23.30 (at 1.33%) |
 | Abt | $70 (at 2%) | not known |
-| Best Buy, a Roku TV | $70 (at 2%) | $30 (at 2%) |
-| Best Buy, an LG TV | $70 (at 2%) | $20 (at 1%) |
+| Best Buy, a Roku TV | $70 (at 2%) | $36.60 (at 2.66%) |
+| Best Buy, an LG TV | $70 (at 2%) | $23.30 (at 1.33%) |
 | P.C. Richard & Son | $70 (at 2%) | not known |
-| Sony's own store | $70 (at 2%) | not known |
-| Best Buy, a Sony TV | $65 (at 1.5%) | $20 (at 1%) |
-| Newegg | $60 (at 1%) | not known |
-| Sam's Club | $60 (at 1%) | not known |
-| Samsung.com, a Samsung TV | $60 (at 1%) | not known |
-| Costco | $0 (no cash back) | not known |
-| Walmart | $0 (no cash back) | not known |
+| Sony's own store | $70 (at 2%) | $46 (8% on $120, then 3%) |
+| Best Buy, a Sony TV | $65 (at 1.5%) | $23.30 (at 1.33%) |
+| Newegg | $60 (at 1%) | $26 (6% on $120, then 1%) |
+| Sam's Club | $60 (at 1%) | $30 (at 2%) |
+| Samsung.com, a Samsung TV | $60 (at 1%) | $36 (7% on $120, then 2%) |
+| Costco | $0 (no cash back) | $0 (no cash back) |
+| Walmart | $0 (no cash back) | depends on the item (up to 14%) |
 
 The $1,000 is an example, not a quote from any store, and it is the price after discounts, before tax, shipping and installation. "A new member gets" is the cash back on that price plus the sign-up bonus of somebody who joins through a member's link: $50 on Rakuten, where one order of $50 or more that earns cash back is enough, and $10 on BeFrugal once $10 of cash back is earned. Already a member? Take the bonus off, and at BeFrugal count the lower of its two rates on the whole order. An order earns on one site only, the one you opened the store from. BeFrugal's figure is for a first order: its new-member rate on so much of the order as its terms allow, its standard rate on the rest (at Best Buy its line for the item). Its list of what earns nothing was read for Best Buy only. See [what counts toward the Rakuten bonus](/rakuten-bonus-qualifying-purchase-what-counts/).
 

@@ -14,6 +14,8 @@ The rate is the one on Rakuten's public page for the store. We open these pages 
 
 "Up to" is the highest rate on the store's list, and most items earn less. Where we have read that list, the box gives the lowest and the highest sum.
 
+BeFrugal is a second cash back site, and we read 317 of the stores there too. Where it brings more, the box says so and shows its button. [Both sites, store by store](https://itsworththefee.com/rakuten-vs-befrugal-rates-today/).
+
 ## What it takes to get the $50
 
 The $50 is for somebody who has never had a Rakuten account and joins through a member's link by March 31, 2027. For the $50 referral bonus a new member needs qualifying purchases totaling at least $50 within 90 days of joining, and Amazon.com orders, returned orders and purchases that earn no cash back do not count. Joining alone does not bring it, so the box adds it only to an order of $50 or more at a store that pays. [What counts, in full](https://itsworththefee.com/rakuten-bonus-qualifying-purchase-what-counts/).

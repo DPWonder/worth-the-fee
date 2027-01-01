@@ -5,7 +5,7 @@ Rate read from Rakuten: 2027-01-01
 Facts checked: 2026-12-22
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On January 1, 2027, Rakuten's page for Finish Line showed 3% cash back (3 Membership Rewards points per dollar if your Rakuten account is set to Amex points; our 34 daily readings since Nov 29 range from 2% to 15%).
+On January 1, 2027, Rakuten's page for Finish Line showed 3% cash back (3 Membership Rewards points per dollar if your Rakuten account is set to Amex points; our 34 daily readings since Nov 29 range from 2% to 15%). BeFrugal's page for Finish Line showed 10% cash back the same morning, for up to $120 of a new member's first order, then 5%.
 
 Yes. Jordan shoes, Dunks, white-on-white Nike Air Force 1s, select launches, orders placed in the Finish Line app and gift cards earn nothing. On 23 of 34 mornings read since November 29, 2026, the rate was higher than on January 1, 2027 (3%): at most 15% (November 30, 2026), most recently 8% (December 30, 2026).
 

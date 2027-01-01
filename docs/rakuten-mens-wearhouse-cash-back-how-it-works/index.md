@@ -4,7 +4,7 @@ Source: https://itsworththefee.com/rakuten-mens-wearhouse-cash-back-how-it-works
 Rates read: 2027-01-01
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On January 1, 2027, Rakuten's page for Men's Wearhouse showed up to 2.5% cash back. Rakuten's terms on that page, read January 1, 2027, say clearance items, tuxedo rentals and gift cards earn nothing. That is the lowest of our 34 daily readings since Nov 29; the highest was 20%, last seen Nov 30.
+On January 1, 2027, Rakuten's page for Men's Wearhouse showed up to 2.5% cash back. Rakuten's terms on that page, read January 1, 2027, say clearance items, tuxedo rentals and gift cards earn nothing. That is the lowest of our 34 daily readings since Nov 29; the highest was 20%, last seen Nov 30. BeFrugal's page for Men's Wearhouse showed up to 10% cash back the same morning, for a new member's first order (at most $6 extra), then up to 5%.
 
 ## What earns the top Rakuten rate at Men's Wearhouse?
 
@@ -79,7 +79,7 @@ Read 2027-01-01.
 ## Quick answers
 
 **What is the Rakuten cash back rate at Men's Wearhouse today?**
-On January 1, 2027, Rakuten's page for Men's Wearhouse showed up to 2.5% cash back. Rakuten's terms on that page, read January 1, 2027, say clearance items, tuxedo rentals and gift cards earn nothing. That is the lowest of our 34 daily readings since Nov 29; the highest was 20%, last seen Nov 30.
+On January 1, 2027, Rakuten's page for Men's Wearhouse showed up to 2.5% cash back. Rakuten's terms on that page, read January 1, 2027, say clearance items, tuxedo rentals and gift cards earn nothing. That is the lowest of our 34 daily readings since Nov 29; the highest was 20%, last seen Nov 30. BeFrugal's page for Men's Wearhouse showed up to 10% cash back the same morning, for a new member's first order (at most $6 extra), then up to 5%.
 
 **What is the highest Rakuten rate Men's Wearhouse has shown?**
 The highest of our 34 daily readings since November 29, 2026 is 20% cash back, last seen November 30, 2026. The lowest is up to 2.5% cash back, last seen January 1, 2027.

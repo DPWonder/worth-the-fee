@@ -4,7 +4,7 @@ Source: https://itsworththefee.com/rakuten-nectar-cash-back-how-it-works/
 Rates read: 2027-01-01
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On January 1, 2027, Rakuten's page for Nectar showed 5% cash back. Rakuten's terms on that page, read January 1, 2027, say only coupon codes listed on Rakuten are safe to use, and cash back is added the next day. That is the lowest of our 31 daily readings since Dec 2; the highest was 10%, last seen Dec 7.
+On January 1, 2027, Rakuten's page for Nectar showed 5% cash back. Rakuten's terms on that page, read January 1, 2027, say only coupon codes listed on Rakuten are safe to use, and cash back is added the next day. That is the lowest of our 31 daily readings since Dec 2; the highest was 10%, last seen Dec 7. BeFrugal's page for Nectar showed up to 17% cash back the same morning, for a new member's first order (at most $6 extra), then up to 12%.
 
 ## Every reading of Nectar
 
@@ -62,7 +62,7 @@ Read 2027-01-01.
 ## Quick answers
 
 **What is the Rakuten cash back rate at Nectar today?**
-On January 1, 2027, Rakuten's page for Nectar showed 5% cash back. Rakuten's terms on that page, read January 1, 2027, say only coupon codes listed on Rakuten are safe to use, and cash back is added the next day. That is the lowest of our 31 daily readings since Dec 2; the highest was 10%, last seen Dec 7.
+On January 1, 2027, Rakuten's page for Nectar showed 5% cash back. Rakuten's terms on that page, read January 1, 2027, say only coupon codes listed on Rakuten are safe to use, and cash back is added the next day. That is the lowest of our 31 daily readings since Dec 2; the highest was 10%, last seen Dec 7. BeFrugal's page for Nectar showed up to 17% cash back the same morning, for a new member's first order (at most $6 extra), then up to 12%.
 
 **What is the highest Rakuten rate Nectar has shown?**
 The highest of our 31 daily readings since December 2, 2026 is 10% cash back, last seen December 7, 2026. The lowest is 5% cash back, last seen January 1, 2027.

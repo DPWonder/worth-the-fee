@@ -35,9 +35,9 @@ What a cash back site adds for a new member, beside the card's 5%:
 
 | At the rates of January 1 | A new Rakuten member gets | A new BeFrugal member gets |
 |---|---|---|
-| Kohl's | $52 (at 2%) | not known |
-| Lowe's | $51 (at 1%) | not known |
-| Macy's, most items | depends on the item (up to 3%) | not known |
+| Kohl's | $52 (at 2%) | $5 (at 5%) |
+| Lowe's | $51 (at 1%) | depends on the item (up to 2%) |
+| Macy's, most items | depends on the item (up to 3%) | $8 (at 8%) |
 
 Rakuten's column includes its $50 bonus, which asks for $50 of qualifying purchases within 90 days. An order cannot earn at both sites.
 
@@ -65,7 +65,7 @@ This is the part most likely to go wrong. Rakuten's terms say that if you use co
 
 Where the two cannot be had together, [promo code or cash back?](/promo-code-or-cash-back/) works out for your store, code and order which is more.
 
-Each store's rules are behind "See all Terms & Exclusions" on its Rakuten page, and they differ. The terms line above was re-read on December 1, 2026; the store rules below are from each page's terms as they stood on December 31, 2026, except the line on Macy's promo codes, which its page's questions and answers gave on November 24, 2026:
+Each store's rules are behind "See all Terms & Exclusions" on its Rakuten page, and they differ. The terms line above was re-read on December 1, 2026; the store rules below are from each page's terms as they stood on January 1, 2027, except the line on Macy's promo codes, which its page's questions and answers gave on November 24, 2026:
 
 | Store | What its Rakuten page says |
 |---|---|

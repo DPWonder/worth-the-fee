@@ -5,7 +5,7 @@ Rate read from Rakuten: 2027-01-01
 Facts checked: 2026-12-15
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On January 1, 2027, Rakuten's page for Skechers showed 6% cash back (6 Membership Rewards points per dollar if your Rakuten account is set to Amex points; our 39 daily readings since Nov 24 range from 3% to 25%).
+On January 1, 2027, Rakuten's page for Skechers showed 6% cash back (6 Membership Rewards points per dollar if your Rakuten account is set to Amex points; our 39 daily readings since Nov 24 range from 3% to 25%). BeFrugal's page for Skechers showed 7% cash back the same morning, for up to $120 of a new member's first order, then 2%.
 
 Yes. Orders greater than $500, orders with five or more of the same item, gift cards and the part of an order paid with loyalty rewards earn nothing. On 10 of 39 mornings read since November 24, 2026, the rate was higher than on January 1, 2027 (6%): at most 25% (December 12, 2026), most recently 10% (December 26, 2026).
 

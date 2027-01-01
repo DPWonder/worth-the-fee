@@ -5,9 +5,9 @@ Rate read from Rakuten: 2027-01-01
 Facts checked: 2027-01-01
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On January 1, 2027, Rakuten's page for TurboTax showed 5% cash back (5 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the same on all 39 days we read it since Nov 24).
+On January 1, 2027, Rakuten's page for TurboTax showed 5% cash back (5 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the same on all 39 days we read it since Nov 24). BeFrugal's page for TurboTax showed 15% cash back the same morning, for up to $120 of a new member's first order, then 10%.
 
-Both sites pay only on a paid federal return that you file online. A $120 federal fee brings $6 at Rakuten. At Rakuten free filings, state filings and downloaded or CD software earn nothing, and the return must be filed within 7 days of the click; BeFrugal lists only paid federal filing online. You can join either site now, but wait with the click to TurboTax until the IRS takes returns: last season that was January 26, 2026, and on December 28 it had not named the next opening day.
+Both sites pay only on a paid federal return that you file online. A $120 federal fee brings $18 at BeFrugal on your first order there, $12 on a later one and $6 at Rakuten. At Rakuten free filings, state filings and downloaded or CD software earn nothing, and the return must be filed within 7 days of the click; BeFrugal lists only paid federal filing online. You can join either site now, but wait with the click to TurboTax until the IRS takes returns: last season that was January 26, 2026, and on December 28 it had not named the next opening day.
 
 This page is information, not financial advice, and not tax advice. Rates change daily, so look at the store page on either site on the day you file. For this morning's headline rate at other stores, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
@@ -15,16 +15,16 @@ This page is information, not financial advice, and not tax advice. Rates change
 
 | Federal fee | BeFrugal, first order | BeFrugal, later order | Rakuten |
 |---|---|---|---|
-| $50 | Nothing shown | Nothing shown | $2.50 |
-| $80 | Nothing shown | Nothing shown | $4 |
-| $120 | Nothing shown | Nothing shown | $6 |
-| $150 | Nothing shown | Nothing shown | $7.50 |
-| $200 | Nothing shown | Nothing shown | $10 |
-| $300 | Nothing shown | Nothing shown | $15 |
+| $50 | $7.50 | $5 | $2.50 |
+| $80 | $12 | $8 | $4 |
+| $120 | $18 | $12 | $6 |
+| $150 | $21 | $15 | $7.50 |
+| $200 | $26 | $20 | $10 |
+| $300 | $36 | $30 | $15 |
 
 Rates read January 1, 2027.
 
-BeFrugal pays a higher rate on the first order you ever place through it, on up to $120 of the sale, and its standard rate on the rest. BeFrugal's page showed 15% on 30 of the 31 mornings read since December 1, 2026. TurboTax's prices change through the season, so use the federal fee you see before you pay, without the state fee and extras.
+BeFrugal pays a higher rate on the first order you ever place through it, on up to $120 of the sale, and its standard rate on the rest. BeFrugal's page showed 15% on 31 of the 32 mornings read since December 1, 2026. TurboTax's prices change through the season, so use the federal fee you see before you pay, without the state fee and extras.
 
 The store pays only one cash back site per order, so choose one of the two before you click.
 
@@ -97,7 +97,7 @@ On December 28, 2026 both sites showed TurboTax's own offer of a flat $150 for t
 
 ## Does a TurboTax order bring the bonus for new members?
 
-- **BeFrugal's $10:** TurboTax is not on BeFrugal's list of stores that do not count toward it, read December 28, 2026. A new member who joins through a member's link gets the $10 after earning $10 in cash back.  More: [how BeFrugal's bonus works](/befrugal-sign-up-bonus-how-it-works/).
+- **BeFrugal's $10:** TurboTax is not on BeFrugal's list of stores that do not count toward it, read December 28, 2026. A new member who joins through a member's link gets the $10 after earning $10 in cash back. At the rates of January 1, 2027, a first order with a federal fee of $67 earns that $10 of cash back. More: [how BeFrugal's bonus works](/befrugal-sign-up-bonus-how-it-works/).
 - **Rakuten's $50:** not confirmed for TurboTax, because the cash back comes only after filing. Take another order first: [what counts toward it](/rakuten-bonus-qualifying-purchase-what-counts/).
 
 ## Who should skip it

@@ -4,7 +4,7 @@ Source: https://itsworththefee.com/rakuten-steve-madden-cash-back-how-it-works/
 Rates read: 2027-01-01
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On January 1, 2027, Rakuten's page for Steve Madden showed 3% cash back. Rakuten's terms on that page, read January 1, 2027, say gift cards earn nothing, and a coupon code not listed on Rakuten may void the cash back. In our 34 daily readings since Nov 29 it has ranged from 2% to 15% (the high last seen Nov 30).
+On January 1, 2027, Rakuten's page for Steve Madden showed 3% cash back. Rakuten's terms on that page, read January 1, 2027, say gift cards earn nothing, and a coupon code not listed on Rakuten may void the cash back. In our 34 daily readings since Nov 29 it has ranged from 2% to 15% (the high last seen Nov 30). BeFrugal's page for Steve Madden showed 9% cash back the same morning, for up to $120 of a new member's first order, then 4%.
 
 ## Every reading of Steve Madden
 
@@ -65,7 +65,7 @@ Read 2027-01-01.
 ## Quick answers
 
 **What is the Rakuten cash back rate at Steve Madden today?**
-On January 1, 2027, Rakuten's page for Steve Madden showed 3% cash back. Rakuten's terms on that page, read January 1, 2027, say gift cards earn nothing, and a coupon code not listed on Rakuten may void the cash back. In our 34 daily readings since Nov 29 it has ranged from 2% to 15% (the high last seen Nov 30).
+On January 1, 2027, Rakuten's page for Steve Madden showed 3% cash back. Rakuten's terms on that page, read January 1, 2027, say gift cards earn nothing, and a coupon code not listed on Rakuten may void the cash back. In our 34 daily readings since Nov 29 it has ranged from 2% to 15% (the high last seen Nov 30). BeFrugal's page for Steve Madden showed 9% cash back the same morning, for up to $120 of a new member's first order, then 4%.
 
 **What is the highest Rakuten rate Steve Madden has shown?**
 The highest of our 34 daily readings since November 29, 2026 is 15% cash back, last seen November 30, 2026. The lowest is 2% cash back, last seen December 31, 2026.

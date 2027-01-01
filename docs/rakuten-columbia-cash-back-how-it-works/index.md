@@ -5,7 +5,7 @@ Rate read from Rakuten: 2027-01-01
 Facts checked: 2026-12-14
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On January 1, 2027, Rakuten's page for Columbia showed 2% cash back (2 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the lowest of our 38 daily readings since Nov 25).
+On January 1, 2027, Rakuten's page for Columbia showed 2% cash back (2 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the lowest of our 38 daily readings since Nov 25). BeFrugal's page for Columbia showed 9% cash back the same morning, for up to $120 of a new member's first order, then 4%.
 
 Yes. On Monday, December 14, 2026, Rakuten's Columbia Sportswear page showed 2% cash back, the same as every morning since December 6. At 6:15 AM Pacific on December 5, 2026, it showed 22% cash back, "was 2%", on the day Rakuten's blog named Columbia for its Holiday Big Deal Reveal. The page showed no end time for the 22%, and it read 2% again the next morning. On November 25, 2026 the same page showed a plain 2%. Gift cards, the part of an order paid with a gift card, pro, partner and employee discount orders, and the Star Wars Collection earn nothing.
 

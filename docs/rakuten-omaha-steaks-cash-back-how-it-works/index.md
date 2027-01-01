@@ -5,7 +5,7 @@ Rate read from Rakuten: 2027-01-01
 Facts checked: 2026-12-22
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On January 1, 2027, Rakuten's page for Omaha Steaks showed 4% cash back (4 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the lowest of our 31 daily readings since Dec 2).
+On January 1, 2027, Rakuten's page for Omaha Steaks showed 4% cash back (4 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the lowest of our 31 daily readings since Dec 2). BeFrugal's page for Omaha Steaks showed 8% cash back the same morning, for up to $120 of a new member's first order, then 3%.
 
 Yes. The only exclusion listed is gift cards, bought or used, and the page says cash back is added to the Rakuten account the same day. On 17 of 31 mornings read since December 2, 2026, the rate was higher than on January 1, 2027 (4%): at most 20% (December 13, 2026), most recently 10% (December 26, 2026).
 

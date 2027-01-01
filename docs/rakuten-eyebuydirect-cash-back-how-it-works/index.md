@@ -4,7 +4,7 @@ Source: https://itsworththefee.com/rakuten-eyebuydirect-cash-back-how-it-works/
 Rates read: 2027-01-01
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On January 1, 2027, Rakuten's page for EyeBuyDirect showed up to 10% cash back. Rakuten's terms on that page, read December 2, 2026, say the part of an order paid by insurance earns nothing. In our 31 daily readings since Dec 2 it has ranged from up to 5% to up to 15% (the high last seen Dec 21).
+On January 1, 2027, Rakuten's page for EyeBuyDirect showed up to 10% cash back. Rakuten's terms on that page, read December 2, 2026, say the part of an order paid by insurance earns nothing. In our 31 daily readings since Dec 2 it has ranged from up to 5% to up to 15% (the high last seen Dec 21). BeFrugal's page for EyeBuyDirect showed up to 13% cash back the same morning, for a new member's first order (at most $6 extra), then up to 8%.
 
 ## What earns the top Rakuten rate at EyeBuyDirect?
 
@@ -73,7 +73,7 @@ Read 2026-12-02.
 ## Quick answers
 
 **What is the Rakuten cash back rate at EyeBuyDirect today?**
-On January 1, 2027, Rakuten's page for EyeBuyDirect showed up to 10% cash back. Rakuten's terms on that page, read December 2, 2026, say the part of an order paid by insurance earns nothing. In our 31 daily readings since Dec 2 it has ranged from up to 5% to up to 15% (the high last seen Dec 21).
+On January 1, 2027, Rakuten's page for EyeBuyDirect showed up to 10% cash back. Rakuten's terms on that page, read December 2, 2026, say the part of an order paid by insurance earns nothing. In our 31 daily readings since Dec 2 it has ranged from up to 5% to up to 15% (the high last seen Dec 21). BeFrugal's page for EyeBuyDirect showed up to 13% cash back the same morning, for a new member's first order (at most $6 extra), then up to 8%.
 
 **What is the highest Rakuten rate EyeBuyDirect has shown?**
 The highest of our 31 daily readings since December 2, 2026 is up to 15% cash back, last seen December 21, 2026. The lowest is up to 5% cash back, last seen December 25, 2026.

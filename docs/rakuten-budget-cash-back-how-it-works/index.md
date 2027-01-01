@@ -5,7 +5,7 @@ Rate read from Rakuten: 2027-01-01
 Facts checked: 2026-12-04
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On January 1, 2027, Rakuten's page for Budget showed 2.5% cash back (2.5 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the lowest of our 34 daily readings since Nov 29).
+On January 1, 2027, Rakuten's page for Budget showed 2.5% cash back (2.5 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the lowest of our 34 daily readings since Nov 29). BeFrugal's page for Budget showed no cash back the same morning.
 
 On January 1, 2027, Rakuten's Budget Rent-A-Car page showed 2.5% cash back. It rose from 2.5% to 5% on December 4, 2026 and stood at 5% on every morning from then to December 23. The only exclusion it lists is gift cards, and the page says cash back is added within six weeks after the rental is completed, not when you book.
 
@@ -52,7 +52,7 @@ This site reads several car rental pages on Rakuten every morning:
 
 Sixt moves most: 12% on 12 of the 22 mornings read from December 2 to 23, 2026, 10% on December 7 and 4% on the other nine. The Avis details are on [Rakuten Avis cash back](/rakuten-avis-cash-back-how-it-works/).
 
-BeFrugal, another cash back site, showed on December 31, 2026, for every order: Hertz 5%, Alamo 3%, Enterprise 2%, Avis 2%, Budget none and Sixt none. Capital One Shopping was not read for Budget.
+BeFrugal, another cash back site, showed on January 1, 2027, for every order: Hertz 5%, Alamo 3%, Enterprise 2%, Avis 2%, Budget none and Sixt none. Capital One Shopping was not read for Budget.
 
 ## What 5% comes to on a rental
 

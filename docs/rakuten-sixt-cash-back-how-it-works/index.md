@@ -4,7 +4,7 @@ Source: https://itsworththefee.com/rakuten-sixt-cash-back-how-it-works/
 Rates read: 2027-01-01
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On January 1, 2027, Rakuten's page for Sixt showed 4% cash back. Rakuten's terms on that page, read December 3, 2026, say only prepaid "Pay Now" rentals earn; "Pay Later" bookings earn nothing. That is the lowest of our 31 daily readings since Dec 2; the highest was 12%, last seen Dec 21.
+On January 1, 2027, Rakuten's page for Sixt showed 4% cash back. Rakuten's terms on that page, read December 3, 2026, say only prepaid "Pay Now" rentals earn; "Pay Later" bookings earn nothing. That is the lowest of our 31 daily readings since Dec 2; the highest was 12%, last seen Dec 21. BeFrugal's page for Sixt showed no cash back the same morning.
 
 ## Every reading of Sixt
 
@@ -58,7 +58,7 @@ Read 2026-12-03.
 ## Quick answers
 
 **What is the Rakuten cash back rate at Sixt today?**
-On January 1, 2027, Rakuten's page for Sixt showed 4% cash back. Rakuten's terms on that page, read December 3, 2026, say only prepaid "Pay Now" rentals earn; "Pay Later" bookings earn nothing. That is the lowest of our 31 daily readings since Dec 2; the highest was 12%, last seen Dec 21.
+On January 1, 2027, Rakuten's page for Sixt showed 4% cash back. Rakuten's terms on that page, read December 3, 2026, say only prepaid "Pay Now" rentals earn; "Pay Later" bookings earn nothing. That is the lowest of our 31 daily readings since Dec 2; the highest was 12%, last seen Dec 21. BeFrugal's page for Sixt showed no cash back the same morning.
 
 **What is the highest Rakuten rate Sixt has shown?**
 The highest of our 31 daily readings since December 2, 2026 is 12% cash back, last seen December 21, 2026. The lowest is 4% cash back, last seen January 1, 2027.

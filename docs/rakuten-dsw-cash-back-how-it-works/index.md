@@ -5,7 +5,7 @@ Rate read from Rakuten: 2027-01-01
 Facts checked: 2026-12-15
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On January 1, 2027, Rakuten's page for DSW showed 2% cash back (2 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the lowest of our 39 daily readings since Nov 24).
+On January 1, 2027, Rakuten's page for DSW showed 2% cash back (2 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the lowest of our 39 daily readings since Nov 24). BeFrugal's page for DSW showed up to 7% cash back the same morning, for a new member's first order (at most $6 extra), then up to 2%.
 
 Yes. The part of an order paid with rewards, gift cards and purchases made with gift cards, and six named luxury brands earn nothing. On 8 of 39 mornings read since November 24, 2026, the rate was higher than on January 1, 2027 (2%): at most 15% (November 30, 2026), most recently 10% (December 14, 2026).
 

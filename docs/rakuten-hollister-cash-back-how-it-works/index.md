@@ -4,7 +4,7 @@ Source: https://itsworththefee.com/rakuten-hollister-cash-back-how-it-works/
 Rates read: 2027-01-01
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On January 1, 2027, Rakuten's page for Hollister showed 2% cash back. Rakuten's terms on that page, read January 1, 2027, say gift cards and anything paid for with a gift card earn nothing, and a code not listed on Rakuten may void the cash back. That is the lowest of our 34 daily readings since Nov 29; the highest was 15%, last seen Nov 30.
+On January 1, 2027, Rakuten's page for Hollister showed 2% cash back. Rakuten's terms on that page, read January 1, 2027, say gift cards and anything paid for with a gift card earn nothing, and a code not listed on Rakuten may void the cash back. That is the lowest of our 34 daily readings since Nov 29; the highest was 15%, last seen Nov 30. BeFrugal's page for Hollister showed no cash back the same morning.
 
 ## Every reading of Hollister
 
@@ -66,7 +66,7 @@ Read 2027-01-01.
 ## Quick answers
 
 **What is the Rakuten cash back rate at Hollister today?**
-On January 1, 2027, Rakuten's page for Hollister showed 2% cash back. Rakuten's terms on that page, read January 1, 2027, say gift cards and anything paid for with a gift card earn nothing, and a code not listed on Rakuten may void the cash back. That is the lowest of our 34 daily readings since Nov 29; the highest was 15%, last seen Nov 30.
+On January 1, 2027, Rakuten's page for Hollister showed 2% cash back. Rakuten's terms on that page, read January 1, 2027, say gift cards and anything paid for with a gift card earn nothing, and a code not listed on Rakuten may void the cash back. That is the lowest of our 34 daily readings since Nov 29; the highest was 15%, last seen Nov 30. BeFrugal's page for Hollister showed no cash back the same morning.
 
 **What is the highest Rakuten rate Hollister has shown?**
 The highest of our 34 daily readings since November 29, 2026 is 15% cash back, last seen November 30, 2026. The lowest is 2% cash back, last seen January 1, 2027.

@@ -24,7 +24,7 @@ This site reads the headline rate in each store's Rakuten page title once a morn
 
 The Sur La Table row matters if you are choosing where to buy a Le Creuset pot: Le Creuset's own site showed 2% with only the Star Wars Collection left out, while Sur La Table's terms say select Le Creuset products may earn nothing there.
 
-BeFrugal, another cash back site, on December 31, 2026: KitchenAid 7% for up to $120 of a new member's first order, then 2%; Sur La Table, where Le Creuset, Breville, All-Clad, Staub and other brands earn nothing, 9% for up to $120 of a new member's first order, then 4%. Rakuten on January 1, 2027, for every order: 3% and 2%.
+BeFrugal, another cash back site, on January 1, 2027: KitchenAid 7% for up to $120 of a new member's first order, then 2%; Sur La Table, where Le Creuset, Breville, All-Clad, Staub and other brands earn nothing, 9% for up to $120 of a new member's first order, then 4%. Rakuten on January 1, 2027, for every order: 3% and 2%.
 
 ## What that is in dollars
 
