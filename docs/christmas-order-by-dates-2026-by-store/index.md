@@ -1,7 +1,8 @@
 # Christmas 2026 order-by dates by store, with today's Rakuten cash back
 
 Source: https://itsworththefee.com/christmas-order-by-dates-2026-by-store/
-Facts checked: 2027-01-01
+Rakuten's bonus read: 2027-01-01
+Other facts checked: 2026-12-23
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
 The last order times before Christmas 2026 have passed. As read on the stores' own pages on December 23, they were: at Best Buy 10:30 a.m. CST on December 23 for free next-day delivery on select gifts, 12 p.m. local time on December 24 for same-day delivery on select gifts, and 5 p.m. that day for store pickup; at Walmart 12 p.m. local time on December 24 for same-day pickup and delivery, and 4 p.m. for Express Delivery. Target had Order Pickup, Drive Up and Same-Day Delivery up to Christmas Eve. The USPS send-by dates were December 17, 18 and 19. Below, each time is listed only if this site read it on the store's or the carrier's own website, next to that store's Rakuten cash back rate of January 1, 2027.

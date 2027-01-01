@@ -1,7 +1,8 @@
 # Does Rakuten pay you to open a credit card? 12 cards, up to $325
 
 Source: https://itsworththefee.com/rakuten-pays-you-to-open-a-credit-card/
-Facts checked: 2027-01-01
+Rakuten's bonus read: 2027-01-01
+Other facts checked: 2026-12-21
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
 Yes. Rakuten's public credit card page, read signed out on January 1, 2027, listed 12 cards that earn cash back when a new account is approved. At the top of the list: Bank of America Premium Rewards, $325. Cards above the earlier amount Rakuten shows beside them: 7. Rakuten pays this itself, so on a bank's card it comes on top of the bank's own welcome offer. You need a Rakuten account that pays cash, not points, before you apply.

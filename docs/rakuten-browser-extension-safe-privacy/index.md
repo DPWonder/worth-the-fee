@@ -1,7 +1,8 @@
 # Rakuten extension data collection: what data does it collect, and is it safe?
 
 Source: https://itsworththefee.com/rakuten-browser-extension-safe-privacy/
-Facts checked: 2027-01-01
+Rakuten's bonus read: 2027-01-01
+Other facts checked: 2026-12-26
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
 The Rakuten extension collects data on the pages you visit, whether or not you are using it at that moment: page addresses, product searches, cart items, the offers you view or click, and order details on confirmation pages. It is published by Rakuten itself and listed in the Chrome Web Store, and uninstalling it stops that collection.

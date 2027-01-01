@@ -1,7 +1,8 @@
 # How does Rakuten cash back work, step by step?
 
 Source: https://itsworththefee.com/how-does-rakuten-work-step-by-step/
-Facts checked: 2027-01-01
+Rakuten's bonus read: 2027-01-01
+Other facts checked: 2026-12-22
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
 Rakuten works in six steps: you create a free account, click through Rakuten to a store, and buy as usual; the store pays Rakuten a commission, Rakuten passes part of it to you as cash back, and confirmed cash back is paid four times a year once you have about $5. Every step below was read again on Rakuten's help pages on December 22, 2026.

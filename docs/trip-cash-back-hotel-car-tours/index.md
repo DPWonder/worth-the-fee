@@ -1,7 +1,8 @@
 # Which site pays the most cash back on a hotel, car and tours?
 
 Source: https://itsworththefee.com/trip-cash-back-hotel-car-tours/
-Facts checked: 2027-01-01
+Rakuten's bonus read: 2027-01-01
+Other facts checked: 2026-12-29
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
 On January 1, 2027 the highest cash back this site read was 7% for a hotel (Trip.com, through BeFrugal), 6% for a rental car (Booking.com prepaid or Priceline, through BeFrugal), 10% for tours (Viator, through Rakuten or BeFrugal) and $8 for flights (CheapOair, through BeFrugal). Booked that way, an $800 hotel, a $300 car, $150 of tours and a $400 flight bring back $97; all of it at one booking site brings at most $79.25 (Trip.com through BeFrugal). Rakuten and BeFrugal are free cash back sites: you open the booking site from them.

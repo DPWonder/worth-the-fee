@@ -1218,7 +1218,7 @@ def multi_today(pg):
         return None
     if slug.endswith("-how-it-works"):   # a page about one store, or about Rakuten itself: not a list of stores
         return None
-    checked = str(pg.get("checked") or "")
+    checked = str(pg.get("bonus_read") or pg.get("checked") or "")
     if not re.fullmatch(r"\d{4}-\d\d-\d\d", checked) or checked >= RATE_DAY:
         return None
     if date.fromisoformat(RATE_DAY).strftime("%B %-d, %Y") in pg["title"]:
@@ -1856,8 +1856,8 @@ def page_lastmod(pg, today):
     t = store_today(pg)
     if not t:
         mt = multi_today(pg)   # a page that opens with today's reading changed today
-        return max(str(pg.get("checked") or ""), mt["day"]) if mt else pg.get("checked", today)
-    return max(str(pg.get("checked") or ""), rate_changed_day(pg["slug"])) or today
+        return max(str(pg.get("checked") or ""), mt["day"]) if mt else max(str(pg.get("checked", today)), pg.get("bonus_read") or "")
+    return max(str(pg.get("checked") or ""), pg.get("bonus_read") or "", rate_changed_day(pg["slug"])) or today
 
 
 def page_summary(pg):
@@ -3509,6 +3509,11 @@ def esc(s):
     return html.escape(s, quote=True)
 
 
+BONUS_IS_THE_PAGE = {"rakuten-referral-link-december-2026", "rakuten-sign-up-bonus-december-2026", "rakuten-sign-up-bonus-today", "rakuten-sign-up-bonus-january-2027", "rakuten-sign-up-bonus-history",
+                     "is-the-rakuten-50-bonus-real", "when-does-the-rakuten-50-bonus-offer-end", "rakuten-refer-a-friend-what-both-people-get", "rakuten-50-bonus-how-it-works",
+                     "rakuten-welcome-bonus-vs-referral-bonus", "rakuten-50-extension-bonus-3-purchases", "join-rakuten-today-earn-cash-back-same-day"}
+
+
 def parse(path):
     src = next_terms.file_for(path)   # owner 2026-12-21: the January edition of a join page takes over with the first January reading
     text = next_terms.ours(src.read_text() if src != path else next_terms.reword(path.stem, path.read_text()))
@@ -3532,7 +3537,13 @@ def parse(path):
     # owner 2026-12-21: the bonus history is as fresh as the morning's reading of Rakuten's page. Not a page that says "checked_by: hand":
     # there one row fills itself and the rest was read by a person on the day named (Microsoft Cashback vs Rakuten).
     if ("{{rkbonus:" in m.group(2) or "{{es:" in m.group(2)) and meta.get("checked_by") != "hand":
-        meta["checked"] = max(str(meta.get("checked") or ""), _RKBONUS["iso"])
+        # owner 2027-01-01: only where Rakuten's bonus IS the page. One bonus number on a page about something else lifted its whole "Facts checked" day, and with it the month in the title of
+        # the TopCashback page, which nobody had read since December 21. Those pages name both days now, as the store pages do. Undo: BONUS_IS_THE_PAGE = None lifts all again.
+        if BONUS_IS_THE_PAGE is None or path.stem in BONUS_IS_THE_PAGE or "{{es:" in m.group(2):
+            meta["checked"] = max(str(meta.get("checked") or ""), _RKBONUS["iso"])
+        elif _RKBONUS["iso"] > str(meta.get("checked") or ""):
+            meta["bonus_read"] = _RKBONUS["iso"]
+            meta["with_rates"] = bool(re.search(r"\{\{(?:rate|rkrate|bfrate|earnrows|item|itemsday|trip|bf):", m.group(2)))
     if "{{cos_counts}}" in body:   # owner 2026-12-08 (D2): today's Rakuten vs Capital One Shopping store count
         body = body.replace("{{cos_counts}}", extras_cos.lead_counts())
     meta["title"] = next_terms.title_for(path.stem, meta.get("title", ""), meta.get("checked"))
@@ -4844,7 +4855,7 @@ def write(path, text):
 
 
 def page_md(pg):
-    return (f'# {pg["title"]}\n\nSource: {SITE}{pg["slug"]}/\nFacts checked: {pg.get("checked", "")}\n'
+    return (f'# {pg["title"]}\n\nSource: {SITE}{pg["slug"]}/\n' + (f'Rakuten\'s bonus read: {pg["bonus_read"]}\nOther facts checked' if pg.get("bonus_read") else 'Facts checked') + f': {pg.get("checked", "")}\n'
             f'Publisher: {NAME} (independent; some pages end with a disclosed referral link)\n\n{pg["body"]}\n')
 
 
@@ -6420,6 +6431,7 @@ def build():
                          f'<a href="{BASE}rakuten-cash-back-rates-today-by-store/">Today\'s rates at every store we track</a>.</p>')
         td = store_today(pg)
         page_desc, modified = (td["description"], td["modified"]) if td else (pg["description"], checked)
+        modified = max(modified, pg.get("bonus_read") or "")   # the page did change with this morning's reading of the bonus
         mt = None if td else multi_today(pg)
         if mt:
             # today's reading above an older hand-written answer (owner chat 2026-12-20); see multi_today()
@@ -6465,6 +6477,8 @@ def build():
             disclosure = (f'<p class="disclosure">This page contains a referral link. We earn points or cash if you sign up '
                           f'through it. <a href="{BASE}disclosure/">How we earn</a>.</p>')
         stamp = f'Facts checked {nice}'
+        if pg.get("bonus_read"):
+            stamp = f'{"Rates and " if pg["with_rates"] and RATE_DAY == pg["bonus_read"] else ""}Rakuten\'s bonus read {date.fromisoformat(pg["bonus_read"]).strftime("%B %-d, %Y")}. Other facts checked {nice}'
         if sr and date.fromisoformat(sr[2]) > date.fromisoformat(str(pg.get("checked", sr[2]))):
             # the rate at the top was read this morning; the rest of the page keeps the day it was last read
             stamp = f'Rate read {date.fromisoformat(sr[2]).strftime("%B %-d, %Y")}. Other facts checked {nice}'
@@ -6557,11 +6571,11 @@ def build():
                                                 f'<script type="application/ld+json">{json.dumps(ld)}</script>'))
 
     # home
-    newest = sorted(pages, key=lambda p: (p.get("checked", ""), (ROOT / "content" / (p["slug"] + ".md")).stat().st_mtime), reverse=True)
+    newest = sorted(pages, key=lambda p: (p.get("bonus_read") or p.get("checked", ""), (ROOT / "content" / (p["slug"] + ".md")).stat().st_mtime), reverse=True)
     items = "".join(
         f"<item><title>{esc(p['title'])}</title><link>{SITE}{p['slug']}/</link><guid>{SITE}{p['slug']}/</guid>"
         f"<description>{esc(p['description'])}</description>"
-        f"<pubDate>{date.fromisoformat(p.get('checked', today)).strftime('%a, %d %b %Y')} 00:00:00 GMT</pubDate></item>\n"
+        f"<pubDate>{date.fromisoformat(p.get('bonus_read') or p.get('checked', today)).strftime('%a, %d %b %Y')} 00:00:00 GMT</pubDate></item>\n"
         for p in spanish + newest[:30])   # one more, so that it takes no other page's place
     # the newest-pages RSS feed lives at rss.xml; feed.xml is the Atom feed of daily rate changes (changes_feed)
     write("rss.xml", f'<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0"><channel><title>{NAME}</title>'
@@ -6576,7 +6590,7 @@ def build():
     HOME_CARDS, HOME_PER_TOPIC = 8, 2
     picked, per_topic = [], {}
     # last in line, whatever its day: the page that the home page names under its buttons (extras_code.py, owner 2026-12-23)
-    for p in sorted(pages, key=lambda p: (p["slug"] not in (extras_code.SLUG, extras_nofee.SLUG, "rakuten-sofi-400-december-30-2026"), p.get("checked", ""), FIRST_PUBLISHED.get(p["slug"], ""), p["slug"]), reverse=True):
+    for p in sorted(pages, key=lambda p: (p["slug"] not in (extras_code.SLUG, extras_nofee.SLUG, "rakuten-sofi-400-december-30-2026"), p.get("bonus_read") or p.get("checked", ""), FIRST_PUBLISHED.get(p["slug"], ""), p["slug"]), reverse=True):
         if per_topic.get(p["topic"], 0) < HOME_PER_TOPIC:
             per_topic[p["topic"]] = per_topic.get(p["topic"], 0) + 1
             picked.append(p)
@@ -7144,7 +7158,7 @@ b.addEventListener('click',function(){{try{{localStorage.setItem('wtf_noga','1')
         prot = set(json.loads((ROOT / "research/private/protected.json").read_text()))
     except Exception:
         prot = set()
-    fresh = {p["slug"] + "/" for p in pages if str(p.get("checked", "")) == str(date.today())}
+    fresh = {p["slug"] + "/" for p in pages if str(p.get("bonus_read") or p.get("checked", "")) == str(date.today())}
     first = [u for u in changed if (u + "index.html") not in before or u.rstrip("/") in prot or u in fresh]
     (ROOT / "changed-first.txt").write_text("".join(SITE + u + "\n" for u in first))
     if (ROOT / "research" / "private" / "protected.json").exists() and BUILD_LISTS:

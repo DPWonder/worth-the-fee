@@ -1,7 +1,8 @@
 # Is Rakuten legit? BBB complaints, reviews and how it makes money
 
 Source: https://itsworththefee.com/is-rakuten-legit-how-it-makes-money/
-Facts checked: 2027-01-01
+Rakuten's bonus read: 2027-01-01
+Other facts checked: 2026-12-22
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
 Yes, Rakuten is legit. The Better Business Bureau (BBB) rates it A+ and has accredited it since September 22, 2016, and members have earned cash back there since 1999. It is not free of complaints: as read on December 22, 2026, the BBB lists 1,805 in the last three years, 366 of them in the last 12 months, and says they concern disputed rewards and account restrictions.

@@ -1,7 +1,8 @@
 # Rakuten after Christmas sale 2026: what 14 stores paid
 
 Source: https://itsworththefee.com/rakuten-christmas-cash-back-2026/
-Facts checked: 2027-01-01
+Rakuten's bonus read: 2027-01-01
+Other facts checked: 2026-12-23
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
 An after-Christmas sale at Rakuten was reported for Saturday, December 26, 2026, with 10% cash back at 14 stores: Adidas, Birkenstock, Carter's, Dermstore, Fenty Beauty, Hotels.com, Hydro Flask, Kendra Scott, Macy's, NARS, NEST New York, Pandora, Tory Burch and Under Armour. The store list is from [Upgraded Points](https://upgradedpoints.com/news/rakuten-december-2026-promotion/), updated December 10; [Danny the Deal Guru](https://dannydealguru.com/rakuten-offers-december-deals/) names the same day and rate; Rakuten's own promotions page, read December 26, 2026, says "The deals are still here! Shop 10% Cash Back" and gives that day as the last; [all 74 stores that showed 10% or more that morning](#all-stores-of-the-day) are listed below. On December 26, 2026, 12 of the 13 stores on the list that this site reads showed 10% or more, read at 1:09 PM Pacific time; on January 1, 2027 it was none of 12.

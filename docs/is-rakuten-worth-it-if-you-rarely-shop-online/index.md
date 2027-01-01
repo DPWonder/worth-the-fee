@@ -1,7 +1,8 @@
 # Is Rakuten worth it? What 500 stores paid, read every morning
 
 Source: https://itsworththefee.com/is-rakuten-worth-it-if-you-rarely-shop-online/
-Facts checked: 2027-01-01
+Rakuten's bonus read: 2027-01-01
+Other facts checked: 2026-12-22
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
 Yes, Rakuten is worth it if you buy online anyway and start the order there: joining is free, and you are paid for orders you would place in any case. How much depends on the day and the store. Among the stores that pay a percentage, the middle rate was 2% on 19 of the 20 mornings this site read from December 2 to 21, 2026, so $1,000 of orders earns about $20. On Cyber Monday, November 30, it was 15% across the 170 stores read then.

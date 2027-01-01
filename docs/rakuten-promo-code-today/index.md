@@ -1,7 +1,8 @@
 # Is there a Rakuten promo code today? New members, existing members, and why the bonus amounts differ
 
 Source: https://itsworththefee.com/rakuten-promo-code-today/
-Facts checked: 2027-01-01
+Rakuten's bonus read: 2027-01-01
+Other facts checked: 2026-12-23
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
 No: on December 23, 2026, as on December 7, 8, 10, 11 and 14, Rakuten's own pages, read signed out in the morning, showed no promo code to type in for joining or for a bonus. A new member's bonus comes from how the account is opened: a member's referral link showed $50 after $50 of purchases, while Rakuten's own pages showed a welcome bonus of $10, $20 or an extra 10% cash back, depending on the page. On January 1, 2027, Rakuten's referral page again showed $50 for a new member after $50 of qualifying purchases within 90 days of joining; the pages that would show a promo code were last read on December 23.

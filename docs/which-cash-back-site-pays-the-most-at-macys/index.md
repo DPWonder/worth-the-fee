@@ -1,7 +1,8 @@
 # Which cash back site pays the most at Macy's? BeFrugal 8%, Rakuten Up to 3% (January 1, 2027)
 
 Source: https://itsworththefee.com/which-cash-back-site-pays-the-most-at-macys/
-Facts checked: 2027-01-01
+Rakuten's bonus read: 2027-01-01
+Other facts checked: 2026-12-22
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
 **Which cash back site pays the most at Macy's?** On the morning of January 1, 2027, BeFrugal showed 8% at Macy's and Rakuten Up to 3%. By BeFrugal's terms that is 8% for that day only and on up to $150 of an order; its standard rate is 5%. The rate is not the whole answer for somebody new to both: Rakuten also pays $50 to a new member who joins through a member's link, once $50 of orders have earned cash back. With that, a newcomer's first $100 order brings more at Rakuten on any day Rakuten pays at Macy's. Capital One Shopping showed up to 7%, on some items only, when last read on December 14.

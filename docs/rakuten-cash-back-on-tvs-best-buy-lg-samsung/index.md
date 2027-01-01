@@ -1,7 +1,8 @@
 # Does a TV earn Rakuten cash back? Best Buy, LG, Samsung, Sony, Sam's Club, Target and Walmart compared
 
 Source: https://itsworththefee.com/rakuten-cash-back-on-tvs-best-buy-lg-samsung/
-Facts checked: 2027-01-01
+Rakuten's bonus read: 2027-01-01
+Other facts checked: 2026-12-22
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
 Yes, at most of the big TV stores, but the rate on a TV is often not the store's headline rate. On the morning of January 1, 2027, Rakuten showed 5% at LG's own store and 1% at Sam's Club, while Best Buy's headline of up to 10% stood for 2% on LG TVs, 1.5% on Sony TVs and no line of its own on Samsung TVs. Samsung's own store listed 1% for TVs. Target's terms leave home electronics out, and Walmart and Costco showed no cash back.

@@ -1,7 +1,8 @@
 # Forgot to activate Rakuten before buying: can you still get the cash back?
 
 Source: https://itsworththefee.com/rakuten-forgot-to-activate-cash-back/
-Facts checked: 2027-01-01
+Rakuten's bonus read: 2027-01-01
+Other facts checked: 2026-12-25
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
 Usually not. Rakuten's help page says purchases earn cash back "only if you start a Shopping Trip with Rakuten", and no Rakuten help page describes adding cash back to an order placed without one. What can earn is a new order that starts from a Rakuten link.

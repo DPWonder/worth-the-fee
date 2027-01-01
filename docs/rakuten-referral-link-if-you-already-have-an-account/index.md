@@ -1,7 +1,8 @@
 # Can you use a Rakuten referral link if you already have an account?
 
 Source: https://itsworththefee.com/rakuten-referral-link-if-you-already-have-an-account/
-Facts checked: 2027-01-01
+Rakuten's bonus read: 2027-01-01
+Other facts checked: 2026-12-21
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
 No. A Rakuten referral link does nothing for a person who already has a Rakuten account: the bonus is for new members only, and Rakuten's terms allow one account per person. That includes an account opened years ago and an old Ebates account. What a member can do is refer someone else. Rakuten's public refer-a-friend page, read January 1, 2027, gives $50 for each friend who qualifies, and the $70 bonus some sites reported until December 31, 2026 was also for the member who refers, only in some accounts.

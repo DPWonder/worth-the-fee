@@ -1,7 +1,8 @@
-# Does TopCashback have a sign-up bonus? January 2027
+# Does TopCashback have a sign-up bonus? December 2026
 
 Source: https://itsworththefee.com/does-topcashback-have-a-sign-up-bonus/
-Facts checked: 2027-01-01
+Rakuten's bonus read: 2027-01-01
+Other facts checked: 2026-12-21
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
 Yes, but only on certain pages: as read on December 21, 2026, two of TopCashback's own partner join pages offered a new member a $25 sign-up bonus after earning $10 in cash back within 180 days, with the offer expiring December 31, 2027 (on December 1 the same pages said December 31, 2026), while its home page showed no sign-up bonus and its refer-a-friend page and terms stated no bonus for a person who joins through a member's link. Where you join from decides whether you get one.

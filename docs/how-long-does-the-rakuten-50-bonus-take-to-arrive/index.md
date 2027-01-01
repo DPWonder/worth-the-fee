@@ -1,7 +1,8 @@
 # When is the Rakuten $50 bonus paid if you join in January 2027?
 
 Source: https://itsworththefee.com/how-long-does-the-rakuten-50-bonus-take-to-arrive/
-Facts checked: 2027-01-01
+Rakuten's bonus read: 2027-01-01
+Other facts checked: 2026-12-23
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
 The Rakuten $50 bonus for joining through a member's link is paid weeks or months after you have made $50 of qualifying purchases (orders that earn cash back), not on the day you join. An order made on January 1, 2027 is paid by May 15, 2027 if the store confirms it in 3 weeks, and by August 15, 2027 if it takes 14. By Rakuten's help page one confirmed in 3 weeks could be in the payment of February 15, 2027; its blog counts only what is confirmed by December 31 for that one. The calculator further down gives the last day to buy and the payment date for your own two dates. The bonus goes out with that order's cash back. You have 90 days from the day you join to make those purchases; buy later in that time and the payment comes later too. Purchases made after March 31, 2027 count too, as long as they fall within the 90 days: it is the last day to join, not the last day to shop.

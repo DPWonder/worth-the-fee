@@ -1,7 +1,8 @@
 # Promo code or cash back? Check your store before you pay
 
 Source: https://itsworththefee.com/promo-code-or-cash-back/
-Facts checked: 2027-01-01
+Rakuten's bonus read: 2027-01-01
+Other facts checked: 2026-12-23
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
 Usually the code: take whichever is more dollars. On January 1, 2027 the cash back at Rakuten, a free cash back site, was under 10% at 401 of the 415 stores where we read a percentage, so a 10% code took more off there. Often you cannot have both. We have read what the terms of 414 stores on Rakuten say about codes (newest reading January 1, 2027): 65 cancel the cash back if you use a code from elsewhere, 217 say it may be canceled, and 132 say nothing about codes.
