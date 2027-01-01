@@ -55,7 +55,6 @@ import extras_button
 import extras_amexback
 import extras_firstorder
 import extras_lastday
-import extras_linkmonth
 import extras_firstscreen
 import extras_glance
 import extras_old
@@ -7110,7 +7109,6 @@ b.addEventListener('click',function(){{try{{localStorage.setItem('wtf_noga','1')
     print(f"Other cards behind the Amex link: {extras_amexback.place()}")
     print(f"The last day, kept by the reader: {extras_lastday.place()}")
     print(f"First order: {extras_firstorder.place()}")   # last: it only adds one script to pages that carry a Rakuten button
-    print(f"Links that name a month say their page's month: {extras_linkmonth.place(OUT)}")
     print(f"In Spanish: {extras_spanish.place(spanish)}")   # after every step that adds a box to all pages: its boxes are its own
     # the pages whose built HTML differs from the copy last published: the only ones search engines are told about
     changed = [u for u, _ in urls if before.get(u + "index.html") != _blob_id((OUT / u / "index.html").read_bytes())]

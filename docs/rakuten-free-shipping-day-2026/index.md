@@ -99,7 +99,7 @@ That depends on the store's own order-by date, which each store sets and which t
 
 ## New to Rakuten?
 
-A new member who joins through a referral link and spends the amount the offer states gets the sign-up bonus Rakuten's terms describe; see [the Rakuten sign-up bonus in January](/rakuten-sign-up-bonus-december-2026/), [is Rakuten free](/is-rakuten-free/) and [how to sign up](/how-to-sign-up-for-rakuten/).
+A new member who joins through a referral link and spends the amount the offer states gets the sign-up bonus Rakuten's terms describe; see [the Rakuten sign-up bonus](/rakuten-sign-up-bonus-december-2026/), [is Rakuten free](/is-rakuten-free/) and [how to sign up](/how-to-sign-up-for-rakuten/).
 
 ## Quick answers
 

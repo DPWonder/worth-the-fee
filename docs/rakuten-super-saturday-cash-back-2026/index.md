@@ -100,7 +100,7 @@ Rakuten's help center says online cash back typically takes 3 to 14 weeks to be 
 
 ## New to Rakuten?
 
-A new member who joins through a referral link and spends the amount the offer states gets the sign-up bonus Rakuten's terms describe; an order counts toward it only if it earns cash back. See [what counts toward the Rakuten bonus](/rakuten-bonus-qualifying-purchase-what-counts/), [is Rakuten free](/is-rakuten-free/) and [the Rakuten sign-up bonus in January](/rakuten-sign-up-bonus-december-2026/).
+A new member who joins through a referral link and spends the amount the offer states gets the sign-up bonus Rakuten's terms describe; an order counts toward it only if it earns cash back. See [what counts toward the Rakuten bonus](/rakuten-bonus-qualifying-purchase-what-counts/), [is Rakuten free](/is-rakuten-free/) and [the Rakuten sign-up bonus](/rakuten-sign-up-bonus-december-2026/).
 
 ## Quick answers
 
