@@ -8,7 +8,7 @@ Yes, Capital One Shopping has a sign-up bonus, but only for a new user who joins
 
 As read on December 28, 2026, the offer terms behind that invite page give $80 in Shopping Rewards to a new user who joins through the link, installs the browser extension on a computer or a phone within 7 days, and spends at least $10 within 30 days of installing it (iPhone: 21). Upgraded Points, updated December 20, 2026, gives the same $80, the same 7 days and a $10 purchase. The $80 is not cash: Capital One Shopping's terms say rewards "may never be redeemed for cash", and they are exchanged for e-gift cards from a $5.00 balance.
 
-This page is information, not financial advice. The button on this page is this site's own Rakuten referral link. If you join through it and qualify, the person who runs this site also gets a $50 bonus from Rakuten. Our Capital One Shopping link is off.
+This page is information, not financial advice. The button on this page is this site's own referral link; if you join through it and qualify, the person who runs this site also gets $80 in Capital One Shopping rewards.
 
 The referral link itself, and whether a code exists, is on [the Capital One Shopping referral link, December 2026](/capital-one-shopping-referral-link-december-2026/).
 

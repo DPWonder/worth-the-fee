@@ -33,7 +33,7 @@ Read the store's terms on Rakuten before you send one item back: at Nike and HP 
 
 Rakuten says the loss depends on the store's policy. In the account, such an order can show as "Ineligible."
 
-Rakuten's pages do not mention gift receipts. The cash back belongs to the member who placed the order, so a return matters when the store reports it against that order. Whether a store links a gift-receipt return to the original order is not confirmed. Refunded on a gift card? At 179 stores, what you then pay with it earns no Rakuten cash back: [paying with a gift card](/does-rakuten-cash-back-work-with-apple-pay-or-paypal/).
+Rakuten's pages do not mention gift receipts. The cash back belongs to the member who placed the order, so a return matters when the store reports it against that order. Whether a store links a gift-receipt return to the original order is not confirmed. Refunded on a gift card? At 178 stores, what you then pay with it earns no Rakuten cash back: [paying with a gift card](/does-rakuten-cash-back-work-with-apple-pay-or-paypal/).
 
 ## Confirmed, and then you returned it
 
@@ -57,15 +57,15 @@ For an order made on December 22, 2026, 3 to 14 weeks means about January 12 to 
 
 If the whole order is returned, the cash back in the third column is gone. The last column is for somebody whose first order it is.
 
-| Where | Rate read December 31 | Cash back on $100 | With the $50 for a new member |
+| Where | Rate read January 1 | Cash back on $100 | With the $50 for a new member |
 |---|---|---|---|
+| Macy's | up to 3% | up to $3 | up to $53 |
 | LEGO | up to 2.5% | up to $2.50 | up to $52.50 |
 | Apple | 2% | $2 | $52 |
 | Kate Spade | 2% | $2 | $52 |
-| Macy's | 2% | $2 | $52 |
-| Nike | 2% | $2 | $52 |
 | Sephora | 2% | $2 | $52 |
 | Target | 1% | $1 | $51 |
+| Nike | none | $0 | no bonus: nothing earned |
 
 The sums count items that earn the full rate, before tax and shipping. If only a part goes back, the terms pay on what you kept (section 7.1), but the help page says a partial return "may void Cash Back." At Nike and HP it does, for the whole order (their terms on Rakuten, read December 22, 2026). Every store is on [Rakuten rates today](/rakuten-cash-back-rates-today-by-store/).
 
@@ -77,7 +77,7 @@ The first order's cash back goes with the return. A new order that starts at Rak
 |---|---|
 | The lower price saves | $30.00 |
 | Cash back lost with the return, at 10% that morning | $10.00 |
-| Cash back on the new order, at 2% on December 31, 2026 | $1.40 |
+| Cash back on the new order, at 2% on January 1, 2027 | $1.40 |
 | Better off by | $21.40 |
 
 At those two rates it pays once the new price is under $91.84. Return shipping, if the store charges it, comes off that. Look first at the store's last day for returns. Then order the new one, and send the old one back after that.

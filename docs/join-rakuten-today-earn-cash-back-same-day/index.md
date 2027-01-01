@@ -17,7 +17,7 @@ This page is information, not financial advice. The referral offer and the rates
 | Rakuten's store pages | $10 | $25 of qualifying purchases within 90 days |
 | Rakuten's home page | An extra 10% cash back, up to $50 in all | Purchases in the next 7 days at stores that show the boost |
 
-The first is from Rakuten's refer-a-friend page, read January 1, 2027; the second and third were last read on December 31, 2026. The conditions of the $10 are in its terms, read December 23, 2026; the home page and its 7 days were read December 22, 2026. Some new members are shown [a $100 offer](/is-there-a-100-rakuten-sign-up-bonus/) instead. A new member gets one of these, the one on the page the account was opened from. The terms on Rakuten's refer-a-friend page, read January 1, 2027, give 11:59 PM Pacific on March 31, 2027 as the last moment to join. The first three are compared on [the Rakuten sign-up bonus page](/rakuten-sign-up-bonus-december-2026/), and the extra 10% against the referral bonus is on [welcome bonus or referral bonus](/rakuten-welcome-bonus-vs-referral-bonus/).
+The first is from Rakuten's refer-a-friend page, read January 1, 2027; the second and third were last read on January 1, 2027. The conditions of the $10 are in its terms, read December 23, 2026; the home page and its 7 days were read December 22, 2026. Some new members are shown [a $100 offer](/is-there-a-100-rakuten-sign-up-bonus/) instead. A new member gets one of these, the one on the page the account was opened from. The terms on Rakuten's refer-a-friend page, read January 1, 2027, give 11:59 PM Pacific on March 31, 2027 as the last moment to join. The first three are compared on [the Rakuten sign-up bonus page](/rakuten-sign-up-bonus-december-2026/), and the extra 10% against the referral bonus is on [welcome bonus or referral bonus](/rakuten-welcome-bonus-vs-referral-bonus/).
 
 ## What a new account can do on day one
 
@@ -35,20 +35,20 @@ The terms define a qualifying purchase as one that earns cash back or points thr
 
 ## What a first order of $50 earns today
 
-At the headline rates on Rakuten's store pages, read December 31, 2026, before tax and shipping. An order at a store that shows no cash back does not count toward the bonus.
+At the headline rates on Rakuten's store pages, read January 1, 2027, before tax and shipping. An order at a store that shows no cash back does not count toward the bonus.
 
-| Where | Rate read December 31 | Cash back on $50 | With the $50 for a new member |
+| Where | Rate read January 1 | Cash back on $50 | With the $50 for a new member |
 |---|---|---|---|
 | Best Buy | up to 10% | up to $5 | up to $55 |
 | Foot Locker | 3% | $1.50 | $51.50 |
+| Macy's | up to 3% | up to $1.50 | up to $51.50 |
 | Kohl's | 2% | $1 | $51 |
-| Macy's | 2% | $1 | $51 |
-| Nike | 2% | $1 | $51 |
 | Old Navy | 2% | $1 | $51 |
 | Sephora | 2% | $1 | $51 |
 | Ulta | 2% | $1 | $51 |
 | Target | 1% | $0.50 | $50.50 |
 | Home Depot | none | $0 | no bonus: nothing earned |
+| Nike | none | $0 | no bonus: nothing earned |
 | Walmart | none | $0 | no bonus: nothing earned |
 
 An "up to" rate applies to some categories only, and rates change within days. Every store is on [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/), and the ones above their usual are on [stores at their highest rate today](/rakuten-stores-at-highest-rate-today/).

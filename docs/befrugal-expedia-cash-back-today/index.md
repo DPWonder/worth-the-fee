@@ -28,7 +28,7 @@ The names in the table are BeFrugal's own. By BeFrugal's terms, read December 30
 | BeFrugal, top rate (some orders only) | Up to 6% | Up to 6% |
 | Rakuten | Up to 3% | Up to 3% |
 
-BeFrugal's top rate was the higher of the two that morning, by 3 percentage points. Rakuten's 3% is for "Hotels and Homes" and "Things to Do" only; the rest of its list earns 1% to 2%. Its list shows 3% for cruises too, but its terms leave them out. BeFrugal's 6% is for "Cruise" only; the rest of its list earns 2% to 5%.
+BeFrugal's top rate was the higher of the two that morning, by 3 percentage points. BeFrugal's 6% is for "Cruise" only; the rest of its list earns 2% to 5%.
 
 ## Every BeFrugal reading on file for Expedia
 
@@ -75,7 +75,7 @@ How BeFrugal's sign-up bonus works: https://itsworththefee.com/befrugal-sign-up-
 On December 31, 2026, BeFrugal's Expedia page showed a headline rate of up to 11%; Rakuten's showed up to 3% the same morning. BeFrugal's figure is for a new member's first order (at most $6 extra), then up to 6%. An "up to" rate is a ceiling: it applies to some items or categories only, and most earn less. A rate can change within a day, so the rate BeFrugal shows when you activate is the one that counts.
 
 **Does BeFrugal or Rakuten show more cash back at Expedia today?**
-On December 31, 2026, BeFrugal's Expedia page showed up to 11% and Rakuten's showed up to 3%. BeFrugal's top rate was the higher of the two that morning, by 3 percentage points. Rakuten's 3% is for "Hotels and Homes" and "Things to Do" only; the rest of its list earns 1% to 2%. Its list shows 3% for cruises too, but its terms leave them out. BeFrugal's 6% is for "Cruise" only; the rest of its list earns 2% to 5%.
+On December 31, 2026, BeFrugal's Expedia page showed up to 11% and Rakuten's showed up to 3%. BeFrugal's top rate was the higher of the two that morning, by 3 percentage points. BeFrugal's 6% is for "Cruise" only; the rest of its list earns 2% to 5%.
 
 **Has BeFrugal's rate at Expedia changed since the reading before?**
 BeFrugal's headline rate at Expedia was up to 11% on December 30, 2026 and up to 11% on December 31, 2026. It did not change between those two readings. 31 daily readings are on file for this store.

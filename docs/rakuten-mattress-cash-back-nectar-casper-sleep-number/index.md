@@ -4,9 +4,9 @@ Source: https://itsworththefee.com/rakuten-mattress-cash-back-nectar-casper-slee
 Facts checked: 2026-12-08
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On the morning of December 31, 2026, Rakuten paid 5% cash back at Nectar, 2% at Sleep Number, up to 4% at Mattress Firm, 2% at Casper, 3% at Tempur-Pedic, 2% at Purple, 2% at Saatva and 2% at Avocado. On a $1,500 mattress, 5% is $75 back and 2% is $30. In this site's readings from December 2 to 23, 2026, Nectar showed 10% on one morning (December 7), Sleep Number on one (December 14), Saatva on five (December 7, 14 and 19 to 21) and Casper on none. Mattress Firm showed up to 10% or 12% on eight (December 7, 11 to 14 and 19 to 21).
+On the morning of January 1, 2027, Rakuten paid 5% cash back at Nectar, 2% at Sleep Number, up to 4% at Mattress Firm, 2% at Casper, 3% at Tempur-Pedic, 2% at Purple, 2% at Saatva and 2% at Avocado. On a $1,500 mattress, 5% is $75 back and 2% is $30. In this site's readings from December 2 to 23, 2026, Nectar showed 10% on one morning (December 7), Sleep Number on one (December 14), Saatva on five (December 7, 14 and 19 to 21) and Casper on none. Mattress Firm showed up to 10% or 12% on eight (December 7, 11 to 14 and 19 to 21).
 
-Headline rates in the reading of December 31, 2026: Nectar 5%, Sleep Number 2% (4% on December 8), Casper 2% (3% on December 8). The rest of this page is as checked on December 8, 2026.
+Headline rates in the reading of January 1, 2027: Nectar 5%, Sleep Number 2% (4% on December 8), Casper 2% (3% on December 8). The rest of this page is as checked on December 8, 2026.
 
 This page is information, not financial advice. The button on this page is this site's own refer-a-friend link for Rakuten. If you join through it and qualify, the person who runs this site also gets a bonus from Rakuten. Rates change, often overnight, so the store's Rakuten page on the day you buy is the one that counts.
 
@@ -91,7 +91,7 @@ Store by store: [Rakuten at Casper](/rakuten-casper-cash-back-how-it-works/), [R
 ## Quick answers
 
 **Does a mattress earn Rakuten cash back?**
-Yes, when bought online after starting from Rakuten. On December 31, 2026 Rakuten showed Nectar 5%, Sleep Number 2%, Casper 2%, Tempur-Pedic 3%, Purple 2% and Saatva 2%.
+Yes, when bought online after starting from Rakuten. On January 1, 2027 Rakuten showed Nectar 5%, Sleep Number 2%, Casper 2%, Tempur-Pedic 3%, Purple 2% and Saatva 2%.
 
 **When does Rakuten cash back on a Casper mattress post?**
 After the 100-night trial ends, per Casper's Rakuten terms read December 8, 2026. A return within the trial earns nothing.

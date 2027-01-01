@@ -69,9 +69,9 @@ An example: an online order placed on December 21, 2026 would be confirmed betwe
 | Offer | New member gets | What it asks | Extension needed |
 |---|---|---|---|
 | A member's link (Rakuten's referral page, read January 1, 2027) | $50 | $50 of purchases in 90 days | No |
-| Rakuten's own page, rakuten.com/50, read December 31, 2026 | $50 | 3 purchases of $25 or more in 30 days | Yes |
+| Rakuten's own page, rakuten.com/50, read January 1, 2027 | $50 | 3 purchases of $25 or more in 30 days | Yes |
 | Rakuten's $100 offer, only where Rakuten shows it, read December 23, 2026 | $100 | 3 purchases of $35 or more in 45 days | Yes |
-| Joining from a Rakuten store page, no link (Best Buy's page, read December 31, 2026) | $10 | $25 of purchases in 90 days, by its terms read December 23, 2026 | No |
+| Joining from a Rakuten store page, no link (Best Buy's page, read January 1, 2027) | $10 | $25 of purchases in 90 days, by its terms read December 23, 2026 | No |
 
 One new member gets one of these. Rakuten's $100 terms and its welcome bonus terms both say they cannot be combined with the referral bonus; the full conditions are on [the $100 page](/is-there-a-100-rakuten-sign-up-bonus/). A $70 figure in some headlines is what a referring member was reported to earn per friend in late 2026. The new member's side was $50 in that report too: [who gets the $70](/rakuten-refer-a-friend-what-both-people-get/).
 

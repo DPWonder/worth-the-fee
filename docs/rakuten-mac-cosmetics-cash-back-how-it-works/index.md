@@ -1,15 +1,16 @@
 # Rakuten MAC Cosmetics cash back today: 2%
 
 Source: https://itsworththefee.com/rakuten-mac-cosmetics-cash-back-how-it-works/
-Rates read: 2026-12-31
+Rates read: 2027-01-01
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On December 31, 2026, Rakuten's page for MAC Cosmetics showed 2% cash back. Rakuten's terms on that page, read December 2, 2026, say Viva Glam products, gift cards and orders from MAC PRO member accounts earn nothing. That is the lowest of our 33 daily readings since Nov 29; the highest was 15%, last seen Nov 30. BeFrugal's page for MAC Cosmetics showed 7% cash back the same morning, for up to $120 of a new member's first order, then 2%.
+On January 1, 2027, Rakuten's page for MAC Cosmetics showed 2% cash back. Rakuten's terms on that page, read December 2, 2026, say Viva Glam products, gift cards and orders from MAC PRO member accounts earn nothing. That is the lowest of our 34 daily readings since Nov 29; the highest was 15%, last seen Nov 30.
 
 ## Every reading of MAC Cosmetics
 
 | Day read | Headline rate |
 |---|---|
+| 2027-01-01 | 2% |
 | 2026-12-31 | 2% |
 | 2026-12-30 | 2% |
 | 2026-12-29 | 2% |
@@ -55,9 +56,9 @@ Read 2026-12-02.
 
 ## Does a first order at MAC Cosmetics count toward Rakuten's $50 bonus?
 
-**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by March 31, 2027; smaller orders within 90 days of joining add up. Rakuten showed 2% at MAC Cosmetics on December 31, 2026: a $100 order earns $2.00 in cash back and more than covers the $50 to spend. Rakuten's terms for MAC Cosmetics, read December 2, 2026: Viva Glam products, gift cards and orders from MAC PRO member accounts earn nothing. The part of an order paid with rewards earns nothing. What earns nothing does not count toward the bonus. The same goes for what you pay with a gift card, so use a card of your own for this order. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
+**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by March 31, 2027; smaller orders within 90 days of joining add up. Rakuten showed 2% at MAC Cosmetics on January 1, 2027: a $100 order earns $2.00 in cash back and more than covers the $50 to spend. Rakuten's terms for MAC Cosmetics, read December 2, 2026: Viva Glam products, gift cards and orders from MAC PRO member accounts earn nothing. The part of an order paid with rewards earns nothing. What earns nothing does not count toward the bonus. The same goes for what you pay with a gift card, so use a card of your own for this order. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
 
-**The card you pay with adds to the cash back.** On a $100 order started at Rakuten, its 2% (December 31) is $2. A card that pays 3% back online adds $3; if yours already pays 2%, the gain is only $1.
+**The card you pay with adds to the cash back.** On a $100 order started at Rakuten, its 2% (January 1) is $2. A card that pays 3% back online adds $3; if yours already pays 2%, the gain is only $1.
 
 [Amex's Blue Cash Everyday](/amex-blue-cash-referral-link-december-2026/) pays 3% with no annual fee, on up to $6,000 a year of what Amex counts as U.S. online retail (AwardWallet's list, December 23, 2026). Rakuten's own Amex card adds 4% on Rakuten orders. We earn only if you get the first through our link.
 
@@ -66,13 +67,13 @@ Read 2026-12-02.
 ## Quick answers
 
 **What is the Rakuten cash back rate at MAC Cosmetics today?**
-On December 31, 2026, Rakuten's page for MAC Cosmetics showed 2% cash back. Rakuten's terms on that page, read December 2, 2026, say Viva Glam products, gift cards and orders from MAC PRO member accounts earn nothing. That is the lowest of our 33 daily readings since Nov 29; the highest was 15%, last seen Nov 30. BeFrugal's page for MAC Cosmetics showed 7% cash back the same morning, for up to $120 of a new member's first order, then 2%.
+On January 1, 2027, Rakuten's page for MAC Cosmetics showed 2% cash back. Rakuten's terms on that page, read December 2, 2026, say Viva Glam products, gift cards and orders from MAC PRO member accounts earn nothing. That is the lowest of our 34 daily readings since Nov 29; the highest was 15%, last seen Nov 30.
 
 **What is the highest Rakuten rate MAC Cosmetics has shown?**
-The highest of our 33 daily readings since November 29, 2026 is 15% cash back, last seen November 30, 2026. The lowest is 2% cash back, last seen December 31, 2026.
+The highest of our 34 daily readings since November 29, 2026 is 15% cash back, last seen November 30, 2026. The lowest is 2% cash back, last seen January 1, 2027.
 
 **How often does the Rakuten rate at MAC Cosmetics change?**
-In 33 daily readings since November 29, 2026, the headline changed 11 times. It has shown 2% cash back since December 27, 2026.
+In 34 daily readings since November 29, 2026, the headline changed 11 times. It has shown 2% cash back since December 27, 2026.
 
 **What is excluded from Rakuten cash back at MAC Cosmetics?**
 As read on December 2, 2026 from the terms on Rakuten's page for MAC Cosmetics: Viva Glam products and gift cards earn nothing. Purchases made from a MAC Cosmetics PRO member account earn nothing. The part of an order paid with rewards earns nothing. A coupon, promo code or discount not listed on Rakuten may void the cash back.

@@ -14,7 +14,7 @@ Whether the offer is real and open today: [is the Rakuten $50 bonus real](/is-th
 
 ## Is there a Rakuten sign-up bonus in January 2027?
 
-Rakuten's refer-a-friend page, read January 1, 2027, states $50 for a friend who joins and spends $50 within 90 days of joining, with March 31, 2027 the last day to join. Without a referral, Rakuten's own store pages showed a $10 welcome bonus when last read December 31, 2026.
+Rakuten's refer-a-friend page, read January 1, 2027, states $50 for a friend who joins and spends $50 within 90 days of joining, with March 31, 2027 the last day to join. Without a referral, Rakuten's own store pages showed a $10 welcome bonus when last read January 1, 2027.
 
 ## Is there a $70 Rakuten referral bonus?
 
@@ -46,7 +46,7 @@ The terms say the offer may be changed or ended at any time. The page a referral
 
 What Rakuten will offer to people who join after March 31, 2027 is not confirmed.
 
-A person who joins with no referral gets the welcome bonus shown on Rakuten's own pages that day: $10 on its store pages when last read December 31, 2026, after at least $25 of qualifying purchases within 90 days. The two are compared on [welcome bonus or referral bonus](/rakuten-welcome-bonus-vs-referral-bonus/).
+A person who joins with no referral gets the welcome bonus shown on Rakuten's own pages that day: $10 on its store pages when last read January 1, 2027, after at least $25 of qualifying purchases within 90 days. The two are compared on [welcome bonus or referral bonus](/rakuten-welcome-bonus-vs-referral-bonus/).
 
 ## What the date does not change
 

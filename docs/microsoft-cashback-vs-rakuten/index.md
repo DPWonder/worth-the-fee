@@ -42,7 +42,7 @@ Where Rakuten showed the higher top rate (10 of the 17):
 | Samsung | 2% | up to 3% |
 | Kohl's | 1% | 2% |
 
-Rakuten on December 31, 2026: Dyson 1%, LG 5%, Mattress Firm up to 4%, Foot Locker 3%, Sam's Club 1%, Canon 5%.
+Rakuten on January 1, 2027: Dyson 1%, LG 5%, Mattress Firm up to 4%, Foot Locker 3%, Sam's Club 1%, Canon 5%.
 
 Where the two were level (5 of the 16):
 

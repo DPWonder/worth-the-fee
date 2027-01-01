@@ -23,7 +23,7 @@ Rakuten is paid by the store for sending you there, and shares part of that with
 | Coupon codes listed on Rakuten | Often | Rakuten: "Many coupons and promo codes can be used together with Rakuten Cash Back" |
 | Coupon codes from other sites | Risky | Rakuten says codes not listed with it may void cash back |
 | A second cash back site or extension | No | Rakuten says a click from another rewards site disables its cash back |
-| Paying with a store gift card | Depends on the store | At 179 stores, what you pay with a gift card earns nothing: [the list](/does-rakuten-cash-back-work-with-apple-pay-or-paypal/). |
+| Paying with a store gift card | Depends on the store | At 178 stores, what you pay with a gift card earns nothing: [the list](/does-rakuten-cash-back-work-with-apple-pay-or-paypal/). |
 
 ## Can Discover's 5% stack with Rakuten from January to March 2027?
 
@@ -33,25 +33,25 @@ Discover names no store, and this site found no source that confirms Macy's, Koh
 
 What a cash back site adds for a new member, beside the card's 5%:
 
-| At the rates of December 31 | A new Rakuten member gets | A new BeFrugal member gets |
+| At the rates of January 1 | A new Rakuten member gets | A new BeFrugal member gets |
 |---|---|---|
-| Kohl's | $52 (at 2%) | $7 (at 7%) |
-| Macy's, most items | $52 (at 2%) | depends on the item (up to 10%) |
-| Lowe's | $51 (at 1%) | depends on the item (up to 2%) |
+| Kohl's | $52 (at 2%) | not known |
+| Lowe's | $51 (at 1%) | not known |
+| Macy's, most items | depends on the item (up to 3%) | not known |
 
 Rakuten's column includes its $50 bonus, which asks for $50 of qualifying purchases within 90 days. An order cannot earn at both sites.
 
 ## Worked examples at today's rates
 
-The Rakuten rates below are the ones its store pages showed on the morning of December 31, 2026, on a $200 order. A card adds its own layer on top: at an assumed 2%, $4.00 on the same $200, whatever the store. Use your own card's rate.
+The Rakuten rates below are the ones its store pages showed on the morning of January 1, 2027, on a $200 order. A card adds its own layer on top: at an assumed 2%, $4.00 on the same $200, whatever the store. Use your own card's rate.
 
-| Where | Rate read December 31 | Cash back on $200 | With the $50 for a new member |
+| Where | Rate read January 1 | Cash back on $200 | With the $50 for a new member |
 |---|---|---|---|
+| Macy's | up to 3% | up to $6 | up to $56 |
 | Kohl's | 2% | $4 | $54 |
-| Macy's | 2% | $4 | $54 |
-| Nike | 2% | $4 | $54 |
 | Ulta | 2% | $4 | $54 |
 | Target | 1% | $2 | $52 |
+| Nike | none | $0 | no bonus: nothing earned |
 
 Each store's own page: [Macy's](/rakuten-macys-cash-back-how-it-works/), [Ulta](/rakuten-ulta-cash-back-how-it-works/), [Nike](/rakuten-nike-cash-back-how-it-works/), [Kohl's](/rakuten-kohls-cash-back-how-it-works/), [Target](/rakuten-target-cash-back-how-it-works/). All stores are on [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/), and past readings in the [rate history](/rakuten-rate-history/).
 

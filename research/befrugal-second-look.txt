@@ -1,0 +1,1 @@
+2027-01-01 05:36 (the machine's own clock): 240 of 323 stores had another rate than on the last day. Not recorded; the next run reads again.

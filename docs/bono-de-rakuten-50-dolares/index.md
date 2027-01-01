@@ -38,7 +38,7 @@ Por ejemplo, si compras el 1 de enero de 2027, el bono sale a más tardar el 15 
 ## Qué compras no cuentan
 
 - Los pedidos de Amazon.com (la única excepción es music.amazon.com).
-- La mayoría de las tarjetas de regalo que compras. En 179 tiendas tampoco cuenta lo que pagas con una tarjeta de regalo.
+- La mayoría de las tarjetas de regalo que compras. En 178 tiendas tampoco cuenta lo que pagas con una tarjeta de regalo.
 - Los pedidos por teléfono, por chat o con servicio al cliente.
 - Las compras en una tienda que ese día no da cash back.
 - Lo que compras después de los 90 días.
@@ -50,8 +50,8 @@ Un cupón que no aparece en Rakuten, otra extensión de cupones, un bloqueador d
 | Dónde te registras | Bono | Qué piden |
 |---|---|---|
 | Con el enlace de un miembro (oferta consultada el 1 de enero de 2027) | $50 | Juntar $50 en compras que califican dentro de 90 días. No hace falta instalar la extensión |
-| En rakuten.com/50 (oferta consultada el 31 de diciembre de 2026) | $50 | Instalar la extensión y hacer 3 compras que califican, de $25 o más cada una, en 30 días (su centro de ayuda dice 45) |
-| En las páginas de tiendas de Rakuten, sin enlace (oferta consultada el 31 de diciembre de 2026) | $10 | Juntar $25 en compras que califican dentro de 90 días |
+| En rakuten.com/50 (oferta consultada el 1 de enero de 2027) | $50 | Instalar la extensión y hacer 3 compras que califican, de $25 o más cada una, en 30 días (su centro de ayuda dice 45) |
+| En las páginas de tiendas de Rakuten, sin enlace (oferta consultada el 1 de enero de 2027) | $10 | Juntar $25 en compras que califican dentro de 90 días |
 | Solo si Rakuten te la muestra (oferta consultada el 23 de diciembre de 2026) | $100 | Instalar la extensión y hacer 3 compras que califican, de $35 o más cada una, en 45 días |
 
 No se suman: te toca una sola. Si en otra página lees otra cantidad, mira de qué fecha es, porque Rakuten cambia el bono.

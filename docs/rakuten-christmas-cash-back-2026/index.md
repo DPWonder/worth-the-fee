@@ -4,7 +4,7 @@ Source: https://itsworththefee.com/rakuten-christmas-cash-back-2026/
 Facts checked: 2027-01-01
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-An after-Christmas sale at Rakuten was reported for Saturday, December 26, 2026, with 10% cash back at 14 stores: Adidas, Birkenstock, Carter's, Dermstore, Fenty Beauty, Hotels.com, Hydro Flask, Kendra Scott, Macy's, NARS, NEST New York, Pandora, Tory Burch and Under Armour. The store list is from [Upgraded Points](https://upgradedpoints.com/news/rakuten-december-2026-promotion/), updated December 10; [Danny the Deal Guru](https://dannydealguru.com/rakuten-offers-december-deals/) names the same day and rate; Rakuten's own promotions page, read December 26, 2026, says "The deals are still here! Shop 10% Cash Back" and gives that day as the last; [all 74 stores that showed 10% or more that morning](#all-stores-of-the-day) are listed below. On December 26, 2026, 12 of the 13 stores on the list that this site reads showed 10% or more, read at 1:09 PM Pacific time; on December 31, 2026 it was none of 13.
+An after-Christmas sale at Rakuten was reported for Saturday, December 26, 2026, with 10% cash back at 14 stores: Adidas, Birkenstock, Carter's, Dermstore, Fenty Beauty, Hotels.com, Hydro Flask, Kendra Scott, Macy's, NARS, NEST New York, Pandora, Tory Burch and Under Armour. The store list is from [Upgraded Points](https://upgradedpoints.com/news/rakuten-december-2026-promotion/), updated December 10; [Danny the Deal Guru](https://dannydealguru.com/rakuten-offers-december-deals/) names the same day and rate; Rakuten's own promotions page, read December 26, 2026, says "The deals are still here! Shop 10% Cash Back" and gives that day as the last; [all 74 stores that showed 10% or more that morning](#all-stores-of-the-day) are listed below. On December 26, 2026, 12 of the 13 stores on the list that this site reads showed 10% or more, read at 1:09 PM Pacific time; on January 1, 2027 it was none of 12.
 
 On Green Monday, December 14, all 13 of these stores that this site reads showed 10% or "up to 10%", 11 of them raised since the morning before; a day later 3 were left.
 
@@ -18,7 +18,7 @@ This page is information, not financial advice.
 
 Read from Rakuten's own store pages at about 5 AM Pacific time, signed out. A store at 10% or more is not always part of the sale; its Rakuten page says what the rate covers.
 
-**On December 31, 2026, 12 of these 74 still showed 10% or more: [Best Buy](/rakuten-best-buy-cash-back-how-it-works/), Blue Apron, EyeBuyDirect, FTD, Hugo Boss, McAfee, NordVPN, Norton, ProFlowers, Shipt, Teleflora, [Viator](/rakuten-viator-cash-back-how-it-works/).**
+**On January 1, 2027, 11 of these 74 still showed 10% or more: [Best Buy](/rakuten-best-buy-cash-back-how-it-works/), Blue Apron, EyeBuyDirect, FTD, McAfee, NordVPN, Norton, ProFlowers, Shipt, Teleflora, [Viator](/rakuten-viator-cash-back-how-it-works/).**
 
 - **10% (57 stores):** [Ace Hardware](/rakuten-ace-hardware-cash-back-how-it-works/), Altra, At Home, Backcountry, Bass Pro Shops, Birkenstock, Bobbi Brown, Brooks Running, Cabela's, Canon, Carhartt, [Carter's](/rakuten-carters-cash-back-how-it-works/), Champs Sports, Chico's, Clinique, Dermstore, Duluth Trading, e.l.f. Cosmetics, Eileen Fisher, Estee Lauder, Fenty Beauty, [Foot Locker](/rakuten-foot-locker-cash-back-how-it-works/), Helzberg Diamonds, Hey Dude, Hugo Boss, Hydro Flask, Jared, Kay Jewelers, Kids Foot Locker, Kiehl's, KitchenAid, LensCrafters, [Levi's](/rakuten-levis-cash-back-how-it-works/), MAC Cosmetics, [Macy's](/rakuten-macys-cash-back-how-it-works/), Marc Jacobs, Minted, NARS, [Omaha Steaks](/rakuten-omaha-steaks-cash-back-how-it-works/), Pandora, prAna, Puma, Rack Room Shoes, Saatva, Sally Beauty, SanDisk, [Skechers](/rakuten-skechers-cash-back-how-it-works/), Soma, Tory Burch, [Under Armour](/rakuten-under-armour-cash-back-how-it-works/), UNTUCKit, [Viator](/rakuten-viator-cash-back-how-it-works/), Vionic, Vitamix, White House Black Market, Wrangler, Zales
 - **Up to 10%, so some items earn less (9):** [Adidas](/rakuten-adidas-cash-back-how-it-works/), [Best Buy](/rakuten-best-buy-cash-back-how-it-works/), [Expedia](/rakuten-expedia-booking-com-cash-back/), EyeBuyDirect, [Hotels.com](/rakuten-hotels-com-cash-back-how-it-works/), Mattress Firm, [Ray-Ban](/rakuten-ray-ban-cash-back-how-it-works/), Shipt, Woot
@@ -26,21 +26,21 @@ Read from Rakuten's own store pages at about 5 AM Pacific time, signed out. A st
 
 ## The 14 stores: Rakuten's rate on December 26 and now
 
-| Store | Rakuten, December 26 | Rakuten, December 31 |
+| Store | Rakuten, December 26 | Rakuten, January 1 |
 |---|---|---|
 | [Adidas](/rakuten-adidas-cash-back-how-it-works/) | Up to 10% | Up to 4% |
 | Birkenstock | 10% | 2% |
 | [Carter's](/rakuten-carters-cash-back-how-it-works/) | 10% | 2% |
 | [Dermstore](/rakuten-dermstore-cash-back-how-it-works/) | 10% | 3% |
 | Fenty Beauty | 10% | 2% |
-| [Hotels.com](/rakuten-hotels-com-cash-back-how-it-works/) | Up to 10% | Up to 3% |
+| [Hotels.com](/rakuten-hotels-com-cash-back-how-it-works/) | Up to 10% | 1% |
 | [Hydro Flask](/rakuten-hydro-flask-cash-back-how-it-works/) | 10% | 3% |
-| [Macy's](/rakuten-macys-cash-back-how-it-works/) | 10% | 2% |
-| [NARS](/rakuten-nars-cash-back-how-it-works/) | 10% | 6% |
+| [Macy's](/rakuten-macys-cash-back-how-it-works/) | 10% | Up to 3% |
+| [NARS](/rakuten-nars-cash-back-how-it-works/) | 10% | 2% |
 | Pandora | 10% | 2% |
 | [Tory Burch](/rakuten-tory-burch-cash-back-how-it-works/) | 10% | 6% |
 | [Under Armour](/rakuten-under-armour-cash-back-how-it-works/) | 10% | 2% |
-| Kendra Scott | 2% | 2% |
+| Kendra Scott | 2% | not read |
 | NEST New York | not read | not read |
 
 All of them were reported at 10% on Rakuten for December 26. A signed-in member can see another rate. "Not read" means this site has no reading of that store there.
@@ -54,16 +54,16 @@ From each store's own terms on its Rakuten page, as they stood on December 31, 2
 - **Birkenstock and Pandora at Macy's:** both brands earn nothing there; their own stores are on the list. Apple, Hugo Boss, Marc Jacobs, shoes by Finish Line, sunglasses, books and fitness items earn nothing at Macy's either. Furniture, mattresses, electronics and marketplace items at Macy's earn 1.5%.
 - **Coupon codes:** at Hotels.com any code takes the cash back away. At Carter's and Under Armour a code that is not listed on Rakuten does; at Adidas, Birkenstock, Hydro Flask, Kendra Scott, Pandora and Tory Burch it may. Codes with UNI, STUB or MIL in them always do at Pandora.
 - **Rewards:** at Dermstore the part paid with rewards earns nothing; at Birkenstock an order on which rewards are redeemed; at Macy's the part paid with Star Dollars.
-- **Adidas:** Samba, Gazelle, Spezial and EVO SL have a line of their own, 2% on December 31, 2026. Named collaborations such as Y-3 and Bad Bunny and purchases in the Confirmed app earn nothing.
+- **Adidas:** Samba, Gazelle, Spezial and EVO SL have a line of their own, 2% on January 1, 2027. Named collaborations such as Y-3 and Bad Bunny and purchases in the Confirmed app earn nothing.
 - **Where it ships:** Adidas and Under Armour pay only on orders within the United States, Carter's only on its US site. Hotels.com pays only after a completed stay.
 
 ## Can you pay with a Christmas gift card and still earn cash back?
 
-Not at Birkenstock, Carter's, Hotels.com and Pandora: their terms give nothing on an order, or the part of it, that is paid with a gift card. Rakuten's help page says the same of Athleta, Best Buy, CVS, Dick's Sporting Goods, Fanatics, H&M, Lowe's, Marriott, Old Navy and Petco. The terms of the other stores on the list do not say what happens to an order paid with one. All 179 stores where a gift card costs the cash back: [paying with a gift card](/does-rakuten-cash-back-work-with-apple-pay-or-paypal/).
+Not at Birkenstock, Carter's, Hotels.com and Pandora: their terms give nothing on an order, or the part of it, that is paid with a gift card. Rakuten's help page says the same of Athleta, Best Buy, CVS, Dick's Sporting Goods, Fanatics, H&M, Lowe's, Marriott, Old Navy and Petco. The terms of the other stores on the list do not say what happens to an order paid with one. All 178 stores where a gift card costs the cash back: [paying with a gift card](/does-rakuten-cash-back-work-with-apple-pay-or-paypal/).
 
 ## The other sales after Christmas, and what they pay back
 
-The dates are the ones The Krazy Coupon Lady expects from last season ([its schedule](https://thekrazycouponlady.com/tips/money/holiday-clearance-schedules), updated December 23, 2026); the rates are of December 31, 2026.
+The dates are the ones The Krazy Coupon Lady expects from last season ([its schedule](https://thekrazycouponlady.com/tips/money/holiday-clearance-schedules), updated December 23, 2026); the rates are of January 1, 2027.
 
 | Store and sale | Rakuten | BeFrugal, standard rate |
 |---|---|---|
@@ -104,7 +104,7 @@ An order made on January 1, 2027 is paid by May 15, 2027 if the store confirms i
 ## Quick answers
 
 **Is Rakuten having an after Christmas sale in 2026?**
-One was reported for Saturday, December 26, 2026. On December 26, 2026, 12 of the 13 stores on the list that this site reads showed 10% or more, read at 1:09 PM Pacific time; on December 31, 2026 it was none of 13.
+One was reported for Saturday, December 26, 2026. On December 26, 2026, 12 of the 13 stores on the list that this site reads showed 10% or more, read at 1:09 PM Pacific time; on January 1, 2027 it was none of 12.
 
 **Which stores were reported at 10% on Rakuten for December 26?**
 This site read 10% or more at 74 stores that morning, all named above. The report of Upgraded Points names 14, in the first answer.

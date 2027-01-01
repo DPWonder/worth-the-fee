@@ -31,17 +31,17 @@ The one fee in the terms is for an inactive account. If you have not shopped or 
 
 A free account is worth what it pays back. This table uses the rates this site's daily tracker read on Rakuten's store pages, on a $50 order of items that earn the full rate. Many stores list some categories at lower rates; Macy's, for example, showed 1.5% on mattresses, furniture, electronics and marketplace items on December 2.
 
-| Where | Rate read December 31 | Cash back on $50 | With the $50 for a new member |
+| Where | Rate read January 1 | Cash back on $50 | With the $50 for a new member |
 |---|---|---|---|
+| Macy's | up to 3% | up to $1.50 | up to $51.50 |
 | Clinique | 2% | $1 | $51 |
 | Kate Spade | 2% | $1 | $51 |
-| Macy's | 2% | $1 | $51 |
-| Nike | 2% | $1 | $51 |
 | PetSmart | 2% | $1 | $51 |
 | Sephora | 2% | $1 | $51 |
 | Under Armour | 2% | $1 | $51 |
 | Target | 1% | $0.50 | $50.50 |
 | Home Depot | none | $0 | no bonus: nothing earned |
+| Nike | none | $0 | no bonus: nothing earned |
 | Walmart | none | $0 | no bonus: nothing earned |
 
 The last column adds the bonus of the referral offer as stated above, for a new member who keeps the order. A store at no cash back that day does not count toward the $50, because a qualifying purchase must earn cash back; see [what counts as a qualifying purchase](/rakuten-bonus-qualifying-purchase-what-counts/). Every tracked store's rate is on [Rakuten cash back rates today by store](/rakuten-cash-back-rates-today-by-store/), and the stores at their top rate are on [stores at their highest rate today](/rakuten-stores-at-highest-rate-today/).

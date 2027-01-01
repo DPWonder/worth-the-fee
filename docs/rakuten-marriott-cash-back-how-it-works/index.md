@@ -1,13 +1,13 @@
 # Rakuten Marriott cash back: does it work, and what is excluded?
 
 Source: https://itsworththefee.com/rakuten-marriott-cash-back-how-it-works/
-Rate read from Rakuten: 2026-12-31
+Rate read from Rakuten: 2027-01-01
 Facts checked: 2026-12-14
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On December 31, 2026, Rakuten's page for Marriott showed 3% cash back (3 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the same on all 36 days we read it since Nov 26). BeFrugal's page for Marriott showed 8% cash back the same morning, for up to $120 of a new member's first order, then 3%.
+On January 1, 2027, Rakuten's page for Marriott showed 3% cash back (3 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the same on all 37 days we read it since Nov 26).
 
-Yes. Cash back is paid on the room rate of a completed stay booked at Marriott.com, at most $100 per order. Rooms paid with points, member-only and negotiated rates, and hotels in Asia or Australia earn nothing. The rate was the same, 3%, on all 36 mornings read from November 26 to December 31, 2026.
+Yes. Cash back is paid on the room rate of a completed stay booked at Marriott.com, at most $100 per order. Rooms paid with points, member-only and negotiated rates, and hotels in Asia or Australia earn nothing. The rate was the same, 3%, on all 37 mornings read from November 26, 2026 to January 1, 2027.
 
 This page is information, not financial advice. Rates change daily, so check the store page on Rakuten on the day you book. For this morning's headline rate at other stores, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
@@ -79,12 +79,12 @@ Members with an eligible American Express card can take Membership Rewards point
 
 ## Does a first order at Marriott count toward Rakuten's $50 bonus?
 
-**Not confirmed for a trip, so place another order first.** Rakuten's help page gives 45 to 120 days after the booking for travel to be confirmed, and its terms do not say whether one confirmed more than 90 days after joining still counts toward the $50. Rakuten showed 3% at Marriott on December 31, 2026. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
+**Not confirmed for a trip, so place another order first.** Rakuten's help page gives 45 to 120 days after the booking for travel to be confirmed, and its terms do not say whether one confirmed more than 90 days after joining still counts toward the $50. Rakuten showed 3% at Marriott on January 1, 2027. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
 
 ## Quick answers
 
 **What rate does Rakuten pay at Marriott?**
-3% on December 31, 2026. It was the same on all 36 mornings read since November 26.
+3% on January 1, 2027. It was the same on all 37 mornings read since November 26, 2026.
 
 **Is there a limit on Marriott cash back?**
 Yes. The terms cap it at $100 per order, reached at a $3,333.33 room rate.

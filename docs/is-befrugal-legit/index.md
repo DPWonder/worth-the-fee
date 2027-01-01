@@ -8,7 +8,7 @@ Yes, BeFrugal is legit. The Better Business Bureau (BBB) rates it A and has accr
 
 A real site can still pay less than another one. On the reading of December 31, 2026, BeFrugal's rate for every order was higher than Rakuten's at 137 of the 319 stores read on both sites, lower at 93 and equal at 80, with 9 not comparable: [every store side by side](/rakuten-vs-befrugal-rates-today/). The higher figure on most of its store pages is for a new member's first order only, where it adds at most $6.
 
-What a new member gets: BeFrugal's refer-a-friend page, read December 21, 2026, says a member referred by link gets "a $10 sign-up bonus once they earn $10 in Cash Back". The link and its rules are on [the BeFrugal referral link, December 2026](/befrugal-referral-link-december-2026/).
+What a new member gets: BeFrugal's refer-a-friend page, read December 21, 2026, says a member referred by link gets "a $10 sign-up bonus once they earn $10 in Cash Back". The link and its rules are on [the BeFrugal referral link, January 2027](/befrugal-referral-link-december-2026/).
 
 This page is information, not financial advice. The button on this page is this site's own refer-a-friend link; what it pays the person who runs this site is stated beside the button.
 

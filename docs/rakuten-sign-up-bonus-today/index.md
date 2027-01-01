@@ -10,7 +10,7 @@ As read on January 1, 2027, Rakuten's refer-a-friend page stated the bonus for a
 
 The sentence the figure was taken from: "Give and get unlimited $50 bonuses".
 
-## Three ways to get a Rakuten sign-up bonus, read on December 31, 2026
+## Three ways to get a Rakuten sign-up bonus, read on January 1, 2027
 
 |  | Through a member's referral link | Rakuten's own $50 page (rakuten.com/50) | Rakuten's store pages, no referral |
 |---|---|---|---|
@@ -34,7 +34,7 @@ Page read: https://www.rakuten.com/referral
 
 ## The rules behind the figure
 
-As read on January 1, 2027, Rakuten's refer-a-friend page and offer terms, and its store pages as last read on December 31, 2026, said:
+As read on January 1, 2027, Rakuten's refer-a-friend page and offer terms, and its store pages as last read on January 1, 2027, said:
 
 - The $50 referral bonus needs at least $50 of purchases that earn cash back, within 90 days of signing up.
 - Without a referral, Rakuten's own store pages showed a $10 welcome bonus after at least $25 of purchases that earn cash back or points, also within 90 days.
@@ -49,7 +49,7 @@ The other programs' bonuses: https://itsworththefee.com/cash-back-sign-up-bonuse
 ## Quick answers
 
 **What is the Rakuten sign-up bonus right now?**
-$50 for a new member who joins through a member's referral link, as Rakuten's refer-a-friend page stated it when read on January 1, 2027. Without a referral, Rakuten's own store pages showed a $10 welcome bonus when last read on December 31, 2026. A new member gets only one of Rakuten's offers.
+$50 for a new member who joins through a member's referral link, as Rakuten's refer-a-friend page stated it when read on January 1, 2027. Without a referral, Rakuten's own store pages showed a $10 welcome bonus when last read on January 1, 2027. A new member gets only one of Rakuten's offers.
 
 **How do you get the Rakuten sign-up bonus?**
 Join through a member's referral link before you have a Rakuten account, then make purchases that earn cash back. Rakuten's refer-a-friend page, read January 1, 2027, put it this way to the member who shares a link: "They join and spend $50. Qualifying purchases must be made within 90 days of joining and total $50.". As read on January 1, 2027, the offer terms limit the bonus to new members in the 50 United States or D.C. and give 11:59 PM Pacific on March 31, 2027 as the last moment to join.

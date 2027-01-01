@@ -1,11 +1,11 @@
 # Rakuten Apple cash back: is Apple on Rakuten, and what is excluded?
 
 Source: https://itsworththefee.com/rakuten-apple-cash-back-how-it-works/
-Rate read from Rakuten: 2026-12-31
+Rate read from Rakuten: 2027-01-01
 Facts checked: 2026-12-13
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On December 31, 2026, Rakuten's page for Apple showed 2% cash back (2 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the same on all 38 days we read it since Nov 24). BeFrugal's page for Apple showed no cash back the same morning.
+On January 1, 2027, Rakuten's page for Apple showed 2% cash back (2 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the same on all 39 days we read it since Nov 24).
 
 Yes, Apple is on Rakuten: 2% cash back on Sunday, December 13, 2026, the same as on all 20 mornings this site has read it since November 24, and only on accessories, Apple Refurbished products, AppleCare+ and Beats (terms read December 23). A new iPhone, Mac, iPad, Apple Watch or AirPods earns nothing.
 
@@ -42,7 +42,7 @@ Rakuten's terms for Apple say cash back "is only available on Accessories, Apple
 | Beats by Dre | Apple Vision Pro and its accessories |
 | AppleCare+ (paid up front) | Gift cards (buying or redeeming) and gift wrap |
 
-Also excluded: Apple displays (Pro Display XDR and Studio Display), Apple Developer Programs, AppleCare+ paid as a monthly subscription, AppleCare One subscriptions, resale orders, and orders through Apple's Employee Purchase Program or its Government or Veterans and Military stores. The terms, read again on December 31, 2026, say what they said on November 28 and December 2, 2026.
+Also excluded: Apple displays (Pro Display XDR and Studio Display), Apple Developer Programs, AppleCare+ paid as a monthly subscription, AppleCare One subscriptions, resale orders, and orders through Apple's Employee Purchase Program or its Government or Veterans and Military stores. The terms, read again on January 1, 2027, say what they said on November 28 and December 2, 2026.
 
 ## Every reading of Apple, next to other electronics stores
 
@@ -66,7 +66,7 @@ Apple's 2% did not move on any day, including Black Friday and Cyber Monday. The
 
 Electronics stores in this site's daily list, highest rate first:
 
-| Store | Rakuten's rate, December 31 |
+| Store | Rakuten's rate, January 1 |
 |---|---|
 | Best Buy (not on Apple products) | up to 10% |
 | Canon | 5% |
@@ -74,13 +74,13 @@ Electronics stores in this site's daily list, highest rate first:
 | Acer | 3% |
 | HP | up to 3% |
 | OtterBox | 3% |
-| Samsung | up to 3% |
 | Adorama | 2% |
 | Apple | 2% |
 | Garmin | 2% |
 | JBL | 2% |
 | Lenovo | 2% |
 | Logitech | 2% |
+| Samsung | up to 2% |
 | Sonos | 2% |
 | Sony | 2% |
 | Newegg | 1% |
@@ -140,9 +140,9 @@ For your own order, put in only what earns here, such as accessories. [itswortht
 
 ## Does a first order at Apple count toward Rakuten's $50 bonus?
 
-**Not with a new iPhone, iPad, Mac, Apple Watch or AirPods: they earn nothing.** What earns nothing does not count toward the $50. Accessories, Apple Refurbished products, AppleCare+ paid up front and Beats earn the rate, and one order with $50 or more of them is enough (Rakuten's terms for Apple, read December 2, 2026). The same goes for what you pay with a gift card, so use a card of your own for this order. Rakuten showed 2% at Apple on December 31, 2026. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
+**Not with a new iPhone, iPad, Mac, Apple Watch or AirPods: they earn nothing.** What earns nothing does not count toward the $50. Accessories, Apple Refurbished products, AppleCare+ paid up front and Beats earn the rate, and one order with $50 or more of them is enough (Rakuten's terms for Apple, read December 2, 2026). The same goes for what you pay with a gift card, so use a card of your own for this order. Rakuten showed 2% at Apple on January 1, 2027. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
 
-**The card you pay with adds to the cash back.** On a $100 order started at Rakuten, its 2% (December 31) is $2. A card that pays 3% back online adds $3; if yours already pays 2%, the gain is only $1.
+**The card you pay with adds to the cash back.** On a $100 order started at Rakuten, its 2% (January 1) is $2. A card that pays 3% back online adds $3; if yours already pays 2%, the gain is only $1.
 
 [Amex's Blue Cash Everyday](/amex-blue-cash-referral-link-december-2026/) pays 3% with no annual fee, on up to $6,000 a year of what Amex counts as U.S. online retail (AwardWallet's list, December 23, 2026). Rakuten's own Amex card adds 4% on Rakuten orders. We earn only if you get the first through our link.
 
@@ -151,7 +151,7 @@ For your own order, put in only what earns here, such as accessories. [itswortht
 ## Quick answers
 
 **Is Apple on Rakuten?**
-Yes. The rate was the same, 2%, on all 38 mornings read from November 24 to December 31, 2026. Only accessories, Apple Refurbished products, AppleCare+ and Beats earn it (terms read December 31, 2026).
+Yes. The rate was the same, 2%, on all 39 mornings read from November 24, 2026 to January 1, 2027. Only accessories, Apple Refurbished products, AppleCare+ and Beats earn it (terms read January 1, 2027).
 
 **Does a new iPhone earn Rakuten cash back at Apple?**
 No. iPhone was on the excluded list on December 2, 2026, and Best Buy's terms excluded iPhones too.

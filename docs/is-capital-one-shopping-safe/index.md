@@ -8,7 +8,7 @@ Yes, Capital One Shopping is legit: it is run by Capital One Shopping Holdings, 
 
 Is it safe? Its privacy policy says the browser extension may collect the pages you view, prices, your purchase history and the coupons you use. Whether that is safe for you depends on whether you accept that collection in exchange for coupons and rewards. There was a lawsuit, too: online creators sued over commissions they said the extension took, and a court approved the settlement in September 2026 (more below).
 
-This page is information, not financial advice. The button on this page is this site's own Rakuten referral link. If you join through it and qualify, the person who runs this site also gets a $50 bonus from Rakuten. Our Capital One Shopping link is off. That is a reason to check the claims here against the sources listed at the bottom.
+This page is information, not financial advice. The button on this page is this site's own referral link; if you join through it and qualify, the person who runs this site also gets Capital One Shopping rewards. That is a reason to check the claims here against the sources listed at the bottom.
 
 See also: [is Capital One Shopping worth it](/is-capital-one-shopping-worth-it/).
 

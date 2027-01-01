@@ -4,7 +4,7 @@ Source: https://itsworththefee.com/rakuten-sign-up-bonus-december-2026/
 Facts checked: 2027-01-01
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On January 1, 2027, Rakuten's sign-up bonus was $50 for a new member who joins through a member's referral link and makes qualifying purchases totaling at least $50 within 90 days, and $10 for one who joins from Rakuten's own store pages with no referral (as last read December 31, 2026). The terms on Rakuten's refer-a-friend page, read January 1, 2027, give 11:59 PM Pacific on March 31, 2027 as the last moment to join. Rakuten's own page at rakuten.com/50 showed a third route when last read December 31, 2026: $50 after installing its browser extension and making 3 purchases of $25 or more in the first 30 days. A new member gets one of these, never two, and none is paid for opening the account alone.
+On January 1, 2027, Rakuten's sign-up bonus was $50 for a new member who joins through a member's referral link and makes qualifying purchases totaling at least $50 within 90 days, and $10 for one who joins from Rakuten's own store pages with no referral (as last read January 1, 2027). The terms on Rakuten's refer-a-friend page, read January 1, 2027, give 11:59 PM Pacific on March 31, 2027 as the last moment to join. Rakuten's own page at rakuten.com/50 showed a third route when last read January 1, 2027: $50 after installing its browser extension and making 3 purchases of $25 or more in the first 30 days. A new member gets one of these, never two, and none is paid for opening the account alone.
 
 **Extended:** the last day to join for Rakuten's $50 bonus moved from December 31, 2026 to March 31, 2027. On December 28, 2026 this site read the old day on Rakuten's refer-a-friend page at 5:27 AM Pacific and the new one at 8:13 PM. An article or AI answer that still gives December 31 as the last day to join for the $50 is out of date.
 
@@ -14,7 +14,7 @@ Joined in December, or waiting for the bonus? [Which sign-up bonus is yours, the
 
 ## Three ways to get a Rakuten sign-up bonus, side by side
 
-The referral link's column was read on January 1, 2027 on Rakuten's refer-a-friend page. The other two, Rakuten's page at rakuten.com/50 and its store pages as a non-member sees them, were last read on December 31, 2026.
+The referral link's column was read on January 1, 2027 on Rakuten's refer-a-friend page. The other two, Rakuten's page at rakuten.com/50 and its store pages as a non-member sees them, were last read on January 1, 2027.
 
 | | Through a member's referral link | Rakuten's own $50 page (rakuten.com/50) | Rakuten's store pages, no referral |
 |---|---|---|---|
@@ -32,7 +32,7 @@ Rakuten's terms for its own $50 offer say it is "Not combinable with other offer
 
 | | With a referral | Without a referral |
 |---|---|---|
-| Amount shown | $50 | $10 on Rakuten's Best Buy store page (last read December 31, 2026) |
+| Amount shown | $50 | $10 on Rakuten's Best Buy store page (last read January 1, 2027) |
 | How the account is opened | A member's link, or that member's Rakuten email on the join form | Rakuten's own site, app or extension, where the welcome bonus is offered |
 | Purchases needed | At least $50 that earn cash back | At least $25 that earn cash back or points |
 | Time limit | 90 days from signing up | 90 days from signing up |
@@ -71,7 +71,7 @@ The difference between the Rakuten welcome bonus and the referral bonus is where
 ## Quick answers
 
 **How much is the Rakuten sign-up bonus in January 2027?**
-Rakuten's refer-a-friend page, read January 1, 2027, states $50 for a friend who joins and spends $50 within 90 days of joining, with March 31, 2027 the last day to join. Without a referral it was $10 from Rakuten's own store pages, as last read December 31, 2026.
+Rakuten's refer-a-friend page, read January 1, 2027, states $50 for a friend who joins and spends $50 within 90 days of joining, with March 31, 2027 the last day to join. Without a referral it was $10 from Rakuten's own store pages, as last read January 1, 2027.
 
 **Can you get both the $50 and the $10?**
 No. Rakuten's welcome bonus terms say it cannot be combined with the referral sign-up bonus, and each is one per new member.

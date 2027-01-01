@@ -1,43 +1,42 @@
 # Rakuten Best Buy cash back: does it work, and what is excluded?
 
 Source: https://itsworththefee.com/rakuten-best-buy-cash-back-how-it-works/
-Rate read from Rakuten: 2026-12-31
+Rate read from Rakuten: 2027-01-01
 Facts checked: 2026-12-23
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On December 31, 2026, Rakuten's page for Best Buy showed up to 10% cash back (up to 10 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the highest of our 38 daily readings since Nov 24). BeFrugal's page for Best Buy showed up to 20% cash back the same morning.
+On January 1, 2027, Rakuten's page for Best Buy showed up to 10% cash back (up to 10 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the highest of our 39 daily readings since Nov 24).
 
 **Yes, Rakuten pays cash back at Best Buy, and on December 23, 2026 its headline was up to 10%, the highest of the 30 mornings this site has read it** (6% on December 8, 7.5% from December 9 to December 15, 9% from December 16 to 22). On Rakuten's list read December 23, most categories earned 1%; Apple products, consoles, gift cards, services and warranties earn nothing.
 
 This page is information, not financial advice. Rates change daily, so check the store page on Rakuten on the day you buy. If the order does not show up at Rakuten, report it within 30 days of ordering: its terms for Best Buy give less time than its general 90 days. For this morning's headline rate here and at other stores, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/). Rakuten against BeFrugal and Capital One Shopping at Best Buy, read every morning since December 3: [which cash back site pays the most at Best Buy](/which-cash-back-site-pays-the-most-at-best-buy/). Paying with a Best Buy gift card? Rakuten's help page says that part earns nothing: [gift cards, store by store](/does-rakuten-cash-back-work-with-apple-pay-or-paypal/).
 
-**Buy now, or wait for a New Year's sale?** Best Buy showed up to 10% on December 31 and no higher rate on any morning since December 1: [see how today's rate compares](/rakuten-new-years-sale-2027/?store=Best+Buy).
+**Buy now, or wait for a New Year's sale?** Best Buy showed up to 10% on January 1, 2027 and no higher rate on any morning since December 1: [see how today's rate compares](/rakuten-new-years-sale-2027/?store=Best+Buy).
 
 ## What earns the top Rakuten rate at Best Buy?
 
-Rakuten's headline for Best Buy, up to 10%, is one line of a longer list. Read December 31, 2026, its page for the store gave these rates:
+Rakuten's headline for Best Buy, up to 10%, is one line of a longer list. Read January 1, 2027, its page for the store gave these rates:
 
 | Rate | On a $100 order | What earns it |
 |---|---|---|
-| 10% | $10.00 | Backbone Labs Handheld Gaming; Lenovo Googlebooks; Select ASUS Computing Products Powered by Snapdragon |
+| 10% | $10.00 | Lenovo Googlebooks; Select ASUS Computing Products Powered by Snapdragon |
 | 9% | $9.00 | HP Printers; WD Home Computing Products |
 | 8% | $8.00 | Amazon Tablets |
-| 7.5% | $7.50 | Sonos Headphones; Corsair Computer Accessories & Peripherals; Select Sony Video and Projectors; Select Vivitar Digital Cameras; Sony Sound Bars |
-| 6.5% | $6.50 | Dell & Alienware Gaming Laptops |
-| 6% | $6.00 | ASUS Gaming Laptops; Blink Home Security and Video; Corsair Computer Cards & Components; DJI Camcorders & Drones; Epson EcoTank Printers; GE Profile Countertop Ice Makers; HP Mini PCs; IBUYPOWER brand; JLab Headphones; Lenovo Mini PCs; Lenovo Tablets; Logitech Video Games; Sandisk Computer Cards & Components; TCL Home Computing Products; Western Digital Home Computing Products |
-| 5% | $5.00 | Acer Mini PCs; Dyson Health, Wellness & Personal Care; Energizer Cell Phone Chargers & Cables; Select Lenovo Laptops |
+| 7.5% | $7.50 | Sonos Headphones; Select Sony Video and Projectors; Select Vivitar Digital Cameras |
+| 6% | $6.00 | Blink Home Security and Video; Corsair Computer Cards & Components; Epson EcoTank Printers; HP Mini PCs; JLab Headphones; Lenovo Mini PCs; Logitech Video Games; Sandisk Computer Cards & Components; TCL Home Computing Products |
+| 5% | $5.00 | Acer Mini PCs; Dyson Health, Wellness & Personal Care |
 | 4% | $4.00 | HP Gaming Laptops; Hisense TVs; Norelco Small and Major Appliances; Philips Small and Major Appliances; Polaroid Camcorders & Drones; Sonicare Small and Major Appliances |
-| 3% | $3.00 | Acer Chromebooks; Best Buy Essentials; Computer Accessories, Tablet Accessories, and Monitors; Frigidaire Appliances; Insignia Products; Insta360 Products; LG Appliances; LG Laptops; Laptops Powered by Snapdragon; Rocketfish Accessories; Sonos Home Audio & Speakers |
+| 3% | $3.00 | Acer Chromebooks; Best Buy Essentials; Computer Accessories, Tablet Accessories, and Monitors; Frigidaire Appliances; Insignia Products; LG Appliances; LG Laptops; Rocketfish Accessories; Sonos Home Audio & Speakers |
 | 2.5% | $2.50 | JBL Cove Speakers |
-| 2% | $2.00 | Chromebooks; De'longhi Appliances; Dyson Appliances; Electrolux Appliances; Epson Projectors & Screens; Google Home Automation Devices; LG Home Audio & Speakers; LG TVs; Lexar Memory Cards; Ninja Appliances; Ninja Health, Wellness, & Fitness; Ray-Ban Meta Glasses; Roborock Appliances; Roku Brand TVs; Select Google Smartwatches & Headphones; Select TVs; Shark Appliances; Shark Health, Wellness, & Fitness; Sony Headphones; Steel Series PC Gaming & Video Game Accessories; Turtle Beach PC Gaming Accessories, Handheld Gaming Accessories, Monitors, and Video Game Accessories; reMarkable Tablets |
-| 1.5% | $1.50 | CyberPowerPC Products; Dell Laptops; GE & GE Profile Appliances; HyperX PC Gaming Accessories; Nikon Camcorders & Drones; Sony TVs |
+| 2% | $2.00 | De'longhi Appliances; Dyson Appliances; Electrolux Appliances; Epson Projectors & Screens; Google Home Automation Devices; LG Home Audio & Speakers; LG TVs; Ninja Appliances; Ninja Health, Wellness, & Fitness; Ray-Ban Meta Glasses; Roku Brand TVs; Select TVs; Shark Appliances; Shark Health, Wellness, & Fitness; Sony Headphones; Steel Series PC Gaming & Video Game Accessories; Turtle Beach PC Gaming Accessories, Handheld Gaming Accessories, Monitors, and Video Game Accessories |
+| 1.5% | $1.50 | GE & GE Profile Appliances; HyperX PC Gaming Accessories; Nikon Camcorders & Drones; Sony TVs |
 | 1% | $1.00 | Acer Laptops; All Other Cell Phones (Excluding iPhones); All other items that are not excluded; Appliances; Audio; Cameras, Camcorders, & Drones; Car Electronics & GPS; Electric Transportation; Epson Printers; Health, Wellness & Fitness; Home, Furniture & Office; Intel Laptops; Outdoor Living; Ring Home Security & Monitoring; Select Google Fitbits; Skullcandy Headphones; Smart Home; TV & Home Theater; Therabody; Toys, Games & Collectibles; Video Games (excluding digital downloads); Wearable Technology |
 
-The names in the table are Rakuten's own. Rakuten's terms for Best Buy, read December 31, 2026, name laptops, desktops, networking and security as earning nothing, although the table lists some of them. Which rule wins is not confirmed, so do not count on those rates. A rate can change within a day, so what the page shows when you activate is what counts.
+The names in the table are Rakuten's own. Rakuten's terms for Best Buy, read January 1, 2027, name laptops, desktops, networking and security as earning nothing, although the table lists some of them. Which rule wins is not confirmed, so do not count on those rates. A rate can change within a day, so what the page shows when you activate is what counts.
 
 ## What is excluded
 
-Rakuten's terms say cash back is only on select categories. As read on December 31, 2026, these earn nothing:
+Rakuten's terms say cash back is only on select categories. As read on January 1, 2027, these earn nothing:
 
 - Apple products and Beats headphones (what earns at Apple's own store is in [Rakuten at Apple](/rakuten-apple-cash-back-how-it-works/))
 - Video game consoles, including the PS5 Pro, and digital download games ([PS5, Switch and Xbox at other stores](/rakuten-cash-back-on-ps5-switch-xbox-consoles/))
@@ -58,15 +57,14 @@ The US site only.
 
 ## Where the page disagrees with itself
 
-The exclusions list names laptops and desktops, MacBooks, Wi-Fi and networking, and security. The rate list on the same page, read on December 31, 2026, gives rates to some of them all the same: Dell laptops 1.5%, Acer laptops 1%, LG laptops 3% and Blink home security 6%. Which rule wins for a given item is not confirmed. Rates at the makers' own stores are in [laptop cash back at Dell, HP and Lenovo](/rakuten-laptop-cash-back-dell-hp-lenovo/).
+The exclusions list names laptops and desktops, MacBooks, Wi-Fi and networking, and security. The rate list on the same page, read on January 1, 2027, gives rates to some of them all the same: Dell laptops no line of its own, Acer laptops 1%, LG laptops 3% and Blink home security 6%. Which rule wins for a given item is not confirmed. Rates at the makers' own stores are in [laptop cash back at Dell, HP and Lenovo](/rakuten-laptop-cash-back-dell-hp-lenovo/).
 
 ## What a $500 order earns
 
-| Item | Rate read December 31 | Cash back on $500 | With the $50 for a new member |
+| Item | Rate read January 1 | Cash back on $500 | With the $50 for a new member |
 |---|---|---|---|
 | HP printer (not laser) | 9% | $45 | $95 |
 | Amazon tablet | 8% | $40 | $90 |
-| Sony sound bar | 7.5% | $37.50 | $87.50 |
 | LG appliance | 3% | $15 | $65 |
 | Dyson appliance | 2% | $10 | $60 |
 | LG TV | 2% | $10 | $60 |
@@ -82,7 +80,7 @@ Rakuten's list for Best Buy changes often. The rate of ten lines at four reading
 | Item | Dec 1 | Dec 5 | Dec 12 | Latest |
 |---|---|---|---|---|
 | HP printers | 6% | 6% | 7.5% | 9% |
-| Sony sound bars | 5% | 6% | 7.5% | 7.5% |
+| Sony sound bars | 5% | 6% | 7.5% | no line of its own |
 | Sonos headphones | 6% | 6% | 7.5% | 7.5% |
 | Blink home security | 6% | 6% | 6% | 6% |
 | Dyson appliances | 3% | 3% | 5% | 2% |
@@ -90,9 +88,9 @@ Rakuten's list for Best Buy changes often. The rate of ten lines at four reading
 | Acer laptops | 1.5% | 5% | 5% | 1% |
 | Ring home security | 6% | 6% | 3% | 1% |
 | GE and GE Profile appliances | 6% | 4% | 1.5% | 1.5% |
-| Dell laptops | 1% | 3% | 6% | 1.5% |
+| Dell laptops | 1% | 3% | 6% | no line of its own |
 
-The last column is from the list read on December 31, 2026. By these rates a $500 Sony sound bar would have earned $25 on December 1, $30 on December 5 and $37.50 on December 12, so look at the list on the day you buy. Rakuten's terms name laptops and security as earning nothing, so the lines for Acer and Dell laptops, Blink and Ring may bring nothing at all. Bose headphones had no line of their own on December 23, 2026; whether they fall under audio, at 1%, is not confirmed.
+The last column is from the list read on January 1, 2027. By these rates a $500 Sony sound bar would have earned $25 on December 1, $30 on December 5 and $37.50 on December 12, so look at the list on the day you buy. Rakuten's terms name laptops and security as earning nothing, so the lines for Acer and Dell laptops, Blink and Ring may bring nothing at all. Bose headphones had no line of their own on December 23, 2026; whether they fall under audio, at 1%, is not confirmed.
 
 The headline above the list moved as well: up to 8% on November 24, up to 6% from November 25 to December 8, up to 7.5% from December 9 to 15, up to 9% from December 16 to 22 and up to 10% on December 23. It did not rise for Black Friday or Cyber Monday.
 
@@ -105,7 +103,7 @@ The headline above the list moved as well: up to 8% on November 24, up to 6% fro
 
 ## A shorter claim window
 
-Rakuten's general terms allow 90 days. The terms for this store, read on December 31, 2026, say missing cash back must be reported within 30 days of the order date. See [what to do when cash back did not track](/rakuten-missing-cash-back-what-to-do/).
+Rakuten's general terms allow 90 days. The terms for this store, read on January 1, 2027, say missing cash back must be reported within 30 days of the order date. See [what to do when cash back did not track](/rakuten-missing-cash-back-what-to-do/).
 
 **The last days around New Year:**
 
@@ -129,9 +127,9 @@ What comes back depends on the item and on the amount. [itsworththefee.com/cash-
 
 ## Does a first order at Best Buy count toward Rakuten's $50 bonus?
 
-**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by March 31, 2027; smaller orders within 90 days of joining add up. Rakuten showed up to 10% at Best Buy on December 31, 2026: a $100 order earns at most $10.00 in cash back. Rakuten's terms for Best Buy, read December 31, 2026: Apple products and game consoles earn nothing; laptops are listed both as excluded and with brand rates. What earns nothing does not count toward the bonus. The same goes for the part you pay with a gift card (Rakuten's help page, read December 22, 2026), so use a card of your own for this order. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
+**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by March 31, 2027; smaller orders within 90 days of joining add up. Rakuten showed up to 10% at Best Buy on January 1, 2027: a $100 order earns at most $10.00 in cash back. Rakuten's terms for Best Buy, read January 1, 2027: Apple products and game consoles earn nothing; laptops are listed both as excluded and with brand rates. What earns nothing does not count toward the bonus. The same goes for the part you pay with a gift card (Rakuten's help page, read December 22, 2026), so use a card of your own for this order. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
 
-**The card you pay with adds to the cash back.** On a $100 order started at Rakuten, its "up to 10%" (December 31) is at most $10. A card that pays 3% back online adds $3; if yours already pays 2%, the gain is only $1.
+**The card you pay with adds to the cash back.** On a $100 order started at Rakuten, its "up to 10%" (January 1) is at most $10. A card that pays 3% back online adds $3; if yours already pays 2%, the gain is only $1.
 
 [Amex's Blue Cash Everyday](/amex-blue-cash-referral-link-december-2026/) pays 3% with no annual fee, on up to $6,000 a year of what Amex counts as U.S. online retail (AwardWallet's list, December 23, 2026). Rakuten's own Amex card adds 4% on Rakuten orders. We earn only if you get the first through our link.
 
@@ -140,7 +138,7 @@ What comes back depends on the item and on the amount. [itsworththefee.com/cash-
 ## Quick answers
 
 **What is the Rakuten Best Buy cash back rate today?**
-The headline read on December 31, 2026: up to 10%, with many general categories at 1%. Before December 23 it was up to 6% from November 25 to December 8, 2026, up to 7.5% from December 9 to 15 and up to 9% from December 16 to 22. Rates change daily.
+The headline read on January 1, 2027: up to 10%, with many general categories at 1%. Before December 23 it was up to 6% from November 25 to December 8, 2026, up to 7.5% from December 9 to 15 and up to 9% from December 16 to 22. Rates change daily.
 
 **Do Apple products earn cash back?**
 No. Apple products are on the excluded list, as are Beats headphones.

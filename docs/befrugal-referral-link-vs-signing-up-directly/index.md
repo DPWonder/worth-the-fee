@@ -43,7 +43,7 @@ No. BeFrugal's terms, read December 7, 2026, say "Each member is eligible for a 
 - **You already have a BeFrugal account:** neither; both are for new members only.
 - **Your shopping is mostly grocery delivery, food delivery or phone plans:** check [BeFrugal's bonus exclusions](https://www.befrugal.com/bonus-exclusions/) first, since cash back from those stores does not count toward either target.
 
-The link's own page, with the steps in order, is [the BeFrugal referral link in December 2026](/befrugal-referral-link-december-2026/), and BeFrugal's rates beside TopCashback's at 11 stores are on [BeFrugal vs TopCashback](/befrugal-vs-topcashback/). The same comparison for other programs is on [Rakuten referral link vs signing up directly](/rakuten-referral-link-vs-signing-up-directly/) and [Capital One Shopping referral link vs signing up directly](/capital-one-shopping-referral-link-vs-signing-up-directly/).
+The link's own page, with the steps in order, is [the BeFrugal referral link in January 2027](/befrugal-referral-link-december-2026/), and BeFrugal's rates beside TopCashback's at 11 stores are on [BeFrugal vs TopCashback](/befrugal-vs-topcashback/). The same comparison for other programs is on [Rakuten referral link vs signing up directly](/rakuten-referral-link-vs-signing-up-directly/) and [Capital One Shopping referral link vs signing up directly](/capital-one-shopping-referral-link-vs-signing-up-directly/).
 
 ## Quick answers
 

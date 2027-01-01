@@ -10,9 +10,9 @@ This page is information, not financial advice. Each site's rate is the figure o
 
 ## What a $100 order at Macy's brings
 
-| At the rates of December 31 | A new Rakuten member gets | A new BeFrugal member gets |
+| At the rates of January 1 | A new Rakuten member gets | A new BeFrugal member gets |
 |---|---|---|
-| Macy's, most items | $52 (at 2%) | depends on the item (up to 10%) |
+| Macy's, most items | depends on the item (up to 3%) | not known |
 
 The Rakuten figure holds its $50 for a new member who joins through a member's link and spends $50 on orders that earn cash back within 90 days of joining. BeFrugal's own $10 for a member who joins by referral comes only once $10 of cash back has been earned there; the table counts it when this one order reaches that. Already a member of both? Then only the rates count: Rakuten's 2%, and at BeFrugal up to 15% for a new member's first order (at most $6 extra), then up to 10%.
 
@@ -68,7 +68,7 @@ Since December 3, 2026 the rate has stood between 2% and 10% on Rakuten and betw
 On December 31, 2026 Rakuten showed 2%; at BeFrugal it was up to 15% for a new member's first order (at most $6 extra), then up to 10%. For the first $100 order of somebody who joins through a member's link Rakuten brings more on any day it pays at Macy's, because of its $50 bonus.
 
 **How much cash back does Rakuten give at Macy's today?**
-The rate for most items, read on December 31, 2026: 2%. Rakuten calls 2% the usual rate; from November 24 to December 23, 2026 it was never under 4%. Furniture, mattresses, electronics and marketplace items earn 1.5%.
+The rate for most items, read on January 1, 2027: up to 3%. Rakuten calls 2% the usual rate; from November 24 to December 23, 2026 it was never under 4%. Furniture, mattresses, electronics and marketplace items earn 1.5%.
 
 **Is BeFrugal better than Rakuten at Macy's?**
 By rate, on 10 of the 29 mornings since December 3, 2026. A member of both who starts the order at the higher one each time gets the most; a newcomer gets more from Rakuten's bonus than from the difference in rates on an order of $100.

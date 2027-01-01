@@ -1,12 +1,12 @@
-# BeFrugal referral link, December 2026: $10 bonus and how to earn it
+# BeFrugal referral link, January 2027: $10 bonus and how to earn it
 
 Source: https://itsworththefee.com/befrugal-referral-link-december-2026/
-Facts checked: 2026-12-29
+Facts checked: 2027-01-01
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-BeFrugal's refer-a-friend page, read on December 29, 2026 (unchanged from December 1), said a new member who joins through a member's referral link gets a $10 sign-up bonus once they earn $10 in cash back. The bonus is earned by cash back, not by joining, and the bonus terms on BeFrugal's general join form state a different target: $20 in cash back within one year.
+BeFrugal's refer-a-friend page, read on January 1, 2027 (unchanged from December 1, 2026), said a new member who joins through a member's referral link gets a $10 sign-up bonus once they earn $10 in cash back. The bonus is earned by cash back, not by joining, and the bonus terms on BeFrugal's general join form state a different target: $20 in cash back within one year.
 
-This page is information, not financial advice. The button on this page is this site's own refer-a-friend link. If you join through it and earn $10 or more in cash back within 365 days, the person who runs this site gets a $10 bonus from BeFrugal (its refer-a-friend page, read December 29, 2026; on December 4 it said $15). The offer is for people who do not have a BeFrugal account yet; the terms say existing members are not eligible as new referrals.
+This page is information, not financial advice. The button on this page is this site's own refer-a-friend link. If you join through it and earn $10 or more in cash back within 365 days, the person who runs this site gets a $10 bonus from BeFrugal (its refer-a-friend page, read December 29, 2026; on December 4, 2026 it said $15). The offer is for people who do not have a BeFrugal account yet; the terms say existing members are not eligible as new referrals.
 
 ## The offer, line by line
 
@@ -61,8 +61,8 @@ BeFrugal's rates beside Rakuten's are on [BeFrugal vs Rakuten](/befrugal-vs-raku
 **Is there a BeFrugal referral code?**
 BeFrugal's refer-a-friend page, read December 1, 2026, describes a new member referred through a link. Whether a code that can be typed in exists is not confirmed.
 
-**How much is the BeFrugal referral bonus in December 2026?**
-$10 for the new member, per the refer-a-friend page read on December 29, 2026, once they earn $10 in cash back. The join form's terms say $20.
+**How much is the BeFrugal referral bonus in January 2027?**
+$10 for the new member, per the refer-a-friend page read on January 1, 2027, once they earn $10 in cash back. The join form's terms say $20.
 
 **Do you get the BeFrugal referral bonus just for joining?**
 No. The refer-a-friend page asks a referred member to earn $10 in cash back first, and the terms give 365 days from the join date.

@@ -32,7 +32,7 @@ For how the two main tools differ, see [the app and the extension compared](/rak
 
 ## Step 3: Buy at the store
 
-You check out on the store's own website and pay the store, not Rakuten. Rakuten's example: spend $100 at a store offering 5% and you earn $5. Taxes and shipping do not earn cash back, most gift cards are excluded, and each store lists its excluded items. At 179 stores, what you pay with a gift card earns nothing: [the list](/does-rakuten-cash-back-work-with-apple-pay-or-paypal/). Orders finished by phone or chat do not qualify.
+You check out on the store's own website and pay the store, not Rakuten. Rakuten's example: spend $100 at a store offering 5% and you earn $5. Taxes and shipping do not earn cash back, most gift cards are excluded, and each store lists its excluded items. At 178 stores, what you pay with a gift card earns nothing: [the list](/does-rakuten-cash-back-work-with-apple-pay-or-paypal/). Orders finished by phone or chat do not qualify.
 
 Rakuten's checklist for an order that tracks:
 
@@ -67,14 +67,14 @@ Rakuten's payment page lists PayPal, check, Bilt points and Samsung Cash. Its ho
 
 ## What the steps earn now
 
-On December 31, 2026, this site read 502 stores on Rakuten: the middle rate was 2%, and 15 stores showed 10% or more.
+On January 1, 2027, this site read 501 stores on Rakuten: the middle rate was 2%, and 14 stores showed 10% or more.
 
-| Store | Rakuten rate, December 31, 2026 |
+| Store | Rakuten rate, January 1, 2027 |
 |---|---|
-| Macy's | 2% |
+| Macy's | up to 3% |
 | Best Buy | up to 10% |
-| Booking.com | up to 8% |
-| Nike | 2% |
+| Booking.com | up to 4% |
+| Nike | none |
 | Old Navy | 2% |
 
 Cash back is a share of the order before tax and shipping: at 2%, a $100 order earns $2; at 8%, it earns $8. A large purchase shows the spread most clearly: a mattress at Nectar read 5% and at Purple 2%; see [Rakuten cash back on a mattress](/rakuten-mattress-cash-back-nectar-casper-sleep-number/). Rates change daily and each store's exclusions decide what counts, so none of this is a promise. Every store is on [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/), the middle rate on [what a typical Rakuten rate is](/average-rakuten-cash-back-rate-today/), and the exclusions on [what does not earn Rakuten cash back](/what-does-not-earn-rakuten-cash-back/).

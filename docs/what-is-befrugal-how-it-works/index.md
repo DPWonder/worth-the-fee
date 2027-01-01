@@ -63,7 +63,7 @@ BeFrugal's terms allow a payout request once every 15 days for amounts above $25
 
 ## Two extras: the bonus and the rate guarantee
 
-**Sign-up bonus.** The home page showed a $10 bonus for a new member who earns $20 in cash back within one year. The refer-a-friend page says a member who joins through a link gets $10 after earning $10 in cash back within 365 days. Some stores do not count. Details: [the BeFrugal sign-up bonus](/befrugal-sign-up-bonus-how-it-works/) and [the BeFrugal referral link, December 2026](/befrugal-referral-link-december-2026/).
+**Sign-up bonus.** The home page showed a $10 bonus for a new member who earns $20 in cash back within one year. The refer-a-friend page says a member who joins through a link gets $10 after earning $10 in cash back within 365 days. Some stores do not count. Details: [the BeFrugal sign-up bonus](/befrugal-sign-up-bonus-how-it-works/) and [the BeFrugal referral link, January 2027](/befrugal-referral-link-december-2026/).
 
 **Highest Cash Back Guarantee.** If you buy through BeFrugal and find a higher rate at another cash back site, its terms say it matches 125% of that rate. The claim must go in within 24 hours of the purchase, with at most $25 of credit per transaction and one claim per store per member. Rates from paid membership sites are not matched.
 

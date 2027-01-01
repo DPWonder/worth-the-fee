@@ -1,11 +1,11 @@
 # Rakuten Chewy cash back: does it work, and what is excluded?
 
 Source: https://itsworththefee.com/rakuten-chewy-cash-back-how-it-works/
-Rate read from Rakuten: 2026-12-31
+Rate read from Rakuten: 2027-01-01
 Facts checked: 2027-01-01
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On December 31, 2026, Rakuten's page for Chewy showed 2% cash back (2 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the lowest of our 38 daily readings since Nov 24). BeFrugal's page for Chewy showed 6% cash back the same morning, for up to $120 of a new member's first order, then 1%.
+On January 1, 2027, Rakuten's page for Chewy showed 2% cash back (2 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the lowest of our 39 daily readings since Nov 24).
 
 On Monday, December 14, 2026, Rakuten's Chewy page showed 2% cash back, the same as every morning since December 11, after 4% on December 8 to 10, after 2% on December 7, after 6% on December 5 and 6 and 4% on December 2 to 4, after 15% on Cyber Monday. Yes, Rakuten pays at Chewy: pet prescriptions, flea and tick products, Chewy+ subscriptions, gift cards and every Autoship order after the first are excluded.
 
@@ -97,7 +97,7 @@ This site's tracker reads Chewy's headline rate on Rakuten every morning:
 | December 2 | 4% |
 | December 3 | 4% |
 
-The rate fell to its usual 2% for one morning, November 26, then climbed to 15% by Cyber Monday. On the $80 food order above, 15% would have been $12.00, more than the repeat Autoship discount; at the December 3 rate of 4% it is $3.20. The exclusion list read on December 31, 2026 was the same as on November 22 and December 3: pet prescriptions, flea and tick products, Chewy+, gift cards and Autoship after the first order. The terms still carry no coupon-code line.
+The rate fell to its usual 2% for one morning, November 26, then climbed to 15% by Cyber Monday. On the $80 food order above, 15% would have been $12.00, more than the repeat Autoship discount; at the December 3 rate of 4% it is $3.20. The exclusion list read on January 1, 2027 was the same as on November 22 and December 3: pet prescriptions, flea and tick products, Chewy+, gift cards and Autoship after the first order. The terms still carry no coupon-code line.
 
 How Chewy compared with Petco and PetSmart over the same week is on [Chewy, Petco or PetSmart on Rakuten](/rakuten-pet-store-rates-chewy-petco-petsmart-this-week/).
 
@@ -113,9 +113,9 @@ For every store's rate this morning, see [Rakuten rates today, by store](/rakute
 
 ## Does a first order at Chewy count toward Rakuten's $50 bonus?
 
-**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by March 31, 2027; smaller orders within 90 days of joining add up. Rakuten showed 2% at Chewy on December 31, 2026: a $100 order earns $2.00 in cash back and more than covers the $50 to spend. Rakuten's terms for Chewy, read December 31, 2026: pet prescriptions, flea and tick products and Autoship orders after the first earn nothing. What earns nothing does not count toward the bonus. The same goes for what you pay with a gift card, so use a card of your own for this order. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
+**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by March 31, 2027; smaller orders within 90 days of joining add up. Rakuten showed 2% at Chewy on January 1, 2027: a $100 order earns $2.00 in cash back and more than covers the $50 to spend. Rakuten's terms for Chewy, read January 1, 2027: pet prescriptions, flea and tick products and Autoship orders after the first earn nothing. What earns nothing does not count toward the bonus. The same goes for what you pay with a gift card, so use a card of your own for this order. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
 
-**The card you pay with adds to the cash back.** On a $100 order started at Rakuten, its 2% (December 31) is $2. A card that pays 3% back online adds $3; if yours already pays 2%, the gain is only $1.
+**The card you pay with adds to the cash back.** On a $100 order started at Rakuten, its 2% (January 1) is $2. A card that pays 3% back online adds $3; if yours already pays 2%, the gain is only $1.
 
 [Amex's Blue Cash Everyday](/amex-blue-cash-referral-link-december-2026/) pays 3% with no annual fee, on up to $6,000 a year of what Amex counts as U.S. online retail (AwardWallet's list, December 23, 2026). Rakuten's own Amex card adds 4% on Rakuten orders. We earn only if you get the first through our link.
 
@@ -124,13 +124,13 @@ For every store's rate this morning, see [Rakuten rates today, by store](/rakute
 ## Quick answers
 
 **What rate does Rakuten pay at Chewy?**
-2% on December 31, 2026. It was higher on 15 of 38 mornings read since November 24: at most 15% (November 30), most recently 4% (December 10).
+2% on January 1, 2027. It was higher on 15 of 39 mornings read since November 24, 2026: at most 15% (November 30, 2026), most recently 4% (December 10, 2026).
 
 **Do Autoship orders earn cash back?**
 The first Autoship order does. Later Autoship orders do not.
 
 **Do pet medications earn cash back?**
-No. Rakuten's terms for Chewy leave out pet prescriptions and flea and tick products. A prescription earns nothing at Petco and PetSmart either: their terms leave out pharmacy items. 1-800-PetMeds (6% on December 31, 2026) leaves out prescription items too. Its terms, read December 2, 2026, do not name flea and tick products, so whether those earn there is not confirmed.
+No. Rakuten's terms for Chewy leave out pet prescriptions and flea and tick products. A prescription earns nothing at Petco and PetSmart either: their terms leave out pharmacy items. 1-800-PetMeds (6% on January 1, 2027) leaves out prescription items too. Its terms, read December 2, 2026, do not name flea and tick products, so whether those earn there is not confirmed.
 
 ## Not a Rakuten member yet
 

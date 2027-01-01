@@ -55,7 +55,7 @@ Since December 3, 2026 the top rate has stood between 6% and 10% on Rakuten and 
 By headline rate on December 31, 2026: BeFrugal up to 20%, Rakuten up to 10%. Capital One Shopping showed 0.5% when last read, on December 14. BeFrugal's headline was the higher one on 29 of the 29 mornings since December 3, 2026.
 
 **How much cash back does Rakuten give at Best Buy today?**
-The headline read December 31, 2026 is up to 10%, and it applies to a few items only: on December 31, 2026 Rakuten's list gave HP printers 9% (HP laser printers no line of its own), Samsung TVs no line of its own and Dell laptops 1.5%. Apple products and game consoles earn nothing. Laptops and desktops are also on Rakuten's excluded list; which rule wins for a given laptop is not confirmed.
+The headline read January 1, 2027 is up to 10%, and it applies to a few items only: on January 1, 2027 Rakuten's list gave HP printers 9% (HP laser printers no line of its own), Samsung TVs no line of its own and Dell laptops no line of its own. Apple products and game consoles earn nothing. Laptops and desktops are also on Rakuten's excluded list; which rule wins for a given laptop is not confirmed.
 
 **Is BeFrugal better than Rakuten at Best Buy?**
 By headline, on 29 of 29 mornings since December 3, 2026. By item it depends: on December 22, 2026 an HP printer earned 9% through Rakuten (a laser printer 3%) and 6% through BeFrugal, an Amazon tablet 8% and 12%.

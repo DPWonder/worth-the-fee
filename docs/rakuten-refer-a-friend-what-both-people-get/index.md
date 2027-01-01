@@ -40,18 +40,18 @@ The terms allow one referral sign-up bonus per eligible new member, with no welc
 
 ## Where a new member can make the first $50 today
 
-The new member's bonus only comes after purchases that earn cash back, so a store showing no cash back on Rakuten that day does not move them toward it. These are the rates at everyday stores in the reading of December 31, 2026. They change daily, so check the store's Rakuten page before buying.
+The new member's bonus only comes after purchases that earn cash back, so a store showing no cash back on Rakuten that day does not move them toward it. These are the rates at everyday stores in the reading of January 1, 2027. They change daily, so check the store's Rakuten page before buying.
 
-| Store | Rakuten rate, December 31, 2026 | Main exclusion on Rakuten's page |
+| Store | Rakuten rate, January 1, 2027 | Main exclusion on Rakuten's page |
 |---|---|---|
 | Foot Locker | 3% | Jordan Retro, New Balance 550 and several Nike lines earn nothing ([Foot Locker](/rakuten-foot-locker-cash-back-how-it-works/)) |
-| Macy's | 2% | Mattresses, furniture, electronics and marketplace items earn less; several brands earn nothing ([Macy's](/rakuten-macys-cash-back-how-it-works/)) |
+| Macy's | up to 3% | Mattresses, furniture, electronics and marketplace items earn less; several brands earn nothing ([Macy's](/rakuten-macys-cash-back-how-it-works/)) |
 | Under Armour | 2% | Gift cards earn nothing, and a coupon code not listed on Rakuten earns nothing ([Under Armour](/rakuten-under-armour-cash-back-how-it-works/)) |
 | CVS | 3% | Prescriptions, gift cards and orders placed in the CVS app earn nothing ([CVS](/rakuten-cvs-cash-back-how-it-works/)) |
 | Chewy | 2% | Pet prescriptions, flea and tick products and Autoship orders after the first earn nothing ([Chewy](/rakuten-chewy-cash-back-how-it-works/)) |
 | Sephora | 2% | Gift cards, auto-ship subscription orders and the part paid with rewards earn nothing ([Sephora](/rakuten-sephora-cash-back-how-it-works/)) |
 
-Amazon.com purchases, other than music.amazon.com, never count toward the referral bonus. Home Depot, Walmart, Wayfair, Costco and Nordstrom showed no cash back on Rakuten in the reading of December 31, 2026. Every day's rates are on [Rakuten cash back rates today by store](/rakuten-cash-back-rates-today-by-store/).
+Amazon.com purchases, other than music.amazon.com, never count toward the referral bonus. Home Depot, Walmart, Wayfair, Costco and Nordstrom showed no cash back on Rakuten in the reading of January 1, 2027. Every day's rates are on [Rakuten cash back rates today by store](/rakuten-cash-back-rates-today-by-store/).
 
 ## Who can be referred
 

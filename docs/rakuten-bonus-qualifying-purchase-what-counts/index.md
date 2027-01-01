@@ -12,7 +12,7 @@ A qualifying purchase is a purchase that earns cash back through Rakuten.com, th
 | Several orders that total at least $50 within 90 days of joining | Orders returned, canceled or exchanged |
 | Orders the new member pays for | Orders someone else pays for |
 | Items in a category the store pays cash back on | Orders that earn no cash back, such as a store showing none that day |
-| A gift card from a seller that pays cash back on gift cards (Giftcards.com showed 3% on December 31, 2026) | Most gift cards: most stores pay no cash back on them |
+| A gift card from a seller that pays cash back on gift cards (Giftcards.com showed 3% on January 1, 2027) | Most gift cards: most stores pay no cash back on them |
 | Tax and shipping toward the $50: not confirmed | |
 | | Orders made after the 90 days |
 
@@ -30,8 +30,8 @@ This page is information, not financial advice. The button on this page is this 
 | A store listed at no cash back that day | No | The purchase must earn cash back |
 | An item or category the store excludes | No | Help page on missing cash back |
 | Most gift cards | No | Help page: most are excluded, select ones earn |
-| What you pay for with a gift card, at 179 stores | No | The stores' own terms on Rakuten: [which stores](/does-rakuten-cash-back-work-with-apple-pay-or-paypal/) |
-| A gift card from a seller whose Rakuten page pays cash back on gift cards, such as Giftcards.com (3% on December 31, 2026) | It earns cash back, which is the terms' only test; Rakuten's pages do not confirm a bonus paid on a gift card order | Referral program terms, which do not mention gift cards; Rakuten's Giftcards.com page |
+| What you pay for with a gift card, at 178 stores | No | The stores' own terms on Rakuten: [which stores](/does-rakuten-cash-back-work-with-apple-pay-or-paypal/) |
+| A gift card from a seller whose Rakuten page pays cash back on gift cards, such as Giftcards.com (3% on January 1, 2027) | It earns cash back, which is the terms' only test; Rakuten's pages do not confirm a bonus paid on a gift card order | Referral program terms, which do not mention gift cards; Rakuten's Giftcards.com page |
 | An order placed by phone, chat or customer service | No | Help page on missing cash back |
 | An order later canceled, returned or exchanged | No | Offer terms on the refer-a-friend page |
 | An order someone else pays for | No | Referral program terms |
@@ -59,7 +59,7 @@ A part of an order that falls in an excluded category earns nothing, so it is sa
 
 ## An example of a first purchase
 
-On December 31, 2026 Rakuten's headline at Best Buy was up to 10%. "Up to" means the top line of its list; an item that list neither names nor excludes earned 1%. A new member who joined by referral and bought a $50 item there in a category that earns cash back would have:
+On January 1, 2027 Rakuten's headline at Best Buy was up to 10%. "Up to" means the top line of its list; an item that list neither names nor excludes earned 1%. A new member who joined by referral and bought a $50 item there in a category that earns cash back would have:
 
 | Item | Amount |
 |---|---|
@@ -69,13 +69,13 @@ On December 31, 2026 Rakuten's headline at Best Buy was up to 10%. "Up to" means
 
 Rates change, sometimes within a day; today's readings are on [Rakuten cash back rates by store](/rakuten-cash-back-rates-today-by-store/). A store that shows no cash back on the day you buy does not move you toward the bonus at all.
 
-### Four first purchases, at the rates of December 31, 2026
+### Four first purchases, at the rates of January 1, 2027
 
 | First purchase | Rakuten's rate | Toward the $50 |
 |---|---|---|
 | $60 of LEGO sets | up to 2.5% | $60 of $50, once it tracks and is not returned |
 | $60 at [Nautica](/rakuten-nautica-cash-back-how-it-works/) | 2% | $60 of $50, once it tracks and is not returned |
-| A $300 [Budget](/rakuten-budget-cash-back-how-it-works/) car rental for travel in March | 5% | Not confirmed: the rental earns only after it is completed, which may fall outside the 90 days |
+| A $300 [Budget](/rakuten-budget-cash-back-how-it-works/) car rental for travel in March | 2.5% | Not confirmed: the rental earns only after it is completed, which may fall outside the 90 days |
 | $60 at a store that shows no cash back that day | none | Does not count |
 
 A rate applies to the price before tax, and the store's own terms on Rakuten decide which items earn.
@@ -102,7 +102,7 @@ For an account opened on December 23, 2026, 90 days runs to about March 23, 2027
 
 ## The welcome bonus uses a different number
 
-A person who joins from Rakuten's own pages, with no referral, gets the welcome bonus terms instead: qualifying purchases totaling at least $25 within 90 days, with the same Amazon.com exclusion. On December 31, 2026 Rakuten's Best Buy store page showed that bonus as $10. The two cannot be combined; see [welcome bonus or referral bonus](/rakuten-welcome-bonus-vs-referral-bonus/).
+A person who joins from Rakuten's own pages, with no referral, gets the welcome bonus terms instead: qualifying purchases totaling at least $25 within 90 days, with the same Amazon.com exclusion. On January 1, 2027 Rakuten's Best Buy store page showed that bonus as $10. The two cannot be combined; see [welcome bonus or referral bonus](/rakuten-welcome-bonus-vs-referral-bonus/).
 
 How often each store rule appears, counted across 75 store pages on December 2 and 3, 2026, is in [what does not earn Rakuten cash back](/what-does-not-earn-rakuten-cash-back/).
 

@@ -1,13 +1,13 @@
 # Rakuten Pottery Barn cash back: does it work, and what works instead?
 
 Source: https://itsworththefee.com/rakuten-pottery-barn-cash-back-how-it-works/
-Rate read from Rakuten: 2026-12-31
+Rate read from Rakuten: 2027-01-01
 Facts checked: 2026-12-14
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On December 31, 2026, Rakuten's page for Pottery Barn showed no cash back (the same on all 38 days we read it since Nov 24). BeFrugal's page for Pottery Barn showed no cash back the same morning.
+On January 1, 2027, Rakuten's page for Pottery Barn showed no cash back (the same on all 39 days we read it since Nov 24).
 
-No. No cash back on any of 38 mornings read from November 24 to December 31, 2026. With no rate, a Pottery Barn order started from Rakuten earns $0; what does work is cash back at some other furniture stores, a discounted gift card, and the brand's own rewards program.
+No. No cash back on any of 39 mornings read from November 24, 2026 to January 1, 2027. With no rate, a Pottery Barn order started from Rakuten earns $0; what does work is cash back at some other furniture stores, a discounted gift card, and the brand's own rewards program.
 
 This page is information, not financial advice. Rakuten's listings change, so check the store page on the day you buy. For this morning's rates at stores that do pay, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
@@ -49,7 +49,7 @@ Rates were read from each store's Rakuten page or Rakuten's search results on No
 | Design Within Reach | 2% | None | Terms not read |
 | Wayfair | None | None | "No Cash Back"; see [Rakuten at Wayfair](/rakuten-wayfair-cash-back-how-it-works/) |
 
-Note the pattern at Crate and Barrel and CB2: the headline rate is for smaller items, and furniture earns less. On December 31, 2026, CB2 showed up to 2% and Crate & Barrel showed no cash back.
+Note the pattern at Crate and Barrel and CB2: the headline rate is for smaller items, and furniture earns less. On January 1, 2027, CB2 showed up to 2% and Crate & Barrel showed no cash back.
 
 ## What it comes to
 
@@ -99,18 +99,18 @@ CashbackMonitor, which compares portals, listed two offers for Pottery Barn in i
 
 ## Does a first order at Pottery Barn count toward Rakuten's $50 bonus?
 
-**No, not while Rakuten shows no cash back there.** Only orders that earn cash back count toward the $50 a new member has to spend within 90 days of joining, and Rakuten showed none at Pottery Barn on December 31, 2026. Other stores that paid on December 31, 2026: [Kohl's](/rakuten-kohls-cash-back-how-it-works/) (2%), [Macy's](/rakuten-macys-cash-back-how-it-works/) (2%) and [Target](/rakuten-target-cash-back-how-it-works/) (1%). One order there is enough if what you pay for items that earn cash back comes to $50 or more. Some things earn nothing there: at Target, groceries, electronics and toys. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
+**No, not while Rakuten shows no cash back there.** Only orders that earn cash back count toward the $50 a new member has to spend within 90 days of joining, and Rakuten showed none at Pottery Barn on January 1, 2027. Other stores that paid on January 1, 2027: [Macy's](/rakuten-macys-cash-back-how-it-works/) (up to 3%), [Kohl's](/rakuten-kohls-cash-back-how-it-works/) (2%) and [Target](/rakuten-target-cash-back-how-it-works/) (1%). One order there is enough if what you pay for items that earn cash back comes to $50 or more. Some things earn nothing there: at Target, groceries, electronics and toys. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
 
 ## Quick answers
 
 **Does Rakuten pay cash back at Pottery Barn?**
-No. No cash back on any of 38 mornings read from November 24 to December 31, 2026.
+No. No cash back on any of 39 mornings read from November 24, 2026 to January 1, 2027.
 
 **Does West Elm or Williams Sonoma pay instead?**
 No. Both Rakuten pages read "No Cash Back" the same day.
 
 **What did Crate and Barrel pay on furniture?**
-2.5% on November 28, 2026. Its headline "up to 4%" was for items outside the furniture section. On December 31, 2026, Crate & Barrel showed no cash back.
+2.5% on November 28, 2026. Its headline "up to 4%" was for items outside the furniture section. On January 1, 2027, Crate & Barrel showed no cash back.
 
 ## Not a Rakuten member yet
 

@@ -21,7 +21,7 @@ This page is information, not financial advice. The button on this page is this 
 
 ## Rakuten has two different $50 offers: which one you are looking at
 
-The referral link's row was read on January 1, 2027, the other two on December 31, 2026. All are real, they have different conditions, and a new member gets only one. People who ask whether "the $50" is real have often seen one and been told the conditions of the other.
+The referral link's row was read on January 1, 2027, the other two on January 1, 2027. All are real, they have different conditions, and a new member gets only one. People who ask whether "the $50" is real have often seen one and been told the conditions of the other.
 
 | Where you join | You get | What a new member must do |
 |---|---|---|
@@ -29,7 +29,7 @@ The referral link's row was read on January 1, 2027, the other two on December 3
 | Rakuten's own $50 page (rakuten.com/50) | $50 | Install Rakuten's browser extension, then make 3 qualifying purchases of $25 or more each (at least $75 of spending) in the first 30 days |
 | Rakuten's store pages, no referral | $10 | Qualifying purchases of at least $25 within 90 days of joining. No browser extension needed |
 
-Read December 23, 2026: Rakuten's help-center terms for its own $50 Cash Back Bonus say 3 qualifying purchases of $25 or more "within 45 days of sign up", with the browser extension installed and kept until the bonus is paid, while the rakuten.com/50 page, last read on December 31, 2026, says 30 days. If the two differ on the day you join, plan on the shorter one.
+Read December 23, 2026: Rakuten's help-center terms for its own $50 Cash Back Bonus say 3 qualifying purchases of $25 or more "within 45 days of sign up", with the browser extension installed and kept until the bonus is paid, while the rakuten.com/50 page, last read on January 1, 2027, says 30 days. If the two differ on the day you join, plan on the shorter one.
 
 Rakuten's terms for its own $50 offer say it is "Not combinable with other offers including the Referral Sign Up Bonus", so a new member gets one of the three, not two.
 
@@ -66,8 +66,8 @@ If the amount on the page you land on is different, that page is the one that ap
 Each of these comes from Rakuten's terms or help pages as read on December 23, 2026:
 
 - **Already a member.** The bonus is for people new to Rakuten, and the terms allow one account per person.
-- **Joined some other way.** The account was opened from Rakuten's own pages, not from a member's link or with a member's email on the join form. Rakuten's Best Buy store page offers a $10 welcome bonus in place of it (last read December 31, 2026).
-- **Purchases that earn no cash back.** Amazon.com orders are excluded by the terms. Most gift cards, excluded items, and orders placed by phone, chat or customer service earn nothing. At 179 stores, what you pay with a gift card earns nothing: [the list](/does-rakuten-cash-back-work-with-apple-pay-or-paypal/).
+- **Joined some other way.** The account was opened from Rakuten's own pages, not from a member's link or with a member's email on the join form. Rakuten's Best Buy store page offers a $10 welcome bonus in place of it (last read January 1, 2027).
+- **Purchases that earn no cash back.** Amazon.com orders are excluded by the terms. Most gift cards, excluded items, and orders placed by phone, chat or customer service earn nothing. At 178 stores, what you pay with a gift card earns nothing: [the list](/does-rakuten-cash-back-work-with-apple-pay-or-paypal/).
 - **Tracking was lost.** Rakuten's help page lists ad blockers, VPNs, declined cookies, other coupon extensions, coupon codes not listed on Rakuten, and checking out in a different tab.
 - **The order was returned, canceled or exchanged.**
 - **Under $50 of purchases, or after the 90 days.**
