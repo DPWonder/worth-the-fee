@@ -36,14 +36,14 @@ This page is information, not financial advice. The referral offer shown runs fr
 | How you join | A member's link, or the member's email entered on the join form | Rakuten's own site, app or extension, where the bonus is offered |
 | Purchases needed | At least {{rkbonus:spend}} that earn cash back | At least $25 that earn cash back or points |
 | Time limit | {{rkbonus:window}} from signing up | 90 days from signing up |
-| Amount shown | {{rkbonus:now}} on the referral page, read {{rkbonus:day}} | $10 on the Best Buy store page, read {{rkbonus:others}}; an extra 10% cash back, up to $50, on the home page, read December 23, 2026 |
+| Amount shown | {{rkbonus:now}} on the referral page, read {{rkbonus:day}} | $10 on the Best Buy store page, read {{rkbonus:others}}; an extra 10% cash back, up to $50, on the home page, read January 1, 2027 |
 | Other amounts seen | $30 after $30, in the referral page's share text (December 4, 2026) | $20 after $25, in the home page's text (December 10, 2026); 5,000 points after $25, on the American Express page (December 12, 2026) |
 | Amazon.com orders | Do not count | Do not count |
 | Combined with the other bonus | No | No |
 
 Rakuten's pages show more than one amount on the same day; which one a given new member is offered is not confirmed. Rakuten's referral FAQ says the new member gets "the bonus that was available on day of sign up."
 
-The 10% version is a separate offer, the Boost Bonus, capped at $50.00 in total; it runs 7 days from joining, as Rakuten's home page read on December 22, 2026.
+The 10% version is a separate offer, the Boost Bonus, capped at $50.00 in total; it runs 7 days from joining, as Rakuten's home page read on January 1, 2027.
 
 ## The steps
 
