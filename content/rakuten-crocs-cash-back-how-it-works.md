@@ -85,7 +85,7 @@ The posting line says cash back is added to the Rakuten account "today". Rakuten
 - You are buying in quantity to resell.
 - You are paying with a Crocs gift card.
 - You have a code from outside Rakuten that takes more off than the cash back gives.
-- You are counting on 9% later in the season. The page marks 3% as the earlier rate and promises nothing.
+- You are counting on 9% again. The page marks 3% as the earlier rate and promises nothing.
 
 ## Quick answers
 

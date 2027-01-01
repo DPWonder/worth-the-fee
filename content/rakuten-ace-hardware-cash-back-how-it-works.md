@@ -62,7 +62,7 @@ The page says cash back is added to the Rakuten account "in a few days". Payment
 - You are buying a gift card or paying with one.
 - A large share of the bill is delivery or assembly.
 - You have a coupon from the store's emails that is not on Rakuten and saves more than the cash back.
-- You are waiting for the 6% to hold. It is a raised rate, and none is promised.
+- You are waiting for a raised rate. None is promised.
 
 ## Quick answers
 

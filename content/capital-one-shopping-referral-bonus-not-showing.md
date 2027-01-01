@@ -9,7 +9,7 @@ checked: 2026-12-28
 
 Check the $10 purchase first. The offer terms read on December 28, 2026 ask a new user to spend at least $10 through Capital One Shopping, on purchases that earn Shopping Rewards, within 30 days of installing the extension (21 on an iPhone, to be safe). If that is done, it is mostly time: the bonus is added within 30 days after every requirement is met, so about one to two months after joining. The help center lists 8 reasons it may not arrive at all.
 
-This page is information, not financial advice. The button on this page is this site's own referral link. If you join through it and qualify, the person who runs this site also gets $80 in Capital One Shopping rewards. The offer is for first-time users; it does nothing for anyone who has had an account before.
+This page is information, not financial advice. This site's own referral link is switched off for now. When it is on and you join through it and qualify, the person who runs this site also gets $80 in Capital One Shopping rewards. The offer is for first-time users; it does nothing for anyone who has had an account before.
 
 ## First, count the days
 

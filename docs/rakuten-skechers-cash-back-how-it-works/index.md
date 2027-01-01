@@ -19,7 +19,7 @@ This page is information, not financial advice. Rates change daily, so check the
 | Rakuten's "was" label | None |
 | Rate by category | No category list |
 
-A "was" label appears when a rate has been raised above the store's base rate. This page has none, so 3% is the plain rate. The page listed the store's Black Friday sale at the same 3%. It showed 15% on Black Friday and 20% on Cyber Monday.
+A "was" label appears when a rate has been raised above the store's base rate. This page had none, so 3% was the plain rate. The page listed the store's Black Friday sale at the same 3%. It showed 15% on Black Friday and 20% on Cyber Monday.
 
 Rakuten's page gives one more figure: the average cash back earned per Skechers shopper was $11.37 as of the end of 2025. It does not say over what period.
 
@@ -78,7 +78,7 @@ The page says cash back is added to the Rakuten account "tomorrow", after the or
 - Your order is over $500. It earns nothing.
 - You are buying five or more of the same item, for a team or a workplace.
 - You are ordering from outside the U.S.
-- You plan to use the 20% email code. It may void the 3%, and 20% is the larger number.
+- You plan to use the 20% email code. It may void the cash back, and 20% is the larger number.
 - You are paying mostly with Skechers Plus rewards or a gift card.
 
 ## Does a first order at Skechers count toward Rakuten's $50 bonus?

@@ -67,7 +67,7 @@ The posting line says cash back is added to the Rakuten account "today". Payment
 
 - You are buying one of the seven excluded models, a limited release or a collaboration. Those earn nothing.
 - You are buying or paying with a gift card.
-- You have a verified 25% discount or another code that is not on Rakuten. It may void the cash back, and it is worth more than 9%.
+- You have a verified 25% discount or another code that is not on Rakuten. It may void the cash back, and 25% is the larger number.
 - You buy several pairs to resell.
 - You are counting on 9% for a later date. The usual rate shown is 3%.
 

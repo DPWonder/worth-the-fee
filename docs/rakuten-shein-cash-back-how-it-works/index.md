@@ -79,7 +79,7 @@ Temu, a similar marketplace, has different terms; see [Rakuten at Temu](/rakuten
 
 ## Who should skip it
 
-- You have a coupon code from another site that saves more than 6%. Only one code applies per order.
+- You have a coupon code from another site that saves more than the cash back. Only one code applies per order.
 - You plan to pay with SHEIN points or a gift card.
 - You are ordering from a country outside the list.
 - You are buying a gift card.

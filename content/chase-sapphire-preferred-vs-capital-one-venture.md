@@ -26,7 +26,7 @@ This page is information, not financial advice. Terms change, so check each issu
 | Airport lounges | None | None |
 | Foreign transaction fee | None | None |
 | Simple travel redemption | 1 cent a point in Chase Travel, more on Points Boost fares | 1 cent a mile against any travel purchase from the past 90 days |
-| Transfer partners | 14, including United, Southwest and Hyatt | 15+, including Flying Blue, Air Canada and Wyndham; JetBlue is the only US airline |
+| Transfer partners | 16, including United, Southwest and Hyatt | 15+, including Flying Blue, Air Canada and Wyndham; JetBlue is the only US airline |
 
 Hyatt transfers from the Preferred are now 4 Chase points to 3 Hyatt points. The other Chase partners are 1 to 1. Most Capital One partners are 1 to 1, with JetBlue at 5 to 3.
 

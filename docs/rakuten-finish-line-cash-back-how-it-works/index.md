@@ -37,7 +37,7 @@ This site reads Rakuten's store pages every morning. Finish Line was added to th
 | Dec 2 | 8% |
 | Dec 3 | 8%, "was 2%" |
 
-So the rate has come down from its Cyber Monday high of 15% but, on December 3, was still four times the 2% the page gives as its usual rate. The page did not say when 8% ends. The [rate changes today](/rakuten-cash-back-rate-changes-today/) page shows the morning a store drops.
+So the rate has come down from its Cyber Monday high of 15% but, on December 3, was still four times the 2% the page gives as its usual rate. The page did not say when 8% would end; it has since ended. The [rate changes today](/rakuten-cash-back-rate-changes-today/) page shows the morning a store drops.
 
 ## Finish Line against other shoe stores the same morning
 
@@ -78,11 +78,11 @@ Rakuten's terms on the Finish Line page list these, restated here in plain words
 - **The Finish Line app.** Orders placed in Finish Line's own app earn nothing. Rakuten tracks the trip from its own site, app or browser extension to Finish Line's website.
 - **Resale.** Orders Finish Line decides are for reselling earn nothing.
 
-A mixed cart is common: a pair of Jordans and a hoodie in one order. Only the hoodie would earn the 8%. Rakuten pays on what Finish Line reports as eligible, before tax and shipping.
+A mixed cart is common: a pair of Jordans and a hoodie in one order. Only the hoodie would earn cash back. Rakuten pays on what Finish Line reports as eligible, before tax and shipping.
 
 ## Coupon codes
 
-The page says codes that are not listed on Rakuten may void cash back, and suggests sticking to the codes Rakuten shows. On December 3 it listed one: $15 off an order of $150. A code from another site might be worth more than the cash back, or might cost you the whole 8%; the page does not say which codes Finish Line accepts for tracking.
+The page says codes that are not listed on Rakuten may void cash back, and suggests sticking to the codes Rakuten shows. On December 3 it listed one: $15 off an order of $150. A code from another site might be worth more than the cash back, or might cost you all of it; the page does not say which codes Finish Line accepts for tracking.
 
 ## What 8% comes to
 
@@ -105,14 +105,14 @@ Cash back is added to the Rakuten account within one week, as pending. Rakuten p
 
 ## In the store
 
-Rakuten's in-store cash back works only at stores that show an in-store offer on their Rakuten page. The Finish Line page read on December 3 showed none, so the 8% applies to online orders. How in-store offers work elsewhere is on [Rakuten in-store cash back](/rakuten-in-store-cash-back-how-it-works/).
+Rakuten's in-store cash back works only at stores that show an in-store offer on their Rakuten page. The Finish Line page read on December 3 showed none, so the cash back applies to online orders. How in-store offers work elsewhere is on [Rakuten in-store cash back](/rakuten-in-store-cash-back-how-it-works/).
 
 ## Who should skip it
 
 - You are buying a Jordan, a Dunk, a white Air Force 1 or a launch shoe.
 - You order through the Finish Line app and do not want to switch to the website.
 - You are paying mostly with Status points or a Finish Line gift card.
-- You have a code from outside Rakuten worth more than 8% of the order.
+- You have a code from outside Rakuten worth more than the cash back.
 
 ## Not a Rakuten member yet
 

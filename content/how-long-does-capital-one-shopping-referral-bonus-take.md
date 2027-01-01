@@ -7,11 +7,11 @@ cta: capitaloneshopping
 checked: 2026-12-28
 ---
 
-About one to two months from the day you join. By the offer terms read on December 28, 2026, a new user has 30 days from installing the extension to spend $10, and the bonus is added within 30 days after every requirement is met. Someone who joins and installs the extension on December 28, 2026 has until January 27, 2027 for the purchase, and the 30 days after that end on February 26, 2027. On an iPhone, plan on 21 days for the purchase, so January 13, 2027: the App Store listing, read December 28, 2026, says 21.
+About one to two months from the day you join. By the offer terms read on December 28, 2026, a new user has 30 days from installing the extension to spend $10, and the bonus is added within 30 days after every requirement is met. Someone who joins and installs the extension on December 28, 2026 has until January 27, 2027 for the purchase, and the 30 days after that end on February 26, 2027. On an iPhone, plan on 21 days for the purchase, so January 18, 2027: the App Store listing, read December 28, 2026, says 21.
 
 The first of those clocks is the one to watch. The $10 purchase has to fall inside the 30 days, or 21 on an iPhone, so a person who waits for the bonus without buying anything loses it.
 
-This page is information, not financial advice. The button on this page is this site's own referral link. If you join through it and qualify, the person who runs this site also gets $80 in Capital One Shopping rewards. The offer is for first-time users; it does nothing for anyone who has had an account before.
+This page is information, not financial advice. This site's own referral link is switched off for now. When it is on and you join through it and qualify, the person who runs this site also gets $80 in Capital One Shopping rewards. The offer is for first-time users; it does nothing for anyone who has had an account before.
 
 ## The timeline, from Capital One Shopping's own pages
 
@@ -22,7 +22,7 @@ The steps come from the offer terms on a member's invite page and from the refer
 | Create the account through the link | Day 0 | Offer terms | December 28, 2026 |
 | Install the extension, on a computer or a phone, with full permissions | Within 7 days of creating the account | Offer terms | By January 4, 2027 |
 | Verify the email address: open one of its messages and press a link in it | No deadline stated | A member's invite page and the offer terms; the help center also asks for a unique phone number | Not stated |
-| Spend at least $10, before tax and shipping, on purchases that earn Shopping Rewards | Within 30 days of installing the extension (21 on an iPhone, to be safe) | Offer terms | By January 27, 2027 (January 13 on an iPhone), if installed on day 0 |
+| Spend at least $10, before tax and shipping, on purchases that earn Shopping Rewards | Within 30 days of installing the extension (21 on an iPhone, to be safe) | Offer terms | By January 27, 2027 (January 18 on an iPhone), if installed on day 0 |
 | Payout review | At the end of the 30-day qualifying period | A member's referral page | About January 27, 2027 |
 | Bonus added to the account | Within 30 days after all requirements are met | Offer terms and help center | By February 26, 2027 |
 | Gift card order confirmed by email | 24 to 72 business hours after you redeem | Help center | Not stated |

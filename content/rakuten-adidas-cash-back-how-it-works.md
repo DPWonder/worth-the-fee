@@ -77,7 +77,7 @@ The Adidas page says cash back is added to a Rakuten account the next day. It th
 
 - You buy collaborations. The named ones are excluded.
 - You buy through the Confirmed app.
-- You have a student or hero discount code worth more than the cash back. On a $100 order, 15% off is $15 and 6% back is $6.
+- You have a student or hero discount code worth more than the cash back. On a $100 order, 15% off is $15 and 4% back is $4.
 - You are buying an Adidas gift card. It earns nothing; what happens to an order paid with one, the terms do not say.
 - You buy 10 or more of one item, or buy to resell.
 
@@ -87,7 +87,7 @@ The Adidas page says cash back is added to a Rakuten account the next day. It th
 {{Rate:Adidas}} on {{rateday:Adidas}}. {{since:Adidas}}
 
 **Do Sambas earn cash back?**
-Yes, at 2% on that date. Samba, Gazelle, Spezial and EVO SL were held at 2% while other items earned 6%.
+Yes, at 2%. Samba, Gazelle, Spezial and EVO SL were held at 2% also while other items earned 6%.
 
 **Can I use an Adidas promo code and still get cash back?**
 The terms say codes not listed on Rakuten may void cash back. Codes shown on Rakuten are the safe ones.

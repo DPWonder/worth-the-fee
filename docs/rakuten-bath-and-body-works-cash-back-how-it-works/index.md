@@ -78,7 +78,7 @@ The rewards on the card you pay with are separate and are earned either way; see
 
 - Anyone starting a Bath & Body Works order from Rakuten for cash back. There is none to earn.
 - Anyone reading a rate on the store's Black Friday page as the store's own. Those rates are for other stores.
-- Anyone waiting for Cyber Monday for a rate here. None is promised.
+- Anyone waiting for a raised rate here. None is promised.
 - Shoppers who only want this store's own scents. Another store's rate does not help if it does not sell them.
 
 ## Does a first order at Bath & Body Works count toward Rakuten's $50 bonus?

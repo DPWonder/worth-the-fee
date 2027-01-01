@@ -55,6 +55,7 @@ import extras_button
 import extras_amexback
 import extras_firstorder
 import extras_lastday
+import extras_linkmonth
 import extras_firstscreen
 import extras_glance
 import extras_old
@@ -1771,9 +1772,10 @@ def top_for(store, rate, day):
     of = {i: r for r, items in li[1] for i in items}
     got = [(of.get(ITEM_NAMES.get(i, i)), words) for i, words in TOP_FOR[store]]
     top, rest = got[0], [(r, w) for r, w in got[1:] if r and r.endswith("%") and r != got[0][0]]
+    like = [w for r, w in got[1:] if r == top[0]]   # Samsung's 2% is for phones too, not for appliances alone (owner 2027-01-01)
     if not top[0] or not rest or _pct(top[0]) != _pct(rate):
         return ""
-    return f"The {top[0]} is for {top[1]}; " + ", ".join(f"{w} {'earn ' if n == 0 else ''}{r}" for n, (r, w) in enumerate(rest)) + "."
+    return f"The {top[0]} is for {' and '.join([', '.join([top[1]] + like[:-1])] + like[-1:])}; " + ", ".join(f"{w} {'earn ' if n == 0 else ''}{r}" for n, (r, w) in enumerate(rest)) + "."
 
 
 def store_today(pg):
@@ -7108,6 +7110,7 @@ b.addEventListener('click',function(){{try{{localStorage.setItem('wtf_noga','1')
     print(f"Other cards behind the Amex link: {extras_amexback.place()}")
     print(f"The last day, kept by the reader: {extras_lastday.place()}")
     print(f"First order: {extras_firstorder.place()}")   # last: it only adds one script to pages that carry a Rakuten button
+    print(f"Links that name a month say their page's month: {extras_linkmonth.place(OUT)}")
     print(f"In Spanish: {extras_spanish.place(spanish)}")   # after every step that adds a box to all pages: its boxes are its own
     # the pages whose built HTML differs from the copy last published: the only ones search engines are told about
     changed = [u for u, _ in urls if before.get(u + "index.html") != _blob_id((OUT / u / "index.html").read_bytes())]

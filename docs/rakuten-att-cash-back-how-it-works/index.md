@@ -56,7 +56,7 @@ The page does not fully agree with itself here. Its posting line says cash back 
 
 | Situation | Earns? |
 |---|---|
-| New fiber internet subscriber, service active 60 days, bill paid | Yes, $150 that day |
+| New fiber internet subscriber, service active 60 days, bill paid | Yes, $150 on November 25, 2026 |
 | New copper internet subscriber | Yes, $5 that day |
 | Existing internet subscriber changing plans | No; new subscribers only |
 | Second order by the same member | No; one per member |

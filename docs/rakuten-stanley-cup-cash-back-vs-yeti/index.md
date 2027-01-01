@@ -8,7 +8,7 @@ Yes. On January 1, 2027, Stanley 1913's page on Rakuten showed 2% cash back. It 
 
 Headline rates in the reading of January 1, 2027: Stanley 2% (10% on December 7). The rest of this page is as checked on December 7, 2026.
 
-This page is information, not financial advice. A raised rate like Stanley's can end on any day, so the store's Rakuten page on the day you buy is the one that counts. Today's readings for every tracked store are on [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
+This page is information, not financial advice. A raised rate can end on any day, so the store's Rakuten page on the day you buy is the one that counts. Today's readings for every tracked store are on [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
 ## The readings
 

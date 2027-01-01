@@ -31,7 +31,7 @@ The typical raise went from {{raise:from}} to {{raise:to}}. The bigger ones were
 
 {{raise:waves}}
 
-The Monday waves were one-day events. On November 30, Cyber Monday, Rakuten's sale page showed 15% at more than 600 stores; on December 7 and on December 14, Green Monday, its promotions page was headed "10% Cash Back stores". A day later most of those rates were gone. On Monday, December 21, there was no such event and 2 of 490 stores went up. The Friday and Saturday waves belong to "Triple Cash Back", which ran for several days. The number of stores read grew from about 70 in November to about 490 from December 4 on, so compare the shares, not the counts.
+The Monday waves were one-day events. On November 30, Cyber Monday, Rakuten's sale page showed 15% at more than 600 stores; on December 7 and on December 14, Green Monday, its promotions page was headed "10% Cash Back stores". A day later most of those rates were gone. On Monday, December 21, there was no such event and 2 of 490 stores went up. The wave of Friday, December 11, belongs to "Triple Cash Back", which ran for several days. The number of stores read grew from about 70 in November to about 490 from December 4 on, so compare the shares, not the counts.
 
 ## A missed rate often comes back, but not always as high
 

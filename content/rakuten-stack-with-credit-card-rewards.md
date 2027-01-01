@@ -34,7 +34,7 @@ Rakuten is paid by the store for sending you there, and shares part of that with
 
 Discover names no store, and this site found no source that confirms Macy's, Kohl's or Lowe's: ask before a large order. Order online, because a Discover card cannot be linked for Rakuten's in-store cash back.
 
-What a cash back site adds for a new member, beside the card's 5%:
+What a cash back site adds for a new member on a $100 order, beside the card's 5%:
 
 {{earnboth:100|Macy's, most items=Macy's|Kohl's=Kohl's|Lowe's=Lowe's}}
 

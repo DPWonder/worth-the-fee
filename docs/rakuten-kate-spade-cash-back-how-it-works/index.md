@@ -64,7 +64,7 @@ Kate Spade Outlet is a separate store on Rakuten with its own page. On November 
 - You are buying three or more items. As one order, it earns nothing.
 - You found a better code somewhere other than Rakuten. Using it voids the cash back, so compare the two sums first.
 - You are paying with a gift card balance from somewhere other than this checkout; gift card purchases do not earn.
-- You would not buy the item without the 20%. Four fifths of the price is still spent.
+- You would not buy the item without the cash back. Most of the price is still spent.
 
 Not a member yet? Read [is Rakuten free](/is-rakuten-free/), [how Rakuten works, step by step](/how-does-rakuten-work-step-by-step/) and [what the sign-up bonus asks you to spend](/rakuten-50-bonus-how-it-works/) first.
 

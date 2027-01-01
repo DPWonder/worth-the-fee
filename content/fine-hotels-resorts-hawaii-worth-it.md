@@ -1,7 +1,7 @@
 ---
 title: Is booking a Hawaii resort through Amex Fine Hotels + Resorts worth it?
 slug: fine-hotels-resorts-hawaii-worth-it
-description: Often yes for a one- to three-night stay at a resort you already chose, if the rate matches the hotel's. On longer stays the fixed perks matter less.
+description: Often yes for a two- or three-night stay at a resort you already chose, if the rate matches the hotel's. On longer stays the fixed perks matter less.
 topic: trips
 cta: amex
 checked: 2026-11-20

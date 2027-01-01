@@ -35,7 +35,7 @@ This site added Budget to its morning reading on November 29.
 | Dec 3 | 2.5% |
 | Dec 4 to 23 | 5% every morning |
 
-Budget did not rise for Cyber Monday; the rise came on December 4, the same morning Avis rose from 2.5% to 5%. Avis and Budget belong to the same company, Avis Budget Group, and their Rakuten pages moved together that day. Rakuten's page did not say when 5% ends. Each morning's figure shows on [Rakuten rate changes today](/rakuten-cash-back-rate-changes-today/), and the full record on the [rate history](/rakuten-rate-history/) page.
+Budget did not rise for Cyber Monday; the rise came on December 4, the same morning Avis rose from 2.5% to 5%. Avis and Budget belong to the same company, Avis Budget Group, and their Rakuten pages moved together that day. Rakuten's page did not say when 5% would end; it was 2.5% again on January 1, 2027. Each morning's figure shows on [Rakuten rate changes today](/rakuten-cash-back-rate-changes-today/), and the full record on the [rate history](/rakuten-rate-history/) page.
 
 ## Car rental companies on Rakuten, read January 1, 2027
 

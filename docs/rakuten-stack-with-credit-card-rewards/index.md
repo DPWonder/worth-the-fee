@@ -31,7 +31,7 @@ Yes, on an online order, as long as Discover counts the store. From January 1 to
 
 Discover names no store, and this site found no source that confirms Macy's, Kohl's or Lowe's: ask before a large order. Order online, because a Discover card cannot be linked for Rakuten's in-store cash back.
 
-What a cash back site adds for a new member, beside the card's 5%:
+What a cash back site adds for a new member on a $100 order, beside the card's 5%:
 
 | At the rates of January 1 | A new Rakuten member gets | A new BeFrugal member gets |
 |---|---|---|

@@ -49,7 +49,7 @@ These are this site's own readings. The same 170 stores have been read every mor
 | Saturday, December 5 | 170 | 7 | 35 |
 | Sunday, December 6 | 170 | 9 | 37 |
 
-So the holiday peak ended on December 1, and since then a smaller group of stores has been raised each day, growing from 26 to 37 stores at 5% or more over the week. Across all 503 stores read on December 6, 22 were at 10% or more and the middle rate was 2%. What Rakuten showed on Super Saturday itself is at the top of this page.
+So the Cyber Monday peak ended on December 1, and from then to December 6 a smaller group of stores was raised each day, growing from 26 to 37 stores at 5% or more. Across all 503 stores read on December 6, 22 were at 10% or more and the middle rate was 2%. What Rakuten showed on Super Saturday itself is at the top of this page.
 
 ## Gifts that do not need your shipping date: rates on December 6
 
@@ -100,7 +100,7 @@ Rakuten's help center says online cash back typically takes 3 to 14 weeks to be 
 
 ## New to Rakuten?
 
-A new member who joins through a referral link and spends the amount the offer states gets the sign-up bonus Rakuten's terms describe; one Super Saturday order can count toward it if it earns cash back. See [what counts toward the Rakuten bonus](/rakuten-bonus-qualifying-purchase-what-counts/), [is Rakuten free](/is-rakuten-free/) and [the Rakuten sign-up bonus in December](/rakuten-sign-up-bonus-december-2026/).
+A new member who joins through a referral link and spends the amount the offer states gets the sign-up bonus Rakuten's terms describe; an order counts toward it only if it earns cash back. See [what counts toward the Rakuten bonus](/rakuten-bonus-qualifying-purchase-what-counts/), [is Rakuten free](/is-rakuten-free/) and [the Rakuten sign-up bonus in January](/rakuten-sign-up-bonus-december-2026/).
 
 ## Quick answers
 

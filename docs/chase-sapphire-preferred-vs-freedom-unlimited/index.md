@@ -22,7 +22,7 @@ This page is information, not financial advice. Terms change, so check Chase's p
 | Yearly credit | Up to $100 on Chase Travel hotels | None |
 | Foreign transaction fee | None | 3% |
 | Airport lounges | None | None |
-| Transfer partners | 14 airline and hotel programs | None when held alone |
+| Transfer partners | 16 airline and hotel programs | None when held alone |
 | Value of a point | 1 cent as cash; up to 1.5 cents on Points Boost bookings (some sources report 1.75); more through some partners | 1 cent as cash |
 | Trip cancellation cover | Up to $10,000 per traveler | Up to $1,500 per traveler (one source) |
 | Rental car cover | Primary | Not confirmed |
@@ -44,7 +44,7 @@ Take a household that puts $20,000 a year on one card: $4,000 dining, $2,000 tra
 
 Taken as cash, the Freedom Unlimited is ahead by $155. For the Preferred to draw level, its 30,000 points have to be worth $455, which is about 1.5 cents each.
 
-Now add the hotel credit. A reader who books one hotel a year through Chase Travel gets up to $100 back, which leaves the Preferred $5 short on fees. Its points then need to be worth about 1.2 cents each to match. Points Boost bookings and transfers to partners can reach that. Cash cannot.
+Now add the hotel credit. A reader who books one hotel a year through Chase Travel gets up to $100 back, which leaves the Preferred $5 ahead after its $95 fee. Its points then need to be worth about 1.2 cents each to match. Points Boost bookings and transfers to partners can reach that. Cash cannot.
 
 If part of the "everything else" is gas, streaming or online grocery, the Preferred earns 3x there and the gap narrows.
 

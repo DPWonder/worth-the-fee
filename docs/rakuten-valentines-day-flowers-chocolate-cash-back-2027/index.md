@@ -8,7 +8,7 @@ Valentine's Day 2027 is Sunday, February 14. On January 1, 2027 Rakuten showed 1
 
 Headline rates in the reading of January 1, 2027: Teleflora 15% (25% on December 22), ProFlowers 15%. The rest of this page is as checked on December 22, 2026.
 
-This page is information, not financial advice. These are December readings; February rates will differ, and the rate on the store's Rakuten page when you start the trip is the one that counts. Today's readings for every tracked store are on [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
+This page is information, not financial advice. These are readings of December and January; February rates will differ, and the rate on the store's Rakuten page when you start the trip is the one that counts. Today's readings for every tracked store are on [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
 ## The readings
 
@@ -59,7 +59,7 @@ The flower sites' high rates come with the strictest code rules: at Teleflora, u
 - You found a coupon worth more than the cash back. At Teleflora you get one or the other.
 - You need the money soon. Cash back is paid quarterly; see [when Rakuten pays](/rakuten-when-do-you-get-paid/).
 
-Other gifts: [jewelry](/rakuten-jewelry-cash-back-kay-zales-pandora/), [Dyson Airwrap](/rakuten-dyson-airwrap-cash-back-which-store/), [AirPods and Apple gifts](/rakuten-cash-back-on-airpods-ipad-apple-gifts/). Before then: [Christmas cash back](/rakuten-christmas-cash-back-2026/).
+Other gifts: [jewelry](/rakuten-jewelry-cash-back-kay-zales-pandora/), [Dyson Airwrap](/rakuten-dyson-airwrap-cash-back-which-store/), [AirPods and Apple gifts](/rakuten-cash-back-on-airpods-ipad-apple-gifts/).
 
 ## Quick answers
 

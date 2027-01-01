@@ -7,7 +7,7 @@ cta: rakuten
 checked: 2026-11-29
 ---
 
-On the morning of November 29, 2026, Rakuten showed 15% cash back at Petco (online) and at PetSmart, and 12% at Chewy, each against a usual 2%. None of the three was at its highest of the week: Petco showed 25% on Black Friday and the day after, PetSmart 20% on Black Friday, while Chewy's 12% is the highest this site has read for it.
+On the morning of November 29, 2026, Rakuten showed 15% cash back at Petco (online) and at PetSmart, and 12% at Chewy, each against a usual 2%. None of the three was at its highest of the week: Petco showed 25% on Black Friday and the day after, PetSmart 20% on Black Friday, while Chewy's 12% was the highest this site had read for it until then.
 
 This page is information, not financial advice. Rates change daily and can differ by member, so the rate on the store's Rakuten page when you activate is the one that counts. This morning's readings for every tracked store are on [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
@@ -66,7 +66,7 @@ For the full terms of each store, see [Rakuten at Chewy](/rakuten-chewy-cash-bac
 
 ## Were the rates of November 29 high ones?
 
-For Chewy, yes by this site's record: 12% was the highest of the six readings. For Petco and PetSmart, no: each paid more on an earlier day in the same week. Whether a past rate returns is not confirmed, and Rakuten publishes no schedule. The page [which stores are at their highest rate today](/rakuten-stores-at-highest-rate-today/) makes the same comparison for every tracked store each morning, and [when Rakuten rates change](/when-do-rakuten-cash-back-rates-change/) shows on which days most of them moved.
+For Chewy, yes by this site's record: 12% was the highest of the six readings; the next morning, Cyber Monday, it showed 15%. For Petco and PetSmart, no: each paid more on an earlier day in the same week. Whether a past rate returns is not confirmed, and Rakuten publishes no schedule. The page [which stores are at their highest rate today](/rakuten-stores-at-highest-rate-today/) makes the same comparison for every tracked store each morning, and [when Rakuten rates change](/when-do-rakuten-cash-back-rates-change/) shows on which days most of them moved.
 
 ## Who should skip it
 

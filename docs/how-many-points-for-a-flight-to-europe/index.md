@@ -4,7 +4,7 @@ Source: https://itsworththefee.com/how-many-points-for-a-flight-to-europe/
 Facts checked: 2026-11-20
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-Through airline partners, a round trip from the US to Europe starts at about 12,000 to 55,000 Amex or Chase points in economy and about 81,000 to 120,000 in business class, at each program's lowest published price. Taxes and surcharges run from about $100 to more than $1,000 on top, and the low prices are not offered on every date.
+Through airline partners, a round trip from the US to Europe starts at about 12,000 to 55,000 Amex or Chase points in economy and about 58,000 to 120,000 in business class, at each program's lowest published price. Taxes and surcharges run from about $100 to more than $1,000 on top, and the low prices are not offered on every date.
 
 This page is information, not financial advice.
 
@@ -67,7 +67,7 @@ Which programs take which points: [Amex partners](/amex-transfer-partners-which-
 Virgin Atlantic to London, from 6,000 points each way from the East Coast, plus taxes near $160 out and more coming back.
 
 **How many points for business class to Europe?**
-From about 81,000 round trip on Iberia off-peak to 120,000 on Flying Blue, plus fees. Most other programs charge more.
+From about 58,000 round trip on Virgin Atlantic, with about $1,400 in surcharges, and 81,000 on Iberia off-peak to 120,000 on Flying Blue, plus fees. Most other programs charge more.
 
 **Can Chase points book ANA awards?**
 Not through ANA Mileage Club, which takes Amex points only. Chase points reach Europe through Flying Blue, Virgin Atlantic, Avios programs, Aeroplan and United.

@@ -8,11 +8,11 @@ Yes, Capital One Shopping is worth it if you shop online and would use gift card
 
 On this site's own readings of December 13, 2026, Capital One Shopping's headline rate was higher than Rakuten's at 11 of the 86 stores listed on both with a percentage rate, equal at 13 and lower at 62. So it is worth adding for the stores where it wins, not as a replacement for Rakuten everywhere. The store-by-store table is on [Rakuten vs Capital One Shopping, store by store](/rakuten-vs-capital-one-shopping-rates-today/).
 
-What a new member gets: through a member's referral link, $80 in Shopping Rewards, not cash. The offer terms, read December 21, 2026, ask you to install the extension within 7 days and spend at least $10 within 30 days of installing it. The link is on [the Capital One Shopping referral link, December 2026](/capital-one-shopping-referral-link-december-2026/).
+What a new member gets: through a member's referral link, $80 in Shopping Rewards, not cash. The offer terms, read December 21, 2026, ask you to install the extension within 7 days and spend at least $10 within 30 days of installing it. This site's own link is switched off for now; what it gives is on [the Capital One Shopping referral link, December 2026](/capital-one-shopping-referral-link-december-2026/).
 
 Joining without a link is a different offer: read December 6, 2026, Capital One Shopping's home page showed no bonus for joining, while a referral link showed $80. The two are side by side on [referral link or signing up directly](/capital-one-shopping-referral-link-vs-signing-up-directly/).
 
-This page is information, not financial advice. The button on this page is this site's own referral link; if you join through it and qualify, the person who runs this site also gets Capital One Shopping rewards. That is a reason to check the claims here against the sources listed at the bottom.
+This page is information, not financial advice. This site's own referral link is switched off for now. When it is on and you join through it and qualify, the person who runs this site also gets Capital One Shopping rewards. That is a reason to check the claims here against the sources listed at the bottom.
 
 ## Who it suits, and who should skip it
 

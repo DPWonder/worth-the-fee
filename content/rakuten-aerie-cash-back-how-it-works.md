@@ -11,7 +11,7 @@ checked: 2026-12-21
 
 This page is information, not financial advice. Rates change daily, so check Aerie's page on Rakuten on the day you shop. For this morning's headline rate here and at other stores, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
-## Every reading this site has for Aerie
+## Aerie readings, December 2 to 21, 2026
 
 | Date read | Rakuten rate at Aerie | $60 eligible order earns | $100 eligible order earns |
 |---|---|---|---|

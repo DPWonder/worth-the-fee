@@ -17,7 +17,7 @@ This page is information, not financial advice. Rates change daily, so check the
 |---|---|---|
 | November 21, 2026 | 4% | 2% |
 
-"Was" is Rakuten's own label for the store's usual rate. The page does not say when the rate was raised or when it ends. No category table was seen in the part of the page that loaded, so one rate appears to cover all eligible items. Rakuten's terms say rates can vary by member.
+"Was" is Rakuten's own label for the store's usual rate. The page did not say when the rate was raised; the raise has since ended. No category table was seen in the part of the page that loaded, so one rate appears to cover all eligible items. Rakuten's terms say rates can vary by member.
 
 ## What is excluded
 

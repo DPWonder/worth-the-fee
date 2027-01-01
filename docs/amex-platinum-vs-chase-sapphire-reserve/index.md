@@ -51,7 +51,7 @@ To reach $895 a reader has to add up credits they would have paid cash for anywa
 | Uber Cash | $200 | A US ride or Uber Eats order every month |
 | Airline fees | $200 | Bag or seat fees on one airline picked in advance |
 
-The hotel credit plus any two of the others passes $895 on paper. Without the hotel credit it takes four of them. The page on [what the Platinum credits are worth](/amex-platinum-credits-real-value/) has the full list.
+The hotel credit plus any two of the others passes $895 on paper. Without the hotel credit it takes at least three of them. The page on [what the Platinum credits are worth](/amex-platinum-credits-real-value/) has the full list.
 
 ## Which spending pattern favors which card
 

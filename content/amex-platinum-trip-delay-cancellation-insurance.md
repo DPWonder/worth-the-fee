@@ -1,7 +1,7 @@
 ---
 title: What travel insurance does the Amex Platinum include, and what does it leave out?
 slug: amex-platinum-trip-delay-cancellation-insurance
-description: Amex Platinum covers trip delay up to $500, trip cancellation up to $10,000 and lost bags up to $3,000 a person. It does not pay medical bills.
+description: Amex Platinum covers trip delay up to $500, trip cancellation up to $10,000 and bags up to $3,000 a person ($2,000 if checked). It does not pay medical bills.
 topic: amex
 cta: amex
 checked: 2026-11-21

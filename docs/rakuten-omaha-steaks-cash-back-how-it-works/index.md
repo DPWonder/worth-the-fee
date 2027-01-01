@@ -36,7 +36,7 @@ This site added Omaha Steaks to its morning reading on December 2.
 | Dec 3, about 11:50 AM Pacific | 10%, "was 4%" |
 | Dec 4, 5 AM Pacific | 10%, "was 4%" (page re-read about 6:30 AM: 10%, terms unchanged) |
 
-The page did not say when 10% ends. The morning reading on [rate changes today](/rakuten-cash-back-rate-changes-today/) shows the next day's rate, so a drop back to 4% would show there.
+That 10% has since ended. Each morning's changes are on [rate changes today](/rakuten-cash-back-rate-changes-today/).
 
 ## What 10% comes to on the gift boxes shown
 
@@ -95,7 +95,7 @@ Stores at their highest reading are on [Rakuten stores at their highest rate tod
 
 ## What earns nothing
 
-The terms on the Omaha Steaks page list one exclusion, restated here: buying a gift card earns no cash back, and neither does paying with one. That matters in December, because an Omaha Steaks gift card is itself a common present. If you are giving one, the order earns nothing; if you are spending one, the terms do not say whether the rest of the order earns.
+The terms on the Omaha Steaks page list one exclusion, restated here: buying a gift card earns no cash back, and neither does paying with one. That matters, because an Omaha Steaks gift card is itself a common present. If you are giving one, the order earns nothing; if you are spending one, the terms do not say whether the rest of the order earns.
 
 The page lists no coupon-code warning, unlike many store pages, and gives no time limit for reporting missing cash back. If an order does not show up, see [what to do when cash back did not track](/rakuten-missing-cash-back-what-to-do/).
 

@@ -16,7 +16,7 @@ This page is information, not financial advice. The buttons on this page are thi
 
 If yours is version 19.99.0, this is not an outage, and installing that version again will not bring the codes back. Mozilla's add-on data, read for us on December 30, 2026, shows that version as uploaded on December 14, with the release note "Final version", and approved at 2:01 AM Pacific on December 30. It has no permission for any website, so it cannot look for a code or cash back in a shop. It is 19 kB; the one before it was 3.2 MB.
 
-- **Why it changed by itself:** Firefox looks for new versions of extensions every 24 hours unless you changed that. Yours may still be the old one for a day.
+- **Why it changed by itself:** Firefox looks for new versions of extensions every 24 hours unless you changed that. If yours is still the old one, Firefox has not looked yet.
 - **Which one you have:** type about:addons in the address bar, choose Extensions, and click Honey to see its version number.
 - **What still works:** your account and points on Honey's website, in Firefox too, and the extension in Chrome, Safari, Edge and Opera.
 - **Honey gone from the list altogether?** We don't know whether the last version removes itself; an extension can do that without asking for a permission, by Mozilla's developer pages. Your account and points do not depend on it. At 2:29 AM Pacific on December 30 Honey's page in Mozilla's store was still open, with 243,440 daily users by Mozilla's count; that does not mean the extension still finds codes.

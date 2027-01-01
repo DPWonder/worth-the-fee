@@ -37,7 +37,7 @@ If you are declined, Chase must tell you why. The Points Guy notes you can call 
 | Earning | 5 points per dollar on Chase Travel; 3 on dining and some other categories; 2 on other travel; 1 elsewhere |
 | Hotel credit | Up to $100 per account year on hotel stays bought through Chase Travel |
 | Travel protections | Trip cancellation, trip delay, baggage and primary rental car cover |
-| Points | Worth 1 cent as cash; more on some Chase Travel bookings; transferable to 14 airline and hotel programs |
+| Points | Worth 1 cent as cash; more on some Chase Travel bookings; transferable to 16 airline and hotel programs |
 
 Welcome offers vary by applicant and change over time. The public offer checked on this date required $5,000 of purchases in the first 3 months. Only count an offer if that spending is already in your budget.
 

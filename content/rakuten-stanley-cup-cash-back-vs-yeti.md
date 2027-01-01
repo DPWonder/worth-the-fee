@@ -9,7 +9,7 @@ checked: 2026-12-07
 
 Yes. On {{rates_read}}, Stanley 1913's page on Rakuten showed {{rate:Stanley}} cash back. It stood at 2% on 20 of the 22 mornings this site read it from December 2 to 23, 2026, at 10% on Monday, December 7, and at 15% on Monday, December 14. A Quencher bought at stanley1913.com through Rakuten earns that day's rate, unless it is one of the collaborations or sale items Stanley's Rakuten terms leave out. YETI showed {{rate:Yeti}}.
 
-This page is information, not financial advice. A raised rate like Stanley's can end on any day, so the store's Rakuten page on the day you buy is the one that counts. Today's readings for every tracked store are on [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
+This page is information, not financial advice. A raised rate can end on any day, so the store's Rakuten page on the day you buy is the one that counts. Today's readings for every tracked store are on [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
 ## The readings
 

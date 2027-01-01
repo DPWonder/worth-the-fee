@@ -76,7 +76,7 @@ The posting line says cash back is added to the Rakuten account "today". Rakuten
 - You hold a 6-digit numeric code. Using it means no cash back on the order.
 - You are buying a gift card.
 - You are paying mainly for monogramming or gift wrap.
-- You expect a raised rate for the holiday weekend. None was shown, and none is promised.
+- You expect a raised rate for a holiday weekend. None was shown, and none is promised.
 - You buy in a J.Crew store. No in-store offer was seen.
 
 ## Does a first order at J.Crew count toward Rakuten's $50 bonus?

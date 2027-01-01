@@ -50,6 +50,7 @@
     if (is === open) return;
     open = is;
     $('bex-last').hidden = !is;
+    $('bex-over').textContent = is ? '' : $('bex-over').getAttribute('data-over');   /* not in the page's text before its day: a program that reads the text took it as said */
     $('bex-over').hidden = is;
   }
 

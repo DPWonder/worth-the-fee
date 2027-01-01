@@ -34,7 +34,7 @@ This site added Nautica to its 5 AM Pacific reading on December 3, so the record
 | Dec 3 | 2% |
 | Dec 4 | 4% |
 
-The page did not say when 4% ends. The next morning's figure will show on [Rakuten rate changes today](/rakuten-cash-back-rate-changes-today/), and the full record on the [rate history](/rakuten-rate-history/) page.
+That 4% has since ended. Each morning's changes are on [Rakuten rate changes today](/rakuten-cash-back-rate-changes-today/), and the full record on the [rate history](/rakuten-rate-history/) page.
 
 ## Nautica against other clothing brands the same morning
 
@@ -74,7 +74,7 @@ On a $150 cart the code saves $30 and the 4% adds $4.80, so $34.80 in all agains
 
 ### Clearance
 
-Clearance items show 4% on Rakuten's page, the same as full-price items, and the page lists no clearance exclusion. At "up to 70% off", a $60 item marked down to $18 earns $0.72 at 4%. The cash back is small on deep markdowns because it is a share of the price paid.
+On December 4, 2026, clearance items showed 4% on Rakuten's page, the same as full-price items, and the page listed no clearance exclusion. At "up to 70% off", a $60 item marked down to $18 earns $0.72 at 4%. The cash back is small on deep markdowns because it is a share of the price paid.
 
 ## Free shipping and the code thresholds
 
@@ -141,7 +141,7 @@ The rate read on January 1, 2027: 2%. Earlier in December 2026 it moved between 
 Rakuten's page lists only orders Nautica deems resale or bulk orders.
 
 **Can you use a Nautica code with Rakuten?**
-Rakuten's page lists a code for 15% off $100 or 20% off $150, shown at 4% cash back; cash back is figured on the price after the discount.
+On December 4, 2026, Rakuten's page listed a code for 15% off $100 or 20% off $150, shown at 4% cash back; cash back is figured on the price after the discount.
 
 ## Sources
 

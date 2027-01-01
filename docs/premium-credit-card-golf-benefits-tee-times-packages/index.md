@@ -15,7 +15,7 @@ This page is information, not financial advice.
 | Amex Platinum ($895) | Concierge takes golf requests | None on the US card | One 2026 ballot for a St Andrews package |
 | Chase Sapphire Reserve ($795) | Visa concierge; golf not named | Visa Infinite rate at Troon Privé clubs | None listed |
 | Capital One Venture X ($395) | Visa Infinite concierge; golf not named | Same Visa Infinite rate | None listed |
-| World Elite Mastercard | Concierge books TPC tee times | TPC benefit ran through December 31, 2026; not confirmed for 2027 | Listed on Priceless, sold by a tour operator |
+| World Elite Mastercard | Concierge booked TPC tee times through 2026 | TPC benefit ran through December 31, 2026; not confirmed for 2027 | Listed on Priceless, sold by a tour operator |
 
 ## Amex Platinum
 

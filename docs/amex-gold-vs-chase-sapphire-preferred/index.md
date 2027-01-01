@@ -21,7 +21,7 @@ This page is information, not financial advice. Terms change, so check each issu
 | Everything else | 1x | 1x |
 | Main credits | Up to $424 a year: dining $120, Uber Cash $120, Resy $100, Dunkin' $84 | Up to $100 a year on Chase Travel hotels |
 | Airport lounges | None | None |
-| Transfer partners | About 16 airlines, Delta included, plus Hilton, Marriott, Choice | 14, including United, Southwest and Hyatt |
+| Transfer partners | About 16 airlines, Delta included, plus Hilton, Marriott, Choice | 16, including United, Southwest and Hyatt |
 | Foreign transaction fee | None | None |
 
 Superstores and warehouse clubs do not count as supermarkets on the Gold. The Gold's credits all need enrollment and run monthly or by half-year.

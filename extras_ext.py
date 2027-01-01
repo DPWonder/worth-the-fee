@@ -114,6 +114,11 @@ _WORDS = {1: "one", 2: "two", 3: "three", 4: "four", 5: "five", 6: "six"}
 _KEPT = {}
 
 
+def over_now(o):
+    """The sentence that the last day has passed, only once it has: hidden words are read as said by programs that take the text of the page (owner 2027-01-01)."""
+    return f"The last day we read, {o['last']}, has passed. The amount and the day on the page you join from are the ones that count." if o["over"] else ""
+
+
 def offers():
     """Every amount and day the page names, as plain words, from where the site already keeps it."""
     if _KEPT:
@@ -301,7 +306,7 @@ def box(b, tips):
                     f'<p class="bexw"><strong>Without the extension: {o["now"]}.</strong> Join through a member\'s link and buy for {o["spend"]} within {o["window"]}. The button opens this offer.</p>'
                     f'<p>{_btn(b, "rakuten")}</p>{tips.get("tip", "")}'
                     + _rows(("Last day to join", f'<span id="bex-last"{" hidden" if o["over"] else ""}>{o["last"]}, 11:59 PM Pacific, through a member\'s link (read {o["linkday"]}).</span>'
-                                                 f'<span id="bex-over"{"" if o["over"] else " hidden"}>The last day we read, {o["last"]}, has passed. The amount and the day on the page you join from are the ones that count.</span>'
+                                                 f'<span id="bex-over"{"" if o["over"] else " hidden"} data-over="The last day we read, {o["last"]}, has passed. The amount and the day on the page you join from are the ones that count.">{over_now(o)}</span>'
                                                  f' <span class="needs">None stated on Rakuten\'s own page (read {o["rkday"]}).</span>'),
                             ("What it reads", reads("rk") + f" {page('rakuten-browser-extension-safe-privacy', 'What it collects, in full')}", "needs"),
                             ("When you may remove it", "Any time, if you joined through a member's link. From Rakuten's own page: only once the bonus is there.", "needs")), seen),

@@ -5,7 +5,7 @@ Rate read from Rakuten: 2027-01-01
 Facts checked: 2026-12-14
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On January 1, 2027, Rakuten's page for Samsung showed up to 2% cash back (up to 2 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the lowest of our 39 daily readings since Nov 24). The 2% is for home appliances; TVs earn 1%. BeFrugal's page for Samsung showed 7% cash back the same morning, for up to $120 of a new member's first order, then 2%.
+On January 1, 2027, Rakuten's page for Samsung showed up to 2% cash back (up to 2 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the lowest of our 39 daily readings since Nov 24). The 2% is for home appliances and phones; TVs earn 1%. BeFrugal's page for Samsung showed 7% cash back the same morning, for up to $120 of a new member's first order, then 2%.
 
 Yes. Cash back is paid only on the amount left after trade-in credit or Samsung Rewards, and Employee Perks orders, memory, Samsung Care+ and gift cards earn nothing. On 36 of 39 mornings read since November 24, 2026, the rate was higher than on January 1, 2027 (up to 2%): the highest was up to 6% (December 6, 2026), the most recent up to 3% (December 31, 2026).
 

@@ -42,8 +42,8 @@ This site reads the headline rate in the title of each store's Rakuten page once
 Three things stand out:
 
 - **Sixteen of 22 rose overnight.** Every store at 12% on November 29 was at 15% or 20% on November 30. adidas (already at up to 15%), Nike, Reebok, Vans, Famous Footwear and Converse did not move.
-- **Skechers is the only shoe store above 15%.** Its 20% is also its highest reading in seven days; it showed 3% on November 24.
-- **Nike is below the pack.** At 10%, a $120 pair earns $12.00 at Nike and $18.00 at 15% elsewhere, if the same pair is sold there at the same price.
+- **Skechers was the only shoe store above 15%.** Its 20% was also its highest reading in seven days; it showed 3% on November 24.
+- **Nike was below the pack.** At 10%, a $120 pair earns $12.00 at Nike and $18.00 at 15% elsewhere, if the same pair is sold there at the same price.
 
 ## The terms that change the sum
 

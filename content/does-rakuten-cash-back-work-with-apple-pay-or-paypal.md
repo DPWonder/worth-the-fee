@@ -1,14 +1,14 @@
 ---
 title: Does Rakuten cash back work with Apple Pay, PayPal or a gift card?
 slug: does-rakuten-cash-back-work-with-apple-pay-or-paypal
-description: "Paying with a gift card earns no Rakuten cash back at {{gift:n}} stores, Apple, Nike and Lowe's among them. PayPal usually works; so does Apple Pay, except at Kohl's."
+description: "Paying with a gift card earns no Rakuten cash back at {{gift:n}} stores, Apple and Lowe's among them. PayPal usually works; so does Apple Pay, except at Kohl's."
 topic: rakuten
 cta: rakuten
 checked: 2026-12-23
 checked_by: hand
 ---
 
-With PayPal or Apple Pay usually yes, with a gift card often not. What is paid with a gift card earns nothing at {{gift:n}} stores, Apple, Nike, Lowe's and Sam's Club among them, by their terms on Rakuten ({{gift:span}}). Two of 191 stores read exclude a quick way to pay by name: Kohl's (Apple Pay, Masterpass and Visa Checkout) and Temu (Cash App Pay on a phone, and One Click Pay). Rakuten's own blog says PayPal, Apple Pay, Shop Pay, Google Pay and Samsung Pay can open a new window or app that may interrupt tracking, so a wallet that is allowed can still leave the order unrecorded.
+With PayPal or Apple Pay usually yes, with a gift card often not. What is paid with a gift card earns nothing at {{gift:n}} stores, Apple, Best Buy, Lowe's and Sam's Club among them, by their terms on Rakuten ({{gift:span}}). Two of 191 stores read exclude a quick way to pay by name: Kohl's (Apple Pay, Masterpass and Visa Checkout) and Temu (Cash App Pay on a phone, and One Click Pay). Rakuten's own blog says PayPal, Apple Pay, Shop Pay, Google Pay and Samsung Pay can open a new window or app that may interrupt tracking, so a wallet that is allowed can still leave the order unrecorded.
 
 This page is information, not financial advice. Store terms change; read the store's Rakuten terms on the day you buy.
 

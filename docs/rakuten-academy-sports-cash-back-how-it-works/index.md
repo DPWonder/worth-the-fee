@@ -74,7 +74,7 @@ The posting line says cash back is added to the Rakuten account "tomorrow". Paym
 - Your cart is mostly clearance, sale or Hot Deals items. The terms say they earn nothing.
 - You are buying firearms, ammunition, firearm-related items or a gift card.
 - You live in Alaska, California, Hawaii or a U.S. territory. Academy does not ship there.
-- You are shopping Black Friday doorbusters and expect 2% on them. That is not confirmed.
+- You are shopping doorbusters and expect cash back on them. That is not confirmed.
 - You shop in an Academy store. The rate is for online orders.
 
 ## Does a first order at Academy Sports count toward Rakuten's $50 bonus?

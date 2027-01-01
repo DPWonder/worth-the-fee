@@ -53,7 +53,7 @@ Reports from November 2026 do not match each other:
 
 The Points Guy says the minimum was 714 points in November 2025 and 1 point before that. The offer shown in your own Amazon account is the only one that counts, and it must be activated first.
 
-When an offer applies, these sources suggest using only the minimum number of points. At 1,429 points you give up about $10 of points at the Amazon rate, or about $14 at the Amex Travel flight rate, to take up to $80 off.
+When an offer applies, these sources suggest using only the minimum number of points. In the offer that ran through December 31, 2026, 1,429 points meant giving up about $10 of points at the Amazon rate, or about $14 at the Amex Travel flight rate, to take up to $80 off.
 
 ## Does the order still earn points?
 

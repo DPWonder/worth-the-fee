@@ -22,7 +22,7 @@ This page is information, not financial advice. Terms change, so check each issu
 | Everything else | 1x | 2x |
 | Lounges | Sapphire Lounges, 1,300+ Priority Pass lounges, some Air Canada lounges | Capital One Lounges and Landings, 1,300+ Priority Pass lounges |
 | Lounge guests | Two free; extra guests $27 each | $45 per adult at Capital One Lounges, $35 at Priority Pass |
-| Transfer partners | 14, including United, Southwest and Hyatt at 1 to 1 | 15+; JetBlue is the only US airline, no Hyatt |
+| Transfer partners | 16, including United, Southwest and Hyatt at 1 to 1 | 15+; JetBlue is the only US airline, no Hyatt |
 
 Credit amounts are "up to" figures. The Reserve's dining and StubHub credits are split by half-year, and its Lyft and Peloton credits are monthly.
 
