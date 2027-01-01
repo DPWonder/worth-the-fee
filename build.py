@@ -21,6 +21,7 @@ import terms_seen
 import extras_payday
 import extras_spanish
 import extras_offers
+import extras_oldreads
 import extras_exclusions
 import extras_thresholds
 import extras_category
@@ -7160,6 +7161,7 @@ b.addEventListener('click',function(){{try{{localStorage.setItem('wtf_noga','1')
     print(f"Join box on the first phone screen: {extras_firstscreen.place()}")
     print(f"Join box that speaks to the order in hand: {extras_storeorder.place()}")
     print(f"Bonuses at a glance: {extras_glance.place()}")
+    print(f"Old readings folded away: {len(extras_oldreads.place())} pages")   # behind a line in the visitor's browser; not a word changes (owner 2027-01-01)
     print(f"A reason to join for each kind of reader: {extras_reasons.place()}")   # after the box of the order in hand, which it leaves alone
     print(f"Sent something back, what is left: {extras_return.place()}")   # after the boxes that look for their place beside the answer
     print(f"A way to pass the page on: {extras_passon.place()}")
