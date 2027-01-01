@@ -41,6 +41,17 @@ That is the main limit for a light user. The yearly figure is $200, but it is re
 | Only a December trip | $35 |
 | Never | $0 |
 
+## Uber Cash not showing on the 1st?
+
+Give it the whole first day of the month. Uber's terms, read January 1, 2027, say to call the number on the back of your card only if the Amex amount is not in your Uber Cash balance by 5 PM Hawaii time on the 1st. In winter that is 7 PM Pacific and 10 PM Eastern; in summer, one hour later on both clocks. By the same terms, these things hold it back:
+
+- The card was added through Apple Pay, PayPal or another wallet. It has to be in the Uber account itself.
+- The same card is in two Uber accounts. Only the first one it was added to gets the amount.
+- The card's number or expiry date changed and Uber still has the old one.
+- The card was added in the last 48 hours.
+
+Look in your Uber Cash balance, not on your card statement. In January it is $15; December's $35 was for that month only.
+
 ## Using it on Uber Eats
 
 For people who rarely ride, food is the practical use. A $15 piece may not cover a delivery order once fees and a tip are added, so expect to pay part of the bill yourself. The honest value is $15 off a meal you would have ordered anyway. If you would not have ordered, the credit made you spend money, not save it.

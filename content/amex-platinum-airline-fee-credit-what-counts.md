@@ -41,6 +41,15 @@ Sources do not agree on the current list.
 
 The six airlines both sources list are safe to assume. Amex says the list can change, so the selection screen in your own account is the final word.
 
+## Choosing or changing the airline for 2027
+
+- **You never chose one:** you can do it at any time, but fees charged before you chose do not count.
+- **You chose one before:** you can change it once a year, in January, online or by phone. That makes January 31, 2027 the last day by the rule.
+- **You do nothing:** last year's airline stays.
+- **You miss January:** some cardholders report that Amex changed it later by online chat, mostly when none of the year's credit was used. That is a favor, not a rule.
+
+A fee paid at the end of December that the airline dates January 1 or later uses 2027's $200. These rules are as two card sites gave them, read January 1, 2027 ([The Points Party](https://thepointsparty.com/articles/amex-platinum-airline-credit-guide), [Your Mileage May Vary](https://yourmileagemayvary.com/2026/12/13/amex-airline-fee-credit-before-it-expires/)); your own account has the last word.
+
 ## What counts
 
 The Points Guy and AwardWallet list these as generally eligible, when the airline charges them separately from the ticket:

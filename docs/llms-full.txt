@@ -4446,6 +4446,15 @@ Sources do not agree on the current list.
 
 The six airlines both sources list are safe to assume. Amex says the list can change, so the selection screen in your own account is the final word.
 
+## Choosing or changing the airline for 2027
+
+- **You never chose one:** you can do it at any time, but fees charged before you chose do not count.
+- **You chose one before:** you can change it once a year, in January, online or by phone. That makes January 31, 2027 the last day by the rule.
+- **You do nothing:** last year's airline stays.
+- **You miss January:** some cardholders report that Amex changed it later by online chat, mostly when none of the year's credit was used. That is a favor, not a rule.
+
+A fee paid at the end of December that the airline dates January 1 or later uses 2027's $200. These rules are as two card sites gave them, read January 1, 2027 ([The Points Party](https://thepointsparty.com/articles/amex-platinum-airline-credit-guide), [Your Mileage May Vary](https://yourmileagemayvary.com/2026/12/13/amex-airline-fee-credit-before-it-expires/)); your own account has the last word.
+
 ## What counts
 
 The Points Guy and AwardWallet list these as generally eligible, when the airline charges them separately from the ticket:
@@ -7063,6 +7072,17 @@ That is the main limit for a light user. The yearly figure is $200, but it is re
 | 6 months (not December) | $90 |
 | Only a December trip | $35 |
 | Never | $0 |
+
+## Uber Cash not showing on the 1st?
+
+Give it the whole first day of the month. Uber's terms, read January 1, 2027, say to call the number on the back of your card only if the Amex amount is not in your Uber Cash balance by 5 PM Hawaii time on the 1st. In winter that is 7 PM Pacific and 10 PM Eastern; in summer, one hour later on both clocks. By the same terms, these things hold it back:
+
+- The card was added through Apple Pay, PayPal or another wallet. It has to be in the Uber account itself.
+- The same card is in two Uber accounts. Only the first one it was added to gets the amount.
+- The card's number or expiry date changed and Uber still has the old one.
+- The card was added in the last 48 hours.
+
+Look in your Uber Cash balance, not on your card statement. In January it is $15; December's $35 was for that month only.
 
 ## Using it on Uber Eats
 
@@ -10617,6 +10637,12 @@ This page is information, not financial advice. No link on it pays this site. Th
 
 
 Tick a credit once you have used it. Ticks stay in your own browser and clear by themselves when the next period starts. Under each table you can put that card's last days into your calendar.
+
+## Three things to do in January
+
+- **Airline for the Platinum's $200.** If you already chose one, January is the one month in which Amex's rule lets you change it, online or by phone. Do nothing and last year's airline stays. If you never chose one, you can do it at any time, but fees charged before that do not count. [What the airline credit covers](/amex-platinum-airline-fee-credit-what-counts/).
+- **Uber Cash.** January's amount is $15 on the Platinum and $10 on the Gold; the Platinum's $35 was for December only. If it is missing, see [why Uber Cash may not show](/amex-platinum-uber-credit-worth-it/).
+- **Hotel credit.** Since January 1, 2027 a Fine Hotels + Resorts booking needs two nights to earn it, as The Hotel Collection already did.
 
 ## How fresh these days are
 
