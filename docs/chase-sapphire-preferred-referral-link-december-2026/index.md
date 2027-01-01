@@ -1,10 +1,10 @@
-# Chase Sapphire Preferred referral link, December 2026: 75,000 points
+# Chase Sapphire Preferred referral link, January 2027: 75,000 points
 
 Source: https://itsworththefee.com/chase-sapphire-preferred-referral-link-december-2026/
-Facts checked: 2026-12-31
+Facts checked: 2027-01-01
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-A Chase Sapphire Preferred referral link read on December 16, 2026 showed 75,000 bonus points after $5,000 of purchases in the first 3 months, the same bonus Chase's public page showed that day and again on December 31, 2026. Chase states one figure on the page for every applicant, so the number on the page you apply from is the one that applies.
+A Chase Sapphire Preferred referral link read on December 16, 2026 showed 75,000 bonus points after $5,000 of purchases in the first 3 months, the same bonus Chase's public page showed that day and again on January 1, 2027. Chase states one figure on the page for every applicant, so the number on the page you apply from is the one that applies.
 
 This page is information, not financial advice. The button on this page is this site's own refer-a-friend link. If you are approved, the person who runs this site earns Chase points. Nothing extra is charged for using a referral link, and the referrer's points come from Chase, not from the applicant's bonus.
 
@@ -15,7 +15,7 @@ This page is information, not financial advice. The button on this page is this 
 | Bonus on the referral page | 75,000 points | Every reading from December 1 to December 16, 2026 |
 | Purchases needed | $5,000 | December 16, 2026 |
 | Time allowed | First 3 months from account opening | December 16, 2026 |
-| Bonus on Chase's public page | 75,000 points after $5,000 in 3 months | Every reading from December 1 to December 31, 2026 |
+| Bonus on Chase's public page | 75,000 points after $5,000 in 3 months | Every reading from December 1 to January 1, 2027 |
 | Annual fee | $95 | November 20, 2026 |
 
 How long this offer will stay is not confirmed. Chase's card page says "Offers may vary depending on where you apply." Each morning's reading is kept on [Chase Sapphire bonus today](/chase-sapphire-bonus-today/).
@@ -48,15 +48,15 @@ On December 16, 2026, the last day both were read, the two matched. They have di
 - Anyone at or over 5/24.
 - Anyone whose normal spending will not reach $5,000 in three months without extra purchases, or who would carry a balance to get there.
 
-The same reading for the other Sapphire card is on [Chase Sapphire Reserve referral link, December 2026](/chase-sapphire-reserve-referral-link-december-2026/).
+The same reading for the other Sapphire card is on [Chase Sapphire Reserve referral link, January 2027](/chase-sapphire-reserve-referral-link-december-2026/).
 
 ## Quick answers
 
-**How many points is the Chase Sapphire Preferred referral bonus in December 2026?**
+**How many points is the Chase Sapphire Preferred referral bonus in January 2027?**
 On December 16, 2026 the referral page showed 75,000 points after $5,000 of purchases in the first 3 months. Offers change, so the page itself is the figure that applies.
 
 **Is the Chase Sapphire Preferred referral bonus higher than the public offer?**
-Not on December 16, 2026, when both showed 75,000 points. Chase's public page showed the same on December 31, 2026. Referral links have been higher and lower than the public page at times.
+Not on December 16, 2026, when both showed 75,000 points. Chase's public page showed the same on January 1, 2027. Referral links have been higher and lower than the public page at times.
 
 **Does using a referral link change the approval rules?**
 No source read says it does. The once-per-lifetime bonus rule, 5/24 and the hard inquiry apply the same way.

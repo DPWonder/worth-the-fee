@@ -200,7 +200,7 @@ def tokens():
 # Where a page names the referral bonus without a day of its own ("how the $50 bonus works"), the amount follows the reading once Rakuten's page shows
 # another one than December's $50 after $50. A sentence with its own day, a quote or another offer keeps its words: it says what was read then.
 KEEPS = re.compile(rf"\b(?:{MONTHS})\b(?: \d|\w*,? 20\d\d)|\bin (?:{MONTHS})\b|TopCashback|BeFrugal|Capital One Shopping|SoFi|Rakuten\+|"
-                   r"rakuten\.com/50|own \$50|extension \$50|\$30|unlimited \$50|\bread \"|since 2020")
+                   r"rakuten\.com/50|own \$50|extension \$50|\$30|unlimited \$50|\bread \"|since 2020|installs Rakuten's browser extension")
 NAMED = re.compile(r"(?<![\w$])\$50(?= (?:(?:new-member|new member|referral|sign-up) )*(?:bonus|offer)\b)|(?<=[Tt]he )\$50(?= (?:is|itself|through a referral link|takes to arrive)\b)")
 NEEDED = re.compile(r"((?:at least|totaling|spend|reach the|toward the|bonus's|under|the first|needs|counts|buy|buying|follows|order of) )\$50\b(?![.,]\d)(?! (?:is|gift|order|item))")
 SENTENCE = re.compile(r"[^.?!|]+(?:\.(?=\S)[^.?!|]*)*[.?!|]?")
@@ -386,7 +386,7 @@ P = [
 MONTH_LINK = re.compile(r"(\[[^\]\n]*?)December 2026([^\]\n]*\]\(/(" + "|".join(ROLL) + r")-december-2026/)")
 
 
-THREE = re.compile(r"What Rakuten's three sign-up offers showed on (December \d+, 2026) \(([^()]*)\) is on \[")
+THREE = re.compile(rf"What Rakuten's three sign-up offers showed on ((?:{MONTHS}) \d+, 20\d\d) \(([^()]*)\) is on \[")
 
 
 def reword(slug, text):
@@ -398,6 +398,8 @@ def reword(slug, text):
     if not s:
         return text
     v = {**s, "day": s["since"]}   # the first day this was read, so a page changes when the offer does and not every morning
+    if s["day"] in text and s["read"].isoformat() >= START:
+        v["day"] = s["day"]   # a page whose own sentences carry this morning's date (redate_bonus.py) names one day, not two (owner 2027-01-02)
     v.update(until=long(said(v["day"]) + timedelta(days=s["days"] - 1)), lastuntil=long(s["end"] + timedelta(days=s["days"] - 1)))   # the last day to make the purchases, the day of joining counted as the first
     fill = lambda t: re.sub(r"\{(now|spend|window|last|day|until|lastuntil)\}", lambda m: str(v[m.group(1)]), t)
     for page, old, ahead, none in P if s["read"].isoformat() >= START or slug not in NOT_YET else []:
@@ -408,14 +410,25 @@ def reword(slug, text):
         return (f"{m['w']} checked on {v['day']}, Rakuten's referral offer was a {v['now']} bonus after {m['who']} {v['spend']} on qualifying purchases within "
                 f"{v['window']}" + (f", with {v['last']} the last day to join on {m['t']} offer" if s["open"] else ", with no new last day to join posted yet"))
     # a page read in the morning of the very day the new last day was found: one day, said once (12-28)
-    text = re.sub(rf"({re.escape(v['day'])}\b[^\n]*?read again )(?:on )?{re.escape(v['day'])}", r"\1later that day", text)
+    if v["day"] == s["since"]:
+        text = re.sub(rf"({re.escape(v['day'])}\b[^\n]*?read again )(?:on )?{re.escape(v['day'])}", r"\1later that day", text)
+    text = AGAIN.sub(lambda m: f"{m[1]}{m[2]}, for people who join by {m[4]}{'' if m[3] == '(' else '.'}" if when(m[1]) >= when(v["day"]) else m[0], text)
     text = THREE.sub(r"What Rakuten's three sign-up offers showed on \1 (\2) and show now is on [", text)
     return STANDARD.sub(std, text)
 
 
+# "On <day> ... $50 after $50 of purchases (read again <a day not later>: $50 after $50, join by <last day>)": the second half says nothing new, only the last day is kept
+AGAIN = re.compile(rf"((?:{MONTHS}) \d{{1,2}}, 20\d\d)((?:(?!(?:{MONTHS}) \d{{1,2}}, 20\d\d)[^\n])*?)(?: (\()|; )read again (?:{MONTHS}) \d{{1,2}}, 20\d\d(?::|, it gives) "
+                   rf"\$50 after \$50, join by ((?:{MONTHS}) \d{{1,2}}, 20\d\d)[).]")
+
+
+def when(day):
+    return datetime.strptime(day, "%B %d, %Y").date()
+
+
 def finder(old):
     """The sentence as a pattern: a reading day before December 31 may have been moved forward by hand, everything else is literal."""
-    return re.compile(re.sub(r"December\\ (?!31\b)\d{1,2}(?=,\\ 2026|:)", r"December\\ \\d{1,2}", re.escape(old)))
+    return re.compile(re.sub(r"December\\ (?!31\b)\d{1,2}(,\\ 2026|(?=:))", lambda m: rf"(?:{MONTHS})\ \d{{1,2}}" + (r",\ 20\d\d" if m.group(1) else ""), re.escape(old)))
 
 
 def lost():

@@ -101,8 +101,9 @@ SISTER = {
     "rakuten-vs-paypal-honey": "New to both? Honey's pages name no joining bonus.",
     "rakuten-sign-up-bonus-today": "This is the offer as last read.",   # 8:20 PM: its button ended 1,296 pixels down. Not the page on the larger $100 offer: there the answer comes first
 }
-# 2027-01-01: a test reader could not tell at the button how to see that the $50 is attached; the text says it far below. One page first; the others after January 6
-LOOK_FOR = {"rakuten-sign-up-bonus-today"}
+# 2027-01-01: a test reader could not tell at the button how to see that the $50 is attached; the text says it far below. All pages of SISTER since 6:40 AM; the first-screen
+# boxes after their own tests. Undo: LOOK_FOR = set()
+LOOK_FOR = set(SISTER)
 # not amex-platinum-downgrade-or-cancel-options: points need an open card
 HOLDERS = """amex-gold-cell-phone-protection amex-gold-purchase-protection-vs-platinum amex-membership-rewards-points-value amex-platinum-annual-fee-when-charged-and-refund
 amex-platinum-authorized-user-worth-195 amex-platinum-cell-phone-protection amex-platinum-centurion-lounge-guest-rules amex-platinum-delta-sky-club-visits

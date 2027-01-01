@@ -16,7 +16,7 @@ Rakuten has two new-member bonuses, and its terms say they cannot be combined.
 |---|---|---|
 | Purchases needed | At least $25 | At least $50 |
 | Time limit | 90 days from joining | 90 days from joining |
-| Amount shown on January 1, 2027 | 5,000 points after $25 on the American Express page (the same on December 1 and 12) | Referral page, December 28, 2026: a friend joins and spends $50 within 90 days; sign-ups to March 31, 2027 |
+| Amount shown on January 1, 2027 | 5,000 points after $25 on the American Express page (the same on December 1 and 12) | Referral page, January 1, 2027: a friend joins and spends $50 within 90 days; sign-ups to March 31, 2027 |
 | Paid as points, per Rakuten | Yes: terms say "Cash Back payment or points transfer" | Not stated on the referral pages |
 | Paid as points, per travel sites | Not addressed separately | Two say yes, two say no |
 

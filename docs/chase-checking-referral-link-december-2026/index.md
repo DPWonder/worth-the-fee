@@ -43,7 +43,7 @@ Re-read on December 8 and December 10, 2026: the same three amounts, and the Sec
 - Anyone who would pay the monthly fee because they will not meet a waiver condition; a $15 fee for a few months takes back part of the bonus.
 - Anyone who would rather not have a bonus counted as taxable interest this year or next.
 
-This is a bank account offer. The Chase Sapphire credit card referral is a separate program with its own rules: [Chase Sapphire Preferred referral link, December 2026](/chase-sapphire-preferred-referral-link-december-2026/).
+This is a bank account offer. The Chase Sapphire credit card referral is a separate program with its own rules: [Chase Sapphire Preferred referral link, January 2027](/chase-sapphire-preferred-referral-link-december-2026/).
 
 ## Quick answers
 

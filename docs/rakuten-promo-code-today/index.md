@@ -4,7 +4,7 @@ Source: https://itsworththefee.com/rakuten-promo-code-today/
 Facts checked: 2027-01-01
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-No: on December 23, 2026, as on December 7, 8, 10, 11 and 14, Rakuten's own pages, read signed out in the morning, showed no promo code to type in for joining or for a bonus. A new member's bonus comes from how the account is opened: a member's referral link showed $50 after $50 of purchases, while Rakuten's own pages showed a welcome bonus of $10, $20 or an extra 10% cash back, depending on the page. On December 31, 2026, Rakuten's referral page again showed $50 for a new member after $50 of qualifying purchases within 90 days of joining; the pages that would show a promo code were last read on December 23.
+No: on December 23, 2026, as on December 7, 8, 10, 11 and 14, Rakuten's own pages, read signed out in the morning, showed no promo code to type in for joining or for a bonus. A new member's bonus comes from how the account is opened: a member's referral link showed $50 after $50 of purchases, while Rakuten's own pages showed a welcome bonus of $10, $20 or an extra 10% cash back, depending on the page. On January 1, 2027, Rakuten's referral page again showed $50 for a new member after $50 of qualifying purchases within 90 days of joining; the pages that would show a promo code were last read on December 23.
 
 This page is information, not financial advice. The button on this page is this site's own refer-a-friend link; if you join through it and qualify, this site also gets a $50 Referral Bonus from Rakuten. Offers change, and the page you join from shows the one that applies to you.
 
@@ -19,7 +19,7 @@ This page is information, not financial advice. The button on this page is this 
 | Existing member | No sign-up bonus | Not eligible: every bonus above is for new members only | Not applicable |
 | Existing member who refers a friend | $50 Referral Bonus per friend who qualifies | The friend joins as a new member and spends at least $50 within 90 days | No |
 
-The referral offer, read December 28, 2026, runs to 11:59 PM PT March 31, 2027. Both sign-up bonuses say the offer may be changed or canceled at any time.
+The referral offer, read January 1, 2027, runs to 11:59 PM PT March 31, 2027. Both sign-up bonuses say the offer may be changed or canceled at any time.
 
 ## Why one page shows $50 and another a different amount
 

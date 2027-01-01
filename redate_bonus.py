@@ -127,13 +127,14 @@ PAGES = [
     # owner 2026-12-21: both Sapphire referral pages carried their December 2 reading for 19 days while Chase's public page was
     # read every morning (research/card-offers.csv). Only the public page's date moves here; the referral page's own reading
     # stays as last read on December 16, because no job opens our referral links (the owner, 2026-12-16). No request is made.
-    ("chase-sapphire-preferred-referral-link-december-2026", date(2026, 12, 31), ("sapphire_preferred",), [
+    # owner 2027-01-01: the last day was December 31 only because the titles named that month; they follow the reading now (next_terms.FOLLOW).
+    ("chase-sapphire-preferred-referral-link-december-2026", date(2027, 3, 31), ("sapphire_preferred",), [
         ("description: Chase's public page, read ", ": 75,000 points after $5,000 in 3 months."),
         ("the same bonus Chase's public page showed that day and again on ", "."),
         ("75,000 points after $5,000 in 3 months | Every reading from December 1 to ", " |"),
         ("Chase's public page showed the same on ", "."),
     ]),
-    ("chase-sapphire-reserve-referral-link-december-2026", date(2026, 12, 31), ("sapphire_reserve",), [
+    ("chase-sapphire-reserve-referral-link-december-2026", date(2027, 3, 31), ("sapphire_reserve",), [
         ("description: Chase's public page, read ", ": 100,000 points after $6,000 in 3 months."),
         ("the same bonus Chase's public page showed that day and again on ", "."),
         ("100,000 points after $6,000 in 3 months | Every reading from December 1 to ", " |"),
@@ -259,6 +260,13 @@ def redate(text, places, today, by_hand=False):
     return re.sub(r"(?m)^checked: \d{4}-\d\d-\d\d$", f"checked: {today.isoformat()}", text), already
 
 
+def last_day(slug, until):
+    """Owner 2027-01-01: December 31 was the last day only because Rakuten's offer named it. A page without a January text of its own (content-next/) is re-dated for as
+    long as the offer runs that Rakuten names now; the readings it states are still asked for every morning. Before, twelve pages stood still at December 31."""
+    s = next_terms.state()
+    return until if (ROOT / "content-next" / f"{slug}.md").exists() or not (s and s["open"]) else max(until, s["end"])
+
+
 def main(test=False):
     today = date.today()
     read = {"refer": refer_today(today)}
@@ -267,6 +275,7 @@ def main(test=False):
         read["period"] = period_from_file()
     asked_before = TRIED.exists() and TRIED.read_text().strip() == today.isoformat()  # an earlier run today already asked
     for slug, until, needs, places in PAGES:
+        until = last_day(slug, until)
         f = CONTENT / f"{slug}.md"
         if not f.exists() or today > until:
             print(f"{slug}: left alone (page gone or its offer period is over)")

@@ -53,6 +53,7 @@ jobs:
           python offers.py || echo "Card offers not read from here."
           python events.py || echo "Rakuten promotions page not read from here."
           python program_offers.py || echo "Program offers not read from here."
+          python rakuten_cards.py || echo "Rakuten card offers not read from here."   # owner 2027-01-02: was read only when the Mac published
           # Owner 2026-12-19: the Rakuten bonus pages carry today's date once today's readings still match (dates only).
           python redate_bonus.py || echo "Bonus pages not re-dated from here."
           grep -q "^$today," research/befrugal-rates.csv 2>/dev/null || python befrugal_rates.py || echo "BeFrugal rates not read from here."

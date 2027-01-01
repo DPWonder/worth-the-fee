@@ -11,7 +11,7 @@ A Chase Sapphire refer-a-friend link is a personal link from a cardholder that o
 
 This page is information, not financial advice.
 
-The offer as read for December 2026 is on [Chase Sapphire Preferred referral link, December 2026](/chase-sapphire-preferred-referral-link-december-2026/).
+The offer as last read is on [Chase Sapphire Preferred referral link, December 2026](/chase-sapphire-preferred-referral-link-december-2026/).
 
 ## What happens, step by step
 
