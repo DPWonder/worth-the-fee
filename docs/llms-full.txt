@@ -20664,7 +20664,7 @@ This page is information, not financial advice.
 | Amex Platinum ($895) | Concierge takes golf requests | None on the US card | One 2026 ballot for a St Andrews package |
 | Chase Sapphire Reserve ($795) | Visa concierge; golf not named | Visa Infinite rate at Troon Privé clubs | None listed |
 | Capital One Venture X ($395) | Visa Infinite concierge; golf not named | Same Visa Infinite rate | None listed |
-| World Elite Mastercard | Concierge books TPC tee times | TPC benefit through December 31, 2026 | Listed on Priceless, sold by a tour operator |
+| World Elite Mastercard | Concierge books TPC tee times | TPC benefit ran through December 31, 2026; not confirmed for 2027 | Listed on Priceless, sold by a tour operator |
 
 ## Amex Platinum
 
@@ -33339,7 +33339,7 @@ This page is information, not financial advice. The button on this page is this 
 
 ## Is there a $70 Rakuten referral bonus?
 
-Not now, by the two reports that name it: it was for some members who refer and ended December 31, 2026. The person who joined got $50. Upgraded Points (updated November 30, 2026) says members who refer can earn $70 per friend through December 31, 2026 and that it may be targeted; PointsNav (November 25, 2026) says Rakuten is targeting some members with $70 and that not everyone sees it. In both, the friend gets the standard $50. Rakuten's public refer-a-friend page, read on 32 mornings since December 1, 2026 and last on January 1, 2027, states $50 for each side.
+Not now, by the two reports that name it: it was for some members who refer and ended December 31, 2026. The person who joined got $50. Upgraded Points (updated November 30, 2026) said members who refer could earn $70 per friend through December 31, 2026 and that it might be targeted; PointsNav (November 25, 2026) said Rakuten was targeting some members with $70 and that not everyone saw it. On January 1, 2027 we found no report that it goes on. Rakuten's public refer-a-friend page, read on 32 mornings since December 1, 2026 and last on January 1, 2027, states $50 for each side.
 
 **If you are the one joining,** the $70 changes nothing for you. Your side is the same through every member's link, so there is no reason to look for a member with a $70 account. A new member who joins through a link gets $50 after $50 of qualifying purchases within 90 days, and has to join by 11:59 PM Pacific time on March 31, 2027. How to use a link, and what does not count, is on [the Rakuten referral link page](/rakuten-referral-link-december-2026/).
 
@@ -33402,7 +33402,7 @@ The steps for the new member are on [the Rakuten referral link in January 2027](
 ## Quick answers
 
 **Is there a $70 Rakuten referral bonus?**
-For some members who refer there was one. Upgraded Points (updated November 30, 2026) reported $70 per friend through December 31, 2026 and says it may be targeted. Rakuten's public refer-a-friend page, read January 1, 2027, shows $50 for each side. The friend who joins gets the same amount either way.
+For some members who refer there was one. Upgraded Points (updated November 30, 2026) reported $70 per friend through December 31, 2026 and said it might be targeted. Rakuten's public refer-a-friend page, read January 1, 2027, shows $50 for each side. The friend who joins gets the same amount either way.
 
 **What do both people get from Rakuten refer a friend?**
 $50 each, read January 1, 2027: the new member after $50 of qualifying purchases within 90 days, and the member who refers for each friend who qualifies.
@@ -33664,7 +33664,7 @@ An account opened from Rakuten's own pages gets the welcome bonus shown there, w
 
 ## Is there a $70 Rakuten referral bonus for existing members?
 
-In some accounts, according to one report, but not on Rakuten's public page. Upgraded Points, updated November 30, 2026, reports $70 per friend for members who refer, through December 31, 2026, says it may be targeted, and tells readers to check the amount their own referral page shows. The friend who joins gets $50 in that report too.
+In some accounts until December 31, 2026, according to one report, but not on Rakuten's public page. Upgraded Points, updated November 30, 2026, gave $70 per friend for members who refer, said it might be targeted, and told readers to check the amount their own referral page shows. On January 1, 2027 we found no report that it goes on. The friend who joined got $50 in that report too.
 
 | Read January 1, 2027 | On Rakuten's public refer-a-friend page |
 |---|---|
@@ -38535,7 +38535,7 @@ The page also says Walgreens has digital coupons in its own app. The terms do no
 
 ## FSA money that expires on December 31
 
-Walgreens' own FSA page, read December 22, 2026, says that an order paid with an FSA debit card has to be placed by December 28, 2026 when the money expires on December 31. The card is charged only once the order has shipped. The same page gave 25% off regular priced eligible items with the code FSA25. What six stores say about a last day, and when each one charges the card: [FSA orders at the end of the year](/fsa-deadline-last-day-to-order/).
+Walgreens' own FSA page, read December 22, 2026, said that an order paid with an FSA debit card had to be placed by December 28, 2026 when the money expired on December 31. The card is charged only once the order has shipped. The same page gave 25% off regular priced eligible items with the code FSA25. What six stores say about a last day, and when each one charges the card: [FSA orders at the end of the year](/fsa-deadline-last-day-to-order/).
 
 For the cash back, two things follow. Rakuten's terms for Walgreens, as read on December 22, 2026, do not mention FSA cards, so whether an order paid with one earns is not confirmed. And a code that Rakuten does not list may void the cash back, and with it a new member's $50 bonus. 25% off is worth more than 2% back, so use the code here and start the bonus with another order. Pharmacy items earn nothing.
 

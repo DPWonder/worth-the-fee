@@ -31,7 +31,7 @@ An account opened from Rakuten's own pages gets the welcome bonus shown there, w
 
 ## Is there a $70 Rakuten referral bonus for existing members?
 
-In some accounts, according to one report, but not on Rakuten's public page. Upgraded Points, updated November 30, 2026, reports $70 per friend for members who refer, through December 31, 2026, says it may be targeted, and tells readers to check the amount their own referral page shows. The friend who joins gets $50 in that report too.
+In some accounts until December 31, 2026, according to one report, but not on Rakuten's public page. Upgraded Points, updated November 30, 2026, gave $70 per friend for members who refer, said it might be targeted, and told readers to check the amount their own referral page shows. On January 1, 2027 we found no report that it goes on. The friend who joined got $50 in that report too.
 
 | Read January 1, 2027 | On Rakuten's public refer-a-friend page |
 |---|---|

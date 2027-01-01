@@ -22,7 +22,7 @@ This page is information, not financial advice. The button on this page is this 
 
 ## Is there a $70 Rakuten referral bonus?
 
-For some members who refer, yes. For the person who joins, no. Two dated reports name it: Upgraded Points (updated November 30, 2026) says members who refer can earn $70 per friend through December 31, 2026 and that it may be targeted; PointsNav (November 25, 2026) says Rakuten is targeting some members with $70 and that not everyone sees it. In both, the friend gets the standard $50. Rakuten's public refer-a-friend page, read on {{rkbonus:days}} mornings since {{rkbonus:since}} and last on {{rkbonus:day}}, states {{rkbonus:now}} for each side.
+For some members who refer, yes. For the person who joins, no. Two dated reports name it: Upgraded Points (updated November 30, 2026) said members who refer could earn $70 per friend through December 31, 2026 and that it might be targeted; PointsNav (November 25, 2026) said Rakuten was targeting some members with $70 and that not everyone saw it. On January 1, 2027 we found no report that it goes on. Rakuten's public refer-a-friend page, read on {{rkbonus:days}} mornings since {{rkbonus:since}} and last on {{rkbonus:day}}, states {{rkbonus:now}} for each side.
 
 **If you are the one joining,** the $70 changes nothing for you. Your side is the same through every member's link, so there is no reason to look for a member with a $70 account. A new member who joins through a link gets {{rkbonus:now}} after {{rkbonus:spend}} of qualifying purchases within {{rkbonus:window}}{{rkbonus:by}}. How to use a link, and what does not count, is on [the Rakuten referral link page](/rakuten-referral-link-december-2026/).
 
@@ -85,7 +85,7 @@ The steps for the new member are on [the Rakuten referral link in December 2026]
 ## Quick answers
 
 **Is there a $70 Rakuten referral bonus?**
-For some members who refer, yes. Upgraded Points (updated November 30, 2026) reports $70 per friend through December 31, 2026 and says it may be targeted. Rakuten's public refer-a-friend page, read {{rkbonus:day}}, shows {{rkbonus:now}} for each side. The friend who joins gets the same amount either way.
+For some members who refer, yes. Upgraded Points (updated November 30, 2026) reports $70 per friend through December 31, 2026 and said it might be targeted. Rakuten's public refer-a-friend page, read {{rkbonus:day}}, shows {{rkbonus:now}} for each side. The friend who joins gets the same amount either way.
 
 **What do both people get from Rakuten refer a friend?**
 {{rkbonus:now}} each, read {{rkbonus:day}}: the new member after {{rkbonus:spend}} of qualifying purchases within {{rkbonus:window}}, and the member who refers for each friend who qualifies.
