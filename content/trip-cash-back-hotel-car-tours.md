@@ -37,7 +37,7 @@ One order earns at one cash back site only: the store credits the last cash back
 - **Cars paid at pickup.** The tick takes out the rates we know to be for prepaid rentals only. At the other sites we have not read whether it matters how you pay, so look at the terms before you book.
 - **Packages and cruises.** Most sites list them at other rates.
 - **CheapOair at Rakuten.** Its page shows only an "up to" amount in dollars, without saying for what, so it is not used.
-- **Flights abroad.** {{trip:abroad}}
+- **Flights at Trip.com.** {{trip:abroad}}
 
 ## What can void the cash back
 

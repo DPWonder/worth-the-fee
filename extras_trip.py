@@ -36,7 +36,7 @@ WHERE = {
                ("Orbitz", "Flights", "Consumed Flight Transaction (Per transaction not per ticket)", ""), ("Travelocity", "Flights", "Airline Tickets", ""), ("CheapOair", "", "Flights", ""),
                ("Trip.com", "Flights", "Flight", "flights abroad")),
 }
-ABROAD, PREPAID = "flights abroad", "prepaid"   # what the two tick boxes are about. ABROAD: Rakuten's terms: domestic flights at Trip.com earn nothing; what BeFrugal's line covers has not been read
+ABROAD, PREPAID = "flights abroad", "prepaid"   # what the two tick boxes are about. ABROAD stands only while Rakuten's terms for Trip.com leave out every domestic flight (until 2027-01-01); see _china()
 WHOLE = ("Expedia", "Booking.com", "Priceline", "Trip.com", "Orbitz", "Travelocity", "Hotels.com")   # sites that sell more than one part
 EXPEDIA = "event tickets, cruises, bookings through a travel agent and bookings with a coupon code earn nothing"   # its terms at Rakuten, as /rakuten-expedia-booking-com-cash-back/ has them
 _ROWS, _GONE = {}, set()
@@ -87,6 +87,13 @@ def _say(r):
     return re.sub(r"(\.\d*?)0+(?=%|$)", r"\1", r).replace(".%", "%").rstrip(".") if r.endswith("%") else "$" + re.sub(r"\.00$", "", f"{float(r.replace('$', '').replace(',', '')):.2f}") if r else ""
 
 
+def _china():
+    """The day on which Rakuten's terms for Trip.com were read, when they leave out only flights within China (since 2027-01-02); "" when they leave out more: then the tick box for flights abroad is back."""
+    import csv
+    r = next((r for r in csv.reader((x.ROOT / "research" / "store-terms.csv").open()) if r[0] == "Trip.com"), None)
+    return r[1] if r and "flights within China" in r[2] else ""
+
+
 def rows(b):
     """{part: [[site, Rakuten's rate or "", BeFrugal's or "", the words beside the name], ...]}, highest first."""
     if not _ROWS:
@@ -98,7 +105,7 @@ def rows(b):
                 if gone:
                     _GONE.add(f"{store} ({part}) at {' and '.join(gone)}")
                 if r or f:
-                    got.append([store, r, f, beside])
+                    got.append([store, r, f, "" if beside == ABROAD and _china() else beside])
             _ROWS[part] = sorted(got, key=lambda v: -max(cents(v[1], 100), cents(v[2], 100)))
     return _ROWS
 
@@ -211,11 +218,11 @@ var m='<details class="coc-more"><summary>All of it at one site: seven compared<
 var seen={},v="";L.forEach(function(l){l[2].forEach(function(t){var s=t[1][0],k=t[2];if(seen[s+k])return;seen[s+k]=1;var q=F.t[s][k-1];v+="<li>"+s+" from "+B[k]+": "+(q?esc(q)+".":"we have not read these terms. Read them on "+B[k]+"'s page for "+s+" first.")+"</li>"})});
 return[h,m+'<details class="coc-more"><summary>What earns nothing at the sites above</summary><ul>'+v+"</ul></details>"]}
 window.tripSay=say;
-function go(){var P={},more=d.getElementById("trip-more"),open=[].map.call(more.querySelectorAll("details"),function(e){return e.open});F.p.forEach(function(p,i){P[p[0]]=num(I[i].value)});var A=(ab.checked?[]:[F.abroad]).concat(pk.checked?[F.prepaid]:[]),h=say(P,A);if(h[0]!==o.innerHTML)o.innerHTML=h[0];more.innerHTML=h[1];[].forEach.call(more.querySelectorAll("details"),function(e,i){e.open=!!open[i]});
+function go(){var P={},more=d.getElementById("trip-more"),open=[].map.call(more.querySelectorAll("details"),function(e){return e.open});F.p.forEach(function(p,i){P[p[0]]=num(I[i].value)});var A=(ab&&ab.checked?[]:[F.abroad]).concat(pk.checked?[F.prepaid]:[]),h=say(P,A);if(h[0]!==o.innerHTML)o.innerHTML=h[0];more.innerHTML=h[1];[].forEach.call(more.querySelectorAll("details"),function(e,i){e.open=!!open[i]});
 var a=total(P,A,0,1)[1],b=total(P,A,0,2)[1],w=a||b?a>=b?"rakuten":"befrugal":"",J=box.querySelectorAll(".minicta[data-for]"),has=[].some.call(J,function(j){return j.getAttribute("data-for")===w});
 [].forEach.call(J,function(j){j.hidden=!w||has&&j.getAttribute("data-for")!==w;var s=j.querySelector("[data-sum]"),c=j.getAttribute("data-for")==="rakuten"?a:b;if(s)s.textContent=usd(c)})}
 function used(){if(!told){told=1;if(window.gtag)gtag("event","calculator_use",{card:"trip",page_path:location.pathname})}go()}
-d.getElementById("trip-in").hidden=false;I.forEach(function(i){i.addEventListener("input",used);i.addEventListener("focus",function(){i.select()});i.addEventListener("keydown",function(e){if(e.key==="Enter"){e.preventDefault();i.blur()}})});ab.addEventListener("change",used);pk.addEventListener("change",used);go()})();"""
+d.getElementById("trip-in").hidden=false;I.forEach(function(i){i.addEventListener("input",used);i.addEventListener("focus",function(){i.select()});i.addEventListener("keydown",function(e){if(e.key==="Enter"){e.preventDefault();i.blur()}})});if(ab)ab.addEventListener("change",used);pk.addEventListener("change",used);go()})();"""
 STYLE = ("<style>.trg{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:0 0 10px}.trab{display:flex;align-items:center;gap:10px;min-height:44px;margin:0 0 4px;font-size:16px;cursor:pointer}.trab input{width:20px;height:20px;margin:0;flex:none}"
          "#trip .cocr dt{min-width:0}#trip .cocr dt small{display:block;color:var(--muted);font-size:14px;line-height:1.4}#trip .cocr dd{font-weight:700}#trip table{width:100%;margin:0 0 8px}#trip td:not(:first-child),#trip th:not(:first-child){text-align:right}"
          "#trip .minicta{margin:4px 0 12px!important}#trip .minicta .small-print{flex-basis:100%;font-size:.93em}#trip .coc-more ul{margin:0 0 8px;padding-left:20px}@media(min-width:700px){.trg{grid-template-columns:repeat(4,1fr)}}</style>")
@@ -262,7 +269,7 @@ def box(b):
     data = {"p": [[p, label, thing] for p, label, thing, _ in PARTS], "r": got, "t": terms, "w": list(WHOLE), "abroad": ABROAD, "prepaid": PREPAID}
     fields = "".join(f'<div><label class="coclab" for="trip-{p}">{label}</label><span class="cocf">$<input id="trip-{p}" type="text" inputmode="decimal" autocomplete="off" maxlength="9" placeholder="0" value="{v}"></span></div>' for p, label, _, v in PARTS)
     return (f'{extras_code.STYLE}{STYLE}<div class="coc" id="trip"><div id="trip-in" hidden><p>Type what you will pay, before taxes and fees. The amounts are an example; leave out what you do not need.</p><div class="trg">{fields}</div>'
-            '<label class="trab"><input type="checkbox" id="trip-abroad"><span>My flight leaves the U.S.</span></label><label class="trab"><input type="checkbox" id="trip-pickup"><span>I pay for the car at pickup</span></label></div>'
+            + ('<label class="trab"><input type="checkbox" id="trip-abroad"><span>My flight leaves the U.S.</span></label>' if any(r[3] == ABROAD for r in got["flight"]) else "") + '<label class="trab"><input type="checkbox" id="trip-pickup"><span>I pay for the car at pickup</span></label></div>'
             f'<div class="cocout" id="trip-out" aria-live="polite">{result}</div>'
             f'{_buttons(b, total(got, pay, only=1)[1], total(got, pay, only=2)[1])}<div id="trip-more">{more}</div><p class="fine">Rates read {_long(b.RATE_DAY)}; BeFrugal&#x27;s are its standard rates.</p></div>'
             f'<script type="application/json" id="trip-f">{json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("</", "<" + chr(92) + "/")}</script><script>{b.served(JS).strip()}</script>')
@@ -326,10 +333,13 @@ def _headline(b):
 
 
 def _abroad(b):
-    r = next((r for r in rows(b)["flight"] if r[3] == ABROAD), None)
+    r = next((r for r in rows(b)["flight"] if r[0] == "Trip.com"), None)
     if not r:
         return "Trip.com's rate for flights was not read that morning."
     said = " and ".join(f"{v} at {n}" for v, n in ((r[1], "Rakuten"), (r[2], "BeFrugal")) if v)
+    if r[3] != ABROAD:
+        alone = " BeFrugal lists those flights on a line of their own." if "China Domestic Flight" in _raw("befrugal", "Trip.com") else ""
+        return f"Trip.com lists a percentage: {said}. By Rakuten's terms, read {_long(_china())}, the only flights that earn nothing there are those within China.{alone}"
     return f"Trip.com lists a percentage: {said}. By Rakuten's terms domestic flights earn nothing there{', and we have not read what the line at BeFrugal covers' if r[2] else ''}, so the sum uses Trip.com for a flight only when you tick that yours leaves the U.S."
 
 

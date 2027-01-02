@@ -48,7 +48,7 @@ The rates are those shown to a visitor who is not signed in. A member can see an
 
 ## Stores that a sale has lifted this morning
 
-1 stores showed 5% or more on January 2, 2027, had not paid more since December 1, and had stood at that rate on fewer than half of the mornings.
+1 store showed 5% or more on January 2, 2027, had not paid more since December 1, and had stood at that rate on fewer than half of the mornings.
 
 | Store | January 2, 2027 | Mornings at this rate before |
 |---|---|---|

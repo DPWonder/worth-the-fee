@@ -124,7 +124,7 @@ def _tops(b, got, most=15):
     rows = sorted(((v["pct"], s) for s, v in got.items() if not v["up"] and v["same"] * 2 < v["n"] and v["pct"] >= 5), key=lambda t: (-t[0], t[1].lower()))
     if not rows:
         return f"On {_long(b.RATE_DAY)} no store showed a rate of 5% or more that was new for it since December 1."
-    out = [f"{len(rows)} stores showed 5% or more on {_long(b.RATE_DAY)}, had not paid more since December 1, and had stood at that rate on fewer than half of the mornings."
+    out = [f"{len(rows)} store{'' if len(rows) == 1 else 's'} showed 5% or more on {_long(b.RATE_DAY)}, had not paid more since December 1, and had stood at that rate on fewer than half of the mornings."
            + (f" The {most} highest:" if len(rows) > most else ""), "", f"| Store | {_short(b.RATE_DAY)} | Mornings at this rate before |", "|---|---|---|"]
     return "\n".join(out + [f"| {_name(s, got[s])} | {got[s]['now']} | {got[s]['same']} of {got[s]['n']} |" for _, s in rows[:most]])
 

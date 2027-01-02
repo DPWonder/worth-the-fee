@@ -75,7 +75,7 @@ Stores pay Rakuten a commission when it sends them a shopper who buys. Rakuten k
 
 ## Is the joining bonus free too
 
-The bonus for new members costs nothing, but it is not paid for joining alone. As read on December 2, 2026, the welcome bonus terms ask for at least $25 of purchases that earn cash back within 90 days, and the referral offer asks for $50. The two cannot be combined. Rakuten's home page offered an extra 10% cash back for new members on eligible rates, up to an extra $50. The referral page, read January 2, 2027, showed $50 after $50 of purchases; the last moment to join is March 31, 2027, 11:59 PM Pacific. Amounts vary and change.
+The bonus for new members costs nothing, but it is not paid for joining alone. As read on December 2, 2026, the welcome bonus terms ask for at least $25 of purchases that earn cash back within 90 days, and the referral offer asks for $50. The two cannot be combined. Rakuten's home page offered an extra 10% cash back for new members on eligible rates, up to an extra $50. The referral page, read January 2, 2027, showed $50 after $50 of purchases; the last moment to join is March 31, 2027, 11:59 PM Pacific. Amounts change.
 
 | New-member offer seen December 2, 2026 | Spend needed | Window |
 |---|---|---|
