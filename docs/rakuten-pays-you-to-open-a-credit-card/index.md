@@ -1,8 +1,7 @@
 # Does Rakuten pay you to open a credit card? 12 cards, up to $325
 
 Source: https://itsworththefee.com/rakuten-pays-you-to-open-a-credit-card/
-Rakuten's bonus read: 2027-01-02
-Other facts checked: 2026-12-21
+Facts checked: 2027-01-02
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
 Yes. Rakuten's public credit card page, read signed out on January 2, 2027, listed 12 cards that earn cash back when a new account is approved. At the top of the list: Bank of America Premium Rewards, $325. Cards above the earlier amount Rakuten shows beside them: 7. Rakuten pays this itself, so on a bank's card it comes on top of the bank's own welcome offer. You need a Rakuten account that pays cash, not points, before you apply.
@@ -46,7 +45,7 @@ Cards that stood below their own highest amount since December 21, 2026 on Janua
 
 Rakuten gives no end date for these amounts and no notice before they move, so nobody can tell you when a higher one comes back. They have come back before: in November one Frequent Miler reader saw the Citi cards go from $150 to $50 from one day to the next, and on November 23 Doctor of Credit listed $145 to $175 again.
 
-For a longer look back, Doctor of Credit keeps a dated log. Its entry of December 29, 2026, read on January 1, 2027, called $375 for Citi Strata Elite and $300 for Citi Strata Premier new all-time highs; for Citi Double Cash it was $275, earlier in December. The log's highest Bank of America entries include Travel Rewards at $400 on September 28 and Premium Rewards at $425 on October 6, 2026. The "earlier amount" in the first table is the one Rakuten prints beside the new one, not last week's figure.
+For a longer look back, Doctor of Credit keeps a dated log. Its entry of December 29, 2026, still the newest on January 2, 2027, called $375 for Citi Strata Elite and $300 for Citi Strata Premier new all-time highs; for Citi Double Cash it was $275, earlier in December. The log's highest Bank of America entries include Travel Rewards at $400 on September 28 and Premium Rewards at $425 on October 6, 2026. The "earlier amount" in the first table is the one Rakuten prints beside the new one, not last week's figure.
 
 ## Can a brand-new Rakuten member get it?
 

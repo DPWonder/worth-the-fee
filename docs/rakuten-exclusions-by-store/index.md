@@ -125,7 +125,7 @@ The 112 stores in alphabetical order, each with the day its terms were read and 
 | Timberland | Jan 2 | Gift cards and anything paid for with a gift card earn nothing, and a code not listed on Rakuten may void the cash back. |
 | Torrid | Jan 2 | Gift packaging, donations, gift cards and anything paid with a gift card earn nothing, and a code not listed on Rakuten may void the cash back. |
 | Tory Burch | Jan 2 | Gift cards, face masks and bulk orders earn nothing. |
-| Trip.com | Jan 1 | Domestic flights, taxes, oil fees and gift cards (bought or used to pay) earn nothing, and a coupon code not listed on Rakuten voids the cash back. |
+| Trip.com | Jan 2 | Flights within China, taxes, oil fees and gift cards (bought or used to pay) earn nothing, and a coupon code not listed on Rakuten voids the cash back. |
 | TurboTax | Jan 2 | Free and state filings earn nothing, and the return has to be filed within 7 days of the click. |
 | Udemy | Dec 2 | Free courses, including ones made free by a coupon, and Udemy for Business enrollments earn nothing. |
 | UGG | Dec 4 | Gift cards, employee orders, resale orders and orders outside the US and Canada earn nothing. |

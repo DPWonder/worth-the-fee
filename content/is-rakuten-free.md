@@ -1,17 +1,17 @@
 ---
 title: Is Rakuten free? Yes, free to join and use, with one fee that can apply
 slug: is-rakuten-free
-description: Is Rakuten free? Yes: no membership fee to join or shop (terms re-read December 12, 2026). A $5 monthly fee applies only after 12 idle months.
+description: Is Rakuten free? Yes: no membership fee to join or shop (terms re-read January 2, 2027). A $5 monthly fee applies only after 12 idle months.
 topic: rakuten
 cta: rakuten
-checked: 2026-12-12
+checked: 2027-01-02
 ---
 
-Yes, Rakuten is free to join and free to use: there is no membership fee. Its terms, re-read on December 12, 2026, list no membership fee and no charge for shopping through it, and the only fee in its terms is $5 a month on an account idle for more than 12 months. The catch is not a price but a trade, because Rakuten collects data on your shopping, sends cash only four times a year, and holds any balance under about $5.
+Yes, Rakuten is free to join and free to use: there is no membership fee. Its terms, re-read on January 2, 2027, list no membership fee and no charge for shopping through it, and the only fee in its terms is $5 a month on an account idle for more than 12 months. The catch is not a price but a trade, because Rakuten collects data on your shopping, sends cash only four times a year, and holds any balance under about $5.
 
-This page is information, not financial advice. On December 21, 2026, Rakuten's referral page read a $50 bonus after a new member spends $50 on qualifying purchases within 90 days; on December 21, its terms gave December 31, 2026 as the last day to join on that offer.
+This page is information, not financial advice. On {{rkbonus:day}}, Rakuten's referral page read a {{rkbonus:now}} bonus after a new member spends {{rkbonus:spend}} on qualifying purchases within {{rkbonus:window}}; its terms give {{rkbonus:last}} as the last moment to join on that offer.
 
-Every figure below was read on Rakuten's own pages on December 2, 2026, and the terms again on December 12. The terms now carry the date December 10, 2026: the idle fee is unchanged, and the minimum payout is $5.00 (it was $5.01). For the joining step, see [how to sign up for Rakuten](/how-to-sign-up-for-rakuten/); for what happens after, see [how Rakuten works, step by step](/how-does-rakuten-work-step-by-step/).
+Every figure below was read on Rakuten's own pages on December 2, 2026. The terms and the help pages on joining, payment, tracking and returns were read again on January 2, 2027. The terms carry the date December 10, 2026: the idle fee is unchanged, and the minimum payout is $5.00 (it was $5.01). For the joining step, see [how to sign up for Rakuten](/how-to-sign-up-for-rakuten/); for what happens after, see [how Rakuten works, step by step](/how-does-rakuten-work-step-by-step/).
 
 ## What it costs in money
 
@@ -67,7 +67,7 @@ Stores pay Rakuten a commission when it sends them a shopper who buys. Rakuten k
 
 ## Is the joining bonus free too
 
-The bonus for new members costs nothing, but it is not paid for joining alone. As read on December 2, 2026, the welcome bonus terms ask for at least $25 of purchases that earn cash back within 90 days, and the referral offer asks for $50. The two cannot be combined. Rakuten's home page offered an extra 10% cash back for new members on eligible rates, up to an extra $50. The referral page showed $50 after $50 of purchases, for members who join by 11:59 PM Pacific on December 31, 2026. Amounts vary and change.
+The bonus for new members costs nothing, but it is not paid for joining alone. As read on December 2, 2026, the welcome bonus terms ask for at least $25 of purchases that earn cash back within 90 days, and the referral offer asks for $50. The two cannot be combined. Rakuten's home page offered an extra 10% cash back for new members on eligible rates, up to an extra $50. The referral page, read {{rkbonus:day}}, showed {{rkbonus:now}} after {{rkbonus:spend}} of purchases; the last moment to join is {{rkbonus:last}}. Amounts vary and change.
 
 | New-member offer seen December 2, 2026 | Spend needed | Window |
 |---|---|---|
@@ -75,7 +75,7 @@ The bonus for new members costs nothing, but it is not paid for joining alone. A
 | Welcome bonus (store pages) | $25 of qualifying purchases, per the welcome bonus terms | 90 days from joining |
 | Home page welcome reward (read again January 1, 2027) | None named; an extra 10% on eligible rates, up to an extra $50 | 7 days from joining |
 
-A member who joins on December 12, 2026 has to March 12, 2027 to reach the total; one who joins on December 31 has to March 31, 2027 (March 30 to be safe). An order placed the day you join can count; see [joining today and earning the same day](/join-rakuten-today-earn-cash-back-same-day/). See also [how the sign-up and referral bonuses work](/rakuten-50-bonus-how-it-works/) and [welcome bonus or referral bonus](/rakuten-welcome-bonus-vs-referral-bonus/).
+A member who joins on January 2, 2027 has to April 2, 2027 to reach the total; one who joins on January 31 has to May 1, 2027 (April 30 to be safe). An order placed the day you join can count; see [joining today and earning the same day](/join-rakuten-today-earn-cash-back-same-day/). See also [how the sign-up and referral bonuses work](/rakuten-50-bonus-how-it-works/) and [welcome bonus or referral bonus](/rakuten-welcome-bonus-vs-referral-bonus/).
 
 ## Who should skip it
 

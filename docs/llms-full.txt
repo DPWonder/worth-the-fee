@@ -97,7 +97,7 @@
 - [How to sign up for Rakuten, and what the sign-up asks for](https://itsworththefee.com/how-to-sign-up-for-rakuten/): Join with an email and a password, or Facebook, Google or Apple; no card needed. A member's link pays $50 after $50 of purchases; a store page showed $10.
 - [Is Ebates now Rakuten?](https://itsworththefee.com/is-ebates-now-rakuten/): Yes. Ebates was bought by Rakuten in 2014 and took the Rakuten name in 2019. Accounts, balances and the way cash back works carried over.
 - [Is Rakuten cash back taxable, and what about the referral bonus?](https://itsworththefee.com/is-rakuten-cash-back-taxable/): Cash back on your own purchases is generally treated as a rebate, not income. Referral bonuses can be taxable and may be reported.
-- [Is Rakuten free? Yes, free to join and use, with one fee that can apply](https://itsworththefee.com/is-rakuten-free/): Is Rakuten free? Yes: no membership fee to join or shop (terms re-read December 12, 2026). A $5 monthly fee applies only after 12 idle months.
+- [Is Rakuten free? Yes, free to join and use, with one fee that can apply](https://itsworththefee.com/is-rakuten-free/): Is Rakuten free? Yes: no membership fee to join or shop (terms re-read January 2, 2027). A $5 monthly fee applies only after 12 idle months.
 - [Is Rakuten legit? BBB complaints, reviews and how it makes money](https://itsworththefee.com/is-rakuten-legit-how-it-makes-money/): Yes. BBB: A+, accredited since 2016, 1,805 complaints in three years. Trustpilot: 4.6 from 38,821 reviews. What the complaints are about, read December 22.
 - [Is Rakuten worth it? What 500 stores paid, read every morning](https://itsworththefee.com/is-rakuten-worth-it-if-you-rarely-shop-online/): Yes, if you buy online anyway. A review from daily readings: the middle store pays 2% on an ordinary day, 5% to 15% on sale days. Who should skip it.
 - [Is the Rakuten $50 bonus real? What Rakuten's own terms said on January 2, 2027](https://itsworththefee.com/is-the-rakuten-50-bonus-real/): Yes, and open. Read January 2, 2027: $50 for a new member after $50 of purchases in 90 days, through a member's link.
@@ -19292,14 +19292,14 @@ Not confirmed. One member reported a 1099-NEC for a referral bonus; another repo
 # Is Rakuten free? Yes, free to join and use, with one fee that can apply
 
 Source: https://itsworththefee.com/is-rakuten-free/
-Facts checked: 2026-12-12
+Facts checked: 2027-01-02
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-Yes, Rakuten is free to join and free to use: there is no membership fee. Its terms, re-read on December 12, 2026, list no membership fee and no charge for shopping through it, and the only fee in its terms is $5 a month on an account idle for more than 12 months. The catch is not a price but a trade, because Rakuten collects data on your shopping, sends cash only four times a year, and holds any balance under about $5.
+Yes, Rakuten is free to join and free to use: there is no membership fee. Its terms, re-read on January 2, 2027, list no membership fee and no charge for shopping through it, and the only fee in its terms is $5 a month on an account idle for more than 12 months. The catch is not a price but a trade, because Rakuten collects data on your shopping, sends cash only four times a year, and holds any balance under about $5.
 
-This page is information, not financial advice. On December 21, 2026, Rakuten's referral page read a $50 bonus after a new member spends $50 on qualifying purchases within 90 days; on December 28, 2026 it read $50 after $50 of purchases, with March 31, 2027 the last day to join.
+This page is information, not financial advice. On January 2, 2027, Rakuten's referral page read a $50 bonus after a new member spends $50 on qualifying purchases within 90 days; its terms give March 31, 2027, 11:59 PM Pacific as the last moment to join on that offer.
 
-Every figure below was read on Rakuten's own pages on December 2, 2026, and the terms again on December 12. The terms now carry the date December 10, 2026: the idle fee is unchanged, and the minimum payout is $5.00 (it was $5.01). For the joining step, see [how to sign up for Rakuten](/how-to-sign-up-for-rakuten/); for what happens after, see [how Rakuten works, step by step](/how-does-rakuten-work-step-by-step/).
+Every figure below was read on Rakuten's own pages on December 2, 2026. The terms and the help pages on joining, payment, tracking and returns were read again on January 2, 2027. The terms carry the date December 10, 2026: the idle fee is unchanged, and the minimum payout is $5.00 (it was $5.01). For the joining step, see [how to sign up for Rakuten](/how-to-sign-up-for-rakuten/); for what happens after, see [how Rakuten works, step by step](/how-does-rakuten-work-step-by-step/).
 
 ## What it costs in money
 
@@ -19366,7 +19366,7 @@ Stores pay Rakuten a commission when it sends them a shopper who buys. Rakuten k
 
 ## Is the joining bonus free too
 
-The bonus for new members costs nothing, but it is not paid for joining alone. As read on December 2, 2026, the welcome bonus terms ask for at least $25 of purchases that earn cash back within 90 days, and the referral offer asks for $50. The two cannot be combined. Rakuten's home page offered an extra 10% cash back for new members on eligible rates, up to an extra $50. The referral page, read December 28, 2026, showed $50 after $50 of purchases, for members who join by 11:59 PM Pacific on March 31, 2027. Amounts vary and change.
+The bonus for new members costs nothing, but it is not paid for joining alone. As read on December 2, 2026, the welcome bonus terms ask for at least $25 of purchases that earn cash back within 90 days, and the referral offer asks for $50. The two cannot be combined. Rakuten's home page offered an extra 10% cash back for new members on eligible rates, up to an extra $50. The referral page, read January 2, 2027, showed $50 after $50 of purchases; the last moment to join is March 31, 2027, 11:59 PM Pacific. Amounts vary and change.
 
 | New-member offer seen December 2, 2026 | Spend needed | Window |
 |---|---|---|
@@ -19374,7 +19374,7 @@ The bonus for new members costs nothing, but it is not paid for joining alone. A
 | Welcome bonus (store pages) | $25 of qualifying purchases, per the welcome bonus terms | 90 days from joining |
 | Home page welcome reward (read again January 1, 2027) | None named; an extra 10% on eligible rates, up to an extra $50 | 7 days from joining |
 
-A member who joins on December 28, 2026 has to March 27, 2027 to reach the total; one who joins on March 31, 2027 has to June 28, 2027. An order placed the day you join can count; see [joining today and earning the same day](/join-rakuten-today-earn-cash-back-same-day/). See also [how the sign-up and referral bonuses work](/rakuten-50-bonus-how-it-works/) and [welcome bonus or referral bonus](/rakuten-welcome-bonus-vs-referral-bonus/).
+A member who joins on January 2, 2027 has to April 2, 2027 to reach the total; one who joins on January 31 has to May 1, 2027 (April 30 to be safe). An order placed the day you join can count; see [joining today and earning the same day](/join-rakuten-today-earn-cash-back-same-day/). See also [how the sign-up and referral bonuses work](/rakuten-50-bonus-how-it-works/) and [welcome bonus or referral bonus](/rakuten-welcome-bonus-vs-referral-bonus/).
 
 ## Who should skip it
 
@@ -32238,8 +32238,7 @@ Stores at their highest rate today: https://itsworththefee.com/rakuten-stores-at
 # Does Rakuten pay you to open a credit card? 12 cards, up to $325
 
 Source: https://itsworththefee.com/rakuten-pays-you-to-open-a-credit-card/
-Rakuten's bonus read: 2027-01-02
-Other facts checked: 2026-12-21
+Facts checked: 2027-01-02
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
 Yes. Rakuten's public credit card page, read signed out on January 2, 2027, listed 12 cards that earn cash back when a new account is approved. At the top of the list: Bank of America Premium Rewards, $325. Cards above the earlier amount Rakuten shows beside them: 7. Rakuten pays this itself, so on a bank's card it comes on top of the bank's own welcome offer. You need a Rakuten account that pays cash, not points, before you apply.
@@ -32283,7 +32282,7 @@ Cards that stood below their own highest amount since December 21, 2026 on Janua
 
 Rakuten gives no end date for these amounts and no notice before they move, so nobody can tell you when a higher one comes back. They have come back before: in November one Frequent Miler reader saw the Citi cards go from $150 to $50 from one day to the next, and on November 23 Doctor of Credit listed $145 to $175 again.
 
-For a longer look back, Doctor of Credit keeps a dated log. Its entry of December 29, 2026, read on January 1, 2027, called $375 for Citi Strata Elite and $300 for Citi Strata Premier new all-time highs; for Citi Double Cash it was $275, earlier in December. The log's highest Bank of America entries include Travel Rewards at $400 on September 28 and Premium Rewards at $425 on October 6, 2026. The "earlier amount" in the first table is the one Rakuten prints beside the new one, not last week's figure.
+For a longer look back, Doctor of Credit keeps a dated log. Its entry of December 29, 2026, still the newest on January 2, 2027, called $375 for Citi Strata Elite and $300 for Citi Strata Premier new all-time highs; for Citi Double Cash it was $275, earlier in December. The log's highest Bank of America entries include Travel Rewards at $400 on September 28 and Premium Rewards at $425 on October 6, 2026. The "earlier amount" in the first table is the one Rakuten prints beside the new one, not last week's figure.
 
 ## Can a brand-new Rakuten member get it?
 
@@ -32940,15 +32939,14 @@ Stores at their highest rate today: https://itsworththefee.com/rakuten-stores-at
 # Is there a Rakuten promo code today? New members, existing members, and why the bonus amounts differ
 
 Source: https://itsworththefee.com/rakuten-promo-code-today/
-Rakuten's bonus read: 2027-01-02
-Other facts checked: 2026-12-23
+Facts checked: 2027-01-02
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-No: on December 23, 2026, as on December 7, 8, 10, 11 and 14, Rakuten's own pages, read signed out in the morning, showed no promo code to type in for joining or for a bonus. A new member's bonus comes from how the account is opened: a member's referral link showed $50 after $50 of purchases, while Rakuten's own pages showed a welcome bonus of $10, $20 or an extra 10% cash back, depending on the page. On January 2, 2027, Rakuten's referral page again showed $50 for a new member after $50 of qualifying purchases within 90 days of joining; the pages that would show a promo code were last read on December 23.
+No: on January 2, 2027, as on December 8, 10, 11, 14 and 23, Rakuten's own pages, read signed out in the morning, showed no promo code to type in for joining or for a bonus. A new member's bonus comes from how the account is opened: a member's referral link showed $50 after $50 of purchases, while Rakuten's own pages showed a welcome bonus of $10, $20 or an extra 10% cash back, depending on the page. On January 2, 2027, Rakuten's referral page again showed $50 for a new member after $50 of qualifying purchases within 90 days of joining; the pages that would show a promo code were last read on January 2.
 
 This page is information, not financial advice. The button on this page is this site's own refer-a-friend link; if you join through it and qualify, this site also gets a $50 Referral Bonus from Rakuten. Offers change, and the page you join from shows the one that applies to you.
 
-## What each kind of member can get, December 23, 2026
+## What each kind of member can get, January 2, 2027
 
 | Who | What Rakuten's pages showed | What it asks | Promo code needed? |
 |---|---|---|---|
@@ -32967,8 +32965,8 @@ Rakuten runs several sign-up offers at once, and each page shows its own:
 
 - **The $50** is the referral offer. On December 4 the referral link page read "Your friend invites you to join and get a $50 bonus when you spend $50." Rakuten's own Refer-A-Friend page showed $50 too.
 - **The $10 and $20** are the standard Welcome Bonus. On December 10, 2026, as on December 5 to 8, the home page's join banner text read "a $20 Welcome Bonus when you spend $25", and its page description named "an extra 10% Cash Back boost" instead of a dollar amount. On December 4 the home page and the Best Buy store page described "a $10 Welcome Bonus" in their page descriptions, while text built into the same pages said "a $20 Welcome Bonus when you spend $25." Which of the two a given visitor sees is not confirmed.
-- **The extra 10%** is the Boost Bonus, shown on the home page on December 4, 5, 6 and 7, again on December 22 and 23, and on January 1, 2027, as "an extra 10% Cash Back as your welcome reward. Earn up to an extra $50!" By the home page's sign-up window, read January 1, it runs for 7 days: [what it pays next to the $50](/rakuten-welcome-bonus-vs-referral-bonus/).
-- **A second $50** is the extension offer at rakuten.com/50, read again on December 23: three purchases of $25 or more with the Rakuten browser extension. Its page says 30 days and its terms say 45 days, so the shorter window is the safe one to plan on. More: [the Rakuten extension $50 offer](/rakuten-50-extension-bonus-3-purchases/).
+- **The extra 10%** is the Boost Bonus, shown on the home page on December 4, 5, 6 and 7, again on December 22 and 23, and on January 1 and 2, 2027, as "an extra 10% Cash Back as your welcome reward. Earn up to an extra $50!" By the home page's sign-up window, read January 1, it runs for 7 days: [what it pays next to the $50](/rakuten-welcome-bonus-vs-referral-bonus/).
+- **A second $50** is the extension offer at rakuten.com/50, read again on January 2, 2027: three purchases of $25 or more with the Rakuten browser extension. Its page says 30 days and its terms say 45 days, so the shorter window is the safe one to plan on. More: [the Rakuten extension $50 offer](/rakuten-50-extension-bonus-3-purchases/).
 - **A $30 amount** stood in the referral page's share-message text on December 4, 2026: "get $30 after you spend $30." The offer terms on the same page name $50.
 
 **A $40 bonus:** not found on any Rakuten page read on December 4, 2026, so not confirmed. Rakuten's referral FAQ says amounts "are subject to change from time to time" and that the new member gets the bonus that was available on the day of sign-up, so a page showing another number may be from a different day or a different offer. The amount on the page you join from is the one to go by.
@@ -33006,7 +33004,7 @@ Rakuten's terms say "Each person is limited to one Account." An existing member 
 ## Quick answers
 
 **Is there a Rakuten promo code for new members today?**
-No. Rakuten's own pages, last read for a code on December 23, 2026, showed none, and none is needed. Rakuten's refer-a-friend page, read January 2, 2027, states $50 after $50 of purchases for a new member who joins through a member's link. A store page showed a $10 welcome bonus, and the home page an extra 10%, up to $50; a $20 text was last seen on December 10.
+No. Rakuten's own pages, last read for a code on January 2, 2027, showed none, and none is needed. Rakuten's refer-a-friend page, read January 2, 2027, states $50 after $50 of purchases for a new member who joins through a member's link. A store page showed a $10 welcome bonus, and the home page an extra 10%, up to $50; a $20 text was last seen on December 10.
 
 **Can existing Rakuten members get a sign-up bonus?**
 No. Rakuten's bonus terms say only new members are eligible, and each person is limited to one account.
@@ -47136,7 +47134,7 @@ Source: https://itsworththefee.com/rakuten-trip-com-cash-back-how-it-works/
 Rates read: 2027-01-02
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On January 2, 2027, Rakuten's page for Trip.com showed up to 5% cash back. The 5% is for rental cars; hotels earn 3%, flights 1%. Rakuten's terms on that page, read January 1, 2027, say domestic flights, taxes, oil fees and gift cards (bought or used to pay) earn nothing, and a coupon code not listed on Rakuten voids the cash back. It showed the same headline rate on all 32 days we read it since Dec 2. BeFrugal's page for Trip.com showed up to 12% cash back the same morning, for a new member's first order (at most $6 extra), then up to 7%.
+On January 2, 2027, Rakuten's page for Trip.com showed up to 5% cash back. The 5% is for rental cars; hotels earn 3%, flights 1%. Rakuten's terms on that page, read January 2, 2027, say flights within China, taxes, oil fees and gift cards (bought or used to pay) earn nothing, and a coupon code not listed on Rakuten voids the cash back. It showed the same headline rate on all 32 days we read it since Dec 2. BeFrugal's page for Trip.com showed up to 12% cash back the same morning, for a new member's first order (at most $6 extra), then up to 7%.
 
 ## Every reading of Trip.com
 
@@ -47177,16 +47175,16 @@ On January 2, 2027, Rakuten's page for Trip.com showed up to 5% cash back. The 5
 
 ## What Rakuten's page says does not earn cash back at Trip.com
 
-Read 2027-01-01.
+Read 2027-01-02.
 
-- Domestic flights earn nothing.
+- Flights within China earn nothing.
 - Oil fees, taxes and gift cards (bought or redeemed) earn nothing.
 - A coupon code not listed on Rakuten voids the cash back.
 
 ## Quick answers
 
 **What is the Rakuten cash back rate at Trip.com today?**
-On January 2, 2027, Rakuten's page for Trip.com showed up to 5% cash back. The 5% is for rental cars; hotels earn 3%, flights 1%. Rakuten's terms on that page, read January 1, 2027, say domestic flights, taxes, oil fees and gift cards (bought or used to pay) earn nothing, and a coupon code not listed on Rakuten voids the cash back. It showed the same headline rate on all 32 days we read it since Dec 2. BeFrugal's page for Trip.com showed up to 12% cash back the same morning, for a new member's first order (at most $6 extra), then up to 7%.
+On January 2, 2027, Rakuten's page for Trip.com showed up to 5% cash back. The 5% is for rental cars; hotels earn 3%, flights 1%. Rakuten's terms on that page, read January 2, 2027, say flights within China, taxes, oil fees and gift cards (bought or used to pay) earn nothing, and a coupon code not listed on Rakuten voids the cash back. It showed the same headline rate on all 32 days we read it since Dec 2. BeFrugal's page for Trip.com showed up to 12% cash back the same morning, for a new member's first order (at most $6 extra), then up to 7%.
 
 **What is the highest Rakuten rate Trip.com has shown?**
 Every one of our 32 daily readings since December 2, 2026 showed up to 5% cash back, so there is no higher or lower reading to compare.
@@ -47195,7 +47193,7 @@ Every one of our 32 daily readings since December 2, 2026 showed up to 5% cash b
 In 32 daily readings since December 2, 2026, the headline changed 0 times. It has shown up to 5% cash back on every reading.
 
 **What is excluded from Rakuten cash back at Trip.com?**
-As read on January 1, 2027 from the terms on Rakuten's page for Trip.com: Domestic flights earn nothing. Oil fees, taxes and gift cards (bought or redeemed) earn nothing. A coupon code not listed on Rakuten voids the cash back.
+As read on January 2, 2027 from the terms on Rakuten's page for Trip.com: Flights within China earn nothing. Oil fees, taxes and gift cards (bought or redeemed) earn nothing. A coupon code not listed on Rakuten voids the cash back.
 
 ## Sources
 
