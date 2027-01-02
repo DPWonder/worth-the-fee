@@ -12,7 +12,7 @@ Yes, the $80 referral bonus is a real offer from Capital One Shopping, but as re
 
 Joining without a link is a different offer: read December 6, 2026, Capital One Shopping's home page showed no bonus for joining, while a referral link showed $80. The two are side by side on [referral link or signing up directly](/capital-one-shopping-referral-link-vs-signing-up-directly/).
 
-This page is information, not financial advice. This site's own referral link is switched off for now. When it is on and you join through it and qualify, the person who runs this site also gets $80 in Capital One Shopping rewards. That is a reason to check the claims here against Capital One Shopping's own pages, which are listed at the bottom.
+This page is information, not financial advice. The button on this page is this site's own referral link; if you join through it and qualify, the person who runs this site also gets $80 in Capital One Shopping rewards. That is a reason to check the claims here against Capital One Shopping's own pages, which are listed at the bottom.
 
 ## What is true and what is not
 

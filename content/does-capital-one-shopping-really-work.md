@@ -9,7 +9,7 @@ checked: 2026-12-21
 
 The Capital One Shopping extension and phone app are free: they compare prices, try coupon codes at checkout and pay Shopping Rewards at partner stores. You press Activate, finish the order in the same visit, and redeem the rewards for e-gift cards, not cash, from a $5.00 balance. No Capital One card is needed. It works for online orders only: as read on December 21, 2026, in-store orders earn nothing, and its Amazon page showed no rewards rate.
 
-This page is information, not financial advice. This site's own referral link is switched off for now. When it is on and you join through it and qualify, the person who runs this site also gets Capital One Shopping rewards. That is a reason to check the claims here against the sources listed at the bottom.
+This page is information, not financial advice. The button on this page is this site's own referral link; if you join through it and qualify, the person who runs this site also gets Capital One Shopping rewards. That is a reason to check the claims here against the sources listed at the bottom.
 
 More on it: [is Capital One Shopping worth it](/is-capital-one-shopping-worth-it/), [which gift cards rewards buy](/capital-one-shopping-gift-card-options/) and [do the rewards expire](/do-capital-one-shopping-rewards-expire/).
 

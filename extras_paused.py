@@ -20,7 +20,9 @@ import next_terms
 
 LEAD_OPEN = True
 NO_BUTTONS = True
-LIKE = "rakuten-nike-cash-back-how-it-works"
+# The store pages whose Rakuten box is copied, first one that has it (2027-01-01: it was Nike's page alone; Nike showed no cash back that morning, its box went, and twelve pages about
+# the paused program stood without any button from 5:37 AM to the evening). After these every other store page; none at all stops the build.
+LIKES = ("rakuten-target-cash-back-how-it-works", "rakuten-best-buy-cash-back-how-it-works", "rakuten-lowes-cash-back-how-it-works", "rakuten-ulta-cash-back-how-it-works")
 OWNERS = {"rakuten-referral-link-if-you-already-have-an-account"}   # its readers have Rakuten already
 SAID = {"capitaloneshopping": {   # the words of build.py that offer the program in a shared box
     "quick": r"Capital One Shopping: \$\d+ in rewards[^()]*\([^()]*\)",
@@ -60,12 +62,22 @@ def _terms():
     return (s["now"], s["spend"], s["days"]) if s else ("$50", "$50", 90)
 
 
+_BOX = re.compile(r'<p class="minicta"><span>(Referral link: we earn if you sign up\.) ((?:(?!</p>).)*?)</span> (<a [^>]*data-go="rakuten" data-pos="top"[^>]*>[^<]*</a>)</p>', re.S)
+
+
+def _like(b):
+    """The finished page whose Rakuten box and tip are copied: a store that shows cash back today, so that nothing in them speaks of a store without."""
+    for slug in (*LIKES, *sorted(p.parent.name for p in b.OUT.glob("rakuten-*-cash-back-how-it-works/index.html"))):
+        f = b.OUT / slug / "index.html"
+        page = f.read_text() if f.exists() else ""
+        if _BOX.search(page) and "Not with an order at" not in page:
+            return page
+    raise SystemExit("extras_paused.py: no store page has Rakuten's box to copy; the pages about the paused program would stand without a button. Nothing is built.")
+
+
 def _open_box(b):
-    """Rakuten's own box from the page LIKE: first why it stands here, then the button, then the dated terms. In January too, without a last day until Rakuten names one."""
-    like = b.OUT / LIKE / "index.html"
-    m = re.search(r'<p class="minicta"><span>(Referral link: we earn if you sign up\.) ((?:(?!</p>).)*?)</span> (<a [^>]*data-go="rakuten" data-pos="top"[^>]*>[^<]*</a>)</p>', like.read_text(), re.S) if like.exists() else None
-    if not m:
-        return ""
+    """Rakuten's own box from a store page: first why it stands here, then the button, then the dated terms. In January too, without a last day until Rakuten names one."""
+    m = _BOX.search(_like(b))
     (now, spend, days), last = _terms(), next_terms.join_by()
     why = (f"<strong>What you can start here today: Rakuten's {now}.{f' The last day to join for it is {last}.' if last else ''}</strong> Rakuten is another free cash back site. It pays by check "
            f"or PayPal, not in gift cards, and needs no browser extension. It asks for more: {spend} of qualifying orders within {days} days, not $10.")
@@ -74,9 +86,8 @@ def _open_box(b):
 
 
 def _open_tip(b):
-    """What brings Rakuten's $50, word for word as it stands under its button on the page LIKE."""
-    like = b.OUT / LIKE / "index.html"
-    m = re.search(r'<p class="fine firstorder">.*?</p>', like.read_text(), re.S) if like.exists() else None
+    """What brings Rakuten's $50, word for word as it stands under its button on that store page."""
+    m = re.search(r'<p class="fine firstorder">.*?</p>', _like(b), re.S)
     return m.group(0) if m and "Rakuten" in m.group(0) else ""
 
 
@@ -193,7 +204,7 @@ def _no_buttons(page, key, name, slug):
 def place(paused):
     b, n, led, first, gone = x._b(), 0, 0, 0, 0
     today = datetime.date.today().isoformat()
-    box = _open_box(b)
+    box = _open_box(b) if paused else ""
     tip = _open_tip(b) if box else ""
     for key, day in paused.items():
         name = b.LINKS[key]["name"]

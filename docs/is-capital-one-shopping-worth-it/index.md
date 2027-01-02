@@ -12,7 +12,7 @@ What a new member gets: through a member's referral link, $80 in Shopping Reward
 
 Joining without a link is a different offer: read December 6, 2026, Capital One Shopping's home page showed no bonus for joining, while a referral link showed $80. The two are side by side on [referral link or signing up directly](/capital-one-shopping-referral-link-vs-signing-up-directly/).
 
-This page is information, not financial advice. This site's own referral link is switched off for now. When it is on and you join through it and qualify, the person who runs this site also gets Capital One Shopping rewards. That is a reason to check the claims here against the sources listed at the bottom.
+This page is information, not financial advice. The button on this page is this site's own Rakuten referral link. If you join through it and qualify, the person who runs this site also gets a $50 bonus from Rakuten. Our Capital One Shopping link is off. That is a reason to check the claims here against the sources listed at the bottom.
 
 ## Who it suits, and who should skip it
 

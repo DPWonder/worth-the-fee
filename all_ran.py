@@ -8,7 +8,10 @@ This is the last step before the commit. It compares what was built with what th
   2. a page of content/ was not built;
   3. a built page is cut off (it does not end with </html>) or is empty;
   4. the lists guard.py reads (protected pages, locked openings) lost more than a tenth since the last run (private lists, on the Mac only);
-  5. a finished page or file holds our own numbers or a word that is not for the public (public_words.py).
+  5. a finished page or file holds our own numbers or a word that is not for the public (public_words.py);
+  6. a page that is live with a join button has none any more (2027-01-01: twelve pages lost theirs in a reading nobody watched, and guard.py counts the buttons of a
+     paused link as there). Tried on the 277 publishes since December 20: it stops that one and one page that gave its button up on purpose. A page that shall have
+     none gets a line in research/no-button.txt.
 
 It says, without stopping, when the newest reading holds fewer than nine tenths of the stores of the reading before, and when the times stores give to report
 missing cash back (claims.py) have not been read for three days or hold sentences a person has to look at.
@@ -19,6 +22,7 @@ Undo: take its line out of publish.sh and the two workflow files.
 """
 import csv
 import json
+import re
 import subprocess
 import sys
 from collections import Counter
@@ -35,6 +39,15 @@ def live_before():
     """Every address the last commit answers at."""
     out = subprocess.run(["git", "ls-tree", "-r", "--name-only", "-z", "HEAD", "docs"], cwd=ROOT, capture_output=True, text=True, check=True).stdout
     return {p[len("docs/"):] for p in out.split("\0") if p.endswith("index.html")}
+
+
+def buttons_lost(now):
+    """Pages of the last commit with a button to one of our links whose new page has none; a link that is only named in a comment or in a count is none."""
+    out = subprocess.run(["git", "grep", "-l", "-E", 'href="/go/[a-z]+/"', "HEAD", "--", "docs/index.html", "docs/*/index.html"], cwd=ROOT, capture_output=True, text=True).stdout
+    had = {l.split(":docs/", 1)[1] for l in out.splitlines() if ":docs/" in l and ":docs/go/" not in l}
+    f = ROOT / "research" / "no-button.txt"
+    fine = {l.split("#")[0].strip() for l in f.read_text().splitlines()} if f.exists() else set()
+    return [p for p in sorted(had & now) if p[:-len("/index.html")] not in fine and not re.search(rb'href="/go/[a-z]+/"', (DOCS / p).read_bytes())]
 
 
 def lists():
@@ -83,6 +96,7 @@ def main():
     n, old = lists(), json.loads(NOTE.read_text()) if NOTE.exists() else {}
     bad += [f"the list {k}.json holds {n.get(k, 0)} pages, {old[k]} at the last publish" for k in old if n.get(k, 0) < 0.9 * old[k]]
     bad += public_words.find("docs")
+    bad += [f"no join button any more on /{p[:-len('index.html')]} (on purpose? one line in research/no-button.txt)" for p in buttons_lost(now)]
     if bad:
         print(f"NOT ALL OF IT RAN, or something is not for the public: {len(bad)} thing(s); nothing published.")
         print("\n".join(" - " + b for b in bad[:20]) + (f"\n   and {len(bad) - 20} more" if len(bad) > 20 else ""))

@@ -10,7 +10,7 @@ canonical: capital-one-shopping-sign-up-bonus
 
 On December 10, 2026, as on December 6, a Capital One Shopping referral link opened a page that read "A friend just gifted you an $80 Referral Bonus", while Capital One Shopping's own home page, opened the same day without a link, showed no bonus for joining. On December 6 the home page showed store offers instead, such as $25 back on a $50 Walmart order. So the $80 is tied to the link: an account opened directly does not carry it.
 
-This page is information, not financial advice. This site's own referral link is switched off for now. When it is on and you join through it and qualify, the person who runs this site also gets $80 in Capital One Shopping rewards. The offer is for first-time users only.
+This page is information, not financial advice. The button on this page is this site's own referral link. If you join through it and qualify, the person who runs this site also gets $80 in Capital One Shopping rewards. The offer is for first-time users only.
 
 ## The two ways in, read on December 6, 2026
 

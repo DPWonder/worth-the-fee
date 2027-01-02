@@ -9,7 +9,7 @@ checked: 2026-12-28
 
 As read on December 28, 2026, a Capital One Shopping referral link gives a new user an $80 Referral Bonus in Shopping Rewards for three steps: create an account through the link, install the browser extension within 7 days, and spend at least $10 within 30 days of installing it. A member's invite page, read the same day, says "Give $80, Get $80". The $80 is not cash: Capital One Shopping's terms say rewards "may never be redeemed for cash", and they are exchanged for e-gift cards from a $5.00 balance.
 
-This page is information, not financial advice. This site's own referral link is switched off for now. When it is on and you join through it and qualify, the person who runs this site also gets $80 in Capital One Shopping rewards. The offer is for first-time users; it does nothing for anyone who has had an account before.
+This page is information, not financial advice. The button on this page is this site's own referral link. If you join through it and qualify, the person who runs this site also gets $80 in Capital One Shopping rewards. The offer is for first-time users; it does nothing for anyone who has had an account before.
 
 ## The offer as read on December 28, 2026
 
