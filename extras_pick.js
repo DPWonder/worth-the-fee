@@ -10,6 +10,14 @@
   function pct(r) { var m = /^(Up to )?([\d.]+)%$/.exec(r); return m && +m[2] > 0 ? [m[2], !!m[1]] : null; }
   function val(c) { var x = c.firstChild.textContent.trim(); return x == 'No cash back' ? 'None' : x; }
   function say(r) { return r == 'None' ? 'no cash back' : r.charAt(0).toLowerCase() + r.slice(1); }
+  function usd(r) { var m = /^(?:Up to )?\$([\d.]+)$/.exec(r); return m ? +m[1] : null; }
+  /* which join buttons stand in a line, and the sentence beside them: F.j, with Rakuten's button and without */
+  function doors(p, r, f) {
+    [].forEach.call(p.querySelectorAll('a[data-go]'), function (x) { x.hidden = !(x.getAttribute('data-go') == 'rakuten' ? r : f); });
+    var w = p.querySelector('.fine');
+    if (w) w.textContent = !r ? F.j[1] : f ? F.j[0] : F.j[0].replace('the site you joined', 'Rakuten');
+    p.hidden = !(r || f);
+  }
   function money(p) { return '$' + (Math.floor(p * 100 + 0.5 + 1e-9) / 100).toFixed(2); }   /* on every $100 */
   function put(p, x, strong) { var e = strong ? D.createElement('strong') : D.createTextNode(x); if (strong) e.textContent = x; p.appendChild(e); }
   [].forEach.call(t.tBodies[0].rows, function (r) {
@@ -38,7 +46,11 @@
     if (F.n.indexOf(n) >= 0) {   /* no new-member sum here, and the note says why */
       set('data-plus', null);
       if (line) line.remove();
-      [].forEach.call(c.querySelectorAll('.occta'), function (x) { x.remove(); });
+      /* until 2027-01-01 no button stood here, though a site pays: 11 of the 100 stores of one page, 24 of the 317 of the other. The site that pays more has one; both when they pay
+         the same, when BeFrugal's rate is a top rate only, or when only a new member's first order earns more there */
+      [].forEach.call(c.querySelectorAll('.occta'), function (x) {
+        doors(x, !b || +a[0] >= +b[0] || (b[1] && !a[1]), b && (+b[0] >= +a[0] || (rep && rep[3] > +a[0])));
+      });
     } else if (line) line.textContent = '';
     c.querySelector('.ochead strong').textContent = 'Your order at ' + n;
     c.querySelector('.ocres').textContent = '';
@@ -92,7 +104,9 @@
       out.appendChild(x);
       put(out, '.');
     }
-    only.hidden = !(rk == 'None' && bf != 'None');
+    /* no percentage at Rakuten, so no sum: a dollar amount there, or nothing */
+    if (a) only.hidden = true;
+    else doors(only, rk != 'None' && (bf == 'None' || usd(bf) === null || usd(rk) >= usd(bf)), bf != 'None' && (rk == 'None' || usd(bf) === null || usd(bf) >= usd(rk)));
     hold.hidden = !a;
     if (a) draw(n, a, b);
     if (!sent[n]) {

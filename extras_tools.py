@@ -457,6 +457,10 @@ def pick_html(b, slug, day, rows):
              "l": {s: LIMIT[s] for s in paid if s in LIMIT}, "t": {s: pick_note(b, s, offer, new.get(s)) for s in paid if b.earns_nothing(s) or b.bf_split(s, day) or b.bf_only(s, day) or b.bf_nothing(s) and bf_for(b, s, day)},
              "c": {s: _short(x) for s in by if (x := bf_for(b, s, day)) and x[2] != SAYS[0]},   # BeFrugal's rates where one does not hold for every order
              "w": SAYS,
+             # beside the buttons where the order may not bring Rakuten's bonus (a trip, a tax return, an amount in dollars), and beside BeFrugal's alone
+             "j": ["Referral link: we earn if you sign up." + (f" Rakuten's ${offer['bonus']} is for new members who spend ${offer['asks']} within {offer['days']} on items that earn cash back. Whether this order counts "
+                   "toward it is not certain, so plan another one for it." if offer else "") + " Open the store from the site you joined.",
+                   "Referral link: we earn if you join and earn cash back. BeFrugal is free to join; open the store from its site or extension."],
              "r": pick_note(b, "{s}", offer, None), "u": pick_note(b, "{s}", None, None), "all": b.BASE + b.RATES_TODAY}   # t: a store's own note; r: a travel site without one; u: any other store without one
     calc, tag = calc_html(first, by[first][0], day, bf_for(b, first, day), False, offer), _js_tag()
     calc = re.sub(r'<p class="ocnot">.*?</p>', "", calc.removesuffix(tag), flags=re.S).replace("What that is worth on your order", f"Example: an order at {e(first)}", 1)
@@ -464,7 +468,8 @@ def pick_html(b, slug, day, rows):
     at = calc.index('<p class="occta">') if '<p class="occta">' in calc else calc.rindex('<p class="fine">')
     calc = calc[:at] + f'<p class="ocnot">{e(pick_note(b, first, offer, offer))}</p>' + calc[at:]
     bf = b.LINKS.get("befrugal", {}).get("button", "")
-    only = (f'<p class="occta" id="pk-bf" hidden><a class="btn small" rel="sponsored nofollow" data-go="befrugal" data-pos="pick-bf" href="{b.BASE}go/befrugal/">{e(bf)}</a>'
+    only = (f'<p class="occta" id="pk-bf" hidden><a class="btn small" rel="sponsored nofollow" data-go="rakuten" data-pos="pick" href="{b.BASE}go/rakuten/" hidden>{e(b.LINKS["rakuten"]["button"])}</a>'
+            f'<a class="btn small" rel="sponsored nofollow" data-go="befrugal" data-pos="pick-bf" href="{b.BASE}go/befrugal/">{e(bf)}</a>'
             f'<span class="fine">Referral link: we earn if you join and earn cash back. BeFrugal is free to join; open the store from its site or extension.</span></p>') if bf else '<p id="pk-bf" hidden></p>'
     return ('<style>.pick{scroll-margin-top:84px;margin:0 0 24px;padding:14px 16px;border:1px solid var(--line);border-radius:14px;background:var(--card)}.pick .ordercalc{margin:14px 0 0;padding:14px 0 0;border:0;'
             'border-top:1px solid var(--line);border-radius:0;background:none}.pick label{display:block}.pick #pk-q{display:block;width:100%;max-width:24rem;margin:8px 0 0;padding:10px 12px;font:inherit;'
