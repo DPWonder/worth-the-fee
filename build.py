@@ -4933,7 +4933,8 @@ def write(path, text):
 
 
 def page_md(pg):
-    return (f'# {pg["title"]}\n\nSource: {SITE}{pg["slug"]}/\n' + (f'Rakuten\'s bonus read: {pg["bonus_read"]}\nOther facts checked' if pg.get("bonus_read") else 'Facts checked') + f': {pg.get("checked", "")}\n'
+    return (f'# {pg["title"]}\n\nSource: {SITE}{pg["slug"]}/\n' + (f'Rakuten\'s bonus read: {pg["bonus_read"]}\nOther facts checked' if pg.get("bonus_read") else f'Public offer read: {pg.get("checked", "")}\nOther facts checked' if pg.get("other_checked") else 'Facts checked')
+            + f': {pg.get("other_checked") or pg.get("checked", "")}\n'
             f'Publisher: {NAME} (independent; some pages end with a disclosed referral link)\n\n{pg["body"]}\n')
 
 
@@ -6564,6 +6565,8 @@ def build():
             disclosure = (f'<p class="disclosure">This page contains a referral link. We earn points or cash if you sign up '
                           f'through it. <a href="{BASE}disclosure/">How we earn</a>.</p>')
         stamp = f'Facts checked {nice}'
+        if pg.get("other_checked"):   # owner 2027-01-02: on the Amex link pages only the public offer was read on the newer day; "Facts checked" claimed the whole page
+            stamp = f'Public offer read {nice}. Other facts checked {date.fromisoformat(str(pg["other_checked"])).strftime("%B %-d, %Y")}'
         if pg.get("bonus_read"):
             stamp = f'{"Rates and " if pg["with_rates"] and RATE_DAY == pg["bonus_read"] else ""}Rakuten\'s bonus read {date.fromisoformat(pg["bonus_read"]).strftime("%B %-d, %Y")}. Other facts checked {nice}'
         if sr and date.fromisoformat(sr[2]) > date.fromisoformat(str(pg.get("checked", sr[2]))):
@@ -6677,7 +6680,8 @@ def build():
     HOME_CARDS, HOME_PER_TOPIC = 8, 2
     picked, per_topic = [], {}
     # last in line, whatever its day: the page that the home page names under its buttons (extras_code.py, owner 2026-12-23)
-    for p in sorted(pages, key=lambda p: (p["slug"] not in (extras_code.SLUG, extras_nofee.SLUG, "rakuten-sofi-400-december-30-2026"), p.get("bonus_read") or p.get("checked", ""), FIRST_PUBLISHED.get(p["slug"], ""), p["slug"]), reverse=True):
+    for p in sorted(pages, key=lambda p: (p["slug"] not in (extras_code.SLUG, extras_nofee.SLUG, "rakuten-sofi-400-december-30-2026"),
+                                          p.get("bonus_read") or (p.get("other_checked") if p["slug"] == AMEX_GOLD else "") or p.get("checked", ""), FIRST_PUBLISHED.get(p["slug"], ""), p["slug"]), reverse=True):
         if per_topic.get(p["topic"], 0) < HOME_PER_TOPIC:
             per_topic[p["topic"]] = per_topic.get(p["topic"], 0) + 1
             picked.append(p)

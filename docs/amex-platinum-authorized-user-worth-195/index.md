@@ -66,7 +66,7 @@ Amex also offers a Companion Platinum Card with no annual fee. The Points Guy de
 
 The Points Guy gives a minimum age of 13. The maximum number of additional Platinum cards on one account is not confirmed.
 
-An additional cardholder who later wants their own Platinum account can still be eligible for a welcome offer on it, according to One Mile at a Time. Offers vary by applicant and change; the public offers, last read December 23, 2026, are on [the Amex Platinum welcome offer right now](/amex-platinum-welcome-offer-today/).
+An additional cardholder who later wants their own Platinum account can still be eligible for a welcome offer on it, according to One Mile at a Time. Offers vary by applicant and change; the public offers, last read January 1, 2027, are on [the Amex Platinum welcome offer right now](/amex-platinum-welcome-offer-today/).
 
 ## Who should skip it
 
@@ -92,6 +92,7 @@ Yes, with the $195 additional Platinum card. The no-fee Companion card does not 
 
 ## Sources
 
+- [Bonusfolio: Amex welcome offers, read January 1, 2027](https://bonusfolio.com/amex-gold-bonus/)
 - [Bonusfolio: Amex welcome offers, read January 1, 2027](https://bonusfolio.com/amex-platinum-bonus/)
 - [American Express: Platinum Card page, welcome offer last read December 23, 2026](https://www.americanexpress.com/us/credit-cards/card/platinum/)
 - [The Points Guy: authorized users on the Amex Platinum](https://thepointsguy.com/guide/why-add-authorized-users-amex-platinum/)

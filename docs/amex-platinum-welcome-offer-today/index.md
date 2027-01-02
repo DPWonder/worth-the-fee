@@ -33,7 +33,7 @@ Each 175,000 in this table was worded "as high as" and asked for $12,000 in the 
 
 Both pages list the same four steps after approval: find out your offer amount, accept the card with that offer, spend $12,000 in 6 months, receive the points. Both also carry the line "Welcome offers vary and you may not be eligible for an offer."
 
-The Gold Card on Amex's public page, read December 23, 2026: as high as 100,000 Membership Rewards points after $8,000 in purchases in the first 6 months, with a $325 annual fee. How its referral route compares is on [Amex Gold referral offer vs public offer](/amex-gold-referral-link-december-2026/).
+The Gold Card at Bonusfolio, read January 1, 2027: as high as 100,000 Membership Rewards points after $8,000 in purchases in the first 6 months, with a $325 annual fee. How its referral route compares is on [Amex Gold referral offer vs public offer](/amex-gold-referral-link-december-2026/).
 
 ## Why the two numbers differ
 
@@ -66,6 +66,7 @@ $895 for the basic card, as read on Amex's Platinum Card page on December 22, 20
 
 ## Sources
 
+- [Bonusfolio: Amex welcome offers, read January 1, 2027](https://bonusfolio.com/amex-gold-bonus/)
 - [Bonusfolio: Amex welcome offers, read January 1, 2027](https://bonusfolio.com/amex-platinum-bonus/)
 - [American Express: the Platinum Card](https://www.americanexpress.com/us/credit-cards/card/platinum/)
 - [American Express: Refer a Friend (the referral program)](https://www.americanexpress.com/en-us/referral)
