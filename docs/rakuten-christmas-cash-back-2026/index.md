@@ -81,7 +81,7 @@ The dates are the ones The Krazy Coupon Lady expects from last season ([its sche
 
 "None" means the site showed no cash back at that store. Online cash back needs an order on the store's website; what is bought in the store counts only with one of Rakuten's separate [in-store offers](/rakuten-in-store-cash-back-how-it-works/). Two catches:
 
-- **[Kohl's](/rakuten-kohls-cash-back-how-it-works/):** the part paid with Kohl's Cash earns nothing, and neither does an order paid with Apple Pay. Kohl's Cash from holiday shopping usually expires January 1.
+- **[Kohl's](/rakuten-kohls-cash-back-how-it-works/):** the part paid with Kohl's Cash earns nothing, and neither does an order paid with Apple Pay.
 - **[Target](/rakuten-target-cash-back-how-it-works/):** only orders that are shipped earn, and only in some categories (clothing, home decor, kitchen, beauty and furniture among them). Toys, electronics, groceries and Drive Up earn nothing.
 
 ## How long does a raised rate last?
@@ -96,7 +96,7 @@ Rakuten's joining bonus is $50 for people who join through a member's link and t
 
 ## When is an order after Christmas paid?
 
-An order made on January 1, 2027 is paid by May 15, 2027 if the store confirms it in 3 weeks, and by August 15, 2027 if it takes 14. By Rakuten's help page one confirmed in 3 weeks could be in the payment of February 15, 2027; its blog counts only what is confirmed by December 31 for that one. Rakuten pays four times a year, once the balance is at least $5; [the payment dates](/rakuten-when-do-you-get-paid/). For Hotels.com the wait starts after the stay. A return takes the cash back away again: [if you return a gift](/rakuten-cash-back-if-you-return-a-gift/).
+An order made on January 2, 2027 is paid by May 15, 2027 if the store confirms it in 3 weeks, and by August 15, 2027 if it takes 14. By Rakuten's help page one confirmed in 3 weeks could be in the payment of February 15, 2027; its blog counts only what is confirmed by December 31 for that one. Rakuten pays four times a year, once the balance is at least $5; [the payment dates](/rakuten-when-do-you-get-paid/). For Hotels.com the wait starts after the stay. A return takes the cash back away again: [if you return a gift](/rakuten-cash-back-if-you-return-a-gift/).
 
 ## Who should skip it
 

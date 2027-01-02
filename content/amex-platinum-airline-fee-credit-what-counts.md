@@ -44,7 +44,7 @@ The six airlines both sources list are safe to assume. Amex says the list can ch
 ## Choosing or changing the airline for 2027
 
 - **You never chose one:** you can do it at any time, but fees charged before you chose do not count.
-- **You chose one before:** you can change it once a year, in January, online or by phone. That makes January 31, 2027 the last day by the rule.
+- **You chose one before:** you can change it once a year, in January, online or by phone. {{until:2027-01-31|That makes January 31, 2027 the last day by the rule.|For 2027 that was possible until January 31, by the rule.}}
 - **You do nothing:** last year's airline stays.
 - **You miss January:** some cardholders report that Amex changed it later by online chat, mostly when none of the year's credit was used. That is a favor, not a rule.
 

@@ -60,7 +60,7 @@ A bonus for opening a bank account is [generally taxable income](/are-credit-car
 ## If you pressed through while it said $400
 
 - What Rakuten showed when you pressed is what counts, so keep a screenshot if you took one, and the day and hour.
-- Give your payroll office the new account. The deposit has to arrive by Friday, February 12, 2027 to be safe (after a click on December 29: Thursday, February 11).
+- Give your payroll office the new account. The deposit {{until:2027-02-12|has|had}} to arrive by Friday, February 12, 2027 to be safe (after a click on December 29: Thursday, February 11).
 - Leave the account open until the cash back stands in your Rakuten account.
 
 If you did not press through in time, Rakuten's amount was $75 when we last read it. It can change on any day: look up "SoFi Banking" at Rakuten, and look at the amount in the minute you press through.

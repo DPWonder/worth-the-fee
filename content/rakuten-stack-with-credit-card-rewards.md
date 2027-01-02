@@ -30,7 +30,7 @@ Rakuten is paid by the store for sending you there, and shares part of that with
 
 ## Can Discover's 5% stack with Rakuten from January to March 2027?
 
-{{until:2027-03-31|Yes, on an online order, as long as Discover counts the store.|This was the question for the first quarter of 2027, which is over.}} From January 1 to March 31, 2027, eligible Discover cards earn 5% at grocery, home improvement and department stores, on up to $1,500 of purchases together. Activate it first: earlier purchases do not count. Walmart and Target are left out.
+{{until:2027-03-31|Yes, on an online order, as long as Discover counts the store.|This was the question for the first quarter of 2027, which is over.}} From January 1 to March 31, 2027, eligible Discover cards {{until:2027-03-31|earn|earned}} 5% at grocery, home improvement and department stores, on up to $1,500 of purchases together. Activate it first: earlier purchases do not count. Walmart and Target are left out.
 
 Discover names no store, and this site found no source that confirms Macy's, Kohl's or Lowe's: ask before a large order. Order online, because a Discover card cannot be linked for Rakuten's in-store cash back.
 

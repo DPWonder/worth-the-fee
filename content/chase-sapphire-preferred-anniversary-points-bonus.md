@@ -1,13 +1,13 @@
 ---
 title: How does the Sapphire Preferred 10% anniversary points bonus work?
 slug: chase-sapphire-preferred-anniversary-points-bonus
-description: The Sapphire Preferred's 10% anniversary bonus ended in 2026; Chase's card page lists none (read December 10, 2026). Final bonuses are due by Jan 31, 2027.
+description: The Sapphire Preferred's 10% anniversary bonus ended in 2026; Chase's card page lists none (read December 10, 2026). Final bonuses {{until:2027-01-31|are|were}} due by Jan 31, 2027.
 topic: chase
 cta: chase
 checked: 2026-12-10
 ---
 
-The Sapphire Preferred's 10% anniversary points bonus has ended: people who applied on or after June 15, 2026 never get it, and for earlier cardholders it stopped counting purchases after October 1, 2026. Chase says the last bonuses will be awarded by January 31, 2027, and in its place the card gained new 3x categories and a larger hotel credit. Chase's Sapphire Preferred page, read in full on December 10, 2026, lists no anniversary bonus of any size.
+The Sapphire Preferred's 10% anniversary points bonus has ended: people who applied on or after June 15, 2026 never get it, and for earlier cardholders it stopped counting purchases after October 1, 2026. Chase {{until:2027-01-31|says the last bonuses will|said the last bonuses would}} be awarded by January 31, 2027, and in its place the card gained new 3x categories and a larger hotel credit. Chase's Sapphire Preferred page, read in full on December 10, 2026, lists no anniversary bonus of any size.
 
 This page is information, not financial advice.
 
@@ -29,7 +29,7 @@ The $20,000 and $50,000 rows match the examples given by Thrifty Traveler. The o
 |---|---|
 | Applied on or after June 15, 2026 | No anniversary bonus at all |
 | Applied before June 15, 2026 | Purchases through October 1, 2026 still count |
-| Final payout | Chase: all bonuses earned are awarded by January 31, 2027 |
+| Final payout | Chase: all bonuses earned {{until:2027-01-31|are|were to be}} awarded by January 31, 2027 |
 
 Chase's wording, in its June 15 announcement: "The 10% Anniversary Bonus will be discontinued."
 
@@ -88,7 +88,7 @@ This is no longer a reason to choose or keep the card.
 No. Chase ended it in 2026. Purchases after October 1, 2026 earn no anniversary bonus.
 
 **When is the last anniversary bonus paid?**
-Chase says all bonuses earned are awarded by January 31, 2027. The exact posting date per account is not confirmed.
+Chase {{until:2027-01-31|says all bonuses earned are|said all bonuses earned would be}} awarded by January 31, 2027. The exact posting date per account is not confirmed.
 
 **Was the bonus 10% of points or 10% of spending?**
 It was 10% of the dollars spent on purchases, so $20,000 of spending gave 2,000 points.

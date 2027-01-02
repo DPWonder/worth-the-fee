@@ -9,7 +9,7 @@ checked: 2026-12-22
 checked_by: hand
 ---
 
-Yes, if your plan allows it. This is how it works for a health FSA whose plan year ended on December 31, 2026. With a grace period, which can run until March 15, 2027, new expenses can still be paid from the 2026 money. With a carryover, up to $680 of it moves into 2027. And what was bought or done by December 31 can often still be claimed until about March 31, 2027. A health FSA can have a grace period or a carryover, not both, and some have neither. The plan's own dates count: the look-up below covers {{fsa:plans}} plans and plan companies.
+{{until:2027-03-15|Yes, if your plan allows it. This is how it works for a health FSA whose plan year ended on December 31, 2026. With a grace period, which can run until March 15, 2027, new expenses can still be paid from the 2026 money.|For new expenses no longer: a grace period, where a plan had one, ended on March 15, 2027 at the latest. This is how it works for a health FSA whose plan year ended on December 31, 2026.}} With a carryover, up to $680 of it moves into 2027. And what was bought or done by December 31 {{until:2027-03-31|can often still|could often still}} be claimed until about March 31, 2027. A health FSA can have a grace period or a carryover, not both, and some have neither. The plan's own dates count: the look-up below covers {{fsa:plans}} plans and plan companies.
 
 This page is information, not financial advice, and not tax advice. No link on it pays this site. Other pages here, some of them linked below, have referral links: the person who runs this site gets a bonus when somebody joins Rakuten or another cash back site through them.
 

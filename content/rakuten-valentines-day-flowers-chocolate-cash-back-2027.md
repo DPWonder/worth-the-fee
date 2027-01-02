@@ -1,15 +1,15 @@
 ---
 title: "Rakuten cash back on Valentine's Day 2027 flowers and chocolate: Teleflora {{rate:Teleflora}}, FTD {{rate:FTD}}, ProFlowers {{rate:ProFlowers}}"
 slug: rakuten-valentines-day-flowers-chocolate-cash-back-2027
-description: "Read {{rates_read}}: on Rakuten Teleflora paid {{rate:Teleflora}}, FTD {{rate:FTD}}, ProFlowers {{rate:ProFlowers}}, Godiva {{rate:Godiva}}. The readings this site will track up to February 14, 2027."
+description: "Read {{rates_read}}: on Rakuten Teleflora paid {{rate:Teleflora}}, FTD {{rate:FTD}}, ProFlowers {{rate:ProFlowers}}, Godiva {{rate:Godiva}}. {{until:2027-02-14|The readings this site will track up to February 14, 2027.|Read again every morning.}}"
 topic: rakuten
 cta: rakuten
 checked: 2026-12-22
 ---
 
-Valentine's Day 2027 is Sunday, February 14. On {{rates_read}} Rakuten showed {{rate:Teleflora}} at Teleflora, {{rate:FTD}} at FTD, {{rate:ProFlowers}} at ProFlowers and {{rate:1-800-Flowers}} at 1-800-Flowers. For chocolate and gift baskets it showed {{rate:Godiva}} at Godiva, {{rate:Harry & David}} at Harry & David and {{rate:Shari's Berries}} at Shari's Berries. Same-day orders are the trap: at ProFlowers (Florist Express) and Shari's Berries (Fruit Basket Today) they earn nothing.
+Valentine's Day 2027 {{until:2027-02-14|is|was}} Sunday, February 14. On {{rates_read}} Rakuten showed {{rate:Teleflora}} at Teleflora, {{rate:FTD}} at FTD, {{rate:ProFlowers}} at ProFlowers and {{rate:1-800-Flowers}} at 1-800-Flowers. For chocolate and gift baskets it showed {{rate:Godiva}} at Godiva, {{rate:Harry & David}} at Harry & David and {{rate:Shari's Berries}} at Shari's Berries. Same-day orders are the trap: at ProFlowers (Florist Express) and Shari's Berries (Fruit Basket Today) they earn nothing.
 
-This page is information, not financial advice. These are readings of December and January; February rates will differ, and the rate on the store's Rakuten page when you start the trip is the one that counts. Today's readings for every tracked store are on [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
+This page is information, not financial advice. {{until:2027-01-31|These are readings of December and January; February rates will differ, and the rate|Rates change from day to day, and the rate}} on the store's Rakuten page when you start the trip is the one that counts. Today's readings for every tracked store are on [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
 ## The readings
 

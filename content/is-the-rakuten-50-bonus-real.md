@@ -11,7 +11,7 @@ Yes, the Rakuten $50 bonus is real and legitimate: an offer for new members in R
 
 **Is it open today? Yes, read December 31, 2026.** Rakuten's refer-a-friend page still states $50 for a new member who signs up through a member's referral link between 12:00 AM PT October 1, 2026 and 11:59 PM PT December 31, 2026 and makes qualifying purchases totaling at least $50 within 90 days of signing up. Reports that it "ended September 30" describe the offer period before this one.
 
-**What this site's own account shows.** The button on this page is a member's link, so this site sees the referring side of the same offer. Read on December 22, 2026, its Rakuten account lists new members who joined through the link and met the conditions, at $50 each. The first of those $50 rewards are confirmed; none is paid out yet, because the next payment date is February 15, 2027. What Rakuten credits to the new members themselves is not visible there.
+**What this site's own account shows.** The button on this page is a member's link, so this site sees the referring side of the same offer. Read on December 22, 2026, its Rakuten account lists new members who joined through the link and met the conditions, at $50 each. The first of those $50 rewards {{until:2027-02-14|are confirmed; none is paid out yet, because the next payment date is February 15, 2027.|were confirmed by then; the payment date for them was February 15, 2027.}} What Rakuten credits to the new members themselves is not visible there.
 
 Since September 2025 five last days in a row have passed, and the $50 was renewed each time: [every dated report](/rakuten-sign-up-bonus-history/).
 

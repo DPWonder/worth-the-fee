@@ -11,7 +11,7 @@ checked: 2026-12-30
 
 Most Amex Platinum, Amex Gold and Sapphire Reserve credits reset on January 1, 2027. The first monthly ones end January 31, quarterly ones March 31, half-year ones June 30, yearly ones December 31. Unused amounts are lost. The Reserve's $300 travel credit follows your account anniversary instead.|By their terms, these credits started again on January 1, 2027. Amex Platinum: Uber Cash ($15), streaming ($25), Resy ($100), lululemon ($75), hotel ($300), airline fees ($200), CLEAR+ ($219), Uber One ($120), Equinox ($300). Amex Gold: Uber Cash ($10), dining ($10), Dunkin' ($7), Resy ($50). Sapphire Reserve: DoorDash ($35), Lyft ($10), Peloton ($10), dining ($150), StubHub ($150), The Edit hotels ($500). The Reserve's $300 travel credit follows your account anniversary instead.
 
-The monthly ones end January 31 for the first time, quarterly ones March 31, half-year ones June 30, yearly ones December 31. Unused amounts are lost. New Uber Cash can take most of January 1 to show: Uber's terms say to call the number on your card if it is not there by 5 PM Hawaii time, 10 PM Eastern.}}
+The monthly ones end {{period:first}}, quarterly ones {{period:quarter}}, half-year ones {{period:half}}, yearly ones December 31. Unused amounts are lost. New Uber Cash can take most of January 1 to show: Uber's terms say to call the number on your card if it is not there by 5 PM Hawaii time, 10 PM Eastern.}}
 
 This page is information, not financial advice. No link on it pays this site. The pages it leads to have referral links: the person who runs this site gets points when somebody is approved for a card through one, and money when somebody joins Rakuten through one.
 
@@ -48,14 +48,14 @@ The hour differs: 11:59 PM Hawaii time for Uber Cash, Eastern for the Reserve's 
 
 ## Amex Platinum
 
-| Credit | Amount, up to | How often | First period ends |
+| Credit | Amount, up to | How often | {{period:head}} |
 |---|---|---|---|
-| Uber Cash | $15 ($35 in December) | Monthly | January 31 |
-| Digital entertainment (streaming) | $25 | Monthly | January 31 |
+| Uber Cash | $15 ($35 in December) | Monthly | {{period:month}} |
+| Digital entertainment (streaming) | $25 | Monthly | {{period:month}} |
 | Walmart+ membership | $12.95 plus tax | Monthly | Day not confirmed |
-| Resy | $100 | Quarterly | March 31 |
-| lululemon | $75 | Quarterly | March 31 |
-| Hotel through Amex Travel | $300 | Half-year | June 30 |
+| Resy | $100 | Quarterly | {{period:quarter}} |
+| lululemon | $75 | Quarterly | {{period:quarter}} |
+| Hotel through Amex Travel | $300 | Half-year | {{period:half}} |
 | Airline fees | $200 | Yearly | December 31 |
 | Equinox | $300 | Yearly | December 31 |
 | CLEAR+ membership | $219 | Yearly | December 31 |
@@ -73,24 +73,24 @@ To do in January:
 
 ## Amex Gold
 
-| Credit | Amount, up to | How often | First period ends |
+| Credit | Amount, up to | How often | {{period:head}} |
 |---|---|---|---|
-| Dining at five named partners | $10 | Monthly | January 31 |
-| Uber Cash | $10 | Monthly | January 31 |
-| Dunkin' purchases | $7 | Monthly | January 31 |
-| Resy | $50 | Half-year | June 30 |
+| Dining at five named partners | $10 | Monthly | {{period:month}} |
+| Uber Cash | $10 | Monthly | {{period:month}} |
+| Dunkin' purchases | $7 | Monthly | {{period:month}} |
+| Resy | $50 | Half-year | {{period:half}} |
 
 Enroll for dining, Dunkin' and Resy, and add the card to your Uber account for Uber Cash. The dining partners are on [the Gold Card page](/amex-gold-card-worth-the-fee/).
 
 ## Chase Sapphire Reserve
 
-| Credit | Amount, up to | How often | First period ends |
+| Credit | Amount, up to | How often | {{period:head}} |
 |---|---|---|---|
-| DoorDash promos | $35 in three promos | Monthly | January 31 |
-| Lyft rides | $10 | Monthly, last on September 30 | January 31 |
-| Peloton membership | $10 | Monthly | January 31 |
-| Dining at Exclusive Tables restaurants | $150 | Half-year | June 30 |
-| StubHub and viagogo | $150 | Half-year | June 30 |
+| DoorDash promos | $35 in three promos | Monthly | {{period:month}} |
+| Lyft rides | $10 | Monthly, last on September 30 | {{until:2027-09-30|{{period:month}}|Over since September 30}} |
+| Peloton membership | $10 | Monthly | {{period:month}} |
+| Dining at Exclusive Tables restaurants | $150 | Half-year | {{period:half}} |
+| StubHub and viagogo | $150 | Half-year | {{period:half}} |
 | The Edit hotels | $500, at most $250 a booking | Yearly | December 31 |
 | Travel credit | $300 | Account anniversary year | Your own date |
 
@@ -104,7 +104,7 @@ For the Platinum's hotel, lululemon and Uber One credits, the transaction date t
 
 - SoulCycle on the Platinum: $300 toward one of its at-home bikes, for Equinox+ members.
 - Global Entry or TSA PreCheck, on the Platinum and the Reserve: about once every four years.
-- Apple TV, Apple Music and DashPass on the Reserve: subscriptions. Activate the first two by June 22, 2027.
+- Apple TV, Apple Music and DashPass on the Reserve: subscriptions. {{until:2027-06-22|Activate the first two by June 22, 2027.|The last day to activate the first two was June 22, 2027.}}
 - The Reserve's one-time $250 hotel credit: 2026 only.
 
 ## More of the same points, without a credit to use up
@@ -113,8 +113,8 @@ Rakuten can pay the cash back on ordinary online orders as Membership Rewards po
 
 ## Quick answers
 
-**Which day do the first 2027 credits run out?**
-January 31: Uber Cash and streaming on the Platinum; dining, Uber Cash and Dunkin' on the Gold; DoorDash, Lyft and Peloton on the Reserve.
+**Which day do the {{until:2027-01-31|first 2027|next}} credits run out?**
+{{period:month}}: Uber Cash and streaming on the Platinum; dining, Uber Cash and Dunkin' on the Gold; DoorDash{{until:2027-09-30|, Lyft|}} and Peloton on the Reserve.
 
 {{until:2026-12-31|**What time do the credits end on December 31, 2026?**
 Uber Cash ends at 11:59 PM Hawaii time. The Reserve's dining, StubHub and The Edit credits end at 11:59 PM Eastern. A Platinum hotel booking must be processed before 11:59 PM Central. For the others no hour is confirmed, so do not wait for the evening.|**What are the quarterly Amex Platinum deadlines in 2027?**

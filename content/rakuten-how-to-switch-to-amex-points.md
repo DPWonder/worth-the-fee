@@ -32,7 +32,7 @@ Store pages still say "cash back". The rate is 1 point per cent, so $1 of cash b
 ## How to check that it worked
 
 - After a transfer date, your Amex account lists the points as "Rakuten Additional MR Points" under points activity.
-- Transfers happen on February 15, May 15, August 15 and November 15, once you have at least 500 confirmed points, as Rakuten's FAQ said on December 24, 2026 (when this page read it in November, it was 501). Fewer than 500 carry over to the next date. The next one is February 15, 2027.
+- Transfers happen on February 15, May 15, August 15 and November 15, once you have at least 500 confirmed points, as Rakuten's FAQ said on December 24, 2026 (when this page read it in November, it was 501). Fewer than 500 carry over to the next date. The next one is {{nextpay}}.
 
 ## What happens to cash back you already have
 

@@ -1010,6 +1010,23 @@ def served(text):
     return re.sub(r"\n(?:[ \t]*\n)+", "\n", re.sub(r"[ \t]*/\*.*?\*/", "", text, flags=re.S)).lstrip("\n")
 
 
+def period_tokens(text):
+    """{{period:month}}, quarter, half, year: the last day of the running period on the day of the build ("February 28"), so that a table of monthly credits never
+    names a month that is over. {{period:first}}: "January 31 for the first time", from February 1 only the day. {{period:head}}: the table's heading.
+    {{nextpay}}: Rakuten's next payment day. They hold no bar, so they may stand inside {{until:}} (owner chat 2027-01-02: in February nobody may be there to retype them)."""
+    if "{{period:" not in text and "{{nextpay}}" not in text:
+        return text
+    t = date.today()
+    last = lambda m: (date(t.year + m // 12, m % 12 + 1, 1) - timedelta(days=1))   # the last day of month m of this year
+    say = lambda d: f"{d:%B} {d.day}"
+    first = t <= date(2027, 1, 31)
+    made = {"month": say(last(t.month)), "quarter": say(last((t.month - 1) // 3 * 3 + 3)), "half": say(last(6 if t.month < 7 else 12)), "year": "December 31",
+            "first": say(last(t.month)) + (" for the first time" if first else ""), "head": "First period ends" if first else "This period ends"}
+    text = re.sub(r"\{\{period:(\w+)\}\}", lambda m: made[m.group(1)], text)
+    pay = next(d for y in (t.year, t.year + 1) for d in (date(y, 2, 15), date(y, 5, 15), date(y, 8, 15), date(y, 11, 15)) if d >= t)
+    return text.replace("{{nextpay}}", f"{pay:%B} {pay.day}, {pay.year}")
+
+
 def until_tokens(text, where=""):
     """{{until:2026-12-28|<words up to the end of that day>|<words from the next day on>}}: a sentence about a last day changes by itself with the first
     build after it (owner chat 2026-12-22: the FSA page gives Walgreens' last day, and nobody should have to retype it on December 29). The calendar
@@ -1151,7 +1168,7 @@ def live_tokens(text, where=""):
     text = extras_turbo.tokens(text, where)   # TurboTax: what comes back on the federal fee at BeFrugal and at Rakuten (owner 2026-12-28)
     text = triple_today(text)
     text = terms_seen.tokens(text)   # the newest morning on which a store's terms were still the text a person compared with the page (owner 2026-12-23)
-    text = item_tokens(chase_tokens(amex_tokens(until_tokens(text, where), where), where), where)
+    text = item_tokens(chase_tokens(amex_tokens(until_tokens(period_tokens(text), where), where), where), where)
     text = bonus_tokens(card_tokens(wait_tokens(bf_tokens(text, where), where), where), where)
     text = extras_spanish.tokens(text, where)   # the page in Spanish: the offer, its last day and the days of payment in its own words (owner 2026-12-29)
     text = payday_tokens(raises.fill(text, where))   # owner 2026-12-21: how long raised rates last, counted from every morning's reading

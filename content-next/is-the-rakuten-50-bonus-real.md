@@ -13,7 +13,7 @@ Yes, the Rakuten {{rkbonus:now}} bonus is real and legitimate: an offer for new 
 **Is it open today?** {{rkbonus:status}} {{rkbonus:moved}}
 
 
-**What this site's own account shows.** The button on this page is a member's link, so this site sees the referring side of the same offer. Read on December 22, 2026, its Rakuten account lists new members who joined through the link and met the conditions, at $50 each. The first of those $50 rewards are confirmed; none is paid out yet, because the next payment date is February 15, 2027. What Rakuten credits to the new members themselves is not visible there.
+**What this site's own account shows.** The button on this page is a member's link, so this site sees the referring side of the same offer. Read on December 22, 2026, its Rakuten account lists new members who joined through the link and met the conditions, at $50 each. The first of those $50 rewards {{until:2027-02-14|are confirmed; none is paid out yet, because the next payment date is February 15, 2027.|were confirmed by then; the payment date for them was February 15, 2027.}} What Rakuten credits to the new members themselves is not visible there.
 
 Read December 23, 2026: Rakuten's help center also carries a $100 sign-up bonus for some new members, where Rakuten shows it: install the browser extension and make 3 qualifying purchases of $35 or more within 45 days; it cannot be combined with the referral bonus. The other routes side by side: [Rakuten sign-up bonus right now](/rakuten-sign-up-bonus-december-2026/).
 

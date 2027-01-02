@@ -1,13 +1,13 @@
 ---
 title: When does Rakuten pay you, and when is the next payout?
 slug: rakuten-when-do-you-get-paid
-description: Rakuten pays on February 15, May 15, August 15 and November 15. The next payout is February 15, 2027, if you have about $5 confirmed.
+description: Rakuten pays on February 15, May 15, August 15 and November 15. The next payout is {{nextpay}}, if you have about $5 confirmed.
 topic: rakuten
 cta: rakuten
 checked: 2026-12-22
 ---
 
-Rakuten pays four times a year, on February 15, May 15, August 15 and November 15, as long as you have about $5 in confirmed cash back. The next payout after November 15, 2026 is February 15, 2027. A purchase can take months to be paid because the store must confirm it first, and only then does it wait for the next date. {{payday}}
+Rakuten pays four times a year, on February 15, May 15, August 15 and November 15, as long as you have about $5 in confirmed cash back. The next payout {{until:2027-02-15|after November 15, 2026 |}}is {{nextpay}}. A purchase can take months to be paid because the store must confirm it first, and only then does it wait for the next date. {{payday}}
 
 This page is information, not financial advice.
 
