@@ -5622,9 +5622,18 @@ def lookup_pitch_js():
             f"Whether an order at @ counts toward Rakuten's {bonus} is not confirmed, so a new member is safer with another order first.",
             f"Whether a trip booked at @ counts toward Rakuten's {bonus} is not confirmed, so a new member is safer with another order first.",
             f"A new iPhone, iPad, Mac, Apple Watch or AirPods does not count toward Rakuten's {bonus}; accessories and Apple Refurbished products can."]
-    return ("var odd=" + json.dumps(odd, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/") + ",says=" + json.dumps(says, ensure_ascii=False).replace("</", "<\\/") + ";"
-            "function pitch(n,r){if(/^none$/i.test(r))return ' Rakuten showed no cash back at '+esc(n)+' in this reading, so an order "
-            "there does not count toward its new-member bonus.';var k=odd[n.toLowerCase()];if(k)return ' '+says[k].split('@').join(esc(n));return '" + join + "';}")
+    # Owner chat 2027-01-01: whoever typed Walmart or Home Depot read "no cash back" and nothing of the other site, which showed a rate there that morning. A fact and our own page, no button.
+    import extras_compare
+    both, other = _both_sites(), {}
+    if both and str(both[0]) == str(RATE_DAY):
+        for store, rk, bf, *_ in both[1]:
+            if rk == "None" and bf != "None":
+                own = extras_compare.path_for(store) if store in extras_compare.readings() else ""
+                other[store.lower()] = [bf[0].lower() + bf[1:] + (" for new customers" if (bf_on(store, both[0]) or {}).get("only") else ""), own or BF_PATH.strip("/") + "/#look-up"]
+    return ("var bfr=" + json.dumps(other, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/") + ",odd=" + json.dumps(odd, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/") + ",says=" + json.dumps(says, ensure_ascii=False).replace("</", "<\\/") + ";"
+            "function pitch(n,r){var f=bfr[n.toLowerCase()];if(/^none$/i.test(r))return ' Rakuten showed no cash back at '+esc(n)+' in this reading, so an order "
+            "there does not count toward its new-member bonus.'+(f?' <strong>BeFrugal, another cash back site, showed '+f[0]+' there the same day:</strong> "
+            f"<a href=\"{BASE}'+f[1]+'\">the two compared'+(/#/.test(f[1])?'':' at '+esc(n))+'</a>.':'');var k=odd[n.toLowerCase()];if(k)return ' '+says[k].split('@').join(esc(n));return '" + join + "';}")
 
 
 # Owner chat 2026-12-27, for both look-ups: a store is found the way people type it. "kohls", "Kohl\u2019s" with a phone's curly mark, "h and m" and "tmobile" all missed until
@@ -5655,7 +5664,7 @@ def rt_lookup_html(day):
             "var op=document.createElement('option');op.value=n;d.appendChild(op);});b.hidden=false;"
             "function esc(x){return x.replace(/[&<>\"]/g,function(ch){return{'&':'&amp;','<':'&lt;','>':'&gt;','\"':'&quot;'}[ch];});}"
             + lookup_pitch_js() +
-            "function show(){var r=pickrow(q.value,m,o);if(!r)return;"
+            "var now=null;function show(){var r=pickrow(q.value,m,o);if(!r){now=null;return;}if(r===now)return;now=r;"   # 2027-01-01: leaving the field sends 'change'; the answer was written again under the finger and the first tap on its button was lost
             "var c=r.cells,n=c[0].textContent.trim(),a=c[0].querySelector('a'),lt=c[1].textContent.trim(),sn=c[2].textContent.trim();"
             "o.innerHTML='<strong>'+esc(n)+'</strong>: '+(/^none$/i.test(lt)?'no cash back':esc(lt))+' in this reading. Since the reading before: '+esc(sn.toLowerCase())+'.'"
             "+(a?' <a href=\"'+a.getAttribute('href')+'\">What earns and what does not at '+esc(n)+'</a>.':'')+pitch(n,lt);"
@@ -5681,7 +5690,7 @@ def rh_lookup_html(newest, first):
             "var op=document.createElement('option');op.value=n;d.appendChild(op);});b.hidden=false;"
             "function esc(x){return x.replace(/[&<>\"]/g,function(ch){return{'&':'&amp;','<':'&lt;','>':'&gt;','\"':'&quot;'}[ch];});}"
             + lookup_pitch_js() +
-            "function show(){var r=pickrow(q.value,m,o);if(!r)return;"
+            "var now=null;function show(){var r=pickrow(q.value,m,o);if(!r){now=null;return;}if(r===now)return;now=r;"   # 2027-01-01: leaving the field sends 'change'; the answer was written again under the finger and the first tap on its button was lost
             "var c=r.cells,n=c[0].textContent.trim(),a=c[0].querySelector('a'),lt=c[1].textContent.trim(),hi=c[2].textContent.trim(),"
             "hv=hi.replace(/ \\(.*$/,''),at=(lt===hv),"
             "no=/^none$/i,never=no.test(lt)&&no.test(hv);"

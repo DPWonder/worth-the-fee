@@ -54,12 +54,14 @@ if(f&&f!=="None")p+=" BeFrugal showed "+e(f.replace(/^Up/,"up"))+".";
 if(r&&r!=="None")p+=" Start the order at Rakuten: this page does not switch cash back on.";
 return '<p class="coch"><strong>'+h+"</strong></p><p>"+p+' <a href="'+F.base+v[1]+'">'+(v[1]===F.all?"All stores today":"What earns nothing at "+e(v[0]))+"</a>.</p>"};
 function tell(n,v){function f(){if(window.gtag)gtag("event",n,v)}if(window.gtag)f();else d.addEventListener("DOMContentLoaded",f)}
-function go(how){var s=find(q.value);if(!q.value.trim())return;m.hidden=!!s;o.hidden=!s;if(s){o.innerHTML=cbbSay(s);if(how)tell("button_use",{store:F.s[s][0],how:how})}
+var was=null;
+function draw(s){if(s===was&&!o.hidden)return;was=s;o.innerHTML=cbbSay(s);o.hidden=false;m.hidden=true}
+function go(how){var s=find(q.value);if(!q.value.trim())return;if(s)draw(s);else{was=null;o.hidden=true;m.hidden=false}if(s){if(how)tell("button_use",{store:F.s[s][0],how:how})}
 else{m.textContent="We do not read that shop. Look for it at Rakuten itself, or type another name.";if(how)tell("button_use",{store:"not read",how:how})}}
 var l=d.getElementById("cbb-names");NM.sort().forEach(function(n){var p=d.createElement("option");p.value=n;l.appendChild(p)});
 d.getElementById("cbb-in").hidden=false;
 if(U){try{var h=decodeURIComponent(U[1]).slice(0,120),s=cbbHost(h);q.value=s?F.s[s][0]:h.replace(/^www\./,"").replace(/[^\w.\-]/g,"");go("press")}catch(z){}}
-q.addEventListener("change",function(){go("typed")});q.addEventListener("focus",function(){q.select()});q.addEventListener("keydown",function(ev){if(ev.key==="Enter"){ev.preventDefault();q.blur()}});
+q.addEventListener("input",function(){var s=find(q.value);if(s)draw(s)});q.addEventListener("change",function(){go("typed")});q.addEventListener("focus",function(){q.select()});q.addEventListener("keydown",function(ev){if(ev.key==="Enter"){ev.preventDefault();q.blur()}});
 var b=d.getElementById("cbb-mark");b.addEventListener("click",function(ev){ev.preventDefault();d.getElementById("cbb-how").hidden=false});b.addEventListener("dragend",function(){if(window.gtag)gtag("event","button_drag",{})});
 })();"""
 

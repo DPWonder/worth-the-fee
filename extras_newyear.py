@@ -182,8 +182,9 @@ function other(n){var v=F.w[n],p="Read "+F.day+", "+e(n)+" "+(v[0]?"showed "+v[0
 p+=v[2]?" The last different reading was "+v[2]+" on "+v[3]+".":" It was the same on all "+v[1]+" mornings we read it.";
 return '<p class="coch"><strong>'+(v[0]?"Rakuten shows "+v[0]+", not a percentage.":"No cash back at Rakuten today.")+"</strong></p><p>"+p+(v[4]?' <a href="'+F.base+v[4]+'/">What we know about '+e(n)+"</a>.":"")+"</p>"}
 window.nybSay=function(n){return F.w[n]?other(n):say(n)};
-function go(){var t=k(q.value),n=L[t],c;if(!t)return;if(!n){c=N.filter(function(s){return k(s).indexOf(t)===0});if(!c.length&&t.length>3)c=N.filter(function(s){return k(s).indexOf(t)>-1});n=c.length===1?c[0]:null}
-m.hidden=!!n;if(n){o.innerHTML=nybSay(n);o.hidden=false;if(window.gtag&&n!==F.first)gtag("event","store_lookup",{store:n,where:"newyear"})}else{o.hidden=true;m.textContent=c&&c.length>1?"More than one store fits: "+c.slice(0,6).join(", ")+".":"We do not read that store at Rakuten, or not for long enough to compare. Look for it on Rakuten itself."}}
+var was=null;
+function go(){var t=k(q.value),n=L[t],c;if(!t)return;if(n&&n===was&&!o.hidden)return;if(!n){c=N.filter(function(s){return k(s).indexOf(t)===0});if(!c.length&&t.length>3)c=N.filter(function(s){return k(s).indexOf(t)>-1});n=c.length===1?c[0]:null}
+m.hidden=!!n;was=n;if(n){o.innerHTML=nybSay(n);o.hidden=false;if(window.gtag&&n!==F.first)gtag("event","store_lookup",{store:n,where:"newyear"})}else{o.hidden=true;m.textContent=c&&c.length>1?"More than one store fits: "+c.slice(0,6).join(", ")+".":"We do not read that store at Rakuten, or not for long enough to compare. Look for it on Rakuten itself."}}
 var l=d.getElementById("nyb-names");N.forEach(function(n){var p=d.createElement("option");p.value=n;l.appendChild(p)});
 d.getElementById("nyb-in").hidden=false;var u=/[?&]store=([^&#]*)/.exec(location.search);if(u){try{q.value=decodeURIComponent(u[1].replace(/\+/g," "));go()}catch(z){}}q.addEventListener("change",go);q.addEventListener("input",function(){if(L[k(q.value)])go();else{o.hidden=true;m.hidden=true}});q.addEventListener("focus",function(){q.select()});q.addEventListener("keydown",function(ev){if(ev.key==="Enter"){ev.preventDefault();go();q.blur()}})})();"""
 
