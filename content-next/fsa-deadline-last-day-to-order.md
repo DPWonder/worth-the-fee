@@ -97,7 +97,7 @@ Up to $680 can, if your plan has a carryover and you stay in the job. At FSAFEDS
 March 15, 2027 at the latest, for a plan year that ended on December 31, 2026. Not every plan has a grace period, and a health FSA with a carryover cannot have one.
 
 **I ordered in December and the card was charged in January. Which year does it count for?**
-It depends on the plan: the day of the order, the charge or the delivery can count. Walgreens and Target charge the card only once the order has shipped.
+It depends on the plan: the day of the order, the charge or the delivery can count. Walgreens and Target charge the card only once the order has shipped. FSA Store charges it when the order is placed, by what one plan company says about its own card.
 
 ## Sources
 

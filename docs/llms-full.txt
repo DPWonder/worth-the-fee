@@ -17355,7 +17355,7 @@ Up to $680 can, if your plan has a carryover and you stay in the job. At FSAFEDS
 March 15, 2027 at the latest, for a plan year that ended on December 31, 2026. Not every plan has a grace period, and a health FSA with a carryover cannot have one.
 
 **I ordered in December and the card was charged in January. Which year does it count for?**
-It depends on the plan: the day of the order, the charge or the delivery can count. Walgreens and Target charge the card only once the order has shipped.
+It depends on the plan: the day of the order, the charge or the delivery can count. Walgreens and Target charge the card only once the order has shipped. FSA Store charges it when the order is placed, by what one plan company says about its own card.
 
 ## Sources
 
@@ -21341,6 +21341,8 @@ One special term: using coupon codes not listed on Rakuten may void cash back. T
 
 ## What it comes to
 
+These sums use rates from an earlier reading. On January 1, 2027, Rakuten's page for Ace Hardware showed up to 2% cash back.
+
 | Purchase | Price | Rate seen | Cash back |
 |---|---|---|---|
 | Hand tools and paint | $100 | 6% | $6.00 |
@@ -21451,6 +21453,8 @@ The words "such as" mean the list of collaborations is examples, not the full li
 - **Student and hero discounts.** The page mentions a 15% student discount and discounts for verified groups such as first responders and military. These usually arrive as a code. A code not listed on Rakuten may void cash back.
 
 ## What it comes to
+
+These sums use rates from an earlier reading. On January 1, 2027, Rakuten's page for Adidas showed up to 4% cash back.
 
 | Purchase | Price | Rate that day | Cash back |
 |---|---|---|---|
@@ -30340,6 +30344,8 @@ Missing cash back must be reported within 60 days of the order date. Rakuten's g
 
 ## What it comes to
 
+These sums use rates from an earlier reading. On January 1, 2027, Rakuten's page for Lowe's showed 1% cash back.
+
 | Purchase | Price | Rate | Cash back |
 |---|---|---|---|
 | Cordless drill kit | $150 | 2% | $3.00 |
@@ -32904,6 +32910,8 @@ So the clock starts at the end of the trip, not at booking. A stay booked in Nov
 
 ## What it comes to
 
+These sums use rates from an earlier reading. On January 1, 2027, Rakuten's page for Priceline showed up to 4% cash back.
+
 These are worked examples at the rates seen, not prices from the page.
 
 | Booking | Price before taxes and fees | Rate seen | Cash back |
@@ -34802,7 +34810,7 @@ The bonus is for people who have never had a Rakuten account; it does nothing fo
 ## Quick answers
 
 **When did the $50 Rakuten bonus start?**
-In September 2025, as far as public reports show. The earliest one found asks new members to join by September 30, 2025, and The Points Guy's article shows $30 rewards dated as late as August 23, 2025. Rakuten's own page does not give the first day.
+In September 2025, as far as public reports show. The earliest one found asks new members to join by September 30, 2025, and The Points Guy's article shows $30 rewards dated as late as August 23, 2025. Rakuten's own page does not give the first day. Every referral offer on record since then is $50, so a page that still names a $30 bonus is probably an older one.
 
 **Does the Rakuten sign-up bonus go up on Black Friday?**
 It did from 2021 to 2024: Doctor of Credit dated a $40 offer in the second half of November in each of those four years. In November 2026 it was the same $50 that had been on offer since before the month began.
@@ -35719,7 +35727,7 @@ The posting line says cash back is added to the Rakuten account "in a few days".
 2% on January 1, 2027. It was higher on 15 of 39 mornings read since November 24, 2026: the highest was up to 15% (November 30, 2026), the most recent up to 4% (December 25, 2026).
 
 **Do laptops and tablets earn cash back at Staples?**
-No. Computers, laptops, desktops, tablets, iPads, e-readers and HP printers are on the excluded list.
+No. Computers, laptops, desktops, tablets, iPads, e-readers and HP printers are on the excluded list. An Apple Watch is not named there, nor is any other smartwatch, so whether one earns cash back is not confirmed.
 
 **Does it matter when items go in the cart?**
 Yes. The terms say items placed in the Staples cart before clicking through from Rakuten do not earn.
@@ -40503,7 +40511,7 @@ Which rate applies if a store's rate changes between your click and your order i
 ## Quick answers
 
 **When do Rakuten percentages change?**
-Rakuten gives no schedule and says rates can change daily. In these readings most rises came on November 26 and most falls on November 28.
+Rakuten gives no schedule and no time of day, and says rates can change daily. They can also change within a day: on January 1, 2027, H&R Block showed 2% at about 5 AM Pacific and up to 5% at 2:07 PM. In these readings most rises came on November 26 and most falls on November 28.
 
 **Do Rakuten rates go up on Black Friday?**
 For some stores. From November 26 to 27, 2026, 14 of 77 stores read rose and none fell; 63 stayed the same.

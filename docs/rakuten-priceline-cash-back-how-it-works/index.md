@@ -68,6 +68,8 @@ So the clock starts at the end of the trip, not at booking. A stay booked in Nov
 
 ## What it comes to
 
+These sums use rates from an earlier reading. On January 1, 2027, Rakuten's page for Priceline showed up to 4% cash back.
+
 These are worked examples at the rates seen, not prices from the page.
 
 | Booking | Price before taxes and fees | Rate seen | Cash back |

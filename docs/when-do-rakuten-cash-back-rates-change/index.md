@@ -95,7 +95,7 @@ Which rate applies if a store's rate changes between your click and your order i
 ## Quick answers
 
 **When do Rakuten percentages change?**
-Rakuten gives no schedule and says rates can change daily. In these readings most rises came on November 26 and most falls on November 28.
+Rakuten gives no schedule and no time of day, and says rates can change daily. They can also change within a day: on January 1, 2027, H&R Block showed 2% at about 5 AM Pacific and up to 5% at 2:07 PM. In these readings most rises came on November 26 and most falls on November 28.
 
 **Do Rakuten rates go up on Black Friday?**
 For some stores. From November 26 to 27, 2026, 14 of 77 stores read rose and none fell; 63 stayed the same.

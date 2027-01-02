@@ -96,7 +96,7 @@ The posting line says cash back is added to the Rakuten account "in a few days".
 2% on January 1, 2027. It was higher on 15 of 39 mornings read since November 24, 2026: the highest was up to 15% (November 30, 2026), the most recent up to 4% (December 25, 2026).
 
 **Do laptops and tablets earn cash back at Staples?**
-No. Computers, laptops, desktops, tablets, iPads, e-readers and HP printers are on the excluded list.
+No. Computers, laptops, desktops, tablets, iPads, e-readers and HP printers are on the excluded list. An Apple Watch is not named there, nor is any other smartwatch, so whether one earns cash back is not confirmed.
 
 **Does it matter when items go in the cart?**
 Yes. The terms say items placed in the Staples cart before clicking through from Rakuten do not earn.

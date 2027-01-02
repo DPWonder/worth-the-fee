@@ -22,6 +22,7 @@ import extras_payday
 import extras_spanish
 import extras_offers
 import extras_oldreads
+import extras_sums
 import extras_exclusions
 import extras_thresholds
 import extras_category
@@ -1145,6 +1146,7 @@ def live_tokens(text, where=""):
     text = extras_newyear.tokens(text, where)   # which stores are at their highest rate since December 1, for the days around New Year (owner 2026-12-26)
     text = extras_need.tokens(text, where)   # sign-up bonuses without a bank account or a credit check (owner 2026-12-28)
     text = extras_trip.tokens(text, where)   # which booking site for the hotel, the car, the tours and the flights (owner 2026-12-29)
+    text = extras_sums.line(text, Path(where).stem)   # example sums at an old rate say the day's rate under their heading (owner 2027-01-01)
     text = extras_tax.tokens(text, where)   # Rakuten's rates at the tax programs (owner 2027-01-01)
     text = extras_turbo.tokens(text, where)   # TurboTax: what comes back on the federal fee at BeFrugal and at Rakuten (owner 2026-12-28)
     text = triple_today(text)

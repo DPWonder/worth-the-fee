@@ -62,7 +62,7 @@ The bonus is for people who have never had a Rakuten account; it does nothing fo
 ## Quick answers
 
 **When did the $50 Rakuten bonus start?**
-In September 2025, as far as public reports show. The earliest one found asks new members to join by September 30, 2025, and The Points Guy's article shows $30 rewards dated as late as August 23, 2025. Rakuten's own page does not give the first day.
+In September 2025, as far as public reports show. The earliest one found asks new members to join by September 30, 2025, and The Points Guy's article shows $30 rewards dated as late as August 23, 2025. Rakuten's own page does not give the first day. Every referral offer on record since then is $50, so a page that still names a $30 bonus is probably an older one.
 
 **Does the Rakuten sign-up bonus go up on Black Friday?**
 It did from 2021 to 2024: Doctor of Credit dated a $40 offer in the second half of November in each of those four years. In November 2026 it was the same $50 that had been on offer since before the month began.

@@ -86,7 +86,7 @@ The posting line says cash back is added to the Rakuten account "in a few days".
 {{Rate:Staples}} on {{rateday:Staples}}. {{since:Staples}}
 
 **Do laptops and tablets earn cash back at Staples?**
-No. Computers, laptops, desktops, tablets, iPads, e-readers and HP printers are on the excluded list.
+No. Computers, laptops, desktops, tablets, iPads, e-readers and HP printers are on the excluded list. An Apple Watch is not named there, nor is any other smartwatch, so whether one earns cash back is not confirmed.
 
 **Does it matter when items go in the cart?**
 Yes. The terms say items placed in the Staples cart before clicking through from Rakuten do not earn.

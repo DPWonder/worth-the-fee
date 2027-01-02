@@ -50,6 +50,8 @@ Missing cash back must be reported within 60 days of the order date. Rakuten's g
 
 ## What it comes to
 
+These sums use rates from an earlier reading. On January 1, 2027, Rakuten's page for Lowe's showed 1% cash back.
+
 | Purchase | Price | Rate | Cash back |
 |---|---|---|---|
 | Cordless drill kit | $150 | 2% | $3.00 |

@@ -64,7 +64,7 @@ The dates are the ones The Krazy Coupon Lady expects from last season ([its sche
 
 "None" means the site showed no cash back at that store. Online cash back needs an order on the store's website; what is bought in the store counts only with one of Rakuten's separate [in-store offers](/rakuten-in-store-cash-back-how-it-works/). Two catches:
 
-- **[Kohl's](/rakuten-kohls-cash-back-how-it-works/):** the part paid with Kohl's Cash earns nothing, and neither does an order paid with Apple Pay. Kohl's Cash from holiday shopping usually expires January 1.
+- **[Kohl's](/rakuten-kohls-cash-back-how-it-works/):** the part paid with Kohl's Cash earns nothing, and neither does an order paid with Apple Pay.{{until:2027-01-01| Kohl's Cash from holiday shopping usually expires January 1.|}}
 - **[Target](/rakuten-target-cash-back-how-it-works/):** only orders that are shipped earn, and only in some categories (clothing, home decor, kitchen, beauty and furniture among them). Toys, electronics, groceries and Drive Up earn nothing.
 
 ## How long does a raised rate last?

@@ -65,6 +65,8 @@ The words "such as" mean the list of collaborations is examples, not the full li
 
 ## What it comes to
 
+These sums use rates from an earlier reading. On January 1, 2027, Rakuten's page for Adidas showed up to 4% cash back.
+
 | Purchase | Price | Rate that day | Cash back |
 |---|---|---|---|
 | Samba shoes | $100 | 2% | $2.00 |

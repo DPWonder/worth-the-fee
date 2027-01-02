@@ -46,6 +46,8 @@ One special term: using coupon codes not listed on Rakuten may void cash back. T
 
 ## What it comes to
 
+These sums use rates from an earlier reading. On January 1, 2027, Rakuten's page for Ace Hardware showed up to 2% cash back.
+
 | Purchase | Price | Rate seen | Cash back |
 |---|---|---|---|
 | Hand tools and paint | $100 | 6% | $6.00 |
