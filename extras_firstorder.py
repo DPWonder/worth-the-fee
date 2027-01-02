@@ -105,7 +105,8 @@ def place():
     for f in [b.OUT / "index.html", *b.OUT.glob("*/index.html")]:
         slug = "" if f.parent == b.OUT else f.parent.name
         page = f.read_text()
-        if slug in SKIP or 'data-go="rakuten"' not in page or "</body>" not in page:
+        # 2027-01-01: on 23 card pages the Rakuten button comes from a script (extras_reasons.py); the box after a press never came there
+        if slug in SKIP or not re.search(r'data-go="rakuten"|\'data-go\', ?"rakuten"', page) or "</body>" not in page:
             continue
         keep = (slug or "home") in SAME_TAB
         page = page[:page.rindex("</body>")] + f'<script defer src="{b.BASE}{FILE}"{" data-same-tab" if keep else ""}></script>' + page[page.rindex("</body>"):]
