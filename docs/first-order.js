@@ -19,7 +19,7 @@ function ics(d){function ev(i,a,s){return["BEGIN:VEVENT","UID:"+i+ymd(d)+"@itswo
 return["BEGIN:VCALENDAR","VERSION:2.0","PRODID:-//Worth the Fee//First order//EN"].concat(ev("warn",add(d,-14),"Rakuten: 14 days left for "+O.spend+" of orders"),ev("last",d,"Rakuten: last day for "+O.spend+" of orders"),["END:VCALENDAR",""]).join("\r\n")}
 function el(t,s){var e=D.createElement(t);if(s)e.textContent=s;return e}
 function fine(){return W.matchMedia&&W.matchMedia("(hover:hover) and (pointer:fine)").matches}
-function show(a,t){if(D.getElementById("firstorder-next"))return;
+function show(a,t,y){if(D.getElementById("firstorder-next"))return;
 var d=last(t),day=d.toLocaleDateString("en-US",{month:"long",day:"numeric",year:"numeric"}),b=el("section"),l=el("ol");
 b.id="firstorder-next";b.setAttribute("aria-label","After you join Rakuten");b.style.cssText="border:2px solid var(--line);border-radius:12px;padding:14px 16px;margin:14px 0;font-size:16px;line-height:1.5;text-align:left";
 var now=new Date(),same=ymd(now)===ymd(new Date(t)),on=same?"today":"on "+new Date(t).toLocaleDateString("en-US",{month:"long",day:"numeric"});
@@ -33,13 +33,13 @@ var w=el("a","What counts, in full");w.href=O.base+"rakuten-bonus-qualifying-pur
 if(fine()){var c=el("a","Put the last day in my calendar");c.href=URL.createObjectURL(new Blob([ics(d)],{type:"text/calendar"}));c.download="rakuten-last-day.ics";c.addEventListener("click",function(){count("joined_calendar")});b.appendChild(c);b.appendChild(D.createTextNode(" \u00b7 "))}else if(O.keep){var kp=wtfKeep(O.keep,d,new Date(t),"box");if(kp)b.appendChild(kp)}
 b.appendChild(w);
 if(!O.by||ymd(now)<=O.by){var z=el("p","Not finished joining? Press the button above again."+(O.by?" The last day for this offer is "+O.last+".":""));z.style.margin="12px 0 0";b.appendChild(z)}
-var bar=!a.closest("main"),m=bar?[].filter.call(D.querySelectorAll('main a[data-go="rakuten"]'),function(k){return k.offsetWidth})[0]||a:a,p=m.closest("p,div")||m,tip=p.nextElementSibling;
+var bar=!a.closest("main"),far=function(k){return Math.abs(k.getBoundingClientRect().top+W.pageYOffset-(y==null?W.pageYOffset:y)-W.innerHeight/2)},m=bar?[].filter.call(D.querySelectorAll('main a[data-go="rakuten"]'),function(k){return k.offsetWidth}).sort(function(i,j){return far(i)-far(j)})[0]||a:a,p=m.closest("p,div")||m,tip=p.nextElementSibling;
 p.insertAdjacentElement("afterend",b);if(tip&&tip.matches("p.fine.firstorder"))tip.style.display="none";
-setTimeout(function(){var r=b.getBoundingClientRect(),d=Math.min(r.bottom-W.innerHeight+16,r.top-80);if(d>0)W.scrollBy({top:d,behavior:"instant"})},80);
+setTimeout(function(){var r=b.getBoundingClientRect(),jb=D.querySelector(".joinbar"),d=Math.min(r.bottom-W.innerHeight+16+(jb?104:0),r.top-80);if(d>0||(bar&&r.top<80))W.scrollBy({top:d,behavior:"instant"})},80);
 if(W.IntersectionObserver){var io=new IntersectionObserver(function(v){if(v.some(function(q){return q.isIntersecting})){io.disconnect();count("joined_panel")}},{threshold:.4});io.observe(b)}else count("joined_panel")}
 function all(){return[].slice.call(D.querySelectorAll('a[data-go="rakuten"]'))}
 D.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest('a[data-go="rakuten"]');if(!a)return;var t=Date.now();
-try{sessionStorage.setItem(K,JSON.stringify([t,location.pathname,all().indexOf(a)]))}catch(z){}
+try{sessionStorage.setItem(K,JSON.stringify([t,location.pathname,all().indexOf(a),W.pageYOffset]))}catch(z){}
 if(fine()&&!D.querySelector("script[data-same-tab]")){a.target="_blank";a.rel="sponsored nofollow noopener";setTimeout(function(){show(a,t)},400)}},true);
-W.addEventListener("pageshow",function(){var v;try{v=JSON.parse(sessionStorage.getItem(K))}catch(z){}if(!v||v[1]!==location.pathname)return;var a=all()[v[2]]||all()[0];if(a)show(a,v[0])});
+W.addEventListener("pageshow",function(){var v;try{v=JSON.parse(sessionStorage.getItem(K))}catch(z){}if(!v||v[1]!==location.pathname)return;var a=all()[v[2]]||all()[0];if(a)show(a,v[0],v[3])});
 })();
