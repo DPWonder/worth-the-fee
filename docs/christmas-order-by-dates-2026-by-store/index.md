@@ -65,4 +65,4 @@ No. Walmart's own page says it does not guarantee delivery by Friday, December 2
 - [Nike: shipping and delivery](https://www.nike.com/help/a/shipping-delivery)
 - [Worth the Fee: Rakuten rate readings (CSV)](https://itsworththefee.com/data/rakuten-rates.csv)
 
-Paused since December 28, 2026: this site's own Capital One Shopping link is off while we check a problem with sign-ups.
+This site's own Capital One Shopping link is off since December 28, 2026.

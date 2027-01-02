@@ -73,4 +73,4 @@ Is the $50 itself real, and what does Rakuten's own page say today? See [Is the 
 - [Rakuten: Refer-a-friend page and current offer terms](https://www.rakuten.com/referral)
 - [Rakuten: How to join Rakuten](https://www.rakuten.com/help/article/how-to-join-rakuten-360002101108)
 
-Paused since December 28, 2026: this site's own Capital One Shopping link is off while we check a problem with sign-ups.
+This site's own Capital One Shopping link is off since December 28, 2026.

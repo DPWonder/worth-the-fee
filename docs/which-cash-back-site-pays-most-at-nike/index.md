@@ -28,4 +28,4 @@ Rakuten pays cash back by check or PayPal, or as Amex or Bilt points. BeFrugal p
 
 Each site states its own exclusions on its Nike page, and a rate can change within a day. These are the rates read once on December 31, 2026; the rate a site shows when you activate is the one that counts. By BeFrugal's terms, read December 30, 2026, gift cards, Jordan Retros and orders with a military, student, first-responder or birthday code earn nothing.
 
-Paused since December 28, 2026: this site's own Capital One Shopping link is off while we check a problem with sign-ups.
+This site's own Capital One Shopping link is off since December 28, 2026.

@@ -85,4 +85,4 @@ Yes, they are separate programs. Use them on different orders, because a store p
 - [Fetch: The ultimate Fetch referral guide](https://fetch.com/the-ultimate-fetch-referral-guide)
 - [TopCashback: How do I receive my Cash Back?](https://www.topcashback.com/help/receive-cash-back/)
 
-Paused since December 28, 2026: this site's own Capital One Shopping link is off while we check a problem with sign-ups.
+This site's own Capital One Shopping link is off since December 28, 2026.

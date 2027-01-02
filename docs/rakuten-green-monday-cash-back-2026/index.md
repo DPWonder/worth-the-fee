@@ -89,4 +89,4 @@ No. Earning works as on any other day: start from the store's Rakuten page or th
 - [Rakuten blog: Green Monday 2026](https://www.rakuten.com/blog/green-monday-deals/), dated December 4, 2026, read December 5
 - [Rakuten: Cyber Monday](https://www.rakuten.com/cyber-monday)
 
-Paused since December 28, 2026: this site's own Capital One Shopping link is off while we check a problem with sign-ups.
+This site's own Capital One Shopping link is off since December 28, 2026.

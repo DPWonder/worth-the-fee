@@ -50,12 +50,13 @@
       if (!out || !plus) return;
       var ok = c > 0 && a >= asks, r = c + (ok ? plus * 100 : 0), e = bplus ? bcents(a, 1) : 0, eok = bplus && !no && e >= bfrom * 100, s = e + (eok ? bplus * 100 : 0),
         win = bplus && ok && s > r,
+        open = bplus && ok && (win ? !!bup : s > (up ? plus * 100 : r)),
         later = brest !== null ? brest : bf, more = bnew > rk ? 'order' : bf > rk ? 'day' : '',
         words = bnew ? bup + bnew + '% on ' + (bcap ? 'up to $' + num(bcap) + ' of ' : '') + 'a first order' + (bextra ? ', at most $' + bextra + ' extra' : '') : '';
       out.textContent = '';
       out.hidden = !!over;
       if (over) { [].forEach.call(sides, function (x) { x.hidden = x.getAttribute('data-side') !== 'bf'; }); return; }
-      add(out, 'New to ' + (bplus ? 'both sites' : 'Rakuten') + '?' + (!bplus ? '' : win ? ' At this size BeFrugal can bring more.'
+      add(out, 'New to ' + (bplus ? 'both sites' : 'Rakuten') + '?' + (!bplus ? '' : open ? ' Which one brings more depends on the item.' : win ? ' At this size BeFrugal can bring more.'
         : once ? (ok ? ' Rakuten can bring more on this order.' : '')
         : later <= rk ? (more ? " Rakuten first: its bonus is bigger, and BeFrugal's higher rate holds for one " + more + ' only.'
           : ' Rakuten first: its ' + (up ? 'top ' : say ? '' : 'headline ') + 'rate here is at least as high' + (say === 'repeat-customer rate' ? ' as BeFrugal\'s for repeat customers' : '') + ', and its bonus is bigger.')
@@ -71,8 +72,8 @@
         add(out, ' at BeFrugal' + (eok ? ' (' + bup + money(e) + (words ? ', ' + words + ',' : '') + ' and its $' + bplus + ' bonus)' : (words ? ' (' + words + ')' : '')
           + (no ? ', whose $' + bplus + ' bonus does not count orders at ' + store : ', which adds $' + bplus + ' once you have earned $' + bfrom + ' there')));
       }
-      add(out, '.');
-      [].forEach.call(sides, function (x) { x.hidden = x.getAttribute('data-side') === 'bf' ? !win : !!(win && !bup); });
+      add(out, '.' + (open ? ' An item with a low rate at both sites usually brings more at Rakuten, because of its $' + plus + '.' : ''));
+      [].forEach.call(sides, function (x) { x.hidden = x.getAttribute('data-side') === 'bf' ? !(win || open) : !!(win && !open); });
     }
     function first() {
       if (used) return;

@@ -77,4 +77,4 @@ Comparing programs: [which cash back site has the biggest sign-up bonus, read De
 - [Capital One Shopping: Terms of service](https://capitaloneshopping.com/our-terms/terms-of-service)
 - [Capital One Shopping: home page](https://capitaloneshopping.com/)
 
-Paused since December 28, 2026: this site's own Capital One Shopping link is off while we check a problem with sign-ups.
+This site's own Capital One Shopping link is off since December 28, 2026.

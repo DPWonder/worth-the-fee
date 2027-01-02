@@ -168,9 +168,14 @@ def new_html(amount, rk, bf, new, base):
     up, bup = "up to " if rk[1] else "", "up to " if both and bf[1] else ""
     than = " as BeFrugal's for repeat customers" if both and bf[2] == SAYS[2] else ""   # a new customer of the store gets more there (owner 2027-01-01)
     win = both and rin and s > r   # under the amount the bonus asks for, the bonus is still ahead
-    show = {"rk": not (win and not bf[1]), "bf": win}   # an "up to" sum above Rakuten's: both buttons, the reader knows what is in the basket
+    # an "up to" rate holds for some items only: where the sums of a low item could stand the other way round, nobody is named and both buttons stand there, the reader knows what is in the
+    # basket (2027-01-01: for a $700 dishwasher, 1% at Rakuten, the box named BeFrugal because of its rate for monitors)
+    unsure = bool(both and rin and (bf[1] if win else s > (new["bonus"] * 100 if rk[1] else r)))
+    show = {"rk": not win or unsure, "bf": win or unsure}
     if not both:
         do = ""
+    elif unsure:
+        do = " Which one brings more depends on the item."
     elif win:
         do = " At this size BeFrugal can bring more."
     elif new["once"]:
@@ -192,7 +197,7 @@ def new_html(amount, rk, bf, new, base):
             f", whose ${BF_PLUS} bonus does not count orders at {e(new['store'])}" if new["bfno"] else f", which adds ${BF_PLUS} once you have earned ${BF_FROM} there"))
     btn = lambda k, key, words: (f'<a class="btn small" rel="sponsored nofollow" data-go="{key}" data-pos="calc{"" if k == "rk" else "-bf"}" data-side="{k}" href="{base}go/{key}/"'
                                  + ("" if show[k] else " hidden") + f'>{e(words)}</a>')
-    line = f'<strong>New to {"both sites" if both else "Rakuten"}?{do}</strong> If every item earns cash back, this {_usd(amount)} order brings {row}.'
+    line = f'<strong>New to {"both sites" if both else "Rakuten"}?{do}</strong> If every item earns cash back, this {_usd(amount)} order brings {row}.' + (f" An item with a low rate at both sites usually brings more at Rakuten, because of its ${new['bonus']}." if unsure else "")
     hide = ""
     if new["store"] in LIMIT and amount > LIMIT[new["store"]][0]:   # the result line has said it already
         line, hide, show = "", " hidden", {"rk": False, "bf": both}

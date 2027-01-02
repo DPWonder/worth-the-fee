@@ -28,4 +28,4 @@ Rakuten pays cash back by check or PayPal, or as Amex or Bilt points. BeFrugal p
 
 Each site states its own exclusions on its Temu page, and a rate can change within a day. These are the rates read once on January 1, 2027; the rate a site shows when you activate is the one that counts. BeFrugal's up to 50% is for new Temu customers on a new member's first BeFrugal order (at most $6 extra), 45% on a later one, 6.66% for repeat customers. By BeFrugal's terms, read January 1, 2027, one order earns at most $100 of cash back.
 
-Paused since December 28, 2026: this site's own Capital One Shopping link is off while we check a problem with sign-ups.
+This site's own Capital One Shopping link is off since December 28, 2026.

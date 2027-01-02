@@ -157,7 +157,7 @@ def _copies(b, slugs, name, day):
         page = b.OUT / slug / "index.html"
         new = _own_words(_who(old), name, page.exists() and 'data-go="rakuten"' in page.read_text())
         swaps += [(x, y) for x, y in zip(_who(old).split("\n"), new.split("\n")) if x != y]
-        f.write_text(new.rstrip("\n") + f"\n\nPaused since {day}: this site's own {name} link is off while we check a problem with sign-ups.\n")
+        f.write_text(new.rstrip("\n") + f"\n\nThis site's own {name} link is off since {day}.\n")
         n += 1
     f = b.OUT / "llms-full.txt"
     if n and f.exists():
@@ -208,7 +208,8 @@ def place(paused):
     tip = _open_tip(b) if box else ""
     for key, day in paused.items():
         name = b.LINKS[key]["name"]
-        note = (f'<p class="offnow" style="font-weight:600">Paused since {day}: our {b.esc(name)} link is off while we check a problem with sign-ups. '
+        # 2027-01-01: on pages about other sites the words "a problem with sign-ups", in bold, sent a careful first reader away from the two whose buttons work. The reason stands on this program's own pages (below)
+        note = (f'<p class="offnow">{b.esc(name)}: our own link is off since {day}, so there is no button for it here. '
                 'Its new-member reward comes through a member\'s link: if you know a member, ask for theirs before you open an account.</p>')   # 12-28: a reader was left without a next step
 
         def own(page):      # on a page about this program alone: what is off, and how a reader still gets the reward

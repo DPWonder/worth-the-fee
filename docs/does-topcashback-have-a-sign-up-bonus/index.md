@@ -88,4 +88,4 @@ Join as a new member from a TopCashback page that shows the offer, then earn $10
 - [Capital One Shopping: Help center](https://capitaloneshopping.com/help)
 - [BeFrugal: Refer-a-Friend program and terms](https://www.befrugal.com/refer-a-friend/)
 
-Paused since December 28, 2026: this site's own Capital One Shopping link is off while we check a problem with sign-ups.
+This site's own Capital One Shopping link is off since December 28, 2026.

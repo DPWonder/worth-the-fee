@@ -108,4 +108,4 @@ Its privacy policy says it does not sell personal information to third parties f
 - [ClaimDepot: the creators' settlement, claims due by April 17, 2026](https://www.claimdepot.com/settlements/influencer-marketing-claims)
 - [CNBC: Capital One buys Wikibuy, November 20, 2018](https://www.cnbc.com/2018/11/20/capital-one-buys-startup-used-to-price-check-while-shopping-on-amazon.html)
 
-Paused since December 28, 2026: this site's own Capital One Shopping link is off while we check a problem with sign-ups.
+This site's own Capital One Shopping link is off since December 28, 2026.

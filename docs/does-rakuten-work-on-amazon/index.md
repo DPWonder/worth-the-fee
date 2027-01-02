@@ -92,4 +92,4 @@ No. The terms exclude buying and redeeming gift cards and vouchers.
 - [Rakuten: How does Rakuten work?](https://www.rakuten.com/help/article/how-does-rakuten-work-360002117047)
 - [Frequent Miler: earlier targeted Amazon offer, now expired](https://frequentmiler.com/rakuten-offering-rewards-for-amazon-purchases-targeted/)
 
-Paused since December 28, 2026: this site's own Capital One Shopping link is off while we check a problem with sign-ups.
+This site's own Capital One Shopping link is off since December 28, 2026.

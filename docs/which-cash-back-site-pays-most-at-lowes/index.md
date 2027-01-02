@@ -28,4 +28,4 @@ Rakuten pays cash back by check or PayPal, or as Amex or Bilt points. BeFrugal p
 
 Each site states its own exclusions on its Lowe's page, and a rate can change within a day. These are the rates read once on January 1, 2027; the rate a site shows when you activate is the one that counts. BeFrugal's page shows up to 7%: for a new member's first order (at most $6 extra), then up to 2%. By BeFrugal's terms, read December 30, 2026, generators, lumber, installation services and commercial orders earn nothing.
 
-Paused since December 28, 2026: this site's own Capital One Shopping link is off while we check a problem with sign-ups.
+This site's own Capital One Shopping link is off since December 28, 2026.

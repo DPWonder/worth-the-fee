@@ -73,4 +73,4 @@ The terms of Rakuten, BeFrugal and Capital One Shopping mention no credit check.
 - [Fetch: The ultimate Fetch referral guide](https://fetch.com/the-ultimate-fetch-referral-guide)
 - [Federal Trade Commission: Fake prize, sweepstakes and lottery scams](https://consumer.ftc.gov/articles/fake-prize-sweepstakes-and-lottery-scams)
 
-Paused since December 28, 2026: this site's own Capital One Shopping link is off while we check a problem with sign-ups.
+This site's own Capital One Shopping link is off since December 28, 2026.

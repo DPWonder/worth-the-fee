@@ -103,4 +103,4 @@ Rakuten, BeFrugal or Capital One Shopping if you want help with codes as well as
 - [Capital One Shopping: Help center](https://capitaloneshopping.com/help)
 - [BeFrugal: help on the extension](https://www.befrugal.com/help/addon/)
 
-Paused since December 28, 2026: this site's own Capital One Shopping link is off while we check a problem with sign-ups.
+This site's own Capital One Shopping link is off since December 28, 2026.
