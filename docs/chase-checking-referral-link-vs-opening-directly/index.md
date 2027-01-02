@@ -51,7 +51,7 @@ This site read the same referral link on December 3, 2026. The amounts were the 
 | Total Checking | $400, $1,000 direct deposits in 90 days | $400, $1,000 direct deposits in 90 days |
 | Premier Plus Checking | $650, $15,000 new money in 30 days, held 90 days | $650, $15,000 new money in 30 days, held 90 days |
 
-The day-by-day page for the link itself is [the Chase checking referral link in December 2026](/chase-checking-referral-link-december-2026/).
+The day-by-day page for the link itself is [the Chase checking referral link in January 2027](/chase-checking-referral-link-december-2026/).
 
 ## The rules both routes share
 

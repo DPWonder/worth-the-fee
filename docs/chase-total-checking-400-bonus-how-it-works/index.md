@@ -39,7 +39,7 @@ Total Checking has a $15 monthly service fee. Chase waives it in any statement p
 
 Chase reports the bonus as interest on IRS Form 1099-INT. For what that means on your own return, ask your accountant.
 
-The other two Chase checking offers on the same link, $175 and $650, are set out on [Chase checking referral link, December 2026](/chase-checking-referral-link-december-2026/).
+The other two Chase checking offers on the same link, $175 and $650, are set out on [Chase checking referral link, January 2027](/chase-checking-referral-link-december-2026/).
 
 ## Quick answers
 

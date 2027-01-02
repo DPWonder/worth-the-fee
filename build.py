@@ -6681,7 +6681,7 @@ def build():
     picked, per_topic = [], {}
     # last in line, whatever its day: the page that the home page names under its buttons (extras_code.py, owner 2026-12-23)
     for p in sorted(pages, key=lambda p: (p["slug"] not in (extras_code.SLUG, extras_nofee.SLUG, "rakuten-sofi-400-december-30-2026"),
-                                          p.get("bonus_read") or (p.get("other_checked") if p["slug"] == AMEX_GOLD else "") or p.get("checked", ""), FIRST_PUBLISHED.get(p["slug"], ""), p["slug"]), reverse=True):
+                                          p.get("bonus_read") or (p.get("other_checked") if p["slug"] != AMEX_LINK_PAGE else "") or p.get("checked", ""), FIRST_PUBLISHED.get(p["slug"], ""), p["slug"]), reverse=True):
         if per_topic.get(p["topic"], 0) < HOME_PER_TOPIC:
             per_topic[p["topic"]] = per_topic.get(p["topic"], 0) + 1
             picked.append(p)
