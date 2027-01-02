@@ -4,8 +4,8 @@ slug: amex-gold-referral-link-december-2026
 description: "No: on December 8, 2026 both said as high as 100,000 points after $8,000 in 6 months, $325 fee. {{amexwhile:gold:100,000:8,000|Public offer read again {{amexpub:goldday}}: the same.|The public offer has moved since.}}"
 topic: amexcards
 cta: amex
-checked: 2027-01-01
-other_checked: 2026-12-08
+checked: 2026-12-08
+public_read: 2027-01-01
 ---
 
 No, not on December 8, 2026: read on Amex's own pages a minute apart (referral card list 7:27 AM PT, public Gold Card page 7:28 AM PT), both said "as high as 100,000" Membership Rewards points after $8,000 of purchases in the first 6 months, with a $325 annual fee. Neither route is higher. Amex shows each applicant their own number before they accept the card, so the 100,000 is the top of a range on both routes, not a promise. The same figures were read on December 5 and December 6, 2026.

@@ -1,4 +1,4 @@
-# Is the Amex Gold referral offer better than the public offer? January 2027
+# Is the Amex Gold referral offer better than the public offer? December 2026
 
 Source: https://itsworththefee.com/amex-gold-referral-link-december-2026/
 Public offer read: 2027-01-01

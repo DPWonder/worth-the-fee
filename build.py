@@ -1923,7 +1923,7 @@ def page_lastmod(pg, today):
     if not t:
         mt = multi_today(pg)   # a page that opens with today's reading changed today
         return max(str(pg.get("checked") or ""), mt["day"]) if mt else max(str(pg.get("checked", today)), pg.get("bonus_read") or "")
-    return max(str(pg.get("checked") or ""), pg.get("bonus_read") or "", rate_changed_day(pg["slug"])) or today
+    return max(str(pg.get("checked") or ""), str(pg.get("public_read") or ""), pg.get("bonus_read") or "", rate_changed_day(pg["slug"])) or today
 
 
 def page_summary(pg):
@@ -4933,7 +4933,7 @@ def write(path, text):
 
 
 def page_md(pg):
-    return (f'# {pg["title"]}\n\nSource: {SITE}{pg["slug"]}/\n' + (f'Rakuten\'s bonus read: {pg["bonus_read"]}\nOther facts checked' if pg.get("bonus_read") else f'Public offer read: {pg.get("checked", "")}\nOther facts checked' if pg.get("other_checked") else 'Facts checked')
+    return (f'# {pg["title"]}\n\nSource: {SITE}{pg["slug"]}/\n' + (f'Rakuten\'s bonus read: {pg["bonus_read"]}\nOther facts checked' if pg.get("bonus_read") else f'Public offer read: {pg.get("public_read") or pg.get("checked", "")}\nOther facts checked' if pg.get("other_checked") or pg.get("public_read") else 'Facts checked')
             + f': {pg.get("other_checked") or pg.get("checked", "")}\n'
             f'Publisher: {NAME} (independent; some pages end with a disclosed referral link)\n\n{pg["body"]}\n')
 
@@ -6565,6 +6565,8 @@ def build():
             disclosure = (f'<p class="disclosure">This page contains a referral link. We earn points or cash if you sign up '
                           f'through it. <a href="{BASE}disclosure/">How we earn</a>.</p>')
         stamp = f'Facts checked {nice}'
+        if pg.get("public_read"):   # owner 2027-01-02: the Gold page compares two routes and only the public one was read in January: the title keeps the month of checked:, in which both were read
+            stamp = f'Public offer read {date.fromisoformat(str(pg["public_read"])).strftime("%B %-d, %Y")}. Other facts checked {nice}'
         if pg.get("other_checked"):   # owner 2027-01-02: on the Amex link pages only the public offer was read on the newer day; "Facts checked" claimed the whole page
             stamp = f'Public offer read {nice}. Other facts checked {date.fromisoformat(str(pg["other_checked"])).strftime("%B %-d, %Y")}'
         if pg.get("bonus_read"):
