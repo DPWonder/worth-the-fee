@@ -189,18 +189,25 @@
     var run = function () {
       try {
         var a = document.querySelector(document.querySelector('.offnow') ? 'main a.btn[data-go]:not([data-go="capitaloneshopping"])' : 'main a.btn[data-go]');   /* .offnow: that link is paused (extras_paused.py) */   /* a join button only, never a rate link */
-        if (!a || a.getBoundingClientRect().top < window.innerHeight) return;
+        /* Owner 2027-01-01: until now the bar gave up for the whole visit when this button stood on the first screen. Since December 29, 7:41 AM it does, on four of the
+           five pages, so the bar was gone there by accident. Now it starts hidden and comes when none of the page's own buttons is in sight. */
+        if (!a) return;
+        var above = a.getBoundingClientRect().top < window.innerHeight;
+        if (above && !('IntersectionObserver' in window)) return;
         var st = document.createElement('style');
         st.textContent = '.joinbar{position:fixed;left:0;right:0;bottom:0;z-index:49;background:#fff;border-top:1px solid #cfcfcf;box-shadow:0 -2px 12px rgba(0,0,0,.1);padding:8px 10px;display:flex;align-items:center;gap:8px;font-size:12px;line-height:1.3;color:#444}.joinbar .btn{flex:0 1 auto;min-width:0;margin:0;white-space:normal;text-align:center}.joinbar span{flex:1 1 84px;min-width:0}.joinbar button{flex:0 0 32px;padding:0;font:inherit;font-size:20px;line-height:1;width:32px;height:32px;border:0;background:none;color:#444;cursor:pointer}@media(max-width:480px){.joinbar{flex-wrap:wrap;gap:6px 8px}.joinbar span{order:-2;flex:1 1 200px}.joinbar button{order:-1}.joinbar .btn{flex:1 1 100%}}';
         document.head.appendChild(st);
         var b = document.createElement('div'); b.className = 'joinbar'; b.setAttribute('role', 'region'); b.setAttribute('aria-label', 'Join link');
         var l = document.createElement('a'); l.className = 'btn small'; l.rel = 'sponsored nofollow'; l.href = a.getAttribute('href');
         l.textContent = a.textContent; l.setAttribute('data-go', a.getAttribute('data-go')); l.setAttribute('data-pos', 'bar');
-        var s = document.createElement('span'), q = a.closest && a.closest('.quickjoin');
+        var s = document.createElement('span'), q = a.closest && a.closest('.quickjoin') || document.querySelector('main .quickjoin');
         /* only the part of the short line that belongs to this button's own program (a helper, 2026-12-22: another wording of the line
            would have put Rakuten's $50 beside the Capital One Shopping button) */
         var own = {rakuten: 'Rakuten: ', capitaloneshopping: 'Capital One Shopping: '}[a.getAttribute('data-go')], qt = q && own ? q.textContent : '', at = qt.indexOf(own);
         var m = at >= 0 && qt.slice(at + own.length).match(/^(\$\d+[^;,(]{0,45}?)\s+for a new/), say = m ? m[1] : '';
+        /* since January the line says "$50 for a new member who joins ... and makes $50 of qualifying purchases": never the amount without what it asks for (2027-01-01) */
+        m = say && !/ after /.test(say) && qt.slice(at).match(/ and makes (\$\d+ of qualifying purchases)/);
+        if (m) say += ' after ' + m[1];
         if (!say) {   /* no quick line above this button: the amount and what it asks for, from the dated terms beside the button itself */
           var k = a.getAttribute('data-go'), w = ((a.closest && a.closest('.minicta')) || a.parentElement).textContent;
           m = k == 'rakuten' ? w.match(/offered (\$\d+) to a new member [^;]*?spends (\$\d+) on qualifying/)
@@ -218,12 +225,13 @@
         /* Owner 2026-12-22 (a helper pressed everything on a small phone): at 320 px half the cross was off the screen; the last lines of a page could not be
            scrolled out from under the bars; a phone turned on its side, or back, left the bar over the headline or under the cookie notice; and it covered
            the store list while somebody typed. fit() now runs at every such moment: where the bar sits, whether it shows, and the room below the page. */
-        var seen = false, typing = false;
+        var seen = above, typing = false, told = false;
         var fit = function () {
           var c = document.querySelector('.cookiebar:not(.intop)'), h = c ? Math.ceil(c.getBoundingClientRect().height) : 0, on = document.body.contains(b);
           b.style.bottom = h + 'px';
           b.style.display = seen || typing || innerHeight < 420 ? 'none' : '';
           tall = Math.max(tall, b.offsetHeight);
+          if (on && b.offsetHeight && !told) { told = true; if (window.gtag) gtag('event', 'joinbar_shown', { link: l.getAttribute('data-go'), page_path: location.pathname }); }   /* counted when it is really seen */
           document.body.style.paddingBottom = h + (on ? tall : 0) ? h + (on ? tall : 0) + 'px' : '';
         }, tall = 0;
         fit(); document.addEventListener('click', function () { setTimeout(fit, 60); }); addEventListener('load', fit); addEventListener('resize', fit);
@@ -239,7 +247,6 @@
           });
           same.forEach(function (e) { io.observe(e); });
         }
-        if (window.gtag) gtag('event', 'joinbar_shown', { link: a.getAttribute('data-go'), page_path: location.pathname });
       } catch (e) {}
     };
     if (document.readyState == 'loading') document.addEventListener('DOMContentLoaded', run); else run();
