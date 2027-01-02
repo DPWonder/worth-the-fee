@@ -1,13 +1,14 @@
-/* The look-up on /rakuten-vs-befrugal-rates-today/ (extras_tools.py pick_html writes it into that page). The reader types a store; its two rates are read from the
+/* The look-up on /rakuten-vs-befrugal-rates-today/ and, since 2027-01-01, /which-cash-back-site-pays-most-today/ (extras_tools.py pick_html writes it into that page). The reader types a store; its two rates are read from the
    page's own table; the calculator below is drawn again for that store. The sums and their words come from tools.js, which is run once more on the new box, so there is
    one set of words. Nothing typed is stored; the store's name goes out as store_lookup, as on the two rate pages. */
 (function () {
-  var D = document, box = D.getElementById('pick'), t = D.querySelector('table.twosites'), hold = D.getElementById('pk-calc'), js = D.querySelector('script[src*="/tools.js"]');
+  var D = document, box = D.getElementById('pick'), t = D.querySelector('table.twosites, table.hubrates'), hold = D.getElementById('pk-calc'), js = D.querySelector('script[src*="/tools.js"]');
   if (!box || !t || !hold || !js) return;
   var q = D.getElementById('pk-q'), out = D.getElementById('pk-out'), only = D.getElementById('pk-bf'), list = D.getElementById('pk-names'),
     F = JSON.parse(D.getElementById('pk-f').textContent), DAY = box.getAttribute('data-day'), tpl = hold.innerHTML, by = {}, sent = {}, now = '', x;
   function key(s) { return s.toLowerCase().replace(/&/g, 'and').replace(/[^a-z0-9]/g, ''); }
   function pct(r) { var m = /^(Up to )?([\d.]+)%$/.exec(r); return m && +m[2] > 0 ? [m[2], !!m[1]] : null; }
+  function val(c) { var x = c.firstChild.textContent.trim(); return x == 'No cash back' ? 'None' : x; }
   function say(r) { return r == 'None' ? 'no cash back' : r.charAt(0).toLowerCase() + r.slice(1); }
   function money(p) { return '$' + (Math.floor(p * 100 + 0.5 + 1e-9) / 100).toFixed(2); }   /* on every $100 */
   function put(p, x, strong) { var e = strong ? D.createElement('strong') : D.createTextNode(x); if (strong) e.textContent = x; p.appendChild(e); }
@@ -73,7 +74,7 @@
       }
       return;
     }
-    var n = r.cells[0].textContent.trim(), rk = r.cells[1].firstChild.textContent.trim(), bf = r.cells[2].firstChild.textContent.trim(), small = r.cells[2].querySelector('small'), a = pct(rk), b = pct(bf), link = r.cells[0].querySelector('a');
+    var n = r.cells[0].textContent.trim(), rk = val(r.cells[1]), bf = val(r.cells[2]), small = r.cells[2].querySelector('small'), a = pct(rk), b = pct(bf), link = r.cells[0].querySelector('a');
     if (now == n) return;
     now = n;
     out.textContent = '';

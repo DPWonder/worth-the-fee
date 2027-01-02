@@ -478,20 +478,30 @@ def pick_html(b, slug, day, rows):
 
 
 def _picker(b):
-    """Puts the look-up under the short answer of the page that lists every store read at both sites. Returns 1 when it is there."""
-    f, both = b.OUT / b.BF_PATH / "index.html", b._both_sites()
-    if not PICK_ON or not both or not f.exists():
-        return 0
-    page = f.read_text()
-    block = pick_html(b, b.BF_PATH.strip("/"), *both)
-    m = re.search(r'<div class="answer">.*?</div>', page, re.S)
-    if not block or not m or 'id="pick"' in page:
-        return 0
-    page = page[:m.end()] + block + page[m.end():]
-    # on a phone the box begins under the first screen (the join line and the tip stand above it), so the line under the heading leads to it
-    page = re.sub(r'(<p class="meta"><span>[^<]*</span>)', r'\1<span><a href="#look-up">What your order brings at each site</a></span>', page, count=1)
-    f.write_text(page)
-    return 1
+    """Puts the look-up under the short answer of the page that lists every store read at both sites, and of the overview "which site pays most today" (2027-01-01: its own older
+    calculator had no button and counted Rakuten's bonus at Apple, TurboTax, travel sites and above the limits of LIMIT). Returns the number of pages that have it."""
+    both, n = b._both_sites(), 0
+    for path in (b.BF_PATH, b.extras_compare.HUB) if PICK_ON and both else ():
+        f, (day, rows) = b.OUT / path / "index.html", both
+        if not f.exists():
+            continue
+        page = f.read_text()
+        if path != b.BF_PATH:   # only the stores of that page's own table, which the script reads, and only when it was read the same day
+            table = re.search(r'<table class="hubrates">.*?</table>', page, re.S)
+            if not table or f"Rates read {_long(day)}" not in page:
+                continue
+            here = {html.unescape(x) for x in re.findall(r"<tr><td><a [^>]*>(.*?)</a></td>", table.group(0))}
+            rows = [r for r in rows if r[0] in here]
+        block = pick_html(b, path.strip("/"), day, rows)
+        m = re.search(r'<div class="answer">.*?</div>', page, re.S)
+        if not block or not m or 'id="pick"' in page:
+            continue
+        page = page[:m.end()] + block + page[m.end():]
+        # on a phone the box begins under the first screen (the join line and the tip stand above it), so the line under the heading leads to it
+        page = re.sub(r'(<p class="meta"><span>[^<]*</span>)', r'\1<span><a href="#look-up">What your order brings at each site</a></span>', page, count=1)
+        f.write_text(page)
+        n += 1
+    return n
 
 
 # ---- 2. The calendar file of Rakuten's payment dates ----

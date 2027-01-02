@@ -454,58 +454,6 @@ def _usual_line(b, rows, long):
             f'{len(names)} paid above their usual rate, {at} their usual and {down} below it.{who}</p>')
 
 
-def _calculator(b):
-    """A first-order calculator (outside review 6, 2026-12-04): pick a store and an amount, see each site's cash back at
-    today's headline rate plus its new-member bonus when the order meets the bonus terms. An answer an assistant cannot
-    pre-compute for the reader. Reads the JSON this page already publishes; bonus amounts come from links.json."""
-    bonus = getattr(b, "_bonus", None)
-    if not bonus:
-        return ""
-    amt = {"capitaloneshopping": bonus("capitaloneshopping", r"\$(\d+) in rewards"),
-           "rakuten": bonus("rakuten", r"\$(\d+) bonus after you join"),
-           "befrugal": bonus("befrugal", r"gets a \$(\d+) sign-up bonus")}
-    # Owner 2026-12-14: a site no longer read has no rate to count, so it is left out of the calculator and of its note.
-    gone = unread()
-    terms = (f"Rakuten: {next_terms.asks()[0]} of qualifying spend; Capital One Shopping: install the extension within 7 days and spend\n"
-             "$10 within 30 days (21 on an iPhone, to be safe); BeFrugal: after $10 of cash back is earned")
-    if gone:
-        terms = f"Rakuten: {next_terms.asks()[0]} of qualifying spend; BeFrugal: after $10 of cash back is earned"
-    cfg = json.dumps({"data": f"{b.BASE}{DATA}.json", "names": {k: v for k, v in NAMES.items() if k not in gone},
-                      "bonus": {k: int(v) for k, v in amt.items() if v},
-                      "pages": {"capitaloneshopping": f"{b.BASE}{getattr(b, 'COS_BONUS_PAGE', 'offers/')}",
-                                "rakuten": f"{b.BASE}{getattr(b, 'REFERRAL_PAGE', 'offers/')}",
-                                "befrugal": f"{b.BASE}offers/"}})
-    return f"""<div class="calc" id="first-order">
-<h2>Your first order: cash back plus sign-up bonus</h2>
-<p><label>Store <select id="fo-store"><option>Loading stores…</option></select></label>
-<label>Order amount ($) <input id="fo-amt" type="number" min="1" step="1" value="100" inputmode="decimal"></label></p>
-<div id="fo-out" aria-live="polite"></div>
-<p class="meta">Sorted by the cash back on this order, not by the bonus. An estimate from the rates read this morning (BeFrugal's sum is for a new member's first order: the higher rate on as much of it as its terms allow, its standard rate on the rest) and each program's
-referral terms as last read; a bonus is a one-time amount for new members and is counted only where the site shows a rate at the store and
-this one order meets its terms ({terms}). Rates and offers change. Information, not financial advice.</p>
-</div>
-<script>
-(function(){{var C={cfg},S=[];
-function pct(v){{var m=/([\\d.]+)%/.exec(v||"");return m?parseFloat(m[1]):null}}
-function money(x){{return "$"+x.toFixed(2)}}
-function draw(){{var st=S[document.getElementById("fo-store").value],a=parseFloat(document.getElementById("fo-amt").value)||0,rows=[];
-if(!st)return;
-for(var k in C.names){{var p=pct(st[k]),cb=p===null?0:a*p/100,b=C.bonus[k]||0,ok=false,x=k==="befrugal"&&p!==null&&st.befrugal_first_order,says=st[k];
-if(x){{var on=x.on_up_to?Math.min(a,x.on_up_to):a;cb=x.extra_at_most?Math.min(a*x.percent/100,a*x.then/100+x.extra_at_most):(on*x.percent+(a-on)*x.then)/100;says=(/^Up to/.test(st[k])?"Up to ":"")+x.percent+"%"+(x.on_up_to?" on up to $"+x.on_up_to+", then "+x.then+"%":" on a first order"+(x.extra_at_most?", at most $"+x.extra_at_most+" extra":""))}}
-if(k==="rakuten")ok=a>=50;else if(k==="capitaloneshopping")ok=a>=10;else if(k==="befrugal")ok=cb>=10;
-var pays=p!==null&&p>0;ok=ok&&pays;
-var tot=cb+(ok?b:0);
-rows.push({{k:k,cb:cb,tot:tot,html:"<tr><td>"+C.names[k]+"</td><td>"+(says||"not listed")+"</td><td>"+(p===null?"not counted":money(cb))+"</td><td>"+(b?(ok?money(b):"not on this order ($"+b+" "+(!pays?"no rate at this store":k==="befrugal"?"after $10 earned":"needs more spend")+")"):"none read")+"</td><td><strong>"+money(tot)+"</strong></td><td><a href=\\""+C.pages[k]+"\\">terms</a></td></tr>"}})}}
-rows.sort(function(x,y){{return (y.cb-x.cb)||(y.tot-x.tot)}});
-var none=rows.every(function(r){{return r.cb===0}});
-document.getElementById("fo-out").innerHTML=(none?"<p><strong>None of these sites showed a percentage rate at "+st.store.replace(/</g,"&lt;")+" in this reading, so an order there earns no cash back and counts toward no bonus.</strong></p>":"")+'<div class="tablewrap"><table><thead><tr><th>Site</th><th>Rate today</th><th>Cash back</th><th>New-member bonus</th><th>First order total</th><th></th></tr></thead><tbody>'+rows.map(function(r){{return r.html}}).join("")+"</tbody></table></div>"}}
-fetch(C.data).then(function(r){{return r.json()}}).then(function(d){{S=d.stores;var sel=document.getElementById("fo-store");
-sel.innerHTML=S.map(function(s,i){{return '<option value="'+i+'">'+s.store.replace(/</g,"&lt;")+"</option>"}}).join("");
-sel.onchange=draw;document.getElementById("fo-amt").oninput=draw;draw()}}).catch(function(){{document.getElementById("fo-out").textContent="The store list could not be loaded; the table below has the same rates."}});
-}})();
-</script>"""
-
-
 def _hub(b, rows):
     e = b.esc
     newest = max(d for _, d, _ in rows)
@@ -537,10 +485,9 @@ def _hub(b, rows):
 <div class="answer"><p>{e(s)}</p></div>
 {_usual_line(b, rows, long)}
 {getattr(b, "first_order_line", lambda: "")()}
-{_calculator(b)}
 <p>Each store links to its own page with the day it was read and each site's new-member offer. Only percentages are ranked; a dollar amount is listed, never ranked. This page is information, not financial advice.</p>
 <p>The same readings are free to reuse as <a href="{b.BASE}{DATA}.json">JSON</a> or <a href="{b.BASE}{DATA}.csv">CSV</a> (CC BY 4.0; credit "Source: Worth the Fee (itsworththefee.com)").</p>
-{stopped}<div class="tablewrap"><table><thead><tr><th>Store</th>{"".join(f"<th>{e(NAMES[k])}</th>" for k in cols)}<th>{"Higher" if len(cols) == 2 else "Highest"}</th></tr></thead><tbody>{trs}</tbody></table></div>
+{stopped}<div class="tablewrap"><table{' class="hubrates"' if cols[:2] == ["rakuten", "befrugal"] else ""}><thead><tr><th>Store</th>{"".join(f"<th>{e(NAMES[k])}</th>" for k in cols)}<th>{"Higher" if len(cols) == 2 else "Highest"}</th></tr></thead><tbody>{trs}</tbody></table></div>
 <h2>Related pages</h2>
 <ul><li><a href="{b.BASE}rakuten-vs-capital-one-shopping-rates-today/">{e(cos_link)}</a></li><li><a href="{b.BASE}rakuten-cash-back-rates-today-by-store/">Rakuten cash back rates today, by store</a></li><li><a href="{b.BASE}offers/">Every current sign-up bonus</a></li></ul>
 {b.cta_html([k for k in FILES if k in b.LINKS])}"""
