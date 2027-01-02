@@ -170,7 +170,7 @@ def place():
             m = a and CTA.search(page, a.end())
         if pos not in USE or not m or "a.parentNode.insertBefore(q,a)" in page or 'data-go="capitaloneshopping"' in m.group(0):
             return
-        (b.OUT / slug / "index.html").write_text(page[:m.end()] + script + page[m.end():])
+        (b.OUT / slug / "index.html").write_text(page[:m.end()] + so.fit(slug, script) + page[m.end():])
         done[pos].append(slug)
 
     bf_same = terms_said(list(csv.DictReader((b.ROOT / "research" / "program-offers.csv").open())))
@@ -187,7 +187,7 @@ def place():
                 rate, e = b._pct(stores[eg][3]), html.escape(eg)
                 up = "up to " if stores[eg][3].lower().startswith("up") else ""
                 put(slug, "kind", box("sum", f"<strong>New to Rakuten? $100 of qualifying items at {e}, for example, brings back:</strong>" + so.LINE % (up + so._usd(50 + rate), "if you join through this link")
-                                      + so.LINE % (up + so._usd(10 + rate), "on Rakuten's own store page ($10 bonus)") + f"Rakuten pays a $50 bonus on top of {_low(stores[eg][3])} cash back there (read {day}); you need {s['spend']} of qualifying purchases within {s['window']}. {OURS}",
+                                      + so.LINE % (up + so._usd(10 + rate), "on Rakuten's own store page ($10 bonus)") + f"Rakuten pays a $50 bonus on top of {_low(stores[eg][3])} cash back there (read {day}); you need {s['spend']} of qualifying purchases within {s['window']}{so.ALONE}. {OURS}",
                                       f"{MIND.get(slug, '')}Join first, open the store from Rakuten, {so.CART}"))
             else:
                 put(slug, "kind", box("sum", *so.any_store("New to Rakuten?", s, MIND.get(slug, ""))))
@@ -234,7 +234,7 @@ def place():
                 put(f.parent.name, "compare", box("sum", f"<strong>New to both sites? $100 of qualifying items at {n} brings back:</strong>".replace("both sites", "both sites" if theirs else "Rakuten")
                     + so.LINE % (up + so._usd(50 + r), "at Rakuten if you join through this link") + so.LINE % (up + so._usd(10 + r), "at Rakuten if you join on its store page")
                     + (so.LINE % (("up to " if of[1] else "") + so._usd(theirs), "at BeFrugal" + (", its $10 bonus included" if theirs >= 20 else "")) if theirs else "")
-                    + f"Rakuten pays a $50 bonus on top of {_low(rk)} cash back (read {day}); you need {s['spend']} of qualifying purchases within {s['window']}. {OURS}",
+                    + f"Rakuten pays a $50 bonus on top of {_low(rk)} cash back (read {day}); you need {s['spend']} of qualifying purchases within {s['window']}{so.ALONE}. {OURS}",
                     (f"After that first order compare the rates: today BeFrugal shows {_low(bf)}, Rakuten {_low(rk)}. The BeFrugal button is below. " if _pct(bf) > r else "") + f"Join first, open {n} from Rakuten, {so.CART}"))
                 continue
             if _pct(bf) > _pct(rk):

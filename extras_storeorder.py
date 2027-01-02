@@ -92,7 +92,22 @@ def waiting(b, store, now):
 
 LINE = "<span style='display:block'><strong>%s</strong> %s</span>"
 CART = "then fill the cart and order online: a cart filled before, or an order placed in the store, may not count. The bonus is for new members in the 50 states or D.C. and is paid later, not at checkout. "\
-       "Without a member's link Rakuten's $50 takes its browser extension and three orders of $25 or more: <a href='/rakuten-referral-link-vs-signing-up-directly/'>ways to join, compared</a>."   # an outside skeptic, December 30: $10 on a store page is not all Rakuten offers without a link; read every morning with it (redate_bonus.py)
+       "No payment card is needed to join. <a href='/is-rakuten-legit-how-it-makes-money/'>Is Rakuten legit?</a> <a href='/rakuten-referral-link-vs-signing-up-directly/'>Ways to join, compared</a>."   # an outside skeptic, December 30: $10 on a store page is not all Rakuten offers without a link; read every morning with it (redate_bonus.py)
+# 2027-01-01: stood in the small print under the button, and a reader who would have gone to Rakuten alone the next day had not seen that it costs the $50. Plain and short on a skeptic's word:
+# the button stays on the first screen of a phone, and "on your own" would be wrong for somebody with a friend's link
+ALONE = " (without a member's link: three orders of $25 or more and its browser extension)"   # in brackets: as a sentence of its own it cost two lines, and on 55 pages the button went below 660 px
+
+
+# pages with a heading of three lines: there the button would go below 660 px, so the same fact stays in the small print (research/private/visitors/first_button.py measures)
+TALL = {"rakuten-ace-hardware-cash-back-how-it-works", "rakuten-adidas-cash-back-how-it-works", "rakuten-cash-back-rate-changes-today",
+        "rakuten-dicks-sporting-goods-cash-back-how-it-works", "rakuten-kohls-cash-back-how-it-works", "rakuten-macys-cash-back-how-it-works",
+        "rakuten-ray-ban-cash-back-how-it-works", "rakuten-ray-ban-oakley-meta-glasses-cash-back", "rakuten-saks-fifth-avenue-cash-back-how-it-works",
+        "rakuten-sams-club-cash-back-how-it-works", "rakuten-samsung-cash-back-how-it-works", "rakuten-ulta-cash-back-how-it-works",
+        "rakuten-vacuum-cash-back-dyson-irobot-shark", "which-cash-back-site-pays-the-most-at-macys"}
+
+
+def fit(slug, script):
+    return script.replace(ALONE, "").replace("No payment card is needed", "Without a member's link Rakuten's $50 takes three orders of $25 or more and its browser extension. No payment card is needed") if slug in TALL else script
 
 
 def ready(b, s):
@@ -104,7 +119,7 @@ def ready(b, s):
 def any_store(lead, s, nots):
     """The two sums where no single store is meant (a list of stores, one product that several sell): the bonus alone, without a rate."""
     return (f"<strong>{lead} On top of the store's cash back you get:</strong>" + LINE % ("$50", "if you join through this link") + LINE % ("$10", "on Rakuten's own store pages")
-            + f"Rakuten pays a $50 bonus to people who join by a member's link; you need {s['spend']} of qualifying purchases within {s['window']}, and one order can be enough. Referral link: we earn if you sign up.",
+            + f"Rakuten pays a $50 bonus to people who join by a member's link; you need {s['spend']} of qualifying purchases within {s['window']}, and one order can be enough{ALONE}. Referral link: we earn if you sign up.",
             f"{nots}Join first, open the store from Rakuten, {CART}")
 
 
@@ -116,7 +131,7 @@ def sums(b, store, rate, s, nots, day):
     name, up = html.escape(store), "up to " if rate.lower().startswith("up") else ""
     return (f"<strong>New to Rakuten? {'A first order with $100' if store in FIRST else '$100'} of qualifying items at {name} brings back:</strong>"
             + LINE % (up + _usd(50 + now), "if you join through this link") + LINE % (up + _usd(10 + now), "on Rakuten's own store page ($10 bonus)")
-            + f"Rakuten pays a $50 bonus on top of {'cash back of ' if up else 'the '}{html.escape(b._say(rate))}{'' if up else ' cash back'} (read {day}); you need {s['spend']} of qualifying purchases within {s['window']}. Referral link: we earn if you sign up.",
+            + f"Rakuten pays a $50 bonus on top of {'cash back of ' if up else 'the '}{html.escape(b._say(rate))}{'' if up else ' cash back'} (read {day}); you need {s['spend']} of qualifying purchases within {s['window']}{ALONE}. Referral link: we earn if you sign up.",
             f"{(lambda t: html.escape(t) + ' ' if t else '')(b.top_for(store, rate, b.RATE_DAY))}{waiting(b, store, now)}{nots} Join first, open {name} from Rakuten, {CART}")
 
 
@@ -158,7 +173,7 @@ def place():
         nots = _not(store, text, terms)
         two = ask(s, f": {html.escape(re.sub('^Up', 'up', rate))} cash back there on {day}", nots, html.escape(store)) if ASK else ""
         new = sums(b, store, rate, s, nots, day) if SUM and slug not in SUM_NOT else None
-        f.write_text(page[:m.end()] + JS % (_js(store), *map(_js, new or words(store, rate, s, nots, day)), "'sum'" if new else "'order'") + two + page[m.end():])
+        f.write_text(page[:m.end()] + fit(slug, JS % (_js(store), *map(_js, new or words(store, rate, s, nots, day)), "'sum'" if new else "'order'")) + two + page[m.end():])
         n, given = n + 1, given + bool(new)
     some = 0
     for slug, (what, nots) in PRODUCTS.items():
@@ -167,6 +182,6 @@ def place():
         m = BOX.search(page)
         if m and "a.parentNode.insertBefore(q,a)" not in page and re.findall(r'data-go="([a-z]+)"', m.group(2)) == ["rakuten"]:
             new = any_store(f"Buying {what} and new to Rakuten?", s, nots + " ") if ready(b, s) else None
-            f.write_text(page[:m.end()] + JS % ('""', *map(_js, new or product(what, nots, s)), "'sum'" if new else "'order'") + (ask(s, "", nots) if ASK else "") + page[m.end():])
+            f.write_text(page[:m.end()] + fit(f.parent.name, JS % ('""', *map(_js, new or product(what, nots, s)), "'sum'" if new else "'order'")) + (ask(s, "", nots) if ASK else "") + page[m.end():])
             some += 1
     return f"{n} store pages ({given} with the two sums), {some} of {len(PRODUCTS)} product pages" + (f", the old box stays on {len(none)} (a first order there does not count for sure, or no cash back today)" if none else "")
