@@ -4028,6 +4028,12 @@ AMEX_TOP_WAS = ('Amex shows you your own welcome offer before you apply. This re
                 'yours may be lower, and another Amex card chosen from there has an offer of its own.')
 
 
+# Owner 2027-01-01: on four pages about the Gold Card or the Blue Cash cards the box still told the Platinum's offer and fee, and asked whether the Platinum's fee pays off. They
+# now say what the referral page of their own card says, word for word, with the way to that card. Button, link and place are as before. Undo: empty the dict.
+OWN_OFFER = {"amex-gold-card-worth-the-fee": AMEX_GOLD, "amex-gold-cell-phone-protection": AMEX_GOLD, "amex-gold-vs-chase-sapphire-preferred": AMEX_GOLD,
+             "amex-blue-cash-preferred-vs-everyday": AMEX_NO_FEE}
+
+
 def own_card_links():
     """The offer text, the public page and the calculator beside a card's button name and open the card the page is about."""
     n = 0
@@ -4040,8 +4046,14 @@ def own_card_links():
                 said = text
                 for a, b in OTHER_AMEX:
                     said = said.replace(a, b, 1)
+                if slug in OWN_OFFER:
+                    said = amex_words(OWN_OFFER[slug])
                 if text:
                     new = new.replace(esc(text), esc(said))
+            if slug in OWN_OFFER:   # the calculator knows the Platinum and the two Sapphire cards, no other
+                new = new.replace("<h3>American Express Platinum Card</h3>", f"<h3>{AMEX_BOX[OWN_OFFER[slug]]}</h3>")
+                new = re.sub(r'<p class="calclink">Not sure the fee pays off\? <a href="[^"]*fee-calculator/#amex">.*?</p>',
+                             lambda m: m.group(0).replace("the fee pays", "the Sapphire Preferred\'s fee pays").replace("#amex", "#preferred") if "sapphire-preferred" in slug else "", new)
             new = new.replace('Not sure the fee pays off? <a href="' + BASE + 'fee-calculator/#amex">Run your own numbers in the annual fee calculator</a>.',
                               'Not sure the Platinum\'s fee pays off? <a href="' + BASE + 'fee-calculator/#amex">Run your own numbers in the annual fee calculator</a>.')
         for where, old, name, url in OWN_CARD:
