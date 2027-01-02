@@ -1,24 +1,25 @@
 # What is BeFrugal's cash back rate at Macy's today?
 
 Source: https://itsworththefee.com/befrugal-macys-cash-back-today/
-Rates read: 2027-01-01
+Rates read: 2027-01-02
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On January 1, 2027, BeFrugal's Macy's page showed a headline rate of 8%; Rakuten's showed up to 3% the same morning. BeFrugal's figure is for that day only and on up to $150 of an order; its standard rate is 5%. An "up to" rate is a ceiling: it applies to some items or categories only, and most earn less.
+On January 2, 2027, BeFrugal's Macy's page showed a headline rate of 8%; Rakuten's showed up to 3% the same morning. BeFrugal's figure is for that day only and on up to $150 of an order; its standard rate is 5%. An "up to" rate is a ceiling: it applies to some items or categories only, and most earn less.
 
-## BeFrugal and Rakuten at Macy's on January 1, 2027
+## BeFrugal and Rakuten at Macy's on January 2, 2027
 
-| Site | Rate on Jan 1 | Rate on Dec 31 |
+| Site | Rate on Jan 2 | Rate on Jan 1 |
 |---|---|---|
-| BeFrugal, the figure on its page | 8% | Up to 15% |
-| Rakuten | Up to 3% | 2% |
+| BeFrugal, the figure on its page | 8% | 8% |
+| Rakuten | Up to 3% | Up to 3% |
 
 BeFrugal's headline rate was the higher of the two that morning, by 5 percentage points. Rakuten's 3% is for "Select Furniture & Mattresses" only; the rest of its list earns 2%.
 
-By BeFrugal's terms, read January 1, 2027, furniture, mattresses, gift cards, items of other sellers, Apple products, sunglasses and many brands of shoes and rugs earn nothing.
+By BeFrugal's terms, read January 2, 2027, furniture, mattresses, gift cards, items of other sellers, Apple products, sunglasses and many brands of shoes and rugs earn nothing.
 
 ## Every BeFrugal reading on file for Macy's
 
+- 2027-01-02: 8%
 - 2027-01-01: 8%
 - 2026-12-31: Up to 15%
 - 2026-12-30: Up to 10%
@@ -60,13 +61,13 @@ How BeFrugal's sign-up bonus works: https://itsworththefee.com/befrugal-sign-up-
 ## Quick answers
 
 **How much cash back does BeFrugal show at Macy's today?**
-On January 1, 2027, BeFrugal's Macy's page showed a headline rate of 8%; Rakuten's showed up to 3% the same morning. BeFrugal's figure is for that day only and on up to $150 of an order; its standard rate is 5%. An "up to" rate is a ceiling: it applies to some items or categories only, and most earn less. A rate can change within a day, so the rate BeFrugal shows when you activate is the one that counts.
+On January 2, 2027, BeFrugal's Macy's page showed a headline rate of 8%; Rakuten's showed up to 3% the same morning. BeFrugal's figure is for that day only and on up to $150 of an order; its standard rate is 5%. An "up to" rate is a ceiling: it applies to some items or categories only, and most earn less. A rate can change within a day, so the rate BeFrugal shows when you activate is the one that counts.
 
 **Does BeFrugal or Rakuten show more cash back at Macy's today?**
-On January 1, 2027, BeFrugal's Macy's page showed 8% and Rakuten's showed up to 3%. BeFrugal's headline rate was the higher of the two that morning, by 5 percentage points. Rakuten's 3% is for "Select Furniture & Mattresses" only; the rest of its list earns 2%.
+On January 2, 2027, BeFrugal's Macy's page showed 8% and Rakuten's showed up to 3%. BeFrugal's headline rate was the higher of the two that morning, by 5 percentage points. Rakuten's 3% is for "Select Furniture & Mattresses" only; the rest of its list earns 2%.
 
 **Has BeFrugal's rate at Macy's changed since the reading before?**
-BeFrugal's headline rate at Macy's was up to 15% on December 31, 2026 and 8% on January 1, 2027. That is down 7 percentage points. 32 daily readings are on file for this store.
+BeFrugal's headline rate at Macy's was 8% on January 1, 2027 and 8% on January 2, 2027. It did not change between those two readings. 33 daily readings are on file for this store.
 
 ## Sources
 

@@ -1,11 +1,11 @@
 # Does Rakuten pay you to open a credit card? 12 cards, up to $325
 
 Source: https://itsworththefee.com/rakuten-pays-you-to-open-a-credit-card/
-Rakuten's bonus read: 2027-01-01
+Rakuten's bonus read: 2027-01-02
 Other facts checked: 2026-12-21
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-Yes. Rakuten's public credit card page, read signed out on January 1, 2027, listed 12 cards that earn cash back when a new account is approved. At the top of the list: Bank of America Premium Rewards, $325. Cards above the earlier amount Rakuten shows beside them: 7. Rakuten pays this itself, so on a bank's card it comes on top of the bank's own welcome offer. You need a Rakuten account that pays cash, not points, before you apply.
+Yes. Rakuten's public credit card page, read signed out on January 2, 2027, listed 12 cards that earn cash back when a new account is approved. At the top of the list: Bank of America Premium Rewards, $325. Cards above the earlier amount Rakuten shows beside them: 7. Rakuten pays this itself, so on a bank's card it comes on top of the bank's own welcome offer. You need a Rakuten account that pays cash, not points, before you apply.
 
 This page is information, not financial advice. The button on this page is this site's own refer-a-friend link to Rakuten; if you join through it and qualify, the person who runs this site also gets a $50 bonus from Rakuten. This site earns nothing from the card applications below.
 
@@ -32,9 +32,9 @@ Amounts differ from one account to another and change within days, as Doctor of 
 
 ## Is it high right now, or better to wait?
 
-Between this site's readings of December 31, 2026 and January 1, 2027, Rakuten's list changed. Lower: Chase Freedom Unlimited from up to $100 to $25; Citi Double Cash from $250 to $150; Citi Strata from $250 to $150; Citi Strata Premier from $300 to $150. No longer listed: Citi Strata Elite ($375 before). The top of the list on January 1, 2027: Bank of America Premium Rewards, $325.
+No amount on Rakuten's list changed between this site's readings of January 1, 2027 and January 2, 2027. The top of the list on January 2, 2027: Bank of America Premium Rewards, $325.
 
-Cards that stood below their own highest amount since December 21, 2026 on January 1, 2027:
+Cards that stood below their own highest amount since December 21, 2026 on January 2, 2027:
 
 | Card | Now | Highest read, last seen |
 |---|---|---|
@@ -66,7 +66,7 @@ For someone who has already decided to apply, the order matters:
 |---|---|---|
 | Card bonus on Rakuten | Rakuten | A new, approved account applied for through Rakuten |
 | The bank's welcome offer | The bank | The bank's own spending requirement and eligibility rules |
-| $50 new-member bonus | Rakuten | Joining through a member's link and $50 of qualifying purchases within 90 days (read January 1, 2027) |
+| $50 new-member bonus | Rakuten | Joining through a member's link and $50 of qualifying purchases within 90 days (read January 2, 2027) |
 
 Thrifty Traveler says a card application does not count as spending toward the $50 bonus. What does count is on [qualifying purchases](/rakuten-bonus-qualifying-purchase-what-counts/).
 
@@ -87,7 +87,7 @@ Only the Citi conditions were read; the others are on each card's own Rakuten pa
 ## Quick answers
 
 **Does Rakuten really pay for a credit card approval?**
-Yes, for the cards on its credit card page. At the top of the list on January 1, 2027: Bank of America Premium Rewards, $325, then Bank of America Travel Rewards, $325.
+Yes, for the cards on its credit card page. At the top of the list on January 2, 2027: Bank of America Premium Rewards, $325, then Bank of America Travel Rewards, $325.
 
 **Do I still get the bank's welcome bonus?**
 Yes, on a bank's card, if you meet the bank's own rules. Rakuten's payment is separate.

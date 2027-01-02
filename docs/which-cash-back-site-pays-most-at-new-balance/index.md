@@ -1,12 +1,12 @@
 # Which cash back site pays most at New Balance today?
 
 Source: https://itsworththefee.com/which-cash-back-site-pays-most-at-new-balance/
-Rates read: 2027-01-01
+Rates read: 2027-01-02
 Publisher: Worth the Fee (independent; this page carries disclosed referral links)
 
-On January 1, 2027, of the two sites read that day, BeFrugal had the higher rate at New Balance, 8% against 3% on Rakuten. BeFrugal's 8% is for that day only and on up to $150 of an order; its standard rate is 5%. Capital One Shopping has not been read since December 14, 2026 and is not ranked.
+On January 2, 2027, of the two sites read that day, BeFrugal had the higher rate at New Balance, 8% against 3% on Rakuten. BeFrugal's 8% is for that day only and on up to $150 of an order; its standard rate is 5%. Capital One Shopping has not been read since December 14, 2026 and is not ranked.
 
-| Site | New Balance, 2027-01-01 |
+| Site | New Balance, 2027-01-02 |
 |---|---|
 | Rakuten | 3% |
 | BeFrugal | 8% |
@@ -18,7 +18,7 @@ This page is information, not financial advice.
 
 ## Which cash back site pays the most at New Balance today?
 
-On January 1, 2027, of the two sites read that day, BeFrugal had the higher rate at New Balance, 8% against 3% on Rakuten. BeFrugal's 8% is for that day only and on up to $150 of an order; its standard rate is 5%. Capital One Shopping has not been read since December 14, 2026 and is not ranked.
+On January 2, 2027, of the two sites read that day, BeFrugal had the higher rate at New Balance, 8% against 3% on Rakuten. BeFrugal's 8% is for that day only and on up to $150 of an order; its standard rate is 5%. Capital One Shopping has not been read since December 14, 2026 and is not ranked.
 
 ## Do the three sites pay in the same form?
 
@@ -26,6 +26,6 @@ Rakuten pays cash back by check or PayPal, or as Amex or Bilt points. BeFrugal p
 
 ## Is the New Balance rate the same on every item?
 
-Each site states its own exclusions on its New Balance page, and a rate can change within a day. These are the rates read once on January 1, 2027; the rate a site shows when you activate is the one that counts. BeFrugal's 8% is for that day only and on up to $150 of an order; its standard rate is 5%.
+Each site states its own exclusions on its New Balance page, and a rate can change within a day. These are the rates read once on January 2, 2027; the rate a site shows when you activate is the one that counts. BeFrugal's 8% is for that day only and on up to $150 of an order; its standard rate is 5%.
 
 This site's own Capital One Shopping link is off since December 28, 2026.

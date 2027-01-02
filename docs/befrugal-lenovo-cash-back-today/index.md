@@ -1,14 +1,14 @@
 # What is BeFrugal's cash back rate at Lenovo today?
 
 Source: https://itsworththefee.com/befrugal-lenovo-cash-back-today/
-Rates read: 2027-01-01
+Rates read: 2027-01-02
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On January 1, 2027, BeFrugal's Lenovo page showed a headline rate of 9%; Rakuten's showed 2% the same morning. BeFrugal's figure is for up to $120 of a new member's first order, then 4%.
+On January 2, 2027, BeFrugal's Lenovo page showed a headline rate of 9%; Rakuten's showed 2% the same morning. BeFrugal's figure is for up to $120 of a new member's first order, then 4%.
 
-## BeFrugal and Rakuten at Lenovo on January 1, 2027
+## BeFrugal and Rakuten at Lenovo on January 2, 2027
 
-| Site | Rate on Jan 1 | Rate on Dec 31 |
+| Site | Rate on Jan 2 | Rate on Jan 1 |
 |---|---|---|
 | BeFrugal, the figure on its page | 9% | 9% |
 | BeFrugal, every order | 4% | 4% |
@@ -20,6 +20,7 @@ By BeFrugal's terms, read December 30, 2026, outlet items, Motorola phones, the 
 
 ## Every BeFrugal reading on file for Lenovo
 
+- 2027-01-02: 9%
 - 2027-01-01: 9%
 - 2026-12-31: 9%
 - 2026-12-30: 9%
@@ -61,13 +62,13 @@ How BeFrugal's sign-up bonus works: https://itsworththefee.com/befrugal-sign-up-
 ## Quick answers
 
 **How much cash back does BeFrugal show at Lenovo today?**
-On January 1, 2027, BeFrugal's Lenovo page showed a headline rate of 9%; Rakuten's showed 2% the same morning. BeFrugal's figure is for up to $120 of a new member's first order, then 4%. A rate can change within a day, so the rate BeFrugal shows when you activate is the one that counts.
+On January 2, 2027, BeFrugal's Lenovo page showed a headline rate of 9%; Rakuten's showed 2% the same morning. BeFrugal's figure is for up to $120 of a new member's first order, then 4%. A rate can change within a day, so the rate BeFrugal shows when you activate is the one that counts.
 
 **Does BeFrugal or Rakuten show more cash back at Lenovo today?**
-On January 1, 2027, BeFrugal's Lenovo page showed 9% and Rakuten's showed 2%. BeFrugal's rate for every order was the higher of the two that morning, by 2 percentage points.
+On January 2, 2027, BeFrugal's Lenovo page showed 9% and Rakuten's showed 2%. BeFrugal's rate for every order was the higher of the two that morning, by 2 percentage points.
 
 **Has BeFrugal's rate at Lenovo changed since the reading before?**
-BeFrugal's headline rate at Lenovo was 9% on December 31, 2026 and 9% on January 1, 2027. It did not change between those two readings. 32 daily readings are on file for this store.
+BeFrugal's headline rate at Lenovo was 9% on January 1, 2027 and 9% on January 2, 2027. It did not change between those two readings. 33 daily readings are on file for this store.
 
 ## Sources
 

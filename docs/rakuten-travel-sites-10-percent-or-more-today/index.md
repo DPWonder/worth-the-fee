@@ -1,12 +1,12 @@
 # Which Rakuten travel sites pay 10% or more today? January 2027
 
 Source: https://itsworththefee.com/rakuten-travel-sites-10-percent-or-more-today/
-Rates read: 2027-01-01
+Rates read: 2027-01-02
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On January 1, 2027 at about 5:26 AM Pacific time, 1 of the 30 travel sites this site reads on Rakuten each day showed a headline rate of 10% or more: Viator (10%).
+On January 2, 2027 at about 5:23 AM Pacific time, 1 of the 30 travel sites this site reads on Rakuten each day showed a headline rate of 10% or more: Viator (10%).
 
-## Travel sites at 10% or more on January 1, 2027
+## Travel sites at 10% or more on January 2, 2027
 
 The one travel site of the 30 read that showed a headline rate of 10% or more. The other 29 showed less, no cash back, or an amount in dollars.
 
@@ -18,14 +18,14 @@ The one travel site of the 30 read that showed a headline rate of 10% or more. T
 
 ## Which Rakuten travel sites pay 10% or more today?
 
-On January 1, 2027 at about 5:26 AM Pacific time, 1 of the 30 travel sites this site reads on Rakuten each day showed a headline rate of 10% or more: Viator (10%).
+On January 2, 2027 at about 5:23 AM Pacific time, 1 of the 30 travel sites this site reads on Rakuten each day showed a headline rate of 10% or more: Viator (10%).
 
 ## What does "up to 10%" cash back mean on Rakuten?
 
-"Up to" means the top rate applies to some items or categories at that store only, and other items earn less. The one travel site at 10% or more on January 1, 2027, Viator, was stated without "up to".
+"Up to" means the top rate applies to some items or categories at that store only, and other items earn less. The one travel site at 10% or more on January 2, 2027, Viator, was stated without "up to".
 
 ## Which Rakuten travel site has the highest cash back today?
 
-On January 1, 2027, the highest headline rate among the 30 travel sites read was 10%, shown by Viator.
+On January 2, 2027, the highest headline rate among the 30 travel sites read was 10%, shown by Viator.
 
 Today's rate at every store: https://itsworththefee.com/rakuten-cash-back-rates-today-by-store/

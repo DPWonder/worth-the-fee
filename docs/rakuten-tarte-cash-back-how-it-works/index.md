@@ -1,15 +1,16 @@
 # Rakuten Tarte cash back today: 4%
 
 Source: https://itsworththefee.com/rakuten-tarte-cash-back-how-it-works/
-Rates read: 2027-01-01
+Rates read: 2027-01-02
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On January 1, 2027, Rakuten's page for Tarte showed 4% cash back. Rakuten's terms on that page, read December 3, 2026, say gift cards and orders of 6 or more of one item earn nothing. That is the lowest of our 34 daily readings since Nov 29; the highest was 15%, last seen Nov 30. BeFrugal's page for Tarte showed up to 11% cash back the same morning, for a new member's first order (at most $6 extra), then up to 6%.
+On January 2, 2027, Rakuten's page for Tarte showed 4% cash back. Rakuten's terms on that page, read December 3, 2026, say gift cards and orders of 6 or more of one item earn nothing. That is the lowest of our 35 daily readings since Nov 29; the highest was 15%, last seen Nov 30. BeFrugal's page for Tarte showed up to 11% cash back the same morning, for a new member's first order (at most $6 extra), then up to 6%.
 
 ## Every reading of Tarte
 
 | Day read | Headline rate |
 |---|---|
+| 2027-01-02 | 4% |
 | 2027-01-01 | 4% |
 | 2026-12-31 | 4% |
 | 2026-12-30 | 4% |
@@ -56,9 +57,9 @@ Read 2026-12-03.
 
 ## Does a first order at Tarte count toward Rakuten's $50 bonus?
 
-**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by March 31, 2027; smaller orders within 90 days of joining add up. Rakuten showed 4% at Tarte on January 1, 2027: a $100 order earns $4.00 in cash back and more than covers the $50 to spend. Rakuten's terms for Tarte, read December 3, 2026: gift cards and orders of 6 or more of one item earn nothing. What earns nothing does not count toward the bonus. The same goes for what you pay with a gift card, so use a card of your own for this order. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
+**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by March 31, 2027; smaller orders within 90 days of joining add up. Rakuten showed 4% at Tarte on January 2, 2027: a $100 order earns $4.00 in cash back and more than covers the $50 to spend. Rakuten's terms for Tarte, read December 3, 2026: gift cards and orders of 6 or more of one item earn nothing. What earns nothing does not count toward the bonus. The same goes for what you pay with a gift card, so use a card of your own for this order. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
 
-**The card you pay with adds to the cash back.** On a $100 order started at Rakuten, its 4% (January 1) is $4. A card that pays 3% back online adds $3; if yours already pays 2%, the gain is only $1.
+**The card you pay with adds to the cash back.** On a $100 order started at Rakuten, its 4% (January 2) is $4. A card that pays 3% back online adds $3; if yours already pays 2%, the gain is only $1.
 
 [Amex's Blue Cash Everyday](/amex-blue-cash-referral-link-december-2026/) pays 3% with no annual fee, on up to $6,000 a year of what Amex counts as U.S. online retail (AwardWallet's list, December 23, 2026). Rakuten's own Amex card adds 4% on Rakuten orders. We earn only if you get the first through our link.
 
@@ -67,13 +68,13 @@ Read 2026-12-03.
 ## Quick answers
 
 **What is the Rakuten cash back rate at Tarte today?**
-On January 1, 2027, Rakuten's page for Tarte showed 4% cash back. Rakuten's terms on that page, read December 3, 2026, say gift cards and orders of 6 or more of one item earn nothing. That is the lowest of our 34 daily readings since Nov 29; the highest was 15%, last seen Nov 30. BeFrugal's page for Tarte showed up to 11% cash back the same morning, for a new member's first order (at most $6 extra), then up to 6%.
+On January 2, 2027, Rakuten's page for Tarte showed 4% cash back. Rakuten's terms on that page, read December 3, 2026, say gift cards and orders of 6 or more of one item earn nothing. That is the lowest of our 35 daily readings since Nov 29; the highest was 15%, last seen Nov 30. BeFrugal's page for Tarte showed up to 11% cash back the same morning, for a new member's first order (at most $6 extra), then up to 6%.
 
 **What is the highest Rakuten rate Tarte has shown?**
-The highest of our 34 daily readings since November 29, 2026 is 15% cash back, last seen November 30, 2026. The lowest is 4% cash back, last seen January 1, 2027.
+The highest of our 35 daily readings since November 29, 2026 is 15% cash back, last seen November 30, 2026. The lowest is 4% cash back, last seen January 2, 2027.
 
 **How often does the Rakuten rate at Tarte change?**
-In 34 daily readings since November 29, 2026, the headline changed 5 times. It has shown 4% cash back since December 15, 2026.
+In 35 daily readings since November 29, 2026, the headline changed 5 times. It has shown 4% cash back since December 15, 2026.
 
 **What is excluded from Rakuten cash back at Tarte?**
 As read on December 3, 2026 from the terms on Rakuten's page for Tarte: Buying or paying with gift cards earns nothing. Buying 6 or more units of the same item earns nothing. Orders placed to resell earn nothing. A coupon code not listed on Rakuten may void the cash back.

@@ -7,30 +7,30 @@
  "license_url": "https://creativecommons.org/licenses/by/4.0/",
  "credit_as": "Source: Worth the Fee (itsworththefee.com)",
  "how_read": "Once a day, at about 5 AM Pacific, a script reads each public page and records what it shows.",
- "date_read": "2027-01-01",
- "what": "Stores whose Rakuten headline rate on 2027-01-01 equals the highest recorded for them, among stores read on at least 5 days whose rate has varied. \"None\" (no cash back) counts as 0%; stores that have shown a dollar amount are left out.",
- "stores": 5,
+ "date_read": "2027-01-02",
+ "what": "Stores whose Rakuten headline rate on 2027-01-02 equals the highest recorded for them, among stores read on at least 5 days whose rate has varied. \"None\" (no cash back) counts as 0%; stores that have shown a dollar amount are left out.",
+ "stores": 4,
  "highs": [
-  {
-   "store": "AliExpress",
-   "rate": "18%",
-   "days_read": 31,
-   "first_seen": "2026-12-02",
-   "at_this_rate_since": "2026-12-30",
-   "page": "https://itsworththefee.com/rakuten-aliexpress-cash-back-how-it-works/"
-  },
   {
    "store": "Best Buy",
    "rate": "Up to 10%",
-   "days_read": 39,
+   "days_read": 40,
    "first_seen": "2026-12-23",
    "at_this_rate_since": "2026-12-23",
    "page": "https://itsworththefee.com/rakuten-best-buy-cash-back-how-it-works/"
   },
   {
+   "store": "H&R Block",
+   "rate": "Up to 5%",
+   "days_read": 32,
+   "first_seen": "2027-01-02",
+   "at_this_rate_since": "2027-01-02",
+   "page": null
+  },
+  {
    "store": "Vera Bradley",
    "rate": "3%",
-   "days_read": 30,
+   "days_read": 31,
    "first_seen": "2026-12-23",
    "at_this_rate_since": "2026-12-23",
    "page": null
@@ -38,17 +38,9 @@
   {
    "store": "Windsor",
    "rate": "3%",
-   "days_read": 30,
+   "days_read": 31,
    "first_seen": "2026-12-18",
    "at_this_rate_since": "2026-12-18",
-   "page": null
-  },
-  {
-   "store": "H&R Block",
-   "rate": "2%",
-   "days_read": 31,
-   "first_seen": "2027-01-01",
-   "at_this_rate_since": "2027-01-01",
    "page": null
   }
  ]

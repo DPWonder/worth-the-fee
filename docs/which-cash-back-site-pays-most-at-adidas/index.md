@@ -1,15 +1,15 @@
 # Which cash back site pays most at Adidas today?
 
 Source: https://itsworththefee.com/which-cash-back-site-pays-most-at-adidas/
-Rates read: 2027-01-01
+Rates read: 2027-01-02
 Publisher: Worth the Fee (independent; this page carries disclosed referral links)
 
-On January 1, 2027, the two sites read that day, BeFrugal and Rakuten, had the same rate at Adidas: 4%. Capital One Shopping has not been read since December 14, 2026 and is not ranked.
+On January 2, 2027, of the two sites read that day, BeFrugal had the higher rate at Adidas, 6% against up to 4% on Rakuten. Capital One Shopping has not been read since December 14, 2026 and is not ranked.
 
-| Site | Adidas, 2027-01-01 |
+| Site | Adidas, 2027-01-02 |
 |---|---|
 | Rakuten | Up to 4% |
-| BeFrugal | 4% |
+| BeFrugal | 6% |
 | Capital One Shopping | Not read since December 14, 2026 |
 
 This site stopped reading Capital One Shopping's pages on December 15, 2026; its last readings are at https://itsworththefee.com/data/capital-one-shopping-rates.csv.
@@ -18,7 +18,7 @@ This page is information, not financial advice.
 
 ## Which cash back site pays the most at Adidas today?
 
-On January 1, 2027, the two sites read that day, BeFrugal and Rakuten, had the same rate at Adidas: 4%. Capital One Shopping has not been read since December 14, 2026 and is not ranked.
+On January 2, 2027, of the two sites read that day, BeFrugal had the higher rate at Adidas, 6% against up to 4% on Rakuten. Capital One Shopping has not been read since December 14, 2026 and is not ranked.
 
 ## Do the three sites pay in the same form?
 
@@ -26,6 +26,6 @@ Rakuten pays cash back by check or PayPal, or as Amex or Bilt points. BeFrugal p
 
 ## Is the Adidas rate the same on every item?
 
-Each site states its own exclusions on its Adidas page, and a rate can change within a day. These are the rates read once on January 1, 2027; the rate a site shows when you activate is the one that counts. By BeFrugal's terms, read December 30, 2026, Samba, Gazelle, Spezial and Evo SL earn 1%. Gift cards, orders of five or more items or of $1,500 and more, and many lines, among them Stan Smith, Ultraboost, Forum, Cloudfoam, Grand Court and Yeezy, earn nothing.
+Each site states its own exclusions on its Adidas page, and a rate can change within a day. These are the rates read once on January 2, 2027; the rate a site shows when you activate is the one that counts. By BeFrugal's terms, read January 2, 2027, Samba, Gazelle, Spezial and Evo SL earn 1%. Gift cards, orders of five or more items or of $1,500 and more, and many lines, among them Stan Smith, Ultraboost, Forum, Cloudfoam, Grand Court and Yeezy, earn nothing.
 
 This site's own Capital One Shopping link is off since December 28, 2026.

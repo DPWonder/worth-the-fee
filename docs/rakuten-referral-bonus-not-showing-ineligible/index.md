@@ -6,7 +6,7 @@ Publisher: Worth the Fee (independent; some pages end with a disclosed referral 
 
 A Rakuten referral bonus usually is not missing: Rakuten's help center, read December 23, 2026, says referral bonuses are confirmed only once the friend makes a purchase and that purchase's cash back is confirmed, which typically takes 3 to 14 weeks. A referral does not count at all if the new member was not new to Rakuten, did not reach the qualifying total within 90 days, or returned, canceled or exchanged the purchase.
 
-This page is information, not financial advice. The button on this page is this site's own refer-a-friend link; if you join through it and qualify, this site also gets a $50 Referral Bonus from Rakuten. What Rakuten's three sign-up offers showed on December 31, 2026 ($50 through a member's referral link after $50 of purchases in 90 days; $50 from its own page at rakuten.com/50 after installing its extension and 3 purchases of $25 or more in 30 days; $10 from its store pages with no referral) and show now is on [Rakuten sign-up bonus, January 2027](/rakuten-sign-up-bonus-december-2026/).
+This page is information, not financial advice. The button on this page is this site's own refer-a-friend link; if you join through it and qualify, this site also gets a $50 Referral Bonus from Rakuten. What Rakuten's three sign-up offers showed on January 2, 2027 ($50 through a member's referral link after $50 of purchases in 90 days; $50 from its own page at rakuten.com/50 after installing its extension and 3 purchases of $25 or more in 30 days; $10 from its store pages with no referral) and show now is on [Rakuten sign-up bonus, January 2027](/rakuten-sign-up-bonus-december-2026/).
 
 ## What the referral offer asks, as read December 23, 2026
 
@@ -19,7 +19,7 @@ This page is information, not financial advice. The button on this page is this 
 | By when | Within 90 days of signing up |
 | Who pays | The new member must pay for the purchase |
 | What does not count | Amazon.com orders, except music.amazon.com |
-| Offer dates | Sign-ups up to March 31, 2027, as read on December 28, 2026 (the offer before it: October 1 to December 31, 2026) |
+| Offer dates | Sign-ups up to March 31, 2027, as read on January 2, 2027 (the offer before it: October 1 to December 31, 2026) |
 
 The amount is the one shown on the day of sign-up. Rakuten's FAQ says the referred person "will get the bonus that was available on day of sign up." For what that is today, see [the Rakuten referral link, January 2027](/rakuten-referral-link-december-2026/).
 

@@ -1,16 +1,16 @@
 # Rakuten cash back calculator for 500 stores
 
 Source: https://itsworththefee.com/cash-back-calculator/
-Rates read: 2027-01-01
+Rates read: 2027-01-02
 Publisher: Worth the Fee (independent; the page has disclosed referral links)
 
-Type a store and an amount: the cash back at Rakuten's rate of January 1, 2027, the sum for a new member who joins by March 31, and what earns nothing.
+Type a store and an amount: the cash back at Rakuten's rate of January 2, 2027, the sum for a new member who joins by March 31, and what earns nothing.
 
 Your own order can stand in the address of this page: [itsworththefee.com/cash-back-calculator/?store=Old+Navy&amount=120](https://itsworththefee.com/cash-back-calculator/?store=Old+Navy&amount=120) opens with $120 at Old Navy, and the store and the amount in it can be changed.
 
 ## How the sum is made
 
-The rate is the one on Rakuten's public page for the store. We open these pages once a day, signed out, and the box names the day; the newest reading is of January 1, 2027. Your amount times that rate is the cash back, rounded to the cent. Put in what you pay for the items of an online order: taxes and shipping earn nothing.
+The rate is the one on Rakuten's public page for the store. We open these pages once a day, signed out, and the box names the day; the newest reading is of January 2, 2027. Your amount times that rate is the cash back, rounded to the cent. Put in what you pay for the items of an online order: taxes and shipping earn nothing.
 
 "Up to" is the highest rate on the store's list, and most items earn less. Where we have read that list, the box gives the lowest and the highest sum.
 
@@ -24,13 +24,13 @@ BeFrugal has a bonus too: $10 for a new member who joins through a member's link
 
 ## What earns nothing
 
-Many stores leave something out, often gift cards, one brand or one department. We have written that down for 281 of the 501 stores read that day: the box shows the main points under the sum, and where we have the whole list, that too. For the others it says that we have no list, so read the store's page on Rakuten before you buy. [What each store leaves out, on one page](https://itsworththefee.com/rakuten-exclusions-by-store/).
+Many stores leave something out, often gift cards, one brand or one department. We have written that down for 281 of the 504 stores read that day: the box shows the main points under the sum, and where we have the whole list, that too. For the others it says that we have no list, so read the store's page on Rakuten before you buy. [What each store leaves out, on one page](https://itsworththefee.com/rakuten-exclusions-by-store/).
 
 A coupon code that is not listed on Rakuten may void the cash back, by its help page.
 
 ## If your store is not among them
 
-We read 501 stores that morning, and Rakuten has more. For a store we do not read, the box says so and gives no sum. Look for it on Rakuten's own site: if it is not there, an order there earns nothing through Rakuten. Amazon pays no percentage: [what Rakuten pays on Amazon orders](https://itsworththefee.com/does-rakuten-work-on-amazon/).
+We read 504 stores that morning, and Rakuten has more. For a store we do not read, the box says so and gives no sum. Look for it on Rakuten's own site: if it is not there, an order there earns nothing through Rakuten. Amazon pays no percentage: [what Rakuten pays on Amazon orders](https://itsworththefee.com/does-rakuten-work-on-amazon/).
 
 ## When the money comes
 
@@ -42,7 +42,7 @@ This page is information, not financial advice.
 
 The sum is for a member. "Up to" means that most items earn less.
 
-| Store | Rakuten's rate, January 1 | What $100 brings |
+| Store | Rakuten's rate, January 2 | What $100 brings |
 |---|---|---|
 | 1-800 Contacts | 4% | $4.00 |
 | 1-800-Flowers | 2% | $2.00 |
@@ -63,7 +63,7 @@ The sum is for a member. "Up to" means that most items earn less.
 | Alamo | no cash back | nothing |
 | Aldo | 2% | $2.00 |
 | Alienware | 2% | $2.00 |
-| AliExpress | 18% | $18.00 |
+| AliExpress | 11% | $11.00 |
 | All-Clad | 3% | $3.00 |
 | Allen Edmonds | 2% | $2.00 |
 | Alo Yoga | 2% | $2.00 |
@@ -204,6 +204,7 @@ The sum is for a member. "Up to" means that most items earn less.
 | Finish Line | 3% | $3.00 |
 | Florsheim | 3% | $3.00 |
 | Foot Locker | 3% | $3.00 |
+| FreeTaxUSA | no cash back | nothing |
 | FTD | 18% | $18.00 |
 | GameStop | no cash back | nothing |
 | Gap | 2% | $2.00 |
@@ -224,7 +225,7 @@ The sum is for a member. "Up to" means that most items earn less.
 | Guitar Center | no cash back | nothing |
 | Gymshark | 2% | $2.00 |
 | H&M | 2% | $2.00 |
-| H&R Block | 2% | $2.00 |
+| H&R Block | up to 5% | up to $5.00 |
 | Hallmark | no cash back | nothing |
 | Hanes | 3% | $3.00 |
 | Hanna Andersson | 2% | $2.00 |
@@ -467,6 +468,8 @@ The sum is for a member. "Up to" means that most items earn less.
 | Talbots | 2% | $2.00 |
 | Target | 1% | $1.00 |
 | Tarte | 4% | $4.00 |
+| TaxAct | 2.5% | $2.50 |
+| TaxSlayer | 10% | $10.00 |
 | TaylorMade | 2% | $2.00 |
 | Tecovas | 2% | $2.00 |
 | Teleflora | 15% | $15.00 |

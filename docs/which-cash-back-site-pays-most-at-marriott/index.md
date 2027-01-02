@@ -1,12 +1,12 @@
 # Which cash back site pays most at Marriott today?
 
 Source: https://itsworththefee.com/which-cash-back-site-pays-most-at-marriott/
-Rates read: 2027-01-01
+Rates read: 2027-01-02
 Publisher: Worth the Fee (independent; this page carries disclosed referral links)
 
-On January 1, 2027, the two sites read that day, BeFrugal and Rakuten, had the same rate at Marriott: 3%. BeFrugal's page shows 8%: for up to $120 of a new member's first order, then 3%. Capital One Shopping has not been read since December 14, 2026 and is not ranked.
+On January 2, 2027, the two sites read that day, BeFrugal and Rakuten, had the same rate at Marriott: 3%. BeFrugal's page shows 8%: for up to $120 of a new member's first order, then 3%. Capital One Shopping has not been read since December 14, 2026 and is not ranked.
 
-| Site | Marriott, 2027-01-01 |
+| Site | Marriott, 2027-01-02 |
 |---|---|
 | Rakuten | 3% |
 | BeFrugal | 3% |
@@ -18,7 +18,7 @@ This page is information, not financial advice.
 
 ## Which cash back site pays the most at Marriott today?
 
-On January 1, 2027, the two sites read that day, BeFrugal and Rakuten, had the same rate at Marriott: 3%. BeFrugal's page shows 8%: for up to $120 of a new member's first order, then 3%. Capital One Shopping has not been read since December 14, 2026 and is not ranked.
+On January 2, 2027, the two sites read that day, BeFrugal and Rakuten, had the same rate at Marriott: 3%. BeFrugal's page shows 8%: for up to $120 of a new member's first order, then 3%. Capital One Shopping has not been read since December 14, 2026 and is not ranked.
 
 ## Do the three sites pay in the same form?
 
@@ -26,6 +26,6 @@ Rakuten pays cash back by check or PayPal, or as Amex or Bilt points. BeFrugal p
 
 ## Is the Marriott rate the same on every item?
 
-Each site states its own exclusions on its Marriott page, and a rate can change within a day. These are the rates read once on January 1, 2027; the rate a site shows when you activate is the one that counts. BeFrugal's page shows 8%: for up to $120 of a new member's first order, then 3%.
+Each site states its own exclusions on its Marriott page, and a rate can change within a day. These are the rates read once on January 2, 2027; the rate a site shows when you activate is the one that counts. BeFrugal's page shows 8%: for up to $120 of a new member's first order, then 3%.
 
 This site's own Capital One Shopping link is off since December 28, 2026.

@@ -1,14 +1,14 @@
 # What is BeFrugal's cash back rate at Ulta today?
 
 Source: https://itsworththefee.com/befrugal-ulta-cash-back-today/
-Rates read: 2027-01-01
+Rates read: 2027-01-02
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On January 1, 2027, BeFrugal's Ulta page showed a headline rate of 7%; Rakuten's showed 2% the same morning. BeFrugal's figure is for up to $120 of a new member's first order, then 2%.
+On January 2, 2027, BeFrugal's Ulta page showed a headline rate of 7%; Rakuten's showed 2% the same morning. BeFrugal's figure is for up to $120 of a new member's first order, then 2%.
 
-## BeFrugal and Rakuten at Ulta on January 1, 2027
+## BeFrugal and Rakuten at Ulta on January 2, 2027
 
-| Site | Rate on Jan 1 | Rate on Dec 31 |
+| Site | Rate on Jan 2 | Rate on Jan 1 |
 |---|---|---|
 | BeFrugal, the figure on its page | 7% | 7% |
 | BeFrugal, every order | 2% | 2% |
@@ -20,6 +20,7 @@ By BeFrugal's terms, read December 30, 2026, Dyson and Dior products and the par
 
 ## Every BeFrugal reading on file for Ulta
 
+- 2027-01-02: 7%
 - 2027-01-01: 7%
 - 2026-12-31: 7%
 - 2026-12-30: 7%
@@ -61,13 +62,13 @@ How BeFrugal's sign-up bonus works: https://itsworththefee.com/befrugal-sign-up-
 ## Quick answers
 
 **How much cash back does BeFrugal show at Ulta today?**
-On January 1, 2027, BeFrugal's Ulta page showed a headline rate of 7%; Rakuten's showed 2% the same morning. BeFrugal's figure is for up to $120 of a new member's first order, then 2%. A rate can change within a day, so the rate BeFrugal shows when you activate is the one that counts.
+On January 2, 2027, BeFrugal's Ulta page showed a headline rate of 7%; Rakuten's showed 2% the same morning. BeFrugal's figure is for up to $120 of a new member's first order, then 2%. A rate can change within a day, so the rate BeFrugal shows when you activate is the one that counts.
 
 **Does BeFrugal or Rakuten show more cash back at Ulta today?**
-On January 1, 2027, BeFrugal's Ulta page showed 7% and Rakuten's showed 2%. For every order the two sites paid the same rate that morning, 2%. On a new member's first BeFrugal order BeFrugal showed more, 7%.
+On January 2, 2027, BeFrugal's Ulta page showed 7% and Rakuten's showed 2%. For every order the two sites paid the same rate that morning, 2%. On a new member's first BeFrugal order BeFrugal showed more, 7%.
 
 **Has BeFrugal's rate at Ulta changed since the reading before?**
-BeFrugal's headline rate at Ulta was 7% on December 31, 2026 and 7% on January 1, 2027. It did not change between those two readings. 32 daily readings are on file for this store.
+BeFrugal's headline rate at Ulta was 7% on January 1, 2027 and 7% on January 2, 2027. It did not change between those two readings. 33 daily readings are on file for this store.
 
 ## Sources
 

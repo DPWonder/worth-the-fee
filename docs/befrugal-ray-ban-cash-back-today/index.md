@@ -1,14 +1,14 @@
 # What is BeFrugal's cash back rate at Ray-Ban today?
 
 Source: https://itsworththefee.com/befrugal-ray-ban-cash-back-today/
-Rates read: 2027-01-01
+Rates read: 2027-01-02
 Publisher: Worth the Fee (independent; this page carries disclosed referral links)
 
-On January 1, 2027, BeFrugal's Ray-Ban page showed a headline rate of up to 11%; Rakuten's showed up to 8% the same morning. BeFrugal's figure is for a new member's first order (at most $6 extra), then up to 6%. An "up to" rate is a ceiling: it applies to some items or categories only, and most earn less.
+On January 2, 2027, BeFrugal's Ray-Ban page showed a headline rate of up to 11%; Rakuten's showed up to 8% the same morning. BeFrugal's figure is for a new member's first order (at most $6 extra), then up to 6%. An "up to" rate is a ceiling: it applies to some items or categories only, and most earn less.
 
 ## What earns the top BeFrugal rate at Ray-Ban?
 
-BeFrugal's standard rate for Ray-Ban, up to 6%, is one line of a longer list. Its page shows up to 11% for a new member's first order (at most $6 extra), then up to 6%. Read January 1, 2027, the page and the terms behind it gave these standard rates:
+BeFrugal's standard rate for Ray-Ban, up to 6%, is one line of a longer list. Its page shows up to 11% for a new member's first order (at most $6 extra), then up to 6%. Read January 2, 2027, the page and the terms behind it gave these standard rates:
 
 | Rate | On a $100 order | What earns it |
 |---|---|---|
@@ -17,18 +17,19 @@ BeFrugal's standard rate for Ray-Ban, up to 6%, is one line of a longer list. It
 
 The names in the table are BeFrugal's own. Its terms on the same page can leave an item out as well, and a rate can change within a day, so what the page shows when you activate is what counts.
 
-## BeFrugal and Rakuten at Ray-Ban on January 1, 2027
+## BeFrugal and Rakuten at Ray-Ban on January 2, 2027
 
-| Site | Rate on Jan 1 | Rate on Dec 31 |
+| Site | Rate on Jan 2 | Rate on Jan 1 |
 |---|---|---|
-| BeFrugal, the figure on its page | Up to 11% | Up to 16% |
-| BeFrugal, top rate (some orders only) | Up to 6% | Up to 11% |
+| BeFrugal, the figure on its page | Up to 11% | Up to 11% |
+| BeFrugal, top rate (some orders only) | Up to 6% | Up to 6% |
 | Rakuten | Up to 8% | Up to 8% |
 
 Rakuten's top rate was the higher of the two that morning, by 2 percentage points. A gap between two top rates is not the gap on a given item. On a new member's first BeFrugal order BeFrugal showed more, up to 11%.
 
 ## Every BeFrugal reading on file for Ray-Ban
 
+- 2027-01-02: Up to 11%
 - 2027-01-01: Up to 11%
 - 2026-12-31: Up to 16%
 - 2026-12-30: Up to 16%
@@ -70,13 +71,13 @@ How BeFrugal's sign-up bonus works: https://itsworththefee.com/befrugal-sign-up-
 ## Quick answers
 
 **How much cash back does BeFrugal show at Ray-Ban today?**
-On January 1, 2027, BeFrugal's Ray-Ban page showed a headline rate of up to 11%; Rakuten's showed up to 8% the same morning. BeFrugal's figure is for a new member's first order (at most $6 extra), then up to 6%. An "up to" rate is a ceiling: it applies to some items or categories only, and most earn less. A rate can change within a day, so the rate BeFrugal shows when you activate is the one that counts.
+On January 2, 2027, BeFrugal's Ray-Ban page showed a headline rate of up to 11%; Rakuten's showed up to 8% the same morning. BeFrugal's figure is for a new member's first order (at most $6 extra), then up to 6%. An "up to" rate is a ceiling: it applies to some items or categories only, and most earn less. A rate can change within a day, so the rate BeFrugal shows when you activate is the one that counts.
 
 **Does BeFrugal or Rakuten show more cash back at Ray-Ban today?**
-On January 1, 2027, BeFrugal's Ray-Ban page showed up to 11% and Rakuten's showed up to 8%. Rakuten's top rate was the higher of the two that morning, by 2 percentage points. A gap between two top rates is not the gap on a given item. On a new member's first BeFrugal order BeFrugal showed more, up to 11%.
+On January 2, 2027, BeFrugal's Ray-Ban page showed up to 11% and Rakuten's showed up to 8%. Rakuten's top rate was the higher of the two that morning, by 2 percentage points. A gap between two top rates is not the gap on a given item. On a new member's first BeFrugal order BeFrugal showed more, up to 11%.
 
 **Has BeFrugal's rate at Ray-Ban changed since the reading before?**
-BeFrugal's headline rate at Ray-Ban was up to 16% on December 31, 2026 and up to 11% on January 1, 2027. That is down 5 percentage points. 32 daily readings are on file for this store.
+BeFrugal's headline rate at Ray-Ban was up to 11% on January 1, 2027 and up to 11% on January 2, 2027. It did not change between those two readings. 33 daily readings are on file for this store.
 
 ## Sources
 

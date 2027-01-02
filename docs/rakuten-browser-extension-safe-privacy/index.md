@@ -1,7 +1,7 @@
 # Rakuten extension data collection: what data does it collect, and is it safe?
 
 Source: https://itsworththefee.com/rakuten-browser-extension-safe-privacy/
-Rakuten's bonus read: 2027-01-01
+Rakuten's bonus read: 2027-01-02
 Other facts checked: 2026-12-26
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 

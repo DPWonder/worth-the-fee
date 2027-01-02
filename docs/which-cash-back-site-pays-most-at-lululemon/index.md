@@ -1,12 +1,12 @@
 # Which cash back site pays most at Lululemon today?
 
 Source: https://itsworththefee.com/which-cash-back-site-pays-most-at-lululemon/
-Rates read: 2027-01-01
+Rates read: 2027-01-02
 Publisher: Worth the Fee (independent; this page carries disclosed referral links)
 
-On January 1, 2027, none of the two sites read that day showed a percentage rate above zero at Lululemon: Rakuten no cash back and BeFrugal no cash back. Capital One Shopping has not been read since December 14, 2026 and is not ranked.
+On January 2, 2027, none of the two sites read that day showed a percentage rate above zero at Lululemon: Rakuten no cash back and BeFrugal no cash back. Capital One Shopping has not been read since December 14, 2026 and is not ranked.
 
-| Site | Lululemon, 2027-01-01 |
+| Site | Lululemon, 2027-01-02 |
 |---|---|
 | Rakuten | No cash back |
 | BeFrugal | No cash back |
@@ -18,7 +18,7 @@ This page is information, not financial advice.
 
 ## Which cash back site pays the most at Lululemon today?
 
-On January 1, 2027, none of the two sites read that day showed a percentage rate above zero at Lululemon: Rakuten no cash back and BeFrugal no cash back. Capital One Shopping has not been read since December 14, 2026 and is not ranked.
+On January 2, 2027, none of the two sites read that day showed a percentage rate above zero at Lululemon: Rakuten no cash back and BeFrugal no cash back. Capital One Shopping has not been read since December 14, 2026 and is not ranked.
 
 ## Do the three sites pay in the same form?
 
@@ -26,6 +26,6 @@ Rakuten pays cash back by check or PayPal, or as Amex or Bilt points. BeFrugal p
 
 ## Is the Lululemon rate the same on every item?
 
-Each site states its own exclusions on its Lululemon page, and a rate can change within a day. These are the rates read once on January 1, 2027; the rate a site shows when you activate is the one that counts.
+Each site states its own exclusions on its Lululemon page, and a rate can change within a day. These are the rates read once on January 2, 2027; the rate a site shows when you activate is the one that counts.
 
 This site's own Capital One Shopping link is off since December 28, 2026.

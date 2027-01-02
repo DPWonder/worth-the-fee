@@ -1,24 +1,25 @@
 # What is BeFrugal's cash back rate at Kohl's today?
 
 Source: https://itsworththefee.com/befrugal-kohls-cash-back-today/
-Rates read: 2027-01-01
+Rates read: 2027-01-02
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On January 1, 2027, BeFrugal's Kohl's page showed a headline rate of 5%; Rakuten's showed 2% the same morning. BeFrugal's figure is for that day only and on up to $250 of an order; its standard rate is 2%.
+On January 2, 2027, BeFrugal's Kohl's page showed a headline rate of 4%; Rakuten's showed 2% the same morning. BeFrugal's figure is for that day only and on up to $250 of an order; its standard rate is 2%.
 
-## BeFrugal and Rakuten at Kohl's on January 1, 2027
+## BeFrugal and Rakuten at Kohl's on January 2, 2027
 
-| Site | Rate on Jan 1 | Rate on Dec 31 |
+| Site | Rate on Jan 2 | Rate on Jan 1 |
 |---|---|---|
-| BeFrugal, the figure on its page | 5% | 7% |
+| BeFrugal, the figure on its page | 4% | 5% |
 | Rakuten | 2% | 2% |
 
-BeFrugal's headline rate was the higher of the two that morning, by 3 percentage points.
+BeFrugal's headline rate was the higher of the two that morning, by 2 percentage points.
 
-By BeFrugal's terms, read January 1, 2027, Apple, Google, Nintendo, Beats, JLab, Bissell and Crocs products, gaming hardware, orders in the Kohl's app and the part paid with Kohl's Cash earn nothing.
+By BeFrugal's terms, read January 2, 2027, Apple, Google, Nintendo, Beats, JLab, Bissell and Crocs products, gaming hardware, orders in the Kohl's app and the part paid with Kohl's Cash earn nothing.
 
 ## Every BeFrugal reading on file for Kohl's
 
+- 2027-01-02: 4%
 - 2027-01-01: 5%
 - 2026-12-31: 7%
 - 2026-12-30: 7%
@@ -60,13 +61,13 @@ How BeFrugal's sign-up bonus works: https://itsworththefee.com/befrugal-sign-up-
 ## Quick answers
 
 **How much cash back does BeFrugal show at Kohl's today?**
-On January 1, 2027, BeFrugal's Kohl's page showed a headline rate of 5%; Rakuten's showed 2% the same morning. BeFrugal's figure is for that day only and on up to $250 of an order; its standard rate is 2%. A rate can change within a day, so the rate BeFrugal shows when you activate is the one that counts.
+On January 2, 2027, BeFrugal's Kohl's page showed a headline rate of 4%; Rakuten's showed 2% the same morning. BeFrugal's figure is for that day only and on up to $250 of an order; its standard rate is 2%. A rate can change within a day, so the rate BeFrugal shows when you activate is the one that counts.
 
 **Does BeFrugal or Rakuten show more cash back at Kohl's today?**
-On January 1, 2027, BeFrugal's Kohl's page showed 5% and Rakuten's showed 2%. BeFrugal's headline rate was the higher of the two that morning, by 3 percentage points.
+On January 2, 2027, BeFrugal's Kohl's page showed 4% and Rakuten's showed 2%. BeFrugal's headline rate was the higher of the two that morning, by 2 percentage points.
 
 **Has BeFrugal's rate at Kohl's changed since the reading before?**
-BeFrugal's headline rate at Kohl's was 7% on December 31, 2026 and 5% on January 1, 2027. That is down 2 percentage points. 32 daily readings are on file for this store.
+BeFrugal's headline rate at Kohl's was 5% on January 1, 2027 and 4% on January 2, 2027. That is down 1 percentage point. 33 daily readings are on file for this store.
 
 ## Sources
 

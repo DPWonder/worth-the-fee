@@ -1,21 +1,21 @@
 # Promo code or cash back? Check your store before you pay
 
 Source: https://itsworththefee.com/promo-code-or-cash-back/
-Rakuten's bonus read: 2027-01-01
+Rakuten's bonus read: 2027-01-02
 Other facts checked: 2026-12-23
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-Usually the code: take whichever is more dollars. On January 1, 2027 the cash back at Rakuten, a free cash back site, was under 10% at 401 of the 415 stores where we read a percentage, so a 10% code took more off there. Often you cannot have both. We have read what the terms of 414 stores on Rakuten say about codes (newest reading January 1, 2027): 65 cancel the cash back if you use a code from elsewhere, 217 say it may be canceled, and 132 say nothing about codes.
+Usually the code: take whichever is more dollars. On January 2, 2027 the cash back at Rakuten, a free cash back site, was under 10% at 402 of the 417 stores where we read a percentage, so a 10% code took more off there. Often you cannot have both. We have read what the terms of 416 stores on Rakuten say about codes (newest reading January 2, 2027): 65 cancel the cash back if you use a code from elsewhere, 218 say it may be canceled, and 133 say nothing about codes.
 
-Rakuten has more stores than the 414 counted here: they are the ones whose terms we have, read between December 2 and January 1, 2027. This page is information, not financial advice. When checked on January 1, 2027, Rakuten's referral offer was a $50 bonus after you join and spend $50 on qualifying purchases within 90 days. The terms on Rakuten's refer-a-friend page, read January 1, 2027, give 11:59 PM Pacific on March 31, 2027 as the last moment to join.
+Rakuten has more stores than the 416 counted here: they are the ones whose terms we have, read between December 2 and January 2, 2027. This page is information, not financial advice. When checked on January 2, 2027, Rakuten's referral offer was a $50 bonus after you join and spend $50 on qualifying purchases within 90 days. The terms on Rakuten's refer-a-friend page, read January 2, 2027, give 11:59 PM Pacific on March 31, 2027 as the last moment to join.
 
 ## What the terms say about codes
 
 | What the store's terms on Rakuten say | Stores |
 |---|---|
 | The code cancels the cash back | 65 |
-| The code may cancel it | 217 |
-| Nothing about codes | 132 |
+| The code may cancel it | 218 |
+| Nothing about codes | 133 |
 
 "The code" is one that Rakuten does not list on its own page for the store: from a store's email, a coupon site, a friend or an influencer. The wording differs from store to store, so this is the sense of it in our words.
 
@@ -27,7 +27,7 @@ At Expedia, Hotels.com, Orbitz, Priceline, Teleflora, The North Face, Travelocit
 - **I to Q:** iHerb, IHG, J.Crew Factory, J.Jill, JD Sports, Kate Spade, Kiehl's, L.L.Bean, Lancome, Leesa, McAfee, Mixbook, Neiman Marcus, NordVPN, Norton, Orbitz, Overstock, PetSmart, Priceline, Princess Polly, ProFlowers, Purple, Quiksilver, QVC
 - **S to Z:** Saatva, Shari's Berries, Shipt, Sonos, Sorel, StubHub, Target, Teleflora, The North Face, Travelocity, Trip.com, Tripadvisor, Under Armour, Vans, Viator, Zales, Zwilling
 
-### The code may cancel it: 217 stores
+### The code may cancel it: 218 stores
 
 "May" is not "cancels". The terms leave it open and do not say when, so count on the larger of the two and take the other as luck.
 
@@ -40,10 +40,10 @@ At Expedia, Hotels.com, Orbitz, Priceline, Teleflora, The North Face, Travelocit
 - **M to N:** MAC Cosmetics, Mango, Marc Jacobs, Marmot, Mattress Firm, Maui Jim, Maurices, Mejuri, Men's Wearhouse, Meta, MeUndies, Michael Kors Outlet, Minted, ModCloth, Monoprice, Movado, Naturalizer, Nectar, Net-a-Porter, Netgear, New Balance, Newegg, NYX Cosmetics
 - **O to R:** Oakley, Office Depot, Oofos, Oriental Trading, Origins, OtterBox, PacSun, Pandora, Paramount+, Peacock, Peloton, Philips Home Appliances, prAna, PrettyLittleThing, Puma, Quill, Rack Room Shoes, Ray-Ban, Reebok, Rockport, Rothy's, Ruggable, Rugs USA
 - **S:** Sally Beauty, Salomon, Sam Edelman, Samsonite, Samsung, SanDisk, Sears, SeaWorld, Sephora, SharkNinja, Shein, Shopbop, Skechers, Snapfish, Soma, Sony, Spanx, Steve Madden, Stuart Weitzman, Sunglass Hut, Swarovski
-- **T to U:** Talbots, Tarte, TaylorMade, Tempur-Pedic, Temu, The Body Shop, The Bouqs, The Vitamin Shoppe, Theory, Thrive Market, Timberland, Tommy Bahama, Tommy Hilfiger, Tommy John, Torrid, Tory Burch, Tractor Supply, Travis Mathew, True Religion, Udemy, UGG, Ulta
+- **T to U:** Talbots, Tarte, TaxAct, TaylorMade, Tempur-Pedic, Temu, The Body Shop, The Bouqs, The Vitamin Shoppe, Theory, Thrive Market, Timberland, Tommy Bahama, Tommy Hilfiger, Tommy John, Torrid, Tory Burch, Tractor Supply, Travis Mathew, True Religion, Udemy, UGG, Ulta
 - **V to Z:** Victoria's Secret, Vince Camuto, Vineyard Vines, Visible, Vistaprint, Vivid Seats, Volcom, Walgreens, Warby Parker, Whirlpool, Windsor, Wrangler, Zappos, Zazzle, Zenni Optical
 
-### Nothing about codes: 132 stores
+### Nothing about codes: 133 stores
 
 Here Rakuten's general terms count, read December 1, 2026: with a coupon that Rakuten did not provide, you might not earn. Counted here, too: terms that name only one special kind of code. J.Crew names a code of six digits, Vrbo a friend's code that starts with RAF.
 
@@ -52,7 +52,7 @@ Here Rakuten's general terms count, read December 1, 2026: with a coupon that Ra
 - **G to K:** Garmin, Garnet Hill, GlassesUSA, Golf Galaxy, Groupon, Grubhub, Guess, H&M, H&R Block, Harry's, HelloFresh, Hoka, HP, Hugo Boss, iRobot, J.Crew, Janie and Jack, Jared, JetBlue Vacations, Journeys, Keds, Kohl's, Kohler
 - **L to N:** L'Occitane, Lands' End, Lee, LEGO, Lids, Life is Good, Logitech, Lovevery, Lowe's, Lucky Brand, Macy's, Madewell, Marriott, Merrell, Michael Kors, Mint Mobile, Motorola, MSI, Nautica, NBA Store, NFL Shop, Nike, Nine West, Nordstrom Rack
 - **O to R:** Old Navy, Omaha Steaks, P.C. Richard & Son, Panasonic, Parachute, Patagonia, Petco, PGA Tour Superstore, PlayStation Direct, Raymour & Flanigan, Rent the Runway, Ross-Simons
-- **S to U:** Saks Fifth Avenue, Sam's Club, Saucony, Sennheiser, Shutterfly, Sixt, Sleep Number, Solo Stove, Sperry, Stanley, Staples, Stitch Fix, Sur La Table, Sweetwater, Tecovas, Teva, The Container Store, Ticketmaster, Tillys, Tire Rack, Tumi, TurboTax, Uniqlo
+- **S to U:** Saks Fifth Avenue, Sam's Club, Saucony, Sennheiser, Shutterfly, Sixt, Sleep Number, Solo Stove, Sperry, Stanley, Staples, Stitch Fix, Sur La Table, Sweetwater, TaxSlayer, Tecovas, Teva, The Container Store, Ticketmaster, Tillys, Tire Rack, Tumi, TurboTax, Uniqlo
 - **V to Z:** Vera Bradley, Verizon, Vince, Vionic, Vrbo, Woot, Xfinity, Yeti, Zulily
 
 ## The sum, by hand
@@ -67,18 +67,18 @@ The look-up on this page can start with your own numbers: [itsworththefee.com/pr
 
 ## Where cash back was more than a 10% code
 
-On January 1, 2027, these 8 of the stores we read had one rate above 10% for everything that earns:
+On January 2, 2027, these 8 of the stores we read had one rate above 10% for everything that earns:
 
-| Store | Cash back, January 1 | A code from elsewhere |
+| Store | Cash back, January 2 | A code from elsewhere |
 |---|---|---|
 | [McAfee](/rakuten-mcafee-cash-back-how-it-works/) | 30%, once per member | Cancels it |
 | [Blue Apron](/rakuten-blue-apron-cash-back-how-it-works/) | 20%, first order only | May cancel it |
 | [NordVPN](/rakuten-nordvpn-cash-back-how-it-works/) | 20%, once per member | Cancels it |
 | [Norton](/rakuten-norton-cash-back-how-it-works/) | 20%, once per member | Cancels it |
-| [AliExpress](/rakuten-aliexpress-cash-back-how-it-works/) | 18% | Cancels it |
 | [FTD](/rakuten-ftd-cash-back-how-it-works/) | 18% | May cancel it |
 | [ProFlowers](/rakuten-proflowers-cash-back-how-it-works/) | 15% | Cancels it |
 | [Teleflora](/rakuten-teleflora-cash-back-how-it-works/) | 15% | Any code cancels it |
+| [AliExpress](/rakuten-aliexpress-cash-back-how-it-works/) | 11% | Cancels it |
 
 Rates move from day to day: [Rakuten's rates by store](/rakuten-cash-back-rates-today-by-store/), read every morning.
 
@@ -102,13 +102,13 @@ We open the stores' public pages on Rakuten once a day, signed out, and sort wha
 ## Quick answers
 
 **Can I use a promo code and Rakuten cash back together?**
-Often, if Rakuten lists the code on its own page for the store. With a code from elsewhere, 65 of the 414 stores whose terms we have read cancel the cash back, and 217 say that it may be canceled.
+Often, if Rakuten lists the code on its own page for the store. With a code from elsewhere, 65 of the 416 stores whose terms we have read cancel the cash back, and 218 say that it may be canceled.
 
 **Which is better, a 15% code or 5% cash back?**
 The 15% code. On a $100 order it saves $15 at the checkout, and 5% cash back pays $5 weeks or months later. Cash back is more only where its rate is above the code's percent.
 
 **Does a store's email sign-up code cancel Rakuten cash back?**
-It can, because it is not listed on Rakuten unless Rakuten shows it too. At 65 of the 414 stores we have read such a code cancels the cash back, and at 217 it may.
+It can, because it is not listed on Rakuten unless Rakuten shows it too. At 65 of the 416 stores we have read such a code cancels the cash back, and at 218 it may.
 
 ## Sources
 

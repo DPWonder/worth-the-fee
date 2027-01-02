@@ -1,13 +1,13 @@
 # Rakuten Under Armour cash back today: the rate and what is excluded
 
 Source: https://itsworththefee.com/rakuten-under-armour-cash-back-how-it-works/
-Rate read from Rakuten: 2027-01-01
+Rate read from Rakuten: 2027-01-02
 Facts checked: 2026-12-22
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On January 1, 2027, Rakuten's page for Under Armour showed 2% cash back (2 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the lowest of our 39 daily readings since Nov 24). BeFrugal's page for Under Armour showed 10% cash back the same morning, for up to $120 of a new member's first order, then 5%.
+On January 2, 2027, Rakuten's page for Under Armour showed 2% cash back (2 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the lowest of our 40 daily readings since Nov 24). BeFrugal's page for Under Armour showed 10% cash back the same morning, for up to $120 of a new member's first order, then 5%.
 
-Yes. The biggest exclusion is coupon codes: an order using any code not listed on Rakuten earns nothing, and gift cards and orders shipped outside the United States are excluded too. On 29 of 39 mornings read since November 24, 2026, the rate was higher than on January 1, 2027 (2%): at most 20% (December 3, 2026), most recently 10% (December 26, 2026).
+Yes. The biggest exclusion is coupon codes: an order using any code not listed on Rakuten earns nothing, and gift cards and orders shipped outside the United States are excluded too. On 29 of 40 mornings read since November 24, 2026, the rate was higher than on January 2, 2027 (2%): at most 20% (December 3, 2026), most recently 10% (December 26, 2026).
 
 This page is information, not financial advice. Rates change daily, so check the store page on Rakuten on the day you buy. For this morning's headline rate at other stores, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
@@ -104,9 +104,9 @@ The same December 3 reading on BeFrugal (11%) and Capital One Shopping (25% in r
 
 ## Does a first order at Under Armour count toward Rakuten's $50 bonus?
 
-**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by March 31, 2027; smaller orders within 90 days of joining add up. Rakuten showed 2% at Under Armour on January 1, 2027: a $100 order earns $2.00 in cash back and more than covers the $50 to spend. Rakuten's terms for Under Armour, read January 1, 2027: only orders shipped to the United States earn, and a coupon code not listed on Rakuten earns nothing. What earns nothing does not count toward the bonus. Its terms do not say what happens to an order paid with a gift card, so use a card of your own for this one. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
+**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by March 31, 2027; smaller orders within 90 days of joining add up. Rakuten showed 2% at Under Armour on January 2, 2027: a $100 order earns $2.00 in cash back and more than covers the $50 to spend. Rakuten's terms for Under Armour, read January 2, 2027: only orders shipped to the United States earn, and a coupon code not listed on Rakuten earns nothing. What earns nothing does not count toward the bonus. Its terms do not say what happens to an order paid with a gift card, so use a card of your own for this one. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
 
-**The card you pay with adds to the cash back.** On a $100 order started at Rakuten, its 2% (January 1) is $2. A card that pays 3% back online adds $3; if yours already pays 2%, the gain is only $1.
+**The card you pay with adds to the cash back.** On a $100 order started at Rakuten, its 2% (January 2) is $2. A card that pays 3% back online adds $3; if yours already pays 2%, the gain is only $1.
 
 [Amex's Blue Cash Everyday](/amex-blue-cash-referral-link-december-2026/) pays 3% with no annual fee, on up to $6,000 a year of what Amex counts as U.S. online retail (AwardWallet's list, December 23, 2026). Rakuten's own Amex card adds 4% on Rakuten orders. We earn only if you get the first through our link.
 
@@ -115,7 +115,7 @@ The same December 3 reading on BeFrugal (11%) and Capital One Shopping (25% in r
 ## Quick answers
 
 **What rate does Rakuten pay at Under Armour?**
-2% on January 1, 2027. It was higher on 29 of 39 mornings read since November 24, 2026: at most 20% (December 3, 2026), most recently 10% (December 26, 2026).
+2% on January 2, 2027. It was higher on 29 of 40 mornings read since November 24, 2026: at most 20% (December 3, 2026), most recently 10% (December 26, 2026).
 
 **Can you use a promo code and still get cash back?**
 Only a code listed on Rakuten. Orders using other codes are excluded.

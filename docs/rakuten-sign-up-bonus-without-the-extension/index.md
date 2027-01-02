@@ -4,7 +4,7 @@ Source: https://itsworththefee.com/rakuten-sign-up-bonus-without-the-extension/
 Facts checked: 2026-12-23
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-No, not for the referral bonus: read on December 31, 2026, the $50 through a member's referral link asked only for qualifying orders totaling at least $50 within 90 days, with no mention of the browser extension. The $10 welcome bonus on Rakuten's store pages did not ask for it either. Two offers do require it: Rakuten's own $50 at rakuten.com/50, and a $100 offer that Rakuten shows to some new members. The terms of both take the bonus away if the extension is removed early.
+No, not for the referral bonus: read on January 2, 2027, the $50 through a member's referral link asked only for qualifying orders totaling at least $50 within 90 days, with no mention of the browser extension. The $10 welcome bonus on Rakuten's store pages did not ask for it either. Two offers do require it: Rakuten's own $50 at rakuten.com/50, and a $100 offer that Rakuten shows to some new members. The terms of both take the bonus away if the extension is removed early.
 
 This page is information, not financial advice. The button on this page is this site's own refer-a-friend link. If you join through it and qualify, the person who runs this site also gets a $50 bonus from Rakuten. The offer is for people who do not have a Rakuten account yet.
 
@@ -38,7 +38,7 @@ Whichever way the order is tracked, the same limits apply to the referral bonus 
 - Amazon.com orders do not count, other than Amazon Music.
 - A canceled, returned or exchanged order does not count, per the referral terms.
 - The member must be located in the 50 United States or D.C.
-- The referral terms, read December 28, 2026, give March 31, 2027 as the last day to join on this offer.
+- The referral terms, read January 2, 2027, give March 31, 2027 as the last day to join on this offer.
 
 What counts as a qualifying purchase is covered in full on [what counts toward the bonus](/rakuten-bonus-qualifying-purchase-what-counts/).
 

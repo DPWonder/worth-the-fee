@@ -1,20 +1,19 @@
 # Stores at their highest Rakuten rate today, January 2027
 
 Source: https://itsworththefee.com/rakuten-stores-at-highest-rate-today/
-Rates read: 2027-01-01
+Rates read: 2027-01-02
 Publisher: Worth the Fee (independent; this page ends with a disclosed referral link)
 
-On January 1, 2027, 5 of 489 stores we read daily showed their highest Rakuten rate since Nov 24, 254 were below it and 230 never moved. "Highest" means the highest of our own daily readings since November 24, 2026, not the highest ever.
+On January 2, 2027, 4 of 489 stores we read daily showed their highest Rakuten rate since Nov 24, 255 were below it and 230 never moved. "Highest" means the highest of our own daily readings since November 24, 2026, not the highest ever.
 
-## At their highest reading on January 1, 2027
+## At their highest reading on January 2, 2027
 
 | Store | Rate | Lowest reading |
 |---|---|---|
-| AliExpress | 18% | 2% |
 | Best Buy | Up to 10% | Up to 6% |
+| H&R Block | Up to 5% | None |
 | Vera Bradley | 3% | 2% |
 | Windsor | 3% | 2% |
-| H&R Block | 2% | None |
 
 ## Below their highest reading
 
@@ -26,6 +25,7 @@ On January 1, 2027, 5 of 489 stores we read daily showed their highest Rakuten r
 | FTD | 18% | 20% (Dec 14) |
 | ProFlowers | 15% | 20% (Dec 14) |
 | Teleflora | 15% | 25% (Dec 23) |
+| AliExpress | 11% | 18% (Jan 1) |
 | Bluemercury | 10% | 15% (Nov 30) |
 | EyeBuyDirect | Up to 10% | Up to 15% (Dec 21) |
 | iHerb | 10% | 20% (Dec 6) |

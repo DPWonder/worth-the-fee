@@ -1,19 +1,19 @@
 # Rakuten AT&T cash back: does it work, and what is excluded?
 
 Source: https://itsworththefee.com/rakuten-att-cash-back-how-it-works/
-Rate read from Rakuten: 2027-01-01
+Rate read from Rakuten: 2027-01-02
 Facts checked: 2026-12-16
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On January 1, 2027, Rakuten's page for AT&T showed up to $50 cash back (it was up to $110 on Dec 31).
+On January 2, 2027, Rakuten's page for AT&T showed up to $50 cash back (the same since Jan 1; before that, up to $110).
 
-Yes, but only for home internet and only for new subscribers. It is limited to one per member and is earned only after the service has been active for at least 60 days. On 24 of 39 mornings read since November 24, 2026, the rate was higher than on January 1, 2027 (up to $50): the highest was up to $150 (November 30, 2026), the most recent up to $110 (December 31, 2026).
+Yes, but only for home internet and only for new subscribers. It is limited to one per member and is earned only after the service has been active for at least 60 days. On 24 of 40 mornings read since November 24, 2026, the rate was higher than on January 2, 2027 (up to $50): the highest was up to $150 (November 30, 2026), the most recent up to $110 (December 31, 2026).
 
 This page is information, not financial advice. Rates change daily, so check the store page on Rakuten on the day you buy. For this morning's headline rate at other stores, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
 ## What earns the top Rakuten rate at AT&T?
 
-Rakuten's headline for AT&T, up to $50, is one line of a longer list. Read January 1, 2027, its page for the store gave these rates:
+Rakuten's headline for AT&T, up to $50, is one line of a longer list. Read January 2, 2027, its page for the store gave these rates:
 
 | Rate | On a $100 order | What earns it |
 |---|---|---|
@@ -87,7 +87,7 @@ After the 60 days and the confirmed payment, the cash back becomes payable on th
 ## Quick answers
 
 **How much does Rakuten pay for AT&T Internet?**
-Up to $50 on January 1, 2027. It was higher on 24 of 39 mornings read since November 24, 2026: the highest was up to $150 (November 30, 2026), the most recent up to $110 (December 31, 2026). It is a flat amount for new home internet service.
+Up to $50 on January 2, 2027. It was higher on 24 of 40 mornings read since November 24, 2026: the highest was up to $150 (November 30, 2026), the most recent up to $110 (December 31, 2026). It is a flat amount for new home internet service.
 
 **Do existing customers qualify?**
 No. The terms say cash back is only available for new subscribers.

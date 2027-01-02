@@ -1,21 +1,21 @@
-# Should you wait for a higher Rakuten rate? Typical rate 2%, and how long a raised one lasts (January 1, 2027)
+# Should you wait for a higher Rakuten rate? Typical rate 2%, and how long a raised one lasts (January 2, 2027)
 
 Source: https://itsworththefee.com/average-rakuten-cash-back-rate-today/
 Facts checked: 2026-12-21
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-If a store you need shows 10% or more on Rakuten today, buy today: in this site's daily readings, 60% of rates that high were lower a week later and 17% went higher. If it shows under 5% and the order can wait, look again each morning: 24% of rates that low were higher on at least one of the next seven mornings, often for one morning only. The typical (middle) rate on January 1, 2027 was 2%, across 415 stores showing a percentage.
+If a store you need shows 10% or more on Rakuten today, buy today: in this site's daily readings, 63% of rates that high were lower a week later and 15% went higher. If it shows under 5% and the order can wait, look again each morning: 23% of rates that low were higher on at least one of the next seven mornings, often for one morning only. The typical (middle) rate on January 2, 2027 was 2%, across 417 stores showing a percentage.
 
 ## How long does a raised Rakuten rate last?
 
-Usually less than two days. This site reads about 500 Rakuten store pages every morning, signed out. From December 5 to January 1, 2027, 413 stores with cash back were read on all 28 mornings:
+Usually less than two days. This site reads about 500 Rakuten store pages every morning, signed out. From December 5 to January 2, 2027, 413 stores with cash back were read on all 29 mornings:
 
-| What the readings show, December 5 to January 1, 2027 | Count |
+| What the readings show, December 5 to January 2, 2027 | Count |
 |---|---|
 | Raised rates that started and ended (twice the store's own middle rate or more) | 339 |
-| Seen on one morning and gone the next | 228 (67%) |
-| Lasted three mornings or fewer | 266 |
-| Began on Monday, December 14 | 125 |
+| Seen on one morning and gone the next | 222 (65%) |
+| Lasted three mornings or fewer | 259 |
+| Began on Monday, December 14 | 123 |
 | Began on Monday, December 7 | 52 |
 | Stores whose rate never moved | 172 |
 
@@ -23,19 +23,19 @@ So most raises came together, on two Mondays, and were gone on Tuesday. Monday, 
 
 These are holiday-season readings, one a day. A rate can rise and fall between two mornings, and January may behave differently: **not confirmed**. One store's own record, day by day, is on [Rakuten rate history](/rakuten-rate-history/).
 
-This page is information, not financial advice. When checked on January 1, 2027, Rakuten's referral offer was a $50 bonus after you join and spend $50 on qualifying purchases within 90 days. The terms on Rakuten's refer-a-friend page, read January 1, 2027, give 11:59 PM Pacific on March 31, 2027 as the last moment to join. For every store's rate this morning, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
+This page is information, not financial advice. When checked on January 2, 2027, Rakuten's referral offer was a $50 bonus after you join and spend $50 on qualifying purchases within 90 days. The terms on Rakuten's refer-a-friend page, read January 2, 2027, give 11:59 PM Pacific on March 31, 2027 as the last moment to join. For every store's rate this morning, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
 ## What a typical rate is
 
-| Reading | January 1, 2027 | December 3, 2026 |
+| Reading | January 2, 2027 | December 3, 2026 |
 |---|---|---|
-| Stores read | 501 | 503 |
-| Showing a percentage | 415 | 418 |
+| Stores read | 504 | 503 |
+| Showing a percentage | 417 | 418 |
 | Median of those percentages | 2% | 2% |
 | Average of those percentages | 2.91% | 3.57% |
-| Stores at exactly 2% | 266 | 238 |
-| Stores at 10% or more | 14 | 20 |
-| Stores showing no cash back | 74 | 73 |
+| Stores at exactly 2% | 265 | 238 |
+| Stores at 10% or more | 15 | 20 |
+| Stores showing no cash back | 75 | 73 |
 
 ## How these numbers were read
 
@@ -130,7 +130,7 @@ The rate on an ordinary store is small. For someone joining, the referral bonus 
 
 ## Who should skip it
 
-- You only shop at stores that show no cash back (74 of the 501 read on January 1, 2027). On that day Home Depot, Walmart, Costco and Nordstrom showed no cash back. Rates do change, so a store at none today may pay later.
+- You only shop at stores that show no cash back (75 of the 504 read on January 2, 2027). On that day Home Depot, Walmart, Costco and Nordstrom showed no cash back. Rates do change, so a store at none today may pay later.
 - You mostly buy gift cards, which many stores' Rakuten terms exclude.
 - You prefer the store's own coupon codes: many stores' Rakuten terms say a code not listed on Rakuten voids or may void the cash back.
 - You do not want an extra step before each online purchase. Cash back needs the trip to start from Rakuten's site, app or extension.
@@ -138,13 +138,13 @@ The rate on an ordinary store is small. For someone joining, the referral bonus 
 ## Quick answers
 
 **Should I wait for a higher Rakuten rate?**
-Not when the store shows 10% or more: 60% of such readings were lower a week later. Under 5%, 24% were higher on at least one of the next seven mornings (December 5 to January 1, 2027).
+Not when the store shows 10% or more: 63% of such readings were lower a week later. Under 5%, 23% were higher on at least one of the next seven mornings (December 5 to January 2, 2027).
 
 **How long does a raised Rakuten rate last?**
-Of 339 raised rates that ended between December 5 and January 1, 2027, 228 were seen on one morning only and 266 lasted three mornings or fewer.
+Of 339 raised rates that ended between December 5 and January 2, 2027, 222 were seen on one morning only and 259 lasted three mornings or fewer.
 
 **What is the average Rakuten cash back rate?**
-On January 1, 2027, the median across 415 stores showing a percentage was 2% and the average was 2.91%. 14 of 501 stores showed 10% or more.
+On January 2, 2027, the median across 417 stores showing a percentage was 2% and the average was 2.91%. 15 of 504 stores showed 10% or more.
 
 ## Sources
 

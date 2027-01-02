@@ -1,10 +1,11 @@
 # Which cash back site has the biggest sign-up bonus? January 2027
 
 Source: https://itsworththefee.com/cash-back-sign-up-bonuses-compared/
-Facts checked: 2027-01-01
+Rakuten's bonus read: 2027-01-02
+Other facts checked: 2027-01-01
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-As read on January 1, 2027 (BeFrugal on January 1, Capital One Shopping on December 28, 2026, Fetch on December 23, 2026), the sign-up bonus for a new member who joins through a referral link was $80 in rewards at Capital One Shopping, $50 at Rakuten, $10 at BeFrugal and typically 2,000 points at Fetch; TopCashback's refer-a-friend page, last read on December 21, 2026, stated no bonus for a person who joins through a member's link, while two of its own partner join pages showed $25. The largest number is not the easiest to get: each bonus has its own steps, deadline and form of payment, set out in the table below.
+As read on January 2, 2027 (BeFrugal on January 1, Capital One Shopping on December 28, 2026, Fetch on December 23, 2026), the sign-up bonus for a new member who joins through a referral link was $80 in rewards at Capital One Shopping, $50 at Rakuten, $10 at BeFrugal and typically 2,000 points at Fetch; TopCashback's refer-a-friend page, last read on December 21, 2026, stated no bonus for a person who joins through a member's link, while two of its own partner join pages showed $25. The largest number is not the easiest to get: each bonus has its own steps, deadline and form of payment, set out in the table below.
 
 This page is information, not financial advice. The buttons on this page are this site's own referral links; what each pays the person who runs this site is stated beside the button.
 
@@ -13,7 +14,7 @@ This page is information, not financial advice. The buttons on this page are thi
 Each bullet names the day its page was read. At Capital One Shopping, BeFrugal, Fetch and TopCashback the amounts were the same as on December 1, 2026:
 
 - **Capital One Shopping, December 28, 2026:** a member's invite page, read signed in, read "Give $80, Get $80"; its offer terms gave 7 days to install the extension and 30 days from then to spend $10 (21 on an iPhone, to be safe). The page this site's referral link opens was last read on December 13, when it read "A friend just gifted you an $80 Referral Bonus".
-- **Rakuten, January 1, 2027:** the refer-a-friend page gave $50 to a new member who joins through a member's link and makes qualifying purchases of at least $50 within 90 days of joining. Rakuten's Best Buy store page, last read January 1, 2027, told non-members "Join now for a free $10 Welcome Bonus." Rakuten's own page at rakuten.com/50, last read January 1, 2027, offered $50 a second way: install its browser extension and make 3 purchases of $25 or more in the first 30 days, at least $75 in all. Its terms say the two are "Not combinable"; the three routes are side by side on [the Rakuten sign-up bonus page](/rakuten-sign-up-bonus-december-2026/).
+- **Rakuten, January 2, 2027:** the refer-a-friend page gave $50 to a new member who joins through a member's link and makes qualifying purchases of at least $50 within 90 days of joining. Rakuten's Best Buy store page, last read January 2, 2027, told non-members "Join now for a free $10 Welcome Bonus." Rakuten's own page at rakuten.com/50, last read January 2, 2027, offered $50 a second way: install its browser extension and make 3 purchases of $25 or more in the first 30 days, at least $75 in all. Its terms say the two are "Not combinable"; the three routes are side by side on [the Rakuten sign-up bonus page](/rakuten-sign-up-bonus-december-2026/).
 - **BeFrugal, January 1, 2027:** the refer-a-friend page read "They get a $10 sign-up bonus once they earn $10 in Cash Back". The general join form was not read again.
 - **Fetch, December 23, 2026:** the referral page read "Typically, you and your friends will get 2,000 points for a referral."
 - **TopCashback, December 21, 2026:** two of its own partner join pages showed $25 after $10 of cash back earned within 180 days, now to December 31, 2027; its refer-a-friend page and terms stated no bonus for a person who joins through a member's link.
@@ -50,7 +51,7 @@ A practical order: take each bonus on a purchase you were already going to make,
 
 ## You get one bonus per program, not two
 
-Rakuten shows a smaller welcome bonus on its own pages ($10 on its store pages when read on January 1, 2027) and a larger one through a member's link. A new member gets whichever was on the page they joined from, never both. The same holds at BeFrugal, where the join form and the refer-a-friend page state different earning targets for the same $10.
+Rakuten shows a smaller welcome bonus on its own pages ($10 on its store pages when read on January 2, 2027) and a larger one through a member's link. A new member gets whichever was on the page they joined from, never both. The same holds at BeFrugal, where the join form and the refer-a-friend page state different earning targets for the same $10.
 
 More on each: [Rakuten's welcome bonus against the referral bonus](/rakuten-welcome-bonus-vs-referral-bonus/), [how BeFrugal's $10 bonus works](/befrugal-sign-up-bonus-how-it-works/), [Rakuten against Capital One Shopping](/rakuten-vs-capital-one-shopping/), [how a Fetch referral code works](/fetch-referral-code-how-it-works/), [Rakuten against TopCashback](/rakuten-vs-topcashback/).
 

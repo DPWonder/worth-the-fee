@@ -1,30 +1,30 @@
 # Rakuten rates at health and vitamin stores today
 
 Source: https://itsworththefee.com/rakuten-health-and-vitamins-cash-back-today/
-Rates read: 2027-01-01
+Rates read: 2027-01-02
 Publisher: Worth the Fee (independent; this page ends with a disclosed referral link)
 
-On January 1, 2027, iHerb shows the highest headline Rakuten rate among the 7 health and vitamin stores we read, 10%. None of the 7 is at the highest rate of our own daily readings since November 24, 2026, and 2 have shown the same rate on every day read.
+On January 2, 2027, iHerb shows the highest headline Rakuten rate among the 7 health and vitamin stores we read, 10%. None of the 7 is at the highest rate of our own daily readings since November 24, 2026, and 2 have shown the same rate on every day read.
 
-## Every health and vitamin store we read, by rate on January 1, 2027
+## Every health and vitamin store we read, by rate on January 2, 2027
 
-| Store | Rate on Jan 1 | Rate on Dec 31 | Against our daily readings |
+| Store | Rate on Jan 2 | Rate on Jan 1 | Against our daily readings |
 |---|---|---|---|
-| iHerb | 10% | 2% | In our 34 daily readings since Nov 29 it has ranged from 2% to 20% (the high last seen Dec 6). |
-| LensCrafters | 8% | 4% | In our 34 daily readings since Nov 29 it has ranged from no cash back to 15% (the high last seen Nov 30). |
-| 1-800 Contacts | 4% | 4% | Showed the same headline rate on all 34 days we read it since Nov 29. |
-| GNC | 4% | 4% | In our 34 daily readings since Nov 29 it has ranged from 2% to 15% (the high last seen Nov 30). |
-| CVS | 3% | 3% | The lowest of our 39 daily readings since Nov 24; the highest was 12%, last seen Nov 29. |
-| The Vitamin Shoppe | 2% | 2% | Showed the same headline rate on all 34 days we read it since Nov 29. |
-| Walgreens | 2% | 2% | The lowest of our 39 daily readings since Nov 24; the highest was 15%, last seen Nov 30. |
+| iHerb | 10% | 10% | In our 35 daily readings since Nov 29 it has ranged from 2% to 20% (the high last seen Dec 6). |
+| LensCrafters | 8% | 8% | In our 35 daily readings since Nov 29 it has ranged from no cash back to 15% (the high last seen Nov 30). |
+| 1-800 Contacts | 4% | 4% | Showed the same headline rate on all 35 days we read it since Nov 29. |
+| GNC | 4% | 4% | In our 35 daily readings since Nov 29 it has ranged from 2% to 15% (the high last seen Nov 30). |
+| CVS | 3% | 3% | The lowest of our 40 daily readings since Nov 24; the highest was 12%, last seen Nov 29. |
+| The Vitamin Shoppe | 2% | 2% | Showed the same headline rate on all 35 days we read it since Nov 29. |
+| Walgreens | 2% | 2% | The lowest of our 40 daily readings since Nov 24; the highest was 15%, last seen Nov 30. |
 
 ## Quick answers
 
 **Which health and vitamin store has the highest Rakuten cash back today?**
-On January 1, 2027, iHerb shows the highest headline Rakuten rate among the 7 health and vitamin stores we read, 10%. "Up to" means the top category at that store; most items earn less.
+On January 2, 2027, iHerb shows the highest headline Rakuten rate among the 7 health and vitamin stores we read, 10%. "Up to" means the top category at that store; most items earn less.
 
 **Which health and vitamin stores are at their highest Rakuten rate today?**
-On January 1, 2027, none of the 7 health and vitamin stores with at least three daily readings was above its earlier readings. 2 showed the same rate on every day read.
+On January 2, 2027, none of the 7 health and vitamin stores with at least three daily readings was above its earlier readings. 2 showed the same rate on every day read.
 
 **Did Rakuten rates at health and vitamin stores change since yesterday?**
-Yes. Between Dec 31 and Jan 1, 2 went up: iHerb (2% to 10%) and LensCrafters (4% to 8%). The other 5 read on both days did not change.
+No. All 7 of these stores read on both Jan 1 and Jan 2 showed the same headline rate on both days.

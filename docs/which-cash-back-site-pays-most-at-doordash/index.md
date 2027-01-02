@@ -1,12 +1,12 @@
 # Which cash back site pays most at DoorDash today?
 
 Source: https://itsworththefee.com/which-cash-back-site-pays-most-at-doordash/
-Rates read: 2027-01-01
+Rates read: 2027-01-02
 Publisher: Worth the Fee (independent; this page carries disclosed referral links)
 
-On January 1, 2027, none of the two sites read that day showed a percentage rate above zero at DoorDash: Rakuten no cash back and BeFrugal $3.00. BeFrugal showed a dollar amount ($3.00), which is listed and not ranked. BeFrugal's $3 is for new DoorDash customers only, and not in the DoorDash app. Capital One Shopping has not been read since December 14, 2026 and is not ranked.
+On January 2, 2027, none of the two sites read that day showed a percentage rate above zero at DoorDash: Rakuten no cash back and BeFrugal $3.00. BeFrugal showed a dollar amount ($3.00), which is listed and not ranked. BeFrugal's $3 is for new DoorDash customers only, and not in the DoorDash app. Capital One Shopping has not been read since December 14, 2026 and is not ranked.
 
-| Site | DoorDash, 2027-01-01 |
+| Site | DoorDash, 2027-01-02 |
 |---|---|
 | Rakuten | No cash back |
 | BeFrugal | $3.00 |
@@ -18,7 +18,7 @@ This page is information, not financial advice.
 
 ## Which cash back site pays the most at DoorDash today?
 
-On January 1, 2027, none of the two sites read that day showed a percentage rate above zero at DoorDash: Rakuten no cash back and BeFrugal $3.00. BeFrugal showed a dollar amount ($3.00), which is listed and not ranked. BeFrugal's $3 is for new DoorDash customers only, and not in the DoorDash app. Capital One Shopping has not been read since December 14, 2026 and is not ranked.
+On January 2, 2027, none of the two sites read that day showed a percentage rate above zero at DoorDash: Rakuten no cash back and BeFrugal $3.00. BeFrugal showed a dollar amount ($3.00), which is listed and not ranked. BeFrugal's $3 is for new DoorDash customers only, and not in the DoorDash app. Capital One Shopping has not been read since December 14, 2026 and is not ranked.
 
 ## Do the three sites pay in the same form?
 
@@ -26,6 +26,6 @@ Rakuten pays cash back by check or PayPal, or as Amex or Bilt points. BeFrugal p
 
 ## Is the DoorDash rate the same on every item?
 
-Each site states its own exclusions on its DoorDash page, and a rate can change within a day. These are the rates read once on January 1, 2027; the rate a site shows when you activate is the one that counts. BeFrugal's $3 is for new DoorDash customers only, and not in the DoorDash app.
+Each site states its own exclusions on its DoorDash page, and a rate can change within a day. These are the rates read once on January 2, 2027; the rate a site shows when you activate is the one that counts. BeFrugal's $3 is for new DoorDash customers only, and not in the DoorDash app.
 
 This site's own Capital One Shopping link is off since December 28, 2026.

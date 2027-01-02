@@ -1,13 +1,13 @@
 # Rakuten Nike cash back: does it work, and what is excluded?
 
 Source: https://itsworththefee.com/rakuten-nike-cash-back-how-it-works/
-Rate read from Rakuten: 2027-01-01
+Rate read from Rakuten: 2027-01-02
 Facts checked: 2026-12-19
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On January 1, 2027, Rakuten's page for Nike showed no cash back (the lowest of our 39 daily readings since Nov 24).
+On January 2, 2027, Rakuten's page for Nike showed no cash back (the lowest of our 40 daily readings since Nov 24).
 
-No. New releases, select Jordans, purchases in the SNKRS app, gift cards and orders paid with gift cards are excluded. No cash back on January 1, 2027; on 38 of 39 mornings read since November 24, 2026 there was some: at most 10% (December 14, 2026), most recently 2% (December 31, 2026).
+No. New releases, select Jordans, purchases in the SNKRS app, gift cards and orders paid with gift cards are excluded. No cash back on January 2, 2027; on 38 of 40 mornings read since November 24, 2026 there was some: at most 10% (December 14, 2026), most recently 2% (December 31, 2026).
 
 This page is information, not financial advice. Rates change daily, so check the store page on Rakuten on the day you buy. For this morning's headline rate here and at other stores, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
@@ -89,12 +89,12 @@ Online purchases typically take 3 to 14 weeks to be confirmed, then are paid on 
 
 ## Does a first order at Nike count toward Rakuten's $50 bonus?
 
-**No, not while Rakuten shows no cash back there.** Only orders that earn cash back count toward the $50 a new member has to spend within 90 days of joining, and Rakuten showed none at Nike on January 1, 2027. Other stores that paid on January 1, 2027: [Skechers](/rakuten-skechers-cash-back-how-it-works/) (6%), [Adidas](/rakuten-adidas-cash-back-how-it-works/) (up to 4%) and [Keen](/rakuten-keen-cash-back-how-it-works/) (4%). One order there is enough if what you pay for items that earn cash back comes to $50 or more. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
+**No, not while Rakuten shows no cash back there.** Only orders that earn cash back count toward the $50 a new member has to spend within 90 days of joining, and Rakuten showed none at Nike on January 2, 2027. Other stores that paid on January 2, 2027: [Skechers](/rakuten-skechers-cash-back-how-it-works/) (6%), [Adidas](/rakuten-adidas-cash-back-how-it-works/) (up to 4%) and [Keen](/rakuten-keen-cash-back-how-it-works/) (4%). One order there is enough if what you pay for items that earn cash back comes to $50 or more. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
 
 ## Quick answers
 
 **What rate does Rakuten pay at Nike?**
-No cash back on January 1, 2027. On 38 of 39 mornings read since November 24, 2026 there was some: at most 10% (December 14, 2026), most recently 2% (December 31, 2026).
+No cash back on January 2, 2027. On 38 of 40 mornings read since November 24, 2026 there was some: at most 10% (December 14, 2026), most recently 2% (December 31, 2026).
 
 **Do new releases and Jordans earn cash back?**
 New releases and select Jordans are excluded. The terms do not list which ones.

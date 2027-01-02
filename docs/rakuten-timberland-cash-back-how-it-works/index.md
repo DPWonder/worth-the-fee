@@ -1,15 +1,16 @@
 # Rakuten Timberland cash back today: 2%
 
 Source: https://itsworththefee.com/rakuten-timberland-cash-back-how-it-works/
-Rates read: 2027-01-01
+Rates read: 2027-01-02
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On January 1, 2027, Rakuten's page for Timberland showed 2% cash back. Rakuten's terms on that page, read January 1, 2027, say gift cards and anything paid for with a gift card earn nothing, and a code not listed on Rakuten may void the cash back. That is the lowest of our 34 daily readings since Nov 29; the highest was 15%, last seen Nov 30. BeFrugal's page for Timberland showed 6% cash back the same morning, for up to $120 of a new member's first order, then 1%.
+On January 2, 2027, Rakuten's page for Timberland showed 2% cash back. Rakuten's terms on that page, read January 2, 2027, say gift cards and anything paid for with a gift card earn nothing, and a code not listed on Rakuten may void the cash back. That is the lowest of our 35 daily readings since Nov 29; the highest was 15%, last seen Nov 30. BeFrugal's page for Timberland showed 6% cash back the same morning, for up to $120 of a new member's first order, then 1%.
 
 ## Every reading of Timberland
 
 | Day read | Headline rate |
 |---|---|
+| 2027-01-02 | 2% |
 | 2027-01-01 | 2% |
 | 2026-12-31 | 2% |
 | 2026-12-30 | 2% |
@@ -47,7 +48,7 @@ On January 1, 2027, Rakuten's page for Timberland showed 2% cash back. Rakuten's
 
 ## What Rakuten's page says does not earn cash back at Timberland
 
-Read 2027-01-01.
+Read 2027-01-02.
 
 - Buying gift cards earns nothing.
 - Anything paid for with a gift card earns nothing.
@@ -55,9 +56,9 @@ Read 2027-01-01.
 
 ## Does a first order at Timberland count toward Rakuten's $50 bonus?
 
-**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by March 31, 2027; smaller orders within 90 days of joining add up. Rakuten showed 2% at Timberland on January 1, 2027: a $100 order earns $2.00 in cash back and more than covers the $50 to spend. Rakuten's terms for Timberland, read January 1, 2027: gift cards and anything paid for with a gift card earn nothing, and a code not listed on Rakuten may void the cash back. What earns nothing does not count toward the bonus. The same goes for an order paid with a gift card, so use a card of your own for this order. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
+**Yes, and one order is enough if what you pay for items that earn cash back comes to $50 or more.** That is for a new member who joins through a member's link by March 31, 2027; smaller orders within 90 days of joining add up. Rakuten showed 2% at Timberland on January 2, 2027: a $100 order earns $2.00 in cash back and more than covers the $50 to spend. Rakuten's terms for Timberland, read January 2, 2027: gift cards and anything paid for with a gift card earn nothing, and a code not listed on Rakuten may void the cash back. What earns nothing does not count toward the bonus. The same goes for an order paid with a gift card, so use a card of your own for this order. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
 
-**The card you pay with adds to the cash back.** On a $100 order started at Rakuten, its 2% (January 1) is $2. A card that pays 3% back online adds $3; if yours already pays 2%, the gain is only $1.
+**The card you pay with adds to the cash back.** On a $100 order started at Rakuten, its 2% (January 2) is $2. A card that pays 3% back online adds $3; if yours already pays 2%, the gain is only $1.
 
 [Amex's Blue Cash Everyday](/amex-blue-cash-referral-link-december-2026/) pays 3% with no annual fee, on up to $6,000 a year of what Amex counts as U.S. online retail (AwardWallet's list, December 23, 2026). Rakuten's own Amex card adds 4% on Rakuten orders. We earn only if you get the first through our link.
 
@@ -66,16 +67,16 @@ Read 2027-01-01.
 ## Quick answers
 
 **What is the Rakuten cash back rate at Timberland today?**
-On January 1, 2027, Rakuten's page for Timberland showed 2% cash back. Rakuten's terms on that page, read January 1, 2027, say gift cards and anything paid for with a gift card earn nothing, and a code not listed on Rakuten may void the cash back. That is the lowest of our 34 daily readings since Nov 29; the highest was 15%, last seen Nov 30. BeFrugal's page for Timberland showed 6% cash back the same morning, for up to $120 of a new member's first order, then 1%.
+On January 2, 2027, Rakuten's page for Timberland showed 2% cash back. Rakuten's terms on that page, read January 2, 2027, say gift cards and anything paid for with a gift card earn nothing, and a code not listed on Rakuten may void the cash back. That is the lowest of our 35 daily readings since Nov 29; the highest was 15%, last seen Nov 30. BeFrugal's page for Timberland showed 6% cash back the same morning, for up to $120 of a new member's first order, then 1%.
 
 **What is the highest Rakuten rate Timberland has shown?**
-The highest of our 34 daily readings since November 29, 2026 is 15% cash back, last seen November 30, 2026. The lowest is 2% cash back, last seen January 1, 2027.
+The highest of our 35 daily readings since November 29, 2026 is 15% cash back, last seen November 30, 2026. The lowest is 2% cash back, last seen January 2, 2027.
 
 **How often does the Rakuten rate at Timberland change?**
-In 34 daily readings since November 29, 2026, the headline changed 5 times. It has shown 2% cash back since December 15, 2026.
+In 35 daily readings since November 29, 2026, the headline changed 5 times. It has shown 2% cash back since December 15, 2026.
 
 **What is excluded from Rakuten cash back at Timberland?**
-As read on January 1, 2027 from the terms on Rakuten's page for Timberland: Buying gift cards earns nothing. Anything paid for with a gift card earns nothing. A coupon code that is not listed on Rakuten may void the cash back.
+As read on January 2, 2027 from the terms on Rakuten's page for Timberland: Buying gift cards earns nothing. Anything paid for with a gift card earns nothing. A coupon code that is not listed on Rakuten may void the cash back.
 
 ## Sources
 

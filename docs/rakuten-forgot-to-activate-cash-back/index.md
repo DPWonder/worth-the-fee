@@ -1,7 +1,7 @@
 # Forgot to activate Rakuten before buying: can you still get the cash back?
 
 Source: https://itsworththefee.com/rakuten-forgot-to-activate-cash-back/
-Rakuten's bonus read: 2027-01-01
+Rakuten's bonus read: 2027-01-02
 Other facts checked: 2026-12-25
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
@@ -73,7 +73,7 @@ What your own order would bring if you placed it again at today's rate: [itswort
 
 ## No account when you ordered? Then more is at stake
 
-Joining now does nothing for an order you have already placed. It can change the sum for the next one. When checked on January 1, 2027, Rakuten's referral offer was a $50 bonus after you join through a member's link and spend $50 on qualifying purchases within 90 days. The terms on Rakuten's refer-a-friend page, read January 1, 2027, give 11:59 PM Pacific on March 31, 2027 as the last moment to join. The join button on this page is this site's own referral link, and we earn a bonus too if you qualify.
+Joining now does nothing for an order you have already placed. It can change the sum for the next one. When checked on January 2, 2027, Rakuten's referral offer was a $50 bonus after you join through a member's link and spend $50 on qualifying purchases within 90 days. The terms on Rakuten's refer-a-friend page, read January 2, 2027, give 11:59 PM Pacific on March 31, 2027 as the last moment to join. The join button on this page is this site's own referral link, and we earn a bonus too if you qualify.
 
 | What you do | Cash back at 4% on $150 | Bonus for joining |
 |---|---|---|

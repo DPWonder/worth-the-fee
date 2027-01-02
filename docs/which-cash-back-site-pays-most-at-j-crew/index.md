@@ -1,12 +1,12 @@
 # Which cash back site pays most at J.Crew today?
 
 Source: https://itsworththefee.com/which-cash-back-site-pays-most-at-j-crew/
-Rates read: 2027-01-01
+Rates read: 2027-01-02
 Publisher: Worth the Fee (independent; this page carries disclosed referral links)
 
-On January 1, 2027, of the two sites read that day, BeFrugal had the higher rate at J.Crew, 3% against 2% on Rakuten. BeFrugal's page shows 8%: for up to $120 of a new member's first order, then 3%. Capital One Shopping has not been read since December 14, 2026 and is not ranked.
+On January 2, 2027, of the two sites read that day, BeFrugal had the higher rate at J.Crew, 3% against 2% on Rakuten. BeFrugal's page shows 8%: for up to $120 of a new member's first order, then 3%. Capital One Shopping has not been read since December 14, 2026 and is not ranked.
 
-| Site | J.Crew, 2027-01-01 |
+| Site | J.Crew, 2027-01-02 |
 |---|---|
 | Rakuten | 2% |
 | BeFrugal | 3% |
@@ -18,7 +18,7 @@ This page is information, not financial advice.
 
 ## Which cash back site pays the most at J.Crew today?
 
-On January 1, 2027, of the two sites read that day, BeFrugal had the higher rate at J.Crew, 3% against 2% on Rakuten. BeFrugal's page shows 8%: for up to $120 of a new member's first order, then 3%. Capital One Shopping has not been read since December 14, 2026 and is not ranked.
+On January 2, 2027, of the two sites read that day, BeFrugal had the higher rate at J.Crew, 3% against 2% on Rakuten. BeFrugal's page shows 8%: for up to $120 of a new member's first order, then 3%. Capital One Shopping has not been read since December 14, 2026 and is not ranked.
 
 ## Do the three sites pay in the same form?
 
@@ -26,6 +26,6 @@ Rakuten pays cash back by check or PayPal, or as Amex or Bilt points. BeFrugal p
 
 ## Is the J.Crew rate the same on every item?
 
-Each site states its own exclusions on its J.Crew page, and a rate can change within a day. These are the rates read once on January 1, 2027; the rate a site shows when you activate is the one that counts. BeFrugal's page shows 8%: for up to $120 of a new member's first order, then 3%.
+Each site states its own exclusions on its J.Crew page, and a rate can change within a day. These are the rates read once on January 2, 2027; the rate a site shows when you activate is the one that counts. BeFrugal's page shows 8%: for up to $120 of a new member's first order, then 3%.
 
 This site's own Capital One Shopping link is off since December 28, 2026.

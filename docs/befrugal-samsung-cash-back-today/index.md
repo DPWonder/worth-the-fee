@@ -1,18 +1,18 @@
 # What is BeFrugal's cash back rate at Samsung today?
 
 Source: https://itsworththefee.com/befrugal-samsung-cash-back-today/
-Rates read: 2027-01-01
+Rates read: 2027-01-02
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On January 1, 2027, BeFrugal's Samsung page showed a headline rate of 7%; Rakuten's showed up to 2% the same morning. BeFrugal's figure is for up to $120 of a new member's first order, then 2%. An "up to" rate is a ceiling: it applies to some items or categories only, and most earn less.
+On January 2, 2027, BeFrugal's Samsung page showed a headline rate of 7%; Rakuten's showed up to 2% the same morning. BeFrugal's figure is for up to $120 of a new member's first order, then 2%. An "up to" rate is a ceiling: it applies to some items or categories only, and most earn less.
 
-## BeFrugal and Rakuten at Samsung on January 1, 2027
+## BeFrugal and Rakuten at Samsung on January 2, 2027
 
-| Site | Rate on Jan 1 | Rate on Dec 31 |
+| Site | Rate on Jan 2 | Rate on Jan 1 |
 |---|---|---|
 | BeFrugal, the figure on its page | 7% | 7% |
 | BeFrugal, every order | 2% | 2% |
-| Rakuten | Up to 2% | Up to 3% |
+| Rakuten | Up to 2% | Up to 2% |
 
 The two sites' rates were the same number that morning: BeFrugal 2%, Rakuten up to 2%. A gap between two top rates is not the gap on a given item. On a new member's first BeFrugal order BeFrugal showed more, 7%.
 
@@ -20,6 +20,7 @@ By BeFrugal's terms, read December 30, 2026, TVs, home theater, audio, monitors,
 
 ## Every BeFrugal reading on file for Samsung
 
+- 2027-01-02: 7%
 - 2027-01-01: 7%
 - 2026-12-31: 7%
 - 2026-12-30: 7%
@@ -61,13 +62,13 @@ How BeFrugal's sign-up bonus works: https://itsworththefee.com/befrugal-sign-up-
 ## Quick answers
 
 **How much cash back does BeFrugal show at Samsung today?**
-On January 1, 2027, BeFrugal's Samsung page showed a headline rate of 7%; Rakuten's showed up to 2% the same morning. BeFrugal's figure is for up to $120 of a new member's first order, then 2%. An "up to" rate is a ceiling: it applies to some items or categories only, and most earn less. A rate can change within a day, so the rate BeFrugal shows when you activate is the one that counts.
+On January 2, 2027, BeFrugal's Samsung page showed a headline rate of 7%; Rakuten's showed up to 2% the same morning. BeFrugal's figure is for up to $120 of a new member's first order, then 2%. An "up to" rate is a ceiling: it applies to some items or categories only, and most earn less. A rate can change within a day, so the rate BeFrugal shows when you activate is the one that counts.
 
 **Does BeFrugal or Rakuten show more cash back at Samsung today?**
-On January 1, 2027, BeFrugal's Samsung page showed 7% and Rakuten's showed up to 2%. The two sites' rates were the same number that morning: BeFrugal 2%, Rakuten up to 2%. A gap between two top rates is not the gap on a given item. On a new member's first BeFrugal order BeFrugal showed more, 7%.
+On January 2, 2027, BeFrugal's Samsung page showed 7% and Rakuten's showed up to 2%. The two sites' rates were the same number that morning: BeFrugal 2%, Rakuten up to 2%. A gap between two top rates is not the gap on a given item. On a new member's first BeFrugal order BeFrugal showed more, 7%.
 
 **Has BeFrugal's rate at Samsung changed since the reading before?**
-BeFrugal's headline rate at Samsung was 7% on December 31, 2026 and 7% on January 1, 2027. It did not change between those two readings. 32 daily readings are on file for this store.
+BeFrugal's headline rate at Samsung was 7% on January 1, 2027 and 7% on January 2, 2027. It did not change between those two readings. 33 daily readings are on file for this store.
 
 ## Sources
 

@@ -1,7 +1,7 @@
 # Rakuten or PayPal Honey: which one fits, and can you use both?
 
 Source: https://itsworththefee.com/rakuten-vs-paypal-honey/
-Rakuten's bonus read: 2027-01-01
+Rakuten's bonus read: 2027-01-02
 Other facts checked: 2026-12-22
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 

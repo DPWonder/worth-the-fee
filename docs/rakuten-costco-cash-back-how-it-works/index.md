@@ -1,11 +1,11 @@
 # Rakuten Costco cash back: does it work, and what works instead?
 
 Source: https://itsworththefee.com/rakuten-costco-cash-back-how-it-works/
-Rate read from Rakuten: 2027-01-01
+Rate read from Rakuten: 2027-01-02
 Facts checked: 2026-12-14
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On January 1, 2027, Rakuten's page for Costco showed no cash back (the same on all 35 days we read it since Nov 28). BeFrugal's page for Costco showed no cash back the same morning.
+On January 2, 2027, Rakuten's page for Costco showed no cash back (the same on all 36 days we read it since Nov 28). BeFrugal's page for Costco showed no cash back the same morning.
 
 No. On December 14, 2026, Rakuten showed no cash back rate at Costco, as on every day read since November 24, when its page was labeled "Coupons Only". What still pays at Costco is Costco's own annual 2% Reward for Executive Members and the rewards on the card you pay with.
 
@@ -88,12 +88,12 @@ Rakuten lists Sam's Club with cash back, with its own tiers and a long exclusion
 
 ## Does a first order at Costco count toward Rakuten's $50 bonus?
 
-**No, not while Rakuten shows no cash back there.** Only orders that earn cash back count toward the $50 a new member has to spend within 90 days of joining, and Rakuten showed none at Costco on January 1, 2027. Other stores that paid on January 1, 2027: [Kohl's](/rakuten-kohls-cash-back-how-it-works/) (2%), [Sam's Club](/rakuten-sams-club-cash-back-how-it-works/) (1%) and [Target](/rakuten-target-cash-back-how-it-works/) (1%). One order there is enough if what you pay for items that earn cash back comes to $50 or more. Some things earn nothing there: at Sam's Club, groceries, household essentials and cell phones; at Target, groceries, electronics and toys. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
+**No, not while Rakuten shows no cash back there.** Only orders that earn cash back count toward the $50 a new member has to spend within 90 days of joining, and Rakuten showed none at Costco on January 2, 2027. Other stores that paid on January 2, 2027: [Kohl's](/rakuten-kohls-cash-back-how-it-works/) (2%), [Sam's Club](/rakuten-sams-club-cash-back-how-it-works/) (1%) and [Target](/rakuten-target-cash-back-how-it-works/) (1%). One order there is enough if what you pay for items that earn cash back comes to $50 or more. Some things earn nothing there: at Sam's Club, groceries, household essentials and cell phones; at Target, groceries, electronics and toys. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
 
 ## Quick answers
 
 **Does Rakuten give cash back at Costco?**
-No. No cash back on any of 35 mornings read from November 28, 2026 to January 1, 2027.
+No. No cash back on any of 36 mornings read from November 28, 2026 to January 2, 2027.
 
 **Why does a rate appear on Rakuten's Costco Black Friday page?**
 The rates there are for other stores listed as similar to Costco. The Costco entry itself showed coupons only.

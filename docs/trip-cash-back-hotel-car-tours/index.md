@@ -1,17 +1,17 @@
 # Which site pays the most cash back on a hotel, car and tours?
 
 Source: https://itsworththefee.com/trip-cash-back-hotel-car-tours/
-Rakuten's bonus read: 2027-01-01
+Rakuten's bonus read: 2027-01-02
 Other facts checked: 2026-12-29
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On January 1, 2027 the highest cash back this site read was 7% for a hotel (Trip.com, through BeFrugal), 6% for a rental car (Booking.com prepaid or Priceline, through BeFrugal), 10% for tours (Viator, through Rakuten or BeFrugal) and $8 for flights (CheapOair, through BeFrugal). Booked that way, an $800 hotel, a $300 car, $150 of tours and a $400 flight bring back $97; all of it at one booking site brings at most $79.25 (Trip.com through BeFrugal). Rakuten and BeFrugal are free cash back sites: you open the booking site from them.
+On January 2, 2027 the highest cash back this site read was 7% for a hotel (Trip.com, through BeFrugal), 6% for a rental car (Booking.com prepaid or Priceline, through BeFrugal), 10% for tours (Viator, through Rakuten or BeFrugal) and $8 for flights (CheapOair, through BeFrugal). Booked that way, an $800 hotel, a $300 car, $150 of tours and a $400 flight bring back $97; all of it at one booking site brings at most $79.25 (Trip.com through BeFrugal). Rakuten and BeFrugal are free cash back sites: you open the booking site from them.
 
 This page is information, not financial advice. The rates come from each cash back site's own list for the booking site, read every morning. A rate can change within a day, and the one shown when you start the booking is the one that counts.
 
 ## The rates behind the sum
 
-Percentages of what you pay before taxes and fees, or dollars, which the sum counts once for each booking. Read January 1, 2027. BeFrugal's column has its standard rates, the ones every order earns.
+Percentages of what you pay before taxes and fees, or dollars, which the sum counts once for each booking. Read January 2, 2027. BeFrugal's column has its standard rates, the ones every order earns.
 
 | Hotel | Rakuten | BeFrugal |
 |---|---|---|
@@ -62,7 +62,7 @@ Percentages of what you pay before taxes and fees, or dollars, which the sum cou
 | Trip.com (flights abroad) | 1% | 2% |
 | Travelocity | $1 | $1.20 |
 
-"None" means no rate, or no line of its own, that morning. Do not go by the headline. BeFrugal's page for Expedia showed up to 11% on January 1, 2027. That was the line "Cruise" on a new member's first order; a hotel there earns 4% on every order. On a new member's first order BeFrugal adds at most $6 more, by the terms of these sites, read December 23, 2026; that is once, for one of the bookings, and it is not in the sum.
+"None" means no rate, or no line of its own, that morning. Do not go by the headline. BeFrugal's page for Expedia showed up to 11% on January 2, 2027. That was the line "Cruise" on a new member's first order; a hotel there earns 4% on every order. On a new member's first order BeFrugal adds at most $6 more, by the terms of these sites, read December 23, 2026; that is once, for one of the bookings, and it is not in the sum.
 
 ## Why one trip can take more than one site
 
@@ -106,13 +106,13 @@ Not confirmed. The offer asks for $50 of qualifying purchases within 90 days of 
 ## Quick answers
 
 **Which booking site pays the most cash back on a hotel?**
-On January 1, 2027, Rakuten listed hotels at 5% at Agoda, 4% at Priceline and 4% at Booking.com; BeFrugal's standard rates were 7% at Trip.com, 6% at Priceline and 6% at Agoda. A rate can change within a day.
+On January 2, 2027, Rakuten listed hotels at 5% at Agoda, 4% at Priceline and 4% at Booking.com; BeFrugal's standard rates were 7% at Trip.com, 6% at Priceline and 6% at Agoda. A rate can change within a day.
 
 **Can I use Rakuten for the hotel and BeFrugal for the car?**
 Yes. They are separate orders, and each one earns at the cash back site you started it from.
 
 **Is it better to book everything at one site?**
-For cash back alone, not on January 1, 2027: the example trip on this page brought $97 with each part booked where it paid most, and at most $79.25 with everything at one site (Trip.com). A lower price for everything together can still beat it, so compare the full price.
+For cash back alone, not on January 2, 2027: the example trip on this page brought $97 with each part booked where it paid most, and at most $79.25 with everything at one site (Trip.com). A lower price for everything together can still beat it, so compare the full price.
 
 ## Sources
 

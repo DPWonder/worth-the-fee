@@ -1,7 +1,7 @@
 # Can you stack Rakuten with credit card rewards and coupons?
 
 Source: https://itsworththefee.com/rakuten-stack-with-credit-card-rewards/
-Rakuten's bonus read: 2027-01-01
+Rakuten's bonus read: 2027-01-02
 Other facts checked: 2026-12-07
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
@@ -34,9 +34,9 @@ Discover names no store, and this site found no source that confirms Macy's, Koh
 
 What a cash back site adds for a new member on a $100 order, beside the card's 5%:
 
-| At the rates of January 1 | A new Rakuten member gets | A new BeFrugal member gets |
+| At the rates of January 2 | A new Rakuten member gets | A new BeFrugal member gets |
 |---|---|---|
-| Kohl's | $52 (at 2%) | $5 (at 5%) |
+| Kohl's | $52 (at 2%) | $4 (at 4%) |
 | Lowe's | $51 (at 1%) | depends on the item (up to 2%) |
 | Macy's, most items | depends on the item (up to 3%) | $8 (at 8%) |
 
@@ -44,9 +44,9 @@ Rakuten's column includes its $50 bonus, which asks for $50 of qualifying purcha
 
 ## Worked examples at today's rates
 
-The Rakuten rates below are the ones its store pages showed on the morning of January 1, 2027, on a $200 order. A card adds its own layer on top: at an assumed 2%, $4.00 on the same $200, whatever the store. Use your own card's rate.
+The Rakuten rates below are the ones its store pages showed on the morning of January 2, 2027, on a $200 order. A card adds its own layer on top: at an assumed 2%, $4.00 on the same $200, whatever the store. Use your own card's rate.
 
-| Where | Rate read January 1 | Cash back on $200 | With the $50 for a new member |
+| Where | Rate read January 2 | Cash back on $200 | With the $50 for a new member |
 |---|---|---|---|
 | Macy's | up to 3% | up to $6 | up to $56 |
 | Kohl's | 2% | $4 | $54 |
@@ -66,7 +66,7 @@ This is the part most likely to go wrong. Rakuten's terms say that if you use co
 
 Where the two cannot be had together, [promo code or cash back?](/promo-code-or-cash-back/) works out for your store, code and order which is more.
 
-Each store's rules are behind "See all Terms & Exclusions" on its Rakuten page, and they differ. The terms line above was re-read on December 1, 2026; the store rules below are from each page's terms as they stood on January 1, 2027, except the line on Macy's promo codes, which its page's questions and answers gave on November 24, 2026:
+Each store's rules are behind "See all Terms & Exclusions" on its Rakuten page, and they differ. The terms line above was re-read on December 1, 2026; the store rules below are from each page's terms as they stood on January 2, 2027, except the line on Macy's promo codes, which its page's questions and answers gave on November 24, 2026:
 
 | Store | What its Rakuten page says |
 |---|---|
@@ -83,7 +83,7 @@ One limit from Rakuten's side: if you choose Amex Membership Rewards points as y
 
 ## Does Rakuten pay you to open a credit card?
 
-Yes, for some cards. Rakuten's public credit card page, read signed out on January 1, 2027, listed 12 cards that earn cash back when a new account is approved, and 7 of them stood above the earlier amount Rakuten shows beside them. The highest was Bank of America Premium Rewards, $325. Rakuten pays this itself, so on a bank's card it comes on top of any welcome offer from the bank.
+Yes, for some cards. Rakuten's public credit card page, read signed out on January 2, 2027, listed 12 cards that earn cash back when a new account is approved, and 7 of them stood above the earlier amount Rakuten shows beside them. The highest was Bank of America Premium Rewards, $325. Rakuten pays this itself, so on a bank's card it comes on top of any welcome offer from the bank.
 
 | Card | Rakuten pays | Earlier amount Rakuten shows |
 |---|---|---|
@@ -95,7 +95,7 @@ Yes, for some cards. Rakuten's public credit card page, read signed out on Janua
 | Citi Strata Premier | $150 | $50 |
 | Bank of America Unlimited Cash Rewards | $75 | $25 |
 
-**Is it high right now?** On January 1, 2027 the top of Rakuten's list was Bank of America Premium Rewards, $325. Between this site's readings of December 31, 2026 and January 1, 2027, Rakuten's list changed. Lower: Chase Freedom Unlimited from up to $100 to $25; Citi Double Cash from $250 to $150; Citi Strata from $250 to $150; Citi Strata Premier from $300 to $150. No longer listed: Citi Strata Elite ($375 before). Doctor of Credit's log, read January 1, 2027, has $375 for Citi Strata Elite and $300 for Citi Strata Premier on December 29, 2026, as the highest yet. Rakuten gives no end date, and the amounts can fall fast: in November one Frequent Miler reader saw the Citi cards go from $150 back to $50 from one day to the next.
+**Is it high right now?** On January 2, 2027 the top of Rakuten's list was Bank of America Premium Rewards, $325. No amount on Rakuten's list changed between this site's readings of January 1, 2027 and January 2, 2027. Doctor of Credit's log, read January 1, 2027, has $375 for Citi Strata Elite and $300 for Citi Strata Premier on December 29, 2026, as the highest yet. Rakuten gives no end date, and the amounts can fall fast: in November one Frequent Miler reader saw the Citi cards go from $150 back to $50 from one day to the next.
 
 What Rakuten's pages for the Citi cards ask, as read on December 21, 2026 (the Bank of America and Chase conditions were not read, so check them on the card's Rakuten page):
 

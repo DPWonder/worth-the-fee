@@ -1,14 +1,14 @@
 # What is BeFrugal's cash back rate at Best Buy today?
 
 Source: https://itsworththefee.com/befrugal-best-buy-cash-back-today/
-Rates read: 2027-01-01
+Rates read: 2027-01-02
 Publisher: Worth the Fee (independent; this page carries a disclosed referral link)
 
-On January 1, 2027, BeFrugal's Best Buy page showed a headline rate of up to 20%; Rakuten's showed up to 10% the same morning. An "up to" rate is a ceiling: it applies to some items or categories only, and most earn less.
+On January 2, 2027, BeFrugal's Best Buy page showed a headline rate of up to 20%; Rakuten's showed up to 10% the same morning. An "up to" rate is a ceiling: it applies to some items or categories only, and most earn less.
 
 ## What earns the top BeFrugal rate at Best Buy?
 
-BeFrugal's headline for Best Buy, up to 20%, is one line of a longer list. Read January 1, 2027, its page for the store gave these rates:
+BeFrugal's headline for Best Buy, up to 20%, is one line of a longer list. Read January 2, 2027, its page for the store gave these rates:
 
 | Rate | On a $100 order | What earns it |
 |---|---|---|
@@ -21,9 +21,9 @@ BeFrugal's headline for Best Buy, up to 20%, is one line of a longer list. Read 
 
 The names in the table are BeFrugal's own. Its terms also name laptops in general, desktops, game consoles, Apple products, gift cards and refurbished goods as earning nothing there, so a laptop's rate is not confirmed until the cash back posts. A rate can change within a day, so what the page shows when you activate is what counts.
 
-## BeFrugal and Rakuten at Best Buy on January 1, 2027
+## BeFrugal and Rakuten at Best Buy on January 2, 2027
 
-| Site | Rate on Jan 1 | Rate on Dec 31 |
+| Site | Rate on Jan 2 | Rate on Jan 1 |
 |---|---|---|
 | BeFrugal | Up to 20% | Up to 20% |
 | Rakuten | Up to 10% | Up to 10% |
@@ -32,6 +32,7 @@ BeFrugal's top rate was the higher of the two that morning, by 10 percentage poi
 
 ## Every BeFrugal reading on file for Best Buy
 
+- 2027-01-02: Up to 20%
 - 2027-01-01: Up to 20%
 - 2026-12-31: Up to 20%
 - 2026-12-30: Up to 15%
@@ -73,13 +74,13 @@ How BeFrugal's sign-up bonus works: https://itsworththefee.com/befrugal-sign-up-
 ## Quick answers
 
 **How much cash back does BeFrugal show at Best Buy today?**
-On January 1, 2027, BeFrugal's Best Buy page showed a headline rate of up to 20%; Rakuten's showed up to 10% the same morning. An "up to" rate is a ceiling: it applies to some items or categories only, and most earn less. A rate can change within a day, so the rate BeFrugal shows when you activate is the one that counts.
+On January 2, 2027, BeFrugal's Best Buy page showed a headline rate of up to 20%; Rakuten's showed up to 10% the same morning. An "up to" rate is a ceiling: it applies to some items or categories only, and most earn less. A rate can change within a day, so the rate BeFrugal shows when you activate is the one that counts.
 
 **Does BeFrugal or Rakuten show more cash back at Best Buy today?**
-On January 1, 2027, BeFrugal's Best Buy page showed up to 20% and Rakuten's showed up to 10%. BeFrugal's top rate was the higher of the two that morning, by 10 percentage points. Rakuten's 10% is for "Lenovo Googlebooks" and 1 more line of its list only; the rest of its list earns 1% to 9%. BeFrugal's 20% is for "TCL Monitors" and "HP Printers" only; the rest of its list earns 1.33% to 16%. So on other items Rakuten can pay more.
+On January 2, 2027, BeFrugal's Best Buy page showed up to 20% and Rakuten's showed up to 10%. BeFrugal's top rate was the higher of the two that morning, by 10 percentage points. Rakuten's 10% is for "Lenovo Googlebooks" and 1 more line of its list only; the rest of its list earns 1% to 9%. BeFrugal's 20% is for "TCL Monitors" and "HP Printers" only; the rest of its list earns 1.33% to 16%. So on other items Rakuten can pay more.
 
 **Has BeFrugal's rate at Best Buy changed since the reading before?**
-BeFrugal's headline rate at Best Buy was up to 20% on December 31, 2026 and up to 20% on January 1, 2027. It did not change between those two readings. 32 daily readings are on file for this store.
+BeFrugal's headline rate at Best Buy was up to 20% on January 1, 2027 and up to 20% on January 2, 2027. It did not change between those two readings. 33 daily readings are on file for this store.
 
 ## Sources
 

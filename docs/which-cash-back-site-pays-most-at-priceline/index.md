@@ -1,12 +1,12 @@
 # Which cash back site pays most at Priceline today?
 
 Source: https://itsworththefee.com/which-cash-back-site-pays-most-at-priceline/
-Rates read: 2027-01-01
+Rates read: 2027-01-02
 Publisher: Worth the Fee (independent; this page carries disclosed referral links)
 
-On January 1, 2027, of the two sites read that day, BeFrugal had the higher rate at Priceline, up to 6% against up to 4% on Rakuten. Rakuten's 4% is for "All Other Hotels", "All Other Rental Cars" and 2 more lines of its list only; the rest of its list earns 2%. BeFrugal's 6% is for "Hotel" and "Rental Car" only; the rest of its list earns 3% to 4%. BeFrugal's page shows up to 11%: for a new member's first order (at most $6 extra), then up to 6%. Capital One Shopping has not been read since December 14, 2026 and is not ranked.
+On January 2, 2027, of the two sites read that day, BeFrugal had the higher rate at Priceline, up to 6% against up to 4% on Rakuten. Rakuten's 4% is for "All Other Hotels", "All Other Rental Cars" and 2 more lines of its list only; the rest of its list earns 2%. BeFrugal's 6% is for "Hotel" and "Rental Car" only; the rest of its list earns 3% to 4%. BeFrugal's page shows up to 11%: for a new member's first order (at most $6 extra), then up to 6%. Capital One Shopping has not been read since December 14, 2026 and is not ranked.
 
-| Site | Priceline, 2027-01-01 |
+| Site | Priceline, 2027-01-02 |
 |---|---|
 | Rakuten | Up to 4% |
 | BeFrugal | Up to 6% |
@@ -18,7 +18,7 @@ This page is information, not financial advice.
 
 ## Which cash back site pays the most at Priceline today?
 
-On January 1, 2027, of the two sites read that day, BeFrugal had the higher rate at Priceline, up to 6% against up to 4% on Rakuten. Rakuten's 4% is for "All Other Hotels", "All Other Rental Cars" and 2 more lines of its list only; the rest of its list earns 2%. BeFrugal's 6% is for "Hotel" and "Rental Car" only; the rest of its list earns 3% to 4%. BeFrugal's page shows up to 11%: for a new member's first order (at most $6 extra), then up to 6%. Capital One Shopping has not been read since December 14, 2026 and is not ranked.
+On January 2, 2027, of the two sites read that day, BeFrugal had the higher rate at Priceline, up to 6% against up to 4% on Rakuten. Rakuten's 4% is for "All Other Hotels", "All Other Rental Cars" and 2 more lines of its list only; the rest of its list earns 2%. BeFrugal's 6% is for "Hotel" and "Rental Car" only; the rest of its list earns 3% to 4%. BeFrugal's page shows up to 11%: for a new member's first order (at most $6 extra), then up to 6%. Capital One Shopping has not been read since December 14, 2026 and is not ranked.
 
 ## Do the three sites pay in the same form?
 
@@ -26,6 +26,6 @@ Rakuten pays cash back by check or PayPal, or as Amex or Bilt points. BeFrugal p
 
 ## Is the Priceline rate the same on every item?
 
-Each site states its own exclusions on its Priceline page, and a rate can change within a day. These are the rates read once on January 1, 2027; the rate a site shows when you activate is the one that counts. BeFrugal's page shows up to 11%: for a new member's first order (at most $6 extra), then up to 6%. By BeFrugal's terms, read December 30, 2026, taxes, carrier fees, insurance and hotel bookings with a coupon code earn nothing.
+Each site states its own exclusions on its Priceline page, and a rate can change within a day. These are the rates read once on January 2, 2027; the rate a site shows when you activate is the one that counts. BeFrugal's page shows up to 11%: for a new member's first order (at most $6 extra), then up to 6%. By BeFrugal's terms, read December 30, 2026, taxes, carrier fees, insurance and hotel bookings with a coupon code earn nothing.
 
 This site's own Capital One Shopping link is off since December 28, 2026.

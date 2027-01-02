@@ -1,7 +1,7 @@
 # Is Rakuten legit? BBB complaints, reviews and how it makes money
 
 Source: https://itsworththefee.com/is-rakuten-legit-how-it-makes-money/
-Rakuten's bonus read: 2027-01-01
+Rakuten's bonus read: 2027-01-02
 Other facts checked: 2026-12-22
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
@@ -79,7 +79,7 @@ If you are choosing between Rakuten and a browser-extension program, [Rakuten vs
 - You rarely shop online. The sums are on [is Rakuten worth it if you rarely shop online](/is-rakuten-worth-it-if-you-rarely-shop-online/).
 - You always check out with coupon codes from other sites. Codes not listed on Rakuten can void the cash back.
 
-The sign-up money is real too, with conditions: when read on January 1, 2027, Rakuten's referral offer was $50 for a new member after $50 of qualifying purchases within 90 days. What is true and what is not: [is the Rakuten $50 bonus real](/is-the-rakuten-50-bonus-real/). Its last day: [when the offer ends](/when-does-the-rakuten-50-bonus-offer-end/). The link that carries it is on [the Rakuten referral link page](/rakuten-referral-link-december-2026/).
+The sign-up money is real too, with conditions: when read on January 2, 2027, Rakuten's referral offer was $50 for a new member after $50 of qualifying purchases within 90 days. What is true and what is not: [is the Rakuten $50 bonus real](/is-the-rakuten-50-bonus-real/). Its last day: [when the offer ends](/when-does-the-rakuten-50-bonus-offer-end/). The link that carries it is on [the Rakuten referral link page](/rakuten-referral-link-december-2026/).
 
 ## Quick answers
 

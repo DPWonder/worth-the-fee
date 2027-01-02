@@ -1,13 +1,13 @@
 # Rakuten Avis cash back: does it work, and what is excluded?
 
 Source: https://itsworththefee.com/rakuten-avis-cash-back-how-it-works/
-Rate read from Rakuten: 2027-01-01
+Rate read from Rakuten: 2027-01-02
 Facts checked: 2026-12-14
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-On January 1, 2027, Rakuten's page for Avis showed 2.5% cash back (2.5 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the lowest of our 39 daily readings since Nov 24). BeFrugal's page for Avis showed 7% cash back the same morning, for up to $120 of a new member's first order, then 2%.
+On January 2, 2027, Rakuten's page for Avis showed 2.5% cash back (2.5 Membership Rewards points per dollar if your Rakuten account is set to Amex points; the lowest of our 40 daily readings since Nov 24). BeFrugal's page for Avis showed 7% cash back the same morning, for up to $120 of a new member's first order, then 2%.
 
-Yes. Rentals picked up in Alaska, rentals outside the U.S. and Canada and rentals that use the Avis Worldwide Discount earn nothing, and cash back posts only after the travel is completed. On 28 of 39 mornings read since November 24, 2026, the rate was higher than on January 1, 2027 (2.5%): at most 5%, last on December 31, 2026. It rose from 2.5% to 5% on December 4, 2026.
+Yes. Rentals picked up in Alaska, rentals outside the U.S. and Canada and rentals that use the Avis Worldwide Discount earn nothing, and cash back posts only after the travel is completed. On 28 of 40 mornings read since November 24, 2026, the rate was higher than on January 2, 2027 (2.5%): at most 5%, last on December 31, 2026. It rose from 2.5% to 5% on December 4, 2026.
 
 This page is information, not financial advice. Rates change daily, so check the store page on Rakuten on the day you buy. For this morning's headline rate at other stores, see [Rakuten rates today, by store](/rakuten-cash-back-rates-today-by-store/).
 
@@ -74,19 +74,19 @@ Round examples, not prices from the page.
 ## Who should skip it
 
 - You rent in Alaska, or anywhere outside the U.S. and Canada.
-- You have a membership, employer or coupon code that is not on Rakuten and it cuts the price by more than Rakuten would pay back (2.5% on January 1, 2027).
+- You have a membership, employer or coupon code that is not on Rakuten and it cuts the price by more than Rakuten would pay back (2.5% on January 2, 2027).
 - You book with the Avis Worldwide Discount.
 - You book by phone. Rakuten's general help page says phone orders do not qualify.
 - You want the money soon. Nothing posts until up to six weeks after the trip.
 
 ## Does a first order at Avis count toward Rakuten's $50 bonus?
 
-**Not confirmed for a trip, so place another order first.** Rakuten's help page gives 45 to 120 days after the booking for travel to be confirmed, and its terms do not say whether one confirmed more than 90 days after joining still counts toward the $50. Rakuten showed 2.5% at Avis on January 1, 2027. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
+**Not confirmed for a trip, so place another order first.** Rakuten's help page gives 45 to 120 days after the booking for travel to be confirmed, and its terms do not say whether one confirmed more than 90 days after joining still counts toward the $50. Rakuten showed 2.5% at Avis on January 2, 2027. Three orders of $25 and the browser extension belong to Rakuten's other $50 offer: [the two side by side](/rakuten-50-extension-bonus-3-purchases/).
 
 ## Quick answers
 
 **What rate does Rakuten pay at Avis?**
-2.5% on January 1, 2027. It was higher on 28 of 39 mornings read since November 24, 2026: at most 5%, last on December 31, 2026.
+2.5% on January 2, 2027. It was higher on 28 of 40 mornings read since November 24, 2026: at most 5%, last on December 31, 2026.
 
 **Do rentals outside the United States earn cash back?**
 Rentals in Canada do. Rentals outside the U.S. and Canada, and pickups in Alaska, earn nothing.

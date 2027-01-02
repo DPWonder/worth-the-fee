@@ -1,7 +1,7 @@
 # When is the Rakuten $50 bonus paid if you join in January 2027?
 
 Source: https://itsworththefee.com/how-long-does-the-rakuten-50-bonus-take-to-arrive/
-Rakuten's bonus read: 2027-01-01
+Rakuten's bonus read: 2027-01-02
 Other facts checked: 2026-12-23
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
@@ -52,7 +52,7 @@ The purchases must earn cash back and be started at Rakuten's site, app or brows
 - Anyone who already has a Rakuten account. The bonus is for new members only.
 - Anyone living outside the 50 states and D.C.
 
-If the wait makes you wonder whether the bonus is paid at all: it is a real offer on Rakuten's refer-a-friend page (re-read January 1, 2027), and the claims about it are checked one by one on [is the Rakuten $50 bonus real](/is-the-rakuten-50-bonus-real/).
+If the wait makes you wonder whether the bonus is paid at all: it is a real offer on Rakuten's refer-a-friend page (re-read January 2, 2027), and the claims about it are checked one by one on [is the Rakuten $50 bonus real](/is-the-rakuten-50-bonus-real/).
 
 ## Quick answers
 

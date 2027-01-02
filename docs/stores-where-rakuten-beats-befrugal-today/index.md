@@ -1,16 +1,16 @@
 # Which stores have higher cash back on Rakuten than BeFrugal today? January 2027
 
 Source: https://itsworththefee.com/stores-where-rakuten-beats-befrugal-today/
-Rates read: 2027-01-01
+Rates read: 2027-01-02
 Publisher: Worth the Fee (independent; this page carries disclosed referral links)
 
-On January 1, 2027, Rakuten paid a higher rate than BeFrugal at 93 of the 317 stores this site reads on both; BeFrugal was higher at 135 and 80 were equal. The other 9 showed a dollar amount on one site or both and were not compared. At 62 of those 93, both sites showed a percentage, and they are listed below by the size of Rakuten's lead; at the other 31, BeFrugal's page showed no cash back. BeFrugal is counted at the rate every order earns; at 223 of the 317 stores its page shows more, for a new member's first order only.
+On January 2, 2027, Rakuten paid a higher rate than BeFrugal at 93 of the 317 stores this site reads on both; BeFrugal was higher at 136 and 79 were equal. The other 9 showed a dollar amount on one site or both and were not compared. At 63 of those 93, both sites showed a percentage, and they are listed below by the size of Rakuten's lead; at the other 30, BeFrugal's page showed no cash back. BeFrugal is counted at the rate every order earns; at 224 of the 317 stores its page shows more, for a new member's first order only.
 
 This page is information, not financial advice. Who can skip this page: anyone not buying from one of these stores soon, and anyone whose item falls outside the category a headline rate applies to. Only one cash back site can track a given order.
 
-## Stores where Rakuten's rate was the higher percentage on January 1, 2027
+## Stores where Rakuten's rate was the higher percentage on January 2, 2027
 
-The 62 stores, of the 317 read on both sites that morning, where each site showed a percentage and Rakuten's was the higher number, largest lead first. The lead is in percentage points: 10% against 4% is a lead of 6 points. Stores where either site showed no cash back or a dollar amount are left out of this table.
+The 63 stores, of the 317 read on both sites that morning, where each site showed a percentage and Rakuten's was the higher number, largest lead first. The lead is in percentage points: 10% against 4% is a lead of 6 points. Stores where either site showed no cash back or a dollar amount are left out of this table.
 
 | Store | Rakuten | BeFrugal | Rakuten higher by |
 |---|---|---|---|
@@ -18,17 +18,17 @@ The 62 stores, of the 317 read on both sites that morning, where each site showe
 | FTD | 18% | 5% | 13 points |
 | ProFlowers | 15% | 5% | 10 points |
 | Teleflora | 15% | 5% | 10 points |
-| AliExpress | 18% | Up to 10% | 8 points |
-| Bluemercury | 10% | 3% | 7 points |
 | iHerb | 10% | 4% | 6 points |
 | Shipt | Up to 10% | 4% | 6 points |
 | Tory Burch | 6% | 1% | 5 points |
+| H&R Block | Up to 5% | 1% | 4 points |
 | Skechers | 6% | 2% | 4 points |
 | 1-800 Contacts | 4% | 1% | 3 points |
 | GNC | 4% | 1% | 3 points |
 | Levi's | 5% | 2% | 3 points |
 | Canon | 5% | Up to 2.5% | 2.5 points |
 | Harry's | 3.5% | 1% | 2.5 points |
+| Bluemercury | 10% | 8% | 2 points |
 | Callaway Golf | 3% | 1% | 2 points |
 | EyeBuyDirect | Up to 10% | Up to 8% | 2 points |
 | Ray-Ban | Up to 8% | Up to 6% | 2 points |
@@ -39,6 +39,7 @@ The 62 stores, of the 317 read on both sites that morning, where each site showe
 | Loft | 2% | 0.5% | 1.5 points |
 | Adorama | 2% | 1% | 1 point |
 | Aerie | 2% | 1% | 1 point |
+| AliExpress | 11% | Up to 10% | 1 point |
 | Ann Taylor | 2% | 1% | 1 point |
 | Ashley | 2% | 1% | 1 point |
 | Backcountry | 3% | 2% | 1 point |
@@ -81,15 +82,15 @@ The 62 stores, of the 317 read on both sites that morning, where each site showe
 
 ## Which stores have higher cash back on Rakuten than BeFrugal today?
 
-On January 1, 2027, Rakuten paid a higher rate than BeFrugal at 93 of the 317 stores this site reads on both; BeFrugal was higher at 135 and 80 were equal. The other 9 showed a dollar amount on one site or both and were not compared. At 62 of those 93, both sites showed a percentage, and they are listed below by the size of Rakuten's lead; at the other 31, BeFrugal's page showed no cash back. BeFrugal is counted at the rate every order earns; at 223 of the 317 stores its page shows more, for a new member's first order only. Many of these are "up to" rates, which apply to some items only.
+On January 2, 2027, Rakuten paid a higher rate than BeFrugal at 93 of the 317 stores this site reads on both; BeFrugal was higher at 136 and 79 were equal. The other 9 showed a dollar amount on one site or both and were not compared. At 63 of those 93, both sites showed a percentage, and they are listed below by the size of Rakuten's lead; at the other 30, BeFrugal's page showed no cash back. BeFrugal is counted at the rate every order earns; at 224 of the 317 stores its page shows more, for a new member's first order only. Many of these are "up to" rates, which apply to some items only.
 
 ## Where is Rakuten's lead over BeFrugal largest today?
 
-On January 1, 2027, among stores where both sites showed a percentage, Rakuten's lead was largest at Blue Apron (20% on Rakuten, first order only, 3% on BeFrugal), FTD (18% on Rakuten, 5% on BeFrugal) and ProFlowers (15% on Rakuten, 5% on BeFrugal). The lead is between the two rates as read, not between what a given item earns.
+On January 2, 2027, among stores where both sites showed a percentage, Rakuten's lead was largest at Blue Apron (20% on Rakuten, first order only, 3% on BeFrugal), FTD (18% on Rakuten, 5% on BeFrugal) and ProFlowers (15% on Rakuten, 5% on BeFrugal). The lead is between the two rates as read, not between what a given item earns.
 
 ## Does a higher rate on Rakuten mean more cash back on my order?
 
-No. It means Rakuten's rate was the higher of the two that morning. Of the 62 stores in the table, Rakuten's rate was stated with "up to" at 5, so the top rate applies to some items only. Each site's own page for the store states its rate for each category and its conditions.
+No. It means Rakuten's rate was the higher of the two that morning. Of the 63 stores in the table, Rakuten's rate was stated with "up to" at 6, so the top rate applies to some items only. Each site's own page for the store states its rate for each category and its conditions.
 
 ## Sources
 
