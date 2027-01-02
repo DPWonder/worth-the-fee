@@ -4,7 +4,7 @@ slug: amex-platinum-referral-link-december-2026
 description: "{{amexwhile:platinum:175,000:12,000|As high as 175,000 points after $12,000: a referral link read December 16, 2026 and {{amexsrc:platinum|Amex's public page|the public offer}} read {{amexpub:platinumday}} agree.|Referral link, December 16, 2026: as high as 175,000 points after $12,000, $895 fee. Public offer, {{amexpub:platinumday}}: as high as {{amexpub:platinumtop}}.}} Yours can be lower."
 topic: amex
 cta: amex
-checked: 2026-12-23
+checked: 2027-01-01
 ---
 
 An Amex Platinum referral link read on December 16, 2026 led to an offer worded "as high as 175,000" Membership Rewards points after $12,000 of purchases in the first six months, and Amex shows each applicant their own number before they accept the card. The 175,000 is the top of a range, not a promise: the offer Amex shows you is the one that counts, and it may be lower.
@@ -17,7 +17,7 @@ This page is information, not financial advice. The button on this page is this 
 |---|---|---|
 | Headline on a referral link | As high as 175,000 points | December 6, 12, 14, 15 and 16, 2026 |
 | {{amexsrc:platinum|Headline on Amex's public page|Public offer, at SOURCE}} | {{amexpub:platinumshort}} | {{amexpub:platinumday}} |
-| The public page before that | As high as 175,000 points after $12,000 in 6 months | November 22 and December 10, 2026 |
+| The public page before that | As high as 175,000 points after $12,000 in 6 months | {{amexsrc:platinum|November 22 and December 10, 2026|November 22, December 10 and December 23, 2026}} |
 | Pre-qualify check on the public page | Up to 150,000 points; possible offers 100,000, 125,000 or 150,000 | December 23, 2026 |
 | Spending requirement on the referral page | $12,000 in purchases within the first 6 months | December 6, 12, 14, 15 and 16, 2026 |
 | Annual fee | $895 | December 16, 2026 (referral page); December 23, 2026 (public page) |

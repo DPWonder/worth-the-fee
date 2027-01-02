@@ -8,7 +8,7 @@ Both cards cost $895 a year and share the same lounge access, hotel status and $
 
 This page is information, not financial advice. Terms change, so check Amex's pages before deciding.
 
-**What is the Amex Platinum welcome offer right now?** For the personal Platinum Card, read December 23, 2026 on Amex's own public Platinum Card page: as high as 175,000 Membership Rewards points after $12,000 in purchases in the first 6 months, with an $895 annual fee; Amex shows your own number before you accept. The Business Platinum's welcome offer was not read here. See [the Amex Platinum referral link in December 2026](/amex-platinum-referral-link-december-2026/).
+**What is the Amex Platinum welcome offer right now?** For the personal Platinum Card, read January 1, 2027 at Bonusfolio: as high as 175,000 Membership Rewards points after $12,000 in purchases in the first 6 months, with an $895 annual fee; Amex shows your own number before you accept. The Business Platinum's welcome offer was not read here. See [the Amex Platinum referral link in January 2027](/amex-platinum-referral-link-december-2026/).
 
 ## Side by side
 
@@ -98,6 +98,7 @@ Largely yes: Centurion Lounges, Priority Pass, Escape, Plaza Premium and 10 Delt
 
 ## Sources
 
+- [Bonusfolio: Amex welcome offers, read January 1, 2027](https://bonusfolio.com/amex-platinum-bonus/)
 - [The Points Guy: Amex Business Platinum review](https://thepointsguy.com/credit-cards/american-express/reviews/amex-business-platinum-card-review)
 - [Upgraded Points: Amex Business Platinum review](https://upgradedpoints.com/credit-cards/reviews/amex-business-platinum/)
 - [American Express: Platinum Card page](https://www.americanexpress.com/us/credit-cards/card/platinum/)

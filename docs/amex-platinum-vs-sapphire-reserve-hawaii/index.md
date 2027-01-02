@@ -14,7 +14,7 @@ This page is information, not financial advice. Terms change, so check both issu
 |---|---|---|
 | Annual fee | $895 | $795 |
 | Authorized user | $195 each | $195 each |
-| Public welcome offer | As high as 175,000 points after $12,000 in 6 months (read December 23, 2026) | 100,000 points after $6,000 in 3 months (read January 1, 2027) |
+| Public welcome offer | As high as 175,000 points after $12,000 in 6 months (read January 1, 2027) | 100,000 points after $6,000 in 3 months (read January 1, 2027) |
 | Flexible travel credit | None. Up to $200 a year in airline fees on one chosen airline, not tickets | Up to $300 a year on travel in general |
 | Hotel credit | Up to $600 a year: $300 in each half, prepaid Fine Hotels + Resorts, The Hotel Collection or Airbnb Luxe | Up to $500 a year: $250 per prepaid stay at The Edit hotels, two-night minimum |
 | Flights booked direct | 5x | 4x |
@@ -73,6 +73,7 @@ No. Hyatt is a Chase partner. From the Sapphire Reserve the rate is 1:1.
 
 ## Sources
 
+- [Bonusfolio: Amex welcome offers, read January 1, 2027](https://bonusfolio.com/amex-platinum-bonus/)
 - [American Express: Platinum Card page, welcome offer last read December 23, 2026](https://www.americanexpress.com/us/credit-cards/card/platinum/)
 - [Chase: Sapphire Reserve card page](https://creditcards.chase.com/rewards-credit-cards/sapphire/reserve)
 - [One Mile at a Time: Amex Platinum review](https://onemileatatime.com/reviews/credit-cards/american-express/amex-platinum-card/)

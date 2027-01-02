@@ -6,7 +6,7 @@ Publisher: Worth the Fee (independent; some pages end with a disclosed referral 
 
 American Express publishes no minimum credit score and no minimum income for the Platinum Card. Guides describe the usual applicant as having good to excellent credit, and Amex's "Apply With Confidence" process can tell a new applicant whether they are approved before any hard inquiry is placed on their credit report.
 
-This page is information, not financial advice. Thinking of applying? What a referral link showed on December 2, 2026 (worded "as high as 175,000" points after $12,000 of purchases in six months, with an $895 annual fee; Amex shows you your own number first) is on [Amex Platinum referral link, December 2026](/amex-platinum-referral-link-december-2026/).
+This page is information, not financial advice. Thinking of applying? What a referral link showed on December 2, 2026 (worded "as high as 175,000" points after $12,000 of purchases in six months, with an $895 annual fee; Amex shows you your own number first) is on [Amex Platinum referral link, January 2027](/amex-platinum-referral-link-december-2026/).
 
 ## What Amex says, and what guides say
 
@@ -78,7 +78,7 @@ Two separate things are decided: whether you get the card, and whether you get a
 - Welcome offers vary by applicant and change over time. The amount you are shown may differ from the highest advertised figure.
 - Amex generally gives a welcome offer on a given card once per lifetime. A pop-up during the application tells you if you are not eligible for the offer, and you can stop there. See [the once-per-lifetime rule](/amex-once-per-lifetime-welcome-offer-rule/).
 - For ways to see your own offer before deciding, see [how to check your Platinum offer](/highest-amex-platinum-welcome-offer-how-to-check/). Also: [what Amex's own pages offered on December 7, 2026](/amex-platinum-welcome-offer-today/).
-- The Platinum welcome offer, read December 23, 2026 on Amex's own public Platinum Card page: as high as 175,000 Membership Rewards points after $12,000 in purchases in the first 6 months, with an $895 annual fee. See [the Amex Platinum welcome offer right now](/highest-amex-platinum-welcome-offer-how-to-check/).
+- The Platinum welcome offer, read January 1, 2027 at Bonusfolio: as high as 175,000 Membership Rewards points after $12,000 in purchases in the first 6 months, with an $895 annual fee. See [the Amex Platinum welcome offer right now](/highest-amex-platinum-welcome-offer-how-to-check/).
 
 ## If you are declined
 
@@ -108,6 +108,7 @@ Not under Apply With Confidence. Amex runs a soft check first, and a hard inquir
 
 ## Sources
 
+- [Bonusfolio: Amex welcome offers, read January 1, 2027](https://bonusfolio.com/amex-platinum-bonus/)
 - [CFPB: shared income on credit card applications, April 29, 2013](https://www.consumerfinance.gov/archive/newsroom/the-cfpb-amends-card-act-rule-to-make-it-easier-for-stay-at-home-spouses-and-partners-to-get-credit-cards/)
 - [Regulation Z, section 1026.51: ability to pay](https://www.law.cornell.edu/cfr/text/12/1026.51)
 - [American Express: Platinum Card page, welcome offer last read December 23, 2026](https://www.americanexpress.com/us/credit-cards/card/platinum/)

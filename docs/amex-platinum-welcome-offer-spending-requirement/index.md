@@ -4,7 +4,7 @@ Source: https://itsworththefee.com/amex-platinum-welcome-offer-spending-requirem
 Facts checked: 2026-11-20
 Publisher: Worth the Fee (independent; some pages end with a disclosed referral link)
 
-Ordinary purchases of goods and services count toward the Amex Platinum spending requirement: $12,000 in the first 6 months, as read on Amex's public page on December 23, 2026. The $895 annual fee, interest, gift cards, prepaid cards, person-to-person payments and other cash equivalents do not count, and refunds are taken back off your total.
+Ordinary purchases of goods and services count toward the Amex Platinum spending requirement: $12,000 in the first 6 months, as read at Bonusfolio on January 1, 2027. The $895 annual fee, interest, gift cards, prepaid cards, person-to-person payments and other cash equivalents do not count, and refunds are taken back off your total.
 
 This page is information, not financial advice.
 
@@ -90,6 +90,7 @@ Yes. The Points Guy reports that purchases on additional cards count toward the 
 
 ## Sources
 
+- [Bonusfolio: Amex welcome offers, read January 1, 2027](https://bonusfolio.com/amex-platinum-bonus/)
 - [American Express: Platinum Card page, welcome offer last read December 23, 2026](https://www.americanexpress.com/us/credit-cards/card/platinum/)
 - [My Points Life: Amex welcome offer eligible purchases](https://www.mypointslife.com/amex-welcome-offer-eligible-purchases/)
 - [The Points Guy: Amex Platinum current offer](https://thepointsguy.com/credit-cards/amex-platinum-current-offer/)

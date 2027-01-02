@@ -6,7 +6,7 @@ Publisher: Worth the Fee (independent; some pages end with a disclosed referral 
 
 The 11 main yearly credits on the Amex Platinum add up to $2,994 on paper, against an annual fee of $895. What they are worth to you is smaller: only the credits for things you would have bought anyway count, and for many people that is a few hundred dollars to about $1,300.
 
-This page is information, not financial advice. Thinking of applying? What a referral link showed on December 2, 2026 (worded "as high as 175,000" points after $12,000 of purchases in six months, with an $895 annual fee; Amex shows you your own number first) is on [Amex Platinum referral link, December 2026](/amex-platinum-referral-link-december-2026/).
+This page is information, not financial advice. Thinking of applying? What a referral link showed on December 2, 2026 (worded "as high as 175,000" points after $12,000 of purchases in six months, with an $895 annual fee; Amex shows you your own number first) is on [Amex Platinum referral link, January 2027](/amex-platinum-referral-link-december-2026/).
 
 ## Bought on the last day, posted in the next period: which credit does it use?
 
@@ -16,15 +16,15 @@ That is how the terms read on Uber's own page for the Uber One credit, and as Tr
 
 ## What is the Amex Platinum welcome offer right now?
 
-Read December 23, 2026 on Amex's own public Platinum Card page: as high as 175,000 Membership Rewards points after $12,000 in purchases in the first 6 months, with an $895 annual fee. On December 6, 2026 the pre-qualify check on that page said "You may be eligible to earn up to 150,000 points", and listed the possible Platinum offers as 100,000, 125,000 or 150,000 points. Amex shows each applicant their own number before they accept, so the figure you are offered can be lower than either top figure.
+Read January 1, 2027 at Bonusfolio: as high as 175,000 Membership Rewards points after $12,000 in purchases in the first 6 months, with an $895 annual fee. On December 6, 2026 the pre-qualify check on Amex's Platinum page said "You may be eligible to earn up to 150,000 points", and listed the possible Platinum offers as 100,000, 125,000 or 150,000 points. Amex shows each applicant their own number before they accept, so the figure you are offered can be lower than either top figure.
 
 | Where it was read | What it said | Read |
 |---|---|---|
-| Amex Platinum Card page, headline | as high as 175,000 Membership Rewards points after $12,000 in purchases in the first 6 months, with an $895 annual fee | December 23, 2026 |
+| Public offer, at Bonusfolio | as high as 175,000 Membership Rewards points after $12,000 in purchases in the first 6 months, with an $895 annual fee | January 1, 2027 |
 | Amex Platinum Card page, pre-qualify check | Up to 150,000 points; offers of 100,000, 125,000 or 150,000 | December 6, 2026 |
 | Amex referral page | As high as 175,000 points after $12,000 in 6 months | December 5, 2026 |
 
-If you have had the Platinum Card before, you may get no welcome offer at all: see [the once-per-lifetime rule](/amex-once-per-lifetime-welcome-offer-rule/). Whether the referral route or the public page shows more is compared on [Amex Platinum referral link vs public offer](/amex-platinum-referral-vs-public-offer/). Last read December 23, 2026: [the Amex Platinum welcome offer right now](/amex-platinum-welcome-offer-today/).
+If you have had the Platinum Card before, you may get no welcome offer at all: see [the once-per-lifetime rule](/amex-once-per-lifetime-welcome-offer-rule/). Whether the referral route or the public page shows more is compared on [Amex Platinum referral link vs public offer](/amex-platinum-referral-vs-public-offer/). Last read January 1, 2027: [the Amex Platinum welcome offer right now](/amex-platinum-welcome-offer-today/).
 
 ## Every credit, as of November 2026
 
@@ -124,6 +124,7 @@ No. It ended after June 30, 2026.
 
 ## Sources
 
+- [Bonusfolio: Amex welcome offers, read January 1, 2027](https://bonusfolio.com/amex-platinum-bonus/)
 - [American Express: Platinum Card](https://www.americanexpress.com/us/credit-cards/card/platinum/)
 - [Uber: the Uber One credit on Amex Platinum, with Amex's terms](https://www.uber.com/us/en/u/amex-uberone/)
 - [Travel Update: how soon the hotel credit posts, with the terms](https://travelupdate.com/amex-platinum-card-how-soon-does-the-hotel-credit-post-in-2026/)

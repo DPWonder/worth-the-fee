@@ -48,7 +48,7 @@ Read on December 5, 2026: the referral page this site links to carried a "View C
 
 | Card | Annual fee | Public offer | Through a referral link |
 |---|---|---|---|
-| Platinum Card | $895 | As high as 175,000 points after $12,000 in 6 months (December 23, 2026) | As high as 175,000 points after $12,000 in 6 months (December 5, 2026) |
+| Platinum Card | $895 | As high as 175,000 points after $12,000 in 6 months (January 1, 2027) | As high as 175,000 points after $12,000 in 6 months (December 5, 2026) |
 | Gold Card | $325 | As high as 100,000 points after $8,000 in 6 months (December 23, 2026) | As high as 100,000 points after $8,000 in 6 months (December 5, 2026) |
 | Blue Cash Preferred Card | $0 the first year, then $95 | As high as $300 after $3,000 in 6 months (December 23, 2026) | As high as $300 after $3,000 in 6 months (December 5, 2026) |
 | Blue Cash Everyday Card | None | As high as $200 after $2,000 in 6 months (December 23, 2026) | As high as $200 after $2,000 in 6 months (December 5, 2026) |
@@ -62,7 +62,7 @@ Read on December 5, 2026: the referral page this site links to carried a "View C
 | Marriott Bonvoy Bevy | $250 | 85,000 points after $5,000 in 6 months (December 23, 2026) | Not written down |
 | Marriott Bonvoy Brilliant | $650 | 100,000 points after $6,000 in 6 months (December 23, 2026) | Not written down |
 
-Read again on the referral side with the same amount: Gold Card on December 8, 2026; Blue Cash Preferred Card on December 9, 2026; Blue Cash Everyday Card on December 9, 2026; Platinum Card on December 16, 2026. The public offers were read on Amex's own pages (Platinum Card, Gold Card) and at AwardWallet (the other 11).
+Read again on the referral side with the same amount: Gold Card on December 8, 2026; Blue Cash Preferred Card on December 9, 2026; Blue Cash Everyday Card on December 9, 2026; Platinum Card on December 16, 2026. The public offers were read at Bonusfolio (Platinum Card), on Amex's own pages (Gold Card) and at AwardWallet (the other 11).
 
 The two sides were read on different days, so the table does not show which one is higher today. Look at both on one day: the list behind the link, and Amex's public page for the card you want. Each "as high as" is the top of a range, and Amex shows an applicant their own offer before they accept.
 
@@ -106,6 +106,7 @@ Yes. If you are approved through their link, they can earn a referral bonus, up 
 
 ## Sources
 
+- [Bonusfolio: Amex welcome offers, read January 1, 2027](https://bonusfolio.com/amex-platinum-bonus/)
 - [American Express: Refer a Friend](https://www.americanexpress.com/en-us/referral)
 - [One Mile at a Time: Amex Platinum welcome offer](https://onemileatatime.com/reviews/credit-cards/american-express/amex-platinum-card-bonus/)
 - [The Points Guy: Amex Platinum review](https://thepointsguy.com/credit-cards/reviews/amex-platinum-review/)

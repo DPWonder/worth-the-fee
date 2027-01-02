@@ -18,7 +18,7 @@ This page is information, not financial advice. The button on this page is this 
 
 Each 175,000 in this table was worded "as high as" and asked for $12,000 in the first 6 months; where a page gave the annual fee, it was $895. The pre-qualify check named no spending; on December 7 and 21 it listed 100,000, 125,000 or 150,000 points as the possible offers.
 
-| Read in 2026 | {{amexsrc:platinum|Amex page|Where}} | Offer |
+| {{amexsrc:platinum|Read in 2026|Read (2026 if no year)}} | {{amexsrc:platinum|Amex page|Where}} | Offer |
 |---|---|---|
 {{amexpub:newrows}}| December 22, 1:11 PM PT | Public page, signed out | 175,000 points |
 | December 21 | Pre-qualify check | Up to 150,000 points |

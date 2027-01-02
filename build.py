@@ -6624,7 +6624,7 @@ def build():
         # One dated link line, no button. Undo: PLAT_HUB_LINK = False.
         if PLAT_HUB_LINK and key in ("chase", "amexcards"):
             hubnote += (f'<p class="hubnote">{"Weighing a Sapphire card against the Amex Platinum? " if key == "chase" else ""}'
-                        f'{amex_tokens("The Amex Platinum offer, read {{amexpub:platinumday}} on the public card page: {{amexpub:platinum}}.")} Amex shows you your own offer first. '
+                        f'{amex_tokens("The Amex Platinum offer, read {{amexpub:platinumday}} {{amexsrc:platinum|on the public card page|at SOURCE}}: {{amexpub:platinum}}.")} Amex shows you your own offer first. '
                         f'<a href="{BASE}amex-platinum-referral-link-december-2026/">Amex Platinum referral link against the public offer</a></p>')
         # the join block stands above the daily pages, its paragraph for people who are members already below them
         join, line, member = (mini_cta(["rakuten"]) if key == "rakuten" and RK_FIRST else mini_cta(["capitaloneshopping", "befrugal"]) if key == "more" and MORE_FIRST

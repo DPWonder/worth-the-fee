@@ -57,7 +57,7 @@ Guides report that Amex's terms can withhold a welcome offer from a person who h
 - Anyone who would not keep the card at $325 a year without the welcome offer.
 - Anyone for whom a hard inquiry would matter soon, such as before a mortgage application.
 
-The Gold Card beside the Platinum Card is on [Platinum or Gold](/amex-platinum-vs-gold-which-fits/), and the Platinum link itself is on [the Amex Platinum referral link in December 2026](/amex-platinum-referral-link-december-2026/).
+The Gold Card beside the Platinum Card is on [Platinum or Gold](/amex-platinum-vs-gold-which-fits/), and the Platinum link itself is on [the Amex Platinum referral link in January 2027](/amex-platinum-referral-link-december-2026/).
 
 ## Quick answers
 

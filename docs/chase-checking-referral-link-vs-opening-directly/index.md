@@ -99,7 +99,7 @@ A paycheck of $500 or more landing by direct deposit each month would both earn 
 - You cannot route a paycheck or benefits by direct deposit and want Total Checking. Zelle and transfers you make yourself do not count.
 - You would not meet a fee waiver after the bonus posts. The fee keeps running after the bonus has been paid.
 
-Chase's card offers are a separate program with their own links: [Sapphire referral vs public offer](/chase-sapphire-referral-vs-public-offer/). The same comparison for cash back programs: [Capital One Shopping referral link or signing up directly](/capital-one-shopping-referral-link-vs-signing-up-directly/) and [the Rakuten referral link or signing up directly](/rakuten-referral-link-vs-signing-up-directly/). For card welcome offers read the same way: [the Amex Platinum referral link in December 2026](/amex-platinum-referral-link-december-2026/).
+Chase's card offers are a separate program with their own links: [Sapphire referral vs public offer](/chase-sapphire-referral-vs-public-offer/). The same comparison for cash back programs: [Capital One Shopping referral link or signing up directly](/capital-one-shopping-referral-link-vs-signing-up-directly/) and [the Rakuten referral link or signing up directly](/rakuten-referral-link-vs-signing-up-directly/). For card welcome offers read the same way: [the Amex Platinum referral link in January 2027](/amex-platinum-referral-link-december-2026/).
 
 ## Quick answers
 
