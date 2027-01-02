@@ -124,12 +124,17 @@ NOT_PAID = {
 }
 
 
+# Where the store's terms name what DOES earn, that half stands first (2027-01-01, 10:36 PM: a reader with bedding, curtains and a bath mat read only "household essentials ... earn nothing" and left)
+EARNS = {"Target": "clothing, beauty, baby gear, furniture, kitchen, bath and home decor"}
+
+
 def up(store, nots):
     """The line above the button, or "" where nothing ordinary is excluded or the stored terms no longer say it. nots = the full sentence under the button."""
-    what, said = NOT_PAID.get(store, ""), html.unescape(nots).lower()
-    if not what or not all(w in said for w in re.findall(r"[a-z0-9&+-]{3,}", what.lower()) if w not in ("and", "the", "such")):
+    what, good, said = NOT_PAID.get(store, ""), EARNS.get(store, ""), html.unescape(nots).lower()
+    if not what or not all(w in said for w in re.findall(r"[a-z0-9&+-]{3,}", (what + " " + good).lower()) if w not in ("and", "the", "such")):
         return ""
-    return f" <strong>At {html.escape(store)}, {html.escape(what)} {'earns nothing and brings' if what == 'jewelry' else 'earn nothing and bring'} no bonus.</strong>"
+    return (f" <strong>At {html.escape(store)}, {html.escape(good) + ' earn; ' if good else ''}{html.escape(what)} "
+            f"{'earns nothing and brings' if what == 'jewelry' else 'earn nothing and bring'} no bonus.</strong>")
 
 
 def ready(b, s):
