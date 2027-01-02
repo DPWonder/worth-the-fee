@@ -42,5 +42,10 @@ if(W.IntersectionObserver){var io=new IntersectionObserver(function(v){if(v.some
 D.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest('a[data-go="rakuten"]');if(!a)return;var t=Date.now(),y=spot(a);
 try{sessionStorage.setItem(K,JSON.stringify([t,location.pathname,y]))}catch(z){}
 if(fine()&&!D.querySelector("script[data-same-tab]")){a.target="_blank";a.rel="sponsored nofollow noopener";setTimeout(function(){show(near(y,a),t)},400)}},true);
+var tz="";try{tz=Intl.DateTimeFormat().resolvedOptions().timeZone||""}catch(z){}
+if(/^America\/(Toronto|Montreal|Vancouver|Edmonton|Winnipeg|Halifax|Regina|St_Johns|Moncton|Glace_Bay|Goose_Bay|Thunder_Bay|Swift_Current|Creston|Dawson_Creek|Fort_Nelson|Whitehorse|Yellowknife|Iqaluit)$/.test(tz)&&/rakuten|cash-back/.test(location.pathname)){var h1=D.querySelector("main h1");
+if(h1){var ca=el("p");ca.id="from-canada";ca.style.cssText="border:2px solid var(--line);border-radius:12px;padding:12px 16px;margin:14px 0;font-size:16px;line-height:1.5";ca.appendChild(el("strong","Reading from Canada? "));
+ca.appendChild(D.createTextNode("The rates on this page are read on the US sites, and Rakuten's "+O.bonus+" bonus is for people in the 50 states or D.C. Canada has a Rakuten site of its own, rakuten.ca. We do not read its rates and have no link there."));
+var mt=h1.nextElementSibling;(mt&&mt.matches("p.meta")?mt:h1).insertAdjacentElement("afterend",ca)}}
 W.addEventListener("pageshow",function(){var v;try{v=JSON.parse(sessionStorage.getItem(K))}catch(z){}if(!v||v[1]!==location.pathname)return;var a=near(v[2]);if(a)show(a,v[0])});
 })();

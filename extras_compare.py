@@ -359,6 +359,16 @@ def _join_strip(b, store, rates, keys):
     if not any(re.search(r"\d", str(v or "")) for v in rates.values()):
         return (f'<p class="minicta"><span>No site read that day showed a reward at {e(store)}, so joining one earns nothing on a {e(store)} order. '
                 f'The new-member offers at the foot of this page are for orders at other stores.</span></p>')
+    # 2027-01-01: somebody came from ChatGPT to the page for Apple, read "2% at Rakuten" and left; that a new iPhone earns nothing stood nowhere on it. At the stores whose usual
+    # order brings nothing or not at once (extras_tools.py NOT_FIRST) the catch stands at the buttons, and a site that pays nothing there has no button beside it.
+    import extras_tools
+    note = b.earns_nothing(store) if store in extras_tools.NOT_FIRST else ""
+    if note:
+        keys = [k for k in keys if rates.get(k, "") != "None"]
+        sl = b.page_slug(store)
+        link = f' <a href="{b.BASE}{sl}/">What earns and what does not</a>.' if sl and (b.OUT / sl / "index.html").exists() else ""
+        return (f'<p class="minicta"><span><strong>Before you join for this order:</strong> through Rakuten, {e(note)}. What earns nothing does not bring its new-member bonus either.{link}</span> '
+                f'{_buttons(b, keys)}</p>')
     return (f'<p class="minicta"><span>Join the site you want to use before you shop; each box below gives its new-member offer as read.</span> '
             f'{_buttons(b, keys)}</p>')
 
