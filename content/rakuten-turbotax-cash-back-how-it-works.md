@@ -35,7 +35,7 @@ The order of steps: join first, collect every form, then click, pay and file in 
 
 ## H&R Block: from nothing in December to a rate in January
 
-Rakuten showed no cash back at H&R Block on any of the 30 mornings this site read in December 2026. On January 1, 2027 it stood at 2% in the morning and at up to 5% at 2:07 PM: 5% on what Rakuten calls DIY, 2% on software downloads. BeFrugal showed none that morning.
+Rakuten showed no cash back at H&R Block on any of the 30 mornings this site read in December 2026. On January 1, 2027 it stood at 2% in the morning and at up to 5% at 2:07 PM: 5% on what Rakuten calls DIY, 2% on software downloads. BeFrugal showed none that morning. On January 2 it paid new H&R Block customers who file on their own 8% on a first order there, then 3%; earlier customers and downloads 2.66%, then 1%. New to both, file through BeFrugal; otherwise Rakuten's 5% is higher.
 
 Rakuten's terms there, read the same day, ask you to click before you file and name no number of days. These earn nothing: free products, returns for earlier years, appointments and products at an office, Tax Pro, the expat service, Worry-Free Audit Support and refund anticipation checks. They also leave out "H&R Block At Home" without saying which program that is, so after buying a download look for the pending amount in your account.
 

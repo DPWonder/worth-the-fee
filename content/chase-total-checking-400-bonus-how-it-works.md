@@ -11,7 +11,7 @@ On December 3, 2026, Chase's referral page offered $400 to a new Chase Total Che
 
 This page is information, not financial advice, and not tax advice. The button on this page is this site's own refer-a-friend link. If you open an eligible account through it, the person who runs this site gets $50 from Chase, up to $500 a year.
 
-If $2,500 or more of your pay will reach the account within 90 days, Chase's own page pays more than this link: $425, $600 or $900, read January 1, 2027{{until:2027-01-27|, for accounts opened by January 27, 2027|, an offer that ended on January 27, 2027}}. The amounts are in [this table](/chase-checking-referral-link-vs-opening-directly/).
+If $2,500 or more of your pay will reach the account within 90 days, Chase's own page pays more on Total Checking than this link's $400: $425, $600 or $900, read January 1, 2027{{until:2027-01-27|, for accounts opened by January 27, 2027|, an offer that ended on January 27, 2027}}. The amounts are in [this table](/chase-checking-referral-link-vs-opening-directly/).
 
 ## The steps, as Chase's terms set them out
 

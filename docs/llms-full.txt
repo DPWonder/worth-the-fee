@@ -4001,7 +4001,7 @@ Publisher: Worth the Fee (independent; some pages end with a disclosed referral 
 
 No, not on December 8, 2026: read on Amex's own pages a minute apart (referral card list 7:27 AM PT, public Gold Card page 7:28 AM PT), both said "as high as 100,000" Membership Rewards points after $8,000 of purchases in the first 6 months, with a $325 annual fee. Neither route is higher. Amex shows each applicant their own number before they accept the card, so the 100,000 is the top of a range on both routes, not a promise. The same figures were read on December 5 and December 6, 2026.
 
-The public offer was read again on January 1, 2027, at Bonusfolio, and is the same. The referral side has not been read since December 8, so if the page behind a referral link shows you another number, that one is newer than ours.
+Bonusfolio, a site about card bonuses, checked the public offer on January 1, 2027: the same. The referral side has not been read since December 8, so if the page behind a referral link shows you another number, that one is newer than ours.
 
 This page is information, not financial advice. The button on this page is this site's own refer-a-friend link. If you are approved, the person who runs this site earns Membership Rewards points from Amex. The link opens Amex's referral page for the Platinum Card; the Gold Card is reached from there, as set out below.
 
@@ -4062,7 +4062,7 @@ The Gold Card beside the Platinum Card is on [Platinum or Gold](/amex-platinum-v
 No. On December 8, 2026 (7:27 and 7:28 AM PT) both routes said as high as 100,000 points after $8,000 in 6 months with a $325 fee, and Amex sets each applicant's number. Use whichever route shows you the higher number before you accept.
 
 **What is the Amex Gold referral offer right now?**
-Bonusfolio, read January 1, 2027: as high as 100,000 Membership Rewards points after $8,000 in purchases in the first 6 months, with a $325 annual fee. The referral card list said as high as 100,000 points after $8,000 in 6 months when last read, on December 8, 2026, a minute before the public page said the same.
+When last read, on December 8, 2026, the referral card list said as high as 100,000 points after $8,000 in 6 months, and a minute later the public page said the same. The public offer since then (Bonusfolio, January 1, 2027): as high as 100,000 Membership Rewards points after $8,000 in purchases in the first 6 months, with a $325 annual fee.
 
 **Is there an Amex Gold referral link?**
 Yes. A member's referral link leads to a list of cards with referral offers, and the Gold Card was on it on December 8, 2026.
@@ -11001,17 +11001,17 @@ Publisher: Worth the Fee (independent; some pages end with a disclosed referral 
 
 A Chase checking referral link read on December 10, 2026 showed three new-customer bonuses: $175 on Chase Secure Banking after 10 qualifying transactions in 90 days, $400 on Chase Total Checking after $1,000 of direct deposits within 90 days, and $650 on Chase Premier Plus Checking after $15,000 of new money held for 90 days. Chase's public offer page for Total Checking, read on January 1, 2027, showed the same $400 after $1,000 of direct deposits within 90 days.
 
-The other two amounts are public as well: $650 for Premier Plus on [Chase's own offer page](https://www.chase.com/personal/offers/chase-premier-plus-checking-account-offer), read January 2, 2027, and $175 for Secure Banking at [The Bonus Stack](https://thebonusstack.com/bonuses/chase-secure-banking), a list of bank bonuses that last verified it on January 1, 2027. The referral page itself has not been read since December 10, 2026, so look at the amount it shows you before you open an account.
+The other two amounts are public as well: $650 for Premier Plus on [Chase's own offer page](https://www.chase.com/personal/offers/chase-premier-plus-checking-account-offer), and $175 for Secure Banking on [Chase's page for that account](https://www.chase.com/personal/offers/chase-secure-banking-starter-account-offer), both read January 2, 2027. The referral page itself has not been read since December 10, 2026, so look at the amount it shows you before you open an account.
 
 This page is information, not financial advice. The button on this page is this site's own refer-a-friend link. If you open an eligible account through it, the person who runs this site gets $50 from Chase, up to $500 a year. That money comes from Chase and does not reduce your bonus.
 
-If $2,500 or more of your pay will reach the account within 90 days, Chase's own page pays more than this link: $425, $600 or $900, read January 1, 2027, for accounts opened by January 27, 2027. The amounts are in [this table](/chase-checking-referral-link-vs-opening-directly/).
+If $2,500 or more of your pay will reach the account within 90 days, Chase's own page pays more on Total Checking than this link's $400: $425, $600 or $900, read January 1, 2027, for accounts opened by January 27, 2027. The amounts are in [this table](/chase-checking-referral-link-vs-opening-directly/).
 
 ## The three offers as read
 
 | Account | Bonus | What you have to do | Monthly fee | Read |
 |---|---|---|---|---|
-| Chase Secure Banking | $175 | Open the account and make at least 10 qualifying transactions within 90 days of enrolling in the offer (it was 60 days on December 3, 2026) | $4.95, or $0 with $250+ of qualifying electronic deposits in the statement period, or an owner aged 17 to 24 | December 3, 2026 |
+| Chase Secure Banking | $175 | Open the account and make at least 10 qualifying transactions within 90 days of enrolling in the offer (it was 60 days on December 3, 2026) | $4.95, or $0 with $250+ of qualifying electronic deposits in the statement period, or an owner aged 17 to 24 | December 10, 2026 (the 90 days); the rest December 3, 2026 |
 | Chase Total Checking | $400 | Open the account and receive direct deposits totaling $1,000 or more within 90 days of enrolling | $15, or $0 with any one of: $500+ of qualifying electronic deposits, a $1,500+ balance at the start of each day, a $5,000+ average balance across linked Chase deposits and investments, or a linked qualifying checking account | December 3, 2026 |
 | Chase Premier Plus Checking | $650 | Deposit $15,000 or more in new money within 30 days of enrolling, and keep at least $15,000 for 90 days | $25, or $0 with a $15,000+ average balance across qualifying accounts, a linked qualifying checking account or mortgage, or an owner who is a current servicemember or veteran | December 3, 2026 |
 
@@ -11036,7 +11036,7 @@ Re-read on December 8 and December 10, 2026: the same three amounts, and the Sec
 ## Who should skip it
 
 - Anyone who has a Chase checking account open now, or has had a checking bonus from Chase within the last two years.
-- Anyone who cannot move at least $1,000 of paycheck or benefit deposits to the new account within 90 days (for the $400), or keep $15,000 there for 90 days (for the $650).
+- Anyone who cannot move at least $1,000 of paycheck or benefit deposits to the new account within 90 days (for the $400), or keep $15,000 there for 90 days (for the $650). The $175 on Secure Banking asks for neither, only for 10 transactions.
 - Anyone who would pay the monthly fee because they will not meet a waiver condition; a $15 fee for a few months takes back part of the bonus.
 - Anyone who would rather not have a bonus counted as taxable interest this year or next.
 
@@ -11059,6 +11059,7 @@ Chase says it deposits the bonus into the new account within 15 days after you m
 - [Chase: Total Checking account page](https://www.chase.com/personal/checking/total-checking)
 - [Chase: Premier Plus Checking bonus offer, read January 2, 2027](https://www.chase.com/personal/offers/chase-premier-plus-checking-account-offer)
 - [The Bonus Stack: Chase Secure Banking $175 bonus, read January 2, 2027](https://thebonusstack.com/bonuses/chase-secure-banking)
+- [Chase: Secure Banking bonus offer, read January 2, 2027](https://www.chase.com/personal/offers/chase-secure-banking-starter-account-offer)
 - [IRS: About Form 1099-INT](https://www.irs.gov/forms-pubs/about-form-1099-int)
 
 ---
@@ -11097,8 +11098,8 @@ Both pages were opened the same morning in a signed-out browser.
 | | Through a member's referral link | Chase's public offer page, no link |
 |---|---|---|
 | Chase Total Checking | $400 after $1,000 of direct deposits within 90 days | $400 after $1,000 of direct deposits within 90 days |
-| Chase Secure Banking | $175 after 10 qualifying transactions within 90 days | Not shown on that page |
-| Chase Premier Plus Checking | $650 after $15,000 of new money within 30 days, held 90 days | Not shown on that page |
+| Chase Secure Banking | $175 after 10 qualifying transactions within 90 days | Not on that page; the same $175 is on a page of its own |
+| Chase Premier Plus Checking | $650 after $15,000 of new money within 30 days, held 90 days | Not on that page; the same $650 is on a page of its own |
 | End date shown | None shown | Open an account by January 27, 2027 |
 | How the offer is applied | Choose an account on the page | Offer code applied when you choose "Open an account," or emailed to take to a branch |
 | Paid | Within 15 days after the requirements are met | Within 15 days after the requirements are met |
@@ -11154,8 +11155,8 @@ A paycheck of $500 or more landing by direct deposit each month would both earn 
 
 - **Total Checking, $2,500 or more of pay in 90 days:** Chase's page for larger deposits, in the table above.
 - **Total Checking, less than that:** the referral link and Chase's $400 page paid the same $400 on the same terms when read on December 8, 2026. The public page has a stated end date of January 27, 2027; the referral page showed none.
-- **No regular direct deposit:** only the referral page showed the $175 Secure Banking offer, which asks for transactions instead of a paycheck.
-- **$15,000 to move:** only the referral page showed the $650 Premier Plus offer.
+- **No regular direct deposit:** the $175 on Secure Banking, which asks for transactions instead of a paycheck. It is on the referral page and on [Chase's own page for that account](https://www.chase.com/personal/offers/chase-secure-banking-starter-account-offer), read January 2, 2027.
+- **$15,000 to move:** the $650 on Premier Plus. It is on the referral page and on [Chase's own page for that account](https://www.chase.com/personal/offers/chase-premier-plus-checking-account-offer), read January 2, 2027.
 
 ## Who should skip it
 
@@ -11172,7 +11173,7 @@ Chase's card offers are a separate program with their own links: [Sapphire refer
 No. On December 8, 2026 a referral link and Chase's $400 page paid the same. Read on January 1, 2027, another Chase page paid more for larger deposits: $425, $600 or $900 for $2,500, $5,000 or $10,000 of direct deposits within 90 days, without a savings account.
 
 **What does the Chase referral page offer that the public page did not?**
-On December 8, 2026 it also listed $175 on Secure Banking after 10 transactions in 90 days, and $650 on Premier Plus Checking after $15,000 of new money held 90 days.
+On December 8, 2026 it also listed $175 on Secure Banking after 10 transactions in 90 days, and $650 on Premier Plus Checking after $15,000 of new money held 90 days. Both are on public pages of Chase's too, read January 2, 2027.
 
 **When does Chase's public $400 checking offer end?**
 The public offer page read December 8, 2026 said to open an account by January 27, 2027. The referral page showed no end date. Read again on January 1, 2027, Chase's page still offered $400 for direct deposits totaling $1,000 or more within 90 days.
@@ -11183,6 +11184,8 @@ The public offer page read December 8, 2026 said to open an account by January 2
 - [Chase: $400 Total Checking public offer page](https://www.chase.com/personal/offers/chase-total-checking-account-offer)
 - [Chase: Total Checking, bonus by the total of direct deposits](https://www.chase.com/personal/offers/checking-tier)
 - [Chase: checking and savings together](https://www.chase.com/personal/offers/checking-and-savings)
+- [Chase: Premier Plus Checking bonus offer, read January 2, 2027](https://www.chase.com/personal/offers/chase-premier-plus-checking-account-offer)
+- [Chase: Secure Banking bonus offer, read January 2, 2027](https://www.chase.com/personal/offers/chase-secure-banking-starter-account-offer)
 - [Chase: Total Checking product page](https://www.chase.com/personal/checking/total-checking)
 
 ---
@@ -15202,7 +15205,7 @@ On December 3, 2026, Chase's referral page offered $400 to a new Chase Total Che
 
 This page is information, not financial advice, and not tax advice. The button on this page is this site's own refer-a-friend link. If you open an eligible account through it, the person who runs this site gets $50 from Chase, up to $500 a year.
 
-If $2,500 or more of your pay will reach the account within 90 days, Chase's own page pays more than this link: $425, $600 or $900, read January 1, 2027, for accounts opened by January 27, 2027. The amounts are in [this table](/chase-checking-referral-link-vs-opening-directly/).
+If $2,500 or more of your pay will reach the account within 90 days, Chase's own page pays more on Total Checking than this link's $400: $425, $600 or $900, read January 1, 2027, for accounts opened by January 27, 2027. The amounts are in [this table](/chase-checking-referral-link-vs-opening-directly/).
 
 ## The steps, as Chase's terms set them out
 
@@ -36823,7 +36826,7 @@ The order of steps: join first, collect every form, then click, pay and file in 
 
 ## H&R Block: from nothing in December to a rate in January
 
-Rakuten showed no cash back at H&R Block on any of the 30 mornings this site read in December 2026. On January 1, 2027 it stood at 2% in the morning and at up to 5% at 2:07 PM: 5% on what Rakuten calls DIY, 2% on software downloads. BeFrugal showed none that morning.
+Rakuten showed no cash back at H&R Block on any of the 30 mornings this site read in December 2026. On January 1, 2027 it stood at 2% in the morning and at up to 5% at 2:07 PM: 5% on what Rakuten calls DIY, 2% on software downloads. BeFrugal showed none that morning. On January 2 it paid new H&R Block customers who file on their own 8% on a first order there, then 3%; earlier customers and downloads 2.66%, then 1%. New to both, file through BeFrugal; otherwise Rakuten's 5% is higher.
 
 Rakuten's terms there, read the same day, ask you to click before you file and name no number of days. These earn nothing: free products, returns for earlier years, appointments and products at an office, Tax Pro, the expat service, Worry-Free Audit Support and refund anticipation checks. They also leave out "H&R Block At Home" without saying which program that is, so after buying a download look for the pending amount in your account.
 

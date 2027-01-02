@@ -32,8 +32,8 @@ Both pages were opened the same morning in a signed-out browser.
 | | Through a member's referral link | Chase's public offer page, no link |
 |---|---|---|
 | Chase Total Checking | $400 after $1,000 of direct deposits within 90 days | $400 after $1,000 of direct deposits within 90 days |
-| Chase Secure Banking | $175 after 10 qualifying transactions within 90 days | Not shown on that page |
-| Chase Premier Plus Checking | $650 after $15,000 of new money within 30 days, held 90 days | Not shown on that page |
+| Chase Secure Banking | $175 after 10 qualifying transactions within 90 days | Not on that page; the same $175 is on a page of its own |
+| Chase Premier Plus Checking | $650 after $15,000 of new money within 30 days, held 90 days | Not on that page; the same $650 is on a page of its own |
 | End date shown | None shown | Open an account by January 27, 2027 |
 | How the offer is applied | Choose an account on the page | Offer code applied when you choose "Open an account," or emailed to take to a branch |
 | Paid | Within 15 days after the requirements are met | Within 15 days after the requirements are met |
@@ -89,8 +89,8 @@ A paycheck of $500 or more landing by direct deposit each month would both earn 
 
 - **Total Checking, $2,500 or more of pay in 90 days:** Chase's page for larger deposits, in the table above.
 - **Total Checking, less than that:** the referral link and Chase's $400 page paid the same $400 on the same terms when read on December 8, 2026. The public page has a stated end date of January 27, 2027; the referral page showed none.
-- **No regular direct deposit:** only the referral page showed the $175 Secure Banking offer, which asks for transactions instead of a paycheck.
-- **$15,000 to move:** only the referral page showed the $650 Premier Plus offer.
+- **No regular direct deposit:** the $175 on Secure Banking, which asks for transactions instead of a paycheck. It is on the referral page and on [Chase's own page for that account](https://www.chase.com/personal/offers/chase-secure-banking-starter-account-offer), read January 2, 2027.
+- **$15,000 to move:** the $650 on Premier Plus. It is on the referral page and on [Chase's own page for that account](https://www.chase.com/personal/offers/chase-premier-plus-checking-account-offer), read January 2, 2027.
 
 ## Who should skip it
 
@@ -107,7 +107,7 @@ Chase's card offers are a separate program with their own links: [Sapphire refer
 No. On December 8, 2026 a referral link and Chase's $400 page paid the same. Read on January 1, 2027, another Chase page paid more for larger deposits: $425, $600 or $900 for $2,500, $5,000 or $10,000 of direct deposits within 90 days, without a savings account.
 
 **What does the Chase referral page offer that the public page did not?**
-On December 8, 2026 it also listed $175 on Secure Banking after 10 transactions in 90 days, and $650 on Premier Plus Checking after $15,000 of new money held 90 days.
+On December 8, 2026 it also listed $175 on Secure Banking after 10 transactions in 90 days, and $650 on Premier Plus Checking after $15,000 of new money held 90 days. Both are on public pages of Chase's too, read January 2, 2027.
 
 **When does Chase's public $400 checking offer end?**
 The public offer page read December 8, 2026 said to open an account by January 27, 2027. The referral page showed no end date. Read again on January 1, 2027, Chase's page still offered $400 for direct deposits totaling $1,000 or more within 90 days.
@@ -118,4 +118,6 @@ The public offer page read December 8, 2026 said to open an account by January 2
 - [Chase: $400 Total Checking public offer page](https://www.chase.com/personal/offers/chase-total-checking-account-offer)
 - [Chase: Total Checking, bonus by the total of direct deposits](https://www.chase.com/personal/offers/checking-tier)
 - [Chase: checking and savings together](https://www.chase.com/personal/offers/checking-and-savings)
+- [Chase: Premier Plus Checking bonus offer, read January 2, 2027](https://www.chase.com/personal/offers/chase-premier-plus-checking-account-offer)
+- [Chase: Secure Banking bonus offer, read January 2, 2027](https://www.chase.com/personal/offers/chase-secure-banking-starter-account-offer)
 - [Chase: Total Checking product page](https://www.chase.com/personal/checking/total-checking)

@@ -7,17 +7,17 @@ Publisher: Worth the Fee (independent; some pages end with a disclosed referral 
 
 A Chase checking referral link read on December 10, 2026 showed three new-customer bonuses: $175 on Chase Secure Banking after 10 qualifying transactions in 90 days, $400 on Chase Total Checking after $1,000 of direct deposits within 90 days, and $650 on Chase Premier Plus Checking after $15,000 of new money held for 90 days. Chase's public offer page for Total Checking, read on January 1, 2027, showed the same $400 after $1,000 of direct deposits within 90 days.
 
-The other two amounts are public as well: $650 for Premier Plus on [Chase's own offer page](https://www.chase.com/personal/offers/chase-premier-plus-checking-account-offer), read January 2, 2027, and $175 for Secure Banking at [The Bonus Stack](https://thebonusstack.com/bonuses/chase-secure-banking), a list of bank bonuses that last verified it on January 1, 2027. The referral page itself has not been read since December 10, 2026, so look at the amount it shows you before you open an account.
+The other two amounts are public as well: $650 for Premier Plus on [Chase's own offer page](https://www.chase.com/personal/offers/chase-premier-plus-checking-account-offer), and $175 for Secure Banking on [Chase's page for that account](https://www.chase.com/personal/offers/chase-secure-banking-starter-account-offer), both read January 2, 2027. The referral page itself has not been read since December 10, 2026, so look at the amount it shows you before you open an account.
 
 This page is information, not financial advice. The button on this page is this site's own refer-a-friend link. If you open an eligible account through it, the person who runs this site gets $50 from Chase, up to $500 a year. That money comes from Chase and does not reduce your bonus.
 
-If $2,500 or more of your pay will reach the account within 90 days, Chase's own page pays more than this link: $425, $600 or $900, read January 1, 2027, for accounts opened by January 27, 2027. The amounts are in [this table](/chase-checking-referral-link-vs-opening-directly/).
+If $2,500 or more of your pay will reach the account within 90 days, Chase's own page pays more on Total Checking than this link's $400: $425, $600 or $900, read January 1, 2027, for accounts opened by January 27, 2027. The amounts are in [this table](/chase-checking-referral-link-vs-opening-directly/).
 
 ## The three offers as read
 
 | Account | Bonus | What you have to do | Monthly fee | Read |
 |---|---|---|---|---|
-| Chase Secure Banking | $175 | Open the account and make at least 10 qualifying transactions within 90 days of enrolling in the offer (it was 60 days on December 3, 2026) | $4.95, or $0 with $250+ of qualifying electronic deposits in the statement period, or an owner aged 17 to 24 | December 3, 2026 |
+| Chase Secure Banking | $175 | Open the account and make at least 10 qualifying transactions within 90 days of enrolling in the offer (it was 60 days on December 3, 2026) | $4.95, or $0 with $250+ of qualifying electronic deposits in the statement period, or an owner aged 17 to 24 | December 10, 2026 (the 90 days); the rest December 3, 2026 |
 | Chase Total Checking | $400 | Open the account and receive direct deposits totaling $1,000 or more within 90 days of enrolling | $15, or $0 with any one of: $500+ of qualifying electronic deposits, a $1,500+ balance at the start of each day, a $5,000+ average balance across linked Chase deposits and investments, or a linked qualifying checking account | December 3, 2026 |
 | Chase Premier Plus Checking | $650 | Deposit $15,000 or more in new money within 30 days of enrolling, and keep at least $15,000 for 90 days | $25, or $0 with a $15,000+ average balance across qualifying accounts, a linked qualifying checking account or mortgage, or an owner who is a current servicemember or veteran | December 3, 2026 |
 
@@ -42,7 +42,7 @@ Re-read on December 8 and December 10, 2026: the same three amounts, and the Sec
 ## Who should skip it
 
 - Anyone who has a Chase checking account open now, or has had a checking bonus from Chase within the last two years.
-- Anyone who cannot move at least $1,000 of paycheck or benefit deposits to the new account within 90 days (for the $400), or keep $15,000 there for 90 days (for the $650).
+- Anyone who cannot move at least $1,000 of paycheck or benefit deposits to the new account within 90 days (for the $400), or keep $15,000 there for 90 days (for the $650). The $175 on Secure Banking asks for neither, only for 10 transactions.
 - Anyone who would pay the monthly fee because they will not meet a waiver condition; a $15 fee for a few months takes back part of the bonus.
 - Anyone who would rather not have a bonus counted as taxable interest this year or next.
 
@@ -65,4 +65,5 @@ Chase says it deposits the bonus into the new account within 15 days after you m
 - [Chase: Total Checking account page](https://www.chase.com/personal/checking/total-checking)
 - [Chase: Premier Plus Checking bonus offer, read January 2, 2027](https://www.chase.com/personal/offers/chase-premier-plus-checking-account-offer)
 - [The Bonus Stack: Chase Secure Banking $175 bonus, read January 2, 2027](https://thebonusstack.com/bonuses/chase-secure-banking)
+- [Chase: Secure Banking bonus offer, read January 2, 2027](https://www.chase.com/personal/offers/chase-secure-banking-starter-account-offer)
 - [IRS: About Form 1099-INT](https://www.irs.gov/forms-pubs/about-form-1099-int)
