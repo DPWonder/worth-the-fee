@@ -170,7 +170,7 @@ def place():
             m = a and CTA.search(page, a.end())
         if pos not in USE or not m or "a.parentNode.insertBefore(q,a)" in page or 'data-go="capitaloneshopping"' in m.group(0):
             return
-        (b.OUT / slug / "index.html").write_text(page[:m.end()] + so.fit(slug, script) + page[m.end():])
+        (b.OUT / slug / "index.html").write_text(page[:m.end()] + script + page[m.end():])
         done[pos].append(slug)
 
     bf_same = terms_said(list(csv.DictReader((b.ROOT / "research" / "program-offers.csv").open())))
@@ -179,6 +179,8 @@ def place():
     text = lambda p: re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", re.sub(r"<(script|style).*?</\1>", "", p, flags=re.S))))
 
     two = so.ready(b, s)
+    terms = {r["store"]: r["short"].strip().rstrip(".") for r in csv.DictReader((b.ROOT / "research" / "store-terms.csv").open()) if r["short"].strip()}
+    nots = lambda name: so._not(name, text(read(own[name])), terms) if name in own else ""   # what earns nothing there: until January 1, 2027 it stood only on the store's own page
     for slug, what in KINDS.items():
         lead = f"{'Shopping' if what.startswith('at ') else 'Buying'} {what} and new to Rakuten?"
         eg = EXAMPLE.get(slug, "")
@@ -187,8 +189,8 @@ def place():
                 rate, e = b._pct(stores[eg][3]), html.escape(eg)
                 up = "up to " if stores[eg][3].lower().startswith("up") else ""
                 put(slug, "kind", box("sum", f"<strong>New to Rakuten? $100 of qualifying items at {e}, for example, brings back:</strong>" + so.LINE % (up + so._usd(50 + rate), "if you join through this link")
-                                      + so.LINE % (up + so._usd(10 + rate), "on Rakuten's own store page ($10 bonus)") + f"Rakuten pays a $50 bonus on top of {_low(stores[eg][3])} cash back there (read {day}); you need {s['spend']} of qualifying purchases within {s['window']}{so.ALONE}. {OURS}",
-                                      f"{MIND.get(slug, '')}Join first, open the store from Rakuten, {so.CART}"))
+                                      + so.LINE % (up + so._usd(10 + rate), so.ALONE) + f"Rakuten pays a $50 bonus on top of {_low(stores[eg][3])} cash back there (read {day}); you need {s['spend']} of qualifying purchases within {s['window']}.{so.up(eg, nots(eg))} {OURS}",
+                                      so.then("the store", s, MIND.get(slug, "") + nots(eg))))
             else:
                 put(slug, "kind", box("sum", *so.any_store("New to Rakuten?", s, MIND.get(slug, ""))))
             continue
@@ -232,17 +234,17 @@ def place():
             if two and f.parent.name not in OLD_WORDS and theirs < 50 + _pct(rk):
                 up, r = "up to " if rk.lower().startswith("up") else "", _pct(rk)
                 put(f.parent.name, "compare", box("sum", f"<strong>New to both sites? $100 of qualifying items at {n} brings back:</strong>".replace("both sites", "both sites" if theirs else "Rakuten")
-                    + so.LINE % (up + so._usd(50 + r), "at Rakuten if you join through this link") + so.LINE % (up + so._usd(10 + r), "at Rakuten if you join on its store page")
+                    + so.LINE % (up + so._usd(50 + r), "at Rakuten if you join through this link") + so.LINE % (up + so._usd(10 + r), so.ALONE)
                     + (so.LINE % (("up to " if of[1] else "") + so._usd(theirs), "at BeFrugal" + (", its $10 bonus included" if theirs >= 20 else "")) if theirs else "")
-                    + f"Rakuten pays a $50 bonus on top of {_low(rk)} cash back (read {day}); you need {s['spend']} of qualifying purchases within {s['window']}{so.ALONE}. {OURS}",
-                    (f"After that first order compare the rates: today BeFrugal shows {_low(bf)}, Rakuten {_low(rk)}. The BeFrugal button is below. " if _pct(bf) > r else "") + f"Join first, open {n} from Rakuten, {so.CART}"))
+                    + f"Rakuten pays a $50 bonus on top of {_low(rk)} cash back (read {day}); you need {s['spend']} of qualifying purchases within {s['window']}.{so.up(name, nots(name))} {OURS}",
+                    so.then(n, s, nots(name)) + (f" After that first order compare the rates: today BeFrugal shows {_low(bf)}, Rakuten {_low(rk)}. The BeFrugal button is below." if _pct(bf) > r else "")))
                 continue
             if _pct(bf) > _pct(rk):
                 lead = f"BeFrugal's rate at {n} is higher today ({_low(bf)} against {_low(rk)}). On a new member's first order Rakuten can still bring more."
                 add = "Want the higher rate alone? BeFrugal's button is below. "
             else:
                 lead, add = f"New to Rakuten? It pays {'the same everyday rate as BeFrugal' if _pct(bf) == _pct(rk) else "more than BeFrugal's everyday rate" if _pct(bf) else 'and BeFrugal does not'} at {n} today, and a bonus on top.", ""
-            put(f.parent.name, "compare", box("compare", f"<strong>{lead}</strong> " + offer % (" on top of " + _low(rk) + " cash back", ", and one order can be enough"), f"{add}{end}, then open {n} from Rakuten. {later}"))
+            put(f.parent.name, "compare", box("compare", f"<strong>{lead}</strong> " + offer % (" on top of " + _low(rk) + " cash back", ", and one order can be enough"), f"{nots(name)} {add}{end}, then open {n} from Rakuten. {later}"))
         elif _pct(bf) > _pct(rk) and "befrugal" not in down and bf_same:
             put(f.parent.name, "compare", box("compare", f"<strong>BeFrugal has the higher rate at {n} today: {_low(bf)}, against {_low(rk) if _pct(rk) else 'no cash back'} at Rakuten.</strong> New there? {BF} {OURS}",
                                               f"Join first, then open {n} from BeFrugal.", go="befrugal", button="Join BeFrugal"))

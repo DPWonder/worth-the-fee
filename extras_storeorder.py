@@ -43,7 +43,7 @@ def _js(v):
 
 
 FIRST = {"Blue Apron", "NordVPN", "McAfee", "Norton"}   # cash back only on a customer's first order there
-SAY = {"Best Buy": "Apple products and game consoles earn nothing, and laptops may not (Rakuten's page says both)"}   # shorter than the stored terms
+SAY = {"Best Buy": "only select categories earn; Apple products and game consoles earn nothing, and laptops may not (Rakuten's page says both)"}   # shorter than the stored terms
 
 
 PRODUCTS = {   # pages about one product: what somebody is buying, and what the page itself says earns nothing
@@ -91,23 +91,45 @@ def waiting(b, store, now):
 
 
 LINE = "<span style='display:block'><strong>%s</strong> %s</span>"
-CART = "then fill the cart and order online: a cart filled before, or an order placed in the store, may not count. The bonus is for new members in the 50 states or D.C. and is paid later, not at checkout. "\
-       "No payment card is needed to join. <a href='/is-rakuten-legit-how-it-makes-money/'>Is Rakuten legit?</a> <a href='/rakuten-referral-link-vs-signing-up-directly/'>Ways to join, compared</a>."   # an outside skeptic, December 30: $10 on a store page is not all Rakuten offers without a link; read every morning with it (redate_bonus.py)
-# 2027-01-01: stood in the small print under the button, and a reader who would have gone to Rakuten alone the next day had not seen that it costs the $50. Plain and short on a skeptic's word:
-# the button stays on the first screen of a phone, and "on your own" would be wrong for somebody with a friend's link
-ALONE = " (without a member's link: three orders of $25 or more and its browser extension)"   # in brackets: as a sentence of its own it cost two lines, and on 55 pages the button went below 660 px
+# 2027-01-01, evening: two test readers in a row would not have pressed but gone to Rakuten alone the next day. The line with the smaller sum said "on its store page", which one of them took for the
+# shop's page; the other way to $50 stood in brackets and was read as OUR terms. Now the line says whose case it is, and the other way stands in the small print under the same words.
+ALONE = "if you go to Rakuten by yourself"
+CART = ("then fill the cart and order online: a cart filled before, or an order placed in the store, may not count. The bonus is for new members in the 50 states or D.C. and is paid later, not at checkout. "
+        "If you go by yourself, without a member's link, the bonus is $10; $50 then takes three orders of $25 or more in your first 30 days and Rakuten's browser extension. "   # an outside skeptic, December 30: $10 is not all Rakuten offers without a link; read every morning (redate_bonus.py)
+        "No payment card is needed to join. <a href='/is-rakuten-legit-how-it-makes-money/'>Is Rakuten legit?</a> <a href='/rakuten-referral-link-vs-signing-up-directly/'>Ways to join, compared</a>.")
 
 
-# pages with a heading of three lines: there the button would go below 660 px, so the same fact stays in the small print (research/private/visitors/first_button.py measures)
-TALL = {"rakuten-ace-hardware-cash-back-how-it-works", "rakuten-adidas-cash-back-how-it-works", "rakuten-cash-back-rate-changes-today",
-        "rakuten-dicks-sporting-goods-cash-back-how-it-works", "rakuten-kohls-cash-back-how-it-works", "rakuten-macys-cash-back-how-it-works",
-        "rakuten-ray-ban-cash-back-how-it-works", "rakuten-ray-ban-oakley-meta-glasses-cash-back", "rakuten-saks-fifth-avenue-cash-back-how-it-works",
-        "rakuten-sams-club-cash-back-how-it-works", "rakuten-samsung-cash-back-how-it-works", "rakuten-ulta-cash-back-how-it-works",
-        "rakuten-vacuum-cash-back-dyson-irobot-shark", "which-cash-back-site-pays-the-most-at-macys"}
+def then(name, s, mind=""):
+    """Straight under the button. Joining is one thing, ordering another (the second reader: it sounded like one job for the moment she buys). mind = what earns nothing there."""
+    return f"You can join now and order another day, within {s['window']}. {mind.strip() + ' ' if mind.strip() else ''}For the order, open {name} from Rakuten first, {CART}"
 
 
-def fit(slug, script):
-    return script.replace(ALONE, "").replace("No payment card is needed", "Without a member's link Rakuten's $50 takes three orders of $25 or more and its browser extension. No payment card is needed") if slug in TALL else script
+# What people often buy at a store and what earns nothing there: it stands ABOVE the button, because whoever joins for such an order gets no bonus. Short, taken from the store's stored terms
+# (STORE_TERMS or SHORT_HERE in build.py); the full sentence stands under the button. When a word here is no longer in those terms, the line is left out until somebody has read them (up()).
+# Stores without an entry exclude gift cards, resale and the like: that stays under the button.
+NOT_PAID = {
+    "1-800 Contacts": "glasses and eye exams", "1-800-PetMeds": "prescription items", "Academy Sports": "sale and clearance items, firearms and ammunition", "Backcountry": "bikes and frames",
+    "Bass Pro Shops": "firearms and ammunition", "Belk": "PlayStation 5 consoles", "Best Buy": "only select categories earn; Apple products and game consoles", "CVS": "prescriptions and orders placed in the CVS app",
+    "Cabela's": "firearms and ammunition", "Champs Sports": "several Nike, Jordan and New Balance lines", "Chewy": "pet prescriptions, flea and tick products and Autoship orders after the first",
+    "Dyson": "refurbished items, spare parts and accessories", "Finish Line": "Jordans, Dunks and white Air Force 1s", "Foot Locker": "Jordan Retro, New Balance 550 and several Nike lines", "Groupon": "goods and Market Picks",
+    "H&M": "sale items", "Instacart": "orders placed in the Instacart app", "JD Sports": "Jordan, Dunk and new releases", "Jared": "Pandora, Alex and Ani and John Hardy items",
+    "Journeys": "popular shoes, including UGG Tasman and PUMA Speedcat styles,", "Kate Spade": "orders with 3 or more items", "Kids Foot Locker": "Jordan Retro, New Balance 550 and several Nike lines",
+    "Kohl's": "Apple and Google products", "LG": "projectors, air conditioners and soundbars", "Lowe's": "lumber, decking and installation orders", "Men's Wearhouse": "clearance items and tuxedo rentals",
+    "Neiman Marcus": "jewelry, watches, Prada and app orders", "New Balance": "the models 327, 530, 574 and 9060", "Petco": "pharmacy items, grooming and every repeat delivery after the first", "PetSmart": "pharmacy items, vet care and Autoship orders after the first",
+    "Puma": "new launches such as Speedcat, FENTY and Nitro", "Saks Fifth Avenue": "jewelry", "Sam's Club": "groceries, cell phones and tires", "Samsung": "memory and Samsung Care+",
+    "Shipt": "orders placed in the Shipt mobile app", "Staples": "computers, tablets and HP printers", "Sunglass Hut": "several Meta smart glasses models", "Target": "groceries, household essentials, electronics, toys, small appliances and Drive Up orders",
+    "Teleflora": "funeral and sympathy flowers", "Temu": "phones, tablets, laptops and orders placed in the Temu app", "The North Face": "products such as the Nuptse and Denali", "Ulta": "Dior products and Marketplace items",
+    "Vitamix": "commercial blenders, containers and accessories", "Walgreens": "pharmacy items and prescription drugs", "Zappos": "Birkenstock items", "eBay": "only select departments earn; electronics, phones, computers and video games",
+    "iHerb": "orders placed in the iHerb app",
+}
+
+
+def up(store, nots):
+    """The line above the button, or "" where nothing ordinary is excluded or the stored terms no longer say it. nots = the full sentence under the button."""
+    what, said = NOT_PAID.get(store, ""), html.unescape(nots).lower()
+    if not what or not all(w in said for w in re.findall(r"[a-z0-9&+-]{3,}", what.lower()) if w not in ("and", "the", "such")):
+        return ""
+    return f" <strong>At {html.escape(store)}, {html.escape(what)} {'earns nothing and brings' if what == 'jewelry' else 'earn nothing and bring'} no bonus.</strong>"
 
 
 def ready(b, s):
@@ -118,9 +140,9 @@ def ready(b, s):
 
 def any_store(lead, s, nots):
     """The two sums where no single store is meant (a list of stores, one product that several sell): the bonus alone, without a rate."""
-    return (f"<strong>{lead} On top of the store's cash back you get:</strong>" + LINE % ("$50", "if you join through this link") + LINE % ("$10", "on Rakuten's own store pages")
-            + f"Rakuten pays a $50 bonus to people who join by a member's link; you need {s['spend']} of qualifying purchases within {s['window']}, and one order can be enough{ALONE}. Referral link: we earn if you sign up.",
-            f"{nots}Join first, open the store from Rakuten, {CART}")
+    return (f"<strong>{lead} On top of the store's cash back you get:</strong>" + LINE % ("$50", "if you join through this link") + LINE % ("$10", ALONE)
+            + f"Rakuten pays a $50 bonus to people who join by a member's link; you need {s['spend']} of qualifying purchases within {s['window']}, and one order can be enough. Referral link: we earn if you sign up.",
+            then("the store", s, nots))
 
 
 def sums(b, store, rate, s, nots, day):
@@ -128,11 +150,11 @@ def sums(b, store, rate, s, nots, day):
     now = b._pct(rate)
     if now is None or not ready(b, s):
         return None
-    name, up = html.escape(store), "up to " if rate.lower().startswith("up") else ""
+    name, upto = html.escape(store), "up to " if rate.lower().startswith("up") else ""
     return (f"<strong>New to Rakuten? {'A first order with $100' if store in FIRST else '$100'} of qualifying items at {name} brings back:</strong>"
-            + LINE % (up + _usd(50 + now), "if you join through this link") + LINE % (up + _usd(10 + now), "on Rakuten's own store page ($10 bonus)")
-            + f"Rakuten pays a $50 bonus on top of {'cash back of ' if up else 'the '}{html.escape(b._say(rate))}{'' if up else ' cash back'} (read {day}); you need {s['spend']} of qualifying purchases within {s['window']}{ALONE}. Referral link: we earn if you sign up.",
-            f"{(lambda t: html.escape(t) + ' ' if t else '')(b.top_for(store, rate, b.RATE_DAY))}{waiting(b, store, now)}{nots} Join first, open {name} from Rakuten, {CART}")
+            + LINE % (upto + _usd(50 + now), "if you join through this link") + LINE % (upto + _usd(10 + now), ALONE)
+            + f"Rakuten pays a $50 bonus on top of {'cash back of ' if upto else 'the '}{html.escape(b._say(rate))}{'' if upto else ' cash back'} (read {day}); you need {s['spend']} of qualifying purchases within {s['window']}.{up(store, nots)} Referral link: we earn if you sign up.",
+            f"{then(name, s, (lambda t: html.escape(t) + ' ' if t else '')(b.top_for(store, rate, b.RATE_DAY)) + nots)} {waiting(b, store, now)}".rstrip())
 
 
 def ask(s, has, nots, name="the store"):
@@ -152,7 +174,7 @@ def place():
     s = next_terms.state()
     if not (ON and s and s["open"]):
         return "off"
-    b, n, given, none = x._b(), 0, 0, []
+    b, n, given, none, gone = x._b(), 0, 0, [], []
     stores = json.loads((b.OUT / "data" / "search.json").read_text())["stores"]
     terms = {r["store"]: r["short"].strip().rstrip(".") for r in csv.DictReader((b.ROOT / "research" / "store-terms.csv").open()) if r["short"].strip()}
     day = f"{date.fromisoformat(b.RATE_DAY):%B %-d}"
@@ -171,9 +193,11 @@ def place():
             none.append(slug)
             continue
         nots = _not(store, text, terms)
+        if store in NOT_PAID and not up(store, nots):
+            gone.append(store)
         two = ask(s, f": {html.escape(re.sub('^Up', 'up', rate))} cash back there on {day}", nots, html.escape(store)) if ASK else ""
         new = sums(b, store, rate, s, nots, day) if SUM and slug not in SUM_NOT else None
-        f.write_text(page[:m.end()] + fit(slug, JS % (_js(store), *map(_js, new or words(store, rate, s, nots, day)), "'sum'" if new else "'order'")) + two + page[m.end():])
+        f.write_text(page[:m.end()] + JS % (_js(store), *map(_js, new or words(store, rate, s, nots, day)), "'sum'" if new else "'order'") + two + page[m.end():])
         n, given = n + 1, given + bool(new)
     some = 0
     for slug, (what, nots) in PRODUCTS.items():
@@ -182,6 +206,6 @@ def place():
         m = BOX.search(page)
         if m and "a.parentNode.insertBefore(q,a)" not in page and re.findall(r'data-go="([a-z]+)"', m.group(2)) == ["rakuten"]:
             new = any_store(f"Buying {what} and new to Rakuten?", s, nots + " ") if ready(b, s) else None
-            f.write_text(page[:m.end()] + fit(f.parent.name, JS % ('""', *map(_js, new or product(what, nots, s)), "'sum'" if new else "'order'")) + (ask(s, "", nots) if ASK else "") + page[m.end():])
+            f.write_text(page[:m.end()] + JS % ('""', *map(_js, new or product(what, nots, s)), "'sum'" if new else "'order'") + (ask(s, "", nots) if ASK else "") + page[m.end():])
             some += 1
-    return f"{n} store pages ({given} with the two sums), {some} of {len(PRODUCTS)} product pages" + (f", the old box stays on {len(none)} (a first order there does not count for sure, or no cash back today)" if none else "")
+    return f"{n} store pages ({given} with the two sums), {some} of {len(PRODUCTS)} product pages" + (f", the old box stays on {len(none)} (a first order there does not count for sure, or no cash back today)" if none else "") + (f"; READ THE TERMS: the line on what earns nothing is off at {', '.join(gone)}, its words are not in the stored terms any more (NOT_PAID)" if gone else "")
